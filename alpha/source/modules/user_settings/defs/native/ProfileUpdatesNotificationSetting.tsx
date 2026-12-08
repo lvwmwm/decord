@@ -1,14 +1,14 @@
-// Module ID: 17568
-// Function ID: 17569
+// Module ID: 17582
+// Function ID: 17583
 // Name: ProfileUpdatesNotificationSetting
-// Dependencies: [8417, 11776, 1113, 5011, 17569, 2]
+// Dependencies: [8424, 11785, 1113, 5013, 17583, 2]
 
-// Module 17568 (ProfileUpdatesNotificationSetting)
+// Module 17582 (ProfileUpdatesNotificationSetting)
 import intl2 from "intl" /* 1113 */;
-import UserSettings from "UserSettings" /* 5011 */;
-import SettingsConstants from "SettingsConstants" /* 8417 */;
-import ProfileUpdatesNotificationUtils from "ProfileUpdatesNotificationUtils" /* 17569 */;
-import SettingBuilders from "SettingBuilders" /* 11776 */;
+import UserSettings from "UserSettings" /* 5013 */;
+import SettingsConstants from "SettingsConstants" /* 8424 */;
+import ProfileUpdatesNotificationUtils from "ProfileUpdatesNotificationUtils" /* 17583 */;
+import SettingBuilders from "SettingBuilders" /* 11785 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

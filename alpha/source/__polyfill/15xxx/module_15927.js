@@ -1,9 +1,26 @@
 // Module ID: 15927
 // Function ID: 15928
-// Dependencies: [15925]
+// Dependencies: []
 
 // Module 15927
-import _mod15925 from "module_15925" /* 15925 */;
+if (typeof process === "object") {
+  const _process3 = process;
+  if (process.env) {
+    const _process = process;
+    if (process.env.NODE_DEBUG) {
+      let fn;
+      const _process2 = process;
+      const obj = /\bsemver\b/i;
+      if (obj.test(process.env.NODE_DEBUG)) {
+        fn = () => {
+          const items = ["SEMVER", ...HermesBuiltin.copyRestArgs()];
+          return console.error.apply(items);
+        };
+      }
+      module.exports = fn;
+    }
+  }
+}
+fn = () => {
 
-
-export default (arg0, arg1) => _mod15925(arg0, arg1, true);
+};

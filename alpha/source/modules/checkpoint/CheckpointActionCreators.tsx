@@ -1,25 +1,26 @@
-// Module ID: 12534
-// Function ID: 12535
+// Module ID: 12544
+// Function ID: 12545
 // Name: CheckpointActionCreators
-// Dependencies: [5, 5035, 12526, 1071, 572, 12524, 6490, 12527, 1287, 7953, 8574, 6009, 8953, 1257, 2]
+// Dependencies: [5, 5038, 12536, 1071, 572, 12534, 6493, 12537, 1287, 7957, 8582, 6012, 8961, 1257, 2]
 // Exports: completeCheckpoint, fetchCheckpointData, resetCheckpoint, saveCheckpointProgress, selectCharacterTrait, sendCheckpointCard, sendSidekickMessage, setVolume, toggleMute
 
-// Module 12534 (CheckpointActionCreators)
+// Module 12544 (CheckpointActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7953 */;
-import formatResults from "formatResults" /* 8953 */;
-import Tracking from "Tracking" /* 12524 */;
-import CheckpointStore2 from "CheckpointStore" /* 12526 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7957 */;
+import formatResults from "formatResults" /* 8961 */;
+import Tracking from "Tracking" /* 12534 */;
+import CheckpointStore2 from "CheckpointStore" /* 12536 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
 import size from "module_2" /* 2 */;
 
 const CheckpointStore = CheckpointStore2;
 let c0, c1, c10, c5, c7, c9;
 
 let obj = function _fetchCheckpointData() {
+  let constants;
   let constants2;
   obj = _asyncToGenerator(async (arg0, value) => {
     let closure_0 = arg0;
@@ -168,6 +169,7 @@ let obj = function _fetchCheckpointData() {
   return obj(...arguments);
 };
 obj = function _completeCheckpoint() {
+  let constants;
   obj = _asyncToGenerator(async (arg0, value) => {
     let closure_0;
     if (c5 === 2) {
@@ -251,6 +253,7 @@ function resetCheckpointCharacter() {
   return obj(...arguments);
 }
 obj = function _resetCheckpointCharacter() {
+  let constants;
   obj = _asyncToGenerator(async (arg0, value) => {
     if (c0 === 2) {
       c0 = 3;

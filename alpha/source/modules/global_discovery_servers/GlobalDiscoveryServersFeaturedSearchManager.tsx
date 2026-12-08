@@ -1,17 +1,17 @@
-// Module ID: 20824
-// Function ID: 20825
+// Module ID: 20837
+// Function ID: 20838
 // Name: GlobalDiscoveryServersFeaturedSearchManager
-// Dependencies: [5, 15552, 9177, 1071, 7563, 20825, 572, 1287, 1492, 20826, 8935, 2]
+// Dependencies: [5, 15565, 9185, 1071, 7566, 20838, 572, 1287, 1492, 20839, 8943, 2]
 
-// Module 20824 (GlobalDiscoveryServersFeaturedSearchManager)
+// Module 20837 (GlobalDiscoveryServersFeaturedSearchManager)
 import Constants from "Constants" /* 1071 */;
-import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9177 */;
-import GlobalDiscoveryServersSearchResultsStoreDefault from "GlobalDiscoveryServersSearchResultsStore" /* 15552 */;
+import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9185 */;
+import GlobalDiscoveryServersSearchResultsStoreDefault from "GlobalDiscoveryServersSearchResultsStore" /* 15565 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
 import size from "module_2" /* 2 */;
 
-let categoryId, closure_1, closure_4, constants;
+let categoryId, closure_1, closure_4;
 
 GlobalDiscoveryServersSearchResultsStoreDefault;
 let closure_6 = GlobalDiscoveryServersConstants.DISCOVERY_ALL_CATEGORIES_ID;
@@ -157,6 +157,7 @@ class GlobalDiscoveryServersFeaturedSearchManager extends AutomaticLifecycleMana
     let closure_0 = _asyncToGenerator(async (categoryId) => {
       let closure_2;
       let closure_3;
+      let constants;
       let c5 = 0;
       let c6 = 0;
       let c4 = 0;

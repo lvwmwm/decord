@@ -1,11 +1,11 @@
-// Module ID: 6109
-// Function ID: 6110
+// Module ID: 6112
+// Function ID: 6113
 // Name: GuildStickers
-// Dependencies: [5, 3, 5064, 2]
+// Dependencies: [5, 3, 5067, 2]
 
-// Module 6109 (GuildStickers)
+// Module 6112 (GuildStickers)
 import LoggerDefault from "Logger" /* 3 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5064 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5067 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

@@ -1,40 +1,40 @@
-// Module ID: 10480
-// Function ID: 10481
+// Module ID: 10490
+// Function ID: 10491
 // Name: SocialLayerStorefrontProductDetailsModal
-// Dependencies: [32, 19, 17, 6574, 7695, 10481, 1071, 21, 671, 575, 5186, 6886, 10482, 8877, 5904, 5708, 1113, 10483, 1188, 2158, 5938, 1633, 9891, 10059, 504, 7616, 7613, 7693, 7637, 5717, 1258, 10479, 10352, 1381, 2192, 10484, 8659, 10485, 10486, 10487, 10489, 7698, 8792, 10492, 4208, 5722, 8039, 8579, 10495, 6835, 6884, 5735, 10497, 2]
+// Dependencies: [32, 19, 17, 6577, 7699, 10491, 1071, 21, 671, 575, 5189, 6889, 10492, 8885, 5907, 5711, 1113, 10493, 1188, 2158, 5941, 1633, 9897, 10067, 504, 7619, 7616, 7697, 7640, 5720, 1258, 10489, 10362, 1381, 2192, 10494, 8667, 10495, 10496, 10497, 10499, 7702, 8800, 10502, 4210, 5725, 8045, 8587, 10505, 6838, 6887, 5738, 10507, 2]
 // Exports: default
 
-// Module 10480 (SocialLayerStorefrontProductDetailsModal)
+// Module 10490 (SocialLayerStorefrontProductDetailsModal)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import StringUtils from "StringUtils" /* 2158 */;
 import BillingPlatformUtils from "BillingPlatformUtils" /* 2192 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import StoreUtils from "StoreUtils" /* 5938 */;
-import XSmallIcon from "XSmallIcon" /* 6884 */;
-import NavigatorConstants from "NavigatorConstants" /* 6886 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
-import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7693 */;
-import common_Video from "common/Video" /* 8877 */;
-import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 10352 */;
-import SocialLayerStorefrontNativeActionCreators from "SocialLayerStorefrontNativeActionCreators" /* 10479 */;
-import SocialLayerStorefrontAnalyticsConstants from "SocialLayerStorefrontAnalyticsConstants" /* 10481 */;
-import carouselMediaItems from "carouselMediaItems" /* 10482 */;
-import StorefrontNativeUtils from "StorefrontNativeUtils" /* 10483 */;
-import redirectToSlayerStorefrontWebDefault from "redirectToSlayerStorefrontWeb" /* 10484 */;
-import NativePaymentContext from "NativePaymentContext" /* 10497 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import FastImageDefault from "FastImage" /* 5907 */;
+import StoreUtils from "StoreUtils" /* 5941 */;
+import XSmallIcon from "XSmallIcon" /* 6887 */;
+import NavigatorConstants from "NavigatorConstants" /* 6889 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7640 */;
+import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7697 */;
+import common_Video from "common/Video" /* 8885 */;
+import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 10362 */;
+import SocialLayerStorefrontNativeActionCreators from "SocialLayerStorefrontNativeActionCreators" /* 10489 */;
+import SocialLayerStorefrontAnalyticsConstants from "SocialLayerStorefrontAnalyticsConstants" /* 10491 */;
+import carouselMediaItems from "carouselMediaItems" /* 10492 */;
+import StorefrontNativeUtils from "StorefrontNativeUtils" /* 10493 */;
+import redirectToSlayerStorefrontWebDefault from "redirectToSlayerStorefrontWeb" /* 10494 */;
+import NativePaymentContext from "NativePaymentContext" /* 10507 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SKUStore from "SKUStore" /* 6574 */;
-import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7695 */;
+import SKUStore from "SKUStore" /* 6577 */;
+import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7699 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import module_671_mod from "module_671" /* 671 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -229,7 +229,7 @@ function SKUNameAndDescriptionSection(sku) {
     const tmp7 = gesture;
     if (tmp7Result) {
       const obj4 = { variant: "body-md/medium", color: "text-muted", children: sku.description };
-      tmp7Result = tmp7(tmp2(5708).Text, obj4);
+      tmp7Result = tmp7(tmp2(5711).Text, obj4);
     }
     items[1] = tmp7Result;
     tmp5Result = tmp5(tmp6, obj2);
@@ -276,7 +276,7 @@ function ItemDetailsSection(selectedItem) {
   tmp8Result6.isNullOrEmpty(trimmed);
   if (tmp14) {
     const obj4 = { variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: trimmed };
-    tmp14 = gesture(tmp8(5708).Heading, obj4);
+    tmp14 = gesture(tmp8(5711).Heading, obj4);
   }
   items = [tmp14, , ];
   const tmp8Result7 = StringUtils;
@@ -301,7 +301,7 @@ function ItemDetailsSection(selectedItem) {
   tmp8Result8.isNullOrEmpty(trimmed2);
   if (tmp23) {
     const obj9 = { variant: "body-md/medium", color: "text-default", children: trimmed2 };
-    tmp23 = gesture(tmp8(5708).Text, obj9);
+    tmp23 = gesture(tmp8(5711).Text, obj9);
   }
   items[2] = tmp23;
   tmp11Result2 = tmp11(tmp12, obj3);
@@ -350,7 +350,7 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
   let tmp48;
   let tmp75;
   let type;
-  const f98863 = () => {
+  const f98980 = () => {
     let result;
     let applicationId1;
     if (stateFromStores != null) {
@@ -374,7 +374,7 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
         carouselItems = [];
       }
       const applicationId = tmp.applicationId;
-      const obj = { heroWidth: tmp8(10482).MOBILE_HERO_WIDTH_PX };
+      const obj = { heroWidth: tmp8(10492).MOBILE_HERO_WIDTH_PX };
       result = convertCarouselItemsToMediaItems(carouselItems, applicationId, stateFromStores2, obj);
     }
     return result;
@@ -394,9 +394,9 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
   let tmp2 = analyticsLocations;
   const rect = analyticsLocations(1633)();
   let tmp4 = skuId;
-  let obj = skuId(9891);
+  let obj = skuId(9897);
   const isScreenLandscape = obj.useIsScreenLandscape();
-  let obj2 = analyticsLocations(10059);
+  let obj2 = analyticsLocations(10067);
   const mobileStoreFront = obj2.useMobileStoreFront();
   let items = [trackPDPClick];
   const tmp7 = trackPDPClick;
@@ -408,7 +408,7 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
     const tmp2 = SKUStore.isFetching(skuId) || SKUStore.didFetchingSkuFail(skuId);
     return tmp2;
   });
-  let tmp10 = skuId(7616);
+  let tmp10 = skuId(7619);
   let applicationId1;
   const useGetOrFetchApplication = tmp10.useGetOrFetchApplication;
   if (stateFromStores != null) {
@@ -416,7 +416,7 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
   }
   const getOrFetchApplication = useGetOrFetchApplication(applicationId1);
   let tmp14 = getOrFetchApplication;
-  const tmp2Result = tmp2(7613);
+  const tmp2Result = tmp2(7616);
   if (getOrFetchApplication == null) {
     tmp14 = null;
   }
@@ -441,7 +441,7 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
     const items1 = [...items, AnalyticsLocationDefault.SLAYER_STOREFRONT_NATIVE_PDP];
     return items1;
   }, items4);
-  tmp2(5717)(() => {
+  tmp2(5720)(() => {
     let applicationId;
     const tmp = AnalyticsUtilsDefault;
     const track = tmp.track;
@@ -474,9 +474,9 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
     track(SLAYER_STOREFRONT_PDP_ELEMENT_CLICKED, obj);
   }, items5);
   const items6 = [stateFromStores, stateFromStores2];
-  [arr8, arr9] = mobileStoreFront(stateFromStores.useMemo(f98863, items6), 2);
+  [arr8, arr9] = mobileStoreFront(stateFromStores.useMemo(f98980, items6), 2);
   let num = 0;
-  mobileStoreFront(stateFromStores.useMemo(f98863, items6), 2);
+  mobileStoreFront(stateFromStores.useMemo(f98980, items6), 2);
   if (first < arr9.length) {
     num = first;
   }
@@ -605,11 +605,11 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
       });
     }
   }, items9);
-  const OTPACOMOrderExperiment = tmp4(8659).OTPACOMOrderExperiment;
+  const OTPACOMOrderExperiment = tmp4(8667).OTPACOMOrderExperiment;
   let enabled = OTPACOMOrderExperiment.useConfig({ location: "SocialLayerStorefrontProductDetailsModal" }).enabled;
-  const tmp4Result9 = tmp4(10485);
+  const tmp4Result9 = tmp4(10495);
   let isAndroidSlayerOTPOrdersEnabled = tmp4Result9.useIsAndroidSlayerOTPOrdersEnabled("SocialLayerStorefrontProductDetailsModal");
-  const tmp44 = tmp2(10486)(stateFromStores, false);
+  const tmp44 = tmp2(10496)(stateFromStores, false);
   const items10 = [tmp7];
   const tmp4Result10 = tmp4(504);
   const stateFromStores3 = tmp4Result10.useStateFromStores(items10, () => SKUStore.isFetchingGoogleSkuIds(skuId));
@@ -631,11 +631,11 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
   }
   let tmp50Result = null;
   if (tmp33) {
-    const obj5 = { headless: true, paymentGateway: GOOGLE, orderRequired: enabled, skuIds: items11, isGift: false, activeSubscription: null, initialExternalGatewayFacet: tmp44, onOrderRetryCancellation: tmp4(10479).closeSocialLayerStorefrontProductDetailsModal, checkoutAnalyticsFields: obj7, children: closure_14(tmp4(10489).HeadlessSlayerStorefrontPurchaseRunner, obj8) };
+    const obj5 = { headless: true, paymentGateway: GOOGLE, orderRequired: enabled, skuIds: items11, isGift: false, activeSubscription: null, initialExternalGatewayFacet: tmp44, onOrderRetryCancellation: tmp4(10489).closeSocialLayerStorefrontProductDetailsModal, checkoutAnalyticsFields: obj7, children: closure_14(tmp4(10499).HeadlessSlayerStorefrontPurchaseRunner, obj8) };
     items11 = [skuId];
     obj7 = { is_gift: false, location_stack: memo1, payment_type: "sku", sku_id: skuId, sku_type: type, sku_product_line: productLine, application_id: applicationId4 };
     type = undefined;
-    const tmp2Result2 = tmp2(10487);
+    const tmp2Result2 = tmp2(10497);
     if (stateFromStores != null) {
       type = stateFromStores.type;
     }
@@ -656,7 +656,7 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
   } else {
     let tmp56;
     let tmp70Result2;
-    const tmp4Result13 = tmp4(7698);
+    const tmp4Result13 = tmp4(7702);
     let result = tmp4Result13.isSlayerSkuAvailableOnThisPlatform(stateFromStores);
     const intl4 = tmp4(1113).intl;
     const stringResult = intl4.string(tmp4(1113).t.boqtTA);
@@ -669,12 +669,12 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
       tmp56 = null;
       if (null != memo) {
         const obj10 = { sku: stateFromStores };
-        tmp56 = closure_14(tmp2(8792), obj10);
+        tmp56 = closure_14(tmp2(8800), obj10);
       }
     }
     let tmp60 = null;
     if (stateFromStores.exclusive) {
-      const obj11 = { style: tmp.exclusiveBadgeContainer, children: closure_14(tmp4(10492).ExclusiveBadge, {}) };
+      const obj11 = { style: tmp.exclusiveBadgeContainer, children: closure_14(tmp4(10502).ExclusiveBadge, {}) };
       tmp60 = closure_14(memo1, obj11);
     }
     let tmp63 = null;
@@ -703,8 +703,8 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
     items14 = [closure_14(ProductPriceSection, obj16), , , ];
     let tmp72Result = !result;
     if (tmp72Result) {
-      const obj17 = { variant: "body-xs/normal", color: "text-muted", style: tmp.availabilityCopy, includeFontPadding: true, children: intl.string(tmp2(4208).gndWN7) };
-      const Text = tmp4(5708).Text;
+      const obj17 = { variant: "body-xs/normal", color: "text-muted", style: tmp.availabilityCopy, includeFontPadding: true, children: intl.string(tmp2(4210).gndWN7) };
+      const Text = tmp4(5711).Text;
       intl = tmp4(1113).intl;
       tmp72Result = tmp72(Text, obj17);
     }
@@ -713,14 +713,14 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
     const obj19 = { style: tmp.buyButton, children: closure_14(Button, obj20) };
     obj20 = { variant: "primary", size: "lg", text: stringResult, loading: tmp75, disabled: tmp31 || tmp46 || !result, onPress: callback3 };
     tmp75 = tmp31;
-    Button = tmp4(5722).Button;
+    Button = tmp4(5725).Button;
     if (!tmp31) {
       tmp75 = tmp46;
     }
     items15 = [closure_14(memo1, obj19), ];
     if (result1) {
-      const obj21 = { icon: tmp2(8579), variant: "primary", size: "lg", disabled: tmp31, accessibilityLabel: intl2.string(tmp4(1113).t.QAZA5f), onPress: tmp55 };
-      const IconButton = tmp4(8039).IconButton;
+      const obj21 = { icon: tmp2(8587), variant: "primary", size: "lg", disabled: tmp31, accessibilityLabel: intl2.string(tmp4(1113).t.QAZA5f), onPress: tmp55 };
+      const IconButton = tmp4(8045).IconButton;
       intl2 = tmp4(1113).intl;
       result1 = tmp72(IconButton, obj21);
     }
@@ -734,8 +734,8 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
               return closure_1_14(skuId(closeButtonIcon[15]).Text, obj, index);
             })
       };
-      const getMobileFinePrintMessageForApplication = tmp4(10495).getMobileFinePrintMessageForApplication;
-      tmp4(10495);
+      const getMobileFinePrintMessageForApplication = tmp4(10505).getMobileFinePrintMessageForApplication;
+      tmp4(10505);
       const obj23 = { shouldAppendDisclaimer: false === hasAlreadyLinked };
       mobileFinePrintMessageForApplication = getMobileFinePrintMessageForApplication(getOrFetchApplication, stringResult, obj23);
       result = tmp72(tmp71, obj22);
@@ -754,7 +754,7 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
     items17 = [tmp50Result, , , ];
     const obj26 = { style: tmp.header, children: items18 };
     const obj27 = {
-      onPress: tmp4(10479).closeSocialLayerStorefrontProductDetailsModal,
+      onPress: tmp4(10489).closeSocialLayerStorefrontProductDetailsModal,
       backImage() {
           const obj = { size: "md", style: closeButtonIcon.closeButtonIcon };
           return gesture(XSmallIcon.XSmallIcon, obj);
@@ -762,12 +762,12 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
       accessibilityLabel: intl3.string(tmp4(1113).t.cpT0Cq),
       displayMode: "minimal"
     };
-    const HeaderBackButton = tmp4(6835).HeaderBackButton;
+    const HeaderBackButton = tmp4(6838).HeaderBackButton;
     intl3 = tmp4(1113).intl;
     items18 = [closure_14(HeaderBackButton, obj27), ];
     const obj28 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.headerTitle, children: name };
     name = undefined;
-    const Heading = tmp4(5708).Heading;
+    const Heading = tmp4(5711).Heading;
     if (getOrFetchApplication != null) {
       name = getOrFetchApplication.name;
     }
@@ -778,7 +778,7 @@ function SocialLayerStorefrontProductDetailsModal(skuId) {
     if (exclusive) {
       const obj30 = { style: stateFromStores2.absoluteFill, colors: items19, pointerEvents: "none" };
       items19 = [closure_16, closure_17];
-      exclusive = tmp72(tmp2(5735), obj30);
+      exclusive = tmp72(tmp2(5738), obj30);
     }
     items20 = [exclusive, ];
     if (isScreenLandscape) {

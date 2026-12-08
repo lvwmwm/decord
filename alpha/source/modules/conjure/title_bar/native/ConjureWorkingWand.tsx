@@ -1,20 +1,20 @@
-// Module ID: 14521
-// Function ID: 14522
+// Module ID: 14530
+// Function ID: 14531
 // Name: ConjureWorkingWand
-// Dependencies: [19, 17, 5187, 21, 1658, 671, 575, 8041, 5186, 504, 5734, 14522, 2]
+// Dependencies: [19, 17, 5190, 21, 1658, 671, 575, 8048, 5189, 504, 5737, 14531, 2]
 // Exports: default
 
-// Module 14521 (ConjureWorkingWand)
+// Module 14530 (ConjureWorkingWand)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5734 */;
-import inlineStyles from "inlineStyles" /* 8041 */;
+import timing_timing from "timing/timing" /* 5737 */;
+import inlineStyles from "inlineStyles" /* 8048 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import AccessibilityStore from "AccessibilityStore" /* 5190 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -74,18 +74,18 @@ function WandPart(color) {
   if (null != band) {
     obj2 = { children: items5 };
     const obj3 = { children: items4 };
-    const Defs = tmp2(8041).Defs;
+    const Defs = tmp2(8048).Defs;
     const _HermesInternal = HermesInternal;
     const obj4 = { id: "" + replaced + "band", x1: "0", y1: "0", x2: "1", y2: "0", children: null };
-    const LinearGradient = tmp2(8041).LinearGradient;
+    const LinearGradient = tmp2(8048).LinearGradient;
     const obj5 = { offset: "0", stopColor: nativeDefault.unsafe_rawColors.WHITE, stopOpacity: 0 };
-    const Stop = tmp2(8041).Stop;
+    const Stop = tmp2(8048).Stop;
     const items3 = [metroImportDefault(Stop, obj5), , ];
     const obj6 = { offset: "0.5", stopColor: nativeDefault.unsafe_rawColors.WHITE, stopOpacity: 1 };
-    const Stop2 = tmp2(8041).Stop;
+    const Stop2 = tmp2(8048).Stop;
     items3[1] = metroImportDefault(Stop2, obj6);
     const obj7 = { offset: "1", stopColor: nativeDefault.unsafe_rawColors.WHITE, stopOpacity: 0 };
-    const Stop3 = tmp2(8041).Stop;
+    const Stop3 = tmp2(8048).Stop;
     items3[2] = metroImportDefault(Stop3, obj7);
     class ConjureWorkingWandTsx2 {
       constructor() {
@@ -103,14 +103,14 @@ function WandPart(color) {
     items4 = [metroImportAll(LinearGradient, obj4), ];
     const size2 = { id: "" + replaced + "mask", maskUnits: "userSpaceOnUse", x: 0, y: 0, width: 24, height: 24, children: metroImportDefault(closure_15, size3) };
     const _HermesInternal2 = HermesInternal;
-    const Mask = tmp2(8041).Mask;
+    const Mask = tmp2(8048).Mask;
     size3 = { animatedProps, y: 0, width: 19.200000000000003, height: 24, fill: "url(#" + replaced + "band)" };
     const _HermesInternal3 = HermesInternal;
     items4[1] = metroImportDefault(Mask, size2);
     items5 = [metroImportAll(Defs, obj3), ];
     const _HermesInternal4 = HermesInternal;
     const obj8 = { d: path, fill, mask: "url(#" + replaced + "mask)" };
-    const Path = tmp2(8041).Path;
+    const Path = tmp2(8048).Path;
     items5[1] = metroImportDefault(Path, obj8);
     tmp8Result = tmp8(React4, obj2);
   }

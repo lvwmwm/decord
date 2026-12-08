@@ -1,11 +1,11 @@
-// Module ID: 15527
-// Function ID: 15528
+// Module ID: 15540
+// Function ID: 15541
 // Name: conjureOverlayApps
-// Dependencies: [5371, 2]
+// Dependencies: [5374, 2]
 // Exports: isConjureOverlayApp, isConjureServerOverlayApp
 
-// Module 15527 (conjureOverlayApps)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5371 */;
+// Module 15540 (conjureOverlayApps)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5374 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/overlay/conjureOverlayApps.tsx");

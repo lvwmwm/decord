@@ -110,6 +110,7 @@ function createLayoutAnimationManager() {
     start(arg0, arg1, arg2, fn) {
       let closure_1;
       let closure_2;
+      let constants;
       __frameTimestamp = arg0;
       map = arg1;
       let tmp = fn(arg2);

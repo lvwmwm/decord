@@ -1,22 +1,23 @@
-// Module ID: 17543
-// Function ID: 17544
+// Module ID: 17557
+// Function ID: 17558
 // Name: EmailSettingsActionCreators
-// Dependencies: [5, 15595, 17544, 1071, 572, 5860, 1266, 5047, 17545, 2]
+// Dependencies: [5, 15608, 17558, 1071, 572, 5863, 1266, 5050, 17559, 2]
 // Exports: fetchEmailSettings, updateEmailSetting, updateMarketingEmailSettings
 
-// Module 17543 (EmailSettingsActionCreators)
+// Module 17557 (EmailSettingsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5860 */;
-import EmailSettingsConstants from "EmailSettingsConstants" /* 17544 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5863 */;
+import EmailSettingsConstants from "EmailSettingsConstants" /* 17558 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import EmailSettingsStore from "EmailSettingsStore" /* 15595 */;
+import EmailSettingsStore from "EmailSettingsStore" /* 15608 */;
 import size from "module_2" /* 2 */;
 
 let c4, closure_3, closure_4;
 
 let obj = function _fetchEmailSettings() {
+  let constants;
   let isFetching;
   obj = _asyncToGenerator(async (arg0, value) => {
     let obj7;
@@ -121,6 +122,7 @@ function getPreviousCategories(arg0) {
   return obj;
 }
 obj = function _updateEmailSetting() {
+  let constants;
   obj = _asyncToGenerator(async (arg0, value) => {
     let closure_0 = arg0;
     let c6 = 0;
@@ -223,6 +225,7 @@ obj = function _updateEmailSetting() {
   return obj(...arguments);
 };
 obj = function _updateMarketingEmailSettings() {
+  let constants;
   obj = _asyncToGenerator(async (arg0, value) => {
     let obj6;
     let obj7;

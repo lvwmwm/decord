@@ -1,9 +1,9 @@
-// Module ID: 6646
-// Function ID: 6647
+// Module ID: 6649
+// Function ID: 6650
 // Name: KeyboardAwareView
-// Dependencies: [32, 19, 17, 1501, 21, 2026, 5775, 1631, 6647, 6648, 1658, 2]
+// Dependencies: [32, 19, 17, 1501, 21, 2026, 5778, 1631, 6650, 6651, 1658, 2]
 
-// Module 6646 (KeyboardAwareView)
+// Module 6649 (KeyboardAwareView)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -40,11 +40,11 @@ const memoResult = react.memo(function KeyboardAwareView(keyboardHeightOffset) {
   const obj2 = num(2026);
   let systemKeyboardHeight = obj2.getSystemKeyboardHeight();
   if (0 === systemKeyboardHeight) {
-    const tmpResult = tmp(5775);
+    const tmpResult = tmp(5778);
     let keyboardType = tmpResult.getKeyboardType();
     let num2 = 0;
     if (keyboardType !== tmp(1631).KeyboardTypes.SYSTEM) {
-      const tmpResult3 = tmp(6647);
+      const tmpResult3 = tmp(6650);
       num2 = tmpResult3.getCustomKeyboardHeight();
     }
     systemKeyboardHeight = num2;
@@ -73,7 +73,7 @@ const memoResult = react.memo(function KeyboardAwareView(keyboardHeightOffset) {
       closure_1_2(maxResult);
     }
   }), items);
-  const tmp10 = ref(6648)(first, animated);
+  const tmp10 = ref(6651)(first, animated);
   const flattenResult = StyleSheet.flatten(style);
   let marginBottom;
   const tmp9 = ref;

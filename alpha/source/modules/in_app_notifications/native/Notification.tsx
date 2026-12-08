@@ -1,21 +1,21 @@
-// Module ID: 10902
-// Function ID: 10903
+// Module ID: 10912
+// Function ID: 10913
 // Name: Notification
-// Dependencies: [19, 10847, 1071, 21, 5186, 575, 10846, 10892, 1658, 5719, 5734, 1711, 5567, 6809, 10903, 10905, 2]
+// Dependencies: [19, 10857, 1071, 21, 5189, 575, 10856, 10902, 1658, 5722, 5737, 1711, 5570, 6812, 10913, 10915, 2]
 // Exports: NotificationPressable
 
-// Module 10902 (Notification)
+// Module 10912 (Notification)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import _mod1711 from "module_1711" /* 1711 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
-import timing_timing from "timing/timing" /* 5734 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 10846 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5570 */;
+import timing_timing from "timing/timing" /* 5737 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 10856 */;
 import react from "react" /* 19 */;
-import InAppNotificationConstants from "InAppNotificationConstants" /* 10847 */;
+import InAppNotificationConstants from "InAppNotificationConstants" /* 10857 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let set;

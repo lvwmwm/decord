@@ -1,13 +1,13 @@
-// Module ID: 5984
-// Function ID: 5985
+// Module ID: 5987
+// Function ID: 5988
 // Name: OrderSigningErrors
-// Dependencies: [5979, 5934, 5863, 2]
+// Dependencies: [5982, 5937, 5866, 2]
 // Exports: getOrderSigningError
 
-// Module 5984 (OrderSigningErrors)
-import BillingErrorDefault from "BillingError" /* 5863 */;
-import PaymentConstants from "PaymentConstants" /* 5934 */;
-import OrderConstants from "OrderConstants" /* 5979 */;
+// Module 5987 (OrderSigningErrors)
+import BillingErrorDefault from "BillingError" /* 5866 */;
+import PaymentConstants from "PaymentConstants" /* 5937 */;
+import OrderConstants from "OrderConstants" /* 5982 */;
 import size from "module_2" /* 2 */;
 
 const ConstraintReasonCode = OrderConstants.ConstraintReasonCode;
@@ -15,6 +15,7 @@ const OrderClientErrorCode = PaymentConstants.OrderClientErrorCode;
 const result = size.fileFinishedImporting("modules/payments/OrderSigningErrors.tsx");
 
 export function getOrderSigningError(body2) {
+  let constants;
   const unsatisfied_constraints = body2.unsatisfied_constraints;
   let someResult;
   if (unsatisfied_constraints != null) {

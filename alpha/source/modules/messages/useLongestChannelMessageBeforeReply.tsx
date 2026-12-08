@@ -1,11 +1,11 @@
-// Module ID: 13362
-// Function ID: 13363
+// Module ID: 13372
+// Function ID: 13373
 // Name: useLongestChannelMessageBeforeReply
-// Dependencies: [6114, 504, 2]
+// Dependencies: [6117, 504, 2]
 // Exports: useLongestChannelMessageBeforeReply
 
-// Module 13362 (useLongestChannelMessageBeforeReply)
-import MessageStore from "MessageStore" /* 6114 */;
+// Module 13372 (useLongestChannelMessageBeforeReply)
+import MessageStore from "MessageStore" /* 6117 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

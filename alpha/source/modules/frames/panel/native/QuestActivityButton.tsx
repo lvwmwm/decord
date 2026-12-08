@@ -1,25 +1,25 @@
-// Module ID: 19879
-// Function ID: 19880
+// Module ID: 19892
+// Function ID: 19893
 // Name: QuestActivityButton
-// Dependencies: [19, 17, 5187, 9626, 19880, 6052, 21, 1658, 8041, 5186, 575, 9659, 504, 5755, 19881, 2124, 5617, 19882, 5734, 6588, 17079, 19883, 14539, 1113, 9834, 2]
+// Dependencies: [19, 17, 5190, 9634, 19893, 6055, 21, 1658, 8048, 5189, 575, 9667, 504, 5758, 19894, 2124, 5620, 19895, 5737, 6591, 17093, 19896, 14548, 1113, 9840, 2]
 
-// Module 19879 (QuestActivityButton)
+// Module 19892 (QuestActivityButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import timing_timing from "timing/timing" /* 5734 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
-import QuestConstants from "QuestConstants" /* 6052 */;
-import inlineStyles from "inlineStyles" /* 8041 */;
-import QuestMatchingUtils from "QuestMatchingUtils" /* 9834 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import timing_timing from "timing/timing" /* 5737 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5758 */;
+import QuestConstants from "QuestConstants" /* 6055 */;
+import inlineStyles from "inlineStyles" /* 8048 */;
+import QuestMatchingUtils from "QuestMatchingUtils" /* 9840 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5187 */;
-import QuestStore from "QuestStore" /* 9626 */;
-import UnenrolledActivityQuestStore from "UnenrolledActivityQuestStore" /* 19880 */;
+import AccessibilityStore from "AccessibilityStore" /* 5190 */;
+import QuestStore from "QuestStore" /* 9634 */;
+import UnenrolledActivityQuestStore from "UnenrolledActivityQuestStore" /* 19893 */;
 import Fragment from "Fragment" /* 21 */;
 import module_1658 from "module_1658" /* 1658 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size_mod from "module_2" /* 2 */;
 
 let set;
@@ -83,11 +83,11 @@ function QuestActivityButtonInner(quest) {
     if (null == enrolledAt) {
       const obj2 = { questId: quest.id };
       const obj3 = ModalActionCreatorsDefault;
-      obj3.pushLazy(asyncRequire(19881, dependencyMap.paths), obj2, QUEST_ACTIVITY_UNENROLLED_MODAL_KEY);
+      obj3.pushLazy(asyncRequire(19894, dependencyMap.paths), obj2, QUEST_ACTIVITY_UNENROLLED_MODAL_KEY);
     } else {
       const obj4 = { questId: quest.id };
       const obj = ActionSheetActionCreatorsDefault;
-      obj.openLazy(asyncRequire(19882, dependencyMap.paths), "QuestProgressBottomSheet", obj4);
+      obj.openLazy(asyncRequire(19895, dependencyMap.paths), "QuestProgressBottomSheet", obj4);
     }
   }, items1);
   let result = 2 * Math.PI;
@@ -264,6 +264,7 @@ const memoResult = react.memo(function QuestActivityButton(applicationId) {
   stateFromStores1 = obj2.useStateFromStores(items1, () => state.getState().autoEnroll);
   const items2 = [stateFromStores, applicationId];
   memo = memo.useMemo(() => {
+    let constants;
     const obj = QuestMatchingUtils;
     const eligibleQuestsForApplicationId = obj.getEligibleQuestsForApplicationId(stateFromStores, applicationId, true);
     return eligibleQuestsForApplicationId.find((config) => {
@@ -301,7 +302,7 @@ const memoResult = react.memo(function QuestActivityButton(applicationId) {
     if (!tmp2) {
       const obj2 = { questId: memo.id };
       const obj = ModalActionCreatorsDefault;
-      obj.pushLazy(asyncRequire(19881, dependencyMap.paths), obj2, QUEST_ACTIVITY_UNENROLLED_MODAL_KEY);
+      obj.pushLazy(asyncRequire(19894, dependencyMap.paths), obj2, QUEST_ACTIVITY_UNENROLLED_MODAL_KEY);
     }
   }, items4);
   let tmp6 = null;

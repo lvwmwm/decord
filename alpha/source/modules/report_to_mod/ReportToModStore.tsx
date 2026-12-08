@@ -1,12 +1,12 @@
-// Module ID: 11973
-// Function ID: 11974
+// Module ID: 11982
+// Function ID: 11983
 // Name: ReportToModStore
-// Dependencies: [5219, 504, 572, 2]
+// Dependencies: [5222, 504, 572, 2]
 
-// Module 11973 (ReportToModStore)
+// Module 11982 (ReportToModStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5222 */;
 import size from "module_2" /* 2 */;
 
 let map, set;

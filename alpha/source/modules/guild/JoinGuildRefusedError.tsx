@@ -1,10 +1,10 @@
-// Module ID: 6584
-// Function ID: 6585
+// Module ID: 6587
+// Function ID: 6588
 // Name: JoinGuildRefusedError
 // Dependencies: [2]
 // Exports: ignoreJoinGuildRefused
 
-// Module 6584 (JoinGuildRefusedError)
+// Module 6587 (JoinGuildRefusedError)
 import size from "module_2" /* 2 */;
 
 class JoinGuildRefusedError extends Error {

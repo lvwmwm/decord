@@ -1,17 +1,17 @@
-// Module ID: 8568
-// Function ID: 8569
+// Module ID: 8576
+// Function ID: 8577
 // Name: GiftIntentSystemMessage
-// Dependencies: [5186, 575, 8569, 8407, 8581, 8379, 8382, 2]
+// Dependencies: [5189, 575, 8577, 8414, 8589, 8386, 8389, 2]
 // Exports: createGiftIntentSystemMessage
 
-// Module 8568 (GiftIntentSystemMessage)
+// Module 8576 (GiftIntentSystemMessage)
 import nativeDefault from "native" /* 575 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8379 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8382 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8407 */;
-import GiftIntentEmbed from "GiftIntentEmbed" /* 8569 */;
-import EphemeralIndication from "EphemeralIndication" /* 8581 */;
-import createStyles from "createStyles" /* 5186 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8386 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8389 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8414 */;
+import GiftIntentEmbed from "GiftIntentEmbed" /* 8577 */;
+import EphemeralIndication from "EphemeralIndication" /* 8589 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let obj = { iconTintColor: nativeDefault.colors.BACKGROUND_BRAND, iconDividerColor: nativeDefault.colors.ICON_STRONG };

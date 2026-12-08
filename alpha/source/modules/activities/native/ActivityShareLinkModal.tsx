@@ -1,31 +1,31 @@
-// Module ID: 16313
-// Function ID: 16314
+// Module ID: 16326
+// Function ID: 16327
 // Name: ActivityShareLinkModal
-// Dependencies: [5, 32, 19, 17, 5035, 1389, 5034, 8952, 5191, 21, 5186, 575, 504, 8953, 13016, 16312, 7616, 1257, 16314, 6009, 8574, 5899, 1113, 7643, 5898, 1499, 1381, 9012, 7855, 5913, 10545, 13769, 13779, 2]
+// Dependencies: [5, 32, 19, 17, 5038, 1389, 5037, 8960, 5194, 21, 5189, 575, 504, 8961, 13026, 16325, 7619, 1257, 16327, 6012, 8582, 5902, 1113, 7647, 5901, 1499, 1381, 9020, 7859, 5916, 10555, 13779, 13789, 2]
 // Exports: default
 
-// Module 16313 (ActivityShareLinkModal)
+// Module 16326 (ActivityShareLinkModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import MessageConstants from "MessageConstants" /* 5191 */;
-import ToastUtils from "ToastUtils" /* 5898 */;
-import LinkIcon from "LinkIcon" /* 5913 */;
-import ClipboardUtils from "ClipboardUtils" /* 7643 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7855 */;
-import UserRowConstants from "UserRowConstants" /* 8952 */;
-import formatResults from "formatResults" /* 8953 */;
-import getApplicationInstallURL from "getApplicationInstallURL" /* 13016 */;
-import openActivityShareLinkModal from "openActivityShareLinkModal" /* 16312 */;
+import MessageConstants from "MessageConstants" /* 5194 */;
+import ToastUtils from "ToastUtils" /* 5901 */;
+import LinkIcon from "LinkIcon" /* 5916 */;
+import ClipboardUtils from "ClipboardUtils" /* 7647 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 7859 */;
+import UserRowConstants from "UserRowConstants" /* 8960 */;
+import formatResults from "formatResults" /* 8961 */;
+import getApplicationInstallURL from "getApplicationInstallURL" /* 13026 */;
+import openActivityShareLinkModal from "openActivityShareLinkModal" /* 16325 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
 import UserStore from "UserStore" /* 1389 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5037 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, c3, channel, closure_0;
@@ -172,6 +172,7 @@ export default function ActivityShareLinkModal(applicationId) {
             const flag = true;
             closure_129_7(true);
             const item = tmp.forEach((() => {
+              let constants;
               closure_0 = closure_1_3(function*(arg0, value) {
                 let obj2;
                 closure_0 = arg0;

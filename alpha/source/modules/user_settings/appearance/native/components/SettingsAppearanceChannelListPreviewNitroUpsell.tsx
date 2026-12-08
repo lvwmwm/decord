@@ -1,26 +1,26 @@
-// Module ID: 17346
-// Function ID: 17347
+// Module ID: 17360
+// Function ID: 17361
 // Name: SettingsAppearanceChannelListPreviewNitroUpsell
-// Dependencies: [19, 17, 5187, 1071, 21, 1658, 5735, 5719, 5725, 5186, 575, 7610, 7637, 10177, 10056, 5722, 1113, 1188, 504, 8685, 2]
+// Dependencies: [19, 17, 5190, 1071, 21, 1658, 5738, 5722, 5728, 5189, 575, 7613, 7640, 10187, 10064, 5725, 1113, 1188, 504, 8693, 2]
 
-// Module 17346 (SettingsAppearanceChannelListPreviewNitroUpsell)
+// Module 17360 (SettingsAppearanceChannelListPreviewNitroUpsell)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import spring_spring from "spring/spring" /* 5719 */;
-import springPresets from "springPresets" /* 5725 */;
-import LinearGradientDefault from "LinearGradient" /* 5735 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7610 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
-import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8685 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10056 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10177 */;
+import spring_spring from "spring/spring" /* 5722 */;
+import springPresets from "springPresets" /* 5728 */;
+import LinearGradientDefault from "LinearGradient" /* 5738 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7613 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7640 */;
+import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8693 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10064 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10187 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import AccessibilityStore from "AccessibilityStore" /* 5190 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import module_1658 from "module_1658" /* 1658 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size_mod from "module_2" /* 2 */;
 
 let c10;
@@ -53,8 +53,8 @@ function SettingsAppearanceChannelListPreviewNitroUpsellComponent(theme) {
   const items = [closure_17, theme, closure_9, StyleSheet, , ];
   const useAnimatedStyle = analyticsLocations(1658).useAnimatedStyle;
   analyticsLocations(1658);
-  items[4] = analyticsLocations(5719).withSpring;
-  items[5] = analyticsLocations(5725).springStandard;
+  items[4] = analyticsLocations(5722).withSpring;
+  items[5] = analyticsLocations(5728).springStandard;
   let c0;
   let c1;
   let c2;
@@ -91,7 +91,7 @@ function SettingsAppearanceChannelListPreviewNitroUpsellComponent(theme) {
   }, items2);
   items3 = [closure_10(LinearGradient, obj2), ];
   const obj3 = { text: intl.string(analyticsLocations(1113).t.pj0XBN), icon: closure_10(analyticsLocations(1188).NitroWheel, obj4), variant: "active", onPress: callback, size: "md" };
-  const Button = tmp2(5722).Button;
+  const Button = tmp2(5725).Button;
   intl = tmp2(1113).intl;
   obj4 = { style: tmp.nitroWheelIcon };
   items3[1] = closure_10(Button, obj3);

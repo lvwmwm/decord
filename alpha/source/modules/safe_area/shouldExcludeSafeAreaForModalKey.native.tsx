@@ -1,15 +1,15 @@
-// Module ID: 19663
-// Function ID: 19664
+// Module ID: 19676
+// Function ID: 19677
 // Name: shouldExcludeSafeAreaForModalKey
-// Dependencies: [1071, 12532, 12291, 8941, 9053, 2]
+// Dependencies: [1071, 12542, 12301, 8949, 9061, 2]
 // Exports: shouldExcludeSafeAreaForModalKey
 
-// Module 19663 (shouldExcludeSafeAreaForModalKey)
+// Module 19676 (shouldExcludeSafeAreaForModalKey)
 import Constants2 from "Constants" /* 1071 */;
-import SharePreparingModalConstants from "SharePreparingModalConstants" /* 8941 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9053 */;
-import CheckpointModalConstants from "CheckpointModalConstants" /* 12532 */;
-import Constants from "Constants" /* 12291 */;
+import SharePreparingModalConstants from "SharePreparingModalConstants" /* 8949 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9061 */;
+import CheckpointModalConstants from "CheckpointModalConstants" /* 12542 */;
+import Constants from "Constants" /* 12301 */;
 import size from "module_2" /* 2 */;
 
 let OAUTH2_AUTHORIZE_MODAL_KEY;

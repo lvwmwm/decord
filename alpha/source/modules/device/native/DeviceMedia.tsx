@@ -1,12 +1,12 @@
-// Module ID: 11401
-// Function ID: 11402
+// Module ID: 11411
+// Function ID: 11412
 // Name: DeviceMedia
-// Dependencies: [1071, 560, 1258, 1265, 11402, 1381, 2]
+// Dependencies: [1071, 560, 1258, 1265, 11412, 1381, 2]
 
-// Module 11401 (DeviceMedia)
+// Module 11411 (DeviceMedia)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import getDeviceMediaPhotosDefault from "getDeviceMediaPhotos" /* 11402 */;
+import getDeviceMediaPhotosDefault from "getDeviceMediaPhotos" /* 11412 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
@@ -17,6 +17,7 @@ let state = module_560.create(() => ({ assets: null, page: 0, hasReachedEnd: fal
 let obj = {
   getNextAssetPage(arg0) {
     let batchSize;
+    let constants;
     let extensions;
     let tmp2;
     dependencyMap = undefined;
@@ -109,12 +110,13 @@ let obj = {
                     obj3.track(constants.MEDIA_PICKER_INFINITE_SCROLL_PAGED, obj2);
                   }
           };
-          lastAssetIndex(11402)(obj2);
+          lastAssetIndex(11412)(obj2);
         }
       }
     }
   },
   refreshAssets(batchSize) {
+    let constants;
     batchSize = batchSize.batchSize;
     let obj = {
       batchSize,

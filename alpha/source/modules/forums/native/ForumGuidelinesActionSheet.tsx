@@ -1,23 +1,23 @@
-// Module ID: 11000
-// Function ID: 11001
+// Module ID: 11010
+// Function ID: 11011
 // Name: ForumGuidelinesActionSheet
-// Dependencies: [32, 19, 17, 8224, 21, 5186, 575, 9044, 1633, 11001, 1381, 11002, 5617, 7568, 5723, 1113, 5225, 5752, 8207, 7596, 6939, 6809, 5708, 9990, 6667, 11000, 2124, 2]
+// Dependencies: [32, 19, 17, 8231, 21, 5189, 575, 9052, 1633, 11011, 1381, 11012, 5620, 7571, 5726, 1113, 5228, 5755, 8214, 7599, 6942, 6812, 5711, 9996, 6670, 11010, 2124, 2]
 // Exports: default, openForumGuidelinesActionSheet
 
-// Module 11000 (ForumGuidelinesActionSheet)
+// Module 11010 (ForumGuidelinesActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import LinkUtils from "LinkUtils" /* 5752 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8207 */;
-import ForumConstants from "ForumConstants" /* 8224 */;
-import ForumGuidelinesManagerDefault from "ForumGuidelinesManager" /* 11002 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import LinkUtils from "LinkUtils" /* 5755 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8214 */;
+import ForumConstants from "ForumConstants" /* 8231 */;
+import ForumGuidelinesManagerDefault from "ForumGuidelinesManager" /* 11012 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -212,7 +212,7 @@ export function openForumGuidelinesActionSheet(arg0) {
   const openLazy = ActionSheetActionCreatorsDefault.openLazy;
   const obj = {};
   ActionSheetActionCreatorsDefault;
-  const tmp2 = asyncRequire(11000, dependencyMap.paths);
+  const tmp2 = asyncRequire(11010, dependencyMap.paths);
   const merged = Object.assign(arg0);
   openLazy(tmp2, closure_6, obj);
 }

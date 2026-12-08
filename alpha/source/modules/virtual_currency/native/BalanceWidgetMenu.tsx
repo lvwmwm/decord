@@ -1,29 +1,29 @@
-// Module ID: 17763
-// Function ID: 17764
+// Module ID: 17777
+// Function ID: 17778
 // Name: BalanceWidgetMenu
-// Dependencies: [19, 17, 1071, 1073, 5032, 6052, 21, 6800, 5708, 1113, 11382, 5019, 1258, 9656, 6055, 17764, 9480, 16924, 7637, 5617, 8281, 5218, 17765, 10384, 5739, 2]
+// Dependencies: [19, 17, 1071, 1073, 5035, 6055, 21, 6803, 5711, 1113, 11392, 5021, 1258, 9664, 6058, 17778, 9488, 16937, 7640, 5620, 8288, 5221, 17779, 10394, 5742, 2]
 // Exports: default, useIsOrbWalletEntryRowShown, useOpenOrbWalletFromYouScreen
 
-// Module 17763 (BalanceWidgetMenu)
+// Module 17777 (BalanceWidgetMenu)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import intl3 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import dismissible_content from "dismissible_content" /* 5019 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5218 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import QuestConstants from "QuestConstants" /* 6052 */;
-import QuestTypes from "QuestTypes" /* 6055 */;
-import TableRow2 from "TableRow" /* 6800 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
-import _mod9480 from "module_9480" /* 9480 */;
-import QuestUtils from "QuestUtils" /* 9656 */;
-import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11382 */;
-import useOrbBalanceEntrypoint from "useOrbBalanceEntrypoint" /* 16924 */;
+import dismissible_content from "dismissible_content" /* 5021 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5221 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import QuestConstants from "QuestConstants" /* 6055 */;
+import QuestTypes from "QuestTypes" /* 6058 */;
+import TableRow2 from "TableRow" /* 6803 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7640 */;
+import _mod9488 from "module_9488" /* 9488 */;
+import QuestUtils from "QuestUtils" /* 9664 */;
+import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11392 */;
+import useOrbBalanceEntrypoint from "useOrbBalanceEntrypoint" /* 16937 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5035 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -86,9 +86,9 @@ function BalanceWidgetMenu(orbWalletEntryRowRef) {
   let tmp7Result;
   let str;
   orbWalletEntryRowRef = orbWalletEntryRowRef.orbWalletEntryRowRef;
-  let obj = str(9480);
+  let obj = str(9488);
   str = obj.useFetchVirtualCurrencyBalance({ disableFetch: true }).balance;
-  let obj2 = str(16924);
+  let obj2 = str(16937);
   const isOrbWalletEntrypointEnabled = obj2.useIsOrbWalletEntrypointEnabled({ location: "MobileBalanceWidgetMenu" });
   let items = [str, isOrbWalletEntrypointEnabled];
   const callback = react.useCallback(() => {
@@ -136,7 +136,7 @@ function BalanceWidgetMenu(orbWalletEntryRowRef) {
     intl2 = intl3.intl;
     let result = openBalanceWidgetActionSheet(isOrbWalletEntrypointEnabled, obj2);
   }, items);
-  str(16924);
+  str(16937);
   if (isOrbWalletEntrypointEnabled) {
     let obj3 = { ref: orbWalletEntryRowRef, collapsable: false, children: null };
     let obj4 = { balance: str, notificationType: tmp6, onPress: callback };
@@ -170,7 +170,7 @@ let result = size.fileFinishedImporting("modules/virtual_currency/native/Balance
 export default function BalanceWidgetMenuWrapper(orbWalletEntryRowRef) {
   let tmp4Result;
   orbWalletEntryRowRef = orbWalletEntryRowRef.orbWalletEntryRowRef;
-  const obj = _mod9480;
+  const obj = _mod9488;
   const balance = obj.useFetchVirtualCurrencyBalance().balance;
   if (null == balance) {
     const intl = tmp(1113).intl;
@@ -179,7 +179,7 @@ export default function BalanceWidgetMenuWrapper(orbWalletEntryRowRef) {
     let result = balance > 0;
     if (!result) {
       const tmpResult = DismissibleContentUnsafeUtils;
-      result = tmpResult.UNSAFE_isDismissibleContentDismissed(tmp(5019).DismissibleContent.VIRTUAL_CURRENCY_MOBILE_ONBOARDING_PILL);
+      result = tmpResult.UNSAFE_isDismissibleContentDismissed(tmp(5021).DismissibleContent.VIRTUAL_CURRENCY_MOBILE_ONBOARDING_PILL);
     }
     if (result) {
       const obj3 = { orbWalletEntryRowRef };
@@ -193,9 +193,9 @@ export default function BalanceWidgetMenuWrapper(orbWalletEntryRowRef) {
 export { OrbsOnboardingMenuDismissibleContent };
 export function useOpenOrbWalletFromYouScreen() {
   let balance;
-  const obj = balance(9480);
+  const obj = balance(9488);
   balance = obj.useFetchVirtualCurrencyBalance({ disableFetch: true }).balance;
-  const obj2 = balance(16924);
+  const obj2 = balance(16937);
   const isOrbWalletEntrypointEnabled = obj2.useIsOrbWalletEntrypointEnabled({ location: "MobileBalanceWidgetMenu" });
   const items = [balance, isOrbWalletEntrypointEnabled];
   const obj3 = {
@@ -252,7 +252,7 @@ export function useOpenOrbWalletFromYouScreen() {
 export function useIsOrbWalletEntryRowShown() {
   const obj = useOrbBalanceEntrypoint;
   let isOrbWalletEntrypointEnabled = obj.useIsOrbWalletEntrypointEnabled({ location: "MobileBalanceWidgetMenu" });
-  const obj2 = _mod9480;
+  const obj2 = _mod9488;
   const balance = obj2.useFetchVirtualCurrencyBalance({ disableFetch: true }).balance;
   if (isOrbWalletEntrypointEnabled) {
     isOrbWalletEntrypointEnabled = null != balance;
@@ -261,7 +261,7 @@ export function useIsOrbWalletEntryRowShown() {
     let result = balance > 0;
     if (!result) {
       const tmpResult = DismissibleContentUnsafeUtils;
-      result = tmpResult.UNSAFE_isDismissibleContentDismissed(tmp(5019).DismissibleContent.VIRTUAL_CURRENCY_MOBILE_ONBOARDING_PILL);
+      result = tmpResult.UNSAFE_isDismissibleContentDismissed(tmp(5021).DismissibleContent.VIRTUAL_CURRENCY_MOBILE_ONBOARDING_PILL);
     }
     isOrbWalletEntrypointEnabled = result;
   }

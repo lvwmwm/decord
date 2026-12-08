@@ -1,9 +1,9 @@
-// Module ID: 11103
-// Function ID: 11104
+// Module ID: 11113
+// Function ID: 11114
 // Name: GIFPickerViewStore
 // Dependencies: [1071, 1234, 1113, 504, 572, 2]
 
-// Module 11103 (GIFPickerViewStore)
+// Module 11113 (GIFPickerViewStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
@@ -109,6 +109,7 @@ let obj = {
     }
   },
   GIF_PICKER_TRENDING_FETCH_SUCCESS: function handleTrendingFetchSuccess(trendingCategories) {
+    let constants;
     let intl;
     let items1;
     trendingCategories = trendingCategories.trendingCategories;

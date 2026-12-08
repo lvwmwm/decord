@@ -6,8 +6,7 @@
 // Module 6951 (react)
 import react from "react" /* 19 */;
 
-const createContext = react.createContext;
-const context = createContext(null);
+const context = react.createContext(null);
 
-export const BottomSheetGestureHandlersContext = context;
-export const BottomSheetDraggableContext = createContext(null);
+export const BottomSheetInternalContext = context;
+export const BottomSheetInternalProvider = context.Provider;

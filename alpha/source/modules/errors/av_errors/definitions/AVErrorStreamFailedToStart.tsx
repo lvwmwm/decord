@@ -1,18 +1,19 @@
-// Module ID: 20840
-// Function ID: 20841
+// Module ID: 20853
+// Function ID: 20854
 // Name: AVErrorStreamFailedToStart
-// Dependencies: [1071, 5594, 20831, 5769, 2]
+// Dependencies: [1071, 5597, 20844, 5772, 2]
 
-// Module 20840 (AVErrorStreamFailedToStart)
+// Module 20853 (AVErrorStreamFailedToStart)
 import Constants from "Constants" /* 1071 */;
-import AVError from "AVError" /* 5594 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5769 */;
-import AVErrorContext from "AVErrorContext" /* 20831 */;
+import AVError from "AVError" /* 5597 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5772 */;
+import AVErrorContext from "AVErrorContext" /* 20844 */;
 import size from "module_2" /* 2 */;
 
 const ApplicationStreamStates = Constants.ApplicationStreamStates;
 let obj = {
   getActiveErrors(activeStreams) {
+    let constants;
     activeStreams = activeStreams.activeStreams;
     const found = activeStreams.filter((state) => state.state === constants.FAILED && null == state.errorCode);
     return found.map((item) => {

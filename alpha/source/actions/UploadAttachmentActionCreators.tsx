@@ -1,9 +1,9 @@
-// Module ID: 9913
-// Function ID: 9914
+// Module ID: 9919
+// Function ID: 9920
 // Name: UploadAttachmentActionCreators
-// Dependencies: [572, 9914, 2]
+// Dependencies: [572, 9920, 2]
 
-// Module 9913 (UploadAttachmentActionCreators)
+// Module 9919 (UploadAttachmentActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
@@ -19,13 +19,13 @@ let obj = {
     ({ files, channelId } = draftType);
     draftType = draftType.draftType;
     const tmp = channelId;
-    if (files.some(channelId(9914).itemNeedsImagePreConversion)) {
+    if (files.some(channelId(9920).itemNeedsImagePreConversion)) {
       function dispatch(files) {
         const obj = DispatcherDefault;
         const obj2 = { type: "UPLOAD_ATTACHMENT_ADD_FILES", channelId, files, draftType };
         obj.dispatch(obj2);
       }
-      const allPromises = Promise.all(files.map(tmp(9914).maybePreConvertImageItem));
+      const allPromises = Promise.all(files.map(tmp(9920).maybePreConvertImageItem));
       allPromises.then(dispatch);
     } else {
       let obj = draftType(572);

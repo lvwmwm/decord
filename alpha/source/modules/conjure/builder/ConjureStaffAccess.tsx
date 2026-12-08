@@ -1,15 +1,15 @@
-// Module ID: 19326
-// Function ID: 19327
+// Module ID: 19339
+// Function ID: 19340
 // Name: ConjureStaffAccess
-// Dependencies: [5116, 5057, 5128, 1389, 1071, 504, 5804, 2]
+// Dependencies: [5119, 5060, 5131, 1389, 1071, 504, 5807, 2]
 // Exports: useConjureStaffAccessTarget
 
-// Module 19326 (ConjureStaffAccess)
+// Module 19339 (ConjureStaffAccess)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
-import GuildChannelStore from "GuildChannelStore" /* 5116 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import RelationshipStore from "RelationshipStore" /* 5128 */;
+import GuildChannelStore from "GuildChannelStore" /* 5119 */;
+import GuildStore from "GuildStore" /* 5060 */;
+import RelationshipStore from "RelationshipStore" /* 5131 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
@@ -24,6 +24,7 @@ export const CONJURE_STAFF_ACCESS_CHANNEL_NAME = "conjuring-help";
 export const CONJURE_STAFF_ACCESS_URL = "https://i.dis.gd/conjuring-access";
 export function useConjureStaffAccessTarget() {
   let channelId;
+  let constants;
   let guildId;
   let obj = get_initialized;
   const items = [UserStore, GuildStore, GuildChannelStore, RelationshipStore];

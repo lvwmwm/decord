@@ -1,27 +1,27 @@
-// Module ID: 11059
-// Function ID: 11060
+// Module ID: 11069
+// Function ID: 11070
 // Name: PremiumFeatureUpsell
-// Dependencies: [19, 17, 5396, 1391, 1071, 5989, 21, 9959, 2179, 1113, 5186, 575, 9920, 10022, 1258, 9956, 10003, 1188, 11060, 10005, 5708, 8688, 5735, 1091, 5719, 5725, 7610, 11061, 8846, 1658, 8685, 2]
+// Dependencies: [19, 17, 5399, 1391, 1071, 5992, 21, 9965, 2179, 1113, 5189, 575, 9926, 10028, 10074, 1258, 9962, 10009, 1188, 11070, 10011, 5711, 8696, 5738, 1091, 5722, 5728, 7613, 11071, 8854, 1658, 8693, 2]
 // Exports: default
 
-// Module 11059 (PremiumFeatureUpsell)
+// Module 11069 (PremiumFeatureUpsell)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PremiumUtils from "PremiumUtils" /* 2179 */;
-import spring_spring from "spring/spring" /* 5719 */;
-import springPresets from "springPresets" /* 5725 */;
-import LinearGradientDefault from "LinearGradient" /* 5735 */;
-import ColorConstants from "ColorConstants" /* 5989 */;
-import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 9956 */;
-import EntitlementFeatureNames from "EntitlementFeatureNames" /* 9959 */;
+import spring_spring from "spring/spring" /* 5722 */;
+import springPresets from "springPresets" /* 5728 */;
+import LinearGradientDefault from "LinearGradient" /* 5738 */;
+import ColorConstants from "ColorConstants" /* 5992 */;
+import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 9962 */;
+import EntitlementFeatureNames from "EntitlementFeatureNames" /* 9965 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5399 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -42,9 +42,10 @@ function PremiumFeatureUpsellPill(featureName) {
   let formatResult;
   let items1;
   let items2;
+  let obj7;
   let showShadow;
   let stringResult;
-  let tmpResult3;
+  let tmpResult5;
   featureName = featureName.featureName;
   ({ analyticsLocation: importDefault, showShadow } = featureName);
   if (showShadow === undefined) {
@@ -66,7 +67,9 @@ function PremiumFeatureUpsellPill(featureName) {
   let obj2 = featureName(useTier0UpsellContent[13]);
   const result = obj2.isExpressionPickerUpsellFeature(featureName);
   let c4 = result;
-  const tmp8 = useTier0UpsellContent ? closure_8.TIER_0 : closure_8.TIER_2;
+  const tmp7 = useTier0UpsellContent && featureName === tmp(tmp2[7]).EntitlementFeatureNames.INCREASED_FILE_UPLOAD_SIZE;
+  let tmpResult = tmp(tmp2[14]);
+  const tmp10 = useTier0UpsellContent ? tmp9.TIER_0 : tmp9.TIER_2;
   const fn = () => {
     let tmp3 = featureName === EntitlementFeatureNames.EntitlementFeatureNames.STICKERS_EVERYWHERE;
     const tmp = featureName;
@@ -80,8 +83,9 @@ function PremiumFeatureUpsellPill(featureName) {
     }
     openPremiumUpsellActionSheetDefault(tmp);
   };
-  let tmpResult = tmp(tmp2[8]);
-  const premiumTypeDisplayName = tmpResult.getPremiumTypeDisplayName(tmp8);
+  const isEclairRaisedForViewer = tmpResult.useIsEclairRaisedForViewer("PremiumFeatureUpsell", { showEclairUploadLimit: tmp7 });
+  const tmpResult4 = tmp(tmp2[8]);
+  const premiumTypeDisplayName = tmpResult4.getPremiumTypeDisplayName(tmp10);
   if (tmp(tmp2[7]).EntitlementFeatureNames.SOUNDBOARD_EVERYWHERE === featureName) {
     const intl5 = tmp(tmp2[9]).intl;
     const obj3 = { nitroTierName: premiumTypeDisplayName, onClick: fn };
@@ -97,57 +101,58 @@ function PremiumFeatureUpsellPill(featureName) {
   } else if (tmp(tmp2[7]).EntitlementFeatureNames.INCREASED_FILE_UPLOAD_SIZE === featureName) {
     const intl2 = tmp(tmp2[9]).intl;
     const format = intl2.format;
-    const obj6 = { maxFileSize: tmpResult3.getMaxFileSizeForPremiumType(tmp8), nitroTierName: premiumTypeDisplayName, onClick: fn };
+    const obj6 = { maxFileSize: tmpResult5.getMaxFileSizeForPremiumType(tmp10, obj7), nitroTierName: premiumTypeDisplayName, onClick: fn };
     const zzyLEK = tmp(tmp2[9]).t.zzyLEK;
-    tmpResult3 = tmp(tmp2[8]);
+    obj7 = { isEclairUploadLimitRaised: isEclairRaisedForViewer };
+    tmpResult5 = tmp(tmp2[8]);
     formatResult = format(zzyLEK, obj6);
   } else if (tmp(tmp2[7]).EntitlementFeatureNames.STREAM_HIGH_QUALITY === featureName) {
     const intl = tmp(tmp2[9]).intl;
-    const obj7 = { nitroTierName: premiumTypeDisplayName, onClick: fn };
-    formatResult = intl.format(tmp(tmp2[9]).t.lyxfbj, obj7);
+    const obj8 = { nitroTierName: premiumTypeDisplayName, onClick: fn };
+    formatResult = intl.format(tmp(tmp2[9]).t.lyxfbj, obj8);
   } else if (tmp(tmp2[7]).EntitlementFeatureNames.APP_ICONS === featureName) {
     const intl7 = tmp(tmp2[9]).intl;
-    const obj8 = { onClick: fn };
-    formatResult = intl7.format(tmp(tmp2[9]).t.x2dQxN, obj8);
+    const obj9 = { onClick: fn };
+    formatResult = intl7.format(tmp(tmp2[9]).t.x2dQxN, obj9);
   }
-  const tmp12 = require("usePremiumFeatureUpsellGetNitro");
-  const tmpResult4 = tmp(tmp2[13]);
-  const tmp12Result = tmp12(useTier0UpsellContent, onViewAllPerks, tmpResult4.getAnalyticsPage(featureName));
-  loading = tmp12Result.loading;
+  const tmp14 = require("usePremiumFeatureUpsellGetNitro");
+  const tmpResult6 = tmp(tmp2[13]);
+  const tmp14Result = tmp14(useTier0UpsellContent, onViewAllPerks, tmpResult6.getAnalyticsPage(featureName));
+  loading = tmp14Result.loading;
   let items = [tmp5.container, , ];
-  const onPress = tmp12Result.onPress;
-  const tmp11 = importDefault;
+  const onPress = tmp14Result.onPress;
+  const tmp13 = importDefault;
   if (showShadow) {
     showShadow = tmp5.containerShadow;
   }
-  const obj9 = { style: items, children: items2 };
+  const obj10 = { style: items, children: items2 };
   items[1] = showShadow;
   items[2] = style;
-  let tmp17Result = !result;
-  const obj10 = { style: tmp5.labelContainer, children: items1 };
-  if (tmp17Result) {
-    const obj11 = { source: tmp11(useTier0UpsellContent ? tmp2[18] : tmp2[19]), style: tmp5.nitroWheel, disableColor: true };
-    const Icon = tmp(tmp2[17]).Icon;
-    tmp17Result = closure_12(Icon, obj11);
+  let tmp19Result = !result;
+  const obj11 = { style: tmp5.labelContainer, children: items1 };
+  if (tmp19Result) {
+    const obj12 = { source: tmp13(useTier0UpsellContent ? tmp2[19] : tmp2[20]), style: tmp5.nitroWheel, disableColor: true };
+    const Icon = tmp(tmp2[18]).Icon;
+    tmp19Result = closure_12(Icon, obj12);
   }
-  items1 = [tmp17Result, ];
-  const obj12 = { style: tmp5.text, variant: "body-sm/medium", children: formatResult };
-  items1[1] = closure_12(tmp(tmp2[20]).Text, obj12);
-  items2 = [closure_13(loading, obj10), ];
-  const obj13 = {
+  items1 = [tmp19Result, ];
+  const obj13 = { style: tmp5.text, variant: "body-sm/medium", children: formatResult };
+  items1[1] = closure_12(tmp(tmp2[21]).Text, obj13);
+  items2 = [closure_13(loading, obj11), ];
+  const obj14 = {
     disabled: loading,
     shrink: true,
     style: tmp5.button,
-    size: tmp(tmp2[17]).ButtonSizes.XSMALL,
+    size: tmp(tmp2[18]).ButtonSizes.XSMALL,
     onPress,
     text: stringResult,
-    color: tmp(tmp2[17]).ButtonColors.GREEN,
+    color: tmp(tmp2[18]).ButtonColors.GREEN,
     renderIcon() {
       let items;
       let tmpResult;
       if (c4) {
         const obj2 = { size: "xxs", color: nativeDefault.colors.WHITE, style: items };
-        const NitroWheelIcon = tmp2(8688).NitroWheelIcon;
+        const NitroWheelIcon = tmp2(8696).NitroWheelIcon;
         items = [closure_3.nitroWheelIcon, loading && closure_3.nitroWheelDisabled];
         tmpResult = tmp(NitroWheelIcon, obj2);
       } else {
@@ -169,18 +174,18 @@ function PremiumFeatureUpsellPill(featureName) {
       return authStore2(tmp2, obj);
     }
   };
-  const ShinyButton = tmp(tmp2[17]).ShinyButton;
+  const ShinyButton = tmp(tmp2[18]).ShinyButton;
   const intl6 = tmp(tmp2[9]).intl;
   const string = intl6.string;
   const t = tmp(tmp2[9]).t;
-  const tmp18 = closure_12;
+  const tmp20 = closure_12;
   if (useTier0UpsellContent) {
     stringResult = string(t.cM8bbx);
   } else {
     stringResult = string(t["8x0jKT"]);
   }
-  items2[1] = tmp18(ShinyButton, obj13);
-  return closure_13(loading, obj9);
+  items2[1] = tmp20(ShinyButton, obj14);
+  return closure_13(loading, obj10);
 }
 ({ StyleSheet: closure_4, View: hasOwnProperty } = react_native);
 ({ PremiumSubscriptionSKUs: metroImportDefault, PremiumTypes: metroImportAll, PremiumUpsellTypes: c9 } = PremiumConstants);
@@ -243,17 +248,17 @@ export default function PremiumFeatureUpsell(shouldShow) {
   let analyticsLocations;
   let _location;
   const ref = _location.useRef(false);
-  analyticsLocations = ref(analyticsLocations[26])().analyticsLocations;
-  let obj = merged(analyticsLocations[27]);
+  analyticsLocations = ref(analyticsLocations[27])().analyticsLocations;
+  let obj = merged(analyticsLocations[28]);
   _location = obj.useAnalyticsContext().location;
-  const tmp3 = ref(analyticsLocations[28])(shouldShow);
+  const tmp3 = ref(analyticsLocations[29])(shouldShow);
   let closure_4 = tmp3;
   const items = [ref, _location, analyticsLocations, tmp3, merged.featureName];
   const callback = _location.useCallback((arg0, style) => {
     let obj2;
     const obj = { style, children: closure_1_12(PremiumFeatureUpsellPill, obj2) };
     obj2 = {};
-    const View = ref(analyticsLocations[29]).View;
+    const View = ref(analyticsLocations[30]).View;
     merged = Object.assign(arg0);
     return closure_1_12(View, obj);
   }, []);
@@ -297,7 +302,7 @@ export default function PremiumFeatureUpsell(shouldShow) {
   }, items);
   let tmp8;
   const tmp6 = closure_12;
-  const tmp7 = ref(analyticsLocations[30]);
+  const tmp7 = ref(analyticsLocations[31]);
   if (tmp3) {
     tmp8 = merged;
   }

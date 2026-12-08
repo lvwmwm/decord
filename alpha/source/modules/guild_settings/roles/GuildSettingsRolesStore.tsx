@@ -1,26 +1,26 @@
-// Module ID: 20559
-// Function ID: 20560
+// Module ID: 20572
+// Function ID: 20573
 // Name: GuildSettingsRolesStore
-// Dependencies: [5050, 20560, 5093, 5092, 9176, 20554, 1071, 20561, 13315, 6677, 1257, 1083, 5123, 1089, 5095, 12, 504, 572, 2]
+// Dependencies: [5053, 20573, 5096, 5095, 9184, 20567, 1071, 20574, 13325, 6680, 1257, 1083, 5126, 1089, 5098, 12, 504, 572, 2]
 
-// Module 20559 (GuildSettingsRolesStore)
+// Module 20572 (GuildSettingsRolesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import PlainRecord from "PlainRecord" /* 5050 */;
-import GuildRoleRecord from "GuildRoleRecord" /* 5093 */;
-import EnhancedRoleColorUtils from "EnhancedRoleColorUtils" /* 5095 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5123 */;
-import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6677 */;
-import DragAndDropUtilsDefault from "DragAndDropUtils" /* 13315 */;
-import GuildSettingsConstants from "GuildSettingsConstants" /* 20554 */;
-import GuildRoleConnectionsConfigurationStore from "GuildRoleConnectionsConfigurationStore" /* 20560 */;
-import GuildRoleStore from "GuildRoleStore" /* 5092 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9176 */;
+import PlainRecord from "PlainRecord" /* 5053 */;
+import GuildRoleRecord from "GuildRoleRecord" /* 5096 */;
+import EnhancedRoleColorUtils from "EnhancedRoleColorUtils" /* 5098 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5126 */;
+import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6680 */;
+import DragAndDropUtilsDefault from "DragAndDropUtils" /* 13325 */;
+import GuildSettingsConstants from "GuildSettingsConstants" /* 20567 */;
+import GuildRoleConnectionsConfigurationStore from "GuildRoleConnectionsConfigurationStore" /* 20573 */;
+import GuildRoleStore from "GuildRoleStore" /* 5095 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9184 */;
 import Constants from "Constants" /* 1071 */;
-import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20561 */;
+import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20574 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 
@@ -868,13 +868,13 @@ let obj2 = {
     let id;
     let role;
     let roles;
-    const f122115 = (item) => map1.get(item);
-    const f122116 = (item, index) => {
+    const f122228 = (item) => map1.get(item);
+    const f122229 = (item, index) => {
       if (!set1.has(index)) {
         found1.push(item);
       }
     };
-    const f122117 = (item, index) => {
+    const f122230 = (item, index) => {
       const obj = { position: length - 1 - index };
       const merged = Object.assign(item);
       return obj;
@@ -885,22 +885,22 @@ let obj2 = {
       return items;
     }));
     let result = map.set(role.id, role);
-    const mapped = roles.map(f122115);
+    const mapped = roles.map(f122228);
     const found = mapped.filter(id(1257).isNotNullish);
     set = new Set(roles);
-    const item = map.forEach(f122116);
-    items = found.map(f122117);
+    const item = map.forEach(f122229);
+    items = found.map(f122230);
     map1 = new Map(items2.map((id) => {
       items = [id.id, id];
       return items;
     }));
     const result1 = map1.set(role.id, role);
-    const mapped1 = roles.map(f122115);
+    const mapped1 = roles.map(f122228);
     const found1 = mapped1.filter(id(1257).isNotNullish);
     const set1 = new Set(roles);
-    const item1 = map1.forEach(f122116);
+    const item1 = map1.forEach(f122229);
     const length = found1.length;
-    items2 = found1.map(f122117);
+    items2 = found1.map(f122230);
     id = undefined;
     if (user != null) {
       id = user.id;

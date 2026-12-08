@@ -1,34 +1,34 @@
-// Module ID: 14190
-// Function ID: 14191
+// Module ID: 14198
+// Function ID: 14199
 // Name: UserTile
-// Dependencies: [32, 19, 17, 5395, 14191, 502, 5035, 2136, 1071, 5394, 5398, 21, 5186, 575, 5183, 504, 8817, 1188, 12394, 5708, 1113, 14177, 14179, 14216, 14217, 14218, 14219, 9242, 7740, 11590, 14220, 10824, 14167, 6967, 14221, 2]
+// Dependencies: [32, 19, 17, 5398, 14199, 502, 5038, 2136, 1071, 5397, 5401, 21, 5189, 575, 5186, 504, 8825, 1188, 12404, 5711, 1113, 14185, 14187, 14224, 14225, 14226, 14227, 9250, 7744, 11599, 14228, 10834, 14175, 6970, 14229, 2]
 // Exports: default
 
-// Module 14190 (UserTile)
+// Module 14198 (UserTile)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import CallConstants from "CallConstants" /* 5394 */;
-import Constants2 from "Constants" /* 5398 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12394 */;
-import VoiceChannelEffectsStore2 from "VoiceChannelEffectsStore" /* 14191 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14216 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 14217 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 14218 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 14219 */;
-import mediaEngineContextFromParticipantTypeDefault from "mediaEngineContextFromParticipantType" /* 14220 */;
+import CallConstants from "CallConstants" /* 5397 */;
+import Constants2 from "Constants" /* 5401 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12404 */;
+import VoiceChannelEffectsStore2 from "VoiceChannelEffectsStore" /* 14199 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14224 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 14225 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 14226 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 14227 */;
+import mediaEngineContextFromParticipantTypeDefault from "mediaEngineContextFromParticipantType" /* 14228 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import SoundboardStore from "SoundboardStore" /* 5395 */;
+import SoundboardStore from "SoundboardStore" /* 5398 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
-import ColorUtils_mod from "ColorUtils" /* 5183 */;
+import createStyles_mod from "createStyles" /* 5189 */;
+import ColorUtils_mod from "ColorUtils" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

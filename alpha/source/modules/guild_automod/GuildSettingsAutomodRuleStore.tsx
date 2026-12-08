@@ -1,13 +1,13 @@
-// Module ID: 20393
-// Function ID: 20394
+// Module ID: 20406
+// Function ID: 20407
 // Name: GuildSettingsAutomodRuleStore
-// Dependencies: [5, 1071, 1113, 1260, 12, 1257, 1265, 20394, 20399, 20395, 8353, 20392, 12440, 5861, 5101, 2]
+// Dependencies: [5, 1071, 1113, 1260, 12, 1257, 1265, 20407, 20412, 20408, 8360, 20405, 12450, 5864, 5104, 2]
 // Exports: useAutomodEditingRuleActions, useAutomodEditingRuleState
 
-// Module 20393 (GuildSettingsAutomodRuleStore)
+// Module 20406 (GuildSettingsAutomodRuleStore)
 import Constants from "Constants" /* 1071 */;
 import react_native from "react-native" /* 1265 */;
-import _slicedToArray from "_slicedToArray" /* 5101 */;
+import _slicedToArray from "_slicedToArray" /* 5104 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import module_1260 from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
@@ -17,6 +17,7 @@ let c10, c9, closure_7, errors;
 const AbortCodes = Constants.AbortCodes;
 let closure_5 = Object.freeze({ editingRule: null, hasChanges: false, isLoading: false, errorMessage: null });
 let closure_6 = module_1260.createWithEqualityFn((arg0, arg1) => {
+  let constants;
   let closure_0 = arg0;
   let closure_1 = arg1;
   let obj = {

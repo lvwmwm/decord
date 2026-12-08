@@ -1,17 +1,17 @@
-// Module ID: 19958
-// Function ID: 19959
+// Module ID: 19971
+// Function ID: 19972
 // Name: VoicePanelNoVideoParticipantsCard
-// Dependencies: [19, 17, 21, 5186, 575, 11584, 5751, 6654, 5708, 1113, 2]
+// Dependencies: [19, 17, 21, 5189, 575, 11593, 5754, 6657, 5711, 1113, 2]
 
-// Module 19958 (VoicePanelNoVideoParticipantsCard)
+// Module 19971 (VoicePanelNoVideoParticipantsCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5751 */;
-import NativeViewDefault from "NativeView" /* 6654 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11584 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5754 */;
+import NativeViewDefault from "NativeView" /* 6657 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11593 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -45,13 +45,13 @@ const memoResult = react.memo(function VoicePanelNoVideoParticipantsCard() {
   let obj = { style: tmp.container, children: items1 };
   const obj2 = { style: tmp.label, variant: "body-md/semibold", color: "text-overlay-light", children: intl.string(channelId(1113).t["8eBJ73"]) };
   const tmp3 = NativeViewDefault;
-  const Text = channelId(5708).Text;
+  const Text = channelId(5711).Text;
   intl = channelId(1113).intl;
   items1 = [closure_5(Text, obj2), ];
   const obj3 = { style: tmp.button, onPress: callback, accessibilityRole: "button", accessibilityLabel: intl2.string(channelId(1113).t.kLQySL), children: closure_5(Text2, obj4) };
   intl2 = channelId(1113).intl;
   obj4 = { variant: "body-sm/semibold", style: tmp.buttonText, children: intl3.string(channelId(1113).t.kLQySL) };
-  Text2 = channelId(5708).Text;
+  Text2 = channelId(5711).Text;
   intl3 = channelId(1113).intl;
   items1[1] = closure_5(Pressable, obj3);
   return closure_6(tmp3, obj);

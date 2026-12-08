@@ -1,11 +1,11 @@
-// Module ID: 20731
-// Function ID: 20732
+// Module ID: 20744
+// Function ID: 20745
 // Name: FormStyles
-// Dependencies: [5186, 575, 2]
+// Dependencies: [5189, 575, 2]
 
-// Module 20731 (FormStyles)
+// Module 20744 (FormStyles)
 import nativeDefault from "native" /* 575 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 const obj = { container: { paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_24, gap: nativeDefault.space.PX_24 } };

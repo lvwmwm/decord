@@ -1,25 +1,25 @@
-// Module ID: 9665
-// Function ID: 9666
+// Module ID: 9672
+// Function ID: 9673
 // Name: captureAdUserAction
-// Dependencies: [5, 9626, 1071, 6059, 9666, 9671, 9677, 9764, 1258, 1271, 1381, 9683, 9765, 9678, 9634, 9766, 2]
+// Dependencies: [5, 9634, 1071, 6062, 9673, 9678, 9684, 9771, 1258, 1271, 1381, 9690, 9772, 9685, 9642, 9773, 2]
 // Exports: captureAdUserAction
 
-// Module 9665 (captureAdUserAction)
+// Module 9672 (captureAdUserAction)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AdCreativeType from "AdCreativeType" /* 6059 */;
-import getQuestLogger from "getQuestLogger" /* 9634 */;
-import AnalyticsActions from "AnalyticsActions" /* 9666 */;
-import QuestDataUtils from "QuestDataUtils" /* 9671 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9677 */;
-import AdDataUtils from "AdDataUtils" /* 9678 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 9683 */;
-import QuestHomeSearchSession from "QuestHomeSearchSession" /* 9764 */;
-import BrandSafetyContext from "BrandSafetyContext" /* 9765 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9766 */;
+import AdCreativeType from "AdCreativeType" /* 6062 */;
+import getQuestLogger from "getQuestLogger" /* 9642 */;
+import AnalyticsActions from "AnalyticsActions" /* 9673 */;
+import QuestDataUtils from "QuestDataUtils" /* 9678 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9684 */;
+import AdDataUtils from "AdDataUtils" /* 9685 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 9690 */;
+import QuestHomeSearchSession from "QuestHomeSearchSession" /* 9771 */;
+import BrandSafetyContext from "BrandSafetyContext" /* 9772 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9773 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import QuestStore from "QuestStore" /* 9626 */;
+import QuestStore from "QuestStore" /* 9634 */;
 import size from "module_2" /* 2 */;
 
 let c2, c5, c7, c8, click_id;
@@ -162,6 +162,7 @@ let obj = function _emitClickEventWithCreative() {
   return obj(...arguments);
 };
 obj = function _handleClickInternalAction() {
+  let constants;
   obj = _asyncToGenerator(async (arg0) => {
     const adCreativeType = arg0;
     let c4 = 0;
@@ -471,6 +472,7 @@ const AnalyticEvents = Constants.AnalyticEvents;
 const result = size.fileFinishedImporting("modules/ads/analytics/captureAdUserAction.tsx");
 
 export function captureAdUserAction(type) {
+  let constants;
   function handleEndContentLoadAction(adCreativeType) {
     let adMetadataSealed;
     let adTrafficMetadataSealed;

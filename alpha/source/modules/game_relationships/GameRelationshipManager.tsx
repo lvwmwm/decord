@@ -1,12 +1,12 @@
-// Module ID: 16399
-// Function ID: 16400
+// Module ID: 16412
+// Function ID: 16413
 // Name: GameRelationshipManager
-// Dependencies: [9746, 1071, 2126, 572, 7611, 2]
+// Dependencies: [9753, 1071, 2126, 572, 7614, 2]
 
-// Module 16399 (GameRelationshipManager)
+// Module 16412 (GameRelationshipManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 9746 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 9753 */;
 import LifecycleManager from "LifecycleManager" /* 2126 */;
 import size from "module_2" /* 2 */;
 
@@ -15,6 +15,7 @@ let gameRelationships, set;
 const RelationshipTypes = Constants.RelationshipTypes;
 class GameRelationshipManager extends LifecycleManager {
   constructor() {
+    let constants;
     const applyArgumentsResult = HermesBuiltin.applyArguments(this, new.target);
     applyArgumentsResult.handlePostConnectionOpen = function handlePostConnectionOpen() {
       gameRelationships = gameRelationships.getGameRelationships();

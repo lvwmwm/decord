@@ -1,15 +1,15 @@
-// Module ID: 19624
-// Function ID: 19625
+// Module ID: 19637
+// Function ID: 19638
 // Name: ChannelSettingsPermissionsOverrideCheckbox
-// Dependencies: [19, 17, 21, 575, 5186, 5123, 1113, 11660, 8747, 19625, 5248, 2]
+// Dependencies: [19, 17, 21, 575, 5189, 5126, 1113, 11669, 8755, 19638, 5251, 2]
 
-// Module 19624 (ChannelSettingsPermissionsOverrideCheckbox)
+// Module 19637 (ChannelSettingsPermissionsOverrideCheckbox)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import PermissionUtils from "PermissionUtils" /* 5123 */;
+import PermissionUtils from "PermissionUtils" /* 5126 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let c3;

@@ -1,23 +1,23 @@
-// Module ID: 9660
-// Function ID: 9661
+// Module ID: 9668
+// Function ID: 9669
 // Name: AdDeliveryStore
-// Dependencies: [717, 1088, 9643, 559, 6059, 6058, 9635, 504, 572, 2]
+// Dependencies: [717, 1088, 9651, 559, 6062, 6061, 9643, 504, 572, 2]
 
-// Module 9660 (AdDeliveryStore)
+// Module 9668 (AdDeliveryStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import AdPlacement from "AdPlacement" /* 6058 */;
-import QuestServerUtils from "QuestServerUtils" /* 9635 */;
-import AdDecisionUtils from "AdDecisionUtils" /* 9643 */;
+import AdPlacement from "AdPlacement" /* 6061 */;
+import QuestServerUtils from "QuestServerUtils" /* 9643 */;
+import AdDecisionUtils from "AdDecisionUtils" /* 9651 */;
 import _toArray from "_toArray" /* 717 */;
 import size from "module_2" /* 2 */;
 
 let set2;
 
 let tmp;
-const AdCreativeType = tmp(6059);
+const AdCreativeType = tmp(6062);
 function updateQuestSeriesRewardUserStatus(fn, fn2) {
   let obj3;
   let obj4;
@@ -280,7 +280,7 @@ let obj = {
     map1 = map;
     set = map.set;
     if (refetchOnFocus) {
-      items = [];
+      items = closure_10;
     } else {
       const obj = { creative: null, fetchedAt, ttlMillis: obj2.resolveResponseTtl(responseTtlSeconds) };
       items = [obj];

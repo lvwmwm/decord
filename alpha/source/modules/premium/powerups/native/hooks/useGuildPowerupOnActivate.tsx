@@ -1,15 +1,15 @@
-// Module ID: 13451
-// Function ID: 13452
+// Module ID: 13461
+// Function ID: 13462
 // Name: useGuildPowerupOnActivate
-// Dependencies: [19, 5057, 8447, 8457, 13452, 504, 13453, 7610, 13454, 8446, 5617, 13429, 6039, 13455, 5755, 10178, 2]
+// Dependencies: [19, 5060, 8454, 8464, 13462, 504, 13463, 7613, 13464, 8453, 5620, 13439, 6042, 13465, 5758, 10188, 2]
 // Exports: default
 
-// Module 13451 (useGuildPowerupOnActivate)
-import GuildBoostingUtils from "GuildBoostingUtils" /* 8446 */;
+// Module 13461 (useGuildPowerupOnActivate)
+import GuildBoostingUtils from "GuildBoostingUtils" /* 8453 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8447 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8457 */;
+import GuildStore from "GuildStore" /* 5060 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8454 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8464 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -18,7 +18,7 @@ let _require, closure_4, importDefault;
 let metroImportDefault;
 let metroRequire;
 let tmp;
-const BoostingActionCreators = tmp(6039);
+const BoostingActionCreators = tmp(6042);
 ({ BoostPurchaseIntent: metroRequire, GuildPowerupType: metroImportDefault } = GuildPowerupsConstants);
 let result = size.fileFinishedImporting("modules/premium/powerups/native/hooks/useGuildPowerupOnActivate.tsx");
 

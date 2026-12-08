@@ -1,270 +1,196 @@
 // Module ID: 10205
 // Function ID: 10206
-// Dependencies: [5, 32, 19, 21, 10190, 10202]
-// Exports: useIAPContext, withIAPContext
+// Dependencies: [17, 10206]
+// Exports: getAndroidModuleType, getIosModule, getNativeModule, isIosStorekit2, setAndroidNativeModule, setIosNativeModule, storekit1Mode, storekit2Mode, storekitHybridMode
 
 // Module 10205
-import Fragment from "Fragment" /* 21 */;
-import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import _slicedToArray from "_slicedToArray" /* 32 */;
-import react_mod from "react" /* 19 */;
+import _createClass from "_createClass" /* 10206 */;
+import react_native from "react-native" /* 17 */;
 
-let c1, c2, c3, redux, setConnected;
-
-let closure_4;
-let hasOwnProperty;
-let metroImportDefault;
-let metroRequire;
-let react = react_mod;
-({ useContext: closure_4, useEffect: hasOwnProperty, useMemo: metroRequire, useState: metroImportDefault } = react);
-react = react_mod;
-const jsx = Fragment.jsx;
-const context = react.createContext(null);
-
-export function useIAPContext() {
-  const tmp = React3(closure_9);
-  if (tmp) {
-    return tmp;
-  } else {
-    const _Error = Error;
-    const self = this;
-    const self2 = this;
-    const error = new Error("You need wrap your app with withIAPContext HOC");
-    throw error;
+let NativeModules;
+let Platform;
+let RNIapModule;
+let c3;
+({ NativeModules, Platform } = react_native);
+let RNIapIos = NativeModules.RNIapIos;
+({ RNIapIosSk2: c3, RNIapModule } = NativeModules);
+const RNIapAmazonModule = NativeModules.RNIapAmazonModule;
+let c6 = false;
+function checkNativeAndroidAvailable() {
+  const tmp = RNIapModule;
+  if (!tmp) {
+    const tmp2 = RNIapAmazonModule;
+    if (!tmp2) {
+      const _Error = Error;
+      const self = this;
+      const self2 = this;
+      const error = new Error(_createClass.ErrorCode.E_IAP_NOT_AVAILABLE);
+      throw error;
+    }
   }
 }
-export function withIAPContext(arg0) {
-  let closure_0 = arg0;
-  return function WrapperComponent(arg0) {
-    let closure_15;
-    let closure_19;
-    let first;
-    let first1;
-    let first2;
-    let first3;
-    let first4;
-    let first7;
-    let first9;
-    let tmp11;
-    let tmp14;
-    let tmp3;
-    let tmp6;
-    [first, tmp3] = metroImportDefault(false);
-    let closure_1 = tmp3;
-    [first1, tmp6] = metroImportDefault([]);
-    let closure_3 = tmp6;
-    [first2, hasOwnProperty] = metroImportDefault([]);
-    [first3, tmp11] = metroImportDefault([]);
-    metroImportDefault = tmp11;
-    [first4, tmp14] = metroImportDefault([]);
-    redux = tmp14;
-    const tmp15 = _slicedToArray(metroImportDefault([]), 2);
-    const first5 = tmp15[0];
-    let closure_11 = tmp17;
-    const tmp18 = _slicedToArray(metroImportDefault(), 2);
-    const first6 = tmp18[0];
-    let closure_13 = tmp20;
-    [first7, closure_15] = metroImportDefault();
-    const tmp23 = _slicedToArray(metroImportDefault(), 2);
-    const first8 = tmp23[0];
-    let closure_17 = tmp25;
-    [first9, closure_19] = metroImportDefault();
-    let items = [first, first1, first3, first2, first4, first5, first6, first7, first8, first9, tmp3, tmp6, tmp11, tmp14, tmp15[1], tmp18[1], tmp23[1]];
-    const tmp28 = metroRequire(() => ({ connected, products: first1, subscriptions: first3, promotedProductsIOS: first2, purchaseHistory: first4, availablePurchases: first5, currentPurchase: first6, currentTransaction: first7, currentPurchaseError: first8, initConnectionError: first9, setConnected, setProducts, setSubscriptions, setPurchaseHistory, setAvailablePurchases, setCurrentPurchase, setCurrentPurchaseError }), items);
-    hasOwnProperty(() => {
-      const obj = closure_2_0(closure_2_1[4]);
-      const connection = obj.initConnection();
-      const nextPromise = connection.then((result) => {
-        closure_1_19(undefined);
-        setConnected(result);
-      });
-      nextPromise.catch(closure_19);
-    }, []);
-    let items1 = [first];
-    hasOwnProperty(() => {
-      if (closure_0) {
-        let tmp = first;
-        const tmp2 = setConnected;
-        const tmp3 = first(setConnected[5]);
-        let tmp4 = first1;
-        const purchaseUpdatedListener = tmp3.purchaseUpdatedListener;
-        first1(function*(arg0, value) {
-          closure_0 = arg0;
-          if (c1 === 2) {
-            c1 = 3;
-            throw new TypeError("Generator functions may not be called on executing generators");
-          } else if (tmp2 === 3) {
-            if (arg0 === 1) {
-              throw value;
-            } else if (arg0 === 2) {
-              const obj2 = { value, done: true };
-              return obj2;
-            } else {
-              return { value: "JSON", done: null };
-            }
-          } else {
-            try {
-              c1 = 2;
-              if (arg0 === 1) {
-                c1 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c1 = 3;
-                const obj = { value, done: true };
-                return obj;
-              } else {
-                closure_1_17(undefined);
-                closure_1_13(closure_0);
-                c1 = 3;
-                return { value: "JSON", done: null };
-              }
-            } catch (tmp8) {
-              c1 = 3;
-              throw tmp8;
-            }
-          }
-        });
-        purchaseUpdatedListener(function(arg0) {
-          return closure_0(...arguments);
-        });
-        const transactionListener = first(setConnected[5]).transactionListener;
-        const tmp5 = first(setConnected[5]);
-        closure_0 = first1(function*(arg0, value) {
-          closure_0 = arg0;
-          if (c1 === 2) {
-            c1 = 3;
-            throw new TypeError("Generator functions may not be called on executing generators");
-          } else if (tmp2 === 3) {
-            if (arg0 === 1) {
-              throw value;
-            } else if (arg0 === 2) {
-              const obj2 = { value, done: true };
-              return obj2;
-            } else {
-              return { value: "JSON", done: null };
-            }
-          } else {
-            try {
-              c1 = 2;
-              if (arg0 === 1) {
-                c1 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c1 = 3;
-                const obj = { value, done: true };
-                return obj;
-              } else {
-                let error;
-                const tmp4 = closure_1_17;
-                if (closure_0 != null) {
-                  error = tmp3.error;
-                }
-                tmp4(error);
-                let transaction;
-                const tmp8 = closure_1_15;
-                if (closure_0 != null) {
-                  transaction = tmp3.transaction;
-                }
-                tmp8(transaction);
-                c1 = 3;
-                return { value: "JSON", done: null };
-              }
-            } catch (tmp11) {
-              c1 = 3;
-              throw tmp11;
-            }
-          }
-        });
-        setConnected = transactionListener(function(arg0) {
-          return closure_0(...arguments);
-        });
-        let obj = first(setConnected[5]);
-        let closure_2 = obj.purchaseErrorListener((arg0) => {
-          setCurrentPurchase(undefined);
-          setCurrentPurchaseError(arg0);
-        });
-        let obj2 = first(setConnected[5]);
-        let closure_3 = obj2.promotedProductListener(first1(function*(arg0, value) {
-          if (c3 === 2) {
-            c3 = 3;
-            throw new TypeError("Generator functions may not be called on executing generators");
-          } else if (tmp3 === 3) {
-            if (arg0 === 1) {
-              throw value;
-            } else if (arg0 === 2) {
-              const obj2 = { value, done: true };
-              return obj2;
-            } else {
-              return { value: "JSON", done: null };
-            }
-          } else {
-            try {
-              let tmp;
-              c3 = 2;
-              if (0 === c2) {
-                if (arg0 === 1) {
-                  c3 = 3;
-                  throw value;
-                } else if (arg0 === 2) {
-                  c3 = 3;
-                  const obj3 = { value, done: true };
-                  return obj3;
-                } else {
-                  closure_1 = tmp4;
-                  tmp = undefined;
-                  const IapIos = tmp(closure_1[4]).IapIos;
-                  c2 = 1;
-                  c3 = 1;
-                  const obj4 = { value: IapIos.getPromotedProductIOS(), done: false };
-                  return obj4;
-                }
-              } else if (arg0 === 1) {
-                c3 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c3 = 3;
-                const obj = { value, done: true };
-                return obj;
-              } else {
-                tmp = value;
-                closure_1_5((arg0) => {
-                  let items2;
-                  const items = [...arg0];
-                  if (closure_1_0) {
-                    const items1 = [tmp3];
-                    items2 = items1;
-                  } else {
-                    items2 = [];
-                  }
-                  HermesBuiltin.arraySpread(items, items2, tmp2);
-                  return items;
-                });
-                c3 = 3;
-                return { value: "JSON", done: null };
-              }
-            } catch (tmp11) {
-              c3 = 3;
-              throw tmp11;
-            }
-          }
-        }));
-        return () => {
-          closure_0.remove();
-          closure_2.remove();
-          const obj = closure_3;
-          if (closure_3 != null) {
-            obj.remove();
-          }
-          const obj2 = closure_1;
-          if (closure_1 != null) {
-            obj2.remove();
-          }
-        };
+function getAndroidModule() {
+  if (typeof checkNativeAndroidAvailable === "function") {
+    let tmp = RNIapModule;
+    if (!tmp) {
+      const tmp2 = RNIapAmazonModule;
+      if (!tmp2) {
+        const _Error = Error;
+        const self = this;
+        const self2 = this;
+        const error = new Error(_createClass.ErrorCode.E_IAP_NOT_AVAILABLE);
+        throw error;
       }
-    }, items1);
-    let obj2 = {};
-    const Provider = redux.Provider;
-    const merged = Object.assign(arg0);
-    return <Provider value={tmp28}>{null}</Provider>;
-  };
+    }
+    let tmp8 = RNIapModule;
+    if (!tmp8) {
+      if (!tmp) {
+        tmp = RNIapAmazonModule;
+      }
+      tmp8 = tmp;
+    }
+    return tmp8;
+  } else {
+    throw new TypeError("Trying to call a non-function");
+  }
 }
+function isStorekit2Available() {
+  return c6;
+}
+
+export const isIos = false;
+export const isAndroid = true;
+export const isAmazon = RNIapAmazonModule;
+export const isPlay = RNIapModule;
+export const setAndroidNativeModule = (arg0) => {
+  RNIapModule = arg0;
+};
+export { checkNativeAndroidAvailable };
+export { getAndroidModule };
+export const getAndroidModuleType = function() {
+  if (typeof getAndroidModule === "function") {
+    if (typeof checkNativeAndroidAvailable === "function") {
+      if (!RNIapModule) {
+        const tmp3 = RNIapAmazonModule;
+        if (!tmp3) {
+          const _Error = Error;
+          const self = this;
+          const self2 = this;
+          const error = new Error(_createClass.ErrorCode.E_IAP_NOT_AVAILABLE);
+          throw error;
+        }
+      }
+      let tmp9 = RNIapModule;
+      if (!tmp9) {
+        tmp9 = RNIapModule || RNIapAmazonModule;
+      }
+      if (RNIapModule === tmp9) {
+        return "android";
+      } else if (RNIapAmazonModule === tmp9) {
+        return "amazon";
+      } else {
+        return null;
+      }
+    } else {
+      throw new TypeError("Trying to call a non-function");
+    }
+  } else {
+    throw new TypeError("Trying to call a non-function");
+  }
+};
+export const getNativeModule = function() {
+  if (typeof getAndroidModule === "function") {
+    if (typeof checkNativeAndroidAvailable === "function") {
+      let tmp2 = RNIapModule;
+      if (!tmp2) {
+        const tmp3 = RNIapAmazonModule;
+        if (!tmp3) {
+          const _Error = Error;
+          const self = this;
+          const self2 = this;
+          const error = new Error(_createClass.ErrorCode.E_IAP_NOT_AVAILABLE);
+          throw error;
+        }
+      }
+      let tmp9 = RNIapModule;
+      if (!tmp9) {
+        if (!tmp2) {
+          tmp2 = RNIapAmazonModule;
+        }
+        tmp9 = tmp2;
+      }
+      return tmp9;
+    } else {
+      throw new TypeError("Trying to call a non-function");
+    }
+  } else {
+    throw new TypeError("Trying to call a non-function");
+  }
+};
+export { isStorekit2Available };
+export const isIosStorekit2 = () => c6;
+export const setIosNativeModule = (arg0) => {
+  RNIapIos = arg0;
+};
+export const storekit2Mode = () => {
+  RNIapIos = _false;
+  if (typeof isStorekit2Available === "function") {
+    let flag = !c6;
+    if (c6) {
+      RNIapIos.disable();
+      flag = true;
+    }
+    return flag;
+  } else {
+    throw new TypeError("Trying to call a non-function");
+  }
+};
+export const storekit1Mode = () => {
+  if (typeof isStorekit2Available === "function") {
+    let flag = c6;
+    if (flag) {
+      _false.disable();
+      flag = true;
+    }
+    return flag;
+  } else {
+    throw new TypeError("Trying to call a non-function");
+  }
+};
+export const storekitHybridMode = () => {
+  if (typeof isStorekit2Available === "function") {
+    const tmp = c6;
+    if (tmp) {
+      RNIapIos = _false;
+      const _console2 = console;
+      console.info("Using Storekit 2");
+    } else {
+      const _console = console;
+      console.info("Using Storekit 1");
+    }
+    return true;
+  } else {
+    throw new TypeError("Trying to call a non-function");
+  }
+};
+export const getIosModule = function() {
+  if (!RNIapIos) {
+    if (typeof isStorekit2Available === "function") {
+      const tmp3 = c6;
+      if (!tmp3) {
+        const _Error = Error;
+        const self = this;
+        const self2 = this;
+        const error = new Error(_createClass.ErrorCode.E_IAP_NOT_AVAILABLE);
+        throw error;
+      }
+    } else {
+      throw new TypeError("Trying to call a non-function");
+    }
+  }
+  let tmp9 = RNIapIos;
+  if (!tmp9) {
+    tmp9 = _false || RNIapIos;
+  }
+  return tmp9;
+};

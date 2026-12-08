@@ -1,9 +1,9 @@
-// Module ID: 9792
-// Function ID: 9793
+// Module ID: 9798
+// Function ID: 9799
 // Name: DiscordAppState
 // Dependencies: [2123, 504, 2]
 
-// Module 9792 (DiscordAppState)
+// Module 9798 (DiscordAppState)
 import get_initialized from "get initialized" /* 504 */;
 import AppStateStore from "AppStateStore" /* 2123 */;
 import size from "module_2" /* 2 */;

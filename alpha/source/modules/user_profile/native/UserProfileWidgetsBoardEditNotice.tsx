@@ -1,21 +1,21 @@
-// Module ID: 15797
-// Function ID: 15798
+// Module ID: 15810
+// Function ID: 15811
 // Name: UserProfileWidgetsBoardEditNotice
-// Dependencies: [19, 17, 5032, 21, 5186, 575, 8809, 11382, 5019, 5921, 5708, 1113, 6809, 6884, 2]
+// Dependencies: [19, 17, 5035, 21, 5189, 575, 8817, 11392, 5021, 5924, 5711, 1113, 6812, 6887, 2]
 // Exports: default
 
-// Module 15797 (UserProfileWidgetsBoardEditNotice)
+// Module 15810 (UserProfileWidgetsBoardEditNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import dismissible_content from "dismissible_content" /* 5019 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
-import XSmallIcon from "XSmallIcon" /* 6884 */;
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8809 */;
-import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11382 */;
+import dismissible_content from "dismissible_content" /* 5021 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5035 */;
+import XSmallIcon from "XSmallIcon" /* 6887 */;
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8817 */;
+import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11392 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -43,6 +43,7 @@ export default function UserProfileWidgetsBoardEditNotice() {
     bypassAutoDismiss: true,
     children(markAsDismissed) {
       let CircleInformationIcon;
+      let constants;
       let intl;
       let intl2;
       let items;
@@ -55,10 +56,10 @@ export default function UserProfileWidgetsBoardEditNotice() {
         items = [card.card, closure_0.container];
         const obj2 = { style: closure_0.icon, children: hasOwnProperty(CircleInformationIcon, obj3) };
         obj3 = { size: "xs", color: nativeDefault.colors.TEXT_MUTED };
-        CircleInformationIcon = tmp(5921).CircleInformationIcon;
+        CircleInformationIcon = tmp(5924).CircleInformationIcon;
         items1 = [hasOwnProperty(View, obj2), , ];
         const obj4 = { style: closure_0.text, variant: "body-sm/medium", color: "text-strong", children: intl.string(intl3.t.kv8ULD) };
-        const Text = tmp(5708).Text;
+        const Text = tmp(5711).Text;
         intl = tmp(1113).intl;
         items1[1] = hasOwnProperty(Text, obj4);
         const obj5 = {
@@ -70,7 +71,7 @@ export default function UserProfileWidgetsBoardEditNotice() {
           style: closure_0.closeButton,
           children: hasOwnProperty(XSmallIcon.XSmallIcon, { size: "sm" })
         };
-        const PressableOpacity = tmp(6809).PressableOpacity;
+        const PressableOpacity = tmp(6812).PressableOpacity;
         intl2 = tmp(1113).intl;
         items1[2] = hasOwnProperty(PressableOpacity, obj5);
         tmp3 = metroRequire(View, obj);

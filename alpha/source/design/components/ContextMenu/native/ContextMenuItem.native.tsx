@@ -1,19 +1,19 @@
-// Module ID: 15415
-// Function ID: 15416
+// Module ID: 15428
+// Function ID: 15429
 // Name: ContextMenuItem
-// Dependencies: [19, 17, 21, 1658, 5186, 9992, 575, 9993, 5719, 5725, 5724, 1711, 5708, 2]
+// Dependencies: [19, 17, 21, 1658, 5189, 9998, 575, 9999, 5722, 5728, 5727, 1711, 5711, 2]
 // Exports: ContextMenuItem
 
-// Module 15415 (ContextMenuItem)
+// Module 15428 (ContextMenuItem)
 import nativeDefault from "native" /* 575 */;
 import _mod1711 from "module_1711" /* 1711 */;
-import ContextMenuConstants from "ContextMenuConstants" /* 9992 */;
-import ContextMenuState from "ContextMenuState" /* 9993 */;
+import ContextMenuConstants from "ContextMenuConstants" /* 9998 */;
+import ContextMenuState from "ContextMenuState" /* 9999 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import module_1658 from "module_1658" /* 1658 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size_mod from "module_2" /* 2 */;
 
 let Pressable;

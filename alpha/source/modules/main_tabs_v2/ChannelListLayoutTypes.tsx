@@ -1,9 +1,9 @@
-// Module ID: 9036
-// Function ID: 9037
+// Module ID: 9044
+// Function ID: 9045
 // Name: ChannelListLayoutTypes
 // Dependencies: [2]
 
-// Module 9036 (ChannelListLayoutTypes)
+// Module 9044 (ChannelListLayoutTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/ChannelListLayoutTypes.tsx");

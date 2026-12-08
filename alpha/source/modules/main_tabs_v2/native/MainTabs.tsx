@@ -1,21 +1,21 @@
-// Module ID: 18146
-// Function ID: 18147
+// Module ID: 18160
+// Function ID: 18161
 // Name: MainTabs
-// Dependencies: [19, 17, 21, 5186, 575, 5358, 9031, 11881, 5699, 5247, 10545, 18147, 19517, 2]
+// Dependencies: [19, 17, 21, 5189, 575, 5361, 9039, 11890, 5702, 5250, 10555, 18161, 19530, 2]
 
-// Module 18146 (MainTabs)
+// Module 18160 (MainTabs)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 5247 */;
-import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5358 */;
-import useToken from "useToken" /* 5699 */;
-import useActiveTheme from "useActiveTheme" /* 9031 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10545 */;
-import useAppFrameDefault from "useAppFrame" /* 11881 */;
-import MainTabsNavigatorPanelDefault from "MainTabsNavigatorPanel" /* 18147 */;
+import native from "native" /* 5250 */;
+import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5361 */;
+import useToken from "useToken" /* 5702 */;
+import useActiveTheme from "useActiveTheme" /* 9039 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10555 */;
+import useAppFrameDefault from "useAppFrame" /* 11890 */;
+import MainTabsNavigatorPanelDefault from "MainTabsNavigatorPanel" /* 18161 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -60,7 +60,7 @@ const memoResult = react.memo(function MainTabs() {
   if (left > 0) {
     tmp10 = null;
     if (null == styles.container) {
-      tmp10 = hasOwnProperty(tmp(10545), { absolute: true, mix: true });
+      tmp10 = hasOwnProperty(tmp(10555), { absolute: true, mix: true });
     }
   } else {
     tmp10 = null;
@@ -85,7 +85,7 @@ const memoResult = react.memo(function MainTabs() {
   items6 = [metroRequire(ThemeContextProvider, obj4), ];
   let tmp12Result2 = null;
   if (null != styles.container) {
-    tmp12Result2 = tmp12(tmp(19517), {});
+    tmp12Result2 = tmp12(tmp(19530), {});
   }
   items6[1] = tmp12Result2;
   return metroRequire(React3, obj3);

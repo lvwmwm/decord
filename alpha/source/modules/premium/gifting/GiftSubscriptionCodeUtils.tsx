@@ -1,10 +1,10 @@
-// Module ID: 5962
-// Function ID: 5963
+// Module ID: 5965
+// Function ID: 5966
 // Name: GiftSubscriptionCodeUtils
 // Dependencies: [2]
 // Exports: getIsRecurringGiftForAnalytics, isPendingGiftSubscriptionCode, needsGiftSubscriptionAgreement
 
-// Module 5962 (GiftSubscriptionCodeUtils)
+// Module 5965 (GiftSubscriptionCodeUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/gifting/GiftSubscriptionCodeUtils.tsx");

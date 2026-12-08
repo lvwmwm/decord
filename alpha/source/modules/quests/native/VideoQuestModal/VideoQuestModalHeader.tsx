@@ -1,17 +1,17 @@
-// Module ID: 17175
-// Function ID: 17176
+// Module ID: 17189
+// Function ID: 17190
 // Name: VideoQuestModalHeader
-// Dependencies: [19, 17, 9628, 21, 5186, 575, 17150, 9659, 9674, 5101, 9831, 5708, 1113, 17171, 2]
+// Dependencies: [19, 17, 9636, 21, 5189, 575, 17164, 9667, 9681, 5104, 9837, 5711, 1113, 17185, 2]
 // Exports: default
 
-// Module 17175 (VideoQuestModalHeader)
+// Module 17189 (VideoQuestModalHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import VideoQuestUIStore from "VideoQuestUIStore" /* 9628 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9674 */;
+import VideoQuestUIStore from "VideoQuestUIStore" /* 9636 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9681 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -50,9 +50,9 @@ export default function VideoQuestModalHeader(showCurrentVideoTime) {
   const withTextShadow = showCurrentVideoTime.withTextShadow;
   let textShadow = undefined !== withTextShadow && withTextShadow;
   const tmp2 = closure_7();
-  let obj = quest(17150);
+  let obj = quest(17164);
   quest = obj.useVideoQuestModalContext().quest;
-  let obj2 = quest(9659);
+  let obj2 = quest(9667);
   const questTaskDetails = obj2.useQuestTaskDetails(quest);
   const tmp6 = useVideoQuestUIStore((arg0) => {
     let tmp = arg0.videoProgress[quest.id];
@@ -65,21 +65,21 @@ export default function VideoQuestModalHeader(showCurrentVideoTime) {
     const time = obj2.parseMinutesAndSecondsFromSeconds(tmp.duration - tmp.timestampSec);
     const obj3 = QuestTaskUtils;
     return obj3.formatWatchTaskTime(time.minutes, time.seconds);
-  }, quest(5101).shallow);
+  }, quest(5104).shallow);
   const userStatus = quest.userStatus;
   let completedAt;
   if (userStatus != null) {
     completedAt = userStatus.completedAt;
   }
   if (null == completedAt) {
-    const tmp3Result = quest(9831);
+    const tmp3Result = quest(9837);
     videoQuestProgressRemainingAccessibilityLabel = tmp3Result.getVideoQuestProgressRemainingAccessibilityLabel(questTaskDetails, tmp8);
   }
   let obj3 = { style: items, children: items2 };
   items = [tmp2.videoContentHeaderWrapper, style];
   let textShadow2 = textShadow;
   const obj4 = { style: tmp2.videoContentHeading, children: items1 };
-  const Text = tmp3(5708).Text;
+  const Text = tmp3(5711).Text;
   if (textShadow) {
     textShadow2 = tmp2.textShadow;
   }
@@ -88,7 +88,7 @@ export default function VideoQuestModalHeader(showCurrentVideoTime) {
   obj6 = { questName: quest.config.messages.questName };
   items1 = [closure_5(Text, obj5), ];
   const obj7 = { variant: "heading-xs/semibold", color: "text-overlay-light", accessibilityLabel: videoQuestProgressRemainingAccessibilityLabel, style: textShadow, children: gamePublisher };
-  const Text2 = tmp3(5708).Text;
+  const Text2 = tmp3(5711).Text;
   if (textShadow) {
     textShadow = tmp2.textShadow;
   }
@@ -100,6 +100,6 @@ export default function VideoQuestModalHeader(showCurrentVideoTime) {
     }
   }
   items1[1] = closure_5(Text2, obj7);
-  items2 = [closure_6(View, obj4), closure_5(questTaskDetails(17171), { iconColor: closeButtonIconColor, onClose })];
+  items2 = [closure_6(View, obj4), closure_5(questTaskDetails(17185), { iconColor: closeButtonIconColor, onClose })];
   return closure_6(View, obj3);
 };

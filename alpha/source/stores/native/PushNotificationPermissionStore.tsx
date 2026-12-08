@@ -1,12 +1,12 @@
-// Module ID: 13304
-// Function ID: 13305
+// Module ID: 13314
+// Function ID: 13315
 // Name: PushNotificationPermissionStore
-// Dependencies: [504, 13305, 572, 2]
+// Dependencies: [504, 13315, 572, 2]
 
-// Module 13304 (PushNotificationPermissionStore)
+// Module 13314 (PushNotificationPermissionStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import PushNotificationDefault from "PushNotification" /* 13305 */;
+import PushNotificationDefault from "PushNotification" /* 13315 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -20,6 +20,7 @@ const DeviceSettingsStore = get_initializedDefault.DeviceSettingsStore;
 class PushNotificationPermissionStore extends DeviceSettingsStore {
   initialize(promptLastSeen) {
     let _Set1;
+    let constants;
     let constants2;
     obj = { promptLastSeen: obj2, eligiblePromptTypes: _Set1 };
     const merged = Object.assign(obj3);

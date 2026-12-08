@@ -1,19 +1,19 @@
-// Module ID: 8606
-// Function ID: 8607
+// Module ID: 8614
+// Function ID: 8615
 // Name: transformMessageComponents
-// Dependencies: [109, 17, 6119, 8607, 8518, 1257, 2122, 6118, 1113, 8608, 8615, 8616, 8618, 8621, 8622, 5834, 6523, 8623, 8625, 1089, 8384, 5800, 1407, 6126, 8601, 8600, 1382, 1458, 1088, 6667, 6128, 6491, 6144, 8350, 6141, 2]
+// Dependencies: [109, 17, 6122, 8615, 8525, 1257, 2122, 6121, 1113, 8616, 8623, 8624, 8626, 8629, 8630, 5837, 6526, 8631, 8633, 1089, 8391, 5803, 1407, 6129, 8609, 8608, 1382, 1458, 1088, 6670, 6131, 6494, 6147, 8357, 6144, 2]
 // Exports: default, getUnfurledMediaItemType
 
-// Module 8606 (transformMessageComponents)
+// Module 8614 (transformMessageComponents)
 import react_native from "react-native" /* 17 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 5800 */;
-import CheckpointConstants from "CheckpointConstants" /* 6119 */;
-import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8601 */;
-import InteractionComponentConstants from "InteractionComponentConstants" /* 8607 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8622 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 5803 */;
+import CheckpointConstants from "CheckpointConstants" /* 6122 */;
+import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8609 */;
+import InteractionComponentConstants from "InteractionComponentConstants" /* 8615 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8630 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import LRUCache from "LRUCache" /* 1458 */;
 import size_mod from "module_2" /* 2 */;
@@ -24,10 +24,10 @@ let _require, importDefault;
 let tmp4;
 const intl7 = tmp4(1113);
 const FlagUtils = tmp4(1407);
-const AgeVerificationUtils = tmp4(5834);
-const MediaTypes = tmp4(6126);
-const sanitizeMediaDimension = tmp4(8600);
-const ExplicitMediaUtils = tmp4(8621);
+const AgeVerificationUtils = tmp4(5837);
+const MediaTypes = tmp4(6129);
+const sanitizeMediaDimension = tmp4(8608);
+const ExplicitMediaUtils = tmp4(8629);
 function transformToRowGeneratedComponent(message, accessory) {
   let contentType;
   let embedBackgroundColor;
@@ -87,7 +87,7 @@ function transformToRowGeneratedComponent(message, accessory) {
   function expensive() {
     if (null != found1) {
       if (0 !== found1.length) {
-        const mapped = arr.map(f94897);
+        const mapped = arr.map(f95013);
         const intl = closure_0(message[8]).intl;
         const formatToPlainString = intl.formatToPlainString;
         const obj = { selections: mapped.join(",") };
@@ -151,7 +151,7 @@ function transformToRowGeneratedComponent(message, accessory) {
     const merged2 = Object.assign(accessory);
     tmpResult33 = tmp(tmp2[9]);
     _require = accessory;
-    const f94897 = (arg0) => found1.options[arg0].label;
+    const f95013 = (arg0) => found1.options[arg0].label;
     tmpResult34 = tmp(tmp2[7]);
     obj5 = { expensive, cheap: tmpResult36.getSelectPlaceholder(accessory) };
     getAccessibilityLabelOrCheapFallbackUnsafe2 = tmp(tmp2[20]).getAccessibilityLabelOrCheapFallbackUnsafe;
@@ -274,11 +274,11 @@ function transformToRowGeneratedComponent(message, accessory) {
                       if (height > 0) {
                         const obj = MediaFormatTesters;
                         if (obj.isImageContentType(contentType)) {
-                          VISUAL_PLACEHOLDER = tmp(8622).MediaGalleryItemType.IMAGE;
+                          VISUAL_PLACEHOLDER = tmp(8630).MediaGalleryItemType.IMAGE;
                         } else {
                           const tmpResult = MediaFormatTesters;
                           if (tmpResult.isVideoContentType(contentType)) {
-                            VISUAL_PLACEHOLDER = tmp(8622).MediaGalleryItemType.VIDEO;
+                            VISUAL_PLACEHOLDER = tmp(8630).MediaGalleryItemType.VIDEO;
                           }
                         }
                       }
@@ -381,8 +381,8 @@ function transformToRowGeneratedComponent(message, accessory) {
                 name = intl3.string(tmp(tmp2[8]).t.GnuJ5u);
               }
               num2 = accessory.size;
-              filesize = require("module_6523").filesize;
-              require("module_6523");
+              filesize = require("module_6526").filesize;
+              require("module_6526");
               if (num2 == null) {
                 num2 = 0;
               }
@@ -507,7 +507,7 @@ function transformToRowGeneratedComponent(message, accessory) {
     tmpResult56 = tmp(tmp2[9]);
     tmpResult57 = tmp(tmp2[12]);
     _require = accessory;
-    const f94898 = (label) => label.label;
+    const f95014 = (label) => label.label;
     tmpResult58 = tmp(tmp2[7]);
     obj25 = { expensive, cheap: tmpResult60.getSelectPlaceholder(accessory) };
     getAccessibilityLabelOrCheapFallbackUnsafe = tmp(tmp2[20]).getAccessibilityLabelOrCheapFallbackUnsafe;
@@ -533,11 +533,11 @@ function transformUnfurledMediaItem(media, shouldShowMedia) {
         if (height > 0) {
           const obj = MediaFormatTesters;
           if (obj.isImageContentType(contentType)) {
-            VISUAL_PLACEHOLDER = tmp(8622).MediaGalleryItemType.IMAGE;
+            VISUAL_PLACEHOLDER = tmp(8630).MediaGalleryItemType.IMAGE;
           } else {
             const tmpResult = MediaFormatTesters;
             if (tmpResult.isVideoContentType(contentType)) {
-              VISUAL_PLACEHOLDER = tmp(8622).MediaGalleryItemType.VIDEO;
+              VISUAL_PLACEHOLDER = tmp(8630).MediaGalleryItemType.VIDEO;
             }
           }
         }
@@ -582,7 +582,7 @@ export default function transformMessageComponents(message, arr) {
   let obj2;
   let obj3;
   const obj = { type: "textDisplayComponent", parserState: obj2.getInitialParserStateFromMessage(message.message, closure_7) };
-  obj2 = obj3(8518);
+  obj2 = obj3(8525);
   obj3 = { markdownConfigs: { textDisplayComponent: obj } };
   const merged = Object.assign(message);
   const mapped = arr.map((item) => transformToRowGeneratedComponent(obj3, item));

@@ -1,15 +1,15 @@
-// Module ID: 8490
-// Function ID: 8491
+// Module ID: 8497
+// Function ID: 8498
 // Name: PublicGuildsUtils
-// Dependencies: [8491, 1071, 8492, 8493, 1258, 5567, 2]
+// Dependencies: [8498, 1071, 8499, 8500, 1258, 5570, 2]
 // Exports: getPublicSystemMessageAvatar, isPublicSystemMessage, trackEnableCommunityFlow
 
-// Module 8490 (PublicGuildsUtils)
+// Module 8497 (PublicGuildsUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5567 */;
-import isCrosspostDefault from "isCrosspost" /* 8492 */;
-import PublicGuildsConstants from "PublicGuildsConstants" /* 8491 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5570 */;
+import isCrosspostDefault from "isCrosspost" /* 8499 */;
+import PublicGuildsConstants from "PublicGuildsConstants" /* 8498 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

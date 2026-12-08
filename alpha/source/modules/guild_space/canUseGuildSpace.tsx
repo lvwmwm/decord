@@ -1,14 +1,14 @@
-// Module ID: 10584
-// Function ID: 10585
+// Module ID: 10594
+// Function ID: 10595
 // Name: canUseGuildSpace
-// Dependencies: [5057, 5118, 1071, 504, 10585, 10586, 2]
+// Dependencies: [5060, 5121, 1071, 504, 10595, 10596, 2]
 // Exports: canUseGuildSpace, isGuildSpaceAdmin, isGuildSpaceVisible, isGuildSpaceVisibleToMembers, useCanUseGuildSpace, useIsGuildSpaceAdmin
 
-// Module 10584 (canUseGuildSpace)
+// Module 10594 (canUseGuildSpace)
 import Constants from "Constants" /* 1071 */;
-import GuildSpaceTypes from "GuildSpaceTypes" /* 10585 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
+import GuildSpaceTypes from "GuildSpaceTypes" /* 10595 */;
+import GuildStore from "GuildStore" /* 5060 */;
+import PermissionStore from "PermissionStore" /* 5121 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -59,6 +59,7 @@ export function canUseGuildSpace(guild, getChannelIdForGuildTransition) {
   return false;
 }
 export function useCanUseGuildSpace(id, useGuildActionRows) {
+  let constants;
   _require = id;
   const tmp = _require;
   const useGuildSpaceExperimentEnabled = require("GuildSpaceExperiment").useGuildSpaceExperimentEnabled;

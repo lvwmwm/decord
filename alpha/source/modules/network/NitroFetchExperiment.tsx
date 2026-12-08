@@ -1,11 +1,11 @@
-// Module ID: 8977
-// Function ID: 8978
+// Module ID: 8985
+// Function ID: 8986
 // Name: NitroFetchExperiment
-// Dependencies: [502, 1454, 8978, 2]
+// Dependencies: [502, 1454, 8986, 2]
 // Exports: getMessagePrefetchKey, initializeNitroFetchExperiment
 
-// Module 8977 (NitroFetchExperiment)
-import _mod8978 from "module_8978" /* 8978 */;
+// Module 8985 (NitroFetchExperiment)
+import _mod8986 from "module_8986" /* 8986 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
@@ -15,7 +15,7 @@ function synchronizeNetworkLayer() {
   if (tmp !== closure_7) {
     if (tmp) {
       if (null == closure_8) {
-        closure_8 = _mod8978;
+        closure_8 = _mod8986;
       }
       global.XMLHttpRequest = closure_8.XMLHttpRequest;
     } else {
@@ -44,7 +44,7 @@ export function initializeNitroFetchExperiment() {
     if (tmp7 !== closure_7) {
       if (tmp7) {
         if (null == closure_8) {
-          closure_8 = tmp2(8978);
+          closure_8 = tmp2(8986);
         }
         global.XMLHttpRequest = closure_8.XMLHttpRequest;
       } else {

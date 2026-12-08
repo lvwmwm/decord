@@ -1,13 +1,13 @@
-// Module ID: 5254
-// Function ID: 5255
+// Module ID: 5257
+// Function ID: 5258
 // Name: BadgesCoachmarkRive
-// Dependencies: [109, 19, 21, 5255, 5307, 5308, 2]
+// Dependencies: [109, 19, 21, 5258, 5310, 5311, 2]
 // Exports: BadgesCoachmarkRive
 
-// Module 5254 (BadgesCoachmarkRive)
+// Module 5257 (BadgesCoachmarkRive)
 import Fragment from "Fragment" /* 21 */;
-import BaseRive2 from "BaseRive" /* 5255 */;
-import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5308 */;
+import BaseRive2 from "BaseRive" /* 5258 */;
+import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5311 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

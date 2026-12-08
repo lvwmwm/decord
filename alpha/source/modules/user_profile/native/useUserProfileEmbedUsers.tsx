@@ -1,20 +1,20 @@
-// Module ID: 11785
-// Function ID: 11786
+// Module ID: 11794
+// Function ID: 11795
 // Name: useUserProfileEmbedUsers
-// Dependencies: [19, 5187, 1233, 5035, 5098, 5128, 1389, 7787, 11786, 504, 1454, 11788, 2]
+// Dependencies: [19, 5190, 1233, 5038, 5101, 5131, 1389, 7791, 11795, 504, 1454, 11797, 2]
 // Exports: default
 
-// Module 11785 (useUserProfileEmbedUsers)
-import UserProfileEmbedUsers from "UserProfileEmbedUsers" /* 11786 */;
-import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 11788 */;
+// Module 11794 (useUserProfileEmbedUsers)
+import UserProfileEmbedUsers from "UserProfileEmbedUsers" /* 11795 */;
+import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 11797 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import AccessibilityStore from "AccessibilityStore" /* 5190 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildMemberStore from "GuildMemberStore" /* 5098 */;
-import RelationshipStore from "RelationshipStore" /* 5128 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import GuildMemberStore from "GuildMemberStore" /* 5101 */;
+import RelationshipStore from "RelationshipStore" /* 5131 */;
 import UserStore from "UserStore" /* 1389 */;
-import UserProfileStore from "UserProfileStore" /* 7787 */;
+import UserProfileStore from "UserProfileStore" /* 7791 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

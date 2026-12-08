@@ -1,10 +1,10 @@
-// Module ID: 9657
-// Function ID: 9658
+// Module ID: 9665
+// Function ID: 9666
 // Name: QuestHomeNavigationStore
-// Dependencies: [5777, 2]
+// Dependencies: [5780, 2]
 
-// Module 9657 (QuestHomeNavigationStore)
-import ZustandStore from "ZustandStore" /* 5777 */;
+// Module 9665 (QuestHomeNavigationStore)
+import ZustandStore from "ZustandStore" /* 5780 */;
 import size from "module_2" /* 2 */;
 
 const zustandStore = ZustandStore.createZustandStore(() => ({ sort: null, filter: null, scrollToQuestId: null, scrollToSection: null }));

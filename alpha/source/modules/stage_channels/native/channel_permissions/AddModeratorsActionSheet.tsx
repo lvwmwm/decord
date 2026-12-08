@@ -1,19 +1,19 @@
-// Module ID: 19616
-// Function ID: 19617
+// Module ID: 19629
+// Function ID: 19630
 // Name: AddModeratorsActionSheet
-// Dependencies: [5, 32, 19, 17, 5057, 7948, 21, 5186, 575, 504, 5804, 6024, 2122, 9130, 5898, 5617, 7596, 7595, 1113, 5722, 9172, 5043, 2]
+// Dependencies: [5, 32, 19, 17, 5060, 7952, 21, 5189, 575, 504, 5807, 6027, 2122, 9138, 5901, 5620, 7599, 7598, 1113, 5725, 9180, 5046, 2]
 // Exports: default
 
-// Module 19616 (AddModeratorsActionSheet)
+// Module 19629 (AddModeratorsActionSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7948 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7952 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import createStyles from "createStyles" /* 5186 */;
+import GuildStore from "GuildStore" /* 5060 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, closure_0, closure_1, closure_2, id, row;
@@ -40,6 +40,7 @@ export default function AddModeratorsActionSheet(channel) {
   pendingAdditions = undefined;
   let obj = function _handleAddModeratorsPressed() {
     obj = _asyncToGenerator(async (arg0, value) => {
+      let constants;
       let obj7;
       if (c5 === 2) {
         c5 = 3;

@@ -11,7 +11,7 @@ import TYPE from "TYPE" /* 1177 */;
 const require = globalThis.__r;
 let _require, map, map1;
 
-const f82306 = (acc, item) => {
+const f82386 = (acc, item) => {
   let __spreadArrayResult;
   if (Array.isArray(closure_0[item])) {
     const obj = _mod1160;
@@ -23,7 +23,7 @@ const f82306 = (acc, item) => {
       if (typeof closure_0[item] === "object") {
         const _Object = Object;
         const keys = Object.keys(arr);
-        __spreadArrayResult = keys.reduce(f82306, {});
+        __spreadArrayResult = keys.reduce(f82386, {});
       }
     }
   }
@@ -43,7 +43,7 @@ function cloneDeep(arr) {
       if (typeof arr === "object") {
         const _Object = Object;
         const keys = Object.keys(arr);
-        __spreadArrayResult = keys.reduce(f82306, {});
+        __spreadArrayResult = keys.reduce(f82386, {});
       }
     }
   }
@@ -53,14 +53,14 @@ function hoistSelectors(arr) {
   let options;
   let tmp;
   let tmp2;
-  const f82308 = (children) => {
+  const f82388 = (children) => {
     let tmp4 = arr(num[1]).isPluralElement(children) || arr(num[1]).isSelectElement(children);
     arr(num[1]).isPluralElement(children) || arr(num[1]).isSelectElement(children);
     if (!tmp4) {
       let isTagElementResult = tmp(tmp2[1]).isTagElement(children);
       if (isTagElementResult) {
         children = children.children;
-        isTagElementResult = children.find(f82308);
+        isTagElementResult = children.find(f82388);
       }
       tmp4 = isTagElementResult;
     }
@@ -83,7 +83,7 @@ function hoistSelectors(arr) {
       } else {
         if (tmp(tmp2[1]).isTagElement(arr)) {
           let items = [arr];
-          if (items.find(f82308)) {
+          if (items.find(f82388)) {
             let tmp5 = globalThis;
             let _Error = Error;
             let self = this;
@@ -108,7 +108,7 @@ function hoistSelectors(arr) {
         if (typeof arr === "object") {
           const _Object2 = Object;
           let keys = Object.keys(arr);
-          __spreadArrayResult = keys.reduce(f82306, {});
+          __spreadArrayResult = keys.reduce(f82386, {});
         }
       }
     }
@@ -135,7 +135,7 @@ function hoistSelectors(arr) {
 export { hoistSelectors };
 export function isStructurallySame(arr, arr2) {
   let error;
-  const f82309 = function(value) {
+  const f82389 = function(value) {
     let tmp = value;
     let tmp2 = closure_1_1;
     if (!value(closure_1_1[1]).isArgumentElement(value)) {
@@ -147,13 +147,13 @@ export function isStructurallySame(arr, arr2) {
           let tmp7 = globalThis;
           let _Object = Object;
           let keys = Object.keys(value.options);
-          let item = keys.forEach(f124381);
+          let item = keys.forEach(f124494);
         }
         if (tmp(tmp2[1]).isTagElement(value)) {
           let tmp9 = value;
           let result1 = value.set(value.value, value.type);
           let children = value.children;
-          let item1 = children.forEach(f82309);
+          let item1 = children.forEach(f82389);
         }
       }
     }
@@ -176,8 +176,8 @@ export function isStructurallySame(arr, arr2) {
   };
   map = new Map();
   map1 = new Map();
-  const item = arr.forEach(f82309);
-  const item1 = arr2.forEach(f82309);
+  const item = arr.forEach(f82389);
+  const item1 = arr2.forEach(f82389);
   if (map.size !== map1.size) {
     let obj = { success: false, error };
     let _Error = Error;

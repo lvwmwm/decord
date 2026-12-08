@@ -24,7 +24,7 @@ export function useAnimatedKeyboard() {
   let tmp5;
   let obj = arg0;
   if (arg0 === undefined) {
-    obj = { isStatusBarTranslucentAndroid: "text", isNavigationBarTranslucentAndroid: "pos" };
+    obj = { isStatusBarTranslucentAndroid: "fill", isNavigationBarTranslucentAndroid: "AnalyticEvents" };
   }
   let ref2;
   const tmp = ref2(null);

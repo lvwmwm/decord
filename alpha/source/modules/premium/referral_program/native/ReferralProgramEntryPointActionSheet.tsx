@@ -1,20 +1,20 @@
-// Module ID: 19775
-// Function ID: 19776
+// Module ID: 19788
+// Function ID: 19789
 // Name: ReferralProgramEntryPointActionSheet
-// Dependencies: [19, 17, 5032, 21, 5186, 575, 5617, 13978, 2124, 7596, 5904, 8546, 5708, 1113, 5722, 2]
+// Dependencies: [19, 17, 5035, 21, 5189, 575, 5620, 13986, 2124, 7599, 5907, 8554, 5711, 1113, 5725, 2]
 // Exports: default
 
-// Module 19775 (ReferralProgramEntryPointActionSheet)
+// Module 19788 (ReferralProgramEntryPointActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import _modDef8546 from "module_8546" /* 8546 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5035 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import FastImageDefault from "FastImage" /* 5907 */;
+import _modDef8554 from "module_8554" /* 8554 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -53,29 +53,29 @@ export default function ReferralProgramEntryPointActionSheet(markAsDismissed) {
   const callback = react.useCallback(() => {
     markAsDismissed(ContentDismissActionType.PRIMARY);
     const obj = ActionSheetActionCreatorsDefault;
-    obj.openLazy(asyncRequire(13978, dependencyMap.paths), "referral-program-share-action-sheet");
+    obj.openLazy(asyncRequire(13986, dependencyMap.paths), "referral-program-share-action-sheet");
   }, items);
   const callback1 = react.useCallback(() => {
     markAsDismissed(ContentDismissActionType.USER_DISMISS);
   }, items1);
   let obj = { onDismiss: callback1, children: closure_7(View, obj2) };
   obj2 = { style: tmp.container, children: items2 };
-  const BottomSheet = markAsDismissed(7596).BottomSheet;
+  const BottomSheet = markAsDismissed(7599).BottomSheet;
   const obj3 = { source: obj4, style: tmp.image };
-  obj4 = { uri: _modDef8546 };
+  obj4 = { uri: _modDef8554 };
   const tmp4 = FastImageDefault;
   items2 = [closure_6(tmp4, obj3), , , ];
   const obj5 = { style: tmp.header, color: "mobile-text-heading-primary", variant: "heading-lg/semibold", children: intl.string(markAsDismissed(1113).t.u1CFbS) };
-  const Text = markAsDismissed(5708).Text;
+  const Text = markAsDismissed(5711).Text;
   intl = markAsDismissed(1113).intl;
   items2[1] = closure_6(Text, obj5);
   const obj6 = { style: tmp.body, color: "text-default", variant: "body-sm/normal", children: intl2.string(markAsDismissed(1113).t.k2ibMz) };
-  const Text2 = markAsDismissed(5708).Text;
+  const Text2 = markAsDismissed(5711).Text;
   intl2 = markAsDismissed(1113).intl;
   items2[2] = closure_6(Text2, obj6);
   const obj7 = { style: tmp.buttonContainer, children: closure_6(Button, obj8) };
   obj8 = { text: intl3.string(markAsDismissed(1113).t.TI8qgg), size: "lg", onPress: callback, variant: "primary" };
-  Button = markAsDismissed(5722).Button;
+  Button = markAsDismissed(5725).Button;
   intl3 = markAsDismissed(1113).intl;
   items2[3] = closure_6(View, obj7);
   return closure_6(BottomSheet, obj);

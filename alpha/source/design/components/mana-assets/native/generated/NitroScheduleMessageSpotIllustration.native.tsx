@@ -1,26 +1,26 @@
-// Module ID: 10011
-// Function ID: 10012
+// Module ID: 10017
+// Function ID: 10018
 // Name: NitroScheduleMessageSpotIllustration
-// Dependencies: [19, 21, 10012, 10013, 10014, 6900, 5904, 2]
+// Dependencies: [19, 21, 10018, 10019, 10020, 6903, 5907, 2]
 // Exports: NitroScheduleMessageSpotIllustration
 
-// Module 10011 (NitroScheduleMessageSpotIllustration)
+// Module 10017 (NitroScheduleMessageSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 6900 */;
-import _modDef10012 from "module_10012" /* 10012 */;
-import _modDef10013 from "module_10013" /* 10013 */;
-import _modDef10014 from "module_10014" /* 10014 */;
+import react_native from "react-native" /* 6903 */;
+import _modDef10018 from "module_10018" /* 10018 */;
+import _modDef10019 from "module_10019" /* 10019 */;
+import _modDef10020 from "module_10020" /* 10020 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef10012 };
+let obj2 = { uri: _modDef10018 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef10013 };
+let obj3 = { uri: _modDef10019 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef10014 };
-({ uri: _modDef10014 });
+obj[3] = { uri: _modDef10020 };
+({ uri: _modDef10020 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/NitroScheduleMessageSpotIllustration.native.tsx");
 

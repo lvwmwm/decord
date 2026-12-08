@@ -1,25 +1,25 @@
-// Module ID: 13482
-// Function ID: 13483
+// Module ID: 13492
+// Function ID: 13493
 // Name: GuildPowerupsLevelCard
-// Dependencies: [19, 17, 8457, 1071, 13483, 21, 5186, 575, 5735, 10070, 13465, 13441, 5708, 1113, 2906, 13431, 13433, 13484, 13485, 13438, 2]
+// Dependencies: [19, 17, 8464, 1071, 13493, 21, 5189, 575, 5738, 10079, 13475, 13451, 5711, 1113, 2908, 13441, 13443, 13494, 13495, 13448, 2]
 // Exports: default
 
-// Module 13482 (GuildPowerupsLevelCard)
+// Module 13492 (GuildPowerupsLevelCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import LinearGradientDefault from "LinearGradient" /* 5735 */;
-import BoostGemIcon2 from "BoostGemIcon" /* 10070 */;
-import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13431 */;
-import useCalculatePowerupCardStatus from "useCalculatePowerupCardStatus" /* 13433 */;
-import GuildPowerupsCardFooter from "GuildPowerupsCardFooter" /* 13438 */;
-import GuildBoostingMarketingConstants from "GuildBoostingMarketingConstants" /* 13483 */;
-import useGuildPowerupOnShowMoreDefault from "useGuildPowerupOnShowMore" /* 13484 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import LinearGradientDefault from "LinearGradient" /* 5738 */;
+import BoostGemIcon2 from "BoostGemIcon" /* 10079 */;
+import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13441 */;
+import useCalculatePowerupCardStatus from "useCalculatePowerupCardStatus" /* 13443 */;
+import GuildPowerupsCardFooter from "GuildPowerupsCardFooter" /* 13448 */;
+import GuildBoostingMarketingConstants from "GuildBoostingMarketingConstants" /* 13493 */;
+import useGuildPowerupOnShowMoreDefault from "useGuildPowerupOnShowMore" /* 13494 */;
 import react from "react" /* 19 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8457 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8464 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -41,7 +41,7 @@ let size;
 let size1;
 let tmp2;
 let unpackModuleId;
-const GuildPowerupsCardDefault = tmp2(13485);
+const GuildPowerupsCardDefault = tmp2(13495);
 function GuildLevelPowerupHeader(arg0) {
   let BoostGemIcon;
   let active;
@@ -148,7 +148,7 @@ class GuildPowerupLevelBody {
 
     ];
     let obj2 = { style: tmp.perkRow, children: closure_10(Text, obj3) };
-    obj3 = { color: textColor, variant: "body-sm/normal", children: intl.string(require("module_2906").nIj3LZ) };
+    obj3 = { color: textColor, variant: "body-sm/normal", children: intl.string(require("module_2908").nIj3LZ) };
     Text = index(textColor[12]).Text;
     intl = index(textColor[13]).intl;
     items1[1] = closure_10(View, obj2);

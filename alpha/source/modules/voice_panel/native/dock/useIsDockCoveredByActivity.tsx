@@ -1,15 +1,15 @@
-// Module ID: 19905
-// Function ID: 19906
+// Module ID: 19918
+// Function ID: 19919
 // Name: useIsDockCoveredByActivity
-// Dependencies: [5381, 5384, 5382, 19859, 504, 2]
+// Dependencies: [5384, 5387, 5385, 19872, 504, 2]
 // Exports: default
 
-// Module 19905 (useIsDockCoveredByActivity)
+// Module 19918 (useIsDockCoveredByActivity)
 import get_initialized from "get initialized" /* 504 */;
-import FramesConstants from "FramesConstants" /* 5382 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5384 */;
-import ActivityPanelUtils from "ActivityPanelUtils" /* 19859 */;
-import FramesStore from "FramesStore" /* 5381 */;
+import FramesConstants from "FramesConstants" /* 5385 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5387 */;
+import ActivityPanelUtils from "ActivityPanelUtils" /* 19872 */;
+import FramesStore from "FramesStore" /* 5384 */;
 import size from "module_2" /* 2 */;
 
 let mainFrame;
@@ -19,6 +19,7 @@ const isLaunched = FramesConstants.isLaunched;
 const result = size.fileFinishedImporting("modules/voice_panel/native/dock/useIsDockCoveredByActivity.tsx");
 
 export default function useIsDockCoveredByActivity() {
+  let constants;
   const obj = ActivityPanelUtils;
   let isActivityPanelFullscreen = obj.useIsActivityPanelFullscreen();
   const items = [FramesStore];

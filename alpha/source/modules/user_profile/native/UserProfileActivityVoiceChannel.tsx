@@ -1,21 +1,21 @@
-// Module ID: 15709
-// Function ID: 15710
+// Module ID: 15722
+// Function ID: 15723
 // Name: UserProfileActivityVoiceChannel
-// Dependencies: [17, 5053, 5118, 1082, 21, 5186, 1381, 7610, 8828, 5691, 15710, 5804, 504, 6765, 6769, 1113, 6651, 6809, 5899, 7662, 5708, 9186, 9053, 5617, 15711, 2124, 5759, 15431, 1188, 2]
+// Dependencies: [17, 5056, 5121, 1082, 21, 5189, 1381, 7613, 8836, 5694, 15723, 5807, 504, 6768, 6772, 1113, 6654, 6812, 5902, 7666, 5711, 9194, 9061, 5620, 15724, 2124, 5762, 15444, 1188, 2]
 // Exports: default
 
-// Module 15709 (UserProfileActivityVoiceChannel)
+// Module 15722 (UserProfileActivityVoiceChannel)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1082 */;
 import native from "native" /* 1188 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
-import GuildRecord from "GuildRecord" /* 5053 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5899 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9053 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
+import GuildRecord from "GuildRecord" /* 5056 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5902 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9061 */;
+import PermissionStore from "PermissionStore" /* 5121 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
@@ -161,7 +161,7 @@ export default function UserProfileActivityVoiceChannel(guild) {
           return tmp(obj);
         }
       };
-      obj.openLazy(asyncRequire(15711, dependencyMap.paths), "UserProfileActivityVoiceChannelUsers", obj2, "stack");
+      obj.openLazy(asyncRequire(15724, dependencyMap.paths), "UserProfileActivityVoiceChannelUsers", obj2, "stack");
     },
     children: tmp13(AvatarPile, obj17)
   };

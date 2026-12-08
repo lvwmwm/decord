@@ -1,9 +1,9 @@
-// Module ID: 15221
-// Function ID: 15222
+// Module ID: 15234
+// Function ID: 15235
 // Name: QRScannerNativeComponent
 // Dependencies: [106, 65, 2]
 
-// Module 15221 (QRScannerNativeComponent)
+// Module 15234 (QRScannerNativeComponent)
 import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;

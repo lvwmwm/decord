@@ -1,23 +1,23 @@
-// Module ID: 18241
-// Function ID: 18242
+// Module ID: 18255
+// Function ID: 18256
 // Name: HappeningNowCardVoice
-// Dependencies: [19, 17, 8562, 1389, 5392, 17339, 1071, 21, 5186, 1258, 12181, 2124, 18224, 17340, 6769, 15718, 18234, 8565, 504, 12, 1257, 5803, 1113, 2]
+// Dependencies: [19, 17, 8570, 1389, 5395, 17353, 1071, 21, 5189, 1258, 12191, 2124, 18238, 17354, 6772, 15731, 18248, 8573, 504, 12, 1257, 5806, 1113, 2]
 // Exports: useVoiceChannelUsers
 
-// Module 18241 (HappeningNowCardVoice)
+// Module 18255 (HappeningNowCardVoice)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5803 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 17339 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5806 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 17353 */;
 import react from "react" /* 19 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8562 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8570 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5392 */;
+import VoiceStateStore from "VoiceStateStore" /* 5395 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -59,6 +59,7 @@ const AnalyticEvents = Constants.AnalyticEvents;
 ({ jsx: c10, jsxs: unpackModuleId } = Fragment);
 let closure_12 = createStyles.createStyles({ content: { flexShrink: 1 }, avatars: { marginRight: 12 } });
 const memoResult = react.memo(function VoiceChannelCard(guildId) {
+  let constants;
   let items3;
   let items4;
   let obj6;

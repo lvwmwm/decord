@@ -1,22 +1,22 @@
-// Module ID: 20143
-// Function ID: 20144
+// Module ID: 20156
+// Function ID: 20157
 // Name: ChannelResyncManager
-// Dependencies: [5, 502, 5035, 6045, 5057, 5762, 1071, 5042, 3, 1088, 7563, 1258, 572, 9740, 1407, 2]
+// Dependencies: [5, 502, 5038, 6048, 5060, 5765, 1071, 5045, 3, 1088, 7566, 1258, 572, 9747, 1407, 2]
 
-// Module 20143 (ChannelResyncManager)
+// Module 20156 (ChannelResyncManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ChannelConstants from "ChannelConstants" /* 5042 */;
-import GuildsRequiringChannelSyncDefault from "GuildsRequiringChannelSync" /* 9740 */;
+import ChannelConstants from "ChannelConstants" /* 5045 */;
+import GuildsRequiringChannelSyncDefault from "GuildsRequiringChannelSync" /* 9747 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6045 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5762 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6048 */;
+import GuildStore from "GuildStore" /* 5060 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5765 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, c3, c4, closure_18, mutableGuildChannelsForGuild, set, socket;
@@ -186,6 +186,7 @@ let obj = function _scheduleGuildResyncs() {
             closure_130_11.verbose("Resync guilds: " + JSON.stringify(tmp));
             const eligible = tmp.eligible;
             const item = eligible.forEach((id) => {
+              let constants;
               let constants2;
               let guild;
               const tmp2 = null != closure_1_0 && id.id !== tmp;

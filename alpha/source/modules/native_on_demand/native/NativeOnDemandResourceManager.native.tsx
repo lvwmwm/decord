@@ -1,16 +1,16 @@
-// Module ID: 20251
-// Function ID: 20252
+// Module ID: 20264
+// Function ID: 20265
 // Name: NativeOnDemandResourceManager
-// Dependencies: [5, 2136, 2123, 1071, 7563, 1150, 510, 5548, 2]
+// Dependencies: [5, 2136, 2123, 1071, 7566, 1150, 510, 5551, 2]
 
-// Module 20251 (NativeOnDemandResourceManager)
+// Module 20264 (NativeOnDemandResourceManager)
 import Storage3 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1071 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5548 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5551 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 import AppStateStore from "AppStateStore" /* 2123 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3;
@@ -18,6 +18,7 @@ let c2, c3;
 const AppStates = Constants.AppStates;
 class NativeOnDemandResourceManager extends AutomaticLifecycleManager {
   constructor() {
+    let constants;
     let modeOptions;
     const applyArgumentsResult = HermesBuiltin.applyArguments(this, new.target);
     require = applyArgumentsResult;

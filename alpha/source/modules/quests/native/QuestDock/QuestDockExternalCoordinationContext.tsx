@@ -1,19 +1,19 @@
-// Module ID: 17117
-// Function ID: 17118
+// Module ID: 17131
+// Function ID: 17132
 // Name: QuestDockExternalCoordinationContext
-// Dependencies: [19, 17111, 6052, 17113, 21, 1088, 7387, 1658, 17112, 9662, 1381, 17118, 1711, 2]
+// Dependencies: [19, 17125, 6055, 17127, 21, 1088, 7390, 1658, 17126, 9670, 1381, 17132, 1711, 2]
 // Exports: useExternalScrollEventHandler
 
-// Module 17117 (QuestDockExternalCoordinationContext)
+// Module 17131 (QuestDockExternalCoordinationContext)
 import Fragment from "Fragment" /* 21 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import QuestActionCreators from "QuestActionCreators" /* 9662 */;
-import QuestDockConstants from "QuestDockConstants" /* 17113 */;
+import QuestActionCreators from "QuestActionCreators" /* 9670 */;
+import QuestDockConstants from "QuestDockConstants" /* 17127 */;
 import react from "react" /* 19 */;
-import QuestDockStore from "QuestDockStore" /* 17111 */;
-import QuestConstants from "QuestConstants" /* 6052 */;
+import QuestDockStore from "QuestDockStore" /* 17125 */;
+import QuestConstants from "QuestConstants" /* 6055 */;
 import "ReanimatedHelperTypes";
-import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7387 */;
+import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7390 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
@@ -111,6 +111,7 @@ export function useExternalScrollEventHandler(id) {
   QuestDockMode = autoCloseEnabled.useRef(-1);
   const items1 = [setRestingQuestDockMode, restingQuestDockMode];
   const callback = autoCloseEnabled.useCallback(() => {
+    let constants;
     const tmp = ref;
     if (-1 !== ref.current) {
       const _window = window;

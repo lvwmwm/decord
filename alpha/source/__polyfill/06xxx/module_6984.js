@@ -1,16 +1,9 @@
 // Module ID: 6984
 // Function ID: 6985
-// Dependencies: [19, 17, 6985]
-// Exports: useEnsureGestureHandlerRootView
+// Dependencies: [6985]
 
 // Module 6984
-import react_native from "react-native" /* 17 */;
-import react from "react" /* 19 */;
-import reactDefault from "react" /* 6985 */;
+import _modDef6985 from "module_6985" /* 6985 */;
 
-const use = react.use;
-const Platform = react_native.Platform;
 
-export function useEnsureGestureHandlerRootView() {
-  use(reactDefault);
-}
+export default _modDef6985;

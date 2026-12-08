@@ -1,16 +1,16 @@
-// Module ID: 18196
-// Function ID: 18197
+// Module ID: 18210
+// Function ID: 18211
 // Name: AddFriendsScreenUtils
-// Dependencies: [5, 5035, 1071, 5191, 10550, 7953, 5898, 1113, 13147, 6009, 7956, 2]
+// Dependencies: [5, 5038, 1071, 5194, 10560, 7957, 5901, 1113, 13157, 6012, 7960, 2]
 // Exports: acceptIncomingRequest, addContactSuggestion, dismissIncomingRequest, sendWave
 
-// Module 18196 (AddFriendsScreenUtils)
+// Module 18210 (AddFriendsScreenUtils)
 import Constants from "Constants" /* 1071 */;
-import MessageConstants from "MessageConstants" /* 5191 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7956 */;
-import PeopleUtilsDefault from "PeopleUtils" /* 10550 */;
+import MessageConstants from "MessageConstants" /* 5194 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7960 */;
+import PeopleUtilsDefault from "PeopleUtils" /* 10560 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
 import size from "module_2" /* 2 */;
 
 let channelId;

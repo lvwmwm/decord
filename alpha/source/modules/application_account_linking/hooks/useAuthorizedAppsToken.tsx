@@ -1,13 +1,13 @@
-// Module ID: 7617
-// Function ID: 7618
+// Module ID: 7620
+// Function ID: 7621
 // Name: useAuthorizedAppsToken
-// Dependencies: [19, 7552, 504, 1257, 7618, 2]
+// Dependencies: [19, 7555, 504, 1257, 7621, 2]
 // Exports: useAuthorizedAppsToken
 
-// Module 7617 (useAuthorizedAppsToken)
+// Module 7620 (useAuthorizedAppsToken)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7552 */;
-import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7618 */;
+import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7555 */;
+import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7621 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -45,6 +45,7 @@ function useAuthorizedAppsTokens(flatMapResult, arg1) {
   const items3 = [flatMapResult];
   const obj3 = require("get initialized");
   const fetched = obj3.useStateFromStores(items2, () => {
+    let constants;
     let fetchStateForApplication;
     let flag;
     const obj = _require;
@@ -60,6 +61,7 @@ function useAuthorizedAppsTokens(flatMapResult, arg1) {
   const items5 = [flatMapResult];
   const obj4 = require("get initialized");
   stateFromStoresArray1 = obj4.useStateFromStoresArray(items4, () => {
+    let constants;
     let fetchStateForApplication;
     let found;
     const arr = _require;

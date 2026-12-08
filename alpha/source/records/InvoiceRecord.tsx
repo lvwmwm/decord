@@ -337,6 +337,7 @@ class InvoiceRecord extends BaseInvoiceRecord {
     }
   }
   getWalletAmount() {
+    let constants;
     const paymentLegs = this.paymentLegs;
     return paymentLegs.reduce((acc, payment_gateway) => {
       let diff = acc;

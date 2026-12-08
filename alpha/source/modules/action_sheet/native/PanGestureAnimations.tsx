@@ -1,15 +1,15 @@
-// Module ID: 14473
-// Function ID: 14474
+// Module ID: 14481
+// Function ID: 14482
 // Name: PanGestureAnimations
-// Dependencies: [1188, 5719, 5734, 1658, 6967, 2]
+// Dependencies: [1188, 5722, 5737, 1658, 6970, 2]
 // Exports: default
 
-// Module 14473 (PanGestureAnimations)
+// Module 14481 (PanGestureAnimations)
 import native from "native" /* 1188 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import spring_spring from "spring/spring" /* 5719 */;
-import timing_timing from "timing/timing" /* 5734 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6967 */;
+import spring_spring from "spring/spring" /* 5722 */;
+import timing_timing from "timing/timing" /* 5737 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6970 */;
 import size from "module_2" /* 2 */;
 
 let _Math, flag, obj1, obj3, obj5, result1, result2, set, sum, tmp10Result, tmp4Result, tmp9Result, translationX, velocityX;

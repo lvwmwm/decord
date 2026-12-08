@@ -1,19 +1,19 @@
-// Module ID: 13211
-// Function ID: 13212
+// Module ID: 13221
+// Function ID: 13222
 // Name: SearchBarNav
-// Dependencies: [19, 17, 21, 5186, 6886, 575, 6809, 1113, 1381, 6832, 5708, 7364, 2]
+// Dependencies: [19, 17, 21, 5189, 6889, 575, 6812, 1113, 1381, 6835, 5711, 7367, 2]
 // Exports: default
 
-// Module 13211 (SearchBarNav)
+// Module 13221 (SearchBarNav)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import Pressables from "Pressables" /* 6809 */;
-import NavigatorConstants from "NavigatorConstants" /* 6886 */;
+import Pressables from "Pressables" /* 6812 */;
+import NavigatorConstants from "NavigatorConstants" /* 6889 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -53,10 +53,10 @@ export default function SearchBarNav(arg0) {
   const obj2 = PlatformUtils;
   if (obj2.isAndroid()) {
     const obj3 = { style: tmp2.cancelIcon };
-    tmp3Result = tmp3(tmp4(6832).ArrowLargeLeftIcon, obj3);
+    tmp3Result = tmp3(tmp4(6835).ArrowLargeLeftIcon, obj3);
   } else {
     const obj4 = { style: tmp2.cancelText, maxFontSizeMultiplier: 2, variant: "body-md/semibold", color: "mobile-text-heading-primary", children: intl2.string(intl3.t["ETE/oC"]) };
-    const Text = tmp4(5708).Text;
+    const Text = tmp4(5711).Text;
     intl2 = tmp4(1113).intl;
     tmp3Result = tmp3(Text, obj4);
   }
@@ -72,7 +72,7 @@ export default function SearchBarNav(arg0) {
   const obj6 = { style: tmp2.flex, children: _false(React2, obj7) };
   obj7 = { children: _false(SearchBar, obj8) };
   obj8 = { size: "md", round: true, ref };
-  SearchBar = tmp4(7364).SearchBar;
+  SearchBar = tmp4(7367).SearchBar;
   const merged1 = Object.assign(merged);
   items[1] = _false(React2, obj6);
   let tmp12 = null;

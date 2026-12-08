@@ -1,15 +1,15 @@
-// Module ID: 17466
-// Function ID: 17467
+// Module ID: 17480
+// Function ID: 17481
 // Name: AnimateStickersSetting
-// Dependencies: [19, 8417, 5014, 5011, 1113, 11776, 2]
+// Dependencies: [19, 8424, 5016, 5013, 1113, 11785, 2]
 
-// Module 17466 (AnimateStickersSetting)
+// Module 17480 (AnimateStickersSetting)
 import intl4 from "intl" /* 1113 */;
-import UserSettings from "UserSettings" /* 5011 */;
-import StickersConstants from "StickersConstants" /* 5014 */;
-import SettingsConstants from "SettingsConstants" /* 8417 */;
+import UserSettings from "UserSettings" /* 5013 */;
+import StickersConstants from "StickersConstants" /* 5016 */;
+import SettingsConstants from "SettingsConstants" /* 8424 */;
 import react from "react" /* 19 */;
-import SettingBuilders from "SettingBuilders" /* 11776 */;
+import SettingBuilders from "SettingBuilders" /* 11785 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;
@@ -26,6 +26,7 @@ let obj = {
     AnimateStickers.updateSetting(Number(arg0));
   },
   useOptions: function useAnimateStickerSettingOptions() {
+    let constants;
     return react.useMemo(() => {
       let intl;
       let intl2;

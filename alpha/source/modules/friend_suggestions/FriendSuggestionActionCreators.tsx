@@ -1,9 +1,9 @@
-// Module ID: 9749
-// Function ID: 9750
+// Module ID: 9756
+// Function ID: 9757
 // Name: FriendSuggestionActionCreators
 // Dependencies: [5, 1071, 1287, 572, 2]
 
-// Module 9749 (FriendSuggestionActionCreators)
+// Module 9756 (FriendSuggestionActionCreators)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -14,6 +14,7 @@ let c4, c5;
 const Endpoints = Constants.Endpoints;
 let obj = {
   fetch() {
+    let constants;
     return (async (arg0, value) => {
       if (c5 === 2) {
         c5 = 3;

@@ -1,29 +1,29 @@
-// Module ID: 5118
-// Function ID: 5119
+// Module ID: 5121
+// Function ID: 5122
 // Name: PermissionStore
-// Dependencies: [5091, 5119, 5040, 5120, 5039, 5053, 1408, 5035, 5098, 5057, 1389, 1071, 5122, 5123, 12, 5126, 5049, 504, 1083, 5127, 572, 2]
+// Dependencies: [5094, 5122, 5043, 5123, 5042, 5056, 1408, 5038, 5101, 5060, 1389, 1071, 5125, 5126, 12, 5129, 5052, 504, 1083, 5130, 572, 2]
 
-// Module 5118 (PermissionStore)
+// Module 5121 (PermissionStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5049 */;
-import MemberSafetyConstants from "MemberSafetyConstants" /* 5122 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5123 */;
-import ThreadActionUtils from "ThreadActionUtils" /* 5126 */;
-import BasicPermissionUtilsDefault from "BasicPermissionUtils" /* 5127 */;
-import ImpersonateStore from "ImpersonateStore" /* 5091 */;
-import LurkingStore from "LurkingStore" /* 5119 */;
-import StageInstanceStore from "StageInstanceStore" /* 5040 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5120 */;
-import ChannelRecord from "ChannelRecord" /* 5039 */;
-import GuildRecord from "GuildRecord" /* 5053 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5052 */;
+import MemberSafetyConstants from "MemberSafetyConstants" /* 5125 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5126 */;
+import ThreadActionUtils from "ThreadActionUtils" /* 5129 */;
+import BasicPermissionUtilsDefault from "BasicPermissionUtils" /* 5130 */;
+import ImpersonateStore from "ImpersonateStore" /* 5094 */;
+import LurkingStore from "LurkingStore" /* 5122 */;
+import StageInstanceStore from "StageInstanceStore" /* 5043 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5123 */;
+import ChannelRecord from "ChannelRecord" /* 5042 */;
+import GuildRecord from "GuildRecord" /* 5056 */;
 import UserRecord from "UserRecord" /* 1408 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildMemberStore from "GuildMemberStore" /* 5098 */;
-import GuildStore from "GuildStore" /* 5057 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import GuildMemberStore from "GuildMemberStore" /* 5101 */;
+import GuildStore from "GuildStore" /* 5060 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
@@ -213,7 +213,7 @@ function computePermissions(context, overwrites, roles, excludeGuildPermissions)
       let NONE4;
       const channel = ChannelStore.getChannel(context.parent_id);
       if (null == channel) {
-        NONE4 = tmp(5123).NONE;
+        NONE4 = tmp(5126).NONE;
       } else {
         const applyThreadPermissions = PermissionUtilsAll.applyThreadPermissions;
         const tmpResult = PermissionUtilsAll;
@@ -240,12 +240,12 @@ function computePermissions(context, overwrites, roles, excludeGuildPermissions)
       if (null == NONE2) {
         const currentUser = UserStore.getCurrentUser();
         if (null == currentUser) {
-          NONE2 = tmp(5123).NONE;
+          NONE2 = tmp(5126).NONE;
         } else {
           let NONE3;
           const guild = GuildStore.getGuild(id);
           if (null == guild) {
-            NONE3 = tmp(5123).NONE;
+            NONE3 = tmp(5126).NONE;
           } else {
             const obj2 = { user: currentUser, context: guild, checkElevated: true };
             const tmpResult3 = PermissionUtilsAll;
@@ -335,12 +335,12 @@ class PermissionStore extends Store {
     if (null == NONE) {
       const currentUser = UserStore.getCurrentUser();
       if (null == currentUser) {
-        NONE = tmp(5123).NONE;
+        NONE = tmp(5126).NONE;
       } else {
         let NONE2;
         const guild = GuildStore.getGuild(id);
         if (null == guild) {
-          NONE2 = tmp(5123).NONE;
+          NONE2 = tmp(5126).NONE;
         } else {
           const obj = { user: currentUser, context: guild, checkElevated: true };
           const tmpResult = PermissionUtilsAll;
@@ -360,12 +360,12 @@ class PermissionStore extends Store {
     if (null == NONE) {
       const currentUser = UserStore.getCurrentUser();
       if (null == currentUser) {
-        NONE = tmp(5123).NONE;
+        NONE = tmp(5126).NONE;
       } else {
         let NONE2;
         guild = GuildStore.getGuild(id);
         if (null == guild) {
-          NONE2 = tmp(5123).NONE;
+          NONE2 = tmp(5126).NONE;
         } else {
           const obj = { user: currentUser, context: guild, checkElevated: true };
           const tmpResult = PermissionUtilsAll;
@@ -441,7 +441,7 @@ class PermissionStore extends Store {
         let isRoleHigherResult = null != currentUser;
         const tmp8 = importAll;
         if (isRoleHigherResult) {
-          const tmp8Result = tmp8(5123);
+          const tmp8Result = tmp8(5126);
           isRoleHigherResult = tmp8Result.isRoleHigher(stateFromStores, currentUser.id, highestRole, highestRole1);
         }
         return isRoleHigherResult;

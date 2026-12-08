@@ -1,24 +1,24 @@
-// Module ID: 18681
-// Function ID: 18682
+// Module ID: 18694
+// Function ID: 18695
 // Name: useSoundGrid
-// Dependencies: [32, 19, 5035, 5057, 5118, 5089, 1389, 5395, 6688, 1391, 6690, 8446, 18682, 504, 2179, 18683, 9075, 5717, 18684, 2]
+// Dependencies: [32, 19, 5038, 5060, 5121, 5092, 1389, 5398, 6691, 1391, 6693, 8453, 18695, 504, 2179, 18696, 9083, 5720, 18697, 2]
 // Exports: addNitroPremiumSoundsSection, default, useSearchCategories
 
-// Module 18681 (useSoundGrid)
+// Module 18694 (useSoundGrid)
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import SoundboardTypes from "SoundboardTypes" /* 6690 */;
-import useManageResourcePermissions from "useManageResourcePermissions" /* 9075 */;
-import useSoundOrganizer from "useSoundOrganizer" /* 18682 */;
-import TopSoundboardSoundsActionCreators from "TopSoundboardSoundsActionCreators" /* 18684 */;
+import SoundboardTypes from "SoundboardTypes" /* 6693 */;
+import useManageResourcePermissions from "useManageResourcePermissions" /* 9083 */;
+import useSoundOrganizer from "useSoundOrganizer" /* 18695 */;
+import TopSoundboardSoundsActionCreators from "TopSoundboardSoundsActionCreators" /* 18697 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import GuildStore from "GuildStore" /* 5060 */;
+import PermissionStore from "PermissionStore" /* 5121 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
 import UserStore from "UserStore" /* 1389 */;
-import SoundboardStore from "SoundboardStore" /* 5395 */;
-import SoundboardConstants from "SoundboardConstants" /* 6688 */;
+import SoundboardStore from "SoundboardStore" /* 5398 */;
+import SoundboardConstants from "SoundboardConstants" /* 6691 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -370,11 +370,11 @@ export default function useSoundGrid(guild_id) {
           return obj;
         });
         const length = value6.length;
-        const tmp10Result = tmp10(8446);
+        const tmp10Result = tmp10(8453);
         const tmp17 = !(length < tmp10Result.getMaxSoundboardSlots(stateFromStores1) && tmp45) && 0 !== mapped.length || tmp19;
         if (!tmp17) {
           let push = mapped.push;
-          const obj7 = { type: tmp10(6690).SoundboardSoundItemType.ADD_SOUND, guild: stateFromStores1 };
+          const obj7 = { type: tmp10(6693).SoundboardSoundItemType.ADD_SOUND, guild: stateFromStores1 };
           let arr = push(obj7);
         }
         if (tmp19) {
@@ -383,7 +383,7 @@ export default function useSoundGrid(guild_id) {
         if (!tmp19) {
           const obj8 = { categoryInfo: obj9, key: stateFromStores1.id, items: mapped };
           const push2 = items.push;
-          obj9 = { type: tmp10(6690).SoundboardSoundGridSectionType.GUILD, guild: stateFromStores1, isNitroLocked: false };
+          obj9 = { type: tmp10(6693).SoundboardSoundGridSectionType.GUILD, guild: stateFromStores1, isNitroLocked: false };
           push2(obj8);
         }
       }
@@ -394,15 +394,15 @@ export default function useSoundGrid(guild_id) {
         }
         const push3 = items.push;
         const obj10 = {
-          key: tmp10(6690).SoundboardSoundGridSectionType.DEFAULTS,
+          key: tmp10(6693).SoundboardSoundGridSectionType.DEFAULTS,
           categoryInfo: obj11,
           items: result1.map((sound, index) => {
                 const obj = { type: categories(length[10]).SoundboardSoundItemType.SOUND, sound, index };
                 return obj;
               })
         };
-        obj11 = { type: tmp10(6690).SoundboardSoundGridSectionType.DEFAULTS };
-        const sortSoundsOldestToNewestCreationDate = tmp10(18682).sortSoundsOldestToNewestCreationDate;
+        obj11 = { type: tmp10(6693).SoundboardSoundGridSectionType.DEFAULTS };
+        const sortSoundsOldestToNewestCreationDate = tmp10(18695).sortSoundsOldestToNewestCreationDate;
         result1 = value7;
         if (null != sortSoundsOldestToNewestCreationDate) {
           result1 = sortSoundsOldestToNewestCreationDate(value7);
@@ -422,15 +422,15 @@ export default function useSoundGrid(guild_id) {
         }
         const push4 = items.push;
         const obj13 = {
-          key: tmp10(6690).SoundboardSoundGridSectionType.DEFAULTS,
+          key: tmp10(6693).SoundboardSoundGridSectionType.DEFAULTS,
           categoryInfo: obj14,
           items: result2.map((sound, index) => {
                 const obj = { type: categories(length[10]).SoundboardSoundItemType.SOUND, sound, index };
                 return obj;
               })
         };
-        obj14 = { type: tmp10(6690).SoundboardSoundGridSectionType.DEFAULTS };
-        const sortSoundsOldestToNewestCreationDate2 = tmp10(18682).sortSoundsOldestToNewestCreationDate;
+        obj14 = { type: tmp10(6693).SoundboardSoundGridSectionType.DEFAULTS };
+        const sortSoundsOldestToNewestCreationDate2 = tmp10(18695).sortSoundsOldestToNewestCreationDate;
         result2 = value8;
         if (null != sortSoundsOldestToNewestCreationDate2) {
           result2 = sortSoundsOldestToNewestCreationDate2(value8);
@@ -456,7 +456,7 @@ export default function useSoundGrid(guild_id) {
 };
 export function addNitroPremiumSoundsSection(arr, arr2, arg2) {
   let obj2;
-  const f116465 = (categoryInfo) => categoryInfo.categoryInfo.type === FAVORITES;
+  const f116577 = (categoryInfo) => categoryInfo.categoryInfo.type === FAVORITES;
   if (0 === arr2.length) {
     return arr;
   } else {
@@ -474,15 +474,15 @@ export function addNitroPremiumSoundsSection(arr, arr2, arg2) {
     const tmp16 = require;
     if (arg2) {
       const FREQUENTLY_USED = SoundboardSoundGridSectionType.FREQUENTLY_USED;
-      let found = arr.find(f116465);
+      let found = arr.find(f116577);
       if (found == null) {
-        const FAVORITES = tmp16(6690).SoundboardSoundGridSectionType.FAVORITES;
-        found = arr.find(f116465);
+        const FAVORITES = tmp16(6693).SoundboardSoundGridSectionType.FAVORITES;
+        found = arr.find(f116577);
       }
       found1 = found;
     } else {
       const DEFAULTS = SoundboardSoundGridSectionType.DEFAULTS;
-      found1 = arr.find(f116465);
+      found1 = arr.find(f116577);
     }
     if (null == found1) {
       let tmp11 = arr;

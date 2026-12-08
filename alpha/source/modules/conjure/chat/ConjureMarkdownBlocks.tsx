@@ -1,10 +1,10 @@
-// Module ID: 19027
-// Function ID: 19028
+// Module ID: 19040
+// Function ID: 19041
 // Name: ConjureMarkdownBlocks
 // Dependencies: [2]
 // Exports: splitMarkdownBlocks
 
-// Module 19027 (ConjureMarkdownBlocks)
+// Module 19040 (ConjureMarkdownBlocks)
 import size from "module_2" /* 2 */;
 
 const re0 = /^( *)([-*]|\d+\.) +(.*)$/;

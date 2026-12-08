@@ -1,13 +1,13 @@
-// Module ID: 15571
-// Function ID: 15572
+// Module ID: 15584
+// Function ID: 15585
 // Name: LocalAppDetectionUtils
-// Dependencies: [5, 5858, 1071, 15570, 1361, 5890, 1258, 572, 2]
+// Dependencies: [5, 5861, 1071, 15583, 1361, 5893, 1258, 572, 2]
 // Exports: detectLocalApps
 
-// Module 15571 (LocalAppDetectionUtils)
-import LocalAppDetectionTypes from "LocalAppDetectionTypes" /* 15570 */;
+// Module 15584 (LocalAppDetectionUtils)
+import LocalAppDetectionTypes from "LocalAppDetectionTypes" /* 15583 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConsentStore from "ConsentStore" /* 5858 */;
+import ConsentStore from "ConsentStore" /* 5861 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -53,6 +53,7 @@ function getDetectableApp(arg0) {
   }
 }
 let obj = function _detectLocalApps() {
+  let constants;
   obj = _asyncToGenerator(async (result) => {
     let c7 = 0;
     let c8 = 0;

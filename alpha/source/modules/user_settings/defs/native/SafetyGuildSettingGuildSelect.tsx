@@ -1,19 +1,19 @@
-// Module ID: 17998
-// Function ID: 17999
+// Module ID: 18012
+// Function ID: 18013
 // Name: SafetyGuildSettingGuildSelect
-// Dependencies: [19, 6043, 16609, 17999, 8417, 5617, 18000, 2124, 18001, 1113, 11776, 2]
+// Dependencies: [19, 6046, 16622, 18013, 8424, 5620, 18014, 2124, 18015, 1113, 11785, 2]
 
-// Module 17998 (SafetyGuildSettingGuildSelect)
+// Module 18012 (SafetyGuildSettingGuildSelect)
 import intl2 from "intl" /* 1113 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import SettingsConstants from "SettingsConstants" /* 8417 */;
-import useDMPermissionsOverrideCount from "useDMPermissionsOverrideCount" /* 18001 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import SettingsConstants from "SettingsConstants" /* 8424 */;
+import useDMPermissionsOverrideCount from "useDMPermissionsOverrideCount" /* 18015 */;
 import react from "react" /* 19 */;
-import SortedGuildStore from "SortedGuildStore" /* 6043 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 16609 */;
-import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 17999 */;
-import SettingBuilders from "SettingBuilders" /* 11776 */;
+import SortedGuildStore from "SortedGuildStore" /* 6046 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 16622 */;
+import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 18013 */;
+import SettingBuilders from "SettingBuilders" /* 11785 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -53,7 +53,7 @@ let obj = {
   parent: MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   onPress: function onGuildSelectPress() {
     const obj = ActionSheetActionCreatorsDefault;
-    obj.openLazy(asyncRequire(18000, dependencyMap.paths), "SettingsPrivacyAndSafetyGuildSelectActionSheet");
+    obj.openLazy(asyncRequire(18014, dependencyMap.paths), "SettingsPrivacyAndSafetyGuildSelectActionSheet");
   }
 };
 const guildSelector = SettingBuilders.createGuildSelector(obj);

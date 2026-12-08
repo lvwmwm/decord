@@ -1,12 +1,12 @@
-// Module ID: 20327
-// Function ID: 20328
+// Module ID: 20340
+// Function ID: 20341
 // Name: MessageRemindersNotificationManager
-// Dependencies: [11512, 572, 1088, 7563, 2]
+// Dependencies: [11521, 572, 1088, 7566, 2]
 
-// Module 20327 (MessageRemindersNotificationManager)
+// Module 20340 (MessageRemindersNotificationManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11512 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11521 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;

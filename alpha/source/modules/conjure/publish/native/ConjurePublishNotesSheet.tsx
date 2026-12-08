@@ -1,25 +1,25 @@
-// Module ID: 19158
-// Function ID: 19159
+// Module ID: 19171
+// Function ID: 19172
 // Name: ConjurePublishNotesSheet
-// Dependencies: [5, 32, 19, 17, 5057, 5128, 1389, 21, 5186, 575, 19159, 5617, 11562, 1113, 4338, 7651, 7595, 7398, 5708, 5804, 5722, 2]
+// Dependencies: [5, 32, 19, 17, 5060, 5131, 1389, 21, 5189, 575, 19172, 5620, 11571, 1113, 4340, 7655, 7598, 7401, 5711, 5807, 5725, 2]
 // Exports: default
 
-// Module 19158 (ConjurePublishNotesSheet)
+// Module 19171 (ConjurePublishNotesSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1113 */;
-import _modDef4338 from "module_4338" /* 4338 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5617 */;
-import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 11562 */;
-import useConjurePatchNotesComposerDefault from "useConjurePatchNotesComposer" /* 19159 */;
+import _modDef4340 from "module_4340" /* 4340 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5620 */;
+import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 11571 */;
+import useConjurePatchNotesComposerDefault from "useConjurePatchNotesComposer" /* 19172 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import RelationshipStore from "RelationshipStore" /* 5128 */;
+import GuildStore from "GuildStore" /* 5060 */;
+import RelationshipStore from "RelationshipStore" /* 5131 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, dependencyMap, importDefault;
@@ -113,7 +113,7 @@ export default function ConjurePublishNotesSheet(guildId) {
         return pickChannel(id.id);
       }
     };
-    obj3 = { title: intl.string(_modDef4338.Gd63Fl) };
+    obj3 = { title: intl.string(_modDef4340.Gd63Fl) };
     ActionSheetActionCreators;
     tmp2 = ChannelPickerActionSheetDefault;
     intl = intl10.intl;
@@ -180,43 +180,43 @@ export default function ConjurePublishNotesSheet(guildId) {
     }
   }), items2);
   let obj = { startExpanded: true, header: closure_10(BottomSheetTitleHeader, obj2), children: tmp15(tmp16, obj3) };
-  const ActionSheet = guildId(7651).ActionSheet;
-  obj2 = { title: intl.formatToPlainString(_modDef4338.lsYQII, { projectName }) };
-  BottomSheetTitleHeader = guildId(7595).BottomSheetTitleHeader;
+  const ActionSheet = guildId(7655).ActionSheet;
+  obj2 = { title: intl.formatToPlainString(_modDef4340.lsYQII, { projectName }) };
+  BottomSheetTitleHeader = guildId(7598).BottomSheetTitleHeader;
   intl = guildId(1113).intl;
   obj3 = { style: tmp.container, children: items4 };
   let tmp15Result = null;
   if (channels.length > 0) {
     let combined;
     let obj4 = { style: tmp.notesSection, children: items3 };
-    const obj5 = { label: intl2.string(_modDef4338.r4du8k), placeholder: string(drafting ? tmp6Result.aYQksU : tmp6Result["3hV1Gc"]), description: stringResult, errorMessage: stringResult1, maxLength: maxNotesLength, value: str, onChange: callback, disabled: sending };
-    const TextArea = tmp14(7398).TextArea;
+    const obj5 = { label: intl2.string(_modDef4340.r4du8k), placeholder: string(drafting ? tmp6Result.aYQksU : tmp6Result["3hV1Gc"]), description: stringResult, errorMessage: stringResult1, maxLength: maxNotesLength, value: str, onChange: callback, disabled: sending };
+    const TextArea = tmp14(7401).TextArea;
     intl2 = tmp14(1113).intl;
     const intl3 = tmp14(1113).intl;
     string = intl3.string;
-    tmp6Result = _modDef4338;
+    tmp6Result = _modDef4340;
     stringResult = undefined;
     if (draftFailed) {
       const intl4 = tmp14(1113).intl;
-      stringResult = intl4.string(tmp6(4338)["Em8bo+"]);
+      stringResult = intl4.string(tmp6(4340)["Em8bo+"]);
     }
     stringResult1 = undefined;
     if (first) {
       const intl5 = tmp14(1113).intl;
-      stringResult1 = intl5.string(tmp6(4338)["6oEjjD"]);
+      stringResult1 = intl5.string(tmp6(4340)["6oEjjD"]);
     }
     items3 = [tmp13(TextArea, obj5), ];
-    const Text = tmp14(5708).Text;
+    const Text = tmp14(5711).Text;
     const intl6 = tmp14(1113).intl;
     const format = intl6.format;
-    const prop = tmp6(4338)["1lVhj/"];
+    const prop = tmp6(4340)["1lVhj/"];
     if (null != selectedChannel) {
       const _HermesInternal = HermesInternal;
-      const tmp14Result = guildId(5804);
+      const tmp14Result = guildId(5807);
       combined = "#" + tmp14Result.computeChannelName(selectedChannel, callback2, trimmed);
     } else {
       const intl7 = tmp14(1113).intl;
-      combined = intl7.string(tmp6(4338)["7CvxMC"]);
+      combined = intl7.string(tmp6(4340)["7CvxMC"]);
     }
     const obj6 = { channel: combined, onPick: fn };
     fn = callback1;
@@ -232,11 +232,11 @@ export default function ConjurePublishNotesSheet(guildId) {
   items4 = [tmp15Result, ];
   const obj8 = { style: tmp.actions, children: items5 };
   const obj9 = { variant: "tertiary", grow: true, text: intl8.string(guildId(1113).t["ETE/oC"]), onPress: callback2 };
-  const Button = tmp14(5722).Button;
+  const Button = tmp14(5725).Button;
   intl8 = tmp14(1113).intl;
   items5 = [tmp13(Button, obj9), ];
-  const obj10 = { variant: "primary", grow: true, text: intl9.string(_modDef4338["69aIG4"]), loading: sending, disabled: "" === trimmed || trimmed.length > maxNotesLength || null == selectedChannel || sending, onPress: callback3 };
-  const Button2 = tmp14(5722).Button;
+  const obj10 = { variant: "primary", grow: true, text: intl9.string(_modDef4340["69aIG4"]), loading: sending, disabled: "" === trimmed || trimmed.length > maxNotesLength || null == selectedChannel || sending, onPress: callback3 };
+  const Button2 = tmp14(5725).Button;
   intl9 = tmp14(1113).intl;
   items5[1] = tmp13(Button2, obj10);
   items4[1] = closure_11(markEdited, obj8);

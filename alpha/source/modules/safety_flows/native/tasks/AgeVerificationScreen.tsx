@@ -1,19 +1,19 @@
-// Module ID: 20873
-// Function ID: 20874
+// Module ID: 20886
+// Function ID: 20887
 // Name: AgeVerificationScreen
-// Dependencies: [19, 17, 1389, 1071, 21, 5186, 1271, 20866, 504, 12464, 20861, 2122, 5844, 20869, 7986, 1113, 3238, 3562, 7975, 2194, 15430, 5856, 5708, 12466, 2]
+// Dependencies: [19, 17, 1389, 1071, 21, 5189, 1271, 20879, 504, 12474, 20874, 2122, 5847, 20882, 7990, 1113, 3240, 3564, 7979, 2194, 15443, 5859, 5711, 12476, 2]
 // Exports: default
 
-// Module 20873 (AgeVerificationScreen)
+// Module 20886 (AgeVerificationScreen)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import Server from "Server" /* 2122 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5844 */;
-import types from "types" /* 20861 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5847 */;
+import types from "types" /* 20874 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 const Pressable = react_native.Pressable;
@@ -24,6 +24,7 @@ let result = size.fileFinishedImporting("modules/safety_flows/native/tasks/AgeVe
 
 export default function AgeVerificationScreen() {
   let ageVerificationMethods;
+  let constants;
   let currentUser;
   let intl3;
   let loading;

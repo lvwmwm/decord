@@ -1,13 +1,13 @@
-// Module ID: 19095
-// Function ID: 19096
+// Module ID: 19108
+// Function ID: 19109
 // Name: useConjureManualAppBuildRequest
-// Dependencies: [32, 19, 1113, 4338, 19096, 2]
+// Dependencies: [32, 19, 1113, 4340, 19109, 2]
 // Exports: default
 
-// Module 19095 (useConjureManualAppBuildRequest)
+// Module 19108 (useConjureManualAppBuildRequest)
 import intl2 from "intl" /* 1113 */;
-import _modDef4338 from "module_4338" /* 4338 */;
-import ConjureAppBuildRequest from "ConjureAppBuildRequest" /* 19096 */;
+import _modDef4340 from "module_4340" /* 4340 */;
+import ConjureAppBuildRequest from "ConjureAppBuildRequest" /* 19109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -40,7 +40,7 @@ export default function useConjureManualAppBuildRequest(projectId) {
     let obj2;
     let trimmed;
     const obj = { projectId, request: obj2, clearComposer };
-    obj2 = { id: "manual:" + projectId + ":" + Date.now(), summary: intl.string(_modDef4338["o2++BO"]), prompt: trimmed.slice(0, ConjureAppBuildRequest.CONJURE_APP_BUILD_PROMPT_MAX_LENGTH) };
+    obj2 = { id: "manual:" + projectId + ":" + Date.now(), summary: intl.string(_modDef4340["o2++BO"]), prompt: trimmed.slice(0, ConjureAppBuildRequest.CONJURE_APP_BUILD_PROMPT_MAX_LENGTH) };
     intl = intl2.intl;
     trimmed = str.trim();
     return callback(obj);

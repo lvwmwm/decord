@@ -1,16 +1,16 @@
-// Module ID: 18339
-// Function ID: 18340
+// Module ID: 18353
+// Function ID: 18354
 // Name: UnclaimedGamesActionCreators
-// Dependencies: [5, 18340, 1071, 1287, 572, 504, 1088, 559, 2]
+// Dependencies: [5, 18354, 1071, 1287, 572, 504, 1088, 559, 2]
 // Exports: useHasUnclaimedGames, useUnclaimedGameIdsForGuild
 
-// Module 18339 (UnclaimedGamesActionCreators)
+// Module 18353 (UnclaimedGamesActionCreators)
 import BackoffDefault from "Backoff" /* 559 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UnclaimedGamesStore from "UnclaimedGamesStore" /* 18340 */;
+import UnclaimedGamesStore from "UnclaimedGamesStore" /* 18354 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
 
@@ -20,6 +20,7 @@ function fetchUnclaimedGames() {
   return obj(...arguments);
 }
 let obj = function _fetchUnclaimedGames() {
+  let constants;
   obj = _asyncToGenerator(async (arg0, value) => {
     if (c3 === 2) {
       c3 = 3;

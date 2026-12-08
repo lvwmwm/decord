@@ -1,13 +1,13 @@
-// Module ID: 18898
-// Function ID: 18899
+// Module ID: 18911
+// Function ID: 18912
 // Name: conjureBuilderOpened
-// Dependencies: [19, 5370, 504, 7817, 2]
+// Dependencies: [19, 5373, 504, 7821, 2]
 // Exports: useTrackConjureBuilderOpened
 
-// Module 18898 (conjureBuilderOpened)
-import ConjureAnalytics from "ConjureAnalytics" /* 7817 */;
+// Module 18911 (conjureBuilderOpened)
+import ConjureAnalytics from "ConjureAnalytics" /* 7821 */;
 import react from "react" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5373 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

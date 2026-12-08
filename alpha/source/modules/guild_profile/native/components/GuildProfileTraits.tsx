@@ -1,19 +1,19 @@
-// Module ID: 14550
-// Function ID: 14551
+// Module ID: 14559
+// Function ID: 14560
 // Name: GuildProfileTraits
-// Dependencies: [19, 17, 21, 5186, 575, 1416, 5136, 7576, 5708, 2]
+// Dependencies: [19, 17, 21, 5189, 575, 1416, 5139, 7579, 5711, 2]
 // Exports: default
 
-// Module 14550 (GuildProfileTraits)
+// Module 14559 (GuildProfileTraits)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 5136 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import EmojiDefault from "Emoji" /* 7576 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 5139 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import EmojiDefault from "Emoji" /* 7579 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

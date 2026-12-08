@@ -1,12 +1,12 @@
-// Module ID: 7355
-// Function ID: 7356
+// Module ID: 7358
+// Function ID: 7359
 // Name: useNavigationTheme
-// Dependencies: [19, 5699, 575, 5193, 1506, 2]
+// Dependencies: [19, 5702, 575, 5196, 1506, 2]
 // Exports: useNavigationTheme
 
-// Module 7355 (useNavigationTheme)
+// Module 7358 (useNavigationTheme)
 import Link from "Link" /* 1506 */;
-import shared from "shared" /* 5193 */;
+import shared from "shared" /* 5196 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

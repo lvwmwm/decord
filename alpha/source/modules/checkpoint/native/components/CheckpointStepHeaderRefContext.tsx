@@ -1,10 +1,10 @@
-// Module ID: 12579
-// Function ID: 12580
+// Module ID: 12589
+// Function ID: 12590
 // Name: CheckpointStepHeaderRefContext
-// Dependencies: [32, 19, 21, 5691, 5701, 2]
+// Dependencies: [32, 19, 21, 5694, 5704, 2]
 // Exports: CheckpointStepFocusProvider
 
-// Module 12579 (CheckpointStepHeaderRefContext)
+// Module 12589 (CheckpointStepHeaderRefContext)
 import Fragment from "Fragment" /* 21 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -37,7 +37,7 @@ export function CheckpointStepFocusProvider(arg0) {
       return tmp;
     });
   }, []);
-  let obj = first(5691);
+  let obj = first(5694);
   isScreenReaderEnabled = obj.useIsScreenReaderEnabled();
   const items = [route, first, isScreenReaderEnabled];
   const effect = react.useEffect(() => {

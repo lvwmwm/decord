@@ -1,16 +1,16 @@
-// Module ID: 8948
-// Function ID: 8949
+// Module ID: 8956
+// Function ID: 8957
 // Name: ForwardingAnalyticsUtils
-// Dependencies: [19, 5035, 1071, 1258, 5567, 12, 2]
+// Dependencies: [19, 5038, 1071, 1258, 5570, 12, 2]
 // Exports: trackForwardCancel, trackForwardCopyLink, trackForwardSent, trackForwardStart, useTrackForwardAddRecipientOnce, useTrackForwardEditContextMessageOnce, useTrackForwardEditSearchOnce
 
-// Module 8948 (ForwardingAnalyticsUtils)
+// Module 8956 (ForwardingAnalyticsUtils)
 import _mod12 from "module_12" /* 12 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5567 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5570 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;
@@ -59,7 +59,7 @@ export function trackForwardSent(arg0) {
       guild_id = channel.guild_id;
     }
     const merged = Object.assign(collectGuildAnalyticsMetadata(guild_id));
-    const tmp14Result = tmp14(5567);
+    const tmp14Result = tmp14(5570);
     const merged1 = Object.assign(tmp14Result.collectChannelAnalyticsMetadata(channel));
     track(MESSAGE_SHORTCUT_ACTION_SENT, obj2);
   }
@@ -71,6 +71,7 @@ export function trackForwardCopyLink(channel_id, id) {
 }
 export function useTrackForwardAddRecipientOnce() {
   return react.useMemo(() => {
+    let constants;
     let obj = _mod12;
     return obj.once((channel_id, message_id, has_query) => {
       const obj = closure_1_1(closure_1_2[3]);
@@ -81,6 +82,7 @@ export function useTrackForwardAddRecipientOnce() {
 }
 export function useTrackForwardEditSearchOnce() {
   return react.useMemo(() => {
+    let constants;
     let obj = _mod12;
     return obj.once((channel_id, message_id) => {
       const obj = closure_1_1(closure_1_2[3]);
@@ -91,6 +93,7 @@ export function useTrackForwardEditSearchOnce() {
 }
 export function useTrackForwardEditContextMessageOnce() {
   return react.useMemo(() => {
+    let constants;
     let obj = _mod12;
     return obj.once((channel_id, message_id) => {
       const obj = closure_1_1(closure_1_2[3]);

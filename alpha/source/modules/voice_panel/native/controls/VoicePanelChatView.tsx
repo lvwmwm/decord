@@ -1,23 +1,23 @@
-// Module ID: 13152
-// Function ID: 13153
+// Module ID: 13162
+// Function ID: 13163
 // Name: VoicePanelChatView
-// Dependencies: [19, 17, 11583, 1071, 21, 5186, 5751, 1108, 13150, 1113, 10578, 11584, 1658, 10545, 9029, 1499, 1633, 13153, 7953, 5358, 11798, 5247, 5688, 13154, 11574, 2]
+// Dependencies: [19, 17, 11592, 1071, 21, 5189, 5754, 1108, 13160, 1113, 10588, 11593, 1658, 10555, 9037, 1499, 1633, 13163, 7957, 5361, 11807, 5250, 5691, 13164, 11583, 2]
 
-// Module 13152 (VoicePanelChatView)
+// Module 13162 (VoicePanelChatView)
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1113 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5751 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7953 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10545 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10578 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11583 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11584 */;
-import ChatFloatingNavButtonDefault from "ChatFloatingNavButton" /* 13150 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5754 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7957 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10555 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10588 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11592 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11593 */;
+import ChatFloatingNavButtonDefault from "ChatFloatingNavButton" /* 13160 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -34,6 +34,7 @@ let obj = { container: { flex: 1, overflow: "hidden", paddingTop: CONTROLS_DRAWE
 let closure_8 = createStyles.createStyles(obj);
 let closure_9 = { code: "(function VoicePanelChatViewTsx1(){let[windowDimensions]=this.__closure;return{width:windowDimensions.get().width,height:windowDimensions.get().height};})" };
 const memoResult = react.memo(function VoicePanelDismissChatButton() {
+  let constants;
   let intl;
   const callback = react.useCallback(() => {
     const ComponentDispatch = require("ComponentDispatchUtils").ComponentDispatch;
@@ -73,6 +74,7 @@ let closure_10 = react.memo(function GradientHack() {
 const memoResult1 = react.memo(function VoicePanelChatView(shown) {
   let AccessibilityView;
   let ThemeContextProvider;
+  let constants;
   let intl;
   let items2;
   let items3;

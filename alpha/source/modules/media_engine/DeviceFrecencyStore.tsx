@@ -1,17 +1,17 @@
-// Module ID: 5401
-// Function ID: 5402
+// Module ID: 5404
+// Function ID: 5405
 // Name: DeviceFrecencyStore
-// Dependencies: [2136, 1389, 5398, 5402, 5410, 504, 12, 572, 2]
+// Dependencies: [2136, 1389, 5401, 5405, 5413, 504, 12, 572, 2]
 
-// Module 5401 (DeviceFrecencyStore)
+// Module 5404 (DeviceFrecencyStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import TimeUtils from "TimeUtils" /* 5402 */;
-import FrecencyDefault from "Frecency" /* 5410 */;
+import TimeUtils from "TimeUtils" /* 5405 */;
+import FrecencyDefault from "Frecency" /* 5413 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 import UserStore from "UserStore" /* 1389 */;
-import Constants from "Constants" /* 5398 */;
+import Constants from "Constants" /* 5401 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

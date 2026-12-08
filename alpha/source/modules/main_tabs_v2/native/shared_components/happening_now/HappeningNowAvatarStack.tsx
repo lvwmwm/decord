@@ -1,21 +1,21 @@
-// Module ID: 18237
-// Function ID: 18238
+// Module ID: 18251
+// Function ID: 18252
 // Name: HappeningNowAvatarStack
-// Dependencies: [32, 19, 17, 2195, 15433, 21, 5186, 575, 1188, 1658, 563, 5719, 1711, 8766, 5708, 2030, 18238, 2]
+// Dependencies: [32, 19, 17, 2195, 15446, 21, 5189, 575, 1188, 1658, 563, 5722, 1711, 8774, 5711, 2030, 18252, 2]
 // Exports: HappeningNowAvatarStack
 
-// Module 18237 (HappeningNowAvatarStack)
+// Module 18251 (HappeningNowAvatarStack)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import spring_spring from "spring/spring" /* 5719 */;
-import ClipView from "ClipView" /* 8766 */;
-import ChannelAnimationConstants from "ChannelAnimationConstants" /* 15433 */;
+import spring_spring from "spring/spring" /* 5722 */;
+import ClipView from "ClipView" /* 8774 */;
+import ChannelAnimationConstants from "ChannelAnimationConstants" /* 15446 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import LocaleStore_mod from "LocaleStore" /* 2195 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

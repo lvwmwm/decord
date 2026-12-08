@@ -1,29 +1,24 @@
 // Module ID: 7164
 // Function ID: 7165
 // Name: react
-// Dependencies: [19, 6944]
-// Exports: useBottomSheetContentSizeSetter
+// Dependencies: [19, 6943]
+// Exports: useBottomSheetTimingConfigs
 
 // Module 7164 (react)
 import react from "react" /* 19 */;
-import _mod6944 from "module_6944" /* 6944 */;
+import GESTURE_SOURCE from "GESTURE_SOURCE" /* 6943 */;
 
-const useCallback = react.useCallback;
+const useMemo = react.useMemo;
 
-export function useBottomSheetContentSizeSetter() {
-  let items;
-  const obj = _mod6944;
-  const bottomSheetInternal = obj.useBottomSheetInternal();
-  const enableDynamicSizing = bottomSheetInternal.enableDynamicSizing;
-  const animatedContentHeight = bottomSheetInternal.animatedContentHeight;
-  const obj2 = {
-    setContentSize: useCallback((arg0) => {
-      const tmp = enableDynamicSizing;
-      if (tmp) {
-        const result = animatedContentHeight.set(arg0);
-      }
-    }, items)
-  };
-  items = [enableDynamicSizing, animatedContentHeight];
-  return obj2;
-}
+export const useBottomSheetTimingConfigs = (arg0) => {
+  const easing = arg0;
+  const items = [, , ];
+  ({ duration: arr[0], easing: arr[1], reduceMotion: arr[2] } = arg0);
+  return useMemo(() => {
+    let ANIMATION_DURATION;
+    const ANIMATION_EASING = easing.easing || GESTURE_SOURCE.ANIMATION_EASING;
+    const obj = { easing: ANIMATION_EASING, duration: ANIMATION_DURATION, reduceMotion: easing.reduceMotion };
+    ANIMATION_DURATION = tmp.duration || GESTURE_SOURCE.ANIMATION_DURATION;
+    return obj;
+  }, items);
+};

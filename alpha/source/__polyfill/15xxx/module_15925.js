@@ -1,14 +1,21 @@
 // Module ID: 15925
 // Function ID: 15926
-// Dependencies: [15911]
+// Dependencies: []
 
 // Module 15925
-import _mod15911 from "module_15911" /* 15911 */;
+let closure_0 = Object.freeze({ loose: true });
+let closure_1 = Object.freeze({});
 
-
-export default (arg0, arg1, arg2) => {
-  const compare = new _mod15911(arg0, arg2).compare;
-  new _mod15911(arg0, arg2);
-  const tmp2 = new _mod15911(arg1, arg2);
-  return compare(tmp2);
+export default (arg0) => {
+  let tmp2;
+  let tmp = arg0;
+  if (tmp) {
+    if (typeof tmp !== "object") {
+      tmp = closure_0;
+    }
+    tmp2 = tmp;
+  } else {
+    tmp2 = closure_1;
+  }
+  return tmp2;
 };

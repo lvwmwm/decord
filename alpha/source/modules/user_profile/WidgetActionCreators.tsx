@@ -1,9 +1,9 @@
-// Module ID: 14884
-// Function ID: 14885
+// Module ID: 14897
+// Function ID: 14898
 // Name: WidgetActionCreators
-// Dependencies: [5, 1389, 1071, 572, 1287, 7792, 1244, 2]
+// Dependencies: [5, 1389, 1071, 572, 1287, 7796, 1244, 2]
 
-// Module 14884 (WidgetActionCreators)
+// Module 14897 (WidgetActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
@@ -11,7 +11,7 @@ import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
-let c6, c7, closure_4, constants, currentUser;
+let c6, c7, closure_4, currentUser;
 
 const Endpoints = Constants.Endpoints;
 let obj = {
@@ -159,6 +159,7 @@ let obj = {
     })();
   },
   fetchSuggestedGames() {
+    let constants;
     return (async (arg0, value) => {
       if (c7 === 2) {
         c7 = 3;

@@ -1,14 +1,14 @@
-// Module ID: 12378
-// Function ID: 12379
+// Module ID: 12388
+// Function ID: 12389
 // Name: CheckboxActionComponent
-// Dependencies: [19, 21, 8608, 38, 2122, 12379, 2]
+// Dependencies: [19, 21, 8616, 38, 2122, 12389, 2]
 
-// Module 12378 (CheckboxActionComponent)
+// Module 12388 (CheckboxActionComponent)
 import Fragment from "Fragment" /* 21 */;
 import _modDef38 from "module_38" /* 38 */;
 import Server from "Server" /* 2122 */;
-import ComponentStateContext from "ComponentStateContext" /* 8608 */;
-import Checkbox from "Checkbox" /* 12379 */;
+import ComponentStateContext from "ComponentStateContext" /* 8616 */;
+import Checkbox from "Checkbox" /* 12389 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

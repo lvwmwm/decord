@@ -1,31 +1,31 @@
-// Module ID: 15250
-// Function ID: 15251
+// Module ID: 15263
+// Function ID: 15264
 // Name: ShareScreen
-// Dependencies: [5, 32, 19, 17, 13312, 15251, 5039, 5035, 5118, 1389, 1071, 8951, 8952, 21, 5186, 575, 1113, 504, 15252, 15253, 8953, 15254, 15255, 1258, 8975, 5748, 1381, 8939, 9915, 14660, 2124, 5630, 15256, 15257, 6835, 9012, 6809, 15258, 1188, 1630, 13769, 7352, 15261, 2]
+// Dependencies: [5, 32, 19, 17, 13322, 15264, 5042, 5038, 5121, 1389, 1071, 8959, 8960, 21, 5189, 575, 1113, 504, 15265, 15266, 8961, 15267, 15268, 1258, 8983, 5751, 1381, 8947, 9921, 14669, 2124, 5633, 15269, 15270, 6838, 9020, 6812, 15271, 1188, 1630, 13779, 7355, 15274, 2]
 // Exports: default
 
-// Module 15250 (ShareScreen)
+// Module 15263 (ShareScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import Pressables from "Pressables" /* 6809 */;
-import ForwardConstants from "ForwardConstants" /* 8951 */;
-import UserRowConstants from "UserRowConstants" /* 8952 */;
-import ShareAttachmentsDefault from "ShareAttachments" /* 15256 */;
-import ShareEmbedDefault from "ShareEmbed" /* 15257 */;
+import Pressables from "Pressables" /* 6812 */;
+import ForwardConstants from "ForwardConstants" /* 8959 */;
+import UserRowConstants from "UserRowConstants" /* 8960 */;
+import ShareAttachmentsDefault from "ShareAttachments" /* 15269 */;
+import ShareEmbedDefault from "ShareEmbed" /* 15270 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import MultiAccountStore from "MultiAccountStore" /* 13312 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15251 */;
-import ChannelRecord from "ChannelRecord" /* 5039 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
+import MultiAccountStore from "MultiAccountStore" /* 13322 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15264 */;
+import ChannelRecord from "ChannelRecord" /* 5042 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import PermissionStore from "PermissionStore" /* 5121 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let attachment_mimetypes, c4, channelId, closure_0, closure_1, closure_4, destination;

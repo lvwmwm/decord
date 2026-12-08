@@ -1,16 +1,16 @@
-// Module ID: 19758
-// Function ID: 19759
+// Module ID: 19771
+// Function ID: 19772
 // Name: NitroFileUploadAnnouncementPromoSheet
-// Dependencies: [19, 17, 5032, 21, 5186, 575, 5717, 10732, 19759, 1113, 2978, 5722, 2]
+// Dependencies: [19, 17, 5035, 21, 5189, 575, 5720, 10742, 19772, 1113, 2980, 5725, 2]
 // Exports: default
 
-// Module 19758 (NitroFileUploadAnnouncementPromoSheet)
+// Module 19771 (NitroFileUploadAnnouncementPromoSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5035 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -52,5 +52,5 @@ export default function NitroFileUploadAnnouncementPromoSheet(markAsDismissed) {
   ({ grow: true, size: "lg", variant: "primary", text: intl3.string(markAsDismissed(callback[9]).t["NX+WJN"]), onPress: callback1 });
   const Button = markAsDismissed(callback[11]).Button;
   intl3 = markAsDismissed(callback[9]).intl;
-  return <PromoSheet illustration={null} title={intl.string(require("module_2978").IyCdAU)} description={intl2.string(require("module_2978").LhfXZN)} onDismiss={callback1} actions={null} />;
+  return <PromoSheet illustration={null} title={intl.string(require("module_2980").IyCdAU)} description={intl2.string(require("module_2980").LhfXZN)} onDismiss={callback1} actions={null} />;
 };

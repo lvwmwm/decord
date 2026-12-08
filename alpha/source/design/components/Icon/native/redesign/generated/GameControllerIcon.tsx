@@ -1,14 +1,14 @@
-// Module ID: 7860
-// Function ID: 7861
+// Module ID: 7864
+// Function ID: 7865
 // Name: GameControllerIcon
-// Dependencies: [19, 21, 575, 5903, 7861, 2]
+// Dependencies: [19, 21, 575, 5906, 7865, 2]
 // Exports: GameControllerIcon
 
-// Module 7860 (GameControllerIcon)
+// Module 7864 (GameControllerIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5903 */;
-import AssetRegistry from "AssetRegistry" /* 7861 */;
+import BaseIconImage2 from "BaseIconImage" /* 5906 */;
+import AssetRegistry from "AssetRegistry" /* 7865 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

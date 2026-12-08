@@ -1,14 +1,14 @@
-// Module ID: 13749
-// Function ID: 13750
+// Module ID: 13759
+// Function ID: 13760
 // Name: useIsViewingPremiumMemberships
-// Dependencies: [1071, 5042, 5230, 5237, 2]
+// Dependencies: [1071, 5045, 5233, 5240, 2]
 // Exports: default
 
-// Module 13749 (useIsViewingPremiumMemberships)
+// Module 13759 (useIsViewingPremiumMemberships)
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 5042 */;
-import MemoryRouter from "MemoryRouter" /* 5230 */;
-import RouteUtils from "RouteUtils" /* 5237 */;
+import ChannelConstants from "ChannelConstants" /* 5045 */;
+import MemoryRouter from "MemoryRouter" /* 5233 */;
+import RouteUtils from "RouteUtils" /* 5240 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;

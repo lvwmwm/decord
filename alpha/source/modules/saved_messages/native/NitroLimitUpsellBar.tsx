@@ -1,20 +1,20 @@
-// Module ID: 10004
-// Function ID: 10005
+// Module ID: 10010
+// Function ID: 10011
 // Name: NitroLimitUpsellBar
-// Dependencies: [17, 21, 5186, 575, 8037, 5904, 10005, 5708, 1113, 10006, 5722, 2]
+// Dependencies: [17, 21, 5189, 575, 8043, 5907, 10011, 5711, 1113, 10012, 5725, 2]
 // Exports: default
 
-// Module 10004 (NitroLimitUpsellBar)
+// Module 10010 (NitroLimitUpsellBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import WarningIcon from "WarningIcon" /* 8037 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10005 */;
-import NitroUpsellButtonDefault from "NitroUpsellButton" /* 10006 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import FastImageDefault from "FastImage" /* 5907 */;
+import WarningIcon from "WarningIcon" /* 8043 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10011 */;
+import NitroUpsellButtonDefault from "NitroUpsellButton" /* 10012 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -65,7 +65,7 @@ export default function NitroLimitUpsellBar(isAtLimit) {
   if (isAtLimit) {
     Button = NitroUpsellButtonDefault;
   } else {
-    Button = tmp12(5722).Button;
+    Button = tmp12(5725).Button;
   }
   const obj6 = { size: "sm", text: intl2.string(intl3.t["8x0jKT"]), onPress, loading };
   intl2 = tmp12(1113).intl;

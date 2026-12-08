@@ -1,23 +1,23 @@
-// Module ID: 15858
-// Function ID: 15859
+// Module ID: 15871
+// Function ID: 15872
 // Name: WishlistViewerCoachmark
-// Dependencies: [19, 17, 5032, 21, 5186, 5904, 15859, 1113, 11458, 2]
+// Dependencies: [19, 17, 5035, 21, 5189, 5907, 15872, 1113, 11468, 2]
 // Exports: default
 
-// Module 15858 (WishlistViewerCoachmark)
+// Module 15871 (WishlistViewerCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1113 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import _modDef15859 from "module_15859" /* 15859 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5035 */;
+import FastImageDefault from "FastImage" /* 5907 */;
+import _modDef15872 from "module_15872" /* 15872 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 function CoachmarkImage() {
   const tmp = closure_7();
-  const obj3 = { uri: _modDef15859 };
+  const obj3 = { uri: _modDef15872 };
   FastImageDefault;
   return <View style={tmp.imageContainer}>{null}</View>;
 }
@@ -28,6 +28,7 @@ let closure_7 = createStyles.createStyles({ imageContainer: { alignItems: "cente
 const result = size.fileFinishedImporting("modules/user_profile/native/WishlistViewerCoachmark.tsx");
 
 export default function WishlistViewerCoachmark(isVisible) {
+  let constants;
   isVisible = isVisible.isVisible;
   const markAsDismissed = isVisible.markAsDismissed;
   const onViewWishlist = isVisible.onViewWishlist;

@@ -1,27 +1,27 @@
-// Module ID: 18803
-// Function ID: 18804
+// Module ID: 18816
+// Function ID: 18817
 // Name: ICYMIShareModal
-// Dependencies: [32, 5, 19, 17, 5035, 1071, 8952, 5191, 21, 5186, 575, 9191, 1113, 18804, 5899, 7296, 14646, 14658, 5722, 5755, 8953, 1257, 8574, 6009, 1633, 1499, 1381, 9012, 13769, 2]
+// Dependencies: [32, 5, 19, 17, 5038, 1071, 8960, 5194, 21, 5189, 575, 9199, 1113, 18817, 5902, 7299, 14655, 14667, 5725, 5758, 8961, 1257, 8582, 6012, 1633, 1499, 1381, 9020, 13779, 2]
 // Exports: GameShareModal, GuildEventShareModal
 
-// Module 18803 (ICYMIShareModal)
+// Module 18816 (ICYMIShareModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import MessageConstants from "MessageConstants" /* 5191 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5899 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7296 */;
-import UserRowConstants from "UserRowConstants" /* 8952 */;
-import ShareEventUtils from "ShareEventUtils" /* 9191 */;
-import useShareChatInputActions from "useShareChatInputActions" /* 14646 */;
+import MessageConstants from "MessageConstants" /* 5194 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5902 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7299 */;
+import UserRowConstants from "UserRowConstants" /* 8960 */;
+import ShareEventUtils from "ShareEventUtils" /* 9199 */;
+import useShareChatInputActions from "useShareChatInputActions" /* 14655 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -31,7 +31,7 @@ let closure_12;
 let obj2;
 let tmp5;
 let unpackModuleId;
-const ShareChatInputDefault = tmp5(14658);
+const ShareChatInputDefault = tmp5(14667);
 function GravityShareFooter(arg0) {
   let count;
   let handleMessageBlur;
@@ -73,7 +73,7 @@ function GravityShareFooter(arg0) {
     items2 = [unpackModuleId(ShareChatInputDefault, obj4), ];
     const obj5 = { variant: "primary", size: "md", text: stringResult, disabled: 0 === count, onPress: tmp17, loading: isSending };
     tmp17 = undefined;
-    const Button = tmp7(5722).Button;
+    const Button = tmp7(5725).Button;
     const tmp14 = authStore2;
     const tmp15 = View;
     const tmp16 = unpackModuleId;

@@ -1,12 +1,12 @@
-// Module ID: 7354
-// Function ID: 7355
+// Module ID: 7357
+// Function ID: 7358
 // Name: NavigatorGradientContext
-// Dependencies: [19, 21, 6835, 2]
+// Dependencies: [19, 21, 6838, 2]
 // Exports: NavigatorGradientProvider
 
-// Module 7354 (NavigatorGradientContext)
+// Module 7357 (NavigatorGradientContext)
 import Fragment from "Fragment" /* 21 */;
-import _mod6835 from "module_6835" /* 6835 */;
+import _mod6838 from "module_6838" /* 6838 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -18,7 +18,7 @@ export const NavigatorGradientContext = context;
 export function NavigatorGradientProvider(color) {
   color = color.color;
   const children = color.children;
-  const obj = _mod6835;
+  const obj = _mod6838;
   const headerHeight = obj.useHeaderHeight();
   const items = [color, headerHeight];
   return <context.Provider value={react.useMemo(() => ({ color, headerHeight }), items)}>{children}</context.Provider>;

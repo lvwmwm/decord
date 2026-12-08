@@ -1,18 +1,18 @@
-// Module ID: 20166
-// Function ID: 20167
+// Module ID: 20179
+// Function ID: 20180
 // Name: EmbeddedAppShimManager
-// Dependencies: [5381, 1071, 20167, 20170, 14237, 20171, 20172, 7563, 1108, 2]
+// Dependencies: [5384, 1071, 20180, 20183, 14245, 20184, 20185, 7566, 1108, 2]
 // Exports: requestShimLaunchTimings
 
-// Module 20166 (EmbeddedAppShimManager)
+// Module 20179 (EmbeddedAppShimManager)
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
-import EmbeddedAppShimActionCreators from "EmbeddedAppShimActionCreators" /* 14237 */;
-import protocol from "protocol" /* 20167 */;
-import embeddedAppShimKeybindsDefault from "embeddedAppShimKeybinds" /* 20170 */;
-import parseLaunchTimingsDefault from "parseLaunchTimings" /* 20171 */;
-import FramesStore from "FramesStore" /* 5381 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
+import EmbeddedAppShimActionCreators from "EmbeddedAppShimActionCreators" /* 14245 */;
+import protocol from "protocol" /* 20180 */;
+import embeddedAppShimKeybindsDefault from "embeddedAppShimKeybinds" /* 20183 */;
+import parseLaunchTimingsDefault from "parseLaunchTimings" /* 20184 */;
+import FramesStore from "FramesStore" /* 5384 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
 import size from "module_2" /* 2 */;
 
 let closure_7, importDefault;
@@ -60,7 +60,7 @@ function handleShimPipeOpen(iframeId) {
   let value = map.get(iframeId);
   if (null == value) {
     let obj2 = { iframeId, host: obj4.createEmbeddedAppShimHost(obj3), parentState: tmp3, connected: false, launchTimingsRequests: map };
-    obj4 = obj2(20172);
+    obj4 = obj2(20185);
     obj3 = {
       onConnect() {
           let obj4;

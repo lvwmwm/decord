@@ -1,19 +1,19 @@
-// Module ID: 7360
-// Function ID: 7361
+// Module ID: 7363
+// Function ID: 7364
 // Name: FormPhoneOrEmail
-// Dependencies: [19, 17, 21, 5186, 575, 6809, 1113, 5708, 7287, 7262, 7263, 7265, 2]
+// Dependencies: [19, 17, 21, 5189, 575, 6812, 1113, 5711, 7290, 7265, 7266, 7268, 2]
 // Exports: default
 
-// Module 7360 (FormPhoneOrEmail)
+// Module 7363 (FormPhoneOrEmail)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import Pressables from "Pressables" /* 6809 */;
-import PhoneOrEmailUtils from "PhoneOrEmailUtils" /* 7287 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import Pressables from "Pressables" /* 6812 */;
+import PhoneOrEmailUtils from "PhoneOrEmailUtils" /* 7290 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,45 +1,46 @@
-// Module ID: 17174
-// Function ID: 17175
+// Module ID: 17188
+// Function ID: 17189
 // Name: QuestContextMenu
-// Dependencies: [109, 19, 9626, 1071, 21, 8039, 7850, 1113, 1658, 9659, 504, 6055, 9801, 9786, 9672, 1381, 5932, 9656, 9803, 9677, 5195, 17132, 6059, 9662, 12381, 17103, 5917, 9674, 7643, 6823, 9665, 9766, 9991, 2]
+// Dependencies: [109, 19, 9634, 1071, 21, 8045, 7854, 1113, 1658, 9667, 504, 6058, 9807, 9792, 9679, 1381, 5935, 9664, 9809, 9684, 5198, 17146, 6062, 9670, 12391, 17117, 5920, 9681, 7647, 6826, 9672, 9773, 9997, 2]
 
-// Module 17174 (QuestContextMenu)
+// Module 17188 (QuestContextMenu)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1113 */;
+import intl7 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5195 */;
-import CopyIcon from "CopyIcon" /* 5917 */;
-import parseURLDefault from "parseURL" /* 5932 */;
-import QuestTypes from "QuestTypes" /* 6055 */;
-import AdCreativeType from "AdCreativeType" /* 6059 */;
-import CheckmarkLargeIcon2 from "CheckmarkLargeIcon" /* 6823 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7850 */;
-import IconButton2 from "IconButton" /* 8039 */;
-import QuestUtils from "QuestUtils" /* 9656 */;
-import QuestActionCreators from "QuestActionCreators" /* 9662 */;
-import captureAdUserAction from "captureAdUserAction" /* 9665 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9674 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9677 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9766 */;
-import QuestCopyUtils from "QuestCopyUtils" /* 9786 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9803 */;
-import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 12381 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 17103 */;
-import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17132 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5198 */;
+import CopyIcon from "CopyIcon" /* 5920 */;
+import parseURLDefault from "parseURL" /* 5935 */;
+import QuestTypes from "QuestTypes" /* 6058 */;
+import AdCreativeType from "AdCreativeType" /* 6062 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7854 */;
+import IconButton2 from "IconButton" /* 8045 */;
+import QuestUtils from "QuestUtils" /* 9664 */;
+import QuestActionCreators from "QuestActionCreators" /* 9670 */;
+import captureAdUserAction from "captureAdUserAction" /* 9672 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9681 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9684 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9773 */;
+import QuestCopyUtils from "QuestCopyUtils" /* 9792 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9809 */;
+import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 12391 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 17117 */;
+import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17146 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
-import QuestStore from "QuestStore" /* 9626 */;
+import QuestStore from "QuestStore" /* 9634 */;
 import size from "module_2" /* 2 */;
 
+let tmp;
+const CheckmarkLargeIcon2 = tmp(6826);
 function renderDefaultButton(ref) {
   ref = ref.ref;
   const tmp = _objectWithoutProperties(ref, closure_3);
   const IconButton = IconButton2.IconButton;
   const merged = Object.assign(tmp);
-  const intl = intl3.intl;
-  const intl2 = intl3.intl;
-  return <IconButton ref={ref} icon={AssetRegistryDefault} variant="secondary" accessibilityLabel={intl.string(intl3.t.CAgr1w)} accessibilityHint={intl2.string(intl3.t.hd0b7t)} />;
+  const intl = intl7.intl;
+  const intl2 = intl7.intl;
+  return <IconButton ref={ref} icon={AssetRegistryDefault} variant="secondary" accessibilityLabel={intl.string(intl7.t.CAgr1w)} accessibilityHint={intl2.string(intl7.t.hd0b7t)} />;
 }
 let closure_3 = ["ref"];
 const LinkingTypes = Constants.LinkingTypes;
@@ -122,8 +123,8 @@ const memoResult = react.memo(function QuestContextMenu(children) {
       copyShareLink(id, obj);
       const AccessibilityAnnouncer = AccessibilityAnnouncer2.AccessibilityAnnouncer;
       const announce = AccessibilityAnnouncer.announce;
-      const intl = intl3.intl;
-      announce(intl.string(intl3.t["+5kSoW"]));
+      const intl = intl7.intl;
+      announce(intl.string(intl7.t["+5kSoW"]));
     }
   }, items2);
   let items3 = [quest, sourceQuestContent, buttonRef];
@@ -150,13 +151,13 @@ const memoResult = react.memo(function QuestContextMenu(children) {
     let intl2;
     let items2;
     const items = [{ label: externalCtaLabel, IconComponent: LinkExternalSmallIcon.LinkExternalSmallIcon, action, accessibilityRole: "link" }, ];
-    const obj2 = { label: intl.string(intl3.t.GcsZKJ), action: callback2, iconSource: AssetRegistryDefault2 };
+    const obj2 = { label: intl.string(intl7.t.GcsZKJ), action: callback2, iconSource: AssetRegistryDefault2 };
     ({ label: externalCtaLabel, IconComponent: LinkExternalSmallIcon.LinkExternalSmallIcon, action, accessibilityRole: "link" });
-    intl = intl3.intl;
+    intl = intl7.intl;
     items[1] = obj2;
     const tmp4 = flag;
     if (tmp4) {
-      const obj3 = { label: intl2.string(intl3.t.WqhZss), IconComponent: CopyIcon.CopyIcon, action: callback1 };
+      const obj3 = { label: intl2.string(intl7.t.WqhZss), IconComponent: CopyIcon.CopyIcon, action: callback1 };
       intl2 = tmp2(1113).intl;
       const items1 = [obj3];
       items2 = items1;
@@ -168,12 +169,16 @@ const memoResult = react.memo(function QuestContextMenu(children) {
   }, items6);
   const items7 = [quest, callback3, callback4];
   memo1 = handleProgress.useMemo(() => {
+    let intl;
+    let intl2;
     let items1;
     const obj = QuestTaskUtils;
     if (obj.isConsoleQuest(quest)) {
-      const items = [{ label: "Start Console Heartbeat", action: callback3 }, ];
-      const obj2 = { label: "Start Console Heartbeat", action: callback3 };
-      const obj3 = { label: "Stop Console Heartbeat", action: callback4 };
+      const obj2 = { label: intl.string(intl7.t["1VnJY9"]), action: callback3 };
+      intl = tmp(1113).intl;
+      const items = [obj2, ];
+      const obj3 = { label: intl2.string(intl7.t.NFFOs1), action: callback4 };
+      intl2 = tmp(1113).intl;
       items[1] = obj3;
       items1 = items;
     } else {
@@ -184,28 +189,42 @@ const memoResult = react.memo(function QuestContextMenu(children) {
   const items8 = [memo1, handleComplete, handleResetDismissibilityClick, handleProgress, handleResetStatusClick, handleResetHasBeenSeenClick, quest.id];
   memo2 = handleProgress.useMemo(() => {
     let id;
+    let intl;
+    let intl2;
+    let intl3;
+    let intl4;
+    let intl5;
+    let intl6;
     let obj = {
-      label: "Set Random Quest Progress",
+      label: intl.string(intl7.t.LT8Yck),
       action() {
         return handleProgress(0.9 * Math.random() + 0.03);
       }
     };
+    intl = intl7.intl;
     const items = [obj, , , , , ];
-    const obj2 = { label: "Complete Quest", action: handleComplete };
+    const obj2 = { label: intl2.string(intl7.t.jQEfRT), action: handleComplete };
+    intl2 = intl7.intl;
     items[1] = obj2;
-    const obj3 = { label: "Reset Quest", action: handleResetStatusClick };
+    const obj3 = { label: intl3.string(intl7.t.taqkwK), action: handleResetStatusClick };
+    intl3 = intl7.intl;
     items[2] = obj3;
-    const obj4 = { label: "Reset Dismissibility", action: handleResetDismissibilityClick };
+    const obj4 = { label: intl4.string(intl7.t.JF6W66), action: handleResetDismissibilityClick };
+    intl4 = intl7.intl;
     items[3] = obj4;
-    const obj5 = { label: "Reset Quest Seen", action: handleResetHasBeenSeenClick };
+    const obj5 = { label: intl5.string(intl7.t["2noI/e"]), action: handleResetHasBeenSeenClick };
+    intl5 = intl7.intl;
     items[4] = obj5;
-    items[HermesBuiltin.arraySpread(items, memo1, 5)] = {
-      label: "Copy Quest ID",
+    const obj6 = {
+      label: intl6.string(intl7.t.oisrFi),
       action() {
         const obj = quest(sourceQuestContent[28]);
         return obj.copy(id.id);
       }
     };
+    const arraySpreadResult = HermesBuiltin.arraySpread(items, memo1, 5);
+    intl6 = intl7.intl;
+    items[arraySpreadResult] = obj6;
     return items;
   }, items8);
   const tmpResult2 = tmp(tmp2[9]);
@@ -219,14 +238,16 @@ const memoResult = react.memo(function QuestContextMenu(children) {
   items9[2] = id;
   memo3 = useMemo(() => {
     let CheckmarkLargeIcon;
-    let id;
+    let intl;
     const obj = {
-      label: "Show in Quest Bar",
+      label: intl.string(intl7.t.UW1Eqt),
       action() {
         return handleOverridePreviewClick(quest(sourceQuestContent[11]).QuestContent.QUEST_BAR_MOBILE);
       },
       IconComponent: CheckmarkLargeIcon
     };
+    intl = intl7.intl;
+    let id;
     if (stateFromStores != null) {
       id = stateFromStores.id;
     }

@@ -1,11 +1,11 @@
-// Module ID: 8965
-// Function ID: 8966
+// Module ID: 8973
+// Function ID: 8974
 // Name: AutocompleterConstants
-// Dependencies: [6575, 2]
+// Dependencies: [6578, 2]
 // Exports: createHeaderResult
 
-// Module 8965 (AutocompleterConstants)
-import AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6575 */;
+// Module 8973 (AutocompleterConstants)
+import AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6578 */;
 import size from "module_2" /* 2 */;
 
 let _window;

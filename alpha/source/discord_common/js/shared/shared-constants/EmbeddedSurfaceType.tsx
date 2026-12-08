@@ -1,9 +1,9 @@
-// Module ID: 5383
-// Function ID: 5384
+// Module ID: 5386
+// Function ID: 5387
 // Name: EmbeddedSurfaceType
 // Dependencies: [2]
 
-// Module 5383 (EmbeddedSurfaceType)
+// Module 5386 (EmbeddedSurfaceType)
 import size from "module_2" /* 2 */;
 
 const obj = { SETTABLE: new Set([0, 1, 2]) };

@@ -1,13 +1,13 @@
-// Module ID: 9593
-// Function ID: 9594
+// Module ID: 9601
+// Function ID: 9602
 // Name: guild_boost_tab_banner
-// Dependencies: [32, 1198, 9570, 9566, 9567, 2]
+// Dependencies: [32, 1198, 9578, 9574, 9575, 2]
 
-// Module 9593 (guild_boost_tab_banner)
+// Module 9601 (guild_boost_tab_banner)
 import _mod1198 from "module_1198" /* 1198 */;
-import localized_string from "localized_string" /* 9566 */;
-import help_article from "help_article" /* 9567 */;
-import theme_aware_asset from "theme_aware_asset" /* 9570 */;
+import localized_string from "localized_string" /* 9574 */;
+import help_article from "help_article" /* 9575 */;
+import theme_aware_asset from "theme_aware_asset" /* 9578 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

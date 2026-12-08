@@ -1,16 +1,16 @@
-// Module ID: 14571
-// Function ID: 14572
+// Module ID: 14580
+// Function ID: 14581
 // Name: StartEventUtils
-// Dependencies: [5, 5039, 5035, 5057, 5041, 1071, 9128, 38, 7973, 9082, 2]
+// Dependencies: [5, 5042, 5038, 5060, 5044, 1071, 9136, 38, 7977, 9090, 2]
 // Exports: preStartEventActions, setEventAsActive
 
-// Module 14571 (StartEventUtils)
+// Module 14580 (StartEventUtils)
 import Constants from "Constants" /* 1071 */;
-import ChannelRecord from "ChannelRecord" /* 5039 */;
+import ChannelRecord from "ChannelRecord" /* 5042 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5041 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import GuildStore from "GuildStore" /* 5060 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5044 */;
 import size from "module_2" /* 2 */;
 
 let permissionOverwrites;
@@ -133,6 +133,7 @@ function findOrCreateEventChannel(channel_id, arg1) {
   }
 }
 obj = function _preStartEventActions() {
+  let constants;
   obj = _asyncToGenerator(async (arg0, arg1) => {
     let entity_type = arg0;
     let closure_1 = arg1;

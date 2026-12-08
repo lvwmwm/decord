@@ -1,22 +1,22 @@
-// Module ID: 8652
-// Function ID: 8653
+// Module ID: 8660
+// Function ID: 8661
 // Name: EditCollectiblesCTAButton
-// Dependencies: [19, 5187, 1073, 1629, 21, 5186, 1633, 504, 8653, 1658, 5719, 2179, 8294, 8654, 1113, 5619, 8655, 8656, 8281, 5617, 5722, 2]
+// Dependencies: [19, 5190, 1073, 1629, 21, 5189, 1633, 504, 8661, 1658, 5722, 2179, 8301, 8662, 1113, 5622, 8663, 8664, 8288, 5620, 5725, 2]
 
-// Module 8652 (EditCollectiblesCTAButton)
+// Module 8660 (EditCollectiblesCTAButton)
 import Fragment from "Fragment" /* 21 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import intl4 from "intl" /* 1113 */;
 import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1629 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import HapticUtils from "HapticUtils" /* 5619 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8281 */;
-import EditCollectiblesActionCreators from "EditCollectiblesActionCreators" /* 8655 */;
-import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8656 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import HapticUtils from "HapticUtils" /* 5622 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8288 */;
+import EditCollectiblesActionCreators from "EditCollectiblesActionCreators" /* 8663 */;
+import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8664 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5187 */;
-import createStyles from "createStyles" /* 5186 */;
+import AccessibilityStore from "AccessibilityStore" /* 5190 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let closure_5 = CollectiblesShopConstants.CollectiblesMobileShopScreen;

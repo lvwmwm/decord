@@ -1,12 +1,12 @@
-// Module ID: 20940
-// Function ID: 20941
+// Module ID: 20953
+// Function ID: 20954
 // Name: DirectReply
-// Dependencies: [5, 17, 5191, 3, 20934, 6009, 2]
+// Dependencies: [5, 17, 5194, 3, 20947, 6012, 2]
 
-// Module 20940 (DirectReply)
+// Module 20953 (DirectReply)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
-import MessageConstants from "MessageConstants" /* 5191 */;
+import MessageConstants from "MessageConstants" /* 5194 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -28,6 +28,7 @@ export default (arg0) => {
     let result = PushNotificationAndroid.markNotificationAsDirectReply(closure_0.channelId);
     let obj = closure_0(dependencyMap[4]);
     obj.awaitStorage(() => {
+      let constants;
       function sendMessage(arg0) {
         return obj(...arguments);
       }

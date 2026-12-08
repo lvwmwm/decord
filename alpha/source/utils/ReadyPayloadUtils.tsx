@@ -1,13 +1,13 @@
-// Module ID: 15500
-// Function ID: 15501
+// Module ID: 15513
+// Function ID: 15514
 // Name: ReadyPayloadUtils
-// Dependencies: [5039, 5064, 9737, 9741, 5085, 9742, 5081, 12, 38, 2]
+// Dependencies: [5042, 5067, 9744, 9748, 5088, 9749, 5084, 12, 38, 2]
 // Exports: hydrateInitialGuild, hydrateReadyPayloadPrioritized, hydrateReadySupplementalPayload, preloadReadyPayloadData
 
-// Module 15500 (ReadyPayloadUtils)
-import ChannelRecord from "ChannelRecord" /* 5039 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5064 */;
-import isCacheEnabled from "isCacheEnabled" /* 9737 */;
+// Module 15513 (ReadyPayloadUtils)
+import ChannelRecord from "ChannelRecord" /* 5042 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5067 */;
+import isCacheEnabled from "isCacheEnabled" /* 9744 */;
 import size from "module_2" /* 2 */;
 
 let recipient_ids, set, user_id;
@@ -15,10 +15,10 @@ let recipient_ids, set, user_id;
 let tmp;
 let tmp2;
 const _modDef12 = tmp2(12);
-const DatabaseManagerDefault = tmp2(5081);
-const ChannelReaderDefault = tmp(5085);
-const GuildVersionsDefault = tmp(9741);
-const KvCacheVersionDefault = tmp(9742);
+const DatabaseManagerDefault = tmp2(5084);
+const ChannelReaderDefault = tmp(5088);
+const GuildVersionsDefault = tmp(9748);
+const KvCacheVersionDefault = tmp(9749);
 function hydrateGuild(guild) {
   let deleted_channel_ids;
   let deleted_emoji_ids;

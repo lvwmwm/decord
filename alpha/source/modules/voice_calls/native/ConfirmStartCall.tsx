@@ -1,13 +1,13 @@
-// Module ID: 14623
-// Function ID: 14624
+// Module ID: 14632
+// Function ID: 14633
 // Name: ConfirmStartCall
-// Dependencies: [19, 21, 5634, 1113, 5634, 5630, 2]
+// Dependencies: [19, 21, 5637, 1113, 5637, 5633, 2]
 // Exports: confirmStartCall
 
-// Module 14623 (ConfirmStartCall)
+// Module 14632 (ConfirmStartCall)
 import intl5 from "intl" /* 1113 */;
-import useAlertStore from "useAlertStore" /* 5630 */;
-import AlertModal2 from "AlertModal" /* 5634 */;
+import useAlertStore from "useAlertStore" /* 5633 */;
+import AlertModal2 from "AlertModal" /* 5637 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

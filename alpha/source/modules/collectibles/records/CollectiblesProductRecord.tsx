@@ -1,15 +1,15 @@
-// Module ID: 8284
-// Function ID: 8285
+// Module ID: 8291
+// Function ID: 8292
 // Name: CollectiblesProductRecord
-// Dependencies: [32, 8285, 8286, 8291, 1073, 1071, 2175, 2117, 2]
+// Dependencies: [32, 8292, 8293, 8298, 1073, 1071, 2175, 2117, 2]
 
-// Module 8284 (CollectiblesProductRecord)
+// Module 8291 (CollectiblesProductRecord)
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import getPricesFromServerDefault from "getPricesFromServer" /* 2175 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import CollectiblesBundledProductRecord from "CollectiblesBundledProductRecord" /* 8285 */;
-import CollectiblesItemRecord from "CollectiblesItemRecord" /* 8286 */;
-import CollectiblesStoreListingRecord from "CollectiblesStoreListingRecord" /* 8291 */;
+import CollectiblesBundledProductRecord from "CollectiblesBundledProductRecord" /* 8292 */;
+import CollectiblesItemRecord from "CollectiblesItemRecord" /* 8293 */;
+import CollectiblesStoreListingRecord from "CollectiblesStoreListingRecord" /* 8298 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -200,7 +200,7 @@ class CollectiblesProductRecord extends CollectiblesStoreListingRecord {
                 }
                 ({ items, item } = obj);
                 first = _slicedToArray(tenantMetadata.selectedOptions, 1)[0];
-                const obj3 = { baseVariantName: skus.name, baseVariantSkuId: first.id, variantLabel: str, variantValue: str2, storeListingId: null, skuId: null, name: null, summary: null, styles: "Error", type: "t", premiumType: premiumType1, items, categorySkuId: str3, categoryWillUnpublishAt: skus.primaryCollectionWillUnpublishAt, isCategoryReward: closure_7.some((rewardSkuId) => rewardSkuId.rewardSkuId === id.id), prices: "guild_recents_dismissed_at", previewAssets: previewAssetPaths, googleSkuIds, eligibleOffers: tenantMetadata.eligibleOffers, variants: true, bundledProducts: null, isFirstParty: collectibles.isFirstParty };
+                const obj3 = { baseVariantName: skus.name, baseVariantSkuId: first.id, variantLabel: str, variantValue: str2, storeListingId: null, skuId: null, name: null, summary: null, styles: "Error", type: "t", premiumType: premiumType1, items, categorySkuId: str3, categoryWillUnpublishAt: skus.primaryCollectionWillUnpublishAt, isCategoryReward: closure_7.some((rewardSkuId) => rewardSkuId.rewardSkuId === id.id), prices: true, previewAssets: previewAssetPaths, googleSkuIds, eligibleOffers: tenantMetadata.eligibleOffers, variants: true, bundledProducts: true, isFirstParty: collectibles.isFirstParty };
                 str = undefined;
                 const tmp5 = CollectiblesVariantProductRecord;
                 if (first != null) {

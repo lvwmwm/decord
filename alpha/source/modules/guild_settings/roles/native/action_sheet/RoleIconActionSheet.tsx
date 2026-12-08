@@ -1,17 +1,17 @@
-// Module ID: 20576
-// Function ID: 20577
+// Module ID: 20589
+// Function ID: 20590
 // Name: RoleIconActionSheet
-// Dependencies: [5, 19, 20559, 1071, 1392, 21, 504, 5617, 6526, 1496, 20577, 5898, 1113, 20573, 7651, 7595, 5708, 6891, 6800, 11452, 2]
+// Dependencies: [5, 19, 20572, 1071, 1392, 21, 504, 5620, 6529, 1496, 20590, 5901, 1113, 20586, 7655, 7598, 5711, 6894, 6803, 11462, 2]
 // Exports: default
 
-// Module 20576 (RoleIconActionSheet)
+// Module 20589 (RoleIconActionSheet)
 import Constants from "Constants" /* 1071 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 20573 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 20586 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20559 */;
+import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20572 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -26,6 +26,7 @@ let closure_9 = ["image/png", "image/jpeg"];
 let result = size.fileFinishedImporting("modules/guild_settings/roles/native/action_sheet/RoleIconActionSheet.tsx");
 
 export default function RoleIconActionSheet(arg0) {
+  let constants;
   let guildId;
   let intl;
   let intl2;

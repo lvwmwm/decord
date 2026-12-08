@@ -1,37 +1,38 @@
-// Module ID: 7722
-// Function ID: 7723
+// Module ID: 7726
+// Function ID: 7727
 // Name: SpotifyActionCreators
-// Dependencies: [7723, 7721, 1071, 5030, 1287, 572, 1088, 1381, 7724, 2]
-// Exports: fetchIsSpotifyProtocolRegistered, getAccessToken, getDevices, getProfile, pause, play, setActiveDevice, subscribePlayerStateNotifications
+// Dependencies: [5, 7727, 7725, 1071, 5032, 1287, 1088, 5007, 572, 1381, 7728, 2]
+// Exports: fetchIsSpotifyProtocolRegistered, getDevices, getProfile, pause, play, setActiveDevice, subscribePlayerStateNotifications
 
-// Module 7722 (SpotifyActionCreators)
+// Module 7726 (SpotifyActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import GameUtilsDefault from "GameUtils" /* 7724 */;
-import SpotifyProtocolStore from "SpotifyProtocolStore" /* 7723 */;
-import SpotifyConstants from "SpotifyConstants" /* 7721 */;
+import retryAsyncDefault from "retryAsync" /* 5007 */;
+import GameUtilsDefault from "GameUtils" /* 7728 */;
+import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
+import SpotifyProtocolStore from "SpotifyProtocolStore" /* 7727 */;
+import SpotifyConstants from "SpotifyConstants" /* 7725 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
-const require = globalThis.__r;
-let _require;
+let dependencyMap, importDefault;
 
-let closure_4;
+let c9;
 let hasOwnProperty;
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 function apiRequest(fn, arg1, arg2, arg3) {
   let num;
-  const f93114 = (status) => {
+  const f93225 = (status) => {
     let rejectResult = status;
     if (202 === status.status) {
       rejectResult = Promise.reject(status);
     }
     return rejectResult;
   };
-  const f93115 = (error) => {
+  const f93226 = (error) => {
     let tmp = true !== obj.onlyRetryOnAuthorizationErrors;
     if (tmp) {
       let num = 202;
@@ -47,7 +48,7 @@ function apiRequest(fn, arg1, arg2, arg3) {
         if (202 === error.status) {
           let tmp5 = closure_2_0;
           let tmp6 = closure_2_2;
-          obj = closure_2_0(closure_2_2[3]);
+          obj = closure_2_0(closure_2_2[4]);
           let num4 = 5000;
           timeoutPromiseResult = obj.timeoutPromise(5000);
         } else {
@@ -55,60 +56,8 @@ function apiRequest(fn, arg1, arg2, arg3) {
           let _Promise = Promise;
           timeoutPromiseResult = Promise.resolve();
         }
-        let nextPromise = timeoutPromiseResult.then(() => {
-          const f93116 = (error) => {
-            let body = error.body;
-            let code;
-            if (body != null) {
-              code = body.code;
-            }
-            if (code === constants.CONNECTION_REVOKED) {
-              let tmp3 = closure_2_1;
-              let tmp4 = closure_2_2;
-              let obj2 = closure_2_1(closure_2_2[5]);
-              let obj3 = { type: "SPOTIFY_ACCOUNT_ACCESS_TOKEN_REVOKE", accountId };
-              let tmp5 = accountId;
-              let dispatchResult = obj2.dispatch(obj3);
-            } else {
-              let num3 = 429;
-              if (429 === error.status) {
-                let tmp7 = closure_2_1;
-                let tmp8 = closure_2_2;
-                let result = error.headers["retry-after"] * closure_2_1(closure_2_2[6]).Millis.SECOND;
-                let tmp10 = globalThis;
-                let _isNaN = isNaN;
-                let num4 = 5000;
-                let num2 = 5000;
-                if (!isNaN(result)) {
-                  let num = 0;
-                  num2 = 5000;
-                  if (0 !== result) {
-                    num2 = result;
-                  }
-                }
-                let tmp2 = closure_2_0;
-                let obj = closure_2_0(tmp8[3]);
-                let timeoutPromiseResult = obj.timeoutPromise(num2);
-                return timeoutPromiseResult.then(f127476);
-              }
-            }
-            return Promise.reject(error);
-          };
-          const f93117 = (body) => {
-            const access_token = body.body.access_token;
-            const obj = closure_2_1(closure_2_2[5]);
-            const obj2 = { type: "SPOTIFY_ACCOUNT_ACCESS_TOKEN", accountId, accessToken: access_token };
-            obj.dispatch(obj2);
-            return body;
-          };
-          closure_0 = closure_1_1;
-          const HTTP = closure_0(obj[4]).HTTP;
-          obj = { url: closure_2_7.CONNECTION_ACCESS_TOKEN(constants.SPOTIFY, closure_1_1), oldFormErrors: true, rejectWithError: false };
-          const value = HTTP.get(obj);
-          const catchPromise = value.catch(f93116);
-          return catchPromise.then(f93117);
-        });
-        let nextPromise1 = nextPromise.then(f127474);
+        let nextPromise = timeoutPromiseResult.then(() => closure_2_11(closure_1_1));
+        let nextPromise1 = nextPromise.then(f127587);
         nextPromise2 = nextPromise1.then((result) => {
           closure_0 = result;
           const promise = new Promise((arg0) => {
@@ -128,96 +77,166 @@ function apiRequest(fn, arg1, arg2, arg3) {
   const merged = Object.assign(arg3);
   ({ authorization: "Bearer " + arg2 });
   const promise = fn(obj);
-  const nextPromise = promise.then(f93114);
-  return nextPromise.catch(f93115);
+  const nextPromise = promise.then(f93225);
+  return nextPromise.catch(f93226);
 }
-({ SPOTIFY_APP_PROTOCOL: closure_4, SpotifyEndpoints: hasOwnProperty } = SpotifyConstants);
-({ AbortCodes: metroRequire, Endpoints: metroImportDefault, PlatformTypes: metroImportAll } = Constants);
-const SpotifyAPI = { get: apiRequest.bind(null, HTTPUtils.HTTP.get), put: apiRequest.bind(null, HTTPUtils.HTTP.put) };
-const result = size.fileFinishedImporting("modules/spotify/SpotifyActionCreators.tsx");
-
-export { SpotifyAPI };
-export function getAccessToken(id) {
-  const f93116 = (error) => {
-    let body = error.body;
-    let code;
-    if (body != null) {
-      code = body.code;
-    }
-    if (code === constants.CONNECTION_REVOKED) {
-      let tmp3 = closure_2_1;
-      let tmp4 = closure_2_2;
-      let obj2 = closure_2_1(closure_2_2[5]);
-      let obj3 = { type: "SPOTIFY_ACCOUNT_ACCESS_TOKEN_REVOKE", accountId };
-      let tmp5 = accountId;
-      let dispatchResult = obj2.dispatch(obj3);
-    } else {
-      let num3 = 429;
-      if (429 === error.status) {
-        let tmp7 = closure_2_1;
-        let tmp8 = closure_2_2;
-        let result = error.headers["retry-after"] * closure_2_1(closure_2_2[6]).Millis.SECOND;
-        let tmp10 = globalThis;
-        let _isNaN = isNaN;
-        let num4 = 5000;
-        let num2 = 5000;
-        if (!isNaN(result)) {
-          let num = 0;
-          num2 = 5000;
-          if (0 !== result) {
-            num2 = result;
+function getAccessToken() {
+  return obj(...arguments);
+}
+let obj = function _getAccessToken() {
+  obj = _asyncToGenerator(async (accountId) => {
+    let closure_2;
+    let c3 = 0;
+    let c4 = 0;
+    return (async (arg0, value) => {
+      let constants;
+      if (arg0 === 1) {
+        throw value;
+      }
+      if (arg0 === 2) {
+        return value;
+      }
+      let obj4 = {
+        maxAttempts: Infinity,
+        isRetryable(body) {
+          body = body.body;
+          let code;
+          if (body != null) {
+            code = body.code;
+          }
+          return code !== constants.CONNECTION_REVOKED && 429 === body.status;
+        },
+        delayMs() {
+          return 0;
+        },
+        retryAfterMs(headers) {
+          const NumberResult = Number(headers.headers["retry-after"]);
+          const result = NumberResult * closure_1_1(closure_1_2[6]).Millis.SECOND;
+          let num = 5000;
+          if (!isNaN(result)) {
+            num = 5000;
+            if (0 !== result) {
+              num = result;
+            }
+          }
+          return num;
+        }
+      };
+      const tmp20 = retryAsyncDefault;
+      await tmp20(_asyncToGenerator(async (arg0, value) => {
+        if (c5 === 2) {
+          c5 = 3;
+          throw new TypeError("Generator functions may not be called on executing generators");
+        } else if (tmp3 === 3) {
+          if (arg0 === 1) {
+            throw value;
+          } else if (arg0 === 2) {
+            const obj2 = { value, done: true };
+            return obj2;
+          } else {
+            return { value: "JSON", done: null };
+          }
+        } else {
+          try {
+            c5 = 2;
+            if (0 === c4) {
+              if (arg0 === 1) {
+                c5 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c5 = 3;
+                const obj4 = { value, done: true };
+                return obj4;
+              } else {
+                closure_0 = tmp4;
+                c3 = 1;
+                const HTTP = closure_0(access_token[5]).HTTP;
+                const obj5 = { url: closure_1_8.CONNECTION_ACCESS_TOKEN(constants2.SPOTIFY, closure_0), oldFormErrors: true, rejectWithError: false };
+                const get = HTTP.get;
+                c4 = 2;
+                c5 = 1;
+                const obj6 = { value: get(obj5), done: false };
+                return obj6;
+              }
+            } else if (1 === c4) {
+              c3 = 0;
+              closure_0 = access_token;
+              const body = closure_0.body;
+              let code;
+              if (body != null) {
+                code = body.code;
+              }
+              if (code === constants.CONNECTION_REVOKED) {
+                const obj7 = { type: "SPOTIFY_ACCOUNT_ACCESS_TOKEN_REVOKE", accountId: closure_129_0 };
+                const obj3 = tmp(access_token[8]);
+                obj3.dispatch(obj7);
+              }
+              throw closure_0;
+            } else if (arg0 === 1) {
+              c5 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c3 = 0;
+              c5 = 3;
+              const obj8 = { value, done: true };
+              return obj8;
+            } else {
+              c3 = 0;
+              c5 = 3;
+              obj = { value, done: true };
+              return obj;
+            }
+          } catch (tmp19) {
+            access_token = tmp19;
+            if (0 === c3) {
+              c5 = 3;
+              throw tmp19;
+            } else {
+              c4 = 1;
+            }
           }
         }
-        let tmp2 = closure_2_0;
-        let obj = closure_2_0(tmp8[3]);
-        let timeoutPromiseResult = obj.timeoutPromise(num2);
-        return timeoutPromiseResult.then(f127476);
-      }
-    }
-    return Promise.reject(error);
-  };
-  const f93117 = (body) => {
-    const access_token = body.body.access_token;
-    const obj = closure_2_1(closure_2_2[5]);
-    const obj2 = { type: "SPOTIFY_ACCOUNT_ACCESS_TOKEN", accountId, accessToken: access_token };
-    obj.dispatch(obj2);
-    return body;
-  };
-  _require = id;
-  const HTTP = require("HTTPUtils").HTTP;
-  obj = { url: closure_7.CONNECTION_ACCESS_TOKEN(constants.SPOTIFY, id), oldFormErrors: true, rejectWithError: false };
-  const value = HTTP.get(obj);
-  const catchPromise = value.catch(f93116);
-  return catchPromise.then(f93117);
-}
+      }), obj4);
+      let access_token = value.body.access_token;
+      obj = closure_130_1(closure_130_2[8]);
+      let obj7 = { type: "SPOTIFY_ACCOUNT_ACCESS_TOKEN", accountId, accessToken: access_token };
+      obj.dispatch(obj7);
+      return value;
+    })();
+  });
+  return obj(...arguments);
+};
+({ SPOTIFY_APP_PROTOCOL: hasOwnProperty, SpotifyEndpoints: metroRequire } = SpotifyConstants);
+({ AbortCodes: metroImportDefault, Endpoints: metroImportAll, PlatformTypes: c9 } = Constants);
+obj = { get: apiRequest.bind(null, HTTPUtils.HTTP.get), put: apiRequest.bind(null, HTTPUtils.HTTP.put) };
+let result = size.fileFinishedImporting("modules/spotify/SpotifyActionCreators.tsx");
+
+export const SpotifyAPI = obj;
+export { getAccessToken };
 export function subscribePlayerStateNotifications(accountId, accessToken, connectionId) {
-  let num;
-  const f93118 = (error) => {
-    let rejectResult;
-    if (closure_3 <= 0) {
-      let tmp4 = error;
-      let tmp5 = globalThis;
-      let _Promise = Promise;
-      rejectResult = Promise.reject(error);
-    } else {
-      let tmp = closure_2_0;
-      let tmp2 = connection_id;
-      let obj = closure_2_0(connection_id[3]);
-      let num = 5000;
-      let timeoutPromiseResult = obj.timeoutPromise(5000);
-      rejectResult = timeoutPromiseResult.then(f127477);
-    }
-    return rejectResult;
-  };
+  let connection_id;
   let closure_0 = accountId;
-  let closure_1 = accessToken;
-  let closure_2 = connectionId;
-  const request = { url: closure_5.NOTIFICATIONS_PLAYER, query: { connection_id: connectionId } };
-  const putResult = obj.put(accountId, accessToken, request);
-  return putResult.catch(f93118);
+  importDefault = accessToken;
+  dependencyMap = connectionId;
+  let num = arg3;
+  if (arg3 === undefined) {
+    num = 2;
+  }
+  obj = {
+    maxAttempts: Math.max(num, 0) + 1,
+    delayMs() {
+      return 5000;
+    }
+  };
+  const tmp = retryAsyncDefault;
+  return tmp(() => {
+    const request = { url: metroRequire.NOTIFICATIONS_PLAYER, query: obj };
+    obj = { connection_id };
+    return obj.put(accountId, accessToken, request);
+  }, obj);
 }
 export function getProfile(accountId, arg1) {
-  obj = { url: closure_5.PROFILE };
+  obj = { url: closure_6.PROFILE };
   const value = obj.get(accountId, arg1, obj);
   return value.then((body) => {
     obj = DispatcherDefault;
@@ -227,7 +246,7 @@ export function getProfile(accountId, arg1) {
   });
 }
 export function getDevices(accountId, accessToken) {
-  obj = { url: closure_5.PLAYER_DEVICES };
+  obj = { url: closure_6.PLAYER_DEVICES };
   const value = obj.get(accountId, accessToken, obj);
   return value.then((body) => {
     if (body.body) {
@@ -253,11 +272,11 @@ export function play(arg0, arg1, sync_id, TRACK) {
     obj = {};
   }
   c5 = undefined;
-  const PLAYER_OPENResult = c5.PLAYER_OPEN(TRACK, sync_id, false);
+  const PLAYER_OPENResult = closure_6.PLAYER_OPEN(TRACK, sync_id, false);
   const deviceId = obj.deviceId;
   const position = obj.position;
   ({ contextUri, repeat: c5 } = obj);
-  let request = { url: c5.PLAYER_PLAY, query: { device_id: deviceId }, body: obj2 };
+  let request = { url: closure_6.PLAYER_PLAY, query: { device_id: deviceId }, body: obj2 };
   let tmp3;
   const tmp2 = obj;
   let put = obj.put;
@@ -281,14 +300,13 @@ export function play(arg0, arg1, sync_id, TRACK) {
   }
   let putResult = put(arg0, arg1, request);
   const nextPromise = putResult.then((result) => {
-    let query;
     let str;
     let putResult = result;
     if (null != c5) {
-      const request = { url: hasOwnProperty.PLAYER_REPEAT, query };
-      query = { device_id: deviceId, state: str };
+      const request = { url: metroRequire.PLAYER_REPEAT, query: obj };
+      obj = { device_id: deviceId, state: str };
       str = "off";
-      const put = query.put;
+      const put = obj.put;
       const tmp4 = closure_0;
       const tmp5 = closure_1;
       if (tmp2) {
@@ -312,7 +330,7 @@ export function play(arg0, arg1, sync_id, TRACK) {
   });
 }
 export function pause(arg0, arg1) {
-  obj = { url: hasOwnProperty.PLAYER_PAUSE };
+  obj = { url: metroRequire.PLAYER_PAUSE };
   const putResult = obj.put(arg0, arg1, obj);
   return putResult.then((result) => {
     obj = DispatcherDefault;
@@ -325,7 +343,7 @@ export function fetchIsSpotifyProtocolRegistered() {
     obj = PlatformUtils;
     if (obj.isDesktop()) {
       let obj2 = GameUtilsDefault;
-      const isProtocolRegisteredResult = obj2.isProtocolRegistered(React3);
+      const isProtocolRegisteredResult = obj2.isProtocolRegistered(hasOwnProperty);
       isProtocolRegisteredResult.then((isRegistered) => {
         obj = DispatcherDefault;
         const obj2 = { type: "SPOTIFY_SET_PROTOCOL_REGISTERED", isRegistered };

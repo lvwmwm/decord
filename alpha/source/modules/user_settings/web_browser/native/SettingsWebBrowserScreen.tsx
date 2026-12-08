@@ -1,19 +1,20 @@
-// Module ID: 17524
-// Function ID: 17525
+// Module ID: 17538
+// Function ID: 17539
 // Name: SettingsWebBrowserScreen
-// Dependencies: [19, 8417, 21, 11776, 16607, 2]
+// Dependencies: [19, 8424, 21, 11785, 16620, 2]
 
-// Module 17524 (SettingsWebBrowserScreen)
+// Module 17538 (SettingsWebBrowserScreen)
 import Fragment from "Fragment" /* 21 */;
-import SettingsConstants from "SettingsConstants" /* 8417 */;
-import SettingBuilders from "SettingBuilders" /* 11776 */;
-import SettingLayoutDefault from "SettingLayout" /* 16607 */;
+import SettingsConstants from "SettingsConstants" /* 8424 */;
+import SettingBuilders from "SettingBuilders" /* 11785 */;
+import SettingLayoutDefault from "SettingLayout" /* 16620 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;
 const jsx = Fragment.jsx;
 const memoResult = react.memo(function SettingsWebBrowserScreen() {
+  let constants;
   const node = react.useMemo(() => {
     let items;
     let items1;

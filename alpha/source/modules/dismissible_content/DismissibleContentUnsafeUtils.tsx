@@ -1,19 +1,19 @@
-// Module ID: 5218
-// Function ID: 5219
+// Module ID: 5221
+// Function ID: 5222
 // Name: DismissibleContentUnsafeUtils
-// Dependencies: [5, 1233, 5219, 1088, 5240, 5026, 5020, 11, 5018, 504, 5016, 2]
+// Dependencies: [5, 1233, 5222, 1088, 5243, 5028, 5022, 11, 5020, 504, 5018, 2]
 // Exports: UNSAFE_isSnowflakeBoundDismissibleContentDismissed, UNSAFE_markDismissibleContentAsDismissed, UNSAFE_markSingleUseGuildDismissibleContentAsDismissed, UNSAFE_markSnowflakeBoundGuildDismissibleContentAsDismissed, UNSAFE_markTimeRecurringGuildDismissibleContentAsDismissed, useIsDismissibleContentDismissed_UNSAFE
 
-// Module 5218 (DismissibleContentUnsafeUtils)
+// Module 5221 (DismissibleContentUnsafeUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import Uint8ArrayUtils from "Uint8ArrayUtils" /* 5018 */;
-import DismissibleContentUtils from "DismissibleContentUtils" /* 5020 */;
-import DismissibleContentTypes from "DismissibleContentTypes" /* 5026 */;
-import NewUserDismissibleContentRegistry from "NewUserDismissibleContentRegistry" /* 5240 */;
+import Uint8ArrayUtils from "Uint8ArrayUtils" /* 5020 */;
+import DismissibleContentUtils from "DismissibleContentUtils" /* 5022 */;
+import DismissibleContentTypes from "DismissibleContentTypes" /* 5028 */;
+import NewUserDismissibleContentRegistry from "NewUserDismissibleContentRegistry" /* 5243 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5222 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

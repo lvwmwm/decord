@@ -1,20 +1,20 @@
-// Module ID: 7564
-// Function ID: 7565
+// Module ID: 7567
+// Function ID: 7568
 // Name: NotificationSettingsModalActionCreators
-// Dependencies: [5, 6046, 1071, 5131, 1081, 572, 7559, 7561, 11, 5193, 1113, 1407, 1287, 2]
+// Dependencies: [5, 6049, 1071, 5134, 1081, 572, 7562, 7564, 5196, 1113, 11, 1407, 1287, 2]
 
-// Module 7564 (NotificationSettingsModalActionCreators)
+// Module 7567 (NotificationSettingsModalActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import intl2 from "intl" /* 1113 */;
-import NotificationConstants from "NotificationConstants" /* 5131 */;
-import shared from "shared" /* 5193 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7559 */;
-import UserGuildSettingsManagerDefault from "UserGuildSettingsManager" /* 7561 */;
+import NotificationConstants from "NotificationConstants" /* 5134 */;
+import shared from "shared" /* 5196 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7562 */;
+import UserGuildSettingsManagerDefault from "UserGuildSettingsManager" /* 7564 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6049 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -34,15 +34,40 @@ let obj = {
     obj.dispatch({ type: "NOTIFICATION_SETTINGS_MODAL_CLOSE" });
   },
   updateGuildNotificationSettings(guildId, muteSettings, NotificationLabel, location) {
+    let tmp6;
     const obj = NotificationSettingsUtils;
     const currentGuildSettings = obj.getCurrentGuildSettings(guildId);
     const obj2 = UserGuildSettingsManagerDefault;
     const result = obj2.saveUserGuildSettings(guildId, muteSettings);
-    const obj3 = DispatcherDefault;
-    const obj4 = { type: "USER_GUILD_SETTINGS_GUILD_UPDATE", guildId, settings: muteSettings };
-    obj3.dispatch(obj4);
-    const obj5 = NotificationSettingsUtils;
-    const result1 = obj5.trackGuildNotificationSettingsUpdate(guildId, muteSettings, currentGuildSettings, NotificationLabel, location);
+    const obj3 = { type: "USER_GUILD_SETTINGS_GUILD_UPDATE", guildId, settings: tmp6 };
+    tmp6 = muteSettings;
+    const dispatch = DispatcherDefault.dispatch;
+    DispatcherDefault;
+    if (null != muteSettings.muted) {
+      tmp6 = muteSettings;
+      if (undefined === muteSettings.mute_config) {
+        const obj4 = { mute_config: null };
+        const merged = Object.assign(muteSettings);
+        tmp6 = obj4;
+      }
+    }
+    dispatch(obj3);
+    const isMutedResult = UserGuildSettingsStore.isMuted(guildId);
+    const muted = muteSettings.muted;
+    let tmp12 = typeof muted === "boolean";
+    if (typeof muted === "boolean") {
+      tmp12 = isMutedResult !== currentGuildSettings.guild_is_muted;
+    }
+    if (tmp12) {
+      const AccessibilityAnnouncer = tmp(5196).AccessibilityAnnouncer;
+      const announce = AccessibilityAnnouncer.announce;
+      const intl = tmp(1113).intl;
+      const string = intl.string;
+      const t = tmp(1113).t;
+      announce(string(isMutedResult ? t["0Q67BD"] : t.Vtxuz2), "polite");
+    }
+    const tmpResult = NotificationSettingsUtils;
+    const result1 = tmpResult.trackGuildNotificationSettingsUpdate(guildId, muteSettings, currentGuildSettings, NotificationLabel, location);
   },
   updateGuildAndChannelNotificationSettings(guildId, channel_overrides, OptedIn, location) {
     let closure_4;

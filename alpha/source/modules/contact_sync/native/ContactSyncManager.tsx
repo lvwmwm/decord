@@ -1,19 +1,19 @@
-// Module ID: 13607
-// Function ID: 13608
+// Module ID: 13617
+// Function ID: 13618
 // Name: ContactSyncManager
-// Dependencies: [5, 7419, 1389, 13605, 13604, 1071, 510, 13606, 7563, 7351, 2]
+// Dependencies: [5, 7422, 1389, 13615, 13614, 1071, 510, 13616, 7566, 7354, 2]
 // Exports: removeLastUserContactsUpload
 
-// Module 13607 (ContactSyncManager)
+// Module 13617 (ContactSyncManager)
 import Storage3 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1071 */;
-import ContactSyncConstants from "ContactSyncConstants" /* 13604 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 13606 */;
+import ContactSyncConstants from "ContactSyncConstants" /* 13614 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 13616 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7419 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7422 */;
 import UserStore from "UserStore" /* 1389 */;
-import ContactSyncPersistedStore from "ContactSyncPersistedStore" /* 13605 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
+import ContactSyncPersistedStore from "ContactSyncPersistedStore" /* 13615 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, localAccount, set;
@@ -148,6 +148,7 @@ const PlatformTypes = Constants.PlatformTypes;
 const LAST_USER_CONTACTS_REQUEST_TIMESTAMP_KEY = "LAST_USER_CONTACTS_REQUEST_TIMESTAMP_KEY";
 class ContactSyncLifecycleManager extends AutomaticLifecycleManager {
   constructor() {
+    let constants;
     let currentUser;
     const applyArgumentsResult = HermesBuiltin.applyArguments(this, new.target);
     require = applyArgumentsResult;

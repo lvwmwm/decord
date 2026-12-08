@@ -1,8 +1,8 @@
-// Module ID: 16024
-// Function ID: 16025
-// Dependencies: [1117, 1118, 1120, 1121, 1122, 1123, 1124, 1126, 1125, 1127, 1128, 1148, 1129, 1130, 1151, 1131, 1132, 1133, 1134, 1135, 1136, 1137, 1138, 1139, 1140, 1141, 1142, 1143, 1144, 1145, 1146, 1147, 16025, 1153, 2]
+// Module ID: 16037
+// Function ID: 16038
+// Dependencies: [1117, 1118, 1120, 1121, 1122, 1123, 1124, 1126, 1125, 1127, 1128, 1148, 1129, 1130, 1151, 1131, 1132, 1133, 1134, 1135, 1136, 1137, 1138, 1139, 1140, 1141, 1142, 1143, 1144, 1145, 1146, 1147, 16038, 1153, 2]
 
-// Module 16024
+// Module 16037
 import AssetJsonUtils from "AssetJsonUtils" /* 1117 */;
 import AssetRegistry from "AssetRegistry" /* 1118 */;
 import AssetRegistry2 from "AssetRegistry" /* 1120 */;
@@ -35,7 +35,7 @@ import AssetRegistry28 from "AssetRegistry" /* 1146 */;
 import AssetRegistry29 from "AssetRegistry" /* 1147 */;
 import AssetRegistry30 from "AssetRegistry" /* 1148 */;
 import AssetRegistry31 from "AssetRegistry" /* 1151 */;
-import AssetRegistry32 from "AssetRegistry" /* 16025 */;
+import AssetRegistry32 from "AssetRegistry" /* 16038 */;
 import module_1153_mod from "module_1153" /* 1153 */;
 import size from "module_2" /* 2 */;
 

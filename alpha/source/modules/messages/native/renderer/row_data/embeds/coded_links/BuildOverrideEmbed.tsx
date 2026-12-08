@@ -1,22 +1,22 @@
-// Module ID: 14826
-// Function ID: 14827
+// Module ID: 14838
+// Function ID: 14839
 // Name: BuildOverrideEmbed
-// Dependencies: [17, 11734, 5819, 8377, 12222, 14827, 1380, 1113, 8350, 575, 5193, 12284, 12285, 14825, 2]
+// Dependencies: [17, 11743, 5822, 8384, 12232, 14839, 1380, 1113, 8357, 575, 5196, 12294, 12295, 14837, 2]
 // Exports: createBuildOverrideEmbed
 
-// Module 14826 (BuildOverrideEmbed)
+// Module 14838 (BuildOverrideEmbed)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1113 */;
 import react_nativeAll from "react-native" /* 1380 */;
-import shared from "shared" /* 5193 */;
-import Constants from "Constants" /* 5819 */;
-import react_native2 from "react-native" /* 8350 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8377 */;
-import BuildOverrideStore2 from "BuildOverrideStore" /* 11734 */;
-import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12222 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14825 */;
-import validateBuildOverrideDefault from "validateBuildOverride" /* 14827 */;
+import shared from "shared" /* 5196 */;
+import Constants from "Constants" /* 5822 */;
+import react_native2 from "react-native" /* 8357 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8384 */;
+import BuildOverrideStore2 from "BuildOverrideStore" /* 11743 */;
+import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12232 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14837 */;
+import validateBuildOverrideDefault from "validateBuildOverride" /* 14839 */;
 import size from "module_2" /* 2 */;
 
 const BuildOverrideStore = BuildOverrideStore2;
@@ -142,9 +142,9 @@ export function createBuildOverrideEmbed(code, arg1) {
     resolveAssetSource = Image.resolveAssetSource;
     const tmp20Result = shared;
     if (tmp20Result.isThemeDark(arg1)) {
-      tmpResult2 = tmp(12284);
+      tmpResult2 = tmp(12294);
     } else {
-      tmpResult2 = tmp(12285);
+      tmpResult2 = tmp(12295);
     }
   }
 }

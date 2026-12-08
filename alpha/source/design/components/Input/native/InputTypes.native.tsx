@@ -1,9 +1,9 @@
-// Module ID: 6934
-// Function ID: 6935
+// Module ID: 6937
+// Function ID: 6938
 // Name: InputTypes
 // Dependencies: [2]
 
-// Module 6934 (InputTypes)
+// Module 6937 (InputTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/components/Input/native/InputTypes.native.tsx");

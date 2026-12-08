@@ -1,13 +1,13 @@
-// Module ID: 20792
-// Function ID: 20793
+// Module ID: 20805
+// Function ID: 20806
 // Name: CreateInstantInviteUtils
-// Dependencies: [5116, 5118, 1071, 2]
+// Dependencies: [5119, 5121, 1071, 2]
 // Exports: getInvitableChannelForGuild
 
-// Module 20792 (CreateInstantInviteUtils)
+// Module 20805 (CreateInstantInviteUtils)
 import Constants from "Constants" /* 1071 */;
-import GuildChannelStore_mod from "GuildChannelStore" /* 5116 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
+import GuildChannelStore_mod from "GuildChannelStore" /* 5119 */;
+import PermissionStore from "PermissionStore" /* 5121 */;
 import size from "module_2" /* 2 */;
 
 let _window;
@@ -19,6 +19,7 @@ const Permissions = Constants.Permissions;
 const result = size.fileFinishedImporting("utils/CreateInstantInviteUtils.tsx");
 
 export function getInvitableChannelForGuild(guildId) {
+  let constants;
   const channels = GuildChannelStore.getChannels(guildId);
   const items = [...channels[closure_1_1]];
   return items.find((channel) => PermissionStore.can(constants.CREATE_INSTANT_INVITE, channel.channel));

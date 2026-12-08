@@ -1,11 +1,11 @@
-// Module ID: 9683
-// Function ID: 9684
+// Module ID: 9690
+// Function ID: 9691
 // Name: getDeviceMetadata
-// Dependencies: [9684, 2]
+// Dependencies: [9691, 2]
 // Exports: default
 
-// Module 9683 (getDeviceMetadata)
-import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9684 */;
+// Module 9690 (getDeviceMetadata)
+import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9691 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/device/getDeviceMetadata.native.tsx");

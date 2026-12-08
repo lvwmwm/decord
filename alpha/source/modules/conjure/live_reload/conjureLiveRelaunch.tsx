@@ -1,11 +1,11 @@
-// Module ID: 10782
-// Function ID: 10783
+// Module ID: 10792
+// Function ID: 10793
 // Name: conjureLiveRelaunch
-// Dependencies: [7830, 2]
+// Dependencies: [7834, 2]
 // Exports: relaunchAppFramesForBuild, reloadAppFramesAfterDeploy
 
-// Module 10782 (conjureLiveRelaunch)
-import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7830 */;
+// Module 10792 (conjureLiveRelaunch)
+import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7834 */;
 import size from "module_2" /* 2 */;
 
 let set;

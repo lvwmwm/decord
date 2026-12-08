@@ -1,22 +1,22 @@
-// Module ID: 20574
-// Function ID: 20575
+// Module ID: 20587
+// Function ID: 20588
 // Name: GuildSettingsRoleEditDisplay
-// Dependencies: [19, 17, 5093, 20559, 20558, 1071, 20561, 21, 5186, 575, 6677, 504, 7642, 7641, 7659, 1188, 20575, 5617, 20576, 2124, 18522, 20573, 20578, 20579, 6913, 1113, 20581, 6891, 6800, 5735, 1257, 1089, 12386, 5921, 5708, 2906, 7654, 2]
+// Dependencies: [19, 17, 5096, 20572, 20571, 1071, 20574, 21, 5189, 575, 6680, 504, 7646, 7645, 7663, 1188, 20588, 5620, 20589, 2124, 18535, 20586, 20591, 20592, 6916, 1113, 20594, 6894, 6803, 5738, 1257, 1089, 12396, 5924, 5711, 2908, 7658, 2]
 // Exports: default
 
-// Module 20574 (GuildSettingsRoleEditDisplay)
+// Module 20587 (GuildSettingsRoleEditDisplay)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
-import GuildRoleRecord from "GuildRoleRecord" /* 5093 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 20558 */;
-import GuildSettingsRolesStore2 from "GuildSettingsRolesStore" /* 20559 */;
-import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20561 */;
+import GuildRoleRecord from "GuildRoleRecord" /* 5096 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 20571 */;
+import GuildSettingsRolesStore2 from "GuildSettingsRolesStore" /* 20572 */;
+import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20574 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 const GuildSettingsRolesStore = GuildSettingsRolesStore2;
@@ -43,6 +43,7 @@ export default function GuildSettingsRoleEditDisplay(guild) {
   let autoFocusInput;
   let colors;
   let combined;
+  let constants;
   let first;
   let formErrors;
   let found1;
@@ -138,7 +139,7 @@ export default function GuildSettingsRoleEditDisplay(guild) {
     const callback = SOLID.useCallback(() => {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { guildId: guild.id, roleId: id };
-      obj.openLazy(asyncRequire(20576, dependencyMap.paths), "RoleIcon", obj2);
+      obj.openLazy(asyncRequire(20589, dependencyMap.paths), "RoleIcon", obj2);
     }, items1);
     const items3 = [guild.id, role, id, SOLID];
     const callback1 = SOLID.useCallback(() => {
@@ -151,7 +152,7 @@ export default function GuildSettingsRoleEditDisplay(guild) {
               obj.updateRoleColor(role, arg0);
             }
         };
-        obj.openLazy(asyncRequire(18522, dependencyMap.paths), "RoleColorPicker", obj2);
+        obj.openLazy(asyncRequire(18535, dependencyMap.paths), "RoleColorPicker", obj2);
       } else if (tmp === tmp2.GRADIENT) {
         const obj4 = {
           colors,
@@ -161,7 +162,7 @@ export default function GuildSettingsRoleEditDisplay(guild) {
             }
         };
         const obj3 = ActionSheetActionCreatorsDefault;
-        obj3.openLazy(asyncRequire(20578, dependencyMap.paths), "RoleColorPicker", obj4);
+        obj3.openLazy(asyncRequire(20591, dependencyMap.paths), "RoleColorPicker", obj4);
       }
     }, items2);
     const callback2 = SOLID.useCallback(() => {
@@ -175,7 +176,7 @@ export default function GuildSettingsRoleEditDisplay(guild) {
           obj.updateRoleStyles(closure_1_2, currentStyle);
         }
       };
-      obj.openLazy(asyncRequire(20579, dependencyMap.paths), "EnhancedRoleColorsSelectStyleModal", obj2);
+      obj.openLazy(asyncRequire(20592, dependencyMap.paths), "EnhancedRoleColorsSelectStyleModal", obj2);
     }, items3);
     const obj6 = { label: intl.string(guild(id[25]).t.dLbkBk), value: name, disabled: tmp3, onChange: onNameChanged, maxLength, autoFocus: autoFocusInput, errorMessage: first };
     const TextInput = tmp4(tmp5[24]).TextInput;

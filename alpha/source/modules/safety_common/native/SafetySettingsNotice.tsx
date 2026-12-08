@@ -1,18 +1,18 @@
-// Module ID: 16605
-// Function ID: 16606
+// Module ID: 16618
+// Function ID: 16619
 // Name: SafetySettingsNotice
-// Dependencies: [19, 17, 7946, 21, 5186, 575, 16606, 5921, 5708, 1113, 2]
+// Dependencies: [19, 17, 7950, 21, 5189, 575, 16619, 5924, 5711, 1113, 2]
 // Exports: default
 
-// Module 16605 (SafetySettingsNotice)
+// Module 16618 (SafetySettingsNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import Constants from "Constants" /* 7946 */;
-import SafetySettingsUtils from "SafetySettingsUtils" /* 16606 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import Constants from "Constants" /* 7950 */;
+import SafetySettingsUtils from "SafetySettingsUtils" /* 16619 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -28,6 +28,7 @@ let closure_7 = createStyles.createStyles(obj);
 let result = size.fileFinishedImporting("modules/safety_common/native/SafetySettingsNotice.tsx");
 
 export default function SafetySettingsNotice(noticeType) {
+  let constants;
   let formatResult;
   let items2;
   let label;

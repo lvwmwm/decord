@@ -1,16 +1,16 @@
-// Module ID: 9483
-// Function ID: 9484
+// Module ID: 9491
+// Function ID: 9492
 // Name: VirtualCurrencyActionCreators
-// Dependencies: [5, 6574, 1071, 3, 572, 1287, 5861, 9484, 1244, 2]
+// Dependencies: [5, 6577, 1071, 3, 572, 1287, 5864, 9492, 1244, 2]
 // Exports: fetchVirtualCurrencyTotalRedeemed, redeemVirtualCurrencyForSKU, setBalancePillOverlay
 
-// Module 9483 (VirtualCurrencyActionCreators)
+// Module 9491 (VirtualCurrencyActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SKUStore from "SKUStore" /* 6574 */;
+import SKUStore from "SKUStore" /* 6577 */;
 import size from "module_2" /* 2 */;
 
 let applicationId, checkout_session_id, closure_2;
@@ -19,6 +19,7 @@ function fetchVirtualCurrencyBalance() {
   return obj(...arguments);
 }
 let obj = function _fetchVirtualCurrencyBalance() {
+  let constants;
   obj = _asyncToGenerator(async function() {
     let billingError;
     let c3;
@@ -52,6 +53,7 @@ let obj = function _fetchVirtualCurrencyBalance() {
   return obj(...arguments);
 };
 obj = function _fetchVirtualCurrencyTotalRedeemed() {
+  let constants;
   obj = _asyncToGenerator(async function() {
     let billingError;
     let c3;

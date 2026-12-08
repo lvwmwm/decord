@@ -1,11 +1,11 @@
-// Module ID: 9567
-// Function ID: 9568
+// Module ID: 9575
+// Function ID: 9576
 // Name: help_article
-// Dependencies: [32, 1198, 9566, 2]
+// Dependencies: [32, 1198, 9574, 2]
 
-// Module 9567 (help_article)
+// Module 9575 (help_article)
 import _mod1198 from "module_1198" /* 1198 */;
-import localized_string from "localized_string" /* 9566 */;
+import localized_string from "localized_string" /* 9574 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

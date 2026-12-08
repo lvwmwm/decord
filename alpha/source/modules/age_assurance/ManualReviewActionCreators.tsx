@@ -1,16 +1,16 @@
-// Module ID: 8178
-// Function ID: 8179
+// Module ID: 8185
+// Function ID: 8186
 // Name: ManualReviewActionCreators
-// Dependencies: [5, 502, 1071, 7946, 1088, 1287, 572, 7980, 7975, 7951, 2]
+// Dependencies: [5, 502, 1071, 7950, 1088, 1287, 572, 7984, 7979, 7955, 2]
 // Exports: handleManualReviewCta, invalidateAgeVerificationCaches, invalidateManualReviewCache
 
-// Module 8178 (ManualReviewActionCreators)
+// Module 8185 (ManualReviewActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import Constants2 from "Constants" /* 7946 */;
-import SafetyHubUtils from "SafetyHubUtils" /* 7980 */;
+import Constants2 from "Constants" /* 7950 */;
+import SafetyHubUtils from "SafetyHubUtils" /* 7984 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
@@ -18,24 +18,26 @@ import size from "module_2" /* 2 */;
 let c4, c5, closure_2, suspendedUserToken;
 
 let obj = function _requestManualReview() {
+  let constants;
   obj = _asyncToGenerator(async () => {
     let c0;
     let c1;
     const HTTP = HTTPUtils.HTTP;
-    const obj4 = { url: constants.AGE_VERIFICATION_MANUAL_REVIEW, rejectWithError: true };
+    const obj4 = { url: constants.AGE_VERIFICATION_MANUAL_REVIEW, rejectWithError: true, failImmediatelyWhenRateLimited: true };
     await HTTP.post(obj4);
     return arg1.body;
   });
   return obj(...arguments);
 };
 obj = function _requestManualReviewSuspendedUser() {
+  let constants;
   obj = _asyncToGenerator(async () => {
     let c0;
     let c1;
     let obj4;
     suspendedUserToken = suspendedUserToken.getSuspendedUserToken();
     const HTTP = HTTPUtils.HTTP;
-    const request = { url: constants.AGE_VERIFICATION_SUSPENDED_MANUAL_REVIEW, body: obj4, rejectWithError: true };
+    const request = { url: constants.AGE_VERIFICATION_SUSPENDED_MANUAL_REVIEW, body: obj4, rejectWithError: true, failImmediatelyWhenRateLimited: true };
     obj4 = { token: suspendedUserToken };
     await HTTP.post(request);
     return arg1.body;

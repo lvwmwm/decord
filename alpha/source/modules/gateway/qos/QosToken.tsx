@@ -1,13 +1,13 @@
 // Module ID: 500
 // Function ID: 501
 // Name: QosToken
-// Dependencies: [501, 3, 16036, 1236, 2]
+// Dependencies: [501, 3, 16049, 1236, 2]
 // Exports: buildQosToken
 
 // Module 500 (QosToken)
 import LoggerDefault from "Logger" /* 3 */;
 import ProtoUtils from "ProtoUtils" /* 1236 */;
-import qos_token from "qos_token" /* 16036 */;
+import qos_token from "qos_token" /* 16049 */;
 import DerivedQosDataStore from "DerivedQosDataStore" /* 501 */;
 import size from "module_2" /* 2 */;
 
@@ -19,7 +19,7 @@ function buildQosTokenFromDerivedData(derivedQosData, isActive) {
   if (null != derivedQosData) {
     try {
       const tmp2Result = ProtoUtils;
-      derived = tmp2Result.b64ToProto(tmp2(16036).DerivedQosData, derivedQosData);
+      derived = tmp2Result.b64ToProto(tmp2(16049).DerivedQosData, derivedQosData);
     } catch (tmp5) {
       const _HermesInternal = HermesInternal;
       logger.warn("Failed to decode derived QOS data: " + tmp5);

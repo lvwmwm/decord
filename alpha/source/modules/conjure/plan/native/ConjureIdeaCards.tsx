@@ -1,20 +1,20 @@
-// Module ID: 19264
-// Function ID: 19265
+// Module ID: 19277
+// Function ID: 19278
 // Name: ConjureIdeaCards
-// Dependencies: [19, 17, 21, 5186, 19128, 5708, 1113, 4338, 6802, 5707, 2]
+// Dependencies: [19, 17, 21, 5189, 19141, 5711, 1113, 4340, 6805, 5710, 2]
 // Exports: default
 
-// Module 19264 (ConjureIdeaCards)
+// Module 19277 (ConjureIdeaCards)
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1113 */;
-import _modDef4338 from "module_4338" /* 4338 */;
-import Stack_Stack from "Stack/Stack" /* 5707 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import Card_Card from "Card/Card" /* 6802 */;
-import conjureNativeChatLayout from "conjureNativeChatLayout" /* 19128 */;
+import _modDef4340 from "module_4340" /* 4340 */;
+import Stack_Stack from "Stack/Stack" /* 5710 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import Card_Card from "Card/Card" /* 6805 */;
+import conjureNativeChatLayout from "conjureNativeChatLayout" /* 19141 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -33,7 +33,7 @@ export default function ConjureIdeaCards(arg0) {
   let items;
   ({ ideas, onPick: require } = arg0);
   let obj = { style: closure_6().ideaCards, children: items };
-  let obj2 = { variant: "body-sm/semibold", color: "text-muted", children: intl.string(_modDef4338["wx/o8Y"]) };
+  let obj2 = { variant: "body-sm/semibold", color: "text-muted", children: intl.string(_modDef4340["wx/o8Y"]) };
   const Text = Text_Text.Text;
   intl = intl2.intl;
   items = [
@@ -56,7 +56,7 @@ export default function ConjureIdeaCards(arg0) {
           return tmpResult;
         },
         disabled: null == require,
-        accessibilityLabel: intl.formatToPlainString(_modDef4338.H8G39M, obj2),
+        accessibilityLabel: intl.formatToPlainString(_modDef4340.H8G39M, obj2),
         children: tmp5(Stack, { direction: "vertical", spacing: 4, children: items })
       };
       const Card = Card_Card.Card;

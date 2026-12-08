@@ -1,22 +1,22 @@
-// Module ID: 12256
-// Function ID: 12257
+// Module ID: 12266
+// Function ID: 12267
 // Name: GameOrganizationBenefitsCarousel
-// Dependencies: [32, 19, 17, 21, 575, 5186, 6802, 5707, 5708, 10054, 12257, 1113, 12258, 1188, 1499, 2]
+// Dependencies: [32, 19, 17, 21, 575, 5189, 6805, 5710, 5711, 10062, 12267, 1113, 12268, 1188, 1499, 2]
 // Exports: default
 
-// Module 12256 (GameOrganizationBenefitsCarousel)
+// Module 12266 (GameOrganizationBenefitsCarousel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import Card_Card from "Card/Card" /* 6802 */;
-import GameOrganizationBenefits from "GameOrganizationBenefits" /* 12257 */;
-import GameOrganizationBenefitIllustrations from "GameOrganizationBenefitIllustrations" /* 12258 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import Card_Card from "Card/Card" /* 6805 */;
+import GameOrganizationBenefits from "GameOrganizationBenefits" /* 12267 */;
+import GameOrganizationBenefitIllustrations from "GameOrganizationBenefitIllustrations" /* 12268 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -41,7 +41,7 @@ function BenefitCard(isLast) {
   items[1] = cardSpacing;
   const obj = { border: "none", radius: 12, style: items, children: metroImportDefault(Stack, obj2) };
   obj2 = { spacing: nativeDefault.space.PX_24, children: items1 };
-  Stack = tmp3(5707).Stack;
+  Stack = tmp3(5710).Stack;
   items1 = [metroRequire(Illustration, { width: "100%", accessible: false }), metroRequire(Text_Text.Text, { variant: "body-sm/medium", color: "text-subtle", children: text })];
   return metroRequire(Card, obj);
 }
@@ -53,7 +53,8 @@ function BenefitsCarousel(cardWidth) {
   let c4;
   let closure_5;
   let first;
-  let obj2;
+  let items;
+  let obj3;
   let prop;
   let tmp13;
   let tmp4;
@@ -71,8 +72,9 @@ function BenefitsCarousel(cardWidth) {
   [tmp6, c4] = _slicedToArray(react.useState(0), 2);
   const tmp5 = _slicedToArray(react.useState(0), 2);
   [first, closure_5] = react.useState(0);
-  let obj = { style: tmp2.carouselContainer, children: closure_6(tmp13, obj2) };
-  obj2 = {
+  let obj = { style: tmp2.container, children: items };
+  const obj2 = { style: tmp2.carouselContainer, children: closure_6(tmp13, obj3) };
+  obj3 = {
     style: tmp2.carousel,
     width: sum,
     pageIndictor: false,
@@ -122,26 +124,26 @@ function BenefitsCarousel(cardWidth) {
       return tmp(tmp2, obj, key.key);
     })
   };
-  tmp13 = displayNoun(10054);
-  prop = cardWidth(12257).GAME_ORGANIZATION_BENEFITS;
-  const children = [closure_6(closure_5, obj), ];
+  tmp13 = displayNoun(10062);
+  prop = cardWidth(12267).GAME_ORGANIZATION_BENEFITS;
+  items = [closure_6(closure_5, obj2), ];
   let tmp11Result = null;
   const tmp10 = closure_5;
   const tmp11 = closure_6;
   const tmp9 = closure_7;
-  if (cardWidth(12257).GAME_ORGANIZATION_BENEFITS.length > 1) {
+  if (cardWidth(12267).GAME_ORGANIZATION_BENEFITS.length > 1) {
     tmp11Result = null;
     if (tmp6 > 0) {
       tmp11Result = null;
       if (first > tmp6) {
-        const obj3 = { containerStyle: tmp2.pagination, numberOfItems: cardWidth(12257).GAME_ORGANIZATION_BENEFITS.length, currentIndex: tmp4 };
+        const obj4 = { containerStyle: tmp2.pagination, numberOfItems: cardWidth(12267).GAME_ORGANIZATION_BENEFITS.length, currentIndex: tmp4 };
         const CarouselPagination = tmp14(1188).CarouselPagination;
-        tmp11Result = tmp11(CarouselPagination, obj3);
+        tmp11Result = tmp11(CarouselPagination, obj4);
       }
     }
   }
-  children[1] = tmp11Result;
-  return tmp9(tmp10, { children });
+  items[1] = tmp11Result;
+  return tmp9(tmp10, obj);
 }
 let _slicedToArray = _slicedToArray_mod;
 let react = react_mod;
@@ -150,11 +152,12 @@ const View = react_native.View;
 const PX_16 = nativeDefault.space.PX_16;
 const PX_12 = nativeDefault.space.PX_12;
 let closure_10 = createStyles.createStyles((width) => {
-  let obj2;
-  let obj4;
-  const obj = { carouselContainer: obj2, carousel: { alignItems: "stretch" }, carouselContent: { paddingHorizontal: PX_16 }, card: { padding: nativeDefault.space.PX_16, width, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED }, cardSpacing: obj4, pagination: { paddingBottom: 0 } };
-  obj2 = { marginHorizontal: -PX_16 };
-  obj4 = { marginRight: PX_12 };
+  let obj3;
+  let obj5;
+  const obj = { container: { paddingBottom: nativeDefault.space.PX_24 }, carouselContainer: obj3, carousel: { alignItems: "stretch" }, carouselContent: { paddingHorizontal: PX_16 }, card: { padding: nativeDefault.space.PX_16, width, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED }, cardSpacing: obj5, pagination: { paddingBottom: 0 } };
+  obj3 = { marginHorizontal: -PX_16 };
+  ({ paddingBottom: nativeDefault.space.PX_24 });
+  obj5 = { marginRight: PX_12 };
   ({ padding: nativeDefault.space.PX_16, width, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED });
   return obj;
 });

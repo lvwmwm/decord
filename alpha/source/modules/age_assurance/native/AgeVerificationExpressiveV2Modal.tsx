@@ -1,45 +1,55 @@
-// Module ID: 8017
-// Function ID: 8018
+// Module ID: 8021
+// Function ID: 8022
 // Name: AgeVerificationExpressiveV2Modal
-// Dependencies: [5, 32, 19, 17, 5843, 1071, 21, 1402, 8018, 8020, 8022, 1381, 8024, 8026, 7282, 5186, 575, 8028, 8029, 8013, 8030, 5844, 8000, 8001, 5834, 8031, 7983, 7985, 5707, 8032, 5708, 7975, 2194, 8036, 1113, 3562, 6891, 6800, 8040, 8153, 7662, 5755, 6828, 8155, 8156, 1271, 7312, 2]
+// Dependencies: [5, 32, 19, 17, 5846, 1071, 21, 1402, 8022, 8024, 8026, 1381, 8028, 8030, 7285, 5189, 575, 8032, 8033, 8017, 8034, 5847, 8004, 8005, 5837, 8037, 7987, 7989, 5710, 8038, 5711, 7979, 2194, 8042, 8046, 1113, 3564, 6894, 6803, 8047, 8160, 7666, 5758, 6831, 8162, 8163, 1271, 7315, 2]
 // Exports: default
 
-// Module 8017 (AgeVerificationExpressiveV2Modal)
+// Module 8021 (AgeVerificationExpressiveV2Modal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
+import user from "user" /* 1402 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5834 */;
-import AgeVerificationConstants from "AgeVerificationConstants" /* 5843 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5844 */;
-import NavigatorHeader from "NavigatorHeader" /* 6828 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7975 */;
-import AgeVerificationCustomTab from "AgeVerificationCustomTab" /* 8000 */;
-import AgeVerificationAuthSession from "AgeVerificationAuthSession" /* 8001 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5837 */;
+import AgeVerificationConstants from "AgeVerificationConstants" /* 5846 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5847 */;
+import NavigatorHeader from "NavigatorHeader" /* 6831 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7979 */;
+import AgeVerificationCustomTab from "AgeVerificationCustomTab" /* 8004 */;
+import AgeVerificationAuthSession from "AgeVerificationAuthSession" /* 8005 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
-let closure_2, closure_4, v3;
+let c3, closure_4;
 
 let c10;
 let c9;
 let obj2;
 let obj3;
 let obj4;
+function startsVerificationRequest(method) {
+  let tmp3 = method.method !== user.AgeAssuranceMethod.GOOGLE_WALLET;
+  if (tmp3) {
+    tmp3 = method.method !== user.AgeAssuranceMethod.OS_SIGNAL;
+  }
+  return tmp3;
+}
 function MethodsScreen(onClose) {
   let InlineNotice;
   let _undefined;
-  let c8;
+  let c10;
+  let c6;
   let c9;
   let entryPoint;
   let error;
   let fn;
   let footerMessage;
   let getAgeVerificationGetStartedSubtitle;
+  let initiateAgeVerificationV2;
   let intl2;
   let items9;
   let loading;
@@ -49,17 +59,19 @@ function MethodsScreen(onClose) {
   let obj24;
   let outageBannerMessage;
   let refetch;
-  let tmp19Result;
+  let tmp20Result;
   let tmp2Result;
   ({ entryPoint, navigation } = onClose);
   onClose = onClose.onClose;
   const modalSessionId = onClose.modalSessionId;
   methods = undefined;
   let onComplete;
-  c8 = undefined;
+  c6 = undefined;
+  initiateAgeVerificationV2 = undefined;
   c9 = undefined;
-  let isAgeVerificationCustomTabOpen;
-  let tmp = isAgeVerificationCustomTabOpen();
+  c10 = undefined;
+  closure_11 = undefined;
+  let tmp = closure_11();
   const tmp2 = navigation;
   const tmp3 = onComplete;
   let obj = navigation(onComplete[17]);
@@ -78,105 +90,108 @@ function MethodsScreen(onClose) {
     onClose();
   }, items);
   let obj4 = navigation(onComplete[20]);
-  const initiateAgeVerificationV2 = obj4.useInitiateAgeVerificationV2({ onComplete, entryPoint, onMethodUnavailable: refetch }).initiateAgeVerificationV2;
-  let closure_7 = onComplete.useRef(false);
-  [c8, c9] = methods(onComplete.useState(null), 2);
-  const tmp8 = methods(onComplete.useState(null), 2);
+  const initiateAgeVerificationV21 = obj4.useInitiateAgeVerificationV2({ onComplete, entryPoint, onMethodUnavailable: refetch });
+  ({ rateLimited: c6, initiateAgeVerificationV2 } = initiateAgeVerificationV21);
+  let closure_8 = onComplete.useRef(false);
+  [c9, c10] = methods(onComplete.useState(null), 2);
+  const tmp9 = methods(onComplete.useState(null), 2);
   const useCallback = onComplete.useCallback;
-  let closure_0 = modalSessionId((arg0, arg1) => {
-    navigation = arg0;
-    let closure_1 = arg1;
-    let c3 = 0;
-    let c6 = 0;
-    let c5 = 0;
-    return (function*(arg0, value) {
-      if (v3 === 2) {
-        v3 = 3;
-        throw new TypeError("Generator functions may not be called on executing generators");
-      } else if (tmp3 === 3) {
-        if (arg0 === 1) {
-          throw value;
-        } else if (arg0 === 2) {
-          return { value, done: true };
-        } else {
-          return { value: "JSON", done: null };
-        }
+  let closure_0 = modalSessionId(function*(arg0, value) {
+    let closure_1;
+    closure_0 = arg0;
+    if (c6 === 2) {
+      c6 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp3 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj2 = { value, done: true };
+        return obj2;
       } else {
-        try {
-          v3 = 2;
-          if (0 === c3) {
-            if (arg0 === 1) {
-              v3 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              v3 = 3;
-              return { value, done: true };
-            } else {
-              closure_2 = tmp;
-              if (!ref.current) {
-                const trackAgeVerificationModalClicked = navigation(onComplete[21]).trackAgeVerificationModalClicked;
-                const tmp21 = navigation(onComplete[21]);
-                const result = trackAgeVerificationModalClicked(c3, navigation(onComplete[21]).AgeVerificationModalVersion.EXPRESSIVE_V2, navigation(onComplete[21]).AgeVerificationModalCta.METHOD_SELECT, tmp45.method);
-                if (navigation.method !== navigation(onComplete[7]).AgeAssuranceMethod.GOOGLE_WALLET) {
-                  if (navigation.method !== navigation(onComplete[7]).AgeAssuranceMethod.OS_SIGNAL) {
-                    const tmp19Result = navigation(onComplete[22]);
-                    const result1 = tmp19Result.releaseAgeVerificationCustomTab();
-                    const tmp19Result2 = navigation(onComplete[23]);
-                    const result2 = tmp19Result2.closeAgeVerificationAuthSession();
-                    ref.current = true;
-                    closure_1_9(tmp46);
-                    c5 = 1;
-                    c3 = 2;
-                    v3 = 1;
-                    const obj4 = { value: v3(navigation), done: false };
-                    return obj4;
-                  } else {
-                    navigation.navigate(constants.APP_STORE_VERIFICATION);
-                  }
-                } else {
-                  navigation.navigate(constants.GOOGLE_WALLET_VERIFICATION);
-                }
-              }
-            }
-          } else if (1 === tmp4) {
-            c5 = 0;
-            ref.current = false;
-            closure_1_9(null);
-            throw closure_4;
-          } else if (arg0 === 1) {
-            v3 = 3;
+        return { value: "JSON", done: null };
+      }
+    } else {
+      let c5;
+      try {
+        c6 = 2;
+        if (0 === c3) {
+          if (arg0 === 1) {
+            c6 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c5 = 0;
-            ref.current = false;
-            closure_1_9(null);
-            v3 = 3;
-            return { value, done: true };
+            c6 = 3;
+            const obj3 = { value, done: true };
+            return obj3;
           } else {
-            c5 = 0;
-            ref.current = false;
-            closure_1_9(null);
+            let closure_2 = tmp;
+            if (!ref.current) {
+              const tmp21 = closure_0(onComplete[21]);
+              const trackAgeVerificationModalClicked = tmp21.trackAgeVerificationModalClicked;
+              const result = trackAgeVerificationModalClicked(c3, closure_0(onComplete[21]).AgeVerificationModalVersion.EXPRESSIVE_V2, closure_0(onComplete[21]).AgeVerificationModalCta.METHOD_SELECT, tmp44.method);
+              if (memo(closure_0)) {
+                const tmp19Result = closure_0(onComplete[22]);
+                const result1 = tmp19Result.releaseAgeVerificationCustomTab();
+                const tmp19Result2 = closure_0(onComplete[23]);
+                const result2 = tmp19Result2.closeAgeVerificationAuthSession();
+                ref.current = true;
+                closure_1_10(tmp45);
+                c5 = 1;
+                c3 = 2;
+                c6 = 1;
+                const obj4 = { value: initiateAgeVerificationV2(closure_0), done: false };
+                return obj4;
+              } else {
+                let APP_STORE_VERIFICATION;
+                const navigate = closure_0.navigate;
+                if (closure_0.method === closure_0(onComplete[7]).AgeAssuranceMethod.GOOGLE_WALLET) {
+                  APP_STORE_VERIFICATION = constants.GOOGLE_WALLET_VERIFICATION;
+                } else {
+                  APP_STORE_VERIFICATION = constants.APP_STORE_VERIFICATION;
+                }
+                navigate(APP_STORE_VERIFICATION);
+              }
+            }
           }
-          v3 = 3;
-          return { value: "JSON", done: null };
-        } catch (tmp38) {
-          closure_4 = tmp38;
-          if (0 === c5) {
-            v3 = 3;
-            throw tmp38;
-          } else {
-            c3 = 1;
-          }
+        } else if (1 === tmp4) {
+          c5 = 0;
+          ref.current = false;
+          closure_1_10(null);
+          throw closure_4;
+        } else if (arg0 === 1) {
+          c6 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c5 = 0;
+          ref.current = false;
+          closure_1_10(null);
+          c6 = 3;
+          const obj = { value, done: true };
+          return obj;
+        } else {
+          c5 = 0;
+          ref.current = false;
+          closure_1_10(null);
+        }
+        c6 = 3;
+        return { value: "JSON", done: null };
+      } catch (tmp37) {
+        closure_4 = tmp37;
+        if (0 === c5) {
+          c6 = 3;
+          throw tmp37;
+        } else {
+          c3 = 1;
         }
       }
-    })();
+    }
   });
   const items1 = [navigation, initiateAgeVerificationV2, modalSessionId];
-  let closure_10 = useCallback(function() {
+  closure_11 = useCallback(function() {
     return closure_0(...arguments);
   }, items1);
   let obj5 = navigation(onComplete[22]);
-  isAgeVerificationCustomTabOpen = obj5.useIsAgeVerificationCustomTabOpen();
+  const isAgeVerificationCustomTabOpen = obj5.useIsAgeVerificationCustomTabOpen();
   let obj6 = navigation(onComplete[22]);
   const items2 = [methods];
   const ageVerificationCustomTabCopy = obj6.useAgeVerificationCustomTabCopy();
@@ -257,19 +272,20 @@ function MethodsScreen(onClose) {
   }, items6);
   if (isAgeVerificationCustomTabOpen) {
     const obj9 = { copy: ageVerificationCustomTabCopy };
-    tmp19Result = tmp19(onClose(tmp3[25]), obj9);
+    tmp20Result = tmp20(onClose(tmp3[25]), obj9);
   } else {
     const ModalScreen = tmp2(tmp3[26]).ModalScreen;
+    let tmp21 = c10;
     const ModalContent = tmp2(tmp3[27]).ModalContent;
     const obj10 = { align: "stretch", spacing: 24, style: tmp.container, children: items9 };
     let Stack = tmp2(tmp3[28]).Stack;
     const Stack2 = tmp2(tmp3[28]).Stack;
-    const items7 = [tmp19(tmp2(tmp3[29]).AgeVerificationSpotIllustration, { width: 150, height: 100 }), ];
+    const items7 = [tmp20(tmp2(tmp3[29]).AgeVerificationSpotIllustration, { width: 150, height: 100 }), ];
     const Stack3 = tmp2(tmp3[28]).Stack;
     const obj11 = { accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: tmp2Result.getAgeVerificationGetStartedTitle(entryPoint, true) };
     const Text = tmp2(tmp3[30]).Text;
     tmp2Result = tmp2(tmp3[24]);
-    const items8 = [tmp19(Text, obj11), ];
+    const items8 = [tmp20(Text, obj11), ];
     const obj12 = {
       variant: "body-md/medium",
       color: "text-subtle",
@@ -300,52 +316,43 @@ function MethodsScreen(onClose) {
     const obj13 = { align: "center", justify: "center", spacing: 16, children: items7 };
     const obj14 = { align: "center", justify: "center", spacing: 8, children: items8 };
     items8[1] = c9(Text2, obj12);
-    items7[1] = closure_10(Stack3, obj14);
-    items9 = [tmp20(Stack2, obj13), , , ];
-    let tmp19Result6 = loading;
-    if (tmp19Result6) {
-      const obj15 = { align: "center", justify: "center", style: tmp.loadingContainer, children: c9(initiateAgeVerificationV2, { size: "large" }) };
+    items7[1] = tmp21(Stack3, obj14);
+    items9 = [tmp21(Stack2, obj13), , , ];
+    let tmp20Result6 = loading;
+    if (tmp20Result6) {
+      const obj15 = { align: "center", justify: "center", style: tmp.loadingContainer, children: c9(c6, { size: "large" }) };
       const Stack4 = tmp2(tmp3[28]).Stack;
-      tmp19Result6 = tmp19(Stack4, obj15);
+      tmp20Result6 = tmp20(Stack4, obj15);
     }
-    items9[1] = tmp19Result6;
-    let tmp20Result = !loading;
-    if (tmp20Result) {
-      let tmp19Result7 = tmp6;
+    items9[1] = tmp20Result6;
+    let tmp21Result = !loading;
+    if (tmp21Result) {
+      let tmp20Result7 = tmp6;
       const Stack5 = tmp2(tmp3[28]).Stack;
       if (availableMethodsV2.length > 0) {
-        tmp19Result7 = null != outageBannerMessage;
+        tmp20Result7 = null != outageBannerMessage;
       }
-      if (tmp19Result7) {
+      if (tmp20Result7) {
         const obj16 = { type: "warning", message: outageBannerMessage, role: "status" };
-        tmp19Result7 = tmp19(tmp2(tmp3[33]).InlineNotice, obj16);
+        tmp20Result7 = tmp20(tmp2(tmp3[33]).InlineNotice, obj16);
       }
-      const items10 = [tmp19Result7, , ];
-      let tmp19Result8 = !tmp6;
-      if (tmp19Result8) {
-        let cR6336;
-        let tmp32;
+      const items10 = [tmp20Result7, tmp20(onClose(tmp3[34]), {}), , ];
+      let tmp20Result8 = !tmp6;
+      if (tmp20Result8) {
         const obj17 = { style: tmp.emptyContainer, children: c9(InlineNotice, obj18) };
         const Stack6 = tmp2(tmp3[28]).Stack;
         InlineNotice = tmp2(tmp3[33]).InlineNotice;
-        const intl = tmp2(tmp3[34]).intl;
+        const intl = tmp2(tmp3[35]).intl;
         const string = intl.string;
-        const tmp31 = onClose(tmp3[35]);
-        if (error) {
-          cR6336 = tmp31.Bkmk4Y;
-          tmp32 = tmp30;
-        } else {
-          cR6336 = tmp31.cR6336;
-          tmp32 = tmp30;
-        }
-        obj18 = { type: "critical", message: string(cR6336), role: "alert", action: obj19 };
-        obj19 = { text: intl2.string(tmp32(tmp3[35]).hDvmYP), onPress: refetch };
-        intl2 = tmp2(tmp3[34]).intl;
-        tmp19Result8 = tmp19(Stack6, obj17);
+        const tmp30Result = onClose(tmp3[36]);
+        obj18 = { type: "critical", message: string(error ? tmp30Result.Bkmk4Y : tmp30Result.cR6336), role: "alert", action: obj19 };
+        obj19 = { text: intl2.string(onClose(tmp3[36]).hDvmYP), onPress: refetch };
+        intl2 = tmp2(tmp3[35]).intl;
+        tmp20Result8 = tmp20(Stack6, obj17);
       }
-      items10[1] = tmp19Result8;
-      let tmp19Result9 = tmp6;
-      if (tmp19Result9) {
+      items10[2] = tmp20Result8;
+      let tmp20Result9 = tmp6;
+      if (tmp20Result9) {
         const obj20 = {
           hasIcons: true,
           children: availableMethodsV2.map((children) => {
@@ -353,6 +360,7 @@ function MethodsScreen(onClose) {
                   let Stack;
                   let items;
                   let tmp14;
+                  let tmp17;
                   let tmp4;
                   let tmp5;
                   let tmp5Result;
@@ -380,44 +388,53 @@ function MethodsScreen(onClose) {
                   }
                   if (null != KeyIcon) {
                     const obj = { IconComponent: KeyIcon, variant: "secondary" };
-                    tmp4 = _undefined(tmp(tmp2[37]).TableRow.Icon, obj);
+                    tmp4 = _undefined(tmp(tmp2[38]).TableRow.Icon, obj);
                     tmp5 = _undefined;
                   } else if (null != children.icon) {
                     const obj2 = { icon: children.icon };
-                    tmp4 = _undefined(onClose(tmp2[38]), obj2);
+                    tmp4 = _undefined(onClose(tmp2[39]), obj2);
                     tmp5 = _undefined;
                   } else {
-                    const obj3 = { IconComponent: navigation(onComplete[39]).UnknownGameIcon, variant: "secondary" };
-                    const Icon = tmp(tmp2[37]).TableRow.Icon;
+                    const obj3 = { IconComponent: navigation(onComplete[40]).UnknownGameIcon, variant: "secondary" };
+                    const Icon = tmp(tmp2[38]).TableRow.Icon;
                     tmp4 = _undefined(Icon, obj3);
                     tmp5 = _undefined;
                   }
                   const combined = "" + children.method + "-" + children.vendor;
-                  const TableRow = tmp(tmp2[37]).TableRow;
-                  const tmp10 = c8;
-                  if (c8 === combined) {
-                    tmp5Result = tmp5(initiateAgeVerificationV2, {});
+                  const TableRow = tmp(tmp2[38]).TableRow;
+                  const tmp10 = _undefined;
+                  if (_undefined === combined) {
+                    tmp5Result = tmp5(c6, {});
                   } else {
                     const obj4 = { size: "md", color: onClose(onComplete[16]).colors.INTERACTIVE_ICON_DEFAULT };
-                    const ChevronSmallRightIcon = tmp(tmp2[40]).ChevronSmallRightIcon;
+                    const ChevronSmallRightIcon = tmp(tmp2[41]).ChevronSmallRightIcon;
                     tmp5Result = tmp5(ChevronSmallRightIcon, obj4);
                   }
                   const obj5 = {
                     trailing: tmp5Result,
-                    disabled: null != tmp10,
+                    disabled: tmp14,
                     icon: tmp4,
                     label: children.title,
-                    subLabel: tmp14(Stack, { direction: "vertical", spacing: 4, children: items }),
+                    subLabel: tmp17(Stack, { direction: "vertical", spacing: 4, children: items }),
                     onPress() {
-                      return closure_10(children, combined);
+                      return closure_11(children, combined);
                     }
                   };
+                  tmp14 = null != tmp10;
+                  if (!tmp14) {
+                    let tmp15 = c6;
+                    if (tmp15) {
+                      tmp15 = children.method !== tmp(tmp2[7]).AgeAssuranceMethod.GOOGLE_WALLET && children.method !== tmp(tmp2[7]).AgeAssuranceMethod.OS_SIGNAL;
+                      const tmp16 = children.method !== tmp(tmp2[7]).AgeAssuranceMethod.GOOGLE_WALLET && children.method !== tmp(tmp2[7]).AgeAssuranceMethod.OS_SIGNAL;
+                    }
+                    tmp14 = tmp15;
+                  }
                   Stack = tmp(tmp2[28]).Stack;
                   items = [, ];
                   const obj6 = { variant: "body-sm/normal", color: "text-muted", children: children.description };
                   items[0] = tmp5(navigation(onComplete[30]).Text, obj6);
                   let tmp5Result2 = null != children.providedBy;
-                  tmp14 = closure_10;
+                  tmp17 = c10;
                   if (tmp5Result2) {
                     const obj7 = { variant: "body-sm/normal", color: "text-muted", children: children.providedBy };
                     tmp5Result2 = tmp5(tmp(tmp2[30]).Text, obj7);
@@ -426,25 +443,25 @@ function MethodsScreen(onClose) {
                   return tmp5(TableRow, obj5, combined);
                 })
         };
-        const TableRowGroup = tmp2(tmp3[36]).TableRowGroup;
-        tmp19Result9 = tmp19(TableRowGroup, obj20);
+        const TableRowGroup = tmp2(tmp3[37]).TableRowGroup;
+        tmp20Result9 = tmp20(TableRowGroup, obj20);
       }
       const obj21 = { direction: "vertical", spacing: 12, children: items10 };
-      items10[2] = tmp19Result9;
-      tmp20Result = tmp20(Stack5, obj21);
+      items10[3] = tmp20Result9;
+      tmp21Result = tmp21(Stack5, obj21);
     }
-    items9[2] = tmp20Result;
-    let tmp19Result10 = !loading && tmp6 && null != footerMessage;
-    if (tmp19Result10) {
+    items9[2] = tmp21Result;
+    let tmp20Result10 = !loading && tmp6 && null != footerMessage;
+    if (tmp20Result10) {
       const obj22 = { variant: "body-sm/normal", color: "text-subtle", style: tmp.footer, children: footerMessage };
-      tmp19Result10 = tmp19(tmp2(tmp3[30]).Text, obj22);
+      tmp20Result10 = tmp20(tmp2(tmp3[30]).Text, obj22);
     }
     const obj23 = { children: c9(ModalContent, obj24) };
-    items9[3] = tmp19Result10;
-    obj24 = { children: closure_10(Stack, obj10) };
-    tmp19Result = tmp19(ModalScreen, obj23);
+    items9[3] = tmp20Result10;
+    obj24 = { children: tmp21(Stack, obj10) };
+    tmp20Result = tmp20(ModalScreen, obj23);
   }
-  return tmp19Result;
+  return tmp20Result;
 }
 const ActivityIndicator = react_native.ActivityIndicator;
 const TRUSTED_PROVIDERS_URL = AgeVerificationConstants.TRUSTED_PROVIDERS_URL;
@@ -468,7 +485,7 @@ export default function AgeVerificationExpressiveV2Modal(entryPoint) {
   const tmp = closure_11();
   let closure_3 = tmp;
   const memo = react.useMemo(() => {
-    const obj = entryPoint(onComplete[45]);
+    const obj = entryPoint(onComplete[46]);
     return obj.v4();
   }, []);
   const items = [tmp, memo, entryPoint, onClose, onComplete];
@@ -480,7 +497,7 @@ export default function AgeVerificationExpressiveV2Modal(entryPoint) {
     let closure_0 = memo;
     closure_3 = onComplete;
     function closeModal() {
-      const arr = entryPoint(onClose[41]);
+      const arr = entryPoint(onClose[42]);
       arr.pop();
       closure_2();
     }
@@ -494,7 +511,7 @@ export default function AgeVerificationExpressiveV2Modal(entryPoint) {
       headerLeft: obj3.getHeaderCloseButton(closeModal),
       render(arg0, navigation) {
         const obj = { entryPoint, navigation, onClose: closeModal, onComplete, modalSessionId };
-        return closure_2_9(closure_2_13, obj);
+        return closure_2_9(closure_2_14, obj);
       }
     };
     obj[METHODS] = obj2;
@@ -508,7 +525,7 @@ export default function AgeVerificationExpressiveV2Modal(entryPoint) {
       headerLeft: obj5.getHeaderBackButton(),
       render() {
         const obj = { onClose: closeModal, onComplete, modalSessionId };
-        return closure_2_9(entryPoint(onClose[43]), obj);
+        return closure_2_9(entryPoint(onClose[44]), obj);
       }
     };
     obj[GOOGLE_WALLET_VERIFICATION] = obj4;
@@ -522,7 +539,7 @@ export default function AgeVerificationExpressiveV2Modal(entryPoint) {
       headerLeft: obj7.getHeaderBackButton(),
       render() {
         const obj = { onClose: closeModal, modalSessionId };
-        return closure_2_9(entryPoint(onClose[44]), obj);
+        return closure_2_9(entryPoint(onClose[45]), obj);
       }
     };
     obj[APP_STORE_VERIFICATION] = obj6;
@@ -533,8 +550,8 @@ export default function AgeVerificationExpressiveV2Modal(entryPoint) {
     const obj = AgeVerificationAnalyticsUtils;
     const result = obj.trackAgeVerificationModalViewed(memo, AgeVerificationAnalyticsUtils.AgeVerificationModalVersion.EXPRESSIVE_V2, entryPoint);
   }, items1);
-  let obj = { screens: memo1, initialRouteName: constants.METHODS, headerBackTitle: intl.string(entryPoint(onComplete[34]).t["13/7kX"]) };
-  const Navigator = entryPoint(onComplete[46]).Navigator;
-  intl = entryPoint(onComplete[34]).intl;
+  let obj = { screens: memo1, initialRouteName: constants.METHODS, headerBackTitle: intl.string(entryPoint(onComplete[35]).t["13/7kX"]) };
+  const Navigator = entryPoint(onComplete[47]).Navigator;
+  intl = entryPoint(onComplete[35]).intl;
   return closure_9(Navigator, obj);
 };

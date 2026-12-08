@@ -1,12 +1,12 @@
-// Module ID: 17857
-// Function ID: 17858
+// Module ID: 17871
+// Function ID: 17872
 // Name: DesignSystemsBackgroundBlurViewSetting
-// Dependencies: [8417, 1071, 11776, 17856, 2]
+// Dependencies: [8424, 1071, 11785, 17870, 2]
 
-// Module 17857 (DesignSystemsBackgroundBlurViewSetting)
+// Module 17871 (DesignSystemsBackgroundBlurViewSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 8417 */;
-import SettingBuilders from "SettingBuilders" /* 11776 */;
+import SettingsConstants from "SettingsConstants" /* 8424 */;
+import SettingBuilders from "SettingBuilders" /* 11785 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

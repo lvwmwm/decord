@@ -1,14 +1,14 @@
-// Module ID: 10564
-// Function ID: 10565
+// Module ID: 10574
+// Function ID: 10575
 // Name: ActivityStatusText
-// Dependencies: [19, 21, 5186, 5708, 2]
+// Dependencies: [19, 21, 5189, 5711, 2]
 // Exports: default
 
-// Module 10564 (ActivityStatusText)
+// Module 10574 (ActivityStatusText)
 import Fragment from "Fragment" /* 21 */;
-import Text_Text from "Text/Text" /* 5708 */;
+import Text_Text from "Text/Text" /* 5711 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

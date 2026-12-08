@@ -1,16 +1,16 @@
-// Module ID: 18941
-// Function ID: 18942
+// Module ID: 18954
+// Function ID: 18955
 // Name: ConjurePublishRemixRow
-// Dependencies: [19, 17, 21, 5186, 575, 1113, 4338, 6823, 5708, 9991, 5722, 15128, 2]
+// Dependencies: [19, 17, 21, 5189, 575, 1113, 4340, 6826, 5711, 9997, 5725, 15141, 2]
 // Exports: default
 
-// Module 18941 (ConjurePublishRemixRow)
+// Module 18954 (ConjurePublishRemixRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import components_Button_Button from "components/Button/Button" /* 5722 */;
+import components_Button_Button from "components/Button/Button" /* 5725 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -21,7 +21,7 @@ let metroRequire;
 let obj2;
 let obj3;
 let tmp2;
-const ChevronLargeDownIcon = tmp2(15128);
+const ChevronLargeDownIcon = tmp2(15141);
 const View = react_native.View;
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
 let createStyles = createStyles_mod;
@@ -47,7 +47,7 @@ export default function ConjurePublishRemixRow(remix) {
   const canChange = iter.canChange;
   let tmp2 = options;
   const intl = options(setValue[5]).intl;
-  const stringResult = intl.string(require("module_4338")["Z/NFcQ"]);
+  const stringResult = intl.string(require("module_4340")["Z/NFcQ"]);
   let c4 = stringResult;
   const items = [options, value, setValue];
   const memo = canChange.useMemo(() => options.map((label) => {

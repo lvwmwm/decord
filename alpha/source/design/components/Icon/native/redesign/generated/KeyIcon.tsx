@@ -1,14 +1,14 @@
-// Module ID: 7282
-// Function ID: 7283
+// Module ID: 7285
+// Function ID: 7286
 // Name: KeyIcon
-// Dependencies: [19, 21, 575, 5903, 7283, 2]
+// Dependencies: [19, 21, 575, 5906, 7286, 2]
 // Exports: KeyIcon
 
-// Module 7282 (KeyIcon)
+// Module 7285 (KeyIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5903 */;
-import AssetRegistry from "AssetRegistry" /* 7283 */;
+import BaseIconImage2 from "BaseIconImage" /* 5906 */;
+import AssetRegistry from "AssetRegistry" /* 7286 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

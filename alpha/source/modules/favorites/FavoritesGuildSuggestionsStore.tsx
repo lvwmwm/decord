@@ -1,15 +1,15 @@
-// Module ID: 18349
-// Function ID: 18350
+// Module ID: 18363
+// Function ID: 18364
 // Name: FavoritesGuildSuggestionsStore
-// Dependencies: [32, 19, 5027, 1071, 5032, 560, 9644, 5019, 2]
+// Dependencies: [32, 19, 5029, 1071, 5035, 560, 9652, 5021, 2]
 // Exports: setFavoritesGuildSuggestions, useFavoritesGuildSuggestionCount, useFavoritesGuildSuggestions, useFavoritesGuildSuggestionsDismissal, useFavoritesGuildSuggestionsVisibility, useHasFavoritesGuildSuggestions
 
-// Module 18349 (FavoritesGuildSuggestionsStore)
+// Module 18363 (FavoritesGuildSuggestionsStore)
 import Constants from "Constants" /* 1071 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5035 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import DismissibleContentShownStateStore from "DismissibleContentShownStateStore" /* 5027 */;
+import DismissibleContentShownStateStore from "DismissibleContentShownStateStore" /* 5029 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
@@ -38,6 +38,7 @@ export function setFavoritesGuildSuggestions(suggestions) {
 }
 export function useFavoritesGuildSuggestionsVisibility() {
   let closure_0;
+  let constants;
   let items1;
   let suggestions;
   const tmp = DismissibleContentShownStateStore((postConnectionOpen) => postConnectionOpen.postConnectionOpen);
@@ -53,7 +54,7 @@ export function useFavoritesGuildSuggestionsVisibility() {
   _require = tmp7;
   const first = tmp5[0];
   const items2 = [tmp5[1]];
-  const FAVORITES_GUILD_SUGGESTIONS = tmp2(5019).DismissibleContent.FAVORITES_GUILD_SUGGESTIONS;
+  const FAVORITES_GUILD_SUGGESTIONS = tmp2(5021).DismissibleContent.FAVORITES_GUILD_SUGGESTIONS;
   const layoutEffect = react.useLayoutEffect(() => {
     let obj = {
       dismiss() {

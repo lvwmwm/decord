@@ -1,27 +1,27 @@
-// Module ID: 20428
-// Function ID: 20429
+// Module ID: 20441
+// Function ID: 20442
 // Name: GuildSettingsModalAuditLog
-// Dependencies: [32, 19, 17, 5035, 5057, 5089, 1389, 20429, 1071, 21, 5186, 575, 1505, 504, 20431, 5242, 1113, 7648, 20433, 20443, 7855, 20434, 6645, 6800, 5708, 6813, 1188, 20444, 7570, 7353, 2]
+// Dependencies: [32, 19, 17, 5038, 5060, 5092, 1389, 20442, 1071, 21, 5189, 575, 1505, 504, 20444, 5245, 1113, 7652, 20446, 20456, 7859, 20447, 6648, 6803, 5711, 6816, 1188, 20457, 7573, 7356, 2]
 // Exports: default
 
-// Module 20428 (GuildSettingsModalAuditLog)
+// Module 20441 (GuildSettingsModalAuditLog)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
-import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7648 */;
-import AuditLogUtilsAll from "AuditLogUtils" /* 20431 */;
-import AuditLogActionCreators from "AuditLogActionCreators" /* 20434 */;
-import AuditLogDefault from "AuditLog" /* 20443 */;
+import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7652 */;
+import AuditLogUtilsAll from "AuditLogUtils" /* 20444 */;
+import AuditLogActionCreators from "AuditLogActionCreators" /* 20447 */;
+import AuditLogDefault from "AuditLog" /* 20456 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import GuildStore from "GuildStore" /* 5060 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
 import UserStore from "UserStore" /* 1389 */;
-import GuildSettingsAuditLogStore from "GuildSettingsAuditLogStore" /* 20429 */;
+import GuildSettingsAuditLogStore from "GuildSettingsAuditLogStore" /* 20442 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -49,6 +49,7 @@ export default function ConnectedGuildSettingsModalAuditLog(guildId) {
   let Text;
   let actionFilter;
   let actionFilterLabel;
+  let constants;
   let constants2;
   let hasError;
   let intl;

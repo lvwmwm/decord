@@ -1,20 +1,20 @@
-// Module ID: 10979
-// Function ID: 10980
+// Module ID: 10989
+// Function ID: 10990
 // Name: UploaderBase
-// Dependencies: [5, 1071, 5191, 3, 568, 12, 6563, 6524, 6525, 2]
+// Dependencies: [5, 1071, 5194, 3, 568, 12, 6566, 6527, 6528, 2]
 
-// Module 10979 (UploaderBase)
+// Module 10989 (UploaderBase)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
 import _mod568 from "module_568" /* 568 */;
 import Constants from "Constants" /* 1071 */;
-import MessageConstants from "MessageConstants" /* 5191 */;
-import uploader_UploadUtils from "uploader/UploadUtils" /* 6524 */;
-import UploadTargets from "UploadTargets" /* 6563 */;
+import MessageConstants from "MessageConstants" /* 5194 */;
+import uploader_UploadUtils from "uploader/UploadUtils" /* 6527 */;
+import UploadTargets from "UploadTargets" /* 6566 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
-let c2, c8, c9, constants, id, logger;
+let c2, c8, c9, id, logger;
 
 const AbortCodes = Constants.AbortCodes;
 const FileUploadErrorTypes = MessageConstants.FileUploadErrorTypes;
@@ -90,7 +90,7 @@ class UploaderBase extends EventEmitter {
     };
     let obj = _modDef12;
     tmp3.id = obj.uniqueId("Uploader");
-    tmp3._file = { id: tmp3.id, currentSize: 0, totalPreCompressionSize: 0, compressionProgress: 0, progress: 0, rate: 0, hasImage: false, hasVideo: false, attachmentsCount: 0, items: "round" };
+    tmp3._file = { id: tmp3.id, currentSize: 0, totalPreCompressionSize: 0, compressionProgress: 0, progress: 0, rate: 0, hasImage: false, hasVideo: false, attachmentsCount: 0, items: "backgroundColor" };
     return tmp3;
   }
   _fileSize() {
@@ -133,6 +133,7 @@ class UploaderBase extends EventEmitter {
         let c7;
         try {
           let constants2;
+          let constants;
           let uploadTarget;
           let files2;
           let maxFileSize;

@@ -1,10 +1,10 @@
-// Module ID: 5222
-// Function ID: 5223
+// Module ID: 5225
+// Function ID: 5226
 // Name: MemberVerificationTypes
 // Dependencies: [2]
 // Exports: hasNonTermsFormField, isTermsFormField
 
-// Module 5222 (MemberVerificationTypes)
+// Module 5225 (MemberVerificationTypes)
 import size from "module_2" /* 2 */;
 
 const VerificationFormFieldTypes = { TERMS: "TERMS", TEXT_INPUT: "TEXT_INPUT", PARAGRAPH: "PARAGRAPH", MULTIPLE_CHOICE: "MULTIPLE_CHOICE", VERIFICATION: "VERIFICATION" };
@@ -20,6 +20,7 @@ export function isTermsFormField(field_type) {
   return null != field_type && field_type.field_type === obj.TERMS;
 }
 export function hasNonTermsFormField(formFields) {
+  let constants;
   const tmp = null != formFields && formFields.some((field_type) => !(null != field_type && field_type.field_type === constants.TERMS));
   return tmp;
 }

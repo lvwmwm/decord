@@ -1,16 +1,16 @@
-// Module ID: 19109
-// Function ID: 19110
+// Module ID: 19122
+// Function ID: 19123
 // Name: conjureBotPermissionsTip
 // Dependencies: [2]
 // Exports: isBotPermissionsReviewPending, resolveBotPermissionsTip
 
-// Module 19109 (conjureBotPermissionsTip)
+// Module 19122 (conjureBotPermissionsTip)
 import size from "module_2" /* 2 */;
 
 function resolveBotPermissionsTip(publish) {
   publish = publish.publish;
   let str = null;
-  if (null != publish.turn) {
+  if (null != publish.settledTurn) {
     let state;
     if (publish != null) {
       state = publish.state;

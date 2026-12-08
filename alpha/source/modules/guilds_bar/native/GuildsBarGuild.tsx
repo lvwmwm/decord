@@ -1,26 +1,26 @@
-// Module ID: 18544
-// Function ID: 18545
+// Module ID: 18557
+// Function ID: 18558
 // Name: GuildsBarGuild
-// Dependencies: [19, 5053, 6045, 9016, 5057, 5219, 6043, 18516, 18513, 1071, 21, 5186, 575, 5699, 18525, 18175, 18178, 18545, 504, 6651, 18556, 18557, 5615, 1113, 1258, 18475, 18563, 18517, 18564, 1658, 5719, 5904, 18567, 2]
+// Dependencies: [19, 5056, 6048, 9024, 5060, 5222, 6046, 18529, 18526, 1071, 21, 5189, 575, 5702, 18538, 18189, 18192, 18558, 504, 6654, 18569, 18570, 5618, 1113, 1258, 18488, 18576, 18530, 18577, 1658, 5722, 5907, 18580, 2]
 
-// Module 18544 (GuildsBarGuild)
+// Module 18557 (GuildsBarGuild)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl10 from "intl" /* 1113 */;
-import GuildIcon from "GuildIcon" /* 6651 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18513 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18516 */;
-import getGuildsBarGuildMenuItemsDefault from "getGuildsBarGuildMenuItems" /* 18517 */;
-import getGuildsBarGuildAccessibilityActionsDefault from "getGuildsBarGuildAccessibilityActions" /* 18564 */;
+import GuildIcon from "GuildIcon" /* 6654 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 18526 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18529 */;
+import getGuildsBarGuildMenuItemsDefault from "getGuildsBarGuildMenuItems" /* 18530 */;
+import getGuildsBarGuildAccessibilityActionsDefault from "getGuildsBarGuildAccessibilityActions" /* 18577 */;
 import react_mod from "react" /* 19 */;
-import GuildRecord from "GuildRecord" /* 5053 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6045 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9016 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
-import SortedGuildStore from "SortedGuildStore" /* 6043 */;
+import GuildRecord from "GuildRecord" /* 5056 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6048 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9024 */;
+import GuildStore from "GuildStore" /* 5060 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5222 */;
+import SortedGuildStore from "SortedGuildStore" /* 6046 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size_mod from "module_2" /* 2 */;
 
 let guildIds, set;
@@ -47,6 +47,7 @@ const memoResult = react.memo(function GuildsBarGuild(guildId) {
   let badgeBottomRight;
   let badgeTopRight;
   let closure_3;
+  let constants;
   let cutouts;
   let dragDropInProgress;
   let dragState;

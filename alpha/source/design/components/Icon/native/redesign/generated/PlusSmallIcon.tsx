@@ -1,14 +1,14 @@
-// Module ID: 9496
-// Function ID: 9497
+// Module ID: 9504
+// Function ID: 9505
 // Name: PlusSmallIcon
-// Dependencies: [19, 21, 575, 5903, 9497, 2]
+// Dependencies: [19, 21, 575, 5906, 9505, 2]
 // Exports: PlusSmallIcon
 
-// Module 9496 (PlusSmallIcon)
+// Module 9504 (PlusSmallIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5903 */;
-import AssetRegistry from "AssetRegistry" /* 9497 */;
+import BaseIconImage2 from "BaseIconImage" /* 5906 */;
+import AssetRegistry from "AssetRegistry" /* 9505 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

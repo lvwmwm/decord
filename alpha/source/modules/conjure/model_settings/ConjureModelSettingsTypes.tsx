@@ -1,9 +1,9 @@
-// Module ID: 19001
-// Function ID: 19002
+// Module ID: 19014
+// Function ID: 19015
 // Name: ConjureModelSettingsTypes
 // Dependencies: [2]
 
-// Module 19001 (ConjureModelSettingsTypes)
+// Module 19014 (ConjureModelSettingsTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/model_settings/ConjureModelSettingsTypes.tsx");

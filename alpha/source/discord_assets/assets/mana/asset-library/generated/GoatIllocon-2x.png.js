@@ -1,8 +1,8 @@
-// Module ID: 19173
-// Function ID: 19174
+// Module ID: 19186
+// Function ID: 19187
 // Dependencies: [2]
 
-// Module 19173
+// Module 19186
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/GoatIllocon-2x.png.js");

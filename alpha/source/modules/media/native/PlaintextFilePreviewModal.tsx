@@ -1,25 +1,25 @@
-// Module ID: 12031
-// Function ID: 12032
+// Module ID: 12040
+// Function ID: 12041
 // Name: PlaintextFilePreviewModal
-// Dependencies: [32, 19, 17, 1082, 21, 5186, 575, 5755, 12030, 8623, 12032, 5896, 12034, 5708, 1113, 6645, 12035, 12043, 7579, 6828, 9991, 7855, 7849, 12044, 2]
+// Dependencies: [32, 19, 17, 1082, 21, 5189, 575, 5758, 12039, 8631, 12041, 5899, 12043, 5711, 1113, 6648, 12044, 12045, 12053, 7582, 6831, 9997, 7859, 7853, 12054, 2]
 // Exports: default
 
-// Module 12031 (PlaintextFilePreviewModal)
+// Module 12040 (PlaintextFilePreviewModal)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import intl4 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6645 */;
-import NavigatorHeader from "NavigatorHeader" /* 6828 */;
-import CheckmarkSmallIcon2 from "CheckmarkSmallIcon" /* 7579 */;
-import openPlaintextFilePreview from "openPlaintextFilePreview" /* 12030 */;
-import useDownloadedFile from "useDownloadedFile" /* 12034 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5758 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6648 */;
+import NavigatorHeader from "NavigatorHeader" /* 6831 */;
+import CheckmarkSmallIcon2 from "CheckmarkSmallIcon" /* 7582 */;
+import openPlaintextFilePreview from "openPlaintextFilePreview" /* 12039 */;
+import useDownloadedFile from "useDownloadedFile" /* 12043 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -33,46 +33,49 @@ function closeModal() {
   const obj = ModalActionCreatorsDefault;
   obj.popWithKey(openPlaintextFilePreview.PLAINTEXT_FILE_PREVIEW_MODAL_KEY);
 }
-function PlaintextFilePreviewContent(arg0) {
+function PlaintextFilePreviewContent(url) {
   let intl;
   let renderMarkdown;
-  let url;
   let wordWrap;
-  ({ url, wordWrap, renderMarkdown } = arg0);
+  url = url.url;
+  ({ wordWrap, renderMarkdown } = url);
   const tmp = closure_9();
   const obj = useDownloadedFile;
   const downloadedFile = obj.useDownloadedFile(url, undefined);
   const fileContents = downloadedFile.fileContents;
   if (downloadedFile.hadError) {
     ({ variant: "body-md/normal", color: "text-muted", children: intl.string(intl4.t.fEptJP) });
-    const Text = tmp2(5708).Text;
+    const Text = tmp2(5711).Text;
     intl = tmp2(1113).intl;
     return <metroRequire style={tmp.errorContainer}>{null}</metroRequire>;
   } else if (null == fileContents) {
     return <metroRequire style={tmp.loadingContainer}>{jsx(ActivityIndicator_ActivityIndicator.ActivityIndicator, {})}</metroRequire>;
   } else {
+    let obj9;
     const tmp2Result = useDownloadedFile;
     const bytesLeftNotice = tmp2Result.getBytesLeftNotice(tmp5);
-    if (renderMarkdown) {
-      ({ scroller: obj6.style, scrollerContent: obj6.contentContainerStyle } = tmp);
-      return <hasOwnProperty style={null} contentContainerStyle={null}>{null}</hasOwnProperty>;
-    } else {
-      let obj11;
-      let combined = fileContents;
-      if ("" !== bytesLeftNotice) {
-        const _HermesInternal = HermesInternal;
-        combined = "" + fileContents + "\n" + bytesLeftNotice;
-      }
-      const tmp10 = jsx(Text_Text.Text, { variant: "body-sm/normal", color: "text-default", style: tmp.code, selectable: true, children: combined });
-      if (wordWrap) {
-        const obj10 = { style: null, contentContainerStyle: null, children: tmp10 };
-        ({ scroller: obj5.style, scrollerContent: obj5.contentContainerStyle } = tmp);
-        obj11 = obj10;
-      } else {
-        obj11 = { style: tmp.scroller, children: null };
-      }
-      return <hasOwnProperty {...obj11} />;
+    let combined = fileContents;
+    if ("" !== bytesLeftNotice) {
+      const _HermesInternal = HermesInternal;
+      combined = "" + fileContents + "\n" + bytesLeftNotice;
     }
+    const tmp10 = jsx(Text_Text.Text, { variant: "body-sm/normal", color: "text-default", style: tmp.code, selectable: true, children: combined });
+    if (wordWrap) {
+      const obj8 = { style: null, contentContainerStyle: null, children: tmp10 };
+      ({ scroller: obj5.style, scrollerContent: obj5.contentContainerStyle } = tmp);
+      obj9 = obj8;
+    } else {
+      obj9 = { style: tmp.scroller, children: null };
+    }
+    const tmp9Result = <hasOwnProperty {...obj9} />;
+    let tmp9Result2 = tmp9Result;
+    if (renderMarkdown) {
+      const obj11 = { fallback: tmp9Result, children: null };
+      ({ scroller: obj7.style, scrollerContent: obj7.contentContainerStyle } = tmp);
+      const ErrorBoundary = tmp2(12044).ErrorBoundary;
+      tmp9Result2 = tmp9(ErrorBoundary, obj11, url);
+    }
+    return tmp9Result2;
   }
 }
 let react = react_mod;
@@ -103,7 +106,7 @@ export default function PlaintextFilePreviewModal(url) {
   let tmp2 = first(react.useState(true), 2);
   first = tmp2[0];
   react = tmp2[1];
-  const MARKDOWN_LANGUAGES = url(12043).MARKDOWN_LANGUAGES;
+  const MARKDOWN_LANGUAGES = url(12053).MARKDOWN_LANGUAGES;
   const has = MARKDOWN_LANGUAGES.has;
   const parts = str.split(".");
   const hasItem = has(parts.slice(-1)[0]);
@@ -193,14 +196,14 @@ export default function PlaintextFilePreviewModal(url) {
             let intl;
             ref = ref.ref;
             const merged = Object.assign(ref, Object.assign({ ref: 0 }));
-            const obj = { IconComponent: url(container[22]).MoreHorizontalIcon, accessibilityLabel: intl.string(url(container[14]).t.PdRCRg), ref };
-            const HeaderActionButton = url(container[21]).HeaderActionButton;
+            const obj = { IconComponent: url(container[23]).MoreHorizontalIcon, accessibilityLabel: intl.string(url(container[14]).t.PdRCRg), ref };
+            const HeaderActionButton = url(container[22]).HeaderActionButton;
             intl = url(container[14]).intl;
             const merged1 = Object.assign(merged);
             return renderMarkdown(HeaderActionButton, obj);
           }
         };
-        return renderMarkdown(url(container[20]).ContextMenu, obj);
+        return renderMarkdown(url(container[21]).ContextMenu, obj);
       },
       render() {
         let obj2;
@@ -214,5 +217,5 @@ export default function PlaintextFilePreviewModal(url) {
     obj3 = NavigatorHeader;
     return obj;
   }, items1);
-  return jsx(url(12044).Modal, { screens: memo1, initialRouteName: memo.PREVIEW });
+  return jsx(url(12054).Modal, { screens: memo1, initialRouteName: memo.PREVIEW });
 };

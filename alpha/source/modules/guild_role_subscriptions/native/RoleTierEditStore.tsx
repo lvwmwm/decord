@@ -1,14 +1,14 @@
-// Module ID: 20730
-// Function ID: 20731
+// Module ID: 20743
+// Function ID: 20744
 // Name: RoleTierEditStore
-// Dependencies: [32, 5, 1265, 1260, 7687, 5101, 5717, 17255, 2]
+// Dependencies: [32, 5, 1265, 1260, 7691, 5104, 5720, 17269, 2]
 // Exports: resetImperatively, useCurrentTierEditScene, useGroupCoverState, useGroupDescriptionState, useGroupIsFullGateState, usePriceTiersAvailableInGuild, useResetTierEditState
 
-// Module 20730 (RoleTierEditStore)
+// Module 20743 (RoleTierEditStore)
 import react_native from "react-native" /* 1265 */;
-import _slicedToArray2 from "_slicedToArray" /* 5101 */;
-import GuildRoleSubscriptionsHttpApiAll from "GuildRoleSubscriptionsHttpApi" /* 7687 */;
-import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17255 */;
+import _slicedToArray2 from "_slicedToArray" /* 5104 */;
+import GuildRoleSubscriptionsHttpApiAll from "GuildRoleSubscriptionsHttpApi" /* 7691 */;
+import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17269 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import module_1260 from "module_1260" /* 1260 */;
@@ -28,7 +28,7 @@ function usePriceTiers(guildId) {
     return items;
   }, require("_slicedToArray").shallow);
   let closure_2 = tmp3;
-  tiers(5717)(() => {
+  tiers(5720)(() => {
     let tmp2 = null == first;
     const tmp = guildId;
     if (tmp2) {
@@ -77,6 +77,7 @@ const withEqualityFn = module_1260.createWithEqualityFn((arg0) => {
     priceTiers: null,
     priceTierState: obj.IDLE,
     loadPriceTiers(arg0) {
+      let constants;
       closure_0 = arg0;
       return (async (arg0, value) => {
         let obj5;

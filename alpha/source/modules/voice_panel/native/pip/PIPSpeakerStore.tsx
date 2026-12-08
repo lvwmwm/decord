@@ -1,15 +1,15 @@
-// Module ID: 15599
-// Function ID: 15600
+// Module ID: 15612
+// Function ID: 15613
 // Name: PIPSpeakerStore
-// Dependencies: [5380, 5396, 6027, 550, 504, 572, 2]
+// Dependencies: [5383, 5399, 6030, 550, 504, 572, 2]
 
-// Module 15599 (PIPSpeakerStore)
+// Module 15612 (PIPSpeakerStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import throttleDefault from "throttle" /* 550 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5380 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
-import SpeakingStore from "SpeakingStore" /* 6027 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5383 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5399 */;
+import SpeakingStore from "SpeakingStore" /* 6030 */;
 import size from "module_2" /* 2 */;
 
 let c0;

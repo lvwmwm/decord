@@ -1,27 +1,27 @@
-// Module ID: 17961
-// Function ID: 17962
+// Module ID: 17975
+// Function ID: 17976
 // Name: useCollectiblesShopHeader
-// Dependencies: [19, 17, 1389, 1073, 1071, 6052, 8714, 21, 5186, 575, 13026, 5708, 1113, 504, 9481, 9651, 16924, 8281, 7637, 7579, 1258, 5617, 9656, 6055, 5755, 5759, 10373, 8039, 8710, 9991, 17962, 1505, 2]
+// Dependencies: [19, 17, 1389, 1073, 1071, 6055, 8722, 21, 5189, 575, 13036, 5711, 1113, 504, 9489, 9659, 16937, 8288, 7640, 7582, 1258, 5620, 9664, 6058, 5758, 5762, 10383, 8045, 8718, 9997, 17976, 1505, 2]
 // Exports: default
 
-// Module 17961 (useCollectiblesShopHeader)
+// Module 17975 (useCollectiblesShopHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import intl4 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5759 */;
-import QuestConstants from "QuestConstants" /* 6052 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
-import Constants2 from "Constants" /* 8714 */;
-import ShopIcon from "ShopIcon" /* 13026 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5758 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5762 */;
+import QuestConstants from "QuestConstants" /* 6055 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7640 */;
+import Constants2 from "Constants" /* 8722 */;
+import ShopIcon from "ShopIcon" /* 13036 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -33,7 +33,7 @@ let obj2;
 let obj3;
 let tmp;
 let unpackModuleId;
-const CheckmarkSmallIcon3 = tmp(7579);
+const CheckmarkSmallIcon3 = tmp(7582);
 function CollectiblesShopHeaderTitle(currentScreen) {
   let items;
   let stringResult;

@@ -1,18 +1,18 @@
-// Module ID: 11142
-// Function ID: 11143
+// Module ID: 11152
+// Function ID: 11153
 // Name: StickerPackInformationPopout
-// Dependencies: [19, 17, 21, 5186, 575, 6501, 1113, 5708, 6809, 2]
+// Dependencies: [19, 17, 21, 5189, 575, 6504, 1113, 5711, 6812, 2]
 // Exports: default, doesStickerPackHavePopoutInformation
 
-// Module 11142 (StickerPackInformationPopout)
+// Module 11152 (StickerPackInformationPopout)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import StickersUtils from "StickersUtils" /* 6501 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import StickersUtils from "StickersUtils" /* 6504 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -58,15 +58,15 @@ export default function StickerPackInformationPopout(stickerPack) {
   items1 = [tmp.informationContainer, style];
   const obj4 = { style: tmp.headerContainer, children: items2 };
   const obj5 = { style: tmp.informationHeader, variant: "body-md/semibold", color: "mobile-text-heading-primary", children: intl2.format(require("intl").t.XDm6yN, obj6) };
-  const Text = tmp2(5708).Text;
+  const Text = tmp2(5711).Text;
   intl2 = tmp2(1113).intl;
   obj6 = { stickerPackName: stickerPack.name };
   items2 = [closure_3(Text, obj5), ];
   const obj7 = { onPress: onClose, accessibilityRole: "button", accessibilityLabel: intl3.string(require("intl").t.cpT0Cq), children: closure_3(Text2, obj8) };
-  const PressableOpacity = tmp2(6809).PressableOpacity;
+  const PressableOpacity = tmp2(6812).PressableOpacity;
   intl3 = tmp2(1113).intl;
   obj8 = { variant: "body-md/semibold", color: "text-brand", children: intl4.string(require("intl").t.cpT0Cq) };
-  Text2 = tmp2(5708).Text;
+  Text2 = tmp2(5711).Text;
   intl4 = tmp2(1113).intl;
   items2[1] = closure_3(PressableOpacity, obj7);
   items3 = [

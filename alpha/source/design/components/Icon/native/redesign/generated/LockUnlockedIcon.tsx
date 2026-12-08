@@ -1,14 +1,14 @@
-// Module ID: 10965
-// Function ID: 10966
+// Module ID: 10975
+// Function ID: 10976
 // Name: LockUnlockedIcon
-// Dependencies: [19, 21, 575, 5903, 10966, 2]
+// Dependencies: [19, 21, 575, 5906, 10976, 2]
 // Exports: LockUnlockedIcon
 
-// Module 10965 (LockUnlockedIcon)
+// Module 10975 (LockUnlockedIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5903 */;
-import AssetRegistry from "AssetRegistry" /* 10966 */;
+import BaseIconImage2 from "BaseIconImage" /* 5906 */;
+import AssetRegistry from "AssetRegistry" /* 10976 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

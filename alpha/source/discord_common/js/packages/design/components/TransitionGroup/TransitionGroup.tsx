@@ -1,10 +1,10 @@
-// Module ID: 5252
-// Function ID: 5253
+// Module ID: 5255
+// Function ID: 5256
 // Name: TransitionGroup/TransitionGroup
 // Dependencies: [32, 19, 21, 2]
 // Exports: TransitionItem
 
-// Module 5252 (TransitionGroup/TransitionGroup)
+// Module 5255 (TransitionGroup/TransitionGroup)
 import Fragment from "Fragment" /* 21 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -36,6 +36,7 @@ class TransitionGroup {
     const ref2 = renderItem.useRef(null);
     const items1 = [items, getItemKey, renderItem, lazyCleanUpDelay];
     const memo = renderItem.useMemo(() => {
+      let constants;
       let current = ref2.current;
       let keys;
       const _Set = Set;

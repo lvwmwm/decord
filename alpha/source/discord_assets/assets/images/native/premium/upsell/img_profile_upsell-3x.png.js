@@ -1,8 +1,8 @@
-// Module ID: 9930
-// Function ID: 9931
+// Module ID: 9936
+// Function ID: 9937
 // Dependencies: [2]
 
-// Module 9930
+// Module 9936
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/upsell/img_profile_upsell-3x.png.js");

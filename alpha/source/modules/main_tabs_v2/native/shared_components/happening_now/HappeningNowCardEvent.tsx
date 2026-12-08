@@ -1,22 +1,22 @@
-// Module ID: 18242
-// Function ID: 18243
+// Module ID: 18256
+// Function ID: 18257
 // Name: HappeningNowCardEvent
-// Dependencies: [19, 17, 2195, 1389, 17339, 1071, 21, 5186, 575, 1188, 8766, 504, 12368, 9070, 9197, 1258, 9207, 1416, 9196, 17340, 6757, 5708, 2030, 5904, 1113, 2]
+// Dependencies: [19, 17, 2195, 1389, 17353, 1071, 21, 5189, 575, 1188, 8774, 504, 12378, 9078, 9205, 1258, 9215, 1416, 9204, 17354, 6760, 5711, 2030, 5907, 1113, 2]
 
-// Module 18242 (HappeningNowCardEvent)
+// Module 18256 (HappeningNowCardEvent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1188 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ClipView from "ClipView" /* 8766 */;
-import guild_scheduled_events_GuildScheduledEventModalActionCreators from "guild_scheduled_events/GuildScheduledEventModalActionCreators" /* 9207 */;
+import ClipView from "ClipView" /* 8774 */;
+import guild_scheduled_events_GuildScheduledEventModalActionCreators from "guild_scheduled_events/GuildScheduledEventModalActionCreators" /* 9215 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2195 */;
 import UserStore from "UserStore" /* 1389 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 17339 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 17353 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size_mod from "module_2" /* 2 */;
 
 let HAPPENING_NOW_EVENT_BANNER_WIDTH;

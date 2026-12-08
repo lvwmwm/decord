@@ -1,9 +1,9 @@
-// Module ID: 5934
-// Function ID: 5935
+// Module ID: 5937
+// Function ID: 5938
 // Name: PaymentConstants
 // Dependencies: [2]
 
-// Module 5934 (PaymentConstants)
+// Module 5937 (PaymentConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/payments/PaymentConstants.tsx");

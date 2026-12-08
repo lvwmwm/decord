@@ -1,18 +1,18 @@
-// Module ID: 15792
-// Function ID: 15793
+// Module ID: 15805
+// Function ID: 15806
 // Name: UserProfileWidgetOptionConjureButton
-// Dependencies: [19, 17, 21, 5186, 575, 5617, 15793, 10799, 5708, 1113, 4338, 2]
+// Dependencies: [19, 17, 21, 5189, 575, 5620, 15806, 10809, 5711, 1113, 4340, 2]
 // Exports: default
 
-// Module 15792 (UserProfileWidgetOptionConjureButton)
+// Module 15805 (UserProfileWidgetOptionConjureButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import MagicWandIcon2 from "MagicWandIcon" /* 10799 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import MagicWandIcon2 from "MagicWandIcon" /* 10809 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -70,7 +70,7 @@ export default function UserProfileWidgetOptionConjureButton(arg0) {
   let obj2 = { size: "md", color: padding(575).colors.TEXT_DEFAULT };
   const MagicWandIcon = MagicWandIcon2.MagicWandIcon;
   items = [closure_5(MagicWandIcon, obj2), ];
-  const obj3 = { variant: "body-md/medium", color: "text-strong", children: intl.string(padding(4338)["5WHmVU"]) };
+  const obj3 = { variant: "body-md/medium", color: "text-strong", children: intl.string(padding(4340)["5WHmVU"]) };
   const Text = Text_Text.Text;
   intl = intl2.intl;
   items[1] = closure_5(Text, obj3);

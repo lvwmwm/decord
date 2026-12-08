@@ -1,18 +1,18 @@
-// Module ID: 12178
-// Function ID: 12179
+// Module ID: 12188
+// Function ID: 12189
 // Name: joinFrameActivity
-// Dependencies: [5, 2170, 5035, 5392, 5382, 1071, 12158, 572, 12147, 5383, 12179, 9848, 1113, 12175, 12180, 11780, 9843, 5862, 12182, 12183, 7724, 7953, 12135, 2]
+// Dependencies: [5, 2170, 5038, 5395, 5385, 1071, 12168, 572, 12157, 5386, 12189, 9854, 1113, 12185, 12190, 11789, 9849, 5865, 12192, 12193, 7728, 7957, 12145, 2]
 // Exports: default
 
-// Module 12178 (joinFrameActivity)
-import FramesConstants from "FramesConstants" /* 5382 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7953 */;
-import UserActivityActionCreators from "UserActivityActionCreators" /* 12135 */;
-import Constants2 from "Constants" /* 12158 */;
+// Module 12188 (joinFrameActivity)
+import FramesConstants from "FramesConstants" /* 5385 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7957 */;
+import UserActivityActionCreators from "UserActivityActionCreators" /* 12145 */;
+import Constants2 from "Constants" /* 12168 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2170 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import VoiceStateStore from "VoiceStateStore" /* 5392 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import VoiceStateStore from "VoiceStateStore" /* 5395 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -22,6 +22,7 @@ let c10;
 let c9;
 let metroImportAll;
 let obj = function _joinFrameActivity() {
+  let constants;
   obj = _asyncToGenerator(async (arg0) => {
     let id = arg0;
     let c9 = 0;

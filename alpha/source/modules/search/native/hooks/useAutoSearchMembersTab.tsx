@@ -1,16 +1,16 @@
-// Module ID: 19499
-// Function ID: 19500
+// Module ID: 19512
+// Function ID: 19513
 // Name: useAutoSearchMembersTab
-// Dependencies: [19, 13227, 13229, 1071, 12, 13220, 13241, 13212, 2]
+// Dependencies: [19, 13237, 13239, 1071, 12, 13230, 13251, 13222, 2]
 // Exports: useAutoSearchMembersTab
 
-// Module 19499 (useAutoSearchMembersTab)
+// Module 19512 (useAutoSearchMembersTab)
 import _mod12 from "module_12" /* 12 */;
 import Constants from "Constants" /* 1071 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13212 */;
-import SearchPlatformConstants from "SearchPlatformConstants" /* 13229 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13222 */;
+import SearchPlatformConstants from "SearchPlatformConstants" /* 13239 */;
 import react from "react" /* 19 */;
-import SearchQueryStore from "SearchQueryStore" /* 13227 */;
+import SearchQueryStore from "SearchQueryStore" /* 13237 */;
 import size from "module_2" /* 2 */;
 
 let closure_5 = SearchPlatformConstants.SEARCH_TEXT_INPUT_DEBOUNCE_TIME;
@@ -19,6 +19,7 @@ let result = size.fileFinishedImporting("modules/search/native/hooks/useAutoSear
 
 export function useAutoSearchMembersTab(searchContext, arg1) {
   let autocompleteVisible;
+  let constants;
   let closure_0 = searchContext;
   let closure_1 = arg1;
   const items = [arg1, searchContext];

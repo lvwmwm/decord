@@ -1,26 +1,26 @@
-// Module ID: 15350
-// Function ID: 15351
+// Module ID: 15363
+// Function ID: 15364
 // Name: GuildActionSheetEmojiSection
-// Dependencies: [32, 19, 17, 6064, 1193, 1389, 1071, 21, 5186, 575, 504, 1499, 5699, 2179, 7610, 7637, 5617, 9920, 5193, 15351, 1113, 6809, 1188, 15352, 5619, 5620, 5898, 5904, 7577, 7578, 1416, 2]
+// Dependencies: [32, 19, 17, 6067, 1193, 1389, 1071, 21, 5189, 575, 504, 1499, 5702, 2179, 7613, 7640, 5620, 9926, 5196, 15364, 1113, 6812, 1188, 15365, 5622, 5623, 5901, 5907, 7580, 7581, 1416, 2]
 // Exports: default
 
-// Module 15350 (GuildActionSheetEmojiSection)
+// Module 15363 (GuildActionSheetEmojiSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import HapticUtils from "HapticUtils" /* 5619 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5620 */;
-import ToastUtils from "ToastUtils" /* 5898 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9920 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import HapticUtils from "HapticUtils" /* 5622 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5623 */;
+import ToastUtils from "ToastUtils" /* 5901 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9926 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6064 */;
+import EmojiStore from "EmojiStore" /* 6067 */;
 import ThemeStore_mod from "ThemeStore" /* 1193 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

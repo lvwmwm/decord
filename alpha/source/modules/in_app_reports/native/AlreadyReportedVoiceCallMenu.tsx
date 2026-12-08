@@ -1,10 +1,10 @@
-// Module ID: 8257
-// Function ID: 8258
+// Module ID: 8264
+// Function ID: 8265
 // Name: AlreadyReportedVoiceCallMenu
 // Dependencies: [1113, 2]
 // Exports: getAlreadyReportedVoiceCallMenu
 
-// Module 8257 (AlreadyReportedVoiceCallMenu)
+// Module 8264 (AlreadyReportedVoiceCallMenu)
 import intl4 from "intl" /* 1113 */;
 import size from "module_2" /* 2 */;
 

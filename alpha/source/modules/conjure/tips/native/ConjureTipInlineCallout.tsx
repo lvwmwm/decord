@@ -1,18 +1,18 @@
-// Module ID: 19263
-// Function ID: 19264
+// Module ID: 19276
+// Function ID: 19277
 // Name: ConjureTipInlineCallout
-// Dependencies: [19, 17, 21, 5186, 575, 8039, 6884, 1113, 2]
+// Dependencies: [19, 17, 21, 5189, 575, 8045, 6887, 1113, 2]
 // Exports: default
 
-// Module 19263 (ConjureTipInlineCallout)
+// Module 19276 (ConjureTipInlineCallout)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import XSmallIcon from "XSmallIcon" /* 6884 */;
-import IconButton2 from "IconButton" /* 8039 */;
+import XSmallIcon from "XSmallIcon" /* 6887 */;
+import IconButton2 from "IconButton" /* 8045 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let c3;

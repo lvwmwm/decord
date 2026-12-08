@@ -1,15 +1,15 @@
-// Module ID: 20764
-// Function ID: 20765
+// Module ID: 20777
+// Function ID: 20778
 // Name: GuildPremiumRoleSubscribeButton
-// Dependencies: [19, 21, 5186, 11029, 1113, 2]
+// Dependencies: [19, 21, 5189, 11039, 1113, 2]
 // Exports: GuildPremiumRoleSubscribeButton
 
-// Module 20764 (GuildPremiumRoleSubscribeButton)
+// Module 20777 (GuildPremiumRoleSubscribeButton)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
-import CreatorRevenueButton2 from "CreatorRevenueButton" /* 11029 */;
+import CreatorRevenueButton2 from "CreatorRevenueButton" /* 11039 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

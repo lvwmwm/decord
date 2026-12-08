@@ -1,19 +1,19 @@
-// Module ID: 19791
-// Function ID: 19792
+// Module ID: 19804
+// Function ID: 19805
 // Name: useLaunchAccountLinkingCampaign
-// Dependencies: [32, 19, 2170, 15569, 7552, 5858, 19769, 1071, 504, 1381, 7616, 2122, 7615, 7617, 2]
+// Dependencies: [32, 19, 2170, 15582, 7555, 5861, 19782, 1071, 504, 1381, 7619, 2122, 7618, 7620, 2]
 // Exports: default
 
-// Module 19791 (useLaunchAccountLinkingCampaign)
+// Module 19804 (useLaunchAccountLinkingCampaign)
 import Constants from "Constants" /* 1071 */;
-import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7552 */;
-import useAuthorizationApp from "useAuthorizationApp" /* 7615 */;
+import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7555 */;
+import useAuthorizationApp from "useAuthorizationApp" /* 7618 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2170 */;
-import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15569 */;
-import ConsentStore from "ConsentStore" /* 5858 */;
-import AccountLinkingCampaignStore from "AccountLinkingCampaignStore" /* 19769 */;
+import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15582 */;
+import ConsentStore from "ConsentStore" /* 5861 */;
+import AccountLinkingCampaignStore from "AccountLinkingCampaignStore" /* 19782 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -30,6 +30,7 @@ let result = size.fileFinishedImporting("modules/application_account_linking/nat
 export default function useLaunchAccountLinkingCampaign(disableFetch) {
   let appInstalled;
   let closure_2;
+  let constants;
   let stateFromStoresArray;
   _require = disableFetch;
   let tmp = stateFromStoresArray(closure_5(Date.now), 2);
@@ -82,9 +83,9 @@ export default function useLaunchAccountLinkingCampaign(disableFetch) {
       return () => clearTimeout(closure_0);
     }
   }, items2);
-  const tmp4 = first(7616);
+  const tmp4 = first(7619);
   const tmp4Result = tmp4(stateFromStoresArray.map((applicationId) => applicationId.applicationId), disableFetch);
-  const tmp5 = first(7616);
+  const tmp5 = first(7619);
   tmp5(tmp4Result.map((linkedGames) => {
     let id;
     if (linkedGames != null) {

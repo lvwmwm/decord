@@ -1,162 +1,96 @@
 // Module ID: 9422
 // Function ID: 9423
-// Dependencies: []
-// Exports: append, appendChild, prepend, prependChild, removeElement, replaceElement
+// Dependencies: [9423, 9418, 9420]
+// Exports: getInnerHTML, getOuterHTML
 
 // Module 9422
+import DomHandler from "DomHandler" /* 9418 */;
+import render2 from "render" /* 9423 */;
 
-export function removeElement(prev) {
-  if (prev.prev) {
-    prev.prev.next = prev.next;
-  }
-  if (prev.next) {
-    prev.next.prev = prev.prev;
-  }
-  if (prev.parent) {
-    const children = prev.parent.children;
-    const lastIndexOfResult = children.lastIndexOf(prev);
-    if (lastIndexOfResult >= 0) {
-      children.splice(lastIndexOfResult, 1);
-    }
-  }
-  prev.next = null;
-  prev.prev = null;
-  prev.parent = null;
+const require = globalThis.__r;
+let _require;
+
+function getOuterHTML(arg0, arg1) {
+  return render.default(arg0, arg1);
 }
-export function replaceElement(prev, next) {
-  prev = prev.prev;
-  next.prev = prev;
-  if (prev) {
-    prev.next = next;
-  }
-  next = prev.next;
-  next.next = next;
-  if (next) {
-    next.prev = next;
-  }
-  const parent = prev.parent;
-  next.parent = parent;
-  if (parent) {
-    const children = parent.children;
-    children[children.lastIndexOf(prev)] = next;
-    prev.parent = null;
-  }
-}
-export function appendChild(element, node) {
-  if (node.prev) {
-    node.prev.next = node.next;
-  }
-  if (node.next) {
-    node.next.prev = node.prev;
-  }
-  if (node.parent) {
-    const children = node.parent.children;
-    const lastIndexOfResult = children.lastIndexOf(node);
-    if (lastIndexOfResult >= 0) {
-      children.splice(lastIndexOfResult, 1);
-    }
-  }
-  node.next = null;
-  node.prev = null;
-  node.parent = null;
-  node.next = null;
-  node.parent = element;
-  const children1 = element.children;
-  if (children1.push(node) > 1) {
-    element.children[element.children.length - 2].next = node;
-    node.prev = element.children[element.children.length - 2];
+const fn = this && this.__importDefault || ((__esModule) => {
+  let tmp2;
+  const tmp = __esModule;
+  if (!tmp) {
+    tmp2 = { default: __esModule };
+    const obj = { default: __esModule };
   } else {
-    node.prev = null;
+    tmp2 = __esModule;
   }
-}
-export function append(prev, prev2) {
-  let next;
-  let parent;
-  if (prev2.prev) {
-    prev2.prev.next = prev2.next;
-  }
-  if (prev2.next) {
-    prev2.next.prev = prev2.prev;
-  }
-  if (prev2.parent) {
-    const children = prev2.parent.children;
-    const lastIndexOfResult = children.lastIndexOf(prev2);
-    if (lastIndexOfResult >= 0) {
-      children.splice(lastIndexOfResult, 1);
+  return tmp2;
+});
+function getText(name) {
+  let str;
+  if (Array.isArray(name)) {
+    const mapped = name.map(getText);
+    str = mapped.join("");
+  } else if (DomHandler.isTag(name)) {
+    let str2 = "\n";
+    if ("br" !== name.name) {
+      str2 = getText(name.children);
     }
-  }
-  prev2.next = null;
-  prev2.prev = null;
-  prev2.parent = null;
-  ({ parent, next } = prev);
-  prev2.next = next;
-  prev2.prev = prev;
-  prev.next = prev2;
-  prev2.parent = parent;
-  if (next) {
-    next.prev = prev2;
-    if (parent) {
-      const children1 = parent.children;
-      children1.splice(children1.lastIndexOf(next), 0, prev2);
-    }
-  } else if (parent) {
-    const children2 = parent.children;
-    children2.push(prev2);
-  }
-}
-export function prependChild(parent, prev) {
-  if (prev.prev) {
-    prev.prev.next = prev.next;
-  }
-  if (prev.next) {
-    prev.next.prev = prev.prev;
-  }
-  if (prev.parent) {
-    const children = prev.parent.children;
-    const lastIndexOfResult = children.lastIndexOf(prev);
-    if (lastIndexOfResult >= 0) {
-      children.splice(lastIndexOfResult, 1);
-    }
-  }
-  prev.next = null;
-  prev.prev = null;
-  prev.parent = parent;
-  prev.prev = null;
-  const children1 = parent.children;
-  if (1 !== children1.unshift(prev)) {
-    parent.children[1].prev = prev;
-    prev.next = parent.children[1];
+    str = str2;
+  } else if (DomHandler.isCDATA(name)) {
+    str = getText(name.children);
   } else {
-    prev.next = null;
-  }
-}
-export function prepend(parent, prev) {
-  if (prev.prev) {
-    prev.prev.next = prev.next;
-  }
-  if (prev.next) {
-    prev.next.prev = prev.prev;
-  }
-  if (prev.parent) {
-    const children = prev.parent.children;
-    const lastIndexOfResult = children.lastIndexOf(prev);
-    if (lastIndexOfResult >= 0) {
-      children.splice(lastIndexOfResult, 1);
+    str = "";
+    if (DomHandler.isText(name)) {
+      str = name.data;
     }
   }
-  prev.next = null;
-  prev.prev = null;
-  prev.parent = null;
-  parent = parent.parent;
-  if (parent) {
-    const children1 = parent.children;
-    children1.splice(children1.indexOf(parent), 0, prev);
-  }
-  if (parent.prev) {
-    parent.prev.next = prev;
-  }
-  prev.parent = parent;
-  prev.prev = parent.prev;
-  prev.next = parent;
-  parent.prev = prev;
+  return str;
 }
+function textContent(elementsByTagName) {
+  if (Array.isArray(elementsByTagName)) {
+    const mapped = elementsByTagName.map(textContent);
+    return mapped.join("");
+  } else {
+    if (DomHandler.hasChildren(elementsByTagName)) {
+      if (!DomHandler.isComment(elementsByTagName)) {
+        return textContent(elementsByTagName.children);
+      }
+    }
+    let str = "";
+    if (DomHandler.isText(elementsByTagName)) {
+      str = elementsByTagName.data;
+    }
+    return str;
+  }
+}
+function innerText(children) {
+  if (Array.isArray(children)) {
+    const mapped = children.map(innerText);
+    return mapped.join("");
+  } else {
+    if (DomHandler.hasChildren(children)) {
+      return innerText(children.children);
+    }
+    let str = "";
+    if (DomHandler.isText(children)) {
+      str = children.data;
+    }
+    return str;
+  }
+}
+const render = fn(render2);
+
+export { getOuterHTML };
+export function getInnerHTML(children, arg1) {
+  let closure_0;
+  _require = arg1;
+  let str = "";
+  if (require("DomHandler").hasChildren(children)) {
+    children = children.children;
+    const mapped = children.map((item) => render.default(item, closure_0));
+    str = mapped.join("");
+  }
+  return str;
+}
+export { getText };
+export { textContent };
+export { innerText };

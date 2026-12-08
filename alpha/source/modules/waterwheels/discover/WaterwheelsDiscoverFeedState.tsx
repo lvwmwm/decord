@@ -1,10 +1,10 @@
-// Module ID: 18446
-// Function ID: 18447
+// Module ID: 18460
+// Function ID: 18461
 // Name: WaterwheelsDiscoverFeedState
 // Dependencies: [2]
 // Exports: getWaterwheelsDiscoverFeedStatus, selectWaterwheelsDiscoverEntries, shouldRequestWaterwheelsDiscover, toDiscoverAnalyticsItem
 
-// Module 18446 (WaterwheelsDiscoverFeedState)
+// Module 18460 (WaterwheelsDiscoverFeedState)
 import size from "module_2" /* 2 */;
 
 let set;

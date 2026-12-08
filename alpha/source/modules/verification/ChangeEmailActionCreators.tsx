@@ -1,17 +1,18 @@
-// Module ID: 6908
-// Function ID: 6909
+// Module ID: 6911
+// Function ID: 6912
 // Name: ChangeEmailActionCreators
-// Dependencies: [5, 1071, 5860, 1266, 2]
+// Dependencies: [5, 1071, 5863, 1266, 2]
 // Exports: confirmEmailChange, sendConfirmationCode
 
-// Module 6908 (ChangeEmailActionCreators)
+// Module 6911 (ChangeEmailActionCreators)
 import Constants from "Constants" /* 1071 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5860 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5863 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
 let obj = function _confirmEmailChange() {
+  let constants;
   obj = _asyncToGenerator(async (code) => {
     let c2 = 0;
     let c1 = 0;

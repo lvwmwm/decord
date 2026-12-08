@@ -1,24 +1,24 @@
-// Module ID: 11599
-// Function ID: 11600
+// Module ID: 11608
+// Function ID: 11609
 // Name: SummaryActionCreators
-// Dependencies: [5, 19, 5762, 5035, 11600, 1071, 1088, 572, 1287, 5861, 12, 11602, 563, 2]
+// Dependencies: [5, 19, 5765, 5038, 11609, 1071, 1088, 572, 1287, 5864, 12, 11611, 563, 2]
 // Exports: deleteSummary, fetchSummaries, setHighlightedSummary, setSelectedSummary, setSummaryFeedback, stopPolling, toggleTopicsBar, updateVisibleMessages, useChannelSummaries, useMaybeFetchChannelAffinitiesAndSummaries
 
-// Module 11599 (SummaryActionCreators)
+// Module 11608 (SummaryActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5762 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import SummaryStore from "SummaryStore" /* 11600 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5765 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import SummaryStore from "SummaryStore" /* 11609 */;
 import size from "module_2" /* 2 */;
 
 let channel, closure_3;
 
-const f101397 = () => connected.isConnected();
+const f101514 = () => connected.isConnected();
 function fetchSummary() {
   return obj(...arguments);
 }
@@ -263,16 +263,17 @@ function setSelectedSummary(c1, c4) {
   }
   dispatch(obj);
 }
-function updateVisibleMessages(arg0, arg1) {
-  let tmp = arg0;
+function updateVisibleMessages(channelId, arg1, arg2) {
+  let tmp3;
+  let tmp = arg1;
+  obj = { type: "UPDATE_VISIBLE_MESSAGES", channelId, topVisibleMessage: tmp, bottomVisibleMessage: tmp3 };
   const dispatch = DispatcherDefault.dispatch;
   DispatcherDefault;
-  if (arg0 == null) {
+  if (arg1 == null) {
     tmp = null;
   }
-  let tmp3 = arg1;
-  obj = { type: "UPDATE_VISIBLE_MESSAGES", topVisibleMessage: tmp, bottomVisibleMessage: tmp3 };
-  if (arg1 == null) {
+  tmp3 = arg2;
+  if (arg2 == null) {
     tmp3 = null;
   }
   dispatch(obj);
@@ -503,7 +504,7 @@ function useChannelSummaries(channelIds) {
   let memo;
   obj = channelIds(memo[12]);
   const items = [GatewayConnectionStore];
-  const stateFromStores = obj.useStateFromStores(items, f101397);
+  const stateFromStores = obj.useStateFromStores(items, f101514);
   const items1 = [channelIds];
   memo = react.useMemo(() => channelIds.join(","), items1);
   const items2 = [memo, stateFromStores];
@@ -717,7 +718,7 @@ export function useMaybeFetchChannelAffinitiesAndSummaries() {
   let memo;
   const items1 = [GatewayConnectionStore];
   obj = items(memo[12]);
-  const stateFromStores = obj.useStateFromStores(items1, f101397);
+  const stateFromStores = obj.useStateFromStores(items1, f101514);
   const items2 = [items];
   memo = react.useMemo(() => channelIds.join(","), items2);
   const items3 = [memo, stateFromStores];

@@ -1,25 +1,25 @@
-// Module ID: 16280
-// Function ID: 16281
+// Module ID: 16293
+// Function ID: 16294
 // Name: definitions
-// Dependencies: [1082, 12158, 7872, 14244, 1092, 5383, 2178, 5824, 2150, 16281, 16277, 16282, 5820, 5570, 10569, 16283, 2]
+// Dependencies: [1082, 12168, 7876, 14252, 1092, 5386, 2178, 5827, 2150, 16294, 16290, 16295, 5823, 5573, 10579, 16296, 2]
 
-// Module 16280 (definitions)
+// Module 16293 (definitions)
 import Constants2 from "Constants" /* 1082 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import EmbeddedActivityOrientationLockState2 from "EmbeddedActivityOrientationLockState" /* 2150 */;
 import EntitlementTypes from "EntitlementTypes" /* 2178 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5383 */;
-import ActivityTypes from "ActivityTypes" /* 5570 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 5820 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5824 */;
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7872 */;
-import StatusDisplayTypes from "StatusDisplayTypes" /* 10569 */;
-import ActivityPlatform from "ActivityPlatform" /* 14244 */;
-import ThermalStates from "ThermalStates" /* 16277 */;
-import SKUTypes from "SKUTypes" /* 16281 */;
-import discord_common_helpers from "discord_common/helpers" /* 16282 */;
-import contextMenuIcons from "contextMenuIcons" /* 16283 */;
-import Constants from "Constants" /* 12158 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5386 */;
+import ActivityTypes from "ActivityTypes" /* 5573 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 5823 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5827 */;
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7876 */;
+import StatusDisplayTypes from "StatusDisplayTypes" /* 10579 */;
+import ActivityPlatform from "ActivityPlatform" /* 14252 */;
+import ThermalStates from "ThermalStates" /* 16290 */;
+import SKUTypes from "SKUTypes" /* 16294 */;
+import discord_common_helpers from "discord_common/helpers" /* 16295 */;
+import contextMenuIcons from "contextMenuIcons" /* 16296 */;
+import Constants from "Constants" /* 12168 */;
 import size_mod from "module_2" /* 2 */;
 
 let ActivityIntent;

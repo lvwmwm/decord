@@ -1,16 +1,16 @@
-// Module ID: 20353
-// Function ID: 20354
+// Module ID: 20366
+// Function ID: 20367
 // Name: UserOfferManager
-// Dependencies: [1389, 6003, 1082, 7563, 1381, 2113, 8554, 2]
+// Dependencies: [1389, 6006, 1082, 7566, 1381, 2113, 8562, 2]
 
-// Module 20353 (UserOfferManager)
+// Module 20366 (UserOfferManager)
 import Constants from "Constants" /* 1082 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
-import UserOfferActionCreators from "UserOfferActionCreators" /* 8554 */;
+import UserOfferActionCreators from "UserOfferActionCreators" /* 8562 */;
 import UserStore from "UserStore" /* 1389 */;
-import UserOfferStore from "UserOfferStore" /* 6003 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
+import UserOfferStore from "UserOfferStore" /* 6006 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
 import size from "module_2" /* 2 */;
 
 let currentUser;
@@ -18,6 +18,7 @@ let currentUser;
 const PaymentGateways = Constants.PaymentGateways;
 class UserOfferManager extends AutomaticLifecycleManager {
   constructor() {
+    let constants;
     let fetchingOffer;
     const applyArgumentsResult = HermesBuiltin.applyArguments(this, new.target);
     require = applyArgumentsResult;

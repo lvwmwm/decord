@@ -1,10 +1,10 @@
-// Module ID: 7374
-// Function ID: 7375
+// Module ID: 7377
+// Function ID: 7378
 // Name: useFastestListPropsEstimatedListSize
 // Dependencies: [32, 19, 1499, 2]
 // Exports: default
 
-// Module 7374 (useFastestListPropsEstimatedListSize)
+// Module 7377 (useFastestListPropsEstimatedListSize)
 import useWindowDimensions from "useWindowDimensions" /* 1499 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

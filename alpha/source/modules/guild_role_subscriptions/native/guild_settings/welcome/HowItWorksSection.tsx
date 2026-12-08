@@ -1,21 +1,21 @@
-// Module ID: 20668
-// Function ID: 20669
+// Module ID: 20681
+// Function ID: 20682
 // Name: HowItWorksSection
-// Dependencies: [19, 17, 21, 5186, 575, 5708, 1113, 20669, 1188, 20673, 20677, 2]
+// Dependencies: [19, 17, 21, 5189, 575, 5711, 1113, 20682, 1188, 20686, 20690, 2]
 // Exports: default
 
-// Module 20668 (HowItWorksSection)
+// Module 20681 (HowItWorksSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import PerksTicketSpotIllustration from "PerksTicketSpotIllustration" /* 20669 */;
-import AnnouncementMegaphoneSpotIllustration from "AnnouncementMegaphoneSpotIllustration" /* 20673 */;
-import CoinsAndBagSpotIllustration from "CoinsAndBagSpotIllustration" /* 20677 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import PerksTicketSpotIllustration from "PerksTicketSpotIllustration" /* 20682 */;
+import AnnouncementMegaphoneSpotIllustration from "AnnouncementMegaphoneSpotIllustration" /* 20686 */;
+import CoinsAndBagSpotIllustration from "CoinsAndBagSpotIllustration" /* 20690 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size_mod from "module_2" /* 2 */;
 
 let c3;

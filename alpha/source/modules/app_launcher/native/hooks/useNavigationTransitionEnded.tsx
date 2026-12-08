@@ -1,10 +1,10 @@
-// Module ID: 13012
-// Function ID: 13013
+// Module ID: 13022
+// Function ID: 13023
 // Name: useNavigationTransitionEnded
 // Dependencies: [32, 19, 1504, 1506, 2]
 // Exports: default
 
-// Module 13012 (useNavigationTransitionEnded)
+// Module 13022 (useNavigationTransitionEnded)
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1504 */;
 import Link from "Link" /* 1506 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

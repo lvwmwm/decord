@@ -1,9 +1,9 @@
-// Module ID: 15493
-// Function ID: 15494
+// Module ID: 15506
+// Function ID: 15507
 // Name: StateManager
 // Dependencies: [1346, 2]
 
-// Module 15493 (StateManager)
+// Module 15506 (StateManager)
 import _modDef1346 from "module_1346" /* 1346 */;
 import size from "module_2" /* 2 */;
 

@@ -1,14 +1,14 @@
-// Module ID: 18516
-// Function ID: 18517
+// Module ID: 18529
+// Function ID: 18530
 // Name: GuildsBarDnDStore
-// Dependencies: [6043, 1260, 1658, 1265, 1244, 5101, 2]
+// Dependencies: [6046, 1260, 1658, 1265, 1244, 5104, 2]
 // Exports: useFolderBGHeightOffset, useItemDragState
 
-// Module 18516 (GuildsBarDnDStore)
+// Module 18529 (GuildsBarDnDStore)
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import react_native from "react-native" /* 1265 */;
-import _slicedToArray from "_slicedToArray" /* 5101 */;
-import SortedGuildStore from "SortedGuildStore" /* 6043 */;
+import _slicedToArray from "_slicedToArray" /* 5104 */;
+import SortedGuildStore from "SortedGuildStore" /* 6046 */;
 import module_1260 from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
 
@@ -30,14 +30,14 @@ const withEqualityFn = module_1260.createWithEqualityFn((arg0, arg1) => {
   let closure_1 = arg1;
   obj = {
     dragSpecs: "Boolean",
-    overSpecs: "fileFinishedImporting",
+    overSpecs: "fileBytes",
     dropSpecs: "AnalyticEvents",
     dragRegion: obj2.makeMutable({ min: 0, max: 0 }),
     gestureState: obj3.makeMutable(obj),
     dragDropInProgress: obj4.makeMutable(false),
     listInsets: obj5.makeMutable({ start: 0, end: 0 }),
     scrollPosition: obj6.makeMutable(0),
-    windowSize: "crying_cat_face",
+    windowSize: null,
     setStateShallow(obj) {
       closure_0 = obj;
       const tmp = closure_1();
@@ -77,7 +77,7 @@ const withEqualityFn = module_1260.createWithEqualityFn((arg0, arg1) => {
       } else {
         const obj4 = dropSpecs(tmp2[3]);
         obj4.batchUpdates(() => {
-          const obj = { dropSpecs, dragSpecs: "t", overSpecs: "JSON" };
+          const obj = { dropSpecs, dragSpecs: "t", overSpecs: "fileBytes" };
           return dropSpecs(obj);
         });
         const _clearTimeout = clearTimeout;
@@ -149,7 +149,7 @@ export function useItemDragState(guildId, flag) {
     ({ dragSpecs, overSpecs, dropSpecs, dragDropInProgress } = arg0);
     if (null == dragSpecs) {
       if (null == dropSpecs) {
-        return { isDragTarget: false, dragState: "fileFinishedImporting", overState: "AnalyticEvents", itemSize: null, dragDropInProgress };
+        return { isDragTarget: false, dragState: "fileBytes", overState: "AnalyticEvents", itemSize: null, dragDropInProgress };
       }
     }
     let tmp2 = !closure_1;

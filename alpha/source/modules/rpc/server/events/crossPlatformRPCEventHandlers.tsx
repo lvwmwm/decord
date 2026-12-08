@@ -1,39 +1,39 @@
-// Module ID: 16369
-// Function ID: 16370
+// Module ID: 16382
+// Function ID: 16383
 // Name: crossPlatformRPCEventHandlers
-// Dependencies: [2170, 2144, 5053, 5768, 5035, 5098, 5057, 2136, 5396, 5089, 1389, 5392, 5866, 1071, 14245, 14248, 7733, 5850, 16275, 16270, 5824, 12, 16279, 16271, 7726, 5967, 16278, 1083, 558, 7731, 16370, 2]
+// Dependencies: [2170, 2144, 5056, 5771, 5038, 5101, 5060, 2136, 5399, 5092, 1389, 5395, 5869, 1071, 14253, 14256, 7737, 5853, 16288, 16283, 5827, 12, 16292, 16284, 7730, 5970, 16291, 1083, 558, 7735, 16383, 2]
 
-// Module 16369 (crossPlatformRPCEventHandlers)
+// Module 16382 (crossPlatformRPCEventHandlers)
 import _modDef12 from "module_12" /* 12 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import GuildRecord from "GuildRecord" /* 5053 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5824 */;
-import frameDeepLinks from "frameDeepLinks" /* 5967 */;
-import getSocketFrameDefault from "getSocketFrame" /* 7726 */;
-import transformUserDefault from "transformUser" /* 7731 */;
-import RPCErrorDefault from "RPCError" /* 7733 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14245 */;
-import RPCHelpers from "RPCHelpers" /* 14248 */;
-import ConjureVoiceSessionCoordinatorDefault from "ConjureVoiceSessionCoordinator" /* 16270 */;
-import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16271 */;
-import guildVoice from "guildVoice" /* 16275 */;
-import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 16278 */;
-import transformApplicationDefault from "transformApplication" /* 16370 */;
+import GuildRecord from "GuildRecord" /* 5056 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5827 */;
+import frameDeepLinks from "frameDeepLinks" /* 5970 */;
+import getSocketFrameDefault from "getSocketFrame" /* 7730 */;
+import transformUserDefault from "transformUser" /* 7735 */;
+import RPCErrorDefault from "RPCError" /* 7737 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14253 */;
+import RPCHelpers from "RPCHelpers" /* 14256 */;
+import ConjureVoiceSessionCoordinatorDefault from "ConjureVoiceSessionCoordinator" /* 16283 */;
+import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16284 */;
+import guildVoice from "guildVoice" /* 16288 */;
+import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 16291 */;
+import transformApplicationDefault from "transformApplication" /* 16383 */;
 import ApplicationStore from "ApplicationStore" /* 2170 */;
 import RunningGameStore from "RunningGameStore" /* 2144 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildMemberStore from "GuildMemberStore" /* 5098 */;
-import GuildStore from "GuildStore" /* 5057 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5771 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import GuildMemberStore from "GuildMemberStore" /* 5101 */;
+import GuildStore from "GuildStore" /* 5060 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5399 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5392 */;
-import Constants_mod from "Constants" /* 5866 */;
+import VoiceStateStore from "VoiceStateStore" /* 5395 */;
+import Constants_mod from "Constants" /* 5869 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16279 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16292 */;
 import size from "module_2" /* 2 */;
 
 let application, gameForPID, streamerActiveStreamMetadata;
@@ -61,13 +61,13 @@ let obj26;
 let obj28;
 let obj30;
 let obj32;
-let obj38;
 let obj40;
-let obj43;
+let obj42;
 let obj45;
-let obj49;
+let obj47;
 let obj5;
 let obj51;
+let obj53;
 let obj7;
 let obj9;
 function handler() {
@@ -93,7 +93,7 @@ function messageEvents(args) {
     const obj4 = RPCHelpers;
     const tmp11 = require;
     if (obj4.hasMessageReadPermission(channel, socket.application.id, socket.authorization.scopes)) {
-      const tmp11Result = tmp11(5850);
+      const tmp11Result = tmp11(5853);
       if (tmp11Result.userCannotSeeNSFWContent(channel)) {
         const _HermesInternal = HermesInternal;
         const self = this;
@@ -214,10 +214,10 @@ let obj4 = {
   handler(args) {
     const channel_id = args.args.channel_id;
     const socket = args.socket;
-    let obj = channel_id(16275);
+    let obj = channel_id(16288);
     const tmp = channel_id;
     if (obj.isGuildVoiceSocket(socket)) {
-      const tmpResult = tmp(16275);
+      const tmpResult = tmp(16288);
       const guildVoiceChannel = tmpResult.getGuildVoiceChannel(channel_id);
     }
     if (null == ChannelStore.getChannel(channel_id)) {
@@ -275,10 +275,10 @@ const obj6 = {
   handler(args) {
     const channel_id = args.args.channel_id;
     const socket = args.socket;
-    let obj = channel_id(16275);
+    let obj = channel_id(16288);
     const tmp = channel_id;
     if (obj.isGuildVoiceSocket(socket)) {
-      const tmpResult = tmp(16275);
+      const tmpResult = tmp(16288);
       const guildVoiceChannel = tmpResult.getGuildVoiceChannel(channel_id);
     }
     if (null == ChannelStore.getChannel(channel_id)) {
@@ -326,10 +326,10 @@ const obj8 = {
   handler(args) {
     const channel_id = args.args.channel_id;
     const socket = args.socket;
-    let obj = channel_id(16275);
+    let obj = channel_id(16288);
     const tmp = channel_id;
     if (obj.isGuildVoiceSocket(socket)) {
-      const tmpResult = tmp(16275);
+      const tmpResult = tmp(16288);
       const guildVoiceChannel = tmpResult.getGuildVoiceChannel(channel_id);
     }
     if (null == ChannelStore.getChannel(channel_id)) {
@@ -445,7 +445,7 @@ obj2[RPCEvents.VOICE_SESSION_PARTICIPANTS_UPDATE] = {
   handler(args) {
     const session_id = args.args.session_id;
     const socket = args.socket;
-    let obj = socket(16270);
+    let obj = socket(16283);
     const result = obj.validateEventSubscription(socket, session_id);
     return (prevState) => {
       prevState = prevState.prevState;
@@ -554,28 +554,30 @@ const ANY12 = RPC_SCOPE_CONFIG.ANY;
 const items12 = [OAuth2Scopes.OAuth2Scopes.RPC, RPC_LOCAL_SCOPE];
 obj32[ANY12] = items12;
 obj2[ACTIVITY_INVITE] = obj31;
-obj2[RPCEvents.ACTIVITY_PIP_MODE_UPDATE] = {
-  scope: "t",
-  handler() {
-
-  }
-};
-const ACTIVITY_LAYOUT_MODE_UPDATE = RPCEvents.ACTIVITY_LAYOUT_MODE_UPDATE;
-CONTEXT_MENU_ICON_NAMES = CONTEXT_MENU_ICON_NAMES_mod;
 const obj33 = {
   scope: "t",
   handler() {
 
   }
 };
-obj2[ACTIVITY_LAYOUT_MODE_UPDATE] = CONTEXT_MENU_ICON_NAMES.createRPCEvent(RPCEvents.ACTIVITY_LAYOUT_MODE_UPDATE, obj33);
-obj2[RPCEvents.FRAME_LAYOUT_MODE_UPDATE] = {
+obj2[RPCEvents.ACTIVITY_PIP_MODE_UPDATE] = obj33;
+const ACTIVITY_LAYOUT_MODE_UPDATE = RPCEvents.ACTIVITY_LAYOUT_MODE_UPDATE;
+CONTEXT_MENU_ICON_NAMES = CONTEXT_MENU_ICON_NAMES_mod;
+const obj34 = {
   scope: "t",
   handler() {
 
   }
 };
-const obj34 = {
+obj2[ACTIVITY_LAYOUT_MODE_UPDATE] = CONTEXT_MENU_ICON_NAMES.createRPCEvent(RPCEvents.ACTIVITY_LAYOUT_MODE_UPDATE, obj34);
+const obj35 = {
+  scope: "t",
+  handler() {
+
+  }
+};
+obj2[RPCEvents.FRAME_LAYOUT_MODE_UPDATE] = obj35;
+const obj36 = {
   scope: { [RPC_SCOPE_CONFIG.ANY]: items13 },
   handler(socket) {
     socket = socket.socket;
@@ -593,7 +595,7 @@ const obj34 = {
         if (null != tmp7) {
           takeFrameDeepLinkResult = null;
           if (null != frameDeepLinkChannelId) {
-            const tmp8Result = tmp8(5967);
+            const tmp8Result = tmp8(5970);
             takeFrameDeepLinkResult = tmp8Result.takeFrameDeepLink(frameDeepLinkChannelId, tmp7.applicationId);
           }
         }
@@ -607,38 +609,26 @@ const obj34 = {
   }
 };
 items13 = [RPC_EMBEDDED_APP_SCOPE, RPC_AUTHENTICATED_SCOPE];
-obj2[RPCEvents.FRAME_DEEP_LINK] = obj34;
+obj2[RPCEvents.FRAME_DEEP_LINK] = obj36;
 obj2[RPCEvents.ACTIVITY_INSTANCE_PARTICIPANTS_UPDATE] = activityInstanceConnectedParticipants.activityInstanceConnectedParticipantsUpdateEvent;
 const THERMAL_STATE_UPDATE = RPCEvents.THERMAL_STATE_UPDATE;
 CONTEXT_MENU_ICON_NAMES = CONTEXT_MENU_ICON_NAMES_mod;
-const obj35 = {
+const obj37 = {
   scope: { [RPC_SCOPE_CONFIG.ANY]: items14 },
   handler() {
 
   }
 };
 items14 = [RPC_AUTHENTICATED_SCOPE];
-obj2[THERMAL_STATE_UPDATE] = CONTEXT_MENU_ICON_NAMES.createRPCEvent(RPCEvents.THERMAL_STATE_UPDATE, obj35);
-const obj36 = {
+obj2[THERMAL_STATE_UPDATE] = CONTEXT_MENU_ICON_NAMES.createRPCEvent(RPCEvents.THERMAL_STATE_UPDATE, obj37);
+const obj38 = {
   scope: { [RPC_SCOPE_CONFIG.ANY]: items15 },
   handler() {
 
   }
 };
 items15 = [RPC_AUTHENTICATED_SCOPE];
-obj2[RPCEvents.ORIENTATION_UPDATE] = obj36;
-const obj37 = {
-  scope: obj38,
-  handler() {
-
-  }
-};
-obj38 = {};
-const VOICE_CHANNEL_SELECT = RPCEvents.VOICE_CHANNEL_SELECT;
-const ANY13 = RPC_SCOPE_CONFIG.ANY;
-const items16 = [OAuth2Scopes.OAuth2Scopes.RPC, OAuth2Scopes.OAuth2Scopes.SDK_SOCIAL_LAYER];
-obj38[ANY13] = items16;
-obj2[VOICE_CHANNEL_SELECT] = obj37;
+obj2[RPCEvents.ORIENTATION_UPDATE] = obj38;
 const obj39 = {
   scope: obj40,
   handler() {
@@ -646,14 +636,26 @@ const obj39 = {
   }
 };
 obj40 = {};
+const VOICE_CHANNEL_SELECT = RPCEvents.VOICE_CHANNEL_SELECT;
+const ANY13 = RPC_SCOPE_CONFIG.ANY;
+const items16 = [OAuth2Scopes.OAuth2Scopes.RPC, OAuth2Scopes.OAuth2Scopes.SDK_SOCIAL_LAYER];
+obj40[ANY13] = items16;
+obj2[VOICE_CHANNEL_SELECT] = obj39;
+const obj41 = {
+  scope: obj42,
+  handler() {
+
+  }
+};
+obj42 = {};
 const NOTIFICATION_CREATE = RPCEvents.NOTIFICATION_CREATE;
 const ALL = RPC_SCOPE_CONFIG.ALL;
 const items17 = [OAuth2Scopes.OAuth2Scopes.RPC, OAuth2Scopes.OAuth2Scopes.RPC_NOTIFICATIONS_READ];
-obj40[ALL] = items17;
-obj2[NOTIFICATION_CREATE] = obj39;
+obj42[ALL] = items17;
+obj2[NOTIFICATION_CREATE] = obj41;
 const RELATIONSHIP_UPDATE = RPCEvents.RELATIONSHIP_UPDATE;
 CONTEXT_MENU_ICON_NAMES = CONTEXT_MENU_ICON_NAMES_mod;
-const obj41 = {
+const obj43 = {
   scope: OAuth2Scopes.OAuth2Scopes.RELATIONSHIPS_READ,
   handler(socket) {
     socket = socket.socket;
@@ -676,11 +678,11 @@ const obj41 = {
     }
   }
 };
-obj2[RELATIONSHIP_UPDATE] = CONTEXT_MENU_ICON_NAMES.createRPCEvent(RPCEvents.RELATIONSHIP_UPDATE, obj41);
+obj2[RELATIONSHIP_UPDATE] = CONTEXT_MENU_ICON_NAMES.createRPCEvent(RPCEvents.RELATIONSHIP_UPDATE, obj43);
 const CURRENT_USER_UPDATE = RPCEvents.CURRENT_USER_UPDATE;
 CONTEXT_MENU_ICON_NAMES = CONTEXT_MENU_ICON_NAMES_mod;
-const obj42 = {
-  scope: obj43,
+const obj44 = {
+  scope: obj45,
   handler() {
     let currentUser;
     return (prevState) => {
@@ -699,18 +701,18 @@ const obj42 = {
     };
   }
 };
-obj43 = {};
+obj45 = {};
 const items18 = [RPC_LOCAL_SCOPE, ];
 const createRPCEvent5 = CONTEXT_MENU_ICON_NAMES.createRPCEvent;
 const CURRENT_USER_UPDATE2 = RPCEvents.CURRENT_USER_UPDATE;
 const ANY14 = RPC_SCOPE_CONFIG.ANY;
 items18[1] = OAuth2Scopes.OAuth2Scopes.IDENTIFY;
-obj43[ANY14] = items18;
-obj2[CURRENT_USER_UPDATE] = createRPCEvent5(CURRENT_USER_UPDATE2, obj42);
+obj45[ANY14] = items18;
+obj2[CURRENT_USER_UPDATE] = createRPCEvent5(CURRENT_USER_UPDATE2, obj44);
 const CURRENT_GUILD_MEMBER_UPDATE = RPCEvents.CURRENT_GUILD_MEMBER_UPDATE;
 CONTEXT_MENU_ICON_NAMES = CONTEXT_MENU_ICON_NAMES_mod;
-const obj44 = {
-  scope: obj45,
+const obj46 = {
+  scope: obj47,
   handler(args) {
     const guild_id = args.args.guild_id;
     return (prevState) => {
@@ -730,33 +732,33 @@ const obj44 = {
     };
   }
 };
-obj45 = {};
+obj47 = {};
 const createRPCEvent6 = CONTEXT_MENU_ICON_NAMES.createRPCEvent;
 const CURRENT_GUILD_MEMBER_UPDATE2 = RPCEvents.CURRENT_GUILD_MEMBER_UPDATE;
 const ALL2 = RPC_SCOPE_CONFIG.ALL;
 const items19 = [OAuth2Scopes.OAuth2Scopes.IDENTIFY, OAuth2Scopes.OAuth2Scopes.GUILDS_MEMBERS_READ];
-obj45[ALL2] = items19;
-obj2[CURRENT_GUILD_MEMBER_UPDATE] = createRPCEvent6(CURRENT_GUILD_MEMBER_UPDATE2, obj44);
+obj47[ALL2] = items19;
+obj2[CURRENT_GUILD_MEMBER_UPDATE] = createRPCEvent6(CURRENT_GUILD_MEMBER_UPDATE2, obj46);
 const ENTITLEMENT_CREATE = RPCEvents.ENTITLEMENT_CREATE;
 CONTEXT_MENU_ICON_NAMES = CONTEXT_MENU_ICON_NAMES_mod;
-const obj46 = {
+const obj48 = {
   scope: { [RPC_SCOPE_CONFIG.ANY]: items20 },
   handler() {
 
   }
 };
 items20 = [RPC_LOCAL_SCOPE, RPC_AUTHENTICATED_SCOPE];
-obj2[ENTITLEMENT_CREATE] = CONTEXT_MENU_ICON_NAMES.createRPCEvent(RPCEvents.ENTITLEMENT_CREATE, obj46);
-const obj47 = {
+obj2[ENTITLEMENT_CREATE] = CONTEXT_MENU_ICON_NAMES.createRPCEvent(RPCEvents.ENTITLEMENT_CREATE, obj48);
+const obj49 = {
   scope: { [RPC_SCOPE_CONFIG.ANY]: items21 },
   handler() {
 
   }
 };
 items21 = [RPC_LOCAL_SCOPE, RPC_AUTHENTICATED_SCOPE];
-obj2[RPCEvents.ENTITLEMENT_DELETE] = obj47;
-const obj48 = {
-  scope: obj49,
+obj2[RPCEvents.ENTITLEMENT_DELETE] = obj49;
+const obj50 = {
+  scope: obj51,
   handler() {
     return (arg0) => {
       let dispatch;
@@ -810,15 +812,15 @@ const obj48 = {
     };
   }
 };
-obj49 = {};
+obj51 = {};
 const items22 = [RPC_LOCAL_SCOPE, ];
 const SCREENSHARE_STATE_UPDATE = RPCEvents.SCREENSHARE_STATE_UPDATE;
 const ALL3 = RPC_SCOPE_CONFIG.ALL;
 items22[1] = OAuth2Scopes.OAuth2Scopes.RPC_SCREENSHARE_READ;
-obj49[ALL3] = items22;
-obj2[SCREENSHARE_STATE_UPDATE] = obj48;
-const obj50 = {
-  scope: obj51,
+obj51[ALL3] = items22;
+obj2[SCREENSHARE_STATE_UPDATE] = obj50;
+const obj52 = {
+  scope: obj53,
   handler() {
     let videoEnabled;
     return (arg0) => {
@@ -834,19 +836,20 @@ const obj50 = {
     };
   }
 };
-obj51 = {};
+obj53 = {};
 const items23 = [RPC_LOCAL_SCOPE, ];
 const VIDEO_STATE_UPDATE = RPCEvents.VIDEO_STATE_UPDATE;
 const ALL4 = RPC_SCOPE_CONFIG.ALL;
 items23[1] = OAuth2Scopes.OAuth2Scopes.RPC_VIDEO_READ;
-obj51[ALL4] = items23;
-obj2[VIDEO_STATE_UPDATE] = obj50;
-obj2[RPCEvents.AUTHORIZE_REQUEST] = {
+obj53[ALL4] = items23;
+obj2[VIDEO_STATE_UPDATE] = obj52;
+const obj54 = {
   scope: "t",
   handler() {
 
   }
 };
+obj2[RPCEvents.AUTHORIZE_REQUEST] = obj54;
 let result = size.fileFinishedImporting("modules/rpc/server/events/crossPlatformRPCEventHandlers.tsx");
 
 export default obj2;

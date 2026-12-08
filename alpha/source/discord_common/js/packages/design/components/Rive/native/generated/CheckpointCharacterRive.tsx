@@ -1,13 +1,13 @@
-// Module ID: 5321
-// Function ID: 5322
+// Module ID: 5324
+// Function ID: 5325
 // Name: CheckpointCharacterRive
-// Dependencies: [109, 19, 21, 5255, 5322, 5308, 2]
+// Dependencies: [109, 19, 21, 5258, 5325, 5311, 2]
 // Exports: CheckpointCharacterRive
 
-// Module 5321 (CheckpointCharacterRive)
+// Module 5324 (CheckpointCharacterRive)
 import Fragment from "Fragment" /* 21 */;
-import BaseRive2 from "BaseRive" /* 5255 */;
-import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5308 */;
+import BaseRive2 from "BaseRive" /* 5258 */;
+import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5311 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

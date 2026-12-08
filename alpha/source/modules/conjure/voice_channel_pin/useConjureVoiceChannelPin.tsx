@@ -1,22 +1,22 @@
-// Module ID: 19148
-// Function ID: 19149
+// Module ID: 19161
+// Function ID: 19162
 // Name: useConjureVoiceChannelPin
-// Dependencies: [5, 32, 19, 5035, 5116, 5118, 5128, 1389, 5370, 7815, 1071, 504, 5804, 10778, 2]
+// Dependencies: [5, 32, 19, 5038, 5119, 5121, 5131, 1389, 5373, 7819, 1071, 504, 5807, 10788, 2]
 // Exports: useConjureVoiceChannelPinForm, useConjureVoiceChannelPinOutcome
 
-// Module 19148 (useConjureVoiceChannelPin)
-import GuildChannelStore2 from "GuildChannelStore" /* 5116 */;
-import useChannelName from "useChannelName" /* 5804 */;
-import conjureVoiceChannelPin from "conjureVoiceChannelPin" /* 10778 */;
+// Module 19161 (useConjureVoiceChannelPin)
+import GuildChannelStore2 from "GuildChannelStore" /* 5119 */;
+import useChannelName from "useChannelName" /* 5807 */;
+import conjureVoiceChannelPin from "conjureVoiceChannelPin" /* 10788 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
-import RelationshipStore from "RelationshipStore" /* 5128 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import PermissionStore from "PermissionStore" /* 5121 */;
+import RelationshipStore from "RelationshipStore" /* 5131 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
-import ConjureVoiceChannelPinStore from "ConjureVoiceChannelPinStore" /* 7815 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5373 */;
+import ConjureVoiceChannelPinStore from "ConjureVoiceChannelPinStore" /* 7819 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -82,6 +82,7 @@ export function useConjureVoiceChannelPinForm(projectId) {
   const items3 = [guild_id];
   const tmpResult = tmp(504);
   const channels = tmpResult.useStateFromStoresArray(items2, () => {
+    let constants;
     let constants2;
     let items;
     if (null == guild_id) {

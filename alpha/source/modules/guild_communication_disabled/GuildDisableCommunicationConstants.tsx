@@ -1,10 +1,10 @@
-// Module ID: 5100
-// Function ID: 5101
+// Module ID: 5103
+// Function ID: 5104
 // Name: GuildDisableCommunicationConstants
 // Dependencies: [1071, 1113, 2194, 2]
 // Exports: getDisableCommunicationDurationOptions
 
-// Module 5100 (GuildDisableCommunicationConstants)
+// Module 5103 (GuildDisableCommunicationConstants)
 import Constants from "Constants" /* 1071 */;
 import intl7 from "intl" /* 1113 */;
 import HelpdeskUtils from "HelpdeskUtils" /* 2194 */;

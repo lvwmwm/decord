@@ -1,23 +1,23 @@
-// Module ID: 12980
-// Function ID: 12981
+// Module ID: 12990
+// Function ID: 12991
 // Name: LearnMoreAboutAppsSection
-// Dependencies: [19, 17, 1071, 21, 5186, 575, 5896, 2194, 1113, 12981, 12119, 5708, 6809, 2]
+// Dependencies: [19, 17, 1071, 21, 5189, 575, 5899, 2194, 1113, 12991, 12129, 5711, 6812, 2]
 // Exports: default
 
-// Module 12980 (LearnMoreAboutAppsSection)
+// Module 12990 (LearnMoreAboutAppsSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import LinkingDefault from "Linking" /* 5896 */;
-import Pressables from "Pressables" /* 6809 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 12119 */;
-import TrackSectionHeaderDefault from "TrackSectionHeader" /* 12981 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import LinkingDefault from "Linking" /* 5899 */;
+import Pressables from "Pressables" /* 6812 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 12129 */;
+import TrackSectionHeaderDefault from "TrackSectionHeader" /* 12991 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -40,6 +40,7 @@ const result = size.fileFinishedImporting("modules/app_launcher/native/screens/h
 
 export default function LearnMoreAboutAppsSection(visible) {
   let Text;
+  let constants;
   let intl4;
   let items;
   let obj2;

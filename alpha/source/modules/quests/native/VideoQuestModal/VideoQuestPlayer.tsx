@@ -1,24 +1,24 @@
-// Module ID: 17156
-// Function ID: 17157
+// Module ID: 17170
+// Function ID: 17171
 // Name: VideoQuestPlayer
-// Dependencies: [32, 19, 9628, 6052, 21, 17150, 9659, 9776, 5101, 16962, 17157, 9674, 17159, 1380, 9831, 9662, 17167, 16977, 1381, 2]
+// Dependencies: [32, 19, 9636, 6055, 21, 17164, 9667, 9782, 5104, 16975, 17171, 9681, 17173, 1380, 9837, 9670, 17181, 16991, 1381, 2]
 
-// Module 17156 (VideoQuestPlayer)
+// Module 17170 (VideoQuestPlayer)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 1380 */;
-import QuestConstants from "QuestConstants" /* 6052 */;
-import QuestActionCreators from "QuestActionCreators" /* 9662 */;
-import AssetUtils from "AssetUtils" /* 9776 */;
-import VideoQuestUtils from "VideoQuestUtils" /* 9831 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 16962 */;
-import SimpleMuxWrapper from "SimpleMuxWrapper" /* 17159 */;
-import VideoQuestCaptions2 from "VideoQuestCaptions" /* 17167 */;
+import QuestConstants from "QuestConstants" /* 6055 */;
+import QuestActionCreators from "QuestActionCreators" /* 9670 */;
+import AssetUtils from "AssetUtils" /* 9782 */;
+import VideoQuestUtils from "VideoQuestUtils" /* 9837 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 16975 */;
+import SimpleMuxWrapper from "SimpleMuxWrapper" /* 17173 */;
+import VideoQuestCaptions2 from "VideoQuestCaptions" /* 17181 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import VideoQuestUIStore from "VideoQuestUIStore" /* 9628 */;
+import VideoQuestUIStore from "VideoQuestUIStore" /* 9636 */;
 import size from "module_2" /* 2 */;
 
-let constants, nativeEvent;
+let nativeEvent;
 
 const QuestsExperimentLocations = QuestConstants.QuestsExperimentLocations;
 const jsx = Fragment.jsx;
@@ -183,7 +183,7 @@ const memoResult = react.memo(function VideoQuestPlayer(onLoad) {
           const obj = SimpleMuxWrapper;
           if (obj.getVideoQoEMetricsConfig(obj2).externalAnalyticsEnabled) {
             const tmp2Result = react_native;
-            constants = tmp2Result.getConstants();
+            const constants = tmp2Result.getConstants();
             const obj3 = { videoRef: tmp.current, feature: "quests", appVersion: null, releaseChannel: null, contentMetadata: obj5 };
             ({ Version: obj4.appVersion, ReleaseChannel: obj4.releaseChannel } = constants);
             const self = this;

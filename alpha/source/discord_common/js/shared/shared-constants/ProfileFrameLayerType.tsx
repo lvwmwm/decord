@@ -1,9 +1,9 @@
-// Module ID: 8783
-// Function ID: 8784
+// Module ID: 8791
+// Function ID: 8792
 // Name: ProfileFrameLayerType
 // Dependencies: [2]
 
-// Module 8783 (ProfileFrameLayerType)
+// Module 8791 (ProfileFrameLayerType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ProfileFrameLayerType.tsx");

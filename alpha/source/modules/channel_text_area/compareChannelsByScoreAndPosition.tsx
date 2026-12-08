@@ -1,12 +1,12 @@
-// Module ID: 15104
-// Function ID: 15105
+// Module ID: 15117
+// Function ID: 15118
 // Name: compareChannelsByScoreAndPosition
-// Dependencies: [5035, 1071, 2]
+// Dependencies: [5038, 1071, 2]
 // Exports: default
 
-// Module 15104 (compareChannelsByScoreAndPosition)
+// Module 15117 (compareChannelsByScoreAndPosition)
 import Constants from "Constants" /* 1071 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
 import size from "module_2" /* 2 */;
 
 const ChannelTypes = Constants.ChannelTypes;

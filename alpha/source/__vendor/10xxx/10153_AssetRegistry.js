@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/native/images/placeholders", width: 27, height: 31, scales: [1], hash: "b43d05287a43a4a18c5b1731e54263d2", name: "img_wumpus_lightro", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/native/images/placeholders", width: 28, height: 11, scales: [1], hash: "e0211a5634dfc353777a093bc9a2dd7a", name: "img_logo_nitro_classic", type: "png" });

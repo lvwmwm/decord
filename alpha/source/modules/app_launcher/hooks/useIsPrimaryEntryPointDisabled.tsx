@@ -1,15 +1,15 @@
-// Module ID: 13032
-// Function ID: 13033
+// Module ID: 13042
+// Function ID: 13043
 // Name: useIsPrimaryEntryPointDisabled
-// Dependencies: [2147, 12852, 12932, 12176, 12150, 1381, 1113, 2]
+// Dependencies: [2147, 12862, 12942, 12186, 12160, 1381, 1113, 2]
 // Exports: default
 
-// Module 13032 (useIsPrimaryEntryPointDisabled)
+// Module 13042 (useIsPrimaryEntryPointDisabled)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import getPlatformDefault from "getPlatform" /* 12150 */;
-import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 12176 */;
-import getEmbeddedActivityLaunchability from "getEmbeddedActivityLaunchability" /* 12852 */;
-import useActivityShelfItem from "useActivityShelfItem" /* 12932 */;
+import getPlatformDefault from "getPlatform" /* 12160 */;
+import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 12186 */;
+import getEmbeddedActivityLaunchability from "getEmbeddedActivityLaunchability" /* 12862 */;
+import useActivityShelfItem from "useActivityShelfItem" /* 12942 */;
 import ApplicationRecord from "ApplicationRecord" /* 2147 */;
 import size from "module_2" /* 2 */;
 
@@ -61,7 +61,7 @@ export default function useIsPrimaryEntryPointDisabled(arg0) {
           isGuildVoiceResult1 = channel.isGuildVoice();
         }
         if (isGuildVoiceResult1) {
-          flag = embeddedActivityLaunchability !== tmp2(12852).EmbeddedActivityLaunchability.CAN_LAUNCH;
+          flag = embeddedActivityLaunchability !== tmp2(12862).EmbeddedActivityLaunchability.CAN_LAUNCH;
         } else {
           flag = false;
           const tmp2Result3 = ActivitiesInTextUtils;

@@ -1,21 +1,21 @@
-// Module ID: 13718
-// Function ID: 13719
+// Module ID: 13728
+// Function ID: 13729
 // Name: ChannelPrompt
-// Dependencies: [5, 32, 19, 17, 5116, 5057, 21, 5186, 6886, 504, 1505, 6828, 1113, 7953, 5861, 7568, 6651, 1416, 5708, 6912, 5722, 7265, 2]
+// Dependencies: [5, 32, 19, 17, 5119, 5060, 21, 5189, 6889, 504, 1505, 6831, 1113, 7957, 5864, 7571, 6654, 1416, 5711, 6915, 5725, 7268, 2]
 // Exports: default
 
-// Module 13718 (ChannelPrompt)
+// Module 13728 (ChannelPrompt)
 import intl5 from "intl" /* 1113 */;
-import NavigatorHeader from "NavigatorHeader" /* 6828 */;
-import NavigatorConstants from "NavigatorConstants" /* 6886 */;
+import NavigatorHeader from "NavigatorHeader" /* 6831 */;
+import NavigatorConstants from "NavigatorConstants" /* 6889 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildChannelStore from "GuildChannelStore" /* 5116 */;
-import GuildStore from "GuildStore" /* 5057 */;
+import GuildChannelStore from "GuildChannelStore" /* 5119 */;
+import GuildStore from "GuildStore" /* 5060 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, navigation;

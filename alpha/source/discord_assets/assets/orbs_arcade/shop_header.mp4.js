@@ -1,8 +1,8 @@
-// Module ID: 17941
-// Function ID: 17942
+// Module ID: 17955
+// Function ID: 17956
 // Dependencies: [2]
 
-// Module 17941
+// Module 17955
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/orbs_arcade/shop_header.mp4.js");

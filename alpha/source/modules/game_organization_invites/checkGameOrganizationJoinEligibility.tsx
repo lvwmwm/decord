@@ -1,16 +1,16 @@
-// Module ID: 12230
-// Function ID: 12231
+// Module ID: 12240
+// Function ID: 12241
 // Name: checkGameOrganizationJoinEligibility
-// Dependencies: [5, 5089, 12057, 11487, 11488, 12231, 12232, 2]
+// Dependencies: [5, 5092, 12067, 11497, 11498, 12241, 12242, 2]
 // Exports: default
 
-// Module 12230 (checkGameOrganizationJoinEligibility)
-import withGameOrganizationJoinFlowPendingDefault from "withGameOrganizationJoinFlowPending" /* 12231 */;
+// Module 12240 (checkGameOrganizationJoinEligibility)
+import withGameOrganizationJoinFlowPendingDefault from "withGameOrganizationJoinFlowPending" /* 12241 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
-import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore" /* 12057 */;
-import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11487 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11488 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
+import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore" /* 12067 */;
+import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11497 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11498 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4, invite;
@@ -20,6 +20,7 @@ let metroImportAll;
 let metroImportDefault;
 let obj = function _checkGameOrganizationJoinEligibility() {
   let channelId;
+  let constants;
   let constants2;
   obj = _asyncToGenerator(async (arg0, value) => {
     let closure_1;

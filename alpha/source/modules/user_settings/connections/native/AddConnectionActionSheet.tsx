@@ -1,18 +1,18 @@
-// Module ID: 16883
-// Function ID: 16884
+// Module ID: 16896
+// Function ID: 16897
 // Name: AddConnectionActionSheet
-// Dependencies: [1071, 2154, 21, 5186, 1188, 5996, 1633, 9711, 7616, 7596, 7595, 1113, 6939, 6800, 5617, 7851, 1416, 5193, 7613, 7610, 7637, 2]
+// Dependencies: [1071, 2154, 21, 5189, 1188, 5999, 1633, 9718, 7619, 7599, 7598, 1113, 6942, 6803, 5620, 7855, 1416, 5196, 7616, 7613, 7640, 2]
 // Exports: default
 
-// Module 16883 (AddConnectionActionSheet)
+// Module 16896 (AddConnectionActionSheet)
 import Constants from "Constants" /* 1071 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import UserApplicationIdentityConstants from "UserApplicationIdentityConstants" /* 2154 */;
-import shared from "shared" /* 5193 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import TableRow2 from "TableRow" /* 6800 */;
+import shared from "shared" /* 5196 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import TableRow2 from "TableRow" /* 6803 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import native_mod from "native" /* 1188 */;
 import size from "module_2" /* 2 */;
 
@@ -34,10 +34,10 @@ function AddApplicationIdentityTableRow(application) {
   _require = undefined;
   let analyticsLocations;
   ({ start, end } = application);
-  ({ startAuthorization: c0, canStartAuthorization } = analyticsLocations(7613)(application));
-  const tmp2 = analyticsLocations(7613)(application);
-  const tmp3 = analyticsLocations(7610);
-  analyticsLocations = tmp3(analyticsLocations(7637).ACTION_SHEET).analyticsLocations;
+  ({ startAuthorization: c0, canStartAuthorization } = analyticsLocations(7616)(application));
+  const tmp2 = analyticsLocations(7616)(application);
+  const tmp3 = analyticsLocations(7613);
+  analyticsLocations = tmp3(analyticsLocations(7640).ACTION_SHEET).analyticsLocations;
   const getIconSource = application.getIconSource;
   const tmp4 = closure_7();
   let obj = require("native");
@@ -115,6 +115,7 @@ export default function AddConnectionActionSheet() {
     }),
     found.map((type, index) => {
       let Icon;
+      let constants;
       let obj2;
       type = type.type;
       const icon = type.icon;
@@ -135,7 +136,7 @@ export default function AddConnectionActionSheet() {
           found(found1[15])(obj2);
         },
         icon: hasOwnProperty(Icon, obj2),
-        trailing: hasOwnProperty(tmp2(6800).TableRow.Arrow, {})
+        trailing: hasOwnProperty(tmp2(6803).TableRow.Arrow, {})
       };
       Icon = tmp2(1188).Icon;
       const makeSource = tmp2(1416).makeSource;

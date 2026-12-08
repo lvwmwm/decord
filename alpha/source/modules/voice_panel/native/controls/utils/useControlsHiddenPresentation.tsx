@@ -1,18 +1,18 @@
-// Module ID: 20016
-// Function ID: 20017
+// Module ID: 20029
+// Function ID: 20030
 // Name: useControlsHiddenPresentation
-// Dependencies: [11585, 5247, 1658, 5719, 1711, 2]
+// Dependencies: [11594, 5250, 1658, 5722, 1711, 2]
 // Exports: default
 
-// Module 20016 (useControlsHiddenPresentation)
+// Module 20029 (useControlsHiddenPresentation)
 import _mod1658 from "module_1658" /* 1658 */;
-import native from "native" /* 5247 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11585 */;
+import native from "native" /* 5250 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11594 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
 const _mod1711 = tmp(1711);
-const spring_spring = tmp(5719);
+const spring_spring = tmp(5722);
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
 let obj = { overshootClamping: true };
 const merged = Object.assign(VoicePanelConstants.MODE_CHANGE_PHYSICS);

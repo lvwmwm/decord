@@ -1,23 +1,23 @@
-// Module ID: 17404
-// Function ID: 17405
+// Module ID: 17418
+// Function ID: 17419
 // Name: CustomTypingIndicatorEditScreen
-// Dependencies: [5, 32, 19, 17, 1389, 1071, 5032, 21, 5186, 575, 5019, 1402, 1113, 4340, 1506, 7610, 1505, 504, 2179, 7637, 17401, 9644, 5016, 1258, 12877, 1411, 1412, 5617, 17405, 2124, 17406, 8647, 8644, 7299, 5861, 16463, 12878, 10177, 12889, 5803, 5708, 17407, 6891, 6800, 2194, 5707, 5722, 8689, 11660, 17452, 10006, 2]
+// Dependencies: [5, 32, 19, 17, 1389, 1071, 5035, 21, 5189, 575, 5021, 1402, 1113, 4342, 1506, 7613, 1505, 504, 2179, 7640, 17415, 9652, 5018, 1258, 12887, 1411, 1412, 5620, 17419, 2124, 17420, 8655, 8652, 7302, 5864, 16476, 12888, 10187, 12899, 5806, 5711, 17421, 6894, 6803, 2194, 5710, 5725, 8697, 11669, 17466, 10012, 2]
 // Exports: default
 
-// Module 17404 (CustomTypingIndicatorEditScreen)
+// Module 17418 (CustomTypingIndicatorEditScreen)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import user from "user" /* 1402 */;
 import CustomTypingIndicatorTypes from "CustomTypingIndicatorTypes" /* 1411 */;
 import Link from "Link" /* 1506 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5016 */;
-import dismissible_content from "dismissible_content" /* 5019 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 7610 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10177 */;
-import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 12877 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5018 */;
+import dismissible_content from "dismissible_content" /* 5021 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5035 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7613 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10187 */;
+import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 12887 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -25,7 +25,7 @@ import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4, constants3;
@@ -175,7 +175,7 @@ function CustomTypingIndicatorEditScreenContent(mode) {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     const obj = { initialValue: first2, presets: obj2.getCustomTypingIndicatorSuggestionPresets(enabled), onChange, highlightedPresets: prop, onDismiss: tmp7 };
     ActionSheetActionCreatorsDefault;
-    const tmp4 = asyncRequire(17405, dependencyMap.paths);
+    const tmp4 = asyncRequire(17419, dependencyMap.paths);
     prop = undefined;
     obj2 = CustomTypingIndicatorUtils;
     if (closure_5) {
@@ -190,7 +190,7 @@ function CustomTypingIndicatorEditScreenContent(mode) {
   const callback3 = react.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { emojis: memo, initialAnimation: first3, onChange: onChange2 };
-    obj.openLazy(asyncRequire(17406, dependencyMap.paths), "CustomTypingIndicatorAnimationPickerSheet", obj2);
+    obj.openLazy(asyncRequire(17420, dependencyMap.paths), "CustomTypingIndicatorAnimationPickerSheet", obj2);
   }, items6);
   const ref = react.useRef(null);
   const items7 = [analyticsLocations, enabled];
@@ -495,7 +495,7 @@ export default function CustomTypingIndicatorEditScreen() {
   ({ analyticsLocations, mode } = params);
   const tmpResult = useAnalyticsLocations;
   const locationStackFromLocationContext = tmpResult.useLocationStackFromLocationContext();
-  const AnalyticsLocationProvider = tmp(7610).AnalyticsLocationProvider;
+  const AnalyticsLocationProvider = tmp(7613).AnalyticsLocationProvider;
   if (analyticsLocations == null) {
     analyticsLocations = locationStackFromLocationContext;
   }

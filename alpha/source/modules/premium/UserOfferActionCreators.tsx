@@ -1,17 +1,17 @@
-// Module ID: 8554
-// Function ID: 8555
+// Module ID: 8562
+// Function ID: 8563
 // Name: UserOfferActionCreators
-// Dependencies: [5, 8555, 6007, 6003, 1071, 1381, 572, 1258, 1287, 1244, 5218, 5019, 5016, 2]
+// Dependencies: [5, 8563, 6010, 6006, 1071, 1381, 572, 1258, 1287, 1244, 5221, 5021, 5018, 2]
 // Exports: acknowledgeUserOffer, fetchChurnDiscountOffer, fetchExistingChurnDiscountOffer, fetchUserOffer, triggerUserOffer
 
-// Module 8554 (UserOfferActionCreators)
+// Module 8562 (UserOfferActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8555 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6007 */;
-import UserOfferStore from "UserOfferStore" /* 6003 */;
+import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8563 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6010 */;
+import UserOfferStore from "UserOfferStore" /* 6006 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -88,7 +88,7 @@ let obj = function _fetchUserOffer() {
               }
               obj5 = closure_2;
               if (closure_2 === undefined) {
-                obj5 = { offerId: "text", paymentGatewayOverride: "pos" };
+                obj5 = { offerId: "fill", paymentGatewayOverride: "AnalyticEvents" };
               }
               offerId = undefined;
               paymentGatewayOverride = undefined;

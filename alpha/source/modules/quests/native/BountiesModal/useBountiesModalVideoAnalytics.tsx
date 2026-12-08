@@ -1,22 +1,22 @@
-// Module ID: 16971
-// Function ID: 16972
+// Module ID: 16985
+// Function ID: 16986
 // Name: useBountiesModalVideoAnalytics
-// Dependencies: [5, 32, 19, 5533, 1071, 9801, 1271, 9678, 9677, 6057, 16972, 9666, 6059, 9683, 1381, 9634, 9831, 16962, 16973, 5944, 5949, 2]
+// Dependencies: [5, 32, 19, 5536, 1071, 9807, 1271, 9685, 9684, 6060, 16986, 9673, 6062, 9690, 1381, 9642, 9837, 16975, 16987, 5947, 5952, 2]
 // Exports: useBountiesModalVideoAnalytics
 
-// Module 16971 (useBountiesModalVideoAnalytics)
+// Module 16985 (useBountiesModalVideoAnalytics)
 import Constants from "Constants" /* 1071 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5944 */;
-import MetricEvents from "MetricEvents" /* 5949 */;
-import AdCreativeType from "AdCreativeType" /* 6059 */;
-import AnalyticsActions from "AnalyticsActions" /* 9666 */;
-import VideoQuestUtils from "VideoQuestUtils" /* 9831 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 16962 */;
-import AdsVideoUtils from "AdsVideoUtils" /* 16973 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5947 */;
+import MetricEvents from "MetricEvents" /* 5952 */;
+import AdCreativeType from "AdCreativeType" /* 6062 */;
+import AnalyticsActions from "AnalyticsActions" /* 9673 */;
+import VideoQuestUtils from "VideoQuestUtils" /* 9837 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 16975 */;
+import AdsVideoUtils from "AdsVideoUtils" /* 16987 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import NetworkStore from "NetworkStore" /* 5533 */;
+import NetworkStore from "NetworkStore" /* 5536 */;
 import size_mod from "module_2" /* 2 */;
 
 let c5, c6, closure_3, set;
@@ -108,6 +108,7 @@ export function useBountiesModalVideoAnalytics(bountyId) {
   let closure_14 = tmp7[1];
   const items1 = [first];
   const layoutEffect1 = flag.useLayoutEffect(() => {
+    let constants;
     const tmp = bountyId(rewardDurationMs[10]);
     let obj = {
       getImpressionId() {

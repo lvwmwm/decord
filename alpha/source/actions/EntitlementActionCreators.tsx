@@ -1,10 +1,10 @@
-// Module ID: 8333
-// Function ID: 8334
+// Module ID: 8340
+// Function ID: 8341
 // Name: EntitlementActionCreators
-// Dependencies: [5, 1071, 572, 1287, 5938, 2]
+// Dependencies: [5, 1071, 572, 1287, 5941, 2]
 // Exports: fetchGiftableEntitlements, fetchUserEntitlements, fetchUserEntitlementsForApplication
 
-// Module 8333 (EntitlementActionCreators)
+// Module 8340 (EntitlementActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -59,6 +59,7 @@ let obj = function _fetchUserEntitlements() {
   return obj(...arguments);
 };
 obj = function _fetchGiftableEntitlements() {
+  let constants;
   obj = _asyncToGenerator(async (arg0, value) => {
     let obj9;
     if (c5 === 2) {

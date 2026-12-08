@@ -1,13 +1,13 @@
-// Module ID: 5806
-// Function ID: 5807
+// Module ID: 5809
+// Function ID: 5810
 // Name: InviteStore
-// Dependencies: [1071, 5807, 504, 572, 2]
+// Dependencies: [1071, 5810, 504, 572, 2]
 
-// Module 5806 (InviteStore)
+// Module 5809 (InviteStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import InviteCodeUtils from "InviteCodeUtils" /* 5807 */;
+import InviteCodeUtils from "InviteCodeUtils" /* 5810 */;
 import size from "module_2" /* 2 */;
 
 function updateInvite(code, fn) {
@@ -131,6 +131,7 @@ let obj = {
   FRIEND_INVITE_REVOKE_SUCCESS: function handleFriendInviteRevokeSuccess(invites) {
     invites = invites.invites;
     const item = invites.forEach((code) => {
+      let constants;
       updateInvite(code.code, (arg0) => {
         arg0.state = constants.EXPIRED;
       });
@@ -163,6 +164,7 @@ let obj = {
     });
   },
   INVITE_ACCEPT: function handleAcceptInvite(code) {
+    let constants;
     updateInvite(code.code, (arg0) => {
       arg0.state = constants.ACCEPTING;
     });
@@ -179,22 +181,26 @@ let obj = {
     });
   },
   INVITE_ACCEPT_FAILURE: function handleAcceptInviteFailure(code) {
+    let constants;
     const result = map1.set(code.code, code.error);
     updateInvite(code.code, (arg0) => {
       arg0.state = constants.ERROR;
     });
   },
   INVITE_APP_OPENING: function handleInviteAppOpening(code) {
+    let constants;
     updateInvite(code.code, (arg0) => {
       arg0.state = constants.APP_OPENING;
     });
   },
   INVITE_APP_OPENED: function handleInviteAppOpened(code) {
+    let constants;
     updateInvite(code.code, (arg0) => {
       arg0.state = constants.APP_OPENED;
     });
   },
   INVITE_APP_NOT_OPENED: function handleInviteAppNotOpened(code) {
+    let constants;
     updateInvite(code.code, (arg0) => {
       arg0.state = constants.APP_NOT_OPENED;
     });

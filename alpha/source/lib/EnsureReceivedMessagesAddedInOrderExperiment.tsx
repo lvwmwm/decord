@@ -1,9 +1,9 @@
-// Module ID: 6504
-// Function ID: 6505
+// Module ID: 6507
+// Function ID: 6508
 // Name: EnsureReceivedMessagesAddedInOrderExperiment
 // Dependencies: [1454, 2]
 
-// Module 6504 (EnsureReceivedMessagesAddedInOrderExperiment)
+// Module 6507 (EnsureReceivedMessagesAddedInOrderExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

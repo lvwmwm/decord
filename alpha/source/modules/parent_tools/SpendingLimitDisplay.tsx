@@ -1,17 +1,17 @@
-// Module ID: 16839
-// Function ID: 16840
+// Module ID: 16852
+// Function ID: 16853
 // Name: SpendingLimitDisplay
-// Dependencies: [1233, 8277, 1391, 504, 16745, 5976, 5977, 1113, 2874, 2]
+// Dependencies: [1233, 8284, 1391, 504, 16758, 5979, 5980, 1113, 2876, 2]
 // Exports: useSpendingLimitDisplayState, useSpendingLimitFromUserSettings
 
-// Module 16839 (SpendingLimitDisplay)
+// Module 16852 (SpendingLimitDisplay)
 import get_initialized from "get initialized" /* 504 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import _modDef2874 from "module_2874" /* 2874 */;
-import PriceUtils from "PriceUtils" /* 5976 */;
-import SpendingLimitUtils from "SpendingLimitUtils" /* 16745 */;
+import _modDef2876 from "module_2876" /* 2876 */;
+import PriceUtils from "PriceUtils" /* 5979 */;
+import SpendingLimitUtils from "SpendingLimitUtils" /* 16758 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8277 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8284 */;
 import size from "module_2" /* 2 */;
 
 function getSpendingLimitDisplayState(amount, arg1) {
@@ -33,7 +33,7 @@ function getSpendingLimitDisplayState(amount, arg1) {
       return { kind: "spent", monthlyText: formatRateResult };
     } else {
       let obj;
-      let num = tmp6(5977).CurrencyExponents[amount.currency];
+      let num = tmp6(5980).CurrencyExponents[amount.currency];
       if (num == null) {
         num = 2;
       }
@@ -43,7 +43,7 @@ function getSpendingLimitDisplayState(amount, arg1) {
         const intl = tmp6(1113).intl;
         formatToPlainString = intl.formatToPlainString;
         obj4 = { amount: tmp6Result.formatPrice(diff, currency) };
-        prop = _modDef2874["+Q+bU1"];
+        prop = _modDef2876["+Q+bU1"];
         obj = obj3;
         tmp6Result = PriceUtils;
       } else {

@@ -1,13 +1,13 @@
-// Module ID: 13017
-// Function ID: 13018
+// Module ID: 13027
+// Function ID: 13028
 // Name: AppDetailsOverflowMenu
-// Dependencies: [19, 21, 12148, 13018, 1113, 13019, 5011, 7643, 5898, 11386, 9991, 8039, 7850, 2]
+// Dependencies: [19, 21, 12158, 13028, 1113, 13029, 5013, 7647, 5901, 11396, 9997, 8045, 7854, 2]
 // Exports: default
 
-// Module 13017 (AppDetailsOverflowMenu)
+// Module 13027 (AppDetailsOverflowMenu)
 import Fragment from "Fragment" /* 21 */;
-import ToastUtils from "ToastUtils" /* 5898 */;
-import ClipboardUtils from "ClipboardUtils" /* 7643 */;
+import ToastUtils from "ToastUtils" /* 5901 */;
+import ClipboardUtils from "ClipboardUtils" /* 7647 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -22,10 +22,10 @@ export default function AppDetailsOverflowMenu(application) {
   let intl2;
   application = application.application;
   const onAddAppMenuClick = application.onAddAppMenuClick;
-  let obj = application(12148);
+  let obj = application(12158);
   dependencyMap = obj.getInstallAppProps(application);
-  const tmp3 = onAddAppMenuClick(13018);
-  let obj2 = application(12148);
+  const tmp3 = onAddAppMenuClick(13028);
+  let obj2 = application(12158);
   const items = [];
   const tmp3Result = tmp3(obj2.getInstallableApplication(application)) && null != onAddAppMenuClick;
   if (tmp3Result) {
@@ -36,12 +36,12 @@ export default function AppDetailsOverflowMenu(application) {
           const obj = { installAppProps };
           return onAddAppMenuClick(obj);
         },
-      IconComponent: application(13019).CirclePlusIcon
+      IconComponent: application(13029).CirclePlusIcon
     };
     intl = tmp(1113).intl;
     push(obj3);
   }
-  const DeveloperMode = tmp(5011).DeveloperMode;
+  const DeveloperMode = tmp(5013).DeveloperMode;
   if (DeveloperMode.getSetting()) {
     const push2 = items.push;
     const obj4 = {
@@ -52,14 +52,14 @@ export default function AppDetailsOverflowMenu(application) {
           const obj2 = ToastUtils;
           obj2.presentIdCopied();
         },
-      IconComponent: application(11386).IdIcon
+      IconComponent: application(11396).IdIcon
     };
     intl2 = tmp(1113).intl;
     push2(obj4);
   }
   let tmp8 = null;
   if (0 !== items.length) {
-    tmp8 = jsx(tmp(9991).ContextMenu, {
+    tmp8 = jsx(tmp(9997).ContextMenu, {
       items,
       children(ref) {
           ref = ref.ref;

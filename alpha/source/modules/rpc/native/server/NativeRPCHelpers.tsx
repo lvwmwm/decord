@@ -1,17 +1,17 @@
-// Module ID: 14247
-// Function ID: 14248
+// Module ID: 14255
+// Function ID: 14256
 // Name: NativeRPCHelpers
-// Dependencies: [5, 5866, 1071, 14248, 7733, 2]
+// Dependencies: [5, 5869, 1071, 14256, 7737, 2]
 // Exports: getDeprecatedVoiceSettings, getVoiceSettings, validateSocketClient
 
-// Module 14247 (NativeRPCHelpers)
+// Module 14255 (NativeRPCHelpers)
 import Constants from "Constants" /* 1071 */;
-import Constants2 from "Constants" /* 5866 */;
-import RPCHelpers from "RPCHelpers" /* 14248 */;
+import Constants2 from "Constants" /* 5869 */;
+import RPCHelpers from "RPCHelpers" /* 14256 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
-let c5, c6, constants;
+let c5, c6;
 
 const TransportTypes = Constants2.TransportTypes;
 const RPCCloseCodes = Constants.RPCCloseCodes;
@@ -46,7 +46,7 @@ let closure_0 = _asyncToGenerator(async function(arg0, value, arg2) {
           return obj3;
         } else {
           const constants2 = 0;
-          constants = tmp;
+          const constants = tmp;
           const obj10 = closure_0(closure_2[3]);
           const result = obj10.validateOriginAndUpdateSocket(closure_0, closure_1);
           const tmp28 = closure_2;

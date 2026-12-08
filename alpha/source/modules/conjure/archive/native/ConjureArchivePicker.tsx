@@ -1,16 +1,16 @@
-// Module ID: 19045
-// Function ID: 19046
+// Module ID: 19058
+// Function ID: 19059
 // Name: ConjureArchivePicker
-// Dependencies: [5, 7800, 10928, 18937, 1113, 4338, 18968, 2]
+// Dependencies: [5, 7804, 10938, 18950, 1113, 4340, 18981, 2]
 // Exports: describeConjureArchiveRejection, pickConjureArchive, sendConjureArchiveImport
 
-// Module 19045 (ConjureArchivePicker)
-import _modDef4338 from "module_4338" /* 4338 */;
-import FilePickerUtils from "FilePickerUtils" /* 10928 */;
-import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 18937 */;
-import conjureAttachmentRequests from "conjureAttachmentRequests" /* 18968 */;
+// Module 19058 (ConjureArchivePicker)
+import _modDef4340 from "module_4340" /* 4340 */;
+import FilePickerUtils from "FilePickerUtils" /* 10938 */;
+import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 18950 */;
+import conjureAttachmentRequests from "conjureAttachmentRequests" /* 18981 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7800 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7804 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4, c5, c6;
@@ -208,7 +208,7 @@ export function describeConjureArchiveRejection(bytes) {
     const intl = tmp(1113).intl;
     const formatToPlainString = intl.formatToPlainString;
     const obj2 = { size: formatConjureAttachmentLimit(tmpResult2.conjureAttachmentLimit(bytes.contentType)) };
-    const ThxcOX = _modDef4338.ThxcOX;
+    const ThxcOX = _modDef4340.ThxcOX;
     formatConjureAttachmentLimit = ConjureAttachmentTypes.formatConjureAttachmentLimit;
     ConjureAttachmentTypes;
     tmpResult2 = ConjureAttachmentTypes;

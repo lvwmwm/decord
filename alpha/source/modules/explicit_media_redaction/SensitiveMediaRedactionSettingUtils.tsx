@@ -1,10 +1,10 @@
-// Module ID: 8272
-// Function ID: 8273
+// Module ID: 8279
+// Function ID: 8280
 // Name: SensitiveMediaRedactionSettingUtils
 // Dependencies: [1197, 12, 2]
 // Exports: areSettingsEqual, getShouldObscureForSetting
 
-// Module 8272 (SensitiveMediaRedactionSettingUtils)
+// Module 8279 (SensitiveMediaRedactionSettingUtils)
 import _mod12 from "module_12" /* 12 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import size from "module_2" /* 2 */;

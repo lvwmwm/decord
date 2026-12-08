@@ -1,21 +1,21 @@
-// Module ID: 13812
-// Function ID: 13813
+// Module ID: 13822
+// Function ID: 13823
 // Name: ConjureProjectIcon
-// Dependencies: [19, 17, 21, 5186, 575, 11713, 5904, 1416, 11710, 5699, 671, 10799, 2]
+// Dependencies: [19, 17, 21, 5189, 575, 11722, 5907, 1416, 11719, 5702, 671, 10809, 2]
 // Exports: ConjureNewProjectIcon, default
 
-// Module 13812 (ConjureProjectIcon)
+// Module 13822 (ConjureProjectIcon)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import useToken from "useToken" /* 5699 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import MagicWandIcon2 from "MagicWandIcon" /* 10799 */;
-import useConjureProjectIcon from "useConjureProjectIcon" /* 11713 */;
+import useToken from "useToken" /* 5702 */;
+import FastImageDefault from "FastImage" /* 5907 */;
+import MagicWandIcon2 from "MagicWandIcon" /* 10809 */;
+import useConjureProjectIcon from "useConjureProjectIcon" /* 11722 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 const useConjureProjectIconDefault = useConjureProjectIcon;
@@ -63,7 +63,7 @@ export default function ConjureProjectIcon(project) {
     const obj5 = { applicationId: null, name: null, size: closure_7[project.size] };
     ({ application_id: obj2.applicationId, name: obj2.name } = project);
     tmp9 = hasOwnProperty;
-    tmp10 = hasOwnProperty(tmp2(11710), obj5);
+    tmp10 = hasOwnProperty(tmp2(11719), obj5);
   }
   items = [tmp10, ];
   const obj8 = { style: tmp5.border, pointerEvents: "none" };

@@ -1,18 +1,18 @@
-// Module ID: 7633
-// Function ID: 7634
+// Module ID: 7636
+// Function ID: 7637
 // Name: ConnectedAccountsActionCreators
-// Dependencies: [5, 7419, 1071, 3, 1287, 7550, 1258, 7634, 7551, 5860, 1266, 572, 2]
+// Dependencies: [5, 7422, 1071, 3, 1287, 7553, 1258, 7637, 7554, 5863, 1266, 572, 2]
 
-// Module 7633 (ConnectedAccountsActionCreators)
+// Module 7636 (ConnectedAccountsActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5860 */;
-import fetchConnectedAccounts from "fetchConnectedAccounts" /* 7550 */;
-import postConnectionCallback from "postConnectionCallback" /* 7551 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5863 */;
+import fetchConnectedAccounts from "fetchConnectedAccounts" /* 7553 */;
+import postConnectionCallback from "postConnectionCallback" /* 7554 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7419 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7422 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -294,11 +294,12 @@ let obj = {
     obj3 = HTTPUtils;
     return post(request);
   },
-  completeTwoWayLink(arg0, _location, arg2, body, arg4) {
+  completeTwoWayLink(arg0, _location, arg2, arg3, arg4) {
+    let closure_3;
     let closure_0 = arg0;
     let closure_1 = _location;
     let closure_2 = arg2;
-    _asyncToGenerator = body;
+    _asyncToGenerator = arg3;
     let closure_4 = arg4;
     return (async () => {
       let tmp6Result;

@@ -1,17 +1,17 @@
-// Module ID: 8646
-// Function ID: 8647
+// Module ID: 8654
+// Function ID: 8655
 // Name: ProfileCustomizationUtils
-// Dependencies: [19, 8640, 7787, 5098, 504, 5193, 1113, 2]
+// Dependencies: [19, 8648, 7791, 5101, 504, 5196, 1113, 2]
 // Exports: announcePendingAvatarChange, getProfilePreviewValue, resolveCollectiblesOverride, showRemoveAvatar, showRemoveBanner, useAvatarDecorationSettings, useAvatarsWithGuilds, useGuildMemberAndUserPendingNameplate, useGuildMemberOrUserPendingDisplayNameStyles, useProfileEffectSettings, useProfileFrameSettings, useUserAvatarDecoration, useUserProfileEffect, useUserProfileFrame
 
-// Module 8646 (ProfileCustomizationUtils)
+// Module 8654 (ProfileCustomizationUtils)
 import get_initialized from "get initialized" /* 504 */;
 import intl4 from "intl" /* 1113 */;
-import shared from "shared" /* 5193 */;
+import shared from "shared" /* 5196 */;
 import react from "react" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8640 */;
-import UserProfileStore from "UserProfileStore" /* 7787 */;
-import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8648 */;
+import UserProfileStore from "UserProfileStore" /* 7791 */;
+import GuildMemberStore from "GuildMemberStore" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

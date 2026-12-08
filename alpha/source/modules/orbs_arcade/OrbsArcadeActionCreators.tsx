@@ -1,18 +1,18 @@
-// Module ID: 17069
-// Function ID: 17070
+// Module ID: 17083
+// Function ID: 17084
 // Name: OrbsArcadeActionCreators
-// Dependencies: [5, 502, 17063, 1071, 1088, 559, 572, 1287, 17065, 5862, 17064, 2]
+// Dependencies: [5, 502, 17077, 1071, 1088, 559, 572, 1287, 17079, 5865, 17078, 2]
 // Exports: claimOrbsArcadeRewards, ensureOrbsArcadeEnrollment, fetchOrbsArcadeGamesIfStale, resetOrbsArcadeGame
 
-// Module 17069 (OrbsArcadeActionCreators)
+// Module 17083 (OrbsArcadeActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17064 */;
+import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17078 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17063 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17077 */;
 import Backoff from "Backoff" /* 559 */;
 import size from "module_2" /* 2 */;
 
@@ -22,6 +22,7 @@ function fetchOrbsArcadeGames() {
   return obj(...arguments);
 }
 let obj = function _fetchOrbsArcadeGames() {
+  let constants;
   let id;
   obj = _asyncToGenerator(async function(arg0, value) {
     let closure_2;

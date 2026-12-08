@@ -1,13 +1,13 @@
-// Module ID: 12167
-// Function ID: 12168
+// Module ID: 12177
+// Function ID: 12178
 // Name: ApplicationSubscriptionsHttpApi
-// Dependencies: [5, 1071, 1287, 572, 5862, 2]
+// Dependencies: [5, 1071, 1287, 572, 5865, 2]
 // Exports: fetchApplication, fetchEligibleApplicationSubscriptionGuilds, getApplicationSubscriptionGroupListingsForApplication, getEntitlementsForGuild, getSubscriptionGroupForSubscriptionPlan
 
-// Module 12167 (ApplicationSubscriptionsHttpApi)
+// Module 12177 (ApplicationSubscriptionsHttpApi)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import APIErrorDefault from "APIError" /* 5862 */;
+import APIErrorDefault from "APIError" /* 5865 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -61,6 +61,7 @@ obj = function _getSubscriptionGroupForSubscriptionPlan() {
   return obj(...arguments);
 };
 obj = function _fetchEligibleApplicationSubscriptionGuilds() {
+  let constants;
   obj = _asyncToGenerator(async (application_id, sku_id) => {
     let c3 = 0;
     let c2 = 0;

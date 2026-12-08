@@ -1,22 +1,22 @@
-// Module ID: 20771
-// Function ID: 20772
+// Module ID: 20784
+// Function ID: 20785
 // Name: GuildRoleSubscriptionGroupSetupModal
-// Dependencies: [32, 5, 19, 20730, 17248, 1071, 21, 17255, 17268, 5898, 1113, 1266, 5567, 20741, 20726, 20742, 2]
+// Dependencies: [32, 5, 19, 20743, 17262, 1071, 21, 17269, 17282, 5901, 1113, 1266, 5570, 20754, 20739, 20755, 2]
 
-// Module 20771 (GuildRoleSubscriptionGroupSetupModal)
+// Module 20784 (GuildRoleSubscriptionGroupSetupModal)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
-import ToastUtils from "ToastUtils" /* 5898 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17268 */;
-import RoleTierEditStore from "RoleTierEditStore" /* 20730 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5570 */;
+import ToastUtils from "ToastUtils" /* 5901 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17282 */;
+import RoleTierEditStore from "RoleTierEditStore" /* 20743 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17248 */;
+import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17262 */;
 import size from "module_2" /* 2 */;
 
-let c4, c6, constants, dependencyMap, importAll, state;
+let c4, c6, dependencyMap, importAll, state;
 
 let c9;
 let metroImportAll;
@@ -244,15 +244,15 @@ class GuildRoleSubscriptionGroupSetupModal {
     const tmp3 = merged;
     const tmp4 = dependencyMap;
     const tmp2 = _slicedToArray(editStateId.useState(), 2);
-    let obj2 = merged(17255);
+    let obj2 = merged(17269);
     _slicedToArray = obj2.useCreateSubscriptionGroupListing().createSubscriptionGroupListing;
-    let obj3 = merged(17255);
+    let obj3 = merged(17269);
     const updateSubscriptionsSettings = obj3.useUpdateSubscriptionsSettings();
     ({ updateSubscriptionsSettings: c5, error } = updateSubscriptionsSettings);
     [editStateId, closure_7] = editStateId.useState(editStateId);
     let obj4 = GuildRoleSubscriptionListingEditStateUtilsAll;
     const createOrUpdateListingFromEditState = obj4.useCreateOrUpdateListingFromEditState();
-    constants = createOrUpdateListingFromEditState.handleCreateOrUpdateFromEditState;
+    const constants = createOrUpdateListingFromEditState.handleCreateOrUpdateFromEditState;
     if (error == null) {
       error = createOrUpdateListingFromEditState.error;
     }
@@ -293,9 +293,9 @@ class GuildRoleSubscriptionGroupSetupModal {
       obj.trackWithMetadata(AnalyticEvents.GUILD_ROLE_SUBSCRIPTION_SETUP_MODAL_CLOSED, obj2);
     }, items1);
     let obj5 = { guildId, editStateId, groupListingId: null, children: memo(RoleSubscriptionSettingsDisabledContextProvider, obj6) };
-    const EditStateContextProvider = tmp3(20741).EditStateContextProvider;
+    const EditStateContextProvider = tmp3(20754).EditStateContextProvider;
     obj6 = { guildId, children: memo(tmp13, obj7) };
-    RoleSubscriptionSettingsDisabledContextProvider = tmp3(20726).RoleSubscriptionSettingsDisabledContextProvider;
+    RoleSubscriptionSettingsDisabledContextProvider = tmp3(20739).RoleSubscriptionSettingsDisabledContextProvider;
     obj7 = {
       modalKey: error,
       onDone: function handleCreateGroupAndTier() {
@@ -305,7 +305,7 @@ class GuildRoleSubscriptionGroupSetupModal {
       onClose: callback,
       stepScreenPropsMap: memo1
     };
-    tmp13 = guildId(20742);
+    tmp13 = guildId(20755);
     const merged1 = Object.assign(merged);
     return memo(EditStateContextProvider, obj5);
   }

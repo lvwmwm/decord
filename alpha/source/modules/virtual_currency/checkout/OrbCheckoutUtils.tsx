@@ -1,14 +1,14 @@
-// Module ID: 7702
-// Function ID: 7703
+// Module ID: 7706
+// Function ID: 7707
 // Name: OrbCheckoutUtils
-// Dependencies: [1071, 1073, 1113, 5863, 5983, 2]
+// Dependencies: [1071, 1073, 1113, 5866, 5986, 2]
 // Exports: getOrbCheckoutDisclaimerMessage, getOrbPriceFromPrices, resolveOrbCheckoutErrorMessage
 
-// Module 7702 (OrbCheckoutUtils)
+// Module 7706 (OrbCheckoutUtils)
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import intl6 from "intl" /* 1113 */;
-import BillingError from "BillingError" /* 5863 */;
-import payments_OrderActionCreators from "payments/OrderActionCreators" /* 5983 */;
+import BillingError from "BillingError" /* 5866 */;
+import payments_OrderActionCreators from "payments/OrderActionCreators" /* 5986 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -20,6 +20,7 @@ const EXTERNAL_PRODUCT_SKU_IDS = CollectiblesShopConstants.EXTERNAL_PRODUCT_SKU_
 const result = size.fileFinishedImporting("modules/virtual_currency/checkout/OrbCheckoutUtils.tsx");
 
 export function getOrbPriceFromPrices(prices, isPremiumResult) {
+  let constants;
   const tmp = isPremiumResult;
   if (tmp) {
     let tmp3;

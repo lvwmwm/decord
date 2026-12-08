@@ -1,18 +1,18 @@
-// Module ID: 19877
-// Function ID: 19878
+// Module ID: 19890
+// Function ID: 19891
 // Name: ActivityInviteSheetRow
-// Dependencies: [19, 17, 5035, 5057, 1389, 5819, 21, 5186, 575, 504, 5804, 10654, 6809, 1188, 9224, 5242, 1113, 1416, 2158, 5708, 6800, 10717, 2]
+// Dependencies: [19, 17, 5038, 5060, 1389, 5822, 21, 5189, 575, 504, 5807, 10664, 6812, 1188, 9232, 5245, 1113, 1416, 2158, 5711, 6803, 10727, 2]
 
-// Module 19877 (ActivityInviteSheetRow)
+// Module 19890 (ActivityInviteSheetRow)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import Constants from "Constants" /* 5819 */;
+import Constants from "Constants" /* 5822 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildStore from "GuildStore" /* 5057 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import GuildStore from "GuildStore" /* 5060 */;
 import UserStore from "UserStore" /* 1389 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

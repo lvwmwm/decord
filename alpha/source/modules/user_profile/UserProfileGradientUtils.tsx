@@ -1,15 +1,15 @@
-// Module ID: 8719
-// Function ID: 8720
+// Module ID: 8727
+// Function ID: 8728
 // Name: UserProfileGradientUtils
-// Dependencies: [32, 1071, 1089, 5184, 12, 5193, 671, 2]
+// Dependencies: [32, 1071, 1089, 5187, 12, 5196, 671, 2]
 // Exports: calculateGradientSplitColors, calculateOverlayedColor, getGradientPercentageColorInRgb, getProfileTheme, getUserProfileGradientContainerColors, getValueInColorGradientByPercentage
 
-// Module 8719 (UserProfileGradientUtils)
+// Module 8727 (UserProfileGradientUtils)
 import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1071 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import utils_ColorDefault from "utils/Color" /* 5184 */;
-import shared from "shared" /* 5193 */;
+import utils_ColorDefault from "utils/Color" /* 5187 */;
+import shared from "shared" /* 5196 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import module_12_mod from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
@@ -84,7 +84,7 @@ export function calculateOverlayedColor(secondaryColor, overlay) {
   let tmp10;
   let tmp8;
   let tmp9;
-  const f95080 = (item, index) => Math.floor(alpha * item + (1 - alpha) * items1[index]);
+  const f95196 = (item, index) => Math.floor(alpha * item + (1 - alpha) * items1[index]);
   const obj = utils_ColorUtils;
   const int2rgbArrayResult = obj.int2rgbArray(secondaryColor);
   if (null == overlay) {
@@ -100,8 +100,8 @@ export function calculateOverlayedColor(secondaryColor, overlay) {
       const items1 = [, , ];
       [arr2[0], arr2[1], arr2[2]] = int2rgbArrayResult;
       const alpha = parseStringResult.alpha;
-      [tmp8, tmp9, tmp10] = items.map(f95080);
-      _slicedToArray(items.map(f95080), 3);
+      [tmp8, tmp9, tmp10] = items.map(f95196);
+      _slicedToArray(items.map(f95196), 3);
       const _HermesInternal = HermesInternal;
       const tmpResult = utils_ColorUtils;
       return tmpResult.rgb2int("rgba(" + tmp8 + ", " + tmp9 + ", " + tmp10 + ")");

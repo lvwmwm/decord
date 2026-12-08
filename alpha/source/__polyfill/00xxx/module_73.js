@@ -8,9 +8,9 @@ import _mod76 from "module_76" /* 76 */;
 import UIManager from "UIManager" /* 74 */;
 
 const require = globalThis.__r;
-let constants;
 
 function getConstants() {
+  let constants;
   const tmp = c7;
   if (!tmp) {
     obj = require("UIManager");
@@ -21,6 +21,7 @@ function getConstants() {
 }
 function getViewManagerConfig(arg0) {
   function lazifyViewManagerConfig(arg0) {
+    let constants;
     let tmp = c7;
     if (!tmp) {
       const tmp3 = closure_3;
@@ -119,6 +120,7 @@ let obj = {
     const view = obj.createView(arg0, arg1, arg2, arg3);
   },
   getConstants() {
+    let constants;
     const tmp = c7;
     if (!tmp) {
       obj = require("UIManager");
@@ -169,6 +171,7 @@ if (!global.nativeCallSyncHook) {
     const _default = _mod76.default;
     if (!_default.includes(item)) {
       if (!closure_4[item]) {
+        let constants;
         const tmp4 = c7;
         if (!tmp4) {
           obj = require("UIManager");

@@ -1,10 +1,10 @@
-// Module ID: 8170
-// Function ID: 8171
+// Module ID: 8177
+// Function ID: 8178
 // Name: AppStoreAgeSignalActionCreators
 // Dependencies: [5, 1071, 1287, 2]
 // Exports: registerAgeSignalAttestKey, reinstateAppStoreConsent, requestAgeSignalChallenge, submitAgeSignal
 
-// Module 8170 (AppStoreAgeSignalActionCreators)
+// Module 8177 (AppStoreAgeSignalActionCreators)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -13,6 +13,7 @@ import size from "module_2" /* 2 */;
 let closure_6, closure_7, platform;
 
 let obj = function _reinstateAppStoreConsent() {
+  let constants;
   obj = _asyncToGenerator(async (arg0) => {
     let c1;
     let c2;
@@ -29,6 +30,7 @@ let obj = function _reinstateAppStoreConsent() {
   return obj(...arguments);
 };
 obj = function _requestAgeSignalChallenge() {
+  let constants;
   obj = _asyncToGenerator(async (platform, key_id) => {
     let c3 = 0;
     let c4 = 0;
@@ -107,6 +109,7 @@ obj = function _requestAgeSignalChallenge() {
   return obj(...arguments);
 };
 obj = function _registerAgeSignalAttestKey() {
+  let constants;
   obj = _asyncToGenerator(async (key_id, attestation) => {
     let closure_2;
     let c3 = 0;

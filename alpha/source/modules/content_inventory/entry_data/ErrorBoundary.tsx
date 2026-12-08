@@ -1,9 +1,9 @@
-// Module ID: 18443
-// Function ID: 18444
+// Module ID: 18457
+// Function ID: 18458
 // Name: entry_data/ErrorBoundary
 // Dependencies: [19, 2]
 
-// Module 18443 (entry_data/ErrorBoundary)
+// Module 18457 (entry_data/ErrorBoundary)
 import reactAll from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

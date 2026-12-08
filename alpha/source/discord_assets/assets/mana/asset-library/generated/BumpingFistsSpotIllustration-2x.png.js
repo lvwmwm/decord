@@ -1,8 +1,8 @@
-// Module ID: 15667
-// Function ID: 15668
+// Module ID: 15680
+// Function ID: 15681
 // Dependencies: [2]
 
-// Module 15667
+// Module 15680
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/BumpingFistsSpotIllustration-2x.png.js");

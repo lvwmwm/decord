@@ -1,14 +1,14 @@
-// Module ID: 19678
-// Function ID: 19679
+// Module ID: 19691
+// Function ID: 19692
 // Name: Pending
-// Dependencies: [19, 21, 9168, 19679, 19680, 19681, 5193, 5904, 2]
+// Dependencies: [19, 21, 9176, 19692, 19693, 19694, 5196, 5907, 2]
 // Exports: Pending, getPendingSource, usePendingSource
 
-// Module 19678 (Pending)
+// Module 19691 (Pending)
 import Fragment from "Fragment" /* 21 */;
-import shared from "shared" /* 5193 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import _mod9168 from "module_9168" /* 9168 */;
+import shared from "shared" /* 5196 */;
+import FastImageDefault from "FastImage" /* 5907 */;
+import _mod9176 from "module_9176" /* 9176 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -27,21 +27,21 @@ const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("design/components/Illustration/native/redesign/generated/Pending.tsx");
 
 export function getPendingSource(theme) {
-  const obj = _mod9168;
+  const obj = _mod9176;
   const obj2 = { dark, darker, light };
   return obj.getIllustrationSource(theme, obj2);
 }
 export function usePendingSource() {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9168;
+  const obj2 = _mod9176;
   const obj3 = { dark, darker, light };
   return obj2.getIllustrationSource(theme, obj3);
 }
 export function Pending(arg0) {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9168;
+  const obj2 = _mod9176;
   const obj3 = { dark, darker, light };
   const illustrationSource = obj2.getIllustrationSource(theme, obj3);
   FastImageDefault;

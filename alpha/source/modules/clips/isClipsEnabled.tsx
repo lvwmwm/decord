@@ -1,12 +1,12 @@
-// Module ID: 15441
-// Function ID: 15442
+// Module ID: 15454
+// Function ID: 15455
 // Name: isClipsEnabled
-// Dependencies: [2143, 15442, 504, 2]
+// Dependencies: [2143, 15455, 504, 2]
 // Exports: isClipsEnabled, useIsClipsEnabled
 
-// Module 15441 (isClipsEnabled)
+// Module 15454 (isClipsEnabled)
 import get_initialized from "get initialized" /* 504 */;
-import ClipsExperiment from "ClipsExperiment" /* 15442 */;
+import ClipsExperiment from "ClipsExperiment" /* 15455 */;
 import ClipsStore from "ClipsStore" /* 2143 */;
 import size from "module_2" /* 2 */;
 

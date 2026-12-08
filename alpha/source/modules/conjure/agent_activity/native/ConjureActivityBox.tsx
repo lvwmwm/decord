@@ -1,21 +1,21 @@
-// Module ID: 19165
-// Function ID: 19166
+// Module ID: 19178
+// Function ID: 19179
 // Name: ConjureActivityBox
-// Dependencies: [32, 19, 17, 1071, 21, 5186, 19128, 575, 19166, 19083, 10794, 1113, 4338, 19121, 19212, 5708, 18937, 8037, 19213, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5189, 19141, 575, 19179, 19096, 10804, 1113, 4340, 19134, 19225, 5711, 18950, 8043, 19226, 2]
 // Exports: default, stretchOf
 
-// Module 19165 (ConjureActivityBox)
+// Module 19178 (ConjureActivityBox)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import ConjureNativeStatusLineDefault from "ConjureNativeStatusLine" /* 19121 */;
-import conjureNativeChatLayout from "conjureNativeChatLayout" /* 19128 */;
-import ConjureSubagentMark from "ConjureSubagentMark" /* 19166 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import ConjureNativeStatusLineDefault from "ConjureNativeStatusLine" /* 19134 */;
+import conjureNativeChatLayout from "conjureNativeChatLayout" /* 19141 */;
+import ConjureSubagentMark from "ConjureSubagentMark" /* 19179 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -29,8 +29,8 @@ let obj4;
 let obj5;
 let tmp2;
 let tmp5;
-const WarningIcon2 = tmp2(8037);
-const ConjureNativeStepImagesDefault = tmp5(19213);
+const WarningIcon2 = tmp2(8043);
+const ConjureNativeStepImagesDefault = tmp5(19226);
 function TurnStatusLine(epoch) {
   let _undefined;
   let c3;
@@ -252,7 +252,7 @@ function TimelineRow(inGutter) {
   let obj = { line: obj2.describeNode(node), live: flag2, settled: tmp9, failed: "failed" === node.status, presentation: str2, crestColor, inGutter: flag, epoch, trailing: tmp4Result };
   let tmp8 = node;
   let tmp7 = ConjureNativeStatusLineDefault;
-  obj2 = node(19083);
+  obj2 = node(19096);
   str2 = "detail";
   tmp9 = !flag2 && "failed" !== node.status;
   if (flag2) {
@@ -261,8 +261,8 @@ function TimelineRow(inGutter) {
   tmp4Result = null;
   if (null != node.durationMs) {
     let obj3 = { variant: "body-xs/normal", color: "text-subtle", children: tmp8Result.describeDuration(node.durationMs) };
-    let Text = tmp8(5708).Text;
-    tmp8Result = tmp8(10794);
+    let Text = tmp8(5711).Text;
+    tmp8Result = tmp8(10804);
     tmp4Result = tmp4(Text, obj3);
   }
   const children = [tmp4(tmp7, obj), , ];

@@ -1,14 +1,14 @@
-// Module ID: 20605
-// Function ID: 20606
+// Module ID: 20618
+// Function ID: 20619
 // Name: BansEmpty
-// Dependencies: [19, 21, 9168, 20606, 20607, 20608, 5193, 5904, 2]
+// Dependencies: [19, 21, 9176, 20619, 20620, 20621, 5196, 5907, 2]
 // Exports: BansEmpty, getBansEmptySource, useBansEmptySource
 
-// Module 20605 (BansEmpty)
+// Module 20618 (BansEmpty)
 import Fragment from "Fragment" /* 21 */;
-import shared from "shared" /* 5193 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import _mod9168 from "module_9168" /* 9168 */;
+import shared from "shared" /* 5196 */;
+import FastImageDefault from "FastImage" /* 5907 */;
+import _mod9176 from "module_9176" /* 9176 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -27,21 +27,21 @@ const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("design/components/Illustration/native/redesign/generated/BansEmpty.tsx");
 
 export function getBansEmptySource(theme) {
-  const obj = _mod9168;
+  const obj = _mod9176;
   const obj2 = { dark, darker, light };
   return obj.getIllustrationSource(theme, obj2);
 }
 export function useBansEmptySource() {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9168;
+  const obj2 = _mod9176;
   const obj3 = { dark, darker, light };
   return obj2.getIllustrationSource(theme, obj3);
 }
 export function BansEmpty(arg0) {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9168;
+  const obj2 = _mod9176;
   const obj3 = { dark, darker, light };
   const illustrationSource = obj2.getIllustrationSource(theme, obj3);
   FastImageDefault;

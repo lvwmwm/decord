@@ -1,41 +1,69 @@
-// Module ID: 13903
-// Function ID: 13904
+// Module ID: 10060
+// Function ID: 10061
 // Name: PremiumPerkGates
-// Dependencies: [1391, 6518, 5867, 13904, 1402, 2113, 1395, 2]
-// Exports: canEditDiscriminator, canInstallPremiumApplications, canRedeemPremiumPerks, canStreamQuality, canUploadLargeFiles, canUseAnimatedAvatar, canUseAnimatedEmojis, canUseBadges, canUseClientThemes, canUseCollectibles, canUseCustomBackgrounds, canUseCustomCallSounds, canUseCustomStickersEverywhere, canUseEmojisEverywhere, canUseHighVideoUploadQuality, canUseIncreasedGuildCap, canUseIncreasedMessageLength, canUseMonthlyOrbs, canUseMoreQuestOrbs, canUsePremiumAppIcons, canUsePremiumGuildMemberProfile, canUsePremiumProfileCustomization, canUseQuestOrbMultiplier, canUseShopDiscounts, canUseSoundboardEverywhere, canUseTenureBadge, getMaxFileSizeForPremiumType, hasBoostDiscount, hasFreeBoosts
+// Dependencies: [1389, 1391, 9928, 6521, 5870, 10061, 1402, 2113, 1395, 2]
+// Exports: canEditDiscriminator, canInstallPremiumApplications, canRedeemPremiumPerks, canStreamQuality, canUploadLargeFiles, canUseAnimatedAvatar, canUseAnimatedEmojis, canUseBadges, canUseClientThemes, canUseCollectibles, canUseCustomBackgrounds, canUseCustomCallSounds, canUseCustomStickersEverywhere, canUseEmojisEverywhere, canUseHighVideoUploadQuality, canUseIncreasedGroupDMSizeLimit, canUseIncreasedGuildCap, canUseIncreasedMessageLength, canUseMonthlyOrbs, canUseMoreQuestOrbs, canUsePremiumAppIcons, canUsePremiumGuildMemberProfile, canUsePremiumProfileCustomization, canUseQuestOrbMultiplier, canUseShopDiscounts, canUseSoundboardEverywhere, canUseTenureBadge, getMaxFileSizeForPremiumType, hasBoostDiscount, hasFreeBoosts, isEclairRaisedForViewer
 
-// Module 13903 (PremiumPerkGates)
+// Module 10060 (PremiumPerkGates)
 import PerksStateUtils from "PerksStateUtils" /* 1395 */;
 import user2 from "user" /* 1402 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
-import FileSizeUtils from "FileSizeUtils" /* 5867 */;
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6518 */;
-import ProductCatalog from "ProductCatalog" /* 13904 */;
+import FileSizeUtils from "FileSizeUtils" /* 5870 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6521 */;
+import EclairExperiment from "EclairExperiment" /* 9928 */;
+import ProductCatalog from "ProductCatalog" /* 10061 */;
+import UserStore from "UserStore" /* 1389 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;
 
-let c2;
 let c3;
-({ PremiumTypes: c2, PremiumUserLimits: c3 } = PremiumConstants);
+let closure_4;
+let hasOwnProperty;
+({ MAX_ECLAIR_SIZE: c3, PremiumTypes: closure_4, PremiumUserLimits: hasOwnProperty } = PremiumConstants);
 const StreamQuality = { MID: "mid", HIGH: "high" };
 const result = size.fileFinishedImporting("modules/premium/perks_state/PremiumPerkGates.tsx");
 
 export { StreamQuality };
+export function isEclairRaisedForViewer(PremiumUpsellAlert) {
+  const currentUser = UserStore.getCurrentUser();
+  let premiumType;
+  if (currentUser != null) {
+    premiumType = currentUser.premiumType;
+  }
+  let isEclairEnabled = premiumType !== React3.TIER_2;
+  if (isEclairEnabled) {
+    const obj = EclairExperiment;
+    isEclairEnabled = obj.getIsEclairEnabled(PremiumUpsellAlert);
+  }
+  return isEclairEnabled;
+}
 export function getMaxFileSizeForPremiumType(TIER_2, arg1) {
   let fileSize;
   let obj = arg1;
   if (arg1 === undefined) {
-    obj = { useSpace: true };
+    obj = {};
   }
-  if (TIER_2 === React2.TIER_2) {
+  let useSpace = obj.useSpace;
+  if (useSpace === undefined) {
+    useSpace = true;
+  }
+  let flag2 = obj.isEclairUploadLimitRaised;
+  if (flag2 === undefined) {
+    flag2 = false;
+  }
+  if (TIER_2 === React3.TIER_2) {
     const obj2 = NitroFileUploadExperiments;
     fileSize = obj2.getNitroFileUploadLimitBytes({ location: "getMaxFileSizeForPremiumType" });
   } else {
-    fileSize = _false[TIER_2].fileSize;
+    if (TIER_2 === tmp.TIER_0) {
+      if (flag2) {
+        fileSize = _false;
+      }
+    }
+    fileSize = hasOwnProperty[TIER_2].fileSize;
   }
   const obj3 = FileSizeUtils;
-  const obj4 = { useKibibytes: true, useSpace: obj.useSpace };
-  return obj3.formatSize(fileSize / 1024, obj4);
+  return obj3.formatSize(fileSize / 1024, { useKibibytes: true, useSpace });
 }
 export function canUseAnimatedEmojis(currentUser) {
   const obj = ProductCatalog;
@@ -91,7 +119,7 @@ export function canUseIncreasedGuildCap(currentUser) {
 }
 export function canRedeemPremiumPerks(currentUser) {
   const obj = PremiumTypeUtils;
-  return obj.isPremiumExactly(currentUser, React2.TIER_2);
+  return obj.isPremiumExactly(currentUser, React3.TIER_2);
 }
 export function canUsePremiumProfileCustomization(isPremiumWithFractionalPremiumOnly) {
   const obj = ProductCatalog;
@@ -118,7 +146,7 @@ export function canStreamQuality(MID, currentUser) {
     if (currentUser != null) {
       premiumType = currentUser.premiumType;
     }
-    let isPremiumAtLeastResult = isPremiumAtLeast(premiumType, React2.TIER_2);
+    let isPremiumAtLeastResult = isPremiumAtLeast(premiumType, React3.TIER_2);
     if (!isPremiumAtLeastResult) {
       let hasFreePremiumResult;
       if (currentUser != null) {
@@ -138,7 +166,7 @@ export function canStreamQuality(MID, currentUser) {
     if (currentUser != null) {
       premiumType1 = currentUser.premiumType;
     }
-    isPremiumAtLeast2Result = isPremiumAtLeast2(premiumType1, React2.TIER_1);
+    isPremiumAtLeast2Result = isPremiumAtLeast2(premiumType1, React3.TIER_1);
     if (!isPremiumAtLeast2Result) {
       let hasFreePremiumResult1;
       if (currentUser != null) {
@@ -157,7 +185,7 @@ export function canUseQuestOrbMultiplier(isFractionalPremiumWithNoStandardSub) {
   let isPremiumExactlyResult = null != isFractionalPremiumWithNoStandardSub && !isFractionalPremiumWithNoStandardSub.isFractionalPremiumWithNoStandardSub();
   if (isPremiumExactlyResult) {
     const obj = PremiumTypeUtils;
-    isPremiumExactlyResult = obj.isPremiumExactly(isFractionalPremiumWithNoStandardSub, React2.TIER_2);
+    isPremiumExactlyResult = obj.isPremiumExactly(isFractionalPremiumWithNoStandardSub, React3.TIER_2);
   }
   return isPremiumExactlyResult;
 }
@@ -180,6 +208,15 @@ export function canUseCollectibles(user) {
 export function canUseTenureBadge(currentUser) {
   const obj = ProductCatalog;
   return obj.canUserUse(user2.Perk.PREMIUM_TENURE_BADGE, currentUser);
+}
+export function canUseIncreasedGroupDMSizeLimit(currentUser) {
+  let perks;
+  const hasPerk = PerksStateUtils.hasPerk;
+  PerksStateUtils;
+  if (currentUser != null) {
+    perks = currentUser.perks;
+  }
+  return hasPerk(perks, user2.Perk.INCREASED_GROUP_DM_SIZE_LIMIT);
 }
 export function canUseMonthlyOrbs(stateFromStores) {
   let perks;
@@ -216,7 +253,7 @@ export function canUseMoreQuestOrbs(perks) {
     let isPremiumExactlyResult = null != perks && !perks.isFractionalPremiumWithNoStandardSub();
     if (isPremiumExactlyResult) {
       const tmpResult = PremiumTypeUtils;
-      isPremiumExactlyResult = tmpResult.isPremiumExactly(perks, React2.TIER_2);
+      isPremiumExactlyResult = tmpResult.isPremiumExactly(perks, React3.TIER_2);
     }
     hasPerkResult = isPremiumExactlyResult;
   }

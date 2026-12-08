@@ -1,16 +1,16 @@
-// Module ID: 14669
-// Function ID: 14670
+// Module ID: 14678
+// Function ID: 14679
 // Name: MediaViewerOverlayButtonFavoriteGIF
-// Dependencies: [19, 21, 11110, 11104, 5899, 1113, 11121, 11106, 1234, 8844, 8946, 9816, 575, 9814, 2]
+// Dependencies: [19, 21, 11120, 11114, 5902, 1113, 11131, 11116, 1234, 8852, 8954, 9822, 575, 9820, 2]
 
-// Module 14669 (MediaViewerOverlayButtonFavoriteGIF)
+// Module 14678 (MediaViewerOverlayButtonFavoriteGIF)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1113 */;
 import frecency_user_settings from "frecency_user_settings" /* 1234 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5899 */;
-import GIFPickerActionCreators from "GIFPickerActionCreators" /* 11104 */;
-import GIFPickerUtils from "GIFPickerUtils" /* 11106 */;
-import GifIcon from "GifIcon" /* 11121 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5902 */;
+import GIFPickerActionCreators from "GIFPickerActionCreators" /* 11114 */;
+import GIFPickerUtils from "GIFPickerUtils" /* 11116 */;
+import GifIcon from "GifIcon" /* 11131 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 

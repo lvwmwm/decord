@@ -1,10 +1,10 @@
-// Module ID: 16489
-// Function ID: 16490
+// Module ID: 16502
+// Function ID: 16503
 // Name: UserProfileEditorV2WishlistPage
 // Dependencies: [2]
 // Exports: default
 
-// Module 16489 (UserProfileEditorV2WishlistPage)
+// Module 16502 (UserProfileEditorV2WishlistPage)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/profiles/native/profile_editor_v2/UserProfileEditorV2WishlistPage.tsx");

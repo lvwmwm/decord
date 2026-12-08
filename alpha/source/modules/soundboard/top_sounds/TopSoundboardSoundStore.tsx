@@ -1,9 +1,9 @@
-// Module ID: 15869
-// Function ID: 15870
+// Module ID: 15882
+// Function ID: 15883
 // Name: TopSoundboardSoundStore
 // Dependencies: [504, 572, 2]
 
-// Module 15869 (TopSoundboardSoundStore)
+// Module 15882 (TopSoundboardSoundStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

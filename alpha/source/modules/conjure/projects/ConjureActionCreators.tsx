@@ -1,30 +1,30 @@
-// Module ID: 7756
-// Function ID: 7757
+// Module ID: 7760
+// Function ID: 7761
 // Name: ConjureActionCreators
-// Dependencies: [109, 5, 5057, 5379, 1389, 7757, 5370, 1071, 6047, 4, 572, 1287, 7758, 5402, 7760, 559, 7761, 7762, 7764, 7782, 7768, 5383, 5371, 7611, 7783, 7786, 1083, 7797, 2]
+// Dependencies: [109, 5, 5060, 5382, 1389, 7761, 5373, 1071, 6050, 4, 572, 1287, 7762, 5405, 7764, 559, 7765, 7766, 7768, 7786, 7772, 5386, 5374, 7614, 7787, 7790, 1083, 7801, 2]
 // Exports: applyPublishedPreview, applyRemixPreview, approveConjureBotPermissions, clearGlobalChatProject, createProject, createRemix, deleteProjectInBackground, fetchApplicationChannels, fetchMissingConjureProjectNow, fetchProjectLimit, installConjureProjectForCollaborator, isConjureProjectReadDone, isConjureProjectUnavailable, listGuildProjects, loadMissingConjureProjects, makeConjureProjectPersonal, prefetchProject, refetchProjectsAfterReconnect, refreshPreviewApplication, selectGlobalChatProject, setConjureProjectServer, setSelectedProjectForGuild, takePrefetchedRead
 
-// Module 7756 (ConjureActionCreators)
+// Module 7760 (ConjureActionCreators)
 import logger_Logger from "logger/Logger" /* 4 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5383 */;
-import ReadStateConstants from "ReadStateConstants" /* 6047 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7761 */;
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7762 */;
-import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7764 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7768 */;
-import createProxyTicket from "createProxyTicket" /* 7782 */;
-import conjureAppInServer from "conjureAppInServer" /* 7786 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5386 */;
+import ReadStateConstants from "ReadStateConstants" /* 6050 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7765 */;
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7766 */;
+import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7768 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7772 */;
+import createProxyTicket from "createProxyTicket" /* 7786 */;
+import conjureAppInServer from "conjureAppInServer" /* 7790 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import ReadStateStore from "ReadStateStore" /* 5379 */;
+import GuildStore from "GuildStore" /* 5060 */;
+import ReadStateStore from "ReadStateStore" /* 5382 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7757 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
+import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7761 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5373 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -34,6 +34,7 @@ function listMyProjects() {
   return obj(...arguments);
 }
 let obj = function _listMyProjects() {
+  let constants;
   let ownedProjectsFetchState;
   obj = _asyncToGenerator(async (arg0, value) => {
     function forgetMissingProjects() {
@@ -121,6 +122,7 @@ let obj = function _listMyProjects() {
   return obj(...arguments);
 };
 obj = function _listGuildProjects() {
+  let constants;
   let guildProjectsFetchState;
   obj = _asyncToGenerator(async (guildId) => {
     let c4 = 0;
@@ -213,6 +215,7 @@ function markParticipatingProjects(arr) {
   }
 }
 obj = function _forgetMissingProjects() {
+  let constants;
   let missingProjectsCheckedUserId;
   obj = _asyncToGenerator(async (arg0, value) => {
     if (c7 === 2) {
@@ -641,6 +644,7 @@ obj = function _drainMissingProjects() {
   return obj(...arguments);
 };
 obj = function _requestProjectLimit() {
+  let constants;
   obj = _asyncToGenerator(async (arg0, value) => {
     let currentUser;
     let closure_0 = arg0;
@@ -893,6 +897,7 @@ function postProject() {
   return obj(...arguments);
 }
 obj = function _postProject() {
+  let constants;
   obj = _asyncToGenerator(async (arg0) => {
     let flags = arg0;
     let c6 = 0;

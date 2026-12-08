@@ -1,10 +1,10 @@
-// Module ID: 12447
-// Function ID: 12448
+// Module ID: 12457
+// Function ID: 12458
 // Name: MediaChannelActionCreators
-// Dependencies: [5, 1071, 572, 1287, 5861, 2]
+// Dependencies: [5, 1071, 572, 1287, 5864, 2]
 // Exports: dismissMediaPostSharePrompt, fetchMediaPostEmbed, unfurlEmbedUrl
 
-// Module 12447 (MediaChannelActionCreators)
+// Module 12457 (MediaChannelActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
@@ -95,6 +95,7 @@ let obj = function _fetchMediaPostEmbed() {
   return obj(...arguments);
 };
 obj = function _unfurlEmbedUrl() {
+  let constants;
   obj = _asyncToGenerator(async (urls) => {
     let c5 = 0;
     let c6 = 0;

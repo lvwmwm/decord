@@ -1,14 +1,14 @@
-// Module ID: 11178
-// Function ID: 11179
+// Module ID: 11188
+// Function ID: 11189
 // Name: TimestampSuggestionUtils
-// Dependencies: [32, 2195, 2174, 11179, 1113, 11180, 2]
+// Dependencies: [32, 2195, 2174, 11189, 1113, 11190, 2]
 // Exports: preloadTimestampParser, queryTimestampSuggestions
 
-// Module 11178 (TimestampSuggestionUtils)
+// Module 11188 (TimestampSuggestionUtils)
 import intl6 from "intl" /* 1113 */;
 import _modDef2174 from "module_2174" /* 2174 */;
-import TimeParsingUtils from "TimeParsingUtils" /* 11179 */;
-import en from "en" /* 11180 */;
+import TimeParsingUtils from "TimeParsingUtils" /* 11189 */;
+import en from "en" /* 11190 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import LocaleStore from "LocaleStore" /* 2195 */;
 import size from "module_2" /* 2 */;

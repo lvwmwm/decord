@@ -1,16 +1,16 @@
-// Module ID: 20315
-// Function ID: 20316
+// Module ID: 20328
+// Function ID: 20329
 // Name: PromotionsManager
-// Dependencies: [2195, 2184, 9559, 1082, 7563, 9622, 2178, 2]
+// Dependencies: [2195, 2184, 9567, 1082, 7566, 9630, 2178, 2]
 
-// Module 20315 (PromotionsManager)
+// Module 20328 (PromotionsManager)
 import Constants from "Constants" /* 1082 */;
 import EntitlementTypes from "EntitlementTypes" /* 2178 */;
-import PromotionsActionCreators from "PromotionsActionCreators" /* 9622 */;
+import PromotionsActionCreators from "PromotionsActionCreators" /* 9630 */;
 import LocaleStore from "LocaleStore" /* 2195 */;
 import SubscriptionStore from "SubscriptionStore" /* 2184 */;
-import PromotionsStore from "PromotionsStore" /* 9559 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
+import PromotionsStore from "PromotionsStore" /* 9567 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
 import size from "module_2" /* 2 */;
 
 let map;
@@ -64,6 +64,7 @@ class PromotionsManager extends AutomaticLifecycleManager {
     const result = obj.maybeFetchActivePromotions();
   }
   onSubscriptionStateChanged() {
+    let constants;
     const subscriptions = SubscriptionStore.getSubscriptions(false);
     let str = "";
     if (null != subscriptions) {

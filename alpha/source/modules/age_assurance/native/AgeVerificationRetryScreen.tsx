@@ -1,23 +1,25 @@
-// Module ID: 12462
-// Function ID: 12463
+// Module ID: 12472
+// Function ID: 12473
 // Name: AgeVerificationRetryScreen
-// Dependencies: [5, 19, 17, 1071, 21, 5186, 575, 8030, 5844, 1113, 1381, 7986, 5708, 6891, 6800, 7975, 2194, 2]
+// Dependencies: [5, 19, 17, 1071, 21, 5189, 575, 8034, 5847, 1113, 1381, 7990, 5711, 8046, 6894, 6803, 7979, 2194, 2]
 // Exports: default
 
-// Module 12462 (AgeVerificationRetryScreen)
+// Module 12472 (AgeVerificationRetryScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5844 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7975 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5847 */;
+import TableRow from "TableRow" /* 6803 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7979 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
-let c0, c1;
+const require = globalThis.__r;
+let c0, importDefault;
 
 let c10;
 let c9;
@@ -42,6 +44,8 @@ let result = size.fileFinishedImporting("modules/age_assurance/native/AgeVerific
 
 export default function GetStartedScreen(modalSessionId) {
   let WHITE;
+  let c1;
+  let disabled;
   let initiateAgeVerification;
   let intl4;
   let items1;
@@ -51,35 +55,34 @@ export default function GetStartedScreen(modalSessionId) {
   let loading;
   let obj11;
   modalSessionId = modalSessionId.modalSessionId;
+  importDefault = undefined;
   initiateAgeVerification = undefined;
-  let stringResult2;
   const onClose = modalSessionId.onClose;
   const tmp = closure_12();
   const tmp2 = modalSessionId;
-  const tmp3 = stringResult2;
-  let obj = modalSessionId(stringResult2[7]);
-  let obj2 = { onComplete: onClose, entryPoint: modalSessionId(stringResult2[8]).AgeVerificationModalEntryPoint.RETRY_MODAL };
+  const tmp3 = initiateAgeVerification;
+  let obj = modalSessionId(initiateAgeVerification[7]);
+  let obj2 = { onComplete: onClose, entryPoint: modalSessionId(initiateAgeVerification[8]).AgeVerificationModalEntryPoint.RETRY_MODAL };
   const initiateAgeVerification1 = obj.useInitiateAgeVerification(obj2);
-  ({ loading, initiateAgeVerification } = initiateAgeVerification1);
-  let intl = modalSessionId(stringResult2[9]).intl;
-  const stringResult = intl.string(modalSessionId(stringResult2[9]).t.JSdbBe);
-  const intl2 = modalSessionId(stringResult2[9]).intl;
-  const stringResult1 = intl2.string(modalSessionId(stringResult2[9]).t.JNK1ue);
-  const intl3 = modalSessionId(stringResult2[9]).intl;
-  stringResult2 = intl3.string(modalSessionId(stringResult2[9]).t.mFvt9M);
+  ({ loading, rateLimited: c1, initiateAgeVerification } = initiateAgeVerification1);
+  let intl = modalSessionId(initiateAgeVerification[9]).intl;
+  const stringResult = intl.string(modalSessionId(initiateAgeVerification[9]).t.JSdbBe);
+  const intl2 = modalSessionId(initiateAgeVerification[9]).intl;
+  const stringResult1 = intl2.string(modalSessionId(initiateAgeVerification[9]).t.JNK1ue);
+  const intl3 = modalSessionId(initiateAgeVerification[9]).intl;
+  const stringResult2 = intl3.string(modalSessionId(initiateAgeVerification[9]).t.mFvt9M);
   let items = [initiateAgeVerification, modalSessionId, stringResult2];
   const memo = react.useMemo(() => {
     let intl;
     let obj = {
       title: stringResult2,
-      description: intl.string(modalSessionId(stringResult2[9]).t.ecdUKD),
+      description: intl.string(modalSessionId(initiateAgeVerification[9]).t.ecdUKD),
       onPress() {
         return closure_0(...arguments);
       }
     };
-    intl = modalSessionId(stringResult2[9]).intl;
-    let closure_0 = _asyncToGenerator(async (arg0, value) => {
-      let v1;
+    intl = modalSessionId(initiateAgeVerification[9]).intl;
+    let closure_0 = stringResult2(function*(arg0, value) {
       if (c0 === 2) {
         c0 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
@@ -104,12 +107,12 @@ export default function GetStartedScreen(modalSessionId) {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              const trackAgeVerificationModalClicked = v3(stringResult2[8]).trackAgeVerificationModalClicked;
-              const tmp10 = v3(stringResult2[8]);
-              const result = trackAgeVerificationModalClicked(c0, v3(stringResult2[8]).AgeVerificationModalVersion.RETRY, v3(stringResult2[8]).AgeVerificationModalCta.GET_STARTED);
+              const trackAgeVerificationModalClicked = v3(initiateAgeVerification[8]).trackAgeVerificationModalClicked;
+              const tmp10 = v3(initiateAgeVerification[8]);
+              const result = trackAgeVerificationModalClicked(c0, v3(initiateAgeVerification[8]).AgeVerificationModalVersion.RETRY, v3(initiateAgeVerification[8]).AgeVerificationModalCta.GET_STARTED);
               c1 = 1;
               c0 = 1;
-              const obj4 = { value: c1(), done: false };
+              const obj4 = { value: closure_1_2(), done: false };
               return obj4;
             }
           } else if (arg0 === 1) {
@@ -140,7 +143,7 @@ export default function GetStartedScreen(modalSessionId) {
     const tmp11 = closure_5;
     const tmp2Result = tmp2(tmp3[10]);
     if (tmp2Result.isAndroid()) {
-      WHITE = initiateAgeVerification(tmp3[6]).unsafe_rawColors.WHITE;
+      WHITE = require("native").unsafe_rawColors.WHITE;
     }
     loading = tmp10(tmp11, obj3);
   }
@@ -153,7 +156,7 @@ export default function GetStartedScreen(modalSessionId) {
   items2[1] = closure_9(tmp2(tmp3[12]).Text, obj7);
   const obj8 = { variant: "heading-sm/medium", color: "text-strong", style: tmp.centerText, children: stringResult1 };
   items2[2] = closure_9(tmp2(tmp3[12]).Text, obj8);
-  items3 = [tmp8(closure_7, obj6), , ];
+  items3 = [tmp8(closure_7, obj6), closure_9(require("AgeVerificationRateLimitNotice"), {}), , ];
   const obj9 = {
     hasIcons: false,
     children: memo.map((item, index) => {
@@ -161,11 +164,12 @@ export default function GetStartedScreen(modalSessionId) {
       let onPress;
       let title;
       ({ title, description, onPress } = item);
-      return closure_1_9(modalSessionId(stringResult2[14]).TableRow, { arrow: true, label, subLabel, onPress }, index);
+      const obj = { arrow: true, label: title, subLabel: description, onPress, disabled };
+      return React4(TableRow.TableRow, obj, index);
     })
   };
-  const TableRowGroup = tmp2(tmp3[13]).TableRowGroup;
-  items3[1] = closure_9(TableRowGroup, obj9);
+  const TableRowGroup = tmp2(tmp3[14]).TableRowGroup;
+  items3[2] = closure_9(TableRowGroup, obj9);
   const obj10 = { variant: "body-xs/medium", color: "text-muted", style: items4, children: intl4.format(tmp2(tmp3[9]).t["L+FgkZ"], obj11) };
   items4 = [, ];
   ({ centerText: arr6[0], helpLink: arr6[1] } = tmp);
@@ -182,7 +186,7 @@ export default function GetStartedScreen(modalSessionId) {
       const result = trackAgeVerificationModalClicked(modalSessionId, AgeVerificationAnalyticsUtils.AgeVerificationModalVersion.RETRY, AgeVerificationAnalyticsUtils.AgeVerificationModalCta.LEARN_MORE);
     }
   };
-  items3[2] = closure_9(Text, obj10);
+  items3[3] = closure_9(Text, obj10);
   items1[1] = closure_10(closure_6, obj5);
   return closure_10(tmp9, obj4);
 };

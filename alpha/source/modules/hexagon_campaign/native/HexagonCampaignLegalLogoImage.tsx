@@ -1,27 +1,27 @@
-// Module ID: 17049
-// Function ID: 17050
+// Module ID: 17063
+// Function ID: 17064
 // Name: HexagonCampaignLegalLogoImage
-// Dependencies: [19, 21, 17050, 17051, 5904, 6900, 2]
+// Dependencies: [19, 21, 17064, 17065, 5907, 6903, 2]
 // Exports: HexagonCampaignLegalLogoImage
 
-// Module 17049 (HexagonCampaignLegalLogoImage)
+// Module 17063 (HexagonCampaignLegalLogoImage)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import react_native from "react-native" /* 6900 */;
-import _modDef17050 from "module_17050" /* 17050 */;
-import _modDef17051 from "module_17051" /* 17051 */;
+import FastImageDefault from "FastImage" /* 5907 */;
+import react_native from "react-native" /* 6903 */;
+import _modDef17064 from "module_17064" /* 17064 */;
+import _modDef17065 from "module_17065" /* 17065 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef17050 };
+let obj2 = { uri: _modDef17064 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef17050 };
-({ uri: _modDef17050 });
-obj[3] = { uri: _modDef17051 };
+obj[2] = { uri: _modDef17064 };
+({ uri: _modDef17064 });
+obj[3] = { uri: _modDef17065 };
 let closure_5 = { width: 32, height: 32 };
-({ uri: _modDef17051 });
+({ uri: _modDef17065 });
 const result = size.fileFinishedImporting("modules/hexagon_campaign/native/HexagonCampaignLegalLogoImage.tsx");
 
 export function HexagonCampaignLegalLogoImage(arg0) {

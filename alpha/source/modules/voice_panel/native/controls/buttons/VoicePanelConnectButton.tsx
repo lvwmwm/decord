@@ -1,23 +1,23 @@
-// Module ID: 20024
-// Function ID: 20025
+// Module ID: 20037
+// Function ID: 20038
 // Name: VoicePanelConnectButton
-// Dependencies: [19, 5035, 21, 5186, 575, 11584, 19940, 504, 1113, 5850, 5879, 7939, 6020, 5630, 20025, 20028, 20029, 15032, 20023, 5708, 2]
+// Dependencies: [19, 5038, 21, 5189, 575, 11593, 19953, 504, 1113, 5853, 5882, 7943, 6023, 5633, 20038, 20041, 20042, 15045, 20036, 5711, 2]
 // Exports: default
 
-// Module 20024 (VoicePanelConnectButton)
+// Module 20037 (VoicePanelConnectButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useAlertStore from "useAlertStore" /* 5630 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6020 */;
-import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7939 */;
-import VoicePanelSpoilerAlert from "VoicePanelSpoilerAlert" /* 15032 */;
-import VoicePanelNoJoinPermissionsAlert from "VoicePanelNoJoinPermissionsAlert" /* 20025 */;
-import VoicePanelMaxCapacityAlert from "VoicePanelMaxCapacityAlert" /* 20028 */;
-import VoicePanelNsfwAlert from "VoicePanelNsfwAlert" /* 20029 */;
+import useAlertStore from "useAlertStore" /* 5633 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6023 */;
+import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7943 */;
+import VoicePanelSpoilerAlert from "VoicePanelSpoilerAlert" /* 15045 */;
+import VoicePanelNoJoinPermissionsAlert from "VoicePanelNoJoinPermissionsAlert" /* 20038 */;
+import VoicePanelMaxCapacityAlert from "VoicePanelMaxCapacityAlert" /* 20041 */;
+import VoicePanelNsfwAlert from "VoicePanelNsfwAlert" /* 20042 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import createStyles from "createStyles" /* 5186 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

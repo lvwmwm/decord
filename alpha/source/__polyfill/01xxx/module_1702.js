@@ -14,6 +14,7 @@ let tmp;
 const DefaultStaticFeatureFlags = tmp(1704);
 class JSReanimated {
   constructor() {
+    let constants;
     const self = this;
     let tmp = _classCallCheck(this, JSReanimated);
     this.nextSensorId = 0;

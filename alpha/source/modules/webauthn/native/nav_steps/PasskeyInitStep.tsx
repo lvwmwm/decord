@@ -1,20 +1,20 @@
-// Module ID: 16698
-// Function ID: 16699
+// Module ID: 16711
+// Function ID: 16712
 // Name: PasskeyInitStep
-// Dependencies: [5, 32, 19, 17, 16600, 1071, 21, 5186, 575, 504, 16699, 5708, 1113, 6038, 8039, 5924, 16691, 5615, 1188, 16703, 5617, 16704, 2124, 9990, 6891, 6800, 16705, 1505, 5871, 7275, 7855, 8183, 2]
+// Dependencies: [5, 32, 19, 17, 16613, 1071, 21, 5189, 575, 504, 16712, 5711, 1113, 6041, 8045, 5927, 16704, 5618, 1188, 16716, 5620, 16717, 2124, 9996, 6894, 6803, 16718, 1505, 5874, 7278, 7859, 8190, 2]
 // Exports: default
 
-// Module 16698 (PasskeyInitStep)
+// Module 16711 (PasskeyInitStep)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import WebAuthnActionCreators from "WebAuthnActionCreators" /* 5871 */;
+import WebAuthnActionCreators from "WebAuthnActionCreators" /* 5874 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import WebAuthnStore from "WebAuthnStore" /* 16600 */;
+import WebAuthnStore from "WebAuthnStore" /* 16613 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let c1, c4, closure_2, deleting, dependencyMap, setDeleting;
@@ -53,9 +53,9 @@ function CredentialList(navigation) {
     let tmp7 = View;
     let obj2 = { style: tmp3.upsellContainer, children: items1 };
     let tmp8 = closure_9;
-    items1 = [closure_9(tmp(16699).PasskeysSpotIllustration, { scale: 0.6 }), ];
+    items1 = [closure_9(tmp(16712).PasskeysSpotIllustration, { scale: 0.6 }), ];
     let obj3 = { variant: "body-md/normal", style: tmp3.upsellText, children: intl2.string(tmp(1113).t.FSNwFW) };
-    const Text = tmp(5708).Text;
+    const Text = tmp(5711).Text;
     intl2 = tmp(1113).intl;
     items1[1] = closure_9(Text, obj3);
     return closure_10(View, obj2);
@@ -273,7 +273,7 @@ function CredentialList(navigation) {
           return tmp(TableRow, obj, label.id);
         })
     };
-    const TableRowGroup = tmp(6891).TableRowGroup;
+    const TableRowGroup = tmp(6894).TableRowGroup;
     intl = tmp(1113).intl;
     return closure_9(TableRowGroup, obj4);
   }
@@ -316,6 +316,7 @@ export default function PasskeyInitStep() {
   }, items1);
   const items2 = [navigation, tmp2.headerAddButton];
   const layoutEffect = react.useLayoutEffect(() => {
+    let constants;
     let headerAddButton;
     let obj = {
       headerRight() {

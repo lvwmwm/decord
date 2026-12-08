@@ -1,20 +1,20 @@
-// Module ID: 16465
-// Function ID: 16466
+// Module ID: 16478
+// Function ID: 16479
 // Name: useGuildProfileEditForm
-// Dependencies: [109, 5, 19, 8640, 7787, 5098, 5057, 6043, 1389, 1071, 5211, 504, 12444, 5030, 10372, 16466, 10367, 5214, 7302, 16462, 6055, 16463, 5861, 1113, 8647, 2]
+// Dependencies: [109, 5, 19, 8648, 7791, 5101, 5060, 6046, 1389, 1071, 5214, 504, 12454, 5032, 10382, 16479, 10377, 5217, 7305, 16475, 6058, 16476, 5864, 1113, 8655, 2]
 // Exports: default
 
-// Module 16465 (useGuildProfileEditForm)
+// Module 16478 (useGuildProfileEditForm)
 import Constants from "Constants" /* 1071 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5211 */;
-import UserProfileSettingsStore2 from "UserProfileSettingsStore" /* 8640 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5214 */;
+import UserProfileSettingsStore2 from "UserProfileSettingsStore" /* 8648 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7787 */;
-import GuildMemberStore from "GuildMemberStore" /* 5098 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import SortedGuildStore from "SortedGuildStore" /* 6043 */;
+import UserProfileStore from "UserProfileStore" /* 7791 */;
+import GuildMemberStore from "GuildMemberStore" /* 5101 */;
+import GuildStore from "GuildStore" /* 5060 */;
+import SortedGuildStore from "SortedGuildStore" /* 6046 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
@@ -27,6 +27,7 @@ const HexagonCampaignPerk = HexagonCampaignConstants.HexagonCampaignPerk;
 let result = size.fileFinishedImporting("modules/user_settings/profiles/native/useGuildProfileEditForm.tsx");
 
 export default function useGuildProfileEditForm() {
+  let constants;
   let memo;
   let pendingNameplate;
   let pendingNickname;

@@ -1,14 +1,14 @@
-// Module ID: 14410
-// Function ID: 14411
+// Module ID: 14418
+// Function ID: 14419
 // Name: transferToXbox
-// Dependencies: [5, 19, 17, 1071, 21, 14402, 14398, 14411, 5616, 14412, 2124, 14405, 11907, 2]
+// Dependencies: [5, 19, 17, 1071, 21, 14410, 14406, 14419, 5619, 14420, 2124, 14413, 11916, 2]
 // Exports: default
 
-// Module 14410 (transferToXbox)
+// Module 14418 (transferToXbox)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import GameConsoleAlertUtilsDefault from "GameConsoleAlertUtils" /* 14402 */;
+import GameConsoleAlertUtilsDefault from "GameConsoleAlertUtils" /* 14410 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -16,6 +16,7 @@ import size from "module_2" /* 2 */;
 let closure_2, nonce;
 
 let obj = function _transferToXbox() {
+  let constants;
   obj = _asyncToGenerator(async (arg0) => {
     const user = arg0;
     let c4 = 0;

@@ -1,15 +1,15 @@
-// Module ID: 5941
-// Function ID: 5942
+// Module ID: 5944
+// Function ID: 5945
 // Name: ClientBillingError
-// Dependencies: [32, 1082, 3, 5863, 4998, 1287, 5942, 1113, 2]
+// Dependencies: [32, 1082, 3, 5866, 5000, 1287, 5945, 1113, 2]
 
-// Module 5941 (ClientBillingError)
+// Module 5944 (ClientBillingError)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1082 */;
 import intl2 from "intl" /* 1113 */;
-import BillingUtils from "BillingUtils" /* 4998 */;
-import BillingErrorDefault from "BillingError" /* 5863 */;
-import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5942 */;
+import BillingUtils from "BillingUtils" /* 5000 */;
+import BillingErrorDefault from "BillingError" /* 5866 */;
+import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5945 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -485,11 +485,11 @@ class ClientBillingError extends Error {
     let fromEntries6;
     let fromEntries7;
     let tmp3;
-    const f90446 = (item) => {
+    const f90557 = (item) => {
       let arr;
       let tmp;
       let tmp2;
-      const f90445 = (acc, item) => {
+      const f90556 = (acc, item) => {
         let tmp;
         [tmp, ] = item;
         return acc.replace(tmp, (str) => {
@@ -504,7 +504,7 @@ class ClientBillingError extends Error {
       };
       [tmp, arr] = item;
       if (typeof arr === "string") {
-        const items = [tmp, items2.reduce(f90445, arr)];
+        const items = [tmp, items2.reduce(f90556, arr)];
         tmp2 = items;
       } else {
         const _Array = Array;
@@ -513,7 +513,7 @@ class ClientBillingError extends Error {
           items1[1] = arr.map((item) => {
             let reduced = item;
             if (typeof item === "string") {
-              reduced = closure_1_16.reduce(f90445, item);
+              reduced = closure_1_16.reduce(f90556, item);
             }
             return reduced;
           });
@@ -528,7 +528,7 @@ class ClientBillingError extends Error {
     const classification = this.classification;
     const shape = classification.shape;
     if ("billing_error" === shape) {
-      const obj = { raw_error: fromEntries7(entries.map(f90446)) };
+      const obj = { raw_error: fromEntries7(entries.map(f90557)) };
       ({ code: obj14.code, status: obj14.status, message: obj14.message } = classification.error);
       const _Object14 = Object;
       const _Object15 = Object;
@@ -541,7 +541,7 @@ class ClientBillingError extends Error {
       ({ type: obj12.type, code: obj12.code, decline_code: obj12.decline_code, param: obj12.param, doc_url: obj12.doc_url, message: obj12.message } = classification.error);
       const _Object12 = Object;
       const _Object13 = Object;
-      const obj3 = { raw_error: fromEntries6(entries1.map(f90446)) };
+      const obj3 = { raw_error: fromEntries6(entries1.map(f90557)) };
       fromEntries6 = Object.fromEntries;
       entries1 = Object.entries(obj5);
       return obj3;
@@ -550,7 +550,7 @@ class ClientBillingError extends Error {
       ({ status: obj10.status, method: obj10.method, message: obj10.message } = classification.error);
       const _Object10 = Object;
       const _Object11 = Object;
-      const obj7 = { raw_error: fromEntries5(entries2.map(f90446)) };
+      const obj7 = { raw_error: fromEntries5(entries2.map(f90557)) };
       fromEntries5 = Object.fromEntries;
       entries2 = Object.entries(obj9);
       return obj7;
@@ -559,7 +559,7 @@ class ClientBillingError extends Error {
       ({ code: obj8.code, message: obj8.message } = classification.error);
       const _Object8 = Object;
       const _Object9 = Object;
-      const obj11 = { raw_error: fromEntries4(entries3.map(f90446)) };
+      const obj11 = { raw_error: fromEntries4(entries3.map(f90557)) };
       fromEntries4 = Object.fromEntries;
       entries3 = Object.entries(obj13);
       return obj11;
@@ -568,7 +568,7 @@ class ClientBillingError extends Error {
       ({ name: obj6.name, code: obj6.code, message: obj6.message } = classification.error);
       const _Object6 = Object;
       const _Object7 = Object;
-      const obj27 = { raw_error: fromEntries3(entries4.map(f90446)) };
+      const obj27 = { raw_error: fromEntries3(entries4.map(f90557)) };
       fromEntries3 = Object.fromEntries;
       entries4 = Object.entries(obj28);
       return obj27;
@@ -577,7 +577,7 @@ class ClientBillingError extends Error {
       ({ name: obj4.name, message: obj4.message } = classification.error);
       const _Object4 = Object;
       const _Object5 = Object;
-      const obj29 = { raw_error: fromEntries2(entries5.map(f90446)) };
+      const obj29 = { raw_error: fromEntries2(entries5.map(f90557)) };
       fromEntries2 = Object.fromEntries;
       entries5 = Object.entries(obj30);
       return obj29;
@@ -606,7 +606,7 @@ class ClientBillingError extends Error {
         const _Object2 = Object;
         const _Object3 = Object;
         const entries6 = Object.entries(obj31);
-        fromEntriesResult = fromEntries(entries6.map(f90446));
+        fromEntriesResult = fromEntries(entries6.map(f90557));
       } else {
         fromEntriesResult = {};
       }

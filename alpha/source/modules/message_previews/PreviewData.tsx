@@ -1,13 +1,13 @@
-// Module ID: 15574
-// Function ID: 15575
+// Module ID: 15587
+// Function ID: 15588
 // Name: PreviewData
-// Dependencies: [5129, 5379, 6116, 11, 2]
+// Dependencies: [5132, 5382, 6119, 11, 2]
 
-// Module 15574 (PreviewData)
+// Module 15587 (PreviewData)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6116 */;
-import MessageRecord from "MessageRecord" /* 5129 */;
-import ReadStateStore from "ReadStateStore" /* 5379 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6119 */;
+import MessageRecord from "MessageRecord" /* 5132 */;
+import ReadStateStore from "ReadStateStore" /* 5382 */;
 import size from "module_2" /* 2 */;
 
 let set;

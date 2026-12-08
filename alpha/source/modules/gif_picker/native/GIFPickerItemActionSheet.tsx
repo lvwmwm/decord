@@ -1,22 +1,22 @@
-// Module ID: 11120
-// Function ID: 11121
+// Module ID: 11130
+// Function ID: 11131
 // Name: GIFPickerItemActionSheet
-// Dependencies: [19, 17, 21, 5186, 575, 11110, 11104, 1499, 5617, 5899, 1113, 11121, 7643, 5898, 5722, 7596, 5904, 6038, 2]
+// Dependencies: [19, 17, 21, 5189, 575, 11120, 11114, 1499, 5620, 5902, 1113, 11131, 7647, 5901, 5725, 7599, 5907, 6041, 2]
 // Exports: default
 
-// Module 11120 (GIFPickerItemActionSheet)
+// Module 11130 (GIFPickerItemActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import components_Button_Button from "components/Button/Button" /* 5722 */;
-import ToastUtils from "ToastUtils" /* 5898 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5899 */;
-import ClipboardUtils from "ClipboardUtils" /* 7643 */;
-import GIFPickerActionCreators from "GIFPickerActionCreators" /* 11104 */;
-import GifIcon from "GifIcon" /* 11121 */;
+import components_Button_Button from "components/Button/Button" /* 5725 */;
+import ToastUtils from "ToastUtils" /* 5901 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5902 */;
+import ClipboardUtils from "ClipboardUtils" /* 7647 */;
+import GIFPickerActionCreators from "GIFPickerActionCreators" /* 11114 */;
+import GifIcon from "GifIcon" /* 11131 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;

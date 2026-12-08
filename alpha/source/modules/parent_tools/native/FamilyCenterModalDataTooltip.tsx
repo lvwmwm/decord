@@ -1,30 +1,30 @@
-// Module ID: 16820
-// Function ID: 16821
+// Module ID: 16833
+// Function ID: 16834
 // Name: FamilyCenterModalDataTooltip
-// Dependencies: [19, 17, 8278, 21, 6739, 12501, 5902, 15123, 6741, 8026, 5926, 12503, 5186, 575, 5708, 12499, 1113, 2874, 12500, 8341, 7983, 7985, 12243, 5722, 5755, 6828, 12044, 2]
+// Dependencies: [19, 17, 8285, 21, 6742, 12511, 5905, 15136, 6744, 8030, 5929, 12513, 5189, 575, 5711, 12509, 1113, 2876, 12510, 8348, 7987, 7989, 12253, 5725, 5758, 6831, 12054, 2]
 // Exports: default
 
-// Module 16820 (FamilyCenterModalDataTooltip)
+// Module 16833 (FamilyCenterModalDataTooltip)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
-import _modDef2874 from "module_2874" /* 2874 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
-import FriendsIcon from "FriendsIcon" /* 5902 */;
-import ClockIcon from "ClockIcon" /* 5926 */;
-import ChatIcon from "ChatIcon" /* 6739 */;
-import ThreadIcon from "ThreadIcon" /* 6741 */;
-import CreditCardIcon from "CreditCardIcon" /* 8026 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8278 */;
-import Modal2 from "Modal" /* 12044 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 12500 */;
-import PhoneIcon from "PhoneIcon" /* 12501 */;
-import GiftIcon from "GiftIcon" /* 12503 */;
-import ServerGridIcon from "ServerGridIcon" /* 15123 */;
+import _modDef2876 from "module_2876" /* 2876 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5758 */;
+import FriendsIcon from "FriendsIcon" /* 5905 */;
+import ClockIcon from "ClockIcon" /* 5929 */;
+import ChatIcon from "ChatIcon" /* 6742 */;
+import ThreadIcon from "ThreadIcon" /* 6744 */;
+import CreditCardIcon from "CreditCardIcon" /* 8030 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8285 */;
+import Modal2 from "Modal" /* 12054 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12510 */;
+import PhoneIcon from "PhoneIcon" /* 12511 */;
+import GiftIcon from "GiftIcon" /* 12513 */;
+import ServerGridIcon from "ServerGridIcon" /* 15136 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -78,9 +78,9 @@ function FamilyCenterModalDataTooltipScreen() {
   const tmp2 = require("useAgeSpecificText");
   const useAgeSpecificText = tmp2.useAgeSpecificText;
   const intl = require("intl").intl;
-  const stringResult = intl.string(_modDef2874.n6LOrh);
+  const stringResult = intl.string(_modDef2876.n6LOrh);
   const intl2 = require("intl").intl;
-  const ageSpecificText = useAgeSpecificText(stringResult, intl2.string(_modDef2874.JNLpDZ));
+  const ageSpecificText = useAgeSpecificText(stringResult, intl2.string(_modDef2876.JNLpDZ));
   _require = useIsParentExperienceDefault();
   obj = require("FamilyCenterUtils");
   const sortedActivityTypeConfigs = obj.getSortedActivityTypeConfigs();

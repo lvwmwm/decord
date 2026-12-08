@@ -1,20 +1,20 @@
-// Module ID: 20505
-// Function ID: 20506
+// Module ID: 20518
+// Function ID: 20519
 // Name: GuildSettingsServerTagColorPickerActionSheet
-// Dependencies: [32, 19, 17, 8375, 21, 575, 5186, 12387, 5183, 1499, 1658, 14324, 1113, 9210, 5617, 7596, 7595, 5707, 9306, 15276, 5708, 9211, 12388, 9163, 5722, 2]
+// Dependencies: [32, 19, 17, 8382, 21, 575, 5189, 12397, 5186, 1499, 1658, 14332, 1113, 9218, 5620, 7599, 7598, 5710, 9314, 15289, 5711, 9219, 12398, 9171, 5725, 2]
 // Exports: default
 
-// Module 20505 (GuildSettingsServerTagColorPickerActionSheet)
+// Module 20518 (GuildSettingsServerTagColorPickerActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ColorUtils from "ColorUtils" /* 5183 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import ColorPickerUtils from "ColorPickerUtils" /* 12387 */;
+import ColorUtils from "ColorUtils" /* 5186 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import ColorPickerUtils from "ColorPickerUtils" /* 12397 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildTagConstants from "GuildTagConstants" /* 8375 */;
+import GuildTagConstants from "GuildTagConstants" /* 8382 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size_mod from "module_2" /* 2 */;
 
 let c10;

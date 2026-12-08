@@ -1,24 +1,24 @@
-// Module ID: 19921
-// Function ID: 19922
+// Module ID: 19934
+// Function ID: 19935
 // Name: useVoicePanelDockStatus
-// Dependencies: [32, 19, 5380, 5395, 502, 5396, 6027, 1389, 5392, 18664, 5394, 6688, 11584, 504, 1088, 572, 2]
+// Dependencies: [32, 19, 5383, 5398, 502, 5399, 6030, 1389, 5395, 18677, 5397, 6691, 11593, 504, 1088, 572, 2]
 // Exports: default
 
-// Module 19921 (useVoicePanelDockStatus)
+// Module 19934 (useVoicePanelDockStatus)
 import DurationsDefault from "Durations" /* 1088 */;
-import CallConstants from "CallConstants" /* 5394 */;
-import SoundboardConstants from "SoundboardConstants" /* 6688 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11584 */;
+import CallConstants from "CallConstants" /* 5397 */;
+import SoundboardConstants from "SoundboardConstants" /* 6691 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11593 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5380 */;
-import SoundboardStore from "SoundboardStore" /* 5395 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5383 */;
+import SoundboardStore from "SoundboardStore" /* 5398 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
-import SpeakingStore from "SpeakingStore" /* 6027 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5399 */;
+import SpeakingStore from "SpeakingStore" /* 6030 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5392 */;
-import VoicePanelDockStatusStore from "VoicePanelDockStatusStore" /* 18664 */;
+import VoiceStateStore from "VoiceStateStore" /* 5395 */;
+import VoicePanelDockStatusStore from "VoicePanelDockStatusStore" /* 18677 */;
 import size from "module_2" /* 2 */;
 
 let importDefault, map, set, speakers, streamParticipants;
@@ -132,6 +132,7 @@ export default function useVoicePanelDockStatus() {
   }, items2);
   const items3 = [tmp3, stateFromStores];
   const effect2 = react.useEffect(function() {
+    let constants;
     if (null != set) {
       set = null;
       function update() {

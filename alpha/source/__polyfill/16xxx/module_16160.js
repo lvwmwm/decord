@@ -1,20 +1,11 @@
 // Module ID: 16160
 // Function ID: 16161
-// Dependencies: [16145]
+// Dependencies: [16158]
 
 // Module 16160
-import _mod16145 from "module_16145" /* 16145 */;
+import _mod16158 from "module_16158" /* 16158 */;
 
-let _window = 0;
-let closure_1 = Math.random();
-let closure_2 = _mod16145((1).toString);
+let closure_0 = _mod16158({}.toString);
+let closure_1 = _mod16158("".slice);
 
-export default (arg0) => {
-  let _window;
-  let str = "";
-  if (undefined !== arg0) {
-    str = arg0;
-  }
-  _window = _window + 1;
-  return `Symbol(${str}` + ")_" + closure_2(_window + closure_1, 36);
-};
+export default (arg0) => closure_1(closure_0(arg0), 8, -1);

@@ -1,8 +1,8 @@
-// Module ID: 6138
-// Function ID: 6139
+// Module ID: 6141
+// Function ID: 6142
 // Dependencies: [2]
 
-// Module 6138
+// Module 6141
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/card-banana.png.js");

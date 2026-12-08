@@ -1,15 +1,15 @@
-// Module ID: 11461
-// Function ID: 11462
+// Module ID: 11471
+// Function ID: 11472
 // Name: MessageReactions
-// Dependencies: [19, 6114, 21, 504, 7610, 7637, 11462, 2]
+// Dependencies: [19, 6117, 21, 504, 7613, 7640, 11472, 2]
 // Exports: default
 
-// Module 11461 (MessageReactions)
+// Module 11471 (MessageReactions)
 import Fragment from "Fragment" /* 21 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7610 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7613 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7640 */;
 import react from "react" /* 19 */;
-import MessageStore from "MessageStore" /* 6114 */;
+import MessageStore from "MessageStore" /* 6117 */;
 import size from "module_2" /* 2 */;
 
 let count_details, message;
@@ -77,14 +77,14 @@ export default function MessageReactions(emoji) {
   });
   const sorted = items3.sort((burst_count, burst_count2) => (burst_count2.burst_count > 0 ? burst_count2.burst_count : burst_count2.count) - (burst_count.burst_count > 0 ? burst_count.burst_count : burst_count.count));
   let obj2 = { value: analyticsLocations, children: tmp9Result };
-  const AnalyticsLocationProvider = tmp4(7610).AnalyticsLocationProvider;
+  const AnalyticsLocationProvider = tmp4(7613).AnalyticsLocationProvider;
   if (items3.length > 0) {
     let obj3 = { channelId, messageId, emoji, reactions: items3, isSelectedBurst };
-    const MessageReactionsContent = tmp4(11462).MessageReactionsContent;
+    const MessageReactionsContent = tmp4(11472).MessageReactionsContent;
     let merged1 = Object.assign(merged);
     tmp9Result = tmp9(MessageReactionsContent, obj3);
   } else {
-    tmp9Result = tmp9(tmp4(11462).MessageReactionsEmpty, {});
+    tmp9Result = tmp9(tmp4(11472).MessageReactionsEmpty, {});
   }
   return jsx(AnalyticsLocationProvider, obj2);
 };

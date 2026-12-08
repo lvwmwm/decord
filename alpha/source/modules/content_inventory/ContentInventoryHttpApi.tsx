@@ -1,14 +1,14 @@
-// Module ID: 15802
-// Function ID: 15803
+// Module ID: 15815
+// Function ID: 15816
 // Name: ContentInventoryHttpApi
-// Dependencies: [5, 8918, 1071, 1287, 5861, 572, 1113, 2]
+// Dependencies: [5, 8926, 1071, 1287, 5864, 572, 1113, 2]
 // Exports: deleteContentInventoryEntryHistory, getContentInventoryOutbox, getMyContentInventory, postTrackToContentInventory
 
-// Module 15802 (ContentInventoryHttpApi)
+// Module 15815 (ContentInventoryHttpApi)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import ContentInventoryConstants from "ContentInventoryConstants" /* 8918 */;
+import ContentInventoryConstants from "ContentInventoryConstants" /* 8926 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -311,6 +311,7 @@ obj = function _deleteContentInventoryEntryHistory() {
   return obj(...arguments);
 };
 obj = function _postTrackToContentInventory() {
+  let constants;
   obj = _asyncToGenerator(async (connection_id, arg1) => {
     let closure_1 = arg1;
     let c6 = 0;

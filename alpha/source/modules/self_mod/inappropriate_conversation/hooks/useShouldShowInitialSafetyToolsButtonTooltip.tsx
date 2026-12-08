@@ -1,11 +1,11 @@
-// Module ID: 11671
-// Function ID: 11672
+// Module ID: 11680
+// Function ID: 11681
 // Name: useShouldShowInitialSafetyToolsButtonTooltip
-// Dependencies: [10608, 11670, 504, 2]
+// Dependencies: [10618, 11679, 504, 2]
 // Exports: useShouldShowInitialSafetyToolsButtonTooltip
 
-// Module 11671 (useShouldShowInitialSafetyToolsButtonTooltip)
-import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10608 */;
+// Module 11680 (useShouldShowInitialSafetyToolsButtonTooltip)
+import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10618 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

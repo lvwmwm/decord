@@ -18,11 +18,12 @@ import DesignIds from "DesignIds" /* 1360 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
 import size from "module_2" /* 2 */;
 
-let closure_5, constants;
+let closure_5;
 
 let _module1;
 let obj;
 function getCachedSuperProperties() {
+  let constants;
   let obj7;
   let str;
   const Storage = Storage7.Storage;
@@ -102,8 +103,9 @@ function getCachedSuperProperties() {
   return obj4;
 }
 function getContextualSuperProperties() {
+  let constants;
   let obj2;
-  obj = { client_build_number: parseInt("35920100000000", 10), client_event_source: null, has_client_mods: obj2.usesClientMods(), client_launch_id: clientLaunchId.clientLaunchId };
+  obj = { client_build_number: parseInt("35920400000000", 10), client_event_source: null, has_client_mods: obj2.usesClientMods(), client_launch_id: clientLaunchId.clientLaunchId };
   let buildNumber;
   if (DiscordNative != null) {
     const app = DiscordNative.app;
@@ -159,6 +161,7 @@ function getBrowser() {
   return str;
 }
 function getDevice() {
+  let constants;
   let str5;
   if (null == constants) {
     const _default = react_native2.default;
@@ -210,7 +213,7 @@ function getDeviceProperties() {
   obj2 = ClientModDetectionUtils;
   try {
     let _default = tmp2(1359).default;
-    constants = _default.getConstants();
+    const constants = _default.getConstants();
     let str = "";
     ({ Version, ReleaseChannel, DeviceVendorID } = constants);
     if ("Android" === tmp) {

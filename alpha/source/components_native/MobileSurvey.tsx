@@ -1,17 +1,17 @@
-// Module ID: 19729
-// Function ID: 19730
+// Module ID: 19742
+// Function ID: 19743
 // Name: MobileSurvey
-// Dependencies: [19, 7962, 1071, 21, 504, 1258, 17781, 5630, 5634, 14641, 575, 5896, 1113, 2]
+// Dependencies: [19, 7966, 1071, 21, 504, 1258, 17795, 5633, 5637, 14650, 575, 5899, 1113, 2]
 // Exports: default
 
-// Module 19729 (MobileSurvey)
+// Module 19742 (MobileSurvey)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import useAlertStore from "useAlertStore" /* 5630 */;
-import LinkingDefault from "Linking" /* 5896 */;
+import useAlertStore from "useAlertStore" /* 5633 */;
+import LinkingDefault from "Linking" /* 5899 */;
 import react from "react" /* 19 */;
-import SurveyStore from "SurveyStore" /* 7962 */;
+import SurveyStore from "SurveyStore" /* 7966 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -23,6 +23,7 @@ const AnalyticEvents = Constants.AnalyticEvents;
 const result = size.fileFinishedImporting("components_native/MobileSurvey.tsx");
 
 export default function MobileSurvey() {
+  let constants;
   let currentSurvey;
   let stateFromStores;
   let obj = stateFromStores(504);

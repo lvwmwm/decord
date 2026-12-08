@@ -1,12 +1,12 @@
-// Module ID: 18595
-// Function ID: 18596
+// Module ID: 18608
+// Function ID: 18609
 // Name: useCheckpointRelaunchCoachmark
-// Dependencies: [5, 19, 5032, 1113, 3558, 5019, 12531, 18596, 2]
+// Dependencies: [5, 19, 5035, 1113, 3560, 5021, 12541, 18609, 2]
 // Exports: useCheckpointRelaunchCoachmarkProps
 
-// Module 18595 (useCheckpointRelaunchCoachmark)
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
-import useIsCheckpointRelaunchCoachmarkEligible from "useIsCheckpointRelaunchCoachmarkEligible" /* 18596 */;
+// Module 18608 (useCheckpointRelaunchCoachmark)
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5035 */;
+import useIsCheckpointRelaunchCoachmarkEligible from "useIsCheckpointRelaunchCoachmarkEligible" /* 18609 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -19,6 +19,7 @@ const useIsCheckpointRelaunchCoachmarkEligible_export = useIsCheckpointRelaunchC
 
 export { useIsCheckpointRelaunchCoachmarkEligible_export as useIsCheckpointRelaunchCoachmarkEligible };
 export function useCheckpointRelaunchCoachmarkProps(visibleContent) {
+  let constants;
   visibleContent = visibleContent.visibleContent;
   const markAsDismissed = visibleContent.markAsDismissed;
   const items = [markAsDismissed, visibleContent];

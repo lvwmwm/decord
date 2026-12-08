@@ -1,16 +1,16 @@
-// Module ID: 13326
-// Function ID: 13327
+// Module ID: 13336
+// Function ID: 13337
 // Name: useEmojiSuggestions
-// Dependencies: [32, 19, 6064, 13327, 1392, 5135, 6050, 12874, 504, 2]
+// Dependencies: [32, 19, 6067, 13337, 1392, 5138, 6053, 12884, 504, 2]
 // Exports: default
 
-// Module 13326 (useEmojiSuggestions)
+// Module 13336 (useEmojiSuggestions)
 import EmojiConstants from "EmojiConstants" /* 1392 */;
-import EmojiTypes from "EmojiTypes" /* 5135 */;
-import EmojiStore2 from "EmojiStore" /* 6064 */;
+import EmojiTypes from "EmojiTypes" /* 5138 */;
+import EmojiStore2 from "EmojiStore" /* 6067 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import EnglishEmojiSuggestionsConstants from "EnglishEmojiSuggestionsConstants" /* 13327 */;
+import EnglishEmojiSuggestionsConstants from "EnglishEmojiSuggestionsConstants" /* 13337 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -164,6 +164,7 @@ export default function useEmojiSuggestions(channel) {
   }
   const items1 = [channel, stateFromStores, enabled, maxCount, minUnlockedEmojis, num, selectionEnd, selectionStart, text];
   const effect = obj3.useEffect(() => {
+    let constants;
     let tmp = enabled;
     if (tmp) {
       let tmp2 = closure_1;

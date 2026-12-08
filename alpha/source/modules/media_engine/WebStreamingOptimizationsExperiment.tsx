@@ -1,9 +1,9 @@
-// Module ID: 5518
-// Function ID: 5519
+// Module ID: 5521
+// Function ID: 5522
 // Name: WebStreamingOptimizationsExperiment
 // Dependencies: [1454, 2]
 
-// Module 5518 (WebStreamingOptimizationsExperiment)
+// Module 5521 (WebStreamingOptimizationsExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

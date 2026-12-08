@@ -1,25 +1,25 @@
-// Module ID: 17624
-// Function ID: 17625
+// Module ID: 17638
+// Function ID: 17639
 // Name: CacheActionsSetting
-// Dependencies: [5, 32, 19, 5762, 21, 5617, 5899, 5921, 1113, 504, 5011, 17625, 7651, 7595, 6891, 6800, 12330, 17629, 17626, 10888, 6645, 17630, 5928, 11776, 2]
+// Dependencies: [5, 32, 19, 5765, 21, 5620, 5902, 5924, 1113, 504, 5013, 17639, 7655, 7598, 6894, 6803, 12340, 17643, 17640, 10898, 6648, 17644, 5931, 11785, 2]
 
-// Module 17624 (CacheActionsSetting)
+// Module 17638 (CacheActionsSetting)
 import react from "react" /* 19 */;
 import get_initialized from "get initialized" /* 504 */;
-import UserSettings from "UserSettings" /* 5011 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5899 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5921 */;
-import BrowserManager from "BrowserManager" /* 5928 */;
-import CacheActionsDiskUsageSection from "CacheActionsDiskUsageSection" /* 17625 */;
-import DiskUsageManagerDefault from "DiskUsageManager" /* 17626 */;
-import CacheActionCreators from "CacheActionCreators" /* 17629 */;
-import FileWarningIcon from "FileWarningIcon" /* 17630 */;
+import UserSettings from "UserSettings" /* 5013 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5902 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5924 */;
+import BrowserManager from "BrowserManager" /* 5931 */;
+import CacheActionsDiskUsageSection from "CacheActionsDiskUsageSection" /* 17639 */;
+import DiskUsageManagerDefault from "DiskUsageManager" /* 17640 */;
+import CacheActionCreators from "CacheActionCreators" /* 17643 */;
+import FileWarningIcon from "FileWarningIcon" /* 17644 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5762 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5765 */;
 import Fragment from "Fragment" /* 21 */;
-import SettingBuilders from "SettingBuilders" /* 11776 */;
+import SettingBuilders from "SettingBuilders" /* 11785 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;
@@ -29,14 +29,14 @@ let metroImportDefault;
 let tmp;
 let tmp10;
 const intl6 = tmp(1113);
-const ActivityIndicator_ActivityIndicator = tmp(6645);
-const TableRow4 = tmp(6800);
-const TableRowGroup2 = tmp(6891);
-const BottomSheetTitleHeader2 = tmp(7595);
-const ActionSheet2 = tmp(7651);
-const FileIcon = tmp(10888);
-const FileUpIcon = tmp(12330);
-const CacheActionsDiskUsageSectionDefault = tmp10(17625);
+const ActivityIndicator_ActivityIndicator = tmp(6648);
+const TableRow4 = tmp(6803);
+const TableRowGroup2 = tmp(6894);
+const BottomSheetTitleHeader2 = tmp(7598);
+const ActionSheet2 = tmp(7655);
+const FileIcon = tmp(10898);
+const FileUpIcon = tmp(12340);
+const CacheActionsDiskUsageSectionDefault = tmp10(17639);
 function handleCacheActionPress(text) {
   const obj = ToastActionCreatorsDefault;
   const obj2 = { text, icon: CircleInformationIcon.CircleInformationIcon };

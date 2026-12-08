@@ -1,17 +1,17 @@
-// Module ID: 13896
-// Function ID: 13897
+// Module ID: 13906
+// Function ID: 13907
 // Name: PremiumGiftingPromotionSuccessActions
-// Dependencies: [19, 17, 21, 5186, 575, 10405, 1505, 11754, 10403, 10355, 10436, 1113, 2938, 5722, 2]
+// Dependencies: [19, 17, 21, 5189, 575, 10415, 1505, 11763, 10413, 10365, 10446, 1113, 2940, 5725, 2]
 // Exports: default
 
-// Module 13896 (PremiumGiftingPromotionSuccessActions)
+// Module 13906 (PremiumGiftingPromotionSuccessActions)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10355 */;
-import PremiumGiftModal from "PremiumGiftModal" /* 10403 */;
+import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10365 */;
+import PremiumGiftModal from "PremiumGiftModal" /* 10413 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let navigation;

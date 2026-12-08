@@ -1,12 +1,12 @@
-// Module ID: 10853
-// Function ID: 10854
+// Module ID: 10863
+// Function ID: 10864
 // Name: InAppMessageSoundsStore
-// Dependencies: [510, 1260, 5101, 2]
+// Dependencies: [510, 1260, 5104, 2]
 // Exports: isInAppMessageSoundsEnabled, setInAppMessageSoundsEnabled, useInAppMessageSoundsEnabled
 
-// Module 10853 (InAppMessageSoundsStore)
+// Module 10863 (InAppMessageSoundsStore)
 import Storage2 from "Storage" /* 510 */;
-import _slicedToArray from "_slicedToArray" /* 5101 */;
+import _slicedToArray from "_slicedToArray" /* 5104 */;
 import module_1260 from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
 

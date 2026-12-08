@@ -1,19 +1,19 @@
-// Module ID: 19257
-// Function ID: 19258
+// Module ID: 19270
+// Function ID: 19271
 // Name: ConjureClarificationProjectSheet
-// Dependencies: [19, 21, 5186, 575, 1633, 7651, 7595, 6939, 7653, 5617, 2]
+// Dependencies: [19, 21, 5189, 575, 1633, 7655, 7598, 6942, 7657, 5620, 2]
 // Exports: default
 
-// Module 19257 (ConjureClarificationProjectSheet)
+// Module 19270 (ConjureClarificationProjectSheet)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import BottomSheetModal from "BottomSheetModal" /* 6939 */;
-import ActionSheet2 from "ActionSheet" /* 7651 */;
-import ActionSheetRow2 from "ActionSheetRow" /* 7653 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import BottomSheetModal from "BottomSheetModal" /* 6942 */;
+import ActionSheet2 from "ActionSheet" /* 7655 */;
+import ActionSheetRow2 from "ActionSheetRow" /* 7657 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

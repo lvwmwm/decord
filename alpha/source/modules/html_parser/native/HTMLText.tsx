@@ -1,16 +1,16 @@
-// Module ID: 9431
-// Function ID: 9432
+// Module ID: 9439
+// Function ID: 9440
 // Name: html_parser/HTMLText
-// Dependencies: [19, 21, 5186, 5708, 7916, 9432, 9433, 2]
+// Dependencies: [19, 21, 5189, 5711, 7920, 9440, 9441, 2]
 // Exports: HTMLText
 
-// Module 9431 (html_parser/HTMLText)
+// Module 9439 (html_parser/HTMLText)
 import Fragment from "Fragment" /* 21 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 7916 */;
-import groupHTMLTextRuns from "groupHTMLTextRuns" /* 9433 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 7920 */;
+import groupHTMLTextRuns from "groupHTMLTextRuns" /* 9441 */;
 import react_mod from "react" /* 19 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -129,23 +129,23 @@ export function HTMLText(runs) {
   runs = runs.runs;
   let DEFAULT_TEXT_VARIANT = runs.textVariant;
   if (DEFAULT_TEXT_VARIANT === undefined) {
-    DEFAULT_TEXT_VARIANT = runs(9432).DEFAULT_TEXT_VARIANT;
+    DEFAULT_TEXT_VARIANT = runs(9440).DEFAULT_TEXT_VARIANT;
   }
   let DEFAULT_BOLD_TEXT_VARIANT = runs.boldTextVariant;
   if (DEFAULT_BOLD_TEXT_VARIANT === undefined) {
-    DEFAULT_BOLD_TEXT_VARIANT = runs(9432).DEFAULT_BOLD_TEXT_VARIANT;
+    DEFAULT_BOLD_TEXT_VARIANT = runs(9440).DEFAULT_BOLD_TEXT_VARIANT;
   }
   let DEFAULT_HEADING_VARIANTS = runs.headingVariants;
   if (DEFAULT_HEADING_VARIANTS === undefined) {
-    DEFAULT_HEADING_VARIANTS = runs(9432).DEFAULT_HEADING_VARIANTS;
+    DEFAULT_HEADING_VARIANTS = runs(9440).DEFAULT_HEADING_VARIANTS;
   }
   let native = runs.headingColor;
   if (native === undefined) {
-    native = runs(9432).DEFAULT_HEADING_COLORS.native;
+    native = runs(9440).DEFAULT_HEADING_COLORS.native;
   }
   let DEFAULT_LINK_COLOR = runs.linkColor;
   if (DEFAULT_LINK_COLOR === undefined) {
-    DEFAULT_LINK_COLOR = runs(9432).DEFAULT_LINK_COLOR;
+    DEFAULT_LINK_COLOR = runs(9440).DEFAULT_LINK_COLOR;
   }
   let flag = runs.linksAccessible;
   if (flag === undefined) {

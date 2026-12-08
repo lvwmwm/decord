@@ -1,24 +1,24 @@
-// Module ID: 13735
-// Function ID: 13736
+// Module ID: 13745
+// Function ID: 13746
 // Name: ThreadBrowserHooks
-// Dependencies: [32, 19, 13736, 5035, 5118, 5379, 6111, 8210, 5120, 1082, 8247, 504, 12, 1257, 11, 8209, 9047, 2]
+// Dependencies: [32, 19, 13746, 5038, 5121, 5382, 6114, 8217, 5123, 1082, 8254, 504, 12, 1257, 11, 8216, 9055, 2]
 // Exports: useActiveGuildThreads, useActiveThreadIds, useActiveThreads, useArchivedThreads, useTrackThreadBrowserTab
 
-// Module 13735 (ThreadBrowserHooks)
+// Module 13745 (ThreadBrowserHooks)
 import _modDef12 from "module_12" /* 12 */;
 import Constants from "Constants" /* 1082 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8209 */;
-import ForumActionCreatorsDefault from "ForumActionCreators" /* 9047 */;
-import ReportToModChannelStore from "ReportToModChannelStore" /* 13736 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8216 */;
+import ForumActionCreatorsDefault from "ForumActionCreators" /* 9055 */;
+import ReportToModChannelStore from "ReportToModChannelStore" /* 13746 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
-import ReadStateStore from "ReadStateStore" /* 5379 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6111 */;
-import ArchivedThreadsStore from "ArchivedThreadsStore" /* 8210 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5120 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import PermissionStore from "PermissionStore" /* 5121 */;
+import ReadStateStore from "ReadStateStore" /* 5382 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6114 */;
+import ArchivedThreadsStore from "ArchivedThreadsStore" /* 8217 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5123 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -44,6 +44,7 @@ export function useActiveThreadIds(arg0) {
   const obj = require("get initialized");
   const stateFromStoresArray = obj.useStateFromStoresArray(items, () => {
     let channel;
+    let constants;
     const tmp = _modDef12;
     const tmpResult = tmp(threadsForParent.getThreadsForParent(closure_0.guild_id, closure_0.id));
     const values = tmpResult.values();
@@ -76,6 +77,7 @@ export function useActiveThreads(channel) {
   ({ guild_id: arr2[0], id: arr2[1] } = channel);
   const stateFromStoresArray = obj.useStateFromStoresArray(items, () => {
     let channel;
+    let constants;
     const tmp = _modDef12;
     const tmpResult = tmp(threadsForParent.getThreadsForParent(closure_0.guild_id, closure_0.id));
     const values = tmpResult.values();
@@ -114,6 +116,7 @@ export function useActiveGuildThreads(arg0) {
   const items1 = [arg0];
   const stateFromStoresArray = obj.useStateFromStoresArray(items, () => {
     let channel;
+    let constants;
     const tmp = _modDef12;
     const tmpResult = tmp(ActiveThreadsStore.getThreadsForGuild(closure_0));
     const values = tmpResult.values();
@@ -143,6 +146,7 @@ export function useActiveGuildThreads(arg0) {
 }
 export function useArchivedThreads(channel, LATEST_ACTIVITY, loadMore, MATCH_SOME) {
   let callback;
+  let constants;
   let items4;
   let loading;
   let nextOffset;

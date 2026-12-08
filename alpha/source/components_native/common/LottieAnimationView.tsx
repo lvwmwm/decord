@@ -1,13 +1,13 @@
-// Module ID: 6588
-// Function ID: 6589
+// Module ID: 6591
+// Function ID: 6592
 // Name: LottieAnimationView
-// Dependencies: [109, 19, 17, 21, 1117, 6589, 2]
+// Dependencies: [109, 19, 17, 21, 1117, 6592, 2]
 
-// Module 6588 (LottieAnimationView)
+// Module 6591 (LottieAnimationView)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import AssetJsonUtils from "AssetJsonUtils" /* 1117 */;
-import LottieViewDefault from "LottieView" /* 6589 */;
+import LottieViewDefault from "LottieView" /* 6592 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

@@ -1,34 +1,34 @@
-// Module ID: 11146
-// Function ID: 11147
+// Module ID: 11156
+// Function ID: 11157
 // Name: StickerDetailActionSheet
-// Dependencies: [5, 32, 19, 17, 5057, 1389, 6105, 11006, 1071, 7597, 21, 5186, 1381, 575, 11127, 9816, 9814, 5617, 11128, 5899, 1113, 504, 1499, 1258, 5708, 11143, 5722, 11145, 11130, 11136, 2179, 5011, 6501, 11147, 2124, 5567, 6580, 6584, 11148, 8204, 10908, 7849, 10006, 11149, 8183, 11077, 7596, 2]
+// Dependencies: [5, 32, 19, 17, 5060, 1389, 6108, 11016, 1071, 7600, 21, 5189, 1381, 575, 11137, 9822, 9820, 5620, 11138, 5902, 1113, 504, 1499, 1258, 5711, 11153, 5725, 11155, 11140, 11146, 2179, 5013, 6504, 11157, 2124, 5570, 6583, 6587, 11158, 8211, 10918, 7853, 10012, 11159, 8190, 11087, 7599, 2]
 
-// Module 11146 (StickerDetailActionSheet)
+// Module 11156 (StickerDetailActionSheet)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import StickersUtils from "StickersUtils" /* 6501 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6580 */;
-import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6584 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7597 */;
-import openUserSettings from "openUserSettings" /* 8204 */;
-import StickersHooks from "StickersHooks" /* 11127 */;
-import stickers_StickersUtils from "stickers/StickersUtils" /* 11130 */;
-import openStickerPackDetailActionSheet from "openStickerPackDetailActionSheet" /* 11136 */;
-import showStickerDetailActionSheet from "showStickerDetailActionSheet" /* 11145 */;
-import openStickersPremiumUpsellAlertDefault from "openStickersPremiumUpsellAlert" /* 11149 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import StickersUtils from "StickersUtils" /* 6504 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6583 */;
+import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6587 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7600 */;
+import openUserSettings from "openUserSettings" /* 8211 */;
+import StickersHooks from "StickersHooks" /* 11137 */;
+import stickers_StickersUtils from "stickers/StickersUtils" /* 11140 */;
+import openStickerPackDetailActionSheet from "openStickerPackDetailActionSheet" /* 11146 */;
+import showStickerDetailActionSheet from "showStickerDetailActionSheet" /* 11155 */;
+import openStickersPremiumUpsellAlertDefault from "openStickersPremiumUpsellAlert" /* 11159 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildStore from "GuildStore" /* 5057 */;
+import GuildStore from "GuildStore" /* 5060 */;
 import UserStore from "UserStore" /* 1389 */;
-import StickersStore from "StickersStore" /* 6105 */;
-import StickerPickerConstants from "StickerPickerConstants" /* 11006 */;
+import StickersStore from "StickersStore" /* 6108 */;
+import StickerPickerConstants from "StickerPickerConstants" /* 11016 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
@@ -199,7 +199,7 @@ function UnavailableStickerDetail(arg0) {
     if (null != stickerAssetUrl) {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { stickerUrl: tmp };
-      obj.openLazy(asyncRequire(11147, dependencyMap.paths), "StickerOptionsActionSheet", obj2, "stack");
+      obj.openLazy(asyncRequire(11157, dependencyMap.paths), "StickerOptionsActionSheet", obj2, "stack");
     }
   }, items1);
   items2 = [closure_21(require("Sticker"), { sticker: renderableSticker, size: 48 }), , ];
@@ -372,7 +372,7 @@ function GuildStickerDetail(sticker) {
     if (null != stickerAssetUrl) {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { stickerUrl: tmp };
-      obj.openLazy(asyncRequire(11147, dependencyMap.paths), "StickerOptionsActionSheet", obj2, "stack");
+      obj.openLazy(asyncRequire(11157, dependencyMap.paths), "StickerOptionsActionSheet", obj2, "stack");
     }
   }, items3);
   analyticsLocation = obj.useMemo(() => {
@@ -672,7 +672,7 @@ const memoResult = react.memo(function StickerDetailActionSheet(chatInputRef) {
     }
     const obj3 = { startExpanded: true, children: closure_21(metroRequire, obj4) };
     obj4 = { style: tmp.content, children: tmp7Result };
-    const BottomSheet = tmp2(7596).BottomSheet;
+    const BottomSheet = tmp2(7599).BottomSheet;
     return closure_21(BottomSheet, obj3);
   }
   tmp7Result = tmp7Result2;

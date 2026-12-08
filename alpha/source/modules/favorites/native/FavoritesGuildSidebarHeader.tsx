@@ -1,24 +1,24 @@
-// Module ID: 18510
-// Function ID: 18511
+// Module ID: 18523
+// Function ID: 18524
 // Name: FavoritesGuildSidebarHeader
-// Dependencies: [19, 17, 18349, 21, 5186, 575, 13765, 5708, 1113, 3920, 6748, 6769, 6739, 5707, 2]
+// Dependencies: [19, 17, 18363, 21, 5189, 575, 13775, 5711, 1113, 3922, 6751, 6772, 6742, 5710, 2]
 // Exports: default
 
-// Module 18510 (FavoritesGuildSidebarHeader)
+// Module 18523 (FavoritesGuildSidebarHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import _modDef3920 from "module_3920" /* 3920 */;
-import Stack_Stack from "Stack/Stack" /* 5707 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import ChatIcon2 from "ChatIcon" /* 6739 */;
-import TextIcon2 from "TextIcon" /* 6748 */;
-import VoiceNormalIcon2 from "VoiceNormalIcon" /* 6769 */;
-import openFavoritesGuildAddChannelModalDefault from "openFavoritesGuildAddChannelModal" /* 13765 */;
-import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 18349 */;
+import _modDef3922 from "module_3922" /* 3922 */;
+import Stack_Stack from "Stack/Stack" /* 5710 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import ChatIcon2 from "ChatIcon" /* 6742 */;
+import TextIcon2 from "TextIcon" /* 6751 */;
+import VoiceNormalIcon2 from "VoiceNormalIcon" /* 6772 */;
+import openFavoritesGuildAddChannelModalDefault from "openFavoritesGuildAddChannelModal" /* 13775 */;
+import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 18363 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -36,7 +36,7 @@ function EmptyBody() {
   const callback = react.useCallback(() => {
     openFavoritesGuildAddChannelModalDefault({ source: "favorites_empty_sidebar" });
   }, []);
-  const obj = { variant: "body-sm/medium", color: "text-muted", children: intl.format(_modDef3920.Z3Hdr5, { onClick: callback }) };
+  const obj = { variant: "body-sm/medium", color: "text-muted", children: intl.format(_modDef3922.Z3Hdr5, { onClick: callback }) };
   const Text = Text_Text.Text;
   intl = intl2.intl;
   return metroRequire(Text, obj);
@@ -112,9 +112,9 @@ export default function FavoritesGuildSidebarHeader() {
   }
   items = [tmp7, , ];
   const obj3 = { spacing: nativeDefault.space.PX_8, style: tmp.copy, children: items1 };
-  const Stack2 = tmp4(5707).Stack;
-  const obj4 = { variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: intl.string(_modDef3920["1n0TGE"]) };
-  const Heading = tmp4(5708).Heading;
+  const Stack2 = tmp4(5710).Stack;
+  const obj4 = { variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: intl.string(_modDef3922["1n0TGE"]) };
+  const Heading = tmp4(5711).Heading;
   intl = tmp4(1113).intl;
   items1 = [metroRequire(Heading, obj4), metroRequire(EmptyBody, {})];
   items[1] = metroImportDefault(Stack2, obj3);

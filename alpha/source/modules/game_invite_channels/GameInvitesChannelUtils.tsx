@@ -1,21 +1,21 @@
-// Module ID: 12367
-// Function ID: 12368
+// Module ID: 12377
+// Function ID: 12378
 // Name: GameInvitesChannelUtils
-// Dependencies: [109, 19, 5035, 1071, 5042, 8224, 9136, 504, 10972, 11499, 38, 9303, 7611, 12368, 5570, 9299, 6112, 2]
+// Dependencies: [109, 19, 5038, 1071, 5045, 8231, 9144, 504, 10982, 11508, 38, 9311, 7614, 12378, 5573, 9307, 6115, 2]
 // Exports: canInviteToActivity, deriveThreadName, maxedAppliedForumPostTags, useFirstMessage, useGameInviteVoiceChatState, useGameInvitesActiveAndArchivedThreads, useGameInvitesChannelOfficialApplication, useIsGameInvitePostVoiceEnabled, useIsGameInvitesPost, useSubscribeToGameInvitePostAuthors
 
-// Module 12367 (GameInvitesChannelUtils)
+// Module 12377 (GameInvitesChannelUtils)
 import react from "react" /* 19 */;
 import _modDef38 from "module_38" /* 38 */;
-import ChannelConstants from "ChannelConstants" /* 5042 */;
-import ActivityTypes from "ActivityTypes" /* 5570 */;
-import getThreadAutoArchiveTimeOnceDefault from "getThreadAutoArchiveTimeOnce" /* 6112 */;
-import ForumConstants from "ForumConstants" /* 8224 */;
-import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9136 */;
-import hasFlagDefault from "hasFlag" /* 9299 */;
-import ForumPostDataLoader from "ForumPostDataLoader" /* 11499 */;
+import ChannelConstants from "ChannelConstants" /* 5045 */;
+import ActivityTypes from "ActivityTypes" /* 5573 */;
+import getThreadAutoArchiveTimeOnceDefault from "getThreadAutoArchiveTimeOnce" /* 6115 */;
+import ForumConstants from "ForumConstants" /* 8231 */;
+import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9144 */;
+import hasFlagDefault from "hasFlag" /* 9307 */;
+import ForumPostDataLoader from "ForumPostDataLoader" /* 11508 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

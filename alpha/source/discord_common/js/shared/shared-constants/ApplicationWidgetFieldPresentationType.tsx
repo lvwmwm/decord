@@ -1,9 +1,9 @@
-// Module ID: 14937
-// Function ID: 14938
+// Module ID: 14950
+// Function ID: 14951
 // Name: ApplicationWidgetFieldPresentationType
 // Dependencies: [2]
 
-// Module 14937 (ApplicationWidgetFieldPresentationType)
+// Module 14950 (ApplicationWidgetFieldPresentationType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ApplicationWidgetFieldPresentationType.tsx");

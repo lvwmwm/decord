@@ -1,10 +1,10 @@
-// Module ID: 5138
-// Function ID: 5139
+// Module ID: 5141
+// Function ID: 5142
 // Name: DefaultEmojisExperiment
 // Dependencies: [1454, 2]
 // Exports: useDefaultEmojisEnabled
 
-// Module 5138 (DefaultEmojisExperiment)
+// Module 5141 (DefaultEmojisExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

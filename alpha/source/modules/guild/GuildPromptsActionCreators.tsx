@@ -1,10 +1,10 @@
-// Module ID: 13584
-// Function ID: 13585
+// Module ID: 13594
+// Function ID: 13595
 // Name: GuildPromptsActionCreators
 // Dependencies: [572, 2]
 // Exports: viewPrompt
 
-// Module 13584 (GuildPromptsActionCreators)
+// Module 13594 (GuildPromptsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

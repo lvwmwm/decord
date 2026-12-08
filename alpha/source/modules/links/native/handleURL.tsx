@@ -1,14 +1,14 @@
-// Module ID: 5893
-// Function ID: 5894
+// Module ID: 5896
+// Function ID: 5897
 // Name: handleURL
-// Dependencies: [5, 17, 5618, 1071, 3, 5894, 5895, 5896, 5897, 2073, 5898, 1113, 5928, 1381, 5617, 5931, 1384, 5932, 5967, 5968, 2]
+// Dependencies: [5, 17, 5621, 1071, 3, 5897, 5898, 5899, 5900, 2073, 5901, 1113, 5931, 1381, 5620, 5934, 1384, 5935, 5970, 5971, 2]
 // Exports: default
 
-// Module 5893 (handleURL)
+// Module 5896 (handleURL)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ActionSheetStore from "ActionSheetStore" /* 5618 */;
+import ActionSheetStore from "ActionSheetStore" /* 5621 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -32,6 +32,7 @@ let obj = function _handleURL() {
     let c8 = 0;
     let c6 = 0;
     let iter = (async (arg0, value) => {
+      let constants;
       let flag;
       let flag2;
       let navigationReplace;

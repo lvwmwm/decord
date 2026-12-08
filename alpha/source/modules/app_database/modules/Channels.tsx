@@ -1,13 +1,13 @@
-// Module ID: 9735
-// Function ID: 9736
+// Module ID: 9742
+// Function ID: 9743
 // Name: Channels
-// Dependencies: [5039, 502, 5035, 5064, 2]
+// Dependencies: [5042, 502, 5038, 5067, 2]
 
-// Module 9735 (Channels)
-import ChannelRecord from "ChannelRecord" /* 5039 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5064 */;
+// Module 9742 (Channels)
+import ChannelRecord from "ChannelRecord" /* 5042 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5067 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = ChannelRecord.createChannelRecordFromServer;

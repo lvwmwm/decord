@@ -1,10 +1,10 @@
-// Module ID: 19241
-// Function ID: 19242
+// Module ID: 19254
+// Function ID: 19255
 // Name: permissions/PermissionUtils
 // Dependencies: [1082, 1113, 1257, 2]
 // Exports: generateChannelAppsSection, generateChannelEventsSection, generateChannelGeneralSection, generateChannelMembershipSection, generateChannelStageSection, generateChannelStageVoiceSection, generateChannelTextSection, generateChannelVoiceChatSection, generateChannelVoiceSection, generateGuildPermissionSpec, renderDescription
 
-// Module 19241 (permissions/PermissionUtils)
+// Module 19254 (permissions/PermissionUtils)
 import Constants from "Constants" /* 1082 */;
 import intl56 from "intl" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
@@ -379,6 +379,7 @@ const result = size.fileFinishedImporting("modules/permissions/PermissionUtils.t
 
 export { getGuildPermissionSpec };
 export function generateGuildPermissionSpec(showCreatorMonetizationAnalyticsPermission) {
+  let constants;
   let intl;
   let intl2;
   let intl3;
@@ -395,7 +396,7 @@ export function generateGuildPermissionSpec(showCreatorMonetizationAnalyticsPerm
   let permissions3;
   let permissions4;
   let permissions7;
-  const f118282 = (isExperimental) => !isExperimental.isExperimental;
+  const f118394 = (isExperimental) => !isExperimental.isExperimental;
   const tmp = getGuildPermissionSpec(showCreatorMonetizationAnalyticsPermission);
   const items = [, , , , , , ];
   ({ VIEW_CHANNEL: arr[0], MANAGE_CHANNELS: arr[1], MANAGE_ROLES: arr[2], CREATE_GUILD_EXPRESSIONS: arr[3], MANAGE_GUILD_EXPRESSIONS: arr[4], VIEW_AUDIT_LOG: arr[5], VIEW_GUILD_ANALYTICS: arr[6] } = Permissions);
@@ -404,13 +405,13 @@ export function generateGuildPermissionSpec(showCreatorMonetizationAnalyticsPerm
   }
   items.push(Permissions.MANAGE_WEBHOOKS);
   items.push(Permissions.MANAGE_GUILD);
-  const obj = { title: intl.string(intl56.t["mYck+B"]), permissions: permissions.filter(f118282) };
+  const obj = { title: intl.string(intl56.t["mYck+B"]), permissions: permissions.filter(f118394) };
   intl = intl56.intl;
   permissions = obj.permissions;
   const items1 = [obj, , , , ];
   const items2 = [, , , , , ];
   ({ CREATE_INSTANT_INVITE: arr4[0], CHANGE_NICKNAME: arr4[1], MANAGE_NICKNAMES: arr4[2], KICK_MEMBERS: arr4[3], BAN_MEMBERS: arr4[4], MODERATE_MEMBERS: arr4[5] } = Permissions);
-  const obj2 = { title: intl2.string(intl56.t.Ny49TN), permissions: permissions1.filter(f118282) };
+  const obj2 = { title: intl2.string(intl56.t.Ny49TN), permissions: permissions1.filter(f118394) };
   intl2 = intl56.intl;
   let closure_0 = tmp;
   permissions1 = obj2.permissions;
@@ -421,19 +422,19 @@ export function generateGuildPermissionSpec(showCreatorMonetizationAnalyticsPerm
   if (!showCreatorMonetizationAnalyticsPermission.inSoundmojiExperiment) {
     found = items3.filter((item) => item !== constants.USE_EXTERNAL_SOUNDS);
   }
-  const obj3 = { title: intl3.string(intl56.t.cKobO5), permissions: permissions2.filter(f118282) };
+  const obj3 = { title: intl3.string(intl56.t.cKobO5), permissions: permissions2.filter(f118394) };
   intl3 = tmp6(1113).intl;
   permissions2 = obj3.permissions;
   items1[2] = obj3;
   const items4 = [, , , , , , , , , , ];
   ({ CONNECT: arr9[0], SPEAK: arr9[1], STREAM: arr9[2], USE_SOUNDBOARD: arr9[3], USE_EXTERNAL_SOUNDS: arr9[4], USE_VAD: arr9[5], PRIORITY_SPEAKER: arr9[6], MUTE_MEMBERS: arr9[7], DEAFEN_MEMBERS: arr9[8], MOVE_MEMBERS: arr9[9], SET_VOICE_CHANNEL_STATUS: arr9[10] } = Permissions);
-  const obj4 = { title: intl4.string(intl56.t["46Ra1b"]), permissions: permissions3.filter(f118282) };
+  const obj4 = { title: intl4.string(intl56.t["46Ra1b"]), permissions: permissions3.filter(f118394) };
   intl4 = tmp6(1113).intl;
   permissions3 = obj4.permissions;
   items1[3] = obj4;
   const items5 = [, , ];
   ({ USE_APPLICATION_COMMANDS: arr11[0], USE_EMBEDDED_ACTIVITIES: arr11[1], USE_EXTERNAL_APPS: arr11[2] } = Permissions);
-  const obj5 = { title: intl5.string(intl56.t["rrh/W6"]), permissions: permissions4.filter(f118282) };
+  const obj5 = { title: intl5.string(intl56.t["rrh/W6"]), permissions: permissions4.filter(f118394) };
   intl5 = tmp6(1113).intl;
   closure_0 = tmp;
   permissions4 = obj5.permissions;
@@ -450,7 +451,7 @@ export function generateGuildPermissionSpec(showCreatorMonetizationAnalyticsPerm
     }
     if (!flag) {
       const permissions5 = obj6.permissions;
-      obj6.permissions = permissions5.filter(f118282);
+      obj6.permissions = permissions5.filter(f118394);
     }
     push(obj6);
   }
@@ -466,10 +467,10 @@ export function generateGuildPermissionSpec(showCreatorMonetizationAnalyticsPerm
   }
   if (!flag2) {
     const permissions6 = obj7.permissions;
-    obj7.permissions = permissions6.filter(f118282);
+    obj7.permissions = permissions6.filter(f118394);
   }
   push2(obj7);
-  const obj8 = { title: intl8.string(intl56.t["3uI5CX"]), permissions: permissions7.filter(f118282) };
+  const obj8 = { title: intl8.string(intl56.t["3uI5CX"]), permissions: permissions7.filter(f118394) };
   const push3 = items1.push;
   intl8 = tmp6(1113).intl;
   const items8 = [Permissions.ADMINISTRATOR];
@@ -509,6 +510,7 @@ export function generateChannelMembershipSection(arg0, intl4) {
   return obj;
 }
 export function generateChannelTextSection(arg0, stringResult2, description) {
+  let constants;
   const items = [, , , , , , , , , , , , , , , , , , , ];
   ({ SEND_MESSAGES: arr[0], SEND_MESSAGES_IN_THREADS: arr[1], CREATE_PUBLIC_THREADS: arr[2], CREATE_PRIVATE_THREADS: arr[3], EMBED_LINKS: arr[4], ATTACH_FILES: arr[5], ADD_REACTIONS: arr[6], USE_EXTERNAL_EMOJIS: arr[7], USE_EXTERNAL_STICKERS: arr[8], USE_EXTERNAL_SOUNDS: arr[9], MENTION_EVERYONE: arr[10], MANAGE_MESSAGES: arr[11], PIN_MESSAGES: arr[12], MANAGE_OFFICIAL_MESSAGES: arr[13], BYPASS_SLOWMODE: arr[14], MANAGE_THREADS: arr[15], READ_MESSAGE_HISTORY: arr[16], SEND_TTS_MESSAGES: arr[17], SEND_VOICE_MESSAGES: arr[18], SEND_POLLS: arr[19] } = Permissions);
   let found = items;
@@ -537,6 +539,7 @@ export function generateChannelVoiceSection(arg0, intl) {
   return obj;
 }
 export function generateChannelVoiceChatSection(arg0, stringResult1, description) {
+  let constants;
   const items = [, , , , , , , , , , , , , ];
   ({ SEND_MESSAGES: arr[0], EMBED_LINKS: arr[1], ATTACH_FILES: arr[2], ADD_REACTIONS: arr[3], USE_EXTERNAL_EMOJIS: arr[4], USE_EXTERNAL_STICKERS: arr[5], USE_EXTERNAL_SOUNDS: arr[6], MENTION_EVERYONE: arr[7], MANAGE_MESSAGES: arr[8], BYPASS_SLOWMODE: arr[9], READ_MESSAGE_HISTORY: arr[10], SEND_TTS_MESSAGES: arr[11], SEND_VOICE_MESSAGES: arr[12], SEND_POLLS: arr[13] } = Permissions);
   let found = items;

@@ -1,10 +1,10 @@
-// Module ID: 5559
-// Function ID: 5560
+// Module ID: 5562
+// Function ID: 5563
 // Name: perceptual_volume/PerceptualVolumeUtils
 // Dependencies: [2]
 // Exports: amplitudeToPerceptual, perceptualToAmplitude
 
-// Module 5559 (perceptual_volume/PerceptualVolumeUtils)
+// Module 5562 (perceptual_volume/PerceptualVolumeUtils)
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/perceptual_volume/PerceptualVolumeUtils.tsx");

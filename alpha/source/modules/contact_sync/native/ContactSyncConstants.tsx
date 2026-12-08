@@ -1,9 +1,9 @@
-// Module ID: 13604
-// Function ID: 13605
+// Module ID: 13614
+// Function ID: 13615
 // Name: ContactSyncConstants
 // Dependencies: [2]
 
-// Module 13604 (ContactSyncConstants)
+// Module 13614 (ContactSyncConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/contact_sync/native/ContactSyncConstants.tsx");

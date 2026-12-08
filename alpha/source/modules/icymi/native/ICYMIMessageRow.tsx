@@ -1,29 +1,29 @@
-// Module ID: 18796
-// Function ID: 18797
+// Module ID: 18809
+// Function ID: 18810
 // Name: ICYMIMessageRow
-// Dependencies: [19, 17, 5035, 5098, 5057, 5128, 6046, 1389, 18791, 1071, 21, 575, 18753, 1381, 18754, 8844, 8915, 504, 18797, 18798, 5708, 1113, 1188, 5803, 6580, 18784, 8922, 10606, 11971, 18792, 18794, 11, 6809, 9186, 18800, 2]
+// Dependencies: [19, 17, 5038, 5101, 5060, 5131, 6049, 1389, 18804, 1071, 21, 575, 18766, 1381, 18767, 8852, 8923, 504, 18810, 18811, 5711, 1113, 1188, 5806, 6583, 18797, 8930, 10616, 11980, 18805, 18807, 11, 6812, 9194, 18813, 2]
 // Exports: default
 
-// Module 18796 (ICYMIMessageRow)
+// Module 18809 (ICYMIMessageRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6580 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8922 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10606 */;
-import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 11971 */;
-import DesignConstants from "DesignConstants" /* 18791 */;
-import ICYMIShared from "ICYMIShared" /* 18792 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6583 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8930 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10616 */;
+import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 11980 */;
+import DesignConstants from "DesignConstants" /* 18804 */;
+import ICYMIShared from "ICYMIShared" /* 18805 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildMemberStore from "GuildMemberStore" /* 5098 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import RelationshipStore from "RelationshipStore" /* 5128 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import GuildMemberStore from "GuildMemberStore" /* 5101 */;
+import GuildStore from "GuildStore" /* 5060 */;
+import RelationshipStore from "RelationshipStore" /* 5131 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6049 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createICYMIStyles from "createICYMIStyles" /* 18753 */;
+import createICYMIStyles from "createICYMIStyles" /* 18766 */;
 import size from "module_2" /* 2 */;
 
 let content_type;
@@ -56,9 +56,9 @@ class MessageRowContent {
     const tmp = closure_18();
     let tmp2 = message;
     let tmp3 = dependencyMap;
-    const context = react.useContext(message(18754).ICYMIContext);
-    const obj = message(8844);
-    const result = obj.extractMediaSourcesFromMessage(message, message, channel.guild_id, message(8915).GRAVITY_VALID_EMBED_TYPES);
+    const context = react.useContext(message(18767).ICYMIContext);
+    const obj = message(8852);
+    const result = obj.extractMediaSourcesFromMessage(message, message, channel.guild_id, message(8923).GRAVITY_VALID_EMBED_TYPES);
     const items = [UserGuildSettingsStore];
     const obj2 = message(504);
     const stateFromStores = obj2.useStateFromStores(items, () => UserGuildSettingsStore.isChannelMuted(channel.getGuildId(), channel.id));
@@ -94,7 +94,7 @@ class MessageRowContent {
     if (tmp12Result) {
       const obj5 = { message, muted: stateFromStores, lineClamp: num, messageOptions: obj6, pointerEvents: str };
       obj6 = undefined;
-      const MessageRowPreview = tmp2(18797).MessageRowPreview;
+      const MessageRowPreview = tmp2(18810).MessageRowPreview;
       const tmp12 = closure_14;
       if (0 === result.length) {
         if (message.attachments.length > 0) {
@@ -112,14 +112,14 @@ class MessageRowContent {
     items3 = [tmp12Result, , ];
     let tmp13 = result.length > 0;
     if (tmp13) {
-      const obj7 = { style: tmp.media, children: closure_14(channel(18798), obj8) };
+      const obj7 = { style: tmp.media, children: closure_14(channel(18811), obj8) };
       obj8 = { message, visible: flag2, itemType: "message" };
       tmp13 = closure_14(tmp9, obj7);
     }
     items3[1] = tmp13;
     let tmp16 = 0 === result.length && message.embeds.length > 0;
     if (tmp16) {
-      const obj9 = { style: tmp.media, children: closure_14(tmp2(18797).NonMediaEmbedsRowPreview, obj10) };
+      const obj9 = { style: tmp.media, children: closure_14(tmp2(18810).NonMediaEmbedsRowPreview, obj10) };
       obj10 = { message, muted: stateFromStores, lineClamp: 3 };
       tmp16 = closure_14(tmp9, obj9);
     }
@@ -332,7 +332,7 @@ export default function MessageRowWrapper(arg0) {
   let visible;
   let gravityMessage;
   ({ message, messageContext, visible } = arg0);
-  const obj = gravityMessage(18784);
+  const obj = gravityMessage(18797);
   gravityMessage = obj.useGravityMessage(message);
   const items = [ChannelStore];
   const obj2 = gravityMessage(504);

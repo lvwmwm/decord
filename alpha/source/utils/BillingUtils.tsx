@@ -1,22 +1,23 @@
-// Module ID: 4998
-// Function ID: 4999
+// Module ID: 5000
+// Function ID: 5001
 // Name: BillingUtils
-// Dependencies: [5, 4999, 1082, 5000, 1244, 1287, 5007, 2]
+// Dependencies: [5, 5001, 1082, 5002, 1244, 1287, 5009, 2]
 // Exports: calculateStandardizedUnits, captureBillingException, captureBillingMessage, createGatewayCheckoutContext, getLocalizedDisplayMonth, isExpectedHttpClientError, isOfTypeStripeError
 
-// Module 4998 (BillingUtils)
+// Module 5000 (BillingUtils)
 import Constants from "Constants" /* 1082 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import Constants2 from "Constants" /* 4999 */;
-import BraintreeUtils from "BraintreeUtils" /* 5000 */;
-import errors_V6OrEarlierAPIErrorDefault from "errors/V6OrEarlierAPIError" /* 5007 */;
+import Constants2 from "Constants" /* 5001 */;
+import BraintreeUtils from "BraintreeUtils" /* 5002 */;
+import errors_V6OrEarlierAPIErrorDefault from "errors/V6OrEarlierAPIError" /* 5009 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
 let braintree_device_data;
 
 let obj = function _createGatewayCheckoutContext() {
+  let constants;
   obj = _asyncToGenerator(async (arg0) => {
     const paymentGateway = arg0;
     let c2 = 0;

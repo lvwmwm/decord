@@ -1,27 +1,27 @@
-// Module ID: 14256
-// Function ID: 14257
+// Module ID: 14264
+// Function ID: 14265
 // Name: BaseEmbeddedAppWebView
-// Dependencies: [32, 5, 19, 5387, 1071, 21, 5186, 3, 14257, 14258, 7991, 14259, 13790, 1380, 14244, 14260, 14261, 1382, 14262, 14263, 1258, 563, 5615, 1113, 14269, 14235, 5848, 2]
+// Dependencies: [32, 5, 19, 5390, 1071, 21, 5189, 3, 14265, 14266, 7995, 14267, 13800, 1380, 14252, 14268, 14269, 1382, 14270, 14271, 1258, 563, 5618, 1113, 14277, 14243, 5851, 2]
 // Exports: BaseEmbeddedAppWebView
 
-// Module 14256 (BaseEmbeddedAppWebView)
+// Module 14264 (BaseEmbeddedAppWebView)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5615 */;
-import WebView2 from "WebView" /* 7991 */;
-import useEmbeddedAppCSPDefault from "useEmbeddedAppCSP" /* 14257 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5618 */;
+import WebView2 from "WebView" /* 7995 */;
+import useEmbeddedAppCSPDefault from "useEmbeddedAppCSP" /* 14265 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5387 */;
-import createStyles from "createStyles" /* 5186 */;
+import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5390 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
-let c1, c2, c3, c8, c9, closure_6, constants;
+let c1, c2, c3, c8, c9, closure_6;
 
 function getSafeArea(disable, arg1) {
   let tmp = arg1;
@@ -48,6 +48,7 @@ function getSafeArea(disable, arg1) {
 function BaseEmbeddedAppWebViewContent(deepLinkQueryParams) {
   let _undefined;
   let allowPopups;
+  let constants;
   let framePolicy;
   let iframeId;
   let ignoreSilentHardwareSwitch;

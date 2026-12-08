@@ -1,52 +1,71 @@
 // Module ID: 7254
 // Function ID: 7255
-// Dependencies: [19, 21, 6944, 6967]
+// Dependencies: [19, 17, 21, 6947, 7255, 6943]
 
 // Module 7254
+import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import _mod6944 from "module_6944" /* 6944 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6967 */;
+import GESTURE_SOURCE from "GESTURE_SOURCE" /* 6943 */;
+import react_native2 from "react-native" /* 7255 */;
 import react_mod from "react" /* 19 */;
-
-let onFocus;
 
 let c2;
 let c3;
-let forwardRef;
-let memo;
+let closure_4;
 let react = react_mod;
-({ useCallback: c2, useEffect: c3 } = react);
-({ memo, forwardRef } = react);
+({ useEffect: c2, useCallback: c3, useMemo: closure_4 } = react);
+const memo = react.memo;
 react = react_mod;
+const View = react_native.View;
 const jsx = Fragment.jsx;
-const memoResult = memo(forwardRef((onFocus, ref) => {
-  onFocus = onFocus.onFocus;
-  const onBlur = onFocus.onBlur;
-  const merged = Object.assign(onFocus, Object.assign({ onFocus: 0, onBlur: 0 }));
-  const obj = _mod6944;
-  const shouldHandleKeyboardEvents = obj.useBottomSheetInternal().shouldHandleKeyboardEvents;
-  const items = [onFocus, shouldHandleKeyboardEvents];
-  const items1 = [onBlur, shouldHandleKeyboardEvents];
-  const items2 = [shouldHandleKeyboardEvents];
-  const tmp2 = React2((arg0) => {
-    shouldHandleKeyboardEvents.value = true;
-    if (onFocus) {
-      tmp(arg0);
-    }
+const memoResult = memo(function BottomSheetViewComponent(focusHook) {
+  let animatedScrollableType;
+  let children;
+  let style;
+  focusHook = focusHook.focusHook;
+  if (focusHook === undefined) {
+    focusHook = animatedScrollableType;
+  }
+  let flag = focusHook.enableFooterMarginAdjustment;
+  if (flag === undefined) {
+    flag = false;
+  }
+  const onLayout = focusHook.onLayout;
+  ({ style, children } = focusHook);
+  const merged = Object.assign(focusHook, Object.assign({ focusHook: 0, enableFooterMarginAdjustment: 0, onLayout: 0, style: 0, children: 0 }));
+  let animatedScrollableContentOffsetY;
+  const obj = onLayout(animatedScrollableContentOffsetY[3]);
+  const bottomSheetInternal = obj.useBottomSheetInternal();
+  animatedScrollableContentOffsetY = bottomSheetInternal.animatedScrollableContentOffsetY;
+  animatedScrollableType = bottomSheetInternal.animatedScrollableType;
+  const enableDynamicSizing = bottomSheetInternal.enableDynamicSizing;
+  const animatedContentHeight = bottomSheetInternal.animatedContentHeight;
+  const obj2 = onLayout(animatedScrollableContentOffsetY[3]);
+  const bottomSheetContentContainerStyle = obj2.useBottomSheetContentContainerStyle(flag, style);
+  let items = [bottomSheetContentContainerStyle];
+  const items1 = [animatedScrollableContentOffsetY, animatedScrollableType];
+  const tmp4 = animatedContentHeight(() => {
+    const items = [bottomSheetContentContainerStyle, react_native2.styles.container];
+    return items;
   }, items);
-  const tmp3 = React2((arg0) => {
-    shouldHandleKeyboardEvents.value = false;
-    if (onBlur) {
-      tmp(arg0);
-    }
+  const items2 = [onLayout, animatedContentHeight, enableDynamicSizing];
+  const tmp5 = enableDynamicSizing(() => {
+    animatedScrollableContentOffsetY.value = 0;
+    animatedScrollableType.value = GESTURE_SOURCE.SCROLLABLE_TYPE.VIEW;
   }, items1);
-  _false(() => () => {
-    shouldHandleKeyboardEvents.value = false;
+  const tmp6 = enableDynamicSizing((nativeEvent) => {
+    const tmp = enableDynamicSizing;
+    if (tmp) {
+      const result = animatedContentHeight.set(nativeEvent.nativeEvent.layout.height);
+    }
+    if (onLayout) {
+      tmp4(nativeEvent);
+    }
   }, items2);
-  const TextInput = LegacyBaseButton.TextInput;
+  focusHook(tmp5);
   const merged1 = Object.assign(merged);
-  return <TextInput ref={arg1} onFocus={tmp2} onBlur={tmp3} />;
-}));
-memoResult.displayName = "BottomSheetTextInput";
+  return <bottomSheetContentContainerStyle onLayout={tmp6} style={tmp4}>{children}</bottomSheetContentContainerStyle>;
+});
+memoResult.displayName = "BottomSheetView";
 
 export default memoResult;

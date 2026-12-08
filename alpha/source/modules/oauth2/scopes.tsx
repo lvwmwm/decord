@@ -1,12 +1,12 @@
-// Module ID: 5823
-// Function ID: 5824
+// Module ID: 5826
+// Function ID: 5827
 // Name: scopes
-// Dependencies: [1113, 5824, 2]
+// Dependencies: [1113, 5827, 2]
 // Exports: getScopeNames, getSecurityMessage, isSocialLayerUmbrellaScope
 
-// Module 5823 (scopes)
+// Module 5826 (scopes)
 import intl66 from "intl" /* 1113 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5824 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5827 */;
 import size from "module_2" /* 2 */;
 
 let items = [

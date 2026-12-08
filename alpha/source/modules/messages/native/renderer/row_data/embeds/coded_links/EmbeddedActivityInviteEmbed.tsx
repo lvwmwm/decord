@@ -1,28 +1,28 @@
-// Module ID: 14821
-// Function ID: 14822
+// Module ID: 14833
+// Function ID: 14834
 // Name: EmbeddedActivityInviteEmbed
-// Dependencies: [32, 17, 5034, 7742, 2170, 502, 5035, 5806, 5128, 1389, 12848, 5820, 572, 7741, 8377, 6698, 1113, 5804, 14822, 2]
+// Dependencies: [32, 17, 5037, 7746, 2170, 502, 5038, 5809, 5131, 1389, 12858, 5823, 572, 7745, 8384, 6701, 1113, 5807, 14834, 2]
 // Exports: createEmbeddedActivityInviteEmbed
 
-// Module 14821 (EmbeddedActivityInviteEmbed)
+// Module 14833 (EmbeddedActivityInviteEmbed)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl6 from "intl" /* 1113 */;
-import useChannelName from "useChannelName" /* 5804 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 5820 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6698 */;
-import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7741 */;
-import ApplicationAssetsStore2 from "ApplicationAssetsStore" /* 7742 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8377 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 12848 */;
-import useEmbeddedActivityParticipantAvatarUris from "useEmbeddedActivityParticipantAvatarUris" /* 14822 */;
+import useChannelName from "useChannelName" /* 5807 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 5823 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6701 */;
+import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7745 */;
+import ApplicationAssetsStore2 from "ApplicationAssetsStore" /* 7746 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8384 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 12858 */;
+import useEmbeddedActivityParticipantAvatarUris from "useEmbeddedActivityParticipantAvatarUris" /* 14834 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5037 */;
 import ApplicationStore from "ApplicationStore" /* 2170 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import InviteStore from "InviteStore" /* 5806 */;
-import RelationshipStore from "RelationshipStore" /* 5128 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import InviteStore from "InviteStore" /* 5809 */;
+import RelationshipStore from "RelationshipStore" /* 5131 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

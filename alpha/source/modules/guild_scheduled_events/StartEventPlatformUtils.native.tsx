@@ -1,24 +1,25 @@
-// Module ID: 14572
-// Function ID: 14573
+// Module ID: 14581
+// Function ID: 14582
 // Name: StartEventPlatformUtils
-// Dependencies: [5, 5035, 5396, 5219, 5041, 1071, 38, 7939, 7945, 6020, 1099, 2]
+// Dependencies: [5, 5038, 5399, 5222, 5044, 1071, 38, 7943, 7949, 6023, 1099, 2]
 // Exports: navigateToEvent, postStartActions
 
-// Module 14572 (StartEventPlatformUtils)
+// Module 14581 (StartEventPlatformUtils)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1099 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5041 */;
-import StageChannelModalActionCreatorsAll from "StageChannelModalActionCreators" /* 7939 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5044 */;
+import StageChannelModalActionCreatorsAll from "StageChannelModalActionCreators" /* 7943 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5399 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5222 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5;
 
 let obj = function _navigateToEvent() {
+  let constants;
   let guildId;
   obj = _asyncToGenerator(async (arg0, value) => {
     let entity_type;

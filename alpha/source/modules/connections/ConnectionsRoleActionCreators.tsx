@@ -1,10 +1,10 @@
-// Module ID: 11862
-// Function ID: 11863
+// Module ID: 11871
+// Function ID: 11872
 // Name: ConnectionsRoleActionCreators
-// Dependencies: [5, 1071, 1287, 572, 7575, 2]
+// Dependencies: [5, 1071, 1287, 572, 7578, 2]
 // Exports: fetchRoleConnectionsConfiguration, fetchUserApplicationRoleConnections, putRoleConnectionsConfigurations
 
-// Module 11862 (ConnectionsRoleActionCreators)
+// Module 11871 (ConnectionsRoleActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -106,6 +106,7 @@ let obj = function _putRoleConnectionsConfigurations() {
   return obj(...arguments);
 };
 obj = function _fetchUserApplicationRoleConnections() {
+  let constants;
   obj = _asyncToGenerator(async () => {
     let c0;
     let c1;

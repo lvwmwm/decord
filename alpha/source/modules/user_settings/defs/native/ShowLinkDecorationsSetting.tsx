@@ -1,16 +1,16 @@
-// Module ID: 17456
-// Function ID: 17457
+// Module ID: 17470
+// Function ID: 17471
 // Name: ShowLinkDecorationsSetting
-// Dependencies: [5187, 8417, 504, 16246, 11776, 1113, 2]
+// Dependencies: [5190, 8424, 504, 16259, 11785, 1113, 2]
 // Exports: onShowLinkDecorationsValueChange, useShowLinkDecorationsSettingValue
 
-// Module 17456 (ShowLinkDecorationsSetting)
+// Module 17470 (ShowLinkDecorationsSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1113 */;
-import SettingsConstants from "SettingsConstants" /* 8417 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16246 */;
-import AccessibilityStore from "AccessibilityStore" /* 5187 */;
-import SettingBuilders from "SettingBuilders" /* 11776 */;
+import SettingsConstants from "SettingsConstants" /* 8424 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16259 */;
+import AccessibilityStore from "AccessibilityStore" /* 5190 */;
+import SettingBuilders from "SettingBuilders" /* 11785 */;
 import size from "module_2" /* 2 */;
 
 function useShowLinkDecorationsSettingValue() {

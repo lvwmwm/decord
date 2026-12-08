@@ -1,10 +1,10 @@
-// Module ID: 6127
-// Function ID: 6128
+// Module ID: 6130
+// Function ID: 6131
 // Name: InteractionComponentTypes
 // Dependencies: [2]
 // Exports: asComponentId
 
-// Module 6127 (InteractionComponentTypes)
+// Module 6130 (InteractionComponentTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/interaction_components/InteractionComponentTypes.tsx");

@@ -1,13 +1,13 @@
-// Module ID: 19578
-// Function ID: 19579
+// Module ID: 19591
+// Function ID: 19592
 // Name: BadgeCustomizationProfileCoachmark
-// Dependencies: [19, 1389, 5032, 504, 2179, 5200, 19579, 1113, 5254, 11458, 2]
+// Dependencies: [19, 1389, 5035, 504, 2179, 5203, 19592, 1113, 5257, 11468, 2]
 // Exports: default
 
-// Module 19578 (BadgeCustomizationProfileCoachmark)
+// Module 19591 (BadgeCustomizationProfileCoachmark)
 import intl4 from "intl" /* 1113 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
-import BadgesCoachmarkRive from "BadgesCoachmarkRive" /* 5254 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5035 */;
+import BadgesCoachmarkRive from "BadgesCoachmarkRive" /* 5257 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
@@ -33,6 +33,7 @@ export default function BadgeCustomizationProfileCoachmark(markAsDismissed) {
   const position = tmp2;
   const items1 = [stateFromStores, visible, tmp2, markAsDismissed, onTryItOut, reducedMotion.enabled];
   const memo = stateFromStores.useMemo(() => {
+    let constants;
     let intl;
     let intl3;
     let obj2;

@@ -1,13 +1,13 @@
-// Module ID: 9022
-// Function ID: 9023
+// Module ID: 9030
+// Function ID: 9031
 // Name: isOptInEnabled
-// Dependencies: [5057, 5118, 6046, 1389, 1071, 504, 2]
+// Dependencies: [5060, 5121, 6049, 1389, 1071, 504, 2]
 // Exports: isOptInEnabledForGuild, useOptInEnabledForGuild, useShouldShowOnboardingAdminUpsellForGuild
 
-// Module 9022 (isOptInEnabled)
-import GuildStore from "GuildStore" /* 5057 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
+// Module 9030 (isOptInEnabled)
+import GuildStore from "GuildStore" /* 5060 */;
+import PermissionStore from "PermissionStore" /* 5121 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6049 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

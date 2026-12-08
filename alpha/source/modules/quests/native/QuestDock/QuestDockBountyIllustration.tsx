@@ -1,149 +1,52 @@
-// Module ID: 17212
-// Function ID: 17213
+// Module ID: 17226
+// Function ID: 17227
 // Name: QuestDockBountyIllustration
-// Dependencies: [19, 17, 5187, 6052, 17113, 21, 5186, 17213, 17110, 504, 5904, 17214, 5247, 9771, 2]
+// Dependencies: [19, 17, 5190, 17127, 21, 5189, 504, 17227, 17124, 5907, 17228, 2]
 
-// Module 17212 (QuestDockBountyIllustration)
+// Module 17226 (QuestDockBountyIllustration)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
-import native from "native" /* 5247 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import QuestConstants from "QuestConstants" /* 6052 */;
-import BountiesMobileQuestBarExperiment2 from "BountiesMobileQuestBarExperiment" /* 9771 */;
-import QuestDockHooks from "QuestDockHooks" /* 17110 */;
-import useIsQuestDockContentVisibleDefault from "useIsQuestDockContentVisible" /* 17213 */;
-import _modDef17214 from "module_17214" /* 17214 */;
+import FastImageDefault from "FastImage" /* 5907 */;
+import QuestDockHooks from "QuestDockHooks" /* 17124 */;
+import useIsQuestDockContentVisibleDefault from "useIsQuestDockContentVisible" /* 17227 */;
+import _modDef17228 from "module_17228" /* 17228 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5187 */;
-import QuestDockConstants from "QuestDockConstants" /* 17113 */;
-import createStyles from "createStyles" /* 5186 */;
+import AccessibilityStore from "AccessibilityStore" /* 5190 */;
+import QuestDockConstants from "QuestDockConstants" /* 17127 */;
+import createStyles from "createStyles" /* 5189 */;
 import size_mod from "module_2" /* 2 */;
-
-let current;
 
 let QUEST_DOCK_COLLAPSED_HEADER_PADDING_RIGHT;
 let QUEST_DOCK_COLLAPSED_HEIGHT;
-let items;
-let obj2;
 let size;
-let size1;
-function useRivePlaybackGateRef() {
-  let tmp = useIsQuestDockContentVisibleDefault();
-  const obj = QuestDockHooks;
-  if (tmp) {
-    tmp = !obj.useIsQuestDockExpanded();
-  }
-  let closure_0 = tmp;
-  let closure_1 = react.useRef(null);
-  let closure_2 = react.useRef(tmp);
-  let closure_3 = react.useRef(null);
-  const callback = react.useCallback(() => {
-    if (null != ref3.current) {
-      const _clearTimeout = clearTimeout;
-      clearTimeout(ref3.current);
-      ref3.current = null;
-    }
-  }, []);
-  const items = [tmp, callback];
-  const effect = react.useEffect(() => {
-    ref2.current = current;
-    if (current) {
-      callback();
-      const current2 = ref.current;
-      if (current2 != null) {
-        current2.play();
-      }
-    } else {
-      current = ref.current;
-      if (current != null) {
-        current.pause();
-      }
-    }
-  }, items);
-  const items1 = [callback];
-  const effect1 = react.useEffect(() => callback, items1);
-  const items2 = [callback];
-  return react.useCallback((current) => {
-    closure_1.current = current;
-    callback();
-    current = null == current || ref2.current;
-    if (!current) {
-      const _setTimeout = setTimeout;
-      closure_3.current = setTimeout(() => {
-        ref3.current = null;
-        if (!ref.current) {
-          current.pause();
-        }
-      }, 0);
-    }
-  }, items2);
-}
-function IllustrationFrame(arg0) {
-  let children;
-  let style;
-  ({ style, children } = arg0);
-  const items = [closure_8().frame, style];
-  return <View style={items} pointerEvents="none" accessible={false} importantForAccessibility="no-hide-descendants">{children}</View>;
-}
-function QuestDock3DOrbsIllustration() {
-  let obj4;
+const View = react_native.View;
+({ QUEST_DOCK_COLLAPSED_HEADER_PADDING_RIGHT, QUEST_DOCK_COLLAPSED_HEIGHT } = QuestDockConstants);
+const jsx = Fragment.jsx;
+let obj = { illustration: size, fill: { flex: 1 } };
+size = { marginRight: -QUEST_DOCK_COLLAPSED_HEADER_PADDING_RIGHT + 5, width: 120, height: 70, marginBottom: QUEST_DOCK_COLLAPSED_HEIGHT - 70 };
+let closure_6 = createStyles.createStyles(obj);
+const memoResult = react.memo(function QuestDockBountyIllustration() {
   let useReducedMotion;
+  const tmp = closure_6();
   const items = [AccessibilityStore];
-  const tmp = closure_8();
   const obj = get_initialized;
   const stateFromStores = obj.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
-  const tmp5 = useIsQuestDockContentVisibleDefault();
+  let tmp3 = useIsQuestDockContentVisibleDefault();
   const obj2 = QuestDockHooks;
-  let tmp6 = tmp5 && !obj2.useIsQuestDockExpanded();
-  const obj3 = { source: obj4, style: tmp.fill, resizeMode: "contain", enableAnimation: !stateFromStores, paused: !tmp6, accessible: false };
-  obj4 = { uri: _modDef17214 };
-  const tmp4Result = FastImageDefault;
-  const tmp7 = jsx;
-  if (tmp6) {
-    tmp6 = !stateFromStores;
+  const isQuestDockExpanded = obj2.useIsQuestDockExpanded();
+  const obj5 = { uri: _modDef17228 };
+  FastImageDefault;
+  if (tmp3) {
+    tmp3 = !isQuestDockExpanded;
   }
-  return tmp7(tmp4Result, obj3);
-}
-function QuestDock2DOrbsIllustration() {
-  const ref = useRivePlaybackGateRef();
-  return jsx(native.QuestBar_2DOrbsRive, { ref, stateMachine: "State Machine 1", fit: "contain" });
-}
-function QuestDockOrbHandsIllustration() {
-  const ref = useRivePlaybackGateRef();
-  return jsx(native.OrbsIllustration_HandsRive, { ref, stateMachine: "State Machine 1", fit: "contain" });
-}
-class QuestDockBountyOrbIllustration {
-  constructor() {
-    return <IllustrationFrame style={closure_8().orbs}><QuestDock3DOrbsIllustration /></IllustrationFrame>;
+  if (tmp3) {
+    tmp3 = !stateFromStores;
   }
-}
-const View = react_native.View;
-const QuestsExperimentLocations = QuestConstants.QuestsExperimentLocations;
-({ QUEST_DOCK_COLLAPSED_HEIGHT, QUEST_DOCK_COLLAPSED_HEADER_PADDING_RIGHT } = QuestDockConstants);
-const jsx = Fragment.jsx;
-let obj = { frame: obj2, hands: size, orbs: size1, fill: { flex: 1 } };
-obj2 = { marginRight: -QUEST_DOCK_COLLAPSED_HEADER_PADDING_RIGHT + 5 };
-size = { width: 124, height: QUEST_DOCK_COLLAPSED_HEIGHT, transform: items };
-items = [{ translateY: -2 }];
-size1 = { width: 120, height: 70, marginBottom: QUEST_DOCK_COLLAPSED_HEIGHT - 70 };
-const metroImportAll = createStyles.createStyles(obj);
-const memoResult = react.memo(function QuestDockBountyIllustration() {
-  const tmp = closure_8();
-  const BountiesMobileQuestBarExperiment = BountiesMobileQuestBarExperiment2.BountiesMobileQuestBarExperiment;
-  const obj = { location: QuestsExperimentLocations.QUESTS_BAR_MOBILE };
-  const illustration = BountiesMobileQuestBarExperiment.useConfig(obj).illustration;
-  if (BountiesMobileQuestBarExperiment2.BountiesMobileQuestBarIllustration.ILLUSTRATION_2 === illustration) {
-    return <IllustrationFrame style={tmp.orbs}><QuestDock2DOrbsIllustration /></IllustrationFrame>;
-  } else if (BountiesMobileQuestBarExperiment2.BountiesMobileQuestBarIllustration.ILLUSTRATION_3 === illustration) {
-    return <IllustrationFrame style={tmp.hands}><QuestDockOrbHandsIllustration /></IllustrationFrame>;
-  } else if (BountiesMobileQuestBarExperiment2.BountiesMobileQuestBarIllustration.ILLUSTRATION_1 === illustration) {
-    return <QuestDockBountyOrbIllustration />;
-  }
+  return <tmp6 style={tmp.illustration} pointerEvents="none" accessible={false} importantForAccessibility="no-hide-descendants">{null}</tmp6>;
 });
 size = size_mod;
 const result = size.fileFinishedImporting("modules/quests/native/QuestDock/QuestDockBountyIllustration.tsx");
 
 export default memoResult;
 export const QUEST_DOCK_BOUNTY_ILLUSTRATION_RESERVED_WIDTH = 95;
-export { QuestDockBountyOrbIllustration };

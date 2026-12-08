@@ -1,15 +1,15 @@
-// Module ID: 10927
-// Function ID: 10928
+// Module ID: 10937
+// Function ID: 10938
 // Name: BundleUpdater
-// Dependencies: [5, 17, 1071, 3, 1381, 81, 2124, 5961, 1258, 5944, 2]
+// Dependencies: [5, 17, 1071, 3, 1381, 81, 2124, 5964, 1258, 5947, 2]
 
-// Module 10927 (BundleUpdater)
+// Module 10937 (BundleUpdater)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5944 */;
-import merged5 from "merged5" /* 5961 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5947 */;
+import merged5 from "merged5" /* 5964 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_native from "react-native" /* 17 */;
 import size from "module_2" /* 2 */;
@@ -132,6 +132,7 @@ class BundleUpdater {
     })();
   }
   static emitOtaMetric(item10010) {
+    let constants;
     const str = merged5;
     const match = str.match(item10010);
     const withResult = match.with({ type: "OtaCheckAttempt" }, (result) => {

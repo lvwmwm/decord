@@ -1,12 +1,12 @@
-// Module ID: 14396
-// Function ID: 14397
+// Module ID: 14404
+// Function ID: 14405
 // Name: coercePlatformTypeToConsoleType
-// Dependencies: [7871, 1071, 2]
+// Dependencies: [7875, 1071, 2]
 // Exports: coerceConsoleTypeToPlatformType, coercePlatformTypeToConsoleType
 
-// Module 14396 (coercePlatformTypeToConsoleType)
+// Module 14404 (coercePlatformTypeToConsoleType)
 import Constants from "Constants" /* 1071 */;
-import GameConsoleConstants from "GameConsoleConstants" /* 7871 */;
+import GameConsoleConstants from "GameConsoleConstants" /* 7875 */;
 import size from "module_2" /* 2 */;
 
 const GameConsoleTypes = GameConsoleConstants.GameConsoleTypes;
@@ -26,6 +26,7 @@ export function coercePlatformTypeToConsoleType(type) {
   }
 }
 export function coerceConsoleTypeToPlatformType(arg0, arr) {
+  let constants;
   if (GameConsoleTypes.XBOX === arg0) {
     return PlatformTypes.XBOX;
   } else if (tmp.PLAYSTATION === arg0) {

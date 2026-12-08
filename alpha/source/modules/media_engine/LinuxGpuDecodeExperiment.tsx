@@ -1,10 +1,10 @@
-// Module ID: 5521
-// Function ID: 5522
+// Module ID: 5524
+// Function ID: 5525
 // Name: LinuxGpuDecodeExperiment
 // Dependencies: [1454, 2]
 // Exports: getLinuxGpuDecodeExperimentConfig
 
-// Module 5521 (LinuxGpuDecodeExperiment)
+// Module 5524 (LinuxGpuDecodeExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

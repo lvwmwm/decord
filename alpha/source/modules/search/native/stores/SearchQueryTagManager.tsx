@@ -1,11 +1,11 @@
-// Module ID: 13228
-// Function ID: 13229
+// Module ID: 13238
+// Function ID: 13239
 // Name: SearchQueryTagManager
-// Dependencies: [9035, 9034, 2]
+// Dependencies: [9043, 9042, 2]
 
-// Module 13228 (SearchQueryTagManager)
-import TrackingConstants from "TrackingConstants" /* 9034 */;
-import SearchConstants from "SearchConstants" /* 9035 */;
+// Module 13238 (SearchQueryTagManager)
+import TrackingConstants from "TrackingConstants" /* 9042 */;
+import SearchConstants from "SearchConstants" /* 9043 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -90,6 +90,7 @@ class SearchQueryTagManager {
     return found.every((channelId) => null != channelId.channelId);
   }
   hasUserAddedTags() {
+    let constants;
     const tags = this.tags;
     const found = tags.filter(isComplete);
     return found.some((location) => location.location !== constants.CLIENT_AUTO_ADD);
@@ -162,6 +163,7 @@ class SearchQueryTagManager {
     }
   }
   removeAnyPrefixTags() {
+    let constants;
     const tags = this.tags;
     this.tags = tags.filter((type) => type.type !== constants.PREFIX);
     this.markChanged();

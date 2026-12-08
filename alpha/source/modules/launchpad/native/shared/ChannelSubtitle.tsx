@@ -1,15 +1,15 @@
-// Module ID: 19819
-// Function ID: 19820
+// Module ID: 19832
+// Function ID: 19833
 // Name: ChannelSubtitle
-// Dependencies: [19, 5745, 21, 19424, 5708, 18378, 10876, 10884, 2]
+// Dependencies: [19, 5748, 21, 19437, 5711, 18392, 10886, 10894, 2]
 // Exports: renderChannelSubtitle
 
-// Module 19819 (ChannelSubtitle)
+// Module 19832 (ChannelSubtitle)
 import Fragment from "Fragment" /* 21 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5745 */;
-import MessagePreviewMarkup from "MessagePreviewMarkup" /* 10876 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19424 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5748 */;
+import MessagePreviewMarkup from "MessagePreviewMarkup" /* 10886 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19437 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

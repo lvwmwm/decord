@@ -1,21 +1,21 @@
-// Module ID: 16243
-// Function ID: 16244
+// Module ID: 16256
+// Function ID: 16257
 // Name: AccessibilityManager
-// Dependencies: [5, 17, 5187, 1071, 1196, 16244, 572, 1258, 16247, 11589, 16245, 5246, 5193, 2]
+// Dependencies: [5, 17, 5190, 1071, 1196, 16257, 572, 1258, 16260, 11598, 16258, 5249, 5196, 2]
 
-// Module 16243 (AccessibilityManager)
+// Module 16256 (AccessibilityManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import ThemeConstants from "ThemeConstants" /* 1196 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ThemeActionCreators from "ThemeActionCreators" /* 5246 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11589 */;
-import AccessibilitySystemFeaturesDefault from "AccessibilitySystemFeatures" /* 16244 */;
-import AccessibilityPreferencesSharedValue from "AccessibilityPreferencesSharedValue" /* 16245 */;
-import react_native from "react-native" /* 16247 */;
+import ThemeActionCreators from "ThemeActionCreators" /* 5249 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11598 */;
+import AccessibilitySystemFeaturesDefault from "AccessibilitySystemFeatures" /* 16257 */;
+import AccessibilityPreferencesSharedValue from "AccessibilityPreferencesSharedValue" /* 16258 */;
+import react_native from "react-native" /* 16260 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_native2 from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import AccessibilityStore from "AccessibilityStore" /* 5190 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, set;
@@ -28,6 +28,7 @@ const SystemTheme = ThemeConstants.SystemTheme;
 let obj = {
   init() {
     let colorblindMode;
+    let constants;
     const self = this;
     let obj = AccessibilitySystemFeaturesDefault;
     obj.init();

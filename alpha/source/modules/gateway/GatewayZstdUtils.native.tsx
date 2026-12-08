@@ -1,20 +1,18 @@
-// Module ID: 15472
-// Function ID: 15473
+// Module ID: 15485
+// Function ID: 15486
 // Name: react-native
-// Dependencies: [15473, 2]
+// Dependencies: [15486, 2]
 // Exports: createZstdContextWeb, supportsZstd
 
-// Module 15472 (react-native)
-import react_nativeDefault from "react-native" /* 15473 */;
+// Module 15485 (react-native)
+import react_nativeDefault from "react-native" /* 15486 */;
 import size from "module_2" /* 2 */;
-
-let constants;
 
 const result = size.fileFinishedImporting("modules/gateway/GatewayZstdUtils.native.tsx");
 
 export function supportsZstd() {
   const obj = react_nativeDefault;
-  constants = obj.getConstants();
+  const constants = obj.getConstants();
   let flag;
   if (constants != null) {
     flag = constants.supportsZstd;

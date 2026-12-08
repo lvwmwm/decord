@@ -1,16 +1,16 @@
-// Module ID: 9131
-// Function ID: 9132
+// Module ID: 9139
+// Function ID: 9140
 // Name: DefaultChannelThresholdUtils
-// Dependencies: [5, 5057, 7412, 7413, 1071, 7411, 7418, 1083, 5615, 1113, 2]
+// Dependencies: [5, 5060, 7415, 7416, 1071, 7414, 7421, 1083, 5618, 1113, 2]
 // Exports: checkChattableChannelThresholdMetAfterChannelPermissionDeny, isDefaultChannelThresholdMetAfterDelete
 
-// Module 9131 (DefaultChannelThresholdUtils)
+// Module 9139 (DefaultChannelThresholdUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import GuildOnboardingPromptsActionCreators from "GuildOnboardingPromptsActionCreators" /* 7411 */;
-import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 7413 */;
+import GuildOnboardingPromptsActionCreators from "GuildOnboardingPromptsActionCreators" /* 7414 */;
+import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 7416 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7412 */;
+import GuildStore from "GuildStore" /* 5060 */;
+import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7415 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -82,6 +82,7 @@ function isChattableChannelThresholdMetAfterChannelChange() {
   return obj(...arguments);
 }
 obj = function _isChattableChannelThresholdMetAfterChannelChange() {
+  let constants;
   obj = _asyncToGenerator(async (arg0, value, arg2) => {
     let closure_3;
     let closure_4;
@@ -241,6 +242,7 @@ obj = function _isChattableChannelThresholdMetAfterChannelChange() {
 };
 obj = function _checkChattableChannelThresholdMetAfterChannelPermissionDeny() {
   let advancedMode;
+  let constants;
   obj = _asyncToGenerator(async (arg0, arg1, arg2) => {
     let closure_3;
     let closure_4;

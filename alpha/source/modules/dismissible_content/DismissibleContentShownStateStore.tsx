@@ -1,21 +1,21 @@
-// Module ID: 5027
-// Function ID: 5028
+// Module ID: 5029
+// Function ID: 5030
 // Name: DismissibleContentShownStateStore
-// Dependencies: [5, 5028, 5029, 5022, 1071, 559, 1260, 5023, 1287, 5030, 1265, 504, 5031, 572, 2]
+// Dependencies: [5, 5030, 5031, 5024, 1071, 559, 1260, 5025, 1287, 5032, 1265, 5033, 504, 5034, 572, 2]
 // Exports: addCandidateContent, default, getCurrentFatigableWinner, getCurrentlyShownCounts, getLastShownDismissibleContent, isAnyContentShown, isContentShown, isPostConnectionOpen, isStateInCooldown, removeCandidateContent, reset, resetFatigueCooldown, useIsAnyContentShown, useIsContentShown
 
-// Module 5027 (DismissibleContentShownStateStore)
+// Module 5029 (DismissibleContentShownStateStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import react_native from "react-native" /* 1265 */;
-import DismissibleContentFatigueConfig from "DismissibleContentFatigueConfig" /* 5023 */;
-import Timers from "Timers" /* 5030 */;
-import isActionRequiredDefault from "isActionRequired" /* 5031 */;
+import DismissibleContentFatigueConfig from "DismissibleContentFatigueConfig" /* 5025 */;
+import Timers from "Timers" /* 5032 */;
+import isActionRequiredDefault from "isActionRequired" /* 5034 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import LoginRequiredActionStore from "LoginRequiredActionStore" /* 5028 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 5029 */;
-import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5022 */;
+import LoginRequiredActionStore from "LoginRequiredActionStore" /* 5030 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 5031 */;
+import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5024 */;
 import Constants from "Constants" /* 1071 */;
 import module_1260 from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
@@ -25,14 +25,14 @@ let body, closure_3, closure_4, context, dependencyMap;
 
 let metroImportAll;
 let metroImportDefault;
-const f88645 = (item) => {
+const f88756 = (item) => {
   content = undefined;
   if (content != null) {
     content = content.content;
   }
   return item !== content;
 };
-const f88647 = () => {
+const f88758 = () => {
   state.setState(() => {
     obj = { candidates: new Map(), shownFatigableCandidate: null, prevFatigableCandidate: null, recentlyShown: [], currentlyShown: new Set(), currentlyShownGroup: new Set(), lastWinnerTime: 0, postConnectionOpen: true };
     new Map();
@@ -86,6 +86,7 @@ function withContent(currentlyShown, content) {
   }
 }
 let obj = function _arbitrateCandidates() {
+  let constants;
   let pending;
   obj = _asyncToGenerator(async (context, arg1) => {
     context = arg1;
@@ -260,7 +261,7 @@ function withUpdateWinner(candidates, arg1) {
           const items1 = [];
           HermesBuiltin.arraySpread(items1, candidates3.keys(), 0);
           const shownFatigableCandidate = candidates.shownFatigableCandidate;
-          const found = items1.filter(f88645);
+          const found = items1.filter(f88756);
           const tmp9 = withContent;
           if (null != shownFatigableCandidate) {
             if (null != shownFatigableCandidate.content) {
@@ -579,7 +580,7 @@ let _require = _asyncToGenerator(async (arg0, value) => {
                 const items = [];
                 HermesBuiltin.arraySpread(items, candidates.keys(), 0);
                 const shownFatigableCandidate = obj.shownFatigableCandidate;
-                let found = items.filter(f88645);
+                let found = items.filter(f88756);
                 const tmp11 = closure_2_14;
                 if (null != shownFatigableCandidate) {
                   if (null != shownFatigableCandidate.content) {
@@ -640,7 +641,7 @@ DismissibleContentShownStateStore.displayName = "DismissibleContentShownStateSto
 obj = {
   CONNECTION_OPEN() {
     obj = react_native;
-    obj.batchUpdates(f88647);
+    obj.batchUpdates(f88758);
     closure_10 = {};
     c11 = null;
     closure_9.succeed();
@@ -649,7 +650,7 @@ obj = {
   LOGOUT() {
     let state;
     obj = react_native;
-    obj.batchUpdates(f88647);
+    obj.batchUpdates(f88758);
     closure_10 = {};
     c11 = null;
     closure_9.succeed();
@@ -730,57 +731,85 @@ export function removeCandidateContent(arg0, arg1) {
       const merged = Object.assign(candidates);
       new Map(candidates.candidates);
       new Set(candidates.currentlyShown);
-      const shownFatigableCandidate = obj.shownFatigableCandidate;
-      content = undefined;
       new Set(candidates.currentlyShownGroup);
-      if (shownFatigableCandidate != null) {
-        content = shownFatigableCandidate.content;
+      if (closure_1_1) {
+        candidates = obj.candidates;
+        if (!candidates.has(closure_1_0.content)) {
+          const obj2 = closure_1(c2[11]);
+          if (obj2.getConfig({ location: "dismissible_content_unchanged_pool_removal" }).enabled) {
+            const candidates2 = obj.candidates;
+            candidates2.delete(closure_1_0.content);
+            if (null != closure_1_0) {
+              if (null != closure_1_0.content) {
+                const currentlyShown = obj.currentlyShown;
+                currentlyShown.delete(closure_1_0.content);
+              }
+              if (null != closure_1_0.groupName) {
+                const currentlyShownGroup = obj.currentlyShownGroup;
+                currentlyShownGroup.delete(closure_1_0.groupName);
+              }
+              const shownFatigableCandidate = obj.shownFatigableCandidate;
+              let content;
+              if (shownFatigableCandidate != null) {
+                content = shownFatigableCandidate.content;
+              }
+              if (content === closure_1_0.content) {
+                obj.shownFatigableCandidate = null;
+              }
+            }
+            return obj;
+          }
+        }
       }
-      closure_3 = content === content.content;
-      const tmp7 = closure_1_1;
-      if (tmp7) {
-        const candidates2 = obj.candidates;
-        candidates2.delete(content.content);
-        const tmp13 = withUpdateWinner;
-        if (null != content) {
-          if (null != content.content) {
-            const currentlyShown2 = obj.currentlyShown;
-            currentlyShown2.delete(content.content);
+      const shownFatigableCandidate2 = obj.shownFatigableCandidate;
+      let content1;
+      if (shownFatigableCandidate2 != null) {
+        content1 = shownFatigableCandidate2.content;
+      }
+      closure_3 = content1 === closure_1_0.content;
+      if (closure_1_1) {
+        const candidates4 = obj.candidates;
+        candidates4.delete(closure_1_0.content);
+        const tmp21 = withUpdateWinner;
+        if (null != closure_1_0) {
+          if (null != closure_1_0.content) {
+            const currentlyShown3 = obj.currentlyShown;
+            currentlyShown3.delete(closure_1_0.content);
           }
-          if (null != content.groupName) {
-            const currentlyShownGroup2 = obj.currentlyShownGroup;
-            currentlyShownGroup2.delete(content.groupName);
+          if (null != closure_1_0.groupName) {
+            const currentlyShownGroup3 = obj.currentlyShownGroup;
+            currentlyShownGroup3.delete(closure_1_0.groupName);
           }
-          const shownFatigableCandidate3 = obj.shownFatigableCandidate;
-          let content1;
-          if (shownFatigableCandidate3 != null) {
-            content1 = shownFatigableCandidate3.content;
+          const shownFatigableCandidate4 = obj.shownFatigableCandidate;
+          let content2;
+          if (shownFatigableCandidate4 != null) {
+            content2 = shownFatigableCandidate4.content;
           }
-          if (content1 === content.content) {
+          if (content2 === closure_1_0.content) {
             obj.shownFatigableCandidate = null;
           }
         }
-        const tmp13Result = tmp13(obj, null);
-        closure_2 = tmp13Result;
-        return tmp13Result.state;
+        const tmp21Result = tmp21(obj, null);
+        closure_2 = tmp21Result;
+        return tmp21Result.state;
       } else {
-        candidates = obj.candidates;
-        candidates.delete(content.content);
-        if (null != content) {
-          if (null != content.content) {
-            const currentlyShown = obj.currentlyShown;
-            currentlyShown.delete(content.content);
+        const candidates3 = obj.candidates;
+        candidates3.delete(closure_1_0.content);
+        if (null != closure_1_0) {
+          if (null != closure_1_0.content) {
+            const currentlyShown2 = obj.currentlyShown;
+            currentlyShown2.delete(closure_1_0.content);
           }
-          if (null != content.groupName) {
-            const currentlyShownGroup = obj.currentlyShownGroup;
-            currentlyShownGroup.delete(content.groupName);
+          if (null != closure_1_0.groupName) {
+            const currentlyShownGroup2 = obj.currentlyShownGroup;
+            currentlyShownGroup2.delete(closure_1_0.groupName);
           }
-          const shownFatigableCandidate2 = obj.shownFatigableCandidate;
-          let content2;
-          if (shownFatigableCandidate2 != null) {
-            content2 = shownFatigableCandidate2.content;
+          const shownFatigableCandidate3 = obj.shownFatigableCandidate;
+          let content3;
+          if (shownFatigableCandidate3 != null) {
+            content3 = shownFatigableCandidate3.content;
           }
-          if (content2 === content.content) {
+          if (content3 === closure_1_0.content) {
             obj.shownFatigableCandidate = null;
           }
         }
@@ -790,7 +819,6 @@ export function removeCandidateContent(arg0, arg1) {
     });
   });
   if (null != dependencyMap) {
-    let tmp7 = applyWinnerUpdateResult;
     applyWinnerUpdateResult(dependencyMap, c3);
   } else {
     const tmp2 = c4;
@@ -858,7 +886,7 @@ export function getCurrentlyShownCounts() {
 }
 export function reset() {
   obj = react_native;
-  obj.batchUpdates(f88647);
+  obj.batchUpdates(f88758);
   closure_10 = {};
   c11 = null;
   closure_9.succeed();

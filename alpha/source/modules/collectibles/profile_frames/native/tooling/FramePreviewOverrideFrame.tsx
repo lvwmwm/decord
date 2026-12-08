@@ -1,17 +1,17 @@
-// Module ID: 8789
-// Function ID: 8790
+// Module ID: 8797
+// Function ID: 8798
 // Name: FramePreviewOverrideFrame
-// Dependencies: [19, 17, 8787, 7661, 21, 5186, 5904, 2]
+// Dependencies: [19, 17, 8795, 7665, 21, 5189, 5907, 2]
 // Exports: default
 
-// Module 8789 (FramePreviewOverrideFrame)
+// Module 8797 (FramePreviewOverrideFrame)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import Constants from "Constants" /* 7661 */;
+import FastImageDefault from "FastImage" /* 5907 */;
+import Constants from "Constants" /* 7665 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ProfileFrameConstants from "ProfileFrameConstants" /* 8787 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import ProfileFrameConstants from "ProfileFrameConstants" /* 8795 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size_mod from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -148,6 +148,7 @@ export default function FramePreviewOverrideFrame(override) {
   const items = [override.layers, frameOrder, profileThemeType, filterLayer];
   const tmp = overflowHorizontal();
   const memo = react.useMemo(() => {
+    let constants;
     const layers = override.layers;
     return layers.filter((order) => {
       let tmp2 = null == frameOrder || tmp === order.order;

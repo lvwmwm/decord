@@ -1,14 +1,14 @@
-// Module ID: 20395
-// Function ID: 20396
+// Module ID: 20408
+// Function ID: 20409
 // Name: AutomodTriggerConfigs
-// Dependencies: [19, 12435, 1113, 19240, 20396, 2]
+// Dependencies: [19, 12445, 1113, 19253, 20409, 2]
 // Exports: checkTriggerTypeForFlag, getAvailableActionTypes, getDefaultTriggerMetadataForTriggerType, useAvailableTriggerTypes, validateRuleByTriggerConfigOrThrow
 
-// Module 20395 (AutomodTriggerConfigs)
+// Module 20408 (AutomodTriggerConfigs)
 import intl2 from "intl" /* 1113 */;
-import guild_automod_PermissionUtils from "guild_automod/PermissionUtils" /* 19240 */;
+import guild_automod_PermissionUtils from "guild_automod/PermissionUtils" /* 19253 */;
 import react from "react" /* 19 */;
-import Constants from "Constants" /* 12435 */;
+import Constants from "Constants" /* 12445 */;
 import size from "module_2" /* 2 */;
 
 let availableActionTypes;
@@ -246,6 +246,7 @@ export function useAvailableTriggerTypes(guildId) {
   isApplicationRuleEnabled = obj2.useIsApplicationRuleEnabled(guildId);
   const items = [isUserProfileRuleEnabled, isApplicationRuleEnabled];
   return react.useMemo(() => {
+    let constants;
     const keys = Object.keys(obj12);
     return keys.reduce((acc, item) => {
       const arr = obj12[item];

@@ -1,11 +1,11 @@
-// Module ID: 8695
-// Function ID: 8696
+// Module ID: 8703
+// Function ID: 8704
 // Name: usePromotionForApplication
-// Dependencies: [8664, 504, 2]
+// Dependencies: [8672, 504, 2]
 // Exports: default
 
-// Module 8695 (usePromotionForApplication)
-import StorefrontPromotionStore from "StorefrontPromotionStore" /* 8664 */;
+// Module 8703 (usePromotionForApplication)
+import StorefrontPromotionStore from "StorefrontPromotionStore" /* 8672 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

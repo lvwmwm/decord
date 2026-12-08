@@ -1,10 +1,10 @@
-// Module ID: 9845
-// Function ID: 9846
+// Module ID: 9851
+// Function ID: 9852
 // Name: fetchDeveloperApplications
 // Dependencies: [5, 2147, 1071, 572, 1287, 2]
 // Exports: fetchDeveloperApplications
 
-// Module 9845 (fetchDeveloperApplications)
+// Module 9851 (fetchDeveloperApplications)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
@@ -15,6 +15,7 @@ import size from "module_2" /* 2 */;
 let c4, c5;
 
 let obj = function _fetchDeveloperApplications() {
+  let constants;
   obj = _asyncToGenerator(async (arg0, value) => {
     if (c5 === 2) {
       c5 = 3;

@@ -1,10 +1,10 @@
-// Module ID: 19016
-// Function ID: 19017
+// Module ID: 19029
+// Function ID: 19030
 // Name: conjureDatabaseLock
 // Dependencies: [5, 19, 2]
 // Exports: useConjureDatabaseBusy, withConjureDatabaseLock
 
-// Module 19016 (conjureDatabaseLock)
+// Module 19029 (conjureDatabaseLock)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

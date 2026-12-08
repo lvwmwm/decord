@@ -1,13 +1,13 @@
-// Module ID: 5359
-// Function ID: 5360
+// Module ID: 5362
+// Function ID: 5363
 // Name: GuildThemePresets
-// Dependencies: [1082, 671, 5360, 2]
+// Dependencies: [1082, 671, 5363, 2]
 // Exports: getDefaultGuildThemePresetSettings, getGuildThemePreset, getGuildThemePresetAppearance, getGuildThemeToneRange, getHueAdjustedColor, getLinearGradientForGuildThemePreset, getRandomSingleColorGuildTheme, getSaturationPinnedColor, getSingleColorGuildThemeGradientColors, getThemeAdjustedToneColor, getToneAdjustedColor
 
-// Module 5359 (GuildThemePresets)
+// Module 5362 (GuildThemePresets)
 import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1082 */;
-import CustomThemesRandomUtils from "CustomThemesRandomUtils" /* 5360 */;
+import CustomThemesRandomUtils from "CustomThemesRandomUtils" /* 5363 */;
 import size from "module_2" /* 2 */;
 
 let items1;
@@ -128,7 +128,7 @@ export function getGuildThemePreset(presetId) {
   return tmp;
 }
 export function getDefaultGuildThemePresetSettings() {
-  return { presetId: mapped[0].id, customUserThemeSettings: "t" };
+  return { presetId: mapped[0].id, customUserThemeSettings: "isArray" };
 }
 export function getGuildThemePresetAppearance(preset, stateFromStores) {
   return stateFromStores === ThemeTypes.LIGHT ? preset.lightAppearance : preset.darkAppearance;

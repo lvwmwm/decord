@@ -1,14 +1,14 @@
-// Module ID: 18934
-// Function ID: 18935
+// Module ID: 18947
+// Function ID: 18948
 // Name: ConjureManagedCopyStatus
-// Dependencies: [19, 21, 18925, 5707, 575, 5708, 1113, 4338, 18935, 2]
+// Dependencies: [19, 21, 18938, 5710, 575, 5711, 1113, 4340, 18948, 2]
 // Exports: default
 
-// Module 18934 (ConjureManagedCopyStatus)
+// Module 18947 (ConjureManagedCopyStatus)
 import nativeDefault from "native" /* 575 */;
-import _modDef4338 from "module_4338" /* 4338 */;
-import useConjureManagedCopy from "useConjureManagedCopy" /* 18925 */;
-import conjureManagedCopyStatusText from "conjureManagedCopyStatusText" /* 18935 */;
+import _modDef4340 from "module_4340" /* 4340 */;
+import useConjureManagedCopy from "useConjureManagedCopy" /* 18938 */;
+import conjureManagedCopyStatusText from "conjureManagedCopyStatusText" /* 18948 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -35,16 +35,16 @@ export default function ConjureManagedCopyStatus(projectId) {
     let str;
     const updatesPaused = tmp3.updatesPaused;
     const obj2 = { spacing: nativeDefault.space.PX_4, children: items };
-    const Stack = tmp4(5707).Stack;
-    const obj3 = { variant: "body-md/medium", color: "text-default", children: intl.string(_modDef4338["+QBNDE"]) };
-    const Text = tmp4(5708).Text;
+    const Stack = tmp4(5710).Stack;
+    const obj3 = { variant: "body-md/medium", color: "text-default", children: intl.string(_modDef4340["+QBNDE"]) };
+    const Text = tmp4(5711).Text;
     intl = tmp4(1113).intl;
     items = [_false(Text, obj3), , ];
     const obj4 = { variant: "body-sm/normal", color: "text-subtle", children: tmp4Result.conjureCopySourceLine(tmp3, updatesPaused) };
-    const Text2 = tmp4(5708).Text;
+    const Text2 = tmp4(5711).Text;
     tmp4Result = conjureManagedCopyStatusText;
     items[1] = _false(Text2, obj4);
-    const Text3 = tmp4(5708).Text;
+    const Text3 = tmp4(5711).Text;
     const tmp7 = React3;
     const tmp8 = _false;
     if (updatesPaused) {

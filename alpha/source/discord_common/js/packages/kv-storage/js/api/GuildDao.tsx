@@ -1,11 +1,11 @@
-// Module ID: 5076
-// Function ID: 5077
+// Module ID: 5079
+// Function ID: 5080
 // Name: GuildDao
-// Dependencies: [5069, 5071, 2]
+// Dependencies: [5072, 5074, 2]
 
-// Module 5076 (GuildDao)
-import Table from "Table" /* 5069 */;
-import TableId from "TableId" /* 5071 */;
+// Module 5079 (GuildDao)
+import Table from "Table" /* 5072 */;
+import TableId from "TableId" /* 5074 */;
 import size from "module_2" /* 2 */;
 
 class GuildDao {

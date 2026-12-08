@@ -1,21 +1,21 @@
-// Module ID: 15061
-// Function ID: 15062
+// Module ID: 15074
+// Function ID: 15075
 // Name: BotPermissions
-// Dependencies: [32, 19, 17, 21, 5186, 575, 5123, 1083, 7799, 12379, 5707, 6884, 5708, 1113, 2]
+// Dependencies: [32, 19, 17, 21, 5189, 575, 5126, 1083, 7803, 12389, 5710, 6887, 5711, 1113, 2]
 // Exports: default
 
-// Module 15061 (BotPermissions)
+// Module 15074 (BotPermissions)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import Stack_Stack from "Stack/Stack" /* 5707 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import XSmallIcon from "XSmallIcon" /* 6884 */;
-import permissions from "permissions" /* 7799 */;
+import Stack_Stack from "Stack/Stack" /* 5710 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import XSmallIcon from "XSmallIcon" /* 6887 */;
+import permissions from "permissions" /* 7803 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

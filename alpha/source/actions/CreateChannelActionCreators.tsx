@@ -1,18 +1,18 @@
-// Module ID: 9128
-// Function ID: 9129
+// Module ID: 9136
+// Function ID: 9137
 // Name: CreateChannelActionCreators
-// Dependencies: [6046, 1071, 1081, 572, 5860, 1266, 5047, 1287, 7564, 7559, 7971, 2]
+// Dependencies: [6049, 1071, 1081, 572, 5863, 1266, 5050, 1287, 7567, 7562, 7975, 2]
 
-// Module 9128 (CreateChannelActionCreators)
+// Module 9136 (CreateChannelActionCreators)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import TypeUtils from "TypeUtils" /* 5047 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5860 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7559 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7564 */;
-import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 7971 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
+import TypeUtils from "TypeUtils" /* 5050 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5863 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7562 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7567 */;
+import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 7975 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6049 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -95,7 +95,7 @@ let obj = {
         obj2.application_id = applicationId;
       }
     }
-    const tmpResult = tmp(5860);
+    const tmpResult = tmp(5863);
     const request = { url: closure_6.GUILD_CHANNELS(guildId), body: obj2, oldFormErrors: true, trackedActionData: obj3, rejectWithError: obj5.rejectWithMigratedError() };
     const post = tmpResult.post;
     obj3 = {

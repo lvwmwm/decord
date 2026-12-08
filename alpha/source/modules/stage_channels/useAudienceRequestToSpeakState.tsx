@@ -1,11 +1,11 @@
-// Module ID: 5797
-// Function ID: 5798
+// Module ID: 5800
+// Function ID: 5801
 // Name: useAudienceRequestToSpeakState
-// Dependencies: [5392, 504, 2]
+// Dependencies: [5395, 504, 2]
 // Exports: default, getAudienceRequestToSpeakState
 
-// Module 5797 (useAudienceRequestToSpeakState)
-import VoiceStateStore from "VoiceStateStore" /* 5392 */;
+// Module 5800 (useAudienceRequestToSpeakState)
+import VoiceStateStore from "VoiceStateStore" /* 5395 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,20 +1,20 @@
-// Module ID: 16802
-// Function ID: 16803
+// Module ID: 16815
+// Function ID: 16816
 // Name: FamilyCenterParentVerificationNotice
-// Dependencies: [17, 21, 5186, 575, 7975, 5844, 16796, 8339, 16803, 8036, 2]
+// Dependencies: [17, 21, 5189, 575, 7979, 5847, 16809, 8346, 16816, 8042, 2]
 // Exports: default
 
-// Module 16802 (FamilyCenterParentVerificationNotice)
+// Module 16815 (FamilyCenterParentVerificationNotice)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5844 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7975 */;
-import InlineNotice2 from "InlineNotice" /* 8036 */;
-import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8339 */;
-import useUserAgeGroupDefault from "useUserAgeGroup" /* 16796 */;
-import FamilyCenterAgeConfirmationCopy from "FamilyCenterAgeConfirmationCopy" /* 16803 */;
-import createStyles from "createStyles" /* 5186 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5847 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7979 */;
+import InlineNotice2 from "InlineNotice" /* 8042 */;
+import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8346 */;
+import useUserAgeGroupDefault from "useUserAgeGroup" /* 16809 */;
+import FamilyCenterAgeConfirmationCopy from "FamilyCenterAgeConfirmationCopy" /* 16816 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

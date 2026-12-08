@@ -1,13 +1,13 @@
-// Module ID: 19403
-// Function ID: 19404
+// Module ID: 19416
+// Function ID: 19417
 // Name: SearchHistoryStore
-// Dependencies: [9035, 5047, 12, 504, 572, 2]
+// Dependencies: [9043, 5050, 12, 504, 572, 2]
 
-// Module 19403 (SearchHistoryStore)
+// Module 19416 (SearchHistoryStore)
 import _mod12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SearchConstants from "SearchConstants" /* 9035 */;
+import SearchConstants from "SearchConstants" /* 9043 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -22,6 +22,7 @@ class SearchHistory {
     return merged;
   }
   deserialize(arr) {
+    let constants;
     this.items = arr.slice(0, 3);
     const items = this.items;
     this.items = items.filter((type) => {

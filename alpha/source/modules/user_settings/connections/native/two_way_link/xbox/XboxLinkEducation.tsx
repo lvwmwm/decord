@@ -1,23 +1,23 @@
-// Module ID: 7880
-// Function ID: 7881
+// Module ID: 7884
+// Function ID: 7885
 // Name: XboxLinkEducation
-// Dependencies: [19, 17, 1071, 21, 5186, 7864, 2194, 7881, 5904, 5708, 1113, 7568, 5722, 2]
+// Dependencies: [19, 17, 1071, 21, 5189, 7868, 2194, 7885, 5907, 5711, 1113, 7571, 5725, 2]
 // Exports: default
 
-// Module 7880 (XboxLinkEducation)
+// Module 7884 (XboxLinkEducation)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import components_Button_Button from "components/Button/Button" /* 5722 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7568 */;
-import TwoWayLinkStyles from "TwoWayLinkStyles" /* 7864 */;
-import _modDef7881 from "module_7881" /* 7881 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import components_Button_Button from "components/Button/Button" /* 5725 */;
+import FastImageDefault from "FastImage" /* 5907 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7571 */;
+import TwoWayLinkStyles from "TwoWayLinkStyles" /* 7868 */;
+import _modDef7885 from "module_7885" /* 7885 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -46,7 +46,7 @@ export default function XboxLinkEducation(onClose) {
   const obj3 = { style: twoWayLinkStyles.container, children: items1 };
   const obj4 = { style: twoWayLinkStyles.content, children: items };
   const memo = react.useMemo(() => {
-    const obj = { uri: _modDef7881 };
+    const obj = { uri: _modDef7885 };
     return obj;
   }, []);
   items = [, , ];

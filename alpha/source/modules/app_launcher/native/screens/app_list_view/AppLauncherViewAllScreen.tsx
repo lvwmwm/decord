@@ -1,24 +1,24 @@
-// Module ID: 13086
-// Function ID: 13087
+// Module ID: 13096
+// Function ID: 13097
 // Name: AppLauncherViewAllScreen
-// Dependencies: [19, 17, 1504, 21, 5186, 575, 13015, 1633, 12118, 12926, 8246, 6809, 1113, 6832, 5708, 1188, 12978, 12931, 13013, 12983, 12986, 12987, 12927, 12119, 2]
+// Dependencies: [19, 17, 1504, 21, 5189, 575, 13025, 1633, 12128, 12936, 8253, 6812, 1113, 6835, 5711, 1188, 12988, 12941, 13023, 12993, 12996, 12997, 12937, 12129, 2]
 // Exports: default
 
-// Module 13086 (AppLauncherViewAllScreen)
+// Module 13096 (AppLauncherViewAllScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import Pressables from "Pressables" /* 6809 */;
-import ArrowLargeLeftIcon2 from "ArrowLargeLeftIcon" /* 6832 */;
-import AppLauncherContext from "AppLauncherContext" /* 12118 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 12926 */;
-import AppLauncherBackButton from "AppLauncherBackButton" /* 13015 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import Pressables from "Pressables" /* 6812 */;
+import ArrowLargeLeftIcon2 from "ArrowLargeLeftIcon" /* 6835 */;
+import AppLauncherContext from "AppLauncherContext" /* 12128 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 12936 */;
+import AppLauncherBackButton from "AppLauncherBackButton" /* 13025 */;
 import react from "react" /* 19 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1504 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size_mod from "module_2" /* 2 */;
 
 let navigation;
@@ -30,7 +30,7 @@ let obj3;
 let obj4;
 let size;
 let tmp;
-const ApplicationCommandTypes = tmp(8246);
+const ApplicationCommandTypes = tmp(8253);
 const View = react_native.View;
 const DEFAULT_CONTENT_PADDING = AppLauncherNativeConstants.DEFAULT_CONTENT_PADDING;
 const FLASH_LIST_ITEM_IMPRESSION_VIEWABILITY_CONFIG = AppLauncherNativeConstants.FLASH_LIST_ITEM_IMPRESSION_VIEWABILITY_CONFIG;

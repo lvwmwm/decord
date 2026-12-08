@@ -1,17 +1,17 @@
-// Module ID: 6600
-// Function ID: 6601
+// Module ID: 6603
+// Function ID: 6604
 // Name: GuildJoinRequestActionCreators
-// Dependencies: [5, 5039, 6011, 5220, 1071, 5222, 572, 1287, 6601, 5615, 1113, 6020, 2]
+// Dependencies: [5, 5042, 6014, 5223, 1071, 5225, 572, 1287, 6604, 5618, 1113, 6023, 2]
 
-// Module 6600 (GuildJoinRequestActionCreators)
+// Module 6603 (GuildJoinRequestActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import ChannelRecord from "ChannelRecord" /* 5039 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5220 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5222 */;
-import GuildJoinRequestAnalyticUtils from "GuildJoinRequestAnalyticUtils" /* 6601 */;
+import ChannelRecord from "ChannelRecord" /* 5042 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5223 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5225 */;
+import GuildJoinRequestAnalyticUtils from "GuildJoinRequestAnalyticUtils" /* 6604 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6011 */;
+import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6014 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -353,6 +353,7 @@ obj = function _updateGuildJoinRequest() {
     let c7 = 0;
     let c8 = 0;
     const iter = (async (arg0, value, arg2) => {
+      let constants;
       let obj12;
       let obj6;
       let patchResult;
@@ -531,6 +532,7 @@ obj = function _resetGuildJoinRequest() {
   return obj(...arguments);
 };
 obj = function _fetchRequestToJoinGuilds() {
+  let constants;
   obj = _asyncToGenerator(async (arg0, value) => {
     let obj8;
     if (c3 === 2) {

@@ -1,17 +1,17 @@
-// Module ID: 15740
-// Function ID: 15741
+// Module ID: 15753
+// Function ID: 15754
 // Name: WishlistUtils
-// Dependencies: [32, 2172, 8724, 8725, 8726, 1071, 1391, 1113, 7698, 2]
+// Dependencies: [32, 2172, 8732, 8733, 8734, 1071, 1391, 1113, 7702, 2]
 // Exports: buildReorderedWishlistData, createNitroSuggestedSku, isEligibleWishlistItemOnMobile
 
-// Module 15740 (WishlistUtils)
+// Module 15753 (WishlistUtils)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import StorefrontUtils from "StorefrontUtils" /* 7698 */;
-import CollectiblesWishlistItemRecord from "CollectiblesWishlistItemRecord" /* 8724 */;
-import PremiumWishlistItemRecord from "PremiumWishlistItemRecord" /* 8725 */;
-import SKUWishlistItemRecord from "SKUWishlistItemRecord" /* 8726 */;
+import StorefrontUtils from "StorefrontUtils" /* 7702 */;
+import CollectiblesWishlistItemRecord from "CollectiblesWishlistItemRecord" /* 8732 */;
+import PremiumWishlistItemRecord from "PremiumWishlistItemRecord" /* 8733 */;
+import SKUWishlistItemRecord from "SKUWishlistItemRecord" /* 8734 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import SKURecord from "SKURecord" /* 2172 */;
 import size from "module_2" /* 2 */;

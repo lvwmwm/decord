@@ -1,26 +1,26 @@
-// Module ID: 12094
-// Function ID: 12095
+// Module ID: 12104
+// Function ID: 12105
 // Name: CharacterFallbackAbstractUI
-// Dependencies: [19, 21, 12095, 12096, 12097, 6900, 5904, 2]
+// Dependencies: [19, 21, 12105, 12106, 12107, 6903, 5907, 2]
 // Exports: CharacterFallbackAbstractUI
 
-// Module 12094 (CharacterFallbackAbstractUI)
+// Module 12104 (CharacterFallbackAbstractUI)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 6900 */;
-import _modDef12095 from "module_12095" /* 12095 */;
-import _modDef12096 from "module_12096" /* 12096 */;
-import _modDef12097 from "module_12097" /* 12097 */;
+import react_native from "react-native" /* 6903 */;
+import _modDef12105 from "module_12105" /* 12105 */;
+import _modDef12106 from "module_12106" /* 12106 */;
+import _modDef12107 from "module_12107" /* 12107 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef12095 };
+let obj2 = { uri: _modDef12105 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef12096 };
+let obj3 = { uri: _modDef12106 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef12097 };
-({ uri: _modDef12097 });
+obj[3] = { uri: _modDef12107 };
+({ uri: _modDef12107 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/CharacterFallbackAbstractUI.native.tsx");
 

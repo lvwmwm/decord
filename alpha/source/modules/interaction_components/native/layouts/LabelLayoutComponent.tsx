@@ -1,19 +1,19 @@
-// Module ID: 12328
-// Function ID: 12329
+// Module ID: 12338
+// Function ID: 12339
 // Name: LabelLayoutComponent
-// Dependencies: [19, 17, 21, 8608, 2122, 6914, 2]
+// Dependencies: [19, 17, 21, 8616, 2122, 6917, 2]
 // Exports: default
 
-// Module 12328 (LabelLayoutComponent)
+// Module 12338 (LabelLayoutComponent)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Server from "Server" /* 2122 */;
-import ComponentStateContext from "ComponentStateContext" /* 8608 */;
+import ComponentStateContext from "ComponentStateContext" /* 8616 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const Input2 = tmp(6914);
+const Input2 = tmp(6917);
 const View = react_native.View;
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/interaction_components/native/layouts/LabelLayoutComponent.tsx");

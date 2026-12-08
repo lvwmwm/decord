@@ -1,14 +1,14 @@
-// Module ID: 11909
-// Function ID: 11910
+// Module ID: 11918
+// Function ID: 11919
 // Name: ApplicationStreamPreviewStore
-// Dependencies: [5765, 12, 5769, 504, 572, 2]
+// Dependencies: [5768, 12, 5772, 504, 572, 2]
 
-// Module 11909 (ApplicationStreamPreviewStore)
+// Module 11918 (ApplicationStreamPreviewStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import Constants from "Constants" /* 5765 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5769 */;
+import Constants from "Constants" /* 5768 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5772 */;
 import size from "module_2" /* 2 */;
 
 let closure_4, closure_5;
@@ -125,6 +125,7 @@ let obj = {
     set.delete(streamKey);
   },
   VOICE_STATE_UPDATES: function handleVoiceStateUpdates(voiceStates) {
+    let constants;
     voiceStates = voiceStates.voiceStates;
     const tmp = importDefault;
     const tmp2 = dependencyMap;

@@ -1,30 +1,30 @@
-// Module ID: 13062
-// Function ID: 13063
+// Module ID: 13072
+// Function ID: 13073
 // Name: AppLauncherAutocompleteActionSheet
-// Dependencies: [32, 19, 17, 8237, 5057, 1071, 6673, 21, 12, 11168, 5186, 575, 563, 5617, 13057, 13058, 1113, 38, 6800, 5961, 5708, 1188, 13059, 2]
+// Dependencies: [32, 19, 17, 8244, 5060, 1071, 6676, 21, 12, 11178, 5189, 575, 563, 5620, 13067, 13068, 1113, 38, 6803, 5964, 5711, 1188, 13069, 2]
 // Exports: default
 
-// Module 13062 (AppLauncherAutocompleteActionSheet)
+// Module 13072 (AppLauncherAutocompleteActionSheet)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import merged5 from "merged5" /* 5961 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6673 */;
-import TableRow from "TableRow" /* 6800 */;
-import executeCommandDefault from "executeCommand" /* 11168 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13059 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import merged5 from "merged5" /* 5964 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6676 */;
+import TableRow from "TableRow" /* 6803 */;
+import executeCommandDefault from "executeCommand" /* 11178 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13069 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8237 */;
-import GuildStore from "GuildStore" /* 5057 */;
+import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8244 */;
+import GuildStore from "GuildStore" /* 5060 */;
 import Fragment from "Fragment" /* 21 */;
 import module_12 from "module_12" /* 12 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -169,6 +169,7 @@ export default function AppLauncherAutocompleteActionSheet(option) {
   lastErrored = stateFromStoresObject.lastErrored;
   let items2 = [query, autocompleteResults, lastErrored];
   memo = obj.useMemo(function() {
+    let constants;
     const items = [];
     if ("" !== first) {
       const obj = { type: AutoCompleteResultTypes.LABEL, label: tmp2 };

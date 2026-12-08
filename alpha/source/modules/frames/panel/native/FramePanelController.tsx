@@ -1,19 +1,19 @@
-// Module ID: 19886
-// Function ID: 19887
+// Module ID: 19899
+// Function ID: 19900
 // Name: FramePanelController
-// Dependencies: [19, 2170, 5381, 5382, 5384, 21, 504, 16355, 9838, 19860, 19887, 2]
+// Dependencies: [19, 2170, 5384, 5385, 5387, 21, 504, 16368, 9844, 19873, 19900, 2]
 // Exports: default
 
-// Module 19886 (FramePanelController)
+// Module 19899 (FramePanelController)
 import Fragment from "Fragment" /* 21 */;
-import FramesConstants from "FramesConstants" /* 5382 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5384 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9838 */;
-import conjureBackgroundFrames from "conjureBackgroundFrames" /* 16355 */;
-import FramePanelStateContextDefault from "FramePanelStateContext" /* 19887 */;
+import FramesConstants from "FramesConstants" /* 5385 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5387 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9844 */;
+import conjureBackgroundFrames from "conjureBackgroundFrames" /* 16368 */;
+import FramePanelStateContextDefault from "FramePanelStateContext" /* 19900 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2170 */;
-import FramesStore from "FramesStore" /* 5381 */;
+import FramesStore from "FramesStore" /* 5384 */;
 import size from "module_2" /* 2 */;
 
 const asLaunched = FramesConstants.asLaunched;
@@ -24,6 +24,7 @@ let result = size.fileFinishedImporting("modules/frames/panel/native/FramePanelC
 export default function FramePanelController(children) {
   let application;
   let connectedActivityAppId;
+  let constants;
   let currentApp;
   let mainFrame;
   let mode;
@@ -76,6 +77,6 @@ export default function FramePanelController(children) {
       }
     }
   }, items1);
-  const BaseActivityPanelController = mainFrameId(19860).BaseActivityPanelController;
+  const BaseActivityPanelController = mainFrameId(19873).BaseActivityPanelController;
   return <BaseActivityPanelController context={FramePanelStateContextDefault} orientationLockStateForApp={orientationLockStateForApp} mode={mode} hasConnectedActivity={null != mainFrameId} connectedActivityAppId={connectedActivityAppId} currentApp={currentApp} updateActivityPanelMode={callback}>{children}</BaseActivityPanelController>;
 };

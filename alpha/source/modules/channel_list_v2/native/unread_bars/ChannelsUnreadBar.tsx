@@ -1,20 +1,20 @@
-// Module ID: 18329
-// Function ID: 18330
+// Module ID: 18343
+// Function ID: 18344
 // Name: ChannelsUnreadBar
-// Dependencies: [32, 19, 17, 5745, 1071, 21, 1658, 5186, 575, 1381, 9030, 5729, 5746, 5567, 17119, 1711, 5719, 5725, 6758, 17832, 17830, 5708, 1113, 2]
+// Dependencies: [32, 19, 17, 5748, 1071, 21, 1658, 5189, 575, 1381, 9038, 5732, 5749, 5570, 17133, 1711, 5722, 5728, 6761, 17846, 17844, 5711, 1113, 2]
 
-// Module 18329 (ChannelsUnreadBar)
+// Module 18343 (ChannelsUnreadBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5570 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5745 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5748 */;
 import Fragment from "Fragment" /* 21 */;
 import module_1658 from "module_1658" /* 1658 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let bodyxssemibold;

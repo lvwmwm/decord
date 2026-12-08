@@ -1,20 +1,20 @@
-// Module ID: 18244
-// Function ID: 18245
+// Module ID: 18258
+// Function ID: 18259
 // Name: HappeningNowCardUser
-// Dependencies: [19, 17, 5569, 1389, 17339, 1071, 21, 1188, 5186, 7610, 504, 1258, 5759, 2124, 5242, 9186, 17340, 8827, 2]
+// Dependencies: [19, 17, 5572, 1389, 17353, 1071, 21, 1188, 5189, 7613, 504, 1258, 5762, 2124, 5245, 9194, 17354, 8835, 2]
 
-// Module 18244 (HappeningNowCardUser)
+// Module 18258 (HappeningNowCardUser)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1188 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 17339 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 17353 */;
 import react from "react" /* 19 */;
-import PresenceStore from "PresenceStore" /* 5569 */;
+import PresenceStore from "PresenceStore" /* 5572 */;
 import UserStore from "UserStore" /* 1389 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;
@@ -25,6 +25,7 @@ const LARGE = native.AvatarSizes.LARGE;
 let closure_11 = createStyles.createStyles({ content: { flex: 1, display: "flex", alignItems: "center" } });
 const memoResult = react.memo(function HappeningNowCardUser(index) {
   let activities;
+  let constants;
   let isMobileOnline;
   let isVROnline;
   index = index.index;
@@ -54,7 +55,7 @@ const memoResult = react.memo(function HappeningNowCardUser(index) {
     obj.track(AnalyticEvents.ACTIVITY_CARD_CLICKED, obj2);
     const tmp = dependencyMap;
     if (null != stateFromStores) {
-      const promise = asyncRequire(5759, tmp.paths);
+      const promise = asyncRequire(5762, tmp.paths);
       promise.then((result) => {
         const obj = { userId: localUser.id, localUser, sourceAnalyticsLocations };
         return result.default(obj);

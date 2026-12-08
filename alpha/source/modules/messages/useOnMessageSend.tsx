@@ -1,10 +1,10 @@
-// Module ID: 19533
-// Function ID: 19534
+// Module ID: 19546
+// Function ID: 19547
 // Name: useOnMessageSend
 // Dependencies: [19, 1071, 572, 2]
 // Exports: default
 
-// Module 19533 (useOnMessageSend)
+// Module 19546 (useOnMessageSend)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import react from "react" /* 19 */;
@@ -14,6 +14,7 @@ const MessageStates = Constants.MessageStates;
 const result = size.fileFinishedImporting("modules/messages/useOnMessageSend.tsx");
 
 export default function useOnMessageSend(arg0) {
+  let constants;
   let closure_0 = arg0;
   const tmp = arg1;
   let closure_1 = tmp;

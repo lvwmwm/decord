@@ -1,32 +1,32 @@
-// Module ID: 20597
-// Function ID: 20598
+// Module ID: 20610
+// Function ID: 20611
 // Name: GuildSettingsModalInstantInvites
-// Dependencies: [32, 19, 17, 10828, 7926, 5035, 5057, 9176, 1071, 21, 5186, 575, 1113, 2194, 6799, 5708, 6812, 15144, 13259, 504, 12, 8472, 8470, 5617, 12392, 2124, 5899, 10635, 7352, 1188, 20598, 7570, 7353, 2]
+// Dependencies: [32, 19, 17, 10838, 7930, 5038, 5060, 9184, 1071, 21, 5189, 575, 1113, 2194, 6802, 5711, 6815, 15157, 13269, 504, 12, 8479, 8477, 5620, 12402, 2124, 5902, 10645, 7355, 1188, 20611, 7573, 7356, 2]
 // Exports: default
 
-// Module 20597 (GuildSettingsModalInstantInvites)
+// Module 20610 (GuildSettingsModalInstantInvites)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8470 */;
-import GuildAntiRaidTypes from "GuildAntiRaidTypes" /* 8472 */;
-import InstantInvite from "InstantInvite" /* 10635 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15144 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8477 */;
+import GuildAntiRaidTypes from "GuildAntiRaidTypes" /* 8479 */;
+import InstantInvite from "InstantInvite" /* 10645 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15157 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 10828 */;
-import InviteRecord from "InviteRecord" /* 7926 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9176 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 10838 */;
+import InviteRecord from "InviteRecord" /* 7930 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import GuildStore from "GuildStore" /* 5060 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9184 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let channel;
@@ -64,11 +64,11 @@ class InvitesDisabledRow {
       stringResult1 = format(IFBHag, obj);
     }
     const obj3 = { label: stringResult, subLabel: authStore2(Text_Text.Text, { variant: "body-xs/medium", children: stringResult1 }), icon: tmp7Result, checked: invitesDisabled, onPress: onPauseInvites, start: true, end: true };
-    const TableCheckboxRow = tmp(6799).TableCheckboxRow;
+    const TableCheckboxRow = tmp(6802).TableCheckboxRow;
     tmp7Result = null;
     if (invitesDisabled) {
       const obj4 = { source: AssetRegistryDefault };
-      const TableRowIcon = tmp(6812).TableRowIcon;
+      const TableRowIcon = tmp(6815).TableRowIcon;
       tmp7Result = tmp7(TableRowIcon, obj4);
     }
     return authStore2(TableCheckboxRow, obj3);
@@ -186,7 +186,7 @@ function GuildSettingsModalInstantInvites(invites) {
         obj2 = GuildAntiRaidUtils;
         const obj4 = { guild, analyticsData: obj };
         const obj3 = ActionSheetActionCreatorsDefault;
-        obj3.openLazy(asyncRequire(12392, dependencyMap.paths), "GuildIncidentActionsActionSheet", obj4);
+        obj3.openLazy(asyncRequire(12402, dependencyMap.paths), "GuildIncidentActionsActionSheet", obj4);
         closure_7(false);
       } catch (tmp16) {
         closure_7(false);
@@ -265,7 +265,7 @@ export default function ConnectedGuildSettingsModalInstantInvites(guildId) {
   if (null != stateFromStores) {
     const obj2 = { children: items1 };
     const obj3 = { guild: stateFromStores, invites: tmp5, contentContainerStyle, showChannel: true };
-    items1 = [closure_12(GuildSettingsModalInstantInvites, obj3), closure_12(tmp(7353).NavScrim, {})];
+    items1 = [closure_12(GuildSettingsModalInstantInvites, obj3), closure_12(tmp(7356).NavScrim, {})];
     tmp6 = closure_14(closure_13, obj2);
   }
   return tmp6;

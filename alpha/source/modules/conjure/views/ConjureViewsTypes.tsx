@@ -1,9 +1,9 @@
-// Module ID: 7767
-// Function ID: 7768
+// Module ID: 7771
+// Function ID: 7772
 // Name: ConjureViewsTypes
 // Dependencies: [2]
 
-// Module 7767 (ConjureViewsTypes)
+// Module 7771 (ConjureViewsTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/views/ConjureViewsTypes.tsx");

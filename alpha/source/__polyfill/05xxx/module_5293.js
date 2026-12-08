@@ -1,26 +1,26 @@
 // Module ID: 5293
 // Function ID: 5294
-// Dependencies: [32, 5278, 5291]
-// Exports: useRiveString
+// Dependencies: [32, 5281, 5294]
+// Exports: useRiveNumber
 
 // Module 5293
-import react from "react" /* 5278 */;
-import _mod5291 from "module_5291" /* 5291 */;
+import react from "react" /* 5281 */;
+import _mod5294 from "module_5294" /* 5294 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 
-function getStringProperty(stringProperty, arg1) {
-  return stringProperty.stringProperty(arg1);
+function getNumberProperty(numberProperty, arg1) {
+  return numberProperty.numberProperty(arg1);
 }
 
-export function useRiveString(LVL, instance) {
+export function useRiveNumber(chapterID, instance) {
   let tmp3;
   let tmp4;
   let tmp5;
   const obj = react;
   const cResult = obj.c(4);
-  const obj2 = _mod5291;
-  [tmp3, tmp4, tmp5] = obj2.useRiveProperty(instance, LVL, getStringProperty);
-  _slicedToArray(obj2.useRiveProperty(instance, LVL, getStringProperty), 3);
+  const obj2 = _mod5294;
+  [tmp3, tmp4, tmp5] = obj2.useRiveProperty(instance, chapterID, getNumberProperty);
+  _slicedToArray(obj2.useRiveProperty(instance, chapterID, getNumberProperty), 3);
   if (cResult[0] === tmp5) {
     if (cResult[1] === tmp4) {
       let tmp6;

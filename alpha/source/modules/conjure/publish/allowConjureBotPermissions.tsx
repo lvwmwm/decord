@@ -1,15 +1,15 @@
-// Module ID: 18905
-// Function ID: 18906
+// Module ID: 18918
+// Function ID: 18919
 // Name: allowConjureBotPermissions
-// Dependencies: [5, 7800, 7811, 7798, 7756, 15080, 1113, 4338, 2]
+// Dependencies: [5, 7804, 7815, 7802, 7760, 15093, 1113, 4340, 2]
 // Exports: default
 
-// Module 18905 (allowConjureBotPermissions)
-import ConjureActionCreators from "ConjureActionCreators" /* 7756 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7798 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7800 */;
+// Module 18918 (allowConjureBotPermissions)
+import ConjureActionCreators from "ConjureActionCreators" /* 7760 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7802 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7804 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjurePreviewAddBotPromptStore from "ConjurePreviewAddBotPromptStore" /* 7811 */;
+import ConjurePreviewAddBotPromptStore from "ConjurePreviewAddBotPromptStore" /* 7815 */;
 import size from "module_2" /* 2 */;
 
 let c6, c7, set;

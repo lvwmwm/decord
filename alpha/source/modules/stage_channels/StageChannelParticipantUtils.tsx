@@ -1,13 +1,13 @@
-// Module ID: 14327
-// Function ID: 14328
+// Module ID: 14335
+// Function ID: 14336
 // Name: StageChannelParticipantUtils
-// Dependencies: [1088, 5242, 1113, 2]
+// Dependencies: [1088, 5245, 1113, 2]
 // Exports: participantMemberInfo
 
-// Module 14327 (StageChannelParticipantUtils)
+// Module 14335 (StageChannelParticipantUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import intl6 from "intl" /* 1113 */;
-import UserUtils from "UserUtils" /* 5242 */;
+import UserUtils from "UserUtils" /* 5245 */;
 import size from "module_2" /* 2 */;
 
 const DAY = DurationsDefault.Millis.DAY;

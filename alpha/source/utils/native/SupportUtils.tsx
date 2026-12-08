@@ -1,23 +1,23 @@
-// Module ID: 17592
-// Function ID: 17593
+// Module ID: 17606
+// Function ID: 17607
 // Name: SupportUtils
-// Dependencies: [5, 2195, 1380, 5143, 5896, 2194, 2]
+// Dependencies: [5, 2195, 1380, 5146, 5899, 2194, 2]
 // Exports: emailSupport
 
-// Module 17592 (SupportUtils)
+// Module 17606 (SupportUtils)
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
-import LinkingDefault from "Linking" /* 5896 */;
+import LinkingDefault from "Linking" /* 5899 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import LocaleStore from "LocaleStore" /* 2195 */;
 import size from "module_2" /* 2 */;
 
-let c2, c3, constants;
+let c2, c3;
 
 let obj = function _emailSupport() {
   obj = _asyncToGenerator(async (arg0, value) => {
     function getSessionInfo() {
       obj = closure_1_2(closure_1_3[2]);
-      constants = obj.getConstants();
+      const constants = obj.getConstants();
       let str2 = "N/A";
       const str = constants.Manifest;
       if (str.trim().length > 0) {

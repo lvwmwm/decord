@@ -1,19 +1,19 @@
-// Module ID: 11983
-// Function ID: 11984
+// Module ID: 11992
+// Function ID: 11993
 // Name: PublishModal
-// Dependencies: [32, 19, 17, 21, 5186, 6049, 11984, 1188, 1113, 2]
+// Dependencies: [32, 19, 17, 21, 5189, 6052, 11993, 1188, 1113, 2]
 // Exports: default
 
-// Module 11983 (PublishModal)
+// Module 11992 (PublishModal)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import LegacyTokens from "LegacyTokens" /* 6049 */;
-import useChannelFollowerStatsDefault from "useChannelFollowerStats" /* 11984 */;
+import LegacyTokens from "LegacyTokens" /* 6052 */;
+import useChannelFollowerStatsDefault from "useChannelFollowerStats" /* 11993 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

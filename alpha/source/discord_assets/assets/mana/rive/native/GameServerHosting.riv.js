@@ -1,8 +1,8 @@
-// Module ID: 5334
-// Function ID: 5335
+// Module ID: 5337
+// Function ID: 5338
 // Dependencies: [2]
 
-// Module 5334
+// Module 5337
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/rive/native/GameServerHosting.riv.js");

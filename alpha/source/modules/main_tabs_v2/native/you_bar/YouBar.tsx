@@ -1,34 +1,34 @@
-// Module ID: 18593
-// Function ID: 18594
+// Module ID: 18606
+// Function ID: 18607
 // Name: YouBar
-// Dependencies: [5, 19, 17, 5210, 5219, 1389, 17116, 1071, 5032, 21, 5186, 575, 17107, 12875, 11608, 11617, 11799, 17115, 17120, 1658, 5719, 8920, 8928, 9652, 18594, 16636, 504, 10579, 18603, 5363, 5619, 1257, 12, 18604, 2124, 5362, 12122, 8936, 5019, 1113, 8204, 11611, 6967, 1711, 1188, 18618, 18619, 18620, 18625, 18627, 18629, 13336, 5247, 18630, 18631, 2]
+// Dependencies: [5, 19, 17, 5213, 5222, 1389, 17130, 1071, 5035, 21, 5189, 575, 17121, 12885, 11617, 11626, 11808, 17129, 17134, 1658, 5722, 8928, 8936, 9660, 18607, 16649, 504, 10589, 18616, 5366, 5622, 1257, 12, 18617, 2124, 5365, 12132, 8944, 5021, 1113, 8211, 11620, 6970, 1711, 1188, 18631, 18632, 18633, 18638, 18640, 18642, 13346, 5250, 18643, 18644, 2]
 
-// Module 18593 (YouBar)
+// Module 18606 (YouBar)
 import _mod12 from "module_12" /* 12 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import dismissible_content from "dismissible_content" /* 5019 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
-import native from "native" /* 5247 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5362 */;
-import HapticUtils from "HapticUtils" /* 5619 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6967 */;
-import openUserSettings from "openUserSettings" /* 8204 */;
-import transitionToGuild from "transitionToGuild" /* 8936 */;
-import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12122 */;
-import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 18630 */;
-import ConnectionBannerDefault from "ConnectionBanner" /* 18631 */;
+import dismissible_content from "dismissible_content" /* 5021 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5035 */;
+import native from "native" /* 5250 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5365 */;
+import HapticUtils from "HapticUtils" /* 5622 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6970 */;
+import openUserSettings from "openUserSettings" /* 8211 */;
+import transitionToGuild from "transitionToGuild" /* 8944 */;
+import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12132 */;
+import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 18643 */;
+import ConnectionBannerDefault from "ConnectionBanner" /* 18644 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5210 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5213 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5222 */;
 import UserStore from "UserStore" /* 1389 */;
-import YouBarConstants from "YouBarConstants" /* 17116 */;
+import YouBarConstants from "YouBarConstants" /* 17130 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -334,7 +334,7 @@ let closure_26 = react.memo(function YouBar() {
     const coerceGuildsRouteResult = obj.coerceGuildsRoute(getNavigatorCurrentRouteDefault());
     if (null != coerceGuildsRouteResult) {
       const tmpResult = HapticUtils;
-      const result = tmpResult.triggerHapticFeedback(tmp(5619).HapticFeedbackTypes.SOFT);
+      const result = tmpResult.triggerHapticFeedback(tmp(5622).HapticFeedbackTypes.SOFT);
       const params = coerceGuildsRouteResult.params;
       let guildId;
       if (params != null) {

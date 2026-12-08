@@ -1,16 +1,16 @@
-// Module ID: 8449
-// Function ID: 8450
+// Module ID: 8456
+// Function ID: 8457
 // Name: actions/BoostingActionCreators
-// Dependencies: [5, 8450, 8451, 2184, 1071, 1287, 572, 5861, 2]
+// Dependencies: [5, 8457, 8458, 2184, 1071, 1287, 572, 5864, 2]
 // Exports: applyToGuild, cancelGuildBoostSlot, fetchAppliedBoostsCooldown, fetchAppliedGuildBoostsForGuild, fetchAppliedGuildBoostsForUser, unapplyFromGuild, uncancelGuildBoostSlot
 
-// Module 8449 (actions/BoostingActionCreators)
+// Module 8456 (actions/BoostingActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AppliedGuildBoostRecord from "AppliedGuildBoostRecord" /* 8450 */;
-import GuildBoostSlotRecord from "GuildBoostSlotRecord" /* 8451 */;
+import AppliedGuildBoostRecord from "AppliedGuildBoostRecord" /* 8457 */;
+import GuildBoostSlotRecord from "GuildBoostSlotRecord" /* 8458 */;
 import SubscriptionStore from "SubscriptionStore" /* 2184 */;
 import size from "module_2" /* 2 */;
 
@@ -193,6 +193,7 @@ function fetchGuildBoostSlots() {
   return obj(...arguments);
 }
 obj = function _fetchGuildBoostSlots() {
+  let constants;
   obj = _asyncToGenerator(async () => {
     let c2;
     let c3;
@@ -216,6 +217,7 @@ obj = function _fetchGuildBoostSlots() {
   return obj(...arguments);
 };
 obj = function _fetchAppliedBoostsCooldown() {
+  let constants;
   obj = _asyncToGenerator(async function(arg0, value) {
     let obj10;
     if (c5 === 2) {

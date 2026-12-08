@@ -1,19 +1,19 @@
-// Module ID: 20536
-// Function ID: 20537
+// Module ID: 20549
+// Function ID: 20550
 // Name: useIntegrationPermissionChannelSearch
-// Dependencies: [32, 19, 5116, 5118, 5128, 1389, 1071, 5804, 8244, 1113, 20537, 2]
+// Dependencies: [32, 19, 5119, 5121, 5131, 1389, 1071, 5807, 8251, 1113, 20550, 2]
 // Exports: useIntegrationPermissionChannelSearch
 
-// Module 20536 (useIntegrationPermissionChannelSearch)
+// Module 20549 (useIntegrationPermissionChannelSearch)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8244 */;
-import fuzzysearch from "fuzzysearch" /* 20537 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8251 */;
+import fuzzysearch from "fuzzysearch" /* 20550 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildChannelStore_mod from "GuildChannelStore" /* 5116 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
-import RelationshipStore from "RelationshipStore" /* 5128 */;
+import GuildChannelStore_mod from "GuildChannelStore" /* 5119 */;
+import PermissionStore from "PermissionStore" /* 5121 */;
+import RelationshipStore from "RelationshipStore" /* 5131 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
@@ -38,6 +38,7 @@ export function useIntegrationPermissionChannelSearch(arg0) {
   let closure_0 = arg0;
   let items = [arg0];
   const memo = react.useMemo(() => {
+    let constants;
     let intl;
     let obj2;
     const channels = GuildChannelStore.getChannels(closure_0);

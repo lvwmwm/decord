@@ -1,8 +1,8 @@
-// Module ID: 6411
-// Function ID: 6412
+// Module ID: 6414
+// Function ID: 6415
 // Dependencies: [2]
 
-// Module 6411
+// Module 6414
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/hat/headband.png.js");

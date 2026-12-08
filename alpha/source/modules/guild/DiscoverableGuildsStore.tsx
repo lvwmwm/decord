@@ -1,13 +1,13 @@
-// Module ID: 9547
-// Function ID: 9548
+// Module ID: 9555
+// Function ID: 9556
 // Name: DiscoverableGuildsStore
-// Dependencies: [502, 8935, 504, 1257, 572, 2]
+// Dependencies: [502, 8943, 504, 1257, 572, 2]
 
-// Module 9547 (DiscoverableGuildsStore)
+// Module 9555 (DiscoverableGuildsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 8935 */;
+import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 8943 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 
@@ -42,6 +42,7 @@ class DiscoverableGuildsStore extends Store {
     return mapped.filter(GlobalUtils.isNotNullish);
   }
   isFetching(arr) {
+    let constants;
     return arr.some((item) => {
       let fetchState;
       if (closure_1_5[item] != null) {

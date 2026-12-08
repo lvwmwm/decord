@@ -1,19 +1,19 @@
-// Module ID: 10755
-// Function ID: 10756
+// Module ID: 10765
+// Function ID: 10766
 // Name: startConjureScopeMigration
-// Dependencies: [5, 7765, 4, 4338, 1113, 10756, 10750, 10757, 5402, 7762, 10759, 10760, 2]
+// Dependencies: [5, 7769, 4, 4340, 1113, 10766, 10760, 5007, 10767, 7766, 10769, 10770, 2]
 // Exports: conjureScopeMigrationMessage, conjureScopeMigrationRequestMaxLength, default
 
-// Module 10755 (startConjureScopeMigration)
+// Module 10765 (startConjureScopeMigration)
 import logger_Logger from "logger/Logger" /* 4 */;
 import intl2 from "intl" /* 1113 */;
-import _modDef4338 from "module_4338" /* 4338 */;
-import createNonce from "createNonce" /* 10750 */;
-import conjureUserMessageLimit from "conjureUserMessageLimit" /* 10756 */;
-import conjureSendToProject from "conjureSendToProject" /* 10757 */;
-import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 10760 */;
+import _modDef4340 from "module_4340" /* 4340 */;
+import retryAsyncDefault from "retryAsync" /* 5007 */;
+import createNonce from "createNonce" /* 10760 */;
+import conjureUserMessageLimit from "conjureUserMessageLimit" /* 10766 */;
+import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 10770 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7765 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7769 */;
 import size from "module_2" /* 2 */;
 
 let closure_2, closure_4, err;
@@ -28,9 +28,6 @@ let obj = function _sendConjureScopeMigrationMessage() {
     let c7 = 0;
     let c5 = 0;
     return (async (arg0, value) => {
-      let obj12;
-      let obj14;
-      let obj6;
       if (c7 === 2) {
         c7 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
@@ -44,7 +41,6 @@ let obj = function _sendConjureScopeMigrationMessage() {
         }
       } else {
         try {
-          let nonce;
           c7 = 2;
           if (0 === c6) {
             if (arg0 === 1) {
@@ -55,58 +51,35 @@ let obj = function _sendConjureScopeMigrationMessage() {
               return { value, done: true };
             } else {
               err = tmp;
-              closure_2 = tmp4;
-              const obj13 = createNonce;
-              nonce = obj13.createNonce();
+              const obj6 = createNonce;
+              closure_2 = obj6.createNonce();
               c5 = 1;
-              c6 = 3;
+              c6 = 2;
               c7 = 1;
-              const obj4 = { value: obj14.sendConjureMessageToProject(projectId, closure_1, nonce), done: false };
-              obj14 = conjureSendToProject;
-              return obj4;
+              const obj4 = {
+                maxAttempts: 2,
+                delayMs() {
+                          return 1500;
+                        },
+                beforeRetry() {
+                          obj = projectId(closure_2_2[9]);
+                          return obj.forgetEarlyTicket(closure_1_0);
+                        }
+              };
+              const obj5 = {
+                value: retryAsyncDefault(() => {
+                          obj = projectId(closure_2_2[8]);
+                          return obj.sendConjureMessageToProject(closure_1_0, closure_1_1, closure_1_2);
+                        }, obj4),
+                done: false
+              };
+              return obj5;
             }
           } else if (1 === c6) {
             c5 = 0;
-            c6 = 2;
-            c7 = 1;
-            const obj5 = { value: obj6.sleep(1500), done: false };
-            obj6 = closure_131_0(closure_131_2[8]);
-            return obj5;
-          } else if (2 === c6) {
-            if (arg0 === 1) {
-              c7 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c7 = 3;
-              return { value, done: true };
-            } else {
-              const obj11 = closure_131_0(closure_131_2[9]);
-              obj11.forgetEarlyTicket(projectId);
-              c5 = 2;
-              c6 = 5;
-              c7 = 1;
-              const obj8 = { value: obj12.sendConjureMessageToProject(projectId, closure_1, nonce), done: false };
-              obj12 = closure_131_0(closure_131_2[7]);
-              return obj8;
-            }
-          } else if (3 === c6) {
-            if (arg0 === 1) {
-              c7 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c5 = 0;
-              c7 = 3;
-              return { value, done: true };
-            } else {
-              c5 = 0;
-              c7 = 3;
-              return { value: true, done: true };
-            }
-          } else if (4 === c6) {
-            c5 = 0;
             err = closure_4;
-            const obj10 = { projectId, err };
-            closure_131_5.warn("scope migration message failed", obj10);
+            const obj7 = { projectId, err };
+            closure_131_5.warn("scope migration message failed", obj7);
             c7 = 3;
             return { value: false, done: true };
           } else if (arg0 === 1) {
@@ -115,21 +88,20 @@ let obj = function _sendConjureScopeMigrationMessage() {
           } else if (arg0 === 2) {
             c5 = 0;
             c7 = 3;
-            return { value, done: true };
+            obj = { value, done: true };
+            return obj;
           } else {
             c5 = 0;
             c7 = 3;
             return { value: true, done: true };
           }
-        } catch (tmp16) {
-          closure_4 = tmp16;
+        } catch (tmp13) {
+          closure_4 = tmp13;
           if (0 === c5) {
             c7 = 3;
-            throw tmp16;
-          } else if (1 === tmp18) {
-            c6 = 1;
+            throw tmp13;
           } else {
-            c6 = 4;
+            c6 = 1;
           }
         }
       }
@@ -187,12 +159,12 @@ function sendConjureScopeMigration(id, removed) {
     stringResult1 = string(obj2[removed]);
     tmp9 = tmp4;
   }
-  const tmp9Result = tmp9(10759);
+  const tmp9Result = tmp9(10769);
   tmp9Result.watchConjureMoveTurn(id.id, sendConjureScopeMigrationMessage(id.id, stringResult1));
 }
 const logger = new logger_Logger.Logger("startConjureScopeMigration");
-obj = { added: _modDef4338.YXmrDJ, removed: _modDef4338.OYaecm, moved: _modDef4338.EmQX8f };
-const obj2 = { added: _modDef4338.QxOTur, removed: _modDef4338.vmlwZE, moved: _modDef4338.Ot15Gc };
+obj = { added: _modDef4340.YXmrDJ, removed: _modDef4340.OYaecm, moved: _modDef4340.EmQX8f };
+const obj2 = { added: _modDef4340.QxOTur, removed: _modDef4340.vmlwZE, moved: _modDef4340.Ot15Gc };
 const result = size.fileFinishedImporting("modules/conjure/server_share/startConjureScopeMigration.tsx");
 
 export default function startConjureScopeMigration(id, removed) {

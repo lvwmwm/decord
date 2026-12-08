@@ -1,28 +1,28 @@
-// Module ID: 18548
-// Function ID: 18549
+// Module ID: 18561
+// Function ID: 18562
 // Name: HomeDrawerGuildVoiceState
-// Dependencies: [19, 17, 5116, 5128, 6046, 5397, 1071, 21, 5186, 575, 15431, 1188, 5708, 1113, 14460, 5904, 5735, 18547, 504, 12, 15556, 2]
+// Dependencies: [19, 17, 5119, 5131, 6049, 5400, 1071, 21, 5189, 575, 15444, 1188, 5711, 1113, 14468, 5907, 5738, 18560, 504, 12, 15569, 2]
 // Exports: GuildVoiceState, useVoiceUsers
 
-// Module 18548 (HomeDrawerGuildVoiceState)
+// Module 18561 (HomeDrawerGuildVoiceState)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import GuildChannelStore2 from "GuildChannelStore" /* 5116 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import LinearGradientDefault from "LinearGradient" /* 5735 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14460 */;
-import AvatarPile2 from "AvatarPile" /* 15431 */;
+import GuildChannelStore2 from "GuildChannelStore" /* 5119 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import LinearGradientDefault from "LinearGradient" /* 5738 */;
+import FastImageDefault from "FastImage" /* 5907 */;
+import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14468 */;
+import AvatarPile2 from "AvatarPile" /* 15444 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5128 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5397 */;
+import RelationshipStore from "RelationshipStore" /* 5131 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6049 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5400 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -150,6 +150,7 @@ export function GuildVoiceState(arg0) {
 }
 export function useVoiceUsers(guild) {
   let blockedOrIgnoredIDs;
+  let constants;
   let guildOrCategoryOrChannelMuted;
   let isHomeDrawerChannelInChannelList;
   let stateFromStores1;

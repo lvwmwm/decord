@@ -1,27 +1,27 @@
-// Module ID: 20121
-// Function ID: 20122
+// Module ID: 20134
+// Function ID: 20135
 // Name: AgeVerificationManager
-// Dependencies: [5, 8239, 5035, 6114, 5089, 1389, 1071, 3, 1093, 12489, 8178, 6009, 11499, 5016, 7563, 5834, 5847, 8271, 6503, 2]
+// Dependencies: [5, 8246, 5038, 6117, 5092, 1389, 1071, 3, 1093, 12499, 8185, 6012, 11508, 5018, 7566, 5837, 5850, 8278, 6506, 2]
 
-// Module 20121 (AgeVerificationManager)
+// Module 20134 (AgeVerificationManager)
 import LoggerDefault from "Logger" /* 3 */;
 import MessageEmbedTypes from "MessageEmbedTypes" /* 1093 */;
 import UserStore2 from "UserStore" /* 1389 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5016 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5834 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5847 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6009 */;
-import ChannelMessagesDefault from "ChannelMessages" /* 6503 */;
-import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8178 */;
-import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8271 */;
-import AgeVerificationSystemNotificationUtils from "AgeVerificationSystemNotificationUtils" /* 12489 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5018 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5837 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5850 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6012 */;
+import ChannelMessagesDefault from "ChannelMessages" /* 6506 */;
+import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8185 */;
+import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8278 */;
+import AgeVerificationSystemNotificationUtils from "AgeVerificationSystemNotificationUtils" /* 12499 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8239 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import MessageStore from "MessageStore" /* 6114 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8246 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import MessageStore from "MessageStore" /* 6117 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
 import size from "module_2" /* 2 */;
 
 const UserStore = UserStore2;
@@ -161,6 +161,7 @@ class AgeVerificationManager extends AutomaticLifecycleManager {
       tmp._previousAgeVerificationStatus = prop;
     };
     applyArgumentsResult.handleCurrentUserUpdate = function handleCurrentUserUpdate(user) {
+      let constants;
       function handleReloadSettings() {
         return closure_1_15(...arguments);
       }

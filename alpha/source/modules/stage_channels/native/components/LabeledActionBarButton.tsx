@@ -1,19 +1,19 @@
-// Module ID: 14413
-// Function ID: 14414
+// Module ID: 14421
+// Function ID: 14422
 // Name: LabeledActionBarButton
-// Dependencies: [19, 17, 1082, 21, 5186, 6049, 575, 6809, 5904, 1188, 2]
+// Dependencies: [19, 17, 1082, 21, 5189, 6052, 575, 6812, 5907, 1188, 2]
 // Exports: LabeledActionButton
 
-// Module 14413 (LabeledActionBarButton)
+// Module 14421 (LabeledActionBarButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import LegacyTokens from "LegacyTokens" /* 6049 */;
-import Pressables from "Pressables" /* 6809 */;
+import FastImageDefault from "FastImage" /* 5907 */;
+import LegacyTokens from "LegacyTokens" /* 6052 */;
+import Pressables from "Pressables" /* 6812 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

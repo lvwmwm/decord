@@ -1,14 +1,14 @@
-// Module ID: 13373
-// Function ID: 13374
+// Module ID: 13383
+// Function ID: 13384
 // Name: ChatInputGuardGuildCommunicationDisabled
-// Dependencies: [19, 5100, 21, 13374, 13360, 12424, 1113, 2]
+// Dependencies: [19, 5103, 21, 13384, 13370, 12434, 1113, 2]
 
-// Module 13373 (ChatInputGuardGuildCommunicationDisabled)
+// Module 13383 (ChatInputGuardGuildCommunicationDisabled)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1113 */;
-import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5100 */;
-import ChatInputGuardDefault from "ChatInputGuard" /* 13360 */;
-import useCommunicationDisabledCountdownCleanup from "useCommunicationDisabledCountdownCleanup" /* 13374 */;
+import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5103 */;
+import ChatInputGuardDefault from "ChatInputGuard" /* 13370 */;
+import useCommunicationDisabledCountdownCleanup from "useCommunicationDisabledCountdownCleanup" /* 13384 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

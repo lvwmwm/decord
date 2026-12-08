@@ -1,18 +1,18 @@
-// Module ID: 16468
-// Function ID: 16469
+// Module ID: 16481
+// Function ID: 16482
 // Name: useProfileEditorExitHandling
-// Dependencies: [5, 32, 19, 10370, 10365, 7299, 14884, 5363, 1506, 1505, 14715, 2]
+// Dependencies: [5, 32, 19, 10380, 10375, 7302, 14897, 5366, 1506, 1505, 14724, 2]
 // Exports: default
 
-// Module 16468 (useProfileEditorExitHandling)
-import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7299 */;
-import MainTabsConstants from "MainTabsConstants" /* 10365 */;
-import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 14715 */;
-import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14884 */;
+// Module 16481 (useProfileEditorExitHandling)
+import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7302 */;
+import MainTabsConstants from "MainTabsConstants" /* 10375 */;
+import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 14724 */;
+import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14897 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10370 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10380 */;
 import size from "module_2" /* 2 */;
 
 function discardPendingChanges() {
@@ -50,6 +50,7 @@ export default function useProfileEditorExitHandling(hasUnsavedChanges) {
   onSave = first.useCallback(onSave(function*() {
     let c2;
     function selectYouScreenTab(initialTab) {
+      let constants;
       const obj = closure_1_0(closure_1_2[7]);
       const rootNavigationRef = obj.getRootNavigationRef();
       const tmp = closure_1_0;

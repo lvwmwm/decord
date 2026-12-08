@@ -1,22 +1,22 @@
-// Module ID: 20113
-// Function ID: 20114
+// Module ID: 20126
+// Function ID: 20127
 // Name: AgeAssuranceGateModal
-// Dependencies: [19, 5035, 1096, 20114, 21, 20115, 6828, 1266, 20116, 11580, 504, 5804, 5834, 5855, 7312, 1113, 2]
+// Dependencies: [19, 5038, 1096, 20127, 21, 20128, 6831, 1266, 20129, 11589, 504, 5807, 5837, 5858, 7315, 1113, 2]
 // Exports: default
 
-// Module 20113 (AgeAssuranceGateModal)
+// Module 20126 (AgeAssuranceGateModal)
 import Fragment from "Fragment" /* 21 */;
 import AgeGateConstants from "AgeGateConstants" /* 1096 */;
-import AgeGateModalActionCreators from "AgeGateModalActionCreators" /* 5855 */;
-import ExistingUserAgeGateConstants from "ExistingUserAgeGateConstants" /* 20114 */;
-import ageGateNavigationCallbacks from "ageGateNavigationCallbacks" /* 20115 */;
+import AgeGateModalActionCreators from "AgeGateModalActionCreators" /* 5858 */;
+import ExistingUserAgeGateConstants from "ExistingUserAgeGateConstants" /* 20127 */;
+import ageGateNavigationCallbacks from "ageGateNavigationCallbacks" /* 20128 */;
 import react_mod from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
 const discord_common_AnalyticsUtils = tmp(1266);
-const NavigatorHeader = tmp(6828);
+const NavigatorHeader = tmp(6831);
 let react = react_mod;
 const AgeGateSource = AgeGateConstants.AgeGateSource;
 let closure_6 = ExistingUserAgeGateConstants.ExistingUserAgeGateScreens;

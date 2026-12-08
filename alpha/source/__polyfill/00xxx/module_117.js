@@ -5985,7 +5985,7 @@ function updateSuspenseListComponent(child, pendingProps, current2) {
           if ("together" === revealOrder) {
             memoizedState = pendingProps.memoizedState;
             if (null === memoizedState) {
-              pendingProps.memoizedState = { isBackwards: false, rendering: null, renderingStartTime: 0, last: null, tail: null, tailMode: "fileFinishedImporting", treeForkCount: false };
+              pendingProps.memoizedState = { isBackwards: false, rendering: null, renderingStartTime: 0, last: null, tail: null, tailMode: "fileBytes", treeForkCount: false };
             } else {
               memoizedState.isBackwards = false;
               memoizedState.rendering = null;
@@ -10992,6 +10992,7 @@ function performWorkOnRoot(iter, tmp19Result, arg2) {
   }
 }
 function commitRootWhenReady(current, subtreeFlags, arg2, arg3, arg4, arg5, arg6, arg7, arg8) {
+  let constants;
   current.timeoutHandle = -1;
   subtreeFlags = subtreeFlags.subtreeFlags;
   let tmp = 8192 & subtreeFlags;

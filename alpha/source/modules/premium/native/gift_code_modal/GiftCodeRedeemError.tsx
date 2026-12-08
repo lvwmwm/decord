@@ -1,21 +1,21 @@
-// Module ID: 11767
-// Function ID: 11768
+// Module ID: 11776
+// Function ID: 11777
 // Name: GiftCodeRedeemError
-// Dependencies: [19, 17, 21, 5186, 575, 1506, 7568, 5904, 11768, 11769, 5708, 1113, 5722, 5755, 2]
+// Dependencies: [19, 17, 21, 5189, 575, 1506, 7571, 5907, 11777, 11778, 5711, 1113, 5725, 5758, 2]
 // Exports: default
 
-// Module 11767 (GiftCodeRedeemError)
+// Module 11776 (GiftCodeRedeemError)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import Link from "Link" /* 1506 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7568 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5758 */;
+import FastImageDefault from "FastImage" /* 5907 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7571 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -48,13 +48,13 @@ export default function GiftCodeRedeemError(message) {
   const tmp6 = React3;
   const tmp9 = FastImageDefault;
   if (theme.dark) {
-    tmp8Result = tmp8(11768);
+    tmp8Result = tmp8(11777);
   } else {
-    tmp8Result = tmp8(11769);
+    tmp8Result = tmp8(11778);
   }
   items = [hasOwnProperty(tmp9, { source: tmp8Result }), , ];
   const obj4 = { variant: "heading-xl/semibold", style: tmp.header, children: intl.formatToMarkdownString(intl3.t.JUvC0s, {}) };
-  const Text = tmp2(5708).Text;
+  const Text = tmp2(5711).Text;
   intl = tmp2(1113).intl;
   items[1] = hasOwnProperty(Text, obj4);
   const obj5 = { variant: "body-lg/medium", style: tmp.message, children: message };
@@ -69,7 +69,7 @@ export default function GiftCodeRedeemError(message) {
       return arr.pop();
     }
   };
-  Button = tmp2(5722).Button;
+  Button = tmp2(5725).Button;
   intl2 = tmp2(1113).intl;
   items1[1] = hasOwnProperty(_false, obj6);
   return metroRequire(SafeAreaPaddingView, obj2);

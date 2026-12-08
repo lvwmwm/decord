@@ -1,21 +1,22 @@
-// Module ID: 12100
-// Function ID: 12101
+// Module ID: 12110
+// Function ID: 12111
 // Name: sendGameOrganizationInvite
-// Dependencies: [5, 10715, 5819, 5193, 1113, 12101, 2]
+// Dependencies: [5, 10725, 5822, 5196, 1113, 12111, 2]
 // Exports: default
 
-// Module 12100 (sendGameOrganizationInvite)
+// Module 12110 (sendGameOrganizationInvite)
 import intl4 from "intl" /* 1113 */;
-import shared from "shared" /* 5193 */;
-import Constants from "Constants" /* 5819 */;
-import InstantInviteSendStateStore from "InstantInviteSendStateStore" /* 10715 */;
-import GameOrganizationInviteSendActionCreatorsDefault from "GameOrganizationInviteSendActionCreators" /* 12101 */;
+import shared from "shared" /* 5196 */;
+import Constants from "Constants" /* 5822 */;
+import InstantInviteSendStateStore from "InstantInviteSendStateStore" /* 10725 */;
+import GameOrganizationInviteSendActionCreatorsDefault from "GameOrganizationInviteSendActionCreators" /* 12111 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
 let AccessibilityAnnouncer, closure_6;
 
 let obj = function _sendGameOrganizationInvite() {
+  let constants;
   obj = _asyncToGenerator(async (arg0, arg1, arg2, arg3, arg4) => {
     let closure_0 = arg0;
     let user = arg1;

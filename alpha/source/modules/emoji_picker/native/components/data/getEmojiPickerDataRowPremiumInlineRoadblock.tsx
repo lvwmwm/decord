@@ -1,11 +1,11 @@
-// Module ID: 11035
-// Function ID: 11036
+// Module ID: 11045
+// Function ID: 11046
 // Name: getEmojiPickerDataRowPremiumInlineRoadblock
-// Dependencies: [11033, 2]
+// Dependencies: [11043, 2]
 // Exports: default
 
-// Module 11035 (getEmojiPickerDataRowPremiumInlineRoadblock)
-import useEmojiPickerData from "useEmojiPickerData" /* 11033 */;
+// Module 11045 (getEmojiPickerDataRowPremiumInlineRoadblock)
+import useEmojiPickerData from "useEmojiPickerData" /* 11043 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/emoji_picker/native/components/data/getEmojiPickerDataRowPremiumInlineRoadblock.tsx");

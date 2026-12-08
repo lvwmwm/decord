@@ -1,9 +1,9 @@
-// Module ID: 20561
-// Function ID: 20562
+// Module ID: 20574
+// Function ID: 20575
 // Name: EnhancedRoleColorConstants
 // Dependencies: [2]
 
-// Module 20561 (EnhancedRoleColorConstants)
+// Module 20574 (EnhancedRoleColorConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/powerups/constants/EnhancedRoleColorConstants.tsx");

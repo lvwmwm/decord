@@ -1,10 +1,10 @@
-// Module ID: 15433
-// Function ID: 15434
+// Module ID: 15446
+// Function ID: 15447
 // Name: ChannelAnimationConstants
-// Dependencies: [5719, 2]
+// Dependencies: [5722, 2]
 
-// Module 15433 (ChannelAnimationConstants)
-import spring_spring from "spring/spring" /* 5719 */;
+// Module 15446 (ChannelAnimationConstants)
+import spring_spring from "spring/spring" /* 5722 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;

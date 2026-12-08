@@ -1,16 +1,16 @@
-// Module ID: 7561
-// Function ID: 7562
+// Module ID: 7564
+// Function ID: 7565
 // Name: UserGuildSettingsManager
-// Dependencies: [5, 7562, 5035, 1071, 1088, 1287, 7563, 2]
+// Dependencies: [5, 7565, 5038, 1071, 1088, 1287, 7566, 2]
 
-// Module 7561 (UserGuildSettingsManager)
+// Module 7564 (UserGuildSettingsManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import CategoryCollapseStore from "CategoryCollapseStore" /* 7562 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+import CategoryCollapseStore from "CategoryCollapseStore" /* 7565 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
 import size from "module_2" /* 2 */;
 
 let body, c3, c4, c6, c7, channel, collapsedCategories, guilds;
@@ -121,6 +121,7 @@ function saveUserGuildSettingsBulk() {
   return obj(...arguments);
 }
 obj = function _saveUserGuildSettingsBulk() {
+  let constants;
   obj = _asyncToGenerator(async (arg0, value) => {
     let closure_0;
     let closure_3;

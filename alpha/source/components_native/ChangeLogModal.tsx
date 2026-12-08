@@ -1,28 +1,28 @@
-// Module ID: 17597
-// Function ID: 17598
+// Module ID: 17611
+// Function ID: 17612
 // Name: ChangeLogModal
-// Dependencies: [19, 17, 1071, 5088, 21, 5186, 575, 5247, 1258, 8838, 17598, 5904, 8877, 1113, 6809, 12452, 11139, 1188, 8504, 1499, 8505, 1506, 6828, 2174, 8506, 5708, 5755, 7312, 2]
+// Dependencies: [19, 17, 1071, 5091, 21, 5189, 575, 5250, 1258, 8846, 17612, 5907, 8885, 1113, 6812, 12462, 11149, 1188, 8511, 1499, 8512, 1506, 6831, 2174, 8513, 5711, 5758, 7315, 2]
 // Exports: default
 
-// Module 17597 (ChangeLogModal)
+// Module 17611 (ChangeLogModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ChangelogConstants from "ChangelogConstants" /* 5088 */;
-import native from "native" /* 5247 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
-import NavigatorHeader2 from "NavigatorHeader" /* 6828 */;
-import Navigator from "Navigator" /* 7312 */;
-import ChangeLogStandardTemplateDefault from "ChangeLogStandardTemplate" /* 8504 */;
-import openMediaModal2 from "openMediaModal" /* 8838 */;
-import common_VideoDefault from "common/Video" /* 8877 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11139 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12452 */;
-import _modDef17598 from "module_17598" /* 17598 */;
+import ChangelogConstants from "ChangelogConstants" /* 5091 */;
+import native from "native" /* 5250 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5758 */;
+import NavigatorHeader2 from "NavigatorHeader" /* 6831 */;
+import Navigator from "Navigator" /* 7315 */;
+import ChangeLogStandardTemplateDefault from "ChangeLogStandardTemplate" /* 8511 */;
+import openMediaModal2 from "openMediaModal" /* 8846 */;
+import common_VideoDefault from "common/Video" /* 8885 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11149 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12462 */;
+import _modDef17612 from "module_17612" /* 17612 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size_mod from "module_2" /* 2 */;
 
 let navigation;
@@ -306,7 +306,7 @@ class ChangeLog extends PureComponent2 {
               },
           useLocalHTML: true
         };
-        items = [closure_7(_modDef17598, obj4), ];
+        items = [closure_7(_modDef17612, obj4), ];
         let tmp6Result = null;
         const tmp4 = closure_8;
         const tmp5 = View;
@@ -316,7 +316,7 @@ class ChangeLog extends PureComponent2 {
           const obj5 = { style: tmp.videoOverlay, source: obj6 };
           const _HermesInternal = HermesInternal;
           obj6 = { uri: "https://i.ytimg.com/vi/" + youtube_video_id + "/hqdefault.jpg" };
-          const tmp7Result = tmp7(5904);
+          const tmp7Result = tmp7(5907);
           tmp6Result = tmp6(tmp7Result, obj5);
         }
         items[1] = tmp6Result;
@@ -348,7 +348,7 @@ class ChangeLog extends PureComponent2 {
     tmp14 = closure_8;
     if (null != video) {
       const obj9 = { accessibilityLabel: "Play Video", accessibilityRole: "button", style: tmp.videoOverlay, onPress: self.playVideo, children: closure_7(tmp15Result, obj10) };
-      const PressableOpacity = tmp18(6809).PressableOpacity;
+      const PressableOpacity = tmp18(6812).PressableOpacity;
       obj10 = { accessibilityLabel: "Play Video", accessibilityRole: "button", source: AssetRegistryDefault, onPress: self.playVideo, style: tmp.playButton, iconSize: self(1188).IconSizes.CUSTOM, iconStyle: tmp.playIcon };
       tmp15Result = TouchableHitBoxDefault;
       tmp12Result = tmp12(PressableOpacity, obj9);

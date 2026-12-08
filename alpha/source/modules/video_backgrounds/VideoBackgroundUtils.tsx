@@ -1,17 +1,17 @@
-// Module ID: 5566
-// Function ID: 5567
+// Module ID: 5569
+// Function ID: 5570
 // Name: VideoBackgroundUtils
-// Dependencies: [5035, 5396, 5562, 1071, 1416, 5567, 1258, 2]
+// Dependencies: [5038, 5399, 5565, 1071, 1416, 5570, 1258, 2]
 // Exports: getEffectAnalyticsType, getVideoBackgroundOptionFromProto, getVideoBackgroundProtoFromOption, isCustomBackgroundOption, isDefaultBackgroundOption, trackBackgroundOptionAdded, trackBackgroundOptionDeleted, trackBackgroundOptionUpdated
 
-// Module 5566 (VideoBackgroundUtils)
+// Module 5569 (VideoBackgroundUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5567 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
-import VideoBackgroundConstants from "VideoBackgroundConstants" /* 5562 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5570 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5399 */;
+import VideoBackgroundConstants from "VideoBackgroundConstants" /* 5565 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

@@ -1,12 +1,12 @@
-// Module ID: 18200
-// Function ID: 18201
+// Module ID: 18214
+// Function ID: 18215
 // Name: useMessagesScrollToTop
-// Dependencies: [19, 5187, 5362, 12122, 1506, 2]
+// Dependencies: [19, 5190, 5365, 12132, 1506, 2]
 // Exports: default
 
-// Module 18200 (useMessagesScrollToTop)
+// Module 18214 (useMessagesScrollToTop)
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import AccessibilityStore from "AccessibilityStore" /* 5190 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/tabs/messages/useMessagesScrollToTop.tsx");

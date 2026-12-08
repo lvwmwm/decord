@@ -1,9 +1,9 @@
-// Module ID: 8280
-// Function ID: 8281
+// Module ID: 8287
+// Function ID: 8288
 // Name: FamilyCenterControlledSettingsStore
 // Dependencies: [1235, 1197, 504, 572, 2]
 
-// Module 8280 (FamilyCenterControlledSettingsStore)
+// Module 8287 (FamilyCenterControlledSettingsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;

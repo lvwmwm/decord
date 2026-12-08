@@ -1,17 +1,17 @@
-// Module ID: 20142
-// Function ID: 20143
+// Module ID: 20155
+// Function ID: 20156
 // Name: ChannelCallManager
-// Dependencies: [10855, 7970, 10829, 5243, 5392, 5397, 10854, 7563, 2]
+// Dependencies: [10865, 7974, 10839, 5246, 5395, 5400, 10864, 7566, 2]
 
-// Module 20142 (ChannelCallManager)
-import SoundpackStore from "SoundpackStore" /* 10855 */;
-import CallStore from "CallStore" /* 7970 */;
-import NotificationSettingsStore from "NotificationSettingsStore" /* 10829 */;
-import StreamerModeStore from "StreamerModeStore" /* 5243 */;
-import VoiceStateStore from "VoiceStateStore" /* 5392 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5397 */;
-import SoundUtils from "SoundUtils" /* 10854 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
+// Module 20155 (ChannelCallManager)
+import SoundpackStore from "SoundpackStore" /* 10865 */;
+import CallStore from "CallStore" /* 7974 */;
+import NotificationSettingsStore from "NotificationSettingsStore" /* 10839 */;
+import StreamerModeStore from "StreamerModeStore" /* 5246 */;
+import VoiceStateStore from "VoiceStateStore" /* 5395 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5400 */;
+import SoundUtils from "SoundUtils" /* 10864 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
 import size from "module_2" /* 2 */;
 
 let currentClientVoiceChannelId, map;

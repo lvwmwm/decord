@@ -1,23 +1,23 @@
-// Module ID: 16572
-// Function ID: 16573
+// Module ID: 16585
+// Function ID: 16586
 // Name: EditProfileEffectSection
-// Dependencies: [19, 17, 8288, 8752, 21, 5186, 14777, 16571, 14778, 7637, 8762, 5904, 8790, 8755, 2]
+// Dependencies: [19, 17, 8295, 8760, 21, 5189, 14786, 16584, 14787, 7640, 8770, 5907, 8798, 8763, 2]
 
-// Module 16572 (EditProfileEffectSection)
+// Module 16585 (EditProfileEffectSection)
 import react_native from "react-native" /* 17 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
-import ProfileEffectRecord from "ProfileEffectRecord" /* 8288 */;
-import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 8752 */;
-import ProfileEffectDefault from "ProfileEffect" /* 8755 */;
-import useProfileEffectDefault from "useProfileEffect" /* 8762 */;
-import _modDef8790 from "module_8790" /* 8790 */;
-import useCollectibleListLayout from "useCollectibleListLayout" /* 14777 */;
-import CollectiblesEditUserProfileListItems from "CollectiblesEditUserProfileListItems" /* 14778 */;
-import useProfileEffectSections from "useProfileEffectSections" /* 16571 */;
+import FastImageDefault from "FastImage" /* 5907 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7640 */;
+import ProfileEffectRecord from "ProfileEffectRecord" /* 8295 */;
+import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 8760 */;
+import ProfileEffectDefault from "ProfileEffect" /* 8763 */;
+import useProfileEffectDefault from "useProfileEffect" /* 8770 */;
+import _modDef8798 from "module_8798" /* 8798 */;
+import useCollectibleListLayout from "useCollectibleListLayout" /* 14786 */;
+import CollectiblesEditUserProfileListItems from "CollectiblesEditUserProfileListItems" /* 14787 */;
+import useProfileEffectSections from "useProfileEffectSections" /* 16584 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size_mod from "module_2" /* 2 */;
 
 let item;
@@ -63,7 +63,7 @@ const memoResult = react.memo((size) => {
         return metroRequire(CollectiblesEditUserProfileListItems.EditCollectiblesListItemNone, obj2, "none");
       } else if (item === useProfileEffectSections.SHOP_ITEM) {
         const obj3 = { size, analyticsSource: AnalyticsLocationDefault.EDIT_PROFILE_EFFECT_SHEET };
-        const EditCollectiblesListItemShop = tmp(14778).EditCollectiblesListItemShop;
+        const EditCollectiblesListItemShop = tmp(14787).EditCollectiblesListItemShop;
         return metroRequire(EditCollectiblesListItemShop, obj3, "shop");
       } else if (isProfileEffectRecord(item)) {
         const obj4 = { item, isSelected: require === item.skuId, setSelectedProfileEffect, isTryItOut, size };
@@ -137,7 +137,7 @@ const memoResult1 = react.memo((item) => {
   obj2 = { style: items2, accessible: false, importantForAccessibility: "no", children: items3 };
   items2 = [tmp.profileEffect, { borderRadius: 6 }];
   const obj3 = { source: obj4, style: tmp.sampleProfile, resizeMode: "cover" };
-  obj4 = { uri: _modDef8790 };
+  obj4 = { uri: _modDef8798 };
   const tmp2Result = FastImageDefault;
   items3 = [metroRequire(tmp2Result, obj3), ];
   const obj5 = { skuId: item.skuId, bannerAdjustment: 0, useThumbnail: true, thumbnailUrlOverride: memo };

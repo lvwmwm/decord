@@ -1,25 +1,25 @@
-// Module ID: 19586
-// Function ID: 19587
+// Module ID: 19599
+// Function ID: 19600
 // Name: YouExpiringTrialOfferCard
-// Dependencies: [19, 17, 15577, 1071, 5989, 1391, 21, 1088, 5186, 575, 19587, 1258, 1113, 2174, 563, 6000, 5997, 19585, 2194, 5708, 2179, 6809, 1188, 8688, 5735, 7660, 2]
+// Dependencies: [19, 17, 15590, 1071, 5992, 1391, 21, 1088, 5189, 575, 19600, 1258, 1113, 2174, 563, 6003, 6000, 19598, 2194, 5711, 2179, 6812, 1188, 8696, 5738, 7664, 2]
 // Exports: default
 
-// Module 19586 (YouExpiringTrialOfferCard)
+// Module 19599 (YouExpiringTrialOfferCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import _modDef2174 from "module_2174" /* 2174 */;
-import LinearGradientDefault from "LinearGradient" /* 5735 */;
-import ColorConstants from "ColorConstants" /* 5989 */;
-import useCountdownDefault from "useCountdown" /* 5997 */;
-import NoticeActionCreatorsDefault from "NoticeActionCreators" /* 19587 */;
+import LinearGradientDefault from "LinearGradient" /* 5738 */;
+import ColorConstants from "ColorConstants" /* 5992 */;
+import useCountdownDefault from "useCountdown" /* 6000 */;
+import NoticeActionCreatorsDefault from "NoticeActionCreators" /* 19600 */;
 import react from "react" /* 19 */;
-import NoticeStore from "NoticeStore" /* 15577 */;
+import NoticeStore from "NoticeStore" /* 15590 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -35,7 +35,7 @@ let obj2;
 let obj3;
 let tmp;
 const HelpdeskUtilsDefault = tmp(2194);
-const UserProfileCardDefault = tmp(7660);
+const UserProfileCardDefault = tmp(7664);
 const View = react_native.View;
 ({ AnalyticEvents: metroRequire, HelpdeskArticles: metroImportDefault, HorizontalGradient: metroImportAll, NoticeTypes: c9 } = Constants);
 const Gradients = ColorConstants.Gradients;
@@ -75,7 +75,7 @@ export default function YouExpiringTrialOfferCard(navigateToPremium) {
   let obj2 = navigateToPremium(563);
   const items = [shouldShowExpiringTrialOfferCard];
   const stateFromStores = obj2.useStateFromStores(items, () => shouldShowExpiringTrialOfferCard.getNoticeType());
-  let obj3 = navigateToPremium(6000);
+  let obj3 = navigateToPremium(6003);
   const premiumTrialOffer = obj3.usePremiumTrialOffer();
   let num = 0;
   const tmp7 = useCountdownDefault;
@@ -87,7 +87,7 @@ export default function YouExpiringTrialOfferCard(navigateToPremium) {
     }
   }
   const time = tmp7(num, closure_15);
-  const tmp4Result = tmp4(19585);
+  const tmp4Result = tmp4(19598);
   shouldShowExpiringTrialOfferCard = tmp4Result.useShouldShowExpiringTrialOfferCard();
   const items1 = [stateFromStores, shouldShowExpiringTrialOfferCard, premiumTrialOffer];
   const effect = stateFromStores.useEffect(() => {
@@ -113,7 +113,7 @@ export default function YouExpiringTrialOfferCard(navigateToPremium) {
         }
         const articleURL = getArticleURL(PREMIUM_TRIAL);
         let obj4 = { style: tmp3.header, children: closure_12(Text, obj10) };
-        Text = tmp4(5708).Text;
+        Text = tmp4(5711).Text;
         const subscriptionTrial = premiumTrialOffer.subscriptionTrial;
         let interval;
         const formatIntervalDuration = tmp4(2179).formatIntervalDuration;
@@ -165,7 +165,7 @@ export default function YouExpiringTrialOfferCard(navigateToPremium) {
                 },
           children: closure_12(tmp4(1188).CloseIcon, size)
         };
-        const PressableOpacity = tmp4(6809).PressableOpacity;
+        const PressableOpacity = tmp4(6812).PressableOpacity;
         intl4 = tmp4(1113).intl;
         size = { width: 16, height: 16, color: tmp3.closeIcon.color };
         items2[1] = closure_12(PressableOpacity, obj11);

@@ -1,17 +1,16 @@
-// Module ID: 9765
-// Function ID: 9766
+// Module ID: 9772
+// Function ID: 9773
 // Name: BrandSafetyContext
-// Dependencies: [9663, 5035, 5057, 5128, 5219, 1389, 9664, 9671, 1416, 5804, 2]
+// Dependencies: [9671, 5038, 5060, 5131, 5222, 1389, 9678, 1416, 5807, 6057, 2]
 // Exports: getBrandSafetyContext
 
-// Module 9765 (BrandSafetyContext)
+// Module 9772 (BrandSafetyContext)
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import ContentImpressionTrackerConstants from "ContentImpressionTrackerConstants" /* 9664 */;
-import SidebarVisibilityMethodStore from "SidebarVisibilityMethodStore" /* 9663 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import RelationshipStore from "RelationshipStore" /* 5128 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
+import SidebarVisibilityMethodStore from "SidebarVisibilityMethodStore" /* 9671 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import GuildStore from "GuildStore" /* 5060 */;
+import RelationshipStore from "RelationshipStore" /* 5131 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5222 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
@@ -21,37 +20,37 @@ let _require, channel;
 let c3;
 let closure_4;
 ({ getVisibleChannelIdsMethod: c3, getVisibleGuildIdsMethod: closure_4 } = SidebarVisibilityMethodStore);
-let closure_10 = ContentImpressionTrackerConstants.MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN;
 let result = size.fileFinishedImporting("modules/quests/lib/analytics/BrandSafetyContext.tsx");
 
 export function getBrandSafetyContext(surfaceId) {
   let closure_0;
+  let tmp2 = dependencyMap;
   let obj = require("QuestDataUtils");
   const result = obj.isBillableQuestContent(surfaceId);
   let obj2 = require("QuestDataUtils");
   const adContext = obj2.getAdContext(surfaceId);
-  const tmp4 = closure_4();
-  const tmp5 = closure_3();
+  const tmp5 = closure_4();
+  const tmp6 = closure_3();
   let prop;
   if (adContext != null) {
     prop = adContext.is_campaign_ias_enabled;
   }
   if (prop) {
     if (result) {
-      if (undefined !== tmp4) {
-        if (undefined !== tmp5) {
+      if (undefined !== tmp5) {
+        if (undefined !== tmp6) {
           let items;
           const guildId = SelectedGuildStore.getGuildId();
           let guild = null;
           if (null != guildId) {
             guild = GuildStore.getGuild(guildId);
           }
-          if (undefined === tmp4) {
+          if (undefined === tmp5) {
             items = [];
           } else {
-            const tmp4Result = tmp4();
+            const tmp5Result = tmp5();
             _require = GuildStore.getGuilds();
-            const mapped = tmp4Result.map((item) => {
+            const mapped = tmp5Result.map((item) => {
               if (undefined === closure_0[item]) {
                 return null;
               } else {
@@ -80,18 +79,18 @@ export function getBrandSafetyContext(surfaceId) {
             items = mapped.filter((item) => null !== item);
           }
           const obj3 = { guilds: items, channels: null };
-          if (undefined !== tmp5) {
+          if (undefined !== tmp6) {
             let found;
             if (null != guild) {
-              const tmp5Result = tmp5();
-              const mapped1 = tmp5Result.map((item) => {
+              const tmp6Result = tmp6();
+              const mapped1 = tmp6Result.map((item) => {
                 let obj2;
                 channel = channel.getChannel(item);
                 if (undefined === channel) {
                   return null;
                 } else {
                   const obj = { id: channel.id, name: obj2.computeChannelName(channel, UserStore, RelationshipStore) };
-                  obj2 = closure_0(dependencyMap[9]);
+                  obj2 = closure_0(dependencyMap[8]);
                   if (channel.topic.length > 0) {
                     obj.channel_topic = channel.topic;
                   }
@@ -108,7 +107,7 @@ export function getBrandSafetyContext(surfaceId) {
             if (guild != null) {
               banner = guild.banner;
             }
-            let tmp15 = null;
+            let tmp16 = null;
             if (null != banner) {
               let obj6 = { id: null, banner: null };
               ({ id: obj5.id, banner: obj5.banner } = guild);
@@ -117,19 +116,19 @@ export function getBrandSafetyContext(surfaceId) {
               if (guildBannerURL == null) {
                 guildBannerURL = null;
               }
-              tmp15 = guildBannerURL;
+              tmp16 = guildBannerURL;
             }
-            if (null !== tmp15) {
-              obj3.selected_guild_banner_url = tmp15;
+            if (null !== tmp16) {
+              obj3.selected_guild_banner_url = tmp16;
             }
-            if (obj3.guilds.length > closure_10) {
+            if (obj3.guilds.length > require("Quests").MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN) {
               const guilds = obj3.guilds;
-              obj3.guilds = guilds.slice(0, closure_10);
+              obj3.guilds = guilds.slice(0, require("Quests").MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN);
               obj3.truncated = true;
             }
-            if (obj3.channels.length > closure_10) {
+            if (obj3.channels.length > require("Quests").MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN) {
               const channels = obj3.channels;
-              obj3.channels = channels.slice(0, closure_10);
+              obj3.channels = channels.slice(0, require("Quests").MAX_BRAND_SAFETY_CONTEXT_ARRAY_LEN);
               obj3.truncated = true;
             }
             const _JSON = JSON;

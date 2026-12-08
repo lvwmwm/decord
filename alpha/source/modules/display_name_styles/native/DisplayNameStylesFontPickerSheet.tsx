@@ -1,22 +1,22 @@
-// Module ID: 17382
-// Function ID: 17383
+// Module ID: 17396
+// Function ID: 17397
 // Name: DisplayNameStylesFontPickerSheet
-// Dependencies: [32, 19, 17, 5211, 1082, 21, 9295, 575, 5186, 9296, 5200, 8650, 17383, 17381, 5248, 1399, 1397, 5619, 5617, 7596, 17384, 1113, 3366, 5722, 5708, 4722, 16558, 5247, 16551, 16526, 16552, 5904, 17385, 6893, 16554, 5707, 5921, 2]
+// Dependencies: [32, 19, 17, 5214, 1082, 21, 9303, 575, 5189, 9304, 5203, 8658, 17397, 17395, 5251, 1399, 1397, 5622, 5620, 7599, 17398, 1113, 3368, 5725, 5711, 4724, 16571, 5250, 16564, 16539, 16565, 5907, 17399, 6896, 16567, 5710, 5924, 2]
 // Exports: default
 
-// Module 17382 (DisplayNameStylesFontPickerSheet)
+// Module 17396 (DisplayNameStylesFontPickerSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import HapticUtils from "HapticUtils" /* 5619 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import useDisplayNameStylesFont from "useDisplayNameStylesFont" /* 9295 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import HapticUtils from "HapticUtils" /* 5622 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import useDisplayNameStylesFont from "useDisplayNameStylesFont" /* 9303 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5211 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5214 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -40,7 +40,7 @@ let obj9;
 let size;
 let size1;
 let tmp2;
-const openHexagonCampaignLearnMore = tmp2(16554);
+const openHexagonCampaignLearnMore = tmp2(16567);
 let react = react_mod;
 ({ View: hasOwnProperty, Pressable: metroRequire } = react_native);
 const HEXAGON_CAMPAIGN_DISPLAY_NAME_FONT = HexagonCampaignConstants.HEXAGON_CAMPAIGN_DISPLAY_NAME_FONT;
@@ -155,7 +155,7 @@ export default function DisplayNameStylesFontPickerSheet(arg0) {
   }, items);
   const obj7 = { ref: bottomSheetRef, startExpanded: showCampaignSection, header: closure_12(tmp17, obj8), children: closure_12(c5, obj10) };
   const BottomSheet = onSelectFont(displayNameFontsAvailable[19]).BottomSheet;
-  obj8 = { title: intl.string(require("module_3366")["0JCuGm"]), trailing: closure_12(Button, obj9) };
+  obj8 = { title: intl.string(require("module_3368")["0JCuGm"]), trailing: closure_12(Button, obj9) };
   tmp17 = require("DisplayNameStylesSheetHeader");
   intl = onSelectFont(displayNameFontsAvailable[21]).intl;
   obj9 = { text: intl2.string(onSelectFont(displayNameFontsAvailable[21]).t.XqMe3N), onPress: callback, variant: "primary", size: "sm" };
@@ -167,7 +167,7 @@ export default function DisplayNameStylesFontPickerSheet(arg0) {
     const obj12 = { style: tmp.campaignSection, children: closure_13(c5, obj13) };
     obj13 = { style: tmp.campaignContent, children: items2 };
     const obj14 = { style: tmp.campaignHeader, children: items1 };
-    const obj15 = { variant: "body-sm/semibold", color: "text-subtle", children: intl3.string(require("module_4722")["2UCcmW"]) };
+    const obj15 = { variant: "body-sm/semibold", color: "text-subtle", children: intl3.string(require("module_4724")["2UCcmW"]) };
     let Text = tmp2(tmp3[24]).Text;
     intl3 = tmp2(tmp3[21]).intl;
     items1 = [closure_12(Text, obj15), ];
@@ -207,7 +207,7 @@ export default function DisplayNameStylesFontPickerSheet(arg0) {
     const obj23 = { selected: tmp10 };
     items4[3] = closure_12(tmp2(tmp3[33]).FormRadio, obj23);
     items2[1] = closure_12(ThemeContextProvider, obj17);
-    const obj24 = { variant: "body-xs/medium", color: "text-muted", style: tmp.campaignLegal, children: intl5.format(require("module_4722").y2YmJv, obj25) };
+    const obj24 = { variant: "body-xs/medium", color: "text-muted", style: tmp.campaignLegal, children: intl5.format(require("module_4724").y2YmJv, obj25) };
     const Text3 = tmp2(tmp3[24]).Text;
     intl5 = tmp2(tmp3[21]).intl;
     obj25 = {
@@ -300,7 +300,7 @@ export default function DisplayNameStylesFontPickerSheet(arg0) {
   if (tmp19Result) {
     const obj27 = { style: tmp.nonLatinDisclaimer, children: items7 };
     items7 = [closure_12(tmp2(tmp3[36]).CircleInformationIcon, { size: "sm" }), ];
-    const obj28 = { variant: "body-xs/normal", color: "text-subtle", style: tmp.disclaimerText, children: intl6.string(require("module_3366")["+O1xL2"]) };
+    const obj28 = { variant: "body-xs/normal", color: "text-subtle", style: tmp.disclaimerText, children: intl6.string(require("module_3368")["+O1xL2"]) };
     const Text4 = tmp2(tmp3[24]).Text;
     intl6 = tmp2(tmp3[21]).intl;
     items7[1] = closure_12(Text4, obj28);

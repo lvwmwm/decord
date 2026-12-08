@@ -1,16 +1,16 @@
-// Module ID: 17196
-// Function ID: 17197
+// Module ID: 17210
+// Function ID: 17211
 // Name: QuestEmbedPreview
-// Dependencies: [19, 5129, 1389, 1071, 21, 8346, 504, 5809, 9786, 17195, 1113, 9980, 2]
+// Dependencies: [19, 5132, 1389, 1071, 21, 8353, 504, 5812, 9792, 17209, 1113, 9986, 2]
 // Exports: QuestEmbedPreview
 
-// Module 17196 (QuestEmbedPreview)
+// Module 17210 (QuestEmbedPreview)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import CodedLink from "CodedLink" /* 5809 */;
-import QuestCopyUtils from "QuestCopyUtils" /* 9786 */;
+import CodedLink from "CodedLink" /* 5812 */;
+import QuestCopyUtils from "QuestCopyUtils" /* 9792 */;
 import react from "react" /* 19 */;
-import MessageRecord from "MessageRecord" /* 5129 */;
+import MessageRecord from "MessageRecord" /* 5132 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
@@ -57,7 +57,7 @@ export function QuestEmbedPreview(questId) {
   }, items1);
   let tmp6 = null;
   if (null != memo1) {
-    stateFromStores(17195);
+    stateFromStores(17209);
     const intl = tmp2(1113).intl;
     let obj3 = { rowGenerator: memo, message: memo1, horizontalOffset: 0, pointerEvents: "none" };
     tmp6 = <tmp9 title={intl.string(tmp2(1113).t["habP/M"])}>{null}</tmp9>;

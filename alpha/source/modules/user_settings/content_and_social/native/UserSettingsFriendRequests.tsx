@@ -1,14 +1,14 @@
-// Module ID: 19551
-// Function ID: 19552
+// Module ID: 19564
+// Function ID: 19565
 // Name: UserSettingsFriendRequests
-// Dependencies: [19, 17, 1071, 21, 5011, 7308, 6891, 1113, 7654, 1407, 2]
+// Dependencies: [19, 17, 1071, 21, 5013, 7311, 6894, 1113, 7658, 1407, 2]
 // Exports: default
 
-// Module 19551 (UserSettingsFriendRequests)
+// Module 19564 (UserSettingsFriendRequests)
 import react_native from "react-native" /* 17 */;
 import FlagUtilsAll from "FlagUtils" /* 1407 */;
-import UserSettings from "UserSettings" /* 5011 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7308 */;
+import UserSettings from "UserSettings" /* 5013 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7311 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
@@ -32,7 +32,7 @@ export default function UserSettingsFriendRequests() {
   let items1;
   let obj2;
   let setting;
-  let FriendSourceFlagsSetting = setting(5011).FriendSourceFlagsSetting;
+  let FriendSourceFlagsSetting = setting(5013).FriendSourceFlagsSetting;
   setting = FriendSourceFlagsSetting.useSetting();
   const items = [setting];
   const memo = react.useMemo(() => {
@@ -41,7 +41,7 @@ export default function UserSettingsFriendRequests() {
   }, items);
   let obj = { children: closure_8(TableRowGroup, obj2) };
   obj2 = { title: intl.string(setting(1113).t.vyodkM), hasIcons: false, children: items1 };
-  TableRowGroup = setting(6891).TableRowGroup;
+  TableRowGroup = setting(6894).TableRowGroup;
   intl = setting(1113).intl;
   const obj3 = {
     label: intl2.string(setting(1113).t.mGr3CX),
@@ -58,7 +58,7 @@ export default function UserSettingsFriendRequests() {
       return updateSetting(tmp3);
     }
   };
-  const TableSwitchRow = setting(7654).TableSwitchRow;
+  const TableSwitchRow = setting(7658).TableSwitchRow;
   intl2 = setting(1113).intl;
   items1 = [closure_7(TableSwitchRow, obj3), , ];
   const obj4 = {
@@ -78,7 +78,7 @@ export default function UserSettingsFriendRequests() {
       return updateSetting(addFlagResult);
     }
   };
-  const TableSwitchRow2 = setting(7654).TableSwitchRow;
+  const TableSwitchRow2 = setting(7658).TableSwitchRow;
   intl3 = setting(1113).intl;
   items1[1] = closure_7(TableSwitchRow2, obj4);
   const obj5 = {
@@ -98,7 +98,7 @@ export default function UserSettingsFriendRequests() {
       return updateSetting(addFlagResult);
     }
   };
-  const TableSwitchRow3 = setting(7654).TableSwitchRow;
+  const TableSwitchRow3 = setting(7658).TableSwitchRow;
   intl4 = setting(1113).intl;
   items1[2] = closure_7(TableSwitchRow3, obj5);
   return closure_7(View, obj);

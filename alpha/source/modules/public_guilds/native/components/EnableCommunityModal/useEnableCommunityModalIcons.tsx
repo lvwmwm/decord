@@ -1,12 +1,12 @@
-// Module ID: 20620
-// Function ID: 20621
+// Module ID: 20633
+// Function ID: 20634
 // Name: useEnableCommunityModalIcons
-// Dependencies: [32, 19, 1082, 5193, 20621, 20622, 20623, 20627, 20628, 7856, 5996, 2]
+// Dependencies: [32, 19, 1082, 5196, 20634, 20635, 20636, 20640, 20641, 7860, 5999, 2]
 // Exports: default
 
-// Module 20620 (useEnableCommunityModalIcons)
+// Module 20633 (useEnableCommunityModalIcons)
 import Constants from "Constants" /* 1082 */;
-import useThemeDefault from "useTheme" /* 5996 */;
+import useThemeDefault from "useTheme" /* 5999 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -28,9 +28,9 @@ Object.defineProperty(prototype, "safetyCheck", {
     let tmpResult;
     const obj = require("shared");
     if (obj.isThemeDark(this.theme)) {
-      tmpResult = tmp(20621);
+      tmpResult = tmp(20634);
     } else {
-      tmpResult = tmp(20622);
+      tmpResult = tmp(20635);
     }
     return tmpResult;
   },
@@ -48,9 +48,9 @@ Object.defineProperty(prototype, "finishingTouches", {
     let tmpResult;
     const obj = require("shared");
     if (obj.isThemeDark(this.theme)) {
-      tmpResult = tmp(20627);
+      tmpResult = tmp(20640);
     } else {
-      tmpResult = tmp(20628);
+      tmpResult = tmp(20641);
     }
     return tmpResult;
   },

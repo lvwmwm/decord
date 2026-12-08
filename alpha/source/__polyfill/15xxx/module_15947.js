@@ -1,18 +1,9 @@
 // Module ID: 15947
 // Function ID: 15948
-// Dependencies: [15940]
+// Dependencies: [15938]
 
 // Module 15947
-import _mod15940 from "module_15940" /* 15940 */;
+import _mod15938 from "module_15938" /* 15938 */;
 
 
-export default function(arg0, arg1) {
-  try {
-    const self = this;
-    const self2 = this;
-    const str = new _mod15940(arg0, arg1).range || "*";
-    return str;
-  } catch (err) {
-    return null;
-  }
-};
+export default (arg0, arg1, arg2) => 0 !== _mod15938(arg0, arg1, arg2);

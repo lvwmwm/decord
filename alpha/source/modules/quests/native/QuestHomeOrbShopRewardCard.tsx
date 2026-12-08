@@ -1,20 +1,20 @@
-// Module ID: 17033
-// Function ID: 17034
+// Module ID: 17047
+// Function ID: 17048
 // Name: QuestHomeOrbShopRewardCard
-// Dependencies: [19, 17, 1389, 21, 5186, 575, 9459, 504, 2179, 8293, 9492, 17034, 9475, 2]
+// Dependencies: [19, 17, 1389, 21, 5189, 575, 9467, 504, 2179, 8300, 9500, 17048, 9483, 2]
 // Exports: default
 
-// Module 17033 (QuestHomeOrbShopRewardCard)
+// Module 17047 (QuestHomeOrbShopRewardCard)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8293 */;
-import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9459 */;
-import getProductName from "getProductName" /* 9492 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8300 */;
+import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9467 */;
+import getProductName from "getProductName" /* 9500 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size_mod from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -71,11 +71,11 @@ export default function QuestHomeOrbShopRewardCard(product) {
     size = { width: COLLECTIBLES_SHOP_CARD_WIDTH, height: COLLECTIBLES_SHOP_CARD_HEIGHT };
     items2[1] = size;
     let obj2 = { children: items3 };
-    const obj3 = { style: tmp5.assetTile, children: closure_6(stateFromStores(17034), obj4) };
+    const obj3 = { style: tmp5.assetTile, children: closure_6(stateFromStores(17048), obj4) };
     obj4 = { product, cardWidth: COLLECTIBLES_SHOP_CARD_WIDTH, cardHeight: COLLECTIBLES_SHOP_CARD_HEIGHT };
     items3 = [closure_6(closure_4, obj3), ];
     const obj5 = { product, collectibleProductState: null, hidePrice: true };
-    items3[1] = closure_6(stateFromStores(9475), obj5);
+    items3[1] = closure_6(stateFromStores(9483), obj5);
     const obj6 = { style: items2, accessible: true, accessibilityRole: "text", accessibilityLabel: tmp10, children: closure_8(closure_7, obj2) };
     return closure_6(closure_4, obj6);
   }

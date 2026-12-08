@@ -53,7 +53,7 @@ function attributeValueToTypedAttributeValue(value, flag) {
   }
   let tmp = value;
   if (!isAttributeObject(value)) {
-    const obj = { value, unit: "t" };
+    const obj = { value, unit: "isArray" };
     tmp = obj;
   }
   ({ value, unit } = tmp);

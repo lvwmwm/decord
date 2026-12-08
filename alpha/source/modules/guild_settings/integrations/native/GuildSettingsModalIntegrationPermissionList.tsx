@@ -1,19 +1,19 @@
-// Module ID: 20540
-// Function ID: 20541
+// Module ID: 20553
+// Function ID: 20554
 // Name: GuildSettingsModalIntegrationPermissionList
-// Dependencies: [19, 21, 5186, 19237, 6823, 6884, 575, 5707, 5708, 19228, 6891, 2]
+// Dependencies: [19, 21, 5189, 19250, 6826, 6887, 575, 5710, 5711, 19241, 6894, 2]
 // Exports: default
 
-// Module 20540 (GuildSettingsModalIntegrationPermissionList)
+// Module 20553 (GuildSettingsModalIntegrationPermissionList)
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5707 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import TableRowGroup from "TableRowGroup" /* 6891 */;
-import getGuildPermissionNameDefault from "getGuildPermissionName" /* 19228 */;
-import PermissionSpecUtilsDefault from "PermissionSpecUtils" /* 19237 */;
+import Stack_Stack from "Stack/Stack" /* 5710 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import TableRowGroup from "TableRowGroup" /* 6894 */;
+import getGuildPermissionNameDefault from "getGuildPermissionName" /* 19241 */;
+import PermissionSpecUtilsDefault from "PermissionSpecUtils" /* 19250 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

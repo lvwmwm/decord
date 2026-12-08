@@ -1,15 +1,15 @@
-// Module ID: 9195
-// Function ID: 9196
+// Module ID: 9203
+// Function ID: 9204
 // Name: useSelectStage
-// Dependencies: [5, 32, 19, 5035, 5089, 504, 7939, 2]
+// Dependencies: [5, 32, 19, 5038, 5092, 504, 7943, 2]
 // Exports: default
 
-// Module 9195 (useSelectStage)
+// Module 9203 (useSelectStage)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
 import size from "module_2" /* 2 */;
 
 let c3, c6, channel;

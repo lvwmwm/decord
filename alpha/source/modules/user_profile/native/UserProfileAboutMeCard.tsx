@@ -1,10 +1,10 @@
-// Module ID: 14729
-// Function ID: 14730
+// Module ID: 14738
+// Function ID: 14739
 // Name: UserProfileAboutMeCard
-// Dependencies: [19, 17, 2195, 5098, 5057, 7661, 1071, 1504, 21, 5186, 5699, 575, 5708, 8828, 1113, 14730, 504, 7634, 11, 10493, 6651, 14731, 1188, 7916, 7610, 14732, 5617, 5363, 1099, 7351, 5773, 1631, 5759, 14733, 5722, 7660, 2]
+// Dependencies: [19, 17, 2195, 5101, 5060, 7665, 1071, 1504, 21, 5189, 5702, 575, 5711, 8836, 1113, 14739, 504, 7637, 11, 10503, 6654, 14740, 1188, 7920, 7613, 14741, 5620, 5366, 1099, 7354, 5776, 1631, 5762, 14742, 5725, 7664, 2]
 // Exports: default
 
-// Module 14729 (UserProfileAboutMeCard)
+// Module 14738 (UserProfileAboutMeCard)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,22 +12,22 @@ import Constants2 from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1504 */;
-import useToken from "useToken" /* 5699 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import ChatInputUtils from "ChatInputUtils" /* 5773 */;
-import UserProfileCardDefault from "UserProfileCard" /* 7660 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 7916 */;
-import UserProfileAnalyticsContext from "UserProfileAnalyticsContext" /* 8828 */;
-import BioTextDefault from "BioText" /* 14730 */;
-import useFriendsSinceDate from "useFriendsSinceDate" /* 14731 */;
-import UserProfileAboutMeCardCommandDefault from "UserProfileAboutMeCardCommand" /* 14733 */;
+import useToken from "useToken" /* 5702 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import ChatInputUtils from "ChatInputUtils" /* 5776 */;
+import UserProfileCardDefault from "UserProfileCard" /* 7664 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 7920 */;
+import UserProfileAnalyticsContext from "UserProfileAnalyticsContext" /* 8836 */;
+import BioTextDefault from "BioText" /* 14739 */;
+import useFriendsSinceDate from "useFriendsSinceDate" /* 14740 */;
+import UserProfileAboutMeCardCommandDefault from "UserProfileAboutMeCardCommand" /* 14742 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2195 */;
-import GuildMemberStore from "GuildMemberStore" /* 5098 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import Constants from "Constants" /* 7661 */;
+import GuildMemberStore from "GuildMemberStore" /* 5101 */;
+import GuildStore from "GuildStore" /* 5060 */;
+import Constants from "Constants" /* 7665 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let children;
@@ -40,7 +40,7 @@ let tmp;
 let tmp10;
 let unpackModuleId;
 const KeyboardTypes = tmp(1631);
-const GuildIconDefault = tmp10(6651);
+const GuildIconDefault = tmp10(6654);
 function Heading(themeType) {
   let headingSpacing;
   let headingVariant;
@@ -177,13 +177,13 @@ function MemberJoinDates(userId) {
     }
     return member;
   });
-  const getCreatedAtDate = userId(7634).getCreatedAtDate;
-  userId(7634);
+  const getCreatedAtDate = userId(7637).getCreatedAtDate;
+  userId(7637);
   const obj4 = SnowflakeUtilsDefault;
   const createdAtDate = getCreatedAtDate(obj4.extractTimestamp(userId), stateFromStores);
   let joinedAt;
-  const getCreatedAtDate2 = userId(7634).getCreatedAtDate;
-  userId(7634);
+  const getCreatedAtDate2 = userId(7637).getCreatedAtDate;
+  userId(7637);
   if (stateFromStores2 != null) {
     joinedAt = stateFromStores2.joinedAt;
   }
@@ -193,7 +193,7 @@ function MemberJoinDates(userId) {
   const items3 = [closure_11(Heading, obj5), ];
   const obj6 = { style: items4, children: items5 };
   items4 = [tmp.memberJoinDates, { columnGap }];
-  const obj7 = { themeType, icon: closure_11(userId(10493).ClydeIcon, { size: "xs" }), accessibilityLabel: intl2.formatToPlainString(userId(1113).t["9t7w53"], { date: createdAtDate }), children: createdAtDate };
+  const obj7 = { themeType, icon: closure_11(userId(10503).ClydeIcon, { size: "xs" }), accessibilityLabel: intl2.formatToPlainString(userId(1113).t["9t7w53"], { date: createdAtDate }), children: createdAtDate };
   intl2 = tmp4(1113).intl;
   items5 = [closure_11(TextWithIcon, obj7), ];
   let tmp15Result = null != stateFromStores1 && null != createdAtDate2;
@@ -201,9 +201,9 @@ function MemberJoinDates(userId) {
   if (tmp15Result) {
     const obj8 = { children: items6 };
     const obj9 = { variant: textVariant, color: "text-default", accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children };
-    items6 = [closure_11(tmp4(5708).Text, obj9), ];
+    items6 = [closure_11(tmp4(5711).Text, obj9), ];
     const obj10 = { themeType, icon: closure_11(tmp10Result, obj11), accessibilityLabel: intl3.formatToPlainString(userId(1113).t.FdLNDK, obj12), children: createdAtDate2 };
-    obj11 = { guild: stateFromStores1, size: userId(6651).GuildIconSizes.XXSMALL };
+    obj11 = { guild: stateFromStores1, size: userId(6654).GuildIconSizes.XXSMALL };
     tmp10Result = GuildIconDefault;
     intl3 = tmp4(1113).intl;
     obj12 = { guildName: stateFromStores1.name, date: createdAtDate2 };

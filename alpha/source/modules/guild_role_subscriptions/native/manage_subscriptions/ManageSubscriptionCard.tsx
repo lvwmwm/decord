@@ -1,29 +1,29 @@
-// Module ID: 17259
-// Function ID: 17260
+// Module ID: 17273
+// Function ID: 17274
 // Name: ManageSubscriptionCard
-// Dependencies: [32, 5, 19, 17, 1071, 5042, 21, 5186, 575, 1113, 5708, 6809, 6651, 12842, 17260, 5616, 17261, 2124, 10059, 7610, 5939, 6917, 1188, 17263, 5921, 5898, 6891, 6800, 5896, 2179, 1099, 11030, 17264, 1505, 6802, 2]
+// Dependencies: [32, 5, 19, 17, 1071, 5045, 21, 5189, 575, 1113, 5711, 6812, 6654, 12852, 17274, 5619, 17275, 2124, 10067, 7613, 5942, 6920, 1188, 17277, 5924, 5901, 6894, 6803, 5899, 2179, 1099, 11040, 17278, 1505, 6805, 2]
 // Exports: default
 
-// Module 17259 (ManageSubscriptionCard)
+// Module 17273 (ManageSubscriptionCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1099 */;
 import intl9 from "intl" /* 1113 */;
 import PremiumUtils from "PremiumUtils" /* 2179 */;
-import ChannelConstants from "ChannelConstants" /* 5042 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5616 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import LinkingDefault from "Linking" /* 5896 */;
-import GuildIconDefault from "GuildIcon" /* 6651 */;
-import Pressables from "Pressables" /* 6809 */;
-import FormSeparatorDefault from "FormSeparator" /* 17260 */;
-import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17264 */;
+import ChannelConstants from "ChannelConstants" /* 5045 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5619 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import LinkingDefault from "Linking" /* 5899 */;
+import GuildIconDefault from "GuildIcon" /* 6654 */;
+import Pressables from "Pressables" /* 6812 */;
+import FormSeparatorDefault from "FormSeparator" /* 17274 */;
+import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17278 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let c3, c5, importDefault;
@@ -123,7 +123,7 @@ function Header(guild) {
   items2[1] = unpackModuleId(Text, { variant: "body-sm/medium", color: "interactive-text-default", children: name });
   items1[1] = authStore2(View, obj3);
   let expandIconExpanded;
-  const ChevronSmallDownIcon = tmp3(12842).ChevronSmallDownIcon;
+  const ChevronSmallDownIcon = tmp3(12852).ChevronSmallDownIcon;
   if (expanded) {
     expandIconExpanded = tmp.expandIconExpanded;
   }
@@ -469,7 +469,7 @@ export default function ManageSubscriptionCard(subscription) {
         const obj2 = { variant: "primary", style: tmp.container, children: items };
         const obj4 = { expanded, guild, isCancelled: null, isTrial: null, isPastDue: null, listing, onToggleExpanded: handleToggleExpanded };
         ({ isCancelled: obj3.isCancelled, isTrial: obj3.isTrial, isPastDue: obj3.isPastDue } = subscriptionInfo);
-        const Card = tmp4(6802).Card;
+        const Card = tmp4(6805).Card;
         items = [closure_11(Header, obj4), ];
         if (expanded) {
           const items1 = [closure_11(Separator, {}), ];

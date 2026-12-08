@@ -1,13 +1,13 @@
-// Module ID: 14056
-// Function ID: 14057
+// Module ID: 14064
+// Function ID: 14065
 // Name: useOpenPremiumMarketingPayment
-// Dependencies: [19, 1071, 1391, 7610, 6000, 5999, 5970, 1113, 2179, 2]
+// Dependencies: [19, 1071, 1391, 7613, 6003, 6002, 5973, 1113, 2179, 2]
 // Exports: default
 
-// Module 14056 (useOpenPremiumMarketingPayment)
+// Module 14064 (useOpenPremiumMarketingPayment)
 import intl2 from "intl" /* 1113 */;
 import PremiumUtils from "PremiumUtils" /* 2179 */;
-import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 5970 */;
+import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 5973 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
@@ -37,6 +37,7 @@ export default function useOpenPremiumMarketingPayment(arg0) {
   premiumTrialOfferPremiumType = obj2.usePremiumTrialOfferPremiumType();
   const obj3 = {
     openPayment: react.useCallback(() => {
+      let constants;
       let fn;
       let fn2;
       const obj = { analyticsLocation, analyticsLocations, predicate: fn, initialSelectedCriteria: fn2, premiumType: tmp2, showFormTitle: false };

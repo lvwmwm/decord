@@ -1,15 +1,15 @@
-// Module ID: 11878
-// Function ID: 11879
+// Module ID: 11887
+// Function ID: 11888
 // Name: lurkGuildFromRoute
-// Dependencies: [5, 502, 5057, 6580, 5237, 2]
+// Dependencies: [5, 502, 5060, 6583, 5240, 2]
 // Exports: default
 
-// Module 11878 (lurkGuildFromRoute)
-import RouteUtils from "RouteUtils" /* 5237 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6580 */;
+// Module 11887 (lurkGuildFromRoute)
+import RouteUtils from "RouteUtils" /* 5240 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6583 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5057 */;
+import GuildStore from "GuildStore" /* 5060 */;
 import size from "module_2" /* 2 */;
 
 let c6, c7, closure_4;

@@ -1,20 +1,20 @@
 // Module ID: 16173
 // Function ID: 16174
-// Dependencies: [16141, 16142, 16174]
+// Dependencies: [16158]
 
 // Module 16173
-import _mod16142 from "module_16142" /* 16142 */;
-import _mod16174 from "module_16174" /* 16174 */;
-import getOwnPropertyDescriptor from "module_16141" /* 16141 */;
+import _mod16158 from "module_16158" /* 16158 */;
 
-const f67444 = () => {
-  const obj = {
-    get() {
-      return 7;
-    }
-  };
-  return 7 !== Object.defineProperty(_mod16174("div"), "a", obj).a;
+let _window = 0;
+let closure_1 = Math.random();
+let closure_2 = _mod16158((1).toString);
+
+export default (arg0) => {
+  let _window;
+  let str = "";
+  if (undefined !== arg0) {
+    str = arg0;
+  }
+  _window = _window + 1;
+  return `Symbol(${str}` + ")_" + closure_2(_window + closure_1, 36);
 };
-!getOwnPropertyDescriptor && !_mod16142(f67444);
-
-export default !getOwnPropertyDescriptor && !_mod16142(f67444);

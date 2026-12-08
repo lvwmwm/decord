@@ -1,8 +1,8 @@
-// Module ID: 13855
-// Function ID: 13856
+// Module ID: 13865
+// Function ID: 13866
 // Dependencies: [2]
 
-// Module 13855
+// Module 13865
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/gifting/seasonal/gift_coffee.png.js");

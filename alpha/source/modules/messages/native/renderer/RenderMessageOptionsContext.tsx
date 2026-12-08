@@ -1,9 +1,9 @@
-// Module ID: 8348
-// Function ID: 8349
+// Module ID: 8355
+// Function ID: 8356
 // Name: RenderMessageOptionsContext
 // Dependencies: [2]
 
-// Module 8348 (RenderMessageOptionsContext)
+// Module 8355 (RenderMessageOptionsContext)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/renderer/RenderMessageOptionsContext.tsx");

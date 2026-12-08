@@ -1,19 +1,19 @@
-// Module ID: 11841
-// Function ID: 11842
+// Module ID: 11850
+// Function ID: 11851
 // Name: useBatchUpdateSelectOption
-// Dependencies: [19, 6046, 7412, 1081, 572, 12, 1257, 11842, 504, 7417, 1407, 2]
+// Dependencies: [19, 6049, 7415, 1081, 572, 12, 1257, 11851, 504, 7420, 1407, 2]
 // Exports: default
 
-// Module 11841 (useBatchUpdateSelectOption)
+// Module 11850 (useBatchUpdateSelectOption)
 import _modDef12 from "module_12" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7417 */;
-import OptInOnboardingUtils from "OptInOnboardingUtils" /* 11842 */;
+import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7420 */;
+import OptInOnboardingUtils from "OptInOnboardingUtils" /* 11851 */;
 import react from "react" /* 19 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
-import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7412 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6049 */;
+import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7415 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -24,6 +24,7 @@ let closure_7 = {};
 let result = size.fileFinishedImporting("modules/guild_onboarding/useBatchUpdateSelectOption.tsx");
 
 export default function useBatchUpdateSelectOption(guildId) {
+  let constants;
   let items4;
   _require = guildId;
   let obj = require("get initialized");

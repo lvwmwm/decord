@@ -1,11 +1,11 @@
-// Module ID: 8700
-// Function ID: 8701
+// Module ID: 8708
+// Function ID: 8709
 // Name: CollectiblesPromotionDiscountUtils
-// Dependencies: [7700, 2]
+// Dependencies: [7704, 2]
 // Exports: getPromotionFiatPercentOff
 
-// Module 8700 (CollectiblesPromotionDiscountUtils)
-import StorefrontTypes from "StorefrontTypes" /* 7700 */;
+// Module 8708 (CollectiblesPromotionDiscountUtils)
+import StorefrontTypes from "StorefrontTypes" /* 7704 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/utils/CollectiblesPromotionDiscountUtils.tsx");

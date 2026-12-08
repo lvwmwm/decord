@@ -1,15 +1,15 @@
-// Module ID: 10225
-// Function ID: 10226
+// Module ID: 10235
+// Function ID: 10236
 // Name: showSpendingLimitReachedAlert
-// Dependencies: [5861, 5863, 8276, 5616, 1113, 10226, 8326, 5898, 2874, 2]
+// Dependencies: [5864, 5866, 8283, 5619, 1113, 10236, 8333, 5901, 2876, 2]
 // Exports: isSpendingLimitError, showSpendingLimitReachedAlert
 
-// Module 10225 (showSpendingLimitReachedAlert)
-import _modDef2874 from "module_2874" /* 2874 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5616 */;
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5861 */;
-import LayerActionCreators from "LayerActionCreators" /* 8326 */;
-import openLinkedUsersChannelDefault from "openLinkedUsersChannel" /* 10226 */;
+// Module 10235 (showSpendingLimitReachedAlert)
+import _modDef2876 from "module_2876" /* 2876 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5619 */;
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5864 */;
+import LayerActionCreators from "LayerActionCreators" /* 8333 */;
+import openLinkedUsersChannelDefault from "openLinkedUsersChannel" /* 10236 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/parent_tools/native/showSpendingLimitReachedAlert.tsx");
@@ -17,8 +17,8 @@ const result = size.fileFinishedImporting("modules/parent_tools/native/showSpend
 export function isSpendingLimitError(billingError) {
   let tmp3 = billingError instanceof V6OrEarlierAPIError.BillingError;
   if (tmp3) {
-    tmp3 = billingError.code === tmp(5863).ErrorCodes.BILLING_SPENDING_LIMIT_REACHED || billingError.code === tmp(5863).ErrorCodes.BILLING_SPENDING_LIMIT_WILL_EXCEED;
-    const tmp4 = billingError.code === tmp(5863).ErrorCodes.BILLING_SPENDING_LIMIT_REACHED || billingError.code === tmp(5863).ErrorCodes.BILLING_SPENDING_LIMIT_WILL_EXCEED;
+    tmp3 = billingError.code === tmp(5866).ErrorCodes.BILLING_SPENDING_LIMIT_REACHED || billingError.code === tmp(5866).ErrorCodes.BILLING_SPENDING_LIMIT_WILL_EXCEED;
+    const tmp4 = billingError.code === tmp(5866).ErrorCodes.BILLING_SPENDING_LIMIT_REACHED || billingError.code === tmp(5866).ErrorCodes.BILLING_SPENDING_LIMIT_WILL_EXCEED;
   }
   return tmp3;
 }
@@ -30,7 +30,7 @@ export function showSpendingLimitReachedAlert() {
   let intl4;
   let obj4;
   let tmp = activeLinkUserIds;
-  let obj = activeLinkUserIds(8276);
+  let obj = activeLinkUserIds(8283);
   activeLinkUserIds = obj.getActiveLinkUserIds();
   const obj2 = { title: intl.string(activeLinkUserIds(1113).t.QJKKrT), body: intl2.string(activeLinkUserIds(1113).t["73Islf"]), isDismissable: true };
   const show = actions_AlertActionCreatorsDefault.show;
@@ -48,7 +48,7 @@ export function showSpendingLimitReachedAlert() {
             activeLinkUserIds(dependencyMap[7]);
             const intl = activeLinkUserIds(dependencyMap[4]).intl;
             const obj = { count: length.length };
-            return presentFailedToast(intl.formatToPlainString(_modDef2874.D1BwNC, obj));
+            return presentFailedToast(intl.formatToPlainString(_modDef2876.D1BwNC, obj));
           });
         },
       cancelText: intl4.string(tmp(1113).t.L5eIZ2)

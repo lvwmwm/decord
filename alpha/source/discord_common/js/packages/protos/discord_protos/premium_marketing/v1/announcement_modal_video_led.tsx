@@ -1,14 +1,14 @@
-// Module ID: 9603
-// Function ID: 9604
+// Module ID: 9611
+// Function ID: 9612
 // Name: announcement_modal_video_led
-// Dependencies: [32, 1198, 9570, 9566, 9604, 9568, 2]
+// Dependencies: [32, 1198, 9578, 9574, 9612, 9576, 2]
 
-// Module 9603 (announcement_modal_video_led)
+// Module 9611 (announcement_modal_video_led)
 import _mod1198 from "module_1198" /* 1198 */;
-import localized_string from "localized_string" /* 9566 */;
-import cta_button from "cta_button" /* 9568 */;
-import theme_aware_asset from "theme_aware_asset" /* 9570 */;
-import announcement_modal_perk_card from "announcement_modal_perk_card" /* 9604 */;
+import localized_string from "localized_string" /* 9574 */;
+import cta_button from "cta_button" /* 9576 */;
+import theme_aware_asset from "theme_aware_asset" /* 9578 */;
+import announcement_modal_perk_card from "announcement_modal_perk_card" /* 9612 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

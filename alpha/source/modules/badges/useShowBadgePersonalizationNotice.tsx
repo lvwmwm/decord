@@ -1,14 +1,14 @@
-// Module ID: 13938
-// Function ID: 13939
+// Module ID: 13946
+// Function ID: 13947
 // Name: useShowBadgePersonalizationNotice
-// Dependencies: [5858, 1071, 504, 13935, 2]
+// Dependencies: [5861, 1071, 504, 13943, 2]
 // Exports: default
 
-// Module 13938 (useShowBadgePersonalizationNotice)
+// Module 13946 (useShowBadgePersonalizationNotice)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
-import BadgeUtils from "BadgeUtils" /* 13935 */;
-import ConsentStore from "ConsentStore" /* 5858 */;
+import BadgeUtils from "BadgeUtils" /* 13943 */;
+import ConsentStore from "ConsentStore" /* 5861 */;
 import size from "module_2" /* 2 */;
 
 const Consents = Constants.Consents;
@@ -16,6 +16,7 @@ const result = size.fileFinishedImporting("modules/badges/useShowBadgePersonaliz
 
 export default function useShowBadgePersonalizationNotice(arg0) {
   let badge;
+  let constants;
   let isViewingOtherUser;
   ({ badge, isViewingOtherUser } = arg0);
   const items = [ConsentStore];

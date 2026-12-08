@@ -1,11 +1,11 @@
-// Module ID: 18968
-// Function ID: 18969
+// Module ID: 18981
+// Function ID: 18982
 // Name: conjureAttachmentRequests
-// Dependencies: [5, 15078, 15074, 2]
+// Dependencies: [5, 15091, 15087, 2]
 // Exports: deleteStagedAttachment, importAttachmentFromUrl, isAttachmentAvailable, listStoredAttachments, uploadAttachment
 
-// Module 18968 (conjureAttachmentRequests)
-import conjureWorkerFetch from "conjureWorkerFetch" /* 15078 */;
+// Module 18981 (conjureAttachmentRequests)
+import conjureWorkerFetch from "conjureWorkerFetch" /* 15091 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

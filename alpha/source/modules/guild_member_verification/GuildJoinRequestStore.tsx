@@ -1,17 +1,17 @@
-// Module ID: 6011
-// Function ID: 6012
+// Module ID: 6014
+// Function ID: 6015
 // Name: GuildJoinRequestStore
-// Dependencies: [1389, 5220, 2174, 5222, 5113, 5221, 1088, 504, 572, 2]
+// Dependencies: [1389, 5223, 2174, 5225, 5116, 5224, 1088, 504, 572, 2]
 
-// Module 6011 (GuildJoinRequestStore)
+// Module 6014 (GuildJoinRequestStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import _modDef2174 from "module_2174" /* 2174 */;
-import SecondaryIndexMap from "SecondaryIndexMap" /* 5113 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5220 */;
-import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5221 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5222 */;
+import SecondaryIndexMap from "SecondaryIndexMap" /* 5116 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5223 */;
+import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5224 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5225 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
@@ -23,7 +23,7 @@ function updateSubmittedGuildJoinRequestTotal(guildId, DELETED, applicationStatu
         closure_6[guildId] = closure_6[guildId] + 1;
         const result = map.set(guildId, _modDef2174());
       }
-      if (applicationStatus === tmp12(5222).GuildJoinRequestApplicationStatuses.SUBMITTED) {
+      if (applicationStatus === tmp12(5225).GuildJoinRequestApplicationStatuses.SUBMITTED) {
         const _Math = Math;
         closure_6[guildId] = Math.max(0, closure_6[guildId] - 1);
         const result1 = map.set(guildId, _modDef2174());
@@ -72,7 +72,7 @@ function handleGuildJoinRequestCreateOrUpdate(guildId) {
         secondaryIndexMap2.delete(tmp.joinRequestId);
         const result1 = secondaryIndexMap1.set(tmp.joinRequestId, tmp);
       }
-      const tmp8Result = tmp8(5221);
+      const tmp8Result = tmp8(5224);
       if (tmp8Result.isActionedApplicationStatus(tmp.applicationStatus)) {
         secondaryIndexMap1.delete(tmp.joinRequestId);
         const result2 = secondaryIndexMap2.set(tmp.joinRequestId, tmp);
@@ -277,7 +277,7 @@ let obj = {
       if (obj.isActionedApplicationStatus(applicationStatus)) {
         secondaryIndexMap2.clear();
       }
-      const tmpResult = tmp(5221);
+      const tmpResult = tmp(5224);
       if (tmpResult.isSubmittedApplicationStatus(applicationStatus)) {
         secondaryIndexMap1.clear();
       }

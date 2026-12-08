@@ -1,12 +1,12 @@
-// Module ID: 10433
-// Function ID: 10434
+// Module ID: 10443
+// Function ID: 10444
 // Name: useShouldShowGiftingPromotionDeco
-// Dependencies: [1391, 10405, 2]
+// Dependencies: [1391, 10415, 2]
 // Exports: default
 
-// Module 10433 (useShouldShowGiftingPromotionDeco)
+// Module 10443 (useShouldShowGiftingPromotionDeco)
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import NativeGiftContext from "NativeGiftContext" /* 10405 */;
+import NativeGiftContext from "NativeGiftContext" /* 10415 */;
 import size from "module_2" /* 2 */;
 
 const PremiumTypes = PremiumConstants.PremiumTypes;

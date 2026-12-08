@@ -1,9 +1,9 @@
-// Module ID: 5514
-// Function ID: 5515
+// Module ID: 5517
+// Function ID: 5518
 // Name: ProportionalVadIndicatorExperiment
 // Dependencies: [1455, 2]
 
-// Module 5514 (ProportionalVadIndicatorExperiment)
+// Module 5517 (ProportionalVadIndicatorExperiment)
 import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 

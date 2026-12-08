@@ -1,22 +1,22 @@
-// Module ID: 11642
-// Function ID: 11643
+// Module ID: 11651
+// Function ID: 11652
 // Name: MoreTipsModal
-// Dependencies: [19, 17, 10608, 1071, 21, 5186, 575, 11643, 5708, 1113, 11649, 7855, 5755, 7856, 1188, 1633, 563, 11637, 5944, 5949, 7312, 2]
+// Dependencies: [19, 17, 10618, 1071, 21, 5189, 575, 11652, 5711, 1113, 11658, 7859, 5758, 7860, 1188, 1633, 563, 11646, 5947, 5952, 7315, 2]
 // Exports: default
 
-// Module 11642 (MoreTipsModal)
+// Module 11651 (MoreTipsModal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5944 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 11637 */;
-import SafetyTipsSectionDefault from "SafetyTipsSection" /* 11643 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5947 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 11646 */;
+import SafetyTipsSectionDefault from "SafetyTipsSection" /* 11652 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10608 */;
+import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10618 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -29,8 +29,8 @@ let obj4;
 let obj5;
 let tmp;
 let tmp6;
-const MetricEvents = tmp(5949);
-const WasThisHelpfulSectionDefault = tmp6(11649);
+const MetricEvents = tmp(5952);
+const WasThisHelpfulSectionDefault = tmp6(11658);
 function MoreTipsModalScreen(learnMore) {
   let actionItems;
   let channelId;

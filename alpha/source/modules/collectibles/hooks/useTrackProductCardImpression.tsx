@@ -1,15 +1,15 @@
-// Module ID: 17944
-// Function ID: 17945
+// Module ID: 17958
+// Function ID: 17959
 // Name: useTrackProductCardImpression
-// Dependencies: [19, 8282, 1071, 8674, 504, 8658, 2179, 8294, 1258, 2]
+// Dependencies: [19, 8289, 1071, 8682, 504, 8666, 2179, 8301, 1258, 2]
 // Exports: useTrackProductCardImpression
 
-// Module 17944 (useTrackProductCardImpression)
+// Module 17958 (useTrackProductCardImpression)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8294 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8301 */;
 import react from "react" /* 19 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8282 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8289 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

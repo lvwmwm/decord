@@ -1,14 +1,14 @@
-// Module ID: 12202
-// Function ID: 12203
+// Module ID: 12212
+// Function ID: 12213
 // Name: ImageSparkleIcon
-// Dependencies: [19, 21, 575, 5903, 12203, 2]
+// Dependencies: [19, 21, 575, 5906, 12213, 2]
 // Exports: ImageSparkleIcon
 
-// Module 12202 (ImageSparkleIcon)
+// Module 12212 (ImageSparkleIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5903 */;
-import AssetRegistry from "AssetRegistry" /* 12203 */;
+import BaseIconImage2 from "BaseIconImage" /* 5906 */;
+import AssetRegistry from "AssetRegistry" /* 12213 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

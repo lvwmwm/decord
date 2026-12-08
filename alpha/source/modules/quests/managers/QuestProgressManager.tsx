@@ -1,36 +1,36 @@
-// Module ID: 20890
-// Function ID: 20891
+// Module ID: 20903
+// Function ID: 20904
 // Name: QuestProgressManager
-// Dependencies: [5, 32, 5034, 5381, 2144, 5768, 2164, 5397, 9626, 19880, 6052, 5382, 1088, 9634, 9633, 9834, 6053, 9662, 6055, 9677, 5888, 5887, 7563, 6060, 9674, 5769, 1257, 5886, 9672, 2]
+// Dependencies: [5, 32, 5037, 5384, 2144, 5771, 2164, 5400, 9634, 19893, 6055, 5385, 1088, 9642, 9641, 9840, 6056, 9670, 6058, 9684, 5891, 5890, 7566, 6063, 9681, 5772, 1257, 5889, 9679, 2]
 
-// Module 20890 (QuestProgressManager)
+// Module 20903 (QuestProgressManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import FramesConstants from "FramesConstants" /* 5382 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5769 */;
-import GameAnalyticsUtils from "GameAnalyticsUtils" /* 5886 */;
-import RobloxSubgameUtils from "RobloxSubgameUtils" /* 5887 */;
-import RobloxSubgameTypes from "RobloxSubgameTypes" /* 5888 */;
-import QuestVariants from "QuestVariants" /* 6053 */;
-import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6060 */;
-import QuestExpirationUtils from "QuestExpirationUtils" /* 9633 */;
-import QuestActionCreators from "QuestActionCreators" /* 9662 */;
-import utils_QuestUtils from "utils/QuestUtils" /* 9672 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9674 */;
-import QuestMatchingUtils from "QuestMatchingUtils" /* 9834 */;
+import FramesConstants from "FramesConstants" /* 5385 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5772 */;
+import GameAnalyticsUtils from "GameAnalyticsUtils" /* 5889 */;
+import RobloxSubgameUtils from "RobloxSubgameUtils" /* 5890 */;
+import RobloxSubgameTypes from "RobloxSubgameTypes" /* 5891 */;
+import QuestVariants from "QuestVariants" /* 6056 */;
+import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6063 */;
+import QuestExpirationUtils from "QuestExpirationUtils" /* 9641 */;
+import QuestActionCreators from "QuestActionCreators" /* 9670 */;
+import utils_QuestUtils from "utils/QuestUtils" /* 9679 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9681 */;
+import QuestMatchingUtils from "QuestMatchingUtils" /* 9840 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
-import FramesStore from "FramesStore" /* 5381 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5037 */;
+import FramesStore from "FramesStore" /* 5384 */;
 import RunningGameStore from "RunningGameStore" /* 2144 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5771 */;
 import DetectableGameStore from "DetectableGameStore" /* 2164 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5397 */;
-import QuestStore from "QuestStore" /* 9626 */;
-import UnenrolledActivityQuestStore from "UnenrolledActivityQuestStore" /* 19880 */;
-import QuestConstants from "QuestConstants" /* 6052 */;
-import getQuestLogger from "getQuestLogger" /* 9634 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5400 */;
+import QuestStore from "QuestStore" /* 9634 */;
+import UnenrolledActivityQuestStore from "UnenrolledActivityQuestStore" /* 19893 */;
+import QuestConstants from "QuestConstants" /* 6055 */;
+import getQuestLogger from "getQuestLogger" /* 9642 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
 import size from "module_2" /* 2 */;
 
 let map, set;
@@ -62,8 +62,8 @@ function handleEmbeddedActivityLaunchSuccess(applicationId) {
       let features = tmp2.config.features;
       let tmp5 = require;
       if (features.includes(QuestVariants.QuestVariants.MOBILE_ACTIVITY_QUEST)) {
-        let tmp5Result = tmp5(9662);
-        let obj3 = { questContent: tmp5(6055).QuestContent.RUNNING_ACTIVITY, questContentCTA: tmp5(9677).QuestContentCTA.START_QUEST, sourceQuestContent: tmp5(6055).QuestContent.RUNNING_ACTIVITY };
+        let tmp5Result = tmp5(9670);
+        let obj3 = { questContent: tmp5(6058).QuestContent.RUNNING_ACTIVITY, questContentCTA: tmp5(9684).QuestContentCTA.START_QUEST, sourceQuestContent: tmp5(6058).QuestContent.RUNNING_ACTIVITY };
         let enrollInQuest = tmp5Result.enrollInQuest;
         let id = item10020.id;
         let enrollInQuestResult = enrollInQuest(id, obj3);
@@ -488,7 +488,7 @@ class QuestProgressManager extends AutomaticLifecycleManager {
               let obj3 = { applicationId: tmp25, executablePath: result, executableFingerprint: tmp.executableFingerprint };
               let result1 = map.set(tmp5.id, obj3);
             } else if (isQuestRobloxRelated(desktopApplicationIds, tmp)) {
-              let obj4 = { applicationId: tmp7(5888).ROBLOX_APPLICATION_ID, executablePath: result, executableFingerprint: tmp.executableFingerprint };
+              let obj4 = { applicationId: tmp7(5891).ROBLOX_APPLICATION_ID, executablePath: result, executableFingerprint: tmp.executableFingerprint };
               set = map.set;
               let id = tmp5.id;
               let result2 = set(id, obj4);

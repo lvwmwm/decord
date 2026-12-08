@@ -1,27 +1,27 @@
-// Module ID: 19709
-// Function ID: 19710
+// Module ID: 19722
+// Function ID: 19723
 // Name: PlayableCoachmark
-// Dependencies: [32, 19, 17, 2123, 17108, 1071, 5032, 21, 5186, 575, 572, 9790, 6834, 1113, 4786, 19710, 11458, 504, 1091, 16362, 9644, 5019, 7604, 2]
+// Dependencies: [32, 19, 17, 2123, 17122, 1071, 5035, 21, 5189, 575, 572, 9796, 6837, 1113, 4788, 19723, 11468, 504, 1091, 16375, 9652, 5021, 7607, 2]
 // Exports: default
 
-// Module 19709 (PlayableCoachmark)
+// Module 19722 (PlayableCoachmark)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import intl4 from "intl" /* 1113 */;
-import _modDef4786 from "module_4786" /* 4786 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
-import PlayableTypes from "PlayableTypes" /* 9790 */;
-import FramePoolManagerDefault from "FramePoolManager" /* 16362 */;
-import _modDef19710 from "module_19710" /* 19710 */;
+import _modDef4788 from "module_4788" /* 4788 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5035 */;
+import PlayableTypes from "PlayableTypes" /* 9796 */;
+import FramePoolManagerDefault from "FramePoolManager" /* 16375 */;
+import _modDef19723 from "module_19723" /* 19723 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AppStateStore from "AppStateStore" /* 2123 */;
-import PlayableStore from "PlayableStore" /* 17108 */;
+import PlayableStore from "PlayableStore" /* 17122 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -64,12 +64,12 @@ function SelectedCoachmark(frameId) {
     let intl2;
     let intl3;
     let obj2;
-    const obj = { visible: true, position: "bottom", title: intl.string(_modDef4786.YMCuYt), description: intl2.string(_modDef4786["Ss+LJZ"]), buttonLabel: intl3.string(_modDef4786.sf26RQ), buttonVariant: "primary", onButtonPress: onDismiss, onDismiss, graphic: obj2 };
+    const obj = { visible: true, position: "bottom", title: intl.string(_modDef4788.YMCuYt), description: intl2.string(_modDef4788["Ss+LJZ"]), buttonLabel: intl3.string(_modDef4788.sf26RQ), buttonVariant: "primary", onButtonPress: onDismiss, onDismiss, graphic: obj2 };
     intl = intl4.intl;
     intl2 = intl4.intl;
     intl3 = intl4.intl;
-    obj2 = { type: "image", src: { uri: _modDef19710 }, aspectRatio: "16/9" };
-    ({ uri: _modDef19710 });
+    obj2 = { type: "image", src: { uri: _modDef19723 }, aspectRatio: "16/9" };
+    ({ uri: _modDef19723 });
     return obj;
   }, items2);
   let obj2 = frameId(onPresentationChange[16]);

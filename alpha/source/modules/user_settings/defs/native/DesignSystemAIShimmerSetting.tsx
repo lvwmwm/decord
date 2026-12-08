@@ -1,12 +1,12 @@
-// Module ID: 17914
-// Function ID: 17915
+// Module ID: 17928
+// Function ID: 17929
 // Name: DesignSystemAIShimmerSetting
-// Dependencies: [8417, 1071, 11776, 17915, 2]
+// Dependencies: [8424, 1071, 11785, 17929, 2]
 
-// Module 17914 (DesignSystemAIShimmerSetting)
+// Module 17928 (DesignSystemAIShimmerSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 8417 */;
-import SettingBuilders from "SettingBuilders" /* 11776 */;
+import SettingsConstants from "SettingsConstants" /* 8424 */;
+import SettingBuilders from "SettingBuilders" /* 11785 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

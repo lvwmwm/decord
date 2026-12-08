@@ -1,19 +1,19 @@
-// Module ID: 6049
-// Function ID: 6050
+// Module ID: 6052
+// Function ID: 6053
 // Name: LegacyTokens
-// Dependencies: [17, 5186, 5193, 575, 5183, 2]
+// Dependencies: [17, 5189, 5196, 575, 5186, 2]
 
-// Module 6049 (LegacyTokens)
+// Module 6052 (LegacyTokens)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import shared from "shared" /* 5193 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import shared from "shared" /* 5196 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let theme;
 
 let tmp;
-const ColorUtils = tmp(5183);
+const ColorUtils = tmp(5186);
 const Platform = react_native.Platform;
 let createStyles = createStyles_mod;
 const result = createStyles.experimental_createToken((theme) => {

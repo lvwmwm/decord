@@ -1,21 +1,22 @@
-// Module ID: 18770
-// Function ID: 18771
+// Module ID: 18783
+// Function ID: 18784
 // Name: GuildDiscoveryCategoryActionCreators
-// Dependencies: [5, 2195, 18771, 1071, 1287, 572, 2]
+// Dependencies: [5, 2195, 18784, 1071, 1287, 572, 2]
 // Exports: addGuildCategory, deleteGuildCategory, fetchMetadataForGuild, fetchSlugForGuild, maybeFetchGuildDiscoveryCategories, saveGuildMetadata, updateGuildDiscoveryMetadataAbout, updateGuildDiscoveryMetadataIsPublished, updateGuildDiscoveryMetadataReasonsToJoin, updateGuildDiscoveryMetadataSocialLinks, updateGuildEmojiDiscoverabilityEnabled, updateGuildKeywords, updateGuildPrimaryCategory
 
-// Module 18770 (GuildDiscoveryCategoryActionCreators)
+// Module 18783 (GuildDiscoveryCategoryActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import LocaleStore from "LocaleStore" /* 2195 */;
-import GuildDiscoveryCategoryStore from "GuildDiscoveryCategoryStore" /* 18771 */;
+import GuildDiscoveryCategoryStore from "GuildDiscoveryCategoryStore" /* 18784 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _false, _require, automaticPages, emoji_discoverability_enabled, is_published, locale, partnerActionedTimestamp, partnerApplicationTimestamp, partner_actioned_timestamp, partner_application_timestamp, reasons_to_join, slug, social_links;
 
 let obj = function _maybeFetchGuildDiscoveryCategories() {
+  let constants;
   let fetchedLocale;
   obj = _asyncToGenerator(async (arg0, value) => {
     let obj4;

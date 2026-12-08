@@ -1,22 +1,22 @@
-// Module ID: 5560
-// Function ID: 5561
+// Module ID: 5563
+// Function ID: 5564
 // Name: applyBackgroundOption
-// Dependencies: [5, 1389, 5561, 5562, 1071, 5563, 5419, 5577, 1416, 5582, 5566, 5565, 5583, 2]
+// Dependencies: [5, 1389, 5564, 5565, 1071, 5566, 5422, 5580, 1416, 5585, 5569, 5568, 5586, 2]
 // Exports: applyBackgroundOptionPreview, applyInitialVideoBackgroundOption
 
-// Module 5560 (applyBackgroundOption)
+// Module 5563 (applyBackgroundOption)
 import Constants from "Constants" /* 1071 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5419 */;
-import VideoBackgroundActionCreators from "VideoBackgroundActionCreators" /* 5563 */;
-import LastUsedVideoBackgroundOption from "LastUsedVideoBackgroundOption" /* 5565 */;
-import getDefaultBackgroundDataDefault from "getDefaultBackgroundData" /* 5577 */;
-import getFilterImageDefault from "getFilterImage" /* 5582 */;
-import isVideoBackgroundEnabledDefault from "isVideoBackgroundEnabled" /* 5583 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5422 */;
+import VideoBackgroundActionCreators from "VideoBackgroundActionCreators" /* 5566 */;
+import LastUsedVideoBackgroundOption from "LastUsedVideoBackgroundOption" /* 5568 */;
+import getDefaultBackgroundDataDefault from "getDefaultBackgroundData" /* 5580 */;
+import getFilterImageDefault from "getFilterImage" /* 5585 */;
+import isVideoBackgroundEnabledDefault from "isVideoBackgroundEnabled" /* 5586 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;
-import VideoBackgroundStore from "VideoBackgroundStore" /* 5561 */;
-import VideoBackgroundConstants from "VideoBackgroundConstants" /* 5562 */;
+import VideoBackgroundStore from "VideoBackgroundStore" /* 5564 */;
+import VideoBackgroundConstants from "VideoBackgroundConstants" /* 5565 */;
 import size from "module_2" /* 2 */;
 
 let c8, c9;

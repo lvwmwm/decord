@@ -1,20 +1,20 @@
-// Module ID: 18165
-// Function ID: 18166
+// Module ID: 18179
+// Function ID: 18180
 // Name: guilds/Guilds
-// Dependencies: [32, 19, 5762, 10365, 1071, 21, 5365, 9, 15875, 5362, 5363, 572, 1108, 18166, 5358, 9651, 18167, 5247, 17117, 18168, 18593, 18636, 17202, 18150, 2]
+// Dependencies: [32, 19, 5765, 10375, 1071, 21, 5368, 9, 15888, 5365, 5366, 572, 1108, 18180, 5361, 9659, 18181, 5250, 17131, 18182, 18606, 18649, 17216, 18164, 2]
 
-// Module 18165 (guilds/Guilds)
+// Module 18179 (guilds/Guilds)
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5362 */;
-import RootNavigationRef from "RootNavigationRef" /* 5363 */;
-import MainTabsConstants from "MainTabsConstants" /* 10365 */;
-import HomeDrawerExperiment from "HomeDrawerExperiment" /* 15875 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5365 */;
+import RootNavigationRef from "RootNavigationRef" /* 5366 */;
+import MainTabsConstants from "MainTabsConstants" /* 10375 */;
+import HomeDrawerExperiment from "HomeDrawerExperiment" /* 15888 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5762 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5765 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -30,6 +30,7 @@ const memoResult = react.memo(function GuildsOnly() {
   let QuestDockExternalCoordinationContextProvider;
   let closure_2;
   let connected;
+  let constants;
   let enabled;
   let first;
   let obj4;
@@ -37,17 +38,17 @@ const memoResult = react.memo(function GuildsOnly() {
   let tmp12;
   let tmp = enabled;
   let tmp2 = dependencyMap;
-  let obj = enabled(18166);
+  let obj = enabled(18180);
   const trackTabPerformance = obj.useTrackTabPerformance(YouBarNavigatorScreens.GUILDS);
   const tmp4 = first;
-  const tmp5 = first(5358)();
-  let obj2 = enabled(9651);
+  const tmp5 = first(5361)();
+  let obj2 = enabled(9659);
   const isEligibleForQuests = obj2.getIsEligibleForQuests();
-  const GuildsRenderExperiment = enabled(18167).GuildsRenderExperiment;
+  const GuildsRenderExperiment = enabled(18181).GuildsRenderExperiment;
   enabled = GuildsRenderExperiment.useConfig({ location: "GuildsOnly" }).enabled;
   first = undefined;
   dependencyMap = undefined;
-  const isChatBesideChannelList = first(5365)().isChatBesideChannelList;
+  const isChatBesideChannelList = first(5368)().isChatBesideChannelList;
   [first, dependencyMap] = react.useState(() => {
     const tmp = enabled;
     if (tmp) {
@@ -134,13 +135,13 @@ const memoResult = react.memo(function GuildsOnly() {
   }
   if (!enabled) {
     const obj3 = { gradient: tmp5, children: tmp12(QuestDockExternalCoordinationContextProvider, obj4) };
-    const ThemeContextProvider = tmp(5247).ThemeContextProvider;
-    QuestDockExternalCoordinationContextProvider = tmp(17117).QuestDockExternalCoordinationContextProvider;
-    const items1 = [closure_8(tmp4(18168), {}), closure_8(tmp4(18593), {}), closure_8(tmp4(18636), { placement: "channel-list" }), , ];
+    const ThemeContextProvider = tmp(5250).ThemeContextProvider;
+    QuestDockExternalCoordinationContextProvider = tmp(17131).QuestDockExternalCoordinationContextProvider;
+    const items1 = [closure_8(tmp4(18182), {}), closure_8(tmp4(18606), {}), closure_8(tmp4(18649), { placement: "channel-list" }), , ];
     obj4 = { children: items1 };
-    items1[3] = isEligibleForQuests && closure_8(tmp4(17202), {});
-    isEligibleForQuests && closure_8(tmp4(17202), {});
-    items1[4] = closure_8(tmp(18150).BackgroundChatHost, {});
+    items1[3] = isEligibleForQuests && closure_8(tmp4(17216), {});
+    isEligibleForQuests && closure_8(tmp4(17216), {});
+    items1[4] = closure_8(tmp(18164).BackgroundChatHost, {});
     tmp11Result = tmp11(ThemeContextProvider, obj3);
     tmp12 = closure_9;
   } else {

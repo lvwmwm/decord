@@ -1,19 +1,19 @@
-// Module ID: 11871
-// Function ID: 11872
+// Module ID: 11880
+// Function ID: 11881
 // Name: UserProfileSection
-// Dependencies: [19, 17, 21, 5186, 575, 5247, 7639, 5183, 8189, 5708, 2]
+// Dependencies: [19, 17, 21, 5189, 575, 5250, 7642, 5186, 8196, 5711, 2]
 // Exports: default
 
-// Module 11871 (UserProfileSection)
+// Module 11880 (UserProfileSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ColorUtils from "ColorUtils" /* 5183 */;
-import native from "native" /* 5247 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import useProfileThemeValues from "useProfileThemeValues" /* 7639 */;
+import ColorUtils from "ColorUtils" /* 5186 */;
+import native from "native" /* 5250 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import useProfileThemeValues from "useProfileThemeValues" /* 7642 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -53,7 +53,7 @@ export default function UserProfileSection(title) {
     let borderColor;
     if (null != profileThemeValues) {
       const tmp3Result = ColorUtils;
-      borderColor = tmp3Result.hexOpacityToRgba(tmp3(8189).DIVIDER_COLORS[theme], profileThemeValues.dividerOpacity);
+      borderColor = tmp3Result.hexOpacityToRgba(tmp3(8196).DIVIDER_COLORS[theme], profileThemeValues.dividerOpacity);
     }
     obj3.borderColor = borderColor;
     const obj4 = { style: items, children: items3 };

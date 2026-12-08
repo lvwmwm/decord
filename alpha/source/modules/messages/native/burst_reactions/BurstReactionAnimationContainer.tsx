@@ -1,20 +1,20 @@
-// Module ID: 19719
-// Function ID: 19720
+// Module ID: 19732
+// Function ID: 19733
 // Name: BurstReactionAnimationContainer
-// Dependencies: [32, 19, 17, 5032, 21, 5186, 575, 5144, 5619, 5620, 572, 1658, 5734, 1711, 11382, 5019, 1188, 11473, 5708, 1113, 5247, 2]
+// Dependencies: [32, 19, 17, 5035, 21, 5189, 575, 5147, 5622, 5623, 572, 1658, 5737, 1711, 11392, 5021, 1188, 11483, 5711, 1113, 5250, 2]
 // Exports: default
 
-// Module 19719 (BurstReactionAnimationContainer)
+// Module 19732 (BurstReactionAnimationContainer)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
-import burst_reactions_BurstReactionEffectUtils from "burst_reactions/BurstReactionEffectUtils" /* 5144 */;
-import native from "native" /* 5247 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5035 */;
+import burst_reactions_BurstReactionEffectUtils from "burst_reactions/BurstReactionEffectUtils" /* 5147 */;
+import native from "native" /* 5250 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -208,8 +208,8 @@ function BurstReactionAnimationContainerInner() {
         }
     };
     items2 = [];
-    const tmp19 = first(11382);
-    items2[0] = tmp6(5019).DismissibleContent.SUPER_REACTIONS_MOBILE_FULLSCREEN_TAP_TO_DISMISS;
+    const tmp19 = first(11392);
+    items2[0] = tmp6(5021).DismissibleContent.SUPER_REACTIONS_MOBILE_FULLSCREEN_TAP_TO_DISMISS;
     tmp16 = closure_8(tmp19, obj);
   }
   return tmp16;

@@ -1,11 +1,11 @@
-// Module ID: 16868
-// Function ID: 16869
+// Module ID: 16881
+// Function ID: 16882
 // Name: useTimeValue
-// Dependencies: [19, 2, 10831]
+// Dependencies: [19, 2, 10841]
 // Exports: default
 
-// Module 16868 (useTimeValue)
-import FamilyCenterRestrictedHoursUtils from "FamilyCenterRestrictedHoursUtils" /* 10831 */;
+// Module 16881 (useTimeValue)
+import FamilyCenterRestrictedHoursUtils from "FamilyCenterRestrictedHoursUtils" /* 10841 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

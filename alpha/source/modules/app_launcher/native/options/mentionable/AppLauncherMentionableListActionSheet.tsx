@@ -1,22 +1,21 @@
-// Module ID: 13071
-// Function ID: 13072
+// Module ID: 13081
+// Function ID: 13082
 // Name: AppLauncherMentionableListActionSheet
-// Dependencies: [32, 19, 5098, 1071, 21, 504, 12309, 11378, 8244, 6050, 5617, 13057, 13058, 10548, 5708, 5242, 13072, 6576, 13070, 10610, 6800, 2]
+// Dependencies: [32, 19, 5101, 1071, 21, 504, 12319, 11388, 8251, 6053, 5620, 13067, 13068, 10558, 5711, 5245, 13082, 6579, 13080, 10620, 6803, 2]
 // Exports: default
 
-// Module 13071 (AppLauncherMentionableListActionSheet)
+// Module 13081 (AppLauncherMentionableListActionSheet)
 import Constants from "Constants" /* 1071 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6050 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8244 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6053 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8251 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import GuildMemberStore from "GuildMemberStore" /* 5101 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let constants;
 
 let metroImportAll;
 let metroImportDefault;
@@ -46,7 +45,7 @@ export default function AppLauncherMentionableListActionSheet(channel) {
   let items = [memberVersion];
   const stateFromStores = obj.useStateFromStores(items, () => memberVersion.getMemberVersion());
   let tmp8 = onActionSheetDismiss(channel[6])();
-  constants = tmp8;
+  const constants = tmp8;
   let items1 = [first1];
   const length = first1.length;
   const memo = query.useMemo(() => first1.flatMap((type) => {

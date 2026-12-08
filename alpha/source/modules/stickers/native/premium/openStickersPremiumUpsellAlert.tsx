@@ -1,14 +1,14 @@
-// Module ID: 11149
-// Function ID: 11150
+// Module ID: 11159
+// Function ID: 11160
 // Name: openStickersPremiumUpsellAlert
-// Dependencies: [5, 19, 1071, 21, 1258, 7688, 5939, 5616, 11150, 2124, 2]
+// Dependencies: [5, 19, 1071, 21, 1258, 7692, 5942, 5619, 11160, 2124, 2]
 // Exports: default
 
-// Module 11149 (openStickersPremiumUpsellAlert)
+// Module 11159 (openStickersPremiumUpsellAlert)
 import Fragment from "Fragment" /* 21 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5939 */;
-import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7688 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5942 */;
+import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7692 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
@@ -19,6 +19,7 @@ let closure_1;
 let closure_4;
 let hasOwnProperty;
 let obj = function _openStickersPremiumUpsellAlert() {
+  let constants;
   obj = _asyncToGenerator(async (_location) => {
     let closure_2;
     let c3 = 0;

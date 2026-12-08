@@ -1,9 +1,9 @@
-// Module ID: 9402
-// Function ID: 9403
+// Module ID: 9410
+// Function ID: 9411
 // Name: HTMLParserConstants
 // Dependencies: [2]
 
-// Module 9402 (HTMLParserConstants)
+// Module 9410 (HTMLParserConstants)
 import size from "module_2" /* 2 */;
 
 const tmp2 = /[\u061c\u200e\u200f\u202a-\u202e\u2066-\u2069]/;

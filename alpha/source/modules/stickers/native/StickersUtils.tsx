@@ -1,17 +1,17 @@
-// Module ID: 11130
-// Function ID: 11131
+// Module ID: 11140
+// Function ID: 11141
 // Name: stickers/StickersUtils
-// Dependencies: [19, 17, 5057, 1389, 11131, 1071, 1229, 11127, 504, 6107, 11132, 11133, 11134, 1631, 2]
+// Dependencies: [19, 17, 5060, 1389, 11141, 1071, 1229, 11137, 504, 6110, 11142, 11143, 11144, 1631, 2]
 // Exports: dropPreloadedSticker, openStickerPickerToPackId, preloadSticker, useStickerCategories
 
-// Module 11130 (stickers/StickersUtils)
+// Module 11140 (stickers/StickersUtils)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1229 */;
 import KeyboardTypes from "KeyboardTypes" /* 1631 */;
-import StickerPickerStore from "StickerPickerStore" /* 11131 */;
+import StickerPickerStore from "StickerPickerStore" /* 11141 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5057 */;
+import GuildStore from "GuildStore" /* 5060 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
@@ -25,6 +25,7 @@ const ExpressionPickerViewType = ExpressionPickerConstants.ExpressionPickerViewT
 let result = size.fileFinishedImporting("modules/stickers/native/StickersUtils.tsx");
 
 export function useStickerCategories(channel) {
+  let constants;
   let currentUser;
   let stateFromStores;
   _require = channel;

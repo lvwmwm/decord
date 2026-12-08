@@ -1,10 +1,10 @@
-// Module ID: 11008
-// Function ID: 11009
+// Module ID: 11018
+// Function ID: 11019
 // Name: PortalKeyboardFooterIOS
-// Dependencies: [19, 21, 5186, 575, 1633, 7596, 1499, 1647, 5775, 1658, 1631, 1091, 5780, 2]
+// Dependencies: [19, 21, 5189, 575, 1633, 7599, 1499, 1647, 5778, 1658, 1631, 1091, 5783, 2]
 // Exports: default
 
-// Module 11008 (PortalKeyboardFooterIOS)
+// Module 11018 (PortalKeyboardFooterIOS)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
@@ -13,10 +13,10 @@ import KeyboardTypes from "KeyboardTypes" /* 1631 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1647 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import useKeyboardType from "useKeyboardType" /* 5775 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7596 */;
+import useKeyboardType from "useKeyboardType" /* 5778 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7599 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let rect;

@@ -1,15 +1,15 @@
-// Module ID: 12748
-// Function ID: 12749
+// Module ID: 12758
+// Function ID: 12759
 // Name: CheckpointCharacterRiveTraits
-// Dependencies: [12582, 6399, 6428, 6457, 6167, 6227, 2]
+// Dependencies: [12592, 6402, 6431, 6460, 6170, 6230, 2]
 
-// Module 12748 (CheckpointCharacterRiveTraits)
-import CheckpointCharacterBase from "CheckpointCharacterBase" /* 6167 */;
-import CheckpointCharacterOutfit from "CheckpointCharacterOutfit" /* 6227 */;
-import CheckpointCharacterHat from "CheckpointCharacterHat" /* 6399 */;
-import CheckpointCharacterWearable from "CheckpointCharacterWearable" /* 6428 */;
-import CheckpointCharacterAura from "CheckpointCharacterAura" /* 6457 */;
-import CheckpointCharacterTextureAssets from "CheckpointCharacterTextureAssets" /* 12582 */;
+// Module 12758 (CheckpointCharacterRiveTraits)
+import CheckpointCharacterBase from "CheckpointCharacterBase" /* 6170 */;
+import CheckpointCharacterOutfit from "CheckpointCharacterOutfit" /* 6230 */;
+import CheckpointCharacterHat from "CheckpointCharacterHat" /* 6402 */;
+import CheckpointCharacterWearable from "CheckpointCharacterWearable" /* 6431 */;
+import CheckpointCharacterAura from "CheckpointCharacterAura" /* 6460 */;
+import CheckpointCharacterTextureAssets from "CheckpointCharacterTextureAssets" /* 12592 */;
 import size from "module_2" /* 2 */;
 
 let obj101;

@@ -1,12 +1,12 @@
-// Module ID: 17273
-// Function ID: 17274
+// Module ID: 17287
+// Function ID: 17288
 // Name: useTrialIntervalOptions
-// Dependencies: [19, 17248, 1391, 1113, 17272, 2]
+// Dependencies: [19, 17262, 1391, 1113, 17286, 2]
 // Exports: default
 
-// Module 17273 (useTrialIntervalOptions)
+// Module 17287 (useTrialIntervalOptions)
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17248 */;
+import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17262 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -18,6 +18,7 @@ export default function useTrialIntervalOptions(arg0) {
   let closure_0 = arg0;
   const items = [arg0];
   return react.useMemo(() => {
+    let constants;
     const options = TIER_TRIAL_INTERVALS.map((value) => {
       let obj4;
       const obj = { value, label: null, isDefault: null };

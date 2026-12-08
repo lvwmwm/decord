@@ -1,15 +1,15 @@
-// Module ID: 7908
-// Function ID: 7909
+// Module ID: 7912
+// Function ID: 7913
 // Name: CrunchyrollLinkDiscordConsent
-// Dependencies: [19, 7900, 1071, 7906, 21, 1505, 7873, 2]
+// Dependencies: [19, 7904, 1071, 7910, 21, 1505, 7877, 2]
 // Exports: default
 
-// Module 7908 (CrunchyrollLinkDiscordConsent)
+// Module 7912 (CrunchyrollLinkDiscordConsent)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import CrunchyrollLinkConstants from "CrunchyrollLinkConstants" /* 7900 */;
+import CrunchyrollLinkConstants from "CrunchyrollLinkConstants" /* 7904 */;
 import react from "react" /* 19 */;
-import CrunchyrollConnectionConstants from "CrunchyrollConnectionConstants" /* 7906 */;
+import CrunchyrollConnectionConstants from "CrunchyrollConnectionConstants" /* 7910 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -25,6 +25,7 @@ const result = size.fileFinishedImporting("modules/user_settings/connections/nat
 export default function CrunchyrollLinkDiscordConsent(arg0) {
   let callbackCode;
   let callbackState;
+  let constants;
   navigation = undefined;
   ({ callbackCode, callbackState } = arg0);
   const obj = navigation(1505);
@@ -37,5 +38,5 @@ export default function CrunchyrollLinkDiscordConsent(arg0) {
   const callback1 = react.useCallback(() => {
     navigation.push(constants.ERROR);
   }, items1);
-  return jsx(navigation(7873).TwoWayLinkDiscordConsent, { platformType: PlatformTypes.CRUNCHYROLL, callbackCode, callbackState, clientId, scopes, onNext: callback, onError: callback1 });
+  return jsx(navigation(7877).TwoWayLinkDiscordConsent, { platformType: PlatformTypes.CRUNCHYROLL, callbackCode, callbackState, clientId, scopes, onNext: callback, onError: callback1 });
 };

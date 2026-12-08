@@ -1,22 +1,22 @@
-// Module ID: 15005
-// Function ID: 15006
+// Module ID: 15018
+// Function ID: 15019
 // Name: InAppReportsInfoRowsElement
-// Dependencies: [19, 17, 21, 5186, 575, 6927, 15006, 6769, 6662, 5741, 5708, 6891, 6800, 2]
+// Dependencies: [19, 17, 21, 5189, 575, 6930, 15019, 6772, 6665, 5744, 5711, 6894, 6803, 2]
 // Exports: default
 
-// Module 15005 (InAppReportsInfoRowsElement)
+// Module 15018 (InAppReportsInfoRowsElement)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import CustomMarkupAll from "CustomMarkup" /* 5741 */;
-import VoiceNormalIcon from "VoiceNormalIcon" /* 6769 */;
-import TableRow2 from "TableRow" /* 6800 */;
-import TableRowGroup2 from "TableRowGroup" /* 6891 */;
-import EyeSlashIcon from "EyeSlashIcon" /* 6927 */;
-import MicrophoneWarningIcon from "MicrophoneWarningIcon" /* 15006 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import CustomMarkupAll from "CustomMarkup" /* 5744 */;
+import VoiceNormalIcon from "VoiceNormalIcon" /* 6772 */;
+import TableRow2 from "TableRow" /* 6803 */;
+import TableRowGroup2 from "TableRowGroup" /* 6894 */;
+import EyeSlashIcon from "EyeSlashIcon" /* 6930 */;
+import MicrophoneWarningIcon from "MicrophoneWarningIcon" /* 15019 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let icon;

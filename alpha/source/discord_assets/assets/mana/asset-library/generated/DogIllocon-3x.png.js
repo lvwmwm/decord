@@ -1,8 +1,8 @@
-// Module ID: 19198
-// Function ID: 19199
+// Module ID: 19211
+// Function ID: 19212
 // Dependencies: [2]
 
-// Module 19198
+// Module 19211
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/DogIllocon-3x.png.js");

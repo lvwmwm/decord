@@ -1,12 +1,12 @@
-// Module ID: 13717
-// Function ID: 13718
+// Module ID: 13727
+// Function ID: 13728
 // Name: CreateGuildActionCreators
-// Dependencies: [5116, 1071, 10652, 2]
+// Dependencies: [5119, 1071, 10662, 2]
 // Exports: showInstantInviteModal
 
-// Module 13717 (CreateGuildActionCreators)
+// Module 13727 (CreateGuildActionCreators)
 import Constants from "Constants" /* 1071 */;
-import GuildChannelStore from "GuildChannelStore" /* 5116 */;
+import GuildChannelStore from "GuildChannelStore" /* 5119 */;
 import size from "module_2" /* 2 */;
 
 const InstantInviteSources = Constants.InstantInviteSources;
@@ -15,6 +15,7 @@ let result = size.fileFinishedImporting("actions/native/CreateGuildActionCreator
 export function showInstantInviteModal(arg0) {
   let closure_0 = arg0;
   let result = GuildChannelStore.addConditionalChangeListener(() => {
+    let constants;
     const defaultChannel = GuildChannelStore.getDefaultChannel(closure_0);
     let flag = null == defaultChannel;
     if (!flag) {

@@ -1,10 +1,10 @@
-// Module ID: 9498
-// Function ID: 9499
+// Module ID: 9506
+// Function ID: 9507
 // Name: useProductDisableState
 // Dependencies: [2184, 504, 1074, 1113, 2]
 // Exports: useProductDisableState
 
-// Module 9498 (useProductDisableState)
+// Module 9506 (useProductDisableState)
 import get_initialized from "get initialized" /* 504 */;
 import FractionalPremiumSKUs from "FractionalPremiumSKUs" /* 1074 */;
 import SubscriptionStore from "SubscriptionStore" /* 2184 */;

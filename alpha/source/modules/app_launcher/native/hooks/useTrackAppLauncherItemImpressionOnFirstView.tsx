@@ -1,12 +1,12 @@
-// Module ID: 12986
-// Function ID: 12987
+// Module ID: 12996
+// Function ID: 12997
 // Name: useTrackAppLauncherItemImpressionOnFirstView
-// Dependencies: [19, 12118, 1506, 5715, 1266, 2]
+// Dependencies: [19, 12128, 1506, 5718, 1266, 2]
 // Exports: useTrackAppLauncherItemImpressionOnFirstView
 
-// Module 12986 (useTrackAppLauncherItemImpressionOnFirstView)
+// Module 12996 (useTrackAppLauncherItemImpressionOnFirstView)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import useTrackImpression from "useTrackImpression" /* 5715 */;
+import useTrackImpression from "useTrackImpression" /* 5718 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -18,7 +18,7 @@ export function useTrackAppLauncherItemImpressionOnFirstView() {
   let entrypoint;
   let items;
   let ref;
-  let obj = entrypoint(12118);
+  let obj = entrypoint(12128);
   entrypoint = obj.useAppLauncherContext().entrypoint;
   const useRef = react.useRef;
   set = new Set();

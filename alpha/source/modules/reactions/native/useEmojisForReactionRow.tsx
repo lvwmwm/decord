@@ -1,10 +1,10 @@
-// Module ID: 12013
-// Function ID: 12014
+// Module ID: 12022
+// Function ID: 12023
 // Name: useEmojisForReactionRow
-// Dependencies: [19, 1392, 11018, 1499, 5136, 2]
+// Dependencies: [19, 1392, 11028, 1499, 5139, 2]
 // Exports: useEmojisForReactionRow
 
-// Module 12013 (useEmojisForReactionRow)
+// Module 12022 (useEmojisForReactionRow)
 import EmojiConstants from "EmojiConstants" /* 1392 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -16,6 +16,7 @@ const EmojiIntention = EmojiConstants.EmojiIntention;
 const result = size.fileFinishedImporting("modules/reactions/native/useEmojisForReactionRow.tsx");
 
 export function useEmojisForReactionRow(channel, arg1, arg2) {
+  let constants;
   let rounded;
   _require = channel;
   const guildId = channel.getGuildId();

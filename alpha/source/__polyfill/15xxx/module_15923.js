@@ -1,12 +1,30 @@
 // Module ID: 15923
 // Function ID: 15924
-// Dependencies: [15911]
+// Dependencies: [15924]
 
 // Module 15923
-import _mod15911 from "module_15911" /* 15911 */;
+import _mod15924 from "module_15924" /* 15924 */;
 
 
-export default (arg0, arg1) => {
-  const tmp = new _mod15911(arg0, arg1);
-  return tmp.patch;
+export default function(arg0, arg1) {
+  let flag = arg2;
+  if (arg2 === undefined) {
+    flag = false;
+  }
+  if (arg0 instanceof _mod15924) {
+    return arg0;
+  } else {
+    try {
+      const self = this;
+      const self2 = this;
+      const tmp5 = new _mod15924(arg0, arg1);
+      return tmp5;
+    } catch (tmp7) {
+      if (flag) {
+        throw tmp7;
+      } else {
+        return null;
+      }
+    }
+  }
 };

@@ -1,10 +1,10 @@
-// Module ID: 5717
-// Function ID: 5718
+// Module ID: 5720
+// Function ID: 5721
 // Name: useMountEffect
-// Dependencies: [2, 5718]
+// Dependencies: [2, 5721]
 
-// Module 5717 (useMountEffect)
-import react from "react" /* 5718 */;
+// Module 5720 (useMountEffect)
+import react from "react" /* 5721 */;
 import size from "module_2" /* 2 */;
 
 const reactDefault = react;

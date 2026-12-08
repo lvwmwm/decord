@@ -1,12 +1,12 @@
-// Module ID: 19239
-// Function ID: 19240
+// Module ID: 19252
+// Function ID: 19253
 // Name: HangoutWindowExperiment
-// Dependencies: [5607, 5604, 2]
+// Dependencies: [5610, 5607, 2]
 // Exports: getHangoutWindowExperiment, useHangoutWindowExperiment
 
-// Module 19239 (HangoutWindowExperiment)
-import ExperimentConstants from "ExperimentConstants" /* 5607 */;
-import createExperiment from "module_5604" /* 5604 */;
+// Module 19252 (HangoutWindowExperiment)
+import ExperimentConstants from "ExperimentConstants" /* 5610 */;
+import createExperiment from "module_5607" /* 5607 */;
 import size from "module_2" /* 2 */;
 
 let items;

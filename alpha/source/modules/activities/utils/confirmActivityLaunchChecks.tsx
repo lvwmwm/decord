@@ -1,14 +1,14 @@
-// Module ID: 12168
-// Function ID: 12169
+// Module ID: 12178
+// Function ID: 12179
 // Name: confirmActivityLaunchChecks
-// Dependencies: [5, 5035, 5034, 1071, 12165, 12169, 572, 5861, 5107, 12170, 9842, 12171, 7842, 12173, 2]
+// Dependencies: [5, 5038, 5037, 1071, 12175, 12179, 572, 5864, 5110, 12180, 9848, 12181, 7846, 12183, 2]
 // Exports: confirmActivityLaunchChecks
 
-// Module 12168 (confirmActivityLaunchChecks)
+// Module 12178 (confirmActivityLaunchChecks)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5037 */;
 import size from "module_2" /* 2 */;
 
 let c5, channelId, closure_5, selfEmbeddedActivities;

@@ -1,20 +1,20 @@
-// Module ID: 7962
-// Function ID: 7963
+// Module ID: 7966
+// Function ID: 7967
 // Name: SurveyStore
-// Dependencies: [5568, 5057, 5118, 5219, 1389, 1071, 1088, 7963, 1083, 510, 2174, 504, 572, 2]
+// Dependencies: [5571, 5060, 5121, 5222, 1389, 1071, 1088, 7967, 1083, 510, 2174, 504, 572, 2]
 
-// Module 7962 (SurveyStore)
+// Module 7966 (SurveyStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import _modDef2174 from "module_2174" /* 2174 */;
-import surveyFetch from "surveyFetch" /* 7963 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5568 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
+import surveyFetch from "surveyFetch" /* 7967 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5571 */;
+import GuildStore from "GuildStore" /* 5060 */;
+import PermissionStore from "PermissionStore" /* 5121 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5222 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -200,6 +200,7 @@ function setSurvey(survey) {
   c17 = tmp11;
 }
 function handleSelectedGuildChange() {
+  let constants;
   let constants2;
   let constants3;
   if (null != c17) {

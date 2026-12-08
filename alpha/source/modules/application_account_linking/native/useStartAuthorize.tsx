@@ -1,12 +1,12 @@
-// Module ID: 7613
-// Function ID: 7614
+// Module ID: 7616
+// Function ID: 7617
 // Name: useStartAuthorize
-// Dependencies: [5, 19, 7614, 1071, 7615, 7617, 5896, 1258, 7619, 2]
+// Dependencies: [5, 19, 7617, 1071, 7618, 7620, 5899, 1258, 7622, 2]
 // Exports: default
 
-// Module 7613 (useStartAuthorize)
+// Module 7616 (useStartAuthorize)
 import Constants from "Constants" /* 1071 */;
-import ApplicationAccountLinkingConstants from "ApplicationAccountLinkingConstants" /* 7614 */;
+import ApplicationAccountLinkingConstants from "ApplicationAccountLinkingConstants" /* 7617 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -32,7 +32,7 @@ export default function useStartAuthorize(getOfficialApplicationId) {
   const debug = obj.debug;
   const tmp = undefined !== debug && debug;
   const tmp3 = dependencyMap;
-  let obj2 = authorizationApp(7615);
+  let obj2 = authorizationApp(7618);
   const tmp2 = authorizationApp;
   authorizationApp = obj2.useAuthorizationApp(getOfficialApplicationId);
   let parentId;
@@ -54,7 +54,7 @@ export default function useStartAuthorize(getOfficialApplicationId) {
   if (null != prop) {
     WEB = AuthorizeFlow.WEB;
   }
-  const tmp2Result = tmp2(7617);
+  const tmp2Result = tmp2(7620);
   const authorizedAppsToken = tmp2Result.useAuthorizedAppsToken(parentId);
   ({ token, fetched } = authorizedAppsToken);
   const useCallback = react.useCallback;

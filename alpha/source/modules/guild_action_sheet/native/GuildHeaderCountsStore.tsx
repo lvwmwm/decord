@@ -1,16 +1,16 @@
-// Module ID: 15340
-// Function ID: 15341
+// Module ID: 15353
+// Function ID: 15354
 // Name: GuildHeaderCountsStore
-// Dependencies: [7743, 5035, 5568, 1389, 5392, 504, 572, 2]
+// Dependencies: [7747, 5038, 5571, 1389, 5395, 504, 572, 2]
 
-// Module 15340 (GuildHeaderCountsStore)
+// Module 15353 (GuildHeaderCountsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelMemberStore from "ChannelMemberStore" /* 7743 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5568 */;
+import ChannelMemberStore from "ChannelMemberStore" /* 7747 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5571 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5392 */;
+import VoiceStateStore from "VoiceStateStore" /* 5395 */;
 import size from "module_2" /* 2 */;
 
 let closure_6;
@@ -63,7 +63,7 @@ const obj2 = {
     guildId = guildId.guildId;
     const count = guildId.count;
     if (null == closure_6[guildId]) {
-      closure_6[guildId] = { activeChannelsCount: "t", onlineCount: "backgroundColor", memberCount: "radii" };
+      closure_6[guildId] = { activeChannelsCount: "t", onlineCount: "color", memberCount: "map" };
     }
     closure_6[guildId].memberCount = count;
   },
@@ -71,7 +71,7 @@ const obj2 = {
     guildId = guildId.guildId;
     const count = guildId.count;
     if (null == closure_6[guildId]) {
-      closure_6[guildId] = { activeChannelsCount: "t", onlineCount: "backgroundColor", memberCount: "radii" };
+      closure_6[guildId] = { activeChannelsCount: "t", onlineCount: "color", memberCount: "map" };
     }
     closure_6[guildId].onlineCount = count;
   },
@@ -79,7 +79,7 @@ const obj2 = {
     guildId = guildId.guildId;
     const count = guildId.count;
     if (null == closure_6[guildId]) {
-      closure_6[guildId] = { activeChannelsCount: "t", onlineCount: "backgroundColor", memberCount: "radii" };
+      closure_6[guildId] = { activeChannelsCount: "t", onlineCount: "color", memberCount: "map" };
     }
     closure_6[guildId].activeChannelsCount = count;
   }

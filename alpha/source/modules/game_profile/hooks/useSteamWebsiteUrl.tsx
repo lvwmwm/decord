@@ -1,12 +1,12 @@
-// Module ID: 9341
-// Function ID: 9342
+// Module ID: 9349
+// Function ID: 9350
 // Name: useSteamWebsiteUrl
-// Dependencies: [2145, 1071, 504, 9342, 9340, 2158, 2]
+// Dependencies: [2145, 1071, 504, 9350, 9348, 2158, 2]
 // Exports: buildSteamStoreUrl, useSteamWebsiteUrl
 
-// Module 9341 (useSteamWebsiteUrl)
+// Module 9349 (useSteamWebsiteUrl)
 import Constants from "Constants" /* 1071 */;
-import SteamReleaseStatus from "SteamReleaseStatus" /* 9342 */;
+import SteamReleaseStatus from "SteamReleaseStatus" /* 9350 */;
 import GameStore from "GameStore" /* 2145 */;
 import size from "module_2" /* 2 */;
 
@@ -25,6 +25,7 @@ export function useSteamWebsiteUrl(id) {
   const items = [GameStore];
   const items1 = [id];
   return obj.useStateFromStores(items, () => {
+    let constants;
     let tmp;
     if (null == closure_0) {
       return null;

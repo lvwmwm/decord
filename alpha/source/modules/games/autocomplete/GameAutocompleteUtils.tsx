@@ -1,11 +1,11 @@
-// Module ID: 6777
-// Function ID: 6778
+// Module ID: 6780
+// Function ID: 6781
 // Name: GameAutocompleteUtils
-// Dependencies: [6778, 2]
+// Dependencies: [6781, 2]
 // Exports: isGameAutocompleteResultAllowedInGameWidgets, isRetryableGameSearchError, normalizeGameAutocompleteQuery, shouldSuppressAutocompleteFetch
 
-// Module 6777 (GameAutocompleteUtils)
-import GameWidgetLimits from "GameWidgetLimits" /* 6778 */;
+// Module 6780 (GameAutocompleteUtils)
+import GameWidgetLimits from "GameWidgetLimits" /* 6781 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/games/autocomplete/GameAutocompleteUtils.tsx");

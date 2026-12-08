@@ -1,17 +1,17 @@
-// Module ID: 13036
-// Function ID: 13037
+// Module ID: 13046
+// Function ID: 13047
 // Name: BioMarkupUtils
-// Dependencies: [6671, 6672, 5743, 1458, 6794, 6667, 2073, 12, 2]
+// Dependencies: [6674, 6675, 5746, 1458, 6797, 6670, 2073, 12, 2]
 // Exports: getOrParseBioAST, parseBioReact, parseBioReactWithCachedAST
 
-// Module 13036 (BioMarkupUtils)
+// Module 13046 (BioMarkupUtils)
 import LRUCacheDefault from "LRUCache" /* 1458 */;
 import _modDef2073 from "module_2073" /* 2073 */;
-import MarkupReactRulesDefault from "MarkupReactRules" /* 5743 */;
-import MarkupRulesDefault from "MarkupRules" /* 6672 */;
-import combineMarkupRules_mod from "combineMarkupRules" /* 6671 */;
-import MarkupParser from "markup/MarkupParser" /* 6794 */;
-import MarkupUtils_mod from "MarkupUtils" /* 6667 */;
+import MarkupReactRulesDefault from "MarkupReactRules" /* 5746 */;
+import MarkupRulesDefault from "MarkupRules" /* 6675 */;
+import combineMarkupRules_mod from "combineMarkupRules" /* 6674 */;
+import MarkupParser from "markup/MarkupParser" /* 6797 */;
+import MarkupUtils_mod from "MarkupUtils" /* 6670 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 

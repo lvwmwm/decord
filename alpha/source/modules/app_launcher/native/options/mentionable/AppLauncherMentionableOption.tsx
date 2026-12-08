@@ -1,27 +1,27 @@
-// Module ID: 13069
-// Function ID: 13070
+// Module ID: 13079
+// Function ID: 13080
 // Name: AppLauncherMentionableOption
-// Dependencies: [32, 19, 5187, 5092, 1389, 1082, 21, 5186, 575, 504, 13070, 10610, 13071, 1188, 13072, 13073, 13067, 5617, 13071, 2124, 2]
+// Dependencies: [32, 19, 5190, 5095, 1389, 1082, 21, 5189, 575, 504, 13080, 10620, 13081, 1188, 13082, 13083, 13077, 5620, 13081, 2124, 2]
 // Exports: default
 
-// Module 13069 (AppLauncherMentionableOption)
+// Module 13079 (AppLauncherMentionableOption)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import native from "native" /* 1188 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13070 */;
-import AppLauncherMentionableListActionSheet from "AppLauncherMentionableListActionSheet" /* 13071 */;
-import AppLauncherRoleListActionSheet from "AppLauncherRoleListActionSheet" /* 13072 */;
-import UsernameTextDefault from "UsernameText" /* 13073 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13080 */;
+import AppLauncherMentionableListActionSheet from "AppLauncherMentionableListActionSheet" /* 13081 */;
+import AppLauncherRoleListActionSheet from "AppLauncherRoleListActionSheet" /* 13082 */;
+import UsernameTextDefault from "UsernameText" /* 13083 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5187 */;
-import GuildRoleStore from "GuildRoleStore" /* 5092 */;
+import AccessibilityStore from "AccessibilityStore" /* 5190 */;
+import GuildRoleStore from "GuildRoleStore" /* 5095 */;
 import UserStore from "UserStore" /* 1389 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -45,7 +45,7 @@ function MentionableIcon(mentionable) {
     } else if (AppLauncherMentionableListActionSheet.MentionableItemTypes.ROLE === type) {
       return jsx(AppLauncherRoleListActionSheet.RoleIcon, { role: mentionable.result });
     } else {
-      const GLOBAL = tmp2(13071).MentionableItemTypes.GLOBAL;
+      const GLOBAL = tmp2(13081).MentionableItemTypes.GLOBAL;
       return tmp7;
     }
   }
@@ -142,7 +142,7 @@ export default function AppLauncherMentionableOption(option) {
         },
         onActionSheetDismiss: _slicedToArray
       };
-      const tmp4 = asyncRequire(13071, dependencyMap.paths);
+      const tmp4 = asyncRequire(13081, dependencyMap.paths);
       openLazy(tmp4, AppLauncherMentionableListActionSheet.APP_LAUNCHER_MENTIONABLE_LIST_ACTION_SHEET_KEY, obj);
     },
     autoFocus

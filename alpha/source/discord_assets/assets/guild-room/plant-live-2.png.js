@@ -1,8 +1,8 @@
-// Module ID: 11930
-// Function ID: 11931
+// Module ID: 11939
+// Function ID: 11940
 // Dependencies: [2]
 
-// Module 11930
+// Module 11939
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/guild-room/plant-live-2.png.js");

@@ -1,8 +1,8 @@
-// Module ID: 12732
-// Function ID: 12733
+// Module ID: 12742
+// Function ID: 12743
 // Dependencies: [2]
 
-// Module 12732
+// Module 12742
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_wearable_03_angelWings.webp.js");

@@ -1,25 +1,25 @@
-// Module ID: 20293
-// Function ID: 20294
+// Module ID: 20306
+// Function ID: 20307
 // Name: NotificationsManager
-// Dependencies: [5, 5120, 502, 5035, 6046, 13304, 1071, 6527, 13309, 5617, 20294, 2124, 1266, 2174, 6541, 13311, 10833, 1258, 1381, 7563, 17529, 1091, 2]
+// Dependencies: [5, 5123, 502, 5038, 6049, 13314, 1071, 6530, 13319, 5620, 20307, 2124, 1266, 2174, 6544, 13321, 10843, 1258, 1381, 7566, 17543, 1091, 2]
 
-// Module 20293 (NotificationsManager)
+// Module 20306 (NotificationsManager)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
 import _modDef2174 from "module_2174" /* 2174 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6527 */;
-import react_nativeDefault from "react-native" /* 6541 */;
-import PushNotificationPermissionStore2 from "PushNotificationPermissionStore" /* 13304 */;
-import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13311 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6530 */;
+import react_nativeDefault from "react-native" /* 6544 */;
+import PushNotificationPermissionStore2 from "PushNotificationPermissionStore" /* 13314 */;
+import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13321 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5120 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5123 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6049 */;
 import Constants from "Constants" /* 1071 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13309 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13319 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
 import size from "module_2" /* 2 */;
 
 const PushNotificationPermissionStore = PushNotificationPermissionStore2;
@@ -180,7 +180,7 @@ function showPrompt(arg0, arg1, arg2) {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     const obj2 = { impressionName: discord_common_AnalyticsUtils.ImpressionNames.PUSH_NOTIFICATION_REACTIVATION_PROMPT, impressionProperties: { action_location: location }, location };
     ActionSheetActionCreatorsDefault;
-    const tmp3 = asyncRequire(20294, dependencyMap.paths);
+    const tmp3 = asyncRequire(20307, dependencyMap.paths);
     openLazy(tmp3, gesture, obj2);
   }, arg2);
 }
@@ -354,6 +354,7 @@ class NotificationsManager extends AutomaticLifecycleManager {
       }
     });
     _asyncToGenerator(async (arg0) => {
+      let constants;
       let constants2;
       let author = arg0;
       let c3 = 0;
@@ -451,6 +452,7 @@ class NotificationsManager extends AutomaticLifecycleManager {
       return closure_0(...arguments);
     };
     _asyncToGenerator(async (arg0) => {
+      let constants;
       let constants2;
       let constants3;
       let invite = arg0;
@@ -563,6 +565,7 @@ class NotificationsManager extends AutomaticLifecycleManager {
     _asyncToGenerator(async (arg0) => {
       let closure_1;
       let closure_2;
+      let constants;
       let constants2;
       let constants3;
       let relationship = arg0;

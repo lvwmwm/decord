@@ -1,18 +1,18 @@
-// Module ID: 17038
-// Function ID: 17039
+// Module ID: 17052
+// Function ID: 17053
 // Name: applyHexagonCampaignPerks
-// Dependencies: [5, 1389, 16236, 5211, 1242, 13995, 17039, 5214, 17040, 16461, 17041, 5212, 17044, 17045, 2]
+// Dependencies: [5, 1389, 16249, 5214, 1242, 14003, 17053, 5217, 17054, 16474, 17055, 5215, 17058, 17059, 2]
 // Exports: applyHexagonCampaignPerks
 
-// Module 17038 (applyHexagonCampaignPerks)
+// Module 17052 (applyHexagonCampaignPerks)
 import ClientThemesConstants from "ClientThemesConstants" /* 1242 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5211 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5214 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;
-import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16236 */;
+import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16249 */;
 import size from "module_2" /* 2 */;
 
-let c5, constants;
+let c5;
 
 let obj = function _applyHexagonCampaignPerks() {
   obj = _asyncToGenerator(async (arg0, value) => {
@@ -43,6 +43,7 @@ let obj = function _applyHexagonCampaignPerks() {
         let closure_3;
         let premiumType;
         let isThemeSynced;
+        let constants;
         let obj10;
         let previousPerkValues;
         let length;

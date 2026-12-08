@@ -1,111 +1,68 @@
 // Module ID: 11265
 // Function ID: 11266
-// Dependencies: [11182, 11189, 11191, 11215, 11266, 11268, 11269, 11270, 11271, 11272, 11273, 11222]
-// Exports: createCasualConfiguration, parse, parseDate
+// Dependencies: [41, 42, 11266, 11197]
 
 // Module 11265
-import _mod11215 from "module_11215" /* 11215 */;
-import includeCommonConfiguration2 from "includeCommonConfiguration" /* 11222 */;
-import _mod11266 from "module_11266" /* 11266 */;
-import _mod11268 from "module_11268" /* 11268 */;
-import _mod11269 from "module_11269" /* 11269 */;
-import _mod11270 from "module_11270" /* 11270 */;
-import _mod11271 from "module_11271" /* 11271 */;
-import _mod11272 from "module_11272" /* 11272 */;
-import _mod11273 from "module_11273" /* 11273 */;
-import { Chrono } from "module_11182" /* 11182 */;
+import findMostLikelyADYear from "findMostLikelyADYear" /* 11197 */;
+import NUMBER from "NUMBER" /* 11266 */;
+import _classCallCheck from "_classCallCheck" /* 41 */;
+import _createClass from "_createClass" /* 42 */;
 
-const require = globalThis.__r;
+const re3 = /(?:(?:([同今本])|((昭和|平成|令和)?([0-9０-９]{1,4}|元)))年\s*)?([0-9０-９]{1,2})月\s*([0-9０-９]{1,2})日/i;
+class JPStandardParser {
+  constructor() {
+    _classCallCheck(this, JPStandardParser);
+  }
+}
+const entry = {
+  key: "pattern",
+  value: function pattern() {
+    return re3;
+  }
+};
+const items = [
+  entry,
+  {
+    key: "extract",
+    value: function extract(createParsingComponents, arg1) {
+      const parsed = parseInt(NUMBER.toHankaku(arg1[5]));
+      const parsed1 = parseInt(NUMBER.toHankaku(arg1[6]));
+      const parsingComponents = createParsingComponents.createParsingComponents({ day: parsed1, month: parsed });
+      let match = arg1[1];
+      if (match) {
+        const str = arg1[1];
+        match = str.match("\u540C|\u4ECA|\u672C");
+      }
+      if (match) {
+        const reference = createParsingComponents.reference;
+        const assign = parsingComponents.assign;
+        const dateWithAdjustedTimezone = reference.getDateWithAdjustedTimezone();
+        assign("year", dateWithAdjustedTimezone.getFullYear());
+      }
+      if (arg1[2]) {
+        let sum;
+        let num = 1;
+        if ("\u5143" != arg1[4]) {
+          const _parseInt = parseInt;
+          num = parseInt(tmp(11266).toHankaku(tmp8));
+        }
+        if ("\u4EE4\u548C" == arg1[3]) {
+          sum = num + 2018;
+        } else if ("\u5E73\u6210" == arg1[3]) {
+          sum = num + 1988;
+        } else {
+          sum = num;
+          if ("\u662D\u548C" == arg1[3]) {
+            sum = num + 1925;
+          }
+        }
+        parsingComponents.assign("year", sum);
+      } else {
+        parsingComponents.imply("year", findMostLikelyADYear.findYearClosestToRef(createParsingComponents.refDate, parsed1, parsed));
+      }
+      return parsingComponents;
+    }
+  }
+];
 
-function createConfiguration(flag, arg1) {
-  let items;
-  let items1;
-  if (flag === undefined) {
-    flag = true;
-  }
-  let flag2 = arg1;
-  if (arg1 === undefined) {
-    flag2 = true;
-  }
-  const obj = { parsers: items, refiners: items1 };
-  const includeCommonConfiguration = includeCommonConfiguration2.includeCommonConfiguration;
-  items = [new module_11215.default(flag2), , , ];
-  new module_11215.default(flag2);
-  items[1] = new module_11266.default();
-  new module_11266.default();
-  items[2] = new module_11268.default();
-  new module_11268.default();
-  items[3] = new module_11271.default();
-  new module_11271.default();
-  items1 = [new module_11269.default(), ];
-  new module_11269.default();
-  items1[1] = new module_11270.default();
-  new module_11270.default();
-  return includeCommonConfiguration(obj, flag);
-}
-const fn = this && this.__importDefault || ((__esModule) => {
-  let tmp2;
-  const tmp = __esModule;
-  if (!tmp) {
-    tmp2 = { default: __esModule };
-    const obj = { default: __esModule };
-  } else {
-    tmp2 = __esModule;
-  }
-  return tmp2;
-});
-function createCasualConfiguration() {
-  let flag = arg0;
-  if (arg0 === undefined) {
-    flag = true;
-  }
-  const tmp = createConfiguration(false, flag);
-  const parsers = tmp.parsers;
-  const push = parsers.push;
-  const _default = new module_11272.default();
-  push(_default);
-  const parsers1 = tmp.parsers;
-  const push2 = parsers1.push;
-  const _default1 = new module_11273.default();
-  push2(_default1);
-  return tmp;
-}
-const module_11215 = fn(_mod11215);
-const module_11266 = fn(_mod11266);
-const module_11268 = fn(_mod11268);
-const module_11269 = fn(_mod11269);
-const module_11270 = fn(_mod11270);
-const module_11271 = fn(_mod11271);
-const module_11272 = fn(_mod11272);
-const module_11273 = fn(_mod11273);
-const configuration = createConfiguration(false, true);
-let parsers = configuration.parsers;
-let push = parsers.push;
-let _default = new module_11272.default();
-push(_default);
-let parsers1 = configuration.parsers;
-let push2 = parsers1.push;
-let _default1 = new module_11273.default();
-push2(_default1);
-const chrono = new Chrono(configuration);
-const chrono1 = new require("module_11182").Chrono(createConfiguration(true));
-const Chrono_export = require("module_11182").Chrono;
-
-export function parse(arg0, arg1, arg2) {
-  const casual = exports.casual;
-  return casual.parse(arg0, arg1, arg2);
-}
-export function parseDate(arg0, arg1, arg2) {
-  const casual = exports.casual;
-  return casual.parseDate(arg0, arg1, arg2);
-}
-export { createCasualConfiguration };
-export { createConfiguration };
-export { Chrono_export as Chrono };
-export const ParsingResult = require("ReferenceWithTimezone").ParsingResult;
-export const ParsingComponents = require("ReferenceWithTimezone").ParsingComponents;
-export const ReferenceWithTimezone = require("ReferenceWithTimezone").ReferenceWithTimezone;
-export const Meridiem = require("Meridiem").Meridiem;
-export const Weekday = require("Meridiem").Weekday;
-export const casual = chrono;
-export const strict = chrono1;
+export default _createClass(JPStandardParser, items);

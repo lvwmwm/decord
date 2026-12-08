@@ -1,18 +1,12 @@
 // Module ID: 15942
 // Function ID: 15943
-// Dependencies: [15940]
+// Dependencies: [15941]
 
 // Module 15942
-import _mod15940 from "module_15940" /* 15940 */;
+import _mod15941 from "module_15941" /* 15941 */;
 
 
-export default function(arg0, arg1, arg2) {
-  try {
-    const self = this;
-    const self2 = this;
-    const tmp5 = new _mod15940(arg1, arg2);
-    return tmp5.test(arg0);
-  } catch (err) {
-    return false;
-  }
+export default (arr, arg1) => {
+  let closure_0 = arg1;
+  return arr.sort((arg0, arg1) => _mod15941(arg0, arg1, closure_0));
 };

@@ -1,10 +1,10 @@
-// Module ID: 13163
-// Function ID: 13164
+// Module ID: 13173
+// Function ID: 13174
 // Name: DoubleTapToReactChatInputBanner
-// Dependencies: [32, 19, 17, 5187, 5032, 1392, 21, 5186, 575, 1381, 563, 7576, 1416, 5708, 1113, 13164, 6809, 6884, 5715, 1266, 1658, 5734, 1188, 5617, 13270, 2124, 5848, 5718, 9092, 5011, 8414, 8411, 11382, 5019, 2]
+// Dependencies: [32, 19, 17, 5190, 5035, 1392, 21, 5189, 575, 1381, 563, 7579, 1416, 5711, 1113, 13174, 6812, 6887, 5718, 1266, 1658, 5737, 1188, 5620, 13280, 2124, 5851, 5721, 9100, 5013, 8421, 8418, 11392, 5021, 2]
 // Exports: DoubleTapToReactChatInputBanner
 
-// Module 13163 (DoubleTapToReactChatInputBanner)
+// Module 13173 (DoubleTapToReactChatInputBanner)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,19 +12,19 @@ import intl4 from "intl" /* 1113 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
-import dismissible_content from "dismissible_content" /* 5019 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import XSmallIcon from "XSmallIcon" /* 6884 */;
-import EmojiDefault from "Emoji" /* 7576 */;
-import canAddNewReactionsDefault from "canAddNewReactions" /* 8414 */;
-import _mod13164 from "module_13164" /* 13164 */;
+import dismissible_content from "dismissible_content" /* 5021 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5035 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import XSmallIcon from "XSmallIcon" /* 6887 */;
+import EmojiDefault from "Emoji" /* 7579 */;
+import canAddNewReactionsDefault from "canAddNewReactions" /* 8421 */;
+import _mod13174 from "module_13174" /* 13174 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import AccessibilityStore from "AccessibilityStore" /* 5190 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
@@ -82,12 +82,12 @@ function DoubleTapToReactChatInputBannerInner(emoji) {
   const obj6 = { style: tmp.text, children: items4 };
   const obj7 = { style: tmp.header, children: items3 };
   const obj8 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: intl.string(intl4.t["6RUX7d"]) };
-  const Text = tmp2(5708).Text;
+  const Text = tmp2(5711).Text;
   intl = tmp2(1113).intl;
-  items3 = [React4(Text, obj8), React4(_mod13164.NewBadge, {})];
+  items3 = [React4(Text, obj8), React4(_mod13174.NewBadge, {})];
   items4 = [authStore(View, obj7), ];
   const obj9 = { variant: "body-xs/medium", color: "text-default", children: intl2.format(intl4.t["5/l2rR"], obj10) };
-  const Text2 = tmp2(5708).Text;
+  const Text2 = tmp2(5711).Text;
   intl2 = tmp2(1113).intl;
   obj10 = {
     emojiName: emoji.name,
@@ -103,7 +103,7 @@ function DoubleTapToReactChatInputBannerInner(emoji) {
   items4[1] = React4(Text2, obj9);
   items2[1] = authStore(View, obj6);
   const obj11 = { hitSlop: 8, accessibilityRole: "button", accessibilityLabel: intl3.string(intl4.t.cpT0Cq), onPress: handleDismissBanner, style: tmp.closeButton, children: React4(XSmallIcon.XSmallIcon, { size: "sm", color: "icon-subtle" }) };
-  const PressableOpacity = tmp2(6809).PressableOpacity;
+  const PressableOpacity = tmp2(6812).PressableOpacity;
   intl3 = tmp2(1113).intl;
   items2[2] = React4(PressableOpacity, obj11);
   return authStore(View, obj2);
@@ -192,7 +192,7 @@ function DoubleTapToReactChatInputBannerAnimationContainer(channel) {
   const callback1 = obj.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { emoji };
-    obj.openLazy(asyncRequire(13270, dependencyMap.paths), "DoubleTapToReactActionSheet", obj2);
+    obj.openLazy(asyncRequire(13280, dependencyMap.paths), "DoubleTapToReactActionSheet", obj2);
     markAsDismissed(ContentDismissActionType.TAKE_ACTION);
   }, items4);
   const callback2 = obj.useCallback(() => {

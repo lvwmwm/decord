@@ -1,18 +1,18 @@
-// Module ID: 8497
-// Function ID: 8498
+// Module ID: 8504
+// Function ID: 8505
 // Name: PollResultSystemMessage
-// Dependencies: [1392, 8403, 8405, 8498, 1113, 1416, 5132, 8499, 8533, 8407, 2]
+// Dependencies: [1392, 8410, 8412, 8505, 1113, 1416, 5135, 8506, 8541, 8414, 2]
 // Exports: createPollResultSystemMessage
 
-// Module 8497 (PollResultSystemMessage)
+// Module 8504 (PollResultSystemMessage)
 import EmojiConstants from "EmojiConstants" /* 1392 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5132 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8403 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8405 */;
-import PollTextUtils from "PollTextUtils" /* 8498 */;
-import MarkupParsers from "MarkupParsers" /* 8499 */;
-import parsePollResultSystemMessageEmbedDefault from "parsePollResultSystemMessageEmbed" /* 8533 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5135 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8410 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8412 */;
+import PollTextUtils from "PollTextUtils" /* 8505 */;
+import MarkupParsers from "MarkupParsers" /* 8506 */;
+import parsePollResultSystemMessageEmbedDefault from "parsePollResultSystemMessageEmbed" /* 8541 */;
 import size from "module_2" /* 2 */;
 
 const EMOJI_URL_BASE_SIZE = EmojiConstants.EMOJI_URL_BASE_SIZE;
@@ -35,7 +35,7 @@ export function createPollResultSystemMessage(message) {
     tmp5 = null;
     if (null != message.message.messageReference) {
       const obj = { content: formatToParts3Result };
-      const merged = Object.assign(tmp2(8407)(message));
+      const merged = Object.assign(tmp2(8414)(message));
       message = message.message;
       const roleStyle = message.roleStyle;
       const obj2 = useAuthorWithProcessedColor;

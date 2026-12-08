@@ -1,24 +1,24 @@
-// Module ID: 13957
-// Function ID: 13958
+// Module ID: 13965
+// Function ID: 13966
 // Name: BadgeUnlockAnimation
-// Dependencies: [32, 19, 17, 5187, 21, 1658, 5186, 13958, 1381, 5183, 13960, 5734, 13955, 6868, 504, 13935, 13961, 8715, 1711, 5193, 13950, 5309, 2]
+// Dependencies: [32, 19, 17, 5190, 21, 1658, 5189, 13966, 1381, 5186, 13968, 5737, 13963, 6871, 504, 13943, 13969, 8723, 1711, 5196, 13958, 5312, 2]
 // Exports: default
 
-// Module 13957 (BadgeUnlockAnimation)
+// Module 13965 (BadgeUnlockAnimation)
 import react_native from "react-native" /* 17 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import _mod1711 from "module_1711" /* 1711 */;
-import shared from "shared" /* 5193 */;
-import timing_timing from "timing/timing" /* 5734 */;
-import BadgeUtils from "BadgeUtils" /* 13935 */;
-import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 13950 */;
-import reactDefault from "react" /* 13960 */;
+import shared from "shared" /* 5196 */;
+import timing_timing from "timing/timing" /* 5737 */;
+import BadgeUtils from "BadgeUtils" /* 13943 */;
+import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 13958 */;
+import reactDefault from "react" /* 13968 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import AccessibilityStore from "AccessibilityStore" /* 5190 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size_mod from "module_2" /* 2 */;
 
 let set, set2, set3, set4;
@@ -26,7 +26,7 @@ let set, set2, set3, set4;
 let metroImportAll;
 let metroImportDefault;
 let tmp;
-const ColorUtils = tmp(5183);
+const ColorUtils = tmp(5186);
 function BadgeLayer(onLoad) {
   let _undefined;
   let _undefined2;
@@ -341,15 +341,15 @@ export default function BadgeUnlockAnimation(badge) {
   let obj = badge(504);
   let items = [AccessibilityStore];
   const stateFromStores = obj.useStateFromStores(items, () => AccessibilityStore.useReducedMotion);
-  let obj2 = badge(13935);
+  let obj2 = badge(13943);
   const findTierResult = obj2.findTier(badge, previousTierKey);
-  const getBadgeUnlockArt = badge(13961).getBadgeUnlockArt;
-  badge(13961);
-  let obj3 = badge(13935);
+  const getBadgeUnlockArt = badge(13969).getBadgeUnlockArt;
+  badge(13969);
+  let obj3 = badge(13943);
   const badgeUnlockArt = getBadgeUnlockArt(badge, obj3.getDisplayTier(badge), false);
-  let obj4 = badge(13961);
+  let obj4 = badge(13969);
   const badgeUnlockArt1 = obj4.getBadgeUnlockArt(badge, findTierResult, true);
-  const tmp9 = badge.badge_id === badge(8715).BadgeId.PREMIUM_TENURE && !stateFromStores;
+  const tmp9 = badge.badge_id === badge(8723).BadgeId.PREMIUM_TENURE && !stateFromStores;
   let tmp61Result = null != findTierResult && !stateFromStores;
   let closure_8 = tmp61Result;
   let num = 0;
@@ -432,10 +432,10 @@ export default function BadgeUnlockAnimation(badge) {
   const animatedReaction = useAnimatedReaction(BadgeUnlockAnimationTsx3, BadgeUnlockAnimationTsx4);
   closure_18 = tmp32;
   ref = obj8.useRef(null);
-  const tmp2Result15 = tmp2(13958);
+  const tmp2Result15 = tmp2(13966);
   FALLBACK_BADGE_COLOR = tmp2Result15.useBadgeColor(badgeUnlockArt.rasterUrl);
   if (FALLBACK_BADGE_COLOR == null) {
-    FALLBACK_BADGE_COLOR = tmp2(13958).FALLBACK_BADGE_COLOR;
+    FALLBACK_BADGE_COLOR = tmp2(13966).FALLBACK_BADGE_COLOR;
   }
   const items5 = [FALLBACK_BADGE_COLOR];
   const memo = obj8.useMemo(() => ({ fill: FALLBACK_BADGE_COLOR }), items5);
@@ -671,7 +671,7 @@ export default function BadgeUnlockAnimation(badge) {
   if (!stateFromStores) {
     const items14 = [tmp.pulse, ];
     const tmp60 = !tmp44 && tmp.pulseHidden;
-    let obj6 = { style: items14, children: tmp59(tmp2(5309).BadgeUnlockPulseRive, obj7) };
+    let obj6 = { style: items14, children: tmp59(tmp2(5312).BadgeUnlockPulseRive, obj7) };
     items14[1] = tmp60;
     obj7 = { ref, artboard: "Mobile", dataBinding: memo };
     tmp59Result = tmp59(tmp57, obj6);

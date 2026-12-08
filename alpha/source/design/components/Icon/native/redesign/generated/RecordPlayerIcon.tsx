@@ -1,14 +1,14 @@
-// Module ID: 17666
-// Function ID: 17667
+// Module ID: 17680
+// Function ID: 17681
 // Name: RecordPlayerIcon
-// Dependencies: [19, 21, 575, 5903, 17667, 2]
+// Dependencies: [19, 21, 575, 5906, 17681, 2]
 // Exports: RecordPlayerIcon
 
-// Module 17666 (RecordPlayerIcon)
+// Module 17680 (RecordPlayerIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5903 */;
-import AssetRegistry from "AssetRegistry" /* 17667 */;
+import BaseIconImage2 from "BaseIconImage" /* 5906 */;
+import AssetRegistry from "AssetRegistry" /* 17681 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

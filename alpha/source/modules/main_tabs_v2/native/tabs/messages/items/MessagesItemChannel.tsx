@@ -1,21 +1,21 @@
-// Module ID: 18183
-// Function ID: 18184
+// Module ID: 18197
+// Function ID: 18198
 // Name: MessagesItemChannel
-// Dependencies: [32, 19, 5035, 21, 5746, 575, 18184, 504, 18193, 7570, 13832, 2]
+// Dependencies: [32, 19, 5038, 21, 5749, 575, 18198, 504, 18207, 7573, 13842, 2]
 // Exports: getMessagesItemChannelSizes
 
-// Module 18183 (MessagesItemChannel)
+// Module 18197 (MessagesItemChannel)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5746 */;
-import defaultMVCPConfig from "defaultMVCPConfig" /* 7570 */;
-import LegendList from "LegendList" /* 13832 */;
-import MessagesItemChannelBase from "MessagesItemChannelBase" /* 18184 */;
-import MessagesItemPlaceholderDefault from "MessagesItemPlaceholder" /* 18193 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5749 */;
+import defaultMVCPConfig from "defaultMVCPConfig" /* 7573 */;
+import LegendList from "LegendList" /* 13842 */;
+import MessagesItemChannelBase from "MessagesItemChannelBase" /* 18198 */;
+import MessagesItemPlaceholderDefault from "MessagesItemPlaceholder" /* 18207 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
 import size from "module_2" /* 2 */;
 
 const MessagesItemChannelBaseDefault = MessagesItemChannelBase;

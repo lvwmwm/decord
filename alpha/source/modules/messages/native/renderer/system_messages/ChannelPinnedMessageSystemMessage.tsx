@@ -1,18 +1,18 @@
-// Module ID: 8428
-// Function ID: 8429
+// Module ID: 8435
+// Function ID: 8436
 // Name: ChannelPinnedMessageSystemMessage
-// Dependencies: [8403, 8405, 1113, 8407, 8410, 2]
+// Dependencies: [8410, 8412, 1113, 8414, 8417, 2]
 // Exports: createChannelPinnedMessageSystemMessage
 
-// Module 8428 (ChannelPinnedMessageSystemMessage)
+// Module 8435 (ChannelPinnedMessageSystemMessage)
 import intl5 from "intl" /* 1113 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8403 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8405 */;
-import MessageAccessibilityActions from "MessageAccessibilityActions" /* 8410 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8410 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8412 */;
+import MessageAccessibilityActions from "MessageAccessibilityActions" /* 8417 */;
 import size from "module_2" /* 2 */;
 
 let tmp4;
-const createCommonMessageDefault = tmp4(8407);
+const createCommonMessageDefault = tmp4(8414);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/ChannelPinnedMessageSystemMessage.tsx");
 
 export function createChannelPinnedMessageSystemMessage(message) {

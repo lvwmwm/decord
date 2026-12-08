@@ -1,17 +1,17 @@
-// Module ID: 11037
-// Function ID: 11038
+// Module ID: 11047
+// Function ID: 11048
 // Name: PremiumUpsellGradientBackground
-// Dependencies: [19, 17, 5989, 21, 5186, 5735, 1091, 2]
+// Dependencies: [19, 17, 5992, 21, 5189, 5738, 1091, 2]
 // Exports: PremiumUpsellGradientBackground
 
-// Module 11037 (PremiumUpsellGradientBackground)
+// Module 11047 (PremiumUpsellGradientBackground)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import LinearGradientDefault from "LinearGradient" /* 5735 */;
-import ColorConstants from "ColorConstants" /* 5989 */;
+import LinearGradientDefault from "LinearGradient" /* 5738 */;
+import ColorConstants from "ColorConstants" /* 5992 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

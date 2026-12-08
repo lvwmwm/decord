@@ -1,21 +1,21 @@
-// Module ID: 19687
-// Function ID: 19688
+// Module ID: 19700
+// Function ID: 19701
 // Name: RestrictedMessagePreviewHeader
-// Dependencies: [19, 17, 13355, 21, 5186, 575, 7610, 5242, 5759, 7643, 5898, 5617, 13525, 2124, 8829, 8936, 5755, 6809, 1113, 1188, 5708, 19670, 6651, 19688, 2]
+// Dependencies: [19, 17, 13365, 21, 5189, 575, 7613, 5245, 5762, 7647, 5901, 5620, 13535, 2124, 8837, 8944, 5758, 6812, 1113, 1188, 5711, 19683, 6654, 19701, 2]
 // Exports: default
 
-// Module 19687 (RestrictedMessagePreviewHeader)
+// Module 19700 (RestrictedMessagePreviewHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5759 */;
-import ToastUtils from "ToastUtils" /* 5898 */;
-import ClipboardUtils from "ClipboardUtils" /* 7643 */;
-import MessageRequestConstants from "MessageRequestConstants" /* 13355 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5762 */;
+import ToastUtils from "ToastUtils" /* 5901 */;
+import ClipboardUtils from "ClipboardUtils" /* 7647 */;
+import MessageRequestConstants from "MessageRequestConstants" /* 13365 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -80,7 +80,7 @@ export default function RestrictedMessagePreviewHeader(channel) {
         obj4.popWithKey(closure_1_5);
       }
     };
-    obj.openLazy(asyncRequire(13525, dependencyMap.paths), "MutualGuildsActionSheet", obj2);
+    obj.openLazy(asyncRequire(13535, dependencyMap.paths), "MutualGuildsActionSheet", obj2);
   }, items2);
   let obj4 = { accessibilityRole: "button", accessibilityLabel: intl.string(channel(analyticsLocations[18]).t.iXAna6), onPress: callback, children: closure_6(Avatar, obj5) };
   const PressableOpacity = channel(analyticsLocations[17]).PressableOpacity;

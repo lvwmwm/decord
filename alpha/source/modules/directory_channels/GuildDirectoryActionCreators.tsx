@@ -1,24 +1,25 @@
-// Module ID: 13189
-// Function ID: 13190
+// Module ID: 13199
+// Function ID: 13200
 // Name: GuildDirectoryActionCreators
-// Dependencies: [5, 13176, 13178, 1071, 551, 572, 1287, 5860, 1266, 2]
+// Dependencies: [5, 13186, 13188, 1071, 551, 572, 1287, 5863, 1266, 2]
 // Exports: addDirectoryGuildEntry, clearDirectorySearch, fetchGuildEntriesForIds, removeDirectoryGuildEntry, selectDirectoryCategory, updateDirectoryEntry
 
-// Module 13189 (GuildDirectoryActionCreators)
+// Module 13199 (GuildDirectoryActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5860 */;
-import GuildDirectoryConstants from "GuildDirectoryConstants" /* 13178 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5863 */;
+import GuildDirectoryConstants from "GuildDirectoryConstants" /* 13188 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildDirectorySearchStore from "GuildDirectorySearchStore" /* 13176 */;
+import GuildDirectorySearchStore from "GuildDirectorySearchStore" /* 13186 */;
 import debounce_mod from "debounce" /* 551 */;
 import size from "module_2" /* 2 */;
 
 let body, closure_2;
 
 let obj = function _addDirectoryGuildEntry() {
+  let constants;
   obj = _asyncToGenerator(async (arg0, guild_id, description) => {
     let closure_5;
     let closure_0 = arg0;
@@ -56,6 +57,7 @@ let obj = function _addDirectoryGuildEntry() {
   return obj(...arguments);
 };
 obj = function _updateDirectoryEntry() {
+  let constants;
   obj = _asyncToGenerator(async (channelId, arg1, description) => {
     let closure_5;
     let closure_1 = arg1;

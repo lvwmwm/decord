@@ -1,14 +1,14 @@
-// Module ID: 20797
-// Function ID: 20798
+// Module ID: 20810
+// Function ID: 20811
 // Name: VoicePanelManager
-// Dependencies: [5035, 5396, 7941, 11550, 7563, 2]
+// Dependencies: [5038, 5399, 7945, 11559, 7566, 2]
 
-// Module 20797 (VoicePanelManager)
-import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 11550 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
-import VoicePanelStore from "VoicePanelStore" /* 7941 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
+// Module 20810 (VoicePanelManager)
+import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 11559 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5399 */;
+import VoicePanelStore from "VoicePanelStore" /* 7945 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
 import size from "module_2" /* 2 */;
 
 class VoicePanelManager extends AutomaticLifecycleManager {

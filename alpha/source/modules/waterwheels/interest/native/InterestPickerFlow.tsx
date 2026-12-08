@@ -1,14 +1,14 @@
-// Module ID: 20278
-// Function ID: 20279
+// Module ID: 20291
+// Function ID: 20292
 // Name: InterestPickerFlow
-// Dependencies: [32, 19, 1071, 21, 20274, 20279, 18476, 18473, 1258, 20281, 18478, 1113, 2682, 2]
+// Dependencies: [32, 19, 1071, 21, 20287, 20292, 18489, 18486, 1258, 20294, 18491, 1113, 2684, 2]
 // Exports: default
 
-// Module 20278 (InterestPickerFlow)
+// Module 20291 (InterestPickerFlow)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import InterestPickerCatalogs from "InterestPickerCatalogs" /* 18473 */;
+import InterestPickerCatalogs from "InterestPickerCatalogs" /* 18486 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -112,8 +112,11 @@ export default function InterestPickerFlow(onComplete) {
           const merged = Object.assign(memo);
           return track(WATERWHEELS_INTEREST_PICKER_TILE_TOGGLE, obj);
         },
-      onSearch(query_length, result_count) {
-          const obj = { query_length, result_count, no_results: 0 === result_count };
+      onSearch(arg0) {
+          let query;
+          let resultCount;
+          ({ query, resultCount } = arg0);
+          const obj = { query, query_length: query.length, result_count: resultCount, no_results: 0 === resultCount };
           const track = AnalyticsUtilsDefault.track;
           const WATERWHEELS_INTEREST_PICKER_SEARCH = AnalyticEvents.WATERWHEELS_INTEREST_PICKER_SEARCH;
           AnalyticsUtilsDefault;

@@ -1,30 +1,30 @@
-// Module ID: 19535
-// Function ID: 19536
+// Module ID: 19548
+// Function ID: 19549
 // Name: NewGroupDMScreen
-// Dependencies: [32, 5, 19, 17, 5035, 15612, 5396, 1389, 8952, 1071, 21, 5186, 575, 7953, 9053, 7955, 12181, 5617, 504, 12061, 12063, 12060, 1258, 5899, 1113, 19534, 9013, 12064, 5898, 9030, 10676, 7924, 10651, 1188, 10535, 19471, 2]
+// Dependencies: [32, 5, 19, 17, 5038, 15625, 5399, 1389, 8960, 1071, 21, 5189, 575, 7957, 9061, 7959, 12191, 5620, 504, 12071, 12073, 12070, 1258, 5902, 1113, 19547, 9021, 12074, 5901, 9038, 10686, 7928, 10661, 1188, 10545, 19484, 2]
 // Exports: default
 
-// Module 19535 (NewGroupDMScreen)
+// Module 19548 (NewGroupDMScreen)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ToastUtils from "ToastUtils" /* 5898 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7953 */;
-import UserRowConstants from "UserRowConstants" /* 8952 */;
-import HeaderShared from "HeaderShared" /* 9013 */;
-import openGroupDMNitroCapLimitSheetDefault from "openGroupDMNitroCapLimitSheet" /* 12064 */;
-import GroupDMRecipientLimitTitleDefault from "GroupDMRecipientLimitTitle" /* 19534 */;
+import ToastUtils from "ToastUtils" /* 5901 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7957 */;
+import UserRowConstants from "UserRowConstants" /* 8960 */;
+import HeaderShared from "HeaderShared" /* 9021 */;
+import openGroupDMNitroCapLimitSheetDefault from "openGroupDMNitroCapLimitSheet" /* 12074 */;
+import GroupDMRecipientLimitTitleDefault from "GroupDMRecipientLimitTitle" /* 19547 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import PrivateChannelRecipientsInviteStore from "PrivateChannelRecipientsInviteStore" /* 15612 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import PrivateChannelRecipientsInviteStore from "PrivateChannelRecipientsInviteStore" /* 15625 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5399 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -452,7 +452,7 @@ export default function NewGroupDMScreen(navigation) {
   let sum = new Set(items3).size + 1;
   let c17 = sum;
   set = new Set(items3);
-  const tmp23 = require("getGroupDMRecipientLimit")({ useNitroCapExperiment: true });
+  const tmp23 = require("getGroupDMRecipientLimit")();
   const maxMemberLimit = tmp23;
   closure_19 = tmp24;
   let obj5 = require("GroupDMNitroCapExperiment");

@@ -1,14 +1,14 @@
-// Module ID: 9832
-// Function ID: 9833
+// Module ID: 9838
+// Function ID: 9839
 // Name: MobileQuestVideoWatchCtaCopy
-// Dependencies: [6052, 9674, 1113, 9833, 2]
+// Dependencies: [6055, 9681, 1113, 9839, 2]
 // Exports: getBountyWatchCtaText, getVideoQuestWatchCtaAccessibilityLabel, getVideoQuestWatchCtaText
 
-// Module 9832 (MobileQuestVideoWatchCtaCopy)
+// Module 9838 (MobileQuestVideoWatchCtaCopy)
 import intl5 from "intl" /* 1113 */;
-import QuestConstants from "QuestConstants" /* 6052 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9674 */;
-import VQRemainingTimeTruncationExperimentDefault from "VQRemainingTimeTruncationExperiment" /* 9833 */;
+import QuestConstants from "QuestConstants" /* 6055 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9681 */;
+import VQRemainingTimeTruncationExperimentDefault from "VQRemainingTimeTruncationExperiment" /* 9839 */;
 import size from "module_2" /* 2 */;
 
 function formatWatchRemainingDurationShort(percentComplete, truncate) {

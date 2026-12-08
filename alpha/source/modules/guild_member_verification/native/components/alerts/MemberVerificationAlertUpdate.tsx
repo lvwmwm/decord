@@ -1,20 +1,20 @@
-// Module ID: 7403
-// Function ID: 7404
+// Module ID: 7406
+// Function ID: 7407
 // Name: MemberVerificationAlertUpdate
-// Dependencies: [19, 1071, 21, 5186, 5740, 1113, 5896, 5904, 7404, 5708, 2]
+// Dependencies: [19, 1071, 21, 5189, 5743, 1113, 5899, 5907, 7407, 5711, 2]
 // Exports: default
 
-// Module 7403 (MemberVerificationAlertUpdate)
+// Module 7406 (MemberVerificationAlertUpdate)
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import AlertDefault from "Alert" /* 5740 */;
-import LinkingDefault from "Linking" /* 5896 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7404 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import AlertDefault from "Alert" /* 5743 */;
+import LinkingDefault from "Linking" /* 5899 */;
+import FastImageDefault from "FastImage" /* 5907 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7407 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -25,6 +25,7 @@ let closure_6 = createStyles.createStyles({ headerImage: { marginLeft: "auto", m
 const result = size.fileFinishedImporting("modules/guild_member_verification/native/components/alerts/MemberVerificationAlertUpdate.tsx");
 
 export default function MemberVerificationAlertUpdate(onClose) {
+  let constants;
   let intl;
   let intl2;
   let intl3;

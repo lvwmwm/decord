@@ -1,19 +1,19 @@
-// Module ID: 9171
-// Function ID: 9172
+// Module ID: 9179
+// Function ID: 9180
 // Name: AddModerators
-// Dependencies: [32, 19, 17, 5057, 7948, 21, 5186, 575, 1505, 38, 9127, 6024, 2122, 1113, 6828, 7855, 5708, 8036, 9172, 5043, 2]
+// Dependencies: [32, 19, 17, 5060, 7952, 21, 5189, 575, 1505, 38, 9135, 6027, 2122, 1113, 6831, 7859, 5711, 8042, 9180, 5046, 2]
 // Exports: default
 
-// Module 9171 (AddModerators)
+// Module 9179 (AddModerators)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import HeaderActionButton from "HeaderActionButton" /* 7855 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7948 */;
+import HeaderActionButton from "HeaderActionButton" /* 7859 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7952 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5057 */;
+import GuildStore from "GuildStore" /* 5060 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let navigation, row;
@@ -59,6 +59,7 @@ export default function AddModerators(guildId) {
   let items = [tmp10[2], first1, merged, guildId];
   const tmp16 = tmp14[1];
   onPress = react.useCallback(() => {
+    let constants;
     let items;
     const values = Object.values(first1);
     const found = values.filter((row) => null != row.row.id);

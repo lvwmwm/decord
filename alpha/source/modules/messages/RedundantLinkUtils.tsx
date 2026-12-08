@@ -1,13 +1,13 @@
-// Module ID: 8520
-// Function ID: 8521
+// Module ID: 8527
+// Function ID: 8528
 // Name: RedundantLinkUtils
-// Dependencies: [6500, 6499, 5805, 2]
+// Dependencies: [6503, 6502, 5808, 8528, 2]
 // Exports: hasOnlySimpleEmbed, isRedundantLink, isSingleLinkContent, readContentLinks
 
-// Module 8520 (RedundantLinkUtils)
-import findCodedLinks from "findCodedLinks" /* 5805 */;
-import EmbedUtils from "EmbedUtils" /* 6499 */;
-import EmbedConstants from "EmbedConstants" /* 6500 */;
+// Module 8527 (RedundantLinkUtils)
+import findCodedLinks from "findCodedLinks" /* 5808 */;
+import EmbedUtils from "EmbedUtils" /* 6502 */;
+import EmbedConstants from "EmbedConstants" /* 6503 */;
 import size from "module_2" /* 2 */;
 
 const SIMPLE_EMBED_TYPES = EmbedConstants.SIMPLE_EMBED_TYPES;
@@ -57,11 +57,19 @@ export function isRedundantLink(target, arg1) {
   }
   let tmp5 = !tmp;
   if (tmp) {
-    if (stripGameServerShareLinks) {
+    if (onlyLinkContent) {
       const obj2 = findCodedLinks;
-      stripGameServerShareLinks = null != obj2.parseGameServerShareCode(target);
+      const tmp6 = require;
+      if (null != obj2.parseGameOrganizationInviteCode(target)) {
+        const tmp6Result = tmp6(8528);
+        stripGameServerShareLinks = tmp6Result.getLinkedGameOrgInvitesEnabled("redundant_link");
+      }
+      tmp5 = stripGameServerShareLinks;
     }
-    tmp5 = stripGameServerShareLinks;
+    if (stripGameServerShareLinks) {
+      const obj3 = findCodedLinks;
+      stripGameServerShareLinks = null != obj3.parseGameServerShareCode(target);
+    }
   }
   return tmp5;
 }

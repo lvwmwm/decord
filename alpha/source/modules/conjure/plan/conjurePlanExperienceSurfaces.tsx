@@ -1,14 +1,14 @@
-// Module ID: 19219
-// Function ID: 19220
+// Module ID: 19232
+// Function ID: 19233
 // Name: conjurePlanExperienceSurfaces
-// Dependencies: [1113, 4338, 5371, 18908, 19220, 2]
+// Dependencies: [1113, 4340, 5374, 18921, 19233, 2]
 // Exports: conjurePlanDesignExperienceId, conjurePlanExperiencePlacement
 
-// Module 19219 (conjurePlanExperienceSurfaces)
+// Module 19232 (conjurePlanExperienceSurfaces)
 import intl2 from "intl" /* 1113 */;
-import _modDef4338 from "module_4338" /* 4338 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5371 */;
-import conjurePlanDesign from "conjurePlanDesign" /* 19220 */;
+import _modDef4340 from "module_4340" /* 4340 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5374 */;
+import conjurePlanDesign from "conjurePlanDesign" /* 19233 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/conjure/plan/conjurePlanExperienceSurfaces.tsx");
@@ -20,7 +20,7 @@ export function conjurePlanExperiencePlacement(proposal, experience) {
     return null;
   } else {
     const intl = intl2.intl;
-    let closure_0 = intl.string(_modDef4338["6/3tGY"]);
+    let closure_0 = intl.string(_modDef4340["6/3tGY"]);
     let items = [];
     const surfaces3 = experience.surfaces;
     const tmp6 = importDefault;
@@ -53,7 +53,7 @@ export function conjurePlanExperiencePlacement(proposal, experience) {
       if (app_channel_names.length > 0) {
         app_channels = app_channel_names.map((name) => ({ name }));
       } else {
-        let obj = { name: tmp6(18908)(experience.name) };
+        let obj = { name: tmp6(18921)(experience.name) };
         app_channels = [obj];
       }
     }

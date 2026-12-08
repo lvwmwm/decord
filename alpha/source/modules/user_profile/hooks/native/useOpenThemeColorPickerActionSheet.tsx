@@ -1,11 +1,11 @@
-// Module ID: 16521
-// Function ID: 16522
+// Module ID: 16534
+// Function ID: 16535
 // Name: useOpenThemeColorPickerActionSheet
-// Dependencies: [19, 12384, 2]
+// Dependencies: [19, 12394, 2]
 // Exports: default
 
-// Module 16521 (useOpenThemeColorPickerActionSheet)
-import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12384 */;
+// Module 16534 (useOpenThemeColorPickerActionSheet)
+import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12394 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

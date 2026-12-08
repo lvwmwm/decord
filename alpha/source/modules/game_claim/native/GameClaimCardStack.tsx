@@ -1,18 +1,18 @@
-// Module ID: 18338
-// Function ID: 18339
+// Module ID: 18352
+// Function ID: 18353
 // Name: GameClaimCardStack
-// Dependencies: [19, 17, 21, 575, 671, 5186, 5904, 9496, 2]
+// Dependencies: [19, 17, 21, 575, 671, 5189, 5907, 9504, 2]
 // Exports: default
 
-// Module 18338 (GameClaimCardStack)
+// Module 18352 (GameClaimCardStack)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import PlusSmallIcon from "PlusSmallIcon" /* 9496 */;
+import FastImageDefault from "FastImage" /* 5907 */;
+import PlusSmallIcon from "PlusSmallIcon" /* 9504 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import module_671_mod from "module_671" /* 671 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;

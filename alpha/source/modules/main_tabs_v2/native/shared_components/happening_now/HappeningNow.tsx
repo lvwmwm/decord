@@ -1,33 +1,33 @@
-// Module ID: 18213
-// Function ID: 18214
+// Module ID: 18227
+// Function ID: 18228
 // Name: HappeningNow
-// Dependencies: [32, 19, 17, 17339, 1071, 21, 7387, 5186, 575, 6967, 7288, 18214, 1258, 5717, 1506, 18215, 7610, 7637, 18222, 18223, 1658, 11589, 12, 7570, 1113, 18224, 18225, 18242, 18243, 18244, 18228, 18241, 18245, 18240, 18227, 1257, 2]
+// Dependencies: [32, 19, 17, 17353, 1071, 21, 7390, 5189, 575, 6970, 7291, 18228, 1258, 5720, 1506, 18229, 7613, 7640, 18236, 18237, 1658, 11598, 12, 7573, 1113, 18238, 18239, 18256, 18257, 18258, 18242, 18255, 18259, 18254, 18241, 1257, 2]
 
-// Module 18213 (HappeningNow)
+// Module 18227 (HappeningNow)
 import _mod12 from "module_12" /* 12 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6967 */;
-import updateSharedValueIfChanged from "updateSharedValueIfChanged" /* 11589 */;
-import happeningNowRankingUtils from "happeningNowRankingUtils" /* 18222 */;
-import HappeningNowCardPlaceholder from "HappeningNowCardPlaceholder" /* 18224 */;
-import HappeningNowCardLiveStageDefault from "HappeningNowCardLiveStage" /* 18225 */;
-import HappeningNowCardUnifiedVCDefault from "HappeningNowCardUnifiedVC" /* 18227 */;
-import HappeningNowCardActivityDefault from "HappeningNowCardActivity" /* 18228 */;
-import HappeningNowCardEmbeddedActivityDefault from "HappeningNowCardEmbeddedActivity" /* 18240 */;
-import HappeningNowCardVoiceDefault from "HappeningNowCardVoice" /* 18241 */;
-import HappeningNowCardEventDefault from "HappeningNowCardEvent" /* 18242 */;
-import HappeningNowCardActiveChannelDefault from "HappeningNowCardActiveChannel" /* 18243 */;
-import HappeningNowCardUserDefault from "HappeningNowCardUser" /* 18244 */;
-import HappeningNowActions from "HappeningNowActions" /* 18245 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6970 */;
+import updateSharedValueIfChanged from "updateSharedValueIfChanged" /* 11598 */;
+import happeningNowRankingUtils from "happeningNowRankingUtils" /* 18236 */;
+import HappeningNowCardPlaceholder from "HappeningNowCardPlaceholder" /* 18238 */;
+import HappeningNowCardLiveStageDefault from "HappeningNowCardLiveStage" /* 18239 */;
+import HappeningNowCardUnifiedVCDefault from "HappeningNowCardUnifiedVC" /* 18241 */;
+import HappeningNowCardActivityDefault from "HappeningNowCardActivity" /* 18242 */;
+import HappeningNowCardEmbeddedActivityDefault from "HappeningNowCardEmbeddedActivity" /* 18254 */;
+import HappeningNowCardVoiceDefault from "HappeningNowCardVoice" /* 18255 */;
+import HappeningNowCardEventDefault from "HappeningNowCardEvent" /* 18256 */;
+import HappeningNowCardActiveChannelDefault from "HappeningNowCardActiveChannel" /* 18257 */;
+import HappeningNowCardUserDefault from "HappeningNowCardUser" /* 18258 */;
+import HappeningNowActions from "HappeningNowActions" /* 18259 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 17339 */;
-import ReanimatedHelperTypes from "ReanimatedHelperTypes" /* 7387 */;
-import createStyles from "createStyles" /* 5186 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 17353 */;
+import ReanimatedHelperTypes from "ReanimatedHelperTypes" /* 7390 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let viewableItems;
@@ -260,9 +260,10 @@ const gesture = NativeResult.disallowInterruption(true);
 const maintainVisibleContentPosition = { disabled: true };
 HappeningNowScrollView.displayName = "HappeningNowScrollView";
 const memoResult = react.memo(function HappeningNow(listRef) {
+  let constants;
   let intl;
   let loading;
-  let obj5;
+  let obj6;
   let tmp21;
   let tmp31Result;
   listRef = listRef.listRef;
@@ -277,16 +278,16 @@ const memoResult = react.memo(function HappeningNow(listRef) {
   let tmp3 = data;
   let obj = listRef(data[14]);
   const isFocused1 = obj.useIsFocused();
-  const tmp7 = _slicedToArray(isFocused1(data[15])(cards, { withoutUserCards: "JSON", guildId: "t", showMultipleActivitiesPerChannel: "hotwheels_gaming_activity", isFocused: isFocused1 }), 2);
+  let obj2 = { withoutUserCards: "JSON", guildId: "t", showMultipleActivitiesPerChannel: "private", isFocused: isFocused1 };
+  const tmp7 = _slicedToArray(isFocused1(data[15])(cards, obj2), 2);
   data = tmp7[0];
   const tmp6 = _slicedToArray;
-  let obj2 = ref;
   const tmp9 = isFocused1(data[16]);
   const analyticsLocations = tmp9(isFocused1(data[17]).ACTIVITIES_HAPPENING_NOW).analyticsLocations;
   ref = ref.useRef(0);
-  const obj3 = { data, isFocused: isFocused1, loading: tmp8 };
-  const isFocused = obj3.isFocused;
-  _slicedToArray = ref.useRef(obj3);
+  const obj4 = { data, isFocused: isFocused1, loading: tmp8 };
+  const isFocused = obj4.isFocused;
+  _slicedToArray = ref.useRef(obj4);
   const tmp11 = isFocused1(data[10])(() => {
     const obj = { context: "messages", num_cards: closure_3.current.data.length, max_viewed_card_index: Math.min(ref.current, closure_3.current.data.length), card_types: data.map((item) => closure_1_9[item.kind]) };
     data = closure_3.current.data;
@@ -296,7 +297,7 @@ const memoResult = react.memo(function HappeningNow(listRef) {
   });
   let closure_4 = tmp11;
   const effect = ref.useEffect(() => {
-    closure_3.current = obj3;
+    closure_3.current = obj4;
   });
   const items = [isFocused, tmp11];
   const effect1 = ref.useEffect(() => {
@@ -341,7 +342,7 @@ const memoResult = react.memo(function HappeningNow(listRef) {
     num = sharedValue * findIndexResult;
   }
   const items2 = [findIndexResult, num];
-  const callback = obj2.useCallback((arg0, arg1) => {
+  const callback = obj3.useCallback((arg0, arg1) => {
     let sum1;
     const sum = arg1 + arg0;
     if (sum < num) {
@@ -359,7 +360,7 @@ const memoResult = react.memo(function HappeningNow(listRef) {
     tmp21 = sharedValue;
   }
   const items3 = [data];
-  const memo = obj2.useMemo(() => {
+  const memo = obj3.useMemo(() => {
     const obj = happeningNowRankingUtils;
     const result = obj.filterHappeningNowCards(first);
     const obj2 = happeningNowRankingUtils;
@@ -368,20 +369,20 @@ const memoResult = react.memo(function HappeningNow(listRef) {
   const items4 = [tmp7[1]];
   const tmp2Result = tmp2(tmp3[19]);
   const happeningNowScrollSnapping = tmp2Result.useHappeningNowScrollSnapping(listRef);
-  const callback1 = obj2.useCallback((index) => {
+  const callback1 = obj3.useCallback((index) => {
     const obj = { index: index.index, loading, panelVariant: true };
     return renderCard(index.item, obj);
   }, items4);
   const tmp2Result2 = tmp2(tmp3[20]);
   sharedValue = tmp2Result2.useSharedValue([]);
   const items5 = [sharedValue];
-  callback2 = obj2.useCallback((viewableItems) => {
+  callback2 = obj3.useCallback((viewableItems) => {
     viewableItems = viewableItems.viewableItems;
     const obj = updateSharedValueIfChanged;
     const result = obj.updateSharedValueArrayIfChanged(sharedValue, viewableItems.map((item) => closure_1_18(item.item)));
   }, items5);
   const items6 = [callback2];
-  const memo1 = obj2.useMemo(() => {
+  const memo1 = obj3.useMemo(() => {
     const obj = _mod12;
     return obj.debounce(callback2, 130);
   }, items6);
@@ -393,17 +394,17 @@ const memoResult = react.memo(function HappeningNow(listRef) {
     return tmp30;
   }
   if (tmp7[1]) {
-    const obj4 = { style: tmp.loading, children: renderCard(data.length > 0 ? data[0] : { kind: "placeholder", index: 0 }, obj5) };
-    obj5 = { index: 0, loading: tmp7[1], fullwidth: true, panelVariant: true };
-    tmp31Result = tmp31(num, obj4);
+    const obj5 = { style: tmp.loading, children: renderCard(data.length > 0 ? data[0] : { kind: "placeholder", index: 0 }, obj6) };
+    obj6 = { index: 0, loading: tmp7[1], fullwidth: true, panelVariant: true };
+    tmp31Result = tmp31(num, obj5);
   } else {
     const Provider = context.Provider;
-    const obj6 = { value: sharedValue, children: null };
+    const obj7 = { value: sharedValue, children: null };
     const AnalyticsLocationProvider = tmp2(tmp3[16]).AnalyticsLocationProvider;
     ({ ref: listRef, horizontal: true, renderScrollComponent: HappeningNowScrollView, decelerationRate: "fast", onScroll: first1, maintainVisibleContentPosition, snapToInterval: tmp21, snapToOffsets: happeningNowScrollSnapping, showsHorizontalScrollIndicator: false, accessibilityLabel: intl.string(tmp2(tmp3[24]).t["1+boPi"]), contentContainerStyle: tmp.containerInner, data: memo, renderItem: callback1, onViewableItemsChanged: memo1, keyExtractor, getItemType });
     const FlashList = tmp2(tmp3[23]).FlashList;
     intl = tmp2(tmp3[24]).intl;
-    tmp31Result = tmp31(Provider, obj6);
+    tmp31Result = tmp31(Provider, obj7);
   }
   tmp30 = tmp31Result;
 });

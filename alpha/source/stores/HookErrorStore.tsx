@@ -1,9 +1,9 @@
-// Module ID: 5882
-// Function ID: 5883
+// Module ID: 5885
+// Function ID: 5886
 // Name: HookErrorStore
 // Dependencies: [1071, 504, 572, 2]
 
-// Module 5882 (HookErrorStore)
+// Module 5885 (HookErrorStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;

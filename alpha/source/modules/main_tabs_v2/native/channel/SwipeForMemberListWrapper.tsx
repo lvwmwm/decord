@@ -1,26 +1,26 @@
-// Module ID: 19376
-// Function ID: 19377
+// Module ID: 19389
+// Function ID: 19390
 // Name: SwipeForMemberListWrapper
-// Dependencies: [32, 19, 17, 9033, 9014, 1071, 21, 3, 5186, 575, 5567, 11611, 5365, 1658, 5717, 5996, 7351, 5773, 11797, 1108, 18151, 8846, 18162, 14481, 5363, 5362, 5702, 1506, 18834, 13334, 18155, 18160, 18157, 6967, 19377, 12866, 18827, 10545, 7604, 19378, 13731, 2]
+// Dependencies: [32, 19, 17, 9041, 9022, 1071, 21, 3, 5189, 575, 5570, 11620, 5368, 1658, 5720, 5999, 7354, 5776, 11806, 1108, 18165, 8854, 18176, 14489, 5366, 5365, 5705, 1506, 18847, 13344, 18169, 18174, 18171, 6970, 19390, 12876, 18840, 10555, 7607, 19391, 13741, 2]
 // Exports: default
 
-// Module 19376 (SwipeForMemberListWrapper)
+// Module 19389 (SwipeForMemberListWrapper)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5362 */;
-import RootNavigationRef from "RootNavigationRef" /* 5363 */;
-import useChatLayout from "useChatLayout" /* 5365 */;
-import ChatInputUtils from "ChatInputUtils" /* 5773 */;
-import react_native from "react-native" /* 9014 */;
-import getJankSurfaceName from "getJankSurfaceName" /* 18162 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5365 */;
+import RootNavigationRef from "RootNavigationRef" /* 5366 */;
+import useChatLayout from "useChatLayout" /* 5368 */;
+import ChatInputUtils from "ChatInputUtils" /* 5776 */;
+import react_native from "react-native" /* 9022 */;
+import getJankSurfaceName from "getJankSurfaceName" /* 18176 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
-import ChannelDetailsStore from "ChannelDetailsStore" /* 9033 */;
+import ChannelDetailsStore from "ChannelDetailsStore" /* 9041 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let navigation;

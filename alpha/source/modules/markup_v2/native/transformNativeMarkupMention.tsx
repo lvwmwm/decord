@@ -1,15 +1,15 @@
-// Module ID: 8529
-// Function ID: 8530
+// Module ID: 8537
+// Function ID: 8538
 // Name: transformNativeMarkupMention
-// Dependencies: [6697, 6672, 5742, 6680, 8530, 2]
+// Dependencies: [6700, 6675, 5745, 6683, 8538, 2]
 // Exports: applyChannelMentionIcons, transformNativeMention
 
-// Module 8529 (transformNativeMarkupMention)
-import MarkupTypes from "MarkupTypes" /* 5742 */;
-import MarkupRules from "MarkupRules" /* 6672 */;
-import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 6680 */;
-import PlatformMarkupRules from "PlatformMarkupRules" /* 6697 */;
-import StaticMentionRoutes from "StaticMentionRoutes" /* 8530 */;
+// Module 8537 (transformNativeMarkupMention)
+import MarkupTypes from "MarkupTypes" /* 5745 */;
+import MarkupRules from "MarkupRules" /* 6675 */;
+import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 6683 */;
+import PlatformMarkupRules from "PlatformMarkupRules" /* 6700 */;
+import StaticMentionRoutes from "StaticMentionRoutes" /* 8538 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/markup_v2/native/transformNativeMarkupMention.tsx");
@@ -37,7 +37,7 @@ export function transformNativeMention(value, allowGameMentions) {
     return hydrateUserMention(obj5, allowGameMentions);
   } else if ("everyone" === type) {
     const obj15 = MarkupRules;
-    return obj15.hydrateUserMention({ fullMatch: "@everyone", id: "backgroundColor", everyoneOrHere: "<string:3493920769>" }, allowGameMentions);
+    return obj15.hydrateUserMention({ fullMatch: "@everyone", id: "backgroundColor", everyoneOrHere: "t" }, allowGameMentions);
   } else if ("here" === type) {
     const obj14 = MarkupRules;
     return obj14.hydrateUserMention({ fullMatch: "@here", id: "backgroundColor", everyoneOrHere: "t" }, allowGameMentions);

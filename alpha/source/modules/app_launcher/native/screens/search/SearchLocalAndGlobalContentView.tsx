@@ -1,27 +1,27 @@
-// Module ID: 12989
-// Function ID: 12990
+// Module ID: 12999
+// Function ID: 13000
 // Name: SearchLocalAndGlobalContentView
-// Dependencies: [32, 19, 17, 9896, 12945, 1504, 21, 5186, 575, 12926, 12931, 12990, 12119, 1113, 6800, 12148, 12929, 1633, 7363, 12176, 12944, 8246, 8244, 12991, 12992, 5195, 12975, 12967, 12987, 5708, 12993, 9092, 12994, 2]
+// Dependencies: [32, 19, 17, 9902, 12955, 1504, 21, 5189, 575, 12936, 12941, 13000, 12129, 1113, 6803, 12158, 12939, 1633, 7366, 12186, 12954, 8253, 8251, 13001, 13002, 5198, 12985, 12977, 12997, 5711, 13003, 9100, 13004, 2]
 // Exports: SearchLocalAndGlobalContentView
 
-// Module 12989 (SearchLocalAndGlobalContentView)
+// Module 12999 (SearchLocalAndGlobalContentView)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5195 */;
-import TableRow2 from "TableRow" /* 6800 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8244 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8246 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9896 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 12119 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 12926 */;
-import react2 from "react" /* 12929 */;
-import ApplicationDirectorySearchStore from "ApplicationDirectorySearchStore" /* 12945 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5198 */;
+import TableRow2 from "TableRow" /* 6803 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8251 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8253 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9902 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 12129 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 12936 */;
+import react2 from "react" /* 12939 */;
+import ApplicationDirectorySearchStore from "ApplicationDirectorySearchStore" /* 12955 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1504 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size_mod from "module_2" /* 2 */;
 
 let nativeEvent, navigation, set;
@@ -69,15 +69,15 @@ function CommandRow(arg0) {
   let onPressSend;
   let tmp = hasOptions;
   ({ context, onPress, isFirstRow, isLastRow, beforeExecuteCommand, onExecuteCommand } = arg0);
-  obj = hasOptions(12926);
+  obj = hasOptions(12936);
   const appLauncherIconSource = obj.getAppLauncherIconSource(application);
   let tmp4 = null != appLauncherIconSource;
   if (tmp4) {
     const obj2 = { iconSource: appLauncherIconSource };
-    tmp4 = closure_10(onPressSend(12931), obj2);
+    tmp4 = closure_10(onPressSend(12941), obj2);
   }
-  const tmpResult = tmp(12990);
-  const obj3 = { command, context, beforeExecuteCommand, onExecuteCommand, sectionName: tmp(12119).AppLauncherSectionName.SEARCH };
+  const tmpResult = tmp(13000);
+  const obj3 = { command, context, beforeExecuteCommand, onExecuteCommand, sectionName: tmp(12129).AppLauncherSectionName.SEARCH };
   const commandRowSend = tmpResult.useCommandRowSend(obj3);
   hasOptions = commandRowSend.hasOptions;
   onPressSend = commandRowSend.onPressSend;
@@ -100,9 +100,9 @@ function CommandRow(arg0) {
       onPressSend();
     }
   }, items1);
-  const obj4 = { icon: tmp4, label: command.displayName, subLabel: tmpResult2.getSectionName(application), subLabelLineClamp: 1, start: isFirstRow, end: isLastRow, onPress, accessibilityActions: memo, onAccessibilityAction: callback, trailing: closure_10(onPressSend(12990), { hasOptions, sending, onPressSend }) };
-  const TableRow = tmp(6800).TableRow;
-  tmpResult2 = tmp(12148);
+  const obj4 = { icon: tmp4, label: command.displayName, subLabel: tmpResult2.getSectionName(application), subLabelLineClamp: 1, start: isFirstRow, end: isLastRow, onPress, accessibilityActions: memo, onAccessibilityAction: callback, trailing: closure_10(onPressSend(13000), { hasOptions, sending, onPressSend }) };
+  const TableRow = tmp(6803).TableRow;
+  tmpResult2 = tmp(12158);
   return closure_10(TableRow, obj4);
 }
 function PlaceholderCommandRow(isFirstRow) {
@@ -336,6 +336,7 @@ export function SearchLocalAndGlobalContentView(context) {
   const tmp10Result5 = context(tmp3[23]);
   const handleViewableItemsChanged = tmp10Result5.useTrackSearchItems(callback3, memo1, query).handleViewableItemsChanged;
   memo1 = obj.useMemo(function() {
+    let constants;
     let items1;
     const mapped = applicationResults.map((application) => ({ type: constants.LOCAL_APPLICATION, application }));
     const self = this;

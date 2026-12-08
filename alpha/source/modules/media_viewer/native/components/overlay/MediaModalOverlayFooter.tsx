@@ -1,21 +1,21 @@
-// Module ID: 14674
-// Function ID: 14675
+// Module ID: 14683
+// Function ID: 14684
 // Name: MediaModalOverlayFooter
-// Dependencies: [32, 19, 17, 21, 5186, 575, 1658, 11820, 5734, 1188, 14675, 6967, 1711, 7568, 7601, 14676, 14666, 2]
+// Dependencies: [32, 19, 17, 21, 5189, 575, 1658, 11829, 5737, 1188, 14684, 6970, 1711, 7571, 7604, 14685, 14675, 2]
 // Exports: MediaModalOverlayFooter
 
-// Module 14674 (MediaModalOverlayFooter)
+// Module 14683 (MediaModalOverlayFooter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import _mod1711 from "module_1711" /* 1711 */;
-import timing_timing from "timing/timing" /* 5734 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6967 */;
-import useMessagePreviewHeight from "useMessagePreviewHeight" /* 11820 */;
+import timing_timing from "timing/timing" /* 5737 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6970 */;
+import useMessagePreviewHeight from "useMessagePreviewHeight" /* 11829 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let closure_0, closure_1, closure_2, flag, flag2, flag3, num3, obj1, result2, result3, set, str, str2, tmp23, tmp39, translationY;

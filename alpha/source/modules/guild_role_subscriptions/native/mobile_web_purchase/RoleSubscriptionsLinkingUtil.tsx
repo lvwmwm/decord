@@ -1,10 +1,10 @@
-// Module ID: 13682
-// Function ID: 13683
+// Module ID: 13692
+// Function ID: 13693
 // Name: RoleSubscriptionsLinkingUtil
-// Dependencies: [5, 1071, 5042, 9537, 2124, 3, 9541, 2]
+// Dependencies: [5, 1071, 5045, 9545, 2124, 3, 9549, 2]
 
-// Module 13682 (RoleSubscriptionsLinkingUtil)
-import ChannelConstants from "ChannelConstants" /* 5042 */;
+// Module 13692 (RoleSubscriptionsLinkingUtil)
+import ChannelConstants from "ChannelConstants" /* 5045 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -18,6 +18,7 @@ function performRoleSubscriptionUpsellRedirect() {
   return obj(...arguments);
 }
 let obj = function _performRoleSubscriptionUpsellRedirect() {
+  let constants;
   let paths;
   obj = _asyncToGenerator(async function(arg0, value) {
     let closure_0 = arg0;
@@ -111,6 +112,7 @@ let obj = function _performRoleSubscriptionUpsellRedirect() {
   return obj(...arguments);
 };
 obj = function _performRoleSubscriptionTeamCreationRedirect() {
+  let constants;
   obj = _asyncToGenerator(async (arg0, value) => {
     if (c0 === 2) {
       c0 = 3;

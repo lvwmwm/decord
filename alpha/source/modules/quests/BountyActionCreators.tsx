@@ -1,24 +1,24 @@
-// Module ID: 14488
-// Function ID: 14489
+// Module ID: 14496
+// Function ID: 14497
 // Name: BountyActionCreators
-// Dependencies: [5, 9660, 5533, 9661, 9626, 6052, 1071, 1088, 3, 572, 6059, 9774, 9643, 5862, 6018, 9669, 1287, 6055, 9772, 9773, 9671, 9768, 2]
+// Dependencies: [5, 9668, 5536, 9669, 9634, 6055, 1071, 1088, 3, 572, 6062, 9780, 9651, 5865, 6021, 9676, 1287, 6058, 9778, 9779, 9678, 9775, 2]
 // Exports: claimBountyReward, dismissAdContent, fetchBountyPreview, fetchQuestBarCreativePreview, fetchQuestHomeBounties, resetCreativePreviewDeliveryState, resetPreviewDeliveryStateLookback, setBountyVideoProgress
 
-// Module 14488 (BountyActionCreators)
+// Module 14496 (BountyActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6018 */;
-import SessionAdGenerator from "SessionAdGenerator" /* 9669 */;
-import QuestDataUtils from "QuestDataUtils" /* 9671 */;
+import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6021 */;
+import SessionAdGenerator from "SessionAdGenerator" /* 9676 */;
+import QuestDataUtils from "QuestDataUtils" /* 9678 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 9660 */;
-import NetworkStore from "NetworkStore" /* 5533 */;
-import BountyStore from "BountyStore" /* 9661 */;
-import QuestStore from "QuestStore" /* 9626 */;
-import QuestConstants from "QuestConstants" /* 6052 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 9668 */;
+import NetworkStore from "NetworkStore" /* 5536 */;
+import BountyStore from "BountyStore" /* 9669 */;
+import QuestStore from "QuestStore" /* 9634 */;
+import QuestConstants from "QuestConstants" /* 6055 */;
 import size from "module_2" /* 2 */;
 
 let bounties, closure_6, content_id, creative, creative_type, error, fetchedAt, fetchingAdToDeliverByPlacement, length, map, uuid2;
@@ -946,6 +946,7 @@ obj = function _resetCreativePreviewDeliveryState() {
   return obj(...arguments);
 };
 obj = function _resetPreviewDeliveryStateLookback() {
+  let constants;
   obj = _asyncToGenerator(async (lookback_minutes) => {
     let c2 = 0;
     let c3 = 0;

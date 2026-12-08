@@ -1,16 +1,17 @@
-// Module ID: 17749
-// Function ID: 17750
+// Module ID: 17763
+// Function ID: 17764
 // Name: CaptchaTestActionCreators
 // Dependencies: [5, 1071, 1287, 2]
 // Exports: testCaptcha
 
-// Module 17749 (CaptchaTestActionCreators)
+// Module 17763 (CaptchaTestActionCreators)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
 let obj = function _testCaptcha() {
+  let constants;
   obj = _asyncToGenerator(async (decider, options) => {
     let c3 = 0;
     let c2 = 0;

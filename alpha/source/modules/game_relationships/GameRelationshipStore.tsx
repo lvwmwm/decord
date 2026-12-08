@@ -1,19 +1,19 @@
-// Module ID: 9746
-// Function ID: 9747
+// Module ID: 9753
+// Function ID: 9754
 // Name: GameRelationshipStore
-// Dependencies: [5128, 1071, 5113, 504, 572, 2]
+// Dependencies: [5131, 1071, 5116, 504, 572, 2]
 
-// Module 9746 (GameRelationshipStore)
+// Module 9753 (GameRelationshipStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import SecondaryIndexMap from "SecondaryIndexMap" /* 5113 */;
-import RelationshipStore from "RelationshipStore" /* 5128 */;
+import SecondaryIndexMap from "SecondaryIndexMap" /* 5116 */;
+import RelationshipStore from "RelationshipStore" /* 5131 */;
 import size from "module_2" /* 2 */;
 
 let closure_2;
 
-const f97928 = (item) => {
+const f98044 = (item) => {
   let id;
   let type;
   ({ type, id } = item);
@@ -35,7 +35,7 @@ function recountRelationshipTypes() {
   let c1 = 0;
   let c2 = 0;
   const values = secondaryIndexMap.values();
-  const item = values.forEach(f97928);
+  const item = values.forEach(f98044);
   let closure_7 = c0;
   let closure_8 = c1;
   let closure_9 = c2;
@@ -101,6 +101,7 @@ class GameRelationshipStore extends Store {
     return c9;
   }
   getGameFriendsForApplication(arg0) {
+    let constants;
     if (typeof GameRelationshipIndexes_BY_APPLICATION_ID === "function") {
       const _HermesInternal = HermesInternal;
       const tmp2Result = tmp2("application-id-" + arg0, true);
@@ -162,7 +163,7 @@ let obj = {
     let c1 = 0;
     let c2 = 0;
     const values = secondaryIndexMap.values();
-    const item1 = values.forEach(f97928);
+    const item1 = values.forEach(f98044);
     let closure_7 = c0;
     let closure_8 = c1;
     let closure_9 = c2;
@@ -177,7 +178,7 @@ let obj = {
       let c1 = 0;
       c2 = 0;
       const values = obj.values();
-      const item = values.forEach(f97928);
+      const item = values.forEach(f98044);
       let closure_7 = c0;
       let closure_8 = c1;
       let closure_9 = c2;
@@ -194,7 +195,7 @@ let obj = {
       let closure_1 = 0;
       closure_2 = 0;
       const values = obj.values();
-      const item = values.forEach(f97928);
+      const item = values.forEach(f98044);
       let closure_7 = closure_0;
       let closure_8 = closure_1;
       let closure_9 = closure_2;

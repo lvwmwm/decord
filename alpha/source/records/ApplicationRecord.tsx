@@ -357,6 +357,7 @@ class ApplicationRecord extends BasicApplicationRecord {
   }
   getCanonicalGameId() {
     let castResult;
+    let constants;
     const self = this;
     if (this.type === ApplicationTypes.GAME) {
       const obj = SnowflakeUtilsDefault;

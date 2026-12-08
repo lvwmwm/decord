@@ -1,14 +1,14 @@
-// Module ID: 19608
-// Function ID: 19609
+// Module ID: 19621
+// Function ID: 19622
 // Name: PuzzlePieceIcon
-// Dependencies: [19, 21, 575, 5903, 19609, 2]
+// Dependencies: [19, 21, 575, 5906, 19622, 2]
 // Exports: PuzzlePieceIcon
 
-// Module 19608 (PuzzlePieceIcon)
+// Module 19621 (PuzzlePieceIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5903 */;
-import AssetRegistry from "AssetRegistry" /* 19609 */;
+import BaseIconImage2 from "BaseIconImage" /* 5906 */;
+import AssetRegistry from "AssetRegistry" /* 19622 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

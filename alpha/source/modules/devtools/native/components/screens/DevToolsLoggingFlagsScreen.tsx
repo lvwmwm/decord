@@ -1,19 +1,19 @@
-// Module ID: 17642
-// Function ID: 17643
+// Module ID: 17656
+// Function ID: 17657
 // Name: DevToolsLoggingFlagsScreen
-// Dependencies: [17, 1363, 21, 5186, 575, 504, 6891, 7654, 1364, 2]
+// Dependencies: [17, 1363, 21, 5189, 575, 504, 6894, 7658, 1364, 2]
 // Exports: default
 
-// Module 17642 (DevToolsLoggingFlagsScreen)
+// Module 17656 (DevToolsLoggingFlagsScreen)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import DeveloperOptionsActionCreators from "DeveloperOptionsActionCreators" /* 1364 */;
-import TableRowGroup2 from "TableRowGroup" /* 6891 */;
-import TableSwitchRow from "TableSwitchRow" /* 7654 */;
+import TableRowGroup2 from "TableRowGroup" /* 6894 */;
+import TableSwitchRow from "TableSwitchRow" /* 7658 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1363 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

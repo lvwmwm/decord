@@ -1,22 +1,23 @@
-// Module ID: 13610
-// Function ID: 13611
+// Module ID: 13620
+// Function ID: 13621
 // Name: ContactSyncActionCreators
-// Dependencies: [5, 7419, 1071, 5011, 1407, 1258, 13606, 7633, 2]
+// Dependencies: [5, 7422, 1071, 5013, 1407, 1258, 13616, 7636, 2]
 
-// Module 13610 (ContactSyncActionCreators)
+// Module 13620 (ContactSyncActionCreators)
 import FlagUtils from "FlagUtils" /* 1407 */;
-import UserSettings from "UserSettings" /* 5011 */;
+import UserSettings from "UserSettings" /* 5013 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7419 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7422 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
-let am_discoverable_email, c5, c6, constants;
+let am_discoverable_email, c5, c6;
 
 let hasOwnProperty;
 let metroImportDefault;
 let metroRequire;
 let obj = function _updateDiscoverability() {
+  let constants;
   let constants2;
   obj = _asyncToGenerator(async (arg0, value) => {
     let discoverable_email;
@@ -116,6 +117,7 @@ let obj = function _updateDiscoverability() {
 ({ AnalyticEvents: hasOwnProperty, FriendDiscoveryFlags: metroRequire, PlatformTypes: metroImportDefault } = Constants);
 _asyncToGenerator(async (name) => {
   let closure_1;
+  let constants;
   let constants2;
   let c3 = 0;
   let c4 = 0;

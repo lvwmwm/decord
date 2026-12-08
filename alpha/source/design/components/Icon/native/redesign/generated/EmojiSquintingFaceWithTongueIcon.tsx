@@ -1,14 +1,14 @@
-// Module ID: 17440
-// Function ID: 17441
+// Module ID: 17454
+// Function ID: 17455
 // Name: EmojiSquintingFaceWithTongueIcon
-// Dependencies: [19, 21, 575, 5903, 17441, 2]
+// Dependencies: [19, 21, 575, 5906, 17455, 2]
 // Exports: EmojiSquintingFaceWithTongueIcon
 
-// Module 17440 (EmojiSquintingFaceWithTongueIcon)
+// Module 17454 (EmojiSquintingFaceWithTongueIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5903 */;
-import AssetRegistry from "AssetRegistry" /* 17441 */;
+import BaseIconImage2 from "BaseIconImage" /* 5906 */;
+import AssetRegistry from "AssetRegistry" /* 17455 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

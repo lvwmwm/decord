@@ -1,25 +1,21 @@
 // Module ID: 7112
 // Function ID: 7113
-// Dependencies: [109, 41, 42, 93, 95, 98, 19, 17, 21, 7110]
+// Dependencies: [109, 41, 42, 93, 95, 98, 19, 17, 21, 7113]
 
 // Module 7112
+import react_native from "react-native" /* 17 */;
 import react2 from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import TOUCHABLE_STATEDefault from "TOUCHABLE_STATE" /* 7110 */;
+import TOUCHABLE_STATEDefault from "TOUCHABLE_STATE" /* 7113 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _classCallCheck from "_classCallCheck" /* 41 */;
 import _createClass from "_createClass" /* 42 */;
 import metroRequire from "_possibleConstructorReturn" /* 93 */;
 import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
 import _inherits from "_inherits" /* 98 */;
-import react_native from "react-native" /* 17 */;
 
-let timing;
+const react = react2;
 
-let c10;
-let c9;
-let metroImportAll;
-let unpackModuleId;
 function _isNativeReflectConstruct() {
   try {
     const _Boolean = Boolean;
@@ -37,89 +33,109 @@ function _isNativeReflectConstruct() {
 }
 let closure_3 = ["style"];
 const Component = react2.Component;
-({ Animated: metroImportAll, Easing: c9, StyleSheet: c10, View: unpackModuleId } = react_native);
+const View = react_native.View;
 const jsx = Fragment.jsx;
-class TouchableOpacity {
-  constructor() {
+class TouchableHighlight {
+  constructor(arg0) {
     let constructResult;
     const self = this;
-    const items = [...arguments];
-    let closure_0;
-    let tmp = _classCallCheck(this, TouchableOpacity);
-    const items1 = [...items];
-    let obj = _getPrototypeOf(TouchableOpacity);
+    _classCallCheck(this, TouchableHighlight);
+    const items = [arg0];
+    const obj = _getPrototypeOf(TouchableHighlight);
     let tmp3 = metroRequire;
     const tmp2 = _getPrototypeOf;
     if (_isNativeReflectConstruct()) {
       const _Reflect = Reflect;
-      constructResult = Reflect.construct(obj, items1, tmp2(self).constructor);
+      constructResult = Reflect.construct(obj, items, tmp2(self).constructor);
     } else {
-      constructResult = obj.apply(self, items1);
+      constructResult = obj.apply(self, items);
     }
     const tmp3Result = tmp3(self, constructResult);
-    closure_0 = tmp3Result;
-    tmp3Result.getChildStyleOpacityWithDefault = () => {
-      const tmp = closure_2_10.flatten(closure_0.props.style) || {};
-      let num = 1;
-      if (null != tmp.opacity) {
-        const opacity = tmp.opacity;
-        num = opacity.valueOf();
-      }
-      return num;
-    };
-    const value = new metroImportAll.Value(tmp3Result.getChildStyleOpacityWithDefault());
-    tmp3Result.opacity = value;
-    tmp3Result.setOpacityTo = (toValue, duration) => {
-      let flag;
-      timing = timing.timing;
-      const opacity = closure_0.opacity;
-      const obj = { toValue, duration, easing: closure_2_9.inOut(closure_2_9.quad), useNativeDriver: flag };
-      flag = closure_0.props.useNativeAnimations;
-      if (flag == null) {
-        flag = true;
-      }
-      const timingResult = timing(opacity, obj);
-      timingResult.start();
-    };
-    tmp3Result.onStateChange = (arg0, arg1) => {
-      if (arg1 === TouchableOpacity(closure_2_2[9]).TOUCHABLE_STATE.BEGAN) {
-        closure_0.setOpacityTo(closure_0.props.activeOpacity, 0);
-      } else {
-        const tmp3 = arg1 !== TouchableOpacity(closure_2_2[9]).TOUCHABLE_STATE.UNDETERMINED && arg1 !== TouchableOpacity(closure_2_2[9]).TOUCHABLE_STATE.MOVED_OUTSIDE;
-        if (!tmp3) {
-          closure_0.setOpacityTo(closure_0.getChildStyleOpacityWithDefault(), 150);
+    let closure_0 = tmp3Result;
+    tmp3Result.showUnderlay = () => {
+      let obj3;
+      let obj4;
+      if (closure_0.hasPressHandler()) {
+        const obj2 = { extraChildStyle: obj3, extraUnderlayStyle: obj4 };
+        obj3 = { opacity: closure_0.props.activeOpacity };
+        obj4 = { backgroundColor: closure_0.props.underlayColor };
+        closure_0.setState(obj2);
+        const props = obj.props;
+        const onShowUnderlay = props.onShowUnderlay;
+        if (onShowUnderlay != null) {
+          onShowUnderlay();
         }
       }
     };
+    tmp3Result.hasPressHandler = () => closure_0.props.onPress || closure_0.props.onPressIn || closure_0.props.onPressOut || closure_0.props.onLongPress;
+    tmp3Result.hideUnderlay = () => {
+      closure_0.setState({ extraChildStyle: null, extraUnderlayStyle: null });
+      const props = closure_0.props;
+      const onHideUnderlay = props.onHideUnderlay;
+      if (onHideUnderlay != null) {
+        onHideUnderlay();
+      }
+    };
+    tmp3Result.onStateChange = (arg0, arg1) => {
+      if (arg1 === TouchableHighlight(closure_2_2[9]).TOUCHABLE_STATE.BEGAN) {
+        closure_0.showUnderlay();
+      } else {
+        const tmp3 = arg1 !== TouchableHighlight(closure_2_2[9]).TOUCHABLE_STATE.UNDETERMINED && arg1 !== TouchableHighlight(closure_2_2[9]).TOUCHABLE_STATE.MOVED_OUTSIDE;
+        if (!tmp3) {
+          closure_0.hideUnderlay();
+        }
+      }
+    };
+    tmp3Result.state = { extraChildStyle: null, extraUnderlayStyle: null };
     return tmp3Result;
   }
 }
-_inherits(TouchableOpacity, Component);
+_inherits(TouchableHighlight, Component);
 const entry = {
-  key: "render",
-  value: function render() {
-    let children;
+  key: "renderChildren",
+  value: function renderChildren() {
     const self = this;
-    const props = this.props;
-    let style = props.style;
-    if (undefined === style) {
-      style = {};
-    }
-    const tmp = _objectWithoutProperties(props, closure_3);
-    TOUCHABLE_STATEDefault;
-    const merged = Object.assign(tmp);
-    const items = [style, { opacity: self.opacity }];
-    if (self.props.children) {
-      children = self.props.children;
+    if (this.props.children) {
+      let tmp5;
+      const Children = react.Children;
+      const onlyResult = Children.only(self.props.children);
+      const style = onlyResult.props.style;
+      const cloneElement = react.cloneElement;
+      if (self.state.extraChildStyle) {
+        const items = [style, self.state.extraChildStyle];
+        tmp5 = items;
+      } else {
+        tmp5 = style;
+      }
+      const obj = { style: tmp5 };
+      return cloneElement(onlyResult, obj);
     } else {
-      children = tmp2(unpackModuleId, {});
+      return <View />;
     }
-    return <tmp3 style={items} onStateChange={self.onStateChange}>{children}</tmp3>;
   }
 };
-let items = [entry];
-const importDefaultResultResult = _createClass(TouchableOpacity, items);
-let obj = { activeOpacity: 0.2 };
+let items = [
+  entry,
+  {
+    key: "render",
+    value: function render() {
+      const self = this;
+      const props = this.props;
+      let style = props.style;
+      if (undefined === style) {
+        style = {};
+      }
+      const extraUnderlayStyle = self.state.extraUnderlayStyle;
+      const tmp = _objectWithoutProperties(props, closure_3);
+      TOUCHABLE_STATEDefault;
+      const merged = Object.assign(tmp);
+      const items = [style, extraUnderlayStyle];
+      return <tmp2 style={items} onStateChange={self.onStateChange}>{self.renderChildren()}</tmp2>;
+    }
+  }
+];
+const importDefaultResultResult = _createClass(TouchableHighlight, items);
+let obj = { activeOpacity: 0.85, delayPressOut: 100, underlayColor: "black" };
 let merged = Object.assign(TOUCHABLE_STATEDefault.defaultProps);
 importDefaultResultResult.defaultProps = obj;
 

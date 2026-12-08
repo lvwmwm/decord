@@ -1,10 +1,10 @@
-// Module ID: 5105
-// Function ID: 5106
+// Module ID: 5108
+// Function ID: 5109
 // Name: CommunicationDisabledUtils
 // Dependencies: [2]
 // Exports: isCommunicationDisabled, isMemberCommunicationDisabled
 
-// Module 5105 (CommunicationDisabledUtils)
+// Module 5108 (CommunicationDisabledUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_communication_disabled/CommunicationDisabledUtils.tsx");

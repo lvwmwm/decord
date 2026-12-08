@@ -1,17 +1,17 @@
-// Module ID: 7356
-// Function ID: 7357
+// Module ID: 7359
+// Function ID: 7360
 // Name: PhoneVerificationModal
-// Dependencies: [5, 19, 1071, 7357, 21, 6828, 7358, 7359, 5755, 1266, 7391, 7306, 7312, 1113, 2]
+// Dependencies: [5, 19, 1071, 7360, 21, 6831, 7361, 7362, 5758, 1266, 7394, 7309, 7315, 1113, 2]
 // Exports: default
 
-// Module 7356 (PhoneVerificationModal)
+// Module 7359 (PhoneVerificationModal)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import UserSettingsConfirmPasswordDefault from "UserSettingsConfirmPassword" /* 7306 */;
-import PhoneConstants from "PhoneConstants" /* 7357 */;
-import AddPhoneDefault from "AddPhone" /* 7358 */;
-import PhoneActionCreatorsDefault from "PhoneActionCreators" /* 7359 */;
-import VerifyPhoneDefault from "VerifyPhone" /* 7391 */;
+import UserSettingsConfirmPasswordDefault from "UserSettingsConfirmPassword" /* 7309 */;
+import PhoneConstants from "PhoneConstants" /* 7360 */;
+import AddPhoneDefault from "AddPhone" /* 7361 */;
+import PhoneActionCreatorsDefault from "PhoneActionCreators" /* 7362 */;
+import VerifyPhoneDefault from "VerifyPhone" /* 7394 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -35,6 +35,7 @@ export default function PhoneVerificationModal(onClose) {
     headerTitle: obj4.getHeaderNoTitle(),
     headerLeft: obj5.getHeaderCloseButton(onClose.onClose),
     render(reason, arg1) {
+      let constants;
       let fn;
       onClose = reason;
       let closure_1 = arg1;

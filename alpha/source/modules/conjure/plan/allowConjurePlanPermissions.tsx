@@ -1,16 +1,16 @@
-// Module ID: 19248
-// Function ID: 19249
+// Module ID: 19261
+// Function ID: 19262
 // Name: allowConjurePlanPermissions
-// Dependencies: [5, 5057, 5370, 1071, 4, 7798, 1083, 19227, 7786, 7756, 2]
+// Dependencies: [5, 5060, 5373, 1071, 4, 7802, 1083, 19240, 7790, 7760, 2]
 // Exports: default
 
-// Module 19248 (allowConjurePlanPermissions)
+// Module 19261 (allowConjurePlanPermissions)
 import logger_Logger from "logger/Logger" /* 4 */;
 import Constants from "Constants" /* 1071 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7756 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7760 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
+import GuildStore from "GuildStore" /* 5060 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5373 */;
 import size from "module_2" /* 2 */;
 
 let c6, c7, project;

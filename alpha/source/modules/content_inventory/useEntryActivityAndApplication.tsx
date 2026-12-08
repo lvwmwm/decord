@@ -1,13 +1,13 @@
-// Module ID: 15678
-// Function ID: 15679
+// Module ID: 15691
+// Function ID: 15692
 // Name: useEntryActivityAndApplication
-// Dependencies: [32, 5034, 15531, 504, 7616, 2]
+// Dependencies: [32, 5037, 15544, 504, 7619, 2]
 // Exports: default
 
-// Module 15678 (useEntryActivityAndApplication)
+// Module 15691 (useEntryActivityAndApplication)
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
-import ContentInventoryActivityStore from "ContentInventoryActivityStore" /* 15531 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5037 */;
+import ContentInventoryActivityStore from "ContentInventoryActivityStore" /* 15544 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -26,7 +26,7 @@ export default function useEntryActivityAndApplication(extra) {
   const stateFromStores = obj.useStateFromStores(items, () => ContentInventoryActivityStore.getMatchingActivity(extra));
   let application_id;
   const tmp = _require;
-  const tmp4 = activityApplication(7616);
+  const tmp4 = activityApplication(7619);
   if (stateFromStores != null) {
     application_id = stateFromStores.application_id;
   }

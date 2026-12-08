@@ -1,11 +1,11 @@
-// Module ID: 16966
-// Function ID: 16967
+// Module ID: 16980
+// Function ID: 16981
 // Name: useBountiesModalTiming
-// Dependencies: [32, 19, 6052, 2]
+// Dependencies: [32, 19, 6055, 2]
 // Exports: useBountiesModalTiming
 
-// Module 16966 (useBountiesModalTiming)
-import QuestConstants from "QuestConstants" /* 6052 */;
+// Module 16980 (useBountiesModalTiming)
+import QuestConstants from "QuestConstants" /* 6055 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -35,7 +35,7 @@ export function useBountiesModalTiming(endMode) {
   let tmp5;
   let tmp7;
   let tmp9;
-  const f112429 = () => {
+  const f112555 = () => {
     num = 0;
     if (null != num3) {
       num = num / tmp;
@@ -88,8 +88,8 @@ export function useBountiesModalTiming(endMode) {
   }
   [tmp5, c11] = endMode(useState(tmp), 2);
   const tmp4 = endMode(useState(tmp), 2);
-  [tmp7, c12] = endMode(obj.useState(f112429), 2);
-  const tmp6 = endMode(obj.useState(f112429), 2);
+  [tmp7, c12] = endMode(obj.useState(f112555), 2);
+  const tmp6 = endMode(obj.useState(f112555), 2);
   let tmp8 = endMode(obj.useState(null), 2);
   [tmp9, c13] = tmp8;
   [tmp11, c14] = endMode(obj.useState(num2), 2);

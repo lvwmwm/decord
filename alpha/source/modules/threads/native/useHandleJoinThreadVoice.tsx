@@ -1,12 +1,12 @@
-// Module ID: 9052
-// Function ID: 9053
+// Module ID: 9060
+// Function ID: 9061
 // Name: useHandleJoinThreadVoice
-// Dependencies: [5, 5120, 6727, 6628, 2124, 8209, 9053, 2]
+// Dependencies: [5, 5123, 6730, 6631, 2124, 8216, 9061, 2]
 // Exports: default
 
-// Module 9052 (useHandleJoinThreadVoice)
+// Module 9060 (useHandleJoinThreadVoice)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5120 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5123 */;
 import size from "module_2" /* 2 */;
 
 let c2;

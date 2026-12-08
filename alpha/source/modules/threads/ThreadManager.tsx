@@ -1,14 +1,14 @@
-// Module ID: 20346
-// Function ID: 20347
+// Module ID: 20359
+// Function ID: 20360
 // Name: ThreadManager
-// Dependencies: [502, 5035, 7563, 504, 572, 9047, 2]
+// Dependencies: [502, 5038, 7566, 504, 572, 9055, 2]
 
-// Module 20346 (ThreadManager)
+// Module 20359 (ThreadManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ForumActionCreatorsDefault from "ForumActionCreators" /* 9047 */;
+import ForumActionCreatorsDefault from "ForumActionCreators" /* 9055 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
 import size from "module_2" /* 2 */;
 
 class ThreadManager extends AutomaticLifecycleManager {

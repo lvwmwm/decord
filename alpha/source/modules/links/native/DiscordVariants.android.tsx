@@ -1,22 +1,22 @@
-// Module ID: 18616
-// Function ID: 18617
+// Module ID: 18629
+// Function ID: 18630
 // Name: DiscordVariants
-// Dependencies: [5891, 18617, 2]
+// Dependencies: [5894, 18630, 2]
 // Exports: getCurrentVariant, isVariantInstalled, launchVariant
 
-// Module 18616 (DiscordVariants)
-import react_nativeDefault from "react-native" /* 5891 */;
-import DiscordVariantTypes from "DiscordVariantTypes" /* 18617 */;
+// Module 18629 (DiscordVariants)
+import react_nativeDefault from "react-native" /* 5894 */;
+import DiscordVariantTypes from "DiscordVariantTypes" /* 18630 */;
 import size from "module_2" /* 2 */;
 
-const f116312 = (item) => item === closure_0;
+const f116424 = (item) => item === closure_0;
 const result = size.fileFinishedImporting("modules/links/native/DiscordVariants.android.tsx");
 
 export function getCurrentVariant() {
   const obj = react_nativeDefault;
   const currentDiscordVariant = obj.getCurrentDiscordVariant();
   const DISCORD_VARIANT_LIST = DiscordVariantTypes.DISCORD_VARIANT_LIST;
-  let found = DISCORD_VARIANT_LIST.find(f116312);
+  let found = DISCORD_VARIANT_LIST.find(f116424);
   if (found == null) {
     found = null;
   }
@@ -27,7 +27,7 @@ export function isVariantInstalled(item) {
   const obj = react_nativeDefault;
   const currentDiscordVariant = obj.getCurrentDiscordVariant();
   const DISCORD_VARIANT_LIST = DiscordVariantTypes.DISCORD_VARIANT_LIST;
-  let found = DISCORD_VARIANT_LIST.find(f116312);
+  let found = DISCORD_VARIANT_LIST.find(f116424);
   if (found == null) {
     found = null;
   }
@@ -44,7 +44,7 @@ export function launchVariant(arg0) {
   const obj = react_nativeDefault;
   const currentDiscordVariant = obj.getCurrentDiscordVariant();
   const DISCORD_VARIANT_LIST = DiscordVariantTypes.DISCORD_VARIANT_LIST;
-  let found = DISCORD_VARIANT_LIST.find(f116312);
+  let found = DISCORD_VARIANT_LIST.find(f116424);
   if (found == null) {
     found = null;
   }

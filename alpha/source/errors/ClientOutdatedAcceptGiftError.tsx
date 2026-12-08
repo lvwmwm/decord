@@ -1,9 +1,9 @@
-// Module ID: 5869
-// Function ID: 5870
+// Module ID: 5872
+// Function ID: 5873
 // Name: ClientOutdatedAcceptGiftError
 // Dependencies: [1071, 2]
 
-// Module 5869 (ClientOutdatedAcceptGiftError)
+// Module 5872 (ClientOutdatedAcceptGiftError)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

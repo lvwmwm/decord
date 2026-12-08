@@ -1,17 +1,17 @@
-// Module ID: 18415
-// Function ID: 18416
+// Module ID: 18429
+// Function ID: 18430
 // Name: useShouldRenderChannelList
-// Dependencies: [32, 19, 9685, 5762, 1071, 5362, 5363, 1108, 2]
+// Dependencies: [32, 19, 9692, 5765, 1071, 5365, 5366, 1108, 2]
 // Exports: useShouldRenderChannelList
 
-// Module 18415 (useShouldRenderChannelList)
+// Module 18429 (useShouldRenderChannelList)
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
-import RootNavigationRef from "RootNavigationRef" /* 5363 */;
+import RootNavigationRef from "RootNavigationRef" /* 5366 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import CacheStore from "CacheStore" /* 9685 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5762 */;
+import CacheStore from "CacheStore" /* 9692 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5765 */;
 import size from "module_2" /* 2 */;
 
 const ComponentActions = Constants.ComponentActions;
@@ -20,6 +20,7 @@ let result = size.fileFinishedImporting("modules/guild_sidebar/native/useShouldR
 
 export function useShouldRenderChannelList() {
   let closure_1;
+  let constants;
   let first;
   [first, closure_1] = react.useState(c7);
   const items = [first];

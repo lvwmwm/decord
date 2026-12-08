@@ -1,13 +1,13 @@
-// Module ID: 20550
-// Function ID: 20551
+// Module ID: 20563
+// Function ID: 20564
 // Name: GuildSettingsModalLobbiesLinked
-// Dependencies: [19, 5128, 1389, 1071, 21, 1505, 7616, 6891, 6800, 5804, 6698, 5699, 575, 20376, 12, 8183, 5707, 7353, 2]
+// Dependencies: [19, 5131, 1389, 1071, 21, 1505, 7619, 6894, 6803, 5807, 6701, 5702, 575, 20389, 12, 8190, 5710, 7356, 2]
 // Exports: default
 
-// Module 20550 (GuildSettingsModalLobbiesLinked)
+// Module 20563 (GuildSettingsModalLobbiesLinked)
 import Constants from "Constants" /* 1071 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5128 */;
+import RelationshipStore from "RelationshipStore" /* 5131 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -25,13 +25,13 @@ function SyncingToGamesItem(channels) {
   const applicationId = channels.applicationId;
   let obj = channels(1505);
   dependencyMap = obj.useNavigation();
-  let obj2 = channels(7616);
+  let obj2 = channels(7619);
   const getOrFetchApplication = obj2.useGetOrFetchApplication(applicationId);
   let tmp5Result = null;
   const tmp = channels;
   if (0 !== channels.length) {
     let name;
-    const TableRowGroup = tmp(6891).TableRowGroup;
+    const TableRowGroup = tmp(6894).TableRowGroup;
     const tmp5 = closure_6;
     if (getOrFetchApplication != null) {
       name = getOrFetchApplication.name;
@@ -109,7 +109,7 @@ export default function GuildSettingsModalLobbiesLinked(arg0) {
   const obj4 = { children: items1 };
   const obj5 = { contentContainerStyle: items, children: closure_6(Stack, obj7) };
   const obj6 = { paddingTop: keys(575).space.PX_16 };
-  const Form = require("module_8183").Form;
+  const Form = require("module_8190").Form;
   items = [obj6, contentContainerStyle];
   obj7 = {
     style: { paddingHorizontal: token },

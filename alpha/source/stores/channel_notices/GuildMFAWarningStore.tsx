@@ -1,13 +1,13 @@
-// Module ID: 15615
-// Function ID: 15616
+// Module ID: 15628
+// Function ID: 15629
 // Name: GuildMFAWarningStore
-// Dependencies: [5116, 1389, 1071, 504, 572, 2]
+// Dependencies: [5119, 1389, 1071, 504, 572, 2]
 
-// Module 15615 (GuildMFAWarningStore)
+// Module 15628 (GuildMFAWarningStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import GuildChannelStore from "GuildChannelStore" /* 5116 */;
+import GuildChannelStore from "GuildChannelStore" /* 5119 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

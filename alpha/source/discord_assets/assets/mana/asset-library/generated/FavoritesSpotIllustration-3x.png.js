@@ -1,8 +1,8 @@
-// Module ID: 10737
-// Function ID: 10738
+// Module ID: 10747
+// Function ID: 10748
 // Dependencies: [2]
 
-// Module 10737
+// Module 10747
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/FavoritesSpotIllustration-3x.png.js");

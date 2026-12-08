@@ -1,16 +1,16 @@
-// Module ID: 16797
-// Function ID: 16798
+// Module ID: 16810
+// Function ID: 16811
 // Name: useSelectedTab
-// Dependencies: [8277, 8278, 1071, 563, 8279, 1258, 2]
+// Dependencies: [8284, 8285, 1071, 563, 8286, 1258, 2]
 // Exports: default
 
-// Module 16797 (useSelectedTab)
+// Module 16810 (useSelectedTab)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8279 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8277 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8278 */;
+import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8286 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8284 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8285 */;
 import size from "module_2" /* 2 */;
 
 let FamilyCenterSubPages;
@@ -21,6 +21,7 @@ const result = size.fileFinishedImporting("modules/parent_tools/hooks/useSelecte
 
 export default function useSelectedMyFamilyTab() {
   let TabChange;
+  let constants;
   let items;
   let obj2;
   let selectedTab;

@@ -1,16 +1,16 @@
-// Module ID: 19896
-// Function ID: 19897
+// Module ID: 19909
+// Function ID: 19910
 // Name: useTransitionToConnectedActivityInVoice
-// Dependencies: [5, 19, 5035, 5089, 1071, 5107, 11731, 12175, 9849, 1108, 2]
+// Dependencies: [5, 19, 5038, 5092, 1071, 5110, 11740, 12185, 9855, 1108, 2]
 // Exports: default
 
-// Module 19896 (useTransitionToConnectedActivityInVoice)
+// Module 19909 (useTransitionToConnectedActivityInVoice)
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
 import size from "module_2" /* 2 */;
 
 let channelId, guild_id;
@@ -19,6 +19,7 @@ const ComponentActions = Constants.ComponentActions;
 const result = size.fileFinishedImporting("modules/activities/utils/useTransitionToConnectedActivityInVoice.tsx");
 
 export default function useTransitionToConnectedActivityInVoice(onTransition) {
+  let constants;
   onTransition = onTransition.onTransition;
   const items = [onTransition];
   const effect = react.useEffect(() => {

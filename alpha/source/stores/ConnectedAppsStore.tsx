@@ -1,9 +1,9 @@
-// Module ID: 7553
-// Function ID: 7554
+// Module ID: 7556
+// Function ID: 7557
 // Name: ConnectedAppsStore
 // Dependencies: [504, 12, 572, 2]
 
-// Module 7553 (ConnectedAppsStore)
+// Module 7556 (ConnectedAppsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

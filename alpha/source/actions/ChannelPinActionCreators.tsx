@@ -1,11 +1,11 @@
-// Module ID: 11987
-// Function ID: 11988
+// Module ID: 11996
+// Function ID: 11997
 // Name: ChannelPinActionCreators
-// Dependencies: [5, 11988, 1071, 8209, 1287, 5861, 1113, 5615, 572, 2]
+// Dependencies: [5, 11997, 1071, 8216, 1287, 5864, 1113, 5618, 572, 2]
 
-// Module 11987 (ChannelPinActionCreators)
+// Module 11996 (ChannelPinActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelPinsStore2 from "ChannelPinsStore" /* 11988 */;
+import ChannelPinsStore2 from "ChannelPinsStore" /* 11997 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -21,6 +21,7 @@ const FetchState = ChannelPinsStore2.FetchState;
 ({ AbortCodes: metroRequire, Endpoints: metroImportDefault, MAX_PINS_PER_CHANNEL: metroImportAll } = Constants);
 let obj = {
   pinMessage(channel, id) {
+    let constants;
     let maxPins;
     let closure_0 = channel;
     let closure_1 = id;

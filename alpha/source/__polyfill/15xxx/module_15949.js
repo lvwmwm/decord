@@ -1,9 +1,9 @@
 // Module ID: 15949
 // Function ID: 15950
-// Dependencies: [15948]
+// Dependencies: [15938]
 
 // Module 15949
-import _mod15948 from "module_15948" /* 15948 */;
+import _mod15938 from "module_15938" /* 15938 */;
 
 
-export default (arg0, arg1, arg2) => _mod15948(arg0, arg1, ">", arg2);
+export default (arg0, arg1, arg2) => _mod15938(arg0, arg1, arg2) <= 0;

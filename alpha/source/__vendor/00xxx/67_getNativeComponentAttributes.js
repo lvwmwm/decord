@@ -22,8 +22,6 @@ import insetsDiffer from "insetsDiffer" /* 79 */;
 import processColorArray from "processColorArray" /* 80 */;
 import resolveAssetSource from "resolveAssetSource" /* 81 */;
 
-let constants;
-
 function merge(arg0, obj) {
   const tmp = obj;
   if (tmp) {
@@ -364,7 +362,7 @@ export default function getNativeComponentAttributes(uiViewClassName) {
       }
     }
     const _default3 = _mod68.default;
-    constants = _default3.getConstants();
+    const constants = _default3.getConstants();
     if (!constants.ViewManagerNames) {
       if (!constants.LazyViewManagersEnabled) {
         const bubblingEventTypes2 = viewManagerConfig.bubblingEventTypes;

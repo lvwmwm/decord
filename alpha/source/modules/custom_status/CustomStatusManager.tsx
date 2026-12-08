@@ -1,15 +1,15 @@
-// Module ID: 20155
-// Function ID: 20156
+// Module ID: 20168
+// Function ID: 20169
 // Name: CustomStatusManager
-// Dependencies: [7744, 1071, 5030, 7563, 5011, 10843, 5016, 1228, 10842, 2]
+// Dependencies: [7748, 1071, 5032, 7566, 5013, 10853, 5018, 1228, 10852, 2]
 
-// Module 20155 (CustomStatusManager)
-import UserSettings from "UserSettings" /* 5011 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5016 */;
-import Timers from "Timers" /* 5030 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7744 */;
+// Module 20168 (CustomStatusManager)
+import UserSettings from "UserSettings" /* 5013 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5018 */;
+import Timers from "Timers" /* 5032 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7748 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -20,6 +20,7 @@ const timeout1 = new Timers.Timeout();
 const timeout2 = new Timers.Timeout();
 class CustomStatusManager extends AutomaticLifecycleManager {
   constructor() {
+    let constants;
     let constants2;
     const applyArgumentsResult = HermesBuiltin.applyArguments(this, new.target);
     require = applyArgumentsResult;

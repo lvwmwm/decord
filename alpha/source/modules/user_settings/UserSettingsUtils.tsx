@@ -112,7 +112,7 @@ export function mutateUserGuildSettings(guilds, arg1, fn) {
   }
   return fn(guilds.guilds[tmp3]);
 }
-export function mutateUserGuildSettingsInternal(guilds, arg1, f88630) {
+export function mutateUserGuildSettingsInternal(guilds, arg1, f88741) {
   let tmp = arg1;
   const tmp2 = null != arg1 && "null" !== tmp;
   if (!tmp2) {
@@ -123,7 +123,7 @@ export function mutateUserGuildSettingsInternal(guilds, arg1, f88630) {
     const GuildSettings = preloaded_user_settings.GuildSettings;
     guilds[tmp] = GuildSettings.create();
   }
-  return f88630(guilds.guilds[tmp]);
+  return f88741(guilds.guilds[tmp]);
 }
 export function mutateUserChannelSettings(guilds, arg1, id, fn) {
   if (null == guilds.guilds) {
@@ -148,13 +148,13 @@ export function mutateUserChannelSettings(guilds, arg1, id, fn) {
   }
   return fn(guilds.guilds[tmp3].channels[id]);
 }
-export function mutateUserChannelSettingsInternal(channels, arg1, f88630) {
+export function mutateUserChannelSettingsInternal(channels, arg1, f88741) {
   if (!(arg1 in channels.channels)) {
     channels = channels.channels;
     const ChannelSettings = preloaded_user_settings.ChannelSettings;
     channels[arg1] = ChannelSettings.create();
   }
-  return f88630(channels.channels[arg1]);
+  return f88741(channels.channels[arg1]);
 }
 export function runMigrations(proto, arg1) {
   if (null == proto.versions) {

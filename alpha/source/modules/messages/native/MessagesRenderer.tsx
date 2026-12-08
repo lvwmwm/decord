@@ -1,40 +1,40 @@
-// Module ID: 11817
-// Function ID: 11818
+// Module ID: 11826
+// Function ID: 11827
 // Name: MessagesRenderer
-// Dependencies: [5, 32, 19, 9869, 5098, 5118, 5379, 8347, 1071, 21, 9, 11818, 11439, 11796, 11821, 8346, 11482, 11782, 12, 11, 11823, 9662, 11486, 11481, 11825, 6009, 11826, 11827, 11828, 12859, 6505, 1244, 11484, 12107, 12866, 11793, 558, 5809, 5817, 11802, 12867, 12104, 11832, 1381, 1631, 6055, 12868, 2]
+// Dependencies: [5, 32, 19, 9875, 5101, 5121, 5382, 8354, 1071, 21, 9, 11827, 11449, 11805, 11830, 8353, 11492, 11791, 12, 11, 11832, 9670, 11496, 11491, 11834, 6012, 11835, 11836, 11837, 12869, 6508, 1244, 11494, 12117, 12876, 11802, 558, 5812, 5820, 11811, 12877, 12114, 11841, 1381, 1631, 6058, 12878, 2]
 
-// Module 11817 (MessagesRenderer)
+// Module 11826 (MessagesRenderer)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import GuildMemberStore from "GuildMemberStore" /* 5098 */;
-import CodedLink from "CodedLink" /* 5809 */;
-import InviteTypeUtils from "InviteTypeUtils" /* 5817 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6009 */;
-import QuestTypes from "QuestTypes" /* 6055 */;
-import flow_Client from "flow/Client" /* 6505 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8347 */;
-import QuestActionCreators from "QuestActionCreators" /* 9662 */;
-import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 9869 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11439 */;
-import computeScrollData from "computeScrollData" /* 11481 */;
-import NativeChatUtilsDefault from "NativeChatUtils" /* 11482 */;
-import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 11484 */;
-import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 11486 */;
-import useSocialLayerStorefrontEmbedData from "useSocialLayerStorefrontEmbedData" /* 11802 */;
-import openMediaModalOverlayAltTextSheetDefault from "openMediaModalOverlayAltTextSheet" /* 11818 */;
-import MessagesHandlers from "MessagesHandlers" /* 11828 */;
-import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 11832 */;
-import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12107 */;
-import NavigationTTIDefinition from "NavigationTTIDefinition" /* 12866 */;
-import MessagesUtilsDefault from "MessagesUtils" /* 12867 */;
+import GuildMemberStore from "GuildMemberStore" /* 5101 */;
+import CodedLink from "CodedLink" /* 5812 */;
+import InviteTypeUtils from "InviteTypeUtils" /* 5820 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6012 */;
+import QuestTypes from "QuestTypes" /* 6058 */;
+import flow_Client from "flow/Client" /* 6508 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8354 */;
+import QuestActionCreators from "QuestActionCreators" /* 9670 */;
+import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 9875 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11449 */;
+import computeScrollData from "computeScrollData" /* 11491 */;
+import NativeChatUtilsDefault from "NativeChatUtils" /* 11492 */;
+import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 11494 */;
+import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 11496 */;
+import useSocialLayerStorefrontEmbedData from "useSocialLayerStorefrontEmbedData" /* 11811 */;
+import openMediaModalOverlayAltTextSheetDefault from "openMediaModalOverlayAltTextSheet" /* 11827 */;
+import MessagesHandlers from "MessagesHandlers" /* 11837 */;
+import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 11841 */;
+import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12117 */;
+import NavigationTTIDefinition from "NavigationTTIDefinition" /* 12876 */;
+import MessagesUtilsDefault from "MessagesUtils" /* 12877 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
-import ReadStateStore from "ReadStateStore" /* 5379 */;
+import PermissionStore from "PermissionStore" /* 5121 */;
+import ReadStateStore from "ReadStateStore" /* 5382 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import size_mod from "module_2" /* 2 */;
@@ -109,7 +109,7 @@ class MessagesRenderer {
     let loadMoreBefore;
     let scrollToTopMessage;
     let updateNativeRows;
-    const f101915 = (id) => id.id;
+    const f102032 = (id) => id.id;
     ref = ref.ref;
     const merged = Object.assign(ref, Object.assign({ ref: 0 }));
     dependencyMap = undefined;
@@ -372,7 +372,7 @@ class MessagesRenderer {
     }, []);
     let tmp16 = dependencyMap;
     let tmp15 = merged;
-    let obj2 = merged(11782);
+    let obj2 = merged(11791);
     const chatUpdatesQueue = obj2.useChatUpdatesQueue(ref6, callback);
     let items = [, ];
     ({ canChat: arr[0], channel: arr[1] } = merged);
@@ -408,7 +408,7 @@ class MessagesRenderer {
     }, items2);
     let tmp21 = chatManager;
     let obj3 = { channelId: merged.channelId, jumpTargetId: merged.messages.jumpTargetId, oldestUnreadMessageId: merged.oldestUnreadMessageId, shouldJumpToOriginalPost: callback3 };
-    let tmp22 = chatManager(11823)(obj3);
+    let tmp22 = chatManager(11832)(obj3);
     ({ startOrCancelLatestMessagesLoad: c15, channelLatestMessageLoadingStatsManager } = tmp22);
     let obj4 = {
       chatRef: ref6,
@@ -467,12 +467,12 @@ class MessagesRenderer {
       isStaff: merged.isStaff,
       visibleMessagesWindowHandler: merged.visibleMessagesWindowHandler
     };
-    let tmp23 = chatManager(11825)(obj4);
+    let tmp23 = chatManager(11834)(obj4);
     ({ hasHandledScrollRef: c18, isAtBottomRef: c19, isNearBottomRef: c20, isNearTopRef: c21, deceleratingRef: c22, draggingRef: c23, firstIgnoredScrollEventTimestampRef: c24, scrollToTop: c25, updateNativeRows } = tmp23);
     ({ handleScrollCallbacks: c27, loadMoreBefore, loadMoreAfter, scrollToTopMessage, handleScrollPosition } = tmp23);
-    let obj5 = merged(11826);
+    let obj5 = merged(11835);
     let isMobileTimestampUpdatingEnabled = obj5.useIsMobileTimestampUpdatingEnabled("MessagesRenderer");
-    let tmp25 = chatManager(11827);
+    let tmp25 = chatManager(11836);
     if (isMobileTimestampUpdatingEnabled) {
       isMobileTimestampUpdatingEnabled = false !== merged.isActive;
     }
@@ -498,7 +498,7 @@ class MessagesRenderer {
     }), 1)[0];
     const imperativeHandle = current.useImperativeHandle(ref, () => ({ scrollToBottom, jumpToPresent, scrollToNewMessages, getChatRef }));
     let obj7 = { chatManager, rowGenerator: first1, animatingStickerMessageIdRef: ref4, canAddNewReactions: callback1, channel: merged.channel, messages: merged.messages, isMessagesReady: merged.isMessagesReady, uploads: merged.uploads, roleStyle: merged.roleStyle, oldestUnreadMessageId: merged.oldestUnreadMessageId, replyingMessageId: merged.replyingMessageId, inlineAttachmentMedia: merged.inlineAttachmentMedia, inlineEmbedMedia: merged.inlineEmbedMedia, renderEmbeds: merged.renderEmbeds, renderReactions: merged.renderReactions, animateEmoji: merged.animateEmoji, gifAutoPlay: merged.gifAutoPlay, timestampHourCycle: merged.timestampHourCycle, currentUserId: merged.currentUserId, renderCommunicationDisabled: merged.renderCommunicationDisabled, selectedSummary: merged.selectedSummary, selectedConversation: merged.selectedConversation, enableSwipeActions: merged.enableSwipeActions, isResourceChannel: merged.isResourceChannel, shouldObscureSpoiler: merged.shouldObscureSpoiler, shouldDisableInteractiveComponents: merged.shouldDisableInteractiveComponents, unloadableContentEntryMessageIds: merged.unloadableContentEntryMessageIds, containerWidth: merged.containerWidth, chatRef: ref6, loadedRef: ref5, animatedRef: ref1, hasMoreMessagesAfterForLastUpdateRef: ref2, updateNativeRows, isLoadingAtTop, channelLatestMessageLoadingStatsManager, channelId: merged.channelId, isMessagesCached: merged.isMessagesCached, chatUpdatesQueue, shouldJumpToOriginalPost: callback3, findMessageIndex, scrollToTopMessage, useReducedMotion: merged.useReducedMotion };
-    let tmp29 = tmp21(12859)(obj7);
+    let tmp29 = tmp21(12869)(obj7);
     ({ updateRows: c35, scrollToMessageId: c36 } = tmp29);
     const effect = current.useEffect(() => {
       let channelId;
@@ -532,7 +532,7 @@ class MessagesRenderer {
       ({ channelId, messages: messages2 } = messages);
       const recordMessageRender = first(hasJumpedToOriginalPost[10]).recordMessageRender;
       first(hasJumpedToOriginalPost[10]);
-      const mapped = messages2.map(f101915);
+      const mapped = messages2.map(f102032);
       let hasFetched = messages2.hasFetched;
       if (!hasFetched) {
         hasFetched = messages2.ready && !messages2.cached;
@@ -541,7 +541,7 @@ class MessagesRenderer {
       ({ channelId: channelId2, messages: messages3 } = messages);
       const recordMessageRender2 = tmp15(hasJumpedToOriginalPost[10]).recordMessageRender;
       first(hasJumpedToOriginalPost[10]);
-      const mapped1 = messages3.map(f101915);
+      const mapped1 = messages3.map(f102032);
       let hasFetched2 = messages3.hasFetched;
       if (!hasFetched2) {
         hasFetched2 = messages3.ready && !messages3.cached;
@@ -785,7 +785,7 @@ class MessagesRenderer {
                                                                                                                                                       let tmp67 = first;
                                                                                                                                                       const tmp69 = first(hasJumpedToOriginalPost[10]);
                                                                                                                                                       const recordMessageRender = tmp69.recordMessageRender;
-                                                                                                                                                      const mapped = messages.map(f101915);
+                                                                                                                                                      const mapped = messages.map(f102032);
                                                                                                                                                       let hasFetched = messages.hasFetched;
                                                                                                                                                       if (!hasFetched) {
                                                                                                                                                         hasFetched = messages.ready && !messages.cached;
@@ -1190,7 +1190,7 @@ class MessagesRenderer {
             ({ channelId: channelId3, messages: messages3 } = tmp2);
             const tmp101 = first(hasJumpedToOriginalPost[10]);
             const recordMessageRender2 = tmp101.recordMessageRender;
-            const mapped1 = messages3.map(f101915);
+            const mapped1 = messages3.map(f102032);
             let hasFetched2 = messages3.hasFetched;
             if (!hasFetched2) {
               hasFetched2 = messages3.ready && !messages3.cached;
@@ -1357,9 +1357,9 @@ class MessagesRenderer {
         handleVisibleMessagesChange(obj);
       }
     };
-    items4 = [handleVisibleMessagesChange(tmp21(12104), obj9), ];
+    items4 = [handleVisibleMessagesChange(tmp21(12114), obj9), ];
     let obj10 = { messages: merged.messages };
-    items4[1] = handleVisibleMessagesChange(tmp15(12868).ChatTTITracker, obj10);
+    items4[1] = handleVisibleMessagesChange(tmp15(12878).ChatTTITracker, obj10);
     return c18(findMessageIndex, obj8);
   }
 }

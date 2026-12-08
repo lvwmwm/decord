@@ -1,23 +1,23 @@
-// Module ID: 8478
-// Function ID: 8479
+// Module ID: 8485
+// Function ID: 8486
 // Name: RoleSubscriptionPurchaseSystemMessage
-// Dependencies: [5035, 5057, 1071, 6492, 8403, 8437, 8438, 8432, 1419, 1416, 8405, 1113, 8407, 2]
+// Dependencies: [5038, 5060, 1071, 6495, 8410, 8444, 8445, 8439, 1419, 1416, 8412, 1113, 8414, 2]
 // Exports: createRoleSubscriptionPurchaseSystemMessage
 
-// Module 8478 (RoleSubscriptionPurchaseSystemMessage)
+// Module 8485 (RoleSubscriptionPurchaseSystemMessage)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1419 */;
-import useMessageAuthor from "useMessageAuthor" /* 6492 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8403 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8405 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8407 */;
-import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8432 */;
-import useIsStickerReplyEnabled from "useIsStickerReplyEnabled" /* 8437 */;
-import transformSticker2 from "transformSticker" /* 8438 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildStore from "GuildStore" /* 5057 */;
+import useMessageAuthor from "useMessageAuthor" /* 6495 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8410 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8412 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8414 */;
+import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8439 */;
+import useIsStickerReplyEnabled from "useIsStickerReplyEnabled" /* 8444 */;
+import transformSticker2 from "transformSticker" /* 8445 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import GuildStore from "GuildStore" /* 5060 */;
 import size from "module_2" /* 2 */;
 
 const SystemChannelFlags = Constants.SystemChannelFlags;

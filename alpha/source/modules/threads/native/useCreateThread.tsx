@@ -1,17 +1,17 @@
-// Module ID: 10977
-// Function ID: 10978
+// Module ID: 10987
+// Function ID: 10988
 // Name: useCreateThread
-// Dependencies: [5, 19, 8212, 5191, 7610, 9910, 6009, 8574, 9915, 9913, 10978, 6522, 6551, 9916, 2]
+// Dependencies: [5, 19, 8219, 5194, 7613, 9916, 6012, 8582, 9921, 9919, 10988, 6525, 6554, 9922, 2]
 // Exports: default, useCreateForumPost
 
-// Module 10977 (useCreateThread)
-import MessageConstants from "MessageConstants" /* 5191 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6009 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7610 */;
-import DraftStore from "DraftStore" /* 8212 */;
-import MessageParserDefault from "MessageParser" /* 8574 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9913 */;
-import handleUploadAttachmentErrors from "handleUploadAttachmentErrors" /* 9915 */;
+// Module 10987 (useCreateThread)
+import MessageConstants from "MessageConstants" /* 5194 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6012 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7613 */;
+import DraftStore from "DraftStore" /* 8219 */;
+import MessageParserDefault from "MessageParser" /* 8582 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9919 */;
+import handleUploadAttachmentErrors from "handleUploadAttachmentErrors" /* 9921 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -24,6 +24,7 @@ const result = size.fileFinishedImporting("modules/threads/native/useCreateThrea
 
 export default function useCreateThread(arg0) {
   let _location;
+  let constants;
   let onThreadCreated;
   let parentChannel;
   let parentMessageId;
@@ -32,7 +33,7 @@ export default function useCreateThread(arg0) {
   let useDefaultThreadName;
   ({ parentChannel, parentMessageId, threadSettings, privateThreadMode, location: _location, onThreadCreated, useDefaultThreadName } = arg0);
   const analyticsLocations = useAnalyticsLocationsDefault().analyticsLocations;
-  let obj = analyticsLocations(9910);
+  let obj = analyticsLocations(9916);
   let obj2 = {
     parentChannel,
     parentMessageId,
@@ -74,7 +75,7 @@ export function useCreateForumPost(parentChannel) {
   const threadSettings = parentChannel.threadSettings;
   let analyticsLocations;
   ({ appliedTags, onThreadCreated } = parentChannel);
-  analyticsLocations = analyticsLocations(7610)().analyticsLocations;
+  analyticsLocations = analyticsLocations(7613)().analyticsLocations;
   const useCallback = react.useCallback;
   let closure_0 = _asyncToGenerator(async (arg0) => {
     let FirstThreadMessage;
@@ -111,7 +112,7 @@ export function useCreateForumPost(parentChannel) {
   const callback = useCallback(function() {
     return closure_0(...arguments);
   }, items);
-  const tmp2 = parentChannel(9910);
+  const tmp2 = parentChannel(9916);
   let obj = { parentChannel, name: str, appliedTags, analyticsLocations, onThreadCreated, upload: callback };
   str = undefined;
   const useCreateForumPostCommon = tmp2.useCreateForumPostCommon;

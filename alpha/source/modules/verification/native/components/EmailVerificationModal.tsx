@@ -1,16 +1,16 @@
-// Module ID: 6826
-// Function ID: 6827
+// Module ID: 6829
+// Function ID: 6830
 // Name: EmailVerificationModal
-// Dependencies: [32, 19, 1389, 6827, 1071, 21, 6825, 1266, 6828, 6887, 6895, 6901, 6907, 6910, 7297, 7306, 7311, 504, 6662, 7312, 1113, 2]
+// Dependencies: [32, 19, 1389, 6830, 1071, 21, 6828, 1266, 6831, 6890, 6898, 6904, 6910, 6913, 7300, 7309, 7314, 504, 6665, 7315, 1113, 2]
 // Exports: default
 
-// Module 6826 (EmailVerificationModal)
+// Module 6829 (EmailVerificationModal)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 6825 */;
-import ChangeEmailStore from "ChangeEmailStore" /* 6827 */;
-import NavigatorHeader from "NavigatorHeader" /* 6828 */;
+import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 6828 */;
+import ChangeEmailStore from "ChangeEmailStore" /* 6830 */;
+import NavigatorHeader from "NavigatorHeader" /* 6831 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;

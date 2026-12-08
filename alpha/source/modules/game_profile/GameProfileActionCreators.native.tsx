@@ -1,13 +1,13 @@
-// Module ID: 9332
-// Function ID: 9333
+// Module ID: 9340
+// Function ID: 9341
 // Name: GameProfileActionCreators
-// Dependencies: [38, 5617, 9333, 2124, 572, 2]
+// Dependencies: [38, 5620, 9341, 2124, 572, 2]
 
-// Module 9332 (GameProfileActionCreators)
+// Module 9340 (GameProfileActionCreators)
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
 import size from "module_2" /* 2 */;
 
 let obj = {
@@ -26,7 +26,7 @@ let obj = {
     _modDef38(gameProfileModalChecks.gameId === gameId, "Passed an unexpected [gameId]. Are you passing a different one than you passed to useShouldOpenGameProfileModal?");
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     ActionSheetActionCreatorsDefault;
-    const tmp4 = asyncRequire(9333, dependencyMap.paths);
+    const tmp4 = asyncRequire(9341, dependencyMap.paths);
     const combined = "game-profile-" + gameId;
     const obj = { gameId, source, sourceUserId, hideClaim, hideLinks };
     hideClaim = undefined;
@@ -47,7 +47,7 @@ let obj = {
     ({ source, initialScrollOffset, initialTab } = gameId);
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     ActionSheetActionCreatorsDefault;
-    const tmp2 = asyncRequire(9333, dependencyMap.paths);
+    const tmp2 = asyncRequire(9341, dependencyMap.paths);
     openLazy(tmp2, "game-profile-" + gameId, { gameId, source, initialScrollOffset, initialTab });
   },
   setGameProfilePendingReturn(arg0) {

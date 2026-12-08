@@ -1,13 +1,13 @@
-// Module ID: 16607
-// Function ID: 16608
+// Module ID: 16620
+// Function ID: 16621
 // Name: SettingLayout
-// Dependencies: [19, 11777, 21, 16608, 16622, 2]
+// Dependencies: [19, 11786, 21, 16621, 16635, 2]
 
-// Module 16607 (SettingLayout)
+// Module 16620 (SettingLayout)
 import Fragment from "Fragment" /* 21 */;
-import SettingRendererConstants from "SettingRendererConstants" /* 11777 */;
-import SettingListRenderer from "SettingListRenderer" /* 16608 */;
-import SettingSegmentedControlRendererDefault from "SettingSegmentedControlRenderer" /* 16622 */;
+import SettingRendererConstants from "SettingRendererConstants" /* 11786 */;
+import SettingListRenderer from "SettingListRenderer" /* 16621 */;
+import SettingSegmentedControlRendererDefault from "SettingSegmentedControlRenderer" /* 16635 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

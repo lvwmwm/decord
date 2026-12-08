@@ -1,10 +1,10 @@
-// Module ID: 5540
-// Function ID: 5541
+// Module ID: 5543
+// Function ID: 5544
 // Name: ProcessBoostExperiment
-// Dependencies: [5398, 1454, 2]
+// Dependencies: [5401, 1454, 2]
 
-// Module 5540 (ProcessBoostExperiment)
-import Constants from "Constants" /* 5398 */;
+// Module 5543 (ProcessBoostExperiment)
+import Constants from "Constants" /* 5401 */;
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

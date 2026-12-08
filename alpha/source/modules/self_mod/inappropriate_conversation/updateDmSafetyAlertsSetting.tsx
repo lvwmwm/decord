@@ -1,10 +1,10 @@
-// Module ID: 16761
-// Function ID: 16762
+// Module ID: 16774
+// Function ID: 16775
 // Name: updateDmSafetyAlertsSetting
-// Dependencies: [5016, 1228, 2]
+// Dependencies: [5018, 1228, 2]
 // Exports: updateDmSafetyAlertsSetting
 
-// Module 16761 (updateDmSafetyAlertsSetting)
+// Module 16774 (updateDmSafetyAlertsSetting)
 import wrappers from "wrappers" /* 1228 */;
 import size from "module_2" /* 2 */;
 

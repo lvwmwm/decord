@@ -7,6 +7,5 @@
 import react_native from "react-native" /* 17 */;
 
 const StyleSheet = react_native.StyleSheet;
-const obj = { container: StyleSheet.absoluteFillObject, background: { backgroundColor: "white", borderRadius: 15 } };
 
-export const styles = StyleSheet.create(obj);
+export const styles = StyleSheet.create({ container: { flexDirection: "column-reverse", position: "absolute", top: 0, left: 0, right: 0 } });

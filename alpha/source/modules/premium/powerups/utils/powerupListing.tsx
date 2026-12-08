@@ -1,15 +1,15 @@
-// Module ID: 13428
-// Function ID: 13429
+// Module ID: 13438
+// Function ID: 13439
 // Name: powerupListing
-// Dependencies: [32, 19, 8456, 8457, 8376, 504, 2]
+// Dependencies: [32, 19, 8463, 8464, 8383, 504, 2]
 // Exports: useBuildGuildPowerupsSections
 
-// Module 13428 (powerupListing)
-import Powerups from "Powerups" /* 8376 */;
+// Module 13438 (powerupListing)
+import Powerups from "Powerups" /* 8383 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8456 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8457 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8463 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8464 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -63,6 +63,7 @@ function orderPowerupListings(items) {
   return tmp11;
 }
 function buildPowerupListings(arg0, arr, arg2) {
+  let constants;
   const items = [];
   let closure_1 = arr.reduce((acc, type) => {
     if (type.type !== constants.PERK) {

@@ -1,10 +1,10 @@
-// Module ID: 10279
-// Function ID: 10280
+// Module ID: 10289
+// Function ID: 10290
 // Name: BillingInformation
-// Dependencies: [5, 1071, 10270, 2179, 1361, 1113, 10187, 2]
+// Dependencies: [5, 1071, 10280, 2179, 1361, 1113, 10197, 2]
 // Exports: useBillingInformationNative
 
-// Module 10279 (BillingInformation)
+// Module 10289 (BillingInformation)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;

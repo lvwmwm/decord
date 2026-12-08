@@ -1,10 +1,10 @@
-// Module ID: 9973
-// Function ID: 9974
+// Module ID: 9979
+// Function ID: 9980
 // Name: ScheduledMessagesModal
-// Dependencies: [32, 19, 17, 9974, 1071, 1391, 9958, 21, 7637, 5186, 575, 1633, 1113, 1658, 5719, 5725, 6835, 9013, 1381, 6828, 5755, 9975, 504, 9976, 9971, 6645, 9996, 7570, 7610, 9920, 1091, 10003, 2179, 10004, 2]
+// Dependencies: [32, 19, 17, 9980, 1071, 1391, 9964, 21, 7640, 5189, 575, 1633, 1113, 1658, 5722, 5728, 6838, 9021, 1381, 6831, 5758, 9981, 504, 9982, 9977, 6648, 10002, 7573, 7613, 9926, 1091, 10009, 2179, 10010, 2]
 // Exports: default
 
-// Module 9973 (ScheduledMessagesModal)
+// Module 9979 (ScheduledMessagesModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,21 +13,21 @@ import intl2 from "intl" /* 1113 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import PremiumUtils from "PremiumUtils" /* 2179 */;
-import spring_spring from "spring/spring" /* 5719 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7610 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
-import HeaderShared from "HeaderShared" /* 9013 */;
-import PremiumUpsellUtils from "PremiumUpsellUtils" /* 9920 */;
-import ScheduledMessagesConstants from "ScheduledMessagesConstants" /* 9958 */;
-import ScheduledMessageActionCreators from "ScheduledMessageActionCreators" /* 9975 */;
-import ScheduledMessageCardDefault from "ScheduledMessageCard" /* 9976 */;
-import usePremiumFeatureUpsellGetNitroDefault from "usePremiumFeatureUpsellGetNitro" /* 10003 */;
-import NitroLimitUpsellBarDefault from "NitroLimitUpsellBar" /* 10004 */;
+import spring_spring from "spring/spring" /* 5722 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7613 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7640 */;
+import HeaderShared from "HeaderShared" /* 9021 */;
+import PremiumUpsellUtils from "PremiumUpsellUtils" /* 9926 */;
+import ScheduledMessagesConstants from "ScheduledMessagesConstants" /* 9964 */;
+import ScheduledMessageActionCreators from "ScheduledMessageActionCreators" /* 9981 */;
+import ScheduledMessageCardDefault from "ScheduledMessageCard" /* 9982 */;
+import usePremiumFeatureUpsellGetNitroDefault from "usePremiumFeatureUpsellGetNitro" /* 10009 */;
+import NitroLimitUpsellBarDefault from "NitroLimitUpsellBar" /* 10010 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ScheduledMessageStore from "ScheduledMessageStore" /* 9974 */;
+import ScheduledMessageStore from "ScheduledMessageStore" /* 9980 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size_mod from "module_2" /* 2 */;
 
 let _require, item, set;
@@ -42,9 +42,9 @@ let tmp2;
 let tmp4;
 let unpackModuleId;
 const PlatformUtils = tmp4(1381);
-const springPresets = tmp2(5725);
-const NavigatorHeader = tmp4(6828);
-const _mod6835 = tmp4(6835);
+const springPresets = tmp2(5728);
+const NavigatorHeader = tmp4(6831);
+const _mod6838 = tmp4(6838);
 function keyExtractor(scheduledMessageId) {
   return scheduledMessageId.scheduledMessageId;
 }
@@ -230,11 +230,11 @@ export default function ScheduledMessagesModal() {
     },
     headerTitleAlign: "center",
     headerStatusBarHeight: num + tmp2(575).space.PX_8,
-    headerLeft: tmp4Result2.getHeaderCloseButton(tmp2(5755).pop),
+    headerLeft: tmp4Result2.getHeaderCloseButton(tmp2(5758).pop),
     headerLeftContainerStyle: null,
     headerRightContainerStyle: null
   };
-  const Header = _mod6835.Header;
+  const Header = _mod6838.Header;
   num = 0;
   const tmp11 = closure_11;
   const tmp12 = View;

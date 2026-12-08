@@ -1,10 +1,10 @@
-// Module ID: 9691
-// Function ID: 9692
+// Module ID: 9698
+// Function ID: 9699
 // Name: Iterable
 // Dependencies: [2]
 // Exports: chain
 
-// Module 9691 (Iterable)
+// Module 9698 (Iterable)
 import size from "module_2" /* 2 */;
 
 class Chained {

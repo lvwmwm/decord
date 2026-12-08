@@ -1,13 +1,13 @@
-// Module ID: 18149
-// Function ID: 18150
+// Module ID: 18163
+// Function ID: 18164
 // Name: PanelsNavigationUtils
-// Dependencies: [5363, 5362, 1510, 1271, 2]
+// Dependencies: [5366, 5365, 1510, 1271, 2]
 // Exports: convertLandscapeToPortraitScreens, convertPortraitToLandscapeScreens
 
-// Module 18149 (PanelsNavigationUtils)
+// Module 18163 (PanelsNavigationUtils)
 import v1 from "v1" /* 1271 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5362 */;
-import RootNavigationRef from "RootNavigationRef" /* 5363 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5365 */;
+import RootNavigationRef from "RootNavigationRef" /* 5366 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/panels/PanelsNavigationUtils.tsx");

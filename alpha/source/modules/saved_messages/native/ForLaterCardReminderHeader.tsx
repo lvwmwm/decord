@@ -1,13 +1,13 @@
-// Module ID: 11532
-// Function ID: 11533
+// Module ID: 11541
+// Function ID: 11542
 // Name: ForLaterCardReminderHeader
-// Dependencies: [21, 11522, 9986, 5926, 2]
+// Dependencies: [21, 11531, 9992, 5929, 2]
 // Exports: ForLaterCardReminderHeader
 
-// Module 11532 (ForLaterCardReminderHeader)
+// Module 11541 (ForLaterCardReminderHeader)
 import Fragment from "Fragment" /* 21 */;
-import ClockIcon from "ClockIcon" /* 5926 */;
-import SavedMessageUtils from "SavedMessageUtils" /* 11522 */;
+import ClockIcon from "ClockIcon" /* 5929 */;
+import SavedMessageUtils from "SavedMessageUtils" /* 11531 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -28,7 +28,7 @@ export function ForLaterCardReminderHeader(savedMessage) {
   const dueInString = useDueInString(obj);
   let tmp8 = null;
   if (null != savedMessage.saveData.dueAt) {
-    const ForLaterCardStatusHeader = tmp(9986).ForLaterCardStatusHeader;
+    const ForLaterCardStatusHeader = tmp(9992).ForLaterCardStatusHeader;
     tmp8 = <ForLaterCardStatusHeader IconComponent={ClockIcon.ClockIcon} label={tmp6} isCritical={tmp7} actions={actions} />;
   }
   return tmp8;

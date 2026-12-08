@@ -103,13 +103,13 @@ export function parseServerPerks(perks) {
     return { activePerksBitmask: perks.active_perks_bitmask, configByPerk: obj2, rulesVersion: perks.rules_version };
   }
 }
-export function hasPerk(perks, MONTHLY_ORBS) {
+export function hasPerk(perks, INCREASED_GROUP_DM_SIZE_LIMIT) {
   if (null == perks) {
     return false;
   } else {
     const activePerksBitmask = perks.activePerksBitmask;
     const _Math = Math;
-    const rounded = Math.floor(MONTHLY_ORBS / 64);
+    const rounded = Math.floor(INCREASED_GROUP_DM_SIZE_LIMIT / 64);
     let hasItem = rounded < activePerksBitmask.length;
     if (hasItem) {
       const has = BigFlagUtilsAll.has;
@@ -117,7 +117,7 @@ export function hasPerk(perks, MONTHLY_ORBS) {
       const deserializer = BigFlagUtilsAll;
       const deserializeResult = deserializer.deserialize(activePerksBitmask[rounded]);
       const obj = BigFlagUtilsAll;
-      hasItem = has(deserializeResult, obj.getFlag(MONTHLY_ORBS % 64));
+      hasItem = has(deserializeResult, obj.getFlag(INCREASED_GROUP_DM_SIZE_LIMIT % 64));
     }
     return hasItem;
   }

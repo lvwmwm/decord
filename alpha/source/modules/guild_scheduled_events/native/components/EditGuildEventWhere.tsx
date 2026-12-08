@@ -1,24 +1,24 @@
-// Module ID: 9119
-// Function ID: 9120
+// Module ID: 9127
+// Function ID: 9128
 // Name: EditGuildEventWhere
-// Dependencies: [32, 19, 5035, 5118, 5818, 5041, 1071, 21, 5186, 1113, 9084, 504, 1505, 9120, 9091, 5708, 5722, 2023, 9083, 5195, 9089, 9173, 2174, 9174, 9175, 2]
+// Dependencies: [32, 19, 5038, 5121, 5821, 5044, 1071, 21, 5189, 1113, 9092, 504, 1505, 9128, 9099, 5711, 5725, 2023, 9091, 5198, 9097, 9181, 2174, 9182, 9183, 2]
 // Exports: default
 
-// Module 9119 (EditGuildEventWhere)
+// Module 9127 (EditGuildEventWhere)
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2023 */;
 import _modDef2174 from "module_2174" /* 2174 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5195 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5818 */;
-import EditGuildEventUtils from "EditGuildEventUtils" /* 9083 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9175 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5198 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5821 */;
+import EditGuildEventUtils from "EditGuildEventUtils" /* 9091 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9183 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5041 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import PermissionStore from "PermissionStore" /* 5121 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5044 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -200,7 +200,7 @@ export default function EditGuildEventWhere(guild) {
     entityType: guildEvent.entityType,
     onChange: function handleChangeEventEntityType(entityType) {
       _undefined(null);
-      const obj = { entityType, scheduledEndTime: "t" };
+      const obj = { entityType, scheduledEndTime: "isArray" };
       if (entityType === constants.EXTERNAL) {
         let obj2 = _modDef2174(guildEvent.scheduledStartTime);
         const tmp2 = importDefault;

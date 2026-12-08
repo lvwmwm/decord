@@ -1,14 +1,14 @@
-// Module ID: 12515
-// Function ID: 12516
+// Module ID: 12525
+// Function ID: 12526
 // Name: handleForwardBreadcrumb
-// Dependencies: [5, 5035, 5057, 1071, 8935, 6580, 6584, 1258, 7676, 2]
+// Dependencies: [5, 5038, 5060, 1071, 8943, 6583, 6587, 1258, 7680, 2]
 // Exports: default
 
-// Module 12515 (handleForwardBreadcrumb)
-import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 8935 */;
+// Module 12525 (handleForwardBreadcrumb)
+import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 8943 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildStore from "GuildStore" /* 5057 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import GuildStore from "GuildStore" /* 5060 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -19,6 +19,7 @@ let metroImportDefault;
 let metroRequire;
 let obj = function _handleForwardBreadcrumb() {
   let channel;
+  let constants;
   obj = _asyncToGenerator(async (arg0, value) => {
     let obj2;
     let obj7;

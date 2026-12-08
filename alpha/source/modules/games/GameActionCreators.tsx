@@ -1,14 +1,14 @@
-// Module ID: 9304
-// Function ID: 9305
+// Module ID: 9312
+// Function ID: 9313
 // Name: GameActionCreators
-// Dependencies: [5, 2145, 1071, 1287, 572, 5030, 12, 2]
+// Dependencies: [5, 2145, 1071, 1287, 572, 5032, 12, 2]
 // Exports: fetchGamesWithSupplementalData
 
-// Module 9304 (GameActionCreators)
+// Module 9312 (GameActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import Timers from "Timers" /* 5030 */;
+import Timers from "Timers" /* 5032 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GameStore from "GameStore" /* 2145 */;
 import size from "module_2" /* 2 */;
@@ -19,6 +19,7 @@ function requestGames() {
   return obj(...arguments);
 }
 let obj = function _requestGames() {
+  let constants;
   obj = _asyncToGenerator(async (arg0, value) => {
     let closure_0;
     let obj5;

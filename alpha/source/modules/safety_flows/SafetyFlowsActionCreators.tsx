@@ -1,19 +1,20 @@
-// Module ID: 20862
-// Function ID: 20863
+// Module ID: 20875
+// Function ID: 20876
 // Name: SafetyFlowsActionCreators
-// Dependencies: [5, 1071, 5860, 1266, 5862, 2]
+// Dependencies: [5, 1071, 5863, 1266, 5865, 2]
 // Exports: completeTask, getCurrentTask, resendVerificationCode
 
-// Module 20862 (SafetyFlowsActionCreators)
+// Module 20875 (SafetyFlowsActionCreators)
 import Constants from "Constants" /* 1071 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5860 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5863 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
 let closure_1, closure_2, closure_3, flow_id;
 
 let obj = function _getCurrentTask() {
+  let constants;
   obj = _asyncToGenerator(async () => {
     let c1;
     let c2;
@@ -32,6 +33,7 @@ let obj = function _getCurrentTask() {
   return obj(...arguments);
 };
 obj = function _completeTask() {
+  let constants;
   obj = _asyncToGenerator(async (body) => {
     let c2 = 0;
     let c1 = 0;
@@ -48,6 +50,7 @@ obj = function _completeTask() {
   return obj(...arguments);
 };
 obj = function _resendVerificationCode() {
+  let constants;
   obj = _asyncToGenerator(async (flow_id) => {
     let c5 = 0;
     let c6 = 0;

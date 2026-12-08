@@ -1,15 +1,15 @@
-// Module ID: 19714
-// Function ID: 19715
+// Module ID: 19727
+// Function ID: 19728
 // Name: LeaveActivityButton
-// Dependencies: [19, 5384, 21, 5722, 13759, 1113, 9842, 2]
+// Dependencies: [19, 5387, 21, 5725, 13769, 1113, 9848, 2]
 
-// Module 19714 (LeaveActivityButton)
+// Module 19727 (LeaveActivityButton)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1113 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5384 */;
-import components_Button_Button from "components/Button/Button" /* 5722 */;
-import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 9842 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13759 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5387 */;
+import components_Button_Button from "components/Button/Button" /* 5725 */;
+import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 9848 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13769 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,28 +1,28 @@
-// Module ID: 14569
-// Function ID: 14570
+// Module ID: 14578
+// Function ID: 14579
 // Name: StartEventModal
-// Dependencies: [5, 32, 19, 17, 5035, 5057, 5041, 9078, 21, 5186, 575, 5755, 6809, 1113, 1188, 7402, 5708, 14568, 504, 9075, 14570, 7568, 7974, 14573, 5722, 2]
+// Dependencies: [5, 32, 19, 17, 5038, 5060, 5044, 9086, 21, 5189, 575, 5758, 6812, 1113, 1188, 7405, 5711, 14577, 504, 9083, 14579, 7571, 7978, 14582, 5725, 2]
 // Exports: default
 
-// Module 14569 (StartEventModal)
+// Module 14578 (StartEventModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
-import Pressables from "Pressables" /* 6809 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7402 */;
-import GuildEventModalConstants from "GuildEventModalConstants" /* 9078 */;
-import GuildEventCardDefault from "GuildEventCard" /* 14568 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5758 */;
+import Pressables from "Pressables" /* 6812 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7405 */;
+import GuildEventModalConstants from "GuildEventModalConstants" /* 9086 */;
+import GuildEventCardDefault from "GuildEventCard" /* 14577 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5041 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import GuildStore from "GuildStore" /* 5060 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5044 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let c0, c1;

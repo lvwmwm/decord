@@ -1,15 +1,15 @@
-// Module ID: 18019
-// Function ID: 18020
+// Module ID: 18033
+// Function ID: 18034
 // Name: InGameDMsSetting
-// Dependencies: [19, 8417, 5011, 1197, 1113, 11776, 2]
+// Dependencies: [19, 8424, 5013, 1197, 1113, 11785, 2]
 
-// Module 18019 (InGameDMsSetting)
+// Module 18033 (InGameDMsSetting)
 import intl4 from "intl" /* 1113 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import UserSettings from "UserSettings" /* 5011 */;
-import SettingsConstants from "SettingsConstants" /* 8417 */;
+import UserSettings from "UserSettings" /* 5013 */;
+import SettingsConstants from "SettingsConstants" /* 8424 */;
 import react from "react" /* 19 */;
-import SettingBuilders from "SettingBuilders" /* 11776 */;
+import SettingBuilders from "SettingBuilders" /* 11785 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

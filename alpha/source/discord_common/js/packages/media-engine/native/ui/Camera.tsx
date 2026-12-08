@@ -1,11 +1,11 @@
-// Module ID: 5427
-// Function ID: 5428
+// Module ID: 5430
+// Function ID: 5431
 // Name: Camera
-// Dependencies: [19, 21, 5423, 2]
+// Dependencies: [19, 21, 5426, 2]
 
-// Module 5427 (Camera)
+// Module 5430 (Camera)
 import Fragment from "Fragment" /* 21 */;
-import VideoDefault from "Video" /* 5423 */;
+import VideoDefault from "Video" /* 5426 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 

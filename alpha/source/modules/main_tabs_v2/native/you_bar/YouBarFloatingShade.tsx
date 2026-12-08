@@ -1,24 +1,24 @@
-// Module ID: 18630
-// Function ID: 18631
+// Module ID: 18643
+// Function ID: 18644
 // Name: YouBarFloatingShade
-// Dependencies: [19, 17, 5210, 17116, 18513, 21, 5186, 504, 5699, 575, 17119, 1499, 5365, 18172, 5356, 1089, 5735, 2]
+// Dependencies: [19, 17, 5213, 17130, 18526, 21, 5189, 504, 5702, 575, 17133, 1499, 5368, 18186, 5359, 1089, 5738, 2]
 
-// Module 18630 (YouBarFloatingShade)
+// Module 18643 (YouBarFloatingShade)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
-import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5356 */;
-import useChatLayoutDefault from "useChatLayout" /* 5365 */;
-import useToken2 from "useToken" /* 5699 */;
-import LinearGradientDefault from "LinearGradient" /* 5735 */;
-import YouBarConstants from "YouBarConstants" /* 17116 */;
-import useYouBarTotalHeight from "useYouBarTotalHeight" /* 17119 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18513 */;
+import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5359 */;
+import useChatLayoutDefault from "useChatLayout" /* 5368 */;
+import useToken2 from "useToken" /* 5702 */;
+import LinearGradientDefault from "LinearGradient" /* 5738 */;
+import YouBarConstants from "YouBarConstants" /* 17130 */;
+import useYouBarTotalHeight from "useYouBarTotalHeight" /* 17133 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 18526 */;
 import react from "react" /* 19 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5210 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5213 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size_mod from "module_2" /* 2 */;
 
 let c9;
@@ -45,7 +45,7 @@ const memoResult = react.memo(function YouBarFloatingShade() {
     width = tmp7 + GUILD_LIST_WIDTH;
   }
   const tmp2Result = client_themes_ClientThemesUtils;
-  const gradientValue = tmp2Result.useGradientValue(tmp2(5356).GradientPercentage.END);
+  const gradientValue = tmp2Result.useGradientValue(tmp2(5359).GradientPercentage.END);
   const tmp2Result6 = useToken2;
   const token = tmp2Result6.useToken(tmp6(575).colors.BACKGROUND_BASE_LOWER);
   const items = [ClientThemesBackgroundStore];

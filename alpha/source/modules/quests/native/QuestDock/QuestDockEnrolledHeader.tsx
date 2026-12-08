@@ -1,23 +1,23 @@
-// Module ID: 17210
-// Function ID: 17211
+// Module ID: 17224
+// Function ID: 17225
 // Name: QuestDockEnrolledHeader
-// Dependencies: [32, 19, 17, 17113, 21, 575, 5186, 17145, 9659, 14495, 6055, 5746, 17155, 5708, 2]
+// Dependencies: [32, 19, 17, 17127, 21, 575, 5189, 17159, 9667, 14503, 6058, 5749, 17169, 5711, 2]
 
-// Module 17210 (QuestDockEnrolledHeader)
+// Module 17224 (QuestDockEnrolledHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5746 */;
-import QuestTypes from "QuestTypes" /* 6055 */;
-import hooks_QuestHooks from "hooks/QuestHooks" /* 9659 */;
-import QuestCopyHooks from "QuestCopyHooks" /* 14495 */;
-import QuestDockConstants from "QuestDockConstants" /* 17113 */;
-import QuestDockCreativeContext from "QuestDockCreativeContext" /* 17145 */;
-import QuestProgressIndicatorDefault from "QuestProgressIndicator" /* 17155 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5749 */;
+import QuestTypes from "QuestTypes" /* 6058 */;
+import hooks_QuestHooks from "hooks/QuestHooks" /* 9667 */;
+import QuestCopyHooks from "QuestCopyHooks" /* 14503 */;
+import QuestDockConstants from "QuestDockConstants" /* 17127 */;
+import QuestDockCreativeContext from "QuestDockCreativeContext" /* 17159 */;
+import QuestProgressIndicatorDefault from "QuestProgressIndicator" /* 17169 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

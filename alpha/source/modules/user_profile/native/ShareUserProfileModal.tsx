@@ -1,28 +1,28 @@
-// Module ID: 15657
-// Function ID: 15658
+// Module ID: 15670
+// Function ID: 15671
 // Name: ShareUserProfileModal
-// Dependencies: [5, 32, 19, 17, 8951, 8952, 21, 5186, 575, 14660, 2124, 5630, 1113, 15656, 15658, 15659, 1257, 8975, 5748, 5899, 9009, 5619, 5620, 7643, 5898, 1499, 1381, 9012, 7855, 5913, 10545, 13769, 13779, 2]
+// Dependencies: [5, 32, 19, 17, 8959, 8960, 21, 5189, 575, 14669, 2124, 5633, 1113, 15669, 15671, 15672, 1257, 8983, 5751, 5902, 9017, 5622, 5623, 7647, 5901, 1499, 1381, 9020, 7859, 5916, 10555, 13779, 13789, 2]
 // Exports: default
 
-// Module 15657 (ShareUserProfileModal)
+// Module 15670 (ShareUserProfileModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import HapticUtils from "HapticUtils" /* 5619 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5620 */;
-import ToastUtils from "ToastUtils" /* 5898 */;
-import LinkIcon from "LinkIcon" /* 5913 */;
-import ClipboardUtils from "ClipboardUtils" /* 7643 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7855 */;
-import ForwardConstants from "ForwardConstants" /* 8951 */;
-import UserRowConstants from "UserRowConstants" /* 8952 */;
-import getUserProfileLinkDefault from "getUserProfileLink" /* 15658 */;
+import HapticUtils from "HapticUtils" /* 5622 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5623 */;
+import ToastUtils from "ToastUtils" /* 5901 */;
+import LinkIcon from "LinkIcon" /* 5916 */;
+import ClipboardUtils from "ClipboardUtils" /* 7647 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 7859 */;
+import ForwardConstants from "ForwardConstants" /* 8959 */;
+import UserRowConstants from "UserRowConstants" /* 8960 */;
+import getUserProfileLinkDefault from "getUserProfileLink" /* 15671 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let _undefined, c3, dependencyMap;
@@ -232,9 +232,9 @@ export default function ShareUserProfileModal(userId) {
       intl = intl5.intl;
       return React4(HeaderActionButton, obj);
     },
-    onClose: tmp16(15656).closeShareUserProfileModal
+    onClose: tmp16(15669).closeShareUserProfileModal
   };
-  const tmp15 = memo(9012);
+  const tmp15 = memo(9020);
   intl = userId(1113).intl;
   formatToPlainStringResult = undefined;
   const tmp7 = MAX_DESTINATION_COUNT;
@@ -245,12 +245,12 @@ export default function ShareUserProfileModal(userId) {
   }
   items4 = [tmp14(tmp15, obj2), ];
   let obj4 = { style: tmp.container, children: items5 };
-  items5 = [tmp14(tmp10(10545), { absolute: true }), , ];
+  items5 = [tmp14(tmp10(10555), { absolute: true }), , ];
   let obj5 = { disableGradient: true, disableStickySections: true, initialSelectedDestinations, insetEnd: 0, onSelectedDestinationChange: tmp6, rowMode: UserRowModes.TOGGLE, disableSelection: tmp8 };
-  items5[1] = closure_9(memo(13769), obj5);
+  items5[1] = closure_9(memo(13779), obj5);
   let obj6 = { disabled: tmp4, floatingBackgroundColor: tmp.container.backgroundColor, isVisible: length > 0, loading: tmp4, onPress: tmp18, text: stringResult };
   tmp18 = undefined;
-  const ModalFloatingAction = tmp16(13779).ModalFloatingAction;
+  const ModalFloatingAction = tmp16(13789).ModalFloatingAction;
   if (!tmp4) {
     tmp18 = callback;
   }

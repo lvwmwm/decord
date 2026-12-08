@@ -1,37 +1,37 @@
-// Module ID: 6672
-// Function ID: 6673
+// Module ID: 6675
+// Function ID: 6676
 // Name: MarkupRules
-// Dependencies: [32, 717, 5035, 5092, 5057, 1389, 1071, 6673, 6674, 6675, 1113, 6677, 5095, 5803, 5242, 6678, 2073, 6679, 6680, 6683, 5132, 6685, 6693, 6694, 6695, 6696, 6671, 6697, 12, 6793, 2]
+// Dependencies: [32, 717, 5038, 5095, 5060, 1389, 1071, 6676, 6677, 6678, 1113, 6680, 5098, 5806, 5245, 6681, 2073, 6682, 6683, 6686, 5135, 6688, 6696, 6697, 6698, 6699, 6674, 6700, 12, 6796, 2]
 // Exports: hydrateCommandMention
 
-// Module 6672 (MarkupRules)
+// Module 6675 (MarkupRules)
 import intl2 from "intl" /* 1113 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5132 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5803 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6673 */;
-import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6674 */;
-import MarkupLinkRule from "MarkupLinkRule" /* 6675 */;
-import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6677 */;
-import StaticRouteRendering from "StaticRouteRendering" /* 6678 */;
-import MarkupTextRuleDefault from "MarkupTextRule" /* 6679 */;
-import MarkupChannelMentionRuleDefault from "MarkupChannelMentionRule" /* 6680 */;
-import MarkupAttachmentLinkRuleDefault from "MarkupAttachmentLinkRule" /* 6683 */;
-import getSoundmojiASTFromString from "getSoundmojiASTFromString" /* 6685 */;
-import TimestampUtils from "TimestampUtils" /* 6693 */;
-import MarkupHeadingRuleDefault from "MarkupHeadingRule" /* 6694 */;
-import MarkupListRuleDefault from "MarkupListRule" /* 6695 */;
-import MarkupSubtextRuleDefault from "MarkupSubtextRule" /* 6696 */;
-import PlatformMarkupRulesDefault from "PlatformMarkupRules" /* 6697 */;
-import MarkupRulesUtils from "MarkupRulesUtils" /* 6793 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5135 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5806 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6676 */;
+import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6677 */;
+import MarkupLinkRule from "MarkupLinkRule" /* 6678 */;
+import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6680 */;
+import StaticRouteRendering from "StaticRouteRendering" /* 6681 */;
+import MarkupTextRuleDefault from "MarkupTextRule" /* 6682 */;
+import MarkupChannelMentionRuleDefault from "MarkupChannelMentionRule" /* 6683 */;
+import MarkupAttachmentLinkRuleDefault from "MarkupAttachmentLinkRule" /* 6686 */;
+import getSoundmojiASTFromString from "getSoundmojiASTFromString" /* 6688 */;
+import TimestampUtils from "TimestampUtils" /* 6696 */;
+import MarkupHeadingRuleDefault from "MarkupHeadingRule" /* 6697 */;
+import MarkupListRuleDefault from "MarkupListRule" /* 6698 */;
+import MarkupSubtextRuleDefault from "MarkupSubtextRule" /* 6699 */;
+import PlatformMarkupRulesDefault from "PlatformMarkupRules" /* 6700 */;
+import MarkupRulesUtils from "MarkupRulesUtils" /* 6796 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _toArray from "_toArray" /* 717 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildRoleStore from "GuildRoleStore" /* 5092 */;
-import GuildStore from "GuildStore" /* 5057 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import GuildRoleStore from "GuildRoleStore" /* 5095 */;
+import GuildStore from "GuildStore" /* 5060 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import module_2073_mod from "module_2073" /* 2073 */;
-import combineMarkupRules_mod from "combineMarkupRules" /* 6671 */;
+import combineMarkupRules_mod from "combineMarkupRules" /* 6674 */;
 import module_12_mod from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 
@@ -146,7 +146,7 @@ const parse6 = function parse(arg0, arg1, returnMentionIds) {
     const items = [];
     const arr = _toArray(arg0[1].split(" "));
     HermesBuiltin.arraySpread(items, arr.slice(1), 0);
-    const mapped = items.map(f91464);
+    const mapped = items.map(f91575);
     const _HermesInternal = HermesInternal;
     obj2 = { type: "commandMention", channelId: returnMentionIds.channelId, commandId: arg0[2], commandName: arg0[1], commandKey: "" + arg0[2] + mapped.join(""), content: items1 };
     const _HermesInternal2 = HermesInternal;
@@ -246,7 +246,7 @@ const parse14 = function parse(arg0, arg1, guildId) {
   const tmp = _slicedToArray(arg0, 3);
   return hydrateStaticRouteLink(tmp[1], tmp[2], guildId);
 };
-const f91464 = (item) => "" + SUB_COMMAND_KEY_SEPARATOR + item;
+const f91575 = (item) => "" + SUB_COMMAND_KEY_SEPARATOR + item;
 function parseLink(arg0) {
   let items;
   let obj3;
@@ -303,7 +303,7 @@ function hydrateRoleMention(roleId, guildId) {
     }
     let hasEnhancedRoleColorsForRole = getHasEnhancedRoleColorsForRole(id, role);
     if (hasEnhancedRoleColorsForRole) {
-      const tmp19Result = tmp19(5095);
+      const tmp19Result = tmp19(5098);
       hasEnhancedRoleColorsForRole = !tmp19Result.getIsDefaultErc(role);
     }
     const obj2 = { type: "mention", channelId: guildId.channelId, guildId: id1, roleId, roleColor: role.color, roleColors: tmp11, roleName: "@" + role.name, color: null, colorString: null, content: items };
@@ -359,7 +359,7 @@ function hydrateUserMention(everyoneOrHere, channelId) {
       let nickname = obj2.getNickname(channel.getGuildId(), channelId.channelId, str);
       const tmp4 = importDefault;
       if (nickname == null) {
-        const tmp4Result = tmp4(5242);
+        const tmp4Result = tmp4(5245);
         nickname = tmp4Result.getName(str);
       }
       str1 = nickname;
@@ -779,7 +779,7 @@ export function hydrateCommandMention(name, commandId, channelId) {
   let items1;
   const items = [..._toArray(name.split(" ")).slice(1)];
   _toArray(name.split(" "));
-  const mapped = items.map(f91464);
+  const mapped = items.map(f91575);
   const obj = { type: "commandMention", channelId: channelId.channelId, commandId, commandName: name, commandKey: "" + commandId + mapped.join(""), content: items1 };
   items1 = [{ type: "text", content: "" + name }];
   ({ type: "text", content: "" + name });

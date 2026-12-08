@@ -1,16 +1,16 @@
-// Module ID: 8195
-// Function ID: 8196
+// Module ID: 8202
+// Function ID: 8203
 // Name: FormText
-// Dependencies: [19, 21, 5186, 6049, 575, 1188, 2]
+// Dependencies: [19, 21, 5189, 6052, 575, 1188, 2]
 // Exports: default
 
-// Module 8195 (FormText)
+// Module 8202 (FormText)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import LegacyTokens from "LegacyTokens" /* 6049 */;
+import LegacyTokens from "LegacyTokens" /* 6052 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

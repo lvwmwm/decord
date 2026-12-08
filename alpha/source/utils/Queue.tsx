@@ -1,9 +1,9 @@
-// Module ID: 6512
-// Function ID: 6513
+// Module ID: 6515
+// Function ID: 6516
 // Name: Queue
 // Dependencies: [3, 8, 2]
 
-// Module 6512 (Queue)
+// Module 6515 (Queue)
 import LoggerDefault from "Logger" /* 3 */;
 import DequeDefault from "Deque" /* 8 */;
 import size from "module_2" /* 2 */;

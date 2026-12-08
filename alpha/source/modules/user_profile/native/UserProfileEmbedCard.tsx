@@ -1,20 +1,20 @@
-// Module ID: 11787
-// Function ID: 11788
+// Module ID: 11796
+// Function ID: 11797
 // Name: UserProfileEmbedCard
-// Dependencies: [5098, 5128, 1389, 7787, 1089, 575, 5011, 8406, 8379, 8733, 5803, 8604, 2]
+// Dependencies: [5101, 5131, 1389, 7791, 1089, 575, 5013, 8413, 8386, 8741, 5806, 8612, 2]
 // Exports: userProfileEmbedCardKey
 
-// Module 11787 (UserProfileEmbedCard)
+// Module 11796 (UserProfileEmbedCard)
 import nativeDefault from "native" /* 575 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5803 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8379 */;
-import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8406 */;
-import NativeChatCapabilities from "NativeChatCapabilities" /* 8604 */;
-import useDisplayProfile from "useDisplayProfile" /* 8733 */;
-import GuildMemberStore from "GuildMemberStore" /* 5098 */;
-import RelationshipStore from "RelationshipStore" /* 5128 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5806 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8386 */;
+import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8413 */;
+import NativeChatCapabilities from "NativeChatCapabilities" /* 8612 */;
+import useDisplayProfile from "useDisplayProfile" /* 8741 */;
+import GuildMemberStore from "GuildMemberStore" /* 5101 */;
+import RelationshipStore from "RelationshipStore" /* 5131 */;
 import UserStore from "UserStore" /* 1389 */;
-import UserProfileStore from "UserProfileStore" /* 7787 */;
+import UserProfileStore from "UserProfileStore" /* 7791 */;
 import ColorUtils from "utils/ColorUtils" /* 1089 */;
 import size from "module_2" /* 2 */;
 
@@ -53,7 +53,7 @@ function readUserProfileEmbedCard(code, guild_id, id) {
         }
         tmp8 = str;
       } else {
-        const IgnoreProfileSpeedbumpDisabled = tmp16(5011).IgnoreProfileSpeedbumpDisabled;
+        const IgnoreProfileSpeedbumpDisabled = tmp16(5013).IgnoreProfileSpeedbumpDisabled;
         tmp8 = null;
       }
     } else {

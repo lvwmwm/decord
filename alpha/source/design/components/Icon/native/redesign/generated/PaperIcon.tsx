@@ -1,14 +1,14 @@
-// Module ID: 14601
-// Function ID: 14602
+// Module ID: 14610
+// Function ID: 14611
 // Name: PaperIcon
-// Dependencies: [19, 21, 575, 5903, 14602, 2]
+// Dependencies: [19, 21, 575, 5906, 14611, 2]
 // Exports: PaperIcon
 
-// Module 14601 (PaperIcon)
+// Module 14610 (PaperIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5903 */;
-import AssetRegistry from "AssetRegistry" /* 14602 */;
+import BaseIconImage2 from "BaseIconImage" /* 5906 */;
+import AssetRegistry from "AssetRegistry" /* 14611 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

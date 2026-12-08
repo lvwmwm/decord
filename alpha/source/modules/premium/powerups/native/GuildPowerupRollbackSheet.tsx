@@ -1,16 +1,16 @@
-// Module ID: 13427
-// Function ID: 13428
+// Module ID: 13437
+// Function ID: 13438
 // Name: GuildPowerupRollbackSheet
-// Dependencies: [21, 10732, 5722, 2]
+// Dependencies: [21, 10742, 5725, 2]
 // Exports: default
 
-// Module 13427 (GuildPowerupRollbackSheet)
+// Module 13437 (GuildPowerupRollbackSheet)
 import Fragment from "Fragment" /* 21 */;
-import PromoSheet2 from "PromoSheet" /* 10732 */;
+import PromoSheet2 from "PromoSheet" /* 10742 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;
-const components_Button_Button = tmp2(5722);
+const components_Button_Button = tmp2(5725);
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/premium/powerups/native/GuildPowerupRollbackSheet.tsx");
 

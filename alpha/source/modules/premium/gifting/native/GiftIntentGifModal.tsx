@@ -1,23 +1,23 @@
-// Module ID: 12298
-// Function ID: 12299
+// Module ID: 12308
+// Function ID: 12309
 // Name: GiftIntentGifModal
-// Dependencies: [32, 5, 19, 17, 5035, 1071, 5191, 21, 5186, 575, 6009, 8574, 1258, 7637, 7296, 504, 7398, 1113, 12299, 11102, 5722, 5755, 6662, 6828, 7312, 2]
+// Dependencies: [32, 5, 19, 17, 5038, 1071, 5194, 21, 5189, 575, 6012, 8582, 1258, 7640, 7299, 504, 7401, 1113, 12309, 11112, 5725, 5758, 6665, 6831, 7315, 2]
 // Exports: default
 
-// Module 12298 (GiftIntentGifModal)
+// Module 12308 (GiftIntentGifModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1113 */;
-import MessageConstants from "MessageConstants" /* 5191 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
-import NavigatorHeader from "NavigatorHeader" /* 6828 */;
+import MessageConstants from "MessageConstants" /* 5194 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5758 */;
+import NavigatorHeader from "NavigatorHeader" /* 6831 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -264,7 +264,7 @@ const result = size.fileFinishedImporting("modules/premium/gifting/native/GiftIn
 
 export default function GiftIntentGifModal(arg0) {
   let onDismiss;
-  const f102971 = () => {
+  const f103087 = () => {
     let channelId;
     let giftIntentType;
     let intl;
@@ -293,7 +293,7 @@ export default function GiftIntentGifModal(arg0) {
       onDismiss();
     }
   }, items);
-  obj = { initialRouteName: constants.GIFT_INTENT_GIF, screens: require("react")(f102971) };
-  require("react")(f102971);
+  obj = { initialRouteName: constants.GIFT_INTENT_GIF, screens: require("react")(f103087) };
+  require("react")(f103087);
   return closure_10(require("Navigator").Navigator, obj);
 };

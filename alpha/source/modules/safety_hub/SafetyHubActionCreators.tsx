@@ -1,17 +1,17 @@
-// Module ID: 12454
-// Function ID: 12455
+// Module ID: 12464
+// Function ID: 12465
 // Name: SafetyHubActionCreators
-// Dependencies: [5, 502, 8007, 7981, 1071, 572, 1287, 5800, 7980, 2]
+// Dependencies: [5, 502, 8011, 7985, 1071, 572, 1287, 5803, 7984, 2]
 // Exports: getSafetyHubDataForClassification, requestReview, requestSuspendedUserAgeVerification, resetAgeCheckStatus
 
-// Module 12454 (SafetyHubActionCreators)
+// Module 12464 (SafetyHubActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SafetyHubStore from "SafetyHubStore" /* 8007 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 7981 */;
+import SafetyHubStore from "SafetyHubStore" /* 8011 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 7985 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -20,7 +20,7 @@ let c0, c3, c4, signal, suspendedUserToken, user_input;
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
-const f103415 = (filename) => {
+const f103533 = (filename) => {
   filename = filename.filename;
   obj = closure_1_0(closure_1_2[7]);
   let isImageFileResult = obj.isImageFile(filename);
@@ -36,6 +36,7 @@ function getSafetyHubData() {
   return obj(...arguments);
 }
 let obj = function _getSafetyHubData() {
+  let constants;
   obj = _asyncToGenerator(async (arg0, value) => {
     let nextPromise;
     let obj3;
@@ -130,7 +131,7 @@ let obj = function _getSafetyHubData() {
                     let items;
                     const first = flagged_content.flagged_content[0];
                     const attachments = first.attachments;
-                    first.attachments = attachments.filter(f103415);
+                    first.attachments = attachments.filter(f103533);
                     let tmp2 = closure_1_0;
                     obj = closure_1_0(closure_1_2[8]);
                     if (obj.isFlaggedContentEmpty(first)) {
@@ -189,6 +190,7 @@ let obj = function _getSafetyHubData() {
   return obj(...arguments);
 };
 obj = function _getSafetyHubDataForClassification() {
+  let constants;
   obj = _asyncToGenerator(async (classificationId) => {
     let c2 = 0;
     let c1 = 0;
@@ -282,7 +284,7 @@ obj = function _getSafetyHubDataForClassification() {
                       let items;
                       const first = found.flagged_content[0];
                       const attachments = first.attachments;
-                      first.attachments = attachments.filter(f103415);
+                      first.attachments = attachments.filter(f103533);
                       const obj3 = closure_2_0(closure_2_2[8]);
                       if (obj3.isFlaggedContentEmpty(first)) {
                         items = [];
@@ -436,6 +438,7 @@ obj = function _requestReview() {
   return obj(...arguments);
 };
 obj = function _requestSuspendedUserAgeVerification() {
+  let constants;
   obj = _asyncToGenerator(async (from_classification_id) => {
     let c2 = 0;
     let c1 = 0;
@@ -530,6 +533,7 @@ function checkSuspendedUserAgeVerification() {
 }
 obj = function _checkSuspendedUserAgeVerification() {
   let ageCheckAttempts;
+  let constants;
   obj = _asyncToGenerator(async (arg0, value) => {
     let nextPromise;
     let obj4;
@@ -630,6 +634,7 @@ obj = function _checkSuspendedUserAgeVerificationV() {
     let c2 = 0;
     let c1 = 0;
     return (async (arg0, value) => {
+      let constants;
       let nextPromise;
       let obj4;
       let obj8;

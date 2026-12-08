@@ -1,22 +1,22 @@
-// Module ID: 9710
-// Function ID: 9711
+// Module ID: 9717
+// Function ID: 9718
 // Name: MemberSafetySupplementalUtils
-// Dependencies: [5, 1071, 1113, 7421, 9711, 5996, 5193, 1287, 2]
+// Dependencies: [5, 1071, 1113, 7424, 9718, 5999, 5196, 1287, 2]
 // Exports: fetchMemberSupplemental, getIntegrationLabel, getJoinSourceTypeLabel, registerFetchedSupplementals, useGetIntegrationIconString
 
-// Module 9710 (MemberSafetySupplementalUtils)
+// Module 9717 (MemberSafetySupplementalUtils)
 import Constants from "Constants" /* 1071 */;
 import intl11 from "intl" /* 1113 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import PlatformsDefault from "Platforms" /* 7421 */;
-import ConnectionsHooks from "ConnectionsHooks" /* 9711 */;
+import PlatformsDefault from "Platforms" /* 7424 */;
+import ConnectionsHooks from "ConnectionsHooks" /* 9718 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
 let c6, c7;
 
 let tmp3;
-const shared = tmp3(5193);
+const shared = tmp3(5196);
 function createFetchKeys(arg0, arr) {
   let closure_0 = arg0;
   return arr.map((item) => closure_0 + item);
@@ -34,6 +34,7 @@ function _transformFetchMemberSupplementalResponse(userId) {
   return { userId: userId.user_id, sourceInviteCode: userId.source_invite_code, joinSourceType: userId.join_source_type, inviterId: userId.inviter_id, integrationType: userId.integration_type };
 }
 let obj = function _fetchMemberSupplemental() {
+  let constants;
   obj = _asyncToGenerator(async (arg0, value) => {
     let closure_3;
     let obj5;
@@ -158,6 +159,7 @@ let obj2 = { DISCORD: "discord", TWITCH: "twitch", YOUTUBE: "youtube", GUILD_SUB
 const result = size.fileFinishedImporting("modules/guild_mod_dash_member_safety/MemberSafetySupplementalUtils.tsx");
 
 export function registerFetchedSupplementals(guildId, memberIds) {
+  let constants;
   let closure_0 = guildId;
   const item = memberIds.forEach((item) => {
     closure_5[guildId + item] = constants.SUCCEEDED;

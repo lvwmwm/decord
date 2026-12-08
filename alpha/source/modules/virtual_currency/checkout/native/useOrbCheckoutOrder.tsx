@@ -1,12 +1,12 @@
-// Module ID: 14757
-// Function ID: 14758
+// Module ID: 14766
+// Function ID: 14767
 // Name: useOrbCheckoutOrder
-// Dependencies: [5, 32, 19, 5934, 1082, 14758, 5982, 10488, 4998, 5863, 2]
+// Dependencies: [5, 32, 19, 5937, 1082, 14767, 5985, 10498, 5000, 5866, 2]
 // Exports: useOrbCheckoutOrder
 
-// Module 14757 (useOrbCheckoutOrder)
+// Module 14766 (useOrbCheckoutOrder)
 import Constants from "Constants" /* 1082 */;
-import PaymentConstants from "PaymentConstants" /* 5934 */;
+import PaymentConstants from "PaymentConstants" /* 5937 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -36,7 +36,7 @@ export function useOrbCheckoutOrder(skuId) {
   c3 = undefined;
   _slicedToArray = undefined;
   react = undefined;
-  let obj = isOrdersCheckout(14758);
+  let obj = isOrdersCheckout(14767);
   isOrdersCheckout = obj.useConfig({ location: "orb_checkout_modal" }).enabled;
   let tmp = _slicedToArray(react.useState(null), 2);
   [tmp2, c2] = tmp;
@@ -60,6 +60,7 @@ export function useOrbCheckoutOrder(skuId) {
       return obj(...arguments);
     }
     let obj = function _createOrbOrder() {
+      let constants;
       let constants2;
       obj = _asyncToGenerator(async function(arg0, value) {
         let closure_0;

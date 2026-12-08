@@ -1,15 +1,15 @@
-// Module ID: 5419
-// Function ID: 5420
+// Module ID: 5422
+// Function ID: 5423
 // Name: BaseConnectionEvent
-// Dependencies: [5398, 5420, 5491, 2, 5432, 5428]
+// Dependencies: [5401, 5423, 5494, 2, 5435, 5431]
 // Exports: determineMediaEngine, initializeMediaEngine
 
-// Module 5419 (BaseConnectionEvent)
-import MediaEngineNative from "MediaEngineNative" /* 5420 */;
-import MediaEngineEvent from "MediaEngineEvent" /* 5428 */;
-import BaseConnection from "BaseConnection" /* 5432 */;
-import MediaEngineDummy from "MediaEngineDummy" /* 5491 */;
-import Constants from "Constants" /* 5398 */;
+// Module 5422 (BaseConnectionEvent)
+import MediaEngineNative from "MediaEngineNative" /* 5423 */;
+import MediaEngineEvent from "MediaEngineEvent" /* 5431 */;
+import BaseConnection from "BaseConnection" /* 5435 */;
+import MediaEngineDummy from "MediaEngineDummy" /* 5494 */;
+import Constants from "Constants" /* 5401 */;
 import size from "module_2" /* 2 */;
 
 const MediaEngineImplementations = Constants.MediaEngineImplementations;
@@ -25,6 +25,7 @@ export const FilterTargetType = { INPUT_DEVICE: "input_device", STREAM: "stream"
 export const FilterSettingsGraph = { NONE: "", BACKGROUND_BLUR: "background_blur", BACKGROUND_REPLACEMENT: "background_replacement" };
 export const FilterSettingsKey = { CAMERA_BACKGROUND_PREVIEW: "cameraBackgroundPreview", CAMERA_BACKGROUND_LIVE: "cameraBackgroundLive" };
 export function determineMediaEngine() {
+  let constants;
   const items = [, ];
   ({ NATIVE: arr[0], WEBRTC: arr[1] } = MediaEngineImplementations);
   const tmp = MediaEngineImplementations;

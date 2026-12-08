@@ -1,15 +1,15 @@
-// Module ID: 17213
-// Function ID: 17214
+// Module ID: 17227
+// Function ID: 17228
 // Name: useIsQuestDockContentVisible
-// Dependencies: [19, 17111, 6052, 17201, 504, 2]
+// Dependencies: [19, 17125, 6055, 17215, 504, 2]
 // Exports: default
 
-// Module 17213 (useIsQuestDockContentVisible)
+// Module 17227 (useIsQuestDockContentVisible)
 import get_initialized from "get initialized" /* 504 */;
-import QuestConstants from "QuestConstants" /* 6052 */;
-import reactDefault from "react" /* 17201 */;
+import QuestConstants from "QuestConstants" /* 6055 */;
+import reactDefault from "react" /* 17215 */;
 import react from "react" /* 19 */;
-import QuestDockStore from "QuestDockStore" /* 17111 */;
+import QuestDockStore from "QuestDockStore" /* 17125 */;
 import size from "module_2" /* 2 */;
 
 const QuestDockMode = QuestConstants.QuestDockMode;

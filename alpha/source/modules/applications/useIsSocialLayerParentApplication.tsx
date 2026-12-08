@@ -1,12 +1,12 @@
-// Module ID: 7841
-// Function ID: 7842
+// Module ID: 7845
+// Function ID: 7846
 // Name: useIsSocialLayerParentApplication
-// Dependencies: [19, 1071, 7842, 2]
+// Dependencies: [19, 1071, 7846, 2]
 // Exports: default, getIsSocialLayerParentApplication
 
-// Module 7841 (useIsSocialLayerParentApplication)
+// Module 7845 (useIsSocialLayerParentApplication)
 import Constants from "Constants" /* 1071 */;
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7842 */;
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7846 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,22 +1,22 @@
-// Module ID: 13131
-// Function ID: 13132
+// Module ID: 13141
+// Function ID: 13142
 // Name: chat_input/ChatInputNativeComponent
-// Dependencies: [19, 5210, 21, 5186, 575, 1113, 5996, 5193, 5183, 1381, 12906, 13132, 13133, 12900, 2]
+// Dependencies: [19, 5213, 21, 5189, 575, 1113, 5999, 5196, 5186, 1381, 12916, 13142, 13143, 12910, 2]
 
-// Module 13131 (chat_input/ChatInputNativeComponent)
+// Module 13141 (chat_input/ChatInputNativeComponent)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import ColorUtils from "ColorUtils" /* 5183 */;
-import shared from "shared" /* 5193 */;
-import useTheme from "useTheme" /* 5996 */;
-import ChatInputNativeComponent2 from "ChatInputNativeComponent" /* 12900 */;
-import MobileMarkdownFormatMenuExperiment from "MobileMarkdownFormatMenuExperiment" /* 13132 */;
-import MobileMarkdownPreviewExperiment from "MobileMarkdownPreviewExperiment" /* 13133 */;
+import ColorUtils from "ColorUtils" /* 5186 */;
+import shared from "shared" /* 5196 */;
+import useTheme from "useTheme" /* 5999 */;
+import ChatInputNativeComponent2 from "ChatInputNativeComponent" /* 12910 */;
+import MobileMarkdownFormatMenuExperiment from "MobileMarkdownFormatMenuExperiment" /* 13142 */;
+import MobileMarkdownPreviewExperiment from "MobileMarkdownPreviewExperiment" /* 13143 */;
 import react from "react" /* 19 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5210 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5213 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -90,7 +90,7 @@ class ChatInputNativeComponent {
     if (isThemeDarkResult) {
       num2 = 1;
     }
-    const tmp14 = tmp10(12906)(onMaxHeightChanged);
+    const tmp14 = tmp10(12916)(onMaxHeightChanged);
     const tmp4Result7 = MobileMarkdownFormatMenuExperiment;
     const isMobileMarkdownFormatMenuEnabled = tmp4Result7.useIsMobileMarkdownFormatMenuEnabled("ChatInputNativeComponent");
     const tmp4Result8 = MobileMarkdownPreviewExperiment;

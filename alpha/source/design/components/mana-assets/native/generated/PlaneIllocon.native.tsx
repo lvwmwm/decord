@@ -1,27 +1,27 @@
-// Module ID: 20880
-// Function ID: 20881
+// Module ID: 20893
+// Function ID: 20894
 // Name: PlaneIllocon
-// Dependencies: [19, 21, 20881, 13394, 20882, 6900, 5904, 2]
+// Dependencies: [19, 21, 20894, 13404, 20895, 6903, 5907, 2]
 // Exports: PlaneIllocon
 
-// Module 20880 (PlaneIllocon)
+// Module 20893 (PlaneIllocon)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import react_native from "react-native" /* 6900 */;
-import _modDef13394 from "module_13394" /* 13394 */;
-import _modDef20881 from "module_20881" /* 20881 */;
-import _modDef20882 from "module_20882" /* 20882 */;
+import FastImageDefault from "FastImage" /* 5907 */;
+import react_native from "react-native" /* 6903 */;
+import _modDef13404 from "module_13404" /* 13404 */;
+import _modDef20894 from "module_20894" /* 20894 */;
+import _modDef20895 from "module_20895" /* 20895 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef20881 };
+let obj2 = { uri: _modDef20894 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef13394 };
-({ uri: _modDef13394 });
-obj[3] = { uri: _modDef20882 };
-({ uri: _modDef20882 });
+obj[2] = { uri: _modDef13404 };
+({ uri: _modDef13404 });
+obj[3] = { uri: _modDef20895 };
+({ uri: _modDef20895 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/PlaneIllocon.native.tsx");
 
@@ -43,6 +43,6 @@ export function PlaneIllocon(size) {
   }, items);
   obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode };
   FastImageDefault;
-  obj2 = num(6900);
+  obj2 = num(6903);
   return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={resizeMode} />;
 }

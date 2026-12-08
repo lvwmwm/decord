@@ -1,13 +1,13 @@
-// Module ID: 8548
-// Function ID: 8549
+// Module ID: 8556
+// Function ID: 8557
 // Name: useIsEligibleSenderForReferralProgram
-// Dependencies: [6005, 8549, 504, 2]
+// Dependencies: [6008, 8557, 504, 2]
 // Exports: useIsEligibleSenderForReferralProgram
 
-// Module 8548 (useIsEligibleSenderForReferralProgram)
+// Module 8556 (useIsEligibleSenderForReferralProgram)
 import get_initialized from "get initialized" /* 504 */;
-import useMaybeFetchReferralsRemaining from "useMaybeFetchReferralsRemaining" /* 8549 */;
-import ReferralTrialStore from "ReferralTrialStore" /* 6005 */;
+import useMaybeFetchReferralsRemaining from "useMaybeFetchReferralsRemaining" /* 8557 */;
+import ReferralTrialStore from "ReferralTrialStore" /* 6008 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/referral_program/hooks/useIsEligibleSenderForReferralProgram.tsx");

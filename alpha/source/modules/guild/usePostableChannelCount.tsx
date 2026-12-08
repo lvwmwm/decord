@@ -1,14 +1,14 @@
-// Module ID: 19523
-// Function ID: 19524
+// Module ID: 19536
+// Function ID: 19537
 // Name: usePostableChannelCount
-// Dependencies: [5116, 5118, 1071, 504, 1083, 2]
+// Dependencies: [5119, 5121, 1071, 504, 1083, 2]
 // Exports: default
 
-// Module 19523 (usePostableChannelCount)
+// Module 19536 (usePostableChannelCount)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import GuildChannelStore2 from "GuildChannelStore" /* 5116 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
+import GuildChannelStore2 from "GuildChannelStore" /* 5119 */;
+import PermissionStore from "PermissionStore" /* 5121 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -21,6 +21,7 @@ const result = size.fileFinishedImporting("modules/guild/usePostableChannelCount
 
 export default function useSendMessageChannelCount(arg0) {
   let closure_0;
+  let constants;
   _require = arg0;
   let obj = require("get initialized");
   let items = [GuildChannelStore];

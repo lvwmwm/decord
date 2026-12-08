@@ -1,25 +1,25 @@
-// Module ID: 15854
-// Function ID: 15855
+// Module ID: 15867
+// Function ID: 15868
 // Name: UserProfileContactButtons
-// Dependencies: [19, 17, 5128, 1071, 21, 5186, 575, 5722, 7610, 8828, 15743, 504, 5242, 15855, 5907, 1113, 13548, 7956, 12121, 5617, 5755, 7953, 15857, 8039, 6739, 9039, 14623, 2]
+// Dependencies: [19, 17, 5131, 1071, 21, 5189, 575, 5725, 7613, 8836, 15756, 504, 5245, 15868, 5910, 1113, 13558, 7960, 12131, 5620, 5758, 7957, 15870, 8045, 6742, 9047, 14632, 2]
 // Exports: default
 
-// Module 15854 (UserProfileContactButtons)
+// Module 15867 (UserProfileContactButtons)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import components_Button_Button from "components/Button/Button" /* 5722 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7953 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7956 */;
-import navigateToLastChannelDefault from "navigateToLastChannel" /* 12121 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13548 */;
-import ConfirmStartCall from "ConfirmStartCall" /* 14623 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import components_Button_Button from "components/Button/Button" /* 5725 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5758 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7957 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7960 */;
+import navigateToLastChannelDefault from "navigateToLastChannel" /* 12131 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13558 */;
+import ConfirmStartCall from "ConfirmStartCall" /* 14632 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5128 */;
+import RelationshipStore from "RelationshipStore" /* 5131 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5189 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -65,19 +65,19 @@ function FriendRequestButton(user) {
   let userDisplayName;
   ({ hasCustomProfileTheme, ButtonComponent } = user);
   const tmp = trackUserProfileAction;
-  const newestAnalyticsLocation = trackUserProfileAction(7610)().newestAnalyticsLocation;
-  let obj = user(8828);
+  const newestAnalyticsLocation = trackUserProfileAction(7613)().newestAnalyticsLocation;
+  let obj = user(8836);
   trackUserProfileAction = obj.useUserProfileAnalyticsContext().trackUserProfileAction;
   if (_location == null) {
     _location = newestAnalyticsLocation;
   }
   dependencyMap = { location: _location };
-  const tmp3Result = user(15743);
+  const tmp3Result = user(15756);
   const gameFriendsForUser = tmp3Result.useGameFriendsForUser(user.id);
   const items = [userDisplayName];
   const tmp3Result2 = user(504);
   stateFromStores = tmp3Result2.useStateFromStores(items, () => RelationshipStore.getRelationshipType(user.id));
-  const tmpResult = tmp(5242);
+  const tmpResult = tmp(5245);
   userDisplayName = tmpResult.useName(user);
   if (stateFromStores !== RelationshipTypes.FRIEND) {
     if (stateFromStores !== RelationshipTypes.BLOCKED) {
@@ -90,9 +90,9 @@ function FriendRequestButton(user) {
         let stringResult;
         let string2Result;
         if (stateFromStores === RelationshipTypes.PENDING_OUTGOING) {
-          UserPlusIcon = tmp3(15855).UserClockIcon;
+          UserPlusIcon = tmp3(15868).UserClockIcon;
         } else {
-          UserPlusIcon = tmp3(5907).UserPlusIcon;
+          UserPlusIcon = tmp3(5910).UserPlusIcon;
         }
         const intl = tmp3(1113).intl;
         const string = intl.string;

@@ -1,14 +1,14 @@
-// Module ID: 17823
-// Function ID: 17824
+// Module ID: 17837
+// Function ID: 17838
 // Name: BugIcon
-// Dependencies: [19, 21, 575, 5903, 17824, 2]
+// Dependencies: [19, 21, 575, 5906, 17838, 2]
 // Exports: BugIcon
 
-// Module 17823 (BugIcon)
+// Module 17837 (BugIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5903 */;
-import AssetRegistry from "AssetRegistry" /* 17824 */;
+import BaseIconImage2 from "BaseIconImage" /* 5906 */;
+import AssetRegistry from "AssetRegistry" /* 17838 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

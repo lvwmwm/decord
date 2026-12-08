@@ -1,10 +1,10 @@
-// Module ID: 8544
-// Function ID: 8545
+// Module ID: 8552
+// Function ID: 8553
 // Name: ReferralTrialEmbedRedesign
-// Dependencies: [5035, 1389, 2184, 6003, 5986, 1071, 1391, 5186, 575, 8545, 8546, 1113, 5242, 2194, 2179, 8547, 1630, 8379, 8542, 2]
+// Dependencies: [5038, 1389, 2184, 6006, 5989, 1071, 1391, 5189, 575, 8553, 8554, 1113, 5245, 2194, 2179, 8555, 1630, 8386, 8550, 2]
 // Exports: createReferralTrialEmbedRedesign
 
-// Module 8544 (ReferralTrialEmbedRedesign)
+// Module 8552 (ReferralTrialEmbedRedesign)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl13 from "intl" /* 1113 */;
@@ -12,17 +12,17 @@ import PremiumConstants from "PremiumConstants" /* 1391 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
 import PremiumUtils from "PremiumUtils" /* 2179 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
-import createStyles from "createStyles" /* 5186 */;
-import UserUtilsDefault from "UserUtils" /* 5242 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8379 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8542 */;
-import _modDef8546 from "module_8546" /* 8546 */;
-import ReferralProgramUtils from "ReferralProgramUtils" /* 8547 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+import createStyles from "createStyles" /* 5189 */;
+import UserUtilsDefault from "UserUtils" /* 5245 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8386 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8550 */;
+import _modDef8554 from "module_8554" /* 8554 */;
+import ReferralProgramUtils from "ReferralProgramUtils" /* 8555 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
 import UserStore from "UserStore" /* 1389 */;
 import SubscriptionStore from "SubscriptionStore" /* 2184 */;
-import UserOfferStore from "UserOfferStore" /* 6003 */;
-import IAPStore from "IAPStore" /* 5986 */;
+import UserOfferStore from "UserOfferStore" /* 6006 */;
+import IAPStore from "IAPStore" /* 5989 */;
 import size from "module_2" /* 2 */;
 
 const PremiumUtilsDefault = PremiumUtils;
@@ -97,7 +97,7 @@ export function createReferralTrialEmbedRedesign(message, theme, id, relevantUse
             obj4 = { action: "bindOpenUrl", url: tmp43Result9.getArticleURL(HelpdeskArticles.REFERRAL_PROGRAM), linkColor: linkTextColor };
             const yisueA2 = tmp40(1113).t.yisueA;
             tmp43Result9 = HelpdeskUtilsDefault;
-            const obj5 = { titleText: formatToPlainString2Result, titleColor, headerImageUrl: _modDef8546, headerText: intl12.string(intl13.t.HtTvXA), headerColor: headerTextColor, backgroundColor, borderColor: backgroundColor, learnMoreLink: formatToParts4Result };
+            const obj5 = { titleText: formatToPlainString2Result, titleColor, headerImageUrl: _modDef8554, headerText: intl12.string(intl13.t.HtTvXA), headerColor: headerTextColor, backgroundColor, borderColor: backgroundColor, learnMoreLink: formatToParts4Result };
             formatToParts4Result = formatToParts4(yisueA2, obj3);
             intl12 = tmp40(1113).intl;
             if (null == relevantUserTrialOffer) {
@@ -112,7 +112,7 @@ export function createReferralTrialEmbedRedesign(message, theme, id, relevantUse
               const userTrialOffer = UserOfferStore.getUserTrialOffer(closure_9);
               const offerIds = IAPStore.getOfferIds();
               const _Object = Object;
-              const values = Object.values(tmp40(8545).TrialIdToProductOfferId[closure_9]);
+              const values = Object.values(tmp40(8553).TrialIdToProductOfferId[closure_9]);
               let id1;
               const id2 = relevantUserTrialOffer.id;
               const everyResult = values.every((item) => set.has(item));
@@ -230,7 +230,7 @@ export function createReferralTrialEmbedRedesign(message, theme, id, relevantUse
             }
           }
         }
-        const obj18 = { titleText: "", titleColor, headerImageUrl: _modDef8546, headerText: "", headerColor: headerTextColor, backgroundColor, borderColor: backgroundColor, bodyText: intl9.string(intl13.t.eEz1N5), bodyTextColor, canBeAccepted: false };
+        const obj18 = { titleText: "", titleColor, headerImageUrl: _modDef8554, headerText: "", headerColor: headerTextColor, backgroundColor, borderColor: backgroundColor, bodyText: intl9.string(intl13.t.eEz1N5), bodyTextColor, canBeAccepted: false };
         intl9 = tmp40(1113).intl;
         return obj18;
       }

@@ -1,18 +1,18 @@
-// Module ID: 18506
-// Function ID: 18507
+// Module ID: 18519
+// Function ID: 18520
 // Name: useFavoritesGuildSuggestionCandidates
-// Dependencies: [19, 18507, 8562, 5035, 18349, 8969, 18509, 504, 10537, 13767, 13770, 8967, 8955, 2]
+// Dependencies: [19, 18520, 8570, 5038, 18363, 8977, 18522, 504, 10547, 13777, 13780, 8975, 8963, 2]
 // Exports: default
 
-// Module 18506 (useFavoritesGuildSuggestionCandidates)
-import _mod8955 from "module_8955" /* 8955 */;
-import createAutocompleterResultForChannelIdDefault from "createAutocompleterResultForChannelId" /* 8967 */;
-import ShareConstants from "ShareConstants" /* 8969 */;
-import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 18349 */;
+// Module 18519 (useFavoritesGuildSuggestionCandidates)
+import _mod8963 from "module_8963" /* 8963 */;
+import createAutocompleterResultForChannelIdDefault from "createAutocompleterResultForChannelId" /* 8975 */;
+import ShareConstants from "ShareConstants" /* 8977 */;
+import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 18363 */;
 import react from "react" /* 19 */;
-import ChannelAffinitiesV2Store from "ChannelAffinitiesV2Store" /* 18507 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8562 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+import ChannelAffinitiesV2Store from "ChannelAffinitiesV2Store" /* 18520 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8570 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -154,7 +154,7 @@ export default function useFavoritesGuildSuggestionCandidates(arg0) {
               let sum = tmp25 + 1;
               if (null != tmp20) {
                 let tmp24;
-                if (tmp20.type !== _mod8955.AutocompleterResultTypes.HEADER) {
+                if (tmp20.type !== _mod8963.AutocompleterResultTypes.HEADER) {
                   tmp24 = sum;
                   if (!set.has(tmp20.record.id)) {
                     break;

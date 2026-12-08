@@ -1,26 +1,26 @@
-// Module ID: 9856
-// Function ID: 9857
+// Module ID: 9862
+// Function ID: 9863
 // Name: ChannelCallModal
-// Dependencies: [32, 19, 5380, 5035, 9850, 9851, 9857, 1071, 21, 9854, 9858, 5362, 9868, 14277, 9865, 14278, 1658, 1711, 5773, 14473, 504, 1499, 9859, 14474, 7610, 7637, 14485, 9053, 6967, 10824, 2]
+// Dependencies: [32, 19, 5383, 5038, 9856, 9857, 9863, 1071, 21, 9860, 9864, 5365, 9874, 14285, 9871, 14286, 1658, 1711, 5776, 14481, 504, 1499, 9865, 14482, 7613, 7640, 14493, 9061, 6970, 10834, 2]
 
-// Module 9856 (ChannelCallModal)
+// Module 9862 (ChannelCallModal)
 import Constants2 from "Constants" /* 1071 */;
 import _mod1711 from "module_1711" /* 1711 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5362 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9053 */;
-import ChannelCallConstants from "ChannelCallConstants" /* 9851 */;
-import VoiceChatHooks from "VoiceChatHooks" /* 9854 */;
-import RevealProvider from "RevealProvider" /* 9858 */;
-import CameraPreviewDefault from "CameraPreview" /* 9868 */;
-import ChannelCallModalManagerDefault from "ChannelCallModalManager" /* 14277 */;
-import ChannelCallNavigatorDefault from "ChannelCallNavigator" /* 14278 */;
-import RouteManagerUtils from "RouteManagerUtils" /* 14474 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5365 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9061 */;
+import ChannelCallConstants from "ChannelCallConstants" /* 9857 */;
+import VoiceChatHooks from "VoiceChatHooks" /* 9860 */;
+import RevealProvider from "RevealProvider" /* 9864 */;
+import CameraPreviewDefault from "CameraPreview" /* 9874 */;
+import ChannelCallModalManagerDefault from "ChannelCallModalManager" /* 14285 */;
+import ChannelCallNavigatorDefault from "ChannelCallNavigator" /* 14286 */;
+import RouteManagerUtils from "RouteManagerUtils" /* 14482 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5380 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import ChannelCallStore from "ChannelCallStore" /* 9850 */;
-import Constants from "Constants" /* 9857 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5383 */;
+import ChannelStore from "ChannelStore" /* 5038 */;
+import ChannelCallStore from "ChannelCallStore" /* 9856 */;
+import Constants from "Constants" /* 9863 */;
 import Fragment from "Fragment" /* 21 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -110,6 +110,7 @@ let closure_30 = react.memo(function SwipeableCallModal(channelId) {
   let Provider;
   let View;
   let c7;
+  let constants;
   let items23;
   let obj10;
   let obj12;

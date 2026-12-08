@@ -1,10 +1,10 @@
-// Module ID: 15274
-// Function ID: 15275
+// Module ID: 15287
+// Function ID: 15288
 // Name: GuildTagActionCreators
 // Dependencies: [5, 1389, 1071, 1287, 572, 2]
 // Exports: adoptGuildIdentity
 
-// Module 15274 (GuildTagActionCreators)
+// Module 15287 (GuildTagActionCreators)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -14,6 +14,7 @@ import size from "module_2" /* 2 */;
 let closure_2, closure_3;
 
 let obj = function _adoptGuildIdentity() {
+  let constants;
   obj = _asyncToGenerator(async (arg0, identity_enabled) => {
     let body = arg0;
     let c6 = 0;

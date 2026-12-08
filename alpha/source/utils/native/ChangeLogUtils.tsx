@@ -1,18 +1,18 @@
-// Module ID: 8508
-// Function ID: 8509
+// Module ID: 8515
+// Function ID: 8516
 // Name: utils/ChangeLogUtils
-// Dependencies: [19, 17, 21, 5186, 575, 6049, 5741, 5708, 8509, 6793, 8510, 2]
+// Dependencies: [19, 17, 21, 5189, 575, 6052, 5744, 5711, 8516, 6796, 8517, 2]
 
-// Module 8508 (utils/ChangeLogUtils)
+// Module 8515 (utils/ChangeLogUtils)
 import react_native from "react-native" /* 17 */;
 import Fragment2 from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import LegacyTokens from "LegacyTokens" /* 6049 */;
-import ChangelogInlineImageDefault from "ChangelogInlineImage" /* 8510 */;
+import Text_Text from "Text/Text" /* 5711 */;
+import LegacyTokens from "LegacyTokens" /* 6052 */;
+import ChangelogInlineImageDefault from "ChangelogInlineImage" /* 8517 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5186 */;
-import CustomMarkup from "CustomMarkup" /* 5741 */;
+import createStyles_mod from "createStyles" /* 5189 */;
+import CustomMarkup from "CustomMarkup" /* 5744 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -21,7 +21,7 @@ let closure_4, dependencyMap, item, length;
 let obj2;
 let obj3;
 let tmp2;
-const MarkupRulesUtils = tmp2(6793);
+const MarkupRulesUtils = tmp2(6796);
 function ChangeLogLink(arg0) {
   let node;
   let output;
@@ -100,15 +100,15 @@ function ChangeLogParagraph(state) {
     Paragraph = components.Paragraph;
   }
   if (Paragraph == null) {
-    Paragraph = output(5708).Text;
+    Paragraph = output(5711).Text;
   }
   let tmp6 = dependencyMap;
-  const obj = output(8509);
+  const obj = output(8516);
   const result = obj.splitParagraphAtImages(node.content);
   const tmp5 = output;
   if (true !== state.changelogImagesDisabled) {
     let tmp7;
-    const tmp5Result = tmp5(8509);
+    const tmp5Result = tmp5(8516);
     if (tmp5Result.hasImageSegment(result)) {
       tmp7 = <View key={state.key}>{result.map((type, index) => {
         let tmp6;

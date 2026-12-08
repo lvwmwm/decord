@@ -1,19 +1,19 @@
-// Module ID: 14898
-// Function ID: 14899
+// Module ID: 14911
+// Function ID: 14912
 // Name: UserProfileWidgetRemoveGameButton
-// Dependencies: [19, 502, 8714, 21, 8039, 5924, 575, 1113, 14881, 5195, 8829, 2]
+// Dependencies: [19, 502, 8722, 21, 8045, 5927, 575, 1113, 14894, 5198, 8837, 2]
 // Exports: default
 
-// Module 14898 (UserProfileWidgetRemoveGameButton)
+// Module 14911 (UserProfileWidgetRemoveGameButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5195 */;
-import TrashIcon2 from "TrashIcon" /* 5924 */;
-import IconButton2 from "IconButton" /* 8039 */;
-import Constants from "Constants" /* 8714 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8829 */;
-import WidgetUtils from "WidgetUtils" /* 14881 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5198 */;
+import TrashIcon2 from "TrashIcon" /* 5927 */;
+import IconButton2 from "IconButton" /* 8045 */;
+import Constants from "Constants" /* 8722 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8837 */;
+import WidgetUtils from "WidgetUtils" /* 14894 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
@@ -23,6 +23,7 @@ const jsx = Fragment.jsx;
 let result = size.fileFinishedImporting("modules/user_profile/native/UserProfileWidgetRemoveGameButton.tsx");
 
 export default function UserProfileWidgetRemoveGameButton(gameName) {
+  let constants;
   let gameId;
   let widgetEdited;
   ({ widgetType: require, gameId: importDefault, onRemove: dependencyMap } = gameName);

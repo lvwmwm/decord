@@ -1,16 +1,16 @@
-// Module ID: 16937
-// Function ID: 16938
+// Module ID: 16950
+// Function ID: 16951
 // Name: OrbWalletOrbsArcadeCampaign
-// Dependencies: [1233, 1081, 504, 9648, 5019, 16938, 16939, 2]
+// Dependencies: [1233, 1081, 504, 9656, 5021, 16951, 16952, 2]
 // Exports: useCanShowOrbsArcadeCard
 
-// Module 16937 (OrbWalletOrbsArcadeCampaign)
+// Module 16950 (OrbWalletOrbsArcadeCampaign)
 import get_initialized from "get initialized" /* 504 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import dismissible_content from "dismissible_content" /* 5019 */;
-import DismissibleContentAvailability from "DismissibleContentAvailability" /* 9648 */;
-import OrbsArcadeExperiment2 from "OrbsArcadeExperiment" /* 16938 */;
-import OrbsHoldoutExperiment2 from "OrbsHoldoutExperiment" /* 16939 */;
+import dismissible_content from "dismissible_content" /* 5021 */;
+import DismissibleContentAvailability from "DismissibleContentAvailability" /* 9656 */;
+import OrbsArcadeExperiment2 from "OrbsArcadeExperiment" /* 16951 */;
+import OrbsHoldoutExperiment2 from "OrbsHoldoutExperiment" /* 16952 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import size from "module_2" /* 2 */;
 
@@ -19,6 +19,7 @@ const MobileOrbWallet = "MobileOrbWallet";
 const result = size.fileFinishedImporting("modules/virtual_currency/native/orb_wallet/OrbWalletOrbsArcadeCampaign.tsx");
 
 export function useCanShowOrbsArcadeCard() {
+  let constants;
   let settings;
   let obj = get_initialized;
   const items = [UserSettingsProtoStore];

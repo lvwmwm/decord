@@ -1,54 +1,23 @@
 // Module ID: 16105
 // Function ID: 16106
-// Dependencies: [16106, 16107, 16109, 1160, 16111, 16110]
-// Exports: getCanonicalLocales
+// Dependencies: [16095, 16098]
+// Exports: LookupSupportedLocales
 
 // Module 16105
-import emitUnicodeLanguageId from "emitUnicodeLanguageId" /* 16106 */;
-import canonicalizeUnicodeLanguageId from "canonicalizeUnicodeLanguageId" /* 16107 */;
-import likelySubtags from "likelySubtags" /* 16110 */;
-import _mod16111 from "module_16111" /* 16111 */;
-import module_1160_mod from "module_1160" /* 1160 */;
+import _mod16095 from "module_16095" /* 16095 */;
+import BestAvailableLocale from "BestAvailableLocale" /* 16098 */;
 
-const require = globalThis.__r;
 
-let module_1160 = module_1160_mod;
-module_1160.__exportStar(emitUnicodeLanguageId, exports);
-module_1160 = module_1160_mod;
-module_1160.__exportStar(_mod16111, exports);
-module_1160 = module_1160_mod;
-module_1160.__exportStar(likelySubtags, exports);
-
-export function getCanonicalLocales(items) {
-  if (undefined === items) {
-    items = [];
-  } else {
-    let arr3 = items;
-    if (typeof items === "string") {
-      const items1 = [items];
-      arr3 = items1;
-    }
-    const items2 = [];
-    let num3 = 0;
-    items = items2;
-    if (0 < arr3.length) {
-      do {
-        let tmp = arr3[num3];
-        let emitUnicodeLocaleId = emitUnicodeLanguageId.emitUnicodeLocaleId;
-        let emitUnicodeLocaleIdResult = emitUnicodeLocaleId(canonicalizeUnicodeLanguageId.CanonicalizeUnicodeLocaleId(require("SEPARATOR").parseUnicodeLocaleId(tmp)));
-        if (items2.indexOf(emitUnicodeLocaleIdResult) < 0) {
-          let arr = items2.push(emitUnicodeLocaleIdResult);
-        }
-        num3 = num3 + 1;
-        items = items2;
-      } while (num3 < arr3.length);
+export function LookupSupportedLocales(arg0, arg1) {
+  let num;
+  const items = [];
+  for (let num = 0; num < arg1.length; num = num + 1) {
+    let str = arg1[num];
+    let replaced = str.replace(_mod16095.UNICODE_EXTENSION_SEQUENCE_REGEX, "");
+    let BestAvailableLocaleResult = BestAvailableLocale.BestAvailableLocale(arg0, replaced);
+    if (BestAvailableLocaleResult) {
+      let arr = items.push(BestAvailableLocaleResult);
     }
   }
   return items;
 }
-export const isStructurallyValidLanguageTag = require("SEPARATOR").isStructurallyValidLanguageTag;
-export const isUnicodeLanguageSubtag = require("SEPARATOR").isUnicodeLanguageSubtag;
-export const isUnicodeRegionSubtag = require("SEPARATOR").isUnicodeRegionSubtag;
-export const isUnicodeScriptSubtag = require("SEPARATOR").isUnicodeScriptSubtag;
-export const parseUnicodeLanguageId = require("SEPARATOR").parseUnicodeLanguageId;
-export const parseUnicodeLocaleId = require("SEPARATOR").parseUnicodeLocaleId;

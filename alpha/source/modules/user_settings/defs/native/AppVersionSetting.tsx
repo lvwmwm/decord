@@ -1,15 +1,15 @@
-// Module ID: 17611
-// Function ID: 17612
+// Module ID: 17625
+// Function ID: 17626
 // Name: AppVersionSetting
-// Dependencies: [1380, 1113, 17612, 11776, 10493, 5011, 2]
+// Dependencies: [1380, 1113, 17626, 11785, 10503, 5013, 2]
 
-// Module 17611 (AppVersionSetting)
+// Module 17625 (AppVersionSetting)
 import intl2 from "intl" /* 1113 */;
-import UserSettings from "UserSettings" /* 5011 */;
-import ClydeIcon from "ClydeIcon" /* 10493 */;
-import CopyClientInfoSetting from "CopyClientInfoSetting" /* 17612 */;
+import UserSettings from "UserSettings" /* 5013 */;
+import ClydeIcon from "ClydeIcon" /* 10503 */;
+import CopyClientInfoSetting from "CopyClientInfoSetting" /* 17626 */;
 import react_native from "react-native" /* 1380 */;
-import SettingBuilders from "SettingBuilders" /* 11776 */;
+import SettingBuilders from "SettingBuilders" /* 11785 */;
 import size from "module_2" /* 2 */;
 
 const constants = react_native.getConstants();
