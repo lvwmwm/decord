@@ -7524,13 +7524,6 @@
         "width": 24,
         "height": 24
     },
-    "quests_embed_mobile_missing": {
-        "file": "app/modules/quests/images/quests_embed_mobile_missing.png",
-        "hash": "6936c050862daceed7175a327466cd4a",
-        "scales": [],
-        "width": 608,
-        "height": 608
-    },
     "QuestsIcon": {
         "file": "app/design/components/Icon/native/redesign/generated/images/QuestsIcon.png",
         "hash": "1fa18e452308090b708bccf68d32d023",
@@ -9119,27 +9112,6 @@
         "scales": [],
         "width": 161,
         "height": 160
-    },
-    "wumpus_box_premium120": {
-        "file": "app/images/native/gifting/wumpus_box_premium120.png",
-        "hash": "dac27479d71cbf57b7da9f0bfc6c774f",
-        "scales": [],
-        "width": 128,
-        "height": 127.5
-    },
-    "wumpus_cup_premium120": {
-        "file": "app/images/native/gifting/wumpus_cup_premium120.png",
-        "hash": "e47b48a44f8c0dbf28b5b3eee1a3189c",
-        "scales": [],
-        "width": 120,
-        "height": 124.5
-    },
-    "wumpus_snowglobe_premium120": {
-        "file": "app/images/native/gifting/wumpus_snowglobe_premium120.png",
-        "hash": "a3f6a48f9c782d30de63fcec0901f15b",
-        "scales": [],
-        "width": 131,
-        "height": 144.5
     },
     "wumpus_wave": {
         "file": "app/modules/guilds_bar/native/images/wumpus_wave.png",
