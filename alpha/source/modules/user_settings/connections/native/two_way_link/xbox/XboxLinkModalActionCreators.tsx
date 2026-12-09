@@ -1,11 +1,11 @@
-// Module ID: 7856
-// Function ID: 7857
+// Module ID: 7870
+// Function ID: 7871
 // Name: XboxLinkModalActionCreators
-// Dependencies: [5758, 7857, 2124, 2]
+// Dependencies: [5772, 7871, 2125, 2]
 
-// Module 7856 (XboxLinkModalActionCreators)
-import asyncRequire from "asyncRequire" /* 2124 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5758 */;
+// Module 7870 (XboxLinkModalActionCreators)
+import asyncRequire from "asyncRequire" /* 2125 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
 import size from "module_2" /* 2 */;
 
 const USER_SETTINGS_CONNECTIONS_XBOX_LINK_MODAL_KEY = "USER_SETTINGS_CONNECTIONS_XBOX_LINK_MODAL_KEY";
@@ -21,7 +21,7 @@ let obj = {
     }
     const obj2 = ModalActionCreatorsDefault;
     const obj3 = { locationStack, startAtSignIn: flag };
-    obj2.pushLazy(asyncRequire(7857, dependencyMap.paths), obj3, USER_SETTINGS_CONNECTIONS_XBOX_LINK_MODAL_KEY);
+    obj2.pushLazy(asyncRequire(7871, dependencyMap.paths), obj3, USER_SETTINGS_CONNECTIONS_XBOX_LINK_MODAL_KEY);
   },
   hideModal() {
     const obj = ModalActionCreatorsDefault;

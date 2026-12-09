@@ -1,10 +1,10 @@
-// Module ID: 20586
-// Function ID: 20587
+// Module ID: 20645
+// Function ID: 20646
 // Name: GuildSettingsRolesActionCreators
-// Dependencies: [5, 1071, 572, 6583, 11871, 1108, 2]
+// Dependencies: [5, 1071, 572, 6597, 11905, 1108, 2]
 // Exports: clearRolePermissions, commitSectionChanges, discardConnectionsChanges, discardSectionChanges, init, saveRoleSettings, toggleRoleSettings, updateRoleColor, updateRoleColors, updateRoleConnectionConfigurations, updateRoleDescription, updateRoleIcon, updateRoleName, updateRolePermissionSet, updateRolePermissions, updateRoleSort, updateRoleStyles
 
-// Module 20586 (GuildSettingsRolesActionCreators)
+// Module 20645 (GuildSettingsRolesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
@@ -198,7 +198,7 @@ let obj = function _saveRoleSettings() {
                 closure_14 = undefined;
                 c20 = 1;
                 c21 = 1;
-                return { value: "formatToPlainString", done: true };
+                return { value: "formatToPlainString", done: null };
               }
               break;
             }

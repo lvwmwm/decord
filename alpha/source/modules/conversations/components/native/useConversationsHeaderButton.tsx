@@ -1,17 +1,17 @@
-// Module ID: 14609
-// Function ID: 14610
+// Module ID: 14634
+// Function ID: 14635
 // Name: useConversationsHeaderButton
-// Dependencies: [5, 19, 8377, 5756, 11885, 1092, 11903, 11883, 504, 14610, 11886, 11888, 1113, 2]
+// Dependencies: [5, 19, 11918, 5770, 11920, 1092, 11938, 11917, 504, 14635, 11921, 11923, 1113, 2]
 // Exports: useConversationsHeaderButton
 
-// Module 14609 (useConversationsHeaderButton)
+// Module 14634 (useConversationsHeaderButton)
 import intl2 from "intl" /* 1113 */;
-import ConversationsActionCreators from "ConversationsActionCreators" /* 11883 */;
-import PaperIcon from "PaperIcon" /* 14610 */;
+import ConversationsActionCreators from "ConversationsActionCreators" /* 11917 */;
+import PaperIcon from "PaperIcon" /* 14635 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 8377 */;
-import ConversationConstants from "ConversationConstants" /* 5756 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 11918 */;
+import ConversationConstants from "ConversationConstants" /* 5770 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -156,10 +156,10 @@ export function useConversationsHeaderButton(channel) {
   const items7 = [channel.id];
   const tmpResult4 = tmp(tmp2[8]);
   const stateFromStores1 = tmpResult4.useStateFromStores(items6, () => {
-    const channelConversations = ChannelConversationsStore.getChannelConversations(channel.id);
+    const conversationIds = ChannelConversationsStore.getConversationIds(channel.id);
     let num;
-    if (channelConversations != null) {
-      num = channelConversations.length;
+    if (conversationIds != null) {
+      num = conversationIds.length;
     }
     if (num == null) {
       num = 0;

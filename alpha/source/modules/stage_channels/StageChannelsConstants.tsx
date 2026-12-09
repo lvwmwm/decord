@@ -1,13 +1,13 @@
-// Module ID: 6026
-// Function ID: 6027
+// Module ID: 6040
+// Function ID: 6041
 // Name: StageChannelsConstants
-// Dependencies: [1071, 1113, 2194, 2]
+// Dependencies: [1071, 1113, 2195, 2]
 // Exports: getStagePublicInfoText
 
-// Module 6026 (StageChannelsConstants)
+// Module 6040 (StageChannelsConstants)
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1113 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
 import size from "module_2" /* 2 */;
 
 const HelpdeskArticles = Constants.HelpdeskArticles;

@@ -1,12 +1,12 @@
-// Module ID: 19227
-// Function ID: 19228
+// Module ID: 19279
+// Function ID: 19280
 // Name: ConjureMidTurnCaption
-// Dependencies: [1113, 4340, 2]
+// Dependencies: [1113, 4345, 2]
 // Exports: midTurnCaption
 
-// Module 19227 (ConjureMidTurnCaption)
+// Module 19279 (ConjureMidTurnCaption)
 import intl5 from "intl" /* 1113 */;
-import _modDef4340 from "module_4340" /* 4340 */;
+import _modDef4345 from "module_4345" /* 4345 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/agent_activity/ConjureMidTurnCaption.tsx");
@@ -14,15 +14,15 @@ const result = size.fileFinishedImporting("modules/conjure/agent_activity/Conjur
 export function midTurnCaption(acknowledges) {
   if ("steered" === acknowledges) {
     const intl4 = intl5.intl;
-    return intl4.string(_modDef4340.Mv5OmK);
+    return intl4.string(_modDef4345.Mv5OmK);
   } else if ("queued" === acknowledges) {
     const intl3 = intl5.intl;
-    return intl3.string(_modDef4340["Po/2mi"]);
+    return intl3.string(_modDef4345["Po/2mi"]);
   } else if ("restarting" === acknowledges) {
     const intl2 = intl5.intl;
-    return intl2.string(_modDef4340.Vj0woh);
+    return intl2.string(_modDef4345.Vj0woh);
   } else {
     const intl = intl5.intl;
-    return intl.string(_modDef4340.gY3L8p);
+    return intl.string(_modDef4345.gY3L8p);
   }
 }

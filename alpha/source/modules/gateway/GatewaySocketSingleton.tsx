@@ -1,22 +1,24 @@
-// Module ID: 15470
-// Function ID: 15471
+// Module ID: 15496
+// Function ID: 15497
 // Name: GatewaySocketSingleton
-// Dependencies: [15264, 502, 3, 15471, 15505, 15508, 9798, 1258, 10992, 1381, 4998, 1482, 572, 2]
+// Dependencies: [15289, 502, 3, 15497, 15531, 15534, 9814, 1258, 11010, 1381, 5014, 1482, 572, 2]
 
-// Module 15470 (GatewaySocketSingleton)
+// Module 15496 (GatewaySocketSingleton)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DiscordNativeDefault from "DiscordNative" /* 4998 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 9798 */;
-import RequestGatewaySocketAll from "RequestGatewaySocket" /* 10992 */;
-import GatewaySocketDefault from "GatewaySocket" /* 15471 */;
-import LocalPresenceStateManagerDefault from "LocalPresenceStateManager" /* 15505 */;
-import LocalVoiceStateManagerDefault from "LocalVoiceStateManager" /* 15508 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15264 */;
+import DiscordNativeDefault from "DiscordNative" /* 5014 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 9814 */;
+import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11010 */;
+import GatewaySocketDefault from "GatewaySocket" /* 15497 */;
+import LocalPresenceStateManagerDefault from "LocalPresenceStateManager" /* 15531 */;
+import LocalVoiceStateManagerDefault from "LocalVoiceStateManager" /* 15534 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15289 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import NetworkUtils_mod from "NetworkUtils" /* 1482 */;
 import size from "module_2" /* 2 */;
+
+let delayMs;
 
 let closure_5 = new LoggerDefault("ConnectionStore");
 new LoggerDefault("ConnectionStore");
@@ -85,6 +87,12 @@ socket.on("close", (arg0) => {
   ({ code, reason } = arg0);
   const obj = DispatcherDefault;
   obj.dispatch({ type: "CONNECTION_INTERRUPTED", code, reason });
+});
+socket.on("reconnect_scheduled", (delayMs) => {
+  delayMs = delayMs.delayMs;
+  const obj = DispatcherDefault;
+  const obj2 = { type: "CONNECTION_RECONNECT_SCHEDULED", retryAt: Date.now() + delayMs };
+  obj.dispatch(obj2);
 });
 const result = size.fileFinishedImporting("modules/gateway/GatewaySocketSingleton.tsx");
 

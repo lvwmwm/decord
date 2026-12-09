@@ -1,12 +1,14 @@
-// Module ID: 13353
-// Function ID: 13354
+// Module ID: 13377
+// Function ID: 13378
 // Name: LiveVoiceLevelViewNativeComponent
-// Dependencies: [65, 2]
+// Dependencies: [17, 65, 2]
 
-// Module 13353 (LiveVoiceLevelViewNativeComponent)
+// Module 13377 (LiveVoiceLevelViewNativeComponent)
+import react_native from "react-native" /* 17 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;
 
+const codegenNativeComponent = react_native.codegenNativeComponent;
 const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "LiveVoiceLevelView", validAttributes: { userId: true, staticLevel: true, minLevel: true, maxLevel: true, minOpacity: true, maxOpacity: true, minScale: true, maxScale: true, tween: true, riseDurationMs: true, fallDurationMs: true, tweenFrameRate: true } };
 const value = module_65.get("LiveVoiceLevelView", () => obj);
 const result = size.fileFinishedImporting("../discord_common/js/packages/rtn-codegen/js/LiveVoiceLevelViewNativeComponent.tsx");

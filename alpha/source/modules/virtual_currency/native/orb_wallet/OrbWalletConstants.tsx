@@ -1,9 +1,9 @@
-// Module ID: 16938
-// Function ID: 16939
+// Module ID: 16976
+// Function ID: 16977
 // Name: OrbWalletConstants
 // Dependencies: [2]
 
-// Module 16938 (OrbWalletConstants)
+// Module 16976 (OrbWalletConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/virtual_currency/native/orb_wallet/OrbWalletConstants.tsx");

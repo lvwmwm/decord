@@ -1,10 +1,10 @@
-// Module ID: 6893
-// Function ID: 6894
+// Module ID: 6907
+// Function ID: 6908
 // Name: RedesignCompat
 // Dependencies: [19, 21, 2]
 // Exports: RedesignCompat
 
-// Module 6893 (RedesignCompat)
+// Module 6907 (RedesignCompat)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

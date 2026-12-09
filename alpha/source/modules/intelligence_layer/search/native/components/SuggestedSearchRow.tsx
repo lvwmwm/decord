@@ -1,20 +1,20 @@
-// Module ID: 19410
-// Function ID: 19411
+// Module ID: 19462
+// Function ID: 19463
 // Name: SuggestedSearchRow
-// Dependencies: [19, 17, 13224, 21, 5189, 575, 13250, 13245, 13251, 13222, 13267, 5711, 19411, 7368, 2]
+// Dependencies: [19, 17, 13249, 21, 5204, 575, 13275, 13270, 13276, 13247, 13292, 5725, 19463, 7382, 2]
 
-// Module 19410 (SuggestedSearchRow)
+// Module 19462 (SuggestedSearchRow)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13222 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13245 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13250 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13251 */;
-import SuggestedSearchActionCreators from "SuggestedSearchActionCreators" /* 13267 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13247 */;
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13270 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13275 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13276 */;
+import SuggestedSearchActionCreators from "SuggestedSearchActionCreators" /* 13292 */;
 import react from "react" /* 19 */;
-import SmartSearchConstants from "SmartSearchConstants" /* 13224 */;
-import createStyles from "createStyles" /* 5189 */;
+import SmartSearchConstants from "SmartSearchConstants" /* 13249 */;
+import createStyles from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
 
 let SUGGESTED_SEARCH_COMPACT_LABEL_HEIGHT;

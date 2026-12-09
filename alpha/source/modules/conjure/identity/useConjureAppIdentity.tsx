@@ -1,20 +1,22 @@
-// Module ID: 18937
-// Function ID: 18938
+// Module ID: 18987
+// Function ID: 18988
 // Name: useConjureAppIdentity
-// Dependencies: [5373, 504, 7614, 2]
+// Dependencies: [5387, 504, 7628, 2]
 // Exports: default
 
-// Module 18937 (useConjureAppIdentity)
-import ConjureProjectStore from "ConjureProjectStore" /* 5373 */;
+// Module 18987 (useConjureAppIdentity)
+import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
+const set = new Set(["image/png", "image/jpeg", "image/gif", "image/webp"]);
 const result = size.fileFinishedImporting("modules/conjure/identity/useConjureAppIdentity.tsx");
 
 export default function useConjureAppIdentity(arg0) {
   let closure_0;
+  let coverImageURL;
   let str;
   _require = arg0;
   const items = [ConjureProjectStore];
@@ -37,7 +39,7 @@ export default function useConjureAppIdentity(arg0) {
   if (iconURL == null) {
     iconURL = null;
   }
-  const obj3 = { iconURL, description: str };
+  const obj3 = { iconURL, description: str, coverURL: coverImageURL };
   str = undefined;
   if (data != null) {
     str = data.description;
@@ -45,7 +47,15 @@ export default function useConjureAppIdentity(arg0) {
   if (str == null) {
     str = "";
   }
+  coverImageURL = undefined;
+  if (data != null) {
+    coverImageURL = data.getCoverImageURL(720);
+  }
+  if (coverImageURL == null) {
+    coverImageURL = null;
+  }
   return obj3;
 };
 export const MAX_CONJURE_APP_ICON_BYTES = 2097152;
 export const CONJURE_APP_ICON_EXTENSIONS = ["png", "jpg", "jpeg", "gif", "webp"];
+export const CONJURE_APP_IMAGE_TYPES = set;

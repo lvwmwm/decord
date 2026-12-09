@@ -1,11 +1,11 @@
-// Module ID: 8540
-// Function ID: 8541
+// Module ID: 8555
+// Function ID: 8556
 // Name: ChannelLinkUrls
-// Dependencies: [32, 5755, 2]
+// Dependencies: [32, 5769, 2]
 // Exports: parseChannelLinkUrl
 
-// Module 8540 (ChannelLinkUrls)
-import LinkUtils from "LinkUtils" /* 5755 */;
+// Module 8555 (ChannelLinkUrls)
+import LinkUtils from "LinkUtils" /* 5769 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -17,9 +17,9 @@ export function parseChannelLinkUrl(url) {
   const match = MEDIA_POST_URL_RE.exec(url);
   if (null != match) {
     const tmp6 = _slicedToArray(match, 5);
-    return { guildId: tmp6[1], channelId: tmp6[3], messageId: tmp6[4], parentChannelId: tmp6[2], conversationId: "getCurrentUser" };
+    return { guildId: tmp6[1], channelId: tmp6[3], messageId: tmp6[4], parentChannelId: tmp6[2], conversationId: "t" };
   } else {
-    const CHANNEL_OR_MESSAGES_URL_WITH_QUERY_RE = tmp(5755).CHANNEL_OR_MESSAGES_URL_WITH_QUERY_RE;
+    const CHANNEL_OR_MESSAGES_URL_WITH_QUERY_RE = tmp(5769).CHANNEL_OR_MESSAGES_URL_WITH_QUERY_RE;
     const match1 = CHANNEL_OR_MESSAGES_URL_WITH_QUERY_RE.exec(url);
     if (null == match1) {
       return null;

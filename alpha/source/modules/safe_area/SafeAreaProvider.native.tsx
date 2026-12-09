@@ -1,15 +1,15 @@
-// Module ID: 16441
-// Function ID: 16442
+// Module ID: 16468
+// Function ID: 16469
 // Name: SafeAreaProvider
-// Dependencies: [19, 17, 21, 1630, 1635, 1381, 1634, 1645, 1265, 1636, 1502, 2]
+// Dependencies: [19, 17, 21, 1631, 1636, 1381, 1635, 1646, 1265, 1637, 1503, 2]
 // Exports: SafeAreaProvider, SafeAreaReporter
 
-// Module 16441 (SafeAreaProvider)
+// Module 16468 (SafeAreaProvider)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import react_native2 from "react-native" /* 1265 */;
-import SafeAreaConstants from "SafeAreaConstants" /* 1635 */;
-import _mod1636 from "module_1636" /* 1636 */;
+import SafeAreaConstants from "SafeAreaConstants" /* 1636 */;
+import _mod1637 from "module_1637" /* 1637 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -23,9 +23,9 @@ const result = size.fileFinishedImporting("modules/safe_area/SafeAreaProvider.na
 export function SafeAreaReporter() {
   let ref;
   let safeAreaInsets;
-  let obj = safeAreaInsets(1636);
+  let obj = safeAreaInsets(1637);
   safeAreaInsets = obj.useSafeAreaInsets();
-  let obj2 = safeAreaInsets(1502);
+  let obj2 = safeAreaInsets(1503);
   const appEntryKey = obj2.useAppEntryKey();
   const items = [safeAreaInsets, appEntryKey];
   const layoutEffect = react.useLayoutEffect(() => {
@@ -143,6 +143,6 @@ export function SafeAreaReporter() {
 export function SafeAreaProvider(arg0) {
   let children;
   ({ children, style } = arg0);
-  const SafeAreaProvider = _mod1636.SafeAreaProvider;
+  const SafeAreaProvider = _mod1637.SafeAreaProvider;
   return <SafeAreaProvider initialMetrics={SafeAreaConstants.INITIAL_SAFE_AREA_METRICS} style={style}>{children}</SafeAreaProvider>;
 }

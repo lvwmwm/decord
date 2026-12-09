@@ -1,11 +1,11 @@
-// Module ID: 15185
-// Function ID: 15186
+// Module ID: 15210
+// Function ID: 15211
 // Name: ClientHeartbeatPiggyback
-// Dependencies: [2144, 2]
+// Dependencies: [2145, 2]
 // Exports: getClientHeartbeatPiggybackProperties
 
-// Module 15185 (ClientHeartbeatPiggyback)
-import RunningGameStore from "RunningGameStore" /* 2144 */;
+// Module 15210 (ClientHeartbeatPiggyback)
+import RunningGameStore from "RunningGameStore" /* 2145 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/analytics_sessions/ClientHeartbeatPiggyback.tsx");

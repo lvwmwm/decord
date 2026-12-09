@@ -1,54 +1,52 @@
-// Module ID: 7804
-// Function ID: 7805
+// Module ID: 7819
+// Function ID: 7820
 // Name: ConjureConnectionStore
-// Dependencies: [32, 5, 1389, 7753, 7805, 5373, 7808, 7809, 7811, 7812, 7813, 7814, 7815, 7769, 7816, 7817, 7818, 7819, 572, 7820, 7822, 7823, 7826, 7828, 7829, 7830, 7831, 15093, 10779, 10801, 15094, 10759, 15096, 15098, 15099, 15100, 15101, 7821, 15102, 15090, 7766, 10768, 559, 15103, 7765, 15104, 7834, 15105, 10760, 15087, 504, 2]
+// Dependencies: [32, 5, 1389, 7767, 7820, 5387, 7823, 7824, 7826, 7827, 7828, 7829, 7786, 7830, 7831, 7832, 7833, 572, 7834, 7836, 7837, 7840, 7842, 7843, 7844, 7845, 10793, 10816, 15119, 10772, 15121, 15123, 15124, 15125, 15126, 7835, 15127, 15116, 7783, 10781, 559, 15128, 7782, 15129, 7848, 15130, 10773, 15113, 504, 2]
 // Exports: closeConnection, interruptTurn, loadOlderHistory, openConjureBuilder, optimisticMessageId, prepareTemplate, resetHistoryPaging, sendUserMessage, showUserMessage, stageModelSettings, subscribeDebugBacklog, withdrawUserMessage
 
-// Module 7804 (ConjureConnectionStore)
+// Module 7819 (ConjureConnectionStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureChatStore2 from "ConjureChatStore" /* 7753 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7765 */;
-import conjureChatConnection from "conjureChatConnection" /* 7820 */;
-import conjureBrowserSessionsConnection from "conjureBrowserSessionsConnection" /* 7822 */;
-import conjureDebugConnection from "conjureDebugConnection" /* 7823 */;
-import ConjureHostApproval from "ConjureHostApproval" /* 7826 */;
-import conjureLiveReloadConnection from "conjureLiveReloadConnection" /* 7828 */;
-import conjureManagedCopyConnection from "conjureManagedCopyConnection" /* 7829 */;
-import conjureModelSettingsConnection from "conjureModelSettingsConnection" /* 7830 */;
-import conjurePreviewConnection from "conjurePreviewConnection" /* 7831 */;
-import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7834 */;
-import conjureRemixConnection from "conjureRemixConnection" /* 10759 */;
-import createNonce from "createNonce" /* 10760 */;
-import conjurePublishConnection from "conjurePublishConnection" /* 10779 */;
-import conjurePublishEvalConnection from "conjurePublishEvalConnection" /* 10801 */;
-import conjureMediaTickets from "conjureMediaTickets" /* 15087 */;
-import conjurePreviewClaims from "conjurePreviewClaims" /* 15090 */;
-import conjurePreviewAddBotPromptConnection from "conjurePreviewAddBotPromptConnection" /* 15093 */;
-import conjurePublishScheduleRequests from "conjurePublishScheduleRequests" /* 15094 */;
-import conjureSettingsConnection from "conjureSettingsConnection" /* 15096 */;
-import conjureAppBuildRequestConnection from "conjureAppBuildRequestConnection" /* 15098 */;
-import conjureProjectConnection from "conjureProjectConnection" /* 15099 */;
-import conjureUsageConnection from "conjureUsageConnection" /* 15100 */;
-import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15101 */;
-import conjureLinkEmbeds from "conjureLinkEmbeds" /* 15105 */;
+import ConjureChatStore2 from "ConjureChatStore" /* 7767 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7782 */;
+import conjureChatConnection from "conjureChatConnection" /* 7834 */;
+import conjureBrowserSessionsConnection from "conjureBrowserSessionsConnection" /* 7836 */;
+import conjureDebugConnection from "conjureDebugConnection" /* 7837 */;
+import ConjureHostApproval from "ConjureHostApproval" /* 7840 */;
+import conjureLiveReloadConnection from "conjureLiveReloadConnection" /* 7842 */;
+import conjureManagedCopyConnection from "conjureManagedCopyConnection" /* 7843 */;
+import conjureModelSettingsConnection from "conjureModelSettingsConnection" /* 7844 */;
+import conjurePreviewConnection from "conjurePreviewConnection" /* 7845 */;
+import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7848 */;
+import conjureRemixConnection from "conjureRemixConnection" /* 10772 */;
+import createNonce from "createNonce" /* 10773 */;
+import conjurePublishConnection from "conjurePublishConnection" /* 10793 */;
+import conjurePublishEvalConnection from "conjurePublishEvalConnection" /* 10816 */;
+import conjureMediaTickets from "conjureMediaTickets" /* 15113 */;
+import conjurePreviewClaims from "conjurePreviewClaims" /* 15116 */;
+import conjurePublishScheduleRequests from "conjurePublishScheduleRequests" /* 15119 */;
+import conjureSettingsConnection from "conjureSettingsConnection" /* 15121 */;
+import conjureAppBuildRequestConnection from "conjureAppBuildRequestConnection" /* 15123 */;
+import conjureProjectConnection from "conjureProjectConnection" /* 15124 */;
+import conjureUsageConnection from "conjureUsageConnection" /* 15125 */;
+import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15126 */;
+import conjureLinkEmbeds from "conjureLinkEmbeds" /* 15130 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureDebugStore from "ConjureDebugStore" /* 7805 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5373 */;
-import ConjureBrowserSessionsStore from "ConjureBrowserSessionsStore" /* 7808 */;
-import ConjureDebugLogStore from "ConjureDebugLogStore" /* 7809 */;
-import ConjureLiveReloadStore from "ConjureLiveReloadStore" /* 7811 */;
-import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 7812 */;
-import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7813 */;
-import ConjureOverlayBackgroundStore from "ConjureOverlayBackgroundStore" /* 7814 */;
-import ConjurePreviewAddBotPromptStore from "ConjurePreviewAddBotPromptStore" /* 7815 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7769 */;
-import ConjureRemixStore from "ConjureRemixStore" /* 7816 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 7817 */;
-import ConjureSpendLimitStore from "ConjureSpendLimitStore" /* 7818 */;
-import ConjureVoiceChannelPinStore from "ConjureVoiceChannelPinStore" /* 7819 */;
+import ConjureDebugStore from "ConjureDebugStore" /* 7820 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
+import ConjureBrowserSessionsStore from "ConjureBrowserSessionsStore" /* 7823 */;
+import ConjureDebugLogStore from "ConjureDebugLogStore" /* 7824 */;
+import ConjureLiveReloadStore from "ConjureLiveReloadStore" /* 7826 */;
+import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 7827 */;
+import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7828 */;
+import ConjureOverlayBackgroundStore from "ConjureOverlayBackgroundStore" /* 7829 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7786 */;
+import ConjureRemixStore from "ConjureRemixStore" /* 7830 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 7831 */;
+import ConjureSpendLimitStore from "ConjureSpendLimitStore" /* 7832 */;
+import ConjureVoiceChannelPinStore from "ConjureVoiceChannelPinStore" /* 7833 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -212,7 +210,7 @@ function handleEvent(projectId, pendingEvents, type) {
       }
       if (deleteResult) {
         const obj9 = { type: "CONJURE_CHAT_INTERRUPTED", projectId };
-        const tmp16Result = tmp16(dependencyMap[18]);
+        const tmp16Result = tmp16(dependencyMap[17]);
         tmp16Result.dispatch(obj9);
       }
     } else if (null != closure_1_20[kind.kind]) {
@@ -222,7 +220,7 @@ function handleEvent(projectId, pendingEvents, type) {
       const tmp7 = _require;
       const tmp8 = dependencyMap;
       if (obj2.isKnownStepKind(kind.kind)) {
-        const tmp7Result = tmp7(tmp8[19]);
+        const tmp7Result = tmp7(tmp8[18]);
         tmp7Result.appendTurnStep(projectId, kind);
       }
     }
@@ -503,7 +501,7 @@ let obj = function _openWithFreshTicket() {
                 const tmp25 = closure_6;
                 if (tmp25) {
                   const obj14 = { type: "CONJURE_PROJECT_ACCESS_REFUSED", projectId };
-                  const obj3 = closure_133_1(closure_133_2[18]);
+                  const obj3 = closure_133_1(closure_133_2[17]);
                   obj3.dispatch(obj14);
                 }
                 mintWorkerTicketResult = closure_1;
@@ -517,22 +515,22 @@ let obj = function _openWithFreshTicket() {
                 tmp34(tmp35, mintWorkerTicketResult, str);
                 closure_1.pendingModelSettings = null;
                 closure_1.pendingTemplatePrep = null;
-                const obj5 = closure_133_0(closure_133_2[28]);
+                const obj5 = closure_133_0(closure_133_2[26]);
                 obj5.rejectPendingPublish(projectId, "Connection failed before the publish result arrived");
-                const obj6 = closure_133_0(closure_133_2[30]);
+                const obj6 = closure_133_0(closure_133_2[28]);
                 const result = obj6.rejectPendingPublishSchedule(projectId);
-                const obj7 = closure_133_0(closure_133_2[29]);
+                const obj7 = closure_133_0(closure_133_2[27]);
                 const result1 = obj7.rejectPendingPublishEval(projectId);
-                const obj8 = closure_133_0(closure_133_2[29]);
+                const obj8 = closure_133_0(closure_133_2[27]);
                 const result2 = obj8.releasePublishEvalOnTicketRefused(projectId, closure_7);
-                const obj9 = closure_133_0(closure_133_2[28]);
+                const obj9 = closure_133_0(closure_133_2[26]);
                 const result3 = obj9.rejectPendingPatchNotesDraft(projectId, "Connection failed before the draft arrived");
-                const obj10 = closure_133_0(closure_133_2[28]);
+                const obj10 = closure_133_0(closure_133_2[26]);
                 const result4 = obj10.failPendingSafetyRecheck(projectId);
                 mintWorkerTicketResult = projectId;
-                const obj15 = { location: "connection", code: closure_133_0(closure_133_2[37]).ConjureErrorCodes.WS_OPEN_FAILED, message: str2 };
-                const trackConjureErrored = closure_133_0(closure_133_2[37]).trackConjureErrored;
-                closure_133_0(closure_133_2[37]);
+                const obj15 = { location: "connection", code: closure_133_0(closure_133_2[35]).ConjureErrorCodes.WS_OPEN_FAILED, message: str2 };
+                const trackConjureErrored = closure_133_0(closure_133_2[35]).trackConjureErrored;
+                closure_133_0(closure_133_2[35]);
                 const _Error2 = Error;
                 str2 = "ws open failed";
                 if (closure_7 instanceof Error) {
@@ -637,7 +635,7 @@ function connect(projectId) {
     const self3 = this;
     const self4 = this;
     tmp8 = new conjureWebSocket(559)(1000, 30000);
-    conjureSocketHeartbeat = new tmp23(15103).ConjureSocketHeartbeat(() => conjureWebSocket.sendPing(), () => {
+    conjureSocketHeartbeat = new tmp23(15128).ConjureSocketHeartbeat(() => conjureWebSocket.sendPing(), () => {
       const value = map.get(projectId);
       const tmp = projectId;
       if (null != value) {
@@ -860,22 +858,21 @@ const merged4 = Object.assign(conjureLiveReloadConnection.liveReloadFrameHandler
 const merged5 = Object.assign(conjureManagedCopyConnection.managedCopyFrameHandlers);
 const merged6 = Object.assign(conjureModelSettingsConnection.modelSettingsFrameHandlers);
 const merged7 = Object.assign(conjurePreviewConnection.previewFrameHandlers);
-const merged8 = Object.assign(conjurePreviewAddBotPromptConnection.previewAddBotPromptFrameHandlers);
-const merged9 = Object.assign(conjurePublishConnection.publishFrameHandlers);
-const merged10 = Object.assign(conjurePublishEvalConnection.publishEvalFrameHandlers);
-const merged11 = Object.assign(conjurePublishScheduleRequests.publishScheduleFrameHandlers);
-const merged12 = Object.assign(conjureRemixConnection.remixFrameHandlers);
-const merged13 = Object.assign(conjureSettingsConnection.settingsFrameHandlers);
+const merged8 = Object.assign(conjurePublishConnection.publishFrameHandlers);
+const merged9 = Object.assign(conjurePublishEvalConnection.publishEvalFrameHandlers);
+const merged10 = Object.assign(conjurePublishScheduleRequests.publishScheduleFrameHandlers);
+const merged11 = Object.assign(conjureRemixConnection.remixFrameHandlers);
+const merged12 = Object.assign(conjureSettingsConnection.settingsFrameHandlers);
 let obj2 = {};
-const merged14 = Object.assign(conjureAppBuildRequestConnection.appBuildRequestStepHandlers);
-const merged15 = Object.assign(conjureChatConnection.chatStepHandlers);
-const merged16 = Object.assign(conjureDebugConnection.debugStepHandlers);
-const merged17 = Object.assign(conjurePreviewConnection.previewStepHandlers);
-const merged18 = Object.assign(conjureProjectConnection.projectStepHandlers);
-const merged19 = Object.assign(conjurePublishConnection.publishStepHandlers);
-const merged20 = Object.assign(conjureUsageConnection.usageStepHandlers);
-const set2 = new Set(["hello", "preview_bot_ready", "history", "capture_preview", "control_preview", "control_claim", "control_abort", "capture_claim", "preview_operation", "request_upstream_ticket", "host_approvals", "preview_add_bot_prompt"]);
-const set3 = new Set(["smart_context", "context_switch"]);
+const merged13 = Object.assign(conjureAppBuildRequestConnection.appBuildRequestStepHandlers);
+const merged14 = Object.assign(conjureChatConnection.chatStepHandlers);
+const merged15 = Object.assign(conjureDebugConnection.debugStepHandlers);
+const merged16 = Object.assign(conjurePreviewConnection.previewStepHandlers);
+const merged17 = Object.assign(conjureProjectConnection.projectStepHandlers);
+const merged18 = Object.assign(conjurePublishConnection.publishStepHandlers);
+const merged19 = Object.assign(conjureUsageConnection.usageStepHandlers);
+const set2 = new Set(["hello", "preview_bot_ready", "history", "capture_preview", "control_preview", "control_claim", "control_abort", "capture_claim", "preview_operation", "request_upstream_ticket", "host_approvals"]);
+const set3 = new Set(["smart_context", "context_switch", "preview_add_bot_prompt"]);
 const map3 = new Map();
 const map4 = new Map();
 let c36 = 600000;

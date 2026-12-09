@@ -1,22 +1,22 @@
-// Module ID: 6114
-// Function ID: 6115
+// Module ID: 6128
+// Function ID: 6129
 // Name: ActiveThreadsStore
-// Dependencies: [5042, 5038, 12, 504, 11, 572, 2]
+// Dependencies: [5057, 5053, 12, 504, 11, 572, 2]
 
-// Module 6114 (ActiveThreadsStore)
+// Module 6128 (ActiveThreadsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelRecord from "ChannelRecord" /* 5042 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
+import ChannelRecord from "ChannelRecord" /* 5057 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
 import size from "module_2" /* 2 */;
 
 let closure_5, importDefault;
 
 let c2;
 let c3;
-const f91131 = (type) => set.has(type.type);
+const f91421 = (type) => set.has(type.type);
 function handleThreadCreateOrUpdate(channel) {
   channel = channel.channel;
   if (set.has(channel.type)) {
@@ -140,7 +140,7 @@ let obj = {
       if (tmp) {
         closure_5[threads.id] = {};
         threads = threads.threads;
-        const found = threads.filter(f91131);
+        const found = threads.filter(f91421);
         const item = found.forEach((id) => {
           id = threads.id;
           const parent_id = id.parent_id;
@@ -183,7 +183,7 @@ let obj = {
     if (tmp) {
       closure_5[guild.id] = {};
       const threads = guild.threads;
-      const found = threads.filter(f91131);
+      const found = threads.filter(f91421);
       const item = found.forEach((id) => {
         id = threads.id;
         const parent_id = id.parent_id;

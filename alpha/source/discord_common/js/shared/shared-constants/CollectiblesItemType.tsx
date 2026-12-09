@@ -1,9 +1,9 @@
-// Module ID: 2117
-// Function ID: 2118
+// Module ID: 2118
+// Function ID: 2119
 // Name: CollectiblesItemType
 // Dependencies: [2]
 
-// Module 2117 (CollectiblesItemType)
+// Module 2118 (CollectiblesItemType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CollectiblesItemType.tsx");

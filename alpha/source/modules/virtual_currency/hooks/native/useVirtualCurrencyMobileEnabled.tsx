@@ -1,11 +1,11 @@
-// Module ID: 5938
-// Function ID: 5939
+// Module ID: 5952
+// Function ID: 5953
 // Name: useVirtualCurrencyMobileEnabled
-// Dependencies: [1630, 2]
+// Dependencies: [1631, 2]
 // Exports: isVirtualCurrencyEnabled, useVirtualCurrencyMobileEnabled
 
-// Module 5938 (useVirtualCurrencyMobileEnabled)
-import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
+// Module 5952 (useVirtualCurrencyMobileEnabled)
+import MetaQuestUtils from "MetaQuestUtils" /* 1631 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/virtual_currency/hooks/native/useVirtualCurrencyMobileEnabled.tsx");

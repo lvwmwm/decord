@@ -1,14 +1,14 @@
-// Module ID: 18959
-// Function ID: 18960
+// Module ID: 19009
+// Function ID: 19010
 // Name: useConjureLiveReloadSetting
-// Dependencies: [32, 19, 7811, 504, 7828, 18960, 2]
+// Dependencies: [32, 19, 7826, 504, 7842, 19010, 2]
 // Exports: useConjureLiveReloadSetting
 
-// Module 18959 (useConjureLiveReloadSetting)
-import conjureLiveReloadConnection from "conjureLiveReloadConnection" /* 7828 */;
+// Module 19009 (useConjureLiveReloadSetting)
+import conjureLiveReloadConnection from "conjureLiveReloadConnection" /* 7842 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ConjureLiveReloadStore_mod from "ConjureLiveReloadStore" /* 7811 */;
+import ConjureLiveReloadStore_mod from "ConjureLiveReloadStore" /* 7826 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,9 +1,9 @@
-// Module ID: 8458
-// Function ID: 8459
+// Module ID: 8473
+// Function ID: 8474
 // Name: GuildBoostSlotRecord
 // Dependencies: [1409, 2]
 
-// Module 8458 (GuildBoostSlotRecord)
+// Module 8473 (GuildBoostSlotRecord)
 import Record from "Record" /* 1409 */;
 import size from "module_2" /* 2 */;
 

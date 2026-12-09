@@ -1,18 +1,18 @@
-// Module ID: 17062
-// Function ID: 17063
+// Module ID: 17351
+// Function ID: 17352
 // Name: HexagonCampaignThemeLegal
-// Dependencies: [19, 17, 5214, 21, 5189, 575, 5711, 1113, 4724, 16567, 17063, 2]
+// Dependencies: [19, 17, 5229, 21, 5204, 575, 5725, 1113, 4729, 16611, 17352, 2]
 // Exports: default
 
-// Module 17062 (HexagonCampaignThemeLegal)
+// Module 17351 (HexagonCampaignThemeLegal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef4724 from "module_4724" /* 4724 */;
-import Text_Text from "Text/Text" /* 5711 */;
+import _modDef4729 from "module_4729" /* 4729 */;
+import Text_Text from "Text/Text" /* 5725 */;
 import react from "react" /* 19 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5214 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5229 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -23,7 +23,7 @@ let metroImportDefault;
 let metroRequire;
 let obj2;
 let tmp2;
-const openHexagonCampaignLearnMore = tmp2(16567);
+const openHexagonCampaignLearnMore = tmp2(16611);
 const View = react_native.View;
 ({ HEXAGON_CAMPAIGN_NON_PREMIUM_CUTOFF_AT_MS: closure_4, HEXAGON_CAMPAIGN_PREMIUM_CUTOFF_AT_MS: hasOwnProperty } = HexagonCampaignConstants);
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
@@ -49,8 +49,8 @@ export default function HexagonCampaignThemeLegal(animatedStyles) {
   let tmp2 = null != animatedStyles;
   dependencyMap = tmp2;
   let tmp5 = dependencyMap;
-  let obj = { animated: tmp2, variant: "body-xs/medium", color: str, style: items, children: intl.format(_modDef4724.y2YmJv, obj2) };
-  let Text = animatedStyles(5711).Text;
+  let obj = { animated: tmp2, variant: "body-xs/medium", color: str, style: items, children: intl.format(_modDef4729.y2YmJv, obj2) };
+  let Text = animatedStyles(5725).Text;
   let headerSecondary;
   if (animatedStyles != null) {
     headerSecondary = animatedStyles.headerSecondary;
@@ -82,7 +82,7 @@ export default function HexagonCampaignThemeLegal(animatedStyles) {
   if (flag) {
     const obj3 = { style: tmp.legalWithLogo, children: items1 };
     const obj4 = { style: tmp.logo, resizeMode: "contain", accessible: false };
-    items1 = [tmp3(tmp4(17063).HexagonCampaignLegalLogoImage, obj4), tmp3Result];
+    items1 = [tmp3(tmp4(17352).HexagonCampaignLegalLogoImage, obj4), tmp3Result];
     tmp8 = closure_7(View, obj3);
   }
   return tmp8;

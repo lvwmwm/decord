@@ -1,11 +1,11 @@
-// Module ID: 5577
-// Function ID: 5578
+// Module ID: 5591
+// Function ID: 5592
 // Name: ConjureUserExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1453, 2]
 // Exports: isConjureUserEnabled, useIsConjureUserEnabled
 
-// Module 5577 (ConjureUserExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 5591 (ConjureUserExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-07-vibegrations-user", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

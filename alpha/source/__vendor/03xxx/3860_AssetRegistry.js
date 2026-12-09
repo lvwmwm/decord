@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9oYW5nb3V0X3dpbmRvdw==", scales: [1], hash: "33f6c71f2881cfd75e7e0527e97e1b72", name: "cs.messages.33f6c71f2881cfd75e7e0527e97e1b72.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/tenure_reward", scales: [1], hash: "68fd1257eed52bd73f2b4ddca518725b", name: "Norbs.compiled.messages", type: "jsona" });

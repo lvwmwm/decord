@@ -1,13 +1,13 @@
-// Module ID: 18948
-// Function ID: 18949
+// Module ID: 18998
+// Function ID: 18999
 // Name: conjureManagedCopyStatusText
-// Dependencies: [1113, 4340, 5010, 2]
+// Dependencies: [1113, 4345, 5025, 2]
 // Exports: conjureCopySourceLine, conjureCopySyncLine
 
-// Module 18948 (conjureManagedCopyStatusText)
+// Module 18998 (conjureManagedCopyStatusText)
 import intl7 from "intl" /* 1113 */;
-import _modDef4340 from "module_4340" /* 4340 */;
-import DateUtils from "DateUtils" /* 5010 */;
+import _modDef4345 from "module_4345" /* 4345 */;
+import DateUtils from "DateUtils" /* 5025 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/managed_copy/conjureManagedCopyStatusText.tsx");
@@ -18,12 +18,12 @@ export function conjureCopySourceLine(sourceName, updatesPaused) {
   if (null == sourceName) {
     const intl2 = intl7.intl;
     const string = intl2.string;
-    const tmp9 = _modDef4340;
+    const tmp9 = _modDef4345;
     stringResult = string(updatesPaused ? tmp9["5wuDGB"] : tmp9.rxvuqx);
   } else {
     const intl = intl7.intl;
     const formatToPlainString = intl.formatToPlainString;
-    const tmp4 = _modDef4340;
+    const tmp4 = _modDef4345;
     const obj = { name: sourceName };
     stringResult = formatToPlainString(updatesPaused ? tmp4.HHthpS : tmp4.qpGg7d, obj);
   }
@@ -33,7 +33,7 @@ export function conjureCopySyncLine(conjureCopyLastSync, updatesPaused) {
   const tmp = updatesPaused;
   if (tmp) {
     const intl6 = intl7.intl;
-    return intl6.string(_modDef4340["uV/luq"]);
+    return intl6.string(_modDef4345["uV/luq"]);
   } else {
     if (null != conjureCopyLastSync) {
       if (null != conjureCopyLastSync.atMs) {
@@ -48,22 +48,22 @@ export function conjureCopySyncLine(conjureCopyLastSync, updatesPaused) {
         if ("updated" === status) {
           const intl4 = tmp14(1113).intl;
           const obj2 = { time: dateFormatResult };
-          return intl4.formatToPlainString(_modDef4340["6rQ8So"], obj2);
+          return intl4.formatToPlainString(_modDef4345["6rQ8So"], obj2);
         } else if ("failed" === status) {
           const intl3 = tmp14(1113).intl;
           const obj3 = { time: dateFormatResult };
-          return intl3.formatToPlainString(_modDef4340.HZnsMq, obj3);
+          return intl3.formatToPlainString(_modDef4345.HZnsMq, obj3);
         } else if ("held" === status) {
           const intl2 = tmp14(1113).intl;
-          return intl2.string(_modDef4340.AwPHix);
+          return intl2.string(_modDef4345.AwPHix);
         } else {
           const intl = tmp14(1113).intl;
           const obj = { time: dateFormatResult };
-          return intl.formatToPlainString(_modDef4340.yc0AaP, obj);
+          return intl.formatToPlainString(_modDef4345.yc0AaP, obj);
         }
       }
     }
     const intl5 = intl7.intl;
-    return intl5.string(_modDef4340.gHndTq);
+    return intl5.string(_modDef4345.gHndTq);
   }
 }

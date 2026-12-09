@@ -1,14 +1,16 @@
-// Module ID: 11053
-// Function ID: 11054
+// Module ID: 11072
+// Function ID: 11073
 // Name: EmojiPickerRowViewNativeComponent
-// Dependencies: [106, 65, 2]
+// Dependencies: [17, 106, 65, 2]
 
-// Module 11053 (EmojiPickerRowViewNativeComponent)
+// Module 11072 (EmojiPickerRowViewNativeComponent)
+import react_native from "react-native" /* 17 */;
 import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
+const codegenNativeComponent = react_native.codegenNativeComponent;
 const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "EmojiPickerRowView", directEventTypes: { topPressEmoji: { registrationName: "onPressEmoji" }, topLongPressEmoji: { registrationName: "onLongPressEmoji" } }, validAttributes: obj2 };
 obj2 = { rowData: true };
 const merged = Object.assign(DynamicallyInjectedByGestureHandler.ConditionallyIgnoredEventHandlers({ onPressEmoji: true, onLongPressEmoji: true }));

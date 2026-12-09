@@ -1,30 +1,30 @@
-// Module ID: 19530
-// Function ID: 19531
+// Module ID: 19582
+// Function ID: 19583
 // Name: AccountSwitcherRail
-// Dependencies: [19, 17, 1408, 5246, 1389, 13322, 15264, 13323, 1071, 21, 575, 5189, 5251, 5245, 1113, 5907, 1416, 7582, 5924, 1633, 5702, 15265, 504, 18622, 1258, 7640, 13326, 5910, 10684, 9997, 2]
+// Dependencies: [19, 17, 1408, 5260, 1389, 13346, 15289, 13347, 1071, 21, 575, 5204, 5265, 5259, 1113, 5921, 1416, 7596, 5938, 1634, 5716, 15290, 504, 18648, 1258, 7654, 13350, 5924, 10697, 10011, 2]
 
-// Module 19530 (AccountSwitcherRail)
+// Module 19582 (AccountSwitcherRail)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import FastImageDefault from "FastImage" /* 5907 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7640 */;
-import SettingsIcon2 from "SettingsIcon" /* 10684 */;
-import MultiAccountStore2 from "MultiAccountStore" /* 13322 */;
-import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13326 */;
-import openManageAccountsModalDefault from "openManageAccountsModal" /* 18622 */;
+import FastImageDefault from "FastImage" /* 5921 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7654 */;
+import SettingsIcon2 from "SettingsIcon" /* 10697 */;
+import MultiAccountStore2 from "MultiAccountStore" /* 13346 */;
+import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13350 */;
+import openManageAccountsModalDefault from "openManageAccountsModal" /* 18648 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserRecord from "UserRecord" /* 1408 */;
-import StreamerModeStore from "StreamerModeStore" /* 5246 */;
+import StreamerModeStore from "StreamerModeStore" /* 5260 */;
 import UserStore from "UserStore" /* 1389 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15264 */;
-import Constants_mod from "Constants" /* 13323 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15289 */;
+import Constants_mod from "Constants" /* 13347 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -82,7 +82,7 @@ function AccountButton(user) {
   dependencyMap = closure_22();
   let tmp = user;
   let tmp2 = dependencyMap;
-  let obj = user(5251);
+  let obj = user(5265);
   const radioA11yNative = obj.useRadioA11yNative({ selected, disabled });
   ({ accessibilityRole, accessibilityState } = radioA11yNative);
   const tmp4 = new UserRecord(user);
@@ -125,11 +125,11 @@ function AccountButton(user) {
         items2[1] = tmp12;
         if (selected) {
           const obj4 = { size: "xxs", color: nativeDefault.colors.ICON_OVERLAY_LIGHT, accessible: false };
-          const CheckmarkSmallIcon = tmp13(7582).CheckmarkSmallIcon;
+          const CheckmarkSmallIcon = tmp13(7596).CheckmarkSmallIcon;
           tmp3Result = tmp3(CheckmarkSmallIcon, obj4);
         } else {
           const obj5 = { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL, accessible: false };
-          const CircleInformationIcon = tmp13(5924).CircleInformationIcon;
+          const CircleInformationIcon = tmp13(5938).CircleInformationIcon;
           tmp3Result = tmp3(CircleInformationIcon, obj5);
         }
         tmp3Result2 = tmp3(tmp4, obj3);
@@ -141,10 +141,10 @@ function AccountButton(user) {
     }
   };
   str = "always";
-  getUserTag = selected(5245).getUserTag;
+  getUserTag = selected(5259).getUserTag;
   const tmp6 = closure_17;
   const tmp7 = RailButton;
-  const tmp8 = selected(5245);
+  const tmp8 = selected(5259);
   if (hidePersonalInformation) {
     str = "never";
   }

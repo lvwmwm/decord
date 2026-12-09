@@ -1,13 +1,13 @@
-// Module ID: 14380
-// Function ID: 14381
+// Module ID: 14404
+// Function ID: 14405
 // Name: getCurrentVoiceChannel
-// Dependencies: [502, 5038, 5395, 2]
+// Dependencies: [502, 5053, 5409, 2]
 // Exports: default
 
-// Module 14380 (getCurrentVoiceChannel)
+// Module 14404 (getCurrentVoiceChannel)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import VoiceStateStore from "VoiceStateStore" /* 5395 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import VoiceStateStore from "VoiceStateStore" /* 5409 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/rpc/helpers/getCurrentVoiceChannel.tsx");

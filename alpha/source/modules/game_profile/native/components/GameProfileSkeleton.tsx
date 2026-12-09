@@ -1,17 +1,17 @@
-// Module ID: 9444
-// Function ID: 9445
+// Module ID: 9460
+// Function ID: 9461
 // Name: GameProfileSkeleton
-// Dependencies: [19, 17, 21, 5189, 575, 9445, 1658, 2]
+// Dependencies: [19, 17, 21, 5204, 575, 9461, 1659, 2]
 // Exports: GameProfileSkeletonButton, GameProfileSkeletonContainer
 
-// Module 9444 (GameProfileSkeleton)
+// Module 9460 (GameProfileSkeleton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef1658 from "module_1658" /* 1658 */;
-import GameProfileSkeletonPulse from "GameProfileSkeletonPulse" /* 9445 */;
+import _modDef1659 from "module_1659" /* 1659 */;
+import GameProfileSkeletonPulse from "GameProfileSkeletonPulse" /* 9461 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj2;
@@ -51,7 +51,7 @@ export function GameProfileSkeletonContainer(animationDelayMs) {
   const obj = GameProfileSkeletonPulse;
   const skeletonPulseStyle = obj.useSkeletonPulseStyle(num);
   const items = [style, skeletonPulseStyle];
-  return jsx(_modDef1658.View, { style: items, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children });
+  return jsx(_modDef1659.View, { style: items, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children });
 }
 export function GameProfileSkeletonButton(size) {
   let str = size.size;

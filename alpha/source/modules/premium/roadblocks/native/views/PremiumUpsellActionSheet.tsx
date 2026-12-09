@@ -1,31 +1,31 @@
-// Module ID: 9963
-// Function ID: 9964
+// Module ID: 9979
+// Function ID: 9980
 // Name: PremiumUpsellActionSheet
-// Dependencies: [19, 17, 5190, 1193, 5399, 5222, 1389, 1391, 1071, 5496, 9964, 21, 5189, 575, 5702, 2179, 9965, 6554, 6525, 1113, 9966, 9970, 9974, 9975, 5620, 9962, 9976, 10017, 10021, 1091, 10024, 10028, 5907, 5738, 504, 7613, 9926, 6003, 8560, 10029, 1258, 10009, 5776, 7655, 10031, 5711, 5725, 8550, 2]
+// Dependencies: [19, 17, 5205, 1193, 5413, 5236, 1389, 1391, 1071, 5510, 9980, 21, 5204, 575, 5716, 2180, 9981, 6568, 6539, 9943, 3013, 1113, 9982, 9986, 5634, 9978, 9990, 10031, 10035, 1091, 10038, 10042, 5921, 5752, 504, 7627, 9942, 6017, 8575, 10043, 1258, 10023, 5790, 7669, 10045, 5725, 5739, 8565, 2]
 // Exports: default
 
-// Module 9963 (PremiumUpsellActionSheet)
+// Module 9979 (PremiumUpsellActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import PremiumUtils from "PremiumUtils" /* 2179 */;
-import StreamSettingsConstants from "StreamSettingsConstants" /* 5496 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
-import LinearGradientDefault from "LinearGradient" /* 5738 */;
-import ChatInputUtils from "ChatInputUtils" /* 5776 */;
-import FastImageDefault from "FastImage" /* 5907 */;
-import openPremiumUpsellActionSheet from "openPremiumUpsellActionSheet" /* 9962 */;
-import ScheduledMessagesConstants from "ScheduledMessagesConstants" /* 9964 */;
+import PremiumUtils from "PremiumUtils" /* 2180 */;
+import StreamSettingsConstants from "StreamSettingsConstants" /* 5510 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import LinearGradientDefault from "LinearGradient" /* 5752 */;
+import ChatInputUtils from "ChatInputUtils" /* 5790 */;
+import FastImageDefault from "FastImage" /* 5921 */;
+import openPremiumUpsellActionSheet from "openPremiumUpsellActionSheet" /* 9978 */;
+import ScheduledMessagesConstants from "ScheduledMessagesConstants" /* 9980 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5190 */;
+import AccessibilityStore from "AccessibilityStore" /* 5205 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5399 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5222 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5413 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5236 */;
 import UserStore from "UserStore" /* 1389 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let guildId;
@@ -125,12 +125,8 @@ export default function PremiumUpsellActionSheet(analyticsLocations) {
   let intl13;
   let intl14;
   let intl15;
-  let intl16;
-  let intl17;
   let intl18;
-  let intl19;
   let intl2;
-  let intl22;
   let intl3;
   let intl4;
   let intl5;
@@ -143,17 +139,17 @@ export default function PremiumUpsellActionSheet(analyticsLocations) {
   let items8;
   let items9;
   let legacyProps;
+  let obj13;
+  let obj14;
   let obj15;
-  let obj16;
   let obj17;
-  let obj19;
-  let obj20;
-  let obj31;
+  let obj18;
+  let obj29;
   let obj9;
   let primaryCtaVariant;
   let theme;
-  let tmp2Result24;
-  let tmp36;
+  let tmp2Result26;
+  let tmp38;
   let useReducedMotion;
   ({ featureName, legacyProps } = analyticsLocations);
   let analyticsLocations1 = analyticsLocations.analyticsLocations;
@@ -169,8 +165,8 @@ export default function PremiumUpsellActionSheet(analyticsLocations) {
   const tmp3 = useTier0UpsellContent;
   let obj = legacyProps(useTier0UpsellContent[34]);
   const items = [UserStore];
-  const stateFromStores = obj.useStateFromStores(items, () => currentUser.getCurrentUser());
   const tmp5 = analyticsLocations;
+  const stateFromStores = obj.useStateFromStores(items, () => currentUser.getCurrentUser());
   analyticsLocations = analyticsLocations(useTier0UpsellContent[35])(analyticsLocations1).analyticsLocations;
   let initialUpsellKey;
   const usePremiumUpsellConfig = legacyProps(useTier0UpsellContent[36]).usePremiumUpsellConfig;
@@ -186,85 +182,84 @@ export default function PremiumUpsellActionSheet(analyticsLocations) {
   const premiumUpsellConfig = usePremiumUpsellConfig(initialUpsellKey, analyticsLocations);
   useTier0UpsellContent = premiumUpsellConfig.useTier0UpsellContent;
   onViewAllPerks = premiumUpsellConfig.onViewAllPerks;
-  const tmp2Result14 = tmp2(tmp3[37]);
-  const premiumTrialOffer = tmp2Result14.usePremiumTrialOffer();
+  const tmp2Result15 = tmp2(tmp3[37]);
+  const premiumTrialOffer = tmp2Result15.usePremiumTrialOffer();
   tmp2(tmp3[38]);
   let mobileRoadblockButtonText = null;
   if (!useTier0UpsellContent) {
     let obj2 = { subscriptionTier: TIER_2.TIER_2, trialOffer: premiumTrialOffer, discountOffer: tmp12 };
-    const tmp2Result16 = tmp2(tmp3[39]);
-    mobileRoadblockButtonText = tmp2Result16.getMobileRoadblockButtonText(obj2);
+    const tmp2Result17 = tmp2(tmp3[39]);
+    mobileRoadblockButtonText = tmp2Result17.getMobileRoadblockButtonText(obj2);
   }
   const items1 = [ThemeStore];
-  const tmp2Result17 = tmp2(tmp3[34]);
-  const stateFromStores1 = tmp2Result17.useStateFromStores(items1, () => theme.theme);
-  const items2 = [SelectedGuildStore];
   const tmp2Result18 = tmp2(tmp3[34]);
-  const stateFromStores2 = tmp2Result18.useStateFromStores(items2, () => guildId.getGuildId());
+  const stateFromStores1 = tmp2Result18.useStateFromStores(items1, () => theme.theme);
+  const items2 = [SelectedGuildStore];
+  const tmp2Result19 = tmp2(tmp3[34]);
+  const stateFromStores2 = tmp2Result19.useStateFromStores(items2, () => guildId.getGuildId());
   const tmp18 = useTier0UpsellContent ? closure_11.TIER_0 : closure_11.TIER_2;
-  const tmp2Result19 = tmp2(tmp3[14]);
-  const token = tmp2Result19.useToken(tmp5(tmp3[13]).colors.EXPRESSIVE_GRADIENT_NITRO_GREEN_START);
-  let str = "dark";
   const tmp2Result20 = tmp2(tmp3[14]);
-  const token1 = tmp2Result20.useToken(tmp5(tmp3[13]).colors.EXPRESSIVE_GRADIENT_NITRO_GREEN_END);
+  const token = tmp2Result20.useToken(tmp5(tmp3[13]).colors.EXPRESSIVE_GRADIENT_NITRO_GREEN_START);
+  let str = "dark";
+  const tmp2Result21 = tmp2(tmp3[14]);
+  const token1 = tmp2Result21.useToken(tmp5(tmp3[13]).colors.EXPRESSIVE_GRADIENT_NITRO_GREEN_END);
   if (stateFromStores1 === constants4.LIGHT) {
     str = "light";
   }
-  const tmp2Result21 = tmp2(tmp3[15]);
-  const premiumTypeDisplayName = tmp2Result21.getPremiumTypeDisplayName(tmp18);
+  const tmp2Result22 = tmp2(tmp3[15]);
+  const premiumTypeDisplayName = tmp2Result22.getPremiumTypeDisplayName(tmp18);
   let effectiveUploadLimit;
   if (featureName === tmp2(tmp3[16]).EntitlementFeatureNames.INCREASED_FILE_UPLOAD_SIZE) {
     const getEffectiveUploadLimit = tmp2(tmp3[17]).getEffectiveUploadLimit;
     tmp2(tmp3[17]);
-    const tmp2Result23 = tmp2(tmp3[18]);
-    effectiveUploadLimit = getEffectiveUploadLimit(tmp2Result23.maxFileSize(stateFromStores2));
+    const tmp2Result24 = tmp2(tmp3[18]);
+    effectiveUploadLimit = getEffectiveUploadLimit(tmp2Result24.maxFileSize(stateFromStores2));
+  }
+  let hasEclairUploadLimitResult = featureName === tmp2(tmp3[16]).EntitlementFeatureNames.INCREASED_FILE_UPLOAD_SIZE;
+  if (hasEclairUploadLimitResult) {
+    const tmp2Result25 = tmp2(tmp3[19]);
+    hasEclairUploadLimitResult = tmp2Result25.hasEclairUploadLimit(stateFromStores, "PremiumUpsellActionSheet");
+  }
+  let v4Dgqx4;
+  if (hasEclairUploadLimitResult) {
+    v4Dgqx4 = tmp5(tmp3[20])["4Dgqx4"];
   }
   const obj3 = {};
-  const obj4 = { title: intl.string(tmp2(tmp3[19]).t.jGDYF0), description: intl2.formatToPlainString(tmp2(tmp3[19]).t["fc+8uy"], { nitroTierName: premiumTypeDisplayName }), analyticsPage: constants3.PREMIUM_UPSELL_SOUNDBOARD_EVERYWHERE, upsellType: constants.SOUNDBOARD_EVERYWHERE_UPSELL, image: { uri: "https://cdn.discordapp.com/assets/premium/roadblocks/soundboard_" + str + ".png" } };
+  const obj4 = { title: intl.string(tmp2(tmp3[21]).t.jGDYF0), description: intl2.formatToPlainString(tmp2(tmp3[21]).t["fc+8uy"], { nitroTierName: premiumTypeDisplayName }), analyticsPage: constants3.PREMIUM_UPSELL_SOUNDBOARD_EVERYWHERE, upsellType: constants.SOUNDBOARD_EVERYWHERE_UPSELL, image: { uri: "https://cdn.discordapp.com/assets/premium/roadblocks/soundboard_" + str + ".png" } };
   const SOUNDBOARD_EVERYWHERE = tmp2(tmp3[16]).EntitlementFeatureNames.SOUNDBOARD_EVERYWHERE;
-  intl = tmp2(tmp3[19]).intl;
-  intl2 = tmp2(tmp3[19]).intl;
+  intl = tmp2(tmp3[21]).intl;
+  intl2 = tmp2(tmp3[21]).intl;
   obj3[SOUNDBOARD_EVERYWHERE] = obj4;
-  const obj6 = { title: intl3.string(tmp2(tmp3[19]).t.zY5PPb), description: intl4.formatToPlainString(tmp2(tmp3[19]).t["uukIF/"], { nitroTierName: premiumTypeDisplayName }), analyticsPage: constants3.PREMIUM_UPSELL_EMOJI_EVERYWHERE, upsellType: constants.EMOJI_EVERYWHERE_UPSELL, illustration: closure_18(tmp2(tmp3[20]).ReactionsSpotIllustration, { width: 198, height: 132, accessible: false }) };
+  const obj6 = { title: intl3.string(tmp2(tmp3[21]).t.zY5PPb), description: intl4.formatToPlainString(tmp2(tmp3[21]).t["uukIF/"], { nitroTierName: premiumTypeDisplayName }), analyticsPage: constants3.PREMIUM_UPSELL_EMOJI_EVERYWHERE, upsellType: constants.EMOJI_EVERYWHERE_UPSELL, illustration: closure_18(tmp2(tmp3[22]).ReactionsSpotIllustration, { width: 198, height: 132, accessible: false }) };
   ({ uri: "https://cdn.discordapp.com/assets/premium/roadblocks/soundboard_" + str + ".png" });
   const EMOJIS_EVERYWHERE = tmp2(tmp3[16]).EntitlementFeatureNames.EMOJIS_EVERYWHERE;
-  intl3 = tmp2(tmp3[19]).intl;
-  intl4 = tmp2(tmp3[19]).intl;
+  intl3 = tmp2(tmp3[21]).intl;
+  intl4 = tmp2(tmp3[21]).intl;
   obj3[EMOJIS_EVERYWHERE] = obj6;
-  const obj7 = { title: intl5.string(tmp2(tmp3[19]).t.Eukdgl), description: intl6.string(tmp2(tmp3[19]).t.sMmd7s), analyticsPage: constants3.PREMIUM_UPSELL_STICKERS_EVERYWHERE, upsellType: constants.STICKERS_EVERYWHERE_UPSELL, illustration: closure_18(tmp2(tmp3[21]).StickersSpotIllustration, { width: 235, height: 132, accessible: false }) };
+  const obj7 = { title: intl5.string(tmp2(tmp3[21]).t.Eukdgl), description: intl6.string(tmp2(tmp3[21]).t.sMmd7s), analyticsPage: constants3.PREMIUM_UPSELL_STICKERS_EVERYWHERE, upsellType: constants.STICKERS_EVERYWHERE_UPSELL, illustration: closure_18(tmp2(tmp3[23]).StickersSpotIllustration, { width: 235, height: 132, accessible: false }) };
   const STICKERS_EVERYWHERE = tmp2(tmp3[16]).EntitlementFeatureNames.STICKERS_EVERYWHERE;
-  intl5 = tmp2(tmp3[19]).intl;
-  intl6 = tmp2(tmp3[19]).intl;
+  intl5 = tmp2(tmp3[21]).intl;
+  intl6 = tmp2(tmp3[21]).intl;
   obj3[STICKERS_EVERYWHERE] = obj7;
-  const obj8 = { title: intl7.string(tmp2(tmp3[19]).t["G+pngo"]), description: closure_18(closure_19, obj9), analyticsPage: constants3.PREMIUM_UPSELL_FILE_UPLOAD, upsellType: constants.LARGER_FILE_UPLOAD_UPSELL, image: { uri: "https://cdn.discordapp.com/assets/premium/roadblocks/file_upload_" + str + "_v2.png" } };
+  const obj8 = { title: intl7.string(tmp2(tmp3[21]).t["G+pngo"]), description: closure_18(closure_19, obj9), analyticsPage: constants3.PREMIUM_UPSELL_FILE_UPLOAD, upsellType: constants.LARGER_FILE_UPLOAD_UPSELL, image: { uri: "https://cdn.discordapp.com/assets/premium/roadblocks/file_upload_" + str + "_v2.png" } };
   const INCREASED_FILE_UPLOAD_SIZE = tmp2(tmp3[16]).EntitlementFeatureNames.INCREASED_FILE_UPLOAD_SIZE;
-  intl7 = tmp2(tmp3[19]).intl;
-  obj9 = { children: tmp2Result24.fileUploadLimitRoadblockDescription({ guildId: stateFromStores2, maxSize: effectiveUploadLimit }) };
+  intl7 = tmp2(tmp3[21]).intl;
+  obj9 = { children: tmp2Result26.fileUploadLimitRoadblockDescription({ guildId: stateFromStores2, maxSize: effectiveUploadLimit, message: v4Dgqx4 }) };
   obj3[INCREASED_FILE_UPLOAD_SIZE] = obj8;
-  tmp2Result24 = tmp2(tmp3[18]);
-  const obj11 = { title: intl8.string(tmp2(tmp3[19]).t.SI7R9I), description: intl9.formatToPlainString(tmp2(tmp3[19]).t.uGkSY2, { nitroTierName: premiumTypeDisplayName }), analyticsPage: constants3.PREMIUM_UPSELL_ANIMATED_EMOJI, upsellType: constants.ANIMATED_EMOJI_UPSELL, illustration: closure_18(tmp2(tmp3[20]).ReactionsSpotIllustration, { width: 198, height: 132, accessible: false }) };
+  tmp2Result26 = tmp2(tmp3[18]);
+  const obj11 = { title: intl8.string(tmp2(tmp3[21]).t.SI7R9I), description: intl9.formatToPlainString(tmp2(tmp3[21]).t.uGkSY2, { nitroTierName: premiumTypeDisplayName }), analyticsPage: constants3.PREMIUM_UPSELL_ANIMATED_EMOJI, upsellType: constants.ANIMATED_EMOJI_UPSELL, illustration: closure_18(tmp2(tmp3[22]).ReactionsSpotIllustration, { width: 198, height: 132, accessible: false }) };
   ({ uri: "https://cdn.discordapp.com/assets/premium/roadblocks/file_upload_" + str + "_v2.png" });
   const ANIMATED_EMOJIS = tmp2(tmp3[16]).EntitlementFeatureNames.ANIMATED_EMOJIS;
-  intl8 = tmp2(tmp3[19]).intl;
-  intl9 = tmp2(tmp3[19]).intl;
+  intl8 = tmp2(tmp3[21]).intl;
+  intl9 = tmp2(tmp3[21]).intl;
   obj3[ANIMATED_EMOJIS] = obj11;
-  const obj12 = { title: intl10.string(tmp2(tmp3[19]).t.p0I2Bk), description: intl11.string(tmp2(tmp3[19]).t.jBqF2k), analyticsPage: constants3.PREMIUM_UPSELL_CLIENT_THEMES, upsellType: constants.CLIENT_THEMES_UPSELL, image: tmp5(tmp3[22]) };
-  const CLIENT_THEMES = tmp2(tmp3[16]).EntitlementFeatureNames.CLIENT_THEMES;
-  intl10 = tmp2(tmp3[19]).intl;
-  intl11 = tmp2(tmp3[19]).intl;
-  obj3[CLIENT_THEMES] = obj12;
-  const obj13 = { title: intl12.string(tmp2(tmp3[19]).t.TYFwcy), description: intl13.string(tmp2(tmp3[19]).t.HDt8ip), analyticsPage: constants3.PREMIUM_UPSELL_APP_ICONS, upsellType: constants.APP_ICON_UPSELL, image: tmp5(tmp3[23]) };
-  const APP_ICONS = tmp2(tmp3[16]).EntitlementFeatureNames.APP_ICONS;
-  intl12 = tmp2(tmp3[19]).intl;
-  intl13 = tmp2(tmp3[19]).intl;
-  obj3[APP_ICONS] = obj13;
-  const obj14 = { title: intl14.formatToPlainString(tmp2(tmp3[19]).t.GNoaxo, obj15), showBetaBadge: true, description: closure_18(closure_19, obj16), analyticsPage: constants3.PREMIUM_UPSELL_SCHEDULED_MESSAGES, upsellType: constants.SCHEDULED_MESSAGES_MODAL_UPSELL, illustration: closure_18(tmp2(tmp3[27]).NitroScheduleMessageSpotIllustration, { width: 198, height: 132, accessible: false }) };
+  const obj12 = { title: intl10.formatToPlainString(tmp2(tmp3[21]).t.GNoaxo, obj13), showBetaBadge: true, description: closure_18(closure_19, obj14), analyticsPage: constants3.PREMIUM_UPSELL_SCHEDULED_MESSAGES, upsellType: constants.SCHEDULED_MESSAGES_MODAL_UPSELL, illustration: closure_18(tmp2(tmp3[27]).NitroScheduleMessageSpotIllustration, { width: 198, height: 132, accessible: false }) };
   const SCHEDULED_MESSAGES = tmp2(tmp3[16]).EntitlementFeatureNames.SCHEDULED_MESSAGES;
-  intl14 = tmp2(tmp3[19]).intl;
-  obj15 = { premiumMax };
-  obj16 = { children: intl15.format(tmp2(tmp3[19]).t["1kFyto"], obj17) };
-  intl15 = tmp2(tmp3[19]).intl;
-  obj17 = {
+  intl10 = tmp2(tmp3[21]).intl;
+  obj13 = { premiumMax };
+  obj14 = { children: intl11.format(tmp2(tmp3[21]).t["1kFyto"], obj15) };
+  intl11 = tmp2(tmp3[21]).intl;
+  obj15 = {
     premiumMax,
     onClick() {
       const obj = analyticsLocations(useTier0UpsellContent[24]);
@@ -273,25 +268,25 @@ export default function PremiumUpsellActionSheet(analyticsLocations) {
       const result = obj2.showScheduledMessagesModal();
     }
   };
-  obj3[SCHEDULED_MESSAGES] = obj14;
-  const obj18 = { title: intl16.string(tmp2(tmp3[19]).t.ETZQx5), description: intl17.formatToPlainString(tmp2(tmp3[19]).t["4nlpei"], obj19), analyticsPage: constants3.PREMIUM_UPSELL_STREAM_HIGH_QUALITY, upsellType: constants.STREAM_QUALITY_UPSELL, ImageComponent: tmp2(tmp3[28]).WhatYouLoseHdVideoImage, imageGradientBackground: obj20 };
+  obj3[SCHEDULED_MESSAGES] = obj12;
+  const obj16 = { title: intl12.string(tmp2(tmp3[21]).t.ETZQx5), description: intl13.formatToPlainString(tmp2(tmp3[21]).t["4nlpei"], obj17), analyticsPage: constants3.PREMIUM_UPSELL_STREAM_HIGH_QUALITY, upsellType: constants.STREAM_QUALITY_UPSELL, ImageComponent: tmp2(tmp3[28]).WhatYouLoseHdVideoImage, imageGradientBackground: obj18 };
   const STREAM_HIGH_QUALITY = tmp2(tmp3[16]).EntitlementFeatureNames.STREAM_HIGH_QUALITY;
-  intl16 = tmp2(tmp3[19]).intl;
-  intl17 = tmp2(tmp3[19]).intl;
-  obj19 = { fps: ApplicationStreamFPS.FPS_60 };
-  obj20 = { colors: items3, start: tmp2(tmp3[29]).HorizontalGradient.START, end: tmp2(tmp3[29]).HorizontalGradient.END };
+  intl12 = tmp2(tmp3[21]).intl;
+  intl13 = tmp2(tmp3[21]).intl;
+  obj17 = { fps: ApplicationStreamFPS.FPS_60 };
+  obj18 = { colors: items3, start: tmp2(tmp3[29]).HorizontalGradient.START, end: tmp2(tmp3[29]).HorizontalGradient.END };
   items3 = [token, token1];
-  obj3[STREAM_HIGH_QUALITY] = obj18;
-  const obj21 = { title: intl18.string(tmp2(tmp3[19]).t.rTY76D), description: intl19.string(tmp2(tmp3[19]).t["2LCxoj"]), analyticsPage: constants3.PREMIUM_UPSELL_PROFILE_CUSTOMIZATION, upsellType: constants.CUSTOM_PROFILE_UPSELL, illustration: closure_18(tmp2(tmp3[30]).ProfileEffectsAbstractUI, { accessible: false }), primaryCtaVariant: "experimental_premium-primary", hideSecondaryCta: true };
+  obj3[STREAM_HIGH_QUALITY] = obj16;
+  const obj19 = { title: intl14.string(tmp2(tmp3[21]).t.rTY76D), description: intl15.string(tmp2(tmp3[21]).t["2LCxoj"]), analyticsPage: constants3.PREMIUM_UPSELL_PROFILE_CUSTOMIZATION, upsellType: constants.CUSTOM_PROFILE_UPSELL, illustration: closure_18(tmp2(tmp3[30]).ProfileEffectsAbstractUI, { accessible: false }), primaryCtaVariant: "experimental_premium-primary", hideSecondaryCta: true };
   const PROFILE_PREMIUM_FEATURES = tmp2(tmp3[16]).EntitlementFeatureNames.PROFILE_PREMIUM_FEATURES;
-  intl18 = tmp2(tmp3[19]).intl;
-  intl19 = tmp2(tmp3[19]).intl;
-  obj3[PROFILE_PREMIUM_FEATURES] = obj21;
-  closure_4 = tmp25;
+  intl14 = tmp2(tmp3[21]).intl;
+  intl15 = tmp2(tmp3[21]).intl;
+  obj3[PROFILE_PREMIUM_FEATURES] = obj19;
+  closure_4 = tmp27;
   const items4 = [AccessibilityStore];
   const items5 = [obj3[featureName], analyticsLocations, useTier0UpsellContent, legacyProps];
-  const tmp2Result25 = tmp2(tmp3[34]);
-  const stateFromStores3 = tmp2Result25.useStateFromStores(items4, () => useReducedMotion.useReducedMotion);
+  const tmp2Result27 = tmp2(tmp3[34]);
+  const stateFromStores3 = tmp2Result27.useStateFromStores(items4, () => useReducedMotion.useReducedMotion);
   const effect = onViewAllPerks.useEffect(() => {
     let analyticsPage;
     let obj2;
@@ -320,70 +315,70 @@ export default function PremiumUpsellActionSheet(analyticsLocations) {
     }
     track(PREMIUM_UPSELL_VIEWED, obj);
   }, items5);
-  const tmp28 = tmp5(tmp3[41])(useTier0UpsellContent, onViewAllPerks, obj3[featureName].analyticsPage, undefined, tmp7);
-  const loading = tmp28.loading;
+  const tmp30 = tmp5(tmp3[41])(useTier0UpsellContent, onViewAllPerks, obj3[featureName].analyticsPage, undefined, tmp7);
+  const loading = tmp30.loading;
   [][0] = onViewAllPerks;
-  const onPress = tmp28.onPress;
-  let tmp24Result4 = null;
+  const onPress = tmp30.onPress;
+  let tmp26Result4 = null;
   if (null != obj3[featureName]) {
-    const obj22 = { pageConfig: obj3[featureName], styles: tmp, useReducedMotion: stateFromStores3 };
+    const obj20 = { pageConfig: obj3[featureName], styles: tmp, useReducedMotion: stateFromStores3 };
     const ActionSheet = tmp2(tmp3[43]).ActionSheet;
-    const items6 = [closure_18(PremiumUpsellHero, obj22), , ];
-    let tmp24Result = null;
-    const obj23 = { style: tmp.textContainer, children: items7 };
+    const items6 = [closure_18(PremiumUpsellHero, obj20), , ];
+    let tmp26Result = null;
+    const obj21 = { style: tmp.textContainer, children: items7 };
     if (true === obj3[featureName].showBetaBadge) {
-      const obj24 = { size: tmp2(tmp3[44]).BetaSizes.SMALL, gradient: true, style: tmp.betaTag };
+      const obj22 = { size: tmp2(tmp3[44]).BetaSizes.SMALL, gradient: true, style: tmp.betaTag };
       const tmp5Result = tmp5(tmp3[44]);
-      tmp24Result = tmp24(tmp5Result, obj24);
+      tmp26Result = tmp26(tmp5Result, obj22);
     }
-    items7 = [tmp24Result, , ];
-    const obj25 = { style: tmp.text, variant: "heading-lg/semibold", accessibilityRole: "header", children: obj3[featureName].title };
-    items7[1] = closure_18(tmp2(tmp3[45]).Text, obj25);
-    const obj26 = { style: items8, variant: "body-sm/normal", children: obj3[featureName].description };
+    items7 = [tmp26Result, , ];
+    const obj23 = { style: tmp.text, variant: "heading-lg/semibold", accessibilityRole: "header", children: obj3[featureName].title };
+    items7[1] = closure_18(tmp2(tmp3[45]).Text, obj23);
+    const obj24 = { style: items8, variant: "body-sm/normal", children: obj3[featureName].description };
     items8 = [, ];
     ({ text: arr10[0], description: arr10[1] } = tmp);
-    items7[2] = closure_18(tmp2(tmp3[45]).Text, obj26);
-    items6[1] = closure_20(closure_4, obj23);
-    const obj27 = { style: tmp.buttonContainer, children: items9 };
-    const obj28 = { loading, onPress: tmp36, text: mobileRoadblockButtonText, icon: tmp5(tmp3[47]), variant: primaryCtaVariant };
-    tmp36 = null;
+    items7[2] = closure_18(tmp2(tmp3[45]).Text, obj24);
+    items6[1] = closure_20(closure_4, obj21);
+    const obj25 = { style: tmp.buttonContainer, children: items9 };
+    const obj26 = { loading, onPress: tmp38, text: mobileRoadblockButtonText, icon: tmp5(tmp3[47]), variant: primaryCtaVariant };
+    tmp38 = null;
     const Button = tmp2(tmp3[46]).Button;
     if (!loading) {
-      tmp36 = onPress;
+      tmp38 = onPress;
     }
     if (useTier0UpsellContent) {
-      const intl21 = tmp2(tmp3[19]).intl;
-      mobileRoadblockButtonText = intl21.string(tmp2(tmp3[19]).t.cM8bbx);
+      const intl17 = tmp2(tmp3[21]).intl;
+      mobileRoadblockButtonText = intl17.string(tmp2(tmp3[21]).t.cM8bbx);
     } else if (mobileRoadblockButtonText == null) {
-      const intl20 = tmp2(tmp3[19]).intl;
-      mobileRoadblockButtonText = intl20.string(tmp2(tmp3[19]).t["8x0jKT"]);
+      const intl16 = tmp2(tmp3[21]).intl;
+      mobileRoadblockButtonText = intl16.string(tmp2(tmp3[21]).t["8x0jKT"]);
     }
-    primaryCtaVariant = tmp25.primaryCtaVariant;
+    primaryCtaVariant = tmp27.primaryCtaVariant;
     if (primaryCtaVariant == null) {
-      let str2 = "primary";
-      const tmp2Result26 = tmp2(tmp3[31]);
-      if (tmp2Result26.isExpressionPickerUpsellFeature(featureName)) {
-        let str3 = "experimental_premium-primary";
+      let str3 = "primary";
+      const tmp2Result28 = tmp2(tmp3[31]);
+      if (tmp2Result28.isExpressionPickerUpsellFeature(featureName)) {
+        let str4 = "experimental_premium-primary";
         if (useTier0UpsellContent) {
-          str3 = "experimental_premium-basic";
+          str4 = "experimental_premium-basic";
         }
-        str2 = str3;
+        str3 = str4;
       }
-      primaryCtaVariant = str2;
+      primaryCtaVariant = str3;
     }
-    items9 = [closure_18(Button, obj28), ];
-    let tmp24Result3 = !tmp25.hideSecondaryCta;
-    if (tmp24Result3) {
-      const obj29 = { variant: "secondary", text: intl22.string(tmp2(tmp3[19]).t.PcTCB7), onPress: tmp29 };
+    items9 = [closure_18(Button, obj26), ];
+    let tmp26Result3 = !tmp27.hideSecondaryCta;
+    if (tmp26Result3) {
+      const obj27 = { variant: "secondary", text: intl18.string(tmp2(tmp3[21]).t.PcTCB7), onPress: tmp31 };
       const Button2 = tmp2(tmp3[46]).Button;
-      intl22 = tmp2(tmp3[19]).intl;
-      tmp24Result3 = tmp24(Button2, obj29);
+      intl18 = tmp2(tmp3[21]).intl;
+      tmp26Result3 = tmp26(Button2, obj27);
     }
-    const obj30 = { startExpanded: true, children: closure_20(closure_4, obj31) };
-    obj31 = { children: items6 };
-    items9[1] = tmp24Result3;
-    items6[2] = closure_20(closure_4, obj27);
-    tmp24Result4 = tmp24(ActionSheet, obj30);
+    const obj28 = { startExpanded: true, children: closure_20(closure_4, obj29) };
+    obj29 = { children: items6 };
+    items9[1] = tmp26Result3;
+    items6[2] = closure_20(closure_4, obj25);
+    tmp26Result4 = tmp26(ActionSheet, obj28);
   }
-  return tmp24Result4;
+  return tmp26Result4;
 };

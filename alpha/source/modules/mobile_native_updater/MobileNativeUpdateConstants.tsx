@@ -1,17 +1,17 @@
-// Module ID: 5936
-// Function ID: 5937
+// Module ID: 5950
+// Function ID: 5951
 // Name: MobileNativeUpdateConstants
-// Dependencies: [2174, 1381, 1382, 1380, 2]
+// Dependencies: [2175, 1381, 1382, 1380, 2]
 
-// Module 5936 (MobileNativeUpdateConstants)
+// Module 5950 (MobileNativeUpdateConstants)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
-import module_2174 from "module_2174" /* 2174 */;
+import module_2175 from "module_2175" /* 2175 */;
 import react_native_mod from "react-native" /* 1380 */;
 import size from "module_2" /* 2 */;
 
 let tmp3 = null;
-const durationResult = module_2174.duration(6, "hours");
+const durationResult = module_2175.duration(6, "hours");
 if (undefined !== process.env.INTERNAL_UPDATE_URL) {
   const _process = process;
   tmp3 = null;

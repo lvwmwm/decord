@@ -1,11 +1,11 @@
-// Module ID: 15642
-// Function ID: 15643
+// Module ID: 15671
+// Function ID: 15672
 // Name: ApplicationPresenceUtils
-// Dependencies: [5038, 2]
+// Dependencies: [5053, 2]
 // Exports: shouldDisableUserPresenceInChannel
 
-// Module 15642 (ApplicationPresenceUtils)
-import ChannelStore from "ChannelStore" /* 5038 */;
+// Module 15671 (ApplicationPresenceUtils)
+import ChannelStore from "ChannelStore" /* 5053 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/applications/ApplicationPresenceUtils.tsx");

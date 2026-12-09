@@ -1,15 +1,15 @@
-// Module ID: 18037
-// Function ID: 18038
+// Module ID: 18061
+// Function ID: 18062
 // Name: ParentalControlsSensitiveContentFiltersScreen
-// Dependencies: [19, 8424, 21, 1113, 11785, 16620, 2]
+// Dependencies: [19, 8439, 21, 1113, 11818, 16655, 2]
 // Exports: default
 
-// Module 18037 (ParentalControlsSensitiveContentFiltersScreen)
+// Module 18061 (ParentalControlsSensitiveContentFiltersScreen)
 import Fragment from "Fragment" /* 21 */;
 import intl5 from "intl" /* 1113 */;
-import SettingsConstants from "SettingsConstants" /* 8424 */;
-import SettingBuilders from "SettingBuilders" /* 11785 */;
-import SettingLayoutDefault from "SettingLayout" /* 16620 */;
+import SettingsConstants from "SettingsConstants" /* 8439 */;
+import SettingBuilders from "SettingBuilders" /* 11818 */;
+import SettingLayoutDefault from "SettingLayout" /* 16655 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,21 +1,21 @@
-// Module ID: 15038
-// Function ID: 15039
+// Module ID: 15063
+// Function ID: 15064
 // Name: EndStageActionSheet
-// Dependencies: [19, 17, 6026, 1071, 21, 5189, 575, 5620, 9237, 14574, 1188, 1113, 5711, 5725, 7949, 2]
+// Dependencies: [19, 17, 6040, 1071, 21, 5204, 575, 5634, 9253, 14599, 1188, 1113, 5725, 5739, 7963, 2]
 // Exports: default
 
-// Module 15038 (EndStageActionSheet)
+// Module 15063 (EndStageActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
-import StageChannelsConstants from "StageChannelsConstants" /* 6026 */;
-import StageChannelActionCreators from "StageChannelActionCreators" /* 7949 */;
-import CallsUtils from "CallsUtils" /* 9237 */;
-import ScrollHandlingActionSheetDefault from "ScrollHandlingActionSheet" /* 14574 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import StageChannelsConstants from "StageChannelsConstants" /* 6040 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 7963 */;
+import CallsUtils from "CallsUtils" /* 9253 */;
+import ScrollHandlingActionSheetDefault from "ScrollHandlingActionSheet" /* 14599 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -51,7 +51,7 @@ export default function EndStageActionSheet(channel) {
   intl = channel(1113).intl;
   items = [closure_5(LegacyText, obj3), , , ];
   const obj4 = { style: tmp.subtitle, variant: "body-md/medium", color: "text-default", children: intl2.string(channel(1113).t.mT7jwN) };
-  const Text = channel(5711).Text;
+  const Text = channel(5725).Text;
   intl2 = channel(1113).intl;
   items[1] = closure_5(Text, obj4);
   const obj5 = { style: tmp.cancelButton, children: closure_5(Button, obj6) };
@@ -65,7 +65,7 @@ export default function EndStageActionSheet(channel) {
       obj2.handleDisconnect(channel);
     }
   };
-  Button = channel(5725).Button;
+  Button = channel(5739).Button;
   intl3 = channel(1113).intl;
   items[2] = closure_5(View, obj5);
   const obj7 = { style: tmp.confirmButton, children: closure_5(Button2, obj8) };
@@ -81,7 +81,7 @@ export default function EndStageActionSheet(channel) {
       obj3.handleDisconnect(channel);
     }
   };
-  Button2 = channel(5725).Button;
+  Button2 = channel(5739).Button;
   intl4 = channel(1113).intl;
   items[3] = closure_5(View, obj7);
   return closure_5(tmp2, obj);

@@ -1,14 +1,14 @@
-// Module ID: 9302
-// Function ID: 9303
+// Module ID: 9318
+// Function ID: 9319
 // Name: useIsEmptyRTCConnection
-// Dependencies: [502, 5399, 5767, 504, 2]
+// Dependencies: [502, 5413, 5781, 504, 2]
 // Exports: useIsCallRTCConnectionEmpty, useIsStreamRTCConnectionEmpty
 
-// Module 9302 (useIsEmptyRTCConnection)
+// Module 9318 (useIsEmptyRTCConnection)
 import get_initialized from "get initialized" /* 504 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5399 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5767 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5413 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5781 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,21 +1,21 @@
-// Module ID: 13880
-// Function ID: 13881
+// Module ID: 13904
+// Function ID: 13905
 // Name: GiftingSKUSelectScreen
-// Dependencies: [32, 19, 17, 21, 5189, 575, 1633, 5711, 1113, 13881, 5725, 2]
+// Dependencies: [32, 19, 17, 21, 5204, 575, 1634, 5725, 1113, 13905, 5739, 2]
 // Exports: default
 
-// Module 13880 (GiftingSKUSelectScreen)
+// Module 13904 (GiftingSKUSelectScreen)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import components_Button_Button from "components/Button/Button" /* 5725 */;
-import GiftingSKUCardsGridDefault from "GiftingSKUCardsGrid" /* 13881 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import components_Button_Button from "components/Button/Button" /* 5739 */;
+import GiftingSKUCardsGridDefault from "GiftingSKUCardsGrid" /* 13905 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

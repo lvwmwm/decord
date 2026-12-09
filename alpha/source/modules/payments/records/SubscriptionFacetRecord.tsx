@@ -1,9 +1,9 @@
-// Module ID: 5981
-// Function ID: 5982
+// Module ID: 5995
+// Function ID: 5996
 // Name: SubscriptionFacetRecord
 // Dependencies: [1409, 2]
 
-// Module 5981 (SubscriptionFacetRecord)
+// Module 5995 (SubscriptionFacetRecord)
 import Record from "Record" /* 1409 */;
 import size from "module_2" /* 2 */;
 

@@ -1,32 +1,102 @@
-// Module ID: 15750
-// Function ID: 15751
+// Module ID: 15779
+// Function ID: 15780
 // Name: UserProfileEditNote
-// Dependencies: [32, 19, 17, 1071, 21, 5189, 1505, 15747, 15751, 6831, 14724, 7859, 1113, 5711, 7401, 2]
+// Dependencies: [5, 32, 19, 17, 1071, 21, 5204, 1506, 15776, 6845, 14749, 7873, 1113, 5725, 7415, 15780, 5915, 2]
 // Exports: default
 
-// Module 15750 (UserProfileEditNote)
+// Module 15779 (UserProfileEditNote)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import NavigatorHeader from "NavigatorHeader" /* 6831 */;
-import NoteActionCreatorsDefault from "NoteActionCreators" /* 15751 */;
+import NavigatorHeader from "NavigatorHeader" /* 6845 */;
+import NoteActionCreatorsDefault from "NoteActionCreators" /* 15780 */;
+import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
-let navigation;
+let c3, c5, maxLength, navigation;
 
+let c9;
 let metroImportAll;
-let metroImportDefault;
+let obj = function _updateNoteOrToast() {
+  obj = _asyncToGenerator(async (arg0, value) => {
+    let obj3;
+    let closure_0 = arg0;
+    let closure_1 = value;
+    if (c5 === 2) {
+      c5 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp3 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj4 = { value, done: true };
+        return obj4;
+      } else {
+        return { value: "JSON", done: null };
+      }
+    } else {
+      let c4;
+      try {
+        c5 = 2;
+        if (0 === c3) {
+          if (arg0 === 1) {
+            c5 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c5 = 3;
+            const obj5 = { value, done: true };
+            return obj5;
+          } else {
+            let closure_2 = tmp;
+            c4 = 1;
+            c3 = 2;
+            c5 = 1;
+            const obj6 = { value: obj3.updateNote(closure_0, closure_1), done: false };
+            obj3 = NoteActionCreatorsDefault;
+            return obj6;
+          }
+        } else {
+          if (1 === tmp4) {
+            c4 = 0;
+            const obj2 = closure_130_0(closure_130_2[16]);
+            const result = obj2.presentUserNoteSaveFailed();
+          } else if (arg0 === 1) {
+            c5 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 0;
+            c5 = 3;
+            obj = { value, done: true };
+            return obj;
+          } else {
+            c4 = 0;
+          }
+          c5 = 3;
+          return { value: "JSON", done: null };
+        }
+      } catch (tmp13) {
+        if (0 === c4) {
+          c5 = 3;
+          throw tmp13;
+        } else {
+          c3 = 1;
+        }
+      }
+    }
+  });
+  return obj(...arguments);
+};
 const ScrollView = react_native.ScrollView;
 const NOTE_MAX_LENGTH = Constants.NOTE_MAX_LENGTH;
-({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
-let closure_9 = createStyles.createStyles({ contentContainer: { paddingVertical: 24, paddingHorizontal: 16, gap: 8 } });
-const result = size.fileFinishedImporting("modules/user_profile/native/UserProfileEditNote.tsx");
+({ jsx: metroImportAll, jsxs: c9 } = Fragment);
+let closure_10 = createStyles.createStyles({ contentContainer: { paddingVertical: 24, paddingHorizontal: 16, gap: 8 } });
+let result = size.fileFinishedImporting("modules/user_profile/native/UserProfileEditNote.tsx");
 
 export default function UserProfileEditNote(userId) {
-  let first;
+  let closure_7;
   let intl;
   let intl3;
   let items3;
@@ -38,29 +108,31 @@ export default function UserProfileEditNote(userId) {
   if (flag === undefined) {
     flag = false;
   }
-  let maxLength;
-  let closure_7;
+  let value;
+  maxLength = undefined;
   let callback;
   let ref;
-  let tmp = ref();
-  let obj = userId(onClose[6]);
+  let tmp = closure_10();
+  obj = userId(onClose[7]);
   navigation = obj.useNavigation();
-  const tmp5 = onSave(onClose[7])(userId);
+  const tmp5 = onSave(onClose[8])(userId);
   const note = tmp5.note;
-  let obj2 = navigation;
+  let obj2 = note;
   let str = note;
   const loading = tmp5.loading;
-  const useState = navigation.useState;
+  const useState = note.useState;
   if (note == null) {
     str = "";
   }
-  const tmp6 = flag(useState(str), 2);
-  maxLength = tmp6[0];
-  closure_7 = tmp8;
-  const items = [userId, maxLength, onSave];
+  const tmp6 = navigation(useState(str), 2);
+  value = tmp6[0];
+  maxLength = tmp8;
+  const items = [userId, value, onSave];
   callback = obj2.useCallback(() => {
-    const obj = NoteActionCreatorsDefault;
-    obj.updateNote(userId, first);
+    function updateNoteOrToast() {
+      return closure_1_11(...arguments);
+    }
+    !updateNoteOrToast(userId, first);
     if (onSave != null) {
       onSave();
     }
@@ -76,10 +148,10 @@ export default function UserProfileEditNote(userId) {
       }
     }
   }, items1);
-  const items2 = [navigation, note, maxLength, onClose, callback];
+  const items2 = [navigation, note, value, onClose, callback];
   const layoutEffect = obj2.useLayoutEffect(() => {
     let obj2;
-    let obj = {
+    obj = {
       headerLeft: obj2.getHeaderConditionalBackButton(() => {
         const promise = new Promise((arg0) => {
           let closure_0 = arg0;
@@ -88,7 +160,7 @@ export default function UserProfileEditNote(userId) {
           if (closure_5 == null) {
             str = "";
           }
-          const obj = {
+          obj = {
             hasUnsavedChanges: str !== closure_6,
             onReset() {
               let str = closure_1_5;
@@ -113,9 +185,9 @@ export default function UserProfileEditNote(userId) {
       headerRight() {
         let intl;
         let str;
-        const obj = {
+        obj = {
           text: intl.string(userId(onClose[12]).t["R3BPH+"]),
-          disabled: str === first,
+          disabled: str === closure_1_6,
           onPress() {
             closure_1_8();
             if (closure_1_2 != null) {
@@ -126,7 +198,7 @@ export default function UserProfileEditNote(userId) {
         const HeaderActionButton = userId(onClose[11]).HeaderActionButton;
         intl = userId(onClose[12]).intl;
         str = note;
-        const tmp = closure_7;
+        const tmp = callback;
         if (note == null) {
           str = "";
         }
@@ -141,15 +213,15 @@ export default function UserProfileEditNote(userId) {
   const obj4 = { variant: "body-sm/semibold", children: intl.string(userId(onClose[12]).t["mQKv+v"]) };
   const Text = tmp2(tmp3[13]).Text;
   intl = tmp2(tmp3[12]).intl;
-  items3 = [closure_7(Text, obj4), ];
-  const obj5 = { ref, value: maxLength, onChange: tmp6[1], maxLength, autoCorrect: false, autoCapitalize: "none", placeholder: stringResult, accessibilityLabel: intl3.string(userId(onClose[12]).t["mQKv+v"]) };
+  items3 = [callback(Text, obj4), ];
+  const obj5 = { ref, value, onChange: tmp6[1], maxLength, autoCorrect: false, autoCapitalize: "none", placeholder: stringResult, accessibilityLabel: intl3.string(userId(onClose[12]).t["mQKv+v"]) };
   const TextArea = tmp2(tmp3[14]).TextArea;
   const intl2 = tmp2(tmp3[12]).intl;
   const string = intl2.string;
   const t = tmp2(tmp3[12]).t;
-  const tmp13 = callback;
-  const tmp14 = note;
-  const tmp15 = closure_7;
+  const tmp13 = ref;
+  const tmp14 = value;
+  const tmp15 = callback;
   if (loading) {
     stringResult = string(t["WLKx/9"]);
   } else {

@@ -1,13 +1,15 @@
-// Module ID: 5701
-// Function ID: 5702
+// Module ID: 5715
+// Function ID: 5716
 // Name: VisualEffectViewNativeComponent
-// Dependencies: [26, 65, 2]
+// Dependencies: [17, 26, 65, 2]
 
-// Module 5701 (VisualEffectViewNativeComponent)
+// Module 5715 (VisualEffectViewNativeComponent)
+import react_native from "react-native" /* 17 */;
 import _mod26 from "module_26" /* 26 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;
 
+const codegenNativeComponent = react_native.codegenNativeComponent;
 const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "DCDVisualEffectView", validAttributes: { blurAmount: true, blurEffectName: true, blurTintIOSParityCompensationColor: _mod26.colorAttribute, tintColor: _mod26.colorAttribute, blurTargetViewNativeId: true } };
 ({ blurAmount: true, blurEffectName: true, blurTintIOSParityCompensationColor: _mod26.colorAttribute, tintColor: _mod26.colorAttribute, blurTargetViewNativeId: true });
 const value = module_65.get("DCDVisualEffectView", () => obj);

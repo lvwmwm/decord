@@ -1,14 +1,16 @@
-// Module ID: 12331
-// Function ID: 12332
+// Module ID: 12367
+// Function ID: 12368
 // Name: SelectActionComponentViewNativeComponent
-// Dependencies: [106, 65, 2]
+// Dependencies: [17, 106, 65, 2]
 
-// Module 12331 (SelectActionComponentViewNativeComponent)
+// Module 12367 (SelectActionComponentViewNativeComponent)
+import react_native from "react-native" /* 17 */;
 import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
+const codegenNativeComponent = react_native.codegenNativeComponent;
 const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "SelectActionComponentView", directEventTypes: { topTap: { registrationName: "onTap" } }, validAttributes: obj2 };
 obj2 = { model: true };
 const merged = Object.assign(DynamicallyInjectedByGestureHandler.ConditionallyIgnoredEventHandlers({ onTap: true }));

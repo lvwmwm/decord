@@ -1,30 +1,30 @@
-// Module ID: 9553
-// Function ID: 9554
+// Module ID: 9569
+// Function ID: 9570
 // Name: GameProfileCommunities
-// Dependencies: [32, 5, 19, 17, 5060, 5092, 9375, 1071, 5045, 21, 5189, 575, 5052, 504, 9340, 9370, 9345, 5371, 8943, 7640, 6587, 9449, 1113, 9554, 9557, 5620, 9559, 5711, 8045, 9561, 12, 9444, 2]
+// Dependencies: [32, 5, 19, 17, 5075, 5107, 9391, 1071, 5060, 21, 5204, 575, 5067, 504, 9356, 9386, 9361, 5385, 8959, 7654, 6601, 9465, 1113, 9570, 9573, 5634, 9575, 5725, 8059, 9577, 12, 9460, 2]
 // Exports: default
 
-// Module 9553 (GameProfileCommunities)
+// Module 9569 (GameProfileCommunities)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 5045 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5052 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5620 */;
-import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9340 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9345 */;
-import GameProfileNavTypes from "GameProfileNavTypes" /* 9370 */;
-import GameProfileConstants from "GameProfileConstants" /* 9375 */;
-import useGameProfileCommunitiesDefault from "useGameProfileCommunities" /* 9554 */;
-import useGameProfileCommunitiesLocaleFilterDefault from "useGameProfileCommunitiesLocaleFilter" /* 9557 */;
-import GameProfileCommunitiesLocaleFilterActionSheet from "GameProfileCommunitiesLocaleFilterActionSheet" /* 9559 */;
+import ChannelConstants from "ChannelConstants" /* 5060 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5067 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5634 */;
+import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9356 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9361 */;
+import GameProfileNavTypes from "GameProfileNavTypes" /* 9386 */;
+import GameProfileConstants from "GameProfileConstants" /* 9391 */;
+import useGameProfileCommunitiesDefault from "useGameProfileCommunities" /* 9570 */;
+import useGameProfileCommunitiesLocaleFilterDefault from "useGameProfileCommunitiesLocaleFilter" /* 9573 */;
+import GameProfileCommunitiesLocaleFilterActionSheet from "GameProfileCommunitiesLocaleFilterActionSheet" /* 9575 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 const GameProfileCommunitiesLocaleFilterActionSheetDefault = GameProfileCommunitiesLocaleFilterActionSheet;
@@ -258,12 +258,12 @@ export default function GameProfileCommunities(game) {
   let obj = { style: tmp.container, children: items2 };
   let obj2 = { style: tmp.header, children: items1 };
   const obj3 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.heading, children: intl.string(game(1113).t.r6bvTh) };
-  const Heading = game(5711).Heading;
+  const Heading = game(5725).Heading;
   intl = game(1113).intl;
   items1 = [closure_11(Heading, obj3), ];
   if (showLocaleFilter) {
-    const obj4 = { size: "sm", variant: "secondary", icon: closure_11(game(9561).LanguageIcon, { size: "sm" }), accessibilityLabel: intl2.string(game(1113).t.OlOHDH), onPress: callback };
-    const IconButton = tmp12(8045).IconButton;
+    const obj4 = { size: "sm", variant: "secondary", icon: closure_11(game(9577).LanguageIcon, { size: "sm" }), accessibilityLabel: intl2.string(game(1113).t.OlOHDH), onPress: callback };
+    const IconButton = tmp12(8059).IconButton;
     intl2 = tmp12(1113).intl;
     showLocaleFilter = tmp11(IconButton, obj4);
   }

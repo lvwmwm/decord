@@ -1,21 +1,21 @@
-// Module ID: 14195
-// Function ID: 14196
+// Module ID: 14219
+// Function ID: 14220
 // Name: StreamQualityLiveIndicator
-// Dependencies: [19, 17, 1071, 1391, 5401, 21, 5189, 575, 9864, 11071, 7613, 1658, 5737, 1188, 5589, 14196, 1258, 10187, 10064, 2179, 6812, 5907, 10063, 2]
+// Dependencies: [19, 17, 1071, 1391, 5415, 21, 5204, 575, 9880, 11090, 7627, 1659, 5751, 1188, 5603, 14220, 1258, 10201, 10078, 2180, 6826, 5921, 10077, 2]
 // Exports: default
 
-// Module 14195 (StreamQualityLiveIndicator)
+// Module 14219 (StreamQualityLiveIndicator)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Constants2 from "Constants" /* 5401 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10064 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10187 */;
+import Constants2 from "Constants" /* 5415 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10078 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10201 */;
 import react from "react" /* 19 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -101,8 +101,8 @@ export default function StreamQualityLiveIndicator(arg0) {
   analyticsLocations = require("useAnalyticsLocations")().analyticsLocations;
   const ref = analyticsLocations.useRef(false);
   let items = [closure_12, , , ];
-  const useAnimatedStyle = require("module_1658").useAnimatedStyle;
-  const tmp5 = require("module_1658");
+  const useAnimatedStyle = require("module_1659").useAnimatedStyle;
+  const tmp5 = require("module_1659");
   items[1] = require("timing/timing").withTiming;
   items[2] = reveal;
   items[3] = require("native").STANDARD_EASING;

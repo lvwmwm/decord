@@ -1,23 +1,23 @@
-// Module ID: 20517
-// Function ID: 20518
+// Module ID: 20576
+// Function ID: 20577
 // Name: GuildSettingsModalServerTagCustomize
-// Dependencies: [32, 19, 17, 9153, 9184, 8382, 21, 575, 5189, 9186, 1499, 9154, 504, 9155, 9183, 5620, 20518, 2124, 7355, 14560, 8190, 5710, 6916, 1113, 5924, 5711, 20519, 20523, 2]
+// Dependencies: [32, 19, 17, 9169, 9200, 8397, 21, 575, 5204, 9202, 1500, 9170, 504, 9171, 9199, 5634, 20577, 2125, 7369, 14585, 8206, 5724, 6930, 1113, 5938, 5725, 20578, 20582, 2]
 // Exports: default
 
-// Module 20517 (GuildSettingsModalServerTagCustomize)
+// Module 20576 (GuildSettingsModalServerTagCustomize)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
-import GuildTagConstants from "GuildTagConstants" /* 8382 */;
-import GuildProfileStore from "GuildProfileStore" /* 9153 */;
-import GuildProfileActionCreators from "GuildProfileActionCreators" /* 9155 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9183 */;
+import asyncRequire from "asyncRequire" /* 2125 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import GuildTagConstants from "GuildTagConstants" /* 8397 */;
+import GuildProfileStore from "GuildProfileStore" /* 9169 */;
+import GuildProfileActionCreators from "GuildProfileActionCreators" /* 9171 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9199 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9184 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9200 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let c10;

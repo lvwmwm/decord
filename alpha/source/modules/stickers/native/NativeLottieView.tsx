@@ -1,31 +1,32 @@
-// Module ID: 8446
-// Function ID: 8447
+// Module ID: 8461
+// Function ID: 8462
 // Name: NativeLottieView
-// Dependencies: [19, 17, 21, 1381, 8447, 113, 2]
+// Dependencies: [19, 17, 21, 1381, 8462, 2]
 // Exports: default
 
-// Module 8446 (NativeLottieView)
-import react_native from "react-native" /* 17 */;
+// Module 8461 (NativeLottieView)
 import Fragment from "Fragment" /* 21 */;
-import codegenNativeCommandsDefault from "codegenNativeCommands" /* 113 */;
-import LottieNodeNativeComponentDefault from "LottieNodeNativeComponent" /* 8447 */;
+import LottieNodeNativeComponentDefault from "LottieNodeNativeComponent" /* 8462 */;
 import react_mod from "react" /* 19 */;
+import react_native from "react-native" /* 17 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size_mod from "module_2" /* 2 */;
 
 let _window;
+let codegenNativeCommands;
 let map;
+let requireNativeComponent;
 let react = react_mod;
 ({ useEffect: _window, useRef: map } = react);
 react = react_mod;
-const requireNativeComponent = react_native.requireNativeComponent;
+({ codegenNativeCommands, requireNativeComponent } = react_native);
 let jsx = Fragment.jsx;
 if (PlatformUtils.isAndroid()) {
   LottieNodeNativeComponentDefault;
 } else {
   requireNativeComponent("NativeLottieNode");
 }
-let closure_5 = codegenNativeCommandsDefault({ supportedCommands: ["setup"] });
+let closure_5 = codegenNativeCommands({ supportedCommands: ["setup"] });
 const NativeLottieRenderMode = { LOOP: 0, [0]: "LOOP", STILL: 1, [1]: "STILL", ONCE: 2, [2]: "ONCE" };
 let size = size_mod;
 const result = size.fileFinishedImporting("modules/stickers/native/NativeLottieView.tsx");

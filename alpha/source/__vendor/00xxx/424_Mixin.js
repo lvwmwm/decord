@@ -17,7 +17,7 @@ let obj5;
 let touchableHandleBlur;
 let touchableHandleFocus;
 const jsx = Fragment.jsx;
-const f22448 = (arg0) => {
+const f22508 = (arg0) => {
 
 };
 const NOT_RESPONDER = "NOT_RESPONDER";
@@ -167,7 +167,7 @@ obj5 = {
         tmp5 = sum;
       }
       nativeEvent = nativeEvent.nativeEvent;
-      if (typeof f22448 === "function") {
+      if (typeof f22508 === "function") {
         ({ touches, changedTouches } = nativeEvent);
         const tmp13 = changedTouches && changedTouches.length > 0;
         if (!(touches && touches.length > 0)) {
@@ -250,9 +250,9 @@ obj5 = {
       touchable2.dimensionsOnActivate = obj4.getPooled(arg2, arg3);
     }
   },
-  _handleDelay(currentTarget) {
+  _handleDelay(arg0) {
     this.touchableDelayTimeout = null;
-    this._receiveSignal(DELAY, currentTarget);
+    this._receiveSignal(DELAY, arg0);
   },
   _handleLongDelay(arg0) {
     const self = this;
@@ -263,7 +263,7 @@ obj5 = {
       self._receiveSignal(LONG_PRESS_DETECTED, arg0);
     }
   },
-  _receiveSignal(arg0, nativeEvent) {
+  _receiveSignal(arg0, arg1) {
     const self = this;
     const touchState = this.state.touchable.touchState;
     let tmp = closure_18[touchState];
@@ -285,7 +285,7 @@ obj5 = {
           const _Error21 = new _Error2(str9);
           throw _Error21;
         } else if (touchState !== tmp) {
-          const result = self._performSideEffectsForTransition(touchState, tmp, arg0, nativeEvent);
+          const result = self._performSideEffectsForTransition(touchState, tmp, arg0, arg1);
           self.state.touchable.touchState = tmp;
         }
       } else {
@@ -310,8 +310,8 @@ obj5 = {
     }
     self.longPressDelayTimeout = null;
   },
-  _isHighlight(touchState) {
-    return touchState === RESPONDER_ACTIVE_PRESS_IN || touchState === RESPONDER_ACTIVE_LONG_PRESS_IN;
+  _isHighlight(arg0) {
+    return arg0 === RESPONDER_ACTIVE_PRESS_IN || arg0 === RESPONDER_ACTIVE_LONG_PRESS_IN;
   },
   _savePressInLocation(nativeEvent) {
     let changedTouches;
@@ -321,7 +321,7 @@ obj5 = {
     let tmp7;
     let touches;
     nativeEvent = nativeEvent.nativeEvent;
-    if (typeof f22448 === "function") {
+    if (typeof f22508 === "function") {
       ({ touches, changedTouches } = nativeEvent);
       const tmp2 = changedTouches && changedTouches.length > 0;
       if (!(touches && touches.length > 0)) {
@@ -345,27 +345,27 @@ obj5 = {
       throw new TypeError("Trying to call a non-function");
     }
   },
-  _getDistanceBetweenPoints(arg0, arg1, pageX, pageY) {
-    const diff = arg0 - pageX;
-    const diff1 = arg1 - pageY;
+  _getDistanceBetweenPoints(arg0, arg1, arg2, arg3) {
+    const diff = arg0 - arg2;
+    const diff1 = arg1 - arg3;
     return Math.sqrt(diff * diff + diff1 * diff1);
   },
-  _performSideEffectsForTransition(touchState, touchState2, arg2, nativeEvent) {
+  _performSideEffectsForTransition(arg0, arg1, arg2, arg3) {
     const self = this;
-    const _isHighlightResult = this._isHighlight(touchState);
-    let _isHighlightResult1 = this._isHighlight(touchState);
+    const _isHighlightResult = this._isHighlight(arg0);
+    let _isHighlightResult1 = this._isHighlight(arg1);
     const tmp3 = arg2 === RESPONDER_TERMINATED || arg2 === RESPONDER_RELEASE;
     if (tmp3) {
       const result = self._cancelLongPressDelayTimeout();
     }
-    let tmp6 = touchState === NOT_RESPONDER && touchState === RESPONDER_INACTIVE_PRESS_IN;
+    let tmp6 = arg0 === NOT_RESPONDER && arg1 === RESPONDER_INACTIVE_PRESS_IN;
     if (!tmp6) {
-      tmp6 = !obj2[touchState] && obj2[touchState];
+      tmp6 = !obj2[arg0] && obj2[arg1];
     }
     if (tmp6) {
       const result1 = self._remeasureMetricsOnActivation();
     }
-    let touchableHandleLongPress = obj3[touchState];
+    let touchableHandleLongPress = obj3[arg0];
     const tmp10 = obj3;
     if (touchableHandleLongPress) {
       touchableHandleLongPress = arg2 === LONG_PRESS_DETECTED;
@@ -374,15 +374,15 @@ obj5 = {
       touchableHandleLongPress = self.touchableHandleLongPress;
     }
     if (touchableHandleLongPress) {
-      const result2 = self.touchableHandleLongPress(nativeEvent);
+      const result2 = self.touchableHandleLongPress(arg3);
     }
     if (_isHighlightResult1) {
       if (!_isHighlightResult) {
-        self._startHighlight(nativeEvent);
+        self._startHighlight(arg3);
       }
-      if (tmp10[touchState]) {
+      if (tmp10[arg0]) {
         if (arg2 === RESPONDER_RELEASE) {
-          let tmp19 = obj4[touchState];
+          let tmp19 = obj4[arg0];
           const tmp30 = obj4;
           if (tmp19) {
             const onLongPress = self.props.onLongPress;
@@ -393,7 +393,7 @@ obj5 = {
             tmp19 = tmp18;
           }
           let touchableHandlePress = !tmp20;
-          if (tmp30[touchState]) {
+          if (tmp30[arg0]) {
             touchableHandlePress = tmp19;
           }
           if (touchableHandlePress) {
@@ -404,14 +404,14 @@ obj5 = {
               _isHighlightResult1 = _isHighlightResult;
             }
             if (!_isHighlightResult1) {
-              self._startHighlight(nativeEvent);
-              self._endHighlight(nativeEvent);
+              self._startHighlight(arg3);
+              self._endHighlight(arg3);
             }
             if (!self.props.touchSoundDisabled) {
               const obj = SoundManagerDefault;
               obj.playTouchSound();
             }
-            self.touchableHandlePress(nativeEvent);
+            self.touchableHandlePress(arg3);
           }
         }
       }
@@ -423,29 +423,29 @@ obj5 = {
     }
     const tmp14 = !_isHighlightResult1 && _isHighlightResult;
     if (tmp14) {
-      self._endHighlight(nativeEvent);
+      self._endHighlight(arg3);
     }
   },
-  _startHighlight(nativeEvent) {
+  _startHighlight(arg0) {
     const self = this;
-    this._savePressInLocation(nativeEvent);
+    this._savePressInLocation(arg0);
     if (this.touchableHandleActivePressIn) {
-      const result = self.touchableHandleActivePressIn(nativeEvent);
+      const result = self.touchableHandleActivePressIn(arg0);
     }
   },
-  _endHighlight(nativeEvent) {
+  _endHighlight(arg0) {
     const self = this;
-    let closure_0 = nativeEvent;
+    let closure_0 = arg0;
     if (this.touchableHandleActivePressOut) {
       if (self.touchableGetPressOutDelayMS) {
         if (self.touchableGetPressOutDelayMS()) {
           const _setTimeout = setTimeout;
           self.pressOutDelayTimeout = setTimeout(() => {
-            const result = self.touchableHandleActivePressOut(nativeEvent);
+            const result = self.touchableHandleActivePressOut(closure_0);
           }, self.touchableGetPressOutDelayMS());
         }
       }
-      let result = self.touchableHandleActivePressOut(nativeEvent);
+      let result = self.touchableHandleActivePressOut(arg0);
     }
   },
   withoutDefaultFocusAndBlur: _objectWithoutProperties(obj5, ["touchableHandleFocus", "touchableHandleBlur"])

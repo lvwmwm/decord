@@ -1,12 +1,12 @@
-// Module ID: 9501
-// Function ID: 9502
+// Module ID: 9517
+// Function ID: 9518
 // Name: ImprovedMobileShopLoadingExperiment
-// Dependencies: [19, 1454, 2]
+// Dependencies: [19, 1453, 2]
 // Exports: useIsImprovedMobileShopLoadingEnabled, useIsInImprovedMobileShopLoading
 
-// Module 9501 (ImprovedMobileShopLoadingExperiment)
+// Module 9517 (ImprovedMobileShopLoadingExperiment)
 import react from "react" /* 19 */;
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-09-improved-mobile-shop-loading", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

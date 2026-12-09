@@ -1,9 +1,9 @@
-// Module ID: 5819
-// Function ID: 5820
+// Module ID: 5833
+// Function ID: 5834
 // Name: duration
 // Dependencies: [32, 1198, 2]
 
-// Module 5819 (duration)
+// Module 5833 (duration)
 import _mod1198 from "module_1198" /* 1198 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;

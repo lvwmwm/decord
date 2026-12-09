@@ -1,19 +1,19 @@
-// Module ID: 9880
-// Function ID: 9881
+// Module ID: 9896
+// Function ID: 9897
 // Name: usePipVideoOrStream
-// Dependencies: [5037, 5383, 9881, 5771, 502, 5038, 2136, 5399, 5397, 504, 5772, 5365, 9862, 2]
+// Dependencies: [5052, 5397, 9897, 5785, 502, 5053, 2137, 5413, 5411, 504, 5786, 5379, 9878, 2]
 // Exports: default, useHasPipParticipant
 
-// Module 9880 (usePipVideoOrStream)
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5037 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5383 */;
-import VideoSpeakerStore from "VideoSpeakerStore" /* 9881 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5771 */;
+// Module 9896 (usePipVideoOrStream)
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5052 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5397 */;
+import VideoSpeakerStore from "VideoSpeakerStore" /* 9897 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5785 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5399 */;
-import CallConstants from "CallConstants" /* 5397 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import MediaEngineStore from "MediaEngineStore" /* 2137 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5413 */;
+import CallConstants from "CallConstants" /* 5411 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

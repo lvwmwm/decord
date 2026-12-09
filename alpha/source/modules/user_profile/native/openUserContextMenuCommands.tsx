@@ -1,12 +1,12 @@
-// Module ID: 15676
-// Function ID: 15677
+// Module ID: 15705
+// Function ID: 15706
 // Name: openUserContextMenuCommands
-// Dependencies: [8837, 5620, 5365, 2122, 2]
+// Dependencies: [8853, 5634, 5379, 2123, 2]
 // Exports: default
 
-// Module 15676 (openUserContextMenuCommands)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8837 */;
+// Module 15705 (openUserContextMenuCommands)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8853 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/user_profile/native/openUserContextMenuCommands.tsx");
@@ -17,14 +17,14 @@ export default function openUserContextMenuCommands(analyticsLocations) {
   let userId;
   analyticsLocations = analyticsLocations.analyticsLocations;
   ({ userId, selectedChannel, showUserProfile } = analyticsLocations);
-  let obj = analyticsLocations(8837);
+  let obj = analyticsLocations(8853);
   const result = obj.trackUserProfileAction({ action: "PRESS_VIEW_APP_COMMANDS", analyticsLocations });
   let obj2 = ActionSheetActionCreatorsDefault;
   obj2.hideAllActionSheets();
-  const obj3 = analyticsLocations(5365);
+  const obj3 = analyticsLocations(5379);
   const obj4 = {
     channel: selectedChannel,
-    commandType: analyticsLocations(2122).ApplicationCommandType.USER,
+    commandType: analyticsLocations(2123).ApplicationCommandType.USER,
     commandTargetId: userId,
     onClose: showUserProfile,
     onPressAppCommand() {

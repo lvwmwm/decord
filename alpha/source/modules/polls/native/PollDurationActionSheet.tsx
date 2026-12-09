@@ -1,15 +1,15 @@
-// Module ID: 13102
-// Function ID: 13103
+// Module ID: 13127
+// Function ID: 13128
 // Name: PollDurationActionSheet
-// Dependencies: [19, 21, 13101, 5198, 5620, 6892, 1113, 6895, 7655, 2]
+// Dependencies: [19, 21, 13126, 5213, 5634, 6906, 1113, 6909, 7669, 2]
 // Exports: default
 
-// Module 13102 (PollDurationActionSheet)
+// Module 13127 (PollDurationActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5198 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
-import ActionSheet2 from "ActionSheet" /* 7655 */;
-import usePollDurationOptionsDefault from "usePollDurationOptions" /* 13101 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5213 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import ActionSheet2 from "ActionSheet" /* 7669 */;
+import usePollDurationOptionsDefault from "usePollDurationOptions" /* 13126 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -29,7 +29,7 @@ function PollDurationRadioGroup(onChange) {
     const obj = ActionSheetActionCreatorsDefault;
     obj.hideActionSheet();
   }, items);
-  const TableRadioGroup = onChange(6892).TableRadioGroup;
+  const TableRadioGroup = onChange(6906).TableRadioGroup;
   const intl = onChange(1113).intl;
   const entries = Object.entries(tmp);
   return <TableRadioGroup title={intl.string(onChange(1113).t["0ZStp9"])} hasIcons={false} onChange={callback} defaultValue={selectedDuration}>{entries.map((item) => {

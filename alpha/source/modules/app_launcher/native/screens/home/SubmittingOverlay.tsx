@@ -1,23 +1,23 @@
-// Module ID: 12948
-// Function ID: 12949
+// Module ID: 12973
+// Function ID: 12974
 // Name: SubmittingOverlay
-// Dependencies: [21, 5189, 575, 1658, 5722, 5728, 5742, 2]
+// Dependencies: [21, 5204, 575, 1659, 5736, 5742, 5756, 2]
 // Exports: SubmittingOverlay
 
-// Module 12948 (SubmittingOverlay)
+// Module 12973 (SubmittingOverlay)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import spring_spring from "spring/spring" /* 5722 */;
-import springPresets from "springPresets" /* 5728 */;
-import createStyles from "createStyles" /* 5189 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import spring_spring from "spring/spring" /* 5736 */;
+import springPresets from "springPresets" /* 5742 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
-const _modDef1658 = _mod1658;
+const _modDef1659 = _mod1659;
 let num;
 
 let tmp2;
-const ButtonEllipsis = tmp2(5742);
+const ButtonEllipsis = tmp2(5756);
 const jsx = Fragment.jsx;
 let obj = { ellipsis: { backgroundColor: nativeDefault.colors.BACKGROUND_SCRIM, justifyContent: "center", alignItems: "center" } };
 ({ backgroundColor: nativeDefault.colors.BACKGROUND_SCRIM, justifyContent: "center", alignItems: "center" });
@@ -34,8 +34,8 @@ export function SubmittingOverlay(submitting) {
   const style = submitting.style;
   let tmp = closure_4();
   const items = [closure_5, , , ];
-  const useAnimatedStyle = _mod1658.useAnimatedStyle;
-  _mod1658;
+  const useAnimatedStyle = _mod1659.useAnimatedStyle;
+  _mod1659;
   items[1] = spring_spring.withSpring;
   items[2] = submitting;
   items[3] = springPresets.SUBTLE_SPRING;
@@ -60,7 +60,7 @@ export function SubmittingOverlay(submitting) {
   SubmittingOverlayTsx1.__initData = tmp5;
   const animatedStyle = useAnimatedStyle(SubmittingOverlayTsx1);
   const items2 = [style, tmp.ellipsis, animatedStyle];
-  const View = _modDef1658.View;
+  const View = _modDef1659.View;
   if (submitting) {
     submitting = tmp10(ButtonEllipsis.Ellipsis, { variant: "active", size: "md" });
   }

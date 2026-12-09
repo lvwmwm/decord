@@ -1,28 +1,28 @@
-// Module ID: 20862
-// Function ID: 20863
+// Module ID: 20924
+// Function ID: 20925
 // Name: AVErrorAnalytics
-// Dependencies: [32, 5414, 5416, 5590, 5038, 2136, 5399, 5495, 5092, 5767, 1071, 5401, 5597, 5772, 5889, 12, 5600, 5506, 1375, 5558, 5195, 1258, 2]
+// Dependencies: [32, 5428, 5430, 5604, 5053, 2137, 5413, 5509, 5107, 5781, 1071, 5415, 5611, 5786, 5903, 12, 5614, 5520, 1375, 5572, 5210, 1258, 2]
 // Exports: sendAVErrorAnalyticsEvent
 
-// Module 20862 (AVErrorAnalytics)
+// Module 20924 (AVErrorAnalytics)
 import Constants2 from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import ProcessUtilsDefault from "ProcessUtils" /* 1375 */;
-import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5195 */;
-import SystemAnalyticsStore from "SystemAnalyticsStore" /* 5416 */;
-import WindowVisibilityVideoManager2 from "WindowVisibilityVideoManager" /* 5506 */;
-import sanitizeAudioDeviceHardwareIdDefault from "sanitizeAudioDeviceHardwareId" /* 5558 */;
-import VideoQualityStats from "VideoQualityStats" /* 5600 */;
+import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5210 */;
+import SystemAnalyticsStore from "SystemAnalyticsStore" /* 5430 */;
+import WindowVisibilityVideoManager2 from "WindowVisibilityVideoManager" /* 5520 */;
+import sanitizeAudioDeviceHardwareIdDefault from "sanitizeAudioDeviceHardwareId" /* 5572 */;
+import VideoQualityStats from "VideoQualityStats" /* 5614 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import MediaEngineStatsStore from "MediaEngineStatsStore" /* 5414 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5590 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5399 */;
-import RTCRegionStore from "RTCRegionStore" /* 5495 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5767 */;
-import Constants from "Constants" /* 5401 */;
+import MediaEngineStatsStore from "MediaEngineStatsStore" /* 5428 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5604 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import MediaEngineStore from "MediaEngineStore" /* 2137 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5413 */;
+import RTCRegionStore from "RTCRegionStore" /* 5509 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5781 */;
+import Constants from "Constants" /* 5415 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -329,8 +329,8 @@ export function sendAVErrorAnalyticsEvent(error, context) {
       let tmp98;
       let type;
       let voiceVersion;
-      const f122878 = (type) => "video" === type.type;
-      const f122879 = (type) => "video" === type.type;
+      const f123273 = (type) => "video" === type.type;
+      const f123274 = (type) => "video" === type.type;
       const inputDevices = MediaEngineStore.getInputDevices();
       const tmp2 = inputDevices[MediaEngineStore.getInputDeviceId(MediaEngineStore)];
       const outputDevices = MediaEngineStore.getOutputDevices();
@@ -445,7 +445,7 @@ export function sendAVErrorAnalyticsEvent(error, context) {
         let tmp33 = null;
         if (null != connectionStats) {
           const outbound = connectionStats.stats.rtp.outbound;
-          let found = outbound.find(f122878);
+          let found = outbound.find(f123273);
           if (found == null) {
             found = null;
           }
@@ -460,7 +460,7 @@ export function sendAVErrorAnalyticsEvent(error, context) {
           if (null != connectionStats1) {
             let tmp29 = null;
             if (null != connectionStats1.stats.rtp.inbound[userId]) {
-              let found1 = arr.find(f122879);
+              let found1 = arr.find(f123274);
               if (found1 == null) {
                 found1 = null;
               }
@@ -487,7 +487,7 @@ export function sendAVErrorAnalyticsEvent(error, context) {
           let tmp43 = null;
           if (null != connectionStats2) {
             const outbound1 = connectionStats2.stats.rtp.outbound;
-            let found2 = outbound1.find(f122878);
+            let found2 = outbound1.find(f123273);
             if (found2 == null) {
               found2 = null;
             }
@@ -502,7 +502,7 @@ export function sendAVErrorAnalyticsEvent(error, context) {
             if (null != connectionStats3) {
               let tmp39 = null;
               if (null != connectionStats3.stats.rtp.inbound[userId]) {
-                let found3 = arr3.find(f122879);
+                let found3 = arr3.find(f123274);
                 if (found3 == null) {
                   found3 = null;
                 }
@@ -529,7 +529,7 @@ export function sendAVErrorAnalyticsEvent(error, context) {
         let tmp52 = null;
         if (null != connectionStats4) {
           const outbound2 = connectionStats4.stats.rtp.outbound;
-          let found4 = outbound2.find(f122878);
+          let found4 = outbound2.find(f123273);
           if (found4 == null) {
             found4 = null;
           }
@@ -555,7 +555,7 @@ export function sendAVErrorAnalyticsEvent(error, context) {
           if (null != connectionStats5) {
             let tmp59 = null;
             if (null != connectionStats5.stats.rtp.inbound[userId]) {
-              let found5 = arr6.find(f122879);
+              let found5 = arr6.find(f123274);
               if (found5 == null) {
                 found5 = null;
               }
@@ -623,7 +623,7 @@ export function sendAVErrorAnalyticsEvent(error, context) {
         let tmp77 = null;
         if (null != connectionStats7) {
           const outbound4 = connectionStats7.stats.rtp.outbound;
-          let found7 = outbound4.find(f122878);
+          let found7 = outbound4.find(f123273);
           if (found7 == null) {
             found7 = null;
           }
@@ -638,7 +638,7 @@ export function sendAVErrorAnalyticsEvent(error, context) {
           if (null != connectionStats8) {
             let tmp74 = null;
             if (null != connectionStats8.stats.rtp.inbound[userId]) {
-              let found8 = arr8.find(f122879);
+              let found8 = arr8.find(f123274);
               if (found8 == null) {
                 found8 = null;
               }
@@ -661,7 +661,7 @@ export function sendAVErrorAnalyticsEvent(error, context) {
         let tmp82 = null;
         if (null != connectionStats9) {
           const outbound5 = connectionStats9.stats.rtp.outbound;
-          let found9 = outbound5.find(f122878);
+          let found9 = outbound5.find(f123273);
           if (found9 == null) {
             found9 = null;
           }
@@ -681,7 +681,7 @@ export function sendAVErrorAnalyticsEvent(error, context) {
         let tmp92 = null;
         if (null != connectionStats10) {
           const outbound6 = connectionStats10.stats.rtp.outbound;
-          let found10 = outbound6.find(f122878);
+          let found10 = outbound6.find(f123273);
           if (found10 == null) {
             found10 = null;
           }
@@ -703,7 +703,7 @@ export function sendAVErrorAnalyticsEvent(error, context) {
           if (null != connectionStats11) {
             let tmp88 = null;
             if (null != connectionStats11.stats.rtp.inbound[userId]) {
-              let found11 = arr11.find(f122879);
+              let found11 = arr11.find(f123274);
               if (found11 == null) {
                 found11 = null;
               }

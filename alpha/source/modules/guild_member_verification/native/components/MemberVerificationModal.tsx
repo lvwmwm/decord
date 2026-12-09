@@ -1,22 +1,22 @@
-// Module ID: 6634
-// Function ID: 6635
+// Module ID: 6648
+// Function ID: 6649
 // Name: MemberVerificationModal
-// Dependencies: [19, 17, 5101, 6635, 6636, 21, 1658, 1188, 5189, 575, 1633, 5999, 5196, 6637, 6639, 504, 5225, 6589, 6640, 6648, 6649, 6653, 6663, 6664, 6812, 1113, 7405, 2]
+// Dependencies: [19, 17, 5116, 6649, 6650, 21, 1659, 1188, 5204, 575, 1634, 6013, 5211, 6651, 6653, 504, 5239, 6603, 6654, 6662, 6663, 6667, 6677, 6678, 6826, 1113, 7419, 2]
 // Exports: default
 
-// Module 6634 (MemberVerificationModal)
+// Module 6648 (MemberVerificationModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5225 */;
-import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6589 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5239 */;
+import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6603 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5101 */;
-import MemberVerificationFormStore from "MemberVerificationFormStore" /* 6635 */;
-import MemberVerificationFormConstants from "MemberVerificationFormConstants" /* 6636 */;
+import GuildMemberStore from "GuildMemberStore" /* 5116 */;
+import MemberVerificationFormStore from "MemberVerificationFormStore" /* 6649 */;
+import MemberVerificationFormConstants from "MemberVerificationFormConstants" /* 6650 */;
 import Fragment from "Fragment" /* 21 */;
-import module_1658 from "module_1658" /* 1658 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import module_1659 from "module_1659" /* 1659 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let SHEET_RADIUS;
@@ -30,7 +30,7 @@ let obj4;
 const View = react_native.View;
 ({ SCROLL_EVENT_TIMER_MS: metroImportDefault, SHEET_RADIUS, useBannerHeight: metroImportAll } = MemberVerificationFormConstants);
 ({ jsx: c9, jsxs: c10 } = Fragment);
-let closure_11 = module_1658.createAnimatedComponent(native.Icon);
+let closure_11 = module_1659.createAnimatedComponent(native.Icon);
 let createStyles = createStyles_mod;
 let obj = { flex: { flex: 1 }, flexLoading: { flex: 1, alignItems: "center", justifyContent: "center" }, scrollContent: { flexGrow: 1 }, sheet: obj2, closeButtonContainer: { position: "absolute", right: 0 }, closeIconContainer: { position: "relative", marginTop: 10, marginRight: 20, width: 24, height: 24 }, closeIconOverBanner: obj3, closeIconAfterBanner: obj4, headerSeparator: { marginHorizontal: 16, marginVertical: 12 } };
 obj2 = { flexGrow: 1, marginTop: -SHEET_RADIUS, borderTopLeftRadius: SHEET_RADIUS, borderTopRightRadius: SHEET_RADIUS, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };

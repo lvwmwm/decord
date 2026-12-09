@@ -1,13 +1,13 @@
-// Module ID: 19378
-// Function ID: 19379
+// Module ID: 19430
+// Function ID: 19431
 // Name: ConjureFrameUpdateStore
-// Dependencies: [5384, 504, 572, 2]
+// Dependencies: [5398, 504, 572, 2]
 // Exports: useConjureFrameUpdateAvailable
 
-// Module 19378 (ConjureFrameUpdateStore)
+// Module 19430 (ConjureFrameUpdateStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import FramesStore from "FramesStore" /* 5384 */;
+import FramesStore from "FramesStore" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

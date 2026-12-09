@@ -1,18 +1,18 @@
-// Module ID: 20133
-// Function ID: 20134
+// Module ID: 20189
+// Function ID: 20190
 // Name: ExistingUserAgeGateConfirm
-// Dependencies: [5, 32, 19, 17, 1071, 21, 5189, 1505, 7571, 5711, 1113, 2194, 5725, 2]
+// Dependencies: [5, 32, 19, 17, 1071, 21, 5204, 1506, 7585, 5725, 1113, 2195, 5739, 2]
 // Exports: default
 
-// Module 20133 (ExistingUserAgeGateConfirm)
+// Module 20189 (ExistingUserAgeGateConfirm)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let c1, c4, dependencyMap, importDefault;
@@ -113,18 +113,18 @@ export default function ExistingUserAgeGateConfirm(onConfirm) {
   };
   const age = onConfirm.age;
   const tmp = closure_10();
-  obj = onConfirm(1505);
+  obj = onConfirm(1506);
   importDefault = obj.useNavigation();
   [tmp3, c2] = _slicedToArray(react.useState(false), 2);
   let obj2 = { top: true, style: tmp.container, children: items };
   const tmp2 = _slicedToArray(react.useState(false), 2);
-  const SafeAreaPaddingView = onConfirm(7571).SafeAreaPaddingView;
+  const SafeAreaPaddingView = onConfirm(7585).SafeAreaPaddingView;
   let obj3 = { style: tmp.header, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.format(onConfirm(1113).t.wumolR, { age }) };
-  const Heading = onConfirm(5711).Heading;
+  const Heading = onConfirm(5725).Heading;
   intl = onConfirm(1113).intl;
   items = [closure_8(Heading, obj3), , ];
   let obj4 = { style: tmp.body, variant: "body-md/medium", color: "interactive-text-default", children: format(n3QjDE, obj5) };
-  const Text = onConfirm(5711).Text;
+  const Text = onConfirm(5725).Text;
   const intl2 = onConfirm(1113).intl;
   format = intl2.format;
   obj5 = { helpURL: obj6.getArticleURL(HelpdeskArticles.AGE_GATE) };
@@ -141,7 +141,7 @@ export default function ExistingUserAgeGateConfirm(onConfirm) {
     },
     grow: true
   };
-  Button = onConfirm(5725).Button;
+  Button = onConfirm(5739).Button;
   intl3 = onConfirm(1113).intl;
   items[2] = closure_8(View, obj7);
   return closure_9(SafeAreaPaddingView, obj2);

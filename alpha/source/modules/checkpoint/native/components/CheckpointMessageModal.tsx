@@ -1,26 +1,26 @@
-// Module ID: 12855
-// Function ID: 12856
+// Module ID: 12881
+// Function ID: 12882
 // Name: CheckpointMessageModal
-// Dependencies: [17, 6122, 1082, 21, 5189, 575, 5622, 5758, 1633, 1113, 12589, 5250, 12776, 12794, 12771, 12833, 2]
+// Dependencies: [17, 6136, 1082, 21, 5204, 575, 5636, 5772, 1634, 1113, 12615, 5264, 12802, 12820, 12797, 12859, 2]
 // Exports: default
 
-// Module 12855 (CheckpointMessageModal)
+// Module 12881 (CheckpointMessageModal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import intl2 from "intl" /* 1113 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import native from "native" /* 5250 */;
-import HapticUtils from "HapticUtils" /* 5622 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5758 */;
-import CheckpointStepHeaderRefContext from "CheckpointStepHeaderRefContext" /* 12589 */;
-import CheckpointTextDefault from "CheckpointText" /* 12771 */;
-import CheckpointBackgroundDefault from "CheckpointBackground" /* 12776 */;
-import CheckpointUnavailableScreenDefault from "CheckpointUnavailableScreen" /* 12794 */;
-import CheckpointHeaderDefault from "CheckpointHeader" /* 12833 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
+import native from "native" /* 5264 */;
+import HapticUtils from "HapticUtils" /* 5636 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
+import CheckpointStepHeaderRefContext from "CheckpointStepHeaderRefContext" /* 12615 */;
+import CheckpointTextDefault from "CheckpointText" /* 12797 */;
+import CheckpointBackgroundDefault from "CheckpointBackground" /* 12802 */;
+import CheckpointUnavailableScreenDefault from "CheckpointUnavailableScreen" /* 12820 */;
+import CheckpointHeaderDefault from "CheckpointHeader" /* 12859 */;
 import react_native from "react-native" /* 17 */;
-import CheckpointConstants from "CheckpointConstants" /* 6122 */;
+import CheckpointConstants from "CheckpointConstants" /* 6136 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let CHECKPOINT_CONTROL_SIZE;

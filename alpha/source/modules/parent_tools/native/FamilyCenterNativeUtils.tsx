@@ -1,17 +1,17 @@
-// Module ID: 12503
-// Function ID: 12504
+// Module ID: 12529
+// Function ID: 12530
 // Name: FamilyCenterNativeUtils
-// Dependencies: [11746, 8285, 1071, 1258, 8286, 5758, 12504, 2124, 2]
+// Dependencies: [11778, 8301, 1071, 1258, 8302, 5772, 12530, 2125, 2]
 // Exports: handleFamilyCenterQRCodeScan, resumeFamilyCenterConnection
 
-// Module 12503 (FamilyCenterNativeUtils)
+// Module 12529 (FamilyCenterNativeUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import asyncRequire from "asyncRequire" /* 2124 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5758 */;
-import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8286 */;
-import FamilyCenterPendingConnectionStore from "FamilyCenterPendingConnectionStore" /* 11746 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8285 */;
+import asyncRequire from "asyncRequire" /* 2125 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
+import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8302 */;
+import FamilyCenterPendingConnectionStore from "FamilyCenterPendingConnectionStore" /* 11778 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8301 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -34,7 +34,7 @@ export function handleFamilyCenterQRCodeScan(pathname, FamilyCenterQRCodeScan) {
     obj3.setPendingConnection(match[1], match[2]);
     const obj5 = { userId: match[1], linkCode: match[2] };
     const obj4 = ModalActionCreatorsDefault;
-    obj4.pushLazy(asyncRequire(12504, dependencyMap.paths), obj5, c7);
+    obj4.pushLazy(asyncRequire(12530, dependencyMap.paths), obj5, c7);
   }
 }
 export function resumeFamilyCenterConnection() {
@@ -46,7 +46,7 @@ export function resumeFamilyCenterConnection() {
     const obj4 = { userId: null, linkCode: null };
     ({ teenId: obj3.userId, linkCode: obj3.linkCode } = pendingConnection);
     const obj2 = ModalActionCreatorsDefault;
-    obj2.pushLazy(asyncRequire(12504, dependencyMap.paths), obj4, c7);
+    obj2.pushLazy(asyncRequire(12530, dependencyMap.paths), obj4, c7);
     flag = true;
   }
   return flag;

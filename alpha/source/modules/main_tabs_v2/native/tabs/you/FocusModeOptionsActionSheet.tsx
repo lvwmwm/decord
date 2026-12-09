@@ -1,10 +1,10 @@
-// Module ID: 18627
-// Function ID: 18628
+// Module ID: 18653
+// Function ID: 18654
 // Name: FocusModeOptionsActionSheet
-// Dependencies: [19, 21, 1088, 1113, 10852, 7655, 6894, 6803, 2]
+// Dependencies: [19, 21, 1088, 1113, 10870, 7669, 6908, 6817, 2]
 // Exports: default
 
-// Module 18627 (FocusModeOptionsActionSheet)
+// Module 18653 (FocusModeOptionsActionSheet)
 import DurationsDefault from "Durations" /* 1088 */;
 import intl5 from "intl" /* 1113 */;
 import react from "react" /* 19 */;
@@ -70,11 +70,11 @@ export default function FocusModeOptionsActionSheet(onSelect) {
   let intl3;
   let intl4;
   onSelect = onSelect.onSelect;
-  let obj = onSelect(10852);
+  let obj = onSelect(10870);
   const focusModeEnabled = obj.useFocusModeEnabled();
-  const ActionSheet = onSelect(7655).ActionSheet;
+  const ActionSheet = onSelect(7669).ActionSheet;
   const obj2 = { title: intl.string(onSelect(1113).t["sNX1E+"]), hasIcons: false, children: items };
-  const TableRowGroup = onSelect(6894).TableRowGroup;
+  const TableRowGroup = onSelect(6908).TableRowGroup;
   intl = onSelect(1113).intl;
   let tmp4Result = null;
   const tmp5 = closure_3;
@@ -88,7 +88,7 @@ export default function FocusModeOptionsActionSheet(onSelect) {
       trailing: null,
       label: intl4.string(onSelect(1113).t.rk35Gm)
     };
-    let TableRow = tmp(6803).TableRow;
+    let TableRow = tmp(6817).TableRow;
     intl2 = tmp(1113).intl;
     intl3 = tmp(1113).intl;
     intl4 = tmp(1113).intl;

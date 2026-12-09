@@ -1,10 +1,10 @@
-// Module ID: 6576
-// Function ID: 6577
+// Module ID: 6590
+// Function ID: 6591
 // Name: isForwardMessage
 // Dependencies: [1071, 2]
 // Exports: default, isForwardServerMessage
 
-// Module 6576 (isForwardMessage)
+// Module 6590 (isForwardMessage)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

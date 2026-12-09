@@ -1,10 +1,10 @@
-// Module ID: 18397
-// Function ID: 18398
+// Module ID: 18421
+// Function ID: 18422
 // Name: showChannelItemEmbeddedActivities
 // Dependencies: [2]
 // Exports: showChannelItemEmbeddedActivities
 
-// Module 18397 (showChannelItemEmbeddedActivities)
+// Module 18421 (showChannelItemEmbeddedActivities)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_sidebar/showChannelItemEmbeddedActivities.tsx");

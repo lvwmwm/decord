@@ -1,14 +1,14 @@
-// Module ID: 16314
-// Function ID: 16315
+// Module ID: 16341
+// Function ID: 16342
 // Name: resolveGameForProfile
-// Dependencies: [5, 2170, 2145, 1071, 7614, 9311, 2]
+// Dependencies: [5, 2171, 2146, 1071, 7628, 9327, 2]
 // Exports: default
 
-// Module 16314 (resolveGameForProfile)
+// Module 16341 (resolveGameForProfile)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2170 */;
-import GameStore from "GameStore" /* 2145 */;
+import ApplicationStore from "ApplicationStore" /* 2171 */;
+import GameStore from "GameStore" /* 2146 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6;
@@ -52,7 +52,7 @@ let obj = function _resolveGameForProfile() {
             canonicalGameId = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else {
           let tmp11;

@@ -1,20 +1,20 @@
-// Module ID: 18305
-// Function ID: 18306
+// Module ID: 18329
+// Function ID: 18330
 // Name: FavoritesGuildCleanupModal
-// Dependencies: [19, 17, 5051, 21, 5189, 575, 5758, 1633, 18306, 5710, 6892, 1113, 3922, 6895, 5711, 5725, 6831, 12054, 2]
+// Dependencies: [19, 17, 5066, 21, 5204, 575, 5772, 1634, 18330, 5724, 6906, 1113, 3925, 6909, 5725, 5739, 6845, 12089, 2]
 // Exports: default
 
-// Module 18305 (FavoritesGuildCleanupModal)
+// Module 18329 (FavoritesGuildCleanupModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef3922 from "module_3922" /* 3922 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5758 */;
-import TableRadioRow7 from "TableRadioRow" /* 6895 */;
-import Modal from "Modal" /* 12054 */;
+import _modDef3925 from "module_3925" /* 3925 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
+import TableRadioRow7 from "TableRadioRow" /* 6909 */;
+import Modal from "Modal" /* 12089 */;
 import react from "react" /* 19 */;
-import FavoritesConstants from "FavoritesConstants" /* 5051 */;
+import FavoritesConstants from "FavoritesConstants" /* 5066 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -61,8 +61,8 @@ function CleanupScreen() {
   let obj3;
   let tmp = loading;
   const tmp2 = dependencyMap;
-  const tmp3 = closure_14(loading(1633)().bottom);
-  const tmp4 = loading(18306)(closeCleanup);
+  const tmp3 = closure_14(loading(1634)().bottom);
+  const tmp4 = loading(18330)(closeCleanup);
   _require = tmp4;
   loading = tmp4.loading;
   let obj = { style: tmp3.container, spacing: 0, children: items4 };
@@ -71,7 +71,7 @@ function CleanupScreen() {
   obj3 = { spacing: loading(575).space.PX_16, children: items1 };
   Stack2 = require("Stack/Stack").Stack;
   const obj4 = {
-    title: intl.string(loading(3922).IY55rr),
+    title: intl.string(loading(3925).IY55rr),
     hasIcons: false,
     value: tmp4.autoAdd,
     onChange(arg0) {
@@ -81,22 +81,22 @@ function CleanupScreen() {
   };
   const TableRadioGroup = require("TableRadioGroup").TableRadioGroup;
   intl = require("intl").intl;
-  const obj5 = { label: intl2.string(loading(3922).z6aUMH), subLabel: intl3.string(loading(3922)["5pZtcn"]), value: value3, disabled: loading };
+  const obj5 = { label: intl2.string(loading(3925).z6aUMH), subLabel: intl3.string(loading(3925)["5pZtcn"]), value: value3, disabled: loading };
   let TableRadioRow = require("TableRadioRow").TableRadioRow;
   intl2 = require("intl").intl;
   intl3 = require("intl").intl;
   items = [closure_12(TableRadioRow, obj5), , ];
-  const obj6 = { label: intl4.string(loading(3922).MOBbbf), subLabel: intl5.string(loading(3922)["4wUEWy"]), value: value2, disabled: loading };
+  const obj6 = { label: intl4.string(loading(3925).MOBbbf), subLabel: intl5.string(loading(3925)["4wUEWy"]), value: value2, disabled: loading };
   const TableRadioRow2 = require("TableRadioRow").TableRadioRow;
   intl4 = require("intl").intl;
   intl5 = require("intl").intl;
   items[1] = closure_12(TableRadioRow2, obj6);
-  const obj7 = { label: intl6.string(loading(3922)["uJRN0+"]), value, disabled: loading };
+  const obj7 = { label: intl6.string(loading(3925)["uJRN0+"]), value, disabled: loading };
   const TableRadioRow3 = require("TableRadioRow").TableRadioRow;
   intl6 = require("intl").intl;
   items[2] = closure_12(TableRadioRow3, obj7);
   items1 = [closure_13(TableRadioGroup, obj4), , , ];
-  const obj9 = { title: intl7.string(loading(3922).THUVKS), description: intl8.string(loading(3922)["89dcNP"]), hasIcons: false, value: null, onChange: null, children: items2 };
+  const obj9 = { title: intl7.string(loading(3925).THUVKS), description: intl8.string(loading(3925)["89dcNP"]), hasIcons: false, value: null, onChange: null, children: items2 };
   const TableRadioGroup2 = require("TableRadioGroup").TableRadioGroup;
   intl7 = require("intl").intl;
   intl8 = require("intl").intl;
@@ -108,24 +108,24 @@ function CleanupScreen() {
       const tmp = authStore2;
       if (days === unpackModuleId) {
         const intl2 = tmp2(1113).intl;
-        stringResult = intl2.string(_modDef3922.EIVQqq);
+        stringResult = intl2.string(_modDef3925.EIVQqq);
       } else {
         const intl = tmp2(1113).intl;
         const obj = { days };
-        stringResult = intl.formatToPlainString(_modDef3922.ankeKO, obj);
+        stringResult = intl.formatToPlainString(_modDef3925.ankeKO, obj);
       }
       const obj2 = { label: stringResult, value: days, disabled: loading };
       return tmp(TableRadioRow, obj2, days);
     }),
 
   ];
-  const obj10 = { label: intl9.string(loading(3922).LxrV05), value: require("useFavoritesCleanup").FAVORITES_PRUNE_NEVER, disabled: loading };
+  const obj10 = { label: intl9.string(loading(3925).LxrV05), value: require("useFavoritesCleanup").FAVORITES_PRUNE_NEVER, disabled: loading };
   const TableRadioRow4 = require("TableRadioRow").TableRadioRow;
   intl9 = require("intl").intl;
   items2[1] = closure_12(TableRadioRow4, obj10);
   items1[1] = closure_13(TableRadioGroup2, obj9);
   const obj11 = {
-    title: intl10.string(loading(3922).YFhloA),
+    title: intl10.string(loading(3925).YFhloA),
     hasIcons: false,
     value: tmp4.scope,
     onChange(arg0) {
@@ -135,29 +135,29 @@ function CleanupScreen() {
   };
   const TableRadioGroup3 = require("TableRadioGroup").TableRadioGroup;
   intl10 = require("intl").intl;
-  const obj12 = { label: intl11.string(loading(3922).fDT7MF), value: value5, disabled: loading || !tmp4.prune };
+  const obj12 = { label: intl11.string(loading(3925).fDT7MF), value: value5, disabled: loading || !tmp4.prune };
   const TableRadioRow5 = require("TableRadioRow").TableRadioRow;
   intl11 = require("intl").intl;
   items3 = [closure_12(TableRadioRow5, obj12), ];
-  const obj13 = { label: intl12.string(tmp(3922)["gOUr+P"]), value: value4, disabled: loading || !tmp4.prune };
-  const TableRadioRow6 = tmp6(6895).TableRadioRow;
+  const obj13 = { label: intl12.string(tmp(3925)["gOUr+P"]), value: value4, disabled: loading || !tmp4.prune };
+  const TableRadioRow6 = tmp6(6909).TableRadioRow;
   intl12 = tmp6(1113).intl;
   items3[1] = closure_12(TableRadioRow6, obj13);
   items1[2] = closure_13(TableRadioGroup3, obj11);
   let tmp7Result = null;
   const tmp8 = ScrollView;
   if (tmp4.error) {
-    const obj14 = { variant: "body-sm/normal", color: "text-feedback-critical", accessibilityRole: "alert", children: intl13.string(tmp(3922).toOYQw) };
-    const Text = tmp6(5711).Text;
+    const obj14 = { variant: "body-sm/normal", color: "text-feedback-critical", accessibilityRole: "alert", children: intl13.string(tmp(3925).toOYQw) };
+    const Text = tmp6(5725).Text;
     intl13 = tmp6(1113).intl;
     tmp7Result = tmp7(Text, obj14);
   }
   items1[3] = tmp7Result;
   items4 = [closure_12(tmp8, obj2), ];
   const obj15 = { style: tmp3.actions, spacing: tmp(575).space.PX_8, children: closure_12(Button, obj29) };
-  const Stack3 = tmp6(5710).Stack;
+  const Stack3 = tmp6(5724).Stack;
   obj29 = { text: intl14.string(require("intl").t["R3BPH+"]), disabled: loading || !tmp4.canSave, loading, onPress: tmp4.save };
-  Button = tmp6(5725).Button;
+  Button = tmp6(5739).Button;
   intl14 = tmp6(1113).intl;
   items4[1] = closure_12(Stack3, obj15);
   return closure_13(Stack, obj);
@@ -181,7 +181,7 @@ export default function FavoritesGuildCleanupModal() {
     let obj3;
     const obj = { cleanup: obj2 };
     obj2 = {
-      title: intl.string(_modDef3922.hklnjs),
+      title: intl.string(_modDef3925.hklnjs),
       headerLeft: obj3.getHeaderCloseButton(closeCleanup),
       render() {
         return closure_1_12(closure_1_16, {});

@@ -1,16 +1,16 @@
-// Module ID: 8956
-// Function ID: 8957
+// Module ID: 8972
+// Function ID: 8973
 // Name: ForwardingAnalyticsUtils
-// Dependencies: [19, 5038, 1071, 1258, 5570, 12, 2]
+// Dependencies: [19, 5053, 1071, 1258, 5584, 12, 2]
 // Exports: trackForwardCancel, trackForwardCopyLink, trackForwardSent, trackForwardStart, useTrackForwardAddRecipientOnce, useTrackForwardEditContextMessageOnce, useTrackForwardEditSearchOnce
 
-// Module 8956 (ForwardingAnalyticsUtils)
+// Module 8972 (ForwardingAnalyticsUtils)
 import _mod12 from "module_12" /* 12 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5570 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5584 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;
@@ -59,7 +59,7 @@ export function trackForwardSent(arg0) {
       guild_id = channel.guild_id;
     }
     const merged = Object.assign(collectGuildAnalyticsMetadata(guild_id));
-    const tmp14Result = tmp14(5570);
+    const tmp14Result = tmp14(5584);
     const merged1 = Object.assign(tmp14Result.collectChannelAnalyticsMetadata(channel));
     track(MESSAGE_SHORTCUT_ACTION_SENT, obj2);
   }

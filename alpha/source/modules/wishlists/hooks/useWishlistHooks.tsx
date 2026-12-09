@@ -1,20 +1,20 @@
-// Module ID: 8728
-// Function ID: 8729
+// Module ID: 8744
+// Function ID: 8745
 // Name: useWishlistHooks
-// Dependencies: [32, 19, 7791, 502, 1389, 8729, 8730, 8735, 504, 8736, 12, 8737, 8738, 8740, 8752, 2]
+// Dependencies: [32, 19, 7808, 502, 1389, 8745, 8746, 8751, 504, 8752, 12, 8753, 8754, 8756, 8768, 2]
 // Exports: useCurrentUserWishlist, useFetchWishlistAndProfileInfoForUser, useFetchWishlists, useIsSkuInWishlist, useShouldShowWishlistInDMGifting
 
-// Module 8728 (useWishlistHooks)
+// Module 8744 (useWishlistHooks)
 import _mod12 from "module_12" /* 12 */;
 import react2 from "react" /* 19 */;
-import WishlistRecord from "WishlistRecord" /* 8730 */;
-import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8736 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8738 */;
+import WishlistRecord from "WishlistRecord" /* 8746 */;
+import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8752 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8754 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import UserProfileStore from "UserProfileStore" /* 7791 */;
+import UserProfileStore from "UserProfileStore" /* 7808 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1389 */;
-import WishlistStore from "WishlistStore" /* 8729 */;
+import WishlistStore from "WishlistStore" /* 8745 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

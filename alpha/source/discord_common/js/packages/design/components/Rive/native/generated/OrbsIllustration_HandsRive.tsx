@@ -1,13 +1,13 @@
-// Module ID: 5344
-// Function ID: 5345
+// Module ID: 5358
+// Function ID: 5359
 // Name: OrbsIllustration_HandsRive
-// Dependencies: [109, 19, 21, 5258, 5345, 5311, 2]
+// Dependencies: [109, 19, 21, 5272, 5359, 5325, 2]
 // Exports: OrbsIllustration_HandsRive
 
-// Module 5344 (OrbsIllustration_HandsRive)
+// Module 5358 (OrbsIllustration_HandsRive)
 import Fragment from "Fragment" /* 21 */;
-import BaseRive2 from "BaseRive" /* 5258 */;
-import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5311 */;
+import BaseRive2 from "BaseRive" /* 5272 */;
+import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5325 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

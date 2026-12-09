@@ -1,25 +1,47 @@
 // Module ID: 5680
 // Function ID: 5681
-// Dependencies: [109, 19, 17, 21, 5681]
-// Exports: default
+// Dependencies: [19, 5660]
+// Exports: useEdgeInsetApplication
 
 // Module 5680
-import react_native from "react-native" /* 17 */;
-import Fragment from "Fragment" /* 21 */;
-import ScreenContentWrapperDefault from "ScreenContentWrapper" /* 5681 */;
-import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
+import get_synchronousScreenUpdatesEnabled from "get synchronousScreenUpdatesEnabled" /* 5660 */;
 import react from "react" /* 19 */;
 
-const Platform = react_native.Platform;
-const jsx = Fragment.jsx;
+let context = react.createContext({ topAlreadyApplied: false, leftDisabled: false, rightDisabled: false, bottomDisabled: false });
 
-export default function _default(arg0) {
-  let contentStyle;
-  let style;
-  ({ contentStyle, style } = arg0);
-  const merged = Object.assign(arg0, Object.assign({ contentStyle: 0, style: 0 }));
-  const items = [style, contentStyle];
-  ScreenContentWrapperDefault;
-  const merged1 = Object.assign(merged);
-  return <tmp2 style={items} />;
-};
+export const EdgeInsetApplicationContext = context;
+export function useEdgeInsetApplication(arg0, flag, flag2, flag3, flag4) {
+  let bottomDisabled;
+  let leftDisabled;
+  let rightDisabled;
+  context = react.useContext(context);
+  const topAlreadyApplied = context.topAlreadyApplied;
+  ({ leftDisabled, rightDisabled, bottomDisabled } = context);
+  const experiment = get_synchronousScreenUpdatesEnabled.featureFlags.experiment;
+  flag = undefined;
+  const obj = react;
+  if (experiment != null) {
+    flag = experiment.androidLegacyTopInsetBehavior;
+  }
+  if (flag == null) {
+    flag = false;
+  }
+  let tmp2 = flag;
+  if (!tmp2) {
+    tmp2 = !topAlreadyApplied && arg0;
+  }
+  let closure_1 = tmp2;
+  const tmp4 = tmp2 && !flag;
+  if (!leftDisabled) {
+    leftDisabled = flag2;
+  }
+  if (!rightDisabled) {
+    rightDisabled = flag3;
+  }
+  if (!bottomDisabled) {
+    bottomDisabled = flag4;
+  }
+  const items = [topAlreadyApplied, tmp2, leftDisabled, rightDisabled, bottomDisabled];
+  const obj2 = { appliesTopInset: tmp4, consumeLeftInset: !leftDisabled, consumeRightInset: !rightDisabled, consumeBottomInset: !bottomDisabled, useLegacyBehavior: flag, nextContextValue: obj.useMemo(() => ({ topAlreadyApplied: topAlreadyApplied || closure_1, leftDisabled, rightDisabled, bottomDisabled }), items) };
+  return obj2;
+}

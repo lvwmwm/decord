@@ -1,19 +1,19 @@
-// Module ID: 19257
-// Function ID: 19258
+// Module ID: 19309
+// Function ID: 19310
 // Name: ConjurePlanAutomodExamples
-// Dependencies: [19, 17, 21, 5189, 575, 19258, 1188, 1416, 5711, 2]
+// Dependencies: [19, 17, 21, 5204, 575, 19310, 1188, 1416, 5725, 2]
 // Exports: default
 
-// Module 19257 (ConjurePlanAutomodExamples)
+// Module 19309 (ConjurePlanAutomodExamples)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import ConjurePlanAutomodOutcomes from "ConjurePlanAutomodOutcomes" /* 19258 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import ConjurePlanAutomodOutcomes from "ConjurePlanAutomodOutcomes" /* 19310 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -71,14 +71,14 @@ function ExampleRow(showReason) {
   const obj4 = { style: tmp.rowBody, children: items3 };
   items3 = [_false(Text_Text.Text, { variant: "body-sm/semibold", color: "text-strong", children: username }), , ];
   const obj5 = { variant: "body-sm/normal", color: "text-default", children: tmp2Result6.renderPlanAutomodExampleContent(example.content) };
-  const Text = tmp2(5711).Text;
+  const Text = tmp2(5725).Text;
   tmp2Result6 = ConjurePlanAutomodOutcomes;
   items3[1] = _false(Text, obj5);
   let tmp11Result = null;
   const tmp11 = _false;
   if (null != result) {
     const obj6 = { variant: "body-xs/normal", color: "text-muted", lineClamp: 2, children: result };
-    tmp11Result = tmp11(tmp2(5711).Text, obj6);
+    tmp11Result = tmp11(tmp2(5725).Text, obj6);
   }
   items3[2] = tmp11Result;
   items2[2] = React3(View, obj4);
@@ -167,7 +167,7 @@ export default function ConjurePlanAutomodExamples(automod) {
   const obj2 = { style: tmp.card, children: items };
   const tmp5 = closure_4;
   if ("" !== trimmed) {
-    const obj3 = { style: tmp.rule, children: closure_3(tmp2(5711).Text, obj4) };
+    const obj3 = { style: tmp.rule, children: closure_3(tmp2(5725).Text, obj4) };
     obj4 = { variant: "body-sm/normal", color: "text-default", lineClamp: 1, children: trimmed };
     tmp7 = closure_3(tmp6, obj3);
   }

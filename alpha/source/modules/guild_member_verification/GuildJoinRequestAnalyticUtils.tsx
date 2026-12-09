@@ -1,14 +1,14 @@
-// Module ID: 6604
-// Function ID: 6605
+// Module ID: 6618
+// Function ID: 6619
 // Name: GuildJoinRequestAnalyticUtils
-// Dependencies: [502, 5101, 1071, 1258, 2]
+// Dependencies: [502, 5116, 1071, 1258, 2]
 // Exports: trackMemberApplicationAction, trackMemberApplicationInterviewMessage, trackMemberApplicationViewed, trackMemberVerificationApplicationViewed
 
-// Module 6604 (GuildJoinRequestAnalyticUtils)
+// Module 6618 (GuildJoinRequestAnalyticUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5101 */;
+import GuildMemberStore from "GuildMemberStore" /* 5116 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

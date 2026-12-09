@@ -1,29 +1,29 @@
-// Module ID: 13311
-// Function ID: 13312
+// Module ID: 13335
+// Function ID: 13336
 // Name: ApplicationCommandManager
-// Dependencies: [32, 8219, 8245, 1071, 6677, 1629, 12346, 12347, 8243, 5622, 5198, 1113, 8251, 11184, 8253, 11179, 2122, 9919, 5778, 1631, 13057, 12, 12385, 12912, 5757, 13059, 12348, 5570, 11005, 2]
+// Dependencies: [32, 8235, 8261, 1071, 6691, 1630, 12382, 12383, 8259, 5636, 5213, 1113, 8267, 11203, 8269, 11198, 2123, 9935, 5792, 1632, 13082, 12, 12421, 12937, 5771, 13084, 12384, 5584, 11023, 2]
 
-// Module 13311 (ApplicationCommandManager)
+// Module 13335 (ApplicationCommandManager)
 import _modDef12 from "module_12" /* 12 */;
-import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1629 */;
-import Server from "Server" /* 2122 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5570 */;
-import HapticUtils from "HapticUtils" /* 5622 */;
-import DraftStore2 from "DraftStore" /* 8219 */;
-import ApplicationCommandActionCreators from "ApplicationCommandActionCreators" /* 8243 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8251 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8253 */;
-import autocompleter_AutocompleteUtils from "autocompleter/AutocompleteUtils" /* 11005 */;
-import ApplicationCommandOptionUtils from "ApplicationCommandOptionUtils" /* 11179 */;
-import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11184 */;
-import ChatInputCommandOptionParser from "ChatInputCommandOptionParser" /* 12346 */;
-import ChatInputParser from "ChatInputParser" /* 12347 */;
-import ApplicationCommandOptionValueParser from "ApplicationCommandOptionValueParser" /* 12348 */;
-import application_commands_ApplicationCommandValidationUtils from "application_commands/ApplicationCommandValidationUtils" /* 13059 */;
+import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1630 */;
+import Server from "Server" /* 2123 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5584 */;
+import HapticUtils from "HapticUtils" /* 5636 */;
+import DraftStore2 from "DraftStore" /* 8235 */;
+import ApplicationCommandActionCreators from "ApplicationCommandActionCreators" /* 8259 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8267 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8269 */;
+import autocompleter_AutocompleteUtils from "autocompleter/AutocompleteUtils" /* 11023 */;
+import ApplicationCommandOptionUtils from "ApplicationCommandOptionUtils" /* 11198 */;
+import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11203 */;
+import ChatInputCommandOptionParser from "ChatInputCommandOptionParser" /* 12382 */;
+import ChatInputParser from "ChatInputParser" /* 12383 */;
+import ApplicationCommandOptionValueParser from "ApplicationCommandOptionValueParser" /* 12384 */;
+import application_commands_ApplicationCommandValidationUtils from "application_commands/ApplicationCommandValidationUtils" /* 13084 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8245 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8261 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6677 */;
+import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6691 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -38,13 +38,13 @@ let closure_12;
 let map1;
 let metroImportAll;
 let unpackModuleId;
-const f105087 = (location, location2) => location.location - location2.location;
+const f105383 = (location, location2) => location.location - location2.location;
 function getMentionInputNodes(text) {
   const items = [...ChatInputCommandOptionParser.getTimestampMentionInputNodes(text)];
   ChatInputCommandOptionParser;
   const obj2 = ChatInputCommandOptionParser;
   HermesBuiltin.arraySpread(items, obj2.getGameMentionInputNodes(text), tmp2);
-  return items.sort(f105087);
+  return items.sort(f105383);
 }
 let _slicedToArray = _slicedToArray_mod;
 let DraftType = DraftStore2.DraftType;
@@ -604,7 +604,7 @@ class ApplicationCommandManager {
               return null;
             } else {
               let obj3 = { channel, type: "channel" };
-              const tmp3Result = tmp3(12385);
+              const tmp3Result = tmp3(12421);
               const commandContext = tmp3Result.getCommandContext(obj3);
               let preferredCommandType;
               if (preferredCommand != null) {
@@ -616,7 +616,7 @@ class ApplicationCommandManager {
                 if (null != found) {
                   let obj5 = ApplicationCommandQueryApiAll;
                   let obj4 = { channel, type: "channel" };
-                  let cachedApplicationSection = obj5.getCachedApplicationSection(obj4, tmp3(2122).ApplicationCommandType.CHAT, found.applicationId);
+                  let cachedApplicationSection = obj5.getCachedApplicationSection(obj4, tmp3(2123).ApplicationCommandType.CHAT, found.applicationId);
                   let tmp20 = null;
                   if (null != cachedApplicationSection) {
                     let obj6 = { command: obj7, section: cachedApplicationSection };
@@ -627,7 +627,7 @@ class ApplicationCommandManager {
                   return tmp20;
                 }
               } else {
-                const tmp3Result2 = tmp3(12912);
+                const tmp3Result2 = tmp3(12937);
                 const draftCommand = tmp3Result2.resolveDraftCommand(channel, text, DraftStore.getDraftCommand(channel.id, DraftType.ChannelMessage));
                 if (null != draftCommand) {
                   const obj8 = { command: obj9, section: draftCommand.section };
@@ -1145,7 +1145,7 @@ class ApplicationCommandManager {
     ChatInputCommandOptionParser;
     const obj2 = ChatInputCommandOptionParser;
     HermesBuiltin.arraySpread(items, obj2.getGameMentionInputNodes(text), tmp4);
-    const sorted = items.sort(f105087);
+    const sorted = items.sort(f105383);
     [arr3, tmp7] = sorted;
     _slicedToArray(sorted, 2);
     if (null == arr3) {
@@ -1167,9 +1167,9 @@ class ApplicationCommandManager {
       const current = self.ref.current;
       current.setSelectedRange(bound, 0);
       const tmp2Result = HapticUtils;
-      const result1 = tmp2Result.triggerHapticFeedback(tmp2(5622).HapticFeedbackTypes.NOTIFICATION_ERROR);
+      const result1 = tmp2Result.triggerHapticFeedback(tmp2(5636).HapticFeedbackTypes.NOTIFICATION_ERROR);
       const startsWithResult = text.startsWith(authStore2, arr3.location);
-      const AccessibilityAnnouncer = tmp2(5198).AccessibilityAnnouncer;
+      const AccessibilityAnnouncer = tmp2(5213).AccessibilityAnnouncer;
       const announce = AccessibilityAnnouncer.announce;
       const intl = tmp2(1113).intl;
       const string = intl.string;
@@ -1401,7 +1401,7 @@ class ApplicationCommandManager {
                     success = tmp15.success;
                   }
                   if (success) {
-                    success = option.type === tmp(2122).ApplicationCommandOptionType.ATTACHMENT;
+                    success = option.type === tmp(2123).ApplicationCommandOptionType.ATTACHMENT;
                   }
                   if (success) {
                     const obj3 = { action: "tapAttachment", channelId: editId.channel.id, optionName: option.name };
@@ -1784,14 +1784,14 @@ class ApplicationCommandManager {
           const result = optionsToNodes.set(type.data.option.name, type);
         }
       }
-      let tmp5 = type.type === tmp(12347).ChatInputNodeType.COMMAND_OPTION_WITH_VALUE;
+      let tmp5 = type.type === tmp(12383).ChatInputNodeType.COMMAND_OPTION_WITH_VALUE;
       if (tmp5) {
         const data2 = type.data;
         let type1;
         if (data2 != null) {
           type1 = data2.type;
         }
-        tmp5 = type1 === tmp(12347).ChatInputParseResultDataType.COMMAND_OPTION;
+        tmp5 = type1 === tmp(12383).ChatInputParseResultDataType.COMMAND_OPTION;
       }
       if (tmp5) {
         const optionValueNodes = self.optionValueNodes;

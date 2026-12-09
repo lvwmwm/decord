@@ -1,31 +1,31 @@
-// Module ID: 10925
-// Function ID: 10926
+// Module ID: 10943
+// Function ID: 10944
 // Name: BugReporterModal
-// Dependencies: [5, 32, 19, 17, 1389, 10924, 21, 5189, 575, 671, 1088, 5758, 1505, 504, 1113, 6831, 6519, 6518, 5902, 10926, 559, 10927, 7859, 10937, 6895, 5907, 1416, 1381, 6531, 10938, 1647, 7402, 5710, 8042, 5711, 6805, 10950, 6812, 1188, 7860, 5725, 6916, 6894, 6803, 5620, 10965, 2124, 6892, 7401, 1364, 10966, 10918, 7315, 2]
+// Dependencies: [5, 32, 19, 17, 1389, 10942, 21, 5204, 575, 671, 1088, 5772, 1506, 504, 1113, 6845, 6533, 6532, 5916, 10944, 559, 10945, 7873, 10955, 6909, 5921, 1416, 1381, 6545, 10956, 1648, 7416, 5724, 8056, 5725, 6819, 10968, 6826, 1188, 7874, 5739, 6930, 6908, 6817, 5634, 10983, 2125, 6906, 7415, 1364, 10984, 10936, 7329, 2]
 // Exports: default
 
-// Module 10925 (BugReporterModal)
+// Module 10943 (BugReporterModal)
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import intl15 from "intl" /* 1113 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5758 */;
-import FastImageDefault from "FastImage" /* 5907 */;
-import UploadDefault from "Upload" /* 6518 */;
-import UploadPlatform from "UploadPlatform" /* 6519 */;
-import NavigatorHeader from "NavigatorHeader" /* 6831 */;
-import TableRadioRow2 from "TableRadioRow" /* 6895 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7859 */;
+import asyncRequire from "asyncRequire" /* 2125 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
+import FastImageDefault from "FastImage" /* 5921 */;
+import UploadDefault from "Upload" /* 6532 */;
+import UploadPlatform from "UploadPlatform" /* 6533 */;
+import NavigatorHeader from "NavigatorHeader" /* 6845 */;
+import TableRadioRow2 from "TableRadioRow" /* 6909 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 7873 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
-import BugReportStore from "BugReportStore" /* 10924 */;
+import BugReportStore from "BugReportStore" /* 10942 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import module_671 from "module_671" /* 671 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -309,7 +309,7 @@ class BugCreateScreen {
     const first8 = tmp23[0];
     const setFeature = tmp23[1];
     let tmp25 = screenshotUri;
-    obj = screenshotUri(1505);
+    obj = screenshotUri(1506);
     navigation = obj.useNavigation();
     num.useRef(null);
     const ref = num.useRef(0);
@@ -824,23 +824,23 @@ class BugCreateScreen {
     let tmp38 = closure_11;
     let tmp40 = first4;
     let tmp39 = callback;
-    let obj3 = { bottomOffset: screenshotUri(7402).TEXT_AREA_HEIGHT, children: tmp38(Stack, obj4) };
-    const KeyboardAwareScrollView = screenshotUri(1647).KeyboardAwareScrollView;
+    let obj3 = { bottomOffset: screenshotUri(7416).TEXT_AREA_HEIGHT, children: tmp38(Stack, obj4) };
+    const KeyboardAwareScrollView = screenshotUri(1648).KeyboardAwareScrollView;
     obj4 = { spacing: 24, style: tmp.container, children: items6 };
     let tmp40Result = null;
-    Stack = screenshotUri(5710).Stack;
+    Stack = screenshotUri(5724).Stack;
     if (tmp35) {
       let obj5 = { type: "critical", title: intl.string(tmp25(1113).t.cTVCIK), message: intl2.string(tmp25(1113).t.x18RUs), role: "status" };
-      const InlineNotice = tmp25(8042).InlineNotice;
+      const InlineNotice = tmp25(8056).InlineNotice;
       intl = tmp25(1113).intl;
       intl2 = tmp25(1113).intl;
       tmp40Result = tmp40(InlineNotice, obj5);
     }
     items6 = [tmp40Result, , , , , , , ];
     let obj6 = { spacing: 8, children: items7 };
-    const Stack2 = tmp25(5710).Stack;
+    const Stack2 = tmp25(5724).Stack;
     let obj7 = { variant: "body-sm/semibold", color: "text-subtle", children: intl3.string(tmp25(1113).t.tM969v) };
-    let Text = tmp25(5711).Text;
+    let Text = tmp25(5725).Text;
     intl3 = tmp25(1113).intl;
     items7 = [tmp40(Text, obj7), ];
     let obj8 = { children: items8 };
@@ -878,7 +878,7 @@ class BugCreateScreen {
         return closure_11(first2, obj2, uri.id);
       })
     };
-    const Card = tmp25(6805).Card;
+    const Card = tmp25(6819).Card;
     items8 = [tmp40(first3, obj9), ];
     let obj10 = {
       text: intl4.string(tmp25(1113).t.HVxmOD),
@@ -886,31 +886,31 @@ class BugCreateScreen {
         return obj(...arguments);
       }
     };
-    const Button = tmp25(5725).Button;
+    const Button = tmp25(5739).Button;
     intl4 = tmp25(1113).intl;
     items8[1] = tmp40(Button, obj10);
     items7[1] = tmp38(Card, obj8);
     items6[1] = tmp38(Stack2, obj6);
     let obj11 = { label: intl5.string(tmp25(1113).t.OZRgjw), placeholder: intl6.string(tmp25(1113).t["6mpW05"]), onChange: tmp4, clearable: true, autoCapitalize: "sentences" };
-    const TextInput = tmp25(6916).TextInput;
+    const TextInput = tmp25(6930).TextInput;
     intl5 = tmp25(1113).intl;
     intl6 = tmp25(1113).intl;
     items6[2] = tmp40(TextInput, obj11);
     if (stateFromStores) {
       let obj12 = { title: intl7.string(tmp25(1113).t["77VVd8"]), hasIcons: false, children: tmp40(TableRow, obj13) };
-      const TableRowGroup = tmp25(6894).TableRowGroup;
+      const TableRowGroup = tmp25(6908).TableRowGroup;
       intl7 = tmp25(1113).intl;
       obj13 = {
         disabled: null == first7,
         onPress() {
             obj = ActionSheetActionCreatorsDefault;
             const obj2 = { features: null != first7 ? first7.features : [], feature: first8, setFeature };
-            return obj.openLazy(asyncRequire(10965, dependencyMap.paths), "BugReporterFeatureActionSheet", obj2);
+            return obj.openLazy(asyncRequire(10983, dependencyMap.paths), "BugReporterFeatureActionSheet", obj2);
           },
         label: name,
         arrow: true
       };
-      TableRow = tmp25(6803).TableRow;
+      TableRow = tmp25(6817).TableRow;
       if (null != first8) {
         name = first8.name;
       } else {
@@ -944,21 +944,21 @@ class BugCreateScreen {
         return authStore(TableRadioRow, obj, value);
       })
     };
-    const TableRadioGroup = tmp25(6892).TableRadioGroup;
+    const TableRadioGroup = tmp25(6906).TableRadioGroup;
     intl9 = tmp25(1113).intl;
     if (num == null) {
       num = -1;
     }
-    const tmp25Result = tmp25(10927);
+    const tmp25Result = tmp25(10945);
     priorities = tmp25Result.getPriorities();
     items6[4] = tmp40(TableRadioGroup, obj14);
     const obj15 = { label: intl10.string(tmp25(1113).t["1SplH2"]), placeholder: intl11.string(tmp25(1113).t.CQmAZd), onChange: tmp7, autoCorrect: true, autoCapitalize: "sentences" };
-    const TextArea = tmp25(7401).TextArea;
+    const TextArea = tmp25(7415).TextArea;
     intl10 = tmp25(1113).intl;
     intl11 = tmp25(1113).intl;
     items6[5] = tmp40(TextArea, obj15);
     const obj16 = { label: intl12.string(tmp25(1113).t["7p5pqh"]), placeholder: intl13.string(tmp25(1113).t.HewMzo), onChange: tmp12, clearable: true };
-    const TextInput2 = tmp25(6916).TextInput;
+    const TextInput2 = tmp25(6930).TextInput;
     intl12 = tmp25(1113).intl;
     intl13 = tmp25(1113).intl;
     items6[6] = tmp40(TextInput2, obj16);
@@ -983,7 +983,7 @@ class BugCreateScreen {
         open("BUG_REPORT_HAS_BEEN_TURNED_OFF_TEXT", obj3);
       }
     };
-    Button2 = tmp25(5725).Button;
+    Button2 = tmp25(5739).Button;
     intl14 = tmp25(1113).intl;
     items6[7] = tmp40(first2, obj17);
     const children = [tmp40(KeyboardAwareScrollView, obj3), ];
@@ -1048,6 +1048,6 @@ export default function BugReportModal(screenshotUri) {
     intl = intl15.intl;
     return obj2;
   }, items);
-  return closure_10(screenshotUri(7315).Navigator, { screens, initialRouteName: "BUG_REPORT_CREATE" });
+  return closure_10(screenshotUri(7329).Navigator, { screens, initialRouteName: "BUG_REPORT_CREATE" });
 };
 export { BugCreateScreen };

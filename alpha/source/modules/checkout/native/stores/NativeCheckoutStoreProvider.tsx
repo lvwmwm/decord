@@ -1,10 +1,10 @@
-// Module ID: 10497
-// Function ID: 10498
+// Module ID: 10510
+// Function ID: 10511
 // Name: NativeCheckoutStoreProvider
-// Dependencies: [5, 32, 19, 17, 5975, 1071, 5937, 1082, 21, 5189, 6665, 10067, 572, 5985, 5988, 6648, 1271, 1244, 5720, 10243, 1258, 10498, 2]
+// Dependencies: [5, 32, 19, 17, 5989, 1071, 5951, 1082, 21, 5204, 6679, 10081, 572, 5999, 6002, 6662, 1271, 1244, 5734, 10256, 1258, 10511, 2]
 // Exports: default
 
-// Module 10497 (NativeCheckoutStoreProvider)
+// Module 10510 (NativeCheckoutStoreProvider)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,17 +12,17 @@ import Constants2 from "Constants" /* 1082 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import v1 from "v1" /* 1271 */;
-import PaymentConstants from "PaymentConstants" /* 5937 */;
-import PaymentFlowStartedTriggerPoint from "PaymentFlowStartedTriggerPoint" /* 10243 */;
-import OrderUtils from "OrderUtils" /* 10498 */;
+import PaymentConstants from "PaymentConstants" /* 5951 */;
+import PaymentFlowStartedTriggerPoint from "PaymentFlowStartedTriggerPoint" /* 10256 */;
+import OrderUtils from "OrderUtils" /* 10511 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import NativeCheckoutStore from "NativeCheckoutStore" /* 5975 */;
-import createStyles from "createStyles" /* 5189 */;
+import NativeCheckoutStore from "NativeCheckoutStore" /* 5989 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
-let c5, redux;
+let c4, c5, redux;
 
 let c9;
 let metroImportAll;
@@ -39,7 +39,7 @@ function NativeCheckoutStoreProvider(children) {
   ({ checkoutInitParameters: require, order } = children);
   ({ paymentGateway: dependencyMap, orderRequired: _asyncToGenerator, onOrderRetryCancellation: _slicedToArray, initialSubscriptionFacet: react, checkoutAnalyticsFields: View, analyticsInitialStep: closure_7 } = children);
   children = children.children;
-  const contextMetadata = order(6665)(() => {
+  const contextMetadata = order(6679)(() => {
     let id;
     if (order != null) {
       id = order.id;
@@ -54,7 +54,7 @@ function NativeCheckoutStoreProvider(children) {
     const obj4 = { loadId: id, startTime: Date.now() };
     return obj4;
   });
-  redux = order(6665)(() => {
+  redux = order(6679)(() => {
     const obj = { load_id: contextMetadata.loadId, payment_gateway };
     const merged = Object.assign(View);
     return obj;
@@ -63,7 +63,7 @@ function NativeCheckoutStoreProvider(children) {
     const obj = { order, checkoutInitParameters: require, contextMetadata, analyticsFields, paymentGateway, orderRequired: _asyncToGenerator, onOrderRetryCancellation: _slicedToArray, initialSubscriptionFacet: react };
     return metroImportDefault(obj);
   }), 1)[0];
-  const tmp2 = order(5720)(() => {
+  const tmp2 = order(5734)(() => {
     if (null != View) {
       let obj = PaymentFlowStartedTriggerPoint;
       const result = obj.trackPaymentFlowStartedAnalyticsAndCTP(analyticsFields);
@@ -160,7 +160,7 @@ export default function NativeCheckoutStoreProviderWrapper(isGift) {
   let callback2;
   const tmp2 = onOrderCreated;
   ({ checkoutAnalyticsFields, analyticsInitialStep } = isGift);
-  const tmp = isGift;
+  let tmp = isGift;
   const tmp3 = isGift(onOrderCreated[10])(orderRequired);
   let closure_7 = tmp3;
   const tmp4 = isGift(onOrderCreated[10])(initialExternalGatewayFacet);
@@ -199,29 +199,88 @@ export default function NativeCheckoutStoreProviderWrapper(isGift) {
     };
   }, []);
   const useCallback = obj.useCallback;
-  activeSubscription(function*(arg0) {
+  activeSubscription(function*(arg0, value) {
     let c0;
     let c1;
-    let c3;
-    let c4;
     let closure_1;
-    let country;
-    const obj5 = { orderLineItems, paymentGateway, isGift: tmp, subscriptionFacet: tmp, externalGatewayFacet, countryCode: country };
-    const createOrder = paymentGateway(onOrderCreated[13]).createOrder;
-    const tmp30 = paymentGateway(onOrderCreated[13]);
-    if (country != null) {
-      country = country.country;
+    if (c4 === 2) {
+      c4 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp3 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj2 = { value, done: true };
+        return obj2;
+      } else {
+        return { value: "JSON", done: null };
+      }
+    } else {
+      try {
+        let orderLineItems;
+        let tmp;
+        let closure_2;
+        c4 = 2;
+        if (0 === c3) {
+          if (arg0 === 1) {
+            c4 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 3;
+            const obj3 = { value, done: true };
+            return obj3;
+          } else {
+            orderLineItems = undefined;
+            tmp = undefined;
+            ({ orderLineItems: c0, subscriptionFacet: c1 } = paymentGateway);
+            closure_2 = undefined;
+            c3 = 1;
+            c4 = 1;
+            return { value: "formatToPlainString", done: null };
+          }
+        } else if (1 === c3) {
+          if (arg0 === 1) {
+            c4 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 3;
+            const obj4 = { value, done: true };
+            return obj4;
+          } else {
+            let country;
+            const obj5 = { orderLineItems, paymentGateway, isGift: tmp, subscriptionFacet: tmp, externalGatewayFacet, countryCode: country };
+            const createOrder = paymentGateway(onOrderCreated[13]).createOrder;
+            const tmp30 = paymentGateway(onOrderCreated[13]);
+            if (country != null) {
+              country = country.country;
+            }
+            c3 = 2;
+            c4 = 1;
+            const obj6 = { value: createOrder(obj5), done: false };
+            return obj6;
+          }
+        } else if (arg0 === 1) {
+          c4 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c4 = 3;
+          const obj = { value, done: true };
+          return obj;
+        } else {
+          closure_2 = value;
+          closure_1_9(closure_2);
+          if (null != closure_2) {
+            closure_2(closure_2);
+          }
+          closure_1_10(false);
+          c4 = 3;
+          return { value: "JSON", done: null };
+        }
+      } catch (tmp22) {
+        c4 = 3;
+        throw tmp22;
+      }
     }
-    let closure_2 = yield createOrder(obj5);
-    closure_1_9(closure_2);
-    if (null != closure_2) {
-      closure_2(closure_2);
-    }
-    closure_1_10(false);
-    yield "JSON";
-    closure_2 = tmp4;
-    ({ orderLineItems: c0, subscriptionFacet: c1 } = paymentGateway);
-    return "formatToPlainString";
   });
   let items = [paymentGateway, onOrderCreated, isGift, mobileStoreFront, tmp4];
   callback = useCallback(function() {
@@ -345,6 +404,7 @@ export default function NativeCheckoutStoreProviderWrapper(isGift) {
   if (first) {
     let tmp21 = null;
     if (!flag) {
+      const tmp22 = mobileStoreFront;
       let obj2 = { style: tmp5.loadingSpinnerContainer, children: mobileStoreFront(paymentGateway(tmp2[15]).ActivityIndicator, { animating: true, size: "large" }) };
       tmp21 = mobileStoreFront(initialSubscriptionFacet, obj2);
     }

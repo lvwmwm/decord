@@ -1,16 +1,16 @@
-// Module ID: 8214
-// Function ID: 8215
+// Module ID: 8230
+// Function ID: 8231
 // Name: ChannelSettingsActionCreators
-// Dependencies: [5, 8215, 5038, 1071, 572, 5366, 8216, 1287, 7975, 2]
+// Dependencies: [5, 8231, 5053, 1071, 572, 5380, 8232, 1287, 7989, 2]
 // Exports: deleteChannel, init, open, removeLinkedLobby, saveChannel, selectPermissionOverwrite, setSection, updateChannel, updateVoiceChannelStatus
 
-// Module 8214 (ChannelSettingsActionCreators)
+// Module 8230 (ChannelSettingsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import RootNavigationRef from "RootNavigationRef" /* 5366 */;
+import RootNavigationRef from "RootNavigationRef" /* 5380 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelSettingsStore from "ChannelSettingsStore" /* 8215 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
+import ChannelSettingsStore from "ChannelSettingsStore" /* 8231 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -184,7 +184,7 @@ let obj = function _saveChannel() {
               channel = undefined;
               topic = 1;
               bitrate = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === topic) {
             if (arg0 === 1) {

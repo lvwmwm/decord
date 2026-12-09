@@ -1,12 +1,12 @@
-// Module ID: 8549
-// Function ID: 8550
-// Dependencies: [2183, 2179, 5979, 2]
+// Module ID: 8564
+// Function ID: 8565
+// Dependencies: [2184, 2180, 5993, 2]
 // Exports: getPriceString
 
-// Module 8549
-import PremiumUtils from "PremiumUtils" /* 2179 */;
-import PriceUtils from "PriceUtils" /* 5979 */;
-import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2183 */;
+// Module 8564
+import PremiumUtils from "PremiumUtils" /* 2180 */;
+import PriceUtils from "PriceUtils" /* 5993 */;
+import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2184 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/premium_group/PremiumGroupUtils.shared.tsx");
@@ -31,7 +31,7 @@ export function getPriceString(hasAnyPremiumGroup, arg1) {
           const tmp2 = require;
           if (tmp) {
             ({ interval, intervalCount } = value);
-            const tmp2Result = tmp2(5979);
+            const tmp2Result = tmp2(5993);
             return tmp2Result.formatRate(formatPriceResult, interval, intervalCount);
           } else {
             return formatPriceResult;

@@ -1,13 +1,13 @@
-// Module ID: 14524
-// Function ID: 14525
+// Module ID: 14549
+// Function ID: 14550
 // Name: useConjureHomeOwnProjects
-// Dependencies: [7753, 5373, 504, 14525, 7754, 14526, 2]
+// Dependencies: [7767, 5387, 504, 14550, 7768, 14551, 2]
 // Exports: default, useConjureProjectsByActivity
 
-// Module 14524 (useConjureHomeOwnProjects)
-import conjureHomeProjectOrder from "conjureHomeProjectOrder" /* 14525 */;
-import ConjureChatStore from "ConjureChatStore" /* 7753 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5373 */;
+// Module 14549 (useConjureHomeOwnProjects)
+import conjureHomeProjectOrder from "conjureHomeProjectOrder" /* 14550 */;
+import ConjureChatStore from "ConjureChatStore" /* 7767 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -17,14 +17,14 @@ const result = size.fileFinishedImporting("modules/conjure/home/useConjureHomeOw
 
 export default function useConjureHomeOwnProjects() {
   let ownedProjects;
-  const f107542 = () => ownedProjects.getOwnedProjects();
-  let obj = f107542(504);
+  const f107839 = () => ownedProjects.getOwnedProjects();
+  let obj = f107839(504);
   const items = [ConjureProjectStore, ConjureChatStore];
   return obj.useStateFromStoresArray(items, () => {
     let messages;
     let tmp = conjureHomeProjectOrder;
     const sortConjureProjectsByActivity = tmp.sortConjureProjectsByActivity;
-    const arr = f107542();
+    const arr = f107839();
     return sortConjureProjectsByActivity(arr.map((id) => {
       let conjureTurnStartedAtResult;
       let obj2;
@@ -54,7 +54,7 @@ export function useConjureProjectsByActivity(getListedConjureProjects, items) {
     let messages;
     let tmp = conjureHomeProjectOrder;
     const sortConjureProjectsByActivity = tmp.sortConjureProjectsByActivity;
-    const arr = f107542();
+    const arr = f107839();
     return sortConjureProjectsByActivity(arr.map((id) => {
       let conjureTurnStartedAtResult;
       let obj2;

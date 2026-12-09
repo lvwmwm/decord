@@ -1,14 +1,14 @@
-// Module ID: 17430
-// Function ID: 17431
+// Module ID: 17452
+// Function ID: 17453
 // Name: EmojiDisguisedFaceIcon
-// Dependencies: [19, 21, 575, 5906, 17431, 2]
+// Dependencies: [19, 21, 575, 5920, 17453, 2]
 // Exports: EmojiDisguisedFaceIcon
 
-// Module 17430 (EmojiDisguisedFaceIcon)
+// Module 17452 (EmojiDisguisedFaceIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5906 */;
-import AssetRegistry from "AssetRegistry" /* 17431 */;
+import BaseIconImage2 from "BaseIconImage" /* 5920 */;
+import AssetRegistry from "AssetRegistry" /* 17453 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

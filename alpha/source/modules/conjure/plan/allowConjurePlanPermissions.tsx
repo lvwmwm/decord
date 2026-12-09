@@ -1,16 +1,16 @@
-// Module ID: 19261
-// Function ID: 19262
+// Module ID: 19313
+// Function ID: 19314
 // Name: allowConjurePlanPermissions
-// Dependencies: [5, 5060, 5373, 1071, 4, 7802, 1083, 19240, 7790, 7760, 2]
+// Dependencies: [5, 5075, 5387, 1071, 4, 7776, 1083, 19292, 7807, 7774, 2]
 // Exports: default
 
-// Module 19261 (allowConjurePlanPermissions)
+// Module 19313 (allowConjurePlanPermissions)
 import logger_Logger from "logger/Logger" /* 4 */;
 import Constants from "Constants" /* 1071 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7760 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7774 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5373 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
 import size from "module_2" /* 2 */;
 
 let c6, c7, project;
@@ -70,7 +70,7 @@ let obj = function _allowConjurePlanPermissions() {
                 if (null != result) {
                   addResult = acc;
                   const obj2 = closure_2_1(closure_2_2[6]);
-                  if (!obj2.hasAny(closure_2_6, result)) {
+                  if (!obj2.equals(result, constants.ADMINISTRATOR)) {
                     addResult = acc;
                     const tmp4Result = closure_2_1(closure_2_2[6]);
                     if (!tmp4Result.hasAny(closure_0, result)) {
@@ -171,7 +171,7 @@ let obj = function _allowConjurePlanPermissions() {
   });
   return obj(...arguments);
 };
-const ElevatedPermissions = Constants.ElevatedPermissions;
+const Permissions = Constants.Permissions;
 const logger = new logger_Logger.Logger("allowConjurePlanPermissions");
 let result = size.fileFinishedImporting("modules/conjure/plan/allowConjurePlanPermissions.tsx");
 

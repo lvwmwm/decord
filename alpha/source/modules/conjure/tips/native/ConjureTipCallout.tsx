@@ -1,21 +1,21 @@
-// Module ID: 19138
-// Function ID: 19139
+// Module ID: 19190
+// Function ID: 19191
 // Name: ConjureTipCallout
-// Dependencies: [19, 17, 21, 575, 5189, 19133, 18966, 8045, 6887, 1113, 5711, 2]
+// Dependencies: [19, 17, 21, 575, 5204, 19185, 19017, 8059, 6901, 1113, 5725, 2]
 // Exports: ConjureTipActions, ConjureTipBody, ConjureTipTitle, default
 
-// Module 19138 (ConjureTipCallout)
+// Module 19190 (ConjureTipCallout)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import XSmallIcon from "XSmallIcon" /* 6887 */;
-import IconButton2 from "IconButton" /* 8045 */;
-import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 18966 */;
-import ConjureTipGutterRowDefault from "ConjureTipGutterRow" /* 19133 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import XSmallIcon from "XSmallIcon" /* 6901 */;
+import IconButton2 from "IconButton" /* 8059 */;
+import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 19017 */;
+import ConjureTipGutterRowDefault from "ConjureTipGutterRow" /* 19185 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

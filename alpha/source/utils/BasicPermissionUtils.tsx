@@ -1,9 +1,9 @@
-// Module ID: 5130
-// Function ID: 5131
+// Module ID: 5145
+// Function ID: 5146
 // Name: BasicPermissionUtils
 // Dependencies: [1083, 2]
 
-// Module 5130 (BasicPermissionUtils)
+// Module 5145 (BasicPermissionUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;
 

@@ -1,13 +1,13 @@
-// Module ID: 5196
-// Function ID: 5197
+// Module ID: 5211
+// Function ID: 5212
 // Name: shared
-// Dependencies: [2, 5197, 5210, 5211, 5212]
+// Dependencies: [2, 5212, 5225, 5226, 5227]
 
-// Module 5196 (shared)
-import design_shared from "design/shared" /* 5197 */;
-import StickerTypes from "StickerTypes" /* 5210 */;
-import themes from "themes" /* 5211 */;
-import shared_Colors from "shared/Colors" /* 5212 */;
+// Module 5211 (shared)
+import design_shared from "design/shared" /* 5212 */;
+import StickerTypes from "StickerTypes" /* 5225 */;
+import themes from "themes" /* 5226 */;
+import shared_Colors from "shared/Colors" /* 5227 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/shared.tsx");

@@ -1,12 +1,12 @@
-// Module ID: 15052
-// Function ID: 15053
+// Module ID: 15078
+// Function ID: 15079
 // Name: GuildProductLinkActionCreators
-// Dependencies: [5619, 1113, 2]
+// Dependencies: [5633, 1113, 2]
 // Exports: openGuildProductLink
 
-// Module 15052 (GuildProductLinkActionCreators)
+// Module 15078 (GuildProductLinkActionCreators)
 import intl3 from "intl" /* 1113 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5619 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5633 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_products/GuildProductLinkActionCreators.native.tsx");

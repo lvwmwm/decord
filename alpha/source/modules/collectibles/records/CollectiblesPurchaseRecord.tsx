@@ -1,15 +1,15 @@
-// Module ID: 8316
-// Function ID: 8317
+// Module ID: 8332
+// Function ID: 8333
 // Name: CollectiblesPurchaseRecord
-// Dependencies: [8292, 8293, 8291, 1073, 1071, 2175, 2]
+// Dependencies: [8308, 8309, 8307, 1073, 1071, 2176, 2]
 
-// Module 8316 (CollectiblesPurchaseRecord)
+// Module 8332 (CollectiblesPurchaseRecord)
 import Constants from "Constants" /* 1071 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
-import getPricesFromServerDefault from "getPricesFromServer" /* 2175 */;
-import CollectiblesProductRecord from "CollectiblesProductRecord" /* 8291 */;
-import CollectiblesItemRecord from "CollectiblesItemRecord" /* 8293 */;
-import CollectiblesBundledProductRecord from "CollectiblesBundledProductRecord" /* 8292 */;
+import getPricesFromServerDefault from "getPricesFromServer" /* 2176 */;
+import CollectiblesProductRecord from "CollectiblesProductRecord" /* 8307 */;
+import CollectiblesItemRecord from "CollectiblesItemRecord" /* 8309 */;
+import CollectiblesBundledProductRecord from "CollectiblesBundledProductRecord" /* 8308 */;
 import size from "module_2" /* 2 */;
 
 let sku_id;

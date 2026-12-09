@@ -1,31 +1,31 @@
-// Module ID: 15263
-// Function ID: 15264
+// Module ID: 15288
+// Function ID: 15289
 // Name: ShareScreen
-// Dependencies: [5, 32, 19, 17, 13322, 15264, 5042, 5038, 5121, 1389, 1071, 8959, 8960, 21, 5189, 575, 1113, 504, 15265, 15266, 8961, 15267, 15268, 1258, 8983, 5751, 1381, 8947, 9921, 14669, 2124, 5633, 15269, 15270, 6838, 9020, 6812, 15271, 1188, 1630, 13779, 7355, 15274, 2]
+// Dependencies: [5, 32, 19, 17, 13346, 15289, 5057, 5053, 5136, 1389, 1071, 8975, 8976, 21, 5204, 575, 1113, 504, 15290, 15291, 8977, 15292, 15293, 1258, 8999, 5765, 1381, 8963, 9937, 14694, 2125, 5647, 15294, 15295, 6852, 9036, 6826, 15296, 1188, 1631, 13803, 7369, 15299, 2]
 // Exports: default
 
-// Module 15263 (ShareScreen)
+// Module 15288 (ShareScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import Pressables from "Pressables" /* 6812 */;
-import ForwardConstants from "ForwardConstants" /* 8959 */;
-import UserRowConstants from "UserRowConstants" /* 8960 */;
-import ShareAttachmentsDefault from "ShareAttachments" /* 15269 */;
-import ShareEmbedDefault from "ShareEmbed" /* 15270 */;
+import Pressables from "Pressables" /* 6826 */;
+import ForwardConstants from "ForwardConstants" /* 8975 */;
+import UserRowConstants from "UserRowConstants" /* 8976 */;
+import ShareAttachmentsDefault from "ShareAttachments" /* 15294 */;
+import ShareEmbedDefault from "ShareEmbed" /* 15295 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import MultiAccountStore from "MultiAccountStore" /* 13322 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15264 */;
-import ChannelRecord from "ChannelRecord" /* 5042 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import PermissionStore from "PermissionStore" /* 5121 */;
+import MultiAccountStore from "MultiAccountStore" /* 13346 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15289 */;
+import ChannelRecord from "ChannelRecord" /* 5057 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import PermissionStore from "PermissionStore" /* 5136 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let attachment_mimetypes, c4, channelId, closure_0, closure_1, closure_4, destination;
@@ -328,7 +328,7 @@ export default function ShareScreen(appEntryKey) {
                                         tmp = undefined;
                                         c5 = 1;
                                         c6 = 1;
-                                        return { value: "formatToPlainString", done: true };
+                                        return { value: "formatToPlainString", done: null };
                                       }
                                     } else if (1 === c5) {
                                       if (arg0 === 1) {

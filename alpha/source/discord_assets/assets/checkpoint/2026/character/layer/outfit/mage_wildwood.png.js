@@ -1,8 +1,8 @@
-// Module ID: 6343
-// Function ID: 6344
+// Module ID: 6357
+// Function ID: 6358
 // Dependencies: [2]
 
-// Module 6343
+// Module 6357
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/outfit/mage_wildwood.png.js");

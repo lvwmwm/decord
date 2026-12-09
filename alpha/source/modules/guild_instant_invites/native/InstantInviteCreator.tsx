@@ -1,17 +1,17 @@
-// Module ID: 10656
-// Function ID: 10657
+// Module ID: 10669
+// Function ID: 10670
 // Name: InstantInviteCreator
-// Dependencies: [19, 17, 21, 5189, 5710, 575, 1188, 10657, 2]
+// Dependencies: [19, 17, 21, 5204, 5724, 575, 1188, 10670, 2]
 
-// Module 10656 (InstantInviteCreator)
+// Module 10669 (InstantInviteCreator)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import Stack_Stack from "Stack/Stack" /* 5710 */;
-import DetailedGuildIdentityUserRow from "DetailedGuildIdentityUserRow" /* 10657 */;
+import Stack_Stack from "Stack/Stack" /* 5724 */;
+import DetailedGuildIdentityUserRow from "DetailedGuildIdentityUserRow" /* 10670 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

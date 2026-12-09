@@ -1,18 +1,18 @@
-// Module ID: 14187
-// Function ID: 14188
+// Module ID: 14211
+// Function ID: 14212
 // Name: VideoSpinnerTimer
-// Dependencies: [502, 5038, 5536, 5399, 5395, 1071, 3, 5405, 1258, 2]
+// Dependencies: [502, 5053, 5550, 5413, 5409, 1071, 3, 5419, 1258, 2]
 
-// Module 14187 (VideoSpinnerTimer)
+// Module 14211 (VideoSpinnerTimer)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import TimeUtils from "TimeUtils" /* 5405 */;
+import TimeUtils from "TimeUtils" /* 5419 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import NetworkStore from "NetworkStore" /* 5536 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5399 */;
-import VoiceStateStore from "VoiceStateStore" /* 5395 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import NetworkStore from "NetworkStore" /* 5550 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5413 */;
+import VoiceStateStore from "VoiceStateStore" /* 5409 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

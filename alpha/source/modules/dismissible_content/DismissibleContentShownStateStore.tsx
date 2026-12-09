@@ -1,21 +1,21 @@
-// Module ID: 5029
-// Function ID: 5030
+// Module ID: 5044
+// Function ID: 5045
 // Name: DismissibleContentShownStateStore
-// Dependencies: [5, 5030, 5031, 5024, 1071, 559, 1260, 5025, 1287, 5032, 1265, 5033, 504, 5034, 572, 2]
+// Dependencies: [5, 5045, 5046, 5039, 1071, 559, 1260, 5040, 1287, 5047, 1265, 5048, 504, 5049, 572, 2]
 // Exports: addCandidateContent, default, getCurrentFatigableWinner, getCurrentlyShownCounts, getLastShownDismissibleContent, isAnyContentShown, isContentShown, isPostConnectionOpen, isStateInCooldown, removeCandidateContent, reset, resetFatigueCooldown, useIsAnyContentShown, useIsContentShown
 
-// Module 5029 (DismissibleContentShownStateStore)
+// Module 5044 (DismissibleContentShownStateStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import react_native from "react-native" /* 1265 */;
-import DismissibleContentFatigueConfig from "DismissibleContentFatigueConfig" /* 5025 */;
-import Timers from "Timers" /* 5032 */;
-import isActionRequiredDefault from "isActionRequired" /* 5034 */;
+import DismissibleContentFatigueConfig from "DismissibleContentFatigueConfig" /* 5040 */;
+import Timers from "Timers" /* 5047 */;
+import isActionRequiredDefault from "isActionRequired" /* 5049 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import LoginRequiredActionStore from "LoginRequiredActionStore" /* 5030 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 5031 */;
-import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5024 */;
+import LoginRequiredActionStore from "LoginRequiredActionStore" /* 5045 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 5046 */;
+import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5039 */;
 import Constants from "Constants" /* 1071 */;
 import module_1260 from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
@@ -25,14 +25,14 @@ let body, closure_3, closure_4, context, dependencyMap;
 
 let metroImportAll;
 let metroImportDefault;
-const f88756 = (item) => {
+const f89046 = (item) => {
   content = undefined;
   if (content != null) {
     content = content.content;
   }
   return item !== content;
 };
-const f88758 = () => {
+const f89048 = () => {
   state.setState(() => {
     obj = { candidates: new Map(), shownFatigableCandidate: null, prevFatigableCandidate: null, recentlyShown: [], currentlyShown: new Set(), currentlyShownGroup: new Set(), lastWinnerTime: 0, postConnectionOpen: true };
     new Map();
@@ -261,7 +261,7 @@ function withUpdateWinner(candidates, arg1) {
           const items1 = [];
           HermesBuiltin.arraySpread(items1, candidates3.keys(), 0);
           const shownFatigableCandidate = candidates.shownFatigableCandidate;
-          const found = items1.filter(f88756);
+          const found = items1.filter(f89046);
           const tmp9 = withContent;
           if (null != shownFatigableCandidate) {
             if (null != shownFatigableCandidate.content) {
@@ -580,7 +580,7 @@ let _require = _asyncToGenerator(async (arg0, value) => {
                 const items = [];
                 HermesBuiltin.arraySpread(items, candidates.keys(), 0);
                 const shownFatigableCandidate = obj.shownFatigableCandidate;
-                let found = items.filter(f88756);
+                let found = items.filter(f89046);
                 const tmp11 = closure_2_14;
                 if (null != shownFatigableCandidate) {
                   if (null != shownFatigableCandidate.content) {
@@ -641,7 +641,7 @@ DismissibleContentShownStateStore.displayName = "DismissibleContentShownStateSto
 obj = {
   CONNECTION_OPEN() {
     obj = react_native;
-    obj.batchUpdates(f88758);
+    obj.batchUpdates(f89048);
     closure_10 = {};
     c11 = null;
     closure_9.succeed();
@@ -650,7 +650,7 @@ obj = {
   LOGOUT() {
     let state;
     obj = react_native;
-    obj.batchUpdates(f88758);
+    obj.batchUpdates(f89048);
     closure_10 = {};
     c11 = null;
     closure_9.succeed();
@@ -886,7 +886,7 @@ export function getCurrentlyShownCounts() {
 }
 export function reset() {
   obj = react_native;
-  obj.batchUpdates(f88758);
+  obj.batchUpdates(f89048);
   closure_10 = {};
   c11 = null;
   closure_9.succeed();

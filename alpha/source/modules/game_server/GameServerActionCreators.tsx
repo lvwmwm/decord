@@ -1,22 +1,22 @@
-// Module ID: 13408
-// Function ID: 13409
+// Module ID: 13432
+// Function ID: 13433
 // Name: GameServerActionCreators
-// Dependencies: [2195, 1389, 13409, 8465, 1071, 572, 13410, 5941, 1287, 13412, 8462, 1258, 13413, 13411, 2]
+// Dependencies: [2196, 1389, 13433, 8480, 1071, 572, 13434, 5955, 1287, 13436, 8477, 1258, 13437, 13435, 2]
 // Exports: acceptGameServerToS, disableGameServerForGuild, enableGameServerForGuild, fetchGameServerCatalog, fetchGameServerGlobalCatalog, fetchGameServerInstances, fetchGameServerInstructions, fetchGameServerRegions, fetchMyGameServerRegions, fetchMyGameServers, optimisticallyMarkGameServerResizing, resetGameServerRegionState, updateGameServerForGuild, updateGameServerRegionPingState, updateMyGameServerName, wakeGameServer, wakeMyGameServer
 
-// Module 13408 (GameServerActionCreators)
+// Module 13432 (GameServerActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import StoreUtils from "StoreUtils" /* 5941 */;
-import gameServerResponseToInstanceDefault from "gameServerResponseToInstance" /* 8462 */;
-import GameServerConstants from "GameServerConstants" /* 8465 */;
-import GameServerMocks from "GameServerMocks" /* 13410 */;
-import GameServerStatus from "GameServerStatus" /* 13411 */;
-import regionResponseToRegionDefault from "regionResponseToRegion" /* 13413 */;
-import LocaleStore from "LocaleStore" /* 2195 */;
+import StoreUtils from "StoreUtils" /* 5955 */;
+import gameServerResponseToInstanceDefault from "gameServerResponseToInstance" /* 8477 */;
+import GameServerConstants from "GameServerConstants" /* 8480 */;
+import GameServerMocks from "GameServerMocks" /* 13434 */;
+import GameServerStatus from "GameServerStatus" /* 13435 */;
+import regionResponseToRegionDefault from "regionResponseToRegion" /* 13437 */;
+import LocaleStore from "LocaleStore" /* 2196 */;
 import UserStore from "UserStore" /* 1389 */;
-import OwnedGameServersStore from "OwnedGameServersStore" /* 13409 */;
+import OwnedGameServersStore from "OwnedGameServersStore" /* 13433 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -25,7 +25,7 @@ let _require;
 
 let metroImportAll;
 let metroImportDefault;
-const f105408 = (body) => {
+const f105704 = (body) => {
   body = body.body;
   let game_servers = body.game_servers;
   const dispatch = closure_1_1(closure_1_2[5]).dispatch;
@@ -288,7 +288,7 @@ export function fetchMyGameServers() {
   const HTTP = HTTPUtils.HTTP;
   const obj = { url: metroImportAll.GAME_SERVERS_ME, rejectWithError: true, oldFormErrors: true, retries: 3 };
   const value = HTTP.get(obj);
-  return value.then(f105408);
+  return value.then(f105704);
 }
 export function optimisticallyMarkGameServerResizing(arg0) {
   let obj2;
@@ -330,7 +330,7 @@ export function updateMyGameServerName(arg0, name) {
       const HTTP = closure_0(dependencyMap[8]).HTTP;
       const obj = { url: constants.GAME_SERVERS_ME, rejectWithError: true, oldFormErrors: true, retries: 3 };
       const value = HTTP.get(obj);
-      const nextPromise = value.then(f105408);
+      const nextPromise = value.then(f105704);
       nextPromise.catch(() => {
 
       });
@@ -339,7 +339,7 @@ export function updateMyGameServerName(arg0, name) {
       const HTTP = closure_0(dependencyMap[8]).HTTP;
       const obj = { url: constants.GAME_SERVERS_ME, rejectWithError: true, oldFormErrors: true, retries: 3 };
       const value = HTTP.get(obj);
-      const nextPromise = value.then(f105408);
+      const nextPromise = value.then(f105704);
       nextPromise.catch(() => {
 
       });
@@ -385,7 +385,7 @@ export function wakeMyGameServer(arg0) {
     const HTTP = closure_0(dependencyMap[8]).HTTP;
     let obj = { url: constants.GAME_SERVERS_ME, rejectWithError: true, oldFormErrors: true, retries: 3 };
     const value = HTTP.get(obj);
-    const nextPromise = value.then(f105408);
+    const nextPromise = value.then(f105704);
     nextPromise.catch(() => {
 
     });

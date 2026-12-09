@@ -1,27 +1,27 @@
-// Module ID: 12321
-// Function ID: 12322
+// Module ID: 12357
+// Function ID: 12358
 // Name: MentionableSelectOptionParts
-// Dependencies: [19, 17, 5095, 5572, 1389, 1071, 21, 5189, 575, 6130, 1188, 7646, 7663, 9167, 9232, 5711, 12322, 1113, 2]
+// Dependencies: [19, 17, 5110, 5586, 1389, 1071, 21, 5204, 575, 6144, 1188, 7660, 7677, 9183, 9248, 5725, 12358, 1113, 2]
 // Exports: mentionableOptionAccessibilityLabel, renderMentionableOptionDescription, renderMentionableOptionIcon, renderMentionableOptionSuffix
 
-// Module 12321 (MentionableSelectOptionParts)
+// Module 12357 (MentionableSelectOptionParts)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import InteractionComponentTypes from "InteractionComponentTypes" /* 6130 */;
-import RoleIconUtils from "RoleIconUtils" /* 7646 */;
-import RoleIconDefault from "RoleIcon" /* 7663 */;
-import DiscordTagDefault from "DiscordTag" /* 9232 */;
-import UserIcon from "UserIcon" /* 12322 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import InteractionComponentTypes from "InteractionComponentTypes" /* 6144 */;
+import RoleIconUtils from "RoleIconUtils" /* 7660 */;
+import RoleIconDefault from "RoleIcon" /* 7677 */;
+import DiscordTagDefault from "DiscordTag" /* 9248 */;
+import UserIcon from "UserIcon" /* 12358 */;
 import react from "react" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5095 */;
-import PresenceStore from "PresenceStore" /* 5572 */;
+import GuildRoleStore from "GuildRoleStore" /* 5110 */;
+import PresenceStore from "PresenceStore" /* 5586 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let Fonts;
@@ -89,7 +89,7 @@ export function renderMentionableOptionIcon(type, guild, guildId) {
           }
         }
         let colorString;
-        const ShieldUserIcon = tmp(9167).ShieldUserIcon;
+        const ShieldUserIcon = tmp(9183).ShieldUserIcon;
         const tmp8 = metroImportAll;
         if (role != null) {
           colorString = role.colorString;

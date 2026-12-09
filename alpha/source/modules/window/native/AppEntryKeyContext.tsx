@@ -1,10 +1,10 @@
-// Module ID: 1502
-// Function ID: 1503
+// Module ID: 1503
+// Function ID: 1504
 // Name: AppEntryKeyContext
 // Dependencies: [19, 3, 2]
 // Exports: useAppEntryKey
 
-// Module 1502 (AppEntryKeyContext)
+// Module 1503 (AppEntryKeyContext)
 import LoggerDefault from "Logger" /* 3 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

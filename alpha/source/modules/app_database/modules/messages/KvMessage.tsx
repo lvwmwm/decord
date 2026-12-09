@@ -1,12 +1,12 @@
-// Module ID: 9703
-// Function ID: 9704
+// Module ID: 9719
+// Function ID: 9720
 // Name: KvMessage
-// Dependencies: [32, 5101, 1389, 1071, 2]
+// Dependencies: [32, 5116, 1389, 1071, 2]
 
-// Module 9703 (KvMessage)
+// Module 9719 (KvMessage)
 import Constants from "Constants" /* 1071 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import GuildMemberStore from "GuildMemberStore" /* 5101 */;
+import GuildMemberStore from "GuildMemberStore" /* 5116 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

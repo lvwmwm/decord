@@ -1,21 +1,21 @@
-// Module ID: 19974
-// Function ID: 19975
+// Module ID: 20035
+// Function ID: 20036
 // Name: UserVideoFailed
-// Dependencies: [17, 1071, 21, 5189, 575, 5597, 5711, 1113, 5725, 14189, 5422, 5551, 2]
+// Dependencies: [17, 1071, 21, 5204, 575, 5611, 5725, 1113, 5739, 14213, 5436, 5565, 2]
 // Exports: default
 
-// Module 19974 (UserVideoFailed)
+// Module 20035 (UserVideoFailed)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5422 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5551 */;
-import AVError from "AVError" /* 5597 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import VideoStreamReadyActionCreators from "VideoStreamReadyActionCreators" /* 14189 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5436 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5565 */;
+import AVError from "AVError" /* 5611 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import VideoStreamReadyActionCreators from "VideoStreamReadyActionCreators" /* 14213 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -76,7 +76,7 @@ export default function UserVideoFailed(arg0) {
           }, 1000);
         }
     };
-    const Button = tmp3(5725).Button;
+    const Button = tmp3(5739).Button;
     intl3 = tmp3(1113).intl;
     tmp8Result = tmp8(Button, obj6);
   }

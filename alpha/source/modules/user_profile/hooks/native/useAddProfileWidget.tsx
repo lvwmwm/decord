@@ -1,21 +1,21 @@
-// Module ID: 15803
-// Function ID: 15804
+// Module ID: 15830
+// Function ID: 15831
 // Name: useAddProfileWidget
-// Dependencies: [19, 502, 8722, 1071, 10379, 14894, 5902, 1113, 14896, 8837, 5620, 5365, 2]
+// Dependencies: [19, 502, 8738, 1071, 10392, 14919, 5916, 1113, 14921, 8853, 5634, 5379, 2]
 // Exports: default
 
-// Module 15803 (useAddProfileWidget)
+// Module 15830 (useAddProfileWidget)
 import Constants2 from "Constants" /* 1071 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5365 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5902 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8837 */;
-import useOpenProfileSettingsDefault from "useOpenProfileSettings" /* 10379 */;
-import WidgetUtils from "WidgetUtils" /* 14894 */;
-import UserWidgetLimits from "UserWidgetLimits" /* 14896 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5379 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5916 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8853 */;
+import useOpenProfileSettingsDefault from "useOpenProfileSettings" /* 10392 */;
+import WidgetUtils from "WidgetUtils" /* 14919 */;
+import UserWidgetLimits from "UserWidgetLimits" /* 14921 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import Constants from "Constants" /* 8722 */;
+import Constants from "Constants" /* 8738 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

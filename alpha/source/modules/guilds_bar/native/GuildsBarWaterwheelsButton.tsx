@@ -1,26 +1,26 @@
-// Module ID: 18593
-// Function ID: 18594
+// Module ID: 18618
+// Function ID: 18619
 // Name: GuildsBarWaterwheelsButton
-// Dependencies: [19, 17, 5222, 1071, 21, 5189, 18550, 5711, 1113, 2684, 18487, 5702, 575, 18538, 504, 18586, 17664, 2]
+// Dependencies: [19, 17, 5236, 1071, 21, 5204, 18575, 5725, 1113, 2685, 18512, 5716, 575, 18563, 504, 18611, 17686, 2]
 
-// Module 18593 (GuildsBarWaterwheelsButton)
+// Module 18618 (GuildsBarWaterwheelsButton)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
-import _modDef2684 from "module_2684" /* 2684 */;
-import useToken from "useToken" /* 5702 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import CompassIcon2 from "CompassIcon" /* 17664 */;
-import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18487 */;
-import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18538 */;
-import HomeDrawerShared from "HomeDrawerShared" /* 18550 */;
-import GuildsBarSeparatorDefault from "GuildsBarSeparator" /* 18586 */;
+import _modDef2685 from "module_2685" /* 2685 */;
+import useToken from "useToken" /* 5716 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import CompassIcon2 from "CompassIcon" /* 17686 */;
+import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18512 */;
+import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18563 */;
+import HomeDrawerShared from "HomeDrawerShared" /* 18575 */;
+import GuildsBarSeparatorDefault from "GuildsBarSeparator" /* 18611 */;
 import react from "react" /* 19 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5222 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5236 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 const GuildsBarAnimatedItemWrapperDefault = GuildsBarAnimatedItemWrapper;
@@ -33,7 +33,7 @@ function GuildsBarWaterwheelsExpandedChildren() {
   let obj2;
   const obj = { title: metroImportDefault(Text, obj2), subtitle: null };
   const HomeDrawerSharedItem = HomeDrawerShared.HomeDrawerSharedItem;
-  obj2 = { variant: "body-md/medium", color: "text-default", children: intl.string(_modDef2684.zFl2A4) };
+  obj2 = { variant: "body-md/medium", color: "text-default", children: intl.string(_modDef2685.zFl2A4) };
   Text = Text_Text.Text;
   intl = intl2.intl;
   return metroImportDefault(HomeDrawerSharedItem, obj);
@@ -66,7 +66,7 @@ const memoResult = react.memo(function GuildsBarWaterwheelsButton() {
   const obj4 = { style: tmp.stretch, children: items1 };
   const memo = react.useMemo(() => ({ onPress }), []);
   items1 = [metroImportDefault(GuildsBarSeparatorDefault, {}), ];
-  const obj5 = { selected: stateFromStores, circle: false, unread: false, styles: guildsBarAnimatedWrapperStyles, overState: "y", config: memo, label: intl.string(_modDef2684.zFl2A4), expandedChildren: metroImportDefault(GuildsBarWaterwheelsExpandedChildren, {}), children: metroImportDefault(CompassIcon, obj6) };
+  const obj5 = { selected: stateFromStores, circle: false, unread: false, styles: guildsBarAnimatedWrapperStyles, overState: "y", config: memo, label: intl.string(_modDef2685.zFl2A4), expandedChildren: metroImportDefault(GuildsBarWaterwheelsExpandedChildren, {}), children: metroImportDefault(CompassIcon, obj6) };
   const tmp8 = GuildsBarAnimatedItemWrapperDefault;
   intl = intl2.intl;
   CompassIcon = CompassIcon2.CompassIcon;

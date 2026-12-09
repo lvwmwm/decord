@@ -1,19 +1,19 @@
-// Module ID: 15781
-// Function ID: 15782
+// Module ID: 15809
+// Function ID: 15810
 // Name: useConjureServerWidgetOffers
-// Dependencies: [5, 19, 10791, 5060, 1389, 15780, 559, 10790, 1287, 504, 1454, 5576, 15782, 14890, 7795, 15783, 15784, 2]
+// Dependencies: [5, 19, 10806, 5075, 1389, 10821, 559, 10805, 1287, 504, 1453, 5590, 10820, 14915, 7812, 15810, 15811, 2]
 // Exports: default
 
-// Module 15781 (useConjureServerWidgetOffers)
+// Module 15809 (useConjureServerWidgetOffers)
 import BackoffDefault from "Backoff" /* 559 */;
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7795 */;
-import useAddableWidgets from "useAddableWidgets" /* 15784 */;
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7812 */;
+import useAddableWidgets from "useAddableWidgets" /* 15811 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 10791 */;
-import GuildStore from "GuildStore" /* 5060 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 10806 */;
+import GuildStore from "GuildStore" /* 5075 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15780 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 10821 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -91,7 +91,7 @@ let obj = function _loadWidgetConfigs() {
                       closure_0 = undefined;
                       if (closure_0()) {
                         c6 = 3;
-                        const obj5 = { value: { v: "isArray" }, done: true };
+                        const obj5 = { value: { v: "guild" }, done: true };
                         return obj5;
                       } else {
                         c4 = 1;
@@ -146,7 +146,7 @@ let obj = function _loadWidgetConfigs() {
                         return obj10;
                       } else if (closure_130_0()) {
                         c6 = 3;
-                        const obj11 = { value: { v: "isArray" }, done: true };
+                        const obj11 = { value: { v: "guild" }, done: true };
                         return obj11;
                       } else {
                         c4 = 2;

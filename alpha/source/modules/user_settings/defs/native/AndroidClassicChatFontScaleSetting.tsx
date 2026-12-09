@@ -1,15 +1,15 @@
-// Module ID: 17373
-// Function ID: 17374
+// Module ID: 17393
+// Function ID: 17394
 // Name: AndroidClassicChatFontScaleSetting
-// Dependencies: [17322, 8424, 5104, 1265, 1113, 11785, 1381, 2]
+// Dependencies: [17337, 8439, 5119, 1265, 1113, 11818, 1381, 2]
 
-// Module 17373 (AndroidClassicChatFontScaleSetting)
+// Module 17393 (AndroidClassicChatFontScaleSetting)
 import intl2 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import _slicedToArray from "_slicedToArray" /* 5104 */;
-import SettingsConstants from "SettingsConstants" /* 8424 */;
-import FontScaleStore from "FontScaleStore" /* 17322 */;
-import SettingBuilders from "SettingBuilders" /* 11785 */;
+import _slicedToArray from "_slicedToArray" /* 5119 */;
+import SettingsConstants from "SettingsConstants" /* 8439 */;
+import FontScaleStore from "FontScaleStore" /* 17337 */;
+import SettingBuilders from "SettingBuilders" /* 11818 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

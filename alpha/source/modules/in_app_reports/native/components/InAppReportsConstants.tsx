@@ -1,9 +1,9 @@
-// Module ID: 8268
-// Function ID: 8269
+// Module ID: 8284
+// Function ID: 8285
 // Name: InAppReportsConstants
 // Dependencies: [2]
 
-// Module 8268 (InAppReportsConstants)
+// Module 8284 (InAppReportsConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/in_app_reports/native/components/InAppReportsConstants.tsx");

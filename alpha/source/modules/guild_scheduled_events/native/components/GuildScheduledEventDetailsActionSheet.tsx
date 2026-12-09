@@ -1,21 +1,21 @@
-// Module ID: 9216
-// Function ID: 9217
+// Module ID: 9232
+// Function ID: 9233
 // Name: GuildScheduledEventDetailsActionSheet
-// Dependencies: [32, 19, 17, 5060, 5821, 5044, 21, 5189, 575, 1113, 7613, 7640, 504, 9205, 9217, 9088, 9206, 1633, 9218, 9196, 9219, 7599, 6942, 9221, 9227, 2]
+// Dependencies: [32, 19, 17, 5075, 5835, 5059, 21, 5204, 575, 1113, 7627, 7654, 504, 9221, 9233, 9104, 9222, 1634, 9234, 9212, 9235, 7613, 6956, 9237, 9243, 2]
 // Exports: default
 
-// Module 9216 (GuildScheduledEventDetailsActionSheet)
+// Module 9232 (GuildScheduledEventDetailsActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
-import GuildScheduledEventManagerDefault from "GuildScheduledEventManager" /* 9206 */;
+import GuildScheduledEventManagerDefault from "GuildScheduledEventManager" /* 9222 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5821 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5044 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5835 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5059 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -55,7 +55,7 @@ export default function GuildScheduledEventDetailsActionSheet(eventId) {
   let tmp23;
   let tmp36Result2;
   let tmp8;
-  const f96561 = () => {
+  const f96850 = () => {
     let id;
     const getGuildEventUsers = GuildScheduledEventManagerDefault.getGuildEventUsers;
     GuildScheduledEventManagerDefault;
@@ -140,9 +140,9 @@ export default function GuildScheduledEventDetailsActionSheet(eventId) {
     }
     return tmp5;
   }, items3);
-  [c5, tmp19] = tmp5(tmp2(tmp3[15])(f96561), 2);
+  [c5, tmp19] = tmp5(tmp2(tmp3[15])(f96850), 2);
   ({ loading, error } = tmp19);
-  tmp5(tmp2(tmp3[15])(f96561), 2);
+  tmp5(tmp2(tmp3[15])(f96850), 2);
   [tmp21, c6] = tmp5(obj.useState(0), 2);
   tmp5(obj.useState(0), 2);
   [tmp23, c7] = tmp5(obj.useState(0), 2);

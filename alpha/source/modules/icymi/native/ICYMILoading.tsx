@@ -1,18 +1,18 @@
-// Module ID: 18825
-// Function ID: 18826
+// Module ID: 18873
+// Function ID: 18874
 // Name: ICYMILoading
-// Dependencies: [19, 17, 21, 18766, 575, 13579, 1658, 18805, 2]
+// Dependencies: [19, 17, 21, 18814, 575, 13603, 1659, 18853, 2]
 // Exports: ICYMILoading
 
-// Module 18825 (ICYMILoading)
+// Module 18873 (ICYMILoading)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef1658 from "module_1658" /* 1658 */;
-import useChatPlaceholderAnimatedStylesDefault from "useChatPlaceholderAnimatedStyles" /* 13579 */;
-import ICYMIShared from "ICYMIShared" /* 18805 */;
+import _modDef1659 from "module_1659" /* 1659 */;
+import useChatPlaceholderAnimatedStylesDefault from "useChatPlaceholderAnimatedStyles" /* 13603 */;
+import ICYMIShared from "ICYMIShared" /* 18853 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createICYMIStyles from "createICYMIStyles" /* 18766 */;
+import createICYMIStyles from "createICYMIStyles" /* 18814 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -47,13 +47,13 @@ function ICYMILoadingItem() {
   items = [, , ];
   ({ backgroundColor: arr[0], avatar: arr[1] } = tmp);
   items[2] = tmp2;
-  items1 = [hasOwnProperty(_modDef1658.View, obj4), ];
+  items1 = [hasOwnProperty(_modDef1659.View, obj4), ];
   const obj5 = { style: items2 };
   items2 = [, , , ];
   ({ backgroundColor: arr3[0], avatarTitle: arr3[1] } = tmp);
   items2[2] = tmp2;
   const obj6 = { width: "" + (result - Math.floor(result)) * 30 + 30 + "%" };
-  View = _modDef1658.View;
+  View = _modDef1659.View;
   result = 100 * Math.sin(avatarTitle);
   items2[3] = obj6;
   items1[1] = hasOwnProperty(View, obj5);
@@ -63,7 +63,7 @@ function ICYMILoadingItem() {
   ({ backgroundColor: arr5[0], title: arr5[1] } = tmp);
   items4[2] = tmp2;
   const obj8 = { width: "" + (result1 - Math.floor(result1)) * 25 + 75 + "%" };
-  const View2 = _modDef1658.View;
+  const View2 = _modDef1659.View;
   result1 = 100 * Math.sin(title);
   items4[3] = obj8;
   items3[1] = hasOwnProperty(View2, obj7);
@@ -72,7 +72,7 @@ function ICYMILoadingItem() {
   ({ backgroundColor: arr6[0], subtitle: arr6[1] } = tmp);
   items5[2] = tmp2;
   const obj10 = { width: "" + (result2 - Math.floor(result2)) * 25 + 75 + "%" };
-  const View3 = _modDef1658.View;
+  const View3 = _modDef1659.View;
   result2 = 100 * Math.sin(subtitle);
   items5[3] = obj10;
   items3[2] = hasOwnProperty(View3, obj9);
@@ -80,7 +80,7 @@ function ICYMILoadingItem() {
   items6 = [, , ];
   ({ backgroundColor: arr7[0], image: arr7[1] } = tmp);
   items6[2] = tmp2;
-  items3[3] = hasOwnProperty(_modDef1658.View, obj11);
+  items3[3] = hasOwnProperty(_modDef1659.View, obj11);
   items7 = [metroRequire(View, obj2), hasOwnProperty(ICYMIShared.Separator, {})];
   return metroRequire(metroImportDefault, obj);
 }

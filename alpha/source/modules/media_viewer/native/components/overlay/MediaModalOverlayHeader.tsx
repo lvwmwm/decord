@@ -1,25 +1,25 @@
-// Module ID: 14677
-// Function ID: 14678
+// Module ID: 14702
+// Function ID: 14703
 // Name: MediaModalOverlayHeader
-// Dependencies: [19, 17, 8949, 21, 5189, 14674, 8917, 11984, 5365, 1658, 5737, 8953, 8954, 1113, 6887, 1188, 575, 5711, 14678, 9997, 1381, 14679, 7853, 2]
+// Dependencies: [19, 17, 8965, 21, 5204, 14699, 8933, 12019, 5379, 1659, 5751, 8969, 8970, 1113, 6901, 1188, 575, 5725, 14703, 10011, 1381, 14704, 7867, 2]
 // Exports: MediaModalOverlayHeader
 
-// Module 14677 (MediaModalOverlayHeader)
+// Module 14702 (MediaModalOverlayHeader)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5365 */;
-import timing_timing from "timing/timing" /* 5737 */;
-import MediaShareActions from "MediaShareActions" /* 8917 */;
-import SharePreparingModalConstants from "SharePreparingModalConstants" /* 8949 */;
-import MediaViewerOverlayButtonDefault from "MediaViewerOverlayButton" /* 8954 */;
-import useShouldHideMediaOptionsDefault from "useShouldHideMediaOptions" /* 11984 */;
-import useOverlayLayoutDriver from "useOverlayLayoutDriver" /* 14674 */;
-import MediaViewerOverlayButtonFavoriteGIFDefault from "MediaViewerOverlayButtonFavoriteGIF" /* 14678 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5379 */;
+import timing_timing from "timing/timing" /* 5751 */;
+import MediaShareActions from "MediaShareActions" /* 8933 */;
+import SharePreparingModalConstants from "SharePreparingModalConstants" /* 8965 */;
+import MediaViewerOverlayButtonDefault from "MediaViewerOverlayButton" /* 8970 */;
+import useShouldHideMediaOptionsDefault from "useShouldHideMediaOptions" /* 12019 */;
+import useOverlayLayoutDriver from "useOverlayLayoutDriver" /* 14699 */;
+import MediaViewerOverlayButtonFavoriteGIFDefault from "MediaViewerOverlayButtonFavoriteGIF" /* 14703 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -29,10 +29,10 @@ let metroRequire;
 let tmp2;
 const intl2 = tmp2(1113);
 const native = tmp2(1188);
-const Text_Text = tmp2(5711);
-const XSmallIcon = tmp2(6887);
-const MediaModalOverlayHeaderWrapper2 = tmp2(8953);
-const ContextMenu = tmp2(9997);
+const Text_Text = tmp2(5725);
+const XSmallIcon = tmp2(6901);
+const MediaModalOverlayHeaderWrapper2 = tmp2(8969);
+const ContextMenu = tmp2(10011);
 ({ StyleSheet: c3, View: closure_4 } = react_native);
 const SHARE_PREPARING_MODAL_KEY = SharePreparingModalConstants.SHARE_PREPARING_MODAL_KEY;
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
@@ -79,8 +79,8 @@ export function MediaModalOverlayHeader(arg0) {
   const obj3 = NavigationRouteUtils;
   const isModalOpen = obj3.useIsModalOpen(SHARE_PREPARING_MODAL_KEY);
   const items = [closure_9, , ];
-  const useAnimatedStyle = _mod1658.useAnimatedStyle;
-  _mod1658;
+  const useAnimatedStyle = _mod1659.useAnimatedStyle;
+  _mod1659;
   items[1] = timing_timing.withTiming;
   items[2] = isModalOpen;
   let c0;
@@ -104,12 +104,12 @@ export function MediaModalOverlayHeader(arg0) {
   const animatedStyle = useAnimatedStyle(MediaModalOverlayHeaderTsx1);
   const obj4 = { style: items2, children: metroRequire(View2, obj6) };
   const obj5 = { bottom: undefined };
-  const View = tmp6(1658).View;
+  const View = tmp6(1659).View;
   let merged = Object.assign(absoluteFillObject.absoluteFillObject);
   items2 = [obj5, headerLayoutAnimation];
   obj6 = { style: animatedStyle, pointerEvents: str, children: metroImportDefault(MediaModalOverlayHeaderWrapper, obj7) };
   str = "box-none";
-  View2 = tmp6(1658).View;
+  View2 = tmp6(1659).View;
   if (isModalOpen) {
     str = "none";
   }

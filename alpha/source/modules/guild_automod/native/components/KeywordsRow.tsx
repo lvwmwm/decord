@@ -1,13 +1,13 @@
-// Module ID: 20427
-// Function ID: 20428
+// Module ID: 20486
+// Function ID: 20487
 // Name: KeywordsRow
-// Dependencies: [19, 21, 6803, 5711, 1113, 5620, 20428, 2124, 2]
+// Dependencies: [19, 21, 6817, 5725, 1113, 5634, 20487, 2125, 2]
 // Exports: default
 
-// Module 20427 (KeywordsRow)
+// Module 20486 (KeywordsRow)
 import Fragment from "Fragment" /* 21 */;
-import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import asyncRequire from "asyncRequire" /* 2125 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -42,7 +42,7 @@ export default function KeywordsRow(label) {
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
       const obj = { title: label, description: importDefault, keywords, onSave };
       ActionSheetActionCreatorsDefault;
-      const tmp2 = asyncRequire(20428, dependencyMap.paths);
+      const tmp2 = asyncRequire(20487, dependencyMap.paths);
       if ("regex" === dependencyMap) {
         obj3 = { type: dependencyMap };
         const obj2 = { type: dependencyMap };
@@ -53,8 +53,8 @@ export default function KeywordsRow(label) {
       openLazy(tmp2, "AutomodKeywords", obj);
     }
   };
-  const TableRow = label(6803).TableRow;
-  Text = label(5711).Text;
+  const TableRow = label(6817).TableRow;
+  Text = label(5725).Text;
   if (keywords.length > 0) {
     const _String = String;
     StringResult = String(keywords.length);

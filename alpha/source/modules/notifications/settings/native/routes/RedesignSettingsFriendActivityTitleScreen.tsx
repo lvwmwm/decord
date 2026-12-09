@@ -1,10 +1,10 @@
-// Module ID: 18079
-// Function ID: 18080
+// Module ID: 18103
+// Function ID: 18104
 // Name: RedesignSettingsFriendActivityTitleScreen
-// Dependencies: [2, 18078]
+// Dependencies: [2, 18102]
 
-// Module 18079 (RedesignSettingsFriendActivityTitleScreen)
-import RedesignSettingsCategoryFriendsActivityScreenDefault from "RedesignSettingsCategoryFriendsActivityScreen" /* 18078 */;
+// Module 18103 (RedesignSettingsFriendActivityTitleScreen)
+import RedesignSettingsCategoryFriendsActivityScreenDefault from "RedesignSettingsCategoryFriendsActivityScreen" /* 18102 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/notifications/settings/native/routes/RedesignSettingsFriendActivityTitleScreen.tsx");

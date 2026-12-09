@@ -1,25 +1,25 @@
-// Module ID: 5420
-// Function ID: 5421
+// Module ID: 5434
+// Function ID: 5435
 // Name: RTCDebugStore
-// Dependencies: [32, 2136, 1389, 1071, 5401, 5421, 5422, 572, 504, 2]
+// Dependencies: [32, 2137, 1389, 1071, 5415, 5435, 5436, 572, 504, 2]
 // Exports: getLastGraphValue, keySection, parseSection
 
-// Module 5420 (RTCDebugStore)
+// Module 5434 (RTCDebugStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants2 from "Constants" /* 1071 */;
-import RTCDebugActionCreatorsAll from "RTCDebugActionCreators" /* 5421 */;
+import RTCDebugActionCreatorsAll from "RTCDebugActionCreators" /* 5435 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import MediaEngineStore from "MediaEngineStore" /* 2136 */;
+import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 import UserStore from "UserStore" /* 1389 */;
-import Constants from "Constants" /* 5401 */;
+import Constants from "Constants" /* 5415 */;
 import size from "module_2" /* 2 */;
 
 let _null, closure_11, obj, stats;
 
 let c9;
 let metroImportAll;
-const f89596 = (item) => {
+const f89886 = (item) => {
   closure_1_12[item] = {};
 };
 function updateStats(arr, arg1, timestamp) {
@@ -163,7 +163,7 @@ let c16 = false;
 let c17 = null;
 const map1 = new Map();
 let values = Object.values(MediaEngineContextTypes);
-let item = values.forEach(f89596);
+let item = values.forEach(f89886);
 const Store = get_initializedDefault.Store;
 class RTCDebugStore extends Store {
   initialize() {
@@ -330,7 +330,7 @@ let obj2 = {
       if (0 !== path.length) {
         replayConnection = mediaEngine.createReplayConnection(MediaEngineContextTypes.DEFAULT, path);
         if (null != replayConnection) {
-          replayConnection.on(replayConnection(5422).BaseConnectionEvent.Video, (userId, arg1, arg2, arg3) => {
+          replayConnection.on(replayConnection(5436).BaseConnectionEvent.Video, (userId, arg1, arg2, arg3) => {
             let str;
             let num = arg3;
             obj = { type: "RTC_DEBUG_MODAL_UPDATE_VIDEO_OUTPUT", mediaEngineConnectionId: replayConnection.mediaEngineConnectionId, userId, videoSsrc: num, streamId: str };
@@ -364,7 +364,7 @@ let obj2 = {
     if (null != channelId.channelId) {
       const _Object = Object;
       const values = Object.values(MediaEngineContextTypes);
-      const item = values.forEach(f89596);
+      const item = values.forEach(f89886);
       map.clear();
       map1.clear();
     }

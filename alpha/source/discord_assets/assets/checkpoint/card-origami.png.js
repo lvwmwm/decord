@@ -1,8 +1,8 @@
-// Module ID: 6138
-// Function ID: 6139
+// Module ID: 6152
+// Function ID: 6153
 // Dependencies: [2]
 
-// Module 6138
+// Module 6152
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/card-origami.png.js");

@@ -1,8 +1,8 @@
-// Module ID: 11551
-// Function ID: 11552
+// Module ID: 11571
+// Function ID: 11572
 // Dependencies: [2]
 
-// Module 11551
+// Module 11571
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/wumpus-avatar.png.js");

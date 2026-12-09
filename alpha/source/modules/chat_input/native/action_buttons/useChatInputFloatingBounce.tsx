@@ -1,17 +1,17 @@
-// Module ID: 13135
-// Function ID: 13136
+// Module ID: 13160
+// Function ID: 13161
 // Name: useChatInputFloatingBounce
-// Dependencies: [32, 19, 12883, 1658, 5737, 1711, 5722, 2]
+// Dependencies: [32, 19, 12909, 1659, 5751, 1712, 5736, 2]
 // Exports: default
 
-// Module 13135 (useChatInputFloatingBounce)
-import _mod1658 from "module_1658" /* 1658 */;
-import _mod1711 from "module_1711" /* 1711 */;
-import spring_spring from "spring/spring" /* 5722 */;
-import timing_timing from "timing/timing" /* 5737 */;
+// Module 13160 (useChatInputFloatingBounce)
+import _mod1659 from "module_1659" /* 1659 */;
+import _mod1712 from "module_1712" /* 1712 */;
+import spring_spring from "spring/spring" /* 5736 */;
+import timing_timing from "timing/timing" /* 5751 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChatInputConstants from "ChatInputConstants" /* 12883 */;
+import ChatInputConstants from "ChatInputConstants" /* 12909 */;
 import size from "module_2" /* 2 */;
 
 let set, set2, set3, set4;
@@ -98,7 +98,7 @@ export default function useChatInputFloatingBounce(visible) {
     if (tmp) {
       const items = [closure_8, , ];
       const withTiming2 = timing_timing.withTiming;
-      items[1] = _mod1711.scheduleOnRN;
+      items[1] = _mod1712.scheduleOnRN;
       items[2] = hasOwnProperty;
       let c0;
       let c1;
@@ -116,7 +116,7 @@ export default function useChatInputFloatingBounce(visible) {
       let withDelayResult = withTiming2Result;
       set3 = sharedValue.set;
       if (num > 0) {
-        const obj2 = _mod1658;
+        const obj2 = _mod1659;
         withDelayResult = obj2.withDelay(tmp40, withTiming2Result);
       }
       set3(withDelayResult);
@@ -125,7 +125,7 @@ export default function useChatInputFloatingBounce(visible) {
       let withDelayResult1 = withSpringResult;
       set4 = sharedValue2.set;
       if (num > 0) {
-        const obj4 = _mod1658;
+        const obj4 = _mod1659;
         withDelayResult1 = obj4.withDelay(tmp40, withSpringResult);
       }
       set4(withDelayResult1);
@@ -133,7 +133,7 @@ export default function useChatInputFloatingBounce(visible) {
       set = sharedValue.set;
       const items2 = [closure_9, , ];
       const withTiming = timing_timing.withTiming;
-      items2[1] = _mod1711.scheduleOnRN;
+      items2[1] = _mod1712.scheduleOnRN;
       items2[2] = function handleExitFinished() {
         const current = ref.current;
         let currentResult;

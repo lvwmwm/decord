@@ -1,10 +1,10 @@
-// Module ID: 8659
-// Function ID: 8660
+// Module ID: 8675
+// Function ID: 8676
 // Name: useShopProductItems
-// Dependencies: [19, 2117, 2]
+// Dependencies: [19, 2118, 2]
 // Exports: getProductItems, getPurchasedItem, useShopProductItems
 
-// Module 8659 (useShopProductItems)
+// Module 8675 (useShopProductItems)
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

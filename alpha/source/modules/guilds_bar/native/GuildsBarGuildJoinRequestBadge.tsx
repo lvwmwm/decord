@@ -1,21 +1,21 @@
-// Module ID: 18543
-// Function ID: 18544
+// Module ID: 18568
+// Function ID: 18569
 // Name: GuildsBarGuildJoinRequestBadge
-// Dependencies: [19, 17, 21, 5189, 575, 6052, 5225, 18544, 18545, 18546, 13172, 5907, 2]
+// Dependencies: [19, 17, 21, 5204, 575, 6066, 5239, 18569, 18570, 18571, 13197, 5921, 2]
 // Exports: default
 
-// Module 18543 (GuildsBarGuildJoinRequestBadge)
+// Module 18568 (GuildsBarGuildJoinRequestBadge)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5225 */;
-import LegacyTokens from "LegacyTokens" /* 6052 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13172 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 18544 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 18545 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 18546 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5239 */;
+import LegacyTokens from "LegacyTokens" /* 6066 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13197 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 18569 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 18570 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 18571 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
 
 let size;

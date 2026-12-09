@@ -1,24 +1,24 @@
-// Module ID: 12560
-// Function ID: 12561
+// Module ID: 12586
+// Function ID: 12587
 // Name: CheckpointShareCardStats
-// Dependencies: [19, 17, 21, 5189, 575, 8160, 5907, 12559, 5711, 9460, 2027, 1416, 12561, 6742, 10733, 7864, 2]
+// Dependencies: [19, 17, 21, 5204, 575, 8176, 5921, 12585, 5725, 9476, 2028, 1416, 12587, 6756, 10746, 7878, 2]
 // Exports: default
 
-// Module 12560 (CheckpointShareCardStats)
+// Module 12586 (CheckpointShareCardStats)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import react_nativeDefault from "react-native" /* 2027 */;
-import FastImageDefault from "FastImage" /* 5907 */;
-import ChatIcon from "ChatIcon" /* 6742 */;
-import GameControllerIcon from "GameControllerIcon" /* 7864 */;
-import UnknownGameIcon from "UnknownGameIcon" /* 8160 */;
-import ReactionIcon from "ReactionIcon" /* 9460 */;
-import ServerIcon from "ServerIcon" /* 10733 */;
-import MicrophoneIcon from "MicrophoneIcon" /* 12561 */;
+import react_nativeDefault from "react-native" /* 2028 */;
+import FastImageDefault from "FastImage" /* 5921 */;
+import ChatIcon from "ChatIcon" /* 6756 */;
+import GameControllerIcon from "GameControllerIcon" /* 7878 */;
+import UnknownGameIcon from "UnknownGameIcon" /* 8176 */;
+import ReactionIcon from "ReactionIcon" /* 9476 */;
+import ServerIcon from "ServerIcon" /* 10746 */;
+import MicrophoneIcon from "MicrophoneIcon" /* 12587 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -27,7 +27,7 @@ let obj2;
 let obj3;
 let obj4;
 let tmp2;
-const Text_Text = tmp2(5711);
+const Text_Text = tmp2(5725);
 function StatIcon(size) {
   size = size.size;
   const obj = { size: "custom", color: nativeDefault.colors.BLACK, style: { width: size, height: size } };

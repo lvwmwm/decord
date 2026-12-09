@@ -1,14 +1,14 @@
-// Module ID: 12310
-// Function ID: 12311
+// Module ID: 12346
+// Function ID: 12347
 // Name: MedalIcon
-// Dependencies: [19, 21, 575, 5906, 12311, 2]
+// Dependencies: [19, 21, 575, 5920, 12347, 2]
 // Exports: MedalIcon
 
-// Module 12310 (MedalIcon)
+// Module 12346 (MedalIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5906 */;
-import AssetRegistry from "AssetRegistry" /* 12311 */;
+import BaseIconImage2 from "BaseIconImage" /* 5920 */;
+import AssetRegistry from "AssetRegistry" /* 12347 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,13 +1,13 @@
-// Module ID: 11620
-// Function ID: 11621
+// Module ID: 11651
+// Function ID: 11652
 // Name: MainTabsNavigatorPanelContext
-// Dependencies: [19, 6970, 7390, 2]
+// Dependencies: [19, 6984, 7404, 2]
 
-// Module 11620 (MainTabsNavigatorPanelContext)
-import LegacyBaseButton from "LegacyBaseButton" /* 6970 */;
+// Module 11651 (MainTabsNavigatorPanelContext)
+import LegacyBaseButton from "LegacyBaseButton" /* 6984 */;
 import react from "react" /* 19 */;
 import "ReanimatedHelperTypes";
-import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7390 */;
+import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7404 */;
 import size from "module_2" /* 2 */;
 
 let Gesture;

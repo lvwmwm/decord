@@ -1,16 +1,16 @@
-// Module ID: 5214
-// Function ID: 5215
+// Module ID: 5229
+// Function ID: 5230
 // Name: HexagonCampaignConstants
-// Dependencies: [1391, 1399, 1400, 5215, 1402, 1197, 5216, 2]
+// Dependencies: [1391, 1399, 1400, 5230, 1402, 1197, 5231, 2]
 
-// Module 5214 (HexagonCampaignConstants)
+// Module 5229 (HexagonCampaignConstants)
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import DisplayNameFont from "DisplayNameFont" /* 1399 */;
 import DisplayNameEffect from "DisplayNameEffect" /* 1400 */;
 import user from "user" /* 1402 */;
-import AppIconTypes from "AppIconTypes" /* 5215 */;
-import HexagonCampaignDates from "HexagonCampaignDates" /* 5216 */;
+import AppIconTypes from "AppIconTypes" /* 5230 */;
+import HexagonCampaignDates from "HexagonCampaignDates" /* 5231 */;
 import size from "module_2" /* 2 */;
 
 const PremiumTypes = PremiumConstants.PremiumTypes;
@@ -30,10 +30,9 @@ const freezeResult = freeze(obj3);
 items[0] = preloaded_user_settings.BackgroundGradientPresetId.HEXAGON;
 const set = new Set(items);
 const parsed = Date.parse(HexagonCampaignDates.HEXAGON_CAMPAIGN_START_AT);
-const parsed1 = Date.parse(HexagonCampaignDates.HEXAGON_CAMPAIGN_END_AT);
-const parsed2 = Date.parse(HexagonCampaignDates.HEXAGON_CAMPAIGN_NON_PREMIUM_CUTOFF_AT);
+const parsed1 = Date.parse(HexagonCampaignDates.HEXAGON_CAMPAIGN_NON_PREMIUM_CUTOFF_AT);
 const obj4 = { [obj2.DISPLAY_NAME_STYLE]: PremiumTypes.TIER_2, [obj2.CLIENT_THEME]: PremiumTypes.TIER_2, [obj2.APP_ICON]: PremiumTypes.TIER_2 };
-const parsed3 = Date.parse(HexagonCampaignDates.HEXAGON_CAMPAIGN_PREMIUM_CUTOFF_AT);
+const parsed2 = Date.parse(HexagonCampaignDates.HEXAGON_CAMPAIGN_PREMIUM_CUTOFF_AT);
 const frozen2 = Object.freeze(obj4);
 const result = size.fileFinishedImporting("modules/hexagon_campaign/HexagonCampaignConstants.tsx");
 
@@ -44,7 +43,6 @@ export const HEXAGON_CAMPAIGN_DISPLAY_NAME_STYLES = frozen;
 export const HEXAGON_CAMPAIGN_LEARN_MORE_URL = "https://dis.gd/vice-city-theme-available-in-discord";
 export const HEXAGON_CAMPAIGN_QUEST_HOME_HERO_ID = "1560067021281042513";
 export const HEXAGON_CAMPAIGN_AD_CONTENT_ID = "1560067021281042513";
-export const HEXAGON_CAMPAIGN_QUEST_HOME_REDIRECT_UTM_CONTENT = "app_open";
 export const DEFAULT_HEXAGON_CAMPAIGN_CLIENT_THEME = { theme: "system" };
 export const DEFAULT_HEXAGON_CAMPAIGN_APP_ICON_ID = DEFAULT;
 export const HexagonCampaignPerk = obj2;
@@ -53,7 +51,6 @@ export const HEXAGON_CAMPAIGN_PERK_ANALYTICS_ACTION = frozen1;
 export const HEXAGON_CAMPAIGN_PERK_TO_PERK = freezeResult;
 export const HEXAGON_CAMPAIGN_CLIENT_THEME_PRESET_IDS = set;
 export const HEXAGON_CAMPAIGN_START_AT_MS = parsed;
-export const HEXAGON_CAMPAIGN_END_AT_MS = parsed1;
-export const HEXAGON_CAMPAIGN_NON_PREMIUM_CUTOFF_AT_MS = parsed2;
-export const HEXAGON_CAMPAIGN_PREMIUM_CUTOFF_AT_MS = parsed3;
+export const HEXAGON_CAMPAIGN_NON_PREMIUM_CUTOFF_AT_MS = parsed1;
+export const HEXAGON_CAMPAIGN_PREMIUM_CUTOFF_AT_MS = parsed2;
 export const HEXAGON_CAMPAIGN_PERK_MINIMUM_PREMIUM_TYPE = frozen2;

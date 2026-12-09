@@ -1,10 +1,10 @@
-// Module ID: 18984
-// Function ID: 18985
+// Module ID: 19035
+// Function ID: 19036
 // Name: openConjureNativeImages
-// Dependencies: [5, 17, 18981, 8846, 2]
+// Dependencies: [5, 17, 19032, 8862, 2]
 // Exports: openConjureNativeImages
 
-// Module 18984 (openConjureNativeImages)
+// Module 19035 (openConjureNativeImages)
 import react_native from "react-native" /* 17 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size_mod from "module_2" /* 2 */;
@@ -109,7 +109,7 @@ let obj = function _openConjureNativeImages() {
                                       uri = undefined;
                                       c5 = 1;
                                       c6 = 1;
-                                      return { value: "formatToPlainString", done: true };
+                                      return { value: "formatToPlainString", done: null };
                                     }
                                   } else if (1 === c5) {
                                     if (arg0 === 1) {

@@ -1,30 +1,30 @@
-// Module ID: 12158
-// Function ID: 12159
+// Module ID: 12193
+// Function ID: 12194
 // Name: AppLauncherUtils
-// Dependencies: [109, 5, 9902, 2147, 12159, 1071, 6676, 5194, 1113, 2156, 5386, 7846, 12160, 1381, 2122, 8253, 11178, 8582, 6012, 5618, 1416, 12129, 12161, 8251, 12162, 2]
+// Dependencies: [109, 5, 9918, 2148, 12194, 1071, 6690, 5209, 1113, 2157, 5400, 7860, 12195, 1381, 2123, 8269, 11197, 8597, 6026, 5632, 1416, 12164, 12196, 8267, 12197, 2]
 // Exports: appLauncherShowsRecommendations, ensureRecommendationSectionsOnlyContainActivities, executeAppLauncherCommand, formatPrimaryEntryPointCommandName, getApplicationDetails, getConjureProjectId, getEmbeddedActivityConfig, getInstallAppProps, getInstallAppPropsFromProfileApplication, getInstallableApplication, getSectionDescription, getSectionName, getShelfBadgeNameIfActive, isActivityApp, isAppAvailableInAppLauncher, isApplicationAdSupported, isApplicationMonetizedWithIAP, isConjureAppWithoutIcon, isPartnerApplication, isPromotedApplication, isRealApplication
 
-// Module 12158 (AppLauncherUtils)
+// Module 12193 (AppLauncherUtils)
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import Server from "Server" /* 2122 */;
-import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2156 */;
-import MessageConstants from "MessageConstants" /* 5194 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5386 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6676 */;
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7846 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8251 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 12129 */;
-import getPlatformDefault from "getPlatform" /* 12160 */;
-import ApplicationDirectoryCollectionItemType from "ApplicationDirectoryCollectionItemType" /* 12161 */;
-import ApplicationInstallUtils from "ApplicationInstallUtils" /* 12162 */;
+import Server from "Server" /* 2123 */;
+import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2157 */;
+import MessageConstants from "MessageConstants" /* 5209 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5400 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6690 */;
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7860 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8267 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 12164 */;
+import getPlatformDefault from "getPlatform" /* 12195 */;
+import ApplicationDirectoryCollectionItemType from "ApplicationDirectoryCollectionItemType" /* 12196 */;
+import ApplicationInstallUtils from "ApplicationInstallUtils" /* 12197 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9902 */;
-import ApplicationRecord from "ApplicationRecord" /* 2147 */;
-import AppLauncherStore from "AppLauncherStore" /* 12159 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9918 */;
+import ApplicationRecord from "ApplicationRecord" /* 2148 */;
+import AppLauncherStore from "AppLauncherStore" /* 12194 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

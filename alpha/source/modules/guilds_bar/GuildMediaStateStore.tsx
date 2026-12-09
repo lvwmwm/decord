@@ -1,29 +1,29 @@
-// Module ID: 15568
-// Function ID: 15569
+// Module ID: 15596
+// Function ID: 15597
 // Name: GuildMediaStateStore
-// Dependencies: [5037, 5821, 5043, 5042, 5771, 502, 5038, 5060, 5121, 5131, 5092, 6049, 5395, 1071, 1092, 5110, 15569, 9075, 11, 5797, 12186, 504, 558, 572, 2]
+// Dependencies: [5052, 5835, 5058, 5057, 5785, 502, 5053, 5075, 5136, 5146, 5107, 6063, 5409, 1071, 1092, 5125, 15597, 9091, 11, 5811, 12221, 504, 558, 572, 2]
 
-// Module 15568 (GuildMediaStateStore)
+// Module 15596 (GuildMediaStateStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import ChannelRecord from "ChannelRecord" /* 5042 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5110 */;
-import BlockedUserUtils from "BlockedUserUtils" /* 15569 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5037 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5821 */;
-import StageInstanceStore from "StageInstanceStore" /* 5043 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5771 */;
+import ChannelRecord from "ChannelRecord" /* 5057 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5125 */;
+import BlockedUserUtils from "BlockedUserUtils" /* 15597 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5052 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5835 */;
+import StageInstanceStore from "StageInstanceStore" /* 5058 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5785 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import PermissionStore from "PermissionStore" /* 5121 */;
-import RelationshipStore from "RelationshipStore" /* 5131 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6049 */;
-import VoiceStateStore from "VoiceStateStore" /* 5395 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import PermissionStore from "PermissionStore" /* 5136 */;
+import RelationshipStore from "RelationshipStore" /* 5146 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6063 */;
+import VoiceStateStore from "VoiceStateStore" /* 5409 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -257,7 +257,7 @@ function computeGuildMediaState(id) {
           _location = first.location;
         }
         let embeddedActivityLocationChannelId = getEmbeddedActivityLocationChannelId(_location);
-        let tmp29Result = tmp29(12186);
+        let tmp29Result = tmp29(12221);
         if (tmp29Result.isActivitiesInTextEnabled(ChannelStore.getChannel(embeddedActivityLocationChannelId))) {
           someResult2 = found.length > 0;
         } else {
@@ -270,7 +270,7 @@ function computeGuildMediaState(id) {
           });
         }
         let obj4 = { audio: flag2, video: flag, screenshare: someResult, liveStage: someResult1, activeEvent: null != tmp29Result2.getGuildActiveEvent(id), activity: someResult2, isCurrentUserConnected: false };
-        let tmp29Result2 = tmp29(9075);
+        let tmp29Result2 = tmp29(9091);
         return obj4;
       }
       continue;

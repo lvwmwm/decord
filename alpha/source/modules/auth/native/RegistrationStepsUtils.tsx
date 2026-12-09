@@ -1,35 +1,35 @@
-// Module ID: 18097
-// Function ID: 18098
+// Module ID: 18121
+// Function ID: 18122
 // Name: RegistrationStepsUtils
-// Dependencies: [5, 19, 16641, 5860, 18098, 18099, 1071, 21, 1266, 18100, 18105, 18106, 18118, 18119, 18125, 7269, 18127, 18128, 7365, 7362, 18132, 18133, 18139, 18140, 1506, 2158, 18108, 5864, 7275, 18147, 2]
+// Dependencies: [5, 19, 16676, 5874, 18122, 18123, 1071, 21, 1266, 18124, 18129, 18130, 18142, 18143, 18149, 7283, 18151, 18152, 7379, 7376, 18156, 18157, 18163, 18164, 1507, 2159, 18132, 5878, 7289, 18171, 2]
 // Exports: getAllAuthScreens, getNextRegistrationTransitionStep, getPreviousAuthState, getPreviousRegistrationTransitionStep, getRegistrationSteps, handleNextOrSubmitRegistration
 
-// Module 18097 (RegistrationStepsUtils)
+// Module 18121 (RegistrationStepsUtils)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import Link from "Link" /* 1506 */;
-import StringUtils from "StringUtils" /* 2158 */;
-import PromoEmailConsentStore from "PromoEmailConsentStore" /* 5860 */;
-import LoginDefault from "Login" /* 7269 */;
-import WelcomeDefault from "Welcome" /* 18100 */;
-import RegistrationUtils from "RegistrationUtils" /* 18105 */;
-import RegisterIdentity from "RegisterIdentity" /* 18106 */;
-import register from "register" /* 18108 */;
-import RegisterDisplayNameDefault from "RegisterDisplayName" /* 18118 */;
-import RegisterAccountInformationDefault from "RegisterAccountInformation" /* 18119 */;
-import VerifyPhoneDefault from "VerifyPhone" /* 18125 */;
-import components_MFADefault from "components/MFA" /* 18127 */;
-import AccountDisabledOrDeletionScheduledDefault from "AccountDisabledOrDeletionScheduled" /* 18128 */;
-import ExternalLinkDefault from "ExternalLink" /* 18132 */;
-import RegisterAgeGateDefault from "RegisterAgeGate" /* 18133 */;
-import AgeGateUnderageDefault from "AgeGateUnderage" /* 18139 */;
-import CompanionRemoteAuth from "CompanionRemoteAuth" /* 18140 */;
+import Link from "Link" /* 1507 */;
+import StringUtils from "StringUtils" /* 2159 */;
+import PromoEmailConsentStore from "PromoEmailConsentStore" /* 5874 */;
+import LoginDefault from "Login" /* 7283 */;
+import WelcomeDefault from "Welcome" /* 18124 */;
+import RegistrationUtils from "RegistrationUtils" /* 18129 */;
+import RegisterIdentity from "RegisterIdentity" /* 18130 */;
+import register from "register" /* 18132 */;
+import RegisterDisplayNameDefault from "RegisterDisplayName" /* 18142 */;
+import RegisterAccountInformationDefault from "RegisterAccountInformation" /* 18143 */;
+import VerifyPhoneDefault from "VerifyPhone" /* 18149 */;
+import components_MFADefault from "components/MFA" /* 18151 */;
+import AccountDisabledOrDeletionScheduledDefault from "AccountDisabledOrDeletionScheduled" /* 18152 */;
+import ExternalLinkDefault from "ExternalLink" /* 18156 */;
+import RegisterAgeGateDefault from "RegisterAgeGate" /* 18157 */;
+import AgeGateUnderageDefault from "AgeGateUnderage" /* 18163 */;
+import CompanionRemoteAuth from "CompanionRemoteAuth" /* 18164 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import UniqueUsernamesStore from "UniqueUsernamesStore" /* 16641 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 18098 */;
-import RegistrationConstants from "RegistrationConstants" /* 18099 */;
+import UniqueUsernamesStore from "UniqueUsernamesStore" /* 16676 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 18122 */;
+import RegistrationConstants from "RegistrationConstants" /* 18123 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4, c7, c8, state;

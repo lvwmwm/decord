@@ -1,10 +1,10 @@
-// Module ID: 11881
-// Function ID: 11882
+// Module ID: 11915
+// Function ID: 11916
 // Name: openConversationFocusLink
-// Dependencies: [5, 11882, 11888, 2124, 2]
+// Dependencies: [5, 11916, 11923, 2125, 2]
 // Exports: default
 
-// Module 11881 (openConversationFocusLink)
+// Module 11915 (openConversationFocusLink)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -50,7 +50,7 @@ let obj = function _openConversationFocusLink() {
               ({ guildId: c0, channelId: c1, conversationId: c2, messageId: c3 } = closure_0);
               messageId = 1;
               c4 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === messageId) {
             if (arg0 === 1) {

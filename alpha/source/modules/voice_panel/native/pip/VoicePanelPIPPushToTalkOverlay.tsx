@@ -1,28 +1,28 @@
-// Module ID: 20019
-// Function ID: 20020
+// Module ID: 20080
+// Function ID: 20081
 // Name: VoicePanelPIPPushToTalkOverlay
-// Dependencies: [32, 19, 17, 2136, 11594, 21, 1658, 6657, 1188, 5189, 575, 11582, 11604, 11593, 5722, 19860, 6970, 1711, 20020, 2]
+// Dependencies: [32, 19, 17, 2137, 11621, 21, 1659, 6671, 1188, 5204, 575, 11608, 11631, 11620, 5736, 19922, 6984, 1712, 20081, 2]
 // Exports: default
 
-// Module 20019 (VoicePanelPIPPushToTalkOverlay)
+// Module 20080 (VoicePanelPIPPushToTalkOverlay)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import _mod1711 from "module_1711" /* 1711 */;
-import spring_spring from "spring/spring" /* 5722 */;
-import NativeViewDefault from "NativeView" /* 6657 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11593 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11594 */;
-import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 11604 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import _mod1712 from "module_1712" /* 1712 */;
+import spring_spring from "spring/spring" /* 5736 */;
+import NativeViewDefault from "NativeView" /* 6671 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11620 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11621 */;
+import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 11631 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import MediaEngineStore from "MediaEngineStore" /* 2136 */;
+import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
 
-const module_1658_mod = _mod1658;
+const module_1659_mod = _mod1659;
 let flag, importDefault, tmp2, tmp3;
 
 let c9;
@@ -32,16 +32,16 @@ let obj2;
 let size;
 let tmp;
 let tmp4;
-const LegacyBaseButton = tmp(6970);
-const VoicePanelPIPUtils = tmp(19860);
-const AssetRegistryDefault = tmp4(20020);
+const LegacyBaseButton = tmp(6984);
+const VoicePanelPIPUtils = tmp(19922);
+const AssetRegistryDefault = tmp4(20081);
 const StyleSheet = react_native.StyleSheet;
 const PUSH_TO_TALK_PIP_PHYSICS = VoicePanelConstants.PUSH_TO_TALK_PIP_PHYSICS;
 ({ jsx: metroImportDefault, Fragment: metroImportAll, jsxs: c9 } = Fragment);
-let module_1658 = module_1658_mod;
-const NativeView = module_1658.createAnimatedComponent(NativeViewDefault);
-module_1658 = module_1658_mod;
-let closure_11 = module_1658.createAnimatedComponent(native.Icon);
+let module_1659 = module_1659_mod;
+const NativeView = module_1659.createAnimatedComponent(NativeViewDefault);
+module_1659 = module_1659_mod;
+let closure_11 = module_1659.createAnimatedComponent(native.Icon);
 const hitSlop = { top: 6, bottom: 6, left: 6, right: 6 };
 let createStyles = createStyles_mod;
 let obj = { iconContainer: size, overlay: obj2 };
@@ -96,7 +96,7 @@ export default function VoicePanelPIPPushToTalkOverlay() {
   const pIPState = obj.usePIPState();
   const isDockEnabled = react.useContext(VoicePanelStateContextDefault).isDockEnabled;
   const tmp5 = closure_13();
-  const obj3 = _mod1658;
+  const obj3 = _mod1659;
   const sharedValue = obj3.useSharedValue(false);
   importDefault = react.useRef(false);
   let items = [sharedValue];
@@ -116,7 +116,7 @@ export default function VoicePanelPIPPushToTalkOverlay() {
   require = tmp9;
   const WHITE = nativeDefault.unsafe_rawColors.WHITE;
   const BLACK = nativeDefault.unsafe_rawColors.BLACK;
-  const tmp10 = _mod1658;
+  const tmp10 = _mod1659;
   let items2 = [closure_14, tmp8, 48, 32, , , ];
   const useAnimatedStyle = tmp10.useAnimatedStyle;
   items2[4] = spring_spring.withSpring;
@@ -158,8 +158,8 @@ export default function VoicePanelPIPPushToTalkOverlay() {
   VoicePanelPIPPushToTalkOverlayTsx1.__initData = tmp12;
   const animatedStyle = useAnimatedStyle(VoicePanelPIPPushToTalkOverlayTsx1);
   let items4 = [closure_15, , , , , ];
-  const useAnimatedStyle2 = _mod1658.useAnimatedStyle;
-  _mod1658;
+  const useAnimatedStyle2 = _mod1659.useAnimatedStyle;
+  _mod1659;
   items4[1] = spring_spring.withSpring;
   items4[2] = tmp8;
   items4[3] = BLACK;
@@ -183,8 +183,8 @@ export default function VoicePanelPIPPushToTalkOverlay() {
   VoicePanelPIPPushToTalkOverlayTsx2.__initData = tmp21;
   const animatedStyle2 = useAnimatedStyle2(VoicePanelPIPPushToTalkOverlayTsx2);
   const items6 = [closure_16, , , , , , ];
-  const useAnimatedStyle3 = _mod1658.useAnimatedStyle;
-  _mod1658;
+  const useAnimatedStyle3 = _mod1659.useAnimatedStyle;
+  _mod1659;
   items6[1] = spring_spring.withSpring;
   items6[2] = tmp8;
   items6[3] = tmp11;
@@ -236,7 +236,7 @@ export default function VoicePanelPIPPushToTalkOverlay() {
     const items = [closure_17, , ];
     const onEnd = TapResult.maxDistance(30).onEnd;
     TapResult.maxDistance(30);
-    items[1] = _mod1711.scheduleOnRN;
+    items[1] = _mod1712.scheduleOnRN;
     items[2] = tmp9;
     let c0;
     let c1;
@@ -264,7 +264,7 @@ export default function VoicePanelPIPPushToTalkOverlay() {
     const result = maxPointersResult.shouldCancelWhenOutside(false);
     const items2 = [closure_18, , ];
     const onBegin = result.onBegin;
-    items2[1] = _mod1711.scheduleOnRN;
+    items2[1] = _mod1712.scheduleOnRN;
     items2[2] = tmp9;
     c0 = undefined;
     c1 = undefined;
@@ -282,7 +282,7 @@ export default function VoicePanelPIPPushToTalkOverlay() {
     const items4 = [closure_19, , ];
     const onFinalize = onBegin(VoicePanelPIPPushToTalkOverlayTsx5).onFinalize;
     onBegin(VoicePanelPIPPushToTalkOverlayTsx5);
-    items4[1] = _mod1711.scheduleOnRN;
+    items4[1] = _mod1712.scheduleOnRN;
     items4[2] = tmp9;
     c0 = undefined;
     c1 = undefined;

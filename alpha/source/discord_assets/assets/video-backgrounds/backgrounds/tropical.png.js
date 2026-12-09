@@ -1,8 +1,8 @@
-// Module ID: 5583
-// Function ID: 5584
+// Module ID: 5597
+// Function ID: 5598
 // Dependencies: [2]
 
-// Module 5583
+// Module 5597
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/video-backgrounds/backgrounds/tropical.png.js");

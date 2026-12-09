@@ -1,12 +1,12 @@
-// Module ID: 2075
-// Function ID: 2076
+// Module ID: 2076
+// Function ID: 2077
 // Name: updateRules
-// Dependencies: [19, 21, 2073, 2]
+// Dependencies: [19, 21, 2074, 2]
 // Exports: default
 
-// Module 2075 (updateRules)
+// Module 2076 (updateRules)
 import Fragment from "Fragment" /* 21 */;
-import _mod2073 from "module_2073" /* 2073 */;
+import _mod2074 from "module_2074" /* 2074 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -14,9 +14,9 @@ const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("../discord_common/js/packages/i18n/updateRules.web.tsx");
 
 export default function updateRules(paragraph) {
-  paragraph.heading = _mod2073.defaultRules.heading;
-  paragraph.lheading = _mod2073.defaultRules.lheading;
-  paragraph.list = _mod2073.defaultRules.list;
+  paragraph.heading = _mod2074.defaultRules.heading;
+  paragraph.lheading = _mod2074.defaultRules.lheading;
+  paragraph.list = _mod2074.defaultRules.list;
   let obj = {
     react: function Paragraph(content, fn, key) {
       return <p key={arg2.key}>{arg1(arg0.content, arg2)}</p>;
@@ -36,7 +36,7 @@ export default function updateRules(paragraph) {
         obj.onClick = context.context[context.target];
       }
       if (null == obj.onClick) {
-        const obj2 = _mod2073;
+        const obj2 = _mod2074;
         obj.href = obj2.sanitizeUrl(context.target);
         obj.target = "_blank";
         const sanitizeUrlResult = obj2.sanitizeUrl(context.target);

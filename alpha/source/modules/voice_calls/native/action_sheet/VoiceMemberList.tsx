@@ -1,35 +1,35 @@
-// Module ID: 14592
-// Function ID: 14593
+// Module ID: 14617
+// Function ID: 14618
 // Name: VoiceMemberList
-// Dependencies: [32, 5, 19, 17, 5037, 1408, 5771, 5121, 1389, 5400, 1071, 1192, 7600, 1082, 21, 5189, 9074, 14349, 504, 8190, 14023, 1113, 10812, 12069, 10662, 5711, 11071, 7613, 2023, 6023, 12173, 9061, 14593, 14594, 1499, 14601, 5365, 12, 5620, 5762, 5250, 14602, 7389, 2]
+// Dependencies: [32, 5, 19, 17, 5052, 1408, 5785, 5136, 1389, 5414, 1071, 1192, 7614, 1082, 21, 5204, 9090, 14373, 504, 8206, 14047, 1113, 10830, 12104, 10675, 5725, 11090, 7627, 2024, 6037, 12208, 9077, 14618, 14619, 1500, 14626, 5379, 12, 5634, 5776, 5264, 14627, 7403, 2]
 // Exports: default
 
-// Module 14592 (VoiceMemberList)
+// Module 14617 (VoiceMemberList)
 import Constants2 from "Constants" /* 1082 */;
 import FormConstants from "FormConstants" /* 1192 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5762 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7600 */;
-import _mod8190 from "module_8190" /* 8190 */;
-import GuildEventVoiceBannerDefault from "GuildEventVoiceBanner" /* 9074 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10662 */;
-import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12069 */;
-import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14349 */;
-import VoiceMemberUser from "VoiceMemberUser" /* 14594 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5776 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7614 */;
+import _mod8206 from "module_8206" /* 8206 */;
+import GuildEventVoiceBannerDefault from "GuildEventVoiceBanner" /* 9090 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10675 */;
+import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12104 */;
+import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14373 */;
+import VoiceMemberUser from "VoiceMemberUser" /* 14619 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5037 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5052 */;
 import UserRecord from "UserRecord" /* 1408 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5771 */;
-import PermissionStore from "PermissionStore" /* 5121 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5785 */;
+import PermissionStore from "PermissionStore" /* 5136 */;
 import UserStore from "UserStore" /* 1389 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5400 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5414 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -45,10 +45,10 @@ let closure_23;
 let metroImportAll;
 let metroImportDefault;
 let tmp;
-const AssetRegistryDefault = tmp(10812);
+const AssetRegistryDefault = tmp(10830);
 function ItemSeparator() {
   const obj = { style: closure_24().rowFormDivider };
-  return closure_21(_mod8190.FormDivider, obj);
+  return closure_21(_mod8206.FormDivider, obj);
 }
 function VoiceMemberListSectionHeader(title) {
   let Text;
@@ -228,9 +228,9 @@ let closure_26 = react.memo(function Footer(channel) {
               }
             }
       };
-      const FormRow = tmp4(8190).FormRow;
-      obj3 = { accessibilityLabel: intl.string(channel(1113).t["6Qgrev"]), accessibilityHidden: true, source: AssetRegistryDefault, size: channel(14023).CircularIconButton.Sizes.MEDIUM_32 };
-      CircularIconButton = tmp4(14023).CircularIconButton;
+      const FormRow = tmp4(8206).FormRow;
+      obj3 = { accessibilityLabel: intl.string(channel(1113).t["6Qgrev"]), accessibilityHidden: true, source: AssetRegistryDefault, size: channel(14047).CircularIconButton.Sizes.MEDIUM_32 };
+      CircularIconButton = tmp4(14047).CircularIconButton;
       intl = tmp4(1113).intl;
       intl2 = tmp4(1113).intl;
       items[1] = closure_21(FormRow, obj2);
@@ -255,7 +255,7 @@ export default function VoiceMemberList(channel) {
   let obj6;
   let reduced;
   let tmp25Result2;
-  const f107671 = (user) => stateFromStoresArray.includes(user.user.id);
+  const f107968 = (user) => stateFromStoresArray.includes(user.user.id);
   channel = channel.channel;
   let flag = channel.isActionSheet;
   if (flag === undefined) {
@@ -329,8 +329,8 @@ export default function VoiceMemberList(channel) {
           str = "";
         }
         const tmp3Result = flag(tmp4[37]);
-        [arr10, arr11] = _slicedToArray(tmp3Result.partition(stateFromStores, f107671), 2);
-        const tmp15 = _slicedToArray(tmp3Result.partition(stateFromStores, f107671), 2);
+        [arr10, arr11] = _slicedToArray(tmp3Result.partition(stateFromStores, f107968), 2);
+        const tmp15 = _slicedToArray(tmp3Result.partition(stateFromStores, f107968), 2);
         if (arr10.length > 0) {
           const push = items5.push;
           const obj5 = { type: constants4.SPECTATING, title: intl.formatToPlainString(channel(tmp4[21]).t.Fb0eT9, obj6), data: arr10 };
@@ -400,7 +400,7 @@ export default function VoiceMemberList(channel) {
                     const obj2 = { children: items };
                     items = [callback1(obj), ];
                     const obj3 = { style: rowFormDivider.rowFormDivider };
-                    items[1] = closure_21(_mod8190.FormDivider, obj3);
+                    items[1] = closure_21(_mod8206.FormDivider, obj3);
                     return authStore5(sidebars, obj2);
                   }
                 },
@@ -419,7 +419,7 @@ export default function VoiceMemberList(channel) {
                       let result;
                       const tmp = undefined !== items5[arg0].data[arg1].url && undefined !== items5[arg0].data[arg1].applicationId;
                       if (tmp) {
-                        const tmp9Result = tmp9(14593);
+                        const tmp9Result = tmp9(14618);
                         result = tmp9Result.calculateActivityRowHeight(tmp8);
                       } else {
                         const voiceState = tmp7.voiceState;

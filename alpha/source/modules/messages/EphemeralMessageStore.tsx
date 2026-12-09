@@ -1,20 +1,20 @@
-// Module ID: 6118
-// Function ID: 6119
+// Module ID: 6132
+// Function ID: 6133
 // Name: EphemeralMessageStore
-// Dependencies: [5038, 1071, 1407, 6119, 504, 572, 2]
+// Dependencies: [5053, 1071, 1407, 6133, 504, 572, 2]
 
-// Module 6118 (EphemeralMessageStore)
+// Module 6132 (EphemeralMessageStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
 import size from "module_2" /* 2 */;
 
 let set;
 
 let tmp;
-const MessageRecordUtils = tmp(6119);
+const MessageRecordUtils = tmp(6133);
 function dropChannelIfEmpty(channelId, value) {
   if (0 === value.size) {
     map.delete(channelId);

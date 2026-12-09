@@ -1,17 +1,17 @@
-// Module ID: 12173
-// Function ID: 12174
+// Module ID: 12208
+// Function ID: 12209
 // Name: handleJoinEmbeddedActivity
-// Dependencies: [5, 2170, 5038, 5092, 1389, 5037, 2149, 12174, 5110, 9855, 12175, 12178, 11740, 12185, 12186, 12187, 9901, 2]
+// Dependencies: [5, 2171, 5053, 5107, 1389, 5052, 2150, 12209, 5125, 9871, 12210, 12213, 11772, 12220, 12221, 12222, 9917, 2]
 // Exports: default
 
-// Module 12173 (handleJoinEmbeddedActivity)
-import Constants from "Constants" /* 2149 */;
+// Module 12208 (handleJoinEmbeddedActivity)
+import Constants from "Constants" /* 2150 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2170 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
+import ApplicationStore from "ApplicationStore" /* 2171 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
 import UserStore from "UserStore" /* 1389 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5037 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5052 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -81,7 +81,7 @@ let obj = function _handleJoinEmbeddedActivityInternal() {
               let closure_17;
               analyticsLocations = 1;
               componentId = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === analyticsLocations) {
             if (arg0 === 1) {

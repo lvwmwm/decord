@@ -1,10 +1,10 @@
-// Module ID: 1495
-// Function ID: 1496
+// Module ID: 1496
+// Function ID: 1497
 // Name: MediaAnimationUtils
 // Dependencies: [2]
 // Exports: getAnimatedMediaUrl, isMediaAnimated, needsAnimatedMediaProxyParam, needsAnimatedWebPFormat
 
-// Module 1495 (MediaAnimationUtils)
+// Module 1496 (MediaAnimationUtils)
 import size from "module_2" /* 2 */;
 
 let tmp2 = /\.gif($|\?|#)/i;

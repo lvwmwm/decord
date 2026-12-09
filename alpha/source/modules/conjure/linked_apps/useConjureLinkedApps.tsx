@@ -1,15 +1,15 @@
-// Module ID: 18995
-// Function ID: 18996
+// Module ID: 19046
+// Function ID: 19047
 // Name: useConjureLinkedApps
-// Dependencies: [5, 32, 19, 5373, 504, 7760, 18996, 1113, 4340, 2]
+// Dependencies: [5, 32, 19, 5387, 504, 7774, 19047, 1113, 4345, 2]
 // Exports: default
 
-// Module 18995 (useConjureLinkedApps)
-import ConjureActionCreators from "ConjureActionCreators" /* 7760 */;
+// Module 19046 (useConjureLinkedApps)
+import ConjureActionCreators from "ConjureActionCreators" /* 7774 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ConjureProjectStore_mod from "ConjureProjectStore" /* 5373 */;
+import ConjureProjectStore_mod from "ConjureProjectStore" /* 5387 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -98,10 +98,10 @@ export default function useConjureLinkedApps(projectId, arg1) {
   const items4 = [ConjureProjectStore];
   const items5 = [projectId];
   const stateFromStoresArray = obj3.useStateFromStoresArray(items4, () => {
-    const f136095 = (id) => id.id;
+    const f136510 = (id) => id.id;
     const items = [...ConjureProjectStore.getOwnedProjects(), ...ConjureProjectStore.getSharedWithMeProjects(), ...ConjureProjectStore.getRailProjects()];
-    const items1 = [...new Set(items.map(f136095))];
-    new Set(items.map(f136095));
+    const items1 = [...new Set(items.map(f136510))];
+    new Set(items.map(f136510));
     const found = items1.filter((item) => item !== current);
     return found.sort();
   }, items5);
@@ -330,7 +330,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
     let c6 = 0;
     let c4 = 0;
     return (async (arg0, value) => {
-      let obj6;
+      let obj5;
       let tmp;
       if (c6 === 2) {
         c6 = 3;
@@ -361,9 +361,9 @@ export default function useConjureLinkedApps(projectId, arg1) {
               c5 = 2;
               c6 = 1;
               const obj4 = { build };
-              const obj5 = { value: obj6.linkConjureApp(closure_0, closure_0, obj4), done: false };
-              obj6 = closure_0(callers[6]);
-              return obj5;
+              const obj6 = { value: obj5.linkConjureApp(closure_0, closure_0, obj4), done: false };
+              obj5 = closure_0(callers[6]);
+              return obj6;
             }
           } else if (1 === c5) {
             c4 = 0;
@@ -371,7 +371,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
               closure_1_7(true);
             }
             c6 = 3;
-            return { value: undefined, done: true };
+            return { value: false, done: true };
           } else if (arg0 === 1) {
             c6 = 3;
             throw value;
@@ -395,7 +395,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
               }));
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: true, done: true };
           }
         } catch (tmp20) {
           if (0 === c4) {
@@ -414,7 +414,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
   }, items13);
   const useCallback2 = obj.useCallback;
   _require = _asyncToGenerator(async (arg0, value) => {
-    let obj3;
+    let obj2;
     let v0;
     closure_0 = arg0;
     if (c5 === 2) {
@@ -424,8 +424,8 @@ export default function useConjureLinkedApps(projectId, arg1) {
       if (arg0 === 1) {
         throw value;
       } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
+        const obj3 = { value, done: true };
+        return obj3;
       } else {
         return { value: "JSON", done: null };
       }
@@ -449,8 +449,8 @@ export default function useConjureLinkedApps(projectId, arg1) {
             c3 = 1;
             c4 = 2;
             c5 = 1;
-            const obj5 = { value: obj3.unlinkConjureApp(closure_0, closure_0), done: false };
-            obj3 = closure_0(callers[6]);
+            const obj5 = { value: obj2.unlinkConjureApp(closure_0, closure_0), done: false };
+            obj2 = closure_0(callers[6]);
             return obj5;
           }
         } else if (1 === c4) {
@@ -459,8 +459,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
             closure_1_7(true);
           }
           c5 = 3;
-          const obj6 = { value: undefined, done: true };
-          return obj6;
+          return { value: false, done: true };
         } else if (arg0 === 1) {
           c5 = 3;
           throw value;
@@ -476,7 +475,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
             c3((arr) => arr.filter((project_id) => project_id.project_id !== closure_1_0));
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: true, done: true };
         }
       } catch (tmp28) {
         if (0 === c3) {
@@ -499,7 +498,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
   if (name == null) {
     let intl = tmp28(tmp29[7]).intl;
     let obj6 = { projectId };
-    name = intl.formatToPlainString(require("module_4340").HHCa93, obj6);
+    name = intl.formatToPlainString(require("module_4345").HHCa93, obj6);
   }
   const obj9 = { name, project: stateFromStores1, live: null, hasPreview: null, callers, targets: first1, projects: stateFromStoresObject, names: memo, failed: first2, saved: first3, setBuild: callback, remove: callback2 };
   if (stateFromStores1 == null) {

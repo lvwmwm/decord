@@ -1,19 +1,17 @@
-// Module ID: 11497
-// Function ID: 11498
+// Module ID: 11516
+// Function ID: 11517
 // Name: GameOrganizationInviteStore
-// Dependencies: [11498, 11499, 11500, 504, 572, 2]
+// Dependencies: [11517, 11518, 11519, 504, 572, 2]
 
-// Module 11497 (GameOrganizationInviteStore)
+// Module 11516 (GameOrganizationInviteStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GameOrganizationModels from "GameOrganizationModels" /* 11499 */;
-import fromServerGameOrganization from "fromServerGameOrganization" /* 11500 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11498 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11517 */;
+import GameOrganizationModels from "GameOrganizationModels" /* 11518 */;
+import fromServerGameOrganization from "fromServerGameOrganization" /* 11519 */;
 import size from "module_2" /* 2 */;
 
-let c2;
-let c3;
-({ GameOrganizationCharacterMode: c2, GameOrganizationInviteStates: c3 } = GameOrganizationInviteConstants);
+const constants = GameOrganizationInviteConstants.GameOrganizationInviteStates;
 let map = new Map();
 let set = new Set();
 const Store = get_initializedDefault.Store;
@@ -47,43 +45,26 @@ let obj = {
       const self = this;
       const self2 = this;
       map = new Map(map);
-      const obj = { code, state: constants2.RESOLVING };
+      const obj = { code, state: constants.RESOLVING };
       const result = map.set(code, obj);
     }
   },
   GAME_ORGANIZATION_INVITE_RESOLVE_SUCCESS: function handleResolveSuccess(invite) {
     let application;
-    let character_mode;
-    let display_noun;
     let game_organization;
     let guild;
     let obj2;
     let obj3;
-    let tmp2Result;
+    let obj4;
     invite = invite.invite;
     const code = invite.code;
     map = new Map(map);
-    const application_config = invite.application_config;
-    const obj = { code: invite.code, state: constants2.RESOLVED, inviterId: invite.inviter_id, accepted: invite.accepted, guildId: invite.guild.id, organization: obj2.gameOrganizationFromServer(game_organization), application: obj3.fromServerGameOrganizationApplication(application), displayNoun: display_noun, characterMode: character_mode, linkedGuild: tmp2Result.fromServerGameOrganizationGuild(guild) };
+    const obj = { code: invite.code, state: constants.RESOLVED, inviterId: invite.inviter_id, accepted: invite.accepted, guildId: invite.guild.id, organization: obj2.gameOrganizationFromServer(game_organization), application: obj3.fromServerGameOrganizationApplication(application), linkedGuild: obj4.fromServerGameOrganizationGuild(guild) };
     set = map.set;
     ({ game_organization, application, guild } = invite);
     obj2 = GameOrganizationModels;
-    display_noun = undefined;
     obj3 = fromServerGameOrganization;
-    if (application_config != null) {
-      display_noun = application_config.display_noun;
-    }
-    if (display_noun == null) {
-      display_noun = null;
-    }
-    character_mode = undefined;
-    if (application_config != null) {
-      character_mode = application_config.character_mode;
-    }
-    if (character_mode == null) {
-      character_mode = constants.SINGLE;
-    }
-    tmp2Result = fromServerGameOrganization;
+    obj4 = fromServerGameOrganization;
     const result = set(code, obj);
   },
   GAME_ORGANIZATION_INVITE_RESOLVE_FAILURE: function handleResolveFailure(arg0) {
@@ -95,8 +76,8 @@ let obj = {
     if (value != null) {
       state = value.state;
     }
-    const tmp3 = constants2;
-    if (state === constants2.RESOLVED) {
+    const tmp3 = constants;
+    if (state === constants.RESOLVED) {
       if (404 !== error.status) {
         return false;
       }
@@ -112,7 +93,7 @@ let obj = {
     if (value != null) {
       state = value.state;
     }
-    if (state !== constants2.RESOLVED) {
+    if (state !== constants.RESOLVED) {
       return false;
     } else {
       const _Map = Map;

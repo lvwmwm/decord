@@ -1,12 +1,12 @@
-// Module ID: 8009
-// Function ID: 8010
+// Module ID: 8023
+// Function ID: 8024
 // Name: ManualReviewFallbackGate
-// Dependencies: [5, 8010, 8016, 8017, 2]
+// Dependencies: [5, 8024, 8030, 8031, 2]
 // Exports: shouldShowManualReviewFallback
 
-// Module 8009 (ManualReviewFallbackGate)
-import ManualAgeAssuranceFallbackExperiment from "ManualAgeAssuranceFallbackExperiment" /* 8010 */;
-import AgeVerificationMethodsV2ActionCreators from "AgeVerificationMethodsV2ActionCreators" /* 8016 */;
+// Module 8023 (ManualReviewFallbackGate)
+import ManualAgeAssuranceFallbackExperiment from "ManualAgeAssuranceFallbackExperiment" /* 8024 */;
+import AgeVerificationMethodsV2ActionCreators from "AgeVerificationMethodsV2ActionCreators" /* 8030 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

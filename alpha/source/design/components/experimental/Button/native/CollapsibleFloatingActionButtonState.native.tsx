@@ -1,11 +1,11 @@
-// Module ID: 9108
-// Function ID: 9109
+// Module ID: 9124
+// Function ID: 9125
 // Name: CollapsibleFloatingActionButtonState
-// Dependencies: [19, 1658, 2]
+// Dependencies: [19, 1659, 2]
 // Exports: useCollapsibleFloatingActionButtonScroll, useCollapsibleFloatingActionButtonState
 
-// Module 9108 (CollapsibleFloatingActionButtonState)
-import _mod1658 from "module_1658" /* 1658 */;
+// Module 9124 (CollapsibleFloatingActionButtonState)
+import _mod1659 from "module_1659" /* 1659 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -17,7 +17,7 @@ let result = size.fileFinishedImporting("design/components/experimental/Button/n
 export function useCollapsibleFloatingActionButtonState() {
   let obj2;
   const obj = { collapseText: obj2.useSharedValue(0) };
-  obj2 = _mod1658;
+  obj2 = _mod1659;
   return obj;
 }
 export function useCollapsibleFloatingActionButtonScroll(collapsibleFloatingActionButtonState, point) {
@@ -32,7 +32,7 @@ export function useCollapsibleFloatingActionButtonScroll(collapsibleFloatingActi
   if (point === undefined) {
     num = 0;
   }
-  let obj = _mod1658;
+  let obj = _mod1659;
   const sharedValue = obj.useSharedValue(num);
   const items = [closure_3, num, sharedValue, 10, collapseText, 10];
   let c0;

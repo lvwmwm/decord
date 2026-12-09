@@ -1,11 +1,11 @@
-// Module ID: 18477
-// Function ID: 18478
+// Module ID: 18502
+// Function ID: 18503
 // Name: InterestPickerGameAvailability
-// Dependencies: [6783, 2]
+// Dependencies: [6797, 2]
 // Exports: isInterestPickerGameAvailable
 
-// Module 18477 (InterestPickerGameAvailability)
-import utils from "utils" /* 6783 */;
+// Module 18502 (InterestPickerGameAvailability)
+import utils from "utils" /* 6797 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/waterwheels/interest/native/InterestPickerGameAvailability.tsx");

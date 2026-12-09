@@ -1,9 +1,9 @@
-// Module ID: 10192
-// Function ID: 10193
+// Module ID: 10206
+// Function ID: 10207
 // Name: AppleProductIds
 // Dependencies: [2]
 
-// Module 10192 (AppleProductIds)
+// Module 10206 (AppleProductIds)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/AppleProductIds.tsx");

@@ -1,19 +1,19 @@
-// Module ID: 14822
-// Function ID: 14823
+// Module ID: 14847
+// Function ID: 14848
 // Name: InviteEmbed
-// Dependencies: [5809, 1389, 1071, 5822, 14823, 5820, 14827, 14829, 14830, 14833, 14835, 2]
+// Dependencies: [5823, 1389, 1071, 5836, 14848, 5834, 14852, 14854, 14855, 14858, 14860, 2]
 // Exports: createInviteEmbed
 
-// Module 14822 (InviteEmbed)
-import InviteTypeUtils from "InviteTypeUtils" /* 5820 */;
-import Constants2 from "Constants" /* 5822 */;
-import GuildInvite from "GuildInvite" /* 14823 */;
-import GroupDMInvite from "GroupDMInvite" /* 14827 */;
-import FriendInvite from "FriendInvite" /* 14829 */;
-import GuildScheduledEventEmbed from "GuildScheduledEventEmbed" /* 14830 */;
-import EmbeddedActivityInviteEmbed from "EmbeddedActivityInviteEmbed" /* 14833 */;
-import GuildProfileInvite from "GuildProfileInvite" /* 14835 */;
-import InviteStore from "InviteStore" /* 5809 */;
+// Module 14847 (InviteEmbed)
+import InviteTypeUtils from "InviteTypeUtils" /* 5834 */;
+import Constants2 from "Constants" /* 5836 */;
+import GuildInvite from "GuildInvite" /* 14848 */;
+import GroupDMInvite from "GroupDMInvite" /* 14852 */;
+import FriendInvite from "FriendInvite" /* 14854 */;
+import GuildScheduledEventEmbed from "GuildScheduledEventEmbed" /* 14855 */;
+import EmbeddedActivityInviteEmbed from "EmbeddedActivityInviteEmbed" /* 14858 */;
+import GuildProfileInvite from "GuildProfileInvite" /* 14860 */;
+import InviteStore from "InviteStore" /* 5823 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -26,7 +26,6 @@ const result = size.fileFinishedImporting("modules/messages/native/renderer/row_
 
 export function createInviteEmbed(author, code, theme) {
   const invite = InviteStore.getInvite(code);
-  const obj = InviteStore;
   if (null == invite) {
     return null;
   } else {
@@ -42,19 +41,23 @@ export function createInviteEmbed(author, code, theme) {
       if (invite.state !== constants.EXPIRED) {
         if (invite.state !== constants.BANNED) {
           if (invite.state === constants.ERROR) {
-            let erroredGuildInvite;
-            const inviteError = obj.getInviteError(code);
-            if (null == inviteError) {
-              const obj11 = GuildInvite;
-              erroredGuildInvite = obj11.createErroredGuildInvite(code, tmp26, theme);
-            } else if (inviteError.code === hasOwnProperty.INVITES_DISABLED) {
-              const obj10 = GuildInvite;
-              erroredGuildInvite = obj10.createDisabledGuildInvite(invite, theme);
+            if (InviteStore.isTransientResolveFailure(code)) {
+              return null;
             } else {
-              const obj9 = GuildInvite;
-              erroredGuildInvite = obj9.createErroredGuildInvite(code, tmp26, theme);
+              let erroredGuildInvite;
+              const inviteError = obj.getInviteError(code);
+              if (null == inviteError) {
+                const obj11 = GuildInvite;
+                erroredGuildInvite = obj11.createErroredGuildInvite(code, tmp26, theme);
+              } else if (inviteError.code === hasOwnProperty.INVITES_DISABLED) {
+                const obj10 = GuildInvite;
+                erroredGuildInvite = obj10.createDisabledGuildInvite(invite, theme);
+              } else {
+                const obj9 = GuildInvite;
+                erroredGuildInvite = obj9.createErroredGuildInvite(code, tmp26, theme);
+              }
+              return erroredGuildInvite;
             }
-            return erroredGuildInvite;
           } else {
             const obj14 = InviteTypeUtils;
             const inviteType = obj14.getInviteType(invite);

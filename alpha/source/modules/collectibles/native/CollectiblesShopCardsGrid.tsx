@@ -1,18 +1,18 @@
-// Module ID: 17965
-// Function ID: 17966
+// Module ID: 17989
+// Function ID: 17990
 // Name: CollectiblesShopCardsGrid
-// Dependencies: [19, 17, 8289, 21, 5189, 9467, 8682, 17964, 12, 2]
+// Dependencies: [19, 17, 8305, 21, 5204, 9483, 8698, 17988, 12, 2]
 // Exports: default
 
-// Module 17965 (CollectiblesShopCardsGrid)
+// Module 17989 (CollectiblesShopCardsGrid)
 import _modDef12 from "module_12" /* 12 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8682 */;
-import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9467 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8698 */;
+import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9483 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8289 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8305 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
 
 const CollectiblesShopCardV2Default = CollectiblesShopCardV2;
@@ -68,7 +68,7 @@ export default function CollectiblesShopCardsGrid(products) {
   ({ disableBundleStaticBackground: react, muteBundleStaticBackground: closure_4 } = products);
   ({ onScroll, paddingTop, paddingBottom, header } = products);
   const rowContainer = closure_9();
-  let obj = products(17964);
+  let obj = products(17988);
   const cardLayout = obj.useCardLayout();
   const columns = cardLayout.columns;
   const cardWidth = cardLayout.cardWidth;
@@ -78,9 +78,9 @@ export default function CollectiblesShopCardsGrid(products) {
     const obj = _modDef12;
     return obj.chunk(products, columns);
   }, items);
-  const obj2 = { accessibilityLabel, accessibilityRole: "list", scrollEnabled, showsVerticalScrollIndicator: false, onScroll, ref, onLayout, contentContainerStyle: { gap: products(9467).COLLECTIBLES_SHOP_CARD_GAP, paddingTop, paddingBottom, width: rowWidth, alignSelf: "center" }, children: items1 };
+  const obj2 = { accessibilityLabel, accessibilityRole: "list", scrollEnabled, showsVerticalScrollIndicator: false, onScroll, ref, onLayout, contentContainerStyle: { gap: products(9483).COLLECTIBLES_SHOP_CARD_GAP, paddingTop, paddingBottom, width: rowWidth, alignSelf: "center" }, children: items1 };
   items1 = [header, ];
-  ({ gap: products(9467).COLLECTIBLES_SHOP_CARD_GAP, paddingTop, paddingBottom, width: rowWidth, alignSelf: "center" });
+  ({ gap: products(9483).COLLECTIBLES_SHOP_CARD_GAP, paddingTop, paddingBottom, width: rowWidth, alignSelf: "center" });
   items1[1] = memo.map((arr, index) => {
     let closure_0 = index;
     let obj = {

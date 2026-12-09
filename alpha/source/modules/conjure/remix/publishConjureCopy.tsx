@@ -1,17 +1,18 @@
-// Module ID: 10774
-// Function ID: 10775
+// Module ID: 10788
+// Function ID: 10789
 // Name: publishConjureCopy
-// Dependencies: [5, 5373, 1071, 10775, 7760, 7802, 10763, 10777, 10779, 10794, 1113, 4340, 572, 10789, 1099, 8944, 2]
+// Dependencies: [5, 5387, 1071, 10789, 7774, 7776, 10776, 10791, 10793, 10809, 1113, 4345, 572, 10803, 1099, 8960, 10787, 10820, 2]
 // Exports: openConjureCopy, publishConjureCopy
 
-// Module 10774 (publishConjureCopy)
+// Module 10788 (publishConjureCopy)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1099 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7760 */;
-import transitionToGuild from "transitionToGuild" /* 8944 */;
-import conjurePreviewModes from "conjurePreviewModes" /* 10775 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7774 */;
+import transitionToGuild from "transitionToGuild" /* 8960 */;
+import useConjureCopyWidgetSetup from "useConjureCopyWidgetSetup" /* 10787 */;
+import conjurePreviewModes from "conjurePreviewModes" /* 10789 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5373 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
 import size from "module_2" /* 2 */;
 
 let c5, closure_5, closure_7, message2;
@@ -367,12 +368,19 @@ export { allowConjureRemixPermissions };
 export function publishConjureCopy() {
   return obj(...arguments);
 }
-export function openConjureCopy(guildId, appChannelId) {
+export function openConjureCopy(projectId, guildId, appChannelId, openOwnProfileWidgets) {
   if (null != appChannelId) {
-    const obj2 = router_utils;
-    obj2.transitionTo(Routes.CHANNEL(guildId, appChannelId));
+    const obj4 = router_utils;
+    obj4.transitionTo(Routes.CHANNEL(guildId, appChannelId));
   } else {
     obj = transitionToGuild;
     obj.transitionToGuild(guildId);
+    const obj2 = useConjureCopyWidgetSetup;
+    const tmp2 = require;
+    if (obj2.hasProfileWidget(ConjureProjectStore.getProject(projectId))) {
+      const tmp2Result = tmp2(10820);
+      const conjureServerProfileWidgets = tmp2Result.fetchConjureServerProfileWidgets();
+      openOwnProfileWidgets(guildId);
+    }
   }
 }

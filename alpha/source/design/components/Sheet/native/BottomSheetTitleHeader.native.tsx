@@ -1,20 +1,20 @@
-// Module ID: 7598
-// Function ID: 7599
+// Module ID: 7612
+// Function ID: 7613
 // Name: BottomSheetTitleHeader
-// Dependencies: [32, 19, 17, 21, 5189, 575, 1499, 5702, 5711, 6832, 2]
+// Dependencies: [32, 19, 17, 21, 5204, 575, 1500, 5716, 5725, 6846, 2]
 // Exports: BottomSheetTitleHeader
 
-// Module 7598 (BottomSheetTitleHeader)
+// Module 7612 (BottomSheetTitleHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
-import useToken from "useToken" /* 5702 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import HeaderDebugOverlayDefault from "HeaderDebugOverlay" /* 6832 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
+import useToken from "useToken" /* 5716 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import HeaderDebugOverlayDefault from "HeaderDebugOverlay" /* 6846 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;

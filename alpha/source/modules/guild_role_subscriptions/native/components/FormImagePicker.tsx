@@ -1,19 +1,19 @@
-// Module ID: 20745
-// Function ID: 20746
+// Module ID: 20807
+// Function ID: 20808
 // Name: FormImagePicker
-// Dependencies: [5, 19, 17, 21, 5189, 575, 6529, 1451, 12462, 1113, 5907, 18951, 9996, 5711, 5725, 2]
+// Dependencies: [5, 19, 17, 21, 5204, 575, 6543, 1450, 12498, 1113, 5921, 19001, 10010, 5725, 5739, 2]
 // Exports: default
 
-// Module 20745 (FormImagePicker)
+// Module 20807 (FormImagePicker)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1451 */;
-import utils_UploadUtilsDefault from "utils/UploadUtils" /* 6529 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12462 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1450 */;
+import utils_UploadUtilsDefault from "utils/UploadUtils" /* 6543 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12498 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_2;
@@ -26,7 +26,7 @@ let obj4;
 let obj5;
 let size;
 let tmp6;
-const FastImageDefault = tmp6(5907);
+const FastImageDefault = tmp6(5921);
 function pickImage() {
   return obj(...arguments);
 }
@@ -168,7 +168,7 @@ class ImagePickerIcon {
       tmp10 = tmp12;
     } else {
       tmp10 = closure_6;
-      tmp12Result = closure_6(tmp9(18951).ImagePlusIcon, {});
+      tmp12Result = closure_6(tmp9(19001).ImagePlusIcon, {});
     }
     items3 = [tmp12Result, ];
     let tmp10Result = null != image && !flag;
@@ -179,7 +179,7 @@ class ImagePickerIcon {
         standalone = tmp.standaloneIcon;
       }
       items4[1] = standalone;
-      const obj4 = { style: items4, children: tmp10(image(9996).PencilIcon, { color: "#292b30", size: "sm" }) };
+      const obj4 = { style: items4, children: tmp10(image(10010).PencilIcon, { color: "#292b30", size: "sm" }) };
       tmp10Result = tmp10(tmp15, obj4);
     }
     items3[1] = tmp10Result;
@@ -227,7 +227,7 @@ export default function FormImagePicker(imageUploadSize) {
   items = [, ];
   obj = { style: tmp2.imageSelectionRow, children: items1 };
   const obj3 = { style: tmp2.imageDescription, variant: "body-sm/medium", color: "text-default", children: description };
-  items[0] = closure_6(tmp6(5711).Text, obj3);
+  items[0] = closure_6(tmp6(5725).Text, obj3);
   const obj4 = {
     text: stringResult,
     variant: "secondary",
@@ -237,7 +237,7 @@ export default function FormImagePicker(imageUploadSize) {
     size: "md",
     disabled
   };
-  items[1] = closure_6(tmp6(5725).Button, obj4);
+  items[1] = closure_6(tmp6(5739).Button, obj4);
   items1 = [closure_7(View, obj2), ];
   const obj5 = { disabled, imageUploadSize, image, setImage };
   const merged1 = Object.assign(merged);

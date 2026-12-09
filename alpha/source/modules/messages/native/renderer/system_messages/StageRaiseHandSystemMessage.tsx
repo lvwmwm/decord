@@ -1,18 +1,18 @@
-// Module ID: 8492
-// Function ID: 8493
+// Module ID: 8507
+// Function ID: 8508
 // Name: StageRaiseHandSystemMessage
-// Dependencies: [6029, 5038, 5121, 1071, 1113, 2194, 8410, 11, 5800, 8412, 8414, 2]
+// Dependencies: [6043, 5053, 5136, 1071, 1113, 2195, 8425, 11, 5814, 8427, 8429, 2]
 // Exports: createStageRaiseHandSystemMessage
 
-// Module 8492 (StageRaiseHandSystemMessage)
+// Module 8507 (StageRaiseHandSystemMessage)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import intl5 from "intl" /* 1113 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8410 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8412 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6029 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import PermissionStore from "PermissionStore" /* 5121 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8425 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8427 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6043 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import PermissionStore from "PermissionStore" /* 5136 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -61,7 +61,7 @@ export function createStageRaiseHandSystemMessage(message) {
     if (participant != null) {
       rtsState = participant.rtsState;
     }
-    canResult = rtsState === tmp(5800).RequestToSpeakStates.REQUESTED_TO_SPEAK;
+    canResult = rtsState === tmp(5814).RequestToSpeakStates.REQUESTED_TO_SPEAK;
   }
   if (canResult) {
     canResult = toISOStringResult === toISOStringResult1;
@@ -84,6 +84,6 @@ export function createStageRaiseHandSystemMessage(message) {
       tmp10 = obj5;
     }
   }
-  const merged = Object.assign(tmp6(8414)(message));
+  const merged = Object.assign(tmp6(8429)(message));
   return obj3;
 }

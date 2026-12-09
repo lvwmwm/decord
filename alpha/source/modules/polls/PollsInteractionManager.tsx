@@ -1,11 +1,11 @@
-// Module ID: 20310
-// Function ID: 20311
+// Module ID: 20369
+// Function ID: 20370
 // Name: PollsInteractionManager
-// Dependencies: [11747, 7566, 2]
+// Dependencies: [11779, 7580, 2]
 
-// Module 20310 (PollsInteractionManager)
-import PollsInteractionStore from "PollsInteractionStore" /* 11747 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
+// Module 20369 (PollsInteractionManager)
+import PollsInteractionStore from "PollsInteractionStore" /* 11779 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
 import size from "module_2" /* 2 */;
 
 const clearAllPollState = PollsInteractionStore.clearAllPollState;

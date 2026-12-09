@@ -1,28 +1,28 @@
-// Module ID: 19248
-// Function ID: 19249
+// Module ID: 19300
+// Function ID: 19301
 // Name: ConjurePlanExperiences
-// Dependencies: [19, 17, 21, 7864, 13813, 10620, 12035, 10807, 5189, 575, 5711, 6777, 19232, 1113, 4340, 19249, 19255, 19240, 2]
+// Dependencies: [19, 17, 21, 7878, 13837, 10633, 12070, 10825, 5204, 575, 5725, 6791, 19284, 1113, 4345, 19301, 19307, 19292, 2]
 // Exports: default
 
-// Module 19248 (ConjurePlanExperiences)
+// Module 19300 (ConjurePlanExperiences)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
-import _modDef4340 from "module_4340" /* 4340 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import AppsIcon2 from "AppsIcon" /* 6777 */;
-import GameControllerIcon from "GameControllerIcon" /* 7864 */;
-import UserCircleIcon from "UserCircleIcon" /* 10620 */;
-import ShieldIcon from "ShieldIcon" /* 10807 */;
-import RobotIcon from "RobotIcon" /* 12035 */;
-import WindowTopIcon from "WindowTopIcon" /* 13813 */;
-import conjurePlanExperienceSurfaces from "conjurePlanExperienceSurfaces" /* 19232 */;
-import conjurePlanFormat from "conjurePlanFormat" /* 19240 */;
-import conjurePlanExperienceSections from "conjurePlanExperienceSections" /* 19249 */;
-import ConjurePlanCommandText from "ConjurePlanCommandText" /* 19255 */;
+import _modDef4345 from "module_4345" /* 4345 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import AppsIcon2 from "AppsIcon" /* 6791 */;
+import GameControllerIcon from "GameControllerIcon" /* 7878 */;
+import UserCircleIcon from "UserCircleIcon" /* 10633 */;
+import ShieldIcon from "ShieldIcon" /* 10825 */;
+import RobotIcon from "RobotIcon" /* 12070 */;
+import WindowTopIcon from "WindowTopIcon" /* 13837 */;
+import conjurePlanExperienceSurfaces from "conjurePlanExperienceSurfaces" /* 19284 */;
+import conjurePlanFormat from "conjurePlanFormat" /* 19292 */;
+import conjurePlanExperienceSections from "conjurePlanExperienceSections" /* 19301 */;
+import ConjurePlanCommandText from "ConjurePlanCommandText" /* 19307 */;
 import react from "react" /* 19 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -150,7 +150,7 @@ function ExperienceBlocks(arg0) {
     } else {
       const items1 = [];
       if (result.channels.length > 0) {
-        let obj2 = { channels: true, caption: intl2.formatToPlainString(_modDef4340.w8F5sy, obj4), children: hasOwnProperty(View, obj5) };
+        let obj2 = { channels: true, caption: intl2.formatToPlainString(_modDef4345.w8F5sy, obj4), children: hasOwnProperty(View, obj5) };
         const push = items1.push;
         intl2 = tmp4(1113).intl;
         obj4 = { count: result.channels.length };
@@ -170,7 +170,7 @@ function ExperienceBlocks(arg0) {
       items = items1;
       if (result1.length > 0) {
         const push2 = items1.push;
-        const obj6 = { caption: intl3.string(_modDef4340.MY6UGJ), children: hasOwnProperty(Chips, obj7) };
+        const obj6 = { caption: intl3.string(_modDef4345.MY6UGJ), children: hasOwnProperty(Chips, obj7) };
         intl3 = tmp4(1113).intl;
         obj7 = { labels: result1 };
         push2(hasOwnProperty(InfoBlock, obj6, "features"));
@@ -258,7 +258,7 @@ function ComponentSection(arg0) {
   const tmp = closure_8();
   obj = conjurePlanExperienceSections;
   if (obj.conjurePlanExperienceIsApp(experience)) {
-    AppsIcon = tmp2(6777).AppsIcon;
+    AppsIcon = tmp2(6791).AppsIcon;
   } else {
     AppsIcon = obj[experience.kind];
   }
@@ -270,7 +270,7 @@ function ComponentSection(arg0) {
   obj5 = { size: "xs", color: nativeDefault.colors.ICON_STRONG };
   items = [hasOwnProperty(View, obj4), ];
   const obj6 = { variant: "body-md/medium", color: "text-strong", accessibilityRole: "header", children: tmp2Result2.conjurePlanExperienceKindLabel(experience, inServer) };
-  const Text = tmp2(5711).Text;
+  const Text = tmp2(5725).Text;
   tmp2Result2 = conjurePlanExperienceSections;
   items[1] = hasOwnProperty(Text, obj6);
   const items1 = [metroRequire(View, obj3), , , , ];
@@ -278,7 +278,7 @@ function ComponentSection(arg0) {
   const tmp6 = metroRequire;
   if (null != result) {
     const obj7 = { variant: "body-sm/normal", color: "text-muted", children: result };
-    tmp8Result = tmp8(tmp2(5711).Text, obj7);
+    tmp8Result = tmp8(tmp2(5725).Text, obj7);
   }
   items1[1] = tmp8Result;
   let tmp8Result3 = null;
@@ -290,7 +290,7 @@ function ComponentSection(arg0) {
   if ("automod" === experience.kind) {
     if (1 === bullets.length) {
       const obj9 = { variant: "body-md/normal", color: "text-default", children: hasOwnProperty(ConjurePlanCommandText.ConjurePlanCommandText, obj10) };
-      const Text2 = tmp2(5711).Text;
+      const Text2 = tmp2(5725).Text;
       obj10 = { text: bullets[0], commandNames, size: "body-md" };
       tmp8Result4 = tmp8(Text2, obj9);
     }

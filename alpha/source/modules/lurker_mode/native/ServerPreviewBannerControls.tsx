@@ -1,21 +1,21 @@
-// Module ID: 18338
-// Function ID: 18339
+// Module ID: 18362
+// Function ID: 18363
 // Name: ServerPreviewBannerControls
-// Dependencies: [19, 17, 1071, 21, 5189, 575, 8944, 8045, 6836, 1113, 18339, 2]
+// Dependencies: [19, 17, 1071, 21, 5204, 575, 8960, 8059, 6850, 1113, 18363, 2]
 // Exports: default
 
-// Module 18338 (ServerPreviewBannerControls)
+// Module 18362 (ServerPreviewBannerControls)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
-import AssetRegistryDefault from "AssetRegistry" /* 6836 */;
-import IconButton2 from "IconButton" /* 8045 */;
-import transitionToGuild from "transitionToGuild" /* 8944 */;
-import ServerPreviewPillDefault from "ServerPreviewPill" /* 18339 */;
+import AssetRegistryDefault from "AssetRegistry" /* 6850 */;
+import IconButton2 from "IconButton" /* 8059 */;
+import transitionToGuild from "transitionToGuild" /* 8960 */;
+import ServerPreviewPillDefault from "ServerPreviewPill" /* 18363 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;

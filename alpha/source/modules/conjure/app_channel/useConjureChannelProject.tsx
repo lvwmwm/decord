@@ -1,15 +1,15 @@
-// Module ID: 13797
-// Function ID: 13798
+// Module ID: 13821
+// Function ID: 13822
 // Name: useConjureChannelProject
-// Dependencies: [5101, 5060, 5121, 5373, 1071, 7683, 504, 11, 5374, 2]
+// Dependencies: [5116, 5075, 5136, 5387, 1071, 7697, 504, 11, 5388, 2]
 // Exports: default
 
-// Module 13797 (useConjureChannelProject)
+// Module 13821 (useConjureChannelProject)
 import Constants from "Constants" /* 1071 */;
-import ConjureProjectStore2 from "ConjureProjectStore" /* 5373 */;
-import GuildMemberStore from "GuildMemberStore" /* 5101 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import PermissionStore from "PermissionStore" /* 5121 */;
+import ConjureProjectStore2 from "ConjureProjectStore" /* 5387 */;
+import GuildMemberStore from "GuildMemberStore" /* 5116 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import PermissionStore from "PermissionStore" /* 5136 */;
 import size from "module_2" /* 2 */;
 
 const ConjureProjectStore = ConjureProjectStore2;

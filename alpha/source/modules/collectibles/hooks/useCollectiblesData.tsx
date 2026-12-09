@@ -1,13 +1,13 @@
-// Module ID: 8661
-// Function ID: 8662
+// Module ID: 8677
+// Function ID: 8678
 // Name: useCollectiblesData
-// Dependencies: [32, 8289, 8305, 563, 2]
+// Dependencies: [32, 8305, 8321, 563, 2]
 // Exports: default
 
-// Module 8661 (useCollectiblesData)
+// Module 8677 (useCollectiblesData)
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8289 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8305 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8305 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8321 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,43 +1,41 @@
-// Module ID: 19507
-// Function ID: 19508
+// Module ID: 19559
+// Function ID: 19560
 // Name: messages/PinsScreen
-// Dependencies: [19, 11997, 8247, 13237, 9043, 9042, 1071, 21, 504, 19421, 11996, 19417, 13244, 19481, 19425, 19424, 19504, 2]
+// Dependencies: [19, 12032, 8263, 13262, 9059, 9058, 1071, 21, 504, 19473, 12031, 5915, 19469, 13269, 19533, 19477, 19476, 19556, 2]
 
-// Module 19507 (messages/PinsScreen)
+// Module 19559 (messages/PinsScreen)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import TrackingConstants from "TrackingConstants" /* 9042 */;
-import ChannelPinActionCreatorsDefault from "ChannelPinActionCreators" /* 11996 */;
-import ChannelPinsStore2 from "ChannelPinsStore" /* 11997 */;
-import TrackingDefault from "Tracking" /* 13244 */;
-import MessagesScreenDefault from "MessagesScreen" /* 19504 */;
+import ToastUtils from "ToastUtils" /* 5915 */;
+import TrackingConstants from "TrackingConstants" /* 9058 */;
+import ChannelPinActionCreatorsDefault from "ChannelPinActionCreators" /* 12031 */;
+import ChannelPinsStore2 from "ChannelPinsStore" /* 12032 */;
+import TrackingDefault from "Tracking" /* 13269 */;
+import MessagesScreenDefault from "MessagesScreen" /* 19556 */;
 import react from "react" /* 19 */;
-import SearchMessageStore from "SearchMessageStore" /* 8247 */;
-import SearchQueryStore from "SearchQueryStore" /* 13237 */;
-import SearchConstants from "SearchConstants" /* 9043 */;
+import SearchMessageStore from "SearchMessageStore" /* 8263 */;
+import SearchQueryStore from "SearchQueryStore" /* 13262 */;
+import SearchConstants from "SearchConstants" /* 9059 */;
 import size from "module_2" /* 2 */;
 
 const ChannelPinsStore = ChannelPinsStore2;
-let placeholderHeight;
 
 let c10;
 let c9;
 let metroImportAll;
 function InitialPinsScreen(searchContext) {
-  let closure_8;
-  let constants2;
   searchContext = searchContext.searchContext;
   const isFocused = searchContext.isFocused;
   let stateFromStores;
   let items;
-  let callback;
-  placeholderHeight = undefined;
+  let ref;
+  let onPressMessageItem;
   let obj = searchContext(stateFromStores[8]);
-  const items1 = [callback];
+  const items1 = [ref];
   const items2 = [searchContext];
   stateFromStores = obj.useStateFromStores(items1, () => SearchQueryStore.isInitialSearchQuery(searchContext), items2);
   const obj2 = searchContext(stateFromStores[9]);
-  const obj3 = { placeholderHeight, numColumns: 1 };
+  const obj3 = { placeholderHeight: onPressMessageItem, numColumns: 1 };
   const fullscreenPlaceholderCount = obj2.useFullscreenPlaceholderCount(obj3);
   const items3 = [isFocused, stateFromStores, searchContext.channelId];
   const effect = fullscreenPlaceholderCount.useEffect(() => {
@@ -50,26 +48,44 @@ function InitialPinsScreen(searchContext) {
   const items4 = [items];
   const obj4 = searchContext(stateFromStores[8]);
   const stateFromStoresObject = obj4.useStateFromStoresObject(items4, () => {
+    let state;
+    let tmp3;
     const pins = ChannelPinsStore.getPins(searchContext.channelId);
     items = undefined;
     if (pins != null) {
       items = pins.items;
     }
-    const obj = { items, showLoading: tmp3 };
+    const obj = { items, showLoading: tmp3, loadFailed: state === FetchState.FAILED };
+    state = undefined;
+    tmp3 = null == pins || pins.state === FetchState.LOADING;
+    if (pins != null) {
+      state = pins.state;
+    }
     return obj;
   });
   items = stateFromStoresObject.items;
   const showLoading = stateFromStoresObject.showLoading;
-  const obj5 = searchContext(stateFromStores[11]);
-  const onPressMessageItem = obj5.useOnPressMessageItem({ searchContext });
-  const items5 = [onPressMessageItem, searchContext];
-  callback = fullscreenPlaceholderCount.useCallback((arg0, index) => {
+  const loadFailed = stateFromStoresObject.loadFailed;
+  ref = fullscreenPlaceholderCount.useRef(loadFailed);
+  const items5 = [loadFailed, isFocused];
+  const effect1 = fullscreenPlaceholderCount.useEffect(() => {
+    const tmp2 = loadFailed && !ref.current && isFocused;
+    if (tmp2) {
+      const obj = ToastUtils;
+      const result = obj.presentPinsLoadFailed();
+    }
+    ref.current = loadFailed;
+  }, items5);
+  const obj5 = searchContext(stateFromStores[12]);
+  onPressMessageItem = obj5.useOnPressMessageItem({ searchContext });
+  const items6 = [onPressMessageItem, searchContext];
+  const callback = fullscreenPlaceholderCount.useCallback((arg0, index) => {
     let channelId;
     let id;
     let messageId;
     ({ channelId, messageId } = arg0);
     const message = SearchMessageStore.getMessage(messageId);
-    const obj = { searchContext, channelId, messageId, userId: id, index, entityType: constants2.MESSAGE };
+    const obj = { searchContext, channelId, messageId, userId: id, index, entityType: constants.MESSAGE };
     id = undefined;
     const trackSearchResultClicked = TrackingDefault.trackSearchResultClicked;
     if (message != null) {
@@ -80,11 +96,10 @@ function InitialPinsScreen(searchContext) {
     }
     const result = trackSearchResultClicked(obj);
     onPressMessageItem(channelId, messageId);
-  }, items5);
-  placeholderHeight = fullscreenPlaceholderCount.useRef({});
-  const items6 = [fullscreenPlaceholderCount, callback, showLoading, items];
+  }, items6);
+  let closure_10 = fullscreenPlaceholderCount.useRef({});
+  const items7 = [fullscreenPlaceholderCount, callback, showLoading, items];
   const memo = fullscreenPlaceholderCount.useMemo(() => {
-    let messageSizeCacheRef;
     items = [];
     const arr2 = items;
     if (items != null) {
@@ -96,7 +111,7 @@ function InitialPinsScreen(searchContext) {
           message: message.message,
           onPress(channelId) {
             const obj = { channelId: channelId.channelId, messageId: channelId.messageId };
-            return closure_2_7(obj, closure_0);
+            return constants(obj, closure_0);
           },
           lineClamp,
           messageSizeCacheRef
@@ -109,7 +124,7 @@ function InitialPinsScreen(searchContext) {
       let num = 0;
       if (0 < fullscreenPlaceholderCount) {
         do {
-          let obj = { type: constants.MESSAGE_PLACEHOLDER, key: "message-placeholder-" + num };
+          let obj = { type: callback.MESSAGE_PLACEHOLDER, key: "message-placeholder-" + num };
           let _HermesInternal = HermesInternal;
           let push = items.push;
           let arr = push(obj);
@@ -118,11 +133,11 @@ function InitialPinsScreen(searchContext) {
       }
     }
     return items;
-  }, items6);
-  const obj6 = searchContext(stateFromStores[13]);
+  }, items7);
+  const obj6 = searchContext(stateFromStores[14]);
   const contentContainerStyles = obj6.useContentContainerStyles();
-  isFocused(stateFromStores[14]);
-  return <tmp9 contentContainerStyle={contentContainerStyles.messagesContentContainer} data={memo} onEndReached={function onEndReached() {
+  isFocused(stateFromStores[15]);
+  return <tmp10 contentContainerStyle={contentContainerStyles.messagesContentContainer} data={memo} onEndReached={function onEndReached() {
     let pinnedAt;
     const fetchPins = ChannelPinActionCreatorsDefault.fetchPins;
     const channelId = searchContext.channelId;
@@ -135,7 +150,7 @@ function InitialPinsScreen(searchContext) {
       }
     }
     const pins = fetchPins(channelId, { before: pinnedAt });
-  }} ItemSeparatorComponent={searchContext(stateFromStores[15]).MessageVerticalSeparator} />;
+  }} ItemSeparatorComponent={searchContext(stateFromStores[16]).MessageVerticalSeparator} />;
 }
 const FetchState = ChannelPinsStore2.FetchState;
 ({ MESSAGE_PLACEHOLDER_ITEM_SIZE: metroImportAll, SearchListItemTypes: c9, SEARCH_PINNED_MESSAGES_LINE_CLAMP: c10 } = SearchConstants);

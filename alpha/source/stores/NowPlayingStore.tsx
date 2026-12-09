@@ -1,20 +1,20 @@
-// Module ID: 15618
-// Function ID: 15619
+// Module ID: 15647
+// Function ID: 15648
 // Name: NowPlayingStore
-// Dependencies: [8570, 5572, 1389, 5573, 5574, 15619, 504, 572, 2]
+// Dependencies: [8585, 5586, 1389, 5587, 5588, 15648, 504, 572, 2]
 
-// Module 15618 (NowPlayingStore)
+// Module 15647 (NowPlayingStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import getApplicationIdForActivityDefault from "getApplicationIdForActivity" /* 15619 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8570 */;
-import PresenceStore from "PresenceStore" /* 5572 */;
+import getApplicationIdForActivityDefault from "getApplicationIdForActivity" /* 15648 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8585 */;
+import PresenceStore from "PresenceStore" /* 5586 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 let closure_6, timestamps;
 
-const f110060 = (item) => {
+const f110362 = (item) => {
   const tmp = false !== closure_2_9(item) || closure_0;
   closure_0 = tmp;
 };
@@ -210,14 +210,14 @@ let obj = {
     let item = guilds.forEach((presences) => {
       presences = presences.presences;
       let closure_0 = false;
-      const item = presences.forEach(f110060);
+      const item = presences.forEach(f110362);
       const tmp2 = closure_0;
       if (tmp2) {
         c0 = true;
       }
     });
     let c0 = false;
-    const item1 = presences.forEach(f110060);
+    const item1 = presences.forEach(f110362);
     const tmp3 = c0;
     if (tmp3) {
       c0 = true;
@@ -235,7 +235,7 @@ let obj = {
   PRESENCES_REPLACE: function handlePresencesReplace(presences) {
     presences = presences.presences;
     let c0 = false;
-    const item = presences.forEach(f110060);
+    const item = presences.forEach(f110362);
     return c0;
   }
 };

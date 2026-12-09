@@ -1,15 +1,15 @@
-// Module ID: 19956
-// Function ID: 19957
+// Module ID: 20017
+// Function ID: 20018
 // Name: useVoiceChannelAppSurface
-// Dependencies: [5384, 16370, 19615, 504, 12192, 19388, 2]
+// Dependencies: [5398, 16397, 19667, 504, 12227, 19440, 2]
 // Exports: useCurrentVoiceChannelApplicationId, useVoiceChannelAppAvailable, useVoiceChannelAppOpen, useVoiceChannelAppVisible
 
-// Module 19956 (useVoiceChannelAppSurface)
-import voiceChannelAppSession from "voiceChannelAppSession" /* 12192 */;
-import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 19388 */;
-import useVoiceChannelApp from "useVoiceChannelApp" /* 19615 */;
-import FramesStore from "FramesStore" /* 5384 */;
-import VoiceChannelAppStore from "VoiceChannelAppStore" /* 16370 */;
+// Module 20017 (useVoiceChannelAppSurface)
+import voiceChannelAppSession from "voiceChannelAppSession" /* 12227 */;
+import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 19440 */;
+import useVoiceChannelApp from "useVoiceChannelApp" /* 19667 */;
+import FramesStore from "FramesStore" /* 5398 */;
+import VoiceChannelAppStore from "VoiceChannelAppStore" /* 16397 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

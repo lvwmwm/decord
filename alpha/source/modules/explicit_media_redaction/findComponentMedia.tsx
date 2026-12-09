@@ -1,12 +1,12 @@
-// Module ID: 6513
-// Function ID: 6514
+// Module ID: 6527
+// Function ID: 6528
 // Name: findComponentMedia
-// Dependencies: [2122, 6128, 6129, 2]
+// Dependencies: [2123, 6142, 6143, 2]
 
-// Module 6513 (findComponentMedia)
-import Server from "Server" /* 2122 */;
-import getComponentChildren from "getComponentChildren" /* 6128 */;
-import MediaTypes from "MediaTypes" /* 6129 */;
+// Module 6527 (findComponentMedia)
+import Server from "Server" /* 2123 */;
+import getComponentChildren from "getComponentChildren" /* 6142 */;
+import MediaTypes from "MediaTypes" /* 6143 */;
 import size from "module_2" /* 2 */;
 
 let type;

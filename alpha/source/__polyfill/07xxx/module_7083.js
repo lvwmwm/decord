@@ -1,16 +1,22 @@
 // Module ID: 7083
 // Function ID: 7084
-// Dependencies: [7084, 7056]
+// Dependencies: [7055, 7072, 7046]
+// Exports: useManualGesture
 
 // Module 7083
-import _mod7056 from "module_7056" /* 7056 */;
-import _mod7084 from "module_7084" /* 7084 */;
+import ComposedGestureName from "ComposedGestureName" /* 7046 */;
+import _mod7055 from "module_7055" /* 7055 */;
+import _mod7072 from "module_7072" /* 7072 */;
 
-for (const key10013 in _mod7084) {
-  exports[key10013] = _mod7084[key10013];
-  continue;
-}
-for (const key10017 in _mod7056) {
-  exports[key10017] = _mod7056[key10017];
-  continue;
+let closure_2 = {};
+
+export function useManualGesture(gestureHandlerProps) {
+  let tmp = gestureHandlerProps;
+  if (gestureHandlerProps === undefined) {
+    tmp = closure_2;
+  }
+  const obj = _mod7055;
+  const clonedAndRemappedConfig = obj.useClonedAndRemappedConfig(tmp);
+  const obj2 = _mod7072;
+  return obj2.useGesture(ComposedGestureName.SingleGestureName.Manual, clonedAndRemappedConfig);
 }

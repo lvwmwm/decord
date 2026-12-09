@@ -1,12 +1,12 @@
-// Module ID: 15026
-// Function ID: 15027
+// Module ID: 15051
+// Function ID: 15052
 // Name: InAppReportsUpsellsTableRow
-// Dependencies: [19, 21, 6803, 2]
+// Dependencies: [19, 21, 6817, 2]
 // Exports: default
 
-// Module 15026 (InAppReportsUpsellsTableRow)
+// Module 15051 (InAppReportsUpsellsTableRow)
 import Fragment from "Fragment" /* 21 */;
-import TableRow2 from "TableRow" /* 6803 */;
+import TableRow2 from "TableRow" /* 6817 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

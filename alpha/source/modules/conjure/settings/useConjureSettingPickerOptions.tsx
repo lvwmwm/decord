@@ -1,17 +1,17 @@
-// Module ID: 18969
-// Function ID: 18970
+// Module ID: 19020
+// Function ID: 19021
 // Name: useConjureSettingPickerOptions
-// Dependencies: [19, 5119, 5131, 5246, 1389, 5373, 504, 7683, 18970, 5807, 5806, 2]
+// Dependencies: [19, 5134, 5146, 5260, 1389, 5387, 504, 7697, 19021, 5821, 5820, 2]
 // Exports: conjureSettingPickedIds, default, useConjureSettingsGuildId, withPickCap, withSavedPicks
 
-// Module 18969 (useConjureSettingPickerOptions)
-import ConjureUtils from "ConjureUtils" /* 7683 */;
+// Module 19020 (useConjureSettingPickerOptions)
+import ConjureUtils from "ConjureUtils" /* 7697 */;
 import react from "react" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 5119 */;
-import RelationshipStore from "RelationshipStore" /* 5131 */;
-import StreamerModeStore from "StreamerModeStore" /* 5246 */;
+import GuildChannelStore from "GuildChannelStore" /* 5134 */;
+import RelationshipStore from "RelationshipStore" /* 5146 */;
+import StreamerModeStore from "StreamerModeStore" /* 5260 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5373 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -47,8 +47,8 @@ export default function useConjureSettingPickerOptions(arg0, type) {
   }
   conjureGuildRoles = useConjureGuildRoles(tmp5);
   let tmp8 = null;
-  const useConjureGuildMemberUsers = tmp(18970).useConjureGuildMemberUsers;
-  tmp(18970);
+  const useConjureGuildMemberUsers = tmp(19021).useConjureGuildMemberUsers;
+  tmp(19021);
   if ("user" === type.type) {
     tmp8 = arg0;
   }

@@ -1,30 +1,31 @@
-// Module ID: 13693
-// Function ID: 13694
+// Module ID: 13717
+// Function ID: 13718
 // Name: AcceptInvite
-// Dependencies: [19, 17, 1071, 21, 5189, 575, 1658, 6805, 1257, 5702, 13694, 13695, 13698, 1416, 1451, 1499, 5907, 13703, 2]
+// Dependencies: [19, 17, 1071, 21, 5204, 575, 1659, 6819, 1257, 5716, 13718, 13719, 13722, 1416, 1450, 1500, 5921, 13727, 2]
 // Exports: default
 
-// Module 13693 (AcceptInvite)
+// Module 13717 (AcceptInvite)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1451 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import useToken from "useToken" /* 5702 */;
-import Card_Card from "Card/Card" /* 6805 */;
-import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 13694 */;
-import InviteDetailsDefault from "InviteDetails" /* 13695 */;
-import InviteErrorDefault from "InviteError" /* 13698 */;
-import InviteBackgroundImage from "InviteBackgroundImage" /* 13703 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1450 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import useToken from "useToken" /* 5716 */;
+import Card_Card from "Card/Card" /* 6819 */;
+import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 13718 */;
+import InviteDetailsDefault from "InviteDetails" /* 13719 */;
+import InviteError from "InviteError" /* 13722 */;
+import InviteBackgroundImage from "InviteBackgroundImage" /* 13727 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
-const module_1658 = _mod1658;
+const InviteErrorDefault = InviteError;
+const module_1659 = _mod1659;
 
 let StyleSheet;
 let c3;
@@ -42,10 +43,13 @@ function InviteResolving() {
   obj3 = { color: obj.useToken(nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT), size: "large" };
   return metroRequire(React3, obj2);
 }
-function AcceptInviteCardComponent(invite) {
+function AcceptInviteCardComponent(isGuildMember) {
   let entering;
   let exiting;
-  invite = invite.invite;
+  let invite;
+  let inviteError;
+  ({ invite, inviteError } = isGuildMember);
+  isGuildMember = isGuildMember.isGuildMember;
   let state1;
   const tmp = closure_8();
   ({ entering, exiting } = useEaseInEaseOutLayoutAnimationsDefault());
@@ -66,49 +70,67 @@ function AcceptInviteCardComponent(invite) {
       let LOADING;
       if (!tmp6) {
         const state = invite.state;
-        if (InviteStates.RESOLVED !== state) {
-          if (InviteStates.ACCEPTED !== state) {
-            if (InviteStates.EXPIRED !== state) {
-              if (InviteStates.BANNED !== state) {
-                if (InviteStates.ERROR !== state) {
-                  if (InviteStates.RESOLVING !== state) {
-                    if (InviteStates.APP_NOT_OPENED !== state) {
-                      if (InviteStates.APP_OPENED !== state) {
-                        if (InviteStates.APP_OPENING !== state) {
-                          if (InviteStates.ACCEPTING !== state) {
-                            const obj = GlobalUtils;
-                            obj.assertNever(state);
-                          }
+        if (InviteStates.RESOLVED === state) {
+          if (!isGuildMember) {
+            let DETAILS;
+            let transient;
+            if (inviteError != null) {
+              transient = inviteError.transient;
+            }
+            if (transient) {
+              DETAILS = constants.RETRY;
+            }
+            LOADING = DETAILS;
+          }
+          DETAILS = constants.DETAILS;
+        } else if (InviteStates.ACCEPTED === state) {
+          LOADING = constants.DETAILS;
+        } else {
+          if (InviteStates.EXPIRED !== state) {
+            if (InviteStates.BANNED !== state) {
+              if (InviteStates.ERROR !== state) {
+                if (InviteStates.RESOLVING !== state) {
+                  if (InviteStates.APP_NOT_OPENED !== state) {
+                    if (InviteStates.APP_OPENED !== state) {
+                      if (InviteStates.APP_OPENING !== state) {
+                        if (InviteStates.ACCEPTING !== state) {
+                          const obj = GlobalUtils;
+                          obj.assertNever(state);
                         }
                       }
                     }
                   }
-                  LOADING = constants.LOADING;
                 }
+                LOADING = constants.LOADING;
               }
             }
-            LOADING = constants.ERROR;
           }
+          LOADING = constants.ERROR;
         }
-        LOADING = constants.DETAILS;
       }
-      let tmp14Result = metroRequire(InviteResolving, {});
+      let tmp17Result = metroRequire(InviteResolving, {});
       if (null != invite) {
         if (LOADING === constants.DETAILS) {
           const obj2 = { invite };
           const tmp2Result = InviteDetailsDefault;
-          const merged = Object.assign(invite);
-          tmp14Result = tmp14(tmp2Result, obj2);
+          const merged = Object.assign(isGuildMember);
+          tmp17Result = tmp17(tmp2Result, obj2);
         }
-        const obj3 = { style: tmp.cardState, entering, exiting, children: tmp14Result };
-        return metroRequire(module_1658.View, obj3, LOADING);
+        const obj3 = { style: tmp.cardState, entering, exiting, children: tmp17Result };
+        return metroRequire(module_1659.View, obj3, LOADING);
       }
-      const tmp18 = null != invite && LOADING === constants.ERROR;
-      if (tmp18) {
-        const obj4 = { invite };
-        const tmp2Result2 = InviteErrorDefault;
-        const merged1 = Object.assign(invite);
-        tmp14Result = tmp14(tmp2Result2, obj4);
+      if (null != invite) {
+        if (LOADING === constants.ERROR) {
+          const obj4 = { invite };
+          const tmp2Result2 = InviteErrorDefault;
+          const merged1 = Object.assign(isGuildMember);
+          tmp17Result = tmp17(tmp2Result2, obj4);
+        }
+      }
+      if (LOADING === constants.RETRY) {
+        const obj9 = { onPressRetry: null, onPressClose: null };
+        ({ onPressJoin: obj5.onPressRetry, onPressClose: obj5.onPressClose } = isGuildMember);
+        tmp17Result = tmp17(InviteError.RetryableInviteError, obj9);
       }
     }
   }
@@ -125,8 +147,8 @@ obj3 = { marginVertical: 0, resizeMode: "cover" };
 let merged = Object.assign(StyleSheet.absoluteFillObject);
 obj4 = { position: "absolute", flex: 1, width: "90%", alignItems: "center", justifyContent: "center", padding: 0, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
 let closure_8 = createStyles(obj);
-let closure_9 = module_1658.createAnimatedComponent(Card_Card.Card);
-const constants = { LOADING: 0, [0]: "LOADING", DETAILS: 1, [1]: "DETAILS", ERROR: 2, [2]: "ERROR" };
+let closure_9 = module_1659.createAnimatedComponent(Card_Card.Card);
+const constants = { LOADING: 0, [0]: "LOADING", DETAILS: 1, [1]: "DETAILS", ERROR: 2, [2]: "ERROR", RETRY: 3, [3]: "RETRY" };
 const result = size.fileFinishedImporting("modules/accept_invite/native/AcceptInvite.tsx");
 
 export default function AcceptInvite(invite) {
@@ -170,11 +192,11 @@ export default function AcceptInvite(invite) {
   const obj5 = { style: items1, children: items2 };
   items1 = [tmp2.parentContainer, { height, width }];
   const obj6 = { style: { height, width }, children: tmp13Result };
-  const layout = tmp3(13694)().layout;
+  const layout = tmp3(13718)().layout;
   const tmp11 = metroImportDefault;
   if (null != tmp7) {
     const obj7 = { source: tmp7, style: items };
-    tmp13Result = tmp13(tmp3(5907), obj7);
+    tmp13Result = tmp13(tmp3(5921), obj7);
   } else {
     const obj8 = { style: items };
     tmp13Result = tmp13(InviteBackgroundImage.InviteBackgroundImage, obj8);
@@ -184,7 +206,7 @@ export default function AcceptInvite(invite) {
   obj10 = { style: tmp2.cardContainer, layout, children: metroRequire(React3, obj11) };
   obj11 = { style: tmp2.cardContent, children: metroRequire(AcceptInviteCardComponent, obj20) };
   obj20 = { invite };
-  const LayoutAnimationConfig = _mod1658.LayoutAnimationConfig;
+  const LayoutAnimationConfig = _mod1659.LayoutAnimationConfig;
   const merged1 = Object.assign(merged);
   items2[1] = metroRequire(LayoutAnimationConfig, obj9);
   return tmp11(React3, obj5);

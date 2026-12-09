@@ -1,27 +1,27 @@
-// Module ID: 12920
-// Function ID: 12921
+// Module ID: 12945
+// Function ID: 12946
 // Name: AppLauncherKeyboard
-// Dependencies: [19, 17, 1071, 5035, 12921, 21, 5189, 575, 12130, 12128, 11624, 5694, 12922, 1658, 12931, 1711, 5250, 6942, 12932, 1381, 5570, 1630, 1503, 1631, 5704, 12973, 12129, 12976, 2]
+// Dependencies: [19, 17, 1071, 5050, 12946, 21, 5204, 575, 12165, 12163, 11655, 5708, 12947, 1659, 12956, 1712, 5264, 6956, 12957, 1381, 5584, 1631, 1504, 1632, 5718, 12998, 12164, 13001, 2]
 // Exports: setAppLauncherA11yFocusReturnRef
 
-// Module 12920 (AppLauncherKeyboard)
+// Module 12945 (AppLauncherKeyboard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import KeyboardUIStore from "KeyboardUIStore" /* 1503 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
-import KeyboardTypes from "KeyboardTypes" /* 1631 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5035 */;
-import native from "native" /* 5250 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5570 */;
-import react_native2 from "react-native" /* 5704 */;
-import BottomSheetModal from "BottomSheetModal" /* 6942 */;
-import PortalKeyboardConstants from "PortalKeyboardConstants" /* 12921 */;
-import completeAppLauncherOnboardingDefault from "completeAppLauncherOnboarding" /* 12931 */;
-import AppLauncherOnboardingLayerDefault from "AppLauncherOnboardingLayer" /* 12932 */;
+import KeyboardUIStore from "KeyboardUIStore" /* 1504 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1631 */;
+import KeyboardTypes from "KeyboardTypes" /* 1632 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5050 */;
+import native from "native" /* 5264 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5584 */;
+import react_native2 from "react-native" /* 5718 */;
+import BottomSheetModal from "BottomSheetModal" /* 6956 */;
+import PortalKeyboardConstants from "PortalKeyboardConstants" /* 12946 */;
+import completeAppLauncherOnboardingDefault from "completeAppLauncherOnboarding" /* 12956 */;
+import AppLauncherOnboardingLayerDefault from "AppLauncherOnboardingLayer" /* 12957 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let animationConfigs;
@@ -182,11 +182,11 @@ const memoResult = react.memo(function AppLauncherKeyboard(context) {
       if (1 === arg1) {
         let current;
         if (arg2 === BottomSheetModal.ANIMATION_SOURCE.KEYBOARD) {
-          current = tmp7(12128).AppLauncherBottomSheetExpandReason.KEYBOARD;
+          current = tmp7(12163).AppLauncherBottomSheetExpandReason.KEYBOARD;
         } else if (arg2 === BottomSheetModal.ANIMATION_SOURCE.GESTURE) {
-          current = tmp7(12128).AppLauncherBottomSheetExpandReason.GESTURE;
+          current = tmp7(12163).AppLauncherBottomSheetExpandReason.GESTURE;
         } else if (arg2 !== BottomSheetModal.ANIMATION_SOURCE.USER) {
-          current = tmp7(12128).AppLauncherBottomSheetExpandReason.OTHER;
+          current = tmp7(12163).AppLauncherBottomSheetExpandReason.OTHER;
         } else {
           current = ref1.current;
         }

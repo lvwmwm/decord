@@ -1,12 +1,12 @@
-// Module ID: 17992
-// Function ID: 17993
+// Module ID: 18016
+// Function ID: 18017
 // Name: useSecureFramesUserVerifiedKeys
-// Dependencies: [9265, 504, 12, 2]
+// Dependencies: [9281, 504, 12, 2]
 // Exports: useSecureFramesUserVerifiedKeys
 
-// Module 17992 (useSecureFramesUserVerifiedKeys)
+// Module 18016 (useSecureFramesUserVerifiedKeys)
 import _modDef12 from "module_12" /* 12 */;
-import VerifiedKeyStore from "VerifiedKeyStore" /* 9265 */;
+import VerifiedKeyStore from "VerifiedKeyStore" /* 9281 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

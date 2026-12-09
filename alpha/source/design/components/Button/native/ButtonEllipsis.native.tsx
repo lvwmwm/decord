@@ -1,17 +1,17 @@
-// Module ID: 5742
-// Function ID: 5743
+// Module ID: 5756
+// Function ID: 5757
 // Name: ButtonEllipsis
-// Dependencies: [19, 17, 21, 1658, 5189, 575, 5737, 5731, 5720, 2]
+// Dependencies: [19, 17, 21, 1659, 5204, 575, 5751, 5745, 5734, 2]
 // Exports: Ellipsis
 
-// Module 5742 (ButtonEllipsis)
+// Module 5756 (ButtonEllipsis)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5737 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import timing_timing from "timing/timing" /* 5751 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let Easing;
@@ -85,8 +85,8 @@ function EllipsisCircle(offset) {
 }
 const View = react_native.View;
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
-let obj = { duration: 500, easing: Easing.inOut(_mod1658.Easing.quad) };
-Easing = _mod1658.Easing;
+let obj = { duration: 500, easing: Easing.inOut(_mod1659.Easing.quad) };
+Easing = _mod1659.Easing;
 let closure_6 = createStyles.createStyles((arg0, arg1, backgroundColor) => {
   let num;
   let num2;
@@ -114,7 +114,7 @@ let closure_6 = createStyles.createStyles((arg0, arg1, backgroundColor) => {
   }
   return { circle };
 });
-let items = [{ code: "(function withEllipsisAnimation_ButtonEllipsisNativeTsx1(offset,value){let[ELLIPSIS_APPEAR_DURATION,withDelay,withRepeat,withTiming,ELLIPSIS_APPEAR_TIMING]=this.__closure;const animationTimeMs=ELLIPSIS_APPEAR_DURATION;const animationStaggerTimeMs=animationTimeMs/3;return withDelay(offset*animationStaggerTimeMs,withRepeat(withTiming(value,ELLIPSIS_APPEAR_TIMING,'animate-always'),-1,true));})" }, 500, _mod1658.withDelay, _mod1658.withRepeat, timing_timing.withTiming, obj];
+let items = [{ code: "(function withEllipsisAnimation_ButtonEllipsisNativeTsx1(offset,value){let[ELLIPSIS_APPEAR_DURATION,withDelay,withRepeat,withTiming,ELLIPSIS_APPEAR_TIMING]=this.__closure;const animationTimeMs=ELLIPSIS_APPEAR_DURATION;const animationStaggerTimeMs=animationTimeMs/3;return withDelay(offset*animationStaggerTimeMs,withRepeat(withTiming(value,ELLIPSIS_APPEAR_TIMING,'animate-always'),-1,true));})" }, 500, _mod1659.withDelay, _mod1659.withRepeat, timing_timing.withTiming, obj];
 let c0;
 let c1;
 let c2;

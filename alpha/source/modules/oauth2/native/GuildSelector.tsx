@@ -1,19 +1,19 @@
-// Module ID: 15072
-// Function ID: 15073
+// Module ID: 15098
+// Function ID: 15099
 // Name: GuildSelector
-// Dependencies: [19, 17, 1071, 21, 5189, 575, 5620, 9110, 2124, 1113, 1083, 5711, 1188, 8190, 2]
+// Dependencies: [19, 17, 1071, 21, 5204, 575, 5634, 9126, 2125, 1113, 1083, 5725, 1188, 8206, 2]
 // Exports: default
 
-// Module 15072 (GuildSelector)
+// Module 15098 (GuildSelector)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
-import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+import asyncRequire from "asyncRequire" /* 2125 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -63,7 +63,7 @@ export default function GuildSelector(onGuildChange) {
       selectedItem: tmp4,
       hasIcons: false
     };
-    const tmp2 = asyncRequire(9110, dependencyMap.paths);
+    const tmp2 = asyncRequire(9126, dependencyMap.paths);
     intl = intl4.intl;
     found = guilds.filter((permissions) => {
       const obj = guilds(closure_1_3[10]);
@@ -76,7 +76,7 @@ export default function GuildSelector(onGuildChange) {
   let obj = { style: tmp.selectorGroup, children: items1 };
   let tmp4 = closure_8;
   const obj2 = { variant: "body-sm/medium", color: "text-default", children: intl.string(selectedGuildId(1113).t["1DXFFd"]) };
-  const Text = selectedGuildId(5711).Text;
+  const Text = selectedGuildId(5725).Text;
   intl = selectedGuildId(1113).intl;
   items1 = [closure_7(Text, obj2), , , ];
   let tmp6Result = null;
@@ -90,7 +90,7 @@ export default function GuildSelector(onGuildChange) {
   }
   items1[1] = tmp6Result;
   let name;
-  const FormRow = tmp7(8190).FormRow;
+  const FormRow = tmp7(8206).FormRow;
   if (found != null) {
     name = found.name;
   }
@@ -98,7 +98,7 @@ export default function GuildSelector(onGuildChange) {
     const intl2 = tmp7(1113).intl;
     name = intl2.string(tmp7(1113).t.oM4E1A);
   }
-  const obj4 = { label: name, disabled, trailing: closure_7(selectedGuildId(8190).FormRow.Arrow, {}), DEPRECATED_style: tmp.select, onPress: callback };
+  const obj4 = { label: name, disabled, trailing: closure_7(selectedGuildId(8206).FormRow.Arrow, {}), DEPRECATED_style: tmp.select, onPress: callback };
   items1[2] = closure_7(FormRow, obj4);
   const obj5 = { style: tmp.label, children: intl3.format(selectedGuildId(1113).t.t9Jm9o, {}) };
   const LegacyText = tmp7(1188).LegacyText;

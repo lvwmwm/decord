@@ -1,123 +1,94 @@
 // Module ID: 6886
 // Function ID: 6887
-// Dependencies: [32, 19, 17, 21, 1636, 6866, 6878, 6862, 6859, 6845, 1506]
-// Exports: Screen
+// Dependencies: [109, 41, 42, 93, 95, 98, 19, 17, 21]
 
 // Module 6886
-import react_native from "react-native" /* 6859 */;
-import _slicedToArray from "_slicedToArray" /* 32 */;
+import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
+import _classCallCheck from "_classCallCheck" /* 41 */;
+import _createClass from "_createClass" /* 42 */;
+import c3 from "_possibleConstructorReturn" /* 93 */;
+import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
+import _inherits from "_inherits" /* 98 */;
 import react from "react" /* 19 */;
-import react_native2 from "react-native" /* 17 */;
+import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 
-let StyleSheet;
-let closure_4;
-let hasOwnProperty;
+let c9;
+let metroImportAll;
+let metroImportDefault;
 let metroRequire;
-({ StyleSheet, View: closure_4 } = react_native2);
-({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
-const container = StyleSheet.create({ container: { flex: 1 }, content: { flex: 1 }, header: { zIndex: 1 }, absolute: { position: "absolute", top: 0, start: 0, end: 0 } });
+let requireNativeComponent;
+function _isNativeReflectConstruct() {
+  try {
+    const _Boolean = Boolean;
+    const _Reflect = Reflect;
+    const _Boolean2 = Boolean;
+    closure_0 = !valueOf.call(Reflect.construct(Boolean, [], () => {
 
-export function Screen(modal) {
-  let Provider;
-  let Provider2;
-  let children;
-  let headerStatusBarHeight;
-  let headerTransparent;
-  let items1;
-  let items4;
-  let obj6;
-  let obj7;
-  let obj9;
-  let route;
-  let style;
-  let tmp10;
-  let obj = modal(headerStatusBarHeight[4]);
-  const safeAreaInsets = obj.useSafeAreaInsets();
-  const context = react.useContext(modal(headerStatusBarHeight[5]).HeaderShownContext);
-  let num = react.useContext(modal(headerStatusBarHeight[6]).HeaderHeightContext);
-  modal = modal.modal;
-  let tmp5 = undefined !== modal;
-  const focused = modal.focused;
-  if (tmp5) {
-    tmp5 = modal;
-  }
-  modal = tmp5;
-  const headerShown = modal.headerShown;
-  let tmp6 = undefined === headerShown;
-  const header = modal.header;
-  if (!tmp6) {
-    tmp6 = headerShown;
-  }
-  ({ headerStatusBarHeight, headerTransparent } = modal);
-  if (undefined === headerStatusBarHeight) {
-    let num2 = 0;
-    if (!context) {
-      num2 = safeAreaInsets.top;
-    }
-    headerStatusBarHeight = num2;
-  }
-  ({ route, navigation, children, style } = modal);
-  const tmpResult = modal(headerStatusBarHeight[7]);
-  const frameSize = tmpResult.useFrameSize((layout) => {
-    const obj = react_native;
-    return obj.getDefaultHeaderHeight(layout, modal, headerStatusBarHeight);
-  });
-  const ref = obj2.useRef(null);
-  const tmp9 = ref(react.useState(frameSize), 2);
-  [tmp10, react] = tmp9;
-  const items = [route.name];
-  const layoutEffect = obj2.useLayoutEffect(() => {
-    const current = ref.current;
-    if (current != null) {
-      current.measure((arg0, arg1, arg2, arg3) => {
-        closure_1_3(arg3);
-      });
-    }
-  }, items);
-  const obj3 = { "aria-hidden": !focused, style: items1, collapsable: false, children: items4 };
-  items1 = [container.container, style];
-  let tmp15Result = null;
-  const Background = tmp(tmp2[9]).Background;
-  const tmp12 = closure_6;
-  if (tmp6) {
-    const items2 = [container.header, ];
-    let tmp17 = null;
-    const obj4 = { route, navigation, children: closure_5(closure_4, obj6) };
-    const NavigationProvider = tmp(tmp2[10]).NavigationProvider;
-    if (headerTransparent) {
-      const items3 = [container.absolute, ];
-      const obj5 = { minHeight: tmp10 };
-      items3[1] = obj5;
-      tmp17 = items3;
-    }
-    items2[1] = tmp17;
-    obj6 = { style: items2, children: closure_5(closure_4, obj7) };
-    obj7 = {
-      ref,
-      pointerEvents: "box-none",
-      onLayout(nativeEvent) {
-          react(nativeEvent.nativeEvent.layout.height);
-        },
-      children: header
+    }));
+    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
+      return closure_0;
     };
-    tmp15Result = tmp15(NavigationProvider, obj4);
+    return _isNativeReflectConstruct();
+  } catch (err) {
   }
-  items4 = [tmp15Result, ];
-  let tmp20 = context;
-  const obj8 = { style: container.content, children: closure_5(Provider, obj9) };
-  Provider = tmp(tmp2[5]).HeaderShownContext.Provider;
-  const tmp19 = closure_4;
-  if (!context) {
-    tmp20 = false !== tmp6;
-  }
-  obj9 = { value: tmp20, children: closure_5(Provider2, { value: tmp10, children }) };
-  Provider2 = tmp(tmp2[6]).HeaderHeightContext.Provider;
-  if (!tmp6) {
-    if (num == null) {
-      num = 0;
-    }
-  }
-  items4[1] = closure_5(tmp19, obj8);
-  return tmp12(Background, obj3);
 }
+let closure_0 = ["maskElement", "children"];
+({ View: metroRequire, StyleSheet: metroImportDefault, requireNativeComponent } = react_native);
+({ jsx: metroImportAll, jsxs: c9 } = Fragment);
+let closure_11 = requireNativeComponent("RNCMaskedView");
+class MaskedView {
+  constructor() {
+    let constructResult;
+    const self = this;
+    const items = [...arguments];
+    _classCallCheck(this, MaskedView);
+    const items1 = [...items];
+    const obj = _getPrototypeOf(MaskedView);
+    const tmp2 = _getPrototypeOf;
+    const tmp3 = c3;
+    if (_isNativeReflectConstruct()) {
+      const _Reflect = Reflect;
+      constructResult = Reflect.construct(obj, items1, tmp2(self).constructor);
+    } else {
+      constructResult = obj.apply(self, items1);
+    }
+    const tmp3Result = tmp3(self, constructResult);
+    tmp3Result._hasWarnedInvalidRenderMask = false;
+    return tmp3Result;
+  }
+}
+_inherits(MaskedView, react.Component);
+const entry = {
+  key: "render",
+  value: function render() {
+    let children;
+    let items;
+    let maskElement;
+    let tmp9;
+    const self = this;
+    const props = this.props;
+    ({ maskElement, children } = props);
+    const tmp = _objectWithoutProperties(props, closure_0);
+    if (react.isValidElement(maskElement)) {
+      const obj2 = { children: items };
+      const merged = Object.assign(tmp);
+      const obj3 = { pointerEvents: "none", style: metroImportDefault.absoluteFill, children: maskElement };
+      items = [metroImportAll(metroRequire, obj3), children];
+      tmp9 = React4(closure_11, obj2);
+    } else {
+      if (!self._hasWarnedInvalidRenderMask) {
+        const _console = console;
+        console.warn("MaskedView: Invalid `maskElement` prop was passed to MaskedView. Expected a React Element. No mask will render.");
+        self._hasWarnedInvalidRenderMask = true;
+      }
+      const obj = { children };
+      const merged1 = Object.assign(tmp);
+      tmp9 = metroImportAll(metroRequire, obj);
+    }
+    return tmp9;
+  }
+};
+let items = [entry];
+
+export default _createClass(MaskedView, items);

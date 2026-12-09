@@ -1,9 +1,9 @@
-// Module ID: 5402
-// Function ID: 5403
+// Module ID: 5416
+// Function ID: 5417
 // Name: discord_common/DiscordNative
 // Dependencies: [2]
 
-// Module 5402 (discord_common/DiscordNative)
+// Module 5416 (discord_common/DiscordNative)
 import size from "module_2" /* 2 */;
 
 class SystemServiceNotAvailableError extends Error {

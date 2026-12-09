@@ -1,19 +1,19 @@
-// Module ID: 13006
-// Function ID: 13007
+// Module ID: 13031
+// Function ID: 13032
 // Name: EmptyState
-// Dependencies: [19, 17, 21, 5189, 575, 12936, 12129, 5711, 1113, 2]
+// Dependencies: [19, 17, 21, 5204, 575, 12961, 12164, 5725, 1113, 2]
 // Exports: default
 
-// Module 13006 (EmptyState)
+// Module 13031 (EmptyState)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 12129 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 12936 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 12164 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 12961 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

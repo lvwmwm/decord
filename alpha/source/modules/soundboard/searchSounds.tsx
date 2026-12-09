@@ -1,32 +1,41 @@
-// Module ID: 15118
-// Function ID: 15119
+// Module ID: 15143
+// Function ID: 15144
 // Name: searchSounds
-// Dependencies: [6067, 1071, 551, 1258, 6694, 5135, 6580, 14376, 2]
+// Dependencies: [6081, 1071, 551, 1258, 11042, 6708, 5150, 6594, 14400, 2]
 // Exports: rankSounds, searchSounds, trackSearchResultViewed, trackSearchStart, trackSoundSearch
 
-// Module 15118 (searchSounds)
+// Module 15143 (searchSounds)
 import debounceDefault from "debounce" /* 551 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5135 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6580 */;
-import NitroPremiumSoundUtils from "NitroPremiumSoundUtils" /* 6694 */;
-import EmojiStore from "EmojiStore" /* 6067 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5150 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6594 */;
+import NitroPremiumSoundUtils from "NitroPremiumSoundUtils" /* 6708 */;
+import ExpressionPickerSession from "ExpressionPickerSession" /* 11042 */;
+import EmojiStore from "EmojiStore" /* 6081 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
 let hasOwnProperty;
 let tmp4;
-const SoundboardUtils = tmp4(14376);
+const SoundboardUtils = tmp4(14400);
 function trackSearchStart(location_stack, channel_id) {
-  const obj = AnalyticsUtilsDefault;
-  const obj2 = { channel_id, search_type: hasOwnProperty.SOUNDBOARD, location_stack };
-  obj.track(constants.SEARCH_STARTED, obj2);
+  const obj = { channel_id, search_type: hasOwnProperty.SOUNDBOARD, location_stack };
+  const track = AnalyticsUtilsDefault.track;
+  const SEARCH_STARTED = constants.SEARCH_STARTED;
+  AnalyticsUtilsDefault;
+  const obj2 = ExpressionPickerSession;
+  const merged = Object.assign(obj2.getSearchSessionPayload());
+  track(SEARCH_STARTED, obj);
 }
-function trackSearchResultViewed(total_results, location_stack, channel_id, query) {
-  const obj = AnalyticsUtilsDefault;
-  const obj2 = { search_type: hasOwnProperty.SOUNDBOARD, channel_id, query, total_results: total_results.length, location_stack };
-  obj.track(constants.SEARCH_RESULT_VIEWED, obj2);
+function trackSearchResultViewed(arg0, location_stack, channel_id, query) {
+  const obj = { search_type: hasOwnProperty.SOUNDBOARD, channel_id, query, total_results: arg0.length, location_stack };
+  const track = AnalyticsUtilsDefault.track;
+  const SEARCH_RESULT_VIEWED = constants.SEARCH_RESULT_VIEWED;
+  AnalyticsUtilsDefault;
+  const obj2 = ExpressionPickerSession;
+  const merged = Object.assign(obj2.getSearchSessionPayload());
+  track(SEARCH_RESULT_VIEWED, obj);
 }
 ({ AnalyticEvents: closure_4, SearchTypes: hasOwnProperty } = Constants);
 let closure_6 = debounceDefault(trackSearchStart, 350);
@@ -103,7 +112,7 @@ export function rankSounds(arg0, arr, arg2, arg3) {
       sum5 = sum4 + 2;
     }
     let sum6 = sum5;
-    if (names.some((item) => stateFromStores(channel[6])(toLocaleLowerCaseResult, item))) {
+    if (names.some((item) => stateFromStores(channel[7])(toLocaleLowerCaseResult, item))) {
       sum6 = sum5 + 1;
     }
     let result1 = sum6 > 0;
@@ -205,7 +214,7 @@ export function searchSounds(arg0, availableSounds, stateFromStores, channel, ar
       sum5 = sum4 + 2;
     }
     let sum6 = sum5;
-    if (names.some((item) => stateFromStores(channel[6])(toLocaleLowerCaseResult, item))) {
+    if (names.some((item) => stateFromStores(channel[7])(toLocaleLowerCaseResult, item))) {
       sum6 = sum5 + 1;
     }
     let result1 = sum6 > 0;

@@ -1,13 +1,13 @@
-// Module ID: 2127
-// Function ID: 2128
+// Module ID: 2128
+// Function ID: 2129
 // Name: ZoomedInTelemetry
-// Dependencies: [5, 2128, 2129, 2131, 2133, 1258, 2]
+// Dependencies: [5, 2129, 2130, 2132, 2134, 1258, 2]
 
-// Module 2127 (ZoomedInTelemetry)
-import ZoomedInAnalyticsExperiment from "ZoomedInAnalyticsExperiment" /* 2128 */;
-import TelemetryRingNative2 from "TelemetryRingNative" /* 2131 */;
+// Module 2128 (ZoomedInTelemetry)
+import ZoomedInAnalyticsExperiment from "ZoomedInAnalyticsExperiment" /* 2129 */;
+import TelemetryRingNative2 from "TelemetryRingNative" /* 2132 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import BaseTelemetryExportChannel from "BaseTelemetryExportChannel" /* 2129 */;
+import BaseTelemetryExportChannel from "BaseTelemetryExportChannel" /* 2130 */;
 import size from "module_2" /* 2 */;
 
 const TelemetryRingNative = TelemetryRingNative2;

@@ -1,14 +1,14 @@
-// Module ID: 18628
-// Function ID: 18629
+// Module ID: 18654
+// Function ID: 18655
 // Name: YouSwitchClientsRadioGroup
-// Dependencies: [32, 19, 21, 18629, 18630, 5620, 6892, 6895, 10503, 2]
+// Dependencies: [32, 19, 21, 18655, 18656, 5634, 6906, 6909, 10516, 2]
 // Exports: default
 
-// Module 18628 (YouSwitchClientsRadioGroup)
+// Module 18654 (YouSwitchClientsRadioGroup)
 import Fragment from "Fragment" /* 21 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
-import DiscordVariants from "DiscordVariants" /* 18629 */;
-import DiscordVariantTypes from "DiscordVariantTypes" /* 18630 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import DiscordVariants from "DiscordVariants" /* 18655 */;
+import DiscordVariantTypes from "DiscordVariantTypes" /* 18656 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -61,7 +61,7 @@ export default function YouSwitchClientsRadioGroup() {
     if (null != arr) {
       tmp5 = null;
       if (arr.length >= 2) {
-        const TableRadioGroup = memo(6892).TableRadioGroup;
+        const TableRadioGroup = memo(6906).TableRadioGroup;
         tmp5 = <TableRadioGroup title="Switch Clients" value={memo} onChange={tmp4} hasIcons>{arr.map((value) => {
           const TableRadioRow = memo(dependencyMap[7]).TableRadioRow;
           ({ color: memo(dependencyMap[4]).DISCORD_VARIANTS[value].color });

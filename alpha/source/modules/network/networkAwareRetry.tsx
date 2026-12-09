@@ -1,18 +1,23 @@
-// Module ID: 10242
-// Function ID: 10243
+// Module ID: 1481
+// Function ID: 1482
 // Name: networkAwareRetry
-// Dependencies: [5, 502, 1482, 5007, 2]
+// Dependencies: [5, 502, 1482, 1492, 2]
 // Exports: default
 
-// Module 10242 (networkAwareRetry)
-import NetworkUtilsDefault from "NetworkUtils" /* 1482 */;
-import retryAsyncDefault from "retryAsync" /* 5007 */;
-import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
+// Module 1481 (networkAwareRetry)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
+import NetworkUtilsDefault from "NetworkUtils" /* 1482 */;
+import retryAsyncDefault from "retryAsync" /* 1492 */;
+import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
-let c3, c4, c6, closure_4, dependencyMap, importDefault;
+const require = globalThis.__r;
+let _require, c3, c6, closure_4, dependencyMap, importDefault;
 
+function getCurrentUserId() {
+  const _default = AuthenticationStore.default;
+  return _default.getId();
+}
 let maxAttempts = function _waitUntilOnline() {
   let obj = _asyncToGenerator(async function(arg0, value) {
     let closure_0 = arg0;
@@ -74,7 +79,7 @@ let maxAttempts = function _waitUntilOnline() {
               _Promise = Promise;
               const items = [, ];
               const obj3 = NetworkUtilsDefault;
-              items[0] = obj3.awaitOnline();
+              items[0] = obj3.awaitOnline(closure_1);
               items[1] = promise;
               c3 = 2;
               c6 = 1;
@@ -130,12 +135,10 @@ let maxAttempts = function _waitUntilOnline() {
   });
   return obj(...arguments);
 };
-let _asyncToGenerator = _asyncToGenerator_mod;
 const result = size.fileFinishedImporting("modules/network/networkAwareRetry.tsx");
 
 export default function networkAwareRetry(arg0) {
   let c2;
-  let closure_5;
   let isRetryable;
   let jitter;
   let max;
@@ -144,13 +147,13 @@ export default function networkAwareRetry(arg0) {
   let onRetry;
   let onUserChange;
   let retryAfterMs;
-  importDefault = arg0;
+  _require = arg0;
   maxAttempts = arg1;
   if (arg1 === undefined) {
     maxAttempts = {};
   }
+  importDefault = undefined;
   dependencyMap = undefined;
-  _asyncToGenerator = undefined;
   let str;
   let signal;
   let id;
@@ -171,8 +174,13 @@ export default function networkAwareRetry(arg0) {
     str = onUserChange;
   }
   signal = tmp.signal;
-  id = str.getId();
-  const tmp2 = retryAsyncDefault;
+  id = null;
+  if ("ignore" !== str) {
+    const tmp4 = dependencyMap;
+    const _default = require("AuthenticationStore").default;
+    id = _default.getId();
+  }
+  const tmp5 = retryAsyncDefault;
   if (null != tmp.delayMs) {
     let obj3 = { delayMs: tmp.delayMs };
     obj4 = obj3;
@@ -204,15 +212,16 @@ export default function networkAwareRetry(arg0) {
     }
   };
   const merged = Object.assign(obj4);
-  dependencyMap = _asyncToGenerator(async function(arg0, value) {
+  importDefault = str(function*(arg0, value) {
+    let v3;
     function waitUntilOnline() {
-      return closure_1_4(...arguments);
+      return closure_1_5(...arguments);
     }
     closure_0 = arg0;
-    if (c4 === 2) {
-      c4 = 3;
+    if (signal === 2) {
+      signal = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp3 === 3) {
+    } else if (tmp4 === 3) {
       if (arg0 === 1) {
         throw value;
       } else if (arg0 === 2) {
@@ -223,32 +232,32 @@ export default function networkAwareRetry(arg0) {
       }
     } else {
       try {
-        c4 = 2;
-        if (0 === id) {
+        signal = 2;
+        if (0 === c3) {
           if (arg0 === 1) {
-            c4 = 3;
+            signal = 3;
             throw value;
           } else if (arg0 === 2) {
-            c4 = 3;
+            signal = 3;
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            let closure_2 = tmp4;
-            closure_1 = tmp;
-            let tmp16Result = c2;
+            let closure_2 = tmp;
+            closure_1 = tmp2;
+            let tmp17Result = c2;
             if (typeof c2 === "function") {
-              tmp16Result = tmp16();
+              tmp17Result = tmp17();
             }
-            id = 1;
-            c4 = 1;
-            const obj4 = { value: waitUntilOnline(tmp16Result, signal), done: false };
+            c3 = 1;
+            signal = 1;
+            const obj4 = { value: waitUntilOnline(tmp17Result, signal), done: false };
             return obj4;
           }
         } else if (arg0 === 1) {
-          c4 = 3;
+          signal = 3;
           throw value;
         } else if (arg0 === 2) {
-          c4 = 3;
+          signal = 3;
           const obj = { value, done: true };
           return obj;
         } else {
@@ -258,7 +267,7 @@ export default function networkAwareRetry(arg0) {
           }
           if (true !== aborted) {
             if ("ignore" !== closure_130_3) {
-              if (closure_130_5 !== id.getId()) {
+              if (closure_130_5 !== signal()) {
                 let error;
                 if ("throwLastError" === closure_130_3) {
                   error = closure_0;
@@ -272,14 +281,14 @@ export default function networkAwareRetry(arg0) {
               }
             }
           }
-          c4 = 3;
+          signal = 3;
           return { value: "JSON", done: null };
         }
-      } catch (tmp19) {
-        c4 = 3;
-        throw tmp19;
+      } catch (tmp20) {
+        signal = 3;
+        throw tmp20;
       }
     }
   });
-  return tmp2(fn, obj5);
+  return tmp5(fn, obj5);
 };

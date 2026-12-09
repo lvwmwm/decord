@@ -1,16 +1,16 @@
-// Module ID: 5976
-// Function ID: 5977
+// Module ID: 5990
+// Function ID: 5991
 // Name: OrderRecord
-// Dependencies: [1409, 2188, 5977, 5981, 5982, 1082, 5983, 2]
+// Dependencies: [1409, 2189, 5991, 5995, 5996, 1082, 5997, 2]
 
-// Module 5976 (OrderRecord)
+// Module 5990 (OrderRecord)
 import Constants from "Constants" /* 1082 */;
-import InvoiceRecord from "InvoiceRecord" /* 2188 */;
-import OrderConstants from "OrderConstants" /* 5982 */;
-import OrderConstraintUtils from "OrderConstraintUtils" /* 5983 */;
+import InvoiceRecord from "InvoiceRecord" /* 2189 */;
+import OrderConstants from "OrderConstants" /* 5996 */;
+import OrderConstraintUtils from "OrderConstraintUtils" /* 5997 */;
 import Record from "Record" /* 1409 */;
-import CheckoutContextRecord from "CheckoutContextRecord" /* 5977 */;
-import SubscriptionFacetRecord from "SubscriptionFacetRecord" /* 5981 */;
+import CheckoutContextRecord from "CheckoutContextRecord" /* 5991 */;
+import SubscriptionFacetRecord from "SubscriptionFacetRecord" /* 5995 */;
 import size from "module_2" /* 2 */;
 
 let billing_facet;

@@ -1,73 +1,72 @@
-// Module ID: 12068
-// Function ID: 12069
+// Module ID: 12103
+// Function ID: 12104
 // Name: getInvitableGameOrganizationsFullState
-// Dependencies: [32, 11505, 1113, 2680, 2]
+// Dependencies: [32, 11517, 11525, 1113, 2681, 2]
 // Exports: default, getGameOrganizationFullSubLabel, getInvitableGameOrganizationsFullSubLabel
 
-// Module 12068 (getInvitableGameOrganizationsFullState)
+// Module 12103 (getInvitableGameOrganizationsFullState)
 import intl3 from "intl" /* 1113 */;
-import _modDef2680 from "module_2680" /* 2680 */;
-import isGameOrganizationFullDefault from "isGameOrganizationFull" /* 11505 */;
+import _modDef2681 from "module_2681" /* 2681 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11517 */;
+import isGameOrganizationFullDefault from "isGameOrganizationFull" /* 11525 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
-let closure_4 = { kind: "available" };
-let closure_5 = { kind: "all_full" };
+const constants = GameOrganizationInviteConstants.GameOrganizationDisplayNouns;
+let closure_5 = { kind: "available" };
+let closure_6 = { kind: "all_full" };
 const result = size.fileFinishedImporting("modules/game_organization_invites/getInvitableGameOrganizationsFullState.tsx");
 
 export default function getInvitableGameOrganizationsFullState(arr) {
   if (null != arr) {
+    let tmp;
     if (0 !== arr.length) {
       if (arr.every((organization) => isGameOrganizationFullDefault(organization.organization))) {
+        let tmp2;
         if (1 === arr.length) {
-          const obj = { kind: "single_full", organization: null, displayNoun: null };
-          ({ organization: obj.organization, displayNoun: obj.displayNoun } = _slicedToArray(arr, 1)[0]);
-          return obj;
+          tmp2 = { kind: "single_full", organization: _slicedToArray(arr, 1)[0].organization };
+          const obj = { kind: "single_full", organization: _slicedToArray(arr, 1)[0].organization };
         } else {
-          return closure_5;
+          tmp2 = closure_6;
         }
+        tmp = tmp2;
       } else {
-        return closure_4;
+        tmp = closure_5;
       }
     }
+    return tmp;
   }
-  return closure_4;
+  tmp = closure_5;
 };
-export function getGameOrganizationFullSubLabel(data, stateFromStores) {
-  let str = stateFromStores;
-  const name = data.name;
-  if (stateFromStores === undefined) {
-    str = null;
+export function getGameOrganizationFullSubLabel(data, arg1) {
+  let displayNoun = arg1;
+  const orgName = data.name;
+  if (arg1 === undefined) {
+    displayNoun = constants.GUILD;
   }
   const intl = intl3.intl;
-  const formatToPlainString = intl.formatToPlainString;
-  const obj = { orgName: name, displayNoun: str };
-  const xuM052 = _modDef2680.xuM052;
-  if (str == null) {
-    str = "other";
-  }
-  return formatToPlainString(xuM052, obj);
+  return intl.formatToPlainString(_modDef2681.xuM052, { orgName, displayNoun });
 }
-export function getInvitableGameOrganizationsFullSubLabel(kind) {
+export function getInvitableGameOrganizationsFullSubLabel(kind, stateFromStores) {
   kind = kind.kind;
   if ("available" !== kind) {
     if ("single_full" === kind) {
-      let str2 = kind.displayNoun;
-      const name = kind.organization.name;
-      if (str2 === undefined) {
-        str2 = null;
+      const organization = kind.organization;
+      const value = stateFromStores.get(kind.organization.applicationId);
+      let displayNoun;
+      if (value != null) {
+        displayNoun = value.displayNoun;
+      }
+      const name = organization.name;
+      if (displayNoun === undefined) {
+        displayNoun = constants.GUILD;
       }
       const intl2 = intl3.intl;
-      const formatToPlainString = intl2.formatToPlainString;
-      const obj = { orgName: name, displayNoun: str2 };
-      const xuM052 = _modDef2680.xuM052;
-      if (str2 == null) {
-        str2 = "other";
-      }
-      return formatToPlainString(xuM052, obj);
+      const obj = { orgName: name, displayNoun };
+      return intl2.formatToPlainString(_modDef2681.xuM052, obj);
     } else if ("all_full" === kind) {
       const intl = intl3.intl;
-      return intl.string(_modDef2680.bY80Jh);
+      return intl.string(_modDef2681.bY80Jh);
     }
   }
 }

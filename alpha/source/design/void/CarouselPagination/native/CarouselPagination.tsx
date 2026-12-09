@@ -1,25 +1,25 @@
-// Module ID: 16032
-// Function ID: 16033
+// Module ID: 16059
+// Function ID: 16060
 // Name: CarouselPagination
-// Dependencies: [19, 17, 21, 5189, 575, 1658, 5737, 15372, 2]
+// Dependencies: [19, 17, 21, 5204, 575, 1659, 5751, 15398, 2]
 // Exports: default
 
-// Module 16032 (CarouselPagination)
+// Module 16059 (CarouselPagination)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5737 */;
-import Easing_Easing from "Easing/Easing" /* 15372 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import timing_timing from "timing/timing" /* 5751 */;
+import Easing_Easing from "Easing/Easing" /* 15398 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
 
 let num;
 
 let size;
 let tmp10;
-const _modDef1658 = tmp10(1658);
+const _modDef1659 = tmp10(1659);
 const View = react_native.View;
 const jsx = Fragment.jsx;
 let createStyles = createStyles_mod;
@@ -44,8 +44,8 @@ let closure_8 = react.memo(function Dot(active) {
   active = active.active;
   let tmp = closure_5();
   let items = [closure_6, , , ];
-  const useDerivedValue = _mod1658.useDerivedValue;
-  _mod1658;
+  const useDerivedValue = _mod1659.useDerivedValue;
+  _mod1659;
   items[1] = timing_timing.withTiming;
   items[2] = active;
   items[3] = Easing_Easing.STANDARD_EASING;
@@ -72,11 +72,11 @@ let closure_8 = react.memo(function Dot(active) {
   const BRAND_500 = nativeDefault.unsafe_rawColors.BRAND_500;
   const backgroundColor = tmp.dot.backgroundColor;
   const items2 = [closure_7, , , , , ];
-  const useAnimatedStyle = _mod1658.useAnimatedStyle;
-  _mod1658;
-  items2[1] = _mod1658.interpolate;
+  const useAnimatedStyle = _mod1659.useAnimatedStyle;
+  _mod1659;
+  items2[1] = _mod1659.interpolate;
   items2[2] = derivedValue;
-  items2[3] = _mod1658.interpolateColor;
+  items2[3] = _mod1659.interpolateColor;
   items2[4] = backgroundColor;
   items2[5] = BRAND_500;
   c0 = undefined;
@@ -101,7 +101,7 @@ let closure_8 = react.memo(function Dot(active) {
   CarouselPaginationTsx2.__initData = tmp12;
   const animatedStyle = useAnimatedStyle(CarouselPaginationTsx2);
   const items4 = [tmp.dot, animatedStyle];
-  return jsx(_modDef1658.View, { style: items4 });
+  return jsx(_modDef1659.View, { style: items4 });
 });
 size = size_mod;
 const result = size.fileFinishedImporting("design/void/CarouselPagination/native/CarouselPagination.tsx");

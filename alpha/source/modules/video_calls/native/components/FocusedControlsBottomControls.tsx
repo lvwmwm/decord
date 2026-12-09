@@ -1,29 +1,29 @@
-// Module ID: 14304
-// Function ID: 14305
+// Module ID: 14328
+// Function ID: 14329
 // Name: FocusedControlsBottomControls
-// Dependencies: [32, 19, 17, 9856, 9857, 1071, 21, 1381, 5189, 575, 5795, 1188, 1633, 1658, 14305, 1091, 1113, 7604, 5737, 6970, 1711, 11122, 1499, 9888, 1108, 5250, 5697, 5196, 11581, 2]
+// Dependencies: [32, 19, 17, 9872, 9873, 1071, 21, 1381, 5204, 575, 5809, 1188, 1634, 1659, 14329, 1091, 1113, 7618, 5751, 6984, 1712, 11141, 1500, 9904, 1108, 5264, 5711, 5211, 11607, 2]
 // Exports: default
 
-// Module 14304 (FocusedControlsBottomControls)
+// Module 14328 (FocusedControlsBottomControls)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5737 */;
-import CallPTTButton from "CallPTTButton" /* 11581 */;
-import useCanShowTooltip from "useCanShowTooltip" /* 14305 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import timing_timing from "timing/timing" /* 5751 */;
+import CallPTTButton from "CallPTTButton" /* 11607 */;
+import useCanShowTooltip from "useCanShowTooltip" /* 14329 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelCallStore from "ChannelCallStore" /* 9856 */;
-import ChannelCallConstants from "ChannelCallConstants" /* 9857 */;
+import ChannelCallStore from "ChannelCallStore" /* 9872 */;
+import ChannelCallConstants from "ChannelCallConstants" /* 9873 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
-import TextStyles from "TextStyles" /* 5795 */;
+import createStyles_mod from "createStyles" /* 5204 */;
+import TextStyles from "TextStyles" /* 5809 */;
 import size_mod from "module_2" /* 2 */;
 
 const CallPTTButtonDefault = CallPTTButton;
@@ -45,8 +45,8 @@ let obj3;
 let rect;
 let tmp2;
 let unpackModuleId;
-const _modDef1658 = tmp2(1658);
-const ActionSheetHeaderBar = tmp2(7604);
+const _modDef1659 = tmp2(1659);
+const ActionSheetHeaderBar = tmp2(7618);
 function FocusedControlsExpanded(availableHeight) {
   let closure_3;
   let expandedControls;
@@ -70,7 +70,7 @@ function FocusedControlsExpanded(availableHeight) {
       closure_3(nativeEvent.nativeEvent.layout.height > availableHeight - bottom);
     }
   }, items);
-  let obj = _mod1658;
+  let obj = _mod1659;
   const items1 = [closure_20, positionY, 20];
   let c0;
   let c1;
@@ -92,7 +92,7 @@ function FocusedControlsExpanded(availableHeight) {
   FocusedControlsBottomControlsTsx1.__workletHash = 1609383098366;
   FocusedControlsBottomControlsTsx1.__initData = tmp7;
   const obj2 = { style: { height: availableHeight }, children: map1(metroImportDefault, obj3) };
-  obj3 = { scrollEnabled: first, children: map1(_modDef1658.View, obj4) };
+  obj3 = { scrollEnabled: first, children: map1(_modDef1659.View, obj4) };
   const animatedStyle = obj.useAnimatedStyle(FocusedControlsBottomControlsTsx1);
   obj4 = { style: items3, onLayout: callback, children: expandedControls };
   items3 = [tmp.expandedControlsContainer, animatedStyle];
@@ -108,7 +108,7 @@ function FocusedControlsBottomDrawerTooltip(positionY) {
   const tmp = closure_17();
   let obj = useCanShowTooltip;
   const canShowTooltip = obj.useCanShowTooltip(ConstantsIOS.TooltipNames.SCREENSHARE_SWIPE_UP_CONTROLS, true);
-  _mod1658;
+  _mod1659;
   const items = [closure_22, positionY, 20];
   let c0;
   let c1;
@@ -126,7 +126,7 @@ function FocusedControlsBottomDrawerTooltip(positionY) {
   let tmp10 = null;
   if (canShowTooltip) {
     const obj2 = { style: tmp9, children: map1(Tooltip, obj5) };
-    const View = _modDef1658.View;
+    const View = _modDef1659.View;
     obj5 = { style: tmp.tooltipStyle, arrowPosition: native.TooltipArrowPositions.CENTER, arrowDirection: native.TooltipArrowDirections.DOWN, arrowWidth: 8, arrowHeight: 4, containerStyle: null, labelStyle: null, label: intl.string(intl2.t.zYzy2i) };
     Tooltip = tmp2(1188).Tooltip;
     ({ containerStyle: obj3.containerStyle, labelStyle: obj3.labelStyle } = tmp);
@@ -153,7 +153,7 @@ function FocusedControlsAboveActionBarView(arg0) {
   ({ positionY, aboveActionBar } = arg0);
   ({ offsetY, onPressHeader, isExpanded } = arg0);
   const tmp = closure_17();
-  let obj = _mod1658;
+  let obj = _mod1659;
   const items = [closure_24, offsetY, 20, positionY];
   let c0;
   let c1;
@@ -180,7 +180,7 @@ function FocusedControlsAboveActionBarView(arg0) {
   if (tmp9Result) {
     obj4 = { style: items3, children: aboveActionBar };
     items3 = [tmp.aboveActionBarChildrenContainer, animatedStyle];
-    tmp9Result = tmp9(_modDef1658.View, obj4);
+    tmp9Result = tmp9(_modDef1659.View, obj4);
   }
   items2[2] = tmp9Result;
   return map1(tmp10, obj2);

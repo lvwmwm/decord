@@ -1,22 +1,22 @@
-// Module ID: 5191
-// Function ID: 5192
+// Module ID: 5206
+// Function ID: 5207
 // Name: GameModeStore
-// Dependencies: [1248, 2144, 5192, 5193, 504, 1381, 572, 2]
+// Dependencies: [1248, 2145, 5207, 5208, 504, 1381, 572, 2]
 
-// Module 5191 (GameModeStore)
+// Module 5206 (GameModeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GameModeConstants from "GameModeConstants" /* 5192 */;
+import GameModeConstants from "GameModeConstants" /* 5207 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
-import RunningGameStore from "RunningGameStore" /* 2144 */;
+import RunningGameStore from "RunningGameStore" /* 2145 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 
-const f89094 = (isLauncher) => true !== isLauncher.isLauncher;
+const f89384 = (isLauncher) => true !== isLauncher.isLauncher;
 function syncRunningGame() {
   const visibleRunningGames = RunningGameStore.getVisibleRunningGames();
-  const someResult = visibleRunningGames.some(f89094);
+  const someResult = visibleRunningGames.some(f89384);
   let flag = someResult !== c6;
   if (flag) {
     c6 = someResult;
@@ -66,7 +66,7 @@ class GameModeStore extends DeviceSettingsStore {
     const items1 = [ApexExperimentStore];
     this.syncWith(items1, syncExperimentAssignment);
     const visibleRunningGames = RunningGameStore.getVisibleRunningGames();
-    const someResult = visibleRunningGames.some(f89094);
+    const someResult = visibleRunningGames.some(f89384);
     let flag = someResult !== c6;
     if (flag) {
       c6 = someResult;

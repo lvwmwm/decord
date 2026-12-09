@@ -1,28 +1,28 @@
-// Module ID: 15172
-// Function ID: 15173
+// Module ID: 15197
+// Function ID: 15198
 // Name: SubscribeModalSuccessAlert
-// Dependencies: [32, 19, 17, 5060, 5992, 21, 5189, 575, 15173, 15174, 504, 5999, 5743, 1113, 5619, 6042, 5738, 1091, 5907, 5196, 15175, 15176, 5711, 2]
+// Dependencies: [32, 19, 17, 5075, 6006, 21, 5204, 575, 15198, 15199, 504, 6013, 5757, 1113, 5633, 6056, 5752, 1091, 5921, 5211, 15200, 15201, 5725, 2]
 // Exports: default
 
-// Module 15172 (SubscribeModalSuccessAlert)
+// Module 15197 (SubscribeModalSuccessAlert)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import intl4 from "intl" /* 1113 */;
-import shared from "shared" /* 5196 */;
-import LinearGradientDefault from "LinearGradient" /* 5738 */;
-import AlertDefault from "Alert" /* 5743 */;
-import FastImageDefault from "FastImage" /* 5907 */;
-import ColorConstants from "ColorConstants" /* 5992 */;
-import useThemeDefault from "useTheme" /* 5999 */;
-import SequencedLottieAnimationViewDefault from "SequencedLottieAnimationView" /* 15173 */;
-import AssetRegistry from "AssetRegistry" /* 15174 */;
+import shared from "shared" /* 5211 */;
+import LinearGradientDefault from "LinearGradient" /* 5752 */;
+import AlertDefault from "Alert" /* 5757 */;
+import FastImageDefault from "FastImage" /* 5921 */;
+import ColorConstants from "ColorConstants" /* 6006 */;
+import useThemeDefault from "useTheme" /* 6013 */;
+import SequencedLottieAnimationViewDefault from "SequencedLottieAnimationView" /* 15198 */;
+import AssetRegistry from "AssetRegistry" /* 15199 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5060 */;
+import GuildStore from "GuildStore" /* 5075 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -127,14 +127,14 @@ export default function SubscribeModalSuccessAlert(arg0) {
   tmp17 = FastImageDefault;
   const tmp2Result = shared;
   if (tmp2Result.isThemeLight(tmp11)) {
-    tmp10Result = tmp10(15175);
+    tmp10Result = tmp10(15200);
   } else {
-    tmp10Result = tmp10(15176);
+    tmp10Result = tmp10(15201);
   }
   const items2 = [closure_8(tmp16, obj4), ];
   const obj7 = { style: tmp.successInfo, children: items3 };
   const obj8 = { style: tmp.text, variant: "body-sm/medium", children: stringResult };
-  const Text = tmp2(5711).Text;
+  const Text = tmp2(5725).Text;
   const intl2 = tmp2(1113).intl;
   const string = intl2.string;
   const t = tmp2(1113).t;
@@ -146,7 +146,7 @@ export default function SubscribeModalSuccessAlert(arg0) {
   const obj9 = { children: items2 };
   items3 = [closure_8(Text, obj8), ];
   const obj10 = { style: tmp.text, variant: "body-sm/medium", children: intl3.format(intl4.t.r0IGsP, obj11) };
-  const Text2 = tmp2(5711).Text;
+  const Text2 = tmp2(5725).Text;
   intl3 = tmp2(1113).intl;
   obj11 = { guildName: stateFromStores.name, guildSubscriptionQuantity: num };
   items3[1] = closure_8(Text2, obj10);

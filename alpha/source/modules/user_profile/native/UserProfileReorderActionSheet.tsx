@@ -1,19 +1,19 @@
-// Module ID: 14927
-// Function ID: 14928
+// Module ID: 14952
+// Function ID: 14953
 // Name: UserProfileReorderActionSheet
-// Dependencies: [19, 21, 5189, 575, 1633, 5704, 7655, 14928, 6942, 5711, 1113, 2]
+// Dependencies: [19, 21, 5204, 575, 1634, 5718, 7669, 14953, 6956, 5725, 1113, 2]
 // Exports: default
 
-// Module 14927 (UserProfileReorderActionSheet)
+// Module 14952 (UserProfileReorderActionSheet)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import BottomSheetModal from "BottomSheetModal" /* 6942 */;
-import ActionSheet2 from "ActionSheet" /* 7655 */;
-import SortableGestureDetector from "SortableGestureDetector" /* 14928 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import BottomSheetModal from "BottomSheetModal" /* 6956 */;
+import ActionSheet2 from "ActionSheet" /* 7669 */;
+import SortableGestureDetector from "SortableGestureDetector" /* 14953 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -42,7 +42,7 @@ export default function UserProfileReorderActionSheet(arg0) {
   ({ children: require, returnFocusRef } = arg0);
   ({ dismissAccessibilityLabel, renderDragPreview, onDragEnd } = arg0);
   dependencyMap = closure_6();
-  const bottom = returnFocusRef(1633)().bottom;
+  const bottom = returnFocusRef(1634)().bottom;
   const ref = bottom.useRef(undefined);
   const ref1 = bottom.useRef(undefined);
   let items = [returnFocusRef];

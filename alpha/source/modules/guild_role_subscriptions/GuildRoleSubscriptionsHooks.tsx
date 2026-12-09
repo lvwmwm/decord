@@ -1,19 +1,19 @@
-// Module ID: 17269
-// Function ID: 17270
+// Module ID: 17283
+// Function ID: 17284
 // Name: GuildRoleSubscriptionsHooks
-// Dependencies: [5, 32, 19, 5765, 5114, 504, 7690, 6656, 17270, 17271, 13104, 1257, 2]
+// Dependencies: [5, 32, 19, 5779, 5129, 504, 7704, 6670, 17284, 17285, 13129, 1257, 2]
 // Exports: useArchiveSubscriptionListing, useCreateSubscriptionGroupListing, useDeleteSubscriptionGroupListing, useDeleteSubscriptionListing, useFetchListingsForSubscriptions, useFetchSubscriptionsSettings, useGroupListingsForGuild, usePublishSubscriptionListing, useSubscriptionGroupListing, useSubscriptionListing, useSubscriptionListingsForGroup, useSubscriptionListingsForGuild, useSubscriptionTrial, useSubscriptionTrialsForGroup, useSubscriptionTrialsForGuild, useSubscriptionsSettings, useUpdateSubscriptionGroupListing, useUpdateSubscriptionsSettings, useUpdateSubscriptionsTrial
 
-// Module 17269 (GuildRoleSubscriptionsHooks)
+// Module 17283 (GuildRoleSubscriptionsHooks)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import GuildRoleSubscriptionsStore2 from "GuildRoleSubscriptionsStore" /* 5114 */;
-import GuildRoleSubscriptionsActionCreatorsAll from "GuildRoleSubscriptionsActionCreators" /* 7690 */;
-import useRequestDefault from "useRequest" /* 13104 */;
-import subscriptionUtils from "subscriptionUtils" /* 17271 */;
+import GuildRoleSubscriptionsStore2 from "GuildRoleSubscriptionsStore" /* 5129 */;
+import GuildRoleSubscriptionsActionCreatorsAll from "GuildRoleSubscriptionsActionCreators" /* 7704 */;
+import useRequestDefault from "useRequest" /* 13129 */;
+import subscriptionUtils from "subscriptionUtils" /* 17285 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5765 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5779 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -588,7 +588,7 @@ export function usePublishSubscriptionListing() {
                 ({ guildId: c0, groupListingId: c1, listingId: c2 } = closure_0);
                 c5 = 1;
                 c6 = 1;
-                return { value: "formatToPlainString", done: true };
+                return { value: "formatToPlainString", done: null };
               }
             } else if (1 === c5) {
               if (arg0 === 1) {

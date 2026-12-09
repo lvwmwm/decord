@@ -1,28 +1,28 @@
-// Module ID: 10737
-// Function ID: 10738
+// Module ID: 10750
+// Function ID: 10751
 // Name: FavoritesHooks
-// Dependencies: [5222, 1389, 5041, 5051, 1391, 10738, 504, 2113, 11, 1197, 5063, 2]
+// Dependencies: [5236, 1389, 5056, 5066, 1391, 10751, 504, 2114, 11, 1197, 5078, 2]
 // Exports: getFavoritesCategories, getFavoritesLimits, useFavorite, useFavoritedChannelIds, useFavorites, useFavoritesAwareChannel, useFavoritesLimitUpsell, useIsFavoritesGuildSelected
 
-// Module 10737 (FavoritesHooks)
+// Module 10750 (FavoritesHooks)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initialized from "get initialized" /* 504 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import PremiumTypeUtilsDefault from "PremiumTypeUtils" /* 2113 */;
-import FavoritesConstants from "FavoritesConstants" /* 5051 */;
-import FavoritesUtils from "FavoritesUtils" /* 5063 */;
-import FavoritesLimits from "FavoritesLimits" /* 10738 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5222 */;
+import PremiumTypeUtilsDefault from "PremiumTypeUtils" /* 2114 */;
+import FavoritesConstants from "FavoritesConstants" /* 5066 */;
+import FavoritesUtils from "FavoritesUtils" /* 5078 */;
+import FavoritesLimits from "FavoritesLimits" /* 10751 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5236 */;
 import UserStore from "UserStore" /* 1389 */;
-import FavoriteStore from "FavoriteStore" /* 5041 */;
+import FavoriteStore from "FavoriteStore" /* 5056 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-const f99366 = () => favoriteChannels.getFavoriteChannels();
-const f99367 = () => guildId.getGuildId();
+const f99650 = () => favoriteChannels.getFavoriteChannels();
+const f99651 = () => guildId.getGuildId();
 const MAX_FAVORITE_CHANNELS = FavoritesConstants.MAX_FAVORITE_CHANNELS;
 const PremiumTypes = PremiumConstants.PremiumTypes;
 let result = size.fileFinishedImporting("modules/favorites/FavoritesHooks.tsx");
@@ -50,7 +50,7 @@ export function useFavoritesLimitUpsell() {
   if (isPremiumExactlyResult) {
     FREE_FAVORITE_LIMIT = MAX_FAVORITE_CHANNELS;
   } else {
-    FREE_FAVORITE_LIMIT = tmp(10738).FREE_FAVORITE_LIMIT;
+    FREE_FAVORITE_LIMIT = tmp(10751).FREE_FAVORITE_LIMIT;
   }
   let flag = !isPremiumExactlyResult;
   const items1 = [FavoriteStore];
@@ -64,7 +64,7 @@ export function useFavoritesLimitUpsell() {
 export function useFavorites() {
   const items = [FavoriteStore];
   const obj = get_initialized;
-  return obj.useStateFromStoresObject(items, f99366);
+  return obj.useStateFromStoresObject(items, f99650);
 }
 export function useFavorite(arg0) {
   let closure_0;
@@ -77,7 +77,7 @@ export function useFavoritedChannelIds() {
   let favoriteChannels;
   const items = [FavoriteStore];
   const obj = get_initialized;
-  const stateFromStoresObject = obj.useStateFromStoresObject(items, f99366);
+  const stateFromStoresObject = obj.useStateFromStoresObject(items, f99650);
   const obj2 = SnowflakeUtilsDefault;
   return obj2.keys(stateFromStoresObject);
 }
@@ -127,7 +127,7 @@ export function getFavoritesCategories(favoriteChannels) {
 export function useIsFavoritesGuildSelected() {
   const items = [SelectedGuildStore];
   const obj = get_initialized;
-  const stateFromStores = obj.useStateFromStores(items, f99367);
+  const stateFromStores = obj.useStateFromStores(items, f99651);
   const obj2 = FavoritesUtils;
   return obj2.isFavoritesGuildId(stateFromStores);
 }
@@ -139,7 +139,7 @@ export function useFavoritesAwareChannel(arg0) {
   _require = arg0;
   const items = [SelectedGuildStore];
   const obj = require("get initialized");
-  const stateFromStores = obj.useStateFromStores(items, f99367);
+  const stateFromStores = obj.useStateFromStores(items, f99651);
   const obj2 = require("FavoritesUtils");
   const isFavoritesGuildIdResult = obj2.isFavoritesGuildId(stateFromStores);
   require("get initialized");

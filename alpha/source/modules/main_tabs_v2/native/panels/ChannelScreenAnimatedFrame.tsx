@@ -1,21 +1,21 @@
-// Module ID: 18168
-// Function ID: 18169
+// Module ID: 18192
+// Function ID: 18193
 // Name: ChannelScreenAnimatedFrame
-// Dependencies: [19, 17, 21, 5189, 575, 1633, 1658, 9037, 2]
+// Dependencies: [19, 17, 21, 5204, 575, 1634, 1659, 9053, 2]
 // Exports: default
 
-// Module 18168 (ChannelScreenAnimatedFrame)
+// Module 18192 (ChannelScreenAnimatedFrame)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import ClientThemesOverrides from "ClientThemesOverrides" /* 9037 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import ClientThemesOverrides from "ClientThemesOverrides" /* 9053 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
-const _modDef1658 = _mod1658;
+const _modDef1659 = _mod1659;
 let num2, opacity, tmp2, tmp3, tmp4, tmp5;
 
 let c3;
@@ -59,11 +59,11 @@ export default function ChannelScreenAnimatedFrame(arg0) {
   const tmp = closure_6();
   const top = useSafeAreaInsetsDefault().top;
   let items = [closure_7, isChatLockedOpen, , , , ];
-  const useAnimatedStyle = _mod1658.useAnimatedStyle;
-  items[2] = _mod1658.interpolate;
+  const useAnimatedStyle = _mod1659.useAnimatedStyle;
+  items[2] = _mod1659.interpolate;
   items[3] = translateX;
   items[4] = maxWidth;
-  items[5] = _mod1658.Extrapolation;
+  items[5] = _mod1659.Extrapolation;
   let c0;
   let c1;
   let c2;
@@ -93,12 +93,12 @@ export default function ChannelScreenAnimatedFrame(arg0) {
   ChannelScreenAnimatedFrameTsx1.__initData = tmp6;
   const animatedStyle = useAnimatedStyle(ChannelScreenAnimatedFrameTsx1);
   const items2 = [closure_8, isChatLockedOpen, , , , ];
-  const useAnimatedStyle2 = tmp4(1658).useAnimatedStyle;
-  _mod1658;
-  items2[2] = _mod1658.interpolate;
+  const useAnimatedStyle2 = tmp4(1659).useAnimatedStyle;
+  _mod1659;
+  items2[2] = _mod1659.interpolate;
   items2[3] = translateX;
   items2[4] = maxWidth;
-  items2[5] = _mod1658.Extrapolation;
+  items2[5] = _mod1659.Extrapolation;
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -133,9 +133,9 @@ export default function ChannelScreenAnimatedFrame(arg0) {
   const gradientTop = tmp4Result2.useGradientTop();
   const obj2 = { pointerEvents: "none", style: items4 };
   items4 = [tmp.container, { height: top }, gradientTop, animatedStyle];
-  items5 = [_false(tmp2(1658).View, obj2), ];
+  items5 = [_false(tmp2(1659).View, obj2), ];
   const obj3 = { pointerEvents: "none", style: items6 };
   items6 = [tmp.splitDivider, { top }, animatedStyle2];
-  items5[1] = _false(_modDef1658.View, obj3);
+  items5[1] = _false(_modDef1659.View, obj3);
   return hasOwnProperty(constants, obj);
 };

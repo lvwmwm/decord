@@ -1,9 +1,9 @@
-// Module ID: 8455
-// Function ID: 8456
+// Module ID: 8470
+// Function ID: 8471
 // Name: PremiumGuildOverrides
 // Dependencies: [2]
 
-// Module 8455 (PremiumGuildOverrides)
+// Module 8470 (PremiumGuildOverrides)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/PremiumGuildOverrides.tsx");

@@ -1,16 +1,16 @@
-// Module ID: 13750
-// Function ID: 13751
+// Module ID: 13774
+// Function ID: 13775
 // Name: ForumChannelEmptyState
-// Dependencies: [19, 17, 21, 5189, 5196, 1633, 5907, 13751, 13752, 5711, 1113, 2]
+// Dependencies: [19, 17, 21, 5204, 5211, 1634, 5921, 13775, 13776, 5725, 1113, 2]
 
-// Module 13750 (ForumChannelEmptyState)
+// Module 13774 (ForumChannelEmptyState)
 import react_native from "react-native" /* 17 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import shared from "shared" /* 5196 */;
-import FastImageDefault from "FastImage" /* 5907 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
+import shared from "shared" /* 5211 */;
+import FastImageDefault from "FastImage" /* 5921 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -41,15 +41,15 @@ const memoResult = react.memo(function ForumChannelEmptyState(topViewHeight) {
   const tmp6 = hasOwnProperty;
   const tmp7 = View;
   if (obj3.isThemeLight(theme)) {
-    tmp4Result = tmp4(13751);
+    tmp4Result = tmp4(13775);
   } else {
-    tmp4Result = tmp4(13752);
+    tmp4Result = tmp4(13776);
   }
   items1 = [, , ];
   const obj4 = { source: tmp4Result, style: tmp.image };
   items1[0] = React3(tmp9, obj4);
   const obj5 = { style: tmp.title, accessibilityRole: "header", variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: formatToPlainStringResult };
-  const Text = tmp2(5711).Text;
+  const Text = tmp2(5725).Text;
   const intl = tmp2(1113).intl;
   if (tagFilter.size > 0) {
     const obj6 = { numTags: tagFilter.size };
@@ -59,7 +59,7 @@ const memoResult = react.memo(function ForumChannelEmptyState(topViewHeight) {
   }
   items1[1] = React3(Text, obj5);
   const obj7 = { style: tmp.subtext, variant: "body-sm/medium", color: "text-default", children: formatToPlainStringResult1 };
-  const Text2 = tmp2(5711).Text;
+  const Text2 = tmp2(5725).Text;
   const intl2 = tmp2(1113).intl;
   const formatToPlainString = intl2.formatToPlainString;
   const t = tmp2(1113).t;

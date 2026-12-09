@@ -1,14 +1,14 @@
-// Module ID: 9164
-// Function ID: 9165
+// Module ID: 9180
+// Function ID: 9181
 // Name: useIsPinotNewChannelPrivate
-// Dependencies: [5038, 5095, 5060, 504, 9161, 2]
+// Dependencies: [5053, 5110, 5075, 504, 9177, 2]
 // Exports: useIsPinotNewChannelPrivate
 
-// Module 9164 (useIsPinotNewChannelPrivate)
-import PinotEligibility from "PinotEligibility" /* 9161 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import GuildRoleStore from "GuildRoleStore" /* 5095 */;
-import GuildStore from "GuildStore" /* 5060 */;
+// Module 9180 (useIsPinotNewChannelPrivate)
+import PinotEligibility from "PinotEligibility" /* 9177 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import GuildRoleStore from "GuildRoleStore" /* 5110 */;
+import GuildStore from "GuildStore" /* 5075 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

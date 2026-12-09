@@ -1,10 +1,10 @@
-// Module ID: 7801
-// Function ID: 7802
+// Module ID: 7818
+// Function ID: 7819
 // Name: UserActionCreators
-// Dependencies: [5, 1408, 1389, 1071, 1072, 3, 1287, 572, 5863, 1350, 38, 5864, 2]
+// Dependencies: [5, 1408, 1389, 1071, 1072, 3, 1287, 572, 5877, 1350, 38, 5878, 2]
 // Exports: acceptAgreements, fetchCurrentUser, fetchMutualFriends, fetchProfile, getUser, insertStaticUser, setFlag
 
-// Module 7801 (UserActionCreators)
+// Module 7818 (UserActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -12,7 +12,7 @@ import Constants from "Constants" /* 1071 */;
 import RouteConstants from "RouteConstants" /* 1072 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import AnalyticsSchema from "AnalyticsSchema" /* 1350 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5863 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5877 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserRecord from "UserRecord" /* 1408 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -83,7 +83,7 @@ let obj = function _fetchProfile() {
               closure_12 = undefined;
               join_request_id = 1;
               signal = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === join_request_id) {
             if (arg0 === 1) {

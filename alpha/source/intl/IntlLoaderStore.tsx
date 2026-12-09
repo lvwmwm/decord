@@ -1,15 +1,15 @@
-// Module ID: 2196
-// Function ID: 2197
+// Module ID: 2197
+// Function ID: 2198
 // Name: IntlLoaderStore
-// Dependencies: [5, 2031, 1260, 1113, 2197, 1153, 4937, 4968, 2174, 1244, 2]
+// Dependencies: [5, 2032, 1260, 1113, 2198, 1153, 4953, 4984, 2175, 1244, 2]
 // Exports: setAppLocale, subscribeToIntlLoadingSuccess, useLocaleData
 
-// Module 2196 (IntlLoaderStore)
+// Module 2197 (IntlLoaderStore)
 import intl2 from "intl" /* 1113 */;
-import formatjs from "formatjs" /* 4937 */;
-import moment from "moment" /* 4968 */;
+import formatjs from "formatjs" /* 4953 */;
+import moment from "moment" /* 4984 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import module_2031 from "module_2031" /* 2031 */;
+import module_2032 from "module_2032" /* 2032 */;
 import module_1260 from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
 
@@ -336,15 +336,15 @@ const withEqualityFn = module_1260.createWithEqualityFn((arg0, arg1) => {
   obj = {
     isLoading: false,
     inProgressLocale: "y",
-    error: "flex",
-    localeData: "set",
+    error: "JSON",
+    localeData: "backgroundColor",
     setLoadingStarted(inProgressLocale) {
       obj = { isLoading: true, inProgressLocale };
       return closure_0(obj);
     },
     setLoadingSucceeded(arg0) {
       if (closure_1().inProgressLocale === arg0) {
-        closure_0({ isLoading: false, inProgressLocale: "fileBytes", error: "AnalyticEvents" });
+        closure_0({ isLoading: false, inProgressLocale: "fileFinishedImporting", error: "AnalyticEvents" });
       }
     },
     setLoadingFailed(error, arg1) {

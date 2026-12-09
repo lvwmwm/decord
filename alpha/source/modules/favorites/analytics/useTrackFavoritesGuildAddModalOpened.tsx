@@ -1,10 +1,10 @@
-// Module ID: 13778
-// Function ID: 13779
+// Module ID: 13802
+// Function ID: 13803
 // Name: useTrackFavoritesGuildAddModalOpened
 // Dependencies: [19, 1071, 1258, 2]
 // Exports: default
 
-// Module 13778 (useTrackFavoritesGuildAddModalOpened)
+// Module 13802 (useTrackFavoritesGuildAddModalOpened)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import react from "react" /* 19 */;

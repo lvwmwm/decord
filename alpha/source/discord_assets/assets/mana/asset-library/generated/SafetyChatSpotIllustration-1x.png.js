@@ -1,8 +1,8 @@
-// Module ID: 17807
-// Function ID: 17808
+// Module ID: 17829
+// Function ID: 17830
 // Dependencies: [2]
 
-// Module 17807
+// Module 17829
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/SafetyChatSpotIllustration-1x.png.js");

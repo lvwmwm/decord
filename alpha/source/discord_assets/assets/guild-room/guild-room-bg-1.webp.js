@@ -1,8 +1,8 @@
-// Module ID: 11927
-// Function ID: 11928
+// Module ID: 11962
+// Function ID: 11963
 // Dependencies: [2]
 
-// Module 11927
+// Module 11962
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/guild-room/guild-room-bg-1.webp.js");

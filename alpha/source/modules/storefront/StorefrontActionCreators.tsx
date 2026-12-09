@@ -1,23 +1,23 @@
-// Module ID: 8670
-// Function ID: 8671
+// Module ID: 8686
+// Function ID: 8687
 // Name: StorefrontActionCreators
-// Dependencies: [5, 2180, 7703, 8671, 8672, 8673, 1071, 1088, 572, 1287, 5865, 7702, 2]
+// Dependencies: [5, 2181, 7717, 8687, 8688, 8689, 1071, 1088, 572, 1287, 5879, 7716, 2]
 // Exports: claimStorefrontPromotion, fetchStorefrontPricesForApplicationId, fetchStorefrontPricesForSkuIds, maybeFetchStorefrontPromotions, setStorefrontPromotionIdOverride
 
-// Module 8670 (StorefrontActionCreators)
+// Module 8686 (StorefrontActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import BillingInfoStore from "BillingInfoStore" /* 2180 */;
-import SKUPricesStore from "SKUPricesStore" /* 7703 */;
-import StorefrontPromotionOverrideStore from "StorefrontPromotionOverrideStore" /* 8671 */;
-import StorefrontPromotionStore from "StorefrontPromotionStore" /* 8672 */;
-import StorefrontPromotionRecord from "StorefrontPromotionRecord" /* 8673 */;
+import BillingInfoStore from "BillingInfoStore" /* 2181 */;
+import SKUPricesStore from "SKUPricesStore" /* 7717 */;
+import StorefrontPromotionOverrideStore from "StorefrontPromotionOverrideStore" /* 8687 */;
+import StorefrontPromotionStore from "StorefrontPromotionStore" /* 8688 */;
+import StorefrontPromotionRecord from "StorefrontPromotionRecord" /* 8689 */;
 import size from "module_2" /* 2 */;
 
-let apiError, c1, closure_4, promotions;
+let apiError, c1, closure_2, closure_4, promotions;
 
 function shouldFetchStorefrontPromotions(arg0) {
   const fetchState = StorefrontPromotionStore.getFetchState(arg0);
@@ -283,17 +283,69 @@ obj = function _claimStorefrontPromotion() {
 };
 obj = function _fetchStorefrontPricesForApplicationId() {
   obj = _asyncToGenerator(async (arg0) => {
-    let closure_1;
-    let closure_2;
     let applicationId = arg0;
     let c3 = 0;
     let c4 = 0;
-    const iter = (async (arg0) => {
-      const obj5 = { type: "application", applicationId };
-      await closure_130_18(obj5);
-      await "JSON";
-      applicationId = applicationId.applicationId;
-      return "formatToPlainString";
+    const iter = (async (arg0, value) => {
+      if (c4 === 2) {
+        c4 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp3 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          return { value, done: true };
+        } else {
+          return { value: "JSON", done: null };
+        }
+      } else {
+        try {
+          c4 = 2;
+          if (0 === c3) {
+            if (arg0 === 1) {
+              c4 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c4 = 3;
+              return { value, done: true };
+            } else {
+              closure_2 = tmp4;
+              closure_1 = tmp;
+              applicationId = undefined;
+              applicationId = applicationId.applicationId;
+              c3 = 1;
+              c4 = 1;
+              return { value: "formatToPlainString", done: null };
+            }
+          } else if (1 === c3) {
+            if (arg0 === 1) {
+              c4 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c4 = 3;
+              return { value, done: true };
+            } else {
+              c3 = 2;
+              c4 = 1;
+              const obj5 = { type: "application", applicationId };
+              const obj6 = { value: closure_130_18(obj5), done: false };
+              return obj6;
+            }
+          } else if (arg0 === 1) {
+            c4 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 3;
+            return { value, done: true };
+          } else {
+            c4 = 3;
+            return { value: "JSON", done: null };
+          }
+        } catch (tmp10) {
+          c4 = 3;
+          throw tmp10;
+        }
+      }
     })();
     iter.next();
     return iter;
@@ -302,17 +354,69 @@ obj = function _fetchStorefrontPricesForApplicationId() {
 };
 obj = function _fetchStorefrontPricesForSkuIds() {
   obj = _asyncToGenerator(async (arg0) => {
-    let closure_1;
-    let closure_2;
     let skuIds = arg0;
     let c3 = 0;
     let c4 = 0;
-    const iter = (async (arg0) => {
-      const obj5 = { type: "skus", skuIds };
-      await closure_130_18(obj5);
-      await "JSON";
-      skuIds = skuIds.skuIds;
-      return "formatToPlainString";
+    const iter = (async (arg0, value) => {
+      if (c4 === 2) {
+        c4 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp3 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          return { value, done: true };
+        } else {
+          return { value: "JSON", done: null };
+        }
+      } else {
+        try {
+          c4 = 2;
+          if (0 === c3) {
+            if (arg0 === 1) {
+              c4 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c4 = 3;
+              return { value, done: true };
+            } else {
+              closure_2 = tmp4;
+              closure_1 = tmp;
+              skuIds = undefined;
+              skuIds = skuIds.skuIds;
+              c3 = 1;
+              c4 = 1;
+              return { value: "formatToPlainString", done: null };
+            }
+          } else if (1 === c3) {
+            if (arg0 === 1) {
+              c4 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c4 = 3;
+              return { value, done: true };
+            } else {
+              c3 = 2;
+              c4 = 1;
+              const obj5 = { type: "skus", skuIds };
+              const obj6 = { value: closure_130_18(obj5), done: false };
+              return obj6;
+            }
+          } else if (arg0 === 1) {
+            c4 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 3;
+            return { value, done: true };
+          } else {
+            c4 = 3;
+            return { value: "JSON", done: null };
+          }
+        } catch (tmp10) {
+          c4 = 3;
+          throw tmp10;
+        }
+      }
     })();
     iter.next();
     return iter;

@@ -1,17 +1,17 @@
-// Module ID: 5483
-// Function ID: 5484
+// Module ID: 5497
+// Function ID: 5498
 // Name: VideoCodecUtils
-// Dependencies: [5401, 2]
+// Dependencies: [5415, 2]
 // Exports: codecNameToPayloadName, filterParsedVideoCodecs, filterVideoCodecs, getExperimentCodecs, parseNativeCodecs
 
-// Module 5483 (VideoCodecUtils)
-import Constants from "Constants" /* 5401 */;
+// Module 5497 (VideoCodecUtils)
+import Constants from "Constants" /* 5415 */;
 import size from "module_2" /* 2 */;
 
 let encode, set;
 
-const f89740 = (name) => name.name;
-const f89742 = (codec) => {
+const f90030 = (name) => name.name;
+const f90032 = (codec) => {
   codec = codec.codec;
   let str = "AV1";
   if ("AV1X" !== codec) {
@@ -49,7 +49,7 @@ export function filterParsedVideoCodecs(parseNativeCodecsResult, experimentCodec
     const _Set = Set;
     const self = this;
     const self2 = this;
-    new Set(items.map(f89740));
+    new Set(items.map(f90030));
     const item1 = parseNativeCodecsResult.forEach((name) => {
       if (!set.has(name.name)) {
         const obj = { name: null, encode: false, decode: null };
@@ -80,7 +80,7 @@ export function filterVideoCodecs(arg0, arr) {
     flag = false;
   }
   const parsed = JSON.parse(arg0);
-  const mapped = parsed.map(f89742);
+  const mapped = parsed.map(f90032);
   if (flag === undefined) {
     flag = false;
   }
@@ -105,7 +105,7 @@ export function filterVideoCodecs(arg0, arr) {
     const _Set = Set;
     const self = this;
     const self2 = this;
-    set = new Set(items.map(f89740));
+    set = new Set(items.map(f90030));
     const item1 = mapped.forEach((name) => {
       if (!set.has(name.name)) {
         const obj = { name: null, encode: false, decode: null };
@@ -118,7 +118,7 @@ export function filterVideoCodecs(arg0, arr) {
 }
 export function parseNativeCodecs(arg0) {
   const parsed = JSON.parse(arg0);
-  return parsed.map(f89742);
+  return parsed.map(f90032);
 }
 export function codecNameToPayloadName(name) {
   let str = "AV1X";

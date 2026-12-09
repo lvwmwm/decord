@@ -1,0 +1,81 @@
+// Module ID: 16529
+// Function ID: 16530
+// Name: EditableTileBannerImageButton
+// Dependencies: [19, 17, 5205, 21, 1089, 575, 504, 5028, 8757, 16530, 16524, 1113, 16525, 5921, 1416, 2]
+// Exports: default
+
+// Module 16529 (EditableTileBannerImageButton)
+import Fragment from "Fragment" /* 21 */;
+import get_initialized from "get initialized" /* 504 */;
+import nativeDefault from "native" /* 575 */;
+import intl2 from "intl" /* 1113 */;
+import AvatarUtils from "AvatarUtils" /* 1416 */;
+import UserSettings from "UserSettings" /* 5028 */;
+import FastImageDefault from "FastImage" /* 5921 */;
+import useDisplayProfileDefault from "useDisplayProfile" /* 8757 */;
+import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16524 */;
+import UserProfileEditingAccessibilityUtils from "UserProfileEditingAccessibilityUtils" /* 16525 */;
+import react from "react" /* 19 */;
+import react_native from "react-native" /* 17 */;
+import AccessibilityStore from "AccessibilityStore" /* 5205 */;
+import ColorUtils from "utils/ColorUtils" /* 1089 */;
+import size from "module_2" /* 2 */;
+
+let c3;
+let closure_4;
+({ StyleSheet: c3, View: closure_4 } = react_native);
+const jsx = Fragment.jsx;
+let closure_7 = ColorUtils.hex2int(nativeDefault.unsafe_rawColors.PRIMARY_800);
+const result = size.fileFinishedImporting("modules/user_profile/native/EditableTileBannerImageButton.tsx");
+
+export default function EditableTileBannerImageButtonBase(bannerChange) {
+  let currentProfileBanner;
+  let disabled;
+  let items1;
+  let onPress;
+  let tmp10Result;
+  let tmpResult2;
+  let useReducedMotion;
+  let userId;
+  bannerChange = bannerChange.bannerChange;
+  ({ userId, currentProfileBanner, onPress, disabled } = bannerChange);
+  const items = [AccessibilityStore];
+  const obj = get_initialized;
+  const stateFromStores = obj.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
+  const GifAutoPlay = UserSettings.GifAutoPlay;
+  const setting = GifAutoPlay.useSetting();
+  const tmp6 = useDisplayProfileDefault(userId);
+  let previewBanner;
+  if (tmp6 != null) {
+    let tmp8 = !stateFromStores;
+    const getPreviewBanner = tmp6.getPreviewBanner;
+    if (!stateFromStores) {
+      tmp8 = setting;
+    }
+    previewBanner = getPreviewBanner(bannerChange, tmp8, 600);
+  }
+  let primaryColor;
+  if (tmp6 != null) {
+    primaryColor = tmp6.primaryColor;
+  }
+  if (primaryColor == null) {
+    primaryColor = closure_7;
+  }
+  const hex = tmp5(16530)(primaryColor).hex;
+  UserProfileEditableTileBaseDefault;
+  const intl = tmp(1113).intl;
+  const tmpResult = UserProfileEditingAccessibilityUtils;
+  if (null != previewBanner) {
+    const obj3 = { source: tmpResult2.makeSource(previewBanner), style: _false.absoluteFill, resizeMode: "cover" };
+    const tmp5Result2 = FastImageDefault;
+    tmpResult2 = AvatarUtils;
+    tmp10Result = tmp10(tmp5Result2, obj3);
+  } else {
+    const obj4 = { style: items1 };
+    items1 = [_false.absoluteFill, ];
+    const obj5 = { backgroundColor: hex };
+    items1[1] = obj5;
+    tmp10Result = tmp10(React3, obj4);
+  }
+  return <tmp5Result onPress={onPress} disabled={disabled} accessibilityLabel={intl.string(intl2.t.yiRnNO)} accessibilityValue={tmpResult.getBannerAccessibleValue(bannerChange, currentProfileBanner)}>{tmp10Result}</tmp5Result>;
+};

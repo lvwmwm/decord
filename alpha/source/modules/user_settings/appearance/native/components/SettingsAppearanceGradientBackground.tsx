@@ -1,16 +1,16 @@
-// Module ID: 17357
-// Function ID: 17358
+// Module ID: 17377
+// Function ID: 17378
 // Name: SettingsAppearanceGradientBackground
-// Dependencies: [19, 17, 17331, 21, 1658, 5738, 17358, 5737, 6642, 575, 17359, 2]
+// Dependencies: [19, 17, 17347, 21, 1659, 5752, 17378, 5751, 6656, 575, 17379, 2]
 
-// Module 17357 (SettingsAppearanceGradientBackground)
+// Module 17377 (SettingsAppearanceGradientBackground)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import LinearGradient from "LinearGradient" /* 5738 */;
-import SettingsAppearancePickerUtils from "SettingsAppearancePickerUtils" /* 17358 */;
+import LinearGradient from "LinearGradient" /* 5752 */;
+import SettingsAppearancePickerUtils from "SettingsAppearancePickerUtils" /* 17378 */;
 import react from "react" /* 19 */;
-import SettingsAppearanceConstants from "SettingsAppearanceConstants" /* 17331 */;
-import module_1658_mod from "module_1658" /* 1658 */;
+import SettingsAppearanceConstants from "SettingsAppearanceConstants" /* 17347 */;
+import module_1659_mod from "module_1659" /* 1659 */;
 import size_mod from "module_2" /* 2 */;
 
 let colors, nativeEvent, num2, point, point1, set, themeCurrent, themePrev, tmp4, tmp5, tmp6, tmp7, value, value1;
@@ -18,13 +18,13 @@ let colors, nativeEvent, num2, point, point1, set, themeCurrent, themePrev, tmp4
 let items;
 const StyleSheet = react_native.StyleSheet;
 const jsx = Fragment.jsx;
-let module_1658 = module_1658_mod;
-let num = module_1658.processColor("rgba(0, 0, 0, 0)");
+let module_1659 = module_1659_mod;
+let num = module_1659.processColor("rgba(0, 0, 0, 0)");
 if (num == null) {
   num = 0;
 }
-module_1658 = module_1658_mod;
-let closure_7 = module_1658.createAnimatedComponent(LinearGradient.LinearGradientNativeComponent);
+module_1659 = module_1659_mod;
+let closure_7 = module_1659.createAnimatedComponent(LinearGradient.LinearGradientNativeComponent);
 let obj = { colors: items, locations: [], startPoint: { x: 0, y: 0 }, endPoint: { x: 0, y: 0 } };
 items = [num, num];
 let closure_9 = { code: "(function SettingsAppearanceGradientBackgroundTsx1(){let[gradientSize,animatedLinearGradientLoadingProps,themeState,interpolate,tweener,getGradientStartPoint,processColor,interpolateColor]=this.__closure;const{width:width,height:height}=gradientSize.get();if(width===0||height===0){return animatedLinearGradientLoadingProps;}const{themePrev:{colors:colorsPrev,angle:anglePrev},themeCurrent:{colors:colorsCurrent,angle:angleCurrent}}=themeState.get();const angle=90-interpolate(tweener.get(),[0,1],[anglePrev,angleCurrent]);const originPoint=getGradientStartPoint(angle,width,height);return{colors:colorsPrev.map(function(_,i){var _processColor;return(_processColor=processColor(interpolateColor(tweener.get(),[0,1],[colorsPrev[i].hex,colorsCurrent[i].hex])))!==null&&_processColor!==void 0?_processColor:0;}),locations:colorsPrev.map(function(_,i){return interpolate(tweener.get(),[0,1],[colorsPrev[i].stop/100,colorsCurrent[i].stop/100]);}),startPoint:{x:(width/2+originPoint[0])/width,y:(height/2-originPoint[1])/height},endPoint:{x:(width/2-originPoint[0])/width,y:(height/2+originPoint[1])/height}};})" };

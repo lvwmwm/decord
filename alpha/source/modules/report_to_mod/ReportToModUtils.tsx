@@ -1,24 +1,24 @@
-// Module ID: 10983
-// Function ID: 10984
+// Module ID: 11001
+// Function ID: 11002
 // Name: ReportToModUtils
-// Dependencies: [8221, 5038, 5060, 6117, 1389, 10984, 10985, 7717, 9735, 7715, 1083, 5126, 8606, 8599, 8602, 10986, 2]
+// Dependencies: [8237, 5053, 5075, 6131, 1389, 11002, 11003, 7731, 9751, 7729, 1083, 5141, 8621, 8614, 8617, 11004, 2]
 // Exports: canAccessReportsChannel, canReportMessageToMods, getReportToModChannelId, isModeratorReportChannel, isModeratorReportChannelId, isModeratorReportMessage, isModeratorReportOrPostChannel, isModeratorReportOrPostChannelId, isModeratorReportPostChannel, isModeratorReportPostChannelId, isModeratorReportThreadStarterMessage, isSafeToTransitionToReportForCurrentUser, isUserAuthorOfReportedMessage, sortedModeratorReportTags
 
-// Module 10983 (ReportToModUtils)
+// Module 11001 (ReportToModUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5126 */;
-import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7715 */;
-import getGuildModeratorReportingEnabledDefault from "getGuildModeratorReportingEnabled" /* 7717 */;
-import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8599 */;
-import SelfModUtils from "SelfModUtils" /* 8606 */;
-import getGuildModeratorReportChannelIdDefault from "getGuildModeratorReportChannelId" /* 9735 */;
-import ReportToModConstants from "ReportToModConstants" /* 10984 */;
-import ReportUtils from "ReportUtils" /* 10985 */;
-import ForumChannelTypes from "ForumChannelTypes" /* 10986 */;
-import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8221 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import MessageStore from "MessageStore" /* 6117 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5141 */;
+import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7729 */;
+import getGuildModeratorReportingEnabledDefault from "getGuildModeratorReportingEnabled" /* 7731 */;
+import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8614 */;
+import SelfModUtils from "SelfModUtils" /* 8621 */;
+import getGuildModeratorReportChannelIdDefault from "getGuildModeratorReportChannelId" /* 9751 */;
+import ReportToModConstants from "ReportToModConstants" /* 11002 */;
+import ReportUtils from "ReportUtils" /* 11003 */;
+import ForumChannelTypes from "ForumChannelTypes" /* 11004 */;
+import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8237 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import MessageStore from "MessageStore" /* 6131 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
@@ -193,7 +193,7 @@ export function isSafeToTransitionToReportForCurrentUser(arg0) {
         }
         if (!tmp9) {
           const tmp10Result = ObscuredMediaUtils;
-          tmp9 = !tmp10Result.messageHasObscurableMediaForBitmask(firstMessage, tmp10(8602).ContentHarmTypeBitMask.EXPLICIT);
+          tmp9 = !tmp10Result.messageHasObscurableMediaForBitmask(firstMessage, tmp10(8617).ContentHarmTypeBitMask.EXPLICIT);
         }
         return tmp9;
       } else {

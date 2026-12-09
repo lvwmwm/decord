@@ -1,10 +1,10 @@
-// Module ID: 8328
-// Function ID: 8329
+// Module ID: 8344
+// Function ID: 8345
 // Name: ShelfBlockRecord
-// Dependencies: [8319, 2]
+// Dependencies: [8335, 2]
 
-// Module 8328 (ShelfBlockRecord)
-import ShopBlockType from "ShopBlockType" /* 8319 */;
+// Module 8344 (ShelfBlockRecord)
+import ShopBlockType from "ShopBlockType" /* 8335 */;
 import size from "module_2" /* 2 */;
 
 class ShelfBlockRecord {

@@ -1,24 +1,24 @@
-// Module ID: 7269
-// Function ID: 7270
+// Module ID: 7283
+// Function ID: 7284
 // Name: Login
-// Dependencies: [5, 32, 19, 17, 7270, 502, 1071, 21, 5189, 6812, 5711, 5619, 1113, 1381, 6546, 7271, 1505, 504, 1508, 5859, 7273, 5633, 7274, 7275, 7276, 5864, 7277, 7281, 7282, 7284, 7278, 5725, 7285, 1630, 7287, 7289, 6916, 7293, 5710, 7297, 7268, 2]
+// Dependencies: [5, 32, 19, 17, 7284, 502, 1071, 21, 5204, 6826, 5725, 5633, 1113, 1381, 6560, 7285, 1506, 504, 1509, 5873, 7287, 5647, 7288, 7289, 7290, 5878, 7291, 7295, 7296, 7298, 7292, 5739, 7299, 1631, 7301, 7303, 6930, 7307, 5724, 7311, 7282, 2]
 // Exports: default
 
-// Module 7269 (Login)
+// Module 7283 (Login)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl10 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5619 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import Pressables from "Pressables" /* 6812 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5633 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import Pressables from "Pressables" /* 6826 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import PhoneStore from "PhoneStore" /* 7270 */;
+import PhoneStore from "PhoneStore" /* 7284 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -319,7 +319,7 @@ export default function Login(isMultiAccount) {
               authenticationErrorsFromV6OrEarlierAPIError = undefined;
               c7 = 1;
               c8 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === c7) {
             if (arg0 === 1) {

@@ -1,19 +1,19 @@
-// Module ID: 19274
-// Function ID: 19275
+// Module ID: 19326
+// Function ID: 19327
 // Name: ConjureAppBuildRequestProjectsSheet
-// Dependencies: [32, 19, 21, 5189, 575, 1633, 7655, 7598, 6942, 6894, 6802, 2]
+// Dependencies: [32, 19, 21, 5204, 575, 1634, 7669, 7612, 6956, 6908, 6816, 2]
 // Exports: default
 
-// Module 19274 (ConjureAppBuildRequestProjectsSheet)
+// Module 19326 (ConjureAppBuildRequestProjectsSheet)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import TableRowGroup2 from "TableRowGroup" /* 6894 */;
-import BottomSheetModal from "BottomSheetModal" /* 6942 */;
-import ActionSheet2 from "ActionSheet" /* 7655 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
+import TableRowGroup2 from "TableRowGroup" /* 6908 */;
+import BottomSheetModal from "BottomSheetModal" /* 6956 */;
+import ActionSheet2 from "ActionSheet" /* 7669 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

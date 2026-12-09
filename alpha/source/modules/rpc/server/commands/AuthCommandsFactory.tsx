@@ -1,22 +1,22 @@
-// Module ID: 16361
-// Function ID: 16362
+// Module ID: 16388
+// Function ID: 16389
 // Name: AuthCommandsFactory
-// Dependencies: [32, 5, 2170, 2147, 1389, 5869, 1071, 14259, 1088, 510, 7737, 2156, 7836, 12177, 7847, 7842, 7849, 5126, 1083, 1287, 572, 16292, 5827, 1492, 16310, 2]
+// Dependencies: [32, 5, 2171, 2148, 1389, 5883, 1071, 14283, 1088, 510, 7751, 2157, 7850, 12212, 7861, 7856, 7863, 5141, 1083, 1287, 572, 16319, 5841, 1493, 16337, 2]
 // Exports: default
 
-// Module 16361 (AuthCommandsFactory)
+// Module 16388 (AuthCommandsFactory)
 import Storage3 from "Storage" /* 510 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import RPCErrorDefault from "RPCError" /* 7737 */;
-import socketFrameVisibility from "socketFrameVisibility" /* 16310 */;
+import RPCErrorDefault from "RPCError" /* 7751 */;
+import socketFrameVisibility from "socketFrameVisibility" /* 16337 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2170 */;
-import ApplicationRecord from "ApplicationRecord" /* 2147 */;
+import ApplicationStore from "ApplicationStore" /* 2171 */;
+import ApplicationRecord from "ApplicationRecord" /* 2148 */;
 import UserStore from "UserStore" /* 1389 */;
-import Constants_mod from "Constants" /* 5869 */;
+import Constants_mod from "Constants" /* 5883 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import LeakyBucket_mod from "LeakyBucket" /* 14259 */;
+import LeakyBucket_mod from "LeakyBucket" /* 14283 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -137,7 +137,7 @@ let obj = function _authorizeWithPrompt() {
               map = undefined;
               _prompt = 1;
               disableGuildSelect = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else {
             let createFromServer;
@@ -612,7 +612,7 @@ export default function createAuthCommandHandlers(arg0, arg1) {
   let obj2 = require("CONTEXT_MENU_ICON_NAMES");
   let obj3 = {
     handler(socket) {
-      const f142220 = function(result) {
+      const f142647 = function(result) {
         let access_token;
         let expires_in;
         let scope;
@@ -718,7 +718,7 @@ export default function createAuthCommandHandlers(arg0, arg1) {
                   let obj3 = { client_id: tmp, scope: IDENTIFY, response_type: "token", signal, isSocketRpcPrivateScope: false };
                   let tmp8 = signal;
                   const promise = authorizeWithPrompt(obj3, closure_0, closure_1);
-                  return promise.then(f142220);
+                  return promise.then(f142647);
                 } else {
                   let str = "Trying to call a non-function";
                   throw new TypeError("Trying to call a non-function");
@@ -727,7 +727,7 @@ export default function createAuthCommandHandlers(arg0, arg1) {
             } else {
               let obj3 = { client_id: id, scope: IDENTIFY, response_type: "token", signal, isSocketRpcPrivateScope: false };
               let promise = authorizeWithPrompt(obj3, socket, signal);
-              catchPromise = promise.then(f142220);
+              catchPromise = promise.then(f142647);
             }
             return catchPromise;
           }

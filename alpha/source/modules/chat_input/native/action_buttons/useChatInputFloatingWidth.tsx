@@ -1,13 +1,13 @@
-// Module ID: 13152
-// Function ID: 13153
+// Module ID: 13177
+// Function ID: 13178
 // Name: useChatInputFloatingWidth
-// Dependencies: [19, 12883, 1658, 5737, 2]
+// Dependencies: [19, 12909, 1659, 5751, 2]
 // Exports: default
 
-// Module 13152 (useChatInputFloatingWidth)
-import _mod1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5737 */;
-import ChatInputConstants from "ChatInputConstants" /* 12883 */;
+// Module 13177 (useChatInputFloatingWidth)
+import _mod1659 from "module_1659" /* 1659 */;
+import timing_timing from "timing/timing" /* 5751 */;
+import ChatInputConstants from "ChatInputConstants" /* 12909 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -45,8 +45,8 @@ export default function useChatInputFloatingWidth(expanded) {
     if (expanded) {
       if (0 > 0) {
         set2 = sharedValue.set;
-        const withDelay = _mod1658.withDelay;
-        _mod1658;
+        const withDelay = _mod1659.withDelay;
+        _mod1659;
         const obj = timing_timing;
         set2(withDelay(tmp2, obj.withTiming(1, closure_3, "respect-motion-settings")));
       }

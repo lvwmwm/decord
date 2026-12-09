@@ -1,12 +1,12 @@
-// Module ID: 11946
-// Function ID: 11947
+// Module ID: 11981
+// Function ID: 11982
 // Name: openPinnedMessages
-// Dependencies: [10619, 5366, 2]
+// Dependencies: [10632, 5380, 2]
 // Exports: default
 
-// Module 11946 (openPinnedMessages)
-import RootNavigationRef from "RootNavigationRef" /* 5366 */;
-import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10619 */;
+// Module 11981 (openPinnedMessages)
+import RootNavigationRef from "RootNavigationRef" /* 5380 */;
+import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10632 */;
 import size from "module_2" /* 2 */;
 
 const constants = ChannelDetailsConstants.ChannelDetailsNavigatorScreens;

@@ -1,14 +1,14 @@
-// Module ID: 16312
-// Function ID: 16313
+// Module ID: 16339
+// Function ID: 16340
 // Name: context
-// Dependencies: [5869, 1071, 5386, 16292, 7731, 7737, 2]
+// Dependencies: [5883, 1071, 5400, 16319, 7745, 7751, 2]
 
-// Module 16312 (context)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5386 */;
-import isPostMessageSocketDefault from "isPostMessageSocket" /* 7731 */;
-import Constants_mod from "Constants" /* 5869 */;
+// Module 16339 (context)
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5400 */;
+import isPostMessageSocketDefault from "isPostMessageSocket" /* 7745 */;
+import Constants_mod from "Constants" /* 5883 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16292 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16319 */;
 import size from "module_2" /* 2 */;
 
 let RPCCommands;
@@ -17,7 +17,7 @@ let RPC_SCOPE_CONFIG;
 let c3;
 let items;
 let tmp;
-const RPCErrorDefault = tmp(7737);
+const RPCErrorDefault = tmp(7751);
 let Constants = Constants_mod2;
 ({ RPC_EMBEDDED_APP_SCOPE, RPC_SCOPE_CONFIG } = Constants);
 Constants = Constants_mod2;

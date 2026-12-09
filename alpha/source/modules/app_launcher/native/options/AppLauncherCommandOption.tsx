@@ -1,27 +1,27 @@
-// Module ID: 13064
-// Function ID: 13065
+// Module ID: 13089
+// Function ID: 13090
 // Name: AppLauncherCommandOption
-// Dependencies: [19, 17, 1504, 21, 5189, 575, 2122, 13065, 13071, 13073, 13076, 13078, 13079, 13081, 6579, 13084, 13085, 13091, 6812, 6926, 2]
+// Dependencies: [19, 17, 1505, 21, 5204, 575, 2123, 13090, 13096, 13098, 13101, 13103, 13104, 13106, 6593, 13109, 13110, 13116, 6826, 6940, 2]
 // Exports: default
 
-// Module 13064 (AppLauncherCommandOption)
+// Module 13089 (AppLauncherCommandOption)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1504 */;
-import utils_AutocompleteUtilsDefault from "utils/AutocompleteUtils" /* 6579 */;
-import AppLauncherChoicesOptionDefault from "AppLauncherChoicesOption" /* 13065 */;
-import AppLauncherAutocompleteOptionDefault from "AppLauncherAutocompleteOption" /* 13071 */;
-import AppLauncherTextInputOptionDefault from "AppLauncherTextInputOption" /* 13073 */;
-import AppLauncherAttachmentOptionDefault from "AppLauncherAttachmentOption" /* 13076 */;
-import AppLauncherBooleanOptionDefault from "AppLauncherBooleanOption" /* 13078 */;
-import AppLauncherMentionableOptionDefault from "AppLauncherMentionableOption" /* 13079 */;
-import AppLauncherMentionableListActionSheet from "AppLauncherMentionableListActionSheet" /* 13081 */;
-import AppLauncherRoleOptionDefault from "AppLauncherRoleOption" /* 13084 */;
-import AppLauncherUserOptionDefault from "AppLauncherUserOption" /* 13085 */;
-import AppLauncherChannelOptionDefault from "AppLauncherChannelOption" /* 13091 */;
+import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1505 */;
+import utils_AutocompleteUtilsDefault from "utils/AutocompleteUtils" /* 6593 */;
+import AppLauncherChoicesOptionDefault from "AppLauncherChoicesOption" /* 13090 */;
+import AppLauncherAutocompleteOptionDefault from "AppLauncherAutocompleteOption" /* 13096 */;
+import AppLauncherTextInputOptionDefault from "AppLauncherTextInputOption" /* 13098 */;
+import AppLauncherAttachmentOptionDefault from "AppLauncherAttachmentOption" /* 13101 */;
+import AppLauncherBooleanOptionDefault from "AppLauncherBooleanOption" /* 13103 */;
+import AppLauncherMentionableOptionDefault from "AppLauncherMentionableOption" /* 13104 */;
+import AppLauncherMentionableListActionSheet from "AppLauncherMentionableListActionSheet" /* 13106 */;
+import AppLauncherRoleOptionDefault from "AppLauncherRoleOption" /* 13109 */;
+import AppLauncherUserOptionDefault from "AppLauncherUserOption" /* 13110 */;
+import AppLauncherChannelOptionDefault from "AppLauncherChannelOption" /* 13116 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -65,12 +65,12 @@ export default function AppLauncherCommandOption(option) {
   let type = option.type;
   let tmp2 = option;
   let tmp3 = dependencyMap;
-  if (option(2122).ApplicationCommandOptionType.STRING !== type) {
-    if (tmp2(2122).ApplicationCommandOptionType.INTEGER !== type) {
+  if (option(2123).ApplicationCommandOptionType.STRING !== type) {
+    if (tmp2(2123).ApplicationCommandOptionType.INTEGER !== type) {
       let tmp28Result;
       let tmp13;
-      if (tmp2(2122).ApplicationCommandOptionType.NUMBER !== type) {
-        if (tmp2(2122).ApplicationCommandOptionType.ATTACHMENT === type) {
+      if (tmp2(2123).ApplicationCommandOptionType.NUMBER !== type) {
+        if (tmp2(2123).ApplicationCommandOptionType.ATTACHMENT === type) {
           let obj2 = {
             option,
             onSelectAttachment(text) {
@@ -94,7 +94,7 @@ export default function AppLauncherCommandOption(option) {
           };
           tmp28Result = onDismiss(AppLauncherAttachmentOptionDefault, obj2, option.name);
           tmp13 = onDismiss;
-        } else if (tmp2(2122).ApplicationCommandOptionType.BOOLEAN === type) {
+        } else if (tmp2(2123).ApplicationCommandOptionType.BOOLEAN === type) {
           let obj3 = {
             option,
             initialValue: first,
@@ -114,7 +114,7 @@ export default function AppLauncherCommandOption(option) {
           }
           tmp28Result = tmp35(tmp37, obj3, option.name);
           tmp13 = tmp35;
-        } else if (tmp2(2122).ApplicationCommandOptionType.MENTIONABLE === type) {
+        } else if (tmp2(2123).ApplicationCommandOptionType.MENTIONABLE === type) {
           let obj4 = {
             option,
             initialValue: first1,
@@ -162,7 +162,7 @@ export default function AppLauncherCommandOption(option) {
           }
           tmp28Result = tmp28(tmp30, obj4);
           tmp13 = tmp28;
-        } else if (tmp2(2122).ApplicationCommandOptionType.ROLE === type) {
+        } else if (tmp2(2123).ApplicationCommandOptionType.ROLE === type) {
           const obj5 = {
             option,
             initialValue: first2,
@@ -194,7 +194,7 @@ export default function AppLauncherCommandOption(option) {
           }
           tmp28Result = tmp21(tmp23, obj5, option.name);
           tmp13 = tmp21;
-        } else if (tmp2(2122).ApplicationCommandOptionType.USER === type) {
+        } else if (tmp2(2123).ApplicationCommandOptionType.USER === type) {
           const obj6 = {
             option,
             initialValue: first3,
@@ -230,7 +230,7 @@ export default function AppLauncherCommandOption(option) {
           }
           tmp28Result = tmp14(tmp16, obj6, option.name);
           tmp13 = tmp14;
-        } else if (tmp2(2122).ApplicationCommandOptionType.CHANNEL === type) {
+        } else if (tmp2(2123).ApplicationCommandOptionType.CHANNEL === type) {
           let obj = {
             option,
             initialValue: first4,
@@ -277,9 +277,9 @@ export default function AppLauncherCommandOption(option) {
           onPress() {
                   return onDismiss(option);
                 },
-          children: tmp13(tmp2(6926).CircleXIcon, { size: "md" })
+          children: tmp13(tmp2(6940).CircleXIcon, { size: "md" })
         };
-        const PressableOpacity = tmp2(6812).PressableOpacity;
+        const PressableOpacity = tmp2(6826).PressableOpacity;
         items[1] = tmp13(PressableOpacity, obj9);
         tmp61 = closure_6(View, obj7);
       }

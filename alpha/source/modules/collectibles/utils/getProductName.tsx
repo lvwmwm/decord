@@ -1,13 +1,13 @@
-// Module ID: 9500
-// Function ID: 9501
+// Module ID: 9516
+// Function ID: 9517
 // Name: getProductName
-// Dependencies: [2117, 1113, 8300, 2]
+// Dependencies: [2118, 1113, 8316, 2]
 // Exports: getCardProductName, getProductName, getProductNameAndTypeLabel, getPurchasedProductName
 
-// Module 9500 (getProductName)
+// Module 9516 (getProductName)
 import intl6 from "intl" /* 1113 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8300 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8316 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/utils/getProductName.tsx");
@@ -44,24 +44,24 @@ export function getCardProductName(product) {
   }
   return formatResult;
 }
-export function getProductName(baseVariantName) {
-  if (null == baseVariantName) {
+export function getProductName(product) {
+  if (null == product) {
     return "";
   } else {
     const string = intl6.intl.string;
-    if ("baseVariantName" in baseVariantName) {
-      if (null != baseVariantName.baseVariantName) {
+    if ("baseVariantName" in product) {
+      if (null != product.baseVariantName) {
         let name;
-        if (baseVariantName.variantLabel !== tmp3) {
+        if (product.variantLabel !== tmp3) {
           const intl = tmp(1113).intl;
           const obj = { baseVariantName: null, variantLabel: null };
-          ({ baseVariantName: obj.baseVariantName, variantLabel: obj.variantLabel } = baseVariantName);
+          ({ baseVariantName: obj.baseVariantName, variantLabel: obj.variantLabel } = product);
           name = intl.formatToPlainString(tmp(1113).t.BZN5k2, obj);
         }
         return name;
       }
     }
-    name = baseVariantName.name;
+    name = product.name;
   }
 }
 export function getPurchasedProductName(baseVariantName) {

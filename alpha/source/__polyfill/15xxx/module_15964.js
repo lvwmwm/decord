@@ -1,13 +1,19 @@
 // Module ID: 15964
 // Function ID: 15965
-// Dependencies: [15953]
+// Dependencies: [15950]
 
 // Module 15964
-import _mod15953 from "module_15953" /* 15953 */;
+import _mod15950 from "module_15950" /* 15950 */;
 
 
-export default (arg0, arg1, arg2) => {
-  const obj = new _mod15953(arg0, arg2);
-  const tmp = new _mod15953(arg1, arg2);
-  return obj.intersects(tmp, arg2);
+export default (arg0, arg1) => {
+  const tmp = _mod15950(arg0, arg1);
+  let prerelease = null;
+  if (tmp) {
+    prerelease = null;
+    if (tmp.prerelease.length) {
+      prerelease = tmp.prerelease;
+    }
+  }
+  return prerelease;
 };

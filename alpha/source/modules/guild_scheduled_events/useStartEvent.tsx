@@ -1,10 +1,10 @@
-// Module ID: 14579
-// Function ID: 14580
+// Module ID: 14604
+// Function ID: 14605
 // Name: useStartEvent
-// Dependencies: [5, 32, 19, 14580, 14581, 5864, 2]
+// Dependencies: [5, 32, 19, 14605, 14606, 5878, 2]
 // Exports: default
 
-// Module 14579 (useStartEvent)
+// Module 14604 (useStartEvent)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -72,7 +72,7 @@ export default function useStartEvent() {
               aPIError = undefined;
               c7 = 1;
               c8 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === c7) {
             if (arg0 === 1) {

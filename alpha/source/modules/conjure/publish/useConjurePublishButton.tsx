@@ -1,23 +1,23 @@
-// Module ID: 18927
-// Function ID: 18928
+// Module ID: 18975
+// Function ID: 18976
 // Name: useConjurePublishButton
-// Dependencies: [19, 10777, 1113, 4340, 2]
+// Dependencies: [19, 10791, 1113, 4345, 2]
 // Exports: default
 
-// Module 18927 (useConjurePublishButton)
+// Module 18975 (useConjurePublishButton)
 import intl4 from "intl" /* 1113 */;
-import useConjurePublishActionDefault from "useConjurePublishAction" /* 10777 */;
+import useConjurePublishActionDefault from "useConjurePublishAction" /* 10791 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/publish/useConjurePublishButton.tsx");
 
 export default function useConjurePublishButton(arg0, arg1, arg2, arg3) {
+  let failure;
   let str3;
   let str4;
   let stringResult;
-  let stringResult1;
-  let tmp11;
+  let tmp12;
   let closure_0 = arg1;
   let closure_1 = arg2;
   let closure_2 = arg3;
@@ -31,14 +31,14 @@ export default function useConjurePublishButton(arg0, arg1, arg2, arg3) {
   if (str == null) {
     str = "hidden";
   }
-  const obj = { publishOptions: memo, publish: tmp4, state: str, variant: str3, text: stringResult, indicator: str4, hint: stringResult1, pendingChanges: tmp11 };
+  const obj = { publishOptions: memo, publish: tmp4, state: str, variant: str3, text: stringResult, indicator: str4, hint: failure, pendingChanges: tmp12 };
   str3 = "primary";
   if ("up_to_date" === str || "auto_synced" === str) {
     str3 = "secondary";
   }
   if ("up_to_date" === str || "auto_synced" === str) {
     const intl2 = intl4.intl;
-    stringResult = intl2.string(tmp2(4340).kAfbEN);
+    stringResult = intl2.string(tmp2(4345).kAfbEN);
   } else {
     stringResult = undefined;
     if (tmp4 != null) {
@@ -46,7 +46,7 @@ export default function useConjurePublishButton(arg0, arg1, arg2, arg3) {
     }
     if (stringResult == null) {
       const intl = intl4.intl;
-      stringResult = intl.string(tmp2(4340)["120EFN"]);
+      stringResult = intl.string(tmp2(4345)["120EFN"]);
     }
   }
   str4 = "publishing";
@@ -57,13 +57,20 @@ export default function useConjurePublishButton(arg0, arg1, arg2, arg3) {
     }
     str4 = str6;
   }
-  stringResult1 = null;
-  if ("auto_synced" === str) {
-    const intl3 = intl4.intl;
-    stringResult1 = intl3.string(tmp2(4340).W4LzCY);
+  failure = undefined;
+  if (tmp4 != null) {
+    failure = tmp4.failure;
   }
-  tmp11 = null != tmp4;
-  if (tmp11) {
+  if (failure == null) {
+    let stringResult1 = null;
+    if ("auto_synced" === str) {
+      const intl3 = intl4.intl;
+      stringResult1 = intl3.string(tmp2(4345).W4LzCY);
+    }
+    failure = stringResult1;
+  }
+  tmp12 = null != tmp4;
+  if (tmp12) {
     let isUpdate = tmp4.isUpdate;
     if (!isUpdate) {
       const status = tmp4.status;
@@ -73,7 +80,7 @@ export default function useConjurePublishButton(arg0, arg1, arg2, arg3) {
       }
       isUpdate = "not_live" === publishState;
     }
-    tmp11 = isUpdate;
+    tmp12 = isUpdate;
   }
   return obj;
 };

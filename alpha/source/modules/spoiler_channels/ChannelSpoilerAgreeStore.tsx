@@ -1,9 +1,9 @@
-// Module ID: 5883
-// Function ID: 5884
+// Module ID: 5897
+// Function ID: 5898
 // Name: ChannelSpoilerAgreeStore
 // Dependencies: [502, 504, 572, 2]
 
-// Module 5883 (ChannelSpoilerAgreeStore)
+// Module 5897 (ChannelSpoilerAgreeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

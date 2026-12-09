@@ -1,9 +1,9 @@
-// Module ID: 15483
-// Function ID: 15484
+// Module ID: 15509
+// Function ID: 15510
 // Name: ActionBatcher
 // Dependencies: [572, 2]
 
-// Module 15483 (ActionBatcher)
+// Module 15509 (ActionBatcher)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

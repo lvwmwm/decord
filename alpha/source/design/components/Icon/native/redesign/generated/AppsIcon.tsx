@@ -1,14 +1,14 @@
-// Module ID: 6777
-// Function ID: 6778
+// Module ID: 6791
+// Function ID: 6792
 // Name: AppsIcon
-// Dependencies: [19, 21, 575, 5906, 6706, 2]
+// Dependencies: [19, 21, 575, 5920, 6720, 2]
 // Exports: AppsIcon
 
-// Module 6777 (AppsIcon)
+// Module 6791 (AppsIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5906 */;
-import AssetRegistry from "AssetRegistry" /* 6706 */;
+import BaseIconImage2 from "BaseIconImage" /* 5920 */;
+import AssetRegistry from "AssetRegistry" /* 6720 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

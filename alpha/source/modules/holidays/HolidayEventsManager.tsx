@@ -1,24 +1,24 @@
-// Module ID: 20222
-// Function ID: 20223
+// Module ID: 20281
+// Function ID: 20282
 // Name: HolidayEventsManager
-// Dependencies: [1248, 10865, 502, 10866, 7566, 20223, 20225, 20226, 20227, 10867, 2]
+// Dependencies: [1248, 10883, 502, 10884, 7580, 20282, 20284, 20285, 20286, 10885, 2]
 
-// Module 20222 (HolidayEventsManager)
-import Constants from "Constants" /* 10866 */;
-import HolidayEventsConfigDefault from "HolidayEventsConfig" /* 20223 */;
-import HolidayEventsUtilsDefault from "HolidayEventsUtils" /* 20225 */;
-import SoundpackActions from "SoundpackActions" /* 20226 */;
-import react_native from "react-native" /* 20227 */;
+// Module 20281 (HolidayEventsManager)
+import Constants from "Constants" /* 10884 */;
+import HolidayEventsConfigDefault from "HolidayEventsConfig" /* 20282 */;
+import HolidayEventsUtilsDefault from "HolidayEventsUtils" /* 20284 */;
+import SoundpackActions from "SoundpackActions" /* 20285 */;
+import react_native from "react-native" /* 20286 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
-import SoundpackStore from "SoundpackStore" /* 10865 */;
+import SoundpackStore from "SoundpackStore" /* 10883 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
 import size from "module_2" /* 2 */;
 
 let map;
 
 let tmp;
-const getSoundsForPackDefault = tmp(10867);
+const getSoundsForPackDefault = tmp(10885);
 const Soundpacks = Constants.Soundpacks;
 class HolidayEventsManager extends AutomaticLifecycleManager {
   constructor() {
@@ -53,13 +53,13 @@ class HolidayEventsManager extends AutomaticLifecycleManager {
       }
     }
     if (isEligibleResult) {
-      isEligibleResult = null != tmp3(20223).soundpack;
+      isEligibleResult = null != tmp3(20282).soundpack;
     }
     if (isEligibleResult) {
       isEligibleResult = name !== lastSoundpackExperimentId;
     }
     if (isEligibleResult) {
-      isEligibleResult = soundpack !== tmp3(20223).soundpack;
+      isEligibleResult = soundpack !== tmp3(20282).soundpack;
     }
     if (isEligibleResult) {
       const obj3 = SoundpackActions;

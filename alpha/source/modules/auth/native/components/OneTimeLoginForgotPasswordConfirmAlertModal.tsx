@@ -1,13 +1,13 @@
-// Module ID: 7274
-// Function ID: 7275
+// Module ID: 7288
+// Function ID: 7289
 // Name: OneTimeLoginForgotPasswordConfirmAlertModal
-// Dependencies: [19, 21, 5637, 1113, 5637, 2]
+// Dependencies: [19, 21, 5651, 1113, 5651, 2]
 // Exports: default
 
-// Module 7274 (OneTimeLoginForgotPasswordConfirmAlertModal)
+// Module 7288 (OneTimeLoginForgotPasswordConfirmAlertModal)
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1113 */;
-import AlertModal2 from "AlertModal" /* 5637 */;
+import AlertModal2 from "AlertModal" /* 5651 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,19 +1,19 @@
-// Module ID: 17569
-// Function ID: 17570
+// Module ID: 17591
+// Function ID: 17592
 // Name: UserSettingsHighlightNotifications
-// Dependencies: [19, 5060, 6046, 6049, 1071, 21, 7567, 7562, 504, 6654, 7658, 8190, 2]
+// Dependencies: [19, 5075, 6060, 6063, 1071, 21, 7581, 7576, 504, 6668, 7672, 8206, 2]
 // Exports: default
 
-// Module 17569 (UserSettingsHighlightNotifications)
+// Module 17591 (UserSettingsHighlightNotifications)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import GuildIconDefault from "GuildIcon" /* 6654 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7562 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7567 */;
+import GuildIconDefault from "GuildIcon" /* 6668 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7576 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7581 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import SortedGuildStore from "SortedGuildStore" /* 6046 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6049 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import SortedGuildStore from "SortedGuildStore" /* 6060 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6063 */;
 import size from "module_2" /* 2 */;
 
 function Row(guildId) {
@@ -54,7 +54,7 @@ function Row(guildId) {
     }
     const tmp7 = !muted;
     jsx(GuildIconDefault, { guild });
-    return jsx(tmp2(7658).TableSwitchRow, { label: name, icon: jsx(GuildIconDefault, { guild }), value: tmp7, onValueChange: callback, start: isStart, end: isEnd });
+    return jsx(tmp2(7672).TableSwitchRow, { label: name, icon: jsx(GuildIconDefault, { guild }), value: tmp7, onValueChange: callback, start: isStart, end: isEnd });
   }
 }
 const HighlightSettings = Constants.HighlightSettings;
@@ -71,7 +71,7 @@ export default function UserSettingsHighlightNotifications() {
   [][0] = stateFromStoresArray;
   let tmp4 = null;
   if (0 !== stateFromStoresArray.length) {
-    tmp4 = jsx(tmp(8190).Form, { children: tmp3 });
+    tmp4 = jsx(tmp(8206).Form, { children: tmp3 });
   }
   return tmp4;
 };

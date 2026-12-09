@@ -1,10 +1,7 @@
 // Module ID: 8910
 // Function ID: 8911
-// Dependencies: [5230]
+// Dependencies: []
 
 // Module 8910
-import module_5230 from "module_5230" /* 5230 */;
 
-const point = { x: module_5230.number, y: module_5230.number };
-
-export default module_5230.shape(point);
+export default { NONE: "", INVERT: "CIColorInvert", MONOCHROME: "CIColorMonochrome", POSTERIZE: "CIColorPosterize", FALSE: "CIFalseColor", MAXIMUMCOMPONENT: "CIMaximumComponent", MINIMUMCOMPONENT: "CIMinimumComponent", CHROME: "CIPhotoEffectChrome", FADE: "CIPhotoEffectFade", INSTANT: "CIPhotoEffectInstant", MONO: "CIPhotoEffectMono", NOIR: "CIPhotoEffectNoir", PROCESS: "CIPhotoEffectProcess", TONAL: "CIPhotoEffectTonal", TRANSFER: "CIPhotoEffectTransfer", SEPIA: "CISepiaTone" };

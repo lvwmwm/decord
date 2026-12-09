@@ -1,29 +1,29 @@
-// Module ID: 9445
-// Function ID: 9446
+// Module ID: 9461
+// Function ID: 9462
 // Name: GameProfileSkeletonPulse
-// Dependencies: [19, 5190, 1658, 5737, 504, 2]
+// Dependencies: [19, 5205, 1659, 5751, 504, 2]
 // Exports: useSkeletonPulseStyle
 
-// Module 9445 (GameProfileSkeletonPulse)
+// Module 9461 (GameProfileSkeletonPulse)
 import get_initialized from "get initialized" /* 504 */;
-import timing_timing from "timing/timing" /* 5737 */;
+import timing_timing from "timing/timing" /* 5751 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5190 */;
-import module_1658_mod from "module_1658" /* 1658 */;
+import AccessibilityStore from "AccessibilityStore" /* 5205 */;
+import module_1659_mod from "module_1659" /* 1659 */;
 import size from "module_2" /* 2 */;
 
 let closure_7, set;
 
-let module_1658;
+let module_1659;
 let tmp3;
 let tmp4;
 let tmp5;
 let tmp6;
 let c4 = 1300;
-const Easing = module_1658.Easing;
-const inOutResult = Easing.inOut(module_1658.Easing.quad);
-module_1658 = module_1658_mod;
-let closure_5 = module_1658.makeMutable(0);
+const Easing = module_1659.Easing;
+const inOutResult = Easing.inOut(module_1659.Easing.quad);
+module_1659 = module_1659_mod;
+let closure_5 = module_1659.makeMutable(0);
 let c6 = 0;
 let c7 = false;
 let items = [{ code: "(function getPulseOpacity_GameProfileSkeletonPulseTsx1(phase,phaseOffset){let[MIN_OPACITY,MAX_OPACITY,DEFAULT_TIMING_EASING]=this.__closure;const shiftedPhase=(phase+phaseOffset)%1;const cyclePhase=shiftedPhase<0?shiftedPhase+1:shiftedPhase;const pulseProgress=cyclePhase<0.5?cyclePhase*2:(1-cyclePhase)*2;return MIN_OPACITY+(MAX_OPACITY-MIN_OPACITY)*DEFAULT_TIMING_EASING(pulseProgress);})" }, 0.05, 0.1, inOutResult];
@@ -75,7 +75,7 @@ export function useSkeletonPulseStyle(animationDelayMs) {
     }
     if (tmp2 !== closure_7) {
       closure_7 = tmp2;
-      let obj2 = module_1658;
+      let obj2 = module_1659;
       let tmp10 = closure_1_5;
       obj2.cancelAnimation(closure_1_5);
       let result = closure_1_5.set(0);
@@ -117,22 +117,22 @@ export function useSkeletonPulseStyle(animationDelayMs) {
   const effect1 = react.useEffect(() => {
     if ((sum > 0 && !AccessibilityStore.useReducedMotion) !== closure_7) {
       closure_7 = tmp;
-      const obj2 = module_1658;
+      const obj2 = module_1659;
       obj2.cancelAnimation(closure_1_5);
       const result = closure_1_5.set(0);
       const tmp9 = closure_1_5;
       if (sum > 0 && !AccessibilityStore.useReducedMotion) {
         set = tmp9.set;
-        const withRepeat = module_1658.withRepeat;
-        module_1658;
-        const obj = { duration, easing: module_1658.Easing.linear };
+        const withRepeat = module_1659.withRepeat;
+        module_1659;
+        const obj = { duration, easing: module_1659.Easing.linear };
         const withTiming = timing_timing.withTiming;
         timing_timing;
         const result1 = set(withRepeat(withTiming(1, obj), -1, false));
       }
     }
   }, items1);
-  let obj2 = module_1658;
+  let obj2 = module_1659;
   const items2 = [closure_9, stateFromStores, 0.1, getPulseOpacity, closure_5, -animationDelayMs % c4 / c4];
   let c0;
   let c1;

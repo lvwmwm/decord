@@ -1,11 +1,11 @@
-// Module ID: 18677
-// Function ID: 18678
+// Module ID: 18706
+// Function ID: 18707
 // Name: VoicePanelDockStatusStore
-// Dependencies: [1389, 1260, 5104, 12, 2]
-// Exports: initDockStatus, releaseDockStatus, setDockActiveSpeakers, setDockHasStreamers, showVoiceMoment, useDockHasStreamers, useDockSubject, useDockUserPlayingSoundboardId
+// Dependencies: [1389, 1260, 5119, 12, 2]
+// Exports: initDockStatus, queueSelfJoinMoment, releaseDockStatus, setDockActiveSpeakers, setDockHasStreamers, showSelfJoinMoment, showVoiceMoment, useDockHasStreamers, useDockSubject, useDockUserPlayingSoundboardId
 
-// Module 18677 (VoicePanelDockStatusStore)
-import _slicedToArray from "_slicedToArray" /* 5104 */;
+// Module 18706 (VoicePanelDockStatusStore)
+import _slicedToArray from "_slicedToArray" /* 5119 */;
 import UserStore from "UserStore" /* 1389 */;
 import module_1260 from "module_1260" /* 1260 */;
 import module_12_mod from "module_12" /* 12 */;
@@ -16,54 +16,87 @@ let map;
 function endMoment() {
   let moment;
   let speakerUserId;
-  c4 = null;
-  const state = closure_7.getState();
+  c5 = null;
+  const state = closure_8.getState();
   ({ moment, speakerUserId } = state);
-  closure_8.cancel();
-  const obj = closure_7;
+  closure_9.cancel();
+  const obj = closure_8;
   if (null != moment) {
-    if (closure_5.includes(moment.userId)) {
-      closure_8(moment.userId);
+    if (closure_6.includes(moment.userId)) {
+      closure_9(moment.userId);
     }
-    if (null != c6) {
-      closure_8(c6);
+    if (null != c7) {
+      closure_9(c7);
     }
     obj.setState({ moment: null });
   }
   if (null != speakerUserId) {
-    if (closure_5.includes(speakerUserId)) {
-      closure_8(speakerUserId);
+    if (closure_6.includes(speakerUserId)) {
+      closure_9(speakerUserId);
     }
   }
-  closure_8(c6);
+  closure_9(c7);
 }
-let closure_3 = { joined: 3000, left: 1500, streaming: 3000 };
+const selfjoined = { joined: 3000, "self-joined": 3000, left: 1500, streaming: 3000 };
 let c4 = null;
-let closure_5 = [];
-let c6 = null;
-let closure_7 = module_1260.createWithEqualityFn(() => {
+let c5 = null;
+let closure_6 = [];
+let c7 = null;
+let closure_8 = module_1260.createWithEqualityFn(() => {
   const obj = { channelId: null, moment: null, speakerUserId: null, hasStreamers: false, playingSoundboardSounds: new Map() };
   new Map();
   return obj;
 });
 let module_12 = module_12_mod;
-let closure_8 = module_12.throttle((speakerUserId) => {
-  const hasItem = null == speakerUserId || closure_5.includes(speakerUserId);
+let closure_9 = module_12.throttle((speakerUserId) => {
+  const hasItem = null == speakerUserId || closure_6.includes(speakerUserId);
   if (hasItem) {
     const obj = { speakerUserId };
-    closure_7.setState(obj);
+    closure_8.setState(obj);
   }
 }, 1500);
 module_12 = module_12_mod;
-let closure_9 = module_12.debounce(() => {
-  closure_8.cancel();
-  closure_7.setState({ speakerUserId: null });
+let closure_10 = module_12.debounce(() => {
+  closure_9.cancel();
+  closure_8.setState({ speakerUserId: null });
 }, 1500);
 const result = size.fileFinishedImporting("modules/voice_panel/native/dock/VoicePanelDockStatusStore.tsx");
 
+export function queueSelfJoinMoment(arg0) {
+  c4 = arg0;
+}
+export function showSelfJoinMoment(arg0, userId) {
+  let obj2;
+  let timeout;
+  if (c4 === arg0) {
+    c4 = null;
+    if (closure_8.getState().channelId === arg0) {
+      if (null != UserStore.getUser(userId)) {
+        const moment = obj3.getState().moment;
+        let kind;
+        if (moment != null) {
+          kind = moment.kind;
+        }
+        const tmp2 = kind === "self-joined" && moment.userId === userId;
+        if (!tmp2) {
+          const obj = { moment: obj2 };
+          obj2 = { userId, kind: "self-joined" };
+          closure_8.setState(obj);
+          if (null != timeout) {
+            const _clearTimeout = clearTimeout;
+            clearTimeout(timeout);
+            timeout = null;
+          }
+          const _setTimeout = setTimeout;
+          timeout = setTimeout(endMoment, selfjoined["self-joined"]);
+        }
+      }
+    }
+  }
+}
 export function useDockSubject(arg0) {
   let closure_0 = arg0;
-  return closure_7((channelId) => {
+  return closure_8((channelId) => {
     let tmp = null;
     if (channelId.channelId === closure_0) {
       let moment;
@@ -83,12 +116,12 @@ export function useDockSubject(arg0) {
 }
 export function useDockHasStreamers(arg0) {
   let closure_0 = arg0;
-  return closure_7((channelId) => channelId.channelId === closure_0 && channelId.hasStreamers);
+  return closure_8((channelId) => channelId.channelId === closure_0 && channelId.hasStreamers);
 }
 export function useDockUserPlayingSoundboardId(arg0, arg1) {
   let closure_0 = arg0;
   let closure_1 = arg1;
-  return closure_7((channelId) => {
+  return closure_8((channelId) => {
     let tmp = null;
     if (channelId.channelId === closure_0) {
       const playingSoundboardSounds = channelId.playingSoundboardSounds;
@@ -102,30 +135,30 @@ export function useDockUserPlayingSoundboardId(arg0, arg1) {
   });
 }
 export function setDockHasStreamers(arg0, hasStreamers) {
-  const obj = closure_7;
-  if (closure_7.getState().channelId === arg0) {
+  const obj = closure_8;
+  if (closure_8.getState().channelId === arg0) {
     const obj2 = { hasStreamers };
     obj.setState(obj2);
   }
 }
 export function setDockActiveSpeakers(arg0, arr, playingSoundboardSounds) {
-  const obj = closure_7;
-  if (closure_7.getState().channelId === arg0) {
-    closure_5 = arr;
+  const obj = closure_8;
+  if (closure_8.getState().channelId === arg0) {
+    closure_6 = arr;
     const obj2 = { playingSoundboardSounds };
     obj.setState(obj2);
     let atResult = arr.at(-1);
     if (atResult == null) {
       atResult = null;
     }
-    if (atResult !== c6) {
-      c6 = atResult;
+    if (atResult !== c7) {
+      c7 = atResult;
       if (null == atResult) {
-        closure_8.cancel();
-        closure_9();
-      } else {
         closure_9.cancel();
-        closure_8(atResult);
+        closure_10();
+      } else {
+        closure_10.cancel();
+        closure_9(atResult);
       }
     }
   }
@@ -133,7 +166,7 @@ export function setDockActiveSpeakers(arg0, arr, playingSoundboardSounds) {
 export function showVoiceMoment(arg0, userId, kind) {
   let obj3;
   let timeout;
-  if (closure_7.getState().channelId === arg0) {
+  if (closure_8.getState().channelId === arg0) {
     if (null != UserStore.getUser(userId)) {
       const moment = obj.getState().moment;
       kind = undefined;
@@ -144,45 +177,45 @@ export function showVoiceMoment(arg0, userId, kind) {
       if (!tmp3) {
         const obj2 = { moment: obj3 };
         obj3 = { userId, kind };
-        closure_7.setState(obj2);
+        closure_8.setState(obj2);
         if (null != timeout) {
           const _clearTimeout = clearTimeout;
           clearTimeout(timeout);
           timeout = null;
         }
         const _setTimeout = setTimeout;
-        timeout = setTimeout(endMoment, closure_3[kind]);
+        timeout = setTimeout(endMoment, selfjoined[kind]);
       }
     }
   }
 }
 export function initDockStatus(channelId) {
-  if (null != c4) {
+  if (null != c5) {
     const _clearTimeout = clearTimeout;
-    clearTimeout(c4);
-    c4 = null;
+    clearTimeout(c5);
+    c5 = null;
   }
-  closure_8.cancel();
   closure_9.cancel();
-  closure_5 = [];
-  c6 = null;
-  const setState = closure_7.setState;
+  closure_10.cancel();
+  closure_6 = [];
+  c7 = null;
+  const setState = closure_8.setState;
   const obj = { channelId, moment: null, speakerUserId: null, hasStreamers: false, playingSoundboardSounds: new Map() };
   new Map();
   setState(obj);
 }
 export function releaseDockStatus(arg0) {
-  const tmp = closure_7;
-  if (closure_7.getState().channelId === arg0) {
-    if (null != c4) {
+  const tmp = closure_8;
+  if (closure_8.getState().channelId === arg0) {
+    if (null != c5) {
       const _clearTimeout = clearTimeout;
-      clearTimeout(c4);
-      c4 = null;
+      clearTimeout(c5);
+      c5 = null;
     }
-    closure_8.cancel();
     closure_9.cancel();
-    closure_5 = [];
-    c6 = null;
+    closure_10.cancel();
+    closure_6 = [];
+    c7 = null;
     const _Map = Map;
     const self = this;
     const self2 = this;

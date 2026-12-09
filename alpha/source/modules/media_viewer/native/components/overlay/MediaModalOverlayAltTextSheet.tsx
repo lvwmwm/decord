@@ -1,17 +1,17 @@
-// Module ID: 11828
-// Function ID: 11829
+// Module ID: 11862
+// Function ID: 11863
 // Name: MediaModalOverlayAltTextSheet
-// Dependencies: [19, 21, 5189, 575, 11829, 9897, 7599, 7598, 1113, 5711, 2]
+// Dependencies: [19, 21, 5204, 575, 11863, 9913, 7613, 7612, 1113, 5725, 2]
 // Exports: default
 
-// Module 11828 (MediaModalOverlayAltTextSheet)
+// Module 11862 (MediaModalOverlayAltTextSheet)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import useIsScreenLandscape from "useIsScreenLandscape" /* 9897 */;
-import useMessagePreviewHeight from "useMessagePreviewHeight" /* 11829 */;
+import useIsScreenLandscape from "useIsScreenLandscape" /* 9913 */;
+import useMessagePreviewHeight from "useMessagePreviewHeight" /* 11863 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -32,9 +32,9 @@ export default function MediaViewerAltTextSheet(description) {
   if (!obj2.useIsScreenLandscape()) {
     num = messagePreviewCollapsedheight + 20 + 50;
   }
-  const BottomSheet = tmp2(7599).BottomSheet;
+  const BottomSheet = tmp2(7613).BottomSheet;
   ({ title: intl.string(intl2.t.J3IOO1) });
-  const BottomSheetTitleHeader = tmp2(7598).BottomSheetTitleHeader;
+  const BottomSheetTitleHeader = tmp2(7612).BottomSheetTitleHeader;
   intl = tmp2(1113).intl;
   const items = [tmp.container, { minHeight: num }];
   return <BottomSheet header={null} contentStyles={items}>{null}</BottomSheet>;

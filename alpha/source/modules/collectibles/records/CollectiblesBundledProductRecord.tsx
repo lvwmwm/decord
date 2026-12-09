@@ -1,9 +1,9 @@
-// Module ID: 8292
-// Function ID: 8293
+// Module ID: 8308
+// Function ID: 8309
 // Name: CollectiblesBundledProductRecord
-// Dependencies: [2175, 2]
+// Dependencies: [2176, 2]
 
-// Module 8292 (CollectiblesBundledProductRecord)
+// Module 8308 (CollectiblesBundledProductRecord)
 import size from "module_2" /* 2 */;
 
 class CollectiblesBundledProductRecord {

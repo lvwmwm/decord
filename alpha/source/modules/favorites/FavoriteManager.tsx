@@ -1,18 +1,20 @@
-// Module ID: 20364
-// Function ID: 20365
+// Module ID: 20423
+// Function ID: 20424
 // Name: FavoriteManager
-// Dependencies: [5, 502, 5041, 18363, 1071, 10736, 5063, 7566, 2]
+// Dependencies: [5, 502, 5056, 18387, 1071, 10749, 5078, 7580, 2]
 
-// Module 20364 (FavoriteManager)
+// Module 20423 (FavoriteManager)
 import Constants from "Constants" /* 1071 */;
-import FavoritesUtils from "FavoritesUtils" /* 5063 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10736 */;
+import FavoritesUtils from "FavoritesUtils" /* 5078 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 10749 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import FavoriteStore from "FavoriteStore" /* 5041 */;
-import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 18363 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
+import FavoriteStore from "FavoriteStore" /* 5056 */;
+import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 18387 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
 import size from "module_2" /* 2 */;
+
+let closure_1, closure_2;
 
 let hasOwnProperty;
 let metroRequire;
@@ -134,46 +136,86 @@ function handleThreadUpdate() {
 }
 let actions = function _handleThreadUpdate() {
   const obj = _asyncToGenerator(async (arg0) => {
-    let closure_1;
-    let closure_2;
     let channel = arg0;
     let c4 = 0;
     let c5 = 0;
     let c3 = 0;
     const iter = (async (arg0, value) => {
       let obj2;
-      if (1 === c4) {
+      let tmp14;
+      if (c5 === 2) {
+        c5 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp3 === 3) {
         if (arg0 === 1) {
-          c5 = 3;
           throw value;
         } else if (arg0 === 2) {
-          c5 = 3;
           return { value, done: true };
-        } else if (channel.isArchivedThread()) {
-          if (closure_130_4.isFavorite(channel.id)) {
-            c3 = 1;
-            c4 = 3;
-            c5 = 1;
-            const obj6 = { value: obj2.pruneInactiveFavoriteThreads(), done: false };
-            obj2 = closure_130_0(closure_130_1[5]);
-            return obj6;
+        } else {
+          return { value: "JSON", done: null };
+        }
+      } else {
+        try {
+          c5 = 2;
+          if (0 === c4) {
+            if (arg0 === 1) {
+              c5 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c5 = 3;
+              return { value, done: true };
+            } else {
+              closure_2 = tmp;
+              closure_1 = tmp14;
+              channel = undefined;
+              channel = channel.channel;
+              c4 = 1;
+              c5 = 1;
+              return { value: "formatToPlainString", done: null };
+            }
+          } else {
+            if (1 === c4) {
+              if (arg0 === 1) {
+                c5 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c5 = 3;
+                return { value, done: true };
+              } else if (channel.isArchivedThread()) {
+                if (closure_130_4.isFavorite(channel.id)) {
+                  c3 = 1;
+                  c4 = 3;
+                  c5 = 1;
+                  const obj6 = { value: obj2.pruneInactiveFavoriteThreads(), done: false };
+                  obj2 = closure_130_0(closure_130_1[5]);
+                  return obj6;
+                }
+              }
+            } else if (2 === c4) {
+              c3 = 0;
+            } else if (arg0 === 1) {
+              c5 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c3 = 0;
+              c5 = 3;
+              return { value, done: true };
+            } else {
+              c3 = 0;
+            }
+            c5 = 3;
+            return { value: "JSON", done: null };
+          }
+        } catch (tmp13) {
+          tmp14 = c3;
+          if (0 === c3) {
+            c5 = 3;
+            throw tmp13;
+          } else {
+            c4 = 2;
           }
         }
-      } else if (2 === c4) {
-        c3 = 0;
-      } else if (arg0 === 1) {
-        c5 = 3;
-        throw value;
-      } else if (arg0 === 2) {
-        c3 = 0;
-        c5 = 3;
-        return { value, done: true };
-      } else {
-        c3 = 0;
       }
-      await "JSON";
-      channel = channel.channel;
-      return "formatToPlainString";
     })();
     iter.next();
     return iter;

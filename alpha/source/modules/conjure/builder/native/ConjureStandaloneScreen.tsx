@@ -1,31 +1,31 @@
-// Module ID: 18907
-// Function ID: 18908
+// Module ID: 18957
+// Function ID: 18958
 // Name: ConjureStandaloneScreen
-// Dependencies: [32, 19, 17, 5101, 5060, 5121, 5373, 1071, 21, 5189, 575, 6831, 1113, 4340, 6654, 504, 5376, 18908, 1505, 18915, 18909, 5576, 9662, 7760, 9023, 19303, 19325, 19340, 19066, 7315, 2]
+// Dependencies: [32, 19, 17, 5116, 5075, 5136, 5387, 1071, 21, 5204, 575, 6845, 1113, 4345, 6668, 504, 5390, 18958, 1506, 18965, 18959, 5590, 9678, 7774, 9039, 19355, 19377, 19392, 19116, 7329, 2]
 // Exports: default
 
-// Module 18907 (ConjureStandaloneScreen)
+// Module 18957 (ConjureStandaloneScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
-import _modDef4340 from "module_4340" /* 4340 */;
-import ConjureActivity from "ConjureActivity" /* 5376 */;
-import GuildIcon from "GuildIcon" /* 6654 */;
-import NavigatorHeader2 from "NavigatorHeader" /* 6831 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7760 */;
-import PressableNavigatorBackIcon from "PressableNavigatorBackIcon" /* 9023 */;
-import ConjureChatSceneDefault from "ConjureChatScene" /* 18908 */;
-import conjureStandaloneScenes from "conjureStandaloneScenes" /* 18915 */;
-import ConjureDebugSceneDefault from "ConjureDebugScene" /* 19340 */;
+import _modDef4345 from "module_4345" /* 4345 */;
+import ConjureActivity from "ConjureActivity" /* 5390 */;
+import GuildIcon from "GuildIcon" /* 6668 */;
+import NavigatorHeader2 from "NavigatorHeader" /* 6845 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7774 */;
+import PressableNavigatorBackIcon from "PressableNavigatorBackIcon" /* 9039 */;
+import ConjureChatSceneDefault from "ConjureChatScene" /* 18958 */;
+import conjureStandaloneScenes from "conjureStandaloneScenes" /* 18965 */;
+import ConjureDebugSceneDefault from "ConjureDebugScene" /* 19392 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5101 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import PermissionStore from "PermissionStore" /* 5121 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5373 */;
+import GuildMemberStore from "GuildMemberStore" /* 5116 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import PermissionStore from "PermissionStore" /* 5136 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;
@@ -46,11 +46,11 @@ function ServerProjectsHeader(guild) {
   const tmp = closure_14();
   const NavigatorHeader = NavigatorHeader2.NavigatorHeader;
   if (null == guild) {
-    const obj = { title: intl.string(_modDef4340.uk6jhJ) };
+    const obj = { title: intl.string(_modDef4345.uk6jhJ) };
     intl = tmp3(1113).intl;
     obj2 = obj;
   } else {
-    obj2 = { title: guild.name, subtitle: intl2.string(_modDef4340.IF7qLs), icon: unpackModuleId(View, obj3) };
+    obj2 = { title: guild.name, subtitle: intl2.string(_modDef4345.IF7qLs), icon: unpackModuleId(View, obj3) };
     intl2 = tmp3(1113).intl;
     obj3 = { style: tmp.headerGuildIcon, children: unpackModuleId(tmp8, obj4) };
     obj4 = { guild, size: GuildIcon.GuildIconSizes.XSMALL_20, selected: false };
@@ -79,7 +79,7 @@ function GlobalChatScene(projectId) {
     }
     return result;
   }, items1);
-  return closure_11(fallbackGuildId(18908), { guildId, projectId, entryPoint, onExit });
+  return closure_11(fallbackGuildId(18958), { guildId, projectId, entryPoint, onExit });
 }
 function RoutedProjectOpener(request) {
   request = request.request;
@@ -243,7 +243,7 @@ export default function ConjureStandaloneScreen(guildId) {
       let intl;
       let tmpResult;
       if (closure_5) {
-        const obj2 = { title: intl.string(_modDef4340.uk6jhJ) };
+        const obj2 = { title: intl.string(_modDef4345.uk6jhJ) };
         const NavigatorHeader = NavigatorHeader2.NavigatorHeader;
         intl = intl3.intl;
         tmpResult = tmp(NavigatorHeader, obj2);
@@ -265,10 +265,10 @@ export default function ConjureStandaloneScreen(guildId) {
       const children = [tmp4, ];
       if (closure_5) {
         const obj2 = { focusRequest };
-        tmp9Result = tmp9(tmp10(19303), obj2);
+        tmp9Result = tmp9(tmp10(19355), obj2);
       } else {
         const obj3 = { guildId };
-        tmp9Result = tmp9(tmp10(19325), obj3);
+        tmp9Result = tmp9(tmp10(19377), obj3);
       }
       children[1] = tmp9Result;
       return tmp(tmp2, { children });

@@ -1,14 +1,14 @@
-// Module ID: 18306
-// Function ID: 18307
+// Module ID: 18330
+// Function ID: 18331
 // Name: useFavoritesCleanup
-// Dependencies: [5, 32, 19, 5041, 504, 10736, 2]
+// Dependencies: [5, 32, 19, 5056, 504, 10749, 2]
 // Exports: default
 
-// Module 18306 (useFavoritesCleanup)
+// Module 18330 (useFavoritesCleanup)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import FavoriteStore from "FavoriteStore" /* 5041 */;
+import FavoriteStore from "FavoriteStore" /* 5056 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

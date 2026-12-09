@@ -1,44 +1,46 @@
-// Module ID: 7760
-// Function ID: 7761
+// Module ID: 7774
+// Function ID: 7775
 // Name: ConjureActionCreators
-// Dependencies: [109, 5, 5060, 5382, 1389, 7761, 5373, 1071, 6050, 4, 572, 1287, 7762, 5405, 7764, 559, 7765, 7766, 7768, 7786, 7772, 5386, 5374, 7614, 7787, 7790, 1083, 7801, 2]
+// Dependencies: [109, 5, 5075, 5396, 1389, 7775, 7778, 5387, 1071, 6064, 4, 572, 1287, 7779, 5419, 7781, 559, 7782, 7783, 7785, 7803, 7789, 5400, 5388, 7628, 7804, 7807, 1083, 7818, 2]
 // Exports: applyPublishedPreview, applyRemixPreview, approveConjureBotPermissions, clearGlobalChatProject, createProject, createRemix, deleteProjectInBackground, fetchApplicationChannels, fetchMissingConjureProjectNow, fetchProjectLimit, installConjureProjectForCollaborator, isConjureProjectReadDone, isConjureProjectUnavailable, listGuildProjects, loadMissingConjureProjects, makeConjureProjectPersonal, prefetchProject, refetchProjectsAfterReconnect, refreshPreviewApplication, selectGlobalChatProject, setConjureProjectServer, setSelectedProjectForGuild, takePrefetchedRead
 
-// Module 7760 (ConjureActionCreators)
+// Module 7774 (ConjureActionCreators)
 import logger_Logger from "logger/Logger" /* 4 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5386 */;
-import ReadStateConstants from "ReadStateConstants" /* 6050 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7765 */;
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7766 */;
-import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7768 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7772 */;
-import createProxyTicket from "createProxyTicket" /* 7786 */;
-import conjureAppInServer from "conjureAppInServer" /* 7790 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5400 */;
+import ReadStateConstants from "ReadStateConstants" /* 6064 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7782 */;
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7783 */;
+import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7785 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7789 */;
+import createProxyTicket from "createProxyTicket" /* 7803 */;
+import conjureAppInServer from "conjureAppInServer" /* 7807 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import ReadStateStore from "ReadStateStore" /* 5382 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import ReadStateStore from "ReadStateStore" /* 5396 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7761 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5373 */;
+import ConjureTurnedOffBotPermissionsStore from "ConjureTurnedOffBotPermissionsStore" /* 7775 */;
+import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7778 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, closure_30, flags2, resourceIds;
+let _require, closure_32, flags2, resourceIds;
 
+let closure_12;
+let unpackModuleId;
 function listMyProjects() {
   return obj(...arguments);
 }
 let obj = function _listMyProjects() {
   let constants;
-  let ownedProjectsFetchState;
   obj = _asyncToGenerator(async (arg0, value) => {
     function forgetMissingProjects() {
-      return closure_1_20(...arguments);
+      return closure_1_22(...arguments);
     }
     if (c4 === 2) {
       c4 = 3;
@@ -47,14 +49,15 @@ let obj = function _listMyProjects() {
       if (arg0 === 1) {
         throw value;
       } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
+        const obj4 = { value, done: true };
+        return obj4;
       } else {
         return { value: "JSON", done: null };
       }
     } else {
       let c2;
       try {
+        let savesCompletedAtRequest;
         let body;
         c4 = 2;
         if (0 === c3) {
@@ -63,15 +66,16 @@ let obj = function _listMyProjects() {
             throw value;
           } else if (arg0 === 2) {
             c4 = 3;
-            const obj3 = { value, done: true };
-            return obj3;
+            const obj5 = { value, done: true };
+            return obj5;
           } else {
             let closure_1 = tmp;
-            let closure_0 = tmp4;
+            savesCompletedAtRequest = undefined;
             body = undefined;
-            if ("loading" !== ownedProjectsFetchState.getOwnedProjectsFetchState()) {
-              const obj5 = DispatcherDefault;
-              obj5.dispatch({ type: "CONJURE_PROJECTS_FETCH_START", guildId: null });
+            if ("loading" !== ConjureProjectStore.getOwnedProjectsFetchState()) {
+              const obj3 = DispatcherDefault;
+              obj3.dispatch({ type: "CONJURE_PROJECTS_FETCH_START", guildId: null });
+              savesCompletedAtRequest = ConjureProjectStore.getSavesCompleted();
               c2 = 1;
               const HTTP = require("HTTPUtils").HTTP;
               const obj6 = { url: constants.CONJURE_USER_PROJECTS, rejectWithError: true };
@@ -82,37 +86,37 @@ let obj = function _listMyProjects() {
             }
           }
         } else {
-          if (1 === c3) {
+          if (1 === tmp4) {
             c2 = 0;
-            const obj4 = closure_129_1(closure_129_3[10]);
-            obj4.dispatch({ type: "CONJURE_PROJECTS_FETCH_FAIL", guildId: null });
+            const obj2 = closure_129_1(closure_129_3[11]);
+            obj2.dispatch({ type: "CONJURE_PROJECTS_FETCH_FAIL", guildId: null });
           } else if (arg0 === 1) {
             c4 = 3;
             throw value;
           } else if (arg0 === 2) {
             c2 = 0;
             c4 = 3;
-            const obj8 = { value, done: true };
-            return obj8;
+            obj = { value, done: true };
+            return obj;
           } else {
             body = value.body;
-            const obj9 = { type: "CONJURE_PROJECTS_FETCH_SUCCESS", projects: body, guildId: null };
-            obj = closure_129_1(closure_129_3[10]);
-            obj.dispatch(obj9);
-            closure_129_19(body.map((id) => id.id));
+            const obj9 = { type: "CONJURE_PROJECTS_FETCH_SUCCESS", projects: body, guildId: null, savesCompletedAtRequest };
+            const obj8 = closure_129_1(closure_129_3[11]);
+            obj8.dispatch(obj9);
+            closure_129_21(body.map((id) => id.id));
             forgetMissingProjects();
             c2 = 0;
           }
-          if (closure_129_12.isReconnectListPending()) {
-            closure_129_16();
+          if (closure_129_14.isReconnectListPending()) {
+            closure_129_18();
           }
         }
         c4 = 3;
         return { value: "JSON", done: null };
-      } catch (tmp30) {
+      } catch (tmp21) {
         if (0 === c2) {
           c4 = 3;
-          throw tmp30;
+          throw tmp21;
         } else {
           c3 = 1;
         }
@@ -154,12 +158,14 @@ obj = function _listGuildProjects() {
               return { value, done: true };
             } else {
               closure_2 = tmp;
-              closure_1 = tmp4;
+              savesCompletedAtRequest = undefined;
               body = undefined;
+              const obj13 = guildProjectsFetchState;
               if ("loading" !== guildProjectsFetchState.getGuildProjectsFetchState(guildId)) {
                 const obj5 = { type: "CONJURE_PROJECTS_FETCH_START", guildId };
                 const obj6 = DispatcherDefault;
                 obj6.dispatch(obj5);
+                savesCompletedAtRequest = obj13.getSavesCompleted();
                 c3 = 1;
                 const HTTP = require("HTTPUtils").HTTP;
                 const request = { url: constants.CONJURE_PROJECTS, query: obj7, rejectWithError: true };
@@ -170,10 +176,10 @@ obj = function _listGuildProjects() {
                 return obj8;
               }
             }
-          } else if (1 === c4) {
+          } else if (1 === tmp4) {
             c3 = 0;
             const obj9 = { type: "CONJURE_PROJECTS_FETCH_FAIL", guildId };
-            const obj4 = closure_130_1(closure_130_3[10]);
+            const obj4 = closure_130_1(closure_130_3[11]);
             obj4.dispatch(obj9);
           } else if (arg0 === 1) {
             c5 = 3;
@@ -184,18 +190,18 @@ obj = function _listGuildProjects() {
             return { value, done: true };
           } else {
             body = value.body;
-            const obj11 = { type: "CONJURE_PROJECTS_FETCH_SUCCESS", projects: body, guildId };
-            obj = closure_130_1(closure_130_3[10]);
+            const obj11 = { type: "CONJURE_PROJECTS_FETCH_SUCCESS", projects: body, guildId, savesCompletedAtRequest };
+            obj = closure_130_1(closure_130_3[11]);
             obj.dispatch(obj11);
-            closure_130_19(body.map((id) => id.id));
+            closure_130_21(body.map((id) => id.id));
             c3 = 0;
           }
           c5 = 3;
           return { value: "JSON", done: null };
-        } catch (tmp27) {
+        } catch (tmp28) {
           if (0 === c3) {
             c5 = 3;
-            throw tmp27;
+            throw tmp28;
           } else {
             c4 = 1;
           }
@@ -263,17 +269,17 @@ obj = function _forgetMissingProjects() {
                 if (closure_0 !== undefined) {
                   let c5 = 1;
                   c1 = tmp45;
-                  if (null == closure_131_12.getProject(c1)) {
-                    let obj5 = closure_131_0(closure_131_3[12]);
+                  if (null == closure_131_14.getProject(c1)) {
+                    let obj5 = closure_131_0(closure_131_3[13]);
                     if (obj5.isConjureProjectUnread(c1)) {
-                      let obj6 = closure_131_0(closure_131_3[13]);
+                      let obj6 = closure_131_0(closure_131_3[14]);
                       let _Math = Math;
                       c6 = 2;
                       c7 = 1;
                       let obj8 = { value: obj6.sleep(5000 * Math.random()), done: false };
                       return obj8;
                     } else {
-                      let tmp55 = closure_131_23(c1);
+                      let tmp55 = closure_131_25(c1);
                     }
                   }
                 }
@@ -296,13 +302,13 @@ obj = function _forgetMissingProjects() {
             c7 = 3;
             let obj9 = { value, done: true };
             return obj9;
-          } else if (closure_131_22(closure_0)) {
-            if (null == closure_131_12.getProject(c1)) {
+          } else if (closure_131_24(closure_0)) {
+            if (null == closure_131_14.getProject(c1)) {
               closure_2 = null;
               c5 = 2;
               c6 = 4;
               c7 = 1;
-              let obj11 = { value: closure_131_40(c1, undefined, closure_0), done: false };
+              let obj11 = { value: closure_131_42(c1, undefined, closure_0), done: false };
               return obj11;
             }
           } else {
@@ -315,7 +321,7 @@ obj = function _forgetMissingProjects() {
           if (3 === tmp5) {
             c5 = 1;
             closure_3 = closure_1_4;
-            let obj2 = closure_131_0(closure_131_3[14]);
+            let obj2 = closure_131_0(closure_131_3[15]);
             closure_2 = obj2.createFailureStatus(closure_3);
           } else if (arg0 === 1) {
             c7 = 3;
@@ -329,17 +335,17 @@ obj = function _forgetMissingProjects() {
           } else {
             c5 = 1;
           }
-          if (closure_131_22(closure_0)) {
+          if (closure_131_24(closure_0)) {
             if (null == closure_2) {
               let items = [c1];
-              let tmp33 = closure_131_19(items);
+              let tmp33 = closure_131_21(items);
             } else {
               let tmp23 = 403 !== closure_2;
               if (tmp23) {
                 tmp23 = 404 !== closure_2;
               }
               if (!tmp23) {
-                let tmp28 = closure_131_23(c1);
+                let tmp28 = closure_131_25(c1);
               }
             }
           } else {
@@ -420,7 +426,7 @@ function resetMissingProjectsOnUserChange() {
     set.clear();
     set1.clear();
     set2.clear();
-    closure_24.cancel();
+    closure_26.cancel();
   }
 }
 function fetchMissingProject() {
@@ -433,11 +439,11 @@ obj = function _fetchMissingProject() {
     let closure_0 = arg0;
     const tmp36 = currentSession();
     let closure_2 = tmp36;
-    closure_30 = closure_0;
+    closure_32 = closure_0;
     await getProject(closure_0, undefined, tmp36);
     if (1 === c5) {
       let c4 = 0;
-      const obj2 = closure_130_0(closure_130_3[14]);
+      const obj2 = closure_130_0(closure_130_3[15]);
       c1 = obj2.createFailureStatus(closure_3);
     } else if (arg0 === 1) {
       let c6 = 3;
@@ -451,7 +457,7 @@ obj = function _fetchMissingProject() {
       c1 = 200;
       c4 = 0;
     }
-    const tmp16 = 200 === c1 || !closure_130_22(closure_2);
+    const tmp16 = 200 === c1 || !closure_130_24(closure_2);
     let tmp19 = !tmp16;
     if (tmp19) {
       if (403 !== c1) {
@@ -463,7 +469,7 @@ obj = function _fetchMissingProject() {
         tmp19 = flag;
       }
       set2.add(closure_0);
-      closure_130_23(closure_0);
+      closure_130_25(closure_0);
       flag = false;
     }
     return tmp19;
@@ -524,8 +530,8 @@ obj = function _fetchMissingConjureProjectNow() {
             closure_1 = value;
             obj = { type: "CONJURE_PROJECT_LOAD_STATUS", projectId, status: str };
             str = null;
-            const dispatch = closure_130_1(closure_130_3[10]).dispatch;
-            closure_130_1(closure_130_3[10]);
+            const dispatch = closure_130_1(closure_130_3[11]).dispatch;
+            closure_130_1(closure_130_3[11]);
             if (closure_1) {
               str = "failed";
             }
@@ -578,25 +584,25 @@ obj = function _drainMissingProjects() {
             closure_4 = tmp;
             let closure_3 = tmp2;
             c1 = undefined;
-            c29 = true;
+            c31 = true;
             closure_0 = [];
             let closure_1 = set2;
             closure_0 = set2[Symbol.iterator]();
             if (closure_0 === undefined) {
-              c29 = false;
+              c31 = false;
               if (0 !== closure_0.length) {
-                let failResult = closure_132_24.fail(() => {
+                let failResult = closure_132_26.fail(() => {
                   for (const item10005 of closure_1_0) {
                     let addResult = set.add(item10005);
                     continue;
                   }
-                  const tmp3 = closure_2_29;
+                  const tmp3 = closure_2_31;
                   if (!tmp3) {
-                    closure_2_35();
+                    closure_2_37();
                   }
                 });
               } else {
-                let succeedResult = closure_132_24.succeed();
+                let succeedResult = closure_132_26.succeed();
               }
               c8 = 3;
               return { value: "JSON", done: null };
@@ -611,7 +617,7 @@ obj = function _drainMissingProjects() {
                 if (closure_2) {
                   c7 = 2;
                   c8 = 1;
-                  let obj4 = { value: closure_132_32(c1), done: false };
+                  let obj4 = { value: closure_132_34(c1), done: false };
                   return obj4;
                 }
               }
@@ -714,7 +720,7 @@ obj = function _requestProjectLimit() {
           }
           if (id === closure_0) {
             const obj7 = { type: "CONJURE_PROJECT_LIMIT_FETCH_SETTLE", maxProjects: max_projects };
-            const obj2 = closure_130_1(closure_130_3[10]);
+            const obj2 = closure_130_1(closure_130_3[11]);
             obj2.dispatch(obj7);
           }
           c5 = 3;
@@ -736,6 +742,7 @@ function getProject() {
   return obj(...arguments);
 }
 obj = function _getProject() {
+  let savesCompleted;
   obj = _asyncToGenerator(async (arg0, arg1, arg2, arg3) => {
     let closure_0 = arg0;
     let aborted = arg1;
@@ -744,7 +751,7 @@ obj = function _getProject() {
     let c6 = 0;
     let c7 = 0;
     return (async (arg0, value, arg2, arg3) => {
-      let tmp31;
+      let tmp33;
       if (c7 === 2) {
         c7 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
@@ -767,19 +774,19 @@ obj = function _getProject() {
               c7 = 3;
               return { value, done: true };
             } else {
-              closure_5 = tmp2;
-              let tmp22;
+              let tmp24;
               closure_3 = undefined;
               body = undefined;
-              const tmp33 = closure_3;
+              const tmp35 = closure_3;
               closure_3 = startProjectRead(closure_0);
+              savesCompletedAtRequest = savesCompleted.getSavesCompleted();
               const HTTP = require("HTTPUtils").HTTP;
-              const request = { url: Endpoints.CONJURE_PROJECT(closure_0), query: tmp22, rejectWithError: false, signal: tmp31 };
+              const request = { url: Endpoints.CONJURE_PROJECT(closure_0), query: tmp24, rejectWithError: false, signal: tmp33 };
               const get = HTTP.get;
-              tmp31 = aborted;
+              tmp33 = aborted;
               if (null != closure_3) {
-                tmp22 = { ticket: tmp33 };
-                const obj4 = { ticket: tmp33 };
+                tmp24 = { ticket: tmp35 };
+                const obj4 = { ticket: tmp35 };
               }
               c6 = 1;
               c7 = 1;
@@ -796,7 +803,7 @@ obj = function _getProject() {
             body = value;
             if (null != closure_2) {
               let tmp11;
-              if (!closure_133_22(closure_2)) {
+              if (!closure_133_24(closure_2)) {
                 tmp11 = body;
               }
               c7 = 3;
@@ -807,13 +814,14 @@ obj = function _getProject() {
               aborted = aborted.aborted;
             }
             if (true !== aborted) {
-              closure_133_44(closure_0, body.body, closure_3);
+              obj = { savesCompletedAtRequest };
+              closure_133_46(closure_0, body.body, closure_3, obj);
             }
             tmp11 = body;
           }
-        } catch (tmp23) {
+        } catch (tmp25) {
           c7 = 3;
-          throw tmp23;
+          throw tmp25;
         }
       }
     })();
@@ -830,20 +838,22 @@ function startProjectRead(arg0) {
   const result = obj.set(arg0, obj1);
   return obj1.started;
 }
-function applyProjectRead(projectId, project, applied) {
+function applyProjectRead(projectId, project, applied, arg3) {
   const value = map1.get(projectId);
   const tmp2 = null == value || applied < value.applied;
   if (!tmp2) {
     value.applied = applied;
-    const obj2 = { type: "CONJURE_PROJECT_UPDATE_SUCCESS", project: project.project };
-    obj = DispatcherDefault;
-    obj.dispatch(obj2);
-    const obj5 = { bot_permissions_changed: null, integration_installed: null, preview_ready: null, has_activity: null, owner_authorization_revoked: null, test_app_authorization_missing: true === project.test_app_authorization_missing, preview_app_channels: null, approvable_bot_permissions: null, pending_bot_permissions: null, approved_bot_permissions: null };
-    ({ bot_permissions_changed: obj3.bot_permissions_changed, integration_installed: obj3.integration_installed, preview_ready: obj3.preview_ready, has_activity: obj3.has_activity, owner_authorization_revoked: obj3.owner_authorization_revoked } = project);
-    ({ preview_app_channels: obj3.preview_app_channels, approvable_bot_permissions: obj3.approvable_bot_permissions, pending_bot_permissions: obj3.pending_bot_permissions, approved_bot_permissions: obj3.approved_bot_permissions } = project);
-    const obj8 = { type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE", projectId, integrationStatus: obj5 };
-    const obj4 = DispatcherDefault;
-    obj4.dispatch(obj8);
+    obj = { type: "CONJURE_PROJECT_UPDATE_SUCCESS", project: project.project };
+    const dispatch = DispatcherDefault.dispatch;
+    DispatcherDefault;
+    const merged = Object.assign(arg3);
+    dispatch(obj);
+    const obj4 = { bot_permissions_changed: null, integration_installed: null, preview_ready: null, has_activity: null, owner_authorization_revoked: null, test_app_authorization_missing: true === project.test_app_authorization_missing, preview_app_channels: null, approvable_bot_permissions: null, pending_bot_permissions: null, approved_bot_permissions: null };
+    ({ bot_permissions_changed: obj2.bot_permissions_changed, integration_installed: obj2.integration_installed, preview_ready: obj2.preview_ready, has_activity: obj2.has_activity, owner_authorization_revoked: obj2.owner_authorization_revoked } = project);
+    ({ preview_app_channels: obj2.preview_app_channels, approvable_bot_permissions: obj2.approvable_bot_permissions, pending_bot_permissions: obj2.pending_bot_permissions, approved_bot_permissions: obj2.approved_bot_permissions } = project);
+    const obj6 = { type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE", projectId, integrationStatus: obj4, staleBotPermissions: "color" };
+    const obj3 = DispatcherDefault;
+    obj3.dispatch(obj6);
   }
 }
 function applyProjectChange(arg0, arg1) {
@@ -855,7 +865,7 @@ function applyProjectChange(arg0, arg1) {
   }
   obj1.started = obj1.started + 1;
   const result = obj.set(arg0, obj1);
-  tmp(arg0, arg1, obj1.started);
+  tmp(arg0, arg1, obj1.started, { saved: true });
 }
 obj = function _createProject() {
   obj = _asyncToGenerator(async (arg0) => {
@@ -868,7 +878,7 @@ obj = function _createProject() {
     const remix_preview = closure_0.remix_preview;
     const project = closure_130_6(closure_0, closure_130_4);
     const obj7 = { type: "CONJURE_PROJECT_CREATE_SUCCESS", project };
-    const obj6 = closure_130_1(closure_130_3[10]);
+    const obj6 = closure_130_1(closure_130_3[11]);
     obj6.dispatch(obj7);
     return project.id;
   });
@@ -886,7 +896,7 @@ obj = function _createRemix() {
       const remix_accepted = value.remix_accepted;
       project = closure_130_6(value, closure_130_5);
       const obj7 = { type: "CONJURE_PROJECT_CREATE_SUCCESS", project };
-      const obj6 = closure_130_1(closure_130_3[10]);
+      const obj6 = closure_130_1(closure_130_3[11]);
       obj6.dispatch(obj7);
       return value;
     })();
@@ -950,12 +960,12 @@ obj = function _postProject() {
           } else if (1 === c6) {
             c5 = 0;
             flags2 = closure_4;
-            const ConjureCreateError = closure_131_0(closure_131_3[14]).ConjureCreateError;
-            const obj4 = closure_131_0(closure_131_3[14]);
+            const ConjureCreateError = closure_131_0(closure_131_3[15]).ConjureCreateError;
+            const obj4 = closure_131_0(closure_131_3[15]);
             const result = obj4.classifyCreateFailure(flags2);
             const self = this;
             const self2 = this;
-            const obj5 = closure_131_0(closure_131_3[14]);
+            const obj5 = closure_131_0(closure_131_3[15]);
             const conjureCreateError = new ConjureCreateError(result, obj5.createFailureStatus(flags2));
             throw conjureCreateError;
           } else if (arg0 === 1) {
@@ -968,7 +978,7 @@ obj = function _postProject() {
           } else {
             body = value.body;
             if (null != body.ws_ticket) {
-              obj = closure_131_0(closure_131_3[17]);
+              obj = closure_131_0(closure_131_3[18]);
               const result1 = obj.rememberCreatedProjectTicket(body.id, body.ws_ticket);
             }
             c5 = 0;
@@ -1000,8 +1010,8 @@ obj = function _patchProject() {
       const request = { url: Endpoints.CONJURE_PROJECT(value), body, rejectWithError: false };
       const patch = HTTP.patch;
       value = await patch(request);
-      const obj6 = { type: "CONJURE_PROJECT_UPDATE_SUCCESS", project: value.body };
-      obj = closure_131_1(closure_131_3[10]);
+      const obj6 = { type: "CONJURE_PROJECT_UPDATE_SUCCESS", project: value.body, saved: true };
+      obj = closure_131_1(closure_131_3[11]);
       obj.dispatch(obj6);
       return value;
     })();
@@ -1060,7 +1070,7 @@ obj = function _fetchConjureApplication() {
           bot = value.bot;
           if (null != bot) {
             const obj7 = { type: "USER_UPDATE", user: bot };
-            obj = closure_130_1(closure_130_3[10]);
+            obj = closure_130_1(closure_130_3[11]);
             obj.dispatch(obj7);
           }
           c4 = 3;
@@ -1141,7 +1151,7 @@ obj = function _updateProjectSettings() {
     let closure_3;
     let prop;
     function patchProject() {
-      return closure_1_50(...arguments);
+      return closure_1_52(...arguments);
     }
     let closure_1 = arg1;
     let value = tmp;
@@ -1156,7 +1166,7 @@ obj = function _updateProjectSettings() {
     const preview_application_id = value.body.preview_application_id;
     const tmp8 = null != prop && prop !== preview_application_id;
     if (tmp8) {
-      closure_131_1(closure_131_3[24])(prop);
+      closure_131_1(closure_131_3[25])(prop);
     }
     let tmp17 = null == preview_application_id;
     if (!tmp17) {
@@ -1164,7 +1174,7 @@ obj = function _updateProjectSettings() {
       tmp17 = tmp20;
     }
     if (!tmp17) {
-      const promise = closure_131_51(preview_application_id);
+      const promise = closure_131_53(preview_application_id);
       promise.catch(() => {
 
       });
@@ -1219,11 +1229,11 @@ obj = function _setConjureProjectServer() {
           obj = { value, done: true };
           return obj;
         } else {
-          preview_guild_id = closure_131_42.get(closure_0);
+          preview_guild_id = closure_131_44.get(closure_0);
           if (null != preview_guild_id) {
-            preview_guild_id.applied = closure_131_43(closure_0);
+            preview_guild_id.applied = closure_131_45(closure_0);
           }
-          closure_131_64(closure_0);
+          closure_131_66(closure_0);
           c5 = 3;
           return { value: "JSON", done: null };
         }
@@ -1352,7 +1362,7 @@ obj = function _deleteProject() {
             c4 = 0;
             closure_2 = closure_3;
             const obj8 = { type: "CONJURE_PROJECT_DELETE_FAIL", projectId };
-            const obj5 = closure_130_1(closure_130_3[10]);
+            const obj5 = closure_130_1(closure_130_3[11]);
             obj5.dispatch(obj8);
             throw closure_2;
           } else if (arg0 === 1) {
@@ -1365,16 +1375,17 @@ obj = function _deleteProject() {
           } else {
             c4 = 0;
             const obj11 = { type: "CONJURE_PROJECT_DELETE_SUCCESS", projectId };
-            obj = closure_130_1(closure_130_3[10]);
+            obj = closure_130_1(closure_130_3[11]);
             obj.dispatch(obj11);
+            closure_130_11(projectId);
             c6 = 3;
             return { value, done: true };
           }
-        } catch (tmp20) {
-          closure_3 = tmp20;
+        } catch (tmp23) {
+          closure_3 = tmp23;
           if (0 === c4) {
             c6 = 3;
-            throw tmp20;
+            throw tmp23;
           } else {
             c5 = 1;
           }
@@ -1440,10 +1451,10 @@ obj = function _makeConjureProjectPersonal() {
           return obj;
         } else {
           body = value.body;
-          closure_130_45(closure_0, body);
+          closure_130_47(closure_0, body);
           const tmp8 = null != prop && prop !== body.project.preview_application_id;
           if (tmp8) {
-            closure_130_1(closure_130_3[24])(prop);
+            closure_130_1(closure_130_3[25])(prop);
           }
           c4 = 3;
           return { value: "JSON", done: null };
@@ -1521,17 +1532,17 @@ function updateConjureBotPermissions() {
 }
 obj = function _updateConjureBotPermissions() {
   obj = _asyncToGenerator(async (arg0, arg1) => {
+    let c6;
     let c7;
     let c8;
-    let closure_1;
-    let closure_6;
     let obj4;
     let prop;
     let str4;
     let closure_0 = arg0;
+    let closure_1 = arg1;
     const deserialize3 = BigFlagUtilsAll.deserialize;
     integrationStatus = integrationStatus.getIntegrationStatus(closure_0);
-    const tmp25 = closure_0;
+    const tmp40 = closure_0;
     if (integrationStatus != null) {
       prop = integrationStatus.approved_bot_permissions;
     }
@@ -1540,32 +1551,37 @@ obj = function _updateConjureBotPermissions() {
       c2 = "0";
     }
     const deserialize3Result = deserialize3(c2);
-    const allow = tmp26.allow;
+    const allow = tmp41.allow;
     let c3 = allow;
     const deserialize = BigFlagUtilsAll.deserialize;
-    const tmp27Result = BigFlagUtilsAll;
+    const tmp42Result = BigFlagUtilsAll;
     if (allow == null) {
       c3 = "0";
     }
     const deserializeResult = deserialize(c3);
-    const deny = tmp26.deny;
+    const deny = tmp41.deny;
     let c4 = deny;
     const deserialize2 = BigFlagUtilsAll.deserialize;
-    const tmp27Result4 = BigFlagUtilsAll;
+    const tmp42Result4 = BigFlagUtilsAll;
     if (deny == null) {
       c4 = "0";
     }
     const deserialize2Result = deserialize2(c4);
     const HTTP = require("HTTPUtils").HTTP;
-    const request = { url: Endpoints.CONJURE_PROJECT(tmp25), body: obj4, rejectWithError: true };
+    const request = { url: Endpoints.CONJURE_PROJECT(tmp40), body: obj4, rejectWithError: true };
     const patch = HTTP.patch;
     obj4 = { approved_bot_permissions: str4.toString() };
     const remove = BigFlagUtilsAll.remove;
-    const tmp27Result5 = BigFlagUtilsAll;
-    const tmp27Result6 = BigFlagUtilsAll;
-    str4 = remove(tmp27Result6.add(deserialize3Result, deserializeResult), deserialize2Result);
+    const tmp42Result5 = BigFlagUtilsAll;
+    const tmp42Result6 = BigFlagUtilsAll;
+    str4 = remove(tmp42Result6.add(deserialize3Result, deserializeResult), deserialize2Result);
     await patch(request);
-    await closure_134_40(closure_0);
+    let closure_2 = closure_134_44.get(closure_0);
+    if (null != closure_2) {
+      closure_2.applied = closure_134_45(closure_0);
+    }
+    closure_134_12(closure_0, closure_1);
+    await closure_134_42(closure_0);
     return arg1.body;
   });
   return obj(...arguments);
@@ -1592,35 +1608,46 @@ function refreshConjureInstallState(id) {
 }
 let closure_4 = ["ws_ticket", "remix_preview"];
 let closure_5 = ["ws_ticket", "remix_preview", "remix_accepted"];
+({ clearConjureTurnedOffBotPermissions: unpackModuleId, recordConjureBotPermissionsChange: closure_12 } = ConjureTurnedOffBotPermissionsStore);
 const Endpoints = Constants.Endpoints;
 const ReadStateTypes = ReadStateConstants.ReadStateTypes;
 const logger = new logger_Logger.Logger("ConjureActionCreators");
-let tmp3 = new BackoffDefault(30000, 300000);
-let closure_24 = tmp3;
+let tmp4 = new BackoffDefault(30000, 300000);
+let closure_26 = tmp4;
 let set = new Set();
 const set1 = new Set();
 const set2 = new Set();
-let c29 = false;
-let c30 = null;
+let c31 = false;
+let c32 = null;
 obj = null;
 const map = new Map();
 const map1 = new Map();
 let result = size.fileFinishedImporting("modules/conjure/projects/ConjureActionCreators.tsx");
 
-export function applyPublishedPreview(projectId, arg1) {
+export function applyPublishedPreview(projectId, project) {
   let botPermissionsChanged;
   let flag2;
   let hasActivity;
   let integrationInstalled;
   let obj10;
-  let obj4;
+  let obj12;
   let obj6;
   let obj8;
-  let project;
-  ({ project, hasActivity, integrationInstalled, botPermissionsChanged } = arg1);
-  obj = DispatcherDefault;
-  obj.dispatch({ type: "CONJURE_PROJECT_UPDATE_SUCCESS", project });
-  let integrationStatus = ConjureProjectStore.getIntegrationStatus(projectId);
+  project = project.project;
+  ({ hasActivity, integrationInstalled, botPermissionsChanged } = project);
+  const project1 = ConjureProjectStore.getProject(projectId);
+  let tmp5 = project;
+  const dispatch = DispatcherDefault.dispatch;
+  DispatcherDefault;
+  obj = ConjureProjectStore;
+  if (null != project1) {
+    const obj3 = {};
+    const merged = Object.assign(project);
+    ({ name: obj2.name, flags: obj2.flags, collaborator_role_ids: obj2.collaborator_role_ids, install_scope: obj2.install_scope, guild_id: obj2.guild_id } = project1);
+    tmp5 = obj3;
+  }
+  dispatch({ type: "CONJURE_PROJECT_UPDATE_SUCCESS", project: tmp5 });
+  let integrationStatus = obj.getIntegrationStatus(projectId);
   if (integrationStatus == null) {
     integrationStatus = ConjureLastIntegrationStatusStore.getIntegrationStatus(projectId);
   }
@@ -1631,7 +1658,7 @@ export function applyPublishedPreview(projectId, arg1) {
   if (flag == null) {
     flag = false;
   }
-  const obj2 = { owner_authorization_revoked: flag, test_app_authorization_missing: flag2, preview_ready: true, has_activity: hasActivity, integration_installed: integrationInstalled, bot_permissions_changed: botPermissionsChanged };
+  const obj4 = { owner_authorization_revoked: flag, test_app_authorization_missing: flag2, preview_ready: true, has_activity: hasActivity, integration_installed: integrationInstalled, bot_permissions_changed: botPermissionsChanged };
   flag2 = undefined;
   if (integrationStatus != null) {
     flag2 = integrationStatus.test_app_authorization_missing;
@@ -1644,48 +1671,48 @@ export function applyPublishedPreview(projectId, arg1) {
     preview_app_channels = integrationStatus.preview_app_channels;
   }
   if (null != preview_app_channels) {
-    obj4 = { preview_app_channels: integrationStatus.preview_app_channels };
-    const obj3 = { preview_app_channels: integrationStatus.preview_app_channels };
+    obj6 = { preview_app_channels: integrationStatus.preview_app_channels };
+    const obj5 = { preview_app_channels: integrationStatus.preview_app_channels };
   } else {
-    obj4 = {};
+    obj6 = {};
   }
-  const merged = Object.assign(obj4);
+  const merged1 = Object.assign(obj6);
   let prop;
   if (integrationStatus != null) {
     prop = integrationStatus.approvable_bot_permissions;
   }
   if (null != prop) {
-    obj6 = { approvable_bot_permissions: integrationStatus.approvable_bot_permissions };
-    const obj5 = { approvable_bot_permissions: integrationStatus.approvable_bot_permissions };
+    obj8 = { approvable_bot_permissions: integrationStatus.approvable_bot_permissions };
+    const obj7 = { approvable_bot_permissions: integrationStatus.approvable_bot_permissions };
   } else {
-    obj6 = {};
+    obj8 = {};
   }
-  const merged1 = Object.assign(obj6);
+  const merged2 = Object.assign(obj8);
   let prop1;
   if (integrationStatus != null) {
     prop1 = integrationStatus.pending_bot_permissions;
   }
   if (null != prop1) {
-    obj8 = { pending_bot_permissions: integrationStatus.pending_bot_permissions };
-    const obj7 = { pending_bot_permissions: integrationStatus.pending_bot_permissions };
+    obj10 = { pending_bot_permissions: integrationStatus.pending_bot_permissions };
+    const obj9 = { pending_bot_permissions: integrationStatus.pending_bot_permissions };
   } else {
-    obj8 = {};
+    obj10 = {};
   }
-  const merged2 = Object.assign(obj8);
+  const merged3 = Object.assign(obj10);
   let prop2;
   if (integrationStatus != null) {
     prop2 = integrationStatus.approved_bot_permissions;
   }
   if (null != prop2) {
-    obj10 = { approved_bot_permissions: integrationStatus.approved_bot_permissions };
-    const obj9 = { approved_bot_permissions: integrationStatus.approved_bot_permissions };
+    obj12 = { approved_bot_permissions: integrationStatus.approved_bot_permissions };
+    const obj11 = { approved_bot_permissions: integrationStatus.approved_bot_permissions };
   } else {
-    obj10 = {};
+    obj12 = {};
   }
-  const merged3 = Object.assign(obj10);
-  const obj11 = { type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE", projectId, integrationStatus: obj2 };
-  const tmpResult = DispatcherDefault;
-  tmpResult.dispatch(obj11);
+  const merged4 = Object.assign(obj12);
+  const obj13 = { type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE", projectId, integrationStatus: obj4, staleBotPermissions: true };
+  const tmp2Result = DispatcherDefault;
+  tmp2Result.dispatch(obj13);
 }
 export { listMyProjects };
 export function listGuildProjects() {
@@ -1708,7 +1735,7 @@ export function isConjureProjectUnavailable(projectId) {
   return hasItem;
 }
 export function isConjureProjectReadDone(arg0) {
-  const hasItem = set.has(arg0) && c30 !== arg0;
+  const hasItem = set.has(arg0) && c32 !== arg0;
   return hasItem;
 }
 export function loadMissingConjureProjects(items) {
@@ -1723,7 +1750,7 @@ export function loadMissingConjureProjects(items) {
       hasItem = !set1.has(tmp3);
     }
     if (hasItem) {
-      hasItem = c30 !== tmp3;
+      hasItem = c32 !== tmp3;
     }
     if (hasItem) {
       hasItem = null == ConjureProjectStore.getProject(tmp3);
@@ -1736,7 +1763,7 @@ export function loadMissingConjureProjects(items) {
     }
     continue;
   }
-  const pending = c29 || closure_24.pending;
+  const pending = c31 || closure_26.pending;
   if (!pending) {
     drainMissingProjects();
   }
@@ -1845,7 +1872,7 @@ export function applyRemixPreview(id, remix_preview) {
     id = remix_preview.application.id;
     rememberProxyTicket(proxy_ticket, id, conjurePreviewSurface.CONJURE_UNKNOWN_CHANNEL, EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL);
   }
-  const obj4 = { type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE", projectId: id, integrationStatus: { preview_ready: true, has_activity: remix_preview.has_activity, preview_app_channels: remix_preview.preview_app_channels, integration_installed: false, bot_permissions_changed: false, owner_authorization_revoked: false } };
+  const obj4 = { type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE", projectId: id, integrationStatus: { preview_ready: true, has_activity: remix_preview.has_activity, preview_app_channels: remix_preview.preview_app_channels, integration_installed: false, bot_permissions_changed: false, owner_authorization_revoked: false }, staleBotPermissions: "color" };
   const tmpResult = DispatcherDefault;
   tmpResult.dispatch(obj4);
   const obj5 = { type: "CONJURE_PROJECT_PUBLISH_STATUS_UPDATE", projectId: id, publishState: "not_live", surface: str, previewAppChannels: remix_preview.preview_app_channels };

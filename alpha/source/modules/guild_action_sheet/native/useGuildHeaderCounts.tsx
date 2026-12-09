@@ -1,13 +1,13 @@
-// Module ID: 15352
-// Function ID: 15353
+// Module ID: 15378
+// Function ID: 15379
 // Name: useGuildHeaderCounts
-// Dependencies: [19, 5571, 15353, 12, 572, 504, 2]
+// Dependencies: [19, 5585, 15379, 12, 572, 504, 2]
 // Exports: useGuildHeaderCounts
 
-// Module 15352 (useGuildHeaderCounts)
+// Module 15378 (useGuildHeaderCounts)
 import react from "react" /* 19 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5571 */;
-import GuildHeaderCountsStore from "GuildHeaderCountsStore" /* 15353 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5585 */;
+import GuildHeaderCountsStore from "GuildHeaderCountsStore" /* 15379 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -18,7 +18,7 @@ const result = size.fileFinishedImporting("modules/guild_action_sheet/native/use
 export function useGuildHeaderCounts(id) {
   let items10;
   let obj6;
-  const f109312 = () => {
+  const f109613 = () => {
     let guildId;
     let type;
     let obj = GUILD_HEADER_ONLINE_COUNT(dependencyMap[3]);
@@ -28,8 +28,8 @@ export function useGuildHeaderCounts(id) {
       obj.dispatch(obj2);
     }, 3000);
   };
-  const f109313 = () => () => memo1.cancel();
-  const f109314 = () => {
+  const f109614 = () => () => memo1.cancel();
+  const f109615 = () => {
     if (stateFromStores2 > 0) {
       memo1(tmp);
     }
@@ -46,11 +46,11 @@ export function useGuildHeaderCounts(id) {
   });
   const GUILD_HEADER_MEMBER_COUNT = "GUILD_HEADER_MEMBER_COUNT";
   const items1 = ["GUILD_HEADER_MEMBER_COUNT", id];
-  const memo = react.useMemo(f109312, items1);
+  const memo = react.useMemo(f109613, items1);
   const items2 = [memo];
-  const effect = react.useEffect(f109313, items2);
+  const effect = react.useEffect(f109614, items2);
   const items3 = [memo, stateFromStores];
-  const effect1 = react.useEffect(f109314, items3);
+  const effect1 = react.useEffect(f109615, items3);
   let obj2 = require("get initialized");
   const items4 = [GuildHeaderCountsStore];
   _require = id;
@@ -67,11 +67,11 @@ export function useGuildHeaderCounts(id) {
   const GUILD_HEADER_ONLINE_COUNT = "GUILD_HEADER_ONLINE_COUNT";
   let closure_1 = id;
   const items6 = ["GUILD_HEADER_ONLINE_COUNT", id];
-  const memo1 = react.useMemo(f109312, items6);
+  const memo1 = react.useMemo(f109613, items6);
   const items7 = [memo1];
-  const effect2 = react.useEffect(f109313, items7);
+  const effect2 = react.useEffect(f109614, items7);
   const items8 = [memo1, stateFromStores2];
-  const effect3 = react.useEffect(f109314, items8);
+  const effect3 = react.useEffect(f109615, items8);
   const items9 = [GuildHeaderCountsStore];
   const obj4 = require("get initialized");
   const obj5 = { memberCount: stateFromStores1, onlineCount: obj4.useStateFromStores(items9, () => GuildHeaderCountsStore.getOnlineCount(closure_0)), activeChannelsCount: obj6.useStateFromStores(items10, () => GuildHeaderCountsStore.getActiveChannelsCount(id)) };

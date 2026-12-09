@@ -1,26 +1,26 @@
-// Module ID: 12009
-// Function ID: 12010
+// Module ID: 12044
+// Function ID: 12045
 // Name: formatPollMessageChatData
-// Dependencies: [5190, 6067, 5038, 5101, 6117, 1389, 11747, 1071, 1082, 5964, 5135, 5139, 1416, 9456, 5127, 5108, 12010, 1113, 8393, 12012, 1381, 12013, 12014, 2]
+// Dependencies: [5205, 6081, 5053, 5116, 6131, 1389, 11779, 1071, 1082, 5978, 5150, 5154, 1416, 9472, 5142, 5123, 12045, 1113, 8408, 12047, 1381, 12048, 12049, 2]
 // Exports: default, isPollMessageDirectlyInteractive
 
-// Module 12009 (formatPollMessageChatData)
+// Module 12044 (formatPollMessageChatData)
 import Constants2 from "Constants" /* 1082 */;
 import intl5 from "intl" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5108 */;
-import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5127 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5135 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 5139 */;
-import merged5 from "merged5" /* 5964 */;
-import useFormattedExpirationLabel from "useFormattedExpirationLabel" /* 9456 */;
-import PollsInteractionStore from "PollsInteractionStore" /* 11747 */;
-import PollLayoutTypes from "PollLayoutTypes" /* 12012 */;
-import AccessibilityStore from "AccessibilityStore" /* 5190 */;
-import EmojiStore from "EmojiStore" /* 6067 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import GuildMemberStore from "GuildMemberStore" /* 5101 */;
-import MessageStore from "MessageStore" /* 6117 */;
+import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5123 */;
+import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5142 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5150 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 5154 */;
+import merged5 from "merged5" /* 5978 */;
+import useFormattedExpirationLabel from "useFormattedExpirationLabel" /* 9472 */;
+import PollsInteractionStore from "PollsInteractionStore" /* 11779 */;
+import PollLayoutTypes from "PollLayoutTypes" /* 12047 */;
+import AccessibilityStore from "AccessibilityStore" /* 5205 */;
+import EmojiStore from "EmojiStore" /* 6081 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import GuildMemberStore from "GuildMemberStore" /* 5116 */;
+import MessageStore from "MessageStore" /* 6131 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

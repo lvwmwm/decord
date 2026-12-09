@@ -1,19 +1,19 @@
-// Module ID: 17607
-// Function ID: 17608
+// Module ID: 17629
+// Function ID: 17630
 // Name: UploadDebugLogsSetting
-// Dependencies: [5, 17, 1071, 21, 560, 1265, 1381, 10928, 5902, 1113, 5924, 11785, 2]
+// Dependencies: [5, 17, 1071, 21, 560, 1265, 1381, 10946, 5916, 1113, 5938, 11818, 2]
 
-// Module 17607 (UploadDebugLogsSetting)
+// Module 17629 (UploadDebugLogsSetting)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5924 */;
-import DebugUploadManager from "DebugUploadManager" /* 10928 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5938 */;
+import DebugUploadManager from "DebugUploadManager" /* 10946 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import module_560 from "module_560" /* 560 */;
-import SettingBuilders from "SettingBuilders" /* 11785 */;
+import SettingBuilders from "SettingBuilders" /* 11818 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, closure_2;

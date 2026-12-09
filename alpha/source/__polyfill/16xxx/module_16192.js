@@ -1,25 +1,37 @@
 // Module ID: 16192
 // Function ID: 16193
-// Dependencies: [16158, 16179, 16193, 16203, 16204]
+// Dependencies: [16193, 16196, 16178, 16200, 16201, 16197]
 
 // Module 16192
-import _mod16158 from "module_16158" /* 16158 */;
-import _mod16179 from "module_16179" /* 16179 */;
-import f2 from "f" /* 16193 */;
-import _mod16203 from "module_16203" /* 16203 */;
-import _mod16204 from "module_16204" /* 16204 */;
+import _mod16178 from "module_16178" /* 16178 */;
+import _mod16193 from "module_16193" /* 16193 */;
+import _mod16197 from "module_16197" /* 16197 */;
+import _mod16200 from "module_16200" /* 16200 */;
+import _mod16201 from "module_16201" /* 16201 */;
+import prop from "module_16196" /* 16196 */;
 
-function ownKeys(arg0) {
-  const obj = f2;
-  const fResult = obj.f(_mod16203(arg0));
-  const f = _mod16204.f;
-  let tmp2 = fResult;
-  if (f) {
-    tmp2 = closure_2(fResult, f(arg0));
-  }
-  return tmp2;
+let tmp2;
+let closure_2 = _mod16193("wks");
+const _Symbol = _mod16178.Symbol;
+if (prop) {
+  tmp2 = _Symbol.for || _mod16178.Symbol;
+  const tmp3 = _Symbol.for || _mod16178.Symbol;
+} else {
+  tmp2 = _Symbol && _mod16178.Symbol.withoutSetter || _mod16200;
 }
-let closure_2 = _mod16158([].concat);
-_mod16179("Reflect", "ownKeys") || ownKeys;
+let closure_3 = tmp2;
 
-export default _mod16179("Reflect", "ownKeys") || ownKeys;
+export default (arg0) => {
+  if (!_mod16201(closure_2, arg0)) {
+    if (_mod16197) {
+      let tmp6;
+      const tmpResult = _mod16201;
+      if (tmpResult(_mod16178.Symbol, arg0)) {
+        tmp6 = tmp(16178).Symbol[arg0];
+      }
+      closure_2[arg0] = tmp6;
+    }
+    tmp6 = closure_3(`Symbol.${arg0}`);
+  }
+  return closure_2[arg0];
+};

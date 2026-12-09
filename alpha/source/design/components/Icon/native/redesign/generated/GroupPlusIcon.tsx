@@ -1,14 +1,14 @@
-// Module ID: 10811
-// Function ID: 10812
+// Module ID: 10829
+// Function ID: 10830
 // Name: GroupPlusIcon
-// Dependencies: [19, 21, 575, 5906, 10812, 2]
+// Dependencies: [19, 21, 575, 5920, 10830, 2]
 // Exports: GroupPlusIcon
 
-// Module 10811 (GroupPlusIcon)
+// Module 10829 (GroupPlusIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5906 */;
-import AssetRegistry from "AssetRegistry" /* 10812 */;
+import BaseIconImage2 from "BaseIconImage" /* 5920 */;
+import AssetRegistry from "AssetRegistry" /* 10830 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

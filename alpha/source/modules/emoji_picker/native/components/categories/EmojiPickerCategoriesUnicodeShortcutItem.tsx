@@ -1,20 +1,20 @@
-// Module ID: 11108
-// Function ID: 11109
+// Module ID: 11127
+// Function ID: 11128
 // Name: EmojiPickerCategoriesUnicodeShortcutItem
-// Dependencies: [32, 19, 17, 1071, 21, 5189, 1658, 9885, 1711, 6812, 1113, 11093, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5204, 1659, 9901, 1712, 6826, 1113, 11112, 2]
 // Exports: default
 
-// Module 11108 (EmojiPickerCategoriesUnicodeShortcutItem)
+// Module 11127 (EmojiPickerCategoriesUnicodeShortcutItem)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import _mod1711 from "module_1711" /* 1711 */;
-import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 9885 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import _mod1712 from "module_1712" /* 1712 */;
+import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 9901 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
 
 let end, num, tmp, tmp2, tmp5;
@@ -55,7 +55,7 @@ export default function EmojiPickerCategoriesUnicodeShortcutItem(category) {
   const items = [closure_9, blockRef];
   let c0;
   [tmp7, tmp8] = items;
-  const tmp6 = _mod1658;
+  const tmp6 = _mod1659;
   class EmojiPickerCategoriesUnicodeShortcutItemTsx1 {
     constructor() {
       return closure_0.get();
@@ -71,7 +71,7 @@ export default function EmojiPickerCategoriesUnicodeShortcutItem(category) {
   items2[2] = categoryIndex;
   items2[3] = metroRequire;
   items2[4] = first;
-  items2[5] = _mod1711.scheduleOnRN;
+  items2[5] = _mod1712.scheduleOnRN;
   items2[6] = tmp3;
   c0 = undefined;
   let c1;
@@ -111,7 +111,7 @@ export default function EmojiPickerCategoriesUnicodeShortcutItem(category) {
   let tmp19 = null;
   const tmp17 = closure_8();
   if (first) {
-    const PressableOpacity = tmp4(6812).PressableOpacity;
+    const PressableOpacity = tmp4(6826).PressableOpacity;
     const intl = tmp4(1113).intl;
     const items5 = [, ];
     ({ itemInner: arr6[0], fadedItemOpacity: arr6[1] } = tmp17);

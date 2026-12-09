@@ -1,16 +1,16 @@
-// Module ID: 20024
-// Function ID: 20025
+// Module ID: 20085
+// Function ID: 20086
 // Name: useConsoleConnectingInfo
-// Dependencies: [5393, 5394, 14298, 563, 20025, 14573, 20026, 20027, 2]
+// Dependencies: [5407, 5408, 14322, 563, 20086, 14598, 20087, 20088, 2]
 // Exports: default
 
-// Module 20024 (useConsoleConnectingInfo)
-import useVoiceStateForRemoteSessionDefault from "useVoiceStateForRemoteSession" /* 14298 */;
-import getConsoleIconDefault from "getConsoleIcon" /* 14573 */;
-import useShouldDisplayCancelConsoleTransferDefault from "useShouldDisplayCancelConsoleTransfer" /* 20025 */;
-import getConsoleColorDefault from "getConsoleColor" /* 20027 */;
-import GameConsoleStore from "GameConsoleStore" /* 5393 */;
-import SessionsStore from "SessionsStore" /* 5394 */;
+// Module 20085 (useConsoleConnectingInfo)
+import useVoiceStateForRemoteSessionDefault from "useVoiceStateForRemoteSession" /* 14322 */;
+import getConsoleIconDefault from "getConsoleIcon" /* 14598 */;
+import useShouldDisplayCancelConsoleTransferDefault from "useShouldDisplayCancelConsoleTransfer" /* 20086 */;
+import getConsoleColorDefault from "getConsoleColor" /* 20088 */;
+import GameConsoleStore from "GameConsoleStore" /* 5407 */;
+import SessionsStore from "SessionsStore" /* 5408 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -70,6 +70,6 @@ export default function useConsoleConnectingInfo(arg0) {
   if (stateFromStores != null) {
     channelId2 = stateFromStores.channelId;
   }
-  tmp5Result = tmp5(20026);
+  tmp5Result = tmp5(20087);
   return obj3;
 };

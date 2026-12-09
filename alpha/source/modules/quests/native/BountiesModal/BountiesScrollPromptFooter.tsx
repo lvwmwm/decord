@@ -1,25 +1,25 @@
-// Module ID: 16968
-// Function ID: 16969
+// Module ID: 17006
+// Function ID: 17007
 // Name: BountiesScrollPromptFooter
-// Dependencies: [19, 17, 5190, 6055, 21, 5189, 575, 5737, 6642, 504, 1633, 1658, 5316, 16969, 16970, 8693, 2]
+// Dependencies: [19, 17, 5205, 6069, 21, 5204, 575, 5751, 6656, 504, 1634, 1659, 5330, 17007, 17008, 8709, 2]
 // Exports: default
 
-// Module 16968 (BountiesScrollPromptFooter)
+// Module 17006 (BountiesScrollPromptFooter)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import _modDef1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5737 */;
-import QuestConstants from "QuestConstants" /* 6055 */;
-import timingPresets from "timingPresets" /* 6642 */;
-import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8693 */;
-import BountiesModalTransitionsRefactorExperiment from "BountiesModalTransitionsRefactorExperiment" /* 16969 */;
-import useVisibilityTransition from "useVisibilityTransition" /* 16970 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
+import _modDef1659 from "module_1659" /* 1659 */;
+import timing_timing from "timing/timing" /* 5751 */;
+import QuestConstants from "QuestConstants" /* 6069 */;
+import timingPresets from "timingPresets" /* 6656 */;
+import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8709 */;
+import BountiesModalTransitionsRefactorExperiment from "BountiesModalTransitionsRefactorExperiment" /* 17007 */;
+import useVisibilityTransition from "useVisibilityTransition" /* 17008 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5190 */;
+import AccessibilityStore from "AccessibilityStore" /* 5205 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -70,12 +70,12 @@ function BountiesScrollPromptFooterContent(zIndex) {
   }, items2);
   const obj2 = { style: items3, pointerEvents: "none", children: items5 };
   items3 = [tmp.root, visibilityOpacityStyle, memo];
-  const View = _modDef1658.View;
+  const View = _modDef1659.View;
   const obj3 = { style: items4, children: closure_7(BountiesScrollGradientRive, { stateMachine: "State Machine 1", fit: "fill", alignment: "bottom-center", withReducedMotion: str }) };
   items4 = [tmp.gradient, opacityStyle];
-  const View2 = _modDef1658.View;
+  const View2 = _modDef1659.View;
   str = "play";
-  BountiesScrollGradientRive = zIndex(5316).BountiesScrollGradientRive;
+  BountiesScrollGradientRive = zIndex(5330).BountiesScrollGradientRive;
   const tmp8 = closure_8;
   if (stateFromStores) {
     str = "halt";
@@ -83,7 +83,7 @@ function BountiesScrollPromptFooterContent(zIndex) {
   items5 = [closure_7(View2, obj3), ];
   const obj4 = { style: items6, onLayout: onContentLayout, children };
   items6 = [tmp.content, memo1, opacityStyle];
-  items5[1] = closure_7(_modDef1658.View, obj4);
+  items5[1] = closure_7(_modDef1659.View, obj4);
   return tmp8(View, obj2);
 }
 const StyleSheet = react_native.StyleSheet;

@@ -1,10 +1,10 @@
-// Module ID: 20091
-// Function ID: 20092
+// Module ID: 20147
+// Function ID: 20148
 // Name: NativeAppStartup
-// Dependencies: [32, 5, 20092, 20094, 17, 20120, 2196, 5092, 2123, 6020, 20121, 1071, 9, 3, 20907, 1381, 9708, 20908, 10, 20910, 20911, 10937, 504, 1265, 1246, 20912, 2127, 20913, 16398, 572, 20914, 9691, 1244, 20915, 20916, 13315, 510, 1258, 16047, 5084, 8985, 9905, 2197, 1153, 20917, 2124, 8915, 20919, 16244, 9766, 20937, 20938, 20939, 8983, 9704, 9692, 5367, 1193, 5190, 16260, 19808, 19809, 1098, 16044, 6019, 16267, 16281, 9024, 20940, 6970, 6021, 9692, 2]
+// Dependencies: [32, 5, 20148, 20150, 17, 20176, 2197, 5107, 2124, 6034, 20177, 1071, 9, 3, 20968, 1381, 9724, 20969, 10, 20971, 20972, 10955, 504, 1265, 1246, 20973, 2128, 20974, 16425, 572, 20975, 9707, 1244, 20976, 20977, 13339, 510, 1258, 16074, 5099, 9001, 9921, 2198, 1153, 20978, 2125, 8931, 20980, 16271, 9782, 20997, 20998, 20999, 8999, 9720, 9708, 5381, 1193, 5205, 16287, 19870, 19871, 1098, 16071, 6033, 16294, 16308, 9040, 21000, 6984, 6035, 9708, 2]
 // Exports: init, initHeadlessTask
 
-// Module 20091 (NativeAppStartup)
+// Module 20147 (NativeAppStartup)
 import LoggerDefault from "Logger" /* 3 */;
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
@@ -13,23 +13,23 @@ import TokenManagerAll from "TokenManager" /* 1098 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import IntlLoaderStore from "IntlLoaderStore" /* 2196 */;
-import DatabaseManagerDefault from "DatabaseManager" /* 5084 */;
-import timeRequireDefault from "timeRequire" /* 9708 */;
-import Future from "Future" /* 9905 */;
-import react_nativeDefault from "react-native" /* 16047 */;
-import DeepLinkEventMapping from "DeepLinkEventMapping" /* 20910 */;
-import DeepLinkProcessorDefault from "DeepLinkProcessor" /* 20911 */;
+import IntlLoaderStore from "IntlLoaderStore" /* 2197 */;
+import DatabaseManagerDefault from "DatabaseManager" /* 5099 */;
+import timeRequireDefault from "timeRequire" /* 9724 */;
+import Future from "Future" /* 9921 */;
+import react_nativeDefault from "react-native" /* 16074 */;
+import DeepLinkEventMapping from "DeepLinkEventMapping" /* 20971 */;
+import DeepLinkProcessorDefault from "DeepLinkProcessor" /* 20972 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import module_20092 from "module_20092" /* 20092 */;
-import superagentPatch from "superagentPatch" /* 20094 */;
+import module_20148 from "module_20148" /* 20148 */;
+import superagentPatch from "superagentPatch" /* 20150 */;
 import react_native from "react-native" /* 17 */;
-import logThirdPartyImportsDone from "logThirdPartyImportsDone" /* 20120 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
-import AppStateStore from "AppStateStore" /* 2123 */;
-import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6020 */;
-import ManagerRegistry from "ManagerRegistry" /* 20121 */;
+import logThirdPartyImportsDone from "logThirdPartyImportsDone" /* 20176 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
+import AppStateStore from "AppStateStore" /* 2124 */;
+import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6034 */;
+import ManagerRegistry from "ManagerRegistry" /* 20177 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -156,7 +156,7 @@ let obj = function _getInitialURLs() {
 function sharedInit() {
   let _true;
   let closure_1;
-  const f137577 = () => closure_1_0(closure_1_3[33]);
+  const f137999 = () => closure_1_0(closure_1_3[33]);
   function handleLocalNotification(getData) {
     const tmp = c0;
     if (tmp) {
@@ -284,7 +284,7 @@ function sharedInit() {
     closure_20.log("Push notification received, the app state is " + state);
     const tmp3 = c0;
     if (tmp3) {
-      timeRequireDefault("receiveNotification", f137577).default(arg0, false, state === constants.ACTIVE);
+      timeRequireDefault("receiveNotification", f137999).default(arg0, false, state === constants.ACTIVE);
       const tmp7 = importDefault;
       if (state !== constants.ACTIVE) {
         tmp7(9).extraProperties.tapped_notification = true;
@@ -301,7 +301,7 @@ function sharedInit() {
       const item = closure_1.forEach((item) => {
         const tmp = _true;
         if (tmp) {
-          closure_1(handleLocalNotification[16])("receiveNotification", f137577).default(item, false, false);
+          closure_1(handleLocalNotification[16])("receiveNotification", f137999).default(item, false, false);
           closure_1(handleLocalNotification[12]).extraProperties.tapped_notification = true;
         } else {
           closure_1_1.push(item);
@@ -534,7 +534,7 @@ obj = function _initializeIntl() {
               tmp = undefined;
               c3 = 1;
               c4 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === c3) {
             if (arg0 === 1) {

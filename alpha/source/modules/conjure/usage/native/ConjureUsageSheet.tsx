@@ -1,19 +1,19 @@
-// Module ID: 19291
-// Function ID: 19292
+// Module ID: 19343
+// Function ID: 19344
 // Name: ConjureUsageSheet
-// Dependencies: [19, 17, 7753, 21, 5189, 575, 5711, 7807, 504, 7655, 7598, 1113, 4340, 5710, 2]
+// Dependencies: [19, 17, 7767, 21, 5204, 575, 5725, 7822, 504, 7669, 7612, 1113, 4345, 5724, 2]
 // Exports: default
 
-// Module 19291 (ConjureUsageSheet)
+// Module 19343 (ConjureUsageSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef4340 from "module_4340" /* 4340 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import ConjureUsageTypes from "ConjureUsageTypes" /* 7807 */;
+import _modDef4345 from "module_4345" /* 4345 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import ConjureUsageTypes from "ConjureUsageTypes" /* 7822 */;
 import react from "react" /* 19 */;
-import ConjureChatStore from "ConjureChatStore" /* 7753 */;
+import ConjureChatStore from "ConjureChatStore" /* 7767 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -80,62 +80,62 @@ export default function ConjureUsageSheet(projectId) {
   if (null == stateFromStores) {
     return null;
   } else {
-    const sumTokenUsage = projectId(7807).sumTokenUsage;
-    projectId(7807);
-    const tmp2Result8 = projectId(7807);
+    const sumTokenUsage = projectId(7822).sumTokenUsage;
+    projectId(7822);
+    const tmp2Result8 = projectId(7822);
     const sumTokenUsageResult = tmp2Result8.sumTokenUsage(stateFromStores.orchestrator, stateFromStores.codegen);
-    const tmp2Result9 = projectId(7807);
+    const tmp2Result9 = projectId(7822);
     const obj2 = { header: closure_5(BottomSheetTitleHeader, obj3), children: closure_5(View, obj4) };
     const sumTokenUsageResult1 = sumTokenUsage(sumTokenUsageResult, tmp2Result9.usageOrEmpty(stateFromStores.compaction));
-    const ActionSheet = tmp2(7655).ActionSheet;
-    obj3 = { title: intl.string(_modDef4340.p5EGzq) };
-    BottomSheetTitleHeader = tmp2(7598).BottomSheetTitleHeader;
+    const ActionSheet = tmp2(7669).ActionSheet;
+    obj3 = { title: intl.string(_modDef4345.p5EGzq) };
+    BottomSheetTitleHeader = tmp2(7612).BottomSheetTitleHeader;
     intl = tmp2(1113).intl;
     obj4 = { children: closure_6(Stack, obj5) };
     obj5 = { direction: "vertical", spacing: nativeDefault.space.PX_12, children: items2 };
-    Stack = tmp2(5710).Stack;
+    Stack = tmp2(5724).Stack;
     const obj6 = { variant: "body-md/semibold", color: "text-default", children: formatToPlainString(gMuw5d, obj7) };
-    const Text = tmp2(5711).Text;
+    const Text = tmp2(5725).Text;
     const intl2 = tmp2(1113).intl;
     formatToPlainString = intl2.formatToPlainString;
     obj7 = { runes: runesFromUsdResult.toLocaleString() };
-    gMuw5d = _modDef4340.gMuw5d;
-    const tmp2Result10 = projectId(7807);
+    gMuw5d = _modDef4345.gMuw5d;
+    const tmp2Result10 = projectId(7822);
     runesFromUsdResult = tmp2Result10.runesFromUsd(stateFromStores.cost_usd);
     items2 = [closure_5(Text, obj6), , ];
     const obj8 = { direction: "vertical", spacing: nativeDefault.space.PX_4, children: items3 };
-    const Stack2 = tmp2(5710).Stack;
-    const obj9 = { label: intl3.string(_modDef4340.xtxP0e), usage: stateFromStores.orchestrator };
+    const Stack2 = tmp2(5724).Stack;
+    const obj9 = { label: intl3.string(_modDef4345.xtxP0e), usage: stateFromStores.orchestrator };
     intl3 = tmp2(1113).intl;
     items3 = [closure_5(RoleRow, obj9), , , , ];
-    const obj10 = { label: intl4.string(_modDef4340["9Sj3SX"]), usage: stateFromStores.codegen };
+    const obj10 = { label: intl4.string(_modDef4345["9Sj3SX"]), usage: stateFromStores.codegen };
     intl4 = tmp2(1113).intl;
     items3[1] = closure_5(RoleRow, obj10);
-    const obj11 = { label: intl5.string(_modDef4340.ANCEo3), usage: tmp2Result11.usageOrEmpty(stateFromStores.compaction) };
+    const obj11 = { label: intl5.string(_modDef4345.ANCEo3), usage: tmp2Result11.usageOrEmpty(stateFromStores.compaction) };
     intl5 = tmp2(1113).intl;
-    tmp2Result11 = projectId(7807);
+    tmp2Result11 = projectId(7822);
     items3[2] = closure_5(RoleRow, obj11);
-    const obj12 = { label: intl6.string(_modDef4340.ugL6D4), usage: tmp2Result12.usageOrEmpty(stateFromStores.classifier) };
+    const obj12 = { label: intl6.string(_modDef4345.ugL6D4), usage: tmp2Result12.usageOrEmpty(stateFromStores.classifier) };
     intl6 = tmp2(1113).intl;
-    tmp2Result12 = projectId(7807);
+    tmp2Result12 = projectId(7822);
     items3[3] = closure_5(RoleRow, obj12);
-    const obj13 = { label: intl7.string(_modDef4340.DHr5On), usage: tmp2Result13.usageOrEmpty(stateFromStores.image) };
+    const obj13 = { label: intl7.string(_modDef4345.DHr5On), usage: tmp2Result13.usageOrEmpty(stateFromStores.image) };
     intl7 = tmp2(1113).intl;
-    tmp2Result13 = projectId(7807);
+    tmp2Result13 = projectId(7822);
     items3[4] = closure_5(RoleRow, obj13);
     items2[1] = closure_6(Stack2, obj8);
     const obj14 = { style: tmp.row, children: items4 };
     const obj15 = { style: tmp.label, children: closure_5(Text2, obj16) };
-    obj16 = { variant: "body-sm/normal", color: "text-muted", children: intl8.string(_modDef4340["8OUg09"]) };
-    Text2 = tmp2(5711).Text;
+    obj16 = { variant: "body-sm/normal", color: "text-muted", children: intl8.string(_modDef4345["8OUg09"]) };
+    Text2 = tmp2(5725).Text;
     intl8 = tmp2(1113).intl;
     items4 = [closure_5(View, obj15), ];
     const _Math = Math;
     const obj17 = { variant: "body-sm/medium", color: "text-default", children: "" + round(100 * tmp2Result14.cacheHitRate(sumTokenUsageResult1)) + "%" };
-    const Text3 = tmp2(5711).Text;
+    const Text3 = tmp2(5725).Text;
     round = Math.round;
     const _HermesInternal = HermesInternal;
-    tmp2Result14 = projectId(7807);
+    tmp2Result14 = projectId(7822);
     items4[1] = closure_5(Text3, obj17);
     items2[2] = closure_6(View, obj14);
     return closure_5(ActionSheet, obj2);

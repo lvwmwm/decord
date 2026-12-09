@@ -1,20 +1,20 @@
-// Module ID: 15250
-// Function ID: 15251
+// Module ID: 15275
+// Function ID: 15276
 // Name: ActivateDeviceSuccess
-// Dependencies: [19, 17, 21, 5189, 1113, 5826, 5907, 1416, 15249, 5711, 5725, 2]
+// Dependencies: [19, 17, 21, 5204, 1113, 5840, 5921, 1416, 15274, 5725, 5739, 2]
 // Exports: ActivateDeviceSuccess
 
-// Module 15250 (ActivateDeviceSuccess)
+// Module 15275 (ActivateDeviceSuccess)
 import react_native from "react-native" /* 17 */;
 import intl5 from "intl" /* 1113 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import scopes2 from "scopes" /* 5826 */;
-import FastImageDefault from "FastImage" /* 5907 */;
-import ActivateDeviceSharedStylesDefault from "ActivateDeviceSharedStyles" /* 15249 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import scopes2 from "scopes" /* 5840 */;
+import FastImageDefault from "FastImage" /* 5921 */;
+import ActivateDeviceSharedStylesDefault from "ActivateDeviceSharedStyles" /* 15274 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -68,14 +68,14 @@ export function ActivateDeviceSuccess(onComplete) {
   const tmp15 = View;
   if (null != stringResult) {
     const obj5 = { variant: "body-md/medium", color: "text-default", style: ActivateDeviceSharedStylesDefault.centerText, children: stringResult };
-    const Text2 = tmp19(5711).Text;
+    const Text2 = tmp19(5725).Text;
     tmp18Result = tmp18(Text2, obj5);
   }
   const obj6 = { children: items };
   items1[1] = tmp18Result;
   items[1] = hasOwnProperty(tmp15, obj3);
   const obj7 = { size: "lg", text: intl4.string(intl5.t.cpT0Cq), onPress: onComplete, grow: true };
-  const Button = tmp19(5725).Button;
+  const Button = tmp19(5739).Button;
   intl4 = tmp19(1113).intl;
   items[2] = React3(Button, obj7);
   return hasOwnProperty(tmp8, obj6);

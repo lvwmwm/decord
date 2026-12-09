@@ -1,19 +1,19 @@
-// Module ID: 12901
-// Function ID: 12902
+// Module ID: 12926
+// Function ID: 12927
 // Name: CustomTypingIndicatorAnimatedEmoji
-// Dependencies: [32, 19, 2123, 1071, 21, 5189, 5203, 12902, 1658, 504, 1402, 5737, 7579, 1416, 2]
+// Dependencies: [32, 19, 2124, 1071, 21, 5204, 5218, 12927, 1659, 504, 1402, 5751, 7593, 1416, 2]
 // Exports: default
 
-// Module 12901 (CustomTypingIndicatorAnimatedEmoji)
+// Module 12926 (CustomTypingIndicatorAnimatedEmoji)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import user from "user" /* 1402 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5737 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import timing_timing from "timing/timing" /* 5751 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AppStateStore from "AppStateStore" /* 2123 */;
-import createStyles from "createStyles" /* 5189 */;
+import AppStateStore from "AppStateStore" /* 2124 */;
+import createStyles from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
 
 let set, set2, set3;
@@ -102,12 +102,12 @@ export default function CustomTypingIndicatorAnimatedEmoji(emojiCount) {
           const result4 = duration * (emojiCount - 1);
           if (user.TypingIndicatorAnimation.PULSE === animation) {
             set2 = tmp.set;
-            const withDelay2 = _mod1658.withDelay;
-            _mod1658;
-            const withRepeat2 = _mod1658.withRepeat;
-            _mod1658;
-            const withSequence = _mod1658.withSequence;
-            _mod1658;
+            const withDelay2 = _mod1659.withDelay;
+            _mod1659;
+            const withRepeat2 = _mod1659.withRepeat;
+            _mod1659;
+            const withSequence = _mod1659.withSequence;
+            _mod1659;
             let obj2 = { duration };
             const tmp9Result17 = timing_timing;
             let obj3 = { duration };
@@ -119,25 +119,25 @@ export default function CustomTypingIndicatorAnimatedEmoji(emojiCount) {
             set2(withDelay2(result3, withRepeat2(withSequence(withTimingResult, withTimingResult1, tmp9Result19.withTiming(1, obj4)), -1)));
           } else if (user.TypingIndicatorAnimation.RING === animation) {
             set = tmp3.set;
-            const withDelay = _mod1658.withDelay;
-            _mod1658;
-            const withRepeat = _mod1658.withRepeat;
-            _mod1658;
+            const withDelay = _mod1659.withDelay;
+            _mod1659;
+            const withRepeat = _mod1659.withRepeat;
+            _mod1659;
             const _Math = Math;
             num = 2;
-            let obj = { duration: 1600, easing: _mod1658.Easing.linear };
+            let obj = { duration: 1600, easing: _mod1659.Easing.linear };
             const withTiming = timing_timing.withTiming;
             const result5 = 2 * Math.PI;
             timing_timing;
             const result6 = set(withDelay(result3, withRepeat(withTiming(result5, obj), -1)));
           } else if (user.TypingIndicatorAnimation.WAVE === animation) {
             set3 = tmp5.set;
-            const withDelay3 = _mod1658.withDelay;
-            _mod1658;
-            const withRepeat3 = _mod1658.withRepeat;
-            _mod1658;
-            const withSequence2 = _mod1658.withSequence;
-            _mod1658;
+            const withDelay3 = _mod1659.withDelay;
+            _mod1659;
+            const withRepeat3 = _mod1659.withRepeat;
+            _mod1659;
+            const withSequence2 = _mod1659.withSequence;
+            _mod1659;
             const obj5 = { duration };
             const tmp9Result26 = timing_timing;
             const obj6 = { duration };

@@ -1,33 +1,29 @@
-// Module ID: 13266
-// Function ID: 13267
+// Module ID: 13291
+// Function ID: 13292
 // Name: SmartSearchActionCreators
-// Dependencies: [5, 5131, 13226, 13223, 13224, 1071, 13225, 13247, 13267, 13227, 13250, 572, 1287, 6119, 2]
+// Dependencies: [5, 5146, 13251, 13248, 13249, 1071, 13250, 13272, 13292, 13252, 13275, 572, 1287, 6133, 2]
 // Exports: fetchAnswer, setResultFeedback
 
-// Module 13266 (SmartSearchActionCreators)
+// Module 13291 (SmartSearchActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import SmartSearchConstants from "SmartSearchConstants" /* 13224 */;
-import SmartSearchResultsStoreDefault from "SmartSearchResultsStore" /* 13226 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13250 */;
+import SmartSearchConstants from "SmartSearchConstants" /* 13249 */;
+import SmartSearchResultsStoreDefault from "SmartSearchResultsStore" /* 13251 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13275 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import RelationshipStore from "RelationshipStore" /* 5131 */;
-import SuggestedSearchStore from "SuggestedSearchStore" /* 13223 */;
+import RelationshipStore from "RelationshipStore" /* 5146 */;
+import SuggestedSearchStore from "SuggestedSearchStore" /* 13248 */;
 import size from "module_2" /* 2 */;
+
+let c5, c6;
 
 let obj = function _fetchAnswer() {
   obj = _asyncToGenerator(async (arg0, value) => {
     let c0;
     let c1;
     let c2;
-    let closure_1;
-    let closure_9;
-    let contextualProperties;
-    let guildId;
     let message_citations;
     let obj10;
-    let requestKey;
-    let smartSearchQuery;
     let str;
     function hydrateAndFilterCitations(message_citations) {
       let blockedOrIgnoredForMessage;
@@ -57,104 +53,177 @@ let obj = function _fetchAnswer() {
       }
     }
     let closure_0 = arg0;
-    if (1 === tmp4) {
+    if (c6 === 2) {
+      c6 = 3;
+      const str2 = "Generator functions may not be called on executing generators";
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp3 === 3) {
       if (arg0 === 1) {
-        let c6 = 3;
         throw value;
       } else if (arg0 === 2) {
-        c6 = 3;
-        const obj8 = { value, done: true };
-        return obj8;
+        const obj3 = { value, done: true };
+        return obj3;
       } else {
-        const obj17 = closure_130_0(closure_130_2[6]);
-        smartSearchQuery = obj17.getSmartSearchQuery(c0, c1);
-        if (null != smartSearchQuery) {
-          const obj18 = closure_130_0(closure_130_2[7]);
-          if (obj18.isNlpSearchEnabled(smartSearchQuery.guildId, "fetch_answer")) {
-            const queryText = smartSearchQuery.queryText;
-            guildId = smartSearchQuery.guildId;
-            const channelIds = smartSearchQuery.channelIds;
-            requestKey = smartSearchQuery.requestKey;
-            if (0 !== queryText.length) {
-              if (!closure_130_6.hasSuggestions(smartSearchQuery)) {
-                const obj5 = closure_130_0(closure_130_2[8]);
-                const initialSuggestedSearches = obj5.fetchInitialSuggestedSearches(smartSearchQuery, c2);
-              }
-              const status2 = closure_130_5.getStatus(guildId, requestKey);
-              const _performance2 = performance;
-              closure_9 = performance.now();
-              const obj6 = closure_130_1(closure_130_2[10]);
-              contextualProperties = obj6.getContextualProperties(smartSearchQuery, c2);
-              const obj9 = { type: "SMART_SEARCH_FETCH_START", smartSearchQuery };
-              const obj7 = closure_130_1(closure_130_2[11]);
-              obj7.dispatch(obj9);
-              let c4 = 1;
-              const HTTP = closure_130_0(closure_130_2[12]).HTTP;
-              const request = { url: closure_130_8.SMART_SEARCH(guildId), body: obj10, oldFormErrors: true, rejectWithError: true, failImmediatelyWhenRateLimited: true, timeout: closure_130_7 };
-              const post = HTTP.post;
-              obj10 = { query_text: queryText, channel_ids: channelIds };
-              let c5 = 3;
-              c6 = 1;
-              const obj11 = { value: post(request), done: false };
-              return obj11;
-            }
+        return { value: "JSON", done: null };
+      }
+    } else {
+      let c4;
+      let smartSearchQuery;
+      try {
+        let queryText;
+        let guildId;
+        let channelIds;
+        let requestKey;
+        let closure_9;
+        let contextualProperties;
+        let closure_11;
+        let citations;
+        let smartSearchStatus;
+        let status;
+        let ERROR;
+        let status3;
+        c6 = 2;
+        const tmp4 = c5;
+        if (0 === c5) {
+          if (arg0 === 1) {
+            c6 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c6 = 3;
+            const obj4 = { value, done: true };
+            return obj4;
+          } else {
+            let closure_2 = tmp;
+            let closure_1 = tmp4;
+            c0 = undefined;
+            c1 = undefined;
+            c2 = undefined;
+            ({ searchContext: c0, searchQueryString: c1, SearchSessionAnalyticsManager: c2 } = closure_0);
+            smartSearchQuery = undefined;
+            queryText = undefined;
+            guildId = undefined;
+            channelIds = undefined;
+            requestKey = undefined;
+            let status2;
+            closure_9 = undefined;
+            contextualProperties = undefined;
+            closure_11 = undefined;
+            citations = undefined;
+            smartSearchStatus = undefined;
+            status = undefined;
+            ERROR = undefined;
+            status3 = undefined;
+            c5 = 1;
+            c6 = 1;
+            return { value: "formatToPlainString", done: null };
           }
+        } else {
+          if (1 === tmp4) {
+            if (arg0 === 1) {
+              c6 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c6 = 3;
+              const obj8 = { value, done: true };
+              return obj8;
+            } else {
+              const obj17 = closure_130_0(closure_130_2[6]);
+              smartSearchQuery = obj17.getSmartSearchQuery(c0, c1);
+              if (null != smartSearchQuery) {
+                const obj18 = closure_130_0(closure_130_2[7]);
+                if (obj18.isNlpSearchEnabled(smartSearchQuery.guildId, "fetch_answer")) {
+                  queryText = smartSearchQuery.queryText;
+                  guildId = smartSearchQuery.guildId;
+                  channelIds = smartSearchQuery.channelIds;
+                  requestKey = smartSearchQuery.requestKey;
+                  if (0 !== queryText.length) {
+                    if (!closure_130_6.hasSuggestions(smartSearchQuery)) {
+                      const obj5 = closure_130_0(closure_130_2[8]);
+                      const initialSuggestedSearches = obj5.fetchInitialSuggestedSearches(smartSearchQuery, c2);
+                    }
+                    status2 = closure_130_5.getStatus(guildId, requestKey);
+                    const _performance2 = performance;
+                    closure_9 = performance.now();
+                    const obj6 = closure_130_1(closure_130_2[10]);
+                    contextualProperties = obj6.getContextualProperties(smartSearchQuery, c2);
+                    const obj9 = { type: "SMART_SEARCH_FETCH_START", smartSearchQuery };
+                    const obj7 = closure_130_1(closure_130_2[11]);
+                    obj7.dispatch(obj9);
+                    c4 = 1;
+                    const HTTP = closure_130_0(closure_130_2[12]).HTTP;
+                    const request = { url: closure_130_8.SMART_SEARCH(guildId), body: obj10, oldFormErrors: true, rejectWithError: true, failImmediatelyWhenRateLimited: true, timeout: closure_130_7 };
+                    const post = HTTP.post;
+                    obj10 = { query_text: queryText, channel_ids: channelIds };
+                    c5 = 3;
+                    c6 = 1;
+                    const obj11 = { value: post(request), done: false };
+                    return obj11;
+                  }
+                }
+              }
+            }
+          } else if (2 === tmp4) {
+            c4 = 0;
+            status = undefined;
+            if (smartSearchQuery != null) {
+              status = smartSearchQuery.status;
+            }
+            if (404 === status) {
+              ERROR = closure_130_0(closure_130_2[9]).SmartSearchStatus.EMPTY;
+            } else {
+              ERROR = closure_130_0(closure_130_2[9]).SmartSearchStatus.ERROR;
+            }
+            status3 = closure_130_5.getStatus(guildId, requestKey);
+            const tmp23 = status3 !== closure_130_0(closure_130_2[9]).SmartSearchStatus.LOADED && status3 !== closure_130_0(closure_130_2[9]).SmartSearchStatus.EMPTY && status3 !== closure_130_0(closure_130_2[9]).SmartSearchStatus.NOT_QUALIFIED;
+            if (tmp23) {
+              let obj2 = closure_130_1(closure_130_2[11]);
+              const obj12 = { type: "SMART_SEARCH_FETCH_FAILURE", smartSearchQuery, status: ERROR };
+              obj2.dispatch(obj12);
+            }
+            const obj13 = { smartSearchQuery, requestId: null, durationMs: performance.now() - closure_9, responseStatus: str, smartSearchStatus: ERROR, answerText: "", citations: [], contextualProperties };
+            const _performance = performance;
+            const trackSmartSearchAnswerReturned = closure_130_1(closure_130_2[10]).trackSmartSearchAnswerReturned;
+            str = "error";
+            if (404 === status) {
+              str = "no_results";
+            }
+            const result = trackSmartSearchAnswerReturned(obj13);
+          } else if (arg0 === 1) {
+            c6 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 0;
+            c6 = 3;
+            obj = { value, done: true };
+            return obj;
+          } else {
+            closure_11 = value;
+            citations = hydrateAndFilterCitations(closure_11.body.message_citations);
+            smartSearchStatus = resolveSearchStatus(closure_11.body.search_status, citations.length);
+            const obj14 = { type: "SMART_SEARCH_FETCH_SUCCESS", smartSearchQuery, smartSearchStatus, answerText: closure_11.body.answer_text, citations, messages: message_citations.map((message) => message.message) };
+            message_citations = closure_11.body.message_citations;
+            const dispatch = closure_130_1(closure_130_2[11]).dispatch;
+            const tmp111 = closure_130_1(closure_130_2[11]);
+            dispatch(obj14);
+            const obj15 = { smartSearchQuery, requestId: closure_11.body.request_id, durationMs: performance.now() - closure_9, responseStatus: closure_11.body.search_status, smartSearchStatus, answerText: closure_11.body.answer_text, citations, contextualProperties };
+            const _performance3 = performance;
+            const trackSmartSearchAnswerReturned2 = closure_130_1(closure_130_2[10]).trackSmartSearchAnswerReturned;
+            const result1 = trackSmartSearchAnswerReturned2(obj15);
+            c4 = 0;
+          }
+          c6 = 3;
+          return { value: "JSON", done: null };
+        }
+      } catch (tmp96) {
+        smartSearchQuery = tmp96;
+        if (0 === c4) {
+          c6 = 3;
+          throw tmp96;
+        } else {
+          c5 = 2;
         }
       }
-    } else if (2 === tmp4) {
-      let ERROR;
-      c4 = 0;
-      let status;
-      if (smartSearchQuery != null) {
-        status = smartSearchQuery.status;
-      }
-      if (404 === status) {
-        ERROR = closure_130_0(closure_130_2[9]).SmartSearchStatus.EMPTY;
-      } else {
-        ERROR = closure_130_0(closure_130_2[9]).SmartSearchStatus.ERROR;
-      }
-      const status3 = closure_130_5.getStatus(guildId, requestKey);
-      const tmp23 = status3 !== closure_130_0(closure_130_2[9]).SmartSearchStatus.LOADED && status3 !== closure_130_0(closure_130_2[9]).SmartSearchStatus.EMPTY && status3 !== closure_130_0(closure_130_2[9]).SmartSearchStatus.NOT_QUALIFIED;
-      if (tmp23) {
-        let obj2 = closure_130_1(closure_130_2[11]);
-        const obj12 = { type: "SMART_SEARCH_FETCH_FAILURE", smartSearchQuery, status: ERROR };
-        obj2.dispatch(obj12);
-      }
-      const obj13 = { smartSearchQuery, requestId: null, durationMs: performance.now() - closure_9, responseStatus: str, smartSearchStatus: ERROR, answerText: "", citations: [], contextualProperties };
-      const _performance = performance;
-      const trackSmartSearchAnswerReturned = closure_130_1(closure_130_2[10]).trackSmartSearchAnswerReturned;
-      str = "error";
-      if (404 === status) {
-        str = "no_results";
-      }
-      const result = trackSmartSearchAnswerReturned(obj13);
-    } else if (arg0 === 1) {
-      c6 = 3;
-      throw value;
-    } else if (arg0 === 2) {
-      c4 = 0;
-      c6 = 3;
-      obj = { value, done: true };
-      return obj;
-    } else {
-      let closure_11 = value;
-      const citations = hydrateAndFilterCitations(closure_11.body.message_citations);
-      const smartSearchStatus = resolveSearchStatus(closure_11.body.search_status, citations.length);
-      const obj14 = { type: "SMART_SEARCH_FETCH_SUCCESS", smartSearchQuery, smartSearchStatus, answerText: closure_11.body.answer_text, citations, messages: message_citations.map((message) => message.message) };
-      message_citations = closure_11.body.message_citations;
-      const dispatch = closure_130_1(closure_130_2[11]).dispatch;
-      const tmp111 = closure_130_1(closure_130_2[11]);
-      dispatch(obj14);
-      const obj15 = { smartSearchQuery, requestId: closure_11.body.request_id, durationMs: performance.now() - closure_9, responseStatus: closure_11.body.search_status, smartSearchStatus, answerText: closure_11.body.answer_text, citations, contextualProperties };
-      const _performance3 = performance;
-      const trackSmartSearchAnswerReturned2 = closure_130_1(closure_130_2[10]).trackSmartSearchAnswerReturned;
-      const result1 = trackSmartSearchAnswerReturned2(obj15);
-      c4 = 0;
     }
-    await "JSON";
-    let closure_2 = tmp;
-    ({ searchContext: c0, searchQueryString: c1, SearchSessionAnalyticsManager: c2 } = closure_0);
-    return "formatToPlainString";
   });
   return obj(...arguments);
 };

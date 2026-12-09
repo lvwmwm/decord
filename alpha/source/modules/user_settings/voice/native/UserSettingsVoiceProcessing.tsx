@@ -1,24 +1,24 @@
-// Module ID: 14385
-// Function ID: 14386
+// Module ID: 14409
+// Function ID: 14410
 // Name: UserSettingsVoiceProcessing
-// Dependencies: [19, 17, 2136, 21, 5189, 575, 504, 14386, 14387, 5551, 6892, 1113, 6895, 5711, 14390, 14362, 7658, 2]
+// Dependencies: [19, 17, 2137, 21, 5204, 575, 504, 14410, 14411, 5565, 6906, 1113, 6909, 5725, 14414, 14386, 7672, 2]
 // Exports: default
 
-// Module 14385 (UserSettingsVoiceProcessing)
+// Module 14409 (UserSettingsVoiceProcessing)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl8 from "intl" /* 1113 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5551 */;
-import TableSwitchRow4 from "TableSwitchRow" /* 7658 */;
-import UserSettingsVoice from "UserSettingsVoice" /* 14362 */;
-import UserSettingsVoiceUtils from "UserSettingsVoiceUtils" /* 14386 */;
-import NoiseCancellationUtils from "NoiseCancellationUtils" /* 14387 */;
-import KrispLogoDefault from "KrispLogo" /* 14390 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5565 */;
+import TableSwitchRow4 from "TableSwitchRow" /* 7672 */;
+import UserSettingsVoice from "UserSettingsVoice" /* 14386 */;
+import UserSettingsVoiceUtils from "UserSettingsVoiceUtils" /* 14410 */;
+import NoiseCancellationUtils from "NoiseCancellationUtils" /* 14411 */;
+import KrispLogoDefault from "KrispLogo" /* 14414 */;
 import react from "react" /* 19 */;
-import MediaEngineStore from "MediaEngineStore" /* 2136 */;
+import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -64,23 +64,23 @@ class VoiceProcessingOptions {
         hasIcons: false,
         children: items1
       };
-      const TableRadioGroup = tmp2(6892).TableRadioGroup;
+      const TableRadioGroup = tmp2(6906).TableRadioGroup;
       intl3 = tmp2(1113).intl;
       const obj6 = { value: UserSettingsVoiceUtils.NoiseSuppressionOpt.KRISP, label: intl4.string(intl8.t.rdoNzt), disabled: noiseCancellationDeferredToSystem };
-      const TableRadioRow = tmp2(6895).TableRadioRow;
+      const TableRadioRow = tmp2(6909).TableRadioRow;
       intl4 = tmp2(1113).intl;
       items1 = [hasOwnProperty(TableRadioRow, obj6), , ];
       const obj7 = { disabled: noiseCancellationDeferredToSystem, value: UserSettingsVoiceUtils.NoiseSuppressionOpt.STANDARD, label: intl5.string(intl8.t.qXeYHw) };
-      const TableRadioRow2 = tmp2(6895).TableRadioRow;
+      const TableRadioRow2 = tmp2(6909).TableRadioRow;
       intl5 = tmp2(1113).intl;
       items1[1] = hasOwnProperty(TableRadioRow2, obj7);
       const obj8 = { disabled: noiseCancellationDeferredToSystem, value: UserSettingsVoiceUtils.NoiseSuppressionOpt.NONE, label: intl6.string(intl8.t.wkYAlz) };
-      const TableRadioRow3 = tmp2(6895).TableRadioRow;
+      const TableRadioRow3 = tmp2(6909).TableRadioRow;
       intl6 = tmp2(1113).intl;
       items1[2] = hasOwnProperty(TableRadioRow3, obj8);
       items2 = [metroRequire(TableRadioGroup, obj5), ];
       const obj9 = { style: tmp.optionsDescriptionContainer, children: items3 };
-      const Text = tmp2(5711).Text;
+      const Text = tmp2(5725).Text;
       const intl7 = tmp2(1113).intl;
       if (noiseCancellationDeferredToSystem) {
         const obj10 = {
@@ -101,7 +101,7 @@ class VoiceProcessingOptions {
       tmp9Result = tmp9(tmp10, obj4);
     } else {
       const obj13 = { hasIcons: false, children: hasOwnProperty(TableSwitchRow, obj14) };
-      const UserSettingsTableRowGroup = tmp2(14362).UserSettingsTableRowGroup;
+      const UserSettingsTableRowGroup = tmp2(14386).UserSettingsTableRowGroup;
       obj14 = {
         label: intl.string(intl8.t.t8Qhib),
         subLabel: intl2.string(intl8.t.najZCV),
@@ -113,7 +113,7 @@ class VoiceProcessingOptions {
             return handleNoiseSuppressionChange(arg0 ? NoiseSuppressionOpt.STANDARD : NoiseSuppressionOpt.NONE);
           }
       };
-      TableSwitchRow = tmp2(7658).TableSwitchRow;
+      TableSwitchRow = tmp2(7672).TableSwitchRow;
       intl = tmp2(1113).intl;
       intl2 = tmp2(1113).intl;
       tmp9Result = hasOwnProperty(UserSettingsTableRowGroup, obj13);
@@ -175,7 +175,7 @@ export default function UserSettingsVoiceProcessing() {
           return obj.setMode(require, obj2);
         }
     };
-    const TableSwitchRow3 = tmp(7658).TableSwitchRow;
+    const TableSwitchRow3 = tmp(7672).TableSwitchRow;
     intl5 = tmp(1113).intl;
     intl6 = tmp(1113).intl;
     advancedVoiceActivitySupported = tmp6(TableSwitchRow3, obj5);

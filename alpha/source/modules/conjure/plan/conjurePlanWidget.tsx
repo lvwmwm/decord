@@ -1,17 +1,17 @@
-// Module ID: 19242
-// Function ID: 19243
+// Module ID: 19294
+// Function ID: 19295
 // Name: conjurePlanWidget
-// Dependencies: [32, 19, 2195, 5373, 14946, 19243, 19244, 14985, 18981, 504, 2]
+// Dependencies: [32, 19, 2196, 5387, 14971, 19295, 19296, 15010, 19032, 504, 2]
 // Exports: useConjurePlanWidget
 
-// Module 19242 (conjurePlanWidget)
-import _mod14946 from "module_14946" /* 14946 */;
-import ApplicationAssetType from "ApplicationAssetType" /* 19243 */;
-import ApplicationAssetVisibility from "ApplicationAssetVisibility" /* 19244 */;
+// Module 19294 (conjurePlanWidget)
+import _mod14971 from "module_14971" /* 14971 */;
+import ApplicationAssetType from "ApplicationAssetType" /* 19295 */;
+import ApplicationAssetVisibility from "ApplicationAssetVisibility" /* 19296 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2195 */;
-import ConjureProjectStore_mod from "ConjureProjectStore" /* 5373 */;
+import LocaleStore from "LocaleStore" /* 2196 */;
+import ConjureProjectStore_mod from "ConjureProjectStore" /* 5387 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -119,19 +119,19 @@ function sampleValues(surfaces, sample_data, arg2) {
       let _String = String;
       let tmp13 = arg2[String(undefined, tmp8)];
       if (null != tmp13) {
-        let obj3 = { type: _mod14946.ResolvedValueType.MEDIA, media: size };
+        let obj3 = { type: _mod14971.ResolvedValueType.MEDIA, media: size };
         size = { url: tmp14, width: v256, height: v256 };
         obj2[tmp7] = obj3;
       }
     } else {
       let obj5;
       if (typeof tmp8 === "number") {
-        let obj4 = { type: _mod14946.ResolvedValueType.NUMBER, value: tmp8 };
+        let obj4 = { type: _mod14971.ResolvedValueType.NUMBER, value: tmp8 };
         let tmp10 = dependencyMap;
         let tmp11 = tmp8;
         obj5 = obj4;
       } else {
-        obj5 = { type: _mod14946.ResolvedValueType.STRING, value: tmp8 };
+        obj5 = { type: _mod14971.ResolvedValueType.STRING, value: tmp8 };
       }
       obj2[tmp7] = obj5;
     }

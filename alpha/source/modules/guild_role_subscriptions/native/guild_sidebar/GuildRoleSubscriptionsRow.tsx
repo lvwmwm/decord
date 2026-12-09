@@ -1,22 +1,22 @@
-// Module ID: 18366
-// Function ID: 18367
+// Module ID: 18390
+// Function ID: 18391
 // Name: GuildRoleSubscriptionsRow
-// Dependencies: [19, 1071, 5045, 5748, 21, 5189, 575, 1099, 5620, 18367, 2124, 13277, 1113, 13762, 2]
+// Dependencies: [19, 1071, 5060, 5762, 21, 5204, 575, 1099, 5634, 18391, 2125, 13302, 1113, 13786, 2]
 // Exports: default
 
-// Module 18366 (GuildRoleSubscriptionsRow)
+// Module 18390 (GuildRoleSubscriptionsRow)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1099 */;
-import asyncRequire from "asyncRequire" /* 2124 */;
-import ChannelConstants from "ChannelConstants" /* 5045 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5748 */;
-import BaseChannelItemDefault from "BaseChannelItem" /* 13277 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13762 */;
+import asyncRequire from "asyncRequire" /* 2125 */;
+import ChannelConstants from "ChannelConstants" /* 5060 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5762 */;
+import BaseChannelItemDefault from "BaseChannelItem" /* 13302 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13786 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -55,9 +55,9 @@ export default function GuildRoleSubscriptionsRow(selected) {
         obj.hideActionSheet(closure_1_1);
       }
     };
-    obj.openLazy(asyncRequire(18367, dependencyMap.paths), c1, obj2);
+    obj.openLazy(asyncRequire(18391, dependencyMap.paths), c1, obj2);
   }, items1);
-  const ChannelModes = id(13277).ChannelModes;
+  const ChannelModes = id(13302).ChannelModes;
   if (selected) {
     DEFAULT = ChannelModes.SELECTED;
     tmp6 = tmp4;
@@ -68,9 +68,9 @@ export default function GuildRoleSubscriptionsRow(selected) {
   BaseChannelItemDefault;
   const intl = tmp6(1113).intl;
   let obj2 = { name: intl2.string(tmp6(1113).t["KzCF/6"]), mode: DEFAULT };
-  const BaseChannelName = tmp6(13277).BaseChannelName;
+  const BaseChannelName = tmp6(13302).BaseChannelName;
   intl2 = tmp6(1113).intl;
   ({ disableColor: true, mode: DEFAULT, source: AssetRegistryDefault });
-  const BaseChannelIcon = tmp6(13277).BaseChannelIcon;
+  const BaseChannelIcon = tmp6(13302).BaseChannelIcon;
   return <tmp8 onPress={callback} onLongPress={callback1} style={tmp.container} accessible accessibilityLabel={intl.string(tmp6(1113).t["KzCF/6"])} accessibilityState={{ selected }} mode={DEFAULT} name={null} icon={null} />;
 };

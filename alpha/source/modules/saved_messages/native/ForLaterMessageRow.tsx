@@ -1,17 +1,17 @@
-// Module ID: 9985
-// Function ID: 9986
+// Module ID: 9999
+// Function ID: 10000
 // Name: ForLaterMessageRow
-// Dependencies: [19, 17, 21, 5189, 575, 5999, 5013, 8353, 9986, 1381, 2]
+// Dependencies: [19, 17, 21, 5204, 575, 6013, 5028, 8369, 10000, 1381, 2]
 // Exports: ForLaterMessageRow
 
-// Module 9985 (ForLaterMessageRow)
+// Module 9999 (ForLaterMessageRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import RowGeneratorDefault from "RowGenerator" /* 8353 */;
+import RowGeneratorDefault from "RowGenerator" /* 8369 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

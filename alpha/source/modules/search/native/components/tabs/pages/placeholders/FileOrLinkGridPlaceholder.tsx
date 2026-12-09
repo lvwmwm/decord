@@ -1,14 +1,14 @@
-// Module ID: 19445
-// Function ID: 19446
+// Module ID: 19497
+// Function ID: 19498
 // Name: FileOrLinkGridPlaceholder
-// Dependencies: [19, 21, 19421, 5732, 1658, 19446, 2]
+// Dependencies: [19, 21, 19473, 5746, 1659, 19498, 2]
 // Exports: default
 
-// Module 19445 (FileOrLinkGridPlaceholder)
+// Module 19497 (FileOrLinkGridPlaceholder)
 import Fragment from "Fragment" /* 21 */;
-import _modDef1658 from "module_1658" /* 1658 */;
-import useFontScale from "useFontScale" /* 5732 */;
-import usePlaceholderStyles from "usePlaceholderStyles" /* 19421 */;
+import _modDef1659 from "module_1659" /* 1659 */;
+import useFontScale from "useFontScale" /* 5746 */;
+import usePlaceholderStyles from "usePlaceholderStyles" /* 19473 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -31,6 +31,6 @@ export default function FileOrLinkGridPlaceholderItem(imageStyle) {
     return size;
   }, items);
   const items1 = [containerStyle, placeholderAnimatedStyle];
-  const View = _modDef1658.View;
+  const View = _modDef1659.View;
   return <View style={items1} pointerEvents="none">{null}</View>;
 };

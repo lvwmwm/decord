@@ -1,17 +1,16 @@
-// Module ID: 5220
-// Function ID: 5221
+// Module ID: 5234
+// Function ID: 5235
 // Name: HexagonCampaignExperiment
-// Dependencies: [1454, 5217, 2]
-// Exports: getIsHexagonCampaignEnabled, getIsHexagonCampaignQuestHomeRedirectEnabled, useIsHexagonCampaignEnabled, useIsHexagonCampaignQuestHomeHeaderEnabled, useIsHexagonCampaignQuestHomeRedirectEnabled, useShouldShowHexagonCampaignIntroCard
+// Dependencies: [1453, 2]
+// Exports: getIsHexagonCampaignEnabled, useIsHexagonCampaignEnabled
 
-// Module 5220 (HexagonCampaignExperiment)
-import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5217 */;
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 5234 (HexagonCampaignExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
-let obj = { kind: "user", name: "2026-09-hexagon-campaign-client", defaultConfig: { enabled: false, questHomeRedirect: false }, variations: { 0: { enabled: false, questHomeRedirect: false }, 1: { enabled: true, questHomeRedirect: true }, 2: { enabled: true, questHomeRedirect: false } } };
+let obj = { kind: "user", name: "2026-09-hexagon-campaign-client", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true }, 2: { enabled: true } } };
 const apexExperiment = ApexExperiment.createApexExperiment(obj);
-let result = size.fileFinishedImporting("modules/hexagon_campaign/HexagonCampaignExperiment.tsx");
+const result = size.fileFinishedImporting("modules/hexagon_campaign/HexagonCampaignExperiment.tsx");
 
 export const HexagonCampaignClientExperiment = apexExperiment;
 export function useIsHexagonCampaignEnabled(location) {
@@ -21,42 +20,4 @@ export function useIsHexagonCampaignEnabled(location) {
 export function getIsHexagonCampaignEnabled(location) {
   const obj = { location };
   return apexExperiment.getConfig(obj).enabled;
-}
-export function useIsHexagonCampaignQuestHomeRedirectEnabled(location) {
-  const obj = { location };
-  const config = apexExperiment.useConfig(obj);
-  let tmp2 = config.enabled && config.questHomeRedirect;
-  if (tmp2) {
-    const obj2 = HexagonCampaignUtils;
-    tmp2 = !obj2.isHexagonCampaignTakeoverOver();
-  }
-  return tmp2;
-}
-export function getIsHexagonCampaignQuestHomeRedirectEnabled(location) {
-  const obj = HexagonCampaignUtils;
-  if (obj.isHexagonCampaignTakeoverOver()) {
-    return false;
-  } else {
-    const obj2 = { location };
-    const config = apexExperiment.getConfig(obj2);
-    return config.enabled && config.questHomeRedirect;
-  }
-}
-export function useIsHexagonCampaignQuestHomeHeaderEnabled(HexagonCampaignQuestHomeHeader) {
-  const obj = { location: HexagonCampaignQuestHomeHeader };
-  let enabled = apexExperiment.useConfig(obj).enabled;
-  if (enabled) {
-    const obj2 = HexagonCampaignUtils;
-    enabled = !obj2.isHexagonCampaignTakeoverOver();
-  }
-  return enabled;
-}
-export function useShouldShowHexagonCampaignIntroCard(stateFromStores) {
-  const obj = HexagonCampaignUtils;
-  let result = obj.isHexagonCampaignHero(stateFromStores);
-  if (result) {
-    const tmpResult = HexagonCampaignUtils;
-    result = !tmpResult.isHexagonCampaignTakeoverOver();
-  }
-  return result;
 }

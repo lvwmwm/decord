@@ -1,14 +1,14 @@
-// Module ID: 20837
-// Function ID: 20838
+// Module ID: 20899
+// Function ID: 20900
 // Name: GlobalDiscoveryServersFeaturedSearchManager
-// Dependencies: [5, 15565, 9185, 1071, 7566, 20838, 572, 1287, 1492, 20839, 8943, 2]
+// Dependencies: [5, 15593, 9201, 1071, 7580, 20900, 572, 1287, 1493, 20901, 8959, 2]
 
-// Module 20837 (GlobalDiscoveryServersFeaturedSearchManager)
+// Module 20899 (GlobalDiscoveryServersFeaturedSearchManager)
 import Constants from "Constants" /* 1071 */;
-import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9185 */;
-import GlobalDiscoveryServersSearchResultsStoreDefault from "GlobalDiscoveryServersSearchResultsStore" /* 15565 */;
+import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9201 */;
+import GlobalDiscoveryServersSearchResultsStoreDefault from "GlobalDiscoveryServersSearchResultsStore" /* 15593 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
 import size from "module_2" /* 2 */;
 
 let categoryId, closure_1, closure_4;
@@ -168,72 +168,117 @@ class GlobalDiscoveryServersFeaturedSearchManager extends AutomaticLifecycleMana
         let obj11;
         let obj12;
         let obj13;
-        let tmp;
-        if (1 === guilds) {
+        if (c6 === 2) {
+          c6 = 3;
+          throw new TypeError("Generator functions may not be called on executing generators");
+        } else if (tmp3 === 3) {
           if (arg0 === 1) {
-            let c6 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c6 = 3;
             return { value, done: true };
-          } else if (closure_130_1.isFetchEnabled) {
-            const obj9 = { categoryId };
-            tmp = guilds.getLastFetchTimestamp(obj9);
-            const tmp23 = forceRefresh;
-            if (!tmp23) {
-              categoryId(tmp46[5]);
-            }
-            const obj10 = { type: "GLOBAL_DISCOVERY_SERVERS_SEARCH_START", categoryId, reset: true };
-            const obj8 = closure_1(tmp46[6]);
-            obj8.dispatch(obj10);
-            c4 = 1;
-            const HTTP = categoryId(tmp46[7]).HTTP;
-            const request = { url: constants.GUILD_DISCOVERY, query: obj11.stringify(obj12), oldFormErrors: true, rejectWithError: obj13.rejectWithMigratedError() };
-            const get = HTTP.get;
-            obj12 = { categories: items };
-            items = [categoryId];
-            guilds = 3;
-            c6 = 1;
-            obj11 = closure_1(tmp46[8]);
-            obj13 = categoryId(tmp46[7]);
-            const obj14 = { value: get(request), done: false };
-            return obj14;
           } else {
-            const queue = closure_130_1.queue;
-            queue.add(categoryId);
+            return { value: "JSON", done: null };
           }
-        } else if (2 === guilds) {
-          c4 = 0;
-          error = tmp46;
-          const obj15 = { type: "GLOBAL_DISCOVERY_SERVERS_SEARCH_FAILURE", categoryId, error };
-          const obj2 = closure_1(tmp46[6]);
-          obj2.dispatch(obj15);
-          const obj16 = { categoryId };
-          const obj4 = tmp(tmp46[10]);
-          const result = obj4.trackGuildDiscoveryGetFeaturedGuildsFailed(obj16);
-        } else if (arg0 === 1) {
-          c6 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c4 = 0;
-          c6 = 3;
-          return { value, done: true };
         } else {
-          const total = tmp46.body.total;
-          guilds = tmp46.body.guilds;
-          guilds = guilds.map(categoryId(tmp46[5]).fromDiscoverableGuildServer);
-          const obj17 = { type: "GLOBAL_DISCOVERY_SERVERS_SEARCH_SUCCESS", categoryId, guilds, total };
-          const obj18 = closure_1(value[6]);
-          obj18.dispatch(obj17);
-          c4 = 0;
+          let tmp46;
+          try {
+            let tmp;
+            let total;
+            c6 = 2;
+            if (0 === guilds) {
+              if (arg0 === 1) {
+                c6 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c6 = 3;
+                return { value, done: true };
+              } else {
+                closure_1 = tmp4;
+                categoryId = undefined;
+                forceRefresh = undefined;
+                ({ categoryId: c0, forceRefresh } = categoryId);
+                if (forceRefresh === undefined) {
+                  forceRefresh = false;
+                }
+                tmp = undefined;
+                tmp46 = undefined;
+                total = undefined;
+                guilds = 1;
+                c6 = 1;
+                return { value: "formatToPlainString", done: null };
+              }
+            } else {
+              if (1 === guilds) {
+                if (arg0 === 1) {
+                  c6 = 3;
+                  throw value;
+                } else if (arg0 === 2) {
+                  c6 = 3;
+                  return { value, done: true };
+                } else if (closure_130_1.isFetchEnabled) {
+                  const obj9 = { categoryId };
+                  tmp = guilds.getLastFetchTimestamp(obj9);
+                  const tmp23 = forceRefresh;
+                  if (!tmp23) {
+                    categoryId(tmp46[5]);
+                  }
+                  const obj10 = { type: "GLOBAL_DISCOVERY_SERVERS_SEARCH_START", categoryId, reset: true };
+                  const obj8 = closure_1(tmp46[6]);
+                  obj8.dispatch(obj10);
+                  c4 = 1;
+                  const HTTP = categoryId(tmp46[7]).HTTP;
+                  const request = { url: constants.GUILD_DISCOVERY, query: obj11.stringify(obj12), oldFormErrors: true, rejectWithError: obj13.rejectWithMigratedError() };
+                  const get = HTTP.get;
+                  obj12 = { categories: items };
+                  items = [categoryId];
+                  obj11 = closure_1(tmp46[8]);
+                  guilds = 3;
+                  c6 = 1;
+                  obj13 = categoryId(tmp46[7]);
+                  const obj14 = { value: get(request), done: false };
+                  return obj14;
+                } else {
+                  const queue = closure_130_1.queue;
+                  queue.add(categoryId);
+                }
+              } else if (2 === guilds) {
+                c4 = 0;
+                error = tmp46;
+                const obj15 = { type: "GLOBAL_DISCOVERY_SERVERS_SEARCH_FAILURE", categoryId, error };
+                const obj2 = closure_1(tmp46[6]);
+                obj2.dispatch(obj15);
+                const obj16 = { categoryId };
+                const obj4 = tmp(tmp46[10]);
+                const result = obj4.trackGuildDiscoveryGetFeaturedGuildsFailed(obj16);
+              } else if (arg0 === 1) {
+                c6 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c4 = 0;
+                c6 = 3;
+                return { value, done: true };
+              } else {
+                tmp46 = value;
+                total = tmp46.body.total;
+                guilds = tmp46.body.guilds;
+                guilds = guilds.map(categoryId(tmp46[5]).fromDiscoverableGuildServer);
+                const obj17 = { type: "GLOBAL_DISCOVERY_SERVERS_SEARCH_SUCCESS", categoryId, guilds, total };
+                const obj18 = closure_1(tmp46[6]);
+                obj18.dispatch(obj17);
+                c4 = 0;
+              }
+              c6 = 3;
+              return { value: "JSON", done: null };
+            }
+          } catch (tmp46) {
+            if (0 === c4) {
+              c6 = 3;
+              throw tmp46;
+            } else {
+              guilds = 2;
+            }
+          }
         }
-        await "JSON";
-        closure_1 = tmp4;
-        ({ categoryId: c0, forceRefresh } = categoryId);
-        if (forceRefresh === undefined) {
-          forceRefresh = false;
-        }
-        return "formatToPlainString";
       })();
       iter.next();
       return iter;

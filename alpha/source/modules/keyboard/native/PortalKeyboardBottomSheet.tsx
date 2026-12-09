@@ -1,24 +1,24 @@
-// Module ID: 12973
-// Function ID: 12974
+// Module ID: 12998
+// Function ID: 12999
 // Name: PortalKeyboardBottomSheet
-// Dependencies: [32, 19, 17, 10872, 21, 1381, 5189, 575, 9100, 5694, 1658, 12974, 5250, 7603, 12975, 504, 1499, 6942, 5622, 10847, 1711, 2023, 5720, 5702, 1633, 5783, 5361, 5691, 11018, 7356, 2]
+// Dependencies: [32, 19, 17, 10890, 21, 1381, 5204, 575, 9116, 5708, 1659, 12999, 5264, 7617, 13000, 504, 1500, 6956, 5636, 10865, 1712, 2024, 5734, 5716, 1634, 5797, 5375, 5705, 11036, 7370, 2]
 // Exports: default
 
-// Module 12973 (PortalKeyboardBottomSheet)
+// Module 12998 (PortalKeyboardBottomSheet)
 import nativeDefault from "native" /* 575 */;
-import _modDef1658 from "module_1658" /* 1658 */;
-import HapticUtils from "HapticUtils" /* 5622 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5694 */;
-import BottomSheetModal from "BottomSheetModal" /* 6942 */;
-import native from "native" /* 9100 */;
-import isChannelFocused from "isChannelFocused" /* 10847 */;
+import _modDef1659 from "module_1659" /* 1659 */;
+import HapticUtils from "HapticUtils" /* 5636 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5708 */;
+import BottomSheetModal from "BottomSheetModal" /* 6956 */;
+import native from "native" /* 9116 */;
+import isChannelFocused from "isChannelFocused" /* 10865 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import NativeMenuStore from "NativeMenuStore" /* 10872 */;
+import NativeMenuStore from "NativeMenuStore" /* 10890 */;
 import Fragment from "Fragment" /* 21 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
 
 let Platform;
@@ -54,7 +54,7 @@ function PortalKeyboardBackground(arg0) {
   const obj = { pointerEvents, style: items };
   items = [style, closure_10().background, roundingStyle];
   closure_10();
-  return metroImportDefault(_modDef1658.View, obj);
+  return metroImportDefault(_modDef1659.View, obj);
 }
 ({ Platform, View: hasOwnProperty } = react_native);
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);

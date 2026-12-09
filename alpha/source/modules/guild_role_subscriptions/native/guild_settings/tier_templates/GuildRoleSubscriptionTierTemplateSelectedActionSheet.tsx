@@ -1,16 +1,16 @@
-// Module ID: 20787
-// Function ID: 20788
+// Module ID: 20849
+// Function ID: 20850
 // Name: GuildRoleSubscriptionTierTemplateSelectedActionSheet
-// Dependencies: [19, 17, 5035, 21, 5189, 575, 7599, 5710, 5711, 1113, 5725, 2]
+// Dependencies: [19, 17, 5050, 21, 5204, 575, 7613, 5724, 5725, 1113, 5739, 2]
 // Exports: default
 
-// Module 20787 (GuildRoleSubscriptionTierTemplateSelectedActionSheet)
+// Module 20849 (GuildRoleSubscriptionTierTemplateSelectedActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5035 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5050 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -40,15 +40,15 @@ export default function GuildRoleSubscriptionTierTemplateSelectedActionSheet(mar
     children: closure_6(View, obj2)
   };
   obj2 = { style: closure_7().content, children: items1 };
-  const BottomSheet = markAsDismissed(7599).BottomSheet;
+  const BottomSheet = markAsDismissed(7613).BottomSheet;
   const obj3 = { spacing: nativeDefault.space.PX_8, children: items };
-  const Stack = markAsDismissed(5710).Stack;
+  const Stack = markAsDismissed(5724).Stack;
   const obj4 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: intl.string(markAsDismissed(1113).t.Y0PTc0) };
-  const Text = markAsDismissed(5711).Text;
+  const Text = markAsDismissed(5725).Text;
   intl = markAsDismissed(1113).intl;
   items = [closure_5(Text, obj4), ];
   const obj5 = { variant: "body-sm/normal", color: "text-default", children: intl2.string(markAsDismissed(1113).t["YSI/1/"]) };
-  const Text2 = markAsDismissed(5711).Text;
+  const Text2 = markAsDismissed(5725).Text;
   intl2 = markAsDismissed(1113).intl;
   items[1] = closure_5(Text2, obj5);
   items1 = [closure_6(Stack, obj3), ];
@@ -59,7 +59,7 @@ export default function GuildRoleSubscriptionTierTemplateSelectedActionSheet(mar
     },
     grow: true
   };
-  const Button = markAsDismissed(5725).Button;
+  const Button = markAsDismissed(5739).Button;
   intl3 = markAsDismissed(1113).intl;
   items1[1] = closure_5(Button, obj6);
   return closure_5(BottomSheet, obj);

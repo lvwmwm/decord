@@ -1,14 +1,14 @@
-// Module ID: 2146
-// Function ID: 2147
+// Module ID: 2147
+// Function ID: 2148
 // Name: GameRecord
-// Dependencies: [1409, 2147, 2122, 2157, 1416, 1257, 2]
+// Dependencies: [1409, 2148, 2123, 2158, 1416, 1257, 2]
 
-// Module 2146 (GameRecord)
+// Module 2147 (GameRecord)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import Server from "Server" /* 2122 */;
-import ApplicationRecord2 from "ApplicationRecord" /* 2147 */;
-import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2157 */;
+import Server from "Server" /* 2123 */;
+import ApplicationRecord2 from "ApplicationRecord" /* 2148 */;
+import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2158 */;
 import Record from "Record" /* 1409 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -226,7 +226,7 @@ class GameRecord extends Record {
     });
     return mapped.filter(tmp(tmp2[5]).isNotNullish);
   }
-  getScreenshotURL(index, size) {
+  getScreenshotURL(index, bound) {
     let str;
     const screenshotUrls = this.screenshotUrls;
     let tmp;
@@ -236,7 +236,7 @@ class GameRecord extends Record {
     let tmp7Result = null;
     if (null != tmp) {
       const id = this.id;
-      const obj2 = { size, format: str, keepAspectRatio: true };
+      const obj2 = { size: bound, format: str, keepAspectRatio: true };
       str = null;
       const obj = { type: "url", value: tmp };
       const tmp7 = getGameMediaRefURLDefault;

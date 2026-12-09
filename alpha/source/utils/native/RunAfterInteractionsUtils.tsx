@@ -1,12 +1,11 @@
-// Module ID: 7354
-// Function ID: 7355
+// Module ID: 7368
+// Function ID: 7369
 // Name: RunAfterInteractionsUtils
-// Dependencies: [17, 5032, 2]
+// Dependencies: [5047, 2]
 // Exports: runAfterInteractions
 
-// Module 7354 (RunAfterInteractionsUtils)
-import react_native from "react-native" /* 17 */;
-import Timers from "Timers" /* 5032 */;
+// Module 7368 (RunAfterInteractionsUtils)
+import Timers from "Timers" /* 5047 */;
 import size from "module_2" /* 2 */;
 
 function runAfterInteractions(arg0, MINUTE) {
@@ -15,23 +14,30 @@ function runAfterInteractions(arg0, MINUTE) {
   if (MINUTE === undefined) {
     num = 2000;
   }
-  let closure_1 = InteractionManager.runAfterInteractions(() => {
+  const immediate = setImmediate(() => {
     delayedCall.cancel();
-    closure_0();
+    try {
+      closure_0();
+    } catch (tmp4) {
+      closure_0 = tmp4;
+      const _setTimeout = setTimeout;
+      const timerId = setTimeout(() => {
+        throw closure_0;
+      }, 0);
+    }
   });
   const delayedCall = new Timers.DelayedCall(num, () => {
-    closure_1.cancel();
+    clearImmediate(closure_1);
     closure_0();
   });
   delayedCall.delay();
   return {
     cancel() {
       delayedCall.cancel();
-      closure_1.cancel();
+      clearImmediate(closure_1);
     }
   };
 }
-const InteractionManager = react_native.InteractionManager;
 const result = size.fileFinishedImporting("utils/native/RunAfterInteractionsUtils.tsx");
 
 export default { runAfterInteractions };

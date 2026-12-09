@@ -1,8 +1,8 @@
-// Module ID: 6139
-// Function ID: 6140
+// Module ID: 6153
+// Function ID: 6154
 // Dependencies: [2]
 
-// Module 6139
+// Module 6153
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/card-snail.png.js");

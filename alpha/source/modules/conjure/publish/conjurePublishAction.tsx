@@ -1,15 +1,15 @@
-// Module ID: 10802
-// Function ID: 10803
+// Module ID: 10817
+// Function ID: 10818
 // Name: conjurePublishAction
-// Dependencies: [10793, 1113, 4340, 7802, 10775, 2]
+// Dependencies: [10808, 1113, 4345, 7776, 10789, 2]
 // Exports: conjurePublishButtonState
 
-// Module 10802 (conjurePublishAction)
+// Module 10817 (conjurePublishAction)
 import intl4 from "intl" /* 1113 */;
-import _modDef4340 from "module_4340" /* 4340 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7802 */;
-import conjurePreviewModes from "conjurePreviewModes" /* 10775 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10793 */;
+import _modDef4345 from "module_4345" /* 4345 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7776 */;
+import conjurePreviewModes from "conjurePreviewModes" /* 10789 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10808 */;
 import size from "module_2" /* 2 */;
 
 function resolveConjurePublishAction(input) {
@@ -71,7 +71,7 @@ function resolveConjurePublishAction(input) {
     if (false === tmp12) {
       const intl = intl4.intl;
       const format = intl.format;
-      const N4NkyR = _modDef4340.N4NkyR;
+      const N4NkyR = _modDef4345.N4NkyR;
       if (str3 == null) {
         str3 = "";
       }
@@ -103,7 +103,7 @@ function resolveConjurePublishAction(input) {
     }
     result1 = requiresPermissionReview(obj7);
   }
-  const obj8 = { label: intl2.string(_modDef4340["120EFN"]), intent: str4, permissionsChanged: result1, isUpdate: "live_outdated" === tmp.publishState && !tmp9, upToDate: tmp27, disabledReason: formatResult, confirmReason: tmp28, missingSurface: tmp32, pendingBotPermissions: prop3 };
+  const obj8 = { label: intl2.string(_modDef4345["120EFN"]), intent: str4, permissionsChanged: result1, isUpdate: "live_outdated" === tmp.publishState && !tmp9, upToDate: tmp27, disabledReason: formatResult, confirmReason: tmp28, missingSurface: tmp32, pendingBotPermissions: prop3 };
   intl2 = tmp17(1113).intl;
   str4 = "publish";
   if (result1) {
@@ -128,7 +128,7 @@ function resolveConjurePublishAction(input) {
         if (false === tmp29) {
           const intl3 = tmp17(1113).intl;
           const format2 = intl3.format;
-          const eHYXFg = _modDef4340.eHYXFg;
+          const eHYXFg = _modDef4345.eHYXFg;
           if (str6 == null) {
             str6 = "";
           }

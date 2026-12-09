@@ -1,14 +1,14 @@
-// Module ID: 8043
-// Function ID: 8044
+// Module ID: 8057
+// Function ID: 8058
 // Name: WarningIcon
-// Dependencies: [19, 21, 575, 5906, 8044, 2]
+// Dependencies: [19, 21, 575, 5920, 8058, 2]
 // Exports: WarningIcon
 
-// Module 8043 (WarningIcon)
+// Module 8057 (WarningIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5906 */;
-import AssetRegistry from "AssetRegistry" /* 8044 */;
+import BaseIconImage2 from "BaseIconImage" /* 5920 */;
+import AssetRegistry from "AssetRegistry" /* 8058 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

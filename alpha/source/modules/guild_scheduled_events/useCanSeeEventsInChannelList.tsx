@@ -1,13 +1,13 @@
-// Module ID: 13270
-// Function ID: 13271
+// Module ID: 13295
+// Function ID: 13296
 // Name: useCanSeeEventsInChannelList
-// Dependencies: [9214, 9075, 13271, 2]
+// Dependencies: [9230, 9091, 13296, 2]
 // Exports: default
 
-// Module 13270 (useCanSeeEventsInChannelList)
-import useGuildScheduledEventsDefault from "useGuildScheduledEvents" /* 9075 */;
-import useCanCreateAnEventDefault from "useCanCreateAnEvent" /* 9214 */;
-import useIsHubForGuildDefault from "useIsHubForGuild" /* 13271 */;
+// Module 13295 (useCanSeeEventsInChannelList)
+import useGuildScheduledEventsDefault from "useGuildScheduledEvents" /* 9091 */;
+import useCanCreateAnEventDefault from "useCanCreateAnEvent" /* 9230 */;
+import useIsHubForGuildDefault from "useIsHubForGuild" /* 13296 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_scheduled_events/useCanSeeEventsInChannelList.tsx");

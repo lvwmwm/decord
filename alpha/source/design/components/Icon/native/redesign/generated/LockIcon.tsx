@@ -1,14 +1,14 @@
-// Module ID: 6766
-// Function ID: 6767
+// Module ID: 6780
+// Function ID: 6781
 // Name: LockIcon
-// Dependencies: [19, 21, 575, 5906, 6739, 2]
+// Dependencies: [19, 21, 575, 5920, 6753, 2]
 // Exports: LockIcon
 
-// Module 6766 (LockIcon)
+// Module 6780 (LockIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5906 */;
-import AssetRegistry from "AssetRegistry" /* 6739 */;
+import BaseIconImage2 from "BaseIconImage" /* 5920 */;
+import AssetRegistry from "AssetRegistry" /* 6753 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

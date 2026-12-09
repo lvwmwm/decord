@@ -1,10 +1,10 @@
-// Module ID: 5777
-// Function ID: 5778
+// Module ID: 5791
+// Function ID: 5792
 // Name: ScreenIndexFrozen
-// Dependencies: [19, 1658, 2]
+// Dependencies: [19, 1659, 2]
 // Exports: addFrozenScreenIndexesChangedListener, freezeScreenIndex, isScreenIndexFrozen, removeFrozenScreenIndexesChangedListener, useIsScreenIndexFrozenSharedValue
 
-// Module 5777 (ScreenIndexFrozen)
+// Module 5791 (ScreenIndexFrozen)
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -41,7 +41,7 @@ export function useIsScreenIndexFrozenSharedValue(arg0) {
   let closure_0;
   let sharedValue;
   _require = arg0;
-  const obj = require("module_1658");
+  const obj = require("module_1659");
   sharedValue = obj.useSharedValue(set.has(arg0));
   const items = [arg0, sharedValue];
   const effect = react.useEffect(() => {

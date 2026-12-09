@@ -1,17 +1,17 @@
-// Module ID: 12282
-// Function ID: 12283
+// Module ID: 12318
+// Function ID: 12319
 // Name: ModalStepIndicator
-// Dependencies: [19, 17, 21, 5189, 575, 1658, 5702, 5722, 1113, 2262, 2]
+// Dependencies: [19, 17, 21, 5204, 575, 1659, 5716, 5736, 1113, 2263, 2]
 // Exports: ModalStepIndicator
 
-// Module 12282 (ModalStepIndicator)
+// Module 12318 (ModalStepIndicator)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
-import _modDef2262 from "module_2262" /* 2262 */;
-import spring_spring from "spring/spring" /* 5722 */;
+import _modDef2263 from "module_2263" /* 2263 */;
+import spring_spring from "spring/spring" /* 5736 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -43,16 +43,16 @@ function StepPill(isActive) {
   sharedValue = undefined;
   let num2 = 0;
   const tmp5 = closure_7();
-  const useSharedValue = isActive(1658).useSharedValue;
-  isActive(1658);
+  const useSharedValue = isActive(1659).useSharedValue;
+  isActive(1659);
   if (isActive) {
     num2 = 1;
   }
   sharedValue = useSharedValue(num2);
-  const tmp6Result = isActive(5702);
+  const tmp6Result = isActive(5716);
   const token = tmp6Result.useToken(TEXT_BRAND);
   let items = [isActive, sharedValue];
-  const tmp6Result3 = isActive(5702);
+  const tmp6Result3 = isActive(5716);
   const token1 = tmp6Result3.useToken(BACKGROUND_MOD_STRONG);
   const effect = react.useEffect(() => {
     let num = 0;
@@ -64,13 +64,13 @@ function StepPill(isActive) {
     const result = set(obj.withSpring(num, closure_6));
   }, items);
   let items1 = [closure_8, , , , , , , , ];
-  const useAnimatedStyle = isActive(1658).useAnimatedStyle;
-  isActive(1658);
-  items1[1] = isActive(1658).interpolate;
+  const useAnimatedStyle = isActive(1659).useAnimatedStyle;
+  isActive(1659);
+  items1[1] = isActive(1659).interpolate;
   items1[2] = sharedValue;
   items1[3] = 12;
   items1[4] = 36;
-  items1[5] = isActive(1658).interpolateColor;
+  items1[5] = isActive(1659).interpolateColor;
   items1[6] = token1;
   items1[7] = token;
   items1[8] = num;
@@ -101,7 +101,7 @@ function StepPill(isActive) {
   ModalStepIndicatorNativeTsx1.__initData = tmp14;
   const animatedStyle = useAnimatedStyle(ModalStepIndicatorNativeTsx1);
   const items3 = [animatedStyle, tmp5.stepPill];
-  return jsx(sharedValue(1658).View, { style: items3 });
+  return jsx(sharedValue(1659).View, { style: items3 });
 }
 const View = react_native.View;
 const jsx = Fragment.jsx;
@@ -132,7 +132,7 @@ export function ModalStepIndicator(arg0) {
     } else {
       const intl = intl2.intl;
       const range = { min: 1, max: totalSteps, now: currentStep + 1 };
-      return <View accessible accessibilityRole="progressbar" accessibilityLabel={intl.string(_modDef2262.KUwsC0)} accessibilityValue={range} importantForAccessibility="yes" style={tmp.container}>{items}</View>;
+      return <View accessible accessibilityRole="progressbar" accessibilityLabel={intl.string(_modDef2263.KUwsC0)} accessibilityValue={range} importantForAccessibility="yes" style={tmp.container}>{items}</View>;
     }
   }
 }

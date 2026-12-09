@@ -1,17 +1,17 @@
-// Module ID: 18808
-// Function ID: 18809
+// Module ID: 18856
+// Function ID: 18857
 // Name: getIconForChannel
-// Dependencies: [1071, 6765, 6772, 6768, 6751, 6759, 6758, 2]
+// Dependencies: [1071, 6779, 6786, 6782, 6765, 6773, 6772, 2]
 // Exports: getIconForChannel
 
-// Module 18808 (getIconForChannel)
+// Module 18856 (getIconForChannel)
 import Constants from "Constants" /* 1071 */;
-import TextIcon from "TextIcon" /* 6751 */;
-import ImageIcon from "ImageIcon" /* 6758 */;
-import ForumIcon from "ForumIcon" /* 6759 */;
-import AnnouncementsIcon from "AnnouncementsIcon" /* 6765 */;
-import StageIcon from "StageIcon" /* 6768 */;
-import VoiceNormalIcon from "VoiceNormalIcon" /* 6772 */;
+import TextIcon from "TextIcon" /* 6765 */;
+import ImageIcon from "ImageIcon" /* 6772 */;
+import ForumIcon from "ForumIcon" /* 6773 */;
+import AnnouncementsIcon from "AnnouncementsIcon" /* 6779 */;
+import StageIcon from "StageIcon" /* 6782 */;
+import VoiceNormalIcon from "VoiceNormalIcon" /* 6786 */;
 import size from "module_2" /* 2 */;
 
 const ChannelTypes = Constants.ChannelTypes;

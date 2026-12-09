@@ -1,10 +1,10 @@
-// Module ID: 9760
-// Function ID: 9761
+// Module ID: 9776
+// Function ID: 9777
 // Name: PostTTIScheduler
 // Dependencies: [2]
 // Exports: notifyAboutTTI, schedulePostTTIEvent
 
-// Module 9760 (PostTTIScheduler)
+// Module 9776 (PostTTIScheduler)
 import size from "module_2" /* 2 */;
 
 const obj = {

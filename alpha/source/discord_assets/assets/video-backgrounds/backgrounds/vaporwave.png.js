@@ -1,8 +1,8 @@
-// Module ID: 5584
-// Function ID: 5585
+// Module ID: 5598
+// Function ID: 5599
 // Dependencies: [2]
 
-// Module 5584
+// Module 5598
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/video-backgrounds/backgrounds/vaporwave.png.js");

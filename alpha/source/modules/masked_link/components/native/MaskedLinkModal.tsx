@@ -1,18 +1,18 @@
-// Module ID: 15064
-// Function ID: 15065
+// Module ID: 15090
+// Function ID: 15091
 // Name: MaskedLinkModal
-// Dependencies: [17, 21, 5189, 575, 15061, 5637, 1113, 5637, 5710, 8190, 5711, 2]
+// Dependencies: [17, 21, 5204, 575, 15087, 5651, 1113, 5651, 5724, 8206, 5725, 2]
 // Exports: default
 
-// Module 15064 (MaskedLinkModal)
+// Module 15090 (MaskedLinkModal)
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1113 */;
-import AlertModal2 from "AlertModal" /* 5637 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import SharedStateUtils from "SharedStateUtils" /* 15061 */;
+import AlertModal2 from "AlertModal" /* 5651 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import SharedStateUtils from "SharedStateUtils" /* 15087 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let c2;
@@ -75,9 +75,9 @@ export default function MaskedLinkModal(isProtocol) {
   } else {
     formatResult = intl2.string(tmp2(1113).t.soRxRe);
   }
-  AlertActions = tmp2(5637).AlertActions;
+  AlertActions = tmp2(5651).AlertActions;
   const obj3 = { variant: "primary", onPress: handleConfirm, text: stringResult };
-  const AlertActionButton = tmp2(5637).AlertActionButton;
+  const AlertActionButton = tmp2(5651).AlertActionButton;
   const intl3 = tmp2(1113).intl;
   const string = intl3.string;
   const t = tmp2(1113).t;
@@ -89,16 +89,16 @@ export default function MaskedLinkModal(isProtocol) {
   obj4 = { children: items };
   items = [React3(AlertActionButton, obj3, "confirm"), ];
   const obj5 = { onPress: handleCancel, variant: "secondary", text: intl4.string(intl6.t["/g10LC"]) };
-  const AlertActionButton2 = tmp2(5637).AlertActionButton;
+  const AlertActionButton2 = tmp2(5651).AlertActionButton;
   intl4 = tmp2(1113).intl;
   items[1] = React3(AlertActionButton2, obj5, "cancel");
   const obj6 = { style: tmp.emphasis, children: React3(FormRow, obj10) };
-  Stack = tmp2(5710).Stack;
+  Stack = tmp2(5724).Stack;
   const obj7 = { style: tmp.linkCalloutContainer, children: hasOwnProperty(Text, obj11) };
-  FormRow = tmp2(8190).FormRow;
-  Text = tmp2(5711).Text;
+  FormRow = tmp2(8206).FormRow;
+  Text = tmp2(5725).Text;
   let str = "body-md/normal";
-  const Text2 = tmp2(5711).Text;
+  const Text2 = tmp2(5725).Text;
   const tmp10 = _false;
   const tmp9 = React2;
   if (isProtocol) {
@@ -112,7 +112,7 @@ export default function MaskedLinkModal(isProtocol) {
   items1 = [protocol, authorityPrefix];
   const items2 = [hasOwnProperty(Text2, obj8), , ];
   let str3 = "body-md/semibold";
-  const Text3 = tmp2(5711).Text;
+  const Text3 = tmp2(5725).Text;
   if (isProtocol) {
     str3 = "body-md/normal";
   }
@@ -135,8 +135,8 @@ export default function MaskedLinkModal(isProtocol) {
     },
     label: React3(Text4, { variant: "body-md/medium", children: formatResult1 })
   };
-  const FormCheckboxRow = tmp2(8190).FormCheckboxRow;
-  Text4 = tmp2(5711).Text;
+  const FormCheckboxRow = tmp2(8206).FormCheckboxRow;
+  Text4 = tmp2(5725).Text;
   const intl5 = tmp2(1113).intl;
   const format = intl5.format;
   const t2 = tmp2(1113).t;

@@ -1,26 +1,23 @@
-// Module ID: 12450
-// Function ID: 12451
+// Module ID: 12486
+// Function ID: 12487
 // Name: GuildAutomodActionCreators
-// Dependencies: [5, 5095, 5060, 5121, 1071, 12451, 1257, 11, 1287, 12444, 5570, 8371, 572, 2]
+// Dependencies: [5, 5110, 5075, 5136, 1071, 12487, 1257, 11, 1287, 5584, 8387, 12480, 572, 2]
 // Exports: clearMentionRaidDetected, createAutomodRule, deleteAutomodRule, executeAlertAction, fetchAutomodRules, removeMentionRaidRestrictionWithFeedback, updateAutomodRule, validateAutomodRule
 
-// Module 12450 (GuildAutomodActionCreators)
+// Module 12486 (GuildAutomodActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5570 */;
-import AutomodFeedback from "AutomodFeedback" /* 8371 */;
-import DataUtils from "DataUtils" /* 12451 */;
+import DataUtils from "DataUtils" /* 12487 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildRoleStore from "GuildRoleStore" /* 5095 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import PermissionStore from "PermissionStore" /* 5121 */;
+import GuildRoleStore from "GuildRoleStore" /* 5110 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import PermissionStore from "PermissionStore" /* 5136 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, dependencyMap;
+let _require, c1, dependencyMap;
 
 let c9;
 let metroImportAll;
@@ -327,26 +324,82 @@ export function fetchAutomodRules() {
 export function executeAlertAction() {
   return obj(...arguments);
 }
-export function removeMentionRaidRestrictionWithFeedback(arg0, decision_id, arg2) {
+export function removeMentionRaidRestrictionWithFeedback(arg0, arg1, arg2) {
   let closure_0;
   let closure_2;
   _require = arg0;
+  let closure_1 = arg1;
   dependencyMap = arg2;
+  obj = function _onConfirm() {
+    let decision_id;
+    obj = _asyncToGenerator(async (arg0, value) => {
+      if (c2 === 2) {
+        c2 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp3 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          const obj2 = { value, done: true };
+          return obj2;
+        } else {
+          return { value: "JSON", done: null };
+        }
+      } else {
+        try {
+          c2 = 2;
+          if (0 === c1) {
+            if (arg0 === 1) {
+              c2 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c2 = 3;
+              const obj3 = { value, done: true };
+              return obj3;
+            } else {
+              const obj4 = { feedback_type: tmp(c2[10]).Feedback.MENTION_RAID_REMOVE_RESTRICTION, decision_id };
+              const trackWithMetadata = tmp(c2[9]).trackWithMetadata;
+              const GUILD_AUTOMOD_FEEDBACK = constants.GUILD_AUTOMOD_FEEDBACK;
+              const tmp14 = tmp(c2[9]);
+              trackWithMetadata(GUILD_AUTOMOD_FEEDBACK, obj4);
+              const HTTP = tmp(c2[8]).HTTP;
+              const obj5 = { url: closure_1_8.GUILD_AUTOMOD_CLEAR_MENTION_RAID(closure_2_0), rejectWithError: true };
+              const post = HTTP.post;
+              c1 = 1;
+              c2 = 1;
+              const obj6 = { value: post(obj5), done: false };
+              return obj6;
+            }
+          } else if (arg0 === 1) {
+            c2 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c2 = 3;
+            obj = { value, done: true };
+            return obj;
+          } else {
+            closure_128_2();
+            c2 = 3;
+            return { value: "JSON", done: null };
+          }
+        } catch (tmp8) {
+          c2 = 3;
+          throw tmp8;
+        }
+      }
+    });
+    return obj(...arguments);
+  };
   const guild = GuildStore.getGuild(arg0);
   let canResult = null != guild;
   if (canResult) {
-    canResult = PermissionStore.can(constants2.MANAGE_GUILD, guild);
+    const tmp3 = PermissionStore;
+    canResult = PermissionStore.can(constants.MANAGE_GUILD, guild);
   }
   if (canResult) {
     obj = require("GuildAutomodActionActionCreators");
     const result = obj.openConfirmRemoveMentionRaid(function onConfirm() {
-      obj = AppAnalyticsUtils;
-      const obj2 = { feedback_type: AutomodFeedback.Feedback.MENTION_RAID_REMOVE_RESTRICTION, decision_id };
-      obj.trackWithMetadata(metroImportDefault.GUILD_AUTOMOD_FEEDBACK, obj2);
-      const HTTP = HTTPUtils.HTTP;
-      const obj3 = { url: metroImportAll.GUILD_AUTOMOD_CLEAR_MENTION_RAID(closure_0), rejectWithError: true };
-      HTTP.post(obj3);
-      closure_2();
+      return obj(...arguments);
     });
   }
 }

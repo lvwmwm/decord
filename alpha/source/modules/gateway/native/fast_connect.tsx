@@ -1,7 +1,7 @@
 // Module ID: 15
 // Function ID: 16
 // Name: fast_connect
-// Dependencies: [16, 17, 499, 3, 500, 1266, 10992, 15504, 16047, 9744, 15486, 15474, 10, 9, 2]
+// Dependencies: [16, 17, 499, 3, 500, 1266, 11010, 15530, 16074, 9760, 15512, 15500, 10, 9, 2]
 // Exports: closeFastConnectSocket, createFastConnectSocket, getLastFastConnectIdentifyUserId, identifyWebSocket
 
 // Module 15 (fast_connect)
@@ -12,10 +12,10 @@ import react_native from "react-native" /* 17 */;
 import KvCacheVersionConstants from "KvCacheVersionConstants" /* 499 */;
 import QosToken from "QosToken" /* 500 */;
 import discord_common_AnalyticsUtilsAll from "discord_common/AnalyticsUtils" /* 1266 */;
-import isCacheEnabled from "isCacheEnabled" /* 9744 */;
-import RequestGatewaySocketAll from "RequestGatewaySocket" /* 10992 */;
-import GatewayCapabilities from "GatewayCapabilities" /* 15504 */;
-import react_nativeDefault from "react-native" /* 16047 */;
+import isCacheEnabled from "isCacheEnabled" /* 9760 */;
+import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11010 */;
+import GatewayCapabilities from "GatewayCapabilities" /* 15530 */;
+import react_nativeDefault from "react-native" /* 16074 */;
 import checkEnv from "checkEnv" /* 16 */;
 import size from "module_2" /* 2 */;
 
@@ -23,7 +23,7 @@ function createFastConnectSocket() {
   let obj;
   let obj3;
   if (null != window.WebSocket) {
-    obj = obj3(15486);
+    obj = obj3(15512);
     const constants = obj.getConstants();
     let flag;
     if (constants != null) {
@@ -43,7 +43,7 @@ function createFastConnectSocket() {
     obj.log(`[FAST CONNECT] ${tmp7}`);
     const _Date = Date;
     let closure_0 = Date.now();
-    const tmp9 = obj3(15474)(combined);
+    const tmp9 = obj3(15500)(combined);
     const _parseFloat = parseFloat;
     const parsed = parseFloat(tmp9._socketId);
     const _isNaN = isNaN;
@@ -51,7 +51,7 @@ function createFastConnectSocket() {
     if (isNaN(parsed)) {
       obj2.log("[FAST CONNECT] Unable to create socketId from NaN value ", tmp9._socketId);
     } else {
-      const tmp3Result = obj3(15486);
+      const tmp3Result = obj3(15512);
       if (flag) {
         const result = tmp3Result.enableZstdStreamSupport(parsed);
       } else {

@@ -1,14 +1,14 @@
-// Module ID: 16538
-// Function ID: 16539
+// Module ID: 16525
+// Function ID: 16526
 // Name: UserProfileEditingAccessibilityUtils
-// Dependencies: [1113, 16539, 10407, 3368, 7306, 2]
-// Exports: getAvatarAccessibleValue, getBannerAccessibleValue, getDisplayNameStyleAccessibleValue
+// Dependencies: [1113, 16526, 10420, 3369, 7320, 2]
+// Exports: getAvatarAccessibleValue, getAvatarDecorationAccessibleValue, getBannerAccessibleValue, getDisplayNameStyleAccessibleValue
 
-// Module 16538 (UserProfileEditingAccessibilityUtils)
+// Module 16525 (UserProfileEditingAccessibilityUtils)
 import intl5 from "intl" /* 1113 */;
-import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7306 */;
-import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 10407 */;
-import getDisplayNameStylesFontNameDefault from "getDisplayNameStylesFontName" /* 16539 */;
+import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7320 */;
+import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 10420 */;
+import getDisplayNameStylesFontNameDefault from "getDisplayNameStylesFontName" /* 16526 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/UserProfileEditingAccessibilityUtils.tsx");
@@ -25,7 +25,7 @@ export function getDisplayNameStyleAccessibleValue(displayNameStyles) {
     let OpWJ3f = useDisplayNameStylesEffectConfigs.DISPLAY_NAME_STYLES_EFFECT_NAMES[displayNameStyles.effectId];
     const tmp7 = importDefault;
     if (OpWJ3f == null) {
-      OpWJ3f = tmp7(3368).OpWJ3f;
+      OpWJ3f = tmp7(3369).OpWJ3f;
     }
     const colors = displayNameStyles.colors;
     const stringResult1 = string(OpWJ3f);
@@ -79,4 +79,17 @@ export function getAvatarAccessibleValue(avatarChange, avatar) {
   }
   const intl3 = intl5.intl;
   description = intl3.string(intl5.t["3Xph0/"]);
+}
+export function getAvatarDecorationAccessibleValue(productName) {
+  productName = productName.productName;
+  if (null == productName.avatarDecorationPreview) {
+    const intl2 = intl5.intl;
+    productName = intl2.string(intl5.t["3Xph0/"]);
+  } else if (null == productName) {
+    const intl = intl5.intl;
+    const string = intl.string;
+    const t = intl5.t;
+    productName = string(tmp ? t.SZPJG4 : t.K77yQe);
+  }
+  return productName;
 }

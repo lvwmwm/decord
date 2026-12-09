@@ -1,17 +1,17 @@
-// Module ID: 13581
-// Function ID: 13582
+// Module ID: 13605
+// Function ID: 13606
 // Name: ChatPlaceholderRow
-// Dependencies: [19, 17, 21, 1188, 5189, 575, 13580, 13220, 2]
+// Dependencies: [19, 17, 21, 1188, 5204, 575, 13604, 13245, 2]
 
-// Module 13581 (ChatPlaceholderRow)
+// Module 13605 (ChatPlaceholderRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import getChatPlaceholderRowWidthDefault from "getChatPlaceholderRowWidth" /* 13220 */;
-import getChatPlaceholderRowHeight from "getChatPlaceholderRowHeight" /* 13580 */;
+import getChatPlaceholderRowWidthDefault from "getChatPlaceholderRowWidth" /* 13245 */;
+import getChatPlaceholderRowHeight from "getChatPlaceholderRowHeight" /* 13604 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
 
 let c3;

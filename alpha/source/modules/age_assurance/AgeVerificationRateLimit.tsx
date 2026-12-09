@@ -1,24 +1,24 @@
-// Module ID: 8035
-// Function ID: 8036
+// Module ID: 8049
+// Function ID: 8050
 // Name: AgeVerificationRateLimit
-// Dependencies: [19, 1287, 1113, 3564, 572, 2]
+// Dependencies: [19, 1287, 1113, 3567, 572, 2]
 // Exports: clearAgeVerificationRateLimit, getRateLimitRetryAfterSeconds, getRateLimitToastMessage, setAgeVerificationRateLimited, useIsAgeVerificationRateLimited
 
-// Module 8035 (AgeVerificationRateLimit)
+// Module 8049 (AgeVerificationRateLimit)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl2 from "intl" /* 1113 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import _modDef3564 from "module_3564" /* 3564 */;
+import _modDef3567 from "module_3567" /* 3567 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
-const f93942 = (fn) => fn();
-const f93943 = (item) => {
+const f94232 = (fn) => fn();
+const f94233 = (item) => {
   const obj = closure_1_1(closure_1_2[4]);
   return obj.unsubscribe(item, closure_1_9);
 };
 function notify() {
-  const item = set.forEach(f93942);
+  const item = set.forEach(f94232);
 }
 function handleForeground() {
   let tmp2 = 0 === c4;
@@ -34,11 +34,11 @@ function handleForeground() {
       clearTimeout(c5);
       c5 = null;
     }
-    const item = closure_7.forEach(f93943);
+    const item = closure_7.forEach(f94233);
     flag = true;
   }
   if (flag) {
-    const item1 = set.forEach(f93942);
+    const item1 = set.forEach(f94232);
   }
 }
 function isAgeVerificationRateLimited() {
@@ -55,7 +55,7 @@ function isAgeVerificationRateLimited() {
       clearTimeout(c5);
       c5 = null;
     }
-    const item = closure_7.forEach(f93943);
+    const item = closure_7.forEach(f94233);
     flag = true;
   }
   if (flag) {
@@ -95,14 +95,14 @@ export function getRateLimitRetryAfterSeconds(arg0) {
 }
 export function getRateLimitToastMessage() {
   const intl = intl2.intl;
-  return intl.formatToPlainString(_modDef3564.XtOb8Q, {});
+  return intl.formatToPlainString(_modDef3567.XtOb8Q, {});
 }
 export { isAgeVerificationRateLimited };
 export function setAgeVerificationRateLimited(c2) {
   let closure_5;
   let timeout;
   let tmp2;
-  const f93944 = () => {
+  const f94234 = () => {
     let timeout = null;
     let tmp2 = 0 === c4;
     if (!tmp2) {
@@ -117,11 +117,11 @@ export function setAgeVerificationRateLimited(c2) {
         clearTimeout(timeout);
         timeout = null;
       }
-      const item = closure_1_7.forEach(f93943);
+      const item = closure_1_7.forEach(f94233);
       flag = true;
     }
     if (flag) {
-      const item1 = set.forEach(f93942);
+      const item1 = set.forEach(f94232);
     } else if (0 !== c4) {
       if (null != timeout) {
         const _clearTimeout2 = clearTimeout;
@@ -130,7 +130,7 @@ export function setAgeVerificationRateLimited(c2) {
       const _setTimeout = setTimeout;
       const _Math = Math;
       const _Date2 = Date;
-      timeout = setTimeout(f93944, Math.max(0, c4 - Date.now()));
+      timeout = setTimeout(f94234, Math.max(0, c4 - Date.now()));
     }
   };
   const sum = Date.now() + 1000 * c2;
@@ -143,14 +143,14 @@ export function setAgeVerificationRateLimited(c2) {
     let _setTimeout = setTimeout;
     let _Math = Math;
     let _Date = Date;
-    timeout = setTimeout(f93944, Math.max(0, c4 - Date.now()));
+    timeout = setTimeout(f94234, Math.max(0, c4 - Date.now()));
     if (0 === tmp2) {
       let item = closure_7.forEach((item) => {
         const obj = DispatcherDefault;
         return obj.subscribe(item, handleForeground);
       });
     }
-    let item1 = set.forEach(f93942);
+    let item1 = set.forEach(f94232);
   }
 }
 export function clearAgeVerificationRateLimit() {
@@ -167,7 +167,7 @@ export function clearAgeVerificationRateLimit() {
       clearTimeout(c5);
       c5 = null;
     }
-    const item = closure_7.forEach(f93943);
+    const item = closure_7.forEach(f94233);
     flag = true;
   }
   if (flag) {
@@ -181,9 +181,9 @@ export function clearAgeVerificationRateLimit() {
     clearTimeout(c5);
     c5 = null;
   }
-  const item1 = closure_7.forEach(f93943);
+  const item1 = closure_7.forEach(f94233);
   if (tmp14) {
-    const item2 = set.forEach(f93942);
+    const item2 = set.forEach(f94232);
   }
 }
 export function useIsAgeVerificationRateLimited() {

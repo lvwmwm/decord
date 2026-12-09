@@ -1,13 +1,13 @@
-// Module ID: 11701
-// Function ID: 11702
+// Module ID: 11733
+// Function ID: 11734
 // Name: usePinotMemberNotice
-// Dependencies: [19, 11702, 11700, 9163, 11703, 11704, 504, 11708, 2]
+// Dependencies: [19, 11734, 11732, 9179, 11735, 11736, 504, 11740, 2]
 // Exports: usePinotMemberNotice
 
-// Module 11701 (usePinotMemberNotice)
-import PinotMemberNoticeActionCreators from "PinotMemberNoticeActionCreators" /* 11708 */;
+// Module 11733 (usePinotMemberNotice)
+import PinotMemberNoticeActionCreators from "PinotMemberNoticeActionCreators" /* 11740 */;
 import react from "react" /* 19 */;
-import PinotMemberNoticeAckStore from "PinotMemberNoticeAckStore" /* 11702 */;
+import PinotMemberNoticeAckStore from "PinotMemberNoticeAckStore" /* 11734 */;
 import size from "module_2" /* 2 */;
 
 let closure_4 = { visible: false };

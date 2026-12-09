@@ -1,9 +1,9 @@
-// Module ID: 11922
-// Function ID: 11923
+// Module ID: 11957
+// Function ID: 11958
 // Name: GuildRoomTypes
 // Dependencies: [2]
 
-// Module 11922 (GuildRoomTypes)
+// Module 11957 (GuildRoomTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_rooms/GuildRoomTypes.tsx");

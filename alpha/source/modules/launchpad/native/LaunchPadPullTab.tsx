@@ -1,18 +1,18 @@
-// Module ID: 19815
-// Function ID: 19816
+// Module ID: 19877
+// Function ID: 19878
 // Name: LaunchPadPullTab
-// Dependencies: [19, 17, 11781, 12883, 21, 5189, 575, 18910, 1658, 12918, 19816, 5722, 1113, 19731, 15876, 2]
+// Dependencies: [19, 17, 11814, 12909, 21, 5204, 575, 18960, 1659, 12943, 19878, 5736, 1113, 19786, 15903, 2]
 
-// Module 19815 (LaunchPadPullTab)
+// Module 19877 (LaunchPadPullTab)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import ChatInputConstants from "ChatInputConstants" /* 12883 */;
-import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 12918 */;
-import useLaunchPadPullTabMinimizedDefault from "useLaunchPadPullTabMinimized" /* 19816 */;
+import ChatInputConstants from "ChatInputConstants" /* 12909 */;
+import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 12943 */;
+import useLaunchPadPullTabMinimizedDefault from "useLaunchPadPullTabMinimized" /* 19878 */;
 import react from "react" /* 19 */;
-import LaunchPadConstants from "LaunchPadConstants" /* 11781 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import LaunchPadConstants from "LaunchPadConstants" /* 11814 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
 
 let LAUNCH_PAD_PULL_TAB_BORDER_RADIUS;
@@ -27,9 +27,9 @@ let obj3;
 let size;
 let tmp2;
 let unpackModuleId;
-const _modDef1658 = tmp2(1658);
-const useAnimatedKeyboardHeightDefault = tmp2(18910);
-const showLaunchPadDefault = tmp2(19731);
+const _modDef1659 = tmp2(1659);
+const useAnimatedKeyboardHeightDefault = tmp2(18960);
+const showLaunchPadDefault = tmp2(19786);
 const Pressable = react_native.Pressable;
 ({ LAUNCH_PAD_MARGIN: closure_4, LAUNCH_PAD_PULL_TAB_BORDER_RADIUS } = LaunchPadConstants);
 const LAUNCH_PAD_PULL_TAB_HEIGHT = LaunchPadConstants.LAUNCH_PAD_PULL_TAB_HEIGHT;
@@ -88,18 +88,18 @@ const memoResult = react.memo(function LaunchPadPullTab(gestureState) {
   const backgroundColor2 = tmp.pullTabOpened.backgroundColor;
   const tmp5 = useLaunchPadPullTabMinimizedDefault({ launchPadSharedState, launchPadPullTabState });
   let items = [closure_17, tmp5, gestureState, closure_8, , , , , , , , , , , ];
-  const useAnimatedStyle = updaters(1658).useAnimatedStyle;
-  const tmp7 = updaters(1658);
-  items[4] = updaters(1658).interpolate;
+  const useAnimatedStyle = updaters(1659).useAnimatedStyle;
+  const tmp7 = updaters(1659);
+  items[4] = updaters(1659).interpolate;
   items[5] = launchPadSharedState;
   items[6] = tmp4;
   items[7] = launchPadPullTabState;
   items[8] = LAUNCH_PAD_PULL_TAB_BORDER_RADIUS;
-  items[9] = updaters(1658).interpolateColor;
+  items[9] = updaters(1659).interpolateColor;
   items[10] = closure_4;
   items[11] = backgroundColor;
   items[12] = backgroundColor2;
-  items[13] = updaters(5722).withSpring;
+  items[13] = updaters(5736).withSpring;
   items[14] = closure_11;
   let c0;
   let c1;
@@ -173,12 +173,12 @@ const memoResult = react.memo(function LaunchPadPullTab(gestureState) {
   LaunchPadPullTabTsx3.__initData = tmp9;
   const animatedStyle = useAnimatedStyle(LaunchPadPullTabTsx3);
   const tmp25 = useAnimatedKeyboardHeightDefault();
-  const tmp6Result = updaters(1658);
+  const tmp6Result = updaters(1659);
   const sharedValue = tmp6Result.useSharedValue(undefined);
   let items2 = [closure_15, tmp25];
   c0 = undefined;
   [tmp28, tmp29] = items2;
-  const tmp6Result2 = updaters(1658);
+  const tmp6Result2 = updaters(1659);
   class LaunchPadPullTabTsx1 {
     constructor() {
       return _undefined.get();
@@ -190,7 +190,7 @@ const memoResult = react.memo(function LaunchPadPullTab(gestureState) {
   LaunchPadPullTabTsx1.__initData = tmp28;
   const items4 = [closure_16, launchPadSharedState, updaters, sharedValue, launchPadPullTabState, CHAT_INPUT_HEIGHT, tmp8, , , ];
   const useAnimatedReaction = tmp6Result2.useAnimatedReaction;
-  items4[7] = updaters(12918).getWindowDimensionsWorklet;
+  items4[7] = updaters(12943).getWindowDimensionsWorklet;
   items4[8] = LAUNCH_PAD_PULL_TAB_HEIGHT;
   items4[9] = closure_10;
   c0 = undefined;
@@ -267,7 +267,7 @@ const memoResult = react.memo(function LaunchPadPullTab(gestureState) {
     onPress: showLaunchPadDefault,
     children: null
   };
-  const View = _modDef1658.View;
+  const View = _modDef1659.View;
   intl = tmp6(1113).intl;
   return <View style={items6}>{null}</View>;
 });

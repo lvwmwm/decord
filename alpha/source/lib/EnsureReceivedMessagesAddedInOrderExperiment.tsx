@@ -1,10 +1,10 @@
-// Module ID: 6507
-// Function ID: 6508
+// Module ID: 6521
+// Function ID: 6522
 // Name: EnsureReceivedMessagesAddedInOrderExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1453, 2]
 
-// Module 6507 (EnsureReceivedMessagesAddedInOrderExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 6521 (EnsureReceivedMessagesAddedInOrderExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

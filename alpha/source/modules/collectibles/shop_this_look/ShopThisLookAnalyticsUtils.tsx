@@ -1,13 +1,13 @@
-// Module ID: 15666
-// Function ID: 15667
+// Module ID: 15695
+// Function ID: 15696
 // Name: ShopThisLookAnalyticsUtils
-// Dependencies: [1071, 2117, 1258, 2]
+// Dependencies: [1071, 2118, 1258, 2]
 // Exports: trackShopThisLookMenuAction, trackShopThisLookRowAction
 
-// Module 15666 (ShopThisLookAnalyticsUtils)
+// Module 15695 (ShopThisLookAnalyticsUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

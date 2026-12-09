@@ -1,14 +1,14 @@
-// Module ID: 10430
-// Function ID: 10431
+// Module ID: 10443
+// Function ID: 10444
 // Name: createOrReuseGiftOrder
-// Dependencies: [5, 19, 5937, 1391, 1082, 3, 1381, 8667, 10067, 5985, 2174, 5000, 2]
+// Dependencies: [5, 19, 5951, 1391, 1082, 3, 1381, 8683, 10081, 5999, 2175, 5016, 2]
 // Exports: useCreateOrReuseGiftOrder
 
-// Module 10430 (createOrReuseGiftOrder)
+// Module 10443 (createOrReuseGiftOrder)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1082 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import PaymentConstants from "PaymentConstants" /* 5937 */;
+import PaymentConstants from "PaymentConstants" /* 5951 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -24,7 +24,7 @@ let result = size.fileFinishedImporting("modules/payments/native/utils/createOrR
 
 export function useCreateOrReuseGiftOrder(GiftPurchaseButton) {
   let mobileStoreFront;
-  let obj = mobileStoreFront(10067);
+  let obj = mobileStoreFront(10081);
   mobileStoreFront = obj.useMobileStoreFront();
   const useCallback = react.useCallback;
   let closure_0 = _asyncToGenerator(async function(arg0, value) {
@@ -95,7 +95,7 @@ export function useCreateOrReuseGiftOrder(GiftPurchaseButton) {
             country = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else {
           let error;

@@ -1,9 +1,9 @@
-// Module ID: 7950
-// Function ID: 7951
+// Module ID: 7964
+// Function ID: 7965
 // Name: Constants
 // Dependencies: [2]
 
-// Module 7950 (Constants)
+// Module 7964 (Constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/safety_common/Constants.tsx");

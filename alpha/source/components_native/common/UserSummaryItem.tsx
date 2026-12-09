@@ -1,18 +1,18 @@
-// Module ID: 11870
-// Function ID: 11871
+// Module ID: 11904
+// Function ID: 11905
 // Name: UserSummaryItem
-// Dependencies: [19, 17, 5101, 21, 5189, 575, 1188, 504, 1416, 5806, 1113, 5711, 2]
+// Dependencies: [19, 17, 5116, 21, 5204, 575, 1188, 504, 1416, 5820, 1113, 5725, 2]
 // Exports: default
 
-// Module 11870 (UserSummaryItem)
+// Module 11904 (UserSummaryItem)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5101 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import GuildMemberStore from "GuildMemberStore" /* 5116 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
 
 let avatarURL;

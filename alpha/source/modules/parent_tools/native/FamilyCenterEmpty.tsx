@@ -1,15 +1,15 @@
-// Module ID: 16862
-// Function ID: 16863
+// Module ID: 16900
+// Function ID: 16901
 // Name: FamilyCenterEmpty
-// Dependencies: [19, 17, 21, 5189, 5711, 2]
+// Dependencies: [19, 17, 21, 5204, 5725, 2]
 // Exports: default
 
-// Module 16862 (FamilyCenterEmpty)
+// Module 16900 (FamilyCenterEmpty)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import Text_Text from "Text/Text" /* 5711 */;
+import Text_Text from "Text/Text" /* 5725 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;

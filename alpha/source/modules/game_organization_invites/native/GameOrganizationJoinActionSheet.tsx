@@ -1,21 +1,21 @@
-// Module ID: 12283
-// Function ID: 12284
+// Module ID: 12319
+// Function ID: 12320
 // Name: GameOrganizationJoinActionSheet
-// Dependencies: [19, 17, 2170, 1389, 11498, 21, 5189, 575, 12245, 504, 12238, 7616, 12284, 5620, 12239, 12246, 1266, 7599, 7598, 10742, 1113, 2680, 5710, 7623, 1188, 5725, 9446, 2]
+// Dependencies: [19, 17, 2171, 1389, 11517, 21, 5204, 575, 12280, 12281, 504, 12273, 7630, 12320, 5634, 12274, 12282, 1266, 7613, 7612, 10755, 1113, 2681, 5724, 7637, 1188, 5739, 9462, 2]
 // Exports: default
 
-// Module 12283 (GameOrganizationJoinActionSheet)
+// Module 12319 (GameOrganizationJoinActionSheet)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
-import openGameOrganizationJoinModalDefault from "openGameOrganizationJoinModal" /* 12239 */;
-import prefetchGameOrganizationAccountLinkStateDefault from "prefetchGameOrganizationAccountLinkState" /* 12284 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import openGameOrganizationJoinModalDefault from "openGameOrganizationJoinModal" /* 12274 */;
+import prefetchGameOrganizationAccountLinkStateDefault from "prefetchGameOrganizationAccountLinkState" /* 12320 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ApplicationStore from "ApplicationStore" /* 2170 */;
+import ApplicationStore from "ApplicationStore" /* 2171 */;
 import UserStore from "UserStore" /* 1389 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11498 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11517 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
 
 let c10;
@@ -59,27 +59,33 @@ export default function GameOrganizationJoinActionSheet(code) {
   let obj16;
   let obj20;
   let obj6;
-  let tmp19;
+  let tmp22;
   code = code.code;
   const analyticsLocations = code.analyticsLocations;
-  let id;
+  let id1;
   let gameOrganizationAccountLinkStatus;
   let startAuthorization;
   const tmp = closure_12();
-  const tmp4 = analyticsLocations(id[8])(code);
-  id = undefined;
+  const tmp4 = analyticsLocations(id1[8])(code);
+  let id;
+  const tmp5 = analyticsLocations(id1[9]);
   if (tmp4 != null) {
     id = tmp4.application.id;
   }
-  let obj = code(tmp3[9]);
+  id1 = undefined;
+  const tmp5Result = tmp5(id);
+  if (tmp4 != null) {
+    id1 = tmp4.application.id;
+  }
+  let obj = code(tmp3[10]);
   const items = [ApplicationStore];
-  const stateFromStores = obj.useStateFromStores(items, () => ApplicationStore.getApplication(id));
-  let obj2 = code(tmp3[9]);
+  const stateFromStores = obj.useStateFromStores(items, () => ApplicationStore.getApplication(id1));
+  let obj2 = code(tmp3[10]);
   const items1 = [UserStore];
   const stateFromStores1 = obj2.useStateFromStores(items1, () => currentUser.getCurrentUser());
-  const obj4 = code(id[10]);
-  gameOrganizationAccountLinkStatus = obj4.useGameOrganizationAccountLinkStatus(id);
-  startAuthorization = tmp2(tmp3[11])(stateFromStores).startAuthorization;
+  const obj4 = code(id1[11]);
+  gameOrganizationAccountLinkStatus = obj4.useGameOrganizationAccountLinkStatus(id1);
+  startAuthorization = tmp2(tmp3[12])(stateFromStores).startAuthorization;
   const items2 = [code];
   const effect = gameOrganizationAccountLinkStatus.useEffect(() => {
     prefetchGameOrganizationAccountLinkStateDefault(code);
@@ -99,7 +105,7 @@ export default function GameOrganizationJoinActionSheet(code) {
     const obj2 = {
       analyticsLocations,
       onSuccess() {
-        return analyticsLocations(id[14])(code);
+        return analyticsLocations(id1[15])(code);
       }
     };
     startAuthorization(obj2);
@@ -108,13 +114,13 @@ export default function GameOrganizationJoinActionSheet(code) {
     LINK_ACCOUNT = constants.LINK_ACCOUNT;
   } else {
     LINK_ACCOUNT = null;
-    const tmp12 = "error" !== gameOrganizationAccountLinkStatus && "link_unavailable" !== gameOrganizationAccountLinkStatus;
-    if (!tmp12) {
+    const tmp15 = "error" !== gameOrganizationAccountLinkStatus && "link_unavailable" !== gameOrganizationAccountLinkStatus;
+    if (!tmp15) {
       LINK_ACCOUNT = constants.LINK_UNAVAILABLE;
     }
   }
-  const obj3 = { invite: tmp4, step: LINK_ACCOUNT, type: code(id[16]).ImpressionTypes.HALFSHEET, accountLinkRequired: true };
-  const tmp2Result = analyticsLocations(id[15]);
+  const obj3 = { invite: tmp4, step: LINK_ACCOUNT, type: code(id1[17]).ImpressionTypes.HALFSHEET, accountLinkRequired: true };
+  const tmp2Result = analyticsLocations(id1[16]);
   tmp2Result(obj3);
   if (null == tmp4) {
     return null;
@@ -124,16 +130,13 @@ export default function GameOrganizationJoinActionSheet(code) {
         if ("error" !== gameOrganizationAccountLinkStatus) {
           if ("link_unavailable" !== gameOrganizationAccountLinkStatus) {
             if ("needs_link" === gameOrganizationAccountLinkStatus) {
-              let str3 = tmp4.displayNoun;
-              if (str3 == null) {
-                str3 = "other";
-              }
-              const obj5 = { header: closure_10(code(id[18]).BottomSheetTitleHeader, { title: null }), illustration: tmp19(Stack, obj6), title: intl.formatToPlainString(analyticsLocations(id[21]).a1DdcF, obj13), description: intl2.formatToPlainString(analyticsLocations(id[21])["xd+PSv"], obj14), actions: closure_10(Button, obj15) };
-              const PromoSheet = tmp6(tmp3[19]).PromoSheet;
-              obj6 = { direction: "horizontal", justify: "center", align: "center", spacing: analyticsLocations(id[7]).space.PX_10, children: items5 };
-              Stack = tmp6(tmp3[22]).Stack;
-              const obj7 = { game: stateFromStores, size: code(id[23]).GameIconSizes.LARGE };
-              const tmp2Result2 = analyticsLocations(id[23]);
+              const displayNoun = tmp5Result.displayNoun;
+              const obj5 = { header: closure_10(code(id1[19]).BottomSheetTitleHeader, { title: null }), illustration: tmp22(Stack, obj6), title: intl.formatToPlainString(analyticsLocations(id1[22]).a1DdcF, obj13), description: intl2.formatToPlainString(analyticsLocations(id1[22])["xd+PSv"], obj14), actions: closure_10(Button, obj15) };
+              const PromoSheet = tmp9(tmp3[20]).PromoSheet;
+              obj6 = { direction: "horizontal", justify: "center", align: "center", spacing: analyticsLocations(id1[7]).space.PX_10, children: items5 };
+              Stack = tmp9(tmp3[23]).Stack;
+              const obj7 = { game: stateFromStores, size: code(id1[24]).GameIconSizes.LARGE };
+              const tmp2Result2 = analyticsLocations(id1[24]);
               items5 = [closure_10(tmp2Result2, obj7), , ];
               const obj8 = { style: tmp.linkDots, children: items6 };
               const obj9 = { style: tmp.linkDot };
@@ -144,44 +147,44 @@ export default function GameOrganizationJoinActionSheet(code) {
               items6[2] = closure_10(closure_5, obj11);
               items5[1] = closure_11(closure_5, obj8);
               let avatarSource;
-              const Avatar = tmp6(tmp3[24]).Avatar;
-              tmp19 = closure_11;
+              const Avatar = tmp9(tmp3[25]).Avatar;
+              tmp22 = closure_11;
               if (stateFromStores1 != null) {
                 avatarSource = stateFromStores1.getAvatarSource(undefined);
               }
               if (avatarSource == null) {
                 avatarSource = null;
               }
-              const obj12 = { source: avatarSource, size: code(id[24]).AvatarSizes.XXLARGE };
+              const obj12 = { source: avatarSource, size: code(id1[25]).AvatarSizes.XXLARGE };
               items5[2] = closure_10(Avatar, obj12);
-              intl = tmp6(tmp3[20]).intl;
-              obj13 = { gameName: tmp4.application.name, displayNoun: str3 };
-              intl2 = tmp6(tmp3[20]).intl;
-              obj14 = { displayNoun: str3 };
-              obj15 = { text: intl3.string(analyticsLocations(id[21]).qD9GKX), icon: closure_10(ExperimentalGameControllerLinkIcon, obj16), iconPosition: "start", size: "lg", onPress: callback };
-              Button = tmp6(tmp3[25]).Button;
-              intl3 = tmp6(tmp3[20]).intl;
-              obj16 = { size: "sm", color: analyticsLocations(id[7]).colors.WHITE };
-              ExperimentalGameControllerLinkIcon = tmp6(tmp3[26]).ExperimentalGameControllerLinkIcon;
+              intl = tmp9(tmp3[21]).intl;
+              obj13 = { gameName: tmp4.application.name, displayNoun };
+              intl2 = tmp9(tmp3[21]).intl;
+              obj14 = { displayNoun };
+              obj15 = { text: intl3.string(analyticsLocations(id1[22]).qD9GKX), icon: closure_10(ExperimentalGameControllerLinkIcon, obj16), iconPosition: "start", size: "lg", onPress: callback };
+              Button = tmp9(tmp3[26]).Button;
+              intl3 = tmp9(tmp3[21]).intl;
+              obj16 = { size: "sm", color: analyticsLocations(id1[7]).colors.WHITE };
+              ExperimentalGameControllerLinkIcon = tmp9(tmp3[27]).ExperimentalGameControllerLinkIcon;
               return closure_10(PromoSheet, obj5);
             }
           }
         }
-        const obj17 = { header: closure_10(code(id[18]).BottomSheetTitleHeader, { title: null }), title: intl4.string(code(id[20]).t.R0RpRX), description: formatToPlainStringResult };
-        const PromoSheet2 = tmp6(tmp3[19]).PromoSheet;
-        intl4 = tmp6(tmp3[20]).intl;
+        const obj17 = { header: closure_10(code(id1[19]).BottomSheetTitleHeader, { title: null }), title: intl4.string(code(id1[21]).t.R0RpRX), description: formatToPlainStringResult };
+        const PromoSheet2 = tmp9(tmp3[20]).PromoSheet;
+        intl4 = tmp9(tmp3[21]).intl;
         formatToPlainStringResult = undefined;
-        const tmp23 = closure_10;
+        const tmp26 = closure_10;
         if ("link_unavailable" === gameOrganizationAccountLinkStatus) {
-          const intl5 = tmp6(tmp3[20]).intl;
+          const intl5 = tmp9(tmp3[21]).intl;
           const obj18 = { gameName: tmp4.application.name };
-          formatToPlainStringResult = intl5.formatToPlainString(tmp2(tmp3[21]).yoPvEj, obj18);
+          formatToPlainStringResult = intl5.formatToPlainString(tmp2(tmp3[22]).yoPvEj, obj18);
         }
-        return tmp23(PromoSheet2, obj17);
+        return tmp26(PromoSheet2, obj17);
       }
     }
-    const obj19 = { startExpanded: true, header: closure_10(code(id[18]).BottomSheetTitleHeader, { title: null }), children: closure_10(startAuthorization, obj20) };
-    const BottomSheet = tmp6(tmp3[17]).BottomSheet;
+    const obj19 = { startExpanded: true, header: closure_10(code(id1[19]).BottomSheetTitleHeader, { title: null }), children: closure_10(startAuthorization, obj20) };
+    const BottomSheet = tmp9(tmp3[18]).BottomSheet;
     obj20 = { style: tmp.loading };
     return closure_10(BottomSheet, obj19);
   }

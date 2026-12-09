@@ -1,17 +1,17 @@
-// Module ID: 18988
-// Function ID: 18989
+// Module ID: 19039
+// Function ID: 19040
 // Name: conjureGamePickerOptions
-// Dependencies: [19, 2144, 2164, 12167, 504, 9618, 18969, 2]
+// Dependencies: [19, 2145, 2165, 12202, 504, 9634, 19020, 2]
 // Exports: conjureGamePickerOptions, useConjureGameNameLookup, useConjureGameOptions
 
-// Module 18988 (conjureGamePickerOptions)
+// Module 19039 (conjureGamePickerOptions)
 import get_initialized from "get initialized" /* 504 */;
-import _extends from "_extends" /* 9618 */;
-import GamesActionCreatorsDefault from "GamesActionCreators" /* 12167 */;
-import useConjureSettingPickerOptions from "useConjureSettingPickerOptions" /* 18969 */;
+import _extends from "_extends" /* 9634 */;
+import GamesActionCreatorsDefault from "GamesActionCreators" /* 12202 */;
+import useConjureSettingPickerOptions from "useConjureSettingPickerOptions" /* 19020 */;
 import react from "react" /* 19 */;
-import RunningGameStore from "RunningGameStore" /* 2144 */;
-import DetectableGameStore from "DetectableGameStore" /* 2164 */;
+import RunningGameStore from "RunningGameStore" /* 2145 */;
+import DetectableGameStore from "DetectableGameStore" /* 2165 */;
 import size from "module_2" /* 2 */;
 
 let detectableGame, runningGames, set;

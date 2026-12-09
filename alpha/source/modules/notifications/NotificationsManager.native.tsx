@@ -1,25 +1,25 @@
-// Module ID: 20306
-// Function ID: 20307
+// Module ID: 20365
+// Function ID: 20366
 // Name: NotificationsManager
-// Dependencies: [5, 5123, 502, 5038, 6049, 13314, 1071, 6530, 13319, 5620, 20307, 2124, 1266, 2174, 6544, 13321, 10843, 1258, 1381, 7566, 17543, 1091, 2]
+// Dependencies: [5, 5138, 502, 5053, 6063, 13338, 1071, 6544, 13343, 5634, 20366, 2125, 1266, 2175, 6558, 13345, 10861, 1258, 1381, 7580, 17565, 1091, 2]
 
-// Module 20306 (NotificationsManager)
+// Module 20365 (NotificationsManager)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import asyncRequire from "asyncRequire" /* 2124 */;
-import _modDef2174 from "module_2174" /* 2174 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6530 */;
-import react_nativeDefault from "react-native" /* 6544 */;
-import PushNotificationPermissionStore2 from "PushNotificationPermissionStore" /* 13314 */;
-import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13321 */;
+import asyncRequire from "asyncRequire" /* 2125 */;
+import _modDef2175 from "module_2175" /* 2175 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6544 */;
+import react_nativeDefault from "react-native" /* 6558 */;
+import PushNotificationPermissionStore2 from "PushNotificationPermissionStore" /* 13338 */;
+import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13345 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5123 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5138 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6049 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6063 */;
 import Constants from "Constants" /* 1071 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13319 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13343 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
 import size from "module_2" /* 2 */;
 
 const PushNotificationPermissionStore = PushNotificationPermissionStore2;
@@ -36,7 +36,7 @@ function haveNotSeenPromptSince(arg0, arg1) {
   if (!tmp2) {
     let tmp4;
     if (items.includes(arg0)) {
-      obj = _modDef2174();
+      obj = _modDef2175();
       tmp4 = obj.diff(tmp, "days") >= 1;
     }
     tmp2 = tmp4;
@@ -180,7 +180,7 @@ function showPrompt(arg0, arg1, arg2) {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     const obj2 = { impressionName: discord_common_AnalyticsUtils.ImpressionNames.PUSH_NOTIFICATION_REACTIVATION_PROMPT, impressionProperties: { action_location: location }, location };
     ActionSheetActionCreatorsDefault;
-    const tmp3 = asyncRequire(20307, dependencyMap.paths);
+    const tmp3 = asyncRequire(20366, dependencyMap.paths);
     openLazy(tmp3, gesture, obj2);
   }, arg2);
 }
@@ -393,7 +393,7 @@ class NotificationsManager extends AutomaticLifecycleManager {
                 ({ message: c0, optimistic: c1, isPushNotification: c2, sendMessageOptions: c3 } = closure_0);
                 c3 = 1;
                 c4 = 1;
-                return { value: "formatToPlainString", done: true };
+                return { value: "formatToPlainString", done: null };
               }
             } else {
               let tmp5;
@@ -487,7 +487,7 @@ class NotificationsManager extends AutomaticLifecycleManager {
                 invite = invite.invite;
                 c4 = 1;
                 c5 = 1;
-                return { value: "formatToPlainString", done: true };
+                return { value: "formatToPlainString", done: null };
               }
             } else {
               let tmp5;
@@ -563,8 +563,6 @@ class NotificationsManager extends AutomaticLifecycleManager {
       return closure_0(...arguments);
     };
     _asyncToGenerator(async (arg0) => {
-      let closure_1;
-      let closure_2;
       let constants;
       let constants2;
       let constants3;
@@ -572,55 +570,91 @@ class NotificationsManager extends AutomaticLifecycleManager {
       let c3 = 0;
       let c4 = 0;
       const iter = (async (arg0, value) => {
-        let tmp5;
-        if (1 === c3) {
-          if (arg0 === 1) {
-            c4 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c4 = 3;
-            return { value, done: true };
-          } else {
-            tmp5 = relationship.type === constants2.PENDING_OUTGOING;
-            if (tmp5) {
-              c3 = 2;
-              c4 = 1;
-              const obj5 = { value: closure_1_18(constants.FRIEND_REQUEST_SENT), done: false };
-              return obj5;
-            }
-          }
-        } else if (2 === c3) {
-          if (arg0 === 1) {
-            c4 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c4 = 3;
-            return { value, done: true };
-          } else {
-            tmp5 = value;
-            if (!tmp5) {
-              c3 = 3;
-              c4 = 1;
-              const obj7 = { value: closure_1_20(constants.FRIEND_REQUEST_SENT), done: false };
-              return obj7;
-            }
-          }
-        } else if (arg0 === 1) {
+        if (c4 === 2) {
           c4 = 3;
-          throw value;
-        } else {
-          tmp5 = value;
-          if (arg0 === 2) {
-            c4 = 3;
+          throw new TypeError("Generator functions may not be called on executing generators");
+        } else if (tmp3 === 3) {
+          if (arg0 === 1) {
+            throw value;
+          } else if (arg0 === 2) {
             return { value, done: true };
+          } else {
+            return { value: "JSON", done: null };
+          }
+        } else {
+          try {
+            c4 = 2;
+            if (0 === c3) {
+              if (arg0 === 1) {
+                c4 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c4 = 3;
+                return { value, done: true };
+              } else {
+                closure_2 = tmp4;
+                closure_1 = tmp;
+                relationship = undefined;
+                relationship = relationship.relationship;
+                c3 = 1;
+                c4 = 1;
+                return { value: "formatToPlainString", done: null };
+              }
+            } else {
+              let tmp5;
+              if (1 === c3) {
+                if (arg0 === 1) {
+                  c4 = 3;
+                  throw value;
+                } else if (arg0 === 2) {
+                  c4 = 3;
+                  return { value, done: true };
+                } else {
+                  tmp5 = relationship.type === constants2.PENDING_OUTGOING;
+                  if (tmp5) {
+                    c3 = 2;
+                    c4 = 1;
+                    const obj5 = { value: closure_1_18(constants.FRIEND_REQUEST_SENT), done: false };
+                    return obj5;
+                  }
+                }
+              } else if (2 === c3) {
+                if (arg0 === 1) {
+                  c4 = 3;
+                  throw value;
+                } else if (arg0 === 2) {
+                  c4 = 3;
+                  return { value, done: true };
+                } else {
+                  tmp5 = value;
+                  if (!tmp5) {
+                    c3 = 3;
+                    c4 = 1;
+                    const obj7 = { value: closure_1_20(constants.FRIEND_REQUEST_SENT), done: false };
+                    return obj7;
+                  }
+                }
+              } else if (arg0 === 1) {
+                c4 = 3;
+                throw value;
+              } else {
+                tmp5 = value;
+                if (arg0 === 2) {
+                  c4 = 3;
+                  return { value, done: true };
+                }
+              }
+              if (tmp5) {
+                closure_1_23(constants.FRIEND_REQUEST_SENT, constants3.FRIEND_REQUEST_SENT, 100);
+              }
+              c4 = 3;
+              return { value: "JSON", done: null };
+            }
+          } catch (tmp18) {
+            c4 = 3;
+            throw tmp18;
           }
         }
-        if (tmp5) {
-          closure_1_23(constants.FRIEND_REQUEST_SENT, constants3.FRIEND_REQUEST_SENT, 100);
-        }
-        await "JSON";
-        relationship = relationship.relationship;
-        return "formatToPlainString";
       })();
       iter.next();
       return iter;
@@ -662,7 +696,7 @@ class NotificationsManager extends AutomaticLifecycleManager {
               closure_2 = undefined;
               c3 = 1;
               c4 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else {
             if (1 === c3) {

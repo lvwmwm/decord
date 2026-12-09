@@ -1,16 +1,18 @@
-// Module ID: 5896
-// Function ID: 5897
+// Module ID: 5910
+// Function ID: 5911
 // Name: handleURL
-// Dependencies: [5, 17, 5621, 1071, 3, 5897, 5898, 5899, 5900, 2073, 5901, 1113, 5931, 1381, 5620, 5934, 1384, 5935, 5970, 5971, 2]
+// Dependencies: [5, 17, 5635, 1071, 3, 5911, 5912, 5913, 5914, 2074, 5915, 1113, 5945, 1381, 5634, 5948, 1384, 5949, 5984, 5985, 2]
 // Exports: default
 
-// Module 5896 (handleURL)
+// Module 5910 (handleURL)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ActionSheetStore from "ActionSheetStore" /* 5621 */;
+import ActionSheetStore from "ActionSheetStore" /* 5635 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
+
+let closure_4;
 
 let metroImportDefault;
 let metroRequire;
@@ -23,7 +25,6 @@ function sanitizeURLPart(str) {
 }
 let obj = function _handleURL() {
   obj = _asyncToGenerator(async (arg0, arg1) => {
-    let closure_4;
     let closure_5;
     let closure_0 = arg0;
     let closure_1 = arg1;
@@ -33,12 +34,7 @@ let obj = function _handleURL() {
     let c6 = 0;
     let iter = (async (arg0, value) => {
       let constants;
-      let flag;
-      let flag2;
-      let navigationReplace;
-      let open;
-      let openInBrowser;
-      let tmp4;
+      let tmp;
       function tryHandleCustomScheme(tryHandleUniversalLink) {
         let protocol;
         let regex;
@@ -146,193 +142,253 @@ let obj = function _handleURL() {
         });
         return promise;
       }
-      if (1 === tmp4) {
+      if (c8 === 2) {
+        c8 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp3 === 3) {
         if (arg0 === 1) {
-          c8 = 3;
           throw value;
         } else if (arg0 === 2) {
-          c8 = 3;
-          let obj5 = { value, done: true };
-          return obj5;
+          let obj2 = { value, done: true };
+          return obj2;
         } else {
-          tryHandleUniversalLink = flag2;
-          if (tryHandleUniversalLink) {
-            if (tryHandleUniversalLink.startsWith("//")) {
-              tryHandleUniversalLink = closure_132_1(closure_132_2[15])(tryHandleUniversalLink);
+          return { value: "JSON", done: null };
+        }
+      } else {
+        try {
+          let flag;
+          let flag2;
+          let navigationReplace;
+          let closure_6;
+          let payload;
+          let logger;
+          let closure_9;
+          let closure_10;
+          let openInBrowser;
+          let num = 2;
+          c8 = 2;
+          let tmp4 = c7;
+          if (0 === c7) {
+            if (arg0 === 1) {
+              c8 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c8 = 3;
+              let obj3 = { value, done: true };
+              return obj3;
+            } else {
+              closure_4 = tmp;
+              flag = undefined;
+              flag2 = undefined;
+              navigationReplace = undefined;
+              tryHandleUniversalLink = closure_0;
+              let obj4 = closure_2;
+              if (closure_2 === undefined) {
+                obj4 = {};
+              }
+              flag = obj4.allowExternal ?? true;
+              flag2 = obj4.forceExternalBrowser ?? false;
+              navigationReplace = obj4.navigationReplace;
+              closure_6 = undefined;
+              payload = undefined;
+              logger = undefined;
+              closure_9 = undefined;
+              closure_10 = undefined;
+              openInBrowser = function openInBrowser() {
+                const tmp = closure_2_1;
+                obj = closure_2_1(closure_2_2[9]);
+                if (null != obj.sanitizeUrl(tryHandleUniversalLink)) {
+                  let EXTERNAL = constants.EXTERNAL;
+                  if (tryHandleUniversalLink.startsWith("https:")) {
+                    const obj2 = closure_2_0(closure_2_2[12]);
+                    let EXTERNAL2 = obj2.getBrowserManagerSelectedBrowser();
+                    let tmp10 = closure_1;
+                    if (closure_1 == null) {
+                      tmp10 = EXTERNAL2;
+                    }
+                    EXTERNAL = tmp10;
+                    const tmp11 = flag2 && tmp10 === constants.IN_APP;
+                    if (tmp11) {
+                      if (EXTERNAL2 === constants.IN_APP) {
+                        EXTERNAL2 = tmp6.EXTERNAL;
+                      }
+                      EXTERNAL = EXTERNAL2;
+                    }
+                  }
+                  if (constants.IN_APP === EXTERNAL) {
+                    const obj4 = closure_2_0(closure_2_2[12]);
+                    const result = obj4.browserManagerOpenUrl(tryHandleUniversalLink, tmp6.IN_APP);
+                    result.catch(() => {
+                      const presentFailedToast = tryHandleUniversalLink(flag[10]).presentFailedToast;
+                      tryHandleUniversalLink(flag[10]);
+                      const intl = tryHandleUniversalLink(flag[11]).intl;
+                      presentFailedToast("" + intl.string(tryHandleUniversalLink(flag[11]).t.HryVrx) + " " + closure_1_0);
+                    });
+                    const obj5 = closure_2_0(closure_2_2[13]);
+                    const isIOSResult = obj5.isIOS() && open.isOpen();
+                    if (isIOSResult) {
+                      const tmpResult = tmp(closure_2_2[14]);
+                      tmpResult.hideAllActionSheets();
+                    }
+                  } else {
+                    const EXTERNAL3 = tmp6.EXTERNAL;
+                    const obj3 = closure_2_0(closure_2_2[12]);
+                    const result1 = obj3.browserManagerOpenUrl(tryHandleUniversalLink, tmp6.EXTERNAL);
+                    result1.catch(() => {
+                      const presentFailedToast = tryHandleUniversalLink(flag[10]).presentFailedToast;
+                      tryHandleUniversalLink(flag[10]);
+                      const intl = tryHandleUniversalLink(flag[11]).intl;
+                      presentFailedToast("" + intl.string(tryHandleUniversalLink(flag[11]).t.HryVrx) + " " + closure_1_0);
+                    });
+                  }
+                } else {
+                  let presentFailedToast = closure_2_0(closure_2_2[10]).presentFailedToast;
+                  closure_2_0(closure_2_2[10]);
+                  let intl = closure_2_0(tmp2[11]).intl;
+                  presentFailedToast(intl.string(closure_2_0(tmp2[11]).t.XiqzAp));
+                }
+              };
+              c7 = 1;
+              c8 = 1;
+              return { value: "formatToPlainString", done: null };
             }
-            openInBrowser();
+          } else {
+            if (1 === tmp4) {
+              if (arg0 === 1) {
+                c8 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c8 = 3;
+                let obj5 = { value, done: true };
+                return obj5;
+              } else {
+                tryHandleUniversalLink = flag2;
+                if (tryHandleUniversalLink) {
+                  if (tryHandleUniversalLink.startsWith("//")) {
+                    tryHandleUniversalLink = closure_132_1(closure_132_2[15])(tryHandleUniversalLink);
+                  }
+                  openInBrowser();
+                  c8 = 3;
+                  return { value: "JSON", done: null };
+                } else {
+                  tryHandleUniversalLink = closure_132_1(closure_132_2[15])(tryHandleUniversalLink);
+                  const obj6 = /^https?:/i;
+                  tryHandleUniversalLink = obj6.test(tryHandleUniversalLink);
+                  if (tryHandleUniversalLink) {
+                    const obj7 = closure_132_1(closure_132_2[16]);
+                    closure_6 = obj7.parse(tryHandleUniversalLink);
+                    closure_6.pathname = closure_132_9(closure_6.pathname);
+                    closure_6.search = closure_132_9(closure_6.search);
+                    closure_6.hash = closure_132_9(closure_6.hash);
+                    const obj8 = closure_132_1(closure_132_2[16]);
+                    tryHandleUniversalLink = obj8.format(closure_6);
+                    c6 = 0;
+                  }
+                  payload = closure_132_1(closure_132_2[17])(tryHandleUniversalLink).payload;
+                  tryHandleUniversalLink = payload.type === closure_132_6.CHANNEL && null != payload.channelId;
+                  if (tryHandleUniversalLink) {
+                    const obj9 = closure_132_0(closure_132_2[18]);
+                    tryHandleUniversalLink = obj9.queueFrameDeepLinkFromUrl(payload.channelId, tryHandleUniversalLink);
+                  }
+                  const obj10 = { payload, safe: true, navigationReplace };
+                  tryHandleUniversalLink = closure_132_1(closure_132_2[19])(obj10);
+                  if (!tryHandleUniversalLink) {
+                    const tmp54 = flag;
+                    if (tmp54) {
+                      tryHandleUniversalLink = function tryHandleUniversalLink(flag) {
+                        closure_0 = flag;
+                        const promise = new Promise((arg0) => {
+                          closure_0 = arg0;
+                          obj = closure_2_1(closure_2_2[5]);
+                          const result = obj.tryOpenUrlAsUniversalLink(closure_0);
+                          const nextPromise = result.then(() => {
+                            logger.info("Universal link opened successfully.");
+                            closure_0(true);
+                          });
+                          nextPromise.catch(() => {
+                            logger.info("URL is not a handled universal link.");
+                            closure_0(false);
+                          });
+                        });
+                        return promise;
+                      };
+                      c7 = 3;
+                      c8 = 1;
+                      const obj11 = { value: tryHandleUniversalLink(tryHandleUniversalLink), done: false };
+                      return obj11;
+                    }
+                  }
+                }
+              }
+            } else if (2 === tmp4) {
+              c6 = 0;
+              c8 = 3;
+              return { value: "JSON", done: null };
+            } else if (3 === tmp4) {
+              if (arg0 === 1) {
+                c8 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c8 = 3;
+                return { value, done: true };
+              } else {
+                let tmp10 = tryHandleUniversalLink;
+                logger = value;
+                tryHandleUniversalLink = logger;
+                if (!tryHandleUniversalLink) {
+                  let tmp11 = tryHandleUniversalLink;
+                  tryHandleUniversalLink = tryHandleCustomScheme(tryHandleUniversalLink);
+                  c7 = 4;
+                  c8 = 1;
+                  return { value: tryHandleUniversalLink, done: false };
+                }
+              }
+            } else if (4 === tmp4) {
+              if (arg0 === 1) {
+                c8 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c8 = 3;
+                return { value, done: true };
+              } else {
+                closure_9 = value;
+                tryHandleUniversalLink = closure_9;
+                if (!tryHandleUniversalLink) {
+                  tryHandleUniversalLink = tryHandleWhitelistedURL(tryHandleUniversalLink);
+                  c7 = 5;
+                  c8 = 1;
+                  return { value: tryHandleUniversalLink, done: false };
+                }
+              }
+            } else if (arg0 === 1) {
+              c8 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c8 = 3;
+              obj = { value, done: true };
+              return obj;
+            } else {
+              let tmp5 = tryHandleUniversalLink;
+              closure_10 = value;
+              tryHandleUniversalLink = closure_10;
+              if (!tryHandleUniversalLink) {
+                let tmp6 = openInBrowser;
+                let tmp7 = openInBrowser();
+              }
+            }
             c8 = 3;
             return { value: "JSON", done: null };
+          }
+        } catch (tmp63) {
+          const open = tmp63;
+          if (0 === c6) {
+            c8 = 3;
+            throw tmp63;
           } else {
-            tryHandleUniversalLink = closure_132_1(closure_132_2[15])(tryHandleUniversalLink);
-            const obj6 = /^https?:/i;
-            tryHandleUniversalLink = obj6.test(tryHandleUniversalLink);
-            if (tryHandleUniversalLink) {
-              const obj7 = closure_132_1(closure_132_2[16]);
-              let closure_6 = obj7.parse(tryHandleUniversalLink);
-              closure_6.pathname = closure_132_9(closure_6.pathname);
-              closure_6.search = closure_132_9(closure_6.search);
-              closure_6.hash = closure_132_9(closure_6.hash);
-              const obj8 = closure_132_1(closure_132_2[16]);
-              tryHandleUniversalLink = obj8.format(closure_6);
-              c6 = 0;
-            }
-            const payload = closure_132_1(closure_132_2[17])(tryHandleUniversalLink).payload;
-            tryHandleUniversalLink = payload.type === closure_132_6.CHANNEL && null != payload.channelId;
-            if (tryHandleUniversalLink) {
-              const obj9 = closure_132_0(closure_132_2[18]);
-              tryHandleUniversalLink = obj9.queueFrameDeepLinkFromUrl(payload.channelId, tryHandleUniversalLink);
-            }
-            const obj10 = { payload, safe: true, navigationReplace };
-            tryHandleUniversalLink = closure_132_1(closure_132_2[19])(obj10);
-            if (!tryHandleUniversalLink) {
-              const tmp54 = flag;
-              if (tmp54) {
-                tryHandleUniversalLink = function tryHandleUniversalLink(flag) {
-                  closure_0 = flag;
-                  const promise = new Promise((arg0) => {
-                    closure_0 = arg0;
-                    obj = closure_2_1(closure_2_2[5]);
-                    const result = obj.tryOpenUrlAsUniversalLink(closure_0);
-                    const nextPromise = result.then(() => {
-                      logger.info("Universal link opened successfully.");
-                      closure_0(true);
-                    });
-                    nextPromise.catch(() => {
-                      logger.info("URL is not a handled universal link.");
-                      closure_0(false);
-                    });
-                  });
-                  return promise;
-                };
-                c7 = 3;
-                c8 = 1;
-                const obj11 = { value: tryHandleUniversalLink(tryHandleUniversalLink), done: false };
-                return obj11;
-              }
-            }
+            c7 = 2;
           }
-        }
-      } else if (2 === tmp4) {
-        c6 = 0;
-        c8 = 3;
-        return { value: "JSON", done: null };
-      } else if (3 === tmp4) {
-        if (arg0 === 1) {
-          c8 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c8 = 3;
-          return { value, done: true };
-        } else {
-          let tmp10 = tryHandleUniversalLink;
-          const logger = value;
-          tryHandleUniversalLink = logger;
-          if (!tryHandleUniversalLink) {
-            let tmp11 = tryHandleUniversalLink;
-            tryHandleUniversalLink = tryHandleCustomScheme(tryHandleUniversalLink);
-            c7 = 4;
-            c8 = 1;
-            return { value: tryHandleUniversalLink, done: false };
-          }
-        }
-      } else if (4 === tmp4) {
-        if (arg0 === 1) {
-          c8 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c8 = 3;
-          return { value, done: true };
-        } else {
-          let closure_9 = value;
-          tryHandleUniversalLink = closure_9;
-          if (!tryHandleUniversalLink) {
-            tryHandleUniversalLink = tryHandleWhitelistedURL(tryHandleUniversalLink);
-            c7 = 5;
-            c8 = 1;
-            return { value: tryHandleUniversalLink, done: false };
-          }
-        }
-      } else if (arg0 === 1) {
-        c8 = 3;
-        throw value;
-      } else if (arg0 === 2) {
-        c8 = 3;
-        obj = { value, done: true };
-        return obj;
-      } else {
-        let tmp5 = tryHandleUniversalLink;
-        let closure_10 = value;
-        tryHandleUniversalLink = closure_10;
-        if (!tryHandleUniversalLink) {
-          let tmp6 = openInBrowser;
-          let tmp7 = openInBrowser();
         }
       }
-      await "JSON";
-      tryHandleUniversalLink = closure_0;
-      let obj4 = closure_2;
-      if (closure_2 === undefined) {
-        obj4 = {};
-      }
-      flag = obj4.allowExternal ?? true;
-      flag2 = obj4.forceExternalBrowser ?? false;
-      navigationReplace = obj4.navigationReplace;
-      openInBrowser = function openInBrowser() {
-        const tmp = closure_2_1;
-        obj = closure_2_1(closure_2_2[9]);
-        if (null != obj.sanitizeUrl(tryHandleUniversalLink)) {
-          let EXTERNAL = constants.EXTERNAL;
-          if (tryHandleUniversalLink.startsWith("https:")) {
-            const obj2 = closure_2_0(closure_2_2[12]);
-            let EXTERNAL2 = obj2.getBrowserManagerSelectedBrowser();
-            let tmp10 = closure_1;
-            if (closure_1 == null) {
-              tmp10 = EXTERNAL2;
-            }
-            EXTERNAL = tmp10;
-            const tmp11 = flag2 && tmp10 === constants.IN_APP;
-            if (tmp11) {
-              if (EXTERNAL2 === constants.IN_APP) {
-                EXTERNAL2 = tmp6.EXTERNAL;
-              }
-              EXTERNAL = EXTERNAL2;
-            }
-          }
-          if (constants.IN_APP === EXTERNAL) {
-            const obj4 = closure_2_0(closure_2_2[12]);
-            const result = obj4.browserManagerOpenUrl(tryHandleUniversalLink, tmp6.IN_APP);
-            result.catch(() => {
-              const presentFailedToast = tryHandleUniversalLink(flag[10]).presentFailedToast;
-              tryHandleUniversalLink(flag[10]);
-              const intl = tryHandleUniversalLink(flag[11]).intl;
-              presentFailedToast("" + intl.string(tryHandleUniversalLink(flag[11]).t.HryVrx) + " " + closure_1_0);
-            });
-            const obj5 = closure_2_0(closure_2_2[13]);
-            const isIOSResult = obj5.isIOS() && open.isOpen();
-            if (isIOSResult) {
-              const tmpResult = tmp(closure_2_2[14]);
-              tmpResult.hideAllActionSheets();
-            }
-          } else {
-            const EXTERNAL3 = tmp6.EXTERNAL;
-            const obj3 = closure_2_0(closure_2_2[12]);
-            const result1 = obj3.browserManagerOpenUrl(tryHandleUniversalLink, tmp6.EXTERNAL);
-            result1.catch(() => {
-              const presentFailedToast = tryHandleUniversalLink(flag[10]).presentFailedToast;
-              tryHandleUniversalLink(flag[10]);
-              const intl = tryHandleUniversalLink(flag[11]).intl;
-              presentFailedToast("" + intl.string(tryHandleUniversalLink(flag[11]).t.HryVrx) + " " + closure_1_0);
-            });
-          }
-        } else {
-          let presentFailedToast = closure_2_0(closure_2_2[10]).presentFailedToast;
-          closure_2_0(closure_2_2[10]);
-          let intl = closure_2_0(tmp2[11]).intl;
-          presentFailedToast(intl.string(closure_2_0(tmp2[11]).t.XiqzAp));
-        }
-      };
-      return "formatToPlainString";
     })();
     let nextResult = iter.next();
     return iter;

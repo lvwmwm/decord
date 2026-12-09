@@ -1,21 +1,21 @@
-// Module ID: 14779
-// Function ID: 14780
+// Module ID: 14804
+// Function ID: 14805
 // Name: ProductDetailsActionSheetSkeleton
-// Dependencies: [19, 17, 21, 5189, 575, 5730, 1658, 5737, 2]
+// Dependencies: [19, 17, 21, 5204, 575, 5744, 1659, 5751, 2]
 // Exports: default
 
-// Module 14779 (ProductDetailsActionSheetSkeleton)
+// Module 14804 (ProductDetailsActionSheetSkeleton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import ButtonConstants from "ButtonConstants" /* 5730 */;
-import timing_timing from "timing/timing" /* 5737 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import ButtonConstants from "ButtonConstants" /* 5744 */;
+import timing_timing from "timing/timing" /* 5751 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
 
-const _modDef1658 = _mod1658;
+const _modDef1659 = _mod1659;
 let set;
 
 let hasOwnProperty;
@@ -60,20 +60,20 @@ export default function ProductDetailsActionSheetSkeleton() {
   let tmp6;
   const tmp = closure_7();
   let sharedValue;
-  let obj = sharedValue(1658);
+  let obj = sharedValue(1659);
   sharedValue = obj.useSharedValue(0.3);
   const items = [sharedValue];
   const effect = react.useEffect(() => {
     set = sharedValue.set;
-    const withRepeat = _mod1658.withRepeat;
-    _mod1658;
+    const withRepeat = _mod1659.withRepeat;
+    _mod1659;
     const obj = timing_timing;
     const result = set(withRepeat(obj.withTiming(1, { duration: 650 }), -1, true));
   }, items);
   const items1 = [closure_8, sharedValue];
   let c0;
   [tmp5, tmp6] = items1;
-  const obj2 = sharedValue(1658);
+  const obj2 = sharedValue(1659);
   class ProductDetailsActionSheetSkeletonTsx1 {
     constructor() {
       const obj = { opacity: _undefined.get() };
@@ -91,26 +91,26 @@ export default function ProductDetailsActionSheetSkeleton() {
   const obj4 = { style: tmp.scrollArea, children: items4 };
   ({ block: arr4[0], preview: arr4[1] } = tmp);
   items3[2] = animatedStyle;
-  items4 = [closure_5(_modDef1658.View, obj5), ];
+  items4 = [closure_5(_modDef1659.View, obj5), ];
   const obj7 = { style: items5 };
   items5 = [, , ];
   const obj6 = { style: tmp.info, children: items6 };
   ({ block: arr6[0], title: arr6[1] } = tmp);
   items5[2] = animatedStyle;
-  items6 = [closure_5(_modDef1658.View, obj7), , ];
+  items6 = [closure_5(_modDef1659.View, obj7), , ];
   const obj8 = { style: items7 };
   items7 = [, , ];
   ({ block: arr8[0], description: arr8[1] } = tmp);
   items7[2] = animatedStyle;
-  items6[1] = closure_5(_modDef1658.View, obj8);
+  items6[1] = closure_5(_modDef1659.View, obj8);
   const obj9 = { style: items8 };
   items8 = [, , ];
   ({ block: arr9[0], price: arr9[1] } = tmp);
   items8[2] = animatedStyle;
-  items6[2] = closure_5(_modDef1658.View, obj9);
+  items6[2] = closure_5(_modDef1659.View, obj9);
   items4[1] = closure_6(View, obj6);
   items9 = [closure_6(View, obj4), ];
-  const obj10 = { style: tmp.purchaseSection, children: closure_5(_modDef1658.View, obj11) };
+  const obj10 = { style: tmp.purchaseSection, children: closure_5(_modDef1659.View, obj11) };
   obj11 = { style: items10 };
   items10 = [, , ];
   ({ block: arr11[0], purchaseButton: arr11[1] } = tmp);

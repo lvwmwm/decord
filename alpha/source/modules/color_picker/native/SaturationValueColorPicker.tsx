@@ -1,19 +1,19 @@
-// Module ID: 12399
-// Function ID: 12400
+// Module ID: 12435
+// Function ID: 12436
 // Name: SaturationValueColorPicker
-// Dependencies: [32, 19, 17, 21, 5189, 575, 1658, 12397, 1711, 5738, 6970, 1113, 2]
+// Dependencies: [32, 19, 17, 21, 5204, 575, 1659, 12433, 1712, 5752, 6984, 1113, 2]
 // Exports: default
 
-// Module 12399 (SaturationValueColorPicker)
+// Module 12435 (SaturationValueColorPicker)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import LinearGradientDefault from "LinearGradient" /* 5738 */;
-import ColorPickerUtils from "ColorPickerUtils" /* 12397 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import LinearGradientDefault from "LinearGradient" /* 5752 */;
+import ColorPickerUtils from "ColorPickerUtils" /* 12433 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -24,7 +24,7 @@ let metroRequire;
 let obj2;
 let size;
 let tmp5;
-const _mod1711 = tmp5(1711);
+const _mod1712 = tmp5(1712);
 function ColorBox(arg0) {
   let colorBoxInnerStyle;
   let colorBoxStyle;
@@ -48,8 +48,8 @@ function ColorBox(arg0) {
   [tmp3, tmp4] = _slicedToArray(react.useState("rgb(0,0,0)"), 2);
   const items = [closure_9, , ];
   const tmp2 = _slicedToArray(react.useState("rgb(0,0,0)"), 2);
-  const useAnimatedReaction = _mod1658.useAnimatedReaction;
-  _mod1658;
+  const useAnimatedReaction = _mod1659.useAnimatedReaction;
+  _mod1659;
   items[1] = ColorPickerUtils.hslToRgbWorklet;
   items[2] = hue;
   let c0;
@@ -65,7 +65,7 @@ function ColorBox(arg0) {
   SaturationValueColorPickerTsx1.__closure = items1;
   SaturationValueColorPickerTsx1.__workletHash = 16511625483345;
   SaturationValueColorPickerTsx1.__initData = tmp8;
-  const items2 = [closure_10, _mod1711.scheduleOnRN, tmp4];
+  const items2 = [closure_10, _mod1712.scheduleOnRN, tmp4];
   c0 = undefined;
   c1 = undefined;
   [tmp11, tmp12, tmp13] = items2;
@@ -333,12 +333,12 @@ export default function SaturationValueColorPicker(value) {
     let tmp9;
     const actionName = nativeEvent.nativeEvent.actionName;
     const items = [closure_16, actionName, saturation, , , , , , ];
-    const scheduleOnUI = _mod1711.scheduleOnUI;
+    const scheduleOnUI = _mod1712.scheduleOnUI;
     items[3] = ColorPickerUtils.normalizeValue;
     items[4] = 0.05;
     items[5] = importDefault;
     items[6] = onPanUpdate;
-    items[7] = _mod1711.scheduleOnRN;
+    items[7] = _mod1712.scheduleOnRN;
     items[8] = onPanFinalize;
     let c0;
     let c1;
@@ -409,6 +409,6 @@ export default function SaturationValueColorPicker(value) {
   items11 = [first1(GestureDetector, obj4), ];
   const obj6 = { onLayout: callback1, pointerEvents: "box-none", style: items12 };
   items12 = [tmp.selector, animatedStyle, selectorStyle];
-  items11[1] = first1(require("module_1658").View, obj6);
+  items11[1] = first1(require("module_1659").View, obj6);
   return closure_7(closure_5, obj3);
 };

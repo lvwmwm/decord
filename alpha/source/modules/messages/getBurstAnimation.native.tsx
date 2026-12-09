@@ -1,10 +1,10 @@
-// Module ID: 5148
-// Function ID: 5149
+// Module ID: 5163
+// Function ID: 5164
 // Name: getBurstAnimation
-// Dependencies: [5, 5149, 5150, 5151, 5152, 5153, 5154, 5155, 5156, 5157, 5158, 5159, 5160, 5161, 5162, 5163, 5164, 5165, 5166, 5167, 5168, 5169, 5170, 5171, 5172, 5173, 5174, 5175, 5176, 5177, 5178, 5179, 5180, 5181, 5182, 5183, 5184, 5185, 1117, 2]
+// Dependencies: [5, 5164, 5165, 5166, 5167, 5168, 5169, 5170, 5171, 5172, 5173, 5174, 5175, 5176, 5177, 5178, 5179, 5180, 5181, 5182, 5183, 5184, 5185, 5186, 5187, 5188, 5189, 5190, 5191, 5192, 5193, 5194, 5195, 5196, 5197, 5198, 5199, 5200, 1117, 2]
 // Exports: getBurstAnimation
 
-// Module 5148 (getBurstAnimation)
+// Module 5163 (getBurstAnimation)
 import _asyncToGeneratorDefault from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -241,7 +241,7 @@ let closure_0 = _asyncToGeneratorDefault((arg0, arg1, arg2) => {
             tmp4 = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (arg0 === 1) {
           c7 = 3;

@@ -1,13 +1,13 @@
-// Module ID: 11903
-// Function ID: 11904
+// Module ID: 11938
+// Function ID: 11939
 // Name: useConversationBackoffRef
-// Dependencies: [19, 5756, 559, 2]
+// Dependencies: [19, 5770, 559, 2]
 // Exports: useConversationBackoffRef
 
-// Module 11903 (useConversationBackoffRef)
+// Module 11938 (useConversationBackoffRef)
 import BackoffDefault from "Backoff" /* 559 */;
 import react from "react" /* 19 */;
-import ConversationConstants from "ConversationConstants" /* 5756 */;
+import ConversationConstants from "ConversationConstants" /* 5770 */;
 import size from "module_2" /* 2 */;
 
 let c3;

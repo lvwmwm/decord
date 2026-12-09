@@ -1,26 +1,26 @@
-// Module ID: 11160
-// Function ID: 11161
+// Module ID: 11179
+// Function ID: 11180
 // Name: StickersPremiumUpsellAlert
-// Dependencies: [19, 17, 5989, 1071, 1391, 21, 11161, 1113, 575, 11162, 11163, 5189, 1188, 5711, 10195, 10066, 1499, 7613, 5743, 1258, 10187, 6812, 7860, 5907, 11164, 2]
+// Dependencies: [19, 17, 6003, 1071, 1391, 21, 11180, 1113, 575, 11181, 11182, 5204, 1188, 5725, 10209, 10080, 1500, 7627, 5757, 1258, 10201, 6826, 7874, 5921, 11183, 2]
 // Exports: default
 
-// Module 11160 (StickersPremiumUpsellAlert)
+// Module 11179 (StickersPremiumUpsellAlert)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10187 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11161 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 11162 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 11163 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10201 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11180 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 11181 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 11182 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import IAPStore from "IAPStore" /* 5989 */;
+import IAPStore from "IAPStore" /* 6003 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -119,13 +119,13 @@ export default function StickersPremiumUpsellAlert(arg0) {
       const products = obj.loadProducts();
     }
   }, []);
-  const tmp5 = analyticsLocations(10066)(PREMIUM_MONTH_TIER_2.PREMIUM_MONTH_TIER_2);
+  const tmp5 = analyticsLocations(10080)(PREMIUM_MONTH_TIER_2.PREMIUM_MONTH_TIER_2);
   let priceString;
   if (tmp5 != null) {
     priceString = tmp5.priceString;
   }
-  const height = tmp3(1499)().height;
-  analyticsLocations = tmp3(7613)().analyticsLocations;
+  const height = tmp3(1500)().height;
+  analyticsLocations = tmp3(7627)().analyticsLocations;
   let obj = {
     cancelText: intl.string(intl4.t.f3Pet9),
     confirmColor: native.ButtonColors.GREEN,
@@ -147,7 +147,7 @@ export default function StickersPremiumUpsellAlert(arg0) {
     style: items,
     children: items1
   };
-  const tmp3Result = analyticsLocations(5743);
+  const tmp3Result = analyticsLocations(5757);
   intl = intl4.intl;
   intl2 = intl4.intl;
   items = [tmp.alert, ];
@@ -158,8 +158,8 @@ export default function StickersPremiumUpsellAlert(arg0) {
   items[1] = shortHeightAlert;
   let obj2 = { style: tmp.closeContainer, children: closure_13(PressableOpacity, obj3) };
   obj3 = { accessibilityRole: "button", accessibilityLabel: "close", onPress: onClose, children: closure_13(Icon, obj4) };
-  PressableOpacity = tmp9(6812).PressableOpacity;
-  obj4 = { source: analyticsLocations(7860) };
+  PressableOpacity = tmp9(6826).PressableOpacity;
+  obj4 = { source: analyticsLocations(7874) };
   Icon = tmp9(1188).Icon;
   items1 = [closure_13(closure_4, obj2), ];
   const obj5 = {
@@ -169,11 +169,11 @@ export default function StickersPremiumUpsellAlert(arg0) {
     },
     children: items2
   };
-  const obj6 = { source: analyticsLocations(11164), style: tmp.imageHeader };
-  const tmp3Result2 = analyticsLocations(5907);
+  const obj6 = { source: analyticsLocations(11183), style: tmp.imageHeader };
+  const tmp3Result2 = analyticsLocations(5921);
   items2 = [closure_13(tmp3Result2, obj6), , ];
   const obj7 = { style: tmp.description, variant: "body-md/medium", children: format(TBsJfQ, { monthlyPrice: priceString }) };
-  const Text = tmp9(5711).Text;
+  const Text = tmp9(5725).Text;
   const intl3 = tmp9(1113).intl;
   format = intl3.format;
   TBsJfQ = tmp9(1113).t.TBsJfQ;

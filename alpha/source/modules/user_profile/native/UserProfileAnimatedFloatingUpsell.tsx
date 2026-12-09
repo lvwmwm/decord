@@ -1,22 +1,22 @@
-// Module ID: 16602
-// Function ID: 16603
+// Module ID: 16637
+// Function ID: 16638
 // Name: UserProfileAnimatedFloatingUpsell
-// Dependencies: [19, 21, 5189, 1633, 1658, 5722, 2]
+// Dependencies: [19, 21, 5204, 1634, 1659, 5736, 2]
 // Exports: default
 
-// Module 16602 (UserProfileAnimatedFloatingUpsell)
+// Module 16637 (UserProfileAnimatedFloatingUpsell)
 import Fragment from "Fragment" /* 21 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import spring_spring from "spring/spring" /* 5722 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import spring_spring from "spring/spring" /* 5736 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let num, num2, num3, obj1, obj4, str, str2, tmp2, value;
 
 let tmp;
-const _modDef1658 = tmp(1658);
+const _modDef1659 = tmp(1659);
 const jsx = Fragment.jsx;
 let closure_4 = { mass: 1, damping: 25, stiffness: 400, overshootClamping: false };
 let closure_5 = createStyles.createStyles((bottom) => {
@@ -40,8 +40,8 @@ export default function UserProfileAnimatedFloatingUpsell(isVisible) {
   const children = isVisible.children;
   let items = [closure_6, isVisible, , , , ];
   const tmp3 = closure_5(useSafeAreaInsetsDefault().bottom);
-  const useAnimatedStyle = _mod1658.useAnimatedStyle;
-  _mod1658;
+  const useAnimatedStyle = _mod1659.useAnimatedStyle;
+  _mod1659;
   items[2] = spring_spring.withSpring;
   items[3] = closure_4;
   items[4] = 60;
@@ -87,7 +87,7 @@ export default function UserProfileAnimatedFloatingUpsell(isVisible) {
   const items2 = [closure_7, isVisible];
   c0 = undefined;
   [tmp13, tmp14] = items2;
-  const tmp4Result = _mod1658;
+  const tmp4Result = _mod1659;
   class UserProfileAnimatedFloatingUpsellTsx2 {
     constructor() {
       value = closure_0.get();
@@ -110,5 +110,5 @@ export default function UserProfileAnimatedFloatingUpsell(isVisible) {
   UserProfileAnimatedFloatingUpsellTsx2.__initData = tmp13;
   const animatedProps = tmp4Result.useAnimatedProps(UserProfileAnimatedFloatingUpsellTsx2);
   const items4 = [tmp3.container, animatedStyle];
-  return jsx(_modDef1658.View, { animatedProps, style: items4, children });
+  return jsx(_modDef1659.View, { animatedProps, style: items4, children });
 };

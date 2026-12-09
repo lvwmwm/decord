@@ -1,15 +1,15 @@
-// Module ID: 5752
-// Function ID: 5753
+// Module ID: 5766
+// Function ID: 5767
 // Name: useGuildIdForChannelRoute
-// Dependencies: [5041, 5222, 1071, 504, 5063, 2]
+// Dependencies: [5056, 5236, 1071, 504, 5078, 2]
 // Exports: default, getGuildIdForGenericRedirect
 
-// Module 5752 (useGuildIdForChannelRoute)
+// Module 5766 (useGuildIdForChannelRoute)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
-import FavoritesUtils from "FavoritesUtils" /* 5063 */;
-import FavoriteStore from "FavoriteStore" /* 5041 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5222 */;
+import FavoritesUtils from "FavoritesUtils" /* 5078 */;
+import FavoriteStore from "FavoriteStore" /* 5056 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5236 */;
 import size from "module_2" /* 2 */;
 
 const FAVORITES = Constants.FAVORITES;

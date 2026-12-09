@@ -1,20 +1,20 @@
-// Module ID: 10657
-// Function ID: 10658
+// Module ID: 10670
+// Function ID: 10671
 // Name: DetailedGuildIdentityUserRow
-// Dependencies: [19, 17, 1389, 21, 5189, 575, 5806, 5245, 9232, 1188, 504, 8190, 6803, 2]
+// Dependencies: [19, 17, 1389, 21, 5204, 575, 5820, 5259, 9248, 1188, 504, 8206, 6817, 2]
 
-// Module 10657 (DetailedGuildIdentityUserRow)
+// Module 10670 (DetailedGuildIdentityUserRow)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import UserUtilsDefault from "UserUtils" /* 5245 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5806 */;
-import DiscordTagDefault from "DiscordTag" /* 9232 */;
+import UserUtilsDefault from "UserUtils" /* 5259 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5820 */;
+import DiscordTagDefault from "DiscordTag" /* 9248 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -98,7 +98,7 @@ const memoResult1 = react.memo(function DetailedGuildIdentityUserRow(arrow) {
     let tmp4Result;
     if (deprecatedFormRow) {
       const obj2 = { accessibilityLabel, disabled, leading, label: closure_5(closure_8, obj4), onPress, subLabel, trailing, accessibilityRole, accessibilityState };
-      const FormRow = tmp(8190).FormRow;
+      const FormRow = tmp(8206).FormRow;
       if (leading == null) {
         const obj3 = { source: stateFromStores.getAvatarSource(guildId), size: native.AvatarSizes.SMALL };
         const Avatar2 = tmp(1188).Avatar;
@@ -109,7 +109,7 @@ const memoResult1 = react.memo(function DetailedGuildIdentityUserRow(arrow) {
     } else {
       const obj5 = { accessibilityLabel, arrow, disabled, end, icon: tmp4Result2, label: closure_5(closure_8, obj7), onPress, start, subLabel, trailing, accessibilityRole, accessibilityState };
       tmp4Result2 = leading;
-      const TableRow = tmp(6803).TableRow;
+      const TableRow = tmp(6817).TableRow;
       if (leading == null) {
         const obj6 = { source: stateFromStores.getAvatarSource(guildId), size: native.AvatarSizes.SMALL };
         const Avatar = tmp(1188).Avatar;

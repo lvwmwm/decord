@@ -1,24 +1,24 @@
-// Module ID: 8619
-// Function ID: 8620
+// Module ID: 8634
+// Function ID: 8635
 // Name: InteractionUtils
-// Dependencies: [5, 502, 8373, 1071, 11, 8216, 8620, 6126, 1287, 2122, 6012, 8621, 572, 6127, 2, 6124]
+// Dependencies: [5, 502, 8389, 1071, 11, 8232, 8635, 6140, 1287, 2123, 6026, 8636, 572, 6141, 2, 6138]
 // Exports: canRetryInteractionData, executeMessageComponentInteraction, getInteractionInitialResponseDeadlineTimestamp, getInteractionStatusViewState, getInteractionTimeoutTimestamp
 
-// Module 8619 (InteractionUtils)
+// Module 8634 (InteractionUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import Server from "Server" /* 2122 */;
-import interactionCallbackErrorReason from "interactionCallbackErrorReason" /* 6124 */;
-import InteractionTypes from "InteractionTypes" /* 6126 */;
-import InteractionActionCreators from "InteractionActionCreators" /* 8620 */;
-import _slicedToArray from "_slicedToArray" /* 8621 */;
+import Server from "Server" /* 2123 */;
+import interactionCallbackErrorReason from "interactionCallbackErrorReason" /* 6138 */;
+import InteractionTypes from "InteractionTypes" /* 6140 */;
+import InteractionActionCreators from "InteractionActionCreators" /* 8635 */;
+import _slicedToArray from "_slicedToArray" /* 8636 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import InteractionStore from "InteractionStore" /* 8373 */;
+import InteractionStore from "InteractionStore" /* 8389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
-let componentId;
+let channel_id, closure_1, componentId, component_type, guild_id, message_flags;
 
 let c9;
 let metroImportAll;
@@ -26,10 +26,6 @@ let metroImportDefault;
 let metroRequire;
 let obj = function _executeMessageComponentInteraction() {
   obj = _asyncToGenerator(async (component_type) => {
-    let channel_id;
-    let closure_1;
-    let guild_id;
-    let message_flags;
     let c4 = 0;
     let c5 = 0;
     let c3 = 0;
@@ -42,96 +38,147 @@ let obj = function _executeMessageComponentInteraction() {
       let c6;
       let c7;
       let c8;
-      let custom_id;
       let obj11;
       let obj13;
       let obj6;
       let obj9;
-      if (1 === tmp4) {
-        if (arg0 === 1) {
-          application_id = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          application_id = 3;
-          return { value, done: true };
-        } else {
-          const _Date = Date;
-          const obj16 = closure_130_1(closure_130_2[4]);
-          nonce = obj16.fromTimestamp(Date.now());
-          if (closure_130_5.canQueueInteraction(message_id, nonce)) {
-            custom_id = 1;
-            componentId = 3;
-            application_id = 1;
-            const obj7 = { value: obj9.unarchiveThreadIfNecessary(channel_id), done: false };
-            obj9 = closure_130_1(closure_130_2[5]);
-            return obj7;
-          }
-        }
-      } else if (2 === tmp4) {
-        custom_id = 0;
+      let tmp;
+      if (application_id === 2) {
         application_id = 3;
-        return { value: "JSON", done: null };
-      } else if (3 === tmp4) {
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp3 === 3) {
         if (arg0 === 1) {
-          application_id = 3;
           throw value;
         } else if (arg0 === 2) {
-          custom_id = 0;
-          application_id = 3;
           return { value, done: true };
         } else {
-          custom_id = 0;
-          const obj10 = {
-            messageId: message_id,
-            data: obj11,
-            onFailure(code, arg1) {
-                  let tmp2 = null == arg1;
-                  const tmp = channel_id;
-                  if (tmp2) {
-                    tmp2 = null != code;
-                  }
-                  if (tmp2) {
-                    obj = closure_1(message_flags[10]);
-                    obj.sendClydeError(tmp, code);
-                  }
+          return { value: "JSON", done: null };
+        }
+      } else {
+        let custom_id;
+        try {
+          let message_id;
+          let obj12;
+          application_id = 2;
+          if (0 === componentId) {
+            if (arg0 === 1) {
+              application_id = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              application_id = 3;
+              return { value, done: true };
+            } else {
+              let closure_2 = tmp;
+              closure_1 = tmp4;
+              component_type = undefined;
+              message_id = undefined;
+              message_flags = undefined;
+              custom_id = undefined;
+              channel_id = undefined;
+              guild_id = undefined;
+              c8 = undefined;
+              ({ componentType: c0, messageId: c1, messageFlags: c2, customId: c3, componentId: c4, applicationId: c5, channelId: c6, guildId: c7, localState: c8 } = closure_0);
+              nonce = undefined;
+              obj12 = undefined;
+              componentId = 1;
+              application_id = 1;
+              return { value: "formatToPlainString", done: null };
+            }
+          } else {
+            if (1 === componentId) {
+              if (arg0 === 1) {
+                application_id = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                application_id = 3;
+                return { value, done: true };
+              } else {
+                const _Date = Date;
+                const obj16 = closure_130_1(closure_130_2[4]);
+                nonce = obj16.fromTimestamp(Date.now());
+                if (closure_130_5.canQueueInteraction(message_id, nonce)) {
+                  custom_id = 1;
+                  componentId = 3;
+                  application_id = 1;
+                  const obj7 = { value: obj9.unarchiveThreadIfNecessary(channel_id), done: false };
+                  obj9 = closure_130_1(closure_130_2[5]);
+                  return obj7;
                 }
-          };
-          obj11 = { interactionType: closure_130_0(closure_130_2[7]).InteractionTypes.MESSAGE_COMPONENT, applicationId: application_id, customId: custom_id, componentId };
-          const addQueued = closure_130_0(closure_130_2[6]).addQueued;
-          closure_130_0(closure_130_2[6]);
-          addQueued(nonce, obj10);
-          if (null != c8) {
-            const obj2 = closure_130_0(closure_130_2[6]);
-            const result = obj2.queueInteractionComponentState(message_id, nonce, c8, componentId);
+              }
+            } else if (2 === componentId) {
+              custom_id = 0;
+              application_id = 3;
+              return { value: "JSON", done: null };
+            } else if (3 === componentId) {
+              if (arg0 === 1) {
+                application_id = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                custom_id = 0;
+                application_id = 3;
+                return { value, done: true };
+              } else {
+                custom_id = 0;
+                const obj10 = {
+                  messageId: message_id,
+                  data: obj11,
+                  onFailure(code, arg1) {
+                              let tmp2 = null == arg1;
+                              const tmp = channel_id;
+                              if (tmp2) {
+                                tmp2 = null != code;
+                              }
+                              if (tmp2) {
+                                obj = closure_1(message_flags[10]);
+                                obj.sendClydeError(tmp, code);
+                              }
+                            }
+                };
+                obj11 = { interactionType: closure_130_0(closure_130_2[7]).InteractionTypes.MESSAGE_COMPONENT, applicationId: application_id, customId: custom_id, componentId };
+                const addQueued = closure_130_0(closure_130_2[6]).addQueued;
+                closure_130_0(closure_130_2[6]);
+                addQueued(nonce, obj10);
+                if (null != c8) {
+                  const obj2 = closure_130_0(closure_130_2[6]);
+                  const result = obj2.queueInteractionComponentState(message_id, nonce, c8, componentId);
+                }
+                obj12 = { type: closure_130_0(closure_130_2[7]).InteractionTypes.MESSAGE_COMPONENT, nonce, guild_id, channel_id, message_flags, message_id, application_id, session_id: closure_130_4.getSessionId(), data: obj13 };
+                obj13 = { component_type, custom_id };
+                const merged = Object.assign(closure_130_11(c8));
+                const HTTP = closure_130_0(closure_130_2[8]).HTTP;
+                const request = { url: closure_130_6.INTERACTIONS, body: obj12, timeout: 3000, rejectWithError: obj6.rejectWithMigratedError() };
+                const post = HTTP.post;
+                componentId = 4;
+                application_id = 1;
+                obj6 = closure_130_0(closure_130_2[8]);
+                const obj14 = {
+                  value: post(request, (arg0) => {
+                              closure_2_12(nonce, arg0, closure_1_5, channel_id, guild_id);
+                            }),
+                  done: false
+                };
+                return obj14;
+              }
+            } else if (arg0 === 1) {
+              application_id = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              application_id = 3;
+              obj = { value, done: true };
+              return obj;
+            }
+            application_id = 3;
+            return { value: "JSON", done: null };
           }
-          const obj12 = { type: closure_130_0(closure_130_2[7]).InteractionTypes.MESSAGE_COMPONENT, nonce, guild_id, channel_id, message_flags, message_id, application_id, session_id: closure_130_4.getSessionId(), data: obj13 };
-          obj13 = { component_type, custom_id };
-          const merged = Object.assign(closure_130_11(c8));
-          const HTTP = closure_130_0(closure_130_2[8]).HTTP;
-          const request = { url: closure_130_6.INTERACTIONS, body: obj12, timeout: 3000, rejectWithError: obj6.rejectWithMigratedError() };
-          const post = HTTP.post;
-          componentId = 4;
-          application_id = 1;
-          obj6 = closure_130_0(closure_130_2[8]);
-          const obj14 = {
-            value: post(request, (arg0) => {
-                  closure_2_12(nonce, arg0, closure_1_5, channel_id, guild_id);
-                }),
-            done: false
-          };
-          return obj14;
+        } catch (tmp43) {
+          if (0 === custom_id) {
+            application_id = 3;
+            throw tmp43;
+          } else {
+            componentId = 2;
+          }
         }
-      } else if (arg0 === 1) {
-        application_id = 3;
-        throw value;
-      } else if (arg0 === 2) {
-        application_id = 3;
-        obj = { value, done: true };
-        return obj;
       }
-      await "JSON";
-      ({ componentType: c0, messageId: c1, messageFlags: c2, customId: c3, componentId: c4, applicationId: c5, channelId: c6, guildId: c7, localState: c8 } = closure_0);
-      return "formatToPlainString";
     })();
     iter.next();
     return iter;
@@ -205,7 +252,7 @@ function handleInteractionResponse(nonce, ok, applicationId, channelId, guildId)
                   dispatch2(obj2);
                 }
                 let message;
-                const setFailed2 = tmp26(8620).setFailed;
+                const setFailed2 = tmp26(8635).setFailed;
                 InteractionActionCreators;
                 if (firstSkemaError != null) {
                   message = firstSkemaError.message;
@@ -380,7 +427,7 @@ export function canRetryInteractionData(interactionData) {
           } else {
             tmp4 = options1;
             items = options1;
-            if (options1[0].type !== tmp7(2122).ApplicationCommandOptionType.SUB_COMMAND) {
+            if (options1[0].type !== tmp7(2123).ApplicationCommandOptionType.SUB_COMMAND) {
               break;
             }
           }

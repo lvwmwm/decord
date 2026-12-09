@@ -1,17 +1,17 @@
-// Module ID: 19064
-// Function ID: 19065
+// Module ID: 19115
+// Function ID: 19116
 // Name: ConjureModeTabBar
-// Dependencies: [19, 17, 21, 5189, 575, 5702, 1658, 5722, 1381, 8854, 1113, 5711, 2]
+// Dependencies: [19, 17, 21, 5204, 575, 5716, 1659, 5736, 1381, 8870, 1113, 5725, 2]
 // Exports: default
 
-// Module 19064 (ConjureModeTabBar)
+// Module 19115 (ConjureModeTabBar)
 import nativeDefault from "native" /* 575 */;
-import _modDef1658 from "module_1658" /* 1658 */;
-import useStateFromSharedValue from "useStateFromSharedValue" /* 8854 */;
+import _modDef1659 from "module_1659" /* 1659 */;
+import useStateFromSharedValue from "useStateFromSharedValue" /* 8870 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -25,9 +25,9 @@ let metroRequire;
 let tmp2;
 const intl2 = tmp2(1113);
 const PlatformUtils = tmp2(1381);
-const _mod1658 = tmp2(1658);
-const Text_Text = tmp2(5711);
-const spring_spring = tmp2(5722);
+const _mod1659 = tmp2(1659);
+const Text_Text = tmp2(5725);
+const spring_spring = tmp2(5736);
 function ConjureModeTab(index) {
   let activeIndex;
   let closure_129_2;
@@ -72,7 +72,7 @@ function ConjureModeTab(index) {
   } else {
     inactive = tmp.inactive;
   }
-  let tmp2Result = _mod1658;
+  let tmp2Result = _mod1659;
   let items = [closure_17, pressed, tmp, index, activeIndex, , ];
   const useAnimatedStyle = tmp2Result.useAnimatedStyle;
   items[5] = spring_spring.withSpring;
@@ -261,11 +261,11 @@ export default function ConjureModeTabBar(arg0) {
   const length = items.length;
   let tmp3 = closure_11(obj.useToken(activeIndex(pressedIndex[4]).modules.mobile.SEGMENTED_CONTROL_BORDER_RADIUS), length);
   let closure_5 = tmp3;
-  const obj2 = require("module_1658");
+  const obj2 = require("module_1659");
   const sharedValue = obj2.useSharedValue(0);
-  const obj3 = require("module_1658");
+  const obj3 = require("module_1659");
   const sharedValue1 = obj3.useSharedValue(0);
-  let obj4 = require("module_1658");
+  let obj4 = require("module_1659");
   const items1 = [closure_13, sharedValue];
   let c0;
   [tmp6, tmp7] = items1;
@@ -385,7 +385,7 @@ export default function ConjureModeTabBar(arg0) {
     id = id.id;
     const tmp = sharedValue2.get() === index;
     let tmp3;
-    const View = _modDef1658.View;
+    const View = _modDef1659.View;
     const tmp2 = metroImportDefault;
     if (tmp) {
       tmp3 = metroImportDefault;

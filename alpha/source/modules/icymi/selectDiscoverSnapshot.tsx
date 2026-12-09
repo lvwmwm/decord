@@ -1,11 +1,11 @@
-// Module ID: 8940
-// Function ID: 8941
+// Module ID: 8956
+// Function ID: 8957
 // Name: selectDiscoverSnapshot
-// Dependencies: [32, 8923, 8932, 2]
+// Dependencies: [32, 8939, 8948, 2]
 // Exports: selectDiscoverSnapshot
 
-// Module 8940 (selectDiscoverSnapshot)
-import ICYMITypes from "ICYMITypes" /* 8923 */;
+// Module 8956 (selectDiscoverSnapshot)
+import ICYMITypes from "ICYMITypes" /* 8939 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -26,7 +26,7 @@ export function selectDiscoverSnapshot(items, fn) {
     let tmp8 = tmp7;
     let tmp9 = require;
     if (tmp7.type === ICYMITypes.ICYMIItemTypes.DISCOVER_ITEM) {
-      let tmp9Result = tmp9(8932);
+      let tmp9Result = tmp9(8948);
       let data = tmp8.data;
       let item;
       let parseWaterwheelsCard = tmp9Result.parseWaterwheelsCard;
@@ -36,7 +36,7 @@ export function selectDiscoverSnapshot(items, fn) {
       let parseWaterwheelsCardResult = parseWaterwheelsCard(item);
       let tmp13 = parseWaterwheelsCardResult;
       if (parseWaterwheelsCardResult.ok) {
-        let tmp9Result2 = tmp9(8932);
+        let tmp9Result2 = tmp9(8948);
         if (tmp9Result2.isSupportedDiscoverCard(tmp13.card)) {
           if (!set.has(tmp13.card.id)) {
             let addResult = set.add(tmp13.card.id);

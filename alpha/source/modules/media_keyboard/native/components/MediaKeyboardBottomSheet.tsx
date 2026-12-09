@@ -1,24 +1,24 @@
-// Module ID: 19084
-// Function ID: 19085
+// Module ID: 19134
+// Function ID: 19135
 // Name: MediaKeyboardBottomSheet
-// Dependencies: [32, 19, 17, 1629, 1071, 21, 1630, 1381, 5189, 575, 1113, 12974, 5250, 5361, 6942, 1658, 5622, 5623, 1258, 5694, 5704, 1711, 5720, 1633, 5691, 5776, 2]
+// Dependencies: [32, 19, 17, 1630, 1071, 21, 1631, 1381, 5204, 575, 1113, 12999, 5264, 5375, 6956, 1659, 5636, 5637, 1258, 5708, 5718, 1712, 5734, 1634, 5705, 5790, 2]
 
-// Module 19084 (MediaKeyboardBottomSheet)
+// Module 19134 (MediaKeyboardBottomSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import HapticUtils from "HapticUtils" /* 5622 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5623 */;
-import ChatInputUtils from "ChatInputUtils" /* 5776 */;
+import HapticUtils from "HapticUtils" /* 5636 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5637 */;
+import ChatInputUtils from "ChatInputUtils" /* 5790 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1629 */;
+import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1630 */;
 import Fragment from "Fragment" /* 21 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1631 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, handleHeight;
@@ -92,11 +92,11 @@ const memoResult = react.memo(function MediaKeyboardBottomSheet(onClose) {
   let tmp2 = onClose;
   const tmp3 = dependencyMap;
   let tmp = closure_13();
-  let tmp4 = onClose(12974)({ forceMaxHeight: false });
-  let tmp6 = transitionState === bottomSheetRef(5250).TransitionStates.YEETED;
+  let tmp4 = onClose(12999)({ forceMaxHeight: false });
+  let tmp6 = transitionState === bottomSheetRef(5264).TransitionStates.YEETED;
   _slicedToArray = tmp6;
   let obj = isScreenReaderEnabled;
-  const tmp7 = onClose(5361)();
+  const tmp7 = onClose(5375)();
   const callback = isScreenReaderEnabled.useCallback((arg0) => {
     const obj = {};
     const merged = Object.assign(arg0);
@@ -127,7 +127,7 @@ const memoResult = react.memo(function MediaKeyboardBottomSheet(onClose) {
       obj2.track(AnalyticEvents.MEDIA_PICKER_ACTION_SHEET_ENGAGED, obj3);
     }
   }, items);
-  let obj2 = bottomSheetRef(5694);
+  let obj2 = bottomSheetRef(5708);
   isScreenReaderEnabled = obj2.useIsScreenReaderEnabled();
   [tmp14, tmp15] = obj.useState(false);
   _slicedToArray(obj.useState(false), 2);
@@ -161,7 +161,7 @@ const memoResult = react.memo(function MediaKeyboardBottomSheet(onClose) {
   const items2 = [closure_15, animatedIndex];
   let c0;
   [tmp19, tmp20] = items2;
-  const tmp5Result = bottomSheetRef(1658);
+  const tmp5Result = bottomSheetRef(1659);
   class MediaKeyboardBottomSheetTsx1 {
     constructor() {
       return _undefined.get() >= 0;
@@ -173,7 +173,7 @@ const memoResult = react.memo(function MediaKeyboardBottomSheet(onClose) {
   MediaKeyboardBottomSheetTsx1.__initData = tmp19;
   const items4 = [closure_16, closure_12, , ];
   const useAnimatedReaction = tmp5Result.useAnimatedReaction;
-  items4[2] = bottomSheetRef(1711).scheduleOnRN;
+  items4[2] = bottomSheetRef(1712).scheduleOnRN;
   items4[3] = callback3;
   c0 = undefined;
   let c1;
@@ -198,7 +198,7 @@ const memoResult = react.memo(function MediaKeyboardBottomSheet(onClose) {
   const items6 = [closure_17, animatedIndex];
   c0 = undefined;
   [tmp27, tmp28] = items6;
-  const tmp5Result2 = bottomSheetRef(1658);
+  const tmp5Result2 = bottomSheetRef(1659);
   class MediaKeyboardBottomSheetTsx3 {
     constructor() {
       return Math.max(_undefined.get(), 0) > 0;
@@ -210,7 +210,7 @@ const memoResult = react.memo(function MediaKeyboardBottomSheet(onClose) {
   MediaKeyboardBottomSheetTsx3.__initData = tmp27;
   const items8 = [closure_18, , ];
   const useAnimatedReaction2 = tmp5Result2.useAnimatedReaction;
-  items8[1] = bottomSheetRef(1711).scheduleOnRN;
+  items8[1] = bottomSheetRef(1712).scheduleOnRN;
   items8[2] = tmp15;
   c0 = undefined;
   c1 = undefined;
@@ -227,7 +227,7 @@ const memoResult = react.memo(function MediaKeyboardBottomSheet(onClose) {
   MediaKeyboardBottomSheetTsx4.__workletHash = 10381616509048;
   MediaKeyboardBottomSheetTsx4.__initData = tmp29;
   const animatedReaction2 = useAnimatedReaction2(MediaKeyboardBottomSheetTsx3, MediaKeyboardBottomSheetTsx4);
-  tmp2(5720)(() => () => {
+  tmp2(5734)(() => () => {
     if (null != ref.current) {
       const _clearTimeout = clearTimeout;
       clearTimeout(tmp.current);
@@ -258,13 +258,13 @@ const memoResult = react.memo(function MediaKeyboardBottomSheet(onClose) {
       }
     }
   }, items10);
-  ({ left, right } = tmp2(1633)());
+  ({ left, right } = tmp2(1634)());
   let obj3 = { gradient: tmp7, children: items11 };
-  tmp2(1633)();
-  const ThemeContextProvider = tmp5(5250).ThemeContextProvider;
-  const obj4 = { style: { marginLeft: left, marginRight: right }, BodyComponent: tmp2(1658).View, ref: bottomSheetRef, animationConfigs, animatedIndex, animatedPosition, enableContentPanningGesture: tmp39, enableHandlePanningGesture: !(isScreenReaderEnabled || tmp6), handleComponent, backgroundComponent: callback, backgroundStyle: tmp.background, backdropComponent: callback1, onAnimate: callback2, handleHeight, onClose, children: closure_9(bottomSheetRef(5691).AccessibilityViewAnimated, obj5) };
+  tmp2(1634)();
+  const ThemeContextProvider = tmp5(5264).ThemeContextProvider;
+  const obj4 = { style: { marginLeft: left, marginRight: right }, BodyComponent: tmp2(1659).View, ref: bottomSheetRef, animationConfigs, animatedIndex, animatedPosition, enableContentPanningGesture: tmp39, enableHandlePanningGesture: !(isScreenReaderEnabled || tmp6), handleComponent, backgroundComponent: callback, backgroundStyle: tmp.background, backdropComponent: callback1, onAnimate: callback2, handleHeight, onClose, children: closure_9(bottomSheetRef(5705).AccessibilityViewAnimated, obj5) };
   tmp39 = !tmp12;
-  const tmp2Result = tmp2(6942);
+  const tmp2Result = tmp2(6956);
   const tmp36 = closure_10;
   if (tmp39) {
     tmp39 = !closure_11;

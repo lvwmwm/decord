@@ -1,32 +1,32 @@
-// Module ID: 10617
-// Function ID: 10618
+// Module ID: 10630
+// Function ID: 10631
 // Name: ChannelLongPressActionSheet
-// Dependencies: [5, 19, 10618, 5883, 5043, 6114, 5042, 7565, 5038, 9727, 5060, 5121, 5382, 5131, 5092, 6049, 1389, 1071, 10619, 21, 7943, 2124, 9061, 1113, 10620, 5762, 5914, 7957, 5807, 9913, 9996, 10622, 5916, 5758, 10644, 3922, 10733, 1099, 10007, 6745, 10735, 10753, 4340, 10754, 5620, 10756, 10771, 10809, 10811, 10662, 10813, 7561, 5366, 6887, 10815, 8043, 10816, 10817, 10819, 10821, 10822, 10824, 6932, 7558, 10826, 9201, 7567, 7562, 10828, 8214, 6744, 10830, 10831, 6768, 6742, 10832, 13765, 5754, 7944, 11104, 8260, 13766, 13767, 13768, 13770, 6930, 6583, 10684, 5920, 9140, 11396, 7647, 5901, 7613, 7640, 10737, 504, 5046, 9030, 9051, 5013, 6654, 1188, 13773, 11509, 13774, 13792, 7683, 13797, 13798, 1454, 13800, 13801, 9662, 13835, 7655, 1630, 11510, 7657, 2]
+// Dependencies: [5, 19, 10631, 5897, 5058, 6128, 5057, 7579, 5053, 9743, 5075, 5136, 5396, 5146, 5107, 6063, 1389, 1071, 10632, 21, 7957, 2125, 9077, 1113, 10633, 5776, 5928, 7971, 5821, 9929, 10010, 10635, 5930, 5772, 10657, 3925, 10746, 1099, 10021, 6759, 10748, 10766, 4345, 10767, 5634, 10769, 10784, 10827, 10829, 10675, 10831, 7575, 5380, 6901, 10833, 8057, 10834, 10835, 10837, 10839, 10840, 10842, 6946, 7572, 10844, 9217, 7581, 7576, 10846, 8230, 6758, 10848, 10849, 6782, 6756, 10850, 13789, 5768, 7958, 11123, 8276, 13790, 13791, 13792, 13794, 6944, 6597, 10697, 5934, 9156, 11415, 7661, 5915, 7627, 7654, 10750, 504, 5061, 9046, 9067, 5028, 6668, 1188, 13797, 11529, 13798, 13816, 7697, 13821, 13822, 1453, 13824, 13825, 9678, 13859, 7669, 1631, 11530, 7671, 2]
 // Exports: default
 
-// Module 10617 (ChannelLongPressActionSheet)
+// Module 10630 (ChannelLongPressActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import asyncRequire from "asyncRequire" /* 2124 */;
-import StageChannelPermissions from "StageChannelPermissions" /* 5046 */;
-import ActionSheetRow2 from "ActionSheetRow" /* 7657 */;
-import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10618 */;
-import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10619 */;
-import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 13800 */;
+import asyncRequire from "asyncRequire" /* 2125 */;
+import StageChannelPermissions from "StageChannelPermissions" /* 5061 */;
+import ActionSheetRow2 from "ActionSheetRow" /* 7671 */;
+import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10631 */;
+import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10632 */;
+import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 13824 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ChannelSpoilerAgreeStore from "ChannelSpoilerAgreeStore" /* 5883 */;
-import StageInstanceStore from "StageInstanceStore" /* 5043 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6114 */;
-import ChannelRecord from "ChannelRecord" /* 5042 */;
-import CategoryCollapseStore from "CategoryCollapseStore" /* 7565 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9727 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import PermissionStore from "PermissionStore" /* 5121 */;
-import ReadStateStore from "ReadStateStore" /* 5382 */;
-import RelationshipStore from "RelationshipStore" /* 5131 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6049 */;
+import ChannelSpoilerAgreeStore from "ChannelSpoilerAgreeStore" /* 5897 */;
+import StageInstanceStore from "StageInstanceStore" /* 5058 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6128 */;
+import ChannelRecord from "ChannelRecord" /* 5057 */;
+import CategoryCollapseStore from "CategoryCollapseStore" /* 7579 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9743 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import PermissionStore from "PermissionStore" /* 5136 */;
+import ReadStateStore from "ReadStateStore" /* 5396 */;
+import RelationshipStore from "RelationshipStore" /* 5146 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6063 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

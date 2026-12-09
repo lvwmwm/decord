@@ -1,15 +1,14 @@
-// Module ID: 18918
-// Function ID: 18919
+// Module ID: 19182
+// Function ID: 19183
 // Name: allowConjureBotPermissions
-// Dependencies: [5, 7804, 7815, 7802, 7760, 15093, 1113, 4340, 2]
+// Dependencies: [5, 7819, 7776, 7774, 1113, 4345, 2]
 // Exports: default
 
-// Module 18918 (allowConjureBotPermissions)
-import ConjureActionCreators from "ConjureActionCreators" /* 7760 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7802 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7804 */;
+// Module 19182 (allowConjureBotPermissions)
+import ConjureActionCreators from "ConjureActionCreators" /* 7774 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7776 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7819 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjurePreviewAddBotPromptStore from "ConjurePreviewAddBotPromptStore" /* 7815 */;
 import size from "module_2" /* 2 */;
 
 let c6, c7, set;
@@ -17,8 +16,7 @@ let c6, c7, set;
 let obj = function _allowConjureBotPermissions() {
   obj = _asyncToGenerator(async function(arg0, value) {
     let closure_3;
-    let closure_4;
-    let obj10;
+    let obj8;
     let closure_0 = arg0;
     let closure_1 = value;
     if (c7 === 2) {
@@ -28,15 +26,14 @@ let obj = function _allowConjureBotPermissions() {
       if (arg0 === 1) {
         throw value;
       } else if (arg0 === 2) {
-        const obj4 = { value, done: true };
-        return obj4;
+        const obj3 = { value, done: true };
+        return obj3;
       } else {
         return { value: "JSON", done: null };
       }
     } else {
       try {
-        let tmp;
-        let id;
+        let closure_4;
         let closure_2;
         c7 = 2;
         if (0 === c6) {
@@ -45,29 +42,29 @@ let obj = function _allowConjureBotPermissions() {
             throw value;
           } else if (arg0 === 2) {
             c7 = 3;
-            const obj6 = { value, done: true };
-            return obj6;
+            const obj4 = { value, done: true };
+            return obj4;
           } else {
-            let c5 = 0;
+            let c4 = 0;
+            let closure_5 = tmp;
             let _Set1;
-            tmp = undefined;
-            id = undefined;
-            const tmp62 = conjureBotPermissions;
-            set = tmp62;
-            closure_2 = tmp62.conjurePendingBotPermissions;
+            closure_4 = undefined;
+            const tmp43 = conjureBotPermissions;
+            set = tmp43;
+            closure_2 = tmp43.conjurePendingBotPermissions;
             c6 = 1;
             c7 = 1;
-            const obj7 = { value: obj10.approveConjureBotPermissions(closure_0, closure_1), done: false };
-            obj10 = ConjureActionCreators;
-            return obj7;
+            const obj5 = { value: obj8.approveConjureBotPermissions(closure_0, closure_1), done: false };
+            obj8 = ConjureActionCreators;
+            return obj5;
           }
         } else if (arg0 === 1) {
           c7 = 3;
           throw value;
         } else if (arg0 === 2) {
           c7 = 3;
-          const obj8 = { value, done: true };
-          return obj8;
+          const obj6 = { value, done: true };
+          return obj6;
         } else {
           let items;
           closure_2 = closure_2(value);
@@ -75,36 +72,28 @@ let obj = function _allowConjureBotPermissions() {
           if (null == closure_2) {
             items = [];
           } else {
-            obj = closure_132_0(closure_132_2[3]);
+            obj = closure_132_0(closure_132_2[2]);
             items = obj.conjureBotPermissionNames(closure_2);
           }
           const self = this;
           const self2 = this;
           _Set1 = new _Set(items);
-          const obj2 = closure_132_0(closure_132_2[3]);
+          const obj2 = closure_132_0(closure_132_2[2]);
           const result = obj2.conjureBotPermissionNames(closure_1);
-          tmp = result.filter((item) => !set.has(item));
-          if (0 !== tmp.length) {
-            id = closure_132_5.getPrompt(closure_0);
-            if (null != id) {
-              const obj3 = closure_132_0(closure_132_2[5]);
-              if (obj3.conjurePreviewBotAdded(closure_0)) {
-                const obj5 = closure_132_0(closure_132_2[5]);
-                const result1 = obj5.answerConjurePreviewAddBotPrompt(closure_0, id.id, "added", tmp);
-              }
-            }
-            const intl = closure_132_0(closure_132_2[6]).intl;
+          closure_4 = result.filter((item) => !set.has(item));
+          if (0 !== closure_4.length) {
+            const intl = closure_132_0(closure_132_2[4]).intl;
             const formatToPlainString = intl.formatToPlainString;
-            const obj9 = { permissions: tmp.join(", ") };
-            const vdTDw0 = closure_132_1(closure_132_2[7]).vdTDw0;
-            closure_132_4(closure_0, formatToPlainString(vdTDw0, obj9));
+            const obj7 = { permissions: closure_4.join(", ") };
+            const vdTDw0 = closure_132_1(closure_132_2[5]).vdTDw0;
+            closure_132_4(closure_0, formatToPlainString(vdTDw0, obj7));
           }
           c7 = 3;
           return { value: "JSON", done: null };
         }
-      } catch (tmp43) {
+      } catch (tmp29) {
         c7 = 3;
-        throw tmp43;
+        throw tmp29;
       }
     }
   });

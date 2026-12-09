@@ -1,13 +1,13 @@
-// Module ID: 15546
-// Function ID: 15547
+// Module ID: 15574
+// Function ID: 15575
 // Name: DiscordLabsStore
-// Dependencies: [1389, 559, 15547, 504, 572, 2]
+// Dependencies: [1389, 559, 15575, 504, 572, 2]
 
-// Module 15546 (DiscordLabsStore)
+// Module 15574 (DiscordLabsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DiscordLabsDefinitions from "DiscordLabsDefinitions" /* 15547 */;
+import DiscordLabsDefinitions from "DiscordLabsDefinitions" /* 15575 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
@@ -166,7 +166,7 @@ let obj2 = {
         [tmp] = item;
         return tmp !== labId;
       }));
-      const f109936 = (arg0) => {
+      const f110238 = (arg0) => {
         currentUser = currentUser.getCurrentUser();
         let enabled;
         if (currentUser != null) {
@@ -184,7 +184,7 @@ let obj2 = {
       const found = keys.filter((item) => {
         let tmp2 = null == closure_11[item];
         if (tmp2) {
-          tmp2 = f109937(item);
+          tmp2 = f110239(item);
         }
         return tmp2;
       });
@@ -219,7 +219,7 @@ let obj2 = {
     }
   },
   CURRENT_USER_UPDATE: function handleCurrentUserUpdate() {
-    const f109936 = (arg0) => {
+    const f110238 = (arg0) => {
       currentUser = currentUser.getCurrentUser();
       let enabled;
       if (currentUser != null) {
@@ -236,7 +236,7 @@ let obj2 = {
     const found = keys.filter((item) => {
       let tmp2 = null == closure_11[item];
       if (tmp2) {
-        tmp2 = f109937(item);
+        tmp2 = f110239(item);
       }
       return tmp2;
     });
@@ -248,12 +248,12 @@ let obj2 = {
     return flag;
   },
   CONNECTION_OPEN: function handleConnectionOpen() {
-    const f109937 = () => true;
+    const f110239 = () => true;
     const keys = Object.keys(closure_12);
     const found = keys.filter((item) => {
       let tmp2 = null == closure_11[item];
       if (tmp2) {
-        tmp2 = f109937(item);
+        tmp2 = f110239(item);
       }
       return tmp2;
     });

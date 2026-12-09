@@ -1,10 +1,10 @@
-// Module ID: 9494
-// Function ID: 9495
+// Module ID: 9510
+// Function ID: 9511
 // Name: useRedeemVirtualCurrency
-// Dependencies: [5, 32, 19, 9495, 5986, 9491, 1113, 2]
+// Dependencies: [5, 32, 19, 9511, 6000, 9507, 1113, 2]
 // Exports: useRedeemVirtualCurrency
 
-// Module 9494 (useRedeemVirtualCurrency)
+// Module 9510 (useRedeemVirtualCurrency)
 import intl3 from "intl" /* 1113 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

@@ -1,61 +1,26 @@
 // Module ID: 1939
 // Function ID: 1940
-// Dependencies: [1940, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1941, 1950]
+// Dependencies: [1879, 1940, 1952, 1878]
 
 // Module 1939
-import Bounce from "Bounce" /* 1940 */;
-import resolveTransformSlot from "resolveTransformSlot" /* 1941 */;
-import Fade from "Fade" /* 1942 */;
-import Flip from "Flip" /* 1943 */;
-import Lightspeed from "Lightspeed" /* 1944 */;
-import Pinwheel from "Pinwheel" /* 1945 */;
-import Roll from "Roll" /* 1946 */;
-import Rotate from "Rotate" /* 1947 */;
-import Slide from "Slide" /* 1948 */;
-import Stretch from "Stretch" /* 1949 */;
-import Zoom from "Zoom" /* 1950 */;
+import SharedTransition from "SharedTransition" /* 1878 */;
+import _mod1879 from "module_1879" /* 1879 */;
+import _mod1940 from "module_1940" /* 1940 */;
+import _mod1952 from "module_1952" /* 1952 */;
 
-for (const key10013 in Bounce) {
-  exports[key10013] = Bounce[key10013];
+for (const key10013 in _mod1879) {
+  exports[key10013] = _mod1879[key10013];
   continue;
 }
-for (const key10017 in Fade) {
-  exports[key10017] = Fade[key10017];
+for (const key10017 in _mod1940) {
+  exports[key10017] = _mod1940[key10017];
   continue;
 }
-for (const key10021 in Flip) {
-  exports[key10021] = Flip[key10021];
+for (const key10021 in _mod1952) {
+  exports[key10021] = _mod1952[key10021];
   continue;
 }
-for (const key10025 in Lightspeed) {
-  exports[key10025] = Lightspeed[key10025];
-  continue;
-}
-for (const key10029 in Pinwheel) {
-  exports[key10029] = Pinwheel[key10029];
-  continue;
-}
-for (const key10033 in Roll) {
-  exports[key10033] = Roll[key10033];
-  continue;
-}
-for (const key10037 in Rotate) {
-  exports[key10037] = Rotate[key10037];
-  continue;
-}
-for (const key10041 in Slide) {
-  exports[key10041] = Slide[key10041];
-  continue;
-}
-for (const key10045 in Stretch) {
-  exports[key10045] = Stretch[key10045];
-  continue;
-}
-for (const key10049 in resolveTransformSlot) {
-  exports[key10049] = resolveTransformSlot[key10049];
-  continue;
-}
-for (const key10053 in Zoom) {
-  exports[key10053] = Zoom[key10053];
+for (const key10025 in SharedTransition) {
+  exports[key10025] = SharedTransition[key10025];
   continue;
 }

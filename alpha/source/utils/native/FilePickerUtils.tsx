@@ -1,10 +1,10 @@
-// Module ID: 10938
-// Function ID: 10939
+// Module ID: 10956
+// Function ID: 10957
 // Name: FilePickerUtils
-// Dependencies: [5, 1071, 10939, 1381, 5619, 1113, 5570, 2]
+// Dependencies: [5, 1071, 10957, 1381, 5633, 1113, 5584, 2]
 // Exports: handleDocumentSelection
 
-// Module 10938 (FilePickerUtils)
+// Module 10956 (FilePickerUtils)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -104,7 +104,7 @@ let obj = function _handleDocumentSelection() {
               closure_5 = undefined;
               c5 = 1;
               c6 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === tmp4) {
             if (arg0 === 1) {

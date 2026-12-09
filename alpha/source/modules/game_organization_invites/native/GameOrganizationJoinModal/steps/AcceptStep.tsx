@@ -1,22 +1,22 @@
-// Module ID: 12254
-// Function ID: 12255
+// Module ID: 12290
+// Function ID: 12291
 // Name: AcceptStep
-// Dependencies: [5, 32, 19, 17, 11498, 12248, 21, 5189, 575, 12245, 12246, 1266, 1505, 6831, 12066, 12255, 12263, 5902, 1113, 7987, 7989, 5710, 12250, 5711, 2680, 12265, 2682, 12266, 12253, 6041, 5725, 2]
+// Dependencies: [5, 32, 19, 17, 11517, 12284, 21, 5204, 575, 12280, 12281, 12282, 1266, 1506, 6845, 12101, 12291, 12299, 5916, 1113, 8001, 8003, 5724, 12286, 5725, 2681, 12301, 2683, 12302, 12289, 6055, 5739, 2]
 // Exports: AcceptStep
 
-// Module 12254 (AcceptStep)
+// Module 12290 (AcceptStep)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import GameOrganizationJoinModalConstants from "GameOrganizationJoinModalConstants" /* 12248 */;
+import GameOrganizationJoinModalConstants from "GameOrganizationJoinModalConstants" /* 12284 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11498 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11517 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
-let c5, c6, id, navigation;
+let c5, c6, navigation;
 
 let c9;
 let closure_12;
@@ -37,10 +37,9 @@ const result = size.fileFinishedImporting("modules/game_organization_invites/nat
 
 export function AcceptStep(code) {
   let ButtonGroup;
-  let WmxMAI;
   let closure_5;
   let first;
-  let formatToPlainString;
+  let intl;
   let intl2;
   let intl3;
   let intl4;
@@ -97,8 +96,8 @@ export function AcceptStep(code) {
               closure_2_5(true);
               c4 = 2;
               id = undefined;
-              const acceptGameOrganizationInvite = joinStatus(closure_2[14]).acceptGameOrganizationInvite;
-              const tmp54 = joinStatus(closure_2[14]);
+              const acceptGameOrganizationInvite = joinStatus(closure_2[15]).acceptGameOrganizationInvite;
+              const tmp54 = joinStatus(closure_2[15]);
               const tmp55 = code;
               if (id != null) {
                 id = id.id;
@@ -115,10 +114,10 @@ export function AcceptStep(code) {
           } else {
             if (2 === c5) {
               c4 = 1;
-              const obj5 = { text: intl.string(character(closure_2[18]).t.fEptJP) };
-              const open = joinStatus(closure_2[17]).open;
-              const tmp37 = joinStatus(closure_2[17]);
-              intl = character(closure_2[18]).intl;
+              const obj5 = { text: intl.string(character(closure_2[19]).t.fEptJP) };
+              const open = joinStatus(closure_2[18]).open;
+              const tmp37 = joinStatus(closure_2[18]);
+              intl = character(closure_2[19]).intl;
               open("GAME_ORGANIZATION_INVITE_ACCEPT_ERROR", obj5);
             } else {
               if (3 === c5) {
@@ -141,11 +140,11 @@ export function AcceptStep(code) {
                   }
                   if (joinStatus === constants.JOINED) {
                     closure_1_10();
-                    joinStatus(closure_2[15])(closure_130_0, obj7);
+                    joinStatus(closure_2[16])(closure_130_0, obj7);
                   } else {
                     c5 = 4;
                     c6 = 1;
-                    const obj8 = { value: joinStatus(closure_2[16])(closure_130_0, obj7), done: false };
+                    const obj8 = { value: joinStatus(closure_2[17])(closure_130_0, obj7), done: false };
                     return obj8;
                   }
                 }
@@ -186,22 +185,24 @@ export function AcceptStep(code) {
   let tmp = closure_14();
   const tmp3 = navigation;
   const tmp4 = character(navigation[9])(code);
-  obj = { invite: tmp4, step: constants.ACCEPT, type: code(navigation[11]).ImpressionTypes.MODAL };
+  let id;
   const tmp5 = character(navigation[10]);
-  tmp5(obj);
-  let obj2 = code(navigation[12]);
-  navigation = obj2.useNavigation();
-  let characterMode;
   if (tmp4 != null) {
-    characterMode = tmp4.characterMode;
+    id = tmp4.application.id;
   }
-  closure_3 = tmp10;
-  const tmp11 = disabled(react.useState(false), 2);
-  disabled = tmp11[0];
-  react = tmp11[1];
-  const items = [navigation, disabled, tmp10];
+  const tmp5Result = tmp5(id);
+  obj = { invite: tmp4, step: constants.ACCEPT, type: code(tmp3[12]).ImpressionTypes.MODAL };
+  const tmp2Result = character(tmp3[11]);
+  tmp2Result(obj);
+  let obj2 = code(tmp3[13]);
+  navigation = obj2.useNavigation();
+  closure_3 = tmp12;
+  const tmp13 = disabled(react.useState(false), 2);
+  disabled = tmp13[0];
+  react = tmp13[1];
+  const items = [navigation, disabled, tmp12];
   const layoutEffect = react.useLayoutEffect(() => {
-    obj = code(navigation[13]);
+    obj = code(navigation[14]);
     if (closure_3) {
       let headerCloseButton = obj.getHeaderCloseButton(() => {
         const tmp = first;
@@ -226,63 +227,57 @@ export function AcceptStep(code) {
   if (null == tmp4) {
     return null;
   } else {
-    const displayNoun = tmp4.displayNoun;
+    const displayNoun = tmp5Result.displayNoun;
     const linkedGuild = tmp4.linkedGuild;
-    const ModalScreen = tmp6(tmp3[19]).ModalScreen;
-    const ModalContent = tmp6(tmp3[20]).ModalContent;
+    const ModalScreen = tmp9(tmp3[20]).ModalScreen;
+    const ModalContent = tmp9(tmp3[21]).ModalContent;
     let obj3 = { spacing: tmp2(tmp3[8]).space.PX_32, children: items2 };
-    const Stack4 = tmp6(tmp3[21]).Stack;
-    let tmp19Result = tmp10;
-    if (tmp19Result) {
+    const Stack4 = tmp9(tmp3[22]).Stack;
+    let tmp21Result = tmp12;
+    if (tmp21Result) {
       let obj4 = { children: items1 };
       let obj5 = { invite: tmp4 };
-      items1 = [tmp20(tmp2(tmp3[22]), obj5), ];
+      items1 = [tmp22(tmp2(tmp3[23]), obj5), ];
       let obj6 = { style: tmp.divider };
       items1[1] = closure_11(obj, obj6);
-      tmp19Result = tmp19(closure_12, obj4);
+      tmp21Result = tmp21(closure_12, obj4);
     }
-    items2 = [tmp19Result, ];
+    items2 = [tmp21Result, ];
     let obj7 = { spacing: tmp2(tmp3[8]).space.PX_48, children: items4 };
-    const Stack = tmp6(tmp3[21]).Stack;
+    const Stack = tmp9(tmp3[22]).Stack;
     let obj8 = { spacing: tmp2(tmp3[8]).space.PX_24, children: items3 };
-    const Stack2 = tmp6(tmp3[21]).Stack;
-    const obj9 = { variant: "body-md/normal", color: "text-subtle", style: tmp.text, children: formatToPlainString(WmxMAI, obj10) };
-    const Text = tmp6(tmp3[23]).Text;
-    let intl = tmp6(tmp3[18]).intl;
-    formatToPlainString = intl.formatToPlainString;
-    let str = displayNoun;
-    WmxMAI = tmp2(tmp3[24]).WmxMAI;
-    if (displayNoun == null) {
-      str = "other";
-    }
-    obj10 = { displayNoun: str };
-    items3 = [tmp20(Text, obj9), ];
+    const Stack2 = tmp9(tmp3[22]).Stack;
+    const obj9 = { variant: "body-md/normal", color: "text-subtle", style: tmp.text, children: intl.formatToPlainString(character(tmp3[25]).WmxMAI, obj10) };
+    const Text = tmp9(tmp3[24]).Text;
+    intl = tmp9(tmp3[19]).intl;
+    obj10 = { displayNoun };
+    items3 = [tmp22(Text, obj9), ];
     const obj11 = { linkedGuild };
-    items3[1] = closure_11(character(tmp3[25]), obj11);
-    items4 = [tmp19(Stack2, obj8), ];
+    items3[1] = closure_11(character(tmp3[26]), obj11);
+    items4 = [tmp21(Stack2, obj8), ];
     const obj12 = { spacing: character(tmp3[8]).space.PX_24, children: items5 };
-    const Stack3 = tmp6(tmp3[21]).Stack;
-    let tmp20Result = !tmp10;
-    if (tmp20Result) {
-      const obj13 = { variant: "heading-lg/semibold", children: intl2.string(character(tmp3[26]).Tt5YbA) };
-      const Text2 = tmp6(tmp3[23]).Text;
-      intl2 = tmp6(tmp3[18]).intl;
-      tmp20Result = tmp20(Text2, obj13);
+    const Stack3 = tmp9(tmp3[22]).Stack;
+    let tmp22Result = !tmp12;
+    if (tmp22Result) {
+      const obj13 = { variant: "heading-lg/semibold", children: intl2.string(character(tmp3[27]).Tt5YbA) };
+      const Text2 = tmp9(tmp3[24]).Text;
+      intl2 = tmp9(tmp3[19]).intl;
+      tmp22Result = tmp22(Text2, obj13);
     }
     const obj14 = { children: items6 };
-    items5 = [tmp20Result, ];
+    items5 = [tmp22Result, ];
     const obj15 = { children: closure_13(Stack4, obj3) };
     const obj16 = { displayNoun };
-    items5[1] = closure_11(character(tmp3[27]), obj16);
+    items5[1] = closure_11(character(tmp3[28]), obj16);
     items4[1] = closure_13(Stack3, obj12);
     items2[1] = closure_13(Stack, obj7);
-    items6 = [tmp20(ModalContent, obj15), ];
+    items6 = [tmp22(ModalContent, obj15), ];
     const obj17 = { children: closure_13(ButtonGroup, obj18) };
-    const ModalFooter = tmp6(tmp3[28]).ModalFooter;
+    const ModalFooter = tmp9(tmp3[29]).ModalFooter;
     obj18 = { style: tmp.buttonGroup, children: items7 };
-    ButtonGroup = tmp6(tmp3[29]).ButtonGroup;
+    ButtonGroup = tmp9(tmp3[30]).ButtonGroup;
     const obj19 = {
-      text: intl3.string(character(tmp3[24]).BaZ6nt),
+      text: intl3.string(character(tmp3[25]).BaZ6nt),
       size: "lg",
       loading: disabled,
       disabled,
@@ -290,12 +285,12 @@ export function AcceptStep(code) {
           return obj(...arguments);
         }
     };
-    const Button = tmp6(tmp3[30]).Button;
-    intl3 = tmp6(tmp3[18]).intl;
-    items7 = [tmp20(Button, obj19), ];
-    const obj20 = { text: intl4.string(code(tmp3[18]).t["ETE/oC"]), size: "lg", variant: "secondary", onPress, disabled };
-    const Button2 = tmp6(tmp3[30]).Button;
-    intl4 = tmp6(tmp3[18]).intl;
+    const Button = tmp9(tmp3[31]).Button;
+    intl3 = tmp9(tmp3[19]).intl;
+    items7 = [tmp22(Button, obj19), ];
+    const obj20 = { text: intl4.string(code(tmp3[19]).t["ETE/oC"]), size: "lg", variant: "secondary", onPress, disabled };
+    const Button2 = tmp9(tmp3[31]).Button;
+    intl4 = tmp9(tmp3[19]).intl;
     items7[1] = closure_11(Button2, obj20);
     items6[1] = closure_11(ModalFooter, obj17);
     return closure_13(ModalScreen, obj14);

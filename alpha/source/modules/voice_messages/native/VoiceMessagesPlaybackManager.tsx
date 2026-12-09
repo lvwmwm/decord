@@ -1,18 +1,18 @@
-// Module ID: 16409
-// Function ID: 16410
+// Module ID: 16436
+// Function ID: 16437
 // Name: VoiceMessagesPlaybackManager
-// Dependencies: [17, 5190, 5092, 16410, 2126, 572, 5635, 1381, 2]
+// Dependencies: [17, 5205, 5107, 16437, 2127, 572, 5649, 1381, 2]
 // Exports: handleVoiceMessageDeleted, pauseCurrentAudioPlayer, playCurrentAudioPlayer
 
-// Module 16409 (VoiceMessagesPlaybackManager)
+// Module 16436 (VoiceMessagesPlaybackManager)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import react_nativeDefault from "react-native" /* 5635 */;
-import react_nativeDefault2 from "react-native" /* 16410 */;
-import AccessibilityStore from "AccessibilityStore" /* 5190 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
-import LifecycleManager from "LifecycleManager" /* 2126 */;
+import react_nativeDefault from "react-native" /* 5649 */;
+import react_nativeDefault2 from "react-native" /* 16437 */;
+import AccessibilityStore from "AccessibilityStore" /* 5205 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
+import LifecycleManager from "LifecycleManager" /* 2127 */;
 import size from "module_2" /* 2 */;
 
 const AppState = react_native.AppState;

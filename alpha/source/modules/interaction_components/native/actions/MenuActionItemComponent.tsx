@@ -1,16 +1,16 @@
-// Module ID: 12390
-// Function ID: 12391
+// Module ID: 12426
+// Function ID: 12427
 // Name: MenuActionItemComponent
-// Dependencies: [19, 21, 8616, 2122, 11978, 6130, 5742, 12391, 6803, 12317, 5620, 7920, 2]
+// Dependencies: [19, 21, 8631, 2123, 12013, 6144, 5756, 12427, 6817, 12353, 5634, 7934, 2]
 // Exports: default
 
-// Module 12390 (MenuActionItemComponent)
+// Module 12426 (MenuActionItemComponent)
 import Fragment from "Fragment" /* 21 */;
-import Server from "Server" /* 2122 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
-import InteractionComponentTypes from "InteractionComponentTypes" /* 6130 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 7920 */;
-import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 11978 */;
+import Server from "Server" /* 2123 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import InteractionComponentTypes from "InteractionComponentTypes" /* 6144 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 7934 */;
+import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12013 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

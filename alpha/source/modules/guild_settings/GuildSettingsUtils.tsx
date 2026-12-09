@@ -1,13 +1,13 @@
-// Module ID: 20595
-// Function ID: 20596
+// Module ID: 20654
+// Function ID: 20655
 // Name: GuildSettingsUtils
-// Dependencies: [5096, 1071, 1083, 19250, 2]
+// Dependencies: [5111, 1071, 1083, 19302, 2]
 // Exports: getPowerfulPermissionTitles, isRolePowerful
 
-// Module 20595 (GuildSettingsUtils)
+// Module 20654 (GuildSettingsUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import GuildRoleRecord from "GuildRoleRecord" /* 5096 */;
-import PermissionSpecUtilsDefault from "PermissionSpecUtils" /* 19250 */;
+import GuildRoleRecord from "GuildRoleRecord" /* 5111 */;
+import PermissionSpecUtilsDefault from "PermissionSpecUtils" /* 19302 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

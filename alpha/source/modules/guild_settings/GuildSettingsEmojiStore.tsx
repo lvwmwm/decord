@@ -1,15 +1,15 @@
-// Module ID: 20476
-// Function ID: 20477
+// Module ID: 20535
+// Function ID: 20536
 // Name: GuildSettingsEmojiStore
-// Dependencies: [20477, 5222, 1458, 1088, 504, 572, 2]
+// Dependencies: [20536, 5236, 1457, 1088, 504, 572, 2]
 
-// Module 20476 (GuildSettingsEmojiStore)
+// Module 20535 (GuildSettingsEmojiStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import EmojiRecord from "EmojiRecord" /* 20477 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5222 */;
-import LRUCache from "LRUCache" /* 1458 */;
+import EmojiRecord from "EmojiRecord" /* 20536 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5236 */;
+import LRUCache from "LRUCache" /* 1457 */;
 import size from "module_2" /* 2 */;
 
 const React2 = {};

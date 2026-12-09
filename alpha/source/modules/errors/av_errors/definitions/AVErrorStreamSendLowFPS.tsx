@@ -1,19 +1,19 @@
-// Module ID: 20850
-// Function ID: 20851
+// Module ID: 20912
+// Function ID: 20913
 // Name: AVErrorStreamSendLowFPS
-// Dependencies: [5383, 5771, 5767, 1071, 1088, 5772, 20847, 5589, 5597, 20844, 2]
+// Dependencies: [5397, 5785, 5781, 1071, 1088, 5786, 20909, 5603, 5611, 20906, 2]
 
-// Module 20850 (AVErrorStreamSendLowFPS)
+// Module 20912 (AVErrorStreamSendLowFPS)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import StreamQualityUtils from "StreamQualityUtils" /* 5589 */;
-import AVError from "AVError" /* 5597 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5772 */;
-import AVErrorContext from "AVErrorContext" /* 20844 */;
-import AVErrorUtils from "AVErrorUtils" /* 20847 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5383 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5771 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5767 */;
+import StreamQualityUtils from "StreamQualityUtils" /* 5603 */;
+import AVError from "AVError" /* 5611 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5786 */;
+import AVErrorContext from "AVErrorContext" /* 20906 */;
+import AVErrorUtils from "AVErrorUtils" /* 20909 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5397 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5785 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5781 */;
 import size from "module_2" /* 2 */;
 
 const ApplicationStreamStates = Constants.ApplicationStreamStates;

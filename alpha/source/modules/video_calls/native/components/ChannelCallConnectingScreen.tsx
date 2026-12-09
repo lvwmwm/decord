@@ -1,38 +1,38 @@
-// Module ID: 14361
-// Function ID: 14362
+// Module ID: 14385
+// Function ID: 14386
 // Name: ChannelCallConnectingScreen
-// Dependencies: [19, 17, 5393, 2136, 5121, 5394, 9856, 1071, 1082, 21, 5189, 9886, 5620, 7599, 1630, 6942, 14362, 5807, 14349, 10662, 14397, 14398, 1113, 2023, 5551, 6023, 5999, 14399, 14298, 504, 14403, 13351, 14404, 14405, 14421, 575, 14226, 14422, 2]
+// Dependencies: [19, 17, 5407, 2137, 5136, 5408, 9872, 1071, 1082, 21, 5204, 9902, 5634, 7613, 1631, 6956, 14386, 5821, 14373, 10675, 14421, 14422, 1113, 2024, 5565, 6037, 6013, 14423, 14322, 504, 14427, 13375, 14428, 14429, 14445, 575, 14250, 14446, 2]
 // Exports: CallConnectingActionBar, ChannelCallConnectingHeader, showVoiceSettingsActionSheet
 
-// Module 14361 (ChannelCallConnectingScreen)
+// Module 14385 (ChannelCallConnectingScreen)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2023 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5551 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
-import useChannelNameDefault from "useChannelName" /* 5807 */;
-import useThemeDefault from "useTheme" /* 5999 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6023 */;
-import BottomSheetModal from "BottomSheetModal" /* 6942 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7599 */;
-import ChannelCallStore from "ChannelCallStore" /* 9856 */;
-import useActionBarHeight from "useActionBarHeight" /* 9886 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10662 */;
-import UserSettingsVoiceDefault from "UserSettingsVoice" /* 14362 */;
-import VoiceChatHeaderIconDefault from "VoiceChatHeaderIcon" /* 14397 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14398 */;
-import ChannelCallMicButton from "ChannelCallMicButton" /* 14399 */;
-import coercePlatformTypeToConsoleType from "coercePlatformTypeToConsoleType" /* 14404 */;
-import beginConsoleTransfer from "beginConsoleTransfer" /* 14405 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1631 */;
+import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2024 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5565 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import useChannelNameDefault from "useChannelName" /* 5821 */;
+import useThemeDefault from "useTheme" /* 6013 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6037 */;
+import BottomSheetModal from "BottomSheetModal" /* 6956 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7613 */;
+import ChannelCallStore from "ChannelCallStore" /* 9872 */;
+import useActionBarHeight from "useActionBarHeight" /* 9902 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10675 */;
+import UserSettingsVoiceDefault from "UserSettingsVoice" /* 14386 */;
+import VoiceChatHeaderIconDefault from "VoiceChatHeaderIcon" /* 14421 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14422 */;
+import ChannelCallMicButton from "ChannelCallMicButton" /* 14423 */;
+import coercePlatformTypeToConsoleType from "coercePlatformTypeToConsoleType" /* 14428 */;
+import beginConsoleTransfer from "beginConsoleTransfer" /* 14429 */;
 import react_mod from "react" /* 19 */;
-import GameConsoleStore from "GameConsoleStore" /* 5393 */;
-import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import PermissionStore from "PermissionStore" /* 5121 */;
-import SessionsStore from "SessionsStore" /* 5394 */;
+import GameConsoleStore from "GameConsoleStore" /* 5407 */;
+import MediaEngineStore from "MediaEngineStore" /* 2137 */;
+import PermissionStore from "PermissionStore" /* 5136 */;
+import SessionsStore from "SessionsStore" /* 5408 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -169,7 +169,7 @@ export function ChannelCallConnectingHeader(channel) {
   channel = channel.channel;
   const tmp = closure_15();
   const tmp4 = useChannelNameDefault(channel);
-  let obj = channel(14349);
+  let obj = channel(14373);
   const isVoiceChannelLocked = obj.useIsVoiceChannelLocked(channel);
   let fn = null;
   if (PermissionStore.can(Permissions.CREATE_INSTANT_INVITE, channel)) {

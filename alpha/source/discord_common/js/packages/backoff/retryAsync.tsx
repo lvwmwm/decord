@@ -1,10 +1,10 @@
-// Module ID: 5007
-// Function ID: 5008
+// Module ID: 1492
+// Function ID: 1493
 // Name: retryAsync
 // Dependencies: [5, 559, 2]
 // Exports: default
 
-// Module 5007 (retryAsync)
+// Module 1492 (retryAsync)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -23,9 +23,7 @@ function throwIfAborted(aborted) {
       const _Error = Error;
       const self = this;
       const self2 = this;
-      const error = new Error("The operation was aborted");
-      reason = error;
-      error.name = "AbortError";
+      reason = new Error("The retry was aborted");
     }
     throw reason;
   }
@@ -54,9 +52,7 @@ function callUnlessAborted(aborted, fn) {
       const _Error = Error;
       const self = this;
       const self2 = this;
-      const error = new Error("The operation was aborted");
-      reason = error;
-      error.name = "AbortError";
+      reason = new Error("The retry was aborted");
     }
     throw reason;
   } else {
@@ -81,9 +77,7 @@ function abortable(arg0, arg1) {
           const _Error = Error;
           const self = this;
           const self2 = this;
-          const error = new Error("The operation was aborted");
-          reason = error;
-          error.name = "AbortError";
+          reason = new Error("The retry was aborted");
         }
         return tmp(reason);
       }
@@ -102,9 +96,7 @@ function abortable(arg0, arg1) {
           let _Error = Error;
           let self = this;
           let self2 = this;
-          let error = new Error("The operation was aborted");
-          reason = error;
-          error.name = "AbortError";
+          reason = new Error("The retry was aborted");
         }
         fn(reason);
       } else {
@@ -202,9 +194,7 @@ let obj = function _retryAsync() {
                           let _Error = Error;
                           let self = this;
                           let self2 = this;
-                          let error = new Error("The operation was aborted");
-                          reason = error;
-                          error.name = "AbortError";
+                          reason = new Error("The retry was aborted");
                         }
                         fn(reason);
                       } else {
@@ -218,9 +208,7 @@ let obj = function _retryAsync() {
                             const _Error = Error;
                             const self = this;
                             const self2 = this;
-                            const error = new Error("The operation was aborted");
-                            reason = error;
-                            error.name = "AbortError";
+                            reason = new Error("The retry was aborted");
                           }
                           tmp2(reason);
                         }
@@ -382,7 +370,7 @@ let obj = function _retryAsync() {
                 const _HermesInternal = HermesInternal;
                 let self = this;
                 let self2 = this;
-                let error = new Error("retryAsync maxAttempts must be at least 1, got " + maxAttempts);
+                const error = new Error("retryAsync maxAttempts must be at least 1, got " + maxAttempts);
                 throw error;
               }
             }
@@ -423,7 +411,6 @@ let obj = function _retryAsync() {
               }
             } else {
               let tmp4 = iter3;
-              let tmp6 = closure_8;
               v = 0;
               let str = "throw";
               let tmp5 = closure_8;
@@ -436,7 +423,6 @@ let obj = function _retryAsync() {
                 throw new TypeError("yield* delegate must have a .throw() method");
               } else {
                 const iter = method1(tmp5);
-                const str2 = "iterator.throw() did not return an object";
                 HermesBuiltin.ensureObject("iterator.throw() did not return an object");
                 if (iter.done) {
                   iter4 = iter;

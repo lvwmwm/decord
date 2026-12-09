@@ -1,24 +1,24 @@
-// Module ID: 15217
-// Function ID: 15218
+// Module ID: 15242
+// Function ID: 15243
 // Name: AddFriendById
-// Dependencies: [32, 19, 17, 1071, 21, 5189, 575, 1113, 5711, 6923, 7964, 7960, 5901, 1258, 5198, 7401, 5725, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5204, 575, 1113, 5725, 6937, 7978, 7974, 5915, 1258, 5213, 7415, 5739, 2]
 // Exports: default
 
-// Module 15217 (AddFriendById)
+// Module 15242 (AddFriendById)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5198 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import ToastUtils from "ToastUtils" /* 5901 */;
-import TextField2 from "TextField" /* 6923 */;
-import FriendsUtils from "FriendsUtils" /* 7964 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5213 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import ToastUtils from "ToastUtils" /* 5915 */;
+import TextField2 from "TextField" /* 6937 */;
+import FriendsUtils from "FriendsUtils" /* 7978 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -107,7 +107,7 @@ function AddFriendByIdInput(arg0) {
   ({ redesignInputAccessoryText: arr[0], inputHeaderText: arr[1] } = tmp3);
   items[2] = headerTextStyle;
   items1 = [React4(Text_Text.Text, obj2), , ];
-  const obj3 = { ref, value: textState.validatedText, accessibilityLabel: intl2.string(intl4.t.qRaqel), accessibilityHint: a11yMessage, placeholder: intl3.string(intl4.t.qRaqel), placeholderTextColor: tmp3.placeholderText.color, onChange: onChangeText, onSelectionChange, onKeyPress, onSubmitEditing, autoCapitalize: "none", returnKeyType: "send", keyboardType: "twitter", autoCorrect: false, blurOnSubmit: true, maxLength: 37, autoFocus, onFocus, status: str2 };
+  const obj3 = { ref, value: textState.validatedText, accessibilityLabel: intl2.string(intl4.t.qRaqel), accessibilityHint: a11yMessage, placeholder: intl3.string(intl4.t.qRaqel), placeholderTextColor: tmp3.placeholderText.color, onChange: onChangeText, onSelectionChange, onKeyPress, onSubmitEditing, autoCapitalize: "none", returnKeyType: "send", keyboardType: "twitter", autoCorrect: false, submitBehavior: "blurAndSubmit", maxLength: 37, autoFocus, onFocus, status: str2 };
   const TextField = TextField2.TextField;
   intl2 = intl4.intl;
   a11yMessage = undefined;
@@ -373,12 +373,12 @@ export default function _default(arg0) {
   items6 = [, , ];
   ({ messageLabel: arr7[0], inputHeaderText: arr7[1] } = tmp);
   items6[2] = headerTextStyle;
-  const Text = sourcePage(5711).Text;
+  const Text = sourcePage(5725).Text;
   intl = sourcePage(1113).intl;
   const items7 = [closure_9(Text, obj5), , ];
   const obj6 = { returnKeyType: "done", submitBehavior: "submit", value: first2, maxLength: 120, onSubmitEditing: handleSubmitEditing, onChange: callback1, status: str2 };
   str2 = undefined;
-  const TextArea = sourcePage(7401).TextArea;
+  const TextArea = sourcePage(7415).TextArea;
   const tmp19 = constants3;
   if (first1.field === constants3.MESSAGE) {
     if (first1.status === tmp4.ERROR) {
@@ -401,13 +401,13 @@ export default function _default(arg0) {
     const obj9 = { style: tmp.redesignGrow };
     items8[1] = tmp16(tmp15, obj9);
     const obj10 = { size: "lg", text: intl3.string(sourcePage(1113).t["PMsq/b"]), disabled: length <= 0, onPress: handleSubmitEditing, loading: first1.status === tmp4.LOADING, grow: false };
-    const Button = tmp17(5725).Button;
+    const Button = tmp17(5739).Button;
     intl3 = tmp17(1113).intl;
     items8[2] = tmp16(Button, obj10);
     return tmp13(tmp14, obj8);
   }
   const obj11 = { style: tmp.messageFooterText, variant: "body-xs/medium", color: "text-muted", children: intl2.string(sourcePage(1113).t.UtfQNw) };
-  const Text2 = tmp17(5711).Text;
+  const Text2 = tmp17(5725).Text;
   intl2 = tmp17(1113).intl;
   tmp16Result = tmp16(Text2, obj11);
 };

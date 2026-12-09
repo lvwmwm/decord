@@ -1,10 +1,10 @@
-// Module ID: 7803
-// Function ID: 7804
+// Module ID: 7777
+// Function ID: 7778
 // Name: permissions
 // Dependencies: [1071, 1083, 1113, 2]
 // Exports: containsDisallowedPermission, getPermissionName
 
-// Module 7803 (permissions)
+// Module 7777 (permissions)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import intl2 from "intl" /* 1113 */;

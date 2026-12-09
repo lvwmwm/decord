@@ -1,17 +1,17 @@
-// Module ID: 10780
-// Function ID: 10781
+// Module ID: 10794
+// Function ID: 10795
 // Name: requestConjureDevicePermissions
-// Dependencies: [5, 2170, 5384, 10781, 5385, 1088, 10782, 5405, 10783, 572, 2]
+// Dependencies: [5, 2171, 5398, 10795, 5399, 1088, 10796, 5419, 10797, 572, 2]
 // Exports: default, getConjureDevicePermissionStatus
 
-// Module 10780 (requestConjureDevicePermissions)
+// Module 10794 (requestConjureDevicePermissions)
 import DurationsDefault from "Durations" /* 1088 */;
-import FramesConstants from "FramesConstants" /* 5385 */;
-import conjureDevicePermissions from "conjureDevicePermissions" /* 10782 */;
+import FramesConstants from "FramesConstants" /* 5399 */;
+import conjureDevicePermissions from "conjureDevicePermissions" /* 10796 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2170 */;
-import FramesStore from "FramesStore" /* 5384 */;
-import ConjureDevicePermissionStore from "ConjureDevicePermissionStore" /* 10781 */;
+import ApplicationStore from "ApplicationStore" /* 2171 */;
+import FramesStore from "FramesStore" /* 5398 */;
+import ConjureDevicePermissionStore from "ConjureDevicePermissionStore" /* 10795 */;
 import size from "module_2" /* 2 */;
 
 let application, c1, c5, c6, closure_3, frameByIframeId;
@@ -162,7 +162,7 @@ let obj = function _requestConjureDevicePermissions() {
             };
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === tmp4) {
           if (arg0 === 1) {

@@ -1,17 +1,17 @@
-// Module ID: 12464
-// Function ID: 12465
+// Module ID: 12500
+// Function ID: 12501
 // Name: SafetyHubActionCreators
-// Dependencies: [5, 502, 8011, 7985, 1071, 572, 1287, 5803, 7984, 2]
+// Dependencies: [5, 502, 8025, 7999, 1071, 572, 1287, 5817, 7998, 2]
 // Exports: getSafetyHubDataForClassification, requestReview, requestSuspendedUserAgeVerification, resetAgeCheckStatus
 
-// Module 12464 (SafetyHubActionCreators)
+// Module 12500 (SafetyHubActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SafetyHubStore from "SafetyHubStore" /* 8011 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 7985 */;
+import SafetyHubStore from "SafetyHubStore" /* 8025 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 7999 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -20,7 +20,7 @@ let c0, c3, c4, signal, suspendedUserToken, user_input;
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
-const f103533 = (filename) => {
+const f103850 = (filename) => {
   filename = filename.filename;
   obj = closure_1_0(closure_1_2[7]);
   let isImageFileResult = obj.isImageFile(filename);
@@ -116,7 +116,6 @@ let obj = function _getSafetyHubData() {
               let account_standing;
               let appeal_eligibility;
               let classifications;
-              let expressive_modal_v2_enabled;
               let guild_classifications;
               let is_appeal_eligible;
               let is_dsa_eligible;
@@ -124,14 +123,14 @@ let obj = function _getSafetyHubData() {
               let manual_review_fallback_enabled;
               let show_expressive_modal_subtitle_alt;
               let username;
-              ({ classifications, guild_classifications, appeal_eligibility, expressive_modal_v2_enabled, show_expressive_modal_subtitle_alt, manual_review_fallback_enabled, manual_review_decided_underage, account_standing, is_dsa_eligible, username, is_appeal_eligible } = body.body);
+              ({ classifications, guild_classifications, appeal_eligibility, show_expressive_modal_subtitle_alt, manual_review_fallback_enabled, manual_review_decided_underage, account_standing, is_dsa_eligible, username, is_appeal_eligible } = body.body);
               const mapped = classifications.map((flagged_content) => {
                 if (null != flagged_content.flagged_content) {
                   if (flagged_content.flagged_content.length > 0) {
                     let items;
                     const first = flagged_content.flagged_content[0];
                     const attachments = first.attachments;
-                    first.attachments = attachments.filter(f103533);
+                    first.attachments = attachments.filter(f103850);
                     let tmp2 = closure_1_0;
                     obj = closure_1_0(closure_1_2[8]);
                     if (obj.isFlaggedContentEmpty(first)) {
@@ -150,12 +149,9 @@ let obj = function _getSafetyHubData() {
               if (guild_classifications == null) {
                 guild_classifications = [];
               }
-              obj = { type: "SAFETY_HUB_FETCH_SUCCESS", classifications: concat(guild_classifications), accountStanding: account_standing, isDsaEligible: is_dsa_eligible, username, isAppealEligible: is_appeal_eligible, appealEligibility: appeal_eligibility, expressiveModalV2Enabled: expressive_modal_v2_enabled, showExpressiveModalSubtitleAlt: show_expressive_modal_subtitle_alt, manualReviewFallbackEnabled: manual_review_fallback_enabled, manualReviewDecidedUnderage: manual_review_decided_underage };
+              obj = { type: "SAFETY_HUB_FETCH_SUCCESS", classifications: concat(guild_classifications), accountStanding: account_standing, isDsaEligible: is_dsa_eligible, username, isAppealEligible: is_appeal_eligible, appealEligibility: appeal_eligibility, showExpressiveModalSubtitleAlt: show_expressive_modal_subtitle_alt, manualReviewFallbackEnabled: manual_review_fallback_enabled, manualReviewDecidedUnderage: manual_review_decided_underage };
               if (appeal_eligibility == null) {
                 appeal_eligibility = [];
-              }
-              if (expressive_modal_v2_enabled == null) {
-                expressive_modal_v2_enabled = false;
               }
               if (show_expressive_modal_subtitle_alt == null) {
                 show_expressive_modal_subtitle_alt = false;
@@ -284,7 +280,7 @@ obj = function _getSafetyHubDataForClassification() {
                       let items;
                       const first = found.flagged_content[0];
                       const attachments = first.attachments;
-                      first.attachments = attachments.filter(f103533);
+                      first.attachments = attachments.filter(f103850);
                       const obj3 = closure_2_0(closure_2_2[8]);
                       if (obj3.isFlaggedContentEmpty(first)) {
                         items = [];

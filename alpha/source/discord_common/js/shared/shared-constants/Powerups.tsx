@@ -1,9 +1,9 @@
-// Module ID: 8383
-// Function ID: 8384
+// Module ID: 8398
+// Function ID: 8399
 // Name: Powerups
 // Dependencies: [2]
 
-// Module 8383 (Powerups)
+// Module 8398 (Powerups)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/Powerups.tsx");

@@ -1,22 +1,22 @@
-// Module ID: 16812
-// Function ID: 16813
+// Module ID: 16850
+// Function ID: 16851
 // Name: FamilyCenterActivityPage
-// Dependencies: [19, 17, 21, 5189, 575, 8283, 7571, 16813, 16815, 16817, 16827, 12508, 16831, 2]
+// Dependencies: [19, 17, 21, 5204, 575, 8299, 7585, 16851, 16853, 16855, 16865, 12534, 16869, 2]
 // Exports: default
 
-// Module 16812 (FamilyCenterActivityPage)
+// Module 16850 (FamilyCenterActivityPage)
 import nativeDefault from "native" /* 575 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7571 */;
-import useUserLinks from "useUserLinks" /* 8283 */;
-import FamilyCenterDataConfirmationDefault from "FamilyCenterDataConfirmation" /* 12508 */;
-import FamilyCenterParentalConsentNoticeDefault from "FamilyCenterParentalConsentNotice" /* 16813 */;
-import FamilyCenterParentVerificationNoticeDefault from "FamilyCenterParentVerificationNotice" /* 16815 */;
-import FamilyCenterActivityBannerDefault from "FamilyCenterActivityBanner" /* 16817 */;
-import FamilyCenterFeatureRowDefault from "FamilyCenterFeatureRow" /* 16827 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7585 */;
+import useUserLinks from "useUserLinks" /* 8299 */;
+import FamilyCenterDataConfirmationDefault from "FamilyCenterDataConfirmation" /* 12534 */;
+import FamilyCenterParentalConsentNoticeDefault from "FamilyCenterParentalConsentNotice" /* 16851 */;
+import FamilyCenterParentVerificationNoticeDefault from "FamilyCenterParentVerificationNotice" /* 16853 */;
+import FamilyCenterActivityBannerDefault from "FamilyCenterActivityBanner" /* 16855 */;
+import FamilyCenterFeatureRowDefault from "FamilyCenterFeatureRow" /* 16865 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -57,7 +57,7 @@ export default function FamilyCenterActivityPage() {
     items1[3] = hasOwnProperty(_false, obj5);
     tmp3Result = tmp5(metroRequire, obj4);
   } else {
-    tmp3Result = tmp3(tmp7(16831), {});
+    tmp3Result = tmp3(tmp7(16869), {});
   }
   items[1] = tmp3Result;
   obj6 = { bottom: true, children: metroImportDefault(_false, obj3) };

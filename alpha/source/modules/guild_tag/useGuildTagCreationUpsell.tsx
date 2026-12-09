@@ -1,20 +1,20 @@
-// Module ID: 14562
-// Function ID: 14563
+// Module ID: 14587
+// Function ID: 14588
 // Name: useGuildTagCreationUpsell
-// Dependencies: [19, 5060, 5121, 1389, 2180, 2184, 14563, 504, 12, 8653, 13435, 2113, 5942, 2]
+// Dependencies: [19, 5075, 5136, 1389, 2181, 2185, 14588, 504, 12, 8669, 13459, 2114, 5956, 2]
 // Exports: useGuildTagCreationUpsell
 
-// Module 14562 (useGuildTagCreationUpsell)
+// Module 14587 (useGuildTagCreationUpsell)
 import _modDef12 from "module_12" /* 12 */;
 import get_initialized from "get initialized" /* 504 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
-import ServerTagUpsellOnProfileExperimentDefault from "ServerTagUpsellOnProfileExperiment" /* 14563 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2114 */;
+import ServerTagUpsellOnProfileExperimentDefault from "ServerTagUpsellOnProfileExperiment" /* 14588 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import PermissionStore from "PermissionStore" /* 5121 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import PermissionStore from "PermissionStore" /* 5136 */;
 import UserStore from "UserStore" /* 1389 */;
-import BillingInfoStore from "BillingInfoStore" /* 2180 */;
-import SubscriptionStore from "SubscriptionStore" /* 2184 */;
+import BillingInfoStore from "BillingInfoStore" /* 2181 */;
+import SubscriptionStore from "SubscriptionStore" /* 2185 */;
 import size from "module_2" /* 2 */;
 
 let guildsArray;

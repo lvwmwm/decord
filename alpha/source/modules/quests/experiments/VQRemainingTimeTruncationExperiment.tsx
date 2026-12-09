@@ -1,10 +1,10 @@
-// Module ID: 9839
-// Function ID: 9840
+// Module ID: 9855
+// Function ID: 9856
 // Name: VQRemainingTimeTruncationExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1453, 2]
 
-// Module 9839 (VQRemainingTimeTruncationExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 9855 (VQRemainingTimeTruncationExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

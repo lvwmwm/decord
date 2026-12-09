@@ -1,26 +1,26 @@
-// Module ID: 20945
-// Function ID: 20946
+// Module ID: 21005
+// Function ID: 21006
 // Name: TTITestAction
-// Dependencies: [5, 20091, 5609, 5763, 502, 5038, 5226, 5060, 1071, 3, 572, 9764, 10934, 20246, 1375, 1380, 1258, 5365, 6012, 12119, 8983, 5751, 5859, 7928, 5752, 14488, 17643, 1198, 2]
+// Dependencies: [5, 20147, 5623, 5777, 502, 5053, 5240, 5075, 1071, 3, 572, 9780, 10952, 20305, 1375, 1380, 1258, 5379, 6026, 12154, 8999, 5765, 5873, 7942, 5766, 14512, 17665, 1198, 2]
 
-// Module 20945 (TTITestAction)
+// Module 21005 (TTITestAction)
 import LoggerDefault from "Logger" /* 3 */;
 import AnalyticsUtils from "AnalyticsUtils" /* 1258 */;
 import ProcessUtilsDefault from "ProcessUtils" /* 1375 */;
 import react_native from "react-native" /* 1380 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5365 */;
-import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5763 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5859 */;
-import react_nativeDefault from "react-native" /* 9764 */;
-import ComponentProfiler from "ComponentProfiler" /* 10934 */;
-import NativeAppStartup from "NativeAppStartup" /* 20091 */;
-import react_nativeDefault2 from "react-native" /* 20246 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5379 */;
+import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5777 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5873 */;
+import react_nativeDefault from "react-native" /* 9780 */;
+import ComponentProfiler from "ComponentProfiler" /* 10952 */;
+import NativeAppStartup from "NativeAppStartup" /* 20147 */;
+import react_nativeDefault2 from "react-native" /* 20305 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ExperimentStore from "ExperimentStore" /* 5609 */;
+import ExperimentStore from "ExperimentStore" /* 5623 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import DefaultRouteStore from "DefaultRouteStore" /* 5226 */;
-import GuildStore from "GuildStore" /* 5060 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import DefaultRouteStore from "DefaultRouteStore" /* 5240 */;
+import GuildStore from "GuildStore" /* 5075 */;
 import Constants from "Constants" /* 1071 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
@@ -433,7 +433,7 @@ obj = function _setupTTITest() {
               error2 = undefined;
               c6 = 1;
               c7 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
             break;
           }
@@ -1034,13 +1034,13 @@ obj = function _apiLogin() {
             closure_0 = iter;
             obj = password(closure_2_2[10]);
             closure_1 = iter;
-            const f145737 = () => {
+            const f146168 = () => {
               const error = new Error("Unable to login " + closure_0 + ". Login failed with action '" + obj + "'");
               closure_2_1(error);
             };
             function handler(arg0) {
               obj.unsubscribe(closure_1, handler);
-              return f145737(arg0);
+              return f146168(arg0);
             }
             const subscription = obj.subscribe(iter, handler);
           }
@@ -1072,7 +1072,7 @@ function subscribeOnce(subscribe, arg1, arg2) {
   let closure_2 = arg2;
   function handler(arg0) {
     obj.unsubscribe(closure_1, handler);
-    return f145737(arg0);
+    return f146168(arg0);
   }
   return subscribe.subscribe("LOGIN_SUCCESS", handler);
 }

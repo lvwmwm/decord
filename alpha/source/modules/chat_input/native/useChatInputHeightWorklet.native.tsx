@@ -1,10 +1,10 @@
-// Module ID: 12915
-// Function ID: 12916
+// Module ID: 12940
+// Function ID: 12941
 // Name: useChatInputHeightWorklet
-// Dependencies: [19, 1381, 1658, 12916, 12917, 12918, 2]
+// Dependencies: [19, 1381, 1659, 12941, 12942, 12943, 2]
 // Exports: default, getIsChatInputHeightWorkletEnabled
 
-// Module 12915 (useChatInputHeightWorklet)
+// Module 12940 (useChatInputHeightWorklet)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -39,12 +39,12 @@ export default function useChatInputHeightWorklet(arg0) {
   ({ textFieldHeight, textFieldMinHeight } = arg0);
   let sharedValue;
   let tmp = sharedValue;
-  let obj = sharedValue(1658);
+  let obj = sharedValue(1659);
   sharedValue = obj.useSharedValue(0);
   const items = [closure_4, sharedValue, textFieldHeight, , ];
-  const useEvent = sharedValue(1658).useEvent;
-  const tmp4 = sharedValue(1658);
-  items[3] = sharedValue(12916).getChatInputHeightAnimationTimingWorklet;
+  const useEvent = sharedValue(1659).useEvent;
+  const tmp4 = sharedValue(1659);
+  items[3] = sharedValue(12941).getChatInputHeightAnimationTimingWorklet;
   items[4] = textFieldMinHeight;
   [tmp5, tmp6, tmp7, tmp8, tmp9] = items;
   function useChatInputHeightWorkletNativeTsx1(height) {
@@ -58,12 +58,12 @@ export default function useChatInputHeightWorklet(arg0) {
   const event = useEvent(useChatInputHeightWorkletNativeTsx1, ["onChangeContentSize"]);
   const tmpResult = tmp(1381);
   const isAndroidResult = tmpResult.isAndroid();
-  const tmp12 = event(12917)();
-  const items2 = [closure_5, tmp12, event(12918)({ ignoreKeyboard: true }), ];
-  const tmp13 = event(12918)({ ignoreKeyboard: true });
-  const useAnimatedReaction = tmp(1658).useAnimatedReaction;
-  tmp(1658);
-  items2[3] = tmp(12916).getChatInputMaxHeightWorklet;
+  const tmp12 = event(12942)();
+  const items2 = [closure_5, tmp12, event(12943)({ ignoreKeyboard: true }), ];
+  const tmp13 = event(12943)({ ignoreKeyboard: true });
+  const useAnimatedReaction = tmp(1659).useAnimatedReaction;
+  tmp(1659);
+  items2[3] = tmp(12941).getChatInputMaxHeightWorklet;
   [tmp15, tmp16, tmp17, tmp18] = items2;
   function useChatInputHeightWorkletNativeTsx2() {
     const value = _undefined.get();
@@ -74,7 +74,7 @@ export default function useChatInputHeightWorklet(arg0) {
   useChatInputHeightWorkletNativeTsx2.__closure = items3;
   useChatInputHeightWorkletNativeTsx2.__workletHash = 9634242494291;
   useChatInputHeightWorkletNativeTsx2.__initData = tmp15;
-  const items4 = [closure_6, isAndroidResult, sharedValue, textFieldHeight, tmp(12916).getChatInputHeightAnimationTimingWorklet, textFieldMinHeight];
+  const items4 = [closure_6, isAndroidResult, sharedValue, textFieldHeight, tmp(12941).getChatInputHeightAnimationTimingWorklet, textFieldMinHeight];
   let c0;
   let c1;
   let c2;

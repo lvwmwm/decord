@@ -1,15 +1,15 @@
-// Module ID: 8537
-// Function ID: 8538
+// Module ID: 8552
+// Function ID: 8553
 // Name: transformNativeMarkupMention
-// Dependencies: [6700, 6675, 5745, 6683, 8538, 2]
+// Dependencies: [6714, 6689, 5759, 6697, 8553, 2]
 // Exports: applyChannelMentionIcons, transformNativeMention
 
-// Module 8537 (transformNativeMarkupMention)
-import MarkupTypes from "MarkupTypes" /* 5745 */;
-import MarkupRules from "MarkupRules" /* 6675 */;
-import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 6683 */;
-import PlatformMarkupRules from "PlatformMarkupRules" /* 6700 */;
-import StaticMentionRoutes from "StaticMentionRoutes" /* 8538 */;
+// Module 8552 (transformNativeMarkupMention)
+import MarkupTypes from "MarkupTypes" /* 5759 */;
+import MarkupRules from "MarkupRules" /* 6689 */;
+import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 6697 */;
+import PlatformMarkupRules from "PlatformMarkupRules" /* 6714 */;
+import StaticMentionRoutes from "StaticMentionRoutes" /* 8553 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/markup_v2/native/transformNativeMarkupMention.tsx");
@@ -37,10 +37,10 @@ export function transformNativeMention(value, allowGameMentions) {
     return hydrateUserMention(obj5, allowGameMentions);
   } else if ("everyone" === type) {
     const obj15 = MarkupRules;
-    return obj15.hydrateUserMention({ fullMatch: "@everyone", id: "backgroundColor", everyoneOrHere: "t" }, allowGameMentions);
+    return obj15.hydrateUserMention({ fullMatch: "@everyone", id: "backgroundColor", everyoneOrHere: false }, allowGameMentions);
   } else if ("here" === type) {
     const obj14 = MarkupRules;
-    return obj14.hydrateUserMention({ fullMatch: "@here", id: "backgroundColor", everyoneOrHere: "t" }, allowGameMentions);
+    return obj14.hydrateUserMention({ fullMatch: "@here", id: "backgroundColor", everyoneOrHere: false }, allowGameMentions);
   } else if ("role" === type) {
     const obj13 = MarkupRules;
     const str8 = value.value;

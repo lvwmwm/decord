@@ -1,11 +1,11 @@
-// Module ID: 5633
-// Function ID: 5634
+// Module ID: 5647
+// Function ID: 5648
 // Name: useAlertStore
-// Dependencies: [32, 560, 1265, 5634, 5636, 2]
+// Dependencies: [32, 560, 1265, 5648, 5650, 2]
 // Exports: dismissAlert, dismissAlerts, openAlert
 
-// Module 5633 (useAlertStore)
-import react_nativeDefault from "react-native" /* 5636 */;
+// Module 5647 (useAlertStore)
+import react_nativeDefault from "react-native" /* 5650 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
@@ -47,7 +47,7 @@ export function dismissAlerts() {
   });
   const tmp4 = 0 === arr4.length && first.length > 0;
   if (tmp4) {
-    arr4(5634)();
+    arr4(5648)();
   }
 }
 export function dismissAlert(c6) {
@@ -79,7 +79,7 @@ export function dismissAlert(c6) {
       }
     });
     if (tmp2) {
-      found(5634)();
+      found(5648)();
     }
   }
 }

@@ -1,13 +1,13 @@
-// Module ID: 9740
-// Function ID: 9741
+// Module ID: 9756
+// Function ID: 9757
 // Name: AppDatabaseManager
-// Dependencies: [32, 502, 3, 5084, 5068, 572, 9741, 2]
+// Dependencies: [32, 502, 3, 5099, 5083, 572, 9757, 2]
 
-// Module 9740 (AppDatabaseManager)
+// Module 9756 (AppDatabaseManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Dispatcher from "Dispatcher" /* 572 */;
-import DatabaseManagerDefault from "DatabaseManager" /* 5084 */;
-import actions2 from "actions" /* 9741 */;
+import DatabaseManagerDefault from "DatabaseManager" /* 5099 */;
+import actions2 from "actions" /* 9757 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
@@ -76,7 +76,7 @@ class AppDatabaseManager {
     if (null != value) {
       if (0 !== value.length) {
         if (null != databaseResult) {
-          if (stateResult === require("module_5068").DatabaseState.Open) {
+          if (stateResult === require("module_5083").DatabaseState.Open) {
             const transaction = databaseResult.transaction;
             let combined = null;
             if (!set.has(type.type)) {

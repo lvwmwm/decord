@@ -1,12 +1,12 @@
-// Module ID: 14389
-// Function ID: 14390
+// Module ID: 14413
+// Function ID: 14414
 // Name: WindowsEffectsExperiment
-// Dependencies: [1248, 1454, 504, 2]
+// Dependencies: [1248, 1453, 504, 2]
 // Exports: getWindowsAudioEffectsExperimentConfig, useWindowsAudioEffectsExperimentConfig
 
-// Module 14389 (WindowsEffectsExperiment)
+// Module 14413 (WindowsEffectsExperiment)
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let obj3;

@@ -1,13 +1,17 @@
-// Module ID: 8447
-// Function ID: 8448
+// Module ID: 8462
+// Function ID: 8463
 // Name: LottieNodeNativeComponent
-// Dependencies: [65, 114, 2]
+// Dependencies: [17, 65, 114, 2]
 
-// Module 8447 (LottieNodeNativeComponent)
+// Module 8462 (LottieNodeNativeComponent)
 import renderElement from "renderElement" /* 114 */;
+import react_native from "react-native" /* 17 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;
 
+let codegenNativeCommands;
+let codegenNativeComponent;
+({ codegenNativeCommands, codegenNativeComponent } = react_native);
 const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "NativeLottieNode", validAttributes: {} };
 const obj2 = {
   setup(arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7) {

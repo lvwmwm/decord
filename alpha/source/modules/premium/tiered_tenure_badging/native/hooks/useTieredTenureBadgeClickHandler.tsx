@@ -1,18 +1,18 @@
-// Module ID: 14729
-// Function ID: 14730
+// Module ID: 14754
+// Function ID: 14755
 // Name: useTieredTenureBadgeClickHandler
-// Dependencies: [19, 1389, 1391, 8840, 1071, 7665, 14730, 13977, 7797, 504, 8211, 5620, 13975, 2124, 13975, 1258, 2]
+// Dependencies: [19, 1389, 1391, 8856, 1071, 7679, 14755, 14001, 7814, 504, 8227, 5634, 13999, 2125, 13999, 1258, 2]
 // Exports: useTieredTenureBadgeClickHandler
 
-// Module 14729 (useTieredTenureBadgeClickHandler)
+// Module 14754 (useTieredTenureBadgeClickHandler)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
-import Constants2 from "Constants" /* 7665 */;
-import openUserSettings from "openUserSettings" /* 8211 */;
-import Constants3 from "Constants" /* 8840 */;
-import TieredTenureBadgeActionSheet from "TieredTenureBadgeActionSheet" /* 13975 */;
+import asyncRequire from "asyncRequire" /* 2125 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import Constants2 from "Constants" /* 7679 */;
+import openUserSettings from "openUserSettings" /* 8227 */;
+import Constants3 from "Constants" /* 8856 */;
+import TieredTenureBadgeActionSheet from "TieredTenureBadgeActionSheet" /* 13999 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
@@ -71,7 +71,7 @@ export function useTieredTenureBadgeClickHandler(id, userId, themeType) {
       } else {
         const openLazy = ActionSheetActionCreatorsDefault.openLazy;
         const obj = { userId };
-        const tmp5 = asyncRequire(13975, dependencyMap.paths);
+        const tmp5 = asyncRequire(13999, dependencyMap.paths);
         openLazy(tmp5, TieredTenureBadgeActionSheet.TIERED_TENURE_BADGE_ACTION_SHEET_KEY, obj, "stack");
       }
       const tmp15 = canUseTenureBadge;

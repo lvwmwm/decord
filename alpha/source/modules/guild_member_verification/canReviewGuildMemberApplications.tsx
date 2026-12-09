@@ -1,12 +1,12 @@
-// Module ID: 7709
-// Function ID: 7710
+// Module ID: 7723
+// Function ID: 7724
 // Name: canReviewGuildMemberApplications
-// Dependencies: [5060, 5121, 1071, 504, 6666, 2]
+// Dependencies: [5075, 5136, 1071, 504, 6680, 2]
 // Exports: canReviewGuildMemberApplications, useCanReviewGuildMemberApplications
 
-// Module 7709 (canReviewGuildMemberApplications)
-import GuildStore from "GuildStore" /* 5060 */;
-import PermissionStore from "PermissionStore" /* 5121 */;
+// Module 7723 (canReviewGuildMemberApplications)
+import GuildStore from "GuildStore" /* 5075 */;
+import PermissionStore from "PermissionStore" /* 5136 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -43,7 +43,7 @@ export function useCanReviewGuildMemberApplications(guildId) {
     hasItem = PermissionStore.can(constants2.KICK_MEMBERS, stateFromStores);
   }
   if (hasItem) {
-    const tmpResult = tmp(6666);
+    const tmpResult = tmp(6680);
     hasItem = tmpResult.guildHasVerificationGate(stateFromStores);
   }
   return hasItem;

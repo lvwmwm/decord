@@ -1,86 +1,23 @@
-// Module ID: 16541
-// Function ID: 16542
+// Module ID: 16587
+// Function ID: 16588
 // Name: TryItOutEditableTileBannerImageButton
-// Dependencies: [19, 17, 5190, 8648, 7791, 21, 1089, 575, 504, 5013, 8741, 16542, 16543, 1113, 16538, 5907, 1416, 2]
+// Dependencies: [19, 8664, 7808, 21, 504, 16529, 2]
 // Exports: default
 
-// Module 16541 (TryItOutEditableTileBannerImageButton)
+// Module 16587 (TryItOutEditableTileBannerImageButton)
 import Fragment from "Fragment" /* 21 */;
-import get_initialized from "get initialized" /* 504 */;
-import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1113 */;
-import AvatarUtils from "AvatarUtils" /* 1416 */;
-import UserSettings from "UserSettings" /* 5013 */;
-import FastImageDefault from "FastImage" /* 5907 */;
-import useDisplayProfileDefault from "useDisplayProfile" /* 8741 */;
-import UserProfileEditingAccessibilityUtils from "UserProfileEditingAccessibilityUtils" /* 16538 */;
-import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16543 */;
+import EditableTileBannerImageButtonDefault from "EditableTileBannerImageButton" /* 16529 */;
 import react from "react" /* 19 */;
-import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5190 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8648 */;
-import UserProfileStore from "UserProfileStore" /* 7791 */;
-import ColorUtils from "utils/ColorUtils" /* 1089 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8664 */;
+import UserProfileStore from "UserProfileStore" /* 7808 */;
 import size from "module_2" /* 2 */;
 
-let c3;
-let closure_4;
-function EditableTileBannerImageButtonBase(bannerChange) {
-  let currentProfileBanner;
-  let items1;
-  let onPress;
-  let tmp10Result;
-  let tmpResult2;
-  let useReducedMotion;
-  let userId;
-  bannerChange = bannerChange.bannerChange;
-  ({ userId, currentProfileBanner, onPress } = bannerChange);
-  const items = [AccessibilityStore];
-  const obj = get_initialized;
-  const stateFromStores = obj.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
-  const GifAutoPlay = UserSettings.GifAutoPlay;
-  const setting = GifAutoPlay.useSetting();
-  const tmp6 = useDisplayProfileDefault(userId);
-  let previewBanner;
-  if (tmp6 != null) {
-    let tmp8 = !stateFromStores;
-    const getPreviewBanner = tmp6.getPreviewBanner;
-    if (!stateFromStores) {
-      tmp8 = setting;
-    }
-    previewBanner = getPreviewBanner(bannerChange, tmp8, 600);
-  }
-  let primaryColor;
-  if (tmp6 != null) {
-    primaryColor = tmp6.primaryColor;
-  }
-  if (primaryColor == null) {
-    primaryColor = closure_9;
-  }
-  const hex = tmp5(16542)(primaryColor).hex;
-  UserProfileEditableTileBaseDefault;
-  const intl = tmp(1113).intl;
-  const tmpResult = UserProfileEditingAccessibilityUtils;
-  if (null != previewBanner) {
-    const obj3 = { source: tmpResult2.makeSource(previewBanner), style: _false.absoluteFill, resizeMode: "cover" };
-    const tmp5Result2 = FastImageDefault;
-    tmpResult2 = AvatarUtils;
-    tmp10Result = tmp10(tmp5Result2, obj3);
-  } else {
-    const obj4 = { style: items1 };
-    items1 = [_false.absoluteFill, ];
-    const obj5 = { backgroundColor: hex };
-    items1[1] = obj5;
-    tmp10Result = tmp10(React3, obj4);
-  }
-  return <tmp5Result onPress={onPress} accessibilityLabel={intl.string(intl2.t.yiRnNO)} accessibilityValue={tmpResult.getBannerAccessibleValue(bannerChange, currentProfileBanner)}>{tmp10Result}</tmp5Result>;
-}
-({ StyleSheet: c3, View: closure_4 } = react_native);
 const jsx = Fragment.jsx;
-let closure_9 = ColorUtils.hex2int(nativeDefault.unsafe_rawColors.PRIMARY_800);
 const result = size.fileFinishedImporting("modules/user_profile/native/TryItOutEditableTileBannerImageButton.tsx");
 
 export default function TryItOutEditableTileBannerImageButton(user) {
+  let currentProfileBanner;
+  let tryItOutBanner;
   user = user.user;
   const onPress = user.onPress;
   let obj = user(504);
@@ -96,5 +33,6 @@ export default function TryItOutEditableTileBannerImageButton(user) {
     }
     return obj;
   }, items1);
-  return <EditableTileBannerImageButtonBase userId={user.id} bannerChange={stateFromStoresObject.tryItOutBanner} currentProfileBanner={stateFromStoresObject.currentProfileBanner} onPress={onPress} />;
+  ({ tryItOutBanner, currentProfileBanner } = stateFromStoresObject);
+  return jsx(EditableTileBannerImageButtonDefault, { userId: user.id, bannerChange: tryItOutBanner, currentProfileBanner, onPress });
 };

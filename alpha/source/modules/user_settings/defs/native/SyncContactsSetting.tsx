@@ -1,17 +1,17 @@
-// Module ID: 16782
-// Function ID: 16783
+// Module ID: 16820
+// Function ID: 16821
 // Name: SyncContactsSetting
-// Dependencies: [7422, 1389, 8424, 1071, 13616, 16783, 11785, 1113, 2]
+// Dependencies: [7436, 1389, 8439, 1071, 13640, 16821, 11818, 1113, 2]
 
-// Module 16782 (SyncContactsSetting)
+// Module 16820 (SyncContactsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
-import SettingsConstants from "SettingsConstants" /* 8424 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 13616 */;
-import ContactSyncSettings from "ContactSyncSettings" /* 16783 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7422 */;
+import SettingsConstants from "SettingsConstants" /* 8439 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 13640 */;
+import ContactSyncSettings from "ContactSyncSettings" /* 16821 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7436 */;
 import UserStore from "UserStore" /* 1389 */;
-import SettingBuilders from "SettingBuilders" /* 11785 */;
+import SettingBuilders from "SettingBuilders" /* 11818 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

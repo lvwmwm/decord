@@ -1,25 +1,25 @@
-// Module ID: 9692
-// Function ID: 9693
+// Module ID: 9708
+// Function ID: 9709
 // Name: CacheStore
-// Dependencies: [32, 5, 5765, 502, 5092, 5222, 1071, 3, 510, 5089, 9693, 9704, 9, 10, 5088, 9705, 9706, 9707, 9708, 9709, 9739, 9758, 504, 572, 5087, 9745, 9751, 9749, 9743, 9759, 1381, 9761, 9762, 5084, 2]
+// Dependencies: [32, 5, 5779, 502, 5107, 5236, 1071, 3, 510, 5104, 9709, 9720, 9, 10, 5103, 9721, 9722, 9723, 9724, 9725, 9755, 9774, 504, 572, 5102, 9761, 9767, 9765, 9759, 9775, 1381, 9777, 9778, 5099, 2]
 
-// Module 9692 (CacheStore)
+// Module 9708 (CacheStore)
 import LoggerDefault from "Logger" /* 3 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage4 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import TryLoad from "TryLoad" /* 5087 */;
-import modules_MessagesDefault from "modules/Messages" /* 9693 */;
-import timeRequireDefault from "timeRequire" /* 9708 */;
-import NonGuildVersionsDefault from "NonGuildVersions" /* 9751 */;
-import AuthenticationUtils from "AuthenticationUtils" /* 9761 */;
+import TryLoad from "TryLoad" /* 5102 */;
+import modules_MessagesDefault from "modules/Messages" /* 9709 */;
+import timeRequireDefault from "timeRequire" /* 9724 */;
+import NonGuildVersionsDefault from "NonGuildVersions" /* 9767 */;
+import AuthenticationUtils from "AuthenticationUtils" /* 9777 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5765 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5779 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5222 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5236 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -911,7 +911,7 @@ function resumeFluxAndSocket(arg0) {
     let dispatcher;
     let obj3;
     try {
-      f144558();
+      f144979();
       dispatcher = dispatcher.dispatcher;
       if (dispatcher.hasStuffToDispatchNow()) {
         let c2 = true;
@@ -1004,7 +1004,7 @@ class CacheStoreClass extends Store {
       }
       function dontLoadLateLazyCache() {
         let _true;
-        const f144558 = () => {
+        const f144979 = () => {
           obj = closure_1(c2[23]);
           return obj.dispatch({ type: "CACHE_LOADED_LAZY_NO_CACHE" });
         };
@@ -1015,7 +1015,7 @@ class CacheStoreClass extends Store {
           let dispatcher;
           let obj3;
           try {
-            f144558();
+            f144979();
             dispatcher = dispatcher.dispatcher;
             if (dispatcher.hasStuffToDispatchNow()) {
               let c2 = true;

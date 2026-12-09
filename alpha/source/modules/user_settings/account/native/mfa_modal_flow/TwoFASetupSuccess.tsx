@@ -1,26 +1,28 @@
-// Module ID: 16700
-// Function ID: 16701
+// Module ID: 16735
+// Function ID: 16736
 // Name: TwoFASetupSuccess
-// Dependencies: [5, 32, 19, 17, 21, 5189, 575, 5874, 1113, 16689, 7276, 16690, 5907, 16701, 5711, 1188, 5725, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5204, 575, 5888, 1113, 16724, 7290, 16725, 5921, 16736, 5725, 1188, 5739, 2]
 // Exports: default
 
-// Module 16700 (TwoFASetupSuccess)
+// Module 16735 (TwoFASetupSuccess)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import components_Button_Button from "components/Button/Button" /* 5725 */;
-import FastImageDefault from "FastImage" /* 5907 */;
-import NativeCeremoniesDefault from "NativeCeremonies" /* 7276 */;
-import TwoFASetupModal from "TwoFASetupModal" /* 16690 */;
-import AssetRegistry from "AssetRegistry" /* 16701 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import components_Button_Button from "components/Button/Button" /* 5739 */;
+import FastImageDefault from "FastImage" /* 5921 */;
+import NativeCeremoniesDefault from "NativeCeremonies" /* 7290 */;
+import TwoFASetupModal from "TwoFASetupModal" /* 16725 */;
+import AssetRegistry from "AssetRegistry" /* 16736 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
+
+let c5, c6;
 
 let metroImportAll;
 let metroImportDefault;
@@ -59,40 +61,98 @@ export default function TwoFASetupSuccess() {
   const callback = react.useCallback(() => {
     let setRegistering = function _onRegisterSuccess() {
       let obj = _asyncToGenerator(async (arg0, value) => {
+        let body;
         let c0;
         let c1;
-        let closure_2;
         let obj;
         let closure_0 = arg0;
-        const finishRegisterWebAuthnCredential = setRegistering(closure_2_2[7]).finishRegisterWebAuthnCredential;
-        const tmp24 = setRegistering(closure_2_2[7]);
-        const intl = setRegistering(closure_2_2[8]).intl;
-        await finishRegisterWebAuthnCredential(intl.string(setRegistering(closure_2_2[8]).t["8H5RmH"]), c0, c1);
-        if (2 === c5) {
-          let c4 = 0;
-          obj(body.body.message);
-        } else if (arg0 === 1) {
-          let c6 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c4 = 0;
+        if (c6 === 2) {
           c6 = 3;
-          const obj6 = { value, done: true };
-          return obj6;
+          throw new TypeError("Generator functions may not be called on executing generators");
+        } else if (tmp3 === 3) {
+          if (arg0 === 1) {
+            throw value;
+          } else if (arg0 === 2) {
+            const obj2 = { value, done: true };
+            return obj2;
+          } else {
+            return { value: "JSON", done: null };
+          }
         } else {
-          obj = setError(closure_2_2[9]);
-          obj.close();
-          c4 = 0;
+          let c4;
+          try {
+            c6 = 2;
+            if (0 === c5) {
+              if (arg0 === 1) {
+                c6 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c6 = 3;
+                const obj3 = { value, done: true };
+                return obj3;
+              } else {
+                let closure_2 = tmp;
+                c0 = undefined;
+                c1 = undefined;
+                ({ ticket: c0, credential: c1 } = closure_0);
+                c5 = 1;
+                c6 = 1;
+                return { value: "formatToPlainString", done: null };
+              }
+            } else if (1 === c5) {
+              if (arg0 === 1) {
+                c6 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c6 = 3;
+                const obj4 = { value, done: true };
+                return obj4;
+              } else {
+                c4 = 1;
+                const finishRegisterWebAuthnCredential = setRegistering(closure_2_2[7]).finishRegisterWebAuthnCredential;
+                const tmp24 = setRegistering(closure_2_2[7]);
+                const intl = setRegistering(closure_2_2[8]).intl;
+                c5 = 3;
+                c6 = 1;
+                const obj5 = { value: finishRegisterWebAuthnCredential(intl.string(setRegistering(closure_2_2[8]).t["8H5RmH"]), c0, c1), done: false };
+                return obj5;
+              }
+            } else {
+              if (2 === c5) {
+                c4 = 0;
+                obj(body.body.message);
+              } else if (arg0 === 1) {
+                c6 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c4 = 0;
+                c6 = 3;
+                const obj6 = { value, done: true };
+                return obj6;
+              } else {
+                obj = setError(closure_2_2[9]);
+                obj.close();
+                c4 = 0;
+              }
+              c6 = 3;
+              return { value: "JSON", done: null };
+            }
+          } catch (tmp14) {
+            body = tmp14;
+            if (0 === c4) {
+              c6 = 3;
+              throw tmp14;
+            } else {
+              c5 = 2;
+            }
+          }
         }
-        await "JSON";
-        ({ ticket: c0, credential: c1 } = closure_0);
-        return "formatToPlainString";
       });
       return obj(...arguments);
     };
     const tmp = importDefault("");
     setRegistering = NativeCeremoniesDefault;
-    const obj2 = {
+    let obj2 = {
       setRegistering,
       setError: importDefault,
       onRegisterSuccess(arg0) {
@@ -105,14 +165,14 @@ export default function TwoFASetupSuccess() {
   let obj2 = { style: tmp.flex };
   const TwoFASetupModalScreen = TwoFASetupModal.TwoFASetupModalScreen;
   items = [closure_7(View, obj2), , , , , , , ];
-  const obj3 = { source: AssetRegistry, style: tmp.image };
+  let obj3 = { source: AssetRegistry, style: tmp.image };
   const tmp12 = FastImageDefault;
   items[1] = closure_7(tmp12, obj3);
-  const obj4 = { style: tmp.success, variant: "body-lg/semibold", color: "mobile-text-heading-primary", children: intl.string(intl5.t.Awk3Gw) };
+  let obj4 = { style: tmp.success, variant: "body-lg/semibold", color: "mobile-text-heading-primary", children: intl.string(intl5.t.Awk3Gw) };
   const Text = Text_Text.Text;
   intl = intl5.intl;
   items[2] = closure_7(Text, obj4);
-  const obj5 = { style: tmp.successBody, children: intl2.string(intl5.t["0d1bXM"]) };
+  let obj5 = { style: tmp.successBody, children: intl2.string(intl5.t["0d1bXM"]) };
   const LegacyText = native.LegacyText;
   intl2 = intl5.intl;
   items[3] = closure_7(LegacyText, obj5);

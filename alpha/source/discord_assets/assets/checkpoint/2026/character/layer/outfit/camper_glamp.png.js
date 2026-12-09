@@ -1,8 +1,8 @@
-// Module ID: 6287
-// Function ID: 6288
+// Module ID: 6301
+// Function ID: 6302
 // Dependencies: [2]
 
-// Module 6287
+// Module 6301
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/outfit/camper_glamp.png.js");

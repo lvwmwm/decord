@@ -1,8 +1,8 @@
-// Module ID: 12517
-// Function ID: 12518
+// Module ID: 12543
+// Function ID: 12544
 // Dependencies: [2]
 
-// Module 12517
+// Module 12543
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/EnvelopeSpotIllustration-1x.png.js");

@@ -1,17 +1,17 @@
-// Module ID: 15115
-// Function ID: 15116
+// Module ID: 15140
+// Function ID: 15141
 // Name: getPreviousSafeRouteForNsfwReturn
-// Dependencies: [10848, 5038, 5119, 5060, 5092, 1071, 5853, 5882, 2]
+// Dependencies: [10866, 5053, 5134, 5075, 5107, 1071, 5867, 5896, 2]
 // Exports: default
 
-// Module 15115 (getPreviousSafeRouteForNsfwReturn)
-import AgeGateUtils from "AgeGateUtils" /* 5853 */;
-import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5882 */;
-import NavigationHistoryStore_mod from "NavigationHistoryStore" /* 10848 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import GuildChannelStore from "GuildChannelStore" /* 5119 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
+// Module 15140 (getPreviousSafeRouteForNsfwReturn)
+import AgeGateUtils from "AgeGateUtils" /* 5867 */;
+import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5896 */;
+import NavigationHistoryStore_mod from "NavigationHistoryStore" /* 10866 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import GuildChannelStore from "GuildChannelStore" /* 5134 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -39,7 +39,7 @@ export default function getPreviousSafeRouteForNsfwReturn() {
           let tmp45 = require;
           let obj13 = AgeGateUtils;
           if (!obj13.isChannelContentGated(channel)) {
-            let tmp45Result = tmp45(5882);
+            let tmp45Result = tmp45(5896);
             if (!tmp45Result.isChannelSpoilerGated(channel)) {
               let guild_id = channel.guild_id;
               let CHANNEL = unpackModuleId.CHANNEL;

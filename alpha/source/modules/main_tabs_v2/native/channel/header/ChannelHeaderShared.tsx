@@ -1,34 +1,34 @@
-// Module ID: 11716
-// Function ID: 11717
+// Module ID: 11748
+// Function ID: 11749
 // Name: ChannelHeaderShared
-// Dependencies: [32, 19, 17, 5131, 1389, 21, 5189, 575, 6812, 1381, 10404, 5711, 1188, 11717, 9984, 5702, 6701, 11718, 1113, 5807, 5907, 1416, 11719, 9233, 2]
+// Dependencies: [32, 19, 17, 5146, 1389, 21, 5204, 575, 6826, 1381, 10417, 5725, 1188, 11749, 9998, 5716, 6715, 11750, 1113, 5821, 5921, 1416, 11751, 9249, 2]
 // Exports: renderAppSubTitle, renderChannelIcon, renderChannelIconRaw, renderChannelTitle, renderEmptyIcon, renderGroupDMIcon, renderMemberCountText, renderParentChannelSubTitle, renderTitleWrapper, renderUserAvatar
 
-// Module 11716 (ChannelHeaderShared)
+// Module 11748 (ChannelHeaderShared)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import useToken from "useToken" /* 5702 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import useChannelName from "useChannelName" /* 5807 */;
-import FastImageDefault from "FastImage" /* 5907 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6701 */;
-import Pressables from "Pressables" /* 6812 */;
-import BotTagDefault from "BotTag" /* 9233 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 9984 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10404 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11717 */;
-import GuildActionSheetMemberCountDefault from "GuildActionSheetMemberCount" /* 11718 */;
-import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11719 */;
+import useToken from "useToken" /* 5716 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import useChannelName from "useChannelName" /* 5821 */;
+import FastImageDefault from "FastImage" /* 5921 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6715 */;
+import Pressables from "Pressables" /* 6826 */;
+import BotTagDefault from "BotTag" /* 9249 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 9998 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10417 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11749 */;
+import GuildActionSheetMemberCountDefault from "GuildActionSheetMemberCount" /* 11750 */;
+import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11751 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import RelationshipStore from "RelationshipStore" /* 5131 */;
+import RelationshipStore from "RelationshipStore" /* 5146 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
 
 let Platform;

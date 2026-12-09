@@ -1,14 +1,14 @@
-// Module ID: 6940
-// Function ID: 6941
+// Module ID: 6954
+// Function ID: 6955
 // Name: useKeyboardIsOpen
-// Dependencies: [1501, 1502, 1503, 1631, 2]
+// Dependencies: [1502, 1503, 1504, 1632, 2]
 // Exports: default, getKeyboardIsOpen, subscribeToKeyboardIsOpen
 
-// Module 6940 (useKeyboardIsOpen)
-import AppEntryKeyContext from "AppEntryKeyContext" /* 1502 */;
-import KeyboardUIStoreDefault from "KeyboardUIStore" /* 1503 */;
-import KeyboardTypes from "KeyboardTypes" /* 1631 */;
-import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1501 */;
+// Module 6954 (useKeyboardIsOpen)
+import AppEntryKeyContext from "AppEntryKeyContext" /* 1503 */;
+import KeyboardUIStoreDefault from "KeyboardUIStore" /* 1504 */;
+import KeyboardTypes from "KeyboardTypes" /* 1632 */;
+import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1502 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -27,7 +27,7 @@ export default function useKeyboardIsOpen() {
   if (flag === undefined) {
     flag = false;
   }
-  const obj = flag(1502);
+  const obj = flag(1503);
   importDefault = obj.useAppEntryKey();
   return KeyboardUIStoreDefault((arg0) => {
     let tmp2;

@@ -1,9 +1,9 @@
-// Module ID: 7781
-// Function ID: 7782
+// Module ID: 7798
+// Function ID: 7799
 // Name: FrameTraceGrantConstants
 // Dependencies: [2]
 
-// Module 7781 (FrameTraceGrantConstants)
+// Module 7798 (FrameTraceGrantConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/frames/timing/FrameTraceGrantConstants.tsx");

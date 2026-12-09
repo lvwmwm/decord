@@ -1,11 +1,11 @@
-// Module ID: 7800
-// Function ID: 7801
+// Module ID: 7817
+// Function ID: 7818
 // Name: ProfileReadStateSection
 // Dependencies: [2]
 
-// Module 7800 (ProfileReadStateSection)
+// Module 7817 (ProfileReadStateSection)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ProfileReadStateSection.tsx");
 
-export const ProfileReadStateSection = { WISHLIST: "wishlist" };
+export const ProfileReadStateSection = { WISHLIST: "wishlist", WIDGETS: "widgets" };

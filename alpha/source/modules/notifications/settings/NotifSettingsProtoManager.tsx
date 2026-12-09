@@ -1,23 +1,23 @@
-// Module ID: 20309
-// Function ID: 20310
+// Module ID: 20368
+// Function ID: 20369
 // Name: NotifSettingsProtoManager
-// Dependencies: [15515, 16268, 18075, 15529, 18083, 16273, 572, 7566, 1454, 2]
+// Dependencies: [15541, 16295, 18099, 15555, 18107, 16300, 572, 7580, 1453, 2]
 
-// Module 20309 (NotifSettingsProtoManager)
+// Module 20368 (NotifSettingsProtoManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApexExperiment from "ApexExperiment" /* 1454 */;
-import DeclarativeNotificationSettingsRedesignExperiment from "DeclarativeNotificationSettingsRedesignExperiment" /* 15529 */;
-import NotificationSettingsConstants from "NotificationSettingsConstants" /* 16268 */;
-import NotificationSettingsExperiments from "NotificationSettingsExperiments" /* 16273 */;
-import EffectiveNotifSettingsActionCreators from "EffectiveNotifSettingsActionCreators" /* 18075 */;
-import NotifSettingsActionCreators from "NotifSettingsActionCreators" /* 18083 */;
-import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 15515 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
+import ApexExperiment from "ApexExperiment" /* 1453 */;
+import DeclarativeNotificationSettingsRedesignExperiment from "DeclarativeNotificationSettingsRedesignExperiment" /* 15555 */;
+import NotificationSettingsConstants from "NotificationSettingsConstants" /* 16295 */;
+import NotificationSettingsExperiments from "NotificationSettingsExperiments" /* 16300 */;
+import EffectiveNotifSettingsActionCreators from "EffectiveNotifSettingsActionCreators" /* 18099 */;
+import NotifSettingsActionCreators from "NotifSettingsActionCreators" /* 18107 */;
+import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 15541 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
 import size from "module_2" /* 2 */;
 
 let c3;
 
-const f121391 = () => {
+const f121787 = () => {
   c3 = undefined;
   const obj = closure_1_0(closure_1_2[2]);
   const effectiveNotifSettings = obj.fetchEffectiveNotifSettings();
@@ -37,7 +37,7 @@ function handleRemoteSettingsUpdate() {
         const _clearTimeout = clearTimeout;
         clearTimeout(timeout);
         const _setTimeout = setTimeout;
-        timeout = setTimeout(f121391, 250);
+        timeout = setTimeout(f121787, 250);
       }
     }
   }
@@ -55,7 +55,7 @@ function handleConnectionRestored() {
     const _clearTimeout = clearTimeout;
     clearTimeout(timeout);
     const _setTimeout = setTimeout;
-    timeout = setTimeout(f121391, 250);
+    timeout = setTimeout(f121787, 250);
   }
 }
 function handleAppStateUpdate(state) {
@@ -67,14 +67,14 @@ function handleAppStateUpdate(state) {
   }
 }
 function handleAssignmentChange() {
-  const f121393 = (item) => null != item;
+  const f121789 = (item) => null != item;
   let obj = DeclarativeNotificationSettingsRedesignExperiment;
   const result = obj.isDeclarativeNotificationSettingsRedesignEnabled("effectiveNotifSettingsAssignment");
   require = result;
   const mapped = NOTIF_SETTINGS.map((experiment) => experiment.experiment);
-  let items = [...new Set(mapped.filter(f121393))];
+  let items = [...new Set(mapped.filter(f121789))];
   const items1 = [result];
-  new Set(mapped.filter(f121393));
+  new Set(mapped.filter(f121789));
   const sorted = items.sort();
   HermesBuiltin.arraySpread(items1, sorted.map((item) => {
     const items = [item, ];
@@ -113,7 +113,7 @@ class NotifSettingsProtoManager extends AutomaticLifecycleManager {
             const _clearTimeout = clearTimeout;
             clearTimeout(timeout);
             const _setTimeout = setTimeout;
-            timeout = setTimeout(f121391, 250);
+            timeout = setTimeout(f121787, 250);
           }
         }
       },
@@ -132,7 +132,7 @@ class NotifSettingsProtoManager extends AutomaticLifecycleManager {
             const _clearTimeout = clearTimeout;
             clearTimeout(timeout);
             const _setTimeout = setTimeout;
-            timeout = setTimeout(f121391, 250);
+            timeout = setTimeout(f121787, 250);
           }
         }
       },
@@ -154,7 +154,7 @@ class NotifSettingsProtoManager extends AutomaticLifecycleManager {
               const _clearTimeout = clearTimeout;
               clearTimeout(timeout);
               const _setTimeout = setTimeout;
-              timeout = setTimeout(f121391, 250);
+              timeout = setTimeout(f121787, 250);
             }
           }
         }

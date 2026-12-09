@@ -1,22 +1,22 @@
-// Module ID: 12252
-// Function ID: 12253
+// Module ID: 12288
+// Function ID: 12289
 // Name: GameOrganizationCharacterList
-// Dependencies: [19, 17, 21, 5189, 575, 5710, 6920, 5711, 5702, 5251, 1113, 2680, 6805, 12099, 6894, 2]
+// Dependencies: [19, 17, 21, 5204, 575, 5724, 6934, 5725, 5716, 5265, 1113, 2681, 6819, 12134, 6908, 2]
 // Exports: default
 
-// Module 12252 (GameOrganizationCharacterList)
+// Module 12288 (GameOrganizationCharacterList)
 import nativeDefault from "native" /* 575 */;
-import _modDef2680 from "module_2680" /* 2680 */;
-import react_native from "react-native" /* 5251 */;
-import useToken from "useToken" /* 5702 */;
-import Stack_Stack from "Stack/Stack" /* 5710 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import CircleErrorIcon2 from "CircleErrorIcon" /* 6920 */;
-import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12099 */;
+import _modDef2681 from "module_2681" /* 2681 */;
+import react_native from "react-native" /* 5265 */;
+import useToken from "useToken" /* 5716 */;
+import Stack_Stack from "Stack/Stack" /* 5724 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import CircleErrorIcon2 from "CircleErrorIcon" /* 6934 */;
+import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12134 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -62,7 +62,6 @@ let closure_9 = react.memo(function CharacterCard(character) {
   let accessibilityRole;
   let accessibilityState;
   let closure_129_1;
-  let displayNoun;
   let items;
   let items1;
   let items2;
@@ -72,7 +71,8 @@ let closure_9 = react.memo(function CharacterCard(character) {
   let selected;
   let str3;
   character = character.character;
-  ({ selected, onSelect: closure_129_1, displayNoun } = character);
+  ({ selected, onSelect: closure_129_1 } = character);
+  const displayNoun = character.displayNoun;
   const tmp = closure_7();
   const eligible = character.eligible;
   const obj = useToken;
@@ -83,16 +83,11 @@ let closure_9 = react.memo(function CharacterCard(character) {
   ({ accessibilityRole, accessibilityState } = radioA11yNative);
   if (!eligible) {
     const intl = tmp2(1113).intl;
-    const formatToPlainString = intl.formatToPlainString;
-    const VNY3C1 = tmp4(2680).VNY3C1;
-    if (displayNoun == null) {
-      displayNoun = "other";
-    }
     const obj3 = { displayNoun };
-    formatToPlainStringResult = formatToPlainString(VNY3C1, obj3);
+    formatToPlainStringResult = intl.formatToPlainString(tmp4(2681).VNY3C1, obj3);
   }
   let fn;
-  const Card = tmp2(6805).Card;
+  const Card = tmp2(6819).Card;
   if (eligible) {
     fn = () => closure_1_1(character.id);
   }
@@ -110,7 +105,7 @@ let closure_9 = react.memo(function CharacterCard(character) {
     name = character.name;
   }
   obj5 = { direction: "horizontal", spacing: nativeDefault.space.PX_16, align: "center", style: items1, children: items2 };
-  Stack = tmp2(5710).Stack;
+  Stack = tmp2(5724).Stack;
   items1 = [tmp.cardContent, selected && tmp.selectedCardContent];
   let tmp9Result = selected;
   if (tmp9Result) {
@@ -122,10 +117,10 @@ let closure_9 = react.memo(function CharacterCard(character) {
   const tmp4Result = GameOrganizationIconDefault;
   items2[1] = hasOwnProperty(tmp4Result, obj7);
   const obj8 = { spacing: nativeDefault.space.PX_4, style: tmp.labels, children: items3 };
-  const Stack2 = tmp2(5710).Stack;
+  const Stack2 = tmp2(5724).Stack;
   const obj9 = { variant: token, color: str3, children: character.name };
   str3 = "text-default";
-  const Text = tmp2(5711).Text;
+  const Text = tmp2(5725).Text;
   if (!eligible) {
     str3 = "text-muted";
   }
@@ -155,12 +150,11 @@ const result = size.fileFinishedImporting("modules/game_organization_invites/nat
 
 export default function GameOrganizationCharacterList(characters) {
   let displayNoun;
-  let formatToPlainString;
+  let intl;
+  let intl2;
   let items1;
   let obj5;
   let onSelect;
-  let prop;
-  let str;
   characters = characters.characters;
   ({ selectedCharacterId: importDefault, onSelect: dependencyMap, displayNoun } = characters);
   const tmp = closure_7();
@@ -174,17 +168,10 @@ export default function GameOrganizationCharacterList(characters) {
   }, items);
   let someResult = characters.some((eligible) => !eligible.eligible);
   let obj = { spacing: nativeDefault.space.PX_12, children: items1 };
-  const Stack = characters(5710).Stack;
-  const obj2 = { style: tmp.title, title: formatToPlainString(prop, { displayNoun: str }) };
-  const TableRowGroupTitle = characters(6894).TableRowGroupTitle;
-  const intl = characters(1113).intl;
-  formatToPlainString = intl.formatToPlainString;
-  str = displayNoun;
-  prop = _modDef2680["Xm+emB"];
-  const tmp3 = closure_6;
-  if (displayNoun == null) {
-    str = "other";
-  }
+  const Stack = characters(5724).Stack;
+  const obj2 = { style: tmp.title, title: intl.formatToPlainString(_modDef2681["Xm+emB"], { displayNoun }) };
+  const TableRowGroupTitle = characters(6908).TableRowGroupTitle;
+  intl = characters(1113).intl;
   items1 = [closure_5(TableRowGroupTitle, obj2), , ];
   const obj3 = {
     accessibilityRole: "radiogroup",
@@ -195,15 +182,12 @@ export default function GameOrganizationCharacterList(characters) {
     })
   };
   items1[1] = closure_5(closure_4, obj3);
+  const tmp3 = closure_6;
+  const tmp7 = closure_5;
   if (someResult) {
-    const Text = tmp4(5711).Text;
-    const intl2 = tmp4(1113).intl;
-    const formatToPlainString2 = intl2.formatToPlainString;
-    const ybJIQJ = _modDef2680.ybJIQJ;
-    if (displayNoun == null) {
-      displayNoun = "other";
-    }
-    const obj4 = { variant: "body-md/normal", color: "text-muted", children: formatToPlainString2(ybJIQJ, obj5) };
+    const obj4 = { variant: "body-md/normal", color: "text-muted", children: intl2.formatToPlainString(_modDef2681.ybJIQJ, obj5) };
+    const Text = tmp4(5725).Text;
+    intl2 = tmp4(1113).intl;
     obj5 = { displayNoun };
     someResult = tmp7(Text, obj4);
   }

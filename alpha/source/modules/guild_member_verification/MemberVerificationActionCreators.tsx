@@ -1,18 +1,18 @@
-// Module ID: 6608
-// Function ID: 6609
+// Module ID: 6622
+// Function ID: 6623
 // Name: MemberVerificationActionCreators
-// Dependencies: [5, 5094, 5101, 5809, 1389, 1071, 1287, 5810, 572, 6609, 6613, 5225, 6614, 5618, 1113, 5864, 1258, 2]
+// Dependencies: [5, 5109, 5116, 5823, 1389, 1071, 1287, 5824, 572, 6623, 6627, 5239, 6628, 5632, 1113, 5878, 1258, 2]
 // Exports: showCoachmark
 
-// Module 6608 (MemberVerificationActionCreators)
+// Module 6622 (MemberVerificationActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import InviteCodeUtils from "InviteCodeUtils" /* 5810 */;
+import InviteCodeUtils from "InviteCodeUtils" /* 5824 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ImpersonateStore from "ImpersonateStore" /* 5094 */;
-import GuildMemberStore from "GuildMemberStore" /* 5101 */;
-import InviteStore from "InviteStore" /* 5809 */;
+import ImpersonateStore from "ImpersonateStore" /* 5109 */;
+import GuildMemberStore from "GuildMemberStore" /* 5116 */;
+import InviteStore from "InviteStore" /* 5823 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -328,7 +328,7 @@ obj = function _submitVerificationForm() {
               body = undefined;
               c8 = 1;
               c9 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === c8) {
             if (arg0 === 1) {

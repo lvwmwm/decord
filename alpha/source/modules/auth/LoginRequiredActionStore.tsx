@@ -1,9 +1,9 @@
-// Module ID: 5030
-// Function ID: 5031
+// Module ID: 5045
+// Function ID: 5046
 // Name: LoginRequiredActionStore
 // Dependencies: [504, 572, 2]
 
-// Module 5030 (LoginRequiredActionStore)
+// Module 5045 (LoginRequiredActionStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

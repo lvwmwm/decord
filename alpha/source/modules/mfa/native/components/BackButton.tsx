@@ -1,13 +1,13 @@
-// Module ID: 17746
-// Function ID: 17747
+// Module ID: 17768
+// Function ID: 17769
 // Name: BackButton
-// Dependencies: [21, 1505, 17747, 1113, 17741, 2]
+// Dependencies: [21, 1506, 17769, 1113, 17763, 2]
 // Exports: default
 
-// Module 17746 (BackButton)
+// Module 17768 (BackButton)
 import Fragment from "Fragment" /* 21 */;
-import MfaStepsTypes from "MfaStepsTypes" /* 17741 */;
-import buttonDefault from "button" /* 17747 */;
+import MfaStepsTypes from "MfaStepsTypes" /* 17763 */;
+import buttonDefault from "button" /* 17769 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -18,7 +18,7 @@ const result = size.fileFinishedImporting("modules/mfa/native/components/BackBut
 export default function BackButton(props) {
   let closure_1;
   props = props.props;
-  const obj = props(1505);
+  const obj = props(1506);
   importDefault = obj.useNavigation();
   buttonDefault;
   const intl = props(1113).intl;

@@ -1,18 +1,18 @@
-// Module ID: 20030
-// Function ID: 20031
+// Module ID: 20091
+// Function ID: 20092
 // Name: VoicePanelConsoleStatus
-// Dependencies: [19, 11594, 11597, 11592, 21, 5189, 575, 11593, 20024, 1658, 5250, 20031, 20029, 5722, 1711, 6657, 1188, 5711, 6812, 14406, 1113, 20032, 2]
+// Dependencies: [19, 11621, 11624, 11619, 21, 5204, 575, 11620, 20085, 1659, 5264, 20092, 20090, 5736, 1712, 6671, 1188, 5725, 6826, 14430, 1113, 20093, 2]
 // Exports: renderVoicePanelConsoleStatus
 
-// Module 20030 (VoicePanelConsoleStatus)
+// Module 20091 (VoicePanelConsoleStatus)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 5250 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11592 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11594 */;
-import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11597 */;
+import native from "native" /* 5264 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11619 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11621 */;
+import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11624 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
 
 let tmp3;
@@ -66,28 +66,28 @@ class VoicePanelConsoleStatus {
     ({ accessoryHeights, cleanUp } = arg0);
     let tmp = closure_8();
     let tmp2 = sharedValue;
-    const context = react.useContext(sharedValue(11593));
+    const context = react.useContext(sharedValue(11620));
     ({ windowDimensions, mode, channelId } = context);
-    const tmp5 = sharedValue(20024)(channelId);
+    const tmp5 = sharedValue(20085)(channelId);
     const tmp6 = state;
     ({ icon, text, color, displayCancel } = tmp5);
-    let obj = state(1658);
+    let obj = state(1659);
     sharedValue = obj.useSharedValue(false);
     let items = [sharedValue, state];
     const effect = react.useEffect(() => {
       const result = sharedValue.set(state !== native.TransitionStates.YEETED);
     }, items);
-    const tmp9 = sharedValue(20031)(mode, wrapperSpecs, accessoryHeights);
-    ({ hiddenProps, hiddenStyles } = sharedValue(20029)(mode, wrapperSpecs));
-    sharedValue(20029)(mode, wrapperSpecs);
+    const tmp9 = sharedValue(20092)(mode, wrapperSpecs, accessoryHeights);
+    ({ hiddenProps, hiddenStyles } = sharedValue(20090)(mode, wrapperSpecs));
+    sharedValue(20090)(mode, wrapperSpecs);
     let items1 = [closure_11, color, windowDimensions, EDGE_GUTTER, CONTROLS_HEIGHT, 36, , , , , , ];
-    const useAnimatedStyle = state(1658).useAnimatedStyle;
-    state(1658);
-    items1[6] = state(5722).withSpring;
+    const useAnimatedStyle = state(1659).useAnimatedStyle;
+    state(1659);
+    items1[6] = state(5736).withSpring;
     items1[7] = sharedValue;
     items1[8] = obj4;
     items1[9] = closure_10;
-    items1[10] = state(1711).scheduleOnRN;
+    items1[10] = state(1712).scheduleOnRN;
     items1[11] = cleanUp;
     let c0;
     let c1;
@@ -151,7 +151,7 @@ class VoicePanelConsoleStatus {
     c0 = undefined;
     c1 = undefined;
     [tmp26, tmp27, tmp28] = items3;
-    const tmp6Result = tmp6(1658);
+    const tmp6Result = tmp6(1659);
     class VoicePanelConsoleStatusTsx3 {
       constructor() {
         const obj = { width: _undefined.get().width - 2 * c1 };
@@ -165,32 +165,32 @@ class VoicePanelConsoleStatus {
     const animatedStyle1 = tmp6Result.useAnimatedStyle(VoicePanelConsoleStatusTsx3);
     const obj2 = { style: items5, animatedProps: hiddenProps, children: items7 };
     items5 = [tmp.consoleParentContainer, tmp9, hiddenStyles];
-    const View = tmp2(1658).View;
+    const View = tmp2(1659).View;
     const obj3 = { style: tmp.consoleContainer, children: closure_6(View2, obj4) };
     obj4 = { style: animatedStyle, children: closure_7(tmp2Result2, obj5) };
-    const tmp2Result = tmp2(6657);
-    View2 = tmp2(1658).View;
+    const tmp2Result = tmp2(6671);
+    View2 = tmp2(1659).View;
     obj5 = { style: tmp.consoleItemContainer, children: items6 };
     const obj6 = { source: icon, color: tmp2(575).unsafe_rawColors.WHITE, size: tmp6(1188).IconSizes.SMALL };
-    tmp2Result2 = tmp2(6657);
+    tmp2Result2 = tmp2(6671);
     const Icon = tmp6(1188).Icon;
     items6 = [closure_6(Icon, obj6), , ];
     const obj7 = { variant: "body-sm/medium", color: "text-overlay-light", style: tmp.consoleText, children: text };
-    items6[1] = closure_6(tmp6(5711).Text, obj7);
+    items6[1] = closure_6(tmp6(5725).Text, obj7);
     let tmp31Result = null;
     if (displayCancel) {
-      const obj8 = { hitSlop: 4, onPress: tmp6(14406).disconnectRemote, children: closure_6(Text, obj9) };
-      const PressableOpacity = tmp6(6812).PressableOpacity;
+      const obj8 = { hitSlop: 4, onPress: tmp6(14430).disconnectRemote, children: closure_6(Text, obj9) };
+      const PressableOpacity = tmp6(6826).PressableOpacity;
       obj9 = { variant: "body-sm/medium", color: "text-overlay-light", children: intl.string(tmp6(1113).t["ETE/oC"]) };
-      Text = tmp6(5711).Text;
+      Text = tmp6(5725).Text;
       intl = tmp6(1113).intl;
       tmp31Result = tmp31(PressableOpacity, obj8);
     }
     items6[2] = tmp31Result;
     items7 = [closure_6(tmp2Result, obj3), ];
-    const obj10 = { style: items8, children: closure_6(tmp6(20032).VoicePanelVisualEffectView, {}) };
+    const obj10 = { style: items8, children: closure_6(tmp6(20093).VoicePanelVisualEffectView, {}) };
     items8 = [tmp.blockingControlCover, animatedStyle1];
-    const View3 = tmp2(1658).View;
+    const View3 = tmp2(1659).View;
     items7[1] = closure_6(View3, obj10);
     return closure_7(View, obj2);
   }

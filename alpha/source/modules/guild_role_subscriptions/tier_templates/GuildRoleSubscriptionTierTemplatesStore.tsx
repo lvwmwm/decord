@@ -1,13 +1,13 @@
-// Module ID: 17289
-// Function ID: 17290
+// Module ID: 17304
+// Function ID: 17305
 // Name: GuildRoleSubscriptionTierTemplatesStore
-// Dependencies: [5042, 5038, 504, 572, 2]
+// Dependencies: [5057, 5053, 504, 572, 2]
 
-// Module 17289 (GuildRoleSubscriptionTierTemplatesStore)
+// Module 17304 (GuildRoleSubscriptionTierTemplatesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelRecord from "ChannelRecord" /* 5042 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
+import ChannelRecord from "ChannelRecord" /* 5057 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
 import size from "module_2" /* 2 */;
 
 let channels;

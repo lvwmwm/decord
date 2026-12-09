@@ -1,21 +1,21 @@
-// Module ID: 17219
-// Function ID: 17220
+// Module ID: 17233
+// Function ID: 17234
 // Name: QuestDockContentCollapsed
-// Dependencies: [19, 17, 6055, 17127, 21, 5189, 17128, 1658, 5722, 2]
+// Dependencies: [19, 17, 6069, 17138, 21, 5204, 17139, 1659, 5736, 2]
 
-// Module 17219 (QuestDockContentCollapsed)
+// Module 17233 (QuestDockContentCollapsed)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import spring_spring from "spring/spring" /* 5722 */;
-import QuestConstants from "QuestConstants" /* 6055 */;
-import QuestDockConstants from "QuestDockConstants" /* 17127 */;
-import QuestDockGestureContext from "QuestDockGestureContext" /* 17128 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import spring_spring from "spring/spring" /* 5736 */;
+import QuestConstants from "QuestConstants" /* 6069 */;
+import QuestDockConstants from "QuestDockConstants" /* 17138 */;
+import QuestDockGestureContext from "QuestDockGestureContext" /* 17139 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
-const _modDef1658 = _mod1658;
+const _modDef1659 = _mod1659;
 let num, pointerEvents;
 
 let obj2;
@@ -51,8 +51,8 @@ const memoResult = react.memo(function QuestDockContentCollapsed(hideOnExpand) {
   const tmp2 = closure_7();
   const activeQuestDockMode = react.useContext(QuestDockGestureContext.QuestDockGestureContext).activeQuestDockMode;
   const items = [closure_8, , , , , ];
-  const useAnimatedStyle = _mod1658.useAnimatedStyle;
-  _mod1658;
+  const useAnimatedStyle = _mod1659.useAnimatedStyle;
+  _mod1659;
   items[1] = spring_spring.withSpring;
   items[2] = activeQuestDockMode;
   items[3] = QuestDockMode;
@@ -89,7 +89,7 @@ const memoResult = react.memo(function QuestDockContentCollapsed(hideOnExpand) {
   c1 = undefined;
   c2 = undefined;
   [tmp14, tmp15, tmp16, tmp17] = items2;
-  const tmp3Result = _mod1658;
+  const tmp3Result = _mod1659;
   class QuestDockContentCollapsedTsx2 {
     constructor() {
       pointerEvents = "auto";
@@ -109,7 +109,7 @@ const memoResult = react.memo(function QuestDockContentCollapsed(hideOnExpand) {
   QuestDockContentCollapsedTsx2.__initData = tmp14;
   const animatedProps = tmp3Result.useAnimatedProps(QuestDockContentCollapsedTsx2);
   const items4 = [tmp2.questDockContentCollapsed, animatedStyle];
-  return jsx(_modDef1658.View, { style: items4, animatedProps, children });
+  return jsx(_modDef1659.View, { style: items4, animatedProps, children });
 });
 const result = size.fileFinishedImporting("modules/quests/native/QuestDock/QuestDockContentCollapsed.tsx");
 

@@ -1,15 +1,15 @@
-// Module ID: 17544
-// Function ID: 17545
+// Module ID: 17566
+// Function ID: 17567
 // Name: SettingsNotificationUtils
-// Dependencies: [1381, 5146, 2]
+// Dependencies: [1381, 5161, 2]
 // Exports: hasAndroidNotificationChannels
 
-// Module 17544 (SettingsNotificationUtils)
+// Module 17566 (SettingsNotificationUtils)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const DeviceUtils = tmp(5146);
+const DeviceUtils = tmp(5161);
 const result = size.fileFinishedImporting("modules/user_settings/notifications/native/SettingsNotificationUtils.tsx");
 
 export function hasAndroidNotificationChannels() {

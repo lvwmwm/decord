@@ -1,14 +1,14 @@
-// Module ID: 19423
-// Function ID: 19424
+// Module ID: 19475
+// Function ID: 19476
 // Name: GridItemPlaceholder
-// Dependencies: [19, 17, 21, 5189, 575, 2]
+// Dependencies: [19, 17, 21, 5204, 575, 2]
 
-// Module 19423 (GridItemPlaceholder)
+// Module 19475 (GridItemPlaceholder)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;

@@ -1,25 +1,25 @@
-// Module ID: 15508
-// Function ID: 15509
+// Module ID: 15534
+// Function ID: 15535
 // Name: LocalVoiceStateManager
-// Dependencies: [5766, 5590, 502, 5038, 5060, 2136, 5495, 1071, 5768, 15506, 5013, 1407, 15454, 5772, 15509, 15511, 2]
+// Dependencies: [5780, 5604, 502, 5053, 5075, 2137, 5509, 1071, 5782, 15532, 5028, 1407, 15480, 5786, 15535, 15537, 2]
 
-// Module 15508 (LocalVoiceStateManager)
+// Module 15534 (LocalVoiceStateManager)
 import FlagUtils from "FlagUtils" /* 1407 */;
-import UserSettings from "UserSettings" /* 5013 */;
-import Constants2 from "Constants" /* 5768 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5772 */;
-import isClipsEnabled from "isClipsEnabled" /* 15454 */;
-import StreamDrawingChannel from "StreamDrawingChannel" /* 15509 */;
-import StreamDrawingExperiment from "StreamDrawingExperiment" /* 15511 */;
-import PassTheControllerStore from "PassTheControllerStore" /* 5766 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5590 */;
+import UserSettings from "UserSettings" /* 5028 */;
+import Constants2 from "Constants" /* 5782 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5786 */;
+import isClipsEnabled from "isClipsEnabled" /* 15480 */;
+import StreamDrawingChannel from "StreamDrawingChannel" /* 15535 */;
+import StreamDrawingExperiment from "StreamDrawingExperiment" /* 15537 */;
+import PassTheControllerStore from "PassTheControllerStore" /* 5780 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5604 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import RTCRegionStore from "RTCRegionStore" /* 5495 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import MediaEngineStore from "MediaEngineStore" /* 2137 */;
+import RTCRegionStore from "RTCRegionStore" /* 5509 */;
 import Constants from "Constants" /* 1071 */;
-import StateManager from "StateManager" /* 15506 */;
+import StateManager from "StateManager" /* 15532 */;
 import size from "module_2" /* 2 */;
 
 let c10;

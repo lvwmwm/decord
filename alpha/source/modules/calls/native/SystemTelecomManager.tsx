@@ -1,9 +1,9 @@
-// Module ID: 16262
-// Function ID: 16263
+// Module ID: 16289
+// Function ID: 16290
 // Name: SystemTelecomManager
-// Dependencies: [5, 32, 17, 5765, 5042, 502, 5038, 2136, 5399, 5131, 5092, 1389, 5395, 5400, 1071, 5401, 3, 16263, 572, 16264, 1258, 5570, 7640, 6023, 11, 7959, 5551, 10992, 1271, 16265, 5807, 7957, 1381, 2126, 2]
+// Dependencies: [5, 32, 17, 5779, 5057, 502, 5053, 2137, 5413, 5146, 5107, 1389, 5409, 5414, 1071, 5415, 3, 16290, 572, 16291, 1258, 5584, 7654, 6037, 11, 7973, 5565, 11010, 1271, 16292, 5821, 7971, 1381, 2127, 2]
 
-// Module 16262 (SystemTelecomManager)
+// Module 16289 (SystemTelecomManager)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
@@ -11,36 +11,36 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import v1 from "v1" /* 1271 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import ChannelRecord from "ChannelRecord" /* 5042 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5551 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5570 */;
-import useChannelName from "useChannelName" /* 5807 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6023 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7640 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7957 */;
-import CallActionCreatorsDefault from "CallActionCreators" /* 7959 */;
-import RequestGatewaySocketAll from "RequestGatewaySocket" /* 10992 */;
-import SystemTelecomPlatform from "SystemTelecomPlatform" /* 16264 */;
-import SystemTelecomUtils from "SystemTelecomUtils" /* 16265 */;
+import ChannelRecord from "ChannelRecord" /* 5057 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5565 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5584 */;
+import useChannelName from "useChannelName" /* 5821 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6037 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7654 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7971 */;
+import CallActionCreatorsDefault from "CallActionCreators" /* 7973 */;
+import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11010 */;
+import SystemTelecomPlatform from "SystemTelecomPlatform" /* 16291 */;
+import SystemTelecomUtils from "SystemTelecomUtils" /* 16292 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5765 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5779 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5399 */;
-import RelationshipStore from "RelationshipStore" /* 5131 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import MediaEngineStore from "MediaEngineStore" /* 2137 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5413 */;
+import RelationshipStore from "RelationshipStore" /* 5146 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5395 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5400 */;
+import VoiceStateStore from "VoiceStateStore" /* 5409 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5414 */;
 import Constants_mod from "Constants" /* 1071 */;
-import Constants_mod2 from "Constants" /* 5401 */;
-import react_native2 from "react-native" /* 16263 */;
-import LifecycleManager from "LifecycleManager" /* 2126 */;
+import Constants_mod2 from "Constants" /* 5415 */;
+import react_native2 from "react-native" /* 16290 */;
+import LifecycleManager from "LifecycleManager" /* 2127 */;
 import size from "module_2" /* 2 */;
 
-let c3, c5;
+let c3, c4, c5;
 
 let closure_18;
 let closure_19;
@@ -190,11 +190,6 @@ class SystemTelecomManager {
     let closure_0 = _asyncToGenerator(async (arg0, value) => {
       let c0;
       let c1;
-      let c2;
-      let channelId;
-      let closure_2;
-      let selectChannel;
-      let v0;
       function fromHandle(c0) {
         let first;
         let tmp6;
@@ -218,68 +213,121 @@ class SystemTelecomManager {
         return obj;
       }
       closure_0 = arg0;
-      if (1 === tmp3) {
+      if (c4 === 2) {
+        c4 = 3;
+        let str = "Generator functions may not be called on executing generators";
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp2 === 3) {
         if (arg0 === 1) {
-          let c4 = 3;
           throw value;
         } else if (arg0 === 2) {
-          c4 = 3;
-          const obj7 = { value, done: true };
-          return obj7;
+          const obj2 = { value, done: true };
+          return obj2;
         } else {
-          const supportsResult = v0 && selfMute.supports(constants2.VIDEO);
-          c2 = supportsResult;
-          let closure_3 = fromHandle(c0);
-          const type = closure_3.type;
-          const recipientId = closure_3.recipientId;
-          channelId = closure_3.channelId;
-          if (null == closure_130_1.calls[channelId]) {
-            if (type === constants.DM) {
-              if (null != recipientId) {
-                const obj5 = v0(c3[31]);
-                c3 = 2;
-                c4 = 1;
-                const obj8 = { value: obj5.ensurePrivateChannel(recipientId), done: false };
-                return obj8;
-              }
-            }
-            const hasChannelResult = closure_1_8(type) && closure_1_10.hasChannel(channelId);
-            if (hasChannelResult) {
-              const obj4 = v0(c3[25]);
-              obj4.call(channelId, c2, true);
-              selectChannel();
+          return { value: "JSON", done: null };
+        }
+      } else {
+        try {
+          let closure_2;
+          let v0;
+          let c2;
+          let closure_3;
+          let type;
+          let recipientId;
+          let channelId;
+          let selectChannel;
+          c4 = 2;
+          const tmp3 = c3;
+          if (0 === c3) {
+            if (arg0 === 1) {
+              c4 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c4 = 3;
+              const obj6 = { value, done: true };
+              return obj6;
+            } else {
+              closure_2 = tmp3;
+              c0 = undefined;
+              v0 = undefined;
+              ({ handle: c0, video: c1 } = closure_0);
+              c2 = undefined;
+              closure_3 = undefined;
+              type = undefined;
+              recipientId = undefined;
+              channelId = undefined;
+              selectChannel = function selectChannel() {
+                channel = channel.getChannel(channelId);
+                if (null != channel) {
+                  obj = v0(closure_2_3[23]);
+                  const privateChannel = obj.selectPrivateChannel(channel.id);
+                }
+              };
+              c3 = 1;
+              c4 = 1;
+              return { value: "formatToPlainString", done: null };
             }
           } else {
-            const obj3 = v0(c3[26]);
-            obj3.setVideoEnabled(c2);
-            selectChannel();
+            if (1 === tmp3) {
+              if (arg0 === 1) {
+                c4 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c4 = 3;
+                const obj7 = { value, done: true };
+                return obj7;
+              } else {
+                const supportsResult = v0 && selfMute.supports(constants2.VIDEO);
+                c2 = supportsResult;
+                closure_3 = fromHandle(c0);
+                type = closure_3.type;
+                recipientId = closure_3.recipientId;
+                channelId = closure_3.channelId;
+                if (null == closure_130_1.calls[channelId]) {
+                  if (type === constants.DM) {
+                    if (null != recipientId) {
+                      const obj5 = v0(c3[31]);
+                      c3 = 2;
+                      c4 = 1;
+                      const obj8 = { value: obj5.ensurePrivateChannel(recipientId), done: false };
+                      return obj8;
+                    }
+                  }
+                  const hasChannelResult = closure_1_8(type) && closure_1_10.hasChannel(channelId);
+                  if (hasChannelResult) {
+                    const obj4 = v0(c3[25]);
+                    obj4.call(channelId, c2, true);
+                    selectChannel();
+                  }
+                } else {
+                  const obj3 = v0(c3[26]);
+                  obj3.setVideoEnabled(c2);
+                  selectChannel();
+                }
+              }
+            } else if (arg0 === 1) {
+              c4 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c4 = 3;
+              const obj9 = { value, done: true };
+              return obj9;
+            } else {
+              let tmp5 = closure_2;
+              let tmp6 = v0;
+              let tmp7 = c3;
+              obj = v0(c3[25]);
+              obj.call(channelId, c2, true);
+              selectChannel();
+            }
+            c4 = 3;
+            return { value: "JSON", done: null };
           }
+        } catch (tmp58) {
+          c4 = 3;
+          throw tmp58;
         }
-      } else if (arg0 === 1) {
-        c4 = 3;
-        throw value;
-      } else if (arg0 === 2) {
-        c4 = 3;
-        const obj9 = { value, done: true };
-        return obj9;
-      } else {
-        let tmp6 = v0;
-        let tmp7 = c3;
-        obj = v0(c3[25]);
-        obj.call(channelId, c2, true);
-        selectChannel();
       }
-      await "JSON";
-      v0 = 0;
-      ({ handle: c0, video: c1 } = closure_0);
-      selectChannel = function selectChannel() {
-        channel = channel.getChannel(channelId);
-        if (null != channel) {
-          obj = v0(closure_2_3[23]);
-          const privateChannel = obj.selectPrivateChannel(channel.id);
-        }
-      };
-      return "formatToPlainString";
     });
     obj.handleSystemStartCall = function() {
       return closure_0(...arguments);

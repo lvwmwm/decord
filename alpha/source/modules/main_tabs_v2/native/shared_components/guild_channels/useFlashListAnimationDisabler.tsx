@@ -1,11 +1,11 @@
-// Module ID: 16020
-// Function ID: 16021
+// Module ID: 16047
+// Function ID: 16048
 // Name: useFlashListAnimationDisabler
-// Dependencies: [19, 1658, 2]
+// Dependencies: [19, 1659, 2]
 // Exports: useFlashListAnimationDisabler
 
-// Module 16020 (useFlashListAnimationDisabler)
-import _mod1658 from "module_1658" /* 1658 */;
+// Module 16047 (useFlashListAnimationDisabler)
+import _mod1659 from "module_1659" /* 1659 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -22,9 +22,9 @@ export function useFlashListAnimationDisabler(userId) {
   let tmp7;
   let tmp9;
   let closure_0 = userId;
-  const obj = _mod1658;
+  const obj = _mod1659;
   const sharedValue = obj.useSharedValue(false);
-  const obj2 = _mod1658;
+  const obj2 = _mod1659;
   const sharedValue1 = obj2.useSharedValue(userId);
   const items = [sharedValue1, userId];
   const effect = react.useEffect(() => {
@@ -50,7 +50,7 @@ export function useFlashListAnimationDisabler(userId) {
   useFlashListAnimationDisablerTsx2.__closure = items4;
   useFlashListAnimationDisablerTsx2.__workletHash = 6865280416933;
   useFlashListAnimationDisablerTsx2.__initData = tmp6;
-  const obj4 = _mod1658;
+  const obj4 = _mod1659;
   const animatedReaction = obj4.useAnimatedReaction(useFlashListAnimationDisablerTsx1, useFlashListAnimationDisablerTsx2);
   const items5 = [closure_5, sharedValue];
   let c0;

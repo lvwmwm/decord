@@ -1,19 +1,19 @@
-// Module ID: 11188
-// Function ID: 11189
+// Module ID: 11207
+// Function ID: 11208
 // Name: TimestampSuggestionUtils
-// Dependencies: [32, 2195, 2174, 11189, 1113, 11190, 2]
+// Dependencies: [32, 2196, 2175, 11208, 1113, 11209, 2]
 // Exports: preloadTimestampParser, queryTimestampSuggestions
 
-// Module 11188 (TimestampSuggestionUtils)
+// Module 11207 (TimestampSuggestionUtils)
 import intl6 from "intl" /* 1113 */;
-import _modDef2174 from "module_2174" /* 2174 */;
-import TimeParsingUtils from "TimeParsingUtils" /* 11189 */;
-import en from "en" /* 11190 */;
+import _modDef2175 from "module_2175" /* 2175 */;
+import TimeParsingUtils from "TimeParsingUtils" /* 11208 */;
+import en from "en" /* 11209 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import LocaleStore from "LocaleStore" /* 2195 */;
+import LocaleStore from "LocaleStore" /* 2196 */;
 import size from "module_2" /* 2 */;
 
-let items = [_modDef2174.ISO_8601];
+let items = [_modDef2175.ISO_8601];
 let items1 = ["YYYYMMDD", "YYYY-MM-DD", "LL", "L", "MMMM Do YYYY", "MMMM Do YY", "MMMM Do, YYYY", "MMMM Do, YY", "MMMM D YYYY", "MMMM D YY", "MMMM D, YYYY", "MMMM D, YY", "MMMM Do YYYY", "MMMM Do YY", "MMMM Do, YYYY", "MMMM Do, YY", "MMM D YYYY", "MMM D YY", "MMM D, YYYY", "MMM D, YY", "MMM Do YYYY", "MMM Do YY", "MMM Do, YYYY", "MMM Do, YY", "MMMM D", "MMMM Do", "MMM D", "MMM Do", "D MMMM", "Do MMMM", "D MMM", "Do MMM", "dddd", "ddd"];
 const items2 = [
   ...items1.flatMap((item) => {
@@ -47,7 +47,7 @@ export function queryTimestampSuggestions(arg0, cloneResult1) {
   let unadjustedDescription;
   let obj = cloneResult1;
   if (cloneResult1 === undefined) {
-    obj = _modDef2174();
+    obj = _modDef2175();
   }
   let chronoForLocale = null;
   if ("" !== arg0) {
@@ -78,7 +78,7 @@ export function queryTimestampSuggestions(arg0, cloneResult1) {
   if (tmp11) {
     tmp11 = first.text === arg0;
   }
-  const obj3 = _modDef2174;
+  const obj3 = _modDef2175;
   if (tmp11) {
     const start = first.start;
     invalidResult = obj3(start.date());
@@ -112,7 +112,7 @@ export function queryTimestampSuggestions(arg0, cloneResult1) {
         if (!start2.isCertain("hour")) {
           const _Math = Math;
           const result = Math.round(cloneResult.valueOf() / 900000) * 900000;
-          obj6 = tmp17(2174)(result);
+          obj6 = tmp17(2175)(result);
         }
       }
       if (tmp11) {

@@ -1,14 +1,14 @@
-// Module ID: 19305
-// Function ID: 19306
+// Module ID: 19357
+// Function ID: 19358
 // Name: WidgetsIcon
-// Dependencies: [19, 21, 575, 5906, 19306, 2]
+// Dependencies: [19, 21, 575, 5920, 19358, 2]
 // Exports: WidgetsIcon
 
-// Module 19305 (WidgetsIcon)
+// Module 19357 (WidgetsIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5906 */;
-import AssetRegistry from "AssetRegistry" /* 19306 */;
+import BaseIconImage2 from "BaseIconImage" /* 5920 */;
+import AssetRegistry from "AssetRegistry" /* 19358 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

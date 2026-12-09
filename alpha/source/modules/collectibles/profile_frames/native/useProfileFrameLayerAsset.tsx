@@ -1,11 +1,11 @@
-// Module ID: 8796
-// Function ID: 8797
+// Module ID: 8812
+// Function ID: 8813
 // Name: useProfileFrameLayerAsset
-// Dependencies: [32, 19, 17, 7665, 2111, 2]
+// Dependencies: [32, 19, 17, 7679, 2112, 2]
 // Exports: default, isProfileFrameLayerShown
 
-// Module 8796 (useProfileFrameLayerAsset)
-import Constants from "Constants" /* 7665 */;
+// Module 8812 (useProfileFrameLayerAsset)
+import Constants from "Constants" /* 7679 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -32,8 +32,8 @@ export default function useProfileFrameLayerAsset(width) {
   dependencyMap = undefined;
   let ratio;
   ({ skuId, layer } = width);
-  let obj = collectiblesItemAssetUrl(2111);
-  const obj2 = { skuId, assetFormat: collectiblesItemAssetUrl(2111).CollectiblesItemAssetFormat.STATIC, assetId: layer.id };
+  let obj = collectiblesItemAssetUrl(2112);
+  const obj2 = { skuId, assetFormat: collectiblesItemAssetUrl(2112).CollectiblesItemAssetFormat.STATIC, assetId: layer.id };
   collectiblesItemAssetUrl = obj.getCollectiblesItemAssetUrl(obj2);
   const tmp2 = ratio(react.useState(null), 2);
   [tmp3, c1] = tmp2;

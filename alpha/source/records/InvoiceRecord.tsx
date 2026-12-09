@@ -1,11 +1,11 @@
-// Module ID: 2188
-// Function ID: 2189
+// Module ID: 2189
+// Function ID: 2190
 // Name: InvoiceRecord
-// Dependencies: [1409, 1071, 2189, 2]
+// Dependencies: [1409, 1071, 2190, 2]
 
-// Module 2188 (InvoiceRecord)
+// Module 2189 (InvoiceRecord)
 import Constants from "Constants" /* 1071 */;
-import PremiumSubscriptionInvoiceItem from "PremiumSubscriptionInvoiceItem" /* 2189 */;
+import PremiumSubscriptionInvoiceItem from "PremiumSubscriptionInvoiceItem" /* 2190 */;
 import Record from "Record" /* 1409 */;
 import size from "module_2" /* 2 */;
 

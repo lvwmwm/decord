@@ -1,14 +1,14 @@
-// Module ID: 5972
-// Function ID: 5973
+// Module ID: 5986
+// Function ID: 5987
 // Name: PremiumPlanPurchasedStore
-// Dependencies: [5621, 1391, 560, 1265, 5973, 7640, 2]
+// Dependencies: [5635, 1391, 560, 1265, 5987, 7654, 2]
 // Exports: handleMobileWebCheckoutStatus, reset, setInitiatedPurchaseFromNewFlow, setMobileWebRedirectCheckoutStatus, setPaymentSuccess, showOldPaymentFlowSuccess
 
-// Module 5972 (PremiumPlanPurchasedStore)
+// Module 5986 (PremiumPlanPurchasedStore)
 import react_native from "react-native" /* 1265 */;
-import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 5973 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7640 */;
-import ActionSheetStore from "ActionSheetStore" /* 5621 */;
+import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 5987 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7654 */;
+import ActionSheetStore from "ActionSheetStore" /* 5635 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
@@ -114,6 +114,6 @@ export function reset() {
         str = "dismissed";
       }
     }
-    setState({ productId: "", initiatedPurchaseFromNewFlow: false, isPaymentSuccess: false, mobileWebRedirectCheckoutStatus: str, onPaymentSuccess: "isArray", onPaymentDismiss: "JSON" });
+    setState({ productId: "", initiatedPurchaseFromNewFlow: false, isPaymentSuccess: false, mobileWebRedirectCheckoutStatus: str, onPaymentSuccess: "isArray", onPaymentDismiss: "backgroundColor" });
   });
 }

@@ -1,18 +1,18 @@
-// Module ID: 19343
-// Function ID: 19344
+// Module ID: 19395
+// Function ID: 19396
 // Name: ConjurePerfTraceStatsHeader
-// Dependencies: [19, 17, 21, 5189, 575, 7825, 19344, 5711, 2]
+// Dependencies: [19, 17, 21, 5204, 575, 7839, 19396, 5725, 2]
 // Exports: default, usePerfCategoryColors
 
-// Module 19343 (ConjurePerfTraceStatsHeader)
+// Module 19395 (ConjurePerfTraceStatsHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import ConjurePerfTraceCategorySet from "ConjurePerfTraceCategorySet" /* 7825 */;
-import ConjurePerfTraceFormat from "ConjurePerfTraceFormat" /* 19344 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import ConjurePerfTraceCategorySet from "ConjurePerfTraceCategorySet" /* 7839 */;
+import ConjurePerfTraceFormat from "ConjurePerfTraceFormat" /* 19396 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
 
 let id, ms;

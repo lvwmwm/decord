@@ -1,13 +1,13 @@
-// Module ID: 8803
-// Function ID: 8804
+// Module ID: 8819
+// Function ID: 8820
 // Name: useProductPurchaseState
-// Dependencies: [8305, 8804, 2117, 504, 2]
+// Dependencies: [8321, 8820, 2118, 504, 2]
 // Exports: useProductPurchaseState
 
-// Module 8803 (useProductPurchaseState)
-import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
-import compactDefault from "compact" /* 8804 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8305 */;
+// Module 8819 (useProductPurchaseState)
+import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
+import compactDefault from "compact" /* 8820 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8321 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

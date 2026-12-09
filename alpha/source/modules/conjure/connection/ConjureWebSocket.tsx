@@ -1,9 +1,9 @@
-// Module ID: 10768
-// Function ID: 10769
+// Module ID: 10781
+// Function ID: 10782
 // Name: ConjureWebSocket
 // Dependencies: [2]
 
-// Module 10768 (ConjureWebSocket)
+// Module 10781 (ConjureWebSocket)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/connection/ConjureWebSocket.tsx");
@@ -30,7 +30,7 @@ class ConjureWebSocket {
     ({ onEvent: closure_1, onPong: closure_2, onClose: closure_3, onError: closure_4 } = ticket);
     let webSocket;
     self.close();
-    const obj = { ticket, debug: "on_demand", preview_add_bot_prompt: "1", builder: str2 };
+    const obj = { ticket, debug: "on_demand", builder: str2 };
     const str = url.replace(/^https:/i, "wss:");
     const replaced = str.replace(/^http:/i, "ws:");
     const _URLSearchParams = URLSearchParams;
@@ -483,32 +483,6 @@ class ConjureWebSocket {
         const socket = self.socket;
         const _JSON = JSON;
         socket.send(JSON.stringify({ type: "builder_opened" }));
-      }
-    }
-    const error = new Error("WebSocket not open");
-    throw error;
-  }
-  sendPreviewBotAnswer(id, answer, items) {
-    if (items === undefined) {
-      items = [];
-    }
-    const self = this;
-    if (null != this.socket) {
-      const _WebSocket = WebSocket;
-      if (self.socket.readyState === WebSocket.OPEN) {
-        let obj3;
-        const socket = self.socket;
-        const send = socket.send;
-        const _JSON = JSON;
-        const obj = { type: "preview_bot_answer", id, answer };
-        if (items.length > 0) {
-          obj3 = { allowed: items };
-          const obj2 = { allowed: items };
-        } else {
-          obj3 = {};
-        }
-        const merged = Object.assign(obj3);
-        send(stringify(obj));
       }
     }
     const error = new Error("WebSocket not open");

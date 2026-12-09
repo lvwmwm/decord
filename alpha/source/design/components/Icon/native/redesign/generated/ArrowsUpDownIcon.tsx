@@ -1,14 +1,14 @@
-// Module ID: 13052
-// Function ID: 13053
+// Module ID: 13077
+// Function ID: 13078
 // Name: ArrowsUpDownIcon
-// Dependencies: [19, 21, 575, 5906, 13053, 2]
+// Dependencies: [19, 21, 575, 5920, 13078, 2]
 // Exports: ArrowsUpDownIcon
 
-// Module 13052 (ArrowsUpDownIcon)
+// Module 13077 (ArrowsUpDownIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5906 */;
-import AssetRegistry from "AssetRegistry" /* 13053 */;
+import BaseIconImage2 from "BaseIconImage" /* 5920 */;
+import AssetRegistry from "AssetRegistry" /* 13078 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

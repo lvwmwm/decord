@@ -1,14 +1,14 @@
-// Module ID: 7614
-// Function ID: 7615
+// Module ID: 7628
+// Function ID: 7629
 // Name: ApplicationActionCreators
-// Dependencies: [5, 7615, 2147, 2170, 1071, 572, 1287, 504, 2]
+// Dependencies: [5, 7629, 2148, 2171, 1071, 572, 1287, 504, 2]
 // Exports: useApplication, useApplicationWithLoggedOutContext
 
-// Module 7614 (ApplicationActionCreators)
+// Module 7628 (ApplicationActionCreators)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 7615 */;
-import ApplicationRecord from "ApplicationRecord" /* 2147 */;
-import ApplicationStore from "ApplicationStore" /* 2170 */;
+import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 7629 */;
+import ApplicationRecord from "ApplicationRecord" /* 2148 */;
+import ApplicationStore from "ApplicationStore" /* 2171 */;
 import Constants from "Constants" /* 1071 */;
 import get_initialized_mod from "get initialized" /* 504 */;
 import Dispatcher_mod from "Dispatcher" /* 572 */;
@@ -20,7 +20,7 @@ let _require, c0, c1, c4, c5, c9, closure_3, constants;
 let QueryIds;
 let metroImportAll;
 let metroImportDefault;
-const f127504 = async function(arg0, value) {
+const f127897 = async function(arg0, value) {
   let closure_0;
   let closure_5;
   let obj5;
@@ -339,7 +339,7 @@ let obj = function _fetchApplication() {
               closure_3 = undefined;
               c7 = 1;
               c8 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === c7) {
             if (arg0 === 1) {
@@ -836,7 +836,7 @@ class OpportunisticApplicationQueue {
     obj.isDispatchingOwnFetch = false;
     obj.sessionGeneration = 0;
     new Set();
-    obj.sendBatch = _asyncToGenerator(f127504);
+    obj.sendBatch = _asyncToGenerator(f127897);
     return obj;
   }
   isNotFound(application_id) {
@@ -1048,7 +1048,7 @@ const set1 = new Set();
 obj3.otherFetchIds = set1;
 obj3.isDispatchingOwnFetch = false;
 obj3.sessionGeneration = 0;
-obj3.sendBatch = _asyncToGenerator(f127504);
+obj3.sendBatch = _asyncToGenerator(f127897);
 let Dispatcher = Dispatcher_mod;
 const subscription = Dispatcher.subscribe("APPLICATION_FETCH", (applicationId) => {
   const items = [applicationId.applicationId];

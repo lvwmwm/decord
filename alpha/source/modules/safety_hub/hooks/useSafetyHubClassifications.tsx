@@ -1,23 +1,23 @@
-// Module ID: 12463
-// Function ID: 12464
+// Module ID: 12499
+// Function ID: 12500
 // Name: useSafetyHubClassifications
-// Dependencies: [19, 8011, 7985, 504, 11, 7984, 7986, 12464, 2]
+// Dependencies: [19, 8025, 7999, 504, 11, 7998, 8000, 12500, 2]
 // Exports: useActiveSafetyHubClassifications, useExpiredSafetyHubClassifications, useSafetyHubAppealSignal, useSafetyHubClassification, useSafetyHubClassifications
 
-// Module 12463 (useSafetyHubClassifications)
+// Module 12499 (useSafetyHubClassifications)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initialized from "get initialized" /* 504 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 7985 */;
-import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12464 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 7999 */;
+import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12500 */;
 import react from "react" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 8011 */;
+import SafetyHubStore from "SafetyHubStore" /* 8025 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-const f103521 = () => classifications.getClassifications();
-const f103522 = (id, id2) => {
+const f103838 = () => classifications.getClassifications();
+const f103839 = (id, id2) => {
   const obj = SnowflakeUtilsDefault;
   const extractTimestampResult = obj.extractTimestamp(id2.id);
   const obj2 = SnowflakeUtilsDefault;
@@ -29,8 +29,8 @@ const result = size.fileFinishedImporting("modules/safety_hub/hooks/useSafetyHub
 export function useSafetyHubClassifications() {
   const items = [SafetyHubStore];
   const obj = get_initialized;
-  const stateFromStoresArray = obj.useStateFromStoresArray(items, f103521);
-  return stateFromStoresArray.sort(f103522);
+  const stateFromStoresArray = obj.useStateFromStoresArray(items, f103838);
+  return stateFromStoresArray.sort(f103839);
 }
 export function useSafetyHubClassification(stateFromStores) {
   let USER;
@@ -71,7 +71,7 @@ export function useSafetyHubClassification(stateFromStores) {
         member_type = guild_metadata.member_type;
       }
     }
-    if (member_type === tmp(7986).MemberType.OWNER) {
+    if (member_type === tmp(8000).MemberType.OWNER) {
       GUILD_MEMBER = ViolationType.GUILD_OWNER;
     } else {
       GUILD_MEMBER = ViolationType.GUILD_MEMBER;
@@ -107,8 +107,8 @@ export function useSafetyHubClassification(stateFromStores) {
 export function useActiveSafetyHubClassifications() {
   const items = [SafetyHubStore];
   const obj = get_initialized;
-  const stateFromStoresArray = obj.useStateFromStoresArray(items, f103521);
-  const sorted = stateFromStoresArray.sort(f103522);
+  const stateFromStoresArray = obj.useStateFromStoresArray(items, f103838);
+  const sorted = stateFromStoresArray.sort(f103839);
   let date = new Date();
   return sorted.filter((max_expiration_time) => {
     date = new Date(max_expiration_time.max_expiration_time);
@@ -119,8 +119,8 @@ export function useExpiredSafetyHubClassifications() {
   let classifications;
   let obj = get_initialized;
   const items = [SafetyHubStore];
-  const stateFromStoresArray = obj.useStateFromStoresArray(items, f103521);
-  const sorted = stateFromStoresArray.sort(f103522);
+  const stateFromStoresArray = obj.useStateFromStoresArray(items, f103838);
+  const sorted = stateFromStoresArray.sort(f103839);
   let date = new Date();
   return sorted.filter((max_expiration_time) => {
     date = new Date(max_expiration_time.max_expiration_time);

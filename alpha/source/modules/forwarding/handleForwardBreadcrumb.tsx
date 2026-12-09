@@ -1,14 +1,14 @@
-// Module ID: 12525
-// Function ID: 12526
+// Module ID: 12551
+// Function ID: 12552
 // Name: handleForwardBreadcrumb
-// Dependencies: [5, 5038, 5060, 1071, 8943, 6583, 6587, 1258, 7680, 2]
+// Dependencies: [5, 5053, 5075, 1071, 8959, 6597, 6601, 1258, 7694, 2]
 // Exports: default
 
-// Module 12525 (handleForwardBreadcrumb)
-import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 8943 */;
+// Module 12551 (handleForwardBreadcrumb)
+import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 8959 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import GuildStore from "GuildStore" /* 5060 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import GuildStore from "GuildStore" /* 5075 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,26 +1,22 @@
 // Module ID: 7336
 // Function ID: 7337
-// Dependencies: []
-// Exports: getInvertedMultiplier
+// Dependencies: [19, 21, 7337, 6984]
+// Exports: PanGestureHandler
 
 // Module 7336
+import Fragment from "Fragment" /* 21 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6984 */;
+import react2 from "react" /* 7337 */;
+import react from "react" /* 19 */;
 
-export function getInvertedMultiplier(gestureDirection, arg1) {
-  if ("vertical" === gestureDirection) {
-    return 1;
-  } else if ("vertical-inverted" === gestureDirection) {
-    return -1;
-  } else if ("horizontal" === gestureDirection) {
-    let num2 = 1;
-    if (arg1) {
-      num2 = -1;
-    }
-    return num2;
-  } else if ("horizontal-inverted" === gestureDirection) {
-    let num = -1;
-    if (arg1) {
-      num = 1;
-    }
-    return num;
-  }
+const jsx = Fragment.jsx;
+
+export function PanGestureHandler(arg0) {
+  const ref = react.useRef(null);
+  const Provider = react2.GestureHandlerRefContext.Provider;
+  LegacyBaseButton.PanGestureHandler;
+  const merged = Object.assign(arg0);
+  return <Provider value={ref}>{null}</Provider>;
 }
+export const GestureHandlerRootView = LegacyBaseButton.GestureHandlerRootView;
+export const GestureState = LegacyBaseButton.State;

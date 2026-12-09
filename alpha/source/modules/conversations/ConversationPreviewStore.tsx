@@ -1,493 +1,66 @@
-// Module ID: 8380
-// Function ID: 8381
+// Module ID: 20225
+// Function ID: 20226
 // Name: ConversationPreviewStore
-// Dependencies: [32, 502, 5038, 5131, 1389, 5756, 1458, 8379, 8378, 6119, 504, 572, 2]
+// Dependencies: [11838, 8393, 5770, 1457, 572, 2]
 
-// Module 8380 (ConversationPreviewStore)
-import get_initializedDefault from "get initialized" /* 504 */;
+// Module 20225 (ConversationPreviewStore)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LRUCacheDefault from "LRUCache" /* 1458 */;
-import ConversationConstants from "ConversationConstants" /* 5756 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6119 */;
-import ConversationMessageCacheUtils from "ConversationMessageCacheUtils" /* 8378 */;
-import ConversationsUtils from "ConversationsUtils" /* 8379 */;
-import _slicedToArray from "_slicedToArray" /* 32 */;
-import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import RelationshipStore from "RelationshipStore" /* 5131 */;
-import UserStore from "UserStore" /* 1389 */;
+import LRUCacheDefault from "LRUCache" /* 1457 */;
+import ConversationConstants from "ConversationConstants" /* 5770 */;
+import ConversationConsumerStore from "ConversationConsumerStore" /* 11838 */;
+import ConversationStore from "ConversationStore" /* 8393 */;
 import size from "module_2" /* 2 */;
 
-const require = globalThis.__r;
-let _require, set;
-
-function clearMessageIndex(arg0) {
-  const tmp2 = map[Symbol.iterator]();
-  while (tmp2 !== undefined) {
-    let tmp5 = _slicedToArray(tmp3, 2);
-    let first = tmp5[0];
-    if (tmp5[1] === arg0) {
-      let deleteResult = map.delete(first);
-    }
-    continue;
-  }
-}
-function handleReaction(messageId) {
-  messageId = messageId.messageId;
-  const value = map.get(messageId);
-  let flag = false;
-  if (null != value) {
-    const peekResult = navigation.peek(value);
-    flag = false;
-    if (null != peekResult) {
-      const messageByMessageId = peekResult.messageByMessageId;
-      const value2 = messageByMessageId.get(messageId);
-      flag = false;
-      if (null != value2) {
-        const obj = ConversationMessageCacheUtils;
-        const applyReactionResult = obj.applyReaction(messageId, value2);
-        let flag2 = null != applyReactionResult;
-        const tmp5 = require;
-        if (flag2) {
-          const messageByMessageId2 = peekResult.messageByMessageId;
-          const result = messageByMessageId2.set(messageId, applyReactionResult);
-          const tmp5Result = tmp5(8378);
-          const result1 = tmp5Result.replaceHydratedMessage(peekResult, messageId, applyReactionResult);
-          flag2 = true;
-        }
-        flag = flag2;
-      }
-    }
-  }
-  return flag;
-}
-function handleRelationshipUpdate() {
-  let c0 = false;
-  let item = navigation.forEach((messageByMessageId) => {
-    messageByMessageId = messageByMessageId.messageByMessageId;
-    const item = messageByMessageId.forEach((item, index) => {
-      const obj = ConversationMessageCacheUtils;
-      const result = obj.applyRelationshipFlags(item);
-      if (null != result) {
-        c0 = true;
-        messageByMessageId = messageByMessageId.messageByMessageId;
-        const result1 = messageByMessageId.set(index, result);
-        const tmpResult = ConversationMessageCacheUtils;
-        const result2 = tmpResult.replaceHydratedMessage(messageByMessageId, index, result);
-      }
-    });
-  });
-  return c0;
-}
-function removeMessage(id) {
-  const value = map.get(id);
-  const obj = map;
-  if (null == value) {
-    return false;
-  } else {
-    const peekResult = navigation.peek(value);
-    if (null == peekResult) {
-      return false;
-    } else {
-      const obj2 = ConversationMessageCacheUtils;
-      const result = obj2.removeHydratedMessage(peekResult, id);
-      const messageByMessageId = peekResult.messageByMessageId;
-      const deleteResult = messageByMessageId.delete(id);
-      obj.delete(id);
-      return deleteResult;
-    }
-  }
-}
-function evictWhere(fn) {
+function removeMissingConversations() {
   let flag = false;
   const keys = navigation.keys();
   const iter = keys[Symbol.iterator]();
   const nextResult = iter.next();
   while (iter !== undefined) {
-    let obj = navigation;
     let tmp3 = nextResult;
-    let peekResult = navigation.peek(nextResult);
-    let conversation;
-    if (peekResult != null) {
-      conversation = peekResult.conversation;
+    let obj = ConversationStore;
+    let tmp4 = null == ConversationStore.getConversation(nextResult);
+    if (tmp4) {
+      tmp4 = null == obj.getRecordRequestId(tmp3);
     }
-    let tmp8 = null != conversation;
-    if (tmp8) {
-      tmp8 = fn(tmp7);
-    }
-    if (tmp8) {
-      let delResult = obj.del(tmp3);
+    if (tmp4) {
+      let delResult = navigation.del(tmp3);
       flag = true;
     }
     continue;
   }
   return flag;
 }
-let obj = { max: ConversationConstants.MAX_PREVIEW_CONVERSATIONS, dispose: clearMessageIndex };
-let tmp2 = new LRUCacheDefault(obj);
-const metroImportDefault = tmp2;
-let map = new Map();
-const map1 = new Map();
-const Store = get_initializedDefault.Store;
-class ConversationPreviewStore extends Store {
+let obj = { max: ConversationConstants.MAX_PREVIEW_CONVERSATIONS };
+let tmp3 = new LRUCacheDefault(obj);
+class ConversationPreviewStore extends ConversationConsumerStore {
   initialize() {
-    this.waitFor(AuthenticationStore, ChannelStore, RelationshipStore, UserStore);
+    this.waitFor(ConversationStore);
   }
-  touchConversation(arg0) {
-    return null != navigation.get(arg0);
+  hasConversation(arg0) {
+    return navigation.has(arg0);
   }
-  getConversation(arg0) {
-    const peekResult = navigation.peek(arg0);
-    let conversation;
-    if (peekResult != null) {
-      conversation = peekResult.conversation;
-    }
-    if (conversation == null) {
-      conversation = null;
-    }
-    return conversation;
-  }
-  isFullyHydrated(arg0) {
-    const peekResult = navigation.peek(arg0);
-    let fullyHydrated;
-    if (peekResult != null) {
-      fullyHydrated = peekResult.fullyHydrated;
-    }
-    return true === fullyHydrated;
-  }
-  getHydratedMessages(arg0) {
-    const peekResult = navigation.peek(arg0);
-    let hydratedMessages;
-    if (peekResult != null) {
-      hydratedMessages = peekResult.hydratedMessages;
-    }
-    if (hydratedMessages == null) {
-      hydratedMessages = null;
-    }
-    return hydratedMessages;
-  }
-  getMessage(arg0) {
-    const value = map.get(arg0);
-    let tmp2 = null;
-    if (null != value) {
-      const peekResult = navigation.peek(value);
-      let value2;
-      if (peekResult != null) {
-        const messageByMessageId = peekResult.messageByMessageId;
-        value2 = messageByMessageId.get(arg0);
-      }
-      if (value2 == null) {
-        value2 = null;
-      }
-      tmp2 = value2;
-    }
-    return tmp2;
-  }
-  isConversationFetchPending(arg0, arg1) {
-    const value = map1.get(arg0);
-    let tmp = null != value && 0 !== value.size;
-    if (tmp) {
-      const hasItem = true !== arg1 || value.has("full");
-      tmp = hasItem;
-    }
-    return tmp;
+  getRetainedConversationIds() {
+    return navigation.keys();
   }
 }
 const prototype = ConversationPreviewStore.prototype;
 ConversationPreviewStore.displayName = "ConversationPreviewStore";
-let obj2 = {
-  CONVERSATION_FETCH_SUCCESS: function handleConversationFetchSuccess(rawConversation) {
-    rawConversation = rawConversation.rawConversation;
-    const obj = ConversationsUtils;
-    const mapConversationResult = obj.mapConversation(rawConversation);
-    if (null == mapConversationResult) {
-      return false;
-    } else {
-      const peekResult = navigation.peek(mapConversationResult.id);
-      const tmp2 = navigation;
-      if (null != peekResult) {
-        peekResult.conversation = mapConversationResult;
-      } else {
-        const _Map = Map;
-        const self = this;
-        const self2 = this;
-        const id = mapConversationResult.id;
-        const obj2 = { conversation: mapConversationResult, hydratedMessages: null, fullyHydrated: false, messageByMessageId: map };
-        set = tmp2.set;
-        map = new Map();
-        const result = set(id, obj2);
-      }
-      return true;
-    }
-  },
-  CONVERSATION_MESSAGES_FETCH_START: function handleConversationMessagesFetchStart(conversationId) {
+const obj2 = {
+  CONVERSATION_PREVIEW_OPEN: function handlePreviewOpen(conversationId) {
     conversationId = conversationId.conversationId;
-    let str = "preview";
-    if ("preview" !== conversationId.cacheType) {
+    const obj = navigation;
+    if (true === navigation.get(conversationId)) {
       return false;
     } else {
-      if (tmp) {
-        str = "full";
-      }
-      const value = map1.get(conversationId);
-      const tmp2 = map1;
-      if (null != value) {
-        value.add(str);
-      } else {
-        const _Set = Set;
-        const items = [str];
-        const self = this;
-        const self2 = this;
-        set = tmp2.set;
-        const set1 = new Set(items);
-        const result = set(conversationId, set1);
-      }
+      const result = obj.set(conversationId, true);
     }
   },
-  CONVERSATION_MESSAGES_FETCH_SUCCESS: function handleConversationMessagesFetchSuccess(cacheType) {
-    let _undefined;
-    let conversationId;
-    let fullyHydrated;
-    let tmp;
-    function reindexMessages(conversationId, peekResult) {
-      clearMessageIndex(conversationId);
-      const messageByMessageId = peekResult.messageByMessageId;
-      const keys = messageByMessageId.keys();
-      for (const item10011 of keys) {
-        let result = map.set(item10011, conversationId);
-        continue;
-      }
-    }
-    ({ conversationId, fullyHydrated } = cacheType);
-    _require = undefined;
-    let str = "preview";
-    if ("preview" !== cacheType.cacheType) {
-      return false;
-    } else {
-      if (fullyHydrated) {
-        str = "full";
-      }
-      const value = map1.get(conversationId);
-      let tmp3 = null;
-      const obj = map1;
-      if (null != value) {
-        value.delete(str);
-        if (0 === value.size) {
-          obj.delete(conversationId);
-        }
-      }
-      const peekResult = navigation.peek(conversationId);
-      _require = peekResult;
-      if (null != peekResult) {
-        const obj2 = {
-          meta: peekResult,
-          messages: tmp,
-          fullyHydrated,
-          messageReferences: tmp2,
-          upsertMessage(id) {
-                const messageByMessageId = _undefined.messageByMessageId;
-                return messageByMessageId.set(id.id, id);
-              },
-          upsertReference(id) {
-                const messageByMessageId = _undefined.messageByMessageId;
-                const tmp = _undefined;
-                if (!messageByMessageId.has(id.id)) {
-                  const messageByMessageId2 = tmp.messageByMessageId;
-                  const result = messageByMessageId2.set(id.id, id);
-                }
-              }
-        };
-        const obj3 = require("ConversationMessageCacheUtils");
-        if (obj3.applyHydratedMessages(obj2)) {
-          reindexMessages(conversationId, peekResult);
-        }
-      }
-      return true;
-    }
-  },
-  CONVERSATION_MESSAGES_FETCH_FAILURE: function handleConversationMessagesFetchFailure(conversationId) {
-    conversationId = conversationId.conversationId;
-    let str = "preview";
-    if ("preview" !== conversationId.cacheType) {
-      return false;
-    } else {
-      if (tmp) {
-        str = "full";
-      }
-      const value = map1.get(conversationId);
-      const obj = map1;
-      if (null != value) {
-        value.delete(str);
-        if (0 === value.size) {
-          obj.delete(conversationId);
-        }
-      }
-    }
-  },
-  CHANNEL_DELETE: function handleChannelDelete(channel) {
-    channel = channel.channel;
-    return evictWhere((channelId) => channelId.channelId === channel.id);
-  },
-  GUILD_DELETE: function handleGuildDelete(guild) {
-    guild = guild.guild;
-    const tmp = (!("unavailable" in guild) || true !== guild.unavailable) && evictWhere((guildId) => guildId.guildId === guild.id);
-    return tmp;
-  },
-  MESSAGE_UPDATE: function handleMessageUpdate(message) {
-    message = message.message;
-    const id = message.id;
-    let tmp = null != id;
-    if (tmp) {
-      const value = map.get(id);
-      let flag = false;
-      if (null != value) {
-        const peekResult = navigation.peek(value);
-        flag = false;
-        if (null != peekResult) {
-          const messageByMessageId = peekResult.messageByMessageId;
-          const value2 = messageByMessageId.get(id);
-          flag = false;
-          if (null != value2) {
-            const obj = MessageRecordUtils;
-            const updateMessageRecordResult = obj.updateMessageRecord(value2, message);
-            let flag2 = null != updateMessageRecordResult;
-            const tmp7 = require;
-            if (flag2) {
-              const messageByMessageId2 = peekResult.messageByMessageId;
-              const result = messageByMessageId2.set(id, updateMessageRecordResult);
-              const tmp7Result = tmp7(8378);
-              const result1 = tmp7Result.replaceHydratedMessage(peekResult, id, updateMessageRecordResult);
-              flag2 = true;
-            }
-            flag = flag2;
-          }
-        }
-      }
-      tmp = flag;
-    }
-    return tmp;
-  },
-  MESSAGE_REACTION_ADD: handleReaction,
-  MESSAGE_REACTION_REMOVE: handleReaction,
-  MESSAGE_REACTION_ADD_MANY: function handleReactionBatch(messageId) {
-    messageId = messageId.messageId;
-    const reactions = messageId.reactions;
-    const value = map.get(messageId);
-    let flag = false;
-    if (null != value) {
-      const peekResult = navigation.peek(value);
-      flag = false;
-      if (null != peekResult) {
-        const messageByMessageId = peekResult.messageByMessageId;
-        const value2 = messageByMessageId.get(messageId);
-        flag = false;
-        if (null != value2) {
-          const addReactionBatchResult = value2.addReactionBatch(reactions, AuthenticationStore.getId());
-          let flag2 = null != addReactionBatchResult;
-          if (flag2) {
-            const messageByMessageId2 = peekResult.messageByMessageId;
-            const result = messageByMessageId2.set(messageId, addReactionBatchResult);
-            const obj2 = ConversationMessageCacheUtils;
-            const result1 = obj2.replaceHydratedMessage(peekResult, messageId, addReactionBatchResult);
-            flag2 = true;
-          }
-          flag = flag2;
-        }
-      }
-    }
-    return flag;
-  },
-  MESSAGE_REACTION_REMOVE_ALL: function handleRemoveAllReactions(messageId) {
-    messageId = messageId.messageId;
-    const value = map.get(messageId);
-    let flag = false;
-    if (null != value) {
-      const peekResult = navigation.peek(value);
-      flag = false;
-      if (null != peekResult) {
-        const messageByMessageId = peekResult.messageByMessageId;
-        const value2 = messageByMessageId.get(messageId);
-        flag = false;
-        if (null != value2) {
-          const result = value2.set("reactions", []);
-          let flag2 = null != result;
-          if (flag2) {
-            const messageByMessageId2 = peekResult.messageByMessageId;
-            const result1 = messageByMessageId2.set(messageId, result);
-            const obj2 = ConversationMessageCacheUtils;
-            const result2 = obj2.replaceHydratedMessage(peekResult, messageId, result);
-            flag2 = true;
-          }
-          flag = flag2;
-        }
-      }
-    }
-    return flag;
-  },
-  MESSAGE_REACTION_REMOVE_EMOJI: function handleRemoveEmojiReactions(messageId) {
-    messageId = messageId.messageId;
-    const emoji = messageId.emoji;
-    const value = map.get(messageId);
-    let flag = false;
-    if (null != value) {
-      const peekResult = navigation.peek(value);
-      flag = false;
-      if (null != peekResult) {
-        const messageByMessageId = peekResult.messageByMessageId;
-        const value2 = messageByMessageId.get(messageId);
-        flag = false;
-        if (null != value2) {
-          const result = value2.removeReactionsForEmoji(emoji);
-          let flag2 = null != result;
-          if (flag2) {
-            const messageByMessageId2 = peekResult.messageByMessageId;
-            const result1 = messageByMessageId2.set(messageId, result);
-            const obj2 = ConversationMessageCacheUtils;
-            const result2 = obj2.replaceHydratedMessage(peekResult, messageId, result);
-            flag2 = true;
-          }
-          flag = flag2;
-        }
-      }
-    }
-    return flag;
-  },
-  MESSAGE_DELETE: function handleMessageDelete(id) {
-    id = id.id;
-    const value = map.get(id);
-    let flag = false;
-    const obj = map;
-    if (null != value) {
-      const peekResult = navigation.peek(value);
-      flag = false;
-      if (null != peekResult) {
-        const obj2 = ConversationMessageCacheUtils;
-        const result = obj2.removeHydratedMessage(peekResult, id);
-        const messageByMessageId = peekResult.messageByMessageId;
-        flag = messageByMessageId.delete(id);
-        obj.delete(id);
-      }
-    }
-    return flag;
-  },
-  MESSAGE_DELETE_BULK: function handleMessageDeleteBulk(arg0) {
-    let flag = false;
-    const tmp = arg0.ids[Symbol.iterator]();
-    while (tmp !== undefined) {
-      if (removeMessage(tmp2)) {
-        flag = true;
-      }
-      continue;
-    }
-    return flag;
-  },
-  RELATIONSHIP_ADD: handleRelationshipUpdate,
-  RELATIONSHIP_UPDATE: handleRelationshipUpdate,
-  RELATIONSHIP_REMOVE: handleRelationshipUpdate,
+  CONVERSATION_FETCH_FAILURE: removeMissingConversations,
+  CHANNEL_DELETE: removeMissingConversations,
+  GUILD_DELETE: removeMissingConversations,
   LOGOUT: function handleLogout() {
     navigation.reset();
-    map.clear();
-    map1.clear();
   }
 };
 const conversationPreviewStore = new ConversationPreviewStore(DispatcherDefault, obj2);

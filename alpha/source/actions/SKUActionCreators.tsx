@@ -1,20 +1,20 @@
-// Module ID: 10245
-// Function ID: 10246
+// Module ID: 10258
+// Function ID: 10259
 // Name: SKUActionCreators
-// Dependencies: [5, 8671, 6577, 1071, 572, 5941, 1287, 5009, 9492, 8335, 5864, 5866, 5000, 5942, 5961, 1257, 2]
+// Dependencies: [5, 8687, 6591, 1071, 572, 5955, 1287, 5024, 9508, 8351, 5878, 5880, 5016, 5956, 5975, 1257, 2]
 // Exports: clearPurchaseError, fetchPublicSKU, fetchPublishedSKU, fetchSKU, fetchTestSKUsForApplication, grantChannelBranchEntitlement, orderSKU, previewPurchaseSku, purchaseSKU, resendPaymentVerificationEmail, showPurchaseConfirmationStep, updateSKUPaymentIsGift
 
-// Module 10245 (SKUActionCreators)
+// Module 10258 (SKUActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import BillingUtils from "BillingUtils" /* 5000 */;
-import StoreUtils from "StoreUtils" /* 5941 */;
-import PurchaseTokenUtils from "PurchaseTokenUtils" /* 5961 */;
-import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8335 */;
-import TestModeUtils from "TestModeUtils" /* 9492 */;
+import BillingUtils from "BillingUtils" /* 5016 */;
+import StoreUtils from "StoreUtils" /* 5955 */;
+import PurchaseTokenUtils from "PurchaseTokenUtils" /* 5975 */;
+import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8351 */;
+import TestModeUtils from "TestModeUtils" /* 9508 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import StorefrontPromotionOverrideStore from "StorefrontPromotionOverrideStore" /* 8671 */;
-import SKUStore from "SKUStore" /* 6577 */;
+import StorefrontPromotionOverrideStore from "StorefrontPromotionOverrideStore" /* 8687 */;
+import SKUStore from "SKUStore" /* 6591 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -324,97 +324,40 @@ obj = function _fetchPublishedSKU() {
   return obj(...arguments);
 };
 obj = function _fetchTestSKUsForApplication() {
-  obj = _asyncToGenerator(async function(arg0, value) {
+  obj = _asyncToGenerator(async function(arg0) {
+    let c4;
+    let c5;
+    let closure_2;
+    let closure_3;
     let obj6;
     let closure_0 = arg0;
-    let closure_1 = value;
-    if (c5 === 2) {
-      c5 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp3 === 3) {
-      if (arg0 === 1) {
-        throw value;
-      } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
-      } else {
-        return { value: "JSON", done: null };
-      }
-    } else {
-      try {
-        let flag;
-        let body;
-        c5 = 2;
-        if (0 === c4) {
-          if (arg0 === 1) {
-            c5 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c5 = 3;
-            const obj3 = { value, done: true };
-            return obj3;
-          } else {
-            let closure_3 = tmp4;
-            let closure_2 = tmp;
-            flag = closure_1;
-            if (closure_1 === undefined) {
-              flag = true;
-            }
-            body = undefined;
-            c4 = 1;
-            c5 = 1;
-            return { value: "formatToPlainString", done: true };
-          }
-        } else if (1 === c4) {
-          if (arg0 === 1) {
-            c5 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c5 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
-          } else {
-            const obj11 = closure_131_0(closure_131_2[8]);
-            if (!obj11.isTestModeForApplication(closure_0)) {
-              const tmp12 = flag;
-              if (tmp12) {
-                const _Error = Error;
-                const self = this;
-                const self2 = this;
-                const error = new Error("this should only be used in test mode");
-                throw error;
-              }
-            }
-            const obj5 = { url: closure_131_7.APPLICATION_SKUS(closure_0), rejectWithError: obj6.rejectWithMigratedError() };
-            const httpGetWithCountryCodeQuery = closure_131_0(closure_131_2[5]).httpGetWithCountryCodeQuery;
-            const tmp20 = closure_131_0(closure_131_2[5]);
-            obj6 = closure_131_0(closure_131_2[6]);
-            c4 = 2;
-            c5 = 1;
-            const obj7 = { value: httpGetWithCountryCodeQuery(obj5), done: false };
-            return obj7;
-          }
-        } else if (arg0 === 1) {
-          c5 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c5 = 3;
-          const obj8 = { value, done: true };
-          return obj8;
-        } else {
-          body = value.body;
-          const obj9 = { type: "SKUS_FETCH_SUCCESS", skus: body };
-          obj = closure_131_1(closure_131_2[4]);
-          obj.dispatch(obj9);
-          c5 = 3;
-          const obj10 = { value: body, done: true };
-          return obj10;
-        }
-      } catch (tmp26) {
-        c5 = 3;
-        throw tmp26;
+    let closure_1 = arg1;
+    let flag = closure_1;
+    if (closure_1 === undefined) {
+      flag = true;
+    }
+    await "formatToPlainString";
+    const obj11 = closure_131_0(closure_131_2[8]);
+    if (!obj11.isTestModeForApplication(closure_0)) {
+      const tmp12 = flag;
+      if (tmp12) {
+        const _Error = Error;
+        const self = this;
+        const self2 = this;
+        const error = new Error("this should only be used in test mode");
+        throw error;
       }
     }
+    const obj5 = { url: closure_131_7.APPLICATION_SKUS(closure_0), rejectWithError: obj6.rejectWithMigratedError() };
+    const httpGetWithCountryCodeQuery = closure_131_0(closure_131_2[5]).httpGetWithCountryCodeQuery;
+    const tmp20 = closure_131_0(closure_131_2[5]);
+    obj6 = closure_131_0(closure_131_2[6]);
+    await httpGetWithCountryCodeQuery(obj5);
+    const body = arg1.body;
+    const obj9 = { type: "SKUS_FETCH_SUCCESS", skus: body };
+    obj = closure_131_1(closure_131_2[4]);
+    obj.dispatch(obj9);
+    return body;
   });
   return obj(...arguments);
 };
@@ -474,7 +417,7 @@ obj = function _previewPurchaseSku() {
             billingError = undefined;
             apply_wallet_balance = 1;
             previous_total = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === apply_wallet_balance) {
           if (arg0 === 1) {

@@ -1,16 +1,16 @@
-// Module ID: 20194
-// Function ID: 20195
+// Module ID: 20252
+// Function ID: 20253
 // Name: feedback/FeedbackManager
-// Dependencies: [7671, 20195, 11955, 20196, 5013, 510, 12, 7566, 2]
+// Dependencies: [7685, 20253, 11990, 20254, 5028, 510, 12, 7580, 2]
 
-// Module 20194 (feedback/FeedbackManager)
+// Module 20252 (feedback/FeedbackManager)
 import _mod12 from "module_12" /* 12 */;
-import UserSettings from "UserSettings" /* 5013 */;
-import FeedbackConfig from "FeedbackConfig" /* 20196 */;
-import HotspotStore from "hotspot/HotspotStore" /* 7671 */;
-import FeedbackOverrideStore from "FeedbackOverrideStore" /* 20195 */;
-import Constants from "Constants" /* 11955 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
+import UserSettings from "UserSettings" /* 5028 */;
+import FeedbackConfig from "FeedbackConfig" /* 20254 */;
+import HotspotStore from "hotspot/HotspotStore" /* 7685 */;
+import FeedbackOverrideStore from "FeedbackOverrideStore" /* 20253 */;
+import Constants from "Constants" /* 11990 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
 import size from "module_2" /* 2 */;
 
 let _require, optOutExpiryTime;
@@ -41,7 +41,7 @@ function optOutEligibilityCheck(hotspot) {
     tmp10 = !tmp5;
   }
   if (tmp10) {
-    const InAppFeedbackStates2 = tmp(5013).InAppFeedbackStates;
+    const InAppFeedbackStates2 = tmp(5028).InAppFeedbackStates;
     InAppFeedbackStates2.updateSetting((arg0) => {
       const obj = {};
       const merged = Object.assign(arg0);
@@ -87,7 +87,7 @@ function recencyEligibilityCheck(cooldown, storageKey) {
     isNaNResult = Number.isNaN(tmp7);
   }
   if (!isNaNResult) {
-    const InAppFeedbackStates2 = tmp(5013).InAppFeedbackStates;
+    const InAppFeedbackStates2 = tmp(5028).InAppFeedbackStates;
     InAppFeedbackStates2.updateSetting((arg0) => {
       const obj = {};
       const merged = Object.assign(arg0);

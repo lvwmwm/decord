@@ -1,14 +1,14 @@
 // Module ID: 1408
 // Function ID: 1409
 // Name: UserRecord
-// Dependencies: [1409, 1071, 1391, 1410, 1397, 1411, 1413, 1395, 1414, 1415, 1083, 11, 1416, 1407, 2113, 1402, 2109, 2114, 2]
+// Dependencies: [1409, 1071, 1391, 1410, 1397, 1411, 1413, 1395, 1414, 1415, 1083, 11, 1416, 1407, 2114, 1402, 2110, 2115, 2]
 
 // Module 1408 (UserRecord)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2109 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
+import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2110 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2114 */;
 import Record from "Record" /* 1409 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;

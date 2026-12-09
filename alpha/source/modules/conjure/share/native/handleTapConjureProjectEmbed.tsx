@@ -1,16 +1,16 @@
-// Module ID: 12287
-// Function ID: 12288
+// Module ID: 12323
+// Function ID: 12324
 // Name: handleTapConjureProjectEmbed
-// Dependencies: [5, 5373, 11818, 11824, 9662, 12288, 12291, 2124, 2]
+// Dependencies: [5, 5387, 11852, 11858, 9678, 12324, 12327, 2125, 2]
 // Exports: default
 
-// Module 12287 (handleTapConjureProjectEmbed)
-import ConjureProjectStore2 from "ConjureProjectStore" /* 5373 */;
-import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9662 */;
-import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 11824 */;
-import openConjureMakeYourOwnDefault from "openConjureMakeYourOwn" /* 12288 */;
+// Module 12323 (handleTapConjureProjectEmbed)
+import ConjureProjectStore2 from "ConjureProjectStore" /* 5387 */;
+import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9678 */;
+import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 11858 */;
+import openConjureMakeYourOwnDefault from "openConjureMakeYourOwn" /* 12324 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 11818 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 11852 */;
 import size from "module_2" /* 2 */;
 
 let c6, c7, project, status;

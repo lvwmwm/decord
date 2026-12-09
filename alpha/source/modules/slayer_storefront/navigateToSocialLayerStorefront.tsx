@@ -1,16 +1,16 @@
-// Module ID: 10361
-// Function ID: 10362
+// Module ID: 10374
+// Function ID: 10375
 // Name: navigateToSocialLayerStorefront
-// Dependencies: [5, 5060, 7699, 1071, 10362, 7697, 1099, 8943, 7928, 2]
+// Dependencies: [5, 5075, 7713, 1071, 10375, 7711, 1099, 8959, 7942, 2]
 // Exports: default, eagerNavigateToSocialLayerStorefront, eagerNavigateToSocialLayerStorefrontForApplication
 
-// Module 10361 (navigateToSocialLayerStorefront)
+// Module 10374 (navigateToSocialLayerStorefront)
 import router_utils from "router_utils" /* 1099 */;
-import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7697 */;
-import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 10362 */;
+import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7711 */;
+import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 10375 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7699 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7713 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -65,7 +65,7 @@ let obj = function _navigateToSocialLayerStorefrontWithGuildPreview() {
             joinedAt = undefined;
             c3 = 1;
             c4 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else {
           if (1 === c3) {

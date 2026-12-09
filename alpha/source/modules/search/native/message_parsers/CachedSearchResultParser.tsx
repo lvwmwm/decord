@@ -1,10 +1,10 @@
-// Module ID: 19468
-// Function ID: 19469
+// Module ID: 19520
+// Function ID: 19521
 // Name: CachedSearchResultParser
 // Dependencies: [2]
 // Exports: CachedSearchResultParser
 
-// Module 19468 (CachedSearchResultParser)
+// Module 19520 (CachedSearchResultParser)
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/search/native/message_parsers/CachedSearchResultParser.tsx");

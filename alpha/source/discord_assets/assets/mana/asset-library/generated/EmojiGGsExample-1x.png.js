@@ -1,8 +1,8 @@
-// Module ID: 12898
-// Function ID: 12899
+// Module ID: 12923
+// Function ID: 12924
 // Dependencies: [2]
 
-// Module 12898
+// Module 12923
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/EmojiGGsExample-1x.png.js");

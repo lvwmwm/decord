@@ -1,10 +1,10 @@
-// Module ID: 14258
-// Function ID: 14259
+// Module ID: 14282
+// Function ID: 14283
 // Name: getRemoteIconURL
 // Dependencies: [2]
 // Exports: default
 
-// Module 14258 (getRemoteIconURL)
+// Module 14282 (getRemoteIconURL)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/rpc/helpers/getRemoteIconURL.tsx");

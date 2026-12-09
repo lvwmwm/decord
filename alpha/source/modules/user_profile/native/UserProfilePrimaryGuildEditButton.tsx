@@ -1,19 +1,19 @@
-// Module ID: 16495
-// Function ID: 16496
+// Module ID: 16536
+// Function ID: 16537
 // Name: UserProfilePrimaryGuildEditButton
-// Dependencies: [19, 17, 5060, 8382, 21, 5189, 575, 504, 16496, 14562, 8653, 8652, 5620, 16497, 2124, 1113, 16498, 9314, 5711, 1381, 16499, 6654, 2]
+// Dependencies: [19, 17, 5075, 8397, 21, 5204, 575, 504, 16537, 14587, 8669, 8668, 5634, 16538, 2125, 1113, 16539, 9330, 5725, 1381, 16540, 6668, 2]
 // Exports: default
 
-// Module 16495 (UserProfilePrimaryGuildEditButton)
+// Module 16536 (UserProfilePrimaryGuildEditButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
-import GuildTagConstants from "GuildTagConstants" /* 8382 */;
+import asyncRequire from "asyncRequire" /* 2125 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import GuildTagConstants from "GuildTagConstants" /* 8397 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5060 */;
+import GuildStore from "GuildStore" /* 5075 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -141,7 +141,7 @@ export default function UserProfilePrimaryGuildEditButton(tagStyle) {
     function handleOpenSelectPrimaryGuild() {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { availableGuilds: userAvailableGuildsWithTags, selectedGuildId: pendingPrimaryGuildId, onSelectGuild: handleSelectPrimaryGuild, isUserProfileEditingRefresh };
-      obj.openLazy(asyncRequire(16497, dependencyMap.paths), "UserPrimaryGuildListBottomSheet", obj2);
+      obj.openLazy(asyncRequire(16538, dependencyMap.paths), "UserPrimaryGuildListBottomSheet", obj2);
     }
     if (isUserProfileEditingRefresh) {
       let str3;

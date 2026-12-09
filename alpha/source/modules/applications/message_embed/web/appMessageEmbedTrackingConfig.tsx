@@ -1,11 +1,11 @@
-// Module ID: 15193
-// Function ID: 15194
+// Module ID: 15218
+// Function ID: 15219
 // Name: appMessageEmbedTrackingConfig
-// Dependencies: [502, 11501, 2]
+// Dependencies: [502, 11521, 2]
 // Exports: trackingConfigWithDefaults
 
-// Module 15193 (appMessageEmbedTrackingConfig)
-import MessageEmbedConstants from "MessageEmbedConstants" /* 11501 */;
+// Module 15218 (appMessageEmbedTrackingConfig)
+import MessageEmbedConstants from "MessageEmbedConstants" /* 11521 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 

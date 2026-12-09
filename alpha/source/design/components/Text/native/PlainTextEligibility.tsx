@@ -1,10 +1,10 @@
-// Module ID: 5716
-// Function ID: 5717
+// Module ID: 5730
+// Function ID: 5731
 // Name: PlainTextEligibility
 // Dependencies: [17, 2]
 // Exports: getPlainTextEligibility, isPlainTextEligible
 
-// Module 5716 (PlainTextEligibility)
+// Module 5730 (PlainTextEligibility)
 import react_native from "react-native" /* 17 */;
 import size from "module_2" /* 2 */;
 

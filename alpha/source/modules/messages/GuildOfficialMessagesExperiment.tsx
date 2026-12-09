@@ -1,10 +1,10 @@
-// Module ID: 7720
-// Function ID: 7721
+// Module ID: 7734
+// Function ID: 7735
 // Name: GuildOfficialMessagesExperiment
-// Dependencies: [5607, 2]
+// Dependencies: [5621, 2]
 
-// Module 7720 (GuildOfficialMessagesExperiment)
-import createExperiment from "module_5607" /* 5607 */;
+// Module 7734 (GuildOfficialMessagesExperiment)
+import createExperiment from "module_5621" /* 5621 */;
 import size from "module_2" /* 2 */;
 
 let items;

@@ -1,14 +1,14 @@
-// Module ID: 15009
-// Function ID: 15010
+// Module ID: 15034
+// Function ID: 15035
 // Name: HourglassIcon
-// Dependencies: [19, 21, 575, 5906, 15010, 2]
+// Dependencies: [19, 21, 575, 5920, 15035, 2]
 // Exports: HourglassIcon
 
-// Module 15009 (HourglassIcon)
+// Module 15034 (HourglassIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5906 */;
-import AssetRegistry from "AssetRegistry" /* 15010 */;
+import BaseIconImage2 from "BaseIconImage" /* 5920 */;
+import AssetRegistry from "AssetRegistry" /* 15035 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

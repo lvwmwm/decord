@@ -1,23 +1,23 @@
-// Module ID: 18549
-// Function ID: 18550
+// Module ID: 18574
+// Function ID: 18575
 // Name: HomeDrawerFolderRow
-// Dependencies: [19, 17, 9024, 5060, 6046, 6049, 5395, 1071, 21, 5189, 504, 10826, 5711, 1113, 18550, 15888, 5368, 2]
+// Dependencies: [19, 17, 9040, 5075, 6060, 6063, 5409, 1071, 21, 5204, 504, 10844, 5725, 1113, 18575, 15915, 5382, 2]
 // Exports: default
 
-// Module 18549 (HomeDrawerFolderRow)
+// Module 18574 (HomeDrawerFolderRow)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import BellSlashIcon2 from "BellSlashIcon" /* 10826 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import BellSlashIcon2 from "BellSlashIcon" /* 10844 */;
 import react from "react" /* 19 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9024 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import SortedGuildStore from "SortedGuildStore" /* 6046 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6049 */;
-import VoiceStateStore from "VoiceStateStore" /* 5395 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9040 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import SortedGuildStore from "SortedGuildStore" /* 6060 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6063 */;
+import VoiceStateStore from "VoiceStateStore" /* 5409 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -258,7 +258,7 @@ export default function HomeDrawerFolderExpandedChildren(folderId) {
     }
     return guildFolderById;
   });
-  const MobileHomeDrawerExperiment = folderId(15888).MobileHomeDrawerExperiment;
+  const MobileHomeDrawerExperiment = folderId(15915).MobileHomeDrawerExperiment;
   const enableHome = MobileHomeDrawerExperiment.useConfig({ location: "folder-expanded-children" }).enableHome;
   let tmp3 = null;
   if (null != stateFromStores) {

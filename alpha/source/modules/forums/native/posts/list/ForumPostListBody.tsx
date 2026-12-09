@@ -1,20 +1,20 @@
-// Module ID: 12376
-// Function ID: 12377
+// Module ID: 12412
+// Function ID: 12413
 // Name: ForumPostListBody
-// Dependencies: [19, 17, 8231, 21, 5189, 12377, 12366, 12356, 12365, 12367, 12379, 12360, 2]
+// Dependencies: [19, 17, 8247, 21, 5204, 12413, 12402, 12392, 12401, 12403, 12415, 12396, 2]
 // Exports: default
 
-// Module 12376 (ForumPostListBody)
+// Module 12412 (ForumPostListBody)
 import react_native from "react-native" /* 17 */;
-import ForumConstants from "ForumConstants" /* 8231 */;
-import ForumPostUsername from "ForumPostUsername" /* 12356 */;
-import ForumPostTimestampDefault from "ForumPostTimestamp" /* 12365 */;
-import ForumPostNewTagDefault from "ForumPostNewTag" /* 12366 */;
-import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 12377 */;
-import ForumPostMessageContentDefault from "ForumPostMessageContent" /* 12379 */;
+import ForumConstants from "ForumConstants" /* 8247 */;
+import ForumPostUsername from "ForumPostUsername" /* 12392 */;
+import ForumPostTimestampDefault from "ForumPostTimestamp" /* 12401 */;
+import ForumPostNewTagDefault from "ForumPostNewTag" /* 12402 */;
+import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 12413 */;
+import ForumPostMessageContentDefault from "ForumPostMessageContent" /* 12415 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -62,7 +62,7 @@ export default function ForumPostListBody(arg0) {
   let tmp9Result = !isGameInvitesPost;
   if (tmp9Result) {
     const obj7 = { title: thread.name, lineClamp: 2, ellipsizeMode: "tail", hasUnreads };
-    tmp9Result = tmp9(tmp10(12367), obj7);
+    tmp9Result = tmp9(tmp10(12403), obj7);
   }
   items2[1] = tmp9Result;
   items2[2] = hasOwnProperty(ForumPostMessageContentDefault, { messageContent, message: firstMessage, isMessageDeleted: false, messageLoaded: firstMessageLoaded, hasUnreads, senderModifier });
@@ -77,7 +77,7 @@ export default function ForumPostListBody(arg0) {
     if (null != media) {
       const obj8 = { channel: thread, media, isEmbed, isLocalDeviceMedia, firstMessageId: id, containerStyle: tmp.thumbnailContainer };
       id = undefined;
-      const ForumPostMediaThumbnail = tmp2(12360).ForumPostMediaThumbnail;
+      const ForumPostMediaThumbnail = tmp2(12396).ForumPostMediaThumbnail;
       if (firstMessage != null) {
         id = firstMessage.id;
       }

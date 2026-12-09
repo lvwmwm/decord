@@ -1,25 +1,25 @@
-// Module ID: 19903
-// Function ID: 19904
+// Module ID: 19965
+// Function ID: 19966
 // Name: FramePanelFocusedView
-// Dependencies: [19, 5384, 5385, 5387, 21, 504, 19884, 19900, 9844, 19904, 19382, 19072, 16377, 2]
+// Dependencies: [19, 5398, 5399, 5401, 21, 504, 19946, 19962, 9860, 19966, 19434, 19122, 16404, 2]
 
-// Module 19903 (FramePanelFocusedView)
+// Module 19965 (FramePanelFocusedView)
 import Fragment from "Fragment" /* 21 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5387 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9844 */;
-import FrameRenderTargetDefault from "FrameRenderTarget" /* 19072 */;
-import ConjureFrameUpdateBarDefault from "ConjureFrameUpdateBar" /* 19382 */;
-import ActivityPanelFocusedView from "ActivityPanelFocusedView" /* 19884 */;
-import FramePanelStateContextDefault from "FramePanelStateContext" /* 19900 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5401 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9860 */;
+import FrameRenderTargetDefault from "FrameRenderTarget" /* 19122 */;
+import ConjureFrameUpdateBarDefault from "ConjureFrameUpdateBar" /* 19434 */;
+import ActivityPanelFocusedView from "ActivityPanelFocusedView" /* 19946 */;
+import FramePanelStateContextDefault from "FramePanelStateContext" /* 19962 */;
 import react from "react" /* 19 */;
-import FramesStore from "FramesStore" /* 5384 */;
-import FramesConstants from "FramesConstants" /* 5385 */;
+import FramesStore from "FramesStore" /* 5398 */;
+import FramesConstants from "FramesConstants" /* 5399 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
 let metroRequire;
 let tmp2;
-const FrameStackLevel = tmp2(16377);
+const FrameStackLevel = tmp2(16404);
 ({ asLaunched: hasOwnProperty, FrameLayoutModes: metroRequire } = FramesConstants);
 const ActivityPanelModes = ActivityPanelConstants.ActivityPanelModes;
 const jsx = Fragment.jsx;

@@ -1,47 +1,73 @@
 // Module ID: 5666
 // Function ID: 5667
-// Dependencies: [19, 5646]
-// Exports: useEdgeInsetApplication
+// Dependencies: [19, 17, 5658]
+// Exports: useTabsScreen
 
 // Module 5666
-import get_synchronousScreenUpdatesEnabled from "get synchronousScreenUpdatesEnabled" /* 5646 */;
+import react_native from "react-native" /* 17 */;
+import RNSLog2 from "RNSLog" /* 5658 */;
 import react from "react" /* 19 */;
 
-let context = react.createContext({ topAlreadyApplied: false, leftDisabled: false, rightDisabled: false, bottomDisabled: false });
+const findNodeHandle = react_native.findNodeHandle;
 
-export const EdgeInsetApplicationContext = context;
-export function useEdgeInsetApplication(arg0, flag, flag2, flag3, flag4) {
-  let bottomDisabled;
-  let leftDisabled;
-  let rightDisabled;
-  context = react.useContext(context);
-  const topAlreadyApplied = context.topAlreadyApplied;
-  ({ leftDisabled, rightDisabled, bottomDisabled } = context);
-  const experiment = get_synchronousScreenUpdatesEnabled.featureFlags.experiment;
-  flag = undefined;
-  const obj = react;
-  if (experiment != null) {
-    flag = experiment.androidLegacyTopInsetBehavior;
+export function useTabsScreen(componentNodeRef) {
+  componentNodeRef = componentNodeRef.componentNodeRef;
+  const onDidAppear = componentNodeRef.onDidAppear;
+  const onDidDisappear = componentNodeRef.onDidDisappear;
+  const onWillAppear = componentNodeRef.onWillAppear;
+  const onWillDisappear = componentNodeRef.onWillDisappear;
+  const screenKey = componentNodeRef.screenKey;
+  const ref = onDidDisappear.useRef(-1);
+  const effect = onDidDisappear.useEffect(() => {
+    if (null != componentNodeRef.current) {
+      let num2 = findNodeHandle(tmp.current);
+      const tmp3 = ref;
+      if (num2 == null) {
+        num2 = -1;
+      }
+      tmp3.current = num2;
+    } else {
+      ref.current = -1;
+    }
+  }, []);
+  const items = [onWillAppear];
+  const items1 = [onDidAppear];
+  const callback = onDidDisappear.useCallback((arg0) => {
+    const RNSLog = RNSLog2.RNSLog;
+    RNSLog.log("TabsScreen [" + ref.current + "] onWillAppear received");
+    if (onWillAppear != null) {
+      tmp2(arg0);
+    }
+  }, items);
+  const items2 = [onWillDisappear];
+  const callback1 = onDidDisappear.useCallback((arg0) => {
+    const RNSLog = RNSLog2.RNSLog;
+    RNSLog.log("TabsScreen [" + ref.current + "] onDidAppear received");
+    if (onDidAppear != null) {
+      tmp2(arg0);
+    }
+  }, items1);
+  const items3 = [onDidDisappear];
+  const callback2 = onDidDisappear.useCallback((arg0) => {
+    const RNSLog = RNSLog2.RNSLog;
+    RNSLog.log("TabsScreen [" + ref.current + "] onWillDisappear received");
+    if (onWillDisappear != null) {
+      tmp2(arg0);
+    }
+  }, items2);
+  const callback3 = onDidDisappear.useCallback((arg0) => {
+    const RNSLog = RNSLog2.RNSLog;
+    RNSLog.log("TabsScreen [" + ref.current + "] onDidDisappear received");
+    if (onDidDisappear != null) {
+      tmp2(arg0);
+    }
+  }, items3);
+  let RNSLog = componentNodeRef(onDidAppear[2]).RNSLog;
+  let num = ref.current;
+  const log = RNSLog.log;
+  if (num == null) {
+    num = -1;
   }
-  if (flag == null) {
-    flag = false;
-  }
-  let tmp2 = flag;
-  if (!tmp2) {
-    tmp2 = !topAlreadyApplied && arg0;
-  }
-  let closure_1 = tmp2;
-  const tmp4 = tmp2 && !flag;
-  if (!leftDisabled) {
-    leftDisabled = flag2;
-  }
-  if (!rightDisabled) {
-    rightDisabled = flag3;
-  }
-  if (!bottomDisabled) {
-    bottomDisabled = flag4;
-  }
-  const items = [topAlreadyApplied, tmp2, leftDisabled, rightDisabled, bottomDisabled];
-  const obj2 = { appliesTopInset: tmp4, consumeLeftInset: !leftDisabled, consumeRightInset: !rightDisabled, consumeBottomInset: !bottomDisabled, useLegacyBehavior: flag, nextContextValue: obj.useMemo(() => ({ topAlreadyApplied: topAlreadyApplied || closure_1, leftDisabled, rightDisabled, bottomDisabled }), items) };
-  return obj2;
+  log("TabsScreen [" + num + "] render; screenKey: " + screenKey);
+  return { componentNodeRef, lifecycleCallbacks: { onWillAppear: callback, onDidAppear: callback1, onWillDisappear: callback2, onDidDisappear: callback3 } };
 }

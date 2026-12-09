@@ -1,25 +1,27 @@
-// Module ID: 12240
-// Function ID: 12241
+// Module ID: 12275
+// Function ID: 12276
 // Name: checkGameOrganizationJoinEligibility
-// Dependencies: [5, 5092, 12067, 11497, 11498, 12241, 12242, 2]
+// Dependencies: [5, 11520, 5107, 12102, 11516, 11517, 12276, 12277, 2]
 // Exports: default
 
-// Module 12240 (checkGameOrganizationJoinEligibility)
-import withGameOrganizationJoinFlowPendingDefault from "withGameOrganizationJoinFlowPending" /* 12241 */;
+// Module 12275 (checkGameOrganizationJoinEligibility)
+import withGameOrganizationJoinFlowPendingDefault from "withGameOrganizationJoinFlowPending" /* 12276 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
-import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore" /* 12067 */;
-import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11497 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11498 */;
+import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11520 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
+import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore" /* 12102 */;
+import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11516 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11517 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4, invite;
 
+let c10;
 let c9;
 let metroImportAll;
-let metroImportDefault;
 let obj = function _checkGameOrganizationJoinEligibility() {
   let channelId;
+  let config;
   let constants;
   let constants2;
   obj = _asyncToGenerator(async (arg0, value) => {
@@ -62,7 +64,7 @@ let obj = function _checkGameOrganizationJoinEligibility() {
             }
             if (state === constants2.RESOLVED) {
               if (!obj6.isJoinFlowPending(closure_0)) {
-                if (invite.characterMode !== constants.MULTI) {
+                if (config.getConfig(invite.application.id).characterMode !== constants.MULTI) {
                   c4 = 3;
                   return { value: "eligible", done: true };
                 } else {
@@ -71,7 +73,7 @@ let obj = function _checkGameOrganizationJoinEligibility() {
                   c4 = 1;
                   const obj4 = {
                     value: withGameOrganizationJoinFlowPendingDefault(closure_0, () => {
-                                    const useGameOrganizationCharacterEligibilityFetch = closure_2_0(length[6]).useGameOrganizationCharacterEligibilityFetch;
+                                    const useGameOrganizationCharacterEligibilityFetch = closure_2_0(length[7]).useGameOrganizationCharacterEligibilityFetch;
                                     const items = [closure_0];
                                     return useGameOrganizationCharacterEligibilityFetch.fetchMany(items);
                                   }),
@@ -91,33 +93,33 @@ let obj = function _checkGameOrganizationJoinEligibility() {
           c4 = 3;
           const obj5 = { value, done: true };
           return obj5;
-        } else if (closure_130_4.getChannelId() !== channelId2) {
+        } else if (closure_130_5.getChannelId() !== channelId2) {
           c4 = 3;
           return { value: "noop", done: true };
         } else {
           let str;
-          length = closure_130_5.getCharacters(closure_0);
+          length = closure_130_6.getCharacters(closure_0);
           if (null == length) {
-            str = closure_130_8.ERROR;
+            str = closure_130_9.ERROR;
           } else {
             str = "eligible";
             if (0 === length.length) {
-              str = closure_130_8.NO_CHARACTERS;
+              str = closure_130_9.NO_CHARACTERS;
             }
           }
           c4 = 3;
           obj = { value: str, done: true };
           return obj;
         }
-      } catch (tmp23) {
+      } catch (tmp24) {
         c4 = 3;
-        throw tmp23;
+        throw tmp24;
       }
     }
   });
   return obj(...arguments);
 };
-({ GameOrganizationCharacterMode: metroImportDefault, GameOrganizationCantJoinReasons: metroImportAll, GameOrganizationInviteStates: c9 } = GameOrganizationInviteConstants);
+({ GameOrganizationCharacterMode: metroImportAll, GameOrganizationCantJoinReasons: c9, GameOrganizationInviteStates: c10 } = GameOrganizationInviteConstants);
 const result = size.fileFinishedImporting("modules/game_organization_invites/checkGameOrganizationJoinEligibility.tsx");
 
 export default function checkGameOrganizationJoinEligibility() {

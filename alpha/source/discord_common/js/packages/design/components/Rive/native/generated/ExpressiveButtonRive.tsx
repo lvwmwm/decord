@@ -1,13 +1,13 @@
-// Module ID: 5334
-// Function ID: 5335
+// Module ID: 5348
+// Function ID: 5349
 // Name: ExpressiveButtonRive
-// Dependencies: [109, 19, 21, 5258, 5335, 5311, 2]
+// Dependencies: [109, 19, 21, 5272, 5349, 5325, 2]
 // Exports: ExpressiveButtonRive
 
-// Module 5334 (ExpressiveButtonRive)
+// Module 5348 (ExpressiveButtonRive)
 import Fragment from "Fragment" /* 21 */;
-import BaseRive2 from "BaseRive" /* 5258 */;
-import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5311 */;
+import BaseRive2 from "BaseRive" /* 5272 */;
+import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5325 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

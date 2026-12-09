@@ -1,9 +1,9 @@
-// Module ID: 7780
-// Function ID: 7781
+// Module ID: 7797
+// Function ID: 7798
 // Name: FrameTraceGrantStore
 // Dependencies: [504, 572, 2]
 
-// Module 7780 (FrameTraceGrantStore)
+// Module 7797 (FrameTraceGrantStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

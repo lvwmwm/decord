@@ -1,12 +1,12 @@
-// Module ID: 7268
-// Function ID: 7269
+// Module ID: 7282
+// Function ID: 7283
 // Name: FreeFormErrorLabel
-// Dependencies: [19, 21, 5354, 5196, 5711, 2]
+// Dependencies: [19, 21, 5368, 5211, 5725, 2]
 // Exports: default
 
-// Module 7268 (FreeFormErrorLabel)
+// Module 7282 (FreeFormErrorLabel)
 import Fragment from "Fragment" /* 21 */;
-import shared from "shared" /* 5196 */;
+import shared from "shared" /* 5211 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -17,7 +17,7 @@ export default function Label(children) {
   children = children.children;
   let nodeText;
   const style = children.style;
-  const obj = nodeText(5354);
+  const obj = nodeText(5368);
   nodeText = obj.getNodeText(children);
   const items = [nodeText];
   const effect = react.useEffect(() => {
@@ -27,5 +27,5 @@ export default function Label(children) {
       AccessibilityAnnouncer.announce(nodeText);
     }
   }, items);
-  return jsx(nodeText(5711).Text, { style, variant: "body-xs/medium", color: "text-feedback-critical", children });
+  return jsx(nodeText(5725).Text, { style, variant: "body-xs/medium", color: "text-feedback-critical", children });
 };

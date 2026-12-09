@@ -1,11 +1,11 @@
-// Module ID: 6698
-// Function ID: 6699
+// Module ID: 6712
+// Function ID: 6713
 // Name: MarkupListRule
-// Dependencies: [2073, 38, 2]
+// Dependencies: [2074, 38, 2]
 
-// Module 6698 (MarkupListRule)
+// Module 6712 (MarkupListRule)
 import _modDef38 from "module_38" /* 38 */;
-import _modDef2073 from "module_2073" /* 2073 */;
+import _modDef2074 from "module_2074" /* 2074 */;
 import size from "module_2" /* 2 */;
 
 let _listLevel, closure_4, dependencyMap, importDefault;
@@ -138,7 +138,7 @@ let obj = {
     return obj;
   }
 };
-let merged = Object.assign(_modDef2073.defaultRules.list);
+let merged = Object.assign(_modDef2074.defaultRules.list);
 const result = size.fileFinishedImporting("modules/markup/MarkupListRule.tsx");
 
 export default obj;

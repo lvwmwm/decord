@@ -1,14 +1,14 @@
-// Module ID: 17754
-// Function ID: 17755
+// Module ID: 17776
+// Function ID: 17777
 // Name: PasskeyUpsellActionCreators
-// Dependencies: [5221, 5021, 5022, 5620, 17755, 2124, 2]
+// Dependencies: [5235, 5036, 5037, 5634, 17777, 2125, 2]
 
-// Module 17754 (PasskeyUpsellActionCreators)
-import asyncRequire from "asyncRequire" /* 2124 */;
-import dismissible_content from "dismissible_content" /* 5021 */;
-import DismissibleContentUtils from "DismissibleContentUtils" /* 5022 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5221 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+// Module 17776 (PasskeyUpsellActionCreators)
+import asyncRequire from "asyncRequire" /* 2125 */;
+import dismissible_content from "dismissible_content" /* 5036 */;
+import DismissibleContentUtils from "DismissibleContentUtils" /* 5037 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5235 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
 import size from "module_2" /* 2 */;
 
 const PASSKEY_UPSELL_KEY = "PASSKEY_UPSELL_KEY";
@@ -18,13 +18,13 @@ let obj = {
     if (!obj.UNSAFE_isDismissibleContentDismissed(dismissible_content.DismissibleContent.PASSWORDLESS_UPSELL)) {
       const self = this;
       const tmpResult = DismissibleContentUtils;
-      const markDismissibleContentAsShown = tmpResult.requestMarkDismissibleContentAsShown(tmp(5021).DismissibleContent.PASSWORDLESS_UPSELL);
+      const markDismissibleContentAsShown = tmpResult.requestMarkDismissibleContentAsShown(tmp(5036).DismissibleContent.PASSWORDLESS_UPSELL);
       const result = this.openPasskeyUpsellPromoSheet();
     }
   },
   openPasskeyUpsellPromoSheet() {
     const obj = ActionSheetActionCreatorsDefault;
-    obj.openLazy(asyncRequire(17755, dependencyMap.paths), PASSKEY_UPSELL_KEY);
+    obj.openLazy(asyncRequire(17777, dependencyMap.paths), PASSKEY_UPSELL_KEY);
   },
   closePasskeyUpsellPromoSheet() {
     const obj = ActionSheetActionCreatorsDefault;

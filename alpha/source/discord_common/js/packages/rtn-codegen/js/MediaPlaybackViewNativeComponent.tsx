@@ -1,15 +1,19 @@
-// Module ID: 8890
-// Function ID: 8891
+// Module ID: 8906
+// Function ID: 8907
 // Name: MediaPlaybackViewNativeComponent
-// Dependencies: [106, 65, 114, 2]
+// Dependencies: [17, 106, 65, 114, 2]
 
-// Module 8890 (MediaPlaybackViewNativeComponent)
+// Module 8906 (MediaPlaybackViewNativeComponent)
 import renderElement from "renderElement" /* 114 */;
+import react_native from "react-native" /* 17 */;
 import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;
 
+let codegenNativeCommands;
+let codegenNativeComponent;
 let obj2;
+({ codegenNativeCommands, codegenNativeComponent } = react_native);
 const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "DCDMediaPlaybackView", directEventTypes: { topPlaybackEvent: { registrationName: "onPlaybackEvent" } }, validAttributes: obj2 };
 obj2 = { sourceId: true, sourceUri: true, sourceHeaders: true, resizeMode: true, disableFocus: true, disableTextTracks: true, httpEngine: true, bufferConfig: true, paused: true, muted: true, volume: true, rate: true, repeat: true, controls: true, audioPolicy: true, playInBackground: true, playWhenInactive: true, pictureInPicture: true, preventsDisplaySleepDuringVideoPlayback: true, automaticallyWaitsToMinimizeStalling: true, maxBitRate: true, preferredForwardBufferDuration: true };
 const merged = Object.assign(DynamicallyInjectedByGestureHandler.ConditionallyIgnoredEventHandlers({ onPlaybackEvent: true }));

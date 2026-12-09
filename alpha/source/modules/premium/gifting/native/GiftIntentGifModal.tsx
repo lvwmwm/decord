@@ -1,23 +1,23 @@
-// Module ID: 12308
-// Function ID: 12309
+// Module ID: 12344
+// Function ID: 12345
 // Name: GiftIntentGifModal
-// Dependencies: [32, 5, 19, 17, 5038, 1071, 5194, 21, 5189, 575, 6012, 8582, 1258, 7640, 7299, 504, 7401, 1113, 12309, 11112, 5725, 5758, 6665, 6831, 7315, 2]
+// Dependencies: [32, 5, 19, 17, 5053, 1071, 5209, 21, 5204, 575, 6026, 8597, 1258, 7654, 7313, 504, 7415, 1113, 12345, 11131, 5739, 5772, 6679, 6845, 7329, 2]
 // Exports: default
 
-// Module 12308 (GiftIntentGifModal)
+// Module 12344 (GiftIntentGifModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1113 */;
-import MessageConstants from "MessageConstants" /* 5194 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5758 */;
-import NavigatorHeader from "NavigatorHeader" /* 6831 */;
+import MessageConstants from "MessageConstants" /* 5209 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
+import NavigatorHeader from "NavigatorHeader" /* 6845 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -72,7 +72,7 @@ let obj = function _sendGiftIntentGif() {
               is_custom_message = undefined;
               url = 1;
               c4 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else {
             if (1 === url) {
@@ -264,7 +264,7 @@ const result = size.fileFinishedImporting("modules/premium/gifting/native/GiftIn
 
 export default function GiftIntentGifModal(arg0) {
   let onDismiss;
-  const f103087 = () => {
+  const f103402 = () => {
     let channelId;
     let giftIntentType;
     let intl;
@@ -293,7 +293,7 @@ export default function GiftIntentGifModal(arg0) {
       onDismiss();
     }
   }, items);
-  obj = { initialRouteName: constants.GIFT_INTENT_GIF, screens: require("react")(f103087) };
-  require("react")(f103087);
+  obj = { initialRouteName: constants.GIFT_INTENT_GIF, screens: require("react")(f103402) };
+  require("react")(f103402);
   return closure_10(require("Navigator").Navigator, obj);
 };

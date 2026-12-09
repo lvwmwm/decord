@@ -1,115 +1,117 @@
 // Module ID: 7058
 // Function ID: 7059
-// Dependencies: [19, 6992, 6974, 7059, 7041, 7016, 7001, 6973]
-// Exports: useGesture
+// Dependencies: [19, 7005, 6991]
+// Exports: runCallback, touchEventTypeToCallbackType, useMemoizedGestureCallbacks
 
 // Module 7058
-import handlerIDToTag from "handlerIDToTag" /* 6973 */;
-import selectProperties from "selectProperties" /* 7001 */;
-import NativeProxy2 from "NativeProxy" /* 7016 */;
-import _mod7041 from "module_7041" /* 7041 */;
 import react from "react" /* 19 */;
+import TouchEventType from "TouchEventType" /* 6991 */;
+import CallbackType from "CallbackType" /* 7005 */;
 
-const require = globalThis.__r;
-let _require, c0, dependencyMap;
-
-let c2;
-let c3;
-({ useEffect: c2, useMemo: c3 } = react);
-
-export function useGesture(Fling, clonedAndRemappedConfig) {
-  let config;
-  let jsEventHandler;
-  let type;
-  _require = Fling;
-  dependencyMap = clonedAndRemappedConfig;
-  let tmp = jsEventHandler;
-  const tmp2 = jsEventHandler(() => {
-    const obj = type(config[1]);
-    return obj.getNextHandlerTag();
-  }, []);
-  const handlerTag = tmp2;
-  if (clonedAndRemappedConfig.disableReanimated !== jsEventHandler(() => config.disableReanimated, [])) {
-    const _Error2 = Error;
-    let obj2 = require("tagMessage");
-    const self3 = this;
-    const self4 = this;
-    const error = new Error(obj2.tagMessage("The \"disableReanimated\" property must not be changed after the handler is created."));
-    throw error;
+let tmp2;
+let tmp3;
+let tmp4;
+let tmp5;
+let tmp6;
+let tmp7;
+let tmp8;
+const useMemo = react.useMemo;
+let items = [{ code: "(function getHandler_Pnpm_eventHandlersUtilsTs1(type,callbacks){let[CallbackType]=this.__closure;switch(type){case CallbackType.BEGAN:return callbacks.onBegin;case CallbackType.START:return callbacks.onActivate;case CallbackType.UPDATE:return callbacks.onUpdate;case CallbackType.END:return callbacks.onDeactivate;case CallbackType.FINALIZE:return callbacks.onFinalize;case CallbackType.TOUCHES_DOWN:return callbacks.onTouchesDown;case CallbackType.TOUCHES_MOVE:return callbacks.onTouchesMove;case CallbackType.TOUCHES_UP:return callbacks.onTouchesUp;case CallbackType.TOUCHES_CANCEL:return callbacks.onTouchesCancel;}})" }, CallbackType.CallbackType];
+[tmp2, tmp3] = items;
+function getHandler(arg0, onBegin) {
+  if (_undefined.BEGAN === arg0) {
+    return onBegin.onBegin;
+  } else if (_undefined.START === arg0) {
+    return onBegin.onActivate;
+  } else if (_undefined.UPDATE === arg0) {
+    return onBegin.onUpdate;
+  } else if (_undefined.END === arg0) {
+    return onBegin.onDeactivate;
+  } else if (_undefined.FINALIZE === arg0) {
+    return onBegin.onFinalize;
+  } else if (_undefined.TOUCHES_DOWN === arg0) {
+    return onBegin.onTouchesDown;
+  } else if (_undefined.TOUCHES_MOVE === arg0) {
+    return onBegin.onTouchesMove;
+  } else if (_undefined.TOUCHES_UP === arg0) {
+    return onBegin.onTouchesUp;
   } else {
-    let obj3 = require("module_7059");
-    const gestureCallbacks = obj3.useGestureCallbacks(tmp2, clonedAndRemappedConfig);
-    jsEventHandler = gestureCallbacks.jsEventHandler;
-    const reanimatedEventHandler = gestureCallbacks.reanimatedEventHandler;
-    const animatedEventHandler = gestureCallbacks.animatedEventHandler;
-    const tmp16 = _require;
-    if (clonedAndRemappedConfig.shouldUseReanimatedDetector) {
-      if (!reanimatedEventHandler) {
-        const _Error = Error;
-        const self = this;
-        const self2 = this;
-        const tmp16Result = tmp16(6974);
-        const error1 = new Error(tmp16Result.tagMessage("Failed to create reanimated event handlers."));
-        throw error1;
-      }
-    }
-    const items = [tmp2, , , ];
-    ({ simultaneousWith: arr[1], requireToFail: arr[2], block: arr[3] } = clonedAndRemappedConfig);
-    const tmpResult = tmp(() => {
-      const obj = _mod7041;
-      const obj2 = { simultaneousWith: config.simultaneousWith, requireToFail: config.requireToFail, block: config.block };
-      return obj.prepareRelations(obj2, handlerTag);
-    }, items);
-    const gestureRelations = tmpResult;
-    const items1 = [tmp2, Fling, clonedAndRemappedConfig, jsEventHandler, reanimatedEventHandler, animatedEventHandler, tmpResult];
-    const tmpResult2 = tmp(() => {
-      let obj2;
-      const obj = { handlerTag, type, config, detectorCallbacks: obj2, gestureRelations };
-      obj2 = { jsEventHandler, animatedEventHandler, reanimatedEventHandler };
-      Object.defineProperties(obj, { type: { enumerable: false }, config: { enumerable: false }, detectorCallbacks: { enumerable: false }, gestureRelations: { enumerable: false } });
-      return obj;
-    }, items1);
-    let closure_7 = tmpResult2;
-    const items2 = [Fling, tmp2];
-    handlerTag(() => {
-      let NativeProxy = NativeProxy2.NativeProxy;
-      NativeProxy.createGestureHandler(type, handlerTag, {});
-      let obj = selectProperties;
-      let result = obj.scheduleFlushOperations();
-      return () => {
-        const NativeProxy = type(config[5]).NativeProxy;
-        NativeProxy.dropGestureHandler(handlerTag);
-        const obj = type(config[6]);
-        const result = obj.scheduleFlushOperations();
-      };
-    }, items2);
-    const items3 = [tmp2, clonedAndRemappedConfig, Fling, tmpResult2];
-    handlerTag(() => {
-      let obj = type(config[4]);
-      const result = obj.prepareConfigForNativeSide(c0, config);
-      const NativeProxy = type(config[5]).NativeProxy;
-      const result1 = NativeProxy.setGestureHandlerConfig(closure_2, result);
-      c0 = false;
-      let obj2 = type(config[6]);
-      const result2 = obj2.scheduleOperationToBeFlushed(() => {
-        const tmp = c0;
-        if (!tmp) {
-          const obj = _mod7041;
-          obj.bindSharedValues(config, handlerTag);
-        }
-      });
-      const obj3 = type(config[6]);
-      const result3 = obj3.scheduleFlushOperations();
-      const obj4 = type(config[7]);
-      obj4.registerGesture(closure_2, closure_7);
-      return () => {
-        c0 = true;
-        const obj = _mod7041;
-        obj.unbindSharedValues(config, handlerTag);
-        const obj2 = handlerIDToTag;
-        obj2.unregisterGesture(handlerTag);
-      };
-    }, items3);
-    return tmpResult2;
+    return _undefined.TOUCHES_CANCEL === arg0 ? onBegin.onTouchesCancel : undefined;
   }
 }
+const items1 = [tmp3];
+getHandler.__closure = items1;
+getHandler.__workletHash = 13046541192109;
+getHandler.__initData = tmp2;
+const items2 = [{ code: "(function touchEventTypeToCallbackType_Pnpm_eventHandlersUtilsTs2(eventType){let[TouchEventType,CallbackType]=this.__closure;switch(eventType){case TouchEventType.TOUCHES_DOWN:return CallbackType.TOUCHES_DOWN;case TouchEventType.TOUCHES_MOVE:return CallbackType.TOUCHES_MOVE;case TouchEventType.TOUCHES_UP:return CallbackType.TOUCHES_UP;case TouchEventType.TOUCHES_CANCEL:return CallbackType.TOUCHES_CANCEL;}return CallbackType.UNDEFINED;})" }, TouchEventType.TouchEventType, CallbackType.CallbackType];
+let c1;
+[tmp4, tmp5, tmp6] = items2;
+function touchEventTypeToCallbackType(arg0) {
+  if (_undefined.TOUCHES_DOWN === arg0) {
+    return _undefined2.TOUCHES_DOWN;
+  } else if (_undefined.TOUCHES_MOVE === arg0) {
+    return _undefined2.TOUCHES_MOVE;
+  } else if (_undefined.TOUCHES_UP === arg0) {
+    return _undefined2.TOUCHES_UP;
+  } else if (_undefined.TOUCHES_CANCEL === arg0) {
+    return _undefined2.TOUCHES_CANCEL;
+  } else {
+    return _undefined2.UNDEFINED;
+  }
+}
+const items3 = [tmp5, tmp6];
+touchEventTypeToCallbackType.__closure = items3;
+touchEventTypeToCallbackType.__workletHash = 6698033145431;
+touchEventTypeToCallbackType.__initData = tmp4;
+const items4 = [{ code: "(function runCallback_Pnpm_eventHandlersUtilsTs3(type,callbacks,event){let[getHandler]=this.__closure;const handler=getHandler(type,callbacks);if(!handler){return;}handler(event);})" }, getHandler];
+let c0;
+[tmp7, tmp8] = items4;
+function runCallback(arg0, arg1, arg2) {
+  const tmp = _undefined(arg0, arg1);
+  if (tmp) {
+    tmp(arg2);
+  }
+}
+const items5 = [tmp8];
+runCallback.__closure = items5;
+runCallback.__workletHash = 179583064692;
+runCallback.__initData = tmp7;
+
+export function useMemoizedGestureCallbacks(disableReanimated) {
+  let closure_0 = disableReanimated;
+  const items = [, , , , , , , , ];
+  ({ onActivate: arr[0], onBegin: arr[1], onDeactivate: arr[2], onFinalize: arr[3], onTouchesCancel: arr[4], onTouchesDown: arr[5], onTouchesMove: arr[6], onTouchesUp: arr[7], onUpdate: arr[8] } = disableReanimated);
+  return useMemo(() => {
+    const obj = {};
+    if (onBegin.onBegin) {
+      obj.onBegin = onBegin.onBegin;
+    }
+    if (onBegin.onActivate) {
+      obj.onActivate = onBegin.onActivate;
+    }
+    if (onBegin.onDeactivate) {
+      obj.onDeactivate = onBegin.onDeactivate;
+    }
+    if (onBegin.onFinalize) {
+      obj.onFinalize = onBegin.onFinalize;
+    }
+    if (onBegin.onUpdate) {
+      obj.onUpdate = onBegin.onUpdate;
+    }
+    if (onBegin.onTouchesDown) {
+      obj.onTouchesDown = onBegin.onTouchesDown;
+    }
+    if (onBegin.onTouchesMove) {
+      obj.onTouchesMove = onBegin.onTouchesMove;
+    }
+    if (onBegin.onTouchesUp) {
+      obj.onTouchesUp = onBegin.onTouchesUp;
+    }
+    if (onBegin.onTouchesCancel) {
+      obj.onTouchesCancel = onBegin.onTouchesCancel;
+    }
+    return obj;
+  }, items);
+}
+export { touchEventTypeToCallbackType };
+export { runCallback };

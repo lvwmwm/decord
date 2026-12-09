@@ -1,19 +1,19 @@
-// Module ID: 18872
-// Function ID: 18873
+// Module ID: 18920
+// Function ID: 18921
 // Name: GuildOnboardingHomePage
-// Dependencies: [19, 5609, 7711, 8236, 1071, 21, 1658, 504, 7713, 13168, 1258, 5570, 6583, 18873, 18874, 18878, 18882, 18883, 18886, 7710, 2]
+// Dependencies: [19, 5623, 7725, 8252, 1071, 21, 1659, 504, 7727, 13193, 1258, 5584, 6597, 18921, 18922, 18927, 18931, 18932, 18935, 7724, 2]
 // Exports: default
 
-// Module 18872 (GuildOnboardingHomePage)
+// Module 18920 (GuildOnboardingHomePage)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5570 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6583 */;
-import GuildOnboardingHomeSettingsStore2 from "GuildOnboardingHomeSettingsStore" /* 7711 */;
-import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13168 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5584 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6597 */;
+import GuildOnboardingHomeSettingsStore2 from "GuildOnboardingHomeSettingsStore" /* 7725 */;
+import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13193 */;
 import react from "react" /* 19 */;
-import ExperimentStore from "ExperimentStore" /* 5609 */;
-import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8236 */;
+import ExperimentStore from "ExperimentStore" /* 5623 */;
+import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8252 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -30,12 +30,12 @@ function GuildOnboardingHomePage(guildId) {
   guildId = guildId.guildId;
   dependencyMap = undefined;
   let tmp = dependencyMap;
-  let obj = guildId(1658);
+  let obj = guildId(1659);
   const sharedValue = obj.useSharedValue(-999);
   let obj2 = guildId(504);
   const items = [GuildOnboardingHomeSettingsStore];
   const stateFromStores = obj2.useStateFromStores(items, () => GuildOnboardingHomeSettingsStore.getSettings(guildId));
-  const tmp5 = stateFromStores(7713)(guildId);
+  const tmp5 = stateFromStores(7727)(guildId);
   let tmp6 = !tmp5;
   if (tmp6) {
     let num;
@@ -108,21 +108,21 @@ function GuildOnboardingHomePage(guildId) {
     let obj4 = { guildId, hideDescription: tmp5 };
     const obj3 = { guildId, scrollValue: sharedValue, children: items3 };
     items3 = [, ];
-    const tmp4Result = stateFromStores(18873);
-    items3[0] = closure_9(stateFromStores(18874), obj4);
+    const tmp4Result = stateFromStores(18921);
+    items3[0] = closure_9(stateFromStores(18922), obj4);
     if (tmp5) {
       let tmp15 = closure_10;
       const obj5 = { children: items4 };
       const obj6 = { guildId };
-      items4 = [tmp13(tmp4(18878), obj6), , ];
+      items4 = [tmp13(tmp4(18927), obj6), , ];
       const obj7 = { guildId };
-      items4[1] = closure_9(stateFromStores(18882), obj7);
+      items4[1] = closure_9(stateFromStores(18931), obj7);
       const obj8 = { guildId };
-      items4[2] = closure_9(stateFromStores(18883), obj8);
+      items4[2] = closure_9(stateFromStores(18932), obj8);
       tmp13Result = tmp11(closure_10, obj5);
     } else {
       const obj9 = { guildId };
-      tmp13Result = tmp13(tmp4(18886), obj9);
+      tmp13Result = tmp13(tmp4(18935), obj9);
     }
     items3[1] = tmp13Result;
     tmp11Result2 = tmp11(tmp4Result, obj3);

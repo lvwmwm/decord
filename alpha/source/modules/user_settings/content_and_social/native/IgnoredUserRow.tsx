@@ -1,13 +1,13 @@
-// Module ID: 16744
-// Function ID: 16745
+// Module ID: 16782
+// Function ID: 16783
 // Name: IgnoredUserRow
-// Dependencies: [5, 19, 1389, 21, 7960, 7613, 1113, 5762, 6803, 1188, 16741, 5725, 504, 7801, 2]
+// Dependencies: [5, 19, 1389, 21, 7974, 7627, 1113, 5776, 6817, 1188, 16779, 5739, 504, 7818, 2]
 // Exports: default
 
-// Module 16744 (IgnoredUserRow)
+// Module 16782 (IgnoredUserRow)
 import Fragment from "Fragment" /* 21 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5762 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7960 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5776 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7974 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -19,7 +19,7 @@ function IgnoredUserRow(userRecord) {
   let intl2;
   userRecord = userRecord.userRecord;
   let analyticsLocations;
-  analyticsLocations = analyticsLocations(7613)().analyticsLocations;
+  analyticsLocations = analyticsLocations(7627)().analyticsLocations;
   const intl = userRecord(1113).intl;
   const formatToPlainString = intl.formatToPlainString;
   let username = userRecord.globalName;
@@ -32,7 +32,7 @@ function IgnoredUserRow(userRecord) {
     showUserProfileActionSheetDefault(obj);
   }
   const formatToPlainStringResult = formatToPlainString(e3qAIz, { name: username });
-  const TableRow = tmp2(6803).TableRow;
+  const TableRow = tmp2(6817).TableRow;
   let obj2 = { source: userRecord.getAvatarSource(undefined), size: tmp2(1188).AvatarSizes.REFRESH_MEDIUM_32 };
   const Avatar = tmp2(1188).Avatar;
   const items = [{ name: "activate" }, { name: "unignore", label: formatToPlainStringResult }];
@@ -47,7 +47,7 @@ function IgnoredUserRow(userRecord) {
       obj.unignoreUser(id, "ignored-users-list-mobile");
     }
   });
-  const Button = tmp2(5725).Button;
+  const Button = tmp2(5739).Button;
   intl2 = tmp2(1113).intl;
   return <TableRow accessible={false} icon={null} label={null} onPress={handleOpenProfile} trailing={null} />;
 }

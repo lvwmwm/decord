@@ -1,9 +1,9 @@
-// Module ID: 5610
-// Function ID: 5611
+// Module ID: 5624
+// Function ID: 5625
 // Name: ExperimentConstants
 // Dependencies: [2]
 
-// Module 5610 (ExperimentConstants)
+// Module 5624 (ExperimentConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/experiments/ExperimentConstants.tsx");

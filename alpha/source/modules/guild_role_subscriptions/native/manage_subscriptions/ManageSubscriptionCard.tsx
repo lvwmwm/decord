@@ -1,29 +1,29 @@
-// Module ID: 17273
-// Function ID: 17274
+// Module ID: 17287
+// Function ID: 17288
 // Name: ManageSubscriptionCard
-// Dependencies: [32, 5, 19, 17, 1071, 5045, 21, 5189, 575, 1113, 5711, 6812, 6654, 12852, 17274, 5619, 17275, 2124, 10067, 7613, 5942, 6920, 1188, 17277, 5924, 5901, 6894, 6803, 5899, 2179, 1099, 11040, 17278, 1505, 6805, 2]
+// Dependencies: [32, 5, 19, 17, 1071, 5060, 21, 5204, 575, 1113, 5725, 6826, 6668, 12878, 17288, 5633, 17289, 2125, 10081, 7627, 17285, 17291, 5956, 6934, 1188, 17292, 5938, 5915, 6908, 6817, 5913, 2180, 1099, 11059, 17293, 1506, 6819, 2]
 // Exports: default
 
-// Module 17273 (ManageSubscriptionCard)
+// Module 17287 (ManageSubscriptionCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1099 */;
 import intl9 from "intl" /* 1113 */;
-import PremiumUtils from "PremiumUtils" /* 2179 */;
-import ChannelConstants from "ChannelConstants" /* 5045 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5619 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import LinkingDefault from "Linking" /* 5899 */;
-import GuildIconDefault from "GuildIcon" /* 6654 */;
-import Pressables from "Pressables" /* 6812 */;
-import FormSeparatorDefault from "FormSeparator" /* 17274 */;
-import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17278 */;
+import PremiumUtils from "PremiumUtils" /* 2180 */;
+import ChannelConstants from "ChannelConstants" /* 5060 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5633 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import LinkingDefault from "Linking" /* 5913 */;
+import GuildIconDefault from "GuildIcon" /* 6668 */;
+import Pressables from "Pressables" /* 6826 */;
+import FormSeparatorDefault from "FormSeparator" /* 17288 */;
+import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17293 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let c3, c5, importDefault;
@@ -123,7 +123,7 @@ function Header(guild) {
   items2[1] = unpackModuleId(Text, { variant: "body-sm/medium", color: "interactive-text-default", children: name });
   items1[1] = authStore2(View, obj3);
   let expandIconExpanded;
-  const ChevronSmallDownIcon = tmp3(12852).ChevronSmallDownIcon;
+  const ChevronSmallDownIcon = tmp3(12878).ChevronSmallDownIcon;
   if (expanded) {
     expandIconExpanded = tmp.expandIconExpanded;
   }
@@ -171,6 +171,7 @@ function CardBody(isTrial) {
   _slicedToArray = undefined;
   let obj = function _handleResubscribe() {
     obj = _asyncToGenerator(async (arg0, value) => {
+      let NATIVE_PURCHASE;
       let closure_1;
       let closure_2;
       let intl;
@@ -215,7 +216,6 @@ function CardBody(isTrial) {
       } else {
         try {
           let closure_0;
-          let show;
           c5 = 2;
           const tmp4 = c4;
           if (0 === c4) {
@@ -228,38 +228,46 @@ function CardBody(isTrial) {
               return obj4;
             } else {
               closure_0 = undefined;
-              const tmp39 = isTrial;
-              if (tmp39) {
-                show = tmp(c3[15]).show;
-                const obj5 = { body: intl.string(show(c3[9]).t.NL7DFi), confirmText: intl2.string(show(c3[9]).t["NX+WJN"]), isDismissable: true };
-                const tmp28 = tmp(c3[15]);
-                intl = show(c3[9]).intl;
-                intl2 = show(c3[9]).intl;
-                show(obj5);
-              } else {
-                c3 = 1;
-                _undefined(true);
-                closure_0 = false;
-                if (tmp38) {
-                  show = resubscribeSubscription();
-                  c4 = 3;
-                  c5 = 1;
-                  const obj6 = { value: show, done: false };
-                  return obj6;
+              const _Date = Date;
+              const obj8 = NATIVE_PURCHASE(c3[20]);
+              const resubscribeAction = obj8.getResubscribeAction(subscription, isTrial, Date.now());
+              const tmp37 = subscription;
+              if (resubscribeAction !== NATIVE_PURCHASE(c3[20]).ResubscribeAction.TRIAL_ALERT) {
+                if (resubscribeAction !== NATIVE_PURCHASE(c3[20]).ResubscribeAction.PURCHASE_PAGE) {
+                  c3 = 1;
+                  _undefined(true);
+                  closure_0 = false;
+                  NATIVE_PURCHASE = tmp35(tmp36[20]).ResubscribeAction.NATIVE_PURCHASE;
+                  if (resubscribeAction === NATIVE_PURCHASE) {
+                    NATIVE_PURCHASE = resubscribeSubscription();
+                    c4 = 3;
+                    c5 = 1;
+                    const obj5 = { value: NATIVE_PURCHASE, done: false };
+                    return obj5;
+                  } else {
+                    const obj3 = tmp28(tmp36[22]);
+                    NATIVE_PURCHASE = obj3.resubscribeToSubscription(tmp37, analyticsLocations);
+                    c4 = 2;
+                    c5 = 1;
+                    const obj6 = { value: NATIVE_PURCHASE, done: false };
+                    return obj6;
+                  }
                 } else {
-                  const obj3 = tmp31(c3[20]);
-                  show = obj3.resubscribeToSubscription(tmp37, analyticsLocations);
-                  c4 = 2;
-                  c5 = 1;
-                  const obj7 = { value: show, done: false };
-                  return obj7;
+                  tmp(c3[21])(guildId);
                 }
+              } else {
+                const obj7 = { body: intl.string(NATIVE_PURCHASE(c3[9]).t.NL7DFi), confirmText: intl2.string(NATIVE_PURCHASE(c3[9]).t["NX+WJN"]), isDismissable: true };
+                const show = tmp(c3[15]).show;
+                const tmp41 = tmp(c3[15]);
+                intl = tmp35(tmp36[9]).intl;
+                intl2 = tmp35(tmp36[9]).intl;
+                show(obj7);
               }
             }
           } else if (1 === tmp4) {
             c3 = 0;
-            show = closure_129_4(false);
-            throw tmp31;
+            NATIVE_PURCHASE = closure_129_4(false);
+            throw tmp28;
           } else {
             if (2 === tmp4) {
               if (arg0 === 1) {
@@ -269,8 +277,8 @@ function CardBody(isTrial) {
                 c3 = 0;
                 closure_129_4(false);
                 c5 = 3;
-                const obj8 = { value, done: true };
-                return obj8;
+                const obj9 = { value, done: true };
+                return obj9;
               } else {
                 closure_0 = true;
               }
@@ -279,15 +287,15 @@ function CardBody(isTrial) {
               throw value;
             } else if (arg0 === 2) {
               c3 = 0;
-              show = closure_129_4(false);
+              NATIVE_PURCHASE = closure_129_4(false);
               c5 = 3;
               obj = { value, done: true };
               return obj;
             } else {
               closure_0 = value;
             }
-            show = closure_0;
-            if (show) {
+            NATIVE_PURCHASE = closure_0;
+            if (NATIVE_PURCHASE) {
               const tmp9 = openResubsribedAlert();
             }
             c3 = 0;
@@ -295,10 +303,10 @@ function CardBody(isTrial) {
           }
           c5 = 3;
           return { value: "JSON", done: null };
-        } catch (tmp31) {
+        } catch (tmp28) {
           if (0 === c3) {
             c5 = 3;
-            throw tmp31;
+            throw tmp28;
           } else {
             c4 = 1;
           }
@@ -327,39 +335,39 @@ function CardBody(isTrial) {
     let obj4 = { style: tmp.paymentOverDueWarning, children: items };
     let tmp11 = closure_11;
     let obj5 = { size: "xs", color: tmp2(tmp3[8]).unsafe_rawColors.YELLOW_300 };
-    const CircleErrorIcon = isTrial(tmp3[21]).CircleErrorIcon;
+    const CircleErrorIcon = isTrial(tmp3[23]).CircleErrorIcon;
     items = [closure_11(CircleErrorIcon, obj5), ];
     let obj6 = { variant: "body-sm/medium", color: "interactive-text-active", children: intl.string(isTrial(tmp3[9]).t.eaqlau) };
     const Text = isTrial(tmp3[10]).Text;
     intl = isTrial(tmp3[9]).intl;
     items[1] = closure_11(Text, obj6);
-    items1 = [tmp7(tmp8, obj4), closure_11(isTrial(tmp3[22]).Spacer, { size: 12 })];
+    items1 = [tmp7(tmp8, obj4), closure_11(isTrial(tmp3[24]).Spacer, { size: 12 })];
     tmp7Result = tmp7(closure_13, obj3);
   }
   items2 = [tmp7Result, , , , , ];
   let obj7 = { title: intl2.string(isTrial(tmp3[9]).t.dltUMH), icon: prop, onPressIcon: prop1, children: subscriptionPrice };
-  const tmp2Result = subscription(tmp3[23]);
+  const tmp2Result = subscription(tmp3[25]);
   intl2 = isTrial(tmp3[9]).intl;
   prop = undefined;
   if (isTrial) {
-    prop = tmp15(tmp3[24]).CircleInformationIcon;
+    prop = tmp15(tmp3[26]).CircleInformationIcon;
   }
   prop1 = undefined;
   if (isTrial) {
-    prop1 = tmp15(tmp3[25]).presentGuildRoleSubscriptionTrialTierMonthCost;
+    prop1 = tmp15(tmp3[27]).presentGuildRoleSubscriptionTrialTierMonthCost;
   }
   items2[1] = closure_11(tmp2Result, obj7);
-  items2[2] = closure_11(isTrial(tmp3[22]).Spacer, { size: 16 });
+  items2[2] = closure_11(isTrial(tmp3[24]).Spacer, { size: 16 });
   let obj8 = { style: tmp.cardRow, children: items3 };
-  items3 = [tmp13(tmp2(tmp3[23]), { title: nextRenewalLabel, children: nextRenewalDate }), ];
-  const obj9 = { title: intl3.string(isTrial(tmp3[9]).t.AOcwWB), children: memberSince };
-  const tmp2Result3 = subscription(tmp3[23]);
+  items3 = [tmp13(tmp2(tmp3[25]), { title: nextRenewalLabel, children: nextRenewalDate }), ];
+  let obj9 = { title: intl3.string(tmp15(tmp3[9]).t.AOcwWB), children: memberSince };
+  const tmp2Result3 = subscription(tmp3[25]);
   intl3 = tmp15(tmp3[9]).intl;
   items3[1] = closure_11(tmp2Result3, obj9);
   items2[3] = tmp7(tmp8, obj8);
-  items2[4] = closure_11(isTrial(tmp3[22]).Spacer, { size: 16 });
+  items2[4] = closure_11(isTrial(tmp3[24]).Spacer, { size: 16 });
   const obj10 = { hasIcons: false, title: intl4.string(isTrial(tmp3[9]).t["4neDM+"]), children: items4 };
-  const TableRowGroup = tmp15(tmp3[26]).TableRowGroup;
+  const TableRowGroup = tmp15(tmp3[28]).TableRowGroup;
   intl4 = tmp15(tmp3[9]).intl;
   const obj11 = {
     arrow: true,
@@ -384,7 +392,7 @@ function CardBody(isTrial) {
       }
     }
   };
-  const TableRow = tmp15(tmp3[27]).TableRow;
+  const TableRow = tmp15(tmp3[29]).TableRow;
   intl5 = tmp15(tmp3[9]).intl;
   items4 = [tmp13(TableRow, obj11), , ];
   const obj12 = {
@@ -395,7 +403,7 @@ function CardBody(isTrial) {
       obj.transitionTo(metroImportAll.CHANNEL(guildId, StaticChannelRoute.ROLE_SUBSCRIPTIONS));
     }
   };
-  const TableRow2 = tmp15(tmp3[27]).TableRow;
+  const TableRow2 = tmp15(tmp3[29]).TableRow;
   intl6 = tmp15(tmp3[9]).intl;
   items4[1] = closure_11(TableRow2, obj12);
   if (isCancelled) {
@@ -407,7 +415,7 @@ function CardBody(isTrial) {
         },
       loading: tmp6
     };
-    tmp2Result4 = subscription(tmp3[31]);
+    tmp2Result4 = subscription(tmp3[33]);
     intl8 = tmp15(tmp3[9]).intl;
     if (!tmp6) {
       tmp6 = !nativePaymentsConnected;
@@ -415,7 +423,7 @@ function CardBody(isTrial) {
     tmp13Result = tmp13(tmp8, obj13);
   } else {
     const obj15 = { arrow: true, variant: "danger", label: intl7.string(isTrial(tmp3[9]).t.Dx0lF7), onPress: onCancelSubscription };
-    const TableRow3 = tmp15(tmp3[27]).TableRow;
+    const TableRow3 = tmp15(tmp3[29]).TableRow;
     intl7 = tmp15(tmp3[9]).intl;
     tmp13Result = tmp13(TableRow3, obj15);
   }
@@ -457,7 +465,7 @@ export default function ManageSubscriptionCard(subscription) {
   const tmp = closure_14();
   ({ listing, guild, expanded, subscriptionInfo, groupListing, handleToggleExpanded } = useManageSubscriptionCardDataDefault(subscription));
   useManageSubscriptionCardDataDefault(subscription);
-  let obj = subscription(1505);
+  let obj = subscription(1506);
   importDefault = obj.useNavigation();
   let tmp6Result = null;
   const tmp4 = subscription;
@@ -469,7 +477,7 @@ export default function ManageSubscriptionCard(subscription) {
         const obj2 = { variant: "primary", style: tmp.container, children: items };
         const obj4 = { expanded, guild, isCancelled: null, isTrial: null, isPastDue: null, listing, onToggleExpanded: handleToggleExpanded };
         ({ isCancelled: obj3.isCancelled, isTrial: obj3.isTrial, isPastDue: obj3.isPastDue } = subscriptionInfo);
-        const Card = tmp4(6805).Card;
+        const Card = tmp4(6819).Card;
         items = [closure_11(Header, obj4), ];
         if (expanded) {
           const items1 = [closure_11(Separator, {}), ];

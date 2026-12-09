@@ -1,21 +1,21 @@
-// Module ID: 5145
-// Function ID: 5146
+// Module ID: 5160
+// Function ID: 5161
 // Name: EmojiUtilsPlatformed
-// Dependencies: [32, 5, 17, 5136, 5146, 1381, 12, 1416, 2028, 5147, 1496, 5186, 5188, 15892, 2]
+// Dependencies: [32, 5, 17, 5151, 5161, 1381, 12, 1416, 2029, 5162, 1497, 5201, 5203, 15919, 2]
 
-// Module 5145 (EmojiUtilsPlatformed)
+// Module 5160 (EmojiUtilsPlatformed)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import react_nativeDefault from "react-native" /* 2028 */;
-import DeviceUtils from "DeviceUtils" /* 5146 */;
-import burst_reactions_BurstReactionEffectUtils from "burst_reactions/BurstReactionEffectUtils" /* 5147 */;
-import BurstReactionFirstSendActionSheet from "BurstReactionFirstSendActionSheet" /* 5188 */;
+import react_nativeDefault from "react-native" /* 2029 */;
+import DeviceUtils from "DeviceUtils" /* 5161 */;
+import burst_reactions_BurstReactionEffectUtils from "burst_reactions/BurstReactionEffectUtils" /* 5162 */;
+import BurstReactionFirstSendActionSheet from "BurstReactionFirstSendActionSheet" /* 5203 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import module_5136 from "module_5136" /* 5136 */;
-import MemoizerUtils_mod from "MemoizerUtils" /* 15892 */;
+import module_5151 from "module_5151" /* 5151 */;
+import MemoizerUtils_mod from "MemoizerUtils" /* 15919 */;
 import size from "module_2" /* 2 */;
 
 let closure_1, closure_2, unicodeVersion;
@@ -24,7 +24,7 @@ let MemoizerUtils;
 function getURL(name) {
   let str;
   if (null == name) {
-    const convert = module_5136.convert;
+    const convert = module_5151.convert;
     const _HermesInternal = HermesInternal;
     str = "asset:/emoji-" + convert.toCodePoint(name) + ".png";
   } else {

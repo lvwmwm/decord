@@ -1,22 +1,22 @@
-// Module ID: 18709
-// Function ID: 18710
+// Module ID: 18757
+// Function ID: 18758
 // Name: VoicePanelDockPTTButton
-// Dependencies: [19, 17, 5038, 2136, 11618, 21, 575, 5189, 11593, 1658, 18679, 504, 13350, 13351, 14429, 5737, 5722, 5622, 11582, 18710, 7291, 6970, 1711, 18712, 8045, 1113, 12562, 5783, 18713, 2]
+// Dependencies: [19, 17, 5053, 2137, 11645, 21, 575, 5204, 11620, 1659, 18708, 504, 13374, 13375, 14453, 5751, 5736, 5636, 11608, 18758, 7305, 6984, 1712, 18760, 8059, 1113, 12588, 5797, 18761, 2]
 
-// Module 18709 (VoicePanelDockPTTButton)
+// Module 18757 (VoicePanelDockPTTButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1711 from "module_1711" /* 1711 */;
-import spring_spring from "spring/spring" /* 5722 */;
-import timing_timing from "timing/timing" /* 5737 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6970 */;
-import MediaEngineActionCreators from "MediaEngineActionCreators" /* 11582 */;
+import _mod1712 from "module_1712" /* 1712 */;
+import spring_spring from "spring/spring" /* 5736 */;
+import timing_timing from "timing/timing" /* 5751 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6984 */;
+import MediaEngineActionCreators from "MediaEngineActionCreators" /* 11608 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11618 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import MediaEngineStore from "MediaEngineStore" /* 2137 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11645 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
 
 let activateResult, first, num, num2, point2, result2, set, set2, set3, tmp3, tmp7;
@@ -240,7 +240,7 @@ const memoResult = react.memo(function VoicePanelDockPTTButton(measureGlowOffset
     let result = manualActivationResult.shouldCancelWhenOutside(false);
     const items = [closure_13, , ];
     const onBegin = result.onBegin;
-    items[1] = _mod1711.scheduleOnRN;
+    items[1] = _mod1712.scheduleOnRN;
     items[2] = closure_13;
     let c0;
     let c1;
@@ -324,7 +324,7 @@ const memoResult = react.memo(function VoicePanelDockPTTButton(measureGlowOffset
     const items6 = [closure_16, , ];
     const onFinalize = onTouchesMove(VoicePanelDockPTTButtonTsx4).onFinalize;
     onTouchesMove(VoicePanelDockPTTButtonTsx4);
-    items6[1] = _mod1711.scheduleOnRN;
+    items6[1] = _mod1712.scheduleOnRN;
     items6[2] = closure_14;
     c0 = undefined;
     c1 = undefined;

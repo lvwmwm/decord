@@ -1,37 +1,229 @@
-// Module ID: 1451
-// Function ID: 1452
+// Module ID: 1450
+// Function ID: 1451
 // Name: ImageLoaderUtils
-// Dependencies: [32, 5, 1071, 1452, 1458, 559, 1482, 1492, 1382, 1495, 1496, 1453, 2027, 12, 2]
-// Exports: getBestMediaProxySize, getImageSrc, isImageLoaded, loadImage
+// Dependencies: [32, 5, 1071, 1451, 1457, 1481, 1482, 1493, 1382, 1496, 1497, 1452, 2028, 12, 2]
+// Exports: getBestMediaProxySize, getImageSrc, invalidateLoadedImage, isImageLoaded, loadImage
 
-// Module 1451 (ImageLoaderUtils)
+// Module 1450 (ImageLoaderUtils)
 import _modDef12 from "module_12" /* 12 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
-import AttachmentImageLadderExperiment from "AttachmentImageLadderExperiment" /* 1452 */;
-import AttachmentImageLadder from "AttachmentImageLadder" /* 1453 */;
-import LRUCacheDefault from "LRUCache" /* 1458 */;
-import _modDef1492 from "module_1492" /* 1492 */;
-import MediaAnimationUtils from "MediaAnimationUtils" /* 1495 */;
-import ImageUtils from "ImageUtils" /* 1496 */;
-import react_nativeDefault from "react-native" /* 2027 */;
+import AttachmentImageLadderExperiment from "AttachmentImageLadderExperiment" /* 1451 */;
+import AttachmentImageLadder from "AttachmentImageLadder" /* 1452 */;
+import LRUCacheDefault from "LRUCache" /* 1457 */;
+import networkAwareRetryDefault from "networkAwareRetry" /* 1481 */;
+import NetworkUtilsDefault from "NetworkUtils" /* 1482 */;
+import _modDef1493 from "module_1493" /* 1493 */;
+import MediaAnimationUtils from "MediaAnimationUtils" /* 1496 */;
+import ImageUtils from "ImageUtils" /* 1497 */;
+import react_nativeDefault from "react-native" /* 2028 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import size_mod from "module_2" /* 2 */;
 
-let c3, set;
+let c2, closure_3, importDefault, set;
 
 let hasOwnProperty;
 let metroRequire;
-function handleImageLoad(arg0, callbacks, arg2) {
-  let c0 = true;
-  let closure_1 = callbacks;
-  callbacks = callbacks.callbacks;
-  closure_8.del(callbacks.url);
-  if (null != callbacks) {
-    const item = callbacks.forEach((fn) => fn(c0, size));
-  }
-}
+let obj = function _loadImageAsset() {
+  obj = _asyncToGenerator(async function(arg0, value) {
+    function handleImageLoad(arg0, arg1) {
+      let callbacks;
+      let url;
+      size = arg0;
+      closure_1 = arg1;
+      ({ callbacks, url } = arg0);
+      if (null == arg1) {
+        closure_1_8.del(url);
+      } else {
+        size = { url, loaded: true, width: null, height: null };
+        ({ width: obj.width, height: obj.height } = arg1);
+        const result = closure_1_8.set(url, size);
+      }
+      if (null != callbacks) {
+        const item = callbacks.forEach((fn) => fn(null == closure_1, size));
+      }
+    }
+    let closure_0 = arg0;
+    if (c4 === 2) {
+      c4 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp2 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj2 = { value, done: true };
+        return obj2;
+      } else {
+        return { value: "JSON", done: null };
+      }
+    } else {
+      let c3;
+      try {
+        let closure_1;
+        let signal;
+        c4 = 2;
+        const tmp3 = c2;
+        if (0 === c2) {
+          if (arg0 === 1) {
+            c4 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 3;
+            const obj3 = { value, done: true };
+            return obj3;
+          } else {
+            closure_1 = undefined;
+            const _AbortController = AbortController;
+            const self = this;
+            const self2 = this;
+            const abortController = new AbortController();
+            closure_0.abortController = abortController;
+            signal = abortController.signal;
+            c3 = 1;
+            const obj4 = { maxAttempts: 6, jitter: true, onUserChange: "ignore", signal };
+            c2 = 2;
+            c4 = 1;
+            const obj5 = {
+              value: networkAwareRetryDefault(() => {
+                        url = url.url;
+                        closure_1 = signal;
+                        const promise = new Promise((arg0, arg1) => {
+                          src = arg0;
+                          closure_1 = arg1;
+                          function stop() {
+                            image.onload = null;
+                            image.onerror = null;
+                            image.removeAttribute("src");
+                          }
+                          const image = new globalThis.Image();
+                          image.onerror = () => {
+                            const removed = closure_1.removeEventListener("abort", stop);
+                            const error = new Error("Image failed to load");
+                            closure_1(error);
+                          };
+                          image.onload = () => {
+                            const removed = closure_1.removeEventListener("abort", stop);
+                            closure_0(image);
+                          };
+                          const listener = closure_1.addEventListener("abort", stop, { once: true });
+                          image.src = src;
+                        });
+                        return promise;
+                      }, obj4),
+              done: false
+            };
+            return obj5;
+          }
+        } else {
+          if (1 === tmp3) {
+            c3 = 0;
+            if (signal.aborted) {
+              c4 = 3;
+              return { value: "JSON", done: null };
+            } else {
+              closure_1 = null;
+            }
+          } else if (arg0 === 1) {
+            c4 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c3 = 0;
+            c4 = 3;
+            obj = { value, done: true };
+            return obj;
+          } else {
+            closure_1 = value;
+            c3 = 0;
+          }
+          handleImageLoad(closure_0, closure_1);
+          c4 = 3;
+          return { value: "JSON", done: null };
+        }
+      } catch (tmp12) {
+        if (0 === c3) {
+          c4 = 3;
+          throw tmp12;
+        } else {
+          c2 = 1;
+        }
+      }
+    }
+  });
+  return obj(...arguments);
+};
+obj = function _callbackWhenOnline() {
+  obj = _asyncToGenerator(async (arg0, arg1, arg2) => {
+    let closure_0 = arg0;
+    let closure_1 = arg1;
+    const aborted = arg2;
+    let c4 = 0;
+    let c6 = 0;
+    let c5 = 0;
+    return (async (arg0, value, arg2) => {
+      let obj2;
+      if (c6 === 2) {
+        c6 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp2 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          return { value, done: true };
+        } else {
+          return { value: "JSON", done: null };
+        }
+      } else {
+        try {
+          c6 = 2;
+          if (0 === c4) {
+            if (arg0 === 1) {
+              c6 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c6 = 3;
+              return { value, done: true };
+            } else {
+              closure_3 = tmp3;
+              c5 = 1;
+              c4 = 2;
+              c6 = 1;
+              const obj5 = { value: obj2.awaitOnline(aborted), done: false };
+              obj2 = NetworkUtilsDefault;
+              return obj5;
+            }
+          } else if (1 === c4) {
+            c5 = 0;
+            c6 = 3;
+            return { value: "JSON", done: null };
+          } else if (arg0 === 1) {
+            c6 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c5 = 0;
+            c6 = 3;
+            return { value, done: true };
+          } else {
+            c5 = 0;
+            if (!aborted.aborted) {
+              closure_0(false, closure_1);
+            }
+            c6 = 3;
+            return { value: "JSON", done: null };
+          }
+        } catch (tmp15) {
+          if (0 === c5) {
+            c6 = 3;
+            throw tmp15;
+          } else {
+            c4 = 1;
+          }
+        }
+      }
+    })();
+  });
+  return obj(...arguments);
+};
 function getSrcWithWidthAndHeight(quality) {
   let format;
   let height;
@@ -48,7 +240,7 @@ function getSrcWithWidthAndHeight(quality) {
   let width;
   function getAttachmentLadderConfig(arg0) {
     try {
-      const obj = { location: "ImageLoaderUtils.getSrcWithWidthAndHeight" };
+      obj = { location: "ImageLoaderUtils.getSrcWithWidthAndHeight" };
       const attachmentImageLadderConfig = AttachmentImageLadderExperiment.getAttachmentImageLadderConfig(obj);
       let tmp5 = null;
       if (true === attachmentImageLadderConfig.enabled) {
@@ -77,11 +269,11 @@ function getSrcWithWidthAndHeight(quality) {
     flag2 = false;
   }
   if (!src.startsWith("data:image")) {
-    let obj = URLUtilsDefault;
+    obj = URLUtilsDefault;
     if (!obj.isDiscordCdnUrl(src)) {
       let tmp5 = _slicedToArray(src.split("?"), 2);
       [tmp6, tmp7] = tmp5;
-      const tmp2Result = _modDef1492;
+      const tmp2Result = _modDef1493;
       const parsed = tmp2Result.parse(tmp7);
       delete tmp8[""];
       const items = [tmp6, parsed];
@@ -131,7 +323,7 @@ function getSrcWithWidthAndHeight(quality) {
       let text = tmp10;
       const tmp2Result3 = _modDef12;
       if (!tmp2Result3.isEmpty(tmp11)) {
-        _modDef1492;
+        _modDef1493;
         text = `${tmp10}?${obj10.stringify(tmp11)}`;
       }
       return text;
@@ -141,204 +333,102 @@ function getSrcWithWidthAndHeight(quality) {
 }
 ({ NOOP: hasOwnProperty, MEDIA_PROXY_MAX_TARGET_RESOLUTION: metroRequire } = Constants);
 let closure_7 = [16, 20, 22, 24, 28, 32, 40, 44, 48, 56, 60, 64, 80, 96, 100, 128, 160, 240, 256, 300, 320, 480, 512, 600, 640, 1024, 1280, 1536, 2048, 3072, 4096];
-const tmp3 = new LRUCacheDefault({ max: 1000 });
+let tmp3 = new LRUCacheDefault({ max: 1000 });
 let closure_8 = tmp3;
 let size = size_mod;
 let result = size.fileFinishedImporting("modules/image_upload/ImageLoaderUtils.tsx");
 
 export const getDevicePixelRatio = react_nativeDefault;
+export function invalidateLoadedImage(arg0) {
+  const peekResult = closure_8.peek(arg0);
+  let loaded;
+  obj = closure_8;
+  if (peekResult != null) {
+    loaded = peekResult.loaded;
+  }
+  if (true === loaded) {
+    obj.del(arg0);
+  }
+}
 export function isImageLoaded(arg0) {
   const value = closure_8.get(arg0);
   return null != value && value.loaded;
 }
 export function loadImage(url, bind) {
-  let image;
-  const f124565 = async (arg0, value) => {
-    let c2;
-    let closure_1;
-    let tmp;
-    let tmp3;
-    if (c3 === 2) {
-      let num13 = 3;
-      let num14 = 3;
-      c3 = 3;
-      let str = "Generator functions may not be called on executing generators";
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else {
-      let tmp19 = value;
-      let tmp20 = arg0;
-      let tmp21 = tmp2;
-      let num15 = 3;
-      if (tmp3 === 3) {
-        let num12 = 1;
-        if (arg0 === 1) {
-          throw value;
-        } else if (arg0 === 2) {
-          let obj3 = { value, done: true };
-          return obj3;
-        } else {
-          return { value: "JSON", done: null };
-        }
-      } else {
-        try {
-          let num = 2;
-          c3 = 2;
-          let tmp4 = backoff;
-          let num2 = 0;
-          if (0 === backoff) {
-            let num7 = 1;
-            if (arg0 === 1) {
-              let num10 = 3;
-              c3 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              let num9 = 3;
-              c3 = 3;
-              let obj4 = { value, done: true };
-              return obj4;
-            } else {
-              backoff = tmp;
-              let tmp16 = tmp;
-              let tmp17 = backoff;
-              let obj2 = tmp(backoff[6]);
-              backoff = 1;
-              let num8 = 1;
-              c3 = 1;
-              let obj5 = { value: obj2.isOnline(), done: false };
-              return obj5;
-            }
-          } else {
-            let num16 = 1;
-            if (arg0 === 1) {
-              let num6 = 3;
-              c3 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              let num5 = 3;
-              c3 = 3;
-              let obj = { value, done: true };
-              return obj;
-            } else {
-              let tmp5 = tmp;
-              let tmp6 = closure_129_2;
-              let num3 = 5;
-              if (closure_129_2.fails < 5) {
-                let tmp12 = backoff;
-                let tmp13 = tmp;
-                let tmp14 = closure_129_2;
-                let failResult = closure_129_2.fail(f143866);
-              } else {
-                let tmp7 = tmp;
-                let tmp8 = closure_1_9;
-                let tmp9 = closure_129_0;
-                let tmp10 = closure_129_1;
-                let flag = true;
-                let tmp11 = closure_1_9(true, closure_129_0, closure_129_1);
-              }
-              let num4 = 3;
-              c3 = 3;
-              return { value: "JSON", done: null };
-            }
-          }
-        } catch (tmp18) {
-          let num11 = 3;
-          c3 = 3;
-          throw tmp18;
-        }
-      }
-    }
-  };
-  let closure_0 = url;
-  let obj = closure_8;
-  let value = closure_8.get(url);
-  let obj3 = value;
+  function callbackWhenOnline() {
+    return obj(...arguments);
+  }
+  function loadImageAsset() {
+    return obj(...arguments);
+  }
+  obj = closure_8;
+  const value = closure_8.get(url);
   if (null != value) {
-    let fn;
     if (value.loaded) {
-      if (null != bind) {
-        const obj2 = image(1482);
-        const awaitOnlineResult = obj2.awaitOnline();
-        awaitOnlineResult.then(() => {
-          let url;
-          const tmp = obj3;
-          const tmp2 = null != obj3 && null != tmp.callbacks;
-          if (tmp2) {
-            const callbacks = tmp.callbacks;
-            const item = callbacks.forEach((fn) => {
-              if (null != obj3) {
-                fn(false, tmp);
-              } else {
-                const obj = { url, loaded: true };
-                fn(true, obj);
-              }
-            });
-          }
-        });
+      if (null == bind) {
+        return closure_5;
+      } else {
+        const _AbortController = AbortController;
+        const self3 = this;
+        const self4 = this;
+        let abortController = new AbortController();
+        callbackWhenOnline(bind, value, abortController.signal);
+        return () => abortController.abort();
       }
-      fn = closure_5;
     }
-    return fn;
   }
+  let tmp2 = value;
   if (null == value) {
-    obj3 = { url, loaded: false };
-    const result = obj.set(url, obj3);
-    const self5 = this;
-    const self6 = this;
-    image = new globalThis.Image();
-    let backoff;
-    if (null == obj3.backoff) {
-      let tmp2 = image;
-      const self = this;
-      const self2 = this;
-      const tmp4 = new image(559)();
-      obj3.backoff = tmp4;
-    }
-    backoff = obj3.backoff;
-    image.onerror = _asyncToGenerator(f124565);
-    image.onload = () => {
-      let callbacks;
-      let url;
-      backoff = backoff.backoff;
-      if (null != backoff) {
-        backoff.succeed();
-      }
-      let c0 = false;
-      ({ callbacks, url } = backoff);
-      const size = { url, loaded: true, width: image.width, height: image.height };
-      const result = closure_2_8.set(url, size);
-      if (null != callbacks) {
-        const item = callbacks.forEach((fn) => fn(c0, size));
-      }
-    };
-    image.src = obj3.url;
-    value = obj3;
+    let obj2 = { url, loaded: false, listeners: 0 };
+    const result = obj.set(url, obj2);
+    loadImageAsset(obj2);
+    tmp2 = obj2;
   }
+  obj2 = tmp2;
+  let num = tmp2.listeners;
+  if (num == null) {
+    num = 0;
+  }
+  tmp2.listeners = num + 1;
   if (null != bind) {
     const bindResult = bind.bind(null);
-    if (null == value.callbacks) {
+    importDefault = bindResult;
+    if (null == tmp2.callbacks) {
+      const tmp6 = globalThis;
       const _Set = Set;
-      const self3 = this;
-      const self4 = this;
-      value.callbacks = new Set();
+      const self = this;
+      const self2 = this;
+      tmp2.callbacks = new Set();
       set = new Set();
     }
-    let callbacks = value.callbacks;
+    let callbacks = tmp2.callbacks;
     callbacks.add(bindResult);
   }
-  fn = () => {
-    let tmp2 = null != bindResult;
-    const tmp = bindResult;
-    if (tmp2) {
-      tmp2 = null != obj3;
-    }
-    if (tmp2) {
-      if (null != obj3.callbacks) {
-        const callbacks = tmp4.callbacks;
-        callbacks.delete(tmp);
+  let c3 = false;
+  return () => {
+    const tmp = c3;
+    if (!tmp) {
+      c3 = true;
+      if (null != importDefault) {
+        const callbacks = obj2.callbacks;
+        if (callbacks != null) {
+          callbacks.delete(tmp2);
+        }
       }
-      if (null != obj3.backoff) {
-        const backoff = tmp4.backoff;
-        backoff.cancel();
+      let num = obj2.listeners;
+      if (num == null) {
+        num = 1;
+      }
+      obj2.listeners = num - 1;
+      if (obj2.listeners <= 0) {
+        abortController = tmp6.abortController;
+        if (abortController != null) {
+          abortController.abort();
+        }
+        obj = closure_8;
+        if (closure_8.peek(obj2.url) === obj2) {
+          obj.del(obj2.url);
+        }
       }
     }
   };
@@ -411,6 +501,6 @@ export function getImageSrc(src) {
     bound1 = Math.min(rounded1, maxHeight);
   }
   const tmp10 = react_nativeDefault();
-  const obj = { src, sourceWidth: width, sourceHeight: height, targetWidth: bound * tmp10, targetHeight: bound1 * tmp10, format, quality, animated: flag, srcIsAnimated: flag2 };
+  obj = { src, sourceWidth: width, sourceHeight: height, targetWidth: bound * tmp10, targetHeight: bound1 * tmp10, format, quality, animated: flag, srcIsAnimated: flag2 };
   return getSrcWithWidthAndHeight(obj);
 }

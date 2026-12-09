@@ -1,11 +1,11 @@
-// Module ID: 5011
-// Function ID: 5012
+// Module ID: 5026
+// Function ID: 5027
 // Name: react-native
-// Dependencies: [5012, 2]
+// Dependencies: [5027, 2]
 // Exports: default
 
-// Module 5011 (react-native)
-import react_nativeDefault from "react-native" /* 5012 */;
+// Module 5026 (react-native)
+import react_nativeDefault from "react-native" /* 5027 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/date/onTimezoneChange.android.tsx");

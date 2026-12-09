@@ -1,27 +1,25 @@
-// Module ID: 19783
-// Function ID: 19784
+// Module ID: 19838
+// Function ID: 19839
 // Name: AccountLinkManager
-// Dependencies: [32, 5, 7555, 19784, 1071, 1088, 1287, 7566, 2]
+// Dependencies: [32, 5, 7569, 19839, 1071, 1088, 1287, 7580, 2]
 // Exports: claimIncentivizedAccountLinkingReward
 
-// Module 19783 (AccountLinkManager)
+// Module 19838 (AccountLinkManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7555 */;
-import AccountLinkStore from "AccountLinkStore" /* 19784 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7569 */;
+import AccountLinkStore from "AccountLinkStore" /* 19839 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
 import size from "module_2" /* 2 */;
 
-let body;
+let application_id, body, closure_1, closure_2;
 
 let metroImportDefault;
 let metroRequire;
 let obj = function _claimIncentivizedAccountLinkingReward() {
   obj = _asyncToGenerator(async (application_id) => {
-    let closure_1;
-    let closure_2;
     let c5 = 0;
     let c6 = 0;
     let c4 = 0;
@@ -30,44 +28,101 @@ let obj = function _claimIncentivizedAccountLinkingReward() {
       let c1;
       let c2;
       let obj5;
-      const HTTP = closure_130_0(closure_130_1[6]).HTTP;
-      const request = { url: closure_130_7.OAUTH2_ACCOUNT_LINKING_ACHIEVEMENT, body: obj5, rejectWithError: true };
-      obj5 = { application_id };
-      await HTTP.post(request);
-      if (2 === c5) {
-        c4 = 0;
-        let closure_4 = body;
-        if (c2 != null) {
-          tmp13(closure_4);
-        }
-      } else if (arg0 === 1) {
+      if (c6 === 2) {
         c6 = 3;
-        throw value;
-      } else if (arg0 === 2) {
-        c4 = 0;
-        c6 = 3;
-        return { value, done: true };
-      } else {
-        body = value;
-        body = body.body;
-        let status;
-        if (body != null) {
-          status = body.status;
-        }
-        if ("already_awarded" === status) {
-          c4 = 0;
-          c6 = 3;
-          return { value: "JSON", done: null };
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp3 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          return { value, done: true };
         } else {
-          if (c1 != null) {
-            c1();
+          return { value: "JSON", done: null };
+        }
+      } else {
+        try {
+          c6 = 2;
+          if (0 === c5) {
+            if (arg0 === 1) {
+              c6 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c6 = 3;
+              return { value, done: true };
+            } else {
+              closure_2 = tmp;
+              closure_1 = tmp4;
+              application_id = undefined;
+              c1 = undefined;
+              c2 = undefined;
+              ({ applicationId: c0, onSuccess: c1, onError: c2 } = closure_0);
+              body = undefined;
+              c5 = 1;
+              c6 = 1;
+              return { value: "formatToPlainString", done: null };
+            }
+          } else if (1 === c5) {
+            if (arg0 === 1) {
+              c6 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c6 = 3;
+              return { value, done: true };
+            } else {
+              c4 = 1;
+              const HTTP = closure_130_0(closure_130_1[6]).HTTP;
+              const request = { url: closure_130_7.OAUTH2_ACCOUNT_LINKING_ACHIEVEMENT, body: obj5, rejectWithError: true };
+              c5 = 3;
+              c6 = 1;
+              obj5 = { application_id };
+              const obj6 = { value: HTTP.post(request), done: false };
+              return obj6;
+            }
+          } else {
+            if (2 === c5) {
+              c4 = 0;
+              let closure_4 = body;
+              if (c2 != null) {
+                tmp13(closure_4);
+              }
+            } else if (arg0 === 1) {
+              c6 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c4 = 0;
+              c6 = 3;
+              return { value, done: true };
+            } else {
+              body = value;
+              body = body.body;
+              let status;
+              if (body != null) {
+                status = body.status;
+              }
+              if ("already_awarded" === status) {
+                c4 = 0;
+                c6 = 3;
+                return { value: "JSON", done: null };
+              } else {
+                if (c1 != null) {
+                  c1();
+                }
+                c4 = 0;
+              }
+            }
+            c6 = 3;
+            return { value: "JSON", done: null };
           }
-          c4 = 0;
+        } catch (tmp24) {
+          body = tmp24;
+          if (0 === c4) {
+            c6 = 3;
+            throw tmp24;
+          } else {
+            c5 = 2;
+          }
         }
       }
-      await "JSON";
-      ({ applicationId: c0, onSuccess: c1, onError: c2 } = closure_0);
-      return "formatToPlainString";
     })();
     iter.next();
     return iter;

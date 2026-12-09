@@ -1,23 +1,23 @@
-// Module ID: 9014
-// Function ID: 9015
+// Module ID: 9030
+// Function ID: 9031
 // Name: AttachmentUrlUtils
-// Dependencies: [5, 6687, 1071, 1088, 2163, 2162, 1382, 1287, 2]
+// Dependencies: [5, 6701, 1071, 1088, 2164, 2163, 1382, 1287, 2]
 // Exports: getSignedAttachmentExpiration, isAttachmentPathUrl, isExternalProxiedAttachmentUrl, maybeRefreshAttachmentUrl, messageHasExpiredAttachmentUrl, removeSignedUrlParameters
 
-// Module 9014 (AttachmentUrlUtils)
+// Module 9030 (AttachmentUrlUtils)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
-import ImageProxyUtils from "ImageProxyUtils" /* 2162 */;
-import UrlHostUtils from "UrlHostUtils" /* 2163 */;
-import AttachmentUrlConstants from "AttachmentUrlConstants" /* 6687 */;
+import ImageProxyUtils from "ImageProxyUtils" /* 2163 */;
+import UrlHostUtils from "UrlHostUtils" /* 2164 */;
+import AttachmentUrlConstants from "AttachmentUrlConstants" /* 6701 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
 let hostname;
 
-const f96011 = (arr) => {
+const f96300 = (arr) => {
   hostname = hostname.hostname;
   let flag = true;
   if (hostname !== arr) {
@@ -45,14 +45,14 @@ const f96011 = (arr) => {
   }
   return flag;
 };
-const f96012 = (item) => {
+const f96301 = (item) => {
   pathname = pathname.pathname;
   return pathname.startsWith(item);
 };
 function isRefreshableAttachmentUrl(toURLSafeResult) {
   let closure_0 = toURLSafeResult;
-  let tmp2 = closure_7.some(f96011) || false;
-  closure_7.some(f96011) || false;
+  let tmp2 = closure_7.some(f96300) || false;
+  closure_7.some(f96300) || false;
   if (tmp2) {
     let pathname = toURLSafeResult.pathname;
     let tmp4 = !pathname.startsWith("/external/");
@@ -64,9 +64,9 @@ function isRefreshableAttachmentUrl(toURLSafeResult) {
         const _Array = Array;
         closure_0 = toURLSafeResult;
         const arr = Array.from(ATTACHMENT_PATH_PREFIXES);
-        const someResult = arr.some(f96012);
-        hasItem = (obj.some(f96011) || false) && someResult;
-        (closure_7.some(f96011) || false) && someResult;
+        const someResult = arr.some(f96301);
+        hasItem = (obj.some(f96300) || false) && someResult;
+        (closure_7.some(f96300) || false) && someResult;
       }
       tmp4 = hasItem;
     }
@@ -224,8 +224,8 @@ items[1] = substr;
 function isAttachmentPathUrl(toURLSafeResult) {
   let closure_0 = toURLSafeResult;
   const arr = Array.from(ATTACHMENT_PATH_PREFIXES);
-  const someResult = arr.some(f96012);
-  const tmp2 = (closure_7.some(f96011) || false) && someResult;
+  const someResult = arr.some(f96301);
+  const tmp2 = (closure_7.some(f96300) || false) && someResult;
   return tmp2;
 }
 function getSignedAttachmentExpiration(searchParams) {

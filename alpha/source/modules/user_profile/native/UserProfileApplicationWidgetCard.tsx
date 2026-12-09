@@ -1,21 +1,21 @@
-// Module ID: 14943
-// Function ID: 14944
+// Module ID: 14968
+// Function ID: 14969
 // Name: UserProfileApplicationWidgetCard
-// Dependencies: [19, 17, 2195, 502, 21, 5189, 575, 14944, 14945, 14994, 14995, 14996, 14997, 5732, 504, 14946, 7619, 9311, 9336, 9345, 14998, 7616, 7613, 7640, 8836, 13525, 15004, 14985, 15008, 5827, 7667, 14903, 7664, 5711, 1113, 5725, 15009, 6812, 10920, 2]
+// Dependencies: [19, 17, 2196, 502, 21, 5204, 575, 14969, 14970, 15019, 15020, 15021, 15022, 5746, 504, 14971, 7633, 9327, 9352, 9361, 15023, 7630, 7627, 7654, 8852, 13549, 15029, 15010, 15033, 5841, 7681, 14928, 7678, 5725, 1113, 5739, 15034, 6826, 10938, 2]
 // Exports: default, renderTopLayout
 
-// Module 14943 (UserProfileApplicationWidgetCard)
+// Module 14968 (UserProfileApplicationWidgetCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ApplicationWidgetLayoutName from "ApplicationWidgetLayoutName" /* 14944 */;
-import UserProfileApplicationWidgetTopHeroLayoutDefault from "UserProfileApplicationWidgetTopHeroLayout" /* 14945 */;
-import _mod14946 from "module_14946" /* 14946 */;
-import UserProfileApplicationWidgetTopContainedLayoutDefault from "UserProfileApplicationWidgetTopContainedLayout" /* 14994 */;
+import ApplicationWidgetLayoutName from "ApplicationWidgetLayoutName" /* 14969 */;
+import UserProfileApplicationWidgetTopHeroLayoutDefault from "UserProfileApplicationWidgetTopHeroLayout" /* 14970 */;
+import _mod14971 from "module_14971" /* 14971 */;
+import UserProfileApplicationWidgetTopContainedLayoutDefault from "UserProfileApplicationWidgetTopContainedLayout" /* 15019 */;
 import react from "react" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2195 */;
+import LocaleStore from "LocaleStore" /* 2196 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -47,7 +47,6 @@ export default function UserProfileApplicationWidgetCard(userId) {
   let hasAlreadyLinked;
   let hasIdentity;
   let header;
-  let intl;
   let intl5;
   let intl6;
   let isEditing;
@@ -68,9 +67,11 @@ export default function UserProfileApplicationWidgetCard(userId) {
   let rendererProps;
   let resolutionContext;
   let resolveFieldValue;
+  let string;
   let surfaceConfigs;
   let token;
   let topConfig;
+  let z5K4Uv;
   userId = userId.userId;
   const widget = userId.widget;
   ({ rendererProps, isEditing } = userId);
@@ -94,7 +95,7 @@ export default function UserProfileApplicationWidgetCard(userId) {
   stateFromStores = obj2.useStateFromStores(items, () => token.locale);
   const items1 = [stateFromStores];
   const memo = hasAlreadyLinked.useMemo(() => {
-    const obj = _mod14946;
+    const obj = _mod14971;
     return obj.createCompactNumberFormat(stateFromStores);
   }, items1);
   const items2 = [analyticsLocations];
@@ -110,39 +111,38 @@ export default function UserProfileApplicationWidgetCard(userId) {
     str = "";
   }
   let canonicalGameId;
-  const useGame = tmp(tmp2[17]).useGame;
-  const tmpResult = tmp(tmp2[17]);
   if (getOrFetchApplication != null) {
     canonicalGameId = getOrFetchApplication.getCanonicalGameId();
   }
-  const data = useGame(canonicalGameId).data;
+  const tmpResult = tmp(tmp2[17]);
+  const data = tmpResult.useGame(canonicalGameId).data;
   let id;
-  const tmp10 = widget(tmp2[18]);
+  const tmp9 = widget(tmp2[18]);
   if (data != null) {
     id = data.id;
   }
-  let tmp13 = rendererProps;
+  let tmp12 = rendererProps;
   const obj5 = { location: "UserProfileApplicationWidgetCard", applicationId: id, source: tmp(tmp2[19]).GameProfileSources.UserProfileApplicationWidget, sourceUserId: userId, trackEntryPointImpression: true, stackingBehavior: "stack" };
-  const tmp10Result = tmp10(obj5);
+  const tmp9Result = tmp9(obj5);
   if (rendererProps == null) {
-    tmp13 = tmp9(tmp2[20])(userId, widget.applicationId);
+    tmp12 = tmp8(tmp2[20])(userId, widget.applicationId);
   }
-  ({ surfaceConfigs, isLoading, hasIdentity, resolutionContext } = tmp13);
-  const tmp14 = widget(tmp2[21])(getOrFetchApplication);
-  ({ fetched, canStartAuthorization, hasAlreadyLinked } = tmp14);
-  ({ startAuthorization: c4, token } = tmp14);
-  const tmp9Result = widget(tmp2[22]);
-  analyticsLocations = tmp9Result(tmp9(tmp2[23]).USER_PROFILE_APPLICATION_WIDGET).analyticsLocations;
+  ({ surfaceConfigs, isLoading, hasIdentity, resolutionContext } = tmp12);
+  const tmp13 = widget(tmp2[21])(getOrFetchApplication);
+  ({ fetched, canStartAuthorization, hasAlreadyLinked } = tmp13);
+  ({ startAuthorization: c4, token } = tmp13);
+  const tmp8Result = widget(tmp2[22]);
+  analyticsLocations = tmp8Result(tmp8(tmp2[23]).USER_PROFILE_APPLICATION_WIDGET).analyticsLocations;
   const tmpResult3 = tmp(tmp2[24]);
   trackUserProfileAction = tmpResult3.useUserProfileAnalyticsContext().trackUserProfileAction;
-  const tmp16 = widget(tmp2[25])(widget.applicationId, stateFromStores1);
+  const tmp15 = widget(tmp2[25])(widget.applicationId, stateFromStores1);
   ({ pending, refresh } = widget(tmp2[26])(widget.applicationId));
   widget(tmp2[26])(widget.applicationId);
-  const tmp18 = surfaceConfigs[tmp(undefined, tmp2[27]).ApplicationWidgetConfigSurface.WIDGET_TOP];
-  const tmp19 = surfaceConfigs[tmp(undefined, tmp2[27]).ApplicationWidgetConfigSurface.WIDGET_BOTTOM];
-  let tmp22 = null != token;
-  const tmp21 = trackUserProfileAction(widget(tmp2[28]), { application: getOrFetchApplication });
-  if (tmp22) {
+  const tmp17 = surfaceConfigs[tmp(undefined, tmp2[27]).ApplicationWidgetConfigSurface.WIDGET_TOP];
+  const tmp18 = surfaceConfigs[tmp(undefined, tmp2[27]).ApplicationWidgetConfigSurface.WIDGET_BOTTOM];
+  let tmp21 = null != token;
+  const tmp20 = trackUserProfileAction(widget(tmp2[28]), { application: getOrFetchApplication });
+  if (tmp21) {
     const _Array = Array;
     const arr = Array.from(tmp(tmp2[29]).OAuth2ScopesSets.APPLICATION_IDENTITIES_SCOPES);
     let someResult = arr.some((item) => {
@@ -157,7 +157,7 @@ export default function UserProfileApplicationWidgetCard(userId) {
       const scopes2 = token.scopes;
       someResult = scopes2.includes(tmp(tmp2[29]).OAuth2Scopes.SDK_SOCIAL_LAYER_PRESENCE);
     }
-    tmp22 = someResult;
+    tmp21 = someResult;
   }
   if (null == rendererProps) {
     if (stateFromStores1) {
@@ -166,7 +166,7 @@ export default function UserProfileApplicationWidgetCard(userId) {
           if (!hasIdentity) {
             if (fetched) {
               if (canStartAuthorization) {
-                if (!tmp22) {
+                if (!tmp21) {
                   return null;
                 }
               }
@@ -178,93 +178,93 @@ export default function UserProfileApplicationWidgetCard(userId) {
   }
   const tmpResult4 = tmp(tmp2[15]);
   const result = tmpResult4.bindResolveFieldValue(resolutionContext);
-  const tmp20Result = trackUserProfileAction(widget(tmp2[30]), { title: str, leadingIcon: tmp21, onPress: tmp10Result });
-  let tmp28 = tmp20Result;
+  const tmp19Result = trackUserProfileAction(widget(tmp2[30]), { title: str, leadingIcon: tmp20, onPress: tmp9Result });
+  let tmp27 = tmp19Result;
   if (isEditing) {
     const obj6 = { style: tmp3.editingHeader, children: items3 };
-    items3 = [tmp20Result, ];
+    items3 = [tmp19Result, ];
     const obj7 = { widget };
     items3[1] = trackUserProfileAction(widget(tmp2[31]), obj7);
-    tmp28 = closure_8(c4, obj6);
+    tmp27 = closure_8(c4, obj6);
   }
   let layout1;
-  if (tmp18 != null) {
-    layout1 = tmp18.layout;
+  if (tmp17 != null) {
+    layout1 = tmp17.layout;
   }
-  ({ layoutName, header, topConfig, resolveFieldValue, numberFormat, compact, disableInteraction } = { layoutName: layout1, header: tmp28, topConfig: tmp18, resolveFieldValue: result, numberFormat: memo });
-  let tmp20Result3 = null;
+  ({ layoutName, header, topConfig, resolveFieldValue, numberFormat, compact, disableInteraction } = { layoutName: layout1, header: tmp27, topConfig: tmp17, resolveFieldValue: result, numberFormat: memo });
+  let tmp19Result3 = null;
   if (null != topConfig) {
     if (tmp(tmp2[7]).ApplicationWidgetLayoutName.WIDGET_TOP_HERO === layoutName) {
       const obj8 = { header, topConfig, resolveFieldValue, numberFormat, compact, disableInteraction };
-      tmp20Result3 = tmp20(tmp9(tmp2[8]), obj8);
+      tmp19Result3 = tmp19(tmp8(tmp2[8]), obj8);
     } else {
-      tmp20Result3 = null;
+      tmp19Result3 = null;
       if (tmp(tmp2[7]).ApplicationWidgetLayoutName.WIDGET_TOP_CONTAINED === layoutName) {
         const obj9 = { header, topConfig, resolveFieldValue, numberFormat, compact, disableInteraction };
-        tmp20Result3 = tmp20(tmp9(tmp2[9]), obj9);
+        tmp19Result3 = tmp19(tmp8(tmp2[9]), obj9);
       }
     }
   }
-  if (tmp19 != null) {
-    layout = tmp19.layout;
+  if (tmp18 != null) {
+    layout = tmp18.layout;
   }
-  let tmp20Result4 = null;
-  if (null != tmp19) {
+  let tmp19Result4 = null;
+  if (null != tmp18) {
     if (tmp(tmp2[7]).ApplicationWidgetLayoutName.WIDGET_BOTTOM_STATS === layout) {
-      const obj10 = { bottomConfig: tmp19, resolveFieldValue: result, numberFormat: memo };
-      tmp20Result4 = tmp20(tmp9(tmp2[10]), obj10);
+      const obj10 = { bottomConfig: tmp18, resolveFieldValue: result, numberFormat: memo };
+      tmp19Result4 = tmp19(tmp8(tmp2[10]), obj10);
     } else if (tmp(tmp2[7]).ApplicationWidgetLayoutName.WIDGET_BOTTOM_PROGRESS === layout) {
-      const obj11 = { bottomConfig: tmp19, resolveFieldValue: result };
-      tmp20Result4 = tmp20(tmp9(tmp2[11]), obj11);
+      const obj11 = { bottomConfig: tmp18, resolveFieldValue: result };
+      tmp19Result4 = tmp19(tmp8(tmp2[11]), obj11);
     } else {
-      tmp20Result4 = null;
+      tmp19Result4 = null;
       if (tmp(tmp2[7]).ApplicationWidgetLayoutName.WIDGET_BOTTOM_COLLECTION === layout) {
-        const obj12 = { bottomConfig: tmp19, resolveFieldValue: result };
-        tmp20Result4 = tmp20(tmp9(tmp2[12]), obj12);
+        const obj12 = { bottomConfig: tmp18, resolveFieldValue: result };
+        tmp19Result4 = tmp19(tmp8(tmp2[12]), obj12);
       }
     }
   }
-  let tmp35Result4 = null;
-  if (null != tmp20Result3) {
-    tmp35Result4 = null;
-    if (null != tmp20Result4) {
+  let tmp34Result4 = null;
+  if (null != tmp19Result3) {
+    tmp34Result4 = null;
+    if (null != tmp19Result4) {
       const obj13 = { style: cardStyle, children: items4 };
-      items4 = [tmp20Result3, , , , , ];
+      items4 = [tmp19Result3, , , , , ];
       const obj14 = { style: tmp3.divider };
-      const tmp9Result2 = widget(tmp2[32]);
+      const tmp8Result2 = widget(tmp2[32]);
       items4[1] = trackUserProfileAction(c4, obj14);
-      items4[2] = tmp20Result4;
-      let tmp38 = null;
+      items4[2] = tmp19Result4;
+      let tmp37 = null;
       if (stateFromStores1) {
-        tmp38 = null;
+        tmp37 = null;
         if (null == rendererProps) {
-          let tmp35Result;
+          let tmp34Result;
           if (isEditing) {
-            if (false === tmp16) {
+            if (false === tmp15) {
               if (fetched) {
                 const obj15 = { style: tmp3.authorization, children: items6 };
                 const obj16 = { style: tmp3.authorizationCopy, children: items5 };
                 const Text2 = tmp(tmp2[33]).Text;
                 const intl2 = tmp(tmp2[34]).intl;
-                const string = intl2.string;
+                const string2 = intl2.string;
                 const t = tmp(tmp2[34]).t;
-                const obj17 = { variant: "heading-xs/medium", color: "text-default", children: string(fetched && canStartAuthorization && hasAlreadyLinked && !tmp22 ? t["9WarGY"] : t.UDPRLO) };
+                const obj17 = { variant: "heading-xs/medium", color: "text-default", children: string2(fetched && canStartAuthorization && hasAlreadyLinked && !tmp21 ? t["9WarGY"] : t.UDPRLO) };
                 items5 = [trackUserProfileAction(Text2, obj17), ];
                 const Text3 = tmp(tmp2[33]).Text;
                 const intl3 = tmp(tmp2[34]).intl;
-                const string2 = intl3.string;
+                const string3 = intl3.string;
                 const t2 = tmp(tmp2[34]).t;
-                const obj18 = { variant: "body-xs/normal", color: "text-subtle", children: string2(fetched && canStartAuthorization && hasAlreadyLinked && !tmp22 ? t2.qgxnKe : t2["OW/2al"]) };
+                const obj18 = { variant: "body-xs/normal", color: "text-subtle", children: string3(fetched && canStartAuthorization && hasAlreadyLinked && !tmp21 ? t2.qgxnKe : t2["OW/2al"]) };
                 items5[1] = trackUserProfileAction(Text3, obj18);
                 items6 = [closure_8(c4, obj16), ];
                 const obj19 = { style: tmp3.authorizationButton, children: trackUserProfileAction(Button, obj20) };
                 Button = tmp(tmp2[35]).Button;
                 const intl4 = tmp(tmp2[34]).intl;
-                const string3 = intl4.string;
+                const string4 = intl4.string;
                 const t3 = tmp(tmp2[34]).t;
                 obj20 = {
                   size: "sm",
-                  text: string3(fetched && canStartAuthorization && hasAlreadyLinked && !tmp22 ? t3.vD60Pv : t3.S0W8Z5),
+                  text: string4(fetched && canStartAuthorization && hasAlreadyLinked && !tmp21 ? t3.vD60Pv : t3.S0W8Z5),
                   onPress: function handleConnect() {
                                   let str = "PRESS_APPLICATION_WIDGET_UNLINKED_CONNECT";
                                   const tmp = trackUserProfileAction;
@@ -278,14 +278,14 @@ export default function UserProfileApplicationWidgetCard(userId) {
                                 }
                 };
                 items6[1] = trackUserProfileAction(c4, obj19);
-                tmp35Result = tmp35(tmp37, obj15);
-                tmp38 = tmp35Result;
+                tmp34Result = tmp34(tmp36, obj15);
+                tmp37 = tmp34Result;
               }
             }
           }
-          tmp35Result = null;
+          tmp34Result = null;
           if (!isLoading) {
-            tmp35Result = null;
+            tmp34Result = null;
             if (!hasIdentity) {
               const obj21 = { style: items7, children: items8 };
               items7 = [, ];
@@ -293,19 +293,25 @@ export default function UserProfileApplicationWidgetCard(userId) {
               const obj22 = { size: "xs", color: widget(tmp2[6]).colors.TEXT_MUTED };
               const HourglassIcon = tmp(tmp2[36]).HourglassIcon;
               items8 = [trackUserProfileAction(HourglassIcon, obj22), ];
-              const obj23 = { variant: "body-sm/medium", color: "text-muted", style: tmp3.syncingCopy, children: intl.string(tmp(tmp2[34]).t.z5K4Uv) };
+              const obj23 = { variant: "body-sm/medium", color: "text-muted", style: tmp3.syncingCopy, children: string(z5K4Uv) };
               const Text = tmp(tmp2[33]).Text;
-              intl = tmp(tmp2[34]).intl;
+              const intl = tmp(tmp2[34]).intl;
+              string = intl.string;
+              if (null != canonicalGameId) {
+                z5K4Uv = tmp(tmp2[34]).t.z5K4Uv;
+              } else {
+                z5K4Uv = tmp(tmp2[34]).t["dHt+Mt"];
+              }
               items8[1] = trackUserProfileAction(Text, obj23);
-              tmp35Result = tmp35(tmp37, obj21);
+              tmp34Result = tmp34(tmp36, obj21);
             }
           }
         }
       }
-      items4[3] = tmp38;
-      let tmp35Result3 = null;
-      if (true === tmp16) {
-        tmp35Result3 = null;
+      items4[3] = tmp37;
+      let tmp34Result3 = null;
+      if (true === tmp15) {
+        tmp34Result3 = null;
         if (null == rendererProps) {
           const obj24 = { accessibilityRole: "button", accessibilityLabel: intl5.string(tmp(tmp2[34]).t.wzzjk9), hitSlop: 8, disabled: pending, onPress: refresh, style: tmp3.refresh, children: items9 };
           const PressableOpacity = tmp(tmp2[37]).PressableOpacity;
@@ -317,15 +323,15 @@ export default function UserProfileApplicationWidgetCard(userId) {
           const Text4 = tmp(tmp2[33]).Text;
           intl6 = tmp(tmp2[34]).intl;
           items9[1] = trackUserProfileAction(Text4, obj26);
-          tmp35Result3 = tmp35(PressableOpacity, obj24);
+          tmp34Result3 = tmp34(PressableOpacity, obj24);
         }
       }
-      items4[4] = tmp35Result3;
+      items4[4] = tmp34Result3;
       items4[5] = footer;
-      tmp35Result4 = tmp35(tmp9Result2, obj13);
+      tmp34Result4 = tmp34(tmp8Result2, obj13);
     }
   }
-  return tmp35Result4;
+  return tmp34Result4;
 };
 export function renderTopLayout(arg0) {
   let compact;
@@ -343,7 +349,7 @@ export function renderTopLayout(arg0) {
     if (ApplicationWidgetLayoutName.ApplicationWidgetLayoutName.WIDGET_TOP_HERO === layoutName) {
       const obj2 = { header, topConfig, resolveFieldValue, numberFormat, compact, disableInteraction };
       return metroImportDefault(UserProfileApplicationWidgetTopHeroLayoutDefault, obj2);
-    } else if (tmp5(14944).ApplicationWidgetLayoutName.WIDGET_TOP_CONTAINED === layoutName) {
+    } else if (tmp5(14969).ApplicationWidgetLayoutName.WIDGET_TOP_CONTAINED === layoutName) {
       const obj = { header, topConfig, resolveFieldValue, numberFormat, compact, disableInteraction };
       return metroImportDefault(UserProfileApplicationWidgetTopContainedLayoutDefault, obj);
     } else {

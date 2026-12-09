@@ -1,17 +1,17 @@
-// Module ID: 20442
-// Function ID: 20443
+// Module ID: 20501
+// Function ID: 20502
 // Name: GuildSettingsAuditLogStore
-// Dependencies: [20443, 5042, 5096, 5101, 5095, 5060, 1071, 1083, 12, 504, 572, 2]
+// Dependencies: [20502, 5057, 5111, 5116, 5110, 5075, 1071, 1083, 12, 504, 572, 2]
 
-// Module 20442 (GuildSettingsAuditLogStore)
+// Module 20501 (GuildSettingsAuditLogStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelRecord from "ChannelRecord" /* 5042 */;
-import GuildRoleRecord from "GuildRoleRecord" /* 5096 */;
-import AuditLogRecord2 from "AuditLogRecord" /* 20443 */;
-import GuildMemberStore from "GuildMemberStore" /* 5101 */;
-import GuildRoleStore from "GuildRoleStore" /* 5095 */;
-import GuildStore from "GuildStore" /* 5060 */;
+import ChannelRecord from "ChannelRecord" /* 5057 */;
+import GuildRoleRecord from "GuildRoleRecord" /* 5111 */;
+import AuditLogRecord2 from "AuditLogRecord" /* 20502 */;
+import GuildMemberStore from "GuildMemberStore" /* 5116 */;
+import GuildRoleStore from "GuildRoleStore" /* 5110 */;
+import GuildStore from "GuildStore" /* 5075 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;
@@ -26,7 +26,7 @@ let closure_12;
 let closure_14;
 let map1;
 let unpackModuleId;
-const f121757 = function(id) {
+const f122153 = function(id) {
   function shouldMergeEntries(items, action2, c1) {
     let isEqualResult = null != items && items.action === action2.action && items.targetId === action2.targetId && items.userId === action2.userId;
     if (isEqualResult) {
@@ -201,7 +201,7 @@ const f121757 = function(id) {
     items.unshift(tmp45);
   }
 };
-const f121759 = (userId) => userId.userId;
+const f122155 = (userId) => userId.userId;
 const AuditLogChange = AuditLogRecord2.AuditLogChange;
 let closure_4 = ChannelRecord.isGuildSelectableChannelType;
 const hasAnyPermission = GuildRoleRecord.hasAnyPermission;
@@ -358,7 +358,7 @@ let obj = {
     const items = [];
     let c1 = 0;
     const reversed = logs.reverse();
-    const item = reversed.forEach(f121757);
+    const item = reversed.forEach(f122153);
     ({ integrations: closure_18, webhooks: closure_20, guildScheduledEvents: closure_21, automodRules } = logs);
     if (automodRules == null) {
       automodRules = [];
@@ -395,7 +395,7 @@ let obj = {
       let items = [];
       let c1 = 0;
       const reversed = logs.reverse();
-      const item = reversed.forEach(f121757);
+      const item = reversed.forEach(f122153);
       let items1 = [];
       let num = 0;
       let tmp7 = items1;
@@ -445,7 +445,7 @@ let obj = {
           }
         });
       });
-      const iter = found.map(f121759);
+      const iter = found.map(f122155);
       closure_19 = iter.value();
     }
   },
@@ -483,7 +483,7 @@ let obj = {
           }
         });
       });
-      const iter = found.map(f121759);
+      const iter = found.map(f122155);
       closure_19 = iter.value();
     }
     return false;

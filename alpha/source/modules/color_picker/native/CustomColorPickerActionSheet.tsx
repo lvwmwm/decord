@@ -1,22 +1,22 @@
-// Module ID: 12395
-// Function ID: 12396
+// Module ID: 12431
+// Function ID: 12432
 // Name: CustomColorPickerActionSheet
-// Dependencies: [32, 19, 17, 21, 5189, 575, 12396, 1089, 1658, 12397, 5186, 671, 5620, 7599, 7598, 1113, 5725, 6916, 12, 12398, 1711, 2]
+// Dependencies: [32, 19, 17, 21, 5204, 575, 12432, 1089, 1659, 12433, 5201, 671, 5634, 7613, 7612, 1113, 5739, 6930, 12, 12434, 1712, 2]
 // Exports: default
 
-// Module 12395 (CustomColorPickerActionSheet)
+// Module 12431 (CustomColorPickerActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import _mod1711 from "module_1711" /* 1711 */;
-import ColorUtils from "ColorUtils" /* 5186 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
-import ColorPickerUtils from "ColorPickerUtils" /* 12397 */;
+import _mod1712 from "module_1712" /* 1712 */;
+import ColorUtils from "ColorUtils" /* 5201 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import ColorPickerUtils from "ColorPickerUtils" /* 12433 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -130,11 +130,11 @@ export default function CustomColorPickerActionSheet(arg0) {
       }
     }
   }, items);
-  const obj4 = onSelect(1658);
+  const obj4 = onSelect(1659);
   sharedValue = obj4.useSharedValue(h);
-  const obj6 = onSelect(1658);
+  const obj6 = onSelect(1659);
   const sharedValue1 = obj6.useSharedValue(s);
-  const obj8 = onSelect(1658);
+  const obj8 = onSelect(1659);
   const sharedValue2 = obj8.useSharedValue(v);
   let combined;
   if (suggestedColors != null) {
@@ -165,16 +165,16 @@ export default function CustomColorPickerActionSheet(arg0) {
     const obj = ActionSheetActionCreatorsDefault;
     obj.hideActionSheet();
   }, items2);
-  const BottomSheet = tmp2(7599).BottomSheet;
+  const BottomSheet = tmp2(7613).BottomSheet;
   if (onDismiss == null) {
     onDismiss = callback;
   }
   const obj5 = { onDismiss, startExpanded: true, header: sharedValue2(BottomSheetTitleHeader, obj7), children: tmp13(tmp14, obj10) };
   obj7 = { title: intl.string(onSelect(1113).t.WTqQ5e), trailing: sharedValue2(Button, obj9) };
-  BottomSheetTitleHeader = tmp2(7598).BottomSheetTitleHeader;
+  BottomSheetTitleHeader = tmp2(7612).BottomSheetTitleHeader;
   intl = tmp2(1113).intl;
   obj9 = { variant: actionButtonVariant, size: "sm", text: intl2.string(onSelect(1113).t.XqMe3N), onPress: callback1 };
-  Button = tmp2(5725).Button;
+  Button = tmp2(5739).Button;
   intl2 = tmp2(1113).intl;
   obj10 = { style: tmp.container, children: items3 };
   const obj11 = {
@@ -197,7 +197,7 @@ export default function CustomColorPickerActionSheet(arg0) {
     },
     maxLength: 7
   };
-  const TextInput = tmp2(6916).TextInput;
+  const TextInput = tmp2(6930).TextInput;
   intl3 = tmp2(1113).intl;
   items3 = [sharedValue2(TextInput, obj11), , ];
   const obj12 = {
@@ -234,11 +234,11 @@ export default function CustomColorPickerActionSheet(arg0) {
     saturation: sharedValue1,
     value: sharedValue2,
     onPanFinalize() {
-      const obj = _mod1711;
+      const obj = _mod1712;
       const obj2 = { h: sharedValue.get(), s: sharedValue1.get(), v: sharedValue2.get() };
       obj.scheduleOnRN(updateInputHexValueFromHsv, obj2);
     }
   };
-  items3[2] = sharedValue2(tmp16(12398), obj13);
+  items3[2] = sharedValue2(tmp16(12434), obj13);
   return sharedValue2(BottomSheet, obj5);
 };

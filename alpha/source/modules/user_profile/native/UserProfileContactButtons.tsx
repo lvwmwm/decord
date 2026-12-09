@@ -1,32 +1,32 @@
-// Module ID: 15867
-// Function ID: 15868
+// Module ID: 15894
+// Function ID: 15895
 // Name: UserProfileContactButtons
-// Dependencies: [19, 17, 5131, 1071, 21, 5189, 575, 5725, 7613, 8836, 15756, 504, 5245, 15868, 5910, 1113, 13558, 7960, 12131, 5620, 5758, 7957, 15870, 8045, 6742, 9047, 14632, 2]
+// Dependencies: [5, 19, 17, 5146, 1071, 21, 5204, 575, 5739, 7627, 8852, 15785, 504, 5259, 15895, 5924, 1113, 13582, 7974, 12166, 5634, 5772, 7971, 5915, 15897, 8059, 6756, 9063, 14657, 2]
 // Exports: default
 
-// Module 15867 (UserProfileContactButtons)
+// Module 15894 (UserProfileContactButtons)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
-import components_Button_Button from "components/Button/Button" /* 5725 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5758 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7957 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7960 */;
-import navigateToLastChannelDefault from "navigateToLastChannel" /* 12131 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13558 */;
-import ConfirmStartCall from "ConfirmStartCall" /* 14632 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import components_Button_Button from "components/Button/Button" /* 5739 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7974 */;
+import navigateToLastChannelDefault from "navigateToLastChannel" /* 12166 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13582 */;
+import ConfirmStartCall from "ConfirmStartCall" /* 14657 */;
+import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5131 */;
+import RelationshipStore from "RelationshipStore" /* 5146 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let dependencyMap;
+let c4, c5, closure_2, dependencyMap;
 
+let metroImportAll;
 let metroImportDefault;
-let metroRequire;
 let obj2;
 let obj3;
 function FlatFriendButton(label) {
@@ -48,10 +48,10 @@ function FlatFriendButton(label) {
   } else {
     CONTROL_SECONDARY_TEXT_DEFAULT = nativeDefault.colors.CONTROL_SECONDARY_TEXT_DEFAULT;
   }
-  const obj = { text: label, icon: metroRequire(icon, { color: CONTROL_SECONDARY_TEXT_DEFAULT, size: "xs" }), accessibilityLabel: label, variant: str, size: "md", grow: true };
+  const obj = { text: label, icon: metroImportDefault(icon, { color: CONTROL_SECONDARY_TEXT_DEFAULT, size: "xs" }), accessibilityLabel: label, variant: str, size: "md", grow: true };
   const Button = components_Button_Button.Button;
   const merged1 = Object.assign(merged);
-  return metroRequire(Button, obj);
+  return metroImportDefault(Button, obj);
 }
 function FriendRequestButton(user) {
   let ButtonComponent;
@@ -65,19 +65,19 @@ function FriendRequestButton(user) {
   let userDisplayName;
   ({ hasCustomProfileTheme, ButtonComponent } = user);
   const tmp = trackUserProfileAction;
-  const newestAnalyticsLocation = trackUserProfileAction(7613)().newestAnalyticsLocation;
-  let obj = user(8836);
+  const newestAnalyticsLocation = trackUserProfileAction(7627)().newestAnalyticsLocation;
+  let obj = user(8852);
   trackUserProfileAction = obj.useUserProfileAnalyticsContext().trackUserProfileAction;
   if (_location == null) {
     _location = newestAnalyticsLocation;
   }
   dependencyMap = { location: _location };
-  const tmp3Result = user(15756);
+  const tmp3Result = user(15785);
   const gameFriendsForUser = tmp3Result.useGameFriendsForUser(user.id);
-  const items = [userDisplayName];
+  const items = [RelationshipStore];
   const tmp3Result2 = user(504);
   stateFromStores = tmp3Result2.useStateFromStores(items, () => RelationshipStore.getRelationshipType(user.id));
-  const tmpResult = tmp(5245);
+  const tmpResult = tmp(5259);
   userDisplayName = tmpResult.useName(user);
   if (stateFromStores !== RelationshipTypes.FRIEND) {
     if (stateFromStores !== RelationshipTypes.BLOCKED) {
@@ -90,9 +90,9 @@ function FriendRequestButton(user) {
         let stringResult;
         let string2Result;
         if (stateFromStores === RelationshipTypes.PENDING_OUTGOING) {
-          UserPlusIcon = tmp3(15868).UserClockIcon;
+          UserPlusIcon = tmp3(15895).UserClockIcon;
         } else {
-          UserPlusIcon = tmp3(5910).UserPlusIcon;
+          UserPlusIcon = tmp3(5924).UserPlusIcon;
         }
         const intl = tmp3(1113).intl;
         const string = intl.string;
@@ -121,7 +121,7 @@ function FriendRequestButton(user) {
                       userDisplayName,
                       onConfirm() {
                           closure_1_1({ action: "CANCEL_FRIEND_REQUEST" });
-                          const obj = trackUserProfileAction(closure_2[17]);
+                          const obj = trackUserProfileAction(closure_2[18]);
                           obj.cancelFriendRequest(id.id, closure_1_2);
                         }
                     };
@@ -137,7 +137,7 @@ function FriendRequestButton(user) {
           hasCustomProfileTheme,
           isPending: tmp9
         };
-        return closure_6(ButtonComponent, obj2);
+        return closure_7(ButtonComponent, obj2);
       }
     }
   }
@@ -145,13 +145,13 @@ function FriendRequestButton(user) {
 }
 const View = react_native.View;
 const RelationshipTypes = Constants.RelationshipTypes;
-({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
+({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
 let createStyles = createStyles_mod;
 let obj = { threeButtonLayout: obj2, flexGrow: { flex: 1 }, iconButtonGroup: obj3 };
 obj2 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 };
 createStyles = createStyles.createStyles;
 obj3 = { flexDirection: "row", gap: nativeDefault.space.PX_12 };
-let closure_8 = createStyles(obj);
+let closure_9 = createStyles(obj);
 let result = size.fileFinishedImporting("modules/user_profile/native/UserProfileContactButtons.tsx");
 
 export default function UserProfileContactButtons(user) {
@@ -176,7 +176,6 @@ export default function UserProfileContactButtons(user) {
   let items3;
   let items4;
   let items5;
-  let navigationReplace;
   let obj10;
   let obj12;
   let obj16;
@@ -194,41 +193,117 @@ export default function UserProfileContactButtons(user) {
   user = user.user;
   ({ disableMessage, navigationReplace: importDefault, disableCalls, hasCustomProfileTheme, style } = user);
   let trackUserProfileAction;
+  let onPress;
+  function closeUserProfile() {
+    require("navigateToLastChannel")();
+    obj = require("ActionSheetActionCreators");
+    obj.hideAllActionSheets();
+    const obj2 = require("ModalActionCreators");
+    obj2.popAll();
+  }
+  let obj = function _handleMessage() {
+    let navigationReplace;
+    obj = _asyncToGenerator(async (arg0, value) => {
+      let closure_0;
+      let closure_1;
+      let obj6;
+      if (c5 === 2) {
+        c5 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp3 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          const obj3 = { value, done: true };
+          return obj3;
+        } else {
+          return { value: "JSON", done: null };
+        }
+      } else {
+        let c3;
+        try {
+          c5 = 2;
+          if (0 === c4) {
+            if (arg0 === 1) {
+              c5 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c5 = 3;
+              const obj4 = { value, done: true };
+              return obj4;
+            } else {
+              id = tmp4;
+              trackUserProfileAction({ action: "SEND_MESSAGE" });
+              closeUserProfile();
+              c3 = 1;
+              const obj5 = { recipientIds: id.id, navigationReplace };
+              c4 = 2;
+              c5 = 1;
+              const obj7 = { value: obj6.openPrivateChannel(obj5), done: false };
+              obj6 = tmp(closure_2[22]);
+              return obj7;
+            }
+          } else {
+            if (1 === c4) {
+              c3 = 0;
+              id = closure_2;
+              const obj2 = id(closure_2[23]);
+              const result = obj2.presentPrivateChannelOpenFailed(id);
+            } else if (arg0 === 1) {
+              c5 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c3 = 0;
+              c5 = 3;
+              obj = { value, done: true };
+              return obj;
+            } else {
+              c3 = 0;
+            }
+            c5 = 3;
+            return { value: "JSON", done: null };
+          }
+        } catch (tmp13) {
+          closure_2 = tmp13;
+          if (0 === c3) {
+            c5 = 3;
+            throw tmp13;
+          } else {
+            c4 = 1;
+          }
+        }
+      }
+    });
+    return obj(...arguments);
+  };
+  const tmp = user;
   const _location = user.location;
-  let obj = user(trackUserProfileAction[9]);
+  obj = user(trackUserProfileAction[10]);
   trackUserProfileAction = obj.useUserProfileAnalyticsContext().trackUserProfileAction;
-  const tmp3 = closure_8();
-  let obj2 = user(trackUserProfileAction[11]);
-  const items = [RelationshipStore];
+  const tmp3 = closure_9();
+  let obj2 = user(trackUserProfileAction[12]);
+  const items = [onPress];
   const stateFromStores = obj2.useStateFromStores(items, () => RelationshipStore.getRelationshipType(user.id));
-  let obj3 = user(trackUserProfileAction[10]);
+  let obj3 = user(trackUserProfileAction[11]);
   const gameFriendsForUser = obj3.useGameFriendsForUser(user.id);
   const tmp6 = require("usePrivateChannelCall")(user.id, false, () => {
     trackUserProfileAction({ action: "VOICE_CALL" });
     navigateToLastChannelDefault();
-    const obj = ActionSheetActionCreatorsDefault;
+    obj = ActionSheetActionCreatorsDefault;
     obj.hideAllActionSheets();
     const obj2 = ModalActionCreatorsDefault;
     obj2.popAll();
   });
-  let onPress = tmp6.handlePress;
+  onPress = tmp6.handlePress;
   ({ text, inCall, accessibilityHint } = tmp6);
   let str = "secondary";
   if (hasCustomProfileTheme) {
     str = "primary";
   }
-  const colors = tmp5(tmp2[6]).colors;
+  const colors = tmp5(tmp2[7]).colors;
   const tmp7 = hasCustomProfileTheme ? colors.WHITE : colors.CONTROL_SECONDARY_TEXT_DEFAULT;
   function handleMessage() {
-    trackUserProfileAction({ action: "SEND_MESSAGE" });
-    navigateToLastChannelDefault();
-    const obj = ActionSheetActionCreatorsDefault;
-    obj.hideAllActionSheets();
-    const obj2 = ModalActionCreatorsDefault;
-    obj2.popAll();
-    const obj3 = ChannelActionCreatorsDefault;
-    const obj4 = { recipientIds: user.id, navigationReplace: importDefault };
-    obj3.openPrivateChannel(obj4);
+    return obj(...arguments);
   }
   if (stateFromStores !== RelationshipTypes.FRIEND) {
     if (stateFromStores !== RelationshipTypes.BLOCKED) {
@@ -237,32 +312,32 @@ export default function UserProfileContactButtons(user) {
         if (0 === gameFriendsForUser.length) {
           let obj4 = { style: items1, children: items2 };
           items1 = [tmp3.threeButtonLayout, style];
-          const obj5 = { style: tmp3.flexGrow, children: closure_6(FriendRequestButton, obj6) };
+          let obj5 = { style: tmp3.flexGrow, children: closure_7(FriendRequestButton, obj6) };
           obj6 = { user, location: _location, hasCustomProfileTheme, ButtonComponent: FlatFriendButton };
-          items2 = [closure_6(onPress, obj5), ];
-          const obj7 = { style: tmp3.iconButtonGroup, children: items3 };
-          const obj8 = { icon: closure_6(user(trackUserProfileAction[24]).ChatIcon, obj9), accessibilityLabel: intl7.string(user(trackUserProfileAction[15]).t.zROXEV), accessibilityHint: formatToPlainString2(zFfSFQ2, obj10), variant: str, size: "md", onPress: handleMessage, disabled: disableMessage };
-          const IconButton = tmp(tmp2[23]).IconButton;
+          items2 = [closure_7(obj, obj5), ];
+          let obj7 = { style: tmp3.iconButtonGroup, children: items3 };
+          const obj8 = { icon: closure_7(tmp(trackUserProfileAction[26]).ChatIcon, obj9), accessibilityLabel: intl7.string(tmp(trackUserProfileAction[16]).t.zROXEV), accessibilityHint: formatToPlainString2(zFfSFQ2, obj10), variant: str, size: "md", onPress: handleMessage, disabled: disableMessage };
+          const IconButton = tmp(tmp2[25]).IconButton;
           obj9 = { color: tmp7, size: "xs" };
-          intl7 = tmp(tmp2[15]).intl;
-          const intl8 = tmp(tmp2[15]).intl;
+          intl7 = tmp(tmp2[16]).intl;
+          const intl8 = tmp(tmp2[16]).intl;
           formatToPlainString2 = intl8.formatToPlainString;
           obj10 = { name: tmp5Result.getName(user) };
-          zFfSFQ2 = tmp(tmp2[15]).t.zFfSFQ;
+          zFfSFQ2 = tmp(tmp2[16]).t.zFfSFQ;
           tmp5Result = require("UserUtils");
-          items3 = [closure_6(IconButton, obj8), ];
-          const obj11 = { icon: closure_6(user(trackUserProfileAction[25]).PhoneCallIcon, obj12), accessibilityLabel: intl9.string(user(trackUserProfileAction[15]).t.JJogjm), accessibilityHint, variant: str, size: "md", onPress, disabled: disableCalls };
-          const IconButton2 = tmp(tmp2[23]).IconButton;
+          items3 = [closure_7(IconButton, obj8), ];
+          const obj11 = { icon: closure_7(tmp(trackUserProfileAction[27]).PhoneCallIcon, obj12), accessibilityLabel: intl9.string(tmp(trackUserProfileAction[16]).t.JJogjm), accessibilityHint, variant: str, size: "md", onPress, disabled: disableCalls };
+          const IconButton2 = tmp(tmp2[25]).IconButton;
           obj12 = { color: tmp7, size: "xs" };
-          intl9 = tmp(tmp2[15]).intl;
-          const tmp16 = closure_6;
+          intl9 = tmp(tmp2[16]).intl;
+          const tmp16 = closure_7;
           if (accessibilityHint == null) {
-            const intl10 = tmp(tmp2[15]).intl;
-            accessibilityHint = intl10.string(tmp(tmp2[15]).t.focH1t);
+            const intl10 = tmp(tmp2[16]).intl;
+            accessibilityHint = intl10.string(tmp(tmp2[16]).t.focH1t);
           }
           if (!inCall) {
             onPress = () => {
-              const obj = ConfirmStartCall;
+              obj = ConfirmStartCall;
               return obj.confirmStartCall(fn);
             };
           }
@@ -270,7 +345,7 @@ export default function UserProfileContactButtons(user) {
             disableCalls = null == text;
           }
           items3[1] = tmp16(IconButton2, obj11);
-          items2[1] = closure_7(onPress, obj7);
+          items2[1] = closure_8(obj, obj7);
           tmp9Result = tmp14(tmp15, obj4, "three-button-group");
         }
         return tmp9Result;
@@ -278,37 +353,37 @@ export default function UserProfileContactButtons(user) {
     }
   }
   const obj13 = { style: items4, children: items5 };
-  items4 = [{ flexDirection: "row", gap: require("native").space.PX_12 }, style];
-  const obj15 = { style: { flex: 1 }, children: closure_6(Button, obj16) };
-  obj16 = { text: intl.string(user(trackUserProfileAction[15]).t.zROXEV), icon: closure_6(user(trackUserProfileAction[24]).ChatIcon, { color: tmp7, size: "xs" }), accessibilityLabel: intl2.string(user(trackUserProfileAction[15]).t.zROXEV), accessibilityHint: formatToPlainString(zFfSFQ, obj17), variant: str, size: "md", grow: true, onPress: handleMessage, disabled: disableMessage };
+  items4 = [{ flexDirection: "row", gap: tmp5(tmp2[7]).space.PX_12 }, style];
+  const obj15 = { style: { flex: 1 }, children: closure_7(Button, obj16) };
+  obj16 = { text: intl.string(tmp(trackUserProfileAction[16]).t.zROXEV), icon: closure_7(tmp(trackUserProfileAction[26]).ChatIcon, { color: tmp7, size: "xs" }), accessibilityLabel: intl2.string(tmp(trackUserProfileAction[16]).t.zROXEV), accessibilityHint: formatToPlainString(zFfSFQ, obj17), variant: str, size: "md", grow: true, onPress: handleMessage, disabled: disableMessage };
   ({ flexDirection: "row", gap: require("native").space.PX_12 });
-  Button = tmp(tmp2[7]).Button;
-  intl = tmp(tmp2[15]).intl;
-  intl2 = tmp(tmp2[15]).intl;
-  const intl3 = tmp(tmp2[15]).intl;
+  Button = tmp(tmp2[8]).Button;
+  intl = tmp(tmp2[16]).intl;
+  intl2 = tmp(tmp2[16]).intl;
+  const intl3 = tmp(tmp2[16]).intl;
   formatToPlainString = intl3.formatToPlainString;
   obj17 = { name: tmp5Result2.getName(user) };
-  zFfSFQ = tmp(tmp2[15]).t.zFfSFQ;
+  zFfSFQ = tmp(tmp2[16]).t.zFfSFQ;
   tmp5Result2 = require("UserUtils");
-  items5 = [closure_6(onPress, obj15), ];
-  const obj18 = { style: { flex: 1 }, children: closure_6(Button2, obj19) };
-  obj19 = { text: intl4.string(user(trackUserProfileAction[15]).t.JJogjm), icon: closure_6(user(trackUserProfileAction[25]).PhoneCallIcon, { color: tmp7, size: "xs" }), accessibilityLabel: intl5.string(user(trackUserProfileAction[15]).t.JJogjm), accessibilityHint: stringResult, variant: str, size: "md", grow: true, onPress: fn2, disabled: disableCalls || null == text };
-  Button2 = tmp(tmp2[7]).Button;
-  intl4 = tmp(tmp2[15]).intl;
-  intl5 = tmp(tmp2[15]).intl;
+  items5 = [closure_7(obj, obj15), ];
+  const obj18 = { style: { flex: 1 }, children: closure_7(Button2, obj19) };
+  obj19 = { text: intl4.string(tmp(trackUserProfileAction[16]).t.JJogjm), icon: closure_7(tmp(trackUserProfileAction[27]).PhoneCallIcon, { color: tmp7, size: "xs" }), accessibilityLabel: intl5.string(tmp(trackUserProfileAction[16]).t.JJogjm), accessibilityHint: stringResult, variant: str, size: "md", grow: true, onPress: fn2, disabled: disableCalls || null == text };
+  Button2 = tmp(tmp2[8]).Button;
+  intl4 = tmp(tmp2[16]).intl;
+  intl5 = tmp(tmp2[16]).intl;
   stringResult = accessibilityHint;
-  const tmp9 = closure_7;
+  const tmp9 = closure_8;
   if (accessibilityHint == null) {
-    const intl6 = tmp(tmp2[15]).intl;
-    stringResult = intl6.string(tmp(tmp2[15]).t.focH1t);
+    const intl6 = tmp(tmp2[16]).intl;
+    stringResult = intl6.string(tmp(tmp2[16]).t.focH1t);
   }
   fn2 = onPress;
   if (!inCall) {
     fn2 = () => {
-      const obj = ConfirmStartCall;
+      obj = ConfirmStartCall;
       return obj.confirmStartCall(fn);
     };
   }
-  items5[1] = closure_6(onPress, obj18);
+  items5[1] = closure_7(obj, obj18);
   tmp9Result = tmp9(tmp10, obj13, "two-button-group");
 };

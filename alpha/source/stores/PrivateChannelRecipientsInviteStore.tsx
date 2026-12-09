@@ -1,23 +1,23 @@
-// Module ID: 15625
-// Function ID: 15626
+// Module ID: 15654
+// Function ID: 15655
 // Name: PrivateChannelRecipientsInviteStore
-// Dependencies: [5609, 8570, 5042, 5038, 5861, 6116, 5101, 5060, 5131, 1389, 1071, 2158, 5245, 8966, 504, 572, 2]
+// Dependencies: [5623, 8585, 5057, 5053, 5875, 6130, 5116, 5075, 5146, 1389, 1071, 2159, 5259, 8982, 504, 572, 2]
 
-// Module 15625 (PrivateChannelRecipientsInviteStore)
+// Module 15654 (PrivateChannelRecipientsInviteStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import StringUtils from "StringUtils" /* 2158 */;
-import ChannelRecord from "ChannelRecord" /* 5042 */;
-import UserUtilsDefault from "UserUtils" /* 5245 */;
-import UserSearchManagerDefault from "UserSearchManager" /* 8966 */;
-import ExperimentStore from "ExperimentStore" /* 5609 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8570 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import ConsentStore from "ConsentStore" /* 5861 */;
-import FrecencyStore from "FrecencyStore" /* 6116 */;
-import GuildMemberStore from "GuildMemberStore" /* 5101 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import RelationshipStore from "RelationshipStore" /* 5131 */;
+import StringUtils from "StringUtils" /* 2159 */;
+import ChannelRecord from "ChannelRecord" /* 5057 */;
+import UserUtilsDefault from "UserUtils" /* 5259 */;
+import UserSearchManagerDefault from "UserSearchManager" /* 8982 */;
+import ExperimentStore from "ExperimentStore" /* 5623 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8585 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import ConsentStore from "ConsentStore" /* 5875 */;
+import FrecencyStore from "FrecencyStore" /* 6130 */;
+import GuildMemberStore from "GuildMemberStore" /* 5116 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import RelationshipStore from "RelationshipStore" /* 5146 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

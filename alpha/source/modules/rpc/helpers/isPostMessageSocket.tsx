@@ -1,11 +1,11 @@
-// Module ID: 7731
-// Function ID: 7732
+// Module ID: 7745
+// Function ID: 7746
 // Name: isPostMessageSocket
-// Dependencies: [5869, 2]
+// Dependencies: [5883, 2]
 // Exports: default
 
-// Module 7731 (isPostMessageSocket)
-import Constants from "Constants" /* 5869 */;
+// Module 7745 (isPostMessageSocket)
+import Constants from "Constants" /* 5883 */;
 import size from "module_2" /* 2 */;
 
 const TransportTypes = Constants.TransportTypes;

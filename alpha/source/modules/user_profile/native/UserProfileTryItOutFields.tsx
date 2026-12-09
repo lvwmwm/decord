@@ -1,16 +1,16 @@
-// Module ID: 16532
-// Function ID: 16533
+// Module ID: 16582
+// Function ID: 16583
 // Name: UserProfileTryItOutFields
-// Dependencies: [19, 17, 1071, 21, 5189, 575, 16533, 8211, 16534, 8655, 16451, 16535, 16536, 1113, 3368, 16537, 16505, 16540, 16541, 16544, 2]
+// Dependencies: [19, 17, 1071, 21, 5204, 575, 16583, 8227, 16584, 8671, 16478, 16522, 16520, 1113, 3369, 16585, 16555, 16586, 16587, 16588, 2]
 // Exports: default
 
-// Module 16532 (UserProfileTryItOutFields)
+// Module 16582 (UserProfileTryItOutFields)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -25,7 +25,6 @@ let closure_8 = createStyles.createStyles(obj);
 const result = size.fileFinishedImporting("modules/user_profile/native/UserProfileTryItOutFields.tsx");
 
 export default function UserProfileTryItOutFields(initialTarget) {
-  let TryItOutEditableTileAvatarButton;
   let currentUser;
   let intl;
   let intl2;
@@ -41,7 +40,8 @@ export default function UserProfileTryItOutFields(initialTarget) {
   let secondaryColor;
   let tmp13;
   let tmp2Result;
-  let tmp2Result2;
+  let tmp2Result3;
+  let tmp2Result4;
   ({ currentUser, mode } = initialTarget);
   initialTarget = initialTarget.initialTarget;
   let onPress;
@@ -116,11 +116,11 @@ export default function UserProfileTryItOutFields(initialTarget) {
     };
   }
   items1[1] = tmp12(EditableTileGroup2, obj5);
-  const obj7 = { heading: intl3.string(mode(onPress[13]).t.Vgdusv), showNitroIcon: true, children: tmp12(tmp2Result2, obj8) };
+  const obj7 = { heading: intl3.string(mode(onPress[13]).t.Vgdusv), showNitroIcon: true, children: tmp12(tmp2Result3, obj8) };
   const EditableTileGroup3 = tmp6(tmp3[12]).EditableTileGroup;
   intl3 = tmp6(tmp3[13]).intl;
   obj8 = { user: currentUser, onPress: fn4 };
-  tmp2Result2 = initialTarget(onPress[18]);
+  tmp2Result3 = initialTarget(onPress[18]);
   if ("edit" !== mode) {
     fn4 = () => {
       const obj = mode(fn[16]);
@@ -128,11 +128,11 @@ export default function UserProfileTryItOutFields(initialTarget) {
     };
   }
   items1[2] = tmp12(EditableTileGroup3, obj7);
-  const obj9 = { heading: intl4.string(mode(onPress[13]).t.Dt3ZUr), showNitroIcon: true, children: tmp12(TryItOutEditableTileAvatarButton, obj10) };
+  const obj9 = { heading: intl4.string(mode(onPress[13]).t.Dt3ZUr), showNitroIcon: true, children: tmp12(tmp2Result4, obj10) };
   const EditableTileGroup4 = tmp6(tmp3[12]).EditableTileGroup;
   intl4 = tmp6(tmp3[13]).intl;
   obj10 = { user: currentUser, onPress: fn5 };
-  TryItOutEditableTileAvatarButton = tmp6(tmp3[19]).TryItOutEditableTileAvatarButton;
+  tmp2Result4 = initialTarget(onPress[19]);
   if ("edit" !== mode) {
     fn5 = () => {
       const obj = mode(fn[16]);

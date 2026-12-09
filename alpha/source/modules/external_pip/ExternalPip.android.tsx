@@ -1,11 +1,11 @@
-// Module ID: 5507
-// Function ID: 5508
+// Module ID: 5521
+// Function ID: 5522
 // Name: ExternalPip
-// Dependencies: [5508, 5509, 2]
+// Dependencies: [5522, 5523, 2]
 
-// Module 5507 (ExternalPip)
-import getExternalPipTileNativeId from "getExternalPipTileNativeId" /* 5509 */;
-import react_native from "react-native" /* 5508 */;
+// Module 5521 (ExternalPip)
+import getExternalPipTileNativeId from "getExternalPipTileNativeId" /* 5523 */;
+import react_native from "react-native" /* 5522 */;
 import size_mod from "module_2" /* 2 */;
 
 const isSupported = react_native.getConstants().isSupported;

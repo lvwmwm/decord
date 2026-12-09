@@ -1,23 +1,23 @@
-// Module ID: 8485
-// Function ID: 8486
+// Module ID: 8500
+// Function ID: 8501
 // Name: RoleSubscriptionPurchaseSystemMessage
-// Dependencies: [5038, 5060, 1071, 6495, 8410, 8444, 8445, 8439, 1419, 1416, 8412, 1113, 8414, 2]
+// Dependencies: [5053, 5075, 1071, 6509, 8425, 8459, 8460, 8454, 1418, 1416, 8427, 1113, 8429, 2]
 // Exports: createRoleSubscriptionPurchaseSystemMessage
 
-// Module 8485 (RoleSubscriptionPurchaseSystemMessage)
+// Module 8500 (RoleSubscriptionPurchaseSystemMessage)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import utils_AvatarUtils from "utils/AvatarUtils" /* 1419 */;
-import useMessageAuthor from "useMessageAuthor" /* 6495 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8410 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8412 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8414 */;
-import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8439 */;
-import useIsStickerReplyEnabled from "useIsStickerReplyEnabled" /* 8444 */;
-import transformSticker2 from "transformSticker" /* 8445 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import GuildStore from "GuildStore" /* 5060 */;
+import utils_AvatarUtils from "utils/AvatarUtils" /* 1418 */;
+import useMessageAuthor from "useMessageAuthor" /* 6509 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8425 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8427 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8429 */;
+import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8454 */;
+import useIsStickerReplyEnabled from "useIsStickerReplyEnabled" /* 8459 */;
+import transformSticker2 from "transformSticker" /* 8460 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import GuildStore from "GuildStore" /* 5075 */;
 import size from "module_2" /* 2 */;
 
 const SystemChannelFlags = Constants.SystemChannelFlags;

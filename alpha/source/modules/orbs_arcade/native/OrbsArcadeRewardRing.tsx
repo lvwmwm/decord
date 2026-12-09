@@ -1,18 +1,18 @@
-// Module ID: 17091
-// Function ID: 17092
+// Module ID: 17102
+// Function ID: 17103
 // Name: OrbsArcadeRewardRing
-// Dependencies: [19, 17, 21, 1658, 8048, 2]
+// Dependencies: [19, 17, 21, 1659, 8062, 2]
 // Exports: default
 
-// Module 17091 (OrbsArcadeRewardRing)
+// Module 17102 (OrbsArcadeRewardRing)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import inlineStyles from "inlineStyles" /* 8048 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import inlineStyles from "inlineStyles" /* 8062 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
-const module_1658 = _mod1658;
+const module_1659 = _mod1659;
 
 function RingArc(arcLength) {
   let color;
@@ -24,7 +24,7 @@ function RingArc(arcLength) {
   let tmp3;
   arcLength = arcLength.arcLength;
   ({ d, color, progress, strokeWidth } = arcLength);
-  let obj = _mod1658;
+  let obj = _mod1659;
   const items = [closure_5, arcLength, progress];
   let c0;
   let c1;
@@ -48,7 +48,7 @@ function RingArc(arcLength) {
 }
 const StyleSheet = react_native.StyleSheet;
 const jsx = Fragment.jsx;
-let closure_4 = module_1658.createAnimatedComponent(inlineStyles.Path);
+let closure_4 = module_1659.createAnimatedComponent(inlineStyles.Path);
 let closure_5 = { code: "(function OrbsArcadeRewardRingTsx1(){let[arcLength,progress]=this.__closure;return{strokeDashoffset:arcLength*(1-progress.get()),strokeOpacity:progress.get()>0?1:0};})" };
 let result = size.fileFinishedImporting("modules/orbs_arcade/native/OrbsArcadeRewardRing.tsx");
 

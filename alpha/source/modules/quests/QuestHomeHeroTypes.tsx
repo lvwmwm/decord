@@ -1,14 +1,14 @@
-// Module ID: 9801
-// Function ID: 9802
+// Module ID: 9817
+// Function ID: 9818
 // Name: QuestHomeHeroTypes
-// Dependencies: [9782, 9643, 1244, 9802, 2]
+// Dependencies: [9798, 9659, 1244, 9818, 2]
 // Exports: questHomeHeroFromServer
 
-// Module 9801 (QuestHomeHeroTypes)
+// Module 9817 (QuestHomeHeroTypes)
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import QuestServerUtils from "QuestServerUtils" /* 9643 */;
-import AssetUtils from "AssetUtils" /* 9782 */;
-import QuestHomeHeroCta from "QuestHomeHeroCta" /* 9802 */;
+import QuestServerUtils from "QuestServerUtils" /* 9659 */;
+import AssetUtils from "AssetUtils" /* 9798 */;
+import QuestHomeHeroCta from "QuestHomeHeroCta" /* 9818 */;
 import size from "module_2" /* 2 */;
 
 function questSeriesFromServer(quest_series) {
@@ -20,7 +20,7 @@ function questSeriesFromServer(quest_series) {
     const tmp3 = require;
     if (obj2.isQuestWithKnownConfigVersion(obj)) {
       const obj3 = { rewardQuest: tmp3Result.questWithUserStatusFromServer(obj) };
-      tmp3Result = tmp3(9643);
+      tmp3Result = tmp3(9659);
       return obj3;
     }
   } catch (tmp7) {

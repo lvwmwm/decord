@@ -1,10 +1,10 @@
-// Module ID: 5307
-// Function ID: 5308
+// Module ID: 5321
+// Function ID: 5322
 // Name: useRivePlayback
 // Dependencies: [19, 17, 2]
 // Exports: useRivePlayback
 
-// Module 5307 (useRivePlayback)
+// Module 5321 (useRivePlayback)
 import react_native from "react-native" /* 17 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;

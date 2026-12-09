@@ -1,10 +1,10 @@
-// Module ID: 6892
-// Function ID: 6893
+// Module ID: 6906
+// Function ID: 6907
 // Name: TableRadioGroup
-// Dependencies: [32, 19, 1071, 21, 6893, 6894, 6895, 2]
+// Dependencies: [32, 19, 1071, 21, 6907, 6908, 6909, 2]
 // Exports: TableRadioGroup
 
-// Module 6892 (TableRadioGroup)
+// Module 6906 (TableRadioGroup)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
@@ -79,7 +79,7 @@ export function TableRadioGroup(arg0) {
       return selectedValue;
     }
   }), items);
-  jsx = obj.useContext(onChange(6893).RedesignCompatContext);
+  jsx = obj.useContext(onChange(6907).RedesignCompatContext);
   const items1 = [tmp, onChange];
   onSelect = obj.useCallback((arg0) => {
     const tmp = closure_1;
@@ -108,6 +108,6 @@ export function TableRadioGroup(arg0) {
     })
   });
   Children = obj.Children;
-  const TableRowGroup = onChange(6894).TableRowGroup;
+  const TableRowGroup = onChange(6908).TableRowGroup;
   return <Provider value={react.useMemo(() => ({ selectedValue, onSelect }), items2)}>{null}</Provider>;
 }

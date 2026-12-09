@@ -1,15 +1,15 @@
-// Module ID: 14773
-// Function ID: 14774
+// Module ID: 14798
+// Function ID: 14799
 // Name: useCanGiftProduct
-// Dependencies: [8666, 8301, 8300, 2179, 2117, 2192, 2]
+// Dependencies: [8682, 8317, 8316, 2180, 2118, 2193, 2]
 // Exports: useCanGiftProduct
 
-// Module 14773 (useCanGiftProduct)
-import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
-import BillingPlatformUtils from "BillingPlatformUtils" /* 2192 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8300 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8301 */;
-import useCurrentUser from "useCurrentUser" /* 8666 */;
+// Module 14798 (useCanGiftProduct)
+import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
+import BillingPlatformUtils from "BillingPlatformUtils" /* 2193 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8316 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8317 */;
+import useCurrentUser from "useCurrentUser" /* 8682 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/collectibles/hooks/useCanGiftProduct.tsx");
@@ -36,7 +36,7 @@ export function useCanGiftProduct(product) {
     result = result2;
   }
   if (!result) {
-    result = product.type === tmp(2117).CollectiblesItemType.EXTERNAL_SKU;
+    result = product.type === tmp(2118).CollectiblesItemType.EXTERNAL_SKU;
   }
   if (!result) {
     let currency;

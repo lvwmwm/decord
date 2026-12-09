@@ -1,9 +1,9 @@
-// Module ID: 2148
-// Function ID: 2149
+// Module ID: 2149
+// Function ID: 2150
 // Name: CompanyRecord
 // Dependencies: [1409, 2]
 
-// Module 2148 (CompanyRecord)
+// Module 2149 (CompanyRecord)
 import Record from "Record" /* 1409 */;
 import size from "module_2" /* 2 */;
 

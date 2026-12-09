@@ -1,11 +1,11 @@
-// Module ID: 14243
-// Function ID: 14244
+// Module ID: 14267
+// Function ID: 14268
 // Name: getPostMessageJavaScript
-// Dependencies: [14242, 2]
+// Dependencies: [14266, 2]
 // Exports: default
 
-// Module 14243 (getPostMessageJavaScript)
-import EmbeddedAppConstants from "EmbeddedAppConstants" /* 14242 */;
+// Module 14267 (getPostMessageJavaScript)
+import EmbeddedAppConstants from "EmbeddedAppConstants" /* 14266 */;
 import size from "module_2" /* 2 */;
 
 let closure_0 = EmbeddedAppConstants.EMBEDDED_APP_FRAME_ELEMENT_ID;

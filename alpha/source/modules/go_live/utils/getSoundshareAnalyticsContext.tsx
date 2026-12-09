@@ -1,11 +1,11 @@
-// Module ID: 15450
-// Function ID: 15451
+// Module ID: 15476
+// Function ID: 15477
 // Name: getSoundshareAnalyticsContext
-// Dependencies: [2144, 2]
+// Dependencies: [2145, 2]
 // Exports: default
 
-// Module 15450 (getSoundshareAnalyticsContext)
-import RunningGameStore from "RunningGameStore" /* 2144 */;
+// Module 15476 (getSoundshareAnalyticsContext)
+import RunningGameStore from "RunningGameStore" /* 2145 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/go_live/utils/getSoundshareAnalyticsContext.tsx");

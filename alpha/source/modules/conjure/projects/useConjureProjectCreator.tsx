@@ -1,18 +1,18 @@
-// Module ID: 15057
-// Function ID: 15058
+// Module ID: 15083
+// Function ID: 15084
 // Name: useConjureProjectCreator
-// Dependencies: [19, 1389, 7753, 1113, 4340, 13557, 504, 11823, 5245, 2]
+// Dependencies: [19, 1389, 7767, 1113, 4345, 13581, 504, 11857, 5259, 2]
 // Exports: default, getConjureProjectCreatorLabel
 
-// Module 15057 (useConjureProjectCreator)
+// Module 15083 (useConjureProjectCreator)
 import intl3 from "intl" /* 1113 */;
-import _modDef4340 from "module_4340" /* 4340 */;
-import UserUtils from "UserUtils" /* 5245 */;
-import conjureMessageAuthors from "conjureMessageAuthors" /* 11823 */;
-import ListUtils from "ListUtils" /* 13557 */;
+import _modDef4345 from "module_4345" /* 4345 */;
+import UserUtils from "UserUtils" /* 5259 */;
+import conjureMessageAuthors from "conjureMessageAuthors" /* 11857 */;
+import ListUtils from "ListUtils" /* 13581 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureChatStore from "ConjureChatStore" /* 7753 */;
+import ConjureChatStore from "ConjureChatStore" /* 7767 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -111,12 +111,12 @@ export default function useConjureProjectCreator(project) {
       if (0 === mapped.length) {
         const intl2 = tmp4(1113).intl;
         const obj3 = { creator: name };
-        formatToPlainStringResult = intl2.formatToPlainString(_modDef4340.t5RWBS, obj3);
+        formatToPlainStringResult = intl2.formatToPlainString(_modDef4345.t5RWBS, obj3);
       } else {
         const intl = tmp4(1113).intl;
         const formatToPlainString = intl.formatToPlainString;
         const obj4 = { creator: name, collaborators: tmp4Result.getListSummaryLabel(mapped) };
-        const prop = _modDef4340["b5uCe/"];
+        const prop = _modDef4345["b5uCe/"];
         tmp4Result = ListUtils;
         formatToPlainStringResult = formatToPlainString(prop, obj4);
       }
@@ -131,12 +131,12 @@ export function getConjureProjectCreatorLabel(creator, names) {
   if (0 === names.length) {
     const intl2 = intl3.intl;
     const obj3 = { creator };
-    formatToPlainStringResult = intl2.formatToPlainString(_modDef4340.t5RWBS, obj3);
+    formatToPlainStringResult = intl2.formatToPlainString(_modDef4345.t5RWBS, obj3);
   } else {
     const intl = intl3.intl;
     const formatToPlainString = intl.formatToPlainString;
     const obj = { creator, collaborators: obj2.getListSummaryLabel(names) };
-    const prop = _modDef4340["b5uCe/"];
+    const prop = _modDef4345["b5uCe/"];
     obj2 = ListUtils;
     formatToPlainStringResult = formatToPlainString(prop, obj);
   }

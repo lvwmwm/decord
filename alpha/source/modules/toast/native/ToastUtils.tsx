@@ -1,28 +1,30 @@
-// Module ID: 5901
-// Function ID: 5902
+// Module ID: 5915
+// Function ID: 5916
 // Name: ToastUtils
-// Dependencies: [1071, 5902, 1113, 5905, 5910, 5912, 5914, 5916, 5918, 5920, 5922, 1416, 5924, 5927, 1271, 5929, 2]
-// Exports: communityAdminOnly, communityRequirementSatisfied, memberOrRoleAddedToast, memberOrRoleRemovedToast, presentAddedFriendToast, presentCommandCopied, presentCopiedToClipboard, presentEmoji, presentError, presentFailedToast, presentFeedbackSent, presentFriendRequestAcceptedToast, presentFriendRequestIgnoredToast, presentGameFriendRequestAcceptedToast, presentGameFriendRequestIgnoredToast, presentGifSaved, presentGuildRoleSubscriptionTrialTierMonthCost, presentIdCopied, presentImageSaved, presentInviteSent, presentLinkCopied, presentMessageCopied, presentMessageIdCopied, presentNoiseCancellation, presentNoiseCancellationError, presentPostIdCopied, presentTimestamp, presentUserPronouns, presentUsernameCopied, presentVideoSaved, presentVoiceActivityDetectionError, roleCreateFailedToast, roleCreatedToast, roleIdCopied, roleTemplateAppliedToast, showMaxGroupMembers, showSafetySuccess, showTransferOwnershipSuccess, showVerificationSent, showVoiceRecordingFailed, transferOwnershipProtected, unverifiedVoiceGate
+// Dependencies: [1071, 5916, 1113, 5919, 5924, 5926, 5928, 5930, 5932, 5934, 5936, 1416, 5938, 5941, 1271, 5943, 2]
+// Exports: communityAdminOnly, communityRequirementSatisfied, memberOrRoleAddedToast, memberOrRoleRemovedToast, presentAddedFriendToast, presentCollectiblesPurchasesLoadFailed, presentCommandCopied, presentCopiedToClipboard, presentEmoji, presentError, presentFailedToast, presentFeedbackSent, presentFriendRequestAcceptedToast, presentFriendRequestIgnoredToast, presentGameFriendRequestAcceptedToast, presentGameFriendRequestIgnoredToast, presentGifSaved, presentGuildRoleSubscriptionTrialTierMonthCost, presentIdCopied, presentImageSaved, presentInviteSent, presentLinkCopied, presentMessageCopied, presentMessageIdCopied, presentMessageJumpLoadFailed, presentMessagesLoadFailed, presentNoiseCancellation, presentNoiseCancellationError, presentPinsLoadFailed, presentPostIdCopied, presentPrivateChannelOpenFailed, presentTimestamp, presentUserNoteSaveFailed, presentUserPronouns, presentUsernameCopied, presentVideoSaved, presentVoiceActivityDetectionError, roleCreateFailedToast, roleCreatedToast, roleIdCopied, roleTemplateAppliedToast, showMaxGroupMembers, showSafetySuccess, showTransferOwnershipSuccess, showVerificationSent, showVoiceRecordingFailed, transferOwnershipProtected, unverifiedVoiceGate
 
-// Module 5901 (ToastUtils)
-import Constants from "Constants" /* 1071 */;
+// Module 5915 (ToastUtils)
 import intl7 from "intl" /* 1113 */;
 import v1 from "v1" /* 1271 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5902 */;
-import FriendsIcon from "FriendsIcon" /* 5905 */;
-import UserPlatformIcon from "UserPlatformIcon" /* 5912 */;
-import UserMinusIcon from "UserMinusIcon" /* 5914 */;
-import LinkIcon from "LinkIcon" /* 5916 */;
-import SendMessageIcon from "SendMessageIcon" /* 5918 */;
-import CopyIcon from "CopyIcon" /* 5920 */;
-import DownloadIcon from "DownloadIcon" /* 5922 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5924 */;
-import TrashIcon from "TrashIcon" /* 5927 */;
-import ClockIcon from "ClockIcon" /* 5929 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5916 */;
+import FriendsIcon from "FriendsIcon" /* 5919 */;
+import UserPlatformIcon from "UserPlatformIcon" /* 5926 */;
+import UserMinusIcon from "UserMinusIcon" /* 5928 */;
+import LinkIcon from "LinkIcon" /* 5930 */;
+import SendMessageIcon from "SendMessageIcon" /* 5932 */;
+import CopyIcon from "CopyIcon" /* 5934 */;
+import DownloadIcon from "DownloadIcon" /* 5936 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5938 */;
+import TrashIcon from "TrashIcon" /* 5941 */;
+import ClockIcon from "ClockIcon" /* 5943 */;
+import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
-const VerificationCriteria = Constants.VerificationCriteria;
+let c3;
+let closure_4;
+({ AbortCodes: c3, VerificationCriteria: closure_4 } = Constants);
 const result = size.fileFinishedImporting("modules/toast/native/ToastUtils.tsx");
 
 export function presentAddedFriendToast() {
@@ -48,7 +50,7 @@ export function presentFriendRequestAcceptedToast(dependencyMap) {
     const obj = { username: dependencyMap.username };
     stringResult = intl.formatToPlainString(intl7.t.b3eoD4, obj);
   }
-  const obj2 = { text: stringResult, icon: tmp3(5910).UserPlusIcon, iconColor: "status-positive" };
+  const obj2 = { text: stringResult, icon: tmp3(5924).UserPlusIcon, iconColor: "status-positive" };
   open("TOAST_FRIEND_REQUEST_ACCEPTED", obj2);
 }
 export function presentGameFriendRequestAcceptedToast() {
@@ -257,11 +259,11 @@ export function unverifiedVoiceGate(check) {
     stringResult = intl4.string(intl7.t.vdSOpz);
   } else if (tmp4) {
     const intl3 = intl7.intl;
-    const obj2 = { min: VerificationCriteria.MEMBER_AGE };
+    const obj2 = { min: constants2.MEMBER_AGE };
     stringResult = intl3.formatToPlainString(intl7.t.v1ktYb, obj2);
   } else if (tmp3) {
     const intl2 = intl7.intl;
-    const obj3 = { min: VerificationCriteria.ACCOUNT_AGE };
+    const obj3 = { min: constants2.ACCOUNT_AGE };
     stringResult = intl2.formatToPlainString(intl7.t.sncw41, obj3);
   } else {
     if (missingVerificationRole) {
@@ -348,6 +350,51 @@ export function roleCreateFailedToast() {
   ToastActionCreatorsDefault;
   intl = intl7.intl;
   open("ROLE_CREATION_FAILED", obj);
+}
+export function presentCollectiblesPurchasesLoadFailed() {
+  const intl = intl7.intl;
+  const stringResult = intl.string(intl7.t.XoiBXs);
+  const obj = ToastActionCreatorsDefault;
+  obj.open("COLLECTIBLES_PURCHASES_LOAD_FAILED", { text: stringResult, variant: "critical" });
+}
+export function presentPrivateChannelOpenFailed(body) {
+  let code;
+  if (body != null) {
+    body = body.body;
+    if (body != null) {
+      code = body.code;
+    }
+  }
+  if (code !== constants.QUARANTINED) {
+    const intl = intl7.intl;
+    const obj2 = { text: intl.string(intl7.t["18TrKr"]), variant: "critical" };
+    const obj = ToastActionCreatorsDefault;
+    obj.open("PRIVATE_CHANNEL_OPEN_FAILED", obj2);
+  }
+}
+export function presentUserNoteSaveFailed() {
+  const intl = intl7.intl;
+  const stringResult = intl.string(intl7.t.iQTVdR);
+  const obj = ToastActionCreatorsDefault;
+  obj.open("USER_NOTE_SAVE_FAILED", { text: stringResult, variant: "critical" });
+}
+export function presentPinsLoadFailed() {
+  const intl = intl7.intl;
+  const stringResult = intl.string(intl7.t.MmBKoa);
+  const obj = ToastActionCreatorsDefault;
+  obj.open("PINS_LOAD_FAILED", { text: stringResult, variant: "critical" });
+}
+export function presentMessagesLoadFailed() {
+  const intl = intl7.intl;
+  const stringResult = intl.string(intl7.t["1zUvlw"]);
+  const obj = ToastActionCreatorsDefault;
+  obj.open("MESSAGES_LOAD_FAILED", { text: stringResult, variant: "critical" });
+}
+export function presentMessageJumpLoadFailed() {
+  const intl = intl7.intl;
+  const stringResult = intl.string(intl7.t.cI9c1r);
+  const obj = ToastActionCreatorsDefault;
+  obj.open("MESSAGES_LOAD_FAILED", { text: stringResult, variant: "critical" });
 }
 export function presentFailedToast(intl) {
   const obj = ToastActionCreatorsDefault;

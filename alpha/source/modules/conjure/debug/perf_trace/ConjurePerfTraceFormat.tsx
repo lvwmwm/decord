@@ -1,13 +1,13 @@
-// Module ID: 19344
-// Function ID: 19345
+// Module ID: 19396
+// Function ID: 19397
 // Name: ConjurePerfTraceFormat
-// Dependencies: [32, 19345, 7824, 19346, 2]
+// Dependencies: [32, 19397, 7838, 19398, 2]
 // Exports: formatDuration, formatSpanCount, formatTokens, perfCategoryTotal, perfNodeSections, perfNodeTimeLabel, perfSmallerLabel, perfTickLabel, perfTraceDuration, perfTraceSummary
 
-// Module 19344 (ConjurePerfTraceFormat)
-import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7824 */;
-import ConjurePerfTraceRounding from "ConjurePerfTraceRounding" /* 19345 */;
-import ConjureTimeFormat from "ConjureTimeFormat" /* 19346 */;
+// Module 19396 (ConjurePerfTraceFormat)
+import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7838 */;
+import ConjurePerfTraceRounding from "ConjurePerfTraceRounding" /* 19397 */;
+import ConjureTimeFormat from "ConjureTimeFormat" /* 19398 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

@@ -1,14 +1,14 @@
-// Module ID: 12941
-// Function ID: 12942
+// Module ID: 12966
+// Function ID: 12967
 // Name: EntityBorderAppIcon
-// Dependencies: [17, 21, 575, 5189, 5907, 2]
+// Dependencies: [17, 21, 575, 5204, 5921, 2]
 // Exports: default
 
-// Module 12941 (EntityBorderAppIcon)
+// Module 12966 (EntityBorderAppIcon)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;

@@ -1,22 +1,22 @@
-// Module ID: 11862
-// Function ID: 11863
+// Module ID: 11896
+// Function ID: 11897
 // Name: OfficialConnectionIcon
-// Dependencies: [19, 17, 1071, 21, 5189, 7645, 7663, 575, 1089, 1188, 11863, 11864, 2]
+// Dependencies: [19, 17, 1071, 21, 5204, 7659, 7677, 575, 1089, 1188, 11897, 11898, 2]
 // Exports: default
 
-// Module 11862 (OfficialConnectionIcon)
+// Module 11896 (OfficialConnectionIcon)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import native from "native" /* 1188 */;
-import useRoleIconProps2 from "useRoleIconProps" /* 7645 */;
-import RoleIconDefault from "RoleIcon" /* 7663 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11863 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 11864 */;
+import useRoleIconProps2 from "useRoleIconProps" /* 7659 */;
+import RoleIconDefault from "RoleIcon" /* 7677 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11897 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 11898 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

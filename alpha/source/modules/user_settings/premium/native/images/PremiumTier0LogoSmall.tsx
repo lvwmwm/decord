@@ -1,14 +1,14 @@
-// Module ID: 14049
-// Function ID: 14050
+// Module ID: 14073
+// Function ID: 14074
 // Name: PremiumTier0LogoSmall
-// Dependencies: [19, 21, 5702, 575, 8048, 2]
+// Dependencies: [19, 21, 5716, 575, 8062, 2]
 // Exports: default
 
-// Module 14049 (PremiumTier0LogoSmall)
+// Module 14073 (PremiumTier0LogoSmall)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5702 */;
-import inlineStylesDefault from "inlineStyles" /* 8048 */;
+import useToken from "useToken" /* 5716 */;
+import inlineStylesDefault from "inlineStyles" /* 8062 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

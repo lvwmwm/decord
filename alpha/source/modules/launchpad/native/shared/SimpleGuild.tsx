@@ -1,19 +1,19 @@
-// Module ID: 19819
-// Function ID: 19820
+// Module ID: 19881
+// Function ID: 19882
 // Name: SimpleGuild
-// Dependencies: [19, 17, 5056, 9024, 5060, 1071, 21, 5189, 6654, 19820, 504, 19821, 19823, 1113, 18572, 6742, 575, 19822, 2]
+// Dependencies: [19, 17, 5071, 9040, 5075, 1071, 21, 5204, 6668, 19882, 504, 19883, 19885, 1113, 18597, 6756, 575, 19884, 2]
 // Exports: default
 
-// Module 19819 (SimpleGuild)
+// Module 19881 (SimpleGuild)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
-import GuildRecord from "GuildRecord" /* 5056 */;
+import GuildRecord from "GuildRecord" /* 5071 */;
 import react from "react" /* 19 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9024 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import createStyles from "createStyles" /* 5189 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9040 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;

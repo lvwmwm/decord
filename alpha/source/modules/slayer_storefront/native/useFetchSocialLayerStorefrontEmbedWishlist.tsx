@@ -1,16 +1,16 @@
-// Module ID: 11816
-// Function ID: 11817
+// Module ID: 11850
+// Function ID: 11851
 // Name: useFetchSocialLayerStorefrontEmbedWishlist
-// Dependencies: [19, 7791, 8729, 502, 1389, 504, 8738, 8736, 8735, 2]
+// Dependencies: [19, 7808, 8745, 502, 1389, 504, 8754, 8752, 8751, 2]
 // Exports: useFetchSocialLayerStorefrontEmbedWishlist
 
-// Module 11816 (useFetchSocialLayerStorefrontEmbedWishlist)
-import WishlistFetchSource from "WishlistFetchSource" /* 8735 */;
-import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8736 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8738 */;
+// Module 11850 (useFetchSocialLayerStorefrontEmbedWishlist)
+import WishlistFetchSource from "WishlistFetchSource" /* 8751 */;
+import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8752 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8754 */;
 import react from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7791 */;
-import WishlistStore from "WishlistStore" /* 8729 */;
+import UserProfileStore from "UserProfileStore" /* 7808 */;
+import WishlistStore from "WishlistStore" /* 8745 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
@@ -18,7 +18,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require;
 
-let closure_8 = { user: "Array", profile: "formatToPlainString", wishlistId: "defineProperty", wishlist: "bikini", updatedAt: "one_piece_swimsuit", storedUpdatedAt: "kimono", fetching: true, error: true };
+let closure_8 = { user: "Array", profile: "formatToPlainString", wishlistId: "defineProperty", wishlist: "app", updatedAt: "overlay", storedUpdatedAt: "profile_widget", fetching: "bot", error: "automod" };
 const result = size.fileFinishedImporting("modules/slayer_storefront/native/useFetchSocialLayerStorefrontEmbedWishlist.tsx");
 
 export function useFetchSocialLayerStorefrontEmbedWishlist(arg0) {

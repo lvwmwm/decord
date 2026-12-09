@@ -1,20 +1,20 @@
-// Module ID: 11752
-// Function ID: 11753
+// Module ID: 11784
+// Function ID: 11785
 // Name: GiftCodeActionCreators
-// Dependencies: [5, 2170, 8289, 8297, 1071, 1391, 572, 5939, 7614, 8288, 5864, 5009, 1244, 1287, 11753, 11754, 2]
+// Dependencies: [5, 2171, 8305, 8313, 1071, 1391, 572, 5953, 7628, 8304, 5878, 5024, 1244, 1287, 11785, 11786, 2]
 // Exports: deliverGiftCodes, reportUnexpectedGiftCodeError, resolveGiftCode
 
-// Module 11752 (GiftCodeActionCreators)
+// Module 11784 (GiftCodeActionCreators)
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import errors_V6OrEarlierAPIErrorDefault from "errors/V6OrEarlierAPIError" /* 5009 */;
-import UnknownCollectiblesItemRecord from "UnknownCollectiblesItemRecord" /* 8297 */;
-import CodedLinkActionCreatorsDefault from "CodedLinkActionCreators" /* 11753 */;
-import actions_GiftCodeActionCreators from "actions/GiftCodeActionCreators" /* 11754 */;
+import errors_V6OrEarlierAPIErrorDefault from "errors/V6OrEarlierAPIError" /* 5024 */;
+import UnknownCollectiblesItemRecord from "UnknownCollectiblesItemRecord" /* 8313 */;
+import CodedLinkActionCreatorsDefault from "CodedLinkActionCreators" /* 11785 */;
+import actions_GiftCodeActionCreators from "actions/GiftCodeActionCreators" /* 11786 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2170 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8289 */;
+import ApplicationStore from "ApplicationStore" /* 2171 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8305 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -71,7 +71,7 @@ let obj = function _resolveGiftCode() {
               product = undefined;
               c6 = 1;
               c7 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === c6) {
             if (arg0 === 1) {

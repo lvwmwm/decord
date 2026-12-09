@@ -1,14 +1,14 @@
-// Module ID: 5847
-// Function ID: 5848
+// Module ID: 5861
+// Function ID: 5862
 // Name: AgeVerificationAnalyticsUtils
-// Dependencies: [5038, 1071, 1258, 2, 5848]
+// Dependencies: [5053, 1071, 1258, 2, 5862]
 // Exports: trackAgeVerificationDmClicked, trackAgeVerificationModalClicked, trackAgeVerificationModalViewed, trackAgeVerificationToastViewed, trackNsfwSpaceWarningModalClicked, trackNsfwSpaceWarningModalViewed
 
-// Module 5847 (AgeVerificationAnalyticsUtils)
+// Module 5861 (AgeVerificationAnalyticsUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import NsfwSpaceWarningModalType from "NsfwSpaceWarningModalType" /* 5848 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
+import NsfwSpaceWarningModalType from "NsfwSpaceWarningModalType" /* 5862 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;
@@ -21,14 +21,14 @@ export const AgeVerificationModalCta = { LEARN_MORE: "learn_more", GET_STARTED: 
 export const AgeVerificationDmCta = { RETRY: "retry", CONNECT_TO_TEEN: "connect_to_teen", MANUAL_REVIEW: "manual_review" };
 export { NsfwSpaceWarningModalType_export as NsfwSpaceWarningModalType };
 export const NsfwSpaceWarningModalCta = { NSFW_CHANNEL_AGREE_CTA: "nsfw_channel_agree_cta", NSFW_CHANNEL_DISAGREE_CTA: "nsfw_channel_disagree_cta" };
-export function trackAgeVerificationModalViewed(memo, EXPRESSIVE_PRIMARY, entryPoint) {
+export function trackAgeVerificationModalViewed(memo, EXPRESSIVE_V2, entryPoint) {
   const obj = AnalyticsUtilsDefault;
-  const obj2 = { modal_session_id: memo, modal_version: EXPRESSIVE_PRIMARY, entry_point: entryPoint };
+  const obj2 = { modal_session_id: memo, modal_version: EXPRESSIVE_V2, entry_point: entryPoint };
   obj.track(AnalyticEvents.AGE_VERIFICATION_MODAL_VIEWED, obj2);
 }
-export function trackAgeVerificationModalClicked(modalSessionId, EXPRESSIVE_V2, METHOD_SELECT, GOOGLE_WALLET) {
+export function trackAgeVerificationModalClicked(modalSessionId, EXPRESSIVE_V2, METHOD_SELECT, method) {
   const obj = AnalyticsUtilsDefault;
-  const obj2 = { modal_session_id: modalSessionId, modal_version: EXPRESSIVE_V2, cta: METHOD_SELECT, method: GOOGLE_WALLET };
+  const obj2 = { modal_session_id: modalSessionId, modal_version: EXPRESSIVE_V2, cta: METHOD_SELECT, method };
   obj.track(AnalyticEvents.AGE_VERIFICATION_MODAL_CLICKED, obj2);
 }
 export function trackAgeVerificationDmClicked(CONNECT_TO_TEEN, channelId) {

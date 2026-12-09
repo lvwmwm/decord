@@ -1,18 +1,18 @@
-// Module ID: 12400
-// Function ID: 12401
+// Module ID: 12436
+// Function ID: 12437
 // Name: HuePicker
-// Dependencies: [32, 19, 17, 21, 5189, 575, 6970, 12397, 1711, 1658, 1113, 5738, 2]
+// Dependencies: [32, 19, 17, 21, 5204, 575, 6984, 12433, 1712, 1659, 1113, 5752, 2]
 // Exports: default
 
-// Module 12400 (HuePicker)
+// Module 12436 (HuePicker)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1711 from "module_1711" /* 1711 */;
-import ColorPickerUtils from "ColorPickerUtils" /* 12397 */;
+import _mod1712 from "module_1712" /* 1712 */;
+import ColorPickerUtils from "ColorPickerUtils" /* 12433 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
 
 let nativeEvent;
@@ -259,12 +259,12 @@ export default function HuePicker(hue) {
     }
     if (null != num) {
       const items = [closure_14, hue, , , , , ];
-      const scheduleOnUI = _mod1711.scheduleOnUI;
-      _mod1711;
+      const scheduleOnUI = _mod1712.scheduleOnUI;
+      _mod1712;
       items[2] = ColorPickerUtils.normalizeValue;
       items[3] = num;
       items[4] = onPanUpdate;
-      items[5] = _mod1711.scheduleOnRN;
+      items[5] = _mod1712.scheduleOnRN;
       items[6] = onPanFinalize;
       let c0;
       let c1;

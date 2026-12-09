@@ -1,12 +1,12 @@
-// Module ID: 7822
-// Function ID: 7823
+// Module ID: 7836
+// Function ID: 7837
 // Name: conjureBrowserSessionsConnection
-// Dependencies: [572, 7765, 2]
+// Dependencies: [572, 7782, 2]
 // Exports: refreshBrowserSessions
 
-// Module 7822 (conjureBrowserSessionsConnection)
+// Module 7836 (conjureBrowserSessionsConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7765 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7782 */;
 import size from "module_2" /* 2 */;
 
 let obj = {

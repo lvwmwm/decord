@@ -1,20 +1,20 @@
-// Module ID: 14448
-// Function ID: 14449
+// Module ID: 14472
+// Function ID: 14473
 // Name: StageChannelCallView
-// Dependencies: [19, 21, 14295, 5189, 1633, 14449, 14450, 1658, 9871, 14451, 2]
+// Dependencies: [19, 21, 14319, 5204, 1634, 14473, 14474, 1659, 9887, 14475, 2]
 // Exports: default
 
-// Module 14448 (StageChannelCallView)
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import _modDef1658 from "module_1658" /* 1658 */;
-import StatusBarDefault from "StatusBar" /* 9871 */;
-import FocusedControls from "FocusedControls" /* 14295 */;
-import StageChannelAnimationUtils from "StageChannelAnimationUtils" /* 14449 */;
-import StageChannelBackgroundDefault from "StageChannelBackground" /* 14450 */;
-import StageChannelCallListDefault from "StageChannelCallList" /* 14451 */;
+// Module 14472 (StageChannelCallView)
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
+import _modDef1659 from "module_1659" /* 1659 */;
+import StatusBarDefault from "StatusBar" /* 9887 */;
+import FocusedControls from "FocusedControls" /* 14319 */;
+import StageChannelAnimationUtils from "StageChannelAnimationUtils" /* 14473 */;
+import StageChannelBackgroundDefault from "StageChannelBackground" /* 14474 */;
+import StageChannelCallListDefault from "StageChannelCallList" /* 14475 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -30,7 +30,7 @@ function StageChannelCallBackground(arg0) {
   const top = useSafeAreaInsetsDefault().top;
   const obj = StageChannelAnimationUtils;
   const stageActionBarAnimation = obj.useStageActionBarAnimation(channelId, FocusedControls.FOCUSED_CONTROLS_HEADER_HEIGHT + top);
-  const obj2 = { children: _false(_modDef1658.View, obj3) };
+  const obj2 = { children: _false(_modDef1659.View, obj3) };
   obj3 = { style: items, children };
   items = [tmp.container, stageActionBarAnimation];
   const tmp3 = StageChannelBackgroundDefault;

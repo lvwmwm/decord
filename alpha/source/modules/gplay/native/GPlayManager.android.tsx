@@ -1,32 +1,32 @@
-// Module ID: 10428
-// Function ID: 10429
+// Module ID: 10441
+// Function ID: 10442
 // Name: GPlayManager
-// Dependencies: [109, 5, 19, 17, 10196, 5972, 502, 2184, 5989, 10069, 5990, 1071, 5937, 1391, 21, 3, 8553, 572, 10068, 1253, 10429, 2174, 5985, 5000, 5942, 1258, 5619, 1113, 10228, 2124, 5758, 10188, 2]
+// Dependencies: [109, 5, 19, 17, 10210, 5986, 502, 2185, 6003, 10083, 6004, 1071, 5951, 1391, 21, 3, 8568, 572, 10082, 1253, 10442, 2175, 5999, 5016, 5956, 1258, 5633, 1113, 10242, 2125, 5772, 10202, 2]
 
-// Module 10428 (GPlayManager)
+// Module 10441 (GPlayManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import PaymentConstants from "PaymentConstants" /* 5937 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5942 */;
-import ProductIds from "ProductIds" /* 8553 */;
-import GPlayActionCreators from "GPlayActionCreators" /* 10068 */;
-import GPlayAnalyticsStore from "GPlayAnalyticsStore" /* 10069 */;
+import PaymentConstants from "PaymentConstants" /* 5951 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5956 */;
+import ProductIds from "ProductIds" /* 8568 */;
+import GPlayActionCreators from "GPlayActionCreators" /* 10082 */;
+import GPlayAnalyticsStore from "GPlayAnalyticsStore" /* 10083 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GiftPromotionStore from "GiftPromotionStore" /* 10196 */;
-import PremiumPlanPurchasedStore from "PremiumPlanPurchasedStore" /* 5972 */;
+import GiftPromotionStore from "GiftPromotionStore" /* 10210 */;
+import PremiumPlanPurchasedStore from "PremiumPlanPurchasedStore" /* 5986 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SubscriptionStore from "SubscriptionStore" /* 2184 */;
-import IAPStore from "IAPStore" /* 5989 */;
-import Constants_mod from "Constants" /* 5990 */;
+import SubscriptionStore from "SubscriptionStore" /* 2185 */;
+import IAPStore from "IAPStore" /* 6003 */;
+import Constants_mod from "Constants" /* 6004 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
-let c2, createdAfter, key, length, pendingDowngrade, purchases, succeededOnlyFields;
+let c1, c2, createdAfter, key, length, pendingDowngrade, purchases, succeededOnlyFields;
 
 let NativeEventEmitter;
 let NativeModules;
@@ -126,7 +126,7 @@ let obj = function _handlePurchaseUpdated() {
                 closure_11 = undefined;
                 c6 = 1;
                 c7 = 1;
-                return { value: "formatToPlainString", done: true };
+                return { value: "formatToPlainString", done: null };
               }
               break;
             }
@@ -435,8 +435,6 @@ function handleDowngradeCommand() {
 }
 obj = function _handleDowngradeCommand() {
   obj = _asyncToGenerator(async (arg0) => {
-    let c1;
-    let closure_2;
     let downgradeCommand = arg0;
     let c3 = 0;
     let c4 = 0;
@@ -444,38 +442,74 @@ obj = function _handleDowngradeCommand() {
       function executePendingDowngrade() {
         return closure_1_38(...arguments);
       }
-      if (1 === c3) {
+      if (c4 === 2) {
+        c4 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp2 === 3) {
         if (arg0 === 1) {
-          c4 = 3;
           throw value;
         } else if (arg0 === 2) {
-          c4 = 3;
           return { value, done: true };
-        } else if (closure_130_14.EXECUTE === downgradeCommand) {
-          c3 = 2;
-          c4 = 1;
-          const obj5 = { value: executePendingDowngrade(), done: false };
-          return obj5;
-        } else if (closure_130_14.CLEAR === tmp22) {
-          closure_130_39();
         } else {
-          const _Error = Error;
-          const _HermesInternal = HermesInternal;
-          const self = this;
-          const self2 = this;
-          const error = new Error("Invalid downgrade state " + downgradeCommand);
-          throw error;
+          return { value: "JSON", done: null };
         }
-      } else if (arg0 === 1) {
-        c4 = 3;
-        throw value;
-      } else if (arg0 === 2) {
-        c4 = 3;
-        return { value, done: true };
+      } else {
+        try {
+          c4 = 2;
+          if (0 === c3) {
+            if (arg0 === 1) {
+              c4 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c4 = 3;
+              return { value, done: true };
+            } else {
+              closure_2 = tmp3;
+              c1 = 0;
+              downgradeCommand = undefined;
+              downgradeCommand = downgradeCommand.downgradeCommand;
+              c3 = 1;
+              c4 = 1;
+              return { value: "formatToPlainString", done: null };
+            }
+          } else {
+            if (1 === c3) {
+              if (arg0 === 1) {
+                c4 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c4 = 3;
+                return { value, done: true };
+              } else if (closure_130_14.EXECUTE === downgradeCommand) {
+                c3 = 2;
+                c4 = 1;
+                const obj5 = { value: executePendingDowngrade(), done: false };
+                return obj5;
+              } else if (closure_130_14.CLEAR === tmp22) {
+                closure_130_39();
+              } else {
+                const _Error = Error;
+                const _HermesInternal = HermesInternal;
+                const self = this;
+                const self2 = this;
+                const error = new Error("Invalid downgrade state " + downgradeCommand);
+                throw error;
+              }
+            } else if (arg0 === 1) {
+              c4 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c4 = 3;
+              return { value, done: true };
+            }
+            c4 = 3;
+            return { value: "JSON", done: null };
+          }
+        } catch (tmp16) {
+          c4 = 3;
+          throw tmp16;
+        }
       }
-      await "JSON";
-      downgradeCommand = downgradeCommand.downgradeCommand;
-      return "formatToPlainString";
     })();
     iter.next();
     return iter;
@@ -715,54 +749,93 @@ function handleAppStateUpdated() {
 }
 obj = function _handleAppStateUpdated() {
   obj = _asyncToGenerator(async (arg0) => {
-    let closure_2;
     let state = arg0;
     let c5 = 0;
     let c6 = 0;
     let c4 = 0;
     const iter = (async (arg0, value) => {
-      if (1 === c5) {
+      if (c6 === 2) {
+        c6 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp3 === 3) {
         if (arg0 === 1) {
-          c6 = 3;
           throw value;
         } else if (arg0 === 2) {
-          c6 = 3;
           return { value, done: true };
         } else {
-          purchases = closure_130_11;
-          if (closure_130_11.isReady()) {
-            purchases = closure_130_9;
-            if (closure_130_9.isAuthenticated()) {
-              purchases = state;
-              if (state === closure_130_17.ACTIVE) {
-                const obj2 = closure_130_0(closure_130_2[18]);
-                obj2.ensureSkusLoaded(closure_130_30);
-                c4 = 1;
-                purchases = closure_130_23.loadPurchases();
-                c5 = 3;
-                c6 = 1;
-                return { value: purchases, done: false };
-              }
+          return { value: "JSON", done: null };
+        }
+      } else {
+        try {
+          c6 = 2;
+          if (0 === c5) {
+            if (arg0 === 1) {
+              c6 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c6 = 3;
+              return { value, done: true };
+            } else {
+              closure_2 = tmp;
+              state = undefined;
+              state = state.state;
+              c5 = 1;
+              c6 = 1;
+              return { value: "formatToPlainString", done: null };
             }
+          } else {
+            if (1 === c5) {
+              if (arg0 === 1) {
+                c6 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c6 = 3;
+                return { value, done: true };
+              } else {
+                purchases = closure_130_11;
+                if (closure_130_11.isReady()) {
+                  purchases = closure_130_9;
+                  if (closure_130_9.isAuthenticated()) {
+                    purchases = state;
+                    if (state === closure_130_17.ACTIVE) {
+                      const obj2 = closure_130_0(closure_130_2[18]);
+                      obj2.ensureSkusLoaded(closure_130_30);
+                      c4 = 1;
+                      purchases = closure_130_23.loadPurchases();
+                      c5 = 3;
+                      c6 = 1;
+                      return { value: purchases, done: false };
+                    }
+                  }
+                }
+              }
+            } else if (2 === c5) {
+              c4 = 0;
+              purchases = closure_130_23;
+              closure_130_23.open();
+            } else if (arg0 === 1) {
+              c6 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c4 = 0;
+              c6 = 3;
+              return { value, done: true };
+            } else {
+              c4 = 0;
+            }
+            c6 = 3;
+            return { value: "JSON", done: null };
+          }
+        } catch (tmp21) {
+          closure_3 = tmp21;
+          if (0 === c4) {
+            c6 = 3;
+            throw tmp21;
+          } else {
+            c5 = 2;
           }
         }
-      } else if (2 === c5) {
-        c4 = 0;
-        purchases = closure_130_23;
-        closure_130_23.open();
-      } else if (arg0 === 1) {
-        c6 = 3;
-        throw value;
-      } else if (arg0 === 2) {
-        c4 = 0;
-        c6 = 3;
-        return { value, done: true };
-      } else {
-        c4 = 0;
       }
-      await "JSON";
-      state = state.state;
-      return "formatToPlainString";
     })();
     iter.next();
     return iter;

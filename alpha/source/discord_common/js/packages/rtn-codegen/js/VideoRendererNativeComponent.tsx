@@ -1,14 +1,16 @@
-// Module ID: 14194
-// Function ID: 14195
+// Module ID: 14218
+// Function ID: 14219
 // Name: VideoRendererNativeComponent
-// Dependencies: [106, 65, 2]
+// Dependencies: [17, 106, 65, 2]
 
-// Module 14194 (VideoRendererNativeComponent)
+// Module 14218 (VideoRendererNativeComponent)
+import react_native from "react-native" /* 17 */;
 import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
+const codegenNativeComponent = react_native.codegenNativeComponent;
 const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "DCDVideoRenderer", directEventTypes: { topSize: { registrationName: "onSize" }, topReady: { registrationName: "onReady" } }, validAttributes: obj2 };
 obj2 = { useSurfaceDirectRenderer: true, streamId: true };
 const merged = Object.assign(DynamicallyInjectedByGestureHandler.ConditionallyIgnoredEventHandlers({ onSize: true, onReady: true }));

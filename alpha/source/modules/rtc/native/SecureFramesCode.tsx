@@ -1,17 +1,17 @@
-// Module ID: 9294
-// Function ID: 9295
+// Module ID: 9310
+// Function ID: 9311
 // Name: SecureFramesCode
-// Dependencies: [19, 17, 1082, 21, 5189, 575, 5711, 2]
+// Dependencies: [19, 17, 1082, 21, 5204, 575, 5725, 2]
 // Exports: default
 
-// Module 9294 (SecureFramesCode)
+// Module 9310 (SecureFramesCode)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
-import Text_Text from "Text/Text" /* 5711 */;
+import Text_Text from "Text/Text" /* 5725 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let c3;

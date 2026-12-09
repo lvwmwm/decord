@@ -1,15 +1,15 @@
-// Module ID: 16661
-// Function ID: 16662
+// Module ID: 16696
+// Function ID: 16697
 // Name: AccountAgeGroupAdultSetting
-// Dependencies: [8424, 5837, 5850, 16616, 11785, 1113, 2]
+// Dependencies: [8439, 5851, 5864, 16651, 11818, 1113, 2]
 
-// Module 16661 (AccountAgeGroupAdultSetting)
+// Module 16696 (AccountAgeGroupAdultSetting)
 import intl2 from "intl" /* 1113 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5837 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5850 */;
-import SettingsConstants from "SettingsConstants" /* 8424 */;
-import AgeNoticeSettingsPredicate from "AgeNoticeSettingsPredicate" /* 16616 */;
-import SettingBuilders from "SettingBuilders" /* 11785 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5851 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5864 */;
+import SettingsConstants from "SettingsConstants" /* 8439 */;
+import AgeNoticeSettingsPredicate from "AgeNoticeSettingsPredicate" /* 16651 */;
+import SettingBuilders from "SettingBuilders" /* 11818 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

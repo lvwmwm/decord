@@ -1,13 +1,13 @@
-// Module ID: 15347
-// Function ID: 15348
+// Module ID: 15373
+// Function ID: 15374
 // Name: GuildReportRaidModalConstants
-// Dependencies: [1071, 2194, 1113, 2]
+// Dependencies: [1071, 2195, 1113, 2]
 // Exports: getReportRaidHelpArticleURL, getReportRaidTypeLabel
 
-// Module 15347 (GuildReportRaidModalConstants)
+// Module 15373 (GuildReportRaidModalConstants)
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1113 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
 import size from "module_2" /* 2 */;
 
 const HelpdeskArticles = Constants.HelpdeskArticles;

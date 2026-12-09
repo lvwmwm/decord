@@ -1,7 +1,7 @@
 // Module ID: 1389
 // Function ID: 1390
 // Name: UserStore
-// Dependencies: [1390, 1408, 502, 1070, 1071, 1391, 1410, 1405, 2109, 2110, 1397, 1411, 1413, 1414, 1407, 12, 2121, 2122, 1257, 2]
+// Dependencies: [1390, 1408, 502, 1070, 1071, 1391, 1410, 1405, 2110, 2111, 1397, 1411, 1413, 1414, 1407, 12, 2122, 2123, 1257, 2]
 
 // Module 1389 (UserStore)
 import _mod12 from "module_12" /* 12 */;
@@ -13,10 +13,10 @@ import FlagUtilsAll from "FlagUtils" /* 1407 */;
 import PrimaryGuildUtils from "PrimaryGuildUtils" /* 1410 */;
 import CustomTypingIndicatorTypes from "CustomTypingIndicatorTypes" /* 1411 */;
 import PremiumStateUtils from "PremiumStateUtils" /* 1413 */;
-import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2109 */;
-import mappers from "mappers" /* 2110 */;
-import isActivityParticipantValidGuildMemberDefault from "isActivityParticipantValidGuildMember" /* 2121 */;
-import Server from "Server" /* 2122 */;
+import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2110 */;
+import mappers from "mappers" /* 2111 */;
+import isActivityParticipantValidGuildMemberDefault from "isActivityParticipantValidGuildMember" /* 2122 */;
+import Server from "Server" /* 2123 */;
 import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1390 */;
 import UserRecord from "UserRecord" /* 1408 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

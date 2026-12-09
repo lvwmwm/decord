@@ -1,13 +1,13 @@
-// Module ID: 14928
-// Function ID: 14929
+// Module ID: 14953
+// Function ID: 14954
 // Name: SortableGestureDetector
-// Dependencies: [32, 19, 21, 1658, 14922, 12978, 14929, 6970, 1711, 6657, 14930, 2]
+// Dependencies: [32, 19, 21, 1659, 14947, 13003, 14954, 6984, 1712, 6671, 14955, 2]
 // Exports: SortableGestureDetector
 
-// Module 14928 (SortableGestureDetector)
-import _mod1711 from "module_1711" /* 1711 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6970 */;
-import SortableHaptics from "SortableHaptics" /* 14929 */;
+// Module 14953 (SortableGestureDetector)
+import _mod1712 from "module_1712" /* 1712 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6984 */;
+import SortableHaptics from "SortableHaptics" /* 14954 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -610,7 +610,7 @@ export function SortableGestureDetector(simultaneousWith) {
     items[2] = sharedValue;
     items[3] = sharedValue9;
     const onTouchesDown = result.onTouchesDown;
-    items[4] = _mod1711.scheduleOnRN;
+    items[4] = _mod1712.scheduleOnRN;
     items[5] = callback3;
     let c0;
     let c1;
@@ -681,7 +681,7 @@ export function SortableGestureDetector(simultaneousWith) {
     items4[2] = sharedValue;
     const onStart = onTouchesDownResult.onTouchesMove(SortableGestureDetectorNativeTsx7).onStart;
     onTouchesDownResult.onTouchesMove(SortableGestureDetectorNativeTsx7);
-    items4[3] = _mod1711.scheduleOnRN;
+    items4[3] = _mod1712.scheduleOnRN;
     items4[4] = callback4;
     c0 = undefined;
     c1 = undefined;
@@ -707,7 +707,7 @@ export function SortableGestureDetector(simultaneousWith) {
     const items6 = [closure_16, tmp4, , ];
     const onEnd = onStart(SortableGestureDetectorNativeTsx8).onEnd;
     onStart(SortableGestureDetectorNativeTsx8);
-    items6[2] = _mod1711.scheduleOnRN;
+    items6[2] = _mod1712.scheduleOnRN;
     items6[3] = callback6;
     c0 = undefined;
     c1 = undefined;
@@ -736,7 +736,7 @@ export function SortableGestureDetector(simultaneousWith) {
     const items8 = [closure_17, tmp4, , ];
     const onTouchesCancelled = onEnd(SortableGestureDetectorNativeTsx9).onTouchesCancelled;
     onEnd(SortableGestureDetectorNativeTsx9);
-    items8[2] = _mod1711.scheduleOnRN;
+    items8[2] = _mod1712.scheduleOnRN;
     items8[3] = callback6;
     c0 = undefined;
     c1 = undefined;
@@ -809,7 +809,7 @@ export function SortableGestureDetector(simultaneousWith) {
     const items12 = [closure_19, tmp4, tmp15, sharedValue5, 10, c20, 0, , ];
     const onTouchesMove = result1.onTouchesDown(SortableGestureDetectorNativeTsx11).onTouchesMove;
     result1.onTouchesDown(SortableGestureDetectorNativeTsx11);
-    items12[7] = _mod1711.scheduleOnRN;
+    items12[7] = _mod1712.scheduleOnRN;
     items12[8] = callback7;
     c0 = undefined;
     c1 = undefined;
@@ -906,7 +906,7 @@ export function SortableGestureDetector(simultaneousWith) {
     const items14 = [closure_20, tmp4, tmp5, rect, c7, , ];
     const onUpdate = onTouchesMove(SortableGestureDetectorNativeTsx12).onUpdate;
     onTouchesMove(SortableGestureDetectorNativeTsx12);
-    items14[5] = _mod1711.scheduleOnRN;
+    items14[5] = _mod1712.scheduleOnRN;
     items14[6] = callback7;
     c0 = undefined;
     c1 = undefined;
@@ -964,7 +964,7 @@ export function SortableGestureDetector(simultaneousWith) {
     const items16 = [closure_21, tmp4, , ];
     const onEnd2 = onUpdate(SortableGestureDetectorNativeTsx13).onEnd;
     onUpdate(SortableGestureDetectorNativeTsx13);
-    items16[2] = _mod1711.scheduleOnRN;
+    items16[2] = _mod1712.scheduleOnRN;
     items16[3] = callback6;
     c0 = undefined;
     c1 = undefined;
@@ -993,7 +993,7 @@ export function SortableGestureDetector(simultaneousWith) {
     const items18 = [closure_22, , ];
     const onTouchesCancelled2 = onEnd2(SortableGestureDetectorNativeTsx14).onTouchesCancelled;
     onEnd2(SortableGestureDetectorNativeTsx14);
-    items18[1] = _mod1711.scheduleOnRN;
+    items18[1] = _mod1712.scheduleOnRN;
     items18[2] = callback6;
     c0 = undefined;
     c1 = undefined;

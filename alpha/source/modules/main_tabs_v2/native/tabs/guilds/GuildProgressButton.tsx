@@ -1,16 +1,16 @@
-// Module ID: 18358
-// Function ID: 18359
+// Module ID: 18382
+// Function ID: 18383
 // Name: GuildProgressButton
-// Dependencies: [19, 21, 13088, 575, 5749, 13397, 13400, 8192, 18359, 1113, 13520, 2]
+// Dependencies: [19, 21, 13113, 575, 5763, 13421, 13424, 8208, 18383, 1113, 13544, 2]
 // Exports: default, getScaledGuildProgressButtonHeight
 
-// Module 18358 (GuildProgressButton)
+// Module 18382 (GuildProgressButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5749 */;
-import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13088 */;
-import GuildProgressUtils from "GuildProgressUtils" /* 13397 */;
-import GuildProgressActionCreatorsDefault from "GuildProgressActionCreators" /* 13400 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5763 */;
+import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13113 */;
+import GuildProgressUtils from "GuildProgressUtils" /* 13421 */;
+import GuildProgressActionCreatorsDefault from "GuildProgressActionCreators" /* 13424 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -21,7 +21,7 @@ export default function GuildProgressButton(guild) {
   let percentComplete;
   let subtitle;
   guild = guild.guild;
-  let obj = guild(13397);
+  let obj = guild(13421);
   const guildProgressStep = obj.useGuildProgressStep(guild);
   const completed = guildProgressStep.completed;
   const items = [completed, guild.id];
@@ -43,9 +43,9 @@ export default function GuildProgressButton(guild) {
     const obj2 = GuildProgressUtils;
     obj2.openActionSheet(guild);
   }, items1);
-  const RowButton = guild(8192).RowButton;
-  ({ source: completed(18359) });
-  const Icon = guild(8192).RowButton.Icon;
+  const RowButton = guild(8208).RowButton;
+  ({ source: completed(18383) });
+  const Icon = guild(8208).RowButton.Icon;
   const intl = guild(1113).intl;
   return <RowButton icon={null} label={intl.string(guild(1113).t.o3HK3d)} subLabel={subtitle} onPress={callback} trailing={null} />;
 };

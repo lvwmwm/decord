@@ -1,55 +1,41 @@
-// Module ID: 20251
-// Function ID: 20252
+// Module ID: 20310
+// Function ID: 20311
 // Name: resolveUserProfileCodedLink
-// Dependencies: [5, 5038, 11797, 20252, 12963, 8738, 2]
+// Dependencies: [5, 5053, 11830, 12988, 8754, 2]
 // Exports: default
 
-// Module 20251 (resolveUserProfileCodedLink)
+// Module 20310 (resolveUserProfileCodedLink)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, c0;
 
-const MessageCodedLinkManager = "MessageCodedLinkManager";
 let result = size.fileFinishedImporting("modules/user_profile/resolveUserProfileCodedLink.tsx");
 
 export default function resolveUserProfileCodedLink(arg0, arg1) {
   let closure_0;
-  let isUserProfileEmbedRenderingMobileEnabled;
-  let tmp6;
   _require = arg0;
   let flag = arg2;
   if (arg2 === undefined) {
     flag = true;
   }
   let guild_id;
-  const tmp2 = dependencyMap;
-  if (flag) {
-    const tmpResult = require("UserProfileEmbedRenderingMobileExperiment");
-    isUserProfileEmbedRenderingMobileEnabled = tmpResult.getIsUserProfileEmbedRenderingMobileEnabled(MessageCodedLinkManager);
-    tmp6 = tmp;
-  } else {
-    const tmp3 = MessageCodedLinkManager;
-    const tmpResult2 = require("UserProfileEmbedRenderingExperiment");
-    isUserProfileEmbedRenderingMobileEnabled = tmpResult2.getIsUserProfileEmbedRenderingEnabled(MessageCodedLinkManager);
-    tmp6 = tmp;
-  }
-  if (isUserProfileEmbedRenderingMobileEnabled) {
-    const tmp8 = arg1;
-    let tmp10;
+  if (!flag) {
+    const tmp3 = arg1;
+    let tmp5;
     if (null != arg1) {
       const channel = ChannelStore.getChannel(arg1);
       guild_id = undefined;
       if (channel != null) {
         guild_id = channel.guild_id;
       }
-      tmp10 = guild_id;
+      tmp5 = guild_id;
     }
-    guild_id = tmp10;
-    const tmp6Result = tmp6(12963);
-    const result = tmp6Result.queueMessageLinkFetch(_asyncToGenerator(async (arg0, value) => {
+    guild_id = tmp5;
+    let obj2 = require("codedLinkQueue");
+    const result = obj2.queueMessageLinkFetch(_asyncToGenerator(async (arg0, value) => {
       let v1;
       if (c0 === 2) {
         c0 = 3;
@@ -80,7 +66,7 @@ export default function resolveUserProfileCodedLink(arg0, arg1) {
               const obj4 = { guildId: guild_id, withMutualGuilds: true, withMutualFriends: true };
               guild_id = 2;
               c0 = 1;
-              const obj5 = { value: guild_id(c2[5])(closure_0, undefined, obj4), done: false };
+              const obj5 = { value: guild_id(c2[4])(closure_0, undefined, obj4), done: false };
               return obj5;
             }
           } else {
@@ -110,5 +96,8 @@ export default function resolveUserProfileCodedLink(arg0, arg1) {
         }
       }
     }));
+  } else {
+    const tmp2 = dependencyMap;
+    let obj = require("UserProfileEmbedRenderingMobileExperiment");
   }
 };

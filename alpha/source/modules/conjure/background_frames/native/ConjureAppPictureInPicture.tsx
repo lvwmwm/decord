@@ -1,26 +1,26 @@
-// Module ID: 19867
-// Function ID: 19868
+// Module ID: 19929
+// Function ID: 19930
 // Name: ConjureAppPictureInPicture
-// Dependencies: [19, 17, 5384, 5060, 1071, 19725, 5385, 11595, 21, 5146, 5189, 575, 19866, 7741, 504, 6654, 5711, 14614, 12834, 6772, 7619, 13800, 19868, 16373, 1658, 13770, 5622, 6970, 1711, 5737, 5722, 1113, 4340, 5250, 19072, 16377, 2]
+// Dependencies: [19, 17, 5398, 5075, 1071, 19780, 5399, 11622, 21, 5161, 5204, 575, 19928, 7755, 504, 6668, 5725, 14639, 12860, 6786, 7633, 13824, 19930, 16400, 1659, 13794, 5636, 6984, 1712, 5751, 5736, 1113, 4345, 5264, 19122, 16404, 2]
 
-// Module 19867 (ConjureAppPictureInPicture)
+// Module 19929 (ConjureAppPictureInPicture)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6970 */;
-import getGuildIdForEmbeddedSurfaceDefault from "getGuildIdForEmbeddedSurface" /* 7741 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11595 */;
-import conjureFrameSound from "conjureFrameSound" /* 14614 */;
-import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 19725 */;
-import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 19866 */;
-import conjureAppPictureInPictureActions2 from "conjureAppPictureInPictureActions" /* 19868 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6984 */;
+import getGuildIdForEmbeddedSurfaceDefault from "getGuildIdForEmbeddedSurface" /* 7755 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 11622 */;
+import conjureFrameSound from "conjureFrameSound" /* 14639 */;
+import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 19780 */;
+import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 19928 */;
+import conjureAppPictureInPictureActions2 from "conjureAppPictureInPictureActions" /* 19930 */;
 import react from "react" /* 19 */;
-import FramesStore from "FramesStore" /* 5384 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import FramesConstants from "FramesConstants" /* 5385 */;
+import FramesStore from "FramesStore" /* 5398 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import FramesConstants from "FramesConstants" /* 5399 */;
 import Fragment from "Fragment" /* 21 */;
-import DeviceUtils_mod from "DeviceUtils" /* 5146 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import DeviceUtils_mod from "DeviceUtils" /* 5161 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -39,8 +39,8 @@ let size;
 let tmp;
 let tmp2;
 let unpackModuleId;
-const _mod1711 = tmp(1711);
-const GuildIconDefault = tmp2(6654);
+const _mod1712 = tmp(1712);
+const GuildIconDefault = tmp2(6668);
 function StaticCard(arg0) {
   let appName;
   let closure_0;
@@ -74,9 +74,9 @@ function SoundBadge(frame) {
   if (obj.showsFrameSoundToggle(frame)) {
     let VoiceNormalIcon;
     if (frame.data.userMuted) {
-      VoiceNormalIcon = tmp2(12834).VoiceXIcon;
+      VoiceNormalIcon = tmp2(12860).VoiceXIcon;
     } else {
-      VoiceNormalIcon = tmp2(6772).VoiceNormalIcon;
+      VoiceNormalIcon = tmp2(6786).VoiceNormalIcon;
     }
     const obj2 = { style: tmp.soundBadge, pointerEvents: "none", children: authStore(VoiceNormalIcon, obj3) };
     obj3 = { size: "xs", color: nativeDefault.colors.ICON_STRONG };
@@ -369,7 +369,7 @@ const memoResult = react.memo(function ConjureAppPictureInPicture(frameId) {
     items2[4] = closeTargetCenter;
     items2[5] = sharedValue4;
     items2[6] = closeTargetHovered;
-    items2[7] = _mod1711.scheduleOnRN;
+    items2[7] = _mod1712.scheduleOnRN;
     items2[8] = callback4;
     c0 = undefined;
     c1 = undefined;
@@ -413,7 +413,7 @@ const memoResult = react.memo(function ConjureAppPictureInPicture(frameId) {
     const items4 = [closure_22, sharedValue4, sharedValue5, , , , , , ];
     const onEnd = onUpdate(ConjureAppPictureInPictureTsx3).onEnd;
     onUpdate(ConjureAppPictureInPictureTsx3);
-    items4[3] = _mod1711.scheduleOnRN;
+    items4[3] = _mod1712.scheduleOnRN;
     items4[4] = callback3;
     items4[5] = sharedValue;
     items4[6] = conjureAppPictureInPictureLayout.getSnappedPosition;

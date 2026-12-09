@@ -1,13 +1,13 @@
-// Module ID: 18822
-// Function ID: 18823
+// Module ID: 18870
+// Function ID: 18871
 // Name: CustomStatusEntryRow
-// Dependencies: [19, 21, 18818, 18823, 2]
+// Dependencies: [19, 21, 18866, 18871, 2]
 // Exports: default
 
-// Module 18822 (CustomStatusEntryRow)
+// Module 18870 (CustomStatusEntryRow)
 import Fragment from "Fragment" /* 21 */;
-import useReplyActions from "useReplyActions" /* 18818 */;
-import ICYMICustomStatusRowDefault from "ICYMICustomStatusRow" /* 18823 */;
+import useReplyActions from "useReplyActions" /* 18866 */;
+import ICYMICustomStatusRowDefault from "ICYMICustomStatusRow" /* 18871 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,16 +1,16 @@
-// Module ID: 17312
-// Function ID: 17313
+// Module ID: 17327
+// Function ID: 17328
 // Name: NoiseSuppressionKrispSetting
-// Dependencies: [2136, 8424, 14386, 14387, 1113, 504, 11785, 2]
+// Dependencies: [2137, 8439, 14410, 14411, 1113, 504, 11818, 2]
 
-// Module 17312 (NoiseSuppressionKrispSetting)
+// Module 17327 (NoiseSuppressionKrispSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl4 from "intl" /* 1113 */;
-import SettingsConstants from "SettingsConstants" /* 8424 */;
-import UserSettingsVoiceUtils from "UserSettingsVoiceUtils" /* 14386 */;
-import NoiseCancellationUtils from "NoiseCancellationUtils" /* 14387 */;
-import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import SettingBuilders from "SettingBuilders" /* 11785 */;
+import SettingsConstants from "SettingsConstants" /* 8439 */;
+import UserSettingsVoiceUtils from "UserSettingsVoiceUtils" /* 14410 */;
+import NoiseCancellationUtils from "NoiseCancellationUtils" /* 14411 */;
+import MediaEngineStore from "MediaEngineStore" /* 2137 */;
+import SettingBuilders from "SettingBuilders" /* 11818 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

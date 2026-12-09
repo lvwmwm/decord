@@ -1,10 +1,10 @@
-// Module ID: 18121
-// Function ID: 18122
+// Module ID: 18145
+// Function ID: 18146
 // Name: usePasswordScore
-// Dependencies: [5, 32, 19, 12, 18108, 2]
+// Dependencies: [5, 32, 19, 12, 18132, 2]
 // Exports: usePasswordScore
 
-// Module 18121 (usePasswordScore)
+// Module 18145 (usePasswordScore)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

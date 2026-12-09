@@ -1,10 +1,10 @@
-// Module ID: 15833
-// Function ID: 15834
+// Module ID: 15860
+// Function ID: 15861
 // Name: useVisibleUserProfileConnectionsAndAppIdentities
-// Dependencies: [19, 15834, 15835, 7619, 1257, 7424, 2]
+// Dependencies: [19, 15861, 15862, 7633, 1257, 7438, 2]
 // Exports: default
 
-// Module 15833 (useVisibleUserProfileConnectionsAndAppIdentities)
+// Module 15860 (useVisibleUserProfileConnectionsAndAppIdentities)
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

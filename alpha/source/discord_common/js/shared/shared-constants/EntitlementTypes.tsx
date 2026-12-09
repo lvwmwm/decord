@@ -1,9 +1,9 @@
-// Module ID: 2178
-// Function ID: 2179
+// Module ID: 2179
+// Function ID: 2180
 // Name: EntitlementTypes
 // Dependencies: [2]
 
-// Module 2178 (EntitlementTypes)
+// Module 2179 (EntitlementTypes)
 import size from "module_2" /* 2 */;
 
 const obj = { GIFTS: new Set([3, 6]), PREMIUM_APPS: new Set([1, 3, 4, 5, 6, 8]) };

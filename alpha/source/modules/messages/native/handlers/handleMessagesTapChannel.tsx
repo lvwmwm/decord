@@ -1,17 +1,17 @@
-// Module ID: 11842
-// Function ID: 11843
+// Module ID: 11876
+// Function ID: 11877
 // Name: handleMessagesTapChannel
-// Dependencies: [5, 5042, 5056, 5038, 5060, 5121, 1071, 8943, 6587, 7925, 6796, 11843, 7680, 5935, 11881, 5755, 9061, 6023, 2]
+// Dependencies: [5, 5057, 5071, 5053, 5075, 5136, 1071, 8959, 6601, 7939, 6810, 11877, 7694, 5949, 11915, 5769, 9077, 6037, 2]
 // Exports: handleMessagesTapChannel
 
-// Module 11842 (handleMessagesTapChannel)
-import ChannelRecord from "ChannelRecord" /* 5042 */;
-import GuildRecord from "GuildRecord" /* 5056 */;
-import GuildDiscoveryUtilsAll from "GuildDiscoveryUtils" /* 8943 */;
+// Module 11876 (handleMessagesTapChannel)
+import ChannelRecord from "ChannelRecord" /* 5057 */;
+import GuildRecord from "GuildRecord" /* 5071 */;
+import GuildDiscoveryUtilsAll from "GuildDiscoveryUtils" /* 8959 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import PermissionStore from "PermissionStore" /* 5121 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import PermissionStore from "PermissionStore" /* 5136 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -162,7 +162,7 @@ obj = function _handleMessagesTapChannel() {
             conversationId = undefined;
             v3 = 1;
             c4 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else {
           if (1 === v3) {

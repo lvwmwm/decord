@@ -1,30 +1,30 @@
-// Module ID: 14432
-// Function ID: 14433
+// Module ID: 14456
+// Function ID: 14457
 // Name: GestureContainer
-// Dependencies: [19, 17, 9856, 9863, 21, 5189, 575, 1499, 1658, 6970, 1711, 5758, 5737, 1188, 2]
+// Dependencies: [19, 17, 9872, 9879, 21, 5204, 575, 1500, 1659, 6984, 1712, 5772, 5751, 1188, 2]
 // Exports: default
 
-// Module 14432 (GestureContainer)
+// Module 14456 (GestureContainer)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import _mod1711 from "module_1711" /* 1711 */;
-import timing_timing from "timing/timing" /* 5737 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6970 */;
-import ChannelCallStore from "ChannelCallStore" /* 9856 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import _mod1712 from "module_1712" /* 1712 */;
+import timing_timing from "timing/timing" /* 5751 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6984 */;
+import ChannelCallStore from "ChannelCallStore" /* 9872 */;
 import react from "react" /* 19 */;
-import Constants from "Constants" /* 9863 */;
-import createStyles from "createStyles" /* 5189 */;
+import Constants from "Constants" /* 9879 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
 let metroRequire;
 let obj2;
 let tmp3;
-const ModalActionCreatorsDefault = tmp3(5758);
+const ModalActionCreatorsDefault = tmp3(5772);
 const View = react_native.View;
 const useChannelCallStore = ChannelCallStore.useChannelCallStore;
 ({ PAN_GESTURE_FAIL_OFFSET_Y: hasOwnProperty, SWIPE_TO_CHAT_ACTIVE_OFFSET: metroRequire } = Constants);
@@ -56,7 +56,7 @@ export default function GestureContainer(children) {
   const tmp = closure_8();
   const tmp2 = useChannelCallStore((isGestureEnabled) => isGestureEnabled.isGestureEnabled);
   const height = useWindowDimensionsDefault().height;
-  let obj = _mod1658;
+  let obj = _mod1659;
   const sharedValue = obj.useSharedValue(0);
   const Gesture = LegacyBaseButton.Gesture;
   let items = [closure_9, 200, sharedValue];
@@ -77,7 +77,7 @@ export default function GestureContainer(children) {
   const items2 = [closure_10, sharedValue, 500, , , , ];
   const onEnd = enabledResult.onUpdate(GestureContainerTsx1).onEnd;
   enabledResult.onUpdate(GestureContainerTsx1);
-  items2[3] = _mod1711.scheduleOnRN;
+  items2[3] = _mod1712.scheduleOnRN;
   items2[4] = ModalActionCreatorsDefault;
   items2[5] = timing_timing.withTiming;
   items2[6] = native.DECELERATED_EASING;
@@ -111,9 +111,9 @@ export default function GestureContainer(children) {
   const activeOffsetYResult = onEndResult.activeOffsetY(items4);
   const items6 = [closure_11, , , ];
   const failOffsetXResult = activeOffsetYResult.failOffsetX(items5);
-  const useAnimatedStyle = tmp5(1658).useAnimatedStyle;
-  _mod1658;
-  items6[1] = _mod1658.interpolate;
+  const useAnimatedStyle = tmp5(1659).useAnimatedStyle;
+  _mod1659;
+  items6[1] = _mod1659.interpolate;
   items6[2] = sharedValue;
   items6[3] = height;
   c0 = undefined;
@@ -138,6 +138,6 @@ export default function GestureContainer(children) {
   GestureContainerTsx3.__initData = tmp20;
   const animatedStyle = useAnimatedStyle(GestureContainerTsx3);
   const obj3 = { gesture: failOffsetXResult, children: null };
-  const GestureDetector = tmp5(6970).GestureDetector;
+  const GestureDetector = tmp5(6984).GestureDetector;
   return <View style={tmp.background}>{null}</View>;
 };

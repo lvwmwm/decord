@@ -1,11 +1,11 @@
-// Module ID: 8298
-// Function ID: 8299
+// Module ID: 8314
+// Function ID: 8315
 // Name: CollectiblesStoreListingRecord
-// Dependencies: [1409, 8299, 1089, 2]
+// Dependencies: [1409, 8315, 1089, 2]
 
-// Module 8298 (CollectiblesStoreListingRecord)
+// Module 8314 (CollectiblesStoreListingRecord)
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import _modDef8299 from "module_8299" /* 8299 */;
+import _modDef8315 from "module_8315" /* 8315 */;
 import Record from "Record" /* 1409 */;
 import size from "module_2" /* 2 */;
 
@@ -41,17 +41,17 @@ class CollectiblesStoreListingRecord extends Record {
     if (null != styles) {
       const obj2 = {
         backgroundColors: background_colors.map((item) => {
-            const tmp = _modDef8299;
+            const tmp = _modDef8315;
             const obj = utils_ColorUtils;
             return tmp(obj.int2hex(item));
           }),
         buttonColors: button_colors.map((item) => {
-            const tmp = _modDef8299;
+            const tmp = _modDef8315;
             const obj = utils_ColorUtils;
             return tmp(obj.int2hex(item));
           }),
         confettiColors: confetti_colors.map((item) => {
-            const tmp = _modDef8299;
+            const tmp = _modDef8315;
             const obj = utils_ColorUtils;
             return tmp(obj.int2hex(item));
           })

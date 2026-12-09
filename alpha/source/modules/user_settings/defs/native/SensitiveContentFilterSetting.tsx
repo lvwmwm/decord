@@ -1,14 +1,14 @@
-// Module ID: 16748
-// Function ID: 16749
+// Module ID: 16786
+// Function ID: 16787
 // Name: SensitiveContentFilterSetting
-// Dependencies: [8424, 1071, 11785, 1113, 6752, 16749, 2]
+// Dependencies: [8439, 1071, 11818, 1113, 6766, 16787, 2]
 
-// Module 16748 (SensitiveContentFilterSetting)
+// Module 16786 (SensitiveContentFilterSetting)
 import Constants from "Constants" /* 1071 */;
 import intl7 from "intl" /* 1113 */;
-import ImageWarningIcon from "ImageWarningIcon" /* 6752 */;
-import SettingsConstants from "SettingsConstants" /* 8424 */;
-import SettingBuilders from "SettingBuilders" /* 11785 */;
+import ImageWarningIcon from "ImageWarningIcon" /* 6766 */;
+import SettingsConstants from "SettingsConstants" /* 8439 */;
+import SettingBuilders from "SettingBuilders" /* 11818 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

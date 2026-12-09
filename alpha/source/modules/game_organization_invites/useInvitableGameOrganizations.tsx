@@ -1,23 +1,25 @@
-// Module ID: 12063
-// Function ID: 12064
+// Module ID: 12098
+// Function ID: 12099
 // Name: useInvitableGameOrganizations
-// Dependencies: [5, 12064, 1071, 504, 1088, 12065, 12066, 12061, 2]
-// Exports: default
+// Dependencies: [5, 12099, 1071, 504, 1088, 12100, 12101, 12096, 12097, 2]
+// Exports: default, useIsLinkedGameOrganizationInvitable
 
-// Module 12063 (useInvitableGameOrganizations)
+// Module 12098 (useInvitableGameOrganizations)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import useCanInviteGuildIdsDefault from "useCanInviteGuildIds" /* 12061 */;
-import isRetryableFetchErrorDefault from "isRetryableFetchError" /* 12065 */;
-import GameOrganizationInviteActionCreatorsDefault from "GameOrganizationInviteActionCreators" /* 12066 */;
+import useCanInviteGuildIdsDefault from "useCanInviteGuildIds" /* 12096 */;
+import useCanInviteToLinkedGameOrganizationDefault from "useCanInviteToLinkedGameOrganization" /* 12097 */;
+import isRetryableFetchErrorDefault from "isRetryableFetchError" /* 12100 */;
+import GameOrganizationInviteActionCreatorsDefault from "GameOrganizationInviteActionCreators" /* 12101 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import InvitableGameOrganizationStore from "InvitableGameOrganizationStore" /* 12064 */;
+import InvitableGameOrganizationStore from "InvitableGameOrganizationStore" /* 12099 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;
 
 let obj2;
+let closure_4 = [];
 const QueryIds = Constants.QueryIds;
 let obj = {
   getQueryId: QueryIds.INVITABLE_GAME_ORGANIZATIONS,
@@ -90,3 +92,19 @@ export default function useInvitableGameOrganizations(arg0) {
   return fetchStore(useCanInviteGuildIdsDefault(arg0));
 };
 export const useInvitableGameOrganizationsFetch = fetchStore;
+export function useIsLinkedGameOrganizationInvitable(guild, guild_action_sheet) {
+  const f103130 = (organization) => organization.organization.guildId === id.id;
+  let closure_0 = guild;
+  let tmp = useCanInviteToLinkedGameOrganizationDefault(guild, guild_action_sheet);
+  let tmp2 = useCanInviteGuildIdsDefault(guild_action_sheet);
+  const tmp3 = fetchStore;
+  if (!tmp) {
+    tmp2 = closure_4;
+  }
+  const data = tmp3(tmp2).data;
+  if (tmp) {
+    tmp = null == data || data.some(f103130);
+    null == data || data.some(f103130);
+  }
+  return tmp;
+}

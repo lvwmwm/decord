@@ -1,26 +1,11 @@
 // Module ID: 16187
 // Function ID: 16188
-// Dependencies: [16176, 16151]
+// Dependencies: [16185]
 
 // Module 16187
-import _mod16151 from "module_16151" /* 16151 */;
-import module_16176 from "module_16176" /* 16176 */;
+import _mod16185 from "module_16185" /* 16185 */;
 
-let _moduleResult = module_16176(_mod16151.document);
-if (_moduleResult) {
-  const _module1 = module_16176;
-  _moduleResult = _module1(_mod16151.document.createElement);
-}
-let c2 = _moduleResult;
+let closure_0 = _mod16185({}.toString);
+let closure_1 = _mod16185("".slice);
 
-export default (arg0) => {
-  let element;
-  const tmp = c2;
-  if (tmp) {
-    const _document = _mod16151.document;
-    element = _document.createElement(arg0);
-  } else {
-    element = {};
-  }
-  return element;
-};
+export default (arg0) => closure_1(closure_0(arg0), 8, -1);

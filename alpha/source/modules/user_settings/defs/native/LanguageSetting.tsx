@@ -1,14 +1,14 @@
-// Module ID: 17481
-// Function ID: 17482
+// Module ID: 17503
+// Function ID: 17504
 // Name: LanguageSetting
-// Dependencies: [2195, 1071, 504, 1113, 11785, 9561, 17482, 2]
+// Dependencies: [2196, 1071, 504, 1113, 11818, 9577, 17504, 2]
 
-// Module 17481 (LanguageSetting)
+// Module 17503 (LanguageSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
-import LanguageIcon from "LanguageIcon" /* 9561 */;
-import LocaleStore from "LocaleStore" /* 2195 */;
-import SettingBuilders from "SettingBuilders" /* 11785 */;
+import LanguageIcon from "LanguageIcon" /* 9577 */;
+import LocaleStore from "LocaleStore" /* 2196 */;
+import SettingBuilders from "SettingBuilders" /* 11818 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

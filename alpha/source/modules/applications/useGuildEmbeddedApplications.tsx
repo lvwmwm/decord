@@ -1,16 +1,16 @@
-// Module ID: 9147
-// Function ID: 9148
+// Module ID: 9163
+// Function ID: 9164
 // Name: useGuildEmbeddedApplications
-// Dependencies: [5, 19, 2170, 1071, 504, 1088, 1257, 7614, 2]
+// Dependencies: [5, 19, 2171, 1071, 504, 1088, 1257, 7628, 2]
 // Exports: useGuildEmbeddedApplications
 
-// Module 9147 (useGuildEmbeddedApplications)
+// Module 9163 (useGuildEmbeddedApplications)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7614 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7628 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2170 */;
+import ApplicationStore from "ApplicationStore" /* 2171 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
 

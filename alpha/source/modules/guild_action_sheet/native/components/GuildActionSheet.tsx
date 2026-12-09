@@ -1,25 +1,25 @@
-// Module ID: 15354
-// Function ID: 15355
+// Module ID: 15380
+// Function ID: 15381
 // Name: GuildActionSheet
-// Dependencies: [19, 17, 21, 5189, 575, 1633, 8658, 7599, 6942, 1381, 15349, 15355, 15279, 15360, 15363, 7604, 2]
+// Dependencies: [19, 17, 21, 5204, 575, 1634, 8674, 7613, 6956, 1381, 15375, 15381, 15304, 15386, 15389, 7618, 2]
 
-// Module 15354 (GuildActionSheet)
+// Module 15380 (GuildActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import BottomSheetModal from "BottomSheetModal" /* 6942 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7599 */;
-import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7604 */;
-import react2 from "react" /* 8658 */;
-import GuildActionSheetActions from "GuildActionSheetActions" /* 15279 */;
-import GuildActionSheetHeaderDefault from "GuildActionSheetHeader" /* 15349 */;
-import GuildActionSheetTabItemsDefault from "GuildActionSheetTabItems" /* 15355 */;
-import GuildActionSheetProgressDefault from "GuildActionSheetProgress" /* 15360 */;
-import GuildActionSheetEmojiSectionDefault from "GuildActionSheetEmojiSection" /* 15363 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
+import BottomSheetModal from "BottomSheetModal" /* 6956 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7613 */;
+import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7618 */;
+import react2 from "react" /* 8674 */;
+import GuildActionSheetActions from "GuildActionSheetActions" /* 15304 */;
+import GuildActionSheetHeaderDefault from "GuildActionSheetHeader" /* 15375 */;
+import GuildActionSheetTabItemsDefault from "GuildActionSheetTabItems" /* 15381 */;
+import GuildActionSheetProgressDefault from "GuildActionSheetProgress" /* 15386 */;
+import GuildActionSheetEmojiSectionDefault from "GuildActionSheetEmojiSection" /* 15389 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

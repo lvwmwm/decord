@@ -1,27 +1,22 @@
-// Module ID: 12064
-// Function ID: 12065
+// Module ID: 12099
+// Function ID: 12100
 // Name: InvitableGameOrganizationStore
-// Dependencies: [1071, 11499, 11500, 504, 572, 2]
+// Dependencies: [1071, 11518, 11519, 504, 572, 2]
 
-// Module 12064 (InvitableGameOrganizationStore)
+// Module 12099 (InvitableGameOrganizationStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import GameOrganizationModels from "GameOrganizationModels" /* 11499 */;
-import fromServerGameOrganization from "fromServerGameOrganization" /* 11500 */;
+import GameOrganizationModels from "GameOrganizationModels" /* 11518 */;
+import fromServerGameOrganization from "fromServerGameOrganization" /* 11519 */;
 import size from "module_2" /* 2 */;
 
 function fromServerInvitableGameOrganization(game_organization) {
-  let display_noun;
   let obj2;
   let obj3;
-  const obj = { organization: obj2.gameOrganizationFromServer(game_organization.game_organization), application: obj3.fromServerGameOrganizationApplication(game_organization.application), displayNoun: display_noun };
+  const obj = { organization: obj2.gameOrganizationFromServer(game_organization.game_organization), application: obj3.fromServerGameOrganizationApplication(game_organization.application) };
   obj2 = GameOrganizationModels;
-  display_noun = game_organization.application_config.display_noun;
   obj3 = fromServerGameOrganization;
-  if (display_noun == null) {
-    display_noun = null;
-  }
   return obj;
 }
 const QueryIds = Constants.QueryIds;

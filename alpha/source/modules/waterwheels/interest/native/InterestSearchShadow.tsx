@@ -1,20 +1,20 @@
-// Module ID: 18498
-// Function ID: 18499
+// Module ID: 18523
+// Function ID: 18524
 // Name: InterestSearchShadow
-// Dependencies: [19, 17, 21, 5189, 575, 5702, 1658, 18494, 1381, 5738, 671, 2]
+// Dependencies: [19, 17, 21, 5204, 575, 5716, 1659, 18519, 1381, 5752, 671, 2]
 // Exports: default
 
-// Module 18498 (InterestSearchShadow)
+// Module 18523 (InterestSearchShadow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import useToken from "useToken" /* 5702 */;
-import LinearGradientDefault from "LinearGradient" /* 5738 */;
-import InterestScrollHeader from "InterestScrollHeader" /* 18494 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import useToken from "useToken" /* 5716 */;
+import LinearGradientDefault from "LinearGradient" /* 5752 */;
+import InterestScrollHeader from "InterestScrollHeader" /* 18519 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -54,8 +54,8 @@ export default function InterestSearchShadow(arg0) {
   let obj = useToken;
   const token = obj.useToken(nativeDefault.colors.BACKGROUND_BASE_LOWEST);
   const items = [closure_8, , , ];
-  const useAnimatedStyle = _mod1658.useAnimatedStyle;
-  _mod1658;
+  const useAnimatedStyle = _mod1659.useAnimatedStyle;
+  _mod1659;
   items[1] = InterestScrollHeader.interestHeaderElevation;
   items[2] = scrollY;
   items[3] = collapseOffset;
@@ -78,7 +78,7 @@ export default function InterestSearchShadow(arg0) {
   const obj2 = { pointerEvents: "none", style: tmp.backing };
   items2[0] = React3(View, obj2);
   const items3 = [tmp.bar, , ];
-  View = tmp4(1658).View;
+  View = tmp4(1659).View;
   const tmp2Result = PlatformUtils;
   const obj3 = { children: items2 };
   items3[1] = tmp2Result.isAndroid() && tmp.barAndroid;
@@ -87,7 +87,7 @@ export default function InterestSearchShadow(arg0) {
   items2[1] = React3(View, { pointerEvents: "none", style: items3 });
   const obj4 = { pointerEvents: "none", style: items4, children: React3(tmp4Result, obj5) };
   items4 = [tmp.shadow, animatedStyle];
-  const View2 = tmp4(1658).View;
+  const View2 = tmp4(1659).View;
   obj5 = { style: tmp.fill, colors: items5 };
   items5 = [token, ];
   tmp4Result = LinearGradientDefault;

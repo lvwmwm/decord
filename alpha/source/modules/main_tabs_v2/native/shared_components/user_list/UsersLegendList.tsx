@@ -1,16 +1,16 @@
-// Module ID: 13840
-// Function ID: 13841
+// Module ID: 13864
+// Function ID: 13865
 // Name: UsersLegendList
-// Dependencies: [32, 19, 17, 21, 5189, 6942, 1658, 1711, 1499, 7381, 13841, 2]
+// Dependencies: [32, 19, 17, 21, 5204, 6956, 1659, 1712, 1500, 7395, 13865, 2]
 
-// Module 13840 (UsersLegendList)
+// Module 13864 (UsersLegendList)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import BottomSheetModal from "BottomSheetModal" /* 6942 */;
-import FastestListItemTypeDefault from "FastestListItemType" /* 7381 */;
+import BottomSheetModal from "BottomSheetModal" /* 6956 */;
+import FastestListItemTypeDefault from "FastestListItemType" /* 7395 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
 
 let keyExtractor;

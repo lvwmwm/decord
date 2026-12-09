@@ -1,22 +1,22 @@
-// Module ID: 12125
-// Function ID: 12126
+// Module ID: 12160
+// Function ID: 12161
 // Name: MarkupReactCommandRule
-// Dependencies: [19, 5038, 1504, 6676, 6677, 21, 8253, 5366, 5620, 1631, 5619, 1113, 1188, 12126, 5901, 7647, 5013, 11396, 7652, 12128, 5711, 5776, 12131, 6796, 2]
+// Dependencies: [19, 5053, 1505, 6690, 6691, 21, 8269, 5380, 5634, 1632, 5633, 1113, 1188, 12161, 5915, 7661, 5028, 11415, 7666, 12163, 5725, 5790, 12166, 6810, 2]
 // Exports: default
 
-// Module 12125 (MarkupReactCommandRule)
+// Module 12160 (MarkupReactCommandRule)
 import Fragment from "Fragment" /* 21 */;
-import KeyboardTypes from "KeyboardTypes" /* 1631 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
-import ToastUtils from "ToastUtils" /* 5901 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6676 */;
-import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6677 */;
-import ClipboardUtils from "ClipboardUtils" /* 7647 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8253 */;
-import navigateToLastChannelDefault from "navigateToLastChannel" /* 12131 */;
+import KeyboardTypes from "KeyboardTypes" /* 1632 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import ToastUtils from "ToastUtils" /* 5915 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6690 */;
+import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6691 */;
+import ClipboardUtils from "ClipboardUtils" /* 7661 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8269 */;
+import navigateToLastChannelDefault from "navigateToLastChannel" /* 12166 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1504 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1505 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -175,10 +175,10 @@ export default function MarkupReactCommandRule(node) {
   let style;
   node = node.node;
   ({ output, state, style } = node);
-  let closure_1 = null != react.useContext(node(12128).AppLauncherContext);
+  let closure_1 = null != react.useContext(node(12163).AppLauncherContext);
   dependencyMap = closure_6();
-  const Text = node(5711).Text;
-  let obj2 = node(6796);
+  const Text = node(5725).Text;
+  let obj2 = node(6810);
   const items = ["/", obj2.smartOutput(node, output, state)];
   return <Text style={style} variant="body-md/semibold" onPress={function onPress() {
     let str;

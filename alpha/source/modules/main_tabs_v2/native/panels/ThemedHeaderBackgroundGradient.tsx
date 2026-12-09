@@ -1,17 +1,17 @@
-// Module ID: 18841
-// Function ID: 18842
+// Module ID: 18889
+// Function ID: 18890
 // Name: ThemedHeaderBackgroundGradient
-// Dependencies: [19, 17, 21, 5189, 575, 1633, 5702, 1089, 5738, 2]
+// Dependencies: [19, 17, 21, 5204, 575, 1634, 5716, 1089, 5752, 2]
 
-// Module 18841 (ThemedHeaderBackgroundGradient)
+// Module 18889 (ThemedHeaderBackgroundGradient)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import useToken from "useToken" /* 5702 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
+import useToken from "useToken" /* 5716 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let c3;

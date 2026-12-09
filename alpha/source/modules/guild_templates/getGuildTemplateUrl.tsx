@@ -1,10 +1,10 @@
-// Module ID: 20615
-// Function ID: 20616
+// Module ID: 20674
+// Function ID: 20675
 // Name: getGuildTemplateUrl
 // Dependencies: [2]
 // Exports: default
 
-// Module 20615 (getGuildTemplateUrl)
+// Module 20674 (getGuildTemplateUrl)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_templates/getGuildTemplateUrl.tsx");

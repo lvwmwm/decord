@@ -1,11 +1,11 @@
-// Module ID: 7403
-// Function ID: 7404
+// Module ID: 7417
+// Function ID: 7418
 // Name: useCharacterLimitAnnouncement
-// Dependencies: [19, 5198, 2]
+// Dependencies: [19, 5213, 2]
 // Exports: useCharacterLimitAnnouncement
 
-// Module 7403 (useCharacterLimitAnnouncement)
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5198 */;
+// Module 7417 (useCharacterLimitAnnouncement)
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5213 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

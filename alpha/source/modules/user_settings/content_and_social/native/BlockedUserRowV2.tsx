@@ -1,13 +1,13 @@
-// Module ID: 16740
-// Function ID: 16741
+// Module ID: 16778
+// Function ID: 16779
 // Name: BlockedUserRowV2
-// Dependencies: [19, 1389, 21, 7960, 7613, 1113, 5762, 6803, 1188, 16741, 5725, 504, 2]
+// Dependencies: [19, 1389, 21, 7974, 7627, 1113, 5776, 6817, 1188, 16779, 5739, 504, 2]
 // Exports: default
 
-// Module 16740 (BlockedUserRowV2)
+// Module 16778 (BlockedUserRowV2)
 import Fragment from "Fragment" /* 21 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5762 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7960 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5776 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7974 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
@@ -16,7 +16,7 @@ function BlockedUserRow(userRecord) {
   let intl2;
   userRecord = userRecord.userRecord;
   let analyticsLocations;
-  analyticsLocations = analyticsLocations(7613)().analyticsLocations;
+  analyticsLocations = analyticsLocations(7627)().analyticsLocations;
   const intl = userRecord(1113).intl;
   const formatToPlainString = intl.formatToPlainString;
   let username = userRecord.globalName;
@@ -29,7 +29,7 @@ function BlockedUserRow(userRecord) {
     showUserProfileActionSheetDefault(obj);
   }
   const formatToPlainStringResult = formatToPlainString(izBDZN, { name: username });
-  const TableRow = tmp2(6803).TableRow;
+  const TableRow = tmp2(6817).TableRow;
   let obj2 = { user: userRecord, guildId: "t", size: tmp2(1188).AvatarSizes.REFRESH_MEDIUM_32 };
   const Avatar = tmp2(1188).Avatar;
   const items = [{ name: "activate" }, { name: "unblock", label: formatToPlainStringResult }];
@@ -44,7 +44,7 @@ function BlockedUserRow(userRecord) {
       obj.unblockUser(id, { location: "blocked-users-list-mobile-v2" });
     }
   });
-  const Button = tmp2(5725).Button;
+  const Button = tmp2(5739).Button;
   intl2 = tmp2(1113).intl;
   return <TableRow accessible={false} icon={null} label={null} onPress={handleOpenProfile} trailing={null} />;
 }

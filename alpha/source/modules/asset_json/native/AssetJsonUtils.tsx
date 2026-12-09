@@ -7,42 +7,40 @@
 // Module 1117 (AssetJsonUtils)
 import react_native from "react-native" /* 17 */;
 import AssetRegistry2 from "AssetRegistry" /* 1118 */;
-import AssetRegistry3 from "AssetRegistry" /* 1119 */;
-import AssetRegistry4 from "AssetRegistry" /* 1120 */;
-import AssetRegistry5 from "AssetRegistry" /* 1121 */;
-import AssetRegistry6 from "AssetRegistry" /* 1122 */;
-import AssetRegistry7 from "AssetRegistry" /* 1123 */;
-import AssetRegistry8 from "AssetRegistry" /* 1124 */;
-import AssetRegistry9 from "AssetRegistry" /* 1125 */;
-import AssetRegistry10 from "AssetRegistry" /* 1126 */;
-import AssetRegistry11 from "AssetRegistry" /* 1127 */;
-import AssetRegistry12 from "AssetRegistry" /* 1128 */;
-import AssetRegistry13 from "AssetRegistry" /* 1129 */;
-import AssetRegistry14 from "AssetRegistry" /* 1130 */;
-import AssetRegistry15 from "AssetRegistry" /* 1131 */;
-import AssetRegistry16 from "AssetRegistry" /* 1132 */;
-import AssetRegistry17 from "AssetRegistry" /* 1133 */;
-import AssetRegistry18 from "AssetRegistry" /* 1134 */;
-import AssetRegistry19 from "AssetRegistry" /* 1135 */;
-import AssetRegistry20 from "AssetRegistry" /* 1136 */;
-import AssetRegistry21 from "AssetRegistry" /* 1137 */;
-import AssetRegistry22 from "AssetRegistry" /* 1138 */;
-import AssetRegistry23 from "AssetRegistry" /* 1139 */;
-import AssetRegistry24 from "AssetRegistry" /* 1140 */;
-import AssetRegistry25 from "AssetRegistry" /* 1141 */;
-import AssetRegistry26 from "AssetRegistry" /* 1142 */;
-import AssetRegistry27 from "AssetRegistry" /* 1143 */;
-import AssetRegistry28 from "AssetRegistry" /* 1144 */;
-import AssetRegistry29 from "AssetRegistry" /* 1145 */;
-import AssetRegistry30 from "AssetRegistry" /* 1146 */;
-import AssetRegistry31 from "AssetRegistry" /* 1147 */;
-import AssetRegistry32 from "AssetRegistry" /* 1148 */;
+import AssetRegistry3 from "AssetRegistry" /* 1120 */;
+import AssetRegistry4 from "AssetRegistry" /* 1121 */;
+import AssetRegistry5 from "AssetRegistry" /* 1122 */;
+import AssetRegistry6 from "AssetRegistry" /* 1123 */;
+import AssetRegistry7 from "AssetRegistry" /* 1124 */;
+import AssetRegistry8 from "AssetRegistry" /* 1125 */;
+import AssetRegistry9 from "AssetRegistry" /* 1126 */;
+import AssetRegistry10 from "AssetRegistry" /* 1127 */;
+import AssetRegistry11 from "AssetRegistry" /* 1128 */;
+import AssetRegistry12 from "AssetRegistry" /* 1129 */;
+import AssetRegistry13 from "AssetRegistry" /* 1130 */;
+import AssetRegistry14 from "AssetRegistry" /* 1131 */;
+import AssetRegistry15 from "AssetRegistry" /* 1132 */;
+import AssetRegistry16 from "AssetRegistry" /* 1133 */;
+import AssetRegistry17 from "AssetRegistry" /* 1134 */;
+import AssetRegistry18 from "AssetRegistry" /* 1135 */;
+import AssetRegistry19 from "AssetRegistry" /* 1136 */;
+import AssetRegistry20 from "AssetRegistry" /* 1137 */;
+import AssetRegistry21 from "AssetRegistry" /* 1138 */;
+import AssetRegistry22 from "AssetRegistry" /* 1139 */;
+import AssetRegistry23 from "AssetRegistry" /* 1140 */;
+import AssetRegistry24 from "AssetRegistry" /* 1141 */;
+import AssetRegistry25 from "AssetRegistry" /* 1142 */;
+import AssetRegistry26 from "AssetRegistry" /* 1143 */;
+import AssetRegistry27 from "AssetRegistry" /* 1144 */;
+import AssetRegistry28 from "AssetRegistry" /* 1145 */;
+import AssetRegistry29 from "AssetRegistry" /* 1146 */;
+import AssetRegistry30 from "AssetRegistry" /* 1147 */;
+import AssetRegistry31 from "AssetRegistry" /* 1148 */;
 import react_nativeDefault from "react-native" /* 1149 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
-const require = globalThis.__r;
-let _require, c5, c6;
+let c5, c6;
 
 let obj = function _loadDeliveredJsonAsset() {
   obj = _asyncToGenerator(async (arg0, value) => {
@@ -180,7 +178,7 @@ obj = function _loadJsonAsset() {
             value = undefined;
             c4 = 1;
             c5 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === tmp4) {
           if (arg0 === 1) {
@@ -249,91 +247,91 @@ obj = {
     return loadJsonAsset(AssetRegistry2);
   },
   i18n_cs() {
-    return loadJsonAsset(AssetRegistry4);
+    return loadJsonAsset(AssetRegistry3);
   },
   i18n_da() {
-    return loadJsonAsset(AssetRegistry5);
+    return loadJsonAsset(AssetRegistry4);
   },
   i18n_de() {
-    return loadJsonAsset(AssetRegistry6);
+    return loadJsonAsset(AssetRegistry5);
   },
   i18n_el() {
-    return loadJsonAsset(AssetRegistry7);
+    return loadJsonAsset(AssetRegistry6);
   },
   i18n_enGB() {
-    return loadJsonAsset(AssetRegistry8);
+    return loadJsonAsset(AssetRegistry7);
   },
   i18n_esES() {
-    return loadJsonAsset(AssetRegistry9);
+    return loadJsonAsset(AssetRegistry8);
   },
   i18n_es419() {
-    return loadJsonAsset(AssetRegistry10);
+    return loadJsonAsset(AssetRegistry9);
   },
   i18n_fi() {
-    return loadJsonAsset(AssetRegistry11);
+    return loadJsonAsset(AssetRegistry10);
   },
   i18n_fr() {
-    return loadJsonAsset(AssetRegistry12);
+    return loadJsonAsset(AssetRegistry11);
   },
   i18n_hr() {
-    return loadJsonAsset(AssetRegistry13);
+    return loadJsonAsset(AssetRegistry12);
   },
   i18n_hu() {
-    return loadJsonAsset(AssetRegistry14);
+    return loadJsonAsset(AssetRegistry13);
   },
   i18n_it() {
-    return loadJsonAsset(AssetRegistry15);
+    return loadJsonAsset(AssetRegistry14);
   },
   i18n_ja() {
-    return loadJsonAsset(AssetRegistry16);
+    return loadJsonAsset(AssetRegistry15);
   },
   i18n_ko() {
-    return loadJsonAsset(AssetRegistry17);
+    return loadJsonAsset(AssetRegistry16);
   },
   i18n_lt() {
-    return loadJsonAsset(AssetRegistry18);
+    return loadJsonAsset(AssetRegistry17);
   },
   i18n_nl() {
-    return loadJsonAsset(AssetRegistry19);
+    return loadJsonAsset(AssetRegistry18);
   },
   i18n_no() {
-    return loadJsonAsset(AssetRegistry20);
+    return loadJsonAsset(AssetRegistry19);
   },
   i18n_pl() {
-    return loadJsonAsset(AssetRegistry21);
+    return loadJsonAsset(AssetRegistry20);
   },
   i18n_ptBR() {
-    return loadJsonAsset(AssetRegistry22);
+    return loadJsonAsset(AssetRegistry21);
   },
   i18n_ro() {
-    return loadJsonAsset(AssetRegistry23);
+    return loadJsonAsset(AssetRegistry22);
   },
   i18n_ru() {
-    return loadJsonAsset(AssetRegistry24);
+    return loadJsonAsset(AssetRegistry23);
   },
   i18n_svSE() {
-    return loadJsonAsset(AssetRegistry25);
+    return loadJsonAsset(AssetRegistry24);
   },
   i18n_th() {
-    return loadJsonAsset(AssetRegistry26);
+    return loadJsonAsset(AssetRegistry25);
   },
   i18n_tr() {
-    return loadJsonAsset(AssetRegistry27);
+    return loadJsonAsset(AssetRegistry26);
   },
   i18n_uk() {
-    return loadJsonAsset(AssetRegistry28);
+    return loadJsonAsset(AssetRegistry27);
   },
   i18n_vi() {
-    return loadJsonAsset(AssetRegistry29);
+    return loadJsonAsset(AssetRegistry28);
   },
   i18n_zhCN() {
-    return loadJsonAsset(AssetRegistry30);
+    return loadJsonAsset(AssetRegistry29);
   },
   i18n_zhTW() {
-    return loadJsonAsset(AssetRegistry31);
+    return loadJsonAsset(AssetRegistry30);
   },
   i18n_hi() {
-    return loadJsonAsset(AssetRegistry32);
+    return loadJsonAsset(AssetRegistry31);
   }
 };
 let closure_5 = {};
@@ -359,39 +357,54 @@ export function loadJsonAssetSync(channelIcon) {
 export function loadLottieJson(source) {
   let tmp = typeof source === "number";
   if (typeof source === "number") {
-    const obj2 = AssetRegistry3;
-    const assetByID = obj2.getAssetByID(source);
+    const obj2 = (function getAssetRegistry() {
+      const AssetRegistry = closure_0(obj[1]).AssetRegistry;
+      const tmp = closure_0;
+      const tmp2 = obj;
+      if (null != AssetRegistry) {
+        return AssetRegistry;
+      } else {
+        try {
+          return tmp(tmp2[33]);
+        } catch (err) {
+          return null;
+        }
+      }
+    })();
     let type;
-    if (assetByID != null) {
-      type = assetByID.type;
+    if (obj2 != null) {
+      const assetByID = obj2.getAssetByID(source);
+      if (assetByID != null) {
+        type = assetByID.type;
+      }
     }
     tmp = "lottiejson" === type;
   }
-  let tmp3 = source;
+  let tmp4 = source;
   if (tmp) {
-    let tmp10;
+    let tmp11;
     if (null != closure_5[source]) {
-      tmp10 = tmp4[source];
+      tmp11 = tmp5[source];
     } else {
       obj = react_nativeDefault;
       const assetSync = obj.readAssetSync(Image.resolveAssetSource(source).uri, "utf8");
-      tmp10 = null;
+      tmp11 = null;
       if (null != assetSync) {
         const _JSON = JSON;
         const parsed = JSON.parse(assetSync);
         closure_5[source] = parsed;
-        tmp10 = parsed;
+        tmp11 = parsed;
       }
     }
-    tmp3 = tmp10;
+    tmp4 = tmp11;
   }
-  return tmp3;
+  return tmp4;
 }
 export function waitForLottieJson(source, arg1) {
   function wait() {
     return obj(...arguments);
   }
-  _require = arg1;
+  let closure_0 = arg1;
   obj = function _wait() {
     obj = _asyncToGenerator(async (arg0, value) => {
       let v1;
@@ -463,22 +476,37 @@ export function waitForLottieJson(source, arg1) {
   };
   let tmp = typeof source === "number";
   if (typeof source === "number") {
-    obj = require("AssetRegistry");
-    const assetByID = obj.getAssetByID(source);
+    obj = (function getAssetRegistry() {
+      const AssetRegistry = closure_0(obj[1]).AssetRegistry;
+      const tmp = closure_0;
+      const tmp2 = obj;
+      if (null != AssetRegistry) {
+        return AssetRegistry;
+      } else {
+        try {
+          return tmp(tmp2[33]);
+        } catch (err) {
+          return null;
+        }
+      }
+    })();
     let type;
-    if (assetByID != null) {
-      type = assetByID.type;
+    if (obj != null) {
+      const assetByID = obj.getAssetByID(source);
+      if (assetByID != null) {
+        type = assetByID.type;
+      }
     }
     tmp = "lottiejson" === type;
   }
   if (tmp) {
-    const tmp3 = closure_5;
-    const tmp4 = null;
+    const tmp4 = closure_5;
+    let tmp5 = null;
     tmp = null == closure_5[source];
   }
   let c1 = tmp;
   if (c1) {
-    let tmp5 = wait();
+    wait();
   }
   return () => {
     c1 = false;

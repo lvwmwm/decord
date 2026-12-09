@@ -1,14 +1,14 @@
-// Module ID: 8802
-// Function ID: 8803
+// Module ID: 8818
+// Function ID: 8819
 // Name: useWishlistButtonState
-// Dependencies: [5, 32, 19, 7791, 7613, 2158, 504, 8728, 8736, 5196, 1113, 2]
+// Dependencies: [5, 32, 19, 7808, 7627, 2159, 504, 8744, 8752, 5211, 1113, 2]
 // Exports: useWishlistButtonState
 
-// Module 8802 (useWishlistButtonState)
+// Module 8818 (useWishlistButtonState)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7791 */;
+import UserProfileStore from "UserProfileStore" /* 7808 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,16 +1,16 @@
-// Module ID: 8832
-// Function ID: 8833
+// Module ID: 8848
+// Function ID: 8849
 // Name: UserProfileAvatar
-// Dependencies: [19, 17, 8722, 7665, 21, 8817, 8833, 8836, 8845, 1113, 2]
+// Dependencies: [19, 17, 8738, 7679, 21, 8833, 8849, 8852, 8861, 1113, 2]
 // Exports: OpenableUserProfileAvatar
 
-// Module 8832 (UserProfileAvatar)
+// Module 8848 (UserProfileAvatar)
 import react_native from "react-native" /* 17 */;
-import Constants from "Constants" /* 7665 */;
-import Constants2 from "Constants" /* 8722 */;
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8817 */;
-import HeaderAvatarDefault from "HeaderAvatar" /* 8833 */;
-import openUserProfileAvatarMediaViewerDefault from "openUserProfileAvatarMediaViewer" /* 8845 */;
+import Constants from "Constants" /* 7679 */;
+import Constants2 from "Constants" /* 8738 */;
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8833 */;
+import HeaderAvatarDefault from "HeaderAvatar" /* 8849 */;
+import openUserProfileAvatarMediaViewerDefault from "openUserProfileAvatarMediaViewer" /* 8861 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size_mod from "module_2" /* 2 */;

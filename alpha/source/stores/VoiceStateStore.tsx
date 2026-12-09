@@ -1,17 +1,17 @@
-// Module ID: 5395
-// Function ID: 5396
+// Module ID: 5409
+// Function ID: 5410
 // Name: VoiceStateStore
-// Dependencies: [32, 5396, 1071, 5397, 12, 504, 1630, 572, 2]
+// Dependencies: [32, 5410, 1071, 5411, 12, 504, 1631, 572, 2]
 
-// Module 5395 (VoiceStateStore)
+// Module 5409 (VoiceStateStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
-import CallConstants from "CallConstants" /* 5397 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1631 */;
+import CallConstants from "CallConstants" /* 5411 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import VoiceStateRecord from "VoiceStateRecord" /* 5396 */;
+import VoiceStateRecord from "VoiceStateRecord" /* 5410 */;
 import size from "module_2" /* 2 */;
 
 let closure_14, closure_16, closure_9, sessionId, set2, set3;
@@ -273,6 +273,15 @@ class VoiceStateStore extends Store {
     }
     const values2 = values(tmp2);
     return values2.find((discoverable) => false !== discoverable.discoverable);
+  }
+  getVoiceStatesForUserBySession(id) {
+    let tmp2 = closure_16[id];
+    if (null == tmp2) {
+      const obj = {};
+      tmp[id] = obj;
+      tmp2 = obj;
+    }
+    return tmp2;
   }
   getVoiceStateForSession(id, remoteSessionId) {
     let tmp = null;

@@ -1,21 +1,24 @@
-// Module ID: 12505
-// Function ID: 12506
+// Module ID: 12531
+// Function ID: 12532
 // Name: FamilyCenterModalRequestRouting
-// Dependencies: [5, 8285, 8348, 8286, 5864, 2]
+// Dependencies: [5, 8301, 8364, 8302, 5878, 2]
 // Exports: resolveConnectionPrereqTarget
 
-// Module 12505 (FamilyCenterModalRequestRouting)
-import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8286 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 8348 */;
+// Module 12531 (FamilyCenterModalRequestRouting)
+import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8302 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8364 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8285 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8301 */;
 import size from "module_2" /* 2 */;
 
 let c7, c8, closure_6;
 
+let FamilyCenterFailureCode;
+let closure_4;
 function getConnectionPrereqTarget(teen_identity) {
   let obj3;
   let obj6;
+  let obj8;
   let tmp;
   if ("ready" in teen_identity) {
     const obj2 = { section: frozen.REQUEST, params: obj3 };
@@ -24,13 +27,17 @@ function getConnectionPrereqTarget(teen_identity) {
   } else if ("invalid_link_code" in teen_identity) {
     tmp = { section: frozen.INVALID_CODE };
     const obj4 = { section: frozen.INVALID_CODE };
+  } else if ("already_connected" in teen_identity) {
+    const obj5 = { section: frozen.ERROR, params: obj6 };
+    tmp = obj5;
+    obj6 = { failureCode: FamilyCenterFailureCode.ALREADY_CONNECTED };
   } else if ("verified_teen_blocked" in teen_identity) {
     tmp = { section: frozen.MUST_BE_ADULT };
-    const obj5 = { section: frozen.MUST_BE_ADULT };
+    const obj7 = { section: frozen.MUST_BE_ADULT };
   } else if ("requires_adult_verification" in teen_identity) {
-    obj = { section: frozen.CONFIRM_AGE, params: obj6 };
+    obj = { section: frozen.CONFIRM_AGE, params: obj8 };
     tmp = obj;
-    obj6 = { teenIdentity: teen_identity.teen_identity };
+    obj8 = { teenIdentity: teen_identity.teen_identity };
   } else {
     tmp = obj;
   }
@@ -39,7 +46,7 @@ function getConnectionPrereqTarget(teen_identity) {
 function getRequestErrorTarget(code) {
   let obj3;
   let obj4;
-  if (code.code === FAMILY_CENTER_INVALID_LINK_CODE_ERROR_CODE) {
+  if (code.code === React3) {
     obj = { section: frozen.INVALID_CODE };
     const obj2 = { section: frozen.INVALID_CODE };
   } else {
@@ -97,7 +104,7 @@ let obj = function _resolveConnectionPrereqTarget() {
           const self2 = this;
           const aPIError = new closure_132_0(closure_132_2[4]).APIError(closure_0);
           c8 = 3;
-          const obj6 = { value: closure_132_8(aPIError), done: true };
+          const obj6 = { value: closure_132_9(aPIError), done: true };
           return obj6;
         } else if (arg0 === 1) {
           c8 = 3;
@@ -126,8 +133,7 @@ let obj = function _resolveConnectionPrereqTarget() {
   });
   return obj(...arguments);
 };
-const FAMILY_CENTER_INVALID_LINK_CODE_ERROR_CODE = FamilyCenterConstants.FAMILY_CENTER_INVALID_LINK_CODE_ERROR_CODE;
-const FamilyCenterFailureCode = FamilyCenterConstants.FamilyCenterFailureCode;
+({ FAMILY_CENTER_INVALID_LINK_CODE_ERROR_CODE: closure_4, FamilyCenterFailureCode } = FamilyCenterConstants);
 const frozen = Object.freeze({ PREREQ_LOADING: "PREREQ_LOADING", CONFIRM_AGE: "CONFIRM_AGE", VERIFYING: "VERIFYING", REQUEST: "REQUEST", SENT: "SENT", ERROR: "ERROR", INVALID_CODE: "INVALID_CODE", MUST_BE_ADULT: "MUST_BE_ADULT" });
 obj = { section: frozen.ERROR, params: { failureCode: FamilyCenterFailureCode.GENERIC_ERROR } };
 const result = size.fileFinishedImporting("modules/parent_tools/FamilyCenterModalRequestRouting.tsx");

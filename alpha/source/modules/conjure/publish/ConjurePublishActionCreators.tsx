@@ -1,23 +1,23 @@
-// Module ID: 10789
-// Function ID: 10790
+// Module ID: 10803
+// Function ID: 10804
 // Name: ConjurePublishActionCreators
-// Dependencies: [5, 5384, 1389, 5373, 7769, 1071, 7821, 1287, 7760, 572, 7801, 7802, 10790, 7832, 10792, 2]
+// Dependencies: [5, 5398, 1389, 5387, 7786, 1071, 7835, 1287, 7774, 572, 7818, 10804, 7776, 10805, 7846, 10807, 2]
 // Exports: refreshPreviewApplication, refreshPublishedProject, trackPublishFailed, unpublishLiveApp
 
-// Module 10789 (ConjurePublishActionCreators)
+// Module 10803 (ConjurePublishActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7760 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7802 */;
-import ConjureAnalytics from "ConjureAnalytics" /* 7821 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7832 */;
-import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 10790 */;
-import conjureLiveRelaunch from "conjureLiveRelaunch" /* 10792 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7774 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7776 */;
+import ConjureAnalytics from "ConjureAnalytics" /* 7835 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7846 */;
+import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 10805 */;
+import conjureLiveRelaunch from "conjureLiveRelaunch" /* 10807 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import FramesStore from "FramesStore" /* 5384 */;
+import FramesStore from "FramesStore" /* 5398 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5373 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7769 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7786 */;
 import size from "module_2" /* 2 */;
 
 let also_remove_preview_bot, c4, closure_4, delete_channels;
@@ -65,7 +65,7 @@ let obj = function _unpublishProject() {
               ({ guildId: c1, alsoRemovePreviewBot: c2, deleteChannels: c3 } = closure_1);
               c6 = 1;
               c7 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === c6) {
             if (arg0 === 1) {
@@ -287,7 +287,7 @@ obj = function _refreshPublishedProject() {
             closure_15 = undefined;
             c4 = 1;
             c5 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === c4) {
           if (arg0 === 1) {
@@ -336,8 +336,14 @@ obj = function _refreshPublishedProject() {
             value = tmp72Result;
             c4 = 2;
             c5 = 1;
-            const obj5 = { value: obj8.getProject(closure_0), done: false };
-            obj8 = closure_131_0(closure_131_2[8]);
+            const obj5 = {
+              value: obj8.queueConjureProjectSave(closure_0, () => {
+                        obj = closure_0(closure_2[8]);
+                        return obj.getProject(closure_1_0);
+                      }),
+              done: false
+            };
+            obj8 = closure_131_0(closure_131_2[11]);
             return obj5;
           }
         } else {

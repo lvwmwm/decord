@@ -1,10 +1,10 @@
 // Module ID: 16131
 // Function ID: 16132
 // Dependencies: []
-// Exports: shouldPolyfill
+// Exports: CanonicalizeLocaleList
 
 // Module 16131
 
-export function shouldPolyfill() {
-  return !("supportedValuesOf" in Intl);
+export function CanonicalizeLocaleList(items) {
+  return Intl.getCanonicalLocales(items);
 }

@@ -1,20 +1,20 @@
-// Module ID: 16478
-// Function ID: 16479
+// Module ID: 16508
+// Function ID: 16509
 // Name: useGuildProfileEditForm
-// Dependencies: [109, 5, 19, 8648, 7791, 5101, 5060, 6046, 1389, 1071, 5214, 504, 12454, 5032, 10382, 16479, 10377, 5217, 7305, 16475, 6058, 16476, 5864, 1113, 8655, 2]
+// Dependencies: [109, 5, 19, 8664, 7808, 5116, 5075, 6060, 1389, 1071, 5229, 504, 12490, 5047, 10395, 16509, 10390, 5232, 7319, 16505, 6072, 16506, 5878, 1113, 8671, 2]
 // Exports: default
 
-// Module 16478 (useGuildProfileEditForm)
+// Module 16508 (useGuildProfileEditForm)
 import Constants from "Constants" /* 1071 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5214 */;
-import UserProfileSettingsStore2 from "UserProfileSettingsStore" /* 8648 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5229 */;
+import UserProfileSettingsStore2 from "UserProfileSettingsStore" /* 8664 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7791 */;
-import GuildMemberStore from "GuildMemberStore" /* 5101 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import SortedGuildStore from "SortedGuildStore" /* 6046 */;
+import UserProfileStore from "UserProfileStore" /* 7808 */;
+import GuildMemberStore from "GuildMemberStore" /* 5116 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import SortedGuildStore from "SortedGuildStore" /* 6060 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

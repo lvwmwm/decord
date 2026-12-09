@@ -1,13 +1,13 @@
-// Module ID: 9506
-// Function ID: 9507
+// Module ID: 9522
+// Function ID: 9523
 // Name: useProductDisableState
-// Dependencies: [2184, 504, 1074, 1113, 2]
+// Dependencies: [2185, 504, 1074, 1113, 2]
 // Exports: useProductDisableState
 
-// Module 9506 (useProductDisableState)
+// Module 9522 (useProductDisableState)
 import get_initialized from "get initialized" /* 504 */;
 import FractionalPremiumSKUs from "FractionalPremiumSKUs" /* 1074 */;
-import SubscriptionStore from "SubscriptionStore" /* 2184 */;
+import SubscriptionStore from "SubscriptionStore" /* 2185 */;
 import size from "module_2" /* 2 */;
 
 let premiumSubscription;

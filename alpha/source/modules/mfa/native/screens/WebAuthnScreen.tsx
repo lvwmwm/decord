@@ -1,20 +1,20 @@
-// Module ID: 17743
-// Function ID: 17744
+// Module ID: 17765
+// Function ID: 17766
 // Name: WebAuthnScreen
-// Dependencies: [32, 19, 21, 5189, 575, 5878, 1113, 1188, 1381, 1287, 7278, 17744, 16723, 7276, 17747, 2]
+// Dependencies: [32, 19, 21, 5204, 575, 5892, 1113, 1188, 1381, 1287, 7292, 17766, 16758, 7290, 17769, 2]
 // Exports: default
 
-// Module 17743 (WebAuthnScreen)
+// Module 17765 (WebAuthnScreen)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import react_nativeDefault from "react-native" /* 5878 */;
-import NativeCeremoniesDefault from "NativeCeremonies" /* 7276 */;
-import MfaOptionScreenDefault from "MfaOptionScreen" /* 17744 */;
+import react_nativeDefault from "react-native" /* 5892 */;
+import NativeCeremoniesDefault from "NativeCeremonies" /* 7290 */;
+import MfaOptionScreenDefault from "MfaOptionScreen" /* 17766 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -23,7 +23,7 @@ let ANDROID_PASSKEY;
 let AUTHENTICATE;
 let obj2;
 let tmp17;
-const buttonDefault = tmp17(17747);
+const buttonDefault = tmp17(17769);
 function AndroidAuthRadioGroup(setAuthenticator) {
   let authenticatorSelection;
   let inProgress;
@@ -114,7 +114,7 @@ export default function WebAuthnScreen(arg0) {
     });
     catchPromise.finally(() => _undefined(false));
   }, items1);
-  obj3 = { headerText: intl.string(finish(1113).t.saHocI), subtitle: intl2.string(finish(1113).t.YpMrqM), headerImage: challenge(finish(16723).KeyImage, {}), content: shouldDisplayAndroidFidoSelector, submit: challenge(tmp17Result, obj5), screenProps: { mfaChallenge, finish }, mfaMethod: "webauthn", error: first };
+  obj3 = { headerText: intl.string(finish(1113).t.saHocI), subtitle: intl2.string(finish(1113).t.YpMrqM), headerImage: challenge(finish(16758).KeyImage, {}), content: shouldDisplayAndroidFidoSelector, submit: challenge(tmp17Result, obj5), screenProps: { mfaChallenge, finish }, mfaMethod: "webauthn", error: first };
   const tmp18 = MfaOptionScreenDefault;
   intl = tmp6(1113).intl;
   intl2 = tmp6(1113).intl;

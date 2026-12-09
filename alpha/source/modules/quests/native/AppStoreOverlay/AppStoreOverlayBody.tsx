@@ -1,23 +1,23 @@
-// Module ID: 9816
-// Function ID: 9817
+// Module ID: 9832
+// Function ID: 9833
 // Name: AppStoreOverlayBody
-// Dependencies: [19, 17, 1071, 7600, 21, 5189, 575, 9673, 5907, 5711, 9817, 1113, 9824, 9829, 1633, 5702, 671, 5738, 5725, 2]
+// Dependencies: [19, 17, 1071, 7614, 21, 5204, 575, 9689, 5921, 5725, 9833, 1113, 9840, 9845, 1634, 5716, 671, 5752, 5739, 2]
 // Exports: AppStoreOverlayBody, AppStoreOverlayFooter
 
-// Module 9816 (AppStoreOverlayBody)
+// Module 9832 (AppStoreOverlayBody)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1071 */;
-import FastImageDefault from "FastImage" /* 5907 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7600 */;
-import AnalyticsActions from "AnalyticsActions" /* 9673 */;
-import AppStoreOverlayStatsCarouselDefault from "AppStoreOverlayStatsCarousel" /* 9817 */;
-import AppStoreOverlayMediaCarouselDefault from "AppStoreOverlayMediaCarousel" /* 9824 */;
-import AppStoreOverlayAboutSectionDefault from "AppStoreOverlayAboutSection" /* 9829 */;
+import FastImageDefault from "FastImage" /* 5921 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7614 */;
+import AnalyticsActions from "AnalyticsActions" /* 9689 */;
+import AppStoreOverlayStatsCarouselDefault from "AppStoreOverlayStatsCarousel" /* 9833 */;
+import AppStoreOverlayMediaCarouselDefault from "AppStoreOverlayMediaCarousel" /* 9840 */;
+import AppStoreOverlayAboutSectionDefault from "AppStoreOverlayAboutSection" /* 9845 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
 
 let c9;
@@ -97,11 +97,11 @@ export function AppStoreOverlayBody(arg0) {
   const obj8 = { style: tmp.textBlock, children: items4 };
   items4 = [, ];
   const obj9 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", accessibilityRole: "header", children: metadata.title };
-  items4[0] = closure_7(onOverlaySurfaceClick(5711).Text, obj9);
+  items4[0] = closure_7(onOverlaySurfaceClick(5725).Text, obj9);
   let tmp17Result = null != metadata.subtitle && "" !== metadata.subtitle;
   if (tmp17Result) {
     const obj10 = { variant: "body-sm/medium", color: "text-subtle", children: metadata.subtitle };
-    tmp17Result = tmp17(tmp18(5711).Text, obj10);
+    tmp17Result = tmp17(tmp18(5725).Text, obj10);
   }
   items4[1] = tmp17Result;
   items3[1] = closure_8(View, obj8);
@@ -115,7 +115,7 @@ export function AppStoreOverlayBody(arg0) {
   if (tmp4Result) {
     const obj12 = { style: tmp.mediaSection, children: items5 };
     const obj13 = { variant: "body-sm/semibold", color: "mobile-text-heading-primary", children: intl.string(onOverlaySurfaceClick(1113).t["EV1W/L"]) };
-    const Text = tmp18(5711).Text;
+    const Text = tmp18(5725).Text;
     intl = tmp18(1113).intl;
     items5 = [closure_7(Text, obj13), ];
     const obj14 = { media: metadata.media, onGetGamePress: onMediaGetGamePress, onCarouselScroll };
@@ -143,8 +143,8 @@ export function AppStoreOverlayFooter(arg0) {
   let token;
   ({ onInstallPress, onLayout } = arg0);
   const tmp = closure_10();
-  const bottom = token(1633)().bottom;
-  let obj = bottom(5702);
+  const bottom = token(1634)().bottom;
+  let obj = bottom(5716);
   token = obj.useToken(token(575).colors.MOBILE_ACTIONSHEET_BACKGROUND);
   let items = [token];
   const items1 = [bottom];
@@ -163,10 +163,10 @@ export function AppStoreOverlayFooter(arg0) {
   }, items1);
   items2 = [, ];
   const obj3 = { pointerEvents: "none", style: tmp.footerGradient, colors: memo, start: VerticalGradient.START, end: VerticalGradient.END };
-  items2[0] = closure_7(token(5738), obj3);
+  items2[0] = closure_7(token(5752), obj3);
   const obj4 = { style: memo1, children: closure_7(Button, obj5) };
   obj5 = { size: "lg", text: intl.string(bottom(1113).t.lwQdjB), onPress: onInstallPress };
-  Button = bottom(5725).Button;
+  Button = bottom(5739).Button;
   intl = bottom(1113).intl;
   items2[1] = closure_7(View, obj4);
   return closure_8(View, obj2);

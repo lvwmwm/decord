@@ -1,19 +1,19 @@
-// Module ID: 18226
-// Function ID: 18227
+// Module ID: 18250
+// Function ID: 18251
 // Name: MessagesItemHappeningNow
-// Dependencies: [19, 17, 17353, 21, 13088, 575, 5189, 5702, 8775, 18227, 2]
+// Dependencies: [19, 17, 17373, 21, 13113, 575, 5204, 5716, 8791, 18251, 2]
 // Exports: getMessagesItemHappeningNowHeight
 
-// Module 18226 (MessagesItemHappeningNow)
+// Module 18250 (MessagesItemHappeningNow)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5702 */;
-import CutoutBackgroundContext from "CutoutBackgroundContext" /* 8775 */;
-import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13088 */;
+import useToken from "useToken" /* 5716 */;
+import CutoutBackgroundContext from "CutoutBackgroundContext" /* 8791 */;
+import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13113 */;
 import react from "react" /* 19 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 17353 */;
-import createStyles from "createStyles" /* 5189 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 17373 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let HappeningNowItem;

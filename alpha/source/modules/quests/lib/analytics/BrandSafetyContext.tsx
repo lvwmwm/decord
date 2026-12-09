@@ -1,16 +1,16 @@
-// Module ID: 9772
-// Function ID: 9773
+// Module ID: 9788
+// Function ID: 9789
 // Name: BrandSafetyContext
-// Dependencies: [9671, 5038, 5060, 5131, 5222, 1389, 9678, 1416, 5807, 6057, 2]
+// Dependencies: [9687, 5053, 5075, 5146, 5236, 1389, 9694, 1416, 5821, 6071, 2]
 // Exports: getBrandSafetyContext
 
-// Module 9772 (BrandSafetyContext)
+// Module 9788 (BrandSafetyContext)
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import SidebarVisibilityMethodStore from "SidebarVisibilityMethodStore" /* 9671 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import RelationshipStore from "RelationshipStore" /* 5131 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5222 */;
+import SidebarVisibilityMethodStore from "SidebarVisibilityMethodStore" /* 9687 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import RelationshipStore from "RelationshipStore" /* 5146 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5236 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

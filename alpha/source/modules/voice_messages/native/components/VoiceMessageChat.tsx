@@ -1,27 +1,27 @@
-// Module ID: 13589
-// Function ID: 13590
+// Module ID: 13613
+// Function ID: 13614
 // Name: VoiceMessageChat
-// Dependencies: [32, 19, 17, 5190, 12881, 12882, 21, 1658, 5189, 575, 1381, 5722, 5728, 5737, 5702, 6561, 5711, 2]
+// Dependencies: [32, 19, 17, 5205, 12907, 12908, 21, 1659, 5204, 575, 1381, 5736, 5742, 5751, 5716, 6575, 5725, 2]
 
-// Module 13589 (VoiceMessageChat)
+// Module 13613 (VoiceMessageChat)
 import nativeDefault from "native" /* 575 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import spring_spring from "spring/spring" /* 5722 */;
-import springPresets from "springPresets" /* 5728 */;
-import timing_timing from "timing/timing" /* 5737 */;
-import utils_TimeUtils from "utils/TimeUtils" /* 6561 */;
-import VoiceMessagesUIStore from "VoiceMessagesUIStore" /* 12881 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import spring_spring from "spring/spring" /* 5736 */;
+import springPresets from "springPresets" /* 5742 */;
+import timing_timing from "timing/timing" /* 5751 */;
+import utils_TimeUtils from "utils/TimeUtils" /* 6575 */;
+import VoiceMessagesUIStore from "VoiceMessagesUIStore" /* 12907 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5190 */;
-import VoiceMessageConstants from "VoiceMessageConstants" /* 12882 */;
+import AccessibilityStore from "AccessibilityStore" /* 5205 */;
+import VoiceMessageConstants from "VoiceMessageConstants" /* 12908 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
 import size_mod from "module_2" /* 2 */;
 
-const module_1658 = _mod1658;
+const module_1659 = _mod1659;
 let set, set2;
 
 let ActivityIndicator;
@@ -51,13 +51,13 @@ function WaveformBar(value) {
   let sharedValue1;
   const tmp2 = sharedValue1;
   const tmp = closure_17();
-  let obj = require("module_1658");
+  let obj = require("module_1659");
   const sharedValue = obj.useSharedValue(0);
-  let obj2 = require("module_1658");
+  let obj2 = require("module_1659");
   sharedValue1 = obj2.useSharedValue(0);
-  let obj3 = require("module_1658");
+  let obj3 = require("module_1659");
   const sharedValue2 = obj3.useSharedValue(0);
-  let obj4 = require("module_1658");
+  let obj4 = require("module_1659");
   const items = [closure_18, sharedValue, sharedValue1, sharedValue2];
   let c0;
   let c1;
@@ -87,11 +87,11 @@ function WaveformBar(value) {
   const effect1 = react.useEffect(() => {
     set = sharedValue1.set;
     const obj = timing_timing;
-    const obj2 = { duration: 300, easing: _mod1658.Easing.linear };
+    const obj2 = { duration: 300, easing: _mod1659.Easing.linear };
     const result = set(obj.withTiming(2, obj2));
     set2 = sharedValue2.set;
     const obj3 = timing_timing;
-    const obj4 = { duration: 300, easing: _mod1658.Easing.linear };
+    const obj4 = { duration: 300, easing: _mod1659.Easing.linear };
     set2(obj3.withTiming(4, obj4));
   }, items3);
   const obj5 = { style: items4 };
@@ -189,7 +189,7 @@ function VoiceMessageStoreDuration(animationValue) {
   const items1 = [first];
   const effect1 = react.useEffect(() => {
     let flash;
-    const f141717 = (arg0) => !arg0;
+    const f142142 = (arg0) => !arg0;
     if (null != flash) {
       if (flash !== constants.ENDED) {
         let num = 1000;
@@ -201,10 +201,10 @@ function VoiceMessageStoreDuration(animationValue) {
           num = num2;
         }
         flash = function flash() {
-          closure_5(f141717);
+          closure_5(f142142);
           const timeout = setTimeout(flash, num);
         };
-        closure_5(f141717);
+        closure_5(f142142);
         const _setTimeout = setTimeout;
         let timeout = setTimeout(flash, num);
         return () => {
@@ -239,7 +239,7 @@ function DurationLabel(durationMillis) {
   const isRecordingActive = durationMillis.isRecordingActive;
   ({ animationValue, isCritical } = durationMillis);
   let tmp = closure_17();
-  let obj = durationMillis(5702);
+  let obj = durationMillis(5716);
   const tmp4 = maxDurationMillis;
   const items = [durationMillis, maxDurationMillis];
   const token = obj.useToken(maxDurationMillis(575).modules.mobile.VOICE_MESSAGE_DURATION_TEXT_STYLE);
@@ -257,7 +257,7 @@ function DurationLabel(durationMillis) {
   const items1 = [closure_24, animationValue];
   let c0;
   [tmp7, tmp8] = items1;
-  const obj2 = durationMillis(1658);
+  const obj2 = durationMillis(1659);
   const tmp2 = durationMillis;
   class VoiceMessageChatTsx2 {
     constructor() {
@@ -274,7 +274,7 @@ function DurationLabel(durationMillis) {
   items3 = [tmp.durationContainer, animatedStyle];
   const items4 = [tmp.dot, ];
   let dotDismissed = !isRecordingActive;
-  const View = tmp4(1658).View;
+  const View = tmp4(1659).View;
   const tmp10 = closure_14;
   const tmp12 = closure_5;
   if (!isRecordingActive) {
@@ -284,7 +284,7 @@ function DurationLabel(durationMillis) {
   items5 = [closure_13(tmp12, { style: items4 }), ];
   const obj4 = { style: tmp.duration, variant: token, color: str, tabularNumbers: true, children: memo };
   str = "text-default";
-  const Text = tmp2(5711).Text;
+  const Text = tmp2(5725).Text;
   if (isCritical) {
     str = "text-feedback-critical";
   }
@@ -297,7 +297,7 @@ let react = react_mod;
 const useVoiceMessagesUIStore = VoiceMessagesUIStore.useVoiceMessagesUIStore;
 ({ VOICE_RECORDING_MAX_DURATION_MILLIS: metroImportAll, VOICE_RECORDING_MAX_DURATION_OFFSET: c9, VOICE_RECORDING_REALLY_WARN_DURATION_MILLIS: c10, VOICE_RECORDING_WARN_DURATION_MILLIS: unpackModuleId, WAVEFORM_WAVE_MAX_VALUE: closure_12 } = VoiceMessageConstants);
 ({ jsx: map1, jsxs: closure_14, Fragment: closure_15 } = Fragment);
-let closure_16 = module_1658.createAnimatedComponent(ActivityIndicator);
+let closure_16 = module_1659.createAnimatedComponent(ActivityIndicator);
 let createStyles = createStyles_mod;
 let obj = { container: obj2, loading: { position: "absolute", left: 12 }, dot: size, dotDismissed: { backgroundColor: "transparent" }, waveformContainer: { flex: 1, height: "100%", overflow: "hidden", justifyContent: "flex-end", flexDirection: "row", alignItems: "center" }, waveformBar: obj3, durationContainer: obj4, duration: obj5 };
 obj2 = { height: "100%", flexDirection: "row", alignItems: "center", paddingVertical: nativeDefault.modules.mobile.VOICE_MESSAGE_RECORDING_CONTAINER_PADDING_VERTICAL, paddingHorizontal: nativeDefault.modules.mobile.VOICE_MESSAGE_RECORDING_PILL_PADDING_HORIZONTAL, gap: nativeDefault.modules.mobile.VOICE_MESSAGE_CHAT_GAP, borderRadius: nativeDefault.modules.mobile.VOICE_MESSAGE_RECORDING_PILL_BORDER_RADIUS, backgroundColor: nativeDefault.colors.MOBILE_CHATINPUT_BACKGROUND_DEFAULT, borderWidth: nativeDefault.modules.mobile.CHAT_INPUT_FLOATING_ACCESSORY_BORDER_WIDTH, borderColor: nativeDefault.colors.MOBILE_CHATINPUT_BORDER_ACTIVE };
@@ -350,9 +350,9 @@ const memoResult = react.memo(function VoiceMessageChat(isRecording) {
   let sharedValue;
   ({ initialAnimation, backgroundColor, leftAccessory, rightAccessory } = isRecording);
   let tmp = closure_17();
-  let obj = isRecording(5702);
+  let obj = isRecording(5716);
   const token = obj.useToken(sharedValue(575).colors.MOBILE_VOICE_MESSAGE_RECORDING_SPINNER_COLOR);
-  let obj2 = isRecording(1658);
+  let obj2 = isRecording(1659);
   const tmp4 = sharedValue;
   sharedValue = obj2.useSharedValue(0);
   const items = [sharedValue, isRecording];
@@ -371,13 +371,13 @@ const memoResult = react.memo(function VoiceMessageChat(isRecording) {
       };
     }
   }, items);
-  let obj3 = isRecording(1658);
+  let obj3 = isRecording(1659);
   const sharedValue1 = obj3.useSharedValue(0);
   const items1 = [closure_26, initialAnimation, isRecording];
   let c0;
   let c1;
   [tmp10, tmp11, tmp12] = items1;
-  const tmp9 = isRecording(1658);
+  const tmp9 = isRecording(1659);
   class VoiceMessageChatTsx3 {
     constructor() {
       const tmp = 1 === _undefined.get() && c1;
@@ -390,8 +390,8 @@ const memoResult = react.memo(function VoiceMessageChat(isRecording) {
   VoiceMessageChatTsx3.__initData = tmp10;
   const items3 = [closure_27, sharedValue1, , , ];
   const useAnimatedReaction = tmp9.useAnimatedReaction;
-  items3[2] = isRecording(5737).withTiming;
-  items3[3] = isRecording(1658).Easing;
+  items3[2] = isRecording(5751).withTiming;
+  items3[3] = isRecording(1659).Easing;
   items3[4] = sharedValue;
   c0 = undefined;
   c1 = undefined;
@@ -416,7 +416,7 @@ const memoResult = react.memo(function VoiceMessageChat(isRecording) {
   const items5 = [closure_28, backgroundColor];
   c0 = undefined;
   [tmp19, tmp20] = items5;
-  const tmp2Result = isRecording(1658);
+  const tmp2Result = isRecording(1659);
   class VoiceMessageChatTsx5 {
     constructor() {
       let obj3;
@@ -440,7 +440,7 @@ const memoResult = react.memo(function VoiceMessageChat(isRecording) {
   const items7 = [closure_29, sharedValue];
   c0 = undefined;
   [tmp22, tmp23] = items7;
-  const tmp2Result2 = isRecording(1658);
+  const tmp2Result2 = isRecording(1659);
   class VoiceMessageChatTsx6 {
     constructor() {
       const obj = { opacity: _undefined.get() };
@@ -455,7 +455,7 @@ const memoResult = react.memo(function VoiceMessageChat(isRecording) {
   let obj4 = { style: items9, children: items11 };
   items9 = [tmp.container, animatedStyle];
   let tmp26 = null;
-  const View = tmp4(1658).View;
+  const View = tmp4(1659).View;
   if (!isRecording) {
     const obj5 = { style: items10, color: token, size: "small" };
     items10 = [tmp.loading, animatedStyle1];

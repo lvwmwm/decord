@@ -1,22 +1,22 @@
-// Module ID: 19116
-// Function ID: 19117
+// Module ID: 19166
+// Function ID: 19167
 // Name: ConjureShellGlow
-// Dependencies: [32, 19, 17, 5190, 1193, 21, 1381, 575, 671, 5189, 504, 5197, 1658, 5737, 5738, 19117, 6871, 2]
+// Dependencies: [32, 19, 17, 5205, 1193, 21, 1381, 575, 671, 5204, 504, 5212, 1659, 5751, 5752, 19167, 6885, 2]
 // Exports: default
 
-// Module 19116 (ConjureShellGlow)
+// Module 19166 (ConjureShellGlow)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5737 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import timing_timing from "timing/timing" /* 5751 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5190 */;
+import AccessibilityStore from "AccessibilityStore" /* 5205 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import Fragment from "Fragment" /* 21 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
 
 let set, set2, set3;
@@ -234,7 +234,7 @@ export default function ConjureShellGlow(thinking) {
   sharedValue5 = tmp2Result14.useSharedValue(0);
   const items4 = [sharedValue2, sharedValue3, sharedValue, thinking];
   const effect = obj4.useEffect(() => {
-    const Easing = _mod1658.Easing;
+    const Easing = _mod1659.Easing;
     const bezierResult = Easing.bezier(0.4, 0, 0.2, 1);
     let num = 0;
     set = sharedValue.set;
@@ -268,28 +268,28 @@ export default function ConjureShellGlow(thinking) {
     let fn;
     const tmp = stateFromStores;
     if (tmp) {
-      const obj3 = _mod1658;
+      const obj3 = _mod1659;
       obj3.cancelAnimation(sharedValue4);
-      const obj4 = _mod1658;
+      const obj4 = _mod1659;
       obj4.cancelAnimation(sharedValue5);
       const result = sharedValue4.set(0);
       const result1 = sharedValue5.set(0);
     } else if (thinking) {
       set = sharedValue4.set;
-      const withRepeat = _mod1658.withRepeat;
-      _mod1658;
-      let obj = { duration: 24000, easing: Easing.inOut(_mod1658.Easing.ease) };
+      const withRepeat = _mod1659.withRepeat;
+      _mod1659;
+      let obj = { duration: 24000, easing: Easing.inOut(_mod1659.Easing.ease) };
       const withTiming = timing_timing.withTiming;
       timing_timing;
-      Easing = _mod1658.Easing;
+      Easing = _mod1659.Easing;
       const result2 = set(withRepeat(withTiming(1, obj), -1, true));
       set2 = sharedValue5.set;
-      const withRepeat2 = _mod1658.withRepeat;
-      _mod1658;
-      let obj2 = { duration: 12000, easing: Easing2.inOut(_mod1658.Easing.ease) };
+      const withRepeat2 = _mod1659.withRepeat;
+      _mod1659;
+      let obj2 = { duration: 12000, easing: Easing2.inOut(_mod1659.Easing.ease) };
       const withTiming2 = timing_timing.withTiming;
       timing_timing;
-      Easing2 = _mod1658.Easing;
+      Easing2 = _mod1659.Easing;
       set2(withRepeat2(withTiming2(1, obj2), -1, true));
       fn = () => {
         const obj = thinking(stateFromStores1[12]);
@@ -309,9 +309,9 @@ export default function ConjureShellGlow(thinking) {
       if (tmp2) {
         const result = sharedValue1.set(0);
         set = sharedValue1.set;
-        const withRepeat = _mod1658.withRepeat;
-        _mod1658;
-        let obj = { duration: 5500, easing: _mod1658.Easing.ease };
+        const withRepeat = _mod1659.withRepeat;
+        _mod1659;
+        let obj = { duration: 5500, easing: _mod1659.Easing.ease };
         const withTiming = timing_timing.withTiming;
         timing_timing;
         const result1 = set(withRepeat(withTiming(1, obj), -1, false));
@@ -322,7 +322,7 @@ export default function ConjureShellGlow(thinking) {
       }
       return fn;
     }
-    const obj2 = _mod1658;
+    const obj2 = _mod1659;
     obj2.cancelAnimation(sharedValue1);
     set2 = sharedValue1.set;
     const obj3 = timing_timing;

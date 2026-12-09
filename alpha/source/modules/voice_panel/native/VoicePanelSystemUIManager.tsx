@@ -1,17 +1,17 @@
-// Module ID: 19999
-// Function ID: 20000
+// Module ID: 20060
+// Function ID: 20061
 // Name: VoicePanelSystemUIManager
-// Dependencies: [32, 19, 5383, 11594, 11592, 5397, 21, 11593, 1265, 1381, 551, 1658, 9885, 1711, 9871, 9873, 2]
+// Dependencies: [32, 19, 5397, 11621, 11619, 5411, 21, 11620, 1265, 1381, 551, 1659, 9901, 1712, 9887, 9889, 2]
 
-// Module 19999 (VoicePanelSystemUIManager)
+// Module 20060 (VoicePanelSystemUIManager)
 import react_native from "react-native" /* 1265 */;
-import CallConstants from "CallConstants" /* 5397 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11592 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11593 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11594 */;
+import CallConstants from "CallConstants" /* 5411 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11619 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11620 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11621 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5383 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5397 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -22,8 +22,8 @@ let c10;
 let c9;
 let tmp;
 let unpackModuleId;
-const StatusBarDefault = tmp(9871);
-const HomeIndicatorDefault = tmp(9873);
+const StatusBarDefault = tmp(9887);
+const HomeIndicatorDefault = tmp(9889);
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
 const VoicePanelControlsModes = VoicePanelControlsConstants.VoicePanelControlsModes;
 const ParticipantTypes = CallConstants.ParticipantTypes;
@@ -172,7 +172,7 @@ const memoResult = react.memo(function VoicePanelSystemUIManager() {
   let c2;
   let c3;
   [tmp16, tmp17, tmp18, tmp19, tmp20] = items2;
-  const tmp15 = channelId(1658);
+  const tmp15 = channelId(1659);
   class VoicePanelSystemUIManagerTsx1 {
     constructor() {
       const value = _undefined.get();
@@ -190,8 +190,8 @@ const memoResult = react.memo(function VoicePanelSystemUIManager() {
   VoicePanelSystemUIManagerTsx1.__initData = tmp16;
   const items4 = [closure_13, , , ];
   const useAnimatedReaction = tmp15.useAnimatedReaction;
-  items4[1] = tmp14(9885).cheapWorkletShallowEqual;
-  items4[2] = tmp14(1711).scheduleOnRN;
+  items4[1] = tmp14(9901).cheapWorkletShallowEqual;
+  items4[2] = tmp14(1712).scheduleOnRN;
   items4[3] = handleStateChange;
   c0 = undefined;
   c1 = undefined;

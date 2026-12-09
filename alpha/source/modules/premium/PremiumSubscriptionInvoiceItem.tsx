@@ -1,10 +1,10 @@
-// Module ID: 2189
-// Function ID: 2190
+// Module ID: 2190
+// Function ID: 2191
 // Name: PremiumSubscriptionInvoiceItem
 // Dependencies: [12, 2]
 // Exports: coalesceInvoiceItems, createInvoiceItemFromServer
 
-// Module 2189 (PremiumSubscriptionInvoiceItem)
+// Module 2190 (PremiumSubscriptionInvoiceItem)
 import _modDef12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 

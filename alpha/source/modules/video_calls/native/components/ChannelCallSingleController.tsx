@@ -1,17 +1,17 @@
-// Module ID: 14433
-// Function ID: 14434
+// Module ID: 14457
+// Function ID: 14458
 // Name: ChannelCallSingleController
-// Dependencies: [19, 5771, 502, 1071, 5397, 21, 1258, 5570, 504, 14434, 14436, 14437, 2]
+// Dependencies: [19, 5785, 502, 1071, 5411, 21, 1258, 5584, 504, 14458, 14460, 14461, 2]
 // Exports: ChannelCallSingleController
 
-// Module 14433 (ChannelCallSingleController)
+// Module 14457 (ChannelCallSingleController)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import CallConstants from "CallConstants" /* 5397 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5570 */;
+import CallConstants from "CallConstants" /* 5411 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5584 */;
 import react from "react" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5771 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5785 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 
@@ -40,11 +40,11 @@ export function ChannelCallSingleController(selectedParticipant) {
     const id = selectedParticipant.user.id;
     let tmp15Result = null;
     if (null != tmp4) {
-      tmp15Result = jsx(channel(id === tmp13 ? 14434 : 14436), { participant: selectedParticipant, channel });
+      tmp15Result = jsx(channel(id === tmp13 ? 14458 : 14460), { participant: selectedParticipant, channel });
     }
     return tmp15Result;
   } else if (ParticipantTypes.USER === type) {
-    return jsx(channel(14437), { participant: selectedParticipant, channel });
+    return jsx(channel(14461), { participant: selectedParticipant, channel });
   } else if (ParticipantTypes.HIDDEN_STREAM === type) {
     return null;
   } else if (ParticipantTypes.ACTIVITY === type) {

@@ -1,20 +1,20 @@
-// Module ID: 20130
-// Function ID: 20131
+// Module ID: 20186
+// Function ID: 20187
 // Name: DateOfBirthGateModal
-// Dependencies: [19, 1096, 20127, 21, 1381, 5902, 1113, 5858, 8286, 20128, 1266, 6831, 20131, 20133, 18139, 7675, 7315, 2]
+// Dependencies: [19, 1096, 20183, 21, 1381, 5916, 1113, 5872, 8302, 20184, 1266, 6845, 20187, 20189, 18163, 7689, 7329, 2]
 // Exports: default
 
-// Module 20130 (DateOfBirthGateModal)
+// Module 20186 (DateOfBirthGateModal)
 import Fragment from "Fragment" /* 21 */;
 import AgeGateConstants from "AgeGateConstants" /* 1096 */;
-import ExistingUserAgeGateConstants from "ExistingUserAgeGateConstants" /* 20127 */;
-import ageGateNavigationCallbacks from "ageGateNavigationCallbacks" /* 20128 */;
+import ExistingUserAgeGateConstants from "ExistingUserAgeGateConstants" /* 20183 */;
+import ageGateNavigationCallbacks from "ageGateNavigationCallbacks" /* 20184 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
 const discord_common_AnalyticsUtils = tmp(1266);
-const NavigatorHeader = tmp(6831);
+const NavigatorHeader = tmp(6845);
 const AgeGateSource = AgeGateConstants.AgeGateSource;
 let AgeGate = ExistingUserAgeGateConstants.ExistingUserAgeGateScreens;
 const jsx = Fragment.jsx;
@@ -23,7 +23,7 @@ let result = size.fileFinishedImporting("modules/age_gate/native/components/Date
 export default function DateOfBirthGateModal(source) {
   source = source.source;
   const items = [source];
-  const Navigator = source(7315).Navigator;
+  const Navigator = source(7329).Navigator;
   let intl = source(1113).intl;
   return <Navigator screens={react.useMemo(() => {
     let constants;

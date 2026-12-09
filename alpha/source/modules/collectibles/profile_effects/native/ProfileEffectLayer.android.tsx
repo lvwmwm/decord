@@ -1,13 +1,13 @@
-// Module ID: 8769
-// Function ID: 8770
+// Module ID: 8785
+// Function ID: 8786
 // Name: ProfileEffectLayer
-// Dependencies: [19, 17, 21, 5907, 8766, 2]
+// Dependencies: [19, 17, 21, 5921, 8782, 2]
 
-// Module 8769 (ProfileEffectLayer)
+// Module 8785 (ProfileEffectLayer)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5907 */;
-import ProfileEffectUtils from "ProfileEffectUtils" /* 8766 */;
+import FastImageDefault from "FastImage" /* 5921 */;
+import ProfileEffectUtils from "ProfileEffectUtils" /* 8782 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 

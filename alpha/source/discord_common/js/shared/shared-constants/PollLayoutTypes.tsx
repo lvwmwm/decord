@@ -1,9 +1,9 @@
-// Module ID: 12012
-// Function ID: 12013
+// Module ID: 12047
+// Function ID: 12048
 // Name: PollLayoutTypes
 // Dependencies: [2]
 
-// Module 12012 (PollLayoutTypes)
+// Module 12047 (PollLayoutTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/PollLayoutTypes.tsx");

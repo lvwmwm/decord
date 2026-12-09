@@ -1,13 +1,13 @@
-// Module ID: 9867
-// Function ID: 9868
+// Module ID: 9883
+// Function ID: 9884
 // Name: VideoStreamStore
-// Dependencies: [1071, 5401, 504, 572, 2]
+// Dependencies: [1071, 5415, 504, 572, 2]
 
-// Module 9867 (VideoStreamStore)
+// Module 9883 (VideoStreamStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import Constants2 from "Constants" /* 5401 */;
+import Constants2 from "Constants" /* 5415 */;
 import size from "module_2" /* 2 */;
 
 let closure_4, closure_5;

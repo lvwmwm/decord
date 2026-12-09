@@ -1,13 +1,13 @@
-// Module ID: 12332
-// Function ID: 12333
+// Module ID: 12368
+// Function ID: 12369
 // Name: TextInputActionComponent
-// Dependencies: [32, 19, 21, 8616, 12333, 2122, 6923, 7402, 6917, 2]
+// Dependencies: [32, 19, 21, 8631, 12369, 2123, 6937, 7416, 6931, 2]
 
-// Module 12332 (TextInputActionComponent)
+// Module 12368 (TextInputActionComponent)
 import Fragment from "Fragment" /* 21 */;
-import Server from "Server" /* 2122 */;
-import ComponentStateContext from "ComponentStateContext" /* 8616 */;
-import InteractionModalUtils from "InteractionModalUtils" /* 12333 */;
+import Server from "Server" /* 2123 */;
+import ComponentStateContext from "ComponentStateContext" /* 8631 */;
+import InteractionModalUtils from "InteractionModalUtils" /* 12369 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -68,17 +68,17 @@ const memoResult = react.memo(function TextInputActionComponent(type) {
   }
   items = [type, executeStateUpdate];
   if (Server.TextInputComponentStyle.SMALL === style) {
-    const TextField = tmp(6923).TextField;
+    const TextField = tmp(6937).TextField;
     const merged = Object.assign(obj2);
     tmp8 = <TextField />;
   } else if (Server.TextInputComponentStyle.PARAGRAPH === style) {
-    const TextAreaField = tmp(7402).TextAreaField;
+    const TextAreaField = tmp(7416).TextAreaField;
     const merged1 = Object.assign(obj2);
     tmp8 = <TextAreaField />;
   }
   let tmp17 = tmp8;
   if (null != label) {
-    tmp17 = jsx(tmp(6917).Input, { label, required, errorMessage: error, children: tmp8 });
+    tmp17 = jsx(tmp(6931).Input, { label, required, errorMessage: error, children: tmp8 });
   }
   return tmp17;
 });

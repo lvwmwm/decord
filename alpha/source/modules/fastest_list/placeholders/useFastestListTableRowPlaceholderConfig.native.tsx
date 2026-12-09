@@ -1,16 +1,16 @@
-// Module ID: 10554
-// Function ID: 10555
+// Module ID: 10567
+// Function ID: 10568
 // Name: useFastestListTableRowPlaceholderConfig
-// Dependencies: [19, 5189, 575, 1188, 6052, 7379, 2]
+// Dependencies: [19, 5204, 575, 1188, 6066, 7393, 2]
 // Exports: default
 
-// Module 10554 (useFastestListTableRowPlaceholderConfig)
+// Module 10567 (useFastestListTableRowPlaceholderConfig)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import LegacyTokens from "LegacyTokens" /* 6052 */;
-import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7379 */;
+import LegacyTokens from "LegacyTokens" /* 6066 */;
+import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7393 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj2;

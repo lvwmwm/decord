@@ -1,12 +1,12 @@
-// Module ID: 12185
-// Function ID: 12186
+// Module ID: 12220
+// Function ID: 12221
 // Name: selectAndWaitForVoiceChannelJoin
-// Dependencies: [5, 5092, 6023, 2]
+// Dependencies: [5, 5107, 6037, 2]
 // Exports: default
 
-// Module 12185 (selectAndWaitForVoiceChannelJoin)
+// Module 12220 (selectAndWaitForVoiceChannelJoin)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, closure_3;
@@ -54,7 +54,7 @@ let obj = function _selectAndWaitForVoiceChannelJoin() {
             promise = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === tmp4) {
           if (arg0 === 1) {

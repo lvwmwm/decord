@@ -1,10 +1,10 @@
-// Module ID: 13888
-// Function ID: 13889
+// Module ID: 13912
+// Function ID: 13913
 // Name: GiftingPostPurchaseModalExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1453, 2]
 
-// Module 13888 (GiftingPostPurchaseModalExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 13912 (GiftingPostPurchaseModalExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

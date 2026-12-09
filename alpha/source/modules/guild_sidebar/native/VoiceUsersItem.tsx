@@ -1,14 +1,14 @@
-// Module ID: 18294
-// Function ID: 18295
+// Module ID: 18318
+// Function ID: 18319
 // Name: VoiceUsersItem
-// Dependencies: [19, 17, 21, 5189, 2]
+// Dependencies: [19, 17, 21, 5204, 2]
 // Exports: default
 
-// Module 18294 (VoiceUsersItem)
+// Module 18318 (VoiceUsersItem)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;

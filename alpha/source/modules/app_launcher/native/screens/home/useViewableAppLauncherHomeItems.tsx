@@ -1,12 +1,12 @@
-// Module ID: 12982
-// Function ID: 12983
+// Module ID: 13007
+// Function ID: 13008
 // Name: useViewableAppLauncherHomeItems
-// Dependencies: [19, 12159, 1658, 12983, 5718, 1266, 2]
+// Dependencies: [19, 12194, 1659, 13008, 5732, 1266, 2]
 // Exports: useViewableAppLauncherHomeItems
 
-// Module 12982 (useViewableAppLauncherHomeItems)
+// Module 13007 (useViewableAppLauncherHomeItems)
 import react from "react" /* 19 */;
-import AppLauncherStore from "AppLauncherStore" /* 12159 */;
+import AppLauncherStore from "AppLauncherStore" /* 12194 */;
 import size from "module_2" /* 2 */;
 
 let viewableItems;

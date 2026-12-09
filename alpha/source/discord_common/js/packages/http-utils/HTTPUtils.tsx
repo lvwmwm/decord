@@ -19,7 +19,7 @@ let c0, dependencyMap, errors, importDefault;
 function sendRequest(method, signal, arg2, fn, fn2, cause) {
   let _undefined;
   let closure_2;
-  const f124528 = () => {
+  const f124916 = () => {
     promise = awaitOnline(url.url);
     return promise.then(() => obj7(closure_1_0, url, closure_1_2, closure_1_3, closure_1_4, closure_1_5));
   };
@@ -192,7 +192,7 @@ function sendRequest(method, signal, arg2, fn, fn2, cause) {
               }
               tmp.retried = num5 + 1;
               const backoff2 = tmp.backoff;
-              backoff2.fail(f124528);
+              backoff2.fail(f124916);
             } else {
               throw new TypeError("Trying to call a non-function");
             }
@@ -329,7 +329,7 @@ function sendRequest(method, signal, arg2, fn, fn2, cause) {
               }
               signal.retried = num2 + 1;
               const backoff2 = tmp.backoff;
-              backoff2.fail(f124528);
+              backoff2.fail(f124916);
             } else {
               throw new TypeError("Trying to call a non-function");
             }
@@ -634,16 +634,16 @@ function parseRetryAfter(retry_after, retry_after2) {
     }
   }
 }
-function getRateLimitFloorMs(retry_after, retry_after2) {
+function getRateLimitFloorMs(headers, body) {
   let num2;
   let prop;
-  if (retry_after2 != null) {
-    prop = retry_after2["retry-after"];
+  if (headers != null) {
+    prop = headers["retry-after"];
   }
   if (prop == null) {
     let prop1;
-    if (retry_after2 != null) {
-      prop1 = retry_after2["Retry-After"];
+    if (headers != null) {
+      prop1 = headers["Retry-After"];
     }
     prop = prop1;
   }
@@ -656,9 +656,9 @@ function getRateLimitFloorMs(retry_after, retry_after2) {
     }
     return 1000 * num2;
   }
-  if (null != retry_after) {
-    if (typeof retry_after === "object") {
-      retry_after = retry_after.retry_after;
+  if (null != body) {
+    if (typeof body === "object") {
+      const retry_after = body.retry_after;
       if (typeof retry_after === "number") {
         const _Number2 = Number;
         if (Number.isFinite(retry_after)) {

@@ -1,16 +1,16 @@
-// Module ID: 7918
-// Function ID: 7919
+// Module ID: 7932
+// Function ID: 7933
 // Name: FederatedSocialModal
-// Dependencies: [5, 32, 19, 21, 5189, 7424, 1113, 7636, 5899, 7919, 7571, 5711, 6915, 1188, 5725, 6831, 7315, 2]
+// Dependencies: [5, 32, 19, 21, 5204, 7438, 1113, 7650, 5913, 7933, 7585, 5725, 6929, 1188, 5739, 6845, 7329, 2]
 // Exports: default
 
-// Module 7918 (FederatedSocialModal)
-import PlatformsDefault from "Platforms" /* 7424 */;
+// Module 7932 (FederatedSocialModal)
+import PlatformsDefault from "Platforms" /* 7438 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,12 +1,12 @@
-// Module ID: 14271
-// Function ID: 14272
+// Module ID: 14295
+// Function ID: 14296
 // Name: useEmbeddedAppShell
-// Dependencies: [32, 19, 14272, 14275, 2]
+// Dependencies: [32, 19, 14296, 14299, 2]
 // Exports: default
 
-// Module 14271 (useEmbeddedAppShell)
-import getEmbeddedAppShellUrl from "getEmbeddedAppShellUrl" /* 14272 */;
-import createShellHtml from "createShellHtml" /* 14275 */;
+// Module 14295 (useEmbeddedAppShell)
+import getEmbeddedAppShellUrl from "getEmbeddedAppShellUrl" /* 14296 */;
+import createShellHtml from "createShellHtml" /* 14299 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

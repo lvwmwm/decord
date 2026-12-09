@@ -1,20 +1,20 @@
-// Module ID: 8473
-// Function ID: 8474
+// Module ID: 8488
+// Function ID: 8489
 // Name: NewThreadSystemMessage
-// Dependencies: [5038, 5131, 1389, 8410, 1113, 8412, 5807, 8414, 2]
+// Dependencies: [5053, 5146, 1389, 8425, 1113, 8427, 5821, 8429, 2]
 // Exports: createNewThreadSystemMessage
 
-// Module 8473 (NewThreadSystemMessage)
-import useChannelName from "useChannelName" /* 5807 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8410 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8412 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import RelationshipStore from "RelationshipStore" /* 5131 */;
+// Module 8488 (NewThreadSystemMessage)
+import useChannelName from "useChannelName" /* 5821 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8425 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8427 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import RelationshipStore from "RelationshipStore" /* 5146 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 let tmp7;
-const createCommonMessageDefault = tmp7(8414);
+const createCommonMessageDefault = tmp7(8429);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/NewThreadSystemMessage.tsx");
 
 export function createNewThreadSystemMessage(message) {

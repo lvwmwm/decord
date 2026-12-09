@@ -1,23 +1,23 @@
-// Module ID: 17740
-// Function ID: 17741
+// Module ID: 17762
+// Function ID: 17763
 // Name: MFAModal
-// Dependencies: [5, 19, 17, 21, 7278, 5758, 1113, 17741, 7859, 7860, 6831, 17742, 17743, 17748, 17751, 17752, 17753, 7315, 5619, 2]
+// Dependencies: [5, 19, 17, 21, 7292, 5772, 1113, 17763, 7873, 7874, 6845, 17764, 17765, 17770, 17773, 17774, 17775, 7329, 5633, 2]
 // Exports: openMFAModal
 
-// Module 17740 (MFAModal)
+// Module 17762 (MFAModal)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5619 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5758 */;
-import NavigatorHeader from "NavigatorHeader" /* 6831 */;
-import MFAUtils from "MFAUtils" /* 7278 */;
-import MfaStepsTypes from "MfaStepsTypes" /* 17741 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5633 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
+import NavigatorHeader from "NavigatorHeader" /* 6845 */;
+import MFAUtils from "MFAUtils" /* 7292 */;
+import MfaStepsTypes from "MfaStepsTypes" /* 17763 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import size from "module_2" /* 2 */;
 
-let data;
+let closure_2, data, mfaType;
 
 let LogBox;
 let hasOwnProperty;
@@ -48,21 +48,73 @@ class MFAModal {
     }, items);
     const useCallback = flag.useCallback;
     let closure_0 = handleOnClose((mfaType) => {
-      let closure_2;
       let ticket;
       let c3 = 0;
       let c4 = 0;
-      const iter = (function*(arg0) {
+      const iter = (function*(arg0, value) {
         let c0;
         let c1;
-        const obj5 = { mfaType, data, ticket: ticket.ticket };
-        yield data(obj5);
-        const obj = finish(cancel[5]);
-        obj.popWithKey(callback1);
-        yield "JSON";
-        data = tmp;
-        ({ mfaType: c0, data: c1 } = closure_0);
-        return "formatToPlainString";
+        if (c4 === 2) {
+          c4 = 3;
+          throw new TypeError("Generator functions may not be called on executing generators");
+        } else if (tmp3 === 3) {
+          if (arg0 === 1) {
+            throw value;
+          } else if (arg0 === 2) {
+            return { value, done: true };
+          } else {
+            return { value: "JSON", done: null };
+          }
+        } else {
+          try {
+            c4 = 2;
+            if (0 === c3) {
+              if (arg0 === 1) {
+                c4 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c4 = 3;
+                return { value, done: true };
+              } else {
+                closure_2 = tmp4;
+                mfaType = undefined;
+                data = undefined;
+                ({ mfaType: c0, data: c1 } = closure_0);
+                c3 = 1;
+                c4 = 1;
+                return { value: "formatToPlainString", done: null };
+              }
+            } else if (1 === c3) {
+              if (arg0 === 1) {
+                c4 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c4 = 3;
+                return { value, done: true };
+              } else {
+                c3 = 2;
+                c4 = 1;
+                const obj5 = { mfaType, data, ticket: ticket.ticket };
+                const obj6 = { value: data(obj5), done: false };
+                return obj6;
+              }
+            } else if (arg0 === 1) {
+              c4 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c4 = 3;
+              return { value, done: true };
+            } else {
+              const obj = finish(cancel[5]);
+              obj.popWithKey(callback1);
+              c4 = 3;
+              return { value: "JSON", done: null };
+            }
+          } catch (tmp17) {
+            c4 = 3;
+            throw tmp17;
+          }
+        }
       })();
       iter.next();
       return iter;

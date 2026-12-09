@@ -1,24 +1,23 @@
-// Module ID: 8376
-// Function ID: 8377
+// Module ID: 8392
+// Function ID: 8393
 // Name: ReferencedMessageStore
-// Dependencies: [32, 8377, 8380, 5038, 6117, 1071, 1458, 6119, 6511, 504, 572, 2]
+// Dependencies: [32, 8393, 5053, 6131, 1071, 1457, 6133, 6525, 504, 572, 2]
 
-// Module 8376 (ReferencedMessageStore)
+// Module 8392 (ReferencedMessageStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LRUCacheDefault from "LRUCache" /* 1458 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6119 */;
-import handleExplicitMediaScanTimeoutForMessage from "handleExplicitMediaScanTimeoutForMessage" /* 6511 */;
+import LRUCacheDefault from "LRUCache" /* 1457 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6133 */;
+import handleExplicitMediaScanTimeoutForMessage from "handleExplicitMediaScanTimeoutForMessage" /* 6525 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 8377 */;
-import ConversationPreviewStore from "ConversationPreviewStore" /* 8380 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import MessageStore from "MessageStore" /* 6117 */;
+import ConversationStore from "ConversationStore" /* 8393 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import MessageStore from "MessageStore" /* 6131 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
-let c9;
 let metroImportAll;
+let metroImportDefault;
 function processMessage(message) {
   let channel_id;
   let id;
@@ -28,7 +27,7 @@ function processMessage(message) {
     flag = true;
   }
   let flag2 = flag;
-  if (set.has(message.type)) {
+  if (metroImportAll.has(message.type)) {
     const message_reference = message.message_reference;
     if (null == message_reference) {
       return flag;
@@ -39,13 +38,13 @@ function processMessage(message) {
       } else if ("referenced_message" in message) {
         const referenced_message = message.referenced_message;
         if (null != referenced_message) {
-          set = obj.set;
+          metroImportAll = obj.set;
           ({ channel_id, id } = referenced_message);
           const obj2 = { state: merged.LOADED, message: obj5.createMessageRecord(referenced_message) };
           obj5 = MessageRecordUtils;
-          const result = set(channel_id, id, obj2);
+          const result = metroImportAll(channel_id, id, obj2);
           flag2 = true;
-          if (message.type === metroImportAll.THREAD_STARTER_MESSAGE) {
+          if (message.type === metroImportDefault.THREAD_STARTER_MESSAGE) {
             processMessage(referenced_message);
             flag2 = true;
           }
@@ -57,17 +56,14 @@ function processMessage(message) {
       } else {
         message = MessageStore.getMessage(message_reference.channel_id, message_id);
         if (message == null) {
-          message = ChannelConversationsStore.getMessage(message_reference.channel_id, message_id);
-        }
-        if (message == null) {
-          message = ConversationPreviewStore.getMessage(message_id);
+          message = ConversationStore.getMessage(message_id);
         }
         if (null != message) {
           const obj4 = { state: merged.LOADED, message };
           const result2 = obj.set(message_reference.channel_id, message_id, obj4);
           flag2 = true;
         } else {
-          const result3 = obj.set(message_reference.channel_id, message_id, closure_11);
+          const result3 = obj.set(message_reference.channel_id, message_id, closure_10);
           flag2 = true;
         }
       }
@@ -89,7 +85,7 @@ function handleLoadMessages(messages) {
   return anyChanged(messages.messages, (arg0) => processMessage(arg0));
 }
 function handleSearchMessagesSuccess(data) {
-  return anyChanged(data.data, (messages) => anyChanged(messages.messages, (arg0) => closure_1_16(arg0, (arg0) => closure_1_15(arg0))));
+  return anyChanged(data.data, (messages) => anyChanged(messages.messages, (arg0) => closure_1_15(arg0, (arg0) => closure_1_14(arg0))));
 }
 function handleChannelDelete(channel) {
   return merged.deleteChannelCache(channel.channel.id);
@@ -102,10 +98,10 @@ function handleLoadThreadsSuccess(firstMessages) {
   const tmp = null != firstMessages && anyChanged(firstMessages, (arg0) => processMessage(arg0));
   return tmp;
 }
-({ MessageTypes: metroImportAll, MessageTypesWithLazyLoadedReferences: c9 } = Constants);
+({ MessageTypes: metroImportDefault, MessageTypesWithLazyLoadedReferences: metroImportAll } = Constants);
 const ReferencedMessageState = { LOADED: 0, [0]: "LOADED", NOT_LOADED: 1, [1]: "NOT_LOADED", DELETED: 2, [2]: "DELETED" };
 let obj2 = { state: ReferencedMessageState.NOT_LOADED };
-let closure_11 = Object.freeze(obj2);
+let closure_10 = Object.freeze(obj2);
 let set = new Set();
 class ChannelReferencedMessageCache {
   constructor() {
@@ -285,7 +281,7 @@ merged[0] = map;
 const Store = get_initializedDefault.Store;
 class ReferencedMessageStore extends Store {
   initialize() {
-    this.waitFor(MessageStore, ChannelStore, ChannelConversationsStore, ConversationPreviewStore);
+    this.waitFor(MessageStore, ChannelStore, ConversationStore);
   }
   getMessageByReference(messageReference) {
     let value;
@@ -293,14 +289,14 @@ class ReferencedMessageStore extends Store {
       value = merged.get(messageReference.channel_id, messageReference.message_id);
     }
     if (value == null) {
-      value = closure_11;
+      value = closure_10;
     }
     return value;
   }
   getMessage(arg0, arg1) {
     let value = merged.get(arg0, arg1);
     if (value == null) {
-      value = closure_11;
+      value = closure_10;
     }
     return value;
   }
@@ -319,7 +315,7 @@ const prototype3 = ReferencedMessageStore.prototype;
 ReferencedMessageStore.displayName = "ReferencedMessageStore";
 let obj3 = {
   CACHE_LOADED: function handleCacheLoaded(messages) {
-    return anyChanged(Object.values(messages.messages), (arg0) => anyChanged(Object.values(arg0), (arg0) => closure_1_15(arg0)));
+    return anyChanged(Object.values(messages.messages), (arg0) => anyChanged(Object.values(arg0), (arg0) => closure_1_14(arg0)));
   },
   LOCAL_MESSAGES_LOADED: handleLoadMessages,
   LOAD_MESSAGES_SUCCESS: handleLoadMessages,
@@ -340,7 +336,7 @@ let obj3 = {
       if (messages == null) {
         messages = [];
       }
-      return tmp(messages, (arg0) => closure_1_15(arg0));
+      return tmp(messages, (arg0) => closure_1_14(arg0));
     });
   },
   LOAD_THREADS_SUCCESS: handleLoadThreadsSuccess,

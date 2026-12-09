@@ -1,23 +1,28 @@
-// Module ID: 20000
-// Function ID: 20001
+// Module ID: 20061
+// Function ID: 20062
 // Name: VoicePanelAccessibilityView
-// Dependencies: [19, 19861, 21, 5691, 11604, 2]
+// Dependencies: [19, 11621, 19923, 21, 5705, 11631, 11620, 8870, 2]
 // Exports: default
 
-// Module 20000 (VoicePanelAccessibilityView)
+// Module 20061 (VoicePanelAccessibilityView)
 import Fragment from "Fragment" /* 21 */;
-import AccessibilityView from "AccessibilityView" /* 5691 */;
-import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 11604 */;
-import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 19861 */;
+import AccessibilityView from "AccessibilityView" /* 5705 */;
+import useStateFromSharedValue from "useStateFromSharedValue" /* 8870 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11620 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11621 */;
+import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 11631 */;
+import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 19923 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
+const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
 const VoicePanelPIPModes = VoicePanelPIPConstants.VoicePanelPIPModes;
 const jsx = Fragment.jsx;
-let closure_4 = react.memo(AccessibilityView.AccessibilityViewAnimated);
+let closure_7 = react.memo(AccessibilityView.AccessibilityViewAnimated);
 const result = size.fileFinishedImporting("modules/voice_panel/native/VoicePanelAccessibilityView.tsx");
 
 export default function VoicePanelAccessibilityView(pointerEvents) {
+  let constants;
   let nativeID;
   let onAccessibilityEscape;
   let str = pointerEvents.pointerEvents;
@@ -28,13 +33,20 @@ export default function VoicePanelAccessibilityView(pointerEvents) {
   let accessibilityViewIsModal = pointerEvents.accessibilityViewIsModal;
   ({ nativeID, onAccessibilityEscape } = pointerEvents);
   const merged = Object.assign(pointerEvents, Object.assign({ style: 0, pointerEvents: 0, nativeID: 0, accessibilityViewIsModal: 0, onAccessibilityEscape: 0 }));
-  const obj2 = { style, pointerEvents: str, nativeID, accessibilityViewIsModal, onAccessibilityEscape };
   const obj = VoicePanelPIPStateContext;
-  const tmp2 = jsx;
-  const tmp3 = closure_4;
+  const pIPState = obj.usePIPState();
+  const mode = react.useContext(VoicePanelStateContextDefault).mode;
+  const obj3 = { style, pointerEvents: str, nativeID, accessibilityViewIsModal, onAccessibilityEscape };
+  const obj2 = useStateFromSharedValue;
+  const derivedStateFromSharedValue = obj2.useDerivedStateFromSharedValue(mode, (arg0) => arg0 === constants.PIP);
+  const tmp4 = jsx;
+  const tmp5 = closure_7;
   if (accessibilityViewIsModal) {
-    accessibilityViewIsModal = obj.usePIPState().mode !== VoicePanelPIPModes.IN_APP;
+    accessibilityViewIsModal = pIPState.mode !== VoicePanelPIPModes.IN_APP;
+  }
+  if (accessibilityViewIsModal) {
+    accessibilityViewIsModal = !derivedStateFromSharedValue;
   }
   const merged1 = Object.assign(merged);
-  return tmp2(tmp3, obj2);
+  return tmp4(tmp5, obj3);
 };

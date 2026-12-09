@@ -1,17 +1,17 @@
-// Module ID: 10431
-// Function ID: 10432
+// Module ID: 10444
+// Function ID: 10445
 // Name: GiftingPromotionUtils
-// Dependencies: [32, 19, 9567, 504, 10432, 10433, 10434, 9571, 5221, 5021, 2]
+// Dependencies: [32, 19, 9583, 504, 10445, 10446, 10447, 9587, 5235, 5036, 2]
 // Exports: combinePromotionStyles, createBackgroundStyle, createGradientStyle, getRewardAssetIdMap, shouldShowGiftPromotionReminderNotice, useFetchClaimableGiftingPromotionRewardSkuIds, useIsPlanEligibleForGiftingPromotion, useShouldAutoSelectGiftingPromotionReward
 
-// Module 10431 (GiftingPromotionUtils)
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5221 */;
-import MarketingSurfaceType from "MarketingSurfaceType" /* 9571 */;
-import GiftingPromotionPlanEligibility from "GiftingPromotionPlanEligibility" /* 10433 */;
-import GiftPromotionReminderExperiment2 from "GiftPromotionReminderExperiment" /* 10434 */;
+// Module 10444 (GiftingPromotionUtils)
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5235 */;
+import MarketingSurfaceType from "MarketingSurfaceType" /* 9587 */;
+import GiftingPromotionPlanEligibility from "GiftingPromotionPlanEligibility" /* 10446 */;
+import GiftPromotionReminderExperiment2 from "GiftPromotionReminderExperiment" /* 10447 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import PromotionsStore from "PromotionsStore" /* 9567 */;
+import PromotionsStore from "PromotionsStore" /* 9583 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -182,10 +182,10 @@ export function shouldShowGiftPromotionReminderNotice() {
       let tmp5 = null != id;
       if (tmp5) {
         const tmpResult = DismissibleContentUnsafeUtils;
-        let isDismissed = tmpResult.UNSAFE_isSnowflakeBoundDismissibleContentDismissed(tmp(5021).DismissibleContent.GIFTING_PROMOTION_DESKTOP_FIRST_TIME_COACHMARK, id).isDismissed;
+        let isDismissed = tmpResult.UNSAFE_isSnowflakeBoundDismissibleContentDismissed(tmp(5036).DismissibleContent.GIFTING_PROMOTION_DESKTOP_FIRST_TIME_COACHMARK, id).isDismissed;
         if (isDismissed) {
           const tmpResult2 = DismissibleContentUnsafeUtils;
-          isDismissed = !tmpResult2.UNSAFE_isSnowflakeBoundDismissibleContentDismissed(tmp(5021).DismissibleContent.GIFTING_PROMOTION_REMINDER, id).isDismissed;
+          isDismissed = !tmpResult2.UNSAFE_isSnowflakeBoundDismissibleContentDismissed(tmp(5036).DismissibleContent.GIFTING_PROMOTION_REMINDER, id).isDismissed;
         }
         tmp5 = isDismissed;
       }

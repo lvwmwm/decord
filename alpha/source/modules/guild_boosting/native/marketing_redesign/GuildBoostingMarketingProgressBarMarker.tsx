@@ -1,23 +1,23 @@
-// Module ID: 15131
-// Function ID: 15132
+// Module ID: 15156
+// Function ID: 15157
 // Name: GuildBoostingMarketingProgressBarMarker
-// Dependencies: [19, 17, 1071, 21, 15132, 15133, 15134, 5189, 575, 5999, 1658, 5186, 5196, 5722, 13511, 5907, 11860, 5711, 8453, 2]
+// Dependencies: [19, 17, 1071, 21, 15157, 15158, 15159, 5204, 575, 6013, 1659, 5201, 5211, 5736, 13535, 5921, 11894, 5725, 8468, 2]
 // Exports: default
 
-// Module 15131 (GuildBoostingMarketingProgressBarMarker)
+// Module 15156 (GuildBoostingMarketingProgressBarMarker)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import spring_spring from "spring/spring" /* 5722 */;
-import FastImageDefault from "FastImage" /* 5907 */;
-import useThemeDefault from "useTheme" /* 5999 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11860 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 15132 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 15133 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 15134 */;
+import spring_spring from "spring/spring" /* 5736 */;
+import FastImageDefault from "FastImage" /* 5921 */;
+import useThemeDefault from "useTheme" /* 6013 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11894 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 15157 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 15158 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 15159 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, importDefault, set;
@@ -56,8 +56,8 @@ function ProgressBarMarkerInnerContent(arg0) {
   isTierUnlocked = undefined;
   ({ isTierAnimated, isCurrentTier, useReducedMotion, isDisabled } = arg0);
   let tmp = closure_10();
-  const tmp4 = isTierUnlocked(5999)();
-  let obj = sharedValue(1658);
+  const tmp4 = isTierUnlocked(6013)();
+  let obj = sharedValue(1659);
   let num = 1;
   sharedValue = obj.useSharedValue(1);
   if (isTierUnlocked) {
@@ -66,10 +66,10 @@ function ProgressBarMarkerInnerContent(arg0) {
   if (isTierUnlocked) {
     PREMIUM_PERK_PINK = tmp2(575).unsafe_rawColors.PREMIUM_PERK_PINK;
   } else {
-    const hexWithOpacity = tmp5(5186).hexWithOpacity;
-    sharedValue(5186);
+    const hexWithOpacity = tmp5(5201).hexWithOpacity;
+    sharedValue(5201);
     const WHITE = tmp2(575).unsafe_rawColors.WHITE;
-    const tmp5Result3 = sharedValue(5196);
+    const tmp5Result3 = sharedValue(5211);
     if (tmp5Result3.isThemeDark(tmp4)) {
       num = 0.5;
     }
@@ -91,7 +91,7 @@ function ProgressBarMarkerInnerContent(arg0) {
   let c2;
   let c3;
   [tmp9, tmp10, tmp11, tmp12, tmp13] = items1;
-  const tmp5Result4 = sharedValue(1658);
+  const tmp5Result4 = sharedValue(1659);
   class GuildBoostingMarketingProgressBarMarkerTsx1 {
     constructor() {
       let items;
@@ -116,11 +116,11 @@ function ProgressBarMarkerInnerContent(arg0) {
   if (tier !== BoostedGuildTiers.NONE) {
     let tmp23Result;
     if (isDisabled) {
-      tmp23Result = tmp23(tmp5(13511).BoostGemSlashIcon, { size: "xxs", color: "currentColor" });
+      tmp23Result = tmp23(tmp5(13535).BoostGemSlashIcon, { size: "xxs", color: "currentColor" });
     } else {
       obj2 = { source: obj2[tier], style: items3 };
       items3 = [isTierUnlocked ? tmp.progressBarMarkerInnerCircleIconUnlocked : tmp.progressBarMarkerInnerCircleIcon, ];
-      const tmp2Result = isTierUnlocked(5907);
+      const tmp2Result = isTierUnlocked(5921);
       const unsafe_rawColors = tmp2(575).unsafe_rawColors;
       const obj3 = { tintColor: isTierUnlocked ? unsafe_rawColors.WHITE : unsafe_rawColors.PREMIUM_PERK_PINK };
       items3[1] = obj3;
@@ -132,7 +132,7 @@ function ProgressBarMarkerInnerContent(arg0) {
     const obj5 = { style: items4 };
     items4 = [tmp.progressBarMarkerInnerCircleBackground, animatedStyle];
     const obj4 = { style: tmp.progressBarMarkerInnerCircle, children: items5 };
-    items5 = [closure_6(tmp2(1658).View, obj5), tmp15];
+    items5 = [closure_6(tmp2(1659).View, obj5), tmp15];
     tmp19 = closure_7(View, obj4);
   } else {
     tmp19 = tmp15;
@@ -188,7 +188,7 @@ export default function ProgressBarMarker(arg0) {
   ({ revealedTier, isDisabled } = arg0);
   let tmp = closure_14();
   const tmp4 = useThemeDefault();
-  let obj = sharedValue(1658);
+  let obj = sharedValue(1659);
   sharedValue = obj.useSharedValue(1);
   importDefault = tmp7;
   let tmp25Result = tmp9 && tmp8;
@@ -212,7 +212,7 @@ export default function ProgressBarMarker(arg0) {
     let c1;
     let c2;
     [tmp17, tmp18, tmp19, tmp20] = items1;
-    const tmp5Result = sharedValue(1658);
+    const tmp5Result = sharedValue(1659);
     class GuildBoostingMarketingProgressBarMarkerTsx2 {
       constructor() {
         let items;
@@ -236,7 +236,7 @@ export default function ProgressBarMarker(arg0) {
     const animatedStyle = tmp5Result.useAnimatedStyle(GuildBoostingMarketingProgressBarMarkerTsx2);
     const obj4 = { style: items4 };
     items4 = [tmp.progressBarMarkerBackground, animatedStyle];
-    items5 = [closure_6(tmp2(1658).View, obj4), , ];
+    items5 = [closure_6(tmp2(1659).View, obj4), , ];
     const obj5 = { tier, isDisabled, isTierUnlocked: guild.premiumTier >= tier, isTierAnimated: revealedTier >= tier, isCurrentTier: tier === guild.premiumTier, useReducedMotion };
     items5[1] = closure_6(ProgressBarMarkerInnerContent, obj5);
     const items6 = [tmp.progressBarMarkerLabel, !tmp25Result && tmp.progressBarMarkerLabelLocked, ];
@@ -253,16 +253,16 @@ export default function ProgressBarMarker(arg0) {
     }
     items7 = [tmp25Result, ];
     const obj8 = { variant: "body-xs/medium", children: tmp5Result4.getTierName(tier, { useLevels: false }) };
-    const Text = tmp5(5711).Text;
-    tmp5Result4 = sharedValue(8453);
+    const Text = tmp5(5725).Text;
+    tmp5Result4 = sharedValue(8468);
     items7[1] = closure_6(Text, obj8);
     items5[2] = closure_7(View, obj6);
     return closure_7(View, obj2);
   }
-  const tmp5Result5 = sharedValue(5196);
+  const tmp5Result5 = sharedValue(5211);
   const isThemeDarkResult = tmp5Result5.isThemeDark(tmp4);
-  const hexWithOpacity = tmp5(5186).hexWithOpacity;
-  sharedValue(5186);
+  const hexWithOpacity = tmp5(5201).hexWithOpacity;
+  sharedValue(5201);
   const unsafe_rawColors = tmp2(575).unsafe_rawColors;
   if (isThemeDarkResult) {
     PREMIUM_PERK_PINK = hexWithOpacity(unsafe_rawColors.WHITE, 0.4);

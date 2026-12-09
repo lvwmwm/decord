@@ -1,30 +1,30 @@
-// Module ID: 14845
-// Function ID: 14846
+// Module ID: 14870
+// Function ID: 14871
 // Name: QuestEmbed
-// Dependencies: [1193, 9634, 6055, 1071, 5822, 14846, 14847, 1381, 1113, 9681, 14503, 6058, 5196, 9782, 1630, 6903, 9678, 9673, 9679, 8384, 2]
+// Dependencies: [1193, 9650, 6069, 1071, 5836, 14871, 14872, 1381, 1113, 9697, 14528, 6072, 5211, 9798, 1631, 6917, 9694, 9689, 9695, 8399, 2]
 // Exports: createQuestsEmbed
 
-// Module 14845 (QuestEmbed)
+// Module 14870 (QuestEmbed)
 import Constants from "Constants" /* 1071 */;
 import intl14 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
-import shared from "shared" /* 5196 */;
-import Constants2 from "Constants" /* 5822 */;
-import QuestTypes from "QuestTypes" /* 6058 */;
-import react_native from "react-native" /* 6903 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8384 */;
-import AnalyticsActions from "AnalyticsActions" /* 9673 */;
-import QuestDataUtils from "QuestDataUtils" /* 9678 */;
-import utils_QuestUtils from "utils/QuestUtils" /* 9679 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9681 */;
-import AssetUtils from "AssetUtils" /* 9782 */;
-import QuestCopyHooks from "QuestCopyHooks" /* 14503 */;
-import _modDef14846 from "module_14846" /* 14846 */;
-import _modDef14847 from "module_14847" /* 14847 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1631 */;
+import shared from "shared" /* 5211 */;
+import Constants2 from "Constants" /* 5836 */;
+import QuestTypes from "QuestTypes" /* 6072 */;
+import react_native from "react-native" /* 6917 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8399 */;
+import AnalyticsActions from "AnalyticsActions" /* 9689 */;
+import QuestDataUtils from "QuestDataUtils" /* 9694 */;
+import utils_QuestUtils from "utils/QuestUtils" /* 9695 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9697 */;
+import AssetUtils from "AssetUtils" /* 9798 */;
+import QuestCopyHooks from "QuestCopyHooks" /* 14528 */;
+import _modDef14871 from "module_14871" /* 14871 */;
+import _modDef14872 from "module_14872" /* 14872 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
-import QuestStore from "QuestStore" /* 9634 */;
-import QuestConstants from "QuestConstants" /* 6055 */;
+import QuestStore from "QuestStore" /* 9650 */;
+import QuestConstants from "QuestConstants" /* 6069 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -33,11 +33,11 @@ let metroRequire;
 const ThemeTypes = Constants.ThemeTypes;
 const InviteTypes = Constants2.InviteTypes;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef14846 };
+let obj2 = { uri: _modDef14871 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef14846 };
+let obj3 = { uri: _modDef14871 };
 obj[2] = obj3;
-let obj4 = { uri: _modDef14847 };
+let obj4 = { uri: _modDef14872 };
 obj[3] = obj4;
 let result = size.fileFinishedImporting("modules/quests/native/QuestEmbed.native.tsx");
 
@@ -226,7 +226,7 @@ export function createQuestsEmbed(questId) {
         const colors3 = tmp2.colors;
         const obj17 = { headerColor: colors3.headerColor, titleText: formatToPlainStringResult, thumbnailUrl: url, embedCanBeTapped: true, canBeAccepted: true, type: InviteTypes.GUILD };
         const tmp3Result34 = AssetUtils;
-        url = tmp3Result34.getQuestAsset(result, tmp3(9782).QuestAssetType.GAME_TILE, tmp28).url;
+        url = tmp3Result34.getQuestAsset(result, tmp3(9798).QuestAssetType.GAME_TILE, tmp28).url;
         const merged9 = Object.assign(tmp2.baseColors);
         ({ titleColor: obj14.titleColor, bodyTextColor: obj14.subtitleColor, bodyTextColor: obj14.bodyTextColor } = colors3);
         const obj18 = {};

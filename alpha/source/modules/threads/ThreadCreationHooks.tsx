@@ -1,23 +1,23 @@
-// Module ID: 9916
-// Function ID: 9917
+// Module ID: 9932
+// Function ID: 9933
 // Name: ThreadCreationHooks
-// Dependencies: [32, 5, 19, 9053, 502, 5038, 8219, 6117, 9917, 1112, 1071, 5194, 7721, 8582, 9144, 1113, 9918, 11, 1287, 8242, 9919, 8584, 1407, 6520, 9921, 8218, 5570, 6012, 5618, 572, 5196, 1088, 10760, 14165, 2]
+// Dependencies: [32, 5, 19, 9069, 502, 5053, 8235, 6131, 9933, 1112, 1071, 5209, 7735, 8597, 9160, 1113, 9934, 11, 1287, 8258, 9935, 8599, 1407, 6534, 9937, 8234, 5584, 6026, 5632, 572, 5211, 1088, 10773, 14189, 2]
 // Exports: createThread, useCreateForumPostCommon, useCreateThreadCommon, usePrivateThreadMode
 
-// Module 9916 (ThreadCreationHooks)
+// Module 9932 (ThreadCreationHooks)
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import MessageConstants from "MessageConstants" /* 5194 */;
-import ThreadHooks from "ThreadHooks" /* 7721 */;
-import DraftStore from "DraftStore" /* 8219 */;
-import MessageParserDefault from "MessageParser" /* 8582 */;
-import SlowmodeStore from "SlowmodeStore" /* 9917 */;
+import MessageConstants from "MessageConstants" /* 5209 */;
+import ThreadHooks from "ThreadHooks" /* 7735 */;
+import DraftStore from "DraftStore" /* 8235 */;
+import MessageParserDefault from "MessageParser" /* 8597 */;
+import SlowmodeStore from "SlowmodeStore" /* 9933 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ForumActivePostStore from "ForumActivePostStore" /* 9053 */;
+import ForumActivePostStore from "ForumActivePostStore" /* 9069 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import MessageStore from "MessageStore" /* 6117 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import MessageStore from "MessageStore" /* 6131 */;
 import ThreadConstants from "ThreadConstants" /* 1112 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -103,7 +103,7 @@ function getDefaultThreadName(stateFromStores, parentMessageId) {
       str3 = "";
     }
     const str4 = unparse(str3, stateFromStores.id, true);
-    const tmp17Result = tmp17(9144);
+    const tmp17Result = tmp17(9160);
     const str6 = tmp17Result(str4.split("\n")[0], true);
     let str7 = str6.replace(/^[ #-]+/, "");
     const items = [];

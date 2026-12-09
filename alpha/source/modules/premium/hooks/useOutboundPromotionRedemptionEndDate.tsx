@@ -1,16 +1,16 @@
-// Module ID: 14136
-// Function ID: 14137
+// Module ID: 14160
+// Function ID: 14161
 // Name: useOutboundPromotionRedemptionEndDate
-// Dependencies: [19, 2174, 5010, 2]
+// Dependencies: [19, 2175, 5025, 2]
 // Exports: default
 
-// Module 14136 (useOutboundPromotionRedemptionEndDate)
-import DateUtils from "DateUtils" /* 5010 */;
+// Module 14160 (useOutboundPromotionRedemptionEndDate)
+import DateUtils from "DateUtils" /* 5025 */;
 import react from "react" /* 19 */;
-import module_2174 from "module_2174" /* 2174 */;
+import module_2175 from "module_2175" /* 2175 */;
 import size from "module_2" /* 2 */;
 
-let closure_4 = module_2174.duration(30, "days");
+let closure_4 = module_2175.duration(30, "days");
 const result = size.fileFinishedImporting("modules/premium/hooks/useOutboundPromotionRedemptionEndDate.tsx");
 
 export default function useOutboundPromotionRedemptionEndDate(arg0, arg1) {
@@ -24,14 +24,14 @@ export default function useOutboundPromotionRedemptionEndDate(arg0, arg1) {
     if (closure_1) {
       let addResult;
       if (null != closure_0.outboundRedemptionEndDate) {
-        addResult = module_2174(tmp6.outboundRedemptionEndDate);
+        addResult = module_2175(tmp6.outboundRedemptionEndDate);
       } else {
-        const obj = module_2174(closure_0.endDate);
+        const obj = module_2175(closure_0.endDate);
         addResult = obj.add(closure_4);
       }
       tmp5 = addResult;
     } else {
-      tmp5 = module_2174(closure_0.endDate);
+      tmp5 = module_2175(closure_0.endDate);
     }
     return dateFormat(tmp5, "LL");
   }, items);

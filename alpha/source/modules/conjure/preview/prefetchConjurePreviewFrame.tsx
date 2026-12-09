@@ -1,19 +1,19 @@
-// Module ID: 7768
-// Function ID: 7769
+// Module ID: 7785
+// Function ID: 7786
 // Name: prefetchConjurePreviewFrame
-// Dependencies: [7759, 7761, 5373, 7769, 5385, 7772, 7773, 7774, 7783, 2]
+// Dependencies: [7773, 7778, 5387, 7786, 5399, 7789, 7790, 7791, 7800, 2]
 // Exports: prefetchConjurePreviewFrame
 
-// Module 7768 (prefetchConjurePreviewFrame)
-import FramesConstants from "FramesConstants" /* 5385 */;
-import conjurePreviewSurface2 from "conjurePreviewSurface" /* 7772 */;
-import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7773 */;
-import frameLaunchSteps from "frameLaunchSteps" /* 7774 */;
-import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 7783 */;
-import ConjurePagesStore from "ConjurePagesStore" /* 7759 */;
-import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7761 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5373 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7769 */;
+// Module 7785 (prefetchConjurePreviewFrame)
+import FramesConstants from "FramesConstants" /* 5399 */;
+import conjurePreviewSurface2 from "conjurePreviewSurface" /* 7789 */;
+import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7790 */;
+import frameLaunchSteps from "frameLaunchSteps" /* 7791 */;
+import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 7800 */;
+import ConjurePagesStore from "ConjurePagesStore" /* 7773 */;
+import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7778 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7786 */;
 import size from "module_2" /* 2 */;
 
 const isLaunched = FramesConstants.isLaunched;

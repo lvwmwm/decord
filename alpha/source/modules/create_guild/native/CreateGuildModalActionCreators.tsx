@@ -1,13 +1,13 @@
-// Module ID: 13645
-// Function ID: 13646
+// Module ID: 13669
+// Function ID: 13670
 // Name: CreateGuildModalActionCreators
-// Dependencies: [7298, 5758, 13646, 2124, 13641, 2]
+// Dependencies: [7312, 5772, 13670, 2125, 13665, 2]
 
-// Module 13645 (CreateGuildModalActionCreators)
-import asyncRequire from "asyncRequire" /* 2124 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5758 */;
-import NUFActionCreators from "NUFActionCreators" /* 13641 */;
-import CreateGuildConstants from "CreateGuildConstants" /* 7298 */;
+// Module 13669 (CreateGuildModalActionCreators)
+import asyncRequire from "asyncRequire" /* 2125 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
+import NUFActionCreators from "NUFActionCreators" /* 13665 */;
+import CreateGuildConstants from "CreateGuildConstants" /* 7312 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -17,7 +17,7 @@ let obj = {
   openCreateGuildModal(onSuccess) {
     const obj = ModalActionCreatorsDefault;
     const obj2 = { onSuccess };
-    obj.pushLazy(asyncRequire(13646, dependencyMap.paths), obj2, React3);
+    obj.pushLazy(asyncRequire(13670, dependencyMap.paths), obj2, React3);
   },
   closeCreateGuildModal() {
     const obj = ModalActionCreatorsDefault;
@@ -32,12 +32,12 @@ let obj = {
   openGuildInviteScreen(channel) {
     const obj = ModalActionCreatorsDefault;
     const obj2 = { channel };
-    obj.pushLazy(asyncRequire(13646, dependencyMap.paths), obj2, React3);
+    obj.pushLazy(asyncRequire(13670, dependencyMap.paths), obj2, React3);
   },
   openGuildJoinServerScreen() {
     const obj = ModalActionCreatorsDefault;
     const obj2 = { initialState: constants.JOIN_SERVER };
-    obj.pushLazy(asyncRequire(13646, dependencyMap.paths), obj2, React3);
+    obj.pushLazy(asyncRequire(13670, dependencyMap.paths), obj2, React3);
   }
 };
 const result = size.fileFinishedImporting("modules/create_guild/native/CreateGuildModalActionCreators.tsx");

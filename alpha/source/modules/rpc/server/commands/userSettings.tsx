@@ -1,13 +1,13 @@
-// Module ID: 16348
-// Function ID: 16349
+// Module ID: 16375
+// Function ID: 16376
 // Name: userSettings
-// Dependencies: [2195, 1071, 16292, 5827, 2]
+// Dependencies: [2196, 1071, 16319, 5841, 2]
 
-// Module 16348 (userSettings)
+// Module 16375 (userSettings)
 import Constants from "Constants" /* 1071 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5827 */;
-import LocaleStore from "LocaleStore" /* 2195 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16292 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5841 */;
+import LocaleStore from "LocaleStore" /* 2196 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16319 */;
 import size from "module_2" /* 2 */;
 
 const RPCCommands = Constants.RPCCommands;

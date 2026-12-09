@@ -1,13 +1,13 @@
-// Module ID: 14480
-// Function ID: 14481
+// Module ID: 14504
+// Function ID: 14505
 // Name: ThemeContextProvider/RootThemeContextProvider
-// Dependencies: [19, 1082, 21, 5250, 2]
+// Dependencies: [19, 1082, 21, 5264, 2]
 // Exports: DisableCustomTheme, RootThemeContextProvider
 
-// Module 14480 (ThemeContextProvider/RootThemeContextProvider)
+// Module 14504 (ThemeContextProvider/RootThemeContextProvider)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1082 */;
-import native from "native" /* 5250 */;
+import native from "native" /* 5264 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -67,17 +67,29 @@ export function RootThemeContextProvider(theme) {
   }, items);
   return num(DARK(primaryColor[3]).ThemeContext.Provider, { value, children });
 }
-export function DisableCustomTheme(children) {
+export function DisableCustomTheme(enabled) {
+  let flag = enabled.enabled;
+  if (flag === undefined) {
+    flag = true;
+  }
   let themeContext;
-  let obj = themeContext(5250);
+  let merged = Object.assign(enabled, Object.assign({ enabled: 0 }));
+  let obj = flag(themeContext[3]);
   themeContext = obj.useThemeContext();
-  const items = [themeContext];
+  const items = [themeContext, flag];
   const memo = react.useMemo(() => {
-    const obj = { primaryColor: null, secondaryColor: null, gradient: null };
-    const createThemedContext = native.createThemedContext;
-    native;
-    const merged = Object.assign(themeContext);
-    return createThemedContext(obj);
+    let themedContext;
+    const tmp = flag;
+    if (tmp) {
+      const obj = { primaryColor: null, secondaryColor: null, gradient: null };
+      const createThemedContext = native.createThemedContext;
+      native;
+      const merged = Object.assign(themeContext);
+      themedContext = createThemedContext(obj);
+    } else {
+      themedContext = themeContext;
+    }
+    return themedContext;
   }, items);
-  return jsx(themeContext(5250).ThemeContext.Provider, { value: memo, children: children.children });
+  return jsx(flag(themeContext[3]).ThemeContext.Provider, { value: memo, children: merged.children });
 }

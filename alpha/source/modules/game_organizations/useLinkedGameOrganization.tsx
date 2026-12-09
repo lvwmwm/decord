@@ -1,14 +1,14 @@
-// Module ID: 15336
-// Function ID: 15337
+// Module ID: 15360
+// Function ID: 15361
 // Name: useLinkedGameOrganization
-// Dependencies: [5060, 15280, 1071, 1088, 504, 15337, 2]
+// Dependencies: [5075, 15361, 1071, 1088, 504, 15362, 2]
 
-// Module 15336 (useLinkedGameOrganization)
+// Module 15360 (useLinkedGameOrganization)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import GameOrganizationActionCreators from "GameOrganizationActionCreators" /* 15337 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import GameOrganizationStore from "GameOrganizationStore" /* 15280 */;
+import GameOrganizationActionCreators from "GameOrganizationActionCreators" /* 15362 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import GameOrganizationStore from "GameOrganizationStore" /* 15361 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
 

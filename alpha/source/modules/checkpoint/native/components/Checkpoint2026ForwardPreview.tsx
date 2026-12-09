@@ -1,17 +1,17 @@
-// Module ID: 14664
-// Function ID: 14665
+// Module ID: 14689
+// Function ID: 14690
 // Name: Checkpoint2026ForwardPreview
-// Dependencies: [17, 21, 5189, 6494, 6147, 12555, 12557, 1658, 12552, 14665, 575, 2]
+// Dependencies: [17, 21, 5204, 6508, 6161, 12581, 12583, 1659, 12578, 14690, 575, 2]
 // Exports: default
 
-// Module 14664 (Checkpoint2026ForwardPreview)
+// Module 14689 (Checkpoint2026ForwardPreview)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import CheckpointCardColors from "CheckpointCardColors" /* 6147 */;
-import CheckpointExperiments from "CheckpointExperiments" /* 6494 */;
-import useCheckpointCharacterImagesDefault from "useCheckpointCharacterImages" /* 12555 */;
+import CheckpointCardColors from "CheckpointCardColors" /* 6161 */;
+import CheckpointExperiments from "CheckpointExperiments" /* 6508 */;
+import useCheckpointCharacterImagesDefault from "useCheckpointCharacterImages" /* 12581 */;
 import react_native from "react-native" /* 17 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -19,7 +19,7 @@ let closure_4;
 let items;
 let obj2;
 let tmp2;
-const ExperimentalCheckpointIcon2 = tmp2(14665);
+const ExperimentalCheckpointIcon2 = tmp2(14690);
 ({ StyleSheet: c3, View: closure_4 } = react_native);
 const jsx = Fragment.jsx;
 let obj = { preview: { width: 56, height: 56, alignItems: "center", justifyContent: "center" }, layer: obj2 };
@@ -50,7 +50,7 @@ export default function Checkpoint2026ForwardPreview(checkpointData) {
     if (null != character) {
       const obj5 = { style: items1, children: null };
       items1 = [absoluteFill.absoluteFill, tmp.layer, tmp7];
-      const View = tmp5(1658).View;
+      const View = tmp5(1659).View;
       tmp9Result = tmp9(View, obj5);
     } else {
       const obj7 = { color: nativeDefault.colors.BLACK };

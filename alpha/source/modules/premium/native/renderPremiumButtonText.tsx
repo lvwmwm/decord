@@ -1,20 +1,20 @@
-// Module ID: 14161
-// Function ID: 14162
+// Module ID: 14185
+// Function ID: 14186
 // Name: renderPremiumButtonText
-// Dependencies: [19, 17, 1391, 21, 5189, 5186, 575, 2179, 1113, 1188, 2]
+// Dependencies: [19, 17, 1391, 21, 5204, 5201, 575, 2180, 1113, 1188, 2]
 // Exports: default
 
-// Module 14161 (renderPremiumButtonText)
+// Module 14185 (renderPremiumButtonText)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
 import react from "react" /* 19 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
-import ColorUtils_mod from "ColorUtils" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5204 */;
+import ColorUtils_mod from "ColorUtils" /* 5201 */;
 import size from "module_2" /* 2 */;
 
 let ColorUtils;

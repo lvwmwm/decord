@@ -1,23 +1,23 @@
-// Module ID: 19487
-// Function ID: 19488
+// Module ID: 19539
+// Function ID: 19540
 // Name: MediaScreen
-// Dependencies: [19, 5883, 5038, 8247, 13237, 9043, 13239, 1071, 21, 19481, 19420, 19488, 504, 19489, 13222, 5365, 13230, 8847, 19417, 16765, 7979, 5847, 19490, 19494, 19424, 2]
+// Dependencies: [19, 5897, 5053, 8263, 13262, 9059, 13264, 1071, 21, 19533, 19472, 19540, 504, 19541, 13247, 5379, 13255, 8863, 19469, 16803, 7993, 5861, 19542, 19546, 19476, 2]
 
-// Module 19487 (MediaScreen)
+// Module 19539 (MediaScreen)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5847 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7979 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 13222 */;
-import SearchPlatformConstants from "SearchPlatformConstants" /* 13239 */;
-import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 16765 */;
-import BaseMessagesScreen from "BaseMessagesScreen" /* 19490 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5861 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7993 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 13247 */;
+import SearchPlatformConstants from "SearchPlatformConstants" /* 13264 */;
+import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 16803 */;
+import BaseMessagesScreen from "BaseMessagesScreen" /* 19542 */;
 import react from "react" /* 19 */;
-import ChannelSpoilerAgreeStore from "ChannelSpoilerAgreeStore" /* 5883 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import SearchMessageStore from "SearchMessageStore" /* 8247 */;
-import SearchQueryStore from "SearchQueryStore" /* 13237 */;
-import SearchConstants from "SearchConstants" /* 9043 */;
+import ChannelSpoilerAgreeStore from "ChannelSpoilerAgreeStore" /* 5897 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import SearchMessageStore from "SearchMessageStore" /* 8263 */;
+import SearchQueryStore from "SearchQueryStore" /* 13262 */;
+import SearchConstants from "SearchConstants" /* 9059 */;
 import size from "module_2" /* 2 */;
 
 const SearchPlatformUtilsDefault = SearchPlatformUtils;
@@ -42,11 +42,11 @@ const memoResult = react.memo(function MediaScreen(searchContext) {
   let placeholderCount;
   let memo;
   ({ isFocused, width } = searchContext);
-  let obj = searchContext(19481);
+  let obj = searchContext(19533);
   const contentContainerStyles = obj.useContentContainerStyles();
-  let tmp2 = tab(19420)(width);
+  let tmp2 = tab(19472)(width);
   dependencyMap = tmp2;
-  let obj2 = searchContext(19488);
+  let obj2 = searchContext(19540);
   const searchMessages = obj2.useSearchMessages(searchContext, tab);
   let obj3 = searchContext(504);
   let items = [placeholderCount, memo];
@@ -77,7 +77,7 @@ const memoResult = react.memo(function MediaScreen(searchContext) {
     }
     return found;
   }, items1);
-  let obj4 = searchContext(19489);
+  let obj4 = searchContext(19541);
   let obj5 = { searchContext, tab, placeholderHeight: tmp2, numColumns };
   const searchMessagesLoadingState = obj4.useSearchMessagesLoadingState(obj5);
   placeholderCount = searchMessagesLoadingState.placeholderCount;
@@ -120,7 +120,7 @@ const memoResult = react.memo(function MediaScreen(searchContext) {
       }
     });
   }, items3);
-  const obj6 = searchContext(19417);
+  const obj6 = searchContext(19469);
   const onPressMediaItem = obj6.useOnPressMediaItem({ searchContext, allMediaResults: memo, onEndReached: callback, onEndReachedThreshold: 500 });
   const items4 = [onPressMediaItem, searchContext, searchMessages];
   const callback1 = searchMessages.useCallback((media, index) => {
@@ -187,8 +187,8 @@ const memoResult = react.memo(function MediaScreen(searchContext) {
     }
     return items;
   }, items5);
-  tab(19490);
-  return <tmp11 data={memo1} searchContext={searchContext} tab={tab} isFocused={isFocused} contentContainerStyle={contentContainerStyles.mediaContentContainer} ItemSeparatorComponent={searchContext(19424).MediaVerticalSeparator} numColumns={numColumns} isFirstPageLoading={isFirstPageLoading} isNextPageLoading={isNextPageLoading} />;
+  tab(19542);
+  return <tmp11 data={memo1} searchContext={searchContext} tab={tab} isFocused={isFocused} contentContainerStyle={contentContainerStyles.mediaContentContainer} ItemSeparatorComponent={searchContext(19476).MediaVerticalSeparator} numColumns={numColumns} isFirstPageLoading={isFirstPageLoading} isNextPageLoading={isNextPageLoading} />;
 });
 let result = size.fileFinishedImporting("modules/search/native/components/tabs/pages/messages/MediaScreen.tsx");
 

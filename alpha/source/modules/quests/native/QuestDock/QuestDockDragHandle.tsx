@@ -1,21 +1,21 @@
-// Module ID: 17221
-// Function ID: 17222
+// Module ID: 17235
+// Function ID: 17236
 // Name: QuestDockDragHandle
-// Dependencies: [19, 17, 6055, 17127, 21, 5189, 575, 17128, 1658, 5722, 17126, 7604, 1113, 2]
+// Dependencies: [19, 17, 6069, 17138, 21, 5204, 575, 17139, 1659, 5736, 17137, 7618, 1113, 2]
 
-// Module 17221 (QuestDockDragHandle)
+// Module 17235 (QuestDockDragHandle)
 import nativeDefault from "native" /* 575 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import QuestConstants from "QuestConstants" /* 6055 */;
-import QuestDockConstants from "QuestDockConstants" /* 17127 */;
-import QuestDockGestureContext from "QuestDockGestureContext" /* 17128 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import QuestConstants from "QuestConstants" /* 6069 */;
+import QuestDockConstants from "QuestDockConstants" /* 17138 */;
+import QuestDockGestureContext from "QuestDockGestureContext" /* 17139 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
-const _modDef1658 = _mod1658;
+const _modDef1659 = _mod1659;
 let num, obj1, tmp4;
 
 let StyleSheet;
@@ -27,9 +27,9 @@ let obj3;
 let obj4;
 let tmp2;
 const intl2 = tmp2(1113);
-const spring_spring = tmp2(5722);
-const ActionSheetHeaderBar2 = tmp2(7604);
-const QuestDockUtils = tmp2(17126);
+const spring_spring = tmp2(5736);
+const ActionSheetHeaderBar2 = tmp2(7618);
+const QuestDockUtils = tmp2(17137);
 ({ StyleSheet, View: closure_4 } = react_native);
 const QuestDockMode = QuestConstants.QuestDockMode;
 let closure_6 = QuestDockConstants.QUEST_DOCK_MODE_CHANGE_PHYSICS;
@@ -77,7 +77,7 @@ const memoResult = react.memo(function QuestDockDragHandle(arg0) {
   const tmp = closure_9();
   let tmp2 = require;
   const activeQuestDockMode = react.useContext(QuestDockGestureContext.QuestDockGestureContext).activeQuestDockMode;
-  let obj = _mod1658;
+  let obj = _mod1659;
   let items = [closure_10, activeQuestDockMode, ];
   items[2] = QuestDockMode;
   let c0;
@@ -106,8 +106,8 @@ const memoResult = react.memo(function QuestDockDragHandle(arg0) {
   QuestDockDragHandleTsx1.__initData = tmp5;
   const animatedStyle = obj.useAnimatedStyle(QuestDockDragHandleTsx1);
   const items2 = [closure_11, , , , , ];
-  const useAnimatedStyle = _mod1658.useAnimatedStyle;
-  _mod1658;
+  const useAnimatedStyle = _mod1659.useAnimatedStyle;
+  _mod1659;
   items2[1] = spring_spring.withSpring;
   items2[2] = "default" === variant;
   items2[3] = activeQuestDockMode;
@@ -142,8 +142,8 @@ const memoResult = react.memo(function QuestDockDragHandle(arg0) {
   QuestDockDragHandleTsx2.__initData = tmp12;
   const animatedStyle1 = useAnimatedStyle(QuestDockDragHandleTsx2);
   const items4 = [closure_12, , , , , ];
-  const useAnimatedStyle2 = _mod1658.useAnimatedStyle;
-  _mod1658;
+  const useAnimatedStyle2 = _mod1659.useAnimatedStyle;
+  _mod1659;
   items4[1] = spring_spring.withSpring;
   items4[2] = "default" === variant;
   items4[3] = activeQuestDockMode;
@@ -180,10 +180,10 @@ const memoResult = react.memo(function QuestDockDragHandle(arg0) {
   const animatedStyle2 = useAnimatedStyle2(QuestDockDragHandleTsx3);
   obj3 = { style: items6, layout: QuestDockUtils.dimensionsLayoutTransition, children: items8 };
   items6 = [tmp.dragHandle, animatedStyle];
-  View = _modDef1658.View;
+  View = _modDef1659.View;
   const obj4 = { style: items7, children: metroImportDefault(ActionSheetHeaderBar, { variant: "overlay", accessibilityLabel: stringResult }) };
   items7 = [tmp.dragHandleOverlay, animatedStyle2];
-  const View2 = _modDef1658.View;
+  const View2 = _modDef1659.View;
   ActionSheetHeaderBar = ActionSheetHeaderBar2.ActionSheetHeaderBar;
   const intl = intl2.intl;
   const string = intl.string;
@@ -198,7 +198,7 @@ const memoResult = react.memo(function QuestDockDragHandle(arg0) {
   items8 = [metroImportDefault(View2, obj4), ];
   const obj5 = { style: items9, pointerEvents: "none", accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: metroImportDefault(ActionSheetHeaderBar2.ActionSheetHeaderBar, { variant: "default" }) };
   items9 = [tmp.dragHandleOverlay, animatedStyle1];
-  const View3 = _modDef1658.View;
+  const View3 = _modDef1659.View;
   items8[1] = metroImportDefault(View3, obj5);
   return metroImportDefault(tmp28, obj2);
 });

@@ -1,17 +1,32 @@
 // Module ID: 7077
 // Function ID: 7078
-// Dependencies: [19, 21, 7078, 7089]
-// Exports: default
+// Dependencies: [7028]
+// Exports: createLastUpdateEventMap
 
 // Module 7077
-import Fragment from "Fragment" /* 21 */;
-import react from "react" /* 19 */;
+import reanimatedWrapper from "reanimatedWrapper" /* 7028 */;
 
-const jsx = Fragment.jsx;
+let map;
 
-export default function _default(simultaneousWith) {
-  const tmp = null != simultaneousWith.simultaneousWith || null != simultaneousWith.requireToFail || null != simultaneousWith.block;
-  importDefault(tmp ? 7078 : 7089);
-  const merged = Object.assign(simultaneousWith);
-  return <tmp4 />;
-};
+
+export function createLastUpdateEventMap() {
+  const Worklets = reanimatedWrapper.Worklets;
+  let createShareable1;
+  if (Worklets != null) {
+    createShareable1 = Worklets.createShareable;
+  }
+  if (undefined !== createShareable1) {
+    if (undefined !== reanimatedWrapper.Worklets.UIRuntimeId) {
+      if (undefined !== reanimatedWrapper.Reanimated) {
+        const Worklets2 = tmp(7028).Worklets;
+        const createShareable = Worklets2.createShareable;
+        const _Map = Map;
+        const self = this;
+        const self2 = this;
+        const UIRuntimeId = tmp(7028).Worklets.UIRuntimeId;
+        map = new Map();
+        return createShareable(UIRuntimeId, map);
+      }
+    }
+  }
+}

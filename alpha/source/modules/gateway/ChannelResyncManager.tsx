@@ -1,22 +1,22 @@
-// Module ID: 20156
-// Function ID: 20157
+// Module ID: 20212
+// Function ID: 20213
 // Name: ChannelResyncManager
-// Dependencies: [5, 502, 5038, 6048, 5060, 5765, 1071, 5045, 3, 1088, 7566, 1258, 572, 9747, 1407, 2]
+// Dependencies: [5, 502, 5053, 6062, 5075, 5779, 1071, 5060, 3, 1088, 7580, 1258, 572, 9763, 1407, 2]
 
-// Module 20156 (ChannelResyncManager)
+// Module 20212 (ChannelResyncManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ChannelConstants from "ChannelConstants" /* 5045 */;
-import GuildsRequiringChannelSyncDefault from "GuildsRequiringChannelSync" /* 9747 */;
+import ChannelConstants from "ChannelConstants" /* 5060 */;
+import GuildsRequiringChannelSyncDefault from "GuildsRequiringChannelSync" /* 9763 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6048 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5765 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6062 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5779 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, c3, c4, closure_18, mutableGuildChannelsForGuild, set, socket;

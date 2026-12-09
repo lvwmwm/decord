@@ -1,15 +1,15 @@
-// Module ID: 15343
-// Function ID: 15344
+// Module ID: 15369
+// Function ID: 15370
 // Name: GameOrganizationInviteRow
-// Dependencies: [19, 5822, 21, 6803, 1188, 9232, 5245, 10727, 2]
+// Dependencies: [19, 5836, 21, 6817, 1188, 9248, 5259, 10740, 2]
 
-// Module 15343 (GameOrganizationInviteRow)
+// Module 15369 (GameOrganizationInviteRow)
 import Fragment from "Fragment" /* 21 */;
 import native from "native" /* 1188 */;
-import UserUtilsDefault from "UserUtils" /* 5245 */;
-import Constants from "Constants" /* 5822 */;
-import TableRow2 from "TableRow" /* 6803 */;
-import DiscordTagDefault from "DiscordTag" /* 9232 */;
+import UserUtilsDefault from "UserUtils" /* 5259 */;
+import Constants from "Constants" /* 5836 */;
+import TableRow2 from "TableRow" /* 6817 */;
+import DiscordTagDefault from "DiscordTag" /* 9248 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

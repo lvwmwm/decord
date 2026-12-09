@@ -1,11 +1,11 @@
-// Module ID: 7714
-// Function ID: 7715
+// Module ID: 7728
+// Function ID: 7729
 // Name: guildHasOnboardingHome
-// Dependencies: [1071, 5063, 2]
+// Dependencies: [1071, 5078, 2]
 // Exports: default
 
-// Module 7714 (guildHasOnboardingHome)
-import FavoritesUtils from "FavoritesUtils" /* 5063 */;
+// Module 7728 (guildHasOnboardingHome)
+import FavoritesUtils from "FavoritesUtils" /* 5078 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

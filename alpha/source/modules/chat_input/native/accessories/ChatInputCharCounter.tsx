@@ -1,20 +1,20 @@
-// Module ID: 13345
-// Function ID: 13346
+// Module ID: 13369
+// Function ID: 13370
 // Name: ChatInputCharCounter
-// Dependencies: [32, 19, 1389, 1071, 1391, 21, 5189, 575, 504, 2179, 9915, 9926, 5902, 1113, 6812, 5711, 8696, 2]
+// Dependencies: [32, 19, 1389, 1071, 1391, 21, 5204, 575, 504, 2180, 9931, 9942, 5916, 1113, 6826, 5725, 8712, 2]
 
-// Module 13345 (ChatInputCharCounter)
+// Module 13369 (ChatInputCharCounter)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5902 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9926 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5916 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9942 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -58,7 +58,7 @@ class ChatCounter {
       const obj = stateFromStores(maxLength[9]);
       return obj.canUseIncreasedMessageLength(currentUser.getCurrentUser());
     });
-    const tmp5 = stateFromStores(9915)();
+    const tmp5 = stateFromStores(9931)();
     dependencyMap = tmp5;
     [tmp7, c3] = _slicedToArray(react.useState(0), 2);
     const diff = tmp7 - tmp5;
@@ -101,40 +101,40 @@ class ChatCounter {
     if (diff > 0) {
       let obj2 = { onPress: callback, style: items2, children: items3 };
       items2 = [tmp.container, style];
-      const PressableOpacity3 = tmp2(6812).PressableOpacity;
+      const PressableOpacity3 = tmp2(6826).PressableOpacity;
       let obj3 = { color: "text-feedback-critical", lineClamp: 1, variant: "footnote/semibold", children: "-" + diff };
       const tmp19 = globalThis;
       const _HermesInternal = HermesInternal;
-      const Text = tmp2(5711).Text;
+      const Text = tmp2(5725).Text;
       items3 = [closure_9(Text, obj3), ];
       let tmp18Result = null;
       const tmp17 = closure_10;
       const tmp18 = closure_9;
       if (!stateFromStores) {
-        tmp18Result = tmp18(tmp2(8696).NitroWheelIcon, { size: "xs", color: "icon-muted" });
+        tmp18Result = tmp18(tmp2(8712).NitroWheelIcon, { size: "xs", color: "icon-muted" });
       }
       items3[1] = tmp18Result;
       tmp14Result = tmp17(PressableOpacity3, obj2);
     } else if (diff >= -tmp5 / 10) {
       let obj4 = { onPress: callback, style: items4, children: items5 };
       items4 = [tmp.container, style];
-      const PressableOpacity2 = tmp2(6812).PressableOpacity;
+      const PressableOpacity2 = tmp2(6826).PressableOpacity;
       let obj5 = { color: "text-default", lineClamp: 1, variant: "footnote/semibold", children: -diff };
-      items5 = [closure_9(tmp2(5711).Text, obj5), ];
+      items5 = [closure_9(tmp2(5725).Text, obj5), ];
       let tmp15Result = null;
       const tmp14 = closure_10;
       const tmp15 = closure_9;
       if (tmp7 > closure_6) {
-        tmp15Result = tmp15(tmp2(8696).NitroWheelIcon, { size: "xs", color: "icon-muted" });
+        tmp15Result = tmp15(tmp2(8712).NitroWheelIcon, { size: "xs", color: "icon-muted" });
       }
       items5[1] = tmp15Result;
       tmp14Result = tmp14(PressableOpacity2, obj4);
     } else {
       tmp14Result = null;
       if (tmp7 > closure_6) {
-        let obj6 = { onPress: callback, style: items6, children: closure_9(tmp2(8696).NitroWheelIcon, { size: "xs", color: "icon-muted" }) };
+        let obj6 = { onPress: callback, style: items6, children: closure_9(tmp2(8712).NitroWheelIcon, { size: "xs", color: "icon-muted" }) };
         items6 = [tmp.container, style];
-        const PressableOpacity = tmp2(6812).PressableOpacity;
+        const PressableOpacity = tmp2(6826).PressableOpacity;
         tmp14Result = closure_9(PressableOpacity, obj6);
       }
     }

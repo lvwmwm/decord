@@ -1,27 +1,27 @@
-// Module ID: 18448
-// Function ID: 18449
+// Module ID: 18472
+// Function ID: 18473
 // Name: GameCommunityMultiGuildUpsellCard
-// Dependencies: [5, 32, 19, 17, 5190, 5122, 5060, 1071, 21, 5189, 575, 504, 1416, 1451, 1499, 8944, 8943, 6583, 6587, 1113, 8774, 5907, 9326, 1188, 5711, 5725, 9997, 8045, 7853, 2]
+// Dependencies: [5, 32, 19, 17, 5205, 5137, 5075, 1071, 21, 5204, 575, 504, 1416, 1450, 1500, 8960, 8959, 6597, 6601, 1113, 8790, 5921, 9342, 1188, 5725, 5739, 10011, 8059, 7867, 2]
 // Exports: default
 
-// Module 18448 (GameCommunityMultiGuildUpsellCard)
+// Module 18472 (GameCommunityMultiGuildUpsellCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1451 */;
-import MoreHorizontalIcon from "MoreHorizontalIcon" /* 7853 */;
-import IconButton2 from "IconButton" /* 8045 */;
-import transitionToGuild from "transitionToGuild" /* 8944 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1450 */;
+import MoreHorizontalIcon from "MoreHorizontalIcon" /* 7867 */;
+import IconButton2 from "IconButton" /* 8059 */;
+import transitionToGuild from "transitionToGuild" /* 8960 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5190 */;
-import LurkingStore from "LurkingStore" /* 5122 */;
-import GuildStore from "GuildStore" /* 5060 */;
+import AccessibilityStore from "AccessibilityStore" /* 5205 */;
+import LurkingStore from "LurkingStore" /* 5137 */;
+import GuildStore from "GuildStore" /* 5075 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
 
 let c4, c5;

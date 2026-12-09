@@ -1,16 +1,16 @@
-// Module ID: 10728
-// Function ID: 10729
+// Module ID: 10741
+// Function ID: 10742
 // Name: InviteRolesDisplay
-// Dependencies: [19, 17, 5095, 21, 5189, 504, 5711, 1113, 10729, 2]
+// Dependencies: [19, 17, 5110, 21, 5204, 504, 5725, 1113, 10742, 2]
 // Exports: default
 
-// Module 10728 (InviteRolesDisplay)
+// Module 10741 (InviteRolesDisplay)
 import react_native from "react-native" /* 17 */;
-import RolePillDefault from "RolePill" /* 10729 */;
+import RolePillDefault from "RolePill" /* 10742 */;
 import react from "react" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5095 */;
+import GuildRoleStore from "GuildRoleStore" /* 5110 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -38,7 +38,7 @@ export default function InviteRolesDisplay(roleIds) {
   if (0 !== stateFromStoresArray.length) {
     const obj2 = { style: tmp.container, children: items2 };
     const obj3 = { variant: "body-xs/semibold", color: "text-muted", style: tmp.label, children: intl.string(roleIds(1113).t.stcSfI) };
-    const Text = tmp2(5711).Text;
+    const Text = tmp2(5725).Text;
     intl = tmp2(1113).intl;
     items2 = [closure_5(Text, obj3), ];
     const obj4 = {

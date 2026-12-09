@@ -1,13 +1,13 @@
-// Module ID: 10377
-// Function ID: 10378
+// Module ID: 10390
+// Function ID: 10391
 // Name: ProfileUpdateRequestUtils
-// Dependencies: [7306, 10378, 2117, 2]
+// Dependencies: [7320, 10391, 2118, 2]
 // Exports: getAccountUpdateForUpdateRequest, getGuildMemberChangesForUpdateRequest, getPrimaryGuildChangesForUpdateRequest, getProfileChangesForUpdateRequest
 
-// Module 10377 (ProfileUpdateRequestUtils)
-import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
-import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7306 */;
-import getCurrentUserProfileDefault from "getCurrentUserProfile" /* 10378 */;
+// Module 10390 (ProfileUpdateRequestUtils)
+import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
+import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7320 */;
+import getCurrentUserProfileDefault from "getCurrentUserProfile" /* 10391 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/ProfileUpdateRequestUtils.tsx");

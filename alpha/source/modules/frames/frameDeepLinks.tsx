@@ -1,12 +1,12 @@
-// Module ID: 5970
-// Function ID: 5971
+// Module ID: 5984
+// Function ID: 5985
 // Name: frameDeepLinks
-// Dependencies: [32, 572, 5386, 2]
+// Dependencies: [32, 572, 5400, 2]
 // Exports: clearFrameDeepLinks, getFrameDeepLinkChannelId, queueFrameDeepLink, queueFrameDeepLinkFromUrl, setFrameRelaunchDeepLink, takeFrameDeepLink
 
-// Module 5970 (frameDeepLinks)
+// Module 5984 (frameDeepLinks)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5386 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5400 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

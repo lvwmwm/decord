@@ -1,14 +1,14 @@
-// Module ID: 14712
-// Function ID: 14713
+// Module ID: 14737
+// Function ID: 14738
 // Name: ZoomLayoutPager
-// Dependencies: [32, 19, 17, 21, 5728, 1658, 1711, 5722, 6970, 2]
+// Dependencies: [32, 19, 17, 21, 5742, 1659, 1712, 5736, 6984, 2]
 
-// Module 14712 (ZoomLayoutPager)
+// Module 14737 (ZoomLayoutPager)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import _mod1711 from "module_1711" /* 1711 */;
-import springPresets from "springPresets" /* 5728 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6970 */;
+import _mod1712 from "module_1712" /* 1712 */;
+import springPresets from "springPresets" /* 5742 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6984 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
@@ -560,7 +560,7 @@ const memoResult = react.memo(function ZoomLayoutPager(pageCount) {
     let c0;
     let c1;
     [tmp, tmp2, tmp3] = items;
-    obj = _mod1711;
+    obj = _mod1712;
     class ZoomLayoutPagerNativeTsx13 {
       constructor() {
         return closure_0(closure_1.get(), false);

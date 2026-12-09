@@ -1,18 +1,18 @@
-// Module ID: 13206
-// Function ID: 13207
+// Module ID: 13231
+// Function ID: 13232
 // Name: GuildDirectoryTemplates
-// Dependencies: [19, 17, 13188, 13193, 21, 5189, 13207, 1188, 13208, 1505, 1633, 13192, 5711, 1113, 6894, 7265, 2]
+// Dependencies: [19, 17, 13213, 13218, 21, 5204, 13232, 1188, 13233, 1506, 1634, 13217, 5725, 1113, 6908, 7279, 2]
 // Exports: default
 
-// Module 13206 (GuildDirectoryTemplates)
+// Module 13231 (GuildDirectoryTemplates)
 import native from "native" /* 1188 */;
-import directory_channels_GuildDirectoryConstants from "directory_channels/GuildDirectoryConstants" /* 13193 */;
-import GuildDirectoryTemplatesIcons from "GuildDirectoryTemplatesIcons" /* 13208 */;
+import directory_channels_GuildDirectoryConstants from "directory_channels/GuildDirectoryConstants" /* 13218 */;
+import GuildDirectoryTemplatesIcons from "GuildDirectoryTemplatesIcons" /* 13233 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildDirectoryConstants from "GuildDirectoryConstants" /* 13188 */;
+import GuildDirectoryConstants from "GuildDirectoryConstants" /* 13213 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -39,7 +39,7 @@ class GuildTemplatesItem {
         return onGuildTemplatePress(guildTemplate);
       }
     };
-    return closure_9(onGuildTemplatePress(13207), obj);
+    return closure_9(onGuildTemplatePress(13232), obj);
   }
 }
 ({ View: closure_4, ScrollView: hasOwnProperty } = react_native);

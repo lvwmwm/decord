@@ -1,26 +1,26 @@
-// Module ID: 9067
-// Function ID: 9068
+// Module ID: 9083
+// Function ID: 9084
 // Name: ServerChannelsAbstractUI
-// Dependencies: [19, 21, 9068, 9069, 9070, 6903, 5907, 2]
+// Dependencies: [19, 21, 9084, 9085, 9086, 6917, 5921, 2]
 // Exports: ServerChannelsAbstractUI
 
-// Module 9067 (ServerChannelsAbstractUI)
+// Module 9083 (ServerChannelsAbstractUI)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 6903 */;
-import _modDef9068 from "module_9068" /* 9068 */;
-import _modDef9069 from "module_9069" /* 9069 */;
-import _modDef9070 from "module_9070" /* 9070 */;
+import react_native from "react-native" /* 6917 */;
+import _modDef9084 from "module_9084" /* 9084 */;
+import _modDef9085 from "module_9085" /* 9085 */;
+import _modDef9086 from "module_9086" /* 9086 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef9068 };
+let obj2 = { uri: _modDef9084 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef9069 };
+let obj3 = { uri: _modDef9085 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef9070 };
-({ uri: _modDef9070 });
+obj[3] = { uri: _modDef9086 };
+({ uri: _modDef9086 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ServerChannelsAbstractUI.native.tsx");
 

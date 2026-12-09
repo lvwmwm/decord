@@ -1,51 +1,54 @@
-// Module ID: 11908
-// Function ID: 11909
+// Module ID: 11943
+// Function ID: 11944
 // Name: handleMessagesTapLink
-// Dependencies: [9902, 2170, 8359, 11609, 1408, 5038, 5809, 6117, 1389, 1071, 1504, 5045, 5862, 1112, 11909, 5935, 5820, 11910, 9345, 9340, 7920, 11838, 5762, 5620, 9315, 2124, 6023, 11916, 11946, 10622, 11947, 6012, 7640, 11948, 1631, 11949, 6495, 1099, 8439, 11952, 11975, 2]
+// Dependencies: [5, 9918, 2171, 8375, 11636, 1408, 5053, 5823, 6131, 1389, 1071, 1505, 5060, 5876, 1112, 11944, 5949, 5834, 11945, 9361, 9356, 7934, 11872, 5776, 5634, 9331, 2125, 6037, 11951, 11981, 10635, 11982, 6026, 7654, 11983, 1632, 11984, 6509, 1099, 8454, 11987, 12010, 5915, 2]
 // Exports: handleMessagesTapLink
 
-// Module 11908 (handleMessagesTapLink)
+// Module 11943 (handleMessagesTapLink)
 import router_utils from "router_utils" /* 1099 */;
 import ThreadConstants from "ThreadConstants" /* 1112 */;
-import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1504 */;
-import KeyboardTypes from "KeyboardTypes" /* 1631 */;
-import asyncRequire from "asyncRequire" /* 2124 */;
-import ChannelConstants from "ChannelConstants" /* 5045 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5762 */;
-import PushNotificationConstants from "PushNotificationConstants" /* 5862 */;
-import parseURLDefault from "parseURL" /* 5935 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6012 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6023 */;
-import useMessageAuthor from "useMessageAuthor" /* 6495 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7640 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 7920 */;
-import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8439 */;
-import GameProfileActionCreators from "GameProfileActionCreators" /* 9340 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9345 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9902 */;
-import showChatGDMCustomizeActionSheetDefault from "showChatGDMCustomizeActionSheet" /* 10622 */;
-import isAlertOrActionSheetOpen from "isAlertOrActionSheetOpen" /* 11838 */;
-import MarkupReactLinkUtils from "MarkupReactLinkUtils" /* 11909 */;
-import StreamActionCreators from "StreamActionCreators" /* 11916 */;
-import openPinnedMessagesDefault from "openPinnedMessages" /* 11946 */;
-import GuildAutomodMessageActionCreators from "GuildAutomodMessageActionCreators" /* 11947 */;
-import ApplicationInteractionInfoUtils from "ApplicationInteractionInfoUtils" /* 11948 */;
-import showExecutedApplicationCommandPopoutDefault from "showExecutedApplicationCommandPopout" /* 11949 */;
-import GuildHighlightsNotificationsActionCreators from "GuildHighlightsNotificationsActionCreators" /* 11952 */;
-import ApplicationStore from "ApplicationStore" /* 2170 */;
-import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8359 */;
-import SummaryStore from "SummaryStore" /* 11609 */;
+import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1505 */;
+import KeyboardTypes from "KeyboardTypes" /* 1632 */;
+import asyncRequire from "asyncRequire" /* 2125 */;
+import ChannelConstants from "ChannelConstants" /* 5060 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5776 */;
+import PushNotificationConstants from "PushNotificationConstants" /* 5876 */;
+import parseURLDefault from "parseURL" /* 5949 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6026 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6037 */;
+import useMessageAuthor from "useMessageAuthor" /* 6509 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7654 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 7934 */;
+import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8454 */;
+import GameProfileActionCreators from "GameProfileActionCreators" /* 9356 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9361 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9918 */;
+import showChatGDMCustomizeActionSheetDefault from "showChatGDMCustomizeActionSheet" /* 10635 */;
+import isAlertOrActionSheetOpen from "isAlertOrActionSheetOpen" /* 11872 */;
+import MarkupReactLinkUtils from "MarkupReactLinkUtils" /* 11944 */;
+import StreamActionCreators from "StreamActionCreators" /* 11951 */;
+import openPinnedMessagesDefault from "openPinnedMessages" /* 11981 */;
+import GuildAutomodMessageActionCreators from "GuildAutomodMessageActionCreators" /* 11982 */;
+import ApplicationInteractionInfoUtils from "ApplicationInteractionInfoUtils" /* 11983 */;
+import showExecutedApplicationCommandPopoutDefault from "showExecutedApplicationCommandPopout" /* 11984 */;
+import GuildHighlightsNotificationsActionCreators from "GuildHighlightsNotificationsActionCreators" /* 11987 */;
+import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
+import ApplicationStore from "ApplicationStore" /* 2171 */;
+import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8375 */;
+import SummaryStore from "SummaryStore" /* 11636 */;
 import UserRecord from "UserRecord" /* 1408 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import InviteStore from "InviteStore" /* 5809 */;
-import MessageStore from "MessageStore" /* 6117 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import InviteStore from "InviteStore" /* 5823 */;
+import MessageStore from "MessageStore" /* 6131 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
-let closure_12;
+let closure_3;
+
 let closure_14;
+let closure_15;
 let map1;
 function handleMessagesTapURLLink(data, channelId) {
   let isLinkTrustedResult;
@@ -56,23 +59,23 @@ function handleMessagesTapURLLink(data, channelId) {
     let flag2 = false;
     if (null != node) {
       flag2 = false;
-      const obj = MarkupReactLinkUtils;
+      obj = MarkupReactLinkUtils;
       const tmp2 = require;
       if (obj.isLinkTrusted(node)) {
         const payload = parseURLDefault(tmp).payload;
         flag2 = false;
         const tmp4 = importDefault;
-        if (payload.type === map1.INVITE) {
+        if (payload.type === constants2.INVITE) {
           flag2 = false;
           if (null != payload.inviteCode) {
             const invite = InviteStore.getInvite(payload.inviteCode);
             let num = null == invite;
             if (!num) {
-              const tmp2Result = tmp2(5820);
+              const tmp2Result = tmp2(5834);
               num = !tmp2Result.isGuildScheduledEventInviteEmbed(invite);
             }
             if (!num) {
-              tmp4(11910)(invite);
+              tmp4(11945)(invite);
               num = 0;
             }
             flag2 = !num;
@@ -83,7 +86,7 @@ function handleMessagesTapURLLink(data, channelId) {
     if (!flag2) {
       const payload2 = parseURLDefault(data.url).payload;
       let flag3 = false;
-      if (payload2.type === map1.GAME_PROFILE) {
+      if (payload2.type === constants2.GAME_PROFILE) {
         const gameId = payload2.gameId;
         let tmp13;
         if (null != channelId) {
@@ -113,7 +116,7 @@ function handleMessagesTapURLLink(data, channelId) {
       MaskedLinkUtils;
       const tmp19 = require;
       if (isLinkTrustedResult) {
-        const tmp19Result = tmp19(11909);
+        const tmp19Result = tmp19(11944);
         isLinkTrustedResult = tmp19Result.isLinkTrusted(data.node);
       }
       handleClick(obj4);
@@ -122,8 +125,67 @@ function handleMessagesTapURLLink(data, channelId) {
   }
   return flag;
 }
+let obj = function _jumpToMessageOrToast() {
+  obj = _asyncToGenerator(async (channelId, messageId, returnMessageId) => {
+    let c4 = 0;
+    let c5 = 0;
+    return (async (arg0, value, arg2) => {
+      let obj3;
+      if (c5 === 2) {
+        c5 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp2 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          return { value, done: true };
+        } else {
+          return { value: "JSON", done: null };
+        }
+      } else {
+        try {
+          c5 = 2;
+          if (0 === c4) {
+            if (arg0 === 1) {
+              c5 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c5 = 3;
+              return { value, done: true };
+            } else {
+              closure_3 = tmp3;
+              c4 = 1;
+              c5 = 1;
+              const obj5 = { channelId, messageId, flash: true, returnMessageId };
+              const obj6 = { value: obj3.jumpToMessage(obj5), done: false };
+              obj3 = MessageActionCreatorsDefault;
+              return obj6;
+            }
+          } else if (arg0 === 1) {
+            c5 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c5 = 3;
+            return { value, done: true };
+          } else {
+            if (false === value) {
+              obj = closure_131_0(closure_131_2[42]);
+              const result = obj.presentMessageJumpLoadFailed();
+            }
+            c5 = 3;
+            return { value: "JSON", done: null };
+          }
+        } catch (tmp13) {
+          c5 = 3;
+          throw tmp13;
+        }
+      }
+    })();
+  });
+  return obj(...arguments);
+};
 const getSection = ApplicationCommandIndexStore.getSection;
-({ AnalyticsLocations: closure_12, LinkingTypes: map1, Routes: closure_14 } = Constants);
+({ AnalyticsLocations: map1, LinkingTypes: closure_14, Routes: closure_15 } = Constants);
 const AppLauncherRouteName = AppLauncherNativeConstants.AppLauncherRouteName;
 const StaticChannelRoute = ChannelConstants.StaticChannelRoute;
 const NotificationTypes = PushNotificationConstants.NotificationTypes;
@@ -138,13 +200,16 @@ export function handleMessagesTapLink(tapLinkData) {
   let items;
   let message;
   let messageChannel;
-  let obj17;
-  let obj21;
+  let obj15;
+  let obj19;
+  let obj22;
   let obj24;
-  let obj26;
-  let tmp113Result;
-  let tmp1172;
-  let tmp65;
+  let tmp111Result;
+  let tmp1152;
+  let tmp63;
+  function jumpToMessageOrToast() {
+    return obj(...arguments);
+  }
   ({ chatInputRef, message, messageChannel } = tapLinkData);
   const data = tapLinkData.tapLinkData.data;
   if (true === tapLinkData.allowWithinModal) {
@@ -159,7 +224,7 @@ export function handleMessagesTapLink(tapLinkData) {
           case "bindUserMenu":
           {
             const obj3 = { userId: null, channelId: null, messageId: null };
-            ({ userId: obj18.userId, messageChannelId: obj18.channelId, messageId: obj18.messageId } = data);
+            ({ userId: obj16.userId, messageChannelId: obj16.channelId, messageId: obj16.messageId } = data);
             showUserProfileActionSheetDefault(obj3);
             break;
           }
@@ -171,9 +236,9 @@ export function handleMessagesTapLink(tapLinkData) {
                 const openLazy = ActionSheetActionCreatorsDefault.openLazy;
                 const _HermesInternal = HermesInternal;
                 ActionSheetActionCreatorsDefault;
-                const obj8 = { guildId: guild_id };
-                const tmp98 = asyncRequire(9315, dependencyMap.paths);
-                openLazy(tmp98, "GuildProfileActionSheet:" + guild_id, obj8);
+                const obj6 = { guildId: guild_id };
+                const tmp96 = asyncRequire(9331, dependencyMap.paths);
+                openLazy(tmp96, "GuildProfileActionSheet:" + guild_id, obj6);
               }
             }
             break;
@@ -182,10 +247,10 @@ export function handleMessagesTapLink(tapLinkData) {
           {
             const stream = data.stream;
             if (null != stream) {
-              const obj15 = SelectedChannelActionCreatorsDefault;
-              const voiceChannel = obj15.selectVoiceChannel(stream.channelId);
-              const obj16 = StreamActionCreators;
-              const result = obj16.watchStreamAndTransitionToStream(stream);
+              const obj13 = SelectedChannelActionCreatorsDefault;
+              const voiceChannel = obj13.selectVoiceChannel(stream.channelId);
+              const obj14 = StreamActionCreators;
+              const result = obj14.watchStreamAndTransitionToStream(stream);
             }
             break;
           }
@@ -196,8 +261,8 @@ export function handleMessagesTapLink(tapLinkData) {
           }
           case "bindOpenGdmCustomizeActionSheet":
           {
-            const obj9 = { channelId: data.messageChannelId };
-            showChatGDMCustomizeActionSheetDefault(obj9);
+            const obj7 = { channelId: data.messageChannelId };
+            showChatGDMCustomizeActionSheetDefault(obj7);
             break;
           }
           case "bindDismissMessage":
@@ -223,19 +288,19 @@ export function handleMessagesTapLink(tapLinkData) {
               }
               const result1 = removeAutomodMessageNotice(id2);
             } else {
-              const obj13 = MessageActionCreatorsDefault;
-              const result2 = obj13.dismissAutomatedMessage(data.message);
+              const obj11 = MessageActionCreatorsDefault;
+              const result2 = obj11.dismissAutomatedMessage(data.message);
             }
             break;
           }
           case "bindTapUsername":
           {
-            const obj10 = { userId: null, channelId: null, messageId: null, sourceAnalyticsLocations: items };
-            ({ userId: obj12.userId, messageChannelId: obj12.channelId, messageId: obj12.messageId } = data);
+            const obj8 = { userId: null, channelId: null, messageId: null, sourceAnalyticsLocations: items };
+            ({ userId: obj10.userId, messageChannelId: obj10.channelId, messageId: obj10.messageId } = data);
             items = [];
-            const tmp69 = showUserProfileActionSheetDefault;
+            const tmp67 = showUserProfileActionSheetDefault;
             items[0] = AnalyticsLocationDefault.USERNAME;
-            tmp69(obj10);
+            tmp67(obj8);
             break;
           }
           case "bindTapCommandName":
@@ -248,14 +313,14 @@ export function handleMessagesTapLink(tapLinkData) {
               if (null != messageChannel) {
                 const user = UserStore.getUser(data.userId);
                 if (null != user) {
-                  const obj20 = ApplicationInteractionInfoUtils;
-                  if (obj20.isPrimaryEntryPointCommandMessage(message)) {
+                  const obj18 = ApplicationInteractionInfoUtils;
+                  if (obj18.isPrimaryEntryPointCommandMessage(message)) {
                     if (null != message.applicationId) {
                       const channel = ChannelStore.getChannel(data.messageChannelId);
                       if (null != channel) {
-                        const obj11 = { channel, type: "channel" };
-                        const tmp121 = getSection(obj11, message.applicationId);
-                        const descriptor = tmp121.descriptor;
+                        const obj9 = { channel, type: "channel" };
+                        const tmp119 = getSection(obj9, message.applicationId);
+                        const descriptor = tmp119.descriptor;
                         let application;
                         if (descriptor != null) {
                           application = descriptor.application;
@@ -265,20 +330,20 @@ export function handleMessagesTapLink(tapLinkData) {
                             const current4 = chatInputRef.current;
                             if (current4 != null) {
                               const openCustomKeyboard3 = current4.openCustomKeyboard;
-                              const obj14 = { type: KeyboardTypes.KeyboardTypes.APP_LAUNCHER, context: obj17 };
-                              const isGuildInstalled = tmp121.isGuildInstalled;
-                              obj17 = { initialRouteName: AppLauncherRouteName.APPLICATION_VIEW, initiallyExpanded: true, application: tmp121.descriptor.application, installOnDemand: tmp65 };
-                              tmp65 = !isGuildInstalled && !tmp121.isUserInstalled;
-                              openCustomKeyboard3(obj14);
+                              const obj12 = { type: KeyboardTypes.KeyboardTypes.APP_LAUNCHER, context: obj15 };
+                              const isGuildInstalled = tmp119.isGuildInstalled;
+                              obj15 = { initialRouteName: AppLauncherRouteName.APPLICATION_VIEW, initiallyExpanded: true, application: tmp119.descriptor.application, installOnDemand: tmp63 };
+                              tmp63 = !isGuildInstalled && !tmp119.isUserInstalled;
+                              openCustomKeyboard3(obj12);
                             }
                           }
                         } else if (chatInputRef != null) {
                           const current3 = chatInputRef.current;
                           if (current3 != null) {
                             const openCustomKeyboard2 = current3.openCustomKeyboard;
-                            const obj19 = { type: KeyboardTypes.KeyboardTypes.APP_LAUNCHER, context: obj21 };
-                            obj21 = { initialRouteName: AppLauncherRouteName.APPLICATION_VIEW, initiallyExpanded: true, applicationId: message.applicationId, installOnDemand: true };
-                            openCustomKeyboard2(obj19);
+                            const obj17 = { type: KeyboardTypes.KeyboardTypes.APP_LAUNCHER, context: obj19 };
+                            obj19 = { initialRouteName: AppLauncherRouteName.APPLICATION_VIEW, initiallyExpanded: true, applicationId: message.applicationId, installOnDemand: true };
+                            openCustomKeyboard2(obj17);
                           }
                         }
                       }
@@ -289,19 +354,19 @@ export function handleMessagesTapLink(tapLinkData) {
                       author = message.author;
                     }
                     if (null != author) {
-                      const obj22 = { author: tmp113Result.getUserAuthor(message.interaction.user, messageChannel), channelId: data.messageChannelId, chatInputRef, messageId: data.messageId, user, applicationUser: tmp1172, guildId, messageType: data.messageType };
-                      const tmp116 = showExecutedApplicationCommandPopoutDefault;
+                      const obj20 = { author: tmp111Result.getUserAuthor(message.interaction.user, messageChannel), channelId: data.messageChannelId, chatInputRef, messageId: data.messageId, user, applicationUser: tmp1152, guildId, messageType: data.messageType };
+                      const tmp114 = showExecutedApplicationCommandPopoutDefault;
                       let author1;
-                      tmp113Result = useMessageAuthor;
-                      const tmp117 = UserRecord;
+                      tmp111Result = useMessageAuthor;
+                      const tmp115 = UserRecord;
                       if (message != null) {
                         author1 = message.author;
                       }
                       const self = this;
                       const self2 = this;
-                      tmp1172 = new tmp117(author1);
+                      tmp1152 = new tmp115(author1);
                       guildId = messageChannel.getGuildId();
-                      tmp116(obj22);
+                      tmp114(obj20);
                     }
                   }
                 }
@@ -315,17 +380,17 @@ export function handleMessagesTapLink(tapLinkData) {
             if (chatInputRef != null) {
               const current2 = chatInputRef.current;
               if (current2 != null) {
-                let obj25;
+                let obj23;
                 const openCustomKeyboard = current2.openCustomKeyboard;
                 if (null == application1) {
-                  const obj23 = { type: KeyboardTypes.KeyboardTypes.APP_LAUNCHER, context: obj24 };
-                  obj25 = obj23;
-                  obj24 = { initialRouteName: AppLauncherRouteName.APPLICATION_VIEW, applicationId: data.applicationUserId, initiallyExpanded: true };
+                  const obj21 = { type: KeyboardTypes.KeyboardTypes.APP_LAUNCHER, context: obj22 };
+                  obj23 = obj21;
+                  obj22 = { initialRouteName: AppLauncherRouteName.APPLICATION_VIEW, applicationId: data.applicationUserId, initiallyExpanded: true };
                 } else {
-                  obj25 = { type: KeyboardTypes.KeyboardTypes.APP_LAUNCHER, context: obj26 };
-                  obj26 = { initialRouteName: AppLauncherRouteName.APPLICATION_VIEW, application: application1, initiallyExpanded: true };
+                  obj23 = { type: KeyboardTypes.KeyboardTypes.APP_LAUNCHER, context: obj24 };
+                  obj24 = { initialRouteName: AppLauncherRouteName.APPLICATION_VIEW, application: application1, initiallyExpanded: true };
                 }
-                openCustomKeyboard(obj25);
+                openCustomKeyboard(obj23);
               }
             }
             break;
@@ -344,16 +409,13 @@ export function handleMessagesTapLink(tapLinkData) {
           }
           case "bindJumpToMessage":
           {
-            const obj27 = { channelId: null, messageId: null, flash: true, returnMessageId: null };
-            ({ targetChannelId: obj7.channelId, targetMessageId: obj7.messageId, messageId: obj7.returnMessageId } = data);
-            const obj6 = MessageActionCreatorsDefault;
-            obj6.jumpToMessage(obj27);
+            !jumpToMessageOrToast(data.targetChannelId, data.targetMessageId, data.messageId);
             break;
           }
           case "bindOpenRoleSubscriptionOverview":
           {
             const obj4 = router_utils;
-            obj4.transitionTo(gesture.CHANNEL(data.guildId, StaticChannelRoute.ROLE_SUBSCRIPTIONS));
+            obj4.transitionTo(closure_15.CHANNEL(data.guildId, StaticChannelRoute.ROLE_SUBSCRIPTIONS));
             const obj5 = GuildRoleSubscriptionSystemMessageUtils;
             const result3 = obj5.trackRoleSubscriptionPurchaseMessageTierClick(data.guildId, data.channelId, data.messageId, data.roleSubscriptionListingId);
             break;
@@ -371,7 +433,7 @@ export function handleMessagesTapLink(tapLinkData) {
               const notificationType2 = data.notificationType;
               if (NotificationTypes.TRENDING_CONTENT_PUSH === notificationType2) {
                 ({ message: message2, notificationType } = data);
-                const MESSAGE_EMBED = constants.MESSAGE_EMBED;
+                const MESSAGE_EMBED = map1.MESSAGE_EMBED;
                 const openGuildHighlightNotificationForPush = GuildHighlightsNotificationsActionCreators.openGuildHighlightNotificationForPush;
                 const selectedSummaryResult = SummaryStore.selectedSummary(data.message.channel_id);
                 let str2;
@@ -381,21 +443,21 @@ export function handleMessagesTapLink(tapLinkData) {
                 if (str2 == null) {
                   str2 = "unknown";
                 }
-                const obj44 = { summary_id: str2 };
-                const result4 = openGuildHighlightNotificationForPush(guild_id2, message2, notificationType, MESSAGE_EMBED, obj44);
+                const obj25 = { summary_id: str2 };
+                const result4 = openGuildHighlightNotificationForPush(guild_id2, message2, notificationType, MESSAGE_EMBED, obj25);
               } else if (NotificationTypes.TOP_MESSAGE_PUSH === notificationType2) {
                 const obj2 = GuildHighlightsNotificationsActionCreators;
-                const result5 = obj2.openGuildHighlightNotificationForPush(guild_id2, data.message, data.notificationType, constants.MESSAGE_EMBED);
+                const result5 = obj2.openGuildHighlightNotificationForPush(guild_id2, data.message, data.notificationType, map1.MESSAGE_EMBED);
               } else {
-                const obj45 = { location: constants.MESSAGE_EMBED, messageId: data.message.id, notificationType: TOP_MESSAGE_PUSH };
+                const obj41 = { location: map1.MESSAGE_EMBED, messageId: data.message.id, notificationType: TOP_MESSAGE_PUSH };
                 TOP_MESSAGE_PUSH = data.notificationType;
-                const tmp107 = asyncRequire(11975, dependencyMap.paths);
+                const tmp105 = asyncRequire(12010, dependencyMap.paths);
                 const openLazy2 = ActionSheetActionCreatorsDefault.openLazy;
                 ActionSheetActionCreatorsDefault;
                 if (TOP_MESSAGE_PUSH == null) {
-                  TOP_MESSAGE_PUSH = tmp104.TOP_MESSAGE_PUSH;
+                  TOP_MESSAGE_PUSH = tmp102.TOP_MESSAGE_PUSH;
                 }
-                openLazy2(tmp107, "NotificationSurvey", obj45);
+                openLazy2(tmp105, "NotificationSurvey", obj41);
               }
             }
             break;
@@ -420,6 +482,6 @@ export function handleMessagesTapLink(tapLinkData) {
       }
     }
   } else {
-    isAlertOrActionSheetOpen;
+    obj = isAlertOrActionSheetOpen;
   }
 }

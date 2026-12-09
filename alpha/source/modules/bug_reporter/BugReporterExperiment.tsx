@@ -1,10 +1,10 @@
-// Module ID: 10967
-// Function ID: 10968
+// Module ID: 10985
+// Function ID: 10986
 // Name: BugReporterExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1453, 2]
 
-// Module 10967 (BugReporterExperiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 10985 (BugReporterExperiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

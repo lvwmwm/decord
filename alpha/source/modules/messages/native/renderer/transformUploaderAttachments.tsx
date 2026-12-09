@@ -1,14 +1,14 @@
-// Module ID: 14795
-// Function ID: 14796
+// Module ID: 14820
+// Function ID: 14821
 // Name: transformUploaderAttachments
-// Dependencies: [8354, 5803, 8629, 1113, 6517, 2]
+// Dependencies: [8370, 5817, 8644, 1113, 6531, 2]
 // Exports: default
 
-// Module 14795 (transformUploaderAttachments)
-import MediaFormatTesters from "MediaFormatTesters" /* 5803 */;
-import CloudUpload from "CloudUpload" /* 6517 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8354 */;
-import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8629 */;
+// Module 14820 (transformUploaderAttachments)
+import MediaFormatTesters from "MediaFormatTesters" /* 5817 */;
+import CloudUpload from "CloudUpload" /* 6531 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8370 */;
+import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8644 */;
 import size from "module_2" /* 2 */;
 
 const AttachmentType = RowGeneratorConstants.AttachmentType;

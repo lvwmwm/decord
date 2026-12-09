@@ -1,20 +1,20 @@
-// Module ID: 18375
-// Function ID: 18376
+// Module ID: 18399
+// Function ID: 18400
 // Name: GuildMemberDashChannelRow
-// Dependencies: [19, 1071, 5045, 5748, 21, 5189, 575, 18376, 6603, 5225, 1099, 13277, 1113, 6760, 1188, 2]
+// Dependencies: [19, 1071, 5060, 5762, 21, 5204, 575, 18400, 6617, 5239, 1099, 13302, 1113, 6774, 1188, 2]
 // Exports: default
 
-// Module 18375 (GuildMemberDashChannelRow)
+// Module 18399 (GuildMemberDashChannelRow)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1099 */;
-import ChannelConstants from "ChannelConstants" /* 5045 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5225 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5748 */;
-import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 6603 */;
+import ChannelConstants from "ChannelConstants" /* 5060 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5239 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5762 */;
+import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 6617 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -43,7 +43,7 @@ export default function GuildMemberDashChannelRow(arg0) {
   let hasItem;
   let tmp = closure_8();
   const id = guild.id;
-  let obj = id(18376);
+  let obj = id(18400);
   let num = obj.useSubmittedGuildJoinRequestTotal({ guildId: id });
   if (num == null) {
     num = 0;
@@ -65,15 +65,15 @@ export default function GuildMemberDashChannelRow(arg0) {
     const obj = router_utils;
     obj.transitionTo(hasOwnProperty.CHANNEL(id, StaticChannelRoute.MEMBER_SAFETY));
   }, items1);
-  const ChannelModes = tmp2(13277).ChannelModes;
+  const ChannelModes = tmp2(13302).ChannelModes;
   const tmp7 = selected ? ChannelModes.SELECTED : ChannelModes.DEFAULT;
-  hasItem(13277);
+  hasItem(13302);
   const intl = tmp2(1113).intl;
   ({ name: intl2.string(id(1113).t["9Oq93m"]), mode: tmp7 });
-  const BaseChannelName = tmp2(13277).BaseChannelName;
+  const BaseChannelName = tmp2(13302).BaseChannelName;
   intl2 = tmp2(1113).intl;
-  ({ mode: tmp7, IconComponent: id(6760).GroupIcon });
-  const BaseChannelIcon = tmp2(13277).BaseChannelIcon;
+  ({ mode: tmp7, IconComponent: id(6774).GroupIcon });
+  const BaseChannelIcon = tmp2(13302).BaseChannelIcon;
   let tmp8Result = null;
   if (num > 0) {
     const obj9 = { style: null, textStyle: null, value: num };

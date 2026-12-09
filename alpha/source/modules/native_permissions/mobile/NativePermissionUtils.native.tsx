@@ -1,22 +1,22 @@
-// Module ID: 6543
-// Function ID: 6544
+// Module ID: 6557
+// Function ID: 6558
 // Name: mobile/NativePermissionUtils
-// Dependencies: [5, 19, 17, 6530, 21, 1381, 1630, 6544, 6540, 3, 6545, 6547, 2124, 5633, 1113, 2]
+// Dependencies: [5, 19, 17, 6544, 21, 1381, 1631, 6558, 6554, 3, 6559, 6561, 2125, 5647, 1113, 2]
 
-// Module 6543 (mobile/NativePermissionUtils)
+// Module 6557 (mobile/NativePermissionUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
-import useAlertStore from "useAlertStore" /* 5633 */;
-import NativePermissionBaseUtils2 from "NativePermissionBaseUtils" /* 6540 */;
-import react_nativeDefault from "react-native" /* 6545 */;
+import useAlertStore from "useAlertStore" /* 5647 */;
+import NativePermissionBaseUtils2 from "NativePermissionBaseUtils" /* 6554 */;
+import react_nativeDefault from "react-native" /* 6559 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6530 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6544 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
-import MetaQuestUtils_mod from "MetaQuestUtils" /* 1630 */;
-import react_native2_mod from "react-native" /* 6544 */;
+import MetaQuestUtils_mod from "MetaQuestUtils" /* 1631 */;
+import react_native2_mod from "react-native" /* 6558 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

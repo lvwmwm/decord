@@ -1,16 +1,16 @@
-// Module ID: 17146
-// Function ID: 17147
+// Module ID: 17157
+// Function ID: 17158
 // Name: QuestDisclosureModalActionCreators
-// Dependencies: [6062, 9681, 9672, 9773, 17135, 5758, 17147, 2124, 2]
+// Dependencies: [6076, 9697, 9688, 9789, 17146, 5772, 17158, 2125, 2]
 
-// Module 17146 (QuestDisclosureModalActionCreators)
-import asyncRequire from "asyncRequire" /* 2124 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5758 */;
-import AdCreativeType from "AdCreativeType" /* 6062 */;
-import captureAdUserAction2 from "captureAdUserAction" /* 9672 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9681 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9773 */;
-import AdCreativeUtils from "AdCreativeUtils" /* 17135 */;
+// Module 17157 (QuestDisclosureModalActionCreators)
+import asyncRequire from "asyncRequire" /* 2125 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
+import AdCreativeType from "AdCreativeType" /* 6076 */;
+import captureAdUserAction2 from "captureAdUserAction" /* 9688 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9697 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9789 */;
+import AdCreativeUtils from "AdCreativeUtils" /* 17146 */;
 import size from "module_2" /* 2 */;
 
 const QUEST_DISCLOSURE_MODAL = "QUEST_DISCLOSURE_MODAL";
@@ -37,7 +37,7 @@ let obj = {
     const pushLazy = ModalActionCreatorsDefault.pushLazy;
     const type = creative.type;
     ModalActionCreatorsDefault;
-    const tmp7 = asyncRequire(17147, dependencyMap.paths);
+    const tmp7 = asyncRequire(17158, dependencyMap.paths);
     if (AdCreativeType.AdCreativeType.QUEST === type) {
       const obj3 = { adCreativeType: AdCreativeType.AdCreativeType.QUEST, gamePublisher, gameTitle, cosponsorName: name, isVideoQuest: tmpResult.hasWatchVideoTasks(creative.quest) };
       ({ gamePublisher, gameTitle } = creative.quest.config.messages);

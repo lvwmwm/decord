@@ -1,12 +1,12 @@
-// Module ID: 8835
-// Function ID: 8836
+// Module ID: 8851
+// Function ID: 8852
 // Name: isStreaming
-// Dependencies: [2149, 5573, 2]
+// Dependencies: [2150, 5587, 2]
 // Exports: default
 
-// Module 8835 (isStreaming)
-import Constants from "Constants" /* 2149 */;
-import ActivityTypes from "ActivityTypes" /* 5573 */;
+// Module 8851 (isStreaming)
+import Constants from "Constants" /* 2150 */;
+import ActivityTypes from "ActivityTypes" /* 5587 */;
 import size from "module_2" /* 2 */;
 
 function _isStreaming(type) {

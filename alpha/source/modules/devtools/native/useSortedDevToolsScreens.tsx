@@ -1,18 +1,18 @@
-// Module ID: 17843
-// Function ID: 17844
+// Module ID: 17865
+// Function ID: 17866
 // Name: useSortedDevToolsScreens
-// Dependencies: [32, 9674, 17651, 17647, 504, 2]
+// Dependencies: [32, 9690, 17673, 17669, 504, 2]
 // Exports: default, updateSortOrder
 
-// Module 17843 (useSortedDevToolsScreens)
+// Module 17865 (useSortedDevToolsScreens)
 import get_initialized from "get initialized" /* 504 */;
-import DevToolsActionCreators from "DevToolsActionCreators" /* 17647 */;
-import DevToolsScreens from "DevToolsScreens" /* 17651 */;
+import DevToolsActionCreators from "DevToolsActionCreators" /* 17669 */;
+import DevToolsScreens from "DevToolsScreens" /* 17673 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9674 */;
+import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9690 */;
 import size from "module_2" /* 2 */;
 
-const f114480 = (item) => {
+const f114778 = (item) => {
   let obj;
   [, obj] = item;
   const tmp = null == obj.predicate || obj.predicate();
@@ -24,7 +24,7 @@ function getSortedDevToolsScreens() {
     sortedScreenKeys = DevToolsSettingsStore.sortedScreenKeys;
   }
   const entries = Object.entries(DevToolsScreens.DevToolsScreens);
-  const found = entries.filter(f114480);
+  const found = entries.filter(f114778);
   return found.sort((arg0, arg1) => {
     let num2;
     let tmp;
@@ -63,7 +63,7 @@ export default function useSortedDevToolsScreens() {
     sortedScreenKeys = tmp3.sortedScreenKeys;
   }
   const entries = Object.entries(DevToolsScreens.DevToolsScreens);
-  const found = entries.filter(f114480);
+  const found = entries.filter(f114778);
   return found.sort((arg0, arg1) => {
     let num2;
     let tmp;

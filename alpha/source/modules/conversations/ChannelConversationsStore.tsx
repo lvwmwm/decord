@@ -1,180 +1,27 @@
-// Module ID: 8377
-// Function ID: 8378
+// Module ID: 11918
+// Function ID: 11919
 // Name: ChannelConversationsStore
-// Dependencies: [502, 5038, 5131, 5092, 1389, 5756, 1458, 11, 8378, 8379, 1257, 6119, 504, 572, 2]
+// Dependencies: [32, 5053, 5107, 11838, 8393, 11837, 5770, 1457, 11, 1257, 572, 2]
 
-// Module 8377 (ChannelConversationsStore)
-import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import get_initializedDefault from "get initialized" /* 504 */;
+// Module 11918 (ChannelConversationsStore)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LRUCacheDefault from "LRUCache" /* 1458 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6119 */;
-import ConversationMessageCacheUtils from "ConversationMessageCacheUtils" /* 8378 */;
-import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import RelationshipStore from "RelationshipStore" /* 5131 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
-import UserStore from "UserStore" /* 1389 */;
-import ConversationConstants from "ConversationConstants" /* 5756 */;
+import LRUCacheDefault from "LRUCache" /* 1457 */;
+import _slicedToArray from "_slicedToArray" /* 32 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
+import ConversationConsumerStore from "ConversationConsumerStore" /* 11838 */;
+import ConversationStore from "ConversationStore" /* 8393 */;
+import SelectedConversationStore from "SelectedConversationStore" /* 11837 */;
+import ConversationConstants from "ConversationConstants" /* 5770 */;
 import size from "module_2" /* 2 */;
 
-let length, set;
+const require = globalThis.__r;
+let _require, length, set;
 
 let MAX_CHANNELS_WITH_CONVERSATIONS;
 let c10;
 let c9;
 let metroImportAll;
-function upsertReference(id) {
-  const messageMetadataByMessageId = _undefined.messageMetadataByMessageId;
-  const tmp = _undefined;
-  if (!messageMetadataByMessageId.has(id.id)) {
-    const messageMetadataByMessageId2 = tmp.messageMetadataByMessageId;
-    const obj = { conversationId: null, message: id };
-    const result = messageMetadataByMessageId2.set(id.id, obj);
-  }
-}
-function removePendingListFetch(channelId, requestKey) {
-  const value = map.get(channelId);
-  let flag = !(null == value || !value.has(requestKey));
-  null == value || !value.has(requestKey);
-  const obj = map;
-  if (flag) {
-    value.delete(requestKey);
-    flag = true;
-    if (0 === value.size) {
-      obj.delete(channelId);
-      flag = true;
-    }
-  }
-  return flag;
-}
-function processHydratedMessages(channelId, id, messages, fullyHydrated) {
-  let closure_0 = id;
-  const items = [];
-  const peekResult = navigation.peek(channelId);
-  let c1 = peekResult;
-  if (null != peekResult) {
-    const conversationMetadataById = peekResult.conversationMetadataById;
-    const value = conversationMetadataById.get(id);
-    if (null != value) {
-      const obj2 = {
-        meta: value,
-        messages,
-        fullyHydrated,
-        messageReferences: items,
-        upsertMessage(id) {
-              const messageMetadataByMessageId = _undefined.messageMetadataByMessageId;
-              const value = messageMetadataByMessageId.get(id.id);
-              const tmp = _undefined;
-              if (null != value) {
-                value.conversationId = conversationId;
-                value.message = id;
-              } else {
-                const messageMetadataByMessageId2 = tmp.messageMetadataByMessageId;
-                const obj = { conversationId, message: id };
-                const result = messageMetadataByMessageId2.set(id.id, obj);
-              }
-            },
-        upsertReference
-      };
-      const obj = ConversationMessageCacheUtils;
-      const result = obj.applyHydratedMessages(obj2);
-    }
-  }
-}
-function handleReaction(messageId) {
-  messageId = messageId.messageId;
-  const peekResult = navigation.peek(messageId.channelId);
-  let flag = false;
-  if (null != peekResult) {
-    const messageMetadataByMessageId = peekResult.messageMetadataByMessageId;
-    const value = messageMetadataByMessageId.get(messageId);
-    let message1;
-    if (value != null) {
-      message1 = value.message;
-    }
-    flag = false;
-    if (null != message1) {
-      const message = value.message;
-      const obj = ConversationMessageCacheUtils;
-      const applyReactionResult = obj.applyReaction(messageId, message);
-      let flag2 = null != applyReactionResult;
-      if (flag2) {
-        value.message = applyReactionResult;
-        let tmp8 = null;
-        const replaceHydratedMessage = tmp4(8378).replaceHydratedMessage;
-        ConversationMessageCacheUtils;
-        if (null != value.conversationId) {
-          const conversationMetadataById = peekResult.conversationMetadataById;
-          let value2 = conversationMetadataById.get(value.conversationId);
-          if (value2 == null) {
-            value2 = null;
-          }
-          tmp8 = value2;
-        }
-        const result = replaceHydratedMessage(tmp8, messageId, applyReactionResult);
-        flag2 = true;
-      }
-      flag = flag2;
-    }
-  }
-  return flag;
-}
-function handleRelationshipUpdate() {
-  let c0 = false;
-  let item = navigation.forEach((messageMetadataByMessageId) => {
-    const prop = messageMetadataByMessageId.messageMetadataByMessageId;
-    const item = prop.forEach((message, index) => {
-      if (null != message.message) {
-        const obj = ConversationMessageCacheUtils;
-        const result = obj.applyRelationshipFlags(message.message);
-        if (null != result) {
-          c0 = true;
-          message.message = result;
-          let tmp2 = null;
-          const replaceHydratedMessage = tmp6(8378).replaceHydratedMessage;
-          ConversationMessageCacheUtils;
-          if (null != message.conversationId) {
-            const conversationMetadataById = messageMetadataByMessageId.conversationMetadataById;
-            let value = conversationMetadataById.get(message.conversationId);
-            if (value == null) {
-              value = null;
-            }
-            tmp2 = value;
-          }
-          const result1 = replaceHydratedMessage(tmp2, index, result);
-        }
-      }
-    });
-  });
-  return c0;
-}
-function removeMessage(arg0, id) {
-  const peekResult = navigation.peek(arg0);
-  if (null == peekResult) {
-    return false;
-  } else {
-    const messageMetadataByMessageId2 = peekResult.messageMetadataByMessageId;
-    const value = messageMetadataByMessageId2.get(id);
-    let tmp4 = null;
-    if (null != value) {
-      let tmp2 = null;
-      if (null != value.conversationId) {
-        const conversationMetadataById = peekResult.conversationMetadataById;
-        let value2 = conversationMetadataById.get(value.conversationId);
-        if (value2 == null) {
-          value2 = null;
-        }
-        tmp2 = value2;
-      }
-      tmp4 = tmp2;
-    }
-    const obj = ConversationMessageCacheUtils;
-    const result = obj.removeHydratedMessage(tmp4, id);
-    const messageMetadataByMessageId = peekResult.messageMetadataByMessageId;
-    return messageMetadataByMessageId.delete(id);
-  }
-}
 function evictChannel(arg0) {
   let hasItem = navigation.has(arg0);
   navigation.del(arg0);
@@ -190,78 +37,39 @@ let obj = {
     return map.delete(arg0);
   }
 };
-let tmp3 = new LRUCacheDefault(obj);
-const unpackModuleId = tmp3;
+let tmp4 = new LRUCacheDefault(obj);
+const unpackModuleId = tmp4;
 let map = new Map();
-let map1 = new Map();
-const Store = get_initializedDefault.Store;
-class ChannelConversationsStore extends Store {
+class ChannelConversationsStore extends ConversationConsumerStore {
   initialize() {
-    this.waitFor(AuthenticationStore, ChannelStore, RelationshipStore, SelectedChannelStore, UserStore);
+    this.waitFor(ChannelStore, SelectedChannelStore, ConversationStore, SelectedConversationStore);
   }
   hasChannelData(id) {
     return navigation.has(id);
   }
-  getChannelConversations(channelId) {
+  getConversationIds(channelId) {
     const peekResult = navigation.peek(channelId);
-    let conversations = null;
-    if (null != peekResult) {
-      conversations = peekResult.conversations;
-    }
-    return conversations;
-  }
-  getConversationForMessage(arg0, arg1) {
-    const peekResult = navigation.peek(arg0);
-    let conversationId;
+    let conversationIds;
     if (peekResult != null) {
-      const messageMetadataByMessageId = peekResult.messageMetadataByMessageId;
-      const value = messageMetadataByMessageId.get(arg1);
-      if (value != null) {
-        conversationId = value.conversationId;
-      }
+      conversationIds = peekResult.conversationIds;
     }
-    if (conversationId == null) {
-      conversationId = null;
+    if (conversationIds == null) {
+      conversationIds = null;
     }
-    return conversationId;
+    return conversationIds;
   }
-  getMessageMetadata(arg0, arg1) {
+  getRetainedConversationIds() {
+    const values = navigation.values();
+    return values.flatMap((conversationIds) => conversationIds.conversationIds);
+  }
+  hasConversation(arg0, arg1) {
     const peekResult = navigation.peek(arg0);
-    let value;
+    let hasItem;
     if (peekResult != null) {
-      const messageMetadataByMessageId = peekResult.messageMetadataByMessageId;
-      value = messageMetadataByMessageId.get(arg1);
+      const conversationIds = peekResult.conversationIds;
+      hasItem = conversationIds.includes(arg1);
     }
-    if (value == null) {
-      value = null;
-    }
-    return value;
-  }
-  getMessage(arg0, arg1) {
-    const messageMetadata = this.getMessageMetadata(arg0, arg1);
-    let message;
-    if (messageMetadata != null) {
-      message = messageMetadata.message;
-    }
-    if (message == null) {
-      message = null;
-    }
-    return message;
-  }
-  getConversation(arg0, arg1) {
-    const peekResult = navigation.peek(arg0);
-    let conversation;
-    if (peekResult != null) {
-      const conversationMetadataById = peekResult.conversationMetadataById;
-      const value = conversationMetadataById.get(arg1);
-      if (value != null) {
-        conversation = value.conversation;
-      }
-    }
-    if (conversation == null) {
-      conversation = null;
-    }
-    return conversation;
+    return true === hasItem;
   }
   getEdgeMarker(channelId, after) {
     const peekResult = navigation.peek(channelId);
@@ -274,82 +82,32 @@ class ChannelConversationsStore extends Store {
   isPendingFetch(channelId) {
     return map.has(channelId);
   }
-  isListFetchPending(c0, arg1) {
+  isListFetchPending(c0, arg1, c9) {
     const value = map.get(c0);
-    let flag;
+    let value2;
     if (value != null) {
-      flag = value.has(arg1);
+      const requests = value.requests;
+      value2 = requests.get(arg1);
     }
-    if (flag == null) {
-      flag = false;
+    let tmp4 = null != value2;
+    if (tmp4) {
+      tmp4 = null == c9 || value2 === c9;
     }
-    return flag;
+    return tmp4;
   }
   getConversationColor(arg0, arg1) {
-    let closure_0 = arg1;
     const peekResult = navigation.peek(arg0);
     if (null == peekResult) {
       return null;
     } else {
-      const conversations = peekResult.conversations;
-      const findIndexResult = conversations.findIndex((id) => id.id === closure_0);
-      let tmp3 = null;
-      if (-1 !== findIndexResult) {
-        tmp3 = metroImportAll[findIndexResult % metroImportAll.length];
+      const conversationIds = peekResult.conversationIds;
+      const index = conversationIds.indexOf(arg1);
+      let tmp4 = null;
+      if (-1 !== index) {
+        tmp4 = metroImportAll[index % metroImportAll.length];
       }
-      return tmp3;
+      return tmp4;
     }
-  }
-  isFullyHydrated(arg0, arg1) {
-    const peekResult = navigation.peek(arg0);
-    let fullyHydrated;
-    if (peekResult != null) {
-      const conversationMetadataById = peekResult.conversationMetadataById;
-      const value = conversationMetadataById.get(arg1);
-      if (value != null) {
-        fullyHydrated = value.fullyHydrated;
-      }
-    }
-    return true === fullyHydrated;
-  }
-  getHydratedMessages(arg0, arg1) {
-    const peekResult = navigation.peek(arg0);
-    let hydratedMessages;
-    if (peekResult != null) {
-      const conversationMetadataById = peekResult.conversationMetadataById;
-      const value = conversationMetadataById.get(arg1);
-      if (value != null) {
-        hydratedMessages = value.hydratedMessages;
-      }
-    }
-    if (hydratedMessages == null) {
-      hydratedMessages = null;
-    }
-    return hydratedMessages;
-  }
-  getHydratedMessageById(arg0, arg1) {
-    const peekResult = navigation.peek(arg0);
-    let message;
-    if (peekResult != null) {
-      const messageMetadataByMessageId = peekResult.messageMetadataByMessageId;
-      const value = messageMetadataByMessageId.get(arg1);
-      if (value != null) {
-        message = value.message;
-      }
-    }
-    if (message == null) {
-      message = null;
-    }
-    return message;
-  }
-  isConversationFetchPending(arg0, arg1) {
-    const value = map1.get(arg0);
-    let tmp = null != value && 0 !== value.size;
-    if (tmp) {
-      const hasItem = true !== arg1 || value.has("full");
-      tmp = hasItem;
-    }
-    return tmp;
   }
   getConversationFeedbackRating(arg0, arg1) {
     const peekResult = navigation.peek(arg0);
@@ -367,136 +125,41 @@ class ChannelConversationsStore extends Store {
 const prototype = ChannelConversationsStore.prototype;
 ChannelConversationsStore.displayName = "ChannelConversationsStore";
 let obj2 = {
-  CONVERSATION_MESSAGES_FETCH_START: function handleConversationMessagesFetchStart(conversationId) {
-    conversationId = conversationId.conversationId;
-    if ("channel" !== conversationId.cacheType) {
-      return false;
-    } else {
-      let str = "preview";
-      if (tmp) {
-        str = "full";
-      }
-      const value = map1.get(conversationId);
-      const tmp2 = map1;
-      if (null != value) {
-        value.add(str);
-      } else {
-        const _Set = Set;
-        const items = [str];
-        const self = this;
-        const self2 = this;
-        set = tmp2.set;
-        const set1 = new Set(items);
-        const result = set(conversationId, set1);
-      }
-    }
-  },
-  CONVERSATION_MESSAGES_FETCH_SUCCESS: function handleConversationMessagesFetchSuccess(cacheType) {
-    let conversationId;
-    let fullyHydrated;
-    let messageReferences;
-    let tmp;
-    ({ conversationId, messageReferences, fullyHydrated } = cacheType);
-    if ("channel" !== cacheType.cacheType) {
-      return false;
-    } else {
-      let str = "preview";
-      if (fullyHydrated) {
-        str = "full";
-      }
-      let obj = map1;
-      let value = map1.get(conversationId);
-      if (null != value) {
-        value.delete(str);
-        if (0 === value.size) {
-          obj.delete(conversationId);
-        }
-      }
-      if (messageReferences === undefined) {
-        messageReferences = [];
-      }
-      const peekResult = navigation.peek(tmp);
-      let c1 = peekResult;
-      if (null != peekResult) {
-        const conversationMetadataById = peekResult.conversationMetadataById;
-        const value2 = conversationMetadataById.get(conversationId);
-        if (null != value2) {
-          const obj2 = {
-            meta: value2,
-            messages: tmp2,
-            fullyHydrated,
-            messageReferences,
-            upsertMessage(id) {
-                    const messageMetadataByMessageId = _undefined.messageMetadataByMessageId;
-                    const value = messageMetadataByMessageId.get(id.id);
-                    const tmp = _undefined;
-                    if (null != value) {
-                      value.conversationId = conversationId;
-                      value.message = id;
-                    } else {
-                      const messageMetadataByMessageId2 = tmp.messageMetadataByMessageId;
-                      const obj = { conversationId, message: id };
-                      const result = messageMetadataByMessageId2.set(id.id, obj);
-                    }
-                  },
-            upsertReference
-          };
-          const obj3 = ConversationMessageCacheUtils;
-          let result = obj3.applyHydratedMessages(obj2);
-        }
-      }
-    }
-  },
-  CONVERSATION_MESSAGES_FETCH_FAILURE: function handleConversationMessagesFetchFailure(conversationId) {
-    conversationId = conversationId.conversationId;
-    if ("channel" !== conversationId.cacheType) {
-      return false;
-    } else {
-      let str = "preview";
-      if (tmp) {
-        str = "full";
-      }
-      const value = map1.get(conversationId);
-      const obj = map1;
-      if (null != value) {
-        value.delete(str);
-        if (0 === value.size) {
-          obj.delete(conversationId);
-        }
-      }
-    }
-  },
   CHANNEL_CONVERSATIONS_FETCH_START: function handleFetchStart(isJump) {
     let channelId;
+    let guildId;
+    let requestId;
     let requestKey;
-    ({ channelId, requestKey } = isJump);
+    ({ channelId, guildId, requestKey, requestId } = isJump);
     if (isJump.isJump) {
       map.delete(channelId);
     }
     let value = map.get(channelId);
     const obj = map;
     if (null == value) {
-      const _Set = Set;
+      const obj2 = { guildId, requests: map };
+      const _Map = Map;
       const self = this;
       const self2 = this;
-      set = new Set();
-      const result = obj.set(channelId, set);
-      value = set;
+      map = new Map();
+      const result = obj.set(channelId, obj2);
+      value = obj2;
     }
-    value.add(requestKey);
+    const requests = value.requests;
+    const result1 = requests.set(requestKey, requestId);
   },
-  CHANNEL_CONVERSATIONS_FETCH_SUCCESS: function handleFetchSuccess(requestKey) {
+  CHANNEL_CONVERSATIONS_FETCH_SUCCESS: function handleFetchSuccess(requestId) {
     let anchor;
     let channelId;
+    let closure_0;
     let direction;
-    let fullyHydrated;
     let isJump;
-    let max;
+    let prop;
     let rawConversations;
-    let selectedConversationId;
-    function mergeConversations(conversations, found) {
+    let requestKey;
+    function mergeConversations(found2, found) {
       map = new Map();
-      const iter = conversations[Symbol.iterator]();
+      const iter = found2[Symbol.iterator]();
       const nextResult = iter.next();
       while (iter !== undefined) {
         let result = map.set(nextResult.id, nextResult);
@@ -510,33 +173,144 @@ let obj2 = {
       }
       const arr = Array.from(map.values());
       const sorted = arr.sort((startMessageId, startMessageId2) => {
-        const obj = closure_1_1(closure_1_2[7]);
+        const obj = set(closure_1_2[8]);
         return obj.compare(startMessageId.startMessageId, startMessageId2.startMessageId);
       });
       return arr;
     }
-    function clampAnchorWindowStart(arr5, anchor) {
-      let closure_0 = anchor;
-      if (null == anchor) {
-        return 0;
-      } else {
-        length = arr5.findIndex((startMessageId) => {
-          const obj = SnowflakeUtilsDefault;
-          return obj.compare(startMessageId.startMessageId, anchor) >= 0;
-        });
-        if (-1 === length) {
-          length = arr5.length;
-        }
-        const _Math = Math;
-        const _Math2 = Math;
-        const _Math3 = Math;
-        return Math.max(0, Math.min(length - Math.floor(closure_10 / 2), arr5.length - closure_10));
+    ({ channelId, rawConversations, direction, anchor, isJump, requestKey } = requestId);
+    _require = undefined;
+    set = undefined;
+    let obj = map;
+    requestId = requestId.requestId;
+    const value = map.get(channelId);
+    let value2;
+    if (value != null) {
+      const requests = value.requests;
+      value2 = requests.get(requestKey);
+    }
+    let flag = value2 === requestId;
+    if (flag) {
+      const requests2 = value.requests;
+      requests2.delete(requestKey);
+      flag = true;
+      if (0 === value.requests.size) {
+        obj.delete(channelId);
+        flag = true;
       }
     }
-    function buildChannelData(channelId, substr, peekResult) {
-      let prop;
-      let reachedNewest;
-      let reachedOldest;
+    if (flag) {
+      const mapped = rawConversations.map((id) => ConversationStore.getConversation(id.id));
+      const found = mapped.filter(require("GlobalUtils").isNotNullish);
+      const peekResult = navigation.peek(channelId);
+      const peekResult1 = navigation.peek(channelId);
+      let conversationIds;
+      const obj3 = navigation;
+      const tmp5 = _require;
+      if (peekResult1 != null) {
+        conversationIds = peekResult1.conversationIds;
+      }
+      if (conversationIds == null) {
+        conversationIds = [];
+      }
+      const mapped1 = conversationIds.map((item) => ConversationStore.getConversation(item));
+      const found1 = mapped1.filter(tmp5(1257).isNotNullish);
+      _require = SelectedConversationStore.getSelectedConversationId(channelId);
+      let found2 = found1;
+      if (isJump) {
+        found2 = found1.filter((id) => id.id === closure_0);
+      }
+      let timestamp = null;
+      if (!isJump) {
+        let reachedOldest;
+        if (peekResult != null) {
+          reachedOldest = peekResult.reachedOldest;
+        }
+        if (reachedOldest == null) {
+          reachedOldest = null;
+        }
+        timestamp = reachedOldest;
+      }
+      let tmp12 = null;
+      if (!isJump) {
+        let reachedNewest;
+        if (peekResult != null) {
+          reachedNewest = peekResult.reachedNewest;
+        }
+        if (reachedNewest == null) {
+          reachedNewest = null;
+        }
+        tmp12 = reachedNewest;
+      }
+      const _Set = Set;
+      const self = this;
+      const self2 = this;
+      set = new Set(found2.map((id) => id.id));
+      let timestamp2 = tmp12;
+      let tmp19 = timestamp;
+      const tmp17 = found.some((id) => !set.has(id.id)) || null == anchor;
+      if (!tmp17) {
+        let timestamp1;
+        if ("before" === direction) {
+          const _Date2 = Date;
+          timestamp = Date.now();
+          timestamp1 = tmp12;
+        } else {
+          timestamp1 = tmp12;
+          if ("after" === direction) {
+            const _Date = Date;
+            timestamp1 = Date.now();
+          }
+        }
+        timestamp2 = timestamp1;
+        tmp19 = timestamp;
+      }
+      const tmp22 = "before" === direction && null == anchor;
+      if (tmp22) {
+        const _Date3 = Date;
+        timestamp2 = Date.now();
+      }
+      const arr6 = mergeConversations(found2, found);
+      let tmp24 = timestamp2;
+      let tmp25 = tmp19;
+      let substr = arr6;
+      if (arr6.length > closure_10) {
+        if ("after" === direction) {
+          substr = arr6.slice(arr6.length - tmp23);
+          tmp24 = timestamp2;
+          tmp25 = null;
+        } else if ("before" === direction) {
+          substr = arr6.slice(0, tmp23);
+          tmp24 = null;
+          tmp25 = tmp19;
+        } else {
+          let num3 = 0;
+          if (null != anchor) {
+            length = arr6.findIndex((startMessageId) => {
+              const obj = set(dependencyMap[8]);
+              return obj.compare(startMessageId.startMessageId, anchor) >= 0;
+            });
+            if (-1 === length) {
+              length = arr6.length;
+            }
+            const _Math = Math;
+            const _Math2 = Math;
+            const _Math3 = Math;
+            num3 = Math.max(0, Math.min(length - Math.floor(tmp23 / 2), arr6.length - tmp23));
+          }
+          let tmp26 = tmp19;
+          if (num3 > 0) {
+            tmp26 = null;
+          }
+          let tmp27 = timestamp2;
+          if (num3 + closure_10 < arr6.length) {
+            tmp27 = null;
+          }
+          substr = arr6.slice(num3, num3 + tmp23);
+          tmp24 = tmp27;
+          tmp25 = tmp26;
+        }
+      }
       let guildId;
       if (peekResult != null) {
         guildId = peekResult.guildId;
@@ -550,7 +324,7 @@ let obj2 = {
         guildId = guildId1;
       }
       if (guildId == null) {
-        channel = channel.getChannel(channelId);
+        const channel = ChannelStore.getChannel(channelId);
         let guild_id;
         if (channel != null) {
           guild_id = channel.guild_id;
@@ -560,272 +334,46 @@ let obj2 = {
       if (guildId == null) {
         guildId = null;
       }
-      map = new Map();
-      map1 = new Map();
-      const iter = substr[Symbol.iterator]();
-      const nextResult = iter.next();
-      while (iter !== undefined) {
-        let tmp9 = nextResult;
-        let value;
-        if (peekResult != null) {
-          let conversationMetadataById = peekResult.conversationMetadataById;
-          value = conversationMetadataById.get(tmp9.id);
-        }
-        let tmp12 = value;
-        let hydratedMessages;
-        if (value != null) {
-          hydratedMessages = value.hydratedMessages;
-        }
-        if (hydratedMessages == null) {
-          hydratedMessages = null;
-        }
-        let tmp15 = null != hydratedMessages;
-        let tmp14 = hydratedMessages;
-        if (tmp15) {
-          let fullyHydrated;
-          if (tmp12 != null) {
-            fullyHydrated = tmp12.fullyHydrated;
-          }
-          tmp15 = fullyHydrated;
-        }
-        let obj = { conversation: tmp9, hydratedMessages: tmp14, fullyHydrated: tmp15 };
-        let result = map.set(tmp9.id, obj);
-        let messageIds = tmp9.messageIds;
-        for (const item10064 of messageIds) {
-          let tmp23 = item10064;
-          let value3;
-          if (peekResult != null) {
-            let messageMetadataByMessageId = peekResult.messageMetadataByMessageId;
-            value3 = messageMetadataByMessageId.get(tmp23);
-          }
-          let tmp26 = value3;
-          let obj2 = { conversationId: tmp9.id, message: message1 };
-          let message1;
-          set = map1.set;
-          if (value3 != null) {
-            message1 = value3.message;
-          }
-          if (message1 == null) {
-            message1 = null;
-          }
-          let result1 = set(tmp23, obj2);
-          let message_id;
-          if (tmp26 != null) {
-            let message = tmp26.message;
-            if (message != null) {
-              let messageReference = message.messageReference;
-              if (messageReference != null) {
-                message_id = messageReference.message_id;
-              }
-            }
-          }
-          let tmp33 = message_id;
-          if (null != message_id) {
-            let value4;
-            if (peekResult != null) {
-              let messageMetadataByMessageId2 = peekResult.messageMetadataByMessageId;
-              value4 = messageMetadataByMessageId2.get(tmp33);
-            }
-            let message2;
-            let tmp36 = value4;
-            if (value4 != null) {
-              message2 = value4.message;
-            }
-            let hasItem = null == message2;
-            if (!hasItem) {
-              hasItem = map1.has(tmp33);
-            }
-            if (!hasItem) {
-              let result2 = map1.set(tmp33, tmp36);
-            }
-          }
-          continue;
-        }
-        continue;
-      }
-      const obj3 = { guildId, conversations: substr, conversationMetadataById: map, messageMetadataByMessageId: map1, recentFeedbackRatingsByConversationId: prop, reachedOldest, reachedNewest };
+      const obj2 = { guildId, conversationIds: substr.map((id) => id.id), recentFeedbackRatingsByConversationId: prop, reachedOldest: tmp25, reachedNewest: tmp24 };
       prop = undefined;
       if (peekResult != null) {
         prop = peekResult.recentFeedbackRatingsByConversationId;
       }
       if (prop == null) {
-        const self = this;
-        const self2 = this;
+        const self3 = this;
+        const self4 = this;
         const obj4 = { max };
-        prop = new LRUCacheDefault(obj4);
+        prop = new set(1457)(obj4);
       }
-      reachedOldest = undefined;
-      if (peekResult != null) {
-        reachedOldest = peekResult.reachedOldest;
-      }
-      if (reachedOldest == null) {
-        reachedOldest = null;
-      }
-      reachedNewest = undefined;
-      if (peekResult != null) {
-        reachedNewest = peekResult.reachedNewest;
-      }
-      if (reachedNewest == null) {
-        reachedNewest = null;
-      }
-      return obj3;
-    }
-    ({ channelId, rawConversations, direction, anchor, isJump, fullyHydrated, selectedConversationId } = requestKey);
-    set = undefined;
-    if (removePendingListFetch(channelId, requestKey.requestKey)) {
-      let conversations;
-      const mapped = rawConversations.map(set(8379).mapConversation);
-      const found = mapped.filter(set(1257).isNotNullish);
-      let obj2 = navigation;
-      const peekResult = navigation.peek(channelId);
-      if (isJump) {
-        let items1;
-        let tmp5 = null;
-        if (null != selectedConversationId) {
-          let conversation;
-          if (peekResult != null) {
-            let conversationMetadataById = peekResult.conversationMetadataById;
-            let value = conversationMetadataById.get(selectedConversationId);
-            if (value != null) {
-              conversation = value.conversation;
-            }
-          }
-          tmp5 = conversation;
-        }
-        if (null != tmp5) {
-          const items = [tmp5];
-          items1 = items;
-        } else {
-          items1 = [];
-        }
-        conversations = items1;
-      } else {
-        conversations = undefined;
-        if (peekResult != null) {
-          conversations = peekResult.conversations;
-        }
-        if (conversations == null) {
-          conversations = [];
-        }
-      }
-      let timestamp = null;
-      if (!isJump) {
-        let reachedOldest;
-        if (peekResult != null) {
-          reachedOldest = peekResult.reachedOldest;
-        }
-        if (reachedOldest == null) {
-          reachedOldest = null;
-        }
-        timestamp = reachedOldest;
-      }
-      let tmp10 = null;
-      if (!isJump) {
-        let reachedNewest;
-        if (peekResult != null) {
-          reachedNewest = peekResult.reachedNewest;
-        }
-        if (reachedNewest == null) {
-          reachedNewest = null;
-        }
-        tmp10 = reachedNewest;
-      }
-      let tmp12 = globalThis;
-      const _Set = Set;
-      let self = this;
-      let self2 = this;
-      set = new Set(conversations.map((id) => id.id));
-      let tmp14 = set;
-      let tmp15 = found.some((id) => !set.has(id.id)) || null == anchor;
-      let timestamp2 = tmp10;
-      let tmp17 = timestamp;
-      if (!tmp15) {
-        let timestamp1;
-        if ("before" === direction) {
-          const _Date2 = Date;
-          timestamp = Date.now();
-          timestamp1 = tmp10;
-        } else {
-          timestamp1 = tmp10;
-          if ("after" === direction) {
-            const _Date = Date;
-            timestamp1 = Date.now();
-          }
-        }
-        timestamp2 = timestamp1;
-        tmp17 = timestamp;
-      }
-      let tmp19 = "before" === direction;
-      const tmp20 = tmp19 && null == anchor;
-      if (tmp20) {
-        const _Date3 = Date;
-        timestamp2 = Date.now();
-      }
-      const arr5 = mergeConversations(conversations, found);
-      let tmp21 = closure_10;
-      let tmp22 = timestamp2;
-      let tmp23 = tmp17;
-      let substr = arr5;
-      if (arr5.length > closure_10) {
-        if ("after" === direction) {
-          substr = arr5.slice(arr5.length - tmp21);
-          tmp22 = timestamp2;
-          tmp23 = null;
-        } else if (tmp19) {
-          substr = arr5.slice(0, tmp21);
-          tmp22 = null;
-          tmp23 = tmp17;
-        } else {
-          let tmp25 = clampAnchorWindowStart(arr5, anchor);
-          let tmp26 = tmp17;
-          if (tmp25 > 0) {
-            tmp26 = null;
-          }
-          let tmp27 = timestamp2;
-          if (tmp25 + tmp21 < arr5.length) {
-            tmp27 = null;
-          }
-          substr = arr5.slice(tmp25, tmp25 + tmp21);
-          tmp22 = tmp27;
-          tmp23 = tmp26;
-        }
-      }
-      let tmp28 = buildChannelData(channelId, substr, peekResult);
-      tmp28.reachedOldest = tmp23;
-      tmp28.reachedNewest = tmp22;
       if (null != peekResult) {
         const _Object = Object;
-        const merged = Object.assign(peekResult, tmp28);
+        const merged = Object.assign(peekResult, obj2);
       } else {
-        let result = obj2.set(channelId, tmp28);
-      }
-      let tmp31 = rawConversations;
-      for (const item10105 of rawConversations) {
-        let tmp33 = item10105;
-        if (null != item10105.messages) {
-          let tmp35 = item10105;
-          let tmp36 = channelId;
-          let tmp38 = processHydratedMessages(channelId, tmp33.id, tmp33.messages, fullyHydrated);
-        }
-        continue;
+        let result = obj3.set(channelId, obj2);
       }
       return true;
     } else {
       return false;
     }
   },
-  CHANNEL_CONVERSATIONS_FETCH_FAILURE: function handleFetchFailure(arg0) {
+  CHANNEL_CONVERSATIONS_FETCH_FAILURE: function handleFetchFailure(requestId) {
     let channelId;
     let requestKey;
-    ({ channelId, requestKey } = arg0);
+    ({ channelId, requestKey } = requestId);
+    requestId = requestId.requestId;
     const value = map.get(channelId);
-    let flag = !(null == value || !value.has(requestKey));
-    null == value || !value.has(requestKey);
+    let value2;
     const obj = map;
+    if (value != null) {
+      const requests = value.requests;
+      value2 = requests.get(requestKey);
+    }
+    let flag = value2 === requestId;
     if (flag) {
-      value.delete(requestKey);
+      const requests2 = value.requests;
+      requests2.delete(requestKey);
       flag = true;
-      if (0 === value.size) {
+      if (0 === value.requests.size) {
         obj.delete(channelId);
         flag = true;
       }
@@ -876,6 +424,19 @@ let obj2 = {
       }
       continue;
     }
+    const tmp11 = map[Symbol.iterator]();
+    while (tmp11 !== undefined) {
+      let tmp14 = _slicedToArray(tmp12, 2);
+      let first = tmp14[0];
+      let tmp16 = tmp14[1].guildId === guild.id;
+      if (tmp16) {
+        tmp16 = evictChannel(first);
+      }
+      if (tmp16) {
+        flag2 = true;
+      }
+      continue;
+    }
     return flag2;
   },
   LOAD_MESSAGES_SUCCESS: function handleLoadMessagesSuccess(channelId) {
@@ -907,212 +468,9 @@ let obj2 = {
     }
     return flag;
   },
-  MESSAGE_UPDATE: function handleMessageUpdate(message) {
-    let channel_id;
-    let id;
-    message = message.message;
-    ({ channel_id, id } = message);
-    let tmp = null != channel_id && null != id;
-    if (tmp) {
-      const peekResult = navigation.peek(channel_id);
-      let flag = false;
-      if (null != peekResult) {
-        const messageMetadataByMessageId = peekResult.messageMetadataByMessageId;
-        const value = messageMetadataByMessageId.get(id);
-        let message1;
-        if (value != null) {
-          message1 = value.message;
-        }
-        flag = false;
-        if (null != message1) {
-          const message2 = value.message;
-          const obj = MessageRecordUtils;
-          const updateMessageRecordResult = obj.updateMessageRecord(message2, message);
-          let flag2 = null != updateMessageRecordResult;
-          if (flag2) {
-            value.message = updateMessageRecordResult;
-            let tmp10 = null;
-            const replaceHydratedMessage = tmp6(8378).replaceHydratedMessage;
-            ConversationMessageCacheUtils;
-            if (null != value.conversationId) {
-              const conversationMetadataById = peekResult.conversationMetadataById;
-              let value2 = conversationMetadataById.get(value.conversationId);
-              if (value2 == null) {
-                value2 = null;
-              }
-              tmp10 = value2;
-            }
-            const result = replaceHydratedMessage(tmp10, id, updateMessageRecordResult);
-            flag2 = true;
-          }
-          flag = flag2;
-        }
-      }
-      tmp = flag;
-    }
-    return tmp;
-  },
-  MESSAGE_REACTION_ADD: handleReaction,
-  MESSAGE_REACTION_REMOVE: handleReaction,
-  MESSAGE_REACTION_ADD_MANY: function handleReactionBatch(messageId) {
-    messageId = messageId.messageId;
-    const reactions = messageId.reactions;
-    const peekResult = navigation.peek(messageId.channelId);
-    let flag = false;
-    if (null != peekResult) {
-      const messageMetadataByMessageId = peekResult.messageMetadataByMessageId;
-      const value = messageMetadataByMessageId.get(messageId);
-      let message1;
-      if (value != null) {
-        message1 = value.message;
-      }
-      flag = false;
-      if (null != message1) {
-        const message = value.message;
-        const addReactionBatchResult = message.addReactionBatch(reactions, AuthenticationStore.getId());
-        let flag2 = null != addReactionBatchResult;
-        if (flag2) {
-          value.message = addReactionBatchResult;
-          let tmp9 = null;
-          const replaceHydratedMessage = ConversationMessageCacheUtils.replaceHydratedMessage;
-          ConversationMessageCacheUtils;
-          if (null != value.conversationId) {
-            const conversationMetadataById = peekResult.conversationMetadataById;
-            let value2 = conversationMetadataById.get(value.conversationId);
-            if (value2 == null) {
-              value2 = null;
-            }
-            tmp9 = value2;
-          }
-          const result = replaceHydratedMessage(tmp9, messageId, addReactionBatchResult);
-          flag2 = true;
-        }
-        flag = flag2;
-      }
-    }
-    return flag;
-  },
-  MESSAGE_REACTION_REMOVE_ALL: function handleRemoveAllReactions(messageId) {
-    messageId = messageId.messageId;
-    const peekResult = navigation.peek(messageId.channelId);
-    let flag = false;
-    if (null != peekResult) {
-      const messageMetadataByMessageId = peekResult.messageMetadataByMessageId;
-      const value = messageMetadataByMessageId.get(messageId);
-      let message1;
-      if (value != null) {
-        message1 = value.message;
-      }
-      flag = false;
-      if (null != message1) {
-        const message = value.message;
-        const result = message.set("reactions", []);
-        let flag2 = null != result;
-        if (flag2) {
-          value.message = result;
-          let tmp8 = null;
-          const replaceHydratedMessage = ConversationMessageCacheUtils.replaceHydratedMessage;
-          ConversationMessageCacheUtils;
-          if (null != value.conversationId) {
-            const conversationMetadataById = peekResult.conversationMetadataById;
-            let value2 = conversationMetadataById.get(value.conversationId);
-            if (value2 == null) {
-              value2 = null;
-            }
-            tmp8 = value2;
-          }
-          const result1 = replaceHydratedMessage(tmp8, messageId, result);
-          flag2 = true;
-        }
-        flag = flag2;
-      }
-    }
-    return flag;
-  },
-  MESSAGE_REACTION_REMOVE_EMOJI: function handleRemoveEmojiReactions(messageId) {
-    messageId = messageId.messageId;
-    const emoji = messageId.emoji;
-    const peekResult = navigation.peek(messageId.channelId);
-    let flag = false;
-    if (null != peekResult) {
-      const messageMetadataByMessageId = peekResult.messageMetadataByMessageId;
-      const value = messageMetadataByMessageId.get(messageId);
-      let message1;
-      if (value != null) {
-        message1 = value.message;
-      }
-      flag = false;
-      if (null != message1) {
-        const message = value.message;
-        const result = message.removeReactionsForEmoji(emoji);
-        let flag2 = null != result;
-        if (flag2) {
-          value.message = result;
-          let tmp8 = null;
-          const replaceHydratedMessage = ConversationMessageCacheUtils.replaceHydratedMessage;
-          ConversationMessageCacheUtils;
-          if (null != value.conversationId) {
-            const conversationMetadataById = peekResult.conversationMetadataById;
-            let value2 = conversationMetadataById.get(value.conversationId);
-            if (value2 == null) {
-              value2 = null;
-            }
-            tmp8 = value2;
-          }
-          const result1 = replaceHydratedMessage(tmp8, messageId, result);
-          flag2 = true;
-        }
-        flag = flag2;
-      }
-    }
-    return flag;
-  },
-  MESSAGE_DELETE: function handleMessageDelete(id) {
-    id = id.id;
-    const peekResult = navigation.peek(id.channelId);
-    let flag = false;
-    if (null != peekResult) {
-      const messageMetadataByMessageId = peekResult.messageMetadataByMessageId;
-      const value = messageMetadataByMessageId.get(id);
-      let tmp3 = null;
-      if (null != value) {
-        let tmp4 = null;
-        if (null != value.conversationId) {
-          const conversationMetadataById = peekResult.conversationMetadataById;
-          let value2 = conversationMetadataById.get(value.conversationId);
-          if (value2 == null) {
-            value2 = null;
-          }
-          tmp4 = value2;
-        }
-        tmp3 = tmp4;
-      }
-      const obj = ConversationMessageCacheUtils;
-      const result = obj.removeHydratedMessage(tmp3, id);
-      const messageMetadataByMessageId2 = peekResult.messageMetadataByMessageId;
-      flag = messageMetadataByMessageId2.delete(id);
-    }
-    return flag;
-  },
-  MESSAGE_DELETE_BULK: function handleMessageDeleteBulk(channelId) {
-    let flag = false;
-    channelId = channelId.channelId;
-    const tmp = channelId.ids[Symbol.iterator]();
-    while (tmp !== undefined) {
-      if (removeMessage(channelId, tmp2)) {
-        flag = true;
-      }
-      continue;
-    }
-    return flag;
-  },
-  RELATIONSHIP_ADD: handleRelationshipUpdate,
-  RELATIONSHIP_UPDATE: handleRelationshipUpdate,
-  RELATIONSHIP_REMOVE: handleRelationshipUpdate,
   LOGOUT: function handleLogout() {
     navigation.reset();
     map.clear();
-    map1.clear();
   }
 };
 const channelConversationsStore = new ChannelConversationsStore(DispatcherDefault, obj2);

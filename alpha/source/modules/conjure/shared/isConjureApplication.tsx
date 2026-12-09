@@ -1,12 +1,12 @@
-// Module ID: 12163
-// Function ID: 12164
+// Module ID: 12198
+// Function ID: 12199
 // Name: isConjureApplication
-// Dependencies: [2170, 5373, 2]
+// Dependencies: [2171, 5387, 2]
 // Exports: default
 
-// Module 12163 (isConjureApplication)
-import ApplicationStore from "ApplicationStore" /* 2170 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5373 */;
+// Module 12198 (isConjureApplication)
+import ApplicationStore from "ApplicationStore" /* 2171 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/conjure/shared/isConjureApplication.tsx");

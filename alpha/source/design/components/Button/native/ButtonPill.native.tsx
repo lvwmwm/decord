@@ -1,30 +1,30 @@
-// Module ID: 5735
-// Function ID: 5736
+// Module ID: 5749
+// Function ID: 5750
 // Name: ButtonPill
-// Dependencies: [32, 19, 17, 21, 5730, 5189, 575, 5731, 5250, 5702, 5736, 5738, 1658, 5196, 5742, 5203, 5722, 5728, 2]
+// Dependencies: [32, 19, 17, 21, 5744, 5204, 575, 5745, 5264, 5716, 5750, 5752, 1659, 5211, 5756, 5218, 5736, 5742, 2]
 // Exports: ButtonPill
 
-// Module 5735 (ButtonPill)
+// Module 5749 (ButtonPill)
 import nativeDefault from "native" /* 575 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import shared from "shared" /* 5196 */;
-import react2 from "react" /* 5203 */;
-import native from "native" /* 5250 */;
-import useToken from "useToken" /* 5702 */;
-import spring_spring from "spring/spring" /* 5722 */;
-import springPresets from "springPresets" /* 5728 */;
-import ButtonHooks from "ButtonHooks" /* 5731 */;
-import LinearGradientDefault from "LinearGradient" /* 5738 */;
-import ButtonEllipsis from "ButtonEllipsis" /* 5742 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import shared from "shared" /* 5211 */;
+import react2 from "react" /* 5218 */;
+import native from "native" /* 5264 */;
+import useToken from "useToken" /* 5716 */;
+import spring_spring from "spring/spring" /* 5736 */;
+import springPresets from "springPresets" /* 5742 */;
+import ButtonHooks from "ButtonHooks" /* 5745 */;
+import LinearGradientDefault from "LinearGradient" /* 5752 */;
+import ButtonEllipsis from "ButtonEllipsis" /* 5756 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import ButtonConstants_mod from "ButtonConstants" /* 5730 */;
-import createStyles from "createStyles" /* 5189 */;
+import ButtonConstants_mod from "ButtonConstants" /* 5744 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
-const _modDef1658 = _mod1658;
+const _modDef1659 = _mod1659;
 let num2, num3, obj1, tmp, tmp2;
 
 let c9;
@@ -75,7 +75,7 @@ function PillWrapper(pressed) {
   let tmp7 = null;
   if (shiny) {
     const obj7 = { variant };
-    tmp7 = metroImportDefault(tmp(5736).ButtonShine, obj7);
+    tmp7 = metroImportDefault(tmp(5750).ButtonShine, obj7);
   }
   if ("experimental_premium-primary" !== variant) {
     let obj11;
@@ -85,7 +85,7 @@ function PillWrapper(pressed) {
         const obj8 = { style: items2, children: metroImportDefault(ExpressiveButtonRive, obj9) };
         items2 = [metroRequire.absoluteFill, tmp5.expressivePill];
         obj9 = { withReducedMotion: "short-loop", ref: expressiveRiveRef, fit: "layout", artboard: str, dataBinding: obj10 };
-        ExpressiveButtonRive = tmp(5250).ExpressiveButtonRive;
+        ExpressiveButtonRive = tmp(5264).ExpressiveButtonRive;
         str = "Mobile Expressive Button Dark Mode";
         const tmp12 = hasOwnProperty;
         const tmpResult = shared;
@@ -101,7 +101,7 @@ function PillWrapper(pressed) {
       const obj12 = { style: items4, children: items5 };
       items4 = [style, buttonPillStyles];
       items5 = [children, tmp7];
-      items3[1] = metroImportAll(_modDef1658.View, obj12);
+      items3[1] = metroImportAll(_modDef1659.View, obj12);
     }
     return metroImportAll(tmp10, obj11);
   }
@@ -117,7 +117,7 @@ function PillWrapper(pressed) {
   const obj15 = { style: items8, children: items9 };
   items8 = [style, buttonPillStyles];
   items9 = [children, tmp7];
-  items7[1] = metroImportAll(_modDef1658.View, obj15);
+  items7[1] = metroImportAll(_modDef1659.View, obj15);
   obj11 = obj14;
 }
 class BasicButtonPill {
@@ -208,10 +208,10 @@ class LoadingButtonPill {
     const obj2 = { style: items2, children };
     items2 = [tmp3.childContainer, tmp8];
     const tmp7 = _slicedToArray(useLoadingStyles(flag, DEFAULT_BUTTON_SIZE), 2);
-    items3 = [metroImportDefault(_modDef1658.View, obj2), ];
+    items3 = [metroImportDefault(_modDef1659.View, obj2), ];
     const obj3 = { style: items4, children: tmp12Result };
     items4 = [tmp3.ellipsis, tmp9];
-    const View = _modDef1658.View;
+    const View = _modDef1659.View;
     const tmp10 = metroImportAll;
     const tmp11 = PillWrapper;
     if (tmp12Result) {
@@ -248,14 +248,14 @@ function useLoadingStyles(flag, DEFAULT_BUTTON_SIZE) {
   if ("lg" === DEFAULT_BUTTON_SIZE) {
     num = 18;
   }
-  let tmpResult = tmp(1658);
+  let tmpResult = tmp(1659);
   let items = [closure_17, , , , , , , ];
   const useAnimatedStyle = tmpResult.useAnimatedStyle;
   items[1] = spring_spring.withSpring;
   items[2] = flag;
   items[3] = springPresets.SUBTLE_SPRING;
   items[4] = enabled;
-  items[5] = _mod1658.withDelay;
+  items[5] = _mod1659.withDelay;
   items[6] = 300;
   items[7] = num;
   let c0;
@@ -313,13 +313,13 @@ function useLoadingStyles(flag, DEFAULT_BUTTON_SIZE) {
   ButtonPillNativeTsx1.__initData = tmp4;
   const animatedStyle = useAnimatedStyle(ButtonPillNativeTsx1);
   const items2 = [closure_18, , , , , , , ];
-  const useAnimatedStyle2 = tmp(1658).useAnimatedStyle;
-  _mod1658;
+  const useAnimatedStyle2 = tmp(1659).useAnimatedStyle;
+  _mod1659;
   items2[1] = spring_spring.withSpring;
   items2[2] = flag;
   items2[3] = springPresets.SUBTLE_SPRING;
   items2[4] = enabled;
-  items2[5] = _mod1658.withDelay;
+  items2[5] = _mod1659.withDelay;
   items2[6] = 300;
   items2[7] = num;
   c0 = undefined;

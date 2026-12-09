@@ -1,23 +1,23 @@
-// Module ID: 5528
-// Function ID: 5529
+// Module ID: 5542
+// Function ID: 5543
 // Name: VoiceQuality
-// Dependencies: [32, 5529, 5425, 5535, 5537, 12, 5422, 11, 5405, 2]
+// Dependencies: [32, 5543, 5439, 5549, 5551, 12, 5436, 11, 5419, 2]
 
-// Module 5528 (VoiceQuality)
+// Module 5542 (VoiceQuality)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5422 */;
-import Histogram from "Histogram" /* 5529 */;
-import NetworkQualityDefault from "NetworkQuality" /* 5535 */;
-import SystemResourcesDefault from "SystemResources" /* 5537 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5436 */;
+import Histogram from "Histogram" /* 5543 */;
+import NetworkQualityDefault from "NetworkQuality" /* 5549 */;
+import SystemResourcesDefault from "SystemResources" /* 5551 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import TypedEventEmitter from "TypedEventEmitter" /* 5425 */;
+import TypedEventEmitter from "TypedEventEmitter" /* 5439 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, emit, passthroughCount;
 
-const f89796 = (item) => {
+const f90086 = (item) => {
   const items = [item, 0];
   return items;
 };
@@ -81,7 +81,7 @@ function explodePlayoutMetrics(obj) {
   return obj;
 }
 function zeroCounters(arr) {
-  return Object.fromEntries(arr.map(f89796));
+  return Object.fromEntries(arr.map(f90086));
 }
 function fragmentTotals(arr, arr2, outboundBaseline, lastRaw) {
   let closure_0 = outboundBaseline;
@@ -142,7 +142,7 @@ class VoiceQuality extends TypedEventEmitter {
     let histogram;
     let tmp3;
     let tmp4;
-    const f89797 = (item) => {
+    const f90087 = (item) => {
       const items = [item, { baseline: 0, lastRaw: 0 }];
       return items;
     };
@@ -414,7 +414,7 @@ class VoiceQuality extends TypedEventEmitter {
               const inboundBaselines = num.inboundBaselines;
               let tmp3 = inboundBaselines[closure_0];
               if (tmp3 == null) {
-                obj = { baseline: Object.fromEntries(closure_3_7.map(f89796)), lastRaw: Object.fromEntries(closure_3_7.map(f89796)) };
+                obj = { baseline: Object.fromEntries(closure_3_7.map(f90086)), lastRaw: Object.fromEntries(closure_3_7.map(f90086)) };
                 const _Object = Object;
                 const _Object2 = Object;
                 inboundBaselines[closure_0] = obj;
@@ -424,7 +424,7 @@ class VoiceQuality extends TypedEventEmitter {
               let tmp4 = inboundLatencyBaselines[tmp60];
               if (tmp4 == null) {
                 const _Object3 = Object;
-                const fromEntriesResult = Object.fromEntries(closure_3_10.map(f89797));
+                const fromEntriesResult = Object.fromEntries(closure_3_10.map(f90087));
                 inboundLatencyBaselines[closure_0] = fromEntriesResult;
                 tmp4 = fromEntriesResult;
               }
@@ -721,11 +721,11 @@ class VoiceQuality extends TypedEventEmitter {
     tmp5.periodicInboundStats = {};
     tmp5.inputDeviceStats = {};
     tmp5.outputDeviceStats = {};
-    let obj2 = { baseline: Object.fromEntries(closure_5.map(f89796)), lastRaw: Object.fromEntries(closure_5.map(f89796)) };
+    let obj2 = { baseline: Object.fromEntries(closure_5.map(f90086)), lastRaw: Object.fromEntries(closure_5.map(f90086)) };
     tmp5.outboundBaseline = obj2;
-    tmp5.outboundLatencyBaseline = Object.fromEntries(closure_9.map(f89797));
+    tmp5.outboundLatencyBaseline = Object.fromEntries(closure_9.map(f90087));
     let items = ["decryptionFailures", "routingFailures", ...closure_11];
-    tmp5.transportBaseline = Object.fromEntries(items.map(f89797));
+    tmp5.transportBaseline = Object.fromEntries(items.map(f90087));
     tmp5.inboundBaselines = {};
     tmp5.inboundLatencyBaselines = {};
     return tmp5;

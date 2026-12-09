@@ -1,14 +1,14 @@
-// Module ID: 6767
-// Function ID: 6768
+// Module ID: 6781
+// Function ID: 6782
 // Name: StageLockIcon
-// Dependencies: [19, 21, 575, 5906, 6716, 2]
+// Dependencies: [19, 21, 575, 5920, 6730, 2]
 // Exports: StageLockIcon
 
-// Module 6767 (StageLockIcon)
+// Module 6781 (StageLockIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5906 */;
-import AssetRegistry from "AssetRegistry" /* 6716 */;
+import BaseIconImage2 from "BaseIconImage" /* 5920 */;
+import AssetRegistry from "AssetRegistry" /* 6730 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

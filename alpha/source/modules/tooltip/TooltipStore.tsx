@@ -1,9 +1,9 @@
-// Module ID: 14306
-// Function ID: 14307
+// Module ID: 14330
+// Function ID: 14331
 // Name: TooltipStore
 // Dependencies: [1071, 510, 504, 572, 2]
 
-// Module 14306 (TooltipStore)
+// Module 14330 (TooltipStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

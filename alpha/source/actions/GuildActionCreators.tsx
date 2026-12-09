@@ -1,9 +1,9 @@
-// Module ID: 6583
-// Function ID: 6584
+// Module ID: 6597
+// Function ID: 6598
 // Name: GuildActionCreators
-// Dependencies: [109, 5, 6584, 502, 6047, 5119, 5060, 5092, 5222, 1389, 1071, 1096, 5618, 1113, 572, 6585, 6587, 1287, 6588, 7411, 2124, 5858, 7669, 7674, 5371, 7680, 15039, 5863, 1266, 5126, 1083, 7975, 5009, 1258, 15115, 1099, 5853, 5882, 2]
+// Dependencies: [109, 5, 6598, 502, 6061, 5134, 5075, 5107, 5236, 1389, 1071, 1096, 5632, 1113, 572, 6599, 6601, 1287, 6602, 7425, 2125, 5872, 7683, 7688, 5385, 7694, 15064, 5877, 1266, 5141, 1083, 7989, 5024, 1258, 15140, 1099, 5867, 5896, 2]
 
-// Module 6583 (GuildActionCreators)
+// Module 6597 (GuildActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AgeGateConstants from "AgeGateConstants" /* 1096 */;
 import router_utils from "router_utils" /* 1099 */;
@@ -11,22 +11,22 @@ import intl3 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5618 */;
-import AgeGateUtils from "AgeGateUtils" /* 5853 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5863 */;
-import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5882 */;
-import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 7975 */;
-import LurkerActionCreators from "LurkerActionCreators" /* 15039 */;
-import getPreviousSafeRouteForNsfwReturnDefault from "getPreviousSafeRouteForNsfwReturn" /* 15115 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5632 */;
+import AgeGateUtils from "AgeGateUtils" /* 5867 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5877 */;
+import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5896 */;
+import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 7989 */;
+import LurkerActionCreators from "LurkerActionCreators" /* 15064 */;
+import getPreviousSafeRouteForNsfwReturnDefault from "getPreviousSafeRouteForNsfwReturn" /* 15140 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import BulkBanStore from "BulkBanStore" /* 6584 */;
+import BulkBanStore from "BulkBanStore" /* 6598 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ExpandedGuildFolderStore from "ExpandedGuildFolderStore" /* 6047 */;
-import GuildChannelStore from "GuildChannelStore" /* 5119 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5222 */;
+import ExpandedGuildFolderStore from "ExpandedGuildFolderStore" /* 6061 */;
+import GuildChannelStore from "GuildChannelStore" /* 5134 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5236 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -133,7 +133,7 @@ let obj = function _joinGuild() {
               closure_11 = undefined;
               c7 = 1;
               c8 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === c7) {
             if (arg0 === 1) {

@@ -1,14 +1,14 @@
-// Module ID: 18090
-// Function ID: 18091
+// Module ID: 18114
+// Function ID: 18115
 // Name: VEVOOPropBlurEffectName
-// Dependencies: [32, 19, 5698, 21, 5189, 18086, 8190, 7659, 5699, 2]
+// Dependencies: [32, 19, 5712, 21, 5204, 18110, 8206, 7673, 5713, 2]
 
-// Module 18090 (VEVOOPropBlurEffectName)
+// Module 18114 (VEVOOPropBlurEffectName)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import VEVOOStore from "VEVOOStore" /* 5698 */;
+import VEVOOStore from "VEVOOStore" /* 5712 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -52,7 +52,7 @@ const memoResult = react.memo(function VEVOOPropBlurEffectName() {
     hasOwnProperty(obj);
   }, []);
   const obj2 = { style: visualEffectViewOverrideSharedStyles.zeroPaddingVertical, label: "Blur Effect Name", disabled: !first1, leadingStyle: visualEffectViewOverrideSharedStyles.enabledSwitchStyle, leading: closure_6(require("FormSwitch").FormSwitch, obj3), subLabel: closure_8(closure_7, obj4) };
-  const FormRow = require("module_8190").FormRow;
+  const FormRow = require("module_8206").FormRow;
   obj3 = {
     value: first1,
     onValueChange(arg0) {
@@ -80,7 +80,7 @@ const memoResult = react.memo(function VEVOOPropBlurEffectName() {
       tmp(str);
     }
   };
-  const FormSwitchRow = require("module_8190").FormSwitchRow;
+  const FormSwitchRow = require("module_8206").FormSwitchRow;
   items = [closure_6(FormSwitchRow, obj5), ];
   const BLUR_EFFECT_NAMES = require("VisualEffectViewIOS").BLUR_EFFECT_NAMES;
   const found = BLUR_EFFECT_NAMES.filter((arr) => -1 !== arr.indexOf(first));

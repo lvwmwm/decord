@@ -1,9 +1,9 @@
-// Module ID: 9978
-// Function ID: 9979
+// Module ID: 9992
+// Function ID: 9993
 // Name: ScheduledMessageTypes
 // Dependencies: [2]
 
-// Module 9978 (ScheduledMessageTypes)
+// Module 9992 (ScheduledMessageTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/scheduled_messages/ScheduledMessageTypes.tsx");

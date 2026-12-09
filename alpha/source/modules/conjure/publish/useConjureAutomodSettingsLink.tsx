@@ -1,18 +1,18 @@
-// Module ID: 19169
-// Function ID: 19170
+// Module ID: 19221
+// Function ID: 19222
 // Name: useConjureAutomodSettingsLink
-// Dependencies: [19, 5060, 5121, 5373, 7769, 1071, 21, 504, 5374, 1113, 4340, 9183, 2]
+// Dependencies: [19, 5075, 5136, 5387, 7786, 1071, 21, 504, 5388, 1113, 4345, 9199, 2]
 // Exports: ConjureAutomodSettingsLink, default
 
-// Module 19169 (useConjureAutomodSettingsLink)
-import _modDef4340 from "module_4340" /* 4340 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5374 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9183 */;
+// Module 19221 (useConjureAutomodSettingsLink)
+import _modDef4345 from "module_4345" /* 4345 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5388 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9199 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import PermissionStore from "PermissionStore" /* 5121 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5373 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7769 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import PermissionStore from "PermissionStore" /* 5136 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7786 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -77,7 +77,7 @@ export function ConjureAutomodSettingsLink(guildId) {
   const update = guildId.update;
   const intl = guildId(1113).intl;
   const format = intl.format;
-  const tmp3 = _modDef4340;
+  const tmp3 = _modDef4345;
   let obj = { children: items };
   items = [" "];
   const obj2 = {

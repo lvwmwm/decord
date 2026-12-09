@@ -1,23 +1,23 @@
-// Module ID: 16465
-// Function ID: 16466
+// Module ID: 16494
+// Function ID: 16495
 // Name: ChangeAvatarActionSheet
-// Dependencies: [19, 17, 1389, 1071, 21, 5189, 575, 504, 2179, 16453, 1113, 7655, 7598, 8696, 6894, 6803, 8190, 16455, 7613, 16457, 16456, 2]
+// Dependencies: [19, 17, 1389, 1071, 21, 5204, 575, 504, 2180, 16480, 1113, 7669, 7612, 8712, 6908, 6817, 8206, 16482, 7627, 16484, 16483, 2]
 // Exports: default
 
-// Module 16465 (ChangeAvatarActionSheet)
+// Module 16494 (ChangeAvatarActionSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
-import ProfileEditSheetNitroUpdatesExperiment from "ProfileEditSheetNitroUpdatesExperiment" /* 16453 */;
-import UserProfileUpsellButtonDefault from "UserProfileUpsellButton" /* 16455 */;
-import ProfileEditNitroSubLabelDefault from "ProfileEditNitroSubLabel" /* 16456 */;
-import ProfileEditNitroUpsellRowDefault from "ProfileEditNitroUpsellRow" /* 16457 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
+import ProfileEditSheetNitroUpdatesExperiment from "ProfileEditSheetNitroUpdatesExperiment" /* 16480 */;
+import UserProfileUpsellButtonDefault from "UserProfileUpsellButton" /* 16482 */;
+import ProfileEditNitroSubLabelDefault from "ProfileEditNitroSubLabel" /* 16483 */;
+import ProfileEditNitroUpsellRowDefault from "ProfileEditNitroUpsellRow" /* 16484 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -30,13 +30,13 @@ let obj5;
 let obj6;
 let tmp2;
 const intl18 = tmp2(1113);
-const TableRow9 = tmp2(6803);
-const TableRowGroup3 = tmp2(6894);
-const BottomSheetTitleHeader3 = tmp2(7598);
-const useAnalyticsLocations = tmp2(7613);
-const ActionSheet3 = tmp2(7655);
-const _mod8190 = tmp2(8190);
-const NitroWheelIcon = tmp2(8696);
+const TableRow9 = tmp2(6817);
+const TableRowGroup3 = tmp2(6908);
+const BottomSheetTitleHeader3 = tmp2(7612);
+const useAnalyticsLocations = tmp2(7627);
+const ActionSheet3 = tmp2(7669);
+const _mod8206 = tmp2(8206);
+const NitroWheelIcon = tmp2(8712);
 const View = react_native.View;
 const AnalyticsObjects = Constants.AnalyticsObjects;
 ({ jsx: metroRequire, jsxs: metroImportDefault, Fragment: metroImportAll } = Fragment);
@@ -207,14 +207,14 @@ export default function ChangeAvatarActionSheet(showRemoveAvatar) {
         obj19 = { style: tmp.upsellTitleContainer, children: items5 };
         const TableRow3 = TableRow9.TableRow;
         const obj20 = { text: intl7.string(intl18.t.xZ0Wot) };
-        const FormLabel = _mod8190.FormLabel;
+        const FormLabel = _mod8206.FormLabel;
         intl7 = intl18.intl;
         items5 = [metroRequire(FormLabel, obj20), ];
         const obj21 = { style: tmp.nitroWheel, size: "sm" };
         items5[1] = metroRequire(NitroWheelIcon.NitroWheelIcon, obj21);
         obj22 = { children: items6 };
         const obj23 = { style: tmp.sublabel, numberOfLines: 3, text: intl8.string(intl18.t.L3UPqR) };
-        const FormSubLabel = _mod8190.FormSubLabel;
+        const FormSubLabel = _mod8206.FormSubLabel;
         intl8 = intl18.intl;
         items6 = [metroRequire(FormSubLabel, obj23), ];
         const obj24 = { style: tmp.upsellButton, children: metroRequire(tmp5Result4, obj25) };
@@ -231,14 +231,14 @@ export default function ChangeAvatarActionSheet(showRemoveAvatar) {
         obj27 = { style: tmp.upsellTitleContainer, children: metroRequire(FormLabel2, obj28) };
         const TableRow4 = TableRow9.TableRow;
         obj28 = { text: intl10.string(intl18.t.BVcYCx) };
-        FormLabel2 = _mod8190.FormLabel;
+        FormLabel2 = _mod8206.FormLabel;
         intl10 = intl18.intl;
         tmp12Result5 = tmp12(TableRow4, obj26);
       }
       items4[3] = tmp12Result5;
       let tmp12Result6 = flag;
       if (tmp12Result6) {
-        const obj29 = { label: metroRequire(_mod8190.FormLabel, obj30), onPress: handleRemoveAvatarSelect };
+        const obj29 = { label: metroRequire(_mod8206.FormLabel, obj30), onPress: handleRemoveAvatarSelect };
         const TableRow5 = TableRow9.TableRow;
         obj30 = { style: items7, text: stringResult };
         items7 = [, ];

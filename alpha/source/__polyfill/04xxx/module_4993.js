@@ -1,219 +1,68 @@
 // Module ID: 4993
 // Function ID: 4994
-// Dependencies: [2174]
+// Dependencies: [2175]
 
 // Module 4993
-import _mod2174 from "module_2174" /* 2174 */;
+import _mod2175 from "module_2175" /* 2175 */;
 
-let fn = function _(moment) {
-  let obj2;
-  let obj3;
-  function relativeTimeWithPlural(arg0, arg1, arg2) {
-    let str2;
-    let str3;
-    let sum;
-    if ("m" === arg2) {
-      let str7 = "\u0445\u0432\u0438\u043B\u0438\u043D\u0443";
-      if (arg1) {
-        str7 = "\u0445\u0432\u0438\u043B\u0438\u043D\u0430";
-      }
-      sum = str7;
-    } else if ("h" === arg2) {
-      let str6 = "\u0433\u043E\u0434\u0438\u043D\u0443";
-      if (arg1) {
-        str6 = "\u0433\u043E\u0434\u0438\u043D\u0430";
-      }
-      sum = str6;
-    } else {
-      let first;
-      let str = "\u0441\u0435\u043A\u0443\u043D\u0434\u0443_\u0441\u0435\u043A\u0443\u043D\u0434\u0438_\u0441\u0435\u043A\u0443\u043D\u0434";
-      const text = `${arg0} `;
-      if (arg1) {
-        str = "\u0441\u0435\u043A\u0443\u043D\u0434\u0430_\u0441\u0435\u043A\u0443\u043D\u0434\u0438_\u0441\u0435\u043A\u0443\u043D\u0434";
-      }
-      const obj = { ss: str, mm: str2, hh: str3, dd: "\u0434\u0435\u043D\u044C_\u0434\u043D\u0456_\u0434\u043D\u0456\u0432", MM: "\u043C\u0456\u0441\u044F\u0446\u044C_\u043C\u0456\u0441\u044F\u0446\u0456_\u043C\u0456\u0441\u044F\u0446\u0456\u0432", yy: "\u0440\u0456\u043A_\u0440\u043E\u043A\u0438_\u0440\u043E\u043A\u0456\u0432" };
-      str2 = "\u0445\u0432\u0438\u043B\u0438\u043D\u0443_\u0445\u0432\u0438\u043B\u0438\u043D\u0438_\u0445\u0432\u0438\u043B\u0438\u043D";
-      if (arg1) {
-        str2 = "\u0445\u0432\u0438\u043B\u0438\u043D\u0430_\u0445\u0432\u0438\u043B\u0438\u043D\u0438_\u0445\u0432\u0438\u043B\u0438\u043D";
-      }
-      str3 = "\u0433\u043E\u0434\u0438\u043D\u0443_\u0433\u043E\u0434\u0438\u043D\u0438_\u0433\u043E\u0434\u0438\u043D";
-      if (arg1) {
-        str3 = "\u0433\u043E\u0434\u0438\u043D\u0430_\u0433\u043E\u0434\u0438\u043D\u0438_\u0433\u043E\u0434\u0438\u043D";
-      }
-      const str4 = obj[arg2];
-      const parts = str4.split("_");
-      const result = tmp % 10;
-      if (result === 1) {
-        if (+arg0 % 100 !== 11) {
-          first = parts[0];
-        }
-        sum = text + first;
-      }
-      if (2 <= result) {
-        if (result <= 4) {
-          const result1 = tmp % 100;
-          first = parts[1];
-        }
-      }
-      first = parts[2];
-    }
-    return sum;
-  }
-  let obj = {
-    months: obj2,
-    monthsShort: "\u0441\u0456\u0447_\u043B\u044E\u0442_\u0431\u0435\u0440_\u043A\u0432\u0456\u0442_\u0442\u0440\u0430\u0432_\u0447\u0435\u0440\u0432_\u043B\u0438\u043F_\u0441\u0435\u0440\u043F_\u0432\u0435\u0440_\u0436\u043E\u0432\u0442_\u043B\u0438\u0441\u0442_\u0433\u0440\u0443\u0434".split("_"),
-    weekdays: function weekdaysCaseReplace(arg0, arg1) {
-      let nominative;
-      const obj = { nominative: "\u043D\u0435\u0434\u0456\u043B\u044F_\u043F\u043E\u043D\u0435\u0434\u0456\u043B\u043E\u043A_\u0432\u0456\u0432\u0442\u043E\u0440\u043E\u043A_\u0441\u0435\u0440\u0435\u0434\u0430_\u0447\u0435\u0442\u0432\u0435\u0440_\u043F\u2019\u044F\u0442\u043D\u0438\u0446\u044F_\u0441\u0443\u0431\u043E\u0442\u0430".split("_"), accusative: "\u043D\u0435\u0434\u0456\u043B\u044E_\u043F\u043E\u043D\u0435\u0434\u0456\u043B\u043E\u043A_\u0432\u0456\u0432\u0442\u043E\u0440\u043E\u043A_\u0441\u0435\u0440\u0435\u0434\u0443_\u0447\u0435\u0442\u0432\u0435\u0440_\u043F\u2019\u044F\u0442\u043D\u0438\u0446\u044E_\u0441\u0443\u0431\u043E\u0442\u0443".split("_"), genitive: "\u043D\u0435\u0434\u0456\u043B\u0456_\u043F\u043E\u043D\u0435\u0434\u0456\u043B\u043A\u0430_\u0432\u0456\u0432\u0442\u043E\u0440\u043A\u0430_\u0441\u0435\u0440\u0435\u0434\u0438_\u0447\u0435\u0442\u0432\u0435\u0440\u0433\u0430_\u043F\u2019\u044F\u0442\u043D\u0438\u0446\u0456_\u0441\u0443\u0431\u043E\u0442\u0438".split("_") };
-      if (true === arg0) {
-        const nominative1 = obj.nominative;
-        const substr = nominative1.slice(1, 7);
-        const nominative2 = obj.nominative;
-        nominative = substr.concat(nominative2.slice(0, 1));
-      } else if (arg0) {
-        let str = "accusative";
-        const obj2 = /(\[[ВвУу]\]) ?dddd/;
-        if (!obj2.test(arg1)) {
-          let str2 = "nominative";
-          const obj3 = /\[?(?:минулої|наступної)? ?\] ?dddd/;
-          if (obj3.test(arg1)) {
-            str2 = "genitive";
-          }
-          str = str2;
-        }
-        nominative = obj[str][arg0.day(arg0)];
-      } else {
-        nominative = obj.nominative;
-      }
-      return nominative;
-    },
-    weekdaysShort: "\u043D\u0434_\u043F\u043D_\u0432\u0442_\u0441\u0440_\u0447\u0442_\u043F\u0442_\u0441\u0431".split("_"),
-    weekdaysMin: "\u043D\u0434_\u043F\u043D_\u0432\u0442_\u0441\u0440_\u0447\u0442_\u043F\u0442_\u0441\u0431".split("_"),
-    longDateFormat: { LT: "HH:mm", LTS: "HH:mm:ss", L: "DD.MM.YYYY", LL: "D MMMM YYYY \u0440.", LLL: "D MMMM YYYY \u0440., HH:mm", LLLL: "dddd, D MMMM YYYY \u0440., HH:mm" },
-    calendar: obj3,
-    relativeTime: { future: "\u0437\u0430 %s", past: "%s \u0442\u043E\u043C\u0443", s: "\u0434\u0435\u043A\u0456\u043B\u044C\u043A\u0430 \u0441\u0435\u043A\u0443\u043D\u0434", ss: relativeTimeWithPlural, m: relativeTimeWithPlural, mm: relativeTimeWithPlural, h: "\u0433\u043E\u0434\u0438\u043D\u0443", hh: relativeTimeWithPlural, d: "\u0434\u0435\u043D\u044C", dd: relativeTimeWithPlural, M: "\u043C\u0456\u0441\u044F\u0446\u044C", MM: relativeTimeWithPlural, y: "\u0440\u0456\u043A", yy: relativeTimeWithPlural },
-    meridiemParse: /ночі|ранку|дня|вечора/,
-    isPM(arg0) {
-      const obj = /^(дня|вечора)$/;
-      return obj.test(arg0);
-    },
-    meridiem(arg0, arg1, arg2) {
-      let str = "\u043D\u043E\u0447\u0456";
-      if (arg0 >= 4) {
-        let str2 = "\u0440\u0430\u043D\u043A\u0443";
-        if (arg0 >= 12) {
-          let str3 = "\u0432\u0435\u0447\u043E\u0440\u0430";
-          if (arg0 < 17) {
-            str3 = "\u0434\u043D\u044F";
-          }
-          str2 = str3;
-        }
-        str = str2;
-      }
-      return str;
-    },
-    dayOfMonthOrdinalParse: /\d{1,2}-(й|го)/,
+const fn = function s(moment) {
+  const tmp = /(janv\.?|févr\.?|mars|avr\.?|mai|juin|juil\.?|août|sept\.?|oct\.?|nov\.?|déc\.?|janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre)/i;
+  const items = [/^janv/i, /^févr/i, /^mars/i, /^avr/i, /^mai/i, /^juin/i, /^juil/i, /^août/i, /^sept/i, /^oct/i, /^nov/i, /^déc/i];
+  const obj = {
+    months: "janvier_f\u00E9vrier_mars_avril_mai_juin_juillet_ao\u00FBt_septembre_octobre_novembre_d\u00E9cembre".split("_"),
+    monthsShort: "janv._f\u00E9vr._mars_avr._mai_juin_juil._ao\u00FBt_sept._oct._nov._d\u00E9c.".split("_"),
+    monthsRegex: tmp,
+    monthsShortRegex: tmp,
+    monthsStrictRegex: /^(janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre)/i,
+    monthsShortStrictRegex: /(janv\.?|févr\.?|mars|avr\.?|mai|juin|juil\.?|août|sept\.?|oct\.?|nov\.?|déc\.?)/i,
+    monthsParse: items,
+    longMonthsParse: items,
+    shortMonthsParse: items,
+    weekdays: "dimanche_lundi_mardi_mercredi_jeudi_vendredi_samedi".split("_"),
+    weekdaysShort: "dim._lun._mar._mer._jeu._ven._sam.".split("_"),
+    weekdaysMin: "di_lu_ma_me_je_ve_sa".split("_"),
+    weekdaysParseExact: true,
+    longDateFormat: { LT: "HH:mm", LTS: "HH:mm:ss", L: "DD/MM/YYYY", LL: "D MMMM YYYY", LLL: "D MMMM YYYY HH:mm", LLLL: "dddd D MMMM YYYY HH:mm" },
+    calendar: { sameDay: "[Aujourd\u2019hui \u00E0] LT", nextDay: "[Demain \u00E0] LT", nextWeek: "dddd [\u00E0] LT", lastDay: "[Hier \u00E0] LT", lastWeek: "dddd [dernier \u00E0] LT", sameElse: "L" },
+    relativeTime: { future: "dans %s", past: "il y a %s", s: "quelques secondes", ss: "%d secondes", m: "une minute", mm: "%d minutes", h: "une heure", hh: "%d heures", d: "un jour", dd: "%d jours", w: "une semaine", ww: "%d semaines", M: "un mois", MM: "%d mois", y: "un an", yy: "%d ans" },
+    dayOfMonthOrdinalParse: /\d{1,2}(er|)/,
     ordinal(arg0, arg1) {
-      if ("M" !== arg1) {
-        if ("d" !== arg1) {
-          if ("DDD" !== arg1) {
-            if ("w" !== arg1) {
-              if ("W" !== arg1) {
-                if ("D" === arg1) {
-                  return arg0 + "-\u0433\u043E";
-                } else {
-                  return arg0;
+      if ("D" === arg1) {
+        let str9 = "";
+        if (1 === arg0) {
+          str9 = "er";
+        }
+        return arg0 + str9;
+      } else {
+        if ("M" !== arg1) {
+          if ("Q" !== arg1) {
+            if ("DDD" !== arg1) {
+              if ("d" !== arg1) {
+                let str7 = "e";
+                if (1 === arg0) {
+                  str7 = "re";
                 }
+                return arg0 + str7;
               }
             }
           }
         }
-      }
-      return arg0 + "-\u0439";
-    },
-    week: { dow: 1, doy: 7 }
-  };
-  obj2 = { format: "\u0441\u0456\u0447\u043D\u044F_\u043B\u044E\u0442\u043E\u0433\u043E_\u0431\u0435\u0440\u0435\u0437\u043D\u044F_\u043A\u0432\u0456\u0442\u043D\u044F_\u0442\u0440\u0430\u0432\u043D\u044F_\u0447\u0435\u0440\u0432\u043D\u044F_\u043B\u0438\u043F\u043D\u044F_\u0441\u0435\u0440\u043F\u043D\u044F_\u0432\u0435\u0440\u0435\u0441\u043D\u044F_\u0436\u043E\u0432\u0442\u043D\u044F_\u043B\u0438\u0441\u0442\u043E\u043F\u0430\u0434\u0430_\u0433\u0440\u0443\u0434\u043D\u044F".split("_"), standalone: "\u0441\u0456\u0447\u0435\u043D\u044C_\u043B\u044E\u0442\u0438\u0439_\u0431\u0435\u0440\u0435\u0437\u0435\u043D\u044C_\u043A\u0432\u0456\u0442\u0435\u043D\u044C_\u0442\u0440\u0430\u0432\u0435\u043D\u044C_\u0447\u0435\u0440\u0432\u0435\u043D\u044C_\u043B\u0438\u043F\u0435\u043D\u044C_\u0441\u0435\u0440\u043F\u0435\u043D\u044C_\u0432\u0435\u0440\u0435\u0441\u0435\u043D\u044C_\u0436\u043E\u0432\u0442\u0435\u043D\u044C_\u043B\u0438\u0441\u0442\u043E\u043F\u0430\u0434_\u0433\u0440\u0443\u0434\u0435\u043D\u044C".split("_") };
-  const defineLocale = moment.defineLocale;
-  obj3 = {
-    sameDay: function() {
-      let str = "";
-      const tmp = c0;
-      if (11 === this.hours()) {
-        str = "\u0431";
-      }
-      return tmp + "\u043E" + str + "] LT";
-    },
-    nextDay: function() {
-      let str = "";
-      const tmp = c0;
-      if (11 === this.hours()) {
-        str = "\u0431";
-      }
-      return tmp + "\u043E" + str + "] LT";
-    },
-    lastDay: function() {
-      let str = "";
-      const tmp = c0;
-      if (11 === this.hours()) {
-        str = "\u0431";
-      }
-      return tmp + "\u043E" + str + "] LT";
-    },
-    nextWeek: function() {
-      let str = "";
-      const tmp = c0;
-      if (11 === this.hours()) {
-        str = "\u0431";
-      }
-      return tmp + "\u043E" + str + "] LT";
-    },
-    lastWeek() {
-      const self = this;
-      const dayResult = this.day();
-      if (0 !== dayResult) {
-        if (3 !== dayResult) {
-          if (5 !== dayResult) {
-            if (6 !== dayResult) {
-              let str = "[\u041C\u0438\u043D\u0443\u043B\u043E\u0433\u043E] dddd [";
-              c0 = "[\u041C\u0438\u043D\u0443\u043B\u043E\u0433\u043E] dddd [";
-              const fn = function() {
-                let str = "";
-                const tmp = c0;
-                if (11 === this.hours()) {
-                  str = "\u0431";
-                }
-                return tmp + "\u043E" + str + "] LT";
-              };
-              return fn.call(self);
-            }
-          }
+        let str8 = "e";
+        if (1 === arg0) {
+          str8 = "er";
         }
+        return arg0 + str8;
       }
-      c0 = "[\u041C\u0438\u043D\u0443\u043B\u043E\u0457] dddd [";
-      const fn2 = function() {
-        let str = "";
-        const tmp = c0;
-        if (11 === this.hours()) {
-          str = "\u0431";
-        }
-        return tmp + "\u043E" + str + "] LT";
-      };
-      return fn2.call(self);
     },
-    sameElse: "L"
+    week: { dow: 1, doy: 4 }
   };
-  let c0 = "[\u0421\u044C\u043E\u0433\u043E\u0434\u043D\u0456 ";
-  c0 = "[\u0417\u0430\u0432\u0442\u0440\u0430 ";
-  c0 = "[\u0412\u0447\u043E\u0440\u0430 ";
-  c0 = "[\u0423] dddd [";
-  return defineLocale("uk", obj);
+  return moment.defineLocale("fr", obj);
 };
 if (typeof exports === "object") {
   if (undefined !== module) {
     let tmp = require;
     if (typeof require === "function") {
-      fn(_mod2174);
+      fn(_mod2175);
     }
   }
 }

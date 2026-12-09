@@ -1,10 +1,10 @@
-// Module ID: 2110
-// Function ID: 2111
+// Module ID: 2111
+// Function ID: 2112
 // Name: mappers
 // Dependencies: [2]
 // Exports: parseServerUserCollectibles, parseSkuIdFromServerData
 
-// Module 2110 (mappers)
+// Module 2111 (mappers)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/utils/mappers.tsx");

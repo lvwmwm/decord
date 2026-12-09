@@ -1,20 +1,21 @@
-// Module ID: 11794
-// Function ID: 11795
+// Module ID: 11827
+// Function ID: 11828
 // Name: useUserProfileEmbedUsers
-// Dependencies: [19, 5190, 1233, 5038, 5101, 5131, 1389, 7791, 11795, 504, 1454, 11797, 2]
+// Dependencies: [19, 5205, 1233, 5053, 5116, 5146, 5260, 1389, 7808, 11828, 504, 1453, 11830, 2]
 // Exports: default
 
-// Module 11794 (useUserProfileEmbedUsers)
-import UserProfileEmbedUsers from "UserProfileEmbedUsers" /* 11795 */;
-import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 11797 */;
+// Module 11827 (useUserProfileEmbedUsers)
+import UserProfileEmbedUsers from "UserProfileEmbedUsers" /* 11828 */;
+import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 11830 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5190 */;
+import AccessibilityStore from "AccessibilityStore" /* 5205 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import GuildMemberStore from "GuildMemberStore" /* 5101 */;
-import RelationshipStore from "RelationshipStore" /* 5131 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import GuildMemberStore from "GuildMemberStore" /* 5116 */;
+import RelationshipStore from "RelationshipStore" /* 5146 */;
+import StreamerModeStore from "StreamerModeStore" /* 5260 */;
 import UserStore from "UserStore" /* 1389 */;
-import UserProfileStore from "UserProfileStore" /* 7791 */;
+import UserProfileStore from "UserProfileStore" /* 7808 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -37,7 +38,7 @@ export default function useUserProfileEmbedUsers(arg0, arg1, arg2) {
   }, items);
   const useStateFromStores = require("get initialized").useStateFromStores;
   const tmp2 = require("get initialized");
-  const items1 = [require("ApexExperiment").ApexExperimentStore, UserStore, UserProfileStore, GuildMemberStore, ChannelStore, RelationshipStore, UserSettingsProtoStore, memo];
+  const items1 = [require("ApexExperiment").ApexExperimentStore, UserStore, UserProfileStore, GuildMemberStore, ChannelStore, RelationshipStore, UserSettingsProtoStore, memo, StreamerModeStore];
   const items2 = [memo, arg1, arg2];
   return useStateFromStores(items1, () => {
     if (memo.length > 0) {

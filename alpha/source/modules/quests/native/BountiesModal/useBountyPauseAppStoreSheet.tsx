@@ -1,18 +1,18 @@
-// Module ID: 16981
-// Function ID: 16982
+// Module ID: 17019
+// Function ID: 17020
 // Name: useBountyPauseAppStoreSheet
-// Dependencies: [19, 6055, 1071, 16979, 9807, 16978, 1108, 6060, 9684, 9809, 9673, 6062, 9832, 16975, 2]
+// Dependencies: [19, 6069, 1071, 17017, 9823, 17016, 1108, 6074, 9700, 9825, 9689, 6076, 9848, 17013, 2]
 // Exports: useBountyPauseAppStoreSheet
 
-// Module 16981 (useBountyPauseAppStoreSheet)
+// Module 17019 (useBountyPauseAppStoreSheet)
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
-import QuestConstants from "QuestConstants" /* 6055 */;
-import AdCreativeType from "AdCreativeType" /* 6062 */;
-import AnalyticsActions from "AnalyticsActions" /* 9673 */;
-import trackAppStoreOverlaySurfaceClicked from "trackAppStoreOverlaySurfaceClicked" /* 9832 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 16975 */;
-import QuestCustomAppStoreOverlayUtils from "QuestCustomAppStoreOverlayUtils" /* 16978 */;
+import QuestConstants from "QuestConstants" /* 6069 */;
+import AdCreativeType from "AdCreativeType" /* 6076 */;
+import AnalyticsActions from "AnalyticsActions" /* 9689 */;
+import trackAppStoreOverlaySurfaceClicked from "trackAppStoreOverlaySurfaceClicked" /* 9848 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 17013 */;
+import QuestCustomAppStoreOverlayUtils from "QuestCustomAppStoreOverlayUtils" /* 17016 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -137,7 +137,7 @@ export function useBountyPauseAppStoreSheet(bounty) {
         const tmp3 = require;
         if (arg0 === AdsVideoTypes.PlaybackTriggerSource.USER_INTERACTION) {
           if (null != c5) {
-            if (tmp5 === tmp3(16979).BountiesMobileQuestBarCtrVariant.FIRST_TAP_APP_STORE_OVERLAY) {
+            if (tmp5 === tmp3(17017).BountiesMobileQuestBarCtrVariant.FIRST_TAP_APP_STORE_OVERLAY) {
               if (!ref.current) {
                 tmp9.current = true;
                 const promise = callback1();

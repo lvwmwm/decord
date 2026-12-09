@@ -1,9 +1,9 @@
-// Module ID: 6059
-// Function ID: 6060
+// Module ID: 6073
+// Function ID: 6074
 // Name: QuestRewardCodePlatforms
 // Dependencies: [2]
 
-// Module 6059 (QuestRewardCodePlatforms)
+// Module 6073 (QuestRewardCodePlatforms)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/QuestRewardCodePlatforms.tsx");

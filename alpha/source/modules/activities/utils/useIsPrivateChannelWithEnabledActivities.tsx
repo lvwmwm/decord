@@ -1,11 +1,11 @@
-// Module ID: 9893
-// Function ID: 9894
+// Module ID: 9909
+// Function ID: 9910
 // Name: useIsPrivateChannelWithEnabledActivities
-// Dependencies: [5038, 563, 2]
+// Dependencies: [5053, 563, 2]
 // Exports: default, isPrivateChannelWithEnabledActivities
 
-// Module 9893 (useIsPrivateChannelWithEnabledActivities)
-import ChannelStore from "ChannelStore" /* 5038 */;
+// Module 9909 (useIsPrivateChannelWithEnabledActivities)
+import ChannelStore from "ChannelStore" /* 5053 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,27 +1,27 @@
-// Module ID: 14046
-// Function ID: 14047
+// Module ID: 14070
+// Function ID: 14071
 // Name: PremiumFeaturesTable
-// Dependencies: [32, 19, 17, 1071, 1391, 21, 5189, 575, 6052, 5999, 5196, 1188, 14047, 14048, 5711, 1113, 5738, 10066, 10074, 2179, 14049, 14050, 5907, 14051, 14052, 14053, 14054, 10186, 14055, 2]
+// Dependencies: [32, 19, 17, 1071, 1391, 21, 5204, 575, 6066, 6013, 5211, 1188, 14071, 14072, 5725, 1113, 5752, 10080, 10088, 2180, 14073, 14074, 5921, 14075, 14076, 14077, 14078, 5724, 10200, 14079, 2]
 // Exports: default
 
-// Module 14046 (PremiumFeaturesTable)
+// Module 14070 (PremiumFeaturesTable)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl33 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import shared from "shared" /* 5196 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import LinearGradientDefault from "LinearGradient" /* 5738 */;
-import useThemeDefault from "useTheme" /* 5999 */;
-import LegacyTokens from "LegacyTokens" /* 6052 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14047 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14048 */;
+import shared from "shared" /* 5211 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import LinearGradientDefault from "LinearGradient" /* 5752 */;
+import useThemeDefault from "useTheme" /* 6013 */;
+import LegacyTokens from "LegacyTokens" /* 6066 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14071 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14072 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
 
 let c10;
@@ -235,7 +235,6 @@ let size = size_mod;
 const result = size.fileFinishedImporting("modules/user_settings/premium/native/PremiumFeaturesTable.tsx");
 
 export default function PremiumFeaturesTable(highlightNitroBasic) {
-  let WithUploadLimitBetaBadge;
   let combined;
   let intl;
   let intl10;
@@ -271,24 +270,25 @@ export default function PremiumFeaturesTable(highlightNitroBasic) {
   let isPremiumGroup;
   let items1;
   let items2;
+  let items3;
   let obj10;
   let obj11;
   let obj12;
   let obj14;
   let obj16;
-  let obj17;
-  let obj19;
   let obj21;
-  let obj22;
   let obj23;
+  let obj24;
   let obj25;
   let obj27;
   let obj29;
+  let obj31;
   let obj7;
   let parts;
   let parts1;
   let size1;
   let titleOverride;
+  let tmp13Result;
   let tmp2Result4;
   let tmp2Result5;
   let tmp2Result6;
@@ -385,12 +385,20 @@ export default function PremiumFeaturesTable(highlightNitroBasic) {
   intl7 = tmp9(tmp3[15]).intl;
   intl8 = tmp9(tmp3[15]).intl;
   items[3] = obj13;
-  const obj15 = { label: closure_11(CellText, obj16), rowName: intl10.string(tmp9(tmp3[15]).t["ufhQC+"]), column1: closure_11(WithUploadLimitBetaBadge, obj17), column1AccessibilityLabel: combined, column2: closure_11(tmp9(tmp3[14]).Text, { variant: "body-md/medium", color: "mobile-text-heading-primary", children: maxFileSizeForPremiumType1 }), column2AccessibilityLabel: maxFileSizeForPremiumType1 };
+  const obj15 = { label: closure_11(CellText, obj16), rowName: intl10.string(tmp9(tmp3[15]).t["ufhQC+"]), column1: tmp13Result, column1AccessibilityLabel: combined, column2: closure_11(tmp9(tmp3[14]).Text, { variant: "body-md/medium", color: "mobile-text-heading-primary", children: maxFileSizeForPremiumType1 }), column2AccessibilityLabel: maxFileSizeForPremiumType1 };
   obj16 = { text: intl9.string(tmp9(tmp3[15]).t["ufhQC+"]) };
   intl9 = tmp9(tmp3[15]).intl;
   intl10 = tmp9(tmp3[15]).intl;
-  obj17 = { showBadge: isEclairRaisedForViewer, children: closure_11(tmp9(tmp3[14]).Text, { variant: "body-md/medium", color: "mobile-text-heading-primary", children: maxFileSizeForPremiumType }) };
-  WithUploadLimitBetaBadge = tmp9(tmp3[27]).WithUploadLimitBetaBadge;
+  if (isEclairRaisedForViewer) {
+    const obj17 = { align: "center", spacing: str(tmp3[7]).space.PX_4, children: items1 };
+    const Stack = tmp9(tmp3[27]).Stack;
+    const obj18 = { variant: "body-md/medium", color: "mobile-text-heading-primary", children: maxFileSizeForPremiumType };
+    items1 = [closure_11(tmp9(tmp3[14]).Text, obj18), closure_11(tmp9(tmp3[28]).UploadLimitBetaBadge, {})];
+    tmp13Result = closure_12(Stack, obj17);
+  } else {
+    const obj19 = { variant: "body-md/medium", color: "mobile-text-heading-primary", children: maxFileSizeForPremiumType };
+    tmp13Result = tmp13(tmp9(tmp3[14]).Text, obj19);
+  }
   combined = maxFileSizeForPremiumType;
   if (isEclairRaisedForViewer) {
     const intl11 = tmp9(tmp3[15]).intl;
@@ -398,64 +406,64 @@ export default function PremiumFeaturesTable(highlightNitroBasic) {
     combined = "" + maxFileSizeForPremiumType + ", " + intl11.string(tmp9(tmp3[15]).t.oW0eUd);
   }
   items[4] = obj15;
-  const obj18 = { label: closure_11(CellText, obj19), rowName: intl13.string(tmp9(tmp3[15]).t["svn/YX"]), column1: closure_11(CheckIcon, {}), column1AccessibilityLabel: intl14.string(tmp9(tmp3[15]).t["tq+6t/"]), column2: closure_11(CheckIcon, {}), column2AccessibilityLabel: intl15.string(tmp9(tmp3[15]).t["tq+6t/"]), hidden: isFractionalOnly };
-  obj19 = { text: intl12.string(tmp9(tmp3[15]).t["svn/YX"]) };
+  const obj20 = { label: closure_11(CellText, obj21), rowName: intl13.string(tmp9(tmp3[15]).t["svn/YX"]), column1: closure_11(CheckIcon, {}), column1AccessibilityLabel: intl14.string(tmp9(tmp3[15]).t["tq+6t/"]), column2: closure_11(CheckIcon, {}), column2AccessibilityLabel: intl15.string(tmp9(tmp3[15]).t["tq+6t/"]), hidden: isFractionalOnly };
+  obj21 = { text: intl12.string(tmp9(tmp3[15]).t["svn/YX"]) };
   intl12 = tmp9(tmp3[15]).intl;
   intl13 = tmp9(tmp3[15]).intl;
   intl14 = tmp9(tmp3[15]).intl;
   intl15 = tmp9(tmp3[15]).intl;
-  items[5] = obj18;
-  const obj20 = { label: closure_11(CellText, obj21), rowName: intl17.formatToPlainString(tmp9(tmp3[15]).t.DbkNFj, obj23), column1: closure_11(CloseIcon, {}), column1AccessibilityLabel: intl18.string(tmp9(tmp3[15]).t.l4qZrp), column2: closure_11(CheckIcon, {}), column2AccessibilityLabel: intl19.string(tmp9(tmp3[15]).t["tq+6t/"]), hidden: isFractionalOnly };
-  obj21 = { text: intl16.formatToPlainString(tmp9(tmp3[15]).t.DbkNFj, obj22) };
+  items[5] = obj20;
+  const obj22 = { label: closure_11(CellText, obj23), rowName: intl17.formatToPlainString(tmp9(tmp3[15]).t.DbkNFj, obj25), column1: closure_11(CloseIcon, {}), column1AccessibilityLabel: intl18.string(tmp9(tmp3[15]).t.l4qZrp), column2: closure_11(CheckIcon, {}), column2AccessibilityLabel: intl19.string(tmp9(tmp3[15]).t["tq+6t/"]), hidden: isFractionalOnly };
+  obj23 = { text: intl16.formatToPlainString(tmp9(tmp3[15]).t.DbkNFj, obj24) };
   intl16 = tmp9(tmp3[15]).intl;
-  obj22 = { numBoosts };
+  obj24 = { numBoosts };
   intl17 = tmp9(tmp3[15]).intl;
-  obj23 = { numBoosts };
+  obj25 = { numBoosts };
   intl18 = tmp9(tmp3[15]).intl;
   intl19 = tmp9(tmp3[15]).intl;
-  items[6] = obj20;
-  const obj24 = { label: closure_11(CellText, obj25), rowName: intl21.string(tmp9(tmp3[15]).t["Gv/rQ6"]), column1: closure_11(CloseIcon, {}), column1AccessibilityLabel: intl22.string(tmp9(tmp3[15]).t.l4qZrp), column2: closure_11(CheckIcon, {}), column2AccessibilityLabel: intl23.string(tmp9(tmp3[15]).t["tq+6t/"]) };
-  obj25 = { text: intl20.string(tmp9(tmp3[15]).t["Gv/rQ6"]) };
+  items[6] = obj22;
+  const obj26 = { label: closure_11(CellText, obj27), rowName: intl21.string(tmp9(tmp3[15]).t["Gv/rQ6"]), column1: closure_11(CloseIcon, {}), column1AccessibilityLabel: intl22.string(tmp9(tmp3[15]).t.l4qZrp), column2: closure_11(CheckIcon, {}), column2AccessibilityLabel: intl23.string(tmp9(tmp3[15]).t["tq+6t/"]) };
+  obj27 = { text: intl20.string(tmp9(tmp3[15]).t["Gv/rQ6"]) };
   intl20 = tmp9(tmp3[15]).intl;
   intl21 = tmp9(tmp3[15]).intl;
   intl22 = tmp9(tmp3[15]).intl;
   intl23 = tmp9(tmp3[15]).intl;
-  items[7] = obj24;
-  const obj26 = { label: closure_11(CellText, obj27), rowName: intl25.string(tmp9(tmp3[15]).t.myyAEr), column1: closure_11(CloseIcon, {}), column1AccessibilityLabel: intl26.string(tmp9(tmp3[15]).t.l4qZrp), column2: closure_11(CheckIcon, {}), column2AccessibilityLabel: intl27.string(tmp9(tmp3[15]).t["tq+6t/"]) };
-  obj27 = { text: intl24.string(tmp9(tmp3[15]).t.myyAEr) };
+  items[7] = obj26;
+  const obj28 = { label: closure_11(CellText, obj29), rowName: intl25.string(tmp9(tmp3[15]).t.myyAEr), column1: closure_11(CloseIcon, {}), column1AccessibilityLabel: intl26.string(tmp9(tmp3[15]).t.l4qZrp), column2: closure_11(CheckIcon, {}), column2AccessibilityLabel: intl27.string(tmp9(tmp3[15]).t["tq+6t/"]) };
+  obj29 = { text: intl24.string(tmp9(tmp3[15]).t.myyAEr) };
   intl24 = tmp9(tmp3[15]).intl;
   intl25 = tmp9(tmp3[15]).intl;
   intl26 = tmp9(tmp3[15]).intl;
   intl27 = tmp9(tmp3[15]).intl;
-  items[8] = obj26;
-  const obj28 = { label: closure_11(CellText, obj29), rowName: intl29.string(tmp9(tmp3[15]).t.S6yQr8), column1: closure_11(CloseIcon, {}), column1AccessibilityLabel: intl30.string(tmp9(tmp3[15]).t.l4qZrp), column2: closure_11(CheckIcon, {}), column2AccessibilityLabel: intl31.string(tmp9(tmp3[15]).t["tq+6t/"]) };
-  obj29 = { text: intl28.string(tmp9(tmp3[15]).t.S6yQr8) };
+  items[8] = obj28;
+  const obj30 = { label: closure_11(CellText, obj31), rowName: intl29.string(tmp9(tmp3[15]).t.S6yQr8), column1: closure_11(CloseIcon, {}), column1AccessibilityLabel: intl30.string(tmp9(tmp3[15]).t.l4qZrp), column2: closure_11(CheckIcon, {}), column2AccessibilityLabel: intl31.string(tmp9(tmp3[15]).t["tq+6t/"]) };
+  obj31 = { text: intl28.string(tmp9(tmp3[15]).t.S6yQr8) };
   intl28 = tmp9(tmp3[15]).intl;
   intl29 = tmp9(tmp3[15]).intl;
   intl30 = tmp9(tmp3[15]).intl;
   intl31 = tmp9(tmp3[15]).intl;
-  items[9] = obj28;
+  items[9] = obj30;
   items[10] = { withBottomBorder: false, withBottomBorderRadius: true, disableAccessibility: true };
   const found = items.filter((hidden) => null != hidden && !hidden.hidden);
-  const obj30 = { style: items1, children: items2 };
-  items1 = [tmp.container, style];
-  const obj31 = { style: tmp.headerText, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", accessibilityRole: "header", children: titleOverride };
+  const obj32 = { style: items2, children: items3 };
+  items2 = [tmp.container, style];
+  const obj33 = { style: tmp.headerText, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", accessibilityRole: "header", children: titleOverride };
   const Text = tmp9(tmp3[14]).Text;
-  const tmp23 = closure_12;
+  const tmp25 = closure_12;
   if (titleOverride == null) {
     const intl32 = tmp9(tmp3[15]).intl;
     titleOverride = intl32.string(tmp9(tmp3[15]).t.vLz3Zs);
   }
-  items2 = [closure_11(Text, obj31), , ];
+  items3 = [closure_11(Text, obj33), , ];
   if (isPremiumGroup) {
     isPremiumGroup = null != premiumGroupRole;
   }
   if (isPremiumGroup) {
-    const obj32 = { style: tmp.premiumGroupCard, premiumGroupRole };
-    isPremiumGroup = tmp13(tmp2(tmp3[28]), obj32);
+    const obj34 = { style: tmp.premiumGroupCard, premiumGroupRole };
+    isPremiumGroup = tmp13(tmp2(tmp3[29]), obj34);
   }
-  items2[1] = isPremiumGroup;
-  const obj33 = {
+  items3[1] = isPremiumGroup;
+  const obj35 = {
     style: tmp.table,
     children: found.map((item, rowNumber) => {
       const obj = { highlightColumn1: flag, disableHighlightColumn2: isPremiumGroup, variant: str, rowNumber };
@@ -463,6 +471,6 @@ export default function PremiumFeaturesTable(highlightNitroBasic) {
       return unpackModuleId(Row, obj, rowNumber);
     })
   };
-  items2[2] = closure_11(View, obj33);
-  return tmp23(View, obj30);
+  items3[2] = closure_11(View, obj35);
+  return tmp25(View, obj32);
 };

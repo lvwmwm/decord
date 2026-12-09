@@ -1,15 +1,15 @@
-// Module ID: 14330
-// Function ID: 14331
+// Module ID: 14354
+// Function ID: 14355
 // Name: useRequestToSpeakPermission
-// Dependencies: [32, 19, 5038, 1071, 504, 5126, 7949, 2]
+// Dependencies: [32, 19, 5053, 1071, 504, 5141, 7963, 2]
 // Exports: useRequestToSpeakPermission
 
-// Module 14330 (useRequestToSpeakPermission)
+// Module 14354 (useRequestToSpeakPermission)
 import Constants from "Constants" /* 1071 */;
-import StageChannelActionCreators from "StageChannelActionCreators" /* 7949 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 7963 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -27,7 +27,7 @@ export function useRequestToSpeakPermission(id) {
   const items = [ChannelStore];
   const items1 = [id];
   const stateFromStores = obj.useStateFromStores(items, () => ChannelStore.getChannel(id), items1);
-  const obj2 = stateFromStores(5126);
+  const obj2 = stateFromStores(5141);
   const canEveryoneRoleResult = obj2.canEveryoneRole(Permissions.REQUEST_TO_SPEAK, stateFromStores);
   [tmp4, tmp5] = _slicedToArray(react.useState(canEveryoneRoleResult), 2);
   dependencyMap = tmp5;

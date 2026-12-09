@@ -1,58 +1,180 @@
-// Module ID: 10558
-// Function ID: 10559
+// Module ID: 10571
+// Function ID: 10572
 // Name: UserRow
-// Dependencies: [19, 17, 5190, 2170, 9755, 5038, 5572, 5131, 8960, 1071, 21, 1361, 5189, 575, 7957, 38, 10559, 10560, 5901, 10561, 7960, 9756, 504, 1188, 5711, 5245, 10565, 7613, 9870, 1113, 10586, 10587, 6826, 5725, 2159, 9047, 6742, 5762, 2124, 10589, 10590, 10079, 6680, 8411, 6496, 9303, 10404, 9233, 10592, 9314, 10593, 6802, 10612, 6803, 2]
+// Dependencies: [5, 19, 17, 5205, 2171, 9771, 5053, 5586, 5146, 8976, 1071, 21, 1361, 5204, 575, 7971, 38, 10572, 6599, 5915, 10573, 10574, 7974, 9772, 504, 1188, 5725, 5259, 10578, 7627, 9886, 1113, 10599, 10600, 6840, 5739, 2160, 9063, 6756, 5776, 2125, 10602, 10603, 10093, 6694, 8426, 6510, 9319, 10417, 9249, 10605, 9330, 10606, 6816, 10625, 6817, 2]
 
-// Module 10558 (UserRow)
+// Module 10571 (UserRow)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl14 from "intl" /* 1113 */;
-import asyncRequire from "asyncRequire" /* 2124 */;
-import utils_StringUtils from "utils/StringUtils" /* 2159 */;
-import UserUtils from "UserUtils" /* 5245 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import components_Button_Button from "components/Button/Button" /* 5725 */;
-import ToastUtils from "ToastUtils" /* 5901 */;
-import ChatIcon from "ChatIcon" /* 6742 */;
-import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 6826 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7957 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7960 */;
-import UserRowConstants from "UserRowConstants" /* 8960 */;
-import PhoneCallIcon from "PhoneCallIcon" /* 9047 */;
-import FriendSuggestionActionCreatorsDefault from "FriendSuggestionActionCreators" /* 9756 */;
-import BoostGemIcon2 from "BoostGemIcon" /* 10079 */;
-import PeopleUtilsDefault from "PeopleUtils" /* 10560 */;
-import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10561 */;
-import ActivityStatusDefault from "ActivityStatus" /* 10565 */;
-import ActionButtonDefault from "ActionButton" /* 10586 */;
-import XLargeIcon from "XLargeIcon" /* 10587 */;
-import CrownIcon2 from "CrownIcon" /* 10590 */;
+import asyncRequire from "asyncRequire" /* 2125 */;
+import utils_StringUtils from "utils/StringUtils" /* 2160 */;
+import UserUtils from "UserUtils" /* 5259 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import components_Button_Button from "components/Button/Button" /* 5739 */;
+import ToastUtils from "ToastUtils" /* 5915 */;
+import ChatIcon from "ChatIcon" /* 6756 */;
+import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 6840 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7971 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7974 */;
+import UserRowConstants from "UserRowConstants" /* 8976 */;
+import PhoneCallIcon from "PhoneCallIcon" /* 9063 */;
+import FriendSuggestionActionCreatorsDefault from "FriendSuggestionActionCreators" /* 9772 */;
+import BoostGemIcon2 from "BoostGemIcon" /* 10093 */;
+import PeopleUtilsDefault from "PeopleUtils" /* 10573 */;
+import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10574 */;
+import ActivityStatusDefault from "ActivityStatus" /* 10578 */;
+import ActionButtonDefault from "ActionButton" /* 10599 */;
+import XLargeIcon from "XLargeIcon" /* 10600 */;
+import CrownIcon2 from "CrownIcon" /* 10603 */;
+import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5190 */;
-import ApplicationStore from "ApplicationStore" /* 2170 */;
-import FriendSuggestionStore from "FriendSuggestionStore" /* 9755 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import PresenceStore from "PresenceStore" /* 5572 */;
-import RelationshipStore from "RelationshipStore" /* 5131 */;
+import AccessibilityStore from "AccessibilityStore" /* 5205 */;
+import ApplicationStore from "ApplicationStore" /* 2171 */;
+import FriendSuggestionStore from "FriendSuggestionStore" /* 9771 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import PresenceStore from "PresenceStore" /* 5586 */;
+import RelationshipStore from "RelationshipStore" /* 5146 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import PlatformUtils from "utils/PlatformUtils" /* 1361 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 const UserUtilsDefault = UserUtils;
-let channel;
+let _private, body, ensurePrivateChannelResult, v0;
 
-let closure_12;
 let closure_14;
 let closure_15;
 let closure_16;
+let closure_17;
+let closure_18;
 let map1;
 let obj3;
 let obj4;
 let tmp2;
 const native = tmp2(1188);
+function handleCall() {
+  return obj(...arguments);
+}
+let obj = function _handleCall() {
+  obj = _asyncToGenerator(async (arg0) => {
+    let closure_3;
+    const user = arg0;
+    let c5 = 0;
+    let c6 = 0;
+    let c4 = 0;
+    return (async (arg0, value) => {
+      if (c6 === 2) {
+        c6 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp3 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          return { value, done: true };
+        } else {
+          return { value: "JSON", done: null };
+        }
+      } else {
+        let tmp44;
+        try {
+          let closure_1;
+          c6 = 2;
+          if (0 === c5) {
+            if (arg0 === 1) {
+              c6 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c6 = 3;
+              return { value, done: true };
+            } else {
+              let closure_2 = tmp;
+              closure_1 = undefined;
+              _private = undefined;
+              tmp44 = undefined;
+              v0 = 1;
+              const obj6 = ChannelActionCreatorsDefault;
+              ensurePrivateChannelResult = obj6.ensurePrivateChannel(user.id);
+              c5 = 2;
+              c6 = 1;
+              return { value: ensurePrivateChannelResult, done: false };
+            }
+          } else {
+            if (1 === c5) {
+              v0 = 0;
+              body = tmp44;
+              ensurePrivateChannelResult = undefined;
+              if (body != null) {
+                body = body.body;
+                if (body != null) {
+                  ensurePrivateChannelResult = body.code;
+                }
+              }
+              if (ensurePrivateChannelResult === closure_130_13.QUARANTINED) {
+                ensurePrivateChannelResult = closure_130_1;
+                closure_130_1(closure_130_2[18])();
+              }
+              ensurePrivateChannelResult = closure_130_0(closure_130_2[19]).presentPrivateChannelOpenFailed;
+              closure_130_0(closure_130_2[19]);
+              const result = ensurePrivateChannelResult(body);
+            } else {
+              if (2 === c5) {
+                if (arg0 === 1) {
+                  c6 = 3;
+                  throw value;
+                } else if (arg0 === 2) {
+                  v0 = 0;
+                  c6 = 3;
+                  return { value, done: true };
+                } else {
+                  closure_1 = value;
+                  ensurePrivateChannelResult = closure_130_9.getChannel(closure_1);
+                  _private = ensurePrivateChannelResult;
+                  if (null != _private) {
+                    const tmp9 = closure_130_1(closure_130_2[16]);
+                    tmp9(_private.isPrivate(), "must be a DM");
+                    tmp44 = closure_130_1(closure_130_2[17])(_private, false);
+                    ensurePrivateChannelResult = tmp44.onPress;
+                    v0 = ensurePrivateChannelResult;
+                    if (!tmp44.inCall) {
+                      v0();
+                    }
+                    const obj8 = { recipientIds: user.id };
+                    const obj2 = closure_130_1(closure_130_2[15]);
+                    ensurePrivateChannelResult = obj2.openPrivateChannel(obj8);
+                    c5 = 3;
+                    c6 = 1;
+                    return { value: ensurePrivateChannelResult, done: false };
+                  }
+                }
+              } else if (arg0 === 1) {
+                c6 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                v0 = 0;
+                c6 = 3;
+                return { value, done: true };
+              }
+              v0 = 0;
+            }
+            c6 = 3;
+            return { value: "JSON", done: null };
+          }
+        } catch (tmp44) {
+          if (0 === v0) {
+            c6 = 3;
+            throw tmp44;
+          } else {
+            c5 = 1;
+          }
+        }
+      }
+    })();
+  });
+  return obj(...arguments);
+};
 function UserRowSubLabel(arg0) {
   let animate;
   let guildId;
@@ -65,7 +187,7 @@ function UserRowSubLabel(arg0) {
   let user;
   ({ user, type, applicationId: require } = arg0);
   ({ animate, isGameRelationship, guildId } = arg0);
-  const tmp = closure_20();
+  const tmp = closure_22();
   const items = [ApplicationStore];
   obj = get_initialized;
   const stateFromStores = obj.useStateFromStores(items, () => ApplicationStore.getApplication(require));
@@ -74,7 +196,7 @@ function UserRowSubLabel(arg0) {
       let tmp7;
       if (type !== constants.PENDING_OUTGOING) {
         const obj2 = { userId: user.id, guildId, textStyle: tmp.activityText, animate };
-        tmp7 = closure_14(ActivityStatusDefault, obj2);
+        tmp7 = closure_16(ActivityStatusDefault, obj2);
       }
       return tmp7;
     }
@@ -83,54 +205,53 @@ function UserRowSubLabel(arg0) {
     let tmp14Result;
     if (null == stateFromStores) {
       const obj3 = { style: tmp.gameIcon };
-      tmp14Result = closure_14(View, obj3);
+      tmp14Result = closure_16(View, obj3);
     } else {
       const obj4 = { style: tmp.gameContainer, children: items1 };
       const obj5 = { style: tmp.gameIcon, resizeMode: "contain", source: obj6, disableColor: true };
       const Icon = tmp2(1188).Icon;
       let str = stateFromStores.getIconURL(16);
-      const tmp14 = closure_15;
+      const tmp14 = closure_17;
       const tmp15 = View;
       if (str == null) {
         str = "";
       }
       obj6 = { uri: str };
-      items1 = [closure_14(Icon, obj5, stateFromStores.id), ];
+      items1 = [closure_16(Icon, obj5, stateFromStores.id), ];
       const obj7 = { lineClamp: 1, variant: "body-xs/medium", color: "text-subtle", children: stateFromStores.name };
-      items1[1] = closure_14(Text_Text.Text, obj7);
+      items1[1] = closure_16(Text_Text.Text, obj7);
       tmp14Result = tmp14(tmp15, obj4);
     }
     tmp9 = tmp14Result;
   } else {
     const obj8 = { lineClamp: 1, variant: "body-xs/medium", color: "text-muted", children: tmp2Result.getUserTag(user) };
-    const Text = tmp2(5711).Text;
+    const Text = tmp2(5725).Text;
     tmp2Result = UserUtils;
-    tmp9 = closure_14(Text, obj8);
+    tmp9 = closure_16(Text, obj8);
   }
   tmp7 = tmp9;
 }
 const View = react_native.View;
 const UserRowModes = UserRowConstants.UserRowModes;
-({ RelationshipTypes: closure_12, StatusTypes: map1 } = Constants);
-({ jsx: closure_14, jsxs: closure_15, Fragment: closure_16 } = Fragment);
-let obj;
+({ AbortCodes: map1, RelationshipTypes: closure_14, StatusTypes: closure_15 } = Constants);
+({ jsx: closure_16, jsxs: closure_17, Fragment: closure_18 } = Fragment);
+obj = undefined;
 if (PlatformUtils.isIOS()) {
-  obj = { lineHeight: "isArray" };
+  obj = { lineHeight: "guild" };
 }
-let closure_18 = { CALL: "call", MESSAGE: "message", ACCEPT: "accept", DECLINE: "decline", CANCEL: "cancel", ACCEPT_SUGGESTION: "accept-suggestion", IGNORE_SUGGESTION: "ignore-suggestion", TOGGLE: "toggle" };
+let closure_20 = { CALL: "call", MESSAGE: "message", ACCEPT: "accept", DECLINE: "decline", CANCEL: "cancel", ACCEPT_SUGGESTION: "accept-suggestion", IGNORE_SUGGESTION: "ignore-suggestion", TOGGLE: "toggle" };
 let createStyles = createStyles_mod;
-let closure_19 = createStyles.createStyles({ avatar: { flexShrink: 0, flexGrow: 0 }, actions: { flexDirection: "row" }, action: { marginLeft: 12, alignSelf: "center" }, buttonWrapper: { marginLeft: 8 }, labelContainer: { flexDirection: "row", alignItems: "center" }, roleDot: { marginRight: 4, paddingTop: 0 }, usernameLabelContainer: { display: "flex", flexDirection: "row", alignItems: "center", gap: 4 }, usernameLabel: { display: "flex", flexShrink: 1 } });
+let closure_21 = createStyles.createStyles({ avatar: { flexShrink: 0, flexGrow: 0 }, actions: { flexDirection: "row" }, action: { marginLeft: 12, alignSelf: "center" }, buttonWrapper: { marginLeft: 8 }, labelContainer: { flexDirection: "row", alignItems: "center" }, roleDot: { marginRight: 4, paddingTop: 0 }, usernameLabelContainer: { display: "flex", flexDirection: "row", alignItems: "center", gap: 4 }, usernameLabel: { display: "flex", flexShrink: 1 } });
 createStyles = createStyles_mod;
 let obj2 = { activityText: obj3, gameContainer: obj4, gameIcon: { width: 14, height: 14 } };
 obj3 = { color: nativeDefault.colors.TEXT_SUBTLE };
 createStyles = createStyles.createStyles;
 obj4 = { flexDirection: "row", gap: 4, cornerRadius: nativeDefault.radii.xs };
-let closure_20 = createStyles(obj2);
+let closure_22 = createStyles(obj2);
 const Friends_v2 = "Friends_v2";
 const memoResult = react.memo(function UserRow(type) {
   let accessibilityActions;
   let applicationId;
-  let guildId;
   let items15;
   let items17;
   let items18;
@@ -140,13 +261,14 @@ const memoResult = react.memo(function UserRow(type) {
   let stateFromStores;
   let tmp32;
   let tmp6Result6;
+  let trailing;
   let usernameColor;
   type = type.type;
   const user = type.user;
   let NONE = type.mode;
   if (NONE === undefined) {
-    let tmp = guildId;
-    NONE = guildId.NONE;
+    let tmp = trailing;
+    NONE = trailing.NONE;
   }
   let flag = type.selected;
   if (flag === undefined) {
@@ -165,8 +287,8 @@ const memoResult = react.memo(function UserRow(type) {
   const handleMessage = type.handleMessage;
   ({ nickname: stateFromStores, usernameColor } = type);
   ({ roleColors, premiumSince } = type);
-  guildId = type.guildId;
-  const trailing = type.trailing;
+  const guildId = type.guildId;
+  trailing = type.trailing;
   const subLabel = type.subLabel;
   const label = type.label;
   ({ accessibilityActions, onAccessibilityAction, applicationId } = type);
@@ -187,29 +309,29 @@ const memoResult = react.memo(function UserRow(type) {
     flag7 = false;
   }
   const merged = Object.assign(type, Object.assign({ type: 0, user: 0, mode: 0, selected: 0, disabled: 0, isOwner: 0, onPress: 0, onLongPress: 0, handleMessage: 0, nickname: 0, usernameColor: 0, roleColors: 0, premiumSince: 0, guildId: 0, trailing: 0, subLabel: 0, label: 0, accessibilityActions: 0, onAccessibilityAction: 0, applicationId: 0, isGameRelationship: 0, isNameplatedRow: 0, canShowDisplayNameStyles: 0, canShowDisplayNameStylesFont: 0 }));
-  let useReducedMotion;
-  let tmp3 = useReducedMotion();
+  let isMobileOnline;
+  let tmp3 = isMobileOnline();
   let closure_17 = tmp3;
   let tmp4 = user;
   let tmp5 = NONE;
-  const analyticsLocations = user(NONE[27])().analyticsLocations;
+  const analyticsLocations = user(NONE[29])().analyticsLocations;
   let tmp6 = type;
-  obj = type(NONE[22]);
-  let items = [onPress];
-  const stateFromStoresObject = obj.useStateFromStoresObject(items, () => ({ useReducedMotion: onPress.useReducedMotion, roleStyle: onPress.roleStyle }));
-  useReducedMotion = stateFromStoresObject.useReducedMotion;
+  obj = type(NONE[24]);
+  let items = [onLongPress];
+  const stateFromStoresObject = obj.useStateFromStoresObject(items, () => ({ useReducedMotion: onLongPress.useReducedMotion, roleStyle: onLongPress.roleStyle }));
+  const useReducedMotion = stateFromStoresObject.useReducedMotion;
   const roleStyle = stateFromStoresObject.roleStyle;
-  let obj2 = type(NONE[22]);
-  let items1 = [usernameColor];
+  let obj2 = type(NONE[24]);
+  let items1 = [premiumSince];
   const stateFromStoresObject1 = obj2.useStateFromStoresObject(items1, () => {
     obj = { isMobileOnline: PresenceStore.isMobileOnline(user.id), isVROnline: PresenceStore.isVROnline(user.id), status: PresenceStore.getStatus(user.id) };
     return obj;
   });
-  const isMobileOnline = stateFromStoresObject1.isMobileOnline;
+  isMobileOnline = stateFromStoresObject1.isMobileOnline;
   const isVROnline = stateFromStoresObject1.isVROnline;
   const status = stateFromStoresObject1.status;
-  let obj3 = type(NONE[22]);
-  let items2 = [premiumSince];
+  let obj3 = type(NONE[24]);
+  let items2 = [guildId];
   stateFromStores = obj3.useStateFromStores(items2, () => {
     let tmp = stateFromStores;
     if (stateFromStores == null) {
@@ -221,25 +343,25 @@ const memoResult = react.memo(function UserRow(type) {
     }
     return tmp;
   });
-  let obj4 = type(NONE[22]);
-  const items3 = [handleMessage];
+  let obj4 = type(NONE[24]);
+  const items3 = [stateFromStores];
   const stateFromStores1 = obj4.useStateFromStores(items3, () => FriendSuggestionStore.getSuggestion(user.id));
-  let obj5 = type(NONE[28]);
+  let obj5 = type(NONE[30]);
   const avatarDecoration = obj5.useAvatarDecoration(user, guildId);
-  let obj6 = flag2;
+  let obj6 = flag3;
   const items4 = [user, onPress];
-  const callback = flag2.useCallback(() => {
+  const callback = flag3.useCallback(() => {
     if (onPress != null) {
       tmp(user);
     }
   }, items4);
-  let closure_26 = flag2.useRef(user);
+  let closure_26 = flag3.useRef(user);
   const items5 = [user];
-  const effect = flag2.useEffect(() => {
+  const effect = flag3.useEffect(() => {
     closure_26.current = user;
   }, items5);
   const items6 = [NONE, type, user, handleMessage, applicationId, tmp3];
-  const memo = flag2.useMemo(() => {
+  const memo = flag3.useMemo(() => {
     let Button;
     let JFJ8Cg;
     let JFJ8Cg2;
@@ -297,15 +419,15 @@ const memoResult = react.memo(function UserRow(type) {
       return obj2;
     } else {
       let tmp9;
-      if (trailing.PENDING_INCOMING === type) {
-        let obj3 = { name: analyticsLocations.DECLINE, label: formatToPlainString3(prop, obj4) };
+      if (label.PENDING_INCOMING === type) {
+        let obj3 = { name: roleStyle.DECLINE, label: formatToPlainString3(prop, obj4) };
         const push3 = items.push;
         const intl6 = intl14.intl;
         formatToPlainString3 = intl6.formatToPlainString;
         obj4 = { name: obj15.getName(user) };
         prop = intl14.t["C9Xe6+"];
         obj15 = UserUtilsDefault;
-        let obj5 = { name: analyticsLocations.ACCEPT, label: formatToPlainString4(v6p0yBo, obj6) };
+        let obj5 = { name: roleStyle.ACCEPT, label: formatToPlainString4(v6p0yBo, obj6) };
         const intl7 = intl14.intl;
         formatToPlainString4 = intl7.formatToPlainString;
         obj6 = { name: obj18.getName(user) };
@@ -321,15 +443,15 @@ const memoResult = react.memo(function UserRow(type) {
                 const current = closure_1_26.current;
                 if (null != applicationId) {
                   const obj2 = { userId: current.id, applicationId: tmp };
-                  const obj4 = user(NONE[19]);
+                  const obj4 = user(NONE[21]);
                   const result = obj4.cancelGameFriendRequest(obj2);
-                  const obj6 = type(NONE[18]);
+                  const obj6 = type(NONE[19]);
                   const result1 = obj6.presentGameFriendRequestIgnoredToast();
                 } else {
-                  const obj5 = { location: isMobileOnline };
-                  obj = user(NONE[20]);
+                  const obj5 = { location: status };
+                  obj = user(NONE[22]);
                   obj.cancelFriendRequest(current.id, obj5);
-                  const obj3 = type(NONE[18]);
+                  const obj3 = type(NONE[19]);
                   const result2 = obj3.presentFriendRequestIgnoredToast();
                 }
               },
@@ -341,7 +463,7 @@ const memoResult = react.memo(function UserRow(type) {
         obj10 = { name: obj22.getName(user) };
         prop1 = intl14.t["C9Xe6+"];
         obj22 = UserUtilsDefault;
-        items1 = [gesture(tmp32, obj9), ];
+        items1 = [authStore3(tmp32, obj9), ];
         const obj11 = {
           styles: closure_17.action,
           IconComponent: CheckmarkLargeIcon.CheckmarkLargeIcon,
@@ -349,17 +471,17 @@ const memoResult = react.memo(function UserRow(type) {
           onPress() {
                 let closure_0 = applicationId;
                 const current = closure_1_26.current;
-                obj = user(NONE[17]);
+                obj = user(NONE[20]);
                 let obj2 = {
                   userId: current.id,
                   applicationId,
-                  location: isMobileOnline,
+                  location: status,
                   onSuccess() {
                     if (null != closure_0) {
-                      const obj2 = closure_2_0(closure_2_2[18]);
+                      const obj2 = closure_2_0(closure_2_2[19]);
                       const result = obj2.presentGameFriendRequestAcceptedToast();
                     } else {
-                      obj = closure_2_0(closure_2_2[18]);
+                      obj = closure_2_0(closure_2_2[19]);
                       const result1 = obj.presentFriendRequestAcceptedToast();
                     }
                   }
@@ -374,18 +496,18 @@ const memoResult = react.memo(function UserRow(type) {
         obj13 = { name: obj25.getName(user) };
         v6p0yBo1 = intl14.t["6p0yBo"];
         obj25 = UserUtilsDefault;
-        items1[1] = gesture(tmp34, obj11);
-        tmp9 = applicationId(View, obj7);
-      } else if (trailing.PENDING_OUTGOING === type) {
+        items1[1] = authStore3(tmp34, obj11);
+        tmp9 = authStore4(View, obj7);
+      } else if (label.PENDING_OUTGOING === type) {
         const push2 = items.push;
-        const obj14 = { name: analyticsLocations.CANCEL, label: formatToPlainString(JFJ8Cg, obj16) };
+        const obj14 = { name: roleStyle.CANCEL, label: formatToPlainString(JFJ8Cg, obj16) };
         const intl4 = intl14.intl;
         formatToPlainString = intl4.formatToPlainString;
         obj16 = { name: obj8.getName(user) };
         JFJ8Cg = intl14.t.JFJ8Cg;
         obj8 = UserUtilsDefault;
         push2(obj14);
-        const obj17 = { style: closure_17.actions, children: gesture(tmp19, obj19) };
+        const obj17 = { style: closure_17.actions, children: authStore3(tmp19, obj19) };
         obj19 = {
           styles: closure_17.action,
           IconComponent: XLargeIcon.XLargeIcon,
@@ -394,15 +516,15 @@ const memoResult = react.memo(function UserRow(type) {
                 const current = closure_1_26.current;
                 if (null != applicationId) {
                   const obj2 = { userId: current.id, applicationId: tmp };
-                  const obj4 = user(NONE[19]);
+                  const obj4 = user(NONE[21]);
                   const result = obj4.cancelGameFriendRequest(obj2);
-                  const obj6 = type(NONE[18]);
+                  const obj6 = type(NONE[19]);
                   const result1 = obj6.presentGameFriendRequestIgnoredToast();
                 } else {
-                  const obj5 = { location: isMobileOnline };
-                  obj = user(NONE[20]);
+                  const obj5 = { location: status };
+                  obj = user(NONE[22]);
                   obj.cancelFriendRequest(current.id, obj5);
-                  const obj3 = type(NONE[18]);
+                  const obj3 = type(NONE[19]);
                   const result2 = obj3.presentFriendRequestIgnoredToast();
                 }
               },
@@ -414,19 +536,17 @@ const memoResult = react.memo(function UserRow(type) {
         obj20 = { name: obj12.getName(user) };
         JFJ8Cg2 = intl14.t.JFJ8Cg;
         obj12 = UserUtilsDefault;
-        tmp9 = gesture(View, obj17);
-      } else if (trailing.SUGGESTION === type) {
-        obj = { name: analyticsLocations.ACCEPT_SUGGESTION, label: intl.string(intl14.t["ed99+i"]) };
-        let tmp = analyticsLocations;
-        let tmp2 = require;
-        let tmp3 = dependencyMap;
+        tmp9 = authStore3(View, obj17);
+      } else if (label.SUGGESTION === type) {
+        obj = { name: roleStyle.ACCEPT_SUGGESTION, label: intl.string(intl14.t["ed99+i"]) };
+        const tmp = roleStyle;
         const push = items.push;
         intl = intl14.intl;
-        const obj21 = { name: analyticsLocations.IGNORE_SUGGESTION, label: intl2.string(intl14.t["Tw3a/R"]) };
+        const obj21 = { name: roleStyle.IGNORE_SUGGESTION, label: intl2.string(intl14.t["Tw3a/R"]) };
         intl2 = intl14.intl;
         push(obj, obj21);
-        const obj23 = { style: closure_17.actions, children: gesture(View, obj24) };
-        obj24 = { style: closure_17.buttonWrapper, children: gesture(Button, obj26) };
+        const obj23 = { style: closure_17.actions, children: authStore3(View, obj24) };
+        obj24 = { style: closure_17.buttonWrapper, children: authStore3(Button, obj26) };
         obj26 = {
           variant: "secondary",
           size: "sm",
@@ -435,27 +555,27 @@ const memoResult = react.memo(function UserRow(type) {
                 let obj3;
                 const current = closure_1_26.current;
                 const obj2 = { userId: current.id, context: obj3, type: "JSON", fromFriendSuggestion: null };
-                obj3 = { location: isMobileOnline };
-                obj = user(NONE[20]);
+                obj3 = { location: status };
+                obj = user(NONE[22]);
                 obj.addRelationship(obj2);
-                const obj4 = type(NONE[18]);
+                const obj4 = type(NONE[19]);
                 const result = obj4.presentAddedFriendToast();
               }
         };
         Button = components_Button_Button.Button;
         truncateText = utils_StringUtils.truncateText;
         intl3 = intl14.intl;
-        tmp9 = gesture(View, obj23);
+        tmp9 = authStore3(View, obj23);
       } else {
         const FRIEND = tmp37.FRIEND;
         const push4 = items.push;
-        const obj27 = { name: analyticsLocations.CALL, label: formatToPlainString7(Q75ddl, obj28) };
+        const obj27 = { name: roleStyle.CALL, label: formatToPlainString7(Q75ddl, obj28) };
         const intl10 = intl14.intl;
         formatToPlainString7 = intl10.formatToPlainString;
         obj28 = { name: obj30.getName(user) };
         Q75ddl = intl14.t.Q75ddl;
         obj30 = UserUtilsDefault;
-        const obj29 = { name: analyticsLocations.MESSAGE, label: formatToPlainString8(zFfSFQ, obj31) };
+        const obj29 = { name: roleStyle.MESSAGE, label: formatToPlainString8(zFfSFQ, obj31) };
         const intl11 = intl14.intl;
         formatToPlainString8 = intl11.formatToPlainString;
         obj31 = { name: obj33.getName(user) };
@@ -468,25 +588,7 @@ const memoResult = react.memo(function UserRow(type) {
           IconComponent: PhoneCallIcon.PhoneCallIcon,
           type: "neutral",
           onPress() {
-                const current = closure_1_26.current;
-                obj = user(NONE[14]);
-                const ensurePrivateChannelResult = obj.ensurePrivateChannel(current.id);
-                ensurePrivateChannelResult.then((result) => {
-                  channel = channel.getChannel(result);
-                  if (null != channel) {
-                    const tmp3 = closure_2_1(closure_2_2[15]);
-                    tmp3(channel.isPrivate(), "must be a DM");
-                    const obj2 = closure_2_1(closure_2_2[16])(channel, false);
-                    const tmp = closure_2_1;
-                    const tmp2 = closure_2_2;
-                    if (!obj2.inCall) {
-                      obj2.onPress();
-                    }
-                    obj = { recipientIds: current.id };
-                    const tmpResult = tmp(tmp2[14]);
-                    tmpResult.openPrivateChannel(obj);
-                  }
-                });
+                return stateFromStores1(closure_1_26.current);
               },
           accessibilityLabel: formatToPlainString9(Q75ddl2, obj35)
         };
@@ -496,7 +598,7 @@ const memoResult = react.memo(function UserRow(type) {
         obj35 = { name: obj37.getName(user) };
         Q75ddl2 = intl14.t.Q75ddl;
         obj37 = UserUtilsDefault;
-        items2 = [gesture(tmp48, obj34), ];
+        items2 = [authStore3(tmp48, obj34), ];
         const obj36 = {
           styles: closure_17.action,
           IconComponent: ChatIcon.ChatIcon,
@@ -516,8 +618,8 @@ const memoResult = react.memo(function UserRow(type) {
         obj38 = { name: obj40.getName(user) };
         zFfSFQ2 = intl14.t.zFfSFQ;
         obj40 = UserUtilsDefault;
-        items2[1] = gesture(tmp49, obj36);
-        tmp9 = applicationId(View, obj32);
+        items2[1] = authStore3(tmp49, obj36);
+        tmp9 = authStore4(View, obj32);
       }
       return { accessibilityActions: items, actions: tmp9 };
     }
@@ -526,47 +628,29 @@ const memoResult = react.memo(function UserRow(type) {
   const items7 = [user, handleMessage, applicationId];
   const accessibilityActions2 = memo.accessibilityActions;
   const items8 = [onLongPress, user, analyticsLocations];
-  const callback1 = flag2.useCallback((nativeEvent) => {
+  const callback1 = flag3.useCallback((nativeEvent) => {
     let obj7;
     const actionName = nativeEvent.nativeEvent.actionName;
-    if (analyticsLocations.CALL === actionName) {
-      let closure_0 = user;
-      const obj14 = ChannelActionCreatorsDefault;
-      const ensurePrivateChannelResult = obj14.ensurePrivateChannel(user.id);
-      ensurePrivateChannelResult.then((result) => {
-        channel = channel.getChannel(result);
-        if (null != channel) {
-          const tmp3 = closure_2_1(closure_2_2[15]);
-          tmp3(channel.isPrivate(), "must be a DM");
-          const obj2 = closure_2_1(closure_2_2[16])(channel, false);
-          const tmp = closure_2_1;
-          const tmp2 = closure_2_2;
-          if (!obj2.inCall) {
-            obj2.onPress();
-          }
-          obj = { recipientIds: current.id };
-          const tmpResult = tmp(tmp2[14]);
-          tmpResult.openPrivateChannel(obj);
-        }
-      });
-    } else if (analyticsLocations.MESSAGE === actionName) {
+    if (roleStyle.CALL === actionName) {
+      return handleCall(user);
+    } else if (roleStyle.MESSAGE === actionName) {
       let tmp33Result;
       if (handleMessage != null) {
         tmp33Result = tmp33(user);
       }
       return tmp33Result;
-    } else if (analyticsLocations.ACCEPT === actionName) {
-      closure_0 = applicationId;
+    } else if (roleStyle.ACCEPT === actionName) {
+      let closure_0 = applicationId;
       const obj3 = {
         userId: user.id,
         applicationId,
         location: Friends_v2,
         onSuccess() {
             if (null != closure_0) {
-              const obj2 = closure_2_0(closure_2_2[18]);
+              const obj2 = closure_2_0(closure_2_2[19]);
               const result = obj2.presentGameFriendRequestAcceptedToast();
             } else {
-              obj = closure_2_0(closure_2_2[18]);
+              obj = closure_2_0(closure_2_2[19]);
               const result1 = obj.presentFriendRequestAcceptedToast();
             }
           }
@@ -574,16 +658,16 @@ const memoResult = react.memo(function UserRow(type) {
       const obj12 = PeopleUtilsDefault;
       const result = obj12.maybeConfirmFriendRequestAccept(obj3);
     } else {
-      if (analyticsLocations.DECLINE !== actionName) {
-        if (analyticsLocations.CANCEL !== actionName) {
-          if (analyticsLocations.ACCEPT_SUGGESTION === actionName) {
+      if (roleStyle.DECLINE !== actionName) {
+        if (roleStyle.CANCEL !== actionName) {
+          if (roleStyle.ACCEPT_SUGGESTION === actionName) {
             const obj4 = { userId: user.id, context: obj7, type: "JSON", fromFriendSuggestion: null };
             obj7 = { location: Friends_v2 };
             const obj2 = RelationshipActionCreatorsDefault;
             obj2.addRelationship(obj4);
             const obj5 = ToastUtils;
             const result1 = obj5.presentAddedFriendToast();
-          } else if (analyticsLocations.IGNORE_SUGGESTION === actionName) {
+          } else if (roleStyle.IGNORE_SUGGESTION === actionName) {
             obj = FriendSuggestionActionCreatorsDefault;
             obj.ignore(user.id);
           }
@@ -604,11 +688,11 @@ const memoResult = react.memo(function UserRow(type) {
       }
     }
   }, items7);
-  const callback2 = flag2.useCallback(() => {
+  const callback2 = flag3.useCallback(() => {
     let localUser;
     let sourceAnalyticsLocations;
     if (null == onLongPress) {
-      const promise = asyncRequire(5762, dependencyMap.paths);
+      const promise = asyncRequire(5776, dependencyMap.paths);
       promise.then((result) => {
         obj = { userId: localUser.id, localUser, sourceAnalyticsLocations };
         return result.default(obj);
@@ -617,10 +701,10 @@ const memoResult = react.memo(function UserRow(type) {
       tmp(user);
     }
   }, items8);
-  let obj7 = type(NONE[39]);
+  let obj7 = type(NONE[41]);
   const nameplate = obj7.useNameplate({ user, guildId });
   const items9 = [usernameColor, roleStyle];
-  const memo1 = flag2.useMemo(() => {
+  const memo1 = flag3.useMemo(() => {
     let tmp2;
     if (null != usernameColor) {
       if ("username" === roleStyle) {
@@ -633,18 +717,18 @@ const memoResult = react.memo(function UserRow(type) {
   const items10 = [tmp3.avatar, user, guildId, status, isMobileOnline, isVROnline, avatarDecoration];
   const items11 = [label, type, , , ];
   let name;
-  const memo2 = flag2.useMemo(() => {
+  const memo2 = flag3.useMemo(() => {
     let tmp4;
     obj = { style: closure_17.avatar, user, guildId, status: tmp4, isMobileOnline, isVROnline, size: native.AvatarSizes.REFRESH_MEDIUM_32, avatarDecoration, autoStatusCutout: true };
     tmp4 = null;
     const Avatar = native.Avatar;
-    const tmp = gesture;
-    if (map1.OFFLINE !== status) {
+    const tmp = authStore3;
+    if (applicationId.OFFLINE !== status) {
       tmp4 = status;
     }
     return tmp(Avatar, obj);
   }, items10);
-  const useMemo = flag2.useMemo;
+  const useMemo = flag3.useMemo;
   if (stateFromStores1 != null) {
     name = stateFromStores1.name;
   }
@@ -655,7 +739,7 @@ const memoResult = react.memo(function UserRow(type) {
     let tmp = label;
     if (undefined === label) {
       let name;
-      if (type === trailing.SUGGESTION) {
+      if (type === label.SUGGESTION) {
         let name1;
         if (stateFromStores1 != null) {
           name1 = tmp4.name;
@@ -678,19 +762,19 @@ const memoResult = react.memo(function UserRow(type) {
   const memo4 = obj6.useMemo(() => {
     if (undefined === label) {
       let tmp5 = null;
-      const tmp = closure_15;
-      const tmp2 = authStore3;
+      const tmp = authStore4;
+      const tmp2 = closure_18;
       if (flag3) {
         obj = { size: "xs", color: nativeDefault.colors.TEXT_FEEDBACK_WARNING };
         const CrownIcon = CrownIcon2.CrownIcon;
-        tmp5 = gesture(CrownIcon, obj);
+        tmp5 = authStore3(CrownIcon, obj);
       }
       const items = [tmp5, ];
       let tmp11 = null;
       if (null != premiumSince) {
         const obj2 = { size: "xs", color: nativeDefault.unsafe_rawColors.GUILD_BOOSTING_PINK };
         const BoostGemIcon = BoostGemIcon2.BoostGemIcon;
-        tmp11 = gesture(BoostGemIcon, obj2);
+        tmp11 = authStore3(BoostGemIcon, obj2);
       }
       const obj3 = { children: items };
       items[1] = tmp11;
@@ -702,7 +786,7 @@ const memoResult = react.memo(function UserRow(type) {
     let tmp = subLabel;
     if (undefined === subLabel) {
       obj = { user, type, animate: !useReducedMotion, isGameRelationship: flag4, guildId, applicationId };
-      tmp = gesture(UserRowSubLabel, obj);
+      tmp = authStore3(UserRowSubLabel, obj);
     }
     return tmp;
   }, items13);
@@ -721,8 +805,8 @@ const memoResult = react.memo(function UserRow(type) {
     }
     return tmp;
   }, items14);
-  let tmp25 = tmp4(tmp5[42])(guildId, user.id);
-  const tmp6Result = tmp6(tmp5[43]);
+  let tmp25 = tmp4(tmp5[44])(guildId, user.id);
+  const tmp6Result = tmp6(tmp5[45]);
   const processColorStringsArray = tmp6Result.useProcessColorStringsArray(roleColors);
   if (tmp25) {
     tmp25 = "username" === roleStyle;
@@ -731,17 +815,17 @@ const memoResult = react.memo(function UserRow(type) {
     tmp25 = processColorStringsArray.length > 1;
   }
   let obj8 = { userId: user.id, guildId };
-  const tmp26 = tmp4(tmp5[44])(obj8);
-  const tmp6Result4 = tmp6(tmp5[45]);
+  const tmp26 = tmp4(tmp5[46])(obj8);
+  const tmp6Result4 = tmp6(tmp5[47]);
   const displayNameStylesFont = tmp6Result4.useDisplayNameStylesFont({ displayNameStyles: tmp26 });
-  const tmp6Result5 = tmp6(tmp5[25]);
+  const tmp6Result5 = tmp6(tmp5[27]);
   const humanizeStatusResult = tmp6Result5.humanizeStatus(status, { isMobile: isMobileOnline, isVR: isVROnline });
   let formatToPlainStringResult;
   if (typeof memo3 === "string") {
     if (null != humanizeStatusResult) {
-      let intl = tmp6(tmp5[29]).intl;
+      let intl = tmp6(tmp5[31]).intl;
       let obj9 = { label: memo3, status: humanizeStatusResult };
-      formatToPlainStringResult = intl.formatToPlainString(tmp6(tmp5[29]).t["/6mw10"], obj9);
+      formatToPlainStringResult = intl.formatToPlainString(tmp6(tmp5[31]).t["/6mw10"], obj9);
     }
   }
   let obj10 = { lineClamp: 1, variant: "body-md/semibold" };
@@ -754,30 +838,30 @@ const memoResult = react.memo(function UserRow(type) {
       if (null == guildId) {
         let obj12 = { userId: user.id, userName: memo3, style: items15, defaultColor: "mobile-text-heading-primary", accessibilityLabel: formatToPlainStringResult };
         items15 = [tmp3.usernameLabel, memo1];
-        const tmp4Result = tmp4(tmp5[46]);
+        const tmp4Result = tmp4(tmp5[48]);
         const merged1 = Object.assign(obj10);
-        tmp32Result6 = label(tmp4Result, obj12);
-        tmp32 = label;
+        tmp32Result6 = flag4(tmp4Result, obj12);
+        tmp32 = flag4;
       }
       const items16 = [tmp32Result6, memo4, , ];
       if (user.bot) {
         let obj13 = { verified: user.isVerifiedBot(), type: tmp6Result6.getBotTagTypeFromUser(user) };
-        const tmp4Result2 = tmp4(tmp5[47]);
-        tmp6Result6 = tmp6(tmp5[48]);
+        const tmp4Result2 = tmp4(tmp5[49]);
+        tmp6Result6 = tmp6(tmp5[50]);
         tmp32Result = tmp32(tmp4Result2, obj13);
       } else {
         let obj14 = { userId: user.id };
-        tmp32Result = tmp32(tmp4(tmp5[49]), obj14);
+        tmp32Result = tmp32(tmp4(tmp5[51]), obj14);
       }
       items16[2] = tmp32Result;
       let tmp32Result4 = null != guildId;
       if (tmp32Result4) {
         let obj15 = { guildId, userId: user.id };
-        tmp32Result4 = tmp32(tmp4(tmp5[50]), obj15);
+        tmp32Result4 = tmp32(tmp4(tmp5[52]), obj15);
       }
       items16[3] = tmp32Result4;
       obj11.children = items16;
-      const tmp30Result = applicationId(flag3, obj11);
+      const tmp30Result = closure_17(onPress, obj11);
       let tmp45 = "dot" !== roleStyle;
       if (!tmp45) {
         tmp45 = null == usernameColor && null == roleColors;
@@ -786,7 +870,7 @@ const memoResult = react.memo(function UserRow(type) {
       let tmp30Result2 = tmp30Result;
       if (!tmp45) {
         let obj16 = { style: tmp3.labelContainer, children: items17 };
-        const RoleDot = tmp6(tmp5[23]).RoleDot;
+        const RoleDot = tmp6(tmp5[25]).RoleDot;
         if (usernameColor == null) {
           usernameColor = null;
         }
@@ -807,36 +891,36 @@ const memoResult = react.memo(function UserRow(type) {
       if (onAccessibilityAction == null) {
         onAccessibilityAction = callback1;
       }
-      if (NONE === guildId.TOGGLE) {
+      if (NONE === trailing.TOGGLE) {
         let obj19 = { checked: flag };
-        const TableCheckboxRow = tmp6(tmp5[51]).TableCheckboxRow;
+        const TableCheckboxRow = tmp6(tmp5[53]).TableCheckboxRow;
         const merged3 = Object.assign(obj18);
         tmp32Result5 = tmp32(TableCheckboxRow, obj19);
       } else {
         if (null != nameplate) {
           if (flag5) {
             let obj20 = { trailing: memo6, nameplate };
-            const UserNameplateRow = tmp6(tmp5[52]).UserNameplateRow;
+            const UserNameplateRow = tmp6(tmp5[54]).UserNameplateRow;
             const merged4 = Object.assign(obj18);
             tmp32Result5 = tmp32(UserNameplateRow, obj20);
           }
         }
         let obj21 = { trailing: memo6 };
-        const TableRow = tmp6(tmp5[53]).TableRow;
+        const TableRow = tmp6(tmp5[55]).TableRow;
         const merged5 = Object.assign(obj18);
         tmp32Result5 = tmp32(TableRow, obj21);
       }
       return tmp32Result5;
     }
   }
-  tmp32 = label;
+  tmp32 = flag4;
   let tmp33;
-  const Text = tmp6(tmp5[24]).Text;
+  const Text = tmp6(tmp5[26]).Text;
   if (tmp25) {
     tmp33 = processColorStringsArray;
   }
   let obj22 = { gradientColors: tmp33, color: "mobile-text-heading-primary", style: items18, accessibilityLabel: formatToPlainStringResult, children: memo3 };
-  items18 = [tmp3.usernameLabel, null != guildId && closure_17, memo1, ];
+  items18 = [tmp3.usernameLabel, null != guildId && useReducedMotion, memo1, ];
   if (flag7) {
     flag7 = null != displayNameStylesFont;
   }

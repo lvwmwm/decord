@@ -1,10 +1,10 @@
-// Module ID: 12926
-// Function ID: 12927
+// Module ID: 12951
+// Function ID: 12952
 // Name: useActivityShelfItemsSorting
-// Dependencies: [19, 5018, 12160, 1381, 2122, 2]
+// Dependencies: [19, 5033, 12195, 1381, 2123, 2]
 // Exports: default
 
-// Module 12926 (useActivityShelfItemsSorting)
+// Module 12951 (useActivityShelfItemsSorting)
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

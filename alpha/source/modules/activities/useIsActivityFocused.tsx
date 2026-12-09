@@ -1,13 +1,13 @@
-// Module ID: 9865
-// Function ID: 9866
+// Module ID: 9881
+// Function ID: 9882
 // Name: useIsActivityFocused
-// Dependencies: [5383, 5037, 9866, 504, 2]
+// Dependencies: [5397, 5052, 9882, 504, 2]
 // Exports: default, isActivityFocused
 
-// Module 9865 (useIsActivityFocused)
-import ChannelRTCParticipants from "ChannelRTCParticipants" /* 9866 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5383 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5037 */;
+// Module 9881 (useIsActivityFocused)
+import ChannelRTCParticipants from "ChannelRTCParticipants" /* 9882 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5397 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5052 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

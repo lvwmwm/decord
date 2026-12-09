@@ -1,34 +1,34 @@
-// Module ID: 18516
-// Function ID: 18517
+// Module ID: 18541
+// Function ID: 18542
 // Name: FavoritesGuildChannelList
-// Dependencies: [32, 19, 5037, 5765, 5821, 6113, 5123, 5042, 7565, 5038, 9727, 5060, 5121, 5382, 5092, 6049, 5041, 5120, 5051, 9734, 1082, 9728, 1197, 10751, 12, 10750, 1257, 10737, 2]
+// Dependencies: [32, 19, 5052, 5779, 5835, 6127, 5138, 5057, 7579, 5053, 9743, 5075, 5136, 5396, 5107, 6063, 5056, 5135, 5066, 9750, 1082, 9744, 1197, 10764, 12, 10763, 1257, 10750, 2]
 // Exports: useFavoritesGuildChannelList
 
-// Module 18516 (FavoritesGuildChannelList)
+// Module 18541 (FavoritesGuildChannelList)
 import Constants from "Constants" /* 1082 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import createFavoritesGuildChannelRecord from "createFavoritesGuildChannelRecord" /* 5120 */;
-import ChannelListState from "ChannelListState" /* 9728 */;
-import GuildSidebarConstants from "GuildSidebarConstants" /* 9734 */;
-import LazyLoadedThreadManagerDefault from "LazyLoadedThreadManager" /* 10751 */;
+import createFavoritesGuildChannelRecord from "createFavoritesGuildChannelRecord" /* 5135 */;
+import ChannelListState from "ChannelListState" /* 9744 */;
+import GuildSidebarConstants from "GuildSidebarConstants" /* 9750 */;
+import LazyLoadedThreadManagerDefault from "LazyLoadedThreadManager" /* 10764 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5037 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5765 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5821 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6113 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5123 */;
-import ChannelRecord from "ChannelRecord" /* 5042 */;
-import CategoryCollapseStore from "CategoryCollapseStore" /* 7565 */;
-import ChannelStore_mod from "ChannelStore" /* 5038 */;
-import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9727 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import PermissionStore from "PermissionStore" /* 5121 */;
-import ReadStateStore from "ReadStateStore" /* 5382 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6049 */;
-import FavoriteStore from "FavoriteStore" /* 5041 */;
-import FavoritesConstants from "FavoritesConstants" /* 5051 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5052 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5779 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5835 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6127 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5138 */;
+import ChannelRecord from "ChannelRecord" /* 5057 */;
+import CategoryCollapseStore from "CategoryCollapseStore" /* 7579 */;
+import ChannelStore_mod from "ChannelStore" /* 5053 */;
+import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9743 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import PermissionStore from "PermissionStore" /* 5136 */;
+import ReadStateStore from "ReadStateStore" /* 5396 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6063 */;
+import FavoriteStore from "FavoriteStore" /* 5056 */;
+import FavoritesConstants from "FavoritesConstants" /* 5066 */;
 import size from "module_2" /* 2 */;
 
 let categoryRecord, closure_7, dependencyMap, id, limit, set, withSuggestionsNotice;
@@ -92,7 +92,7 @@ function computeFavoritesState(favoriteChannels, arg1) {
   let closure_12;
   let closure_3;
   let closure_4;
-  const f135504 = (arg0) => {
+  const f135897 = (arg0) => {
     let position;
     let record;
     let sum;
@@ -129,7 +129,7 @@ function computeFavoritesState(favoriteChannels, arg1) {
     let tmp2 = FavoriteStore;
     favoriteChannels = FavoriteStore.getFavoriteChannels();
   }
-  let obj2 = favoriteChannels(10750);
+  let obj2 = favoriteChannels(10763);
   set = new Set(obj2.getAutoAddedThreadsCategoryIds(favoriteChannels));
   const isGuildCollapsedResult = UserGuildSettingsStore.isGuildCollapsed(id);
   dependencyMap = isGuildCollapsedResult;
@@ -272,14 +272,14 @@ function computeFavoritesState(favoriteChannels, arg1) {
           activeJoinedUnreadThreadsForParent = closure_3_6.getActiveJoinedRelevantThreadsForParent(isPrivate.guild_id, isPrivate.id);
         });
         const found = mapped.filter(favoriteChannels(_undefined[26]).isNotNullish);
-        const iter = found.sortBy(f135504);
+        const iter = found.sortBy(f135897);
         closure_7 = iter.value();
       }
       return closure_7;
     },
     set: undefined
   });
-  let obj5 = favoriteChannels(10737);
+  let obj5 = favoriteChannels(10750);
   const favoritesCategories = obj5.getFavoritesCategories(favoriteChannels);
   let found = favoritesCategories.filter((id) => null != id.id);
   let mapped = found.map((id) => {
@@ -416,7 +416,7 @@ function computeFavoritesState(favoriteChannels, arg1) {
               });
               let tmp4 = items;
               const found = mapped.filter(items(_undefined[26]).isNotNullish);
-              const iter = found.sortBy(f135504);
+              const iter = found.sortBy(f135897);
               closure_1 = iter.value();
             }
             return closure_1;
@@ -688,7 +688,7 @@ export function useFavoritesGuildChannelList(arg0) {
   let c0;
   let flag2 = false;
   const tmp5 = getMissingFavoriteThreadIds({ limit: 1, includeLoading: true }).length > 0;
-  if (obj2.getSections().length <= flag(9728).SECTION_INDEX_FIRST_NAMED_CATEGORY) {
+  if (obj2.getSections().length <= flag(9744).SECTION_INDEX_FIRST_NAMED_CATEGORY) {
     c0 = false;
     obj2.forEachShownChannel(() => {
       c0 = true;

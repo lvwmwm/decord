@@ -1,21 +1,21 @@
-// Module ID: 9833
-// Function ID: 9834
+// Module ID: 9849
+// Function ID: 9850
 // Name: IosAttributionImpressionRegistry
-// Dependencies: [5, 9834, 3, 9831, 9835, 9836, 2]
+// Dependencies: [5, 9850, 3, 9847, 9851, 9852, 2]
 // Exports: endImpression, getStoreKitCredential, registerViewThroughImpression
 
-// Module 9833 (IosAttributionImpressionRegistry)
+// Module 9849 (IosAttributionImpressionRegistry)
 import LoggerDefault from "Logger" /* 3 */;
-import IosAttributionNativeModule from "IosAttributionNativeModule" /* 9831 */;
-import IosAttributionFramework from "IosAttributionFramework" /* 9834 */;
-import IosAttributionMetrics from "IosAttributionMetrics" /* 9835 */;
+import IosAttributionNativeModule from "IosAttributionNativeModule" /* 9847 */;
+import IosAttributionFramework from "IosAttributionFramework" /* 9850 */;
+import IosAttributionMetrics from "IosAttributionMetrics" /* 9851 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
 let impressionToken;
 
 let obj3;
-const f98141 = () => {
+const f98430 = () => {
 
 };
 function isCurrentImpression(arg0, arg1) {
@@ -31,7 +31,7 @@ function endImpressionToken(arg0) {
   if (null != arg0) {
     obj = IosAttributionNativeModule;
     const endImpressionResult = obj.endImpression(arg0);
-    endImpressionResult.catch(f98141);
+    endImpressionResult.catch(f98430);
   }
 }
 let obj = function _startNativeImpression() {
@@ -94,7 +94,7 @@ let obj = function _startNativeImpression() {
               token = undefined;
               signAbort = 1;
               c4 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === signAbort) {
             if (arg0 === 1) {
@@ -282,83 +282,29 @@ obj = function _getStoreKitCredential() {
     let impressionId = arg0;
     let c3 = 0;
     let c4 = 0;
-    const iter = (async (arg0, value) => {
+    const iter = (async (arg0) => {
+      let tmp8;
       function getImpressionToken() {
         return closure_1_10(...arguments);
       }
-      if (c4 === 2) {
-        c4 = 3;
-        throw new TypeError("Generator functions may not be called on executing generators");
-      } else if (tmp3 === 3) {
-        if (arg0 === 1) {
-          throw value;
-        } else if (arg0 === 2) {
-          return { value, done: true };
-        } else {
-          return { value: "JSON", done: null };
-        }
-      } else {
-        try {
-          let activeIosAttributionFramework;
-          c4 = 2;
-          if (0 === c3) {
-            if (arg0 === 1) {
-              c4 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c4 = 3;
-              return { value, done: true };
-            } else {
-              impressionId = undefined;
-              impressionId = impressionId.impressionId;
-              activeIosAttributionFramework = undefined;
-              impressionToken = undefined;
-              c3 = 1;
-              c4 = 1;
-              return { value: "formatToPlainString", done: true };
-            }
-          } else if (1 === c3) {
-            if (arg0 === 1) {
-              c4 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c4 = 3;
-              return { value, done: true };
-            } else {
-              const obj8 = closure_130_0(closure_130_1[3]);
-              activeIosAttributionFramework = obj8.getActiveIosAttributionFramework();
-              if (null != activeIosAttributionFramework) {
-                if (null != closure_130_3[activeIosAttributionFramework]) {
-                  c3 = 2;
-                  c4 = 1;
-                  const obj5 = { value: getImpressionToken(impressionId), done: false };
-                  return obj5;
-                }
-              }
-              c4 = 3;
-              return { value: "JSON", done: null };
-            }
-          } else if (arg0 === 1) {
-            c4 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c4 = 3;
-            return { value, done: true };
-          } else {
-            impressionToken = value;
-            let tmp8;
-            if (null != impressionToken) {
-              tmp8 = { impressionToken };
-              obj = { impressionToken };
-            }
-            c4 = 3;
-            return { value: tmp8, done: true };
-          }
-        } catch (tmp18) {
-          c4 = 3;
-          throw tmp18;
+      impressionToken = tmp4;
+      impressionId = impressionId.impressionId;
+      await "formatToPlainString";
+      const obj8 = closure_130_0(closure_130_1[3]);
+      const activeIosAttributionFramework = obj8.getActiveIosAttributionFramework();
+      if (null != activeIosAttributionFramework) {
+        if (null != closure_130_3[activeIosAttributionFramework]) {
+          c3 = 2;
+          c4 = 1;
+          const obj5 = { value: getImpressionToken(impressionId), done: false };
+          return obj5;
         }
       }
+      impressionToken = await "JSON";
+      if (null != impressionToken) {
+        tmp8 = { impressionToken };
+      }
+      return tmp8;
     })();
     iter.next();
     return iter;
@@ -413,7 +359,7 @@ export function endImpression(arg0) {
     if (null != token) {
       const obj2 = IosAttributionNativeModule;
       const endImpressionResult = obj2.endImpression(token);
-      endImpressionResult.catch(f98141);
+      endImpressionResult.catch(f98430);
     }
   }
 }

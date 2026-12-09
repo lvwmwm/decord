@@ -1,13 +1,13 @@
-// Module ID: 20311
-// Function ID: 20312
+// Module ID: 20370
+// Function ID: 20371
 // Name: ParentalConsentManager
-// Dependencies: [1071, 7566, 20312, 8164, 2]
+// Dependencies: [1071, 7580, 20371, 8180, 2]
 
-// Module 20311 (ParentalConsentManager)
+// Module 20370 (ParentalConsentManager)
 import Constants from "Constants" /* 1071 */;
-import AppStoreAgeSignalReport from "AppStoreAgeSignalReport" /* 8164 */;
-import AppStoreConsentReinstatement from "AppStoreConsentReinstatement" /* 20312 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
+import AppStoreAgeSignalReport from "AppStoreAgeSignalReport" /* 8180 */;
+import AppStoreConsentReinstatement from "AppStoreConsentReinstatement" /* 20371 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
 import size from "module_2" /* 2 */;
 
 const AppStates = Constants.AppStates;

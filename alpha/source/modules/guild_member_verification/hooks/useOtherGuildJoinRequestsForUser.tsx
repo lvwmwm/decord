@@ -1,13 +1,13 @@
-// Module ID: 18904
-// Function ID: 18905
+// Module ID: 18954
+// Function ID: 18955
 // Name: useOtherGuildJoinRequestsForUser
-// Dependencies: [19, 6014, 504, 6603, 2]
+// Dependencies: [19, 6028, 504, 6617, 2]
 // Exports: useOtherGuildJoinRequestsForUser
 
-// Module 18904 (useOtherGuildJoinRequestsForUser)
-import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 6603 */;
+// Module 18954 (useOtherGuildJoinRequestsForUser)
+import GuildJoinRequestActionCreatorsDefault from "GuildJoinRequestActionCreators" /* 6617 */;
 import react from "react" /* 19 */;
-import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6014 */;
+import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6028 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_member_verification/hooks/useOtherGuildJoinRequestsForUser.tsx");

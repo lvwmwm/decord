@@ -1,12 +1,12 @@
-// Module ID: 11949
-// Function ID: 11950
+// Module ID: 11984
+// Function ID: 11985
 // Name: showExecutedApplicationCommandPopout
-// Dependencies: [5620, 11950, 2124, 2]
+// Dependencies: [5634, 11985, 2125, 2]
 // Exports: default
 
-// Module 11949 (showExecutedApplicationCommandPopout)
-import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+// Module 11984 (showExecutedApplicationCommandPopout)
+import asyncRequire from "asyncRequire" /* 2125 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/application_commands/native/showExecutedApplicationCommandPopout.tsx");
@@ -14,6 +14,6 @@ const result = size.fileFinishedImporting("modules/application_commands/native/s
 export default function showExecutedApplicationCommandPopout(messageId) {
   const openLazy = ActionSheetActionCreatorsDefault.openLazy;
   ActionSheetActionCreatorsDefault;
-  const tmp2 = asyncRequire(11950, dependencyMap.paths);
+  const tmp2 = asyncRequire(11985, dependencyMap.paths);
   openLazy(tmp2, "ExecutedCommandPopout:" + messageId.messageId, messageId);
 };

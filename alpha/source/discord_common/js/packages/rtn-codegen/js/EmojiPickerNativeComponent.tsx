@@ -1,15 +1,19 @@
-// Module ID: 11065
-// Function ID: 11066
+// Module ID: 11084
+// Function ID: 11085
 // Name: EmojiPickerNativeComponent
-// Dependencies: [106, 65, 114, 2]
+// Dependencies: [17, 106, 65, 114, 2]
 
-// Module 11065 (EmojiPickerNativeComponent)
+// Module 11084 (EmojiPickerNativeComponent)
 import renderElement from "renderElement" /* 114 */;
+import react_native from "react-native" /* 17 */;
 import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;
 
+let codegenNativeCommands;
+let codegenNativeComponent;
 let obj2;
+({ codegenNativeCommands, codegenNativeComponent } = react_native);
 const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "EmojiPickerView", directEventTypes: { topStickyHeaderRender: { registrationName: "onStickyHeaderRender" }, topPressEmoji: { registrationName: "onPressEmoji" }, topLongPressEmoji: { registrationName: "onLongPressEmoji" }, topScroll: { registrationName: "onScroll" }, topScrollBeginDrag: { registrationName: "onScrollBeginDrag" }, topScrollEndDrag: { registrationName: "onScrollEndDrag" }, topShowNitroUpsell: { registrationName: "onShowNitroUpsell" } }, validAttributes: obj2 };
 obj2 = { config: true, paddingTop: true, paddingBottom: true, useTier0UpsellContent: true, emojiData: true, emojiMargin: true, emojiSize: true };
 const merged = Object.assign(DynamicallyInjectedByGestureHandler.ConditionallyIgnoredEventHandlers({ onStickyHeaderRender: true, onPressEmoji: true, onLongPressEmoji: true, onScroll: true, onScrollBeginDrag: true, onScrollEndDrag: true, onShowNitroUpsell: true }));

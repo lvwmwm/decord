@@ -1,14 +1,14 @@
-// Module ID: 13722
-// Function ID: 13723
+// Module ID: 13746
+// Function ID: 13747
 // Name: HubJoinManager
-// Dependencies: [5060, 1071, 2126, 572, 8944, 2]
+// Dependencies: [5075, 1071, 2127, 572, 8960, 2]
 
-// Module 13722 (HubJoinManager)
+// Module 13746 (HubJoinManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import transitionToGuild from "transitionToGuild" /* 8944 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import LifecycleManager from "LifecycleManager" /* 2126 */;
+import transitionToGuild from "transitionToGuild" /* 8960 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import LifecycleManager from "LifecycleManager" /* 2127 */;
 import size from "module_2" /* 2 */;
 
 const GuildFeatures = Constants.GuildFeatures;

@@ -1,11 +1,11 @@
-// Module ID: 6557
-// Function ID: 6558
+// Module ID: 6571
+// Function ID: 6572
 // Name: MobileLosslessImageUploadV2Experiment
-// Dependencies: [1454, 2]
+// Dependencies: [1453, 2]
 // Exports: useMobileLosslessImageUploadV2Experiment
 
-// Module 6557 (MobileLosslessImageUploadV2Experiment)
-import ApexExperiment from "ApexExperiment" /* 1454 */;
+// Module 6571 (MobileLosslessImageUploadV2Experiment)
+import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let obj = { kind: "user", name: "2025-12-mobile-lossless-image-upload-v2", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

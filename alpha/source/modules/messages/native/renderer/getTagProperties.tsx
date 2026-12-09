@@ -1,15 +1,15 @@
-// Module ID: 8496
-// Function ID: 8497
+// Module ID: 8511
+// Function ID: 8512
 // Name: getTagProperties
-// Dependencies: [17, 5194, 8497, 1113, 8499, 8501, 2]
+// Dependencies: [17, 5209, 8512, 1113, 8514, 8516, 2]
 // Exports: default
 
-// Module 8496 (getTagProperties)
+// Module 8511 (getTagProperties)
 import react_native from "react-native" /* 17 */;
 import intl7 from "intl" /* 1113 */;
-import MessageConstants from "MessageConstants" /* 5194 */;
-import PublicGuildsUtils from "PublicGuildsUtils" /* 8497 */;
-import isCrosspostDefault from "isCrosspost" /* 8499 */;
+import MessageConstants from "MessageConstants" /* 5209 */;
+import PublicGuildsUtils from "PublicGuildsUtils" /* 8512 */;
+import isCrosspostDefault from "isCrosspost" /* 8514 */;
 import size from "module_2" /* 2 */;
 
 const Image = react_native.Image;
@@ -49,7 +49,7 @@ export default function getTagProperties(arg0) {
           let uri;
           const stringResult1 = intl.string(intl7.t["9RNkeF"]);
           if (isVerifiedBotResult) {
-            uri = Image.resolveAssetSource(tmp4(8501)).uri;
+            uri = Image.resolveAssetSource(tmp4(8516)).uri;
           }
           flag = isVerifiedBotResult;
           stringResult = stringResult1;

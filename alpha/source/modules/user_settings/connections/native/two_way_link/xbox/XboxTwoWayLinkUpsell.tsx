@@ -1,21 +1,21 @@
-// Module ID: 16888
-// Function ID: 16889
+// Module ID: 16926
+// Function ID: 16927
 // Name: XboxTwoWayLinkUpsell
-// Dependencies: [19, 1071, 21, 5189, 2194, 16889, 1113, 5907, 16890, 5021, 7856, 2]
+// Dependencies: [19, 1071, 21, 5204, 2195, 16927, 1113, 5921, 16928, 5036, 7870, 2]
 // Exports: XboxTwoWayLinkUpsell
 
-// Module 16888 (XboxTwoWayLinkUpsell)
+// Module 16926 (XboxTwoWayLinkUpsell)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1113 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
-import dismissible_content from "dismissible_content" /* 5021 */;
-import FastImageDefault from "FastImage" /* 5907 */;
-import XboxLinkModalActionCreatorsDefault from "XboxLinkModalActionCreators" /* 7856 */;
-import OneWayToTwoWayLinkUpsell2 from "OneWayToTwoWayLinkUpsell" /* 16889 */;
-import AssetRegistryDefault from "AssetRegistry" /* 16890 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
+import dismissible_content from "dismissible_content" /* 5036 */;
+import FastImageDefault from "FastImage" /* 5921 */;
+import XboxLinkModalActionCreatorsDefault from "XboxLinkModalActionCreators" /* 7870 */;
+import OneWayToTwoWayLinkUpsell2 from "OneWayToTwoWayLinkUpsell" /* 16927 */;
+import AssetRegistryDefault from "AssetRegistry" /* 16928 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let c3;

@@ -1,10 +1,10 @@
-// Module ID: 6051
-// Function ID: 6052
+// Module ID: 6065
+// Function ID: 6066
 // Name: GuildsTree
 // Dependencies: [38, 12, 2]
 // Exports: createFolderNode, createGuildNode
 
-// Module 6051 (GuildsTree)
+// Module 6065 (GuildsTree)
 import _mod12 from "module_12" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import size from "module_2" /* 2 */;
@@ -199,7 +199,7 @@ class GuildsTree {
   sortedGuildNodes() {
     let constants;
     let items1;
-    const f126682 = (type) => {
+    const f127073 = (type) => {
       let items1;
       if (type.type === constants.GUILD) {
         const items = [type];
@@ -208,7 +208,7 @@ class GuildsTree {
         items1 = [];
       } else {
         const children = type.children;
-        const mapped = children.map(f126682);
+        const mapped = children.map(f127073);
         items1 = mapped.flat();
       }
       return items1;
@@ -221,7 +221,7 @@ class GuildsTree {
       items1 = [];
     } else {
       let children = root.children;
-      let mapped = children.map(f126682);
+      let mapped = children.map(f127073);
       items1 = mapped.flat();
     }
     return items1;

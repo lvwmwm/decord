@@ -1,19 +1,19 @@
-// Module ID: 18509
-// Function ID: 18510
+// Module ID: 18534
+// Function ID: 18535
 // Name: DiscoverFeedSkeleton
-// Dependencies: [32, 19, 17, 5190, 21, 5189, 575, 5702, 504, 1658, 5737, 1113, 2684, 6871, 5738, 2]
+// Dependencies: [32, 19, 17, 5205, 21, 5204, 575, 5716, 504, 1659, 5751, 1113, 2685, 6885, 5752, 2]
 // Exports: default
 
-// Module 18509 (DiscoverFeedSkeleton)
+// Module 18534 (DiscoverFeedSkeleton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5737 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import timing_timing from "timing/timing" /* 5751 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5190 */;
+import AccessibilityStore from "AccessibilityStore" /* 5205 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -85,7 +85,7 @@ export default function DiscoverFeedSkeleton() {
   const tmp10 = first(react.useState(false), 2);
   first = tmp10[0];
   react = tmp10[1];
-  let obj4 = require("module_1658");
+  let obj4 = require("module_1659");
   const sharedValue = obj4.useSharedValue(0);
   const effect = react.useEffect(() => {
     const timeout = setTimeout(() => closure_1_4(true), 80);
@@ -99,16 +99,16 @@ export default function DiscoverFeedSkeleton() {
       if (tmp2) {
         const result = sharedValue.set(0);
         set = sharedValue.set;
-        const withRepeat = _mod1658.withRepeat;
-        _mod1658;
-        const withSequence = _mod1658.withSequence;
-        _mod1658;
-        let obj = { duration: 1400, easing: _mod1658.Easing.linear };
+        const withRepeat = _mod1659.withRepeat;
+        _mod1659;
+        const withSequence = _mod1659.withSequence;
+        _mod1659;
+        let obj = { duration: 1400, easing: _mod1659.Easing.linear };
         const withTiming = timing_timing.withTiming;
         timing_timing;
         const withTimingResult = withTiming(1, obj);
-        const withDelay = _mod1658.withDelay;
-        _mod1658;
+        const withDelay = _mod1659.withDelay;
+        _mod1659;
         const obj2 = timing_timing;
         const result1 = set(withRepeat(withSequence(withTimingResult, withDelay(350, obj2.withTiming(0, { duration: 0 }))), -1, false));
         return () => {
@@ -118,7 +118,7 @@ export default function DiscoverFeedSkeleton() {
       }
     }
   }, items1);
-  let obj5 = require("module_1658");
+  let obj5 = require("module_1659");
   let items2 = [closure_10, tmp8, sharedValue];
   let c0;
   let c1;
@@ -178,7 +178,7 @@ export default function DiscoverFeedSkeleton() {
       return importDefault(nativeEvent.nativeEvent.layout.width);
     },
     accessible: true,
-    accessibilityLabel: intl.string(require("module_2684")["71GnER"]),
+    accessibilityLabel: intl.string(require("module_2685")["71GnER"]),
     accessibilityState: { busy: true },
     accessibilityLiveRegion: "polite",
     children: closure_7(tmp4Result, obj8)
@@ -188,7 +188,7 @@ export default function DiscoverFeedSkeleton() {
   let items4 = [tmp.fill, ];
   let staticFill = stateFromStores;
   obj8 = { style: tmp.masked, maskElement: tmp21, children: closure_7(sharedValue, obj9) };
-  tmp4Result = require("module_6871");
+  tmp4Result = require("module_6885");
   if (!stateFromStores) {
     staticFill = !first;
   }

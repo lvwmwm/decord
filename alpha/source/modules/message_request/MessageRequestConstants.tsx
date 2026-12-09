@@ -1,9 +1,9 @@
-// Module ID: 13365
-// Function ID: 13366
+// Module ID: 13389
+// Function ID: 13390
 // Name: MessageRequestConstants
 // Dependencies: [2]
 
-// Module 13365 (MessageRequestConstants)
+// Module 13389 (MessageRequestConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/message_request/MessageRequestConstants.tsx");

@@ -1,20 +1,20 @@
-// Module ID: 8655
-// Function ID: 8656
+// Module ID: 8671
+// Function ID: 8672
 // Name: UserProfileActionCreators
-// Dependencies: [5, 1389, 1071, 1391, 1108, 5196, 1113, 1258, 8656, 8582, 572, 7303, 1287, 6562, 5864, 2]
+// Dependencies: [5, 1389, 1071, 1391, 1108, 5211, 1113, 1258, 8672, 8597, 572, 7317, 1287, 6576, 5878, 2]
 // Exports: notifyUnsavedUserProfileChangesInModal, pinUserProfileBadgesOnClient, resetAllPendingChanges, resetAllTryItOutChanges, resetPendingProfileChanges, saveProfileChanges, setTryItOutAvatar, setTryItOutAvatarDecoration, setTryItOutBanner, setTryItOutCustomTypingIndicatorStyle, setTryItOutDisplayNameStyles, setTryItOutPreset, setTryItOutProfileEffect, setTryItOutThemeColors
 
-// Module 8655 (UserProfileActionCreators)
+// Module 8671 (UserProfileActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import intl3 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import shared from "shared" /* 5196 */;
-import InlineUploaderDefault from "InlineUploader" /* 6562 */;
-import safetyScannedUploadSurfaces from "safetyScannedUploadSurfaces" /* 7303 */;
-import MessageParserDefault from "MessageParser" /* 8582 */;
-import useShouldConvertBioEmoji from "useShouldConvertBioEmoji" /* 8656 */;
+import shared from "shared" /* 5211 */;
+import InlineUploaderDefault from "InlineUploader" /* 6576 */;
+import safetyScannedUploadSurfaces from "safetyScannedUploadSurfaces" /* 7317 */;
+import MessageParserDefault from "MessageParser" /* 8597 */;
+import useShouldConvertBioEmoji from "useShouldConvertBioEmoji" /* 8672 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;

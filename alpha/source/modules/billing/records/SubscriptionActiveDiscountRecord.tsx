@@ -1,9 +1,9 @@
-// Module ID: 2186
-// Function ID: 2187
+// Module ID: 2187
+// Function ID: 2188
 // Name: SubscriptionActiveDiscountRecord
 // Dependencies: [1409, 1391, 2]
 
-// Module 2186 (SubscriptionActiveDiscountRecord)
+// Module 2187 (SubscriptionActiveDiscountRecord)
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Record from "Record" /* 1409 */;
 import size from "module_2" /* 2 */;

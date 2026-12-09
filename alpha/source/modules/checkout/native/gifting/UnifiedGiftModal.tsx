@@ -1,15 +1,15 @@
-// Module ID: 10511
-// Function ID: 10512
+// Module ID: 10524
+// Function ID: 10525
 // Name: UnifiedGiftModal
-// Dependencies: [32, 19, 21, 5758, 7315, 10512, 1113, 6831, 10513, 10544, 7613, 2]
+// Dependencies: [32, 19, 21, 5772, 7329, 10525, 1113, 6845, 10526, 10557, 7627, 2]
 // Exports: default
 
-// Module 10511 (UnifiedGiftModal)
+// Module 10524 (UnifiedGiftModal)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1113 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5758 */;
-import NavigatorHeader from "NavigatorHeader" /* 6831 */;
-import UnifiedGiftModalTypes from "UnifiedGiftModalTypes" /* 10512 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
+import NavigatorHeader from "NavigatorHeader" /* 6845 */;
+import UnifiedGiftModalTypes from "UnifiedGiftModalTypes" /* 10525 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

@@ -1,24 +1,24 @@
-// Module ID: 11093
-// Function ID: 11094
+// Module ID: 11112
+// Function ID: 11113
 // Name: EmojiPickerCategoryIcon
-// Dependencies: [19, 6070, 21, 9383, 9822, 5929, 11094, 9460, 11096, 11098, 7864, 11100, 11102, 8718, 11104, 8696, 2]
+// Dependencies: [19, 6084, 21, 9399, 9838, 5943, 11113, 9476, 11115, 11117, 7878, 11119, 11121, 8734, 11123, 8712, 2]
 
-// Module 11093 (EmojiPickerCategoryIcon)
+// Module 11112 (EmojiPickerCategoryIcon)
 import Fragment from "Fragment" /* 21 */;
-import ClockIcon from "ClockIcon" /* 5929 */;
-import EmojiPickerConstants from "EmojiPickerConstants" /* 6070 */;
-import GameControllerIcon from "GameControllerIcon" /* 7864 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8696 */;
-import HeartIcon from "HeartIcon" /* 8718 */;
-import TrophyIcon from "TrophyIcon" /* 9383 */;
-import ReactionIcon from "ReactionIcon" /* 9460 */;
-import StarIcon from "StarIcon" /* 9822 */;
-import LightbulbIcon from "LightbulbIcon" /* 11094 */;
-import NatureIcon from "NatureIcon" /* 11096 */;
-import FoodIcon from "FoodIcon" /* 11098 */;
-import BicycleIcon from "BicycleIcon" /* 11100 */;
-import ObjectIcon from "ObjectIcon" /* 11102 */;
-import FlagIcon from "FlagIcon" /* 11104 */;
+import ClockIcon from "ClockIcon" /* 5943 */;
+import EmojiPickerConstants from "EmojiPickerConstants" /* 6084 */;
+import GameControllerIcon from "GameControllerIcon" /* 7878 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8712 */;
+import HeartIcon from "HeartIcon" /* 8734 */;
+import TrophyIcon from "TrophyIcon" /* 9399 */;
+import ReactionIcon from "ReactionIcon" /* 9476 */;
+import StarIcon from "StarIcon" /* 9838 */;
+import LightbulbIcon from "LightbulbIcon" /* 11113 */;
+import NatureIcon from "NatureIcon" /* 11115 */;
+import FoodIcon from "FoodIcon" /* 11117 */;
+import BicycleIcon from "BicycleIcon" /* 11119 */;
+import ObjectIcon from "ObjectIcon" /* 11121 */;
+import FlagIcon from "FlagIcon" /* 11123 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

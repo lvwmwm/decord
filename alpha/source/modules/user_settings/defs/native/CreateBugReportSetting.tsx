@@ -1,18 +1,18 @@
-// Module ID: 17849
-// Function ID: 17850
+// Module ID: 17871
+// Function ID: 17872
 // Name: CreateBugReportSetting
-// Dependencies: [1363, 1364, 10966, 504, 1381, 11785, 1113, 17631, 17836, 2]
+// Dependencies: [1363, 1364, 10984, 504, 1381, 1113, 11818, 17653, 17858, 2]
 
-// Module 17849 (CreateBugReportSetting)
+// Module 17871 (CreateBugReportSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1113 */;
 import DeveloperOptionsActionCreators from "DeveloperOptionsActionCreators" /* 1364 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import BugReportManagerDefault from "BugReportManager" /* 10966 */;
-import WrenchIcon from "WrenchIcon" /* 17631 */;
-import BugReporterSetting from "BugReporterSetting" /* 17836 */;
+import BugReportManagerDefault from "BugReportManager" /* 10984 */;
+import WrenchIcon from "WrenchIcon" /* 17653 */;
+import BugReporterSetting from "BugReporterSetting" /* 17858 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1363 */;
-import SettingBuilders from "SettingBuilders" /* 11785 */;
+import SettingBuilders from "SettingBuilders" /* 11818 */;
 import size from "module_2" /* 2 */;
 
 let obj = {
@@ -43,8 +43,13 @@ let obj = {
     return obj.useStateFromStores(items, () => isBugReporterEnabled.isBugReporterEnabled);
   },
   useDescription: function useCreateBugReportSettingDescription() {
-    PlatformUtils;
-    return "Photo permission is required";
+    let stringResult;
+    const obj = PlatformUtils;
+    if (!obj.isIOS()) {
+      const intl = tmp(1113).intl;
+      stringResult = intl.string(tmp(1113).t.L1HVy6);
+    }
+    return stringResult;
   },
   usePredicate: BugReporterSetting.useBugReporterExperimentSettingPredicate
 };

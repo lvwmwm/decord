@@ -1,15 +1,15 @@
-// Module ID: 18747
-// Function ID: 18748
+// Module ID: 18795
+// Function ID: 18796
 // Name: ForYouHoistedItemsHeader
-// Dependencies: [19, 17, 21, 5189, 575, 2]
+// Dependencies: [19, 17, 21, 5204, 575, 2]
 // Exports: ForYouHoistedItemsHeader
 
-// Module 18747 (ForYouHoistedItemsHeader)
+// Module 18795 (ForYouHoistedItemsHeader)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;

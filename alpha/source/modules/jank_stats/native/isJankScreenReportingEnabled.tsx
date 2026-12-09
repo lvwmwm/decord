@@ -1,12 +1,12 @@
-// Module ID: 18169
-// Function ID: 18170
+// Module ID: 18193
+// Function ID: 18194
 // Name: isJankScreenReportingEnabled
-// Dependencies: [1381, 5064, 5146, 2]
+// Dependencies: [1381, 5079, 5161, 2]
 // Exports: isJankScreenReportingEnabled
 
-// Module 18169 (isJankScreenReportingEnabled)
+// Module 18193 (isJankScreenReportingEnabled)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import DeviceUtils from "DeviceUtils" /* 5146 */;
+import DeviceUtils from "DeviceUtils" /* 5161 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/jank_stats/native/isJankScreenReportingEnabled.tsx");
@@ -15,7 +15,7 @@ export function isJankScreenReportingEnabled() {
   let cachedEnabled;
   const obj = PlatformUtils;
   if (obj.isAndroid()) {
-    const AndroidJankPerScreenExperiment = tmp(5064).AndroidJankPerScreenExperiment;
+    const AndroidJankPerScreenExperiment = tmp(5079).AndroidJankPerScreenExperiment;
     cachedEnabled = AndroidJankPerScreenExperiment.getCachedEnabled();
   } else {
     const tmpResult = PlatformUtils;
@@ -25,7 +25,7 @@ export function isJankScreenReportingEnabled() {
       cachedEnabled = tmpResult2.getSystemVersionMajor() >= 18;
     }
     if (cachedEnabled) {
-      const IOSJankPerScreenExperiment = tmp(5064).IOSJankPerScreenExperiment;
+      const IOSJankPerScreenExperiment = tmp(5079).IOSJankPerScreenExperiment;
       cachedEnabled = IOSJankPerScreenExperiment.getCachedEnabled();
     }
   }

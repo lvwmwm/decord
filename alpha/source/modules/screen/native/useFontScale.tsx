@@ -1,13 +1,13 @@
-// Module ID: 5732
-// Function ID: 5733
+// Module ID: 5746
+// Function ID: 5747
 // Name: useFontScale
-// Dependencies: [19, 1500, 1502, 2]
+// Dependencies: [19, 1501, 1503, 2]
 // Exports: getFontScale, useFontScale
 
-// Module 5732 (useFontScale)
-import AppEntryKeyContext from "AppEntryKeyContext" /* 1502 */;
+// Module 5746 (useFontScale)
+import AppEntryKeyContext from "AppEntryKeyContext" /* 1503 */;
 import react from "react" /* 19 */;
-import DimensionsStore from "DimensionsStore" /* 1500 */;
+import DimensionsStore from "DimensionsStore" /* 1501 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/screen/native/useFontScale.tsx");

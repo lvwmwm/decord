@@ -1,9 +1,9 @@
-// Module ID: 12972
-// Function ID: 12973
+// Module ID: 12997
+// Function ID: 12998
 // Name: ApplicationCollectionActiveState
 // Dependencies: [2]
 
-// Module 12972 (ApplicationCollectionActiveState)
+// Module 12997 (ApplicationCollectionActiveState)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ApplicationCollectionActiveState.tsx");

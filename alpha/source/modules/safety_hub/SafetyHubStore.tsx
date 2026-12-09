@@ -1,14 +1,14 @@
-// Module ID: 8011
-// Function ID: 8012
+// Module ID: 8025
+// Function ID: 8026
 // Name: SafetyHubStore
-// Dependencies: [7985, 7986, 8012, 504, 572, 2]
+// Dependencies: [7999, 8000, 8026, 504, 572, 2]
 
-// Module 8011 (SafetyHubStore)
+// Module 8025 (SafetyHubStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SafetyHubModels from "SafetyHubModels" /* 7986 */;
-import createAggregatorDefault from "createAggregator" /* 8012 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 7985 */;
+import SafetyHubModels from "SafetyHubModels" /* 8000 */;
+import createAggregatorDefault from "createAggregator" /* 8026 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 7999 */;
 import size from "module_2" /* 2 */;
 
 let closure_6;
@@ -19,9 +19,9 @@ function handleSafetyHubRequestAgeVerificationResetModalAction(arg0) {
   if (arg0 == null) {
     throw new TypeError("Cannot destructure 'undefined' or 'null'.");
   } else {
-    c25 = "";
+    c24 = "";
     error = null;
-    c28 = false;
+    c27 = false;
   }
 }
 function reset() {
@@ -35,8 +35,8 @@ function reset() {
   showExpressiveModalSubtitleAlt = false;
   manualReviewFallbackEnabled = false;
   FAILURE = AgeCheckStatus.NONE;
-  c26 = 0;
-  c30 = null;
+  c25 = 0;
+  c29 = null;
   ({ state: SafetyHubModels.AccountStandingState.ALL_GOOD });
 }
 const AgeCheckStatus = SafetyHubConstants.AgeCheckStatus;
@@ -52,21 +52,20 @@ let c12 = null;
 let isDsaEligible = false;
 let isAppealEligible = false;
 let appealEligibility = [];
-let expressiveModalV2Enabled = false;
 let showExpressiveModalSubtitleAlt = false;
 let manualReviewFallbackEnabled = false;
 let manualReviewDecidedUnderage = false;
-let c20 = false;
+let c19 = false;
 let DIDNT_VIOLATE_POLICY = AppealIngestionSignal.DIDNT_VIOLATE_POLICY;
 let userInput = "";
 let username = "";
-let c25 = "";
-let c26 = 0;
+let c24 = "";
+let c25 = 0;
 let error = null;
-let c28 = false;
+let c27 = false;
 let FAILURE = AgeCheckStatus.NONE;
-let c30 = null;
-let closure_31 = { [SuspendedAgeCheckStatus.PENDING]: AgeCheckStatus.LOADING, [SuspendedAgeCheckStatus.UNBANNED]: AgeCheckStatus.VERIFIED, [SuspendedAgeCheckStatus.VERIFIED_OTHER_VIOLATIONS_REMAIN]: AgeCheckStatus.VERIFIED_OTHER_VIOLATIONS_REMAIN, [SuspendedAgeCheckStatus.UNDERAGE]: AgeCheckStatus.UNDERAGE, [SuspendedAgeCheckStatus.UNDERAGE_MANUAL_REVIEW]: AgeCheckStatus.UNDERAGE_MANUAL_REVIEW };
+let c29 = null;
+let closure_30 = { [SuspendedAgeCheckStatus.PENDING]: AgeCheckStatus.LOADING, [SuspendedAgeCheckStatus.UNBANNED]: AgeCheckStatus.VERIFIED, [SuspendedAgeCheckStatus.VERIFIED_OTHER_VIOLATIONS_REMAIN]: AgeCheckStatus.VERIFIED_OTHER_VIOLATIONS_REMAIN, [SuspendedAgeCheckStatus.UNDERAGE]: AgeCheckStatus.UNDERAGE, [SuspendedAgeCheckStatus.UNDERAGE_MANUAL_REVIEW]: AgeCheckStatus.UNDERAGE_MANUAL_REVIEW };
 const Store = get_initializedDefault.Store;
 class SafetyHubStore extends Store {
   isFetching() {
@@ -102,9 +101,6 @@ class SafetyHubStore extends Store {
   getAppealEligibility() {
     return appealEligibility;
   }
-  getIsExpressiveModalV2Enabled() {
-    return expressiveModalV2Enabled;
-  }
   getShowExpressiveModalSubtitleAlt() {
     return showExpressiveModalSubtitleAlt;
   }
@@ -121,7 +117,7 @@ class SafetyHubStore extends Store {
     return userInput;
   }
   getIsSubmitting() {
-    return c20;
+    return c19;
   }
   getSubmitError() {
     return error;
@@ -130,22 +126,22 @@ class SafetyHubStore extends Store {
     return username;
   }
   getAgeVerificationWebviewUrl() {
-    return c25;
+    return c24;
   }
   getAgeVerificationError() {
     return error;
   }
   getIsLoadingAgeVerification() {
-    return c28;
+    return c27;
   }
   getAgeCheckStatus() {
     return FAILURE;
   }
   getAgeCheckError() {
-    return c30;
+    return c29;
   }
   getAgeCheckAttempts() {
-    return c26;
+    return c25;
   }
 }
 const prototype = SafetyHubStore.prototype;
@@ -156,7 +152,7 @@ const obj2 = {
   },
   SAFETY_HUB_FETCH_SUCCESS: function handleFetchSuccess(arg0) {
     let classifications;
-    ({ classifications, accountStanding, isDsaEligible, isAppealEligible, username, appealEligibility, expressiveModalV2Enabled, showExpressiveModalSubtitleAlt, manualReviewFallbackEnabled, manualReviewDecidedUnderage } = arg0);
+    ({ classifications, accountStanding, isDsaEligible, isAppealEligible, username, appealEligibility, showExpressiveModalSubtitleAlt, manualReviewFallbackEnabled, manualReviewDecidedUnderage } = arg0);
     closure_6 = createAggregatorDefault(classifications, "id");
     c9 = false;
     c10 = true;
@@ -204,38 +200,38 @@ const obj2 = {
     if (arg0 == null) {
       throw new TypeError("Cannot destructure 'undefined' or 'null'.");
     } else {
-      c20 = true;
+      c19 = true;
       error = null;
     }
   },
   SAFETY_HUB_REQUEST_REVIEW_SUCCESS: function handleSafetyHubRequestReviewSuccess(arg0) {
-    c20 = false;
+    c19 = false;
     error = null;
     closure_6[arg0.classificationId].appeal_status = { status: SafetyHubModels.AppealStatusType.REVIEW_PENDING };
     ({ status: SafetyHubModels.AppealStatusType.REVIEW_PENDING });
   },
   SAFETY_HUB_REQUEST_REVIEW_FAILURE: function handleSafetyHubRequestReviewFailure(error) {
-    c20 = false;
+    c19 = false;
     error = error.error;
   },
   SAFETY_HUB_REQUEST_AUTOMATED_UNDERAGE_APPEAL_START: function handleSafetyHubRequestAgeVerificationStart(arg0) {
     if (arg0 == null) {
       throw new TypeError("Cannot destructure 'undefined' or 'null'.");
     } else {
-      c25 = "";
+      c24 = "";
       error = null;
-      c28 = true;
+      c27 = true;
     }
   },
   SAFETY_HUB_REQUEST_AUTOMATED_UNDERAGE_APPEAL_SUCCESS: function handleSafetyHubRequestAgeVerificationSuccess(verificationWebviewUrl) {
-    c25 = verificationWebviewUrl.verificationWebviewUrl;
+    c24 = verificationWebviewUrl.verificationWebviewUrl;
     error = null;
-    c28 = false;
+    c27 = false;
   },
   SAFETY_HUB_REQUEST_AUTOMATED_UNDERAGE_APPEAL_FAILURE: function handleSafetyHubRequestAgeVerificationFailure(error) {
-    c25 = "";
+    c24 = "";
     error = error.error;
-    c28 = false;
+    c27 = false;
   },
   SAFETY_HUB_AUTOMATED_UNDERAGE_APPEAL_MODAL_OPEN: handleSafetyHubRequestAgeVerificationResetModalAction,
   SAFETY_HUB_AUTOMATED_UNDERAGE_APPEAL_MODAL_CLOSE: handleSafetyHubRequestAgeVerificationResetModalAction,
@@ -269,7 +265,7 @@ const obj2 = {
       throw new TypeError("Cannot destructure 'undefined' or 'null'.");
     } else {
       FAILURE = AgeCheckStatus.LOADING;
-      c30 = null;
+      c29 = null;
     }
   },
   SAFETY_HUB_CHECK_AUTOMATED_UNDERAGE_APPEAL_START: function handleSafetyHubCheckAgeVerificationStart(arg0) {
@@ -277,23 +273,23 @@ const obj2 = {
       throw new TypeError("Cannot destructure 'undefined' or 'null'.");
     } else {
       FAILURE = AgeCheckStatus.LOADING;
-      c30 = null;
-      c26 = c26 + 1;
+      c29 = null;
+      c25 = c25 + 1;
     }
   },
   SAFETY_HUB_CHECK_AUTOMATED_UNDERAGE_APPEAL_SUCCESS: function handleSafetyHubCheckAgeVerificationCheckSuccess(success) {
     if (success.success) {
       FAILURE = AgeCheckStatus.SUCCESS;
-    } else if (c26 < hasOwnProperty) {
+    } else if (c25 < hasOwnProperty) {
       FAILURE = AgeCheckStatus.LOADING;
     } else {
       FAILURE = AgeCheckStatus.FAILURE;
     }
-    c30 = null;
+    c29 = null;
   },
   SAFETY_HUB_CHECK_AUTOMATED_UNDERAGE_APPEAL_SUCCESS_V2: function handleSafetyHubCheckAgeVerificationCheckSuccessV2(arg0) {
-    FAILURE = closure_31[arg0.status];
-    c30 = null;
+    FAILURE = closure_30[arg0.status];
+    c29 = null;
   },
   SAFETY_HUB_CHECK_AUTOMATED_UNDERAGE_APPEAL_FAILURE: function handleSafetyHubCheckAgeVerificationFailure(error) {
     FAILURE = AgeCheckStatus.ERROR;
@@ -304,8 +300,8 @@ const obj2 = {
       throw new TypeError("Cannot destructure 'undefined' or 'null'.");
     } else {
       FAILURE = AgeCheckStatus.NONE;
-      c26 = 0;
-      c30 = null;
+      c25 = 0;
+      c29 = null;
     }
   },
   LOGOUT: reset,

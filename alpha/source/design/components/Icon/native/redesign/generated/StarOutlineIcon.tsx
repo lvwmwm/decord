@@ -1,14 +1,14 @@
-// Module ID: 9820
-// Function ID: 9821
+// Module ID: 9836
+// Function ID: 9837
 // Name: StarOutlineIcon
-// Dependencies: [19, 21, 575, 5906, 9821, 2]
+// Dependencies: [19, 21, 575, 5920, 9837, 2]
 // Exports: StarOutlineIcon
 
-// Module 9820 (StarOutlineIcon)
+// Module 9836 (StarOutlineIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5906 */;
-import AssetRegistry from "AssetRegistry" /* 9821 */;
+import BaseIconImage2 from "BaseIconImage" /* 5920 */;
+import AssetRegistry from "AssetRegistry" /* 9837 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,9 +1,9 @@
-// Module ID: 9965
-// Function ID: 9966
+// Module ID: 9981
+// Function ID: 9982
 // Name: EntitlementFeatureNames
 // Dependencies: [2]
 
-// Module 9965 (EntitlementFeatureNames)
+// Module 9981 (EntitlementFeatureNames)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/EntitlementFeatureNames.tsx");

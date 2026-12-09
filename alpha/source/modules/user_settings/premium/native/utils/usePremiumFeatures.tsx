@@ -1,23 +1,23 @@
-// Module ID: 10073
-// Function ID: 10074
+// Module ID: 10087
+// Function ID: 10088
 // Name: usePremiumFeatures
-// Dependencies: [19, 1391, 2193, 1402, 10074, 5905, 1113, 3756, 10075, 2179, 9460, 10077, 8696, 7862, 10079, 10081, 575, 2]
+// Dependencies: [19, 1391, 2194, 1402, 10088, 5919, 1113, 3759, 10089, 2180, 9476, 10091, 8712, 7876, 10093, 10095, 575, 2]
 // Exports: default
 
-// Module 10073 (usePremiumFeatures)
+// Module 10087 (usePremiumFeatures)
 import intl11 from "intl" /* 1113 */;
 import user from "user" /* 1402 */;
-import PremiumUtils from "PremiumUtils" /* 2179 */;
-import PremiumGroupConstants from "PremiumGroupConstants" /* 2193 */;
-import _modDef3756 from "module_3756" /* 3756 */;
-import FriendsIcon from "FriendsIcon" /* 5905 */;
-import ScreenStreamIcon from "ScreenStreamIcon" /* 7862 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8696 */;
-import ReactionIcon from "ReactionIcon" /* 9460 */;
-import UploadIcon from "UploadIcon" /* 10075 */;
-import SuperReactionIcon from "SuperReactionIcon" /* 10077 */;
-import BoostGemIcon from "BoostGemIcon" /* 10079 */;
-import UserSquareIcon from "UserSquareIcon" /* 10081 */;
+import PremiumUtils from "PremiumUtils" /* 2180 */;
+import PremiumGroupConstants from "PremiumGroupConstants" /* 2194 */;
+import _modDef3759 from "module_3759" /* 3759 */;
+import FriendsIcon from "FriendsIcon" /* 5919 */;
+import ScreenStreamIcon from "ScreenStreamIcon" /* 7876 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8712 */;
+import ReactionIcon from "ReactionIcon" /* 9476 */;
+import UploadIcon from "UploadIcon" /* 10089 */;
+import SuperReactionIcon from "SuperReactionIcon" /* 10091 */;
+import BoostGemIcon from "BoostGemIcon" /* 10093 */;
+import UserSquareIcon from "UserSquareIcon" /* 10095 */;
 import react from "react" /* 19 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;
@@ -96,7 +96,7 @@ export default function usePremiumFeatures(arg0) {
     let obj5;
     let obj6;
     let obj7;
-    let obj = { IconComponent: FriendsIcon.FriendsIcon, label: intl.formatToPlainString(_modDef3756.gsE005, obj2), premiumTypes: new Set(items), premiumGroupRoles: items1, availableOnFractional: false };
+    let obj = { IconComponent: FriendsIcon.FriendsIcon, label: intl.formatToPlainString(_modDef3759.gsE005, obj2), premiumTypes: new Set(items), premiumGroupRoles: items1, availableOnFractional: false };
     intl = intl11.intl;
     items = [hasOwnProperty.TIER_2];
     items1 = [];
@@ -104,7 +104,7 @@ export default function usePremiumFeatures(arg0) {
     new Set(items);
     items1[0] = user.PremiumSubscriptionGroupRole.PRIMARY;
     const items2 = [obj, , , , , , , , , ];
-    const obj3 = { IconComponent: FriendsIcon.FriendsIcon, label: intl2.string(_modDef3756["G6K/+s"]), premiumTypes: new Set(items3), premiumGroupRoles: items4, availableOnFractional: false };
+    const obj3 = { IconComponent: FriendsIcon.FriendsIcon, label: intl2.string(_modDef3759["G6K/+s"]), premiumTypes: new Set(items3), premiumGroupRoles: items4, availableOnFractional: false };
     intl2 = intl11.intl;
     items3 = [hasOwnProperty.TIER_2];
     items4 = [];
@@ -160,7 +160,7 @@ export default function usePremiumFeatures(arg0) {
     items14[1] = user.PremiumSubscriptionGroupRole.PRIMARY;
     items14[2] = user.PremiumSubscriptionGroupRole.MEMBER;
     items2[6] = obj11;
-    const obj12 = { IconComponent: BoostGemIcon.BoostGemIcon, label: intl8.formatToPlainString(_modDef3756.HVCRVf, obj13), premiumTypes: new Set(items15), premiumGroupRoles: items16, availableOnFractional: false };
+    const obj12 = { IconComponent: BoostGemIcon.BoostGemIcon, label: intl8.formatToPlainString(_modDef3759.HVCRVf, obj13), premiumTypes: new Set(items15), premiumGroupRoles: items16, availableOnFractional: false };
     intl8 = intl11.intl;
     items15 = [hasOwnProperty.TIER_2];
     items16 = [];

@@ -1,13 +1,13 @@
-// Module ID: 15198
-// Function ID: 15199
+// Module ID: 15223
+// Function ID: 15224
 // Name: maybeConvertPrivateChannel
-// Dependencies: [5038, 8398, 7957, 2]
+// Dependencies: [5053, 8413, 7971, 2]
 // Exports: default
 
-// Module 15198 (maybeConvertPrivateChannel)
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7957 */;
-import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8398 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
+// Module 15223 (maybeConvertPrivateChannel)
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7971 */;
+import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8413 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/private_channel_creation/maybeConvertPrivateChannel.tsx");

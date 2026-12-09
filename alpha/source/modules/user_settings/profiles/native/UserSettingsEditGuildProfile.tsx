@@ -1,20 +1,20 @@
-// Module ID: 16604
-// Function ID: 16605
+// Module ID: 16639
+// Function ID: 16640
 // Name: UserSettingsEditGuildProfile
-// Dependencies: [19, 17, 8648, 1389, 21, 5189, 575, 7613, 7640, 504, 16478, 10382, 8738, 16605, 6803, 6654, 14724, 5620, 16607, 2124, 16608, 2]
+// Dependencies: [19, 17, 8664, 1389, 21, 5204, 575, 7627, 7654, 504, 16508, 10395, 8754, 16640, 6817, 6668, 14749, 5634, 16642, 2125, 16643, 2]
 // Exports: default
 
-// Module 16604 (UserSettingsEditGuildProfile)
+// Module 16639 (UserSettingsEditGuildProfile)
 import nativeDefault from "native" /* 575 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8738 */;
-import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10382 */;
-import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 14724 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8754 */;
+import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10395 */;
+import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 14749 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8648 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8664 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -62,12 +62,12 @@ export default function UserSettingsEditGuildProfile(arg0) {
   }
   let tmp2 = guild;
   let tmp = closure_10();
-  const tmp4 = guild(7613);
-  const analyticsLocations = tmp4(guild(7640).USER_SETTINGS_GUILD_PROFILE).analyticsLocations;
+  const tmp4 = guild(7627);
+  const analyticsLocations = tmp4(guild(7654).USER_SETTINGS_GUILD_PROFILE).analyticsLocations;
   let obj = stateFromStores(504);
   const items = [UserStore];
   stateFromStores = obj.useStateFromStores(items, () => currentUser.getCurrentUser());
-  const tmp7 = guild(16478)();
+  const tmp7 = guild(16508)();
   guild = tmp7.guild;
   ({ resetPending: c2, handleSubmit: c3 } = tmp7);
   let obj2 = stateFromStores(504);
@@ -114,12 +114,12 @@ export default function UserSettingsEditGuildProfile(arg0) {
               let tmp = maybeShowUnsavedChangesAlertDefault(obj);
             }
       };
-      TableRow = tmp5(6803).TableRow;
-      obj5 = { guild, size: stateFromStores(6654).GuildIconSizes.XSMALL };
+      TableRow = tmp5(6817).TableRow;
+      obj5 = { guild, size: stateFromStores(6668).GuildIconSizes.XSMALL };
       const obj6 = { value: analyticsLocations, children: items3 };
-      tmp2Result = tmp2(6654);
+      tmp2Result = tmp2(6668);
       const tmp14 = closure_7(hasUnsavedChanges, obj3);
-      const AnalyticsLocationProvider = tmp5(7613).AnalyticsLocationProvider;
+      const AnalyticsLocationProvider = tmp5(7627).AnalyticsLocationProvider;
       const tmp11 = closure_7;
       const tmp15 = closure_9;
       if (showGuildSelector) {
@@ -128,12 +128,12 @@ export default function UserSettingsEditGuildProfile(arg0) {
       items3 = [showGuildSelector, ];
       const _HermesInternal = HermesInternal;
       const obj7 = { currentUser: stateFromStores, header };
-      const tmp2Result2 = tmp2(16608);
+      const tmp2Result2 = tmp2(16643);
       items3[1] = tmp11(tmp2Result2, obj7, "" + stateFromStores.id + "-" + guild.id);
       return tmp15(AnalyticsLocationProvider, obj6);
     }
   }
   const obj8 = { children: items4 };
-  items4 = [header, closure_7(tmp2(16605), {})];
+  items4 = [header, closure_7(tmp2(16640), {})];
   return closure_9(closure_8, obj8);
 };

@@ -1,13 +1,13 @@
-// Module ID: 13701
-// Function ID: 13702
+// Module ID: 13723
+// Function ID: 13724
 // Name: InviteErrorUtils
-// Dependencies: [1389, 1071, 2179, 1113, 2194, 2]
-// Exports: getDescriptiveInviteError, getInviteError
+// Dependencies: [1389, 1071, 1113, 2180, 2195, 2]
+// Exports: getDescriptiveInviteError, getInviteError, getInviteModalError, isTransientInviteError
 
-// Module 13701 (InviteErrorUtils)
+// Module 13723 (InviteErrorUtils)
 import intl13 from "intl" /* 1113 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -19,6 +19,29 @@ let metroRequire;
 ({ AbortCodes: closure_4, HelpdeskArticles: hasOwnProperty, MAX_USER_GUILDS: metroRequire, MAX_USER_GUILDS_PREMIUM: metroImportDefault } = Constants);
 const result = size.fileFinishedImporting("utils/InviteErrorUtils.tsx");
 
+export function isTransientInviteError(status) {
+  return null == status || 0 === status || 429 === status || status >= 500;
+}
+export function getInviteModalError(arg0) {
+  let tmp4;
+  const obj = { title: null, description: null };
+  const intl = intl13.intl;
+  const string = intl.string;
+  const t = intl13.t;
+  const tmp3 = arg0;
+  if (tmp3) {
+    obj.title = string(t.mDFGFj);
+    const intl3 = tmp(1113).intl;
+    obj.description = intl3.string(intl13.t.fEptJP);
+    tmp4 = obj;
+  } else {
+    obj.title = string(t.u9zxnX);
+    const intl2 = tmp(1113).intl;
+    obj.description = intl2.string(intl13.t.FWkU6P);
+    tmp4 = obj;
+  }
+  return tmp4;
+}
 export function getDescriptiveInviteError(code) {
   let intl;
   let intl10;

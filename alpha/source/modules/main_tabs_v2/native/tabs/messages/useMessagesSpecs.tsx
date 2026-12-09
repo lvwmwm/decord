@@ -1,15 +1,15 @@
-// Module ID: 18193
-// Function ID: 18194
+// Module ID: 18217
+// Function ID: 18218
 // Name: useMessagesSpecs
-// Dependencies: [109, 19, 1071, 5732, 1633, 18194, 18197, 18208, 575, 2]
+// Dependencies: [109, 19, 1071, 5746, 1634, 18218, 18221, 18232, 575, 2]
 // Exports: default
 
-// Module 18193 (useMessagesSpecs)
+// Module 18217 (useMessagesSpecs)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import MessagesHeader from "MessagesHeader" /* 18194 */;
-import MessagesItemChannel from "MessagesItemChannel" /* 18197 */;
-import MessagesItemSuggestedFriend from "MessagesItemSuggestedFriend" /* 18208 */;
+import MessagesHeader from "MessagesHeader" /* 18218 */;
+import MessagesItemChannel from "MessagesItemChannel" /* 18221 */;
+import MessagesItemSuggestedFriend from "MessagesItemSuggestedFriend" /* 18232 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -21,9 +21,9 @@ const result = size.fileFinishedImporting("modules/main_tabs_v2/native/tabs/mess
 export default function useMessagesSpecs() {
   let fontScale;
   let top;
-  let obj = fontScale(5732);
+  let obj = fontScale(5746);
   fontScale = obj.useFontScale();
-  top = top(1633)().top;
+  top = top(1634)().top;
   const items = [fontScale, top];
   return react.useMemo(() => {
     let obj4;

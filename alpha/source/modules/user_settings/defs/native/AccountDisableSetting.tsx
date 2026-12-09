@@ -1,13 +1,13 @@
-// Module ID: 16747
-// Function ID: 16748
+// Module ID: 16785
+// Function ID: 16786
 // Name: AccountDisableSetting
-// Dependencies: [8424, 16746, 11785, 1113, 2]
+// Dependencies: [8439, 16784, 11818, 1113, 2]
 
-// Module 16747 (AccountDisableSetting)
+// Module 16785 (AccountDisableSetting)
 import intl2 from "intl" /* 1113 */;
-import SettingsConstants from "SettingsConstants" /* 8424 */;
-import handleDisableAccountDefault from "handleDisableAccount" /* 16746 */;
-import SettingBuilders from "SettingBuilders" /* 11785 */;
+import SettingsConstants from "SettingsConstants" /* 8439 */;
+import handleDisableAccountDefault from "handleDisableAccount" /* 16784 */;
+import SettingBuilders from "SettingBuilders" /* 11818 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

@@ -1,15 +1,19 @@
-// Module ID: 14192
-// Function ID: 14193
+// Module ID: 14216
+// Function ID: 14217
 // Name: ZoomLayoutNativeComponent
-// Dependencies: [106, 65, 114, 2]
+// Dependencies: [17, 106, 65, 114, 2]
 
-// Module 14192 (ZoomLayoutNativeComponent)
+// Module 14216 (ZoomLayoutNativeComponent)
 import renderElement from "renderElement" /* 114 */;
+import react_native from "react-native" /* 17 */;
 import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;
 
+let codegenNativeCommands;
+let codegenNativeComponent;
 let obj2;
+({ codegenNativeCommands, codegenNativeComponent } = react_native);
 const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "DCDZoomLayoutAndroid", directEventTypes: { topZoomChanged: { registrationName: "onZoomChanged" } }, validAttributes: obj2 };
 obj2 = { gestureEnabled: true, minimumZoomScale: true, maximumZoomScale: true };
 const merged = Object.assign(DynamicallyInjectedByGestureHandler.ConditionallyIgnoredEventHandlers({ onZoomChanged: true }));

@@ -1,12 +1,14 @@
-// Module ID: 13576
-// Function ID: 13577
+// Module ID: 13600
+// Function ID: 13601
 // Name: NonRecycledViewNativeComponent
-// Dependencies: [65, 2]
+// Dependencies: [17, 65, 2]
 
-// Module 13576 (NonRecycledViewNativeComponent)
+// Module 13600 (NonRecycledViewNativeComponent)
+import react_native from "react-native" /* 17 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;
 
+const codegenNativeComponent = react_native.codegenNativeComponent;
 const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "DCDNonRecycledView", validAttributes: {} };
 const value = module_65.get("DCDNonRecycledView", () => obj);
 const result = size.fileFinishedImporting("../discord_common/js/packages/rtn-codegen/js/NonRecycledViewNativeComponent.tsx");

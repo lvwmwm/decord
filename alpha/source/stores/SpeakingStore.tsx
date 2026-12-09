@@ -1,20 +1,20 @@
-// Module ID: 6030
-// Function ID: 6031
+// Module ID: 6044
+// Function ID: 6045
 // Name: SpeakingStore
-// Dependencies: [32, 5038, 2136, 5399, 5092, 1071, 5401, 5126, 504, 5517, 572, 2]
+// Dependencies: [32, 5053, 2137, 5413, 5107, 1071, 5415, 5141, 504, 5531, 572, 2]
 
-// Module 6030 (SpeakingStore)
+// Module 6044 (SpeakingStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants2 from "Constants" /* 1071 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5126 */;
-import ProportionalVadIndicatorExperimentDefault from "ProportionalVadIndicatorExperiment" /* 5517 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5141 */;
+import ProportionalVadIndicatorExperimentDefault from "ProportionalVadIndicatorExperiment" /* 5531 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5399 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5092 */;
-import Constants from "Constants" /* 5401 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import MediaEngineStore from "MediaEngineStore" /* 2137 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5413 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
+import Constants from "Constants" /* 5415 */;
 import size from "module_2" /* 2 */;
 
 let c10;

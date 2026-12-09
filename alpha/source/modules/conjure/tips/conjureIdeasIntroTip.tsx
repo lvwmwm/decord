@@ -1,12 +1,12 @@
-// Module ID: 19121
-// Function ID: 19122
+// Module ID: 19171
+// Function ID: 19172
 // Name: conjureIdeasIntroTip
-// Dependencies: [19, 19122, 19123, 2]
+// Dependencies: [19, 19172, 19173, 2]
 // Exports: resolveIdeasIntroTip, useRetireIdeasIntroTip
 
-// Module 19121 (conjureIdeasIntroTip)
-import conjureBotPermissionsTip from "conjureBotPermissionsTip" /* 19122 */;
-import conjureTipDismissals from "conjureTipDismissals" /* 19123 */;
+// Module 19171 (conjureIdeasIntroTip)
+import conjureBotPermissionsTip from "conjureBotPermissionsTip" /* 19172 */;
+import conjureTipDismissals from "conjureTipDismissals" /* 19173 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -19,31 +19,31 @@ function resolveIdeasIntroTip(agentIdle) {
         if (!agentIdle.publishEvalPending) {
           if (!agentIdle.publishEvalShown) {
             const obj = conjureBotPermissionsTip;
-            if (obj.isBotPermissionsReviewPending(tmp)) {
+            if (obj.isBotPermissionsReviewPending(agentIdle)) {
               return null;
             } else {
-              let tmp9;
+              let tmp8;
               if (agentIdle.justRemixed) {
-                tmp9 = c3;
+                tmp8 = c3;
               } else {
-                tmp9 = null;
-                if (null != tmp5) {
+                tmp8 = null;
+                if (null != tmp4) {
                   let num2;
-                  if (tmp6) {
+                  if (tmp5) {
                     num2 = c3;
                   } else {
                     num2 = null;
-                    if (tmp7 >= 2) {
+                    if (tmp6 >= 2) {
                       num2 = 90000;
                     }
                   }
-                  tmp9 = num2;
+                  tmp8 = num2;
                 }
               }
               let str = null;
-              if (null != tmp9) {
+              if (null != tmp8) {
                 str = null;
-                if (tmp2 >= tmp9) {
+                if (tmp >= tmp8) {
                   str = "card";
                 }
               }

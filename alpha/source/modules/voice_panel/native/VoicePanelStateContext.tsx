@@ -1,18 +1,18 @@
-// Module ID: 11593
-// Function ID: 11594
+// Module ID: 11620
+// Function ID: 11621
 // Name: VoicePanelStateContext
-// Dependencies: [19, 11594, 11592, 11595, 7390, 11596, 1635, 11602, 2]
+// Dependencies: [19, 11621, 11619, 11622, 7404, 11623, 1636, 11629, 2]
 
-// Module 11593 (VoicePanelStateContext)
-import SafeAreaConstants from "SafeAreaConstants" /* 1635 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11594 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11595 */;
-import VoicePanelCardLayoutManagerDefault from "VoicePanelCardLayoutManager" /* 11596 */;
-import VoicePanelPIPHandoffDefault from "VoicePanelPIPHandoff" /* 11602 */;
+// Module 11620 (VoicePanelStateContext)
+import SafeAreaConstants from "SafeAreaConstants" /* 1636 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11621 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 11622 */;
+import VoicePanelCardLayoutManagerDefault from "VoicePanelCardLayoutManager" /* 11623 */;
+import VoicePanelPIPHandoffDefault from "VoicePanelPIPHandoff" /* 11629 */;
 import react from "react" /* 19 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11592 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11619 */;
 import "ReanimatedHelperTypes";
-import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7390 */;
+import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7404 */;
 import size from "module_2" /* 2 */;
 
 let CONTROLS_HEIGHT;
@@ -25,7 +25,7 @@ const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
 ({ CONTROLS_HEIGHT, VoicePanelControlsModes } = VoicePanelControlsConstants);
 const obj = {
   channelId: "context-not-initialized",
-  channelType: "getCurrentUser",
+  channelType: "getId",
   connected: ReanimatedHelperTypes.createFakeSharedValue(false),
   contentDimensions: ReanimatedHelperTypes.createFakeSharedValue({ width: 0, height: 0 }),
   controlsSpecs: ReanimatedHelperTypes.createFakeSharedValue(obj2),
@@ -51,7 +51,7 @@ const obj = {
   dockPressed: ReanimatedHelperTypes.createFakeSharedValue(false),
   dockPTTPortalHostName: null,
   dockPTTMeasureHostRef: { current: null },
-  dismissToPIPGestureRef: { current: "isArray" },
+  dismissToPIPGestureRef: { current: "guild" },
   dragScrolling: ReanimatedHelperTypes.createFakeSharedValue(false),
   focused: ReanimatedHelperTypes.createFakeSharedValue(null),
   generateStateLocker() {
@@ -69,6 +69,9 @@ const obj = {
   },
   isCall: null,
   isDockConnected: ReanimatedHelperTypes.createFakeSharedValue(false),
+  isHeldElsewhere: ReanimatedHelperTypes.createFakeSharedValue(false),
+  heldSheetTop: ReanimatedHelperTypes.createFakeSharedValue(0),
+  sheetMorphOrigin: ReanimatedHelperTypes.createFakeSharedValue(null),
   isDockEnabled: null,
   isDockExpanding: ReanimatedHelperTypes.createFakeSharedValue(true),
   isFocusedVideoZoomed: ReanimatedHelperTypes.createFakeSharedValue(false),

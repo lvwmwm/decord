@@ -1,13 +1,13 @@
-// Module ID: 5809
-// Function ID: 5810
+// Module ID: 5823
+// Function ID: 5824
 // Name: InviteStore
-// Dependencies: [1071, 5810, 504, 572, 2]
+// Dependencies: [1071, 5824, 504, 572, 2]
 
-// Module 5809 (InviteStore)
+// Module 5823 (InviteStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import InviteCodeUtils from "InviteCodeUtils" /* 5810 */;
+import InviteCodeUtils from "InviteCodeUtils" /* 5824 */;
 import size from "module_2" /* 2 */;
 
 function updateInvite(code, fn) {
@@ -16,6 +16,7 @@ function updateInvite(code, fn) {
   if (code == null) {
     str = "";
   }
+  set.delete(str);
   const obj = InviteCodeUtils;
   const result = obj.parseExtraDataFromInviteKey(str);
   const value = map.get(str);
@@ -40,20 +41,44 @@ function updateInvite(code, fn) {
     obj4[obj3.guild.id] = str;
   }
 }
-function handleInviteResolveFailure(code) {
-  updateInvite(code.code, (arg0) => {
-    if ("banned" in code) {
-      let EXPIRED;
-      if (code.banned) {
-        EXPIRED = InviteStates.BANNED;
+function handleInviteResolveFailure(cancelled) {
+  if ("cancelled" in cancelled) {
+    if (cancelled.cancelled) {
+      const _Map = Map;
+      const self = this;
+      const self2 = this;
+      map = new Map(map);
+      let str = cancelled.code;
+      const _delete = map.delete;
+      if (str == null) {
+        str = "";
       }
-      arg0.state = EXPIRED;
+      _delete(str);
     }
-    EXPIRED = InviteStates.EXPIRED;
+  }
+  const tmp = updateInvite(cancelled.code, (arg0) => {
+    if ("banned" in cancelled) {
+      if (cancelled.banned) {
+        arg0.state = InviteStates.BANNED;
+      }
+    }
+    if ("transient" in cancelled) {
+      if (cancelled.transient) {
+        let str = tmp.code;
+        const add = set.add;
+        if (str == null) {
+          str = "";
+        }
+        add(str);
+        arg0.state = InviteStates.ERROR;
+      }
+    }
+    arg0.state = InviteStates.EXPIRED;
   });
 }
 const InviteStates = Constants.InviteStates;
 new Map();
+const set = new Set();
 const map1 = new Map();
 let obj4 = {};
 let map = new Map();
@@ -65,6 +90,9 @@ class InviteStore extends Store {
   }
   getInviteError(arg0) {
     return map1.get(arg0);
+  }
+  isTransientResolveFailure(code) {
+    return set.has(code);
   }
   getInvites() {
     return map;
@@ -83,6 +111,8 @@ let obj = {
     code = code.code;
     const obj = InviteCodeUtils;
     const result = obj.parseExtraDataFromInviteKey(code);
+    map1.delete(code);
+    set.delete(code);
     map = new Map(map);
     const obj2 = { code: result.baseCode, state: InviteStates.RESOLVING };
     const result1 = map.set(code, obj2);
@@ -163,13 +193,56 @@ let obj = {
       arg0.roles = invite.invite.roles;
     });
   },
+  DISPLAYED_INVITE_SHOW: function handleDisplayedInviteShow(code) {
+    code = code.code;
+    const value = map1.get(code);
+    let transient;
+    if (value != null) {
+      transient = value.transient;
+    }
+    if (transient) {
+      const value2 = obj.get(code);
+      let transient1;
+      if (value2 != null) {
+        transient1 = value2.transient;
+      }
+      if (transient1) {
+        map1.delete(code);
+      }
+    } else {
+      return false;
+    }
+  },
   INVITE_ACCEPT: function handleAcceptInvite(code) {
     let constants;
+    let str = code.code;
+    if (str == null) {
+      str = "";
+    }
+    const value = map1.get(str);
+    let transient;
+    const obj = map1;
+    if (value != null) {
+      transient = value.transient;
+    }
+    if (transient) {
+      obj.delete(str);
+    }
     updateInvite(code.code, (arg0) => {
       arg0.state = constants.ACCEPTING;
     });
   },
   INVITE_ACCEPT_SUCCESS: function handleAcceptInviteSuccess(code) {
+    code = code.code;
+    let obj = map1;
+    const value = map1.get(code);
+    let transient;
+    if (value != null) {
+      transient = value.transient;
+    }
+    if (transient) {
+      obj.delete(code);
+    }
     updateInvite(code.code, (channel) => {
       channel.state = InviteStates.ACCEPTED;
       channel.guild = code.invite.guild;
@@ -180,12 +253,37 @@ let obj = {
       channel.channel = obj;
     });
   },
-  INVITE_ACCEPT_FAILURE: function handleAcceptInviteFailure(code) {
-    let constants;
-    const result = map1.set(code.code, code.error);
-    updateInvite(code.code, (arg0) => {
-      arg0.state = constants.ERROR;
-    });
+  INVITE_ACCEPT_FAILURE: function handleAcceptInviteFailure(cancelled) {
+    let tmp = true === cancelled.cancelled;
+    if (!tmp) {
+      const error = cancelled.error;
+      let transient;
+      if (error != null) {
+        transient = error.transient;
+      }
+      tmp = true === transient;
+    }
+    let closure_0 = tmp;
+    let tmp4 = !tmp;
+    if (tmp) {
+      const value = map.get(cancelled.code);
+      let state;
+      if (value != null) {
+        state = value.state;
+      }
+      tmp4 = state === InviteStates.ACCEPTING;
+    }
+    if (tmp4) {
+      if (cancelled.cancelled) {
+        map1.delete(cancelled.code);
+      } else {
+        const result = obj.set(cancelled.code, cancelled.error);
+      }
+      updateInvite(cancelled.code, (arg0) => {
+        arg0.state = closure_0 ? InviteStates.RESOLVED : InviteStates.ERROR;
+      });
+    }
+    return tmp4;
   },
   INVITE_APP_OPENING: function handleInviteAppOpening(code) {
     let constants;

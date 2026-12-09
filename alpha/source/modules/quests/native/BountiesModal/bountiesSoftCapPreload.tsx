@@ -1,9 +1,9 @@
-// Module ID: 17003
-// Function ID: 17004
+// Module ID: 17041
+// Function ID: 17042
 // Name: bountiesSoftCapPreload
 // Dependencies: [2]
 
-// Module 17003 (bountiesSoftCapPreload)
+// Module 17041 (bountiesSoftCapPreload)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/native/BountiesModal/bountiesSoftCapPreload.tsx");

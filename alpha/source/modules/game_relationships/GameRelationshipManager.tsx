@@ -1,13 +1,13 @@
-// Module ID: 16412
-// Function ID: 16413
+// Module ID: 16439
+// Function ID: 16440
 // Name: GameRelationshipManager
-// Dependencies: [9753, 1071, 2126, 572, 7614, 2]
+// Dependencies: [9769, 1071, 2127, 572, 7628, 2]
 
-// Module 16412 (GameRelationshipManager)
+// Module 16439 (GameRelationshipManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 9753 */;
-import LifecycleManager from "LifecycleManager" /* 2126 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 9769 */;
+import LifecycleManager from "LifecycleManager" /* 2127 */;
 import size from "module_2" /* 2 */;
 
 let gameRelationships, set;

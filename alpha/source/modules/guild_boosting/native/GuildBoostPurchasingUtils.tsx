@@ -1,15 +1,15 @@
-// Module ID: 13465
-// Function ID: 13466
+// Module ID: 13489
+// Function ID: 13490
 // Name: GuildBoostPurchasingUtils
-// Dependencies: [5, 2184, 1071, 1391, 5619, 1113, 1258, 5942, 10290, 10083, 8553, 10279, 2179, 2]
+// Dependencies: [5, 2185, 1071, 1391, 5633, 1113, 1258, 5956, 10303, 10097, 8568, 10292, 2180, 2]
 // Exports: launchGuildBoostFlowOrAlert
 
-// Module 13465 (GuildBoostPurchasingUtils)
+// Module 13489 (GuildBoostPurchasingUtils)
 import intl3 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5619 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5633 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SubscriptionStore from "SubscriptionStore" /* 2184 */;
+import SubscriptionStore from "SubscriptionStore" /* 2185 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;
@@ -89,7 +89,7 @@ let obj = function _launchGuildBoostFlowOrAlert() {
               allowYearlyBundles = undefined;
               onPaymentDismiss = 1;
               c6 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else {
             if (1 === onPaymentDismiss) {

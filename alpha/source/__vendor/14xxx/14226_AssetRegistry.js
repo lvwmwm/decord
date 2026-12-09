@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/icons", width: 24, height: 24, scales: [2, 3], hash: "c798cdd6cfa2489cf860b2f5f03c8c4f", name: "ic_mic_muted_24px", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/vc_effects/min/basic", scales: [1], hash: "281fe6dd23d2ea4f7accfc2e1b9a7a0b", name: "FrameEffect10_1", type: "lottiejson" });

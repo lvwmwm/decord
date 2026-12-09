@@ -1,29 +1,29 @@
-// Module ID: 7834
-// Function ID: 7835
+// Module ID: 7848
+// Function ID: 7849
 // Name: ConjurePlatformUtils
-// Dependencies: [5, 5621, 2123, 5373, 5385, 7835, 5827, 7836, 1083, 5620, 7837, 2124, 12300, 13315, 7772, 15080, 7995, 14243, 15081, 15082, 15083, 15088, 14620, 2]
+// Dependencies: [5, 5635, 2124, 5387, 5399, 7849, 5841, 7850, 1083, 5634, 7851, 2125, 12336, 13339, 7789, 15106, 8009, 14267, 15107, 15108, 15109, 15114, 14645, 2]
 // Exports: inspectConjurePreviewPoint, setConjurePreviewFrameVisibility
 
-// Module 7834 (ConjurePlatformUtils)
+// Module 7848 (ConjurePlatformUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import asyncRequire from "asyncRequire" /* 2124 */;
-import FramesConstants from "FramesConstants" /* 5385 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5827 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7772 */;
-import Constants from "Constants" /* 7835 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7836 */;
-import ApplicationUtils from "ApplicationUtils" /* 12300 */;
-import PushNotificationDefault from "PushNotification" /* 13315 */;
-import restartFrames from "restartFrames" /* 14620 */;
-import conjurePreviewCall from "conjurePreviewCall" /* 15080 */;
-import conjurePreviewNativeSurfaces from "conjurePreviewNativeSurfaces" /* 15083 */;
+import asyncRequire from "asyncRequire" /* 2125 */;
+import FramesConstants from "FramesConstants" /* 5399 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5841 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7789 */;
+import Constants from "Constants" /* 7849 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7850 */;
+import ApplicationUtils from "ApplicationUtils" /* 12336 */;
+import PushNotificationDefault from "PushNotification" /* 13339 */;
+import restartFrames from "restartFrames" /* 14645 */;
+import conjurePreviewCall from "conjurePreviewCall" /* 15106 */;
+import conjurePreviewNativeSurfaces from "conjurePreviewNativeSurfaces" /* 15109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ActionSheetStore from "ActionSheetStore" /* 5621 */;
-import AppStateStore from "AppStateStore" /* 2123 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5373 */;
-import conjurePreviewControlLease from "conjurePreviewControlLease" /* 15082 */;
-import conjurePreviewOperationSurfaces from "conjurePreviewOperationSurfaces" /* 15088 */;
+import ActionSheetStore from "ActionSheetStore" /* 5635 */;
+import AppStateStore from "AppStateStore" /* 2124 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
+import conjurePreviewControlLease from "conjurePreviewControlLease" /* 15108 */;
+import conjurePreviewOperationSurfaces from "conjurePreviewOperationSurfaces" /* 15114 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -234,7 +234,7 @@ function callNativePreviewFrame(iframeId, arg1, arg2, arg3) {
           }
           c2 = null;
         } else {
-          const tmp4Result = tmp4(15080);
+          const tmp4Result = tmp4(15106);
           if (tmp4Result.isResultEnvelope(parsed, tmp7.results, tmp8.id)) {
             cleanup();
             closure_0(parsed);
@@ -328,7 +328,7 @@ let obj = function _relayPreviewCapture() {
                   c8 = 3;
                   return { value: { status: "unavailable" }, done: true };
                 } else if (null == onAccepted) {
-                  obj10 = { uploadToken: "isArray" };
+                  obj10 = { uploadToken: "guild" };
                 } else {
                   c7 = 2;
                   c8 = 1;
@@ -787,7 +787,7 @@ let result = conjurePreviewControlLease.subscribeConjureControlReleased(function
             }
             c2 = null;
           } else {
-            const tmp4Result = tmp4(15080);
+            const tmp4Result = tmp4(15106);
             if (tmp4Result.isResultEnvelope(parsed, tmp7.results, tmp8.id)) {
               cleanup();
               closure_0(parsed);
@@ -814,7 +814,7 @@ let closure_22 = conjurePreviewOperationSurfaces.createPreviewOperationSurfaces(
   }
   let tmp3 = null;
   if (null != prop) {
-    const obj2 = iframeId(7772);
+    const obj2 = iframeId(7789);
     const conjureBuilderPreviewFrame = obj2.getConjureBuilderPreviewFrame(prop);
     let tmp7 = null;
     if (null != conjureBuilderPreviewFrame) {
@@ -842,7 +842,7 @@ let closure_22 = conjurePreviewOperationSurfaces.createPreviewOperationSurfaces(
     }
     let tmp12 = null;
     if (null != prop1) {
-      const obj5 = iframeId(7772);
+      const obj5 = iframeId(7789);
       const conjureBuilderPreviewFrame1 = obj5.getConjureBuilderPreviewFrame(prop1);
       iframeId = null;
       if (isLaunched(conjureBuilderPreviewFrame1)) {
@@ -943,7 +943,7 @@ obj = {
     if (ActionSheetStore.isOpen()) {
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
       const obj2 = { sheetKey: ConjureAppInstallSheet, disableHapticOnOpen: true };
-      const tmp17 = asyncRequire(7837, tmp7.paths);
+      const tmp17 = asyncRequire(7851, tmp7.paths);
       const merged = Object.assign(obj);
       openLazyResult = openLazy(tmp17, ConjureAppInstallSheet, obj2, "stack");
     } else {
@@ -1080,7 +1080,7 @@ obj = {
               }
               c2 = null;
             } else {
-              const tmp4Result = tmp4(15080);
+              const tmp4Result = tmp4(15106);
               if (tmp4Result.isResultEnvelope(parsed, tmp7.results, tmp8.id)) {
                 cleanup();
                 closure_0(parsed);
@@ -1184,7 +1184,7 @@ export function setConjurePreviewFrameVisibility(iframeId, visible) {
           }
           c2 = null;
         } else {
-          const tmp4Result = tmp4(15080);
+          const tmp4Result = tmp4(15106);
           if (tmp4Result.isResultEnvelope(parsed, tmp7.results, tmp8.id)) {
             cleanup();
             closure_0(parsed);

@@ -1,16 +1,17 @@
-// Module ID: 6525
-// Function ID: 6526
+// Module ID: 6539
+// Function ID: 6540
 // Name: FileUtils
-// Dependencies: [5060, 1389, 1071, 1391, 12, 6526, 2179, 6520, 5870, 1113, 2]
+// Dependencies: [5075, 1389, 1071, 1391, 12, 6540, 2180, 6534, 1113, 5884, 2]
 // Exports: classifyFile, classifyFileName, fileUploadLimitRoadblockDescription, makeFile, maxFileSize, sizeString, transformNativeFile, uploadSumTooLarge
 
-// Module 6525 (FileUtils)
+// Module 6539 (FileUtils)
 import _modDef12 from "module_12" /* 12 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
-import FileSizeUtils from "FileSizeUtils" /* 5870 */;
-import UploadUtils from "UploadUtils" /* 6520 */;
-import _modDef6526 from "module_6526" /* 6526 */;
-import GuildStore from "GuildStore" /* 5060 */;
+import intl2 from "intl" /* 1113 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
+import FileSizeUtils from "FileSizeUtils" /* 5884 */;
+import UploadUtils from "UploadUtils" /* 6534 */;
+import _modDef6540 from "module_6540" /* 6540 */;
+import GuildStore from "GuildStore" /* 5075 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
@@ -20,9 +21,8 @@ let reType;
 
 let GuildFeatures;
 let hasOwnProperty;
-let tmp;
-const intl2 = tmp(1113);
-const PremiumUtils = tmp(2179);
+let tmp3;
+const PremiumUtils = tmp3(2180);
 function getUploadFileSizeSum(arg0) {
   let num = 0;
   const tmp = arg0[Symbol.iterator]();
@@ -129,7 +129,7 @@ export function classifyFileName(str, arg1) {
   return str2;
 }
 export function sizeString(currentSize) {
-  const obj = _modDef6526;
+  const obj = _modDef6540;
   return obj.filesize(currentSize);
 }
 export function maxFileSize(guildId) {
@@ -172,11 +172,16 @@ export function uploadSumTooLarge(arg0) {
 export function fileUploadLimitRoadblockDescription(arg0) {
   let guildId;
   let maxSize;
-  ({ guildId, maxSize } = arg0);
-  const tmp = require;
-  const tmp2 = dependencyMap;
-  let tmp3 = FileSizeUtils;
-  const formatSize = tmp3.formatSize;
+  let message;
+  ({ guildId, maxSize, message } = arg0);
+  if (message === undefined) {
+    const tmp = require;
+    const tmp2 = dependencyMap;
+    message = intl2.t["+R2TzS"];
+  }
+  let tmp3 = require;
+  const formatSize = FileSizeUtils.formatSize;
+  FileSizeUtils;
   if (maxSize == null) {
     const currentUser = UserStore.getCurrentUser();
     const obj2 = PremiumUtilsDefault;
@@ -209,8 +214,8 @@ export function fileUploadLimitRoadblockDescription(arg0) {
     maxSize = bound;
   }
   const maxSize1 = formatSize(maxSize / 1024, { useKibibytes: true });
-  const tmpResult = PremiumUtils;
-  const premiumMaxSize = tmpResult.getMaxFileSizeForPremiumType(PremiumTypes.TIER_2, { useSpace: false });
+  const tmp3Result = PremiumUtils;
+  const premiumMaxSize = tmp3Result.getMaxFileSizeForPremiumType(PremiumTypes.TIER_2, { useSpace: false });
   const intl = intl2.intl;
-  return intl.format(intl2.t["+R2TzS"], { maxSize: maxSize1, premiumMaxSize });
+  return intl.format(message, { maxSize: maxSize1, premiumMaxSize });
 }

@@ -1,13 +1,13 @@
-// Module ID: 9349
-// Function ID: 9350
+// Module ID: 9365
+// Function ID: 9366
 // Name: useSteamWebsiteUrl
-// Dependencies: [2145, 1071, 504, 9350, 9348, 2158, 2]
+// Dependencies: [2146, 1071, 504, 9366, 9364, 2159, 2]
 // Exports: buildSteamStoreUrl, useSteamWebsiteUrl
 
-// Module 9349 (useSteamWebsiteUrl)
+// Module 9365 (useSteamWebsiteUrl)
 import Constants from "Constants" /* 1071 */;
-import SteamReleaseStatus from "SteamReleaseStatus" /* 9350 */;
-import GameStore from "GameStore" /* 2145 */;
+import SteamReleaseStatus from "SteamReleaseStatus" /* 9366 */;
+import GameStore from "GameStore" /* 2146 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -60,7 +60,7 @@ export function useSteamWebsiteUrl(id) {
             id = first.id;
           }
           let combined = null;
-          const tmp11Result = tmp11(2158);
+          const tmp11Result = tmp11(2159);
           if (!tmp11Result.isNullOrEmpty(id)) {
             const _encodeURIComponent = encodeURIComponent;
             const _HermesInternal = HermesInternal;

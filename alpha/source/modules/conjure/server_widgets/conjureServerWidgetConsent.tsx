@@ -1,15 +1,15 @@
-// Module ID: 15791
-// Function ID: 15792
+// Module ID: 15818
+// Function ID: 15819
 // Name: conjureServerWidgetConsent
-// Dependencies: [5, 14889, 15780, 15792, 7795, 14894, 14897, 1113, 4340, 14896, 1244, 15005, 5827, 7836, 1382, 2]
+// Dependencies: [5, 14914, 10821, 15819, 7812, 14919, 14922, 1113, 4345, 14921, 1244, 15030, 5841, 7850, 1382, 2]
 // Exports: getConjureServerWidgetConsentRequest, isTurningOnConjureServerWidget
 
-// Module 15791 (conjureServerWidgetConsent)
+// Module 15818 (conjureServerWidgetConsent)
 import URLUtilsDefault from "URLUtils" /* 1382 */;
-import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14897 */;
+import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14922 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import WidgetStore from "WidgetStore" /* 14889 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15780 */;
+import WidgetStore from "WidgetStore" /* 14914 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 10821 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -230,7 +230,7 @@ obj = function _exchangeAndAdd() {
             closure_5 = undefined;
             c8 = 1;
             c9 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === c8) {
           if (arg0 === 1) {

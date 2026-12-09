@@ -1,14 +1,14 @@
-// Module ID: 13454
-// Function ID: 13455
+// Module ID: 13478
+// Function ID: 13479
 // Name: HeadphonesIcon
-// Dependencies: [19, 21, 575, 5906, 13455, 2]
+// Dependencies: [19, 21, 575, 5920, 13479, 2]
 // Exports: HeadphonesIcon
 
-// Module 13454 (HeadphonesIcon)
+// Module 13478 (HeadphonesIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5906 */;
-import AssetRegistry from "AssetRegistry" /* 13455 */;
+import BaseIconImage2 from "BaseIconImage" /* 5920 */;
+import AssetRegistry from "AssetRegistry" /* 13479 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

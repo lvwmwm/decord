@@ -1,10 +1,10 @@
-// Module ID: 16482
-// Function ID: 16483
+// Module ID: 16512
+// Function ID: 16513
 // Name: useConfigureProfileEditorScreen
-// Dependencies: [19, 21, 1505, 1113, 16483, 6831, 7859, 2]
+// Dependencies: [19, 21, 1506, 1113, 16513, 6845, 7873, 2]
 // Exports: default
 
-// Module 16482 (useConfigureProfileEditorScreen)
+// Module 16512 (useConfigureProfileEditorScreen)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
 import react from "react" /* 19 */;

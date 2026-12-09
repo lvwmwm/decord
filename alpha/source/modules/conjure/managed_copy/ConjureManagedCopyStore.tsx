@@ -1,9 +1,9 @@
-// Module ID: 7812
-// Function ID: 7813
+// Module ID: 7827
+// Function ID: 7828
 // Name: ConjureManagedCopyStore
 // Dependencies: [504, 572, 2]
 
-// Module 7812 (ConjureManagedCopyStore)
+// Module 7827 (ConjureManagedCopyStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
@@ -29,8 +29,8 @@ class ConjureManagedCopyStore extends Store {
     }
     return value;
   }
-  getDownstreamUpdates(arg0) {
-    let value = map2.get(arg0);
+  getDownstreamUpdates(fn) {
+    let value = map2.get(fn);
     if (value == null) {
       value = null;
     }
@@ -93,6 +93,23 @@ let obj = {
     const obj = map2;
     if (flag) {
       const obj2 = { enabled, pending: true, error: null };
+      const result = obj.set(projectId, obj2);
+      flag = true;
+    }
+    return flag;
+  },
+  CONJURE_DOWNSTREAM_UPDATES_UNANSWERED: function handleDownstreamUpdatesUnanswered(projectId) {
+    projectId = projectId.projectId;
+    const enabled = projectId.enabled;
+    const value = map2.get(projectId);
+    let pending;
+    const obj = map2;
+    if (value != null) {
+      pending = value.pending;
+    }
+    let flag = true === pending;
+    if (flag) {
+      const obj2 = { enabled, pending: false, error: null };
       const result = obj.set(projectId, obj2);
       flag = true;
     }

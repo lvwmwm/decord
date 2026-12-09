@@ -1,11 +1,11 @@
-// Module ID: 15737
-// Function ID: 15738
+// Module ID: 15766
+// Function ID: 15767
 // Name: StreamVolumeMovedStore
-// Dependencies: [5780, 2]
+// Dependencies: [5794, 2]
 // Exports: clearScrollToStreamVolume, clearStreamVolumeMovedHint, consumeStreamVolumeMovedHint, hideStreamVolumeCoachmark, showStreamVolumeCoachmark, showStreamVolumeMovedHint
 
-// Module 15737 (StreamVolumeMovedStore)
-import ZustandStore from "ZustandStore" /* 5780 */;
+// Module 15766 (StreamVolumeMovedStore)
+import ZustandStore from "ZustandStore" /* 5794 */;
 import size from "module_2" /* 2 */;
 
 const zustandStore = ZustandStore.createZustandStore(() => ({ hintStreamKey: null, scrollToStreamVolumeUserId: null, coachmarkUserId: null }));

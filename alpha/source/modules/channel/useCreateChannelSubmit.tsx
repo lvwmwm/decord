@@ -1,10 +1,10 @@
-// Module ID: 9135
-// Function ID: 9136
+// Module ID: 9151
+// Function ID: 9152
 // Name: useCreateChannelSubmit
-// Dependencies: [5, 32, 19, 1071, 2122, 1083, 9136, 5196, 1113, 2]
+// Dependencies: [5, 32, 19, 1071, 2123, 1083, 9152, 5211, 1113, 2]
 // Exports: default
 
-// Module 9135 (useCreateChannelSubmit)
+// Module 9151 (useCreateChannelSubmit)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -84,7 +84,7 @@ export default function useCreateChannelSubmit(arg0) {
               guild_id = undefined;
               c7 = 1;
               applicationId = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === c7) {
             if (arg0 === 1) {

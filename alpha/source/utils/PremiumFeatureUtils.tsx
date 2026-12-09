@@ -1,13 +1,13 @@
-// Module ID: 9927
-// Function ID: 9928
+// Module ID: 9943
+// Function ID: 9944
 // Name: PremiumFeatureUtils
-// Dependencies: [1390, 1071, 1391, 2113, 6521, 9928, 2]
-// Exports: getUserMaxFileSize
+// Dependencies: [1390, 1071, 1391, 2114, 6535, 9944, 2]
+// Exports: getUserMaxFileSize, hasEclairUploadLimit
 
-// Module 9927 (PremiumFeatureUtils)
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6521 */;
-import EclairExperiment from "EclairExperiment" /* 9928 */;
+// Module 9943 (PremiumFeatureUtils)
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2114 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6535 */;
+import EclairExperiment2 from "EclairExperiment" /* 9944 */;
 import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1390 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
@@ -38,7 +38,7 @@ function getUserMaxFileSize(currentUser) {
           fileSize = tmp3Result.getNitroFileUploadLimitBytes({ location: "getUserMaxFileSize" });
         } else {
           if (currentUser.premiumType === tmp6.TIER_0) {
-            const tmp3Result2 = EclairExperiment;
+            const tmp3Result2 = EclairExperiment2;
             if (tmp3Result2.getIsEclairEnabled("getUserMaxFileSize")) {
               fileSize = hasOwnProperty;
             }
@@ -59,3 +59,17 @@ const result = size.fileFinishedImporting("utils/PremiumFeatureUtils.tsx");
 
 export default { getUserMaxFileSize };
 export { getUserMaxFileSize };
+export function hasEclairUploadLimit(stateFromStores, PremiumUpsellActionSheet) {
+  let tmp = null == stateFromStores;
+  if (!tmp) {
+    const obj = PremiumTypeUtils;
+    tmp = !obj.isPremiumExactly(stateFromStores, metroRequire.TIER_0);
+  }
+  let enabled = !tmp;
+  if (enabled) {
+    const EclairExperiment = EclairExperiment2.EclairExperiment;
+    const obj2 = { location: PremiumUpsellActionSheet };
+    enabled = EclairExperiment.getConfig(obj2, { autoTrackExposure: false }).enabled;
+  }
+  return enabled;
+}

@@ -1,18 +1,18 @@
-// Module ID: 8373
-// Function ID: 8374
+// Module ID: 8389
+// Function ID: 8390
 // Name: InteractionStore
-// Dependencies: [32, 502, 5038, 1088, 6127, 6126, 6012, 504, 572, 2]
+// Dependencies: [32, 502, 5053, 1088, 6141, 6140, 6026, 504, 572, 2]
 
-// Module 8373 (InteractionStore)
+// Module 8389 (InteractionStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6012 */;
-import InteractionTypes from "InteractionTypes" /* 6126 */;
-import interactions_InteractionTypes from "interactions/InteractionTypes" /* 6127 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6026 */;
+import InteractionTypes from "InteractionTypes" /* 6140 */;
+import interactions_InteractionTypes from "interactions/InteractionTypes" /* 6141 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
 import size from "module_2" /* 2 */;
 
 let closure_10, closure_12, closure_8, closure_9;
@@ -140,7 +140,7 @@ obj = {
       if (null != closure_8[nonce]) {
         const tmp4 = require;
         if (closure_8[nonce].state === interactions_InteractionTypes.InteractionState.QUEUED) {
-          closure_8[nonce].state = tmp4(6127).InteractionState.CREATED;
+          closure_8[nonce].state = tmp4(6141).InteractionState.CREATED;
           const onCreate = tmp3.onCreate;
           if (onCreate != null) {
             onCreate(tmp);
@@ -206,7 +206,7 @@ obj = {
           delete closure_12[nonce];
         }
       } else {
-        obj = { state: tmp7(6127).InteractionState.FAILED, errorCode, errorMessage, reasonCode };
+        obj = { state: tmp7(6141).InteractionState.FAILED, errorCode, errorMessage, reasonCode };
         const merged = Object.assign(tmp21);
         closure_8[nonce] = obj;
       }
@@ -258,7 +258,7 @@ obj = {
   },
   INTERACTION_IFRAME_MODAL_CREATE: function handleIFrameModalCreate(applicationId) {
     const nonce = applicationId.nonce;
-    obj = { applicationId: applicationId.application.id, interactionId: applicationId.id, customId: applicationId.customId, channelId: applicationId.channelId, modalKey: "getCurrentUser" };
+    obj = { applicationId: applicationId.application.id, interactionId: applicationId.id, customId: applicationId.customId, channelId: applicationId.channelId, modalKey: "t" };
     if (null != nonce) {
       if (null != closure_8[nonce]) {
         const onSuccess = tmp10.onSuccess;

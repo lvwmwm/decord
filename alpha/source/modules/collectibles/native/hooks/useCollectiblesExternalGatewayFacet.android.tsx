@@ -1,12 +1,12 @@
-// Module ID: 13849
-// Function ID: 13850
+// Module ID: 13873
+// Function ID: 13874
 // Name: useCollectiblesExternalGatewayFacet
-// Dependencies: [19, 1389, 504, 9484, 2]
+// Dependencies: [19, 1389, 504, 9500, 2]
 // Exports: default
 
-// Module 13849 (useCollectiblesExternalGatewayFacet)
+// Module 13873 (useCollectiblesExternalGatewayFacet)
 import react from "react" /* 19 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9484 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9500 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

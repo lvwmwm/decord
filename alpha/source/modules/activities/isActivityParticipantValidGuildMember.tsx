@@ -1,10 +1,10 @@
-// Module ID: 2121
-// Function ID: 2122
+// Module ID: 2122
+// Function ID: 2123
 // Name: isActivityParticipantValidGuildMember
 // Dependencies: [2]
 // Exports: default
 
-// Module 2121 (isActivityParticipantValidGuildMember)
+// Module 2122 (isActivityParticipantValidGuildMember)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/isActivityParticipantValidGuildMember.tsx");

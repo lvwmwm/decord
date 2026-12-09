@@ -1,11 +1,11 @@
-// Module ID: 6071
-// Function ID: 6072
+// Module ID: 6085
+// Function ID: 6086
 // Name: GuildEmojis
-// Dependencies: [5, 3, 5067, 2]
+// Dependencies: [5, 3, 5082, 2]
 
-// Module 6071 (GuildEmojis)
+// Module 6085 (GuildEmojis)
 import LoggerDefault from "Logger" /* 3 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5067 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5082 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

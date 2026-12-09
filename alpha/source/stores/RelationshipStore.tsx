@@ -1,16 +1,16 @@
-// Module ID: 5131
-// Function ID: 5132
+// Module ID: 5146
+// Function ID: 5147
 // Name: RelationshipStore
-// Dependencies: [32, 5132, 1389, 1071, 7961, 572, 504, 5109, 2]
+// Dependencies: [32, 5147, 1389, 1071, 7975, 572, 504, 5124, 2]
 
-// Module 5131 (RelationshipStore)
+// Module 5146 (RelationshipStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5109 */;
-import RelationshipConstants from "RelationshipConstants" /* 7961 */;
+import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5124 */;
+import RelationshipConstants from "RelationshipConstants" /* 7975 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import MessageRecord from "MessageRecord" /* 5132 */;
+import MessageRecord from "MessageRecord" /* 5147 */;
 import UserStore from "UserStore" /* 1389 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -131,7 +131,7 @@ let closure_16 = 0;
 const authStore4 = {};
 let closure_18 = 0;
 let size = 0;
-let closure_21 = { friends: "t", blocked: "Symbol", ignored: "color", blockedOrIgnored: "Icon" };
+let closure_21 = { friends: "t", blocked: "Symbol", ignored: "colors", blockedOrIgnored: "get" };
 const set3 = new Set();
 const map1 = new Map();
 const Store = get_initializedDefault.Store;

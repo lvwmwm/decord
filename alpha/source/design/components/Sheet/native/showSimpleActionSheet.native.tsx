@@ -1,11 +1,11 @@
-// Module ID: 7653
-// Function ID: 7654
+// Module ID: 7667
+// Function ID: 7668
 // Name: Sheet/showSimpleActionSheet
-// Dependencies: [5620, 7654, 2124, 2]
+// Dependencies: [5634, 7668, 2125, 2]
 // Exports: showSimpleActionSheet
 
-// Module 7653 (Sheet/showSimpleActionSheet)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+// Module 7667 (Sheet/showSimpleActionSheet)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/components/Sheet/native/showSimpleActionSheet.native.tsx");
@@ -22,7 +22,7 @@ export function showSimpleActionSheet(key) {
       obj.hideActionSheet(key);
     }
   };
-  const tmp3 = key(2124)(7654, dependencyMap.paths);
+  const tmp3 = key(2125)(7668, dependencyMap.paths);
   const merged1 = Object.assign(merged);
   openLazy(tmp3, key, obj, stackingBehavior);
 }

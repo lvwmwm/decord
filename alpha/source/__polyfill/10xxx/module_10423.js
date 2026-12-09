@@ -1,15 +1,11 @@
 // Module ID: 10423
 // Function ID: 10424
-// Dependencies: [10424, 10425, 10427, 10426]
+// Dependencies: []
 
 // Module 10423
-import useForceUpdateDefault from "useForceUpdate" /* 10424 */;
-import useStableMemoDefault from "useStableMemo" /* 10425 */;
-import areHookInputsEqualDefault from "areHookInputsEqual" /* 10426 */;
-import useLazyValueDefault from "useLazyValue" /* 10427 */;
+let closure_1 = raw(HermesBuiltin.getTemplateObject(false, "\\p{Emoji}(?:\\p{EMod}|[\\u{E0020}-\\u{E007E}]+\\u{E007F}|\\uFE0F?\\u20E3?)", "p{Emoji}(?:p{EMod}|[\u{E0020}-\u{E007E}]+\u{E007F}|\uFE0F?\u20E3?)"));
 
-
-export const useForceUpdate = useForceUpdateDefault;
-export const useStableMemo = useStableMemoDefault;
-export const useLazyValue = useLazyValueDefault;
-export const areHookInputsEqual = areHookInputsEqualDefault;
+export default () => {
+  const regExp = new RegExp(raw(HermesBuiltin.getTemplateObject(false, "\\p{RI}{2}|(?![#*\\d](?!\\uFE0F?\\u20E3))", "(?:\\u200D", ")*", "p{RI}{2}|(?![#*d](?!\uFE0F?\u20E3))", "(?:\u200D", ")*"), closure_1, closure_1), "gu");
+  return regExp;
+};

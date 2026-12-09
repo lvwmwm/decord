@@ -1,12 +1,12 @@
-// Module ID: 14802
-// Function ID: 14803
+// Module ID: 14827
+// Function ID: 14828
 // Name: SurveyIndication
-// Dependencies: [5862, 1113, 8386, 5196, 14803, 14804, 2]
+// Dependencies: [5876, 1113, 8401, 5211, 14828, 14829, 2]
 // Exports: createSurveyIndication
 
-// Module 14802 (SurveyIndication)
+// Module 14827 (SurveyIndication)
 import intl2 from "intl" /* 1113 */;
-import PushNotificationConstants from "PushNotificationConstants" /* 5862 */;
+import PushNotificationConstants from "PushNotificationConstants" /* 5876 */;
 import size from "module_2" /* 2 */;
 
 const NotificationTypes = PushNotificationConstants.NotificationTypes;
@@ -33,13 +33,13 @@ export function createSurveyIndication(message, forcedTheme, pushFeedbackType) {
     TOP_MESSAGE_PUSH = tmp.TOP_MESSAGE_PUSH;
   }
   const obj2 = { content: formatToParts(GwWhce, { handleMessage: obj }), feedbackIconUrl: getAssetUriForEmbed(tmp8Result) };
-  getAssetUriForEmbed = tmp2(8386).getAssetUriForEmbed;
-  tmp2(8386);
-  const tmp2Result2 = tmp2(5196);
+  getAssetUriForEmbed = tmp2(8401).getAssetUriForEmbed;
+  tmp2(8401);
+  const tmp2Result2 = tmp2(5211);
   if (tmp2Result2.isThemeDark(forcedTheme)) {
-    tmp8Result = tmp8(14803);
+    tmp8Result = tmp8(14828);
   } else {
-    tmp8Result = tmp8(14804);
+    tmp8Result = tmp8(14829);
   }
   return obj2;
 }

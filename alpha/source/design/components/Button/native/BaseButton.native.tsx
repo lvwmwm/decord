@@ -1,21 +1,21 @@
-// Module ID: 5733
-// Function ID: 5734
+// Module ID: 5747
+// Function ID: 5748
 // Name: Button/BaseButton
-// Dependencies: [109, 19, 17, 1071, 5734, 21, 5250, 5189, 5731, 1658, 1257, 1381, 2]
+// Dependencies: [109, 19, 17, 1071, 5748, 21, 5264, 5204, 5745, 1659, 1257, 1381, 2]
 // Exports: BaseButton
 
-// Module 5733 (Button/BaseButton)
+// Module 5747 (Button/BaseButton)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import native from "native" /* 5250 */;
-import ButtonHooks from "ButtonHooks" /* 5731 */;
-import react_native from "react-native" /* 5734 */;
+import native from "native" /* 5264 */;
+import ButtonHooks from "ButtonHooks" /* 5745 */;
+import react_native from "react-native" /* 5748 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
-import createStyles from "createStyles" /* 5189 */;
-import module_1658_mod from "module_1658" /* 1658 */;
+import createStyles from "createStyles" /* 5204 */;
+import module_1659_mod from "module_1659" /* 1659 */;
 import size from "module_2" /* 2 */;
 
 let Pressable;
@@ -26,10 +26,10 @@ const ThemeTypes = Constants.ThemeTypes;
 const IOS_POINTER_STYLE = react_native.IOS_POINTER_STYLE;
 const jsx = Fragment.jsx;
 let closure_8 = createStyles.createStyles({ disabled: { opacity: 0.5 } });
-let module_1658 = module_1658_mod;
-let closure_9 = module_1658.createAnimatedComponent(Pressable);
-module_1658 = module_1658_mod;
-let closure_10 = module_1658.createAnimatedComponent(TouchableOpacity);
+let module_1659 = module_1659_mod;
+let closure_9 = module_1659.createAnimatedComponent(Pressable);
+module_1659 = module_1659_mod;
+let closure_10 = module_1659.createAnimatedComponent(TouchableOpacity);
 const result = size.fileFinishedImporting("design/components/Button/native/BaseButton.native.tsx");
 
 export function BaseButton(style) {
@@ -115,7 +115,7 @@ export function BaseButton(style) {
   }
   let tmp12 = children;
   if (null != DARK) {
-    tmp12 = jsx(tmp4(5250).ThemeContextProvider, { theme: DARK, children });
+    tmp12 = jsx(tmp4(5264).ThemeContextProvider, { theme: DARK, children });
   }
   const items1 = [style, , , ];
   if (flag) {

@@ -1,10 +1,10 @@
-// Module ID: 20177
-// Function ID: 20178
+// Module ID: 20235
+// Function ID: 20236
 // Name: DmSettingsUpsellUtils
 // Dependencies: [1071, 1258, 2]
 // Exports: trackEvent
 
-// Module 20177 (DmSettingsUpsellUtils)
+// Module 20235 (DmSettingsUpsellUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import size from "module_2" /* 2 */;

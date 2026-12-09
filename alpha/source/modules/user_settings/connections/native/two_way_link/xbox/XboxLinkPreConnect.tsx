@@ -1,16 +1,16 @@
-// Module ID: 7870
-// Function ID: 7871
+// Module ID: 7884
+// Function ID: 7885
 // Name: XboxLinkPreConnect
-// Dependencies: [19, 7858, 1071, 21, 5189, 1505, 7871, 7872, 1113, 2]
+// Dependencies: [19, 7872, 1071, 21, 5204, 1506, 7885, 7886, 1113, 2]
 // Exports: default
 
-// Module 7870 (XboxLinkPreConnect)
+// Module 7884 (XboxLinkPreConnect)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import XboxLinkConstants from "XboxLinkConstants" /* 7858 */;
-import _modDef7871 from "module_7871" /* 7871 */;
+import XboxLinkConstants from "XboxLinkConstants" /* 7872 */;
+import _modDef7885 from "module_7885" /* 7885 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -25,7 +25,7 @@ export default function XboxLinkPreConnect(autoStart) {
   navigation = undefined;
   autoStart = autoStart.autoStart;
   const tmp = closure_7();
-  let obj = navigation(1505);
+  let obj = navigation(1506);
   navigation = obj.useNavigation();
   const items = [navigation];
   const items1 = [navigation];
@@ -36,10 +36,10 @@ export default function XboxLinkPreConnect(autoStart) {
     navigation.push(XboxLinkModalScenes.ERROR);
   }, items1);
   const memo = react.useMemo(() => {
-    const obj = { uri: _modDef7871 };
+    const obj = { uri: _modDef7885 };
     return obj;
   }, []);
-  const TwoWayLinkPreConnect = navigation(7872).TwoWayLinkPreConnect;
+  const TwoWayLinkPreConnect = navigation(7886).TwoWayLinkPreConnect;
   const intl = navigation(1113).intl;
   const intl2 = navigation(1113).intl;
   return <TwoWayLinkPreConnect platformType={PlatformTypes.XBOX} onError={callback1} onNext={callback} img={memo} imgStyle={tmp.image} title={intl.string(navigation(1113).t["e/z3na"])} body={intl2.string(navigation(1113).t["7tXu0i"])} autoStart={autoStart} />;

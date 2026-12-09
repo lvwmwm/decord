@@ -1,8 +1,8 @@
-// Module ID: 5349
-// Function ID: 5350
+// Module ID: 5363
+// Function ID: 5364
 // Dependencies: [2]
 
-// Module 5349
+// Module 5363
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/rive/native/TeenScreenTime.riv.js");

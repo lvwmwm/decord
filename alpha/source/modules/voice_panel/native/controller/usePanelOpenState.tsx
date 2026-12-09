@@ -1,15 +1,16 @@
-// Module ID: 19928
-// Function ID: 19929
+// Module ID: 19990
+// Function ID: 19991
 // Name: usePanelOpenState
-// Dependencies: [32, 19, 7945, 11594, 1071, 1658, 1711, 1108, 14489, 5227, 5240, 14482, 9845, 2]
+// Dependencies: [32, 19, 7959, 11621, 1071, 1659, 1712, 11647, 1108, 14513, 5241, 5254, 14506, 9861, 2]
 // Exports: default
 
-// Module 19928 (usePanelOpenState)
+// Module 19990 (usePanelOpenState)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11594 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11621 */;
+import CallTransferDockedCall from "CallTransferDockedCall" /* 11647 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import VoicePanelStore from "VoicePanelStore" /* 7945 */;
+import VoicePanelStore from "VoicePanelStore" /* 7959 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -43,6 +44,7 @@ export default function usePanelOpenState(arg0, arg1, arg2, arg3) {
   _slicedToArray = arg3;
   let tmp = _require;
   let tmp2 = dependencyMap;
+  let tmp3 = require("module_1659");
   const items = [closure_9, arg3];
   [tmp4, tmp5] = items;
   function usePanelOpenStateTsx1() {
@@ -54,12 +56,17 @@ export default function usePanelOpenState(arg0, arg1, arg2, arg3) {
   usePanelOpenStateTsx1.__workletHash = 11139062009940;
   usePanelOpenStateTsx1.__initData = tmp4;
   const items2 = [closure_10, , ];
-  const useAnimatedReaction = require("module_1658").useAnimatedReaction;
-  const tmp3 = require("module_1658");
-  items2[1] = tmp(1711).scheduleOnRN;
+  const useAnimatedReaction = tmp3.useAnimatedReaction;
+  items2[1] = tmp(1712).scheduleOnRN;
   items2[2] = function doCloseChannel() {
-    const state = VoicePanelStore.getState();
-    return state.closeChannel(closure_0);
+    const obj = CallTransferDockedCall;
+    const tmp = closure_0;
+    if (null == obj.getDockedCall(closure_0)) {
+      const state = VoicePanelStore.getState();
+      return state.closeChannel(tmp);
+    } else if (closure_1.get() !== VoicePanelModes.PIP) {
+      closure_2(tmp3.PIP);
+    }
   };
   let c0;
   let c1;
@@ -89,18 +96,21 @@ export default function usePanelOpenState(arg0, arg1, arg2, arg3) {
       }
     }
     function componentActionClose() {
-      if (closure_1_3.get()) {
-        if (componentActionClose.get() !== constants.PIP) {
-          closure_1_2(tmp5.PIP);
+      if (!closure_1_3.get()) {
+        const obj = componentActionOpen(closure_2[7]);
+        const tmp3 = componentActionOpen;
+        if (null == obj.getDockedCall(componentActionOpen)) {
+          state = state.getState();
+          state.closeChannel(tmp3);
         }
-      } else {
-        state = state.getState();
-        state.closeChannel(componentActionOpen);
+      }
+      if (componentActionClose.get() !== constants.PIP) {
+        closure_1_2(tmp7.PIP);
       }
     }
-    let ComponentDispatch = closure_0(closure_2[7]).ComponentDispatch;
+    let ComponentDispatch = componentActionOpen(closure_2[8]).ComponentDispatch;
     const subscription = ComponentDispatch.subscribe(constants2.VOICE_PANEL_OPEN, componentActionOpen);
-    let ComponentDispatch2 = closure_0(closure_2[7]).ComponentDispatch;
+    let ComponentDispatch2 = componentActionOpen(closure_2[8]).ComponentDispatch;
     const subscription1 = ComponentDispatch2.subscribe(constants2.VOICE_PANEL_CLOSE, componentActionClose);
     return () => {
       const ComponentDispatch = ComponentDispatchUtils.ComponentDispatch;
@@ -110,12 +120,12 @@ export default function usePanelOpenState(arg0, arg1, arg2, arg3) {
     };
   }, items4);
   [first, closure_5] = first.useState(() => {
-    const obj = closure_1(closure_2[8]);
+    const obj = closure_1(closure_2[9]);
     return obj.getHistory().location.pathname;
   });
   const items5 = [arg0, first];
   const effect1 = first.useEffect(() => {
-    let obj = closure_1(closure_2[8]);
+    let obj = closure_1(closure_2[9]);
     closure_0 = obj.addRouteChangeListener((pathname) => {
       let CHANNEL;
       let RouteParam2;
@@ -123,20 +133,20 @@ export default function usePanelOpenState(arg0, arg1, arg2, arg3) {
       if (first !== pathname.pathname) {
         closure_1_5(tmp);
         const obj = { path: CHANNEL(guildIdResult, RouteParam2.channelId()) };
-        const matchPath = closure_0(closure_2[9]).matchPath;
+        const matchPath = closure_0(closure_2[10]).matchPath;
         pathname = pathname.pathname;
         CHANNEL = constants3.CHANNEL;
-        closure_0(closure_2[9]);
-        const RouteParam = closure_0(closure_2[10]).RouteParam;
+        closure_0(closure_2[10]);
+        const RouteParam = closure_0(closure_2[11]).RouteParam;
         guildIdResult = RouteParam.guildId();
-        RouteParam2 = closure_0(closure_2[10]).RouteParam;
+        RouteParam2 = closure_0(closure_2[11]).RouteParam;
         const matchPathResult = matchPath(pathname, obj);
-        const obj2 = closure_0(closure_2[11]);
+        const obj2 = closure_0(closure_2[12]);
         const tmp9 = closure_2;
         if (null == obj2.extractParamsFromVoiceModalRoute(pathname).voiceChannelId) {
           const tmp2 = null != matchPathResult && matchPathResult.params.channelId === closure_0;
           if (!tmp2) {
-            closure_1(tmp9[12])();
+            closure_1(tmp9[13])();
           }
         }
       }

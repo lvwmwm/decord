@@ -1,12 +1,12 @@
-// Module ID: 15094
-// Function ID: 15095
+// Module ID: 15119
+// Function ID: 15120
 // Name: conjurePublishScheduleRequests
-// Dependencies: [15095, 7765, 2]
+// Dependencies: [15120, 7782, 2]
 // Exports: deletePublishSchedule, fetchPublishSchedule, setPublishSchedule
 
-// Module 15094 (conjurePublishScheduleRequests)
-import conjureProjectSockets from "conjureProjectSockets" /* 7765 */;
-import ConjurePublishScheduleErrorDefault from "ConjurePublishScheduleError" /* 15095 */;
+// Module 15119 (conjurePublishScheduleRequests)
+import conjureProjectSockets from "conjureProjectSockets" /* 7782 */;
+import ConjurePublishScheduleErrorDefault from "ConjurePublishScheduleError" /* 15120 */;
 import size from "module_2" /* 2 */;
 
 function rejectPendingPublishSchedule(projectId) {

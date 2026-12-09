@@ -1,10 +1,10 @@
-// Module ID: 5992
-// Function ID: 5993
+// Module ID: 6006
+// Function ID: 6007
 // Name: ColorConstants
 // Dependencies: [1391, 575, 2]
 // Exports: getPremiumGradientColor
 
-// Module 5992 (ColorConstants)
+// Module 6006 (ColorConstants)
 import nativeDefault from "native" /* 575 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;

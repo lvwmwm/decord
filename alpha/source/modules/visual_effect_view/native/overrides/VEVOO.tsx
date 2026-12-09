@@ -1,25 +1,25 @@
-// Module ID: 18086
-// Function ID: 18087
+// Module ID: 18110
+// Function ID: 18111
 // Name: VEVOO
-// Dependencies: [19, 17, 5714, 573, 21, 5189, 575, 1658, 5722, 5728, 8190, 18087, 18089, 18090, 10586, 6887, 504, 17772, 2]
+// Dependencies: [19, 17, 5728, 573, 21, 5204, 575, 1659, 5736, 5742, 8206, 18111, 18113, 18114, 10599, 6901, 504, 17794, 2]
 
-// Module 18086 (VEVOO)
+// Module 18110 (VEVOO)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 573 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import spring_spring from "spring/spring" /* 5722 */;
-import springPresets from "springPresets" /* 5728 */;
-import XSmallIcon from "XSmallIcon" /* 6887 */;
-import ActionButtonDefault from "ActionButton" /* 10586 */;
-import VEVOOPropBlurAmountDefault from "VEVOOPropBlurAmount" /* 18087 */;
-import VEVOOPropTintColorDefault from "VEVOOPropTintColor" /* 18089 */;
-import VEVOOPropBlurEffectNameDefault from "VEVOOPropBlurEffectName" /* 18090 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import spring_spring from "spring/spring" /* 5736 */;
+import springPresets from "springPresets" /* 5742 */;
+import XSmallIcon from "XSmallIcon" /* 6901 */;
+import ActionButtonDefault from "ActionButton" /* 10599 */;
+import VEVOOPropBlurAmountDefault from "VEVOOPropBlurAmount" /* 18111 */;
+import VEVOOPropTintColorDefault from "VEVOOPropTintColor" /* 18113 */;
+import VEVOOPropBlurEffectNameDefault from "VEVOOPropBlurEffectName" /* 18114 */;
 import react from "react" /* 19 */;
-import DevSettingsStore from "DevSettingsStore" /* 5714 */;
+import DevSettingsStore from "DevSettingsStore" /* 5728 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -50,8 +50,8 @@ function VisualEffectViewOverrideOverlay_(arg0) {
   const tmp = closure_8();
   const PX_8 = nativeDefault.space.PX_8;
   const items = [closure_9, , , , , , ];
-  const useAnimatedStyle = _mod1658.useAnimatedStyle;
-  _mod1658;
+  const useAnimatedStyle = _mod1659.useAnimatedStyle;
+  _mod1659;
   items[1] = spring_spring.withSpring;
   items[2] = y;
   items[3] = PX_8;
@@ -79,9 +79,9 @@ function VisualEffectViewOverrideOverlay_(arg0) {
   const obj = { style: items2, children: items4 };
   items2 = [tmp.wrapper, animatedStyle];
   const obj2 = { style: tmp.scrollView, children: metroImportDefault(FormSection, obj3) };
-  const View = tmp2(1658).View;
+  const View = tmp2(1659).View;
   obj3 = { title: "Blur View Global Overrides", sectionBodyStyle: tmp.scrollViewContent, children: items3 };
-  FormSection = tmp4(8190).FormSection;
+  FormSection = tmp4(8206).FormSection;
   items3 = [metroRequire(VEVOOPropBlurAmountDefault, {}), metroRequire(VEVOOPropTintColorDefault, {}), metroRequire(VEVOOPropBlurEffectNameDefault, {})];
   items4 = [metroRequire(ScrollView, obj2), ];
   const obj4 = { styles: tmp.close, type: "neutral", IconComponent: XSmallIcon.XSmallIcon, onPress: onClose, accessibilityLabel: "Close" };

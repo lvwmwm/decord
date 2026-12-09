@@ -1,13 +1,13 @@
-// Module ID: 9600
-// Function ID: 9601
+// Module ID: 9616
+// Function ID: 9617
 // Name: guild_boost_marketing_page_banner
-// Dependencies: [32, 1198, 9578, 9574, 9575, 2]
+// Dependencies: [32, 1198, 9594, 9590, 9591, 2]
 
-// Module 9600 (guild_boost_marketing_page_banner)
+// Module 9616 (guild_boost_marketing_page_banner)
 import _mod1198 from "module_1198" /* 1198 */;
-import localized_string from "localized_string" /* 9574 */;
-import help_article from "help_article" /* 9575 */;
-import theme_aware_asset from "theme_aware_asset" /* 9578 */;
+import localized_string from "localized_string" /* 9590 */;
+import help_article from "help_article" /* 9591 */;
+import theme_aware_asset from "theme_aware_asset" /* 9594 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

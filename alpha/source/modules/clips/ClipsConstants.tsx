@@ -1,10 +1,10 @@
-// Module ID: 6523
-// Function ID: 6524
+// Module ID: 6537
+// Function ID: 6538
 // Name: ClipsConstants
 // Dependencies: [1088, 3, 2]
 // Exports: CLIP_NAME_TEMPLATE, getClipCropAspectRatio, getClipCropBounds, getDefaultImageTrackWidthFraction, snapTrackRotationDeg
 
-// Module 6523 (ClipsConstants)
+// Module 6537 (ClipsConstants)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import size from "module_2" /* 2 */;
@@ -25,14 +25,17 @@ const result2 = 6 * DurationsDefault.Millis.SECOND;
 const MINUTE2 = DurationsDefault.Millis.MINUTE;
 const tmp5 = new LoggerDefault("Clips");
 const result3 = 60 * DurationsDefault.Millis.SECOND;
+const result4 = 14 * DurationsDefault.Millis.DAY;
+const HOUR = DurationsDefault.Millis.HOUR;
+const WEEK = DurationsDefault.Millis.WEEK;
 const obj2 = { ORIGINAL: "original", PORTRAIT_9_16: "9:16", LANDSCAPE_16_9: "16:9" };
 const obj3 = { TEXT: "text", IMAGE: "image" };
 const obj4 = { NONE: "none", SMALL: "small", MEDIUM: "medium", LARGE: "large" };
 const obj6 = { NONE: "none", SMALL: "small", MEDIUM: "medium", LARGE: "large" };
 const obj5 = { fontSize: 0.06, color: "#FFFFFF", strokeWidth: obj4.NONE, strokeColor: "#000000" };
-const result4 = 14 * DurationsDefault.Millis.DAY;
+const result5 = 20 * DurationsDefault.Millis.SECOND;
 ({ NONE, SMALL } = obj6);
-const result5 = size.fileFinishedImporting("modules/clips/ClipsConstants.tsx");
+const result6 = size.fileFinishedImporting("modules/clips/ClipsConstants.tsx");
 
 export const ClipsLengthSettings = obj;
 export const ClipSaveTypes = { DECOUPLED: "decoupled", STREAMER: "streamer", VOICE: "voice" };
@@ -77,6 +80,14 @@ export const BYTES_PER_GB = 1073741824;
 export const MAX_TRANSIENT_STORAGE_BYTES = 16106127360;
 export const AUTOCLIP_MIN_FREE_SPACE_GB = 5;
 export const TRANSIENT_AUTOCLIP_DIRNAME = ".autoclip-cache";
+export const ClipsAutoDeleteScope = { ALL: "all", AUTO: "auto", MANUAL: "manual" };
+export const DEFAULT_CLIPS_AUTO_DELETE_DAYS = 7;
+export const CLIPS_AUTO_DELETE_DAY_OPTIONS = [1, 3, 7, 14, 30];
+export const CLIPS_AUTO_DELETE_INTERVAL_MS = HOUR;
+export const CLIPS_LARGE_LIBRARY_THRESHOLD_BYTES = 10737418240;
+export const CLIPS_LARGE_LIBRARY_MIN_DELETABLE_BYTES = 3221225472;
+export const CLIPS_LARGE_LIBRARY_POPOVER_COOLDOWN_MS = WEEK;
+export const CLIPS_LARGE_LIBRARY_POPOVER_DELAY_MS = result5;
 export const CLIP_NAME_MIN_CHAR_LENGTH = 0;
 export const ClipsTrackSuffixes = { ALL: ":all", APPLICATION: ":application", VOICE: ":voice", SOUNDBOARD: ":soundboard" };
 export const ClipSignalTypes = { MANUAL: "manual", DISTRIBUTED: "distributed", SHOUTING: "shouting", LAUGHTER: "laughter", GAME_EVENT: "game_event", SPEAKING: "speaking", SOUNDBOARD: "soundboard" };

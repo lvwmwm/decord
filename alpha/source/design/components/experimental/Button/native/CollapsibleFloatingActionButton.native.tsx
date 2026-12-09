@@ -1,23 +1,23 @@
-// Module ID: 9106
-// Function ID: 9107
+// Module ID: 9122
+// Function ID: 9123
 // Name: CollapsibleFloatingActionButton
-// Dependencies: [19, 21, 5730, 5189, 1658, 5722, 5728, 5726, 9107, 575, 2]
+// Dependencies: [19, 21, 5744, 5204, 1659, 5736, 5742, 5740, 9123, 575, 2]
 // Exports: CollapsibleFloatingActionButton
 
-// Module 9106 (CollapsibleFloatingActionButton)
+// Module 9122 (CollapsibleFloatingActionButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import spring_spring from "spring/spring" /* 5722 */;
-import springPresets from "springPresets" /* 5728 */;
-import FloatingActionButton from "FloatingActionButton" /* 9107 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import spring_spring from "spring/spring" /* 5736 */;
+import springPresets from "springPresets" /* 5742 */;
+import FloatingActionButton from "FloatingActionButton" /* 9123 */;
 import react from "react" /* 19 */;
-import ButtonConstants from "ButtonConstants" /* 5730 */;
-import createStyles from "createStyles" /* 5189 */;
+import ButtonConstants from "ButtonConstants" /* 5744 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;
-const BaseTextButton2 = tmp2(5726);
+const BaseTextButton2 = tmp2(5740);
 function CollapsableButton(arg0) {
   let state;
   let style;
@@ -33,12 +33,12 @@ function CollapsableButton(arg0) {
   const merged = Object.assign(arg0, Object.assign({ state: 0, style: 0 }));
   const collapseText = state.collapseText;
   let tmp3 = dependencyMap;
-  let tmp4 = _mod1658;
+  let tmp4 = _mod1659;
   let items = [closure_7, , , , , , , ];
   const useAnimatedStyle = tmp4.useAnimatedStyle;
   items[1] = ButtonConstants.FAB_BUTTON_SIZE;
   items[2] = spring_spring.withSpring;
-  items[3] = _mod1658.interpolate;
+  items[3] = _mod1659.interpolate;
   items[4] = collapseText;
   items[5] = 20;
   items[6] = buttonPadding;
@@ -99,18 +99,18 @@ export function CollapsibleFloatingActionButton(arg0) {
   }
   const items = [styles.button, ];
   if (positionRight == null) {
-    positionRight = tmp3(9107).DEFAULT_POSITION_OFFSET;
+    positionRight = tmp3(9123).DEFAULT_POSITION_OFFSET;
   }
   const rect = { position: "absolute", right: positionRight, bottom: positionBottom };
   if (positionBottom == null) {
-    positionBottom = tmp3(9107).DEFAULT_POSITION_OFFSET;
+    positionBottom = tmp3(9123).DEFAULT_POSITION_OFFSET;
   }
   items[1] = rect;
   if (null != state) {
     const merged1 = Object.assign(merged);
     tmp13 = <CollapsableButton state={state} text={text} style={items} icon={cloneElementResult} />;
   } else {
-    const BaseTextButton = tmp3(5726).BaseTextButton;
+    const BaseTextButton = tmp3(5740).BaseTextButton;
     const merged2 = Object.assign(merged);
     tmp13 = <BaseTextButton text={text} size="lg" variant="primary" textVariant="body-md/semibold" icon={cloneElementResult} style={items} pillStyle={tmp2.textButtonPill} />;
   }

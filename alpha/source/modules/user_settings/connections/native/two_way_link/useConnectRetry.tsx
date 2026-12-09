@@ -1,10 +1,10 @@
-// Module ID: 7887
-// Function ID: 7888
+// Module ID: 7901
+// Function ID: 7902
 // Name: react
 // Dependencies: [19, 2]
 // Exports: useConnectRetry
 
-// Module 7887 (react)
+// Module 7901 (react)
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

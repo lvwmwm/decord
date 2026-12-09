@@ -1,14 +1,14 @@
-// Module ID: 13385
-// Function ID: 13386
+// Module ID: 13409
+// Function ID: 13410
 // Name: CommunicationDisabledManager
-// Dependencies: [5101, 1389, 5108, 572, 7566, 2]
+// Dependencies: [5116, 1389, 5123, 572, 7580, 2]
 
-// Module 13385 (CommunicationDisabledManager)
+// Module 13409 (CommunicationDisabledManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5108 */;
-import GuildMemberStore_mod from "GuildMemberStore" /* 5101 */;
+import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5123 */;
+import GuildMemberStore_mod from "GuildMemberStore" /* 5116 */;
 import UserStore from "UserStore" /* 1389 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
 import size from "module_2" /* 2 */;
 
 let communicationDisabledUserMap;

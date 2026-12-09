@@ -1,30 +1,30 @@
-// Module ID: 19965
-// Function ID: 19966
+// Module ID: 20026
+// Function ID: 20027
 // Name: VoicePanelUserSheet
-// Dependencies: [19, 17, 5038, 5131, 1389, 1071, 21, 5189, 575, 7613, 7640, 15660, 8836, 504, 12827, 5013, 15658, 5762, 1113, 15674, 7957, 1658, 9997, 7853, 5806, 15732, 19964, 8801, 7599, 1188, 5907, 5711, 15687, 15735, 2]
+// Dependencies: [5, 19, 17, 5053, 5146, 1389, 1071, 21, 5204, 575, 7627, 7654, 15689, 8852, 504, 12853, 5028, 15687, 5776, 1113, 15703, 7971, 5915, 1659, 10011, 7867, 5820, 15761, 20025, 8817, 7613, 1188, 5921, 5725, 15716, 15764, 2]
 // Exports: default
 
-// Module 19965 (VoicePanelUserSheet)
+// Module 20026 (VoicePanelUserSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5762 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7957 */;
-import UserProfileActivity from "UserProfileActivity" /* 15687 */;
-import VoicePanelUserActionCreators from "VoicePanelUserActionCreators" /* 19964 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5776 */;
+import UserProfileActivity from "UserProfileActivity" /* 15716 */;
+import VoicePanelUserActionCreators from "VoicePanelUserActionCreators" /* 20025 */;
+import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import RelationshipStore from "RelationshipStore" /* 5131 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import RelationshipStore from "RelationshipStore" /* 5146 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
 
-let dependencyMap;
+let c4, c5, dependencyMap;
 
-let c10;
-let closure_4;
+let closure_12;
 let hasOwnProperty;
+let metroRequire;
 let obj2;
 let obj3;
 let unpackModuleId;
@@ -38,25 +38,26 @@ function OverflowMenu(userId) {
   let obj14;
   let obj15;
   let relationshipType;
-  let tmp21;
+  let tmp22;
   userId = userId.userId;
   const channelId = userId.channelId;
   const guildId = userId.guildId;
   let analyticsLocations;
-  let context;
+  let trackUserProfileAction;
+  let closure_7;
   const currentUserId = userId.currentUserId;
   let tmp = channelId;
-  const tmp3 = channelId(analyticsLocations[9]);
-  const tmp3Result = tmp3(channelId(analyticsLocations[10]).VOICE_PANEL_USER_SHEET_OVERFLOW_MENU);
+  const tmp3 = channelId(analyticsLocations[10]);
+  const tmp3Result = tmp3(channelId(analyticsLocations[11]).VOICE_PANEL_USER_SHEET_OVERFLOW_MENU);
   analyticsLocations = tmp3Result.analyticsLocations;
   const newestAnalyticsLocation = tmp3Result.newestAnalyticsLocation;
-  const ref = context.useRef(null);
-  const tmp6 = channelId(analyticsLocations[11])();
-  let obj = userId(analyticsLocations[12]);
+  const ref = trackUserProfileAction.useRef(null);
+  const tmp6 = channelId(analyticsLocations[12])();
+  let obj = userId(analyticsLocations[13]);
   const userProfileAnalyticsContext = obj.useUserProfileAnalyticsContext();
-  context = userProfileAnalyticsContext.context;
-  const trackUserProfileAction = userProfileAnalyticsContext.trackUserProfileAction;
-  let obj2 = userId(analyticsLocations[13]);
+  const context = userProfileAnalyticsContext.context;
+  trackUserProfileAction = userProfileAnalyticsContext.trackUserProfileAction;
+  let obj2 = userId(analyticsLocations[14]);
   const items = [RelationshipStore];
   const stateFromStoresObject = obj2.useStateFromStoresObject(items, () => {
     const obj = { relationshipType: RelationshipStore.getRelationshipType(userId), isIgnored: RelationshipStore.isIgnored(userId) };
@@ -64,16 +65,16 @@ function OverflowMenu(userId) {
   });
   ({ relationshipType, isIgnored } = stateFromStoresObject);
   const BLOCKED = RelationshipTypes.BLOCKED;
-  let obj3 = userId(analyticsLocations[13]);
+  let obj3 = userId(analyticsLocations[14]);
   const items1 = [UserStore];
   const stateFromStores = obj3.useStateFromStores(items1, () => UserStore.getUser(userId));
-  const tmp11 = channelId(analyticsLocations[14])(userId, guildId);
-  const DeveloperMode = userId(analyticsLocations[15]).DeveloperMode;
+  const tmp11 = channelId(analyticsLocations[15])(userId, guildId);
+  const DeveloperMode = userId(analyticsLocations[16]).DeveloperMode;
   const setting = DeveloperMode.useSetting();
+  let obj4 = userId(analyticsLocations[17]);
   const items2 = [userId, channelId, context, analyticsLocations];
-  const obj4 = userId(analyticsLocations[16]);
-  const result = obj4.isIarUserReportingEnabled("VoicePanelUserSheet - Mobile");
-  const showUserProfile = context.useCallback((showGuildProfile) => {
+  let result = obj4.isIarUserReportingEnabled("VoicePanelUserSheet - Mobile");
+  const showUserProfile = trackUserProfileAction.useCallback((showGuildProfile) => {
     const obj = { showGuildProfile, userId, channelId, sourceAnalyticsLocations: analyticsLocations, ignoreBlockedSpeedBump: true };
     const tmp = showUserProfileActionSheetDefault;
     const merged = Object.assign(context);
@@ -83,34 +84,34 @@ function OverflowMenu(userId) {
     return null;
   } else {
     let items7;
-    const obj5 = { user: stateFromStores, channelId, location: newestAnalyticsLocation, analyticsLocations, trackUserProfileAction, showUserProfile };
+    let obj5 = { user: stateFromStores, channelId, location: newestAnalyticsLocation, analyticsLocations, trackUserProfileAction, showUserProfile };
     const items3 = [];
     const items4 = [];
-    const push3 = items3.push;
-    const obj6 = {
-      label: intl2.string(userId(analyticsLocations[18]).t.GISTta),
+    let obj6 = {
+      label: intl2.string(tmp7(tmp2[19]).t.GISTta),
       action() {
           const obj = { action: "PRESS_VIEW_MAIN_PROFILE", analyticsLocations };
           trackUserProfileAction(obj);
           callback(false);
         }
     };
-    intl2 = tmp7(tmp2[18]).intl;
+    const push3 = items3.push;
+    intl2 = tmp7(tmp2[19]).intl;
     push3(obj6);
     if (currentUserId !== userId) {
-      const obj7 = { isIgnored, isBlocked: relationshipType === BLOCKED };
-      const tmp7Result = userId(analyticsLocations[19]);
+      let obj7 = { isIgnored, isBlocked: tmp24 };
+      const tmp7Result = userId(analyticsLocations[20]);
       const ignoreMenuItem = tmp7Result.getIgnoreMenuItem(obj5, obj7);
       if (null != ignoreMenuItem) {
         items4.push(ignoreMenuItem);
       }
       const push = items4.push;
-      const obj8 = { isBlocked: relationshipType === BLOCKED };
-      const tmp7Result4 = userId(analyticsLocations[19]);
+      let obj8 = { isBlocked: tmp24 };
+      const tmp7Result4 = userId(analyticsLocations[20]);
       push(tmp7Result4.getBlockMenuItem(obj5, obj8));
       if (relationshipType !== BLOCKED) {
         const obj9 = { isInIarUserReportingExperiment: result, guildId, reportEntrypoint: "VoicePanelUserSheet" };
-        const tmp7Result5 = userId(analyticsLocations[19]);
+        const tmp7Result5 = userId(analyticsLocations[20]);
         const reportMenuItem = tmp7Result5.getReportMenuItem(obj5, obj9);
         if (null != reportMenuItem) {
           items4.push(reportMenuItem);
@@ -120,28 +121,96 @@ function OverflowMenu(userId) {
     if (setting) {
       const push2 = items3.push;
       const obj10 = { avatarGuildId: guildId };
-      const tmp7Result6 = userId(analyticsLocations[19]);
+      const tmp7Result6 = userId(analyticsLocations[20]);
       push2(tmp7Result6.getDeveloperCopyMenuItem(obj5, obj10));
     }
     const obj11 = {
-      label: intl.string(userId(analyticsLocations[18]).t.oeb1vg),
+      label: intl.string(userId(analyticsLocations[19]).t.oeb1vg),
       action() {
-          const obj = { action: "SEND_MESSAGE", analyticsLocations };
-          trackUserProfileAction(obj);
-          const obj2 = ChannelActionCreatorsDefault;
-          const obj3 = { recipientIds: stateFromStores.id };
-          obj2.openPrivateChannel(obj3);
+          return closure_7(...arguments);
         }
     };
-    intl = tmp7(tmp2[18]).intl;
+    intl = tmp7(tmp2[19]).intl;
+    closure_7 = context(function*(arg0, value) {
+      let closure_0;
+      let closure_1;
+      let closure_2;
+      let obj4;
+      if (c5 === 2) {
+        c5 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp3 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          const obj3 = { value, done: true };
+          return obj3;
+        } else {
+          return { value: "JSON", done: null };
+        }
+      } else {
+        let c3;
+        try {
+          c5 = 2;
+          if (0 === c4) {
+            if (arg0 === 1) {
+              c5 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c5 = 3;
+              const obj5 = { value, done: true };
+              return obj5;
+            } else {
+              userId = tmp4;
+              const obj6 = { action: "SEND_MESSAGE", analyticsLocations };
+              trackUserProfileAction(obj6);
+              c3 = 1;
+              const obj7 = { recipientIds: stateFromStores.id };
+              c4 = 2;
+              c5 = 1;
+              const obj8 = { value: obj4.openPrivateChannel(obj7), done: false };
+              obj4 = tmp(analyticsLocations[21]);
+              return obj8;
+            }
+          } else {
+            if (1 === c4) {
+              c3 = 0;
+              userId = analyticsLocations;
+              const obj2 = userId(analyticsLocations[22]);
+              const result = obj2.presentPrivateChannelOpenFailed(userId);
+            } else if (arg0 === 1) {
+              c5 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c3 = 0;
+              c5 = 3;
+              const obj = { value, done: true };
+              return obj;
+            } else {
+              c3 = 0;
+            }
+            c5 = 3;
+            return { value: "JSON", done: null };
+          }
+        } catch (tmp19) {
+          analyticsLocations = tmp19;
+          if (0 === c3) {
+            c5 = 3;
+            throw tmp19;
+          } else {
+            c4 = 1;
+          }
+        }
+      }
+    });
     const items5 = [obj11];
-    const obj12 = { value: analyticsLocations, children: closure_10(tmp21, obj13) };
-    obj13 = { ref, children: closure_10(View, obj14) };
-    const AnalyticsLocationProvider = tmp7(tmp2[9]).AnalyticsLocationProvider;
-    obj14 = { style: tmp6, children: closure_10(ContextMenu, obj15) };
-    View = tmp(tmp2[21]).View;
-    ContextMenu = tmp7(tmp2[22]).ContextMenu;
-    tmp21 = trackUserProfileAction;
+    const obj12 = { value: analyticsLocations, children: closure_11(tmp22, obj13) };
+    obj13 = { ref, children: closure_11(View, obj14) };
+    const AnalyticsLocationProvider = tmp7(tmp2[10]).AnalyticsLocationProvider;
+    obj14 = { style: tmp6, children: closure_11(ContextMenu, obj15) };
+    View = tmp(tmp2[23]).View;
+    ContextMenu = tmp7(tmp2[24]).ContextMenu;
+    tmp22 = stateFromStores;
     if (tmp11) {
       const items6 = [items5, items3, items4];
       items7 = items6;
@@ -154,26 +223,26 @@ function OverflowMenu(userId) {
           let MoreHorizontalIcon;
           let intl;
           let obj2;
-          const obj = { ref: ref.ref, accessibilityLabel: intl.string(userId(analyticsLocations[18]).t["+zofAD"]), children: closure_1_10(MoreHorizontalIcon, obj2) };
+          const obj = { ref: ref.ref, accessibilityLabel: intl.string(userId(analyticsLocations[19]).t["+zofAD"]), children: closure_1_11(MoreHorizontalIcon, obj2) };
           const merged = Object.assign(Object.assign(ref, Object.assign({ ref: 0 })));
-          intl = userId(analyticsLocations[18]).intl;
-          obj2 = { size: "sm", color: channelId(analyticsLocations[8]).colors.WHITE };
-          MoreHorizontalIcon = userId(analyticsLocations[23]).MoreHorizontalIcon;
-          return closure_1_10(stateFromStores, obj);
+          intl = userId(analyticsLocations[19]).intl;
+          obj2 = { size: "sm", color: channelId(analyticsLocations[9]).colors.WHITE };
+          MoreHorizontalIcon = userId(analyticsLocations[25]).MoreHorizontalIcon;
+          return closure_1_11(callback, obj);
         }
     };
-    return closure_10(AnalyticsLocationProvider, obj12);
+    return closure_11(AnalyticsLocationProvider, obj12);
   }
 }
-({ View: closure_4, Pressable: hasOwnProperty } = react_native);
+({ View: hasOwnProperty, Pressable: metroRequire } = react_native);
 const RelationshipTypes = Constants.RelationshipTypes;
-({ jsx: c10, jsxs: unpackModuleId } = Fragment);
+({ jsx: unpackModuleId, jsxs: closure_12 } = Fragment);
 let createStyles = createStyles_mod;
 let obj = { wrapper: { gap: 12, padding: 16 }, card: obj2, header: { display: "flex", flexDirection: "row", justifyContent: "space-between", alignItems: "center", gap: 16 }, user: { display: "flex", gap: 8, flexDirection: "row", alignItems: "center", flex: 1, minWidth: 0 }, avatar: obj3, username: { flexShrink: 1 } };
 obj2 = { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, padding: 16, borderRadius: nativeDefault.radii.lg };
 createStyles = createStyles.createStyles;
 obj3 = { maxWidth: 48, maxHeight: 48, borderRadius: nativeDefault.radii.round };
-let closure_12 = createStyles(obj);
+let closure_13 = createStyles(obj);
 let size = size_mod;
 let result = size.fileFinishedImporting("modules/voice_panel/native/VoicePanelUserSheet.tsx");
 
@@ -187,7 +256,7 @@ export default function VoicePanelUserSheet(userId) {
   let items6;
   ({ guildId, channelId } = userId);
   userId = userId.userId;
-  let tmp = closure_12();
+  let tmp = closure_13();
   dependencyMap = tmp;
   let obj = channelId(504);
   const items = [UserStore];
@@ -198,12 +267,12 @@ export default function VoicePanelUserSheet(userId) {
   const items2 = [UserStore];
   const obj4 = channelId(504);
   const stateFromStores2 = obj4.useStateFromStores(items2, () => currentUser.getCurrentUser());
-  const obj5 = channelId(5806);
+  const obj5 = channelId(5820);
   const name = obj5.useName(guildId, channelId, stateFromStores);
-  const live = userId(15732)(userId).live;
+  const live = userId(15761)(userId).live;
   let closure_5 = tmp8;
   const items3 = [null == stateFromStores || null == stateFromStores1 || null == stateFromStores2];
-  const effect = stateFromStores.useEffect(() => {
+  const effect = stateFromStores2.useEffect(() => {
     const tmp = closure_5;
     if (tmp) {
       const obj = VoicePanelUserActionCreators;
@@ -217,37 +286,37 @@ export default function VoicePanelUserSheet(userId) {
         let tmp11Result;
         const avatarURL = stateFromStores.getAvatarURL(guildId, 48, false);
         if (null != avatarURL) {
-          const tmp2Result = channelId(8801);
+          const tmp2Result = channelId(8817);
           cachedSourceFromURI = tmp2Result.getCachedSourceFromURI(avatarURL);
         }
         const avatarDecoration = stateFromStores.avatarDecoration;
         const obj2 = { style: tmp.wrapper, children: items6 };
         const obj6 = { style: tmp.header, children: items5 };
         const obj7 = { style: tmp.user, children: items4 };
-        const BottomSheet = tmp2(7599).BottomSheet;
+        const BottomSheet = tmp2(7613).BottomSheet;
         if (null != avatarDecoration) {
           const obj8 = { source: cachedSourceFromURI, size: channelId(1188).AvatarSizes.LARGE_48, avatarDecoration };
           const Avatar = tmp2(1188).Avatar;
           tmp11Result = tmp11(Avatar, obj8);
         } else {
           size = { source: cachedSourceFromURI, resizeMode: "stretch", width: 48, height: 48, style: tmp.avatar };
-          const tmp7Result = userId(5907);
+          const tmp7Result = userId(5921);
           tmp11Result = tmp11(tmp7Result, size);
         }
         items4 = [tmp11Result, ];
         const obj10 = { variant: "body-md/semibold", style: tmp.username, lineClamp: 1, children: name };
-        const obj9 = { children: closure_11(stateFromStores2, obj2) };
-        items4[1] = closure_10(channelId(5711).Text, obj10);
-        items5 = [closure_11(stateFromStores2, obj7), ];
+        const obj9 = { children: closure_12(closure_5, obj2) };
+        items4[1] = closure_11(channelId(5725).Text, obj10);
+        items5 = [closure_12(closure_5, obj7), ];
         const obj11 = { userId: stateFromStores.id, currentUserId: stateFromStores2.id, channelId, guildId };
-        items5[1] = closure_10(OverflowMenu, obj11);
+        items5[1] = closure_11(OverflowMenu, obj11);
         items6 = [
-          closure_11(stateFromStores2, obj6),
+          closure_12(closure_5, obj6),
           live.map((activity, index) => {
                   let application_id = activity.application_id;
                   const obj = { user: stateFromStores, currentUser: stateFromStores2, activity, style: card.card };
                   const ActivityCard = UserProfileActivity.ActivityCard;
-                  const tmp = authStore;
+                  const tmp = unpackModuleId;
                   if (application_id == null) {
                     application_id = index;
                   }
@@ -256,8 +325,8 @@ export default function VoicePanelUserSheet(userId) {
 
         ];
         const obj12 = { user: stateFromStores, channel: stateFromStores1, currentUser: stateFromStores2, style: tmp.card };
-        items6[2] = closure_10(userId(15735), obj12);
-        return closure_10(BottomSheet, obj9);
+        items6[2] = closure_11(userId(15764), obj12);
+        return closure_11(BottomSheet, obj9);
       }
     }
   }

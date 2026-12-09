@@ -1,20 +1,20 @@
-// Module ID: 18899
-// Function ID: 18900
+// Module ID: 18949
+// Function ID: 18950
 // Name: GuildSettingsModalMemberApplications
-// Dependencies: [19, 17, 6014, 21, 5189, 575, 5245, 5711, 18900, 1416, 6803, 1188, 1633, 18905, 5225, 18906, 504, 1113, 7573, 11478, 7356, 2]
+// Dependencies: [19, 17, 6028, 21, 5204, 575, 5259, 5725, 18950, 1416, 6817, 1188, 1634, 18955, 5239, 18956, 504, 1113, 7587, 11497, 7370, 2]
 
-// Module 18899 (GuildSettingsModalMemberApplications)
+// Module 18949 (GuildSettingsModalMemberApplications)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5225 */;
-import UserUtilsDefault from "UserUtils" /* 5245 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import openJoinRequestActionSheetDefault from "openJoinRequestActionSheet" /* 18900 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5239 */;
+import UserUtilsDefault from "UserUtils" /* 5259 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import openJoinRequestActionSheetDefault from "openJoinRequestActionSheet" /* 18950 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6014 */;
+import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6028 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -77,7 +77,7 @@ let closure_12 = react.memo(function GuildSettingsModalMemberApplication(joinReq
         userAvatarSource = obj.getUserAvatarSource(user);
       }
       const obj2 = { arrow: true, icon: closure_7(Avatar, obj3), label: closure_7(closure_11, obj4), onPress: tmp, start, end };
-      const TableRow = joinRequest(6803).TableRow;
+      const TableRow = joinRequest(6817).TableRow;
       obj3 = { source: userAvatarSource, size: joinRequest(1188).AvatarSizes.SMALL };
       Avatar = joinRequest(1188).Avatar;
       obj4 = { user };
@@ -97,11 +97,11 @@ const memoResult1 = react.memo(function GuildSettingsModalMemberApplications(gui
   let onEndReached;
   let tmp = closure_10();
   dependencyMap = tmp;
-  const bottom = applicationStatus(1633)().bottom;
-  let obj = guildId(18905);
-  let obj2 = { guildId, applicationStatus, sortOrder: guildId(5225).GuildJoinRequestSortOrders.TIMESTAMP_DESC };
+  const bottom = applicationStatus(1634)().bottom;
+  let obj = guildId(18955);
+  let obj2 = { guildId, applicationStatus, sortOrder: guildId(5239).GuildJoinRequestSortOrders.TIMESTAMP_DESC };
   const guildJoinRequests = obj.useSortedMemberApplications(obj2).guildJoinRequests;
-  const obj3 = guildId(18906);
+  const obj3 = guildId(18956);
   const fetchNextPage = obj3.usePaginatedMemberApplications({ guildId, guildJoinRequests }).fetchNextPage;
   const items = [onEndReached];
   const items1 = [guildId, applicationStatus];
@@ -132,13 +132,13 @@ const memoResult1 = react.memo(function GuildSettingsModalMemberApplications(gui
       return closure_7(stateFromStores, obj5);
     }
   }
-  if (guildId(5225).GuildJoinRequestApplicationStatuses.SUBMITTED === applicationStatus) {
+  if (guildId(5239).GuildJoinRequestApplicationStatuses.SUBMITTED === applicationStatus) {
     const intl2 = tmp4(1113).intl;
     stringResult = intl2.string(tmp4(1113).t["/wqiSv"]);
-  } else if (guildId(5225).GuildJoinRequestApplicationStatuses.APPROVED === applicationStatus) {
+  } else if (guildId(5239).GuildJoinRequestApplicationStatuses.APPROVED === applicationStatus) {
     const intl = tmp4(1113).intl;
     stringResult = intl.string(tmp4(1113).t.bv82GS);
-  } else if (guildId(5225).GuildJoinRequestApplicationStatuses.REJECTED === applicationStatus) {
+  } else if (guildId(5239).GuildJoinRequestApplicationStatuses.REJECTED === applicationStatus) {
     const intl3 = tmp4(1113).intl;
     stringResult = intl3.string(tmp4(1113).t["7YSJ6f"]);
   }
@@ -165,15 +165,15 @@ const memoResult1 = react.memo(function GuildSettingsModalMemberApplications(gui
         }
     };
     obj9 = { paddingBottom: bottom + tmp2(575).space.PX_16 };
-    const FlashList = tmp4(7573).FlashList;
+    const FlashList = tmp4(7587).FlashList;
     tmp13Result = tmp13(FlashList, obj8);
   } else {
-    const obj10 = { Illustration: guildId(11478).NoResults, body: stringResult };
+    const obj10 = { Illustration: guildId(11497).NoResults, body: stringResult };
     const EmptyState = tmp4(1188).EmptyState;
     tmp13Result = tmp13(EmptyState, obj10);
   }
   const obj11 = { children: items5 };
-  items5 = [closure_7(tmp14, obj7), closure_7(tmp4(7356).NavScrim, {})];
+  items5 = [closure_7(tmp14, obj7), closure_7(tmp4(7370).NavScrim, {})];
   return tmp11(tmp12, obj11);
 });
 const result = size.fileFinishedImporting("modules/guild_settings/native/GuildSettingsModalMemberApplications.tsx");

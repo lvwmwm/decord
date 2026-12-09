@@ -1,12 +1,12 @@
-// Module ID: 15662
-// Function ID: 15663
+// Module ID: 15691
+// Function ID: 15692
 // Name: openShopThisLookActionSheet
-// Dependencies: [5620, 15663, 2124, 2]
+// Dependencies: [5634, 15692, 2125, 2]
 // Exports: openShopThisLookActionSheet
 
-// Module 15662 (openShopThisLookActionSheet)
-import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
+// Module 15691 (openShopThisLookActionSheet)
+import asyncRequire from "asyncRequire" /* 2125 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
 import size from "module_2" /* 2 */;
 
 let c3 = "Shop This Look";
@@ -15,5 +15,5 @@ const result = size.fileFinishedImporting("modules/collectibles/shop_this_look/n
 export const SHOP_THIS_LOOK_ACTION_SHEET_KEY = "Shop This Look";
 export function openShopThisLookActionSheet(arg0) {
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequire(15663, dependencyMap.paths), c3, arg0, "stack");
+  obj.openLazy(asyncRequire(15692, dependencyMap.paths), c3, arg0, "stack");
 }

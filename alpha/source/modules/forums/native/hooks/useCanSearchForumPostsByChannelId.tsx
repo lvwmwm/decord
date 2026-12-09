@@ -1,13 +1,13 @@
-// Module ID: 11728
-// Function ID: 11729
+// Module ID: 11760
+// Function ID: 11761
 // Name: useCanSearchForumPostsByChannelId
-// Dependencies: [5038, 5121, 1071, 504, 2]
+// Dependencies: [5053, 5136, 1071, 504, 2]
 // Exports: useCanSearchForumPostsByChannelId
 
-// Module 11728 (useCanSearchForumPostsByChannelId)
+// Module 11760 (useCanSearchForumPostsByChannelId)
 import Constants from "Constants" /* 1071 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import PermissionStore from "PermissionStore" /* 5121 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import PermissionStore from "PermissionStore" /* 5136 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

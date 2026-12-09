@@ -1,11 +1,11 @@
-// Module ID: 18996
-// Function ID: 18997
+// Module ID: 19047
+// Function ID: 19048
 // Name: conjureLinkedApps
-// Dependencies: [5, 15091, 2]
+// Dependencies: [5, 15117, 2]
 // Exports: fetchLinkedAppStart, fetchLinkedAppTargets, linkConjureApp, unlinkConjureApp
 
-// Module 18996 (conjureLinkedApps)
-import conjureWorkerFetch from "conjureWorkerFetch" /* 15091 */;
+// Module 19047 (conjureLinkedApps)
+import conjureWorkerFetch from "conjureWorkerFetch" /* 15117 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -207,7 +207,7 @@ obj = function _linkConjureApp() {
               closure_5 = undefined;
               c5 = 1;
               c6 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === c5) {
             if (arg0 === 1) {

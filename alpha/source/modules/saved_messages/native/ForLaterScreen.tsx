@@ -1,23 +1,23 @@
-// Module ID: 11520
-// Function ID: 11521
+// Module ID: 11540
+// Function ID: 11541
 // Name: ForLaterScreen
-// Dependencies: [32, 19, 17, 11521, 21, 5189, 575, 1658, 5722, 5728, 11522, 11517, 504, 7613, 7640, 5718, 1266, 1088, 11526, 11542, 7573, 2]
+// Dependencies: [32, 19, 17, 11541, 21, 5204, 575, 1659, 5736, 5742, 11542, 11537, 504, 7627, 7654, 5732, 1266, 1088, 11546, 11562, 7587, 2]
 
-// Module 11520 (ForLaterScreen)
+// Module 11540 (ForLaterScreen)
 import nativeDefault from "native" /* 575 */;
-import _modDef1658 from "module_1658" /* 1658 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 5718 */;
-import spring_spring from "spring/spring" /* 5722 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7613 */;
-import useSavedMessagesForPageDefault from "useSavedMessagesForPage" /* 11522 */;
-import ForLaterMessageCardDefault from "ForLaterMessageCard" /* 11526 */;
-import ForLaterIntroDefault from "ForLaterIntro" /* 11542 */;
+import _modDef1659 from "module_1659" /* 1659 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 5732 */;
+import spring_spring from "spring/spring" /* 5736 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7627 */;
+import useSavedMessagesForPageDefault from "useSavedMessagesForPage" /* 11542 */;
+import ForLaterMessageCardDefault from "ForLaterMessageCard" /* 11546 */;
+import ForLaterIntroDefault from "ForLaterIntro" /* 11562 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11521 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11541 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
 
 let importDefault, set;
@@ -28,7 +28,7 @@ let metroImportAll;
 let metroRequire;
 let size;
 let tmp2;
-const springPresets = tmp2(5728);
+const springPresets = tmp2(5742);
 function keyExtractor(saveData) {
   return saveData.saveData.messageId;
 }
@@ -54,7 +54,7 @@ function ForLaterPage(type) {
   const tmp4 = useSavedMessagesForPageDefault(type);
   ({ savedMessages, fetchState } = tmp4);
   const loadMore = tmp4.loadMore;
-  const LOADING = throttledNow(11517).BookmarksFetchState.LOADING;
+  const LOADING = throttledNow(11537).BookmarksFetchState.LOADING;
   let obj = throttledNow(504);
   const items = [SavedMessagesStore];
   const stateFromStoresObject = obj.useStateFromStoresObject(items, () => {
@@ -62,11 +62,11 @@ function ForLaterPage(type) {
     return obj;
   });
   ({ overdueReminderCount, bookmarkCount } = stateFromStoresObject);
-  if (type !== throttledNow(11517).SavedMessageSortTypes.BOOKMARK) {
+  if (type !== throttledNow(11537).SavedMessageSortTypes.BOOKMARK) {
     bookmarkCount = savedMessages.length;
   }
   const tmp2Result = useAnalyticsLocationsDefault;
-  const analyticsLocations = tmp2Result(tmp2(7640).FOR_LATER_POPOUT).analyticsLocations;
+  const analyticsLocations = tmp2Result(tmp2(7654).FOR_LATER_POPOUT).analyticsLocations;
   const obj2 = { type: throttledNow(1266).ImpressionTypes.MODAL, name: throttledNow(1266).ImpressionNames.FOR_LATER_LIST_VIEWED, properties: { tab_type: type, total_count: bookmarkCount, overdue_count: overdueReminderCount } };
   const items1 = [bookmarkCount, overdueReminderCount];
   const tmp2Result2 = useTrackImpressionDefault;
@@ -88,9 +88,9 @@ function ForLaterPage(type) {
   if (0 === savedMessages.length) {
     if (fetchState !== LOADING) {
       let tmp20;
-      if (fetchState !== throttledNow(11517).BookmarksFetchState.LOADED_HAS_MORE) {
+      if (fetchState !== throttledNow(11537).BookmarksFetchState.LOADED_HAS_MORE) {
         const obj3 = { value: analyticsLocations, children: closure_8(ForLaterIntroDefault, obj4) };
-        const AnalyticsLocationProvider = tmp5(7613).AnalyticsLocationProvider;
+        const AnalyticsLocationProvider = tmp5(7627).AnalyticsLocationProvider;
         obj4 = { type };
         tmp20 = closure_8(AnalyticsLocationProvider, obj3);
       }
@@ -101,10 +101,10 @@ function ForLaterPage(type) {
   } else {
     const obj6 = { value: analyticsLocations, children: closure_8(tmp24, obj7) };
     obj7 = { style: tmp.listContainer, children: closure_8(FlashList, obj8) };
-    const AnalyticsLocationProvider2 = tmp5(7613).AnalyticsLocationProvider;
+    const AnalyticsLocationProvider2 = tmp5(7627).AnalyticsLocationProvider;
     obj8 = { data: savedMessages, renderItem: tmp15, contentContainerStyle: tmp.cardContainer, keyExtractor, onScroll: handleScroll, onEndReached: loadMore, ListFooterComponent: tmp23Result };
     tmp23Result = null;
-    FlashList = tmp5(7573).FlashList;
+    FlashList = tmp5(7587).FlashList;
     tmp24 = closure_6;
     if (fetchState === LOADING) {
       const obj9 = { style: tmp.loading };
@@ -129,7 +129,7 @@ const memoResult = react.memo(function ForLaterScreen(type) {
   type = type.type;
   const tmp = closure_10();
   let tmp2 = dependencyMap;
-  let obj = sharedValue(1658);
+  let obj = sharedValue(1659);
   sharedValue = obj.useSharedValue(0);
   const items = [sharedValue];
   const callback = react.useCallback((nativeEvent) => {
@@ -145,7 +145,7 @@ const memoResult = react.memo(function ForLaterScreen(type) {
   const items1 = [closure_11, sharedValue];
   let c0;
   [tmp5, tmp6] = items1;
-  const obj2 = sharedValue(1658);
+  const obj2 = sharedValue(1659);
   class ForLaterScreenTsx1 {
     constructor() {
       const obj = { opacity: _undefined.get() };
@@ -160,7 +160,7 @@ const memoResult = react.memo(function ForLaterScreen(type) {
   const animatedStyle = obj2.useAnimatedStyle(ForLaterScreenTsx1);
   const obj4 = { style: items3 };
   items3 = [tmp.headerBorder, animatedStyle];
-  items4 = [closure_8(_modDef1658.View, obj4), closure_8(ForLaterPage, { type, handleScroll: callback })];
+  items4 = [closure_8(_modDef1659.View, obj4), closure_8(ForLaterPage, { type, handleScroll: callback })];
   return closure_9(closure_6, obj3);
 });
 size = size_mod;

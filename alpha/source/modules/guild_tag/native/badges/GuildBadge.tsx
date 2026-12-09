@@ -1,53 +1,53 @@
-// Module ID: 15289
-// Function ID: 15290
+// Module ID: 15313
+// Function ID: 15314
 // Name: badges/GuildBadge
-// Dependencies: [19, 8382, 21, 15290, 15293, 15294, 15295, 15296, 15297, 15298, 15299, 15300, 15301, 15302, 15303, 15304, 15305, 15306, 15307, 15308, 15309, 15310, 15311, 15312, 15313, 15314, 15315, 15316, 15317, 15318, 15319, 15320, 15321, 15322, 15323, 15324, 15325, 15326, 15327, 15328, 15329, 15330, 15331, 15332, 2]
+// Dependencies: [19, 8397, 21, 15314, 15317, 15318, 15319, 15320, 15321, 15322, 15323, 15324, 15325, 15326, 15327, 15328, 15329, 15330, 15331, 15332, 15333, 15334, 15335, 15336, 15337, 15338, 15339, 15340, 15341, 15342, 15343, 15344, 15345, 15346, 15347, 15348, 15349, 15350, 15351, 15352, 15353, 15354, 15355, 15356, 2]
 // Exports: GuildBadge
 
-// Module 15289 (badges/GuildBadge)
+// Module 15313 (badges/GuildBadge)
 import Fragment from "Fragment" /* 21 */;
-import GuildTagConstants from "GuildTagConstants" /* 8382 */;
-import GuildBadgeSword2 from "GuildBadgeSword" /* 15290 */;
-import GuildBadgeWaterDrop2 from "GuildBadgeWaterDrop" /* 15293 */;
-import GuildBadgeSkull2 from "GuildBadgeSkull" /* 15294 */;
-import GuildBadgeToadstool2 from "GuildBadgeToadstool" /* 15295 */;
-import GuildBadgeMoon2 from "GuildBadgeMoon" /* 15296 */;
-import GuildBadgeLightning2 from "GuildBadgeLightning" /* 15297 */;
-import GuildBadgeLeaf2 from "GuildBadgeLeaf" /* 15298 */;
-import GuildBadgeHeart2 from "GuildBadgeHeart" /* 15299 */;
-import GuildBadgeFire2 from "GuildBadgeFire" /* 15300 */;
-import GuildBadgeCompass2 from "GuildBadgeCompass" /* 15301 */;
-import GuildBadgeCrosshairs2 from "GuildBadgeCrosshairs" /* 15302 */;
-import GuildBadgeFlower2 from "GuildBadgeFlower" /* 15303 */;
-import GuildBadgeForce2 from "GuildBadgeForce" /* 15304 */;
-import GuildBadgeGem2 from "GuildBadgeGem" /* 15305 */;
-import GuildBadgeLava2 from "GuildBadgeLava" /* 15306 */;
-import GuildBadgePsychic2 from "GuildBadgePsychic" /* 15307 */;
-import GuildBadgeSmoke2 from "GuildBadgeSmoke" /* 15308 */;
-import GuildBadgeSnow2 from "GuildBadgeSnow" /* 15309 */;
-import GuildBadgeSound2 from "GuildBadgeSound" /* 15310 */;
-import GuildBadgeSun2 from "GuildBadgeSun" /* 15311 */;
-import GuildBadgeWind2 from "GuildBadgeWind" /* 15312 */;
-import GuildBadgeBunny2 from "GuildBadgeBunny" /* 15313 */;
-import GuildBadgeDog2 from "GuildBadgeDog" /* 15314 */;
-import GuildBadgeFrog2 from "GuildBadgeFrog" /* 15315 */;
-import GuildBadgeGoat2 from "GuildBadgeGoat" /* 15316 */;
-import GuildBadgeCat2 from "GuildBadgeCat" /* 15317 */;
-import GuildBadgeDiamond2 from "GuildBadgeDiamond" /* 15318 */;
-import GuildBadgeCrown2 from "GuildBadgeCrown" /* 15319 */;
-import GuildBadgeTrophy2 from "GuildBadgeTrophy" /* 15320 */;
-import GuildBadgeMoneyBag2 from "GuildBadgeMoneyBag" /* 15321 */;
-import GuildBadgeDollarSign2 from "GuildBadgeDollarSign" /* 15322 */;
-import GuildBadgeClover2 from "GuildBadgeClover" /* 15323 */;
-import GuildBadgeBlossom2 from "GuildBadgeBlossom" /* 15324 */;
-import GuildBadgePottedPlant2 from "GuildBadgePottedPlant" /* 15325 */;
-import GuildBadgeMaple2 from "GuildBadgeMaple" /* 15326 */;
-import GuildBadgeWiltedFlower2 from "GuildBadgeWiltedFlower" /* 15327 */;
-import GuildBadgeButterfly2 from "GuildBadgeButterfly" /* 15328 */;
-import GuildBadgeSnail2 from "GuildBadgeSnail" /* 15329 */;
-import GuildBadgeCaterpillar2 from "GuildBadgeCaterpillar" /* 15330 */;
-import GuildBadgeSpider2 from "GuildBadgeSpider" /* 15331 */;
-import GuildBadgeBee2 from "GuildBadgeBee" /* 15332 */;
+import GuildTagConstants from "GuildTagConstants" /* 8397 */;
+import GuildBadgeSword2 from "GuildBadgeSword" /* 15314 */;
+import GuildBadgeWaterDrop2 from "GuildBadgeWaterDrop" /* 15317 */;
+import GuildBadgeSkull2 from "GuildBadgeSkull" /* 15318 */;
+import GuildBadgeToadstool2 from "GuildBadgeToadstool" /* 15319 */;
+import GuildBadgeMoon2 from "GuildBadgeMoon" /* 15320 */;
+import GuildBadgeLightning2 from "GuildBadgeLightning" /* 15321 */;
+import GuildBadgeLeaf2 from "GuildBadgeLeaf" /* 15322 */;
+import GuildBadgeHeart2 from "GuildBadgeHeart" /* 15323 */;
+import GuildBadgeFire2 from "GuildBadgeFire" /* 15324 */;
+import GuildBadgeCompass2 from "GuildBadgeCompass" /* 15325 */;
+import GuildBadgeCrosshairs2 from "GuildBadgeCrosshairs" /* 15326 */;
+import GuildBadgeFlower2 from "GuildBadgeFlower" /* 15327 */;
+import GuildBadgeForce2 from "GuildBadgeForce" /* 15328 */;
+import GuildBadgeGem2 from "GuildBadgeGem" /* 15329 */;
+import GuildBadgeLava2 from "GuildBadgeLava" /* 15330 */;
+import GuildBadgePsychic2 from "GuildBadgePsychic" /* 15331 */;
+import GuildBadgeSmoke2 from "GuildBadgeSmoke" /* 15332 */;
+import GuildBadgeSnow2 from "GuildBadgeSnow" /* 15333 */;
+import GuildBadgeSound2 from "GuildBadgeSound" /* 15334 */;
+import GuildBadgeSun2 from "GuildBadgeSun" /* 15335 */;
+import GuildBadgeWind2 from "GuildBadgeWind" /* 15336 */;
+import GuildBadgeBunny2 from "GuildBadgeBunny" /* 15337 */;
+import GuildBadgeDog2 from "GuildBadgeDog" /* 15338 */;
+import GuildBadgeFrog2 from "GuildBadgeFrog" /* 15339 */;
+import GuildBadgeGoat2 from "GuildBadgeGoat" /* 15340 */;
+import GuildBadgeCat2 from "GuildBadgeCat" /* 15341 */;
+import GuildBadgeDiamond2 from "GuildBadgeDiamond" /* 15342 */;
+import GuildBadgeCrown2 from "GuildBadgeCrown" /* 15343 */;
+import GuildBadgeTrophy2 from "GuildBadgeTrophy" /* 15344 */;
+import GuildBadgeMoneyBag2 from "GuildBadgeMoneyBag" /* 15345 */;
+import GuildBadgeDollarSign2 from "GuildBadgeDollarSign" /* 15346 */;
+import GuildBadgeClover2 from "GuildBadgeClover" /* 15347 */;
+import GuildBadgeBlossom2 from "GuildBadgeBlossom" /* 15348 */;
+import GuildBadgePottedPlant2 from "GuildBadgePottedPlant" /* 15349 */;
+import GuildBadgeMaple2 from "GuildBadgeMaple" /* 15350 */;
+import GuildBadgeWiltedFlower2 from "GuildBadgeWiltedFlower" /* 15351 */;
+import GuildBadgeButterfly2 from "GuildBadgeButterfly" /* 15352 */;
+import GuildBadgeSnail2 from "GuildBadgeSnail" /* 15353 */;
+import GuildBadgeCaterpillar2 from "GuildBadgeCaterpillar" /* 15354 */;
+import GuildBadgeSpider2 from "GuildBadgeSpider" /* 15355 */;
+import GuildBadgeBee2 from "GuildBadgeBee" /* 15356 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

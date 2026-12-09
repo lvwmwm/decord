@@ -1,14 +1,14 @@
-// Module ID: 6540
-// Function ID: 6541
+// Module ID: 6554
+// Function ID: 6555
 // Name: NativePermissionBaseUtils
-// Dependencies: [5, 6541, 6530, 1071, 1258, 6542, 1113, 2]
+// Dependencies: [5, 6555, 6544, 1071, 1258, 6556, 1113, 2]
 
-// Module 6540 (NativePermissionBaseUtils)
+// Module 6554 (NativePermissionBaseUtils)
 import Constants from "Constants" /* 1071 */;
 import intl14 from "intl" /* 1113 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import NativePermissionStore from "NativePermissionStore" /* 6541 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6530 */;
+import NativePermissionStore from "NativePermissionStore" /* 6555 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6544 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

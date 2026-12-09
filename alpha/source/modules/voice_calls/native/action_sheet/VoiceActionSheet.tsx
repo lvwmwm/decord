@@ -1,21 +1,21 @@
-// Module ID: 9062
-// Function ID: 9063
+// Module ID: 9078
+// Function ID: 9079
 // Name: VoiceActionSheet
-// Dependencies: [19, 17, 5400, 21, 5189, 7613, 7640, 504, 5365, 9061, 9063, 9064, 7655, 9071, 9074, 14589, 5697, 14592, 2]
+// Dependencies: [19, 17, 5414, 21, 5204, 7627, 7654, 504, 5379, 9077, 9079, 9080, 7669, 9087, 9090, 14614, 5711, 14617, 2]
 // Exports: default
 
-// Module 9062 (VoiceActionSheet)
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5365 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7613 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7640 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9061 */;
-import VoiceActionSheetManagerDefault from "VoiceActionSheetManager" /* 9063 */;
-import NUFChannelsManagerDefault from "NUFChannelsManager" /* 9064 */;
+// Module 9078 (VoiceActionSheet)
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5379 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7627 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7654 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9077 */;
+import VoiceActionSheetManagerDefault from "VoiceActionSheetManager" /* 9079 */;
+import NUFChannelsManagerDefault from "NUFChannelsManager" /* 9080 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5400 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5414 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -24,11 +24,11 @@ let metroImportDefault;
 let metroRequire;
 let obj2;
 let tmp2;
-const VisualEffectViewDefault = tmp2(5697);
-const NUFVoiceChannelsTemplateDefault = tmp2(9071);
-const GuildEventVoiceBannerDefault = tmp2(9074);
-const VoiceEmptyStateDefault = tmp2(14589);
-const VoiceMemberListDefault = tmp2(14592);
+const VisualEffectViewDefault = tmp2(5711);
+const NUFVoiceChannelsTemplateDefault = tmp2(9087);
+const GuildEventVoiceBannerDefault = tmp2(9090);
+const VoiceEmptyStateDefault = tmp2(14614);
+const VoiceMemberListDefault = tmp2(14617);
 ({ View: closure_4, StyleSheet } = react_native);
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
 let createStyles = createStyles_mod;
@@ -72,13 +72,13 @@ export default function VoiceActionSheet(channel) {
   let obj2 = NUFChannelsManagerDefault;
   if (obj2.requiresVoiceChannelsOnboard()) {
     const obj3 = { children: closure_6(NUFVoiceChannelsTemplateDefault, obj4) };
-    const ActionSheet3 = tmp5(7655).ActionSheet;
+    const ActionSheet3 = tmp5(7669).ActionSheet;
     obj4 = { channel };
     children = closure_6(ActionSheet3, obj3);
     tmp8 = closure_6;
   } else if (stateFromStores) {
     const obj5 = { children: items2 };
-    const ActionSheet2 = tmp5(7655).ActionSheet;
+    const ActionSheet2 = tmp5(7669).ActionSheet;
     const obj6 = { channel };
     items2 = [closure_6(GuildEventVoiceBannerDefault, obj6), ];
     const obj7 = { channel };
@@ -89,12 +89,12 @@ export default function VoiceActionSheet(channel) {
     tmp8 = closure_6;
     const obj8 = { scrollable: true, startExpanded: true, children: closure_7(closure_4, obj9) };
     obj9 = { style: tmp.container, children: items3 };
-    const ActionSheet = tmp5(7655).ActionSheet;
+    const ActionSheet = tmp5(7669).ActionSheet;
     const obj10 = { blurTheme: "dark", style: tmp.visualEffectView };
     items3 = [closure_6(VisualEffectViewDefault, obj10), ];
     const obj11 = { channel };
     items3[1] = closure_6(VoiceMemberListDefault, obj11);
     children = closure_6(ActionSheet, obj8);
   }
-  return tmp8(channel(7613).AnalyticsLocationProvider, { value: analyticsLocations, children });
+  return tmp8(channel(7627).AnalyticsLocationProvider, { value: analyticsLocations, children });
 };

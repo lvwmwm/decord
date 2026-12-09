@@ -1,28 +1,28 @@
-// Module ID: 20214
-// Function ID: 20215
+// Module ID: 20273
+// Function ID: 20274
 // Name: GuildOnboardingHomeManager
-// Dependencies: [32, 5, 5094, 502, 5038, 5101, 5060, 5222, 7711, 8236, 5107, 7566, 1407, 5758, 20215, 2124, 7712, 1091, 13168, 7710, 7713, 2]
+// Dependencies: [32, 5, 5109, 502, 5053, 5116, 5075, 5236, 7725, 8252, 5122, 7580, 1407, 5772, 20274, 2125, 7726, 1091, 13193, 7724, 7727, 2]
 
-// Module 20214 (GuildOnboardingHomeManager)
+// Module 20273 (GuildOnboardingHomeManager)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import asyncRequire from "asyncRequire" /* 2124 */;
-import GuildMemberConstants from "GuildMemberConstants" /* 5107 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5758 */;
+import asyncRequire from "asyncRequire" /* 2125 */;
+import GuildMemberConstants from "GuildMemberConstants" /* 5122 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ImpersonateStore from "ImpersonateStore" /* 5094 */;
+import ImpersonateStore from "ImpersonateStore" /* 5109 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import GuildMemberStore from "GuildMemberStore" /* 5101 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5222 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7711 */;
-import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8236 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7566 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import GuildMemberStore from "GuildMemberStore" /* 5116 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5236 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7725 */;
+import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8252 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
 import size from "module_2" /* 2 */;
 
-let c2, c3, c5;
+let c2, c3, c4, c5;
 
 const GuildMemberFlags = GuildMemberConstants.GuildMemberFlags;
 class GuildOnboardingHomeManager extends AutomaticLifecycleManager {
@@ -105,9 +105,9 @@ class GuildOnboardingHomeManager extends AutomaticLifecycleManager {
             if (0 !== num) {
               const pushLazy = ModalActionCreatorsDefault.pushLazy;
               const obj = { initialPercent: (num - 1) / num, numActions: num };
-              const tmp11 = asyncRequire(20215, tmp2.paths);
+              const tmp11 = asyncRequire(20274, tmp2.paths);
               const obj2 = { animation: ConstantsIOS.ModalAnimation.FADE };
-              const NEW_MEMBER_ACTION_COMPLETE_MODAL_KEY = tmp(7712).NEW_MEMBER_ACTION_COMPLETE_MODAL_KEY;
+              const NEW_MEMBER_ACTION_COMPLETE_MODAL_KEY = tmp(7726).NEW_MEMBER_ACTION_COMPLETE_MODAL_KEY;
               pushLazy(tmp11, obj, NEW_MEMBER_ACTION_COMPLETE_MODAL_KEY, obj2);
             }
           }
@@ -122,54 +122,98 @@ class GuildOnboardingHomeManager extends AutomaticLifecycleManager {
     _asyncToGenerator(async (arg0, value) => {
       let c0;
       let c1;
-      let closure_1;
       closure_0 = arg0;
-      if (1 === c3) {
+      if (c4 === 2) {
+        c4 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp3 === 3) {
         if (arg0 === 1) {
-          let c4 = 3;
           throw value;
         } else if (arg0 === 2) {
-          c4 = 3;
-          const obj4 = { value, done: true };
-          return obj4;
-        } else if (null != c0) {
-          if (null != c1) {
-            c3 = 2;
-            c4 = 1;
-            const obj5 = { value: closure_130_1._getOrLoadOnboardingMemberActions(c0), done: false };
-            return obj5;
-          }
+          const obj2 = { value, done: true };
+          return obj2;
+        } else {
+          return { value: "JSON", done: null };
         }
-      } else if (arg0 === 1) {
-        c4 = 3;
-        throw value;
-      } else if (arg0 === 2) {
-        c4 = 3;
-        const obj6 = { value, done: true };
-        return obj6;
       } else {
-        let closure_2 = value;
-        const memberActions = closure_2.memberActions;
-        const completedActions = closure_2.completedActions;
-        let found;
-        const arr = memberActions;
-        if (memberActions != null) {
-          found = arr.find((channelId) => channelId.channelId === closure_1_1);
-        }
-        let tmp9;
-        if (completedActions != null) {
-          tmp9 = tmp8[c1];
-        }
-        const tmp12 = true !== tmp9 && null != found && found.actionType === closure_0(closure_2[16]).NewMemberActionTypes.VIEW;
-        if (tmp12) {
-          const obj = closure_0(closure_2[18]);
-          const result = obj.completeNewMemberAction(c0, c1);
+        try {
+          let closure_2;
+          let memberActions;
+          let completedActions;
+          let found;
+          c4 = 2;
+          if (0 === c3) {
+            if (arg0 === 1) {
+              c4 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c4 = 3;
+              const obj3 = { value, done: true };
+              return obj3;
+            } else {
+              let closure_1 = tmp;
+              c0 = undefined;
+              c1 = undefined;
+              ({ guildId: c0, channelId: c1 } = closure_0);
+              closure_2 = undefined;
+              memberActions = undefined;
+              completedActions = undefined;
+              found = undefined;
+              c3 = 1;
+              c4 = 1;
+              return { value: "formatToPlainString", done: null };
+            }
+          } else {
+            if (1 === c3) {
+              if (arg0 === 1) {
+                c4 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c4 = 3;
+                const obj4 = { value, done: true };
+                return obj4;
+              } else if (null != c0) {
+                if (null != c1) {
+                  c3 = 2;
+                  c4 = 1;
+                  const obj5 = { value: closure_130_1._getOrLoadOnboardingMemberActions(c0), done: false };
+                  return obj5;
+                }
+              }
+            } else if (arg0 === 1) {
+              c4 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c4 = 3;
+              const obj6 = { value, done: true };
+              return obj6;
+            } else {
+              closure_2 = value;
+              memberActions = closure_2.memberActions;
+              completedActions = closure_2.completedActions;
+              found = undefined;
+              const arr = memberActions;
+              if (memberActions != null) {
+                found = arr.find((channelId) => channelId.channelId === closure_1_1);
+              }
+              let tmp9;
+              if (completedActions != null) {
+                tmp9 = tmp8[c1];
+              }
+              const tmp12 = true !== tmp9 && null != found && found.actionType === closure_0(closure_2[16]).NewMemberActionTypes.VIEW;
+              if (tmp12) {
+                const obj = closure_0(closure_2[18]);
+                const result = obj.completeNewMemberAction(c0, c1);
+              }
+            }
+            c4 = 3;
+            return { value: "JSON", done: null };
+          }
+        } catch (tmp37) {
+          c4 = 3;
+          throw tmp37;
         }
       }
-      await "JSON";
-      closure_2 = tmp4;
-      ({ guildId: c0, channelId: c1 } = closure_0);
-      return "formatToPlainString";
     });
     applyArgumentsResult.handleChannelSelect = function() {
       return closure_0(...arguments);

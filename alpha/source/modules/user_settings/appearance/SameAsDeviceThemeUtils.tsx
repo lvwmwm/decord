@@ -1,16 +1,16 @@
-// Module ID: 17057
-// Function ID: 17058
+// Module ID: 17226
+// Function ID: 17227
 // Name: SameAsDeviceThemeUtils
-// Dependencies: [5213, 1193, 1196, 5579, 1241, 5196, 5217, 5249, 2]
+// Dependencies: [5228, 1193, 1196, 5593, 1241, 5211, 5232, 5263, 2]
 // Exports: disableSameAsDeviceTheme, enableSameAsDeviceTheme
 
-// Module 17057 (SameAsDeviceThemeUtils)
+// Module 17226 (SameAsDeviceThemeUtils)
 import ClientThemesUtils from "ClientThemesUtils" /* 1241 */;
-import shared from "shared" /* 5196 */;
-import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5217 */;
-import ThemeActionCreators from "ThemeActionCreators" /* 5249 */;
-import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5579 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5213 */;
+import shared from "shared" /* 5211 */;
+import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5232 */;
+import ThemeActionCreators from "ThemeActionCreators" /* 5263 */;
+import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5593 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5228 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import ThemeConstants from "ThemeConstants" /* 1196 */;
 import size from "module_2" /* 2 */;

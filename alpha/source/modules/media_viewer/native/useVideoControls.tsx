@@ -1,19 +1,19 @@
-// Module ID: 8849
-// Function ID: 8850
+// Module ID: 8865
+// Function ID: 8866
 // Name: useVideoControls
-// Dependencies: [32, 19, 5190, 21, 560, 1265, 8850, 5189, 504, 8851, 5851, 8852, 8847, 8859, 2]
+// Dependencies: [32, 19, 5205, 21, 560, 1265, 8866, 5204, 504, 8867, 5865, 8868, 8863, 8875, 2]
 // Exports: default, initVideoStateStore, setMuted, setPausedState, setVideoStateControls, toggleMuted, tryPauseCurrentVideo, unpauseCurrentVideoIfNeeded
 
-// Module 8849 (useVideoControls)
+// Module 8865 (useVideoControls)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 1265 */;
-import useMediaViewerSources from "useMediaViewerSources" /* 8847 */;
-import MediaPlayerMuteManager from "MediaPlayerMuteManager" /* 8850 */;
+import useMediaViewerSources from "useMediaViewerSources" /* 8863 */;
+import MediaPlayerMuteManager from "MediaPlayerMuteManager" /* 8866 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5190 */;
+import AccessibilityStore from "AccessibilityStore" /* 5205 */;
 import module_560 from "module_560" /* 560 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -21,7 +21,7 @@ let _require, importDefault;
 
 let _slicedToArray = _slicedToArray_mod;
 const jsx = Fragment.jsx;
-const useVideoStateStore = module_560.create(() => ({ controls: "formatToPlainString", paused: true }));
+const useVideoStateStore = module_560.create(() => ({ controls: "formatToPlainString", paused: null }));
 let closure_8 = createStyles.createStyles({ slider: { marginBottom: 8 } });
 let result = size.fileFinishedImporting("modules/media_viewer/native/useVideoControls.tsx");
 
@@ -82,7 +82,7 @@ export function initVideoStateStore() {
   let state;
   const obj = react_native;
   obj.batchUpdates(() => {
-    state.setState({ controls: "formatToPlainString", paused: true });
+    state.setState({ controls: "formatToPlainString", paused: null });
   });
 }
 export function setMuted(isMuted) {

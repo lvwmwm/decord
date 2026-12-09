@@ -1,10 +1,10 @@
-// Module ID: 9438
-// Function ID: 9439
+// Module ID: 9454
+// Function ID: 9455
 // Name: HTMLText
-// Dependencies: [2, 9439]
+// Dependencies: [2, 9455]
 
-// Module 9438 (HTMLText)
-import html_parser_HTMLText from "html_parser/HTMLText" /* 9439 */;
+// Module 9454 (HTMLText)
+import html_parser_HTMLText from "html_parser/HTMLText" /* 9455 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/html_parser/native/index.tsx");

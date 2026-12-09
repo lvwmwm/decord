@@ -1,16 +1,16 @@
-// Module ID: 8652
-// Function ID: 8653
+// Module ID: 8668
+// Function ID: 8669
 // Name: UserProfileSettingsActionCreators
-// Dependencies: [5101, 1389, 7791, 1412, 8653, 572, 2]
+// Dependencies: [5116, 1389, 7808, 1412, 8669, 572, 2]
 // Exports: setPendingChanges
 
-// Module 8652 (UserProfileSettingsActionCreators)
+// Module 8668 (UserProfileSettingsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import isEqualDefault from "isEqual" /* 1412 */;
-import GuildTagUtils from "GuildTagUtils" /* 8653 */;
-import GuildMemberStore from "GuildMemberStore" /* 5101 */;
+import GuildTagUtils from "GuildTagUtils" /* 8669 */;
+import GuildMemberStore from "GuildMemberStore" /* 5116 */;
 import UserStore from "UserStore" /* 1389 */;
-import UserProfileStore from "UserProfileStore" /* 7791 */;
+import UserProfileStore from "UserProfileStore" /* 7808 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/UserProfileSettingsActionCreators.tsx");

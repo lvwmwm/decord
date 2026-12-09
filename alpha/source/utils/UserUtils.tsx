@@ -1,13 +1,13 @@
-// Module ID: 5245
-// Function ID: 5246
+// Module ID: 5259
+// Function ID: 5260
 // Name: UserUtils
-// Dependencies: [5246, 1389, 1071, 504, 1113, 2]
+// Dependencies: [5260, 1389, 1071, 504, 1113, 2]
 // Exports: accountAgeInRange, ageEligibleForPremiumUpsell, getFormattedName, getGlobalName, getName, getUserIsStaff, getUserTag, humanizeStatus, isNewUser, useDirectMessageRecipient, useName, useUserTag
 
-// Module 5245 (UserUtils)
+// Module 5259 (UserUtils)
 import get_initialized from "get initialized" /* 504 */;
 import intl7 from "intl" /* 1113 */;
-import StreamerModeStore from "StreamerModeStore" /* 5246 */;
+import StreamerModeStore from "StreamerModeStore" /* 5260 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

@@ -1,19 +1,19 @@
-// Module ID: 17787
-// Function ID: 17788
+// Module ID: 17809
+// Function ID: 17810
 // Name: DevToolsGuildTagBadgesScreen
-// Dependencies: [32, 19, 17, 8382, 21, 5189, 575, 5710, 5711, 5725, 15289, 2]
+// Dependencies: [32, 19, 17, 8397, 21, 5204, 575, 5724, 5725, 5739, 15313, 2]
 // Exports: default
 
-// Module 17787 (DevToolsGuildTagBadgesScreen)
+// Module 17809 (DevToolsGuildTagBadgesScreen)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import badges_GuildBadge from "badges/GuildBadge" /* 15289 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import badges_GuildBadge from "badges/GuildBadge" /* 15313 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildTagConstants from "GuildTagConstants" /* 8382 */;
+import GuildTagConstants from "GuildTagConstants" /* 8397 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -48,7 +48,7 @@ let closure_9 = found.map((item) => {
   return { name, value };
 });
 let items = [
-  { label: "Untinted", primary: "fill", secondary: "PX_12" },
+  { label: "Untinted", primary: "find", secondary: "PX_12" },
   ...GUILD_TAG_BADGE_PALETTE_PRESETS.map((primary, index) => {
     const obj = { label: "P" + index + 1, primary: primary.primary, secondary: primary.secondary };
     return obj;

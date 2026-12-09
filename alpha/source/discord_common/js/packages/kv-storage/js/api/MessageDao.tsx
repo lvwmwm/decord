@@ -1,11 +1,11 @@
-// Module ID: 5082
-// Function ID: 5083
+// Module ID: 5097
+// Function ID: 5098
 // Name: MessageDao
-// Dependencies: [5072, 5074, 2]
+// Dependencies: [5087, 5089, 2]
 
-// Module 5082 (MessageDao)
-import Table from "Table" /* 5072 */;
-import TableId from "TableId" /* 5074 */;
+// Module 5097 (MessageDao)
+import Table from "Table" /* 5087 */;
+import TableId from "TableId" /* 5089 */;
 import size from "module_2" /* 2 */;
 
 class MessageDao {

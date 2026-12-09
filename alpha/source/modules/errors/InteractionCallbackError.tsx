@@ -1,9 +1,9 @@
-// Module ID: 6125
-// Function ID: 6126
+// Module ID: 6139
+// Function ID: 6140
 // Name: InteractionCallbackError
 // Dependencies: [2]
 
-// Module 6125 (InteractionCallbackError)
+// Module 6139 (InteractionCallbackError)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/errors/InteractionCallbackError.tsx");

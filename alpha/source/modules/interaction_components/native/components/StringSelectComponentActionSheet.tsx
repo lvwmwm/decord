@@ -1,17 +1,17 @@
-// Module ID: 12315
-// Function ID: 12316
+// Module ID: 12351
+// Function ID: 12352
 // Name: StringSelectComponentActionSheet
-// Dependencies: [32, 19, 21, 5189, 8623, 2122, 5620, 12316, 12317, 5711, 1113, 2]
+// Dependencies: [32, 19, 21, 5204, 8638, 2123, 5634, 12352, 12353, 5725, 1113, 2]
 // Exports: default
 
-// Module 12315 (StringSelectComponentActionSheet)
+// Module 12351 (StringSelectComponentActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import Server from "Server" /* 2122 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
-import Text_Text from "Text/Text" /* 5711 */;
+import Server from "Server" /* 2123 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import Text_Text from "Text/Text" /* 5725 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, set;
@@ -36,7 +36,7 @@ export default function StringSelectComponentActionSheet(selectionActionComponen
   ({ labelComponent, channelId, containerId, allowEmpty } = selectionActionComponent);
   let tmp = callback();
   dependencyMap = tmp;
-  let obj = selectionActionComponent(8623);
+  let obj = selectionActionComponent(8638);
   const useState = react.useState;
   set = new Set(obj.getInitialStringSelectOptions(selectionActionComponent, containerId));
   let tmp3 = first(useState(set), 2);
@@ -144,7 +144,7 @@ export default function StringSelectComponentActionSheet(selectionActionComponen
     channelId,
     allowEmpty
   };
-  const tmp10 = onSubmit(12316);
+  const tmp10 = onSubmit(12352);
   const tmp9 = memo;
   if (selectionOptionItemWithDescription) {
     selectionOptionItemWithDescription = tmp.selectionOptionItemWithDescription;

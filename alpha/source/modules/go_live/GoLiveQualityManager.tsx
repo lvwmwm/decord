@@ -1,12 +1,12 @@
-// Module ID: 5512
-// Function ID: 5513
+// Module ID: 5526
+// Function ID: 5527
 // Name: GoLiveQualityManager
-// Dependencies: [5425, 3, 5032, 2]
+// Dependencies: [5439, 3, 5047, 2]
 
-// Module 5512 (GoLiveQualityManager)
+// Module 5526 (GoLiveQualityManager)
 import LoggerDefault from "Logger" /* 3 */;
-import Timers from "Timers" /* 5032 */;
-import TypedEventEmitter from "TypedEventEmitter" /* 5425 */;
+import Timers from "Timers" /* 5047 */;
+import TypedEventEmitter from "TypedEventEmitter" /* 5439 */;
 import size from "module_2" /* 2 */;
 
 const GoLiveQualityManagerEvent = { RequestedSSRCsUpdate: "requested-ssrcs-update", RequestedStreamsUpdate: "requested-streams-update" };

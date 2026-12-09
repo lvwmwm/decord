@@ -1,20 +1,21 @@
-// Module ID: 15341
-// Function ID: 15342
+// Module ID: 15367
+// Function ID: 15368
 // Name: GameOrganizationInviteNoFriends
-// Dependencies: [19, 21, 5189, 575, 5620, 5366, 5710, 5711, 1113, 2680, 5725, 2]
+// Dependencies: [19, 21, 5204, 575, 5634, 5380, 5724, 5725, 1113, 2681, 5739, 2]
 // Exports: default
 
-// Module 15341 (GameOrganizationInviteNoFriends)
+// Module 15367 (GameOrganizationInviteNoFriends)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
-import _modDef2680 from "module_2680" /* 2680 */;
-import RootNavigationRef from "RootNavigationRef" /* 5366 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
-import Stack_Stack from "Stack/Stack" /* 5710 */;
-import Text_Text from "Text/Text" /* 5711 */;
+import _modDef2681 from "module_2681" /* 2681 */;
+import RootNavigationRef from "RootNavigationRef" /* 5380 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import Stack_Stack from "Stack/Stack" /* 5724 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import components_Button_Button from "components/Button/Button" /* 5739 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -37,35 +38,29 @@ let closure_5 = createStyles.createStyles(obj);
 const result = size.fileFinishedImporting("modules/game_organization_invites/native/GameOrganizationInviteNoFriends.tsx");
 
 export default function GameOrganizationInviteNoFriends(displayNoun) {
-  let formatToPlainString;
   let intl;
+  let intl2;
   let intl3;
   let items;
   let items1;
-  let prop;
-  let str = displayNoun.displayNoun;
+  displayNoun = displayNoun.displayNoun;
   const tmp = closure_5();
   const obj = { spacing: nativeDefault.space.PX_16, style: tmp.container, children: items1 };
   const Stack = Stack_Stack.Stack;
   const obj2 = { spacing: nativeDefault.space.PX_8, children: items };
   const Stack2 = Stack_Stack.Stack;
-  const obj3 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.centeredText, children: intl.string(_modDef2680["3qrm/9"]) };
+  const obj3 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.centeredText, children: intl.string(_modDef2681["3qrm/9"]) };
   const Heading = Text_Text.Heading;
   intl = intl4.intl;
   items = [_false(Heading, obj3), ];
-  const obj4 = { variant: "body-md/medium", color: "text-muted", style: tmp.centeredText, children: formatToPlainString(prop, { displayNoun: str }) };
+  const obj4 = { variant: "body-md/medium", color: "text-muted", style: tmp.centeredText, children: intl2.formatToPlainString(_modDef2681["NyR+6P"], { displayNoun }) };
   const Text = Text_Text.Text;
-  const intl2 = intl4.intl;
-  formatToPlainString = intl2.formatToPlainString;
-  prop = _modDef2680["NyR+6P"];
-  if (str == null) {
-    str = "other";
-  }
+  intl2 = intl4.intl;
   items[1] = _false(Text, obj4);
   items1 = [React3(Stack2, obj2), ];
-  const obj5 = { text: intl3.string(_modDef2680.kdLF2T), onPress: handleAddFriends };
-  const Button = tmp3(5725).Button;
-  intl3 = tmp3(1113).intl;
+  const obj5 = { text: intl3.string(_modDef2681.kdLF2T), onPress: handleAddFriends };
+  const Button = components_Button_Button.Button;
+  intl3 = intl4.intl;
   items1[1] = _false(Button, obj5);
   return React3(Stack, obj);
 };

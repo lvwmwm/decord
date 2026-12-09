@@ -1,18 +1,18 @@
-// Module ID: 19803
-// Function ID: 19804
+// Module ID: 19865
+// Function ID: 19866
 // Name: useEclairMarketingEligible
-// Dependencies: [1389, 504, 19779, 9928, 2]
+// Dependencies: [1389, 504, 19834, 9944, 2]
 // Exports: useEclairAnnouncementEligible, useEclairUpsellEligible
 
-// Module 19803 (useEclairMarketingEligible)
+// Module 19865 (useEclairMarketingEligible)
 import get_initialized from "get initialized" /* 504 */;
-import EclairExperiment2 from "EclairExperiment" /* 9928 */;
+import EclairExperiment2 from "EclairExperiment" /* 9944 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const EclairAnnouncementVariant = tmp(19779);
-const f120086 = () => {
+const EclairAnnouncementVariant = tmp(19834);
+const f120448 = () => {
   const obj = EclairAnnouncementVariant;
   return obj.getEclairAnnouncementVariant(currentUser.getCurrentUser());
 };
@@ -21,7 +21,7 @@ const result = size.fileFinishedImporting("modules/premium/file_upload/useEclair
 export function useEclairAnnouncementEligible(MainViewTooltipActionSheets) {
   const items = [UserStore];
   const obj = get_initialized;
-  const stateFromStores = obj.useStateFromStores(items, f120086);
+  const stateFromStores = obj.useStateFromStores(items, f120448);
   const EclairExperiment = EclairExperiment2.EclairExperiment;
   let tmp4 = null;
   const obj2 = { location: MainViewTooltipActionSheets };
@@ -35,7 +35,7 @@ export function useEclairUpsellEligible(MainViewTooltipActionSheets) {
   let currentUser;
   let obj = get_initialized;
   const items = [UserStore];
-  const stateFromStores = obj.useStateFromStores(items, f120086);
+  const stateFromStores = obj.useStateFromStores(items, f120448);
   const EclairExperiment = EclairExperiment2.EclairExperiment;
   let tmp4 = null;
   const obj2 = { location: MainViewTooltipActionSheets };

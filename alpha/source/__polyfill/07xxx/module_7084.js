@@ -1,13 +1,22 @@
 // Module ID: 7084
 // Function ID: 7085
-// Dependencies: [7085, 7087, 7088]
+// Dependencies: [7055, 7072, 7046]
+// Exports: useNativeGesture
 
 // Module 7084
-import _mod7085 from "module_7085" /* 7085 */;
-import _mod7087 from "module_7087" /* 7087 */;
-import _mod7088 from "module_7088" /* 7088 */;
+import ComposedGestureName from "ComposedGestureName" /* 7046 */;
+import _mod7055 from "module_7055" /* 7055 */;
+import _mod7072 from "module_7072" /* 7072 */;
 
+let closure_2 = {};
 
-export const useCompetingGestures = _mod7085.useCompetingGestures;
-export const useExclusiveGestures = _mod7087.useExclusiveGestures;
-export const useSimultaneousGestures = _mod7088.useSimultaneousGestures;
+export function useNativeGesture(gestureHandlerProps) {
+  let tmp = gestureHandlerProps;
+  if (gestureHandlerProps === undefined) {
+    tmp = closure_2;
+  }
+  const obj = _mod7055;
+  const clonedAndRemappedConfig = obj.useClonedAndRemappedConfig(tmp);
+  const obj2 = _mod7072;
+  return obj2.useGesture(ComposedGestureName.SingleGestureName.Native, clonedAndRemappedConfig);
+}

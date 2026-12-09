@@ -1,9 +1,9 @@
-// Module ID: 8677
-// Function ID: 8678
+// Module ID: 8693
+// Function ID: 8694
 // Name: CollectiblesPromotionBlockStyle
 // Dependencies: [2]
 
-// Module 8677 (CollectiblesPromotionBlockStyle)
+// Module 8693 (CollectiblesPromotionBlockStyle)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CollectiblesPromotionBlockStyle.tsx");

@@ -1,13 +1,13 @@
-// Module ID: 19392
-// Function ID: 19393
+// Module ID: 19444
+// Function ID: 19445
 // Name: useSearchSuggestionsGesture
-// Dependencies: [19, 1658, 13222, 6970, 2]
+// Dependencies: [19, 1659, 13247, 6984, 2]
 // Exports: useSearchSuggestionsContext, useSearchSuggestionsGesture
 
-// Module 19392 (useSearchSuggestionsGesture)
-import _mod1658 from "module_1658" /* 1658 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6970 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13222 */;
+// Module 19444 (useSearchSuggestionsGesture)
+import _mod1659 from "module_1659" /* 1659 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6984 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13247 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -53,13 +53,13 @@ export function useSearchSuggestionsContext() {
 export function useSearchSuggestionsGesture(channelDetailsSearchContext) {
   let sharedValue1;
   _require = channelDetailsSearchContext;
-  let obj = require("module_1658");
+  let obj = require("module_1659");
   const sharedValue = obj.useSharedValue(false);
-  const obj2 = require("module_1658");
+  const obj2 = require("module_1659");
   sharedValue1 = obj2.useSharedValue(false);
-  const obj3 = require("module_1658");
+  const obj3 = require("module_1659");
   const animatedRef = obj3.useAnimatedRef();
-  const obj4 = require("module_1658");
+  const obj4 = require("module_1659");
   const animatedRef1 = obj4.useAnimatedRef();
   let items = [sharedValue];
   const callback = animatedRef.useCallback((arg0, arg1) => {
@@ -87,7 +87,7 @@ export function useSearchSuggestionsGesture(channelDetailsSearchContext) {
     const items = [closure_7, sharedValue1, , , , , , ];
     const onTouchesDown = ManualResult.manualActivation(true).onTouchesDown;
     ManualResult.manualActivation(true);
-    items[2] = _mod1658.measure;
+    items[2] = _mod1659.measure;
     items[3] = animatedRef1;
     items[4] = animatedRef;
     items[5] = measureRelativeTo;

@@ -1,9 +1,10 @@
 // Module ID: 16175
 // Function ID: 16176
-// Dependencies: [16161]
+// Dependencies: [16176, 16244]
 
 // Module 16175
-import _mod16161 from "module_16161" /* 16161 */;
+import _mod16244 from "module_16244" /* 16244 */;
+import module_16176 from "module_16176" /* 16176 */;
 
 
-export default (arg0) => Object(_mod16161(arg0));
+export default _mod16244.Object.assign;

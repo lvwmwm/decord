@@ -1,29 +1,29 @@
-// Module ID: 18380
-// Function ID: 18381
+// Module ID: 18404
+// Function ID: 18405
 // Name: GuildPowerupsChannelRow
-// Dependencies: [19, 17, 5748, 21, 13421, 6920, 575, 1188, 5189, 18331, 18177, 7608, 13417, 13432, 13277, 13405, 7640, 7607, 1113, 2908, 18381, 13174, 2]
+// Dependencies: [19, 17, 5762, 21, 13445, 6934, 575, 1188, 5204, 18355, 18201, 7622, 13441, 13456, 13302, 13429, 7654, 7621, 1113, 2909, 18405, 13199, 2]
 // Exports: default
 
-// Module 18380 (GuildPowerupsChannelRow)
+// Module 18404 (GuildPowerupsChannelRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5748 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7640 */;
-import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13405 */;
-import GuildPowerupsNotification from "GuildPowerupsNotification" /* 13421 */;
-import SidebarCoachmarkOverlay from "SidebarCoachmarkOverlay" /* 18177 */;
-import useGuildPowerupsCoachmarkDefault from "useGuildPowerupsCoachmark" /* 18331 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5762 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7654 */;
+import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13429 */;
+import GuildPowerupsNotification from "GuildPowerupsNotification" /* 13445 */;
+import SidebarCoachmarkOverlay from "SidebarCoachmarkOverlay" /* 18201 */;
+import useGuildPowerupsCoachmarkDefault from "useGuildPowerupsCoachmark" /* 18355 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
 let metroRequire;
 let obj2;
 let tmp;
-const LayerContext = tmp(7608);
+const LayerContext = tmp(7622);
 function GuildPowerupsChannelRowIndicator(indicator) {
   indicator = indicator.indicator;
   if (null == indicator) {
@@ -32,7 +32,7 @@ function GuildPowerupsChannelRowIndicator(indicator) {
     const type = indicator.type;
     if (GuildPowerupsNotification.GuildPowerupNotificationIndicatorType.WARNING === type) {
       const obj2 = { color: nativeDefault.colors.STATUS_WARNING, size: "sm" };
-      const CircleErrorIcon = tmp4(6920).CircleErrorIcon;
+      const CircleErrorIcon = tmp4(6934).CircleErrorIcon;
       return hasOwnProperty(CircleErrorIcon, obj2);
     } else if (GuildPowerupsNotification.GuildPowerupNotificationIndicatorType.UNREAD === type) {
       const obj = { value: indicator.count, isMentionLowImportance: true };
@@ -90,9 +90,9 @@ export default function GuildPowerupsChannelRow(guildId) {
   let obj = react;
   const tmp = closure_8();
   const ref = react.useRef(null);
-  const tmp5 = dismissNewBadgeIfShown(13417)(guildId);
+  const tmp5 = dismissNewBadgeIfShown(13441)(guildId);
   let indicator;
-  const tmp6 = dismissNewBadgeIfShown(13432);
+  const tmp6 = dismissNewBadgeIfShown(13456);
   if (tmp5 != null) {
     indicator = tmp5.indicator;
   }
@@ -111,7 +111,7 @@ export default function GuildPowerupsChannelRow(guildId) {
   if (tmp5 != null) {
     showUnread = tmp5.showUnread;
   }
-  const ChannelModes = guildId(13277).ChannelModes;
+  const ChannelModes = guildId(13302).ChannelModes;
   if (true === showUnread) {
     DEFAULT = ChannelModes.UNREAD_IMPORTANT;
     tmp14 = tmp13;
@@ -129,7 +129,7 @@ export default function GuildPowerupsChannelRow(guildId) {
   const obj3 = { targetRef: ref, guildId, popout: popout1 };
   popout1 = undefined;
   const obj2 = { ref, collapsable: false, children: items1 };
-  const LayerScope = tmp14(7607).LayerScope;
+  const LayerScope = tmp14(7621).LayerScope;
   const tmp17 = closure_6;
   const tmp18 = View;
   const tmp19 = GuildPowerupsCoachmark;
@@ -137,16 +137,16 @@ export default function GuildPowerupsChannelRow(guildId) {
     popout1 = tmp5.popout;
   }
   items1 = [closure_5(tmp19, obj3), ];
-  const obj4 = { onPress: callback, style: tmp.container, accessible: true, mode: DEFAULT, unread: true === showUnread, accessibilityLabel: intl.string(dismissNewBadgeIfShown(2908).yv3DJJ), accessibilityState: { selected: false }, name: closure_5(BaseChannelName, obj5), icon: closure_5(BaseChannelIcon, obj6), channelInfo: tmp16Result };
-  const tmp3Result = dismissNewBadgeIfShown(13277);
+  const obj4 = { onPress: callback, style: tmp.container, accessible: true, mode: DEFAULT, unread: true === showUnread, accessibilityLabel: intl.string(dismissNewBadgeIfShown(2909).yv3DJJ), accessibilityState: { selected: false }, name: closure_5(BaseChannelName, obj5), icon: closure_5(BaseChannelIcon, obj6), channelInfo: tmp16Result };
+  const tmp3Result = dismissNewBadgeIfShown(13302);
   intl = tmp14(1113).intl;
-  obj5 = { name: intl2.string(dismissNewBadgeIfShown(2908).yv3DJJ), mode: DEFAULT };
-  BaseChannelName = tmp14(13277).BaseChannelName;
+  obj5 = { name: intl2.string(dismissNewBadgeIfShown(2909).yv3DJJ), mode: DEFAULT };
+  BaseChannelName = tmp14(13302).BaseChannelName;
   intl2 = tmp14(1113).intl;
-  obj6 = { mode: DEFAULT, IconComponent: tmp14(18381).BoostTier2Icon };
-  BaseChannelIcon = tmp14(13277).BaseChannelIcon;
+  obj6 = { mode: DEFAULT, IconComponent: tmp14(18405).BoostTier2Icon };
+  BaseChannelIcon = tmp14(13302).BaseChannelIcon;
   if (showNewBadgeOnRow) {
-    tmp16Result = tmp16(tmp14(13174).NewBadge, {});
+    tmp16Result = tmp16(tmp14(13199).NewBadge, {});
   } else {
     let indicator1;
     const tmp22 = GuildPowerupsChannelRowIndicator;

@@ -1,17 +1,17 @@
-// Module ID: 19640
-// Function ID: 19641
+// Module ID: 19692
+// Function ID: 19693
 // Name: ChannelPermissionOverwriteEditActionCreators
-// Dependencies: [5, 5038, 19635, 572, 5902, 1113, 19636, 7957, 2]
+// Dependencies: [5, 5053, 19687, 572, 5916, 1113, 19688, 7971, 2]
 // Exports: updateChannelPermissionOverwrite
 
-// Module 19640 (ChannelPermissionOverwriteEditActionCreators)
+// Module 19692 (ChannelPermissionOverwriteEditActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl2 from "intl" /* 1113 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5902 */;
-import ChannelPermissionOverwriteEditStore2 from "ChannelPermissionOverwriteEditStore" /* 19635 */;
-import ChannelPermissionOverwriteEditUtils from "ChannelPermissionOverwriteEditUtils" /* 19636 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5916 */;
+import ChannelPermissionOverwriteEditStore2 from "ChannelPermissionOverwriteEditStore" /* 19687 */;
+import ChannelPermissionOverwriteEditUtils from "ChannelPermissionOverwriteEditUtils" /* 19688 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
 import size from "module_2" /* 2 */;
 
 let c10, c5, c9, closure_5, closure_8, editId;
@@ -364,7 +364,7 @@ obj = function _drainPendingEdits() {
                       readyEdits = c5.getReadyEdits(closure_0, pendingEdits);
                       if (0 === readyEdits.length) {
                         c7 = 3;
-                        const obj4 = { value: { v: "isArray" }, done: true };
+                        const obj4 = { value: { v: "guild" }, done: true };
                         return obj4;
                       } else {
                         mapped = readyEdits.map((editId) => {
@@ -411,7 +411,7 @@ obj = function _drainPendingEdits() {
                       return obj7;
                     } else {
                       c7 = 3;
-                      const obj8 = { value: { v: "isArray" }, done: true };
+                      const obj8 = { value: { v: "guild" }, done: true };
                       return obj8;
                     }
                   } else if (2 === c6) {

@@ -1,25 +1,25 @@
-// Module ID: 19935
-// Function ID: 19936
+// Module ID: 19997
+// Function ID: 19998
 // Name: VoicePanelDockSheetLayers
-// Dependencies: [19, 17, 13349, 21, 5189, 11593, 1658, 18679, 575, 8854, 19936, 5783, 2]
+// Dependencies: [19, 17, 13373, 21, 5204, 11620, 1659, 18708, 575, 8870, 19998, 5797, 2]
 // Exports: default
 
-// Module 19935 (VoicePanelDockSheetLayers)
+// Module 19997 (VoicePanelDockSheetLayers)
 import native from "native" /* 575 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import Portal from "Portal" /* 5783 */;
-import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8854 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11593 */;
-import useDockBoxShadowDefault from "useDockBoxShadow" /* 18679 */;
-import voicePanelLayoutTransitionDefault from "voicePanelLayoutTransition" /* 19936 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import Portal from "Portal" /* 5797 */;
+import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8870 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11620 */;
+import useDockBoxShadowDefault from "useDockBoxShadow" /* 18708 */;
+import voicePanelLayoutTransitionDefault from "voicePanelLayoutTransition" /* 19998 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import VoicePanelDockSlotStore from "VoicePanelDockSlotStore" /* 13349 */;
+import VoicePanelDockSlotStore from "VoicePanelDockSlotStore" /* 13373 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size_mod from "module_2" /* 2 */;
 
-const _modDef1658 = _mod1658;
+const _modDef1659 = _mod1659;
 let num, obj1, value;
 
 let StyleSheet;
@@ -77,7 +77,7 @@ export default function VoicePanelDockSheetLayers(wrapperTransformStyles) {
   ({ handleDockSheetLayout, dockPTTPortalHostName, dockPTTMeasureHostRef, dockSheetLeft, wrapperDimensions } = context);
   const tmp4 = closure_10();
   metroRequire(context);
-  let obj = _mod1658;
+  let obj = _mod1659;
   let items = [closure_11, wrapperDimensions, dockSheetLeft];
   let c0;
   let c1;
@@ -104,7 +104,7 @@ export default function VoicePanelDockSheetLayers(wrapperTransformStyles) {
   const items2 = [closure_12, isDockInLayout];
   c0 = undefined;
   [tmp14, tmp15] = items2;
-  const tmp6Result = _mod1658;
+  const tmp6Result = _mod1659;
   class VoicePanelDockSheetLayersTsx2 {
     constructor() {
       obj = closure_0;
@@ -129,27 +129,27 @@ export default function VoicePanelDockSheetLayers(wrapperTransformStyles) {
   let obj2 = { style: items4, accessibilityElementsHidden: tmp13, importantForAccessibility: str, children: metroImportAll(View2, obj4) };
   items4 = [tmp4.dockSheetLayers, animatedStyle1];
   str = "auto";
-  const View = tmp(1658).View;
+  const View = tmp(1659).View;
   const tmp18 = React4;
   if (tmp13) {
     str = "no-hide-descendants";
   }
   const obj3 = { children: items8 };
   obj4 = { style: wrapperTransformStyles, pointerEvents: "box-none", children: items6 };
-  View2 = tmp(1658).View;
+  View2 = tmp(1659).View;
   const obj5 = { style: items5, pointerEvents: "none" };
   items5 = [tmp4.dockSurfaceShadow, { boxShadow: tmpResultResult }, wrapperSurfaceLayerStyles];
-  items6 = [metroImportDefault(_modDef1658.View, obj5), ];
+  items6 = [metroImportDefault(_modDef1659.View, obj5), ];
   const obj6 = { style: items7, layout: voicePanelLayoutTransitionDefault, children: metroImportDefault(View4, obj7) };
   items7 = [tmp4.dockSurfaceClip, wrapperSurfaceStyles];
-  const View3 = tmp(1658).View;
+  const View3 = tmp(1659).View;
   obj7 = { style: animatedStyle, onLayout: handleDockSheetLayout, children: metroImportDefault(hasOwnProperty.Provider, { value: tmp13, children }) };
-  View4 = tmp(1658).View;
+  View4 = tmp(1659).View;
   items6[1] = metroImportDefault(View3, obj6);
   items8 = [metroImportDefault(View, obj2), ];
   const obj8 = { style: tmp4.dockSheetLayers, pointerEvents: "box-none", children: metroImportDefault(View5, obj9) };
   obj9 = { ref: dockPTTMeasureHostRef, style: wrapperTransformStyles, pointerEvents: "box-none", collapsable: false, children: metroImportDefault(Portal.PortalHost, { name: dockPTTPortalHostName }) };
-  View5 = tmp(1658).View;
+  View5 = tmp(1659).View;
   items8[1] = metroImportDefault(React3, obj8);
   return metroImportAll(tmp18, obj3);
 };

@@ -1,10 +1,10 @@
-// Module ID: 17294
-// Function ID: 17295
+// Module ID: 17309
+// Function ID: 17310
 // Name: GuildRoleSubscriptionMemberPreview
-// Dependencies: [19, 17, 1389, 21, 5189, 575, 1113, 504, 5806, 1416, 7646, 5907, 5711, 1089, 1188, 7663, 2]
+// Dependencies: [19, 17, 1389, 21, 5204, 575, 1113, 504, 5820, 1416, 7660, 5921, 5725, 1089, 1188, 7677, 2]
 // Exports: GuildRoleSubscriptionMemberPreview
 
-// Module 17294 (GuildRoleSubscriptionMemberPreview)
+// Module 17309 (GuildRoleSubscriptionMemberPreview)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,15 +12,15 @@ import utils_ColorUtilsAll from "utils/ColorUtils" /* 1089 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import Text_Text from "Text/Text" /* 5711 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5806 */;
-import FastImageDefault from "FastImage" /* 5907 */;
-import RoleIconUtils from "RoleIconUtils" /* 7646 */;
-import RoleIconDefault from "RoleIcon" /* 7663 */;
+import Text_Text from "Text/Text" /* 5725 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5820 */;
+import FastImageDefault from "FastImage" /* 5921 */;
+import RoleIconUtils from "RoleIconUtils" /* 7660 */;
+import RoleIconDefault from "RoleIcon" /* 7677 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -88,7 +88,7 @@ export function GuildRoleSubscriptionMemberPreview(content) {
     const obj5 = { style: tmp3.contextRow, children: items3 };
     const obj6 = { variant: "body-md/semibold", color: "interactive-text-active", style: obj7, children: tmp8 };
     obj7 = { color: obj11.int2hex(color) };
-    const Text = tmp4(5711).Text;
+    const Text = tmp4(5725).Text;
     obj11 = utils_ColorUtilsAll;
     items3 = [metroRequire(Text, obj6), , , ];
     let tmp12Result = null;

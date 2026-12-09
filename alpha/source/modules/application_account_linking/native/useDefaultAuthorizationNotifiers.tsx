@@ -1,16 +1,16 @@
-// Module ID: 18433
-// Function ID: 18434
+// Module ID: 18457
+// Function ID: 18458
 // Name: useDefaultAuthorizationNotifiers
-// Dependencies: [19, 2123, 1071, 504, 5931, 5851, 5902, 1113, 3790, 2]
+// Dependencies: [19, 2124, 1071, 504, 5945, 5865, 5916, 1113, 3793, 2]
 // Exports: useDefaultAuthorizationNotifiers
 
-// Module 18433 (useDefaultAuthorizationNotifiers)
+// Module 18457 (useDefaultAuthorizationNotifiers)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
-import _modDef3790 from "module_3790" /* 3790 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5902 */;
+import _modDef3793 from "module_3793" /* 3793 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5916 */;
 import react_mod from "react" /* 19 */;
-import AppStateStore from "AppStateStore" /* 2123 */;
+import AppStateStore from "AppStateStore" /* 2124 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -65,7 +65,7 @@ export function useDefaultAuthorizationNotifiers(startAuthorization, hasAlreadyL
           if (tmp3) {
             tmp.current = false;
             if (false) {
-              const obj = { text: intl.string(_modDef3790.uG6teD) };
+              const obj = { text: intl.string(_modDef3793.uG6teD) };
               const open = ToastActionCreatorsDefault.open;
               ToastActionCreatorsDefault;
               intl = intl2.intl;

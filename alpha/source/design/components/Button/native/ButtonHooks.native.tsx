@@ -1,22 +1,22 @@
-// Module ID: 5731
-// Function ID: 5732
+// Module ID: 5745
+// Function ID: 5746
 // Name: ButtonHooks
-// Dependencies: [19, 5189, 5250, 575, 5196, 5702, 1658, 5722, 5728, 5730, 5732, 5727, 5711, 1381, 2]
+// Dependencies: [19, 5204, 5264, 575, 5211, 5716, 1659, 5736, 5742, 5744, 5746, 5741, 5725, 1381, 2]
 // Exports: useButtonPillStyles, useButtonPressAnimationProps, useButtonTextColorStyles, useForegroundColor, useGradientPillStyles, useIconSizeStyles, useIconTintStyles, useProfileThemedButtonStyles
 
-// Module 5731 (ButtonHooks)
+// Module 5745 (ButtonHooks)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import _mod1658 from "module_1658" /* 1658 */;
-import shared from "shared" /* 5196 */;
-import native from "native" /* 5250 */;
-import useToken from "useToken" /* 5702 */;
-import spring_spring from "spring/spring" /* 5722 */;
-import Icon from "Icon" /* 5727 */;
-import springPresets from "springPresets" /* 5728 */;
-import ButtonConstants from "ButtonConstants" /* 5730 */;
+import _mod1659 from "module_1659" /* 1659 */;
+import shared from "shared" /* 5211 */;
+import native from "native" /* 5264 */;
+import useToken from "useToken" /* 5716 */;
+import spring_spring from "spring/spring" /* 5736 */;
+import Icon from "Icon" /* 5741 */;
+import springPresets from "springPresets" /* 5742 */;
+import ButtonConstants from "ButtonConstants" /* 5744 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -183,9 +183,9 @@ function useButtonScaleStyles(sharedValue, sharedValue1, scaleAmountInPx) {
   let tmp7;
   let tmp8;
   let items = [closure_11, sharedValue1, scaleAmountInPx, , , , ];
-  const useAnimatedStyle = _mod1658.useAnimatedStyle;
+  const useAnimatedStyle = _mod1659.useAnimatedStyle;
   items[3] = spring_spring.withSpring;
-  items[4] = _mod1658.interpolate;
+  items[4] = _mod1659.interpolate;
   items[5] = sharedValue;
   items[6] = springPresets.ON_PRESS_SPRING;
   let c0;
@@ -522,9 +522,9 @@ export function useIconTintStyles(variant, sharedValue) {
   const tmpResult = require("useToken");
   const token1 = tmpResult.useToken(tmp5(variant).foregroundPressed);
   const items1 = [closure_9, , , , ];
-  const useAnimatedStyle = require("module_1658").useAnimatedStyle;
-  require("module_1658");
-  items1[1] = require("module_1658").interpolateColor;
+  const useAnimatedStyle = require("module_1659").useAnimatedStyle;
+  require("module_1659");
+  items1[1] = require("module_1659").interpolateColor;
   items1[2] = sharedValue;
   items1[3] = color;
   items1[4] = token1;
@@ -641,10 +641,10 @@ export function useButtonPillStyles(variant, pressed) {
     }
   }, items);
   const tmp3 = styleProperties(variant);
-  let tmp4 = require("module_1658");
+  let tmp4 = require("module_1659");
   let items1 = [closure_10, memo, tmp3, , ];
   const useAnimatedStyle = tmp4.useAnimatedStyle;
-  items1[3] = require("module_1658").interpolateColor;
+  items1[3] = require("module_1659").interpolateColor;
   items1[4] = pressed;
   let c0;
   let c1;
@@ -694,9 +694,9 @@ export function useButtonPressAnimationProps(sharedValue, scaleAmountInPx, onLay
   let closure_1 = onPressIn;
   let closure_2 = onPressOut;
   const tmp2 = dependencyMap;
-  const obj = _mod1658;
+  const obj = _mod1659;
   sharedValue = obj.useSharedValue(0);
-  const tmpResult = _mod1658;
+  const tmpResult = _mod1659;
   const sharedValue1 = tmpResult.useSharedValue(0);
   const obj2 = {
     onPressIn: react.useCallback((arg0) => {
@@ -744,19 +744,19 @@ export const useIconSizeStyles = (arg0) => {
     Icon;
     if ("sm" === closure_0) {
       const tmpResult = Icon;
-      iconSize = tmpResult.getIconSize(tmp(5730).SMALL_BUTTON_ICON_SIZE);
+      iconSize = tmpResult.getIconSize(tmp(5744).SMALL_BUTTON_ICON_SIZE);
     } else {
       iconSize = tmp4;
       if ("lg" === closure_0) {
         const tmpResult4 = Icon;
-        iconSize = tmpResult4.getIconSize(tmp(5730).LARGE_BUTTON_ICON_SIZE);
+        iconSize = tmpResult4.getIconSize(tmp(5744).LARGE_BUTTON_ICON_SIZE);
       }
     }
     let width = iconSize;
     if (flag) {
       width = iconSize;
       if (fontScale > 1) {
-        const TextStyleSheet = tmp(5711).TextStyleSheet;
+        const TextStyleSheet = tmp(5725).TextStyleSheet;
         const tmpResult5 = ButtonConstants;
         const tmp13 = TextStyleSheet[tmpResult5.getButtonDefaultTextVariant(tmpResult5, closure_0)];
         const tmpResult6 = PlatformUtils;

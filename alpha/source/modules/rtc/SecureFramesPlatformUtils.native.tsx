@@ -1,19 +1,19 @@
-// Module ID: 9285
-// Function ID: 9286
+// Module ID: 9301
+// Function ID: 9302
 // Name: SecureFramesPlatformUtils
-// Dependencies: [5038, 5399, 9282, 1071, 5758, 9286, 2124, 5620, 9295, 1113, 5619, 1188, 7680, 9298, 2]
+// Dependencies: [5053, 5413, 9298, 1071, 5772, 9302, 2125, 5634, 9311, 1113, 5633, 1188, 7694, 9314, 2]
 
-// Module 9285 (SecureFramesPlatformUtils)
+// Module 9301 (SecureFramesPlatformUtils)
 import intl3 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import asyncRequire from "asyncRequire" /* 2124 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5619 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5620 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5758 */;
-import safeTransitionToDefault from "safeTransitionTo" /* 7680 */;
-import ChannelStore from "ChannelStore" /* 5038 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5399 */;
-import SecureFramesConstants from "SecureFramesConstants" /* 9282 */;
+import asyncRequire from "asyncRequire" /* 2125 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5633 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
+import safeTransitionToDefault from "safeTransitionTo" /* 7694 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5413 */;
+import SecureFramesConstants from "SecureFramesConstants" /* 9298 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -28,13 +28,13 @@ let obj = {
   openSecureFramesStreamVerification(streamKey, channelId) {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { streamKey, channelId };
-    obj.openLazy(asyncRequire(9295, dependencyMap.paths), metroRequire, obj2);
+    obj.openLazy(asyncRequire(9311, dependencyMap.paths), metroRequire, obj2);
   },
   openSecureFramesUserVerificationModal(id, id2, fn) {
     if (fn()) {
       const obj2 = { userId: id, channelId: id2 };
       const obj = ModalActionCreatorsDefault;
-      obj.pushLazy(asyncRequire(9286, dependencyMap.paths), obj2, metroImportDefault);
+      obj.pushLazy(asyncRequire(9302, dependencyMap.paths), obj2, metroImportDefault);
     }
   },
   openSecureFramesUpdateConfirmation(confirmText) {
@@ -82,7 +82,7 @@ let obj = {
         tmp7(React4.CHANNEL(guildId, channelId));
         const obj = { userId, channelId, guildId, fingerprint };
         const obj3 = ActionSheetActionCreatorsDefault;
-        obj3.openLazy(asyncRequire(9298, dependencyMap.paths), hasOwnProperty, obj);
+        obj3.openLazy(asyncRequire(9314, dependencyMap.paths), hasOwnProperty, obj);
       }
     }
     const obj2 = { title: intl.string(intl3.t["5ICxE6"]), body: intl2.string(intl3.t["v1eXp/"]) };

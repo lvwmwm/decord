@@ -1,11 +1,11 @@
-// Module ID: 19048
-// Function ID: 19049
+// Module ID: 19099
+// Function ID: 19100
 // Name: useConjureConnectActions
-// Dependencies: [5, 32, 19, 19024, 19023, 7920, 1113, 4340, 2]
+// Dependencies: [5, 32, 19, 19075, 19074, 7934, 1113, 4345, 2]
 // Exports: useConjureConnectActions
 
-// Module 19048 (useConjureConnectActions)
-import conjureExternalConnections from "conjureExternalConnections" /* 19024 */;
+// Module 19099 (useConjureConnectActions)
+import conjureExternalConnections from "conjureExternalConnections" /* 19075 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

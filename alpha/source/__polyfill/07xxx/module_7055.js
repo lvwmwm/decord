@@ -1,60 +1,42 @@
 // Module ID: 7055
 // Function ID: 7056
-// Dependencies: [19, 6974, 7018]
-// Exports: Wrap
+// Dependencies: [7056, 7058, 7057, 7045, 7044, 7054]
 
 // Module 7055
-import react2 from "react" /* 19 */;
-import assignRef2 from "assignRef" /* 7018 */;
+import reanimatedUtils from "reanimatedUtils" /* 7044 */;
+import allowedNativeProps from "allowedNativeProps" /* 7045 */;
+import _mod7054 from "module_7054" /* 7054 */;
+import prepareConfigForNativeSide from "prepareConfigForNativeSide" /* 7056 */;
+import eventUtils from "eventUtils" /* 7057 */;
+import _mod7058 from "module_7058" /* 7058 */;
 
-const react = react2;
+const prepareConfigForNativeSide_export = prepareConfigForNativeSide.prepareConfigForNativeSide;
+const allowedNativeProps_export = allowedNativeProps.allowedNativeProps;
 
-const useCallback = react2.useCallback;
-
-export const Wrap = function(ref) {
-  ref = ref.ref;
-  let ref2;
-  try {
-    let obj = react;
-    const Children = react.Children;
-    const onlyResult = Children.only(tmp);
-    const tmp3 = onlyResult;
-    ref2 = onlyResult.props.ref;
-    const items = [ref2, ref];
-    let obj2 = {
-      collapsable: false,
-      ref: useCallback((__internalInstanceHandle) => {
-          let assignRefResult1;
-          let obj = ref(ref2[2]);
-          let assignRefResult = obj.assignRef(assignRefResult1, __internalInstanceHandle);
-          ref = assignRefResult;
-          const assignRef = ref(ref2[2]).assignRef;
-          ref(ref2[2]);
-          let obj2 = ref(ref2[2]);
-          assignRefResult1 = assignRef(ref, obj2.preferHostInstance(__internalInstanceHandle));
-          return () => {
-            if (typeof assignRefResult === "function") {
-              tmp();
-            } else {
-              const obj = assignRef2;
-              assignRefResult = obj.assignRef(ref2, null);
-            }
-            if (typeof assignRefResult1 === "function") {
-              tmp3();
-            } else {
-              const obj2 = assignRef2;
-              assignRefResult1 = obj2.assignRef(ref, null);
-            }
-          };
-        }, items)
-    };
-    return obj.cloneElement(onlyResult, obj2, onlyResult.props.children);
-  } catch (err) {
-    const _Error = Error;
-    const self = this;
-    const self2 = this;
-    const obj3 = ref(ref2[1]);
-    const error = new Error(obj3.tagMessage("VirtualGestureDetector expects exactly one React element as its child. To use a gesture with multiple views, wrap them in a single parent view and attach the gesture to that."));
-    throw error;
-  }
-};
+export const isGestureEnabled = prepareConfigForNativeSide.isGestureEnabled;
+export { prepareConfigForNativeSide_export as prepareConfigForNativeSide };
+export const useClonedAndRemappedConfig = prepareConfigForNativeSide.useClonedAndRemappedConfig;
+export const runCallback = _mod7058.runCallback;
+export const touchEventTypeToCallbackType = _mod7058.touchEventTypeToCallbackType;
+export const useMemoizedGestureCallbacks = _mod7058.useMemoizedGestureCallbacks;
+export const checkMappingForChangeProperties = eventUtils.checkMappingForChangeProperties;
+export const flattenAndFilterEvent = eventUtils.flattenAndFilterEvent;
+export const getChangeEventCalculator = eventUtils.getChangeEventCalculator;
+export const isEventForHandlerWithTag = eventUtils.isEventForHandlerWithTag;
+export const isNativeAnimatedEvent = eventUtils.isNativeAnimatedEvent;
+export const maybeExtractNativeEvent = eventUtils.maybeExtractNativeEvent;
+export const shouldHandleTouchEvents = eventUtils.shouldHandleTouchEvents;
+export { allowedNativeProps_export as allowedNativeProps };
+export const EMPTY_WHITE_LIST = allowedNativeProps.EMPTY_WHITE_LIST;
+export const HandlerCallbacks = allowedNativeProps.HandlerCallbacks;
+export const NativeWrapperProps = allowedNativeProps.NativeWrapperProps;
+export const PropsToFilter = allowedNativeProps.PropsToFilter;
+export const PropsWhiteLists = allowedNativeProps.PropsWhiteLists;
+export const bindSharedValues = reanimatedUtils.bindSharedValues;
+export const hasWorkletEventHandlers = reanimatedUtils.hasWorkletEventHandlers;
+export const maybeUnpackValue = reanimatedUtils.maybeUnpackValue;
+export const splitSingleOffset = reanimatedUtils.splitSingleOffset;
+export const unbindSharedValues = reanimatedUtils.unbindSharedValues;
+export const containsDuplicates = _mod7054.containsDuplicates;
+export const isComposedGesture = _mod7054.isComposedGesture;
+export const prepareRelations = _mod7054.prepareRelations;

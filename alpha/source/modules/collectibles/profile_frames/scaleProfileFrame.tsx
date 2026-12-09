@@ -1,10 +1,10 @@
-// Module ID: 8784
-// Function ID: 8785
+// Module ID: 8800
+// Function ID: 8801
 // Name: scaleProfileFrame
 // Dependencies: [2]
 // Exports: default
 
-// Module 8784 (scaleProfileFrame)
+// Module 8800 (scaleProfileFrame)
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/collectibles/profile_frames/scaleProfileFrame.tsx");

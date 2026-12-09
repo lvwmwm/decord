@@ -1,13 +1,13 @@
-// Module ID: 16982
-// Function ID: 16983
+// Module ID: 17020
+// Function ID: 17021
 // Name: bountyError
-// Dependencies: [16967, 5902, 16983, 2]
+// Dependencies: [17005, 5916, 17021, 2]
 // Exports: openBountyRewardClaimErrorToast
 
-// Module 16982 (bountyError)
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5902 */;
-import BountiesModalConstants from "BountiesModalConstants" /* 16967 */;
-import BountyRewardClaimErrorUtils from "BountyRewardClaimErrorUtils" /* 16983 */;
+// Module 17020 (bountyError)
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5916 */;
+import BountiesModalConstants from "BountiesModalConstants" /* 17005 */;
+import BountyRewardClaimErrorUtils from "BountyRewardClaimErrorUtils" /* 17021 */;
 import size from "module_2" /* 2 */;
 
 const duration = BountiesModalConstants.BOUNTY_REWARD_CLAIM_FAILED_TOAST_DURATION_MS;

@@ -1,12 +1,12 @@
-// Module ID: 15335
-// Function ID: 15336
+// Module ID: 15359
+// Function ID: 15360
 // Name: GuildActionSheetUtils
-// Dependencies: [5121, 1071, 504, 2]
+// Dependencies: [5136, 1071, 504, 2]
 // Exports: useGuildActionSheetPermissions
 
-// Module 15335 (GuildActionSheetUtils)
+// Module 15359 (GuildActionSheetUtils)
 import Constants from "Constants" /* 1071 */;
-import PermissionStore from "PermissionStore" /* 5121 */;
+import PermissionStore from "PermissionStore" /* 5136 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

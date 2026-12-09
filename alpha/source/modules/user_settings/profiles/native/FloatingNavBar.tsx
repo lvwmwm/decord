@@ -1,20 +1,20 @@
-// Module ID: 16546
-// Function ID: 16547
+// Module ID: 16590
+// Function ID: 16591
 // Name: FloatingNavBar
-// Dependencies: [19, 17, 21, 575, 5189, 9100, 5711, 1633, 5250, 9631, 5738, 2]
+// Dependencies: [19, 17, 21, 575, 5204, 9116, 5725, 1634, 5264, 9647, 5752, 2]
 // Exports: FloatingNavBarButton, FloatingNavBarTabButton, FloatingNavBarTabList, default
 
-// Module 16546 (FloatingNavBar)
+// Module 16590 (FloatingNavBar)
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import native from "native" /* 5250 */;
-import LinearGradientDefault from "LinearGradient" /* 5738 */;
-import native2 from "native" /* 9100 */;
-import useUserProfileFloatingNavBarColorsDefault from "useUserProfileFloatingNavBarColors" /* 9631 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
+import native from "native" /* 5264 */;
+import LinearGradientDefault from "LinearGradient" /* 5752 */;
+import native2 from "native" /* 9116 */;
+import useUserProfileFloatingNavBarColorsDefault from "useUserProfileFloatingNavBarColors" /* 9647 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -22,7 +22,7 @@ let hasOwnProperty;
 let metroImportDefault;
 let metroRequire;
 let tmp3;
-const Text_Text = tmp3(5711);
+const Text_Text = tmp3(5725);
 function BaseButton(arg0) {
   let IconComponent;
   let accessibilityRole;

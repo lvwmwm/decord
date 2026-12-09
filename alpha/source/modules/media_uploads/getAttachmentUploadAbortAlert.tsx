@@ -1,13 +1,13 @@
-// Module ID: 14164
-// Function ID: 14165
+// Module ID: 14188
+// Function ID: 14189
 // Name: getAttachmentUploadAbortAlert
-// Dependencies: [1071, 1113, 6520, 2]
+// Dependencies: [1071, 1113, 6534, 2]
 // Exports: getAttachmentUploadAbortAlertContent
 
-// Module 14164 (getAttachmentUploadAbortAlert)
+// Module 14188 (getAttachmentUploadAbortAlert)
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1113 */;
-import UploadUtils from "UploadUtils" /* 6520 */;
+import UploadUtils from "UploadUtils" /* 6534 */;
 import size from "module_2" /* 2 */;
 
 const AbortCodes = Constants.AbortCodes;

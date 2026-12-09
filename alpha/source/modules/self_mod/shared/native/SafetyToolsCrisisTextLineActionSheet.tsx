@@ -1,19 +1,19 @@
-// Module ID: 11682
-// Function ID: 11683
+// Module ID: 11713
+// Function ID: 11714
 // Name: SafetyToolsCrisisTextLineActionSheet
-// Dependencies: [19, 17, 11633, 21, 5189, 575, 11683, 1113, 5711, 5725, 5899, 11646, 2]
+// Dependencies: [19, 17, 11664, 21, 5204, 575, 11714, 1113, 5725, 5739, 5913, 11677, 2]
 // Exports: default
 
-// Module 11682 (SafetyToolsCrisisTextLineActionSheet)
+// Module 11713 (SafetyToolsCrisisTextLineActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import LinkingDefault from "Linking" /* 5899 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 11646 */;
-import SafetyToolsActionSheetWrapperDefault from "SafetyToolsActionSheetWrapper" /* 11683 */;
+import LinkingDefault from "Linking" /* 5913 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 11677 */;
+import SafetyToolsActionSheetWrapperDefault from "SafetyToolsActionSheetWrapper" /* 11714 */;
 import react from "react" /* 19 */;
-import Constants from "Constants" /* 11633 */;
+import Constants from "Constants" /* 11664 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5189 */;
+import createStyles_mod from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -53,7 +53,7 @@ export default function SafetyToolsCrisisTextLineActionSheet(trackAnalyticsEvent
   intl = trackAnalyticsEvent(1113).intl;
   obj2 = { style: tmp.container, children: items };
   const obj3 = { variant: "body-md/medium", color: "text-default", style: tmp.description, children: intl2.string(trackAnalyticsEvent(1113).t.uicS5l) };
-  const Text = trackAnalyticsEvent(5711).Text;
+  const Text = trackAnalyticsEvent(5725).Text;
   intl2 = trackAnalyticsEvent(1113).intl;
   items = [closure_6(Text, obj3), , ];
   const obj4 = {
@@ -67,7 +67,7 @@ export default function SafetyToolsCrisisTextLineActionSheet(trackAnalyticsEvent
       trackAnalyticsEvent(SafetyWarningUtils.CtaEventTypes.USER_SAFETY_TOOLS_CTL_SMS);
     }
   };
-  const Button = trackAnalyticsEvent(5725).Button;
+  const Button = trackAnalyticsEvent(5739).Button;
   intl3 = trackAnalyticsEvent(1113).intl;
   items[1] = closure_6(Button, obj4);
   const obj5 = {
@@ -81,7 +81,7 @@ export default function SafetyToolsCrisisTextLineActionSheet(trackAnalyticsEvent
       trackAnalyticsEvent(SafetyWarningUtils.CtaEventTypes.USER_SAFETY_TOOLS_CTL_WEB);
     }
   };
-  const Button2 = trackAnalyticsEvent(5725).Button;
+  const Button2 = trackAnalyticsEvent(5739).Button;
   intl4 = trackAnalyticsEvent(1113).intl;
   items[2] = closure_6(Button2, obj5);
   return closure_6(tmp2, obj);

@@ -1,11 +1,12 @@
-// Module ID: 11803
-// Function ID: 11804
+// Module ID: 11836
+// Function ID: 11837
 // Name: useSelectedConversation
-// Dependencies: [11804, 504, 2]
+// Dependencies: [8393, 11837, 504, 2]
 // Exports: default
 
-// Module 11803 (useSelectedConversation)
-import SelectedConversationStore from "SelectedConversationStore" /* 11804 */;
+// Module 11836 (useSelectedConversation)
+import ConversationStore from "ConversationStore" /* 8393 */;
+import SelectedConversationStore from "SelectedConversationStore" /* 11837 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -16,11 +17,8 @@ const result = size.fileFinishedImporting("modules/conversations/useSelectedConv
 export default function useSelectedConversation(arg0) {
   let closure_0;
   _require = arg0;
-  const items = [SelectedConversationStore];
+  const items = [SelectedConversationStore, ConversationStore];
   const items1 = [arg0];
   const obj = require("get initialized");
-  return obj.useStateFromStores(items, () => {
-    const conversation = SelectedConversationStore.getConversation(closure_0);
-    return conversation;
-  }, items1);
+  return obj.useStateFromStores(items, () => ConversationStore.getConversation(SelectedConversationStore.getSelectedConversationId(closure_0)), items1);
 };

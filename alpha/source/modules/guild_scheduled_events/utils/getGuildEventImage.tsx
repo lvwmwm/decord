@@ -1,12 +1,12 @@
-// Module ID: 9204
-// Function ID: 9205
+// Module ID: 9220
+// Function ID: 9221
 // Name: getGuildEventImage
-// Dependencies: [1071, 1451, 2]
+// Dependencies: [1071, 1450, 2]
 // Exports: default
 
-// Module 9204 (getGuildEventImage)
+// Module 9220 (getGuildEventImage)
 import Constants from "Constants" /* 1071 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1451 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1450 */;
 import size from "module_2" /* 2 */;
 
 const Endpoints = Constants.Endpoints;

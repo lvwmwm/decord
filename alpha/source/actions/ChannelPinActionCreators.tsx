@@ -1,11 +1,11 @@
-// Module ID: 11996
-// Function ID: 11997
+// Module ID: 12031
+// Function ID: 12032
 // Name: ChannelPinActionCreators
-// Dependencies: [5, 11997, 1071, 8216, 1287, 5864, 1113, 5618, 572, 2]
+// Dependencies: [5, 12032, 1071, 8232, 1287, 5878, 1113, 5632, 572, 2]
 
-// Module 11996 (ChannelPinActionCreators)
+// Module 12031 (ChannelPinActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelPinsStore2 from "ChannelPinsStore" /* 11997 */;
+import ChannelPinsStore2 from "ChannelPinsStore" /* 12032 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

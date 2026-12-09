@@ -1,15 +1,15 @@
-// Module ID: 9308
-// Function ID: 9309
+// Module ID: 9324
+// Function ID: 9325
 // Name: usePlayingGameActivities
-// Dependencies: [19, 502, 5572, 7748, 504, 9309, 2]
+// Dependencies: [19, 502, 5586, 7762, 504, 9325, 2]
 // Exports: default
 
-// Module 9308 (usePlayingGameActivities)
-import isPlayingGameActivityDefault from "isPlayingGameActivity" /* 9309 */;
+// Module 9324 (usePlayingGameActivities)
+import isPlayingGameActivityDefault from "isPlayingGameActivity" /* 9325 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import PresenceStore from "PresenceStore" /* 5572 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7748 */;
+import PresenceStore from "PresenceStore" /* 5586 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7762 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,18 +1,19 @@
-// Module ID: 16852
-// Function ID: 16853
+// Module ID: 16890
+// Function ID: 16891
 // Name: SpendingLimitDisplay
-// Dependencies: [1233, 8284, 1391, 504, 16758, 5979, 5980, 1113, 2876, 2]
-// Exports: useSpendingLimitDisplayState, useSpendingLimitFromUserSettings
+// Dependencies: [8300, 1391, 504, 16796, 5993, 5994, 1113, 2877, 2]
+// Exports: useSpendingLimitDisplayState, useTeenSpendingLimit
 
-// Module 16852 (SpendingLimitDisplay)
+// Module 16890 (SpendingLimitDisplay)
 import get_initialized from "get initialized" /* 504 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import _modDef2876 from "module_2876" /* 2876 */;
-import PriceUtils from "PriceUtils" /* 5979 */;
-import SpendingLimitUtils from "SpendingLimitUtils" /* 16758 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8284 */;
+import _modDef2877 from "module_2877" /* 2877 */;
+import PriceUtils from "PriceUtils" /* 5993 */;
+import SpendingLimitUtils from "SpendingLimitUtils" /* 16796 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8300 */;
 import size from "module_2" /* 2 */;
+
+let spendingLimit;
 
 function getSpendingLimitDisplayState(amount, arg1) {
   let formatToPlainString;
@@ -33,7 +34,7 @@ function getSpendingLimitDisplayState(amount, arg1) {
       return { kind: "spent", monthlyText: formatRateResult };
     } else {
       let obj;
-      let num = tmp6(5980).CurrencyExponents[amount.currency];
+      let num = tmp6(5994).CurrencyExponents[amount.currency];
       if (num == null) {
         num = 2;
       }
@@ -43,7 +44,7 @@ function getSpendingLimitDisplayState(amount, arg1) {
         const intl = tmp6(1113).intl;
         formatToPlainString = intl.formatToPlainString;
         obj4 = { amount: tmp6Result.formatPrice(diff, currency) };
-        prop = _modDef2876["+Q+bU1"];
+        prop = _modDef2877["+Q+bU1"];
         obj = obj3;
         tmp6Result = PriceUtils;
       } else {
@@ -56,26 +57,22 @@ function getSpendingLimitDisplayState(amount, arg1) {
 const SubscriptionIntervalTypes = PremiumConstants.SubscriptionIntervalTypes;
 const result = size.fileFinishedImporting("modules/parent_tools/SpendingLimitDisplay.tsx");
 
-export function useSpendingLimitFromUserSettings() {
-  let settings;
+export function useTeenSpendingLimit() {
   let obj = get_initialized;
-  const items = [UserSettingsProtoStore];
+  const items = [FamilyCenterStore];
   return obj.useStateFromStores(items, () => {
-    const safetySettings = settings.settings.safetySettings;
-    let oneTimePurchaseLimit;
-    if (safetySettings != null) {
-      const spendingLimitSettings = safetySettings.spendingLimitSettings;
-      if (spendingLimitSettings != null) {
-        oneTimePurchaseLimit = spendingLimitSettings.oneTimePurchaseLimit;
-      }
+    spendingLimit = spendingLimit.getSpendingLimit();
+    let amount;
+    if (spendingLimit != null) {
+      amount = spendingLimit.amount;
     }
-    let tmp2 = null;
-    if (null != oneTimePurchaseLimit) {
-      const _Number = Number;
-      tmp2 = { amount: Number(oneTimePurchaseLimit.amount), currency: oneTimePurchaseLimit.currency };
-      const obj = { amount: Number(oneTimePurchaseLimit.amount), currency: oneTimePurchaseLimit.currency };
+    let tmp3 = null;
+    if (null != amount) {
+      const obj = { amount: null, currency: null };
+      ({ amount: obj.amount, currency: obj.currency } = spendingLimit);
+      tmp3 = obj;
     }
-    return tmp2;
+    return tmp3;
   }, undefined, SpendingLimitUtils.spendingLimitEqual);
 }
 export const CLOSE_TO_LIMIT_THRESHOLD_MAJOR_UNITS = 10;

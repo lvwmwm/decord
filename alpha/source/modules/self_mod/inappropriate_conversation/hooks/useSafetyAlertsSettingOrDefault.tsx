@@ -1,13 +1,13 @@
-// Module ID: 11641
-// Function ID: 11642
+// Module ID: 11672
+// Function ID: 11673
 // Name: useSafetyAlertsSettingOrDefault
-// Dependencies: [1233, 1389, 504, 8282, 11642, 2]
+// Dependencies: [1233, 1389, 504, 8298, 11673, 2]
 // Exports: useSafetyAlertsSettingOrDefault
 
-// Module 11641 (useSafetyAlertsSettingOrDefault)
+// Module 11672 (useSafetyAlertsSettingOrDefault)
 import get_initialized from "get initialized" /* 504 */;
-import useUserIsTeen from "useUserIsTeen" /* 8282 */;
-import InappropriateConversationsDefaultOn from "InappropriateConversationsDefaultOn" /* 11642 */;
+import useUserIsTeen from "useUserIsTeen" /* 8298 */;
+import InappropriateConversationsDefaultOn from "InappropriateConversationsDefaultOn" /* 11673 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;

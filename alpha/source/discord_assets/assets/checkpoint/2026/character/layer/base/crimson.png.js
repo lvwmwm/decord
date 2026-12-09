@@ -1,8 +1,8 @@
-// Module ID: 6173
-// Function ID: 6174
+// Module ID: 6187
+// Function ID: 6188
 // Dependencies: [2]
 
-// Module 6173
+// Module 6187
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/base/crimson.png.js");

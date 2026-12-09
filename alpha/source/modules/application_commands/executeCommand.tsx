@@ -1,25 +1,25 @@
-// Module ID: 11178
-// Function ID: 11179
+// Module ID: 11197
+// Function ID: 11198
 // Name: executeCommand
-// Dependencies: [5, 6067, 2195, 5060, 8226, 1389, 8245, 1071, 5194, 8253, 572, 8216, 8251, 2122, 11179, 11181, 38, 11182, 5570, 8243, 9919, 5135, 1257, 10760, 8620, 6126, 6514, 8619, 11184, 7801, 11187, 6012, 6554, 6525, 6520, 1113, 10998, 2]
+// Dependencies: [5, 6081, 2196, 5075, 8242, 1389, 8261, 1071, 5209, 8269, 572, 8232, 8267, 2123, 11198, 11200, 38, 11201, 5584, 8259, 9935, 5150, 1257, 10773, 8635, 6140, 6528, 8634, 11203, 7818, 11206, 6026, 6568, 6539, 6534, 1113, 11016, 2]
 // Exports: default, retryCommandMessage
 
-// Module 11178 (executeCommand)
-import MessageConstants from "MessageConstants" /* 5194 */;
-import MessageQueue from "MessageQueue" /* 6514 */;
-import UploadUtils from "UploadUtils" /* 6520 */;
-import FileUtils from "FileUtils" /* 6525 */;
-import UploadLimits from "UploadLimits" /* 6554 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8253 */;
-import InteractionActionCreatorsAll from "InteractionActionCreators" /* 8620 */;
-import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11184 */;
+// Module 11197 (executeCommand)
+import MessageConstants from "MessageConstants" /* 5209 */;
+import MessageQueue from "MessageQueue" /* 6528 */;
+import UploadUtils from "UploadUtils" /* 6534 */;
+import FileUtils from "FileUtils" /* 6539 */;
+import UploadLimits from "UploadLimits" /* 6568 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8269 */;
+import InteractionActionCreatorsAll from "InteractionActionCreators" /* 8635 */;
+import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11203 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import EmojiStore from "EmojiStore" /* 6067 */;
-import LocaleStore from "LocaleStore" /* 2195 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8226 */;
+import EmojiStore from "EmojiStore" /* 6081 */;
+import LocaleStore from "LocaleStore" /* 2196 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8242 */;
 import UserStore from "UserStore" /* 1389 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8245 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8261 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -126,7 +126,7 @@ let obj = function _executeCommand() {
               obj25 = undefined;
               c15 = 1;
               c16 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else {
             if (1 === tmp4) {
@@ -753,12 +753,12 @@ function enqueueCommandInteraction(interactionLifecycleOptions) {
     message = { applicationId, channelId: id, guildId: id1, data: tmp, nonce, attachments, maxSizeCallback, analytics_location: tmp2, sectionName: tmp3, source: tmp4 };
     nonce = interactionLifecycleOptions.nonce;
     if (nonce == null) {
-      const obj2 = onMessageSuccess(10760);
+      const obj2 = onMessageSuccess(10773);
       nonce = obj2.createNonce();
     }
     const obj4 = { messageId: null, onCreate: null, onSuccess: null, onFailure: null, data: obj5 };
     ({ messageId: obj3.messageId, onCreate: obj3.onCreate, onSuccess: obj3.onSuccess, onFailure: obj3.onFailure } = interactionLifecycleOptions);
-    obj5 = { interactionType: onMessageSuccess(6126).InteractionTypes.APPLICATION_COMMAND, applicationId, channelId: id };
+    obj5 = { interactionType: onMessageSuccess(6140).InteractionTypes.APPLICATION_COMMAND, applicationId, channelId: id };
     const addQueued = InteractionActionCreatorsAll.addQueued;
     const nonce2 = message.nonce;
     InteractionActionCreatorsAll;
@@ -796,9 +796,9 @@ function enqueueCommandInteraction(interactionLifecycleOptions) {
         });
       }
     }
-    const obj8 = { type: tmp11(6514).MessageDataType.COMMAND, message };
-    let enqueue = message(6514).enqueue;
-    message(6514);
+    const obj8 = { type: tmp11(6528).MessageDataType.COMMAND, message };
+    let enqueue = message(6528).enqueue;
+    message(6528);
     enqueue(obj8, (ok) => {
       let applicationId;
       let channelId;

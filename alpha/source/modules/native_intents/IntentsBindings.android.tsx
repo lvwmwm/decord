@@ -1,9 +1,9 @@
-// Module ID: 20870
-// Function ID: 20871
+// Module ID: 20932
+// Function ID: 20933
 // Name: IntentsBindings
 // Dependencies: [2]
 
-// Module 20870 (IntentsBindings)
+// Module 20932 (IntentsBindings)
 import size from "module_2" /* 2 */;
 
 const obj = {

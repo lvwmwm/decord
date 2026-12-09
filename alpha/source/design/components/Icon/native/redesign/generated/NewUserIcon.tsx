@@ -1,14 +1,14 @@
-// Module ID: 15702
-// Function ID: 15703
+// Module ID: 15731
+// Function ID: 15732
 // Name: NewUserIcon
-// Dependencies: [19, 21, 575, 5906, 15703, 2]
+// Dependencies: [19, 21, 575, 5920, 15732, 2]
 // Exports: NewUserIcon
 
-// Module 15702 (NewUserIcon)
+// Module 15731 (NewUserIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5906 */;
-import AssetRegistry from "AssetRegistry" /* 15703 */;
+import BaseIconImage2 from "BaseIconImage" /* 5920 */;
+import AssetRegistry from "AssetRegistry" /* 15732 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

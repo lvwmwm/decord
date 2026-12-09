@@ -1,14 +1,14 @@
-// Module ID: 10071
-// Function ID: 10072
+// Module ID: 10085
+// Function ID: 10086
 // Name: useActiveDiscountState
-// Dependencies: [2184, 504, 8558, 10072, 2]
+// Dependencies: [2185, 504, 8573, 10086, 2]
 // Exports: useActiveDiscountState
 
-// Module 10071 (useActiveDiscountState)
+// Module 10085 (useActiveDiscountState)
 import get_initialized from "get initialized" /* 504 */;
-import PremiumSubscriptionOfferUtil from "PremiumSubscriptionOfferUtil" /* 8558 */;
-import RedeemedDiscountFromApiExperimentDefault from "RedeemedDiscountFromApiExperiment" /* 10072 */;
-import SubscriptionStore from "SubscriptionStore" /* 2184 */;
+import PremiumSubscriptionOfferUtil from "PremiumSubscriptionOfferUtil" /* 8573 */;
+import RedeemedDiscountFromApiExperimentDefault from "RedeemedDiscountFromApiExperiment" /* 10086 */;
+import SubscriptionStore from "SubscriptionStore" /* 2185 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/hooks/useActiveDiscountState.tsx");

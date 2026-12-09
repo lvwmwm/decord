@@ -1,14 +1,14 @@
-// Module ID: 20226
-// Function ID: 20227
+// Module ID: 20285
+// Function ID: 20286
 // Name: SoundpackActions
-// Dependencies: [10865, 1071, 1258, 572, 2]
+// Dependencies: [10883, 1071, 1258, 572, 2]
 // Exports: setSoundpack
 
-// Module 20226 (SoundpackActions)
+// Module 20285 (SoundpackActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import SoundpackStore from "SoundpackStore" /* 10865 */;
+import SoundpackStore from "SoundpackStore" /* 10883 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

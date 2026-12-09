@@ -1,127 +1,52 @@
-// Module ID: 11804
-// Function ID: 11805
+// Module ID: 11837
+// Function ID: 11838
 // Name: SelectedConversationStore
-// Dependencies: [8377, 8380, 504, 572, 2]
+// Dependencies: [5053, 11838, 572, 2]
 
-// Module 11804 (SelectedConversationStore)
-import get_initializedDefault from "get initialized" /* 504 */;
+// Module 11837 (SelectedConversationStore)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 8377 */;
-import ConversationPreviewStore from "ConversationPreviewStore" /* 8380 */;
+import ChannelStore from "ChannelStore" /* 5053 */;
+import ConversationConsumerStore from "ConversationConsumerStore" /* 11838 */;
 import size from "module_2" /* 2 */;
 
 let _null;
 
-const React2 = null;
+let closure_2 = 0;
 let closure_3 = 0;
-let closure_4 = 0;
-let closure_5 = null;
-const Store = get_initializedDefault.Store;
-class SelectedConversationStore extends Store {
+let closure_4 = null;
+class SelectedConversationStore extends ConversationConsumerStore {
   initialize() {
-    const items = [ChannelConversationsStore, ConversationPreviewStore];
-    this.syncWith(items, () => null != _null);
+    this.waitFor(ChannelStore);
   }
-  getSelectedConversationId(c0) {
-    let channelId;
+  getSelectedConversationId(channelId) {
+    channelId = undefined;
     if (_null != null) {
       channelId = _null.channelId;
     }
     let conversationId = null;
-    if (channelId === c0) {
+    if (channelId === channelId) {
       conversationId = _null.conversationId;
     }
     return conversationId;
   }
-  getConversation(arg0) {
-    let cacheType;
-    let conversationId;
-    let channelId;
-    if (_null != null) {
-      channelId = _null.channelId;
-    }
-    if (channelId !== arg0) {
-      return null;
+  getRetainedConversationIds() {
+    let items;
+    if (null == _null) {
+      items = [];
     } else {
-      ({ cacheType, conversationId } = _null);
-      if ("channel" === cacheType) {
-        return ChannelConversationsStore.getConversation(arg0, conversationId);
-      } else if ("preview" === cacheType) {
-        return ConversationPreviewStore.getConversation(conversationId);
-      } else {
-        return null;
-      }
+      items = [_null.conversationId];
     }
-  }
-  getHydratedMessages(arg0) {
-    let cacheType;
-    let conversationId;
-    let channelId;
-    if (_null != null) {
-      channelId = _null.channelId;
-    }
-    if (channelId !== arg0) {
-      return null;
-    } else {
-      ({ cacheType, conversationId } = _null);
-      if ("channel" === cacheType) {
-        return ChannelConversationsStore.getHydratedMessages(arg0, conversationId);
-      } else if ("preview" === cacheType) {
-        return ConversationPreviewStore.getHydratedMessages(conversationId);
-      } else {
-        return null;
-      }
-    }
-  }
-  isFullyHydrated(arg0) {
-    let cacheType;
-    let conversationId;
-    let channelId;
-    if (_null != null) {
-      channelId = _null.channelId;
-    }
-    if (channelId !== arg0) {
-      return false;
-    } else {
-      ({ cacheType, conversationId } = _null);
-      if ("channel" === cacheType) {
-        return ChannelConversationsStore.isFullyHydrated(arg0, conversationId);
-      } else if ("preview" === cacheType) {
-        return ConversationPreviewStore.isFullyHydrated(conversationId);
-      } else {
-        return false;
-      }
-    }
-  }
-  isConversationFetchPending(arg0, arg1) {
-    let cacheType;
-    let conversationId;
-    let channelId;
-    if (_null != null) {
-      channelId = _null.channelId;
-    }
-    if (channelId !== arg0) {
-      return false;
-    } else {
-      ({ cacheType, conversationId } = _null);
-      if ("channel" === cacheType) {
-        return ChannelConversationsStore.isConversationFetchPending(conversationId, arg1);
-      } else if ("preview" === cacheType) {
-        return ConversationPreviewStore.isConversationFetchPending(conversationId, arg1);
-      } else {
-        return false;
-      }
-    }
+    return items;
   }
   getFocusRequest() {
     let tmp = null;
-    if (closure_3 !== closure_4) {
-      tmp = closure_5;
+    if (closure_2 !== closure_3) {
+      tmp = closure_4;
     }
     return tmp;
   }
   consumeFocusRequest() {
-    closure_4 = closure_3;
+    closure_3 = closure_2;
     return this.getFocusRequest();
   }
 }
@@ -129,7 +54,7 @@ const prototype = SelectedConversationStore.prototype;
 SelectedConversationStore.displayName = "SelectedConversationStore";
 const obj = {
   SET_SELECTED_CONVERSATION: function handleSetSelectedConversation(channelId) {
-    let c2 = { channelId: channelId.channelId, conversationId: channelId.conversationId, cacheType: channelId.cacheType };
+    let c1 = { channelId: channelId.channelId, conversationId: channelId.conversationId };
   },
   CLEAR_CONVERSATION_SELECTION: function handleClearConversationSelection(conversationId) {
     conversationId = conversationId.conversationId;
@@ -142,7 +67,7 @@ const obj = {
     if (tmp2) {
       if (null == conversationId || _null.conversationId === conversationId) {
         _null = null;
-        closure_4 = closure_3;
+        closure_3 = closure_2;
       }
       tmp2 = tmp3;
     }
@@ -152,7 +77,7 @@ const obj = {
     if (null != _null) {
       if (_null.channelId !== tmp) {
         _null = null;
-        closure_4 = closure_3;
+        closure_3 = closure_2;
       }
     }
     return false;
@@ -167,20 +92,33 @@ const obj = {
       return false;
     } else {
       _null = null;
-      closure_4 = closure_3;
+      closure_3 = closure_2;
     }
+  },
+  GUILD_DELETE: function handleGuildDelete(guild) {
+    guild = guild.guild;
+    let tmp = !("unavailable" in guild) || true !== guild.unavailable;
+    if (tmp) {
+      const tmp4 = null != _null && null == ChannelStore.getChannel(_null.channelId);
+      if (tmp4) {
+        _null = null;
+        closure_3 = closure_2;
+      }
+      tmp = tmp4;
+    }
+    return tmp;
   },
   CONVERSATION_FOCUS_REQUEST: function handleConversationFocusRequest(messageId) {
     messageId = messageId.messageId;
-    closure_3 = closure_3 + 1;
+    closure_2 = closure_2 + 1;
     if (messageId == null) {
       messageId = null;
     }
-    closure_5 = { messageId };
+    closure_4 = { messageId };
   },
   LOGOUT: function handleLogout() {
-    let c2 = null;
-    closure_4 = closure_3;
+    let c1 = null;
+    closure_3 = closure_2;
   }
 };
 const selectedConversationStore = new SelectedConversationStore(DispatcherDefault, obj);

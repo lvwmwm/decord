@@ -1,12 +1,12 @@
-// Module ID: 11661
-// Function ID: 11662
+// Module ID: 11692
+// Function ID: 11693
 // Name: LikelyAtoMoreTipsModalActionItems
-// Dependencies: [19, 1389, 21, 504, 5245, 6894, 6803, 1113, 10826, 2]
+// Dependencies: [19, 1389, 21, 504, 5259, 6908, 6817, 1113, 10844, 2]
 // Exports: default
 
-// Module 11661 (LikelyAtoMoreTipsModalActionItems)
+// Module 11692 (LikelyAtoMoreTipsModalActionItems)
 import Fragment from "Fragment" /* 21 */;
-import UserUtilsDefault from "UserUtils" /* 5245 */;
+import UserUtilsDefault from "UserUtils" /* 5259 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
@@ -28,9 +28,9 @@ export default function LikelyAtoMoreTipsModalActionItems(senderId) {
     const obj = UserUtilsDefault;
     return obj.getName(stateFromStores);
   }, items2);
-  const TableRowGroup = senderId(6894).TableRowGroup;
+  const TableRowGroup = senderId(6908).TableRowGroup;
   ({ label: intl.formatToPlainString(senderId(1113).t["F/ID+9"], { username: memo }), subLabel: intl2.string(senderId(1113).t.w2ve0t), onPress: handleMutePressed, icon: null });
-  const TableRow = senderId(6803).TableRow;
+  const TableRow = senderId(6817).TableRow;
   intl = senderId(1113).intl;
   intl2 = senderId(1113).intl;
   return <TableRowGroup hasIcons>{null}</TableRowGroup>;

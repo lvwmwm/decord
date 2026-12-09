@@ -1,21 +1,21 @@
-// Module ID: 18251
-// Function ID: 18252
+// Module ID: 18275
+// Function ID: 18276
 // Name: HappeningNowAvatarStack
-// Dependencies: [32, 19, 17, 2195, 15446, 21, 5189, 575, 1188, 1658, 563, 5722, 1711, 8774, 5711, 2030, 18252, 2]
+// Dependencies: [32, 19, 17, 2196, 15472, 21, 5204, 575, 1188, 1659, 563, 5736, 1712, 8790, 5725, 2031, 18276, 2]
 // Exports: HappeningNowAvatarStack
 
-// Module 18251 (HappeningNowAvatarStack)
+// Module 18275 (HappeningNowAvatarStack)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import spring_spring from "spring/spring" /* 5722 */;
-import ClipView from "ClipView" /* 8774 */;
-import ChannelAnimationConstants from "ChannelAnimationConstants" /* 15446 */;
+import spring_spring from "spring/spring" /* 5736 */;
+import ClipView from "ClipView" /* 8790 */;
+import ChannelAnimationConstants from "ChannelAnimationConstants" /* 15472 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import LocaleStore_mod from "LocaleStore" /* 2195 */;
+import LocaleStore_mod from "LocaleStore" /* 2196 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5189 */;
+import createStyles from "createStyles" /* 5204 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -25,7 +25,7 @@ let set;
 let c9;
 let metroImportAll;
 let tmp2;
-const _mod1711 = tmp2(1711);
+const _mod1712 = tmp2(1712);
 let View = react_native.View;
 let LocaleStore = LocaleStore_mod;
 const CHANNEL_SPRING_CONFIG = ChannelAnimationConstants.CHANNEL_SPRING_CONFIG;
@@ -114,7 +114,7 @@ export function HappeningNowAvatarStack(userLimit) {
   [tmp5, c7] = tmp4;
   let tmp6 = require;
   let tmp7 = isStage;
-  const tmp8 = require("module_1658");
+  const tmp8 = require("module_1659");
   let num4 = 0;
   const useSharedValue = tmp8.useSharedValue;
   if (isTyping) {
@@ -160,7 +160,7 @@ export function HappeningNowAvatarStack(userLimit) {
     if (isTyping) {
       num = 1;
     }
-    const items = [closure_13, _mod1711.scheduleOnRN, c7, tmp5];
+    const items = [closure_13, _mod1712.scheduleOnRN, c7, tmp5];
     let c0;
     let c1;
     let c2;

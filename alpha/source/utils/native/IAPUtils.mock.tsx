@@ -1,10 +1,10 @@
-// Module ID: 10220
-// Function ID: 10221
+// Module ID: 10234
+// Function ID: 10235
 // Name: iapProducts
-// Dependencies: [10221, 2]
+// Dependencies: [10235, 2]
 
-// Module 10220 (iapProducts)
-import billing_iapProducts from "billing/iapProducts" /* 10221 */;
+// Module 10234 (iapProducts)
+import billing_iapProducts from "billing/iapProducts" /* 10235 */;
 import size from "module_2" /* 2 */;
 
 const obj = {

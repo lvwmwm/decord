@@ -1,12 +1,12 @@
-// Module ID: 13357
-// Function ID: 13358
+// Module ID: 13381
+// Function ID: 13382
 // Name: useShouldBlockDMInputForQuarantinedUser
-// Dependencies: [6117, 1071, 13158, 504, 2]
+// Dependencies: [6131, 1071, 13183, 504, 2]
 // Exports: default
 
-// Module 13357 (useShouldBlockDMInputForQuarantinedUser)
+// Module 13381 (useShouldBlockDMInputForQuarantinedUser)
 import Constants from "Constants" /* 1071 */;
-import MessageStore from "MessageStore" /* 6117 */;
+import MessageStore from "MessageStore" /* 6131 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

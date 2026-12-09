@@ -1,0 +1,12 @@
+// Module ID: 1890
+// Function ID: 1891
+// Name: react-native
+// Dependencies: [17, 1828]
+
+// Module 1890 (react-native)
+import react_native from "react-native" /* 17 */;
+import NativeEventsManager from "NativeEventsManager" /* 1828 */;
+
+const Image = react_native.Image;
+
+export const AnimatedImage = NativeEventsManager.createAnimatedComponent(Image);

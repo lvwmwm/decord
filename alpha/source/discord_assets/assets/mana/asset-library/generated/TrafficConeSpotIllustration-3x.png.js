@@ -1,8 +1,8 @@
-// Module ID: 6902
-// Function ID: 6903
+// Module ID: 6916
+// Function ID: 6917
 // Dependencies: [2]
 
-// Module 6902
+// Module 6916
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/TrafficConeSpotIllustration-3x.png.js");

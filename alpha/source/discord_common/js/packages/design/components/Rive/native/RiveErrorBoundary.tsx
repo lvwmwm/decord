@@ -1,11 +1,11 @@
-// Module ID: 5311
-// Function ID: 5312
+// Module ID: 5325
+// Function ID: 5326
 // Name: RiveErrorBoundary
-// Dependencies: [19, 5306, 2]
+// Dependencies: [19, 5320, 2]
 
-// Module 5311 (RiveErrorBoundary)
+// Module 5325 (RiveErrorBoundary)
 import reactAll from "react" /* 19 */;
-import ManaContext from "ManaContext" /* 5306 */;
+import ManaContext from "ManaContext" /* 5320 */;
 import size from "module_2" /* 2 */;
 
 const Component = reactAll.Component;

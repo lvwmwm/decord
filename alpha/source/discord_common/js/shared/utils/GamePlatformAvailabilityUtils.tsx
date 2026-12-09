@@ -1,11 +1,11 @@
-// Module ID: 13291
-// Function ID: 13292
+// Module ID: 13315
+// Function ID: 13316
 // Name: GamePlatformAvailabilityUtils
-// Dependencies: [13289, 2]
+// Dependencies: [13313, 2]
 // Exports: getOrderedGamePlatforms
 
-// Module 13291 (GamePlatformAvailabilityUtils)
-import GamePlatformAvailability from "GamePlatformAvailability" /* 13289 */;
+// Module 13315 (GamePlatformAvailabilityUtils)
+import GamePlatformAvailability from "GamePlatformAvailability" /* 13313 */;
 import size from "module_2" /* 2 */;
 
 let set;

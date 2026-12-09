@@ -1,14 +1,14 @@
-// Module ID: 7906
-// Function ID: 7907
+// Module ID: 7920
+// Function ID: 7921
 // Name: PlayIcon
-// Dependencies: [19, 21, 575, 5906, 7907, 2]
+// Dependencies: [19, 21, 575, 5920, 7921, 2]
 // Exports: PlayIcon
 
-// Module 7906 (PlayIcon)
+// Module 7920 (PlayIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5906 */;
-import AssetRegistry from "AssetRegistry" /* 7907 */;
+import BaseIconImage2 from "BaseIconImage" /* 5920 */;
+import AssetRegistry from "AssetRegistry" /* 7921 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

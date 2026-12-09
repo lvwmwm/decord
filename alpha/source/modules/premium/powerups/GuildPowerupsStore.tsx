@@ -1,14 +1,14 @@
-// Module ID: 8463
-// Function ID: 8464
+// Module ID: 8478
+// Function ID: 8479
 // Name: GuildPowerupsStore
-// Dependencies: [32, 5060, 8464, 1071, 504, 572, 2]
+// Dependencies: [32, 5075, 8479, 1071, 504, 572, 2]
 
-// Module 8463 (GuildPowerupsStore)
+// Module 8478 (GuildPowerupsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import GuildStore from "GuildStore" /* 5060 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8464 */;
+import GuildStore from "GuildStore" /* 5075 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8479 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,13 +1,13 @@
-// Module ID: 5240
-// Function ID: 5241
+// Module ID: 5254
+// Function ID: 5255
 // Name: RouteUtils
-// Dependencies: [1072, 5045, 2, 5241]
+// Dependencies: [1072, 5060, 2, 5255]
 // Exports: isPseudoGuildId, isValidChannelId, isValidGuildId
 
-// Module 5240 (RouteUtils)
+// Module 5254 (RouteUtils)
 import RouteConstants from "RouteConstants" /* 1072 */;
-import ChannelConstants from "ChannelConstants" /* 5045 */;
-import RouteParam from "RouteParam" /* 5241 */;
+import ChannelConstants from "ChannelConstants" /* 5060 */;
+import RouteParam from "RouteParam" /* 5255 */;
 import size from "module_2" /* 2 */;
 
 const PSEUDO_GUILD_IDS = RouteConstants.PSEUDO_GUILD_IDS;

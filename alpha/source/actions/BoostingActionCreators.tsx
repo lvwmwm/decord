@@ -1,105 +1,50 @@
-// Module ID: 8456
-// Function ID: 8457
+// Module ID: 8471
+// Function ID: 8472
 // Name: actions/BoostingActionCreators
-// Dependencies: [5, 8457, 8458, 2184, 1071, 1287, 572, 5864, 2]
+// Dependencies: [5, 8472, 8473, 2185, 1071, 1287, 572, 5878, 2]
 // Exports: applyToGuild, cancelGuildBoostSlot, fetchAppliedBoostsCooldown, fetchAppliedGuildBoostsForGuild, fetchAppliedGuildBoostsForUser, unapplyFromGuild, uncancelGuildBoostSlot
 
-// Module 8456 (actions/BoostingActionCreators)
+// Module 8471 (actions/BoostingActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AppliedGuildBoostRecord from "AppliedGuildBoostRecord" /* 8457 */;
-import GuildBoostSlotRecord from "GuildBoostSlotRecord" /* 8458 */;
-import SubscriptionStore from "SubscriptionStore" /* 2184 */;
+import AppliedGuildBoostRecord from "AppliedGuildBoostRecord" /* 8472 */;
+import GuildBoostSlotRecord from "GuildBoostSlotRecord" /* 8473 */;
+import SubscriptionStore from "SubscriptionStore" /* 2185 */;
 import size from "module_2" /* 2 */;
 
-let boostId, closure_3, closure_4, closure_5;
+let boostId, closure_4, closure_5;
 
 let obj = function _fetchAppliedGuildBoostsForGuild() {
   obj = _asyncToGenerator(async (guildId) => {
     let closure_2;
+    let closure_3;
     let closure_1 = arg1;
     let c4 = 0;
     let c5 = 0;
     const iter = (async (arg0, value) => {
-      if (c5 === 2) {
-        c5 = 3;
-        throw new TypeError("Generator functions may not be called on executing generators");
-      } else if (tmp3 === 3) {
-        if (arg0 === 1) {
-          throw value;
-        } else if (arg0 === 2) {
-          return { value, done: true };
-        } else {
-          return { value: "JSON", done: null };
-        }
-      } else {
-        try {
-          let flag;
-          let tmp;
-          c5 = 2;
-          if (0 === c4) {
-            if (arg0 === 1) {
-              c5 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c5 = 3;
-              return { value, done: true };
-            } else {
-              closure_3 = tmp4;
-              flag = undefined;
-              let obj4 = closure_1;
-              if (closure_1 === undefined) {
-                obj4 = {};
-              }
-              flag = obj4.includeEnded ?? false;
-              tmp = undefined;
-              c4 = 1;
-              c5 = 1;
-              return { value: "formatToPlainString", done: true };
-            }
-          } else if (1 === c4) {
-            if (arg0 === 1) {
-              c5 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c5 = 3;
-              return { value, done: true };
-            } else {
-              let obj6;
-              const HTTP = closure_131_0(closure_131_2[5]).HTTP;
-              const request = { url: closure_131_7.APPLIED_GUILD_BOOSTS_FOR_GUILD(guildId), oldFormErrors: true, query: obj6, rejectWithError: true };
-              const get = HTTP.get;
-              const tmp23 = flag;
-              if (tmp23) {
-                obj6 = { include_ended: true };
-              }
-              c4 = 2;
-              c5 = 1;
-              const obj7 = { value: get(request), done: false };
-              return obj7;
-            }
-          } else if (arg0 === 1) {
-            c5 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c5 = 3;
-            return { value, done: true };
-          } else {
-            const body = value.body;
-            tmp = body.map((item) => closure_1_4.createFromServer(item));
-            const obj9 = { type: "GUILD_APPLIED_BOOSTS_FETCH_SUCCESS", guildId, appliedBoosts: tmp };
-            obj = closure_131_1(closure_131_2[6]);
-            obj.dispatch(obj9);
-            c5 = 3;
-            return { value: tmp, done: true };
-          }
-        } catch (tmp13) {
-          c5 = 3;
-          throw tmp13;
-        }
+      let obj6;
+      let obj4 = closure_1;
+      if (closure_1 === undefined) {
+        obj4 = {};
       }
+      const flag = obj4.includeEnded ?? false;
+      await "formatToPlainString";
+      const HTTP = closure_131_0(closure_131_2[5]).HTTP;
+      const request = { url: closure_131_7.APPLIED_GUILD_BOOSTS_FOR_GUILD(guildId), oldFormErrors: true, query: obj6, rejectWithError: true };
+      const get = HTTP.get;
+      const tmp23 = flag;
+      if (tmp23) {
+        obj6 = { include_ended: true };
+      }
+      await get(request);
+      const body = value.body;
+      const tmp = body.map((item) => closure_1_4.createFromServer(item));
+      const obj9 = { type: "GUILD_APPLIED_BOOSTS_FETCH_SUCCESS", guildId, appliedBoosts: tmp };
+      obj = closure_131_1(closure_131_2[6]);
+      obj.dispatch(obj9);
+      return tmp;
     })();
     iter.next();
     return iter;
@@ -107,85 +52,28 @@ let obj = function _fetchAppliedGuildBoostsForGuild() {
   return obj(...arguments);
 };
 obj = function _fetchAppliedGuildBoostsForUser() {
-  obj = _asyncToGenerator(async (arg0, value) => {
+  obj = _asyncToGenerator(async () => {
+    let c3;
+    let c4;
     let closure_1;
+    let closure_2;
     let obj5;
     let closure_0 = arg0;
-    if (c4 === 2) {
-      c4 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp3 === 3) {
-      if (arg0 === 1) {
-        throw value;
-      } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
-      } else {
-        return { value: "JSON", done: null };
-      }
-    } else {
-      try {
-        let flag;
-        let tmp;
-        c4 = 2;
-        if (0 === c3) {
-          if (arg0 === 1) {
-            c4 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c4 = 3;
-            const obj3 = { value, done: true };
-            return obj3;
-          } else {
-            let closure_2 = tmp4;
-            flag = closure_0;
-            if (closure_0 === undefined) {
-              flag = false;
-            }
-            tmp = undefined;
-            c3 = 1;
-            c4 = 1;
-            return { value: "formatToPlainString", done: true };
-          }
-        } else if (1 === c3) {
-          if (arg0 === 1) {
-            c4 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c4 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
-          } else {
-            const HTTP = closure_130_0(closure_130_2[5]).HTTP;
-            const request = { url: closure_130_7.USER_APPLIED_GUILD_BOOSTS, oldFormErrors: true, query: obj5, rejectWithError: true };
-            obj5 = { paused: flag };
-            c3 = 2;
-            c4 = 1;
-            const obj6 = { value: HTTP.get(request), done: false };
-            return obj6;
-          }
-        } else if (arg0 === 1) {
-          c4 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c4 = 3;
-          const obj7 = { value, done: true };
-          return obj7;
-        } else {
-          const body = value.body;
-          tmp = body.map((item) => closure_1_4.createFromServer(item));
-          const obj8 = { type: "USER_APPLIED_BOOSTS_FETCH_SUCCESS", appliedGuildBoosts: tmp };
-          obj = closure_130_1(closure_130_2[6]);
-          obj.dispatch(obj8);
-          c4 = 3;
-          const obj9 = { value: tmp, done: true };
-          return obj9;
-        }
-      } catch (tmp17) {
-        c4 = 3;
-        throw tmp17;
-      }
+    let flag = closure_0;
+    if (closure_0 === undefined) {
+      flag = false;
     }
+    await "formatToPlainString";
+    const HTTP = closure_130_0(closure_130_2[5]).HTTP;
+    const request = { url: closure_130_7.USER_APPLIED_GUILD_BOOSTS, oldFormErrors: true, query: obj5, rejectWithError: true };
+    obj5 = { paused: flag };
+    await HTTP.get(request);
+    const body = arg1.body;
+    const tmp = body.map((item) => closure_1_4.createFromServer(item));
+    const obj8 = { type: "USER_APPLIED_BOOSTS_FETCH_SUCCESS", appliedGuildBoosts: tmp };
+    obj = closure_130_1(closure_130_2[6]);
+    obj.dispatch(obj8);
+    return tmp;
   });
   return obj(...arguments);
 };
@@ -353,7 +241,7 @@ obj = function _applyToGuild() {
               appliedGuildBoostError = undefined;
               c7 = 1;
               c8 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === c7) {
             if (arg0 === 1) {

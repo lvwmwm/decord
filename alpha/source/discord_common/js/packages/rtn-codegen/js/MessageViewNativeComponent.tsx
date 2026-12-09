@@ -1,12 +1,14 @@
-// Module ID: 9988
-// Function ID: 9989
+// Module ID: 10002
+// Function ID: 10003
 // Name: MessageViewNativeComponent
-// Dependencies: [65, 2]
+// Dependencies: [17, 65, 2]
 
-// Module 9988 (MessageViewNativeComponent)
+// Module 10002 (MessageViewNativeComponent)
+import react_native from "react-native" /* 17 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;
 
+const codegenNativeComponent = react_native.codegenNativeComponent;
 const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "DCDMessageView", validAttributes: { row: true } };
 const value = module_65.get("DCDMessageView", () => obj);
 const result = size.fileFinishedImporting("../discord_common/js/packages/rtn-codegen/js/MessageViewNativeComponent.tsx");

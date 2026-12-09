@@ -1,16 +1,16 @@
-// Module ID: 12925
-// Function ID: 12926
+// Module ID: 12950
+// Function ID: 12951
 // Name: useActivityShelfData
-// Dependencies: [19, 1389, 5389, 5037, 504, 7619, 1257, 5386, 12160, 1381, 11186, 2]
+// Dependencies: [19, 1389, 5403, 5052, 504, 7633, 1257, 5400, 12195, 1381, 11205, 2]
 // Exports: useActivityShelfData
 
-// Module 12925 (useActivityShelfData)
+// Module 12950 (useActivityShelfData)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5386 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5400 */;
 import react from "react" /* 19 */;
 import UserStore_mod from "UserStore" /* 1389 */;
-import TestModeStore from "TestModeStore" /* 5389 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5037 */;
+import TestModeStore from "TestModeStore" /* 5403 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5052 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
