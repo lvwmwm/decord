@@ -1,26 +1,26 @@
-// Module ID: 11808
-// Function ID: 11809
+// Module ID: 11534
+// Function ID: 11535
 // Name: ReminderWatchSpotIllustration
-// Dependencies: [19, 21, 11809, 11810, 11811, 7319, 5788, 2]
+// Dependencies: [19, 21, 11535, 11536, 11537, 6900, 5904, 2]
 // Exports: ReminderWatchSpotIllustration
 
-// Module 11808 (ReminderWatchSpotIllustration)
+// Module 11534 (ReminderWatchSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7319 */;
-import _modDef11809 from "module_11809" /* 11809 */;
-import _modDef11810 from "module_11810" /* 11810 */;
-import _modDef11811 from "module_11811" /* 11811 */;
+import react_native from "react-native" /* 6900 */;
+import _modDef11535 from "module_11535" /* 11535 */;
+import _modDef11536 from "module_11536" /* 11536 */;
+import _modDef11537 from "module_11537" /* 11537 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef11809 };
+let obj2 = { uri: _modDef11535 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef11810 };
+let obj3 = { uri: _modDef11536 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef11811 };
-({ uri: _modDef11811 });
+obj[3] = { uri: _modDef11537 };
+({ uri: _modDef11537 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ReminderWatchSpotIllustration.native.tsx");
 

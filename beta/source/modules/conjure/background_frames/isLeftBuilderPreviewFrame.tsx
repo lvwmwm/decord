@@ -1,19 +1,29 @@
-// Module ID: 16019
-// Function ID: 16020
+// Module ID: 16360
+// Function ID: 16361
 // Name: isLeftBuilderPreviewFrame
-// Dependencies: [14807, 7735, 7003, 2]
+// Dependencies: [15072, 7768, 12153, 2]
 // Exports: default
 
-// Module 16019 (isLeftBuilderPreviewFrame)
-import isConjureApplicationDefault from "isConjureApplication" /* 7003 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7735 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 14807 */;
+// Module 16360 (isLeftBuilderPreviewFrame)
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7768 */;
+import isConjureApplicationDefault from "isConjureApplication" /* 12153 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15072 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/conjure/background_frames/isLeftBuilderPreviewFrame.tsx");
 
 export default function isLeftBuilderPreviewFrame(surface) {
   const obj = conjurePreviewSurface;
-  const result = obj.isConjurePreviewSurface(surface.surface) && isConjureApplicationDefault(surface.applicationId) && ConjureBuilderPreviewStore.getBuilderPreviewApplicationId() !== surface.applicationId;
+  let result = obj.isConjurePreviewSurface(surface.surface);
+  if (result) {
+    result = isConjureApplicationDefault(surface.applicationId);
+  }
+  if (result) {
+    result = ConjureBuilderPreviewStore.getBuilderPreviewApplicationId() !== surface.applicationId;
+  }
+  if (result) {
+    const tmpResult = conjurePreviewSurface;
+    result = tmpResult.getConjureBuilderPreviewShownFrameId(surface.applicationId) === surface.id;
+  }
   return result;
 };

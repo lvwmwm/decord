@@ -1,15 +1,15 @@
-// Module ID: 18580
-// Function ID: 18581
+// Module ID: 18945
+// Function ID: 18946
 // Name: openConjureUnpublishUserAppAlert
-// Dependencies: [5, 32, 19, 2166, 21, 504, 11541, 1112, 4284, 5783, 6110, 5692, 6106, 2]
+// Dependencies: [5, 32, 19, 2170, 21, 504, 10779, 1113, 4338, 5899, 5634, 5708, 5630, 2]
 // Exports: default
 
-// Module 18580 (openConjureUnpublishUserAppAlert)
-import useAlertStore from "useAlertStore" /* 6106 */;
+// Module 18945 (openConjureUnpublishUserAppAlert)
+import useAlertStore from "useAlertStore" /* 5630 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2166 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -127,7 +127,7 @@ function ConjureUnpublishUserAppAlert(project) {
     }
     return name;
   }, items1);
-  let obj2 = { title: intl.formatToPlainString(require("module_4284").m8KWic, { app: stateFromStores }), content: string(wve4kB), extraContent: tmp6Result, actions: closure_9(closure_8, obj4) };
+  let obj2 = { title: intl.formatToPlainString(require("module_4338").m8KWic, { app: stateFromStores }), content: string(wve4kB), extraContent: tmp6Result, actions: closure_9(closure_8, obj4) };
   const AlertModal = project(stateFromStores[10]).AlertModal;
   intl = project(stateFromStores[7]).intl;
   let intl2 = project(stateFromStores[7]).intl;

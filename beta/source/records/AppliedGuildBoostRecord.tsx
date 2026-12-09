@@ -1,10 +1,10 @@
-// Module ID: 10427
-// Function ID: 10428
+// Module ID: 8450
+// Function ID: 8451
 // Name: AppliedGuildBoostRecord
-// Dependencies: [1408, 2]
+// Dependencies: [1409, 2]
 
-// Module 10427 (AppliedGuildBoostRecord)
-import Record from "Record" /* 1408 */;
+// Module 8450 (AppliedGuildBoostRecord)
+import Record from "Record" /* 1409 */;
 import size from "module_2" /* 2 */;
 
 let user;

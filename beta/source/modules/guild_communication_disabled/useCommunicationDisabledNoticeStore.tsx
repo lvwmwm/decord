@@ -1,14 +1,14 @@
-// Module ID: 5014
-// Function ID: 5015
+// Module ID: 5099
+// Function ID: 5100
 // Name: useCommunicationDisabledNoticeStore
-// Dependencies: [32, 5015, 510, 561, 1264, 1259, 5016, 2]
+// Dependencies: [32, 5100, 510, 561, 1265, 1260, 5101, 2]
 // Exports: clearCommunicationDisabledNotice, useCommunicationDisabledNoticeStore
 
-// Module 5014 (useCommunicationDisabledNoticeStore)
+// Module 5099 (useCommunicationDisabledNoticeStore)
 import Storage2 from "Storage" /* 510 */;
-import _mod1259 from "module_1259" /* 1259 */;
-import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5015 */;
-import _slicedToArray2 from "_slicedToArray" /* 5016 */;
+import _mod1260 from "module_1260" /* 1260 */;
+import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5100 */;
+import _slicedToArray2 from "_slicedToArray" /* 5101 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import module_561 from "module_561" /* 561 */;
 import size from "module_2" /* 2 */;
@@ -74,7 +74,7 @@ let result = size.fileFinishedImporting("modules/guild_communication_disabled/us
 export function useCommunicationDisabledNoticeStore(arg0) {
   let first;
   let tmp2;
-  const obj = _mod1259;
+  const obj = _mod1260;
   [first, tmp2] = obj.useStoreWithEqualityFn(state, (arg0) => {
     const items = [, ];
     ({ notificationDismissedInGuilds: arr[0], dismissNotification: arr[1] } = arg0);

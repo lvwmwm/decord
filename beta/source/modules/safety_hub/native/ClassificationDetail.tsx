@@ -1,32 +1,32 @@
-// Module ID: 12605
-// Function ID: 12606
+// Module ID: 12451
+// Function ID: 12452
 // Name: ClassificationDetail
-// Dependencies: [19, 17, 2190, 7970, 7944, 1071, 21, 5101, 575, 5692, 7945, 1112, 504, 3615, 12606, 5780, 10138, 6202, 5699, 12607, 12609, 12610, 6886, 1257, 12611, 5869, 5874, 12621, 7538, 12626, 7943, 2]
+// Dependencies: [19, 17, 2195, 8007, 7981, 1071, 21, 5186, 575, 5708, 7982, 1113, 504, 3658, 12452, 5896, 10797, 6800, 5722, 12453, 12455, 12456, 5844, 1258, 12457, 5944, 5949, 12467, 7568, 12472, 7980, 2]
 // Exports: default
 
-// Module 12605 (ClassificationDetail)
+// Module 12451 (ClassificationDetail)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl4 from "intl" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import _modDef3615 from "module_3615" /* 3615 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import components_Button_Button from "components/Button/Button" /* 5699 */;
-import LinkingDefault from "Linking" /* 5780 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5869 */;
-import MetricEvents from "MetricEvents" /* 5874 */;
-import TableRow2 from "TableRow" /* 6202 */;
-import SafetyHubModels from "SafetyHubModels" /* 7945 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12606 */;
-import AutomatedUnderageAppealModalActionCreatorsDefault from "AutomatedUnderageAppealModalActionCreators" /* 12611 */;
-import AppealIngestionModalActionCreatorsDefault from "AppealIngestionModalActionCreators" /* 12621 */;
+import intl4 from "intl" /* 1113 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import _modDef3658 from "module_3658" /* 3658 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import LinkingDefault from "Linking" /* 5896 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5944 */;
+import MetricEvents from "MetricEvents" /* 5949 */;
+import TableRow2 from "TableRow" /* 6800 */;
+import SafetyHubModels from "SafetyHubModels" /* 7982 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12452 */;
+import AutomatedUnderageAppealModalActionCreatorsDefault from "AutomatedUnderageAppealModalActionCreators" /* 12457 */;
+import AppealIngestionModalActionCreatorsDefault from "AppealIngestionModalActionCreators" /* 12467 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import LocaleStore from "LocaleStore" /* 2190 */;
-import SafetyHubStore from "SafetyHubStore" /* 7970 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 7944 */;
+import LocaleStore from "LocaleStore" /* 2195 */;
+import SafetyHubStore from "SafetyHubStore" /* 8007 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 7981 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -60,7 +60,7 @@ function ClassificationHeader(classificationTypeText) {
   guildMetadata = classificationTypeText.guildMetadata;
   const tmp = closure_16();
   const items = [classificationTypeText, guildMetadata];
-  let obj = { style: tmp.header, children: closure_13(classificationTypeText(5692).Text, obj2) };
+  let obj = { style: tmp.header, children: closure_13(classificationTypeText(5708).Text, obj2) };
   const memo = react.useMemo(() => {
     let formatResult;
     let name;
@@ -79,10 +79,10 @@ function ClassificationHeader(classificationTypeText) {
         member_type = tmp.member_type;
       }
       if (member_type === SafetyHubModels.MemberType.OWNER) {
-        const intl3 = tmp6(1112).intl;
+        const intl3 = tmp6(1113).intl;
         const format2 = intl3.format;
         const obj2 = { guildName: name };
-        const X1ngSd = tmp6(1112).t.X1ngSd;
+        const X1ngSd = tmp6(1113).t.X1ngSd;
         const merged = Object.assign(obj);
         name = undefined;
         if (guildMetadata != null) {
@@ -90,10 +90,10 @@ function ClassificationHeader(classificationTypeText) {
         }
         format2Result = format2(X1ngSd, obj2);
       } else {
-        const intl2 = tmp6(1112).intl;
+        const intl2 = tmp6(1113).intl;
         const format = intl2.format;
         const obj3 = { guildName: name1 };
-        const rmpEPD = tmp6(1112).t.rmpEPD;
+        const rmpEPD = tmp6(1113).t.rmpEPD;
         const merged1 = Object.assign(obj);
         name1 = undefined;
         if (guildMetadata != null) {
@@ -167,8 +167,8 @@ function ClassificationActionsTaken(arg0) {
   const found = actions.filter((descriptions) => descriptions.descriptions.length > 0);
   if (0 !== found.length) {
     const obj2 = { style: tmp4.sectionContainer, children: items1 };
-    const obj3 = { plain: redesigned, children: intl.string(redesigned(1112).t["O2nYk+"]) };
-    intl = tmp(1112).intl;
+    const obj3 = { plain: redesigned, children: intl.string(redesigned(1113).t["O2nYk+"]) };
+    intl = tmp(1113).intl;
     items1 = [closure_13(SectionHeader, obj3), ];
     const obj4 = { style: tmp4.actionsTaken, children: items2 };
     items2 = [
@@ -182,10 +182,10 @@ function ClassificationActionsTaken(arg0) {
     const tmp8 = closure_13;
     if (null != classificationExpiration) {
       const obj5 = { large: redesigned, children: format(TByIjT, obj6) };
-      const intl2 = tmp(1112).intl;
+      const intl2 = tmp(1113).intl;
       format = intl2.format;
       obj6 = { expirationDate: classificationExpiration.toLocaleDateString(stateFromStores, { dateStyle: "medium" }) };
-      TByIjT = tmp(1112).t.TByIjT;
+      TByIjT = tmp(1113).t.TByIjT;
       tmp8Result = tmp8(BulletRow, obj5, "expiration");
     }
     items2[1] = tmp8Result;
@@ -207,7 +207,7 @@ function ManualReviewDecidedUnderageActionsTaken() {
   intl = intl4.intl;
   items = [map1(SectionHeader, obj2), ];
   const obj3 = { style: tmp.actionsTaken, children: map1(BulletRow, obj4) };
-  obj4 = { large: true, children: intl2.string(_modDef3615.rn3Gto) };
+  obj4 = { large: true, children: intl2.string(_modDef3658.rn3Gto) };
   intl2 = intl4.intl;
   items[1] = map1(React3, obj3);
   return gesture(React3, obj);
@@ -235,7 +235,7 @@ function ManualReviewDecidedUnderageGuidance() {
   intl = intl4.intl;
   items = [map1(SectionHeader, obj2), ];
   const obj3 = { style: tmp.actionsTaken, children: map1(BulletRow, obj4) };
-  obj4 = { large: true, children: intl2.string(_modDef3615["yV/t/V"]) };
+  obj4 = { large: true, children: intl2.string(_modDef3658["yV/t/V"]) };
   intl2 = intl4.intl;
   items[1] = map1(React3, obj3);
   return gesture(React3, obj);
@@ -287,12 +287,12 @@ function ClassificationPolicyCard(policyExplainerLink) {
   const obj3 = { style: tmp.classificationPolicyCardIcon, children: closure_13(ShieldIcon, obj4) };
   obj4 = { size: "sm", color: nativeDefault.colors.TEXT_LINK };
   tmp2 = TouchableHitBoxDefault;
-  ShieldIcon = policyExplainerLink(10138).ShieldIcon;
+  ShieldIcon = policyExplainerLink(10797).ShieldIcon;
   items = [closure_13(closure_4, obj3), ];
   const obj5 = { style: tmp.classificationPolicyCardContent, children: closure_13(Text, obj6) };
-  obj6 = { variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: intl.format(policyExplainerLink(1112).t.zxUdpj, { classificationDescription: classificationTypeText }) };
-  Text = policyExplainerLink(5692).Text;
-  intl = policyExplainerLink(1112).intl;
+  obj6 = { variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: intl.format(policyExplainerLink(1113).t.zxUdpj, { classificationDescription: classificationTypeText }) };
+  Text = policyExplainerLink(5708).Text;
+  intl = policyExplainerLink(1113).intl;
   items[1] = closure_13(closure_4, obj5);
   return closure_13(closure_4, obj);
 }
@@ -378,7 +378,7 @@ function ManualReviewDecidedUnderageFooter(arg0) {
   let intl;
   let tosLink;
   ({ tosLink, communityGuidelinesLink } = arg0);
-  const obj = { variant: "body-sm/normal", color: "text-muted", children: intl.format(_modDef3615.vPOpia, { tosLink, communityGuidelinesLink }) };
+  const obj = { variant: "body-sm/normal", color: "text-muted", children: intl.format(_modDef3658.vPOpia, { tosLink, communityGuidelinesLink }) };
   const Text = Text_Text.Text;
   intl = intl4.intl;
   return map1(Text, obj);

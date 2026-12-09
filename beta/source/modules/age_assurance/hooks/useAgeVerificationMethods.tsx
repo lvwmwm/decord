@@ -1,19 +1,19 @@
-// Module ID: 12618
-// Function ID: 12619
+// Module ID: 12464
+// Function ID: 12465
 // Name: useAgeVerificationMethods
-// Dependencies: [5, 32, 19, 6884, 6885, 504, 7993, 6886, 7978, 5869, 5874, 12619, 7942, 1112, 2]
+// Dependencies: [5, 32, 19, 5842, 5843, 504, 8030, 5844, 8015, 5944, 5949, 12465, 7979, 1113, 2]
 // Exports: default
 
-// Module 12618 (useAgeVerificationMethods)
-import intl3 from "intl" /* 1112 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5869 */;
-import MetricEvents from "MetricEvents" /* 5874 */;
-import AgeVerificationURLActionCreators from "AgeVerificationURLActionCreators" /* 7942 */;
+// Module 12464 (useAgeVerificationMethods)
+import intl3 from "intl" /* 1113 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5944 */;
+import MetricEvents from "MetricEvents" /* 5949 */;
+import AgeVerificationURLActionCreators from "AgeVerificationURLActionCreators" /* 7979 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AgeVerificationStore from "AgeVerificationStore" /* 6884 */;
-import AgeVerificationConstants from "AgeVerificationConstants" /* 6885 */;
+import AgeVerificationStore from "AgeVerificationStore" /* 5842 */;
+import AgeVerificationConstants from "AgeVerificationConstants" /* 5843 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, id;
@@ -60,7 +60,7 @@ export default function useAgeVerificationMethods(onGoogleWalletSelect) {
         const tmp6 = require;
         const tmp9 = closure_4;
         if (result) {
-          const tmp6Result = tmp6(12619);
+          const tmp6Result = tmp6(12465);
           result = tmp6Result.isGoogleWalletEnabled("age_verification_methods");
         }
         tmp9(result);

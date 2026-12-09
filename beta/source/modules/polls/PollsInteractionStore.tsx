@@ -1,20 +1,21 @@
-// Module ID: 11993
-// Function ID: 11994
+// Module ID: 11738
+// Function ID: 11739
 // Name: PollsInteractionStore
-// Dependencies: [1259, 1264, 558, 11, 2]
-// Exports: clearChannelPollState, clearPollState, getPollState, updatePollState, useChannelPollInteractions, useMessagePollInteractions
+// Dependencies: [1260, 1265, 558, 11, 2]
+// Exports: clearAllPollState, clearChannelPollState, clearPollState, getPollState, updatePollState, useChannelPollInteractions, useMessagePollInteractions
 
-// Module 11993 (PollsInteractionStore)
+// Module 11738 (PollsInteractionStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
-import module_1259 from "module_1259" /* 1259 */;
+import react_native from "react-native" /* 1265 */;
+import module_1260 from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
 let closure_3 = {};
-let closure_4 = module_1259.createWithEqualityFn((arg0) => {
+let closure_4 = module_1260.createWithEqualityFn((arg0) => {
   let closure_0 = arg0;
   let obj = {
     pollsByChannelId: {},
@@ -135,6 +136,13 @@ export function clearPollState(arg0, arg1) {
       obj10[tmp] = obj4;
       return obj9;
     });
+  });
+}
+export function clearAllPollState() {
+  let state;
+  const obj = react_native;
+  obj.batchUpdates(() => {
+    state.setState({ pollsByChannelId: {}, pollsByMessageId: {} });
   });
 }
 export function updatePollState(arg0, arg1, arg2) {

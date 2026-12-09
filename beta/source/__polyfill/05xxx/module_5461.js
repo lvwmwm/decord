@@ -1,22 +1,18 @@
 // Module ID: 5461
 // Function ID: 5462
-// Dependencies: [5432, 5449, 5423]
-// Exports: useNativeGesture
+// Dependencies: [539, 540, 5462]
 
 // Module 5461
-import ComposedGestureName from "ComposedGestureName" /* 5423 */;
-import _mod5432 from "module_5432" /* 5432 */;
-import _mod5449 from "module_5449" /* 5449 */;
+import _mod539 from "module_539" /* 539 */;
+import baseUnary from "baseUnary" /* 540 */;
+import baseIsSet from "baseIsSet" /* 5462 */;
 
-let closure_2 = {};
-
-export function useNativeGesture(gestureHandlerProps) {
-  let tmp = gestureHandlerProps;
-  if (gestureHandlerProps === undefined) {
-    tmp = closure_2;
-  }
-  const obj = _mod5432;
-  const clonedAndRemappedConfig = obj.useClonedAndRemappedConfig(tmp);
-  const obj2 = _mod5449;
-  return obj2.useGesture(ComposedGestureName.SingleGestureName.Native, clonedAndRemappedConfig);
+let _module;
+const tmp = _mod539 && _mod539.isSet;
+if (tmp) {
+  _module = baseUnary(tmp);
+} else {
+  _module = baseIsSet;
 }
+
+export default _module;

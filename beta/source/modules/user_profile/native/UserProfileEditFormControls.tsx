@@ -1,22 +1,22 @@
-// Module ID: 16155
-// Function ID: 16156
+// Module ID: 16485
+// Function ID: 16486
 // Name: UserProfileEditFormControls
-// Dependencies: [32, 19, 17, 21, 5101, 575, 5692, 9696, 1187, 1112, 6210, 6214, 7333, 1380, 7608, 2]
+// Dependencies: [32, 19, 17, 21, 5186, 575, 5708, 8688, 1188, 1113, 6809, 6813, 6914, 1381, 7655, 2]
 // Exports: UserProfileEditFormButton, UserProfileEditFormLabelBadges, UserProfileEditFormSwitch
 
-// Module 16155 (UserProfileEditFormControls)
+// Module 16485 (UserProfileEditFormControls)
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import Pressables from "Pressables" /* 6210 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 9696 */;
+import intl2 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import Pressables from "Pressables" /* 6809 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8688 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -130,8 +130,8 @@ export function UserProfileEditFormButton(loading) {
   items[2] = disabled && tmp.buttonDisabled;
   stringResult = undefined;
   if (!disabled) {
-    const intl = tmp3(1112).intl;
-    stringResult = intl.string(tmp3(1112).t["4lAcxv"]);
+    const intl = tmp3(1113).intl;
+    stringResult = intl.string(tmp3(1113).t["4lAcxv"]);
   }
   items1 = [leading, , , ];
   if (content == null) {
@@ -149,12 +149,12 @@ export function UserProfileEditFormButton(loading) {
   }
   items1[1] = content;
   items1[2] = trailing;
-  items1[3] = !flag2 && metroRequire(tmp3(6214).TableRowArrow, {});
-  const tmp12 = !flag2 && metroRequire(tmp3(6214).TableRowArrow, {});
+  items1[3] = !flag2 && metroRequire(tmp3(6813).TableRowArrow, {});
+  const tmp12 = !flag2 && metroRequire(tmp3(6813).TableRowArrow, {});
   const tmp2Result = metroImportDefault(PressableHighlight, obj);
   const obj5 = { label, labelTrailing, children: tmp2Result2 };
   tmp2Result2 = tmp2Result;
-  const Input = tmp3(7333).Input;
+  const Input = tmp3(6914).Input;
   const tmp15 = metroRequire;
   if (null != footer) {
     const obj6 = { style: tmp.buttonGroup, children: items3 };
@@ -193,7 +193,7 @@ export function UserProfileEditFormSwitch(arg0) {
     closure_2(value);
   }, items);
   if (isAndroidResult) {
-    PressableHighlight = tmp2(6210).PressableHighlight;
+    PressableHighlight = tmp2(6809).PressableHighlight;
   } else {
     PressableHighlight = React3;
   }
@@ -206,7 +206,7 @@ export function UserProfileEditFormSwitch(arg0) {
   }
   let tmp10;
   const obj2 = { label, children: tmp9(PressableHighlight, obj3) };
-  const Input = tmp2(7333).Input;
+  const Input = tmp2(6914).Input;
   tmp9 = metroImportDefault;
   if (isAndroidResult) {
     tmp10 = handleOnPress;
@@ -232,6 +232,6 @@ export function UserProfileEditFormSwitch(arg0) {
   if (accessibilityLabel == null) {
     accessibilityLabel = subLabel;
   }
-  items1 = [metroRequire(FormControlText, { text: subLabel }), metroRequire(tmp2(7608).FormSwitch, { "aria-hidden": true, value, onValueChange: handleOnPress, disabled })];
+  items1 = [metroRequire(FormControlText, { text: subLabel }), metroRequire(tmp2(7655).FormSwitch, { "aria-hidden": true, value, onValueChange: handleOnPress, disabled })];
   return metroRequire(Input, obj2);
 }

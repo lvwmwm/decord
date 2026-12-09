@@ -1,17 +1,17 @@
-// Module ID: 6070
-// Function ID: 6071
+// Module ID: 5566
+// Function ID: 5567
 // Name: VideoBackgroundUtils
-// Dependencies: [4950, 5909, 6066, 1071, 1414, 6071, 1257, 2]
+// Dependencies: [5035, 5396, 5562, 1071, 1416, 5567, 1258, 2]
 // Exports: getEffectAnalyticsType, getVideoBackgroundOptionFromProto, getVideoBackgroundProtoFromOption, isCustomBackgroundOption, isDefaultBackgroundOption, trackBackgroundOptionAdded, trackBackgroundOptionDeleted, trackBackgroundOptionUpdated
 
-// Module 6070 (VideoBackgroundUtils)
+// Module 5566 (VideoBackgroundUtils)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import AvatarUtils from "AvatarUtils" /* 1414 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6071 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5909 */;
-import VideoBackgroundConstants from "VideoBackgroundConstants" /* 6066 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import AvatarUtils from "AvatarUtils" /* 1416 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5567 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
+import VideoBackgroundConstants from "VideoBackgroundConstants" /* 5562 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -41,7 +41,7 @@ function isAnimatedBackgroundOption(type) {
       let isAnimatedIconHashResult = obj.isAnimatedIconHash(type.asset);
       const tmp6 = require;
       if (!isAnimatedIconHashResult) {
-        const tmp6Result = tmp6(1414);
+        const tmp6Result = tmp6(1416);
         isAnimatedIconHashResult = tmp6Result.isVideoAssetHash(type.asset);
       }
       hasItem = isAnimatedIconHashResult;
@@ -166,7 +166,7 @@ export function getVideoBackgroundProtoFromOption(type) {
   let obj;
   let obj3;
   if (null == type) {
-    obj = { oneofKind: "isArray" };
+    obj = { oneofKind: "fill" };
   } else {
     let tmp = null != type && typeof type === "object" && "id" in type;
     if (tmp) {

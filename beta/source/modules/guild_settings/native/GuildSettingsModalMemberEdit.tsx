@@ -1,40 +1,40 @@
-// Module ID: 12555
-// Function ID: 12556
+// Module ID: 12401
+// Function ID: 12402
 // Name: GuildSettingsModalMemberEdit
-// Dependencies: [19, 17, 4968, 5008, 5013, 5007, 4972, 5033, 1388, 12556, 1071, 21, 5101, 575, 5038, 12, 7239, 12557, 6202, 1112, 6198, 5162, 7809, 7249, 5157, 5692, 8691, 5020, 8146, 6173, 1187, 7332, 12558, 12559, 5782, 12564, 1502, 504, 38, 10141, 12531, 5675, 12569, 12576, 5680, 7413, 2]
+// Dependencies: [19, 17, 5053, 5093, 5098, 5092, 5057, 5118, 1389, 12402, 1071, 21, 5186, 575, 5123, 12, 6799, 12403, 6800, 1113, 6891, 5247, 7855, 6828, 5242, 5708, 9225, 5105, 8183, 5707, 1188, 6913, 12404, 12405, 5898, 12410, 1505, 504, 38, 12400, 12368, 7353, 12415, 12422, 6662, 7312, 2]
 // Exports: default
 
-// Module 12555 (GuildSettingsModalMemberEdit)
+// Module 12401 (GuildSettingsModalMemberEdit)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
-import intl7 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import GuildRoleRecord from "GuildRoleRecord" /* 5008 */;
-import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5020 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5038 */;
-import UserUtilsDefault from "UserUtils" /* 5157 */;
-import native2 from "native" /* 5162 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import ToastUtils from "ToastUtils" /* 5782 */;
-import NavigatorHeader2 from "NavigatorHeader" /* 7249 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7809 */;
-import BotTagDefault from "BotTag" /* 8691 */;
-import useCanToggleCommunicationDisableOnUser from "useCanToggleCommunicationDisableOnUser" /* 10141 */;
-import GuildSettingsModalMembersActionCreatorsDefault from "GuildSettingsModalMembersActionCreators" /* 12558 */;
-import GuildDisableCommunicationActionCreators from "GuildDisableCommunicationActionCreators" /* 12559 */;
-import TransferOwnershipModalActionCreatorsDefault from "TransferOwnershipModalActionCreators" /* 12564 */;
+import intl8 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import GuildRoleRecord from "GuildRoleRecord" /* 5093 */;
+import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5105 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5123 */;
+import UserUtilsDefault from "UserUtils" /* 5242 */;
+import native2 from "native" /* 5247 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import ToastUtils from "ToastUtils" /* 5898 */;
+import NavigatorHeader2 from "NavigatorHeader" /* 6828 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 7855 */;
+import BotTagDefault from "BotTag" /* 9225 */;
+import useCanToggleCommunicationDisableOnUser from "useCanToggleCommunicationDisableOnUser" /* 12400 */;
+import GuildSettingsModalMembersActionCreatorsDefault from "GuildSettingsModalMembersActionCreators" /* 12404 */;
+import GuildDisableCommunicationActionCreators from "GuildDisableCommunicationActionCreators" /* 12405 */;
+import TransferOwnershipModalActionCreatorsDefault from "TransferOwnershipModalActionCreators" /* 12410 */;
 import react from "react" /* 19 */;
-import GuildRecord from "GuildRecord" /* 4968 */;
-import GuildMemberStore from "GuildMemberStore" /* 5013 */;
-import GuildRoleStore from "GuildRoleStore" /* 5007 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import PermissionStore from "PermissionStore" /* 5033 */;
-import UserStore from "UserStore" /* 1388 */;
-import GuildSettingsModalMembersStore from "GuildSettingsModalMembersStore" /* 12556 */;
+import GuildRecord from "GuildRecord" /* 5053 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import GuildRoleStore from "GuildRoleStore" /* 5092 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
+import UserStore from "UserStore" /* 1389 */;
+import GuildSettingsModalMembersStore from "GuildSettingsModalMembersStore" /* 12402 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let importDefault, navigation;
@@ -48,6 +48,7 @@ let closure_20;
 let metroImportDefault;
 let metroRequire;
 let obj2;
+let obj3;
 class GuildSettingsModalMemberEditScene {
   constructor(guildId) {
     let contentContainerStyle;
@@ -138,9 +139,11 @@ const View = react_native.View;
 const isEveryoneRole = GuildRoleRecord.isEveryoneRole;
 ({ Permissions: closure_15, GuildFeatures: closure_16, GuildSettingsSections: closure_17 } = Constants);
 ({ jsx: closure_18, jsxs: closure_19, Fragment: closure_20 } = Fragment);
-let obj = { form: { flex: 1 }, formContent: { paddingTop: 16 }, stackPadding: obj2, userInfo: { height: 63 }, avatar: { width: 40, height: 40 }, rowLabel: { flexDirection: "row" }, ctaButton: { marginTop: 8, marginBottom: 8 }, actionButtonLeft: { marginRight: 0, marginLeft: 0, paddingRight: 0, paddingLeft: 16 }, actionButtonRight: { marginRight: 0, marginLeft: 0, paddingRight: 16, paddingLeft: 0 }, actionButtonContainer: { flexBasis: "auto" } };
-obj2 = { paddingHorizontal: nativeDefault.modules.mobile.TABLE_ROW_PADDING };
-let closure_21 = createStyles.createLegacyClassComponentStyles(obj);
+let obj = { form: { flex: 1 }, notMember: obj2, formContent: { paddingTop: 16 }, stackPadding: obj3, userInfo: { height: 63 }, avatar: { width: 40, height: 40 }, rowLabel: { flexDirection: "row" }, ctaButton: { marginTop: 8, marginBottom: 8 }, actionButtonLeft: { marginRight: 0, marginLeft: 0, paddingRight: 0, paddingLeft: 16 }, actionButtonRight: { marginRight: 0, marginLeft: 0, paddingRight: 16, paddingLeft: 0 }, actionButtonContainer: { flexBasis: "auto" } };
+obj2 = { padding: nativeDefault.modules.mobile.TABLE_ROW_PADDING };
+const createLegacyClassComponentStyles = createStyles.createLegacyClassComponentStyles;
+obj3 = { paddingHorizontal: nativeDefault.modules.mobile.TABLE_ROW_PADDING };
+let closure_21 = createLegacyClassComponentStyles(obj);
 const PureComponent = react.PureComponent;
 class RolesList extends PureComponent {
   constructor(isEditing) {
@@ -337,13 +340,13 @@ class GuildSettingsModalMemberEdit extends PureComponent2 {
       } else if (isEditing) {
         fn = () => {
           let intl;
-          const obj = { text: intl.string(intl7.t["ETE/oC"]), onPress: self.handleCancelEditMemberRoles };
+          const obj = { text: intl.string(intl8.t["ETE/oC"]), onPress: self.handleCancelEditMemberRoles };
           const HeaderActionButton = HeaderActionButton2.HeaderActionButton;
-          intl = intl7.intl;
+          intl = intl8.intl;
           return closure_18(HeaderActionButton, obj);
         };
       } else if (null != onClose) {
-        let obj = self(7249);
+        let obj = self(6828);
         fn = obj.getHeaderCloseButton(onClose);
       }
       let obj2 = {
@@ -356,10 +359,10 @@ class GuildSettingsModalMemberEdit extends PureComponent2 {
             let v7odxj;
             const obj = { title: formatToPlainString(v7odxj, obj2) };
             const NavigatorHeader = NavigatorHeader2.NavigatorHeader;
-            const intl = intl7.intl;
+            const intl = intl8.intl;
             formatToPlainString = intl.formatToPlainString;
             obj2 = { user: obj3.getName(self.props.user) };
-            v7odxj = intl7.t.v7odxj;
+            v7odxj = intl8.t.v7odxj;
             obj3 = UserUtilsDefault;
             return closure_18(NavigatorHeader, obj);
           }
@@ -369,9 +372,9 @@ class GuildSettingsModalMemberEdit extends PureComponent2 {
       } else if (isEditing) {
         fn2 = () => {
           let intl;
-          const obj = { text: intl.string(intl7.t["R3BPH+"]), onPress: self.handleSaveMemberRoles };
+          const obj = { text: intl.string(intl8.t["R3BPH+"]), onPress: self.handleSaveMemberRoles };
           const HeaderActionButton = HeaderActionButton2.HeaderActionButton;
-          intl = intl7.intl;
+          intl = intl8.intl;
           return closure_18(HeaderActionButton, obj);
         };
       }
@@ -384,6 +387,7 @@ class GuildSettingsModalMemberEdit extends PureComponent2 {
     let TableRow3;
     let TableRow4;
     let TableRow5;
+    let Text;
     let TuAZuW;
     let canBan;
     let canChangeNick;
@@ -398,6 +402,7 @@ class GuildSettingsModalMemberEdit extends PureComponent2 {
     let intl2;
     let intl3;
     let intl4;
+    let intl7;
     let isEditing;
     let items;
     let items1;
@@ -405,17 +410,18 @@ class GuildSettingsModalMemberEdit extends PureComponent2 {
     let member;
     let obj11;
     let obj13;
-    let obj14;
-    let obj20;
-    let obj21;
+    let obj15;
+    let obj18;
+    let obj22;
     let obj23;
-    let obj24;
-    let obj28;
-    let obj9;
-    let tmp19Result5;
-    let tmp19Result6;
-    let tmp19Result7;
-    let tmp19Result8;
+    let obj25;
+    let obj26;
+    let obj3;
+    let obj30;
+    let tmp23Result5;
+    let tmp23Result6;
+    let tmp23Result7;
+    let tmp23Result8;
     let user;
     let yOiJHB;
     const self = this;
@@ -423,91 +429,95 @@ class GuildSettingsModalMemberEdit extends PureComponent2 {
     let str = this.state.nick;
     ({ user, guild, member, editRoles, currentUser, isEditing, canChangeNick, canManageRoles, canKick, canBan, canDisableCommunication } = this.props);
     if (null == member) {
-      return null;
+      const obj2 = { style: tmp.notMember, children: closure_18(Text, obj3) };
+      obj3 = { variant: "body-md/normal", color: "text-muted", children: intl7.string(intl8.t.UsD2YP) };
+      Text = Text_Text.Text;
+      intl7 = intl8.intl;
+      return closure_18(View, obj2);
     } else {
-      const obj2 = { style: tmp.rowLabel, children: items };
-      const obj3 = { variant: "body-sm/medium", children: obj28.getUserTag(user) };
-      const Text = Text_Text.Text;
-      obj28 = UserUtilsDefault;
-      items = [closure_18(Text, obj3), ];
-      let tmp16Result = null;
-      const tmp15 = View;
+      const obj4 = { style: tmp.rowLabel, children: items };
+      const obj5 = { variant: "body-sm/medium", children: obj30.getUserTag(user) };
+      const Text2 = Text_Text.Text;
+      obj30 = UserUtilsDefault;
+      items = [closure_18(Text2, obj5), ];
+      let tmp20Result = null;
+      const tmp19 = View;
       if (user.bot) {
         const obj = { verified: user.isVerifiedBot() };
-        const tmp19Result = BotTagDefault;
-        tmp16Result = tmp16(tmp19Result, obj);
+        const tmp23Result = BotTagDefault;
+        tmp20Result = tmp20(tmp23Result, obj);
       }
-      items[1] = tmp16Result;
+      items[1] = tmp20Result;
       let tmp7 = null;
-      const tmp14Result = closure_19(tmp15, obj2);
+      const tmp18Result = closure_19(tmp19, obj4);
       if (null != member) {
-        let tmp16Result3;
-        const tmp17Result = CommunicationDisabledUtils;
-        const result = tmp17Result.isMemberCommunicationDisabled(member);
-        const TableRowGroup = tmp17(6198).TableRowGroup;
-        const obj4 = { hasIcons: false, children: null };
-        const TableRow = tmp17(6202).TableRow;
-        const obj5 = { variant: "danger", label: null, onPress: null };
-        const intl = tmp17(1112).intl;
+        let tmp20Result3;
+        const tmp21Result = CommunicationDisabledUtils;
+        const result = tmp21Result.isMemberCommunicationDisabled(member);
+        const TableRowGroup = tmp21(6891).TableRowGroup;
+        const obj6 = { hasIcons: false, children: null };
+        const TableRow = tmp21(6800).TableRow;
+        const obj7 = { variant: "danger", label: null, onPress: null };
+        const intl = tmp21(1113).intl;
         const formatToPlainString = intl.formatToPlainString;
-        const t = tmp17(1112).t;
+        const t = tmp21(1113).t;
         if (result) {
           const RuL6o7 = t.RuL6o7;
-          const obj6 = { user: tmp19Result5.getName(user) };
-          tmp19Result5 = UserUtilsDefault;
-          obj5.label = formatToPlainString(RuL6o7, obj6);
-          obj5.onPress = self.handleClearCommunicationDisabled;
-          obj4.children = closure_18(TableRow, obj5);
-          tmp16Result3 = tmp16(TableRowGroup, obj4);
+          const obj8 = { user: tmp23Result5.getName(user) };
+          tmp23Result5 = UserUtilsDefault;
+          obj7.label = formatToPlainString(RuL6o7, obj8);
+          obj7.onPress = self.handleClearCommunicationDisabled;
+          obj6.children = closure_18(TableRow, obj7);
+          tmp20Result3 = tmp20(TableRowGroup, obj6);
         } else {
           const FN7NIS = t.FN7NIS;
-          const obj7 = { user: tmp19Result6.getName(user) };
-          tmp19Result6 = UserUtilsDefault;
-          obj5.label = formatToPlainString(FN7NIS, obj7);
-          obj5.onPress = self.handleSetCommunicationDisabled;
-          obj4.children = closure_18(TableRow, obj5);
-          tmp16Result3 = tmp16(TableRowGroup, obj4);
+          const obj9 = { user: tmp23Result6.getName(user) };
+          tmp23Result6 = UserUtilsDefault;
+          obj7.label = formatToPlainString(FN7NIS, obj9);
+          obj7.onPress = self.handleSetCommunicationDisabled;
+          obj6.children = closure_18(TableRow, obj7);
+          tmp20Result3 = tmp20(TableRowGroup, obj6);
         }
-        tmp7 = tmp16Result3;
+        tmp7 = tmp20Result3;
       }
       const bot = metroRequire(guild, user) || !metroImportDefault(guild, currentUser) || user.bot;
-      let tmp16Result4;
+      let tmp20Result4;
       if (!bot) {
-        const obj8 = { hasIcons: false, children: closure_18(TableRow2, obj9) };
-        const TableRowGroup2 = tmp17(6198).TableRowGroup;
-        obj9 = { variant: "danger", label: intl2.string(intl7.t.Z5s7PM), onPress: self.handleTransferOwnership };
-        TableRow2 = tmp17(6202).TableRow;
-        intl2 = tmp17(1112).intl;
-        tmp16Result4 = tmp16(TableRowGroup2, obj8);
+        const obj10 = { hasIcons: false, children: closure_18(TableRow2, obj11) };
+        const TableRowGroup2 = tmp21(6891).TableRowGroup;
+        obj11 = { variant: "danger", label: intl2.string(intl8.t.Z5s7PM), onPress: self.handleTransferOwnership };
+        TableRow2 = tmp21(6800).TableRow;
+        intl2 = tmp21(1113).intl;
+        tmp20Result4 = tmp20(TableRowGroup2, obj10);
       }
-      const obj10 = { style: tmp.form, contentContainerStyle: items1, children: closure_19(Stack, obj11) };
+      const obj12 = { style: tmp.form, contentContainerStyle: items1, children: closure_19(Stack, obj13) };
       items1 = [tmp.formContent, self.props.contentContainerStyle];
-      const Form = tmp17(8146).Form;
-      obj11 = { style: tmp.stackPadding, spacing: nativeDefault.space.PX_24, children: items2 };
-      Stack = tmp17(6173).Stack;
-      const obj12 = { hasIcons: true, children: closure_18(TableRow3, obj13) };
-      const TableRowGroup3 = tmp17(6198).TableRowGroup;
-      obj13 = { icon: closure_18(native.Avatar, obj14), label: tmp14Result };
-      TableRow3 = tmp17(6202).TableRow;
-      obj14 = { style: tmp.avatar, user, guildId: guild.id };
-      items2 = [closure_18(TableRowGroup3, obj12), , , , , , ];
+      const Form = tmp21(8183).Form;
+      obj13 = { style: tmp.stackPadding, spacing: nativeDefault.space.PX_24, children: items2 };
+      Stack = tmp21(5707).Stack;
+      const obj14 = { hasIcons: true, children: closure_18(TableRow3, obj15) };
+      const TableRowGroup3 = tmp21(6891).TableRowGroup;
+      obj15 = { icon: closure_18(native.Avatar, obj18), label: tmp18Result };
+      TableRow3 = tmp21(6800).TableRow;
+      obj18 = { style: tmp.avatar, user, guildId: guild.id };
+      items2 = [closure_18(TableRowGroup3, obj14), , , , , , ];
       if (!canChangeNick) {
         canChangeNick = currentUser.id === user.id;
       }
       if (canChangeNick) {
-        const obj15 = { label: intl3.string(intl7.t["621LJD"]), value: str, placeholder: intl4.string(intl7.t.h7UKXj), onChange: null, onBlur: null, maxLength: 32, errorMessage: tmp3 };
-        const TextInput = tmp17(7332).TextInput;
-        intl3 = tmp17(1112).intl;
+        const obj19 = { label: intl3.string(intl8.t["621LJD"]), value: str, placeholder: intl4.string(intl8.t.h7UKXj), onChange: null, onBlur: null, maxLength: 32, errorMessage: tmp3 };
+        const TextInput = tmp21(6913).TextInput;
+        intl3 = tmp21(1113).intl;
         if (str == null) {
           str = "";
         }
-        intl4 = tmp17(1112).intl;
+        intl4 = tmp21(1113).intl;
         ({ handleChangeNickname: obj16.onChange, handleSaveNickname: obj16.onBlur } = self);
-        canChangeNick = tmp16(TextInput, obj15);
+        canChangeNick = tmp20(TextInput, obj19);
       }
       items2[1] = canChangeNick;
       if (canManageRoles) {
-        const obj18 = { guild, sortedGuildRoles: tmp2, roles: editRoles, currentUserId: currentUser.id, isEditing, onToggleRole: null, onStartEditing: null };
+        const obj20 = { guild, sortedGuildRoles: tmp2, roles: editRoles, currentUserId: currentUser.id, isEditing, onToggleRole: null, onStartEditing: null };
         const tmp13 = RolesList;
         if (!isEditing) {
           editRoles = member.roles;
@@ -516,7 +526,7 @@ class GuildSettingsModalMemberEdit extends PureComponent2 {
           editRoles = [];
         }
         ({ handleToggleRole: obj17.onToggleRole, handleStartEditingRoles: obj17.onStartEditing } = self);
-        canManageRoles = tmp16(tmp13, obj18);
+        canManageRoles = tmp20(tmp13, obj20);
       }
       items2[2] = canManageRoles;
       if (canDisableCommunication) {
@@ -524,33 +534,33 @@ class GuildSettingsModalMemberEdit extends PureComponent2 {
       }
       items2[3] = canDisableCommunication;
       if (canKick) {
-        const obj19 = { hasIcons: false, children: closure_18(TableRow4, obj20) };
-        const TableRowGroup4 = tmp17(6198).TableRowGroup;
-        obj20 = { variant: "danger", label: formatToPlainString2(yOiJHB, obj21), onPress: self.handleKick };
-        TableRow4 = tmp17(6202).TableRow;
-        const intl5 = tmp17(1112).intl;
+        const obj21 = { hasIcons: false, children: closure_18(TableRow4, obj22) };
+        const TableRowGroup4 = tmp21(6891).TableRowGroup;
+        obj22 = { variant: "danger", label: formatToPlainString2(yOiJHB, obj23), onPress: self.handleKick };
+        TableRow4 = tmp21(6800).TableRow;
+        const intl5 = tmp21(1113).intl;
         formatToPlainString2 = intl5.formatToPlainString;
-        obj21 = { user: tmp19Result7.getName(user) };
-        yOiJHB = tmp17(1112).t.yOiJHB;
-        tmp19Result7 = UserUtilsDefault;
-        canKick = tmp16(TableRowGroup4, obj19);
+        obj23 = { user: tmp23Result7.getName(user) };
+        yOiJHB = tmp21(1113).t.yOiJHB;
+        tmp23Result7 = UserUtilsDefault;
+        canKick = tmp20(TableRowGroup4, obj21);
       }
       items2[4] = canKick;
       if (canBan) {
-        const obj22 = { hasIcons: false, children: closure_18(TableRow5, obj23) };
-        const TableRowGroup5 = tmp17(6198).TableRowGroup;
-        obj23 = { variant: "danger", label: formatToPlainString3(TuAZuW, obj24), onPress: self.handleBan };
-        TableRow5 = tmp17(6202).TableRow;
-        const intl6 = tmp17(1112).intl;
+        const obj24 = { hasIcons: false, children: closure_18(TableRow5, obj25) };
+        const TableRowGroup5 = tmp21(6891).TableRowGroup;
+        obj25 = { variant: "danger", label: formatToPlainString3(TuAZuW, obj26), onPress: self.handleBan };
+        TableRow5 = tmp21(6800).TableRow;
+        const intl6 = tmp21(1113).intl;
         formatToPlainString3 = intl6.formatToPlainString;
-        obj24 = { user: tmp19Result8.getName(user) };
-        TuAZuW = tmp17(1112).t.TuAZuW;
-        tmp19Result8 = UserUtilsDefault;
-        canBan = tmp16(TableRowGroup5, obj22);
+        obj26 = { user: tmp23Result8.getName(user) };
+        TuAZuW = tmp21(1113).t.TuAZuW;
+        tmp23Result8 = UserUtilsDefault;
+        canBan = tmp20(TableRowGroup5, obj24);
       }
       items2[5] = canBan;
-      items2[6] = tmp16Result4;
-      return closure_18(Form, obj10);
+      items2[6] = tmp20Result4;
+      return closure_18(Form, obj12);
     }
   }
 }
@@ -565,7 +575,7 @@ export default function MemberModalEdit(onClose) {
   onClose = onClose.onClose;
   const onRemove = onClose.onRemove;
   ({ guildId, userId } = onClose);
-  let tmp = onRemove(5680)(guildId);
+  let tmp = onRemove(6662)(guildId);
   let closure_2 = tmp;
   const items = [onClose, onRemove, tmp];
   const memo = react.useMemo(() => {
@@ -607,6 +617,6 @@ export default function MemberModalEdit(onClose) {
   let obj = { screens: memo, initialRouteName: constants3.MEMBER_EDIT, initialRouteStack: items1 };
   items1 = [{ name: constants3.MEMBER_EDIT, params: { userId } }];
   const obj2 = { name: constants3.MEMBER_EDIT, params: { userId } };
-  return closure_18(onClose(7413).Navigator, obj);
+  return closure_18(onClose(7312).Navigator, obj);
 };
 export { GuildSettingsModalMemberEditScene };

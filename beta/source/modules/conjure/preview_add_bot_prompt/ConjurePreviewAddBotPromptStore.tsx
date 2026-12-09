@@ -1,9 +1,9 @@
-// Module ID: 7763
-// Function ID: 7764
+// Module ID: 7811
+// Function ID: 7812
 // Name: ConjurePreviewAddBotPromptStore
 // Dependencies: [504, 572, 2]
 
-// Module 7763 (ConjurePreviewAddBotPromptStore)
+// Module 7811 (ConjurePreviewAddBotPromptStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
@@ -30,17 +30,22 @@ const obj = {
     if (value != null) {
       id = value.id;
     }
-    if (id == null) {
-      id = null;
-    }
     let id1;
     if (_prompt != null) {
       id1 = _prompt.id;
     }
-    if (id1 == null) {
-      id1 = null;
-    }
     let flag = id !== id1;
+    if (!flag) {
+      let reason;
+      if (value != null) {
+        reason = value.reason;
+      }
+      let reason1;
+      if (_prompt != null) {
+        reason1 = _prompt.reason;
+      }
+      flag = reason !== reason1;
+    }
     if (flag) {
       if (null == _prompt) {
         map.delete(projectId);

@@ -1,21 +1,21 @@
-// Module ID: 18306
-// Function ID: 18307
+// Module ID: 18678
+// Function ID: 18679
 // Name: TopSoundboardSoundsActionCreators
-// Dependencies: [1388, 6981, 6982, 1071, 5152, 572, 1286, 2]
+// Dependencies: [1389, 5395, 15868, 1071, 5237, 572, 1287, 2]
 // Exports: fetchTopSoundboardSounds, maybeFetchTopSoundboardSoundsByGuild
 
-// Module 18306 (TopSoundboardSoundsActionCreators)
+// Module 18678 (TopSoundboardSoundsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import UserStore from "UserStore" /* 1388 */;
-import SoundboardStore from "SoundboardStore" /* 6981 */;
-import TopSoundboardSoundStore from "TopSoundboardSoundStore" /* 6982 */;
+import UserStore from "UserStore" /* 1389 */;
+import SoundboardStore from "SoundboardStore" /* 5395 */;
+import TopSoundboardSoundStore from "TopSoundboardSoundStore" /* 15868 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-const f114970 = (body) => {
+const f116450 = (body) => {
   let mapped;
   const items = body.body.items;
   const obj = { type: "TOP_SOUNDBOARD_SOUNDS_FETCH_SUCCESS", guildId, topSoundsMetadata: mapped.sort((rank, rank2) => rank.rank - rank2.rank) };
@@ -24,7 +24,7 @@ const f114970 = (body) => {
   mapped = items.map((soundId) => ({ soundId: soundId.sound_id, rank: soundId.sound_rank }));
   return dispatch(obj);
 };
-const f114971 = () => {
+const f116451 = () => {
   const obj = DispatcherDefault;
   const obj2 = { type: "TOP_SOUNDBOARD_SOUNDS_FETCH_FAILURE", guildId };
   return obj.dispatch(obj2);
@@ -51,11 +51,11 @@ export function maybeFetchTopSoundboardSoundsByGuild(id) {
           let obj2 = DispatcherDefault;
           const obj3 = { type: "TOP_SOUNDBOARD_SOUNDS_FETCH", guildId: id };
           obj2.dispatch(obj3);
-          const HTTP = tmp2(1286).HTTP;
+          const HTTP = tmp2(1287).HTTP;
           const get = HTTP.get;
           const obj4 = { url: Endpoints.TOP_SOUNDBOARD_SOUNDS_FOR_GUILD(id), oldFormErrors: true, rejectWithError: true };
           const value = get(obj4);
-          value.then(f114970, f114971);
+          value.then(f116450, f116451);
         }
       }
     }
@@ -69,10 +69,10 @@ export function fetchTopSoundboardSounds(guildId) {
     const obj3 = { type: "TOP_SOUNDBOARD_SOUNDS_FETCH", guildId };
     const obj2 = DispatcherDefault;
     obj2.dispatch(obj3);
-    const HTTP = tmp(1286).HTTP;
+    const HTTP = tmp(1287).HTTP;
     const get = HTTP.get;
     const obj4 = { url: Endpoints.TOP_SOUNDBOARD_SOUNDS_FOR_GUILD(guildId), oldFormErrors: true, rejectWithError: true };
     const value = get(obj4);
-    value.then(f114970, f114971);
+    value.then(f116450, f116451);
   }
 }

@@ -1,16 +1,16 @@
-// Module ID: 8587
-// Function ID: 8588
+// Module ID: 9131
+// Function ID: 9132
 // Name: DefaultChannelThresholdUtils
-// Dependencies: [5, 4972, 7513, 7514, 1071, 7512, 7519, 1083, 6104, 1112, 2]
+// Dependencies: [5, 5057, 7412, 7413, 1071, 7411, 7418, 1083, 5615, 1113, 2]
 // Exports: checkChattableChannelThresholdMetAfterChannelPermissionDeny, isDefaultChannelThresholdMetAfterDelete
 
-// Module 8587 (DefaultChannelThresholdUtils)
+// Module 9131 (DefaultChannelThresholdUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import GuildOnboardingPromptsActionCreators from "GuildOnboardingPromptsActionCreators" /* 7512 */;
-import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 7514 */;
+import GuildOnboardingPromptsActionCreators from "GuildOnboardingPromptsActionCreators" /* 7411 */;
+import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 7413 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7513 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7412 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

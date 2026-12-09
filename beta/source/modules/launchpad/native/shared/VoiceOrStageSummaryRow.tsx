@@ -1,17 +1,17 @@
-// Module ID: 19442
-// Function ID: 19443
+// Module ID: 19812
+// Function ID: 19813
 // Name: VoiceOrStageSummaryRow
-// Dependencies: [19, 17, 21, 5101, 575, 19057, 5692, 1187, 19052, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 19418, 5708, 1188, 19413, 2]
 
-// Module 19442 (VoiceOrStageSummaryRow)
+// Module 19812 (VoiceOrStageSummaryRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1187 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19057 */;
+import native from "native" /* 1188 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19418 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -19,7 +19,7 @@ let dependencyMap;
 let closure_4;
 let hasOwnProperty;
 let tmp;
-const AssetRegistryDefault = tmp(19052);
+const AssetRegistryDefault = tmp(19413);
 const View = react_native.View;
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
 let closure_6 = createStyles.createStyles((height) => {
@@ -111,11 +111,11 @@ const memoResult = react.memo(function VoiceOrStageSummaryRow(arg0) {
     obj4 = { style: items3, children: items4 };
     items3 = [, ];
     ({ badge: arr4[0], audienceBadge: arr4[1] } = tmp4);
-    let obj5 = { size: max(1187).Icon.Sizes.CUSTOM, style: { height: 14, width: 14 }, source: AssetRegistryDefault };
-    const Icon = max(1187).Icon;
+    let obj5 = { size: max(1188).Icon.Sizes.CUSTOM, style: { height: 14, width: 14 }, source: AssetRegistryDefault };
+    const Icon = max(1188).Icon;
     items4 = [tmp8(Icon, obj5), ];
     let obj6 = { variant: "body-sm/semibold", style: { marginLeft: 4 }, children: audienceCount };
-    items4[1] = closure_4(max(5692).Text, obj6);
+    items4[1] = closure_4(max(5708).Text, obj6);
     tmp8Result = tmp8(tmp6, obj3);
   }
   items1[1] = tmp8Result;

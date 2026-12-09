@@ -1,10 +1,10 @@
-// Module ID: 6024
-// Function ID: 6025
+// Module ID: 5518
+// Function ID: 5519
 // Name: WebStreamingOptimizationsExperiment
-// Dependencies: [1452, 2]
+// Dependencies: [1454, 2]
 
-// Module 6024 (WebStreamingOptimizationsExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 5518 (WebStreamingOptimizationsExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

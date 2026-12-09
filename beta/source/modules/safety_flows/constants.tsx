@@ -1,11 +1,12 @@
-// Module ID: 20477
-// Function ID: 20478
+// Module ID: 20347
+// Function ID: 20348
 // Name: constants
 // Dependencies: [2]
 
-// Module 20477 (constants)
+// Module 20347 (constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/safety_flows/constants.tsx");
 
 export const SAFETY_FLOWS_MODAL_KEY = "SAFETY_FLOWS_MODAL_KEY";
+export const LEGACY_REQUIRED_ACTIONS_LOCATION_NATIVE = "modal-manager-verification";

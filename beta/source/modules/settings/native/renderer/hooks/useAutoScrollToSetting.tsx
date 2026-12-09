@@ -1,13 +1,13 @@
-// Module ID: 16265
-// Function ID: 16266
+// Module ID: 16615
+// Function ID: 16616
 // Name: useAutoScrollToSetting
-// Dependencies: [19, 16258, 12031, 16092, 16260, 1502, 2]
+// Dependencies: [19, 16608, 11777, 16432, 16610, 1505, 2]
 // Exports: useAutoScrollToSearchResultSetting
 
-// Module 16265 (useAutoScrollToSetting)
-import SettingRendererConstants from "SettingRendererConstants" /* 12031 */;
+// Module 16615 (useAutoScrollToSetting)
+import SettingRendererConstants from "SettingRendererConstants" /* 11777 */;
 import react from "react" /* 19 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 16258 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 16608 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -31,8 +31,8 @@ export function useAutoScrollToSearchResultSetting(ref, memo, scrollTarget) {
   let flag = false;
   if (null != current) {
     flag = false;
-    if (tmp(16092).SETTING_RENDERER_CONFIG[current].type !== current.ROUTE) {
-      const tmpResult = tmp(16260);
+    if (tmp(16432).SETTING_RENDERER_CONFIG[current].type !== current.ROUTE) {
+      const tmpResult = tmp(16610);
       let initialScrollIndex = tmpResult.getInitialScrollIndex(current, memo);
       flag = 0 !== initialScrollIndex && 1 !== initialScrollIndex;
       const tmp7 = 0 !== initialScrollIndex && 1 !== initialScrollIndex;

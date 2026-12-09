@@ -1,12 +1,12 @@
-// Module ID: 19524
-// Function ID: 19525
+// Module ID: 19889
+// Function ID: 19890
 // Name: EventBannerStore
-// Dependencies: [4956, 504, 572, 2]
+// Dependencies: [5041, 504, 572, 2]
 
-// Module 19524 (EventBannerStore)
+// Module 19889 (EventBannerStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 4956 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5041 */;
 import size from "module_2" /* 2 */;
 
 const GuildScheduledEventStatus = GuildScheduledEventsConstants.GuildScheduledEventStatus;

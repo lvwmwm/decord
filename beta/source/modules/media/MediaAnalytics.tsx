@@ -1,12 +1,12 @@
-// Module ID: 12600
-// Function ID: 12601
+// Module ID: 12446
+// Function ID: 12447
 // Name: MediaAnalytics
-// Dependencies: [1071, 1257, 2]
+// Dependencies: [1071, 1258, 2]
 // Exports: logMediaAttachmentPlaybackEnded, logMediaAttachmentPlaybackStarted
 
-// Module 12600 (MediaAnalytics)
+// Module 12446 (MediaAnalytics)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

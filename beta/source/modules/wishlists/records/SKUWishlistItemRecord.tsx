@@ -1,12 +1,12 @@
-// Module ID: 11181
-// Function ID: 11182
+// Module ID: 8726
+// Function ID: 8727
 // Name: SKUWishlistItemRecord
-// Dependencies: [2168, 11178, 2]
+// Dependencies: [2172, 8723, 2]
 // Exports: isSKUWishlistItemRecord
 
-// Module 11181 (SKUWishlistItemRecord)
-import SKURecord from "SKURecord" /* 2168 */;
-import BaseWishlistItemRecord from "BaseWishlistItemRecord" /* 11178 */;
+// Module 8726 (SKUWishlistItemRecord)
+import SKURecord from "SKURecord" /* 2172 */;
+import BaseWishlistItemRecord from "BaseWishlistItemRecord" /* 8723 */;
 import size from "module_2" /* 2 */;
 
 class SKUWishlistItemRecord extends BaseWishlistItemRecord {

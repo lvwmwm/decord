@@ -1,10 +1,10 @@
 // Module ID: 4035
 // Function ID: 4036
 // Name: AssetRegistry
-// Dependencies: [1118]
+// Dependencies: [1119]
 
 // Module 4035 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1118 */;
+import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL3Byb21vdGlvbnMvdGhpcmRfcGFydHk=", scales: [1], hash: "2b3042d1d777d249214f28be89932917", name: "zh-TW.messages.2b3042d1d777d249214f28be89932917.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL3lvdXR1YmVfM3Bw", scales: [1], hash: "8ab27b8d6f1386e9f086e0ff148bca18", name: "no.messages.8ab27b8d6f1386e9f086e0ff148bca18.compiled.messages", type: "jsona" });

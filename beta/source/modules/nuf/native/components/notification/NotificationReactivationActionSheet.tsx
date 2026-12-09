@@ -1,22 +1,22 @@
-// Module ID: 19913
-// Function ID: 19914
+// Module ID: 20283
+// Function ID: 20284
 // Name: NotificationReactivationActionSheet
-// Dependencies: [19, 17, 13450, 1071, 21, 5101, 575, 1257, 13451, 5315, 5329, 5788, 19914, 5692, 1112, 6921, 5699, 2]
+// Dependencies: [19, 17, 13309, 1071, 21, 5186, 575, 1258, 13310, 5617, 7596, 5904, 20284, 5708, 1113, 6038, 5722, 2]
 // Exports: default
 
-// Module 19913 (NotificationReactivationActionSheet)
+// Module 20283 (NotificationReactivationActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
-import FastImageDefault from "FastImage" /* 5788 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13450 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13451 */;
-import AssetRegistryDefault from "AssetRegistry" /* 19914 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13309 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13310 */;
+import AssetRegistryDefault from "AssetRegistry" /* 20284 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -61,34 +61,34 @@ export default function NotificationReactivationActionSheet(location) {
   const callback1 = react.useCallback(() => {
     const SKIP_STEP = EventActionType.SKIP_STEP;
     const obj = AnalyticsUtilsDefault;
-    const obj2 = { action_type: SKIP_STEP, action_location: _location, permission_granted: "t" };
+    const obj2 = { action_type: SKIP_STEP, action_location: _location, permission_granted: "fileFinishedImporting" };
     obj.track(AnalyticEvents.NOTIFICATION_PERMISSION_PREPROMPT_ACKED, obj2);
     const obj3 = ActionSheetActionCreatorsDefault;
     obj3.hideActionSheet();
   }, items1);
   let obj = { children: closure_8(View, obj2) };
   obj2 = { style: tmp.container, children: items2 };
-  const BottomSheet = _location(5329).BottomSheet;
+  const BottomSheet = _location(7596).BottomSheet;
   let obj3 = { style: tmp.image, source: AssetRegistryDefault, resizeMode: "contain" };
   const tmp4 = FastImageDefault;
   items2 = [closure_7(tmp4, obj3), , , ];
-  const obj4 = { style: tmp.title, variant: "heading-xl/semibold", accessibilityRole: "header", children: intl.string(_location(1112).t.a4bgO0) };
-  const Text = _location(5692).Text;
-  intl = _location(1112).intl;
+  const obj4 = { style: tmp.title, variant: "heading-xl/semibold", accessibilityRole: "header", children: intl.string(_location(1113).t.a4bgO0) };
+  const Text = _location(5708).Text;
+  intl = _location(1113).intl;
   items2[1] = closure_7(Text, obj4);
-  const obj5 = { style: tmp.subtitle, variant: "body-sm/medium", color: "text-default", children: intl2.string(_location(1112).t["rW5gw/"]) };
-  const Text2 = _location(5692).Text;
-  intl2 = _location(1112).intl;
+  const obj5 = { style: tmp.subtitle, variant: "body-sm/medium", color: "text-default", children: intl2.string(_location(1113).t["rW5gw/"]) };
+  const Text2 = _location(5708).Text;
+  intl2 = _location(1113).intl;
   items2[2] = closure_7(Text2, obj5);
   const obj6 = { style: tmp.buttons, children: items3 };
-  const ButtonGroup = _location(6921).ButtonGroup;
-  const obj7 = { text: intl3.string(_location(1112).t.a4bgO0), onPress: callback };
-  const Button = _location(5699).Button;
-  intl3 = _location(1112).intl;
+  const ButtonGroup = _location(6038).ButtonGroup;
+  const obj7 = { text: intl3.string(_location(1113).t.a4bgO0), onPress: callback };
+  const Button = _location(5722).Button;
+  intl3 = _location(1113).intl;
   items3 = [closure_7(Button, obj7), ];
-  const obj8 = { text: intl4.string(_location(1112).t["/L3kom"]), onPress: callback1, variant: "secondary" };
-  const Button2 = _location(5699).Button;
-  intl4 = _location(1112).intl;
+  const obj8 = { text: intl4.string(_location(1113).t["/L3kom"]), onPress: callback1, variant: "secondary" };
+  const Button2 = _location(5722).Button;
+  intl4 = _location(1113).intl;
   items3[1] = closure_7(Button2, obj8);
   items2[3] = closure_8(ButtonGroup, obj6);
   return closure_7(BottomSheet, obj);

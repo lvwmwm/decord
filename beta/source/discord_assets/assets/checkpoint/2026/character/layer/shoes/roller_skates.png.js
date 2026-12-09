@@ -1,8 +1,8 @@
-// Module ID: 6551
-// Function ID: 6552
+// Module ID: 6215
+// Function ID: 6216
 // Dependencies: [2]
 
-// Module 6551
+// Module 6215
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/shoes/roller_skates.png.js");

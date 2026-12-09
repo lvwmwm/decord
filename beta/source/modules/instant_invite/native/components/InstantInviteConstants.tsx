@@ -1,39 +1,39 @@
-// Module ID: 10517
-// Function ID: 10518
+// Module ID: 10677
+// Function ID: 10678
 // Name: components/InstantInviteConstants
-// Dependencies: [17, 10494, 1071, 10518, 8655, 575, 1112, 10488, 10521, 5798, 10522, 1627, 10523, 5315, 10524, 2121, 10499, 1380, 10542, 10543, 8472, 8303, 6105, 10544, 10545, 10546, 10547, 10548, 10549, 10550, 10551, 2]
+// Dependencies: [17, 10657, 1071, 10678, 9192, 575, 1113, 10652, 10644, 5914, 10681, 1630, 10682, 5617, 10683, 2124, 10651, 1381, 10701, 10702, 5890, 6009, 5616, 10703, 10704, 10705, 10706, 10707, 10708, 10709, 10710, 2]
 
-// Module 10517 (components/InstantInviteConstants)
+// Module 10677 (components/InstantInviteConstants)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1112 */;
-import asyncRequire from "asyncRequire" /* 2121 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
-import AssetRegistryDefault from "AssetRegistry" /* 5798 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6105 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 8303 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 8655 */;
-import getInviteURLDefault from "getInviteURL" /* 10499 */;
-import ShareDefault from "Share" /* 10518 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 10521 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 10522 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 10523 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 10542 */;
-import AssetRegistryDefault7 from "AssetRegistry" /* 10543 */;
-import AssetRegistryDefault8 from "AssetRegistry" /* 10544 */;
-import AssetRegistryDefault9 from "AssetRegistry" /* 10545 */;
-import AssetRegistryDefault10 from "AssetRegistry" /* 10546 */;
-import AssetRegistryDefault11 from "AssetRegistry" /* 10547 */;
-import AssetRegistryDefault12 from "AssetRegistry" /* 10548 */;
-import AssetRegistryDefault13 from "AssetRegistry" /* 10549 */;
-import AssetRegistryDefault14 from "AssetRegistry" /* 10550 */;
-import AssetRegistryDefault15 from "AssetRegistry" /* 10551 */;
-import InstantInviteConstants from "InstantInviteConstants" /* 10494 */;
+import intl2 from "intl" /* 1113 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5616 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import AssetRegistryDefault from "AssetRegistry" /* 5914 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6009 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 9192 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 10644 */;
+import getInviteURLDefault from "getInviteURL" /* 10651 */;
+import ShareDefault from "Share" /* 10678 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 10681 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 10682 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 10701 */;
+import AssetRegistryDefault7 from "AssetRegistry" /* 10702 */;
+import AssetRegistryDefault8 from "AssetRegistry" /* 10703 */;
+import AssetRegistryDefault9 from "AssetRegistry" /* 10704 */;
+import AssetRegistryDefault10 from "AssetRegistry" /* 10705 */;
+import AssetRegistryDefault11 from "AssetRegistry" /* 10706 */;
+import AssetRegistryDefault12 from "AssetRegistry" /* 10707 */;
+import AssetRegistryDefault13 from "AssetRegistry" /* 10708 */;
+import AssetRegistryDefault14 from "AssetRegistry" /* 10709 */;
+import AssetRegistryDefault15 from "AssetRegistry" /* 10710 */;
+import InstantInviteConstants from "InstantInviteConstants" /* 10657 */;
 import Constants from "Constants" /* 1071 */;
-import MetaQuestUtils_mod from "MetaQuestUtils" /* 1627 */;
-import PlatformUtils_mod from "PlatformUtils" /* 1380 */;
-import DCDSendUtils_mod from "DCDSendUtils" /* 8472 */;
-import InstantInviteUtils_mod from "instant_invite/InstantInviteUtils" /* 10488 */;
+import MetaQuestUtils_mod from "MetaQuestUtils" /* 1630 */;
+import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
+import DCDSendUtils_mod from "DCDSendUtils" /* 5890 */;
+import InstantInviteUtils_mod from "instant_invite/InstantInviteUtils" /* 10652 */;
 import size from "module_2" /* 2 */;
 
 let DCDSendUtils;
@@ -108,7 +108,7 @@ const obj4 = {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     ActionSheetActionCreatorsDefault;
     const obj = { link: getInviteURLDefault(code), location: _location, channel };
-    const tmp2 = asyncRequire(10524, dependencyMap.paths);
+    const tmp2 = asyncRequire(10683, dependencyMap.paths);
     const combined = "InstantInviteQRCodeActionSheet-" + code;
     openLazy(tmp2, combined, obj, "stack");
   }
@@ -132,14 +132,14 @@ const obj5 = {
     const code = channel.code;
     ({ message, location: _location } = channel);
     let tmp = channel;
-    let obj = channel(10488);
+    let obj = channel(10652);
     obj.trackOptionClicked(code, channel, constants.SMS, _location);
-    let obj2 = channel(1380);
+    let obj2 = channel(1381);
     if (obj2.isIOS()) {
-      let obj3 = code(5315);
+      let obj3 = code(5617);
       obj3.hideActionSheet();
     }
-    const tmpResult = tmp(8472);
+    const tmpResult = tmp(5890);
     tmpResult.sendSMS({ body: message }, (arg0, arg1, arg2) => {
       let id;
       let intl;
@@ -198,14 +198,14 @@ const obj6 = {
     const code = channel.code;
     ({ message, location: _location } = channel);
     let tmp = channel;
-    let obj = channel(10488);
+    let obj = channel(10652);
     obj.trackOptionClicked(code, channel, constants.EMAIL, _location);
-    let obj2 = channel(1380);
+    let obj2 = channel(1381);
     if (obj2.isIOS()) {
-      let obj3 = code(5315);
+      let obj3 = code(5617);
       obj3.hideActionSheet();
     }
-    const tmpResult = tmp(8472);
+    const tmpResult = tmp(5890);
     tmpResult.sendMail({ subject: "", body: message }, (arg0, arg1, arg2, arg3) => {
       let id;
       let intl;

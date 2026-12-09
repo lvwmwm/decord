@@ -1,21 +1,21 @@
-// Module ID: 7822
-// Function ID: 7823
+// Module ID: 7868
+// Function ID: 7869
 // Name: TwoWayLinkPreConnect
-// Dependencies: [32, 5, 19, 17, 1071, 21, 3, 5101, 7590, 7823, 7818, 5780, 1380, 6428, 38, 5663, 572, 5788, 5692, 1112, 7538, 5699, 2]
+// Dependencies: [32, 5, 19, 17, 1071, 21, 3, 5186, 7633, 7869, 7864, 5896, 1381, 7634, 38, 5718, 572, 5904, 5708, 1113, 7568, 5722, 2]
 // Exports: TwoWayLinkPreConnect
 
-// Module 7822 (TwoWayLinkPreConnect)
+// Module 7868 (TwoWayLinkPreConnect)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7590 */;
-import TwoWayLinkType from "TwoWayLinkType" /* 7823 */;
+import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7633 */;
+import TwoWayLinkType from "TwoWayLinkType" /* 7869 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let _undefined, c5, callbackState;
@@ -162,7 +162,7 @@ export function TwoWayLinkPreConnect(platformType) {
             obj = platformType(onNext[12]);
             const tmp10 = platformType;
             if (obj.isAndroid()) {
-              IN_APP = tmp14.CHROME;
+              IN_APP = tmp14.EXTERNAL;
             } else {
               IN_APP = tmp14.IN_APP;
             }

@@ -1,21 +1,21 @@
-// Module ID: 16828
-// Function ID: 16829
+// Module ID: 17185
+// Function ID: 17186
 // Name: PremiumRewardGradient
-// Dependencies: [19, 17, 21, 5101, 5098, 575, 5665, 5310, 5109, 5656, 7289, 2]
+// Dependencies: [19, 17, 21, 5186, 5183, 575, 5699, 5996, 5194, 5735, 6868, 2]
 // Exports: default
 
-// Module 16828 (PremiumRewardGradient)
+// Module 17185 (PremiumRewardGradient)
 import nativeDefault from "native" /* 575 */;
-import design_shared from "design/shared" /* 5109 */;
-import useThemeDefault from "useTheme" /* 5310 */;
-import LinearGradientDefault from "LinearGradient" /* 5656 */;
-import useToken from "useToken" /* 5665 */;
-import _modDef7289 from "module_7289" /* 7289 */;
+import design_shared from "design/shared" /* 5194 */;
+import useToken from "useToken" /* 5699 */;
+import LinearGradientDefault from "LinearGradient" /* 5735 */;
+import useThemeDefault from "useTheme" /* 5996 */;
+import _modDef6868 from "module_6868" /* 6868 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
-import ColorUtils_mod from "ColorUtils" /* 5098 */;
+import createStyles_mod from "createStyles" /* 5186 */;
+import ColorUtils_mod from "ColorUtils" /* 5183 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -95,7 +95,7 @@ function PremiumRewardGlowGradient(arg0) {
   const items2 = [tmp.glow, ];
   let glowLight = !isThemeDarkResult;
   const tmp10 = hasOwnProperty;
-  const tmp12 = _modDef7289;
+  const tmp12 = _modDef6868;
   const tmp9 = metroImportDefault;
   if (!isThemeDarkResult) {
     glowLight = tmp.glowLight;

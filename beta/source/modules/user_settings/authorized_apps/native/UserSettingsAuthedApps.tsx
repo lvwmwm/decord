@@ -1,26 +1,27 @@
-// Module ID: 16526
-// Function ID: 16527
+// Module ID: 16881
+// Function ID: 16882
 // Name: UserSettingsAuthedApps
-// Dependencies: [19, 17, 6447, 1071, 21, 5101, 575, 7793, 8605, 14798, 5805, 504, 1503, 7575, 5692, 1112, 1502, 6202, 8596, 7405, 7409, 2]
+// Dependencies: [19, 17, 7552, 1071, 21, 5186, 575, 7839, 9149, 15063, 5921, 504, 1506, 7618, 5708, 1113, 1505, 6800, 9140, 7304, 7308, 2]
 // Exports: AuthorizedAppRow, AuthorizedAppsEmpty, AuthorizedAppsHeader, DisclosureIcon, useAuthorizedApps
 
-// Module 16526 (UserSettingsAuthedApps)
+// Module 16881 (UserSettingsAuthedApps)
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5805 */;
-import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 6447 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7405 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7409 */;
-import applications from "applications" /* 7793 */;
-import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 8596 */;
-import GlobeEarthIcon from "GlobeEarthIcon" /* 8605 */;
-import EmbedIcon from "EmbedIcon" /* 14798 */;
+import intl3 from "intl" /* 1113 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5921 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7304 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7308 */;
+import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7552 */;
+import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7618 */;
+import applications from "applications" /* 7839 */;
+import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9140 */;
+import GlobeEarthIcon from "GlobeEarthIcon" /* 9149 */;
+import EmbedIcon from "EmbedIcon" /* 15063 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const AuthorizedAppsStore = AuthorizedAppsStore2;
@@ -70,6 +71,7 @@ export function DisclosureIcon(disclosure) {
 }
 export function useAuthorizedApps() {
   let appAuthTokens;
+  let items1;
   let obj = appAuthTokens(504);
   let items = [AuthorizedAppsStore];
   const stateFromStoresObject = obj.useStateFromStoresObject(items, () => {
@@ -78,31 +80,28 @@ export function useAuthorizedApps() {
   });
   appAuthTokens = stateFromStoresObject.appAuthTokens;
   const fetchState = stateFromStoresObject.fetchState;
-  const obj2 = appAuthTokens(1503);
+  const obj2 = appAuthTokens(1506);
   const focusEffect = obj2.useFocusEffect(react.useCallback(() => {
-    const obj = closure_1(dependencyMap[13]);
+    const obj = AuthorizedAppsActionCreatorsDefault;
     return obj.fetch();
   }, []));
-  let closure_1 = tmp3;
-  const items1 = [appAuthTokens, tmp3];
-  const obj3 = {
-    loading: fetchState !== FetchState.FETCHED,
-    apps: react.useMemo(() => {
-      let sorted;
-      const items = [];
-      if (closure_1) {
-        sorted = items;
-      } else {
-        HermesBuiltin.arraySpread(items, appAuthTokens, 0);
-        sorted = items.sort((id, id2) => {
-          const NumberResult = Number(id2.id);
-          return NumberResult - Number(id.id);
-        });
-      }
-      return sorted;
+  let tmp3 = 0 === appAuthTokens.length;
+  const obj3 = react;
+  if (tmp3) {
+    tmp3 = fetchState !== FetchState.FETCHED;
+  }
+  const obj4 = {
+    loading: tmp3,
+    apps: obj3.useMemo(() => {
+      const items = [...appAuthTokens];
+      return items.sort((id, id2) => {
+        const NumberResult = Number(id2.id);
+        return NumberResult - Number(id.id);
+      });
     }, items1)
   };
-  return obj3;
+  items1 = [appAuthTokens];
+  return obj4;
 }
 export function AuthorizedAppsHeader() {
   let intl;
@@ -143,7 +142,7 @@ export function AuthorizedAppRow(app) {
   let start;
   app = app.app;
   ({ start, end } = app);
-  let obj = app(1502);
+  let obj = app(1505);
   importDefault = obj.useNavigation();
   let obj2 = {
     icon: closure_10(TableRowApplicationIconDefault, obj3),
@@ -163,7 +162,7 @@ export function AuthorizedAppRow(app) {
     start,
     end
   };
-  const TableRow = app(6202).TableRow;
+  const TableRow = app(6800).TableRow;
   obj3 = { application: app.application };
   return closure_10(TableRow, obj2);
 }

@@ -1,10 +1,10 @@
-// Module ID: 20114
-// Function ID: 20115
+// Module ID: 20488
+// Function ID: 20489
 // Name: SoundboardRecordingSession
-// Dependencies: [5, 13027, 2]
+// Dependencies: [5, 12872, 2]
 
-// Module 20114 (SoundboardRecordingSession)
-import VoiceMessageConstants from "VoiceMessageConstants" /* 13027 */;
+// Module 20488 (SoundboardRecordingSession)
+import VoiceMessageConstants from "VoiceMessageConstants" /* 12872 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -50,22 +50,19 @@ class SoundboardRecordingSession {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              if ("starting" === obj.status) {
-                obj.isWanted = true;
-              }
-              if ("starting" === obj.status) {
-                obj.isInDeleteZone = false;
-              }
-              if ("idle" === obj.status) {
+              const tmp4 = "idle" !== obj.status && "starting" !== obj5.status;
+              if (!tmp4) {
                 obj.isWanted = true;
                 obj.isInDeleteZone = false;
-                if ("off" === obj.engineState) {
-                  c1 = 1;
-                  c0 = 1;
-                  const obj4 = { value: obj.beginTake(), done: false };
-                  return obj4;
-                } else {
-                  obj.hasQueuedStart = true;
+                if ("starting" !== obj.status) {
+                  if ("off" === obj.engineState) {
+                    c1 = 1;
+                    c0 = 1;
+                    const obj4 = { value: obj.beginTake(), done: false };
+                    return obj4;
+                  } else {
+                    obj.hasQueuedStart = true;
+                  }
                 }
               }
             }
@@ -79,9 +76,9 @@ class SoundboardRecordingSession {
           }
           c0 = 3;
           return { value: "JSON", done: null };
-        } catch (tmp4) {
+        } catch (tmp5) {
           c0 = 3;
-          throw tmp4;
+          throw tmp5;
         }
       }
     });

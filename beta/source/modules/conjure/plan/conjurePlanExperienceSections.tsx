@@ -1,23 +1,23 @@
-// Module ID: 18873
-// Function ID: 18874
+// Module ID: 19230
+// Function ID: 19231
 // Name: conjurePlanExperienceSections
-// Dependencies: [4284, 1112, 18863, 18874, 18864, 2]
+// Dependencies: [4338, 1113, 19220, 19231, 19221, 2]
 // Exports: conjurePlanDisplayedSections, conjurePlanExperienceIsApp, conjurePlanExperienceKindLabel, conjurePlanExperienceKindNote, conjurePlanFrameFeatures, conjurePlanRequirementGroups, conjurePlanRequirementsSectionId
 
-// Module 18873 (conjurePlanExperienceSections)
-import intl4 from "intl" /* 1112 */;
-import _modDef4284 from "module_4284" /* 4284 */;
-import conjurePlanFormat from "conjurePlanFormat" /* 18864 */;
-import PermissionSpecUtilsDefault from "PermissionSpecUtils" /* 18874 */;
+// Module 19230 (conjurePlanExperienceSections)
+import intl4 from "intl" /* 1113 */;
+import _modDef4338 from "module_4338" /* 4338 */;
+import conjurePlanFormat from "conjurePlanFormat" /* 19221 */;
+import PermissionSpecUtilsDefault from "PermissionSpecUtils" /* 19231 */;
 import size from "module_2" /* 2 */;
 
 let changes, set;
 
 let obj3;
-let obj = { frame: _modDef4284.Z2bt4u, bot: _modDef4284.EbvC13, commands: _modDef4284.EbvC13, automod: _modDef4284.tiMvei };
-let obj2 = { user_widget: obj3, overlay_widget: { server: _modDef4284.nUcjJ1, personal: _modDef4284.RDpKqP } };
-obj3 = { server: _modDef4284.VlI3et, personal: _modDef4284.njJ4YL };
-({ server: _modDef4284.nUcjJ1, personal: _modDef4284.RDpKqP });
+let obj = { frame: _modDef4338.Z2bt4u, bot: _modDef4338.EbvC13, commands: _modDef4338.EbvC13, automod: _modDef4338.tiMvei };
+let obj2 = { user_widget: obj3, overlay_widget: { server: _modDef4338.nUcjJ1, personal: _modDef4338.RDpKqP } };
+obj3 = { server: _modDef4338.VlI3et, personal: _modDef4338.njJ4YL };
+({ server: _modDef4338.nUcjJ1, personal: _modDef4338.RDpKqP });
 const result = size.fileFinishedImporting("modules/conjure/plan/conjurePlanExperienceSections.tsx");
 
 export function conjurePlanExperienceIsApp(experience) {
@@ -27,7 +27,7 @@ export function conjurePlanExperienceKindLabel(experience, inServer) {
   const tmp = "frame" === experience.kind && true !== experience.game;
   if (tmp) {
     const intl3 = intl4.intl;
-    return intl3.string(_modDef4284.BM4Ymz);
+    return intl3.string(_modDef4338.BM4Ymz);
   } else {
     if ("user_widget" !== experience.kind) {
       if ("overlay_widget" !== experience.kind) {
@@ -45,7 +45,7 @@ export function conjurePlanExperienceKindNote(experience, inServer) {
     stringResult = null;
     if (experience.kind in obj2) {
       const intl = intl4.intl;
-      stringResult = intl.string(_modDef4284.UXJCSG);
+      stringResult = intl.string(_modDef4338.UXJCSG);
     }
   }
   return stringResult;
@@ -105,7 +105,7 @@ export function conjurePlanFrameFeatures(usableInVoice) {
   let items4;
   if (usableInVoice.usableInVoice) {
     const intl = intl4.intl;
-    const items = [intl.string(_modDef4284["4oGg2h"])];
+    const items = [intl.string(_modDef4338["4oGg2h"])];
     items1 = items;
   } else {
     items1 = [];
@@ -113,7 +113,7 @@ export function conjurePlanFrameFeatures(usableInVoice) {
   const items2 = [...items1];
   if (usableInVoice.launchableAnywhere) {
     const intl2 = intl4.intl;
-    const items3 = [intl2.string(_modDef4284.BTGCfR)];
+    const items3 = [intl2.string(_modDef4338.BTGCfR)];
     items4 = items3;
   } else {
     items4 = [];
@@ -133,10 +133,10 @@ export function conjurePlanRequirementGroups(proposal, guild) {
     obj = PermissionSpecUtilsDefault;
     guildPermissionSpecMap = obj.getGuildPermissionSpecMap(guild);
   }
-  let items = [{ key: "permissions", caption: _modDef4284["2UbW6r"], names: proposal.bot_permissions, label }, ];
-  ({ key: "permissions", caption: _modDef4284["2UbW6r"], names: proposal.bot_permissions, label });
-  items[1] = { key: "intents", caption: _modDef4284["7TKfpj"], names: proposal.privileged_intents, label: guildPermissionSpecMap(18864).formatConjurePlanRequirementLabel };
-  ({ key: "intents", caption: _modDef4284["7TKfpj"], names: proposal.privileged_intents, label: guildPermissionSpecMap(18864).formatConjurePlanRequirementLabel });
+  let items = [{ key: "permissions", caption: _modDef4338["2UbW6r"], names: proposal.bot_permissions, label }, ];
+  ({ key: "permissions", caption: _modDef4338["2UbW6r"], names: proposal.bot_permissions, label });
+  items[1] = { key: "intents", caption: _modDef4338["7TKfpj"], names: proposal.privileged_intents, label: guildPermissionSpecMap(19221).formatConjurePlanRequirementLabel };
+  ({ key: "intents", caption: _modDef4338["7TKfpj"], names: proposal.privileged_intents, label: guildPermissionSpecMap(19221).formatConjurePlanRequirementLabel });
   return items.flatMap(function(names) {
     let intl;
     let items;

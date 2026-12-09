@@ -1,26 +1,26 @@
-// Module ID: 16945
-// Function ID: 16946
+// Module ID: 17303
+// Function ID: 17304
 // Name: AppearanceSetting
-// Dependencies: [5125, 1195, 1071, 5310, 504, 1240, 9073, 1112, 3131, 12030, 16946, 16948, 2]
+// Dependencies: [5210, 1196, 1071, 5996, 504, 1241, 9031, 1113, 3174, 11776, 17304, 17306, 2]
 // Exports: useAppearanceSettingTrailing
 
-// Module 16945 (AppearanceSetting)
+// Module 17303 (AppearanceSetting)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1112 */;
-import ThemeConstants from "ThemeConstants" /* 1195 */;
-import ClientThemesUtils from "ClientThemesUtils" /* 1240 */;
-import useThemeDefault from "useTheme" /* 5310 */;
-import useActiveTheme from "useActiveTheme" /* 9073 */;
-import PaintPaletteIcon from "PaintPaletteIcon" /* 16946 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5125 */;
-import SettingBuilders from "SettingBuilders" /* 12030 */;
+import intl3 from "intl" /* 1113 */;
+import ThemeConstants from "ThemeConstants" /* 1196 */;
+import ClientThemesUtils from "ClientThemesUtils" /* 1241 */;
+import useThemeDefault from "useTheme" /* 5996 */;
+import useActiveTheme from "useActiveTheme" /* 9031 */;
+import PaintPaletteIcon from "PaintPaletteIcon" /* 17304 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5210 */;
+import SettingBuilders from "SettingBuilders" /* 11776 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 
 let tmp;
-const _modDef3131 = tmp(3131);
+const _modDef3174 = tmp(3174);
 function useAppearanceSettingTrailing() {
   let gradientPreset;
   const items = [ClientThemesBackgroundStore];
@@ -32,8 +32,8 @@ function useAppearanceSettingTrailing() {
   const obj3 = useActiveTheme;
   const activeThemeType = obj3.useActiveThemeType();
   if (ActiveThemeType.CUSTOM === activeThemeType) {
-    const intl2 = tmp4(1112).intl;
-    return intl2.string(_modDef3131.KSBBpC);
+    const intl2 = tmp4(1113).intl;
+    return intl2.string(_modDef3174.KSBBpC);
   } else if (ActiveThemeType.CLIENT === activeThemeType) {
     let name;
     if (stateFromStores != null) {
@@ -47,7 +47,7 @@ function useAppearanceSettingTrailing() {
     }
     return name;
   } else if (ActiveThemeType.SYSTEM === activeThemeType) {
-    const intl = tmp4(1112).intl;
+    const intl = tmp4(1113).intl;
     return intl.string(intl3.t.wFpwSk);
   } else {
     return ActiveThemeType.DEFAULT === activeThemeType ? themeName : undefined;

@@ -1,16 +1,16 @@
-// Module ID: 16400
-// Function ID: 16401
+// Module ID: 16752
+// Function ID: 16753
 // Name: ExplicitMediaSettingsActionSheet
-// Dependencies: [19, 17, 21, 5101, 575, 5315, 5329, 7565, 7309, 1196, 7311, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 5617, 7596, 7595, 6889, 1197, 6892, 2]
 // Exports: default
 
-// Module 16400 (ExplicitMediaSettingsActionSheet)
+// Module 16752 (ExplicitMediaSettingsActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -42,15 +42,15 @@ export default function ExplicitMediaSettingsActionSheet(options) {
       obj2.hideActionSheet();
     }
   }, items);
-  const BottomSheet = options(5329).BottomSheet;
-  const items1 = [closure_5(options(7565).BottomSheetTitleHeader, { title, subtitle }), ];
+  const BottomSheet = options(7596).BottomSheet;
+  const items1 = [closure_5(options(7595).BottomSheetTitleHeader, { title, subtitle }), ];
   let obj = { style: tmp.content, children: closure_5(TableRadioGroup, obj3) };
-  TableRadioGroup = options(7309).TableRadioGroup;
+  TableRadioGroup = options(6889).TableRadioGroup;
   const tmp3 = closure_6;
   const tmp4 = options;
   const tmp7 = View;
   if (SHOW == null) {
-    SHOW = tmp4(1196).ExplicitContentRedaction.SHOW;
+    SHOW = tmp4(1197).ExplicitContentRedaction.SHOW;
   }
   let obj2 = { startExpanded: true, children: items1 };
   obj3 = {

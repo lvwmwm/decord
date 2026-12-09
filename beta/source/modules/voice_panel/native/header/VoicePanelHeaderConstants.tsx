@@ -1,9 +1,9 @@
-// Module ID: 8703
-// Function ID: 8704
+// Module ID: 9237
+// Function ID: 9238
 // Name: VoicePanelHeaderConstants
 // Dependencies: [2]
 
-// Module 8703 (VoicePanelHeaderConstants)
+// Module 9237 (VoicePanelHeaderConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/voice_panel/native/header/VoicePanelHeaderConstants.tsx");

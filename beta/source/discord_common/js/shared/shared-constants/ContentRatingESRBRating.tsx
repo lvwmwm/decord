@@ -1,9 +1,9 @@
-// Module ID: 5735
-// Function ID: 5736
+// Module ID: 6785
+// Function ID: 6786
 // Name: ContentRatingESRBRating
 // Dependencies: [2]
 
-// Module 5735 (ContentRatingESRBRating)
+// Module 6785 (ContentRatingESRBRating)
 import size from "module_2" /* 2 */;
 
 const obj = { ALL: new Set([1, 2, 3, 4, 5, 6]), IS_ADULT_ONLY: new Set([5]) };

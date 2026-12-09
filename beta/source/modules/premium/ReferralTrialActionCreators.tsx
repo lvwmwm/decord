@@ -1,17 +1,17 @@
-// Module ID: 9200
-// Function ID: 9201
+// Module ID: 6006
+// Function ID: 6007
 // Name: ReferralTrialActionCreators
-// Dependencies: [5, 9201, 1407, 5004, 1071, 1286, 559, 1088, 572, 1243, 8303, 2]
+// Dependencies: [5, 6007, 1408, 5089, 1071, 1287, 559, 1088, 572, 1244, 6009, 2]
 // Exports: createReferralTrial, createReferralTrials, fetchReferralEligibleUsers, fetchReferralsRemaining, maybeFetchRecipientEligibility, resolveReferralTrialOffer
 
-// Module 9200 (ReferralTrialActionCreators)
+// Module 6006 (ReferralTrialActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 9201 */;
-import UserRecord from "UserRecord" /* 1407 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6007 */;
+import UserRecord from "UserRecord" /* 1408 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import Constants from "Constants" /* 1071 */;
 import Backoff from "Backoff" /* 559 */;
 import size from "module_2" /* 2 */;
@@ -69,6 +69,7 @@ obj = function _maybeFetchRecipientEligibility() {
     let c3 = 0;
     return (async (arg0, value) => {
       let obj6;
+      let tmp;
       let users;
       if (c5 === 2) {
         c5 = 3;
@@ -270,11 +271,11 @@ obj = function _createReferralTrial() {
     await post(obj4);
     const obj6 = closure_130_1(closure_130_2[8]);
     obj6.dispatch({ type: "BILLING_CREATE_REFERRAL_FAIL" });
-    if (tmp40.body.code === closure_130_7.INVALID_MESSAGE_SEND_USER) {
+    if (tmp44.body.code === closure_130_7.INVALID_MESSAGE_SEND_USER) {
       currentlySelectedChannelId = closure_130_6.getCurrentlySelectedChannelId();
       if (null != currentlySelectedChannelId) {
         const obj7 = closure_130_1(closure_130_2[10]);
-        obj7.sendClydeError(currentlySelectedChannelId, tmp40.body.code);
+        obj7.sendClydeError(currentlySelectedChannelId, tmp44.body.code);
       }
     }
     closure_0 = await "JSON";

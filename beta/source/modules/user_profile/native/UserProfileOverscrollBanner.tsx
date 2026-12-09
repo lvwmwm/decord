@@ -1,24 +1,24 @@
-// Module ID: 14923
-// Function ID: 14924
+// Module ID: 15634
+// Function ID: 15635
 // Name: UserProfileOverscrollBanner
-// Dependencies: [19, 17, 21, 1655, 10541, 9569, 1380, 2]
+// Dependencies: [19, 17, 21, 1658, 10700, 8815, 1381, 2]
 // Exports: default
 
-// Module 14923 (UserProfileOverscrollBanner)
+// Module 15634 (UserProfileOverscrollBanner)
 import react_native from "react-native" /* 17 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import UserProfileBannerDefault from "UserProfileBanner" /* 9569 */;
-import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10541 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import UserProfileBannerDefault from "UserProfileBanner" /* 8815 */;
+import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10700 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import module_1655 from "module_1655" /* 1655 */;
+import module_1658 from "module_1658" /* 1658 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
 let hasOwnProperty;
 const StyleSheet = react_native.StyleSheet;
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
-const VisualEffectViewThemed = module_1655.createAnimatedComponent(VisualEffectViewThemedDefault);
+const VisualEffectViewThemed = module_1658.createAnimatedComponent(VisualEffectViewThemedDefault);
 const result = size.fileFinishedImporting("modules/user_profile/native/UserProfileOverscrollBanner.tsx");
 
 export default function UserProfileOverscrollBanner(arg0) {
@@ -33,9 +33,9 @@ export default function UserProfileOverscrollBanner(arg0) {
   ({ bannerAnimatedStyle, bannerImageAnimatedStyle, blurAnimatedProps, showBlur } = arg0);
   const merged = Object.assign(arg0, Object.assign({ bannerAnimatedStyle: 0, bannerImageAnimatedStyle: 0, blurAnimatedProps: 0, showBlur: 0 }));
   const obj = { style: bannerAnimatedStyle, children: tmp3(View2, obj2) };
-  const View = module_1655.View;
+  const View = module_1658.View;
   obj2 = { style: bannerImageAnimatedStyle, children: items };
-  View2 = module_1655.View;
+  View2 = module_1658.View;
   const obj3 = {};
   const tmp4 = UserProfileBannerDefault;
   const merged1 = Object.assign(merged);

@@ -1,12 +1,12 @@
-// Module ID: 8634
-// Function ID: 8635
+// Module ID: 9177
+// Function ID: 9178
 // Name: GlobalDiscoveryServersConstants
-// Dependencies: [1088, 1112, 2]
+// Dependencies: [1088, 1113, 2]
 // Exports: getLanguageOptions
 
-// Module 8634 (GlobalDiscoveryServersConstants)
+// Module 9177 (GlobalDiscoveryServersConstants)
 import DurationsDefault from "Durations" /* 1088 */;
-import intl2 from "intl" /* 1112 */;
+import intl2 from "intl" /* 1113 */;
 import size from "module_2" /* 2 */;
 
 let obj = { FEATURED: "featured", GAMING: "gaming", MUSIC: "music", ENTERTAINMENT: "entertainment", TECH: "tech", EDUCATION: "education", HUBS: "hubs" };

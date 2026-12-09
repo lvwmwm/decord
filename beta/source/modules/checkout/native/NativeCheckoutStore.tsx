@@ -1,18 +1,18 @@
-// Module ID: 9176
-// Function ID: 9177
+// Module ID: 5972
+// Function ID: 5973
 // Name: NativeCheckoutStore
-// Dependencies: [5, 32, 19, 9177, 5818, 9180, 5016, 1259, 9181, 12, 7658, 4914, 9182, 2]
+// Dependencies: [5, 32, 19, 5973, 5934, 5981, 5101, 1260, 5982, 12, 5983, 4998, 5985, 2]
 // Exports: createNativeStore, useNativeCheckoutStore, useNativeCheckoutStoreOrNull
 
-// Module 9176 (NativeCheckoutStore)
-import _mod1259 from "module_1259" /* 1259 */;
-import _slicedToArray2 from "_slicedToArray" /* 5016 */;
-import PaymentConstants from "PaymentConstants" /* 5818 */;
-import ContextUtilsDefault from "ContextUtils" /* 9180 */;
+// Module 5972 (NativeCheckoutStore)
+import _mod1260 from "module_1260" /* 1260 */;
+import _slicedToArray2 from "_slicedToArray" /* 5101 */;
+import PaymentConstants from "PaymentConstants" /* 5934 */;
+import ContextUtilsDefault from "ContextUtils" /* 5981 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import OrderRecord from "OrderRecord" /* 9177 */;
+import OrderRecord from "OrderRecord" /* 5973 */;
 import size from "module_2" /* 2 */;
 
 let c6, c7, checkoutInitParameters, closure_1, country, paymentGateway;
@@ -30,7 +30,7 @@ export function useNativeCheckoutStore(arg0, shallow) {
     shallow = _slicedToArray2.shallow;
   }
   const tmp3 = closure_7();
-  const obj = _mod1259;
+  const obj = _mod1260;
   return obj.useStoreWithEqualityFn(tmp3, arg0, shallow);
 }
 export function useNativeCheckoutStoreOrNull(arg0, shallow) {
@@ -40,14 +40,14 @@ export function useNativeCheckoutStoreOrNull(arg0, shallow) {
   context = react.useContext(context);
   let storeWithEqualityFn = null;
   if ("unset_context" !== context) {
-    const obj = _mod1259;
+    const obj = _mod1260;
     storeWithEqualityFn = obj.useStoreWithEqualityFn(context, arg0, shallow);
   }
   return storeWithEqualityFn;
 }
 export function createNativeStore(arg0) {
   ({ order: require, checkoutInitParameters: importDefault, contextMetadata: dependencyMap, analyticsFields: _asyncToGenerator, paymentGateway: react, orderRequired: OrderRecord, onOrderRetryCancellation: OrderStatus, initialSubscriptionFacet: closure_7 } = arg0);
-  let obj = _mod1259;
+  let obj = _mod1260;
   return obj.createWithEqualityFn((arg0, arg1) => {
     let tmp;
     let closure_0 = arg0;

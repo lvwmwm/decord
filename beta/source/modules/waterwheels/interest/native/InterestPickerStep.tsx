@@ -1,37 +1,43 @@
-// Module ID: 19897
-// Function ID: 19898
+// Module ID: 20265
+// Function ID: 20266
 // Name: InterestPickerStep
-// Dependencies: [19, 21, 18113, 19898, 19895, 1243, 19899, 2]
+// Dependencies: [32, 19, 21, 8920, 18469, 20266, 20263, 1244, 20267, 2]
 // Exports: default
 
-// Module 19897 (InterestPickerStep)
+// Module 20265 (InterestPickerStep)
 import Fragment from "Fragment" /* 21 */;
-import SentryUtilsDefault from "SentryUtils" /* 1243 */;
-import react from "react" /* 19 */;
+import SentryUtilsDefault from "SentryUtils" /* 1244 */;
+import _slicedToArray from "_slicedToArray" /* 32 */;
+import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
 
-let jsx = Fragment.jsx;
+let react = react_mod;
+const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/waterwheels/interest/native/InterestPickerStep.tsx");
 
 export default function InterestPickerStep(navigation) {
   let closure_2;
   let ref;
   navigation = navigation.navigation;
-  dependencyMap = undefined;
+  let setPicks;
+  react = undefined;
   let onComplete = navigation.route.params.onComplete;
-  const tmp = dependencyMap;
-  let obj = navigation(18113);
+  const first = setPicks(react.useState(() => {
+    const obj = navigation(closure_2[3]);
+    return obj.getWaterwheelsDiscoverEnabled("nuf_interest_picker_step", false);
+  }), 1)[0];
+  let obj = navigation(18469);
   const interestPickerGameList = obj.useInterestPickerGameList("InterestPickerStep");
-  const tmp4 = onComplete(19898)("InterestPickerStep");
-  dependencyMap = tmp4;
-  let obj2 = navigation(19895);
-  const setPicks = obj2.useInterestPickerPicks().setPicks;
-  jsx = setPicks.useRef(false);
+  const tmp5 = onComplete(20266)("InterestPickerStep");
+  dependencyMap = tmp5;
+  let obj2 = navigation(20263);
+  setPicks = obj2.useInterestPickerPicks().setPicks;
+  react = react.useRef(false);
   const items = [navigation, onComplete, setPicks];
-  const tmp3 = onComplete;
-  onComplete = setPicks.useCallback((arg0, arg1) => {
+  const tmp4 = onComplete;
+  onComplete = react.useCallback((arg0, arg1) => {
     if (!ref.current) {
       tmp.current = true;
       setPicks(arg0);
@@ -45,18 +51,19 @@ export default function InterestPickerStep(navigation) {
       }
     }
   }, items);
-  const items1 = [tmp4, onComplete];
-  const effect = setPicks.useEffect(() => {
+  const items1 = [tmp5, onComplete];
+  const effect = react.useEffect(() => {
     if (null == closure_2) {
       callback([], true);
     }
   }, items1);
-  let tmp7 = null;
-  if (null != tmp4) {
-    tmp7 = null;
+  let tmp8 = null;
+  if (null != tmp5) {
+    tmp8 = null;
     if (null != interestPickerGameList) {
-      tmp7 = jsx(tmp3(19899), { arm: interestPickerGameList, catalog: tmp4, onComplete });
+      const obj3 = { arm: interestPickerGameList, catalog: tmp5, discoverEnabled: first, onComplete };
+      tmp8 = onComplete(tmp4(20267), obj3);
     }
   }
-  return tmp7;
+  return tmp8;
 };

@@ -1,17 +1,17 @@
-// Module ID: 12644
-// Function ID: 12645
+// Module ID: 12479
+// Function ID: 12480
 // Name: AppealIngestionFreeTextAppealReasonActionSheet
-// Dependencies: [32, 19, 17, 7970, 21, 5101, 575, 504, 1112, 5329, 6173, 6210, 7305, 12622, 7498, 5692, 5699, 2]
+// Dependencies: [32, 19, 17, 8007, 21, 5186, 575, 504, 1113, 7596, 5707, 6809, 6884, 12468, 7398, 5708, 5722, 2]
 // Exports: default
 
-// Module 12644 (AppealIngestionFreeTextAppealReasonActionSheet)
+// Module 12479 (AppealIngestionFreeTextAppealReasonActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 7970 */;
+import SafetyHubStore from "SafetyHubStore" /* 8007 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -30,6 +30,7 @@ export default function AppealIngestionFreeTextAppealReasonActionSheet(onSave) {
   let intl4;
   let intl5;
   let intl6;
+  let intl7;
   let items1;
   let obj3;
   let stringResult;
@@ -56,27 +57,28 @@ export default function AppealIngestionFreeTextAppealReasonActionSheet(onSave) {
   const BottomSheet = tmp2(tmp3[9]).BottomSheet;
   obj3 = { spacing: 16, children: items1 };
   Stack = tmp2(tmp3[10]).Stack;
-  const obj4 = { onPress: onClose, style: tmp.closeIcon, children: closure_6(onSave(value[12]).XSmallIcon, { size: "md" }) };
+  const obj4 = { onPress: onClose, style: tmp.closeIcon, accessibilityRole: "button", accessibilityLabel: intl4.string(onSave(value[8]).t.cpT0Cq), children: closure_6(onSave(value[12]).XSmallIcon, { size: "md" }) };
   const PressableOpacity = tmp2(tmp3[11]).PressableOpacity;
-  items1 = [closure_6(PressableOpacity, obj4), closure_6(onSave(value[13]).AppealIngestionModalHeader, { headerText: stringResult, subHeaderText: stringResult1 }), , , , ];
-  const obj5 = { maxLength: 1024, placeholder: intl4.string(onSave(value[8]).t.bQrZIN), containerStyle: tmp.textArea, value, onChange: tmp7 };
-  const TextArea = tmp2(tmp3[14]).TextArea;
   intl4 = tmp2(tmp3[8]).intl;
+  items1 = [closure_6(PressableOpacity, obj4), closure_6(onSave(value[13]).AppealIngestionModalHeader, { headerText: stringResult, subHeaderText: stringResult1 }), , , , ];
+  const obj5 = { maxLength: 1024, placeholder: intl5.string(onSave(value[8]).t.bQrZIN), containerStyle: tmp.textArea, value, onChange: tmp7 };
+  const TextArea = tmp2(tmp3[14]).TextArea;
+  intl5 = tmp2(tmp3[8]).intl;
   items1[2] = closure_6(TextArea, obj5);
   const obj6 = { style: tmp.separator };
   items1[3] = closure_6(View, obj6);
-  const obj7 = { variant: "body-xs/medium", color: "text-default", style: tmp.footerText, children: intl5.string(onSave(value[8]).t.xfNY3L) };
+  const obj7 = { variant: "body-xs/medium", color: "text-default", style: tmp.footerText, children: intl6.string(onSave(value[8]).t.xfNY3L) };
   const Text = tmp2(tmp3[15]).Text;
-  intl5 = tmp2(tmp3[8]).intl;
+  intl6 = tmp2(tmp3[8]).intl;
   items1[4] = closure_6(Text, obj7);
   const obj8 = {
     onPress() {
       return onSave(first);
     },
-    text: intl6.string(onSave(value[8]).t["R3BPH+"])
+    text: intl7.string(onSave(value[8]).t["R3BPH+"])
   };
   const Button = tmp2(tmp3[16]).Button;
-  intl6 = tmp2(tmp3[8]).intl;
+  intl7 = tmp2(tmp3[8]).intl;
   items1[5] = closure_6(Button, obj8);
   return closure_6(BottomSheet, obj2);
 };

@@ -1,10 +1,10 @@
-// Module ID: 13900
-// Function ID: 13901
+// Module ID: 14486
+// Function ID: 14487
 // Name: QuestHomeBountiesFeatureGateExperiment
-// Dependencies: [1452, 2]
+// Dependencies: [1454, 2]
 
-// Module 13900 (QuestHomeBountiesFeatureGateExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 14486 (QuestHomeBountiesFeatureGateExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

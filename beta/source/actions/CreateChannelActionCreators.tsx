@@ -1,18 +1,18 @@
-// Module ID: 8584
-// Function ID: 8585
+// Module ID: 9128
+// Function ID: 9129
 // Name: CreateChannelActionCreators
-// Dependencies: [6225, 1071, 1081, 572, 6193, 1265, 4962, 1286, 7534, 7529, 7922, 2]
+// Dependencies: [6046, 1071, 1081, 572, 5860, 1266, 5047, 1287, 7564, 7559, 7971, 2]
 
-// Module 8584 (CreateChannelActionCreators)
+// Module 9128 (CreateChannelActionCreators)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import TypeUtils from "TypeUtils" /* 4962 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 6193 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7529 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7534 */;
-import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 7922 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6225 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import TypeUtils from "TypeUtils" /* 5047 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5860 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7559 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7564 */;
+import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 7971 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -95,11 +95,11 @@ let obj = {
         obj2.application_id = applicationId;
       }
     }
-    const tmpResult = tmp(6193);
+    const tmpResult = tmp(5860);
     const request = { url: closure_6.GUILD_CHANNELS(guildId), body: obj2, oldFormErrors: true, trackedActionData: obj3, rejectWithError: obj5.rejectWithMigratedError() };
     const post = tmpResult.post;
     obj3 = {
-      event: guildId(1265).NetworkActionNames.CHANNEL_CREATE,
+      event: guildId(1266).NetworkActionNames.CHANNEL_CREATE,
       properties(body) {
         let id;
         let type;
@@ -123,7 +123,7 @@ let obj = {
         return exact(obj);
       }
     };
-    obj5 = guildId(1286);
+    obj5 = guildId(1287);
     const postResult = post(request);
     return postResult.then((body) => {
       let obj2;

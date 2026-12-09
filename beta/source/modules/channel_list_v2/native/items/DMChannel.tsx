@@ -1,22 +1,22 @@
-// Module ID: 18038
-// Function ID: 18039
+// Module ID: 18390
+// Function ID: 18391
 // Name: DMChannel
-// Dependencies: [19, 6990, 6225, 6181, 6226, 21, 5101, 575, 11466, 6184, 504, 17832, 17916, 8646, 2]
+// Dependencies: [19, 5379, 6046, 5745, 6047, 21, 5186, 575, 10606, 5748, 504, 18184, 18268, 9186, 2]
 
-// Module 18038 (DMChannel)
+// Module 18390 (DMChannel)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 6181 */;
-import transitionToChannel from "transitionToChannel" /* 6184 */;
-import ReadStateConstants from "ReadStateConstants" /* 6226 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 8646 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 11466 */;
-import useCallA11yStateDefault from "useCallA11yState" /* 17832 */;
-import ChannelItemDefault from "ChannelItem" /* 17916 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5745 */;
+import transitionToChannel from "transitionToChannel" /* 5748 */;
+import ReadStateConstants from "ReadStateConstants" /* 6047 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9186 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10606 */;
+import useCallA11yStateDefault from "useCallA11yState" /* 18184 */;
+import ChannelItemDefault from "ChannelItem" /* 18268 */;
 import react from "react" /* 19 */;
-import ReadStateStore from "ReadStateStore" /* 6990 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6225 */;
-import createStyles from "createStyles" /* 5101 */;
+import ReadStateStore from "ReadStateStore" /* 5379 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

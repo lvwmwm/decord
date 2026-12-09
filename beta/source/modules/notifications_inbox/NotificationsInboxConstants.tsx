@@ -1,13 +1,13 @@
-// Module ID: 6435
-// Function ID: 6436
+// Module ID: 8641
+// Function ID: 8642
 // Name: NotificationsInboxConstants
-// Dependencies: [1071, 1088, 1112, 4964, 2]
+// Dependencies: [1071, 1088, 1113, 5049, 2]
 // Exports: getFilterMap, getNotificationsInboxGuild
 
-// Module 6435 (NotificationsInboxConstants)
+// Module 8641 (NotificationsInboxConstants)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import intl4 from "intl" /* 1112 */;
+import intl4 from "intl" /* 1113 */;
 import size from "module_2" /* 2 */;
 
 const NOTIFICATIONS_INBOX = Constants.NOTIFICATIONS_INBOX;
@@ -45,7 +45,7 @@ export function getNotificationsInboxGuild(arg0) {
     stringResult = intl.string(intl4.t.HcoRu0);
   }
   const obj = { id: NOTIFICATIONS_INBOX, name: stringResult, description: "", icon: "t", features: [] };
-  const tmp2Result = tmp2(4964);
+  const tmp2Result = tmp2(5049);
   return tmp2Result.fromGuildBasic(obj);
 }
 export const MessageCategory = obj;

@@ -1,18 +1,18 @@
-// Module ID: 18121
-// Function ID: 18122
+// Module ID: 18476
+// Function ID: 18477
 // Name: useInterestGameSearch
-// Dependencies: [5, 32, 19, 7232, 9014, 7233, 9013, 10931, 9012, 2]
+// Dependencies: [5, 32, 19, 6776, 8964, 6777, 8963, 9544, 8962, 2]
 // Exports: default
 
-// Module 18121 (useInterestGameSearch)
-import GameAutocompleteUtils from "GameAutocompleteUtils" /* 7233 */;
-import GameSearchSession from "GameSearchSession" /* 9013 */;
-import GameSearchFilterGroup from "GameSearchFilterGroup" /* 9014 */;
-import GameSearchSurfaces from "GameSearchSurfaces" /* 10931 */;
+// Module 18476 (useInterestGameSearch)
+import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6777 */;
+import GameSearchSession from "GameSearchSession" /* 8963 */;
+import GameSearchFilterGroup from "GameSearchFilterGroup" /* 8964 */;
+import GameSearchSurfaces from "GameSearchSurfaces" /* 9544 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GameAutocompleteStore from "GameAutocompleteStore" /* 7232 */;
+import GameAutocompleteStore from "GameAutocompleteStore" /* 6776 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, closure_3, dependencyMap, results;
@@ -21,17 +21,19 @@ let closure_6 = [];
 const DEFAULT = GameSearchFilterGroup.GameSearchFilterGroup.DEFAULT;
 let result = size.fileFinishedImporting("modules/waterwheels/interest/native/useInterestGameSearch.tsx");
 
-export default function useInterestGameSearch(name) {
+export default function useInterestGameSearch(arr3) {
   let closure_1;
   let error;
+  let first;
   let tmp4;
   let tmp5;
+  let tmp9;
   let obj = GameAutocompleteUtils;
-  const result = obj.normalizeGameAutocompleteQuery(name);
+  const result = obj.normalizeGameAutocompleteQuery(arr3);
   require = result;
   let obj2 = react;
-  const tmp2 = _slicedToArray;
-  const tmp3 = _slicedToArray(react.useState({ query: null, results: [], error: null }), 2);
+  const tmp2 = first;
+  const tmp3 = first(react.useState({ query: null, results: [], error: null }), 2);
   [tmp4, tmp5] = tmp3;
   dependencyMap = tmp5;
   const tmp6 = null == result && null != tmp4.query;
@@ -39,13 +41,19 @@ export default function useInterestGameSearch(name) {
     let obj3 = { query: null, results: [], error: null };
     tmp5(obj3);
   }
-  const first = tmp2(obj2.useState(() => {
+  [tmp9, _asyncToGenerator] = tmp2(obj2.useState(0), 2);
+  tmp2(obj2.useState(0), 2);
+  const callback = obj2.useCallback(() => {
+    dependencyMap({ query: null, results: [], error: null });
+    _asyncToGenerator(async (arg0) => arg0 + 1);
+  }, []);
+  first = tmp2(obj2.useState(() => {
     const gameSearchSession = new GameSearchSession.GameSearchSession(GameSearchSurfaces.GameSearchSurface.INTEREST_PICKER, DEFAULT);
     return gameSearchSession;
   }), 1)[0];
   const items = [first];
   const effect = obj2.useEffect(() => first.end, items);
-  const items1 = [result, first];
+  const items1 = [result, first, tmp9];
   const effect1 = obj2.useEffect(function() {
     let abortController;
     first.onQuery(abortController);
@@ -55,7 +63,7 @@ export default function useInterestGameSearch(name) {
       const self2 = this;
       abortController = new AbortController();
       const tmp4 = abortController;
-      let closure_0 = first(function*(arg0, value) {
+      let closure_0 = _asyncToGenerator(async (arg0, value) => {
         let obj4;
         if (c6 === 2) {
           c6 = 3;
@@ -149,7 +157,7 @@ export default function useInterestGameSearch(name) {
       };
     }
   }, items1);
-  let obj4 = { results: null == result ? closure_6 : tmp4.results, isLoading: null != result && tmp4.query !== result, error, onSelect: first.select };
+  let obj4 = { results: null == result ? closure_6 : tmp4.results, isLoading: null != result && tmp4.query !== result, error, onSelect: first.select, retry: callback };
   error = null;
   if (tmp4.query === result) {
     error = tmp4.error;

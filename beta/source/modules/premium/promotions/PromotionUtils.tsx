@@ -1,22 +1,22 @@
-// Module ID: 9459
-// Function ID: 9460
+// Module ID: 9621
+// Function ID: 9622
 // Name: PromotionUtils
-// Dependencies: [5, 1232, 9221, 9220, 1390, 1071, 5108, 1286, 1380, 1257, 1406, 4934, 11, 4935, 9269, 2]
+// Dependencies: [5, 1233, 9560, 9559, 1391, 1071, 5193, 1287, 1381, 1258, 1407, 5019, 11, 5020, 9608, 2]
 // Exports: claimOutboundPromotion, getClaimedEndedOutboundPromotions, getClaimedOutboundPromotionCodeMap, getNextUnseenOutboundPromotionId, getOutboundPromotionRedemptionUrl, getPromotionImageURL, isDedicatedSurfacePromotion, isRecurringPromotion, shouldShowOutboundPromotionNotice, shouldShowOutboundPromotionOnPlatform
 
-// Module 9459 (PromotionUtils)
+// Module 9621 (PromotionUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import FlagUtils from "FlagUtils" /* 1406 */;
-import dismissible_content from "dismissible_content" /* 4934 */;
-import DismissibleContentUtils from "DismissibleContentUtils" /* 4935 */;
-import shared from "shared" /* 5108 */;
-import promotions_constants from "promotions/constants" /* 9269 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
+import FlagUtils from "FlagUtils" /* 1407 */;
+import dismissible_content from "dismissible_content" /* 5019 */;
+import DismissibleContentUtils from "DismissibleContentUtils" /* 5020 */;
+import shared from "shared" /* 5193 */;
+import promotions_constants from "promotions/constants" /* 9608 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
-import PromotionRecord from "PromotionRecord" /* 9221 */;
-import PromotionsStore from "PromotionsStore" /* 9220 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
+import PromotionRecord from "PromotionRecord" /* 9560 */;
+import PromotionsStore from "PromotionsStore" /* 9559 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -25,7 +25,7 @@ let closure_4, location_stack, name, partner, promotion_id, set;
 let c10;
 let c9;
 let metroImportAll;
-const f96342 = (startDate, startDate2) => {
+const f97426 = (startDate, startDate2) => {
   let num = 1;
   const date = new Date(startDate.startDate);
   const date1 = new Date(startDate2.startDate);
@@ -221,7 +221,7 @@ export function getNextUnseenOutboundPromotionId() {
   }
   let id = null;
   if (0 !== found1.length) {
-    id = found1.sort(f96342)[0].id;
+    id = found1.sort(f97426)[0].id;
   }
   return id;
 }
@@ -262,7 +262,7 @@ export function shouldShowOutboundPromotionNotice() {
   }
   let id = null;
   if (0 !== found1.length) {
-    id = found1.sort(f96342)[0].id;
+    id = found1.sort(f97426)[0].id;
   }
   let tmp6 = null != id;
   if (tmp6) {

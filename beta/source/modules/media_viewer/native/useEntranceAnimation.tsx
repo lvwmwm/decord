@@ -1,14 +1,14 @@
-// Module ID: 14225
-// Function ID: 14226
+// Module ID: 14696
+// Function ID: 14697
 // Name: useEntranceAnimation
-// Dependencies: [32, 19, 1187, 560, 1264, 5311, 1708, 2]
+// Dependencies: [32, 19, 1188, 560, 1265, 5734, 1711, 2]
 // Exports: useEntranceAnimation
 
-// Module 14225 (useEntranceAnimation)
-import native from "native" /* 1187 */;
-import react_native from "react-native" /* 1264 */;
-import _mod1708 from "module_1708" /* 1708 */;
-import timing_timing from "timing/timing" /* 5311 */;
+// Module 14696 (useEntranceAnimation)
+import native from "native" /* 1188 */;
+import react_native from "react-native" /* 1265 */;
+import _mod1711 from "module_1711" /* 1711 */;
+import timing_timing from "timing/timing" /* 5734 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import module_560 from "module_560" /* 560 */;
@@ -51,7 +51,7 @@ export function useEntranceAnimation(entranceAnimationDriver) {
     set = entranceAnimationDriver.set;
     const withTiming = timing_timing.withTiming;
     timing_timing;
-    items[1] = _mod1708.scheduleOnRN;
+    items[1] = _mod1711.scheduleOnRN;
     items[2] = setUseEntranceAnimationState;
     let c0;
     let c1;
@@ -78,7 +78,7 @@ export function useEntranceAnimation(entranceAnimationDriver) {
       set = tmp.set;
       const items = [closure_8, , , ];
       const withTiming = timing_timing.withTiming;
-      items[1] = _mod1708.scheduleOnRN;
+      items[1] = _mod1711.scheduleOnRN;
       items[2] = setUseEntranceAnimationState;
       items[3] = callback;
       let c0;

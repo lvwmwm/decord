@@ -1,46 +1,46 @@
-// Module ID: 6941
-// Function ID: 6942
+// Module ID: 6064
+// Function ID: 6065
 // Name: EmojiStore
-// Dependencies: [32, 5, 5718, 5056, 2190, 1232, 5013, 4952, 5007, 4972, 6222, 1388, 6942, 5052, 6943, 1391, 1071, 6944, 1081, 5047, 5055, 11, 12, 1088, 4979, 4999, 10, 6945, 572, 5917, 38, 5726, 1256, 6946, 6947, 6979, 5023, 2170, 504, 5051, 5050, 2]
+// Dependencies: [32, 5, 5606, 5141, 2195, 1233, 5098, 5037, 5092, 5057, 6043, 1389, 6065, 5137, 6066, 1392, 1071, 6067, 1081, 5132, 5140, 11, 12, 1088, 5064, 5084, 10, 6068, 572, 5410, 38, 5754, 1257, 6069, 6070, 6102, 5108, 2174, 504, 5136, 5135, 2]
 
-// Module 6941 (EmojiStore)
+// Module 6064 (EmojiStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import _modDef2170 from "module_2170" /* 2170 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 4979 */;
-import TryLoad from "TryLoad" /* 4999 */;
-import PremiumRoleUtils from "PremiumRoleUtils" /* 5023 */;
-import EmojiTypes from "EmojiTypes" /* 5050 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 5051 */;
-import RoleSubscriptionEmojiUtils from "RoleSubscriptionEmojiUtils" /* 5055 */;
-import RegexUtilsDefault from "RegexUtils" /* 5726 */;
-import EmojiPickerConstants from "EmojiPickerConstants" /* 6944 */;
-import dedupeEmojisByNameOrIdDefault from "dedupeEmojisByNameOrId" /* 6946 */;
-import EmojiTermsDefault from "EmojiTerms" /* 6947 */;
-import IAPEligibility from "IAPEligibility" /* 6979 */;
+import _modDef2174 from "module_2174" /* 2174 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5064 */;
+import TryLoad from "TryLoad" /* 5084 */;
+import PremiumRoleUtils from "PremiumRoleUtils" /* 5108 */;
+import EmojiTypes from "EmojiTypes" /* 5135 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 5136 */;
+import RoleSubscriptionEmojiUtils from "RoleSubscriptionEmojiUtils" /* 5140 */;
+import RegexUtilsDefault from "RegexUtils" /* 5754 */;
+import EmojiPickerConstants from "EmojiPickerConstants" /* 6067 */;
+import dedupeEmojisByNameOrIdDefault from "dedupeEmojisByNameOrId" /* 6069 */;
+import EmojiTermsDefault from "EmojiTerms" /* 6070 */;
+import IAPEligibility from "IAPEligibility" /* 6102 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ExperimentStore from "ExperimentStore" /* 5718 */;
-import SubscriptionRoleStore from "SubscriptionRoleStore" /* 5056 */;
-import LocaleStore from "LocaleStore" /* 2190 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
-import GuildMemberStore from "GuildMemberStore" /* 5013 */;
-import GuildMembershipStore from "GuildMembershipStore" /* 4952 */;
-import GuildRoleStore from "GuildRoleStore" /* 5007 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import SortedGuildStore from "SortedGuildStore" /* 6222 */;
-import UserStore from "UserStore" /* 1388 */;
-import RawGuildEmojiStore from "RawGuildEmojiStore" /* 6942 */;
-import EmojiPackStore from "EmojiPackStore" /* 5052 */;
-import TopEmojiStore from "TopEmojiStore" /* 6943 */;
-import EmojiConstants from "EmojiConstants" /* 1391 */;
-import UnicodeEmojis from "UnicodeEmojis" /* 5047 */;
+import ExperimentStore from "ExperimentStore" /* 5606 */;
+import SubscriptionRoleStore from "SubscriptionRoleStore" /* 5141 */;
+import LocaleStore from "LocaleStore" /* 2195 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import GuildMembershipStore from "GuildMembershipStore" /* 5037 */;
+import GuildRoleStore from "GuildRoleStore" /* 5092 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import SortedGuildStore from "SortedGuildStore" /* 6043 */;
+import UserStore from "UserStore" /* 1389 */;
+import RawGuildEmojiStore from "RawGuildEmojiStore" /* 6065 */;
+import EmojiPackStore from "EmojiPackStore" /* 5137 */;
+import TopEmojiStore from "TopEmojiStore" /* 6066 */;
+import EmojiConstants from "EmojiConstants" /* 1392 */;
+import UnicodeEmojis from "UnicodeEmojis" /* 5132 */;
 import SnowflakeUtils from "SnowflakeUtils" /* 11 */;
-import Frecency_mod from "Frecency" /* 5917 */;
+import Frecency_mod from "Frecency" /* 5410 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -846,7 +846,7 @@ class EmojiDisambiguations {
         }
         return byId;
       });
-      const found = mapped.filter(self(1256).isNotNullish);
+      const found = mapped.filter(self(1257).isNotNullish);
       obj = dedupeEmojisByNameOrIdDefault(found);
       items = [];
       HermesBuiltin.arraySpread(items, obj.values(), 0);
@@ -874,7 +874,7 @@ class EmojiDisambiguations {
       }
       return byId;
     });
-    const found = mapped.filter(self(1256).isNotNullish);
+    const found = mapped.filter(self(1257).isNotNullish);
     obj = dedupeEmojisByNameOrIdDefault(found);
     items = [...obj.values()];
     self.frequentlyUsedReactionEmojis = items;
@@ -923,7 +923,7 @@ class EmojiDisambiguations {
       }
       return byId;
     });
-    const found = mapped.filter(self(1256).isNotNullish);
+    const found = mapped.filter(self(1257).isNotNullish);
     obj = dedupeEmojisByNameOrIdDefault(found);
     items = [...obj.values()];
     self.favorites = items;
@@ -1145,7 +1145,7 @@ class EmojiStore extends PersistedStore {
     let closure_2;
     let closure_0 = intention;
     let formatted = query.toLowerCase();
-    obj = formatted(5726);
+    obj = formatted(5754);
     const escapeResult = obj.escape(formatted);
     let orderByResult = locked;
     const tmp2 = formatted;
@@ -1611,8 +1611,8 @@ let obj7 = {
     const guildId = topEmojisMetadata.guildId;
     obj = { emojiIds: topEmojisMetadata.map((emojiId) => emojiId.emojiId), topEmojisTTL: addResult.valueOf() };
     set = map.set;
-    const tmp = _modDef2170;
-    const tmpResult = tmp(_modDef2170());
+    const tmp = _modDef2174;
+    const tmpResult = tmp(_modDef2174());
     addResult = tmpResult.add(1, "days");
     const result = set(guildId, obj);
   },

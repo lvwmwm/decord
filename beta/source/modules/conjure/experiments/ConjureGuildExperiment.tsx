@@ -1,14 +1,14 @@
-// Module ID: 7027
-// Function ID: 7028
+// Module ID: 5573
+// Function ID: 5574
 // Name: ConjureGuildExperiment
-// Dependencies: [4972, 1071, 1452, 7028, 504, 2]
+// Dependencies: [5057, 1071, 1454, 5574, 504, 2]
 // Exports: hasConjureExperimentGuild, useHasConjureGuild, useIsConjureGuildEnabled
 
-// Module 7027 (ConjureGuildExperiment)
+// Module 5573 (ConjureGuildExperiment)
 import Constants from "Constants" /* 1071 */;
-import ConjureUserExperiment from "ConjureUserExperiment" /* 7028 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+import ConjureUserExperiment from "ConjureUserExperiment" /* 5574 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -69,10 +69,10 @@ function isConjureGuildEnabledWithoutExposure(id, ConjureServerApplicationIds) {
   }
   return enabled;
 }
-function hasConjureGuildWithoutExposure(ConjureProjectReconnectManager) {
+function hasConjureGuildWithoutExposure(PresenceStore) {
   const values = Object.values(GuildStore.getGuilds());
   for (const item10012 of values) {
-    if (isConjureGuildEnabledWithoutExposure(item10012.id, ConjureProjectReconnectManager)) {
+    if (isConjureGuildEnabledWithoutExposure(item10012.id, PresenceStore)) {
       obj.return();
       let flag = true;
       return true;
@@ -134,8 +134,8 @@ export function hasConjureExperimentGuild(guildsArray, useConjureServerWidgetOff
 }
 export { isConjureGuildEnabledWithoutExposure };
 export { hasConjureGuildWithoutExposure };
-export function useHasConjureGuild(DMAppChannel, arg1) {
-  _require = DMAppChannel;
+export function useHasConjureGuild(ConjureAppProfileActions_str, arg1) {
+  _require = ConjureAppProfileActions_str;
   let obj = arg1;
   if (arg1 === undefined) {
     obj = {};
@@ -148,15 +148,15 @@ export function useHasConjureGuild(DMAppChannel, arg1) {
   const items = [GuildStore, ];
   const useStateFromStores = tmp.useStateFromStores;
   items[1] = require("ApexExperiment").ApexExperimentStore;
-  const items1 = [DMAppChannel, flag];
+  const items1 = [ConjureAppProfileActions_str, flag];
   return useStateFromStores(items, () => {
     let tmp4;
     const tmp = flag;
     if (tmp) {
       const _Object = Object;
-      tmp4 = hasConjureGuild(Object.values(GuildStore.getGuilds()), DMAppChannel);
+      tmp4 = hasConjureGuild(Object.values(GuildStore.getGuilds()), ConjureAppProfileActions_str);
     } else {
-      tmp4 = hasConjureGuildWithoutExposure(DMAppChannel);
+      tmp4 = hasConjureGuildWithoutExposure(ConjureAppProfileActions_str);
     }
     return tmp4;
   }, items1);

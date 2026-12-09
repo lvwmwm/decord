@@ -1,28 +1,28 @@
-// Module ID: 19491
-// Function ID: 19492
+// Module ID: 19861
+// Function ID: 19862
 // Name: ActivityPanelHeader
-// Dependencies: [32, 19, 17, 4949, 5727, 1082, 21, 5101, 575, 1630, 1708, 19488, 5162, 5361, 19492, 504, 7573, 19493, 19497, 19498, 19338, 19483, 2]
+// Dependencies: [32, 19, 17, 5034, 5384, 1082, 21, 5186, 575, 1633, 1711, 19858, 5247, 6967, 19862, 504, 7616, 19863, 19867, 19868, 19708, 19853, 2]
 // Exports: useBaseActivityPanelHeader
 
-// Module 19491 (ActivityPanelHeader)
+// Module 19861 (ActivityPanelHeader)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
-import native from "native" /* 5162 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5361 */;
-import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7573 */;
-import LeaveActivityButtonDefault from "LeaveActivityButton" /* 19338 */;
-import BlurVisualEffectViewDefault from "BlurVisualEffectView" /* 19492 */;
-import InviteActivityButtonDefault from "InviteActivityButton" /* 19493 */;
-import MinimizeActivityButtonDefault from "MinimizeActivityButton" /* 19497 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
+import native from "native" /* 5247 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6967 */;
+import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7616 */;
+import LeaveActivityButtonDefault from "LeaveActivityButton" /* 19708 */;
+import BlurVisualEffectViewDefault from "BlurVisualEffectView" /* 19862 */;
+import InviteActivityButtonDefault from "InviteActivityButton" /* 19863 */;
+import MinimizeActivityButtonDefault from "MinimizeActivityButton" /* 19867 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5727 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5384 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -38,7 +38,7 @@ let obj2;
 let obj4;
 let size;
 let tmp2;
-const useMorphablePanelGestureDefault = tmp2(19488);
+const useMorphablePanelGestureDefault = tmp2(19858);
 function useBaseActivityPanelHeaderContent(landscape) {
   let closure_1;
   let closure_2;
@@ -100,7 +100,7 @@ function useBaseActivityPanelHeaderContent(landscape) {
     return items;
   }, items1);
   const useCallback = react.useCallback;
-  items2[1] = landscape(1708).scheduleOnRN;
+  items2[1] = landscape(1711).scheduleOnRN;
   items2[2] = setMode;
   items2[3] = closure_10;
   let c0;
@@ -120,7 +120,7 @@ function useBaseActivityPanelHeaderContent(landscape) {
   const items4 = [setMode];
   let obj = { gesture: tmp2Result(obj2), headerWrapperStyles: memo, headerStyles: memo1, styles: tmp };
   const callback = useCallback(ActivityPanelHeaderTsx1, items4);
-  obj2 = { mode: tmp8(19488).MorphablePanelModes.PANEL, panGestureEnabled: true, pipState, swipeRequiresPop: true, wrapperOffset, onPanMinimizeGestureEnd: callback, disableHorizontalSafeAreas: true };
+  obj2 = { mode: tmp8(19858).MorphablePanelModes.PANEL, panGestureEnabled: true, pipState, swipeRequiresPop: true, wrapperOffset, onPanMinimizeGestureEnd: callback, disableHorizontalSafeAreas: true };
   tmp2Result = useMorphablePanelGestureDefault;
   return obj;
 }
@@ -225,7 +225,7 @@ let closure_19 = react.memo(function ActivityPanelHeaderContentInner(wrapperOffs
   let tmp8Result2 = null != applicationId;
   if (tmp8Result2) {
     const obj5 = { applicationId };
-    tmp8Result2 = tmp8(tmp5(19498), obj5);
+    tmp8Result2 = tmp8(tmp5(19868), obj5);
   }
   items3[1] = tmp8Result2;
   let tmp20 = null;
@@ -249,7 +249,7 @@ const memoResult = react.memo(function ActivityPanelHeader() {
   let setMode;
   let wrapperOffset;
   let wrapperDimensions;
-  let tmp = wrapperDimensions(19483);
+  let tmp = wrapperDimensions(19853);
   const tmp2 = closure_14();
   const headerContainer = tmp2;
   const context = react.useContext(tmp);

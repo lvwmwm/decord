@@ -1,18 +1,18 @@
-// Module ID: 13145
-// Function ID: 13146
+// Module ID: 13000
+// Function ID: 13001
 // Name: AppLauncherGlobalSearchOnboardingBanner
-// Dependencies: [19, 17, 1501, 4947, 21, 5101, 575, 7230, 9636, 1112, 2]
+// Dependencies: [19, 17, 1504, 5032, 21, 5186, 575, 6774, 11460, 1113, 2]
 // Exports: default
 
-// Module 13145 (AppLauncherGlobalSearchOnboardingBanner)
+// Module 13000 (AppLauncherGlobalSearchOnboardingBanner)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1501 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4947 */;
-import AppsIcon2 from "AppsIcon" /* 7230 */;
+import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1504 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
+import AppsIcon2 from "AppsIcon" /* 6774 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -49,16 +49,16 @@ export default function GlobalSearchCoachmark(markAsDismissed) {
   }, items);
   let tmp3 = null;
   if (visible) {
-    const Coachmark = markAsDismissed(9636).Coachmark;
-    const intl = markAsDismissed(1112).intl;
-    const intl2 = markAsDismissed(1112).intl;
+    const Coachmark = markAsDismissed(11460).Coachmark;
+    const intl = markAsDismissed(1113).intl;
+    const intl2 = markAsDismissed(1113).intl;
     size = { x: 0, y: -40, width: diff, height: 40 };
     const size1 = { x: -140, y: -40, width: diff, height: windowDimensions.height };
     tmp3 = <Coachmark renderImgComponent={function appsIcon() {
       ({ style: appsIconImage.appsIconImage, color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE });
       const AppsIcon = AppsIcon2.AppsIcon;
       return <View style={closure_2.appsIcon}>{null}</View>;
-    }} title={intl.string(markAsDismissed(1112).t.bCPN5y)} description={intl2.string(markAsDismissed(1112).t["0TBExc"])} onDismiss={function onDismiss() {
+    }} title={intl.string(markAsDismissed(1113).t.bCPN5y)} description={intl2.string(markAsDismissed(1113).t["0TBExc"])} onDismiss={function onDismiss() {
       const obj = { actionType: ContentDismissActionType.TAKE_ACTION };
       markAsDismissed(obj);
     }} targetMeasurements={size} surfaceMeasurements={size1} position="bottom" />;

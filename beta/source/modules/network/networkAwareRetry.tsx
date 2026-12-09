@@ -1,115 +1,285 @@
-// Module ID: 7017
-// Function ID: 7018
+// Module ID: 10232
+// Function ID: 10233
 // Name: networkAwareRetry
-// Dependencies: [5, 502, 4945, 1480, 2]
+// Dependencies: [5, 502, 1482, 5005, 2]
 // Exports: default
 
-// Module 7017 (networkAwareRetry)
-import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
+// Module 10232 (networkAwareRetry)
+import NetworkUtilsDefault from "NetworkUtils" /* 1482 */;
+import retryAsyncDefault from "retryAsync" /* 5005 */;
+import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 
-let c6;
+let c3, c4, c6, closure_4, dependencyMap, importDefault;
 
-let obj = function _networkAwareRetry() {
-  obj = _asyncToGenerator(async function(arg0, value) {
-    let closure_2;
-    let closure_3;
-    let id;
-    let num14;
-    let obj2;
-    let obj7;
+let maxAttempts = function _waitUntilOnline() {
+  let obj = _asyncToGenerator(async function(arg0, value) {
     let closure_0 = arg0;
     let closure_1 = value;
-    if (1 === c6) {
+    if (c6 === 2) {
+      c6 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp2 === 3) {
       if (arg0 === 1) {
-        let c7 = 3;
         throw value;
       } else if (arg0 === 2) {
-        c7 = 3;
-        const obj5 = { value, done: true };
-        return obj5;
+        const obj4 = { value, done: true };
+        return obj4;
       } else {
-        id = closure_131_4.getId();
-        closure_3 = 0;
-        if (closure_3 >= num14) {
-          const _Error2 = Error;
-          const self3 = this;
-          const self4 = this;
-          const error = new Error("Unreachable code in networkAwareRetry");
-          throw error;
+        return { value: "JSON", done: null };
+      }
+    } else {
+      let c5;
+      try {
+        let stopWaiting;
+        let timerId;
+        let _Promise;
+        c6 = 2;
+        if (0 === c3) {
+          if (arg0 === 1) {
+            c6 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c6 = 3;
+            const obj5 = { value, done: true };
+            return obj5;
+          } else {
+            closure_0 = closure_1;
+            stopWaiting = undefined;
+            timerId = undefined;
+            let aborted;
+            if (closure_1 != null) {
+              aborted = obj7.aborted;
+            }
+            if (true !== aborted) {
+              stopWaiting = function stopWaiting() {
+
+              };
+              const self = this;
+              const self2 = this;
+              const promise = new Promise((arg0) => {
+                let closure_1_1 = arg0;
+              });
+              timerId = undefined;
+              if (null != closure_0) {
+                const _setTimeout = setTimeout;
+                const _Math = Math;
+                timerId = setTimeout(stopWaiting, Math.max(0, tmp39));
+              }
+              if (closure_1 != null) {
+                _Promise = obj7.addEventListener("abort", stopWaiting, { once: true });
+              }
+              c5 = 1;
+              _Promise = Promise;
+              const items = [, ];
+              const obj3 = NetworkUtilsDefault;
+              items[0] = obj3.awaitOnline();
+              items[1] = promise;
+              c3 = 2;
+              c6 = 1;
+              const obj6 = { value: race(items), done: false };
+              return obj6;
+            }
+          }
+        } else if (1 === tmp3) {
+          c5 = 0;
+          const _clearTimeout3 = clearTimeout;
+          _Promise = clearTimeout(timerId);
+          const obj2 = closure_0;
+          const tmp14 = closure_4;
+          if (closure_0 != null) {
+            const removed = obj2.removeEventListener("abort", stopWaiting);
+          }
+          throw tmp14;
+        } else if (arg0 === 1) {
+          c6 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c5 = 0;
+          const _clearTimeout2 = clearTimeout;
+          clearTimeout(timerId);
+          _Promise = closure_0;
+          if (closure_0 != null) {
+            const removed1 = _Promise.removeEventListener("abort", stopWaiting);
+          }
+          c6 = 3;
+          const obj = { value, done: true };
+          return obj;
+        } else {
+          c5 = 0;
+          const _clearTimeout = clearTimeout;
+          clearTimeout(timerId);
+          _Promise = closure_0;
+          if (closure_0 != null) {
+            const removed2 = _Promise.removeEventListener("abort", stopWaiting);
+          }
+        }
+        c6 = 3;
+        return { value: "JSON", done: null };
+      } catch (tmp28) {
+        closure_4 = tmp28;
+        if (0 === c5) {
+          c6 = 3;
+          throw tmp28;
+        } else {
+          c3 = 1;
         }
       }
-    } else if (2 === c6) {
-      let c5 = 0;
-      if (closure_3 + 1 >= num14) {
-        throw closure_4;
-      } else {
-        c6 = 4;
-        c7 = 1;
-        const obj6 = { value: obj7.timeoutPromise(2000 * (closure_3 + 1)), done: false };
-        obj7 = closure_131_0(closure_131_2[2]);
-        return obj6;
-      }
-    } else if (3 === c6) {
-      if (arg0 === 1) {
-        c7 = 3;
-        throw value;
-      } else if (arg0 === 2) {
-        c5 = 0;
-        c7 = 3;
-        const obj8 = { value, done: true };
-        return obj8;
-      } else {
-        c5 = 0;
-        c7 = 3;
-        const obj9 = { value, done: true };
-        return obj9;
-      }
-    } else if (4 === c6) {
-      if (arg0 === 1) {
-        c7 = 3;
-        throw value;
-      } else if (arg0 === 2) {
-        c7 = 3;
-        const obj10 = { value, done: true };
-        return obj10;
-      } else {
-        c6 = 5;
-        c7 = 1;
-        const obj11 = { value: obj2.awaitOnline(), done: false };
-        obj2 = closure_131_1(closure_131_2[3]);
-        return obj11;
-      }
-    } else if (arg0 === 1) {
-      c7 = 3;
-      throw value;
-    } else if (arg0 === 2) {
-      c7 = 3;
-      obj = { value, done: true };
-      return obj;
-    } else if (id !== closure_131_4.getId()) {
-      const _Error = Error;
-      const self = this;
-      const self2 = this;
-      const error1 = new Error("User changed.");
-      throw error1;
-    } else {
-      closure_3 = closure_3 + 1;
     }
-    await closure_0();
-    closure_3 = tmp;
-    id = tmp4;
-    num14 = closure_1;
-    if (closure_1 === undefined) {
-      num14 = 3;
-    }
-    return "formatToPlainString";
   });
   return obj(...arguments);
 };
+let _asyncToGenerator = _asyncToGenerator_mod;
 const result = size.fileFinishedImporting("modules/network/networkAwareRetry.tsx");
 
-export default function networkAwareRetry() {
-  return obj(...arguments);
+export default function networkAwareRetry(arg0) {
+  let c2;
+  let closure_5;
+  let isRetryable;
+  let jitter;
+  let max;
+  let min;
+  let obj4;
+  let onRetry;
+  let onUserChange;
+  let retryAfterMs;
+  importDefault = arg0;
+  maxAttempts = arg1;
+  if (arg1 === undefined) {
+    maxAttempts = {};
+  }
+  dependencyMap = undefined;
+  _asyncToGenerator = undefined;
+  let str;
+  let signal;
+  let id;
+  let tmp = maxAttempts;
+  if (typeof maxAttempts === "number") {
+    let obj2 = { maxAttempts };
+    tmp = obj2;
+  }
+  maxAttempts = tmp.maxAttempts;
+  let num = 3;
+  if (undefined !== maxAttempts) {
+    num = maxAttempts;
+  }
+  ({ onlineTimeoutMs: c2, onUserChange } = tmp);
+  str = "throwUserChanged";
+  ({ isRetryable, retryAfterMs, onRetry } = tmp);
+  if (undefined !== onUserChange) {
+    str = onUserChange;
+  }
+  signal = tmp.signal;
+  id = str.getId();
+  const tmp2 = retryAsyncDefault;
+  if (null != tmp.delayMs) {
+    let obj3 = { delayMs: tmp.delayMs };
+    obj4 = obj3;
+  } else {
+    ({ min, max, jitter } = tmp);
+    if (undefined === min) {
+      if (undefined === max) {
+        if (undefined === jitter) {
+          obj4 = {
+            delayMs(arg0) {
+                      return 2000 * arg0;
+                    }
+          };
+        }
+      }
+    }
+    const range = { min, max, jitter };
+    obj4 = range;
+  }
+  const fn = () => closure_0();
+  const obj5 = {
+    maxAttempts: num,
+    isRetryable,
+    retryAfterMs,
+    onRetry,
+    signal,
+    beforeRetry() {
+      return closure_1(...arguments);
+    }
+  };
+  const merged = Object.assign(obj4);
+  dependencyMap = _asyncToGenerator(async function(arg0, value) {
+    function waitUntilOnline() {
+      return closure_1_4(...arguments);
+    }
+    closure_0 = arg0;
+    if (c4 === 2) {
+      c4 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp3 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj2 = { value, done: true };
+        return obj2;
+      } else {
+        return { value: "JSON", done: null };
+      }
+    } else {
+      try {
+        c4 = 2;
+        if (0 === id) {
+          if (arg0 === 1) {
+            c4 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 3;
+            const obj3 = { value, done: true };
+            return obj3;
+          } else {
+            let closure_2 = tmp4;
+            closure_1 = tmp;
+            let tmp16Result = c2;
+            if (typeof c2 === "function") {
+              tmp16Result = tmp16();
+            }
+            id = 1;
+            c4 = 1;
+            const obj4 = { value: waitUntilOnline(tmp16Result, signal), done: false };
+            return obj4;
+          }
+        } else if (arg0 === 1) {
+          c4 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c4 = 3;
+          const obj = { value, done: true };
+          return obj;
+        } else {
+          let aborted;
+          if (closure_130_4 != null) {
+            aborted = closure_130_4.aborted;
+          }
+          if (true !== aborted) {
+            if ("ignore" !== closure_130_3) {
+              if (closure_130_5 !== id.getId()) {
+                let error;
+                if ("throwLastError" === closure_130_3) {
+                  error = closure_0;
+                } else {
+                  const _Error = Error;
+                  const self = this;
+                  const self2 = this;
+                  error = new Error("User changed.");
+                }
+                throw error;
+              }
+            }
+          }
+          c4 = 3;
+          return { value: "JSON", done: null };
+        }
+      } catch (tmp19) {
+        c4 = 3;
+        throw tmp19;
+      }
+    }
+  });
+  return tmp2(fn, obj5);
 };

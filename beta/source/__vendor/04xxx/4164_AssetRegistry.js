@@ -1,10 +1,10 @@
 // Module ID: 4164
 // Function ID: 4165
 // Name: AssetRegistry
-// Dependencies: [1118]
+// Dependencies: [1119]
 
 // Module 4164 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1118 */;
+import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/slayer_storefront/intl", scales: [1], hash: "10960215f0e34be09c00b9747b613992", name: "BlackFridayGameExitPromo.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcw==", scales: [1], hash: "b43fd76d9f76ce94abe4db9d04fa56c6", name: "pl.messages.b43fd76d9f76ce94abe4db9d04fa56c6.compiled.messages", type: "jsona" });

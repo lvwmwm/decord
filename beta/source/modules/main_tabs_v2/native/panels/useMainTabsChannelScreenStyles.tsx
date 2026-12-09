@@ -1,15 +1,15 @@
-// Module ID: 18456
-// Function ID: 18457
+// Module ID: 18828
+// Function ID: 18829
 // Name: useMainTabsChannelScreenStyles
-// Dependencies: [19, 17, 5101, 575, 1655, 2]
+// Dependencies: [19, 17, 5186, 575, 1658, 2]
 // Exports: useMainTabsChannelScreenStyles
 
-// Module 18456 (useMainTabsChannelScreenStyles)
+// Module 18828 (useMainTabsChannelScreenStyles)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1655 from "module_1655" /* 1655 */;
+import _mod1658 from "module_1658" /* 1658 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -35,7 +35,7 @@ export function useMainTabsChannelScreenStyles(isDragging, translateX, maxWidth,
   const tmp = closure_3();
   let closure_0 = tmp;
   const elevation = tmp.elevation;
-  let obj = _mod1655;
+  let obj = _mod1658;
   let items = [closure_4, parentFreezeValue, isDragging, translateX, maxWidth, elevation, arg3];
   let c0;
   let c1;

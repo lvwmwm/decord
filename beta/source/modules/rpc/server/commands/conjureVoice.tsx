@@ -1,13 +1,13 @@
-// Module ID: 15998
-// Function ID: 15999
+// Module ID: 16339
+// Function ID: 16340
 // Name: conjureVoice
-// Dependencies: [5855, 1071, 15939, 15930, 2]
+// Dependencies: [5866, 1071, 16278, 16269, 2]
 
-// Module 15998 (conjureVoice)
+// Module 16339 (conjureVoice)
 import Constants2 from "Constants" /* 1071 */;
-import ConjureVoiceSessionCoordinatorDefault from "ConjureVoiceSessionCoordinator" /* 15930 */;
-import Constants from "Constants" /* 5855 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 15939 */;
+import ConjureVoiceSessionCoordinatorDefault from "ConjureVoiceSessionCoordinator" /* 16269 */;
+import Constants from "Constants" /* 5866 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16278 */;
 import size from "module_2" /* 2 */;
 
 let RPC_AUTHENTICATED_SCOPE;

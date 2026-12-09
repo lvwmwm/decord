@@ -1,8 +1,8 @@
-// Module ID: 6600
-// Function ID: 6601
+// Module ID: 6264
+// Function ID: 6265
 // Dependencies: [2]
 
-// Module 6600
+// Module 6264
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/outfit/traveler_haze.png.js");

@@ -1,33 +1,37 @@
-// Module ID: 18300
-// Function ID: 18301
+// Module ID: 18672
+// Function ID: 18673
 // Name: SoundboardSoundPicker
-// Dependencies: [32, 19, 17, 18301, 5909, 1388, 6983, 18302, 1071, 21, 5101, 575, 1655, 563, 18303, 14838, 5676, 6437, 6438, 6174, 1265, 1380, 9638, 5329, 5293, 5692, 1112, 7464, 18307, 18316, 18317, 2]
+// Dependencies: [32, 19, 17, 18673, 5396, 1389, 6688, 18674, 1071, 21, 5186, 575, 1658, 563, 18675, 18668, 6690, 18667, 15105, 7296, 7610, 7637, 5715, 1266, 18679, 5619, 5620, 1381, 11008, 7596, 5780, 5708, 1113, 7364, 18688, 18689, 2]
 
-// Module 18300 (SoundboardSoundPicker)
+// Module 18672 (SoundboardSoundPicker)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import SoundboardConstants from "SoundboardConstants" /* 6983 */;
-import searchSounds from "searchSounds" /* 14838 */;
-import SoundboardStyleConstants from "SoundboardStyleConstants" /* 18302 */;
-import _slicedToArray_mod from "_slicedToArray" /* 32 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5620 */;
+import SoundboardConstants from "SoundboardConstants" /* 6688 */;
+import SoundboardTypes from "SoundboardTypes" /* 6690 */;
+import searchSounds from "searchSounds" /* 15105 */;
+import SoundboardStyleConstants from "SoundboardStyleConstants" /* 18674 */;
+import SoundboardSoundPickerList from "SoundboardSoundPickerList" /* 18679 */;
+import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ExpressionPickerStore from "ExpressionPickerStore" /* 18301 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5909 */;
-import UserStore from "UserStore" /* 1388 */;
+import ExpressionPickerStore from "ExpressionPickerStore" /* 18673 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
+import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
+
+let set;
 
 let closure_12;
 let map1;
 let metroImportDefault;
 let metroRequire;
 let obj2;
-let _slicedToArray = _slicedToArray_mod;
 const View = react_native.View;
 ({ setSearchQuery: metroRequire, useExpressionPickerStore: metroImportDefault } = ExpressionPickerStore);
-const SoundboardPickerType = SoundboardConstants.SoundboardPickerType;
+let SoundboardPickerType = SoundboardConstants.SoundboardPickerType;
 const SOUND_ROW_HORIZONTAL_PADDING = SoundboardStyleConstants.SOUND_ROW_HORIZONTAL_PADDING;
 const EXPRESSION_FOOTER_HEIGHT = Constants.EXPRESSION_FOOTER_HEIGHT;
 ({ jsx: closure_12, jsxs: map1 } = Fragment);
@@ -36,119 +40,204 @@ obj2 = { paddingHorizontal: SOUND_ROW_HORIZONTAL_PADDING, padding: nativeDefault
 let closure_14 = createStyles.createStyles(obj);
 const memoResult = react.memo(function SoundboardSoundPicker(channel) {
   let SearchBar;
-  let SoundboardSoundPickerList;
   let _undefined;
   let analyticsSource;
-  let availableSounds;
-  let c3;
-  let categories;
-  let currentUser;
+  let c7;
   let intl;
   let intl2;
-  let items3;
-  let items5;
-  let items6;
-  let items7;
-  let mediaSessionId;
-  let obj15;
-  let obj17;
-  let obj8;
+  let items10;
+  let items11;
+  let items4;
+  let items9;
+  let obj13;
+  let obj6;
   let startExpanded;
-  let sum;
-  let tmp15;
-  let tmp26;
-  let tmp3;
+  let tmp20;
+  let tmp37;
   let tmp4;
+  let tmp41;
+  let tmp5;
   channel = channel.channel;
   ({ analyticsSource, startExpanded } = channel);
   if (startExpanded === undefined) {
     startExpanded = true;
   }
-  availableSounds = undefined;
-  _slicedToArray = undefined;
-  const tmp = closure_14();
-  let obj = react;
-  [tmp3, tmp4] = _slicedToArray(react.useState(0), 2);
-  const tmp2 = _slicedToArray(react.useState(0), 2);
-  const ref = react.useRef(null);
-  const obj2 = channel(availableSounds[12]);
+  let stateFromStores;
+  let categories;
+  let availableSounds;
+  c7 = undefined;
+  let sum1;
+  let ref1;
+  SoundboardPickerType = undefined;
+  let ref2;
+  let callback1;
+  let tmp = closure_14();
+  let obj = availableSounds;
+  let tmp2 = categories;
+  let tmp3 = categories(availableSounds.useState(0), 2);
+  [tmp4, tmp5] = tmp3;
+  const ref = availableSounds.useRef(null);
+  let tmp7 = channel;
+  const tmp8 = stateFromStores;
+  const obj2 = channel(stateFromStores[12]);
   const sharedValue = obj2.useSharedValue(0);
-  const items = [UserStore];
-  const obj3 = channel(availableSounds[13]);
-  const stateFromStores = obj3.useStateFromStores(items, () => currentUser.getCurrentUser());
-  const items1 = [RTCConnectionStore];
-  const obj4 = channel(availableSounds[13]);
-  const stateFromStores1 = obj4.useStateFromStores(items1, () => mediaSessionId.getMediaSessionId());
-  const tmp12 = stateFromStores(availableSounds[14])(channel, { filterOutEmptyCurrentGuild: true });
-  ({ categories, availableSounds } = tmp12);
-  const tmp13 = closure_7((searchQuery) => searchQuery.searchQuery);
-  const useState = react.useState;
-  const obj5 = channel(availableSounds[15]);
-  [tmp15, c3] = useState(obj5.searchSounds(tmp13, availableSounds, stateFromStores, channel));
-  _slicedToArray(useState(obj5.searchSounds(tmp13, availableSounds, stateFromStores, channel)), 2);
-  const obj6 = channel(availableSounds[14]);
-  const searchCategories = obj6.useSearchCategories(categories, tmp15, tmp13);
-  const insets = stateFromStores(availableSounds[16])({ isKeyboardAwareOnAndroid: false }).insets;
-  const tmp17 = stateFromStores(availableSounds[17]);
-  if (analyticsSource === stateFromStores(availableSounds[18]).VOICE_PANEL_DOCK) {
-    const items2 = [stateFromStores(availableSounds[18]).VOICE_PANEL_DOCK];
-    items3 = items2;
+  const items = [ref1];
+  const obj3 = channel(stateFromStores[13]);
+  stateFromStores = obj3.useStateFromStores(items, () => ref1.getCurrentUser());
+  const items1 = [sum1];
+  const obj4 = channel(stateFromStores[13]);
+  const stateFromStores1 = obj4.useStateFromStores(items1, () => sum1.getMediaSessionId());
+  const tmp13 = ref(stateFromStores[14])(channel, { filterOutEmptyCurrentGuild: true });
+  categories = tmp13.categories;
+  availableSounds = tmp13.availableSounds;
+  const tmp14 = ref(stateFromStores[15])();
+  const isNewSound = tmp14.isNewSound;
+  const items2 = [categories, isNewSound];
+  const markGuildSeen = tmp14.markGuildSeen;
+  const memo = availableSounds.useMemo(() => {
+    let categoryInfo;
+    let items;
+    set = new Set();
+    for (const item10013 of categories) {
+      ({ categoryInfo, items } = item10013);
+      let tmp = categoryInfo;
+      let someResult = categoryInfo.type === SoundboardTypes.SoundboardSoundGridSectionType.GUILD;
+      if (someResult) {
+        someResult = items.some((type) => {
+          const tmp = type.type === channel(stateFromStores[16]).SoundboardSoundItemType.SOUND && isNewSound(type.sound);
+          return tmp;
+        });
+      }
+      if (someResult) {
+        let addResult = set.add(tmp.guild.id);
+      }
+      continue;
+    }
+    return set;
+  }, items2);
+  const SoundboardNewSoundsBadgeMobileExperiment = channel(stateFromStores[17]).SoundboardNewSoundsBadgeMobileExperiment;
+  const tmp17 = SoundboardNewSoundsBadgeMobileExperiment.useConfig({ location: "SoundboardSoundPicker" }, { autoTrackExposure: memo.size > 0 }).enabled && memo.size > 0;
+  let closure_6 = tmp17;
+  const tmp18 = c7((searchQuery) => searchQuery.searchQuery);
+  const useState = obj.useState;
+  const tmp7Result = tmp7(tmp8[18]);
+  [tmp20, c7] = tmp2(useState(tmp7Result.searchSounds(tmp18, availableSounds, stateFromStores, channel)), 2);
+  tmp2(useState(tmp7Result.searchSounds(tmp18, availableSounds, stateFromStores, channel)), 2);
+  const tmp7Result6 = tmp7(tmp8[14]);
+  const searchCategories = tmp7Result6.useSearchCategories(categories, tmp20, tmp18);
+  const sum = ref2 + tmp12(tmp8[19])({ isKeyboardAwareOnAndroid: false }).insets.bottom;
+  sum1 = sum + tmp12(tmp8[11]).space.PX_16;
+  const tmp12Result = ref(tmp8[20]);
+  if (analyticsSource === ref(tmp8[21]).VOICE_PANEL_DOCK) {
+    const items3 = [tmp12(tmp8[21]).VOICE_PANEL_DOCK];
+    items4 = items3;
   } else {
-    items3 = [];
+    items4 = [];
   }
-  const items4 = [channel, stateFromStores, availableSounds];
-  const analyticsLocations = tmp17(items3, tmp11(tmp7[18]).SOUNDBOARD_ACTION_SHEET).analyticsLocations;
+  const items5 = [channel, stateFromStores, availableSounds];
+  const analyticsLocations = tmp12Result(items4, tmp12(tmp8[21]).SOUNDBOARD_ACTION_SHEET).analyticsLocations;
   const callback = obj.useCallback((arg0) => {
     metroRequire(arg0);
     const obj = searchSounds;
     _undefined(obj.searchSounds(arg0, availableSounds, stateFromStores, channel));
-  }, items4);
-  const obj7 = { type: channel(availableSounds[20]).ImpressionTypes.HALFSHEET, name: channel(availableSounds[20]).ImpressionNames.SOUNDBOARD_POPOUT, properties: obj8 };
-  obj8 = { source: analyticsSource, guild_id: channel.guild_id, media_session_id: stateFromStores1, type: SoundboardPickerType.FULL_PICKER };
-  const tmp11Result = stateFromStores(availableSounds[19]);
-  tmp11Result(obj7);
-  const tmp6Result = channel(availableSounds[12]);
-  const sharedValue1 = tmp6Result.useSharedValue(-1);
-  const tmp6Result4 = channel(availableSounds[12]);
-  const sharedValue2 = tmp6Result4.useSharedValue(false);
-  const obj9 = { value: analyticsLocations, children: items5 };
-  const AnalyticsLocationProvider = tmp6(tmp7[17]).AnalyticsLocationProvider;
-  const tmp6Result5 = channel(availableSounds[21]);
-  let isIOSResult = tmp6Result5.isIOS();
+  }, items5);
+  const obj5 = { type: tmp7(tmp8[23]).ImpressionTypes.HALFSHEET, name: tmp7(tmp8[23]).ImpressionNames.SOUNDBOARD_POPOUT, properties: obj6 };
+  obj6 = { source: analyticsSource, guild_id: channel.guild_id, media_session_id: stateFromStores1, type: SoundboardPickerType.FULL_PICKER };
+  const tmp12Result3 = ref(tmp8[22]);
+  tmp12Result3(obj5);
+  const tmp7Result7 = tmp7(tmp8[12]);
+  const sharedValue1 = tmp7Result7.useSharedValue(-1);
+  ref1 = obj.useRef(null);
+  SoundboardPickerType = obj.useRef(startExpanded);
+  ref2 = obj.useRef(null);
+  const items6 = [categories, isNewSound, sum1, tmp17];
+  callback1 = obj.useCallback((arg0) => {
+    let closure_0 = arg0;
+    setImmediate(() => {
+      let tmp4 = null != ref.current;
+      const tmp3 = ref;
+      if (tmp4) {
+        tmp4 = null != tmp2;
+      }
+      if (tmp4) {
+        const current = tmp3.current;
+        let tmp10;
+        const scrollToSoundboardCategory = SoundboardSoundPickerList.scrollToSoundboardCategory;
+        const tmp5 = require;
+        if (closure_6) {
+          tmp10 = isNewSound;
+        }
+        const result = scrollToSoundboardCategory(current, tmp2, tmp, tmp8, tmp10);
+        const tmp5Result = tmp5(5619);
+        const result1 = tmp5Result.triggerHapticFeedback(haptics_HapticFeedbackTypesDefault.IMPACT_LIGHT);
+      }
+    });
+  }, items6);
+  const items7 = [callback1];
+  const items8 = [callback1];
+  const callback2 = obj.useCallback((current) => {
+    metroRequire("");
+    if (ref.current) {
+      callback1(current);
+    } else {
+      ref2.current = current;
+      current = ref1.current;
+      if (current != null) {
+        current.expandActionSheet();
+      }
+    }
+  }, items7);
+  const callback3 = obj.useCallback(() => {
+    ref.current = true;
+    const current = ref2.current;
+    ref2.current = null;
+    if (null != current) {
+      callback1(current);
+    }
+  }, items8);
+  const tmp7Result8 = tmp7(tmp8[12]);
+  const sharedValue2 = tmp7Result8.useSharedValue(false);
+  const obj7 = { value: analyticsLocations, children: items9 };
+  const AnalyticsLocationProvider = tmp7(tmp8[20]).AnalyticsLocationProvider;
+  const tmp7Result9 = tmp7(tmp8[27]);
+  let isIOSResult = tmp7Result9.isIOS();
   if (isIOSResult) {
-    const obj10 = { animatedSheetIndex: sharedValue1, portalHostName: "soundboard-footer", followSystemKeyboard: true, constrainToActionSheet: true };
-    isIOSResult = closure_12(tmp11(tmp7[22]), obj10);
+    const obj8 = { animatedSheetIndex: sharedValue1, portalHostName: "soundboard-footer", followSystemKeyboard: true, constrainToActionSheet: true };
+    isIOSResult = callback1(tmp12(tmp8[28]), obj8);
   }
-  items5 = [isIOSResult, ];
-  const obj11 = { animatedIndex: sharedValue1, scrollable: true, startExpanded, footer: tmp26, children: items7 };
-  const BottomSheet = tmp6(tmp7[23]).BottomSheet;
-  tmp26 = undefined;
-  const tmp6Result6 = channel(availableSounds[21]);
-  if (tmp6Result6.isAndroid()) {
-    tmp26 = closure_12(tmp6(tmp7[24]).PortalHost, { name: "soundboard-footer" });
+  items9 = [isIOSResult, ];
+  const obj9 = { ref: ref1, onExpand: callback3, animatedIndex: sharedValue1, scrollable: true, startExpanded, footer: tmp37, children: items11 };
+  const BottomSheet = tmp7(tmp8[29]).BottomSheet;
+  tmp37 = undefined;
+  const tmp7Result10 = tmp7(tmp8[27]);
+  if (tmp7Result10.isAndroid()) {
+    tmp37 = callback1(tmp7(tmp8[30]).PortalHost, { name: "soundboard-footer" });
   }
-  const obj12 = { style: tmp.container, children: items6 };
-  const obj13 = { accessibilityRole: "header", variant: "heading-lg/semibold", style: tmp.title, children: intl.string(channel(availableSounds[26]).t.ABjMWI) };
-  const Text = tmp6(tmp7[25]).Text;
-  intl = tmp6(tmp7[26]).intl;
-  items6 = [closure_12(Text, obj13), , , ];
-  const obj14 = { style: tmp.header, children: closure_12(SearchBar, obj15) };
-  obj15 = { size: "md", placeholder: intl2.string(channel(availableSounds[26]).t.sKt3xS), onChange: callback };
-  SearchBar = tmp6(tmp7[27]).SearchBar;
-  intl2 = tmp6(tmp7[26]).intl;
-  items6[1] = closure_12(View, obj14);
-  const obj16 = { style: tmp.body, children: closure_12(SoundboardSoundPickerList, obj17) };
-  obj17 = { listRef: ref, channel, insetBottom: sum + stateFromStores(availableSounds[11]).space.PX_16, scrollPosition: sharedValue, setCategoryIndex: tmp4, categories: searchCategories, shouldShowPremiumUpsell: sharedValue2 };
-  SoundboardSoundPickerList = tmp6(tmp7[28]).SoundboardSoundPickerList;
-  sum = EXPRESSION_FOOTER_HEIGHT + insets.bottom;
-  items6[2] = closure_12(View, obj16);
-  items6[3] = closure_12(stateFromStores(availableSounds[29]), { shouldShow: sharedValue2 });
-  items7 = [closure_13(View, obj12), ];
-  const obj18 = { guildId: channel.guild_id, listRef: ref, categories, categoryIndex: tmp3 };
-  items7[1] = closure_12(stateFromStores(availableSounds[30]), obj18);
-  items5[1] = closure_13(BottomSheet, obj11);
-  return closure_13(AnalyticsLocationProvider, obj9);
+  const obj10 = { style: tmp.container, children: items10 };
+  const obj11 = { accessibilityRole: "header", variant: "heading-lg/semibold", style: tmp.title, children: intl.string(tmp7(tmp8[32]).t.ABjMWI) };
+  const Text = tmp7(tmp8[31]).Text;
+  intl = tmp7(tmp8[32]).intl;
+  items10 = [callback1(Text, obj11), , , ];
+  const obj12 = { style: tmp.header, children: callback1(SearchBar, obj13) };
+  obj13 = { size: "md", placeholder: intl2.string(tmp7(tmp8[32]).t.sKt3xS), onChange: callback };
+  SearchBar = tmp7(tmp8[33]).SearchBar;
+  intl2 = tmp7(tmp8[32]).intl;
+  items10[1] = callback1(isNewSound, obj12);
+  const obj14 = { style: tmp.body, children: callback1(tmp7(tmp8[24]).SoundboardSoundPickerList, { listRef: ref, channel, insetBottom: sum1, scrollPosition: sharedValue, setCategoryIndex: tmp5, categories: searchCategories, shouldShowPremiumUpsell: sharedValue2, guildIdsWithNewSounds: memo, showNewSoundBadges: tmp17, isNewSound, onGuildSoundsSeen: markGuildSeen }) };
+  items10[2] = callback1(isNewSound, obj14);
+  items10[3] = callback1(ref(tmp8[34]), { shouldShow: sharedValue2 });
+  items11 = [closure_13(isNewSound, obj10), ];
+  const obj15 = { guildId: channel.guild_id, categories, categoryIndex: tmp4, guildIdsWithNewSounds: tmp41, onPressCategory: callback2 };
+  tmp41 = undefined;
+  const tmp12Result4 = ref(tmp8[35]);
+  const tmp39 = callback1;
+  if (tmp17) {
+    tmp41 = memo;
+  }
+  items11[1] = tmp39(tmp12Result4, obj15);
+  items9[1] = closure_13(BottomSheet, obj9);
+  return closure_13(AnalyticsLocationProvider, obj7);
 });
-const result = size.fileFinishedImporting("modules/soundboard/native/SoundboardSoundPicker.tsx");
+let result = size.fileFinishedImporting("modules/soundboard/native/SoundboardSoundPicker.tsx");
 
 export default memoResult;

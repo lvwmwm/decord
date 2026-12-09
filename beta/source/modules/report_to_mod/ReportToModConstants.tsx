@@ -1,9 +1,9 @@
-// Module ID: 10832
-// Function ID: 10833
+// Module ID: 10974
+// Function ID: 10975
 // Name: ReportToModConstants
 // Dependencies: [1071, 1083, 2]
 
-// Module 10832 (ReportToModConstants)
+// Module 10974 (ReportToModConstants)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;

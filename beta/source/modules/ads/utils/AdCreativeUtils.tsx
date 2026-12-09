@@ -1,11 +1,11 @@
-// Module ID: 16761
-// Function ID: 16762
+// Module ID: 17120
+// Function ID: 17121
 // Name: AdCreativeUtils
-// Dependencies: [6936, 2]
+// Dependencies: [6059, 2]
 // Exports: getCreativeAnalyticsParams, getQuestDockAdCreativeId, getQuestDockQuest
 
-// Module 16761 (AdCreativeUtils)
-import AdCreativeType from "AdCreativeType" /* 6936 */;
+// Module 17120 (AdCreativeUtils)
+import AdCreativeType from "AdCreativeType" /* 6059 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/ads/utils/AdCreativeUtils.tsx");

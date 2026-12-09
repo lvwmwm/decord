@@ -1,16 +1,16 @@
-// Module ID: 13063
-// Function ID: 13064
+// Module ID: 12907
+// Function ID: 12908
 // Name: useKeyboardStateSharedValue
-// Dependencies: [1498, 1655, 5677, 2023, 5288, 11854, 2]
+// Dependencies: [1501, 1658, 6647, 2026, 5775, 11589, 2]
 // Exports: default, getKeyboardStateWorklet
 
-// Module 13063 (useKeyboardStateSharedValue)
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11854 */;
-import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1498 */;
-import module_1655 from "module_1655" /* 1655 */;
-import useCustomKeyboardHeight_mod from "useCustomKeyboardHeight" /* 5677 */;
-import useSystemKeyboardHeight_mod from "useSystemKeyboardHeight" /* 2023 */;
-import useKeyboardType_mod from "useKeyboardType" /* 5288 */;
+// Module 12907 (useKeyboardStateSharedValue)
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11589 */;
+import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1501 */;
+import module_1658 from "module_1658" /* 1658 */;
+import useCustomKeyboardHeight_mod from "useCustomKeyboardHeight" /* 6647 */;
+import useSystemKeyboardHeight_mod from "useSystemKeyboardHeight" /* 2026 */;
+import useKeyboardType_mod from "useKeyboardType" /* 5775 */;
 import size from "module_2" /* 2 */;
 
 let tmp6;
@@ -18,7 +18,7 @@ let tmp7;
 let useCustomKeyboardHeight;
 let useKeyboardType;
 let useSystemKeyboardHeight;
-const makeMutable = module_1655.makeMutable;
+const makeMutable = module_1658.makeMutable;
 const obj = { customKeyboardHeight: useCustomKeyboardHeight.getCustomKeyboardHeight(), keyboardHeight: useSystemKeyboardHeight.getSystemKeyboardHeight(), keyboardType: useKeyboardType.getKeyboardType() };
 useCustomKeyboardHeight = useCustomKeyboardHeight_mod;
 useSystemKeyboardHeight = useSystemKeyboardHeight_mod;

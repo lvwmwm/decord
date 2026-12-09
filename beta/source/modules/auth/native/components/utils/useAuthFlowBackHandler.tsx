@@ -1,11 +1,11 @@
-// Module ID: 17746
-// Function ID: 17747
+// Module ID: 18099
+// Function ID: 18100
 // Name: useAuthFlowBackHandler
-// Dependencies: [19, 17729, 17725, 7255, 2]
+// Dependencies: [19, 18084, 18080, 6834, 2]
 // Exports: default
 
-// Module 17746 (useAuthFlowBackHandler)
-import RegistrationConstants from "RegistrationConstants" /* 17729 */;
+// Module 18099 (useAuthFlowBackHandler)
+import RegistrationConstants from "RegistrationConstants" /* 18084 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

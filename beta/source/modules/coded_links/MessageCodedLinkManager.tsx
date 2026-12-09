@@ -1,16 +1,16 @@
-// Module ID: 19852
-// Function ID: 19853
+// Module ID: 20226
+// Function ID: 20227
 // Name: MessageCodedLinkManager
-// Dependencies: [5, 8305, 5820, 1082, 5819, 5823, 19853, 7877, 7923, 19860, 12158, 19862, 12435, 19863, 13101, 7533, 19864, 2]
+// Dependencies: [5, 6012, 5806, 1082, 5805, 5809, 12953, 7924, 7972, 20227, 11493, 20229, 12274, 20230, 20231, 7563, 20232, 2]
 
-// Module 19852 (MessageCodedLinkManager)
+// Module 20226 (MessageCodedLinkManager)
 import Constants from "Constants" /* 1082 */;
-import findCodedLinksDefault from "findCodedLinks" /* 5819 */;
-import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 19864 */;
+import findCodedLinksDefault from "findCodedLinks" /* 5805 */;
+import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20232 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildTemplateStore from "GuildTemplateStore" /* 8305 */;
-import InviteStore from "InviteStore" /* 5820 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
+import GuildTemplateStore from "GuildTemplateStore" /* 6012 */;
+import InviteStore from "InviteStore" /* 5806 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
 import size from "module_2" /* 2 */;
 
 let c0, c1, c2;
@@ -89,8 +89,9 @@ function resolveMessageCodedLinks(content) {
           }
         }));
       } else if (content(tmp2[5]).CodedLinkType.TEMPLATE === type) {
-        const tmpResult5 = content(tmp2[6]);
-        const result1 = tmpResult5.queueMessageLinkFetch(closure_2_3(function*(arg0, value) {
+        const tmp13 = closure_2_3;
+        const tmpResult4 = content(tmp2[6]);
+        const result1 = tmpResult4.queueMessageLinkFetch(closure_2_3(function*(arg0, value) {
           let v1;
           if (c0 === 2) {
             c0 = 3;
@@ -160,13 +161,12 @@ function resolveMessageCodedLinks(content) {
                                       if (content(tmp2[5]).CodedLinkType.CONJURE_PROJECT !== type) {
                                         if (content(tmp2[5]).CodedLinkType.USER_WISHLIST !== type) {
                                           if (content(tmp2[5]).CodedLinkType.USER_PROFILE === type) {
-                                            const tmp9 = closure_2_1;
                                             closure_2_1(tmp2[9])(code, channel_id);
                                           } else if (content(tmp2[5]).CodedLinkType.GAME_ORGANIZATION_INVITE === type) {
-                                            const tmpResult6 = content(tmp2[10]);
-                                            if (tmpResult6.getLinkedGameOrgInvitesEnabled("MessageCodedLinkManager")) {
-                                              const tmpResult7 = content(tmp2[6]);
-                                              const result2 = tmpResult7.queueMessageLinkFetch(closure_2_3(function*(arg0, value) {
+                                            const tmpResult5 = content(tmp2[10]);
+                                            if (tmpResult5.getLinkedGameOrgInvitesEnabled("MessageCodedLinkManager")) {
+                                              const tmpResult6 = content(tmp2[6]);
+                                              const result2 = tmpResult6.queueMessageLinkFetch(closure_2_3(function*(arg0, value) {
                                                 let closure_0;
                                                 let v1;
                                                 if (c2 === 2) {
@@ -224,8 +224,7 @@ function resolveMessageCodedLinks(content) {
                                             if (content(tmp2[5]).CodedLinkType.SOCIAL_LAYER_STOREFRONT !== type) {
                                               if (content(tmp2[5]).CodedLinkType.SOCIAL_LAYER_STOREFRONT_APP !== type) {
                                                 if (content(tmp2[5]).CodedLinkType.APP_DIRECTORY_PROFILE === type) {
-                                                  const tmpResult8 = content(tmp2[14]);
-                                                  const embedApplication = tmpResult8.getEmbedApplication(code);
+                                                  let tmp5 = closure_2_1(tmp2[14])(code);
                                                 } else {
                                                   const tmp3 = globalThis;
                                                   const _Error = Error;
@@ -234,7 +233,6 @@ function resolveMessageCodedLinks(content) {
                                                 }
                                               }
                                             }
-                                            let tmp5 = closure_2_1;
                                             closure_2_1(tmp2[13])(type, code);
                                           }
                                         }
@@ -326,8 +324,9 @@ function resolveMessageCodedLinks(content) {
               }
             }));
           } else if (content(tmp2[5]).CodedLinkType.TEMPLATE === type) {
-            const tmpResult5 = content(tmp2[6]);
-            const result1 = tmpResult5.queueMessageLinkFetch(closure_2_3(function*(arg0, value) {
+            const tmp13 = closure_2_3;
+            const tmpResult4 = content(tmp2[6]);
+            const result1 = tmpResult4.queueMessageLinkFetch(closure_2_3(function*(arg0, value) {
               let v1;
               if (c0 === 2) {
                 c0 = 3;
@@ -397,13 +396,12 @@ function resolveMessageCodedLinks(content) {
                                           if (content(tmp2[5]).CodedLinkType.CONJURE_PROJECT !== type) {
                                             if (content(tmp2[5]).CodedLinkType.USER_WISHLIST !== type) {
                                               if (content(tmp2[5]).CodedLinkType.USER_PROFILE === type) {
-                                                const tmp9 = closure_2_1;
                                                 closure_2_1(tmp2[9])(code, channel_id);
                                               } else if (content(tmp2[5]).CodedLinkType.GAME_ORGANIZATION_INVITE === type) {
-                                                const tmpResult6 = content(tmp2[10]);
-                                                if (tmpResult6.getLinkedGameOrgInvitesEnabled("MessageCodedLinkManager")) {
-                                                  const tmpResult7 = content(tmp2[6]);
-                                                  const result2 = tmpResult7.queueMessageLinkFetch(closure_2_3(function*(arg0, value) {
+                                                const tmpResult5 = content(tmp2[10]);
+                                                if (tmpResult5.getLinkedGameOrgInvitesEnabled("MessageCodedLinkManager")) {
+                                                  const tmpResult6 = content(tmp2[6]);
+                                                  const result2 = tmpResult6.queueMessageLinkFetch(closure_2_3(function*(arg0, value) {
                                                     let closure_0;
                                                     let v1;
                                                     if (c2 === 2) {
@@ -461,8 +459,7 @@ function resolveMessageCodedLinks(content) {
                                                 if (content(tmp2[5]).CodedLinkType.SOCIAL_LAYER_STOREFRONT !== type) {
                                                   if (content(tmp2[5]).CodedLinkType.SOCIAL_LAYER_STOREFRONT_APP !== type) {
                                                     if (content(tmp2[5]).CodedLinkType.APP_DIRECTORY_PROFILE === type) {
-                                                      const tmpResult8 = content(tmp2[14]);
-                                                      const embedApplication = tmpResult8.getEmbedApplication(code);
+                                                      let tmp5 = closure_2_1(tmp2[14])(code);
                                                     } else {
                                                       const tmp3 = globalThis;
                                                       const _Error = Error;
@@ -471,7 +468,6 @@ function resolveMessageCodedLinks(content) {
                                                     }
                                                   }
                                                 }
-                                                let tmp5 = closure_2_1;
                                                 closure_2_1(tmp2[13])(type, code);
                                               }
                                             }
@@ -506,7 +502,7 @@ class MessageCodedLinkManager extends AutomaticLifecycleManager {
   }
 }
 let tmp5 = new tmp(tmp4, tmp3, tmp2, Object, defineProperty, MessageCodedLinkManager, importDefault);
-setupLoadFromMessageManagerHandlersDefault(tmp5, resolveMessageCodedLinks);
+const tmp8 = setupLoadFromMessageManagerHandlersDefault(tmp5, resolveMessageCodedLinks);
 let result = size.fileFinishedImporting("modules/coded_links/MessageCodedLinkManager.tsx");
 
 export default tmp5;

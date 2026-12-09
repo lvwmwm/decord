@@ -1,20 +1,20 @@
-// Module ID: 14819
-// Function ID: 14820
+// Module ID: 15084
+// Function ID: 15085
 // Name: conjureSettingValues
 // Dependencies: [32, 2]
-// Exports: conjureSecretsSubmission, conjureSettingAnyStoredValue, conjureSettingBaseline, conjureSettingDraftKey, conjureSettingStoredValue, conjureSettingValuesEqual, conjureSettingValuesSubmission, mergeSubmittedServerValues
+// Exports: conjureSecretsSubmission, conjureSettingBaseline, conjureSettingFilledValue, conjureSettingValuesEqual, conjureSettingValuesSubmission, mergeSubmittedSettingValues
 
-// Module 14819 (conjureSettingValues)
+// Module 15084 (conjureSettingValues)
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
-function conjureSettingSubmitValue(def2, values) {
+function conjureSettingSubmitValue(def2, num) {
   if ("number" === def2.type) {
-    if (typeof values === "number") {
-      return values;
+    if (typeof num === "number") {
+      return num;
     } else {
       const _String2 = String;
-      const str6 = String(values);
+      const str6 = String(num);
       const str7 = str6.trim();
       if ("" === str7) {
         return null;
@@ -31,10 +31,10 @@ function conjureSettingSubmitValue(def2, values) {
     }
   } else if (true === def2.multiple) {
     const _Array = Array;
-    let found = values;
-    if (!Array.isArray(values)) {
+    let found = num;
+    if (!Array.isArray(num)) {
       const _String = String;
-      const str = String(values);
+      const str = String(num);
       const parts = str.split(/[\s,]+/);
       found = parts.filter((item) => "" !== item);
     }
@@ -43,7 +43,7 @@ function conjureSettingSubmitValue(def2, values) {
       if ("game" === def2.type) {
         const _Array2 = Array;
         items = null;
-        if (Array.isArray(values)) {
+        if (Array.isArray(num)) {
           items = [];
         }
       }
@@ -52,37 +52,13 @@ function conjureSettingSubmitValue(def2, values) {
     return found;
   } else {
     let tmp;
-    if (typeof values !== "string") {
-      tmp = values;
+    if (typeof num !== "string") {
+      tmp = num;
     } else {
       tmp = null;
     }
     return tmp;
   }
-}
-function mergeSubmittedSettingValues(values, values2) {
-  let tmp7;
-  let tmp8;
-  let obj = values2;
-  const obj3 = {};
-  const merged = Object.assign(values);
-  const _Object = Object;
-  if (values2 == null) {
-    obj = {};
-  }
-  const entries1 = entries(obj);
-  const tmp3 = entries1[Symbol.iterator]();
-  while (tmp3 !== undefined) {
-    let tmp6 = _slicedToArray(tmp4, 2);
-    [tmp7, tmp8] = tmp6;
-    if (null == tmp8) {
-      delete obj2[tmp7];
-    } else {
-      obj3[tmp7] = tmp9;
-    }
-    continue;
-  }
-  return obj3;
 }
 let _slicedToArray = _slicedToArray_mod;
 const result = size.fileFinishedImporting("modules/conjure/settings/conjureSettingValues.tsx");
@@ -99,146 +75,63 @@ export function conjureSettingBaseline(type, arg1) {
   }
   return tmp;
 }
-export function conjureSettingDraftKey(def2, serverId) {
-  if (true === def2.per_server) {
-    let key;
-    if (null != serverId) {
-      const _HermesInternal = HermesInternal;
-      key = "" + serverId + ":" + def2.key;
+export function conjureSettingFilledValue(schema, found) {
+  let tmp2;
+  if (null != schema.values[found.key]) {
+    if ("" !== schema.values[found.key]) {
+      tmp2 = tmp;
     }
-    return key;
   }
-  key = def2.key;
-}
-export function conjureSettingStoredValue(stateFromStores, per_server, serverId) {
-  let tmp3;
-  if (true !== per_server.per_server) {
-    let tmp7;
-    if (stateFromStores != null) {
-      tmp7 = stateFromStores.values[per_server.key];
-    }
-    tmp3 = tmp7;
-  } else if (null != serverId) {
-    let tmp4;
-    if (stateFromStores != null) {
-      const server_values = stateFromStores.server_values;
-      if (server_values != null) {
-        if (server_values[serverId] != null) {
-          tmp4 = tmp5[per_server.key];
-        }
-      }
-    }
-    tmp3 = tmp4;
-  }
-  return tmp3;
-}
-export function conjureSettingAnyStoredValue(server_values, found) {
-  let mapped;
-  if (true === found.per_server) {
-    const tmp = globalThis;
-    server_values = server_values.server_values;
-    const _Object = Object;
-    if (server_values == null) {
-      server_values = {};
-    }
-    const values2 = values(server_values);
-    mapped = values2.map((item) => item[found.key]);
-  } else {
-    mapped = [server_values.values[found.key]];
-  }
-  return mapped.find((item) => null != item && "" !== item);
+  return tmp2;
 }
 export function conjureSettingValuesSubmission(stateFromStores, arg1) {
-  let closure_3;
-  let closure_4;
-  let obj4;
-  let obj7;
+  let obj3;
   _slicedToArray = stateFromStores;
   const values = {};
-  const obj2 = {};
-  function _loop() {
-    let obj;
-    const index = closure_3.indexOf(":");
-    let substr = null;
-    if (-1 !== index) {
-      substr = arr.slice(0, index);
-    }
-    const substr1 = arr.slice(index + 1);
+  function _loop(arg0) {
+    let closure_0 = arg0;
     let found;
-    if (stateFromStores != null) {
-      const schema = tmp4.schema;
-      found = schema.find((key) => key.key === substr1);
+    if (closure_0 != null) {
+      const schema = tmp.schema;
+      found = schema.find((key) => key.key === closure_0);
     }
-    if (null != found) {
-      if (true === found.per_server === null != substr) {
+    if (null == found) {
+      return 0;
+    } else {
+      const tmp5 = conjureSettingSubmitValue(found, closure_2);
+      if (undefined !== tmp5) {
         let tmp6;
-        const tmp19 = conjureSettingSubmitValue(found, closure_4);
-        if (true !== found.per_server) {
-          let tmp9;
-          if (stateFromStores != null) {
-            tmp9 = tmp4.values[found.key];
-          }
-          tmp6 = tmp9;
-        } else if (null != substr) {
-          let tmp7;
-          if (stateFromStores != null) {
-            const server_values = tmp4.server_values;
-            if (server_values != null) {
-              if (server_values[substr] != null) {
-                tmp7 = tmp8[found.key];
-              }
-            }
-          }
-          tmp6 = tmp7;
+        if (closure_0 != null) {
+          tmp6 = tmp.values[arg0];
         }
-        if (undefined !== tmp19) {
-          if (tmp6 == null) {
-            tmp6 = "checkbox" !== found.type && null;
-          }
-          const _JSON = JSON;
-          const _JSON2 = JSON;
-          const json = JSON.stringify(tmp19);
-          if (json !== JSON.stringify(tmp6)) {
-            if (null == substr) {
-              obj[substr1] = tmp19;
-            } else {
-              obj = {};
-              const merged = Object.assign(obj2[substr]);
-              obj[substr1] = tmp19;
-              obj2[substr] = obj;
-            }
-          }
+        if (tmp6 == null) {
+          tmp6 = "checkbox" !== found.type && null;
         }
-        return 0;
+        const _JSON = JSON;
+        const _JSON2 = JSON;
+        const json = JSON.stringify(tmp5);
+        if (json !== JSON.stringify(tmp6)) {
+          obj[arg0] = tmp5;
+        }
       }
+      return 0;
     }
-    return 0;
   }
   const entries = Object.entries(arg1);
   const tmp2 = entries[Symbol.iterator]();
   while (tmp2 !== undefined) {
-    let tmp4 = _slicedToArray;
     let tmp5 = _slicedToArray(tmp3, 2);
-    [closure_3, closure_4] = tmp5;
-    let _loopResult = _loop();
+    let closure_2 = tmp5[1];
+    let _loopResult = _loop(tmp5[0]);
     continue;
   }
   if (Object.keys(values).length > 0) {
-    obj4 = { values };
-    const obj3 = { values };
+    obj3 = { values };
+    const obj2 = { values };
   } else {
-    obj4 = {};
+    obj3 = {};
   }
-  const obj5 = {};
-  let merged = Object.assign(obj4);
-  if (Object.keys(obj2).length > 0) {
-    obj7 = { server_values: obj2 };
-    const obj6 = { server_values: obj2 };
-  } else {
-    obj7 = {};
-  }
-  const merged1 = Object.assign(obj7);
-  return obj5;
+  return obj3;
 }
 export function conjureSecretsSubmission(memo, secrets) {
   if (0 === Object.keys(secrets).length) {
@@ -277,29 +170,27 @@ export function conjureSecretsSubmission(memo, secrets) {
     return obj;
   }
 }
-export function mergeSubmittedServerValues(server_values, server_values2) {
-  const obj = {};
-  const merged = Object.assign(server_values);
-  let obj2 = server_values2;
+export function mergeSubmittedSettingValues(values, values2) {
+  let tmp7;
+  let tmp8;
+  let obj = values2;
+  const obj3 = {};
+  const merged = Object.assign(values);
   const _Object = Object;
-  if (server_values2 == null) {
-    obj2 = {};
+  if (values2 == null) {
+    obj = {};
   }
-  const keys1 = keys(obj2);
-  for (const item10016 of keys1) {
-    let obj3 = obj[item10016];
-    let tmp3 = item10016;
-    let tmp4 = mergeSubmittedSettingValues;
-    if (obj3 == null) {
-      obj3 = {};
+  const entries1 = entries(obj);
+  const tmp3 = entries1[Symbol.iterator]();
+  while (tmp3 !== undefined) {
+    let tmp6 = _slicedToArray(tmp4, 2);
+    [tmp7, tmp8] = tmp6;
+    if (null == tmp8) {
+      delete obj2[tmp7];
+    } else {
+      obj3[tmp7] = tmp9;
     }
-    let tmp5;
-    if (server_values2 != null) {
-      tmp5 = server_values2[tmp3];
-    }
-    obj[item10016] = tmp4(obj3, tmp5);
     continue;
   }
-  return obj;
+  return obj3;
 }
-export { mergeSubmittedSettingValues };

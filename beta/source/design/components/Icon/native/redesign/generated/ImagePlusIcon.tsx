@@ -1,14 +1,14 @@
-// Module ID: 18564
-// Function ID: 18565
+// Module ID: 18932
+// Function ID: 18933
 // Name: ImagePlusIcon
-// Dependencies: [19, 21, 575, 5787, 18565, 2]
+// Dependencies: [19, 21, 575, 5903, 18933, 2]
 // Exports: ImagePlusIcon
 
-// Module 18564 (ImagePlusIcon)
+// Module 18932 (ImagePlusIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5787 */;
-import AssetRegistry from "AssetRegistry" /* 18565 */;
+import BaseIconImage2 from "BaseIconImage" /* 5903 */;
+import AssetRegistry from "AssetRegistry" /* 18933 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

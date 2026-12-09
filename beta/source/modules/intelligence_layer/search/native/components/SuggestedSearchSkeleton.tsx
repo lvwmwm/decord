@@ -1,22 +1,22 @@
-// Module ID: 19097
-// Function ID: 19098
+// Module ID: 19458
+// Function ID: 19459
 // Name: SuggestedSearchSkeleton
-// Dependencies: [19, 17, 13356, 9077, 21, 5101, 575, 1655, 5311, 2]
+// Dependencies: [19, 17, 13214, 9035, 21, 5186, 575, 1658, 5734, 2]
 // Exports: default
 
-// Module 19097 (SuggestedSearchSkeleton)
+// Module 19458 (SuggestedSearchSkeleton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import timing_timing from "timing/timing" /* 5311 */;
-import SearchConstants from "SearchConstants" /* 9077 */;
-import SmartSearchConstants from "SmartSearchConstants" /* 13356 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import timing_timing from "timing/timing" /* 5734 */;
+import SearchConstants from "SearchConstants" /* 9035 */;
+import SmartSearchConstants from "SmartSearchConstants" /* 13214 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
-const _modDef1655 = _mod1655;
+const _modDef1658 = _mod1658;
 let set;
 
 let hasOwnProperty;
@@ -47,20 +47,20 @@ export default function SuggestedSearchSkeleton() {
   let tmp5;
   let tmp6;
   const tmp = closure_7();
-  let obj = sharedValue(1655);
+  let obj = sharedValue(1658);
   sharedValue = obj.useSharedValue(0.4);
   const items = [sharedValue];
   const effect = react.useEffect(() => {
     set = sharedValue.set;
-    const withRepeat = _mod1655.withRepeat;
-    _mod1655;
+    const withRepeat = _mod1658.withRepeat;
+    _mod1658;
     const obj = timing_timing;
     const result = set(withRepeat(obj.withTiming(1, { duration: 700 }), -1, true));
   }, items);
   const items1 = [closure_8, sharedValue];
   let c0;
   [tmp5, tmp6] = items1;
-  const obj2 = sharedValue(1655);
+  const obj2 = sharedValue(1658);
   class SuggestedSearchSkeletonTsx1 {
     constructor() {
       const obj = { opacity: _undefined.get() };
@@ -75,7 +75,7 @@ export default function SuggestedSearchSkeleton() {
   const obj3 = { style: items3, "aria-hidden": true, children: items4 };
   items3 = [tmp.row, animatedStyle];
   const obj4 = { style: tmp.icon };
-  View = _modDef1655.View;
+  View = _modDef1658.View;
   items4 = [closure_5(View, obj4), ];
   const obj5 = { style: tmp.labels, children: closure_5(View, obj6) };
   obj6 = { style: tmp.line };

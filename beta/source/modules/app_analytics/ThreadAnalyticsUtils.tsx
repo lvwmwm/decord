@@ -1,17 +1,17 @@
-// Module ID: 8228
-// Function ID: 8229
+// Module ID: 8225
+// Function ID: 8226
 // Name: ThreadAnalyticsUtils
-// Dependencies: [8180, 8181, 4954, 5033, 1071, 1098, 11, 2]
+// Dependencies: [8217, 8218, 5039, 5118, 1071, 1099, 11, 2]
 // Exports: collectThreadMetadata
 
-// Module 8228 (ThreadAnalyticsUtils)
+// Module 8225 (ThreadAnalyticsUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import Constants from "Constants" /* 1071 */;
-import router_utils from "router_utils" /* 1098 */;
-import ChannelRecord from "ChannelRecord" /* 4954 */;
-import ThreadMembersStore from "ThreadMembersStore" /* 8180 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8181 */;
-import PermissionStore from "PermissionStore" /* 5033 */;
+import router_utils from "router_utils" /* 1099 */;
+import ChannelRecord from "ChannelRecord" /* 5039 */;
+import ThreadMembersStore from "ThreadMembersStore" /* 8217 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8218 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
 import size from "module_2" /* 2 */;
 
 const THREAD_CHANNEL_TYPES = ChannelRecord.THREAD_CHANNEL_TYPES;

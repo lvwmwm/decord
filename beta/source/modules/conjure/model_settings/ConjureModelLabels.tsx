@@ -1,23 +1,23 @@
-// Module ID: 18627
-// Function ID: 18628
+// Module ID: 18994
+// Function ID: 18995
 // Name: ConjureModelLabels
-// Dependencies: [4284, 1112, 2]
+// Dependencies: [4338, 1113, 2]
 // Exports: modelTierMessage, tierTooltip
 
-// Module 18627 (ConjureModelLabels)
-import intl2 from "intl" /* 1112 */;
-import _modDef4284 from "module_4284" /* 4284 */;
+// Module 18994 (ConjureModelLabels)
+import intl2 from "intl" /* 1113 */;
+import _modDef4338 from "module_4338" /* 4338 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/model_settings/ConjureModelLabels.tsx");
 
 export function modelTierMessage(value) {
   if ("simple" === value) {
-    return _modDef4284["/tlOR5"];
+    return _modDef4338["/tlOR5"];
   } else if ("balanced" === value) {
-    return _modDef4284.wNhuGQ;
+    return _modDef4338.wNhuGQ;
   } else if ("complex" === value) {
-    return _modDef4284.FxoUwB;
+    return _modDef4338.FxoUwB;
   } else {
     return null;
   }
@@ -27,13 +27,13 @@ export function tierTooltip(title, arg1) {
   let obj;
   let prop;
   if ("simple" === arg1) {
-    prop = _modDef4284["/tlOR5"];
+    prop = _modDef4338["/tlOR5"];
   } else if ("balanced" === arg1) {
-    prop = _modDef4284.wNhuGQ;
+    prop = _modDef4338.wNhuGQ;
   } else {
     prop = null;
     if ("complex" === arg1) {
-      prop = _modDef4284.FxoUwB;
+      prop = _modDef4338.FxoUwB;
     }
   }
   if (null != prop) {

@@ -1,12 +1,12 @@
-// Module ID: 7406
-// Function ID: 7407
+// Module ID: 7305
+// Function ID: 7306
 // Name: showInvalidUsernameToastNative
-// Dependencies: [5783, 1112, 2]
+// Dependencies: [5899, 1113, 2]
 // Exports: showInvalidUsernameToast
 
-// Module 7406 (showInvalidUsernameToastNative)
-import intl2 from "intl" /* 1112 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5783 */;
+// Module 7305 (showInvalidUsernameToastNative)
+import intl2 from "intl" /* 1113 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5899 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/account/native/showInvalidUsernameToastNative.tsx");

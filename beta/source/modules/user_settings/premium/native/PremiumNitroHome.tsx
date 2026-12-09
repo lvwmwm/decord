@@ -1,39 +1,39 @@
-// Module ID: 9425
-// Function ID: 9426
+// Module ID: 10285
+// Function ID: 10286
 // Name: PremiumNitroHome
-// Dependencies: [32, 19, 17, 5102, 2180, 9426, 1071, 4947, 1390, 21, 671, 575, 5101, 1502, 6210, 7253, 5692, 1112, 9427, 9428, 9433, 9457, 9224, 9461, 9462, 9463, 13939, 13944, 1257, 13967, 13968, 13970, 13971, 13972, 1630, 13980, 8545, 504, 6416, 9432, 13981, 8675, 5361, 1655, 5702, 5108, 13982, 5133, 4934, 13983, 4935, 5788, 13984, 13985, 13682, 8676, 5656, 1380, 5668, 2]
+// Dependencies: [32, 19, 17, 5187, 2184, 10286, 1071, 5032, 1391, 21, 671, 575, 5186, 1505, 6809, 6832, 5708, 1113, 10287, 8548, 10288, 10345, 9563, 10347, 10348, 10349, 13899, 13971, 1258, 13994, 13995, 13997, 13998, 13999, 1633, 14007, 8801, 504, 8329, 8556, 14008, 9210, 6967, 1658, 5719, 5193, 14009, 5218, 5019, 8547, 5020, 5904, 14010, 14011, 13542, 9211, 5735, 1381, 5693, 2]
 // Exports: default
 
-// Module 9425 (PremiumNitroHome)
+// Module 10285 (PremiumNitroHome)
 import nativeDefault from "native" /* 575 */;
-import intl5 from "intl" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import useNavigation from "useNavigation" /* 1502 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import dismissible_content from "dismissible_content" /* 4934 */;
-import DismissibleContentUtils from "DismissibleContentUtils" /* 4935 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4947 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5133 */;
-import spring_spring from "spring/spring" /* 5702 */;
-import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 7253 */;
-import PremiumNitroNavigationStore2 from "PremiumNitroNavigationStore" /* 9426 */;
-import PremiumReferralTrialPill from "PremiumReferralTrialPill" /* 9427 */;
-import PremiumPerkCardDefault from "PremiumPerkCard" /* 9433 */;
-import reactDefault from "react" /* 9461 */;
-import PremiumNitroHomeUtils from "PremiumNitroHomeUtils" /* 9462 */;
-import MarketingPageBannerTileDefault from "MarketingPageBannerTile" /* 9463 */;
-import PremiumPerkCarouselDefault from "PremiumPerkCarousel" /* 13967 */;
-import ReferralProgramUtils from "ReferralProgramUtils" /* 13983 */;
+import intl5 from "intl" /* 1113 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
+import useNavigation from "useNavigation" /* 1505 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import dismissible_content from "dismissible_content" /* 5019 */;
+import DismissibleContentUtils from "DismissibleContentUtils" /* 5020 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5218 */;
+import spring_spring from "spring/spring" /* 5719 */;
+import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6832 */;
+import ReferralProgramUtils from "ReferralProgramUtils" /* 8547 */;
+import PremiumNitroNavigationStore2 from "PremiumNitroNavigationStore" /* 10286 */;
+import PremiumReferralTrialPill from "PremiumReferralTrialPill" /* 10287 */;
+import PremiumPerkCardDefault from "PremiumPerkCard" /* 10288 */;
+import reactDefault from "react" /* 10347 */;
+import PremiumNitroHomeUtils from "PremiumNitroHomeUtils" /* 10348 */;
+import MarketingPageBannerTileDefault from "MarketingPageBannerTile" /* 10349 */;
+import PremiumPerkCarouselDefault from "PremiumPerkCarousel" /* 13994 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5102 */;
-import SubscriptionStore from "SubscriptionStore" /* 2180 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import SubscriptionStore from "SubscriptionStore" /* 2184 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import module_671 from "module_671" /* 671 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -78,11 +78,11 @@ function NitroHomeHeader(arg0) {
   const obj2 = { style: tmp.contentContainer, children: items2 };
   const obj3 = { style: tmp.headerContainer, children: items1 };
   const obj4 = { style: tmp.backButtonWrapper, onPress: callback, children: authStore3(ArrowLargeLeftIcon.ArrowLargeLeftIcon, { size: "md", color: "white" }) };
-  const PressableOpacity = tmp2(6210).PressableOpacity;
+  const PressableOpacity = tmp2(6809).PressableOpacity;
   items1 = [authStore3(PressableOpacity, obj4), , ];
   const obj5 = { variant: "display-sm", color: "text-overlay-light", style: tmp.headerText, accessibilityRole: "header", children: intl.string(intl5.t["BnquQ/"]) };
-  const Text = tmp2(5692).Text;
-  intl = tmp2(1112).intl;
+  const Text = tmp2(5708).Text;
+  intl = tmp2(1113).intl;
   items1[1] = authStore3(Text, obj5);
   const obj6 = { style: tmp.backButtonWrapper };
   items1[2] = authStore3(hasOwnProperty, obj6);
@@ -227,7 +227,7 @@ function PerksTab(extraBottomHeight) {
     }
   };
   const tmp9Result = PremiumPerkCarouselDefault;
-  intl2 = tmp2(1112).intl;
+  intl2 = tmp2(1113).intl;
   const tmp2Result = require("AppIconUtils");
   if (tmp2Result.isAppIconsSupported()) {
     const items5 = [premiumPerkCard.customAppIcons];
@@ -245,7 +245,7 @@ function PerksTab(extraBottomHeight) {
     }
   };
   const tmp9Result3 = PremiumPerkCarouselDefault;
-  intl3 = tmp2(1112).intl;
+  intl3 = tmp2(1113).intl;
   items8 = [, , , , ];
   ({ memberPricing: arr9[0], earlyAccess: arr9[1], largeUploads: arr9[2], hdVideo: arr9[3], superReactions: arr9[4] } = premiumPerkCard);
   items4[2] = closure_16(tmp9Result3, obj5);
@@ -257,7 +257,7 @@ function PerksTab(extraBottomHeight) {
     }
   };
   const tmp9Result4 = PremiumPerkCarouselDefault;
-  intl4 = tmp2(1112).intl;
+  intl4 = tmp2(1113).intl;
   if (fractionalState === tmp11.FP_ONLY) {
     let items10;
     const entranceSounds = premiumPerkCard.entranceSounds;
@@ -349,21 +349,21 @@ export default function PremiumNitroHome(onClose) {
   let tmp = bottom;
   const tmp2 = dependencyMap;
   onClose = onClose.onClose;
-  let obj = bottom(13970);
-  const commonTriggerPoint = obj.useCommonTriggerPoint(bottom(13971).OpenNitroTriggerPoint);
-  let obj2 = bottom(13972);
+  let obj = bottom(13997);
+  const commonTriggerPoint = obj.useCommonTriggerPoint(bottom(13998).OpenNitroTriggerPoint);
+  let obj2 = bottom(13999);
   const giftCardMobileConsumptionHalfsheet = obj2.useGiftCardMobileConsumptionHalfsheet();
   const tmp5 = closure_22();
-  bottom = navigation(1630)().bottom;
-  let obj3 = bottom(13980);
+  bottom = navigation(1633)().bottom;
+  let obj3 = bottom(14007);
   const youBarSettingsCustomHeaderPaddingTop = obj3.useYouBarSettingsCustomHeaderPaddingTop();
-  let obj4 = bottom(1502);
+  let obj4 = bottom(1505);
   navigation = obj4.useNavigation();
   const items = [navigation];
   const layoutEffect = react.useLayoutEffect(() => {
     navigation.setOptions({ headerShown: false });
   }, items);
-  const tmp10 = navigation(8545)();
+  const tmp10 = navigation(8801)();
   const width = tmp10.width;
   let num = 0;
   ({ ref, onLayout } = tmp10);
@@ -396,26 +396,26 @@ export default function PremiumNitroHome(onClose) {
       _undefined2(false);
     }
   }, []);
-  const tmp19 = navigation(6416)();
-  const tmpResult13 = tmp(9432);
+  const tmp19 = navigation(8329)();
+  const tmpResult13 = tmp(8556);
   const isInReverseTrial = tmpResult13.useIsInReverseTrial();
-  const tmpResult14 = tmp(13981);
+  const tmpResult14 = tmp(14008);
   const maybeFetchTieredTenureBadgeData = tmpResult14.useMaybeFetchTieredTenureBadgeData();
   const field = PremiumNitroNavigationStore.useField("scrollToSectionId");
   const effect = obj5.useEffect(() => () => {
     closure_1_9.resetState();
   }, []);
   const obj6 = { items: items3, pageWidth: num, onPageChange: callback1 };
-  const obj7 = { label: intl.string(tmp(1112).t.tahjbP), id: intl2.string(tmp(1112).t.tahjbP), page: closure_16(NewTab, obj8) };
-  const useSegmentedControlState = tmp(8675).useSegmentedControlState;
-  tmp(8675);
-  intl = tmp(1112).intl;
-  intl2 = tmp(1112).intl;
+  const obj7 = { label: intl.string(tmp(1113).t.tahjbP), id: intl2.string(tmp(1113).t.tahjbP), page: closure_16(NewTab, obj8) };
+  const useSegmentedControlState = tmp(9210).useSegmentedControlState;
+  tmp(9210);
+  intl = tmp(1113).intl;
+  intl2 = tmp(1113).intl;
   items3 = [obj7, ];
   obj8 = { extraBottomHeight: tmp12 + 16, scrollToSectionId: field };
-  const obj9 = { label: intl3.string(tmp(1112).t.w3RBdW), id: intl4.string(tmp(1112).t.w3RBdW), page: closure_16(PerksTab, obj10) };
-  intl3 = tmp(1112).intl;
-  intl4 = tmp(1112).intl;
+  const obj9 = { label: intl3.string(tmp(1113).t.w3RBdW), id: intl4.string(tmp(1113).t.w3RBdW), page: closure_16(PerksTab, obj10) };
+  intl3 = tmp(1113).intl;
+  intl4 = tmp(1113).intl;
   obj10 = { extraBottomHeight: tmp12 + 16, fractionalState: tmp19.fractionalState, isInReverseTrial };
   items3[1] = obj9;
   const segmentedControlState = useSegmentedControlState(obj6);
@@ -425,8 +425,8 @@ export default function PremiumNitroHome(onClose) {
     return NativeResult.disallowInterruption(true);
   }, []);
   let num2 = -32;
-  const useSharedValue = tmp(1655).useSharedValue;
-  tmp(1655);
+  const useSharedValue = tmp(1658).useSharedValue;
+  tmp(1658);
   if (stateFromStores) {
     num2 = bottom + 8;
   }
@@ -434,7 +434,7 @@ export default function PremiumNitroHome(onClose) {
   const items4 = [closure_29, sharedValue];
   let c0;
   [tmp30, tmp31] = items4;
-  const tmpResult17 = tmp(1655);
+  const tmpResult17 = tmp(1658);
   class PremiumNitroHomeTsx1 {
     constructor() {
       const obj = { bottom: _undefined.get() };
@@ -451,20 +451,20 @@ export default function PremiumNitroHome(onClose) {
     const tmp = stateFromStores;
     if (!tmp) {
       set = sharedValue.set;
-      const withDelay = _mod1655.withDelay;
-      _mod1655;
+      const withDelay = _mod1658.withDelay;
+      _mod1658;
       const obj = spring_spring;
       const result = set(withDelay(500, obj.withSpring(bottom + 8, { duration: 1333, dampingRatio: 0.4 })));
     }
   }, items6);
-  const tmpResult18 = tmp(5108);
+  const tmpResult18 = tmp(5193);
   const theme = tmpResult18.useThemeContext().theme;
-  const tmpResult19 = tmp(5108);
+  const tmpResult19 = tmp(5193);
   const isThemeDarkResult = tmpResult19.isThemeDark(theme);
   const ONYX = constants2.ONYX;
-  const tmp6Result = navigation(13982);
-  const tmp6ResultResult = tmp6Result(tmp19.endsAt, tmp(13982).CountDownMessageTypes.ENDS_IN);
-  const tmpResult20 = tmp(9428);
+  const tmp6Result = navigation(14009);
+  const tmp6ResultResult = tmp6Result(tmp19.endsAt, tmp(14009).CountDownMessageTypes.ENDS_IN);
+  const tmpResult20 = tmp(8548);
   isEligibleSenderForReferralProgram = tmpResult20.useIsEligibleSenderForReferralProgram();
   const items7 = [isEligibleSenderForReferralProgram];
   const effect2 = obj5.useEffect(() => {
@@ -472,13 +472,13 @@ export default function PremiumNitroHome(onClose) {
     if (!obj.UNSAFE_isDismissibleContentDismissed(dismissible_content.DismissibleContent.MOBILE_NITRO_HOME_SETTINGS_BADGE)) {
       const obj2 = { dismissAction: ContentDismissActionType.TAKE_ACTION };
       const tmpResult = DismissibleContentUnsafeUtils;
-      const result = tmpResult.UNSAFE_markDismissibleContentAsDismissed(tmp(4934).DismissibleContent.MOBILE_NITRO_HOME_SETTINGS_BADGE, obj2);
+      const result = tmpResult.UNSAFE_markDismissibleContentAsDismissed(tmp(5019).DismissibleContent.MOBILE_NITRO_HOME_SETTINGS_BADGE, obj2);
     }
     const tmpResult4 = DismissibleContentUnsafeUtils;
     if (!tmpResult4.UNSAFE_isDismissibleContentDismissed(dismissible_content.DismissibleContent.REFERRAL_TRIAL_MOBILE_NITRO_HOME_BADGE)) {
       const obj3 = { dismissAction: ContentDismissActionType.TAKE_ACTION };
       const tmpResult5 = DismissibleContentUnsafeUtils;
-      const result1 = tmpResult5.UNSAFE_markDismissibleContentAsDismissed(tmp(4934).DismissibleContent.REFERRAL_TRIAL_MOBILE_NITRO_HOME_BADGE, obj3);
+      const result1 = tmpResult5.UNSAFE_markDismissibleContentAsDismissed(tmp(5019).DismissibleContent.REFERRAL_TRIAL_MOBILE_NITRO_HOME_BADGE, obj3);
     }
     const tmp7 = isEligibleSenderForReferralProgram;
     if (tmp7) {
@@ -493,8 +493,8 @@ export default function PremiumNitroHome(onClose) {
       const result = tmpResult.UNSAFE_markDismissibleContentAsDismissed(tmp(tmp2[48]).DismissibleContent.WHATS_NEW_TENURE_BADGE_REWARD);
     }
   }, []);
-  const tmpResult21 = tmp(9457);
-  promotionMarketingSurface = tmpResult21.usePromotionMarketingSurface(tmp(9224).MarketingSurfaceType.PREMIUM_TAB);
+  const tmpResult21 = tmp(10345);
+  promotionMarketingSurface = tmpResult21.usePromotionMarketingSurface(tmp(9563).MarketingSurfaceType.PREMIUM_TAB);
   const items8 = [promotionMarketingSurface];
   const effect4 = obj5.useEffect(() => {
     let isDismissed = null == promotionMarketingSurface;
@@ -510,17 +510,17 @@ export default function PremiumNitroHome(onClose) {
   }, items8);
   const obj11 = { style: items9, children: items10 };
   items9 = [tmp5.container, { paddingTop: youBarSettingsCustomHeaderPaddingTop }];
-  const obj12 = { style: tmp5.background, source: navigation(13984) };
-  const tmp6Result3 = navigation(5788);
+  const obj12 = { style: tmp5.background, source: navigation(14010) };
+  const tmp6Result3 = navigation(5904);
   items10 = [closure_16(tmp6Result3, obj12), closure_16(NitroHomeHeader, { onClose, subscription: stateFromStores1 }), , , ];
   let tmp25Result = tmp19.fractionalState !== FractionalPremiumStates.NONE && !isInReverseTrial;
   if (tmp25Result) {
     const obj13 = { countdownText: tmp6ResultResult };
-    tmp25Result = tmp25(tmp6(13985), obj13);
+    tmp25Result = tmp25(tmp6(14011), obj13);
   }
   items10[2] = tmp25Result;
   const obj14 = { style: tmp5.tabContent, children: items11 };
-  items11 = [closure_16(tmp(13682).SegmentedControlPages, { state: segmentedControlState, nativeGesture: memo }), ];
+  items11 = [closure_16(tmp(13542).SegmentedControlPages, { state: segmentedControlState, nativeGesture: memo }), ];
   if (tmp25Result4) {
     const obj15 = { style: tmp5.backSwipeSensor };
     tmp25Result4 = closure_16(sharedValue, obj15);
@@ -528,8 +528,8 @@ export default function PremiumNitroHome(onClose) {
   items11[1] = tmp25Result4;
   items10[3] = closure_17(sharedValue, obj14);
   const obj16 = { style: animatedStyle, onLayout: callback, children: items12 };
-  const obj17 = { style: tmp5.segmentedControlActual, ref, onLayout, children: closure_16(tmp(8676).SegmentedControl, { state: segmentedControlState, variant: "experimental_Small" }) };
-  const View = tmp6(1655).View;
+  const obj17 = { style: tmp5.segmentedControlActual, ref, onLayout, children: closure_16(tmp(9211).SegmentedControl, { state: segmentedControlState, variant: "experimental_Small" }) };
+  const View = tmp6(1658).View;
   items12 = [closure_16(sharedValue, obj17), , ];
   let tmp25Result5 = !isThemeDarkResult;
   if (tmp25Result5) {
@@ -538,10 +538,10 @@ export default function PremiumNitroHome(onClose) {
     items13 = [tmp5.segmentedControlVirtual, ];
     const obj19 = { height: tmp12, zIndex: 2 };
     items13[1] = obj19;
-    tmp25Result5 = tmp25(tmp6(5656), obj18);
+    tmp25Result5 = tmp25(tmp6(5735), obj18);
   }
   items12[1] = tmp25Result5;
-  const tmpResult22 = tmp(1380);
+  const tmpResult22 = tmp(1381);
   if (tmpResult22.isAndroid()) {
     const obj20 = { style: items14 };
     items14 = [, , ];
@@ -551,7 +551,7 @@ export default function PremiumNitroHome(onClose) {
     tmp25Result6 = tmp25(tmp43, obj20);
   } else {
     let num4 = 0.5;
-    const tmp6Result4 = navigation(5668);
+    const tmp6Result4 = navigation(5693);
     if (isThemeDarkResult) {
       num4 = 0.2;
     }

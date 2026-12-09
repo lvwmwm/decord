@@ -1,10 +1,10 @@
 // Module ID: 17340
 // Function ID: 17341
 // Name: AssetRegistry
-// Dependencies: [1118]
+// Dependencies: [1119]
 
 // Module 17340 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1118 */;
+import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9pbnRs", scales: [1], hash: "c2ef4d902058cc5058baf9b7b6427397", name: "no.messages.c2ef4d902058cc5058baf9b7b6427397.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/icons", width: 24, height: 24, scales: [2, 3], hash: "2847796c0590926d37bd1a974db48307", name: "ic_controller_24px", type: "png" });

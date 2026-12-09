@@ -1,28 +1,28 @@
-// Module ID: 11648
-// Function ID: 11649
+// Module ID: 13846
+// Function ID: 13847
 // Name: PremiumGiftBackgroundSelectTile
-// Dependencies: [19, 17, 1390, 11649, 21, 11650, 11651, 11652, 11653, 11654, 11655, 11656, 11657, 11658, 5101, 575, 1112, 2931, 5788, 2]
+// Dependencies: [19, 17, 1391, 13847, 21, 13848, 13849, 13850, 13851, 13852, 13853, 13854, 13855, 13856, 5186, 575, 1113, 2938, 5904, 2]
 // Exports: default
 
-// Module 11648 (PremiumGiftBackgroundSelectTile)
+// Module 13846 (PremiumGiftBackgroundSelectTile)
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1112 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import _modDef2931 from "module_2931" /* 2931 */;
-import PremiumGiftingConstants from "PremiumGiftingConstants" /* 11649 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11650 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 11651 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 11652 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 11653 */;
-import _modDef11654 from "module_11654" /* 11654 */;
-import _modDef11655 from "module_11655" /* 11655 */;
-import _modDef11656 from "module_11656" /* 11656 */;
-import _modDef11657 from "module_11657" /* 11657 */;
-import _modDef11658 from "module_11658" /* 11658 */;
+import intl3 from "intl" /* 1113 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
+import _modDef2938 from "module_2938" /* 2938 */;
+import PremiumGiftingConstants from "PremiumGiftingConstants" /* 13847 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13848 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 13849 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 13850 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 13851 */;
+import _modDef13852 from "module_13852" /* 13852 */;
+import _modDef13853 from "module_13853" /* 13853 */;
+import _modDef13854 from "module_13854" /* 13854 */;
+import _modDef13855 from "module_13855" /* 13855 */;
+import _modDef13856 from "module_13856" /* 13856 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let CAKE;
@@ -39,19 +39,19 @@ const GIFT_STYLE_DESCRIPTIONS = PremiumGiftingConstants.GIFT_STYLE_DESCRIPTIONS;
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
 const GIFT_STYLE_IMG = { [STANDARD_BOX]: AssetRegistryDefault, [CAKE]: AssetRegistryDefault2, [CHEST]: AssetRegistryDefault3, [COFFEE]: AssetRegistryDefault4 };
 ({ STANDARD_BOX, CAKE, CHEST, COFFEE } = PremiumGiftStyles);
-let obj2 = { uri: _modDef11654 };
+let obj2 = { uri: _modDef13852 };
 GIFT_STYLE_IMG[PremiumGiftStyles.NITROWEEN_STANDARD] = obj2;
 GIFT_STYLE_IMG[PremiumGiftStyles.SNOWGLOBE] = null;
 GIFT_STYLE_IMG[PremiumGiftStyles.BOX] = null;
 GIFT_STYLE_IMG[PremiumGiftStyles.CUP] = null;
-let obj3 = { uri: _modDef11655 };
+let obj3 = { uri: _modDef13853 };
 GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_CAKE] = obj3;
-let obj4 = { uri: _modDef11656 };
+let obj4 = { uri: _modDef13854 };
 GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_CHEST] = obj4;
-GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_COFFEE] = { uri: _modDef11657 };
-({ uri: _modDef11657 });
-GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_STANDARD_BOX] = { uri: _modDef11658 };
-({ uri: _modDef11658 });
+GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_COFFEE] = { uri: _modDef13855 };
+({ uri: _modDef13855 });
+GIFT_STYLE_IMG[PremiumGiftStyles.SEASONAL_STANDARD_BOX] = { uri: _modDef13856 };
+({ uri: _modDef13856 });
 let closure_9 = createStyles.createStyles((arg0) => {
   let num;
   let size1;
@@ -85,7 +85,7 @@ export default function GiftBackgroundSelectTile(onPress) {
     const intl = intl3.intl;
     formatToPlainString = intl.formatToPlainString;
     obj2 = { giftStyle: intl2.string(GIFT_STYLE_DESCRIPTIONS[giftStyle]) };
-    prop = _modDef2931["+utqaz"];
+    prop = _modDef2938["+utqaz"];
     intl2 = intl3.intl;
     const tmp4 = metroImportDefault;
     const tmp5 = React3;
@@ -96,7 +96,7 @@ export default function GiftBackgroundSelectTile(onPress) {
     }
     items = [selected, ];
     const obj4 = { resizeMode: "contain", style: tmp.image, source: obj[giftStyle] };
-    items[1] = metroRequire(tmp8(5788), obj4);
+    items[1] = metroRequire(tmp8(5904), obj4);
     tmp4Result = tmp4(tmp5, obj);
   }
   return tmp4Result;

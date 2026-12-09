@@ -1,20 +1,20 @@
-// Module ID: 15235
-// Function ID: 15236
+// Module ID: 15520
+// Function ID: 15521
 // Name: LayoutStore
-// Dependencies: [15236, 15237, 1071, 15238, 15239, 1270, 15240, 12, 504, 510, 572, 2]
+// Dependencies: [15521, 15522, 1071, 15523, 15524, 1271, 15525, 12, 504, 510, 572, 2]
 
-// Module 15235 (LayoutStore)
+// Module 15520 (LayoutStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import v1 from "v1" /* 1270 */;
-import LayoutStoreTypes from "LayoutStoreTypes" /* 15239 */;
-import LayoutUtils from "LayoutUtils" /* 15240 */;
-import LayoutRecord from "LayoutRecord" /* 15236 */;
-import WidgetRecord from "WidgetRecord" /* 15237 */;
-import OverlayLayoutConstants from "OverlayLayoutConstants" /* 15238 */;
+import v1 from "v1" /* 1271 */;
+import LayoutStoreTypes from "LayoutStoreTypes" /* 15524 */;
+import LayoutUtils from "LayoutUtils" /* 15525 */;
+import LayoutRecord from "LayoutRecord" /* 15521 */;
+import WidgetRecord from "WidgetRecord" /* 15522 */;
+import OverlayLayoutConstants from "OverlayLayoutConstants" /* 15523 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -30,36 +30,36 @@ const OVERLAY_LEGACY_LAYOUT_VERSION = OverlayLayoutConstants.OVERLAY_LEGACY_LAYO
 ({ OVERLAY_V3_LAYOUT_VERSION, CONJURE_OVERLAY_WIDGET_CHROME } = OverlayLayoutConstants);
 const migrated = "migrated";
 let obj = {};
-let obj2 = { resizeX: false, resizeY: true, dragAnywhere: false, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.OPTIONAL, defaultSettings: { anchor: { left: 0.175, top: 0.05, bottom: "color", right: "fileFinishedImporting" }, size: { width: "auto", height: 0.65 }, pinned: false, minSize: { width: 312, height: 300 } }, version: OVERLAY_LEGACY_LAYOUT_VERSION };
+let obj2 = { resizeX: false, resizeY: true, dragAnywhere: false, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.OPTIONAL, defaultSettings: { anchor: { left: 0.175, top: 0.05, bottom: "color", right: "top" }, size: { width: "auto", height: 0.65 }, pinned: false, minSize: { width: 312, height: 300 } }, version: OVERLAY_LEGACY_LAYOUT_VERSION };
 obj[OverlayWidgets.GUILDS] = obj2;
-let obj3 = { resizeX: true, resizeY: true, dragAnywhere: false, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.OPTIONAL, defaultSettings: { anchor: { left: 0.26, top: 0.05, bottom: "colors", right: "match" }, size: { width: 0.565, height: 0.65 }, pinned: true, minSize: { width: 430, height: 300 } }, version: OVERLAY_LEGACY_LAYOUT_VERSION };
+let obj3 = { resizeX: true, resizeY: true, dragAnywhere: false, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.OPTIONAL, defaultSettings: { anchor: { left: 0.26, top: 0.05, bottom: "backgroundColor", right: "description" }, size: { width: 0.565, height: 0.65 }, pinned: true, minSize: { width: 430, height: 300 } }, version: OVERLAY_LEGACY_LAYOUT_VERSION };
 obj[OverlayWidgets.TEXT] = obj3;
-let obj4 = { resizeX: false, resizeY: false, dragAnywhere: true, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.REQUIRED, defaultSettings: { anchor: { left: 0.011, top: 0.011, bottom: "colors", right: "format" }, size: { width: "auto", height: "auto" }, pinned: true, minSize: { width: 272, height: 100 } }, version: OVERLAY_LEGACY_LAYOUT_VERSION };
+let obj4 = { resizeX: false, resizeY: false, dragAnywhere: true, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.REQUIRED, defaultSettings: { anchor: { left: 0.011, top: 0.011, bottom: "fill", right: "IconComponent" }, size: { width: "auto", height: "auto" }, pinned: true, minSize: { width: 272, height: 100 } }, version: OVERLAY_LEGACY_LAYOUT_VERSION };
 obj[OverlayWidgets.VOICE] = obj4;
 let obj5 = { resizeX: true, resizeY: true, dragAnywhere: false, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.OPTIONAL_DEFAULT, defaultSettings: { anchor: { left: "_desired", top: true, bottom: true, right: true }, size: { width: 0.6, height: 0.45 }, pinned: false, minSize: { height: 300, width: 610 } }, version: OVERLAY_LEGACY_LAYOUT_VERSION };
 obj[OverlayWidgets.GUILDS_TEXT] = obj5;
-obj[OverlayWidgets.VOICE_V3] = { resizeX: false, resizeY: false, dragAnywhere: true, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.REQUIRED, defaultSettings: { anchor: { left: 0.01, top: 0.35, bottom: "colors", right: "pos" }, size: { width: "auto", height: "auto" }, pinned: true, minSize: { width: 272, height: 24 } }, version: OVERLAY_V3_LAYOUT_VERSION };
-({ resizeX: false, resizeY: false, dragAnywhere: true, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.REQUIRED, defaultSettings: { anchor: { left: 0.01, top: 0.35, bottom: "colors", right: "pos" }, size: { width: "auto", height: "auto" }, pinned: true, minSize: { width: 272, height: 24 } }, version: OVERLAY_V3_LAYOUT_VERSION });
+obj[OverlayWidgets.VOICE_V3] = { resizeX: false, resizeY: false, dragAnywhere: true, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.REQUIRED, defaultSettings: { anchor: { left: 0.01, top: 0.35, bottom: "fill", right: "IconComponent" }, size: { width: "auto", height: "auto" }, pinned: true, minSize: { width: 272, height: 24 } }, version: OVERLAY_V3_LAYOUT_VERSION };
+({ resizeX: false, resizeY: false, dragAnywhere: true, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.REQUIRED, defaultSettings: { anchor: { left: 0.01, top: 0.35, bottom: "fill", right: "IconComponent" }, size: { width: "auto", height: "auto" }, pinned: true, minSize: { width: 272, height: 24 } }, version: OVERLAY_V3_LAYOUT_VERSION });
 obj[OverlayWidgets.VIDEO] = { resizeX: true, resizeY: true, dragAnywhere: true, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.OPTIONAL_DEFAULT, defaultSettings: { anchor: { left: 0.01, top: "_desired", bottom: -515396076, right: 1631556730 }, size: { fixed: true, width: 408, height: 128 }, pinned: true, minSize: { width: 128, height: 128 } }, version: OVERLAY_V3_LAYOUT_VERSION };
 ({ resizeX: true, resizeY: true, dragAnywhere: true, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.OPTIONAL_DEFAULT, defaultSettings: { anchor: { left: 0.01, top: "_desired", bottom: -515396076, right: 1631556730 }, size: { fixed: true, width: 408, height: 128 }, pinned: true, minSize: { width: 128, height: 128 } }, version: OVERLAY_V3_LAYOUT_VERSION });
-obj[OverlayWidgets.GO_LIVE] = { resizeX: true, resizeY: true, dragAnywhere: true, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.OPTIONAL_DEFAULT, defaultSettings: { anchor: { left: "_distance", top: "gap", bottom: true, right: true }, size: { fixed: true, width: 256, height: 144 }, pinned: false, minSize: { width: 276, height: 164 } }, version: OVERLAY_V3_LAYOUT_VERSION };
-({ resizeX: true, resizeY: true, dragAnywhere: true, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.OPTIONAL_DEFAULT, defaultSettings: { anchor: { left: "_distance", top: "gap", bottom: true, right: true }, size: { fixed: true, width: 256, height: 144 }, pinned: false, minSize: { width: 276, height: 164 } }, version: OVERLAY_V3_LAYOUT_VERSION });
-obj[OverlayWidgets.QUICK_ACTIONS] = { resizeX: false, resizeY: false, dragAnywhere: true, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.REQUIRED, defaultSettings: { anchor: { left: 0.34, top: 0.02, bottom: "colors", right: "track" }, size: { width: "auto", height: "auto" }, pinned: false, minSize: { width: 216, height: 56 } }, version: OVERLAY_V3_LAYOUT_VERSION };
-({ resizeX: false, resizeY: false, dragAnywhere: true, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.REQUIRED, defaultSettings: { anchor: { left: 0.34, top: 0.02, bottom: "colors", right: "track" }, size: { width: "auto", height: "auto" }, pinned: false, minSize: { width: 216, height: 56 } }, version: OVERLAY_V3_LAYOUT_VERSION });
-obj[OverlayWidgets.NOTIFICATIONS] = { resizeX: false, resizeY: false, dragAnywhere: true, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.REQUIRED, defaultSettings: { anchor: { left: 0.01, top: 0.02, bottom: "colors", right: "flex" }, size: { height: "auto", width: "auto" }, pinned: true, minSize: { width: 320, height: 100 } }, version: OVERLAY_V3_LAYOUT_VERSION };
-({ resizeX: false, resizeY: false, dragAnywhere: true, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.REQUIRED, defaultSettings: { anchor: { left: 0.01, top: 0.02, bottom: "colors", right: "flex" }, size: { height: "auto", width: "auto" }, pinned: true, minSize: { width: 320, height: 100 } }, version: OVERLAY_V3_LAYOUT_VERSION });
+obj[OverlayWidgets.GO_LIVE] = { resizeX: true, resizeY: true, dragAnywhere: true, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.OPTIONAL_DEFAULT, defaultSettings: { anchor: { left: "_distance", top: "from", bottom: true, right: true }, size: { fixed: true, width: 256, height: 144 }, pinned: false, minSize: { width: 276, height: 164 } }, version: OVERLAY_V3_LAYOUT_VERSION };
+({ resizeX: true, resizeY: true, dragAnywhere: true, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.OPTIONAL_DEFAULT, defaultSettings: { anchor: { left: "_distance", top: "from", bottom: true, right: true }, size: { fixed: true, width: 256, height: 144 }, pinned: false, minSize: { width: 276, height: 164 } }, version: OVERLAY_V3_LAYOUT_VERSION });
+obj[OverlayWidgets.QUICK_ACTIONS] = { resizeX: false, resizeY: false, dragAnywhere: true, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.REQUIRED, defaultSettings: { anchor: { left: 0.34, top: 0.02, bottom: "fill", right: "status" }, size: { width: "auto", height: "auto" }, pinned: false, minSize: { width: 216, height: 56 } }, version: OVERLAY_V3_LAYOUT_VERSION };
+({ resizeX: false, resizeY: false, dragAnywhere: true, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.REQUIRED, defaultSettings: { anchor: { left: 0.34, top: 0.02, bottom: "fill", right: "status" }, size: { width: "auto", height: "auto" }, pinned: false, minSize: { width: 216, height: 56 } }, version: OVERLAY_V3_LAYOUT_VERSION });
+obj[OverlayWidgets.NOTIFICATIONS] = { resizeX: false, resizeY: false, dragAnywhere: true, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.REQUIRED, defaultSettings: { anchor: { left: 0.01, top: 0.02, bottom: "fill", right: "assign" }, size: { height: "auto", width: "auto" }, pinned: true, minSize: { width: 320, height: 100 } }, version: OVERLAY_V3_LAYOUT_VERSION };
+({ resizeX: false, resizeY: false, dragAnywhere: true, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.REQUIRED, defaultSettings: { anchor: { left: 0.01, top: 0.02, bottom: "fill", right: "assign" }, size: { height: "auto", width: "auto" }, pinned: true, minSize: { width: 320, height: 100 } }, version: OVERLAY_V3_LAYOUT_VERSION });
 obj[OverlayWidgets.ACTIVITY] = { resizeX: false, resizeY: false, dragAnywhere: true, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.REQUIRED, defaultSettings: { anchor: { left: "_desired", top: "displayName", bottom: "displayName", right: "displayName" }, size: { height: "auto", width: "auto" }, pinned: false, minSize: { width: 320, height: 100 } }, version: OVERLAY_V3_LAYOUT_VERSION };
 ({ resizeX: false, resizeY: false, dragAnywhere: true, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.REQUIRED, defaultSettings: { anchor: { left: "_desired", top: "displayName", bottom: "displayName", right: "displayName" }, size: { height: "auto", width: "auto" }, pinned: false, minSize: { width: 320, height: 100 } }, version: OVERLAY_V3_LAYOUT_VERSION });
-obj[OverlayWidgets.TEXT_CHAT_V3] = { resizeX: true, resizeY: true, dragAnywhere: false, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.REQUIRED, defaultSettings: { anchor: { left: "_desired", top: "parse", bottom: "Reflect", right: "has" }, size: { fixed: true, height: 372, width: 500 }, minSize: { width: 350, height: 100 }, pinned: false }, version: OVERLAY_V3_LAYOUT_VERSION };
-({ resizeX: true, resizeY: true, dragAnywhere: false, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.REQUIRED, defaultSettings: { anchor: { left: "_desired", top: "parse", bottom: "Reflect", right: "has" }, size: { fixed: true, height: 372, width: 500 }, minSize: { width: 350, height: 100 }, pinned: false }, version: OVERLAY_V3_LAYOUT_VERSION });
-obj[OverlayWidgets.FRIENDS] = { resizeX: false, resizeY: true, dragAnywhere: true, constrainAutoSizeToExplicitResizeEvents: true, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.REQUIRED, defaultSettings: { anchor: { left: "_oneway", top: "parse", bottom: "Reflect", right: "has" }, size: { fixed: true, height: "auto", width: 350 }, minSize: { width: 350, height: 350 }, pinned: false }, version: OVERLAY_V3_LAYOUT_VERSION };
-({ resizeX: false, resizeY: true, dragAnywhere: true, constrainAutoSizeToExplicitResizeEvents: true, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.REQUIRED, defaultSettings: { anchor: { left: "_oneway", top: "parse", bottom: "Reflect", right: "has" }, size: { fixed: true, height: "auto", width: 350 }, minSize: { width: 350, height: 350 }, pinned: false }, version: OVERLAY_V3_LAYOUT_VERSION });
+obj[OverlayWidgets.TEXT_CHAT_V3] = { resizeX: true, resizeY: true, dragAnywhere: false, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.REQUIRED, defaultSettings: { anchor: { left: "_desired", top: "paths", bottom: "Reflect", right: "guild_id" }, size: { fixed: true, height: 372, width: 500 }, minSize: { width: 350, height: 100 }, pinned: false }, version: OVERLAY_V3_LAYOUT_VERSION };
+({ resizeX: true, resizeY: true, dragAnywhere: false, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.REQUIRED, defaultSettings: { anchor: { left: "_desired", top: "paths", bottom: "Reflect", right: "guild_id" }, size: { fixed: true, height: 372, width: 500 }, minSize: { width: 350, height: 100 }, pinned: false }, version: OVERLAY_V3_LAYOUT_VERSION });
+obj[OverlayWidgets.FRIENDS] = { resizeX: false, resizeY: true, dragAnywhere: true, constrainAutoSizeToExplicitResizeEvents: true, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.REQUIRED, defaultSettings: { anchor: { left: "_oneway", top: "paths", bottom: "Reflect", right: "guild_id" }, size: { fixed: true, height: "auto", width: 350 }, minSize: { width: 350, height: 350 }, pinned: false }, version: OVERLAY_V3_LAYOUT_VERSION };
+({ resizeX: false, resizeY: true, dragAnywhere: true, constrainAutoSizeToExplicitResizeEvents: true, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.REQUIRED, defaultSettings: { anchor: { left: "_oneway", top: "paths", bottom: "Reflect", right: "guild_id" }, size: { fixed: true, height: "auto", width: 350 }, minSize: { width: 350, height: 350 }, pinned: false }, version: OVERLAY_V3_LAYOUT_VERSION });
 obj[OverlayWidgets.CLICK_ZONE_DEBUG] = { resizeX: true, resizeY: true, dragAnywhere: true, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.DEBUG, defaultSettings: { anchor: { left: "_desired", top: "displayName", bottom: "displayName", right: "displayName" }, size: { height: "auto", width: "auto" }, pinned: true, minSize: { width: 50, height: 50 } }, version: OVERLAY_V3_LAYOUT_VERSION };
 ({ resizeX: true, resizeY: true, dragAnywhere: true, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.DEBUG, defaultSettings: { anchor: { left: "_desired", top: "displayName", bottom: "displayName", right: "displayName" }, size: { height: "auto", width: "auto" }, pinned: true, minSize: { width: 50, height: 50 } }, version: OVERLAY_V3_LAYOUT_VERSION });
 obj[OverlayWidgets.PERFORMANCE_DEBUG] = { resizeX: false, resizeY: false, dragAnywhere: true, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.DEBUG, defaultSettings: { anchor: { left: "_desired", top: true, bottom: true, right: true }, size: { height: "auto", width: "auto" }, pinned: true, minSize: { width: 120, height: 300 } }, version: OVERLAY_V3_LAYOUT_VERSION };
 ({ resizeX: false, resizeY: false, dragAnywhere: true, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.DEBUG, defaultSettings: { anchor: { left: "_desired", top: true, bottom: true, right: true }, size: { height: "auto", width: "auto" }, pinned: true, minSize: { width: 120, height: 300 } }, version: OVERLAY_V3_LAYOUT_VERSION });
 const obj16 = { resizeX: true, resizeY: true, dragAnywhere: false, layoutPolicy: LayoutStoreTypes.OverlayWidgetLayoutPolicy.OPTIONAL, defaultSettings: obj17, version: OVERLAY_V3_LAYOUT_VERSION };
-obj17 = { anchor: { left: 0.35, top: 0.2, bottom: "colors", right: "JSON" }, size, pinned: false, minSize: size1 };
+obj17 = { anchor: { left: 0.35, top: 0.2, bottom: "fill", right: "Map" }, size, pinned: false, minSize: size1 };
 size = { fixed: true, width: 400 + CONJURE_OVERLAY_WIDGET_CHROME.width, height: 300 + CONJURE_OVERLAY_WIDGET_CHROME.height };
 size1 = { width: 160 + CONJURE_OVERLAY_WIDGET_CHROME.width, height: 120 + CONJURE_OVERLAY_WIDGET_CHROME.height };
 obj[OverlayWidgets.CONJURE] = obj16;
@@ -116,7 +116,7 @@ class LayoutStore extends PersistedStore {
                   defaultSettings = tmp19.defaultSettings;
                 }
                 if (null == defaultSettings) {
-                  return { v: "isArray" };
+                  return { v: "fill" };
                 } else {
                   obj = { type: iter, id: v4Result, layoutId, zIndex: widgetsForLayout.length };
                   const merged = Object.assign(defaultSettings);
@@ -302,7 +302,7 @@ let items = [
     let closure_129_1;
     let items2;
     let pinnedWidgets;
-    const f131646 = (id) => {
+    const f133158 = (id) => {
       let rect = null;
       if (null != closure_1_0) {
         rect = closure_1_0[id];
@@ -332,9 +332,9 @@ let items = [
         let items = [];
         const items1 = [migrated, ];
         obj2 = { layouts: items2, widgets: items };
-        items1[1] = { id: migrated, widgets: pinnedWidgets.map(f131646) };
+        items1[1] = { id: migrated, widgets: pinnedWidgets.map(f133158) };
         items2 = [items1];
-        const obj3 = { id: migrated, widgets: pinnedWidgets.map(f131646) };
+        const obj3 = { id: migrated, widgets: pinnedWidgets.map(f133158) };
         return obj2;
       }
     }
@@ -560,6 +560,19 @@ const obj18 = {
         flag = true;
       }
       continue;
+    }
+    return flag;
+  },
+  LAYOUT_SET_WIDGET_INTERACTIVE_WHEN_LOCKED: function handleSetWidgetInteractiveWhenLocked(arg0) {
+    let interactiveWhenLocked;
+    let widgetId;
+    ({ widgetId, interactiveWhenLocked } = arg0);
+    let flag = null != obj && obj.interactiveWhenLocked !== interactiveWhenLocked;
+    if (flag) {
+      obj2 = {};
+      const merged = Object.assign(obj2);
+      obj2[widgetId] = obj2[widgetId].set("interactiveWhenLocked", interactiveWhenLocked);
+      flag = true;
     }
     return flag;
   },

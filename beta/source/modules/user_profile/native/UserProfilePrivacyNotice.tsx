@@ -1,27 +1,27 @@
-// Module ID: 15105
-// Function ID: 15106
+// Module ID: 15815
+// Function ID: 15816
 // Name: UserProfilePrivacyNotice
-// Dependencies: [32, 19, 17, 1071, 4947, 21, 5101, 575, 1196, 1112, 8269, 4926, 4934, 9620, 5692, 8167, 5805, 6210, 7305, 2]
+// Dependencies: [32, 19, 17, 1071, 5032, 21, 5186, 575, 1197, 1113, 8275, 5011, 5019, 9644, 5708, 8204, 5921, 6809, 6884, 2]
 // Exports: default, useIsPrivacyNoticeVisible
 
-// Module 15105 (UserProfilePrivacyNotice)
+// Module 15815 (UserProfilePrivacyNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1112 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
-import UserSettings from "UserSettings" /* 4926 */;
-import dismissible_content from "dismissible_content" /* 4934 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4947 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5805 */;
-import XSmallIcon from "XSmallIcon" /* 7305 */;
-import useUserIsTeen from "useUserIsTeen" /* 8269 */;
-import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9620 */;
+import intl3 from "intl" /* 1113 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
+import UserSettings from "UserSettings" /* 5011 */;
+import dismissible_content from "dismissible_content" /* 5019 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5921 */;
+import XSmallIcon from "XSmallIcon" /* 6884 */;
+import useUserIsTeen from "useUserIsTeen" /* 8275 */;
+import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9644 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -55,7 +55,7 @@ export default function UserProfilePrivacyNotice() {
     if (tmp) {
       const tmp3 = require;
       if (setting !== preloaded_user_settings.ProfileVisibility.FRIENDS_AND_ALL_GUILDS) {
-        const items = [tmp3(4934).DismissibleContent.PRIVATE_PROFILE_INLINE_NOTICE];
+        const items = [tmp3(5019).DismissibleContent.PRIVATE_PROFILE_INLINE_NOTICE];
       }
       return [];
     }
@@ -83,19 +83,19 @@ export default function UserProfilePrivacyNotice() {
   } else {
     let dqQ7AN;
     if (preloaded_user_settings.ProfileVisibility.FRIENDS_ONLY === setting1) {
-      dqQ7AN = tmp2(1112).t["0UBDvq"];
+      dqQ7AN = tmp2(1113).t["0UBDvq"];
     } else if (preloaded_user_settings.ProfileVisibility.FRIENDS_AND_SMALL_GUILDS === setting1) {
-      dqQ7AN = tmp2(1112).t["9AvQO/"];
+      dqQ7AN = tmp2(1113).t["9AvQO/"];
     } else {
-      const FRIENDS_AND_ALL_GUILDS = tmp2(1196).ProfileVisibility.FRIENDS_AND_ALL_GUILDS;
-      dqQ7AN = tmp2(1112).t.dqQ7AN;
+      const FRIENDS_AND_ALL_GUILDS = tmp2(1197).ProfileVisibility.FRIENDS_AND_ALL_GUILDS;
+      dqQ7AN = tmp2(1113).t.dqQ7AN;
     }
     const obj3 = { style: tmp.container, children: items1 };
     const obj4 = { style: tmp.icon, children: closure_7(CircleInformationIcon.CircleInformationIcon, { size: "xs", color: "icon-feedback-info" }) };
     items1 = [closure_7(View, obj4), , ];
     const obj5 = { style: tmp.text, variant: "body-sm/normal", color: "text-default", children: intl.format(dqQ7AN, obj6) };
-    const Text = tmp2(5692).Text;
-    intl = tmp2(1112).intl;
+    const Text = tmp2(5708).Text;
+    intl = tmp2(1113).intl;
     obj6 = { privacySettingsLink: callback };
     items1[1] = closure_7(Text, obj5);
     const obj7 = {
@@ -107,8 +107,8 @@ export default function UserProfilePrivacyNotice() {
       style: tmp.closeButton,
       children: closure_7(XSmallIcon.XSmallIcon, { size: "xs", color: "icon-feedback-info" })
     };
-    const PressableOpacity = tmp2(6210).PressableOpacity;
-    intl2 = tmp2(1112).intl;
+    const PressableOpacity = tmp2(6809).PressableOpacity;
+    intl2 = tmp2(1113).intl;
     items1[2] = closure_7(PressableOpacity, obj7);
     return closure_8(View, obj3);
   }
@@ -126,7 +126,7 @@ export function useIsPrivacyNoticeVisible() {
     if (tmp) {
       const tmp3 = require;
       if (setting !== preloaded_user_settings.ProfileVisibility.FRIENDS_AND_ALL_GUILDS) {
-        const items = [tmp3(4934).DismissibleContent.PRIVATE_PROFILE_INLINE_NOTICE];
+        const items = [tmp3(5019).DismissibleContent.PRIVATE_PROFILE_INLINE_NOTICE];
       }
       return [];
     }

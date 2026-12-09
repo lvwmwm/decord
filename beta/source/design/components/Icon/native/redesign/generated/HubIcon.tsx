@@ -1,14 +1,14 @@
-// Module ID: 7226
-// Function ID: 7227
+// Module ID: 6770
+// Function ID: 6771
 // Name: HubIcon
-// Dependencies: [19, 21, 575, 5787, 7165, 2]
+// Dependencies: [19, 21, 575, 5903, 6709, 2]
 // Exports: HubIcon
 
-// Module 7226 (HubIcon)
+// Module 6770 (HubIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5787 */;
-import AssetRegistry from "AssetRegistry" /* 7165 */;
+import BaseIconImage2 from "BaseIconImage" /* 5903 */;
+import AssetRegistry from "AssetRegistry" /* 6709 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

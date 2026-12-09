@@ -1,18 +1,18 @@
-// Module ID: 20391
-// Function ID: 20392
+// Module ID: 20765
+// Function ID: 20766
 // Name: GuildSettingsRoleSubscriptionEmojis
-// Dependencies: [19, 4972, 21, 12, 5055, 20076, 20392, 1112, 20341, 504, 5315, 20393, 2121, 20349, 2]
+// Dependencies: [19, 5057, 21, 12, 5140, 20451, 20766, 1113, 20715, 504, 5617, 20767, 2124, 20723, 2]
 // Exports: default
 
-// Module 20391 (GuildSettingsRoleSubscriptionEmojis)
+// Module 20765 (GuildSettingsRoleSubscriptionEmojis)
 import Fragment from "Fragment" /* 21 */;
-import asyncRequire from "asyncRequire" /* 2121 */;
-import RoleSubscriptionEmojiUtils from "RoleSubscriptionEmojiUtils" /* 5055 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
-import GuildSettingsRoleSubscriptionContainerDefault from "GuildSettingsRoleSubscriptionContainer" /* 20349 */;
-import getMaxRoleSubscriptionEmojiSlotsDefault from "getMaxRoleSubscriptionEmojiSlots" /* 20392 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import RoleSubscriptionEmojiUtils from "RoleSubscriptionEmojiUtils" /* 5140 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import GuildSettingsRoleSubscriptionContainerDefault from "GuildSettingsRoleSubscriptionContainer" /* 20723 */;
+import getMaxRoleSubscriptionEmojiSlotsDefault from "getMaxRoleSubscriptionEmojiSlots" /* 20766 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4972 */;
+import GuildStore from "GuildStore" /* 5057 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 
@@ -23,7 +23,7 @@ function GuildSettingsRoleSubscriptionEmojisInner(guildId) {
   guildId = guildId.guildId;
   let tmp = guildId;
   let tmp2 = dependencyMap;
-  let obj = guildId(20341);
+  let obj = guildId(20715);
   const roleSubscriptionSettingsDisabled = obj.useRoleSubscriptionSettingsDisabled();
   const items = [GuildStore];
   const obj2 = guildId(504);
@@ -31,12 +31,12 @@ function GuildSettingsRoleSubscriptionEmojisInner(guildId) {
   if (null == stateFromStores) {
     return null;
   } else {
-    const intl = tmp(1112).intl;
+    const intl = tmp(1113).intl;
     const formatToPlainString = intl.formatToPlainString;
-    const obj3 = { maxSlots: stateFromStores(20392)(stateFromStores) };
-    const H9Jxp6 = tmp(1112).t.H9Jxp6;
+    const obj3 = { maxSlots: stateFromStores(20766)(stateFromStores) };
+    const H9Jxp6 = tmp(1113).t.H9Jxp6;
     formatToPlainString(H9Jxp6, obj3);
-    return jsx(tmp(20076).ManageEmojisModal, {
+    return jsx(tmp(20451).ManageEmojisModal, {
       guild: stateFromStores,
       headerDescription: formatToPlainString(H9Jxp6, obj3),
       computeEmojiItems,
@@ -72,7 +72,7 @@ function GuildSettingsRoleSubscriptionEmojisInner(guildId) {
                   closure_1(error);
                 }
               };
-              const tmp2 = asyncRequire(20393, dependencyMap.paths);
+              const tmp2 = asyncRequire(20767, dependencyMap.paths);
               openLazy(tmp2, "role-subscription-emoji-" + stateFromStores.id, obj);
             });
           }

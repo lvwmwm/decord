@@ -1,9 +1,9 @@
-// Module ID: 6879
-// Function ID: 6880
+// Module ID: 5791
+// Function ID: 5792
 // Name: GuildLimitedAccessConstants
 // Dependencies: [2]
 
-// Module 6879 (GuildLimitedAccessConstants)
+// Module 5791 (GuildLimitedAccessConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_limited_access/GuildLimitedAccessConstants.tsx");

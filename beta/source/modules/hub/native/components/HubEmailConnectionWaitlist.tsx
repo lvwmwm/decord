@@ -1,16 +1,16 @@
-// Module ID: 13840
-// Function ID: 13841
+// Module ID: 13707
+// Function ID: 13708
 // Name: HubEmailConnectionWaitlist
-// Dependencies: [19, 17, 1071, 21, 5101, 575, 1502, 7809, 1112, 5788, 13841, 1187, 5692, 5699, 2]
+// Dependencies: [19, 17, 1071, 21, 5186, 575, 1505, 7855, 1113, 5904, 13708, 1188, 5708, 5722, 2]
 // Exports: default
 
-// Module 13840 (HubEmailConnectionWaitlist)
+// Module 13707 (HubEmailConnectionWaitlist)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -36,7 +36,7 @@ export default function HubEmailConnectionWaitlist(onClose) {
   onClose = onClose.onClose;
   const school = onClose.school;
   const tmp = closure_7();
-  let obj = onClose(1502);
+  let obj = onClose(1505);
   navigation = obj.useNavigation();
   const items = [navigation, onClose];
   const layoutEffect = react.useLayoutEffect(() => {
@@ -53,21 +53,21 @@ export default function HubEmailConnectionWaitlist(onClose) {
     navigation.setOptions(obj);
   }, items);
   const obj2 = { style: tmp.container, children: items1 };
-  const obj3 = { source: navigation(13841), style: tmp.header };
-  const tmp4 = navigation(5788);
+  const obj3 = { source: navigation(13708), style: tmp.header };
+  const tmp4 = navigation(5904);
   items1 = [closure_5(tmp4, obj3), , , ];
-  const obj4 = { style: tmp.title, accessibilityRole: "header", children: intl.string(onClose(1112).t.OaloU5) };
-  const LegacyText = onClose(1187).LegacyText;
-  intl = onClose(1112).intl;
+  const obj4 = { style: tmp.title, accessibilityRole: "header", children: intl.string(onClose(1113).t.OaloU5) };
+  const LegacyText = onClose(1188).LegacyText;
+  intl = onClose(1113).intl;
   items1[1] = closure_5(LegacyText, obj4);
-  const obj5 = { style: tmp.description, variant: "body-sm/medium", color: "text-default", children: intl2.format(onClose(1112).t.Rs7MXJ, { school }) };
-  const Text = onClose(5692).Text;
-  intl2 = onClose(1112).intl;
+  const obj5 = { style: tmp.description, variant: "body-sm/medium", color: "text-default", children: intl2.format(onClose(1113).t.Rs7MXJ, { school }) };
+  const Text = onClose(5708).Text;
+  intl2 = onClose(1113).intl;
   items1[2] = closure_5(Text, obj5);
   const obj6 = { style: tmp.redesignButton, children: closure_5(Button, obj7) };
-  obj7 = { size: "lg", text: intl3.string(onClose(1112).t.i4jeWR), onPress: onClose };
-  Button = onClose(5699).Button;
-  intl3 = onClose(1112).intl;
+  obj7 = { size: "lg", text: intl3.string(onClose(1113).t.i4jeWR), onPress: onClose };
+  Button = onClose(5722).Button;
+  intl3 = onClose(1113).intl;
   items1[3] = closure_5(View, obj6);
   return closure_6(View, obj2);
 };

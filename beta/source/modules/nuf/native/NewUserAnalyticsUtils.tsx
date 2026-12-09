@@ -1,12 +1,12 @@
-// Module ID: 13744
-// Function ID: 13745
+// Module ID: 13609
+// Function ID: 13610
 // Name: NewUserAnalyticsUtils
-// Dependencies: [1071, 1257, 2]
+// Dependencies: [1071, 1258, 2]
 // Exports: trackNUFStep
 
-// Module 13744 (NewUserAnalyticsUtils)
+// Module 13609 (NewUserAnalyticsUtils)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

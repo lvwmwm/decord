@@ -1,36 +1,34 @@
-// Module ID: 20475
-// Function ID: 20476
+// Module ID: 20849
+// Function ID: 20850
 // Name: openSafetyFlow
-// Dependencies: [5, 4944, 1071, 20476, 6188, 20477, 19917, 20478, 8120, 20479, 2121, 2]
+// Dependencies: [5, 5029, 1071, 20850, 20257, 20347, 5755, 20288, 20851, 8157, 20852, 2124, 2]
 // Exports: openSafetyFlow
 
-// Module 20475 (openSafetyFlow)
+// Module 20849 (openSafetyFlow)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 4944 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 5029 */;
 import size from "module_2" /* 2 */;
 
 let c6;
 
 let obj = function _openSafetyFlow() {
   obj = _asyncToGenerator(async (arg0, value) => {
-    let closure_3;
     let closure_4;
     let obj14;
     let obj2;
     let obj5;
     let obj9;
     let requiredAction;
-    let task;
     function getInitialScreenForTask(task_type) {
       let UPDATE_APP;
-      if (task_type.task_type === closure_1_0(initialScreen[3]).TaskType.AGE_VERIFICATION) {
+      if (task_type.task_type === closure_1_0(task[3]).TaskType.AGE_VERIFICATION) {
         UPDATE_APP = tmp(tmp2[3]).SafetyFlowScreens.AGE_VERIFICATION;
-      } else if (task_type.task_type === closure_1_0(initialScreen[3]).TaskType.PARENTAL_CONSENT_CONNECTION) {
+      } else if (task_type.task_type === closure_1_0(task[3]).TaskType.PARENTAL_CONSENT_CONNECTION) {
         UPDATE_APP = tmp(tmp2[3]).SafetyFlowScreens.PARENTAL_CONSENT_CONNECTION;
-      } else if (task_type.task_type === closure_1_0(initialScreen[3]).TaskType.APP_STORE_PARENTAL_REVOCATION) {
+      } else if (task_type.task_type === closure_1_0(task[3]).TaskType.APP_STORE_PARENTAL_REVOCATION) {
         UPDATE_APP = tmp(tmp2[3]).SafetyFlowScreens.APP_STORE_PARENTAL_REVOCATION;
-      } else if (null != closure_1_0(initialScreen[3]).TASK_TYPE_TO_SCREENS[task_type.task_type]) {
+      } else if (null != closure_1_0(task[3]).TASK_TYPE_TO_SCREENS[task_type.task_type]) {
         UPDATE_APP = tmp(tmp2[3]).SafetyFlowScreens.OVERVIEW;
       } else {
         UPDATE_APP = tmp(tmp2[3]).SafetyFlowScreens.UPDATE_APP;
@@ -47,29 +45,32 @@ let obj = function _openSafetyFlow() {
         const obj7 = { value, done: true };
         return obj7;
       } else {
-        task = requiredAction;
         if (requiredAction == null) {
-          task = closure_131_4.getAction();
+          requiredAction = closure_131_4.getAction();
         }
-        if (task === closure_131_5.REQUIRE_SAFETY_FLOWS) {
-          let c5 = 1;
-          c6 = 3;
-          c7 = 1;
-          const obj8 = { value: obj14.settleAppStoreConsentReinstatement(), done: false };
-          obj14 = closure_131_0(closure_131_2[6]);
-          return obj8;
-        } else {
-          const obj13 = closure_131_1(closure_131_2[4]);
-          obj13.popWithKey(closure_131_0(closure_131_2[5]).SAFETY_FLOWS_MODAL_KEY);
+        if (requiredAction !== closure_131_5.REQUIRE_SAFETY_FLOWS) {
+          const obj8 = { location: closure_131_0(closure_131_2[5]).LEGACY_REQUIRED_ACTIONS_LOCATION_NATIVE, requiredAction };
+          const shouldUseSafetyFlowsForRequiredAction = closure_131_0(closure_131_2[4]).shouldUseSafetyFlowsForRequiredAction;
+          const tmp85 = closure_131_0(closure_131_2[4]);
+          if (!shouldUseSafetyFlowsForRequiredAction(obj8)) {
+            const obj13 = closure_131_1(closure_131_2[6]);
+            obj13.popWithKey(closure_131_0(closure_131_2[5]).SAFETY_FLOWS_MODAL_KEY);
+          }
         }
+        let c5 = 1;
+        c6 = 3;
+        c7 = 1;
+        const obj10 = { value: obj14.settleAppStoreConsentReinstatement(), done: false };
+        obj14 = closure_131_0(closure_131_2[7]);
+        return obj10;
       }
     } else if (2 === c6) {
       c5 = 0;
-      const pushLazy2 = closure_131_1(closure_131_2[4]).pushLazy;
-      const obj10 = { task: null, initialScreen: closure_131_0(closure_131_2[3]).SafetyFlowScreens.ERROR };
-      const tmp40 = closure_131_1(closure_131_2[4]);
-      const tmp45 = closure_131_0(closure_131_2[10])(closure_131_2[9], closure_131_2.paths);
-      pushLazy2(tmp45, obj10, closure_131_0(closure_131_2[5]).SAFETY_FLOWS_MODAL_KEY);
+      const pushLazy2 = closure_131_1(closure_131_2[6]).pushLazy;
+      const obj11 = { task: null, initialScreen: closure_131_0(closure_131_2[3]).SafetyFlowScreens.ERROR };
+      const tmp40 = closure_131_1(closure_131_2[6]);
+      const tmp45 = closure_131_0(closure_131_2[11])(closure_131_2[10], closure_131_2.paths);
+      pushLazy2(tmp45, obj11, closure_131_0(closure_131_2[5]).SAFETY_FLOWS_MODAL_KEY);
     } else if (3 === c6) {
       if (arg0 === 1) {
         c7 = 3;
@@ -77,20 +78,21 @@ let obj = function _openSafetyFlow() {
       } else if (arg0 === 2) {
         c5 = 0;
         c7 = 3;
-        const obj11 = { value, done: true };
-        return obj11;
+        const obj12 = { value, done: true };
+        return obj12;
       } else if (value) {
         c6 = 4;
         c7 = 1;
-        const obj12 = { value: obj9.getCurrentTask(), done: false };
-        obj9 = closure_131_0(closure_131_2[7]);
-        return obj12;
+        const obj15 = { value: obj9.getCurrentTask(), done: false };
+        obj9 = closure_131_0(closure_131_2[8]);
+        return obj15;
       } else {
         c5 = 0;
         c7 = 3;
         return { value: "JSON", done: null };
       }
     } else {
+      let task;
       if (4 === c6) {
         if (arg0 === 1) {
           c7 = 3;
@@ -98,8 +100,8 @@ let obj = function _openSafetyFlow() {
         } else if (arg0 === 2) {
           c5 = 0;
           c7 = 3;
-          const obj15 = { value, done: true };
-          return obj15;
+          const obj16 = { value, done: true };
+          return obj16;
         } else {
           task = value;
           if (null == task) {
@@ -107,14 +109,14 @@ let obj = function _openSafetyFlow() {
             c7 = 3;
             return { value: "JSON", done: null };
           } else {
-            const obj20 = closure_131_0(closure_131_2[6]);
+            const obj20 = closure_131_0(closure_131_2[7]);
             if (!obj20.isAppStoreConsentReinstatementEnabledForSession()) {
               if (task.task_type === closure_131_0(closure_131_2[3]).TaskType.APP_STORE_PARENTAL_REVOCATION) {
                 c6 = 5;
                 c7 = 1;
-                const obj16 = { value: obj5.settleAppStoreAgeSignalReport(), done: false };
-                obj5 = closure_131_0(closure_131_2[8]);
-                return obj16;
+                const obj17 = { value: obj5.settleAppStoreAgeSignalReport(), done: false };
+                obj5 = closure_131_0(closure_131_2[9]);
+                return obj17;
               }
             }
           }
@@ -126,14 +128,14 @@ let obj = function _openSafetyFlow() {
         } else if (arg0 === 2) {
           c5 = 0;
           c7 = 3;
-          const obj17 = { value, done: true };
-          return obj17;
+          const obj18 = { value, done: true };
+          return obj18;
         } else {
           c6 = 6;
           c7 = 1;
-          const obj18 = { value: obj2.getCurrentTask(), done: false };
-          obj2 = closure_131_0(closure_131_2[7]);
-          return obj18;
+          const obj19 = { value: obj2.getCurrentTask(), done: false };
+          obj2 = closure_131_0(closure_131_2[8]);
+          return obj19;
         }
       } else if (arg0 === 1) {
         c7 = 3;
@@ -152,15 +154,16 @@ let obj = function _openSafetyFlow() {
         }
       }
       let initialScreen = getInitialScreenForTask(task);
-      const pushLazy = closure_131_1(closure_131_2[4]).pushLazy;
-      const obj19 = { task, initialScreen };
-      const tmp22 = closure_131_1(closure_131_2[4]);
-      const tmp27 = closure_131_0(closure_131_2[10])(closure_131_2[9], closure_131_2.paths);
-      pushLazy(tmp27, obj19, closure_131_0(closure_131_2[5]).SAFETY_FLOWS_MODAL_KEY);
+      const pushLazy = closure_131_1(closure_131_2[6]).pushLazy;
+      const obj21 = { task, initialScreen };
+      const tmp22 = closure_131_1(closure_131_2[6]);
+      const tmp27 = closure_131_0(closure_131_2[11])(closure_131_2[10], closure_131_2.paths);
+      pushLazy(tmp27, obj21, closure_131_0(closure_131_2[5]).SAFETY_FLOWS_MODAL_KEY);
       c5 = 0;
     }
     await "JSON";
-    initialScreen = tmp4;
+    initialScreen = tmp;
+    task = tmp4;
     let obj6 = closure_0;
     if (closure_0 === undefined) {
       obj6 = {};

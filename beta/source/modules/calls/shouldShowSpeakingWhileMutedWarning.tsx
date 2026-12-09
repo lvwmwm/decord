@@ -1,11 +1,11 @@
-// Module ID: 19521
-// Function ID: 19522
+// Module ID: 19886
+// Function ID: 19887
 // Name: shouldShowSpeakingWhileMutedWarning
-// Dependencies: [6861, 2]
+// Dependencies: [5797, 2]
 // Exports: default
 
-// Module 19521 (shouldShowSpeakingWhileMutedWarning)
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6861 */;
+// Module 19886 (shouldShowSpeakingWhileMutedWarning)
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5797 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/calls/shouldShowSpeakingWhileMutedWarning.tsx");

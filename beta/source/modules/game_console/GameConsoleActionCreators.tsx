@@ -1,19 +1,19 @@
-// Module ID: 10571
-// Function ID: 10572
+// Module ID: 14398
+// Function ID: 14399
 // Name: GameConsoleActionCreators
-// Dependencies: [5, 5909, 5911, 5910, 1071, 1257, 572, 6104, 1112, 6060, 10572, 1286, 1243, 2]
+// Dependencies: [5, 5396, 5391, 5390, 1071, 1258, 572, 5615, 1113, 5556, 14399, 1287, 1244, 2]
 // Exports: connectToRemote, fetchDevices, getConnectNonce, persistSelectedDeviceId, remoteAudioSettingsUpdate, remoteDisconnect, remoteVoiceStateUpdate, waitForSession
 
-// Module 10571 (GameConsoleActionCreators)
+// Module 14398 (GameConsoleActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import AudioSettingsUtils from "AudioSettingsUtils" /* 6060 */;
-import ConsoleHandoffType from "ConsoleHandoffType" /* 10572 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import AudioSettingsUtils from "AudioSettingsUtils" /* 5556 */;
+import ConsoleHandoffType from "ConsoleHandoffType" /* 14399 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5909 */;
-import SessionsStore from "SessionsStore" /* 5911 */;
-import GameConsoleStore from "GameConsoleStore" /* 5910 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
+import SessionsStore from "SessionsStore" /* 5391 */;
+import GameConsoleStore from "GameConsoleStore" /* 5390 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

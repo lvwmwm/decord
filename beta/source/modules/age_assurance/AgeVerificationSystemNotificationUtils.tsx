@@ -1,14 +1,14 @@
-// Module ID: 12654
-// Function ID: 12655
+// Module ID: 12489
+// Function ID: 12490
 // Name: AgeVerificationSystemNotificationUtils
-// Dependencies: [11992, 6449, 1071, 7969, 2]
+// Dependencies: [11737, 6114, 1071, 8006, 2]
 // Exports: isAgeVerificationMessageWithConfirmAgeCta, isAgeVerificationMessageWithConnectToTeenCta, isAgeVerificationMessageWithManualReviewCta, isAgeVerificationMessageWithRetryCta
 
-// Module 12654 (AgeVerificationSystemNotificationUtils)
+// Module 12489 (AgeVerificationSystemNotificationUtils)
 import Constants from "Constants" /* 1071 */;
-import ManualAgeAssuranceFallbackExperiment from "ManualAgeAssuranceFallbackExperiment" /* 7969 */;
-import FamilyCenterPendingConnectionStore from "FamilyCenterPendingConnectionStore" /* 11992 */;
-import MessageStore from "MessageStore" /* 6449 */;
+import ManualAgeAssuranceFallbackExperiment from "ManualAgeAssuranceFallbackExperiment" /* 8006 */;
+import FamilyCenterPendingConnectionStore from "FamilyCenterPendingConnectionStore" /* 11737 */;
+import MessageStore from "MessageStore" /* 6114 */;
 import size from "module_2" /* 2 */;
 
 const MessageEmbedTypes = Constants.MessageEmbedTypes;

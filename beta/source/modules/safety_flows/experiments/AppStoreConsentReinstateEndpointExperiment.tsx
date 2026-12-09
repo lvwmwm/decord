@@ -1,11 +1,11 @@
-// Module ID: 8125
-// Function ID: 8126
+// Module ID: 8162
+// Function ID: 8163
 // Name: AppStoreConsentReinstateEndpointExperiment
-// Dependencies: [1452, 2]
+// Dependencies: [1454, 2]
 // Exports: getIsAppStoreConsentReinstateEndpointEnabled
 
-// Module 8125 (AppStoreConsentReinstateEndpointExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 8162 (AppStoreConsentReinstateEndpointExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-10-app-store-consent-reinstate-endpoint", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

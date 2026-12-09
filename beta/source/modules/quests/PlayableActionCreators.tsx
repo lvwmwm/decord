@@ -1,13 +1,13 @@
-// Module ID: 16883
-// Function ID: 16884
+// Module ID: 17242
+// Function ID: 17243
 // Name: PlayableActionCreators
-// Dependencies: [5, 1071, 6853, 8444, 8420, 1286, 572, 5851, 2]
+// Dependencies: [5, 1071, 6018, 9669, 9671, 1287, 572, 5862, 2]
 // Exports: claimPlayableReward, completePlayableLaunch, recordPlayableLaunch
 
-// Module 16883 (PlayableActionCreators)
+// Module 17242 (PlayableActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6853 */;
+import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6018 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -138,15 +138,17 @@ const result = size.fileFinishedImporting("modules/quests/PlayableActionCreators
 export function claimPlayableReward() {
   return obj(...arguments);
 }
-export function recordPlayableLaunch(questDockPlayable, impressionId) {
+export function recordPlayableLaunch(playable, impressionId) {
   metroRequire = metroRequire + 1;
   obj = DispatcherDefault;
-  const obj2 = { type: "PLAYABLE_LAUNCH", playable: questDockPlayable, launchId: metroRequire, impressionId };
+  const obj2 = { type: "PLAYABLE_LAUNCH", playable, launchId: metroRequire, impressionId };
   obj.dispatch(obj2);
   return metroRequire;
 }
-export function completePlayableLaunch(c0, success) {
-  obj = DispatcherDefault;
-  const obj2 = { type: "PLAYABLE_LAUNCH_COMPLETE", launchId: c0, success };
-  obj.dispatch(obj2);
+export function completePlayableLaunch(id, arg1) {
+  const dispatch = DispatcherDefault.dispatch;
+  obj = { type: "PLAYABLE_LAUNCH_COMPLETE", launchId: id };
+  DispatcherDefault;
+  const merged = Object.assign(arg1);
+  dispatch(obj);
 }

@@ -1,16 +1,16 @@
-// Module ID: 8762
-// Function ID: 8763
+// Module ID: 9287
+// Function ID: 9288
 // Name: SecureFramesStreamVerificationBottomSheet
-// Dependencies: [19, 8462, 1071, 21, 504, 8742, 8749, 8763, 1112, 8739, 2]
+// Dependencies: [19, 5764, 1071, 21, 504, 9276, 8938, 9288, 1113, 9273, 2]
 // Exports: default
 
-// Module 8762 (SecureFramesStreamVerificationBottomSheet)
+// Module 9287 (SecureFramesStreamVerificationBottomSheet)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import SecureFramesTracking from "SecureFramesTracking" /* 8742 */;
-import showShareActionSheet from "showShareActionSheet" /* 8749 */;
+import showShareActionSheet from "showShareActionSheet" /* 8938 */;
+import SecureFramesTracking from "SecureFramesTracking" /* 9276 */;
 import react from "react" /* 19 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 8462 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5764 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticsSections = Constants.AnalyticsSections;
@@ -40,13 +40,13 @@ export default function SecureFramesStreamVerificationBottomSheet(channelId) {
     const obj4 = { message };
     obj3.showShareActionSheet(obj4, AnalyticsSections.SECURE_FRAMES_STREAM_BOTTOM_SHEET);
   }, items1);
-  streamKey(8763);
-  const intl = channelId(1112).intl;
-  const intl2 = channelId(1112).intl;
-  const intl3 = channelId(1112).intl;
+  streamKey(9288);
+  const intl = channelId(1113).intl;
+  const intl2 = channelId(1113).intl;
+  const intl3 = channelId(1113).intl;
   const format = intl3.format;
   let obj3 = { helpArticle: obj4.getSecureFramesHelpdeskArticle() };
-  const prop = channelId(1112).t["H3+ktv"];
-  obj4 = channelId(8739);
-  return <tmp3 title={intl.string(channelId(1112).t.QogHld)} subtitle={intl2.string(channelId(1112).t.qODBkW)} footer={format(prop, obj3)} epochAuthenticator={stateFromStores} onShareClick={callback} />;
+  const prop = channelId(1113).t["H3+ktv"];
+  obj4 = channelId(9273);
+  return <tmp3 title={intl.string(channelId(1113).t.QogHld)} subtitle={intl2.string(channelId(1113).t.qODBkW)} footer={format(prop, obj3)} epochAuthenticator={stateFromStores} onShareClick={callback} />;
 };

@@ -1,25 +1,25 @@
-// Module ID: 12587
-// Function ID: 12588
+// Module ID: 12433
+// Function ID: 12434
 // Name: GuildRaidResolveActionSheet
-// Dependencies: [5, 32, 19, 17, 1071, 7898, 21, 5101, 575, 1112, 8300, 5315, 6071, 12550, 7903, 7604, 7106, 5692, 8146, 1187, 5699, 2]
+// Dependencies: [5, 32, 19, 17, 1071, 7946, 21, 5186, 575, 1113, 8364, 5617, 5567, 12395, 7951, 7651, 6646, 5708, 8183, 1188, 5722, 2]
 // Exports: default
 
-// Module 12587 (GuildRaidResolveActionSheet)
+// Module 12433 (GuildRaidResolveActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl9 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import components_Button_Button from "components/Button/Button" /* 5699 */;
-import KeyboardAwareViewDefault from "KeyboardAwareView" /* 7106 */;
-import ActionSheet2 from "ActionSheet" /* 7604 */;
-import Constants2 from "Constants" /* 7898 */;
-import AutomodFeedback from "AutomodFeedback" /* 8300 */;
+import intl9 from "intl" /* 1113 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import KeyboardAwareViewDefault from "KeyboardAwareView" /* 6646 */;
+import ActionSheet2 from "ActionSheet" /* 7651 */;
+import Constants2 from "Constants" /* 7946 */;
+import AutomodFeedback from "AutomodFeedback" /* 8364 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let closure_2, dependencyMap, raid_alert_id;
@@ -223,7 +223,7 @@ export default function GuildRaidResolveActionSheet(arg0) {
       leading: handleTextInputChange(Checkbox, obj3),
       label: text
     };
-    const FormRow = require("module_8146").FormRow;
+    const FormRow = require("module_8183").FormRow;
     obj3 = { selected: _undefined.includes(value) };
     Checkbox = require("native").Checkbox;
     items = [handleTextInputChange(FormRow, obj2), ];

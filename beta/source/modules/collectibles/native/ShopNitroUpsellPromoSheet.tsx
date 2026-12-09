@@ -1,22 +1,22 @@
-// Module ID: 11360
-// Function ID: 11361
+// Module ID: 14744
+// Function ID: 14745
 // Name: ShopNitroUpsellPromoSheet
-// Dependencies: [19, 1071, 21, 6437, 9645, 9711, 9656, 9692, 10807, 11361, 6921, 9695, 1112, 5699, 2]
+// Dependencies: [19, 1071, 21, 7610, 9920, 10020, 9957, 10001, 10732, 14745, 6038, 10004, 1113, 5722, 2]
 // Exports: default
 
-// Module 11360 (ShopNitroUpsellPromoSheet)
+// Module 14744 (ShopNitroUpsellPromoSheet)
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1112 */;
-import components_Button_Button from "components/Button/Button" /* 5699 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6437 */;
-import ButtonGroup2 from "ButtonGroup" /* 6921 */;
-import PremiumUpsellUtils from "PremiumUpsellUtils" /* 9645 */;
-import EntitlementFeatureNames from "EntitlementFeatureNames" /* 9656 */;
-import usePremiumFeatureUpsellGetNitroDefault from "usePremiumFeatureUpsellGetNitro" /* 9692 */;
-import NitroUpsellButtonDefault from "NitroUpsellButton" /* 9695 */;
-import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 9711 */;
-import PromoSheet2 from "PromoSheet" /* 10807 */;
-import DiscountsMegaphoneSpotIllustration from "DiscountsMegaphoneSpotIllustration" /* 11361 */;
+import intl3 from "intl" /* 1113 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import ButtonGroup2 from "ButtonGroup" /* 6038 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7610 */;
+import PremiumUpsellUtils from "PremiumUpsellUtils" /* 9920 */;
+import EntitlementFeatureNames from "EntitlementFeatureNames" /* 9957 */;
+import usePremiumFeatureUpsellGetNitroDefault from "usePremiumFeatureUpsellGetNitro" /* 10001 */;
+import NitroUpsellButtonDefault from "NitroUpsellButton" /* 10004 */;
+import PremiumFeatureUpsellUtils from "PremiumFeatureUpsellUtils" /* 10020 */;
+import PromoSheet2 from "PromoSheet" /* 10732 */;
+import DiscountsMegaphoneSpotIllustration from "DiscountsMegaphoneSpotIllustration" /* 14745 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

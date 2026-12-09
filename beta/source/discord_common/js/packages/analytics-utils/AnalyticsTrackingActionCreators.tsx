@@ -1,10 +1,10 @@
-// Module ID: 1344
-// Function ID: 1345
+// Module ID: 1345
+// Function ID: 1346
 // Name: AnalyticsTrackingActionCreators
 // Dependencies: [2]
 // Exports: queueTrackingEventMaker
 
-// Module 1344 (AnalyticsTrackingActionCreators)
+// Module 1345 (AnalyticsTrackingActionCreators)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/analytics-utils/AnalyticsTrackingActionCreators.tsx");

@@ -1,10 +1,10 @@
 // Module ID: 4849
 // Function ID: 4850
 // Name: AssetRegistry
-// Dependencies: [1118]
+// Dependencies: [1119]
 
 // Module 4849 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1118 */;
+import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcw==", scales: [1], hash: "de2c19c30f885928f4d075b6c7e857cb", name: "zh-TW.messages.de2c19c30f885928f4d075b6c7e857cb.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/user_settings/phoenix_launch", scales: [1], hash: "c31425e0710bc977b6af3d1b8b4ed0a5", name: "PhoenixSettings.compiled.messages", type: "jsona" });

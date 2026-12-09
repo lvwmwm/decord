@@ -1,11 +1,11 @@
-// Module ID: 11889
-// Function ID: 11890
+// Module ID: 11626
+// Function ID: 11627
 // Name: useIsSpamMessageRequest
-// Dependencies: [7005, 504, 2]
+// Dependencies: [5378, 504, 2]
 // Exports: useIsSpamMessageRequest
 
-// Module 11889 (useIsSpamMessageRequest)
-import SpamMessageRequestStore from "SpamMessageRequestStore" /* 7005 */;
+// Module 11626 (useIsSpamMessageRequest)
+import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5378 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

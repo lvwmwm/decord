@@ -1,27 +1,37 @@
-// Module ID: 14250
-// Function ID: 14251
+// Module ID: 9399
+// Function ID: 9400
 // Name: GameProfileSummary
-// Dependencies: [32, 19, 17, 21, 5101, 14251, 10010, 5707, 14252, 8812, 1112, 5692, 10038, 2]
+// Dependencies: [32, 19, 17, 21, 5186, 1381, 575, 9400, 9401, 5729, 9429, 9337, 1113, 5708, 9430, 2]
 // Exports: default
 
-// Module 14250 (GameProfileSummary)
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8812 */;
-import DEFAULT_MAX_HTML_LENGTH from "DEFAULT_MAX_HTML_LENGTH" /* 10010 */;
-import GameProfileSummaryUtils from "GameProfileSummaryUtils" /* 14252 */;
+// Module 9399 (GameProfileSummary)
+import nativeDefault from "native" /* 575 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9337 */;
+import DEFAULT_MAX_HTML_LENGTH from "DEFAULT_MAX_HTML_LENGTH" /* 9401 */;
+import GameProfileSummaryUtils from "GameProfileSummaryUtils" /* 9429 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
 let hasOwnProperty;
 let metroImportDefault;
 let metroRequire;
+let num;
 ({ View: closure_4, Pressable: hasOwnProperty } = react_native);
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
-let closure_8 = createStyles.createStyles({ container: { flexDirection: "column", overflow: "hidden" }, measurement: { position: "absolute", top: 0, left: 0, right: 0, opacity: 0 } });
+let createStyles = createStyles_mod;
+let obj = { container: { flexDirection: "column", overflow: "hidden" }, descriptionText: { paddingTop: num }, measurement: { position: "absolute", top: 0, left: 0, right: 0, opacity: 0 } };
+createStyles = createStyles.createStyles;
+num = 0;
+if (PlatformUtils.isIOS()) {
+  num = nativeDefault.space.PX_4;
+}
+let closure_8 = createStyles(obj);
 let size = size_mod;
 let result = size.fileFinishedImporting("modules/game_profile/native/components/GameProfileSummary.tsx");
 
@@ -60,7 +70,7 @@ export default function GameProfileSummary(arg0) {
   let tmp = width();
   let tmp2 = trackAction;
   const tmp3 = showToggle;
-  let obj = trackAction(showToggle[5]);
+  let obj = trackAction(showToggle[7]);
   const gameProfileSummaryExpansion = obj.useGameProfileSummaryExpansion(trackAction);
   ({ isExpanded, showToggle } = gameProfileSummaryExpansion);
   let setHasOverflow = gameProfileSummaryExpansion.setHasOverflow;
@@ -114,7 +124,7 @@ export default function GameProfileSummary(arg0) {
     }
     return num;
   }, items3);
-  const tmp2Result = tmp2(tmp3[7]);
+  const tmp2Result = tmp2(tmp3[9]);
   fontScale = tmp2Result.useFontScale();
   const tmp9 = setHasOverflow(description.useState(0), 2);
   width = tmp9[0];
@@ -169,7 +179,7 @@ export default function GameProfileSummary(arg0) {
         let str = "";
         const joined = mapped.join("");
         const trimEndResult = joined.trimEnd();
-        sum = trimEndResult + tmp2(tmp3[8]).SUMMARY_ELLIPSIS;
+        sum = trimEndResult + tmp2(tmp3[10]).SUMMARY_ELLIPSIS;
       }
     }
   }
@@ -213,7 +223,7 @@ export default function GameProfileSummary(arg0) {
       }
       setHasOverflow(items.length > 3);
       const tmp11 = trackAction;
-      const obj = trackAction(showToggle[8]);
+      const obj = trackAction(showToggle[10]);
       let tmp13 = memo1;
       setHasOverflow = obj.getSummaryLineEnd(memo1, substr);
       closure_11((arg0) => {
@@ -245,9 +255,9 @@ export default function GameProfileSummary(arg0) {
   if (0 === memo.length) {
     return null;
   } else {
-    const intl = tmp2(tmp3[10]).intl;
+    const intl = tmp2(tmp3[12]).intl;
     const string = intl.string;
-    const t = tmp2(tmp3[10]).t;
+    const t = tmp2(tmp3[12]).t;
     const stringResult = string(isExpanded ? t["6MwJo/"] : t.lBeKY2);
     let obj3 = { style: tmp.container, onLayout: callback, children: items10 };
     let tmp28 = null;
@@ -258,8 +268,8 @@ export default function GameProfileSummary(arg0) {
         tmp28 = null;
         if (null == candidate) {
           let obj4 = { style: tmp.measurement, pointerEvents: "none", accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: memo2(Text, obj5) };
-          obj5 = { variant: "body-md/normal", color: "interactive-text-active", onTextLayout: callback2, children: memo2(tmp2(tmp3[12]).HTMLText, obj6) };
-          Text = tmp2(tmp3[11]).Text;
+          obj5 = { variant: "body-md/normal", color: "interactive-text-active", onTextLayout: callback2, children: memo2(tmp2(tmp3[14]).HTMLText, obj6) };
+          Text = tmp2(tmp3[13]).Text;
           const items9 = [memo3, width, fontScale];
           let str2 = ":";
           obj6 = { runs: memo, onLinkPress: callback1 };
@@ -275,8 +285,8 @@ export default function GameProfileSummary(arg0) {
         tmp30 = null;
         if (null != candidate) {
           const obj7 = { style: tmp.measurement, pointerEvents: "none", accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: memo2(Text2, obj8) };
-          obj8 = { variant: "body-md/normal", color: "interactive-text-active", onTextLayout: tmp24, children: memo2(tmp2(tmp3[12]).HTMLText, obj9) };
-          Text2 = tmp2(tmp3[11]).Text;
+          obj8 = { variant: "body-md/normal", color: "interactive-text-active", onTextLayout: tmp24, children: memo2(tmp2(tmp3[14]).HTMLText, obj9) };
+          Text2 = tmp2(tmp3[13]).Text;
           obj9 = { runs: memo4 };
           tmp30 = memo2(tmp27, obj7);
         }
@@ -288,8 +298,8 @@ export default function GameProfileSummary(arg0) {
     if (null != sum) {
       str3 = "text";
     }
-    Text3 = tmp2(tmp3[11]).Text;
-    obj11 = { variant: "body-md/normal", color: "interactive-text-active", lineClamp: 3, accessible: null == sum && undefined, accessibilityLabel: sum, accessibilityElementsHidden: null != sum, importantForAccessibility: str4, children: memo2(tmp2(tmp3[12]).HTMLText, obj12) };
+    obj11 = { style: tmp.descriptionText, variant: "body-md/normal", color: "interactive-text-active", lineClamp: num2, accessible: null == sum && undefined, accessibilityLabel: sum, accessibilityElementsHidden: null != sum, importantForAccessibility: str4, children: memo2(tmp2(tmp3[14]).HTMLText, obj12) };
+    Text3 = tmp2(tmp3[13]).Text;
     str4 = "auto";
     if (null != sum) {
       str4 = "no-hide-descendants";
@@ -298,7 +308,7 @@ export default function GameProfileSummary(arg0) {
     items10[2] = memo2(memo, obj10);
     let tmp32Result = null;
     if (showToggle) {
-      const obj13 = { onPress: toggleExpanded, accessibilityRole: "button", accessibilityLabel: stringResult, accessibilityState: obj14, children: memo2(tmp2(tmp3[11]).Text, obj15) };
+      const obj13 = { onPress: toggleExpanded, accessibilityRole: "button", accessibilityLabel: stringResult, accessibilityState: obj14, children: memo2(tmp2(tmp3[13]).Text, obj15) };
       obj14 = { expanded: isExpanded };
       obj15 = { variant: "body-md/medium", color: "text-brand", children: stringResult };
       tmp32Result = tmp32(memo1, obj13);

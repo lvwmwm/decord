@@ -1,24 +1,24 @@
-// Module ID: 15326
-// Function ID: 15327
+// Module ID: 15204
+// Function ID: 15205
 // Name: AddFriendById
-// Dependencies: [32, 19, 17, 1071, 21, 5101, 575, 1112, 5692, 7339, 7912, 7908, 5782, 1257, 5110, 7498, 5699, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5186, 575, 1113, 5708, 6920, 7960, 7956, 5898, 1258, 5195, 7398, 5722, 2]
 // Exports: default
 
-// Module 15326 (AddFriendById)
+// Module 15204 (AddFriendById)
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5110 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import ToastUtils from "ToastUtils" /* 5782 */;
-import TextField2 from "TextField" /* 7339 */;
-import FriendsUtils from "FriendsUtils" /* 7912 */;
+import intl4 from "intl" /* 1113 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5195 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import ToastUtils from "ToastUtils" /* 5898 */;
+import TextField2 from "TextField" /* 6920 */;
+import FriendsUtils from "FriendsUtils" /* 7960 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -116,7 +116,7 @@ function AddFriendByIdInput(arg0) {
   if (validationState.status === tmp4.ERROR) {
     a11yMessage = validationState.a11yMessage;
   }
-  intl3 = tmp10(1112).intl;
+  intl3 = tmp10(1113).intl;
   str2 = undefined;
   if (null != message) {
     str2 = "error";
@@ -369,16 +369,16 @@ export default function _default(arg0) {
   const length = str.trim().length;
   items5[0] = closure_9(AddFriendByIdInput, obj3);
   let obj4 = { style: tmp.friendMessageContainer, children: null };
-  let obj5 = { style: items6, variant: "body-sm/semibold", color: "text-muted", children: intl.string(sourcePage(1112).t.Yi6Mpu) };
+  let obj5 = { style: items6, variant: "body-sm/semibold", color: "text-muted", children: intl.string(sourcePage(1113).t.Yi6Mpu) };
   items6 = [, , ];
   ({ messageLabel: arr7[0], inputHeaderText: arr7[1] } = tmp);
   items6[2] = headerTextStyle;
-  const Text = sourcePage(5692).Text;
-  intl = sourcePage(1112).intl;
+  const Text = sourcePage(5708).Text;
+  intl = sourcePage(1113).intl;
   const items7 = [closure_9(Text, obj5), , ];
   const obj6 = { returnKeyType: "done", submitBehavior: "submit", value: first2, maxLength: 120, onSubmitEditing: handleSubmitEditing, onChange: callback1, status: str2 };
   str2 = undefined;
-  const TextArea = sourcePage(7498).TextArea;
+  const TextArea = sourcePage(7398).TextArea;
   const tmp19 = constants3;
   if (first1.field === constants3.MESSAGE) {
     if (first1.status === tmp4.ERROR) {
@@ -400,14 +400,14 @@ export default function _default(arg0) {
     items8 = [tmp13(tmp15, obj2), , ];
     const obj9 = { style: tmp.redesignGrow };
     items8[1] = tmp16(tmp15, obj9);
-    const obj10 = { size: "lg", text: intl3.string(sourcePage(1112).t["PMsq/b"]), disabled: length <= 0, onPress: handleSubmitEditing, loading: first1.status === tmp4.LOADING, grow: false };
-    const Button = tmp17(5699).Button;
-    intl3 = tmp17(1112).intl;
+    const obj10 = { size: "lg", text: intl3.string(sourcePage(1113).t["PMsq/b"]), disabled: length <= 0, onPress: handleSubmitEditing, loading: first1.status === tmp4.LOADING, grow: false };
+    const Button = tmp17(5722).Button;
+    intl3 = tmp17(1113).intl;
     items8[2] = tmp16(Button, obj10);
     return tmp13(tmp14, obj8);
   }
-  const obj11 = { style: tmp.messageFooterText, variant: "body-xs/medium", color: "text-muted", children: intl2.string(sourcePage(1112).t.UtfQNw) };
-  const Text2 = tmp17(5692).Text;
-  intl2 = tmp17(1112).intl;
+  const obj11 = { style: tmp.messageFooterText, variant: "body-xs/medium", color: "text-muted", children: intl2.string(sourcePage(1113).t.UtfQNw) };
+  const Text2 = tmp17(5708).Text;
+  intl2 = tmp17(1113).intl;
   tmp16Result = tmp16(Text2, obj11);
 };

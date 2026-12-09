@@ -1,16 +1,16 @@
-// Module ID: 10161
-// Function ID: 10162
+// Module ID: 12184
+// Function ID: 12185
 // Name: tryLaunchAsFrame
-// Dependencies: [2166, 6995, 10146, 5745, 10162, 10056, 2]
+// Dependencies: [2170, 5382, 12147, 5383, 12185, 9838, 2]
 // Exports: tryLaunchAsFrame
 
-// Module 10161 (tryLaunchAsFrame)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5745 */;
-import FramesConstants from "FramesConstants" /* 6995 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10056 */;
-import getFrameSurfaces from "getFrameSurfaces" /* 10146 */;
-import openFrameInAppChannelDefault from "openFrameInAppChannel" /* 10162 */;
-import ApplicationStore from "ApplicationStore" /* 2166 */;
+// Module 12184 (tryLaunchAsFrame)
+import FramesConstants from "FramesConstants" /* 5382 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5383 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9838 */;
+import getFrameSurfaces from "getFrameSurfaces" /* 12147 */;
+import openFrameInAppChannelDefault from "openFrameInAppChannel" /* 12185 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
 import size from "module_2" /* 2 */;
 
 const MAIN_SURFACE = FramesConstants.MAIN_SURFACE;

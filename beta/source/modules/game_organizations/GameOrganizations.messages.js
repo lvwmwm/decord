@@ -1,11 +1,11 @@
-// Module ID: 2673
-// Function ID: 2674
-// Dependencies: [1116, 2674, 1152, 2]
+// Module ID: 2680
+// Function ID: 2681
+// Dependencies: [1117, 2681, 1153, 2]
 
-// Module 2673
-import AssetJsonUtils from "AssetJsonUtils" /* 1116 */;
-import AssetRegistry from "AssetRegistry" /* 2674 */;
-import module_1152_mod from "module_1152" /* 1152 */;
+// Module 2680
+import AssetJsonUtils from "AssetJsonUtils" /* 1117 */;
+import AssetRegistry from "AssetRegistry" /* 2681 */;
+import module_1153_mod from "module_1153" /* 1153 */;
 import size from "module_2" /* 2 */;
 
 let obj = {
@@ -15,10 +15,10 @@ let obj = {
     return jsonAsset.then((result) => ({ default: result }));
   }
 };
-let module_1152 = module_1152_mod;
-const loader = module_1152.createLoader(obj, "en-US");
-module_1152 = module_1152_mod;
-const messagesProxy = module_1152.makeMessagesProxy(loader);
+let module_1153 = module_1153_mod;
+const loader = module_1153.createLoader(obj, "en-US");
+module_1153 = module_1153_mod;
+const messagesProxy = module_1153.makeMessagesProxy(loader);
 const result = size.fileFinishedImporting("modules/game_organizations/GameOrganizations.messages.js");
 
 export default messagesProxy;

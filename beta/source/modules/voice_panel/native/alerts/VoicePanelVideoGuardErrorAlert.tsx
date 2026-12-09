@@ -1,15 +1,15 @@
-// Module ID: 14153
-// Function ID: 14154
+// Module ID: 14624
+// Function ID: 14625
 // Name: VoicePanelVideoGuardErrorAlert
-// Dependencies: [19, 21, 6110, 6110, 1112, 5692, 14150, 2]
+// Dependencies: [19, 21, 5634, 5634, 1113, 5708, 14621, 2]
 // Exports: default
 
-// Module 14153 (VoicePanelVideoGuardErrorAlert)
+// Module 14624 (VoicePanelVideoGuardErrorAlert)
 import Fragment from "Fragment" /* 21 */;
-import intl4 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import AlertModal2 from "AlertModal" /* 6110 */;
-import VideoGuardExperiment from "VideoGuardExperiment" /* 14150 */;
+import intl4 from "intl" /* 1113 */;
+import AlertModal2 from "AlertModal" /* 5634 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import VideoGuardExperiment from "VideoGuardExperiment" /* 14621 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

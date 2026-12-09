@@ -1,14 +1,14 @@
-// Module ID: 11165
-// Function ID: 11166
+// Module ID: 11410
+// Function ID: 11411
 // Name: CameraIcon
-// Dependencies: [19, 21, 575, 5787, 11166, 2]
+// Dependencies: [19, 21, 575, 5903, 11411, 2]
 // Exports: CameraIcon
 
-// Module 11165 (CameraIcon)
+// Module 11410 (CameraIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5787 */;
-import AssetRegistry from "AssetRegistry" /* 11166 */;
+import BaseIconImage2 from "BaseIconImage" /* 5903 */;
+import AssetRegistry from "AssetRegistry" /* 11411 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

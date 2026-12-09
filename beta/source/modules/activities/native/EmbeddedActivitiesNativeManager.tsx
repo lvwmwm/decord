@@ -1,28 +1,28 @@
-// Module ID: 16043
-// Function ID: 16044
+// Module ID: 16383
+// Function ID: 16384
 // Name: EmbeddedActivitiesNativeManager
-// Dependencies: [17, 4950, 5909, 4949, 1071, 1380, 16044, 16045, 1107, 6099, 5022, 1257, 572, 15936, 15937, 10106, 5286, 6105, 1112, 5783, 1256, 10264, 2]
+// Dependencies: [17, 5035, 5396, 5034, 1071, 1381, 16384, 16385, 1108, 5601, 5107, 1258, 572, 16275, 16276, 9895, 5773, 5616, 1113, 5899, 1257, 14231, 2]
 
-// Module 16043 (EmbeddedActivitiesNativeManager)
+// Module 16383 (EmbeddedActivitiesNativeManager)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
-import intl2 from "intl" /* 1112 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import ChatInputUtils from "ChatInputUtils" /* 5286 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5783 */;
-import ThermalUtilsDefault from "ThermalUtils" /* 6099 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6105 */;
-import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 10106 */;
-import activityWebViewController from "activityWebViewController" /* 10264 */;
-import react_nativeDefault from "react-native" /* 16044 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5909 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
+import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
+import intl2 from "intl" /* 1113 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import ThermalUtilsDefault from "ThermalUtils" /* 5601 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5616 */;
+import ChatInputUtils from "ChatInputUtils" /* 5773 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5899 */;
+import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 9895 */;
+import activityWebViewController from "activityWebViewController" /* 14231 */;
+import react_nativeDefault from "react-native" /* 16384 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
 import Constants from "Constants" /* 1071 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import EmbeddedActivitiesManager from "EmbeddedActivitiesManager" /* 16045 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import EmbeddedActivitiesManager from "EmbeddedActivitiesManager" /* 16385 */;
 import size from "module_2" /* 2 */;
 
 let basicChannel, currentEmbeddedActivity, rawThermalState;
@@ -51,7 +51,7 @@ class EmbeddedActivitiesNativeManager extends EmbeddedActivitiesManager {
     const self = this;
     super._initialize();
     const tmp2 = dependencyMap;
-    const ComponentDispatch = self(1107).ComponentDispatch;
+    const ComponentDispatch = self(1108).ComponentDispatch;
     const subscription = ComponentDispatch.subscribe(constants.OPEN_EMBEDDED_ACTIVITY, this.handleOpenEmbeddedActivity);
     const lifecycleSubscription = this.lifecycleSubscription;
     if (lifecycleSubscription != null) {

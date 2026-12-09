@@ -1,14 +1,14 @@
-// Module ID: 10508
-// Function ID: 10509
+// Module ID: 10668
+// Function ID: 10669
 // Name: AppCrash
-// Dependencies: [19, 21, 8625, 10509, 10510, 10511, 5108, 5788, 2]
+// Dependencies: [19, 21, 9168, 10669, 10670, 10671, 5193, 5904, 2]
 // Exports: AppCrash, getAppCrashSource, useAppCrashSource
 
-// Module 10508 (AppCrash)
+// Module 10668 (AppCrash)
 import Fragment from "Fragment" /* 21 */;
-import shared from "shared" /* 5108 */;
-import FastImageDefault from "FastImage" /* 5788 */;
-import _mod8625 from "module_8625" /* 8625 */;
+import shared from "shared" /* 5193 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import _mod9168 from "module_9168" /* 9168 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -27,21 +27,21 @@ const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("design/components/Illustration/native/redesign/generated/AppCrash.tsx");
 
 export function getAppCrashSource(theme) {
-  const obj = _mod8625;
+  const obj = _mod9168;
   const obj2 = { dark, darker, light };
   return obj.getIllustrationSource(theme, obj2);
 }
 export function useAppCrashSource() {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod8625;
+  const obj2 = _mod9168;
   const obj3 = { dark, darker, light };
   return obj2.getIllustrationSource(theme, obj3);
 }
 export function AppCrash(arg0) {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod8625;
+  const obj2 = _mod9168;
   const obj3 = { dark, darker, light };
   const illustrationSource = obj2.getIllustrationSource(theme, obj3);
   FastImageDefault;

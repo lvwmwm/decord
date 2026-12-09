@@ -1,0 +1,11 @@
+// Module ID: 9939
+// Function ID: 9940
+// Dependencies: [2]
+
+// Module 9939
+import size from "module_2" /* 2 */;
+
+const result = size.fileFinishedImporting("../discord_assets/assets/images/native/guild_identity/guild_identity_education_dark-2x.png.js");
+
+export default "https://cdn.discordapp.com/assets/content/d9b590546fc52040a732533c9daf2e7a811f7bc2e960b63c58516ea3f7705b9e.png";
+export const metadata = { fileBytes: 54883 };

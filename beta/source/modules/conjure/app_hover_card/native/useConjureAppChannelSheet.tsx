@@ -1,75 +1,77 @@
-// Module ID: 11618
-// Function ID: 11619
+// Module ID: 13791
+// Function ID: 13792
 // Name: useConjureAppChannelSheet
-// Dependencies: [19, 6992, 21, 7661, 504, 11619, 11623, 2]
+// Dependencies: [19, 21, 7680, 13792, 13796, 13798, 13799, 2]
 // Exports: default
 
-// Module 11618 (useConjureAppChannelSheet)
+// Module 13791 (useConjureAppChannelSheet)
 import Fragment from "Fragment" /* 21 */;
-import ConjureAppChannelSheetHeaderDefault from "ConjureAppChannelSheetHeader" /* 11623 */;
+import ConjureAppChannelSheetHeaderDefault from "ConjureAppChannelSheetHeader" /* 13799 */;
 import react from "react" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6992 */;
 import size from "module_2" /* 2 */;
+
+const require = globalThis.__r;
+let _require;
 
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/conjure/app_hover_card/native/useConjureAppChannelSheet.tsx");
 
-export default function useConjureAppChannelSheet(guild_id, arg1) {
-  let creator;
+export default function useConjureAppChannelSheet(guild_id, arg1, onClose) {
+  let appChannelApplication;
+  _require = onClose;
   guild_id = guild_id.guild_id;
   if (guild_id == null) {
     guild_id = null;
   }
-  let tmp2 = guild_id;
-  const tmp4 = guild_id(creator[3]);
-  let tmp5 = null;
-  const useAppChannelApplication = tmp4.useAppChannelApplication;
+  let tmp2 = appChannelApplication;
+  let tmp4 = null;
+  const useAppChannelApplication = require("useAppChannelApplication").useAppChannelApplication;
+  const tmp3 = require("useAppChannelApplication");
   if (arg1) {
-    tmp5 = guild_id;
+    tmp4 = guild_id;
   }
-  let appChannelApplication = useAppChannelApplication(tmp5);
-  let tmp7 = null;
+  appChannelApplication = useAppChannelApplication(tmp4);
+  let tmp6 = null;
   if (arg1) {
     let conjureProjectId;
     if (appChannelApplication != null) {
       conjureProjectId = appChannelApplication.conjureProjectId;
     }
-    tmp7 = null;
+    tmp6 = null;
     if (null != conjureProjectId) {
-      tmp7 = appChannelApplication;
+      tmp6 = appChannelApplication;
     }
   }
-  appChannelApplication = tmp7;
-  const items = [ConjureProjectStore];
-  const items1 = [guild_id];
-  const tmp2Result = tmp2(creator[4]);
-  const stateFromStores = tmp2Result.useStateFromStores(items, () => {
-    let guildProjectsFetchState = null;
-    if (null != guild_id) {
-      guildProjectsFetchState = ConjureProjectStore.getGuildProjectsFetchState(tmp);
-    }
-    return "success" === guildProjectsFetchState || "error" === guildProjectsFetchState;
-  }, items1);
-  let tmp11 = null != tmp7;
-  const tmp10 = appChannelApplication(creator[5]);
+  appChannelApplication = tmp6;
+  const tmp9 = guild_id(tmp2[3])(tmp6, guild_id, null != tmp6);
+  const creator = tmp9.creator;
+  const remixProject = tmp9.remixProject;
+  const editProject = tmp9.editProject;
+  const tmp10 = guild_id(tmp2[4])(remixProject, editProject, undefined);
+  const ownerProject = tmp10.ownerProject;
+  let tmp11 = null != tmp6;
+  const copyProject = tmp10.copyProject;
+  const tmp8 = guild_id;
   if (tmp11) {
-    tmp11 = stateFromStores;
+    tmp11 = null != ownerProject;
   }
-  const tmp10Result = tmp10(tmp7, guild_id, tmp11);
-  creator = tmp10Result.creator;
-  const remixProject = tmp10Result.remixProject;
-  const items2 = [tmp7, creator, guild_id, remixProject];
-  return remixProject.useMemo(() => {
-    let tmp8;
+  const hasEditButton = tmp11;
+  const hasCopyButton = tmp12;
+  let tmp13 = tmp8(tmp2[5])(tmp6);
+  const coverURL = tmp13.coverURL;
+  const onCoverError = tmp13.onCoverError;
+  const items = [tmp6, coverURL, onCoverError, creator, guild_id, remixProject, editProject, onClose, tmp12, tmp11];
+  return creator.useMemo(() => {
+    let tmp13;
     let tmp2 = null;
     if (null != appChannelApplication) {
-      tmp2 = jsx(ConjureAppChannelSheetHeaderDefault, { application: appChannelApplication, creator, guildId: guild_id });
+      tmp2 = jsx(ConjureAppChannelSheetHeaderDefault, { application: appChannelApplication, coverURL, onCoverError, creator, remixProject, editProject, guildId: guild_id, onClose });
     }
-    const obj2 = { header: tmp2, remixProject: tmp8 };
-    tmp8 = null;
+    const obj2 = { header: tmp2, remixProject: tmp13, hasCopyButton, hasEditButton, hasCover: null != coverURL };
+    tmp13 = null;
     if (null != appChannelApplication) {
-      tmp8 = remixProject;
+      tmp13 = remixProject;
     }
     return obj2;
-  }, items2);
+  }, items);
 };

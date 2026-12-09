@@ -1,17 +1,17 @@
-// Module ID: 10173
-// Function ID: 10174
+// Module ID: 12292
+// Function ID: 12293
 // Name: authorizeCallback
-// Dependencies: [10172, 6188, 7800, 2121, 1381, 10174, 5812, 1091, 5780, 2]
+// Dependencies: [12291, 5755, 7846, 2124, 1382, 12293, 5928, 1091, 5896, 2]
 // Exports: default
 
-// Module 10173 (authorizeCallback)
+// Module 12292 (authorizeCallback)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import URLUtilsDefault from "URLUtils" /* 1381 */;
-import asyncRequire from "asyncRequire" /* 2121 */;
-import LinkingDefault from "Linking" /* 5780 */;
-import BrowserManager from "BrowserManager" /* 5812 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
-import Constants from "Constants" /* 10172 */;
+import URLUtilsDefault from "URLUtils" /* 1382 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
+import LinkingDefault from "Linking" /* 5896 */;
+import BrowserManager from "BrowserManager" /* 5928 */;
+import Constants from "Constants" /* 12291 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -43,13 +43,13 @@ export default function authorizeCallback(arg0) {
           if (null != pathname.match(re5)) {
             const obj3 = { application: tmp, guild: tmp2 };
             const tmp8Result4 = ModalActionCreatorsDefault;
-            tmp8Result4.pushLazy(asyncRequire(10174, dependencyMap.paths), obj3, _false);
+            tmp8Result4.pushLazy(asyncRequire(12293, dependencyMap.paths), obj3, _false);
           } else if (null != pathname.match(re6)) {
             if (!canceled) {
               const pushLazy = ModalActionCreatorsDefault.pushLazy;
               let str1;
               ModalActionCreatorsDefault;
-              const tmp19 = asyncRequire(7800, dependencyMap.paths);
+              const tmp19 = asyncRequire(7846, dependencyMap.paths);
               if (searchParams != null) {
                 const str2 = searchParams.get("error_description");
                 if (str2 != null) {
@@ -78,15 +78,15 @@ export default function authorizeCallback(arg0) {
       const browserManagerSelectedBrowser = obj5.getBrowserManagerSelectedBrowser();
       wasDeepLink = browserManagerSelectedBrowser === ConstantsIOS.WebBrowserType.IN_APP;
     }
-    let SAFARI;
+    let EXTERNAL;
     const openURL = LinkingDefault.openURL;
     LinkingDefault;
     if (wasDeepLink) {
-      SAFARI = ConstantsIOS.WebBrowserType.SAFARI;
+      EXTERNAL = ConstantsIOS.WebBrowserType.EXTERNAL;
     }
-    openURL(_location, SAFARI);
+    openURL(_location, EXTERNAL);
   } else if (!canceled) {
     const obj = ModalActionCreatorsDefault;
-    obj.pushLazy(asyncRequire(7800, dependencyMap.paths), undefined, React3);
+    obj.pushLazy(asyncRequire(7846, dependencyMap.paths), undefined, React3);
   }
 };

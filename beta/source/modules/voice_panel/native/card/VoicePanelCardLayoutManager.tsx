@@ -1,20 +1,20 @@
-// Module ID: 11852
-// Function ID: 11853
+// Module ID: 11587
+// Function ID: 11588
 // Name: VoicePanelCardLayoutManager
-// Dependencies: [32, 19, 17, 6991, 11850, 11853, 5751, 1655, 11854, 558, 10216, 11855, 11856, 1264, 2]
+// Dependencies: [32, 19, 17, 5380, 11585, 11588, 5394, 1658, 11589, 558, 11590, 11591, 11592, 1265, 2]
 // Exports: useCardLayoutCoordsSubscription, useManagerSubscription, useTargetDimensionsSubscription
 
-// Module 11852 (VoicePanelCardLayoutManager)
+// Module 11587 (VoicePanelCardLayoutManager)
 import react_native from "react-native" /* 17 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
-import react_native2 from "react-native" /* 1264 */;
-import CallConstants from "CallConstants" /* 5751 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11854 */;
+import react_native2 from "react-native" /* 1265 */;
+import CallConstants from "CallConstants" /* 5394 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11589 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6991 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11850 */;
-import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11853 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5380 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11585 */;
+import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11588 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -861,8 +861,8 @@ export default VoicePanelCardLayoutManager;
 export function useCardLayoutCoordsSubscription(id, layoutManager) {
   let sharedValue;
   _require = id;
-  const useSharedValue = require("module_1655").useSharedValue;
-  require("module_1655");
+  const useSharedValue = require("module_1658").useSharedValue;
+  require("module_1658");
   let cardCoords = layoutManager.getCardCoords(id);
   if (cardCoords == null) {
     cardCoords = closure_15;
@@ -889,9 +889,9 @@ export function useCardLayoutCoordsSubscription(id, layoutManager) {
 export function useTargetDimensionsSubscription(participantId, layoutManager) {
   let sharedValue;
   _require = participantId;
-  const useSharedValue = require("module_1655").useSharedValue;
+  const useSharedValue = require("module_1658").useSharedValue;
   const obj = {};
-  require("module_1655");
+  require("module_1658");
   const merged = Object.assign(layoutManager.getTargetDimensions(participantId));
   sharedValue = useSharedValue(obj);
   const items = [participantId, layoutManager, sharedValue];

@@ -1,42 +1,44 @@
-// Module ID: 12155
-// Function ID: 12156
+// Module ID: 12049
+// Function ID: 12050
 // Name: useMemberListAction
-// Dependencies: [32, 19, 17, 4950, 5033, 5043, 1388, 10790, 1071, 21, 5101, 563, 12156, 12157, 8585, 12160, 12164, 7463, 12166, 12175, 12176, 1112, 10608, 10609, 5133, 4934, 12178, 12183, 10514, 12184, 2020, 10488, 6173, 8148, 12188, 12190, 2671, 2]
+// Dependencies: [32, 19, 17, 5035, 5118, 5128, 1389, 10543, 1071, 11488, 21, 5186, 563, 12050, 12051, 9129, 12053, 12058, 7363, 12059, 12068, 12069, 1113, 10802, 10801, 5218, 5019, 12071, 12078, 10674, 12079, 2023, 10652, 5707, 8185, 12083, 12085, 2678, 2]
 // Exports: default
 
-// Module 12155 (useMemberListAction)
+// Module 12049 (useMemberListAction)
 import react_native from "react-native" /* 17 */;
-import UsersFastListConstants from "UsersFastListConstants" /* 10790 */;
-import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12156 */;
-import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12166 */;
+import UsersFastListConstants from "UsersFastListConstants" /* 10543 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11488 */;
+import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12050 */;
+import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12059 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import PermissionStore from "PermissionStore" /* 5033 */;
-import RelationshipStore from "RelationshipStore" /* 5043 */;
-import UserStore from "UserStore" /* 1388 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let importDefault;
 
 let closure_12;
-let closure_14;
 let closure_15;
+let closure_16;
 let map1;
 let unpackModuleId;
 let react = react_mod;
 const View = react_native.View;
 const USERS_LIST_PADDING_BETWEEN_SECTIONS = UsersFastListConstants.USERS_LIST_PADDING_BETWEEN_SECTIONS;
 ({ Permissions: unpackModuleId, AnalyticsSections: closure_12, InstantInviteSources: map1 } = Constants);
-({ jsx: closure_14, jsxs: closure_15 } = Fragment);
-let closure_16 = { listActionRenderer: "t", listActionHeight: "formatToPlainString" };
-let closure_17 = [];
+let closure_14 = GameOrganizationInviteConstants.GameOrganizationInviteSources;
+({ jsx: closure_15, jsxs: closure_16 } = Fragment);
+let closure_17 = { listActionRenderer: "find", listActionHeight: "AnalyticEvents" };
+let closure_18 = [];
 let obj = { wrapper: { paddingTop: USERS_LIST_PADDING_BETWEEN_SECTIONS } };
-let closure_18 = createStyles.createStyles(obj);
+let closure_19 = createStyles.createStyles(obj);
 let result = size.fileFinishedImporting("modules/main_tabs_v2/native/shared_components/user_list/useMemberListAction.tsx");
 
 export default function useMemberListAction(channel) {
@@ -59,16 +61,16 @@ export default function useMemberListAction(channel) {
   let flag2;
   let flag3;
   let id;
-  let closure_14;
+  closure_14 = undefined;
   let first;
-  closure_16 = undefined;
+  let closure_16;
   let onLayout;
   let callback1;
-  let tmp = callback1();
+  let tmp = closure_19();
   importDefault = tmp;
   let tmp2 = channel;
   const tmp3 = stateFromStores;
-  let obj = channel(stateFromStores[11]);
+  let obj = channel(stateFromStores[12]);
   let items = [c9];
   const tmp4 = c9;
   stateFromStores = obj.useStateFromStores(items, () => {
@@ -99,7 +101,7 @@ export default function useMemberListAction(channel) {
   let obj3 = closure_8;
   items1[1] = closure_8;
   const tmp9 = importDefault;
-  const tmp2Result = tmp2(tmp3[11]);
+  const tmp2Result = tmp2(tmp3[12]);
   const stateFromStores1 = tmp2Result.useStateFromStores(items1, () => {
     let tmp5Result = null != recipientId;
     if (tmp5Result) {
@@ -119,7 +121,7 @@ export default function useMemberListAction(channel) {
   let tmp10 = flag2;
   let canResult = invitableGameOrganizationsFullSubLabel.can(flag2.MANAGE_ROLES, channel);
   if (canResult) {
-    const tmp2Result4 = tmp2(tmp3[14]);
+    const tmp2Result4 = tmp2(tmp3[15]);
     canResult = tmp2Result4.isPrivateGuildChannel(channel);
   }
   react = canResult;
@@ -143,14 +145,14 @@ export default function useMemberListAction(channel) {
     tmp15 = arr3.length > 0;
   }
   closure_6 = tmp15;
-  const useInvitableGameOrganizationsFetch = tmp2(tmp3[15]).useInvitableGameOrganizationsFetch;
-  tmp2(tmp3[15]);
+  const useInvitableGameOrganizationsFetch = tmp2(tmp3[16]).useInvitableGameOrganizationsFetch;
+  tmp2(tmp3[16]);
   if (!tmp15) {
-    arr3 = onLayout;
+    arr3 = callback1;
   }
   const data = useInvitableGameOrganizationsFetch(arr3).data;
-  const tmp2Result6 = tmp2(tmp3[16]);
-  invitableGameOrganizationsFullSubLabel = tmp2Result6.getInvitableGameOrganizationsFullSubLabel(tmp9(tmp3[16])(data));
+  const tmp2Result6 = tmp2(tmp3[17]);
+  invitableGameOrganizationsFullSubLabel = tmp2Result6.getInvitableGameOrganizationsFullSubLabel(tmp9(tmp3[17])(data));
   closure_8 = tmp18;
   let num2 = 0;
   if (tmp12) {
@@ -181,7 +183,7 @@ export default function useMemberListAction(channel) {
   if (channel != null) {
     id = channel.id;
   }
-  const tmp22 = tmp9(tmp3[17])();
+  const tmp22 = tmp9(tmp3[18])();
   closure_14 = tmp22;
   const tmp23 = recipientId(react.useState(undefined), 2);
   first = tmp23[0];
@@ -233,69 +235,69 @@ export default function useMemberListAction(channel) {
         let tmp12;
         let tmp = flag2;
         if (tmp) {
-          let obj2 = { iconSource: height(stateFromStores[19]), IconComponent: channel(stateFromStores[20]).ChatPlusIcon, label: intl4.string(channel(stateFromStores[21]).t["3hF1W4"]), sublabel: formatToPlainStringResult, handlePress: callback1 };
-          intl4 = channel(stateFromStores[21]).intl;
+          let obj2 = { iconSource: height(stateFromStores[20]), IconComponent: channel(stateFromStores[21]).ChatPlusIcon, label: intl4.string(channel(stateFromStores[22]).t["3hF1W4"]), sublabel: formatToPlainStringResult, handlePress: callback1 };
+          intl4 = channel(stateFromStores[22]).intl;
           formatToPlainStringResult = undefined;
           if (null != stateFromStores) {
-            const intl5 = channel(stateFromStores[21]).intl;
+            const intl5 = channel(stateFromStores[22]).intl;
             let obj3 = { recipient: tmp35 };
-            formatToPlainStringResult = intl5.formatToPlainString(channel(stateFromStores[21]).t["Sh/xNN"], obj3);
+            formatToPlainStringResult = intl5.formatToPlainString(channel(stateFromStores[22]).t["Sh/xNN"], obj3);
           }
           tmp12 = obj2;
         } else {
           let obj = { iconSource: null, IconComponent: null, label: null, handlePress: null };
           if (flag3) {
-            obj.iconSource = height(stateFromStores[22]);
-            obj.IconComponent = channel(stateFromStores[23]).GroupPlusIcon;
-            const intl3 = channel(stateFromStores[21]).intl;
-            obj.label = intl3.string(channel(stateFromStores[21]).t["LR+Ptf"]);
+            obj.iconSource = height(stateFromStores[23]);
+            obj.IconComponent = channel(stateFromStores[24]).GroupPlusIcon;
+            const intl3 = channel(stateFromStores[22]).intl;
+            obj.label = intl3.string(channel(stateFromStores[22]).t["LR+Ptf"]);
             obj.handlePress = function handlePress() {
               const tmp = id;
               if (null != closure_6.getChannel(id)) {
-                const obj4 = channel(stateFromStores[18]);
+                const obj4 = channel(stateFromStores[19]);
                 const groupDMAddMembersAction = obj4.getGroupDMAddMembersAction(tmp, flag3.MEMBER_LIST);
                 const tmp10 = flag3;
                 if ("open" === groupDMAddMembersAction) {
-                  const tmp8Result = channel(stateFromStores[24]);
-                  if (tmp8Result.UNSAFE_isDismissibleContentDismissed(channel(stateFromStores[25]).DismissibleContent.GDM_INVITE_REMINDER)) {
+                  const tmp8Result = channel(stateFromStores[25]);
+                  if (tmp8Result.UNSAFE_isDismissibleContentDismissed(channel(stateFromStores[26]).DismissibleContent.GDM_INVITE_REMINDER)) {
                     onClick();
                   } else {
                     const obj = { onClick };
-                    height(stateFromStores[26])(obj);
+                    height(stateFromStores[27])(obj);
                   }
                 } else {
-                  const tmp8Result2 = channel(stateFromStores[18]);
+                  const tmp8Result2 = channel(stateFromStores[19]);
                   const result = tmp8Result2.showGroupDMAddMembersRoadblock(groupDMAddMembersAction, tmp10.MEMBER_LIST);
                 }
               }
             };
             tmp12 = obj;
           } else if (c4) {
-            obj.iconSource = height(stateFromStores[27]);
-            obj.IconComponent = channel(stateFromStores[28]).SettingsIcon;
-            const intl2 = channel(stateFromStores[21]).intl;
-            obj.label = intl2.string(channel(stateFromStores[21]).t.z9Mqln);
+            obj.iconSource = height(stateFromStores[28]);
+            obj.IconComponent = channel(stateFromStores[29]).SettingsIcon;
+            const intl2 = channel(stateFromStores[22]).intl;
+            obj.label = intl2.string(channel(stateFromStores[22]).t.z9Mqln);
             obj.handlePress = function handlePress() {
               channel = closure_6.getChannel(id);
               if (null != channel) {
-                const obj = channel(stateFromStores[29]);
+                const obj = channel(stateFromStores[30]);
                 const result = obj.openChannelMembersActionSheet(channel.id, channel.guild_id);
               }
             };
             tmp12 = obj;
           } else {
-            obj.iconSource = height(stateFromStores[22]);
-            obj.IconComponent = channel(stateFromStores[23]).GroupPlusIcon;
-            const intl = channel(stateFromStores[21]).intl;
+            obj.iconSource = height(stateFromStores[23]);
+            obj.IconComponent = channel(stateFromStores[24]).GroupPlusIcon;
+            const intl = channel(stateFromStores[22]).intl;
             let tmp10 = channel;
-            obj.label = intl.string(channel(stateFromStores[21]).t["Ab/6S0"]);
+            obj.label = intl.string(channel(stateFromStores[22]).t["Ab/6S0"]);
             obj.handlePress = function handlePress() {
               channel = closure_6.getChannel(closure_1_13);
               if (null != channel) {
-                const obj = channel(stateFromStores[30]);
+                const obj = channel(stateFromStores[31]);
                 const result = obj.dismissGlobalKeyboard();
                 const obj3 = { source: id.CHAT_SIDEBAR };
-                const obj2 = channel(stateFromStores[31]);
+                const obj2 = channel(stateFromStores[32]);
                 const result1 = obj2.showInstantInviteActionSheet(channel, obj3);
               }
             };
@@ -306,14 +308,14 @@ export default function useMemberListAction(channel) {
         ({ label, iconSource, IconComponent, handlePress, sublabel } = tmp12);
         let tmp42Result = null;
         obj5 = { spacing: combined, children: items };
-        Stack = channel(stateFromStores[32]).Stack;
+        Stack = channel(stateFromStores[33]).Stack;
         const tmp43 = c5;
         const tmp44 = height;
-        tmp46 = first;
+        tmp46 = closure_16;
         const tmp49 = combined;
         if (c5) {
-          const obj6 = { icon: closure_14(channel(stateFromStores[33]).RowButton.Icon, obj7), onPress: handlePress, label, subLabel: sublabel, arrow: true };
-          const RowButton = channel(stateFromStores[33]).RowButton;
+          const obj6 = { icon: first(channel(stateFromStores[34]).RowButton.Icon, obj7), onPress: handlePress, label, subLabel: sublabel, arrow: true };
+          const RowButton = channel(stateFromStores[34]).RowButton;
           obj7 = { source: iconSource, IconComponent };
           tmp42Result = tmp42(RowButton, obj6);
         }
@@ -323,25 +325,25 @@ export default function useMemberListAction(channel) {
           tmp42Result2 = null;
           if (null != recipientId) {
             const obj8 = {
-              icon: closure_14(Icon, obj9),
+              icon: first(Icon, obj9),
               onPress() {
-                        return height(stateFromStores[35])(recipientId);
+                        return height(stateFromStores[36])(recipientId, constants.DM_MEMBER_LIST);
                       },
-              label: intl6.string(height(stateFromStores[36])["wkSug+"]),
+              label: intl6.string(height(stateFromStores[37])["wkSug+"]),
               subLabel: invitableGameOrganizationsFullSubLabel,
               disabled: null != invitableGameOrganizationsFullSubLabel,
               arrow: true
             };
-            const RowButton2 = channel(stateFromStores[33]).RowButton;
-            obj9 = { IconComponent: channel(stateFromStores[34]).ExperimentalBannerPlusIcon };
-            Icon = channel(stateFromStores[33]).RowButton.Icon;
-            intl6 = channel(stateFromStores[21]).intl;
+            const RowButton2 = channel(stateFromStores[34]).RowButton;
+            obj9 = { IconComponent: channel(stateFromStores[35]).ExperimentalBannerPlusIcon };
+            Icon = channel(stateFromStores[34]).RowButton.Icon;
+            intl6 = channel(stateFromStores[22]).intl;
             tmp42Result2 = tmp42(RowButton2, obj8);
           }
         }
         items[1] = tmp42Result2;
         let closure_0 = tmp42(tmp43, obj4);
-        height = c9 * closure_14 + (c9 - 1) * tmp49 + tmp44.wrapper.paddingTop;
+        height = c9 * constants + (c9 - 1) * tmp49 + tmp44.wrapper.paddingTop;
         let layoutKey;
         if (first != null) {
           layoutKey = tmp72.layoutKey;
@@ -359,6 +361,6 @@ export default function useMemberListAction(channel) {
         };
       }
     }
-    return closure_16;
+    return onLayout;
   }, items4);
 };

@@ -1,10 +1,10 @@
-// Module ID: 6413
-// Function ID: 6414
+// Module ID: 8326
+// Function ID: 8327
 // Name: LayerActionCreators
 // Dependencies: [572, 2]
 // Exports: popAllLayers, popLayer, pushLayer
 
-// Module 6413 (LayerActionCreators)
+// Module 8326 (LayerActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

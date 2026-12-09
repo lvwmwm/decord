@@ -1,11 +1,11 @@
-// Module ID: 16145
-// Function ID: 16146
+// Module ID: 16542
+// Function ID: 16543
 // Name: useTryItOutUpsellScrollTracking
-// Dependencies: [19, 1655, 2]
+// Dependencies: [19, 1658, 2]
 // Exports: default
 
-// Module 16145 (useTryItOutUpsellScrollTracking)
-import _mod1655 from "module_1655" /* 1655 */;
+// Module 16542 (useTryItOutUpsellScrollTracking)
+import _mod1658 from "module_1658" /* 1658 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -14,7 +14,7 @@ let result = size.fileFinishedImporting("modules/user_profile/native/useTryItOut
 export default function useTryItOutUpsellScrollTracking(arg0, arg1) {
   let closure_0 = arg0;
   let closure_1 = arg1;
-  let obj = _mod1655;
+  let obj = _mod1658;
   const sharedValue = obj.useSharedValue(true);
   let closure_3 = react.useRef({ contentHeight: 0, viewportHeight: 0, tryItOutSectionHeight: 0 });
   const items = [arg0, sharedValue, arg1];

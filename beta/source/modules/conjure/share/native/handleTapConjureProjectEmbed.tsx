@@ -1,151 +1,58 @@
-// Module ID: 12438
-// Function ID: 12439
+// Module ID: 12277
+// Function ID: 12278
 // Name: handleTapConjureProjectEmbed
-// Dependencies: [5, 6992, 12062, 12065, 10163, 12439, 5782, 1112, 4284, 11523, 12440, 12449, 2121, 2]
+// Dependencies: [5, 5370, 11809, 11815, 9654, 12278, 12281, 2124, 2]
 // Exports: default
 
-// Module 12438 (handleTapConjureProjectEmbed)
-import ConjureProjectStore2 from "ConjureProjectStore" /* 6992 */;
-import conjureSharedProjectCoverTargetDefault from "conjureSharedProjectCoverTarget" /* 12065 */;
-import launchConjureSharedProjectDefault from "launchConjureSharedProject" /* 12439 */;
+// Module 12277 (handleTapConjureProjectEmbed)
+import ConjureProjectStore2 from "ConjureProjectStore" /* 5370 */;
+import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9654 */;
+import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 11815 */;
+import openConjureMakeYourOwnDefault from "openConjureMakeYourOwn" /* 12278 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12062 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 11809 */;
 import size from "module_2" /* 2 */;
 
-const require = globalThis.__r;
-let closure_4, project, status;
+let c6, c7, project, status;
 
-let tmp;
-const openFrameDefault = tmp(10163);
-function runConjureSharedProjectCoverAction(applicationId, arg1, channelId) {
-  function launchOrReport() {
-    return obj(...arguments);
-  }
-  const tmp3 = conjureSharedProjectCoverTargetDefault(applicationId, arg1, channelId);
-  if (null == tmp3) {
-    return false;
-  } else if ("open" === tmp3.type) {
-    obj = { applicationId, channel: tmp3.appChannel };
-    openFrameDefault(obj);
-    return true;
-  } else {
-    channelId = channelId.channelId;
-    let flag = null != channelId;
-    if (flag) {
-      launchOrReport(applicationId, tmp4, channelId);
-      flag = true;
-    }
-    return flag;
-  }
-}
-let obj = function _launchOrReport() {
-  obj = _asyncToGenerator(async (applicationId, guildId, channelId) => {
-    let c4 = 0;
-    let c6 = 0;
-    let c5 = 0;
-    return (async (arg0, value, arg2) => {
-      if (c6 === 2) {
-        c6 = 3;
-        throw new TypeError("Generator functions may not be called on executing generators");
-      } else if (tmp3 === 3) {
-        if (arg0 === 1) {
-          throw value;
-        } else if (arg0 === 2) {
-          return { value, done: true };
-        } else {
-          return { value: "JSON", done: null };
-        }
-      } else {
-        try {
-          c6 = 2;
-          if (0 === c4) {
-            if (arg0 === 1) {
-              c6 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c6 = 3;
-              return { value, done: true };
-            } else {
-              closure_3 = tmp;
-              c5 = 1;
-              c4 = 2;
-              c6 = 1;
-              const obj4 = { applicationId, guildId, channelId };
-              const obj5 = { value: launchConjureSharedProjectDefault(obj4), done: false };
-              return obj5;
-            }
-          } else {
-            if (1 === tmp4) {
-              c5 = 0;
-              const presentFailedToast = closure_131_0(closure_131_2[6]).presentFailedToast;
-              closure_131_0(closure_131_2[6]);
-              const intl = closure_131_0(closure_131_2[7]).intl;
-              presentFailedToast(intl.string(closure_131_1(closure_131_2[8]).hh2nuX));
-            } else if (arg0 === 1) {
-              c6 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c5 = 0;
-              c6 = 3;
-              return { value, done: true };
-            } else {
-              c5 = 0;
-            }
-            c6 = 3;
-            return { value: "JSON", done: null };
-          }
-        } catch (tmp18) {
-          if (0 === c5) {
-            c6 = 3;
-            throw tmp18;
-          } else {
-            c4 = 1;
-          }
-        }
-      }
-    })();
-  });
-  return obj(...arguments);
-};
-obj = function _handleTapConjureProjectEmbed() {
-  let paths;
-  obj = _asyncToGenerator(async (arg0, arg1, arg2, arg3) => {
+let obj = function _handleTapConjureProjectEmbed() {
+  obj = _asyncToGenerator(async (arg0, value, arg2, arg3, arg4) => {
+    let closure_3;
     let closure_0 = arg0;
-    let guildId = arg1;
+    let closure_1 = value;
     let closure_2 = arg2;
-    let closure_3 = arg3;
-    let c5 = 0;
-    let c6 = 0;
-    return (async (arg0, value, arg2, arg3) => {
-      if (c6 === 2) {
-        c6 = 3;
-        throw new TypeError("Generator functions may not be called on executing generators");
-      } else if (tmp3 === 3) {
-        if (arg0 === 1) {
-          throw value;
-        } else if (arg0 === 2) {
-          return { value, done: true };
-        } else {
-          return { value: "JSON", done: null };
-        }
+    let closure_4 = arg4;
+    if (c7 === 2) {
+      c7 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp2 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj4 = { value, done: true };
+        return obj4;
       } else {
-        try {
-          c6 = 2;
-          if (0 === c5) {
-            if (arg0 === 1) {
-              c6 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c6 = 3;
-              return { value, done: true };
-            } else {
-              closure_4 = tmp;
-              closure_0 = guildId;
-              guildId = closure_2;
-              project = undefined;
-              status = status.getStatus(closure_0, guildId);
+        return { value: "JSON", done: null };
+      }
+    } else {
+      try {
+        c7 = 2;
+        if (0 === c6) {
+          if (arg0 === 1) {
+            c7 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c7 = 3;
+            const obj5 = { value, done: true };
+            return obj5;
+          } else {
+            let closure_5 = tmp3;
+            closure_0 = closure_1;
+            closure_1 = closure_2;
+            project = undefined;
+            if ("description" !== closure_4) {
+              status = status.getStatus(tmp28, tmp29);
               let type;
-              const tmp32 = guildId;
               if (status != null) {
                 type = status.type;
               }
@@ -153,64 +60,46 @@ obj = function _handleTapConjureProjectEmbed() {
               if ("ready" === type) {
                 project = project.getProject(status.projectId);
               }
-              if (null == project) {
-                let result = null != project;
-                if (result) {
-                  let type1;
-                  if (status != null) {
-                    type1 = status.type;
-                  }
-                  const ticketValid = "ready" === type1 && status.ticketValid || canRemixProject(project);
-                  result = ticketValid;
-                }
-                if (result) {
-                  const obj2 = require("ConjureMobileExperiment");
-                  result = obj2.isConjureMobileEnabled("handleTapConjureProjectEmbed");
-                }
-                if (null != project) {
-                  if (result) {
-                    if ("remix" === closure_3) {
-                      c5 = 1;
-                      c6 = 1;
-                      const obj5 = { value: require("asyncRequire")(paths[11], paths.paths), done: false };
-                      return obj5;
+              if (null != project) {
+                const obj3 = ConjureMobileExperiment;
+                const tmp18 = require;
+                if (obj3.isConjureMobileEnabled("handleTapConjureProjectEmbed")) {
+                  if ("make_your_own" !== tmp32) {
+                    let type1;
+                    if (status != null) {
+                      type1 = status.type;
                     }
+                    c6 = 1;
+                    c7 = 1;
+                    const obj6 = { value: tmp18(dependencyMap[7])(dependencyMap[6], dependencyMap.paths), done: false };
+                    return obj6;
+                  } else {
+                    openConjureMakeYourOwnDefault(tmp30);
                   }
-                }
-                let type2;
-                if (status != null) {
-                  type2 = status.type;
-                }
-                let tmp20 = "no_access" !== type2;
-                if (tmp20) {
-                  let type3;
-                  if (status != null) {
-                    type3 = status.type;
-                  }
-                  tmp20 = "expired" !== type3;
-                }
-                if (tmp20) {
-                  require("openConjureProjectAboutSheet")(closure_0, closure_2, tmp32);
                 }
               }
+            } else {
+              const obj2 = conjureProjectLinkExpansion;
+              const result = obj2.toggleConjureProjectLinkDescription(tmp31, tmp28);
             }
-          } else if (arg0 === 1) {
-            c6 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c6 = 3;
-            return { value, done: true };
-          } else {
-            value.default(project, guildId.guildId, closure_0);
           }
-          c6 = 3;
-          return { value: "JSON", done: null };
-        } catch (tmp27) {
-          c6 = 3;
-          throw tmp27;
+        } else if (arg0 === 1) {
+          c7 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c7 = 3;
+          obj = { value, done: true };
+          return obj;
+        } else {
+          value.default(project, closure_1, closure_0);
         }
+        c7 = 3;
+        return { value: "JSON", done: null };
+      } catch (tmp24) {
+        c7 = 3;
+        throw tmp24;
       }
-    })();
+    }
   });
   return obj(...arguments);
 };

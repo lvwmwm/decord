@@ -1,19 +1,19 @@
-// Module ID: 16403
-// Function ID: 16404
+// Module ID: 16755
+// Function ID: 16756
 // Name: ExplicitMediaFiltersGuildsSetting
-// Dependencies: [9614, 8269, 16389, 16398, 8995, 8265, 1112, 16399, 1196, 12030, 2]
+// Dependencies: [8417, 8275, 16741, 16750, 8597, 8270, 1113, 16751, 1197, 11776, 2]
 
-// Module 16403 (ExplicitMediaFiltersGuildsSetting)
-import intl4 from "intl" /* 1112 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
-import SensitiveMediaExplicitRedactionSettingsUtils from "SensitiveMediaExplicitRedactionSettingsUtils" /* 8265 */;
-import useUserIsTeen from "useUserIsTeen" /* 8269 */;
-import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8995 */;
-import SettingsConstants from "SettingsConstants" /* 9614 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16389 */;
-import useExplicitContentSettingsOrDefault from "useExplicitContentSettingsOrDefault" /* 16398 */;
-import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 16399 */;
-import SettingBuilders from "SettingBuilders" /* 12030 */;
+// Module 16755 (ExplicitMediaFiltersGuildsSetting)
+import intl4 from "intl" /* 1113 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
+import SensitiveMediaExplicitRedactionSettingsUtils from "SensitiveMediaExplicitRedactionSettingsUtils" /* 8270 */;
+import useUserIsTeen from "useUserIsTeen" /* 8275 */;
+import SettingsConstants from "SettingsConstants" /* 8417 */;
+import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8597 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16741 */;
+import useExplicitContentSettingsOrDefault from "useExplicitContentSettingsOrDefault" /* 16750 */;
+import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 16751 */;
+import SettingBuilders from "SettingBuilders" /* 11776 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

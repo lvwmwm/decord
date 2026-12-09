@@ -1,9 +1,9 @@
-// Module ID: 11977
-// Function ID: 11978
+// Module ID: 11728
+// Function ID: 11729
 // Name: ChatOverlayConstants
 // Dependencies: [2]
 
-// Module 11977 (ChatOverlayConstants)
+// Module 11728 (ChatOverlayConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/ChatOverlayConstants.tsx");

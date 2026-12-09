@@ -1,19 +1,19 @@
-// Module ID: 11923
-// Function ID: 11924
+// Module ID: 11669
+// Function ID: 11670
 // Name: useShouldShowSafetyToolsButtonTooltipForChannel
-// Dependencies: [11468, 1088, 11924, 11584, 11925, 11926, 2]
+// Dependencies: [10608, 1088, 11670, 11629, 11671, 11672, 2]
 // Exports: useSafetyToolsButtonTooltipForChannel
 
-// Module 11923 (useShouldShowSafetyToolsButtonTooltipForChannel)
+// Module 11669 (useShouldShowSafetyToolsButtonTooltipForChannel)
 import DurationsDefault from "Durations" /* 1088 */;
-import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 11468 */;
-import useInappropriateConversationWarningsForChannel from "useInappropriateConversationWarningsForChannel" /* 11584 */;
-import useInappropriateConversationSafetyToolsWarningForChannel from "useInappropriateConversationSafetyToolsWarningForChannel" /* 11924 */;
-import useShouldShowInitialSafetyToolsButtonTooltip from "useShouldShowInitialSafetyToolsButtonTooltip" /* 11925 */;
+import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10608 */;
+import useInappropriateConversationWarningsForChannel from "useInappropriateConversationWarningsForChannel" /* 11629 */;
+import useInappropriateConversationSafetyToolsWarningForChannel from "useInappropriateConversationSafetyToolsWarningForChannel" /* 11670 */;
+import useShouldShowInitialSafetyToolsButtonTooltip from "useShouldShowInitialSafetyToolsButtonTooltip" /* 11671 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const InappropriateConversationUtils = tmp(11926);
+const InappropriateConversationUtils = tmp(11672);
 const SafetyWarningTypes = ChannelSafetyWarningsStore.SafetyWarningTypes;
 const HOUR = DurationsDefault.Millis.HOUR;
 let closure_4 = 12 * DurationsDefault.Millis.HOUR;

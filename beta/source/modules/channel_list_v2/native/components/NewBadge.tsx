@@ -1,24 +1,24 @@
-// Module ID: 13311
-// Function ID: 13312
+// Module ID: 13169
+// Function ID: 13170
 // Name: NewBadge
-// Dependencies: [19, 17, 21, 5101, 1380, 575, 5108, 9072, 5310, 5692, 1112, 2]
+// Dependencies: [19, 17, 21, 5186, 1381, 575, 5193, 9030, 5996, 5708, 1113, 2]
 // Exports: default
 
-// Module 13311 (NewBadge)
+// Module 13169 (NewBadge)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import useThemeDefault from "useTheme" /* 5310 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9072 */;
+import intl2 from "intl" /* 1113 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import useThemeDefault from "useTheme" /* 5996 */;
+import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9030 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const shared = tmp(5108);
+const shared = tmp(5193);
 const View = react_native.View;
 const jsx = Fragment.jsx;
 let closure_5 = createStyles.createStyles((arg0, arg1) => {
@@ -58,7 +58,7 @@ export default function NewBadge() {
   } else {
     str = "text-brand";
   }
-  const intl = tmp7(1112).intl;
+  const intl = tmp7(1113).intl;
   stringResult = intl.string(intl2.t.y2b7CA);
   return <tmp6 style={tmp4.base}>{null}</tmp6>;
 };

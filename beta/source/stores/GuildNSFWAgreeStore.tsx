@@ -1,13 +1,13 @@
-// Module ID: 6892
-// Function ID: 6893
+// Module ID: 5851
+// Function ID: 5852
 // Name: GuildNSFWAgreeStore
-// Dependencies: [510, 504, 6882, 572, 2]
+// Dependencies: [510, 504, 5833, 572, 2]
 
-// Module 6892 (GuildNSFWAgreeStore)
+// Module 5851 (GuildNSFWAgreeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import shouldAgeVerifyForAgeGate from "shouldAgeVerifyForAgeGate" /* 6882 */;
+import shouldAgeVerifyForAgeGate from "shouldAgeVerifyForAgeGate" /* 5833 */;
 import size from "module_2" /* 2 */;
 
 const GuildNSFWAgreeStore_str = "GuildNSFWAgreeStore";

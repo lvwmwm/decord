@@ -1,15 +1,15 @@
-// Module ID: 2143
-// Function ID: 2144
+// Module ID: 2146
+// Function ID: 2147
 // Name: GameRecord
-// Dependencies: [1408, 2144, 2119, 2153, 1414, 1256, 2]
+// Dependencies: [1409, 2147, 2122, 2157, 1416, 1257, 2]
 
-// Module 2143 (GameRecord)
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import AvatarUtils from "AvatarUtils" /* 1414 */;
-import Server from "Server" /* 2119 */;
-import ApplicationRecord2 from "ApplicationRecord" /* 2144 */;
-import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2153 */;
-import Record from "Record" /* 1408 */;
+// Module 2146 (GameRecord)
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import AvatarUtils from "AvatarUtils" /* 1416 */;
+import Server from "Server" /* 2122 */;
+import ApplicationRecord2 from "ApplicationRecord" /* 2147 */;
+import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2157 */;
+import Record from "Record" /* 1409 */;
 import size_mod from "module_2" /* 2 */;
 
 const ApplicationRecord = ApplicationRecord2;
@@ -188,7 +188,7 @@ class GameRecord extends Record {
     const obj = { keepAspectRatio: true, size };
     return tmp(id, banner, obj);
   }
-  getCoverURL(imageSize) {
+  getCoverURL(PX_24) {
     const media = this.media;
     let cover;
     const id = this.id;
@@ -200,7 +200,7 @@ class GameRecord extends Record {
     if (AvatarUtils.SUPPORTS_WEBP) {
       str = "webp";
     }
-    const obj = { keepAspectRatio: true, format: str, size: imageSize };
+    const obj = { keepAspectRatio: true, format: str, size: PX_24 };
     return tmp2(id, cover, obj);
   }
   getArtworkURLs(size) {

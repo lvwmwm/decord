@@ -1,18 +1,19 @@
-// Module ID: 6072
-// Function ID: 6073
+// Module ID: 5569
+// Function ID: 5570
 // Name: PresenceStore
-// Dependencies: [502, 1388, 1071, 6073, 6074, 12, 1345, 11, 504, 572, 2]
+// Dependencies: [502, 1389, 1071, 5570, 5571, 5572, 5573, 12, 1346, 11, 504, 572, 2]
 
-// Module 6072 (PresenceStore)
+// Module 5569 (PresenceStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import _modDef1345 from "module_1345" /* 1345 */;
-import ActivityTypes from "ActivityTypes" /* 6073 */;
-import hasRichActivityDefault from "hasRichActivity" /* 6074 */;
+import _modDef1346 from "module_1346" /* 1346 */;
+import ActivityTypes from "ActivityTypes" /* 5570 */;
+import conjurePresenceActivity from "conjurePresenceActivity" /* 5571 */;
+import hasRichActivityDefault from "hasRichActivity" /* 5572 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -22,7 +23,7 @@ let hasOwnProperty;
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
-const f89879 = (party) => {
+const f89718 = (party) => {
   party = party.party;
   let id;
   const application_id = party.application_id;
@@ -43,7 +44,12 @@ function sortActivity(type, type2) {
       if (ActivityTypes.ActivityTypes.STREAMING !== type) {
         num2 = 0;
         if (ActivityTypes.ActivityTypes.PLAYING === type) {
-          num2 = 1;
+          let num3 = 1;
+          const tmpResult = conjurePresenceActivity;
+          if (tmpResult.isConjurePresenceActivity(type2)) {
+            num3 = 0.5;
+          }
+          num2 = num3;
         }
       }
     }
@@ -56,34 +62,39 @@ function sortActivity(type, type2) {
       if (ActivityTypes.ActivityTypes.STREAMING !== type2) {
         num = 0;
         if (ActivityTypes.ActivityTypes.PLAYING === type2) {
-          num = 1;
+          let num4 = 1;
+          const tmpResult2 = conjurePresenceActivity;
+          if (tmpResult2.isConjurePresenceActivity(type)) {
+            num4 = 0.5;
+          }
+          num = num4;
         }
       }
     }
   }
   let diff = num2 - num;
   if (!diff) {
-    let num3 = 0;
+    let num5 = 0;
     const tmp4 = importDefault;
     if (hasRichActivityDefault(type2)) {
-      num3 = 1;
+      num5 = 1;
     }
-    let num4 = 0;
-    if (tmp4(6074)(type)) {
-      num4 = 1;
-    }
-    diff = num3 - num4;
-  }
-  if (!diff) {
-    let num5 = type2.created_at;
-    if (num5 == null) {
-      num5 = 0;
-    }
-    let num6 = type.created_at;
-    if (num6 == null) {
-      num6 = 0;
+    let num6 = 0;
+    if (tmp4(5572)(type)) {
+      num6 = 1;
     }
     diff = num5 - num6;
+  }
+  if (!diff) {
+    let num7 = type2.created_at;
+    if (num7 == null) {
+      num7 = 0;
+    }
+    let num8 = type.created_at;
+    if (num8 == null) {
+      num8 = 0;
+    }
+    diff = num7 - num8;
   }
   return diff;
 }
@@ -97,12 +108,15 @@ function filterPlayingActivities(arg0) {
     const nextResult = iter.next();
     while (iter !== undefined) {
       let tmp5 = nextResult;
+      let tmp6 = require;
       if (nextResult.type === ActivityTypes.ActivityTypes.PLAYING) {
-        let arr = items1.push(tmp5);
-      } else {
-        let arr2 = items.push(tmp5);
+        let tmp6Result = tmp6(5571);
+        if (!tmp6Result.isConjurePresenceActivity(tmp5)) {
+          let arr = items1.push(tmp5);
+        }
+        continue;
       }
-      continue;
+      let arr2 = items.push(tmp5);
     }
     if (items1.length <= 1) {
       return arg0;
@@ -174,7 +188,7 @@ function flattenPresence(id) {
           const self = this;
           const self2 = this;
           const items1 = [];
-          map = new Map(reversed.map(f89879));
+          map = new Map(reversed.map(f89718));
           HermesBuiltin.arraySpread(items1, map.values(), 0);
           tmp7 = items1;
         }
@@ -203,7 +217,7 @@ function flattenPresence(id) {
       const self3 = this;
       const self4 = this;
       const items3 = [];
-      map1 = new Map(reversed1.map(f89879));
+      map1 = new Map(reversed1.map(f89718));
       HermesBuiltin.arraySpread(items3, map1.values(), 0);
       tmp19 = items3;
     }
@@ -285,14 +299,14 @@ function updatePresence(arg0) {
         const self = this;
         const self2 = this;
         const items2 = [];
-        map = new Map(reversed.map(f89879));
+        map = new Map(reversed.map(f89718));
         HermesBuiltin.arraySpread(items2, map.values(), 0);
         tmp14 = items2;
       }
       let activities2 = sorted;
       if (null != tmp6[guildId]) {
         activities2 = sorted;
-        if (_modDef1345(tmp6[guildId].activities, sorted)) {
+        if (_modDef1346(tmp6[guildId].activities, sorted)) {
           activities2 = tmp22.activities;
         }
       }
@@ -346,7 +360,7 @@ function updatePresenceInConnectionOpen(arg0) {
         const self = this;
         const self2 = this;
         const items2 = [];
-        map = new Map(reversed.map(f89879));
+        map = new Map(reversed.map(f89718));
         HermesBuiltin.arraySpread(items2, map.values(), 0);
         tmp14 = items2;
       }
@@ -391,6 +405,7 @@ let map1 = {};
 let hiddenActivities = {};
 const clientStatuses = {};
 const activityMetadata = {};
+const weakMap = new WeakMap();
 const Store = get_initializedDefault.Store;
 class PresenceStore extends Store {
   initialize() {
@@ -440,29 +455,65 @@ class PresenceStore extends Store {
     }
   }
   getActivities(arg0) {
+    const f89712 = (item) => {
+      const obj = conjurePresenceActivity;
+      return !obj.isConjurePresenceActivity(item);
+    };
     let tmp = arg1;
     if (arg1 === undefined) {
       tmp = null;
     }
     if (null == tmp) {
-      let tmp8 = filteredActivities[arg0];
-      if (tmp8 == null) {
-        tmp8 = closure_9;
+      let arr = filteredActivities[arg0];
+      if (arr == null) {
+        arr = closure_9;
       }
-      return tmp8;
-    } else {
-      let tmp4 = null;
-      if (null != presencesForGuilds[arg0]) {
-        tmp4 = tmp3[tmp];
-      }
-      if (null != tmp4) {
-        let tmp6;
-        if (null != tmp4.activities) {
-          tmp6 = filterPlayingActivities(tmp4.activities);
+      let tmp11 = arr;
+      const tmp8 = require;
+      if (arr.some(conjurePresenceActivity.isConjurePresenceActivity)) {
+        tmp11 = arr;
+        const tmp8Result = tmp8(5573);
+        if (!tmp8Result.hasConjureGuildWithoutExposure("PresenceStore")) {
+          let value = weakMap.get(arr);
+          const obj4 = weakMap;
+          if (null == value) {
+            const found = arr.filter(f89712);
+            const result = obj4.set(arr, found);
+            value = found;
+          }
+          tmp11 = value;
         }
-        return tmp6;
       }
-      tmp6 = closure_9;
+      return tmp11;
+    } else {
+      let tmp2 = null;
+      if (null != presencesForGuilds[arg0]) {
+        tmp2 = tmp16[tmp];
+      }
+      if (null != tmp2) {
+        let tmp3;
+        if (null != tmp2.activities) {
+          const arr2 = filterPlayingActivities(tmp2.activities);
+          tmp3 = arr2;
+          const tmp18 = require;
+          if (arr2.some(conjurePresenceActivity.isConjurePresenceActivity)) {
+            tmp3 = arr2;
+            const tmp18Result = tmp18(5573);
+            if (!tmp18Result.hasConjureGuildWithoutExposure("PresenceStore")) {
+              let value2 = weakMap.get(arr2);
+              const obj2 = weakMap;
+              if (null == value2) {
+                const found1 = arr2.filter(f89712);
+                const result1 = obj2.set(arr2, found1);
+                value2 = found1;
+              }
+              tmp3 = value2;
+            }
+          }
+        }
+        return tmp3;
+      }
+      tmp3 = closure_9;
     }
   }
   getUnfilteredActivities(arg0) {
@@ -746,7 +797,7 @@ let obj = {
   }
 };
 const presenceStore = new PresenceStore(DispatcherDefault, obj);
-const result = size.fileFinishedImporting("stores/PresenceStore.tsx");
+let result = size.fileFinishedImporting("stores/PresenceStore.tsx");
 
 export default presenceStore;
 export { sortActivity };

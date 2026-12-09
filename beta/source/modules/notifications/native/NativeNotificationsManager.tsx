@@ -1,20 +1,20 @@
-// Module ID: 20420
-// Function ID: 20421
+// Module ID: 20794
+// Function ID: 20795
 // Name: NativeNotificationsManager
-// Dependencies: [5, 7034, 1071, 3, 7533, 1380, 10337, 10340, 9553, 1257, 2]
+// Dependencies: [5, 9016, 1071, 3, 7563, 1381, 13305, 13307, 8780, 1258, 2]
 
-// Module 20420 (NativeNotificationsManager)
+// Module 20794 (NativeNotificationsManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import PushNotificationDefault from "PushNotification" /* 10337 */;
-import react_nativeDefault from "react-native" /* 10340 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import PushNotificationDefault from "PushNotification" /* 13305 */;
+import react_nativeDefault from "react-native" /* 13307 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 7034 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9016 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
 import size from "module_2" /* 2 */;
 
-let c4, c5, c7, c8, closure_0, closure_3, map;
+let c10, c4, c5, c9, closure_0, closure_3, closure_7, map;
 
 const AnalyticEvents = Constants.AnalyticEvents;
 let closure_6 = new LoggerDefault("NativeNotificationsManager");
@@ -36,10 +36,10 @@ class NativeNotificationsManager extends AutomaticLifecycleManager {
       }
     };
     applyArgumentsResult.handlePostConnectionOpen = _asyncToGenerator(async function(arg0, value) {
-      let closure_5;
       let str1;
-      if (c8 === 2) {
-        c8 = 3;
+      let throttle_reason;
+      if (c10 === 2) {
+        c10 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
       } else if (tmp3 === 3) {
         if (arg0 === 1) {
@@ -51,43 +51,41 @@ class NativeNotificationsManager extends AutomaticLifecycleManager {
           return { value: "JSON", done: null };
         }
       } else {
-        let tmp72;
-        let c6;
+        let c8;
         try {
-          let closure_4;
           let processing_notifications;
           let processing_notification_states;
+          let client_throttled;
           let PUSH_NOTIFICATION_RECEIVED;
           let closure_8;
           let moveAndReadData;
           let obj;
           let normalizeTimestampToMs;
           let str3;
-          c8 = 2;
-          const tmp4 = c7;
-          if (0 === c7) {
+          c10 = 2;
+          const tmp4 = c9;
+          if (0 === c9) {
             if (arg0 === 1) {
-              c8 = 3;
+              c10 = 3;
               throw value;
             } else if (arg0 === 2) {
-              c8 = 3;
+              c10 = 3;
               let obj4 = { value, done: true };
               return obj4;
             } else {
-              closure_4 = tmp;
               processing_notifications = undefined;
               processing_notification_states = undefined;
+              client_throttled = undefined;
               map = undefined;
-              tmp72 = undefined;
               closure_6 = undefined;
               PUSH_NOTIFICATION_RECEIVED = undefined;
               closure_8 = undefined;
-              c6 = 1;
+              c8 = 1;
               moveAndReadData = function moveAndReadData() {
                 return closure_1_10(...arguments);
               };
               obj = function _moveAndReadData() {
-                obj = PUSH_NOTIFICATION_RECEIVED(function*(arg0, value) {
+                obj = client_throttled(function*(arg0, value) {
                   let obj3;
                   let obj6;
                   let obj9;
@@ -205,42 +203,42 @@ class NativeNotificationsManager extends AutomaticLifecycleManager {
               processing_notifications = "processing_notifications";
               processing_notification_states = "processing_notification_states";
               PUSH_NOTIFICATION_RECEIVED = moveAndReadData("notifications_to_track", "processing_notifications");
-              c7 = 2;
-              c8 = 1;
+              c9 = 2;
+              c10 = 1;
               let obj5 = { value: PUSH_NOTIFICATION_RECEIVED, done: false };
               return obj5;
             }
           } else {
             if (1 === tmp4) {
-              c6 = 0;
-              let closure_12 = tmp72;
-              closure_132_6.error("Error tracking push notifications", closure_12);
+              c8 = 0;
+              let closure_12 = closure_7;
+              closure_134_6.error("Error tracking push notifications", closure_12);
             } else {
               if (2 === tmp4) {
                 if (arg0 === 1) {
-                  c8 = 3;
+                  c10 = 3;
                   throw value;
                 } else if (arg0 === 2) {
-                  c6 = 0;
-                  c8 = 3;
+                  c8 = 0;
+                  c10 = 3;
                   let obj6 = { value, done: true };
                   return obj6;
                 } else {
-                  PUSH_NOTIFICATION_RECEIVED = value;
-                  if (null == PUSH_NOTIFICATION_RECEIVED) {
-                    c6 = 0;
-                    c8 = 3;
+                  client_throttled = value;
+                  if (null == client_throttled) {
+                    c8 = 0;
+                    c10 = 3;
                     return { value: "JSON", done: null };
                   } else {
                     const _Map = Map;
                     const self = this;
                     const self2 = this;
                     map = new Map();
-                    PUSH_NOTIFICATION_RECEIVED = closure_132_0(closure_132_2[5]);
+                    PUSH_NOTIFICATION_RECEIVED = closure_134_0(closure_134_2[5]);
                     if (PUSH_NOTIFICATION_RECEIVED.isIOS()) {
                       PUSH_NOTIFICATION_RECEIVED = moveAndReadData("notification_states_to_track", processing_notification_states);
-                      c7 = 3;
-                      c8 = 1;
+                      c9 = 3;
+                      c10 = 1;
                       let obj8 = { value: PUSH_NOTIFICATION_RECEIVED, done: false };
                       return obj8;
                     }
@@ -248,73 +246,72 @@ class NativeNotificationsManager extends AutomaticLifecycleManager {
                 }
               } else if (3 === tmp4) {
                 if (arg0 === 1) {
-                  c8 = 3;
+                  c10 = 3;
                   throw value;
                 } else if (arg0 === 2) {
-                  c6 = 0;
-                  c8 = 3;
+                  c8 = 0;
+                  c10 = 3;
                   let obj9 = { value, done: true };
                   return obj9;
                 } else {
-                  tmp72 = value;
-                  PUSH_NOTIFICATION_RECEIVED = tmp72;
-                  if (null !== tmp72) {
-                    const str14 = tmp72.trim();
+                  PUSH_NOTIFICATION_RECEIVED = value;
+                  if (null !== PUSH_NOTIFICATION_RECEIVED) {
+                    const str14 = PUSH_NOTIFICATION_RECEIVED.trim();
                     const parts = str14.split("\n");
                     const item = parts.forEach((item) => {
                       const parsed = JSON.parse(item);
-                      const result = closure_1_4.set(parsed._local_uuid, parsed.app_state);
+                      const result = throttle_reason.set(parsed._local_uuid, parsed.app_state);
                     });
                   }
                 }
               } else if (4 === tmp4) {
-                c6 = 1;
+                c8 = 1;
                 PUSH_NOTIFICATION_RECEIVED = closure_0;
                 closure_0.return();
-                throw tmp72;
+                throw closure_7;
               } else {
                 if (5 === tmp4) {
                   if (arg0 === 1) {
-                    c8 = 3;
+                    c10 = 3;
                     throw value;
                   } else if (arg0 === 2) {
-                    c6 = 0;
-                    c8 = 3;
+                    c8 = 0;
+                    c10 = 3;
                     let obj10 = { value, done: true };
                     return obj10;
                   } else {
-                    let tmp5 = closure_4;
-                    PUSH_NOTIFICATION_RECEIVED = closure_132_0(closure_132_2[5]);
+                    let tmp5 = closure_6;
+                    PUSH_NOTIFICATION_RECEIVED = closure_134_0(closure_134_2[5]);
                     if (PUSH_NOTIFICATION_RECEIVED.isIOS()) {
-                      let obj2 = closure_132_0(closure_132_2[8]);
+                      let obj2 = closure_134_0(closure_134_2[8]);
                       PUSH_NOTIFICATION_RECEIVED = obj2.removeFile(str3, processing_notification_states);
-                      c7 = 6;
-                      c8 = 1;
+                      c9 = 6;
+                      c10 = 1;
                       let obj11 = { value: PUSH_NOTIFICATION_RECEIVED, done: false };
                       return obj11;
                     }
                   }
                 } else if (arg0 === 1) {
-                  c8 = 3;
+                  c10 = 3;
                   throw value;
                 } else if (arg0 === 2) {
-                  c6 = 0;
-                  c8 = 3;
+                  c8 = 0;
+                  c10 = 3;
                   obj = { value, done: true };
                   return obj;
                 }
-                c6 = 0;
+                c8 = 0;
               }
-              const str = PUSH_NOTIFICATION_RECEIVED.trim();
+              const str = client_throttled.trim();
               closure_6 = str.split("\n");
               let closure_1 = closure_6;
               closure_0 = closure_6[Symbol.iterator]();
               PUSH_NOTIFICATION_RECEIVED = closure_0.next();
               while (closure_0 !== undefined) {
-                c6 = 2;
+                c8 = 2;
                 let _JSON = JSON;
                 closure_8 = JSON.parse(PUSH_NOTIFICATION_RECEIVED);
-                PUSH_NOTIFICATION_RECEIVED = closure_132_0(closure_132_2[5]);
+                PUSH_NOTIFICATION_RECEIVED = closure_134_0(closure_134_2[5]);
                 let isIOSResult = PUSH_NOTIFICATION_RECEIVED.isIOS();
                 if (isIOSResult) {
                   isIOSResult = undefined !== closure_8._local_uuid;
@@ -328,37 +325,40 @@ class NativeNotificationsManager extends AutomaticLifecycleManager {
                   }
                   PUSH_NOTIFICATION_RECEIVED.app_state = background_str;
                 }
-                let tmp34 = closure_132_1(closure_132_2[9]);
-                PUSH_NOTIFICATION_RECEIVED = closure_132_5.PUSH_NOTIFICATION_RECEIVED;
-                let obj12 = { notification_received_timestamp: normalizeTimestampToMs(closure_8.timestamp), push_action_type: closure_8.push_action_type, notif_instance_id: closure_8.notif_instance_id, notif_type_id: closure_8.notif_type_id, join_id: closure_8.join_id, notif_user_id: closure_8.notif_user_id, receiving_user_id: closure_8.receiving_user_id, message_id: closure_8.message_id, message_type: closure_8.message_type, guild_id: closure_8.guild_id, channel_id: closure_8.channel_id, channel_type: str1, rel_type: closure_8.rel_type, mention_type: closure_8.mention_type, app_state: closure_8.app_state, os_enabled: closure_8.os_enabled };
+                let tmp34 = closure_134_1(closure_134_2[9]);
+                PUSH_NOTIFICATION_RECEIVED = closure_134_5.PUSH_NOTIFICATION_RECEIVED;
+                let obj12 = { notification_received_timestamp: normalizeTimestampToMs(closure_8.timestamp), push_action_type: closure_8.push_action_type, notif_instance_id: closure_8.notif_instance_id, notif_type_id: closure_8.notif_type_id, join_id: closure_8.join_id, notif_user_id: closure_8.notif_user_id, receiving_user_id: closure_8.receiving_user_id, message_id: closure_8.message_id, message_type: closure_8.message_type, guild_id: closure_8.guild_id, channel_id: closure_8.channel_id, channel_type: str1, rel_type: closure_8.rel_type, mention_type: closure_8.mention_type, app_state: closure_8.app_state, os_enabled: closure_8.os_enabled, client_throttled, throttle_reason };
                 let track = tmp34.track;
                 let str2 = closure_8.channel_type;
                 str1 = undefined;
                 if (str2 != null) {
                   str1 = str2.toString();
                 }
+                client_throttled = closure_8.client_throttled ?? null;
+                throttle_reason = closure_8.throttle_reason ?? null;
                 let trackResult = track(PUSH_NOTIFICATION_RECEIVED, obj12);
-                c6 = 1;
+                c8 = 1;
                 continue;
               }
-              let obj7 = closure_132_0(closure_132_2[8]);
+              let obj7 = closure_134_0(closure_134_2[8]);
               PUSH_NOTIFICATION_RECEIVED = obj7.removeFile(str3, processing_notifications);
-              c7 = 5;
-              c8 = 1;
+              c9 = 5;
+              c10 = 1;
               const obj13 = { value: PUSH_NOTIFICATION_RECEIVED, done: false };
               return obj13;
             }
-            c8 = 3;
+            c10 = 3;
             return { value: "JSON", done: null };
           }
-        } catch (tmp72) {
-          if (0 === c6) {
-            c8 = 3;
-            throw tmp72;
-          } else if (1 === tmp74) {
-            c7 = 1;
+        } catch (tmp77) {
+          closure_7 = tmp77;
+          if (0 === c8) {
+            c10 = 3;
+            throw tmp77;
+          } else if (1 === tmp79) {
+            c9 = 1;
           } else {
-            c7 = 4;
+            c9 = 4;
           }
         }
       }

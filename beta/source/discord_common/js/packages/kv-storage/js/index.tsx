@@ -1,19 +1,19 @@
-// Module ID: 4980
-// Function ID: 4981
-// Dependencies: [4981, 2, 4983, 4987, 4990, 4991, 4992, 4993, 4994, 4995, 4984, 4986]
+// Module ID: 5065
+// Function ID: 5066
+// Dependencies: [5066, 2, 5068, 5072, 5075, 5076, 5077, 5078, 5079, 5080, 5069, 5071]
 
-// Module 4980
-import Dao from "Dao" /* 4983 */;
-import Table from "Table" /* 4984 */;
-import TableId from "TableId" /* 4986 */;
-import Database from "Database" /* 4987 */;
-import EntityDao from "EntityDao" /* 4990 */;
-import GuildDao from "GuildDao" /* 4991 */;
-import GuildEntityDao from "GuildEntityDao" /* 4992 */;
-import Kv from "Kv" /* 4993 */;
-import MessageDao from "MessageDao" /* 4994 */;
-import api_Stats from "api/Stats" /* 4995 */;
-import "module_4981";
+// Module 5065
+import Dao from "Dao" /* 5068 */;
+import Table from "Table" /* 5069 */;
+import TableId from "TableId" /* 5071 */;
+import Database from "Database" /* 5072 */;
+import EntityDao from "EntityDao" /* 5075 */;
+import GuildDao from "GuildDao" /* 5076 */;
+import GuildEntityDao from "GuildEntityDao" /* 5077 */;
+import Kv from "Kv" /* 5078 */;
+import MessageDao from "MessageDao" /* 5079 */;
+import api_Stats from "api/Stats" /* 5080 */;
+import "module_5066";
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/kv-storage/js/index.tsx");

@@ -1,12 +1,12 @@
-// Module ID: 16674
-// Function ID: 16675
+// Module ID: 17035
+// Function ID: 17036
 // Name: openHexagonCampaignSheet
-// Dependencies: [5315, 16675, 2121, 2]
+// Dependencies: [5617, 17036, 2124, 2]
 // Exports: openHexagonCampaignSheet
 
-// Module 16674 (openHexagonCampaignSheet)
-import asyncRequire from "asyncRequire" /* 2121 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+// Module 17035 (openHexagonCampaignSheet)
+import asyncRequire from "asyncRequire" /* 2124 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
 import size from "module_2" /* 2 */;
 
 const HexagonCampaignSheet = "HexagonCampaignSheet";
@@ -15,5 +15,5 @@ const result = size.fileFinishedImporting("modules/hexagon_campaign/native/openH
 export const HEXAGON_CAMPAIGN_SHEET_KEY = "HexagonCampaignSheet";
 export function openHexagonCampaignSheet() {
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequire(16675, dependencyMap.paths), HexagonCampaignSheet);
+  obj.openLazy(asyncRequire(17036, dependencyMap.paths), HexagonCampaignSheet);
 }

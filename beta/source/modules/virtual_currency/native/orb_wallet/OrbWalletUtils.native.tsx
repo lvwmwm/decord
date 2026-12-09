@@ -1,19 +1,23 @@
-// Module ID: 16572
-// Function ID: 16573
+// Module ID: 16927
+// Function ID: 16928
 // Name: OrbWalletUtils
-// Dependencies: [19, 1073, 1390, 6438, 6437, 9174, 5315, 6368, 2]
-// Exports: navigateToShopFromOrbWallet, useOpenNitroCheckoutFromOrbWallet, useOrbWalletAnalyticsPage
+// Dependencies: [19, 9657, 1073, 1391, 7637, 7610, 5970, 5617, 8281, 9656, 6057, 2]
+// Exports: navigateToOrbsArcadeFromOrbWallet, navigateToShopFromOrbWallet, useOpenNitroCheckoutFromOrbWallet, useOrbWalletAnalyticsPage
 
-// Module 16572 (OrbWalletUtils)
+// Module 16927 (OrbWalletUtils)
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6368 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
-import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 9174 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 5970 */;
+import QuestContent from "QuestContent" /* 6057 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8281 */;
+import QuestUtils from "QuestUtils" /* 9656 */;
+import QuestHomeNavigationStore from "QuestHomeNavigationStore" /* 9657 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
+const QuestHomeSection = QuestHomeNavigationStore.QuestHomeSection;
 const constants = CollectiblesShopConstants.CollectiblesMobileShopScreen;
 const PremiumTypes = PremiumConstants.PremiumTypes;
 let obj = { analyticsPage: AnalyticsLocationDefault.ORB_WALLET };
@@ -67,7 +71,7 @@ export function useOpenNitroCheckoutFromOrbWallet(ORB_CHALLENGE_DISCOVERY_CLICK)
   let analyticsLocations;
   const objectType = ORB_CHALLENGE_DISCOVERY_CLICK;
   const analyticsPage = react.useContext(context).analyticsPage;
-  analyticsLocations = analyticsPage(analyticsLocations[4])(ORB_CHALLENGE_DISCOVERY_CLICK).analyticsLocations;
+  analyticsLocations = analyticsPage(analyticsLocations[5])(ORB_CHALLENGE_DISCOVERY_CLICK).analyticsLocations;
   const items = [analyticsPage, analyticsLocations, ORB_CHALLENGE_DISCOVERY_CLICK];
   return react.useCallback(() => {
     let obj2;
@@ -92,5 +96,12 @@ export function navigateToShopFromOrbWallet(analyticsLocations) {
   const obj2 = CollectiblesActionCreators;
   const obj3 = { analyticsLocations, analyticsSource: AnalyticsLocationDefault.ORBS_BALANCE_MENU, screen: ORBS, onNavigateAway };
   const result = obj2.openCollectiblesShopMobile(obj3);
+}
+export function navigateToOrbsArcadeFromOrbWallet() {
+  const obj = ActionSheetActionCreatorsDefault;
+  obj.hideActionSheet();
+  const obj2 = QuestUtils;
+  const obj3 = { mergeExistingRoutes: true, fromContent: QuestContent.QuestContent.ORBS_BALANCE_MENU, scrollToSection: QuestHomeSection.ORBS_ARCADE };
+  obj2.openQuestHome(obj3);
 }
 export const ORB_CHALLENGE_DISCOVERY_CLICKS = obj2;

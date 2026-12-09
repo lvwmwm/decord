@@ -1,24 +1,23 @@
-// Module ID: 13999
-// Function ID: 14000
+// Module ID: 14025
+// Function ID: 14026
 // Name: PremiumFeaturesCarouselSection
-// Dependencies: [32, 19, 17, 1071, 9184, 1390, 21, 575, 5101, 5656, 1091, 5692, 5788, 1112, 14000, 14001, 14002, 14003, 5331, 1627, 11236, 1187, 6437, 8545, 1496, 1257, 2]
+// Dependencies: [32, 19, 17, 1071, 5989, 1391, 21, 575, 5186, 5735, 1091, 5708, 1113, 14026, 14029, 14032, 14035, 5691, 1630, 10439, 1188, 7610, 8801, 1499, 1258, 2]
 // Exports: default
 
-// Module 13999 (PremiumFeaturesCarouselSection)
+// Module 14025 (PremiumFeaturesCarouselSection)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import LinearGradientDefault from "LinearGradient" /* 5656 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import FastImageDefault from "FastImage" /* 5788 */;
-import ColorConstants from "ColorConstants" /* 9184 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import LinearGradientDefault from "LinearGradient" /* 5735 */;
+import ColorConstants from "ColorConstants" /* 5989 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -47,21 +46,21 @@ class PremiumFeaturesCardBackground {
   }
 }
 function CarouselCard(arg0) {
-  let imageSrc;
+  let ImageComponent;
   let imageStyle;
   let items;
   let items1;
   let style;
   let title;
-  ({ style, title, imageSrc, imageStyle } = arg0);
+  ({ style, title, ImageComponent, imageStyle } = arg0);
   const tmp = closure_15();
   const obj = { style, children: items };
   items = [, ];
   const obj2 = { variant: "heading-sm/semibold", color: "text-overlay-light", style: tmp.cardTitle, children: title };
   items[0] = authStore(Text_Text.Text, obj2);
-  const obj3 = { source: imageSrc, style: items1, resizeMode: "contain" };
+  const obj3 = { style: items1, resizeMode: "contain" };
   items1 = [tmp.image, imageStyle];
-  items[1] = authStore(FastImageDefault, obj3);
+  items[1] = authStore(ImageComponent, obj3);
   return unpackModuleId(PremiumFeaturesCardBackground, obj);
 }
 function PremiumFeaturesCarousel(arg0) {
@@ -73,7 +72,7 @@ function PremiumFeaturesCarousel(arg0) {
   let mapped;
   react = undefined;
   const tmp = closure_14();
-  let obj = onEndReached(5331);
+  let obj = onEndReached(5691);
   const isScreenReaderEnabled = obj.useIsScreenReaderEnabled();
   const tmp5 = mapped(react.useState(0), 2);
   dependencyMap = tmp7;
@@ -89,25 +88,25 @@ function PremiumFeaturesCarousel(arg0) {
     let items2;
     let items3;
     let items4;
-    const obj = { title: intl.string(onEndReached(closure_2[13]).t["3cyhe3"]), imageSrc: first(closure_2[14]), imageStyle: emojiImage.emojiImage, premiumTypes: new Set(items) };
-    intl = onEndReached(closure_2[13]).intl;
+    const obj = { title: intl.string(onEndReached(closure_2[12]).t["3cyhe3"]), ImageComponent: onEndReached(closure_2[13]).PremiumFeaturesEmojisImage, imageStyle: emojiImage.emojiImage, premiumTypes: new Set(items) };
+    intl = onEndReached(closure_2[12]).intl;
     items = [, ];
     ({ TIER_0: arr[0], TIER_2: arr[1] } = PremiumTypes);
     const items1 = [obj, , , ];
-    const obj2 = { title: intl2.string(onEndReached(closure_2[13]).t["8AhJqy"]), imageSrc: first(closure_2[15]), premiumTypes: new Set(items2) };
+    const obj2 = { title: intl2.string(onEndReached(closure_2[12]).t["8AhJqy"]), ImageComponent: onEndReached(closure_2[14]).PremiumFeaturesUploadsImage, premiumTypes: new Set(items2) };
     new Set(items);
-    intl2 = onEndReached(closure_2[13]).intl;
+    intl2 = onEndReached(closure_2[12]).intl;
     items2 = [, ];
     ({ TIER_0: arr3[0], TIER_2: arr3[1] } = PremiumTypes);
     items1[1] = obj2;
-    const obj3 = { title: intl3.string(onEndReached(closure_2[13]).t["t/Mvdj"]), imageSrc: first(closure_2[16]), premiumTypes: new Set(items3) };
+    const obj3 = { title: intl3.string(onEndReached(closure_2[12]).t["t/Mvdj"]), ImageComponent: onEndReached(closure_2[15]).PremiumFeaturesProfilesImage, premiumTypes: new Set(items3) };
     new Set(items2);
-    intl3 = onEndReached(closure_2[13]).intl;
+    intl3 = onEndReached(closure_2[12]).intl;
     items3 = [PremiumTypes.TIER_2];
     items1[2] = obj3;
-    const obj4 = { title: intl4.string(onEndReached(closure_2[13]).t["n+DGY/"]), imageSrc: first(closure_2[17]), premiumTypes: new Set(items4) };
+    const obj4 = { title: intl4.string(onEndReached(closure_2[12]).t["n+DGY/"]), ImageComponent: onEndReached(closure_2[16]).PremiumFeaturesBoostingImage, premiumTypes: new Set(items4) };
     new Set(items3);
-    intl4 = onEndReached(closure_2[13]).intl;
+    intl4 = onEndReached(closure_2[12]).intl;
     items4 = [PremiumTypes.TIER_2];
     items1[3] = obj4;
     new Set(items4);
@@ -141,7 +140,7 @@ function PremiumFeaturesCarousel(arg0) {
   const tmp15 = closure_11;
   const tmp16 = closure_6;
   const tmp2 = onEndReached;
-  if (!onEndReached(1627).isThumbstickScrollDevice) {
+  if (!onEndReached(1630).isThumbstickScrollDevice) {
     let tmp17;
     let tmp19;
     if (!isScreenReaderEnabled) {
@@ -162,11 +161,11 @@ function PremiumFeaturesCarousel(arg0) {
         modeConfig: { parallaxScrollingScale: 1, parallaxScrollingOffset: 45 },
         onSnapToItem: tmp5[1]
       };
-      tmp19 = closure_10(currentIndex(11236), obj3);
+      tmp19 = closure_10(currentIndex(10439), obj3);
     }
     let items3 = [tmp19, ];
     let obj4 = { containerStyle: tmp.indicators, numberOfItems: mapped.length, currentIndex };
-    items3[1] = tmp17(tmp2(1187).CarouselPagination, obj4);
+    items3[1] = tmp17(tmp2(1188).CarouselPagination, obj4);
     obj2.children = items3;
     return tmp15(tmp16, obj2);
   }
@@ -211,13 +210,13 @@ export default function PremiumFeaturesCarouselSection(style) {
   dependencyMap = undefined;
   style = style.style;
   let tmp = closure_14();
-  const analyticsLocations = first(6437)().analyticsLocations;
+  const analyticsLocations = first(7610)().analyticsLocations;
   let obj = react;
   [first, dependencyMap] = react.useState(false);
-  ({ width, ref, onLayout } = first(8545)());
-  const tmp5 = first(8545)();
+  ({ width, ref, onLayout } = first(8801)());
+  const tmp5 = first(8801)();
   if (undefined === width) {
-    let obj2 = analyticsLocations(1496);
+    let obj2 = analyticsLocations(1499);
     width = obj2.getWindowDimensions().width;
   }
   const items = [analyticsLocations, first];
@@ -232,9 +231,9 @@ export default function PremiumFeaturesCarouselSection(style) {
       closure_2(true);
     }
   }, items);
-  const obj4 = { style: tmp.headerText, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", accessibilityRole: "header", children: intl.string(analyticsLocations(1112).t.RGadQR) };
-  const Text = analyticsLocations(5692).Text;
-  intl = analyticsLocations(1112).intl;
+  const obj4 = { style: tmp.headerText, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", accessibilityRole: "header", children: intl.string(analyticsLocations(1113).t.RGadQR) };
+  const Text = analyticsLocations(5708).Text;
+  intl = analyticsLocations(1113).intl;
   items2 = [closure_10(Text, obj4), closure_10(PremiumFeaturesCarousel, { width, onEndReached: callback })];
   return closure_11(closure_6, obj3);
 };

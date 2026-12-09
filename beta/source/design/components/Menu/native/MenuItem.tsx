@@ -1,20 +1,20 @@
-// Module ID: 15478
-// Function ID: 15479
+// Module ID: 15364
+// Function ID: 15365
 // Name: MenuItem
-// Dependencies: [19, 21, 5101, 15472, 5701, 7553, 7555, 2]
+// Dependencies: [19, 21, 5186, 15358, 5724, 7583, 7585, 2]
 // Exports: MenuItem
 
-// Module 15478 (MenuItem)
+// Module 15364 (MenuItem)
 import Fragment from "Fragment" /* 21 */;
-import IconDefault from "Icon" /* 5701 */;
-import FormRowDefault from "FormRow" /* 7553 */;
-import Menu from "Menu" /* 15472 */;
+import IconDefault from "Icon" /* 5724 */;
+import FormRowDefault from "FormRow" /* 7583 */;
+import Menu from "Menu" /* 15358 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let tmp8;
-const FormLabelDefault = tmp8(7555);
+const FormLabelDefault = tmp8(7585);
 const jsx = Fragment.jsx;
 let closure_5 = createStyles.createStyles({ formIcon: { width: 20, height: 20 }, formLabel: { fontSize: 14, fontWeight: "500" } });
 const result = size.fileFinishedImporting("design/components/Menu/native/MenuItem.tsx");

@@ -1,23 +1,23 @@
-// Module ID: 16233
-// Function ID: 16234
+// Module ID: 16530
+// Function ID: 16531
 // Name: EditableTileAvatarButton
-// Dependencies: [19, 5102, 6434, 21, 504, 4926, 9561, 1187, 1414, 16232, 1112, 16224, 16119, 2]
+// Dependencies: [19, 5187, 8640, 21, 504, 5011, 8649, 1188, 1416, 16529, 1113, 16524, 16452, 2]
 // Exports: TryItOutEditableTileAvatarButton
 
-// Module 16233 (EditableTileAvatarButton)
+// Module 16530 (EditableTileAvatarButton)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
-import intl2 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import AvatarUtils from "AvatarUtils" /* 1414 */;
-import UserSettings from "UserSettings" /* 4926 */;
-import RecentAvatarUtils from "RecentAvatarUtils" /* 9561 */;
-import SpinAnimationDefault from "SpinAnimation" /* 16119 */;
-import UserProfileEditingAccessibilityUtils from "UserProfileEditingAccessibilityUtils" /* 16224 */;
-import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16232 */;
+import intl2 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import AvatarUtils from "AvatarUtils" /* 1416 */;
+import UserSettings from "UserSettings" /* 5011 */;
+import RecentAvatarUtils from "RecentAvatarUtils" /* 8649 */;
+import SpinAnimationDefault from "SpinAnimation" /* 16452 */;
+import UserProfileEditingAccessibilityUtils from "UserProfileEditingAccessibilityUtils" /* 16524 */;
+import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16529 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5102 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6434 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8640 */;
 import size from "module_2" /* 2 */;
 
 class EditableTileAvatarButtonBase {
@@ -41,7 +41,7 @@ class EditableTileAvatarButtonBase {
     const obj2 = { userId: user.id, image: avatarChange };
     const tmpResult = RecentAvatarUtils;
     const pendingAvatarSrc = tmpResult.getPendingAvatarSrc(obj2);
-    const AVATAR_SIZE_MAP = tmp(1187).AVATAR_SIZE_MAP;
+    const AVATAR_SIZE_MAP = tmp(1188).AVATAR_SIZE_MAP;
     if (null === avatarChange) {
       const tmpResult4 = AvatarUtils;
       defaultAvatarURL = tmpResult4.getDefaultAvatarURL(user.id, user.discriminator);
@@ -52,14 +52,14 @@ class EditableTileAvatarButtonBase {
       }
     }
     UserProfileEditableTileBaseDefault;
-    const intl = tmp(1112).intl;
+    const intl = tmp(1113).intl;
     const tmpResult5 = UserProfileEditingAccessibilityUtils;
     SpinAnimationDefault;
     if (tmp4) {
       tmp4 = enableSpinAnimation;
     }
     ({ source: tmpResult6.makeSource(defaultAvatarURL), size: native.AvatarSizes.XLARGE_72 });
-    const Avatar = tmp(1187).Avatar;
+    const Avatar = tmp(1188).Avatar;
     tmpResult6 = AvatarUtils;
     return <tmp9 accessibilityLabel={intl.string(intl2.t.lqaIxI)} accessibilityValue={tmpResult5.getAvatarAccessibleValue(avatarChange, user.avatar)} onPress={onPress}>{null}</tmp9>;
   }

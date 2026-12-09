@@ -1,15 +1,15 @@
-// Module ID: 17254
-// Function ID: 17255
+// Module ID: 17612
+// Function ID: 17613
 // Name: DeviceInfoSetting
-// Dependencies: [17253, 5058, 12030, 1112, 17255, 4926, 2]
+// Dependencies: [17611, 5143, 11776, 1113, 17613, 5011, 2]
 
-// Module 17254 (DeviceInfoSetting)
-import intl2 from "intl" /* 1112 */;
-import UserSettings from "UserSettings" /* 4926 */;
-import DeviceUtils from "DeviceUtils" /* 5058 */;
-import CopyClientInfoSetting from "CopyClientInfoSetting" /* 17253 */;
-import MobilePhoneSettingsIcon from "MobilePhoneSettingsIcon" /* 17255 */;
-import SettingBuilders from "SettingBuilders" /* 12030 */;
+// Module 17612 (DeviceInfoSetting)
+import intl2 from "intl" /* 1113 */;
+import UserSettings from "UserSettings" /* 5011 */;
+import DeviceUtils from "DeviceUtils" /* 5143 */;
+import CopyClientInfoSetting from "CopyClientInfoSetting" /* 17611 */;
+import MobilePhoneSettingsIcon from "MobilePhoneSettingsIcon" /* 17613 */;
+import SettingBuilders from "SettingBuilders" /* 11776 */;
 import size from "module_2" /* 2 */;
 
 let obj = {

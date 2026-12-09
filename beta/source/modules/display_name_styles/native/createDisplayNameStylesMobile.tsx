@@ -1,14 +1,14 @@
-// Module ID: 12069
-// Function ID: 12070
+// Module ID: 8406
+// Function ID: 8407
 // Name: createDisplayNameStylesMobile
-// Dependencies: [5102, 5013, 1388, 1398, 2]
+// Dependencies: [5187, 5098, 1389, 1399, 2]
 // Exports: createDisplayNameStylesMobile, getDisplayNameFontIdForMobileUser
 
-// Module 12069 (createDisplayNameStylesMobile)
-import DisplayNameFont from "DisplayNameFont" /* 1398 */;
-import AccessibilityStore from "AccessibilityStore" /* 5102 */;
-import GuildMemberStore from "GuildMemberStore" /* 5013 */;
-import UserStore from "UserStore" /* 1388 */;
+// Module 8406 (createDisplayNameStylesMobile)
+import DisplayNameFont from "DisplayNameFont" /* 1399 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/display_name_styles/native/createDisplayNameStylesMobile.tsx");
@@ -41,11 +41,11 @@ export function createDisplayNameStylesMobile(author, member) {
     }
   }
 }
-export function getDisplayNameFontIdForMobileUser(user, guildId) {
+export function getDisplayNameFontIdForMobileUser(user, guildId1) {
   if (null != user) {
     let member = null;
-    if (null != guildId) {
-      member = GuildMemberStore.getMember(guildId, user.id);
+    if (null != guildId1) {
+      member = GuildMemberStore.getMember(guildId1, user.id);
     }
     const displayNameStylesEnabled = AccessibilityStore.displayNameStylesEnabled;
     const currentUser = UserStore.getCurrentUser();

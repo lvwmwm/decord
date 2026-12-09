@@ -1,30 +1,30 @@
-// Module ID: 13818
-// Function ID: 13819
+// Module ID: 13683
+// Function ID: 13684
 // Name: AcceptInvite
-// Dependencies: [19, 17, 1071, 21, 5101, 575, 1655, 6203, 1256, 5665, 13819, 13820, 13823, 1414, 1449, 13828, 1496, 5788, 2]
+// Dependencies: [19, 17, 1071, 21, 5186, 575, 1658, 6802, 1257, 5699, 13684, 13685, 13688, 1416, 1451, 1499, 5904, 13693, 2]
 // Exports: default
 
-// Module 13818 (AcceptInvite)
+// Module 13683 (AcceptInvite)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1449 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import useToken from "useToken" /* 5665 */;
-import FastImageDefault from "FastImage" /* 5788 */;
-import Card_Card from "Card/Card" /* 6203 */;
-import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 13819 */;
-import InviteDetailsDefault from "InviteDetails" /* 13820 */;
-import InviteErrorDefault from "InviteError" /* 13823 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1451 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import useToken from "useToken" /* 5699 */;
+import Card_Card from "Card/Card" /* 6802 */;
+import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 13684 */;
+import InviteDetailsDefault from "InviteDetails" /* 13685 */;
+import InviteErrorDefault from "InviteError" /* 13688 */;
+import InviteBackgroundImage from "InviteBackgroundImage" /* 13693 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
-const module_1655 = _mod1655;
+const module_1658 = _mod1658;
 
 let StyleSheet;
 let c3;
@@ -101,7 +101,7 @@ function AcceptInviteCardComponent(invite) {
           tmp14Result = tmp14(tmp2Result, obj2);
         }
         const obj3 = { style: tmp.cardState, entering, exiting, children: tmp14Result };
-        return metroRequire(module_1655.View, obj3, LOADING);
+        return metroRequire(module_1658.View, obj3, LOADING);
       }
       const tmp18 = null != invite && LOADING === constants.ERROR;
       if (tmp18) {
@@ -125,21 +125,19 @@ obj3 = { marginVertical: 0, resizeMode: "cover" };
 let merged = Object.assign(StyleSheet.absoluteFillObject);
 obj4 = { position: "absolute", flex: 1, width: "90%", alignItems: "center", justifyContent: "center", padding: 0, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
 let closure_8 = createStyles(obj);
-let closure_9 = module_1655.createAnimatedComponent(Card_Card.Card);
+let closure_9 = module_1658.createAnimatedComponent(Card_Card.Card);
 const constants = { LOADING: 0, [0]: "LOADING", DETAILS: 1, [1]: "DETAILS", ERROR: 2, [2]: "ERROR" };
 const result = size.fileFinishedImporting("modules/accept_invite/native/AcceptInvite.tsx");
 
 export default function AcceptInvite(invite) {
-  let guildSplashSource;
   let height;
-  let items;
   let items1;
   let items2;
   let obj10;
-  let obj18;
+  let obj11;
+  let obj20;
   let obj3;
-  let obj7;
-  let obj9;
+  let tmp13Result;
   let width;
   invite = invite.invite;
   const merged = Object.assign(invite, Object.assign({ invite: 0 }));
@@ -155,29 +153,39 @@ export default function AcceptInvite(invite) {
   if (guild != null) {
     splash = guild.splash;
   }
-  if (null == splash) {
-    guildSplashSource = tmp3(13828);
-  } else {
+  let tmp7 = null;
+  if (null != splash) {
     ({ id: obj2.id, splash: obj2.splash } = guild);
     const obj4 = { id: null, splash: null, size: width * obj3.getDevicePixelRatio() };
     const getGuildSplashSource = AvatarUtilsDefault.getGuildSplashSource;
     AvatarUtilsDefault;
     obj3 = ImageLoaderUtils;
-    guildSplashSource = getGuildSplashSource(obj4);
+    const guildSplashSource = getGuildSplashSource(obj4);
+    tmp7 = null;
+    if (null != guildSplashSource) {
+      tmp7 = guildSplashSource;
+    }
   }
-  const obj5 = { style: items, children: items2 };
-  items = [tmp2.parentContainer, { height, width }];
-  const obj6 = { style: { height, width }, children: metroRequire(FastImageDefault, obj7) };
-  const layout = tmp3(13819)().layout;
-  obj7 = { source: guildSplashSource, style: items1 };
-  items1 = [tmp2.imageStyle, { height, width }];
+  const items = [tmp2.imageStyle, { height, width }];
+  const obj5 = { style: items1, children: items2 };
+  items1 = [tmp2.parentContainer, { height, width }];
+  const obj6 = { style: { height, width }, children: tmp13Result };
+  const layout = tmp3(13684)().layout;
+  const tmp11 = metroImportDefault;
+  if (null != tmp7) {
+    const obj7 = { source: tmp7, style: items };
+    tmp13Result = tmp13(tmp3(5904), obj7);
+  } else {
+    const obj8 = { style: items };
+    tmp13Result = tmp13(InviteBackgroundImage.InviteBackgroundImage, obj8);
+  }
   items2 = [metroRequire(React3, obj6), ];
-  const obj8 = { skipEntering: true, children: metroRequire(closure_9, obj9) };
-  obj9 = { style: tmp2.cardContainer, layout, children: metroRequire(React3, obj10) };
-  obj10 = { style: tmp2.cardContent, children: metroRequire(AcceptInviteCardComponent, obj18) };
-  obj18 = { invite };
-  const LayoutAnimationConfig = _mod1655.LayoutAnimationConfig;
+  const obj9 = { skipEntering: true, children: metroRequire(closure_9, obj10) };
+  obj10 = { style: tmp2.cardContainer, layout, children: metroRequire(React3, obj11) };
+  obj11 = { style: tmp2.cardContent, children: metroRequire(AcceptInviteCardComponent, obj20) };
+  obj20 = { invite };
+  const LayoutAnimationConfig = _mod1658.LayoutAnimationConfig;
   const merged1 = Object.assign(merged);
-  items2[1] = metroRequire(LayoutAnimationConfig, obj8);
-  return metroImportDefault(React3, obj5);
+  items2[1] = metroRequire(LayoutAnimationConfig, obj9);
+  return tmp11(React3, obj5);
 };

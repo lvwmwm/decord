@@ -1,13 +1,13 @@
-// Module ID: 9170
-// Function ID: 9171
+// Module ID: 9505
+// Function ID: 9506
 // Name: GenericIAPStore
-// Dependencies: [504, 12, 9171, 572, 2]
+// Dependencies: [504, 12, 8545, 572, 2]
 
-// Module 9170 (GenericIAPStore)
+// Module 9505 (GenericIAPStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import premium_ProductIds from "premium/ProductIds" /* 9171 */;
+import ProductIds from "ProductIds" /* 8545 */;
 import size from "module_2" /* 2 */;
 
 let c3 = null;
@@ -23,9 +23,9 @@ class GenericIAPStore extends Store {
     if (tmp) {
       const arr = _modDef12;
       tmp = arr.filter(c3, (identifier) => {
-        const GenericProductIds = premium_ProductIds.GenericProductIds;
+        const GenericProductIds = ProductIds.GenericProductIds;
         return GenericProductIds.includes(identifier.identifier);
-      }).length === premium_ProductIds.GenericProductIds.length;
+      }).length === ProductIds.GenericProductIds.length;
     }
     return tmp;
   }

@@ -1,21 +1,21 @@
-// Module ID: 19867
-// Function ID: 19868
+// Module ID: 20235
+// Function ID: 20236
 // Name: MultiAccountManagerNative
-// Dependencies: [13454, 1071, 3, 1088, 6188, 19868, 2121, 5278, 1107, 19869, 15, 13456, 8659, 5283, 5277, 5783, 1112, 19870, 2]
+// Dependencies: [13313, 1071, 3, 1088, 5755, 20236, 2124, 5363, 1108, 20237, 15, 13316, 8936, 15874, 5362, 5899, 1113, 20238, 2]
 
-// Module 19867 (MultiAccountManagerNative)
+// Module 20235 (MultiAccountManagerNative)
 import LoggerDefault from "Logger" /* 3 */;
 import fast_connect from "fast_connect" /* 15 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import intl2 from "intl" /* 1112 */;
-import asyncRequire from "asyncRequire" /* 2121 */;
-import RootNavigationRef from "RootNavigationRef" /* 5278 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5783 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
-import Constants2 from "Constants" /* 13454 */;
-import ArrowsLeftRightIcon from "ArrowsLeftRightIcon" /* 19870 */;
+import intl2 from "intl" /* 1113 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import RootNavigationRef from "RootNavigationRef" /* 5363 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5899 */;
+import Constants2 from "Constants" /* 13313 */;
+import ArrowsLeftRightIcon from "ArrowsLeftRightIcon" /* 20238 */;
 import Constants from "Constants" /* 1071 */;
-import MultiAccountManager from "MultiAccountManager" /* 19869 */;
+import MultiAccountManager from "MultiAccountManager" /* 20237 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -24,10 +24,10 @@ let _require;
 let closure_4;
 let hasOwnProperty;
 let tmp;
-const ComponentDispatchUtils = tmp(1107);
+const ComponentDispatchUtils = tmp(1108);
 function push() {
   obj = ModalActionCreatorsDefault;
-  obj.pushLazy(asyncRequire(19868, dependencyMap.paths), {}, c7);
+  obj.pushLazy(asyncRequire(20236, dependencyMap.paths), {}, c7);
   const tmp3 = c7;
   if (obj.cancelled) {
     const tmpResult = ModalActionCreatorsDefault;
@@ -108,7 +108,7 @@ class MultiAccountManagerNative extends MultiAccountManager {
       const MobileHomeDrawerExperiment = require("HomeDrawerExperiment").MobileHomeDrawerExperiment;
       const tmp6 = _require;
       if (MobileHomeDrawerExperiment.getConfig({ location: "multi-account" }).enableHome) {
-        const tmp6Result = tmp6(5277);
+        const tmp6Result = tmp6(5362);
         tmp6Result.setHomeDrawerState(false);
       }
     }

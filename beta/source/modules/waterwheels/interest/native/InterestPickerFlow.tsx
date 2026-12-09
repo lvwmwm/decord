@@ -1,14 +1,14 @@
-// Module ID: 19899
-// Function ID: 19900
+// Module ID: 20267
+// Function ID: 20268
 // Name: InterestPickerFlow
-// Dependencies: [32, 19, 1071, 21, 19895, 19900, 18114, 1257, 19902, 18116, 1112, 2675, 2]
+// Dependencies: [32, 19, 1071, 21, 20263, 20268, 18473, 18470, 1258, 20270, 18475, 1113, 2682, 2]
 // Exports: default
 
-// Module 19899 (InterestPickerFlow)
+// Module 20267 (InterestPickerFlow)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import InterestPickerCatalogs from "InterestPickerCatalogs" /* 18114 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import InterestPickerCatalogs from "InterestPickerCatalogs" /* 18470 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -17,26 +17,31 @@ const AnalyticEvents = Constants.AnalyticEvents;
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/waterwheels/interest/native/InterestPickerFlow.tsx");
 
-export default function InterestPickerFlow(arm) {
+export default function InterestPickerFlow(onComplete) {
+  let arm;
+  let discoverEnabled;
   let intl;
-  let intl2;
-  let obj4;
-  let tmp16;
-  arm = arm.arm;
-  const onComplete = arm.onComplete;
+  let obj5;
+  let string;
+  let tmp17Result;
+  let tmp23;
+  ({ arm, discoverEnabled } = onComplete);
+  onComplete = onComplete.onComplete;
   let getPicks;
   let first;
-  let tmp = arm;
+  arm = undefined;
+  let memo;
+  let tmp = discoverEnabled;
   const tmp2 = getPicks;
-  const catalog = arm.catalog;
-  let obj = arm(getPicks[4]);
+  const catalog = onComplete.catalog;
+  let obj = discoverEnabled(getPicks[4]);
   const interestPickerPicks = obj.useInterestPickerPicks();
   getPicks = interestPickerPicks.getPicks;
   const setPicks = interestPickerPicks.setPicks;
   let tmp4 = setPicks(first.useState("picker"), 2);
   first = tmp4[0];
   let closure_5 = tmp4[1];
-  const first1 = setPicks(first.useState(arm(getPicks[5]).createInterestGuildsResource), 1)[0];
+  const first1 = setPicks(first.useState(discoverEnabled(getPicks[5]).createInterestGuildsResource), 1)[0];
   const ref = first.useRef(false);
   const ref2 = first.useRef(0);
   const ref3 = first.useRef(0);
@@ -48,13 +53,16 @@ export default function InterestPickerFlow(arm) {
   }, []);
   const callback2 = first.useCallback(() => ref3.current, []);
   const ref4 = first.useRef(0);
+  if (discoverEnabled) {
+    arm = tmp(tmp2[6]).DISCOVER_PICKER_ARM;
+  }
   let items = [arm];
-  const memo = first.useMemo(() => {
+  memo = obj2.useMemo(() => {
     const obj = { arm, catalog_version: InterestPickerCatalogs.INTEREST_PICKER_CATALOG_VERSION };
     return obj;
   }, items);
-  const items1 = [first, memo];
-  const effect = first.useEffect(() => {
+  let items1 = [first, memo];
+  const effect = obj2.useEffect(() => {
     if ("picker" === first) {
       const _Date = Date;
       ref4.current = Date.now();
@@ -63,9 +71,9 @@ export default function InterestPickerFlow(arm) {
     }
   }, items1);
   const items2 = [first1];
-  const effect1 = first.useEffect(() => () => first1.dispose(), items2);
+  const effect1 = obj2.useEffect(() => () => first1.dispose(), items2);
   if ("guilds" === first) {
-    const obj2 = {
+    const obj3 = {
       analyticsContext: memo,
       onRowSeen: callback1,
       getMaxRowSeen: callback2,
@@ -85,15 +93,15 @@ export default function InterestPickerFlow(arm) {
           }
         }
     };
-    const tmp15 = onComplete(tmp2[8]);
-    tmp16 = first1(tmp15, obj2);
+    const tmp16 = onComplete(tmp2[9]);
+    tmp17Result = first1(tmp16, obj3);
   } else {
-    const obj3 = {
+    const obj4 = {
       catalog,
-      performanceContext: obj4,
+      performanceContext: obj5,
       onRowSeen: callback,
-      title: intl.string(onComplete(tmp2[11])["5MUKTF"]),
-      subtitle: intl2.string(onComplete(tmp2[11])["z/57xV"]),
+      title: intl.string(onComplete(tmp2[12])["5MUKTF"]),
+      subtitle: string(discoverEnabled ? tmp23.JHGKEA : tmp23.g99NWl),
       minSelection: 1,
       initialSelection: getPicks(),
       onGameToggle(game_id, grid_position, selected) {
@@ -119,9 +127,19 @@ export default function InterestPickerFlow(arm) {
           AnalyticsUtilsDefault;
           const merged = Object.assign(memo);
           track(WATERWHEELS_INTEREST_PICKER_CONTINUE, obj);
-          setPicks(pick_ids);
-          first1.setPicks(pick_ids);
-          closure_5("guilds");
+          const tmp4 = discoverEnabled;
+          if (tmp4) {
+            if (!ref.current) {
+              tmp11.current = true;
+              setPicks(pick_ids);
+              first1.dispose();
+              onComplete(pick_ids, false);
+            }
+          } else {
+            setPicks(pick_ids);
+            first1.setPicks(pick_ids);
+            closure_5("guilds");
+          }
         },
       onSkip() {
           const items = [];
@@ -131,17 +149,29 @@ export default function InterestPickerFlow(arm) {
           AnalyticsUtilsDefault;
           const merged = Object.assign(memo);
           track(WATERWHEELS_INTEREST_PICKER_SKIP, obj);
-          setPicks([]);
-          const popular = first1.loadPopular();
-          closure_5("guilds");
+          const items1 = [];
+          if (discoverEnabled) {
+            if (!ref.current) {
+              tmp10.current = true;
+              setPicks(items1);
+              first1.dispose();
+              onComplete(items1, true);
+            }
+          } else {
+            setPicks(items1);
+            const popular = first1.loadPopular();
+            closure_5("guilds");
+          }
         }
     };
-    obj4 = { surface: "onboarding" };
-    const tmp19 = onComplete(tmp2[9]);
+    obj5 = { surface: "onboarding" };
+    const tmp19 = onComplete(tmp2[10]);
     let merged = Object.assign(memo);
-    intl = tmp(tmp2[10]).intl;
-    intl2 = tmp(tmp2[10]).intl;
-    tmp16 = first1(tmp19, obj3);
+    intl = tmp(tmp2[11]).intl;
+    const intl2 = tmp(tmp2[11]).intl;
+    string = intl2.string;
+    tmp23 = onComplete(tmp2[12]);
+    tmp17Result = first1(tmp19, obj4);
   }
-  return tmp16;
+  return tmp17Result;
 };

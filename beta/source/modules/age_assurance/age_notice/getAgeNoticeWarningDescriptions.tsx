@@ -1,14 +1,14 @@
-// Module ID: 6893
-// Function ID: 6894
+// Module ID: 5852
+// Function ID: 5853
 // Name: getAgeNoticeWarningDescriptions
-// Dependencies: [6894, 1112, 6895, 3551, 2]
+// Dependencies: [5853, 1113, 5854, 3594, 2]
 // Exports: getAgeNoticeServerDescriptions, getAgeNoticeWarningDescriptions
 
-// Module 6893 (getAgeNoticeWarningDescriptions)
-import intl6 from "intl" /* 1112 */;
-import _modDef3551 from "module_3551" /* 3551 */;
-import AgeNoticeExperiment from "AgeNoticeExperiment" /* 6895 */;
-import AgeNoticeConstants from "AgeNoticeConstants" /* 6894 */;
+// Module 5852 (getAgeNoticeWarningDescriptions)
+import intl6 from "intl" /* 1113 */;
+import _modDef3594 from "module_3594" /* 3594 */;
+import AgeNoticeExperiment from "AgeNoticeExperiment" /* 5854 */;
+import AgeNoticeConstants from "AgeNoticeConstants" /* 5853 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -33,23 +33,23 @@ export function getAgeNoticeWarningDescriptions(tmp4Result, guildName) {
   if (obj.isAgeNoticeEnabled(tmp)) {
     let tmp7;
     const obj2 = { adult: null, teen: null, unverified: null };
-    const intl = tmp2(1112).intl;
+    const intl = tmp2(1113).intl;
     if (tmp4Result) {
       obj2.adult = intl.string(intl6.t.fp3xf5);
-      const intl4 = tmp2(1112).intl;
+      const intl4 = tmp2(1113).intl;
       obj2.teen = intl4.string(intl6.t.dqC1w2);
-      const intl5 = tmp2(1112).intl;
+      const intl5 = tmp2(1113).intl;
       obj2.unverified = intl5.string(intl6.t.qiLic6);
       tmp7 = obj2;
     } else {
       const obj3 = { guildName };
-      obj2.adult = intl.formatToPlainString(_modDef3551.iK0n30, obj3);
-      const intl2 = tmp2(1112).intl;
+      obj2.adult = intl.formatToPlainString(_modDef3594.iK0n30, obj3);
+      const intl2 = tmp2(1113).intl;
       const obj4 = { guildName };
-      obj2.teen = intl2.formatToPlainString(_modDef3551.ezJA0R, obj4);
-      const intl3 = tmp2(1112).intl;
+      obj2.teen = intl2.formatToPlainString(_modDef3594.ezJA0R, obj4);
+      const intl3 = tmp2(1113).intl;
       const obj5 = { guildName };
-      obj2.unverified = intl3.formatToPlainString(_modDef3551.h4HbnI, obj5);
+      obj2.unverified = intl3.formatToPlainString(_modDef3594.h4HbnI, obj5);
       tmp7 = obj2;
     }
     tmp4 = tmp7;

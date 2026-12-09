@@ -1,22 +1,22 @@
-// Module ID: 19778
-// Function ID: 19779
+// Module ID: 20152
+// Function ID: 20153
 // Name: DmSettingsUpsellActionSheet
-// Dependencies: [19, 17, 4972, 21, 5101, 575, 504, 19775, 19779, 7604, 5788, 11898, 5692, 1112, 7110, 5699, 7409, 4926, 5783, 5315, 15380, 2]
+// Dependencies: [19, 17, 5057, 21, 5186, 575, 504, 20149, 20153, 7651, 5904, 11641, 5708, 1113, 6651, 5722, 7308, 5011, 5899, 5617, 15263, 2]
 // Exports: default
 
-// Module 19778 (DmSettingsUpsellActionSheet)
+// Module 20152 (DmSettingsUpsellActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import UserSettings from "UserSettings" /* 4926 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7409 */;
-import openGuildActionSheetDefault from "openGuildActionSheet" /* 15380 */;
-import DmSettingsUpsellManager from "DmSettingsUpsellManager" /* 19775 */;
-import DmSettingsUpsellUtils from "DmSettingsUpsellUtils" /* 19779 */;
+import UserSettings from "UserSettings" /* 5011 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7308 */;
+import openGuildActionSheetDefault from "openGuildActionSheet" /* 15263 */;
+import DmSettingsUpsellManager from "DmSettingsUpsellManager" /* 20149 */;
+import DmSettingsUpsellUtils from "DmSettingsUpsellUtils" /* 20153 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4972 */;
+import GuildStore from "GuildStore" /* 5057 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -66,30 +66,30 @@ export default function DmSettingsUpsellActionSheet(guildId) {
   if (null != stateFromStores) {
     let obj2 = { startExpanded: true, children: closure_7(View, obj3) };
     obj3 = { style: tmp.container, children: items2 };
-    const ActionSheet = tmp2(7604).ActionSheet;
-    let obj4 = { source: stateFromStores(11898), style: tmp.headerImage };
-    const tmp11 = stateFromStores(5788);
+    const ActionSheet = tmp2(7651).ActionSheet;
+    let obj4 = { source: stateFromStores(11641), style: tmp.headerImage };
+    const tmp11 = stateFromStores(5904);
     items2 = [closure_6(tmp11, obj4), , , , , , ];
-    const obj5 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.title, children: intl.string(guildId(1112).t.w2BvnL) };
-    const Text = tmp2(5692).Text;
-    intl = tmp2(1112).intl;
+    const obj5 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.title, children: intl.string(guildId(1113).t.w2BvnL) };
+    const Text = tmp2(5708).Text;
+    intl = tmp2(1113).intl;
     items2[1] = closure_6(Text, obj5);
-    const obj6 = { variant: "body-md/normal", color: "text-default", style: tmp.body, children: intl2.format(guildId(1112).t.Depjkv, obj7) };
-    const Text2 = tmp2(5692).Text;
-    intl2 = tmp2(1112).intl;
+    const obj6 = { variant: "body-md/normal", color: "text-default", style: tmp.body, children: intl2.format(guildId(1113).t.Depjkv, obj7) };
+    const Text2 = tmp2(5708).Text;
+    intl2 = tmp2(1113).intl;
     obj7 = { guild_name: stateFromStores.name };
     items2[2] = closure_6(Text2, obj6);
     const obj8 = { style: tmp.guildContainer, children: items3 };
-    const obj9 = { variant: "body-sm/medium", color: "text-default", children: intl3.string(guildId(1112).t.KPB2iw) };
-    const Text3 = tmp2(5692).Text;
-    intl3 = tmp2(1112).intl;
+    const obj9 = { variant: "body-sm/medium", color: "text-default", children: intl3.string(guildId(1113).t.KPB2iw) };
+    const Text3 = tmp2(5708).Text;
+    intl3 = tmp2(1113).intl;
     items3 = [closure_6(Text3, obj9), ];
     const obj10 = { style: tmp.guildInfo, children: items4 };
-    const obj11 = { guild: stateFromStores, size: guildId(7110).GuildIconSizes.SMALL_32 };
-    const tmp12 = stateFromStores(7110);
+    const obj11 = { guild: stateFromStores, size: guildId(6651).GuildIconSizes.SMALL_32 };
+    const tmp12 = stateFromStores(6651);
     items4 = [closure_6(tmp12, obj11), ];
     const obj12 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: stateFromStores.name };
-    items4[1] = closure_6(guildId(5692).Text, obj12);
+    items4[1] = closure_6(guildId(5708).Text, obj12);
     items3[1] = closure_7(View, obj10);
     items2[3] = closure_7(View, obj8);
     const obj13 = {
@@ -113,10 +113,10 @@ export default function DmSettingsUpsellActionSheet(guildId) {
           const obj4 = DmSettingsUpsellUtils;
           obj4.trackEvent(DmSettingsUpsellUtils.DmUpsellActionTypes.MODAL_DISABLED_DMS, guildId);
         },
-      text: intl4.string(guildId(1112).t.TD7iUx)
+      text: intl4.string(guildId(1113).t.TD7iUx)
     };
-    const Button = tmp2(5699).Button;
-    intl4 = tmp2(1112).intl;
+    const Button = tmp2(5722).Button;
+    intl4 = tmp2(1113).intl;
     items2[4] = closure_6(Button, obj13);
     const obj14 = {
       size: "lg",
@@ -127,14 +127,14 @@ export default function DmSettingsUpsellActionSheet(guildId) {
           const obj2 = DmSettingsUpsellUtils;
           obj2.trackEvent(DmSettingsUpsellUtils.DmUpsellActionTypes.MODAL_DISMISSED, guildId);
         },
-      text: intl5.string(guildId(1112).t.PsWbcp)
+      text: intl5.string(guildId(1113).t.PsWbcp)
     };
-    const Button2 = tmp2(5699).Button;
-    intl5 = tmp2(1112).intl;
+    const Button2 = tmp2(5722).Button;
+    intl5 = tmp2(1113).intl;
     items2[5] = closure_6(Button2, obj14);
-    const obj15 = { variant: "body-xs/normal", style: tmp.footer, children: intl6.format(guildId(1112).t.IzZxXW, obj16) };
-    const Text4 = tmp2(5692).Text;
-    intl6 = tmp2(1112).intl;
+    const obj15 = { variant: "body-xs/normal", style: tmp.footer, children: intl6.format(guildId(1113).t.IzZxXW, obj16) };
+    const Text4 = tmp2(5708).Text;
+    intl6 = tmp2(1113).intl;
     obj16 = {
       onClick: function handleGotoServerPrivacySettings() {
           if (null != stateFromStores) {

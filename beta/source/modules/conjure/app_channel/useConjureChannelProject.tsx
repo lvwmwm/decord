@@ -1,17 +1,15 @@
-// Module ID: 11615
-// Function ID: 11616
+// Module ID: 13787
+// Function ID: 13788
 // Name: useConjureChannelProject
-// Dependencies: [19, 5013, 4972, 5033, 6992, 1071, 7660, 504, 7725, 11, 6993, 2]
+// Dependencies: [5098, 5057, 5118, 5370, 1071, 7679, 504, 11, 5371, 2]
 // Exports: default
 
-// Module 11615 (useConjureChannelProject)
+// Module 13787 (useConjureChannelProject)
 import Constants from "Constants" /* 1071 */;
-import ConjureProjectStore2 from "ConjureProjectStore" /* 6992 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7725 */;
-import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5013 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import PermissionStore from "PermissionStore" /* 5033 */;
+import ConjureProjectStore2 from "ConjureProjectStore" /* 5370 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
 import size from "module_2" /* 2 */;
 
 const ConjureProjectStore = ConjureProjectStore2;
@@ -21,13 +19,13 @@ const Permissions = Constants.Permissions;
 let result = size.fileFinishedImporting("modules/conjure/app_channel/useConjureChannelProject.tsx");
 
 export default function useConjureChannelProject(guild_id) {
+  let stateFromStores;
   let stateFromStoresArray;
-  let tmp = require;
-  const tmp2 = guild_id;
+  const tmp = require;
+  const tmp2 = stateFromStores;
   let obj = require("ConjureUtils");
   const conjureChannelAppIdResult = obj.conjureChannelAppId(guild_id);
   require = conjureChannelAppIdResult;
-  let closure_1 = tmp4;
   guild_id = undefined;
   if (guild_id != null) {
     guild_id = guild_id.guild_id;
@@ -37,8 +35,8 @@ export default function useConjureChannelProject(guild_id) {
   }
   let items = [GuildStore, PermissionStore];
   const items1 = [guild_id];
-  const tmpResult = tmp(tmp2[7]);
-  const stateFromStores = tmpResult.useStateFromStores(items, () => {
+  const tmpResult = tmp(tmp2[6]);
+  stateFromStores = tmpResult.useStateFromStores(items, () => {
     let guild = null;
     if (null != guild_id) {
       guild = GuildStore.getGuild(tmp);
@@ -48,7 +46,7 @@ export default function useConjureChannelProject(guild_id) {
   }, items1);
   const items2 = [stateFromStoresArray];
   const items3 = [guild_id];
-  const tmpResult3 = tmp(tmp2[7]);
+  const tmpResult3 = tmp(tmp2[6]);
   stateFromStoresArray = tmpResult3.useStateFromStoresArray(items2, () => {
     let items;
     if (null != guild_id) {
@@ -66,19 +64,10 @@ export default function useConjureChannelProject(guild_id) {
     }
     return items;
   }, items3);
-  const items4 = [tmp4, conjureChannelAppIdResult, guild_id, stateFromStores, stateFromStoresArray];
-  const effect = stateFromStores.useEffect(() => {
-    const tmp = closure_1 && null != require;
-    if (tmp) {
-      const listProjects = ConjureActionCreators.listProjects;
-      ConjureActionCreators;
-      listProjects(guild_id);
-    }
-  }, items4);
-  const items5 = [ConjureProjectStore];
-  const items6 = [conjureChannelAppIdResult, stateFromStores, stateFromStoresArray, guild_id];
-  const tmpResult4 = tmp(tmp2[7]);
-  return tmpResult4.useStateFromStores(items5, () => {
+  const items4 = [ConjureProjectStore];
+  const items5 = [conjureChannelAppIdResult, stateFromStores, stateFromStoresArray, guild_id];
+  const tmpResult4 = tmp(tmp2[6]);
+  return tmpResult4.useStateFromStores(items4, () => {
     let result1;
     if (null == result1) {
       return null;
@@ -88,7 +77,7 @@ export default function useConjureChannelProject(guild_id) {
         if (!isProjectOwner(result)) {
           result1 = null;
           if (null != guild_id) {
-            const obj = closure_1(guild_id[9]);
+            const obj = guild_id(stateFromStores[7]);
             result1 = obj.castGuildIdAsEveryoneGuildRoleId(tmp2);
           }
           let prop = result.collaborator_role_ids;
@@ -113,5 +102,5 @@ export default function useConjureChannelProject(guild_id) {
       }
       return result;
     }
-  }, items6);
+  }, items5);
 };

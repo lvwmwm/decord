@@ -1,11 +1,11 @@
-// Module ID: 15085
-// Function ID: 15086
+// Module ID: 15795
+// Function ID: 15796
 // Name: UserProfileAddableWidgetCategories
-// Dependencies: [6232, 2]
+// Dependencies: [7791, 2]
 // Exports: partitionAddableWidgets
 
-// Module 15085 (UserProfileAddableWidgetCategories)
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 6232 */;
+// Module 15795 (UserProfileAddableWidgetCategories)
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7791 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/UserProfileAddableWidgetCategories.tsx");

@@ -1,10 +1,10 @@
-// Module ID: 16021
-// Function ID: 16022
+// Module ID: 16362
+// Function ID: 16363
 // Name: AbstractFramePoolManager
-// Dependencies: [32, 16022, 2]
+// Dependencies: [32, 16363, 2]
 
-// Module 16021 (AbstractFramePoolManager)
-import FrameStackLevel from "FrameStackLevel" /* 16022 */;
+// Module 16362 (AbstractFramePoolManager)
+import FrameStackLevel from "FrameStackLevel" /* 16363 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -55,9 +55,9 @@ class AbstractFramePoolManager {
     this.clearTargets(id);
     this.emitChange();
   }
-  getFrameEntry(arg0) {
+  getFrameEntry(frameId) {
     const entries = this.entries;
-    let value = entries.get(arg0);
+    let value = entries.get(frameId);
     if (value == null) {
       value = null;
     }

@@ -1,26 +1,26 @@
-// Module ID: 10074
-// Function ID: 10075
+// Module ID: 9856
+// Function ID: 9857
 // Name: ChannelCallModal
-// Dependencies: [32, 19, 6991, 4950, 10068, 10069, 10075, 1071, 21, 10072, 10076, 5277, 10081, 10315, 10078, 10316, 1655, 1708, 5286, 13887, 504, 1496, 10077, 13888, 6437, 6438, 13899, 8508, 5361, 10190, 2]
+// Dependencies: [32, 19, 5380, 5035, 9850, 9851, 9857, 1071, 21, 9854, 9858, 5362, 9868, 14277, 9865, 14278, 1658, 1711, 5773, 14473, 504, 1499, 9859, 14474, 7610, 7637, 14485, 9053, 6967, 10824, 2]
 
-// Module 10074 (ChannelCallModal)
+// Module 9856 (ChannelCallModal)
 import Constants2 from "Constants" /* 1071 */;
-import _mod1708 from "module_1708" /* 1708 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5277 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8508 */;
-import ChannelCallConstants from "ChannelCallConstants" /* 10069 */;
-import VoiceChatHooks from "VoiceChatHooks" /* 10072 */;
-import RevealProvider from "RevealProvider" /* 10076 */;
-import CameraPreviewDefault from "CameraPreview" /* 10081 */;
-import ChannelCallModalManagerDefault from "ChannelCallModalManager" /* 10315 */;
-import ChannelCallNavigatorDefault from "ChannelCallNavigator" /* 10316 */;
-import RouteManagerUtils from "RouteManagerUtils" /* 13888 */;
+import _mod1711 from "module_1711" /* 1711 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5362 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9053 */;
+import ChannelCallConstants from "ChannelCallConstants" /* 9851 */;
+import VoiceChatHooks from "VoiceChatHooks" /* 9854 */;
+import RevealProvider from "RevealProvider" /* 9858 */;
+import CameraPreviewDefault from "CameraPreview" /* 9868 */;
+import ChannelCallModalManagerDefault from "ChannelCallModalManager" /* 14277 */;
+import ChannelCallNavigatorDefault from "ChannelCallNavigator" /* 14278 */;
+import RouteManagerUtils from "RouteManagerUtils" /* 14474 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6991 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import ChannelCallStore from "ChannelCallStore" /* 10068 */;
-import Constants from "Constants" /* 10075 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5380 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import ChannelCallStore from "ChannelCallStore" /* 9850 */;
+import Constants from "Constants" /* 9857 */;
 import Fragment from "Fragment" /* 21 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -219,7 +219,7 @@ let closure_30 = react.memo(function SwipeableCallModal(channelId) {
       let c0;
       let c1;
       [tmp9, tmp10, tmp11] = items;
-      const obj = _mod1708;
+      const obj = _mod1711;
       class ChannelCallModalTsx4 {
         constructor() {
           result = closure_0.set(-closure_1);
@@ -231,7 +231,7 @@ let closure_30 = react.memo(function SwipeableCallModal(channelId) {
       ChannelCallModalTsx4.__workletHash = 17212390568465;
       ChannelCallModalTsx4.__initData = tmp9;
       obj.scheduleOnUI(ChannelCallModalTsx4);
-      const tmp3Result = _mod1708;
+      const tmp3Result = _mod1711;
       tmp3Result.scheduleOnRN(RouteManagerUtils.transitionToVoiceRoute, guildId, channelId);
     }
   }, items4);

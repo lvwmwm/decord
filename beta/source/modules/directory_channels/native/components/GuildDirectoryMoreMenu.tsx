@@ -1,19 +1,19 @@
-// Module ID: 13328
-// Function ID: 13329
+// Module ID: 13186
+// Function ID: 13187
 // Name: GuildDirectoryMoreMenu
-// Dependencies: [19, 21, 13322, 13329, 6105, 1112, 13331, 1187, 8250, 9683, 5808, 9850, 9125, 8002, 7803, 575, 2]
+// Dependencies: [19, 21, 13180, 13187, 5616, 1113, 13189, 1188, 8253, 9988, 5924, 11094, 9989, 8039, 7849, 575, 2]
 // Exports: default
 
-// Module 13328 (GuildDirectoryMoreMenu)
+// Module 13186 (GuildDirectoryMoreMenu)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import intl5 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6105 */;
-import ReportModals from "ReportModals" /* 8250 */;
-import useCanManageGuildDirectoryEntryDefault from "useCanManageGuildDirectoryEntry" /* 13322 */;
-import GuildDirectoryEditDescriptionModalActionCreatorsDefault from "GuildDirectoryEditDescriptionModalActionCreators" /* 13329 */;
-import GuildDirectoryActionCreatorsAll from "GuildDirectoryActionCreators" /* 13331 */;
+import intl5 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5616 */;
+import ReportModals from "ReportModals" /* 8253 */;
+import useCanManageGuildDirectoryEntryDefault from "useCanManageGuildDirectoryEntry" /* 13180 */;
+import GuildDirectoryEditDescriptionModalActionCreatorsDefault from "GuildDirectoryEditDescriptionModalActionCreators" /* 13187 */;
+import GuildDirectoryActionCreatorsAll from "GuildDirectoryActionCreators" /* 13189 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -32,8 +32,8 @@ export default function GuildDirectoryMoreMenu(entry) {
   ({ isEntryAdmin, canRemove } = tmp2);
   if (tmp2.canEdit) {
     let obj = {
-      label: intl.string(entry(1112).t.XnuOvN),
-      IconComponent: entry(9683).PencilIcon,
+      label: intl.string(entry(1113).t.XnuOvN),
+      IconComponent: entry(9988).PencilIcon,
       action: function handleEdit() {
           const obj = GuildDirectoryEditDescriptionModalActionCreatorsDefault;
           const obj2 = { entry };
@@ -41,13 +41,13 @@ export default function GuildDirectoryMoreMenu(entry) {
         }
     };
     const push = items.push;
-    intl = entry(1112).intl;
+    intl = entry(1113).intl;
     push(obj);
   }
   if (canRemove) {
     let obj2 = {
-      label: intl2.string(entry(1112).t.KUxYWH),
-      IconComponent: entry(5808).TrashIcon,
+      label: intl2.string(entry(1113).t.KUxYWH),
+      IconComponent: entry(5924).TrashIcon,
       variant: "destructive",
       action: function handleRemove() {
           let intl;
@@ -82,26 +82,26 @@ export default function GuildDirectoryMoreMenu(entry) {
         }
     };
     const push2 = items.push;
-    intl2 = entry(1112).intl;
+    intl2 = entry(1113).intl;
     push2(obj2);
   }
   if (!isEntryAdmin) {
     const push3 = items.push;
     const obj3 = {
-      label: intl3.string(entry(1112).t.Aen9eh),
-      IconComponent: entry(9850).FlagIcon,
+      label: intl3.string(entry(1113).t.Aen9eh),
+      IconComponent: entry(11094).FlagIcon,
       variant: "destructive",
       action: function handleReport() {
           const obj = ReportModals;
           const result = obj.showReportModalForGuildDirectoryEntry(entry);
         }
     };
-    intl3 = entry(1112).intl;
+    intl3 = entry(1113).intl;
     push3(obj3);
   }
   let tmp9 = null;
   if (0 !== items.length) {
-    tmp9 = jsx(entry(9125).ContextMenu, {
+    tmp9 = jsx(entry(9989).ContextMenu, {
       items,
       children(ref) {
           ref = ref.ref;

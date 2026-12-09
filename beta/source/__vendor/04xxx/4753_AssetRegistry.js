@@ -1,10 +1,10 @@
 // Module ID: 4753
 // Function ID: 4754
 // Name: AssetRegistry
-// Dependencies: [1118]
+// Dependencies: [1119]
 
 // Module 4753 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1118 */;
+import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy91c2VyX3NldHRpbmdzL2Nvbm5lY3RlZF9hcHBz", scales: [1], hash: "061e6d431ca2e43877ef7bd1874de726", name: "no.messages.061e6d431ca2e43877ef7bd1874de726.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/hexagon_campaign", scales: [1], hash: "29581e1de7d4a922ab5eac13e54b4dda", name: "HexagonCampaign.compiled.messages", type: "jsona" });

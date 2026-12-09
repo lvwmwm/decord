@@ -1,14 +1,14 @@
-// Module ID: 14503
-// Function ID: 14504
+// Module ID: 8560
+// Function ID: 8561
 // Name: VoiceSessionSystemMessage
-// Dependencies: [4950, 10685, 12068, 10682, 1112, 14439, 14440, 2]
+// Dependencies: [5035, 8424, 8403, 8561, 1113, 8405, 8407, 2]
 // Exports: createVoiceSessionSystemMessage
 
-// Module 14503 (VoiceSessionSystemMessage)
-import getHumanizedCallDurationDefault from "getHumanizedCallDuration" /* 10685 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12068 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14439 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
+// Module 8560 (VoiceSessionSystemMessage)
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8403 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8405 */;
+import getHumanizedCallDurationDefault from "getHumanizedCallDuration" /* 8424 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -40,17 +40,17 @@ export function createVoiceSessionSystemMessage(message) {
     return obj;
   });
   if (null == tmp3) {
-    const intl = tmp4(1112).intl;
+    const intl = tmp4(1113).intl;
     const formatToParts = intl.formatToParts;
     const obj3 = { username: messageAuthorWithProcessedColor.nick, usernameOnClick: formatUsernameOnClickDefault(obj4) };
-    const HzBfIN = tmp4(1112).t.HzBfIN;
+    const HzBfIN = tmp4(1113).t.HzBfIN;
     obj4 = { message, author: messageAuthorWithProcessedColor, roleStyle };
     formatToPartsResult = formatToParts(HzBfIN, obj3);
   } else {
-    const intl2 = tmp4(1112).intl;
+    const intl2 = tmp4(1113).intl;
     const formatToParts2 = intl2.formatToParts;
     const obj5 = { userCount: mapped.length + 1, username: messageAuthorWithProcessedColor.nick, usernameOnClick: formatUsernameOnClickDefault(obj6), username2: nick, username2OnClick: tmp7, username3: nick1, username3OnClick: tmp10, otherCount: mapped.length - 1, duration: tmp3 };
-    const atbXuX = tmp4(1112).t.atbXuX;
+    const atbXuX = tmp4(1113).t.atbXuX;
     const first = mapped[0];
     nick = undefined;
     obj6 = { message, author: messageAuthorWithProcessedColor, roleStyle };
@@ -60,7 +60,7 @@ export function createVoiceSessionSystemMessage(message) {
     tmp7 = undefined;
     if (null != mapped[0]) {
       const obj7 = { userId: mapped[0].user.id, message, author: mapped[0].messageAuthor, roleStyle };
-      tmp7 = tmp(14439)(obj7);
+      tmp7 = tmp(8405)(obj7);
     }
     nick1 = undefined;
     if (mapped[1] != null) {
@@ -69,11 +69,11 @@ export function createVoiceSessionSystemMessage(message) {
     tmp10 = undefined;
     if (null != mapped[1]) {
       const obj8 = { userId: mapped[1].user.id, message, author: mapped[1].messageAuthor, roleStyle };
-      tmp10 = tmp(14439)(obj8);
+      tmp10 = tmp(8405)(obj8);
     }
     formatToPartsResult = formatToParts2(atbXuX, obj5);
   }
   const obj9 = { content: formatToPartsResult };
-  const merged = Object.assign(tmp(14440)(message));
+  const merged = Object.assign(tmp(8407)(message));
   return obj9;
 }

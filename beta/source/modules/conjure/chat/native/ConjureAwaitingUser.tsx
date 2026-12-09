@@ -1,18 +1,18 @@
-// Module ID: 18583
-// Function ID: 18584
+// Module ID: 18948
+// Function ID: 18949
 // Name: ConjureAwaitingUser
-// Dependencies: [19, 5102, 21, 575, 5101, 18582, 504, 1655, 5311, 2]
+// Dependencies: [19, 5187, 21, 575, 5186, 18947, 504, 1658, 5734, 2]
 // Exports: ConjureAwaitingPulseRing
 
-// Module 18583 (ConjureAwaitingUser)
+// Module 18948 (ConjureAwaitingUser)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import timing_timing from "timing/timing" /* 5311 */;
-import ConjureNativeCardSurface from "ConjureNativeCardSurface" /* 18582 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import timing_timing from "timing/timing" /* 5734 */;
+import ConjureNativeCardSurface from "ConjureNativeCardSurface" /* 18947 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5102 */;
-import createStyles from "createStyles" /* 5101 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -35,7 +35,7 @@ export function ConjureAwaitingPulseRing() {
   let obj = stateFromStores(504);
   const items = [AccessibilityStore];
   stateFromStores = obj.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
-  let obj2 = stateFromStores(1655);
+  let obj2 = stateFromStores(1658);
   const sharedValue = obj2.useSharedValue(0);
   const items1 = [sharedValue, stateFromStores];
   const effect = react.useEffect(() => {
@@ -43,17 +43,17 @@ export function ConjureAwaitingPulseRing() {
     let fn;
     const tmp = stateFromStores;
     if (tmp) {
-      const obj2 = _mod1655;
+      const obj2 = _mod1658;
       obj2.cancelAnimation(sharedValue);
       const result = sharedValue.set(0);
     } else {
       set = sharedValue.set;
-      const withRepeat = _mod1655.withRepeat;
-      _mod1655;
-      let obj = { duration: 1000, easing: Easing.inOut(_mod1655.Easing.ease) };
+      const withRepeat = _mod1658.withRepeat;
+      _mod1658;
+      let obj = { duration: 1000, easing: Easing.inOut(_mod1658.Easing.ease) };
       const withTiming = timing_timing.withTiming;
       timing_timing;
-      Easing = _mod1655.Easing;
+      Easing = _mod1658.Easing;
       const result1 = set(withRepeat(withTiming(0.35, obj), -1, true));
       fn = () => {
         const obj = stateFromStores(dependencyMap[7]);
@@ -65,7 +65,7 @@ export function ConjureAwaitingPulseRing() {
   const items2 = [closure_7, sharedValue];
   let c0;
   [tmp6, tmp7] = items2;
-  const obj3 = stateFromStores(1655);
+  const obj3 = stateFromStores(1658);
   class ConjureAwaitingUserTsx1 {
     constructor() {
       const obj = { opacity: _undefined.get() };
@@ -78,5 +78,5 @@ export function ConjureAwaitingPulseRing() {
   ConjureAwaitingUserTsx1.__initData = tmp6;
   const animatedStyle = obj3.useAnimatedStyle(ConjureAwaitingUserTsx1);
   const items4 = [tmp.ring, animatedStyle];
-  return jsx(sharedValue(1655).View, { pointerEvents: "none", style: items4 });
+  return jsx(sharedValue(1658).View, { pointerEvents: "none", style: items4 });
 }

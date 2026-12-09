@@ -1,36 +1,35 @@
-// Module ID: 14499
-// Function ID: 14500
+// Module ID: 8544
+// Function ID: 8545
 // Name: ReferralTrialEmbedRedesign
-// Dependencies: [4950, 1388, 2180, 9197, 9162, 1071, 1390, 5101, 575, 9171, 14500, 1112, 5157, 2189, 2175, 9196, 13983, 1627, 8879, 9697, 2]
+// Dependencies: [5035, 1389, 2184, 6003, 5986, 1071, 1391, 5186, 575, 8545, 8546, 1113, 5242, 2194, 2179, 8547, 1630, 8379, 8542, 2]
 // Exports: createReferralTrialEmbedRedesign
 
-// Module 14499 (ReferralTrialEmbedRedesign)
+// Module 8544 (ReferralTrialEmbedRedesign)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl13 from "intl" /* 1112 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
-import PremiumUtils from "PremiumUtils" /* 2175 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
-import createStyles from "createStyles" /* 5101 */;
-import UserUtilsDefault from "UserUtils" /* 5157 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8879 */;
-import useTrialOffer from "useTrialOffer" /* 9196 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9697 */;
-import ReferralProgramUtils from "ReferralProgramUtils" /* 13983 */;
-import _modDef14500 from "module_14500" /* 14500 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import UserStore from "UserStore" /* 1388 */;
-import SubscriptionStore from "SubscriptionStore" /* 2180 */;
-import UserOfferStore from "UserOfferStore" /* 9197 */;
-import IAPStore from "IAPStore" /* 9162 */;
+import intl13 from "intl" /* 1113 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
+import PremiumUtils from "PremiumUtils" /* 2179 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
+import createStyles from "createStyles" /* 5186 */;
+import UserUtilsDefault from "UserUtils" /* 5242 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8379 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8542 */;
+import _modDef8546 from "module_8546" /* 8546 */;
+import ReferralProgramUtils from "ReferralProgramUtils" /* 8547 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import UserStore from "UserStore" /* 1389 */;
+import SubscriptionStore from "SubscriptionStore" /* 2184 */;
+import UserOfferStore from "UserOfferStore" /* 6003 */;
+import IAPStore from "IAPStore" /* 5986 */;
 import size from "module_2" /* 2 */;
 
 const PremiumUtilsDefault = PremiumUtils;
 
 const HelpdeskArticles = Constants.HelpdeskArticles;
 let closure_9 = PremiumConstants.PREMIUM_TIER_2_REFERRAL_TRIAL_ID;
-let result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/ReferralTrialEmbedRedesign.tsx");
+const result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/ReferralTrialEmbedRedesign.tsx");
 
 export function createReferralTrialEmbedRedesign(message, theme, id, relevantUserTrialOffer) {
   let acceptLabelColor;
@@ -52,19 +51,19 @@ export function createReferralTrialEmbedRedesign(message, theme, id, relevantUse
   let obj4;
   let subTextColor;
   let titleColor;
-  let tmp41Result7;
-  let tmp44Result12;
-  let tmp44Result13;
-  let tmp44Result14;
-  let tmp44Result8;
-  let tmp44Result9;
+  let tmp40Result5;
+  let tmp43Result12;
+  let tmp43Result13;
+  let tmp43Result14;
+  let tmp43Result8;
+  let tmp43Result9;
   if (null != message.author) {
     const obj = { titleColor: nativeDefault.colors.TEXT_DEFAULT, headerTextColor: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY, bodyTextColor: nativeDefault.colors.TEXT_SUBTLE, footerTextColor: nativeDefault.colors.TEXT_MUTED, subTextColor: nativeDefault.colors.TEXT_SUBTLE, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL, acceptLabelColor: nativeDefault.colors.WHITE, linkTextColor: nativeDefault.colors.TEXT_LINK };
     const createNativeStyleProperties = createStyles.createNativeStyleProperties;
     createStyles;
-    const tmp45 = createNativeStyleProperties(obj)(theme);
-    ({ titleColor, headerTextColor, bodyTextColor, backgroundColor } = tmp45);
-    ({ footerTextColor, subTextColor, acceptLabelColor, linkTextColor } = tmp45);
+    const tmp44 = createNativeStyleProperties(obj)(theme);
+    ({ titleColor, headerTextColor, bodyTextColor, backgroundColor } = tmp44);
+    ({ footerTextColor, subTextColor, acceptLabelColor, linkTextColor } = tmp44);
     const channel = ChannelStore.getChannel(message.getChannelId());
     if (null != channel) {
       if (channel.isDM()) {
@@ -83,45 +82,45 @@ export function createReferralTrialEmbedRedesign(message, theme, id, relevantUse
         const user2 = getUser2(referrerId);
         if (null != user) {
           if (null != user2) {
-            const tmp44Result = UserUtilsDefault;
-            const name = tmp44Result.getName(user2);
+            const tmp43Result = UserUtilsDefault;
+            const name = tmp43Result.getName(user2);
             id = user2.id;
-            const intl10 = tmp41(1112).intl;
+            const intl10 = tmp40(1113).intl;
             const formatToPlainString2 = intl10.formatToPlainString;
-            const obj2 = { sender: name, helpdeskArticle: tmp44Result8.getArticleURL(HelpdeskArticles.REFERRAL_PROGRAM) };
-            const yisueA = tmp41(1112).t.yisueA;
-            tmp44Result8 = HelpdeskUtilsDefault;
+            const obj2 = { sender: name, helpdeskArticle: tmp43Result8.getArticleURL(HelpdeskArticles.REFERRAL_PROGRAM) };
+            const yisueA = tmp40(1113).t.yisueA;
+            tmp43Result8 = HelpdeskUtilsDefault;
             const formatToPlainString2Result = formatToPlainString2(yisueA, obj2);
-            const intl11 = tmp41(1112).intl;
+            const intl11 = tmp40(1113).intl;
             const formatToParts4 = intl11.formatToParts;
             const obj3 = { sender: name, helpdeskArticle: obj4 };
-            obj4 = { action: "bindOpenUrl", url: tmp44Result9.getArticleURL(HelpdeskArticles.REFERRAL_PROGRAM), linkColor: linkTextColor };
-            const yisueA2 = tmp41(1112).t.yisueA;
-            tmp44Result9 = HelpdeskUtilsDefault;
-            const obj5 = { titleText: formatToPlainString2Result, titleColor, headerImageUrl: _modDef14500, headerText: intl12.string(intl13.t.HtTvXA), headerColor: headerTextColor, backgroundColor, borderColor: backgroundColor, learnMoreLink: formatToParts4Result };
+            obj4 = { action: "bindOpenUrl", url: tmp43Result9.getArticleURL(HelpdeskArticles.REFERRAL_PROGRAM), linkColor: linkTextColor };
+            const yisueA2 = tmp40(1113).t.yisueA;
+            tmp43Result9 = HelpdeskUtilsDefault;
+            const obj5 = { titleText: formatToPlainString2Result, titleColor, headerImageUrl: _modDef8546, headerText: intl12.string(intl13.t.HtTvXA), headerColor: headerTextColor, backgroundColor, borderColor: backgroundColor, learnMoreLink: formatToParts4Result };
             formatToParts4Result = formatToParts4(yisueA2, obj3);
-            intl12 = tmp41(1112).intl;
+            intl12 = tmp40(1113).intl;
             if (null == relevantUserTrialOffer) {
               const obj6 = { bodyText: intl8.string(intl13.t.eEz1N5), bodyTextColor, canBeAccepted: false };
               const merged = Object.assign(obj5);
-              intl8 = tmp41(1112).intl;
+              intl8 = tmp40(1113).intl;
               return obj6;
             } else {
               let replaced;
-              let tmp18;
+              let tmp17;
               let formatToPartsResult;
               const userTrialOffer = UserOfferStore.getUserTrialOffer(closure_9);
               const offerIds = IAPStore.getOfferIds();
               const _Object = Object;
-              const values = Object.values(tmp41(9171).TrialIdToProductOfferId[closure_9]);
+              const values = Object.values(tmp40(8545).TrialIdToProductOfferId[closure_9]);
               let id1;
               const id2 = relevantUserTrialOffer.id;
               const everyResult = values.every((item) => set.has(item));
               if (userTrialOffer != null) {
                 id1 = userTrialOffer.id;
               }
-              const tmp44Result10 = PremiumUtilsDefault;
-              const isPremiumResult = tmp44Result10.isPremium(user);
+              const tmp43Result10 = PremiumUtilsDefault;
+              const isPremiumResult = tmp43Result10.isPremium(user);
               let tmp11 = isPremiumResult;
               if (!tmp11) {
                 tmp11 = isPremiumResult;
@@ -129,27 +128,26 @@ export function createReferralTrialEmbedRedesign(message, theme, id, relevantUse
                   tmp11 = null != SubscriptionStore.getPremiumTypeSubscription();
                 }
               }
-              const tmp41Result = useTrialOffer;
-              const result = tmp41Result.hasUserTrialOfferExpired(relevantUserTrialOffer);
-              let tmp16 = null == relevantUserTrialOffer.expiresAt;
-              const tmp44Result11 = UserUtilsDefault;
-              const name1 = tmp44Result11.getName(user);
-              if (!tmp16) {
-                tmp16 = result;
+              const hasExpired = relevantUserTrialOffer.hasExpired;
+              let tmp15 = null == relevantUserTrialOffer.expiresAt;
+              const tmp43Result11 = UserUtilsDefault;
+              const name1 = tmp43Result11.getName(user);
+              if (!tmp15) {
+                tmp15 = hasExpired;
               }
-              if (!tmp16) {
-                tmp16 = tmp11;
+              if (!tmp15) {
+                tmp15 = tmp11;
               }
-              if (!tmp16) {
-                tmp16 = tmp15;
+              if (!tmp15) {
+                tmp15 = tmp14;
               }
-              if (!tmp16) {
+              if (!tmp15) {
                 const expiresAt = relevantUserTrialOffer.expiresAt;
-                const tmp41Result5 = ReferralProgramUtils;
-                const referralTrialOfferExpirationCopy = tmp41Result5.getReferralTrialOfferExpirationCopy(expiresAt.getTime());
-                const intl = tmp41(1112).intl;
+                const tmp40Result = ReferralProgramUtils;
+                const referralTrialOfferExpirationCopy = tmp40Result.getReferralTrialOfferExpirationCopy(expiresAt.getTime());
+                const intl = tmp40(1113).intl;
                 const formatToPlainString = intl.formatToPlainString;
-                const uj94C5 = tmp41(1112).t.uj94C5;
+                const uj94C5 = tmp40(1113).t.uj94C5;
                 const subscriptionTrial = relevantUserTrialOffer.subscriptionTrial;
                 let interval;
                 const formatIntervalDuration = PremiumUtils.formatIntervalDuration;
@@ -166,74 +164,74 @@ export function createReferralTrialEmbedRedesign(message, theme, id, relevantUse
                 const obj8 = { duration: formatIntervalDuration(obj7) };
                 const str = formatToPlainString(uj94C5, obj8);
                 replaced = str.replace(/\*/g, "");
-                tmp18 = referralTrialOfferExpirationCopy;
+                tmp17 = referralTrialOfferExpirationCopy;
               }
               if (tmp11) {
                 if (id !== id) {
                   if (null == relevantUserTrialOffer.redeemedAt) {
-                    const intl2 = tmp41(1112).intl;
+                    const intl2 = tmp40(1113).intl;
                     const formatToParts = intl2.formatToParts;
                     const obj9 = { helpdeskArticle: obj10 };
-                    obj10 = { action: "bindOpenUrl", url: tmp44Result12.getArticleURL(HelpdeskArticles.REFERRAL_PROGRAM) };
-                    const LwCwT9 = tmp41(1112).t.LwCwT9;
-                    tmp44Result12 = HelpdeskUtilsDefault;
+                    obj10 = { action: "bindOpenUrl", url: tmp43Result12.getArticleURL(HelpdeskArticles.REFERRAL_PROGRAM) };
+                    const LwCwT9 = tmp40(1113).t.LwCwT9;
+                    tmp43Result12 = HelpdeskUtilsDefault;
                     formatToPartsResult = formatToParts(LwCwT9, obj9);
                   }
-                  const obj11 = { bodyText: formatToPlainStringResult, structuredBodyText: formatToPartsResult, bodyTextColor, subText: tmp18, subTextColor, canBeAccepted: !result && !tmp11 && (id2 === id1 && everyResult) && id !== id };
+                  const obj11 = { bodyText: formatToPlainStringResult, structuredBodyText: formatToPartsResult, bodyTextColor, subText: tmp17, subTextColor, canBeAccepted: !hasExpired && !tmp11 && (id2 === id1 && everyResult) && id !== id };
                   const merged1 = Object.assign(obj5);
-                  let tmp33 = obj11;
-                  if (!result && !tmp11 && (id2 === id1 && everyResult) && id !== id) {
-                    const obj12 = { footerText: replaced, footerTextColor, canBeAccepted: !result && !tmp11 && (id2 === id1 && everyResult) && id !== id, acceptLabelText: intl7.string(intl13.t.bXTClc), acceptLabelColor, acceptLabelIconUrl: tmp41Result7.getAssetUriForEmbed(AssetRegistryDefault) };
+                  let tmp32 = obj11;
+                  if (!hasExpired && !tmp11 && (id2 === id1 && everyResult) && id !== id) {
+                    const obj12 = { footerText: replaced, footerTextColor, canBeAccepted: !hasExpired && !tmp11 && (id2 === id1 && everyResult) && id !== id, acceptLabelText: intl7.string(intl13.t.bXTClc), acceptLabelColor, acceptLabelIconUrl: tmp40Result5.getAssetUriForEmbed(AssetRegistryDefault) };
                     const merged2 = Object.assign(obj11);
-                    intl7 = tmp41(1112).intl;
-                    tmp33 = obj12;
-                    tmp41Result7 = renderer_EmbedUtils;
+                    intl7 = tmp40(1113).intl;
+                    tmp32 = obj12;
+                    tmp40Result5 = renderer_EmbedUtils;
                   }
-                  return tmp33;
+                  return tmp32;
                 }
               }
               if (tmp11) {
-                const intl6 = tmp41(1112).intl;
+                const intl6 = tmp40(1113).intl;
                 const obj13 = { username: name1 };
-                formatToPlainStringResult = intl6.formatToPlainString(tmp41(1112).t["Mptau/"], obj13);
+                formatToPlainStringResult = intl6.formatToPlainString(tmp40(1113).t["Mptau/"], obj13);
               } else {
-                if (result) {
+                if (hasExpired) {
                   if (null == relevantUserTrialOffer.redeemedAt) {
-                    const intl3 = tmp41(1112).intl;
-                    formatToPlainStringResult = intl3.string(tmp41(1112).t["9SNdf4"]);
+                    const intl3 = tmp40(1113).intl;
+                    formatToPlainStringResult = intl3.string(tmp40(1113).t["9SNdf4"]);
                   }
                 }
                 if (!(id2 === id1 && everyResult)) {
                   if (null == relevantUserTrialOffer.redeemedAt) {
                     let formatToParts2Result;
                     if (id !== id) {
-                      const intl4 = tmp41(1112).intl;
+                      const intl4 = tmp40(1113).intl;
                       const formatToParts2 = intl4.formatToParts;
-                      const tmp41Result8 = MetaQuestUtils;
-                      const isMetaQuestResult = tmp41Result8.isMetaQuest();
-                      const t = tmp41(1112).t;
+                      const tmp40Result6 = MetaQuestUtils;
+                      const isMetaQuestResult = tmp40Result6.isMetaQuest();
+                      const t = tmp40(1113).t;
                       const obj14 = { helpdeskArticle: obj15 };
-                      obj15 = { action: "bindOpenUrl", url: tmp44Result13.getArticleURL(HelpdeskArticles.REFERRAL_PROGRAM) };
-                      const tmp27 = isMetaQuestResult ? t.yqX4Dr : t["7O7Zg3"];
-                      tmp44Result13 = HelpdeskUtilsDefault;
-                      formatToParts2Result = formatToParts2(tmp27, obj14);
+                      obj15 = { action: "bindOpenUrl", url: tmp43Result13.getArticleURL(HelpdeskArticles.REFERRAL_PROGRAM) };
+                      const tmp26 = isMetaQuestResult ? t.yqX4Dr : t["7O7Zg3"];
+                      tmp43Result13 = HelpdeskUtilsDefault;
+                      formatToParts2Result = formatToParts2(tmp26, obj14);
                     }
                     formatToPartsResult = formatToParts2Result;
                   }
                 }
-                const intl5 = tmp41(1112).intl;
+                const intl5 = tmp40(1113).intl;
                 const formatToParts3 = intl5.formatToParts;
                 const obj16 = { helpdeskArticle: obj17, username: name };
-                obj17 = { action: "bindOpenUrl", url: tmp44Result14.getArticleURL(HelpdeskArticles.REFERRAL_PROGRAM) };
-                const mVzEG8 = tmp41(1112).t.mVzEG8;
-                tmp44Result14 = HelpdeskUtilsDefault;
+                obj17 = { action: "bindOpenUrl", url: tmp43Result14.getArticleURL(HelpdeskArticles.REFERRAL_PROGRAM) };
+                const mVzEG8 = tmp40(1113).t.mVzEG8;
+                tmp43Result14 = HelpdeskUtilsDefault;
                 formatToParts2Result = formatToParts3(mVzEG8, obj16);
               }
             }
           }
         }
-        const obj18 = { titleText: "", titleColor, headerImageUrl: _modDef14500, headerText: "", headerColor: headerTextColor, backgroundColor, borderColor: backgroundColor, bodyText: intl9.string(intl13.t.eEz1N5), bodyTextColor, canBeAccepted: false };
-        intl9 = tmp41(1112).intl;
+        const obj18 = { titleText: "", titleColor, headerImageUrl: _modDef8546, headerText: "", headerColor: headerTextColor, backgroundColor, borderColor: backgroundColor, bodyText: intl9.string(intl13.t.eEz1N5), bodyTextColor, canBeAccepted: false };
+        intl9 = tmp40(1113).intl;
         return obj18;
       }
     }

@@ -1,19 +1,19 @@
-// Module ID: 11662
-// Function ID: 11663
+// Module ID: 13860
+// Function ID: 13861
 // Name: GiftingBadgeProgress
-// Dependencies: [19, 17, 6441, 21, 5101, 575, 11216, 11218, 5692, 1112, 2963, 2]
+// Dependencies: [19, 17, 8830, 21, 5186, 575, 10429, 10430, 5708, 1113, 2970, 2]
 // Exports: default
 
-// Module 11662 (GiftingBadgeProgress)
+// Module 13860 (GiftingBadgeProgress)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef2963 from "module_2963" /* 2963 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 6441 */;
-import GiftingBadgesUtils from "GiftingBadgesUtils" /* 11216 */;
-import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 11218 */;
+import _modDef2970 from "module_2970" /* 2970 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8830 */;
+import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10429 */;
+import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10430 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -87,15 +87,15 @@ export default function GiftingBadgeProgress(currentTier) {
   const obj5 = { style: tmp.content, children: items1 };
   if (tmp14) {
     const obj6 = { variant: "body-md/semibold", children: title };
-    tmp14 = hasOwnProperty(tmp2(5692).Text, obj6);
+    tmp14 = hasOwnProperty(tmp2(5708).Text, obj6);
   }
   items1 = [tmp14, hasOwnProperty(GiftingBadgeProgressBar, { percent: num2 }), ];
   const obj7 = { style: tmp.labels, children: tmp16Result };
   tmp16Result = null != nextTier;
   if (tmp16Result) {
-    const obj8 = { variant: "body-xs/normal", color: "text-muted", children: intl.format(_modDef2963.iIpfQe, obj9) };
-    const Text = tmp2(5692).Text;
-    intl = tmp2(1112).intl;
+    const obj8 = { variant: "body-xs/normal", color: "text-muted", children: intl.format(_modDef2970.iIpfQe, obj9) };
+    const Text = tmp2(5708).Text;
+    intl = tmp2(1113).intl;
     obj9 = { count: progress, threshold: tmp6 };
     tmp16Result = tmp16(Text, obj8);
   }

@@ -1,8 +1,8 @@
-// Module ID: 6782
-// Function ID: 6783
+// Module ID: 6446
+// Function ID: 6447
 // Dependencies: [2]
 
-// Module 6782
+// Module 6446
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/wearable/sword.png.js");

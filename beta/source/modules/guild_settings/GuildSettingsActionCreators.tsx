@@ -1,22 +1,22 @@
-// Module ID: 8632
-// Function ID: 8633
+// Module ID: 9175
+// Function ID: 9176
 // Name: GuildSettingsActionCreators
-// Dependencies: [5, 5006, 5034, 502, 5013, 4972, 8633, 1071, 3, 572, 1286, 7922, 8642, 7397, 7401, 6193, 1265, 5109, 1112, 1098, 7074, 2]
+// Dependencies: [5, 5091, 5119, 502, 5098, 5057, 9176, 1071, 3, 572, 1287, 7971, 9182, 6559, 7300, 5860, 1266, 5194, 1113, 1099, 6610, 2]
 
-// Module 8632 (GuildSettingsActionCreators)
+// Module 9175 (GuildSettingsActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 6193 */;
-import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 7922 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5860 */;
+import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 7971 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
-import ImpersonateStore from "ImpersonateStore" /* 5006 */;
-import LurkingStore from "LurkingStore" /* 5034 */;
+import ImpersonateStore from "ImpersonateStore" /* 5091 */;
+import LurkingStore from "LurkingStore" /* 5119 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5013 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 8633 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9176 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -291,7 +291,7 @@ let obj = {
     const obj5 = obj(572);
     obj5.dispatch({ type: "GUILD_SETTINGS_SUBMIT" });
     const pendingOriginalMd5s = GuildSettingsStore.getPendingOriginalMd5s();
-    const obj6 = obj(7397);
+    const obj6 = obj(6559);
     const obj7 = { [closure_0(closure_2[14]).SafetyScannedUploadSurface.GUILD_ICON]: pendingOriginalMd5s.icon, [closure_0(closure_2[14]).SafetyScannedUploadSurface.GUILD_BANNER]: pendingOriginalMd5s.banner, [closure_0(closure_2[14]).SafetyScannedUploadSurface.GUILD_INVITE_SPLASH]: pendingOriginalMd5s.splash, [closure_0(closure_2[14]).SafetyScannedUploadSurface.GUILD_DISCOVERY_SPLASH]: pendingOriginalMd5s.discoverySplash };
     const headersForMd5 = obj6.buildHeadersForMd5(obj7);
     const HTTP = require("HTTPUtils").HTTP;

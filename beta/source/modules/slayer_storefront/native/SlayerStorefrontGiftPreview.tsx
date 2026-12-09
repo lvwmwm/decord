@@ -1,18 +1,18 @@
-// Module ID: 12010
-// Function ID: 12011
+// Module ID: 11760
+// Function ID: 11761
 // Name: SlayerStorefrontGiftPreview
-// Dependencies: [19, 17, 21, 5101, 11232, 5692, 1112, 10583, 4165, 2]
+// Dependencies: [19, 17, 21, 5186, 8792, 5708, 1113, 11761, 4208, 2]
 // Exports: default
 
-// Module 12010 (SlayerStorefrontGiftPreview)
+// Module 11760 (SlayerStorefrontGiftPreview)
 import react_native from "react-native" /* 17 */;
-import intl2 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import InfoBox from "InfoBox" /* 10583 */;
-import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 11232 */;
+import intl2 from "intl" /* 1113 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 8792 */;
+import InfoBox from "InfoBox" /* 11761 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const InfoBoxDefault = InfoBox;
@@ -38,7 +38,7 @@ function WarningBox(application) {
     if (mobileAccountLinkingDisabled) {
       const formatToPlainString2 = intl.formatToPlainString;
       let name;
-      const BMMo2K = tmp4(4165).BMMo2K;
+      const BMMo2K = tmp4(4208).BMMo2K;
       if (application != null) {
         name = application.name;
       }
@@ -49,7 +49,7 @@ function WarningBox(application) {
       const formatToPlainString = intl.formatToPlainString;
       const obj3 = { skuName: sku.name, applicationName: name1 };
       name1 = undefined;
-      const prop = tmp7(1112).t["EgCl+Q"];
+      const prop = tmp7(1113).t["EgCl+Q"];
       if (application != null) {
         name1 = application.name;
       }

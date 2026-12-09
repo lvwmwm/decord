@@ -1,9 +1,9 @@
-// Module ID: 10210
-// Function ID: 10211
+// Module ID: 14184
+// Function ID: 14185
 // Name: ZoomLayoutNativeComponent
 // Dependencies: [106, 65, 114, 2]
 
-// Module 10210 (ZoomLayoutNativeComponent)
+// Module 14184 (ZoomLayoutNativeComponent)
 import renderElement from "renderElement" /* 114 */;
 import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;
 import module_65 from "module_65" /* 65 */;

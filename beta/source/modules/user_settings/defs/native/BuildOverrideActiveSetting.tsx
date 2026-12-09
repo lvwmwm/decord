@@ -1,26 +1,26 @@
-// Module ID: 17474
-// Function ID: 17475
+// Module ID: 17833
+// Function ID: 17834
 // Name: BuildOverrideActiveSetting
-// Dependencies: [19, 11982, 21, 17280, 504, 12384, 16415, 6173, 17468, 1112, 2376, 5699, 8002, 10514, 12030, 14144, 2]
+// Dependencies: [19, 11734, 21, 17638, 504, 12222, 16767, 5707, 17827, 1113, 2383, 5722, 8039, 10674, 11776, 13819, 2]
 
-// Module 17474 (BuildOverrideActiveSetting)
+// Module 17833 (BuildOverrideActiveSetting)
 import get_initialized from "get initialized" /* 504 */;
-import intl3 from "intl" /* 1112 */;
-import _modDef2376 from "module_2376" /* 2376 */;
-import SettingsIcon from "SettingsIcon" /* 10514 */;
-import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12384 */;
-import RefreshIcon from "RefreshIcon" /* 14144 */;
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16415 */;
-import openBuildOverridesSettings from "openBuildOverridesSettings" /* 17280 */;
+import intl3 from "intl" /* 1113 */;
+import _modDef2383 from "module_2383" /* 2383 */;
+import SettingsIcon from "SettingsIcon" /* 10674 */;
+import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12222 */;
+import RefreshIcon from "RefreshIcon" /* 13819 */;
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16767 */;
+import openBuildOverridesSettings from "openBuildOverridesSettings" /* 17638 */;
 import react from "react" /* 19 */;
-import BuildOverrideStore from "BuildOverrideStore" /* 11982 */;
+import BuildOverrideStore from "BuildOverrideStore" /* 11734 */;
 import Fragment from "Fragment" /* 21 */;
-import SettingBuilders from "SettingBuilders" /* 12030 */;
+import SettingBuilders from "SettingBuilders" /* 11776 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
 let hasOwnProperty;
-const f112934 = () => {
+const f114327 = () => {
   const overrides = currentBuildOverride.getCurrentBuildOverride().overrides;
   let tmp;
   if (overrides != null) {
@@ -36,7 +36,7 @@ function handleBuildOverrideActivePress() {
 let obj = {
   useTitle() {
     const intl = intl3.intl;
-    return intl.string(_modDef2376.jBvMiO);
+    return intl.string(_modDef2383.jBvMiO);
   },
   parent: null,
   IconComponent: RefreshIcon.RefreshIcon,
@@ -45,26 +45,26 @@ let obj = {
     let intl2;
     const items = [BuildOverrideStore];
     const obj = get_initialized;
-    const stateFromStores = obj.useStateFromStores(items, f112934);
+    const stateFromStores = obj.useStateFromStores(items, f114327);
     const obj2 = useIsStaffOrDeveloperSettingPredicate;
     const staffOrDeveloperSettingPredicate = obj2.useStaffOrDeveloperSettingPredicate();
     let tmp6Result;
     if (null != stateFromStores) {
-      const Stack = tmp(6173).Stack;
-      const obj3 = { label: "" + intl.string(_modDef2376.d11XdP) + " ", value: stateFromStores.id };
-      const DevToolsContentSubLabel = tmp(17468).DevToolsContentSubLabel;
-      intl = tmp(1112).intl;
+      const Stack = tmp(5707).Stack;
+      const obj3 = { label: "" + intl.string(_modDef2383.d11XdP) + " ", value: stateFromStores.id };
+      const DevToolsContentSubLabel = tmp(17827).DevToolsContentSubLabel;
+      intl = tmp(1113).intl;
       const _HermesInternal = HermesInternal;
       const items1 = [React3(DevToolsContentSubLabel, obj3), ];
-      const Stack2 = tmp(6173).Stack;
+      const Stack2 = tmp(5707).Stack;
       const obj4 = { text: intl2.string(intl3.t.tX4xrt), variant: "secondary", onPress: build_overrides_BuildOverrideUtils.clearBuildOverride, grow: true, shrink: true };
-      const Button = tmp(5699).Button;
-      intl2 = tmp(1112).intl;
+      const Button = tmp(5722).Button;
+      intl2 = tmp(1113).intl;
       const items2 = [React3(Button, obj4), ];
       let tmp7Result = staffOrDeveloperSettingPredicate;
       if (tmp7Result) {
         const obj5 = { icon: React3(SettingsIcon.SettingsIcon, {}), accessibilityLabel: "Build Overrides", variant: "secondary", onPress: handleBuildOverrideActivePress };
-        const IconButton = tmp(8002).IconButton;
+        const IconButton = tmp(8039).IconButton;
         tmp7Result = tmp7(IconButton, obj5);
       }
       const obj6 = { spacing: 4, children: items1 };
@@ -79,7 +79,7 @@ let obj = {
     let currentBuildOverride;
     const items = [BuildOverrideStore];
     const obj = get_initialized;
-    return null != obj.useStateFromStores(items, f112934);
+    return null != obj.useStateFromStores(items, f114327);
   }
 };
 const createStaticResult = SettingBuilders.createStatic(obj);

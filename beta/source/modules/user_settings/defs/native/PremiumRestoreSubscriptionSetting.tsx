@@ -1,23 +1,23 @@
-// Module ID: 16927
-// Function ID: 16928
+// Module ID: 17285
+// Function ID: 17286
 // Name: PremiumRestoreSubscriptionSetting
-// Dependencies: [1388, 21, 9169, 6105, 1112, 16928, 2121, 504, 1380, 12030, 9696, 2]
+// Dependencies: [1389, 21, 10185, 5616, 1113, 17286, 2124, 504, 1381, 11776, 8688, 2]
 
-// Module 16927 (PremiumRestoreSubscriptionSetting)
+// Module 17285 (PremiumRestoreSubscriptionSetting)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
-import intl4 from "intl" /* 1112 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6105 */;
-import BillingActionCreatorsDefault from "BillingActionCreators" /* 9169 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 9696 */;
-import UserStore from "UserStore" /* 1388 */;
-import SettingBuilders from "SettingBuilders" /* 12030 */;
+import intl4 from "intl" /* 1113 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5616 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8688 */;
+import BillingActionCreatorsDefault from "BillingActionCreators" /* 10185 */;
+import UserStore from "UserStore" /* 1389 */;
+import SettingBuilders from "SettingBuilders" /* 11776 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 
 let tmp;
-const PlatformUtils = tmp(1380);
+const PlatformUtils = tmp(1381);
 const jsx = Fragment.jsx;
 let obj = {
   useTitle() {

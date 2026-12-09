@@ -1,18 +1,18 @@
-// Module ID: 10879
-// Function ID: 10880
+// Module ID: 11117
+// Function ID: 11118
 // Name: GIFPickerNoResults
-// Dependencies: [19, 17, 1071, 21, 5101, 575, 10864, 9799, 1112, 9803, 5333, 1187, 2]
+// Dependencies: [19, 17, 1071, 21, 5186, 575, 11016, 11048, 1113, 11052, 6939, 1188, 2]
 
-// Module 10879 (GIFPickerNoResults)
+// Module 11117 (GIFPickerNoResults)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import SearchEmpty from "SearchEmpty" /* 9799 */;
-import useModalDismissGuardRefreshControl from "useModalDismissGuardRefreshControl" /* 9803 */;
-import useExpressionPickerInsetsDefault from "useExpressionPickerInsets" /* 10864 */;
+import useExpressionPickerInsetsDefault from "useExpressionPickerInsets" /* 11016 */;
+import SearchEmpty from "SearchEmpty" /* 11048 */;
+import useModalDismissGuardRefreshControl from "useModalDismissGuardRefreshControl" /* 11052 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -36,16 +36,16 @@ const memoResult = react.memo(function GIFPickerNoResults(inActionSheet) {
   const obj = SearchEmpty;
   const searchEmptySource = obj.useSearchEmptySource();
   if (categoryType === GIFPickerResultTypes.FAVORITES) {
-    const intl2 = tmp4(1112).intl;
-    let stringResult = intl2.string(tmp4(1112).t.ZH4o6l);
+    const intl2 = tmp4(1113).intl;
+    let stringResult = intl2.string(tmp4(1113).t.ZH4o6l);
   } else {
-    const intl = tmp4(1112).intl;
-    stringResult = intl.string(tmp4(1112).t["5dX4UM"]);
+    const intl = tmp4(1113).intl;
+    stringResult = intl.string(tmp4(1113).t["5dX4UM"]);
   }
   const tmp4Result = useModalDismissGuardRefreshControl;
   const modalDismissGuardRefreshControl = tmp4Result.useModalDismissGuardRefreshControl();
   if (inActionSheet) {
-    let BottomSheetScrollView = tmp4(5333).BottomSheetScrollView;
+    let BottomSheetScrollView = tmp4(6939).BottomSheetScrollView;
   } else {
     BottomSheetScrollView = ScrollView;
   }

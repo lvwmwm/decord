@@ -1,22 +1,23 @@
-// Module ID: 10155
-// Function ID: 10156
+// Module ID: 11174
+// Function ID: 11175
 // Name: ApplicationCommandQueryApi
-// Dependencies: [32, 19, 4972, 10107, 7131, 1071, 8242, 10113, 504, 10115, 1256, 2119, 10112, 10143, 5753, 2]
-// Exports: executeQuery, getCachedApplicationSection, getCachedCommand, getCachedResults, getChangeKeys, useAccessibleCommandsForApplication, useCachedResults, useCommand, useCommandsForApplication, useDiscovery, useQuery
+// Dependencies: [32, 19, 5057, 9896, 6673, 1071, 8244, 9902, 504, 9904, 1257, 2122, 9901, 11175, 8246, 2]
+// Exports: executeQuery, getCachedApplicationSection, getCachedCommand, getCachedResults, getChangeKeys, useAccessibleCommandsForApplication, useCachedResults, useCommand, useDiscovery, useQuery
 
-// Module 10155 (ApplicationCommandQueryApi)
+// Module 11174 (ApplicationCommandQueryApi)
 import Constants from "Constants" /* 1071 */;
-import Server from "Server" /* 2119 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5753 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7131 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8242 */;
-import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10113 */;
-import ApplicationCommandBuiltIns from "ApplicationCommandBuiltIns" /* 10115 */;
-import CommandPermissionUtils from "CommandPermissionUtils" /* 10143 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import Server from "Server" /* 2122 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6673 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8244 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8246 */;
+import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 9902 */;
+import ApplicationCommandBuiltIns from "ApplicationCommandBuiltIns" /* 9904 */;
+import CommandPermissionUtils from "CommandPermissionUtils" /* 11175 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import ApplicationCommandIndexStore_mod from "ApplicationCommandIndexStore" /* 10107 */;
+import react_mod from "react" /* 19 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import ApplicationCommandIndexStore_mod from "ApplicationCommandIndexStore" /* 9896 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -67,6 +68,125 @@ function findCommandInSection(found, commandId) {
     }
   }
 }
+function useCommandsForApplication(isUserInstalled, arg1, arg2) {
+  let closure_4;
+  let closure_0 = arg1;
+  let closure_1 = arg2;
+  let tmp = closure_9(true, true);
+  let result = tmp;
+  let tmp2 = closure_6(isUserInstalled, true, true);
+  let result2 = tmp2;
+  const fetchState = tmp.fetchState;
+  let tmp3 = null != tmp.result;
+  if (!tmp3) {
+    let tmp4 = !fetchState.fetching && null != fetchState.retryAfter;
+    tmp3 = tmp4;
+  }
+  react = tmp3;
+  const fetchState2 = tmp2.fetchState;
+  let tmp5 = null != tmp2.result;
+  if (!tmp5) {
+    let tmp6 = !fetchState2.fetching && null != fetchState2.retryAfter;
+    tmp5 = tmp6;
+  }
+  let closure_5 = tmp5;
+  result = undefined;
+  const useMemo = react.useMemo;
+  if (tmp != null) {
+    result = tmp.result;
+  }
+  items = [result, , , , , ];
+  let result1;
+  if (tmp2 != null) {
+    result1 = tmp2.result;
+  }
+  items[1] = result1;
+  items[2] = tmp3;
+  items[3] = tmp5;
+  items[4] = arg1;
+  items[5] = arg2;
+  return useMemo(() => {
+    let descriptor1;
+    let found;
+    result = result.result;
+    let tmp2;
+    const tmp = result;
+    if (result != null) {
+      const sections = result.sections;
+      if (sections != null) {
+        tmp2 = sections[closure_0];
+      }
+    }
+    result2 = result2.result;
+    let tmp6;
+    const tmp4 = null != tmp2;
+    const tmp5 = result2;
+    if (result2 != null) {
+      const sections2 = result2.sections;
+      if (sections2 != null) {
+        tmp6 = sections2[closure_0];
+      }
+    }
+    const result3 = tmp.result;
+    let tmp9;
+    const tmp8 = null != tmp6;
+    if (result3 != null) {
+      const sections3 = result3.sections;
+      if (sections3 != null) {
+        tmp9 = sections3[closure_0];
+      }
+    }
+    if (tmp9 == null) {
+      const result4 = tmp5.result;
+      let tmp11;
+      if (result4 != null) {
+        tmp11 = result4.sections[closure_0];
+      }
+      tmp9 = tmp11;
+    }
+    let commands;
+    const _Object = Object;
+    if (tmp9 != null) {
+      commands = tmp9.commands;
+    }
+    if (commands == null) {
+      commands = {};
+    }
+    const values2 = values(commands);
+    const mapped = values2.map((rootCommand) => {
+      let command = rootCommand;
+      if (null != rootCommand.rootCommand) {
+        const obj3 = { rootCommand: null, command: null, applicationId: null };
+        ({ rootCommand: obj2.rootCommand, rootCommand: obj2.command, applicationId: obj2.applicationId } = rootCommand);
+        const obj = closure_1_0(closure_1_2[6]);
+        command = obj.buildCommand(obj3);
+      }
+      return command;
+    });
+    closure_0 = mapped.reduce((acc, id) => {
+      acc[id.id] = id;
+      return acc;
+    }, {});
+    let application;
+    if (tmp9 != null) {
+      const descriptor = tmp9.descriptor;
+      if (descriptor != null) {
+        application = descriptor.application;
+      }
+    }
+    let obj = { application, commands: found, sectionDescriptor: descriptor1, isGuildInstalled: tmp8, isUserInstalled: tmp4 };
+    if (null != tmp9) {
+      const mapped1 = closure_1.map((item) => closure_0[item]);
+      found = mapped1.filter(GlobalUtils.isNotNullish);
+    }
+    descriptor1 = undefined;
+    if (tmp9 != null) {
+      descriptor1 = tmp9.descriptor;
+    }
+    return obj;
+  }, items);
+}
+let react = react_mod;
 let ApplicationCommandIndexStore = ApplicationCommandIndexStore_mod;
 ({ useContextIndexState: metroRequire, useDiscoveryState: metroImportDefault, useQueryState: metroImportAll, useUserIndexState: c9 } = ApplicationCommandIndexStore);
 ApplicationCommandIndexStore = ApplicationCommandIndexStore_mod;
@@ -79,7 +199,7 @@ let result = size.fileFinishedImporting("modules/application_commands/Applicatio
 export function getCachedCommand(type, commandId, applicationId) {
   let closure_0 = applicationId;
   if (null == commandId) {
-    return { application: "t", command: "color", section: "PX_16" };
+    return { application: "t", command: "backgroundColor", section: "Text" };
   } else {
     const userState = ApplicationCommandIndexStore.getUserState();
     const result2 = userState.result;
@@ -130,7 +250,7 @@ export function getCachedCommand(type, commandId, applicationId) {
         }
       }
     }
-    return { application: "t", command: "color", section: "PX_16" };
+    return { application: "t", command: "backgroundColor", section: "Text" };
   }
 }
 export function getCachedApplicationSection(type, CHAT, applicationId) {
@@ -448,219 +568,26 @@ export function useCommand(arg0, commandId) {
         }
       }
     }
-    return { command: "t", application: "formatToPlainString" };
+    return { command: "find", application: "AnalyticEvents" };
   }, items);
 }
-export function useCommandsForApplication(arg0, arg1, arg2) {
-  let closure_0 = arg1;
-  let closure_1 = arg2;
-  const tmp = closure_9(true, true);
-  let closure_2 = tmp;
-  const tmp2 = closure_6(arg0, true, true);
-  let closure_3 = tmp2;
-  let result;
-  const useMemo = react.useMemo;
-  if (tmp != null) {
-    result = tmp.result;
-  }
-  items = [result, , , ];
-  let result1;
-  if (tmp2 != null) {
-    result1 = tmp2.result;
-  }
-  items[1] = result1;
-  items[2] = arg1;
-  items[3] = arg2;
-  return useMemo(() => {
-    let descriptor1;
-    let mapped1;
-    result = result.result;
-    let tmp2;
-    const tmp = result;
-    if (result != null) {
-      const sections = result.sections;
-      if (sections != null) {
-        tmp2 = sections[closure_0];
-      }
-    }
-    result2 = result2.result;
-    let tmp6;
-    const tmp4 = null != tmp2;
-    const tmp5 = result2;
-    if (result2 != null) {
-      const sections2 = result2.sections;
-      if (sections2 != null) {
-        tmp6 = sections2[closure_0];
-      }
-    }
-    const result3 = tmp.result;
-    let tmp9;
-    const tmp8 = null != tmp6;
-    if (result3 != null) {
-      const sections3 = result3.sections;
-      if (sections3 != null) {
-        tmp9 = sections3[closure_0];
-      }
-    }
-    if (tmp9 == null) {
-      const result4 = tmp5.result;
-      let tmp11;
-      if (result4 != null) {
-        tmp11 = result4.sections[closure_0];
-      }
-      tmp9 = tmp11;
-    }
-    commands = undefined;
-    const _Object = Object;
-    if (tmp9 != null) {
-      commands = tmp9.commands;
-    }
-    if (commands == null) {
-      commands = {};
-    }
-    const values2 = values(commands);
-    const mapped = values2.map((rootCommand) => {
-      let command = rootCommand;
-      if (null != rootCommand.rootCommand) {
-        const obj3 = { rootCommand: null, command: null, applicationId: null };
-        ({ rootCommand: obj2.rootCommand, rootCommand: obj2.command, applicationId: obj2.applicationId } = rootCommand);
-        const obj = closure_1_0(closure_1_2[6]);
-        command = obj.buildCommand(obj3);
-      }
-      return command;
-    });
-    closure_0 = mapped.reduce((acc, id) => {
-      acc[id.id] = id;
-      return acc;
-    }, {});
-    let application;
-    if (tmp9 != null) {
-      const descriptor = tmp9.descriptor;
-      if (descriptor != null) {
-        application = descriptor.application;
-      }
-    }
-    let obj = { application, commands: mapped1.filter(closure_0(sectionDescriptor[10]).isNotNullish), sectionDescriptor: descriptor1, isGuildInstalled: tmp8, isUserInstalled: tmp4 };
-    mapped1 = closure_1.map((item) => closure_0[item]);
-    descriptor1 = undefined;
-    if (tmp9 != null) {
-      descriptor1 = tmp9.descriptor;
-    }
-    return obj;
-  }, items);
-}
+export { useCommandsForApplication };
 export function useAccessibleCommandsForApplication(channel, arg1, arg2) {
   let isUserInstalled;
-  let items2;
-  let obj = isUserInstalled;
+  let items1;
+  _require = channel;
   items = [channel];
-  _require = arg1;
-  let closure_1 = arg2;
-  const memo = isUserInstalled.useMemo(() => ({ channel, type: "channel" }), items);
-  let tmp2 = closure_9(true, true);
-  let closure_2 = tmp2;
-  let tmp3 = closure_6(memo, true, true);
-  let closure_3 = tmp3;
-  let result;
-  const useMemo = isUserInstalled.useMemo;
-  if (tmp2 != null) {
-    result = tmp2.result;
-  }
-  const items1 = [result, , , ];
-  let result1;
-  if (tmp3 != null) {
-    result1 = tmp3.result;
-  }
-  items1[1] = result1;
-  items1[2] = arg1;
-  items1[3] = arg2;
-  const memo1 = useMemo(() => {
-    let descriptor1;
-    let mapped1;
-    result = result.result;
-    let tmp2;
-    const tmp = result;
-    if (result != null) {
-      const sections = result.sections;
-      if (sections != null) {
-        tmp2 = sections[closure_0];
-      }
-    }
-    result2 = result2.result;
-    let tmp6;
-    const tmp4 = null != tmp2;
-    const tmp5 = result2;
-    if (result2 != null) {
-      const sections2 = result2.sections;
-      if (sections2 != null) {
-        tmp6 = sections2[closure_0];
-      }
-    }
-    const result3 = tmp.result;
-    let tmp9;
-    const tmp8 = null != tmp6;
-    if (result3 != null) {
-      const sections3 = result3.sections;
-      if (sections3 != null) {
-        tmp9 = sections3[closure_0];
-      }
-    }
-    if (tmp9 == null) {
-      const result4 = tmp5.result;
-      let tmp11;
-      if (result4 != null) {
-        tmp11 = result4.sections[closure_0];
-      }
-      tmp9 = tmp11;
-    }
-    commands = undefined;
-    const _Object = Object;
-    if (tmp9 != null) {
-      commands = tmp9.commands;
-    }
-    if (commands == null) {
-      commands = {};
-    }
-    const values2 = values(commands);
-    const mapped = values2.map((rootCommand) => {
-      let command = rootCommand;
-      if (null != rootCommand.rootCommand) {
-        const obj3 = { rootCommand: null, command: null, applicationId: null };
-        ({ rootCommand: obj2.rootCommand, rootCommand: obj2.command, applicationId: obj2.applicationId } = rootCommand);
-        const obj = closure_1_0(closure_1_2[6]);
-        command = obj.buildCommand(obj3);
-      }
-      return command;
-    });
-    closure_0 = mapped.reduce((acc, id) => {
-      acc[id.id] = id;
-      return acc;
-    }, {});
-    let application;
-    if (tmp9 != null) {
-      const descriptor = tmp9.descriptor;
-      if (descriptor != null) {
-        application = descriptor.application;
-      }
-    }
-    let obj = { application, commands: mapped1.filter(closure_0(sectionDescriptor[10]).isNotNullish), sectionDescriptor: descriptor1, isGuildInstalled: tmp8, isUserInstalled: tmp4 };
-    mapped1 = closure_1.map((item) => closure_0[item]);
-    descriptor1 = undefined;
-    if (tmp9 != null) {
-      descriptor1 = tmp9.descriptor;
-    }
-    return obj;
-  }, items1);
-  let commands = memo1.commands;
-  const sectionDescriptor = memo1.sectionDescriptor;
-  const isGuildInstalled = memo1.isGuildInstalled;
-  isUserInstalled = memo1.isUserInstalled;
-  let application = memo1.application;
-  let obj2 = require("CommandPermissionContext");
-  const permissionContext = obj2.usePermissionContext(channel, items);
-  let obj3 = {
+  const tmp = useCommandsForApplication(isUserInstalled.useMemo(() => ({ channel, type: "channel" }), items), arg1, arg2);
+  const commands = tmp.commands;
+  const sectionDescriptor = tmp.sectionDescriptor;
+  const isGuildInstalled = tmp.isGuildInstalled;
+  isUserInstalled = tmp.isUserInstalled;
+  const application = tmp.application;
+  let obj = require("CommandPermissionContext");
+  const permissionContext = obj.usePermissionContext(channel, items);
+  let obj2 = {
     application,
-    commands: obj.useMemo(() => {
+    commands: isUserInstalled.useMemo(() => {
       let allowedForChannel;
       const arr = allowedForChannel;
       if (null != allowedForChannel) {
@@ -703,8 +630,8 @@ export function useAccessibleCommandsForApplication(channel, arg1, arg2) {
           return hasAccessResult === CommandPermissionUtils.HasAccessResult.ALLOWED;
         });
       }
-    }, items2)
+    }, items1)
   };
-  items2 = [commands, permissionContext, sectionDescriptor, isGuildInstalled, isUserInstalled, channel];
-  return obj3;
+  items1 = [commands, permissionContext, sectionDescriptor, isGuildInstalled, isUserInstalled, channel];
+  return obj2;
 }

@@ -1,16 +1,16 @@
-// Module ID: 13124
-// Function ID: 13125
+// Module ID: 12979
+// Function ID: 12980
 // Name: ViewAllRow
-// Dependencies: [19, 17, 21, 5101, 6202, 1112, 5692, 2]
+// Dependencies: [19, 17, 21, 5186, 6800, 1113, 5708, 2]
 // Exports: default
 
-// Module 13124 (ViewAllRow)
+// Module 12979 (ViewAllRow)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import intl3 from "intl" /* 1112 */;
-import TableRow2 from "TableRow" /* 6202 */;
+import intl3 from "intl" /* 1113 */;
+import TableRow2 from "TableRow" /* 6800 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;
@@ -26,12 +26,12 @@ export default function ViewAllRow(title) {
   const tmp = closure_4();
   const TableRow = TableRow2.TableRow;
   if (null != title) {
-    const intl = tmp3(1112).intl;
+    const intl = tmp3(1113).intl;
     const obj = { title };
-    formatToPlainStringResult = intl.formatToPlainString(tmp3(1112).t["bj/2kV"], obj);
+    formatToPlainStringResult = intl.formatToPlainString(tmp3(1113).t["bj/2kV"], obj);
   }
   ({ color: "text-brand", variant: "body-md/semibold", children: intl2.format(intl3.t.gVw57p, {}) });
-  const Text = tmp3(5692).Text;
-  intl2 = tmp3(1112).intl;
+  const Text = tmp3(5708).Text;
+  intl2 = tmp3(1113).intl;
   return <TableRow accessibilityLabel={formatToPlainStringResult} label={null} onPress={onPress} end />;
 };

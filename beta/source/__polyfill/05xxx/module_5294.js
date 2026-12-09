@@ -1,93 +1,39 @@
 // Module ID: 5294
 // Function ID: 5295
-// Dependencies: [19, 5295, 1511]
+// Dependencies: [32, 5278, 5291]
+// Exports: useRiveBoolean
 
 // Module 5294
-import nanoid from "nanoid" /* 1511 */;
-import react from "react" /* 19 */;
+import react from "react" /* 5278 */;
+import _mod5291 from "module_5291" /* 5291 */;
+import _slicedToArray from "_slicedToArray" /* 32 */;
 
-let name;
+function getBooleanProperty(booleanProperty, arg1) {
+  return booleanProperty.booleanProperty(arg1);
+}
 
-let c2;
-let c3;
-let closure_4;
-let hasOwnProperty;
-({ useCallback: c2, useEffect: c3, useMemo: closure_4, useRef: hasOwnProperty } = react);
-const memoResult = react.memo((name) => {
-  name = name.name;
-  const handleOnMount = name.handleOnMount;
-  const handleOnUnmount = name.handleOnUnmount;
-  const handleOnUpdate = name.handleOnUpdate;
-  const children = name.children;
-  const hostName = name.hostName;
-  let obj = name(handleOnMount[1]);
-  const portal = obj.usePortal(hostName);
-  const addPortal = portal.addPortal;
-  const removePortal = portal.removePortal;
-  const items = [name];
-  let closure_7 = children(() => {
-    let nanoidResult = name;
-    if (!nanoidResult) {
-      const obj = nanoid;
-      nanoidResult = obj.nanoid();
-    }
-    return nanoidResult;
-  }, items);
-  const tmp2 = addPortal();
-  const ref = tmp2;
-  const tmp3 = addPortal();
-  let closure_9 = tmp3;
-  const tmp4 = addPortal();
-  const ref2 = tmp4;
-  const items1 = [handleOnMount, addPortal];
-  tmp2.current = handleOnUnmount(() => {
-    if (handleOnMount) {
-      tmp(() => addPortal(closure_1_7, children));
-    } else {
-      addPortal(closure_7, children);
-    }
-  }, items1);
-  const items2 = [handleOnUnmount, removePortal];
-  tmp3.current = handleOnUnmount(() => {
-    if (handleOnUnmount) {
-      tmp(() => removePortal(closure_1_7));
-    } else {
-      removePortal(closure_7);
-    }
-  }, items2);
-  const items3 = [handleOnUpdate, addPortal, children];
-  tmp4.current = handleOnUnmount(() => {
-    if (handleOnUpdate) {
-      tmp(() => addPortal(closure_1_7, children));
-    } else {
-      addPortal(closure_7, children);
-    }
-  }, items3);
-  handleOnUpdate(() => {
-    let current = ref.current;
-    if (current != null) {
-      current();
-    }
-    return () => {
-      const current = ref.current;
-      const tmp = ref;
-      if (current != null) {
-        current();
+export function useRiveBoolean(reducedMotion, instance) {
+  let tmp3;
+  let tmp4;
+  let tmp5;
+  const obj = react;
+  const cResult = obj.c(4);
+  const obj2 = _mod5291;
+  [tmp3, tmp4, tmp5] = obj2.useRiveProperty(instance, reducedMotion, getBooleanProperty);
+  _slicedToArray(obj2.useRiveProperty(instance, reducedMotion, getBooleanProperty), 3);
+  if (cResult[0] === tmp5) {
+    if (cResult[1] === tmp4) {
+      let tmp6;
+      if (cResult[2] === tmp3) {
+        tmp6 = cResult[3];
       }
-      closure_1_8.current = undefined;
-      tmp.current = undefined;
-      ref2.current = undefined;
-    };
-  }, []);
-  const items4 = [children];
-  handleOnUpdate(() => {
-    const current = ref2.current;
-    if (current != null) {
-      current();
+      return tmp6;
     }
-  }, items4);
-  return null;
-});
-memoResult.displayName = "Portal";
-
-export const Portal = memoResult;
+  }
+  const obj3 = { value: tmp3, setValue: tmp4, error: tmp5 };
+  cResult[0] = tmp5;
+  cResult[1] = tmp4;
+  cResult[2] = tmp3;
+  cResult[3] = obj3;
+  tmp6 = obj3;
+}

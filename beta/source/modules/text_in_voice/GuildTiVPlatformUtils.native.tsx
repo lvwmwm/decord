@@ -1,10 +1,10 @@
-// Module ID: 7902
-// Function ID: 7903
+// Module ID: 7950
+// Function ID: 7951
 // Name: GuildTiVPlatformUtils
-// Dependencies: [1112, 2]
+// Dependencies: [1113, 2]
 
-// Module 7902 (GuildTiVPlatformUtils)
-import intl2 from "intl" /* 1112 */;
+// Module 7950 (GuildTiVPlatformUtils)
+import intl2 from "intl" /* 1113 */;
 import size from "module_2" /* 2 */;
 
 const obj = {

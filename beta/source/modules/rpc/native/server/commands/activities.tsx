@@ -1,18 +1,18 @@
-// Module ID: 16003
-// Function ID: 16004
+// Module ID: 16344
+// Function ID: 16345
 // Name: commands/activities
-// Dependencies: [5, 5855, 1071, 7930, 15939, 5839, 15964, 7702, 10488, 7696, 6997, 7735, 8196, 7931, 10106, 5851, 2]
+// Dependencies: [5, 5866, 1071, 6527, 16278, 5824, 16305, 7733, 10652, 16296, 7727, 5389, 7768, 6528, 6534, 9895, 5862, 2]
 
-// Module 16003 (commands/activities)
-import OAuth2Scopes from "OAuth2Scopes" /* 5839 */;
-import RPCErrorDefault from "RPCError" /* 7702 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 7930 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10488 */;
-import validateOpenInviteDialog from "validateOpenInviteDialog" /* 15964 */;
+// Module 16344 (commands/activities)
+import OAuth2Scopes from "OAuth2Scopes" /* 5824 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6527 */;
+import RPCErrorDefault from "RPCError" /* 7733 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10652 */;
+import validateOpenInviteDialog from "validateOpenInviteDialog" /* 16305 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import Constants_mod from "Constants" /* 5855 */;
+import Constants_mod from "Constants" /* 5866 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 15939 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16278 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, c4;
@@ -49,7 +49,7 @@ let obj2 = {
     } else {
       const obj3 = { source: constants.ACTIVITY_INVITE, targetApplicationId: id };
       id = socket.application.id;
-      const showInstantInviteActionSheet = tmp(10488).showInstantInviteActionSheet;
+      const showInstantInviteActionSheet = tmp(10652).showInstantInviteActionSheet;
       instant_invite_InstantInviteUtils;
       const result1 = showInstantInviteActionSheet(tmp4, obj3);
     }
@@ -72,8 +72,8 @@ let obj4 = {
       let closure_0;
       let closure_1;
       let obj11;
-      let obj13;
-      let obj19;
+      let obj14;
+      let obj20;
       if (c4 === 2) {
         c4 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
@@ -115,29 +115,31 @@ let obj4 = {
                 const obj4 = { errorCode: constants2.INVALID_COMMAND };
                 const self11 = this;
                 const self12 = this;
-                const tmp70 = new tmp(c2[7])(obj4, "No application.");
-                throw tmp70;
+                const tmp75 = new tmp(c2[7])(obj4, "No application.");
+                throw tmp75;
               } else {
-                let tmp49;
-                if (tmp(c2[9])(socket)) {
-                  tmp49 = tmp(c2[10])(tmp92.context.surface);
+                const obj22 = socket(c2[9]);
+                const result = obj22.validateSocketFrameVisible(socket);
+                let tmp50;
+                if (tmp(c2[10])(socket)) {
+                  tmp50 = tmp(c2[11])(socket.context.surface);
                 }
-                tmp = tmp49;
-                if (null == tmp49) {
+                tmp = tmp50;
+                if (null == tmp50) {
                   const obj5 = { errorCode: constants2.UNKNOWN_ERROR };
                   const self9 = this;
                   const self10 = this;
-                  const tmp64 = new tmp(c2[7])(obj5, "Unable to find selected channel");
-                  throw tmp64;
+                  const tmp69 = new tmp(c2[7])(obj5, "Unable to find selected channel");
+                  throw tmp69;
                 } else {
                   obj6 = { mediaType: "photo", includeBase64: false, selectionLimit: 1 };
-                  const obj22 = tmp(c2[12]);
-                  if (!obj22.canUseAndroidPhotoPicker(obj6)) {
+                  const obj24 = tmp(c2[13]);
+                  if (!obj24.canUseAndroidPhotoPicker(obj6)) {
                     c2 = 1;
                     c3 = 3;
                     c4 = 1;
                     const obj7 = { value: obj11.requestPermission(constants.PHOTOS), done: false };
-                    obj11 = tmp(c2[13]);
+                    obj11 = tmp(c2[14]);
                     return obj7;
                   }
                 }
@@ -170,9 +172,9 @@ let obj4 = {
                 const obj12 = { name: closure_4.fileName, type: closure_4.type, uri: closure_4.uri };
                 c3 = 4;
                 c4 = 1;
-                const obj14 = { value: obj19.uploadImageAttachment(id, tmp, obj12), done: false };
-                obj19 = socket(c2[14]);
-                return obj14;
+                const obj15 = { value: obj20.uploadImageAttachment(id, tmp, obj12), done: false };
+                obj20 = socket(c2[15]);
+                return obj15;
               }
             }
           } else if (3 === c3) {
@@ -182,17 +184,17 @@ let obj4 = {
             } else if (arg0 === 2) {
               c2 = 0;
               c4 = 3;
-              const obj15 = { value, done: true };
-              return obj15;
+              const obj16 = { value, done: true };
+              return obj16;
             } else {
               closure_3 = value;
               c2 = 0;
               const tmp25 = closure_3;
               if (!tmp25) {
-                const obj16 = { errorCode: constants2.UNKNOWN_ERROR };
+                const obj17 = { errorCode: constants2.UNKNOWN_ERROR };
                 const self3 = this;
                 const self4 = this;
-                const tmp31 = new tmp(c2[7])(obj16, "Missing photo permissions");
+                const tmp31 = new tmp(c2[7])(obj17, "Missing photo permissions");
                 throw tmp31;
               }
             }
@@ -201,37 +203,39 @@ let obj4 = {
             throw value;
           } else if (arg0 === 2) {
             c4 = 3;
-            const obj17 = { value, done: true };
-            return obj17;
+            const obj18 = { value, done: true };
+            return obj18;
           } else {
             closure_5 = value;
             if (null != closure_5) {
               if (null != closure_5.url) {
-                if (!(closure_5 instanceof tmp(c2[15]))) {
+                if (!(closure_5 instanceof tmp(c2[16]))) {
                   const obj = { image_url: closure_5.url };
                   c4 = 3;
-                  const obj18 = { value: obj, done: true };
-                  return obj18;
+                  const obj19 = { value: obj, done: true };
+                  return obj19;
                 }
               }
             }
-            const obj20 = { errorCode: constants2.UNKNOWN_ERROR };
+            const obj21 = { errorCode: constants2.UNKNOWN_ERROR };
             const _JSON = JSON;
             const self = this;
             const self2 = this;
             const tmp18 = tmp(c2[7]);
-            const tmp182 = new tmp18(obj20, JSON.stringify(closure_5));
+            const tmp182 = new tmp18(obj21, JSON.stringify(closure_5));
             throw tmp182;
           }
+          const obj13 = socket(c2[9]);
+          const result1 = obj13.validateSocketFrameVisible(closure_129_0);
           c3 = 2;
           c4 = 1;
-          const obj21 = { value: obj13.launchImageLibraryAsync(obj6), done: false };
-          obj13 = tmp(c2[12]);
-          return obj21;
-        } catch (tmp72) {
+          const obj23 = { value: obj14.launchImageLibraryAsync(obj6), done: false };
+          obj14 = tmp(c2[13]);
+          return obj23;
+        } catch (tmp77) {
           if (0 === c2) {
             c4 = 3;
-            throw tmp72;
+            throw tmp77;
           } else {
             c3 = 1;
           }

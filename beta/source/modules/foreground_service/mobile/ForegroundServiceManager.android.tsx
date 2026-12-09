@@ -1,13 +1,13 @@
-// Module ID: 10415
-// Function ID: 10416
+// Module ID: 10981
+// Function ID: 10982
 // Name: ForegroundServiceManager
-// Dependencies: [17, 10416, 1345, 2123, 2]
+// Dependencies: [17, 10982, 1346, 2126, 2]
 
-// Module 10415 (ForegroundServiceManager)
+// Module 10981 (ForegroundServiceManager)
 import react_native from "react-native" /* 17 */;
-import _modDef1345 from "module_1345" /* 1345 */;
-import RequestGatewaySocketAll from "RequestGatewaySocket" /* 10416 */;
-import LifecycleManager from "LifecycleManager" /* 2123 */;
+import _modDef1346 from "module_1346" /* 1346 */;
+import RequestGatewaySocketAll from "RequestGatewaySocket" /* 10982 */;
+import LifecycleManager from "LifecycleManager" /* 2126 */;
 import size from "module_2" /* 2 */;
 
 const NativeModules = react_native.NativeModules;
@@ -63,7 +63,7 @@ class ForegroundServiceManager {
       }
     } else {
       const serviceNotifications4 = self.serviceNotifications;
-      const tmp16 = _modDef1345;
+      const tmp16 = _modDef1346;
       if (!tmp16(serviceNotifications4.get(arg0), usesGateway)) {
         usesGateway = usesGateway.usesGateway;
         obj = RequestGatewaySocketAll;

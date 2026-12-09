@@ -1,10 +1,10 @@
 // Module ID: 17123
 // Function ID: 17124
 // Name: AssetRegistry
-// Dependencies: [1118]
+// Dependencies: [1119]
 
 // Module 17123 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1118 */;
+import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/../discord_common/js/shared/images/flags", width: 70, height: 47, scales: [1], hash: "cfc9643cb00e44fae64bfeda3556bfd9", name: "hr", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/quests/native/images", width: 24, height: 24, scales: [2, 3], hash: "29e90efbc42f0240e161802e6d96e53c", name: "ic_wreath", type: "png" });

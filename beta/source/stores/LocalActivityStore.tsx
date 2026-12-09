@@ -1,35 +1,35 @@
-// Module ID: 7713
-// Function ID: 7714
+// Module ID: 7745
+// Function ID: 7746
 // Name: LocalActivityStore
-// Dependencies: [32, 4949, 2166, 2141, 7714, 7715, 7689, 1232, 6871, 4950, 2160, 14829, 5004, 5911, 1071, 4926, 9547, 6073, 12, 14830, 14831, 8469, 1345, 7826, 12353, 1406, 504, 572, 2]
+// Dependencies: [32, 5034, 2170, 2144, 7746, 7747, 7720, 1233, 5768, 5035, 2164, 15094, 5089, 5391, 1071, 5011, 8810, 5570, 12, 15095, 15096, 5887, 1346, 7872, 12145, 1407, 504, 572, 2]
 
-// Module 7713 (LocalActivityStore)
+// Module 7745 (LocalActivityStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import _modDef1345 from "module_1345" /* 1345 */;
-import FlagUtils from "FlagUtils" /* 1406 */;
-import ActivityTypes from "ActivityTypes" /* 6073 */;
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7826 */;
+import _modDef1346 from "module_1346" /* 1346 */;
+import FlagUtils from "FlagUtils" /* 1407 */;
+import ActivityTypes from "ActivityTypes" /* 5570 */;
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7872 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
-import ApplicationStore from "ApplicationStore" /* 2166 */;
-import RunningGameStore from "RunningGameStore" /* 2141 */;
-import SocialSdkApplicationStore from "SocialSdkApplicationStore" /* 7714 */;
-import FirstPartyRichPresenceStore from "FirstPartyRichPresenceStore" /* 7715 */;
-import SpotifyStore from "SpotifyStore" /* 7689 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6871 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import DetectableGameStore from "DetectableGameStore" /* 2160 */;
-import ExternalStreamingStore from "ExternalStreamingStore" /* 14829 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
-import SessionsStore from "SessionsStore" /* 5911 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
+import RunningGameStore from "RunningGameStore" /* 2144 */;
+import SocialSdkApplicationStore from "SocialSdkApplicationStore" /* 7746 */;
+import FirstPartyRichPresenceStore from "FirstPartyRichPresenceStore" /* 7747 */;
+import SpotifyStore from "SpotifyStore" /* 7720 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import DetectableGameStore from "DetectableGameStore" /* 2164 */;
+import ExternalStreamingStore from "ExternalStreamingStore" /* 15094 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
+import SessionsStore from "SessionsStore" /* 5391 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const ActivityFlagUtils = tmp(12353);
+const ActivityFlagUtils = tmp(12145);
 function updateActivities() {
   let id;
   let obj3;
@@ -312,7 +312,7 @@ let obj = {
         let tmp = activity.platform === ActivityGamePlatforms.ActivityGamePlatforms.EMBEDDED;
         const tmp11 = require;
         if (tmp) {
-          const tmp11Result = tmp11(12353);
+          const tmp11Result = tmp11(12145);
           tmp = !tmp11Result.isContextlessEmbeddedActivity(activity);
         }
         if (tmp) {
@@ -332,7 +332,7 @@ let obj = {
       tmp7 = null == closure_19[socketId];
     } else {
       const items = [pid, activity, partyPrivacy];
-      tmp7 = _modDef1345(closure_19[socketId], items);
+      tmp7 = _modDef1346(closure_19[socketId], items);
     }
     if (!tmp7) {
       if (null != activity) {

@@ -1,0 +1,11 @@
+// Module ID: 10128
+// Function ID: 10129
+// Dependencies: [2]
+
+// Module 10128
+import size from "module_2" /* 2 */;
+
+const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/activated/img_nitro_tier_0_activated_light-3x.png.js");
+
+export default "https://cdn.discordapp.com/assets/content/1ea99b9b00217739a21e8ea4012c93936533435b69fca03b310fc0b3ec5a42bb.png";
+export const metadata = { fileBytes: 16548 };

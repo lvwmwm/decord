@@ -1,17 +1,17 @@
-// Module ID: 10921
-// Function ID: 10922
+// Module ID: 11158
+// Function ID: 11159
 // Name: useStickerPickerListData
-// Dependencies: [19, 10894, 10860, 1228, 9786, 10893, 12, 1112, 6838, 9644, 2]
+// Dependencies: [19, 11131, 11006, 1229, 11036, 11130, 12, 1113, 6107, 11026, 2]
 // Exports: default
 
-// Module 10921 (useStickerPickerListData)
+// Module 11158 (useStickerPickerListData)
 import _modDef12 from "module_12" /* 12 */;
-import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1228 */;
-import StickersTypes from "StickersTypes" /* 6838 */;
-import PremiumUpsellSectionDivider from "PremiumUpsellSectionDivider" /* 9786 */;
-import StickerPickerStore from "StickerPickerStore" /* 10894 */;
+import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1229 */;
+import StickersTypes from "StickersTypes" /* 6107 */;
+import PremiumUpsellSectionDivider from "PremiumUpsellSectionDivider" /* 11036 */;
+import StickerPickerStore from "StickerPickerStore" /* 11131 */;
 import react from "react" /* 19 */;
-import StickerPickerConstants from "StickerPickerConstants" /* 10860 */;
+import StickerPickerConstants from "StickerPickerConstants" /* 11006 */;
 import size from "module_2" /* 2 */;
 
 let c5, packToScrollToIndex;
@@ -21,7 +21,7 @@ let hasOwnProperty;
 let metroImportDefault;
 let metroRequire;
 let tmp2;
-const age_gate_AgeGateUtils = tmp2(9644);
+const age_gate_AgeGateUtils = tmp2(11026);
 let useStickerPickerStore = StickerPickerStore.useStickerPickerStore;
 ({ MIN_MARGIN: hasOwnProperty, ROW_HEIGHT: metroRequire, STICKER_SIZE: metroImportDefault, LABEL_HEIGHT } = StickerPickerConstants);
 const StickerPickerSectionType = { STICKERS: 0, [0]: "STICKERS", NSFW: 1, [1]: "NSFW" };

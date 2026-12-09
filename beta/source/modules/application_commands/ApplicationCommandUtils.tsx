@@ -1,21 +1,21 @@
-// Module ID: 8242
-// Function ID: 8243
+// Module ID: 8244
+// Function ID: 8245
 // Name: ApplicationCommandUtils
-// Dependencies: [4954, 8175, 7131, 1071, 1082, 8243, 2119, 5753, 1083, 12, 38, 14, 6071, 2]
+// Dependencies: [5039, 8212, 6673, 1071, 1082, 8245, 2122, 8246, 1083, 12, 38, 14, 5567, 2]
 // Exports: allChannelsSentinel, applicationPermissionsList, buildApplicationCommands, canUseApplicationCommands, extractInteractionDataProps, getApplicationCommandOptionQueryOptions, getApplicationCommandSection, getCommandAttachmentDraftType, getCommandTriggerSection, getInitialInteractionMetadata, getMatchingGroupCommands, hasAccess, hasCommandIndexForApp, isSnowflake, trackCommandSelected
 
-// Module 8242 (ApplicationCommandUtils)
+// Module 8244 (ApplicationCommandUtils)
 import _modDef12 from "module_12" /* 12 */;
 import _modDef14 from "module_14" /* 14 */;
 import _modDef38 from "module_38" /* 38 */;
 import Constants2 from "Constants" /* 1082 */;
-import Server from "Server" /* 2119 */;
-import ChannelRecord from "ChannelRecord" /* 4954 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5753 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6071 */;
-import DraftStore from "DraftStore" /* 8175 */;
-import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8243 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 7131 */;
+import Server from "Server" /* 2122 */;
+import ChannelRecord from "ChannelRecord" /* 5039 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5567 */;
+import DraftStore from "DraftStore" /* 8212 */;
+import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8245 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8246 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6673 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;
@@ -37,7 +37,7 @@ function buildCommand(arg0) {
   let rootCommand;
   let subCommandPath;
   let useKeyedPermissions;
-  const f93373 = (choices) => {
+  const f94320 = (choices) => {
     let description;
     let mapped;
     let mapped1;
@@ -63,7 +63,7 @@ function buildCommand(arg0) {
     const options = choices.options;
     mapped1 = undefined;
     if (options != null) {
-      mapped1 = options.map(f93373);
+      mapped1 = options.map(f94320);
     }
     ({ name_localized: obj.serverLocalizedName, name_localized } = choices);
     if (name_localized == null) {
@@ -147,7 +147,7 @@ function buildCommand(arg0) {
   ({ description: obj3.untranslatedDescription, options } = command);
   mapped2 = undefined;
   if (options != null) {
-    mapped2 = options.map(f93373);
+    mapped2 = options.map(f94320);
   }
   deserializeResult = undefined;
   if (null != rootCommand.default_member_permissions) {
@@ -186,7 +186,7 @@ function buildSubCommands(arg0) {
   } else {
     const tmp2 = require;
     if (command.type !== Server.ApplicationCommandOptionType.SUB_COMMAND) {
-      if (command.type !== tmp2(2119).ApplicationCommandOptionType.SUB_COMMAND_GROUP) {
+      if (command.type !== tmp2(2122).ApplicationCommandOptionType.SUB_COMMAND_GROUP) {
         const obj = { rootCommand, command, applicationId, subCommandPath, useKeyedPermissions };
         const items1 = [buildCommand(obj)];
         return items1;
@@ -338,8 +338,8 @@ export function getApplicationCommandOptionQueryOptions(activeOption) {
   const STRING = Server.ApplicationCommandOptionType.STRING;
   const type2 = activeOption.type;
   const CHANNEL = Server.ApplicationCommandOptionType.CHANNEL;
-  const tmp3 = activeOption.type === Server.ApplicationCommandOptionType.USER || activeOption.type === tmp(2119).ApplicationCommandOptionType.MENTIONABLE;
-  const tmp4 = activeOption.type === tmp(2119).ApplicationCommandOptionType.ROLE || activeOption.type === tmp(2119).ApplicationCommandOptionType.MENTIONABLE;
+  const tmp3 = activeOption.type === Server.ApplicationCommandOptionType.USER || activeOption.type === tmp(2122).ApplicationCommandOptionType.MENTIONABLE;
+  const tmp4 = activeOption.type === tmp(2122).ApplicationCommandOptionType.ROLE || activeOption.type === tmp(2122).ApplicationCommandOptionType.MENTIONABLE;
   return { canMentionEveryone: type === STRING || tmp4, canMentionHere: type === STRING, canMentionChannels: type === STRING || type2 === CHANNEL, canMentionUsers: type === STRING || tmp3, canMentionRoles: type === STRING || tmp4, canMentionAnyGuildUser: tmp3, canMentionNonMentionableRoles: tmp4, canMentionOtherGlobals: type === STRING };
 }
 export function allChannelsSentinel(guildId) {

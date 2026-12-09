@@ -1,11 +1,11 @@
-// Module ID: 5002
-// Function ID: 5003
+// Module ID: 5087
+// Function ID: 5088
 // Name: isChangelogUser
-// Dependencies: [5003, 2]
+// Dependencies: [5088, 2]
 // Exports: default
 
-// Module 5002 (isChangelogUser)
-import ChangelogConstants from "ChangelogConstants" /* 5003 */;
+// Module 5087 (isChangelogUser)
+import ChangelogConstants from "ChangelogConstants" /* 5088 */;
 import size from "module_2" /* 2 */;
 
 const SYSTEM_UPDATES_USER_ID = ChangelogConstants.SYSTEM_UPDATES_USER_ID;

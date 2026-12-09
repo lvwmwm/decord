@@ -1,13 +1,13 @@
-// Module ID: 18787
-// Function ID: 18788
+// Module ID: 19144
+// Function ID: 19145
 // Name: conjureSetupAskCard
-// Dependencies: [19, 7768, 1112, 4284, 18723, 504, 18721, 18720, 18719, 18605, 2]
+// Dependencies: [19, 7813, 1113, 4338, 19082, 504, 19080, 19079, 19078, 18970, 2]
 // Exports: useConjureSetupAskCard
 
-// Module 18787 (conjureSetupAskCard)
-import conjureSettingsAsks from "conjureSettingsAsks" /* 18721 */;
+// Module 19144 (conjureSetupAskCard)
+import conjureSettingsAsks from "conjureSettingsAsks" /* 19080 */;
 import react from "react" /* 19 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 7768 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 7813 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -68,10 +68,10 @@ export function useConjureSetupAskCard(projectId, merged) {
   const conjureSettingsAskSource = useConjureSettingsAskSource(projectId, request1, askId);
   if ("keys" === merged.kind) {
     const request = merged.request;
-    const obj3 = { ask: obj4, body: intl.string(askId1(4284).MPGSHL), keys: fields.map((name) => name.name), tags: fields1.map((id) => ({ id: id.name, label: id.label })), summary: tmp2Result.conjureSavedKeysSummary(fields2.map((label) => label.label)), awaiting: null != awaiting, transitionId: cardId };
+    const obj3 = { ask: obj4, body: intl.string(askId1(4338).MPGSHL), keys: fields.map((name) => name.name), tags: fields1.map((id) => ({ id: id.name, label: id.label })), summary: tmp2Result.conjureSavedKeysSummary(fields2.map((label) => label.label)), awaiting: null != awaiting, transitionId: cardId };
     obj4 = { kind: "keys", request, status: merged.status };
     ({ cardId, awaiting } = merged);
-    intl = tmp2(1112).intl;
+    intl = tmp2(1113).intl;
     fields = request.fields;
     fields1 = request.fields;
     fields2 = request.fields;
@@ -81,16 +81,16 @@ export function useConjureSetupAskCard(projectId, merged) {
   } else {
     const request2 = merged.request;
     const summary = conjureSettingsAskSource.summary;
-    obj5 = { ask: obj6, body: intl6.string(askId1(4284).XuOf5s), keys: request2.keys, tags: [], summary: summary.join(" \u00B7 "), awaiting: false, transitionId: null };
+    obj5 = { ask: obj6, body: intl6.string(askId1(4338).XuOf5s), keys: request2.keys, tags: [], summary: summary.join(" \u00B7 "), awaiting: false, transitionId: null };
     obj6 = { kind: "settings", request: request2, askId: merged.askId, saved: null, superseded: null };
     ({ saved: obj11.saved, superseded: obj11.superseded } = conjureSettingsAskSource);
-    intl6 = tmp2(1112).intl;
+    intl6 = tmp2(1113).intl;
     tmp10 = askId1;
   }
   const tmp2Result3 = require("conjureSetupAsk");
   const conjureSetupAskStateResult = tmp2Result3.conjureSetupAskState(obj5.ask, stateFromStores);
   let str = obj5.transitionId;
-  const useSecretRequestStatusChanged = tmp2(18719).useSecretRequestStatusChanged;
+  const useSecretRequestStatusChanged = tmp2(19078).useSecretRequestStatusChanged;
   require("ConjureSecretRequestState");
   if (str == null) {
     str = "";
@@ -127,14 +127,14 @@ export function useConjureSetupAskCard(projectId, merged) {
     flag = 1 === length;
   }
   if (flag) {
-    flag = keys[0] === tmp2(18605).CONJURE_OVERLAY_GAMES_SETTING_KEY;
+    flag = keys[0] === tmp2(18970).CONJURE_OVERLAY_GAMES_SETTING_KEY;
   }
   const obj7 = { state: conjureSetupAskStateResult, copy: obj9, awaiting: obj5.awaiting, note, tags: null, summary: null, editForm: obj10, entering: secretRequestStatusChanged, transitionId: obj5.transitionId, markSaved: callback };
-  obj9 = { title: intl2.string(tmp10(4284)["jZjP+I"]), open: intl3.string(tmp10(4284).d49riY), saved: intl4.string(tmp10(4284).AxBLLy), superseded: intl5.string(tmp10(4284)["+uXDk+"]) };
-  intl2 = tmp2(1112).intl;
-  intl3 = tmp2(1112).intl;
-  intl4 = tmp2(1112).intl;
-  intl5 = tmp2(1112).intl;
+  obj9 = { title: intl2.string(tmp10(4338)["jZjP+I"]), open: intl3.string(tmp10(4338).d49riY), saved: intl4.string(tmp10(4338).AxBLLy), superseded: intl5.string(tmp10(4338)["+uXDk+"]) };
+  intl2 = tmp2(1113).intl;
+  intl3 = tmp2(1113).intl;
+  intl4 = tmp2(1113).intl;
+  intl5 = tmp2(1113).intl;
   if (note == null) {
     let body = null;
     if (!flag) {

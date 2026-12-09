@@ -1,23 +1,24 @@
-// Module ID: 8529
-// Function ID: 8530
+// Module ID: 9074
+// Function ID: 9075
 // Name: useEventException
-// Dependencies: [5833, 504, 2]
+// Dependencies: [5818, 504, 2]
 // Exports: default, getEventException
 
-// Module 8529 (useEventException)
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5833 */;
+// Module 9074 (useEventException)
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5818 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
+const f96083 = (event_exception_id) => event_exception_id.event_exception_id === constants;
 const result = size.fileFinishedImporting("modules/guild_scheduled_events/useEventException.tsx");
 
 export default function useEventException(arg0, arg1) {
   let closure_0;
   _require = arg1;
-  const obj = require("get initialized");
   const items = [GuildScheduledEventStore];
+  const obj = require("get initialized");
   const stateFromStoresArray = obj.useStateFromStoresArray(items, () => {
     const guildScheduledEvent = GuildScheduledEventStore.getGuildScheduledEvent(closure_0);
     let prop;
@@ -32,7 +33,7 @@ export default function useEventException(arg0, arg1) {
   _require = arg0;
   let found;
   if (stateFromStoresArray != null) {
-    found = stateFromStoresArray.find((event_exception_id) => event_exception_id.event_exception_id === closure_0);
+    found = stateFromStoresArray.find(f96083);
   }
   return found;
 };
@@ -48,7 +49,7 @@ export function getEventException(recurrenceId, eventId) {
   let closure_0 = recurrenceId;
   let found;
   if (prop != null) {
-    found = prop.find((event_exception_id) => event_exception_id.event_exception_id === closure_0);
+    found = prop.find(f96083);
   }
   return found;
 }

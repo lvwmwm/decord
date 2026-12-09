@@ -1,19 +1,19 @@
-// Module ID: 10793
-// Function ID: 10794
+// Module ID: 10958
+// Function ID: 10959
 // Name: AlertNotification
-// Dependencies: [19, 17, 21, 7110, 9479, 575, 5101, 10689, 1112, 6184, 10735, 8000, 10696, 2]
+// Dependencies: [19, 17, 21, 6651, 8766, 575, 5186, 10849, 1113, 5748, 10902, 8037, 10864, 2]
 // Exports: default
 
-// Module 10793 (AlertNotification)
+// Module 10958 (AlertNotification)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1112 */;
-import transitionToChannel from "transitionToChannel" /* 6184 */;
-import GuildIcon from "GuildIcon" /* 7110 */;
-import ClipView from "ClipView" /* 9479 */;
+import intl3 from "intl" /* 1113 */;
+import transitionToChannel from "transitionToChannel" /* 5748 */;
+import GuildIcon from "GuildIcon" /* 6651 */;
+import ClipView from "ClipView" /* 8766 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -40,18 +40,18 @@ export default function AlertNotification(notification) {
   const guild = notification.guild;
   const key = notification.key;
   const tmp = closure_9();
-  let obj = channel(10689);
+  let obj = channel(10849);
   const incidentData = obj.useGuildIncidentsState(key).incidentData;
   let raidDetectedAt;
   if (incidentData != null) {
     raidDetectedAt = incidentData.raidDetectedAt;
   }
   if (null != raidDetectedAt) {
-    const intl2 = tmp2(1112).intl;
-    stringResult = intl2.string(tmp2(1112).t.Mn3elp);
+    const intl2 = tmp2(1113).intl;
+    stringResult = intl2.string(tmp2(1113).t.Mn3elp);
   } else {
-    let intl = tmp2(1112).intl;
-    stringResult = intl.string(tmp2(1112).t.evRhwg);
+    let intl = tmp2(1113).intl;
+    stringResult = intl.string(tmp2(1113).t.evRhwg);
   }
   const items = [guild];
   const items1 = [channel.id];
@@ -70,16 +70,16 @@ export default function AlertNotification(notification) {
     const obj = transitionToChannel;
     obj.transitionToChannel(channel.id, { navigationReplace: true });
   }, items1);
-  const obj2 = { icon: closure_7(closure_6, obj3), header: memo, children: closure_5(channel(10696).SystemMessageText, { text: stringResult }), onPress: callback, notification };
+  const obj2 = { icon: closure_7(closure_6, obj3), header: memo, children: closure_5(channel(10864).SystemMessageText, { text: stringResult }), onPress: callback, notification };
   obj3 = { children: items3 };
-  const NotificationPressable = tmp2(10735).NotificationPressable;
-  const obj4 = { cutouts: items2, children: closure_5(guild(7110), { guild, selected: false }) };
+  const NotificationPressable = tmp2(10902).NotificationPressable;
+  const obj4 = { cutouts: items2, children: closure_5(guild(6651), { guild, selected: false }) };
   items2 = [size];
-  const tmp8 = guild(9479);
+  const tmp8 = guild(8766);
   items3 = [closure_5(tmp8, obj4), ];
   const obj5 = { style: tmp.warningBadge, children: closure_5(WarningIcon, obj6) };
   obj6 = { style: tmp.warningIcon, color: guild(575).colors.ICON_FEEDBACK_WARNING };
-  WarningIcon = tmp2(8000).WarningIcon;
+  WarningIcon = tmp2(8037).WarningIcon;
   items3[1] = closure_5(View, obj5);
   return closure_5(NotificationPressable, obj2);
 };

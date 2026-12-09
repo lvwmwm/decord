@@ -1,17 +1,17 @@
-// Module ID: 14221
-// Function ID: 14222
+// Module ID: 14692
+// Function ID: 14693
 // Name: MediaViewer
-// Dependencies: [32, 19, 17, 21, 1380, 1655, 14222, 14223, 8678, 5361, 7486, 6437, 6438, 8932, 14228, 14229, 14206, 6168, 5311, 1708, 8865, 8968, 10078, 14230, 10080, 2]
+// Dependencies: [32, 19, 17, 21, 1381, 1658, 14693, 14694, 8846, 6967, 7386, 7610, 7637, 8871, 14699, 14700, 14677, 5702, 5734, 1711, 8841, 8907, 9865, 14701, 9867, 2]
 
-// Module 14221 (MediaViewer)
-import useVideoControls from "useVideoControls" /* 8865 */;
-import MediaViewerDimensionsContext from "MediaViewerDimensionsContext" /* 8932 */;
-import MediaViewerItem2 from "MediaViewerItem" /* 14223 */;
+// Module 14692 (MediaViewer)
+import useVideoControls from "useVideoControls" /* 8841 */;
+import MediaViewerDimensionsContext from "MediaViewerDimensionsContext" /* 8871 */;
+import MediaViewerItem2 from "MediaViewerItem" /* 14694 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size_mod from "module_2" /* 2 */;
 
 let _undefined, _undefined2;
@@ -281,7 +281,7 @@ function MediaViewer(arg0) {
       let num;
       let pan = null;
       if (!c0) {
-        pan = uri.pan;
+        pan = _undefined.pan;
       }
       const obj = { transform: items, opacity: num };
       const merged = Object.assign(pan);
@@ -415,7 +415,7 @@ let closure_13 = react.memo(function MediaViewer(entranceAnimationDriver) {
   class MediaViewerTsx1 {
     constructor() {
       const value = _undefined.get();
-      const tmp2 = !value && !_undefined2.get();
+      const tmp2 = !value && !uri.get();
       return tmp2;
     }
   }

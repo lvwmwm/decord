@@ -1,16 +1,16 @@
-// Module ID: 8383
-// Function ID: 8384
+// Module ID: 9747
+// Function ID: 9748
 // Name: UserSearchUtils
-// Dependencies: [8384, 5013, 5043, 1071, 2154, 5157, 2]
+// Dependencies: [9748, 5098, 5128, 1071, 2158, 5242, 2]
 // Exports: cleanString, getNames, getRelationshipType
 
-// Module 8383 (UserSearchUtils)
+// Module 9747 (UserSearchUtils)
 import Constants from "Constants" /* 1071 */;
-import StringUtils from "StringUtils" /* 2154 */;
-import UserUtilsDefault from "UserUtils" /* 5157 */;
-import FriendSuggestionStore from "FriendSuggestionStore" /* 8384 */;
-import GuildMemberStore from "GuildMemberStore" /* 5013 */;
-import RelationshipStore from "RelationshipStore" /* 5043 */;
+import StringUtils from "StringUtils" /* 2158 */;
+import UserUtilsDefault from "UserUtils" /* 5242 */;
+import FriendSuggestionStore from "FriendSuggestionStore" /* 9748 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
 import size from "module_2" /* 2 */;
 
 const RelationshipTypes = Constants.RelationshipTypes;
@@ -37,7 +37,7 @@ export function getNames(user) {
   const nick = RelationshipStore.getNickname(user.id);
   if (null != nick) {
     const tmp = names;
-    const obj3 = names(2154);
+    const obj3 = names(2158);
     let str = obj3.stripDiacritics(nick.toLocaleLowerCase());
     let str2 = str.trim();
     names[nick] = str2.split(" ");
@@ -46,14 +46,14 @@ export function getNames(user) {
   const globalName = obj4.getGlobalName(user);
   const tmp4 = null != globalName && null == names[globalName];
   if (tmp4) {
-    const obj6 = names(2154);
+    const obj6 = names(2158);
     const str4 = obj6.stripDiacritics(globalName.toLocaleLowerCase());
     const str5 = str4.trim();
     names[globalName] = str5.split(" ");
   }
   const username2 = user.username;
   const username = user.username;
-  const obj7 = names(2154);
+  const obj7 = names(2158);
   const str7 = obj7.stripDiacritics(username2.toLocaleLowerCase());
   const str8 = str7.trim();
   names[username] = str8.split(" ");

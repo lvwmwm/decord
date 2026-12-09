@@ -1,28 +1,27 @@
-// Module ID: 20110
-// Function ID: 20111
+// Module ID: 20485
+// Function ID: 20486
 // Name: SoundboardSoundCreationPreview
-// Dependencies: [32, 5, 19, 17, 5102, 6983, 6059, 21, 575, 5101, 5705, 20111, 5665, 1655, 8944, 7386, 10362, 1380, 20103, 504, 20112, 5311, 9572, 16053, 5782, 1112, 6210, 7105, 18798, 7856, 20113, 5692, 2]
+// Dependencies: [32, 5, 19, 17, 5187, 6688, 5554, 21, 575, 5186, 5727, 20486, 5699, 1658, 8883, 7288, 10858, 1381, 20478, 504, 5734, 8818, 16393, 5898, 1113, 6809, 6645, 19155, 7902, 20487, 5708, 2]
 // Exports: default
 
-// Module 20110 (SoundboardSoundCreationPreview)
+// Module 20485 (SoundboardSoundCreationPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import timing_timing from "timing/timing" /* 5311 */;
-import useToken from "useToken" /* 5665 */;
-import ButtonConstants from "ButtonConstants" /* 5705 */;
-import Constants from "Constants" /* 6059 */;
-import SoundboardConstants from "SoundboardConstants" /* 6983 */;
-import TextTrackTypeDefault from "TextTrackType" /* 8944 */;
-import SoundboardWaveformTrimFrame from "SoundboardWaveformTrimFrame" /* 20111 */;
-import SoundboardTrimWindow from "SoundboardTrimWindow" /* 20112 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import Constants from "Constants" /* 5554 */;
+import useToken from "useToken" /* 5699 */;
+import ButtonConstants from "ButtonConstants" /* 5727 */;
+import timing_timing from "timing/timing" /* 5734 */;
+import SoundboardConstants from "SoundboardConstants" /* 6688 */;
+import TextTrackTypeDefault from "TextTrackType" /* 8883 */;
+import SoundboardWaveformTrimFrame from "SoundboardWaveformTrimFrame" /* 20486 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5102 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
+import createStyles_mod from "createStyles" /* 5186 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size_mod from "module_2" /* 2 */;
 
 let c4, c5, dependencyMap, diff, height, set;
@@ -37,7 +36,7 @@ let size;
 let size1;
 let tmp3;
 let unpackModuleId;
-const _modDef1655 = tmp3(1655);
+const _modDef1658 = tmp3(1658);
 function PlayheadLine(arg0) {
   let items2;
   let progress;
@@ -55,7 +54,7 @@ function PlayheadLine(arg0) {
   let c1;
   let c2;
   [tmp5, tmp6, tmp7, tmp8] = items;
-  const obj2 = _mod1655;
+  const obj2 = _mod1658;
   class SoundboardSoundCreationPreviewTsx1 {
     constructor() {
       obj = { left: null, opacity: null };
@@ -76,7 +75,7 @@ function PlayheadLine(arg0) {
   const animatedStyle = obj2.useAnimatedStyle(SoundboardSoundCreationPreviewTsx1);
   const obj3 = { pointerEvents: "none", style: items2 };
   items2 = [tmp.playheadLine, animatedStyle, { backgroundColor: token }];
-  return authStore(_modDef1655.View, obj3);
+  return authStore(_modDef1658.View, obj3);
 }
 let react = react_mod;
 const View = react_native.View;
@@ -123,11 +122,11 @@ let closure_17 = PlatformUtils.isIOS() ? (function VideoPreviewPlayer(onLoad) {
   uri = uri.uri;
   let volume = uri.volume;
   ({ onLoad, onEnd, onError } = uri);
-  let tmp = volume(7386)(onLoad);
+  let tmp = volume(7288)(onLoad);
   dependencyMap = tmp;
-  const tmp2 = volume(7386)(onEnd);
+  const tmp2 = volume(7288)(onEnd);
   let closure_3 = tmp2;
-  const tmp3 = volume(7386)(onError);
+  const tmp3 = volume(7288)(onError);
   let closure_4 = tmp3;
   const items = [uri, volume, tmp, tmp2, tmp3];
   const effect = react.useEffect(() => {
@@ -408,7 +407,7 @@ export default function SoundboardSoundCreationPreview(source) {
   sharedValue2 = obj5.useSharedValue(1);
   const items3 = [num];
   memo = obj.useMemo(() => {
-    const obj = SoundboardTrimWindow;
+    const obj = SoundboardWaveformTrimFrame;
     return obj.getTrimWindowLimits(num, 1000 * MAX_SOUND_LENGTH_SECONDS);
   }, items3);
   const tmp2Result6 = tmp2(obj.useState(null), 2);
@@ -434,7 +433,7 @@ export default function SoundboardSoundCreationPreview(source) {
   }, items5);
   const items6 = [memo1, num];
   memo2 = obj.useMemo(() => {
-    const obj = SoundboardTrimWindow;
+    const obj = SoundboardWaveformTrimFrame;
     return obj.getTrimInMs(memo1, num, 1000 * MAX_SOUND_LENGTH_SECONDS);
   }, items6);
   if (null != memo2) {
@@ -452,7 +451,7 @@ export default function SoundboardSoundCreationPreview(source) {
     if (!tmp2) {
       const result = sharedValue.set(tmp.fromRatio);
       set = sharedValue.set;
-      const obj = { duration: first2.durationMs, easing: _mod1655.Easing.linear };
+      const obj = { duration: first2.durationMs, easing: _mod1658.Easing.linear };
       const withTiming = timing_timing.withTiming;
       const toRatio = tmp.toRatio;
       timing_timing;
@@ -463,7 +462,7 @@ export default function SoundboardSoundCreationPreview(source) {
     closure_10(null);
     const result = sharedValue.set(-1);
   }, items9);
-  const tmp34 = volume(onDurationChange[22])();
+  const tmp34 = volume(onDurationChange[21])();
   closure_23 = tmp34;
   const items10 = [uri, preview, first2, first3, memo2, memo1, volume, tmp34];
   let callback2 = obj.useCallback(uri(function*(arg0, value) {
@@ -514,7 +513,7 @@ export default function SoundboardSoundCreationPreview(source) {
                     obj7 = source(onDurationChange[18]);
                     return obj5;
                   } else {
-                    const obj8 = { uri: null, fromRatio: 0, toRatio: 1, durationMs: null, volume: tmp(onDurationChange[23])(volume) };
+                    const obj8 = { uri: null, fromRatio: 0, toRatio: 1, durationMs: null, volume: tmp(onDurationChange[22])(volume) };
                     ({ audioUri: obj6.uri, durationMs: obj6.durationMs } = tmp79);
                     closure_10(obj8);
                   }
@@ -533,10 +532,10 @@ export default function SoundboardSoundCreationPreview(source) {
           if (2 === c4) {
             c3 = 1;
             if (closure_129_23()) {
-              const presentError = source(onDurationChange[24]).presentError;
-              const tmp40 = source(onDurationChange[24]);
-              const intl = source(onDurationChange[25]).intl;
-              presentError(intl.string(source(onDurationChange[25]).t.M17qLj));
+              const presentError = source(onDurationChange[23]).presentError;
+              const tmp40 = source(onDurationChange[23]);
+              const intl = source(onDurationChange[24]).intl;
+              presentError(intl.string(source(onDurationChange[24]).t.M17qLj));
             }
           } else if (3 === c4) {
             if (arg0 === 1) {
@@ -572,7 +571,7 @@ export default function SoundboardSoundCreationPreview(source) {
           } else {
             tmp = value;
             if (closure_129_23()) {
-              const obj = { uri: tmp.audioUri, fromRatio: null, toRatio: null, durationMs: tmp.durationMs, volume: tmp(onDurationChange[23])(closure_129_1) };
+              const obj = { uri: tmp.audioUri, fromRatio: null, toRatio: null, durationMs: tmp.durationMs, volume: tmp(onDurationChange[22])(closure_129_1) };
               ({ start: obj.fromRatio, end: obj.toRatio } = closure_129_21);
               closure_129_10(obj);
               c3 = 1;
@@ -626,27 +625,27 @@ export default function SoundboardSoundCreationPreview(source) {
   let obj8 = { style: tmp.waveformRow, children: items13 };
   const items12 = [tmp.playButton, ];
   let playButtonDisabled = null;
-  const PressableOpacity = tmp15(tmp16[26]).PressableOpacity;
+  const PressableOpacity = tmp15(tmp16[25]).PressableOpacity;
   if (null == preview) {
     playButtonDisabled = tmp.playButtonDisabled;
   }
   let obj9 = { style: items12, accessibilityRole: "button", accessibilityLabel: string(tmp39 ? t.hHBkuG : t.CCRKNz), accessibilityState: { disabled: tmp48, busy: first3 }, onPress: callback2, disabled: null == preview || first3, children: tmp46Result };
   items12[1] = playButtonDisabled;
-  let intl = tmp15(tmp16[25]).intl;
+  let intl = tmp15(tmp16[24]).intl;
   string = intl.string;
-  t = tmp15(tmp16[25]).t;
+  t = tmp15(tmp16[24]).t;
   tmp48 = null == preview || first3;
   if (tmp39) {
     callback2 = callback1;
   }
   if (first3) {
-    tmp46Result = tmp46(tmp15(tmp16[27]).ActivityIndicator, { size: "small" });
+    tmp46Result = tmp46(tmp15(tmp16[26]).ActivityIndicator, { size: "small" });
   } else {
     let PlayIcon;
     if (tmp39) {
-      PlayIcon = tmp15(tmp16[28]).StopIcon;
+      PlayIcon = tmp15(tmp16[27]).StopIcon;
     } else {
-      PlayIcon = tmp15(tmp16[29]).PlayIcon;
+      PlayIcon = tmp15(tmp16[28]).PlayIcon;
     }
     let obj10 = { size: "sm", color: tmp33(tmp16[8]).colors.CONTROL_SECONDARY_TEXT_DEFAULT };
     tmp46Result = tmp46(PlayIcon, obj10);
@@ -667,12 +666,12 @@ export default function SoundboardSoundCreationPreview(source) {
     children: tmp46Result5
   };
   if (tmp36) {
-    tmp46Result5 = tmp46(tmp15(tmp16[27]).ActivityIndicator, {});
+    tmp46Result5 = tmp46(tmp15(tmp16[26]).ActivityIndicator, {});
   } else {
     const obj13 = { waveform, height, trimStartRatio: num2, trimEndRatio: num3 };
     num2 = 0;
     let tmp52 = height;
-    const tmp33Result = volume(onDurationChange[30]);
+    const tmp33Result = volume(onDurationChange[29]);
     if (null != preview && null != first4) {
       num2 = memo1.start;
     }
@@ -710,9 +709,9 @@ export default function SoundboardSoundCreationPreview(source) {
   children[1] = tmp40(closure_6, obj8);
   let tmp46Result8 = null;
   if (tmp29) {
-    const obj16 = { variant: "body-xs/medium", color: "text-feedback-warning", style: tmp.trimError, children: intl2.format(source(onDurationChange[25]).t["e12/z4"], obj17) };
-    const Text = tmp15(tmp16[31]).Text;
-    intl2 = tmp15(tmp16[25]).intl;
+    const obj16 = { variant: "body-xs/medium", color: "text-feedback-warning", style: tmp.trimError, children: intl2.format(source(onDurationChange[24]).t["e12/z4"], obj17) };
+    const Text = tmp15(tmp16[30]).Text;
+    intl2 = tmp15(tmp16[24]).intl;
     obj17 = { limit: tmp28 };
     tmp46Result8 = tmp46(Text, obj16);
   }

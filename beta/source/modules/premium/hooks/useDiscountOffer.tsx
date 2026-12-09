@@ -1,15 +1,15 @@
-// Module ID: 9218
-// Function ID: 9219
+// Module ID: 8553
+// Function ID: 8554
 // Name: useDiscountOffer
-// Dependencies: [32, 19, 1388, 9197, 1390, 504, 2175, 4945, 2]
+// Dependencies: [32, 19, 1389, 6003, 1391, 504, 2179, 5030, 2]
 // Exports: default
 
-// Module 9218 (useDiscountOffer)
-import PremiumConstants from "PremiumConstants" /* 1390 */;
+// Module 8553 (useDiscountOffer)
+import PremiumConstants from "PremiumConstants" /* 1391 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
-import UserOfferStore from "UserOfferStore" /* 9197 */;
+import UserStore from "UserStore" /* 1389 */;
+import UserOfferStore from "UserOfferStore" /* 6003 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -52,7 +52,7 @@ export default function useDiscountOffer(arg0, arg1) {
   const items2 = [first, stateFromStores];
   const hasItem = CHURN_DISCOUNT_IDS.includes(arg0);
   const effect = obj3.useEffect(function() {
-    const f138982 = () => {
+    const f140318 = () => {
       const tmp = first;
       if (!tmp) {
         if (stateFromStores.hasExpired()) {
@@ -73,7 +73,7 @@ export default function useDiscountOffer(arg0, arg1) {
         }
         const obj2 = timeout;
         if (timeout != null) {
-          obj2.start(num, f138982);
+          obj2.start(num, f140318);
         }
       }
     };
@@ -98,7 +98,7 @@ export default function useDiscountOffer(arg0, arg1) {
           let time = expiresAt.getTime();
           num = time - Date.now();
         }
-        timeout.start(num, f138982);
+        timeout.start(num, f140318);
       }
       return () => timeout.stop();
     }

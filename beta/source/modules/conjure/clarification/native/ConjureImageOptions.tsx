@@ -1,23 +1,23 @@
-// Module ID: 18889
-// Function ID: 18890
+// Module ID: 19247
+// Function ID: 19248
 // Name: ConjureImageOptions
-// Dependencies: [5, 32, 19, 17, 21, 5101, 575, 18599, 7205, 5692, 1112, 4284, 5788, 5163, 6203, 7240, 7312, 18887, 8002, 5808, 18890, 8545, 18597, 8862, 18891, 5699, 18564, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5186, 575, 18964, 6749, 5708, 1113, 4338, 5904, 5248, 6802, 6819, 6893, 19245, 8039, 5924, 19248, 8801, 18962, 8838, 19249, 5722, 18932, 2]
 // Exports: default
 
-// Module 18889 (ConjureImageOptions)
+// Module 19247 (ConjureImageOptions)
 import nativeDefault from "native" /* 575 */;
-import _modDef4284 from "module_4284" /* 4284 */;
-import react_native from "react-native" /* 5163 */;
-import FastImageDefault from "FastImage" /* 5788 */;
-import openMediaModal from "openMediaModal" /* 8862 */;
-import useConjureAttachmentImage from "useConjureAttachmentImage" /* 18599 */;
-import ConjureImageOptions2 from "ConjureImageOptions" /* 18887 */;
+import _modDef4338 from "module_4338" /* 4338 */;
+import react_native from "react-native" /* 5248 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import openMediaModal from "openMediaModal" /* 8838 */;
+import useConjureAttachmentImage from "useConjureAttachmentImage" /* 18964 */;
+import ConjureImageOptions2 from "ConjureImageOptions" /* 19245 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -65,11 +65,11 @@ function ImageOptionPicture(onMeasured) {
   if (gone) {
     const obj3 = { style: tmp.broken, children: items1 };
     const obj4 = { size: "md", color: nativeDefault.colors.ICON_MUTED };
-    const ImageWarningIcon = tmp2(7205).ImageWarningIcon;
+    const ImageWarningIcon = tmp2(6749).ImageWarningIcon;
     items1 = [metroImportAll(ImageWarningIcon, obj4), ];
-    const obj5 = { variant: "body-xs/medium", color: "text-muted", style: tmp.brokenText, children: intl.string(_modDef4284.lhgD88) };
-    const Text = tmp2(5692).Text;
-    intl = tmp2(1112).intl;
+    const obj5 = { variant: "body-xs/medium", color: "text-muted", style: tmp.brokenText, children: intl.string(_modDef4338.lhgD88) };
+    const Text = tmp2(5708).Text;
+    intl = tmp2(1113).intl;
     items1[1] = metroImportAll(Text, obj5);
     obj2.children = React4(metroImportDefault, obj3);
     tmp10 = obj2;
@@ -148,8 +148,8 @@ function ImageOptionTile(option) {
   if (multi) {
     radioA11yNative = checkboxA11yNative;
   }
-  const intl = tmp2(1112).intl;
-  const stringResult = intl.string(_modDef4284["4/eeDD"]);
+  const intl = tmp2(1113).intl;
+  const stringResult = intl.string(_modDef4338["4/eeDD"]);
   if (null != galleryWidth) {
     rowTile = { width: galleryWidth };
     const obj3 = { width: galleryWidth };
@@ -169,7 +169,7 @@ function ImageOptionTile(option) {
     disabled: tmp11,
     accessibilityRole: null,
     accessibilityState: null,
-    accessibilityLabel: intl2.formatToPlainString(_modDef4284.AQbxhf, obj7),
+    accessibilityLabel: intl2.formatToPlainString(_modDef4338.AQbxhf, obj7),
     accessibilityActions: tmp12,
     onAccessibilityAction(nativeEvent) {
       nativeEvent = nativeEvent.nativeEvent;
@@ -185,16 +185,16 @@ function ImageOptionTile(option) {
     children: items4
   };
   tmp11 = disabled;
-  const Card = tmp2(6203).Card;
+  const Card = tmp2(6802).Card;
   if (disabled) {
     tmp11 = null == option.image;
   }
   ({ accessibilityRole: obj5.accessibilityRole, accessibilityState: obj5.accessibilityState } = radioA11yNative);
-  intl2 = tmp2(1112).intl;
+  intl2 = tmp2(1113).intl;
   obj7 = { answer: option.label };
   if (null != onRemove) {
-    const obj8 = { name: "remove", label: intl3.string(_modDef4284.HQEXJM) };
-    intl3 = tmp2(1112).intl;
+    const obj8 = { name: "remove", label: intl3.string(_modDef4338.HQEXJM) };
+    intl3 = tmp2(1113).intl;
     const items1 = [obj8];
     tmp12 = items1;
   } else if (null != option.image) {
@@ -222,10 +222,10 @@ function ImageOptionTile(option) {
     const obj13 = { style: tmp.indicator, children: tmp13Result };
     if (multi) {
       const obj14 = { checked: selected };
-      tmp13Result = tmp13(tmp2(7240).FormCheckbox, obj14);
+      tmp13Result = tmp13(tmp2(6819).FormCheckbox, obj14);
     } else {
       const obj15 = { selected };
-      tmp13Result = tmp13(tmp2(7312).FormRadio, obj15);
+      tmp13Result = tmp13(tmp2(6893).FormRadio, obj15);
     }
     tmp13Result3 = tmp13(tmp9, obj13);
   } else {
@@ -234,7 +234,7 @@ function ImageOptionTile(option) {
   items3[1] = tmp13Result3;
   items4 = [React4(metroImportDefault, obj10), ];
   const obj16 = { variant: "body-xs/normal", color: "text-muted", lineClamp: 1, style: tmp.caption, children: tmp2Result.imageOptionCaption(option) };
-  const Text = tmp2(5692).Text;
+  const Text = tmp2(5708).Text;
   tmp2Result = ConjureImageOptions2;
   items4[1] = tmp13(Text, obj16);
   items5 = [React4(Card, obj6), ];
@@ -247,17 +247,17 @@ function ImageOptionTile(option) {
       items6 = [tmp.view, ];
       items6[1] = { top: frameHeight - nativeDefault.space.PX_32 };
       const obj18 = { top: frameHeight - nativeDefault.space.PX_32 };
-      IconButton = tmp2(8002).IconButton;
+      IconButton = tmp2(8039).IconButton;
       if (null != onRemove) {
-        MaximizeIcon = tmp2(5808).TrashIcon;
+        MaximizeIcon = tmp2(5924).TrashIcon;
       } else {
-        MaximizeIcon = tmp2(18890).MaximizeIcon;
+        MaximizeIcon = tmp2(19248).MaximizeIcon;
       }
-      obj19 = { icon: tmp13(MaximizeIcon, { size: "xs" }), size: "sm", variant: "secondary-overlay", onPress: onRemove, accessibilityLabel: intl4.formatToPlainString(_modDef4284.JGjZMs, obj20) };
+      obj19 = { icon: tmp13(MaximizeIcon, { size: "xs" }), size: "sm", variant: "secondary-overlay", onPress: onRemove, accessibilityLabel: intl4.formatToPlainString(_modDef4338.JGjZMs, obj20) };
       if (null == onRemove) {
         onRemove = () => closure_1_3(option);
       }
-      intl4 = tmp2(1112).intl;
+      intl4 = tmp2(1113).intl;
       obj20 = { answer: option.label };
       tmp13Result4 = tmp13(tmp9, obj17);
     }

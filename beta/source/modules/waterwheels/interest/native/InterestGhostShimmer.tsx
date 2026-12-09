@@ -1,20 +1,20 @@
-// Module ID: 18120
-// Function ID: 18121
+// Module ID: 18485
+// Function ID: 18486
 // Name: InterestGhostShimmer
-// Dependencies: [32, 19, 17, 5102, 18102, 21, 5101, 575, 504, 5665, 1655, 5311, 7289, 18118, 5656, 2]
+// Dependencies: [32, 19, 17, 5187, 18459, 21, 5186, 575, 504, 5699, 1658, 5734, 6868, 18483, 5735, 2]
 // Exports: default
 
-// Module 18120 (InterestGhostShimmer)
+// Module 18485 (InterestGhostShimmer)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import timing_timing from "timing/timing" /* 5311 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import timing_timing from "timing/timing" /* 5734 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5102 */;
-import InterestGamePickerConstants from "InterestGamePickerConstants" /* 18102 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import InterestGamePickerConstants from "InterestGamePickerConstants" /* 18459 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let set;
@@ -88,16 +88,16 @@ export default function InterestGhostShimmer(count) {
       if (!tmp2) {
         const result = sharedValue.set(0);
         set = sharedValue.set;
-        const withRepeat = _mod1655.withRepeat;
-        _mod1655;
-        const withSequence = _mod1655.withSequence;
-        _mod1655;
-        let obj = { duration: 1400, easing: _mod1655.Easing.linear };
+        const withRepeat = _mod1658.withRepeat;
+        _mod1658;
+        const withSequence = _mod1658.withSequence;
+        _mod1658;
+        let obj = { duration: 1400, easing: _mod1658.Easing.linear };
         const withTiming = timing_timing.withTiming;
         timing_timing;
         const withTimingResult = withTiming(1, obj);
-        const withDelay = _mod1655.withDelay;
-        _mod1655;
+        const withDelay = _mod1658.withDelay;
+        _mod1658;
         const obj2 = timing_timing;
         const result1 = set(withRepeat(withSequence(withTimingResult, withDelay(350, obj2.withTiming(0, { duration: 0 }))), -1, false));
         return () => {

@@ -1,31 +1,31 @@
-// Module ID: 11223
-// Function ID: 11224
+// Module ID: 10435
+// Function ID: 10436
 // Name: SlayerStorefrontTimeUtils
-// Dependencies: [32, 19, 2170, 1088, 9192, 1112, 4165, 2]
+// Dependencies: [32, 19, 2174, 1088, 5998, 1113, 4208, 2]
 // Exports: useIsLimitedOfferExpired, useTickingFormattedLimitedOfferTimeLeft
 
-// Module 11223 (SlayerStorefrontTimeUtils)
+// Module 10435 (SlayerStorefrontTimeUtils)
 import DurationsDefault from "Durations" /* 1088 */;
-import intl4 from "intl" /* 1112 */;
-import _modDef2170 from "module_2170" /* 2170 */;
-import _modDef4165 from "module_4165" /* 4165 */;
-import useIntervalDefault from "useInterval" /* 9192 */;
+import intl4 from "intl" /* 1113 */;
+import _modDef2174 from "module_2174" /* 2174 */;
+import _modDef4208 from "module_4208" /* 4208 */;
+import useIntervalDefault from "useInterval" /* 5998 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
 
-function getLimitedOfferTimeLeft(arg0) {
+function getLimitedOfferTimeLeft(stateFromStores) {
   let floor;
   let floor2;
   let result;
   let result1;
-  if (null == arg0) {
+  if (null == stateFromStores) {
     return null;
   } else {
-    const obj2 = _modDef2170(arg0);
-    const diffResult = obj2.diff(_modDef2170(), "seconds");
+    const obj2 = _modDef2174(stateFromStores);
+    const diffResult = obj2.diff(_modDef2174(), "seconds");
     let tmp4 = null;
     if (diffResult > 0) {
       const time = { days: Math.floor(diffResult / DurationsDefault.Seconds.DAY), hours: floor(result / DurationsDefault.Seconds.HOUR), minutes: floor2(result1 / DurationsDefault.Seconds.MINUTE), seconds: diffResult % DurationsDefault.Seconds.MINUTE };
@@ -41,10 +41,10 @@ function getLimitedOfferTimeLeft(arg0) {
     return tmp4;
   }
 }
-function formatLimitedOfferTimeLeft(arg0) {
+function formatLimitedOfferTimeLeft(stateFromStores) {
   let days;
   let hours;
-  const tmp = getLimitedOfferTimeLeft(arg0);
+  const tmp = getLimitedOfferTimeLeft(stateFromStores);
   if (null == tmp) {
     return null;
   } else {
@@ -57,13 +57,13 @@ function formatLimitedOfferTimeLeft(arg0) {
     } else if (hours > 0) {
       const intl2 = intl4.intl;
       const obj3 = { hours };
-      formatToPlainStringResult = intl2.formatToPlainString(_modDef4165.PPaJSw, obj3);
+      formatToPlainStringResult = intl2.formatToPlainString(_modDef4208.PPaJSw, obj3);
     } else {
       const intl = intl4.intl;
       const formatToPlainString = intl.formatToPlainString;
       const _Math = Math;
       const obj = { minutes: Math.max(tmp13, 1) };
-      const prop = _modDef4165["7Z+aIf"];
+      const prop = _modDef4208["7Z+aIf"];
       formatToPlainStringResult = formatToPlainString(prop, obj);
     }
     return formatToPlainStringResult;
@@ -72,12 +72,12 @@ function formatLimitedOfferTimeLeft(arg0) {
 let result = size.fileFinishedImporting("modules/slayer_storefront/utils/SlayerStorefrontTimeUtils.tsx");
 
 export { getLimitedOfferTimeLeft };
-export function useIsLimitedOfferExpired(arg0) {
-  const tmp = null != arg0 && null == getLimitedOfferTimeLeft(arg0);
+export function useIsLimitedOfferExpired(stateFromStores) {
+  const tmp = null != stateFromStores && null == getLimitedOfferTimeLeft(stateFromStores);
   let SECOND = null;
   const tmp3 = _slicedToArray(react.useReducer((arg0) => arg0 + 1, 0), 2)[1];
   const tmp6 = useIntervalDefault;
-  if (null != arg0) {
+  if (null != stateFromStores) {
     SECOND = null;
     if (!tmp) {
       SECOND = DurationsDefault.Millis.SECOND;

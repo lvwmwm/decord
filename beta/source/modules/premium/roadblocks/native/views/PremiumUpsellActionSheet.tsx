@@ -1,31 +1,31 @@
-// Module ID: 9654
-// Function ID: 9655
+// Module ID: 9955
+// Function ID: 9956
 // Name: PremiumUpsellActionSheet
-// Dependencies: [19, 17, 5102, 1192, 5909, 5134, 1388, 1390, 1071, 6001, 9655, 21, 5101, 575, 5665, 2175, 9656, 8206, 8191, 1112, 9657, 9661, 9665, 9666, 5315, 9653, 9667, 9703, 9407, 1091, 9707, 9711, 5788, 5656, 504, 6437, 9645, 9194, 9217, 9712, 1257, 9692, 5286, 7604, 9715, 5692, 5699, 9697, 2]
+// Dependencies: [19, 17, 5187, 1193, 5396, 5219, 1389, 1391, 1071, 5493, 9956, 21, 5186, 575, 5699, 2179, 9957, 6551, 6522, 1113, 9958, 9962, 9966, 9967, 5617, 9954, 9968, 10009, 10013, 1091, 10016, 10020, 5904, 5735, 504, 7610, 9920, 6000, 8552, 10021, 1258, 10001, 5773, 7651, 10023, 5708, 5722, 8542, 2]
 // Exports: default
 
-// Module 9654 (PremiumUpsellActionSheet)
+// Module 9955 (PremiumUpsellActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import PremiumUtils from "PremiumUtils" /* 2175 */;
-import ChatInputUtils from "ChatInputUtils" /* 5286 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
-import LinearGradientDefault from "LinearGradient" /* 5656 */;
-import FastImageDefault from "FastImage" /* 5788 */;
-import StreamSettingsConstants from "StreamSettingsConstants" /* 6001 */;
-import openPremiumUpsellActionSheet from "openPremiumUpsellActionSheet" /* 9653 */;
-import ScheduledMessagesConstants from "ScheduledMessagesConstants" /* 9655 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import PremiumUtils from "PremiumUtils" /* 2179 */;
+import StreamSettingsConstants from "StreamSettingsConstants" /* 5493 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import LinearGradientDefault from "LinearGradient" /* 5735 */;
+import ChatInputUtils from "ChatInputUtils" /* 5773 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import openPremiumUpsellActionSheet from "openPremiumUpsellActionSheet" /* 9954 */;
+import ScheduledMessagesConstants from "ScheduledMessagesConstants" /* 9956 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5102 */;
-import ThemeStore from "ThemeStore" /* 1192 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5909 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5134 */;
-import UserStore from "UserStore" /* 1388 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import ThemeStore from "ThemeStore" /* 1193 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
+import UserStore from "UserStore" /* 1389 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let guildId;
@@ -46,49 +46,56 @@ let obj6;
 let obj7;
 let unpackModuleId;
 function PremiumUpsellImage(arg0) {
-  let image;
+  let ImageComponent;
   let style;
-  let useReducedMotion;
-  ({ image, style, useReducedMotion } = arg0);
-  const obj = { source: image, resizeMode: "contain", style, enableAnimation: !useReducedMotion, accessible: false };
-  return closure_18(FastImageDefault, obj);
+  let tmp6;
+  ({ ImageComponent, style } = arg0);
+  if (null != ImageComponent) {
+    const obj2 = { resizeMode: "contain", style, accessible: false };
+    tmp6 = closure_18(ImageComponent, obj2);
+  } else {
+    const obj = { source: tmp, resizeMode: "contain", style, enableAnimation: !tmp2, accessible: false };
+    tmp6 = closure_18(FastImageDefault, obj);
+  }
+  return tmp6;
 }
 function PremiumUpsellHero(arg0) {
   let items;
   let items1;
-  let obj4;
   let obj5;
+  let obj9;
   let pageConfig;
   let styles;
-  let tmp10;
-  let tmp8;
+  let tmp;
+  let tmp9;
   let useReducedMotion;
   ({ pageConfig, styles, useReducedMotion } = arg0);
   if (null != pageConfig.illustration) {
     const obj2 = { style: styles.hero, children: pageConfig.illustration };
-    tmp10 = closure_18(View, obj2);
-  } else {
-    tmp10 = null;
-    if (null != pageConfig.image) {
-      let tmp3;
-      if (null != pageConfig.imageGradientBackground) {
-        const obj3 = { style: styles.imageGradientBackgroundContainer, children: closure_18(tmp8, obj4) };
-        obj4 = { colors: pageConfig.imageGradientBackground.colors, start: pageConfig.imageGradientBackground.start, end: pageConfig.imageGradientBackground.end, style: styles.imageGradientBackground, children: closure_18(PremiumUpsellImage, obj5) };
-        obj5 = { image: pageConfig.image, style: items, useReducedMotion };
-        items = [, , ];
-        ({ hero: arr2[0], image: arr2[1], imageInGradientBackground: arr2[2] } = styles);
-        tmp8 = LinearGradientDefault;
-        tmp3 = closure_18(View, obj3);
-      } else {
-        const obj = { image: pageConfig.image, style: items1, useReducedMotion };
-        items1 = [, ];
-        ({ hero: arr[0], image: arr[1] } = styles);
-        tmp3 = closure_18(PremiumUpsellImage, obj);
-      }
-      tmp10 = tmp3;
+    tmp = closure_18(View, obj2);
+  } else if (null != pageConfig.image) {
+    let tmp4;
+    if (null != pageConfig.imageGradientBackground) {
+      const obj3 = { style: styles.imageGradientBackgroundContainer, children: closure_18(tmp9, obj5) };
+      obj5 = { colors: pageConfig.imageGradientBackground.colors, start: pageConfig.imageGradientBackground.start, end: pageConfig.imageGradientBackground.end, style: styles.imageGradientBackground, children: closure_18(PremiumUpsellImage, obj9) };
+      obj9 = { image: null, ImageComponent: null, style: items, useReducedMotion };
+      ({ image: obj4.image, ImageComponent: obj4.ImageComponent } = pageConfig);
+      items = [, , ];
+      ({ hero: arr2[0], image: arr2[1], imageInGradientBackground: arr2[2] } = styles);
+      tmp9 = LinearGradientDefault;
+      tmp4 = closure_18(View, obj3);
+    } else {
+      const obj = { image: null, ImageComponent: null, style: items1, useReducedMotion };
+      ({ image: obj.image, ImageComponent: obj.ImageComponent } = pageConfig);
+      items1 = [, ];
+      ({ hero: arr[0], image: arr[1] } = styles);
+      tmp4 = closure_18(PremiumUpsellImage, obj);
     }
+    tmp = tmp4;
+  } else {
+    tmp = null;
   }
-  return tmp10;
+  return tmp;
 }
 const View = react_native.View;
 ({ PremiumSubscriptionSKUs: c10, PremiumTypes: unpackModuleId, PremiumUpsellTypes: closure_12 } = PremiumConstants);
@@ -267,7 +274,7 @@ export default function PremiumUpsellActionSheet(analyticsLocations) {
     }
   };
   obj3[SCHEDULED_MESSAGES] = obj14;
-  const obj18 = { title: intl16.string(tmp2(tmp3[19]).t.ETZQx5), description: intl17.formatToPlainString(tmp2(tmp3[19]).t["4nlpei"], obj19), analyticsPage: constants3.PREMIUM_UPSELL_STREAM_HIGH_QUALITY, upsellType: constants.STREAM_QUALITY_UPSELL, image: tmp5(tmp3[28]), imageGradientBackground: obj20 };
+  const obj18 = { title: intl16.string(tmp2(tmp3[19]).t.ETZQx5), description: intl17.formatToPlainString(tmp2(tmp3[19]).t["4nlpei"], obj19), analyticsPage: constants3.PREMIUM_UPSELL_STREAM_HIGH_QUALITY, upsellType: constants.STREAM_QUALITY_UPSELL, ImageComponent: tmp2(tmp3[28]).WhatYouLoseHdVideoImage, imageGradientBackground: obj20 };
   const STREAM_HIGH_QUALITY = tmp2(tmp3[16]).EntitlementFeatureNames.STREAM_HIGH_QUALITY;
   intl16 = tmp2(tmp3[19]).intl;
   intl17 = tmp2(tmp3[19]).intl;

@@ -1,27 +1,27 @@
-// Module ID: 11224
-// Function ID: 11225
+// Module ID: 10436
+// Function ID: 10437
 // Name: PremiumGiftPromotionDetails
-// Dependencies: [19, 17, 5102, 21, 575, 5101, 5692, 504, 5788, 2114, 11225, 2]
+// Dependencies: [19, 17, 5187, 21, 575, 5186, 5708, 504, 5904, 2117, 8716, 6763, 2]
 // Exports: PremiumGiftPromotionCollectibleRewardDetails, default
 
-// Module 11224 (PremiumGiftPromotionDetails)
-import react_native from "react-native" /* 17 */;
+// Module 10436 (PremiumGiftPromotionDetails)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import FastImageDefault from "FastImage" /* 5788 */;
-import SKUPreview from "SKUPreview" /* 11225 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import SKUPreview from "SKUPreview" /* 8716 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5102 */;
+import react_native from "react-native" /* 17 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
+let closure_4;
+let hasOwnProperty;
+let metroImportAll;
 let metroImportDefault;
-let metroRequire;
-let obj2;
-let size;
 function PremiumGiftPromotionDetailsBase(arg0) {
   let graphic;
   let items;
@@ -37,7 +37,7 @@ function PremiumGiftPromotionDetailsBase(arg0) {
   let topContent;
   ({ titleVariant, titleColor, subtitleVariant, subtitleColor } = arg0);
   ({ style, graphic, topContent, title, subtitle } = arg0);
-  const tmp = closure_9();
+  const tmp = closure_10();
   const obj = { style: items, children: items1 };
   items = [tmp.container, style];
   items1 = [graphic, ];
@@ -51,7 +51,7 @@ function PremiumGiftPromotionDetailsBase(arg0) {
   if (titleColor == null) {
     titleColor = "text-default";
   }
-  items2[1] = metroRequire(Text, obj3);
+  items2[1] = metroImportDefault(Text, obj3);
   const Text2 = Text_Text.Text;
   if (subtitleVariant == null) {
     subtitleVariant = "body-sm/medium";
@@ -60,9 +60,9 @@ function PremiumGiftPromotionDetailsBase(arg0) {
   if (subtitleColor == null) {
     subtitleColor = "text-subtle";
   }
-  items2[2] = metroRequire(Text2, obj4);
-  items1[1] = metroImportDefault(View, obj2);
-  return metroImportDefault(View, obj);
+  items2[2] = metroImportDefault(Text2, obj4);
+  items1[1] = metroImportAll(hasOwnProperty, obj2);
+  return metroImportAll(hasOwnProperty, obj);
 }
 function AnimatedImage(shouldAnimate) {
   let imageUrl;
@@ -77,30 +77,34 @@ function AnimatedImage(shouldAnimate) {
   const obj = get_initialized;
   const stateFromStores = obj.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
   const obj2 = { style, resizeMode: "contain", source: { uri: imageUrl }, enableAnimation: flag };
-  const tmp2 = metroRequire;
+  const tmp2 = metroImportDefault;
   const tmp3 = FastImageDefault;
   if (flag) {
     flag = !stateFromStores;
   }
   return tmp2(tmp3, obj2);
 }
-const View = react_native.View;
-({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
+({ StyleSheet: closure_4, View: hasOwnProperty } = react_native);
+({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
 const PX_40 = nativeDefault.space.PX_40;
 let createStyles = createStyles_mod;
-let closure_9 = createStyles.createStyles(() => {
+let closure_10 = createStyles.createStyles(() => {
   const obj = { container: { flexDirection: "row", alignItems: "flex-start", gap: nativeDefault.space.PX_12 }, image: size, textContainer: { flex: 1, alignSelf: "center" } };
   ({ flexDirection: "row", alignItems: "flex-start", gap: nativeDefault.space.PX_12 });
   size = { width: 64, height: 64, borderRadius: nativeDefault.radii.xs };
   return obj;
 });
 createStyles = createStyles_mod;
-let obj = { preview: size };
-size = { width: PX_40, height: PX_40, borderRadius: nativeDefault.radii.xs, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, border: obj2, overflow: "hidden" };
-createStyles = createStyles.createStyles;
-obj2 = { borderBottomColor: nativeDefault.colors.BORDER_SUBTLE, borderBottomWidth: 1 };
-let closure_12 = createStyles(obj);
-size = size_mod;
+let closure_13 = createStyles.createStyles((width) => {
+  let obj3;
+  const obj = { preview: size, lockedOverlay: obj3 };
+  size = { width, height: width, borderRadius: nativeDefault.radii.xs, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, border: { borderBottomColor: nativeDefault.colors.BORDER_SUBTLE, borderBottomWidth: 1 }, overflow: "hidden" };
+  obj3 = { alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.BACKGROUND_SCRIM };
+  ({ borderBottomColor: nativeDefault.colors.BORDER_SUBTLE, borderBottomWidth: 1 });
+  const merged = Object.assign(absoluteFillObject.absoluteFillObject);
+  return obj;
+});
+let size = size_mod;
 const result = size.fileFinishedImporting("modules/premium/native/components/PremiumGiftPromotionDetails.tsx");
 
 export default function PremiumGiftPromotionDetails(imageUrl) {
@@ -115,17 +119,26 @@ export default function PremiumGiftPromotionDetails(imageUrl) {
   }
   const obj2 = { graphic: tmp3Result };
   const merged1 = Object.assign(merged);
-  return metroRequire(tmp4, obj2);
+  return metroImportDefault(tmp4, obj2);
 };
 export function PremiumGiftPromotionCollectibleRewardDetails(product) {
-  let CollectiblesPreview;
-  let obj2;
+  let LockIcon;
+  let items1;
+  let obj4;
   let rounded;
   product = product.product;
   require = product;
-  const merged = Object.assign(product, Object.assign({ product: 0 }));
+  let previewSize = product.previewSize;
+  if (previewSize === undefined) {
+    previewSize = PX_40;
+  }
+  let flag = product.isLocked;
+  if (flag === undefined) {
+    flag = false;
+  }
+  const merged = Object.assign(product, Object.assign({ product: 0, previewSize: 0, isLocked: 0 }));
+  const tmp2 = closure_13(previewSize);
   const items = [product];
-  const tmp2 = closure_12();
   const memo = react.useMemo(() => {
     if (null != require) {
       if (0 !== require.items.length) {
@@ -141,27 +154,34 @@ export function PremiumGiftPromotionCollectibleRewardDetails(product) {
       }
     }
   }, items);
-  let tmp4Result = null != memo;
+  let tmp7Result = null != memo;
   const tmp5 = PremiumGiftPromotionDetailsBase;
-  if (tmp4Result) {
-    let obj = { style: tmp2.preview, children: closure_6(CollectiblesPreview, obj2) };
-    obj2 = { collectiblesItemData: memo, size: rounded };
-    CollectiblesPreview = SKUPreview.CollectiblesPreview;
-    const tmp7 = View;
-    const tmp8 = require;
+  if (tmp7Result) {
+    let obj = { style: tmp2.preview, children: items1 };
+    const obj2 = { collectiblesItemData: memo, size: rounded };
+    const CollectiblesPreview = SKUPreview.CollectiblesPreview;
+    const tmp7 = closure_8;
     if ("bundle" === memo.type) {
       const _Math2 = Math;
-      rounded = Math.floor(1.2 * tmp10);
+      rounded = Math.floor(1.2 * previewSize);
     } else {
-      rounded = tmp10;
-      if (memo.item.type === tmp8(2114).CollectiblesItemType.AVATAR_DECORATION) {
+      rounded = previewSize;
+      if (memo.item.type === CollectiblesItemType.CollectiblesItemType.AVATAR_DECORATION) {
         const _Math = Math;
-        rounded = Math.floor(1.5 * tmp10);
+        rounded = Math.floor(1.5 * previewSize);
       }
     }
-    tmp4Result = tmp4(tmp7, obj);
+    items1 = [closure_7(CollectiblesPreview, obj2), ];
+    if (flag) {
+      let obj3 = { style: tmp2.lockedOverlay, children: closure_7(LockIcon, obj4) };
+      obj4 = { size: "xs", color: nativeDefault.colors.ICON_OVERLAY_LIGHT };
+      LockIcon = tmp9(6763).LockIcon;
+      flag = tmp4(tmp8, obj3);
+    }
+    items1[1] = flag;
+    tmp7Result = tmp7(tmp8, obj);
   }
-  let obj3 = { graphic: tmp4Result };
+  const obj5 = { graphic: tmp7Result };
   const merged1 = Object.assign(merged);
-  return closure_6(tmp5, obj3);
+  return closure_7(tmp5, obj5);
 }

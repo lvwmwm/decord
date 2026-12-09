@@ -1,15 +1,15 @@
-// Module ID: 9173
-// Function ID: 9174
+// Module ID: 5969
+// Function ID: 5970
 // Name: PremiumPlanPurchasedStore
-// Dependencies: [5316, 1390, 560, 1264, 9174, 6438, 2]
+// Dependencies: [5618, 1391, 560, 1265, 5970, 7637, 2]
 // Exports: handleMobileWebCheckoutStatus, reset, setInitiatedPurchaseFromNewFlow, setMobileWebRedirectCheckoutStatus, setPaymentSuccess, showOldPaymentFlowSuccess
 
-// Module 9173 (PremiumPlanPurchasedStore)
-import react_native from "react-native" /* 1264 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
-import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 9174 */;
-import ActionSheetStore from "ActionSheetStore" /* 5316 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
+// Module 5969 (PremiumPlanPurchasedStore)
+import react_native from "react-native" /* 1265 */;
+import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 5970 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
+import ActionSheetStore from "ActionSheetStore" /* 5618 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
@@ -29,7 +29,7 @@ export function setInitiatedPurchaseFromNewFlow(productId) {
   let onPaymentSuccess;
   productId = productId.productId;
   ({ onPaymentStart, onPaymentSuccess: importDefault, onPaymentDismiss: dependencyMap } = productId);
-  let obj = productId(1264);
+  let obj = productId(1265);
   obj.batchUpdates(() => {
     const obj = { productId, initiatedPurchaseFromNewFlow: true, onPaymentSuccess: importDefault, onPaymentDismiss: dependencyMap };
     obj.setState(obj);

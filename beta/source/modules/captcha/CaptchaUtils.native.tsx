@@ -1,14 +1,14 @@
-// Module ID: 19706
-// Function ID: 19707
+// Module ID: 20079
+// Function ID: 20080
 // Name: captcha/CaptchaUtils
-// Dependencies: [5316, 5875, 504, 5315, 19707, 2121, 5867, 2]
+// Dependencies: [5618, 5950, 504, 5617, 20080, 2124, 5942, 2]
 
-// Module 19706 (captcha/CaptchaUtils)
+// Module 20079 (captcha/CaptchaUtils)
 import get_initialized from "get initialized" /* 504 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
-import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5867 */;
-import CaptchaConstants from "CaptchaConstants" /* 5875 */;
-import ActionSheetStore from "ActionSheetStore" /* 5316 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5942 */;
+import CaptchaConstants from "CaptchaConstants" /* 5950 */;
+import ActionSheetStore from "ActionSheetStore" /* 5618 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -41,7 +41,7 @@ let obj = {
       }
     };
     ActionSheetActionCreatorsDefault;
-    const tmp2 = require("asyncRequire")(19707, dependencyMap.paths);
+    const tmp2 = require("asyncRequire")(20080, dependencyMap.paths);
     const merged = Object.assign(obj);
     const merged1 = Object.assign(options);
     openLazy(tmp2, CAPTCHA_MODAL_KEY, obj2);

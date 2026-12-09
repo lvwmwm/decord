@@ -1,9 +1,9 @@
-// Module ID: 7759
-// Function ID: 7760
+// Module ID: 7807
+// Function ID: 7808
 // Name: ConjureLiveReloadStore
 // Dependencies: [504, 572, 2]
 
-// Module 7759 (ConjureLiveReloadStore)
+// Module 7807 (ConjureLiveReloadStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

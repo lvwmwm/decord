@@ -1,13 +1,13 @@
-// Module ID: 15652
-// Function ID: 15653
+// Module ID: 15991
+// Function ID: 15992
 // Name: ThemedIcon
-// Dependencies: [19, 21, 5665, 5701, 2]
+// Dependencies: [19, 21, 5699, 5724, 2]
 // Exports: default
 
-// Module 15652 (ThemedIcon)
+// Module 15991 (ThemedIcon)
 import Fragment from "Fragment" /* 21 */;
-import useToken from "useToken" /* 5665 */;
-import IconDefault from "Icon" /* 5701 */;
+import useToken from "useToken" /* 5699 */;
+import IconDefault from "Icon" /* 5724 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

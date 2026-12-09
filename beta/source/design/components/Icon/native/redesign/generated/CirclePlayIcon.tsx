@@ -1,15 +1,15 @@
-// Module ID: 10006
-// Function ID: 10007
+// Module ID: 9379
+// Function ID: 9380
 // Name: CirclePlayIcon
-// Dependencies: [19, 17, 21, 575, 5787, 10007, 10008, 2]
+// Dependencies: [19, 17, 21, 575, 5903, 9380, 9381, 2]
 // Exports: CirclePlayIcon
 
-// Module 10006 (CirclePlayIcon)
+// Module 9379 (CirclePlayIcon)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage3 from "BaseIconImage" /* 5787 */;
-import AssetRegistry from "AssetRegistry" /* 10007 */;
-import AssetRegistry2 from "AssetRegistry" /* 10008 */;
+import BaseIconImage3 from "BaseIconImage" /* 5903 */;
+import AssetRegistry from "AssetRegistry" /* 9380 */;
+import AssetRegistry2 from "AssetRegistry" /* 9381 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

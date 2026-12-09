@@ -1,17 +1,17 @@
-// Module ID: 9798
-// Function ID: 9799
+// Module ID: 11047
+// Function ID: 11048
 // Name: EmojiPickerListComponentEmpty
-// Dependencies: [19, 17, 21, 5101, 575, 9799, 9803, 5333, 1187, 1112, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 11048, 11052, 6939, 1188, 1113, 2]
 
-// Module 9798 (EmojiPickerListComponentEmpty)
+// Module 11047 (EmojiPickerListComponentEmpty)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1112 */;
-import SearchEmpty from "SearchEmpty" /* 9799 */;
-import useModalDismissGuardRefreshControl from "useModalDismissGuardRefreshControl" /* 9803 */;
+import intl2 from "intl" /* 1113 */;
+import SearchEmpty from "SearchEmpty" /* 11048 */;
+import useModalDismissGuardRefreshControl from "useModalDismissGuardRefreshControl" /* 11052 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -38,7 +38,7 @@ const memoResult = react.memo(function EmojiPickerListComponentEmpty(insetBottom
   const obj2 = useModalDismissGuardRefreshControl;
   const modalDismissGuardRefreshControl = obj2.useModalDismissGuardRefreshControl();
   if (inActionSheet) {
-    let BottomSheetScrollView = tmp3(5333).BottomSheetScrollView;
+    let BottomSheetScrollView = tmp3(6939).BottomSheetScrollView;
   } else {
     BottomSheetScrollView = ScrollView;
   }
@@ -47,8 +47,8 @@ const memoResult = react.memo(function EmojiPickerListComponentEmpty(insetBottom
     tmp8 = modalDismissGuardRefreshControl;
   }
   ({ source: searchEmptySource, body: intl.string(intl2.t.IxxiKF), bodyStyle: null, containerStyle: null, imageStyle: null });
-  const RefreshEmptyState = tmp3(1187).RefreshEmptyState;
-  intl = tmp3(1112).intl;
+  const RefreshEmptyState = tmp3(1188).RefreshEmptyState;
+  intl = tmp3(1113).intl;
   ({ emptyStateBody: obj4.bodyStyle, emptyStateContainer: obj4.containerStyle, emptyStateImage: obj4.imageStyle } = tmp);
   return <BottomSheetScrollView contentContainerStyle={memo} keyboardShouldPersistTaps="always" refreshControl={tmp8}>{null}</BottomSheetScrollView>;
 });

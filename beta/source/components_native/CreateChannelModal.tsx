@@ -1,51 +1,51 @@
-// Module ID: 8580
-// Function ID: 8581
+// Module ID: 9124
+// Function ID: 9125
 // Name: CreateChannelModal
-// Dependencies: [32, 19, 17, 4954, 4968, 4950, 4972, 5033, 5043, 1388, 1071, 7900, 21, 5101, 575, 7204, 7212, 7225, 7221, 7218, 7211, 7230, 7202, 7210, 7222, 7220, 7217, 7209, 7229, 1112, 5692, 2189, 5163, 6202, 7312, 8146, 1187, 5676, 504, 38, 5717, 6867, 8581, 8582, 1502, 8583, 8585, 6071, 7249, 8588, 7809, 8589, 12, 8591, 6173, 7332, 6198, 8593, 8600, 7607, 7219, 7999, 8604, 6859, 8613, 1265, 8628, 5680, 7413, 2]
+// Dependencies: [32, 19, 17, 5039, 5053, 5035, 5057, 5118, 5128, 1389, 1071, 7948, 21, 5186, 575, 6748, 6756, 6769, 6765, 6762, 6755, 6774, 6746, 6754, 6766, 6764, 6761, 6753, 6773, 1113, 5708, 2194, 5248, 6800, 6893, 8183, 1188, 7296, 504, 38, 5804, 6024, 9125, 9126, 1505, 9127, 9129, 5567, 6828, 9132, 7855, 9133, 12, 9135, 5707, 6913, 6891, 9137, 9144, 7654, 6763, 8036, 9148, 5795, 9157, 1266, 9171, 6662, 7312, 2]
 // Exports: default
 
-// Module 8580 (CreateChannelModal)
+// Module 9124 (CreateChannelModal)
 import nativeDefault from "native" /* 575 */;
-import intl16 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
-import ChannelRecord from "ChannelRecord" /* 4954 */;
-import GuildRecord from "GuildRecord" /* 4968 */;
-import react_native from "react-native" /* 5163 */;
-import reactDefault from "react" /* 5680 */;
-import ChannelUtils from "ChannelUtils" /* 6859 */;
-import TextLockIcon from "TextLockIcon" /* 7202 */;
-import TextIcon from "TextIcon" /* 7204 */;
-import ImageLockIcon from "ImageLockIcon" /* 7209 */;
-import ForumLockIcon from "ForumLockIcon" /* 7210 */;
-import ImageIcon from "ImageIcon" /* 7211 */;
-import ForumIcon from "ForumIcon" /* 7212 */;
-import AnnouncementsLockIcon from "AnnouncementsLockIcon" /* 7217 */;
-import AnnouncementsIcon from "AnnouncementsIcon" /* 7218 */;
-import StageLockIcon from "StageLockIcon" /* 7220 */;
-import StageIcon from "StageIcon" /* 7221 */;
-import VoiceLockIcon from "VoiceLockIcon" /* 7222 */;
-import VoiceNormalIcon from "VoiceNormalIcon" /* 7225 */;
-import AppsLockIcon from "AppsLockIcon" /* 7229 */;
-import AppsIcon from "AppsIcon" /* 7230 */;
-import NavigatorHeader from "NavigatorHeader" /* 7249 */;
-import FormRadio from "FormRadio" /* 7312 */;
-import HeaderActionButton from "HeaderActionButton" /* 7809 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7900 */;
-import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 8588 */;
-import sanitizeChannelNameDefault from "sanitizeChannelName" /* 8591 */;
+import intl16 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
+import ChannelRecord from "ChannelRecord" /* 5039 */;
+import GuildRecord from "GuildRecord" /* 5053 */;
+import react_native from "react-native" /* 5248 */;
+import ChannelUtils from "ChannelUtils" /* 5795 */;
+import reactDefault from "react" /* 6662 */;
+import TextLockIcon from "TextLockIcon" /* 6746 */;
+import TextIcon from "TextIcon" /* 6748 */;
+import ImageLockIcon from "ImageLockIcon" /* 6753 */;
+import ForumLockIcon from "ForumLockIcon" /* 6754 */;
+import ImageIcon from "ImageIcon" /* 6755 */;
+import ForumIcon from "ForumIcon" /* 6756 */;
+import AnnouncementsLockIcon from "AnnouncementsLockIcon" /* 6761 */;
+import AnnouncementsIcon from "AnnouncementsIcon" /* 6762 */;
+import StageLockIcon from "StageLockIcon" /* 6764 */;
+import StageIcon from "StageIcon" /* 6765 */;
+import VoiceLockIcon from "VoiceLockIcon" /* 6766 */;
+import VoiceNormalIcon from "VoiceNormalIcon" /* 6769 */;
+import AppsLockIcon from "AppsLockIcon" /* 6773 */;
+import AppsIcon from "AppsIcon" /* 6774 */;
+import NavigatorHeader from "NavigatorHeader" /* 6828 */;
+import FormRadio from "FormRadio" /* 6893 */;
+import HeaderActionButton from "HeaderActionButton" /* 7855 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7948 */;
+import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9132 */;
+import sanitizeChannelNameDefault from "sanitizeChannelName" /* 9135 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import PermissionStore_mod from "PermissionStore" /* 5033 */;
-import RelationshipStore from "RelationshipStore" /* 5043 */;
-import UserStore from "UserStore" /* 1388 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import PermissionStore_mod from "PermissionStore" /* 5118 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -101,48 +101,48 @@ function ChannelTypeRow(selected) {
   const IconComponent = (isPrivate ? obj11 : obj3)[channelType].IconComponent;
   if (ChannelTypes.GUILD_TEXT === channelType) {
     const obj2 = { label: intl11.string(intl16.t.pnuRXC), description: intl12.string(intl16.t.oG6WsM) };
-    intl11 = tmp2(1112).intl;
-    intl12 = tmp2(1112).intl;
+    intl11 = tmp2(1113).intl;
+    intl12 = tmp2(1113).intl;
     tmp6 = obj2;
   } else if (ChannelTypes.GUILD_VOICE === channelType) {
     obj3 = { label: intl9.string(intl16.t.Sx55Oh), description: intl10.string(intl16.t.pqfkoF) };
-    intl9 = tmp2(1112).intl;
-    intl10 = tmp2(1112).intl;
+    intl9 = tmp2(1113).intl;
+    intl10 = tmp2(1113).intl;
     tmp6 = obj3;
   } else if (ChannelTypes.GUILD_FORUM === channelType) {
     const obj4 = { label: intl7.string(intl16.t.eAVID5), description: intl8.string(intl16.t.iZ5pgg) };
-    intl7 = tmp2(1112).intl;
-    intl8 = tmp2(1112).intl;
+    intl7 = tmp2(1113).intl;
+    intl8 = tmp2(1113).intl;
     tmp6 = obj4;
   } else if (ChannelTypes.GUILD_ANNOUNCEMENT === channelType) {
     const obj5 = { label: intl5.string(intl16.t.qr9dEP), description: intl6.string(intl16.t.gBkfzu) };
-    intl5 = tmp2(1112).intl;
-    intl6 = tmp2(1112).intl;
+    intl5 = tmp2(1113).intl;
+    intl6 = tmp2(1113).intl;
     tmp6 = obj5;
   } else if (ChannelTypes.GUILD_STAGE_VOICE === channelType) {
     const obj6 = { label: intl3.string(intl16.t.pNWst0), description: intl4.string(intl16.t.VPAwgo) };
-    intl3 = tmp2(1112).intl;
-    intl4 = tmp2(1112).intl;
+    intl3 = tmp2(1113).intl;
+    intl4 = tmp2(1113).intl;
     tmp6 = obj6;
   } else if (ChannelTypes.GUILD_APP === channelType) {
     const obj7 = { label: intl.string(intl16.t["A+8d6M"]), description: intl2.string(intl16.t.LVQQ3Z) };
-    intl = tmp2(1112).intl;
-    intl2 = tmp2(1112).intl;
+    intl = tmp2(1113).intl;
+    intl2 = tmp2(1113).intl;
     tmp6 = obj7;
   } else if (ChannelTypes.GUILD_MEDIA === channelType) {
     const obj8 = { label: intl13.string(intl16.t["6x6fVg"]), description: authStore5(closure_21, obj9) };
-    intl13 = tmp2(1112).intl;
+    intl13 = tmp2(1113).intl;
     obj9 = { children: items };
     const obj10 = { variant: "body-xs/normal", color: "text-muted", children: intl14.string(intl16.t.JyCrwS) };
-    const Text = tmp2(5692).Text;
-    intl14 = tmp2(1112).intl;
+    const Text = tmp2(5708).Text;
+    intl14 = tmp2(1113).intl;
     items = [closure_20(Text, obj10), ];
     obj11 = { variant: "body-xs/normal", children: format(v2Sapx1, obj12) };
-    const Text2 = tmp2(5692).Text;
-    const intl15 = tmp2(1112).intl;
+    const Text2 = tmp2(5708).Text;
+    const intl15 = tmp2(1113).intl;
     format = intl15.format;
     obj12 = { hcArticleUrl: obj15.getCreatorSupportArticleURL(constants3.MEDIA_CHANNEL) };
-    v2Sapx1 = tmp2(1112).t["2Sapx1"];
+    v2Sapx1 = tmp2(1113).t["2Sapx1"];
     obj15 = HelpdeskUtilsDefault;
     items[1] = closure_20(Text2, obj11);
     tmp6 = obj8;
@@ -164,15 +164,15 @@ function ChannelTypeRow(selected) {
     subLabel: description
   };
   obj14 = { style: tmp.flexRow, children: closure_20(IconComponent, {}) };
-  const TableRow = tmp2(6202).TableRow;
+  const TableRow = tmp2(6800).TableRow;
   tmp9 = label;
   const tmp8 = metroRequire;
   if (true === isBeta) {
     const obj16 = { style: tmp.horizontalContainer, children: items1 };
     const obj17 = { text: label };
-    items1 = [closure_20(tmp2(8146).FormLabel, obj17), ];
+    items1 = [closure_20(tmp2(8183).FormLabel, obj17), ];
     const obj18 = { size: native.BetaSizes.SMALL };
-    const BetaTag = tmp2(1187).BetaTag;
+    const BetaTag = tmp2(1188).BetaTag;
     items1[1] = closure_20(BetaTag, obj18);
     tmp9 = authStore5(tmp8, obj16);
   }

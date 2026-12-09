@@ -1,14 +1,15 @@
-// Module ID: 16752
-// Function ID: 16753
+// Module ID: 17111
+// Function ID: 17112
 // Name: QuestDockUtils
-// Dependencies: [17, 16753, 1088, 5702, 2]
-// Exports: dimensionsLayoutTransition, getQuestDockClosedWidth, getQuestDockCollapsedWidth, getQuestDockExpandedHeightLimits, getQuestDockExpandedWidth, isSoftDismissed, roundToNearestPixel
+// Dependencies: [17, 6052, 17112, 1088, 5719, 2]
+// Exports: dimensionsLayoutTransition, getQuestDockClosedWidth, getQuestDockCollapsedWidth, getQuestDockExpandedHeightLimits, getQuestDockExpandedWidth, isQuestDockBillableVisible, isSoftDismissed, roundToNearestPixel
 
-// Module 16752 (QuestDockUtils)
+// Module 17111 (QuestDockUtils)
 import react_native from "react-native" /* 17 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import spring_spring from "spring/spring" /* 5702 */;
-import QuestDockConstants from "QuestDockConstants" /* 16753 */;
+import spring_spring from "spring/spring" /* 5719 */;
+import QuestConstants from "QuestConstants" /* 6052 */;
+import QuestDockConstants from "QuestDockConstants" /* 17112 */;
 import size_mod from "module_2" /* 2 */;
 
 let QUEST_DOCK_COLLAPSED_HEIGHT;
@@ -29,6 +30,7 @@ let tmp7;
 let tmp8;
 let tmp9;
 const PixelRatio = react_native.PixelRatio;
+const QuestDockMode = QuestConstants.QuestDockMode;
 const QUEST_DOCK_COLLAPSED_MAX_WIDTH = QuestDockConstants.QUEST_DOCK_COLLAPSED_MAX_WIDTH;
 const items = [{ code: "(function roundToNearestPixel_QuestDockUtilsTsx1(position){let[PIXEL_DENSITY]=this.__closure;return Math.round(position*PIXEL_DENSITY)/PIXEL_DENSITY;})" }, ];
 ({ QUEST_DOCK_HORIZONTAL_EDGE_GUTTER_COLLAPSED, QUEST_DOCK_COLLAPSED_HEIGHT, QUEST_DOCK_MODE_CHANGE_PHYSICS } = QuestDockConstants);
@@ -86,7 +88,7 @@ const items9 = [tmp13];
 getQuestDockClosedWidth.__closure = items9;
 getQuestDockClosedWidth.__workletHash = 13348040907675;
 getQuestDockClosedWidth.__initData = tmp12;
-let closure_0 = 3 * DurationsDefault.Millis.HOUR;
+let closure_1 = 3 * DurationsDefault.Millis.HOUR;
 const items10 = [{ code: "(function dimensionsLayoutTransition_QuestDockUtilsTsx6(values){let[withSpring,QUEST_DOCK_MODE_CHANGE_PHYSICS]=this.__closure;return{initialValues:{originX:values.currentOriginX,originY:values.currentOriginY,width:values.currentWidth,height:values.currentHeight},animations:{originX:withSpring(values.targetOriginX,QUEST_DOCK_MODE_CHANGE_PHYSICS),originY:withSpring(values.targetOriginY,QUEST_DOCK_MODE_CHANGE_PHYSICS),height:withSpring(values.targetHeight,QUEST_DOCK_MODE_CHANGE_PHYSICS),width:withSpring(values.targetWidth,QUEST_DOCK_MODE_CHANGE_PHYSICS)}};})" }, spring_spring.withSpring, QUEST_DOCK_MODE_CHANGE_PHYSICS];
 let c0;
 let c1;
@@ -112,7 +114,14 @@ export function isSoftDismissed(questDockSoftDismissedAt) {
   let tmp = null != questDockSoftDismissedAt;
   if (tmp) {
     const _Date = Date;
-    tmp = Date.now() - questDockSoftDismissedAt < closure_0;
+    tmp = Date.now() - questDockSoftDismissedAt < closure_1;
+  }
+  return tmp;
+}
+export function isQuestDockBillableVisible(isVisibleToUser, stateFromStores) {
+  let tmp = isVisibleToUser;
+  if (tmp) {
+    tmp = stateFromStores === QuestDockMode.COLLAPSED || stateFromStores === QuestDockMode.EXPANDED;
   }
   return tmp;
 }

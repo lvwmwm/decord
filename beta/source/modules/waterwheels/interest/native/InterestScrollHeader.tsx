@@ -1,28 +1,28 @@
-// Module ID: 18123
-// Function ID: 18124
+// Module ID: 18478
+// Function ID: 18479
 // Name: InterestScrollHeader
-// Dependencies: [19, 17, 21, 5101, 1655, 1708, 575, 5692, 2]
+// Dependencies: [19, 17, 21, 5186, 1658, 1711, 575, 5708, 2]
 // Exports: InterestCompactTitle, interestHeaderElevation, useInterestScrollHeader
 
-// Module 18123 (InterestScrollHeader)
+// Module 18478 (InterestScrollHeader)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import _mod1708 from "module_1708" /* 1708 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import _mod1711 from "module_1711" /* 1711 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
-const _modDef1655 = _mod1655;
-let max, min, value;
+const _modDef1658 = _mod1658;
+let max, min, tmp2, value, y;
 
 let tmp3;
 let tmp4;
 let View = react_native.View;
 const jsx = Fragment.jsx;
 let closure_5 = createStyles.createStyles({ title: { flex: 1, alignItems: "center", justifyContent: "center", minWidth: 0 }, normal: { maxWidth: "100%" } });
-let closure_6 = { code: "(function InterestScrollHeaderTsx1(event){let[scrollY,onViewportScroll,scheduleOnRN]=this.__closure;scrollY.set(event.contentOffset.y);if(onViewportScroll!=null)scheduleOnRN(onViewportScroll,event.contentOffset.y,event.layoutMeasurement.height);})" };
+let closure_6 = { code: "(function InterestScrollHeaderTsx1(event){let[scrollY,viewportScrollGeneration,onViewportScroll,scheduleOnRN]=this.__closure;var _viewportScrollGenera,_viewportScrollGenera2;const offset=event.contentOffset.y;scrollY.set(offset);const generation=(_viewportScrollGenera=(_viewportScrollGenera2=viewportScrollGeneration)===null||_viewportScrollGenera2===void 0?void 0:_viewportScrollGenera2.get())!==null&&_viewportScrollGenera!==void 0?_viewportScrollGenera:0;if(onViewportScroll!=null){scheduleOnRN(onViewportScroll,offset,event.layoutMeasurement.height,generation);}})" };
 let items = [{ code: "(function interestHeaderElevation_InterestScrollHeaderTsx2(scrollOffset,collapseOffset){let[tokens]=this.__closure;const progress=Math.max(0,Math.min(1,(scrollOffset-collapseOffset-tokens.space.PX_16)/tokens.space.PX_48));return progress*progress*(3-2*progress);})" }, nativeDefault];
 let c0;
 [tmp3, tmp4] = items;
@@ -37,34 +37,48 @@ interestHeaderElevation.__initData = tmp3;
 let closure_7 = { code: "(function InterestScrollHeaderTsx3(){let[scrollY,collapseOffset]=this.__closure;return{opacity:Math.max(0,Math.min(1,(scrollY.get()-Math.max(0,collapseOffset-64))/64))};})" };
 let result = size.fileFinishedImporting("modules/waterwheels/interest/native/InterestScrollHeader.tsx");
 
-export function useInterestScrollHeader(onScroll) {
+export function useInterestScrollHeader(onScroll, sharedValue) {
   let tmp3;
   let tmp4;
   let tmp5;
   let tmp6;
-  const obj = _mod1655;
-  const sharedValue = obj.useSharedValue(0);
-  const tmp2 = _mod1655;
-  const items = [closure_6, sharedValue, onScroll, ];
-  const useAnimatedScrollHandler = tmp2.useAnimatedScrollHandler;
-  items[3] = _mod1708.scheduleOnRN;
+  let tmp7;
+  let obj = _mod1658;
+  sharedValue = obj.useSharedValue(0);
+  const items = [closure_6, sharedValue, sharedValue, onScroll, ];
+  const useAnimatedScrollHandler = _mod1658.useAnimatedScrollHandler;
+  items[4] = _mod1711.scheduleOnRN;
   let c0;
   let c1;
   let c2;
-  [tmp3, tmp4, tmp5, tmp6] = items;
+  let c3;
+  [tmp3, tmp4, tmp5, tmp6, tmp7] = items;
   class InterestScrollHeaderTsx1 {
     constructor(arg0) {
-      result = closure_0.set(onScroll.contentOffset.y);
-      if (null != closure_1) {
-        tmp3 = closure_2;
-        tmp4 = closure_2(tmp2, onScroll.contentOffset.y, onScroll.layoutMeasurement.height);
+      y = onScroll.contentOffset.y;
+      result = closure_0.set(y);
+      obj = closure_1;
+      num = undefined;
+      if (closure_1 != null) {
+        num = obj.get();
+      }
+      if (num == null) {
+        num = 0;
+      }
+      tmp2 = closure_2;
+      if (null != closure_2) {
+        tmp3 = closure_3;
+        tmp4 = tmp2;
+        tmp5 = y;
+        tmp6 = num;
+        tmp7 = closure_3(tmp2, y, onScroll.layoutMeasurement.height, num);
       }
       return;
     }
   }
-  const items1 = [tmp4, tmp5, tmp6];
+  const items1 = [tmp4, tmp5, tmp6, tmp7];
   InterestScrollHeaderTsx1.__closure = items1;
-  InterestScrollHeaderTsx1.__workletHash = 6332981046127;
+  InterestScrollHeaderTsx1.__workletHash = 7989151804106;
   InterestScrollHeaderTsx1.__initData = tmp3;
   const obj2 = { scrollY: sharedValue, onScroll: useAnimatedScrollHandler(InterestScrollHeaderTsx1) };
   return obj2;
@@ -82,7 +96,7 @@ export function InterestCompactTitle(collapseOffset) {
     num = 160;
   }
   const tmp = closure_5();
-  let obj = _mod1655;
+  let obj = _mod1658;
   const items = [closure_7, scrollY, num];
   let c0;
   let c1;
@@ -103,6 +117,6 @@ export function InterestCompactTitle(collapseOffset) {
   InterestScrollHeaderTsx3.__initData = tmp4;
   const animatedStyle = obj.useAnimatedStyle(InterestScrollHeaderTsx3);
   const items2 = [tmp.normal, animatedStyle];
-  View = _modDef1655.View;
+  View = _modDef1658.View;
   return <View style={tmp.title} collapsable={false}>{null}</View>;
 }

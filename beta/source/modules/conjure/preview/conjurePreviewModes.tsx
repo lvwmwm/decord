@@ -1,11 +1,11 @@
-// Module ID: 11527
-// Function ID: 11528
+// Module ID: 10765
+// Function ID: 10766
 // Name: conjurePreviewModes
-// Dependencies: [7736, 6993, 11528, 2]
+// Dependencies: [7769, 5371, 10766, 2]
 // Exports: previewBotInstallBlocksMode, previewCapabilitiesFromSurfaces, previewModeAvailability, profileSurfaceAvailability, profileWidgetState, requiresPermissionReview, resolvePreviewMode, showsFramePreview
 
-// Module 11527 (conjurePreviewModes)
-import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7736 */;
+// Module 10765 (conjurePreviewModes)
+import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7769 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -40,10 +40,10 @@ export function previewCapabilitiesFromSurfaces(previewSupportedSurfaces, arg1) 
       obj = { hasFrame: obj2.declaresPreviewFrame(previewSupportedSurfaces), hasProfileWidget: widgetResolvable, hasBotDm: botDmResolvable };
       obj2 = conjurePreviewFrameSurfaces;
       if (widgetResolvable) {
-        widgetResolvable = previewSupportedSurfaces.includes(tmp3(6993).ConjureSupportedSurface.PROFILE_WIDGET);
+        widgetResolvable = previewSupportedSurfaces.includes(tmp3(5371).ConjureSupportedSurface.PROFILE_WIDGET);
       }
       if (botDmResolvable) {
-        const hasItem = previewSupportedSurfaces.includes(tmp3(6993).ConjureSupportedSurface.BOT) || previewSupportedSurfaces.includes(tmp3(6993).ConjureSupportedSurface.APPLICATION_COMMANDS);
+        const hasItem = previewSupportedSurfaces.includes(tmp3(5371).ConjureSupportedSurface.BOT) || previewSupportedSurfaces.includes(tmp3(5371).ConjureSupportedSurface.APPLICATION_COMMANDS);
         botDmResolvable = hasItem;
       }
       tmp = obj;
@@ -62,22 +62,35 @@ export function previewModeAvailability(installScope) {
   if (first == null) {
     first = null;
   }
-  str = "available";
-  if ("user" === installScope.installScope) {
-    str = "available";
-    if (true === tmp2) {
-      str = "unavailable-authorization-revoked";
+  installScope = installScope.installScope;
+  if ("user" !== installScope) {
+    let str4 = "available";
+    if ("guild" === installScope) {
+      str4 = "available";
+      if (true === tmp3) {
+        str4 = "unavailable-not-authorized";
+      }
     }
+    str = str4;
+  } else {
+    str = "unavailable-authorization-revoked";
   }
   return obj;
 }
 export function profileWidgetState(installScope) {
-  let str = "available";
-  if ("user" === installScope.installScope) {
-    str = "available";
-    if (true === tmp) {
-      str = "unavailable-authorization-revoked";
+  let str;
+  installScope = installScope.installScope;
+  if ("user" !== installScope) {
+    let str4 = "available";
+    if ("guild" === installScope) {
+      str4 = "available";
+      if (true === tmp2) {
+        str4 = "unavailable-not-authorized";
+      }
     }
+    str = str4;
+  } else {
+    str = "unavailable-authorization-revoked";
   }
   return str;
 }

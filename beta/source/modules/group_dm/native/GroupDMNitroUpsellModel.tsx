@@ -1,16 +1,16 @@
-// Module ID: 12167
-// Function ID: 12168
+// Module ID: 12060
+// Function ID: 12061
 // Name: GroupDMNitroUpsellModel
-// Dependencies: [1388, 1071, 1390, 2110, 504, 1112, 2]
+// Dependencies: [1389, 1071, 1391, 2113, 504, 1113, 2]
 // Exports: getGroupDMAddMembersEntryAction, getGroupDMNitroAudience, getGroupDMNitroCapCTAMessage, getGroupDMNitroUpsellRoute, isGroupDMNitroUpsellAudience, shouldUseGroupDMParticipantLimitUI, useGroupDMNitroAudience
 
-// Module 12167 (GroupDMNitroUpsellModel)
+// Module 12060 (GroupDMNitroUpsellModel)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
-import intl from "intl" /* 1112 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2110 */;
-import UserStore from "UserStore" /* 1388 */;
+import intl from "intl" /* 1113 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 let currentUser;

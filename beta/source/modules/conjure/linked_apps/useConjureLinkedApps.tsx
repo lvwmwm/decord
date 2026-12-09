@@ -1,14 +1,15 @@
-// Module ID: 18611
-// Function ID: 18612
+// Module ID: 18976
+// Function ID: 18977
 // Name: useConjureLinkedApps
-// Dependencies: [5, 32, 19, 6992, 504, 18612, 1112, 4284, 2]
+// Dependencies: [5, 32, 19, 5370, 504, 7756, 18977, 1113, 4338, 2]
 // Exports: default
 
-// Module 18611 (useConjureLinkedApps)
+// Module 18976 (useConjureLinkedApps)
+import ConjureActionCreators from "ConjureActionCreators" /* 7756 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ConjureProjectStore_mod from "ConjureProjectStore" /* 6992 */;
+import ConjureProjectStore_mod from "ConjureProjectStore" /* 5370 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -28,6 +29,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
   let closure_6;
   let current;
   let first1;
+  let stateFromStores;
   let tmp14;
   let tmp15;
   let tmp2;
@@ -45,9 +47,9 @@ export default function useConjureLinkedApps(projectId, arg1) {
   const tmp9 = first1(react.useState(closure_8), 2);
   first1 = tmp9[0];
   react = tmp11;
-  [tmp14, tmp15] = first1(react.useState(closure_9), 2);
+  [tmp14, tmp15] = first1(react.useState(stateFromStores), 2);
   ConjureProjectStore = tmp15;
-  const tmp13 = first1(react.useState(closure_9), 2);
+  const tmp13 = first1(react.useState(stateFromStores), 2);
   const tmp16 = first1(react.useState(false), 2);
   closure_7 = tmp18;
   const first2 = tmp16[0];
@@ -55,7 +57,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
   const tmp8 = closure_8;
   closure_8 = tmp21;
   const first3 = tmp19[0];
-  const tmp12 = closure_9;
+  const tmp12 = stateFromStores;
   if (tmp2 !== projectId) {
     tmp3(projectId);
     tmp7(tmp4);
@@ -64,24 +66,47 @@ export default function useConjureLinkedApps(projectId, arg1) {
     tmp16[1](false);
     tmp19[1](false);
   }
-  closure_9 = obj.useRef(projectId);
-  let items = [projectId];
-  const effect = obj.useEffect(() => {
-    closure_9.current = current;
-  }, items);
+  const tmp28 = _require;
   let obj2 = require("get initialized");
-  let items1 = [ConjureProjectStore];
-  const items2 = [projectId];
-  const stateFromStoresArray = obj2.useStateFromStoresArray(items1, () => {
-    const f134258 = (id) => id.id;
+  let items = [ConjureProjectStore];
+  let items1 = [projectId];
+  stateFromStores = obj2.useStateFromStores(items, () => {
+    const project = ConjureProjectStore.getProject(current);
+    let guild_id;
+    if (project != null) {
+      guild_id = project.guild_id;
+    }
+    if (guild_id == null) {
+      guild_id = null;
+    }
+    return guild_id;
+  }, items1);
+  const items2 = [arg1, stateFromStores];
+  const effect = obj.useEffect(() => {
+    const tmp = closure_1 && null != stateFromStores && "unattempted" === ConjureProjectStore.getGuildProjectsFetchState(stateFromStores);
+    if (tmp) {
+      const obj = ConjureActionCreators;
+      obj.listGuildProjects(stateFromStores);
+    }
+  }, items2);
+  let closure_10 = obj.useRef(projectId);
+  const items3 = [projectId];
+  const effect1 = obj.useEffect(() => {
+    closure_10.current = current;
+  }, items3);
+  let obj3 = require("get initialized");
+  const items4 = [ConjureProjectStore];
+  const items5 = [projectId];
+  const stateFromStoresArray = obj3.useStateFromStoresArray(items4, () => {
+    const f135940 = (id) => id.id;
     const items = [...ConjureProjectStore.getOwnedProjects(), ...ConjureProjectStore.getSharedWithMeProjects(), ...ConjureProjectStore.getRailProjects()];
-    const items1 = [...new Set(items.map(f134258))];
-    new Set(items.map(f134258));
+    const items1 = [...new Set(items.map(f135940))];
+    new Set(items.map(f135940));
     const found = items1.filter((item) => item !== current);
     return found.sort();
-  }, items2);
-  const items3 = [projectId, arg1];
-  const effect1 = obj.useEffect(() => {
+  }, items5);
+  const items6 = [projectId, arg1];
+  const effect2 = obj.useEffect(() => {
     let _false;
     function load() {
       return obj(...arguments);
@@ -122,7 +147,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
                 c3 = 2;
                 c4 = 1;
                 const obj5 = { value: obj3.fetchLinkedApps(closure_0), done: false };
-                obj3 = _false(callers[5]);
+                obj3 = _false(callers[6]);
                 return obj5;
               }
             } else {
@@ -141,7 +166,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
                 const tmp22 = closure_129_0;
                 if (tmp22) {
                   c3(closure_0.callers);
-                  obj = { live: true === closure_0.live, hasPreview: false !== closure_0.has_preview };
+                  obj = { live: true === closure_0.live, hasPreview: closure_0.has_preview };
                   closure_1_6(obj);
                   c2 = 0;
                 } else {
@@ -172,9 +197,9 @@ export default function useConjureLinkedApps(projectId, arg1) {
         let c0 = false;
       };
     }
-  }, items3);
-  const items4 = [projectId, arg1, stateFromStoresArray];
-  const effect2 = obj.useEffect(() => {
+  }, items6);
+  const items7 = [projectId, arg1, stateFromStoresArray];
+  const effect3 = obj.useEffect(() => {
     let _false;
     function loadTargets() {
       return obj(...arguments);
@@ -213,8 +238,8 @@ export default function useConjureLinkedApps(projectId, arg1) {
                 c2 = 1;
                 c3 = 2;
                 c4 = 1;
-                const obj5 = { value: obj2.fetchLinkedAppTargets(targets, closure_1_10), done: false };
-                obj2 = _false(callers[5]);
+                const obj5 = { value: obj2.fetchLinkedAppTargets(targets, closure_1_11), done: false };
+                obj2 = _false(callers[6]);
                 return obj5;
               }
             } else {
@@ -261,15 +286,15 @@ export default function useConjureLinkedApps(projectId, arg1) {
         };
       }
     }
-  }, items4);
-  let obj3 = require("get initialized");
-  const items5 = [ConjureProjectStore];
-  const items6 = [projectId];
-  let stateFromStores = obj3.useStateFromStores(items5, () => ConjureProjectStore.getProject(current), items6);
+  }, items7);
   let obj4 = require("get initialized");
-  const items7 = [ConjureProjectStore];
-  const items8 = [callers, first1];
-  const stateFromStoresObject = obj4.useStateFromStoresObject(items7, () => {
+  const items8 = [ConjureProjectStore];
+  const items9 = [projectId];
+  let stateFromStores1 = obj4.useStateFromStores(items8, () => ConjureProjectStore.getProject(current), items9);
+  let obj5 = require("get initialized");
+  const items10 = [ConjureProjectStore];
+  const items11 = [callers, first1];
+  const stateFromStoresObject = obj5.useStateFromStoresObject(items10, () => {
     let project;
     let items = [...first1];
     return Object.fromEntries(items.map((project_id) => {
@@ -277,9 +302,8 @@ export default function useConjureLinkedApps(projectId, arg1) {
       const items = [project_id, project.getProject(project_id)];
       return items;
     }));
-  }, items8);
-  const items9 = [callers, stateFromStoresObject, first1];
-  const tmp29 = _require;
+  }, items11);
+  const items12 = [callers, stateFromStoresObject, first1];
   const memo = obj.useMemo(() => {
     let items = [...first1];
     return Object.fromEntries(items.map((project_id) => {
@@ -290,14 +314,14 @@ export default function useConjureLinkedApps(projectId, arg1) {
         name = tmp.name;
       }
       if (name == null) {
-        const intl = current(first[6]).intl;
+        const intl = current(first[7]).intl;
         const obj = { projectId: project_id };
-        name = intl.formatToPlainString(closure_1(first[7]).HHCa93, obj);
+        name = intl.formatToPlainString(closure_1(first[8]).HHCa93, obj);
       }
       items[1] = name;
       return items;
     }));
-  }, items9);
+  }, items12);
   const useCallback = obj.useCallback;
   _asyncToGenerator(async (arg0, build) => {
     let ref;
@@ -338,7 +362,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
               c6 = 1;
               const obj4 = { build };
               const obj5 = { value: obj6.linkConjureApp(closure_0, closure_0, obj4), done: false };
-              obj6 = closure_0(callers[5]);
+              obj6 = closure_0(callers[6]);
               return obj5;
             }
           } else if (1 === c5) {
@@ -384,10 +408,10 @@ export default function useConjureLinkedApps(projectId, arg1) {
       }
     })();
   });
-  const items10 = [projectId];
+  const items13 = [projectId];
   const callback = useCallback(function(arg0, arg1) {
     return closure_0(...arguments);
-  }, items10);
+  }, items13);
   const useCallback2 = obj.useCallback;
   _require = _asyncToGenerator(async (arg0, value) => {
     let obj3;
@@ -426,7 +450,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
             c4 = 2;
             c5 = 1;
             const obj5 = { value: obj3.unlinkConjureApp(closure_0, closure_0), done: false };
-            obj3 = closure_0(callers[5]);
+            obj3 = closure_0(callers[6]);
             return obj5;
           }
         } else if (1 === c4) {
@@ -464,23 +488,23 @@ export default function useConjureLinkedApps(projectId, arg1) {
       }
     }
   });
-  const items11 = [projectId];
+  const items14 = [projectId];
   let name;
   const callback2 = useCallback2(function(arg0) {
     return closure_0(...arguments);
-  }, items11);
-  if (stateFromStores != null) {
-    name = stateFromStores.name;
+  }, items14);
+  if (stateFromStores1 != null) {
+    name = stateFromStores1.name;
   }
   if (name == null) {
-    let intl = tmp29(tmp30[6]).intl;
-    let obj5 = { projectId };
-    name = intl.formatToPlainString(require("module_4284").HHCa93, obj5);
+    let intl = tmp28(tmp29[7]).intl;
+    let obj6 = { projectId };
+    name = intl.formatToPlainString(require("module_4338").HHCa93, obj6);
   }
-  const obj8 = { name, project: stateFromStores, live: null, hasPreview: null, callers, targets: first1, projects: stateFromStoresObject, names: memo, failed: first2, saved: first3, setBuild: callback, remove: callback2 };
-  if (stateFromStores == null) {
-    stateFromStores = null;
+  const obj9 = { name, project: stateFromStores1, live: null, hasPreview: null, callers, targets: first1, projects: stateFromStoresObject, names: memo, failed: first2, saved: first3, setBuild: callback, remove: callback2 };
+  if (stateFromStores1 == null) {
+    stateFromStores1 = null;
   }
-  ({ live: obj6.live, hasPreview: obj6.hasPreview } = tmp14);
-  return obj8;
+  ({ live: obj7.live, hasPreview: obj7.hasPreview } = tmp14);
+  return obj9;
 };

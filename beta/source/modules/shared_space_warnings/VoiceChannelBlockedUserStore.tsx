@@ -1,14 +1,14 @@
-// Module ID: 15289
-// Function ID: 15290
+// Module ID: 15586
+// Function ID: 15587
 // Name: VoiceChannelBlockedUserStore
-// Dependencies: [5043, 5749, 15290, 504, 572, 2]
+// Dependencies: [5128, 5392, 15587, 504, 572, 2]
 
-// Module 15289 (VoiceChannelBlockedUserStore)
+// Module 15586 (VoiceChannelBlockedUserStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import handleBlockedOrIgnoredUserVoiceChannelJoinDefault from "handleBlockedOrIgnoredUserVoiceChannelJoin" /* 15290 */;
-import RelationshipStore from "RelationshipStore" /* 5043 */;
-import VoiceStateStore from "VoiceStateStore" /* 5749 */;
+import handleBlockedOrIgnoredUserVoiceChannelJoinDefault from "handleBlockedOrIgnoredUserVoiceChannelJoin" /* 15587 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
+import VoiceStateStore from "VoiceStateStore" /* 5392 */;
 import size from "module_2" /* 2 */;
 
 let closure_4, closure_5;
@@ -36,8 +36,8 @@ function processUserInChannel(channelId, userId) {
       flag2 = true;
     }
     if (0 === set.size) {
-      let flag4;
       let flag3;
+      let flag4;
       if (flag2) {
         delete closure_4[channelId];
       }
@@ -53,23 +53,26 @@ function processUserInChannel(channelId, userId) {
           flag4 = true;
         }
         if (0 === set1.size) {
-          if (flag4) {
+          if (flag3) {
             delete closure_5[channelId];
           }
-          if (flag3) {
+          if (flag4) {
             handleBlockedOrIgnoredUserVoiceChannelJoinDefault(channelId, userId);
           }
-          return flag4;
+          if (!flag2) {
+            flag2 = flag3;
+          }
+          return flag2;
         }
-        if (flag4) {
+        if (flag3) {
           closure_5[channelId] = set1;
         }
       }
-      flag3 = flag;
-      flag4 = flag2;
+      flag3 = false;
+      flag4 = flag;
       if (!isIgnoredResult) {
-        flag4 = set1.delete(userId);
-        flag3 = flag;
+        flag3 = set1.delete(userId);
+        flag4 = flag;
       }
     }
     if (flag2) {

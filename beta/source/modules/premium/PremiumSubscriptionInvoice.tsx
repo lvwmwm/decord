@@ -1,16 +1,16 @@
-// Module ID: 9414
-// Function ID: 9415
+// Module ID: 10273
+// Function ID: 10274
 // Name: PremiumSubscriptionInvoice
-// Dependencies: [109, 32, 5, 19, 2183, 1071, 2175, 1286, 572, 5850, 38, 5861, 2]
+// Dependencies: [109, 32, 5, 19, 2188, 1071, 2179, 1287, 572, 5861, 38, 5938, 2]
 // Exports: getItemUnitPriceWithDiscount, useFetchGenericInvoicePreview, useFetchSubscriptionGiftInvoicePreview, useFetchSubscriptionInvoicePreview, useGetSubscriptionInvoice
 
-// Module 9414 (PremiumSubscriptionInvoice)
+// Module 10273 (PremiumSubscriptionInvoice)
 import Constants from "Constants" /* 1071 */;
 import _objectWithoutProperties_mod from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import InvoiceRecord from "InvoiceRecord" /* 2183 */;
+import InvoiceRecord from "InvoiceRecord" /* 2188 */;
 import size from "module_2" /* 2 */;
 
 let apply_wallet_balance, payment_source_id, planId, sku_subscription_plan_id;

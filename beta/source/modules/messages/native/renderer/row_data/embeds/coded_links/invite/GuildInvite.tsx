@@ -1,42 +1,42 @@
-// Module ID: 14566
-// Function ID: 14567
+// Module ID: 14811
+// Function ID: 14812
 // Name: GuildInvite
-// Dependencies: [17, 4968, 6871, 4950, 5013, 4972, 5820, 5043, 1388, 13003, 1071, 5834, 12452, 1112, 8286, 575, 5157, 5108, 12453, 12454, 4964, 2189, 8879, 13827, 13826, 14567, 14568, 5835, 14569, 1406, 7891, 1414, 2024, 7154, 8797, 5717, 2]
+// Dependencies: [17, 5053, 5768, 5035, 5098, 5057, 5806, 5128, 1389, 12848, 1071, 5819, 8377, 1113, 8350, 575, 5242, 5193, 12284, 12285, 5049, 2194, 8379, 13692, 13691, 14812, 14813, 5820, 14814, 1407, 7938, 1416, 2027, 6698, 9322, 5804, 2]
 // Exports: createDisabledGuildInvite, createErroredGuildInvite, createExpiredGuildInvite, createGuildInvite, createResolvingGuildInvite
 
-// Module 14566 (GuildInvite)
+// Module 14811 (GuildInvite)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl8 from "intl" /* 1112 */;
-import FlagUtils from "FlagUtils" /* 1406 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import react_nativeDefault from "react-native" /* 2024 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 4964 */;
-import shared from "shared" /* 5108 */;
-import UserUtilsDefault from "UserUtils" /* 5157 */;
-import useChannelName from "useChannelName" /* 5717 */;
-import Constants2 from "Constants" /* 5834 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 5835 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 7154 */;
-import GuildInviteFlags from "GuildInviteFlags" /* 7891 */;
-import react_native2 from "react-native" /* 8286 */;
-import GuildBadgeImageSource from "GuildBadgeImageSource" /* 8797 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8879 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 12452 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 13003 */;
-import InviteErrorUtils from "InviteErrorUtils" /* 13826 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13827 */;
-import GuestUtilsDefault from "GuestUtils" /* 14567 */;
-import getHeaderTextForInvite2 from "getHeaderTextForInvite" /* 14569 */;
-import GuildRecord from "GuildRecord" /* 4968 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6871 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import GuildMemberStore from "GuildMemberStore" /* 5013 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import InviteStore from "InviteStore" /* 5820 */;
-import RelationshipStore from "RelationshipStore" /* 5043 */;
-import UserStore from "UserStore" /* 1388 */;
+import intl8 from "intl" /* 1113 */;
+import FlagUtils from "FlagUtils" /* 1407 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import react_nativeDefault from "react-native" /* 2027 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5049 */;
+import shared from "shared" /* 5193 */;
+import UserUtilsDefault from "UserUtils" /* 5242 */;
+import useChannelName from "useChannelName" /* 5804 */;
+import Constants2 from "Constants" /* 5819 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 5820 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6698 */;
+import GuildInviteFlags from "GuildInviteFlags" /* 7938 */;
+import react_native2 from "react-native" /* 8350 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8377 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8379 */;
+import GuildBadgeImageSource from "GuildBadgeImageSource" /* 9322 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 12848 */;
+import InviteErrorUtils from "InviteErrorUtils" /* 13691 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13692 */;
+import GuestUtilsDefault from "GuestUtils" /* 14812 */;
+import getHeaderTextForInvite2 from "getHeaderTextForInvite" /* 14814 */;
+import GuildRecord from "GuildRecord" /* 5053 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import InviteStore from "InviteStore" /* 5806 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -75,7 +75,7 @@ export function createExpiredGuildInvite(author, arg1, theme) {
   let tmpResult2;
   const tmp3 = getEmbedThemeColorsDefault(theme);
   const colors = tmp3.colors;
-  const obj = { headerText: str.toUpperCase(), titleColor: tmp6Result.processColorOrThrow(nativeDefault.unsafe_rawColors.RED_400), subtitle: stringResult, titleText: intl5.string(tmp6(1112).t["Jhx/ud"]), thumbnailUrl: resolveAssetSource(tmpResult2).uri, type: InviteTypes.GUILD };
+  const obj = { headerText: str.toUpperCase(), titleColor: tmp6Result.processColorOrThrow(nativeDefault.unsafe_rawColors.RED_400), subtitle: stringResult, titleText: intl5.string(tmp6(1113).t["Jhx/ud"]), thumbnailUrl: resolveAssetSource(tmpResult2).uri, type: InviteTypes.GUILD };
   const merged = Object.assign(tmp3.baseColors);
   const intl = intl8.intl;
   const string = intl.string;
@@ -87,10 +87,10 @@ export function createExpiredGuildInvite(author, arg1, theme) {
     str = string(t.YVub5y);
     tmp6 = tmp5;
   }
-  tmp6Result = tmp6(8286);
+  tmp6Result = tmp6(8350);
   if (arg1) {
-    const intl4 = tmp6(1112).intl;
-    stringResult = intl4.string(tmp6(1112).t["F/OLvL"]);
+    const intl4 = tmp6(1113).intl;
+    stringResult = intl4.string(tmp6(1113).t["F/OLvL"]);
   } else {
     author = author.author;
     let username;
@@ -98,24 +98,24 @@ export function createExpiredGuildInvite(author, arg1, theme) {
       username = author.username;
     }
     if (null != username) {
-      const intl3 = tmp6(1112).intl;
+      const intl3 = tmp6(1113).intl;
       const formatToPlainString = intl3.formatToPlainString;
       const obj2 = { username: tmpResult.getFormattedName(author.author) };
-      const v9Akp1s = tmp6(1112).t["9Akp1s"];
+      const v9Akp1s = tmp6(1113).t["9Akp1s"];
       tmpResult = UserUtilsDefault;
       stringResult = formatToPlainString(v9Akp1s, obj2);
     } else {
-      const intl2 = tmp6(1112).intl;
-      stringResult = intl2.string(tmp6(1112).t["SMJr+a"]);
+      const intl2 = tmp6(1113).intl;
+      stringResult = intl2.string(tmp6(1113).t["SMJr+a"]);
     }
   }
-  intl5 = tmp6(1112).intl;
+  intl5 = tmp6(1113).intl;
   resolveAssetSource = Image.resolveAssetSource;
-  const tmp6Result2 = tmp6(5108);
+  const tmp6Result2 = tmp6(5193);
   if (tmp6Result2.isThemeDark(theme)) {
-    tmpResult2 = tmp(12453);
+    tmpResult2 = tmp(12284);
   } else {
-    tmpResult2 = tmp(12454);
+    tmpResult2 = tmp(12285);
   }
   ({ thumbnailBackgroundColor: obj.thumbnailBackgroundColor, subtitleColor: obj.subtitleColor } = colors);
   return obj;
@@ -168,11 +168,11 @@ export function createDisabledGuildInvite(invite, theme) {
     name = fromInviteGuildResult.name;
   }
   if (name == null) {
-    const intl3 = tmp14(1112).intl;
-    name = intl3.string(tmp14(1112).t.wBceYP);
+    const intl3 = tmp14(1113).intl;
+    name = intl3.string(tmp14(1113).t.wBceYP);
   }
-  intl4 = tmp14(1112).intl;
-  intl5 = tmp14(1112).intl;
+  intl4 = tmp14(1113).intl;
+  intl5 = tmp14(1113).intl;
   tmpResult = HelpdeskUtilsDefault;
   tmp17 = undefined;
   tmp14Result = renderer_EmbedUtils;
@@ -207,9 +207,9 @@ export function createErroredGuildInvite(code, arg1, theme) {
   const descriptiveInviteError = getDescriptiveInviteError(code);
   const obj = { headerText: str.toUpperCase(), titleColor: tmp5Result.processColorOrThrow(nativeDefault.unsafe_rawColors.RED_400), subtitle: description, titleText: title, thumbnailUrl: resolveAssetSource(tmpResult).uri, type: InviteTypes.GUILD };
   const merged = Object.assign(baseColors);
-  const intl = tmp5(1112).intl;
+  const intl = tmp5(1113).intl;
   const string = intl.string;
-  const t = tmp5(1112).t;
+  const t = tmp5(1113).t;
   if (arg1) {
     str = string(t.C89OLE);
   } else {
@@ -232,15 +232,15 @@ export function createErroredGuildInvite(code, arg1, theme) {
     title = descriptiveInviteError.title;
   }
   if (title == null) {
-    const intl2 = tmp5(1112).intl;
-    title = intl2.string(tmp5(1112).t["Jhx/ud"]);
+    const intl2 = tmp5(1113).intl;
+    title = intl2.string(tmp5(1113).t["Jhx/ud"]);
   }
   resolveAssetSource = Image.resolveAssetSource;
   const tmp5Result2 = shared;
   if (tmp5Result2.isThemeDark(theme)) {
-    tmpResult = tmp(12453);
+    tmpResult = tmp(12284);
   } else {
-    tmpResult = tmp(12454);
+    tmpResult = tmp(12285);
   }
   ({ thumbnailBackgroundColor: obj.thumbnailBackgroundColor, subtitleColor: obj.subtitleColor } = colors);
   return obj;
@@ -287,7 +287,7 @@ export function createGuildInvite(invite, isOwnInvite, theme) {
   const items = [GuildMemberStore];
   const tmpResult = GuestUtilsDefault;
   const canAcceptInviteResult = tmpResult.canAcceptInvite(items, invite);
-  const channel = tmp(14568)(invite).channel;
+  const channel = tmp(14813)(invite).channel;
   const tmp7 = null != channel && channel.isGuildVocal();
   let flag;
   if (channel != null) {
@@ -370,16 +370,16 @@ export function createGuildInvite(invite, isOwnInvite, theme) {
           const resolveAssetSource4 = Image.resolveAssetSource;
           const tmpResult7 = AvatarUtilsDefault;
           const uri = resolveAssetSource4(tmpResult7.getUserAvatarSource(target_user)).uri;
-          const intl3 = tmp8(1112).intl;
+          const intl3 = tmp8(1113).intl;
           const formatToPlainString2 = intl3.formatToPlainString;
           const obj4 = { name: tmpResult8.getFormattedName(target_user) };
-          const QmlLEq = tmp8(1112).t.QmlLEq;
+          const QmlLEq = tmp8(1113).t.QmlLEq;
           tmpResult8 = UserUtilsDefault;
           const formatToPlainString2Result = formatToPlainString2(QmlLEq, obj4);
-          const intl4 = tmp8(1112).intl;
+          const intl4 = tmp8(1113).intl;
           const formatToPlainString3 = intl4.formatToPlainString;
           let name1;
-          const u0vaDE = tmp8(1112).t.u0vaDE;
+          const u0vaDE = tmp8(1113).t.u0vaDE;
           if (guild != null) {
             name1 = guild.name;
           }
@@ -444,12 +444,12 @@ export function createGuildInvite(invite, isOwnInvite, theme) {
         tmp29 = name;
       }
     }
-    const intl = tmp8(1112).intl;
+    const intl = tmp8(1113).intl;
     const obj7 = { membersOnline: approximate_presence_count };
     const formatToPlainStringResult = intl.formatToPlainString(intl8.t["LC+S+m"], obj7);
-    const intl2 = tmp8(1112).intl;
+    const intl2 = tmp8(1113).intl;
     const formatToPlainString = intl2.formatToPlainString;
-    const zRl6XR = tmp8(1112).t.zRl6XR;
+    const zRl6XR = tmp8(1113).t.zRl6XR;
     if (approximate_member_count == null) {
       approximate_member_count = 0;
     }
@@ -465,9 +465,9 @@ export function createGuildInvite(invite, isOwnInvite, theme) {
   if (tmp7) {
     let stringResult;
     ({ acceptLabelGreenColor: acceptLabelGreenColor2, acceptLabelGreenBackgroundColor: acceptLabelGreenBackgroundColor2 } = colors);
-    const intl7 = tmp8(1112).intl;
+    const intl7 = tmp8(1113).intl;
     const string = intl7.string;
-    const t = tmp8(1112).t;
+    const t = tmp8(1113).t;
     if (flag) {
       stringResult = string(t["7vb2cc"]);
     } else {
@@ -478,12 +478,12 @@ export function createGuildInvite(invite, isOwnInvite, theme) {
     acceptLabelGreenColor = acceptLabelGreenColor2;
   } else if (tmp26) {
     ({ acceptLabelDisabledColor: acceptLabelGreenColor, acceptLabelDisabledBackgroundColor: acceptLabelGreenBackgroundColor } = colors);
-    const intl6 = tmp8(1112).intl;
-    stringResult1 = intl6.string(tmp8(1112).t.cEnaWx);
+    const intl6 = tmp8(1113).intl;
+    stringResult1 = intl6.string(tmp8(1113).t.cEnaWx);
   } else {
     ({ acceptLabelGreenColor, acceptLabelGreenBackgroundColor } = colors);
-    const intl5 = tmp8(1112).intl;
-    stringResult1 = intl5.string(tmp8(1112).t.XpeFYr);
+    const intl5 = tmp8(1113).intl;
+    stringResult1 = intl5.string(tmp8(1113).t.XpeFYr);
   }
   let guildBadgeImageSource;
   if (null != guild) {

@@ -1,11 +1,11 @@
-// Module ID: 19471
-// Function ID: 19472
+// Module ID: 19841
+// Function ID: 19842
 // Name: getAdjustedBottomOffsets
-// Dependencies: [1380, 2]
+// Dependencies: [1381, 2]
 // Exports: default
 
-// Module 19471 (getAdjustedBottomOffsets)
-import PlatformUtils from "PlatformUtils" /* 1380 */;
+// Module 19841 (getAdjustedBottomOffsets)
+import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;

@@ -1,28 +1,28 @@
-// Module ID: 19449
-// Function ID: 19450
+// Module ID: 19819
+// Function ID: 19820
 // Name: AppComponents
-// Dependencies: [21, 18699, 1380, 5277, 18444, 19339, 5292, 19358, 10653, 15529, 6110, 19450, 5111, 19458, 19468, 19477, 19504, 19518, 19686, 2]
+// Dependencies: [21, 19058, 1381, 5362, 18816, 19709, 5779, 19728, 10826, 15416, 5634, 19820, 5196, 19828, 19838, 19847, 19874, 19883, 20057, 2]
 
-// Module 19449 (AppComponents)
-import AccessibilityAnnouncerLiveRegion from "AccessibilityAnnouncerLiveRegion" /* 5111 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5277 */;
-import PortalKeyboard from "PortalKeyboard" /* 5292 */;
-import AlertModal from "AlertModal" /* 6110 */;
-import NotificationsDefault from "Notifications" /* 10653 */;
-import ContextMenuContainer from "ContextMenuContainer" /* 15529 */;
-import PortalKeyboardRenderer from "PortalKeyboardRenderer" /* 18699 */;
-import MainShared from "MainShared" /* 19339 */;
-import MainViewTooltipActionSheetsV2Default from "MainViewTooltipActionSheetsV2" /* 19358 */;
-import FramePoolDefault from "FramePool" /* 19450 */;
-import ExternalPipViewDefault from "ExternalPipView" /* 19458 */;
-import ConjureAppPictureInPicturesDefault from "ConjureAppPictureInPictures" /* 19468 */;
-import ActivityPanelContainerDefault from "ActivityPanelContainer" /* 19477 */;
-import FramePanelContainerDefault from "FramePanelContainer" /* 19504 */;
-import VoicePanelContainerDefault from "VoicePanelContainer" /* 19518 */;
-import MediaPlaybackPanelContainerDefault from "MediaPlaybackPanelContainer" /* 19686 */;
+// Module 19819 (AppComponents)
+import AccessibilityAnnouncerLiveRegion from "AccessibilityAnnouncerLiveRegion" /* 5196 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5362 */;
+import AlertModal from "AlertModal" /* 5634 */;
+import PortalKeyboard from "PortalKeyboard" /* 5779 */;
+import NotificationsDefault from "Notifications" /* 10826 */;
+import ContextMenuContainer from "ContextMenuContainer" /* 15416 */;
+import PortalKeyboardRenderer from "PortalKeyboardRenderer" /* 19058 */;
+import MainShared from "MainShared" /* 19709 */;
+import MainViewTooltipActionSheetsV2Default from "MainViewTooltipActionSheetsV2" /* 19728 */;
+import FramePoolDefault from "FramePool" /* 19820 */;
+import ExternalPipViewDefault from "ExternalPipView" /* 19828 */;
+import ConjureAppPictureInPicturesDefault from "ConjureAppPictureInPictures" /* 19838 */;
+import ActivityPanelContainerDefault from "ActivityPanelContainer" /* 19847 */;
+import FramePanelContainerDefault from "FramePanelContainer" /* 19874 */;
+import VoicePanelContainerDefault from "VoicePanelContainer" /* 19883 */;
+import MediaPlaybackPanelContainerDefault from "MediaPlaybackPanelContainer" /* 20057 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import PlatformUtils_mod from "PlatformUtils" /* 1380 */;
-import AppFreezer_mod from "AppFreezer" /* 18444 */;
+import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
+import AppFreezer_mod from "AppFreezer" /* 18816 */;
 import size from "module_2" /* 2 */;
 
 let Fragment;

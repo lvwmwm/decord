@@ -1,10 +1,10 @@
-// Module ID: 8541
-// Function ID: 8542
+// Module ID: 9086
+// Function ID: 9087
 // Name: guildEventEmbedFetchQueue
 // Dependencies: [2]
 // Exports: resetGuildEventEmbedFetchQueueForTest
 
-// Module 8541 (guildEventEmbedFetchQueue)
+// Module 9086 (guildEventEmbedFetchQueue)
 import size from "module_2" /* 2 */;
 
 let closure_8;

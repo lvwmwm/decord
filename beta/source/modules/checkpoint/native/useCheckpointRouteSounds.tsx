@@ -1,13 +1,13 @@
-// Module ID: 12722
-// Function ID: 12723
+// Module ID: 12563
+// Function ID: 12564
 // Name: useCheckpointRouteSounds
-// Dependencies: [19, 12687, 504, 12723, 10358, 2]
+// Dependencies: [19, 12526, 504, 12564, 10854, 2]
 // Exports: default
 
-// Module 12722 (useCheckpointRouteSounds)
-import CheckpointSounds from "CheckpointSounds" /* 12723 */;
+// Module 12563 (useCheckpointRouteSounds)
+import CheckpointSounds from "CheckpointSounds" /* 12564 */;
 import react_mod from "react" /* 19 */;
-import CheckpointStore from "CheckpointStore" /* 12687 */;
+import CheckpointStore from "CheckpointStore" /* 12526 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;

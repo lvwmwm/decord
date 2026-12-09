@@ -1,19 +1,19 @@
-// Module ID: 19552
-// Function ID: 19553
+// Module ID: 19917
+// Function ID: 19918
 // Name: useStableParticipant
-// Dependencies: [6991, 502, 2133, 1388, 5751, 558, 504, 6865, 7002, 10216, 2]
+// Dependencies: [5380, 502, 2136, 1389, 5394, 558, 504, 5803, 9864, 11590, 2]
 // Exports: default, isStableActivityParticipant, isStableParticipantWithUser, isStableStreamParticipant, isStableUserParticipant, stableParticipantHasVideo
 
-// Module 19552 (useStableParticipant)
+// Module 19917 (useStableParticipant)
 import shallowEqualDefault from "shallowEqual" /* 558 */;
-import CallConstants from "CallConstants" /* 5751 */;
-import NicknameUtils from "NicknameUtils" /* 6865 */;
-import useAvatarDecoration from "useAvatarDecoration" /* 7002 */;
-import participantHasVideoDefault from "participantHasVideo" /* 10216 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6991 */;
+import CallConstants from "CallConstants" /* 5394 */;
+import NicknameUtils from "NicknameUtils" /* 5803 */;
+import useAvatarDecoration from "useAvatarDecoration" /* 9864 */;
+import participantHasVideoDefault from "participantHasVideo" /* 11590 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5380 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaEngineStore from "MediaEngineStore" /* 2133 */;
-import UserStore from "UserStore" /* 1388 */;
+import MediaEngineStore from "MediaEngineStore" /* 2136 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -57,7 +57,7 @@ export default function useStableParticipant(id, arg1, arg2) {
         const user = UserStore.getUser(tmp);
         if (null != user) {
           const id3 = user.id;
-          const obj3 = { type: ParticipantTypes.USER, id, user, selfVideo: false, canRenderVideo: false, userNick: obj5.getName(closure_2, tmp3, user), userAvatarDecoration: obj6.getAvatarDecoration(user, closure_2), streamId: "String", ringing: null, hasVideo: "UPLOAD_ATTACHMENT_ADD_FILES", isSelf: id3 === id1 };
+          const obj3 = { type: ParticipantTypes.USER, id, user, selfVideo: false, canRenderVideo: false, userNick: obj5.getName(closure_2, tmp3, user), userAvatarDecoration: obj6.getAvatarDecoration(user, closure_2), streamId: "String", ringing: null, hasVideo: "APPLICATION_COMMANDS_FETCH", isSelf: id3 === id1 };
           id1 = AuthenticationStore.getId();
           obj5 = NicknameUtils;
           obj6 = useAvatarDecoration;

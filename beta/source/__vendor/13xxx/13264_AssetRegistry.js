@@ -1,10 +1,10 @@
 // Module ID: 13264
 // Function ID: 13265
 // Name: AssetRegistry
-// Dependencies: [1118]
+// Dependencies: [1119]
 
 // Module 13264 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1118 */;
+import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/app_launcher/native/images", scales: [1], hash: "d7c55a5fa6c1e491fbf331b852f23c44", name: "onboarding_glow", type: "lottiejson" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/icons", width: 24, height: 24, scales: [2, 3], hash: "5150b233942dc6f429a27a73fff2408c", name: "ic_show_password", type: "png" });

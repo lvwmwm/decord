@@ -1,17 +1,17 @@
-// Module ID: 19574
-// Function ID: 19575
+// Module ID: 19939
+// Function ID: 19940
 // Name: StreamVolumeMovedHint
-// Dependencies: [19, 17, 15014, 21, 5101, 575, 1655, 1112, 5110, 5692, 2]
+// Dependencies: [19, 17, 15723, 21, 5186, 575, 1658, 1113, 5195, 5708, 2]
 // Exports: default
 
-// Module 19574 (StreamVolumeMovedHint)
+// Module 19939 (StreamVolumeMovedHint)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5110 */;
-import StreamVolumeMovedStore2 from "StreamVolumeMovedStore" /* 15014 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5195 */;
+import StreamVolumeMovedStore2 from "StreamVolumeMovedStore" /* 15723 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const StreamVolumeMovedStore = StreamVolumeMovedStore2;
@@ -43,9 +43,9 @@ export default function StreamVolumeMovedHint(streamKey) {
   const longPressProgress = streamKey.longPressProgress;
   let tmp = closure_8();
   let items = [closure_9, , , ];
-  const useAnimatedStyle = streamKey(1655).useAnimatedStyle;
-  const tmp4 = streamKey(1655);
-  items[1] = streamKey(1655).interpolate;
+  const useAnimatedStyle = streamKey(1658).useAnimatedStyle;
+  const tmp4 = streamKey(1658);
+  items[1] = streamKey(1658).interpolate;
   items[2] = longPressProgress;
   items[3] = 0.9;
   let c0;
@@ -69,8 +69,8 @@ export default function StreamVolumeMovedHint(streamKey) {
   StreamVolumeMovedHintTsx1.__initData = tmp5;
   const animatedStyle = useAnimatedStyle(StreamVolumeMovedHintTsx1);
   state = StreamVolumeMovedStore.useState((hintStreamKey) => hintStreamKey.hintStreamKey === streamKey);
-  const intl = tmp2(1112).intl;
-  const stringResult = intl.string(streamKey(1112).t["6nKlgr"]);
+  const intl = tmp2(1113).intl;
+  const stringResult = intl.string(streamKey(1113).t["6nKlgr"]);
   dependencyMap = stringResult;
   const items2 = [streamKey];
   const effect = react.useEffect(() => () => closure_2_6(streamKey), items2);
@@ -86,7 +86,7 @@ export default function StreamVolumeMovedHint(streamKey) {
   if (state) {
     let obj2 = { style: items4, children: null };
     items4 = [tmp.pill, animatedStyle];
-    View = state(1655).View;
+    View = state(1658).View;
     tmp14 = <View style={tmp.container} pointerEvents="none">{null}</View>;
   }
   return tmp14;

@@ -1,19 +1,19 @@
-// Module ID: 18408
-// Function ID: 18409
+// Module ID: 18780
+// Function ID: 18781
 // Name: useSharedICYMILogic
-// Dependencies: [32, 19, 8971, 18374, 8991, 8975, 18409, 504, 15901, 18407, 8682, 8981, 18406, 8980, 18410, 2]
+// Dependencies: [32, 19, 8910, 18746, 8933, 8915, 18781, 504, 16240, 18779, 9216, 8922, 18778, 8921, 18782, 2]
 // Exports: useSharedICYMILogic
 
-// Module 18408 (useSharedICYMILogic)
-import ICYMITypes from "ICYMITypes" /* 8975 */;
-import ICYMIUtils from "ICYMIUtils" /* 8980 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8981 */;
-import ICYMIAnalytics2 from "ICYMIAnalytics" /* 15901 */;
-import ICYMIConstants from "ICYMIConstants" /* 18374 */;
-import ICYMIStoreUtils from "ICYMIStoreUtils" /* 18406 */;
+// Module 18780 (useSharedICYMILogic)
+import ICYMITypes from "ICYMITypes" /* 8915 */;
+import ICYMIUtils from "ICYMIUtils" /* 8921 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8922 */;
+import ICYMIAnalytics2 from "ICYMIAnalytics" /* 16240 */;
+import ICYMIConstants from "ICYMIConstants" /* 18746 */;
+import ICYMIStoreUtils from "ICYMIStoreUtils" /* 18778 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ICYMIStore from "ICYMIStore" /* 8971 */;
+import ICYMIStore from "ICYMIStore" /* 8910 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -29,7 +29,7 @@ export function useSharedICYMILogic(notificationItem) {
   let closure_1;
   let isWaterwheelsCardEligible;
   let showDot;
-  const f115249 = (item) => {
+  const f116742 = (item) => {
     let items;
     let tmpResult;
     const obj = notificationItem(unreadItems[4]);
@@ -162,7 +162,7 @@ export function useSharedICYMILogic(notificationItem) {
         obj3.ackGravityItems(items, true);
       }
       const ICYMIAnalytics = ICYMIAnalytics2.ICYMIAnalytics;
-      const result = ICYMIAnalytics.trackItemShortImpression(viewableItems, viewableFeedItemsArray.flatMap(f115249), stateFromStores);
+      const result = ICYMIAnalytics.trackItemShortImpression(viewableItems, viewableFeedItemsArray.flatMap(f116742), stateFromStores);
     }
   }, items7);
   const items8 = [stateFromStores];
@@ -174,7 +174,7 @@ export function useSharedICYMILogic(notificationItem) {
       let obj = ICYMIStoreUtils;
       const viewableFeedItemsArray = obj.getViewableFeedItemsArray(viewableItems);
       const ICYMIAnalytics = ICYMIAnalytics2.ICYMIAnalytics;
-      const result = ICYMIAnalytics.trackItemLongImpression(viewableItems, viewableFeedItemsArray.flatMap(f115249), stateFromStores);
+      const result = ICYMIAnalytics.trackItemLongImpression(viewableItems, viewableFeedItemsArray.flatMap(f116742), stateFromStores);
       const triggerItemsLongImpression = ICYMIActionCreatorsDefault.triggerItemsLongImpression;
       ICYMIActionCreatorsDefault;
       const found = viewableItems.filter((item) => {

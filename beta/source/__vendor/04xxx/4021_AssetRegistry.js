@@ -1,10 +1,10 @@
 // Module ID: 4021
 // Function ID: 4022
 // Name: AssetRegistry
-// Dependencies: [1118]
+// Dependencies: [1119]
 
 // Module 4021 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1118 */;
+import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL3Byb21vdGlvbnMvdGhpcmRfcGFydHk=", scales: [1], hash: "2e93f5ef38e130ea47e1027ea37583f3", name: "ko.messages.2e93f5ef38e130ea47e1027ea37583f3.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL3lvdXR1YmVfM3Bw", scales: [1], hash: "d9fd160edc2e35370756972f4cf77d32", name: "el.messages.d9fd160edc2e35370756972f4cf77d32.compiled.messages", type: "jsona" });

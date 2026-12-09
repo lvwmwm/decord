@@ -1,17 +1,17 @@
-// Module ID: 17920
-// Function ID: 17921
+// Module ID: 18272
+// Function ID: 18273
 // Name: VoiceChannelUserLimit
-// Dependencies: [19, 17, 21, 5101, 575, 1187, 14413, 5692, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 1188, 14590, 5708, 2]
 
-// Module 17920 (VoiceChannelUserLimit)
+// Module 18272 (VoiceChannelUserLimit)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1187 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14413 */;
+import native from "native" /* 1188 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14590 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;

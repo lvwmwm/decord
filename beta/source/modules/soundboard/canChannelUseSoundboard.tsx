@@ -1,13 +1,13 @@
-// Module ID: 10473
-// Function ID: 10474
+// Module ID: 14374
+// Function ID: 14375
 // Name: canChannelUseSoundboard
-// Dependencies: [4950, 5033, 5004, 1071, 504, 2]
+// Dependencies: [5035, 5118, 5089, 1071, 504, 2]
 // Exports: canSelectedVoiceChannelUseSoundboard, default, useCanChannelUseSoundboard
 
-// Module 10473 (canChannelUseSoundboard)
-import ChannelStore from "ChannelStore" /* 4950 */;
-import PermissionStore from "PermissionStore" /* 5033 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
+// Module 14374 (canChannelUseSoundboard)
+import ChannelStore from "ChannelStore" /* 5035 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -49,22 +49,21 @@ export function canSelectedVoiceChannelUseSoundboard() {
   }
   return flag;
 }
-export function useCanChannelUseSoundboard(arg0) {
-  let closure_0;
-  _require = arg0;
+export function useCanChannelUseSoundboard(stateFromStores2) {
+  _require = stateFromStores2;
   const items = [PermissionStore];
-  const items1 = [arg0];
+  const items1 = [stateFromStores2];
   const obj = require("get initialized");
   return obj.useStateFromStores(items, () => {
     let flag = false;
-    if (null != closure_0) {
+    if (null != stateFromStores2) {
       const CALLABLE = hasOwnProperty.CALLABLE;
       flag = true;
-      if (!CALLABLE.has(closure_0.type)) {
-        const canResult = PermissionStore.can(metroRequire.USE_SOUNDBOARD, closure_0);
-        const canResult1 = PermissionStore.can(metroRequire.SPEAK, closure_0);
-        flag = closure_0.isGuildVoiceOrThread() && canResult && canResult1;
-        closure_0.isGuildVoiceOrThread() && canResult && canResult1;
+      if (!CALLABLE.has(stateFromStores2.type)) {
+        const canResult = PermissionStore.can(metroRequire.USE_SOUNDBOARD, stateFromStores2);
+        const canResult1 = PermissionStore.can(metroRequire.SPEAK, stateFromStores2);
+        flag = stateFromStores2.isGuildVoiceOrThread() && canResult && canResult1;
+        stateFromStores2.isGuildVoiceOrThread() && canResult && canResult1;
       }
     }
     return flag;

@@ -1,21 +1,21 @@
-// Module ID: 13438
-// Function ID: 13439
+// Module ID: 13293
+// Function ID: 13294
 // Name: ApplicationCommandsCategories
-// Dependencies: [19, 17, 5013, 13435, 21, 5101, 575, 504, 13252, 5788, 6210, 1112, 5317, 5318, 7540, 2]
+// Dependencies: [19, 17, 5098, 13290, 21, 5186, 575, 504, 13109, 5904, 6809, 1113, 5619, 5620, 7570, 2]
 // Exports: default
 
-// Module 13438 (ApplicationCommandsCategories)
+// Module 13293 (ApplicationCommandsCategories)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import HapticUtils from "HapticUtils" /* 5317 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5318 */;
-import FastImageDefault from "FastImage" /* 5788 */;
-import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13252 */;
+import HapticUtils from "HapticUtils" /* 5619 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5620 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13109 */;
 import react_mod from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5013 */;
-import ApplicationCommandsCategoriesConstants from "ApplicationCommandsCategoriesConstants" /* 13435 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import ApplicationCommandsCategoriesConstants from "ApplicationCommandsCategoriesConstants" /* 13290 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let nativeEvent;
@@ -64,10 +64,10 @@ let closure_9 = react.memo(function CategoryItem(section) {
     return obj.getApplicationCommandsIconSource(section, stateFromStores);
   }, items1);
   null != memo && jsx(FastImageDefault, { style: tmp.categoryImage, source: memo });
-  const PressableOpacity = tmp2(6210).PressableOpacity;
-  const intl = tmp2(1112).intl;
+  const PressableOpacity = tmp2(6809).PressableOpacity;
+  const intl = tmp2(1113).intl;
   const formatToPlainString = intl.formatToPlainString;
-  const t = tmp2(1112).t;
+  const t = tmp2(1113).t;
   if (active) {
     const obj4 = { applicationName: section.name };
     formatToPlainStringResult = formatToPlainString(t.yl24Gd, obj4);

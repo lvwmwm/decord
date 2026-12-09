@@ -1,16 +1,16 @@
-// Module ID: 16379
-// Function ID: 16380
+// Module ID: 16730
+// Function ID: 16731
 // Name: IgnoredUserRow
-// Dependencies: [5, 19, 1388, 21, 7908, 6437, 1112, 6191, 6202, 1187, 16376, 5699, 504, 6192, 2]
+// Dependencies: [5, 19, 1389, 21, 7956, 7610, 1113, 5759, 6800, 1188, 16727, 5722, 504, 7797, 2]
 // Exports: default
 
-// Module 16379 (IgnoredUserRow)
+// Module 16730 (IgnoredUserRow)
 import Fragment from "Fragment" /* 21 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6191 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7908 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5759 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7956 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 let c0, c1;
@@ -19,11 +19,11 @@ function IgnoredUserRow(userRecord) {
   let intl2;
   userRecord = userRecord.userRecord;
   let analyticsLocations;
-  analyticsLocations = analyticsLocations(6437)().analyticsLocations;
-  const intl = userRecord(1112).intl;
+  analyticsLocations = analyticsLocations(7610)().analyticsLocations;
+  const intl = userRecord(1113).intl;
   const formatToPlainString = intl.formatToPlainString;
   let username = userRecord.globalName;
-  const e3qAIz = userRecord(1112).t.e3qAIz;
+  const e3qAIz = userRecord(1113).t.e3qAIz;
   if (username == null) {
     username = userRecord.username;
   }
@@ -32,14 +32,14 @@ function IgnoredUserRow(userRecord) {
     showUserProfileActionSheetDefault(obj);
   }
   const formatToPlainStringResult = formatToPlainString(e3qAIz, { name: username });
-  const TableRow = tmp2(6202).TableRow;
-  let obj2 = { source: userRecord.getAvatarSource(undefined), size: tmp2(1187).AvatarSizes.REFRESH_MEDIUM_32 };
-  const Avatar = tmp2(1187).Avatar;
+  const TableRow = tmp2(6800).TableRow;
+  let obj2 = { source: userRecord.getAvatarSource(undefined), size: tmp2(1188).AvatarSizes.REFRESH_MEDIUM_32 };
+  const Avatar = tmp2(1188).Avatar;
   const items = [{ name: "activate" }, { name: "unignore", label: formatToPlainStringResult }];
   ({
     size: "sm",
     variant: "secondary",
-    text: intl2.string(userRecord(1112).t["3GZE6a"]),
+    text: intl2.string(userRecord(1113).t["3GZE6a"]),
     accessibilityLabel: formatToPlainStringResult,
     onPress() {
       const id = userRecord.id;
@@ -47,8 +47,8 @@ function IgnoredUserRow(userRecord) {
       obj.unignoreUser(id, "ignored-users-list-mobile");
     }
   });
-  const Button = tmp2(5699).Button;
-  intl2 = tmp2(1112).intl;
+  const Button = tmp2(5722).Button;
+  intl2 = tmp2(1113).intl;
   return <TableRow accessible={false} icon={null} label={null} onPress={handleOpenProfile} trailing={null} />;
 }
 const jsx = Fragment.jsx;

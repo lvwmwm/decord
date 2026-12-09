@@ -1,26 +1,26 @@
-// Module ID: 20544
-// Function ID: 20545
+// Module ID: 20917
+// Function ID: 20918
 // Name: AppShare
-// Dependencies: [32, 19, 17, 6852, 15897, 502, 1071, 13454, 21, 504, 6897, 1380, 7937, 15903, 13456, 8308, 1257, 5662, 6105, 16066, 15372, 1627, 8750, 7453, 19339, 19412, 6110, 2]
+// Dependencies: [32, 19, 17, 6017, 16236, 502, 1071, 13313, 21, 504, 5856, 1381, 6541, 16242, 13316, 9684, 1630, 8939, 1258, 5717, 5616, 16406, 20918, 15250, 7352, 19709, 19782, 5634, 2]
 // Exports: default
 
-// Module 20544 (AppShare)
+// Module 20917 (AppShare)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import useMountEffectDefault from "useMountEffect" /* 5662 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6105 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6897 */;
-import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 8308 */;
-import Constants2 from "Constants" /* 13454 */;
-import ShareScreenDefault from "ShareScreen" /* 15372 */;
-import AccessibilityManagerDefault from "AccessibilityManager" /* 15903 */;
-import AppContainerDefault from "AppContainer" /* 16066 */;
-import AppToastContainerDefault from "AppToastContainer" /* 19412 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5616 */;
+import useMountEffectDefault from "useMountEffect" /* 5717 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5856 */;
+import react_nativeDefault from "react-native" /* 8939 */;
+import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9684 */;
+import Constants2 from "Constants" /* 13313 */;
+import AccessibilityManagerDefault from "AccessibilityManager" /* 16242 */;
+import AppContainerDefault from "AppContainer" /* 16406 */;
+import AppToastContainerDefault from "AppToastContainer" /* 19782 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6852 */;
-import ShareStore from "ShareStore" /* 15897 */;
+import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6017 */;
+import ShareStore from "ShareStore" /* 16236 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -38,12 +38,14 @@ const share = "share";
 const result = size.fileFinishedImporting("modules/share/native/AppShare.tsx");
 
 export default function AppShare(targetUserId) {
+  let attachments;
   let closure_2;
   let exitApp;
   let first;
   let items5;
-  let tmp20Result;
-  let tmp22;
+  let text;
+  let tmp24Result;
+  let tmp26;
   _require = targetUserId;
   targetUserId = targetUserId.targetUserId;
   first = undefined;
@@ -104,6 +106,29 @@ export default function AppShare(targetUserId) {
       }
     }
   }, items3);
+  ({ text, attachments } = targetUserId);
+  let tmp14 = null;
+  const obj3 = require("PlatformUtils");
+  if (obj3.isAndroid()) {
+    tmp14 = null;
+    if (first) {
+      let str = "signed-out";
+      if (stateFromStores) {
+        if (null == text) {
+          let tmp15 = "unreadable";
+          str = tmp15;
+        }
+        tmp15 = null;
+      }
+      tmp14 = str;
+    }
+  }
+  const tmp10Result = require("MetaQuestUtils");
+  if (tmp10Result.isMetaQuest()) {
+    exitApp = react_nativeDefault.close;
+  } else {
+    exitApp = BackHandler.exitApp;
+  }
   const items4 = [targetUserId.attachments.length, targetUserId.text];
   const effect3 = obj.useEffect(() => {
     let tmp3 = null != targetUserId.text;
@@ -131,24 +156,21 @@ export default function AppShare(targetUserId) {
     const obj2 = TTIAnalyticsUtils;
     obj2.trackAppUIViewed("share", { share_num_attachments: length, share_attachment_mimetypes: mapped });
   });
-  const obj3 = { appEntryKey: share, children: items5 };
-  const tmp17 = closure_10;
-  const tmp18 = AppContainerDefault;
-  if (first) {
-    const obj4 = { appEntryKey: share, sharedContent: targetUserId, onClose: exitApp };
-    const tmp15Result = ShareScreenDefault;
-    const tmp10Result = require("MetaQuestUtils");
-    if (tmp10Result.isMetaQuest()) {
-      exitApp = tmp15(8750).close;
-    } else {
-      exitApp = BackHandler.exitApp;
-    }
-    tmp20Result = tmp20(tmp15Result, obj4);
-    tmp22 = tmp20;
+  const obj4 = { appEntryKey: share, children: items5 };
+  const tmp21 = closure_10;
+  const tmp22 = AppContainerDefault;
+  if (null != tmp14) {
+    const obj5 = { reason: tmp14, onClose: exitApp };
+    tmp24Result = closure_9(tmp19(20918), obj5);
+    tmp26 = closure_9;
+  } else if (first) {
+    const obj6 = { appEntryKey: share, sharedContent: targetUserId, onClose: exitApp };
+    tmp24Result = tmp24(tmp19(15250), obj6);
+    tmp26 = tmp24;
   } else {
-    tmp20Result = tmp20(tmp10(7453).SceneLoadingIndicator, {});
-    tmp22 = tmp20;
+    tmp24Result = tmp24(tmp10(7352).SceneLoadingIndicator, {});
+    tmp26 = tmp24;
   }
-  items5 = [tmp20Result, tmp22(require("MainShared").ActionSheetContainer, { appEntryKey: share }), tmp22(AppToastContainerDefault, { appChrome: false }), tmp22(require("AlertModal").AlertModalContainer, {})];
-  return tmp17(tmp18, obj3);
+  items5 = [tmp24Result, tmp26(require("MainShared").ActionSheetContainer, { appEntryKey: share }), tmp26(AppToastContainerDefault, { appChrome: false }), tmp26(require("AlertModal").AlertModalContainer, {})];
+  return tmp21(tmp22, obj4);
 };

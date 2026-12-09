@@ -1,13 +1,13 @@
-// Module ID: 5836
-// Function ID: 5837
+// Module ID: 5821
+// Function ID: 5822
 // Name: GuildProfileUtils
-// Dependencies: [4954, 1071, 4964, 2]
+// Dependencies: [5039, 1071, 5049, 2]
 // Exports: getEstablishedDate, guildInviteCanEmbedProfile
 
-// Module 5836 (GuildProfileUtils)
+// Module 5821 (GuildProfileUtils)
 import Constants from "Constants" /* 1071 */;
-import ChannelRecord from "ChannelRecord" /* 4954 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 4964 */;
+import ChannelRecord from "ChannelRecord" /* 5039 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5049 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = ChannelRecord.createChannelRecordFromInvite;

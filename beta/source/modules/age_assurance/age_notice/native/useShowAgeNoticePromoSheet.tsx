@@ -1,13 +1,13 @@
-// Module ID: 16286
-// Function ID: 16287
+// Module ID: 16637
+// Function ID: 16638
 // Name: useShowAgeNoticePromoSheet
-// Dependencies: [19, 16285, 4934, 16287, 2]
+// Dependencies: [19, 16636, 5019, 16638, 2]
 // Exports: useIsAgeNoticeEligible, useShowAgeNoticePromoSheet
 
-// Module 16286 (useShowAgeNoticePromoSheet)
-import dismissible_content from "dismissible_content" /* 4934 */;
-import AgeNoticeVisibility from "AgeNoticeVisibility" /* 16285 */;
-import openAgeNoticePromoSheetDefault from "openAgeNoticePromoSheet" /* 16287 */;
+// Module 16637 (useShowAgeNoticePromoSheet)
+import dismissible_content from "dismissible_content" /* 5019 */;
+import AgeNoticeVisibility from "AgeNoticeVisibility" /* 16636 */;
+import openAgeNoticePromoSheetDefault from "openAgeNoticePromoSheet" /* 16638 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

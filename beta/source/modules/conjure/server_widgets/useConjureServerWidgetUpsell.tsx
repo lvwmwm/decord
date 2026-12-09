@@ -1,16 +1,17 @@
-// Module ID: 15058
-// Function ID: 15059
+// Module ID: 15765
+// Function ID: 15766
 // Name: useConjureServerWidgetUpsell
-// Dependencies: [32, 19, 4972, 15059, 510, 15060, 504, 7573, 11621, 14730, 2]
+// Dependencies: [32, 19, 5057, 15766, 510, 15767, 15773, 504, 7616, 5573, 11814, 14985, 2]
 // Exports: useConjureServerWidgetUpsellDetails, useConjureServerWidgetUpsellOffer
 
-// Module 15058 (useConjureServerWidgetUpsell)
+// Module 15765 (useConjureServerWidgetUpsell)
 import Storage3 from "Storage" /* 510 */;
-import useConjureServerWidgetOffersDefault from "useConjureServerWidgetOffers" /* 15060 */;
+import useConjureServerWidgetOffersDefault from "useConjureServerWidgetOffers" /* 15767 */;
+import useIsWidgetLimitReachedDefault from "useIsWidgetLimitReached" /* 15773 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15059 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15766 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -24,7 +25,8 @@ export function useConjureServerWidgetUpsellOffer(userId) {
   let guildId;
   let closure_0 = userId;
   const arr = useConjureServerWidgetOffersDefault();
-  let tmp = guildId(react.useState(() => {
+  let tmp = useIsWidgetLimitReachedDefault();
+  const tmp2 = guildId(react.useState(() => {
     const Storage = Storage3.Storage;
     const value = Storage.get(conjureServerWidgetUpsellDismissals);
     let items;
@@ -37,7 +39,7 @@ export function useConjureServerWidgetUpsellOffer(userId) {
     }
     return items;
   }), 2);
-  [importDefault, dependencyMap] = tmp;
+  [importDefault, dependencyMap] = tmp2;
   const found = arr.find((guildId) => !importDefault.includes(guildId.guildId));
   guildId = undefined;
   if (found != null) {
@@ -47,19 +49,22 @@ export function useConjureServerWidgetUpsellOffer(userId) {
     first = found.widgets[0];
   }
   let items = [userId, guildId];
-  let tmp6 = null;
-  if (null != guildId) {
-    tmp6 = null;
-    if (null != first) {
-      let obj = { guildId, widget: first, dismiss: tmp5 };
-      tmp6 = obj;
+  let tmp7 = null;
+  if (!tmp) {
+    tmp7 = null;
+    if (null != guildId) {
+      tmp7 = null;
+      if (null != first) {
+        let obj = { guildId, widget: first, dismiss: tmp6 };
+        tmp7 = obj;
+      }
     }
   }
-  return tmp6;
+  return tmp7;
 }
 export function useConjureServerWidgetUpsellDetails(userId, widget, guildId) {
   let closure_2;
-  let tmp8;
+  let tmp11;
   _require = guildId;
   const applicationId = widget.applicationId;
   let obj = require("get initialized");
@@ -78,22 +83,29 @@ export function useConjureServerWidgetUpsellDetails(userId, widget, guildId) {
     }
     return owner_user_id;
   }, items2);
-  const obj4 = require("conjureMessageAuthors");
-  const messageAuthorUser = obj4.useMessageAuthorUser(stateFromStores1);
-  const tmp5 = applicationId(14730)(userId, applicationId);
-  dependencyMap = tmp5;
-  [][0] = tmp5;
-  let tmp7 = null;
+  let tmp6;
+  const obj4 = require("ConjureGuildExperiment");
+  const obj5 = { guildId, location: "ConjureServerWidgetUpsell" };
+  const tmp = _require;
+  if (obj4.useIsConjureGuildEnabled(obj5)) {
+    tmp6 = stateFromStores1;
+  }
+  const tmpResult = tmp(11814);
+  const messageAuthorUser = tmpResult.useMessageAuthorUser(tmp6);
+  const tmp8 = applicationId(14985)(userId, applicationId);
+  dependencyMap = tmp8;
+  [][0] = tmp8;
+  let tmp10 = null;
   if (null != stateFromStores) {
-    tmp7 = null;
+    tmp10 = null;
     if (null != getOrFetchApplication) {
-      const obj5 = { guild: stateFromStores, application: getOrFetchApplication, creator: tmp8, rendererProps: tmp6 };
-      tmp8 = null;
-      if (null != stateFromStores1) {
-        tmp8 = messageAuthorUser;
+      const obj6 = { guild: stateFromStores, application: getOrFetchApplication, creator: tmp11, rendererProps: tmp9 };
+      tmp11 = null;
+      if (null != tmp6) {
+        tmp11 = messageAuthorUser;
       }
-      tmp7 = obj5;
+      tmp10 = obj6;
     }
   }
-  return tmp7;
+  return tmp10;
 }

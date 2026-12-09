@@ -1,10 +1,10 @@
-// Module ID: 9980
-// Function ID: 9981
+// Module ID: 9794
+// Function ID: 9795
 // Name: QuestHomeHeroSharedAdRefreshExperiment
-// Dependencies: [1452, 2]
+// Dependencies: [1454, 2]
 
-// Module 9980 (QuestHomeHeroSharedAdRefreshExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 9794 (QuestHomeHeroSharedAdRefreshExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-11-quest-home-hero-shared-ad-refresh", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: false }, 2: { enabled: true }, 3: { enabled: true }, 4: { enabled: true }, 5: { enabled: true }, 6: { enabled: true }, 7: { enabled: true }, 8: { enabled: true }, 9: { enabled: true } } };

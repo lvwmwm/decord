@@ -1,15 +1,15 @@
-// Module ID: 13571
-// Function ID: 13572
+// Module ID: 13428
+// Function ID: 13429
 // Name: powerupListing
-// Dependencies: [32, 19, 8355, 8356, 8359, 504, 2]
+// Dependencies: [32, 19, 8456, 8457, 8376, 504, 2]
 // Exports: useBuildGuildPowerupsSections
 
-// Module 13571 (powerupListing)
-import Powerups from "Powerups" /* 8359 */;
+// Module 13428 (powerupListing)
+import Powerups from "Powerups" /* 8376 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8355 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8356 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8456 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8457 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

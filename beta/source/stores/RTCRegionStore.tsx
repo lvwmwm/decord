@@ -1,9 +1,9 @@
-// Module ID: 6000
-// Function ID: 6001
+// Module ID: 5492
+// Function ID: 5493
 // Name: RTCRegionStore
 // Dependencies: [1088, 504, 12, 572, 2]
 
-// Module 6000 (RTCRegionStore)
+// Module 5492 (RTCRegionStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

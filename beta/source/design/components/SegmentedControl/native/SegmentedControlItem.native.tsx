@@ -1,19 +1,19 @@
-// Module ID: 8677
-// Function ID: 8678
+// Module ID: 9212
+// Function ID: 9213
 // Name: SegmentedControlItem
-// Dependencies: [19, 17, 21, 5101, 575, 8678, 1655, 5702, 1380, 1112, 5692, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 8846, 1658, 5719, 1381, 1113, 5708, 2]
 // Exports: SegmentedControlItem
 
-// Module 8677 (SegmentedControlItem)
+// Module 9212 (SegmentedControlItem)
 import nativeDefault from "native" /* 575 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import spring_spring from "spring/spring" /* 5702 */;
-import useStateFromSharedValue from "useStateFromSharedValue" /* 8678 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import spring_spring from "spring/spring" /* 5719 */;
+import useStateFromSharedValue from "useStateFromSharedValue" /* 8846 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -72,8 +72,8 @@ export function SegmentedControlItem(index) {
   let obj = useStateFromSharedValue;
   const derivedStateFromSharedValue = obj.useDerivedStateFromSharedValue(activeIndex, (arg0) => ({ selected: arg0 === index }));
   const items = [closure_10, tmp2, pressed, index, activeIndex, , ];
-  const useAnimatedStyle = _mod1655.useAnimatedStyle;
-  _mod1655;
+  const useAnimatedStyle = _mod1658.useAnimatedStyle;
+  _mod1658;
   items[5] = spring_spring.withSpring;
   items[6] = closure_7;
   let c0;
@@ -111,15 +111,15 @@ export function SegmentedControlItem(index) {
   const tmp16 = _false;
   const tmp3Result = PlatformUtils;
   if (tmp3Result.isAndroid()) {
-    const intl = tmp3(1112).intl;
+    const intl = tmp3(1113).intl;
     const obj3 = { position: index + 1, tabCount: itemCount };
-    formatToPlainStringResult = intl.formatToPlainString(tmp3(1112).t["4EsQA1"], obj3);
+    formatToPlainStringResult = intl.formatToPlainString(tmp3(1113).t["4EsQA1"], obj3);
   }
   obj4 = { style: tmp.label, children: items3 };
   items3 = [icon, ];
   const obj5 = { animated: true, variant: "body-sm/semibold", style: animatedStyle, lineClamp: 1, maxFontSizeMultiplier: num2, children: label };
   num2 = undefined;
-  const Text = tmp3(5692).Text;
+  const Text = tmp3(5708).Text;
   tmp18 = metroRequire;
   tmp19 = React3;
   if ("experimental_Large" === variant) {

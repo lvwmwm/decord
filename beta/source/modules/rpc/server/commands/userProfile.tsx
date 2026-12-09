@@ -1,30 +1,28 @@
-// Module ID: 15989
-// Function ID: 15990
+// Module ID: 16330
+// Function ID: 16331
 // Name: commands/userProfile
-// Dependencies: [5, 5855, 1071, 15955, 15932, 15990, 15991, 15939, 2]
+// Dependencies: [5, 5866, 1071, 16295, 16271, 16331, 16296, 16332, 16278, 2]
 
-// Module 15989 (commands/userProfile)
+// Module 16330 (commands/userProfile)
 import Constants from "Constants" /* 1071 */;
-import Constants2 from "Constants" /* 5855 */;
-import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 15932 */;
-import _asyncToGeneratorDefault from "_asyncToGenerator" /* 15955 */;
-import getFrameProfileContextDefault from "getFrameProfileContext" /* 15990 */;
-import userProfile from "userProfile" /* 15991 */;
+import Constants2 from "Constants" /* 5866 */;
+import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16271 */;
+import _asyncToGeneratorDefault from "_asyncToGenerator" /* 16295 */;
+import socketFrameVisibility from "socketFrameVisibility" /* 16296 */;
+import getFrameProfileContextDefault from "getFrameProfileContext" /* 16331 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 15939 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16278 */;
 import size from "module_2" /* 2 */;
 
-let c1, c3, c4, iframeId, userId;
+let c3, c4, userId;
 
 function openUserProfileForSocket() {
   return obj(...arguments);
 }
 let value = function _openUserProfileForSocket() {
   let obj = _asyncToGenerator(async function(arg0, value) {
-    let closure_129_1;
-    let closure_129_2;
     let closure_129_3;
-    let frame;
+    let closure_129_4;
     let closure_0 = arg0;
     let closure_1 = value;
     if (c4 === 2) {
@@ -53,54 +51,76 @@ let value = function _openUserProfileForSocket() {
             return obj3;
           } else {
             closure_0 = closure_1;
-            ({ iframeId: closure_129_1, frame } = validateEmbeddedAppFrameDefault(closure_0));
-            const tmp17 = validateEmbeddedAppFrameDefault(closure_0);
-            ({ guildId: closure_129_2, channelId: closure_129_3 } = getFrameProfileContextDefault(frame));
-            const tmp18 = getFrameProfileContextDefault(frame);
-            let tryAcquireResult = null;
-            const obj7 = userProfile;
-            const tmp13 = closure_0;
-            if (!obj7.isAnyUserProfileOpen()) {
-              tryAcquireResult = closure_2_4.tryAcquire(tmp13);
-            }
-            if (null == tryAcquireResult) {
-              value = { opened: false };
-            } else {
-              closure_2 = {};
-              const self = this;
-              const self2 = this;
-              const promise = new Promise((fn) => {
-                userId = fn;
-                iframeId = false;
-                const obj = userId(guildId[6]);
-                const obj2 = {
-                  userId,
-                  iframeId,
-                  guildId,
-                  channelId,
-                  onOpen() {
-                    const tmp = c1;
-                    if (!tmp) {
-                      tryAcquireResult({ startCooldown: false });
-                      fn(true);
+            const tmp18 = validateEmbeddedAppFrameDefault(closure_0);
+            const frame = tmp18.frame;
+            let iframeId = tmp18.iframeId;
+            ({ guildId: closure_129_3, channelId: closure_129_4 } = getFrameProfileContextDefault(frame));
+            const tmp19 = getFrameProfileContextDefault(frame);
+            const obj9 = socketFrameVisibility;
+            const tmp14 = closure_0;
+            const tmp17 = dependencyMap;
+            const tmp20 = require;
+            if (obj9.isEmbeddedAppFrameVisible(frame)) {
+              let tryAcquireResult = null;
+              const tmp20Result = tmp20(tmp17[7]);
+              if (!tmp20Result.isAnyUserProfileOpen()) {
+                tryAcquireResult = closure_2_4.tryAcquire(tmp14);
+              }
+              if (null == tryAcquireResult) {
+                value = { opened: false };
+              } else {
+                closure_2 = {};
+                const self = this;
+                const self2 = this;
+                const promise = new Promise((fn) => {
+                  userId = fn;
+                  let c1 = false;
+                  iframeId = false;
+                  let obj = userId(iframeId[7]);
+                  const obj2 = {
+                    userId,
+                    iframeId,
+                    guildId,
+                    channelId,
+                    canOpen() {
+                      const obj = closure_3_0(closure_3_2[6]);
+                      const tmp = !obj.isEmbeddedAppFrameVisible(frame);
+                      closure_2 = tmp;
+                      return !tmp;
+                    },
+                    onOpen() {
+                      const tmp = c1;
+                      if (!tmp) {
+                        tryAcquireResult({ startCooldown: false });
+                        fn(true);
+                      }
+                    },
+                    onClose() {
+                      c1 = true;
+                      let obj;
+                      const tmp = tryAcquireResult;
+                      if (closure_2) {
+                        obj = { startCooldown: false };
+                      }
+                      tmp(obj);
+                      fn(false);
                     }
-                  },
-                  onClose() {
-                    c1 = true;
-                    tryAcquireResult();
+                  };
+                  if (!obj.openUserProfile(obj2)) {
+                    let tmp = tryAcquireResult;
+                    tryAcquireResult({ startCooldown: false });
                     fn(false);
                   }
-                };
-                if (!obj.openUserProfile(obj2)) {
-                  let tmp = tryAcquireResult;
-                  tryAcquireResult({ startCooldown: false });
-                  fn(false);
-                }
-              });
-              c3 = 1;
-              c4 = 1;
-              const obj4 = { value: promise, done: false };
-              return obj4;
+                });
+                c3 = 1;
+                c4 = 1;
+                const obj4 = { value: promise, done: false };
+                return obj4;
+              }
+            } else {
+              c4 = 3;
+              const obj5 = { value: { opened: false }, done: true };
+              return obj5;
             }
           }
         } else if (arg0 === 1) {
@@ -108,18 +128,18 @@ let value = function _openUserProfileForSocket() {
           throw value;
         } else if (arg0 === 2) {
           c4 = 3;
-          const obj5 = { value, done: true };
-          return obj5;
+          const obj6 = { value, done: true };
+          return obj6;
         } else {
           value = closure_2;
           closure_2.opened = value;
         }
         c4 = 3;
-        const obj6 = { value, done: true };
-        return obj6;
-      } catch (tmp9) {
+        const obj7 = { value, done: true };
+        return obj7;
+      } catch (tmp10) {
         c4 = 3;
-        throw tmp9;
+        throw tmp10;
       }
     }
   });

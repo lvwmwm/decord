@@ -1,37 +1,37 @@
-// Module ID: 14912
-// Function ID: 14913
+// Module ID: 15624
+// Function ID: 15625
 // Name: UserProfileActionSheet
-// Dependencies: [32, 19, 17, 4950, 5013, 1388, 6434, 7615, 1071, 5330, 21, 5101, 5333, 1655, 1630, 504, 6220, 6437, 6438, 8782, 4926, 6439, 10102, 9549, 14913, 14914, 14915, 9564, 9555, 9536, 9544, 14916, 1496, 5655, 9563, 5310, 5665, 575, 14911, 14917, 6192, 5002, 6367, 1257, 5278, 5280, 14918, 5315, 1502, 6191, 5329, 1187, 11664, 1112, 5162, 14919, 1380, 14920, 8167, 14921, 14924, 15030, 9529, 5664, 15148, 1196, 2]
+// Dependencies: [32, 19, 17, 5035, 5098, 1389, 8640, 7661, 1071, 7597, 21, 5186, 6939, 1658, 1633, 504, 8733, 7610, 7637, 8650, 5011, 8828, 9891, 8811, 15625, 15626, 13893, 8777, 8782, 8762, 8807, 15627, 1499, 6886, 8776, 5996, 5699, 575, 15623, 15628, 7797, 5087, 8730, 1258, 5363, 5365, 15629, 5617, 1505, 5759, 7596, 1188, 11468, 1113, 5247, 15630, 15631, 8204, 15632, 15635, 15738, 8755, 7601, 15859, 1197, 2]
 
-// Module 14912 (UserProfileActionSheet)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import isChangelogUserDefault from "isChangelogUser" /* 5002 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 5330 */;
-import BottomSheetModal from "BottomSheetModal" /* 5333 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6191 */;
-import UserActionCreators from "UserActionCreators" /* 6192 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 6367 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
-import Constants2 from "Constants" /* 7615 */;
-import openUserSettings from "openUserSettings" /* 8167 */;
-import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 9555 */;
-import scaleProfileFrameDefault from "scaleProfileFrame" /* 9563 */;
-import ProfileFrameDefault from "ProfileFrame" /* 9564 */;
-import ApplicationPresenceUtils from "ApplicationPresenceUtils" /* 14917 */;
+// Module 15624 (UserProfileActionSheet)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import isChangelogUserDefault from "isChangelogUser" /* 5087 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5759 */;
+import BottomSheetModal from "BottomSheetModal" /* 6939 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7597 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
+import Constants2 from "Constants" /* 7661 */;
+import UserActionCreators from "UserActionCreators" /* 7797 */;
+import openUserSettings from "openUserSettings" /* 8204 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8730 */;
+import scaleProfileFrameDefault from "scaleProfileFrame" /* 8776 */;
+import ProfileFrameDefault from "ProfileFrame" /* 8777 */;
+import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 8782 */;
+import ApplicationPresenceUtils from "ApplicationPresenceUtils" /* 15628 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import GuildMemberStore from "GuildMemberStore" /* 5013 */;
-import UserStore from "UserStore" /* 1388 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6434 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import UserStore from "UserStore" /* 1389 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8640 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
-const _modDef1655 = _mod1655;
+const _modDef1658 = _mod1658;
 let constants, navigation, num, obj1, set;
 
 let closure_12;
@@ -52,7 +52,7 @@ function UseAnimatedPosition(animatedPosition) {
   const items = [closure_19, animatedPosition2];
   let c0;
   [tmp, tmp2] = items;
-  const obj2 = _mod1655;
+  const obj2 = _mod1658;
   class UserProfileActionSheetTsx1 {
     constructor() {
       return closure_0.get();
@@ -91,11 +91,11 @@ function ActionSheetAlignedView(arg0) {
   let tmp8;
   ({ animatedPosition, animatedIndex, safeAreaTop, children } = arg0);
   let items = [closure_22, animatedPosition, safeAreaTop, , , ];
-  const useAnimatedStyle = _mod1655.useAnimatedStyle;
-  _mod1655;
-  items[3] = _mod1655.interpolate;
+  const useAnimatedStyle = _mod1658.useAnimatedStyle;
+  _mod1658;
+  items[3] = _mod1658.interpolate;
   items[4] = animatedIndex;
-  items[5] = _mod1655.Extrapolation;
+  items[5] = _mod1658.Extrapolation;
   let c0;
   let c1;
   let c2;
@@ -120,7 +120,7 @@ function ActionSheetAlignedView(arg0) {
   const animatedStyle = useAnimatedStyle(UserProfileActionSheetTsx3);
   let obj = { style: items2, pointerEvents: "box-none", children };
   items2 = [hasOwnProperty.absoluteFill, animatedStyle];
-  return authStore3(_modDef1655.View, obj);
+  return authStore3(_modDef1658.View, obj);
 }
 ({ StyleSheet: hasOwnProperty, View: metroRequire } = react_native);
 const UserProfileThemeTypes = Constants2.UserProfileThemeTypes;
@@ -183,13 +183,11 @@ const memoResult = react.memo(function UserProfileActionSheet(userId) {
   let showGuildProfile;
   let skuId;
   let theme;
-  let tmp111Result5;
+  let tmp109Result5;
   let tmp24;
   let tmp25;
   let tmp56;
-  let tmp81;
-  let tmp83;
-  let tmp85;
+  let tmp82;
   userId = userId.userId;
   const channelId = userId.channelId;
   const localUser = userId.localUser;
@@ -266,8 +264,8 @@ const memoResult = react.memo(function UserProfileActionSheet(userId) {
     guild_id = stateFromStores1.guild_id;
   }
   const items3 = [sharedValue1];
-  const tmp3Result13 = tmp3(tmp4[15]);
-  stateFromStores2 = tmp3Result13.useStateFromStores(items3, () => {
+  const tmp3Result11 = tmp3(tmp4[15]);
+  stateFromStores2 = tmp3Result11.useStateFromStores(items3, () => {
     let member = null;
     if (null != guild_id) {
       member = GuildMemberStore.getMember(tmp, userId);
@@ -293,13 +291,13 @@ const memoResult = react.memo(function UserProfileActionSheet(userId) {
   const arraySpreadResult = HermesBuiltin.arraySpread(items4, prop, 0);
   items4[arraySpreadResult] = tmp7(tmp4[18]).USER_PROFILE_ACTION_SHEET;
   analyticsLocations = tmp7Result10(items4).analyticsLocations;
-  const tmp3Result14 = tmp3(tmp4[19]);
-  const bottomSheetRef1 = tmp3Result14.useBottomSheetRef();
+  const tmp3Result12 = tmp3(tmp4[19]);
+  const bottomSheetRef1 = tmp3Result12.useBottomSheetRef();
   const bottomSheetClose = bottomSheetRef1.bottomSheetClose;
   const bottomSheetRef = bottomSheetRef1.bottomSheetRef;
   const ref = onClose.useRef(null);
-  const tmp3Result15 = tmp3(tmp4[13]);
-  sharedValue2 = tmp3Result15.useSharedValue(0);
+  const tmp3Result13 = tmp3(tmp4[13]);
+  sharedValue2 = tmp3Result13.useSharedValue(0);
   const items5 = [sharedValue2];
   const memo = onClose.useMemo(() => (arg0, arg1, arg2) => {
     let callback;
@@ -350,7 +348,7 @@ const memoResult = react.memo(function UserProfileActionSheet(userId) {
   const items6 = [closure_25, sharedValue2];
   let c0;
   [tmp24, tmp25] = items6;
-  const tmp3Result16 = tmp3(tmp4[13]);
+  const tmp3Result14 = tmp3(tmp4[13]);
   class UserProfileActionSheetTsx5 {
     constructor() {
       let transform;
@@ -369,7 +367,7 @@ const memoResult = react.memo(function UserProfileActionSheet(userId) {
   UserProfileActionSheetTsx5.__closure = items7;
   UserProfileActionSheetTsx5.__workletHash = 4107598224583;
   UserProfileActionSheetTsx5.__initData = tmp24;
-  const animatedStyle = tmp3Result16.useAnimatedStyle(UserProfileActionSheetTsx5);
+  const animatedStyle = tmp3Result14.useAnimatedStyle(UserProfileActionSheetTsx5);
   const tmp27 = navigationReplace(onClose.useState(false), 2);
   first = tmp27[0];
   closure_18 = tmp27[1];
@@ -382,8 +380,8 @@ const memoResult = react.memo(function UserProfileActionSheet(userId) {
   const ProfileVisibility = tmp3(tmp4[20]).ProfileVisibility;
   const setting = ProfileVisibility.useSetting();
   const items8 = [stateFromStores];
-  const tmp3Result17 = tmp3(tmp4[15]);
-  const stateFromStoresObject = tmp3Result17.useStateFromStoresObject(items8, () => stateFromStores.getPendingChanges());
+  const tmp3Result15 = tmp3(tmp4[15]);
+  const stateFromStoresObject = tmp3Result15.useStateFromStoresObject(items8, () => stateFromStores.getPendingChanges());
   avatarDecoration = undefined;
   ({ pendingThemeColors, pendingAvatarDecoration, pendingProfileEffect, pendingProfileFrame } = stateFromStoresObject);
   if (collectibleProfileOverrides != null) {
@@ -406,8 +404,8 @@ const memoResult = react.memo(function UserProfileActionSheet(userId) {
   if (profileFrame1 == null) {
     profileFrame1 = pendingProfileFrame;
   }
-  const tmp3Result18 = tmp3(tmp4[21]);
-  createUserProfileAnalyticsContext = tmp3Result18.useCreateUserProfileAnalyticsContext({ layout: "ACTION_SHEET", sourceSessionId: sessionId, userId, guildId: guild_id, channelId, messageId, roleId, showGuildProfile });
+  const tmp3Result16 = tmp3(tmp4[21]);
+  createUserProfileAnalyticsContext = tmp3Result16.useCreateUserProfileAnalyticsContext({ layout: "ACTION_SHEET", sourceSessionId: sessionId, userId, guildId: guild_id, channelId, messageId, roleId, showGuildProfile });
   if (isPreviewingChanges) {
     let skuId2;
     if (undefined !== profileFrame1) {
@@ -417,8 +415,8 @@ const memoResult = react.memo(function UserProfileActionSheet(userId) {
       }
       skuId = skuId1;
     }
-    const tmp3Result19 = tmp3(tmp4[22]);
-    const isScreenLandscape = tmp3Result19.useIsScreenLandscape();
+    const tmp3Result17 = tmp3(tmp4[22]);
+    const isScreenLandscape = tmp3Result17.useIsScreenLandscape();
     let tmp41;
     const tmp7Result11 = tmp7(tmp4[23]);
     if (!isScreenLandscape) {
@@ -433,8 +431,8 @@ const memoResult = react.memo(function UserProfileActionSheet(userId) {
     }
     const obj5 = { skuId: tmp44, openedAt, context: createUserProfileAnalyticsContext, analyticsLocations };
     tmp7Result12(obj5);
-    const tmp3Result20 = tmp3(tmp4[25]);
-    const isShopThisLookMobileEnabled = tmp3Result20.useIsShopThisLookMobileEnabled("UserProfileActionSheet");
+    const tmp3Result18 = tmp3(tmp4[25]);
+    const isShopThisLookMobileEnabled = tmp3Result18.useIsShopThisLookMobileEnabled("UserProfileActionSheet");
     let tmp48;
     const tmp7Result13 = tmp7(tmp4[26]);
     if (showGuildProfile) {
@@ -455,7 +453,7 @@ const memoResult = react.memo(function UserProfileActionSheet(userId) {
       return tmp2;
     }, items9);
     if (isPreviewingChanges) {
-      let tmp111Result9;
+      let tmp109Result9;
       if (undefined !== profileEffect1) {
         let skuId3;
         if (profileEffect1 != null) {
@@ -477,7 +475,7 @@ const memoResult = react.memo(function UserProfileActionSheet(userId) {
       width = size.width;
       const diff = size.height - tmp3(tmp4[33]).NAV_BAR_HEIGHT_MULTILINE - top;
       const items10 = [isPreviewingChanges, tmp7Result2Result, width];
-      let tmp112Result = null != tmp7Result2Result;
+      let tmp110Result = null != tmp7Result2Result;
       const memo2 = obj8.useMemo(() => {
         const tmp = isPreviewingChanges;
         if (tmp) {
@@ -489,12 +487,12 @@ const memoResult = react.memo(function UserProfileActionSheet(userId) {
         }
         return 0;
       }, items10);
-      if (!tmp112Result) {
-        tmp112Result = isPreviewingChanges;
+      if (!tmp110Result) {
+        tmp110Result = isPreviewingChanges;
       }
       const tmp63 = tmp7(tmp4[35])();
-      const tmp3Result21 = tmp3(tmp4[36]);
-      const token = tmp3Result21.useToken(tmp7(tmp4[37]).colors.INTERACTIVE_TEXT_HOVER, theme);
+      const tmp3Result19 = tmp3(tmp4[36]);
+      const token = tmp3Result19.useToken(tmp7(tmp4[37]).colors.INTERACTIVE_TEXT_HOVER, theme);
       const obj7 = { userId, user: obj4, channelId, guildId: guild_id, displayProfile: tmp7ResultResult, guildMember: stateFromStores2 };
       const tmp65 = tmp7(tmp4[38])(obj7);
       closure_27 = tmp65;
@@ -574,7 +572,7 @@ const memoResult = react.memo(function UserProfileActionSheet(userId) {
         if (atResult === AnalyticsLocationDefault.COLLECTIBLES_SHOP_PROFILE_PREVIEW) {
           const obj = { type: "Collectibles Shop Details Modal Expanded", location_stack: tmp, sku_id: skuId };
           skuId = undefined;
-          const track = tmp3(1257).track;
+          const track = tmp3(1258).track;
           const OPEN_MODAL = guild_id.OPEN_MODAL;
           AnalyticsUtilsDefault;
           if (avatarDecoration != null) {
@@ -639,8 +637,8 @@ const memoResult = react.memo(function UserProfileActionSheet(userId) {
           }
         }
       }, []);
-      const tmp3Result22 = tmp3(tmp4[48]);
-      navigation = tmp3Result22.useNavigation();
+      const tmp3Result20 = tmp3(tmp4[48]);
+      navigation = tmp3Result20.useNavigation();
       if (null == obj4) {
         const obj9 = { value: analyticsLocations, children: sharedValue2(UserProfileAnalyticsProvider, obj10) };
         const AnalyticsLocationProvider = tmp3(tmp4[17]).AnalyticsLocationProvider;
@@ -663,7 +661,7 @@ const memoResult = react.memo(function UserProfileActionSheet(userId) {
         obj12 = { style: { marginTop: 42 }, Illustration: tmp3(tmp4[52]).NoResults, body: intl2.string(tmp3(tmp4[53]).t.eAn6z2) };
         EmptyState = tmp3(tmp4[51]).EmptyState;
         intl2 = tmp3(tmp4[53]).intl;
-        tmp111Result9 = tmp107(AnalyticsLocationProvider, obj9);
+        tmp109Result9 = tmp105(AnalyticsLocationProvider, obj9);
       } else {
         const obj13 = { theme, primaryColor, secondaryColor, children: sharedValue2(AnalyticsLocationProvider2, obj14) };
         const ThemeContextProvider2 = tmp3(tmp4[54]).ThemeContextProvider;
@@ -683,32 +681,26 @@ const memoResult = react.memo(function UserProfileActionSheet(userId) {
         if (tmp7ResultResult != null) {
           isLoaded1 = tmp7ResultResult.isLoaded;
         }
-        let tmp111Result = tmp112Result;
+        let tmp109Result = tmp110Result;
         const obj16 = { ref: bottomSheetRef, handleDisabled: true, scrollable: true, startExpanded: true, maxHeight: diff - memo2, contentStyles: tmp2.noPadding, backdropChildren: memo1, animatedIndex: sharedValue1, children: items17 };
         const BottomSheet = tmp3(tmp4[50]).BottomSheet;
-        if (tmp112Result) {
+        if (tmp110Result) {
           const obj17 = { animatedPosition: sharedValue };
-          tmp111Result = tmp111(avatarDecoration, obj17);
+          tmp109Result = tmp109(avatarDecoration, obj17);
         }
-        items17 = [tmp111Result, , , ];
+        items17 = [tmp109Result, , , ];
         const obj18 = { gradientHeight: diff, bannerHeight: tmp59 };
         items17[1] = sharedValue2(tmp7(tmp4[55]), obj18);
         let str2;
-        const obj19 = { scrollsToTop: false, style: tmp2.container, contentContainerStyle: obj20, scrollEventsHandlersHook: tmp81, ref, children: sharedValue2(prop, obj30) };
+        const obj19 = { scrollsToTop: false, style: tmp2.container, contentContainerStyle: obj20, scrollEventsHandlersHook: memo, ref, children: sharedValue2(prop, obj30) };
         const BottomSheetScrollView = tmp3(tmp4[12]).BottomSheetScrollView;
         if (isPreviewingChanges) {
           str2 = "none";
         }
-        tmp81 = undefined;
-        obj20 = { pointerEvents: str2 };
-        const tmp3Result23 = tmp3(tmp4[56]);
-        if (tmp3Result23.isIOS()) {
-          tmp81 = memo;
-        }
         const obj23 = {
           user: obj4,
           channel: stateFromStores1,
-          guildId: tmp83,
+          guildId: tmp82,
           displayProfile: tmp7ResultResult,
           disableCalls,
           disableMessage,
@@ -736,98 +728,94 @@ const memoResult = react.memo(function UserProfileActionSheet(userId) {
                   tmp(obj);
                 },
           initialSection,
-          scrollPosition: tmp85
+          scrollPosition: sharedValue2
         };
-        tmp83 = undefined;
+        tmp82 = undefined;
+        obj20 = { pointerEvents: str2 };
         const obj21 = { style: tmp2.profileContainer, onLayout: callback, children: items18 };
-        const obj22 = { value: ref, children: tmp111Result5 };
-        const Provider = tmp7(tmp4[57]).Provider;
+        const obj22 = { value: ref, children: tmp109Result5 };
+        const Provider = tmp7(tmp4[56]).Provider;
         if (showGuildProfile) {
-          tmp83 = guild_id;
+          tmp82 = guild_id;
         }
         avatarDecoration1 = undefined;
         if (collectibleProfileOverrides != null) {
           avatarDecoration1 = collectibleProfileOverrides.avatarDecoration;
         }
-        tmp85 = undefined;
-        const tmp3Result24 = tmp3(tmp4[56]);
-        if (tmp3Result24.isIOS()) {
-          tmp85 = sharedValue2;
-        }
         if (obj4.isNonUserBot()) {
           const obj24 = {};
-          const tmp7Result15 = tmp7(tmp4[59]);
+          const tmp7Result15 = tmp7(tmp4[58]);
           let merged = Object.assign(obj23);
-          tmp111Result5 = tmp111(tmp7Result15, obj24);
+          tmp109Result5 = tmp109(tmp7Result15, obj24);
         } else if (obj4.bot) {
           const obj25 = {};
-          const tmp7Result16 = tmp7(tmp4[60]);
+          const tmp7Result16 = tmp7(tmp4[59]);
           const merged1 = Object.assign(obj23);
-          tmp111Result5 = tmp111(tmp7Result16, obj25);
+          tmp109Result5 = tmp109(tmp7Result16, obj25);
         } else {
           const obj26 = {};
-          const tmp7Result17 = tmp7(tmp4[61]);
+          const tmp7Result17 = tmp7(tmp4[60]);
           const merged2 = Object.assign(obj23);
-          tmp111Result5 = tmp111(tmp7Result17, obj26);
+          tmp109Result5 = tmp109(tmp7Result17, obj26);
         }
         items18 = [sharedValue2(Provider, obj22), ];
-        let tmp111Result6 = null != tmp52Result;
-        if (tmp111Result6) {
-          const obj27 = { style: items19, pointerEvents: "none", children: sharedValue2(tmp7(tmp4[62]), obj29) };
+        let tmp109Result6 = null != tmp52Result;
+        if (tmp109Result6) {
+          const obj27 = { style: items19, pointerEvents: "none", children: sharedValue2(tmp7(tmp4[61]), obj29) };
           items19 = [tmp2.profileEffect, , ];
           const obj28 = { height: diff };
           items19[1] = obj28;
           items19[2] = animatedStyle;
           const View = tmp7(tmp4[13]).View;
           obj29 = { skuId: tmp52Result.skuId, bannerAdjustment: 0 };
-          tmp111Result6 = tmp111(View, obj27);
+          tmp109Result6 = tmp109(View, obj27);
         }
-        items18[1] = tmp111Result6;
+        items18[1] = tmp109Result6;
         obj30 = { children: first(prop, obj21) };
         items17[2] = sharedValue2(BottomSheetScrollView, obj19);
-        let tmp111Result7 = !tmp112Result;
-        if (tmp111Result7) {
+        let tmp109Result7 = !tmp110Result;
+        if (tmp109Result7) {
           const obj31 = { variant: "floating", tabStyle: obj32, onPress: bottomSheetClose };
           obj32 = { backgroundColor: token };
-          tmp111Result7 = tmp111(tmp3(tmp4[63]).ActionSheetHeaderBar, obj31);
+          tmp109Result7 = tmp109(tmp3(tmp4[62]).ActionSheetHeaderBar, obj31);
         }
-        items17[3] = tmp111Result7;
+        items17[3] = tmp109Result7;
         items20 = [first(BottomSheet, obj16), , ];
-        if (tmp112Result) {
-          let tmp111Result8 = null != tmp7Result2Result;
+        if (tmp110Result) {
+          let tmp109Result8 = null != tmp7Result2Result;
           const obj33 = { animatedPosition: sharedValue, safeAreaTop: top, animatedIndex: sharedValue1, children: items21 };
-          const tmp101 = profileFrame1;
-          if (tmp111Result8) {
+          const tmp99 = profileFrame1;
+          if (tmp109Result8) {
             const obj34 = { frame: tmp7Result2Result, profileThemeType: obj4.ACTION_SHEET, frameOrder: tmp3(tmp4[28]).ProfileFrameLayerOrder.FRONT, containerWidth: first1 };
             const tmp7Result18 = tmp7(tmp4[27]);
-            tmp111Result8 = tmp111(tmp7Result18, obj34);
+            tmp109Result8 = tmp109(tmp7Result18, obj34);
           }
-          items21 = [tmp111Result8, ];
+          items21 = [tmp109Result8, ];
           const obj35 = { variant: "floating", tabStyle: obj36, onPress: bottomSheetClose };
           obj36 = { backgroundColor: token };
-          items21[1] = sharedValue2(tmp3(tmp4[63]).ActionSheetHeaderBar, obj35);
-          tmp112Result = tmp112(tmp101, obj33);
+          items21[1] = sharedValue2(tmp3(tmp4[62]).ActionSheetHeaderBar, obj35);
+          tmp110Result = tmp110(tmp99, obj33);
         }
-        items20[1] = tmp112Result;
+        items20[1] = tmp110Result;
         if (isPreviewingChanges) {
           let mNZcD8;
           const obj37 = { theme: tmp63, primaryColor: null, secondaryColor: null, children: sharedValue2(ActionSheetBackdropToast, obj38) };
           const ThemeContextProvider = tmp3(tmp4[54]).ThemeContextProvider;
-          ActionSheetBackdropToast = tmp3(tmp4[64]).ActionSheetBackdropToast;
+          ActionSheetBackdropToast = tmp3(tmp4[63]).ActionSheetBackdropToast;
           const intl = tmp3(tmp4[53]).intl;
           const string = intl.string;
-          if (setting === tmp3(tmp4[65]).ProfileVisibility.FRIENDS_ONLY) {
+          if (setting === tmp3(tmp4[64]).ProfileVisibility.FRIENDS_ONLY) {
             mNZcD8 = tmp3(tmp4[53]).t.mNZcD8;
           } else {
             mNZcD8 = tmp3(tmp4[53]).t["wSnI/0"];
           }
           obj38 = { text: string(mNZcD8), isExpanded: true };
-          isPreviewingChanges = tmp111(ThemeContextProvider, obj37);
+          isPreviewingChanges = tmp109(ThemeContextProvider, obj37);
         }
         items20[2] = isPreviewingChanges;
-        tmp111Result9 = tmp111(ThemeContextProvider2, obj13);
+        tmp109Result9 = tmp109(ThemeContextProvider2, obj13);
       }
-      return tmp111Result9;
+      return tmp109Result9;
     }
     if (tmp7ResultResult != null) {
       const profileEffect = tmp7ResultResult.profileEffect;

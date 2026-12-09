@@ -1,14 +1,14 @@
-// Module ID: 6173
-// Function ID: 6174
+// Module ID: 5707
+// Function ID: 5708
 // Name: Stack/Stack
-// Dependencies: [19, 17, 21, 5101, 2]
+// Dependencies: [19, 17, 21, 5186, 2]
 // Exports: Stack
 
-// Module 6173 (Stack/Stack)
+// Module 5707 (Stack/Stack)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;

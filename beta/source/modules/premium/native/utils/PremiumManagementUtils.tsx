@@ -1,17 +1,17 @@
-// Module ID: 9420
-// Function ID: 9421
+// Module ID: 10280
+// Function ID: 10281
 // Name: PremiumManagementUtils
-// Dependencies: [1071, 1082, 21, 3, 6105, 1112, 1380, 1627, 9319, 9421, 2]
+// Dependencies: [1071, 1082, 21, 3, 5616, 1113, 1381, 1630, 10281, 10283, 2]
 // Exports: getExternalManagementMessage, getPremiumManagementMethod
 
-// Module 9420 (PremiumManagementUtils)
+// Module 10280 (PremiumManagementUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
-import intl5 from "intl" /* 1112 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6105 */;
-import BillingStandaloneNativeUtils from "BillingStandaloneNativeUtils" /* 9319 */;
+import intl5 from "intl" /* 1113 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5616 */;
+import BillingStandaloneNativeUtils from "BillingStandaloneNativeUtils" /* 10281 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -101,7 +101,7 @@ export function getExternalManagementMessage(subscription, arg1) {
       if (tmp2 === obj.IN_EXTERNAL_MOBILE_PAYMENT_GATEWAY) {
         if (null != subscription) {
           if (null != subscription.paymentGateway) {
-            const intl4 = tmp13(1112).intl;
+            const intl4 = tmp13(1113).intl;
             obj = { mobilePlatform: str2, externalPaymentGateway: closure_4[subscription.paymentGateway] };
             return intl4.formatToPlainString(require("intl").t.cFZnqX, obj);
           }
@@ -136,10 +136,10 @@ export function getExternalManagementMessage(subscription, arg1) {
                 text: string(tmp8 ? t.tqSSSA : t["olSp/D"]),
                 variant: "body-sm/semibold"
               };
-              const LinkButton = tmp13(9421).LinkButton;
-              const intl3 = tmp13(1112).intl;
+              const LinkButton = tmp13(10283).LinkButton;
+              const intl3 = tmp13(1113).intl;
               string = intl3.string;
-              t = tmp13(1112).t;
+              t = tmp13(1113).t;
               formatResult = jsx(LinkButton, obj2);
             } else {
               function manageExternalNitroSubscription() {
@@ -151,14 +151,14 @@ export function getExternalManagementMessage(subscription, arg1) {
                   return obj.goToStandaloneNitroManagementFromMobileApp("premium_external_management", obj2, tmp4, tmp5);
                 }
               }
-              const intl2 = tmp13(1112).intl;
+              const intl2 = tmp13(1113).intl;
               const obj3 = { manageExternalNitroSubscription };
-              formatResult = intl2.format(tmp13(1112).t.IERwUb, obj3);
+              formatResult = intl2.format(tmp13(1113).t.IERwUb, obj3);
             }
             return formatResult;
           }
         }
-        const intl = tmp13(1112).intl;
+        const intl = tmp13(1113).intl;
         const obj4 = { mobilePlatform: str2 };
         return intl.formatToPlainString(require("intl").t.CnoyAN, obj4);
       } else {

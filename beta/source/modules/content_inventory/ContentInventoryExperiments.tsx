@@ -1,14 +1,14 @@
-// Module ID: 15251
-// Function ID: 15252
+// Module ID: 15537
+// Function ID: 15538
 // Name: ContentInventoryExperiments
-// Dependencies: [5719, 1452, 6102, 8984, 2]
+// Dependencies: [5607, 1454, 5604, 8928, 2]
 // Exports: isEligibleForContentInventoryV1, isEligibleForImpressionCapping
 
-// Module 15251 (ContentInventoryExperiments)
-import ExperimentConstants from "ExperimentConstants" /* 5719 */;
-import ICYMIExperiment from "ICYMIExperiment" /* 8984 */;
-import ApexExperiment from "ApexExperiment" /* 1452 */;
-import createExperiment from "module_6102" /* 6102 */;
+// Module 15537 (ContentInventoryExperiments)
+import ExperimentConstants from "ExperimentConstants" /* 5607 */;
+import ICYMIExperiment from "ICYMIExperiment" /* 8928 */;
+import ApexExperiment from "ApexExperiment" /* 1454 */;
+import createExperiment from "module_5604" /* 5604 */;
 import size from "module_2" /* 2 */;
 
 let items;
@@ -27,7 +27,7 @@ export function isEligibleForContentInventoryV1(ContentInventoryManager) {
   let enabled = apexExperiment.getConfig(obj).enabled;
   const obj2 = ICYMIExperiment;
   if (!enabled) {
-    enabled = obj2.getICYMIEnabled(ContentInventoryManager);
+    enabled = obj2.isLegacyICYMIAccessEnabled();
   }
   return enabled;
 }

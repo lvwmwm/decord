@@ -1,18 +1,18 @@
-// Module ID: 5865
-// Function ID: 5866
+// Module ID: 5940
+// Function ID: 5941
 // Name: BillingSharedActionCreators
-// Dependencies: [5, 2178, 1071, 1286, 5852, 572, 1112, 4914, 1257, 5850, 5866, 5867, 2]
+// Dependencies: [5, 2182, 1071, 1287, 5863, 572, 1113, 4998, 1258, 5861, 5941, 5942, 2]
 // Exports: createPaymentSource, failBillingConfirmation, popupBridgeState, validatePaymentSourceBillingAddress
 
-// Module 5865 (BillingSharedActionCreators)
+// Module 5940 (BillingSharedActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import intl2 from "intl" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import BillingUtils from "BillingUtils" /* 4914 */;
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5850 */;
+import intl2 from "intl" /* 1113 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import BillingUtils from "BillingUtils" /* 4998 */;
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5861 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import PaymentSourceRecord from "PaymentSourceRecord" /* 2178 */;
+import PaymentSourceRecord from "PaymentSourceRecord" /* 2182 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -335,12 +335,12 @@ export function failBillingConfirmation(payment_confirmation, error, arg2) {
     }
     const self5 = this;
     const self6 = this;
-    billingError = new tmp5(5850).BillingError(combined);
+    billingError = new tmp5(5861).BillingError(combined);
   } else {
     billingError = error;
     if (!(error instanceof V6OrEarlierAPIError.BillingError)) {
       let tmp8 = error;
-      const BillingError = tmp5(5850).BillingError;
+      const BillingError = tmp5(5861).BillingError;
       if (typeof error === "string") {
         tmp8 = defaultErrorMessage;
       }
@@ -352,7 +352,7 @@ export function failBillingConfirmation(payment_confirmation, error, arg2) {
   const obj4 = DispatcherDefault;
   obj4.dispatch({ type: "BILLING_PAYMENT_SOURCE_CREATE_FAIL", error: billingError });
   const obj6 = { site: payment_confirmation, selectedElementType: tmp4, tags, extra };
-  const ClientBillingError = tmp5(5866).ClientBillingError;
+  const ClientBillingError = tmp5(5941).ClientBillingError;
   if (tmp3) {
     const obj9 = { failure_message: billingError.message };
     reportResult = ClientBillingError.report(obj6, error, obj9);

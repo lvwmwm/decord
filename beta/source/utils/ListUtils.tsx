@@ -1,11 +1,11 @@
-// Module ID: 12448
-// Function ID: 12449
+// Module ID: 13547
+// Function ID: 13548
 // Name: ListUtils
-// Dependencies: [1112, 2]
+// Dependencies: [1113, 2]
 // Exports: getListSummaryLabel
 
-// Module 12448 (ListUtils)
-import intl5 from "intl" /* 1112 */;
+// Module 13547 (ListUtils)
+import intl5 from "intl" /* 1113 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("utils/ListUtils.tsx");

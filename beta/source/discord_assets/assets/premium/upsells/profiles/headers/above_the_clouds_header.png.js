@@ -1,8 +1,8 @@
-// Module ID: 16198
-// Function ID: 16199
+// Module ID: 16495
+// Function ID: 16496
 // Dependencies: [2]
 
-// Module 16198
+// Module 16495
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/upsells/profiles/headers/above_the_clouds_header.png.js");

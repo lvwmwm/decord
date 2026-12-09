@@ -1,12 +1,12 @@
-// Module ID: 6040
-// Function ID: 6041
+// Module ID: 5534
+// Function ID: 5535
 // Name: SystemResources
-// Dependencies: [5, 6032, 1374, 6041, 2]
+// Dependencies: [5, 5526, 1375, 5535, 2]
 
-// Module 6040 (SystemResources)
-import ProcessUtilsDefault from "ProcessUtils" /* 1374 */;
-import Histogram from "Histogram" /* 6032 */;
-import DeviceState from "DeviceState" /* 6041 */;
+// Module 5534 (SystemResources)
+import ProcessUtilsDefault from "ProcessUtils" /* 1375 */;
+import Histogram from "Histogram" /* 5526 */;
+import DeviceState from "DeviceState" /* 5535 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

@@ -1,8 +1,8 @@
-// Module ID: 16777
-// Function ID: 16778
+// Module ID: 17136
+// Function ID: 17137
 // Dependencies: [2]
 
-// Module 16777
+// Module 17136
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/WumpusCouchSpotIllustration-2x.png.js");

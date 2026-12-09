@@ -1,9 +1,9 @@
-// Module ID: 6056
-// Function ID: 6057
+// Module ID: 5550
+// Function ID: 5551
 // Name: SpatialAudioConstants
 // Dependencies: [2]
 
-// Module 6056 (SpatialAudioConstants)
+// Module 5550 (SpatialAudioConstants)
 import size from "module_2" /* 2 */;
 
 let obj2;

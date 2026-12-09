@@ -1,8 +1,8 @@
-// Module ID: 20312
-// Function ID: 20313
+// Module ID: 20686
+// Function ID: 20687
 // Dependencies: [2]
 
-// Module 20312
+// Module 20686
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/AvatarMoatmonsturrExample-3x.png.js");

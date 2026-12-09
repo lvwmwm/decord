@@ -1,13 +1,13 @@
-// Module ID: 5254
-// Function ID: 5255
+// Module ID: 5339
+// Function ID: 5340
 // Name: OmnibuttonCoachmarkRive
-// Dependencies: [109, 19, 21, 5170, 5255, 5223, 2]
+// Dependencies: [109, 19, 21, 5255, 5340, 5308, 2]
 // Exports: OmnibuttonCoachmarkRive
 
-// Module 5254 (OmnibuttonCoachmarkRive)
+// Module 5339 (OmnibuttonCoachmarkRive)
 import Fragment from "Fragment" /* 21 */;
-import BaseRive2 from "BaseRive" /* 5170 */;
-import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5223 */;
+import BaseRive2 from "BaseRive" /* 5255 */;
+import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5308 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

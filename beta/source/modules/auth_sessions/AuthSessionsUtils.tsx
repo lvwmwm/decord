@@ -1,15 +1,15 @@
-// Module ID: 16353
-// Function ID: 16354
+// Module ID: 16704
+// Function ID: 16705
 // Name: AuthSessionsUtils
-// Dependencies: [19, 502, 16354, 504, 1112, 2170, 2]
+// Dependencies: [19, 502, 16705, 504, 1113, 2174, 2]
 // Exports: formatDate, useAuthSessions
 
-// Module 16353 (AuthSessionsUtils)
-import intl2 from "intl" /* 1112 */;
-import _modDef2170 from "module_2170" /* 2170 */;
+// Module 16704 (AuthSessionsUtils)
+import intl2 from "intl" /* 1113 */;
+import _modDef2174 from "module_2174" /* 2174 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import AuthSessionsStore from "AuthSessionsStore" /* 16354 */;
+import AuthSessionsStore from "AuthSessionsStore" /* 16705 */;
 import size from "module_2" /* 2 */;
 
 let approx_last_used_time;
@@ -50,7 +50,7 @@ export function formatDate(arg0) {
     const intl = intl2.intl;
     stringResult = intl.string(intl2.t.TXCmfL);
   } else {
-    const obj = _modDef2170(arg0);
+    const obj = _modDef2174(arg0);
     stringResult = obj.fromNow();
   }
   return stringResult;

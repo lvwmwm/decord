@@ -1,25 +1,25 @@
-// Module ID: 9791
-// Function ID: 9792
+// Module ID: 11040
+// Function ID: 11041
 // Name: EmojiPickerListRow
-// Dependencies: [19, 17, 1192, 9599, 1228, 21, 5101, 575, 1380, 671, 7219, 9792, 6210, 5788, 5108, 7547, 7548, 1187, 9793, 2]
+// Dependencies: [19, 17, 1193, 11022, 1229, 21, 5186, 575, 1381, 671, 6763, 11041, 6809, 5904, 5193, 7577, 7578, 1188, 11042, 2]
 
-// Module 9791 (EmojiPickerListRow)
+// Module 11040 (EmojiPickerListRow)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1228 */;
-import shared from "shared" /* 5108 */;
-import FastImageDefault from "FastImage" /* 5788 */;
-import Pressables from "Pressables" /* 6210 */;
-import LockIcon from "LockIcon" /* 7219 */;
-import getEmojiItemUrlDefault from "getEmojiItemUrl" /* 9792 */;
-import EmojiPickerListRowViewDefault from "EmojiPickerListRowView" /* 9793 */;
+import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1229 */;
+import shared from "shared" /* 5193 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import LockIcon from "LockIcon" /* 6763 */;
+import Pressables from "Pressables" /* 6809 */;
+import getEmojiItemUrlDefault from "getEmojiItemUrl" /* 11041 */;
+import EmojiPickerListRowViewDefault from "EmojiPickerListRowView" /* 11042 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ThemeStore from "ThemeStore" /* 1192 */;
-import EmojiPickerListConstants from "EmojiPickerListConstants" /* 9599 */;
+import ThemeStore from "ThemeStore" /* 1193 */;
+import EmojiPickerListConstants from "EmojiPickerListConstants" /* 11022 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
+import createStyles_mod from "createStyles" /* 5186 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -84,9 +84,9 @@ class EmojiItem {
       const tmp2Result = FastImageDefault;
       const tmp6Result = shared;
       if (tmp6Result.isThemeDark(ThemeStore.theme)) {
-        tmp2Result2 = tmp2(7547);
+        tmp2Result2 = tmp2(7577);
       } else {
-        tmp2Result2 = tmp2(7548);
+        tmp2Result2 = tmp2(7578);
       }
       obj3 = { uri: tmp4 };
       tmp10Result = tmp10(tmp2Result, obj2);
@@ -94,7 +94,7 @@ class EmojiItem {
     } else {
       tmp8 = metroImportDefault;
       const obj4 = { allowFontScaling: false, style: tmp.surrogates, children: emoji.surrogates };
-      tmp10Result = metroImportDefault(tmp6(1187).LegacyText, obj4);
+      tmp10Result = metroImportDefault(tmp6(1188).LegacyText, obj4);
     }
     items1 = [tmp10Result, ];
     if (disabled) {

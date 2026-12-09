@@ -1,18 +1,18 @@
-// Module ID: 16282
-// Function ID: 16283
+// Module ID: 16632
+// Function ID: 16633
 // Name: AccountPhoneSetting
-// Dependencies: [1388, 9614, 7457, 504, 6188, 7456, 2121, 7459, 12030, 1112, 2]
+// Dependencies: [1389, 8417, 7357, 504, 5755, 7356, 2124, 7359, 11776, 1113, 2]
 
-// Module 16282 (AccountPhoneSetting)
+// Module 16632 (AccountPhoneSetting)
 import get_initialized from "get initialized" /* 504 */;
-import intl2 from "intl" /* 1112 */;
-import asyncRequire from "asyncRequire" /* 2121 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
-import PhoneConstants from "PhoneConstants" /* 7457 */;
-import PhoneActionCreators from "PhoneActionCreators" /* 7459 */;
-import SettingsConstants from "SettingsConstants" /* 9614 */;
-import UserStore from "UserStore" /* 1388 */;
-import SettingBuilders from "SettingBuilders" /* 12030 */;
+import intl2 from "intl" /* 1113 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
+import PhoneConstants from "PhoneConstants" /* 7357 */;
+import PhoneActionCreators from "PhoneActionCreators" /* 7359 */;
+import SettingsConstants from "SettingsConstants" /* 8417 */;
+import UserStore from "UserStore" /* 1389 */;
+import SettingBuilders from "SettingBuilders" /* 11776 */;
 import size from "module_2" /* 2 */;
 
 let currentUser;
@@ -41,7 +41,7 @@ let obj = {
     const pushLazy = ModalActionCreatorsDefault.pushLazy;
     const obj = { allowDeletePhone: true, reason: PhoneActionCreators.ChangePhoneReason.USER_SETTINGS_UPDATE };
     ModalActionCreatorsDefault;
-    const tmp2 = asyncRequire(7456, dependencyMap.paths);
+    const tmp2 = asyncRequire(7356, dependencyMap.paths);
     pushLazy(tmp2, obj, closure_4);
   },
   withArrow: true

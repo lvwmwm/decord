@@ -1,20 +1,20 @@
-// Module ID: 9795
-// Function ID: 9796
+// Module ID: 11044
+// Function ID: 11045
 // Name: EmojiPickerPremiumSearchUpsell
-// Dependencies: [19, 1388, 1071, 1390, 21, 5101, 1257, 9645, 9711, 9656, 9692, 2175, 9796, 1112, 9696, 575, 2]
+// Dependencies: [19, 1389, 1071, 1391, 21, 5186, 1258, 9920, 10020, 9957, 10001, 2179, 11045, 1113, 8688, 575, 2]
 // Exports: useEmojiPickerPremiumSearchUpsellClick, useEmojiPickerPremiumSearchUpsellViewed
 
-// Module 9795 (EmojiPickerPremiumSearchUpsell)
+// Module 11044 (EmojiPickerPremiumSearchUpsell)
 import Fragment from "Fragment" /* 21 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
-import usePremiumFeatureUpsellGetNitroDefault from "usePremiumFeatureUpsellGetNitro" /* 9692 */;
-import PremiumExpressionPickerSearchUpsellDefault from "PremiumExpressionPickerSearchUpsell" /* 9796 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
+import usePremiumFeatureUpsellGetNitroDefault from "usePremiumFeatureUpsellGetNitro" /* 10001 */;
+import PremiumExpressionPickerSearchUpsellDefault from "PremiumExpressionPickerSearchUpsell" /* 11045 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import createStyles from "createStyles" /* 5101 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -43,10 +43,10 @@ const memoResult = react.memo(function EmojiPickerListPremiumSearchUpsell(guildI
   let onPress;
   const tmp = closure_12();
   ({ analyticsLocations, useTier0UpsellContent } = guildId);
-  const tmp4 = onPress(9645);
+  const tmp4 = onPress(9920);
   const usePremiumUpsellConfig = tmp4.usePremiumUpsellConfig;
-  let obj = onPress(9711);
-  const tmp6 = usePremiumFeatureUpsellGetNitroDefault(useTier0UpsellContent, usePremiumUpsellConfig(obj.getUpsellType(onPress(9656).EntitlementFeatureNames.EMOJIS_EVERYWHERE), analyticsLocations).onViewAllPerks, constants.PREMIUM_UPSELL_EMOJI_EVERYWHERE);
+  let obj = onPress(10020);
+  const tmp6 = usePremiumFeatureUpsellGetNitroDefault(useTier0UpsellContent, usePremiumUpsellConfig(obj.getUpsellType(onPress(9957).EntitlementFeatureNames.EMOJIS_EVERYWHERE), analyticsLocations).onViewAllPerks, constants.PREMIUM_UPSELL_EMOJI_EVERYWHERE);
   onPress = tmp6.onPress;
   const items = [onPress];
   const loading = tmp6.loading;
@@ -87,28 +87,28 @@ const memoResult = react.memo(function EmojiPickerListPremiumSearchUpsell(guildI
   }, items1);
   const useTier0UpsellContent3 = guildId.useTier0UpsellContent;
   const tmp11 = PremiumExpressionPickerSearchUpsellDefault;
-  const intl = onPress(1112).intl;
+  const intl = onPress(1113).intl;
   if (useTier0UpsellContent3) {
     const formatToPlainString = intl.formatToPlainString;
     let obj2 = { planName: tmp2Result.getTierDisplayNameByPlanId(PREMIUM_MONTH_TIER_0.PREMIUM_MONTH_TIER_0) };
-    const kWBwlJ = tmp2(1112).t.kWBwlJ;
-    tmp2Result = onPress(2175);
+    const kWBwlJ = tmp2(1113).t.kWBwlJ;
+    tmp2Result = onPress(2179);
     formatToPlainStringResult = formatToPlainString(kWBwlJ, obj2);
   } else {
-    formatToPlainStringResult = intl.string(tmp2(1112).t["5t3lw+"]);
+    formatToPlainStringResult = intl.string(tmp2(1113).t["5t3lw+"]);
   }
   const useTier0UpsellContent4 = guildId.useTier0UpsellContent;
   const obj3 = { body: formatToPlainStringResult, ctaText: stringResult, icon: jsx(NitroWheelIcon, obj4), loading, onPress: callback };
-  const intl2 = tmp2(1112).intl;
+  const intl2 = tmp2(1113).intl;
   const string = intl2.string;
-  const t = tmp2(1112).t;
+  const t = tmp2(1113).t;
   if (useTier0UpsellContent4) {
     stringResult = string(t["9CM5v9"]);
   } else {
     stringResult = string(t.pj0XBN);
   }
   obj4 = { size: "sm", color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, style: tmp.nitroIcon };
-  NitroWheelIcon = tmp2(9696).NitroWheelIcon;
+  NitroWheelIcon = tmp2(8688).NitroWheelIcon;
   return jsx(tmp11, obj3);
 });
 let result = size.fileFinishedImporting("modules/emoji_picker/native/components/EmojiPickerPremiumSearchUpsell.tsx");
@@ -145,10 +145,10 @@ export function useEmojiPickerPremiumSearchUpsellClick(arg0) {
   let useTier0UpsellContent;
   let onPress;
   ({ analyticsLocations, useTier0UpsellContent } = arg0);
-  const usePremiumUpsellConfig = onPress(9645).usePremiumUpsellConfig;
-  onPress(9645);
-  const obj = onPress(9711);
-  const tmp2 = usePremiumFeatureUpsellGetNitroDefault(useTier0UpsellContent, usePremiumUpsellConfig(obj.getUpsellType(onPress(9656).EntitlementFeatureNames.EMOJIS_EVERYWHERE), analyticsLocations).onViewAllPerks, constants.PREMIUM_UPSELL_EMOJI_EVERYWHERE);
+  const usePremiumUpsellConfig = onPress(9920).usePremiumUpsellConfig;
+  onPress(9920);
+  const obj = onPress(10020);
+  const tmp2 = usePremiumFeatureUpsellGetNitroDefault(useTier0UpsellContent, usePremiumUpsellConfig(obj.getUpsellType(onPress(9957).EntitlementFeatureNames.EMOJIS_EVERYWHERE), analyticsLocations).onViewAllPerks, constants.PREMIUM_UPSELL_EMOJI_EVERYWHERE);
   onPress = tmp2.onPress;
   const obj2 = {
     loading: tmp2.loading,

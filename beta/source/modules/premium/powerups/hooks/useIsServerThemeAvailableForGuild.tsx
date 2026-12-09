@@ -1,20 +1,16 @@
-// Module ID: 15385
-// Function ID: 15386
+// Module ID: 15268
+// Function ID: 15269
 // Name: useIsServerThemeAvailableForGuild
-// Dependencies: [13552, 5304, 2]
+// Dependencies: [15269, 2]
 // Exports: default
 
-// Module 15385 (useIsServerThemeAvailableForGuild)
-import GuildThemeResolver from "GuildThemeResolver" /* 5304 */;
-import ServerThemeExperiment from "ServerThemeExperiment" /* 13552 */;
+// Module 15268 (useIsServerThemeAvailableForGuild)
+import GuildThemeResolver from "GuildThemeResolver" /* 15269 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/powerups/hooks/useIsServerThemeAvailableForGuild.tsx");
 
-export default function useIsServerThemeAvailableForGuild(guildId, GuildThemeNuxTrigger) {
-  const useServerThemeEnabled = ServerThemeExperiment.useServerThemeEnabled;
-  ServerThemeExperiment;
-  const serverThemeEnabled = useServerThemeEnabled(guildId, GuildThemeNuxTrigger);
-  const tmpResult = GuildThemeResolver;
-  return null != tmpResult.useEnabledGuildThemeForGuildId(guildId, GuildThemeNuxTrigger);
+export default function useIsServerThemeAvailableForGuild(arg0, GuildThemeNuxTrigger) {
+  const obj = GuildThemeResolver;
+  return null != obj.useEnabledGuildThemeForGuildId(arg0, GuildThemeNuxTrigger);
 };

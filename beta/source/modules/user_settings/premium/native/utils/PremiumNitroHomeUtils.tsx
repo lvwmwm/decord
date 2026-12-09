@@ -1,12 +1,12 @@
-// Module ID: 9462
-// Function ID: 9463
+// Module ID: 10348
+// Function ID: 10349
 // Name: PremiumNitroHomeUtils
-// Dependencies: [1071, 1257, 2]
+// Dependencies: [1071, 1258, 2]
 // Exports: trackIfScrolledToBottom
 
-// Module 9462 (PremiumNitroHomeUtils)
+// Module 10348 (PremiumNitroHomeUtils)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

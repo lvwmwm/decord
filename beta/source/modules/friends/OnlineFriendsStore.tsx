@@ -1,17 +1,17 @@
-// Module ID: 15262
-// Function ID: 15263
+// Module ID: 15548
+// Function ID: 15549
 // Name: OnlineFriendsStore
-// Dependencies: [6072, 5043, 1071, 7013, 4967, 504, 1452, 572, 2]
+// Dependencies: [5569, 5128, 1071, 8242, 5052, 504, 1454, 572, 2]
 
-// Module 15262 (OnlineFriendsStore)
+// Module 15548 (OnlineFriendsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import ApexExperiment from "ApexExperiment" /* 1452 */;
-import SetUtils from "SetUtils" /* 4967 */;
-import FriendsSidebarExperimentDefault from "FriendsSidebarExperiment" /* 7013 */;
-import PresenceStore from "PresenceStore" /* 6072 */;
-import RelationshipStore from "RelationshipStore" /* 5043 */;
+import ApexExperiment from "ApexExperiment" /* 1454 */;
+import SetUtils from "SetUtils" /* 5052 */;
+import FriendsSidebarExperimentDefault from "FriendsSidebarExperiment" /* 8242 */;
+import PresenceStore from "PresenceStore" /* 5569 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
 import size from "module_2" /* 2 */;
 
 function isEnabled() {

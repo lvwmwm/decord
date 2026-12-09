@@ -1,16 +1,16 @@
-// Module ID: 16558
-// Function ID: 16559
+// Module ID: 16913
+// Function ID: 16914
 // Name: PremiumManageSubscriptionsSetting
-// Dependencies: [19, 1071, 9167, 9362, 14328, 1112, 12030, 16559, 2175, 16557, 2]
+// Dependencies: [19, 1071, 10183, 10212, 11776, 1113, 16914, 2179, 16912, 2]
 
-// Module 16558 (PremiumManageSubscriptionsSetting)
+// Module 16913 (PremiumManageSubscriptionsSetting)
 import Constants from "Constants" /* 1071 */;
-import PremiumUtils from "PremiumUtils" /* 2175 */;
-import BlockedPaymentsCountryExperiment from "BlockedPaymentsCountryExperiment" /* 9167 */;
-import MapleSyrupExperiments from "MapleSyrupExperiments" /* 14328 */;
-import SubscriptionIcon from "SubscriptionIcon" /* 16559 */;
+import intl2 from "intl" /* 1113 */;
+import PremiumUtils from "PremiumUtils" /* 2179 */;
+import BlockedPaymentsCountryExperiment from "BlockedPaymentsCountryExperiment" /* 10183 */;
+import SubscriptionIcon from "SubscriptionIcon" /* 16914 */;
 import react from "react" /* 19 */;
-import SettingBuilders from "SettingBuilders" /* 12030 */;
+import SettingBuilders from "SettingBuilders" /* 11776 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -18,20 +18,8 @@ const require = globalThis.__r;
 const UserSettingsSections = Constants.UserSettingsSections;
 let obj = {
   useTitle() {
-    let stringResult;
-    const obj = MapleSyrupExperiments;
-    const mapleSyrup2Treatment = obj.useMapleSyrup2Treatment("useTitle");
-    if ("A" === mapleSyrup2Treatment) {
-      const intl3 = tmp(1112).intl;
-      stringResult = intl3.string(tmp(1112).t.XFZr3P);
-    } else if ("B" === mapleSyrup2Treatment) {
-      const intl2 = tmp(1112).intl;
-      stringResult = intl2.string(tmp(1112).t.Gl5dnA);
-    } else {
-      const intl = tmp(1112).intl;
-      stringResult = intl.string(tmp(1112).t["z5YcJ+"]);
-    }
-    return stringResult;
+    const intl = intl2.intl;
+    return intl.string(intl2.t["z5YcJ+"]);
   },
   parent: null,
   IconComponent: SubscriptionIcon.SubscriptionIcon,

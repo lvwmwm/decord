@@ -1,14 +1,14 @@
-// Module ID: 14845
-// Function ID: 14846
+// Module ID: 15112
+// Function ID: 15113
 // Name: useMarketablePowerupPerks
-// Dependencies: [19, 8355, 8356, 8359, 504, 13634, 13552, 2]
+// Dependencies: [19, 8456, 8457, 8376, 504, 13493, 2]
 // Exports: default
 
-// Module 14845 (useMarketablePowerupPerks)
-import Powerups from "Powerups" /* 8359 */;
+// Module 15112 (useMarketablePowerupPerks)
+import Powerups from "Powerups" /* 8376 */;
 import react from "react" /* 19 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8355 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8356 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8456 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8457 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -16,18 +16,18 @@ let _require, dependencyMap;
 
 const GuildPowerupType = GuildPowerupsConstants.GuildPowerupType;
 const GUILD_TAG_BADGE_PACKS_WAVE_TWO_SKU_ID_SET = GuildPowerupsConstants.GUILD_TAG_BADGE_PACKS_WAVE_TWO_SKU_ID_SET;
-let items = [...Array.from(_module.GUILD_TAG_BADGE_PACKS_WAVE_ONE_SKU_ID_SET), ...Array.from(GUILD_TAG_BADGE_PACKS_WAVE_TWO_SKU_ID_SET), Powerups.VANITY_URL_POWERUP_SKU_ID];
-let set = new Set(items);
+let items = [...Array.from(_module.GUILD_TAG_BADGE_PACKS_WAVE_ONE_SKU_ID_SET), ...Array.from(GUILD_TAG_BADGE_PACKS_WAVE_TWO_SKU_ID_SET), Powerups.VANITY_URL_POWERUP_SKU_ID, Powerups.GUILD_POWERUP_GUILD_THEME_SKU_ID];
+const set = new Set(items);
 const result = size.fileFinishedImporting("modules/premium/powerups/hooks/useMarketablePowerupPerks.tsx");
 
-export default function useMarketablePowerupPerks(guildId) {
+export default function useMarketablePowerupPerks(arg0) {
+  let closure_0;
   let closure_2;
-  let memo;
-  _require = guildId;
-  let items = [memo];
+  _require = arg0;
+  let items = [GuildPowerupsStore];
   const obj = require("get initialized");
   const stateFromStores = obj.useStateFromStores(items, () => {
-    const stateForGuild = GuildPowerupsStore.getStateForGuild(guildId);
+    const stateForGuild = GuildPowerupsStore.getStateForGuild(closure_0);
     let tmp2;
     if (stateForGuild != null) {
       const powerupCatalog = stateForGuild.powerupCatalog;
@@ -37,21 +37,10 @@ export default function useMarketablePowerupPerks(guildId) {
     }
     return tmp2;
   });
-  let tmp2 = stateFromStores(13634)(guildId);
+  let tmp2 = stateFromStores(13493)(arg0);
   dependencyMap = tmp2;
-  const obj2 = require("ServerThemeExperiment");
-  const serverThemeRollbackEnabled = obj2.useServerThemeRollbackEnabled(guildId, "useMarketablePowerupPerks");
-  let items1 = [serverThemeRollbackEnabled];
-  memo = serverThemeRollbackEnabled.useMemo(() => {
-    set = new Set(set);
-    const tmp = serverThemeRollbackEnabled;
-    if (tmp) {
-      set.add(Powerups.GUILD_POWERUP_GUILD_THEME_SKU_ID);
-    }
-    return set;
-  }, items1);
-  const items2 = [stateFromStores, tmp2, memo];
-  return serverThemeRollbackEnabled.useMemo(() => {
+  let items1 = [stateFromStores, tmp2];
+  return react.useMemo(() => {
     let items = stateFromStores;
     if (stateFromStores == null) {
       items = [];
@@ -61,5 +50,5 @@ export default function useMarketablePowerupPerks(guildId) {
       items1.push(tmp);
     }
     return items1.filter((skuId) => !set.has(skuId.skuId));
-  }, items2);
+  }, items1);
 };

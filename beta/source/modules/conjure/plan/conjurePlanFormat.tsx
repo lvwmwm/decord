@@ -1,13 +1,13 @@
-// Module ID: 18864
-// Function ID: 18865
+// Module ID: 19221
+// Function ID: 19222
 // Name: conjurePlanFormat
-// Dependencies: [1071, 18865, 2119, 2]
-// Exports: conjurePlanCommandPrefix, conjurePlanPermissionLabel, formatConjurePlanRequirementLabel
+// Dependencies: [1071, 19222, 2122, 2]
+// Exports: conjurePlanCommandPrefix, conjurePlanPermissionFlag, conjurePlanPermissionLabel, formatConjurePlanRequirementLabel
 
-// Module 18864 (conjurePlanFormat)
+// Module 19221 (conjurePlanFormat)
 import Constants from "Constants" /* 1071 */;
-import Server from "Server" /* 2119 */;
-import getGuildPermissionNameDefault from "getGuildPermissionName" /* 18865 */;
+import Server from "Server" /* 2122 */;
+import getGuildPermissionNameDefault from "getGuildPermissionName" /* 19222 */;
 import size from "module_2" /* 2 */;
 
 const Permissions = Constants.Permissions;
@@ -25,6 +25,19 @@ export function formatConjurePlanRequirementLabel(str) {
     sum = formatted1 + formatted.slice(1);
   }
   return sum;
+}
+export function conjurePlanPermissionFlag(item) {
+  let tmp2 = item;
+  const tmp = closure_4;
+  if (Object.hasOwn(closure_4, item)) {
+    tmp2 = tmp[item];
+  }
+  let tmp4 = null;
+  const tmp3 = Permissions;
+  if (Object.hasOwn(Permissions, tmp2)) {
+    tmp4 = tmp3[tmp2];
+  }
+  return tmp4;
 }
 export function conjurePlanPermissionLabel(str, guildPermissionSpecMap) {
   let sum;

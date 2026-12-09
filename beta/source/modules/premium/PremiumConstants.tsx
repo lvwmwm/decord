@@ -1,14 +1,14 @@
-// Module ID: 1390
-// Function ID: 1391
+// Module ID: 1391
+// Function ID: 1392
 // Name: PremiumConstants
-// Dependencies: [1071, 1391, 1112, 1392, 1074, 2, 1393]
+// Dependencies: [1071, 1392, 1113, 1393, 1074, 2, 1394]
 
-// Module 1390 (PremiumConstants)
+// Module 1391 (PremiumConstants)
 import FractionalPremiumSKUs from "FractionalPremiumSKUs" /* 1074 */;
-import intl from "intl" /* 1112 */;
-import EmojiConstants from "EmojiConstants" /* 1391 */;
-import BadgeRarity from "BadgeRarity" /* 1392 */;
-import gift_intent_type from "gift_intent_type" /* 1393 */;
+import intl from "intl" /* 1113 */;
+import EmojiConstants from "EmojiConstants" /* 1392 */;
+import BadgeRarity from "BadgeRarity" /* 1393 */;
+import gift_intent_type from "gift_intent_type" /* 1394 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -288,6 +288,7 @@ export const PremiumUpsellTypes = { ANIMATED_GUILD_BANNER_TOOLTIP: "animated_gui
 export const PurchasedFlags = obj40;
 export const SKU_ID_PURCHASED_FLAGS = frozen8;
 export const MAX_PREMIUM_TIER_0_ATTACHMENT_SIZE = 52428800;
+export const MAX_ECLAIR_SIZE = 104857600;
 export const MAX_PREMIUM_TIER_1_ATTACHMENT_SIZE = 52428800;
 export const MAX_PREMIUM_TIER_2_ATTACHMENT_SIZE = 524288000;
 export const MAX_PREMIUM_TIER_2_ATTACHMENT_SIZE_1GB = 1073741824;

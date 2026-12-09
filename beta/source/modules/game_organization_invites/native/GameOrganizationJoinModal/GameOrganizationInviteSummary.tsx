@@ -1,19 +1,19 @@
-// Module ID: 12402
-// Function ID: 12403
+// Module ID: 12240
+// Function ID: 12241
 // Name: GameOrganizationInviteSummary
-// Dependencies: [19, 21, 5101, 6173, 575, 12194, 5692, 1112, 2671, 7213, 2]
+// Dependencies: [19, 21, 5186, 5707, 575, 12089, 5708, 1113, 2678, 6757, 2]
 // Exports: default
 
-// Module 12402 (GameOrganizationInviteSummary)
+// Module 12240 (GameOrganizationInviteSummary)
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1112 */;
-import _modDef2671 from "module_2671" /* 2671 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import Stack_Stack from "Stack/Stack" /* 6173 */;
-import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12194 */;
+import intl4 from "intl" /* 1113 */;
+import _modDef2678 from "module_2678" /* 2678 */;
+import Stack_Stack from "Stack/Stack" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12089 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -51,7 +51,7 @@ export default function GameOrganizationInviteSummary(invite) {
   const intl = intl4.intl;
   const formatToPlainString = intl.formatToPlainString;
   let str = displayNoun;
-  const prop = _modDef2671["jKi+kc"];
+  const prop = _modDef2678["jKi+kc"];
   if (displayNoun == null) {
     str = "other";
   }
@@ -59,10 +59,10 @@ export default function GameOrganizationInviteSummary(invite) {
   const obj4 = { variant: "body-md/medium", color: "text-subtle", children: formatToPlainString(prop, { displayNoun: str }) };
   items1[0] = _false(Text, obj4);
   const obj5 = { variant: "heading-xl/semibold", color: "text-subtle", style: tmp.text, children: format(gptW7Y, obj6) };
-  const Heading = tmp3(5692).Heading;
-  const intl2 = tmp3(1112).intl;
+  const Heading = tmp3(5708).Heading;
+  const intl2 = tmp3(1113).intl;
   format = intl2.format;
-  gptW7Y = tmp5(2671).gptW7Y;
+  gptW7Y = tmp5(2678).gptW7Y;
   if (displayNoun == null) {
     displayNoun = "other";
   }
@@ -79,13 +79,13 @@ export default function GameOrganizationInviteSummary(invite) {
   let tmp2Result = null != memberCount && null != maxMembers;
   if (tmp2Result) {
     const obj7 = { spacing: nativeDefault.space.PX_4, direction: "horizontal", align: "center", justify: "center", children: items2 };
-    const Stack3 = tmp3(6173).Stack;
+    const Stack3 = tmp3(5707).Stack;
     const obj8 = { size: "xs", color: nativeDefault.colors.ICON_MUTED };
-    const GroupIcon = tmp3(7213).GroupIcon;
+    const GroupIcon = tmp3(6757).GroupIcon;
     items2 = [_false(GroupIcon, obj8), ];
-    const obj9 = { variant: "heading-sm/medium", color: "text-subtle", children: intl3.formatToPlainString(_modDef2671.VuENGl, obj10) };
-    const Text2 = tmp3(5692).Text;
-    intl3 = tmp3(1112).intl;
+    const obj9 = { variant: "heading-sm/medium", color: "text-subtle", children: intl3.formatToPlainString(_modDef2678.VuENGl, obj10) };
+    const Text2 = tmp3(5708).Text;
+    intl3 = tmp3(1113).intl;
     obj10 = { count: memberCount, max: maxMembers };
     items2[1] = _false(Text2, obj9);
     tmp2Result = tmp2(Stack3, obj7);

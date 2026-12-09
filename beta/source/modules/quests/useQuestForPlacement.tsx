@@ -1,17 +1,17 @@
-// Module ID: 16779
-// Function ID: 16780
+// Module ID: 17138
+// Function ID: 17139
 // Name: useQuestForPlacement
-// Dependencies: [19, 8421, 8433, 16780, 9954, 504, 16781, 8422, 8439, 6936, 2]
-// Exports: default, useAdDecisionForPlacement, useAdRefreshLoop, useDeliveredCreativeForPlacement
+// Dependencies: [19, 9660, 9626, 17139, 9662, 504, 14489, 9643, 9633, 6059, 2]
+// Exports: useAdDecisionForPlacement, useAdRefreshLoop, useDeliveredCreativeForPlacement
 
-// Module 16779 (useQuestForPlacement)
+// Module 17138 (useQuestForPlacement)
 import react from "react" /* 19 */;
-import AdCreativeType from "AdCreativeType" /* 6936 */;
-import QuestActionCreators from "QuestActionCreators" /* 9954 */;
-import ReturnFullQuestStatusInDecisionExperiment from "ReturnFullQuestStatusInDecisionExperiment" /* 16780 */;
-import useAdRefreshLoop2 from "useAdRefreshLoop" /* 16781 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 8421 */;
-import QuestStore from "QuestStore" /* 8433 */;
+import AdCreativeType from "AdCreativeType" /* 6059 */;
+import QuestActionCreators from "QuestActionCreators" /* 9662 */;
+import useAdRefreshLoop2 from "useAdRefreshLoop" /* 14489 */;
+import ReturnFullQuestStatusInDecisionExperiment from "ReturnFullQuestStatusInDecisionExperiment" /* 17139 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 9660 */;
+import QuestStore from "QuestStore" /* 9626 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -30,55 +30,6 @@ function fetchQuestBarAd(MOBILE_HOME_DOCK_AREA, arg1) {
 const useMemo = react.useMemo;
 const result = size.fileFinishedImporting("modules/quests/useQuestForPlacement.tsx");
 
-export default function useFetchQuestForAdPlacement(arg0) {
-  let closure_0;
-  const tmp = _require;
-  let tmp2 = dependencyMap;
-  const obj = require("useAdRefreshLoop");
-  const obj2 = { fetch: fetchQuestBarAd, callerSource: "questBar" };
-  const adRefreshLoop = obj.useAdRefreshLoop(arg0, obj2);
-  _require = arg0;
-  const items = [AdDeliveryStore];
-  const items1 = [arg0];
-  const obj3 = require("get initialized");
-  const stateFromStores = obj3.useStateFromStores(items, () => {
-    let first = deliveredBounty.getAdDecisionsForPlacement(closure_0)[0];
-    if (first == null) {
-      first = null;
-    }
-    return first;
-  }, items1);
-  let creative;
-  const getDeliveredQuestId = require("AdDecisionUtils").getDeliveredQuestId;
-  require("AdDecisionUtils");
-  if (stateFromStores != null) {
-    creative = stateFromStores.creative;
-  }
-  _require = getDeliveredQuestId(creative);
-  const items2 = [QuestStore];
-  const tmpResult = tmp(504);
-  const stateFromStores1 = tmpResult.useStateFromStores(items2, () => {
-    let tmp2 = null;
-    if (null != closure_0) {
-      quests = quests.quests;
-      let value = quests.get(tmp);
-      if (value == null) {
-        value = null;
-      }
-      tmp2 = value;
-    }
-    return tmp2;
-  });
-  let tmp8 = null;
-  if (null != stateFromStores1) {
-    tmp8 = null;
-    const tmpResult2 = tmp(8439);
-    if (!tmpResult2.isQuestExpired(stateFromStores1)) {
-      tmp8 = stateFromStores1;
-    }
-  }
-  return tmp8;
-};
 export function useAdDecisionForPlacement(arg0) {
   let closure_0;
   _require = arg0;

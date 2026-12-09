@@ -1,16 +1,16 @@
-// Module ID: 12384
-// Function ID: 12385
+// Module ID: 12222
+// Function ID: 12223
 // Name: build_overrides/BuildOverrideUtils
-// Dependencies: [5, 11982, 1380, 12385, 12387, 12386, 6105, 1377, 2]
+// Dependencies: [5, 11734, 1381, 12223, 12224, 10927, 5616, 1378, 2]
 // Exports: refreshBuildOverride, setBuildOverrideFromLink, toggleOverride
 
-// Module 12384 (build_overrides/BuildOverrideUtils)
-import BuildOverrideUtils from "BuildOverrideUtils" /* 1377 */;
-import ApplyBuildOverrideUtils from "ApplyBuildOverrideUtils" /* 12385 */;
-import BundleUpdaterDefault from "BundleUpdater" /* 12386 */;
+// Module 12222 (build_overrides/BuildOverrideUtils)
+import BuildOverrideUtils from "BuildOverrideUtils" /* 1378 */;
+import BundleUpdaterDefault from "BundleUpdater" /* 10927 */;
+import ApplyBuildOverrideUtils from "ApplyBuildOverrideUtils" /* 12223 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import BuildOverrideStore from "BuildOverrideStore" /* 11982 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
+import BuildOverrideStore from "BuildOverrideStore" /* 11734 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4;

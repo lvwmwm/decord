@@ -1,11 +1,11 @@
-// Module ID: 5118
-// Function ID: 5119
+// Module ID: 5203
+// Function ID: 5204
 // Name: ThemeContext
-// Dependencies: [19, 1082, 21, 2]
+// Dependencies: [19, 21, 1084, 2]
 // Exports: UseThemeContext, createThemedContext, useThemeContext
 
-// Module 5118 (ThemeContext)
-import Constants from "Constants" /* 1082 */;
+// Module 5203 (ThemeContext)
+import generated_ThemeTypes from "generated/ThemeTypes" /* 1084 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -13,9 +13,8 @@ import size from "module_2" /* 2 */;
 let c2;
 let json;
 let map;
-const ThemeTypes = Constants.ThemeTypes;
 ({ Fragment: map, jsx: c2 } = Fragment);
-let obj = { theme: ThemeTypes.LIGHT, primaryColor: null, secondaryColor: null, gradient: null, flags: 0, contrast: 1, saturation: 1, density: "compact", disableAdaptiveTheme: false, reduceAdaptiveTheme: false };
+let obj = { theme: generated_ThemeTypes.ThemeTypes.LIGHT, primaryColor: null, secondaryColor: null, gradient: null, flags: 0, contrast: 1, saturation: 1, density: "compact", disableAdaptiveTheme: false, reduceAdaptiveTheme: false };
 const obj2 = { key: json };
 json = JSON.stringify(obj);
 let merged = Object.assign(obj);

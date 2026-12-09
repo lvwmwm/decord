@@ -1,29 +1,29 @@
-// Module ID: 18268
-// Function ID: 18269
+// Module ID: 18636
+// Function ID: 18637
 // Name: VoicePanelDock
-// Dependencies: [19, 17, 4950, 11850, 11873, 11874, 21, 5101, 575, 18269, 1655, 9125, 1112, 9126, 5317, 11849, 504, 1644, 1380, 13064, 1630, 11880, 1708, 6010, 11854, 5361, 5311, 18267, 18291, 18297, 2]
+// Dependencies: [19, 17, 5035, 11585, 11609, 11610, 21, 5186, 575, 18637, 1658, 9989, 1113, 9990, 5619, 11584, 504, 1647, 1381, 12908, 1633, 11617, 1711, 5504, 11589, 6967, 5734, 18635, 18660, 18666, 2]
 
-// Module 18268 (VoicePanelDock)
+// Module 18636 (VoicePanelDock)
 import nativeDefault from "native" /* 575 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import _mod1708 from "module_1708" /* 1708 */;
-import timing_timing from "timing/timing" /* 5311 */;
-import HapticUtils from "HapticUtils" /* 5317 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5361 */;
-import ContextMenu from "ContextMenu" /* 9125 */;
-import ContextMenuConstants from "ContextMenuConstants" /* 9126 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11849 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11850 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11854 */;
-import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11880 */;
-import useVoicePanelDockContextMenuItemsDefault from "useVoicePanelDockContextMenuItems" /* 18269 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import _mod1711 from "module_1711" /* 1711 */;
+import HapticUtils from "HapticUtils" /* 5619 */;
+import timing_timing from "timing/timing" /* 5734 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6967 */;
+import ContextMenu from "ContextMenu" /* 9989 */;
+import ContextMenuConstants from "ContextMenuConstants" /* 9990 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11584 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11585 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11589 */;
+import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11617 */;
+import useVoicePanelDockContextMenuItemsDefault from "useVoicePanelDockContextMenuItems" /* 18637 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11873 */;
-import GestureConstants from "GestureConstants" /* 11874 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11609 */;
+import GestureConstants from "GestureConstants" /* 11610 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -62,9 +62,9 @@ function DockPressTarget(arg0) {
   ({ channel, onExpand } = arg0);
   const contextMenuAnchor = closure_21();
   const tmp = useVoicePanelDockContextMenuItemsDefault(channel, onExpand);
-  let obj = _mod1655;
+  let obj = _mod1658;
   const animatedRef = obj.useAnimatedRef();
-  let obj2 = _mod1655;
+  let obj2 = _mod1658;
   const animatedRef1 = obj2.useAnimatedRef();
   const obj3 = {
     items: tmp,
@@ -485,7 +485,7 @@ const memoResult = react.memo(function VoicePanelDock(isInSlot) {
     const items5 = [closure_31, , , , , , , , , , ];
     const onStart = onBeginResult.onTouchesMove(VoicePanelDockTsx7).onStart;
     onBeginResult.onTouchesMove(VoicePanelDockTsx7);
-    items5[1] = _mod1708.scheduleOnRN;
+    items5[1] = _mod1711.scheduleOnRN;
     items5[2] = showControls;
     items5[3] = sharedValue5;
     items5[4] = sharedValue4;
@@ -535,7 +535,7 @@ const memoResult = react.memo(function VoicePanelDock(isInSlot) {
     items7[6] = sharedValue4;
     items7[7] = authStore;
     items7[8] = authStore4;
-    items7[9] = _mod1708.scheduleOnRN;
+    items7[9] = _mod1711.scheduleOnRN;
     items7[10] = HapticUtils.triggerHapticFeedback;
     items7[11] = HapticUtils.HapticFeedbackTypes;
     items7[12] = closure_18;
@@ -600,7 +600,7 @@ const memoResult = react.memo(function VoicePanelDock(isInSlot) {
     const items9 = [closure_33, tmp6, gesture, map1, tmp17, , , , , , ];
     const onEnd = onChange(VoicePanelDockTsx9).onEnd;
     onChange(VoicePanelDockTsx9);
-    items9[5] = _mod1708.scheduleOnRN;
+    items9[5] = _mod1711.scheduleOnRN;
     items9[6] = HapticUtils.triggerHapticFeedback;
     items9[7] = HapticUtils.HapticFeedbackTypes;
     items9[8] = committedMode;

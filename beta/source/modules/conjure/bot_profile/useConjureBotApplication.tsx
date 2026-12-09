@@ -1,11 +1,11 @@
-// Module ID: 14925
-// Function ID: 14926
+// Module ID: 15636
+// Function ID: 15637
 // Name: useConjureBotApplication
-// Dependencies: [2166, 7027, 504, 7029, 2]
+// Dependencies: [2170, 5573, 504, 7611, 2]
 // Exports: default
 
-// Module 14925 (useConjureBotApplication)
-import ApplicationStore from "ApplicationStore" /* 2166 */;
+// Module 15636 (useConjureBotApplication)
+import ApplicationStore from "ApplicationStore" /* 2170 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -13,12 +13,12 @@ let _require;
 
 const result = size.fileFinishedImporting("modules/conjure/bot_profile/useConjureBotApplication.tsx");
 
-export default function useConjureBotApplication(autoTrackExposure, DMAppChannel) {
+export default function useConjureBotApplication(autoTrackExposure, ConjureAppProfileActions_str) {
   let hasConjureGuild;
   _require = autoTrackExposure;
   const obj = require("ConjureGuildExperiment");
   const obj2 = { autoTrackExposure: autoTrackExposure.bot };
-  hasConjureGuild = obj.useHasConjureGuild(DMAppChannel, obj2);
+  hasConjureGuild = obj.useHasConjureGuild(ConjureAppProfileActions_str, obj2);
   const items = [ApplicationStore];
   const items1 = [hasConjureGuild, , ];
   ({ bot: arr2[1], id: arr2[2] } = autoTrackExposure);

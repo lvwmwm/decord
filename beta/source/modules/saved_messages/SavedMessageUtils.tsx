@@ -1,18 +1,18 @@
-// Module ID: 11796
-// Function ID: 11797
+// Module ID: 11522
+// Function ID: 11523
 // Name: SavedMessageUtils
-// Dependencies: [5, 19, 4954, 502, 4950, 1071, 1112, 2170, 504, 7905, 7662, 5277, 2]
+// Dependencies: [5, 19, 5039, 502, 5035, 1071, 1113, 2174, 504, 7953, 7676, 5362, 2]
 // Exports: savedMessageJumpToMessage, useDueInString, useSavedMessageChannel
 
-// Module 11796 (SavedMessageUtils)
-import intl2 from "intl" /* 1112 */;
-import _modDef2170 from "module_2170" /* 2170 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7905 */;
+// Module 11522 (SavedMessageUtils)
+import intl2 from "intl" /* 1113 */;
+import _modDef2174 from "module_2174" /* 2174 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7953 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ChannelRecord from "ChannelRecord" /* 4954 */;
+import ChannelRecord from "ChannelRecord" /* 5039 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -168,19 +168,19 @@ export function useDueInString(arg0) {
       H4gnX9 = intl2.t.H4gnX9;
     }
     if (type === tmp10.LONG) {
-      haia16 = tmp(1112).t.haia16;
+      haia16 = tmp(1113).t.haia16;
     } else {
-      haia16 = tmp(1112).t["Uq7Y+7"];
+      haia16 = tmp(1113).t["Uq7Y+7"];
     }
     if (now > dueAt) {
       H4gnX9 = haia16;
     }
     obj = { dueInText: formatToPlainString(H4gnX9, obj2), isOverdue: now > dueAt };
-    const intl = tmp(1112).intl;
+    const intl = tmp(1113).intl;
     formatToPlainString = intl.formatToPlainString;
     obj2 = { duration: durationResult.humanize() };
-    const duration = _modDef2170.duration;
-    _modDef2170;
+    const duration = _modDef2174.duration;
+    _modDef2174;
     const time = dueAt.getTime();
     durationResult = duration(time - now.getTime(), "millisecond");
     return obj;

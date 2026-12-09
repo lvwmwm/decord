@@ -1,39 +1,39 @@
-// Module ID: 9968
-// Function ID: 9969
+// Module ID: 9781
+// Function ID: 9782
 // Name: QuestRewardUtils
-// Dependencies: [9969, 8430, 8420, 2170, 1112, 9970, 9971, 9972, 9973, 9974, 6932, 2]
+// Dependencies: [9782, 9631, 9671, 2174, 1113, 9783, 9784, 9785, 9786, 9787, 6055, 2]
 // Exports: getCollectibleQuestRewardDuration, getCollectibleQuestRewardExtendableExpirationDate, getCollectiblesQuestReward, getDefaultPlatform, getDefaultRewardName, getDefaultRewardNameWithArticle, getInGameQuestReward, getQuestOrbMultiplier, getQuestOrbRewardQuantityForUser, getQuestPrimaryReward, getRewardCodeQuestReward, getVirtualCurrencyRewardOrbQuantity, hasCollectiblesQuestReward, hasFractionalPremiumQuestReward, hasInGameQuestReward, hasPremiumOrbQuantity, hasQuestRewardCode, hasVirtualCurrencyReward, isCollectibleQuestRewardPermanentWithPremiumSubscription, isCollectibleQuestRewardPremiumExtendable, isTieredRewardCodeQuest
 
-// Module 9968 (QuestRewardUtils)
-import intl5 from "intl" /* 1112 */;
-import _modDef2170 from "module_2170" /* 2170 */;
-import QuestTypes from "QuestTypes" /* 6932 */;
-import QuestRewardTypes from "QuestRewardTypes" /* 8430 */;
-import QuestRewardExpirationMode from "QuestRewardExpirationMode" /* 9969 */;
-import QuestOrbMultiplierHooks from "QuestOrbMultiplierHooks" /* 9970 */;
-import FractionalPremiumUtils from "FractionalPremiumUtils" /* 9972 */;
-import QuestCopyUtils from "QuestCopyUtils" /* 9973 */;
-import QuestRewardAssignmentMethods from "QuestRewardAssignmentMethods" /* 9974 */;
+// Module 9781 (QuestRewardUtils)
+import intl5 from "intl" /* 1113 */;
+import _modDef2174 from "module_2174" /* 2174 */;
+import QuestTypes from "QuestTypes" /* 6055 */;
+import QuestRewardTypes from "QuestRewardTypes" /* 9631 */;
+import QuestRewardExpirationMode from "QuestRewardExpirationMode" /* 9782 */;
+import QuestOrbMultiplierHooks from "QuestOrbMultiplierHooks" /* 9783 */;
+import FractionalPremiumUtils from "FractionalPremiumUtils" /* 9785 */;
+import QuestCopyUtils from "QuestCopyUtils" /* 9786 */;
+import QuestRewardAssignmentMethods from "QuestRewardAssignmentMethods" /* 9787 */;
 import size from "module_2" /* 2 */;
 
 let tmp3;
-const QuestDataUtils = tmp3(8420);
-const f97098 = (type) => type.type === QuestRewardTypes.QuestRewardTypes.COLLECTIBLE;
-const f97099 = (type) => type.type === QuestRewardTypes.QuestRewardTypes.FRACTIONAL_PREMIUM;
-const f97100 = (type) => type.type === QuestRewardTypes.QuestRewardTypes.VIRTUAL_CURRENCY;
-const f97101 = (type) => type.type === QuestRewardTypes.QuestRewardTypes.VIRTUAL_CURRENCY;
-const f97102 = (type) => type.type === QuestRewardTypes.QuestRewardTypes.VIRTUAL_CURRENCY;
-const f97103 = (type) => type.type === QuestRewardTypes.QuestRewardTypes.VIRTUAL_CURRENCY;
+const QuestDataUtils = tmp3(9671);
+const f97914 = (type) => type.type === QuestRewardTypes.QuestRewardTypes.COLLECTIBLE;
+const f97915 = (type) => type.type === QuestRewardTypes.QuestRewardTypes.FRACTIONAL_PREMIUM;
+const f97916 = (type) => type.type === QuestRewardTypes.QuestRewardTypes.VIRTUAL_CURRENCY;
+const f97917 = (type) => type.type === QuestRewardTypes.QuestRewardTypes.VIRTUAL_CURRENCY;
+const f97918 = (type) => type.type === QuestRewardTypes.QuestRewardTypes.VIRTUAL_CURRENCY;
+const f97919 = (type) => type.type === QuestRewardTypes.QuestRewardTypes.VIRTUAL_CURRENCY;
 function _getDefaultRewardName(rewardsConfig, stateFromStores, arg2) {
   const rewards = rewardsConfig.rewardsConfig.rewards;
-  if (rewards.some(f97099)) {
+  if (rewards.some(f97915)) {
     const obj4 = FractionalPremiumUtils;
     return obj4.getFractionalPremiumQuestRewardName(rewardsConfig);
   } else {
     const rewards2 = rewardsConfig.rewardsConfig.rewards;
-    if (rewards2.some(f97100)) {
+    if (rewards2.some(f97916)) {
       const rewards1 = rewardsConfig.rewardsConfig.rewards;
-      const found = rewards1.find(f97103);
+      const found = rewards1.find(f97919);
       let num = null;
       if (null != found) {
         if (null == stateFromStores) {
@@ -42,7 +42,7 @@ function _getDefaultRewardName(rewardsConfig, stateFromStores, arg2) {
           const rewards3 = rewardsConfig.rewardsConfig.rewards;
           const obj5 = QuestOrbMultiplierHooks;
           const questOrbMultiplierEligibilityForUser = obj5.getQuestOrbMultiplierEligibilityForUser(stateFromStores);
-          const found1 = rewards3.find(f97101);
+          const found1 = rewards3.find(f97917);
           let premiumOrbQuantity;
           const tmp15 = require;
           if (found1 != null) {
@@ -51,7 +51,7 @@ function _getDefaultRewardName(rewardsConfig, stateFromStores, arg2) {
           const tmp8 = null != premiumOrbQuantity && premiumOrbQuantity > 0;
           if (tmp8) {
             let orbQuantity;
-            const tmp15Result = tmp15(9971);
+            const tmp15Result = tmp15(9784);
             if (tmp15Result.shouldReceiveQuestOrbMultiplier(questOrbMultiplierEligibilityForUser)) {
               let orbQuantity2 = found.premiumOrbQuantity;
               if (orbQuantity2 == null) {
@@ -66,7 +66,7 @@ function _getDefaultRewardName(rewardsConfig, stateFromStores, arg2) {
       }
       if (num == null) {
         const rewards4 = rewardsConfig.rewardsConfig.rewards;
-        const found2 = rewards4.find(f97102);
+        const found2 = rewards4.find(f97918);
         let orbQuantity1;
         if (found2 != null) {
           orbQuantity1 = found2.orbQuantity;
@@ -92,7 +92,7 @@ let result = size.fileFinishedImporting("modules/quests/utils/QuestRewardUtils.t
 
 export function getCollectiblesQuestReward(rewardsConfig) {
   const rewards = rewardsConfig.rewardsConfig.rewards;
-  const found = rewards.find(f97098);
+  const found = rewards.find(f97914);
   let type;
   if (found != null) {
     type = found.type;
@@ -105,7 +105,7 @@ export function getCollectiblesQuestReward(rewardsConfig) {
 }
 export function getCollectibleQuestRewardExtendableExpirationDate(rewardsConfig) {
   const rewards = rewardsConfig.rewardsConfig.rewards;
-  const found = rewards.find(f97098);
+  const found = rewards.find(f97914);
   let type;
   if (found != null) {
     type = found.type;
@@ -129,7 +129,7 @@ export function getCollectibleQuestRewardExtendableExpirationDate(rewardsConfig)
 }
 export function getCollectibleQuestRewardDuration(config) {
   const rewards = config.rewardsConfig.rewards;
-  const found = rewards.find(f97098);
+  const found = rewards.find(f97914);
   let type;
   if (found != null) {
     type = found.type;
@@ -149,7 +149,7 @@ export function getCollectibleQuestRewardDuration(config) {
         const self3 = this;
         const self4 = this;
         const date1 = new Date(tmp5.expiresAt);
-        const obj5 = _modDef2170(date1);
+        const obj5 = _modDef2174(date1);
         const diffResult = obj5.diff(date, "days");
         const _Math3 = Math;
         let num = 0;
@@ -162,24 +162,24 @@ export function getCollectibleQuestRewardDuration(config) {
         if (sum >= 12) {
           const _Math2 = Math;
           const rounded1 = Math.floor(sum / 12);
-          const intl4 = tmp3(1112).intl;
+          const intl4 = tmp3(1113).intl;
           const obj2 = { years: rounded1 };
           return intl4.formatToPlainString(intl5.t.PClsrw, obj2);
         } else if (sum > 0) {
-          const intl3 = tmp3(1112).intl;
+          const intl3 = tmp3(1113).intl;
           const obj3 = { months: sum };
           return intl3.formatToPlainString(intl5.t.kridzK, obj3);
         } else {
-          const obj6 = tmp14(2170)(date1);
+          const obj6 = tmp14(2174)(date1);
           const diffResult1 = obj6.diff(date, "days");
           if (diffResult1 >= 7) {
             const _Math = Math;
             const rounded2 = Math.ceil(diffResult1 / 7);
-            const intl2 = tmp3(1112).intl;
+            const intl2 = tmp3(1113).intl;
             const obj4 = { weeks: rounded2 };
             return intl2.formatToPlainString(intl5.t.EmoBD2, obj4);
           } else {
-            const intl = tmp3(1112).intl;
+            const intl = tmp3(1113).intl;
             const obj = { days: diffResult1 };
             return intl.formatToPlainString(intl5.t["k2UNz+"], obj);
           }
@@ -191,15 +191,15 @@ export function getCollectibleQuestRewardDuration(config) {
 }
 export function hasFractionalPremiumQuestReward(rewardsConfig) {
   const rewards = rewardsConfig.rewardsConfig.rewards;
-  return rewards.some(f97099);
+  return rewards.some(f97915);
 }
 export function hasVirtualCurrencyReward(config) {
   const rewards = config.rewardsConfig.rewards;
-  return rewards.some(f97100);
+  return rewards.some(f97916);
 }
 export function hasPremiumOrbQuantity(config) {
   const rewards = config.rewardsConfig.rewards;
-  const found = rewards.find(f97101);
+  const found = rewards.find(f97917);
   let premiumOrbQuantity;
   if (found != null) {
     premiumOrbQuantity = found.premiumOrbQuantity;
@@ -208,7 +208,7 @@ export function hasPremiumOrbQuantity(config) {
 }
 export function hasCollectiblesQuestReward(config) {
   const rewards = config.rewardsConfig.rewards;
-  const found = rewards.find(f97098);
+  const found = rewards.find(f97914);
   let type;
   if (found != null) {
     type = found.type;
@@ -237,7 +237,7 @@ export function getInGameQuestReward(rewardsConfig) {
 }
 export function getVirtualCurrencyRewardOrbQuantity(config) {
   const rewards = config.rewardsConfig.rewards;
-  const found = rewards.find(f97102);
+  const found = rewards.find(f97918);
   let orbQuantity;
   if (found != null) {
     orbQuantity = found.orbQuantity;
@@ -246,7 +246,7 @@ export function getVirtualCurrencyRewardOrbQuantity(config) {
 }
 export function isCollectibleQuestRewardPremiumExtendable(config) {
   const rewards = config.rewardsConfig.rewards;
-  const found = rewards.find(f97098);
+  const found = rewards.find(f97914);
   let type;
   if (found != null) {
     type = found.type;
@@ -264,7 +264,7 @@ export function isCollectibleQuestRewardPremiumExtendable(config) {
 }
 export function isCollectibleQuestRewardPermanentWithPremiumSubscription(config) {
   const rewards = config.rewardsConfig.rewards;
-  const found = rewards.find(f97098);
+  const found = rewards.find(f97914);
   let type;
   if (found != null) {
     type = found.type;
@@ -280,7 +280,7 @@ export function isCollectibleQuestRewardPermanentWithPremiumSubscription(config)
   let hasItem = null != expirationMode && set.has(expirationMode);
   if (hasItem) {
     const rewards1 = config.rewardsConfig.rewards;
-    const found1 = rewards1.find(f97098);
+    const found1 = rewards1.find(f97914);
     let type1;
     if (found1 != null) {
       type1 = found1.type;
@@ -293,7 +293,7 @@ export function isCollectibleQuestRewardPermanentWithPremiumSubscription(config)
     if (tmp11 != null) {
       expirationMode1 = tmp11.expirationMode;
     }
-    hasItem = expirationMode1 === tmp3(9969).QuestRewardExpirationMode.PREMIUM_PERMANENT;
+    hasItem = expirationMode1 === tmp3(9782).QuestRewardExpirationMode.PREMIUM_PERMANENT;
   }
   return hasItem;
 }
@@ -341,7 +341,7 @@ export function getQuestOrbMultiplier(config) {
 }
 export function getQuestOrbRewardQuantityForUser(config, stateFromStores) {
   const rewards = config.rewardsConfig.rewards;
-  const found = rewards.find(f97103);
+  const found = rewards.find(f97919);
   if (null == found) {
     return null;
   } else if (null == stateFromStores) {
@@ -350,7 +350,7 @@ export function getQuestOrbRewardQuantityForUser(config, stateFromStores) {
     const rewards1 = config.rewardsConfig.rewards;
     const obj2 = QuestOrbMultiplierHooks;
     const questOrbMultiplierEligibilityForUser = obj2.getQuestOrbMultiplierEligibilityForUser(stateFromStores);
-    const found1 = rewards1.find(f97101);
+    const found1 = rewards1.find(f97917);
     let premiumOrbQuantity;
     const tmp5 = require;
     if (found1 != null) {
@@ -359,7 +359,7 @@ export function getQuestOrbRewardQuantityForUser(config, stateFromStores) {
     const tmp3 = null != premiumOrbQuantity && premiumOrbQuantity > 0;
     if (tmp3) {
       let orbQuantity;
-      const tmp5Result = tmp5(9971);
+      const tmp5Result = tmp5(9784);
       if (tmp5Result.shouldReceiveQuestOrbMultiplier(questOrbMultiplierEligibilityForUser)) {
         let orbQuantity2 = found.premiumOrbQuantity;
         if (orbQuantity2 == null) {

@@ -1,24 +1,24 @@
-// Module ID: 7519
-// Function ID: 7520
+// Module ID: 7418
+// Function ID: 7419
 // Name: GuildOnboardingUtils
-// Dependencies: [4950, 7520, 5031, 4972, 5033, 7514, 1071, 5019, 504, 1406, 7186, 7515, 5038, 1256, 558, 2154, 6447, 2]
+// Dependencies: [5035, 7419, 5116, 5057, 5118, 7413, 1071, 5104, 504, 1407, 6730, 7414, 5123, 1257, 558, 2158, 7552, 2]
 // Exports: getApplicationConnectionState, getChannelCoverageForOnboarding, getChattableDefaultChannels, getMinimumSetOfDefaultChannelIds, getProviderConnectionState, getSelectedChannelIds, getSelectedRoleIds, isBlockedByOnboarding, isChattableChannelId, isGuildOnboardingSettingsAvailable, showRulesInOnboarding, useChannelCoverageForOnboarding, useChattableDefaultChannels, useGuildOnboardingSettingsAvailable, useIsChattableChannel
 
-// Module 7519 (GuildOnboardingUtils)
+// Module 7418 (GuildOnboardingUtils)
 import shallowEqualDefault from "shallowEqual" /* 558 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import FlagUtilsAll from "FlagUtils" /* 1406 */;
-import StringUtils from "StringUtils" /* 2154 */;
-import GuildMemberConstants from "GuildMemberConstants" /* 5019 */;
-import GuildChannelStore2 from "GuildChannelStore" /* 5031 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5038 */;
-import isRoleRequiredDefault from "isRoleRequired" /* 7186 */;
-import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 7514 */;
-import DefaultChannelUtils from "DefaultChannelUtils" /* 7515 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7520 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import PermissionStore from "PermissionStore" /* 5033 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import FlagUtilsAll from "FlagUtils" /* 1407 */;
+import StringUtils from "StringUtils" /* 2158 */;
+import GuildMemberConstants from "GuildMemberConstants" /* 5104 */;
+import GuildChannelStore2 from "GuildChannelStore" /* 5116 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5123 */;
+import isRoleRequiredDefault from "isRoleRequired" /* 6730 */;
+import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 7413 */;
+import DefaultChannelUtils from "DefaultChannelUtils" /* 7414 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7419 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -28,7 +28,7 @@ let _require, application_id, authStore, navigation, provider_id, set;
 
 let closure_12;
 let unpackModuleId;
-const f91679 = (isCategory) => {
+const f92589 = (isCategory) => {
   const isCategoryResult = isCategory.isCategory();
   const tmp2 = !isCategoryResult && !isCategory.isThread() && !isRoleRequiredDefault(isCategory);
   return tmp2;
@@ -168,7 +168,7 @@ export function isBlockedByOnboarding(guild, selfMember) {
             const tmp2 = importAll;
             const tmp4 = GuildMemberFlags;
             if (hasFlagResult) {
-              const tmp2Result = tmp2(1406);
+              const tmp2Result = tmp2(1407);
               hasFlagResult = !tmp2Result.hasFlag(num, tmp4.COMPLETED_ONBOARDING);
             }
             return hasFlagResult;
@@ -210,7 +210,7 @@ export function getChannelCoverageForOnboarding(guildId, arr, defaultChannelIds)
     });
   });
   const item1 = defaultChannelIds.forEach((item) => set.add(item));
-  const found = mapped.filter(f91679);
+  const found = mapped.filter(f92589);
   const items = [
     found.filter((id) => {
       let hasItem = set.has(id.id);
@@ -253,7 +253,7 @@ export function useChannelCoverageForOnboarding(arg0, arr, arr2) {
     });
   });
   const item1 = arr2.forEach((item) => set.add(item));
-  const found = mapped.filter(f91679);
+  const found = mapped.filter(f92589);
   const items1 = [
     found.filter((id) => {
       let hasItem = set.has(id.id);

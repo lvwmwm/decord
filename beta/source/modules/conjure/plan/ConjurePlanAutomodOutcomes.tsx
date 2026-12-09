@@ -1,14 +1,14 @@
-// Module ID: 18882
-// Function ID: 18883
+// Module ID: 19239
+// Function ID: 19240
 // Name: ConjurePlanAutomodOutcomes
-// Dependencies: [5015, 1112, 4284, 7125, 2]
+// Dependencies: [5100, 1113, 4338, 6667, 2]
 // Exports: groupPlanAutomodExamples, planAutomodReasonText, renderPlanAutomodExampleContent
 
-// Module 18882 (ConjurePlanAutomodOutcomes)
-import intl7 from "intl" /* 1112 */;
-import _modDef4284 from "module_4284" /* 4284 */;
-import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5015 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 7125 */;
+// Module 19239 (ConjurePlanAutomodOutcomes)
+import intl7 from "intl" /* 1113 */;
+import _modDef4338 from "module_4338" /* 4338 */;
+import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5100 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6667 */;
 import size from "module_2" /* 2 */;
 
 const getFriendlyDurationString = GuildDisableCommunicationConstants.getFriendlyDurationString;
@@ -16,28 +16,28 @@ let obj = {
   alert: {
     label() {
       const intl = intl7.intl;
-      return intl.string(_modDef4284.Vi4cjL);
+      return intl.string(_modDef4338.Vi4cjL);
     },
     blockedStyle: false
   },
   block: {
     label() {
       const intl = intl7.intl;
-      return intl.string(_modDef4284.YdnZ8q);
+      return intl.string(_modDef4338.YdnZ8q);
     },
     blockedStyle: true
   },
   timeout: {
     label() {
       const intl = intl7.intl;
-      return intl.string(_modDef4284.QGrx9O);
+      return intl.string(_modDef4338.QGrx9O);
     },
     blockedStyle: true
   },
   allow: {
     label() {
       const intl = intl7.intl;
-      return intl.string(_modDef4284.RGzFNK);
+      return intl.string(_modDef4338.RGzFNK);
     },
     blockedStyle: false
   }
@@ -46,21 +46,21 @@ let obj2 = {
   blocked: {
     label() {
       const intl = intl7.intl;
-      return intl.string(_modDef4284.YdnZ8q);
+      return intl.string(_modDef4338.YdnZ8q);
     },
     tone: "red"
   },
   alert: {
     label() {
       const intl = intl7.intl;
-      return intl.string(_modDef4284["8ockl9"]);
+      return intl.string(_modDef4338["8ockl9"]);
     },
     tone: "blurple"
   },
   allowed: {
     label() {
       const intl = intl7.intl;
-      return intl.string(_modDef4284.RGzFNK);
+      return intl.string(_modDef4338.RGzFNK);
     },
     tone: "green"
   }
@@ -93,25 +93,25 @@ export function planAutomodReasonText(example) {
       if (null == tmp6) {
         let formatToPlainStringResult;
         if (timeout_seconds % c6 === 0) {
-          const intl6 = tmp2(1112).intl;
+          const intl6 = tmp2(1113).intl;
           const obj2 = { weeks: timeout_seconds / tmp10 };
-          formatToPlainStringResult = intl6.formatToPlainString(tmp2(1112).t.EmoBD2, obj2);
+          formatToPlainStringResult = intl6.formatToPlainString(tmp2(1113).t.EmoBD2, obj2);
         } else if (timeout_seconds % 86400 === 0) {
-          const intl5 = tmp2(1112).intl;
+          const intl5 = tmp2(1113).intl;
           const obj3 = { days: timeout_seconds / 86400 };
-          formatToPlainStringResult = intl5.formatToPlainString(tmp2(1112).t["k2UNz+"], obj3);
+          formatToPlainStringResult = intl5.formatToPlainString(tmp2(1113).t["k2UNz+"], obj3);
         } else if (timeout_seconds % 3600 === 0) {
-          const intl4 = tmp2(1112).intl;
+          const intl4 = tmp2(1113).intl;
           const obj4 = { hours: timeout_seconds / 3600 };
-          formatToPlainStringResult = intl4.formatToPlainString(tmp2(1112).t.xCjYxK, obj4);
+          formatToPlainStringResult = intl4.formatToPlainString(tmp2(1113).t.xCjYxK, obj4);
         } else if (timeout_seconds % 60 === 0) {
-          const intl3 = tmp2(1112).intl;
+          const intl3 = tmp2(1113).intl;
           const obj5 = { mins: timeout_seconds / 60 };
-          formatToPlainStringResult = intl3.formatToPlainString(tmp2(1112).t.opVZ9q, obj5);
+          formatToPlainStringResult = intl3.formatToPlainString(tmp2(1113).t.opVZ9q, obj5);
         } else {
-          const intl2 = tmp2(1112).intl;
+          const intl2 = tmp2(1113).intl;
           const obj = { secs: timeout_seconds };
-          formatToPlainStringResult = intl2.formatToPlainString(tmp2(1112).t["4zv/jq"], obj);
+          formatToPlainStringResult = intl2.formatToPlainString(tmp2(1113).t["4zv/jq"], obj);
         }
         tmp6 = formatToPlainStringResult;
       }

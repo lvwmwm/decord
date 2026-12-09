@@ -1,28 +1,28 @@
-// Module ID: 1257
-// Function ID: 1258
+// Module ID: 1258
+// Function ID: 1259
 // Name: AnalyticsUtils
-// Dependencies: [109, 19, 1258, 1362, 1071, 1364, 1365, 1366, 1372, 1265, 1373, 1243, 572, 1374, 1112, 7, 1270, 2, 1376]
+// Dependencies: [109, 19, 1259, 1363, 1071, 1365, 1366, 1367, 1373, 1266, 1374, 1244, 572, 1375, 1113, 7, 1271, 2, 1377]
 // Exports: addExtraAnalyticsDecorator, clearAnalyticsEventsRecording, debugLogEvent, expandLocation, getAnalyticsEventsRecording, getNewAnalyticsLoadId, isGameApplicationType, setUTMContext, startRecordingAnalyticsEvents, stopRecordingAnalyticsEvents, trackNetworkAction
 
-// Module 1257 (AnalyticsUtils)
+// Module 1258 (AnalyticsUtils)
 import LogAggregatorAll from "LogAggregator" /* 7 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import intl from "intl" /* 1112 */;
-import SentryUtilsDefault from "SentryUtils" /* 1243 */;
-import v1 from "v1" /* 1270 */;
-import AccessibilityConstants from "AccessibilityConstants" /* 1364 */;
-import ApplicationConstants from "ApplicationConstants" /* 1365 */;
-import utils_GlobalUtils from "utils/GlobalUtils" /* 1372 */;
-import CommonSentryInitUtils from "CommonSentryInitUtils" /* 1373 */;
-import ProcessUtilsDefault from "ProcessUtils" /* 1374 */;
-import utils_AnalyticsSchemaAll from "utils/AnalyticsSchema" /* 1376 */;
+import intl from "intl" /* 1113 */;
+import SentryUtilsDefault from "SentryUtils" /* 1244 */;
+import v1 from "v1" /* 1271 */;
+import AccessibilityConstants from "AccessibilityConstants" /* 1365 */;
+import ApplicationConstants from "ApplicationConstants" /* 1366 */;
+import utils_GlobalUtils from "utils/GlobalUtils" /* 1373 */;
+import CommonSentryInitUtils from "CommonSentryInitUtils" /* 1374 */;
+import ProcessUtilsDefault from "ProcessUtils" /* 1375 */;
+import utils_AnalyticsSchemaAll from "utils/AnalyticsSchema" /* 1377 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
-import ImpressionStore from "ImpressionStore" /* 1258 */;
-import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1362 */;
+import ImpressionStore from "ImpressionStore" /* 1259 */;
+import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1363 */;
 import Constants from "Constants" /* 1071 */;
-import shim from "shim" /* 1366 */;
-import AnalyticsUtils_mod from "discord_common/AnalyticsUtils" /* 1265 */;
+import shim from "shim" /* 1367 */;
+import AnalyticsUtils_mod from "discord_common/AnalyticsUtils" /* 1266 */;
 import size from "module_2" /* 2 */;
 
 let AnalyticEvents;

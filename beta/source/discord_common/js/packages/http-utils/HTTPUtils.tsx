@@ -1,24 +1,24 @@
-// Module ID: 1286
-// Function ID: 1287
+// Module ID: 1287
+// Function ID: 1288
 // Name: HTTPUtils
-// Dependencies: [4, 1287, 559, 1339, 1340, 2, 1341, 1342]
+// Dependencies: [4, 1288, 559, 1340, 1341, 2, 1342, 1343]
 // Exports: getAPIBaseURL, getRateLimitFloorMs, isRateLimitedStatus, makeRateLimitedResponse, parseRetryAfter, rejectWithMigratedError, setAwaitOnline, setRejectWithMigratedError, setRequestPatch
 
-// Module 1286 (HTTPUtils)
+// Module 1287 (HTTPUtils)
 import logger_Logger from "logger/Logger" /* 4 */;
 import BackoffDefault from "Backoff" /* 559 */;
-import RequestDefault from "Request" /* 1287 */;
-import V8APIError from "V8APIError" /* 1339 */;
-import convertSkemaError from "convertSkemaError" /* 1340 */;
-import stringifyErrors from "stringifyErrors" /* 1341 */;
-import discord_common_V6OrEarlierAPIError from "discord_common/V6OrEarlierAPIError" /* 1342 */;
+import RequestDefault from "Request" /* 1288 */;
+import V8APIError from "V8APIError" /* 1340 */;
+import convertSkemaError from "convertSkemaError" /* 1341 */;
+import stringifyErrors from "stringifyErrors" /* 1342 */;
+import discord_common_V6OrEarlierAPIError from "discord_common/V6OrEarlierAPIError" /* 1343 */;
 import size from "module_2" /* 2 */;
 
 let c0, dependencyMap, errors, importDefault;
 
 function sendRequest(method, signal, arg2, fn, fn2, cause) {
   let closure_2;
-  const f122880 = () => {
+  const f124372 = () => {
     promise = awaitOnline(url.url);
     return promise.then(() => obj6(closure_1_0, url, closure_1_2, closure_1_3, closure_1_4, closure_1_5));
   };
@@ -165,7 +165,7 @@ function sendRequest(method, signal, arg2, fn, fn2, cause) {
               }
               tmp.retried = num5 + 1;
               const backoff2 = tmp.backoff;
-              backoff2.fail(f122880);
+              backoff2.fail(f124372);
             } else {
               throw new TypeError("Trying to call a non-function");
             }
@@ -302,7 +302,7 @@ function sendRequest(method, signal, arg2, fn, fn2, cause) {
               }
               signal.retried = num2 + 1;
               const backoff2 = tmp.backoff;
-              backoff2.fail(f122880);
+              backoff2.fail(f124372);
             } else {
               throw new TypeError("Trying to call a non-function");
             }

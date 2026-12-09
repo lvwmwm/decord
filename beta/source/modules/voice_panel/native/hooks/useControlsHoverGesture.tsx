@@ -1,14 +1,14 @@
-// Module ID: 19548
-// Function ID: 19549
+// Module ID: 19913
+// Function ID: 19914
 // Name: useControlsHoverGesture
-// Dependencies: [19, 11850, 11848, 11849, 1655, 5361, 1708, 2]
+// Dependencies: [19, 11585, 11583, 11584, 1658, 6967, 1711, 2]
 // Exports: default
 
-// Module 19548 (useControlsHoverGesture)
-import _mod1708 from "module_1708" /* 1708 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5361 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11848 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11850 */;
+// Module 19913 (useControlsHoverGesture)
+import _mod1711 from "module_1711" /* 1711 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6967 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11583 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11585 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -46,7 +46,7 @@ export default function useControlsHoverGesture() {
     const items = [closure_6, connected, mode, VoicePanelModes, controlsSpecs, VoicePanelControlsModes, , , , , ];
     const onUpdate = Gesture.Hover().onUpdate;
     Gesture.Hover();
-    items[6] = _mod1708.scheduleOnRN;
+    items[6] = _mod1711.scheduleOnRN;
     items[7] = showControls;
     items[8] = sharedValue;
     items[9] = 500;

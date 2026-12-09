@@ -1,19 +1,17 @@
-// Module ID: 12586
-// Function ID: 12587
+// Module ID: 12432
+// Function ID: 12433
 // Name: MemberRolesList
-// Dependencies: [19, 17, 5007, 21, 5101, 504, 11501, 2]
+// Dependencies: [19, 17, 5092, 21, 5186, 504, 10719, 2]
 // Exports: default
 
-// Module 12586 (MemberRolesList)
+// Module 12432 (MemberRolesList)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import RolePillDefault from "RolePill" /* 11501 */;
+import RolePillDefault from "RolePill" /* 10719 */;
 import react from "react" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5007 */;
-import createStyles from "createStyles" /* 5101 */;
+import GuildRoleStore from "GuildRoleStore" /* 5092 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
-
-let tags;
 
 const View = react_native.View;
 const jsx = Fragment.jsx;
@@ -34,37 +32,10 @@ export default function MemberRolesList(userRoles) {
   const tmp2 = jsx;
   const tmp3 = View;
   if (null != userRoles) {
-    let num = 0;
     tmp2Result = tmp4;
     if (userRoles.length > 0) {
       const found = stateFromStores.filter((id) => userRoles.includes(id.id));
-      const sorted = found.sort((tags, tags2) => {
-        let num;
-        tags = tags.tags;
-        let guild_connections;
-        if (tags != null) {
-          guild_connections = tags.guild_connections;
-        }
-        tags2 = tags2.tags;
-        let guild_connections1;
-        if (tags2 != null) {
-          guild_connections1 = tags2.guild_connections;
-        }
-        if (null === guild_connections) {
-          let num2 = 0;
-          if (null === guild_connections) {
-            num2 = 0;
-            if (null !== guild_connections1) {
-              num2 = -1;
-            }
-          }
-          num = num2;
-        } else {
-          num = 1;
-        }
-        return num;
-      });
-      const obj2 = { style: items1, children: sorted.map((role) => jsx(RolePillDefault, { role, guildId: guild.id }, role.id)) };
+      const obj2 = { style: items1, children: found.map((role) => jsx(RolePillDefault, { role, guildId: guild.id }, role.id)) };
       items1 = [tmp.wrapper, style];
       tmp2Result = tmp2(tmp3, obj2);
     }

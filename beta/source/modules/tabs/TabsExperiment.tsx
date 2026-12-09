@@ -1,18 +1,15 @@
-// Module ID: 11597
-// Function ID: 11598
+// Module ID: 13774
+// Function ID: 13775
 // Name: TabsExperiment
-// Dependencies: [1452, 1360, 2]
+// Dependencies: [1454, 1361, 2]
 // Exports: getTabsExperimentEnabled, useTabsExperimentEnabled
 
-// Module 11597 (TabsExperiment)
-import utils_PlatformUtils from "utils/PlatformUtils" /* 1360 */;
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 13774 (TabsExperiment)
+import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
-let obj2;
-let obj = { name: "2026-07-desktop-channel-tabs", kind: "user", defaultConfig: { enabled: false, newTabExperience: "popout", newTabPopoutRowStyle: "two_line" }, variations: obj2 };
-obj2 = { 1: null, 2: { enabled: true, newTabExperience: "popout", newTabPopoutRowStyle: "two_line" }, 3: { enabled: true, newTabExperience: "friends", newTabPopoutRowStyle: "two_line" }, 4: { enabled: true, newTabExperience: "quickswitcher", newTabPopoutRowStyle: "two_line" } };
-obj2[4] = { enabled: true, newTabExperience: "popout", newTabPopoutRowStyle: "quickswitcher" };
+let obj = { name: "2026-12-desktop-channel-tabs", kind: "user", defaultConfig: { enabled: false, newTabExperience: "popout" }, variations: { 0: { enabled: false, newTabExperience: "popout" }, 1: { enabled: true, newTabExperience: "popout" }, 2: { enabled: true, newTabExperience: "friends" } } };
 const apexExperiment = ApexExperiment.createApexExperiment(obj);
 const result = size.fileFinishedImporting("modules/tabs/TabsExperiment.tsx");
 

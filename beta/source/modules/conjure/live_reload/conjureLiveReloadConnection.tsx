@@ -1,32 +1,27 @@
-// Module ID: 7779
-// Function ID: 7780
+// Module ID: 7824
+// Function ID: 7825
 // Name: conjureLiveReloadConnection
-// Dependencies: [572, 7731, 2]
+// Dependencies: [572, 7761, 2]
 // Exports: sendLiveReload
 
-// Module 7779 (conjureLiveReloadConnection)
+// Module 7824 (conjureLiveReloadConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7731 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7761 */;
 import size from "module_2" /* 2 */;
 
 let obj = {
   live_reload(enabled, projectId) {
     let error;
-    let phase;
     let step;
     projectId = projectId.projectId;
-    const obj = { type: "CONJURE_LIVE_RELOAD_SET", projectId, enabled: enabled.enabled, error, phase, step, background: true === enabled.background };
+    const obj = { type: "CONJURE_LIVE_RELOAD_SET", projectId, enabled: enabled.enabled, error, phase: null, step, background: true === enabled.background };
     error = enabled.error;
     const dispatch = DispatcherDefault.dispatch;
     DispatcherDefault;
     if (error == null) {
       error = null;
     }
-    phase = enabled.phase;
-    if (phase == null) {
-      phase = null;
-    }
-    step = enabled.step;
+    ({ phase: obj.phase, step } = enabled);
     if (step == null) {
       step = null;
     }

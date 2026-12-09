@@ -1,17 +1,17 @@
-// Module ID: 11676
-// Function ID: 11677
+// Module ID: 14751
+// Function ID: 14752
 // Name: OrbCheckoutModal
-// Dependencies: [19, 1071, 1082, 21, 11677, 6173, 11680, 11682, 9955, 9317, 1257, 6188, 7946, 7948, 11683, 38, 1270, 11684, 1112, 7249, 11686, 2]
+// Dependencies: [19, 1071, 1082, 21, 14752, 5707, 14754, 14756, 9767, 10233, 1258, 5755, 7983, 7985, 12243, 38, 1271, 14757, 1113, 6828, 12044, 2]
 // Exports: default
 
-// Module 11676 (OrbCheckoutModal)
+// Module 14751 (OrbCheckoutModal)
 import Constants2 from "Constants" /* 1082 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import Stack_Stack from "Stack/Stack" /* 6173 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
-import VirtualCurrencyUtils from "VirtualCurrencyUtils" /* 9955 */;
-import OrbCheckoutModalContext from "OrbCheckoutModalContext" /* 11677 */;
-import OrbCheckoutModalComponents from "OrbCheckoutModalComponents" /* 11680 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import Stack_Stack from "Stack/Stack" /* 5707 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
+import VirtualCurrencyUtils from "VirtualCurrencyUtils" /* 9767 */;
+import OrbCheckoutModalContext from "OrbCheckoutModalContext" /* 14752 */;
+import OrbCheckoutModalComponents from "OrbCheckoutModalComponents" /* 14754 */;
 import "react";
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
@@ -40,12 +40,12 @@ function OrbCheckoutModalContent(orbBalance) {
   const tmp4 = authStore2;
   if (tmp5) {
     const obj2 = { error: orbCheckoutErrorMessage };
-    tmp5 = unpackModuleId(tmp(11680).OrbCheckoutErrorCard, obj2);
+    tmp5 = unpackModuleId(tmp(14754).OrbCheckoutErrorCard, obj2);
   }
   const items = [tmp5, , ];
   const obj3 = { skuId, orbPriceAmount };
   orbPriceAmount = undefined;
-  const OrbCheckoutOrderSummary = tmp(11680).OrbCheckoutOrderSummary;
+  const OrbCheckoutOrderSummary = tmp(14754).OrbCheckoutOrderSummary;
   if (orbProductContext != null) {
     orbPriceAmount = orbProductContext.orbPriceAmount;
   }

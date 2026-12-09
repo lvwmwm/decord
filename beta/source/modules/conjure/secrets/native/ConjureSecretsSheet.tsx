@@ -1,21 +1,21 @@
-// Module ID: 18789
-// Function ID: 18790
+// Module ID: 19146
+// Function ID: 19147
 // Name: ConjureSecretsSheet
-// Dependencies: [5, 32, 19, 17, 7751, 7768, 21, 5101, 575, 8545, 504, 7596, 18589, 18719, 18790, 1112, 4284, 5784, 18608, 7604, 7565, 7605, 5692, 7538, 5699, 18591, 18609, 2]
+// Dependencies: [5, 32, 19, 17, 7800, 7813, 21, 5186, 575, 8801, 504, 7643, 18954, 19078, 19147, 1113, 4338, 5900, 18973, 7651, 7595, 7652, 5708, 7568, 5722, 18956, 18974, 2]
 // Exports: default
 
-// Module 18789 (ConjureSecretsSheet)
+// Module 19146 (ConjureSecretsSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7751 */;
-import conjureSetupForm from "conjureSetupForm" /* 18589 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7800 */;
+import conjureSetupForm from "conjureSetupForm" /* 18954 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 7768 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 7813 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let c4, closure_2, dependencyMap;
@@ -23,13 +23,13 @@ let c4, closure_2, dependencyMap;
 let c10;
 let c9;
 let tmp6;
-const intl8 = tmp6(1112);
-const Text_Text = tmp6(5692);
-const components_Button_Button = tmp6(5699);
-const common_SafeAreaView = tmp6(7538);
-const BottomSheetTitleHeader2 = tmp6(7565);
-const ActionSheet2 = tmp6(7604);
-const ActionSheetCloseButton = tmp6(7605);
+const intl8 = tmp6(1113);
+const Text_Text = tmp6(5708);
+const components_Button_Button = tmp6(5722);
+const common_SafeAreaView = tmp6(7568);
+const BottomSheetTitleHeader2 = tmp6(7595);
+const ActionSheet2 = tmp6(7651);
+const ActionSheetCloseButton = tmp6(7652);
 let react = react_mod;
 const View = react_native.View;
 const sendUserMessage = ConjureConnectionStore.sendUserMessage;
@@ -252,7 +252,7 @@ export default function ConjureSecretsSheet(arg0) {
   };
   let tmp = request;
   let tmp2 = dependencyMap;
-  let tmp3 = request(8545)();
+  let tmp3 = request(8801)();
   const height = tmp3.height;
   let num = 0;
   ({ ref, onLayout } = tmp3);
@@ -398,7 +398,7 @@ export default function ConjureSecretsSheet(arg0) {
   let tmp20 = loading;
   let obj2 = { ref: ref1, startExpanded: true, keyboardShouldPersistTaps: "always", header: loading(BottomSheetTitleHeader, obj3), footer: tmp21(tmp22, obj6), children: tmp21(tmp22, obj10) };
   const ActionSheet = ActionSheet2.ActionSheet;
-  obj3 = { title: intl.string(tmp(4284).TuMGZp), subtitle: intl2.formatToPlainString(tmp(4284).hoevP8, obj4), trailing: loading(ActionSheetCloseButton.ActionSheetCloseButton, obj5) };
+  obj3 = { title: intl.string(tmp(4338).TuMGZp), subtitle: intl2.formatToPlainString(tmp(4338).hoevP8, obj4), trailing: loading(ActionSheetCloseButton.ActionSheetCloseButton, obj5) };
   BottomSheetTitleHeader = BottomSheetTitleHeader2.BottomSheetTitleHeader;
   intl = intl8.intl;
   intl2 = intl8.intl;
@@ -424,7 +424,7 @@ export default function ConjureSecretsSheet(arg0) {
   let obj8 = { bottom: true, children: tmp20(Button, obj9) };
   const SafeAreaPaddingView = common_SafeAreaView.SafeAreaPaddingView;
   obj9 = {
-    text: intl3.string(tmp(4284).DUdtms),
+    text: intl3.string(tmp(4338).DUdtms),
     variant: "primary",
     loading,
     disabled: found.length <= 0,
@@ -441,7 +441,7 @@ export default function ConjureSecretsSheet(arg0) {
     tmp20Result3 = null;
     if ("" !== request.note) {
       let obj11 = { text: request.note, variant: "body-sm/normal", color: "text-default", shortLinks: true };
-      tmp20Result3 = tmp20(tmp(18591), obj11);
+      tmp20Result3 = tmp20(tmp(18956), obj11);
     }
   }
   items2 = [tmp20Result3, , , ];
@@ -449,11 +449,11 @@ export default function ConjureSecretsSheet(arg0) {
   if (copy_values.length > 0) {
     let obj12 = { style: tmp4Result.step, children: items4 };
     const obj13 = { style: tmp4Result.stepHeader, children: items3 };
-    const obj14 = { variant: "heading-sm/semibold", children: intl4.string(tmp(4284)["6sN6pA"]) };
+    const obj14 = { variant: "heading-sm/semibold", children: intl4.string(tmp(4338)["6sN6pA"]) };
     const Heading = Text_Text.Heading;
     intl4 = intl8.intl;
     items3 = [tmp20(Heading, obj14), ];
-    const obj15 = { variant: "body-xs/normal", color: "text-muted", children: intl5.string(tmp(4284).u0vpJw) };
+    const obj15 = { variant: "body-xs/normal", color: "text-muted", children: intl5.string(tmp(4338).u0vpJw) };
     const Text2 = Text_Text.Text;
     intl5 = intl8.intl;
     items3[1] = tmp20(Text2, obj15);
@@ -497,19 +497,19 @@ export default function ConjureSecretsSheet(arg0) {
     tmp21Result = tmp21(tmp22, obj12);
   }
   items2[1] = tmp21Result;
-  const tmpResult = tmp(18609);
+  const tmpResult = tmp(18974);
   const intl6 = intl8.intl;
   let string = intl6.string;
   if (copy_values.length > 0) {
-    ekefN9 = tmp(4284).ekefN9;
+    ekefN9 = tmp(4338).ekefN9;
   } else {
-    ekefN9 = tmp(4284)["xEfQj/"];
+    ekefN9 = tmp(4338)["xEfQj/"];
   }
   const obj16 = { title: string(ekefN9), children: mapped1 };
   items2[2] = tmp20(tmpResult, obj16);
   let tmp20Result4 = null;
   if (tmp13) {
-    const obj17 = { variant: "body-xs/normal", color: "text-feedback-critical", children: intl7.string(tmp(4284).IrMuew) };
+    const obj17 = { variant: "body-xs/normal", color: "text-feedback-critical", children: intl7.string(tmp(4338).IrMuew) };
     const Text3 = Text_Text.Text;
     intl7 = intl8.intl;
     tmp20Result4 = tmp20(Text3, obj17);

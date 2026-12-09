@@ -1,18 +1,19 @@
-// Module ID: 1449
-// Function ID: 1450
+// Module ID: 1451
+// Function ID: 1452
 // Name: ImageLoaderUtils
-// Dependencies: [32, 5, 1071, 1450, 1456, 559, 1480, 1490, 1381, 1493, 1451, 2024, 12, 2]
+// Dependencies: [32, 5, 1071, 1452, 1458, 559, 1482, 1492, 1382, 1495, 1496, 1453, 2027, 12, 2]
 // Exports: getBestMediaProxySize, getImageSrc, isImageLoaded, loadImage
 
-// Module 1449 (ImageLoaderUtils)
+// Module 1451 (ImageLoaderUtils)
 import _modDef12 from "module_12" /* 12 */;
-import URLUtilsDefault from "URLUtils" /* 1381 */;
-import AttachmentImageLadderExperiment from "AttachmentImageLadderExperiment" /* 1450 */;
-import AttachmentImageLadder from "AttachmentImageLadder" /* 1451 */;
-import LRUCacheDefault from "LRUCache" /* 1456 */;
-import _modDef1490 from "module_1490" /* 1490 */;
-import ImageUtils from "ImageUtils" /* 1493 */;
-import react_nativeDefault from "react-native" /* 2024 */;
+import URLUtilsDefault from "URLUtils" /* 1382 */;
+import AttachmentImageLadderExperiment from "AttachmentImageLadderExperiment" /* 1452 */;
+import AttachmentImageLadder from "AttachmentImageLadder" /* 1453 */;
+import LRUCacheDefault from "LRUCache" /* 1458 */;
+import _modDef1492 from "module_1492" /* 1492 */;
+import MediaAnimationUtils from "MediaAnimationUtils" /* 1495 */;
+import ImageUtils from "ImageUtils" /* 1496 */;
+import react_nativeDefault from "react-native" /* 2027 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
@@ -26,7 +27,7 @@ function handleImageLoad(arg0, callbacks, arg2) {
   let c0 = true;
   let closure_1 = callbacks;
   callbacks = callbacks.callbacks;
-  closure_10.del(callbacks.url);
+  closure_8.del(callbacks.url);
   if (null != callbacks) {
     const item = callbacks.forEach((fn) => fn(c0, size));
   }
@@ -41,7 +42,7 @@ function getSrcWithWidthAndHeight(quality) {
   let targetWidth;
   let tmp10;
   let tmp11;
-  let tmp17Result2;
+  let tmp15Result4;
   let tmp6;
   let tmp7;
   let width;
@@ -80,7 +81,7 @@ function getSrcWithWidthAndHeight(quality) {
     if (!obj.isDiscordCdnUrl(src)) {
       let tmp5 = _slicedToArray(src.split("?"), 2);
       [tmp6, tmp7] = tmp5;
-      const tmp2Result = _modDef1490;
+      const tmp2Result = _modDef1492;
       const parsed = tmp2Result.parse(tmp7);
       delete tmp8[""];
       const items = [tmp6, parsed];
@@ -93,34 +94,36 @@ function getSrcWithWidthAndHeight(quality) {
         tmp11.quality = quality;
       }
       if (flag) {
-        flag = flag2;
-      }
-      if (flag) {
-        const isMatch = re7.test(src) || re8.test(src);
-        flag = isMatch;
+        const obj3 = MediaAnimationUtils;
+        flag = obj3.needsAnimatedMediaProxyParam(src, flag2);
       }
       if (flag) {
         tmp11.animated = true;
+        const obj4 = MediaAnimationUtils;
+        if (obj4.needsAnimatedWebPFormat(src)) {
+          tmp11.format = "webp";
+        }
       }
-      if (re8.test(src)) {
+      const IMAGE_AVIF_RE = MediaAnimationUtils.IMAGE_AVIF_RE;
+      if (IMAGE_AVIF_RE.test(src)) {
         tmp11.format = "webp";
       }
       const size1 = { width: targetWidth, height: targetHeight, maxWidth: maxHeight, maxHeight };
-      const obj3 = ImageUtils;
-      ({ width, height } = obj3.fit(size1));
-      obj3.fit(size1);
+      const tmp15Result = ImageUtils;
+      ({ width, height } = tmp15Result.fit(size1));
+      tmp15Result.fit(size1);
       if (width !== sourceWidth) {
-        const tmp20 = getAttachmentLadderConfig("ImageLoaderUtils.getSrcWithWidthAndHeight");
+        const tmp18 = getAttachmentLadderConfig("ImageLoaderUtils.getSrcWithWidthAndHeight");
         size = { width, height };
-        if (null != tmp20) {
-          const obj2 = { targetWidth: width, targetHeight: height, sourceWidth, sourceHeight, maxUpscale: tmp17Result2.getSnapDownMaxUpscale(tmp20, react_nativeDefault()), ladder: tmp20.ladder };
+        if (null != tmp18) {
+          const obj2 = { targetWidth: width, targetHeight: height, sourceWidth, sourceHeight, maxUpscale: tmp15Result4.getSnapDownMaxUpscale(tmp18, react_nativeDefault()), ladder: tmp18.ladder };
           const snapAttachmentDimensions = AttachmentImageLadder.snapAttachmentDimensions;
           AttachmentImageLadder;
-          tmp17Result2 = AttachmentImageLadder;
+          tmp15Result4 = AttachmentImageLadder;
           size = snapAttachmentDimensions(obj2);
         }
-        const tmp22 = size.width === sourceWidth && size.height === sourceHeight;
-        if (!tmp22) {
+        const tmp20 = size.width === sourceWidth && size.height === sourceHeight;
+        if (!tmp20) {
           tmp11.width = size.width | 0;
           tmp11.height = size.height | 0;
         }
@@ -128,8 +131,8 @@ function getSrcWithWidthAndHeight(quality) {
       let text = tmp10;
       const tmp2Result3 = _modDef12;
       if (!tmp2Result3.isEmpty(tmp11)) {
-        _modDef1490;
-        text = `${tmp10}?${obj8.stringify(tmp11)}`;
+        _modDef1492;
+        text = `${tmp10}?${obj10.stringify(tmp11)}`;
       }
       return text;
     }
@@ -137,22 +140,20 @@ function getSrcWithWidthAndHeight(quality) {
   return src;
 }
 ({ NOOP: hasOwnProperty, MEDIA_PROXY_MAX_TARGET_RESOLUTION: metroRequire } = Constants);
-const re7 = /\.webp($|\?|#)/i;
-const re8 = /\.avif($|\?|#)/i;
-let closure_9 = [16, 20, 22, 24, 28, 32, 40, 44, 48, 56, 60, 64, 80, 96, 100, 128, 160, 240, 256, 300, 320, 480, 512, 600, 640, 1024, 1280, 1536, 2048, 3072, 4096];
+let closure_7 = [16, 20, 22, 24, 28, 32, 40, 44, 48, 56, 60, 64, 80, 96, 100, 128, 160, 240, 256, 300, 320, 480, 512, 600, 640, 1024, 1280, 1536, 2048, 3072, 4096];
 const tmp3 = new LRUCacheDefault({ max: 1000 });
-let closure_10 = tmp3;
+let closure_8 = tmp3;
 let size = size_mod;
 let result = size.fileFinishedImporting("modules/image_upload/ImageLoaderUtils.tsx");
 
 export const getDevicePixelRatio = react_nativeDefault;
 export function isImageLoaded(arg0) {
-  const value = closure_10.get(arg0);
+  const value = closure_8.get(arg0);
   return null != value && value.loaded;
 }
 export function loadImage(url, bind) {
   let image;
-  const f122917 = async (arg0, value) => {
+  const f124409 = async (arg0, value) => {
     let c2;
     let closure_1;
     let tmp;
@@ -225,14 +226,14 @@ export function loadImage(url, bind) {
                 let tmp12 = backoff;
                 let tmp13 = tmp;
                 let tmp14 = closure_129_2;
-                let failResult = closure_129_2.fail(f141905);
+                let failResult = closure_129_2.fail(f143696);
               } else {
                 let tmp7 = tmp;
-                let tmp8 = closure_1_11;
+                let tmp8 = closure_1_9;
                 let tmp9 = closure_129_0;
                 let tmp10 = closure_129_1;
                 let flag = true;
-                let tmp11 = closure_1_11(true, closure_129_0, closure_129_1);
+                let tmp11 = closure_1_9(true, closure_129_0, closure_129_1);
               }
               let num4 = 3;
               c3 = 3;
@@ -248,14 +249,14 @@ export function loadImage(url, bind) {
     }
   };
   let closure_0 = url;
-  let obj = closure_10;
-  let value = closure_10.get(url);
+  let obj = closure_8;
+  let value = closure_8.get(url);
   let obj3 = value;
   if (null != value) {
     let fn;
     if (value.loaded) {
       if (null != bind) {
-        const obj2 = image(1480);
+        const obj2 = image(1482);
         const awaitOnlineResult = obj2.awaitOnline();
         awaitOnlineResult.then(() => {
           let url;
@@ -293,7 +294,7 @@ export function loadImage(url, bind) {
       obj3.backoff = tmp4;
     }
     backoff = obj3.backoff;
-    image.onerror = _asyncToGenerator(f122917);
+    image.onerror = _asyncToGenerator(f124409);
     image.onload = () => {
       let callbacks;
       let url;
@@ -304,7 +305,7 @@ export function loadImage(url, bind) {
       let c0 = false;
       ({ callbacks, url } = backoff);
       const size = { url, loaded: true, width: image.width, height: image.height };
-      const result = closure_2_10.set(url, size);
+      const result = closure_2_8.set(url, size);
       if (null != callbacks) {
         const item = callbacks.forEach((fn) => fn(c0, size));
       }
@@ -349,7 +350,7 @@ export function getBestMediaProxySize(size, arg1) {
     flag = false;
   }
   if (flag) {
-    const found = closure_9.filter((item) => item <= closure_0);
+    const found = closure_7.filter((item) => item <= closure_0);
     const arr = found.pop();
     if (null != arr) {
       if (size / arr <= 1.25) {
@@ -357,7 +358,7 @@ export function getBestMediaProxySize(size, arg1) {
       }
     }
   }
-  let found1 = closure_9.find((item) => closure_0 <= item);
+  let found1 = closure_7.find((item) => closure_0 <= item);
   if (found1 == null) {
     found1 = arr2[arr2.length - 1];
   }

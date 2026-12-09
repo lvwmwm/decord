@@ -1,42 +1,38 @@
-// Module ID: 4919
-// Function ID: 4920
+// Module ID: 5003
+// Function ID: 5004
 // Name: CodeSplittingUtils
-// Dependencies: [32, 19, 21, 4920, 2]
-// Exports: LazyLibrary, makeLazy, makeLazyWithPreload
+// Dependencies: [32, 19, 21, 5004, 2]
+// Exports: LazyLibrary, loaderMaker, makeLazy, makeLazyWithPreload
 
-// Module 4919 (CodeSplittingUtils)
-import importWithRetry from "importWithRetry" /* 4920 */;
+// Module 5003 (CodeSplittingUtils)
+import Fragment from "Fragment" /* 21 */;
+import importWithRetry from "importWithRetry" /* 5004 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import Fragment from "Fragment" /* 21 */;
 import size_mod from "module_2" /* 2 */;
 
-let closure_3, first, merged1, obj1, obj6, obj7, str2, str3, tmp, tmp10, tmp11, tmp12, tmp14, tmp14Result, tmp14Result1, tmp3, tmp5, tmp6, tmp7;
+let closure_3, first, merged1, obj1, obj6, obj7, str2, tmp, tmp10, tmp11, tmp13, tmp13Result, tmp13Result1, tmp4, tmp5, tmp6, tmp9;
 
-let closure_4;
-let hasOwnProperty;
 let _slicedToArray = _slicedToArray_mod;
 let react = react_mod;
-({ jsx: closure_4, Fragment: hasOwnProperty } = Fragment);
-function loaderMaker() {
+const jsx = Fragment.jsx;
+let size = size_mod;
+const result = size.fileFinishedImporting("../discord_common/js/packages/code-splitting/CodeSplittingUtils.tsx");
+for (const key10027 in importWithRetry) {
+  exports[key10027] = importWithRetry[key10027];
+  continue;
+}
+
+export function loaderMaker() {
   let str = arg0;
   if (arg0 === undefined) {
     str = "transparent";
   }
   return () => {
-    const obj = { style: size };
     size = { position: "absolute", width: "100%", height: "100%", backgroundColor: str };
-    return React3("div", obj);
+    return <div style={size} />;
   };
 }
-let size = size_mod;
-const result = size.fileFinishedImporting("../discord_common/js/packages/code-splitting/CodeSplittingUtils.tsx");
-for (const key10029 in importWithRetry) {
-  exports[key10029] = importWithRetry[key10029];
-  continue;
-}
-
-export { loaderMaker };
 export function makeLazy(memo) {
   let createPromise;
   let name;
@@ -54,23 +50,18 @@ export function makeLazy(memo) {
   });
   class Wrapper {
     constructor(arg0) {
-      let obj3;
       let tmpResult;
       const Suspense = react.Suspense;
       if (null != _slicedToArray) {
         tmpResult = tmp2();
-      } else if (typeof loaderMaker === "function") {
+      } else {
         const transparent = "transparent";
         const obj = { style: size };
         size = { position: "absolute", width: "100%", height: "100%", backgroundColor: "transparent" };
         tmpResult = tmp("div", obj);
-      } else {
-        throw new TypeError("Trying to call a non-function");
       }
-      const obj2 = { fallback: tmpResult, children: React3(closure_4, obj3) };
-      obj3 = {};
       const merged = Object.assign(arg0);
-      return React3(Suspense, obj2);
+      return <Suspense fallback={tmpResult}>{null}</Suspense>;
     }
   }
   let memoResult = Wrapper;
@@ -88,7 +79,7 @@ export function makeLazyWithPreload(arg0) {
   let memo;
   let name;
   let webpackId;
-  const f123725 = (result) => {
+  const f125218 = (result) => {
     closure_4 = result.default;
     return result;
   };
@@ -104,7 +95,7 @@ export function makeLazyWithPreload(arg0) {
       const obj2 = { createPromise: require, webpackId: dependencyMap };
       const obj = importWithRetry;
       const importWithRetryResult = obj.importWithRetry(obj2);
-      closure_3 = importWithRetryResult.then(f123725);
+      closure_3 = importWithRetryResult.then(f125218);
     }
     return closure_3;
   });
@@ -113,44 +104,38 @@ export function makeLazyWithPreload(arg0) {
       tmp = closure_3;
       first = closure_2(closure_3.useState(() => closure_1_4), 1)[0];
       if (null != first) {
-        tmp10 = jsx;
+        tmp9 = jsx;
         obj1 = {};
-        tmp11 = obj1;
-        tmp12 = arg0;
+        tmp10 = obj1;
+        tmp11 = arg0;
         merged = Object.assign(arg0);
-        tmp14Result1 = jsx(first, obj1);
+        tmp13Result1 = jsx(first, obj1);
       } else {
-        tmp14 = jsx;
+        tmp13 = jsx;
         Suspense = tmp.Suspense;
         if (null != renderLoader) {
-          tmp14Result = renderLoader();
+          tmp13Result = renderLoader();
         } else {
-          tmp3 = loaderMaker;
-          if (typeof loaderMaker === "function") {
-            str = "transparent";
-            transparent = "transparent";
-            obj = { style: null };
-            size = { position: "absolute", width: "100%", height: "100%", backgroundColor: null };
-            size.backgroundColor = "transparent";
-            obj.style = size;
-            str2 = "div";
-            tmp14Result = tmp14("div", obj);
-          } else {
-            str3 = "Trying to call a non-function";
-            throw new TypeError("Trying to call a non-function");
-          }
+          str = "transparent";
+          transparent = "transparent";
+          obj = { style: null };
+          size = { position: "absolute", width: "100%", height: "100%", backgroundColor: null };
+          size.backgroundColor = "transparent";
+          obj.style = size;
+          str2 = "div";
+          tmp13Result = tmp13("div", obj);
         }
         obj6 = { fallback: null, children: null };
-        obj6.fallback = tmp14Result;
-        tmp5 = closure_5;
+        obj6.fallback = tmp13Result;
+        tmp4 = closure_5;
         obj7 = {};
-        tmp6 = obj7;
-        tmp7 = arg0;
+        tmp5 = obj7;
+        tmp6 = arg0;
         merged1 = Object.assign(arg0);
-        obj6.children = tmp14(closure_5, obj7);
-        tmp14Result1 = tmp14(Suspense, obj6);
+        obj6.children = tmp13(closure_5, obj7);
+        tmp13Result1 = tmp13(Suspense, obj6);
       }
-      return tmp14Result1;
+      return tmp13Result1;
     }
   }
   let memoResult = Wrapper;
@@ -166,7 +151,7 @@ export function makeLazyWithPreload(arg0) {
       const obj2 = { createPromise: require, webpackId: dependencyMap };
       const obj = importWithRetry;
       const importWithRetryResult = obj.importWithRetry(obj2);
-      closure_3 = importWithRetryResult.then(f123725);
+      closure_3 = importWithRetryResult.then(f125218);
     }
   };
   return memoResult;
@@ -189,6 +174,5 @@ export function LazyLibrary(arg0) {
     const importWithRetryResult = obj.importWithRetry(obj2);
     importWithRetryResult.then((result) => closure_1_2(result.default));
   }, []);
-  let obj = { children: null == tmp2 ? renderFallback() : render(tmp2) };
-  return closure_4(closure_5, obj);
+  return null == tmp2 ? renderFallback() : render(tmp2);
 }

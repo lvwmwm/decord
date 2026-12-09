@@ -1,10 +1,10 @@
-// Module ID: 18744
-// Function ID: 18745
+// Module ID: 19106
+// Function ID: 19107
 // Name: conjureTipImpressions
 // Dependencies: [2]
 // Exports: conjureTipShownAt, countOwnMessagesSince, isConjureTipCoolingDown, recordConjureTipImpression
 
-// Module 18744 (conjureTipImpressions)
+// Module 19106 (conjureTipImpressions)
 import size from "module_2" /* 2 */;
 
 const map = new Map();
@@ -16,18 +16,18 @@ export function conjureTipShownAt(arg0, id) {
 export function recordConjureTipImpression(arg0, id, timestamp) {
   const result = map.set("" + arg0 + ":" + id, timestamp);
 }
-export function countOwnMessagesSince(arr, conjureTipShownAtResult, stateFromStores) {
-  let diff = arr.length - 1;
+export function countOwnMessagesSince(arg0, conjureTipShownAtResult, arg2) {
+  let diff = arg0.length - 1;
   let num = 0;
   if (0 <= diff) {
     let num2 = 0;
     num = 0;
-    if (arr[diff].created_at > conjureTipShownAtResult) {
+    if (arg0[diff].created_at > conjureTipShownAtResult) {
       while (true) {
-        let tmp2 = arr[diff];
+        let tmp2 = arg0[diff];
         let tmp3 = "user" !== tmp2.role;
         if (!tmp3) {
-          let tmp6 = null != tmp2.user_id && tmp2.user_id !== stateFromStores;
+          let tmp6 = null != tmp2.user_id && tmp2.user_id !== arg2;
           tmp3 = tmp6;
         }
         let sum = num2;
@@ -42,7 +42,7 @@ export function countOwnMessagesSince(arr, conjureTipShownAtResult, stateFromSto
           diff = diff1;
           num2 = sum;
           num = sum;
-          if (arr[diff1].created_at <= conjureTipShownAtResult) {
+          if (arg0[diff1].created_at <= conjureTipShownAtResult) {
             break;
           }
         }

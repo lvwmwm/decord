@@ -1,29 +1,29 @@
-// Module ID: 11531
-// Function ID: 11532
+// Module ID: 10769
+// Function ID: 10770
 // Name: conjurePublishConnection
-// Dependencies: [5, 2166, 6992, 7764, 572, 11532, 7731, 11536, 11537, 2121, 11534, 11540, 7765, 11541, 11545, 2]
-// Exports: draftPatchNotes, failPendingSafetyRecheck, forgetClearedSafetyRecheck, parseSafetyRecheck, preparePublish, publishProject, publishStateFromFrame, recordPatchNotesSent, rejectPendingPublish, requestConjureSafetyRecheck, requestPublishOptions
+// Dependencies: [5, 2170, 5370, 7765, 572, 10770, 7761, 10774, 10775, 2124, 10772, 10778, 7766, 10779, 10783, 2]
+// Exports: draftPatchNotes, failPendingSafetyRecheck, forgetClearedSafetyRecheck, isPublishPending, parseSafetyRecheck, preparePublish, publishProject, recordPatchNotesSent, rejectPendingPublish, requestConjureSafetyRecheck, requestPublishOptions
 
-// Module 11531 (conjurePublishConnection)
+// Module 10769 (conjurePublishConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7731 */;
-import conjureViewsStatus from "conjureViewsStatus" /* 7765 */;
-import conjureDevicePermissions from "conjureDevicePermissions" /* 11534 */;
-import conjureVoiceChannelPin from "conjureVoiceChannelPin" /* 11540 */;
-import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 11541 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 11545 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7761 */;
+import conjureViewsStatus from "conjureViewsStatus" /* 7766 */;
+import conjureDevicePermissions from "conjureDevicePermissions" /* 10772 */;
+import conjureVoiceChannelPin from "conjureVoiceChannelPin" /* 10778 */;
+import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 10779 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10783 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2166 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6992 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7764 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7765 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, paths;
 
 let tmp;
-const requestConjureDevicePermissionsDefault = tmp(11532);
-const f100496 = () => {
+const requestConjureDevicePermissionsDefault = tmp(10770);
+const f99317 = () => {
   const safetyRecheck = ConjurePublishStatusStore.getSafetyRecheck(projectId);
   let status;
   if (safetyRecheck != null) {
@@ -38,7 +38,7 @@ const f100496 = () => {
     const obj4 = map;
     if ("pending" === obj2.status) {
       const _setTimeout = setTimeout;
-      const result = obj4.set(tmp, setTimeout(f100496, 180000));
+      const result = obj4.set(tmp, setTimeout(f99317, 180000));
     }
     const obj3 = { type: "CONJURE_PROJECT_SAFETY_RECHECK", projectId, recheck: obj2 };
     const obj = DispatcherDefault;
@@ -129,7 +129,7 @@ let obj2 = {
         }
         if ("pending" === status1) {
           const _setTimeout = setTimeout;
-          const result = obj6.set(projectId, setTimeout(f100496, 180000));
+          const result = obj6.set(projectId, setTimeout(f99317, 180000));
         }
         const obj10 = { type: "CONJURE_PROJECT_SAFETY_RECHECK", projectId, recheck: obj2 };
         const obj3 = DispatcherDefault;
@@ -307,107 +307,79 @@ let obj2 = {
       dispatch(obj2);
     }
   },
-  publish_status(publish_state, projectId) {
-    let str;
+  publish_status(publishState, projectId) {
+    let flatMapResult;
+    let found;
+    let found1;
+    let found2;
+    let obj2;
+    let obj3;
+    let published_at;
+    let published_revision;
+    let tmp3;
     projectId = projectId.projectId;
-    DispatcherDefault;
-    let obj = { type: "CONJURE_PROJECT_PUBLISH_STATUS_UPDATE", projectId, publishState: null, surface: null, previewAppChannels: null, newAppChannels: null, previewDevicePermissions: null, publishedRevision: null, publishedAt: null, publishing: null, patchNotesSent: null, newUiUnpublished: null, safetyHold: null, voiceChannelPin: null, views: null };
-    if (typeof publish_state.publish_state === "string") {
-      let found;
-      let found1;
-      let found2;
-      if ("" !== publish_state.publish_state) {
-        str = publish_state.publish_state;
+    const tmp2 = DispatcherDefault;
+    let obj = { type: "CONJURE_PROJECT_PUBLISH_STATUS_UPDATE", projectId, publishState: publishState.publish_state, surface: tmp3, previewAppChannels: found, newAppChannels: found1, previewDevicePermissions: found2, publishedRevision: published_revision, publishedAt: published_at, publishing: true === publishState.publishing, patchNotesSent: flatMapResult, newUiUnpublished: true === publishState.new_ui_unpublished, safetyHold: true === publishState.safety_hold, voiceChannelPin: obj2.parseVoiceChannelPinOutcome(publishState.voice_channel_pin), views: obj3.parseConjureViewsStatus(publishState) };
+    const surface = publishState.surface;
+    tmp3 = null;
+    const dispatch = tmp2.dispatch;
+    if (null != surface) {
+      tmp3 = null;
+      if (set1.has(surface)) {
+        tmp3 = surface;
       }
-      obj.publishState = str;
-      const surface = publish_state.surface;
-      let tmp5 = null;
-      if (null != surface) {
-        tmp5 = null;
-        if (set1.has(surface)) {
-          tmp5 = surface;
+    }
+    if (Array.isArray(publishState.preview_app_channels)) {
+      const preview_app_channels = publishState.preview_app_channels;
+      found = preview_app_channels.filter((item) => typeof item === "string");
+    } else {
+      found = [];
+    }
+    if (Array.isArray(publishState.new_app_channels)) {
+      const new_app_channels = publishState.new_app_channels;
+      found1 = new_app_channels.filter((item) => typeof item === "string");
+    } else {
+      found1 = [];
+    }
+    if (Array.isArray(publishState.preview_device_permissions)) {
+      const prop = publishState.preview_device_permissions;
+      found2 = prop.filter(conjureDevicePermissions.isConjureDevicePermissionName);
+    } else {
+      found2 = [];
+    }
+    published_revision = null;
+    if (typeof publishState.published_revision === "number") {
+      published_revision = publishState.published_revision;
+    }
+    published_at = null;
+    if (typeof publishState.published_at === "string") {
+      published_at = publishState.published_at;
+    }
+    flatMapResult = undefined;
+    if (Array.isArray(publishState.patch_notes_sent)) {
+      const patch_notes_sent = publishState.patch_notes_sent;
+      flatMapResult = patch_notes_sent.flatMap((published_revision) => {
+        published_revision = undefined;
+        if (published_revision != null) {
+          published_revision = published_revision.published_revision;
         }
-      }
-      obj.surface = tmp5;
-      const _Array = Array;
-      if (Array.isArray(publish_state.preview_app_channels)) {
-        const preview_app_channels = publish_state.preview_app_channels;
-        found = preview_app_channels.filter((item) => typeof item === "string");
-      } else {
-        found = [];
-      }
-      obj.previewAppChannels = found;
-      const _Array2 = Array;
-      if (Array.isArray(publish_state.new_app_channels)) {
-        const new_app_channels = publish_state.new_app_channels;
-        found1 = new_app_channels.filter((item) => typeof item === "string");
-      } else {
-        found1 = [];
-      }
-      obj.newAppChannels = found1;
-      const _Array3 = Array;
-      if (Array.isArray(publish_state.preview_device_permissions)) {
-        const prop = publish_state.preview_device_permissions;
-        found2 = prop.filter(conjureDevicePermissions.isConjureDevicePermissionName);
-      } else {
-        found2 = [];
-      }
-      obj.previewDevicePermissions = found2;
-      let published_revision = null;
-      if (typeof publish_state.published_revision === "number") {
-        published_revision = publish_state.published_revision;
-      }
-      obj.publishedRevision = published_revision;
-      let published_at = null;
-      if (typeof publish_state.published_at === "string") {
-        published_at = publish_state.published_at;
-      }
-      obj.publishedAt = published_at;
-      obj.publishing = true === publish_state.publishing;
-      const _Array4 = Array;
-      let flatMapResult;
-      if (Array.isArray(publish_state.patch_notes_sent)) {
-        const patch_notes_sent = publish_state.patch_notes_sent;
-        flatMapResult = patch_notes_sent.flatMap((published_revision) => {
-          published_revision = undefined;
-          if (published_revision != null) {
-            published_revision = published_revision.published_revision;
-          }
-          if (typeof published_revision === "number") {
-            if (typeof published_revision.guild_id === "string") {
-              if (typeof published_revision.channel_id === "string") {
-                if (typeof published_revision.message_id === "string") {
-                  const obj = { publishedRevision: null, guildId: null, channelId: null, messageId: null };
-                  ({ published_revision: obj.publishedRevision, guild_id: obj.guildId, channel_id: obj.channelId, message_id: obj.messageId } = published_revision);
-                  const items = [obj];
-                }
-                return [];
+        if (typeof published_revision === "number") {
+          if (typeof published_revision.guild_id === "string") {
+            if (typeof published_revision.channel_id === "string") {
+              if (typeof published_revision.message_id === "string") {
+                const obj = { publishedRevision: null, guildId: null, channelId: null, messageId: null };
+                ({ published_revision: obj.publishedRevision, guild_id: obj.guildId, channel_id: obj.channelId, message_id: obj.messageId } = published_revision);
+                const items = [obj];
               }
+              return [];
             }
           }
-        });
-      }
-      obj.patchNotesSent = flatMapResult;
-      obj.newUiUnpublished = true === publish_state.new_ui_unpublished;
-      obj.safetyHold = true === publish_state.safety_hold;
-      const obj2 = conjureVoiceChannelPin;
-      obj.voiceChannelPin = obj2.parseVoiceChannelPinOutcome(publish_state.voice_channel_pin);
-      const obj3 = conjureViewsStatus;
-      obj.views = obj3.parseConjureViewsStatus(publish_state);
-      tmp3(obj);
+        }
+      });
     }
-    if (true !== publish_state.published) {
-      let str2 = "nothing_built";
-      if (true === publish_state.has_unpublished_changes) {
-        str2 = "not_live";
-      }
-      str = str2;
-    } else {
-      str = "live_current";
-      if (true === publish_state.has_unpublished_changes) {
-        str = "live_outdated";
-      }
-    }
+    obj2 = conjureVoiceChannelPin;
+    obj3 = conjureViewsStatus;
+    dispatch(obj);
   },
   publish_result(ok, projectId) {
     let name;
@@ -531,7 +503,7 @@ export function failPendingSafetyRecheck(projectId) {
     const obj4 = map;
     if ("pending" === obj2.status) {
       const _setTimeout = setTimeout;
-      const result = obj4.set(projectId, setTimeout(f100496, 180000));
+      const result = obj4.set(projectId, setTimeout(f99317, 180000));
     }
     const obj3 = { type: "CONJURE_PROJECT_SAFETY_RECHECK", projectId, recheck: obj2 };
     const obj = DispatcherDefault;
@@ -570,7 +542,7 @@ export function requestConjureSafetyRecheck(projectId) {
     map.delete(projectId);
     if ("pending" === tmp3.status) {
       let _setTimeout = setTimeout;
-      let result = obj.set(projectId, setTimeout(f100496, 180000));
+      let result = obj.set(projectId, setTimeout(f99317, 180000));
     }
     let obj2 = DispatcherDefault;
     let obj3 = { type: "CONJURE_PROJECT_SAFETY_RECHECK", projectId, recheck: tmp3 };
@@ -770,6 +742,9 @@ export function recordPatchNotesSent(projectId, sent, source_sha) {
   } catch (err) {
   }
 }
+export function isPublishPending(arg0) {
+  return map1.has(arg0);
+}
 export function rejectPendingPublish(projectId, arg1) {
   const obj = DispatcherDefault;
   const obj2 = { type: "CONJURE_PROJECT_PUBLISH_APPROVAL", projectId, approvalUrl: null };
@@ -802,27 +777,6 @@ export function rejectPendingPublish(projectId, arg1) {
   }
 }
 export { rejectPendingPatchNotesDraft };
-export function publishStateFromFrame(publish_state) {
-  let str;
-  if (typeof publish_state.publish_state === "string") {
-    if ("" !== publish_state.publish_state) {
-      str = publish_state.publish_state;
-    }
-    return str;
-  }
-  if (true !== publish_state.published) {
-    let str2 = "nothing_built";
-    if (true === publish_state.has_unpublished_changes) {
-      str2 = "not_live";
-    }
-    str = str2;
-  } else {
-    str = "live_current";
-    if (true === publish_state.has_unpublished_changes) {
-      str = "live_outdated";
-    }
-  }
-}
 export function requestPublishOptions(id) {
   let closure_0 = id;
   const promise = new Promise(function(resolve, reject) {

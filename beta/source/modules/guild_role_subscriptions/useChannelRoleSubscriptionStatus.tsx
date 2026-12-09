@@ -1,14 +1,14 @@
-// Module ID: 7139
-// Function ID: 7140
+// Module ID: 6681
+// Function ID: 6682
 // Name: useChannelRoleSubscriptionStatus
-// Dependencies: [5005, 4950, 5033, 1071, 504, 2]
+// Dependencies: [5090, 5035, 5118, 1071, 504, 2]
 // Exports: default
 
-// Module 7139 (useChannelRoleSubscriptionStatus)
+// Module 6681 (useChannelRoleSubscriptionStatus)
 import Constants from "Constants" /* 1071 */;
-import GatedChannelStore from "GatedChannelStore" /* 5005 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import PermissionStore from "PermissionStore" /* 5033 */;
+import GatedChannelStore from "GatedChannelStore" /* 5090 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

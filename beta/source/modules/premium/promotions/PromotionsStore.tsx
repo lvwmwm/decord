@@ -1,30 +1,30 @@
-// Module ID: 9220
-// Function ID: 9221
+// Module ID: 9559
+// Function ID: 9560
 // Name: PromotionsStore
-// Dependencies: [2190, 1232, 9221, 1388, 1389, 9222, 9269, 2162, 9270, 12, 504, 9223, 9224, 9280, 9281, 572, 2]
+// Dependencies: [2195, 1233, 9560, 1389, 1390, 9561, 9608, 2166, 9609, 12, 504, 9562, 9563, 9619, 9620, 572, 2]
 
-// Module 9220 (PromotionsStore)
+// Module 9559 (PromotionsStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MarketingSurfaceTypeUtils from "MarketingSurfaceTypeUtils" /* 9223 */;
-import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9270 */;
-import selectActiveMarketingComponentDefault from "selectActiveMarketingComponent" /* 9280 */;
-import filterActiveMarketingComponentsUnprioritizedDefault from "filterActiveMarketingComponentsUnprioritized" /* 9281 */;
-import LocaleStore from "LocaleStore" /* 2190 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
-import PromotionRecord from "PromotionRecord" /* 9221 */;
-import UserStore from "UserStore" /* 1388 */;
-import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1389 */;
-import MarketingComponentRecord from "MarketingComponentRecord" /* 9222 */;
-import FunctionUtils from "FunctionUtils" /* 2162 */;
+import MarketingSurfaceTypeUtils from "MarketingSurfaceTypeUtils" /* 9562 */;
+import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9609 */;
+import selectActiveMarketingComponentDefault from "selectActiveMarketingComponent" /* 9619 */;
+import filterActiveMarketingComponentsUnprioritizedDefault from "filterActiveMarketingComponentsUnprioritized" /* 9620 */;
+import LocaleStore from "LocaleStore" /* 2195 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
+import PromotionRecord from "PromotionRecord" /* 9560 */;
+import UserStore from "UserStore" /* 1389 */;
+import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1390 */;
+import MarketingComponentRecord from "MarketingComponentRecord" /* 9561 */;
+import FunctionUtils from "FunctionUtils" /* 2166 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let closure_22, hasBogoReward;
 
 let tmp;
-const MarketingSurfaceType = tmp(9224);
+const MarketingSurfaceType = tmp(9563);
 function createEmptyPromotionsByType() {
   return { [closure_1_0(closure_1_2[6]).PromotionTypes.THIRD_PARTY]: {}, [closure_1_0(closure_1_2[6]).PromotionTypes.BOGO]: {}, [closure_1_0(closure_1_2[6]).PromotionTypes.THIRD_PARTY_DIRECT_FULFILLMENT]: {}, [closure_1_0(closure_1_2[6]).PromotionTypes.MARKETING_MOMENT]: {}, [closure_1_0(closure_1_2[6]).PromotionTypes.THIRD_PARTY_INBOUND]: {}, [closure_1_0(closure_1_2[6]).PromotionTypes.THIRD_PARTY_OUTBOUND]: {}, [closure_1_0(closure_1_2[6]).PromotionTypes.GIFT_PROMOTION]: {}, [closure_1_0(closure_1_2[6]).PromotionTypes.THIRD_PARTY_OUTBOUND_RECURRING]: {} };
 }

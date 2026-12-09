@@ -4,4 +4,4 @@
 
 // Module 1313
 
-export default Function.prototype.apply;
+export default Function.prototype.call;

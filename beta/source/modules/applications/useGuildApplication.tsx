@@ -1,14 +1,14 @@
-// Module ID: 20270
-// Function ID: 20271
+// Module ID: 20644
+// Function ID: 20645
 // Name: useGuildApplication
-// Dependencies: [5, 32, 19, 2166, 504, 7029, 5850, 2]
+// Dependencies: [5, 32, 19, 2170, 504, 7611, 5861, 2]
 // Exports: default
 
-// Module 20270 (useGuildApplication)
+// Module 20644 (useGuildApplication)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2166 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

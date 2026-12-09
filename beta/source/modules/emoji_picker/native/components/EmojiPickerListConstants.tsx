@@ -1,10 +1,10 @@
-// Module ID: 9599
-// Function ID: 9600
+// Module ID: 11022
+// Function ID: 11023
 // Name: EmojiPickerListConstants
-// Dependencies: [1228, 2]
+// Dependencies: [1229, 2]
 
-// Module 9599 (EmojiPickerListConstants)
-import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1228 */;
+// Module 11022 (EmojiPickerListConstants)
+import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1229 */;
 import size from "module_2" /* 2 */;
 
 const result = 2 * ExpressionPickerConstants.PADDING_VERTICAL;

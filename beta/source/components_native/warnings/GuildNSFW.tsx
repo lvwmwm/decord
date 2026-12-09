@@ -1,17 +1,17 @@
-// Module ID: 11845
-// Function ID: 11846
+// Module ID: 11580
+// Function ID: 11581
 // Name: GuildNSFW
-// Dependencies: [109, 19, 4972, 21, 504, 6891, 7049, 7928, 6886, 1112, 11846, 2]
+// Dependencies: [109, 19, 5057, 21, 504, 5850, 6580, 7975, 5844, 1113, 11581, 2]
 // Exports: default
 
-// Module 11845 (GuildNSFW)
+// Module 11580 (GuildNSFW)
 import Fragment from "Fragment" /* 21 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 7049 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7928 */;
-import GatedContentDefault from "GatedContent" /* 11846 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6580 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7975 */;
+import GatedContentDefault from "GatedContent" /* 11581 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4972 */;
+import GuildStore from "GuildStore" /* 5057 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -55,7 +55,7 @@ export default function GuildNSFW(channelId) {
       channelId.onReturnToSafety();
     }
   }
-  intl = tmp(1112).intl;
+  intl = tmp(1113).intl;
   if (require("AgeVerificationAnalyticsUtils").NsfwSpaceWarningModalType.NSFW_CHANNEL_AGE_VERIFY !== modalType) {
     if (require("AgeVerificationAnalyticsUtils").NsfwSpaceWarningModalType.GUILD_LARGE_SERVER !== modalType) {
       if (require("AgeVerificationAnalyticsUtils").NsfwSpaceWarningModalType.NSFW_CHANNEL_UNDERAGE === modalType) {

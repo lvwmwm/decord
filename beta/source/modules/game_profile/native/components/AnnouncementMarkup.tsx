@@ -1,19 +1,19 @@
-// Module ID: 14265
-// Function ID: 14266
+// Module ID: 9451
+// Function ID: 9452
 // Name: AnnouncementMarkup
-// Dependencies: [19, 21, 1380, 12, 6177, 7125, 2070, 14266, 14270, 1243, 6180, 2]
+// Dependencies: [19, 21, 1381, 12, 5741, 6667, 2073, 8500, 8521, 1244, 5744, 2]
 // Exports: default
 
-// Module 14265 (AnnouncementMarkup)
+// Module 9451 (AnnouncementMarkup)
 import Fragment from "Fragment" /* 21 */;
-import SentryUtilsDefault from "SentryUtils" /* 1243 */;
-import _modDef2070 from "module_2070" /* 2070 */;
-import CustomMarkup from "CustomMarkup" /* 6177 */;
-import Spoiler from "Spoiler" /* 6180 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 7125 */;
-import parseNativeMarkupDefault from "parseNativeMarkup" /* 14270 */;
+import SentryUtilsDefault from "SentryUtils" /* 1244 */;
+import _modDef2073 from "module_2073" /* 2073 */;
+import CustomMarkup from "CustomMarkup" /* 5741 */;
+import Spoiler from "Spoiler" /* 5744 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6667 */;
+import parseNativeMarkupDefault from "parseNativeMarkup" /* 8521 */;
 import react from "react" /* 19 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
 import module_12_mod from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 
@@ -34,7 +34,7 @@ let closure_7 = module_12.once(() => {
 });
 module_12 = module_12_mod;
 let closure_8 = module_12.once(() => {
-  const obj = _modDef2070;
+  const obj = _modDef2073;
   return obj.outputFor(closure_6(), "react");
 });
 const result = size.fileFinishedImporting("modules/game_profile/native/components/AnnouncementMarkup.tsx");

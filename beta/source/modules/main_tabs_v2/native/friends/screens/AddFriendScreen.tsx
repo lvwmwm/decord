@@ -1,20 +1,20 @@
-// Module ID: 19169
-// Function ID: 19170
+// Module ID: 19530
+// Function ID: 19531
 // Name: AddFriendScreen
-// Dependencies: [32, 19, 17, 1388, 1071, 13739, 21, 5101, 575, 13741, 5157, 1257, 1112, 8749, 9062, 1380, 10651, 5692, 15326, 15327, 2]
+// Dependencies: [32, 19, 17, 1389, 1071, 13604, 21, 5186, 575, 13606, 5242, 1258, 1113, 8938, 9013, 1381, 10545, 5708, 15204, 15205, 2]
 // Exports: default
 
-// Module 19169 (AddFriendScreen)
+// Module 19530 (AddFriendScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import ContactSyncConstants from "ContactSyncConstants" /* 13739 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 13741 */;
+import ContactSyncConstants from "ContactSyncConstants" /* 13604 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 13606 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let currentUser, dependencyMap;
@@ -54,10 +54,10 @@ export default function AddFriendScreen(navigation) {
   const sourcePage = navigation.route.params.sourcePage;
   const tmp = closure_13();
   let tmp2 = dependencyMap;
-  let obj = navigation(13741);
+  let obj = navigation(13606);
   const contactSyncAccount = obj.useContactSyncAccount();
   const useState = react.useState;
-  let obj2 = navigation(13741);
+  let obj2 = navigation(13606);
   const tmp4 = callback(useState(!obj2.isContactSyncEnabled(contactSyncAccount)), 2);
   [tmp5, c2] = tmp4;
   callback = react.useCallback(() => {
@@ -107,22 +107,22 @@ export default function AddFriendScreen(navigation) {
       _undefined(tmp5);
     });
   }, items);
-  const items1 = [closure_10(contactSyncAccount(10651), { absolute: true }), ];
+  const items1 = [closure_10(contactSyncAccount(10545), { absolute: true }), ];
   let obj3 = { keyboardShouldPersistTaps: "handled", style: tmp.background, children: items2 };
-  let obj4 = { style: tmp.headerText, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.string(navigation(1112).t.GWMTSE) };
-  const Text = navigation(5692).Text;
-  intl = navigation(1112).intl;
+  let obj4 = { style: tmp.headerText, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.string(navigation(1113).t.GWMTSE) };
+  const Text = navigation(5708).Text;
+  intl = navigation(1113).intl;
   items2 = [closure_10(Text, obj4), , , ];
-  const obj5 = { style: tmp.subheaderText, variant: "body-sm/medium", color: "text-default", children: intl2.string(navigation(1112).t["Rn/sLl"]) };
-  const Text2 = navigation(5692).Text;
-  intl2 = navigation(1112).intl;
+  const obj5 = { style: tmp.subheaderText, variant: "body-sm/medium", color: "text-default", children: intl2.string(navigation(1113).t["Rn/sLl"]) };
+  const Text2 = navigation(5708).Text;
+  intl2 = navigation(1113).intl;
   items2[1] = closure_10(Text2, obj5);
   const obj6 = { style: tmp.input, autoFocusInput: false, sourcePage };
-  items2[2] = closure_10(contactSyncAccount(15326), obj6);
+  items2[2] = closure_10(contactSyncAccount(15204), obj6);
   const obj7 = { style: tmp.otherOptionsContainer, children: items3 };
-  const obj8 = { accessibilityRole: "header", variant: "body-sm/medium", color: "text-default", children: intl3.string(navigation(1112).t.dukg0Z) };
-  const Text3 = navigation(5692).Text;
-  intl3 = navigation(1112).intl;
+  const obj8 = { accessibilityRole: "header", variant: "body-sm/medium", color: "text-default", children: intl3.string(navigation(1113).t.dukg0Z) };
+  const Text3 = navigation(5708).Text;
+  intl3 = navigation(1113).intl;
   items3 = [closure_10(Text3, obj8), ];
   let tmp10Result = null;
   const tmp10 = closure_10;
@@ -132,7 +132,7 @@ export default function AddFriendScreen(navigation) {
   const tmp9 = closure_12;
   if (tmp5) {
     const obj9 = { style: tmp.rowContainer, location: "Add Friend Modal" };
-    tmp10Result = tmp10(tmp11(15327), obj9);
+    tmp10Result = tmp10(tmp11(15205), obj9);
   }
   const obj10 = { children: items1 };
   items3[1] = tmp10Result;

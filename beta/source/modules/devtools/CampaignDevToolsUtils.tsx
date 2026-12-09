@@ -1,24 +1,24 @@
-// Module ID: 9270
-// Function ID: 9271
+// Module ID: 9609
+// Function ID: 9610
 // Name: CampaignDevToolsUtils
-// Dependencies: [9222, 1390, 9271, 9274, 1235, 9225, 9275, 9276, 9277, 2110, 1112, 9224, 9278, 4934, 9279, 11, 9280, 9269, 2]
+// Dependencies: [9561, 1391, 9610, 9613, 1236, 9564, 9614, 9615, 9616, 2113, 1113, 9563, 9617, 5019, 9618, 11, 9619, 9608, 2]
 // Exports: campaignDetails, campaignDismissibleContents, campaignPreviewActions, campaignPromotionDismissalStatus, filterCampaigns, groupCampaignPreviewActions, groupCampaigns, resolveCampaignComponents, resolveCampaignPreviewComponents, serverCampaigns
 
-// Module 9270 (CampaignDevToolsUtils)
+// Module 9609 (CampaignDevToolsUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import intl from "intl" /* 1112 */;
-import ProtoUtils from "ProtoUtils" /* 1235 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import dismissible_content from "dismissible_content" /* 4934 */;
-import MarketingSurfaceType from "MarketingSurfaceType" /* 9224 */;
-import premium_marketing_component_properties from "premium_marketing_component_properties" /* 9225 */;
-import promotions_constants from "promotions/constants" /* 9269 */;
-import _extends from "_extends" /* 9271 */;
-import MarketingComponentPlatform from "MarketingComponentPlatform" /* 9274 */;
-import resolveLocalizedProperties2 from "resolveLocalizedProperties" /* 9275 */;
-import MarketingStringFormat from "MarketingStringFormat" /* 9278 */;
-import MobileBottomSheetDismissibleContent from "MobileBottomSheetDismissibleContent" /* 9279 */;
-import MarketingComponentRecord from "MarketingComponentRecord" /* 9222 */;
+import intl from "intl" /* 1113 */;
+import ProtoUtils from "ProtoUtils" /* 1236 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
+import dismissible_content from "dismissible_content" /* 5019 */;
+import MarketingSurfaceType from "MarketingSurfaceType" /* 9563 */;
+import premium_marketing_component_properties from "premium_marketing_component_properties" /* 9564 */;
+import promotions_constants from "promotions/constants" /* 9608 */;
+import _extends from "_extends" /* 9610 */;
+import MarketingComponentPlatform from "MarketingComponentPlatform" /* 9613 */;
+import resolveLocalizedProperties2 from "resolveLocalizedProperties" /* 9614 */;
+import MarketingStringFormat from "MarketingStringFormat" /* 9617 */;
+import MobileBottomSheetDismissibleContent from "MobileBottomSheetDismissibleContent" /* 9618 */;
+import MarketingComponentRecord from "MarketingComponentRecord" /* 9561 */;
 import size from "module_2" /* 2 */;
 
 let _require, dependencyMap, map1, premium_type, set, set2;
@@ -544,10 +544,12 @@ export function campaignDetails(found, stateFromStoresArray) {
     }
     continue;
   }
-  obj = { label: "Starts", value: campaignLocalDate(found.start_date) };
-  const items = [obj, { label: "Ends", value: campaignLocalDate(found.end_date) }, ];
+  obj = { label: "Campaign ID", value: found.id };
+  const items = [obj, { label: "Starts", value: campaignLocalDate(found.start_date) }, , ];
+  ({ label: "Starts", value: campaignLocalDate(found.start_date) });
+  items[2] = { label: "Ends", value: campaignLocalDate(found.end_date) };
   ({ label: "Ends", value: campaignLocalDate(found.end_date) });
-  items[2] = { label: "State", value: campaignStateLabel(found, timestamp) };
+  items[3] = { label: "State", value: campaignStateLabel(found, timestamp) };
   ({ label: "State", value: campaignStateLabel(found, timestamp) });
   if (null != found.localization_status) {
     let str = { 0: "Draft", 1: "Out for localization", 2: "Localized" }[found.localization_status];
@@ -555,8 +557,8 @@ export function campaignDetails(found, stateFromStoresArray) {
     if (str == null) {
       str = "Unknown";
     }
-    const obj4 = { label: "Localization", value: str };
-    push(obj4);
+    const obj5 = { label: "Localization", value: str };
+    push(obj5);
   }
   const push2 = items.push;
   let str2 = "Unavailable";
@@ -685,7 +687,7 @@ export function campaignPreviewActions(arr, stateFromStoresArray, found) {
               const self = this;
               const self2 = this;
               const date = new Date(tmp15);
-              toLocaleStringResult = date.toLocaleString(tmp(1112).intl.currentLocale, { year: "numeric", month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short" });
+              toLocaleStringResult = date.toLocaleString(tmp(1113).intl.currentLocale, { year: "numeric", month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short" });
             }
             str11 = toLocaleStringResult;
           }
@@ -713,7 +715,7 @@ export function campaignPreviewActions(arr, stateFromStoresArray, found) {
               const self3 = this;
               const self4 = this;
               const date1 = new Date(tmp22);
-              str8 = date1.toLocaleString(tmp(1112).intl.currentLocale, { year: "numeric", month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short" });
+              str8 = date1.toLocaleString(tmp(1113).intl.currentLocale, { year: "numeric", month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short" });
             }
             str10 = str8;
           }
@@ -750,7 +752,7 @@ export function campaignPreviewActions(arr, stateFromStoresArray, found) {
       let tmp29 = content;
       if ("" !== str16.trim()) {
         const tmpResult2 = MarketingStringFormat;
-        const result = tmpResult2.formatMarketingPlainString(str16, componentType.getFormatVariableValues(tmp(1112).intl.currentLocale));
+        const result = tmpResult2.formatMarketingPlainString(str16, componentType.getFormatVariableValues(tmp(1113).intl.currentLocale));
         if (result.ok) {
           content = result.content;
         }
@@ -1113,7 +1115,7 @@ export function serverCampaigns(arr, arg1, arg2) {
         let self2 = this;
         let date = new Date(tmp10);
         let tmp13 = date;
-        str9 = date.toLocaleString(tmp2(1112).intl.currentLocale, { year: "numeric", month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short" });
+        str9 = date.toLocaleString(tmp2(1113).intl.currentLocale, { year: "numeric", month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short" });
       }
       str8 = str9;
     }
@@ -1138,7 +1140,7 @@ export function serverCampaigns(arr, arg1, arg2) {
         let self3 = this;
         let self4 = this;
         let date1 = new Date(tmp18);
-        str10 = date1.toLocaleString(tmp2(1112).intl.currentLocale, { year: "numeric", month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short" });
+        str10 = date1.toLocaleString(tmp2(1113).intl.currentLocale, { year: "numeric", month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short" });
       }
       str7 = str10;
     }

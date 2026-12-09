@@ -1,56 +1,70 @@
-// Module ID: 20446
-// Function ID: 20447
+// Module ID: 20820
+// Function ID: 20821
 // Name: AVErrorContext
-// Dependencies: [2133, 5909, 5004, 8462, 5926, 6874, 2]
-// Exports: getCommonErrorContext, getStreamErrorContext, getVoiceChannelErrorContext
+// Dependencies: [2136, 5396, 5089, 5764, 5419, 5769, 5555, 2]
+// Exports: getStreamErrorContext, getVoiceChannelErrorContext
 
-// Module 20446 (AVErrorContext)
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5926 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 6874 */;
-import MediaEngineStore from "MediaEngineStore" /* 2133 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5909 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 8462 */;
+// Module 20820 (AVErrorContext)
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5419 */;
+import sanitizeAudioDeviceHardwareIdDefault from "sanitizeAudioDeviceHardwareId" /* 5555 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5769 */;
+import MediaEngineStore from "MediaEngineStore" /* 2136 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5764 */;
 import size from "module_2" /* 2 */;
 
+function getCommonErrorContext() {
+  let hardwareId;
+  let hardwareId1;
+  let name1;
+  let name2;
+  let tmp11;
+  let tmp9Result;
+  const inputDevices = MediaEngineStore.getInputDevices();
+  const tmp2 = inputDevices[MediaEngineStore.getInputDeviceId(MediaEngineStore)];
+  const outputDevices = MediaEngineStore.getOutputDevices();
+  const tmp4 = outputDevices[MediaEngineStore.getOutputDeviceId(MediaEngineStore)];
+  const videoDevices = MediaEngineStore.getVideoDevices();
+  const tmp6 = videoDevices[MediaEngineStore.getVideoDeviceId(MediaEngineStore)];
+  let name;
+  if (tmp6 != null) {
+    name = tmp6.name;
+  }
+  const obj = { videoDeviceName: name, audioInputDeviceName: name1, audioInputDeviceHardwareId: tmp11(hardwareId), audioOutputDeviceName: name2, audioOutputDeviceHardwareId: tmp9Result(hardwareId1) };
+  name1 = undefined;
+  if (tmp2 != null) {
+    name1 = tmp2.name;
+  }
+  hardwareId = undefined;
+  tmp11 = sanitizeAudioDeviceHardwareIdDefault;
+  if (tmp2 != null) {
+    hardwareId = tmp2.hardwareId;
+  }
+  name2 = undefined;
+  if (tmp4 != null) {
+    name2 = tmp4.name;
+  }
+  hardwareId1 = undefined;
+  tmp9Result = sanitizeAudioDeviceHardwareIdDefault;
+  if (tmp4 != null) {
+    hardwareId1 = tmp4.hardwareId;
+  }
+  return obj;
+}
 const result = size.fileFinishedImporting("modules/errors/av_errors/AVErrorContext.tsx");
 
 export function getVoiceChannelErrorContext() {
   let mediaSessionId;
-  let name1;
-  let name2;
-  let obj2;
   const voiceChannelId = SelectedChannelStore.getVoiceChannelId();
-  const obj = { channelId: voiceChannelId, mediaSessionId, rtcConnectionId: obj2.getRTCConnectionId(), mediaContext: BaseConnectionEvent.MediaEngineContextTypes.DEFAULT };
+  const obj = { channelId: voiceChannelId, mediaSessionId, rtcConnectionId: RTCConnectionStore.getRTCConnectionId(), mediaContext: BaseConnectionEvent.MediaEngineContextTypes.DEFAULT };
   mediaSessionId = RTCConnectionStore.getMediaSessionId();
-  const videoDevices = MediaEngineStore.getVideoDevices();
-  const tmp4 = videoDevices[MediaEngineStore.getVideoDeviceId(MediaEngineStore)];
-  let name;
-  obj2 = RTCConnectionStore;
-  if (tmp4 != null) {
-    name = tmp4.name;
-  }
-  const obj4 = { videoDeviceName: name, audioInputDeviceName: name1, audioOutputDeviceName: name2 };
-  const inputDevices = obj3.getInputDevices();
-  const tmp7 = inputDevices[MediaEngineStore.getInputDeviceId(MediaEngineStore)];
-  name1 = undefined;
-  if (tmp7 != null) {
-    name1 = tmp7.name;
-  }
-  const outputDevices = obj3.getOutputDevices();
-  const tmp10 = outputDevices[MediaEngineStore.getOutputDeviceId(MediaEngineStore)];
-  name2 = undefined;
-  if (tmp10 != null) {
-    name2 = tmp10.name;
-  }
-  const merged = Object.assign(obj4);
+  const merged = Object.assign(getCommonErrorContext());
   return obj;
 }
 export function getStreamErrorContext(streamKey) {
   let channelId;
   let mediaSessionId;
-  let name1;
-  let name2;
   let ownerId;
   let rTCConnectionId;
   const obj = StreamKeyUtils;
@@ -66,49 +80,7 @@ export function getStreamErrorContext(streamKey) {
   if (rTCConnection != null) {
     rTCConnectionId = rTCConnection.getRTCConnectionId();
   }
-  const videoDevices = MediaEngineStore.getVideoDevices();
-  const tmp7 = videoDevices[MediaEngineStore.getVideoDeviceId(MediaEngineStore)];
-  let name;
-  if (tmp7 != null) {
-    name = tmp7.name;
-  }
-  const obj3 = { videoDeviceName: name, audioInputDeviceName: name1, audioOutputDeviceName: name2 };
-  const inputDevices = obj4.getInputDevices();
-  const tmp10 = inputDevices[MediaEngineStore.getInputDeviceId(MediaEngineStore)];
-  name1 = undefined;
-  if (tmp10 != null) {
-    name1 = tmp10.name;
-  }
-  const outputDevices = obj4.getOutputDevices();
-  const tmp13 = outputDevices[MediaEngineStore.getOutputDeviceId(MediaEngineStore)];
-  name2 = undefined;
-  if (tmp13 != null) {
-    name2 = tmp13.name;
-  }
-  const merged = Object.assign(obj3);
+  const merged = Object.assign(getCommonErrorContext());
   return obj2;
 }
-export function getCommonErrorContext() {
-  let name1;
-  let name2;
-  const videoDevices = MediaEngineStore.getVideoDevices();
-  const tmp2 = videoDevices[MediaEngineStore.getVideoDeviceId(MediaEngineStore)];
-  let name;
-  if (tmp2 != null) {
-    name = tmp2.name;
-  }
-  const obj2 = { videoDeviceName: name, audioInputDeviceName: name1, audioOutputDeviceName: name2 };
-  const inputDevices = obj.getInputDevices();
-  const tmp5 = inputDevices[MediaEngineStore.getInputDeviceId(MediaEngineStore)];
-  name1 = undefined;
-  if (tmp5 != null) {
-    name1 = tmp5.name;
-  }
-  const outputDevices = obj.getOutputDevices();
-  const tmp8 = outputDevices[MediaEngineStore.getOutputDeviceId(MediaEngineStore)];
-  name2 = undefined;
-  if (tmp8 != null) {
-    name2 = tmp8.name;
-  }
-  return obj2;
-}
+export { getCommonErrorContext };

@@ -1,90 +1,145 @@
-// Module ID: 18752
-// Function ID: 18753
+// Module ID: 19112
+// Function ID: 19113
 // Name: ConjureBotPermissionsTip
-// Dependencies: [5, 19, 21, 11529, 18753, 10138, 1112, 4284, 18757, 2]
+// Dependencies: [5, 19, 21, 19113, 10797, 1113, 4338, 7798, 18899, 5899, 19103, 2]
 
-// Module 18752 (ConjureBotPermissionsTip)
+// Module 19112 (ConjureBotPermissionsTip)
 import Fragment from "Fragment" /* 21 */;
-import _modDef4284 from "module_4284" /* 4284 */;
-import ConjureTipHintDefault from "ConjureTipHint" /* 18753 */;
-import conjureBotPermissionsTip from "conjureBotPermissionsTip" /* 18757 */;
-import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
+import intl2 from "intl" /* 1113 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7798 */;
+import ShieldIcon from "ShieldIcon" /* 10797 */;
+import conjureBotPermissionsTip from "conjureBotPermissionsTip" /* 19103 */;
+import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
-let c1, dependencyMap, importDefault;
+let c4, closure_2, dependencyMap;
 
-function BotPermissionsHint(projectId) {
-  let closure_1;
-  let closure_2;
-  projectId = projectId.projectId;
-  dependencyMap = react.useContext(projectId(11529).ConjurePublishActionContext);
-  ConjureTipHintDefault;
-  const intl = projectId(1112).intl;
-  const format = intl.format;
-  let obj2 = {
-    onReview() {
-      return closure_1(...arguments);
-    }
-  };
-  const v0S9HY8 = _modDef4284["0S9HY8"];
-  importDefault = _asyncToGenerator(async (arg0, value) => {
-    let v3;
-    if (projectId === 2) {
-      projectId = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp2 === 3) {
-      if (arg0 === 1) {
-        throw value;
-      } else if (arg0 === 2) {
-        const obj3 = { value, done: true };
-        return obj3;
-      } else {
-        return { value: "JSON", done: null };
-      }
-    } else {
-      try {
-        projectId = 2;
-        if (0 === c1) {
-          if (arg0 === 1) {
-            projectId = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            projectId = 3;
-            const obj4 = { value, done: true };
-            return obj4;
-          } else if (null != closure_2) {
-            c1 = 1;
-            const obj2 = projectId(closure_1_2[3]);
-            projectId = 1;
-            const obj5 = { value: obj2.requestConjureInstallConsent(projectId, tmp4.guildId), done: false };
-            return obj5;
-          }
-        } else if (arg0 === 1) {
-          projectId = 3;
+function BotPermissionsHint(arg0) {
+  let closure_3;
+  let pendingBotPermissions;
+  let result;
+  ({ projectId: require, pendingBotPermissions } = arg0);
+  dependencyMap = undefined;
+  _asyncToGenerator = react.useRef(false);
+  let tmp = null;
+  if (null != pendingBotPermissions) {
+    const tmp3 = pendingBotPermissions;
+    pendingBotPermissions(19113);
+    let intl = intl2.intl;
+    const format = intl.format;
+    let obj2 = {
+      permissions: result.join(", "),
+      onAllow() {
+          return closure_2(...arguments);
+        }
+    };
+    const wROpSg = pendingBotPermissions(4338).wROpSg;
+    let obj3 = conjureBotPermissions;
+    result = obj3.conjureBotPermissionNames(pendingBotPermissions);
+    dependencyMap = _asyncToGenerator(async (arg0, value) => {
+      let closure_0;
+      let intl;
+      let v2;
+      if (c4 === 2) {
+        c4 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp3 === 3) {
+        if (arg0 === 1) {
           throw value;
         } else if (arg0 === 2) {
-          projectId = 3;
-          const obj = { value, done: true };
-          return obj;
+          const obj2 = { value, done: true };
+          return obj2;
+        } else {
+          return { value: "JSON", done: null };
         }
-        projectId = 3;
-        return { value: "JSON", done: null };
-      } catch (tmp9) {
-        projectId = 3;
-        throw tmp9;
+      } else {
+        let c3;
+        try {
+          c4 = 2;
+          if (0 === pendingBotPermissions) {
+            if (arg0 === 1) {
+              c4 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c4 = 3;
+              const obj3 = { value, done: true };
+              return obj3;
+            } else if (!ref.current) {
+              ref.current = true;
+              c3 = 2;
+              pendingBotPermissions = 3;
+              c4 = 1;
+              const obj4 = { value: pendingBotPermissions(closure_2[8])(require, pendingBotPermissions), done: false };
+              return obj4;
+            }
+          } else if (1 === pendingBotPermissions) {
+            c3 = 0;
+            closure_128_3.current = false;
+            throw closure_2;
+          } else {
+            if (2 === pendingBotPermissions) {
+              c3 = 1;
+              const obj5 = { text: intl.string(pendingBotPermissions(closure_2[6])["Cf+Xxg"]), variant: "critical" };
+              const open = pendingBotPermissions(closure_2[9]).open;
+              const tmp10 = pendingBotPermissions(closure_2[9]);
+              intl = tmp(closure_2[5]).intl;
+              open("CONJURE_BOT_PERMISSIONS_ALLOW_FAILED", obj5);
+            } else if (arg0 === 1) {
+              c4 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c3 = 0;
+              closure_128_3.current = false;
+              c4 = 3;
+              const obj = { value, done: true };
+              return obj;
+            } else {
+              c3 = 1;
+            }
+            c3 = 0;
+            closure_128_3.current = false;
+          }
+          c4 = 3;
+          return { value: "JSON", done: null };
+        } catch (tmp28) {
+          closure_2 = tmp28;
+          if (0 === c3) {
+            c4 = 3;
+            throw tmp28;
+          } else if (1 === tmp30) {
+            pendingBotPermissions = 1;
+          } else {
+            pendingBotPermissions = 2;
+          }
+        }
       }
-    }
-  });
-  return <tmp icon={projectId(10138).ShieldIcon}>{format(v0S9HY8, obj2)}</tmp>;
+    });
+    tmp = <tmp5 icon={ShieldIcon.ShieldIcon}>{format(wROpSg, obj2)}</tmp5>;
+  }
+  return tmp;
 }
+let _asyncToGenerator = _asyncToGenerator_mod;
 const jsx = Fragment.jsx;
 let obj = {
   render(arg0, context) {
-    return <BotPermissionsHint projectId={arg1.context.projectId} />;
+    let prop;
+    context = context.context;
+    const publish = context.publish;
+    const obj = { projectId: context.projectId, pendingBotPermissions: prop };
+    prop = undefined;
+    const tmp = jsx;
+    const tmp2 = BotPermissionsHint;
+    if (publish != null) {
+      prop = publish.pendingBotPermissions;
+    }
+    if (prop == null) {
+      prop = null;
+    }
+    return tmp(tmp2, obj);
   }
 };
 const merged = Object.assign(conjureBotPermissionsTip.CONJURE_BOT_PERMISSIONS_TIP_BASE);
-const result = size.fileFinishedImporting("modules/conjure/tips/native/ConjureBotPermissionsTip.tsx");
+let result = size.fileFinishedImporting("modules/conjure/tips/native/ConjureBotPermissionsTip.tsx");
 
 export const CONJURE_BOT_PERMISSIONS_TIP = obj;

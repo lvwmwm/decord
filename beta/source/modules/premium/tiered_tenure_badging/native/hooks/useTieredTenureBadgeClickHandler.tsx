@@ -1,20 +1,20 @@
-// Module ID: 9878
-// Function ID: 9879
+// Module ID: 14720
+// Function ID: 14721
 // Name: useTieredTenureBadgeClickHandler
-// Dependencies: [19, 1388, 1390, 6443, 1071, 7615, 9879, 9880, 6234, 504, 8167, 5315, 9883, 2121, 9883, 1257, 2]
+// Dependencies: [19, 1389, 1391, 8832, 1071, 7661, 14721, 13969, 7793, 504, 8204, 5617, 13967, 2124, 13967, 1258, 2]
 // Exports: useTieredTenureBadgeClickHandler
 
-// Module 9878 (useTieredTenureBadgeClickHandler)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import asyncRequire from "asyncRequire" /* 2121 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
-import Constants2 from "Constants" /* 6443 */;
-import Constants3 from "Constants" /* 7615 */;
-import openUserSettings from "openUserSettings" /* 8167 */;
-import TieredTenureBadgeActionSheet from "TieredTenureBadgeActionSheet" /* 9883 */;
+// Module 14720 (useTieredTenureBadgeClickHandler)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import Constants2 from "Constants" /* 7661 */;
+import openUserSettings from "openUserSettings" /* 8204 */;
+import Constants3 from "Constants" /* 8832 */;
+import TieredTenureBadgeActionSheet from "TieredTenureBadgeActionSheet" /* 13967 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -24,9 +24,9 @@ let _require, dependencyMap;
 let metroImportAll;
 let metroImportDefault;
 const PremiumTypes = PremiumConstants.PremiumTypes;
-const DEFAULT_PREMIUM_BADGE_ID = Constants2.DEFAULT_PREMIUM_BADGE_ID;
+const DEFAULT_PREMIUM_BADGE_ID = Constants3.DEFAULT_PREMIUM_BADGE_ID;
 ({ AnalyticEvents: metroImportDefault, UserSettingsSections: metroImportAll } = Constants);
-const UserProfileThemeTypes = Constants3.UserProfileThemeTypes;
+const UserProfileThemeTypes = Constants2.UserProfileThemeTypes;
 const result = size.fileFinishedImporting("modules/premium/tiered_tenure_badging/native/hooks/useTieredTenureBadgeClickHandler.tsx");
 
 export function useTieredTenureBadgeClickHandler(id, userId, themeType) {
@@ -71,7 +71,7 @@ export function useTieredTenureBadgeClickHandler(id, userId, themeType) {
       } else {
         const openLazy = ActionSheetActionCreatorsDefault.openLazy;
         const obj = { userId };
-        const tmp5 = asyncRequire(9883, dependencyMap.paths);
+        const tmp5 = asyncRequire(13967, dependencyMap.paths);
         openLazy(tmp5, TieredTenureBadgeActionSheet.TIERED_TENURE_BADGE_ACTION_SHEET_KEY, obj, "stack");
       }
       const tmp15 = canUseTenureBadge;

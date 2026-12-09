@@ -1,22 +1,22 @@
-// Module ID: 17636
-// Function ID: 17637
+// Module ID: 17991
+// Function ID: 17992
 // Name: ManageSponsoredContentScreen
-// Dependencies: [19, 17, 1071, 21, 1196, 2289, 4926, 7607, 1112, 5101, 575, 6198, 2189, 2]
+// Dependencies: [19, 17, 1071, 21, 1197, 2285, 5011, 7654, 1113, 5186, 575, 6891, 2194, 2]
 // Exports: default
 
-// Module 17636 (ManageSponsoredContentScreen)
+// Module 17991 (ManageSponsoredContentScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1112 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
-import _modDef2289 from "module_2289" /* 2289 */;
-import UserSettings from "UserSettings" /* 4926 */;
-import TableRowGroup3 from "TableRowGroup" /* 6198 */;
+import intl3 from "intl" /* 1113 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
+import _modDef2285 from "module_2285" /* 2285 */;
+import UserSettings from "UserSettings" /* 5011 */;
+import TableRowGroup3 from "TableRowGroup" /* 6891 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -29,7 +29,7 @@ function AdTopicRow(adTopic) {
   let string;
   let tmp4;
   adTopic = adTopic.adTopic;
-  let AdTopicOptOuts = adTopic(4926).AdTopicOptOuts;
+  let AdTopicOptOuts = adTopic(5011).AdTopicOptOuts;
   const setting = AdTopicOptOuts.useSetting();
   const hasItem = setting.includes(adTopic);
   const tmp2 = obj[adTopic];
@@ -50,18 +50,18 @@ function AdTopicRow(adTopic) {
       AdTopicOptOuts2.updateSetting(items);
     }
   };
-  const TableSwitchRow = adTopic(7607).TableSwitchRow;
-  intl = adTopic(1112).intl;
-  const intl2 = adTopic(1112).intl;
+  const TableSwitchRow = adTopic(7654).TableSwitchRow;
+  intl = adTopic(1113).intl;
+  const intl2 = adTopic(1113).intl;
   string = intl2.string;
-  tmp4 = _modDef2289;
+  tmp4 = _modDef2285;
   return closure_5(TableSwitchRow, obj);
 }
 const View = react_native.View;
 const HelpdeskArticles = Constants.HelpdeskArticles;
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
 let obj = {};
-obj[preloaded_user_settings.AdTopic.REAL_MONEY_GAMING] = _modDef2289.pmIitA;
+obj[preloaded_user_settings.AdTopic.REAL_MONEY_GAMING] = _modDef2285.pmIitA;
 const keys = Object.keys(obj);
 let closure_8 = keys.map(Number);
 let obj2 = { content: obj3 };
@@ -82,12 +82,12 @@ export default function ManageSponsoredContentScreen() {
   const intl = intl3.intl;
   format = intl.format;
   obj3 = { helpdeskArticle: obj4.getArticleURL(HelpdeskArticles.MANAGE_SPONSORED_CONTENT) };
-  prop = _modDef2289["z/MfaY"];
+  prop = _modDef2285["z/MfaY"];
   obj4 = HelpdeskUtilsDefault;
   items = [hasOwnProperty(TableRowGroup, obj2), ];
   const obj5 = {
     hasIcons: false,
-    title: intl2.string(_modDef2289.OkmBx0),
+    title: intl2.string(_modDef2285.OkmBx0),
     children: closure_8.map((adTopic) => {
       obj = { adTopic };
       return closure_1_5(AdTopicRow, obj, adTopic);

@@ -1,31 +1,31 @@
-// Module ID: 7010
-// Function ID: 7011
+// Module ID: 8239
+// Function ID: 8240
 // Name: ChannelSectionStore
-// Dependencies: [2166, 5718, 7011, 4950, 4972, 5033, 5004, 5134, 1388, 1071, 4957, 1082, 7012, 7013, 7014, 1107, 11, 5860, 504, 1452, 572, 2]
+// Dependencies: [2170, 5606, 8240, 5035, 5057, 5118, 5089, 5219, 1389, 1071, 5042, 1082, 8241, 8242, 8243, 1108, 11, 5599, 504, 1454, 572, 2]
 // Exports: isViewChannelSidebar
 
-// Module 7010 (ChannelSectionStore)
+// Module 8239 (ChannelSectionStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants2 from "Constants" /* 1082 */;
-import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
-import ApexExperiment from "ApexExperiment" /* 1452 */;
-import shared_PlatformUtils from "shared/PlatformUtils" /* 5860 */;
-import SidebarActionTypes from "SidebarActionTypes" /* 7012 */;
-import FriendsSidebarExperimentDefault from "FriendsSidebarExperiment" /* 7013 */;
-import FriendsSidebarTracking from "FriendsSidebarTracking" /* 7014 */;
-import ApplicationStore from "ApplicationStore" /* 2166 */;
-import ExperimentStore from "ExperimentStore" /* 5718 */;
-import SearchMessageStore from "SearchMessageStore" /* 7011 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import PermissionStore from "PermissionStore" /* 5033 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5134 */;
-import UserStore from "UserStore" /* 1388 */;
+import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
+import ApexExperiment from "ApexExperiment" /* 1454 */;
+import shared_PlatformUtils from "shared/PlatformUtils" /* 5599 */;
+import SidebarActionTypes from "SidebarActionTypes" /* 8241 */;
+import FriendsSidebarExperimentDefault from "FriendsSidebarExperiment" /* 8242 */;
+import FriendsSidebarTracking from "FriendsSidebarTracking" /* 8243 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
+import ExperimentStore from "ExperimentStore" /* 5606 */;
+import SearchMessageStore from "SearchMessageStore" /* 8240 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 4957 */;
+import ChannelConstants from "ChannelConstants" /* 5042 */;
 import size from "module_2" /* 2 */;
 
 let closure_12;
@@ -229,7 +229,7 @@ class ChannelSectionStore extends PersistedStore {
       const obj = FriendsSidebarExperimentDefault;
       const tmp11 = importDefault;
       if (obj.getConfig({ location: "ChannelSectionStore" }).appBarToggleEnabled ? flag5 : flag4) {
-        const tmp11Result = tmp11(7013);
+        const tmp11Result = tmp11(8242);
         if (tmp11Result.getConfig({ location: "ChannelSectionStore" }).sidebarEnabled) {
           NONE = constants.FRIENDS;
         }

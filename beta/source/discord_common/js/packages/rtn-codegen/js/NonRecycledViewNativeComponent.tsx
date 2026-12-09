@@ -1,9 +1,9 @@
-// Module ID: 13703
-// Function ID: 13704
+// Module ID: 13566
+// Function ID: 13567
 // Name: NonRecycledViewNativeComponent
 // Dependencies: [65, 2]
 
-// Module 13703 (NonRecycledViewNativeComponent)
+// Module 13566 (NonRecycledViewNativeComponent)
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;
 

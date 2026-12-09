@@ -1,21 +1,21 @@
-// Module ID: 18626
-// Function ID: 18627
+// Module ID: 18993
+// Function ID: 18994
 // Name: ConjureEffortTiers
-// Dependencies: [109, 18627, 1112, 4284, 18628, 2]
+// Dependencies: [109, 18994, 1113, 4338, 18995, 2]
 // Exports: conjureCanPickModel, conjureCeilingSupportsFast, conjureNormalizeFast, conjurePickTierModel, conjureTierAvailable, conjureTierDescription, conjureTierLabel, conjureTierModel, conjureTierStopLabel, conjureWithTier
 
-// Module 18626 (ConjureEffortTiers)
-import _modDef4284 from "module_4284" /* 4284 */;
-import ConjureModelLabels from "ConjureModelLabels" /* 18627 */;
-import ConjureModelSettingsTypes from "ConjureModelSettingsTypes" /* 18628 */;
+// Module 18993 (ConjureEffortTiers)
+import _modDef4338 from "module_4338" /* 4338 */;
+import ConjureModelLabels from "ConjureModelLabels" /* 18994 */;
+import ConjureModelSettingsTypes from "ConjureModelSettingsTypes" /* 18995 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;
-const intl3 = tmp2(1112);
+const intl3 = tmp2(1113);
 let closure_3 = ["thinking"];
 let closure_4 = ["fast"];
-let obj = { simple: _modDef4284.Mqb8mc, balanced: _modDef4284.zCZfA6, complex: _modDef4284["8l2atm"] };
+let obj = { simple: _modDef4338.Mqb8mc, balanced: _modDef4338.zCZfA6, complex: _modDef4338["8l2atm"] };
 const CONJURE_MODEL_TIERS = ConjureModelSettingsTypes.CONJURE_MODEL_TIERS;
 const flatMapResult = CONJURE_MODEL_TIERS.flatMap((item, index) => {
   let items;
@@ -44,23 +44,17 @@ export function conjureTierDescription(tier) {
 }
 export function conjureTierModel(settings, tiers, tier) {
   const models = settings.models;
-  let tmp;
+  let model;
   if (models != null) {
-    tmp = models[tier];
+    model = models[tier];
   }
-  if (tmp == null) {
-    let model;
-    if (tiers != null) {
-      if (tiers[tier] != null) {
-        model = tmp4.model;
-      }
-    }
-    tmp = model;
+  if (model == null) {
+    model = tiers[tier].model;
   }
-  if (tmp == null) {
-    tmp = null;
+  if (model == null) {
+    model = null;
   }
-  return tmp;
+  return model;
 }
 export function conjureWithTier(settings, tier2) {
   let tmp = settings;
@@ -85,33 +79,26 @@ export function conjureCeilingSupportsFast(settings, tiers, main) {
   let models;
   let tier;
   ({ tier, models } = settings);
-  let tmp;
+  let model;
   if (models != null) {
-    tmp = models[tier];
+    model = models[tier];
   }
-  if (tmp == null) {
-    let model;
-    if (tiers != null) {
-      if (tiers[tier] != null) {
-        model = tmp4.model;
-      }
-    }
-    tmp = model;
+  if (model == null) {
+    model = tiers[tier].model;
   }
-  if (tmp == null) {
-    tmp = null;
+  if (model == null) {
+    model = null;
   }
-  let c0 = tmp;
-  let tmp5 = null != tmp;
-  if (tmp5) {
-    const found = main.find((id) => id.id === c0);
+  let tmp3 = null != model;
+  if (tmp3) {
+    const found = main.find((id) => id.id === model);
     let supports_fast;
     if (found != null) {
       supports_fast = found.supports_fast;
     }
-    tmp5 = true === supports_fast;
+    tmp3 = true === supports_fast;
   }
-  return tmp5;
+  return tmp3;
 }
 export function conjureNormalizeFast(conjurePickTierModelResult) {
   const fast = conjurePickTierModelResult.fast;
@@ -136,14 +123,14 @@ export function conjureTierStopLabel(value) {
   const modelTierMessageResult = obj.modelTierMessage(value);
   let stringResult = value;
   if (null != modelTierMessageResult) {
-    const intl = tmp(1112).intl;
+    const intl = tmp(1113).intl;
     stringResult = intl.string(modelTierMessageResult);
   }
   let combined = stringResult;
   if ("complex" === value) {
-    const intl2 = tmp(1112).intl;
+    const intl2 = tmp(1113).intl;
     const _HermesInternal = HermesInternal;
-    combined = "" + stringResult + ", " + intl2.string(_modDef4284["17yEQw"]);
+    combined = "" + stringResult + ", " + intl2.string(_modDef4338["17yEQw"]);
   }
   return combined;
 }

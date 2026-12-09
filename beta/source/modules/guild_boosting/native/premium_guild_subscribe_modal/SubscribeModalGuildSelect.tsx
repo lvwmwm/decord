@@ -1,24 +1,24 @@
-// Module ID: 6925
-// Function ID: 6926
+// Module ID: 6042
+// Function ID: 6043
 // Name: SubscribeModalGuildSelect
-// Dependencies: [32, 19, 17, 4972, 6222, 6924, 1071, 21, 5101, 575, 6926, 1502, 504, 6927, 7538, 13353, 1112, 6922, 6210, 7110, 1187, 2]
+// Dependencies: [32, 19, 17, 5057, 6043, 6041, 1071, 21, 5186, 575, 6049, 1505, 504, 6050, 7568, 13211, 1113, 6039, 6809, 6651, 1188, 2]
 // Exports: default
 
-// Module 6925 (SubscribeModalGuildSelect)
+// Module 6042 (SubscribeModalGuildSelect)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import BoostingActionCreatorsAll from "BoostingActionCreators" /* 6922 */;
-import PremiumGuildSubscribeConstants from "PremiumGuildSubscribeConstants" /* 6924 */;
-import LegacyTokens from "LegacyTokens" /* 6926 */;
-import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6927 */;
-import SearchBarNavDefault from "SearchBarNav" /* 13353 */;
+import BoostingActionCreatorsAll from "BoostingActionCreators" /* 6039 */;
+import PremiumGuildSubscribeConstants from "PremiumGuildSubscribeConstants" /* 6041 */;
+import LegacyTokens from "LegacyTokens" /* 6049 */;
+import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6050 */;
+import SearchBarNavDefault from "SearchBarNav" /* 13211 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import SortedGuildStore from "SortedGuildStore" /* 6222 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import SortedGuildStore from "SortedGuildStore" /* 6043 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -57,7 +57,7 @@ export default function SubscribeModalGuildSelect(guildBoostSlots) {
   first = undefined;
   let tmp = closure_13();
   dependencyMap = tmp;
-  let obj = guildBoostSlots(1502);
+  let obj = guildBoostSlots(1505);
   _slicedToArray = obj.useNavigation();
   [first, tmp4] = first.useState("");
   let items = [guildBoostSlots];
@@ -140,10 +140,10 @@ export default function SubscribeModalGuildSelect(guildBoostSlots) {
     return reduce2Result;
   }, items2);
   let obj3 = { top: true, style: tmp.safeArea, children: items3 };
-  const SafeAreaPaddingView = guildBoostSlots(7538).SafeAreaPaddingView;
-  const obj4 = { placeholder: intl.string(guildBoostSlots(1112).t.vf3ZTa), onChange: tmp4, onClose: BoostingActionCreatorsAll.closeApplyBoostModal };
+  const SafeAreaPaddingView = guildBoostSlots(7568).SafeAreaPaddingView;
+  const obj4 = { placeholder: intl.string(guildBoostSlots(1113).t.vf3ZTa), onChange: tmp4, onClose: BoostingActionCreatorsAll.closeApplyBoostModal };
   const tmp6 = SearchBarNavDefault;
-  intl = guildBoostSlots(1112).intl;
+  intl = guildBoostSlots(1113).intl;
   items3 = [closure_11(tmp6, obj4), ];
   const obj5 = { style: tmp.guildList, keyboardShouldPersistTaps: "always", children: closure_11(SafeAreaPaddingView2, obj6) };
   obj6 = {
@@ -168,7 +168,7 @@ export default function SubscribeModalGuildSelect(guildBoostSlots) {
       return closure_1_12(PressableOpacity, obj, guild.id);
     })
   };
-  SafeAreaPaddingView2 = guildBoostSlots(7538).SafeAreaPaddingView;
+  SafeAreaPaddingView2 = guildBoostSlots(7568).SafeAreaPaddingView;
   items3[1] = closure_11(memo, obj5);
   return closure_12(SafeAreaPaddingView, obj3);
 };

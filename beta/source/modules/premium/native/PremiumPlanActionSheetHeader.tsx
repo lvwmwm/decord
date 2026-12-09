@@ -1,20 +1,20 @@
-// Module ID: 9183
-// Function ID: 9184
+// Module ID: 5988
+// Function ID: 5989
 // Name: PremiumPlanActionSheetHeader
-// Dependencies: [19, 17, 1390, 9184, 21, 5101, 9185, 9186, 2175, 5656, 1091, 5788, 9187, 9188, 9189, 9190, 9205, 9206, 9207, 2]
+// Dependencies: [19, 17, 1391, 5989, 21, 5186, 5990, 5991, 2179, 5735, 1091, 5904, 5992, 5993, 5994, 5995, 10083, 10082, 10175, 2]
 // Exports: default
 
-// Module 9183 (PremiumPlanActionSheetHeader)
+// Module 5988 (PremiumPlanActionSheetHeader)
 import react_native from "react-native" /* 17 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import PremiumUtils from "PremiumUtils" /* 2175 */;
-import LinearGradientDefault from "LinearGradient" /* 5656 */;
-import FastImageDefault from "FastImage" /* 5788 */;
-import ColorConstants from "ColorConstants" /* 9184 */;
+import PremiumUtils from "PremiumUtils" /* 2179 */;
+import LinearGradientDefault from "LinearGradient" /* 5735 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import ColorConstants from "ColorConstants" /* 5989 */;
 import react from "react" /* 19 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const PremiumUtilsDefault = PremiumUtils;
@@ -39,8 +39,8 @@ export default function PremiumPlanActionSheetHeader(arg0) {
   let discountOffer;
   let items1;
   let premiumType;
-  let tmp13Result10;
-  let tmp13Result12;
+  let tier1Wumpus;
+  let tmp13Result8;
   let tmp17Result;
   let tmp6Result;
   let trialOffer;
@@ -71,66 +71,66 @@ export default function PremiumPlanActionSheetHeader(arg0) {
   const tmp14 = LinearGradientDefault;
   tmp6Result = PremiumUtils;
   if (TIER_0.TIER_0 === premiumType) {
-    tmp17Result = tmp13(9185);
+    tmp17Result = tmp13(5990);
   } else {
     tmp17Result = null;
     if (TIER_0.TIER_1 !== premiumType) {
       if (TIER_0.TIER_2 === premiumType) {
-        tmp17Result = tmp13(9186);
+        tmp17Result = tmp13(5991);
       }
     }
   }
   if (tmp17Result) {
-    let tmp13Result8;
-    const tmp13Result7 = FastImageDefault;
+    let tmp13Result6;
+    const tmp13Result5 = FastImageDefault;
     const tmp17 = metroImportDefault;
     if (TIER_0.TIER_0 === premiumType) {
-      tmp13Result8 = tmp13(9185);
+      tmp13Result6 = tmp13(5990);
     } else {
-      tmp13Result8 = null;
+      tmp13Result6 = null;
       if (TIER_0.TIER_1 !== premiumType) {
         if (TIER_0.TIER_2 === premiumType) {
-          tmp13Result8 = tmp13(9186);
+          tmp13Result6 = tmp13(5991);
         }
       }
     }
-    const obj3 = { source: tmp13Result8 };
-    tmp17Result = tmp17(tmp13Result7, obj3);
+    const obj3 = { source: tmp13Result6 };
+    tmp17Result = tmp17(tmp13Result5, obj3);
   }
   const items = [tmp17Result, , ];
   const obj4 = { style: tmp.logoContainer, children: items1 };
-  const tmp13Result9 = FastImageDefault;
+  const tmp13Result7 = FastImageDefault;
   const tmp20 = View;
   if (TIER_0.TIER_0 === premiumType) {
-    tmp13Result10 = tmp13(9187);
+    tmp13Result8 = tmp13(5992);
   } else if (TIER_0.TIER_1 === premiumType) {
-    tmp13Result10 = tmp13(9188);
+    tmp13Result8 = tmp13(5993);
   } else if (TIER_0.TIER_2 === premiumType) {
-    tmp13Result10 = tmp13(9189);
+    tmp13Result8 = tmp13(5994);
   }
-  items1 = [metroImportDefault(tmp13Result9, { source: tmp13Result10, resizeMode: "contain" }), , ];
+  items1 = [metroImportDefault(tmp13Result7, { source: tmp13Result8, resizeMode: "contain" }), , ];
   let tmp21Result = null;
   if (tmp2) {
     const obj5 = { style: tmp.discountPill, trialOffer, premiumType, useWhiteBackground: true, hideTrialCountdown: true };
-    tmp21Result = tmp21(tmp6(9190).PremiumPill, obj5);
+    tmp21Result = tmp21(tmp6(5995).PremiumPill, obj5);
   }
   items1[1] = tmp21Result;
   let tmp21Result2 = null;
   if (tmp10) {
     const obj6 = { style: tmp.discountPill, discountOffer, premiumType, shouldShowDiscountUpsell: true, useWhiteBackground: true };
-    tmp21Result2 = tmp21(tmp6(9190).PremiumPill, obj6);
+    tmp21Result2 = tmp21(tmp6(5995).PremiumPill, obj6);
   }
   items1[2] = tmp21Result2;
   items[1] = metroImportAll(tmp20, obj4);
-  const tmp13Result11 = FastImageDefault;
+  const PremiumImage = tmp6(10083).PremiumImage;
   if (TIER_0.TIER_0 === premiumType) {
-    tmp13Result12 = tmp13(9205);
+    tier1Wumpus = tmp6(10082).PremiumImages.tier0Wumpus;
   } else if (TIER_0.TIER_1 === premiumType) {
-    tmp13Result12 = tmp13(9206);
+    tier1Wumpus = tmp6(10082).PremiumImages.tier1Wumpus;
   } else if (TIER_0.TIER_2 === premiumType) {
-    tmp13Result12 = tmp13(9207);
+    tier1Wumpus = tmp13(10175);
   }
-  const obj7 = { source: tmp13Result12, style: null, resizeMode: "contain" };
+  const obj7 = { image: tier1Wumpus, style: null, resizeMode: "contain" };
   const items2 = [tmp.imgWumpus, ];
   if (TIER_0.TIER_0 !== premiumType) {
     let imgWumpusBottom;
@@ -141,7 +141,7 @@ export default function PremiumPlanActionSheetHeader(arg0) {
     }
     items2[1] = imgWumpusBottom;
     obj7.style = items2;
-    items[2] = metroImportDefault(tmp13Result11, obj7);
+    items[2] = metroImportDefault(PremiumImage, obj7);
     obj2.children = items;
     return metroImportAll(tmp14, obj2);
   }

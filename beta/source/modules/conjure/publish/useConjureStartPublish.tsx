@@ -1,18 +1,20 @@
-// Module ID: 18535
-// Function ID: 18536
+// Module ID: 18909
+// Function ID: 18910
 // Name: useConjureStartPublish
-// Dependencies: [5, 19, 6992, 7764, 11529, 18536, 18537, 18539, 2]
+// Dependencies: [5, 19, 5057, 5370, 7765, 10767, 7786, 18910, 18911, 18913, 2]
 // Exports: default
 
-// Module 18535 (useConjureStartPublish)
-import useConjurePublishAction from "useConjurePublishAction" /* 11529 */;
-import conjurePublishReview from "conjurePublishReview" /* 18536 */;
-import conjureViewPlacement from "conjureViewPlacement" /* 18537 */;
-import openConjurePublishReview from "openConjurePublishReview" /* 18539 */;
+// Module 18909 (useConjureStartPublish)
+import conjureAppInServer from "conjureAppInServer" /* 7786 */;
+import useConjurePublishAction from "useConjurePublishAction" /* 10767 */;
+import conjurePublishReview from "conjurePublishReview" /* 18910 */;
+import conjureViewPlacement from "conjureViewPlacement" /* 18911 */;
+import openConjurePublishReview from "openConjurePublishReview" /* 18913 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6992 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7764 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7765 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -90,46 +92,54 @@ function startConjurePublish(projectId, entryPoint, context) {
   function publishNow() {
     return obj(...arguments);
   }
+  obj = ConjureProjectStore;
   const project = ConjureProjectStore.getProject(projectId);
   let flag = false;
   if (null != project) {
     flag = false;
     if (true !== context.busy) {
       flag = false;
-      const obj5 = useConjurePublishAction;
-      if (!obj5.approvalPending(projectId)) {
-        obj = ConjurePublishStatusStore;
+      const obj6 = useConjurePublishAction;
+      if (!obj6.approvalPending(projectId)) {
         flag = false;
+        const obj2 = ConjurePublishStatusStore;
         if (!ConjurePublishStatusStore.isProjectPublishing(projectId)) {
-          const publishStatus = obj.getPublishStatus(projectId);
-          const tmp12Result = conjurePublishReview;
-          let tmp3 = null != tmp12Result.conjurePublishReviewReason(project, publishStatus);
-          if (!tmp3) {
+          const publishStatus = obj2.getPublishStatus(projectId);
+          let guild = null;
+          const conjureAllowableBotPermissions = conjureAppInServer.conjureAllowableBotPermissions;
+          conjureAppInServer;
+          if (null != project.guild_id) {
+            guild = GuildStore.getGuild(project.guild_id);
+          }
+          const result = conjureAllowableBotPermissions(project, guild, obj.getIntegrationStatus(projectId));
+          const tmp16Result3 = conjurePublishReview;
+          let tmp7 = null != tmp16Result3.conjurePublishReviewReason(project, publishStatus, result);
+          if (!tmp7) {
             let safetyHold;
             if (publishStatus != null) {
               safetyHold = publishStatus.safetyHold;
             }
-            let result = true !== safetyHold;
-            if (result) {
+            let result1 = true !== safetyHold;
+            if (result1) {
               let views;
               const conjureViewPlacementNeeded = conjureViewPlacement.conjureViewPlacementNeeded;
               conjureViewPlacement;
               if (publishStatus != null) {
                 views = publishStatus.views;
               }
-              result = conjureViewPlacementNeeded(views);
+              result1 = conjureViewPlacementNeeded(views);
             }
-            tmp3 = result;
+            tmp7 = result1;
           }
-          flag = tmp3;
+          flag = tmp7;
         }
       }
     }
   }
   if (flag) {
-    const obj2 = { projectId, publishOptions: context, entryPoint };
-    const obj3 = openConjurePublishReview;
-    const result1 = obj3.openConjurePublishReview(obj2);
+    const obj3 = { projectId, publishOptions: context, entryPoint };
+    const obj4 = openConjurePublishReview;
+    const result2 = obj4.openConjurePublishReview(obj3);
   } else {
     publishNow(projectId, entryPoint, context);
   }

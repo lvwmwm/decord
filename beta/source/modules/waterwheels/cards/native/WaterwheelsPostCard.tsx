@@ -1,23 +1,23 @@
-// Module ID: 18088
-// Function ID: 18089
+// Module ID: 18441
+// Function ID: 18442
 // Name: WaterwheelsPostCard
-// Dependencies: [19, 17, 21, 5101, 575, 5162, 8990, 6236, 5788, 1414, 5123, 5797, 1112, 18089, 5692, 5699, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 5247, 8925, 7421, 5904, 1416, 5208, 5913, 1113, 18442, 5708, 5722, 2]
 // Exports: default
 
-// Module 18088 (WaterwheelsPostCard)
+// Module 18441 (WaterwheelsPostCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import AvatarUtils from "AvatarUtils" /* 1414 */;
-import themes from "themes" /* 5123 */;
-import native from "native" /* 5162 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import FastImageDefault from "FastImage" /* 5788 */;
-import PlatformsDefault from "Platforms" /* 6236 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8990 */;
-import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 18089 */;
+import AvatarUtils from "AvatarUtils" /* 1416 */;
+import themes from "themes" /* 5208 */;
+import native from "native" /* 5247 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import PlatformsDefault from "Platforms" /* 7421 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8925 */;
+import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 18442 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -110,9 +110,9 @@ export default function WaterwheelsPostCard(discoverSectionLabel) {
       let title;
       let tmp31Result;
       if (null != value) {
-        const intl = tmp2(1112).intl;
+        const intl = tmp2(1113).intl;
         const obj4 = { platform: value.name };
-        title = intl.formatToPlainString(tmp2(1112).t.XWSHTb, obj4);
+        title = intl.formatToPlainString(tmp2(1113).t.XWSHTb, obj4);
       } else {
         title = post.title;
       }
@@ -147,7 +147,7 @@ export default function WaterwheelsPostCard(discoverSectionLabel) {
       const obj13 = { style: tmp.connectionText, children: items2 };
       if (post.title !== title) {
         const obj14 = { variant: "body-md/medium", color: "text-strong", children: post.title };
-        tmp39Result = tmp39(tmp2(5692).Text, obj14);
+        tmp39Result = tmp39(tmp2(5708).Text, obj14);
       }
       items2 = [tmp39Result, ];
       const obj15 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 4, children: post.body };
@@ -164,7 +164,7 @@ export default function WaterwheelsPostCard(discoverSectionLabel) {
                   return onAction(action);
                 }
         };
-        tmp39Result2 = tmp39(tmp2(5699).Button, obj16);
+        tmp39Result2 = tmp39(tmp2(5722).Button, obj16);
       }
       items3[1] = tmp39Result2;
       items1[1] = hasOwnProperty(View, obj12);
@@ -176,7 +176,7 @@ export default function WaterwheelsPostCard(discoverSectionLabel) {
       let num;
       const obj17 = { style: tmp5 ? tmp.content : tmp.standardContent, children: items6 };
       const obj19 = { style: tmp.copy, children: items5 };
-      const Heading = tmp2(5692).Heading;
+      const Heading = tmp2(5708).Heading;
       if (tmp5) {
         num = 2;
       }
@@ -185,7 +185,7 @@ export default function WaterwheelsPostCard(discoverSectionLabel) {
       let tmp20Result = null;
       if (tmp5) {
         const obj21 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 2, children: post.body };
-        tmp20Result = tmp20(tmp2(5692).Text, obj21);
+        tmp20Result = tmp20(tmp2(5708).Text, obj21);
       }
       items5[1] = tmp20Result;
       items4[1] = hasOwnProperty(View, obj19);
@@ -193,7 +193,7 @@ export default function WaterwheelsPostCard(discoverSectionLabel) {
       let tmp20Result5 = null;
       if (!tmp5) {
         const obj22 = { variant: "body-md/normal", color: "text-default", lineClamp: 4, children: post.body };
-        tmp20Result5 = tmp20(tmp2(5692).Text, obj22);
+        tmp20Result5 = tmp20(tmp2(5708).Text, obj22);
       }
       items6[1] = tmp20Result5;
       let tmp20Result6 = null;
@@ -213,7 +213,7 @@ export default function WaterwheelsPostCard(discoverSectionLabel) {
           }
           let str2 = "sm";
           const obj25 = { style: postAction, children: React3(Button, obj26) };
-          Button = tmp2(5699).Button;
+          Button = tmp2(5722).Button;
           if (tmp5) {
             str2 = "md";
           }
@@ -230,7 +230,7 @@ export default function WaterwheelsPostCard(discoverSectionLabel) {
           tmp20Result7 = undefined;
           if (tmp5) {
             const obj27 = { size: "sm", color: nativeDefault.colors.ICON_OVERLAY_LIGHT };
-            const LinkIcon2 = tmp2(5797).LinkIcon;
+            const LinkIcon2 = tmp2(5913).LinkIcon;
             tmp20Result7 = tmp20(LinkIcon2, obj27);
           }
           tmp20Result8 = tmp20(tmp19, obj25);
@@ -252,7 +252,7 @@ export default function WaterwheelsPostCard(discoverSectionLabel) {
     }
     let str = "md";
     const obj28 = { style: sectionIcon, children: React3(LinkIcon, obj29) };
-    LinkIcon = tmp2(5797).LinkIcon;
+    LinkIcon = tmp2(5913).LinkIcon;
     if (tmp5 && flag) {
       str = "sm";
     }

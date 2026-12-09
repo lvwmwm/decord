@@ -1,16 +1,16 @@
-// Module ID: 17490
-// Function ID: 17491
+// Module ID: 17849
+// Function ID: 17850
 // Name: UserSettingsDesignSystemRowButton
-// Dependencies: [19, 17, 21, 8146, 6173, 575, 5692, 8148, 10515, 2]
+// Dependencies: [19, 17, 21, 8183, 5707, 575, 5708, 8185, 10675, 2]
 // Exports: default
 
-// Module 17490 (UserSettingsDesignSystemRowButton)
+// Module 17849 (UserSettingsDesignSystemRowButton)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import Stack_Stack from "Stack/Stack" /* 6173 */;
-import _mod8146 from "module_8146" /* 8146 */;
-import RowButton8 from "RowButton" /* 8148 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10515 */;
+import Stack_Stack from "Stack/Stack" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import _mod8183 from "module_8183" /* 8183 */;
+import RowButton8 from "RowButton" /* 8185 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10675 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -37,7 +37,7 @@ export default function UserSettingsDesignSystemRowButton() {
   let obj6;
   const obj = { children: items1 };
   const obj2 = { title: "Row Buttons", description: metroRequire(Stack, obj3), children: hasOwnProperty(_false, {}) };
-  const FormSection = _mod8146.FormSection;
+  const FormSection = _mod8183.FormSection;
   obj3 = { style: obj4, children: items };
   obj4 = { padding: nativeDefault.space.PX_16 };
   Stack = Stack_Stack.Stack;

@@ -1,13 +1,13 @@
-// Module ID: 16053
-// Function ID: 16054
+// Module ID: 16393
+// Function ID: 16394
 // Name: getVolumeForSound
-// Dependencies: [2133, 6062, 4926, 2]
+// Dependencies: [2136, 5558, 5011, 2]
 // Exports: default, getPerceptualSoundboardVolume
 
-// Module 16053 (getVolumeForSound)
-import UserSettings from "UserSettings" /* 4926 */;
-import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 6062 */;
-import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+// Module 16393 (getVolumeForSound)
+import UserSettings from "UserSettings" /* 5011 */;
+import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 5558 */;
+import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/soundboard/getVolumeForSound.tsx");

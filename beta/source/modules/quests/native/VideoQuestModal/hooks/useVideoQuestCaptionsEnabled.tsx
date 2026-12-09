@@ -1,11 +1,11 @@
-// Module ID: 16818
-// Function ID: 16819
+// Module ID: 17175
+// Function ID: 17176
 // Name: useVideoQuestCaptionsEnabled
-// Dependencies: [32, 19, 16819, 2]
+// Dependencies: [32, 19, 17176, 2]
 // Exports: useVideoQuestCaptionsEnabled
 
-// Module 16818 (useVideoQuestCaptionsEnabled)
-import SystemCaptionPreference from "SystemCaptionPreference" /* 16819 */;
+// Module 17175 (useVideoQuestCaptionsEnabled)
+import SystemCaptionPreference from "SystemCaptionPreference" /* 17176 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

@@ -1,27 +1,27 @@
-// Module ID: 5329
-// Function ID: 5330
+// Module ID: 7596
+// Function ID: 7597
 // Name: Sheet/BottomSheet
-// Dependencies: [32, 19, 17, 5330, 21, 5101, 575, 1380, 1630, 5331, 5332, 5333, 5655, 5656, 1091, 1496, 1655, 5660, 5115, 5661, 5662, 1708, 5664, 5666, 5675, 5273, 5678, 5679, 5162, 2]
+// Dependencies: [32, 19, 17, 7597, 21, 5186, 575, 1381, 1633, 5691, 7598, 6939, 6886, 5735, 1091, 1499, 1658, 7599, 5200, 7600, 5717, 1711, 7601, 7602, 7353, 5358, 7603, 7604, 5247, 2]
 // Exports: BottomSheet, useBottomSheetContainerStyle, useBottomSheetWidth
 
-// Module 5329 (Sheet/BottomSheet)
+// Module 7596 (Sheet/BottomSheet)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5331 */;
-import BottomSheetSnapPoints from "BottomSheetSnapPoints" /* 5332 */;
-import BottomSheetModal from "BottomSheetModal" /* 5333 */;
-import LinearGradientDefault from "LinearGradient" /* 5656 */;
-import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 5664 */;
-import Sheet_BottomSheetBackdrop from "Sheet/BottomSheetBackdrop" /* 5666 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5691 */;
+import LinearGradientDefault from "LinearGradient" /* 5735 */;
+import BottomSheetModal from "BottomSheetModal" /* 6939 */;
+import BottomSheetSnapPoints from "BottomSheetSnapPoints" /* 7598 */;
+import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7601 */;
+import Sheet_BottomSheetBackdrop from "Sheet/BottomSheetBackdrop" /* 7602 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 5330 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7597 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let Platform;
@@ -40,9 +40,9 @@ let metroRequire;
 let tmp2;
 let tmp4;
 let unpackModuleId;
-const BottomSheetModalDefault = tmp2(5333);
-const NavigatorConstants = tmp4(5655);
-const NavScrim = tmp2(5675);
+const NavigatorConstants = tmp4(6886);
+const BottomSheetModalDefault = tmp2(6939);
+const NavScrim = tmp2(7353);
 function Background(arg0) {
   const obj = {};
   const merged = Object.assign(arg0);
@@ -354,8 +354,10 @@ export function BottomSheet(scrollable) {
   let items20;
   let keyboardShouldPersistTaps;
   let maxHeight;
+  let ref;
   let resyncOnRotation;
   let showGradient;
+  let simultaneousHandlers;
   let startExpanded;
   let startHeight;
   let str;
@@ -368,6 +370,7 @@ export function BottomSheet(scrollable) {
   let tmp26;
   let tmp27;
   let tmp39;
+  let waitFor;
   let flag = scrollable.scrollable;
   if (flag === undefined) {
     flag = false;
@@ -391,7 +394,8 @@ export function BottomSheet(scrollable) {
   if (resyncOnRotation === undefined) {
     resyncOnRotation = false;
   }
-  let merged = Object.assign(scrollable, Object.assign({ scrollable: 0, startHeight: 0, maxHeight: 0, containerHeight: 0, startExpanded: 0, backdropOpacity: 0, backdropChildren: 0, header: 0, handleComponent: 0, handleDisabled: 0, dismissAccessibilityLabel: 0, footer: 0, onExpand: 0, onDismiss: 0, keyboardShouldPersistTaps: 0, children: 0, backgroundStyles: 0, contentStyles: 0, bodyStyles: 0, borderGradient: 0, showGradient: 0, extraContent: 0, contentHeight: 0, resyncOnRotation: 0, ref: 0 }));
+  ({ simultaneousHandlers, waitFor, ref } = scrollable);
+  let merged = Object.assign(scrollable, Object.assign({ scrollable: 0, startHeight: 0, maxHeight: 0, containerHeight: 0, startExpanded: 0, backdropOpacity: 0, backdropChildren: 0, header: 0, handleComponent: 0, handleDisabled: 0, dismissAccessibilityLabel: 0, footer: 0, onExpand: 0, onDismiss: 0, keyboardShouldPersistTaps: 0, children: 0, backgroundStyles: 0, contentStyles: 0, bodyStyles: 0, borderGradient: 0, showGradient: 0, extraContent: 0, contentHeight: 0, resyncOnRotation: 0, simultaneousHandlers: 0, waitFor: 0, ref: 0 }));
   let obj = onExpand;
   let tmp2 = backdropChildren;
   const context = onExpand.useContext(backdropChildren(dismissAccessibilityLabel[17]));
@@ -407,7 +411,7 @@ export function BottomSheet(scrollable) {
   let closure_12 = tmp7[1];
   const first = tmp7[0];
   const ref2 = onExpand.useRef(false);
-  const ref = onExpand.useRef(true);
+  ref = onExpand.useRef(true);
   let items = [onDismiss, registerDismissHandler];
   const tmp11 = onExpand.useContext(backdropOpacity(dismissAccessibilityLabel[18]).AccessibilityPreferencesContext).reducedMotion.enabled ? registerDismissHandler : onLeave;
   const layoutEffect = obj.useLayoutEffect(() => {
@@ -593,7 +597,7 @@ export function BottomSheet(scrollable) {
     }
     backgroundComponent = callback5;
   }
-  let obj2 = { ref: ref1, accessible: false, accessibilityRole: "none", accessibilityLabel: "", startHeight, contentHeight, maxHeight, containerHeight, startExpanded, hasEverExpanded: first, windowDimensions: tmp32, followWindowHeight: resyncOnRotation, wrapperStyle: items15, onExpand: callback1, enablePanDownToClose: true, containerStyle: memo, backgroundStyle: items16, topInset: top, keyboardBehavior: str, keyboardBlurBehavior: "restore", keyboardShouldPersistTaps, animationConfigs: tmp11, overrideReduceMotion: backdropOpacity(tmp3[16]).ReduceMotion.Never, handleIndicatorStyle: tmp5.handleIndicator, handleComponent: tmp39, backdropComponent: callback3, backgroundComponent, renderFooter: callback4, animatedIndex, onAnimate: callback, onClose: onLeave, extraContent, children: items17 };
+  let obj2 = { ref: ref1, accessible: false, accessibilityRole: "none", accessibilityLabel: "", startHeight, contentHeight, maxHeight, containerHeight, startExpanded, hasEverExpanded: first, windowDimensions: tmp32, followWindowHeight: resyncOnRotation, wrapperStyle: items15, onExpand: callback1, enablePanDownToClose: true, simultaneousHandlers, waitFor, containerStyle: memo, backgroundStyle: items16, topInset: top, keyboardBehavior: str, keyboardBlurBehavior: "restore", keyboardShouldPersistTaps, animationConfigs: tmp11, overrideReduceMotion: backdropOpacity(tmp3[16]).ReduceMotion.Never, handleIndicatorStyle: tmp5.handleIndicator, handleComponent: tmp39, backdropComponent: callback3, backgroundComponent, renderFooter: callback4, animatedIndex, onAnimate: callback, onClose: onLeave, extraContent, children: items17 };
   items15 = [tmp5.wrapper, null != borderGradient && tmp5.wrapperWithBorder];
   items16 = [tmp5.background, backgroundStyles];
   str = "interactive";

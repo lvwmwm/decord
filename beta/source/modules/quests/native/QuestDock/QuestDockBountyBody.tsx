@@ -1,22 +1,22 @@
-// Module ID: 16878
-// Function ID: 16879
+// Module ID: 17236
+// Function ID: 17237
 // Name: QuestDockBountyBody
-// Dependencies: [19, 6929, 21, 16843, 16787, 16750, 16757, 9988, 1112, 10050, 8448, 9917, 9921, 6936, 8451, 6932, 16587, 16589, 9990, 16866, 9975, 16879, 8002, 14763, 2]
+// Dependencies: [19, 6052, 21, 17200, 17144, 17109, 17116, 9801, 1113, 9832, 9674, 9665, 9766, 6059, 9677, 6055, 16949, 16951, 9803, 17223, 9788, 17237, 8039, 15023, 2]
 
-// Module 16878 (QuestDockBountyBody)
+// Module 17236 (QuestDockBountyBody)
 import Fragment from "Fragment" /* 21 */;
-import intl2 from "intl" /* 1112 */;
-import QuestConstants from "QuestConstants" /* 6929 */;
-import QuestTypes from "QuestTypes" /* 6932 */;
-import AdCreativeType from "AdCreativeType" /* 6936 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 8448 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 8451 */;
-import captureAdUserAction from "captureAdUserAction" /* 9917 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9921 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9990 */;
-import MobileQuestVideoWatchCtaCopy from "MobileQuestVideoWatchCtaCopy" /* 10050 */;
-import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 16587 */;
-import BountiesModalTypes from "BountiesModalTypes" /* 16589 */;
+import intl2 from "intl" /* 1113 */;
+import QuestConstants from "QuestConstants" /* 6052 */;
+import QuestTypes from "QuestTypes" /* 6055 */;
+import AdCreativeType from "AdCreativeType" /* 6059 */;
+import captureAdUserAction from "captureAdUserAction" /* 9665 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9674 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9677 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9766 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9803 */;
+import MobileQuestVideoWatchCtaCopy from "MobileQuestVideoWatchCtaCopy" /* 9832 */;
+import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 16949 */;
+import BountiesModalTypes from "BountiesModalTypes" /* 16951 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

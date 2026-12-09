@@ -1,29 +1,28 @@
-// Module ID: 9931
-// Function ID: 9932
+// Module ID: 13956
+// Function ID: 13957
 // Name: useBadgeDirectoryBadgeIndicators
-// Dependencies: [19, 9932, 9930, 6446, 504, 2]
+// Dependencies: [19, 13934, 13935, 8835, 504, 2]
 // Exports: dismissBadgeDirectoryBadgeIndicator, isNewIndicatorBadgeId, useBadgeDirectoryBadgeIndicators, useDismissBadgeDirectoryBadgeIndicator
 
-// Module 9931 (useBadgeDirectoryBadgeIndicators)
-import BadgeUtils from "BadgeUtils" /* 9930 */;
+// Module 13956 (useBadgeDirectoryBadgeIndicators)
+import BadgeUtils from "BadgeUtils" /* 13935 */;
 import react from "react" /* 19 */;
-import BadgeDirectorySeenStore from "BadgeDirectorySeenStore" /* 9932 */;
+import BadgeDirectorySeenStore from "BadgeDirectorySeenStore" /* 13934 */;
 import size from "module_2" /* 2 */;
 
 let badge_id;
 
 let tmp;
-const BadgeDirectoryActionCreators = tmp(6446);
+const BadgeDirectoryActionCreators = tmp(8835);
 let result = size.fileFinishedImporting("modules/badges/useBadgeDirectoryBadgeIndicators.tsx");
 
-export const NEW_INDICATOR_BADGE_IDS = BadgeUtils.BETA_BADGE_IDS;
 export function isNewIndicatorBadgeId(badgeId) {
-  const BETA_BADGE_IDS = BadgeUtils.BETA_BADGE_IDS;
-  return BETA_BADGE_IDS.has(badgeId);
+  const NEW_INDICATOR_BADGE_IDS = BadgeUtils.NEW_INDICATOR_BADGE_IDS;
+  return NEW_INDICATOR_BADGE_IDS.has(badgeId);
 }
 export function dismissBadgeDirectoryBadgeIndicator(badgeId) {
-  const BETA_BADGE_IDS = BadgeUtils.BETA_BADGE_IDS;
-  if (BETA_BADGE_IDS.has(badgeId)) {
+  const NEW_INDICATOR_BADGE_IDS = BadgeUtils.NEW_INDICATOR_BADGE_IDS;
+  if (NEW_INDICATOR_BADGE_IDS.has(badgeId)) {
     const tmpResult = BadgeDirectoryActionCreators;
     const result = tmpResult.markBadgeDirectoryBadgeIndicatorSeen(badgeId);
   }
@@ -43,8 +42,8 @@ export function useBadgeDirectoryBadgeIndicators(badges) {
       if (enabled) {
         const found = badges.filter((badge_id) => {
           badge_id = badge_id.badge_id;
-          const BETA_BADGE_IDS = badges(enabled[2]).BETA_BADGE_IDS;
-          const hasItem = BETA_BADGE_IDS.has(badge_id) && !set.has(badge_id);
+          const NEW_INDICATOR_BADGE_IDS = badges(enabled[2]).NEW_INDICATOR_BADGE_IDS;
+          const hasItem = NEW_INDICATOR_BADGE_IDS.has(badge_id) && !set.has(badge_id);
           return hasItem;
         });
         const self3 = this;
@@ -68,10 +67,10 @@ export function useDismissBadgeDirectoryBadgeIndicator(badgeId) {
   const effect = react.useEffect(() => {
     const tmp2 = null != badgeId && enabled;
     if (tmp2) {
-      const BETA_BADGE_IDS = BadgeUtils.BETA_BADGE_IDS;
+      const NEW_INDICATOR_BADGE_IDS = BadgeUtils.NEW_INDICATOR_BADGE_IDS;
       const tmp3 = require;
-      if (BETA_BADGE_IDS.has(badgeId)) {
-        const tmp3Result = tmp3(6446);
+      if (NEW_INDICATOR_BADGE_IDS.has(badgeId)) {
+        const tmp3Result = tmp3(8835);
         const result = tmp3Result.markBadgeDirectoryBadgeIndicatorSeen(tmp);
       }
     }

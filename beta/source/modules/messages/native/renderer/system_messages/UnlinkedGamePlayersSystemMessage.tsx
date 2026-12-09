@@ -1,14 +1,14 @@
-// Module ID: 14438
-// Function ID: 14439
+// Module ID: 8401
+// Function ID: 8402
 // Name: UnlinkedGamePlayersSystemMessage
-// Dependencies: [32, 1071, 13014, 12068, 14439, 1112, 14440, 2]
+// Dependencies: [32, 1071, 8402, 8403, 8405, 1113, 8407, 2]
 // Exports: createUnlinkedGamePlayersSystemMessage
 
-// Module 14438 (UnlinkedGamePlayersSystemMessage)
+// Module 8401 (UnlinkedGamePlayersSystemMessage)
 import Constants from "Constants" /* 1071 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12068 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14439 */;
-import createCommonMessageDefault from "createCommonMessage" /* 14440 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8403 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8405 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8407 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -21,7 +21,7 @@ export function createUnlinkedGamePlayersSystemMessage(roleStyle, unlinkedGamePl
   let tmp4;
   let tmp5;
   roleStyle = roleStyle.roleStyle;
-  let obj = roleStyle(13014);
+  let obj = roleStyle(8402);
   const firstMessagePerAuthor = obj.getFirstMessagePerAuthor(unlinkedGamePlayerPlaceholders);
   const mapped = firstMessagePerAuthor.map((message) => {
     const obj = useAuthorWithProcessedColor;
@@ -32,10 +32,10 @@ export function createUnlinkedGamePlayersSystemMessage(roleStyle, unlinkedGamePl
   [tmp4, tmp5] = mapped;
   _slicedToArray(mapped, 2);
   if (mapped.length <= 1) {
-    const intl2 = tmp(1112).intl;
+    const intl2 = tmp(1113).intl;
     const formatToParts = intl2.formatToParts;
     let name;
-    const DbQxMP = tmp(1112).t.DbQxMP;
+    const DbQxMP = tmp(1113).t.DbQxMP;
     if (tmp4 != null) {
       name = tmp4.name;
     }
@@ -45,19 +45,19 @@ export function createUnlinkedGamePlayersSystemMessage(roleStyle, unlinkedGamePl
       onClick = tmp4.onClick;
     }
     formatToPartsResult = formatToParts(DbQxMP, obj3);
-  } else if (mapped.length <= roleStyle(13014).MAX_NAMED_PLAYERS) {
-    const intl = tmp(1112).intl;
+  } else if (mapped.length <= roleStyle(8402).MAX_NAMED_PLAYERS) {
+    const intl = tmp(1113).intl;
     const obj4 = { a: null, aOnClick: null, b: null, bOnClick: null };
     ({ name: obj2.a, onClick: obj2.aOnClick } = tmp4);
     ({ name: obj2.b, onClick: obj2.bOnClick } = tmp5);
-    formatToPartsResult = intl.formatToParts(tmp(1112).t.Me666b, obj4);
+    formatToPartsResult = intl.formatToParts(tmp(1113).t.Me666b, obj4);
   } else {
-    const intl3 = tmp(1112).intl;
+    const intl3 = tmp(1113).intl;
     const formatToParts2 = intl3.formatToParts;
     ({ name: obj5.a, onClick: obj5.aOnClick } = tmp4);
     ({ name: obj5.b, onClick: obj5.bOnClick } = tmp5);
-    const obj9 = { a: null, aOnClick: null, b: null, bOnClick: null, count: mapped.length - roleStyle(13014).MAX_NAMED_PLAYERS };
-    const Mb0AX6 = tmp(1112).t.Mb0AX6;
+    const obj9 = { a: null, aOnClick: null, b: null, bOnClick: null, count: mapped.length - roleStyle(8402).MAX_NAMED_PLAYERS };
+    const Mb0AX6 = tmp(1113).t.Mb0AX6;
     formatToPartsResult = formatToParts2(Mb0AX6, obj9);
   }
   const obj10 = { content: formatToPartsResult, type: MessageTypes.IN_GAME_MESSAGE_NUX };

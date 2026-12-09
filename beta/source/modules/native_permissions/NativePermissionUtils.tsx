@@ -1,13 +1,13 @@
-// Module ID: 7931
-// Function ID: 7932
+// Module ID: 6534
+// Function ID: 6535
 // Name: NativePermissionUtils
-// Dependencies: [7622, 7932, 7936, 2, 7933]
+// Dependencies: [6535, 6536, 6540, 2, 6537]
 
-// Module 7931 (NativePermissionUtils)
-import ProcessArgs2 from "ProcessArgs" /* 7622 */;
-import nativePermissionDesktopNullUtils from "nativePermissionDesktopNullUtils" /* 7932 */;
-import NativePermissionBaseUtils from "NativePermissionBaseUtils" /* 7933 */;
-import mobile_NativePermissionUtils from "mobile/NativePermissionUtils" /* 7936 */;
+// Module 6534 (NativePermissionUtils)
+import ProcessArgs2 from "ProcessArgs" /* 6535 */;
+import nativePermissionDesktopNullUtils from "nativePermissionDesktopNullUtils" /* 6536 */;
+import NativePermissionBaseUtils from "NativePermissionBaseUtils" /* 6537 */;
+import mobile_NativePermissionUtils from "mobile/NativePermissionUtils" /* 6540 */;
 import size from "module_2" /* 2 */;
 
 let _default;

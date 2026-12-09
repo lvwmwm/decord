@@ -1,8 +1,8 @@
-// Module ID: 6646
-// Function ID: 6647
+// Module ID: 6310
+// Function ID: 6311
 // Dependencies: [2]
 
-// Module 6646
+// Module 6310
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/outfit/goth_vamp.png.js");

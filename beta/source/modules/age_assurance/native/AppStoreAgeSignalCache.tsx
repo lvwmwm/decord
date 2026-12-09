@@ -1,17 +1,17 @@
-// Module ID: 8126
-// Function ID: 8127
+// Module ID: 8163
+// Function ID: 8164
 // Name: AppStoreAgeSignalCache
-// Dependencies: [1388, 8125, 1379, 8127, 8130, 510, 1243, 2]
+// Dependencies: [1389, 8162, 1380, 8164, 8167, 510, 1244, 2]
 // Exports: isAgeSignalCached, recordAgeSignalSubmitted
 
-// Module 8126 (AppStoreAgeSignalCache)
+// Module 8163 (AppStoreAgeSignalCache)
 import Storage2 from "Storage" /* 510 */;
-import SentryUtilsDefault from "SentryUtils" /* 1243 */;
-import react_native from "react-native" /* 1379 */;
-import AppStoreConsentReinstateEndpointExperiment from "AppStoreConsentReinstateEndpointExperiment" /* 8125 */;
-import u8 from "u8" /* 8127 */;
-import SHA256 from "SHA256" /* 8130 */;
-import UserStore from "UserStore" /* 1388 */;
+import SentryUtilsDefault from "SentryUtils" /* 1244 */;
+import react_native from "react-native" /* 1380 */;
+import AppStoreConsentReinstateEndpointExperiment from "AppStoreConsentReinstateEndpointExperiment" /* 8162 */;
+import u8 from "u8" /* 8164 */;
+import SHA256 from "SHA256" /* 8167 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 function isAgeSignalCacheEnabled() {

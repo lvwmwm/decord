@@ -1,19 +1,19 @@
-// Module ID: 8793
-// Function ID: 8794
+// Module ID: 9318
+// Function ID: 9319
 // Name: GuildBadgeV2
-// Dependencies: [19, 21, 5101, 1187, 5108, 8792, 8791, 8794, 575, 8797, 2]
+// Dependencies: [19, 21, 5186, 1188, 5193, 9317, 9316, 9319, 575, 9322, 2]
 // Exports: default, hasGuildBadge
 
-// Module 8793 (GuildBadgeV2)
+// Module 9318 (GuildBadgeV2)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1187 */;
-import shared from "shared" /* 5108 */;
-import GuildTraits from "GuildTraits" /* 8791 */;
-import BadgeCategory from "BadgeCategory" /* 8792 */;
-import GuildBadgeImageSource from "GuildBadgeImageSource" /* 8797 */;
+import native from "native" /* 1188 */;
+import shared from "shared" /* 5193 */;
+import GuildTraits from "GuildTraits" /* 9316 */;
+import BadgeCategory from "BadgeCategory" /* 9317 */;
+import GuildBadgeImageSource from "GuildBadgeImageSource" /* 9322 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -42,7 +42,7 @@ export default function GuildBadgeV2(arg0) {
       const tmp5Result5 = native;
       const iconSize = tmp5Result5.getIconSize(size);
       const obj = { size: "custom", color: nativeDefault.colors.BADGE_INVERTED_BACKGROUND, secondaryColor: nativeDefault.colors.BADGE_INVERTED_TEXT, style: items };
-      const ExperimentalWebBadgeIcon = tmp5(8794).ExperimentalWebBadgeIcon;
+      const ExperimentalWebBadgeIcon = tmp5(9319).ExperimentalWebBadgeIcon;
       const size1 = { width: iconSize, height: iconSize };
       items = [size1, ];
       let icon = merged.style;
@@ -57,7 +57,7 @@ export default function GuildBadgeV2(arg0) {
       const guildBadgeImageSource = tmp5Result6.getGuildBadgeImageSource(guild, tmp8);
       let tmp10 = null;
       if (null != guildBadgeImageSource) {
-        const Icon = tmp5(1187).Icon;
+        const Icon = tmp5(1188).Icon;
         const merged1 = Object.assign(merged);
         tmp10 = <Icon size={size} source={guildBadgeImageSource} style={tmp4.icon} disableColor />;
       }

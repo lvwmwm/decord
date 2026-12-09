@@ -1,20 +1,20 @@
-// Module ID: 2158
-// Function ID: 2159
+// Module ID: 2162
+// Function ID: 2163
 // Name: ImageProxyUtils
-// Dependencies: [2159, 1449, 1381, 2]
+// Dependencies: [2163, 1451, 1382, 2]
 // Exports: getSizedImageAssetURL, isImageProxyURL
 
-// Module 2158 (ImageProxyUtils)
-import URLUtilsDefault from "URLUtils" /* 1381 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1449 */;
-import UrlHostUtils from "UrlHostUtils" /* 2159 */;
+// Module 2162 (ImageProxyUtils)
+import URLUtilsDefault from "URLUtils" /* 1382 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1451 */;
+import UrlHostUtils from "UrlHostUtils" /* 2163 */;
 import size_mod from "module_2" /* 2 */;
 
-function getSizedImageProxyURL(iconUrl, size) {
+function getSizedImageProxyURL(bannerUrl, size) {
   let format;
   let keepAspectRatio;
   const obj = URLUtilsDefault;
-  const str = obj.toURLSafe(iconUrl);
+  const str = obj.toURLSafe(bannerUrl);
   if (null != str) {
     let startsWithResult = _Set1.has(str.hostname);
     if (startsWithResult) {
@@ -47,7 +47,7 @@ function getSizedImageProxyURL(iconUrl, size) {
       return str.toString();
     }
   }
-  return iconUrl;
+  return bannerUrl;
 }
 let str = window.GLOBAL_ENV.IMAGE_PROXY_ENDPOINTS;
 let parts;
@@ -74,11 +74,11 @@ let result = size.fileFinishedImporting("modules/image_proxy/ImageProxyUtils.tsx
 
 export { isImageProxyURL };
 export { getSizedImageProxyURL };
-export function getSizedImageAssetURL(iconUrl, size) {
+export function getSizedImageAssetURL(bannerUrl, size) {
   const obj = URLUtilsDefault;
-  const str = obj.toURLSafe(iconUrl);
+  const str = obj.toURLSafe(bannerUrl);
   if (null == str) {
-    return iconUrl;
+    return bannerUrl;
   } else {
     let startsWithResult = _Set1.has(str.hostname);
     if (startsWithResult) {
@@ -86,10 +86,10 @@ export function getSizedImageAssetURL(iconUrl, size) {
       startsWithResult = pathname.startsWith("/external/");
     }
     if (startsWithResult) {
-      return getSizedImageProxyURL(iconUrl, size);
+      return getSizedImageProxyURL(bannerUrl, size);
     } else {
       const tmpResult = URLUtilsDefault;
-      if (tmpResult.isDiscordCdnUrl(iconUrl)) {
+      if (tmpResult.isDiscordCdnUrl(bannerUrl)) {
         if (null != size.size) {
           const _String = String;
           size = size.size;
@@ -103,7 +103,7 @@ export function getSizedImageAssetURL(iconUrl, size) {
           if (NumberResult > 0) {
             const _Number = Number;
             if (Number(StringResult) > NumberResult) {
-              return iconUrl;
+              return bannerUrl;
             }
           }
           const searchParams = str.searchParams;
@@ -111,7 +111,7 @@ export function getSizedImageAssetURL(iconUrl, size) {
         }
         return str.toString();
       } else {
-        return iconUrl;
+        return bannerUrl;
       }
     }
   }

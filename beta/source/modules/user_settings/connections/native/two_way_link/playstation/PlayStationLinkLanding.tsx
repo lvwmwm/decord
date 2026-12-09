@@ -1,17 +1,17 @@
-// Module ID: 7844
-// Function ID: 7845
+// Module ID: 7890
+// Function ID: 7891
 // Name: PlayStationLinkLanding
-// Dependencies: [19, 7843, 1071, 21, 5101, 1112, 7225, 7814, 1502, 2189, 7845, 7817, 2]
+// Dependencies: [19, 7889, 1071, 21, 5186, 1113, 6769, 7860, 1505, 2194, 7891, 7863, 2]
 // Exports: PlayStationLinkLanding
 
-// Module 7844 (PlayStationLinkLanding)
+// Module 7890 (PlayStationLinkLanding)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
-import PlayStationLinkConstants from "PlayStationLinkConstants" /* 7843 */;
-import _modDef7845 from "module_7845" /* 7845 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
+import PlayStationLinkConstants from "PlayStationLinkConstants" /* 7889 */;
+import _modDef7891 from "module_7891" /* 7891 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -26,13 +26,13 @@ export function PlayStationLinkLanding(platformType) {
   navigation = undefined;
   platformType = platformType.platformType;
   const tmp = closure_7();
-  let obj = navigation(1502);
+  let obj = navigation(1505);
   navigation = obj.useNavigation();
   let obj2 = HelpdeskUtilsDefault;
   const articleURL = obj2.getArticleURL(HelpdeskArticles.PS_CONNECTION);
-  let intl = navigation(1112).intl;
+  let intl = navigation(1113).intl;
   let items = [navigation];
-  const formatResult = intl.format(navigation(1112).t.kqZQNe, { helpdeskArticleUrl: articleURL });
+  const formatResult = intl.format(navigation(1113).t.kqZQNe, { helpdeskArticleUrl: articleURL });
   const memo = react.useMemo(() => {
     let intl;
     let intl2;
@@ -50,11 +50,11 @@ export function PlayStationLinkLanding(platformType) {
     navigation.push(constants.PRE_CONNECT);
   }, items);
   const memo1 = react.useMemo(() => {
-    const obj = { uri: _modDef7845 };
+    const obj = { uri: _modDef7891 };
     return obj;
   }, []);
-  const TwoWayLinkLanding = navigation(7817).TwoWayLinkLanding;
-  let intl2 = navigation(1112).intl;
-  let intl3 = navigation(1112).intl;
-  return <TwoWayLinkLanding platformType={platformType} img={memo1} imgStyle={tmp.image} headerConnect={intl2.string(navigation(1112).t.xAWHOy)} headerReconnect={intl3.string(navigation(1112).t["ZJ/vBh"])} body={formatResult} onNext={callback} valueProps={memo} />;
+  const TwoWayLinkLanding = navigation(7863).TwoWayLinkLanding;
+  let intl2 = navigation(1113).intl;
+  let intl3 = navigation(1113).intl;
+  return <TwoWayLinkLanding platformType={platformType} img={memo1} imgStyle={tmp.image} headerConnect={intl2.string(navigation(1113).t.xAWHOy)} headerReconnect={intl3.string(navigation(1113).t["ZJ/vBh"])} body={formatResult} onNext={callback} valueProps={memo} />;
 }

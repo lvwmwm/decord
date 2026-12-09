@@ -1,15 +1,15 @@
-// Module ID: 16730
-// Function ID: 16731
+// Module ID: 17090
+// Function ID: 17091
 // Name: OrbsArcadeInfoSheet
-// Dependencies: [19, 16701, 21, 504, 10807, 16731, 1112, 16721, 16711, 2]
+// Dependencies: [19, 17062, 21, 504, 10732, 17091, 1113, 17081, 17071, 2]
 // Exports: default
 
-// Module 16730 (OrbsArcadeInfoSheet)
+// Module 17090 (OrbsArcadeInfoSheet)
 import Fragment from "Fragment" /* 21 */;
-import OrbsArcadeSheetActionsDefault from "OrbsArcadeSheetActions" /* 16721 */;
-import OrbsArcadeGameGraphicDefault from "OrbsArcadeGameGraphic" /* 16731 */;
+import OrbsArcadeSheetActionsDefault from "OrbsArcadeSheetActions" /* 17081 */;
+import OrbsArcadeGameGraphicDefault from "OrbsArcadeGameGraphic" /* 17091 */;
 import react from "react" /* 19 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 16701 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17062 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -26,17 +26,17 @@ export default function OrbsArcadeInfoSheet(gameId) {
   const stateFromStores = obj.useStateFromStores(items, () => OrbsArcadeStore.getGame(gameId), items1);
   let tmp5Result2 = null;
   if (null != stateFromStores) {
-    const PromoSheet = tmp(10807).PromoSheet;
+    const PromoSheet = tmp(10732).PromoSheet;
     let tmp5Result;
-    const tmpResult = gameId(16731);
+    const tmpResult = gameId(17091);
     if (tmpResult.hasOrbsArcadeGameGraphic(stateFromStores)) {
       const obj2 = { game: stateFromStores };
       tmp5Result = tmp5(OrbsArcadeGameGraphicDefault, obj2);
     }
-    const obj3 = { gradientColor: "blue", illustration: tmp5Result, title: intl.string(gameId(1112).t["3AT3DL"]), description: intl2.string(gameId(1112).t.GSj8gp), actions: null };
-    intl = tmp(1112).intl;
-    intl2 = tmp(1112).intl;
-    ({ game: stateFromStores, sheetKey: "OrbsArcadeInfoSheet", location: gameId(16711).OrbsArcadeCtaLocation.INFO_SHEET, surface, secondaryAction: gameId(16721).OrbsArcadeSheetSecondaryAction.CLOSE, direction: "vertical" });
+    const obj3 = { gradientColor: "blue", illustration: tmp5Result, title: intl.string(gameId(1113).t["3AT3DL"]), description: intl2.string(gameId(1113).t.GSj8gp), actions: null };
+    intl = tmp(1113).intl;
+    intl2 = tmp(1113).intl;
+    ({ game: stateFromStores, sheetKey: "OrbsArcadeInfoSheet", location: gameId(17071).OrbsArcadeCtaLocation.INFO_SHEET, surface, secondaryAction: gameId(17081).OrbsArcadeSheetSecondaryAction.CLOSE, direction: "vertical" });
     OrbsArcadeSheetActionsDefault;
     tmp5Result2 = tmp5(PromoSheet, obj3);
   }

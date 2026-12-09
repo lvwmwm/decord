@@ -1,18 +1,18 @@
-// Module ID: 14134
-// Function ID: 14135
+// Module ID: 14607
+// Function ID: 14608
 // Name: IconActionButton
-// Dependencies: [19, 21, 5101, 575, 1380, 1187, 5707, 6210, 5692, 9068, 2]
+// Dependencies: [19, 21, 5186, 575, 1381, 1188, 5729, 6809, 5708, 9026, 2]
 // Exports: default
 
-// Module 14134 (IconActionButton)
+// Module 14607 (IconActionButton)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1187 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import useFontScale from "useFontScale" /* 5707 */;
-import shared_components_Badge from "shared_components/Badge" /* 9068 */;
+import native from "native" /* 1188 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import useFontScale from "useFontScale" /* 5729 */;
+import shared_components_Badge from "shared_components/Badge" /* 9026 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const shared_components_BadgeDefault = shared_components_Badge;
@@ -109,7 +109,7 @@ export default function IconActionButton(variant) {
   const obj = { ref, hitSlop, onPress, onLongPress, disabled, accessibilityRole: "button", accessibilityLabel, accessibilityActions, onAccessibilityAction, style: items, children: items1 };
   items = [tmp.actionIconButtonPressable, "outlined" === str ? tmp.outlined : tmp.filled, , , ];
   let roundButton;
-  const PressableOpacity = tmp2(6210).PressableOpacity;
+  const PressableOpacity = tmp2(6809).PressableOpacity;
   const tmp7 = hasOwnProperty;
   if (!tmp10Result) {
     roundButton = tmp.roundButton;
@@ -124,13 +124,13 @@ export default function IconActionButton(variant) {
   items1 = [React3(closure_7, { IconComponent, color, source }), , , ];
   if (tmp10Result) {
     const obj2 = { variant: "body-sm/semibold", color: buttonTextColor, style: tmp.actionText, children: buttonText };
-    tmp10Result = tmp10(tmp2(5692).Text, obj2);
+    tmp10Result = tmp10(tmp2(5708).Text, obj2);
   }
   items1[1] = tmp10Result;
   let tmp10Result2 = null;
   if (num > 0) {
     const obj3 = { style: tmp.countStyle, value: num };
-    tmp10Result2 = tmp10(tmp2(1187).Badge, obj3);
+    tmp10Result2 = tmp10(tmp2(1188).Badge, obj3);
   }
   items1[2] = tmp10Result2;
   if (badge) {

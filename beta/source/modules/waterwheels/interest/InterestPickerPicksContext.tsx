@@ -1,15 +1,15 @@
-// Module ID: 19895
-// Function ID: 19896
+// Module ID: 20263
+// Function ID: 20264
 // Name: InterestPickerPicksContext
-// Dependencies: [19, 8982, 21, 18111, 38, 2]
+// Dependencies: [19, 8923, 21, 18461, 38, 2]
 // Exports: default, useInterestPickerPicks
 
-// Module 19895 (InterestPickerPicksContext)
+// Module 20263 (InterestPickerPicksContext)
 import Fragment from "Fragment" /* 21 */;
 import _modDef38 from "module_38" /* 38 */;
-import InterestPickerActionCreators from "InterestPickerActionCreators" /* 18111 */;
+import InterestPickerActionCreators from "InterestPickerActionCreators" /* 18461 */;
 import react from "react" /* 19 */;
-import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8982 */;
+import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8923 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -18,9 +18,9 @@ const value = {
   getPicks() {
     return InterestPickerSessionStore.getPicks();
   },
-  setPicks(gameIds) {
+  setPicks(items) {
     const obj = InterestPickerActionCreators;
-    return obj.setInterestPickerPicks(gameIds);
+    return obj.setInterestPickerPicks(items);
   }
 };
 const result = size.fileFinishedImporting("modules/waterwheels/interest/InterestPickerPicksContext.tsx");

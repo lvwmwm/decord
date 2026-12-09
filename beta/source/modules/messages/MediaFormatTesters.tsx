@@ -1,13 +1,13 @@
-// Module ID: 6461
-// Function ID: 6462
+// Module ID: 5800
+// Function ID: 5801
 // Name: MediaFormatTesters
-// Dependencies: [32, 1380, 6462, 2]
+// Dependencies: [32, 1381, 5801, 2]
 // Exports: isAnimatedImageUrl, isAudioFile, isGifLikeFile, isImageContentType, isImageFile, isImageUrl, isRiveFile, isVideoContentType, isVideoFile, isVideoUrl, isWebPlayerVideoFile, isWebPlayerVideoUrl, urlMatchesFileExtension
 
-// Module 6461 (MediaFormatTesters)
-import WebViewWebmSupportTest from "WebViewWebmSupportTest" /* 6462 */;
+// Module 5800 (MediaFormatTesters)
+import WebViewWebmSupportTest from "WebViewWebmSupportTest" /* 5801 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import PlatformUtils_mod from "PlatformUtils" /* 1380 */;
+import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;
@@ -103,12 +103,8 @@ export function isAnimatedImageUrl(coverImage) {
 export function isGifLikeFile(arg0, arg1) {
   let tmp = null != arg0;
   if (tmp) {
-    let isMatch = re5.test(arg0);
-    if (!isMatch) {
-      const isMatch1 = arg1 && re4.test(arg0);
-      isMatch = isMatch1;
-    }
-    tmp = isMatch;
+    tmp = re5.test(arg0) || arg1;
+    re5.test(arg0) || arg1;
   }
   return tmp;
 }

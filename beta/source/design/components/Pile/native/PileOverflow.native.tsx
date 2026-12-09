@@ -1,18 +1,18 @@
-// Module ID: 11635
-// Function ID: 11636
+// Module ID: 13546
+// Function ID: 13547
 // Name: PileOverflow
-// Dependencies: [19, 17, 2190, 21, 5101, 575, 563, 5692, 2027, 2]
+// Dependencies: [19, 17, 2195, 21, 5186, 575, 563, 5708, 2030, 2]
 // Exports: PileOverflow
 
-// Module 11635 (PileOverflow)
+// Module 13546 (PileOverflow)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
-import NumberUtils from "NumberUtils" /* 2027 */;
+import NumberUtils from "NumberUtils" /* 2030 */;
 import react from "react" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2190 */;
+import LocaleStore from "LocaleStore" /* 2195 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -52,7 +52,7 @@ export function PileOverflow(size) {
   }
   items1[1] = obj2;
   const obj3 = { style: items1, children: tmp6(Text, obj4) };
-  Text = tmp(5692).Text;
+  Text = tmp(5708).Text;
   let str = map.get(size);
   tmp6 = React3;
   if (str == null) {

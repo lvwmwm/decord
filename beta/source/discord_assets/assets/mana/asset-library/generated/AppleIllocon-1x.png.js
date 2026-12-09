@@ -1,8 +1,8 @@
-// Module ID: 13786
-// Function ID: 13787
+// Module ID: 13651
+// Function ID: 13652
 // Dependencies: [2]
 
-// Module 13786
+// Module 13651
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/AppleIllocon-1x.png.js");

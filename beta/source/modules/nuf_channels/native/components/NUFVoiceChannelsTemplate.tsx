@@ -1,16 +1,16 @@
-// Module ID: 8518
-// Function ID: 8519
+// Module ID: 9063
+// Function ID: 9064
 // Name: NUFVoiceChannelsTemplate
-// Dependencies: [19, 21, 8519, 1112, 8520, 8511, 2020, 6855, 2]
+// Dependencies: [19, 21, 9064, 1113, 9065, 9056, 2023, 6020, 2]
 // Exports: default
 
-// Module 8518 (NUFVoiceChannelsTemplate)
+// Module 9063 (NUFVoiceChannelsTemplate)
 import Fragment from "Fragment" /* 21 */;
-import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2020 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6855 */;
-import NUFChannelsManagerDefault from "NUFChannelsManager" /* 8511 */;
-import NUFTemplateDefault from "NUFTemplate" /* 8519 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8520 */;
+import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2023 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6020 */;
+import NUFChannelsManagerDefault from "NUFChannelsManager" /* 9056 */;
+import NUFTemplateDefault from "NUFTemplate" /* 9064 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9065 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -20,10 +20,10 @@ let result = size.fileFinishedImporting("modules/nuf_channels/native/components/
 export default function NUFVoiceChannelsTemplate(channel) {
   channel = channel.channel;
   NUFTemplateDefault;
-  const intl = channel(1112).intl;
-  const intl2 = channel(1112).intl;
-  const intl3 = channel(1112).intl;
-  return <tmp title={intl.string(channel(1112).t.w5HAll)} description={intl2.string(channel(1112).t.Ww4hhq)} imageSrc={AssetRegistryDefault} CTALabel={intl3.string(channel(1112).t.eIi3Om)} onCTAPress={function onCTAPress() {
+  const intl = channel(1113).intl;
+  const intl2 = channel(1113).intl;
+  const intl3 = channel(1113).intl;
+  return <tmp title={intl.string(channel(1113).t.w5HAll)} description={intl2.string(channel(1113).t.Ww4hhq)} imageSrc={AssetRegistryDefault} CTALabel={intl3.string(channel(1113).t.eIi3Om)} onCTAPress={function onCTAPress() {
     const obj = NUFChannelsManagerDefault;
     const result = obj.handleVoiceChannelsOnboard();
     const obj2 = KeyboardManagerUtilsAll;

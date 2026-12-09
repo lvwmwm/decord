@@ -1,18 +1,18 @@
-// Module ID: 11742
-// Function ID: 11743
+// Module ID: 13872
+// Function ID: 13873
 // Name: PremiumGiftCustomization
-// Dependencies: [32, 19, 17, 1390, 21, 5101, 575, 1502, 11202, 11743, 1112, 11377, 11744, 5692, 11405, 11407, 11745, 2]
+// Dependencies: [32, 19, 17, 1391, 21, 5186, 575, 1505, 10405, 13873, 1113, 10504, 13874, 5708, 10531, 10533, 13875, 2]
 // Exports: default
 
-// Module 11742 (PremiumGiftCustomization)
+// Module 13872 (PremiumGiftCustomization)
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1112 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
+import intl4 from "intl" /* 1113 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let navigation;

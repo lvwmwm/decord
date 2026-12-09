@@ -1,11 +1,11 @@
-// Module ID: 11321
-// Function ID: 11322
+// Module ID: 9489
+// Function ID: 9490
 // Name: Stripe3DSChallenge
-// Dependencies: [5, 5879, 2]
+// Dependencies: [5, 5954, 2]
 // Exports: authenticateStripePaymentIntent
 
-// Module 11321 (Stripe3DSChallenge)
-import StripeUtils from "StripeUtils" /* 5879 */;
+// Module 9489 (Stripe3DSChallenge)
+import StripeUtils from "StripeUtils" /* 5954 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

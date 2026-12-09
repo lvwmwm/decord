@@ -1,22 +1,22 @@
-// Module ID: 9118
-// Function ID: 9119
+// Module ID: 11884
+// Function ID: 11885
 // Name: ConversationNavigatorMoreMenu
-// Dependencies: [19, 17, 9099, 21, 5101, 575, 504, 1112, 9119, 9098, 9101, 5782, 9121, 5797, 7596, 9123, 9125, 8002, 7803, 2]
+// Dependencies: [19, 17, 11795, 21, 5186, 575, 504, 1113, 11885, 11874, 11877, 5898, 11887, 5913, 7643, 11873, 9989, 8039, 7849, 2]
 // Exports: default
 
-// Module 9118 (ConversationNavigatorMoreMenu)
+// Module 11884 (ConversationNavigatorMoreMenu)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1112 */;
-import LinkIcon from "LinkIcon" /* 5797 */;
-import MoreHorizontalIcon from "MoreHorizontalIcon" /* 7803 */;
-import IconButton2 from "IconButton" /* 8002 */;
-import ThumbsUpIcon from "ThumbsUpIcon" /* 9119 */;
-import ThumbsDownIcon from "ThumbsDownIcon" /* 9121 */;
+import intl4 from "intl" /* 1113 */;
+import LinkIcon from "LinkIcon" /* 5913 */;
+import MoreHorizontalIcon from "MoreHorizontalIcon" /* 7849 */;
+import IconButton2 from "IconButton" /* 8039 */;
+import ThumbsUpIcon from "ThumbsUpIcon" /* 11885 */;
+import ThumbsDownIcon from "ThumbsDownIcon" /* 11887 */;
 import react_mod from "react" /* 19 */;
-import SelectedConversationStore from "SelectedConversationStore" /* 9099 */;
-import createStyles from "createStyles" /* 5101 */;
+import SelectedConversationStore from "SelectedConversationStore" /* 11795 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -99,7 +99,7 @@ export default function ConversationNavigatorMoreMenu(channelId) {
           }
       };
       const arraySpreadResult = HermesBuiltin.arraySpread(items1, items, 0);
-      intl3 = tmp2(1112).intl;
+      intl3 = tmp2(1113).intl;
       items1[arraySpreadResult] = obj3;
       tmp4 = items1;
     }

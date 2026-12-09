@@ -1,16 +1,16 @@
-// Module ID: 18333
-// Function ID: 18334
+// Module ID: 18705
+// Function ID: 18706
 // Name: NotificationCenterStore
-// Dependencies: [32, 7035, 1088, 504, 7007, 11, 572, 2]
+// Dependencies: [32, 9017, 1088, 504, 9020, 11, 572, 2]
 
-// Module 18333 (NotificationCenterStore)
+// Module 18705 (NotificationCenterStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 7007 */;
+import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9020 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import RecentMentionsStore from "RecentMentionsStore" /* 7035 */;
+import RecentMentionsStore from "RecentMentionsStore" /* 9017 */;
 import size from "module_2" /* 2 */;
 
 function handleLoadFinished() {

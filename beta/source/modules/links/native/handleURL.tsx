@@ -1,14 +1,14 @@
-// Module ID: 5777
-// Function ID: 5778
+// Module ID: 5893
+// Function ID: 5894
 // Name: handleURL
-// Dependencies: [5, 17, 5316, 1071, 3, 5778, 5779, 5780, 5781, 2070, 5782, 1112, 5812, 1380, 5315, 5815, 1383, 5816, 5903, 5904, 2]
+// Dependencies: [5, 17, 5618, 1071, 3, 5894, 5895, 5896, 5897, 2073, 5898, 1113, 5928, 1381, 5617, 5931, 1384, 5932, 5967, 5968, 2]
 // Exports: default
 
-// Module 5777 (handleURL)
+// Module 5893 (handleURL)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ActionSheetStore from "ActionSheetStore" /* 5316 */;
+import ActionSheetStore from "ActionSheetStore" /* 5618 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -164,10 +164,10 @@ let obj = function _handleURL() {
             return { value: "JSON", done: null };
           } else {
             tryHandleUniversalLink = closure_132_1(closure_132_2[15])(tryHandleUniversalLink);
-            let obj6 = /^https?:/i;
+            const obj6 = /^https?:/i;
             tryHandleUniversalLink = obj6.test(tryHandleUniversalLink);
             if (tryHandleUniversalLink) {
-              let obj7 = closure_132_1(closure_132_2[16]);
+              const obj7 = closure_132_1(closure_132_2[16]);
               let closure_6 = obj7.parse(tryHandleUniversalLink);
               closure_6.pathname = closure_132_9(closure_6.pathname);
               closure_6.search = closure_132_9(closure_6.search);
@@ -224,6 +224,7 @@ let obj = function _handleURL() {
           c8 = 3;
           return { value, done: true };
         } else {
+          let tmp10 = tryHandleUniversalLink;
           const logger = value;
           tryHandleUniversalLink = logger;
           if (!tryHandleUniversalLink) {
@@ -245,7 +246,6 @@ let obj = function _handleURL() {
           let closure_9 = value;
           tryHandleUniversalLink = closure_9;
           if (!tryHandleUniversalLink) {
-            let tmp9 = tryHandleUniversalLink;
             tryHandleUniversalLink = tryHandleWhitelistedURL(tryHandleUniversalLink);
             c7 = 5;
             c8 = 1;
@@ -281,53 +281,48 @@ let obj = function _handleURL() {
         const tmp = closure_2_1;
         obj = closure_2_1(closure_2_2[9]);
         if (null != obj.sanitizeUrl(tryHandleUniversalLink)) {
-          let SAFARI = constants.SAFARI;
+          let EXTERNAL = constants.EXTERNAL;
           if (tryHandleUniversalLink.startsWith("https:")) {
             const obj2 = closure_2_0(closure_2_2[12]);
-            let browserManagerSelectedBrowser = obj2.getBrowserManagerSelectedBrowser();
-            let tmp11 = closure_1;
-            const tmp9 = closure_2_0;
+            let EXTERNAL2 = obj2.getBrowserManagerSelectedBrowser();
+            let tmp10 = closure_1;
             if (closure_1 == null) {
-              tmp11 = browserManagerSelectedBrowser;
+              tmp10 = EXTERNAL2;
             }
-            SAFARI = tmp11;
-            const tmp12 = flag2 && tmp11 === constants.IN_APP;
-            if (tmp12) {
-              if (browserManagerSelectedBrowser === constants.IN_APP) {
-                const tmp9Result = tmp9(closure_2_2[13]);
-                browserManagerSelectedBrowser = tmp9Result.isIOS() ? tmp6.SAFARI : tmp6.CHROME;
+            EXTERNAL = tmp10;
+            const tmp11 = flag2 && tmp10 === constants.IN_APP;
+            if (tmp11) {
+              if (EXTERNAL2 === constants.IN_APP) {
+                EXTERNAL2 = tmp6.EXTERNAL;
               }
-              SAFARI = browserManagerSelectedBrowser;
+              EXTERNAL = EXTERNAL2;
             }
           }
-          if (constants.IN_APP === SAFARI) {
-            const obj6 = closure_2_0(closure_2_2[12]);
-            const result = obj6.browserManagerOpenUrl(tryHandleUniversalLink, tmp6.IN_APP);
+          if (constants.IN_APP === EXTERNAL) {
+            const obj4 = closure_2_0(closure_2_2[12]);
+            const result = obj4.browserManagerOpenUrl(tryHandleUniversalLink, tmp6.IN_APP);
             result.catch(() => {
               const presentFailedToast = tryHandleUniversalLink(flag[10]).presentFailedToast;
               tryHandleUniversalLink(flag[10]);
               const intl = tryHandleUniversalLink(flag[11]).intl;
               presentFailedToast("" + intl.string(tryHandleUniversalLink(flag[11]).t.HryVrx) + " " + closure_1_0);
             });
-            const obj7 = closure_2_0(closure_2_2[13]);
-            const isIOSResult = obj7.isIOS() && open.isOpen();
+            const obj5 = closure_2_0(closure_2_2[13]);
+            const isIOSResult = obj5.isIOS() && open.isOpen();
             if (isIOSResult) {
               const tmpResult = tmp(closure_2_2[14]);
               tmpResult.hideAllActionSheets();
             }
-          } else if (constants.CHROME === SAFARI) {
-            const obj5 = closure_2_0(closure_2_2[12]);
-            const result1 = obj5.browserManagerOpenUrl(tryHandleUniversalLink, tmp6.CHROME);
+          } else {
+            const EXTERNAL3 = tmp6.EXTERNAL;
+            const obj3 = closure_2_0(closure_2_2[12]);
+            const result1 = obj3.browserManagerOpenUrl(tryHandleUniversalLink, tmp6.EXTERNAL);
             result1.catch(() => {
               const presentFailedToast = tryHandleUniversalLink(flag[10]).presentFailedToast;
               tryHandleUniversalLink(flag[10]);
               const intl = tryHandleUniversalLink(flag[11]).intl;
               presentFailedToast("" + intl.string(tryHandleUniversalLink(flag[11]).t.HryVrx) + " " + closure_1_0);
             });
-          } else {
-            const SAFARI2 = tmp6.SAFARI;
-            const obj4 = closure_2_0(closure_2_2[12]);
-            const result2 = obj4.browserManagerOpenUrl(tryHandleUniversalLink, tmp6.SAFARI);
           }
         } else {
           let presentFailedToast = closure_2_0(closure_2_2[10]).presentFailedToast;

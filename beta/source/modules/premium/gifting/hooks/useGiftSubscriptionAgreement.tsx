@@ -1,10 +1,10 @@
-// Module ID: 12002
-// Function ID: 12003
+// Module ID: 11748
+// Function ID: 11749
 // Name: useGiftSubscriptionAgreement
-// Dependencies: [5, 32, 19, 12001, 11996, 2]
+// Dependencies: [5, 32, 19, 5962, 11743, 2]
 // Exports: default
 
-// Module 12002 (useGiftSubscriptionAgreement)
+// Module 11748 (useGiftSubscriptionAgreement)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -21,7 +21,7 @@ export default function useGiftSubscriptionAgreement(code) {
   if (code != null) {
     code = code.code;
   }
-  let obj = code(12001);
+  let obj = code(5962);
   let isResolvingAgreement = obj.needsGiftSubscriptionAgreement(code);
   [first, dependencyMap] = react.useState(false);
   const items = [code, isResolvingAgreement];

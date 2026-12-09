@@ -1,21 +1,21 @@
-// Module ID: 11355
-// Function ID: 11356
+// Module ID: 14740
+// Function ID: 14741
 // Name: ProductDetailsActionSheetInfo
-// Dependencies: [17, 21, 5101, 575, 11356, 5692, 6381, 11291, 1112, 11357, 2114, 2]
+// Dependencies: [17, 21, 5186, 575, 14741, 5708, 8294, 8795, 1113, 14742, 2117, 2]
 // Exports: default
 
-// Module 11355 (ProductDetailsActionSheetInfo)
+// Module 14740 (ProductDetailsActionSheetInfo)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1112 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2114 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 6381 */;
-import useProductPurchaseState from "useProductPurchaseState" /* 11291 */;
-import useProductDescription from "useProductDescription" /* 11356 */;
-import InlinePriceTagDefault from "InlinePriceTag" /* 11357 */;
+import intl3 from "intl" /* 1113 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8294 */;
+import useProductPurchaseState from "useProductPurchaseState" /* 8795 */;
+import useProductDescription from "useProductDescription" /* 14741 */;
+import InlinePriceTagDefault from "InlinePriceTag" /* 14742 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -47,13 +47,13 @@ function ProductPurchaseStatus(product) {
   const tmp7 = View;
   if (productPurchaseState.isPurchased) {
     const obj3 = { variant: "body-md/semibold", color: "interactive-text-active", children: intl2.string(intl3.t["6cfuDj"]) };
-    const Text2 = tmp(5692).Text;
-    intl2 = tmp(1112).intl;
+    const Text2 = tmp(5708).Text;
+    intl2 = tmp(1113).intl;
     children = tmp6(Text2, obj3);
   } else if (tmp5) {
     const obj4 = { variant: "body-md/semibold", color: "interactive-text-active", children: intl.string(intl3.t.BEjTij) };
-    const Text = tmp(5692).Text;
-    intl = tmp(1112).intl;
+    const Text = tmp(5708).Text;
+    intl = tmp(1113).intl;
     children = tmp6(Text, obj4);
   } else {
     children = !result;

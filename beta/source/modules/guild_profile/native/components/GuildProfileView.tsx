@@ -1,31 +1,31 @@
-// Module ID: 8786
-// Function ID: 8787
+// Module ID: 9311
+// Function ID: 9312
 // Name: GuildProfileView
-// Dependencies: [19, 17, 4972, 1071, 21, 5123, 5162, 5101, 575, 504, 4964, 1496, 1414, 8787, 5788, 5310, 5665, 8788, 5656, 8789, 5692, 8802, 14374, 2]
+// Dependencies: [19, 17, 5057, 1071, 21, 5208, 5247, 5186, 575, 504, 5049, 1499, 1416, 9312, 5904, 5996, 5699, 9313, 5735, 9314, 5708, 9327, 14550, 2]
 // Exports: default, getBackgroundForProfile
 
-// Module 8786 (GuildProfileView)
+// Module 9311 (GuildProfileView)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 4964 */;
-import themes from "themes" /* 5123 */;
-import native from "native" /* 5162 */;
-import useThemeDefault from "useTheme" /* 5310 */;
-import LinearGradientDefault from "LinearGradient" /* 5656 */;
-import useToken from "useToken" /* 5665 */;
-import FastImageDefault from "FastImage" /* 5788 */;
-import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 8787 */;
-import guild_profile_GuildProfileUtils from "guild_profile/GuildProfileUtils" /* 8788 */;
-import GuildProfileHeaderDefault from "GuildProfileHeader" /* 8789 */;
-import GuildProfileGamesDefault from "GuildProfileGames" /* 8802 */;
-import GuildProfileTraitsDefault from "GuildProfileTraits" /* 14374 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5049 */;
+import themes from "themes" /* 5208 */;
+import native from "native" /* 5247 */;
+import useToken from "useToken" /* 5699 */;
+import LinearGradientDefault from "LinearGradient" /* 5735 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import useThemeDefault from "useTheme" /* 5996 */;
+import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 9312 */;
+import guild_profile_GuildProfileUtils from "guild_profile/GuildProfileUtils" /* 9313 */;
+import GuildProfileHeaderDefault from "GuildProfileHeader" /* 9314 */;
+import GuildProfileGamesDefault from "GuildProfileGames" /* 9327 */;
+import GuildProfileTraitsDefault from "GuildProfileTraits" /* 14550 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4972 */;
+import GuildStore from "GuildStore" /* 5057 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -52,7 +52,7 @@ function GuildProfileBackground(guildProfile) {
     if (null != guildProfile.customBanner) {
       ({ id: obj2.id, customBanner: obj2.splash } = guildProfile);
       const obj3 = { id: null, splash: null, size: getDevicePixelRatioDefault() * width };
-      const getGuildDiscoverySplashSource = tmp3(1414).getGuildDiscoverySplashSource;
+      const getGuildDiscoverySplashSource = tmp3(1416).getGuildDiscoverySplashSource;
       AvatarUtilsDefault;
       const guildDiscoverySplashSource = getGuildDiscoverySplashSource(obj3);
       const obj5 = { style: tmp4.imageBanner, source: guildDiscoverySplashSource };
@@ -133,7 +133,7 @@ export default function GuildProfileView(guildProfile) {
   let tmp7Result = null != guildProfile.description && guildProfile.description.length > 0;
   if (tmp7Result) {
     const obj4 = { variant: "body-md/medium", color: "text-subtle", children: guildProfile.description };
-    tmp7Result = tmp7(guildProfile(5692).Text, obj4);
+    tmp7Result = tmp7(guildProfile(5708).Text, obj4);
   }
   items2 = [tmp7Result, closure_7(GuildProfileGamesDefault, { profile: guildProfile }), closure_7(GuildProfileTraitsDefault, { profile: guildProfile })];
   items1[2] = closure_8(View, obj3);

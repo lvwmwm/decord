@@ -1,43 +1,48 @@
-// Module ID: 15372
-// Function ID: 15373
+// Module ID: 15250
+// Function ID: 15251
 // Name: ShareScreen
-// Dependencies: [5, 32, 19, 17, 4954, 4950, 5033, 1071, 9001, 9002, 21, 5101, 575, 1112, 15373, 9003, 15374, 15375, 1257, 9024, 6184, 1380, 8750, 10124, 14189, 2121, 6106, 15376, 15377, 7256, 9061, 1627, 11592, 15378, 2]
+// Dependencies: [5, 32, 19, 17, 13312, 15251, 5039, 5035, 5118, 1389, 1071, 8951, 8952, 21, 5186, 575, 1113, 504, 15252, 15253, 8953, 15254, 15255, 1258, 8975, 5748, 1381, 8939, 9915, 14660, 2124, 5630, 15256, 15257, 6835, 9012, 6809, 15258, 1188, 1630, 13769, 7352, 15261, 2]
 // Exports: default
 
-// Module 15372 (ShareScreen)
+// Module 15250 (ShareScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl6 from "intl" /* 1112 */;
-import ForwardConstants from "ForwardConstants" /* 9001 */;
-import UserRowConstants from "UserRowConstants" /* 9002 */;
-import ShareAttachmentsDefault from "ShareAttachments" /* 15376 */;
-import ShareEmbedDefault from "ShareEmbed" /* 15377 */;
+import intl6 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import Pressables from "Pressables" /* 6809 */;
+import ForwardConstants from "ForwardConstants" /* 8951 */;
+import UserRowConstants from "UserRowConstants" /* 8952 */;
+import ShareAttachmentsDefault from "ShareAttachments" /* 15256 */;
+import ShareEmbedDefault from "ShareEmbed" /* 15257 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
-import react_mod from "react" /* 19 */;
-import ChannelRecord from "ChannelRecord" /* 4954 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import PermissionStore from "PermissionStore" /* 5033 */;
+import react from "react" /* 19 */;
+import MultiAccountStore from "MultiAccountStore" /* 13312 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15251 */;
+import ChannelRecord from "ChannelRecord" /* 5039 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
-let React, attachment_mimetypes, c4, channelId, closure_0, closure_1, closure_4, destination;
+let attachment_mimetypes, c4, channelId, closure_0, closure_1, closure_4, destination;
 
-let closure_12;
+let c10;
+let c9;
+let closure_14;
+let closure_15;
 let closure_16;
-let closure_17;
-let closure_18;
-let map1;
-let metroImportAll;
-let metroImportDefault;
+let closure_19;
+let closure_20;
+let closure_21;
 let obj2;
-let unpackModuleId;
 function getAttachmentsRestriction(type) {
   let intl;
-  if (type instanceof metroImportDefault) {
-    if (metroImportAll(type.type)) {
+  if (type instanceof React4) {
+    if (authStore(type.type)) {
       let tmp4;
       if (!PermissionStore.can(constants.ATTACH_FILES, type)) {
         const obj = { label: intl.string(intl6.t.P7yvbm) };
@@ -49,51 +54,53 @@ function getAttachmentsRestriction(type) {
   }
 }
 let _slicedToArray = _slicedToArray_mod;
-let react = react_mod;
 const View = react_native.View;
-({ ChannelRecordBase: metroImportDefault, isGuildChannelType: metroImportAll } = ChannelRecord);
-({ AnalyticEvents: unpackModuleId, Permissions: closure_12, MAX_UPLOAD_COUNT: map1 } = Constants);
+({ ChannelRecordBase: c9, isGuildChannelType: c10 } = ChannelRecord);
+({ AnalyticEvents: closure_14, Permissions: closure_15, MAX_UPLOAD_COUNT: closure_16 } = Constants);
 const MAX_DESTINATION_COUNT = ForwardConstants.MAX_DESTINATION_COUNT;
 const UserRowModes = UserRowConstants.UserRowModes;
-({ jsx: closure_16, Fragment: closure_17, jsxs: closure_18 } = Fragment);
+({ jsx: closure_19, Fragment: closure_20, jsxs: closure_21 } = Fragment);
 let obj = { container: obj2 };
 obj2 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
-let closure_19 = createStyles.createStyles(obj);
+let closure_22 = createStyles.createStyles(obj);
 const result = size.fileFinishedImporting("modules/share/native/ShareScreen.tsx");
 
 export default function ShareScreen(appEntryKey) {
   let PX_8;
   let _undefined;
-  let c6;
+  let c9;
+  let fn;
   let formatToPlainStringResult;
   let initialSelectedDestinations;
   let intl5;
-  let items3;
+  let items7;
   let stringResult;
-  let tmp16;
-  let tmp18;
-  let tmp20;
-  let tmp20Result4;
-  let tmp35;
+  let tmp12Result10;
+  let tmp22;
+  let tmp32Result;
   let tmp37;
-  let tmp39;
   let tmp4;
+  let tmp40;
+  let tmp44;
   let tmp6;
   appEntryKey = appEntryKey.appEntryKey;
   const sharedContent = appEntryKey.sharedContent;
   const onClose = appEntryKey.onClose;
   initialSelectedDestinations = undefined;
   _slicedToArray = undefined;
-  react = undefined;
-  c6 = undefined;
-  let closure_7;
+  let stateFromStores;
+  let id;
+  let ref;
+  let isSwitchingAccount;
+  c9 = undefined;
+  let closure_10;
   let first2;
   let embed;
   let isLoading;
-  let obj = react;
+  let obj = stateFromStores;
   let items = [sharedContent];
-  let tmp = closure_19();
-  [initialSelectedDestinations, _slicedToArray] = react.useState(react.useMemo(() => {
+  let tmp = closure_22();
+  [initialSelectedDestinations, _slicedToArray] = stateFromStores.useState(stateFromStores.useMemo(() => {
     const items = [];
     if (null != sharedContent.targetUserId) {
       const obj = { type: "user", id: sharedContent.targetUserId };
@@ -105,43 +112,64 @@ export default function ShareScreen(appEntryKey) {
     }
     return items;
   }, items));
-  let tmp5 = sharedContent.attachments.length > closure_13;
+  let tmp5 = sharedContent.attachments.length > closure_16;
   if (tmp5) {
     let tmp10 = appEntryKey;
     let tmp11 = onClose;
-    let intl2 = appEntryKey(onClose[13]).intl;
+    let intl2 = appEntryKey(onClose[16]).intl;
     let obj2 = { limit: tmp4 };
-    formatToPlainStringResult = intl2.formatToPlainString(appEntryKey(onClose[13]).t["qqyp/e"], obj2);
+    formatToPlainStringResult = intl2.formatToPlainString(appEntryKey(onClose[16]).t["qqyp/e"], obj2);
   } else if (initialSelectedDestinations.length >= MAX_DESTINATION_COUNT) {
     let tmp9 = onClose;
-    let intl = appEntryKey(onClose[13]).intl;
+    let intl = appEntryKey(onClose[16]).intl;
     let obj3 = { count: tmp6 };
-    formatToPlainStringResult = intl.formatToPlainString(appEntryKey(onClose[13]).t["3Fbkir"], obj3);
+    formatToPlainStringResult = intl.formatToPlainString(appEntryKey(onClose[16]).t["3Fbkir"], obj3);
   }
+  let tmp12 = appEntryKey;
+  let tmp13 = onClose;
+  let obj4 = appEntryKey(onClose[17]);
+  const items1 = [isLoading];
+  stateFromStores = obj4.useStateFromStores(items1, () => isLoading.getCurrentUser());
+  id = undefined;
+  if (stateFromStores != null) {
+    id = stateFromStores.id;
+  }
+  const items2 = [ref];
+  const tmp12Result = tmp12(tmp13[17]);
+  let stateFromStores1 = tmp12Result.useStateFromStores(items2, () => ref.getCanUseMultiAccountMobile());
+  const tmp12Result6 = tmp12(tmp13[18]);
+  if (stateFromStores1) {
+    let num = 1;
+    stateFromStores1 = tmp12Result6.useMultiAccountUsers().multiAccountUsers.length > 1;
+  }
+  ref = obj.useRef(id);
+  const items3 = [id];
+  const effect = obj.useEffect(() => {
+    if (ref.current !== id) {
+      ref.current = id;
+      closure_4([]);
+    }
+  }, items3);
   const callback = obj.useCallback((arg0) => {
     closure_4(arg0);
   }, []);
   const tmp2Result = _slicedToArray(obj.useState(0), 2);
-  react = tmp2Result[1];
+  isSwitchingAccount = tmp2Result[1];
   const first1 = tmp2Result[0];
-  [tmp16, c6] = _slicedToArray(obj.useState(false), 2);
+  [tmp22, c9] = _slicedToArray(obj.useState(false), 2);
   _slicedToArray(obj.useState(false), 2);
-  closure_7 = obj.useRef(tmp16);
+  closure_10 = obj.useRef(tmp22);
   if (initialSelectedDestinations.length <= 1) {
-    let tmp21 = appEntryKey;
-    let tmp22 = onClose;
-    const intl4 = appEntryKey(onClose[13]).intl;
-    stringResult = intl4.string(appEntryKey(onClose[13]).t.TXNS7S);
-    tmp18 = onClose;
-    tmp20 = appEntryKey;
+    const intl4 = tmp12(tmp13[16]).intl;
+    stringResult = intl4.string(tmp12(tmp13[16]).t.TXNS7S);
   } else {
-    let tmp17 = appEntryKey;
-    tmp18 = onClose;
-    let intl3 = appEntryKey(onClose[13]).intl;
-    let obj4 = { count: initialSelectedDestinations.length };
-    stringResult = intl3.formatToPlainString(appEntryKey(onClose[13]).t.jWtYUm, obj4);
-    tmp20 = appEntryKey;
+    let intl3 = tmp12(tmp13[16]).intl;
+    let obj5 = { count: initialSelectedDestinations.length };
+    stringResult = intl3.formatToPlainString(tmp12(tmp13[16]).t.jWtYUm, obj5);
   }
+  const items4 = [isSwitchingAccount];
+  const tmp12Result7 = tmp12(tmp13[17]);
+  const stateFromStores2 = tmp12Result7.useStateFromStores(items4, () => isSwitchingAccount.getIsSwitchingAccount());
   let str = sharedContent.text;
   const useState = obj.useState;
   if (str == null) {
@@ -149,21 +177,21 @@ export default function ShareScreen(appEntryKey) {
   }
   const tmp2Result4 = _slicedToArray(useState(str), 2);
   first2 = tmp2Result4[0];
-  let tmp26 = sharedContent;
-  let tmp25 = tmp2Result4[1];
-  let tmp27 = sharedContent(tmp18[14])(first2);
-  embed = tmp27.embed;
-  isLoading = tmp27.isLoading;
-  const items1 = [appEntryKey, onClose, initialSelectedDestinations, sharedContent.attachments, first2];
-  const items2 = [embed, isLoading, sharedContent.attachments];
+  let tmp28 = sharedContent;
+  let tmp27 = tmp2Result4[1];
+  let tmp29 = sharedContent(tmp13[19])(first2);
+  embed = tmp29.embed;
+  isLoading = tmp29.isLoading;
+  const items5 = [appEntryKey, onClose, initialSelectedDestinations, sharedContent.attachments, first2];
+  const items6 = [embed, isLoading, sharedContent.attachments];
   const callback1 = obj.useCallback(initialSelectedDestinations(function*(arg0, value) {
     let closure_2;
     let intl;
     let intl2;
     let obj14;
     let paths;
-    if (React === 2) {
-      React = 3;
+    if (stateFromStores === 2) {
+      stateFromStores = 3;
       let str = "Generator functions may not be called on executing generators";
       throw new TypeError("Generator functions may not be called on executing generators");
     } else if (tmp3 === 3) {
@@ -184,15 +212,14 @@ export default function ShareScreen(appEntryKey) {
         let failedDestinations;
         let transitionChannelId;
         let uploadErrorToAlert;
-        let closure_10;
-        React = 2;
+        stateFromStores = 2;
         const tmp4 = c4;
         if (0 === c4) {
           if (arg0 === 1) {
-            React = 3;
+            stateFromStores = 3;
             throw value;
           } else if (arg0 === 2) {
-            React = 3;
+            stateFromStores = 3;
             const obj3 = { value, done: true };
             return obj3;
           } else {
@@ -201,51 +228,51 @@ export default function ShareScreen(appEntryKey) {
             attachments = undefined;
             let closure_3;
             closure_4 = undefined;
-            React = undefined;
+            stateFromStores = undefined;
             sentDestinations = undefined;
             failedDestinations = undefined;
             transitionChannelId = undefined;
             uploadErrorToAlert = undefined;
-            closure_10 = undefined;
+            ref = undefined;
             if (!ref.current) {
               ref.current = true;
               _undefined(true);
               c3 = 1;
               c4 = 2;
-              React = 1;
-              let obj4 = { value: Promise.all(first.map(appEntryKey(paths[15]).getOrResolveChannelIdFromDestinationId)), done: false };
+              stateFromStores = 1;
+              let obj4 = { value: Promise.all(first.map(appEntryKey(paths[20]).getOrResolveChannelIdFromDestinationId)), done: false };
               return obj4;
             }
           }
         } else if (1 === tmp4) {
           c3 = 0;
-          closure_129_6(false);
-          closure_129_7.current = false;
+          closure_129_9(false);
+          closure_129_10.current = false;
           throw paths;
         } else if (2 === tmp4) {
           if (arg0 === 1) {
-            React = 3;
+            stateFromStores = 3;
             throw value;
           } else if (arg0 === 2) {
             c3 = 0;
-            closure_129_6(false);
-            closure_129_7.current = false;
-            React = 3;
+            closure_129_9(false);
+            closure_129_10.current = false;
+            stateFromStores = 3;
             const obj5 = { value, done: true };
             return obj5;
           } else {
             appEntryKey = value;
-            const obj21 = appEntryKey(paths[16]);
+            const obj21 = appEntryKey(paths[21]);
             tmp = obj21.pairDestinationsWithChannels(closure_129_3, appEntryKey);
             if (0 === tmp.length) {
-              const showInformationToast = appEntryKey(paths[17]).showInformationToast;
-              const tmp76 = appEntryKey(paths[17]);
-              const intl3 = appEntryKey(paths[13]).intl;
-              showInformationToast(intl3.string(appEntryKey(paths[13]).t.wFcUiF));
+              const showInformationToast = appEntryKey(paths[22]).showInformationToast;
+              const tmp76 = appEntryKey(paths[22]);
+              const intl3 = appEntryKey(paths[16]).intl;
+              showInformationToast(intl3.string(appEntryKey(paths[16]).t.wFcUiF));
               c3 = 0;
-              closure_129_6(false);
-              closure_129_7.current = false;
-              React = 3;
+              closure_129_9(false);
+              closure_129_10.current = false;
+              stateFromStores = 3;
               const obj7 = { value: undefined, done: true };
               return obj7;
             } else {
@@ -258,7 +285,7 @@ export default function ShareScreen(appEntryKey) {
                 return str;
               });
               c4 = 3;
-              React = 1;
+              stateFromStores = 1;
               const obj8 = {
                 value: Promise.all(tmp.map((() => {
                             let comment;
@@ -321,7 +348,7 @@ export default function ShareScreen(appEntryKey) {
                                           c6 = 1;
                                           const obj9 = { attachments: tmp, channel: tmp, comment };
                                           const obj10 = { value: obj6.sendShareMessage(obj9), done: false };
-                                          obj6 = closure_3_0(paths[17]);
+                                          obj6 = closure_3_0(paths[22]);
                                           return obj10;
                                         }
                                       }
@@ -329,7 +356,7 @@ export default function ShareScreen(appEntryKey) {
                                       c4 = 0;
                                       const obj11 = { status: "failed", destination, uploadError: obj4.getShareUploadError(attachment_mimetypes) };
                                       c6 = 3;
-                                      obj4 = closure_3_0(paths[16]);
+                                      obj4 = closure_3_0(paths[21]);
                                       return { value: obj11, done: true };
                                     } else if (arg0 === 1) {
                                       c6 = 3;
@@ -341,7 +368,7 @@ export default function ShareScreen(appEntryKey) {
                                     } else {
                                       c4 = 0;
                                       const obj15 = { guild_id: tmp.guild_id, channel_id: tmp.id, channel_type: tmp.type, num_attachments: tmp.length, attachment_mimetypes };
-                                      const obj14 = closure_3_1(paths[18]);
+                                      const obj14 = closure_3_1(paths[23]);
                                       obj14.track(constants.SHARE_MESSAGE_SENT, obj15);
                                       c6 = 3;
                                       return { value: { status: "sent", destination, channelId }, done: true };
@@ -371,29 +398,29 @@ export default function ShareScreen(appEntryKey) {
           }
         } else if (3 === tmp4) {
           if (arg0 === 1) {
-            React = 3;
+            stateFromStores = 3;
             throw value;
           } else if (arg0 === 2) {
             c3 = 0;
-            closure_129_6(false);
-            closure_129_7.current = false;
-            React = 3;
+            closure_129_9(false);
+            closure_129_10.current = false;
+            stateFromStores = 3;
             let obj9 = { value, done: true };
             return obj9;
           } else {
             closure_4 = value;
-            const obj18 = appEntryKey(paths[16]);
-            React = obj18.resolveShareSendOutcome(closure_4);
-            sentDestinations = React.sentDestinations;
-            failedDestinations = React.failedDestinations;
-            transitionChannelId = React.transitionChannelId;
-            uploadErrorToAlert = React.uploadErrorToAlert;
+            const obj18 = appEntryKey(paths[21]);
+            stateFromStores = obj18.resolveShareSendOutcome(closure_4);
+            sentDestinations = stateFromStores.sentDestinations;
+            failedDestinations = stateFromStores.failedDestinations;
+            transitionChannelId = stateFromStores.transitionChannelId;
+            uploadErrorToAlert = stateFromStores.uploadErrorToAlert;
             if (0 === failedDestinations.length) {
               if (null != transitionChannelId) {
-                let obj6 = tmp(paths[19]);
+                let obj6 = tmp(paths[24]);
                 let obj10 = { channelId: transitionChannelId };
                 c4 = 4;
-                React = 1;
+                stateFromStores = 1;
                 let obj11 = { value: obj6.fetchMessages(obj10), done: false };
                 return obj11;
               }
@@ -401,84 +428,84 @@ export default function ShareScreen(appEntryKey) {
             const tmp23 = sentDestinations;
             if (sentDestinations.length > 0) {
               const tmp27 = closure_129_4((arr) => {
-                const obj = appEntryKey(onClose[16]);
+                const obj = appEntryKey(onClose[21]);
                 return obj.withoutSentDestinations(arr, closure_1_6);
               });
-              const tmp29 = closure_129_5((arg0) => arg0 + 1);
+              const tmp29 = closure_129_8((arg0) => arg0 + 1);
             }
             if (null != uploadErrorToAlert) {
               const obj12 = { file: uploadErrorToAlert.file, guildId: uploadErrorToAlert.guildId, analyticsLocations: [], code: uploadErrorToAlert.code, reason: uploadErrorToAlert.reason, appEntryKey: closure_129_0 };
-              const obj19 = appEntryKey(paths[23]);
+              const obj19 = appEntryKey(paths[28]);
               if (obj19.handleUploadMessageAttachmentsErrors(obj12)) {
                 c3 = 0;
-                closure_129_6(false);
-                closure_129_7.current = false;
-                React = 3;
+                closure_129_9(false);
+                closure_129_10.current = false;
+                stateFromStores = 3;
                 return { value: "JSON", done: null };
               }
             }
-            closure_10 = React.lazy(() => closure_1_0(paths[25])(paths[24], paths.paths));
-            const tmp37 = appEntryKey(paths[26]);
-            const obj13 = { title: intl.string(appEntryKey(paths[13]).t.dA1gbw), content: intl2.formatToPlainString(appEntryKey(paths[13]).t.thm88D, obj14), failedDestinations };
+            ref = stateFromStores.lazy(() => closure_1_0(paths[30])(paths[29], paths.paths));
+            const tmp37 = appEntryKey(paths[31]);
+            const obj13 = { title: intl.string(appEntryKey(paths[16]).t.dA1gbw), content: intl2.formatToPlainString(appEntryKey(paths[16]).t.thm88D, obj14), failedDestinations };
             const openAlert = tmp37.openAlert;
-            intl = appEntryKey(paths[13]).intl;
-            intl2 = appEntryKey(paths[13]).intl;
+            intl = appEntryKey(paths[16]).intl;
+            intl2 = appEntryKey(paths[16]).intl;
             obj14 = { count: failedDestinations.length };
-            openAlert("share-failed-alert-modal", closure_1_16(closure_10, obj13));
+            openAlert("share-failed-alert-modal", closure_1_19(ref, obj13));
             c3 = 0;
-            closure_129_6(false);
-            closure_129_7.current = false;
+            closure_129_9(false);
+            closure_129_10.current = false;
           }
         } else if (arg0 === 1) {
-          React = 3;
+          stateFromStores = 3;
           throw value;
         } else if (arg0 === 2) {
           c3 = 0;
-          const tmp18 = closure_129_6(false);
-          closure_129_7.current = false;
-          React = 3;
+          const tmp18 = closure_129_9(false);
+          closure_129_10.current = false;
+          stateFromStores = 3;
           let obj15 = { value, done: true };
           return obj15;
         } else {
-          const obj16 = appEntryKey(paths[20]);
+          const obj16 = appEntryKey(paths[25]);
           obj16.transitionToChannel(transitionChannelId, { navigationReplace: true, openTextInVoiceIfVoiceChannel: true });
-          const obj17 = appEntryKey(paths[21]);
+          const obj17 = appEntryKey(paths[26]);
           if (obj17.isAndroid()) {
-            let obj = tmp(paths[22]);
+            let obj = tmp(paths[27]);
             obj.launchApp();
           }
           const tmp11 = closure_129_2();
           c3 = 0;
-          const tmp14 = closure_129_6(false);
-          closure_129_7.current = false;
-          React = 3;
+          const tmp14 = closure_129_9(false);
+          closure_129_10.current = false;
+          stateFromStores = 3;
           const obj20 = { value: undefined, done: true };
           return obj20;
         }
-        React = 3;
+        stateFromStores = 3;
         return { value: "JSON", done: null };
       } catch (tmp102) {
         paths = tmp102;
         if (0 === c3) {
-          React = 3;
+          stateFromStores = 3;
           throw tmp102;
         } else {
           c4 = 1;
         }
       }
     }
-  }), items1);
-  let tmp30 = closure_16;
+  }), items5);
+  let tmp32 = closure_19;
   const memo = obj.useMemo(() => {
     let tmp4Result;
     if (null != embed) {
       const obj = { attachments: sharedContent.attachments, isRevamp: true };
-      const items = [authStore3(ShareAttachmentsDefault, obj), ];
+      const items = [closure_19(ShareAttachmentsDefault, obj), ];
       embed = undefined;
       const tmp10 = ShareEmbedDefault;
-      const tmp4 = closure_18;
-      const tmp5 = authStore4;
-      const tmp6 = authStore3;
+      const tmp4 = closure_21;
+      const tmp5 = closure_20;
+      const tmp6 = closure_19;
       if (embed != null) {
         embed = tmp.embed;
       }
@@ -490,40 +517,76 @@ export default function ShareScreen(appEntryKey) {
       tmp4Result = null;
     }
     return tmp4Result;
-  }, items2);
-  let obj5 = { style: tmp.container, children: items3 };
-  const SafeAreaProviderCompat = tmp20(tmp18[29]).SafeAreaProviderCompat;
-  let tmp31 = closure_18;
-  let tmp32 = c6;
-  let obj6 = { title: intl5.string(tmp20(tmp18[13]).t["MR7/kg"]), subtitle: formatToPlainStringResult, subtitleColor: "text-feedback-warning", headerStatusBarHeight: PX_8, onClose: tmp35 };
-  let tmp33 = sharedContent(tmp18[30]);
-  intl5 = tmp20(tmp18[13]).intl;
+  }, items6);
+  let obj6 = { style: tmp.container, children: items7 };
+  const SafeAreaProviderCompat = tmp12(tmp13[34]).SafeAreaProviderCompat;
+  let tmp33 = closure_21;
+  let tmp34 = id;
+  let obj7 = { title: intl5.string(tmp12(tmp13[16]).t["MR7/kg"]), subtitle: formatToPlainStringResult, subtitleColor: "text-feedback-warning", headerStatusBarHeight: PX_8, headerRight: fn, onClose: tmp37 };
+  let tmp35 = sharedContent(tmp13[35]);
+  intl5 = tmp12(tmp13[16]).intl;
   PX_8 = undefined;
-  const tmp20Result = tmp20(tmp18[21]);
-  if (tmp20Result.isIOS()) {
-    PX_8 = tmp26(tmp18[12]).space.PX_8;
+  const tmp12Result8 = tmp12(tmp13[26]);
+  if (tmp12Result8.isIOS()) {
+    PX_8 = tmp28(tmp13[15]).space.PX_8;
   }
-  tmp35 = undefined;
-  const tmp20Result3 = tmp20(tmp18[31]);
-  if (!tmp20Result3.isMetaQuest()) {
-    tmp35 = onClose;
+  fn = undefined;
+  if (stateFromStores1) {
+    if (null != stateFromStores) {
+      fn = (arg0) => {
+        let Avatar;
+        let intl;
+        let obj2;
+        let obj = {
+          accessibilityRole: "button",
+          accessibilityLabel: intl.string(intl6.t.WbFpq4),
+          onPress() {
+            const obj = appEntryKey(onClose[37]);
+            return obj.showShareAccountSwitcher(closure_1_0);
+          },
+          androidRippleConfig: { borderless: true, foreground: true },
+          children: closure_19(Avatar, obj2)
+        };
+        const PressableOpacity = Pressables.PressableOpacity;
+        intl = intl6.intl;
+        const merged = Object.assign(arg0);
+        obj2 = { user: stateFromStores, size: native.AvatarSizes.XSMALL, guildId: "fileFinishedImporting" };
+        Avatar = native.Avatar;
+        return closure_19(PressableOpacity, obj);
+      };
+    }
   }
-  items3 = [tmp30(tmp33, obj6), , ];
-  let obj7 = { rowMode: UserRowModes.TOGGLE, initialSelectedDestinations, onSelectedDestinationChange: callback, getRowIsUnavailable: tmp37, insetEnd: 0, disableGradient: true, disableStickySections: true, disableSelection: initialSelectedDestinations.length >= MAX_DESTINATION_COUNT || tmp5, disableLongPress: tmp20Result4.isAndroid() };
   tmp37 = undefined;
-  const tmp26Result = tmp26(tmp18[32]);
-  if (sharedContent.attachments.length > 0) {
-    tmp37 = getAttachmentsRestriction;
+  const tmp12Result9 = tmp12(tmp13[39]);
+  if (!tmp12Result9.isMetaQuest()) {
+    tmp37 = onClose;
   }
-  tmp20Result4 = tmp20(tmp18[21]);
-  items3[1] = tmp30(tmp26Result, obj7, first1);
-  let obj8 = { text: first2, setText: tmp25, preview: memo, sendLabel: stringResult, canSend: tmp39, isSending: tmp16, onSend: callback1, disabled: tmp5, appEntryKey };
-  tmp39 = length > 0;
-  const tmp26Result2 = tmp26(tmp18[33]);
-  if (tmp39) {
-    tmp39 = !tmp5;
+  items7 = [tmp32(tmp35, obj7), , ];
+  if (stateFromStores2) {
+    tmp32Result = tmp32(tmp12(tmp13[41]).SceneLoadingIndicator, {});
+  } else {
+    let obj8 = { rowMode: UserRowModes.TOGGLE, initialSelectedDestinations, onSelectedDestinationChange: callback, getRowIsUnavailable: tmp40, insetEnd: 0, disableGradient: true, disableStickySections: true, disableSelection: initialSelectedDestinations.length >= MAX_DESTINATION_COUNT || tmp5, disableLongPress: tmp12Result10.isAndroid() };
+    let tmp39 = UserRowModes;
+    tmp40 = undefined;
+    const tmp28Result = tmp28(tmp13[40]);
+    if (sharedContent.attachments.length > 0) {
+      tmp40 = getAttachmentsRestriction;
+    }
+    let tmp41 = MAX_DESTINATION_COUNT;
+    tmp12Result10 = tmp12(tmp13[26]);
+    tmp32Result = tmp32(tmp28Result, obj8, first1);
   }
-  let obj9 = { children: tmp31(tmp32, obj5) };
-  items3[2] = tmp30(tmp26Result2, obj8);
-  return tmp30(SafeAreaProviderCompat, obj9);
+  items7[1] = tmp32Result;
+  let obj9 = { text: first2, setText: tmp27, preview: memo, sendLabel: stringResult, canSend: tmp44, isSending: tmp22, onSend: callback1, disabled: tmp5, appEntryKey };
+  tmp44 = length > 0;
+  const tmp28Result2 = tmp28(tmp13[42]);
+  if (tmp44) {
+    tmp44 = !tmp5;
+  }
+  if (tmp44) {
+    tmp44 = !stateFromStores2;
+  }
+  let obj10 = { children: tmp33(tmp34, obj6) };
+  items7[2] = tmp32(tmp28Result2, obj9);
+  return tmp32(SafeAreaProviderCompat, obj10);
 };

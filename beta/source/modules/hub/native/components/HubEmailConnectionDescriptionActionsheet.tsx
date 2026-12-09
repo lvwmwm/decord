@@ -1,19 +1,20 @@
-// Module ID: 13834
-// Function ID: 13835
+// Module ID: 13701
+// Function ID: 13702
 // Name: HubEmailConnectionDescriptionActionsheet
-// Dependencies: [19, 17, 21, 5101, 575, 5329, 7565, 1112, 5692, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 5717, 7596, 7595, 1113, 5708, 2]
 // Exports: default
 
-// Module 13834 (HubEmailConnectionDescriptionActionsheet)
+// Module 13701 (HubEmailConnectionDescriptionActionsheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1112 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 5329 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7565 */;
+import intl4 from "intl" /* 1113 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import useMountEffect from "useMountEffect" /* 5717 */;
+import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7595 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7596 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -26,28 +27,31 @@ obj2 = { paddingHorizontal: nativeDefault.space.PX_16, paddingBottom: nativeDefa
 let closure_5 = createStyles.createStyles(obj);
 const result = size.fileFinishedImporting("modules/hub/native/components/HubEmailConnectionDescriptionActionsheet.tsx");
 
-export default function HubEmailConnectionDescriptionActionsheet() {
+export default function HubEmailConnectionDescriptionActionsheet(onClose) {
   let BottomSheetTitleHeader;
   let intl;
   let intl2;
   let intl3;
   let items;
-  let obj2;
   let obj3;
-  const obj = { header: _false(BottomSheetTitleHeader, obj2), children: React3(View, obj3) };
+  let obj4;
+  onClose = onClose.onClose;
   const tmp = closure_5();
+  const obj = useMountEffect;
+  const unmountEffect = obj.useUnmountEffect(onClose);
+  const obj2 = { header: _false(BottomSheetTitleHeader, obj3), children: React3(View, obj4) };
   const BottomSheet = Sheet_BottomSheet.BottomSheet;
-  obj2 = { title: intl.string(intl4.t["48kg+O"]) };
+  obj3 = { title: intl.string(intl4.t["48kg+O"]) };
   BottomSheetTitleHeader = BottomSheetTitleHeader2.BottomSheetTitleHeader;
   intl = intl4.intl;
-  obj3 = { style: tmp.content, children: items };
-  const obj4 = { variant: "body-md/normal", color: "text-default", children: intl2.string(intl4.t.O1k9XX) };
+  obj4 = { style: tmp.content, children: items };
+  const obj5 = { variant: "body-md/normal", color: "text-default", children: intl2.string(intl4.t.O1k9XX) };
   const Text = Text_Text.Text;
   intl2 = intl4.intl;
-  items = [_false(Text, obj4), ];
-  const obj5 = { variant: "body-md/normal", color: "text-default", children: intl3.string(intl4.t.FV5dvh) };
+  items = [_false(Text, obj5), ];
+  const obj6 = { variant: "body-md/normal", color: "text-default", children: intl3.string(intl4.t.FV5dvh) };
   const Text2 = Text_Text.Text;
   intl3 = intl4.intl;
-  items[1] = _false(Text2, obj5);
-  return _false(BottomSheet, obj);
+  items[1] = _false(Text2, obj6);
+  return _false(BottomSheet, obj2);
 };

@@ -1,9 +1,14 @@
-// Module ID: 17541
-// Function ID: 17542
+// Module ID: 17900
+// Function ID: 17901
 // Name: values
-// Dependencies: [2]
+// Dependencies: [2, 17901]
 
-// Module 17541 (values)
+// Module 17900 (values)
+import PhoenixToggleBurstAnimation from "PhoenixToggleBurstAnimation" /* 17901 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/components/AnimatedAsset/native/generated/index.tsx");
+for (const key10018 in PhoenixToggleBurstAnimation) {
+  exports[key10018] = PhoenixToggleBurstAnimation[key10018];
+  continue;
+}

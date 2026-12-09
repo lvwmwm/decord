@@ -1,13 +1,13 @@
-// Module ID: 11358
-// Function ID: 11359
+// Module ID: 9498
+// Function ID: 9499
 // Name: useProductDisableState
-// Dependencies: [2180, 504, 1074, 1112, 2]
+// Dependencies: [2184, 504, 1074, 1113, 2]
 // Exports: useProductDisableState
 
-// Module 11358 (useProductDisableState)
+// Module 9498 (useProductDisableState)
 import get_initialized from "get initialized" /* 504 */;
 import FractionalPremiumSKUs from "FractionalPremiumSKUs" /* 1074 */;
-import SubscriptionStore from "SubscriptionStore" /* 2180 */;
+import SubscriptionStore from "SubscriptionStore" /* 2184 */;
 import size from "module_2" /* 2 */;
 
 let premiumSubscription;
@@ -32,8 +32,8 @@ export function useProductDisableState(skuId) {
     const obj2 = { isDisabled: stateFromStores, disabledReason: stringResult };
     stringResult = null;
     if (stateFromStores) {
-      const intl = tmp(1112).intl;
-      stringResult = intl.string(tmp(1112).t.NbveHD);
+      const intl = tmp(1113).intl;
+      stringResult = intl.string(tmp(1113).t.NbveHD);
     }
     obj3 = obj2;
   } else {

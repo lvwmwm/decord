@@ -1,15 +1,15 @@
-// Module ID: 14771
-// Function ID: 14772
+// Module ID: 15031
+// Function ID: 15032
 // Name: maybeOpenSpoilerGateForVoiceChannel
-// Dependencies: [4950, 21, 6907, 6106, 14772, 2]
+// Dependencies: [5035, 21, 5879, 5630, 15032, 2]
 // Exports: maybeOpenSpoilerGateForVoiceChannel
 
-// Module 14771 (maybeOpenSpoilerGateForVoiceChannel)
+// Module 15031 (maybeOpenSpoilerGateForVoiceChannel)
 import Fragment from "Fragment" /* 21 */;
-import useAlertStore from "useAlertStore" /* 6106 */;
-import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6907 */;
-import VoicePanelSpoilerAlert from "VoicePanelSpoilerAlert" /* 14772 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
+import useAlertStore from "useAlertStore" /* 5630 */;
+import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5879 */;
+import VoicePanelSpoilerAlert from "VoicePanelSpoilerAlert" /* 15032 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
 import size from "module_2" /* 2 */;
 
 const VoicePanelSpoilerAlertDefault = VoicePanelSpoilerAlert;

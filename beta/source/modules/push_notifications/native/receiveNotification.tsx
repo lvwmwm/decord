@@ -1,31 +1,31 @@
-// Module ID: 20518
-// Function ID: 20519
+// Module ID: 20891
+// Function ID: 20892
 // Name: receiveNotification
-// Dependencies: [5, 5905, 5833, 502, 4950, 1388, 6900, 1071, 6872, 4956, 13454, 3, 5783, 1112, 5805, 5278, 1107, 7892, 6184, 8659, 8672, 5277, 18337, 7007, 6191, 6438, 7905, 7907, 1257, 6071, 1380, 12365, 11, 18335, 8308, 10, 8309, 5907, 15171, 13456, 504, 13888, 9024, 5816, 1091, 12236, 8981, 8975, 572, 6188, 1098, 8507, 5904, 2]
+// Dependencies: [5, 5760, 5818, 502, 5035, 1389, 5859, 1071, 5765, 5041, 13313, 3, 5899, 1113, 5921, 5363, 1108, 7939, 5748, 8936, 9207, 5362, 18709, 9020, 5759, 7637, 7953, 7955, 1258, 5567, 1381, 12181, 11, 18707, 9684, 10, 9685, 5762, 15251, 13316, 504, 14474, 8975, 5932, 1091, 11947, 8922, 8915, 572, 5755, 1099, 11936, 5968, 2]
 // Exports: default
 
-// Module 20518 (receiveNotification)
+// Module 20891 (receiveNotification)
 import LoggerDefault from "Logger" /* 3 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import router_utils from "router_utils" /* 1098 */;
-import intl2 from "intl" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 4956 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5783 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5805 */;
-import parseURLDefault from "parseURL" /* 5816 */;
-import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5905 */;
-import Constants2 from "Constants" /* 6872 */;
-import PushNotificationConstants from "PushNotificationConstants" /* 6900 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8981 */;
-import MessageManagerDefault from "MessageManager" /* 9024 */;
-import Constants3 from "Constants" /* 13454 */;
+import router_utils from "router_utils" /* 1099 */;
+import intl2 from "intl" /* 1113 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5041 */;
+import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5760 */;
+import Constants2 from "Constants" /* 5765 */;
+import PushNotificationConstants from "PushNotificationConstants" /* 5859 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5899 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5921 */;
+import parseURLDefault from "parseURL" /* 5932 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8922 */;
+import MessageManagerDefault from "MessageManager" /* 8975 */;
+import Constants3 from "Constants" /* 13313 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5833 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5818 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import UserStore from "UserStore" /* 1388 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -36,7 +36,7 @@ let closure_12;
 let closure_14;
 let map1;
 let unpackModuleId;
-const f121351 = (arg0) => {
+const f122843 = (arg0) => {
   addPostConnectionCallback(arg0);
 };
 function onStageConnectionError() {
@@ -48,7 +48,7 @@ function onStageConnectionError() {
   open("STAGE_DISCOVERY_CONNECTION_ERROR_GENERIC", obj);
 }
 function waitForConnection() {
-  const promise = new Promise(f121351);
+  const promise = new Promise(f122843);
   return promise;
 }
 function waitForDataOrConnection() {
@@ -973,7 +973,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
   const maybeAckNotificationCenter2 = function maybeAckNotificationCenter() {
     return obj(...arguments);
   };
-  const f136551 = () => {
+  const f138254 = () => {
     obj = router_utils;
     const obj2 = { navigationReplace: true, openChannel: true, isAppStartupNavigation };
     obj.transitionTo(gesture.CHANNEL(data.guild_id, data.channel_id), obj2);
@@ -1178,9 +1178,9 @@ function receiveNotification_(data, isAppStartupNavigation) {
             obj13 = { type: "MESSAGE_CREATE", channelId: data.message.channel_id, message: data.message, optimistic: true, isPushNotification: true };
             tmp19Result.dispatch(obj13);
           }
-          tmp19Result5 = tmp19(6188);
+          tmp19Result5 = tmp19(5755);
           tmp19Result5.popAll();
-          tmpResult2 = tmp(1098);
+          tmpResult2 = tmp(1099);
           transitionTo = tmpResult2.transitionTo;
           ({ guild_id, channel_id, message_id } = data);
           CHANNELResult = closure_14.CHANNEL(guild_id, channel_id, message_id);
@@ -1191,10 +1191,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "FORUM_THREAD_CREATED":
         {
           let self = this;
-          fn = f121351;
+          fn = f122843;
           let self2 = this;
           promise = new Promise(fn);
-          fn2 = f136551;
+          fn2 = f138254;
           promise.then(fn2);
           break;
         }
@@ -1224,7 +1224,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
         }
         case "GUILD_STREAM_START":
         {
-          tmp19Result6 = tmp19(8507);
+          tmp19Result6 = tmp19(11936);
           obj15 = { streamType: StreamTypes.GUILD, ownerId: data.user_id, guildId: data.guild_id, channelId: data.channel_id };
           tmp19Result6(obj15);
           break;
@@ -1245,10 +1245,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         {
           if (null != data.deeplink) {
             if ("" !== data.deeplink) {
-              tmp19Result7 = tmp19(5816);
+              tmp19Result7 = tmp19(5932);
               tmp19Result3Result = tmp19Result7(data.deeplink);
               payload2 = tmp19Result3Result.payload;
-              tmp19Result8 = tmp19(5904);
+              tmp19Result8 = tmp19(5968);
               obj16 = { payload: payload2, waitForConnection: false, skipMessageFetch: flag, isAppStartupNavigation };
               tmp19Result8(obj16);
             }
@@ -1352,9 +1352,9 @@ function receiveNotification_(data, isAppStartupNavigation) {
             obj13 = { type: "MESSAGE_CREATE", channelId: data.message.channel_id, message: data.message, optimistic: true, isPushNotification: true };
             tmp19Result.dispatch(obj13);
           }
-          tmp19Result5 = tmp19(6188);
+          tmp19Result5 = tmp19(5755);
           tmp19Result5.popAll();
-          tmpResult2 = tmp(1098);
+          tmpResult2 = tmp(1099);
           transitionTo = tmpResult2.transitionTo;
           ({ guild_id, channel_id, message_id } = data);
           CHANNELResult = closure_14.CHANNEL(guild_id, channel_id, message_id);
@@ -1365,10 +1365,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "FORUM_THREAD_CREATED":
         {
           let self = this;
-          fn = f121351;
+          fn = f122843;
           let self2 = this;
           promise = new Promise(fn);
-          fn2 = f136551;
+          fn2 = f138254;
           promise.then(fn2);
           break;
         }
@@ -1398,7 +1398,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
         }
         case "GUILD_STREAM_START":
         {
-          tmp19Result6 = tmp19(8507);
+          tmp19Result6 = tmp19(11936);
           obj15 = { streamType: StreamTypes.GUILD, ownerId: data.user_id, guildId: data.guild_id, channelId: data.channel_id };
           tmp19Result6(obj15);
           break;
@@ -1419,10 +1419,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         {
           if (null != data.deeplink) {
             if ("" !== data.deeplink) {
-              tmp19Result7 = tmp19(5816);
+              tmp19Result7 = tmp19(5932);
               tmp19Result3Result = tmp19Result7(data.deeplink);
               payload2 = tmp19Result3Result.payload;
-              tmp19Result8 = tmp19(5904);
+              tmp19Result8 = tmp19(5968);
               obj16 = { payload: payload2, waitForConnection: false, skipMessageFetch: flag, isAppStartupNavigation };
               tmp19Result8(obj16);
             }
@@ -1526,9 +1526,9 @@ function receiveNotification_(data, isAppStartupNavigation) {
             obj13 = { type: "MESSAGE_CREATE", channelId: data.message.channel_id, message: data.message, optimistic: true, isPushNotification: true };
             tmp19Result.dispatch(obj13);
           }
-          tmp19Result5 = tmp19(6188);
+          tmp19Result5 = tmp19(5755);
           tmp19Result5.popAll();
-          tmpResult2 = tmp(1098);
+          tmpResult2 = tmp(1099);
           transitionTo = tmpResult2.transitionTo;
           ({ guild_id, channel_id, message_id } = data);
           CHANNELResult = closure_14.CHANNEL(guild_id, channel_id, message_id);
@@ -1539,10 +1539,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "FORUM_THREAD_CREATED":
         {
           let self = this;
-          fn = f121351;
+          fn = f122843;
           let self2 = this;
           promise = new Promise(fn);
-          fn2 = f136551;
+          fn2 = f138254;
           promise.then(fn2);
           break;
         }
@@ -1572,7 +1572,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
         }
         case "GUILD_STREAM_START":
         {
-          tmp19Result6 = tmp19(8507);
+          tmp19Result6 = tmp19(11936);
           obj15 = { streamType: StreamTypes.GUILD, ownerId: data.user_id, guildId: data.guild_id, channelId: data.channel_id };
           tmp19Result6(obj15);
           break;
@@ -1593,10 +1593,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         {
           if (null != data.deeplink) {
             if ("" !== data.deeplink) {
-              tmp19Result7 = tmp19(5816);
+              tmp19Result7 = tmp19(5932);
               tmp19Result3Result = tmp19Result7(data.deeplink);
               payload2 = tmp19Result3Result.payload;
-              tmp19Result8 = tmp19(5904);
+              tmp19Result8 = tmp19(5968);
               obj16 = { payload: payload2, waitForConnection: false, skipMessageFetch: flag, isAppStartupNavigation };
               tmp19Result8(obj16);
             }
@@ -1700,9 +1700,9 @@ function receiveNotification_(data, isAppStartupNavigation) {
             obj13 = { type: "MESSAGE_CREATE", channelId: data.message.channel_id, message: data.message, optimistic: true, isPushNotification: true };
             tmp19Result.dispatch(obj13);
           }
-          tmp19Result5 = tmp19(6188);
+          tmp19Result5 = tmp19(5755);
           tmp19Result5.popAll();
-          tmpResult2 = tmp(1098);
+          tmpResult2 = tmp(1099);
           transitionTo = tmpResult2.transitionTo;
           ({ guild_id, channel_id, message_id } = data);
           CHANNELResult = closure_14.CHANNEL(guild_id, channel_id, message_id);
@@ -1713,10 +1713,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "FORUM_THREAD_CREATED":
         {
           let self = this;
-          fn = f121351;
+          fn = f122843;
           let self2 = this;
           promise = new Promise(fn);
-          fn2 = f136551;
+          fn2 = f138254;
           promise.then(fn2);
           break;
         }
@@ -1746,7 +1746,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
         }
         case "GUILD_STREAM_START":
         {
-          tmp19Result6 = tmp19(8507);
+          tmp19Result6 = tmp19(11936);
           obj15 = { streamType: StreamTypes.GUILD, ownerId: data.user_id, guildId: data.guild_id, channelId: data.channel_id };
           tmp19Result6(obj15);
           break;
@@ -1767,10 +1767,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         {
           if (null != data.deeplink) {
             if ("" !== data.deeplink) {
-              tmp19Result7 = tmp19(5816);
+              tmp19Result7 = tmp19(5932);
               tmp19Result3Result = tmp19Result7(data.deeplink);
               payload2 = tmp19Result3Result.payload;
-              tmp19Result8 = tmp19(5904);
+              tmp19Result8 = tmp19(5968);
               obj16 = { payload: payload2, waitForConnection: false, skipMessageFetch: flag, isAppStartupNavigation };
               tmp19Result8(obj16);
             }
@@ -1874,9 +1874,9 @@ function receiveNotification_(data, isAppStartupNavigation) {
             obj13 = { type: "MESSAGE_CREATE", channelId: data.message.channel_id, message: data.message, optimistic: true, isPushNotification: true };
             tmp19Result.dispatch(obj13);
           }
-          tmp19Result5 = tmp19(6188);
+          tmp19Result5 = tmp19(5755);
           tmp19Result5.popAll();
-          tmpResult2 = tmp(1098);
+          tmpResult2 = tmp(1099);
           transitionTo = tmpResult2.transitionTo;
           ({ guild_id, channel_id, message_id } = data);
           CHANNELResult = closure_14.CHANNEL(guild_id, channel_id, message_id);
@@ -1887,10 +1887,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "FORUM_THREAD_CREATED":
         {
           let self = this;
-          fn = f121351;
+          fn = f122843;
           let self2 = this;
           promise = new Promise(fn);
-          fn2 = f136551;
+          fn2 = f138254;
           promise.then(fn2);
           break;
         }
@@ -1920,7 +1920,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
         }
         case "GUILD_STREAM_START":
         {
-          tmp19Result6 = tmp19(8507);
+          tmp19Result6 = tmp19(11936);
           obj15 = { streamType: StreamTypes.GUILD, ownerId: data.user_id, guildId: data.guild_id, channelId: data.channel_id };
           tmp19Result6(obj15);
           break;
@@ -1941,10 +1941,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         {
           if (null != data.deeplink) {
             if ("" !== data.deeplink) {
-              tmp19Result7 = tmp19(5816);
+              tmp19Result7 = tmp19(5932);
               tmp19Result3Result = tmp19Result7(data.deeplink);
               payload2 = tmp19Result3Result.payload;
-              tmp19Result8 = tmp19(5904);
+              tmp19Result8 = tmp19(5968);
               obj16 = { payload: payload2, waitForConnection: false, skipMessageFetch: flag, isAppStartupNavigation };
               tmp19Result8(obj16);
             }
@@ -2048,9 +2048,9 @@ function receiveNotification_(data, isAppStartupNavigation) {
             obj13 = { type: "MESSAGE_CREATE", channelId: data.message.channel_id, message: data.message, optimistic: true, isPushNotification: true };
             tmp19Result.dispatch(obj13);
           }
-          tmp19Result5 = tmp19(6188);
+          tmp19Result5 = tmp19(5755);
           tmp19Result5.popAll();
-          tmpResult2 = tmp(1098);
+          tmpResult2 = tmp(1099);
           transitionTo = tmpResult2.transitionTo;
           ({ guild_id, channel_id, message_id } = data);
           CHANNELResult = closure_14.CHANNEL(guild_id, channel_id, message_id);
@@ -2061,10 +2061,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "FORUM_THREAD_CREATED":
         {
           let self = this;
-          fn = f121351;
+          fn = f122843;
           let self2 = this;
           promise = new Promise(fn);
-          fn2 = f136551;
+          fn2 = f138254;
           promise.then(fn2);
           break;
         }
@@ -2094,7 +2094,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
         }
         case "GUILD_STREAM_START":
         {
-          tmp19Result6 = tmp19(8507);
+          tmp19Result6 = tmp19(11936);
           obj15 = { streamType: StreamTypes.GUILD, ownerId: data.user_id, guildId: data.guild_id, channelId: data.channel_id };
           tmp19Result6(obj15);
           break;
@@ -2115,10 +2115,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         {
           if (null != data.deeplink) {
             if ("" !== data.deeplink) {
-              tmp19Result7 = tmp19(5816);
+              tmp19Result7 = tmp19(5932);
               tmp19Result3Result = tmp19Result7(data.deeplink);
               payload2 = tmp19Result3Result.payload;
-              tmp19Result8 = tmp19(5904);
+              tmp19Result8 = tmp19(5968);
               obj16 = { payload: payload2, waitForConnection: false, skipMessageFetch: flag, isAppStartupNavigation };
               tmp19Result8(obj16);
             }
@@ -2222,9 +2222,9 @@ function receiveNotification_(data, isAppStartupNavigation) {
             obj13 = { type: "MESSAGE_CREATE", channelId: data.message.channel_id, message: data.message, optimistic: true, isPushNotification: true };
             tmp19Result.dispatch(obj13);
           }
-          tmp19Result5 = tmp19(6188);
+          tmp19Result5 = tmp19(5755);
           tmp19Result5.popAll();
-          tmpResult2 = tmp(1098);
+          tmpResult2 = tmp(1099);
           transitionTo = tmpResult2.transitionTo;
           ({ guild_id, channel_id, message_id } = data);
           CHANNELResult = closure_14.CHANNEL(guild_id, channel_id, message_id);
@@ -2235,10 +2235,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "FORUM_THREAD_CREATED":
         {
           let self = this;
-          fn = f121351;
+          fn = f122843;
           let self2 = this;
           promise = new Promise(fn);
-          fn2 = f136551;
+          fn2 = f138254;
           promise.then(fn2);
           break;
         }
@@ -2268,7 +2268,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
         }
         case "GUILD_STREAM_START":
         {
-          tmp19Result6 = tmp19(8507);
+          tmp19Result6 = tmp19(11936);
           obj15 = { streamType: StreamTypes.GUILD, ownerId: data.user_id, guildId: data.guild_id, channelId: data.channel_id };
           tmp19Result6(obj15);
           break;
@@ -2289,10 +2289,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         {
           if (null != data.deeplink) {
             if ("" !== data.deeplink) {
-              tmp19Result7 = tmp19(5816);
+              tmp19Result7 = tmp19(5932);
               tmp19Result3Result = tmp19Result7(data.deeplink);
               payload2 = tmp19Result3Result.payload;
-              tmp19Result8 = tmp19(5904);
+              tmp19Result8 = tmp19(5968);
               obj16 = { payload: payload2, waitForConnection: false, skipMessageFetch: flag, isAppStartupNavigation };
               tmp19Result8(obj16);
             }
@@ -2396,9 +2396,9 @@ function receiveNotification_(data, isAppStartupNavigation) {
             obj13 = { type: "MESSAGE_CREATE", channelId: data.message.channel_id, message: data.message, optimistic: true, isPushNotification: true };
             tmp19Result.dispatch(obj13);
           }
-          tmp19Result5 = tmp19(6188);
+          tmp19Result5 = tmp19(5755);
           tmp19Result5.popAll();
-          tmpResult2 = tmp(1098);
+          tmpResult2 = tmp(1099);
           transitionTo = tmpResult2.transitionTo;
           ({ guild_id, channel_id, message_id } = data);
           CHANNELResult = closure_14.CHANNEL(guild_id, channel_id, message_id);
@@ -2409,10 +2409,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "FORUM_THREAD_CREATED":
         {
           let self = this;
-          fn = f121351;
+          fn = f122843;
           let self2 = this;
           promise = new Promise(fn);
-          fn2 = f136551;
+          fn2 = f138254;
           promise.then(fn2);
           break;
         }
@@ -2442,7 +2442,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
         }
         case "GUILD_STREAM_START":
         {
-          tmp19Result6 = tmp19(8507);
+          tmp19Result6 = tmp19(11936);
           obj15 = { streamType: StreamTypes.GUILD, ownerId: data.user_id, guildId: data.guild_id, channelId: data.channel_id };
           tmp19Result6(obj15);
           break;
@@ -2463,10 +2463,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         {
           if (null != data.deeplink) {
             if ("" !== data.deeplink) {
-              tmp19Result7 = tmp19(5816);
+              tmp19Result7 = tmp19(5932);
               tmp19Result3Result = tmp19Result7(data.deeplink);
               payload2 = tmp19Result3Result.payload;
-              tmp19Result8 = tmp19(5904);
+              tmp19Result8 = tmp19(5968);
               obj16 = { payload: payload2, waitForConnection: false, skipMessageFetch: flag, isAppStartupNavigation };
               tmp19Result8(obj16);
             }
@@ -2570,9 +2570,9 @@ function receiveNotification_(data, isAppStartupNavigation) {
             obj13 = { type: "MESSAGE_CREATE", channelId: data.message.channel_id, message: data.message, optimistic: true, isPushNotification: true };
             tmp19Result.dispatch(obj13);
           }
-          tmp19Result5 = tmp19(6188);
+          tmp19Result5 = tmp19(5755);
           tmp19Result5.popAll();
-          tmpResult2 = tmp(1098);
+          tmpResult2 = tmp(1099);
           transitionTo = tmpResult2.transitionTo;
           ({ guild_id, channel_id, message_id } = data);
           CHANNELResult = closure_14.CHANNEL(guild_id, channel_id, message_id);
@@ -2583,10 +2583,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "FORUM_THREAD_CREATED":
         {
           let self = this;
-          fn = f121351;
+          fn = f122843;
           let self2 = this;
           promise = new Promise(fn);
-          fn2 = f136551;
+          fn2 = f138254;
           promise.then(fn2);
           break;
         }
@@ -2616,7 +2616,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
         }
         case "GUILD_STREAM_START":
         {
-          tmp19Result6 = tmp19(8507);
+          tmp19Result6 = tmp19(11936);
           obj15 = { streamType: StreamTypes.GUILD, ownerId: data.user_id, guildId: data.guild_id, channelId: data.channel_id };
           tmp19Result6(obj15);
           break;
@@ -2637,10 +2637,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         {
           if (null != data.deeplink) {
             if ("" !== data.deeplink) {
-              tmp19Result7 = tmp19(5816);
+              tmp19Result7 = tmp19(5932);
               tmp19Result3Result = tmp19Result7(data.deeplink);
               payload2 = tmp19Result3Result.payload;
-              tmp19Result8 = tmp19(5904);
+              tmp19Result8 = tmp19(5968);
               obj16 = { payload: payload2, waitForConnection: false, skipMessageFetch: flag, isAppStartupNavigation };
               tmp19Result8(obj16);
             }
@@ -2744,9 +2744,9 @@ function receiveNotification_(data, isAppStartupNavigation) {
             obj13 = { type: "MESSAGE_CREATE", channelId: data.message.channel_id, message: data.message, optimistic: true, isPushNotification: true };
             tmp19Result.dispatch(obj13);
           }
-          tmp19Result5 = tmp19(6188);
+          tmp19Result5 = tmp19(5755);
           tmp19Result5.popAll();
-          tmpResult2 = tmp(1098);
+          tmpResult2 = tmp(1099);
           transitionTo = tmpResult2.transitionTo;
           ({ guild_id, channel_id, message_id } = data);
           CHANNELResult = closure_14.CHANNEL(guild_id, channel_id, message_id);
@@ -2757,10 +2757,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         case "FORUM_THREAD_CREATED":
         {
           let self = this;
-          fn = f121351;
+          fn = f122843;
           let self2 = this;
           promise = new Promise(fn);
-          fn2 = f136551;
+          fn2 = f138254;
           promise.then(fn2);
           break;
         }
@@ -2790,7 +2790,7 @@ function receiveNotification_(data, isAppStartupNavigation) {
         }
         case "GUILD_STREAM_START":
         {
-          tmp19Result6 = tmp19(8507);
+          tmp19Result6 = tmp19(11936);
           obj15 = { streamType: StreamTypes.GUILD, ownerId: data.user_id, guildId: data.guild_id, channelId: data.channel_id };
           tmp19Result6(obj15);
           break;
@@ -2811,10 +2811,10 @@ function receiveNotification_(data, isAppStartupNavigation) {
         {
           if (null != data.deeplink) {
             if ("" !== data.deeplink) {
-              tmp19Result7 = tmp19(5816);
+              tmp19Result7 = tmp19(5932);
               tmp19Result3Result = tmp19Result7(data.deeplink);
               payload2 = tmp19Result3Result.payload;
-              tmp19Result8 = tmp19(5904);
+              tmp19Result8 = tmp19(5968);
               obj16 = { payload: payload2, waitForConnection: false, skipMessageFetch: flag, isAppStartupNavigation };
               tmp19Result8(obj16);
             }
@@ -2843,36 +2843,43 @@ let result = size.fileFinishedImporting("modules/push_notifications/native/recei
 export default function receiveNotification(getData, arg1) {
   let closure_0;
   _require = arg1;
+  let flag = arg2;
+  if (arg2 === undefined) {
+    flag = false;
+  }
+  let data;
   if (null == getData.getData) {
     return false;
   } else {
-    const obj3 = require("TTIAnalyticsUtils");
-    obj3.trackAppOpened("notification");
-    const data = getData.getData();
+    if (!flag) {
+      obj = require("TTIAnalyticsUtils");
+      obj.trackAppOpened("notification");
+    }
+    data = getData.getData();
     const _HermesInternal = HermesInternal;
-    const obj4 = data(10);
-    obj4.mark("\u2757", "Receive notification " + data.type);
-    const tmp10 = data;
+    const obj2 = data(10);
+    obj2.mark("\u2757", "Receive notification " + data.type);
+    const tmp5 = data;
     if (null != data.receiving_user_id) {
-      obj = AuthenticationStore;
+      const obj3 = AuthenticationStore;
       if (null != AuthenticationStore.getId()) {
-        let flag;
-        if (data.receiving_user_id !== obj.getId()) {
+        let flag2;
+        if (data.receiving_user_id !== obj3.getId()) {
           require("CacheStore");
           require("GatewayConnectionStore");
           require("MultiAccountSwitchStore");
-          const tmp6Result4 = require("MultiAccountActionCreators");
-          const switchAccountResult = tmp6Result4.switchAccount(data.receiving_user_id, false, arg1 ? constants.PUSH_NOTIFICATION_INITIAL : constants.PUSH_NOTIFICATION);
+          const obj4 = require("MultiAccountActionCreators");
+          const switchAccountResult = obj4.switchAccount(data.receiving_user_id, false, arg1 ? constants.PUSH_NOTIFICATION_INITIAL : constants.PUSH_NOTIFICATION);
           switchAccountResult.then(() => {
             const Emitter = get_initializedDefault.Emitter;
             Emitter.batched(() => receiveNotification_(data, closure_1_0));
           });
-          flag = true;
+          flag2 = true;
         }
-        return flag;
+        return flag2;
       }
     }
-    let Emitter = tmp10(504).Emitter;
-    flag = Emitter.batched(() => receiveNotification_(data, closure_0));
+    let Emitter = tmp5(504).Emitter;
+    flag2 = Emitter.batched(() => receiveNotification_(data, closure_0));
   }
 };

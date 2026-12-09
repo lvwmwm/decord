@@ -1,66 +1,143 @@
-// Module ID: 14648
-// Function ID: 14649
+// Module ID: 14893
+// Function ID: 14894
 // Name: UserProfileWidgetGameDetailsReorderActionSheet
-// Dependencies: [19, 17, 502, 21, 5101, 575, 14642, 14649, 14650, 504, 14633, 6229, 14637, 14663, 1112, 2]
+// Dependencies: [32, 19, 17, 502, 21, 14887, 14894, 1113, 1658, 14907, 14881, 14910, 14911, 14912, 575, 14913, 14914, 504, 14877, 7789, 14918, 2]
 // Exports: default
 
-// Module 14648 (UserProfileWidgetGameDetailsReorderActionSheet)
+// Module 14893 (UserProfileWidgetGameDetailsReorderActionSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import nativeDefault from "native" /* 575 */;
-import WidgetUtils from "WidgetUtils" /* 14637 */;
-import useGameCoverLayoutDefault from "useGameCoverLayout" /* 14642 */;
-import UserProfileWidgetDraggableCardDefault from "UserProfileWidgetDraggableCard" /* 14649 */;
+import intl2 from "intl" /* 1113 */;
+import WidgetUtils from "WidgetUtils" /* 14881 */;
+import useGameCoverLayoutDefault from "useGameCoverLayout" /* 14887 */;
+import UserProfileWidgetDraggableCard from "UserProfileWidgetDraggableCard" /* 14907 */;
+import useReorderAutoScroll from "useReorderAutoScroll" /* 14910 */;
+import getSortableReorderIndices from "getSortableReorderIndices" /* 14913 */;
+import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
-let dependencyMap;
+const require = globalThis.__r;
+const UserProfileWidgetDraggableCardDefault = UserProfileWidgetDraggableCard;
+let importDefault, map;
 
-let obj2;
 let tmp;
-const UserProfileGameDetailsRowDefault = tmp(14650);
+const UserProfileGameDetailsRowDefault = tmp(14894);
+function getGameMovedAnnouncement(from, to) {
+  const intl = intl2.intl;
+  const obj = { from, to };
+  return intl.formatToPlainString(intl2.t.ndXhdC, obj);
+}
+function CustomDragAndDropGameDetailsReorderActionSheet(widgetType) {
+  widgetType = widgetType.widgetType;
+  const currentUserId = widgetType.currentUserId;
+  const games = widgetType.games;
+  const gameIds = widgetType.gameIds;
+  let memo;
+  const returnFocusRef = widgetType.returnFocusRef;
+  let obj = widgetType(games[8]);
+  const animatedRef = obj.useAnimatedRef();
+  let items = [games];
+  memo = memo.useMemo(() => {
+    map = new Map(games.map((gameId) => {
+      const items = [gameId.gameId, gameId];
+      return items;
+    }));
+    return map;
+  }, items);
+  const items1 = [memo, currentUserId];
+  const items2 = [gameIds, widgetType];
+  const callback = memo.useCallback((arg0, handleGesture) => {
+    const value = memo.get(arg0);
+    let tmp2 = null;
+    if (null != value) {
+      const UserProfileWidgetHandleDraggableCard = UserProfileWidgetDraggableCard.UserProfileWidgetHandleDraggableCard;
+      tmp2 = <UserProfileWidgetHandleDraggableCard handleGesture={arg1}>{null}</UserProfileWidgetHandleDraggableCard>;
+    }
+    return tmp2;
+  }, items1);
+  const callback1 = memo.useCallback((index, clampResult) => {
+    const setGameOrderInWidget = WidgetUtils.setGameOrderInWidget;
+    WidgetUtils;
+    const obj = useReorderAutoScroll;
+    return setGameOrderInWidget(widgetType, obj.moveItem(gameIds, index, clampResult));
+  }, items2);
+  currentUserId(games[12]);
+  const intl = widgetType(games[7]).intl;
+  ({ ids: gameIds, gap: currentUserId(games[14]).space.PX_16, scrollRef: animatedRef, onMove: callback1, getMovedAnnouncement: getGameMovedAnnouncement, renderItem: callback });
+  currentUserId(games[13]);
+  return <tmp5 dismissAccessibilityLabel={intl.string(widgetType(games[7]).t.rnh54p)} returnFocusRef={returnFocusRef} scrollRef={animatedRef}>{null}</tmp5>;
+}
+function ManaDragAndDropGameDetailsReorderActionSheet(widgetType) {
+  widgetType = widgetType.widgetType;
+  const currentUserId = widgetType.currentUserId;
+  const games = widgetType.games;
+  const gameIds = widgetType.gameIds;
+  let items = [games, currentUserId];
+  const returnFocusRef = widgetType.returnFocusRef;
+  const items1 = [gameIds, widgetType];
+  const callback = react.useCallback((arg0) => {
+    let closure_0 = arg0;
+    const found = games.find((gameId) => gameId.gameId === closure_0);
+    let tmp2 = null;
+    if (null != found) {
+      const UserProfileWidgetDraggableCardBase = UserProfileWidgetDraggableCard.UserProfileWidgetDraggableCardBase;
+      tmp2 = <UserProfileWidgetDraggableCardBase isPreview>{null}</UserProfileWidgetDraggableCardBase>;
+    }
+    return tmp2;
+  }, items);
+  const callback1 = react.useCallback((canceled) => {
+    const obj = getSortableReorderIndices;
+    const sortableReorderIndices = obj.getSortableReorderIndices(gameIds, canceled);
+    if (null != sortableReorderIndices) {
+      const items = [];
+      HermesBuiltin.arraySpread(items, gameIds, 0);
+      items.splice(sortableReorderIndices.dropIndex, 0, _slicedToArray(items.splice(sortableReorderIndices.dragIndex, 1), 1)[0]);
+      const tmp2Result = WidgetUtils;
+      tmp2Result.setGameOrderInWidget(widgetType, items);
+    }
+  }, items1);
+  currentUserId(games[16]);
+  const intl = widgetType(games[7]).intl;
+  return <tmp3 dismissAccessibilityLabel={intl.string(widgetType(games[7]).t.rnh54p)} returnFocusRef={returnFocusRef} renderDragPreview={callback} onDragEnd={callback1}>{games.map((game) => {
+    UserProfileWidgetDraggableCardDefault;
+    return <tmp key={arg0.gameId} id={arg0.gameId}>{null}</tmp>;
+  })}</tmp3>;
+}
 const View = react_native.View;
 const jsx = Fragment.jsx;
-let obj = { list: obj2 };
-obj2 = { gap: nativeDefault.space.PX_16 };
-let closure_7 = createStyles.createStyles(obj);
-let closure_8 = react.memo(function CompactGameWithDetailsCard(arg0) {
-  let coverWidth;
+let closure_8 = react.memo(function CompactGameWithDetails(arg0) {
   let game;
-  let onLayout;
-  let ref;
   let userId;
   ({ userId, game } = arg0);
   const tmp3 = useGameCoverLayoutDefault();
   let isMeasured = tmp3.isMeasured;
-  ({ ref, onLayout, coverWidth } = tmp3);
-  UserProfileWidgetDraggableCardDefault;
   if (isMeasured) {
-    const obj2 = { userId, game, coverWidth, compact: true, disableInteraction: true };
-    isMeasured = tmp4(UserProfileGameDetailsRowDefault, obj2);
+    const obj2 = { userId, game, coverWidth: tmp4, compact: true, disableInteraction: true };
+    isMeasured = tmp5(UserProfileGameDetailsRowDefault, obj2);
   }
-  return <tmp5 contentRef={ref} onContentLayout={onLayout}>{isMeasured}</tmp5>;
+  return <tmp6 ref={tmp3.ref} onLayout={tmp3.onLayout}>{isMeasured}</tmp6>;
 });
 const result = size.fileFinishedImporting("modules/user_profile/native/UserProfileWidgetGameDetailsReorderActionSheet.tsx");
 
 export default function UserProfileWidgetGameDetailsReorderActionSheet(widgetType) {
-  let closure_2;
+  let closure_1;
   let id;
   widgetType = widgetType.widgetType;
+  importDefault = undefined;
+  let games;
   const returnFocusRef = widgetType.returnFocusRef;
-  const tmp = closure_7();
-  let obj = widgetType(504);
+  let obj = widgetType(games[17]);
   const items = [AuthenticationStore];
-  const stateFromStores = obj.useStateFromStores(items, () => id.getId());
-  const tmp3 = stateFromStores(14633)(stateFromStores);
-  dependencyMap = tmp3;
-  const items1 = [tmp3, widgetType];
-  const memo = react.useMemo(() => {
+  const currentUserId = obj.useStateFromStores(items, () => id.getId());
+  const tmp2 = require("useUserProfileWidgets")(currentUserId);
+  importDefault = tmp2;
+  const items1 = [tmp2, widgetType];
+  games = react.useMemo(() => {
     let uniqueWidgetGames;
-    const found = closure_2.find((type) => {
-      const obj = widgetType(closure_2[11]);
+    const found = closure_1.find((type) => {
+      const obj = widgetType(games[19]);
       const isGameWidgetResult = obj.isGameWidget(type) && type.type === closure_1_0;
       return isGameWidgetResult;
     });
@@ -72,8 +149,8 @@ export default function UserProfileWidgetGameDetailsReorderActionSheet(widgetTyp
     }
     return uniqueWidgetGames;
   }, items1);
-  stateFromStores(14663);
-  const intl = widgetType(1112).intl;
-  ({ accessibilityRole: "list", style: tmp.list, children: memo.map((game) => <closure_8 key={arg0.gameId} userId={stateFromStores} game={arg0} />) });
-  return <tmp4 dismissAccessibilityLabel={intl.string(widgetType(1112).t.rnh54p)} returnFocusRef={returnFocusRef}>{null}</tmp4>;
+  const items2 = [games];
+  const gameIds = react.useMemo(() => games.map((gameId) => gameId.gameId), items2);
+  const obj2 = widgetType(games[20]);
+  return jsx(obj2.useIsMobileWidgetManaDragAndDropEnabled("UserProfileWidgetGameDetailsReorderActionSheet") ? ManaDragAndDropGameDetailsReorderActionSheet : CustomDragAndDropGameDetailsReorderActionSheet, { widgetType, returnFocusRef, currentUserId, games, gameIds });
 };

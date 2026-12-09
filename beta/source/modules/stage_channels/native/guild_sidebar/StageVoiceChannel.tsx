@@ -1,32 +1,32 @@
-// Module ID: 18036
-// Function ID: 18037
+// Module ID: 18388
+// Function ID: 18389
 // Name: StageVoiceChannel
-// Dependencies: [19, 17, 8344, 5033, 6990, 6225, 5912, 4955, 1071, 6181, 21, 1112, 5101, 575, 504, 6869, 18037, 6919, 6913, 7183, 7089, 2020, 8508, 11466, 5717, 10072, 17916, 18026, 17921, 2]
+// Dependencies: [19, 17, 9720, 5118, 5379, 6046, 5397, 5040, 1071, 5745, 21, 1113, 5186, 575, 504, 6025, 18389, 6036, 6030, 6727, 6628, 2023, 9053, 10606, 5804, 9854, 18268, 18378, 18273, 2]
 
-// Module 18036 (StageVoiceChannel)
+// Module 18388 (StageVoiceChannel)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2020 */;
-import useChannelNameDefault from "useChannelName" /* 5717 */;
-import SortedVoiceStateStore2 from "SortedVoiceStateStore" /* 5912 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 6181 */;
-import StageMediaHooks from "StageMediaHooks" /* 6869 */;
-import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 7089 */;
-import useShowMemberVerificationGate from "useShowMemberVerificationGate" /* 7183 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8508 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 11466 */;
-import ChannelItemDefault from "ChannelItem" /* 17916 */;
-import ChannelInfoDefault from "ChannelInfo" /* 18026 */;
-import useStageChannelSpeakerVoiceStatesDefault from "useStageChannelSpeakerVoiceStates" /* 18037 */;
+import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2023 */;
+import SortedVoiceStateStore2 from "SortedVoiceStateStore" /* 5397 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5745 */;
+import useChannelNameDefault from "useChannelName" /* 5804 */;
+import StageMediaHooks from "StageMediaHooks" /* 6025 */;
+import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6628 */;
+import useShowMemberVerificationGate from "useShowMemberVerificationGate" /* 6727 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9053 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10606 */;
+import ChannelItemDefault from "ChannelItem" /* 18268 */;
+import ChannelInfoDefault from "ChannelInfo" /* 18378 */;
+import useStageChannelSpeakerVoiceStatesDefault from "useStageChannelSpeakerVoiceStates" /* 18389 */;
 import react from "react" /* 19 */;
-import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 8344 */;
-import PermissionStore from "PermissionStore" /* 5033 */;
-import ReadStateStore from "ReadStateStore" /* 6990 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6225 */;
-import StageInstanceStore from "StageInstanceStore" /* 4955 */;
+import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9720 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
+import ReadStateStore from "ReadStateStore" /* 5379 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
+import StageInstanceStore from "StageInstanceStore" /* 5040 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const SortedVoiceStateStore = SortedVoiceStateStore2;
@@ -71,8 +71,8 @@ const memoResult = react.memo(function StageVoiceChannel(channel) {
   if (arr3 == null) {
     arr3 = NO_VOICE_STATES;
   }
-  const tmp2Result = channel(6919);
-  const stageParticipantsCount = tmp2Result.useStageParticipantsCount(channel.id, tmp2(6913).StageChannelParticipantNamedIndex.AUDIENCE);
+  const tmp2Result = channel(6036);
+  const stageParticipantsCount = tmp2Result.useStageParticipantsCount(channel.id, tmp2(6030).StageChannelParticipantNamedIndex.AUDIENCE);
   const sum = stageParticipantsCount + arr3.length;
   const items2 = [channel];
   const items3 = [channel.id];
@@ -96,22 +96,22 @@ const memoResult = react.memo(function StageVoiceChannel(channel) {
     const result = obj.openChannelLongPressActionSheet(channel.id);
   }, items3);
   const tmp10 = useChannelNameDefault(channel, false);
-  const tmp2Result2 = channel(10072);
+  const tmp2Result2 = channel(9854);
   const isConnectedToVoiceChannel = tmp2Result2.useIsConnectedToVoiceChannel(channel);
   if (stageInstance != null) {
     topic = stageInstance.topic;
   }
   ChannelItemDefault;
-  const intl = tmp2(1112).intl;
-  const formatToPlainStringResult = intl.formatToPlainString(channel(1112).t.TPPk2T, { channelName: tmp10 });
+  const intl = tmp2(1113).intl;
+  const formatToPlainStringResult = intl.formatToPlainString(channel(1113).t.TPPk2T, { channelName: tmp10 });
   if (null != channel.userLimit) {
     if (channel.userLimit > 0) {
-      const intl2 = tmp2(1112).intl;
+      const intl2 = tmp2(1113).intl;
       let obj2 = { channelName: tmp10, userCount: sum, limit: channel.userLimit };
-      formatToPlainStringResult1 = intl2.formatToPlainString(tmp2(1112).t.rhh6Ev, obj2);
+      formatToPlainStringResult1 = intl2.formatToPlainString(tmp2(1113).t.rhh6Ev, obj2);
     }
-    let obj4 = { accessible: true, accessibilityRole: "button", accessibilityLabel: formatToPlainStringResult1, accessibilityHint: intl3.string(channel(1112).t.g6pBAk) };
-    intl3 = tmp2(1112).intl;
+    let obj4 = { accessible: true, accessibilityRole: "button", accessibilityLabel: formatToPlainStringResult1, accessibilityHint: intl3.string(channel(1113).t.g6pBAk) };
+    intl3 = tmp2(1113).intl;
     const merged = Object.assign(obj4);
     if (hasUnread) {
       hasUnread = isConnectedToVoiceChannel;
@@ -130,9 +130,9 @@ const memoResult = react.memo(function StageVoiceChannel(channel) {
   }
   formatToPlainStringResult1 = formatToPlainStringResult;
   if (sum > 0) {
-    const intl4 = tmp2(1112).intl;
+    const intl4 = tmp2(1113).intl;
     const obj8 = { channelName: tmp10, userCount: sum };
-    formatToPlainStringResult1 = intl4.formatToPlainString(tmp2(1112).t["7yr3Qc"], obj8);
+    formatToPlainStringResult1 = intl4.formatToPlainString(tmp2(1113).t["7yr3Qc"], obj8);
   }
 });
 let result = size.fileFinishedImporting("modules/stage_channels/native/guild_sidebar/StageVoiceChannel.tsx");

@@ -1,25 +1,25 @@
-// Module ID: 9917
-// Function ID: 9918
+// Module ID: 9665
+// Function ID: 9666
 // Name: captureAdUserAction
-// Dependencies: [5, 8433, 1071, 6936, 8441, 8420, 8451, 8457, 1257, 1270, 1380, 8307, 9918, 8452, 8440, 9921, 2]
+// Dependencies: [5, 9626, 1071, 6059, 9666, 9671, 9677, 9764, 1258, 1271, 1381, 9683, 9765, 9678, 9634, 9766, 2]
 // Exports: captureAdUserAction
 
-// Module 9917 (captureAdUserAction)
+// Module 9665 (captureAdUserAction)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import AdCreativeType from "AdCreativeType" /* 6936 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 8307 */;
-import QuestDataUtils from "QuestDataUtils" /* 8420 */;
-import getQuestLogger from "getQuestLogger" /* 8440 */;
-import AnalyticsActions from "AnalyticsActions" /* 8441 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 8451 */;
-import AdDataUtils from "AdDataUtils" /* 8452 */;
-import QuestHomeSearchSession from "QuestHomeSearchSession" /* 8457 */;
-import BrandSafetyContext from "BrandSafetyContext" /* 9918 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9921 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import AdCreativeType from "AdCreativeType" /* 6059 */;
+import getQuestLogger from "getQuestLogger" /* 9634 */;
+import AnalyticsActions from "AnalyticsActions" /* 9666 */;
+import QuestDataUtils from "QuestDataUtils" /* 9671 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9677 */;
+import AdDataUtils from "AdDataUtils" /* 9678 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 9683 */;
+import QuestHomeSearchSession from "QuestHomeSearchSession" /* 9764 */;
+import BrandSafetyContext from "BrandSafetyContext" /* 9765 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9766 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import QuestStore from "QuestStore" /* 8433 */;
+import QuestStore from "QuestStore" /* 9626 */;
 import size from "module_2" /* 2 */;
 
 let c2, c5, c7, c8, click_id;
@@ -120,7 +120,7 @@ let obj = function _emitClickEventWithCreative() {
             trackAdContentEvent(obj11);
           } else {
             adCreativeId = closure_0.adCreativeId;
-            const obj13 = { questId: adCreativeId, event: closure_134_5.QUEST_CONTENT_CLICKED, properties: obj16, trackGuildAndChannelMetadata: _null3, shouldExtendSession: obj3.isBillableQuestContent(surfaceId), sourceQuestContent: _null2 };
+            const obj13 = { questId: adCreativeId, quest: closure_0.quest, event: closure_134_5.QUEST_CONTENT_CLICKED, properties: obj16, trackGuildAndChannelMetadata: _null3, shouldExtendSession: obj3.isBillableQuestContent(surfaceId), sourceQuestContent: _null2 };
             obj16 = { metadata_sealed, traffic_metadata_sealed: _null2, search_session_id: _null3 };
             const trackQuestEvent = closure_134_0(closure_134_2[4]).trackQuestEvent;
             const tmp68 = closure_134_0(closure_134_2[4]);

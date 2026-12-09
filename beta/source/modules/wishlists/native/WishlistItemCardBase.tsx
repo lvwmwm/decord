@@ -1,22 +1,22 @@
-// Module ID: 11226
-// Function ID: 11227
+// Module ID: 8717
+// Function ID: 8718
 // Name: WishlistItemCardBase
-// Dependencies: [19, 17, 21, 575, 5101, 5783, 9848, 5162, 9548, 5665, 11175, 1112, 11227, 1256, 11228, 8767, 7219, 9515, 2]
+// Dependencies: [19, 17, 21, 575, 5186, 5899, 8710, 5247, 8718, 5699, 8720, 1113, 8745, 1257, 8746, 8747, 6763, 8749, 2]
 // Exports: default
 
-// Module 11226 (WishlistItemCardBase)
+// Module 8717 (WishlistItemCardBase)
 import nativeDefault from "native" /* 575 */;
-import intl5 from "intl" /* 1112 */;
-import native from "native" /* 5162 */;
-import useToken from "useToken" /* 5665 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5783 */;
-import IndicatorDot from "IndicatorDot" /* 9515 */;
-import useUserProfileColors from "useUserProfileColors" /* 9548 */;
-import WishlistShopUnpublishUtils from "WishlistShopUnpublishUtils" /* 11227 */;
+import intl5 from "intl" /* 1113 */;
+import native from "native" /* 5247 */;
+import useToken from "useToken" /* 5699 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5899 */;
+import useUserProfileColors from "useUserProfileColors" /* 8718 */;
+import WishlistShopUnpublishUtils from "WishlistShopUnpublishUtils" /* 8745 */;
+import IndicatorDot from "IndicatorDot" /* 8749 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -47,7 +47,7 @@ function SourceIcon(toastText) {
     children: closure_5(HeartIcon, obj2)
   };
   obj2 = { color: nativeDefault.colors.INTERACTIVE_ICON_DEFAULT, size: "md" };
-  HeartIcon = toastText(9848).HeartIcon;
+  HeartIcon = toastText(8710).HeartIcon;
   return closure_5(closure_3, obj);
 }
 ({ Pressable: c3, View: closure_4, StyleSheet } = react_native);
@@ -127,18 +127,18 @@ export default function WishlistItemCardBase(shopUnpublishCountdown) {
     obj6 = { width: size, aspectRatio: 1 };
   }
   items[2] = obj6;
-  const WISHLIST = tmp2(11175).WishlistItemSource.WISHLIST;
-  const intl = tmp2(1112).intl;
+  const WISHLIST = tmp2(8720).WishlistItemSource.WISHLIST;
+  const intl = tmp2(1113).intl;
   const formatToPlainStringResult = intl.formatToPlainString(intl5.t.p3RmJF, { username: recipientName });
   const items1 = [accessibilityLabel, , , ];
   if (obj7.OWNED === overlay) {
-    const intl3 = tmp2(1112).intl;
-    stringResult = intl3.string(tmp2(1112).t["6cfuDj"]);
+    const intl3 = tmp2(1113).intl;
+    stringResult = intl3.string(tmp2(1113).t["6cfuDj"]);
   } else {
     stringResult = null;
     if (obj7.LOCKED === overlay) {
-      const intl2 = tmp2(1112).intl;
-      stringResult = intl2.string(tmp2(1112).t.wu4gyV);
+      const intl2 = tmp2(1113).intl;
+      stringResult = intl2.string(tmp2(1113).t.wu4gyV);
     }
   }
   let tmp18Result6 = source === WISHLIST;
@@ -154,13 +154,13 @@ export default function WishlistItemCardBase(shopUnpublishCountdown) {
     result = tmp2Result.formatWishlistShopUnpublishLabel(shopUnpublishCountdown, "expanded");
   }
   items1[3] = result;
-  const found = items1.filter(tmp2(1256).isNotNullish);
+  const found = items1.filter(tmp2(1257).isNotNullish);
   const joined = found.join(", ");
   let formatToPlainStringResult1 = joined;
   if (isNew) {
-    const intl4 = tmp2(1112).intl;
+    const intl4 = tmp2(1113).intl;
     obj7 = { label: joined };
-    formatToPlainStringResult1 = intl4.formatToPlainString(tmp2(1112).t.s9RZ1r, obj7);
+    formatToPlainStringResult1 = intl4.formatToPlainString(tmp2(1113).t.s9RZ1r, obj7);
   }
   const items2 = [tmp.previewWrap, ];
   let dimmedPreview = overlay === tmp9.OWNED;
@@ -176,14 +176,14 @@ export default function WishlistItemCardBase(shopUnpublishCountdown) {
   let tmp18Result = null != shopUnpublishCountdown;
   if (tmp18Result) {
     const obj9 = { countdown: shopUnpublishCountdown };
-    tmp18Result = tmp18(tmp5(11228), obj9);
+    tmp18Result = tmp18(tmp5(8746), obj9);
   }
   items3[1] = tmp18Result;
   let tmp18Result4 = overlay === tmp9.OWNED;
   if (tmp18Result4) {
     const obj10 = { style: tmp.overlayContainer, pointerEvents: "none", accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: hasOwnProperty(CheckmarkLargeBoldIcon, obj11) };
     obj11 = { color: nativeDefault.colors.WHITE, size: "custom", style: { width: 40, height: 40 } };
-    CheckmarkLargeBoldIcon = tmp2(8767).CheckmarkLargeBoldIcon;
+    CheckmarkLargeBoldIcon = tmp2(8747).CheckmarkLargeBoldIcon;
     tmp18Result4 = tmp18(tmp19, obj10);
   }
   items3[2] = tmp18Result4;
@@ -191,7 +191,7 @@ export default function WishlistItemCardBase(shopUnpublishCountdown) {
   if (tmp18Result5) {
     const obj12 = { style: tmp.lockBadge, pointerEvents: "none", accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: hasOwnProperty(LockIcon, obj13) };
     obj13 = { color: nativeDefault.colors.CONTROL_OVERLAY_SECONDARY_TEXT_DEFAULT, size: "custom", style: { width: 18, height: 18 } };
-    LockIcon = tmp2(7219).LockIcon;
+    LockIcon = tmp2(6763).LockIcon;
     tmp18Result5 = tmp18(tmp19, obj12);
   }
   items3[3] = tmp18Result5;

@@ -1,11 +1,11 @@
-// Module ID: 6876
-// Function ID: 6877
+// Module ID: 5771
+// Function ID: 5772
 // Name: getTitleFromPickedStreamContent
-// Dependencies: [1112, 2]
+// Dependencies: [1113, 2]
 // Exports: default
 
-// Module 6876 (getTitleFromPickedStreamContent)
-import intl2 from "intl" /* 1112 */;
+// Module 5771 (getTitleFromPickedStreamContent)
+import intl2 from "intl" /* 1113 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/go_live/utils/getTitleFromPickedStreamContent.tsx");

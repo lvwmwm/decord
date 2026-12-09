@@ -1,14 +1,14 @@
-// Module ID: 18560
-// Function ID: 18561
+// Module ID: 18928
+// Function ID: 18929
 // Name: ConjureManagedCopyStatus
-// Dependencies: [19, 21, 18545, 6173, 575, 5692, 1112, 4284, 18561, 2]
+// Dependencies: [19, 21, 18919, 5707, 575, 5708, 1113, 4338, 18929, 2]
 // Exports: default
 
-// Module 18560 (ConjureManagedCopyStatus)
+// Module 18928 (ConjureManagedCopyStatus)
 import nativeDefault from "native" /* 575 */;
-import _modDef4284 from "module_4284" /* 4284 */;
-import useConjureManagedCopy from "useConjureManagedCopy" /* 18545 */;
-import conjureManagedCopyStatusText from "conjureManagedCopyStatusText" /* 18561 */;
+import _modDef4338 from "module_4338" /* 4338 */;
+import useConjureManagedCopy from "useConjureManagedCopy" /* 18919 */;
+import conjureManagedCopyStatusText from "conjureManagedCopyStatusText" /* 18929 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -35,16 +35,16 @@ export default function ConjureManagedCopyStatus(projectId) {
     let str;
     const updatesPaused = tmp3.updatesPaused;
     const obj2 = { spacing: nativeDefault.space.PX_4, children: items };
-    const Stack = tmp4(6173).Stack;
-    const obj3 = { variant: "body-md/medium", color: "text-default", children: intl.string(_modDef4284["+QBNDE"]) };
-    const Text = tmp4(5692).Text;
-    intl = tmp4(1112).intl;
+    const Stack = tmp4(5707).Stack;
+    const obj3 = { variant: "body-md/medium", color: "text-default", children: intl.string(_modDef4338["+QBNDE"]) };
+    const Text = tmp4(5708).Text;
+    intl = tmp4(1113).intl;
     items = [_false(Text, obj3), , ];
     const obj4 = { variant: "body-sm/normal", color: "text-subtle", children: tmp4Result.conjureCopySourceLine(tmp3, updatesPaused) };
-    const Text2 = tmp4(5692).Text;
+    const Text2 = tmp4(5708).Text;
     tmp4Result = conjureManagedCopyStatusText;
     items[1] = _false(Text2, obj4);
-    const Text3 = tmp4(5692).Text;
+    const Text3 = tmp4(5708).Text;
     const tmp7 = React3;
     const tmp8 = _false;
     if (updatesPaused) {

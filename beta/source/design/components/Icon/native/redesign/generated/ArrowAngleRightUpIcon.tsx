@@ -1,14 +1,14 @@
-// Module ID: 9059
-// Function ID: 9060
+// Module ID: 9010
+// Function ID: 9011
 // Name: ArrowAngleRightUpIcon
-// Dependencies: [19, 21, 575, 5787, 9060, 2]
+// Dependencies: [19, 21, 575, 5903, 9011, 2]
 // Exports: ArrowAngleRightUpIcon
 
-// Module 9059 (ArrowAngleRightUpIcon)
+// Module 9010 (ArrowAngleRightUpIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5787 */;
-import AssetRegistry from "AssetRegistry" /* 9060 */;
+import BaseIconImage2 from "BaseIconImage" /* 5903 */;
+import AssetRegistry from "AssetRegistry" /* 9011 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

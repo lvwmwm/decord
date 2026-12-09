@@ -1,13 +1,13 @@
-// Module ID: 18548
-// Function ID: 18549
+// Module ID: 13808
+// Function ID: 13809
 // Name: useConjureSharingMode
-// Dependencies: [5, 32, 19, 6992, 1112, 4284, 504, 18549, 18550, 7725, 6993, 2]
+// Dependencies: [5, 32, 19, 5370, 1113, 4338, 504, 13809, 13810, 7756, 2]
 // Exports: conjureSharingOptions, default
 
-// Module 18548 (useConjureSharingMode)
-import intl4 from "intl" /* 1112 */;
-import _modDef4284 from "module_4284" /* 4284 */;
-import ConjureProjectStore2 from "ConjureProjectStore" /* 6992 */;
+// Module 13808 (useConjureSharingMode)
+import intl4 from "intl" /* 1113 */;
+import _modDef4338 from "module_4338" /* 4338 */;
+import ConjureProjectStore2 from "ConjureProjectStore" /* 5370 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -18,13 +18,13 @@ const ConjureProjectStore = ConjureProjectStore2;
 let _require, c4, c5, closure_0, id;
 
 let isProjectOwner = ConjureProjectStore2.isProjectOwner;
-let result = size.fileFinishedImporting("modules/conjure/share/useConjureSharingMode.tsx");
+const result = size.fileFinishedImporting("modules/conjure/share/useConjureSharingMode.tsx");
 
 export default function useConjureSharingMode(arg0) {
   let closure_7;
-  let result;
   let shareLinksEnabled;
   let tmp13;
+  let tmp15;
   let tmp6;
   _require = arg0;
   const tmp = _require;
@@ -39,6 +39,7 @@ export default function useConjureSharingMode(arg0) {
     return project;
   }, items1);
   const tmp4 = stateFromStores(shareLinksEnabled[7])(arg0);
+  const tmp2 = shareLinksEnabled;
   shareLinksEnabled = tmp4.shareLinksEnabled;
   const loadFailed = tmp4.loadFailed;
   const setShareLinksEnabled = tmp4.setShareLinksEnabled;
@@ -185,23 +186,19 @@ export default function useConjureSharingMode(arg0) {
   if (tmp11) {
     tmp11 = isProjectOwner(stateFromStores);
   }
-  let obj2 = { project: stateFromStores, isOwner: tmp11, options: memo, mode: tmp13, canChange: result, changing: null != tmp6, loadFailed, saveFailed: first, reload, changeMode: callback };
+  let obj2 = { project: stateFromStores, isOwner: tmp11, options: memo, mode: tmp13, canChange: tmp15, changing: null != tmp6, loadFailed, saveFailed: first, reload, changeMode: callback };
   tmp13 = tmp6;
   if (tmp6 == null) {
     let conjureSharingModeResult = null;
     if (null != stateFromStores) {
-      const tmpResult = tmp(shareLinksEnabled[8]);
+      const tmpResult = tmp(tmp2[8]);
       conjureSharingModeResult = tmpResult.conjureSharingMode(stateFromStores, shareLinksEnabled);
     }
     tmp13 = conjureSharingModeResult;
   }
-  result = null != stateFromStores && tmp11;
-  if (result) {
-    const tmpResult2 = tmp(shareLinksEnabled[10]);
-    result = tmpResult2.projectSupportsVisibility(stateFromStores);
-  }
-  if (result) {
-    result = null != shareLinksEnabled || loadFailed;
+  tmp15 = null != stateFromStores && tmp11;
+  if (tmp15) {
+    tmp15 = null != shareLinksEnabled || loadFailed;
     const tmp16 = null != shareLinksEnabled || loadFailed;
   }
   return obj2;
@@ -210,13 +207,13 @@ export function conjureSharingOptions() {
   let intl;
   let intl2;
   let intl3;
-  const obj = { value: "collaborators", label: intl.string(_modDef4284["a/Tlqf"]) };
+  const obj = { value: "collaborators", label: intl.string(_modDef4338["a/Tlqf"]) };
   intl = intl4.intl;
   const items = [obj, , ];
-  const obj2 = { value: "link", label: intl2.string(_modDef4284.e0VakN) };
+  const obj2 = { value: "link", label: intl2.string(_modDef4338.e0VakN) };
   intl2 = intl4.intl;
   items[1] = obj2;
-  const obj3 = { value: "public", label: intl3.string(_modDef4284["98MAcX"]) };
+  const obj3 = { value: "public", label: intl3.string(_modDef4338["98MAcX"]) };
   intl3 = intl4.intl;
   items[2] = obj3;
   return items;

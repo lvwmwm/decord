@@ -1,18 +1,18 @@
-// Module ID: 20493
-// Function ID: 20494
+// Module ID: 20866
+// Function ID: 20867
 // Name: AgeUpdateFooter
-// Dependencies: [19, 21, 5101, 5692, 1112, 3195, 7928, 6886, 2]
+// Dependencies: [19, 21, 5186, 5708, 1113, 3238, 7975, 5844, 2]
 // Exports: default
 
-// Module 20493 (AgeUpdateFooter)
+// Module 20866 (AgeUpdateFooter)
 import Fragment from "Fragment" /* 21 */;
-import intl2 from "intl" /* 1112 */;
-import _modDef3195 from "module_3195" /* 3195 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6886 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7928 */;
+import intl2 from "intl" /* 1113 */;
+import _modDef3238 from "module_3238" /* 3238 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5844 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7975 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -30,5 +30,5 @@ export default function AgeUpdateFooter() {
       return obj.showAgeVerificationGetStartedModal(obj2);
     }
   };
-  return <Text variant="body-md/medium" color="text-muted" style={closure_4().text}>{intl.format(_modDef3195.ifObbX, obj2)}</Text>;
+  return <Text variant="body-md/medium" color="text-muted" style={closure_4().text}>{intl.format(_modDef3238.ifObbX, obj2)}</Text>;
 };

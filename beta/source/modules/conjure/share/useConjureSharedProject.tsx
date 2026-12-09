@@ -1,16 +1,16 @@
-// Module ID: 12442
-// Function ID: 12443
+// Module ID: 15043
+// Function ID: 15044
 // Name: useConjureSharedProject
-// Dependencies: [19, 2166, 1388, 6992, 12062, 504, 12070, 2]
+// Dependencies: [19, 2170, 1389, 5370, 11809, 504, 5573, 11812, 2]
 // Exports: default
 
-// Module 12442 (useConjureSharedProject)
-import ConjureProjectStore2 from "ConjureProjectStore" /* 6992 */;
-import loadConjureSharedProjectDefault from "loadConjureSharedProject" /* 12070 */;
+// Module 15043 (useConjureSharedProject)
+import ConjureProjectStore2 from "ConjureProjectStore" /* 5370 */;
+import loadConjureSharedProjectDefault from "loadConjureSharedProject" /* 11812 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2166 */;
-import UserStore from "UserStore" /* 1388 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12062 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
+import UserStore from "UserStore" /* 1389 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 11809 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -71,8 +71,8 @@ export default function useConjureSharedProject(arg0) {
     return tmp2;
   }, items5);
   const items6 = [stateFromStores2];
-  const tmp2Result2 = tmp2(stateFromStores[5]);
-  stateFromStores3 = tmp2Result2.useStateFromStores(items6, () => {
+  const tmp2Result3 = tmp2(stateFromStores[5]);
+  stateFromStores3 = tmp2Result3.useStateFromStores(items6, () => {
     const currentUser = stateFromStores2.getCurrentUser();
     let id;
     if (currentUser != null) {
@@ -83,12 +83,17 @@ export default function useConjureSharedProject(arg0) {
     }
     return id;
   });
-  let tmp10 = null == stateFromStores;
-  if (!tmp10) {
-    tmp10 = null != projectId && null == stateFromStores2;
+  let tmp11 = null == stateFromStores;
+  const tmp2Result4 = tmp2(stateFromStores[6]);
+  const hasConjureGuild = tmp2Result4.useHasConjureGuild("useConjureSharedProject", { autoTrackExposure: false });
+  if (!tmp11) {
+    tmp11 = null != projectId && null == stateFromStores2;
   }
-  closure_7 = tmp10;
-  const items7 = [arg0, tmp, tmp10, stateFromStores3];
+  if (!tmp11) {
+    tmp11 = "info_only" === stateFromStores.type && hasConjureGuild;
+  }
+  closure_7 = tmp11;
+  const items7 = [arg0, tmp, tmp11, stateFromStores3];
   const effect = stateFromStores1.useEffect(() => {
     const tmp = closure_7 && null != stateFromStores3;
     if (tmp) {

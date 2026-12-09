@@ -1,23 +1,23 @@
-// Module ID: 5864
-// Function ID: 5865
+// Module ID: 5939
+// Function ID: 5940
 // Name: actions/BillingActionCreators
-// Dependencies: [109, 5, 2178, 2176, 2180, 1071, 2185, 1082, 572, 1286, 5850, 5852, 2170, 2175, 5865, 5876, 4914, 5883, 5884, 1257, 2]
-// Exports: cancelPaymentAuthentication, cancelSubscription, changePaymentSource, changeSubscriptionCurrency, clearAndFetchPaymentSourceCreationContext, clearPaymentAuthenticationError, clearRemovePaymentSourceError, clearUpdatePaymentSourceError, createSubscription, deletePaymentSource, deleteRenewalMutation, fetchIpCountryCode, fetchIpLocation, fetchMostRecentSubscription, fetchPaymentSource, fetchPaymentSourceCreationContext, fetchPaymentSources, fetchSubscriptions, fetchWalletInformation, getPerksRelevance, payInvoiceManually, popupBridgeCallback, redeemReactivationOffer, redeemUserDiscountOffer, redirectedPaymentSucceeded, resetPaymentIntentId, resetSubscriptionStore, resubscribeToSubscription, startBrowserCheckout, updatePaymentSource, upgradeSubscription, voidPendingPayment
+// Dependencies: [109, 5, 2182, 2180, 2184, 1071, 2190, 1082, 572, 1287, 5861, 5863, 2174, 2179, 5940, 5951, 4998, 5958, 5959, 1258, 2]
+// Exports: cancelPaymentAuthentication, cancelSubscription, changePaymentSource, changeSubscriptionCurrency, clearAndFetchPaymentSourceCreationContext, clearPaymentAuthenticationError, clearRemovePaymentSourceError, clearUpdatePaymentSourceError, createSubscription, deletePaymentSource, deleteRenewalMutation, fetchIpCountryCode, fetchIpLocation, fetchMostRecentSubscription, fetchPaymentSource, fetchPaymentSourceCreationContext, fetchPaymentSources, fetchSubscriptions, fetchWalletInformation, payInvoiceManually, popupBridgeCallback, redeemReactivationOffer, redeemUserDiscountOffer, redirectedPaymentSucceeded, resetPaymentIntentId, resetSubscriptionStore, resubscribeToSubscription, startBrowserCheckout, updatePaymentSource, upgradeSubscription, voidPendingPayment
 
-// Module 5864 (actions/BillingActionCreators)
+// Module 5939 (actions/BillingActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import _modDef2170 from "module_2170" /* 2170 */;
-import PremiumUtils from "PremiumUtils" /* 2175 */;
-import BillingConstants from "BillingConstants" /* 2185 */;
-import BillingSharedActionCreators from "BillingSharedActionCreators" /* 5865 */;
-import BillingPaymentGatewayActionCreators from "BillingPaymentGatewayActionCreators" /* 5876 */;
-import HandleConfirmPaymentRegistry from "HandleConfirmPaymentRegistry" /* 5884 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import _modDef2174 from "module_2174" /* 2174 */;
+import PremiumUtils from "PremiumUtils" /* 2179 */;
+import BillingConstants from "BillingConstants" /* 2190 */;
+import BillingSharedActionCreators from "BillingSharedActionCreators" /* 5940 */;
+import BillingPaymentGatewayActionCreators from "BillingPaymentGatewayActionCreators" /* 5951 */;
+import HandleConfirmPaymentRegistry from "HandleConfirmPaymentRegistry" /* 5959 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import PaymentSourceRecord from "PaymentSourceRecord" /* 2178 */;
-import BillingInfoStore from "BillingInfoStore" /* 2176 */;
-import SubscriptionStore from "SubscriptionStore" /* 2180 */;
+import PaymentSourceRecord from "PaymentSourceRecord" /* 2182 */;
+import BillingInfoStore from "BillingInfoStore" /* 2180 */;
+import SubscriptionStore from "SubscriptionStore" /* 2184 */;
 import Constants_mod from "Constants" /* 1071 */;
 import Constants_mod2 from "Constants" /* 1082 */;
 import size from "module_2" /* 2 */;
@@ -514,12 +514,12 @@ obj = function _fetchSubscriptions() {
             let tmp30 = null == lastLazyPerkSync;
             const tmp49 = constants2;
             if (!tmp30) {
-              const obj6 = _modDef2170();
+              const obj6 = _modDef2174();
               tmp30 = obj6.diff(lastLazyPerkSync, "hours") >= 1;
             }
             if (tmp30) {
               FULL_RESYNC = tmp49.FULL_RESYNC;
-              lastLazyPerkSync = _modDef2170();
+              lastLazyPerkSync = _modDef2174();
             }
             HTTP = HTTPUtils.HTTP;
             const request = { url: constants.BILLING_SUBSCRIPTIONS, oldFormErrors: true, rejectWithError: false, query: obj4 };
@@ -573,8 +573,11 @@ obj = function _fetchSubscriptions() {
   });
   return obj(...arguments);
 };
-obj = function _getPerksRelevance() {
+obj = function _fetchMostRecentSubscription() {
+  let constants2;
+  let isFetchingMostRecentSubscription;
   obj = _asyncToGenerator(async (arg0, value) => {
+    let obj4;
     if (c5 === 2) {
       c5 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
@@ -590,7 +593,6 @@ obj = function _getPerksRelevance() {
     } else {
       let c3;
       try {
-        let body;
         c5 = 2;
         if (0 === c4) {
           if (arg0 === 1) {
@@ -602,88 +604,66 @@ obj = function _getPerksRelevance() {
             return obj3;
           } else {
             let closure_1 = tmp;
-            body = undefined;
-            const obj8 = DispatcherDefault;
-            obj8.dispatch({ type: "BILLING_PERKS_RELEVANCE_FETCH_START" });
-            c3 = 1;
-            const HTTP = HTTPUtils.HTTP;
-            const obj5 = { url: constants.BILLING_PERKS_RELEVANCE, rejectWithError: true };
-            c4 = 2;
-            c5 = 1;
-            const obj6 = { value: HTTP.get(obj5), done: false };
-            return obj6;
+            value = undefined;
+            if (!isFetchingMostRecentSubscription.getIsFetchingMostRecentSubscription()) {
+              const obj6 = DispatcherDefault;
+              obj6.dispatch({ type: "BILLING_MOST_RECENT_SUBSCRIPTION_FETCH_START" });
+              c3 = 1;
+              const HTTP = HTTPUtils.HTTP;
+              const request = { url: constants.BILLING_SUBSCRIPTIONS, query: obj4, oldFormErrors: true, rejectWithError: true };
+              obj4 = { include_inactive: true, limit: 2, exclude_unpaid_statuses: true, subscription_type: constants2.PREMIUM };
+              c4 = 2;
+              c5 = 1;
+              const obj7 = { value: HTTP.get(request), done: false };
+              return obj7;
+            }
           }
-        } else {
-          if (1 === c4) {
-            c3 = 0;
-            const obj4 = closure_129_1(closure_129_2[8]);
-            obj4.dispatch({ type: "BILLING_PERKS_RELEVANCE_FETCH_FAIL" });
-          } else if (arg0 === 1) {
-            c5 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c3 = 0;
-            c5 = 3;
-            const obj7 = { value, done: true };
-            return obj7;
-          } else {
-            body = value;
-            const obj9 = { type: "BILLING_PERKS_RELEVANCE_FETCH_SUCCESS", res: body.body };
-            obj = closure_129_1(closure_129_2[8]);
-            obj.dispatch(obj9);
-            c3 = 0;
-          }
+        } else if (1 === c4) {
+          c3 = 0;
+          const obj5 = closure_129_1(closure_129_2[8]);
+          obj5.dispatch({ type: "BILLING_MOST_RECENT_SUBSCRIPTION_FETCH_FAIL" });
+        } else if (arg0 === 1) {
           c5 = 3;
-          return { value: "JSON", done: null };
+          throw value;
+        } else if (arg0 === 2) {
+          c3 = 0;
+          c5 = 3;
+          const obj8 = { value, done: true };
+          return obj8;
+        } else {
+          let first = null;
+          const dispatch2 = closure_129_1(closure_129_2[8]).dispatch;
+          const tmp42 = closure_129_1(closure_129_2[8]);
+          if (value.body.length > 0) {
+            first = value.body[0];
+          }
+          obj = { type: "BILLING_MOST_RECENT_SUBSCRIPTION_FETCH_SUCCESS", subscription: first };
+          dispatch2(obj);
+          let tmp15 = null;
+          const dispatch = closure_129_1(closure_129_2[8]).dispatch;
+          const tmp13 = closure_129_1(closure_129_2[8]);
+          if (value.body.length > 1) {
+            tmp15 = value.body[1];
+          }
+          const obj9 = { type: "BILLING_PREVIOUS_PREMIUM_SUBSCRIPTION_FETCH_SUCCESS", subscription: tmp15 };
+          dispatch(obj9);
+          c3 = 0;
+          c5 = 3;
+          const obj10 = { value, done: true };
+          return obj10;
         }
-      } catch (tmp16) {
-        let closure_2 = tmp16;
+        c5 = 3;
+        return { value: "JSON", done: null };
+      } catch (tmp32) {
+        let closure_2 = tmp32;
         if (0 === c3) {
           c5 = 3;
-          throw tmp16;
+          throw tmp32;
         } else {
           c4 = 1;
         }
       }
     }
-  });
-  return obj(...arguments);
-};
-obj = function _fetchMostRecentSubscription() {
-  let constants2;
-  obj = _asyncToGenerator(async () => {
-    let c3;
-    let c4;
-    let c5;
-    let closure_1;
-    let closure_2;
-    let obj4;
-    const obj9 = DispatcherDefault;
-    obj9.dispatch({ type: "BILLING_MOST_RECENT_SUBSCRIPTION_FETCH_START" });
-    const HTTP = HTTPUtils.HTTP;
-    const request = { url: constants.BILLING_SUBSCRIPTIONS, query: obj4, oldFormErrors: true, rejectWithError: true };
-    obj4 = { include_inactive: true, limit: 2, exclude_unpaid_statuses: true, subscription_type: constants2.PREMIUM };
-    await HTTP.get(request);
-    const obj5 = closure_129_1(closure_129_2[8]);
-    obj5.dispatch({ type: "BILLING_MOST_RECENT_SUBSCRIPTION_FETCH_FAIL" });
-    const value = await "JSON";
-    let first = null;
-    const dispatch2 = closure_129_1(closure_129_2[8]).dispatch;
-    const tmp35 = closure_129_1(closure_129_2[8]);
-    if (value.body.length > 0) {
-      first = value.body[0];
-    }
-    obj = { type: "BILLING_MOST_RECENT_SUBSCRIPTION_FETCH_SUCCESS", subscription: first };
-    dispatch2(obj);
-    let tmp15 = null;
-    const dispatch = closure_129_1(closure_129_2[8]).dispatch;
-    const tmp13 = closure_129_1(closure_129_2[8]);
-    if (value.body.length > 1) {
-      tmp15 = value.body[1];
-    }
-    const obj8 = { type: "BILLING_PREVIOUS_PREMIUM_SUBSCRIPTION_FETCH_SUCCESS", subscription: tmp15 };
-    dispatch(obj8);
-    return value;
   });
   return obj(...arguments);
 };
@@ -831,7 +811,7 @@ obj = function _createSubscription() {
                 throw billingError;
               } else if (closure_15.body.payment_id) {
                 c11 = 3;
-                const obj8 = { value: closure_134_32(closure_15.body, _var), done: true };
+                const obj8 = { value: closure_134_31(closure_15.body, _var), done: true };
                 return obj8;
               } else {
                 const obj11 = closure_134_0(closure_134_2[14]);
@@ -1036,7 +1016,7 @@ obj = function _payInvoiceManually() {
                 code = obj5.dispatch(obj8);
                 throw code;
               } else if (HTTP.body.payment_id) {
-                code = closure_138_32(HTTP.body, closure_2);
+                code = closure_138_31(HTTP.body, closure_2);
                 c15 = 3;
                 return { value: code, done: true };
               } else {
@@ -1345,7 +1325,7 @@ obj = function _updateSubscription() {
             if (id !== closure_138_0(closure_138_2[11]).ErrorCodes.CONFIRMATION_REQUIRED) {
               throw id;
             } else if (closure_11.body.payment_id) {
-              id = closure_138_32(closure_11.body, closure_1.paymentSource);
+              id = closure_138_31(closure_11.body, closure_1.paymentSource);
               c14 = 3;
               return { value: id, done: true };
             } else {
@@ -1940,13 +1920,13 @@ const UserLazyPerkSyncLevels = BillingConstants.UserLazyPerkSyncLevels;
 Constants = Constants_mod2;
 ({ ADYEN_PAYMENT_SOURCES: closure_15, CurrencyCodes: closure_16, PaymentStatusTypes: closure_17, PREPAID_PAYMENT_SOURCES: closure_18, SubscriptionTypes: closure_19 } = Constants);
 let result = size.fileFinishedImporting("modules/billing/actions/BillingActionCreators.tsx");
-for (const key10069 in BillingPaymentGatewayActionCreators) {
-  let tmp5 = key10069;
-  exports[key10069] = BillingPaymentGatewayActionCreators[key10069];
+for (const key10068 in BillingPaymentGatewayActionCreators) {
+  let tmp5 = key10068;
+  exports[key10068] = BillingPaymentGatewayActionCreators[key10068];
   continue;
 }
-for (const key10073 in BillingSharedActionCreators) {
-  exports[key10073] = BillingSharedActionCreators[key10073];
+for (const key10072 in BillingSharedActionCreators) {
+  exports[key10072] = BillingSharedActionCreators[key10072];
   continue;
 }
 
@@ -1967,9 +1947,6 @@ export function fetchWalletInformation() {
 }
 export { fetchPayment };
 export function fetchSubscriptions() {
-  return obj(...arguments);
-}
-export function getPerksRelevance() {
   return obj(...arguments);
 }
 export function fetchMostRecentSubscription() {
@@ -2052,7 +2029,7 @@ export function popupBridgeCallback(paymentSourceType) {
   ({ state, path, query, insecure } = paymentSourceType);
   obj = DispatcherDefault;
   obj.dispatch({ type: "BILLING_POPUP_BRIDGE_CALLBACK_START", paymentSourceType });
-  const HTTP = paymentSourceType(1286).HTTP;
+  const HTTP = paymentSourceType(1287).HTTP;
   const request = { url: closure_10.BILLING_POPUP_BRIDGE_CALLBACK(paymentSourceType), body: { state, path, query, insecure }, oldFormErrors: true, rejectWithError: false };
   const postResult = HTTP.post(request);
   return postResult.then((result) => {

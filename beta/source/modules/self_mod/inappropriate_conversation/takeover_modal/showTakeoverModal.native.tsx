@@ -1,17 +1,17 @@
-// Module ID: 19761
-// Function ID: 19762
+// Module ID: 20134
+// Function ID: 20135
 // Name: showTakeoverModal
-// Dependencies: [11887, 11580, 6188, 17431, 2121, 2]
+// Dependencies: [11624, 11631, 5755, 17789, 2124, 2]
 // Exports: showTakeoverModal
 
-// Module 19761 (showTakeoverModal)
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
-import SelfModInappropriateConversationExperiment from "SelfModInappropriateConversationExperiment" /* 11580 */;
-import Constants from "Constants" /* 11887 */;
+// Module 20134 (showTakeoverModal)
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
+import Constants from "Constants" /* 11624 */;
+import SelfModInappropriateConversationExperiment from "SelfModInappropriateConversationExperiment" /* 11631 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const asyncRequire = tmp(2121);
+const asyncRequire = tmp(2124);
 const TAKEOVER_MODAL_KEY = Constants.TAKEOVER_MODAL_KEY;
 const result = size.fileFinishedImporting("modules/self_mod/inappropriate_conversation/takeover_modal/showTakeoverModal.native.tsx");
 
@@ -26,6 +26,6 @@ export function showTakeoverModal(arg0) {
   if (obj.isEligibleForInappropriateConversationWarning({ location: "takeover-modal" })) {
     const obj3 = { warningId, warningType, senderId, channelId };
     const obj2 = ModalActionCreatorsDefault;
-    obj2.pushLazy(asyncRequire(17431, tmp2.paths), obj3, TAKEOVER_MODAL_KEY);
+    obj2.pushLazy(asyncRequire(17789, tmp2.paths), obj3, TAKEOVER_MODAL_KEY);
   }
 }

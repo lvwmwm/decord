@@ -1,13 +1,13 @@
-// Module ID: 11419
-// Function ID: 11420
+// Module ID: 10551
+// Function ID: 10552
 // Name: GameRelationshipActionCreators
-// Dependencies: [5, 1071, 5850, 6104, 1112, 1286, 5108, 2]
+// Dependencies: [5, 1071, 5861, 5615, 1113, 1287, 5193, 2]
 
-// Module 11419 (GameRelationshipActionCreators)
-import intl3 from "intl" /* 1112 */;
-import shared from "shared" /* 5108 */;
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5850 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 6104 */;
+// Module 10551 (GameRelationshipActionCreators)
+import intl3 from "intl" /* 1113 */;
+import shared from "shared" /* 5193 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5615 */;
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5861 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -23,8 +23,8 @@ function showRequestFailedAlert(arg0) {
   AlertActionCreatorsDefault;
   intl = intl3.intl;
   if (null == anyErrorMessage) {
-    const intl2 = tmp(1112).intl;
-    anyErrorMessage = intl2.string(tmp(1112).t.fEptJP);
+    const intl2 = tmp(1113).intl;
+    anyErrorMessage = intl2.string(tmp(1113).t.fEptJP);
   }
   show(obj);
 }
@@ -136,7 +136,7 @@ obj = {
     }
     ({ userId, applicationId } = arg0);
     const FRIEND = constants.FRIEND;
-    const HTTP = onSuccess(1286).HTTP;
+    const HTTP = onSuccess(1287).HTTP;
     const request = { url: closure_4.USER_GAME_RELATIONSHIP(userId, applicationId), body: { type: FRIEND }, oldFormErrors: true, rejectWithError: false };
     const putResult = HTTP.put(request);
     const nextPromise = putResult.then(() => {

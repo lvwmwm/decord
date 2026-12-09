@@ -1,18 +1,18 @@
-// Module ID: 11520
-// Function ID: 11521
+// Module ID: 10759
+// Function ID: 10760
 // Name: conjureMoveSettling
-// Dependencies: [32, 5, 109, 19, 7717, 510, 7725, 7718, 7720, 2]
+// Dependencies: [32, 5, 109, 19, 7749, 510, 7756, 7750, 7752, 2]
 // Exports: cancelConjureMoveSettling, getConjureMoveSettlingState, startConjureMoveSettling, useConjureMoveSettlingState, watchConjureMoveTurn
 
-// Module 11520 (conjureMoveSettling)
+// Module 10759 (conjureMoveSettling)
 import Storage8 from "Storage" /* 510 */;
-import conjureChatTurns from "conjureChatTurns" /* 7718 */;
-import conjureChatHistory from "conjureChatHistory" /* 7720 */;
+import conjureChatTurns from "conjureChatTurns" /* 7750 */;
+import conjureChatHistory from "conjureChatHistory" /* 7752 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
-import ConjureChatStore from "ConjureChatStore" /* 7717 */;
+import ConjureChatStore from "ConjureChatStore" /* 7749 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -284,8 +284,8 @@ function finish(arg0, finishing) {
     readAppThenSettle(arg0, finishing);
   }
 }
-function arm(getPicks, timers) {
-  let closure_0 = getPicks;
+function arm(arg0, timers) {
+  let closure_0 = arg0;
   let closure_1 = timers;
   timers = timers.timers;
   const item = timers.forEach(clearTimeout);
@@ -361,7 +361,7 @@ function turnId(role) {
         turn_id = null;
         if (id.startsWith(conjureChatHistory.TURN_ENTRY_PREFIX)) {
           const id1 = role.id;
-          turn_id = id1.slice(tmp3(7720).TURN_ENTRY_PREFIX.length);
+          turn_id = id1.slice(tmp3(7752).TURN_ENTRY_PREFIX.length);
         }
       }
       tmp = turn_id;
@@ -403,9 +403,9 @@ function checkTurn(id, replaced) {
                 } else {
                   id = tmp5.id;
                   turn_id = null;
-                  if (id.startsWith(tmp27(7720).TURN_ENTRY_PREFIX)) {
+                  if (id.startsWith(tmp27(7752).TURN_ENTRY_PREFIX)) {
                     let id1 = tmp5.id;
-                    turn_id = id1.slice(tmp27(7720).TURN_ENTRY_PREFIX.length);
+                    turn_id = id1.slice(tmp27(7752).TURN_ENTRY_PREFIX.length);
                   }
                 }
                 tmp7 = turn_id;

@@ -1,19 +1,19 @@
-// Module ID: 13983
-// Function ID: 13984
+// Module ID: 8547
+// Function ID: 8548
 // Name: ReferralProgramUtils
-// Dependencies: [1232, 9199, 4947, 1088, 1112, 5133, 4934, 11, 4935, 9428, 504, 2]
+// Dependencies: [1233, 6005, 5032, 1088, 1113, 5218, 5019, 11, 5020, 8548, 504, 2]
 // Exports: getReferralTrialOfferExpirationCopy, isReferralProgramBadgeAcknowledged, markReferralProgramBadgeAcknowledged, markReferralProgramEntrypointBadgeAcknowledged, markReferralProgramPopoverSeen, useIsReferralProgramBadgeShowable, useIsReferralProgramEntrypointBadgeAcknowledged, useIsReferralProgramPopoverShowable
 
-// Module 13983 (ReferralProgramUtils)
+// Module 8547 (ReferralProgramUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import intl4 from "intl" /* 1112 */;
-import dismissible_content from "dismissible_content" /* 4934 */;
-import DismissibleContentUtils from "DismissibleContentUtils" /* 4935 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4947 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5133 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
-import ReferralTrialStore from "ReferralTrialStore" /* 9199 */;
+import intl4 from "intl" /* 1113 */;
+import dismissible_content from "dismissible_content" /* 5019 */;
+import DismissibleContentUtils from "DismissibleContentUtils" /* 5020 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5218 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
+import ReferralTrialStore from "ReferralTrialStore" /* 6005 */;
 import size from "module_2" /* 2 */;
 
 const ContentDismissActionType = DismissibleContentConstants.ContentDismissActionType;
@@ -97,7 +97,7 @@ export function markReferralProgramPopoverSeen(promotionId) {
 }
 export function useIsReferralProgramPopoverShowable() {
   let stateFromStores1;
-  let obj = stateFromStores1(9428);
+  let obj = stateFromStores1(8548);
   let isEligibleSenderForReferralProgram = obj.useIsEligibleSenderForReferralProgram(false);
   const items = [ReferralTrialStore];
   const obj2 = stateFromStores1(504);

@@ -1,34 +1,34 @@
-// Module ID: 12205
-// Function ID: 12206
+// Module ID: 12100
+// Function ID: 12101
 // Name: sendGameOrganizationInvite
-// Dependencies: [5, 10556, 5834, 5108, 1112, 12206, 2]
+// Dependencies: [5, 10715, 5819, 5193, 1113, 12101, 2]
 // Exports: default
 
-// Module 12205 (sendGameOrganizationInvite)
-import intl4 from "intl" /* 1112 */;
-import shared from "shared" /* 5108 */;
-import Constants from "Constants" /* 5834 */;
-import InstantInviteSendStateStore from "InstantInviteSendStateStore" /* 10556 */;
-import GameOrganizationInviteSendActionCreatorsDefault from "GameOrganizationInviteSendActionCreators" /* 12206 */;
+// Module 12100 (sendGameOrganizationInvite)
+import intl4 from "intl" /* 1113 */;
+import shared from "shared" /* 5193 */;
+import Constants from "Constants" /* 5819 */;
+import InstantInviteSendStateStore from "InstantInviteSendStateStore" /* 10715 */;
+import GameOrganizationInviteSendActionCreatorsDefault from "GameOrganizationInviteSendActionCreators" /* 12101 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
-let AccessibilityAnnouncer, closure_5;
+let AccessibilityAnnouncer, closure_6;
 
 let obj = function _sendGameOrganizationInvite() {
-  obj = _asyncToGenerator(async (arg0, arg1, arg2, arg3) => {
+  obj = _asyncToGenerator(async (arg0, arg1, arg2, arg3, arg4) => {
     let closure_0 = arg0;
     let user = arg1;
     let closure_2 = arg2;
     let closure_3 = arg3;
-    let c7 = 0;
+    let closure_4 = arg4;
     let c8 = 0;
-    let c6 = 0;
-    return (async (arg0, value, arg2, arg3) => {
+    let c9 = 0;
+    let c7 = 0;
+    return (async (arg0, value, arg2, arg3, arg4) => {
       let obj3;
-      let obj5;
-      if (c8 === 2) {
-        c8 = 3;
+      if (c9 === 2) {
+        c9 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
       } else if (tmp3 === 3) {
         if (arg0 === 1) {
@@ -41,17 +41,16 @@ let obj = function _sendGameOrganizationInvite() {
       } else {
         try {
           let combined;
-          let closure_4;
-          c8 = 2;
-          if (0 === c7) {
+          c9 = 2;
+          if (0 === c8) {
             if (arg0 === 1) {
-              c8 = 3;
+              c9 = 3;
               throw value;
             } else if (arg0 === 2) {
-              c8 = 3;
+              c9 = 3;
               return { value, done: true };
             } else {
-              closure_5 = tmp;
+              closure_6 = tmp;
               user = closure_2;
               closure_2 = closure_3;
               setSendState(closure_0, closure_2.id, constants.SENDING);
@@ -59,72 +58,72 @@ let obj = function _sendGameOrganizationInvite() {
               const announce2 = AccessibilityAnnouncer3.announce;
               const intl3 = intl4.intl;
               announce2(intl3.string(intl4.t.kC3ZRG));
-              c6 = 1;
+              c7 = 1;
               const _HermesInternal = HermesInternal;
               combined = "" + closure_0 + ":" + closure_2.id;
               closure_4 = map.get(combined);
               AccessibilityAnnouncer = closure_4;
-              const tmp60 = closure_2;
+              const tmp62 = closure_2;
               if (null == closure_4) {
-                c7 = 2;
-                c8 = 1;
-                const obj6 = { value: obj5.createInvite(user.applicationId, user.gameOrganizationId, tmp60.id), done: false };
-                obj5 = GameOrganizationInviteSendActionCreatorsDefault;
+                c8 = 2;
+                c9 = 1;
+                const obj5 = GameOrganizationInviteSendActionCreatorsDefault;
+                const obj6 = { value: obj5.createInvite(user.applicationId, user.gameOrganizationId, tmp62.id, closure_4), done: false };
                 return obj6;
               }
             }
           } else {
-            if (1 === c7) {
-              c6 = 0;
-              closure_133_4(closure_0, user.id, closure_133_5.ERROR);
-              const AccessibilityAnnouncer2 = closure_133_0(closure_133_2[3]).AccessibilityAnnouncer;
+            if (1 === c8) {
+              c7 = 0;
+              closure_134_4(closure_0, user.id, closure_134_5.ERROR);
+              const AccessibilityAnnouncer2 = closure_134_0(closure_134_2[3]).AccessibilityAnnouncer;
               AccessibilityAnnouncer = AccessibilityAnnouncer2.announce;
-              const intl = closure_133_0(closure_133_2[4]).intl;
-              const result = AccessibilityAnnouncer(intl.string(closure_133_0(closure_133_2[4]).t.fEptJP));
+              const intl = closure_134_0(closure_134_2[4]).intl;
+              const result = AccessibilityAnnouncer(intl.string(closure_134_0(closure_134_2[4]).t.fEptJP));
               closure_2();
-            } else if (2 === c7) {
+            } else if (2 === c8) {
               if (arg0 === 1) {
-                c8 = 3;
+                c9 = 3;
                 throw value;
               } else if (arg0 === 2) {
-                c6 = 0;
-                c8 = 3;
+                c7 = 0;
+                c9 = 3;
                 return { value, done: true };
               } else {
                 closure_4 = value;
-                const result1 = closure_133_6.set(combined, closure_4);
+                const result1 = closure_134_6.set(combined, closure_4);
               }
             } else if (arg0 === 1) {
-              c8 = 3;
+              c9 = 3;
               throw value;
             } else if (arg0 === 2) {
-              c6 = 0;
-              c8 = 3;
+              c7 = 0;
+              c9 = 3;
               return { value, done: true };
             } else {
-              closure_133_6.delete(combined);
-              closure_133_4(closure_0, user.id, closure_133_5.SENT);
-              AccessibilityAnnouncer = closure_133_0(closure_133_2[3]).AccessibilityAnnouncer;
+              closure_134_6.delete(combined);
+              closure_134_4(closure_0, user.id, closure_134_5.SENT);
+              AccessibilityAnnouncer = closure_134_0(closure_134_2[3]).AccessibilityAnnouncer;
               const announce = AccessibilityAnnouncer.announce;
-              const intl2 = closure_133_0(closure_133_2[4]).intl;
-              announce(intl2.string(closure_133_0(closure_133_2[4]).t.PuLLzP));
-              c6 = 0;
+              const intl2 = closure_134_0(closure_134_2[4]).intl;
+              announce(intl2.string(closure_134_0(closure_134_2[4]).t.PuLLzP));
+              c7 = 0;
             }
-            c8 = 3;
+            c9 = 3;
             return { value: "JSON", done: null };
           }
           AccessibilityAnnouncer = closure_4;
-          c7 = 3;
-          c8 = 1;
+          c8 = 3;
+          c9 = 1;
           const obj8 = { value: obj3.sendInvite(user.id, closure_4), done: false };
-          obj3 = closure_133_1(closure_133_2[5]);
+          obj3 = closure_134_1(closure_134_2[5]);
           return obj8;
-        } catch (tmp34) {
-          if (0 === c6) {
-            c8 = 3;
-            throw tmp34;
+        } catch (tmp36) {
+          if (0 === c7) {
+            c9 = 3;
+            throw tmp36;
           } else {
-            c7 = 1;
+            c8 = 1;
           }
         }
       }

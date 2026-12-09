@@ -1,8 +1,8 @@
-// Module ID: 6632
-// Function ID: 6633
+// Module ID: 6296
+// Function ID: 6297
 // Dependencies: [2]
 
-// Module 6632
+// Module 6296
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/outfit/cowpoke_onyx.png.js");

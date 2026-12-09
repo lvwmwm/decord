@@ -1,22 +1,22 @@
-// Module ID: 19145
-// Function ID: 19146
+// Module ID: 19506
+// Function ID: 19507
 // Name: ChannelDetailsTopic
-// Dependencies: [32, 19, 17, 1388, 11469, 1071, 21, 5101, 1380, 19146, 1655, 5702, 7125, 10712, 6210, 5692, 1112, 5656, 504, 5157, 6859, 2]
+// Dependencies: [32, 19, 17, 1389, 10609, 1071, 21, 5186, 1381, 19507, 1658, 5719, 6667, 6796, 6809, 5708, 1113, 5735, 504, 5242, 5795, 2]
 
-// Module 19145 (ChannelDetailsTopic)
+// Module 19506 (ChannelDetailsTopic)
 import Constants from "Constants" /* 1071 */;
-import UserUtilsDefault from "UserUtils" /* 5157 */;
-import ChannelUtils from "ChannelUtils" /* 6859 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 7125 */;
-import MentionPillOffset from "MentionPillOffset" /* 10712 */;
+import UserUtilsDefault from "UserUtils" /* 5242 */;
+import ChannelUtils from "ChannelUtils" /* 5795 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6667 */;
+import MentionPillOffset from "MentionPillOffset" /* 6796 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserStore from "UserStore" /* 1388 */;
-import ChannelDetailsConstants from "ChannelDetailsConstants" /* 11469 */;
+import UserStore from "UserStore" /* 1389 */;
+import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10609 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
+import createStyles_mod from "createStyles" /* 5186 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
 let absoluteFill;
@@ -312,7 +312,7 @@ function PrivateChannelDetailsTopic(channel) {
   if (null != stateFromStores) {
     const obj2 = { variant: "heading-xs/medium", color: "interactive-text-default", style: obj3, children: stateFromStores };
     obj3 = { textAlign };
-    tmp4 = closure_11(tmp(5692).Text, obj2);
+    tmp4 = closure_11(tmp(5708).Text, obj2);
   }
   return tmp4;
 }
@@ -331,7 +331,7 @@ function GroupDMChannelDetailsTopic(channel) {
   if (null != stateFromStores) {
     const obj2 = { variant: "heading-xs/medium", color: "interactive-text-default", style: obj3, children: stateFromStores };
     obj3 = { textAlign };
-    tmp4 = closure_11(tmp(5692).Text, obj2);
+    tmp4 = closure_11(tmp(5708).Text, obj2);
   }
   return tmp4;
 }
@@ -345,7 +345,7 @@ let obj = { hidden: { flex: 1, flexGrow: 1, position: "absolute", opacity: 0 }, 
 createStyles = createStyles.createStyles;
 let obj2 = null;
 if (!PlatformUtils.isAndroid()) {
-  obj2 = { lineHeight: "isArray" };
+  obj2 = { lineHeight: "fill" };
 }
 obj3 = { paddingVertical: 5 };
 let merged = Object.assign(obj2);

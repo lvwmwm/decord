@@ -1,29 +1,29 @@
-// Module ID: 8433
-// Function ID: 8434
+// Module ID: 9626
+// Function ID: 9627
 // Name: QuestStore
-// Dependencies: [32, 8434, 8435, 6929, 12, 6937, 8430, 8438, 8439, 1243, 6932, 8440, 8423, 8422, 504, 572, 2]
+// Dependencies: [32, 9627, 9628, 6052, 12, 6060, 9631, 9632, 9633, 1244, 6055, 9634, 9635, 9643, 504, 572, 2]
 
-// Module 8433 (QuestStore)
+// Module 9626 (QuestStore)
 import _mod12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SentryUtilsDefault from "SentryUtils" /* 1243 */;
-import QuestConstants from "QuestConstants" /* 6929 */;
-import AdDecisionUtils from "AdDecisionUtils" /* 8422 */;
-import QuestServerUtils from "QuestServerUtils" /* 8423 */;
-import QuestRewardTypes from "QuestRewardTypes" /* 8430 */;
-import QuestUserStatusUtils from "QuestUserStatusUtils" /* 8438 */;
-import getQuestLogger from "getQuestLogger" /* 8440 */;
+import SentryUtilsDefault from "SentryUtils" /* 1244 */;
+import QuestConstants from "QuestConstants" /* 6052 */;
+import QuestRewardTypes from "QuestRewardTypes" /* 9631 */;
+import QuestUserStatusUtils from "QuestUserStatusUtils" /* 9632 */;
+import getQuestLogger from "getQuestLogger" /* 9634 */;
+import QuestServerUtils from "QuestServerUtils" /* 9635 */;
+import AdDecisionUtils from "AdDecisionUtils" /* 9643 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ConsoleQuestUIStore from "ConsoleQuestUIStore" /* 8434 */;
-import VideoQuestUIStore from "VideoQuestUIStore" /* 8435 */;
+import ConsoleQuestUIStore from "ConsoleQuestUIStore" /* 9627 */;
+import VideoQuestUIStore from "VideoQuestUIStore" /* 9628 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, c0, c10, c26, c3, c4, c5, closure_24, map2, set, set2;
+let _require, c0, c10, c11, c27, c3, c4, c5, closure_25, map2, set, set2;
 
 let tmp;
-const QuestExpirationUtils = tmp(8439);
+const QuestExpirationUtils = tmp(9633);
 function initializeState() {
   c3 = false;
   c4 = false;
@@ -33,6 +33,7 @@ function initializeState() {
   new Map();
   new Map();
   c10 = 0;
+  c11 = false;
   new Map();
   new Set();
   new Set();
@@ -58,18 +59,18 @@ function initializeState() {
   new Map();
   new Set();
   new Map();
-  closure_24 = new Map();
+  closure_25 = new Map();
   new Map();
-  if (null != c33) {
-    const _clearTimeout = clearTimeout;
-    clearTimeout(c33);
-    c33 = null;
-  }
-  c26 = null;
   if (null != c34) {
-    const _clearTimeout2 = clearTimeout;
+    const _clearTimeout = clearTimeout;
     clearTimeout(c34);
     c34 = null;
+  }
+  c27 = null;
+  if (null != c35) {
+    const _clearTimeout2 = clearTimeout;
+    clearTimeout(c35);
+    c35 = null;
   }
   map1 = new Map();
   new Map();
@@ -93,7 +94,7 @@ function syncQuestProgressingOnDesktop(questId, userStatus) {
       let tmp5 = require;
       let obj2 = _mod12;
       if (!obj2.isNil(item10011)) {
-        let DESKTOP = tmp5(6937).FirstPartyQuestTaskTypesSets.DESKTOP;
+        let DESKTOP = tmp5(6060).FirstPartyQuestTaskTypesSets.DESKTOP;
         if (DESKTOP.has(tmp4.eventName)) {
           let heartbeat = tmp4.heartbeat;
           let lastBeatAt;
@@ -149,7 +150,7 @@ function handleAdContentDismissEnd(adCreativeId) {
   set.delete(adCreativeId);
 }
 function _runExpirationCheck() {
-  let closure_33;
+  let closure_34;
   _require = false;
   map = new Map(map);
   const item = map.forEach((item, index) => {
@@ -173,7 +174,7 @@ function _runExpirationCheck() {
     const _Math = Math;
     const _Date = Date;
     const bound = Math.max(5000, result - Date.now() + 2000);
-    if (bound <= c36) {
+    if (bound <= c37) {
       const _setTimeout = setTimeout;
       const timeout = setTimeout(() => {
         _runExpirationCheck();
@@ -182,21 +183,21 @@ function _runExpirationCheck() {
   }
 }
 function _startExpirationChecker() {
-  if (null != c33) {
+  if (null != c34) {
     const _clearTimeout = clearTimeout;
-    clearTimeout(c33);
-    c33 = null;
+    clearTimeout(c34);
+    c34 = null;
   }
   _runExpirationCheck();
 }
 const QuestsExperimentLocations = QuestConstants.QuestsExperimentLocations;
 let map = new Map();
 let map4 = map;
-let c33 = null;
 let c34 = null;
+let c35 = null;
 let map1 = new Map();
 map = map1;
-let c36 = 864000000;
+let c37 = 864000000;
 initializeState();
 const Store = get_initializedDefault.Store;
 class QuestStore extends Store {
@@ -268,10 +269,10 @@ class QuestStore extends Store {
     return value2;
   }
   getExpiredQuestsMap() {
-    return closure_24;
+    return closure_25;
   }
   isQuestExpired(arg0) {
-    let flag = closure_24.get(arg0);
+    let flag = closure_25.get(arg0);
     if (flag == null) {
       flag = false;
     }
@@ -323,6 +324,12 @@ Object.defineProperty(prototype, "isFetchingClaimedQuests", {
   },
   set: undefined
 });
+Object.defineProperty(prototype, "hasSucceededFetchingCurrentQuests", {
+  get: function hasSucceededFetchingCurrentQuests() {
+    return c11;
+  },
+  set: undefined
+});
 Object.defineProperty(prototype, "lastFetchedCurrentQuests", {
   get: function lastFetchedCurrentQuests() {
     return c10;
@@ -337,13 +344,13 @@ Object.defineProperty(prototype, "questEnrollmentBlockedUntil", {
 });
 Object.defineProperty(prototype, "questAccessSuspendedUntil", {
   get: function questAccessSuspendedUntil() {
-    return c26;
+    return c27;
   },
   set: undefined
 });
 Object.defineProperty(prototype, "isQuestAccessSuspended", {
   get: function isQuestAccessSuspended() {
-    return null != c26;
+    return null != c27;
   },
   set: undefined
 });
@@ -362,15 +369,15 @@ Object.defineProperty(prototype, "earnedQuestForPlacement", {
 QuestStore.displayName = "QuestStore";
 let obj = {
   LOGOUT: function handleLogout() {
-    if (null != c33) {
-      const _clearTimeout = clearTimeout;
-      clearTimeout(c33);
-      c33 = null;
-    }
     if (null != c34) {
-      const _clearTimeout2 = clearTimeout;
+      const _clearTimeout = clearTimeout;
       clearTimeout(c34);
       c34 = null;
+    }
+    if (null != c35) {
+      const _clearTimeout2 = clearTimeout;
+      clearTimeout(c35);
+      c35 = null;
     }
     initializeState();
     const state = VideoQuestUIStore.getState();
@@ -411,13 +418,13 @@ let obj = {
       const self3 = this;
       const self4 = this;
       const id = tmp3.id;
-      set = new Map(closure_24).set;
-      const tmp22Result = tmp22(8439);
-      closure_24 = set(id, tmp22Result.isQuestExpired(tmp3));
-      if (null != c33) {
+      set = new Map(closure_25).set;
+      const tmp22Result = tmp22(9633);
+      closure_25 = set(id, tmp22Result.isQuestExpired(tmp3));
+      if (null != c34) {
         const _clearTimeout = clearTimeout;
-        clearTimeout(c33);
-        c33 = null;
+        clearTimeout(c34);
+        c34 = null;
       }
       _runExpirationCheck();
     }
@@ -426,7 +433,7 @@ let obj = {
     c3 = true;
   },
   QUESTS_FETCH_CURRENT_QUESTS_SUCCESS: function handleFetchCurrentQuestsSuccess(arg0) {
-    let closure_34;
+    let closure_35;
     let excludedQuests;
     let obj2;
     let questAccessSuspendedUntil;
@@ -443,13 +450,13 @@ let obj = {
         const _Date = Date;
         const time = date1.getTime();
         const diff = time - Date.now();
-        if (diff <= closure_1_36) {
+        if (diff <= closure_1_37) {
           const _setTimeout = setTimeout;
           const _Math = Math;
           timeout = setTimeout(() => {
-            c34 = null;
-            c26 = null;
-            closure_1_42.emitChange();
+            c35 = null;
+            c27 = null;
+            closure_1_43.emitChange();
           }, Math.max(diff, 0));
         }
       }
@@ -467,6 +474,7 @@ let obj = {
       addBreadcrumb(obj);
     }
     let closure_10 = Date.now();
+    c11 = true;
     c3 = false;
     map = new Map();
     map1 = new Map();
@@ -478,11 +486,11 @@ let obj = {
       set = map1.set;
       let id = nextResult.id;
       let tmp15 = mapped;
-      let obj3 = mapped(8439);
+      let obj3 = mapped(9633);
       let result1 = set(id, obj3.isQuestExpired(nextResult));
       let targetedContent = nextResult.targetedContent;
-      if (targetedContent.includes(mapped(6932).QuestContent.QUEST_BAR)) {
-        let tmp15Result = tmp15(8440);
+      if (targetedContent.includes(mapped(6055).QuestContent.QUEST_BAR)) {
+        let tmp15Result = tmp15(9634);
         let obj4 = { location: QuestsExperimentLocations.QUESTS_STORE };
         let questLogger = tmp15Result.getQuestLogger(obj4);
         let _HermesInternal2 = HermesInternal;
@@ -494,21 +502,21 @@ let obj = {
       continue;
     }
     map2 = new Map();
-    for (const item10116 of excludedQuests) {
-      let result2 = map2.set(item10116.id, item10116);
+    for (const item10117 of excludedQuests) {
+      let result2 = map2.set(item10117.id, item10117);
       continue;
     }
     const obj7 = map1;
     if (map1 != null) {
       const values = obj7.values();
     }
-    for (const item10131 of values) {
-      let tmp28 = item10131;
-      if (!map.has(item10131.id)) {
+    for (const item10132 of values) {
+      let tmp28 = item10132;
+      if (!map.has(item10132.id)) {
         let result3 = map.set(tmp28.id, tmp28);
         set2 = map1.set;
         let id2 = tmp28.id;
-        let obj8 = mapped(8439);
+        let obj8 = mapped(9633);
         let set2Result = set2(id2, obj8.isQuestExpired(tmp28));
       }
       continue;
@@ -599,10 +607,10 @@ let obj = {
           let _Map3 = Map;
           let self3 = this;
           let self4 = this;
-          map2 = new Map(closure_24);
-          closure_24 = map2;
+          map2 = new Map(closure_25);
+          closure_25 = map2;
           set = map2.set;
-          let tmp34Result = tmp34(8439);
+          let tmp34Result = tmp34(9633);
           let result4 = set(tmp10, tmp34Result.isQuestExpired(result2));
         }
       }
@@ -897,6 +905,36 @@ let obj = {
     set = new Set(set);
     set.delete(questId);
   },
+  QUEST_SERIES_CLAIM_REWARD_SUCCESS: function handleQuestSeriesClaimRewardSuccess(entitlements) {
+    entitlements = entitlements.entitlements;
+    let tmp = null;
+    if (entitlements.items.length > 0) {
+      const tenantMetadata = entitlements.items[0].tenantMetadata;
+      let reward;
+      if (tenantMetadata != null) {
+        reward = tenantMetadata.questRewards.reward;
+      }
+      let tag;
+      if (reward != null) {
+        tag = reward.tag;
+      }
+      let rewardCode = null;
+      if (tag === QuestRewardTypes.QuestRewardTypes.REWARD_CODE) {
+        rewardCode = reward.rewardCode;
+      }
+      tmp = rewardCode;
+    }
+    if (null == tmp) {
+      return false;
+    } else {
+      const _Map = Map;
+      const self = this;
+      const self2 = this;
+      const questId = tmp.questId;
+      map = new Map(map2);
+      const result = map.set(questId, tmp);
+    }
+  },
   QUESTS_DISMISS_CONTENT_BEGIN: function handleDismissContentBegin(questId) {
     questId = questId.questId;
     set = new Set(set);
@@ -1019,12 +1057,12 @@ let obj = {
     if (null != value4) {
       const tmpResult = QuestExpirationUtils;
       const isQuestExpiredResult = tmpResult.isQuestExpired(value4);
-      if (closure_24.get(user_status.quest_id) !== isQuestExpiredResult) {
+      if (closure_25.get(user_status.quest_id) !== isQuestExpiredResult) {
         const _Map2 = Map;
         const self3 = this;
         const self4 = this;
-        map2 = new Map(closure_24);
-        closure_24 = map2.set(user_status.quest_id, isQuestExpiredResult);
+        map2 = new Map(closure_25);
+        closure_25 = map2.set(user_status.quest_id, isQuestExpiredResult);
       }
     }
     const hasItem = 0 === Object.keys(result.progress).length && map4.has(result.questId);
@@ -1102,12 +1140,12 @@ let obj = {
     if (null != value4) {
       const obj7 = QuestExpirationUtils;
       const isQuestExpiredResult = obj7.isQuestExpired(value4);
-      if (closure_24.get(previewQuestUserStatus.questId) !== isQuestExpiredResult) {
+      if (closure_25.get(previewQuestUserStatus.questId) !== isQuestExpiredResult) {
         const _Map4 = Map;
         const self7 = this;
         const self8 = this;
-        map4 = new Map(closure_24);
-        closure_24 = map4.set(previewQuestUserStatus.questId, isQuestExpiredResult);
+        map4 = new Map(closure_25);
+        closure_25 = map4.set(previewQuestUserStatus.questId, isQuestExpiredResult);
       }
     }
   },

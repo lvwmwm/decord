@@ -1,16 +1,16 @@
-// Module ID: 19731
-// Function ID: 19732
+// Module ID: 20104
+// Function ID: 20105
 // Name: ageGateNavigationCallbacks
-// Dependencies: [5134, 1096, 1071, 6896, 7049, 6188, 1257, 2]
+// Dependencies: [5219, 1096, 1071, 5855, 6580, 5755, 1258, 2]
 // Exports: generateOnBack, onGateClose, renderHeaderTitle
 
-// Module 19731 (ageGateNavigationCallbacks)
+// Module 20104 (ageGateNavigationCallbacks)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
-import AgeGateModalActionCreators from "AgeGateModalActionCreators" /* 6896 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 7049 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5134 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
+import AgeGateModalActionCreators from "AgeGateModalActionCreators" /* 5855 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6580 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
 import AgeGateConstants from "AgeGateConstants" /* 1096 */;
 import size from "module_2" /* 2 */;
 

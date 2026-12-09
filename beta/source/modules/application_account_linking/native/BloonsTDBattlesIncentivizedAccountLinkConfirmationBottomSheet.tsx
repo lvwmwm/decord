@@ -1,18 +1,18 @@
-// Module ID: 19400
-// Function ID: 19401
+// Module ID: 19770
+// Function ID: 19771
 // Name: BloonsTDBattlesIncentivizedAccountLinkConfirmationBottomSheet
-// Dependencies: [19, 1073, 21, 19398, 6437, 6438, 19393, 1112, 3777, 5699, 5315, 6368, 2]
+// Dependencies: [19, 1073, 21, 19768, 7610, 7637, 19763, 1113, 3820, 5722, 5617, 8281, 2]
 // Exports: default
 
-// Module 19400 (BloonsTDBattlesIncentivizedAccountLinkConfirmationBottomSheet)
+// Module 19770 (BloonsTDBattlesIncentivizedAccountLinkConfirmationBottomSheet)
 import Fragment from "Fragment" /* 21 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
-import _modDef3777 from "module_3777" /* 3777 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6368 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6437 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
-import IncentivizedAccountLinkConfirmationPromoSheetDefault from "IncentivizedAccountLinkConfirmationPromoSheet" /* 19393 */;
+import _modDef3820 from "module_3820" /* 3820 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7610 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8281 */;
+import IncentivizedAccountLinkConfirmationPromoSheetDefault from "IncentivizedAccountLinkConfirmationPromoSheet" /* 19763 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -23,15 +23,15 @@ let result = size.fileFinishedImporting("modules/application_account_linking/nat
 export default function BloonsTDBattlesIncentivizedAccountLinkConfirmationBottomSheet() {
   let analyticsLocations;
   let intl3;
-  const bloonsTDBattlesUpsellExperiment = analyticsLocations(19398).bloonsTDBattlesUpsellExperiment;
+  const bloonsTDBattlesUpsellExperiment = analyticsLocations(19768).bloonsTDBattlesUpsellExperiment;
   const orbQuantity = bloonsTDBattlesUpsellExperiment.useConfig({ location: "BloonsTDBattlesIncentivizedAccountLinkConfirmationBottomSheet" }).orbQuantity;
   const tmp = useAnalyticsLocationsDefault;
   analyticsLocations = tmp(AnalyticsLocationDefault.ACTION_SHEET).analyticsLocations;
   IncentivizedAccountLinkConfirmationPromoSheetDefault;
-  const intl = analyticsLocations(1112).intl;
-  const intl2 = analyticsLocations(1112).intl;
+  const intl = analyticsLocations(1113).intl;
+  const intl2 = analyticsLocations(1113).intl;
   let obj2 = {
-    text: intl3.string(_modDef3777.Iw0mSJ),
+    text: intl3.string(_modDef3820.Iw0mSJ),
     variant: "primary",
     size: "lg",
     onPress: function handleStoreRedirect() {
@@ -42,7 +42,7 @@ export default function BloonsTDBattlesIncentivizedAccountLinkConfirmationBottom
       const result = obj2.openCollectiblesShopMobile(obj3);
     }
   };
-  const Button = analyticsLocations(5699).Button;
-  intl3 = analyticsLocations(1112).intl;
-  return <tmp2 title={intl.formatToPlainString(_modDef3777["WdW7U/"], { orbCount: orbQuantity })} description={intl2.string(_modDef3777.DTk977)} actions={null} />;
+  const Button = analyticsLocations(5722).Button;
+  intl3 = analyticsLocations(1113).intl;
+  return <tmp2 title={intl.formatToPlainString(_modDef3820["WdW7U/"], { orbCount: orbQuantity })} description={intl2.string(_modDef3820.DTk977)} actions={null} />;
 };

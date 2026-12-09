@@ -1,15 +1,15 @@
-// Module ID: 10055
-// Function ID: 10056
+// Module ID: 9837
+// Function ID: 9838
 // Name: useRefocusOrLaunchActivity
-// Dependencies: [5, 19, 6994, 4949, 6995, 7029, 504, 10056, 10067, 12358, 2]
+// Dependencies: [5, 19, 5381, 5034, 5382, 7611, 504, 9838, 9849, 12157, 2]
 // Exports: default
 
-// Module 10055 (useRefocusOrLaunchActivity)
-import FramesConstants from "FramesConstants" /* 6995 */;
+// Module 9837 (useRefocusOrLaunchActivity)
+import FramesConstants from "FramesConstants" /* 5382 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import FramesStore from "FramesStore" /* 6994 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
+import FramesStore from "FramesStore" /* 5381 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
 import size from "module_2" /* 2 */;
 
 let c4;

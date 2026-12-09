@@ -1,14 +1,14 @@
-// Module ID: 15954
-// Function ID: 15955
+// Module ID: 16294
+// Function ID: 16295
 // Name: commands/confirmModal
-// Dependencies: [5855, 1071, 15955, 15939, 15932, 15956, 2]
+// Dependencies: [5866, 1071, 16295, 16278, 16271, 16296, 16297, 2]
 
-// Module 15954 (commands/confirmModal)
+// Module 16294 (commands/confirmModal)
 import Constants from "Constants" /* 1071 */;
-import Constants2 from "Constants" /* 5855 */;
-import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 15932 */;
-import _asyncToGeneratorDefault from "_asyncToGenerator" /* 15955 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 15939 */;
+import Constants2 from "Constants" /* 5866 */;
+import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16271 */;
+import _asyncToGeneratorDefault from "_asyncToGenerator" /* 16295 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16278 */;
 import size from "module_2" /* 2 */;
 
 let c1, title;
@@ -26,61 +26,70 @@ let obj2 = {
     let body;
     let cancelText;
     let closure_4;
-    let promise;
     let socket;
     ({ socket, args } = arg0);
     let type = args.type;
     ({ title: importDefault, body: dependencyMap, confirm_text: closure_3, cancel_text: closure_4 } = args);
-    const iframeId = validateEmbeddedAppFrameDefault(socket).iframeId;
-    const tryAcquireResult = confirmText.tryAcquire(socket);
-    let c6 = tryAcquireResult;
-    if (null == tryAcquireResult) {
-      const str = "confirm";
-      promise = "confirm" === type ? { confirmed: false } : { acknowledged: false };
-    } else {
-      let tmp2 = globalThis;
-      const self = this;
-      const self2 = this;
-      promise = new Promise((fn) => {
-        type = fn;
-        title = false;
-        let obj = type(dependencyMap[5]);
-        let obj2 = {
-          iframeId,
-          type,
-          title,
-          body: dependencyMap,
-          confirmText,
-          cancelText,
-          onSettle: function settle(confirmed) {
-            const tmp = c1;
-            if (!tmp) {
-              let obj;
-              c1 = true;
-              c6();
-              const tmp5 = fn;
-              if ("confirm" === type) {
-                obj = { confirmed };
-                const obj2 = { confirmed };
-              } else {
-                obj = { acknowledged: confirmed };
+    let c6;
+    let tmp = validateEmbeddedAppFrameDefault(socket);
+    const iframeId = tmp.iframeId;
+    const frame = tmp.frame;
+    let obj = type(16296);
+    if (obj.isEmbeddedAppFrameVisible(frame)) {
+      let promise;
+      let tmp2 = confirmText;
+      const tryAcquireResult = confirmText.tryAcquire(socket);
+      c6 = tryAcquireResult;
+      if (null == tryAcquireResult) {
+        promise = "confirm" === type ? { confirmed: false } : { acknowledged: false };
+      } else {
+        let tmp5 = globalThis;
+        const self = this;
+        const self2 = this;
+        promise = new Promise((fn) => {
+          type = fn;
+          title = false;
+          let obj = type(dependencyMap[6]);
+          let obj2 = {
+            iframeId,
+            type,
+            title,
+            body: dependencyMap,
+            confirmText,
+            cancelText,
+            onSettle: function settle(confirmed) {
+              const tmp = c1;
+              if (!tmp) {
+                let obj;
+                c1 = true;
+                c6();
+                const tmp5 = fn;
+                if ("confirm" === type) {
+                  obj = { confirmed };
+                  const obj2 = { confirmed };
+                } else {
+                  obj = { acknowledged: confirmed };
+                }
+                tmp5(obj);
               }
-              tmp5(obj);
+            }
+          };
+          let tmp = type;
+          if (!obj.openFrameConfirmModal(obj2)) {
+            const tmp2 = title;
+            if (!tmp2) {
+              title = true;
+              _undefined();
+              let tmp5 = fn("confirm" === tmp ? { confirmed: false } : { acknowledged: false });
             }
           }
-        };
-        let tmp = type;
-        if (!obj.openFrameConfirmModal(obj2)) {
-          const tmp2 = title;
-          if (!tmp2) {
-            title = true;
-            _undefined();
-            let tmp5 = fn("confirm" === tmp ? { confirmed: false } : { acknowledged: false });
-          }
-        }
-      });
+        });
+      }
+      return promise;
+    } else {
+      const str = "confirm";
+      return "confirm" === type ? { confirmed: false } : { acknowledged: false };
     }
-    return promise;
   }
 };
 obj[SHOW_CONFIRM_MODAL] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.SHOW_CONFIRM_MODAL, obj2);

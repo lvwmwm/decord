@@ -1,21 +1,21 @@
-// Module ID: 10876
-// Function ID: 10877
+// Module ID: 11114
+// Function ID: 11115
 // Name: GIFPickerHeader
-// Dependencies: [32, 19, 17, 1071, 21, 5101, 575, 10871, 7353, 1655, 5311, 5314, 8002, 7466, 1112, 7464, 10869, 6210, 10877, 5692, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5186, 575, 11109, 6934, 1658, 5734, 6639, 8039, 7366, 1113, 7364, 11105, 6809, 11115, 5708, 2]
 
-// Module 10876 (GIFPickerHeader)
+// Module 11114 (GIFPickerHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl6 from "intl" /* 1112 */;
-import timing_timing from "timing/timing" /* 5311 */;
-import InputTypes from "InputTypes" /* 7353 */;
-import GifProvider from "GifProvider" /* 10869 */;
-import gif_picker_GIFPickerUtils from "gif_picker/GIFPickerUtils" /* 10871 */;
+import intl6 from "intl" /* 1113 */;
+import timing_timing from "timing/timing" /* 5734 */;
+import InputTypes from "InputTypes" /* 6934 */;
+import GifProvider from "GifProvider" /* 11105 */;
+import gif_picker_GIFPickerUtils from "gif_picker/GIFPickerUtils" /* 11109 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -27,7 +27,7 @@ let obj2;
 let obj3;
 let obj4;
 let tmp2;
-const timingPresets = tmp2(5314);
+const timingPresets = tmp2(6639);
 function FavoritesSearch(onQueryChange) {
   let IconButton;
   let accessibilityElementsHidden;
@@ -193,30 +193,30 @@ const memoResult = react.memo(function GIFPickerHeader(arg0) {
   const obj = { style: tmp.container, children: tmp13Result };
   if (categoryType === GIFPickerResultTypes.SEARCH) {
     const obj2 = { size: "md", onChange: onQueryChange, placeholder: tmp5, onClear: onQueryClear, ref: searchInputRef, round: true };
-    tmp13Result = tmp6(tmp2(7464).SearchBar, obj2);
+    tmp13Result = tmp6(tmp2(7364).SearchBar, obj2);
   } else {
     let stringResult;
     const obj3 = { style: tmp.headerContainer, children: items1 };
     const obj4 = { style: tmp.header, accessibilityRole: "button", onPress: onQueryClear, accessibilityLabel: formatToPlainString(UTypEu, obj5), children: items };
-    const PressableOpacity = tmp2(6210).PressableOpacity;
-    const intl4 = tmp2(1112).intl;
+    const PressableOpacity = tmp2(6809).PressableOpacity;
+    const intl4 = tmp2(1113).intl;
     formatToPlainString = intl4.formatToPlainString;
     obj5 = { destination: intl5.string(intl6.t.ffgJrs) };
-    UTypEu = tmp2(1112).t.UTypEu;
-    intl5 = tmp2(1112).intl;
+    UTypEu = tmp2(1113).t.UTypEu;
+    intl5 = tmp2(1113).intl;
     const obj6 = { color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, size: "sm" };
-    const ChevronLargeLeftIcon = tmp2(10877).ChevronLargeLeftIcon;
+    const ChevronLargeLeftIcon = tmp2(11115).ChevronLargeLeftIcon;
     items = [metroImportDefault(ChevronLargeLeftIcon, obj6), ];
-    const Text = tmp2(5692).Text;
+    const Text = tmp2(5708).Text;
     if (categoryType === GIFPickerResultTypes.TRENDING_GIFS) {
-      const intl3 = tmp2(1112).intl;
-      stringResult = intl3.string(tmp2(1112).t.TsWCdW);
+      const intl3 = tmp2(1113).intl;
+      stringResult = intl3.string(tmp2(1113).t.TsWCdW);
     } else if (categoryType === GIFPickerResultTypes.FAVORITES) {
-      const intl2 = tmp2(1112).intl;
-      stringResult = intl2.string(tmp2(1112).t.k8fFjp);
+      const intl2 = tmp2(1113).intl;
+      stringResult = intl2.string(tmp2(1113).t.k8fFjp);
     } else {
-      const intl = tmp2(1112).intl;
-      stringResult = intl.string(tmp2(1112).t["5h0QOP"]);
+      const intl = tmp2(1113).intl;
+      stringResult = intl.string(tmp2(1113).t["5h0QOP"]);
     }
     const obj7 = { variant: "body-sm/semibold", color: "text-default", maxFontSizeMultiplier: 2, children: stringResult };
     items[1] = metroImportDefault(Text, obj7);

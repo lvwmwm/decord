@@ -1,20 +1,20 @@
-// Module ID: 20121
-// Function ID: 20122
+// Module ID: 20495
+// Function ID: 20496
 // Name: GuildSettingsServerTagBadgeGrid
-// Dependencies: [19, 17, 8638, 21, 575, 5101, 20122, 13534, 6173, 5692, 1112, 20123, 20124, 15390, 7616, 2]
+// Dependencies: [19, 17, 8375, 21, 575, 5186, 20496, 13395, 5707, 5708, 1113, 20497, 20498, 15276, 7662, 2]
 // Exports: default
 
-// Module 20121 (GuildSettingsServerTagBadgeGrid)
+// Module 20495 (GuildSettingsServerTagBadgeGrid)
 import nativeDefault from "native" /* 575 */;
-import GuildTagConstants from "GuildTagConstants" /* 8638 */;
-import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13534 */;
-import useGuildTagBadgeCollectionDefault from "useGuildTagBadgeCollection" /* 20122 */;
-import GuildSettingsServerTagPickerCellDefault from "GuildSettingsServerTagPickerCell" /* 20123 */;
-import getGuildTagBadgeLabelDefault from "getGuildTagBadgeLabel" /* 20124 */;
+import GuildTagConstants from "GuildTagConstants" /* 8375 */;
+import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13395 */;
+import useGuildTagBadgeCollectionDefault from "useGuildTagBadgeCollection" /* 20496 */;
+import GuildSettingsServerTagPickerCellDefault from "GuildSettingsServerTagPickerCell" /* 20497 */;
+import getGuildTagBadgeLabelDefault from "getGuildTagBadgeLabel" /* 20498 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -56,10 +56,10 @@ export default function GuildSettingsServerTagBadgeGrid(guildId) {
     openGuildPowerupsModalDefault(obj);
   }, items);
   let obj = { spacing: nativeDefault.space.PX_8, children: items1 };
-  const Stack = guildId(6173).Stack;
-  const obj2 = { variant: "body-md/medium", color: "text-subtle", accessibilityRole: "header", children: intl.string(guildId(1112).t.wRnfnY) };
-  const Text = guildId(5692).Text;
-  intl = guildId(1112).intl;
+  const Stack = guildId(5707).Stack;
+  const obj2 = { variant: "body-md/medium", color: "text-subtle", accessibilityRole: "header", children: intl.string(guildId(1113).t.wRnfnY) };
+  const Text = guildId(5708).Text;
+  intl = guildId(1113).intl;
   items1 = [closure_7(Text, obj2), , ];
   const obj3 = {
     accessibilityRole: "radiogroup",
@@ -83,8 +83,8 @@ export default function GuildSettingsServerTagBadgeGrid(guildId) {
   let tmp6Result = lockedBadges.length > 0;
   const tmp9 = closure_5;
   if (tmp6Result) {
-    const obj4 = { accessibilityRole: "button", accessibilityLabel: intl2.string(guildId(1112).t.U5p3GZ), onPress: callback, style: tmp.upsellCard, children: items2 };
-    intl2 = tmp7(1112).intl;
+    const obj4 = { accessibilityRole: "button", accessibilityLabel: intl2.string(guildId(1113).t.U5p3GZ), onPress: callback, style: tmp.upsellCard, children: items2 };
+    intl2 = tmp7(1113).intl;
     const obj5 = {
       style: tmp.upsellPreview,
       children: substr.map((badge) => {
@@ -94,12 +94,12 @@ export default function GuildSettingsServerTagBadgeGrid(guildId) {
     };
     substr = lockedBadges.slice(0, 10);
     items2 = [closure_7(tmp9, obj5), , ];
-    const obj6 = { variant: "body-md/medium", color: "text-subtle", style: tmp.upsellText, children: intl3.string(guildId(1112).t.U5p3GZ) };
-    const Text2 = tmp7(5692).Text;
-    intl3 = tmp7(1112).intl;
+    const obj6 = { variant: "body-md/medium", color: "text-subtle", style: tmp.upsellText, children: intl3.string(guildId(1113).t.U5p3GZ) };
+    const Text2 = tmp7(5708).Text;
+    intl3 = tmp7(1113).intl;
     items2[1] = closure_7(Text2, obj6);
     const obj7 = { size: "md", color: nativeDefault.colors.ICON_SUBTLE };
-    const ChevronSmallRightIcon = tmp7(7616).ChevronSmallRightIcon;
+    const ChevronSmallRightIcon = tmp7(7662).ChevronSmallRightIcon;
     items2[2] = closure_7(ChevronSmallRightIcon, obj7);
     tmp6Result = tmp6(closure_4, obj4);
   }

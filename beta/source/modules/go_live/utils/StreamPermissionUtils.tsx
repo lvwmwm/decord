@@ -1,20 +1,20 @@
-// Module ID: 6881
-// Function ID: 6882
+// Module ID: 5793
+// Function ID: 5794
 // Name: StreamPermissionUtils
-// Dependencies: [5910, 4954, 5031, 4972, 5033, 5749, 1071, 6868, 6859, 6882, 6891, 504, 2]
+// Dependencies: [5390, 5039, 5116, 5057, 5118, 5392, 1071, 5794, 5795, 5833, 5850, 504, 2]
 // Exports: getStreamEligibleChannels, useCanWatchStream
 
-// Module 6881 (StreamPermissionUtils)
+// Module 5793 (StreamPermissionUtils)
 import Constants from "Constants" /* 1071 */;
-import ChannelRecord from "ChannelRecord" /* 4954 */;
-import GuildChannelStore from "GuildChannelStore" /* 5031 */;
-import ChannelUtils from "ChannelUtils" /* 6859 */;
-import canJoinVoiceChannelDefault from "canJoinVoiceChannel" /* 6868 */;
-import shouldAgeVerifyForAgeGate from "shouldAgeVerifyForAgeGate" /* 6882 */;
-import GameConsoleStore from "GameConsoleStore" /* 5910 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import PermissionStore from "PermissionStore" /* 5033 */;
-import VoiceStateStore from "VoiceStateStore" /* 5749 */;
+import ChannelRecord from "ChannelRecord" /* 5039 */;
+import GuildChannelStore from "GuildChannelStore" /* 5116 */;
+import canJoinVoiceChannelDefault from "canJoinVoiceChannel" /* 5794 */;
+import ChannelUtils from "ChannelUtils" /* 5795 */;
+import shouldAgeVerifyForAgeGate from "shouldAgeVerifyForAgeGate" /* 5833 */;
+import GameConsoleStore from "GameConsoleStore" /* 5390 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
+import VoiceStateStore from "VoiceStateStore" /* 5392 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -74,7 +74,7 @@ function canWatchStream(basicChannel1, VoiceStateStore, GuildStore, PermissionSt
     let result = obj2.shouldAgeVerifyForAgeGate();
     const tmp11 = require;
     if (result) {
-      const tmp11Result = tmp11(6891);
+      const tmp11Result = tmp11(5850);
       result = tmp11Result.shouldShowAgeGateForChannelId(basicChannel1.id);
     }
     if (tmp10) {

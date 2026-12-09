@@ -1,11 +1,11 @@
-// Module ID: 5780
-// Function ID: 5781
+// Module ID: 5896
+// Function ID: 5897
 // Name: Linking
-// Dependencies: [17, 5777, 2]
+// Dependencies: [17, 5893, 2]
 
-// Module 5780 (Linking)
+// Module 5896 (Linking)
 import react_native from "react-native" /* 17 */;
-import handleURL from "handleURL" /* 5777 */;
+import handleURL from "handleURL" /* 5893 */;
 import size from "module_2" /* 2 */;
 
 const Linking = react_native.Linking;
@@ -20,8 +20,8 @@ let obj = {
     const merged = Object.assign(arg3);
     _default(arg0, arg1, obj);
   },
-  openURLExternally(href, SAFARI) {
-    handleURL.default(href, SAFARI, { forceExternalBrowser: true });
+  openURLExternally(href, EXTERNAL) {
+    handleURL.default(href, EXTERNAL, { forceExternalBrowser: true });
   },
   performURLNavigation(href) {
     const openURLResult = Linking.openURL(href);

@@ -1,15 +1,15 @@
-// Module ID: 14400
-// Function ID: 14401
+// Module ID: 14577
+// Function ID: 14578
 // Name: DeleteEventAlert
-// Dependencies: [5, 19, 5833, 21, 5101, 504, 8537, 5315, 6110, 1112, 5692, 2]
+// Dependencies: [5, 19, 5818, 21, 5186, 504, 9082, 5617, 5634, 1113, 5708, 2]
 // Exports: default
 
-// Module 14400 (DeleteEventAlert)
+// Module 14577 (DeleteEventAlert)
 import Fragment from "Fragment" /* 21 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5833 */;
-import createStyles from "createStyles" /* 5101 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5818 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

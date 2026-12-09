@@ -1,25 +1,25 @@
-// Module ID: 14624
-// Function ID: 14625
+// Module ID: 14868
+// Function ID: 14869
 // Name: UserProfileWidgetsBoard
-// Dependencies: [19, 17, 6195, 6230, 21, 5101, 575, 14625, 6439, 8002, 11328, 1112, 14630, 14642, 14637, 14643, 6167, 14645, 14666, 14667, 6228, 14668, 14650, 14670, 14652, 14671, 14674, 6232, 14675, 14743, 2]
+// Dependencies: [19, 17, 8714, 7790, 21, 5186, 575, 14869, 8828, 8039, 9496, 1113, 14874, 14887, 14881, 14888, 5701, 14890, 14921, 14922, 7788, 14923, 14894, 14925, 14896, 14926, 14929, 7791, 14930, 14998, 2]
 // Exports: default
 
-// Module 14624 (UserProfileWidgetsBoard)
+// Module 14868 (UserProfileWidgetsBoard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import react_native2 from "react-native" /* 6167 */;
-import Constants from "Constants" /* 6195 */;
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 6232 */;
-import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 14625 */;
-import openUserProfileAddGameActionSheetDefault from "openUserProfileAddGameActionSheet" /* 14630 */;
-import WidgetUtils from "WidgetUtils" /* 14637 */;
-import UserProfileGameDetailsRowDefault from "UserProfileGameDetailsRow" /* 14650 */;
-import UserProfileWidgetGameCoverDefault from "UserProfileWidgetGameCover" /* 14652 */;
-import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 14675 */;
+import react_native2 from "react-native" /* 5701 */;
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7791 */;
+import Constants from "Constants" /* 8714 */;
+import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 14869 */;
+import openUserProfileAddGameActionSheetDefault from "openUserProfileAddGameActionSheet" /* 14874 */;
+import WidgetUtils from "WidgetUtils" /* 14881 */;
+import UserProfileGameDetailsRowDefault from "UserProfileGameDetailsRow" /* 14894 */;
+import UserProfileWidgetGameCoverDefault from "UserProfileWidgetGameCover" /* 14896 */;
+import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 14930 */;
 import react from "react" /* 19 */;
-import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 6230 */;
+import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 7790 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let map;
@@ -43,17 +43,17 @@ function AddGameButton(ref) {
     size: "sm",
     variant: "secondary",
     icon: closure_8(PlusSmallIcon, obj2),
-    accessibilityLabel: intl.string(ref(1112).t.E3l3Zx),
+    accessibilityLabel: intl.string(ref(1113).t.E3l3Zx),
     disabled,
     onPress() {
       const obj = { widgetType, returnFocusRef: ref };
       return openUserProfileAddGameActionSheetDefault(obj);
     }
   };
-  const IconButton = ref(8002).IconButton;
+  const IconButton = ref(8039).IconButton;
   obj2 = { size: "sm", color: widgetType(575).colors.ICON_DEFAULT };
-  PlusSmallIcon = ref(11328).PlusSmallIcon;
-  intl = ref(1112).intl;
+  PlusSmallIcon = ref(9496).PlusSmallIcon;
+  intl = ref(1113).intl;
   return closure_8(IconButton, obj);
 }
 function WidgetRenderer(arg0) {
@@ -258,16 +258,17 @@ const memoResult = react.memo(function WidgetSection(userId) {
           const obj9 = {
             games: memo,
             columns,
+            coverWidth,
             renderCover(game) {
                       let type;
-                      const obj = { userId, game, coverWidth, disableInteraction, editableWidgetType: type, registerCoverRef, onRemoveGame };
+                      const obj = { userId, game, disableInteraction, editableWidgetType: type, registerCoverRef, onRemoveGame };
                       type = undefined;
                       const tmp = metroImportAll;
                       const tmp2 = UserProfileWidgetGameCoverDefault;
                       if (flag) {
                         type = widget.type;
                       }
-                      return tmp(tmp2, obj, game.gameId);
+                      return tmp(tmp2, obj);
                     }
           };
           tmp22 = ref1(tmp2(tmp3[23]), obj9);

@@ -1,16 +1,16 @@
-// Module ID: 12045
-// Function ID: 12046
+// Module ID: 11791
+// Function ID: 11792
 // Name: useApexExperiments
-// Dependencies: [32, 19, 1247, 5829, 5826, 1455, 12046, 504, 2]
+// Dependencies: [32, 19, 1248, 5814, 5610, 1457, 11792, 504, 2]
 // Exports: getApexExperiments, useApexExperiments
 
-// Module 12045 (useApexExperiments)
-import apex_ApexTypes from "apex/ApexTypes" /* 1455 */;
-import ExperimentManager from "ExperimentManager" /* 5826 */;
-import experiment from "experiment" /* 5829 */;
+// Module 11791 (useApexExperiments)
+import apex_ApexTypes from "apex/ApexTypes" /* 1457 */;
+import ExperimentManager from "ExperimentManager" /* 5610 */;
+import experiment from "experiment" /* 5814 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

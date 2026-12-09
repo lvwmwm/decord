@@ -1,10 +1,10 @@
-// Module ID: 19791
-// Function ID: 19792
+// Module ID: 20165
+// Function ID: 20166
 // Name: ExplicitMediaManagerUtils
 // Dependencies: [2]
 // Exports: hasAttachmentsEmbedsComponentsOrSnapshots
 
-// Module 19791 (ExplicitMediaManagerUtils)
+// Module 20165 (ExplicitMediaManagerUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/explicit_media_redaction/ExplicitMediaManagerUtils.tsx");

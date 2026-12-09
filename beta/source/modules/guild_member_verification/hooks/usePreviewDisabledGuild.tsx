@@ -1,14 +1,14 @@
-// Module ID: 7097
-// Function ID: 7098
+// Module ID: 6636
+// Function ID: 6637
 // Name: usePreviewDisabledGuild
-// Dependencies: [19, 4972, 7093, 504, 7069, 4964, 2]
+// Dependencies: [19, 5057, 6632, 504, 6605, 5049, 2]
 // Exports: default
 
-// Module 7097 (usePreviewDisabledGuild)
-import MemberVerificationActionCreatorsDefault from "MemberVerificationActionCreators" /* 7069 */;
+// Module 6636 (usePreviewDisabledGuild)
+import MemberVerificationActionCreatorsDefault from "MemberVerificationActionCreators" /* 6605 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import MemberVerificationFormStore from "MemberVerificationFormStore" /* 7093 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import MemberVerificationFormStore from "MemberVerificationFormStore" /* 6632 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -43,7 +43,7 @@ export default function usePreviewDisabledGuild(arg0) {
   if (stateFromStores == null) {
     let result = null;
     if (null != stateFromStores1) {
-      const tmpResult = tmp(4964);
+      const tmpResult = tmp(5049);
       result = tmpResult.fromVerificationGateGuild(stateFromStores1);
     }
     stateFromStores = result;

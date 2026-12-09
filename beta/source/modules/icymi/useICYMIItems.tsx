@@ -1,14 +1,14 @@
-// Module ID: 18409
-// Function ID: 18410
+// Module ID: 18781
+// Function ID: 18782
 // Name: useICYMIItems
-// Dependencies: [19, 8971, 8975, 8979, 504, 8981, 2]
+// Dependencies: [19, 8910, 8915, 8920, 504, 8922, 2]
 // Exports: default
 
-// Module 18409 (useICYMIItems)
-import ICYMITypes from "ICYMITypes" /* 8975 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8981 */;
+// Module 18781 (useICYMIItems)
+import ICYMITypes from "ICYMITypes" /* 8915 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8922 */;
 import react from "react" /* 19 */;
-import ICYMIStore from "ICYMIStore" /* 8971 */;
+import ICYMIStore from "ICYMIStore" /* 8910 */;
 import size from "module_2" /* 2 */;
 
 function createItem(id, type, unread, waterwheelsDiscoverEnabled, isWaterwheelsCardEligible) {
@@ -49,18 +49,21 @@ function createItem(id, type, unread, waterwheelsDiscoverEnabled, isWaterwheelsC
         } else if (ICYMITypes.ICYMIItemTypes.DISCOVER_ITEM === type) {
           let tmp6 = null;
           if (waterwheelsDiscoverEnabled) {
-            let tmp8;
-            if (isWaterwheelsCardEligible != null) {
-              tmp8 = isWaterwheelsCardEligible(type.card);
-            }
             tmp6 = null;
-            if (false !== tmp8) {
-              const _Date = Date;
-              const obj = { id: id.id, timestamp: Date.now(), data: obj10, score: id.score, debugScore: JSON.stringify(id.score_components), unread };
-              obj10 = { kind: "waterwheelsItem", card: null, brokerPosition: null };
-              ({ card: obj2.card, brokerPosition: obj2.brokerPosition } = type);
-              const _JSON = JSON;
-              tmp6 = obj;
+            if ("game_card" !== type.card.layout.type) {
+              let tmp7;
+              if (isWaterwheelsCardEligible != null) {
+                tmp7 = isWaterwheelsCardEligible(type.card);
+              }
+              tmp6 = null;
+              if (false !== tmp7) {
+                const _Date = Date;
+                const obj = { id: id.id, timestamp: Date.now(), data: obj10, score: id.score, debugScore: JSON.stringify(id.score_components), unread };
+                obj10 = { kind: "waterwheelsItem", card: null, brokerPosition: null };
+                ({ card: obj2.card, brokerPosition: obj2.brokerPosition } = type);
+                const _JSON = JSON;
+                tmp6 = obj;
+              }
             }
           }
           return tmp6;
@@ -84,7 +87,7 @@ export default function useICYMIItems() {
   }
   const isWaterwheelsCardEligible = obj.isWaterwheelsCardEligible;
   let stateFromStores1;
-  const obj2 = stateFromStores1(8979);
+  const obj2 = stateFromStores1(8920);
   const waterwheelsDiscoverEnabled = obj2.useWaterwheelsDiscoverEnabled("icymi_items");
   const items = [ICYMIStore];
   const obj3 = stateFromStores1(504);
@@ -124,7 +127,7 @@ export default function useICYMIItems() {
           let tmp10 = stateFromStoresObject[tmp7.id];
           let tmp11 = null == tmp10;
           if (tmp11) {
-            tmp11 = tmp7.type === stateFromStores1(8975).ICYMIItemTypes.MESSAGE;
+            tmp11 = tmp7.type === stateFromStores1(8915).ICYMIItemTypes.MESSAGE;
           }
           if (tmp11) {
             let message_context = tmp7.data.message_context;
@@ -171,7 +174,7 @@ export default function useICYMIItems() {
           let tmp27 = stateFromStoresObject[tmp24.id];
           let tmp28 = null == tmp27;
           if (tmp28) {
-            tmp28 = tmp24.type === stateFromStores1(8975).ICYMIItemTypes.MESSAGE;
+            tmp28 = tmp24.type === stateFromStores1(8915).ICYMIItemTypes.MESSAGE;
           }
           if (tmp28) {
             let message_context2 = tmp24.data.message_context;

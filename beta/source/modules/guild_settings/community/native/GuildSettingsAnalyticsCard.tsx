@@ -1,16 +1,16 @@
-// Module ID: 20267
-// Function ID: 20268
+// Module ID: 20641
+// Function ID: 20642
 // Name: GuildSettingsAnalyticsCard
-// Dependencies: [19, 17, 21, 5101, 575, 5783, 6203, 5692, 5805, 1112, 11971, 20268, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 5899, 6802, 5708, 5921, 1113, 11722, 20642, 2]
 // Exports: default
 
-// Module 20267 (GuildSettingsAnalyticsCard)
+// Module 20641 (GuildSettingsAnalyticsCard)
 import nativeDefault from "native" /* 575 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5783 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5899 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -58,26 +58,26 @@ export default function GuildSettingsAnalyticsCard(metricKey) {
   }, items);
   let obj = { variant: "secondary", border: "subtle", style: tmp.card, children: items2 };
   let obj2 = { style: tmp.line, children: items1 };
-  const Card = metricKey(6203).Card;
-  items1 = [closure_6(metricKey(5692).Text, { variant: "body-md/medium", color: "text-subtle", children: title }), ];
+  const Card = metricKey(6802).Card;
+  items1 = [closure_6(metricKey(5708).Text, { variant: "body-md/medium", color: "text-subtle", children: title }), ];
   let tmp7Result = null;
   if (null != description) {
     const obj3 = { onPress: callback, hitSlop: 14, accessibilityRole: "button", accessibilityLabel: description, children: closure_6(CircleInformationIcon, obj4) };
     obj4 = { size: "xs", color: description(575).colors.INTERACTIVE_ICON_DEFAULT };
-    CircleInformationIcon = tmp4(5805).CircleInformationIcon;
+    CircleInformationIcon = tmp4(5921).CircleInformationIcon;
     tmp7Result = tmp7(closure_4, obj3);
   }
   items1[1] = tmp7Result;
   items2 = [tmp3(closure_5, obj2), , ];
   let str = "text-muted";
-  const Text = tmp4(5692).Text;
+  const Text = tmp4(5708).Text;
   if (null != localizedNumber) {
     str = "text-strong";
   }
   const obj5 = { variant: "body-lg/semibold", color: str, children: localizedNumber };
   if (localizedNumber == null) {
-    const intl = tmp4(1112).intl;
-    localizedNumber = intl.string(tmp4(1112).t.jHpxwo);
+    const intl = tmp4(1113).intl;
+    localizedNumber = intl.string(tmp4(1113).t.jHpxwo);
   }
   items2[1] = closure_6(Text, obj5);
   let tmp3Result = null;
@@ -85,22 +85,22 @@ export default function GuildSettingsAnalyticsCard(metricKey) {
     let tmp7Result3 = null;
     const obj6 = { style: tmp.line, children: items3 };
     if (isTrendingUp) {
-      const obj7 = { size: "xxs", color: description(575).colors.TEXT_FEEDBACK_POSITIVE, accessible: true, accessibilityLabel: intl2.string(metricKey(1112).t["8mcccd"]) };
-      const ArrowLargeUpIcon = tmp4(11971).ArrowLargeUpIcon;
-      intl2 = tmp4(1112).intl;
+      const obj7 = { size: "xxs", color: description(575).colors.TEXT_FEEDBACK_POSITIVE, accessible: true, accessibilityLabel: intl2.string(metricKey(1113).t["8mcccd"]) };
+      const ArrowLargeUpIcon = tmp4(11722).ArrowLargeUpIcon;
+      intl2 = tmp4(1113).intl;
       tmp7Result3 = tmp7(ArrowLargeUpIcon, obj7);
     }
     items3 = [tmp7Result3, , ];
     let tmp7Result4 = null;
     if (isTrendingDown) {
-      const obj8 = { size: "xxs", color: description(575).colors.TEXT_FEEDBACK_CRITICAL, accessible: true, accessibilityLabel: intl3.string(metricKey(1112).t.NLl6Q3) };
-      const ArrowLargeDownIcon = tmp4(20268).ArrowLargeDownIcon;
-      intl3 = tmp4(1112).intl;
+      const obj8 = { size: "xxs", color: description(575).colors.TEXT_FEEDBACK_CRITICAL, accessible: true, accessibilityLabel: intl3.string(metricKey(1113).t.NLl6Q3) };
+      const ArrowLargeDownIcon = tmp4(20642).ArrowLargeDownIcon;
+      intl3 = tmp4(1113).intl;
       tmp7Result4 = tmp7(ArrowLargeDownIcon, obj8);
     }
     items3[1] = tmp7Result4;
     const obj9 = { variant: "body-xs/normal", color: "text-subtle", children: subtext };
-    items3[2] = closure_6(metricKey(5692).Text, obj9);
+    items3[2] = closure_6(metricKey(5708).Text, obj9);
     tmp3Result = tmp3(tmp6, obj6);
   }
   items2[2] = tmp3Result;

@@ -1,13 +1,13 @@
-// Module ID: 11894
-// Function ID: 11895
+// Module ID: 11637
+// Function ID: 11638
 // Name: SafetyWarningUtils
-// Dependencies: [1388, 1071, 1257, 2]
+// Dependencies: [1389, 1071, 1258, 2]
 // Exports: getUserIsTeen, trackCtaEvent, trackNamedViewEvent, trackViewedEvent
 
-// Module 11894 (SafetyWarningUtils)
+// Module 11637 (SafetyWarningUtils)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import UserStore from "UserStore" /* 1388 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

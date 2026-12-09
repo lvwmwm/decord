@@ -1,24 +1,24 @@
-// Module ID: 7593
-// Function ID: 7594
+// Module ID: 7640
+// Function ID: 7641
 // Name: UserProfileRolesCard
-// Dependencies: [19, 17, 5013, 5007, 1071, 21, 5101, 575, 7594, 4926, 7596, 5782, 1112, 7595, 7601, 7610, 5692, 7612, 6210, 504, 7613, 7614, 2]
+// Dependencies: [19, 17, 5098, 5092, 1071, 21, 5186, 575, 7641, 5011, 7643, 5898, 1113, 7642, 7648, 7657, 5708, 7659, 6809, 504, 5096, 7660, 2]
 // Exports: default
 
-// Module 7593 (UserProfileRolesCard)
+// Module 7640 (UserProfileRolesCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import ToastUtils from "ToastUtils" /* 5782 */;
-import ClipboardUtils from "ClipboardUtils" /* 7596 */;
-import VerifiedRoleIconDefault from "VerifiedRoleIcon" /* 7610 */;
-import RoleIconDefault from "RoleIcon" /* 7612 */;
-import UserProfileRoleUtils from "UserProfileRoleUtils" /* 7613 */;
+import GuildRoleUtils from "GuildRoleUtils" /* 5096 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import ToastUtils from "ToastUtils" /* 5898 */;
+import ClipboardUtils from "ClipboardUtils" /* 7643 */;
+import VerifiedRoleIconDefault from "VerifiedRoleIcon" /* 7657 */;
+import RoleIconDefault from "RoleIcon" /* 7659 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5013 */;
-import GuildRoleStore from "GuildRoleStore" /* 5007 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import GuildRoleStore from "GuildRoleStore" /* 5092 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let c10;
@@ -138,7 +138,7 @@ class RolesList {
     const items1 = [guildMemberRoleIds, guildId];
     const stateFromStoresArray = obj.useStateFromStoresArray(items, () => {
       const manyRoles = GuildRoleStore.getManyRoles(guildId, guildMemberRoleIds);
-      return manyRoles.sort(UserProfileRoleUtils.sortRolesByVerification);
+      return manyRoles.sort(GuildRoleUtils.compareGuildRoles);
     }, items1);
     let tmp2 = null;
     if (0 !== stateFromStoresArray.length) {
@@ -185,9 +185,9 @@ export default function UserProfileRolesCard(userId) {
   }
   let tmp4 = null;
   if (0 !== roles.length) {
-    const obj2 = { title: intl.string(userId(1112).t["LPJmL/"]), style, children: closure_9(RolesList, obj3) };
-    const tmp7 = guildId(7614);
-    intl = tmp(1112).intl;
+    const obj2 = { title: intl.string(userId(1113).t["LPJmL/"]), style, children: closure_9(RolesList, obj3) };
+    const tmp7 = guildId(7660);
+    intl = tmp(1113).intl;
     obj3 = { guildId, guildMemberRoleIds: roles };
     tmp4 = closure_9(tmp7, obj2);
   }

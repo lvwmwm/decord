@@ -1,40 +1,41 @@
-// Module ID: 15216
-// Function ID: 15217
+// Module ID: 15501
+// Function ID: 15502
 // Name: NotifSettingsProtoStore
-// Dependencies: [1232, 502, 15217, 15219, 1234, 504, 572, 2]
+// Dependencies: [1233, 502, 1081, 15502, 15504, 1235, 504, 572, 2]
 // Exports: createPendingEdit
 
-// Module 15216 (NotifSettingsProtoStore)
+// Module 15501 (NotifSettingsProtoStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import user_settings_UserSettingsUtils from "user_settings/UserSettingsUtils" /* 1234 */;
-import notification_settings from "notification_settings" /* 15217 */;
-import EffectiveNotifSettings from "EffectiveNotifSettings" /* 15219 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
+import user_settings_UserSettingsUtils from "user_settings/UserSettingsUtils" /* 1235 */;
+import notification_settings from "notification_settings" /* 15502 */;
+import EffectiveNotifSettings from "EffectiveNotifSettings" /* 15504 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 
-let _undefined, _undefined2, assignment, c4, c5, closure_9, effectiveFetchedAt;
+let _undefined, _undefined3, _undefined4, assignment, c4, c5, closure_11, effectiveFetchedAt;
 
-function hasValidEffectiveSettings() {
-  let tmp = null != effectiveSettings && !c14 && null != assignment && c4 === assignment;
+function hasCurrentEffectiveSnapshot() {
+  let tmp = null != _undefined && !c16 && null != assignment && c4 === assignment;
   if (tmp) {
     let str = "control";
-    const arm = effectiveSettings.arm;
+    const arm = _undefined.arm;
     if (enabled) {
       str = "treatment";
     }
     tmp = arm === str;
   }
   if (tmp) {
-    tmp = effectiveSettings.account_id === AuthenticationStore.getId();
+    tmp = _undefined.account_id === AuthenticationStore.getId();
   }
   if (tmp) {
-    let tmp11 = null != c10;
+    let tmp11 = null != c12;
     if (!tmp11) {
-      const versions = closure_9.versions;
+      const versions = closure_11.versions;
       let num;
-      const declarative_data_version = effectiveSettings.declarative_data_version;
+      const declarative_data_version = _undefined.declarative_data_version;
       if (versions != null) {
         num = versions.dataVersion;
       }
@@ -45,16 +46,43 @@ function hasValidEffectiveSettings() {
     }
     tmp = tmp11;
   }
-  if (tmp) {
-    const obj = EffectiveNotifSettings;
-    tmp = c3 === obj.legacySourceFingerprint(effectiveSettings, UserSettingsProtoStore.settings);
-  }
   return tmp;
 }
+function hasValidEffectiveSettings() {
+  if (hasCurrentEffectiveSnapshot()) {
+    const obj = EffectiveNotifSettings;
+    const result = obj.legacySourceFingerprint(c2, UserSettingsProtoStore.settings);
+    let tmp7 = c3 === result;
+    const tmp4 = UserSettingsProtoStore;
+    if (!tmp7) {
+      let tmp10 = null != c12 && null != _undefined2 && _undefined2.snapshot === c2;
+      if (tmp10) {
+        const versions = tmp4.settings.versions;
+        let dataVersion1;
+        const dataVersion = _undefined2.dataVersion;
+        if (versions != null) {
+          dataVersion1 = versions.dataVersion;
+        }
+        tmp10 = dataVersion === dataVersion1;
+      }
+      if (tmp10) {
+        tmp10 = _undefined2.fingerprint === result;
+      }
+      tmp7 = tmp10;
+    }
+    return tmp7;
+  } else {
+    return false;
+  }
+}
 function acceptEffectiveSettings(effectiveSettings) {
+  let legacy_data_version2;
+  let max;
+  let num4;
+  let tmp12Result;
   let tmp = effectiveSettings.account_id === AuthenticationStore.getId();
   if (tmp) {
-    const versions = closure_9.versions;
+    const versions = closure_11.versions;
     let num;
     const declarative_data_version = effectiveSettings.declarative_data_version;
     if (versions != null) {
@@ -66,16 +94,15 @@ function acceptEffectiveSettings(effectiveSettings) {
     let tmp4 = declarative_data_version >= num;
     if (tmp4) {
       let account_id;
-      if (effectiveSettings != null) {
-        account_id = effectiveSettings.account_id;
+      if (_undefined != null) {
+        account_id = _undefined.account_id;
       }
-      let tmp8 = !(account_id === effectiveSettings.account_id && effectiveSettings.declarative_data_version < effectiveSettings.declarative_data_version);
-      const tmp6 = account_id === effectiveSettings.account_id && effectiveSettings.declarative_data_version < effectiveSettings.declarative_data_version;
+      let tmp8 = !(account_id === effectiveSettings.account_id && effectiveSettings.declarative_data_version < _undefined.declarative_data_version);
+      const tmp6 = account_id === effectiveSettings.account_id && effectiveSettings.declarative_data_version < _undefined.declarative_data_version;
       if (tmp8) {
         const versions2 = UserSettingsProtoStore.settings.versions;
         let num2;
         const legacy_data_version = effectiveSettings.legacy_data_version;
-        const tmp9 = UserSettingsProtoStore;
         if (versions2 != null) {
           num2 = versions2.dataVersion;
         }
@@ -83,14 +110,40 @@ function acceptEffectiveSettings(effectiveSettings) {
           num2 = 0;
         }
         if (legacy_data_version >= num2) {
+          _undefined = effectiveSettings;
           const _Date = Date;
-          let c13 = Date.now();
+          let c15 = Date.now();
           const obj = EffectiveNotifSettings;
           let c3 = obj.legacySourceFingerprint(effectiveSettings, tmp9.settings);
           c4 = assignment;
-          c14 = false;
+          c16 = false;
           c5 = undefined;
-          c15 = false;
+          c17 = false;
+          let tmp16;
+          const tmp12 = require;
+          if (null != c12) {
+            let tmp19;
+            if (null != _undefined) {
+              if (hasValidEffectiveSettings()) {
+                const versions3 = tmp9.settings.versions;
+                const obj2 = { snapshot: _undefined, dataVersion: max(legacy_data_version2, num4) + 1, fingerprint: tmp12Result.legacySourceFingerprint(_undefined, UserSettingsProtoStore.settings, tmp17.partialSettings.values) };
+                num4 = undefined;
+                const _Math = Math;
+                max = Math.max;
+                legacy_data_version2 = _undefined.legacy_data_version;
+                if (versions3 != null) {
+                  num4 = versions3.dataVersion;
+                }
+                if (num4 == null) {
+                  num4 = 0;
+                }
+                tmp19 = obj2;
+                tmp12Result = tmp12(15504);
+              }
+            }
+            tmp16 = tmp19;
+          }
+          let c7 = tmp16;
         }
         tmp8 = tmp10;
       }
@@ -100,15 +153,16 @@ function acceptEffectiveSettings(effectiveSettings) {
   }
   return tmp;
 }
+const UserSettingsTypes = UserSettingsConstants.UserSettingsTypes;
 let DeclarativeSettings = notification_settings.DeclarativeSettings;
-const React4 = DeclarativeSettings.create();
-let authStore;
-let unpackModuleId;
-let c12 = false;
+const unpackModuleId = DeclarativeSettings.create();
+let authStore2;
 let c14 = false;
-let c15 = false;
+let c15 = 0;
 let c16 = false;
-let closure_17 = 0;
+let c17 = false;
+let c18 = false;
+let closure_19 = 0;
 let enabled = false;
 const PersistedStore = get_initializedDefault.PersistedStore;
 class NotifSettingsProtoStore extends PersistedStore {
@@ -123,29 +177,29 @@ class NotifSettingsProtoStore extends PersistedStore {
       if (num == null) {
         num = 0;
       }
-      let c13 = num;
+      let c15 = num;
       let c3 = effectiveSettings.effectiveSourceFingerprint;
       let prop;
       if (typeof effectiveSettings.effectiveSettingsAssignment === "string") {
         prop = effectiveSettings.effectiveSettingsAssignment;
       }
       c4 = prop;
-      c14 = null == prop;
+      c16 = null == prop;
       const b64ToProto = user_settings_UserSettingsUtils.b64ToProto;
       let proto = effectiveSettings.proto;
       user_settings_UserSettingsUtils;
-      const DeclarativeSettings = tmp9(15217).DeclarativeSettings;
+      const DeclarativeSettings = tmp9(15502).DeclarativeSettings;
       if (proto == null) {
         proto = null;
       }
       const b64ToProtoResult = b64ToProto(DeclarativeSettings, proto);
       if (null != b64ToProtoResult) {
-        closure_9 = b64ToProtoResult;
+        closure_11 = b64ToProtoResult;
       }
       const b64ToProto2 = user_settings_UserSettingsUtils.b64ToProto;
       let protoToSave = effectiveSettings.protoToSave;
       user_settings_UserSettingsUtils;
-      const DeclarativeSettings2 = tmp9(15217).DeclarativeSettings;
+      const DeclarativeSettings2 = tmp9(15502).DeclarativeSettings;
       if (protoToSave == null) {
         protoToSave = null;
       }
@@ -160,31 +214,31 @@ class NotifSettingsProtoStore extends PersistedStore {
         if ("effective" === effectiveSettings.offlineEditVersionSource) {
           str = "effective";
         }
-        let c11 = obj;
+        let c13 = obj;
       }
     }
   }
   getState() {
     let obj2;
     let tmp3;
-    const obj = { proto: obj2.protoToB64(notification_settings.DeclarativeSettings, closure_9), effectiveSettings, effectiveFetchedAt, effectiveSourceFingerprint, effectiveSettingsAssignment: tmp3 };
+    const obj = { proto: obj2.protoToB64(notification_settings.DeclarativeSettings, closure_11), effectiveSettings: _undefined, effectiveFetchedAt, effectiveSourceFingerprint, effectiveSettingsAssignment: tmp3 };
     tmp3 = undefined;
     obj2 = user_settings_UserSettingsUtils;
-    if (!c14) {
+    if (!c16) {
       tmp3 = c4;
     }
-    let tmp4 = _undefined;
-    if (_undefined == null) {
-      tmp4 = _undefined2;
+    let tmp4 = _undefined3;
+    if (_undefined3 == null) {
+      tmp4 = _undefined4;
     }
     if (null != tmp4) {
-      if (null != _undefined) {
+      if (null != _undefined3) {
         let partialSettings;
-        if (null != _undefined2) {
-          const DeclarativeSettings = tmp(15217).DeclarativeSettings;
-          const cloneResult = DeclarativeSettings.clone(_undefined.partialSettings);
-          const DeclarativeSettings2 = tmp(15217).DeclarativeSettings;
-          DeclarativeSettings2.mergePartial(cloneResult, _undefined2.partialSettings);
+        if (null != _undefined4) {
+          const DeclarativeSettings = tmp(15502).DeclarativeSettings;
+          const cloneResult = DeclarativeSettings.clone(_undefined3.partialSettings);
+          const DeclarativeSettings2 = tmp(15502).DeclarativeSettings;
+          DeclarativeSettings2.mergePartial(cloneResult, _undefined4.partialSettings);
           partialSettings = cloneResult;
         }
         const tmpResult = user_settings_UserSettingsUtils;
@@ -202,19 +256,19 @@ class NotifSettingsProtoStore extends PersistedStore {
     let closure_0 = arg0;
     if (hasValidEffectiveSettings()) {
       const _Object = Object;
-      const values = Object.values(effectiveSettings.preferences);
+      const values = Object.values(_undefined.preferences);
       return values.find((setting_id) => setting_id.setting_id === closure_0);
     }
   }
   getOptimisticSetting(arg0) {
     let tmp;
-    if (_undefined2 != null) {
-      tmp = _undefined2.partialSettings.values[arg0];
+    if (_undefined4 != null) {
+      tmp = _undefined4.partialSettings.values[arg0];
     }
     if (tmp == null) {
       let tmp2;
-      if (_undefined != null) {
-        tmp2 = _undefined.partialSettings.values[arg0];
+      if (_undefined3 != null) {
+        tmp2 = _undefined3.partialSettings.values[arg0];
       }
       tmp = tmp2;
     }
@@ -224,13 +278,13 @@ class NotifSettingsProtoStore extends PersistedStore {
     let DeclarativeSettings;
     let num;
     let str;
-    let tmp = c11;
-    if (c11 == null) {
+    let tmp = c13;
+    if (c13 == null) {
       const obj = { partialSettings: DeclarativeSettings.create(), offlineEditDataVersion: num, versionSource: str };
       DeclarativeSettings = notification_settings.DeclarativeSettings;
       num = arg0;
       if (arg0 == null) {
-        const versions = closure_9.versions;
+        const versions = closure_11.versions;
         let dataVersion;
         if (versions != null) {
           dataVersion = versions.dataVersion;
@@ -250,16 +304,16 @@ class NotifSettingsProtoStore extends PersistedStore {
   }
   getSetting(arg0) {
     let tmp;
-    if (_undefined2 != null) {
-      const partialSettings = _undefined2.partialSettings;
+    if (_undefined4 != null) {
+      const partialSettings = _undefined4.partialSettings;
       if (partialSettings != null) {
         tmp = partialSettings.values[arg0];
       }
     }
     if (tmp == null) {
       let tmp2;
-      if (_undefined != null) {
-        const partialSettings2 = _undefined.partialSettings;
+      if (_undefined3 != null) {
+        const partialSettings2 = _undefined3.partialSettings;
         if (partialSettings2 != null) {
           tmp2 = partialSettings2.values[arg0];
         }
@@ -267,7 +321,7 @@ class NotifSettingsProtoStore extends PersistedStore {
       tmp = tmp2;
     }
     if (tmp == null) {
-      tmp = closure_9.values[arg0];
+      tmp = closure_11.values[arg0];
     }
     return tmp;
   }
@@ -275,19 +329,19 @@ class NotifSettingsProtoStore extends PersistedStore {
 const prototype = NotifSettingsProtoStore.prototype;
 Object.defineProperty(prototype, "hasLoaded", {
   get: function hasLoaded() {
-    return c12;
+    return c14;
   },
   set: undefined
 });
 Object.defineProperty(prototype, "pendingEdit", {
   get: function pendingEdit() {
-    return c11;
+    return c13;
   },
   set: undefined
 });
 Object.defineProperty(prototype, "applyingEdit", {
   get: function applyingEdit() {
-    return c10;
+    return c12;
   },
   set: undefined
 });
@@ -309,7 +363,7 @@ Object.defineProperty(prototype, "isEffectiveSettingsStale", {
     let tmp2 = !tmp;
     if (tmp) {
       const _Date = Date;
-      tmp2 = Date.now() - c13 > 300000;
+      tmp2 = Date.now() - c15 > 300000;
     }
     return tmp2;
   },
@@ -317,25 +371,25 @@ Object.defineProperty(prototype, "isEffectiveSettingsStale", {
 });
 Object.defineProperty(prototype, "hasCompletedEffectiveSettingsFetch", {
   get: function hasCompletedEffectiveSettingsFetch() {
-    return c16;
+    return c18;
   },
   set: undefined
 });
 Object.defineProperty(prototype, "isEffectiveSettingsLoading", {
   get: function isEffectiveSettingsLoading() {
-    return c15;
+    return c17;
   },
   set: undefined
 });
 Object.defineProperty(prototype, "isEffectiveSettingsScreenOpen", {
   get: function isEffectiveSettingsScreenOpen() {
-    return closure_17 > 0;
+    return closure_19 > 0;
   },
   set: undefined
 });
 Object.defineProperty(prototype, "effectiveSettingsScreenCount", {
   get: function effectiveSettingsScreenCount() {
-    return closure_17;
+    return closure_19;
   },
   set: undefined
 });
@@ -356,8 +410,8 @@ Object.defineProperty(prototype, "effectiveDataVersion", {
     let tmp;
     if (hasValidEffectiveSettings()) {
       let prop;
-      if (effectiveSettings != null) {
-        prop = effectiveSettings.declarative_data_version;
+      if (_undefined != null) {
+        prop = _undefined.declarative_data_version;
       }
       tmp = prop;
     }
@@ -367,7 +421,7 @@ Object.defineProperty(prototype, "effectiveDataVersion", {
 });
 Object.defineProperty(prototype, "dataVersion", {
   get: function dataVersion() {
-    const versions = closure_9.versions;
+    const versions = closure_11.versions;
     let num;
     if (versions != null) {
       num = versions.dataVersion;
@@ -408,16 +462,16 @@ let obj = {
     let declarativeSettings;
     notificationSettings = notificationSettings.notificationSettings;
     c5 = undefined;
-    c15 = false;
+    c17 = false;
     if (null != notificationSettings.declarativeSettings) {
       declarativeSettings = notificationSettings.declarativeSettings;
     }
-    let tmp = null != _undefined2;
+    let tmp = null != _undefined4;
     if (tmp) {
       const versions = declarativeSettings.versions;
       let num;
-      const offlineEditDataVersion = _undefined2.offlineEditDataVersion;
-      const tmp3 = _undefined2;
+      const offlineEditDataVersion = _undefined4.offlineEditDataVersion;
+      const tmp3 = _undefined4;
       if (versions != null) {
         num = versions.dataVersion;
       }
@@ -427,10 +481,10 @@ let obj = {
       let tmp5 = num;
       if ("proto" !== tmp3.versionSource) {
         let bound;
-        if (null != effectiveSettings) {
-          if (effectiveSettings.account_id === AuthenticationStore.getId()) {
+        if (null != _undefined) {
+          if (_undefined.account_id === AuthenticationStore.getId()) {
             const _Math = Math;
-            bound = Math.max(num, effectiveSettings.declarative_data_version);
+            bound = Math.max(num, _undefined.declarative_data_version);
           }
         }
         tmp5 = bound;
@@ -439,22 +493,22 @@ let obj = {
     }
     if (tmp) {
       let timeout;
-      if (_undefined2 != null) {
-        timeout = _undefined2.timeout;
+      if (_undefined4 != null) {
+        timeout = _undefined4.timeout;
       }
       if (null != timeout) {
         const _clearTimeout = clearTimeout;
-        clearTimeout(_undefined2.timeout);
-        _undefined2.timeout = undefined;
+        clearTimeout(_undefined4.timeout);
+        _undefined4.timeout = undefined;
       }
-      _undefined2 = undefined;
+      _undefined4 = undefined;
     }
-    let tmp17 = null != _undefined;
+    let tmp17 = null != _undefined3;
     if (tmp17) {
       const versions2 = declarativeSettings.versions;
       let num2;
-      const offlineEditDataVersion2 = _undefined.offlineEditDataVersion;
-      const tmp19 = _undefined;
+      const offlineEditDataVersion2 = _undefined3.offlineEditDataVersion;
+      const tmp19 = _undefined3;
       if (versions2 != null) {
         num2 = versions2.dataVersion;
       }
@@ -464,10 +518,10 @@ let obj = {
       let tmp21 = num2;
       if ("proto" !== tmp19.versionSource) {
         let bound1;
-        if (null != effectiveSettings) {
-          if (effectiveSettings.account_id === AuthenticationStore.getId()) {
+        if (null != _undefined) {
+          if (_undefined.account_id === AuthenticationStore.getId()) {
             const _Math2 = Math;
-            bound1 = Math.max(num2, effectiveSettings.declarative_data_version);
+            bound1 = Math.max(num2, _undefined.declarative_data_version);
           }
         }
         tmp21 = bound1;
@@ -475,26 +529,26 @@ let obj = {
       tmp17 = offlineEditDataVersion2 !== tmp21;
     }
     if (tmp17) {
-      _undefined = undefined;
+      _undefined3 = undefined;
     }
-    c12 = true;
+    c14 = true;
   },
   CONNECTION_CLOSED: function handleConnectionClosed() {
     let timeout;
-    if (_undefined2 != null) {
-      timeout = _undefined2.timeout;
+    if (_undefined4 != null) {
+      timeout = _undefined4.timeout;
     }
     if (null == timeout) {
       return false;
     } else {
       let timeout1;
-      if (_undefined2 != null) {
-        timeout1 = _undefined2.timeout;
+      if (_undefined4 != null) {
+        timeout1 = _undefined4.timeout;
       }
       if (null != timeout1) {
         const _clearTimeout = clearTimeout;
-        clearTimeout(_undefined2.timeout);
-        _undefined2.timeout = undefined;
+        clearTimeout(_undefined4.timeout);
+        _undefined4.timeout = undefined;
       }
     }
   },
@@ -503,11 +557,12 @@ let obj = {
     if (null == declarativeSettings) {
       return false;
     } else {
-      closure_9 = declarativeSettings;
+      closure_11 = declarativeSettings;
     }
   },
   DECLARATIVE_NOTIFICATION_SETTINGS_UPDATE: function handleDeclarativeNotificationSettingsUpdate(resetAnyPending) {
     let declarativeSettings;
+    let effectiveSettings;
     let effectiveSettingsAssignment;
     let resetApplyingEdit;
     ({ declarativeSettings, resetApplyingEdit, effectiveSettings, effectiveSettingsAssignment } = resetAnyPending);
@@ -517,9 +572,9 @@ let obj = {
       tmp = null != resetApplyingEdit;
     }
     if (tmp) {
-      if (resetApplyingEdit === c10) {
+      if (resetApplyingEdit === c12) {
         if (null != effectiveSettings) {
-          const versions = closure_9.versions;
+          const versions = closure_11.versions;
           let num;
           const declarative_data_version = effectiveSettings.declarative_data_version;
           if (versions != null) {
@@ -529,28 +584,28 @@ let obj = {
             num = 0;
           }
           if (declarative_data_version < num) {
-            c10 = undefined;
+            c12 = undefined;
           }
         }
         if (null != declarativeSettings) {
-          closure_9 = declarativeSettings;
+          closure_11 = declarativeSettings;
         }
-        c10 = undefined;
+        c12 = undefined;
         const tmp5 = null != effectiveSettings && null != effectiveSettingsAssignment && effectiveSettingsAssignment === assignment;
         if (tmp5) {
           acceptEffectiveSettings(effectiveSettings);
         }
         if (resetAnyPending) {
           let timeout;
-          if (_undefined2 != null) {
-            timeout = _undefined2.timeout;
+          if (_undefined4 != null) {
+            timeout = _undefined4.timeout;
           }
           if (null != timeout) {
             const _clearTimeout = clearTimeout;
-            clearTimeout(_undefined2.timeout);
-            _undefined2.timeout = undefined;
+            clearTimeout(_undefined4.timeout);
+            _undefined4.timeout = undefined;
           }
-          _undefined2 = undefined;
+          _undefined4 = undefined;
         }
       }
       tmp = tmp3;
@@ -558,107 +613,183 @@ let obj = {
     return tmp;
   },
   DECLARATIVE_NOTIFICATION_SETTINGS_EDIT: function handleEdit(edit) {
+    let legacy_data_version;
+    let max;
+    let num2;
+    let obj2;
+    let tmp8;
     edit = edit.edit;
     if (true === edit.isApplying) {
-      if (null != c10) {
+      if (null != c12) {
         return false;
       } else {
-        c10 = edit;
-        let c11;
+        let tmp4;
+        if (null != _undefined) {
+          if (hasValidEffectiveSettings()) {
+            const versions = UserSettingsProtoStore.settings.versions;
+            const obj = { snapshot: _undefined, dataVersion: max(legacy_data_version, num2) + 1, fingerprint: obj2.legacySourceFingerprint(_undefined, tmp8.settings, edit.partialSettings.values) };
+            num2 = undefined;
+            const _Math = Math;
+            max = Math.max;
+            legacy_data_version = _undefined.legacy_data_version;
+            tmp8 = UserSettingsProtoStore;
+            if (versions != null) {
+              num2 = versions.dataVersion;
+            }
+            if (num2 == null) {
+              num2 = 0;
+            }
+            tmp4 = obj;
+            obj2 = EffectiveNotifSettings;
+          }
+        }
+        let c7 = tmp4;
+        c12 = edit;
+        let c13;
       }
     } else {
-      c11 = edit;
+      c13 = edit;
     }
   },
   DECLARATIVE_NOTIFICATION_SETTINGS_EDIT_SKIPPED: function handleEditSkipped(edit) {
-    if (edit.edit !== c10) {
+    if (edit.edit !== c12) {
       return false;
     } else {
-      c10 = undefined;
+      c12 = undefined;
     }
   },
   DECLARATIVE_NOTIFICATION_SETTINGS_EDIT_APPLY_FAILED: function handleEditApplyFailed(edit) {
     let cloneResult;
     edit = edit.edit;
-    if (edit !== c10) {
+    if (edit !== c12) {
       return false;
     } else {
       if (tmp) {
         let timeout;
-        if (_undefined2 != null) {
+        if (_undefined4 != null) {
           timeout = tmp16.timeout;
         }
         if (null != timeout) {
           const _clearTimeout = clearTimeout;
-          clearTimeout(_undefined2.timeout);
-          _undefined2.timeout = undefined;
+          clearTimeout(_undefined4.timeout);
+          _undefined4.timeout = undefined;
         }
-        _undefined2 = undefined;
+        _undefined4 = undefined;
       } else {
         let tmp2 = edit;
-        if (null != _undefined2) {
+        if (null != _undefined4) {
           const obj = { partialSettings: cloneResult };
-          const merged = Object.assign(_undefined2);
+          const merged = Object.assign(_undefined4);
           const DeclarativeSettings = notification_settings.DeclarativeSettings;
           cloneResult = DeclarativeSettings.clone(edit.partialSettings);
           const DeclarativeSettings2 = notification_settings.DeclarativeSettings;
-          DeclarativeSettings2.mergePartial(cloneResult, _undefined2.partialSettings);
+          DeclarativeSettings2.mergePartial(cloneResult, _undefined4.partialSettings);
           tmp2 = obj;
         }
-        _undefined2 = tmp2;
+        _undefined4 = tmp2;
       }
-      c10 = undefined;
+      c12 = undefined;
     }
   },
   LOGOUT: function handleLogout() {
     const DeclarativeSettings = notification_settings.DeclarativeSettings;
-    closure_9 = DeclarativeSettings.create();
+    closure_11 = DeclarativeSettings.create();
     let timeout;
-    if (_undefined2 != null) {
-      timeout = _undefined2.timeout;
+    if (_undefined4 != null) {
+      timeout = _undefined4.timeout;
     }
     if (null != timeout) {
       const _clearTimeout = clearTimeout;
-      clearTimeout(_undefined2.timeout);
-      _undefined2.timeout = undefined;
+      clearTimeout(_undefined4.timeout);
+      _undefined4.timeout = undefined;
     }
-    _undefined2 = undefined;
-    let c10;
-    c12 = false;
+    _undefined4 = undefined;
+    let c12;
+    c14 = false;
     let c2;
-    let c13 = 0;
+    let c15 = 0;
     let c3;
     c4 = undefined;
-    c14 = false;
-    c5 = undefined;
-    c15 = false;
     c16 = false;
-    closure_17 = 0;
+    c5 = undefined;
+    c17 = false;
+    c18 = false;
+    closure_19 = 0;
     enabled = false;
     assignment = undefined;
+    let c7;
   },
-  USER_SETTINGS_PROTO_UPDATE() {
-    if (null != c2) {
-      const obj = EffectiveNotifSettings;
-      if (c3 !== obj.legacySourceFingerprint(c2, UserSettingsProtoStore.settings)) {
-        c16 = false;
-        c14 = true;
+  USER_SETTINGS_PROTO_UPDATE(arg0) {
+    if (null == _undefined) {
+      return false;
+    } else {
+      const obj2 = EffectiveNotifSettings;
+      const result = obj2.legacySourceFingerprint(_undefined, UserSettingsProtoStore.settings);
+      const tmp24 = require;
+      if (c3 === result) {
+        return false;
+      } else {
+        if (!tmp2) {
+          if (!tmp3) {
+            if (tmp.type === UserSettingsTypes.PRELOADED_USER_SETTINGS) {
+              if (hasCurrentEffectiveSnapshot()) {
+                const versions = tmp27.settings.versions;
+                let dataVersion1;
+                if (versions != null) {
+                  dataVersion1 = versions.dataVersion;
+                }
+                if (null != dataVersion1) {
+                  if (dataVersion1 <= _undefined.legacy_data_version) {
+                    c3 = result;
+                    let snapshot;
+                    if (_undefined2 != null) {
+                      snapshot = _undefined2.snapshot;
+                    }
+                    const tmp17 = snapshot === _undefined && null != _undefined3;
+                    if (tmp17) {
+                      const tmp24Result = tmp24(15504);
+                      const result1 = tmp24Result.legacySourceFingerprint(_undefined, tmp27.settings, _undefined3.partialSettings.values);
+                      _undefined2.fingerprint = result1;
+                    }
+                  }
+                }
+                let tmp8 = null != _undefined3 && null != _undefined2 && _undefined2.snapshot === _undefined;
+                if (tmp8) {
+                  const versions2 = tmp27.settings.versions;
+                  let dataVersion2;
+                  const dataVersion = _undefined2.dataVersion;
+                  if (versions2 != null) {
+                    dataVersion2 = versions2.dataVersion;
+                  }
+                  tmp8 = dataVersion === dataVersion2;
+                }
+                if (tmp8) {
+                  tmp8 = _undefined2.fingerprint === result;
+                }
+                if (tmp8) {
+                  return false;
+                }
+              }
+            }
+          }
+        }
+        c18 = false;
+        c16 = true;
         c5 = undefined;
-        c15 = false;
+        c17 = false;
       }
     }
-    return false;
   },
   EFFECTIVE_NOTIFICATION_SETTINGS_FETCH_START(requestId) {
     requestId = requestId.requestId;
-    c15 = true;
+    c17 = true;
   },
   EFFECTIVE_NOTIFICATION_SETTINGS_FETCH_SUCCESS(requestId) {
     if (requestId.requestId !== c5) {
       return false;
     } else {
-      c16 = true;
-      c15 = false;
+      c18 = true;
+      c17 = false;
       c5 = undefined;
       acceptEffectiveSettings(tmp);
     }
@@ -668,15 +799,15 @@ let obj = {
       return false;
     } else {
       c5 = undefined;
-      c15 = false;
-      c16 = true;
+      c17 = false;
+      c18 = true;
     }
   },
   EFFECTIVE_NOTIFICATION_SETTINGS_SCREEN_OPEN() {
-    closure_17 = closure_17 + 1;
+    closure_19 = closure_19 + 1;
   },
   EFFECTIVE_NOTIFICATION_SETTINGS_SCREEN_CLOSE() {
-    closure_17 = Math.max(0, closure_17 - 1);
+    closure_19 = Math.max(0, closure_19 - 1);
   },
   EFFECTIVE_NOTIFICATION_SETTINGS_ARM_CHANGE(arg0) {
     ({ enabled, assignment } = arg0);
@@ -687,8 +818,8 @@ let obj = {
     }
     if (!tmp) {
       let arm;
-      if (effectiveSettings != null) {
-        arm = effectiveSettings.arm;
+      if (_undefined != null) {
+        arm = _undefined.arm;
       }
       let str = "control";
       if (enabled) {
@@ -697,15 +828,15 @@ let obj = {
       tmp = arm !== str;
     }
     if (tmp) {
-      c16 = false;
-      c14 = true;
+      c18 = false;
+      c16 = true;
       c5 = undefined;
-      c15 = false;
+      c17 = false;
     }
   }
 };
 const notifSettingsProtoStore = new NotifSettingsProtoStore(DispatcherDefault, obj);
-const result = size.fileFinishedImporting("modules/notifications/settings/NotifSettingsProtoStore.tsx");
+let result = size.fileFinishedImporting("modules/notifications/settings/NotifSettingsProtoStore.tsx");
 
 export default notifSettingsProtoStore;
 export function createPendingEdit(arg0) {
@@ -716,7 +847,7 @@ export function createPendingEdit(arg0) {
   DeclarativeSettings = notification_settings.DeclarativeSettings;
   num = arg0;
   if (arg0 == null) {
-    const versions = closure_9.versions;
+    const versions = closure_11.versions;
     let dataVersion;
     if (versions != null) {
       dataVersion = versions.dataVersion;

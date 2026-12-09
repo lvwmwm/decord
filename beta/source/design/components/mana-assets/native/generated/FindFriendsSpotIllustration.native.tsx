@@ -1,26 +1,26 @@
-// Module ID: 13750
-// Function ID: 13751
+// Module ID: 13615
+// Function ID: 13616
 // Name: FindFriendsSpotIllustration
-// Dependencies: [19, 21, 13751, 13752, 13753, 7319, 5788, 2]
+// Dependencies: [19, 21, 13616, 13617, 13618, 6900, 5904, 2]
 // Exports: FindFriendsSpotIllustration
 
-// Module 13750 (FindFriendsSpotIllustration)
+// Module 13615 (FindFriendsSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7319 */;
-import _modDef13751 from "module_13751" /* 13751 */;
-import _modDef13752 from "module_13752" /* 13752 */;
-import _modDef13753 from "module_13753" /* 13753 */;
+import react_native from "react-native" /* 6900 */;
+import _modDef13616 from "module_13616" /* 13616 */;
+import _modDef13617 from "module_13617" /* 13617 */;
+import _modDef13618 from "module_13618" /* 13618 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef13751 };
+let obj2 = { uri: _modDef13616 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef13752 };
+let obj3 = { uri: _modDef13617 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef13753 };
-({ uri: _modDef13753 });
+obj[3] = { uri: _modDef13618 };
+({ uri: _modDef13618 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/FindFriendsSpotIllustration.native.tsx");
 

@@ -1,42 +1,26 @@
-// Module ID: 9433
-// Function ID: 9434
+// Module ID: 10288
+// Function ID: 10289
 // Name: PremiumPerkCard
-// Dependencies: [19, 17, 1390, 1071, 21, 5707, 9434, 2175, 9435, 9436, 8167, 6438, 1112, 9438, 9439, 9440, 9441, 9442, 9443, 9444, 9445, 9446, 9447, 9448, 9449, 9450, 9451, 9452, 9453, 9454, 5692, 2189, 5101, 575, 5788, 9455, 5699, 2]
+// Dependencies: [19, 17, 1391, 1071, 21, 5729, 10289, 2179, 10290, 10291, 8204, 7637, 1113, 10293, 10342, 5708, 2194, 5186, 575, 10083, 5904, 10343, 5722, 2]
 // Exports: default, usePerkCardHeight, usePremiumPerkCard
 
-// Module 9433 (PremiumPerkCard)
+// Module 10288 (PremiumPerkCard)
 import nativeDefault from "native" /* 575 */;
-import intl38 from "intl" /* 1112 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import components_Button_Button from "components/Button/Button" /* 5699 */;
-import useFontScale from "useFontScale" /* 5707 */;
-import FastImageDefault from "FastImage" /* 5788 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
-import openUserSettings from "openUserSettings" /* 8167 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9438 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 9439 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 9440 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 9441 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 9442 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 9443 */;
-import AssetRegistryDefault7 from "AssetRegistry" /* 9444 */;
-import AssetRegistryDefault8 from "AssetRegistry" /* 9445 */;
-import AssetRegistryDefault9 from "AssetRegistry" /* 9446 */;
-import AssetRegistryDefault10 from "AssetRegistry" /* 9447 */;
-import AssetRegistryDefault11 from "AssetRegistry" /* 9448 */;
-import AssetRegistryDefault12 from "AssetRegistry" /* 9449 */;
-import AssetRegistryDefault13 from "AssetRegistry" /* 9450 */;
-import AssetRegistryDefault14 from "AssetRegistry" /* 9451 */;
-import AssetRegistryDefault15 from "AssetRegistry" /* 9452 */;
-import AssetRegistryDefault16 from "AssetRegistry" /* 9453 */;
-import _modDef9454 from "module_9454" /* 9454 */;
-import PillTextDefault from "PillText" /* 9455 */;
+import intl38 from "intl" /* 1113 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import useFontScale from "useFontScale" /* 5729 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
+import openUserSettings from "openUserSettings" /* 8204 */;
+import _modDef10342 from "module_10342" /* 10342 */;
+import PillTextDefault from "PillText" /* 10343 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -46,7 +30,7 @@ let hasOwnProperty;
 let metroImportAll;
 let metroImportDefault;
 let tmp12;
-const HelpdeskUtilsDefault = tmp12(2189);
+const HelpdeskUtilsDefault = tmp12(2194);
 ({ View: closure_4, ScrollView: hasOwnProperty } = react_native);
 const PremiumTypes = PremiumConstants.PremiumTypes;
 ({ HelpdeskArticles: metroImportDefault, UserSettingsSections: metroImportAll } = Constants);
@@ -98,7 +82,7 @@ export default function PremiumPerkCard(variant) {
   let title;
   let titleStyle;
   let tmp10;
-  let tmp20;
+  let tmp19;
   ({ description, bodyComponent, headerComponent, imageSrc, imageStyle, buttonOnPress, cta } = variant);
   ({ style, title, titleStyle } = variant);
   if (cta === undefined) {
@@ -116,23 +100,31 @@ export default function PremiumPerkCard(variant) {
   obj = useFontScale;
   const tmp9 = obj.useFontScale() > 1 ? frozen[NARROW].scaledFontHeight : frozen[NARROW].height;
   if (null != imageSrc) {
-    let tmp15;
-    if (null != imageOverlayText) {
-      const obj3 = { style: items, source: imageSrc };
-      items = [tmp4.image, imageStyle];
-      const obj2 = { style: tmp4.imageContainer, children: items1 };
-      items1 = [React4(FastImageDefault, obj3), ];
-      const obj4 = { style: tmp4.imageOverlayTextContainer, children: React4(Text, obj5) };
-      obj5 = { style: tmp4.imageOverlayText, variant: "body-md/semibold", children: imageOverlayText.toUpperCase() };
-      Text = tmp6(5692).Text;
-      items1[1] = React4(React3, obj4);
-      tmp15 = authStore(React3, obj2);
-    } else {
-      const obj6 = { style: items2, source: imageSrc };
-      items2 = [tmp4.image, imageStyle];
-      tmp15 = React4(FastImageDefault, obj6);
+    if (typeof imageSrc === "object") {
+      let tmp15;
+      let tmp16;
+      if ("placeholder" in imageSrc) {
+        const obj2 = { image: imageSrc, style: items };
+        items = [tmp4.image, imageStyle];
+        tmp15 = React4(tmp6(10083).PremiumImage, obj2);
+        tmp16 = React4;
+      }
+      let tmp18 = tmp15;
+      if (null != imageOverlayText) {
+        const obj3 = { style: tmp4.imageContainer, children: items1 };
+        items1 = [tmp15, ];
+        const obj4 = { style: tmp4.imageOverlayTextContainer, children: tmp16(Text, obj5) };
+        obj5 = { style: tmp4.imageOverlayText, variant: "body-md/semibold", children: imageOverlayText.toUpperCase() };
+        Text = tmp6(5708).Text;
+        items1[1] = tmp16(React3, obj4);
+        tmp18 = authStore(React3, obj3);
+      }
+      tmp10 = tmp18;
     }
-    tmp10 = tmp15;
+    const obj6 = { style: items2, source: imageSrc };
+    items2 = [tmp4.image, imageStyle];
+    tmp15 = React4(FastImageDefault, obj6);
+    tmp16 = React4;
   } else {
     tmp10 = null;
     if (null != headerComponent) {
@@ -142,42 +134,42 @@ export default function PremiumPerkCard(variant) {
   }
   if (null != description) {
     const obj8 = { variant: "body-sm/normal", children: description };
-    tmp20 = React4(tmp6(5692).Text, obj8);
+    tmp19 = React4(tmp6(5708).Text, obj8);
   } else {
-    tmp20 = null;
+    tmp19 = null;
     if (null != bodyComponent) {
-      tmp20 = bodyComponent;
+      tmp19 = bodyComponent;
     }
   }
   const items3 = [tmp4.container, , ];
-  let tmp24 = WIDE === tmp5.NARROW;
-  const tmp22 = authStore;
-  if (tmp24) {
-    tmp24 = { height: tmp9 };
+  let tmp23 = WIDE === tmp5.NARROW;
+  const tmp21 = authStore;
+  if (tmp23) {
+    tmp23 = { height: tmp9 };
     const obj9 = { height: tmp9 };
   }
   const obj10 = { style: items3, children: items4 };
-  items3[1] = tmp24;
+  items3[1] = tmp23;
   items3[2] = style;
-  let tmp25 = null != pillText;
-  if (tmp25) {
+  let tmp24 = null != pillText;
+  if (tmp24) {
     const obj11 = { pillText, style: tmp4.pillTextContainer };
-    tmp25 = React4(PillTextDefault, obj11);
+    tmp24 = React4(PillTextDefault, obj11);
   }
-  items4 = [tmp25, tmp10, , , ];
+  items4 = [tmp24, tmp10, , , ];
   const obj12 = { style: items5, variant: "heading-lg/semibold", accessibilityRole: "header", children: title };
   items5 = [tmp4.title, titleStyle];
   items4[2] = React4(Text_Text.Text, obj12);
-  const obj13 = { style: tmp4.description, children: tmp20 };
+  const obj13 = { style: tmp4.description, children: tmp19 };
   items4[3] = React4(hasOwnProperty, obj13);
-  let tmp28Result = null != buttonOnPress;
-  if (tmp28Result) {
+  let tmp27Result = null != buttonOnPress;
+  if (tmp27Result) {
     const obj14 = { style: tmp4.button, children: React4(components_Button_Button.Button, obj15) };
     obj15 = { size: "sm", variant: "secondary", text: cta, onPress: buttonOnPress };
-    tmp28Result = tmp28(tmp23, obj14);
+    tmp27Result = tmp27(tmp22, obj14);
   }
-  items4[4] = tmp28Result;
-  return tmp22(React3, obj10);
+  items4[4] = tmp27Result;
+  return tmp21(React3, obj10);
 };
 export const PerkCardTypes = { CUSTOM_PROFILE: "customProfile", CLIENT_THEMES: "clientThemes", SERVER_BOOSTS: "serverBoosts", GREYED_SERVER_BOOSTS: "greyServerBoosts", CUSTOM_APP_ICONS: "customAppIcons", EMOJI: "emoji", CUSTOM_SOUNDS: "customSounds", STICKER: "sticker", EARLY_ACCESS: "earlyAccess", MEMBER_PRICING: "memberPricing", LARGE_UPLOADS: "largeUploads", HD_VIDEO: "hdVideo", SUPER_REACTIONS: "superReactions", ENTRACE_SOUNDS: "entranceSounds", BADGE: "badge", GREYED_BADGE: "greyBadge", XBOX_GAME_PASS: "xboxGamePass" };
 export { PerkCardVariant };
@@ -248,17 +240,17 @@ export function usePremiumPerkCard() {
   let subscriptionPlansLoaded;
   let tmp12Result;
   const tmp = subscriptionPlansLoaded;
-  let obj = subscriptionPlansLoaded(9434);
+  let obj = subscriptionPlansLoaded(10289);
   subscriptionPlansLoaded = obj.useSubscriptionPlansLoaded();
-  let obj2 = subscriptionPlansLoaded(2175);
+  let obj2 = subscriptionPlansLoaded(2179);
   const maxFileSizeForPremiumType = obj2.getMaxFileSizeForPremiumType(PremiumTypes.TIER_2);
-  let obj3 = subscriptionPlansLoaded(9435);
+  let obj3 = subscriptionPlansLoaded(10290);
   const isUserEligibleForThirdPartyPerks = obj3.useIsUserEligibleForThirdPartyPerks();
   let state;
   if (isUserEligibleForThirdPartyPerks != null) {
     state = isUserEligibleForThirdPartyPerks.state;
   }
-  const UPSELL = tmp(9436).ThirdPartyPerkClaimState.UPSELL;
+  const UPSELL = tmp(10291).ThirdPartyPerkClaimState.UPSELL;
   const callback = react.useCallback(() => {
     const obj2 = { screen: constants.COLLECTIBLES_SHOP, params: { analyticsSource: AnalyticsLocationDefault.PREMIUM_MARKETING_PERK_CARD } };
     const obj = subscriptionPlansLoaded(dependencyMap[10]);
@@ -284,75 +276,75 @@ export function usePremiumPerkCard() {
     obj.openUserSettings(obj2);
   }, items);
   const obj4 = { customProfile: obj5, clientThemes: obj6, serverBoosts: obj7, greyServerBoosts: obj8, customAppIcons: obj9, emoji: obj10, customSounds: obj11, sticker: obj12, earlyAccess: obj13, memberPricing: obj14, largeUploads: obj15, hdVideo: obj16, superReactions: obj17, entranceSounds: obj18, badge: obj19, greyBadge: obj20, xboxGamePass: obj21 };
-  obj5 = { title: intl.string(tmp(1112).t.KcyDwF), description: intl2.string(tmp(1112).t.Mt3U1W), imageSrc: AssetRegistryDefault, buttonOnPress: callback1 };
+  obj5 = { title: intl.string(tmp(1113).t.KcyDwF), description: intl2.string(tmp(1113).t.Mt3U1W), imageSrc: tmp(10293).PremiumPerkImages.customProfile, buttonOnPress: callback1 };
   const callback4 = react.useCallback(() => {
     const obj = subscriptionPlansLoaded(dependencyMap[10]);
     const obj2 = { screen: constants.APP_ICONS };
     obj.openUserSettings(obj2);
   }, []);
-  intl = tmp(1112).intl;
-  intl2 = tmp(1112).intl;
-  obj6 = { title: intl3.string(tmp(1112).t.kWM48G), description: intl4.string(tmp(1112).t.CjRASJ), imageSrc: AssetRegistryDefault2, buttonOnPress: callback2 };
-  intl3 = tmp(1112).intl;
-  intl4 = tmp(1112).intl;
-  obj7 = { title: intl5.string(tmp(1112).t["NyDu/6"]), description: intl6.string(tmp(1112).t["4pEwXL"]), imageSrc: AssetRegistryDefault3, buttonOnPress: callback3 };
-  intl5 = tmp(1112).intl;
-  intl6 = tmp(1112).intl;
-  obj8 = { title: intl7.string(tmp(1112).t["NyDu/6"]), description: intl8.string(tmp(1112).t["4pEwXL"]), imageSrc: AssetRegistryDefault4, imageOverlayText: intl9.string(tmp(1112).t["/VzCKE"]) };
-  intl7 = tmp(1112).intl;
-  intl8 = tmp(1112).intl;
-  intl9 = tmp(1112).intl;
-  obj9 = { title: intl10.string(tmp(1112).t.OuItFi), description: intl11.string(tmp(1112).t.mPyrE6), imageSrc: AssetRegistryDefault5, buttonOnPress: callback4 };
-  intl10 = tmp(1112).intl;
-  intl11 = tmp(1112).intl;
-  obj10 = { title: intl12.string(tmp(1112).t["R2IV/Q"]), description: intl13.string(tmp(1112).t.R5Xag2), imageSrc: AssetRegistryDefault6 };
-  intl12 = tmp(1112).intl;
-  intl13 = tmp(1112).intl;
-  obj11 = { title: intl14.string(tmp(1112).t.LWsArT), description: intl15.string(tmp(1112).t["4lSyCY"]), imageSrc: AssetRegistryDefault7 };
-  intl14 = tmp(1112).intl;
-  intl15 = tmp(1112).intl;
-  obj12 = { title: intl16.string(tmp(1112).t.tzdIwI), description: intl17.string(tmp(1112).t.hJG8ZN), imageSrc: AssetRegistryDefault8 };
-  intl16 = tmp(1112).intl;
-  intl17 = tmp(1112).intl;
-  obj13 = { title: intl18.string(tmp(1112).t.EYxi0o), description: intl19.string(tmp(1112).t.M9AIt1), imageSrc: AssetRegistryDefault9 };
-  intl18 = tmp(1112).intl;
-  intl19 = tmp(1112).intl;
-  obj14 = { title: intl20.string(tmp(1112).t["H4/NBN"]), description: intl21.string(tmp(1112).t.wo3D3T), imageSrc: AssetRegistryDefault10, buttonOnPress: callback };
-  intl20 = tmp(1112).intl;
-  intl21 = tmp(1112).intl;
-  obj15 = { title: intl22.formatToPlainString(tmp(1112).t.jqhAdL, { premiumMaxSize: maxFileSizeForPremiumType }), description: intl23.formatToPlainString(tmp(1112).t["HI+cfm"], { premiumMaxSize: maxFileSizeForPremiumType }), imageSrc: AssetRegistryDefault11 };
-  intl22 = tmp(1112).intl;
-  intl23 = tmp(1112).intl;
-  obj16 = { title: intl24.string(tmp(1112).t.RSXQYO), description: intl25.string(tmp(1112).t.ymCPxp), imageSrc: AssetRegistryDefault12 };
-  intl24 = tmp(1112).intl;
-  intl25 = tmp(1112).intl;
-  obj17 = { title: intl26.string(tmp(1112).t["6S7kO7"]), description: intl27.string(tmp(1112).t.A0U9fk), imageSrc: AssetRegistryDefault13 };
-  intl26 = tmp(1112).intl;
-  intl27 = tmp(1112).intl;
-  obj18 = { title: intl28.string(tmp(1112).t["f4M+H9"]), description: intl29.string(tmp(1112).t["7ZCYvC"]), imageSrc: AssetRegistryDefault14 };
-  intl28 = tmp(1112).intl;
-  intl29 = tmp(1112).intl;
-  obj19 = { title: intl30.string(tmp(1112).t.dcFfSJ), description: intl31.string(tmp(1112).t["37MFFq"]), imageSrc: AssetRegistryDefault15 };
-  intl30 = tmp(1112).intl;
-  intl31 = tmp(1112).intl;
-  obj20 = { title: intl32.string(tmp(1112).t.dcFfSJ), description: intl33.string(tmp(1112).t["37MFFq"]), imageSrc: AssetRegistryDefault16, imageOverlayText: intl34.string(tmp(1112).t["/VzCKE"]) };
-  intl32 = tmp(1112).intl;
-  intl33 = tmp(1112).intl;
-  intl34 = tmp(1112).intl;
-  obj21 = { title: intl35.string(tmp(1112).t.aJE9i1), imageSrc: { uri: _modDef9454 }, imageStyle: { aspectRatio: 1.9789473684210526 }, imageOverlayText: stringResult, bodyComponent: closure_9(Text, obj23) };
-  intl35 = tmp(1112).intl;
+  intl = tmp(1113).intl;
+  intl2 = tmp(1113).intl;
+  obj6 = { title: intl3.string(tmp(1113).t.kWM48G), description: intl4.string(tmp(1113).t.CjRASJ), imageSrc: tmp(10293).PremiumPerkImages.clientTheme, buttonOnPress: callback2 };
+  intl3 = tmp(1113).intl;
+  intl4 = tmp(1113).intl;
+  obj7 = { title: intl5.string(tmp(1113).t["NyDu/6"]), description: intl6.string(tmp(1113).t["4pEwXL"]), imageSrc: tmp(10293).PremiumPerkImages.serverBoosts, buttonOnPress: callback3 };
+  intl5 = tmp(1113).intl;
+  intl6 = tmp(1113).intl;
+  obj8 = { title: intl7.string(tmp(1113).t["NyDu/6"]), description: intl8.string(tmp(1113).t["4pEwXL"]), imageSrc: tmp(10293).PremiumPerkImages.greyServerBoosts, imageOverlayText: intl9.string(tmp(1113).t["/VzCKE"]) };
+  intl7 = tmp(1113).intl;
+  intl8 = tmp(1113).intl;
+  intl9 = tmp(1113).intl;
+  obj9 = { title: intl10.string(tmp(1113).t.OuItFi), description: intl11.string(tmp(1113).t.mPyrE6), imageSrc: tmp(10293).PremiumPerkImages.customIcons, buttonOnPress: callback4 };
+  intl10 = tmp(1113).intl;
+  intl11 = tmp(1113).intl;
+  obj10 = { title: intl12.string(tmp(1113).t["R2IV/Q"]), description: intl13.string(tmp(1113).t.R5Xag2), imageSrc: tmp(10293).PremiumPerkImages.emoji };
+  intl12 = tmp(1113).intl;
+  intl13 = tmp(1113).intl;
+  obj11 = { title: intl14.string(tmp(1113).t.LWsArT), description: intl15.string(tmp(1113).t["4lSyCY"]), imageSrc: tmp(10293).PremiumPerkImages.customSounds };
+  intl14 = tmp(1113).intl;
+  intl15 = tmp(1113).intl;
+  obj12 = { title: intl16.string(tmp(1113).t.tzdIwI), description: intl17.string(tmp(1113).t.hJG8ZN), imageSrc: tmp(10293).PremiumPerkImages.sticker };
+  intl16 = tmp(1113).intl;
+  intl17 = tmp(1113).intl;
+  obj13 = { title: intl18.string(tmp(1113).t.EYxi0o), description: intl19.string(tmp(1113).t.M9AIt1), imageSrc: tmp(10293).PremiumPerkImages.earlyAccess };
+  intl18 = tmp(1113).intl;
+  intl19 = tmp(1113).intl;
+  obj14 = { title: intl20.string(tmp(1113).t["H4/NBN"]), description: intl21.string(tmp(1113).t.wo3D3T), imageSrc: tmp(10293).PremiumPerkImages.memberPricing, buttonOnPress: callback };
+  intl20 = tmp(1113).intl;
+  intl21 = tmp(1113).intl;
+  obj15 = { title: intl22.formatToPlainString(tmp(1113).t.jqhAdL, { premiumMaxSize: maxFileSizeForPremiumType }), description: intl23.formatToPlainString(tmp(1113).t["HI+cfm"], { premiumMaxSize: maxFileSizeForPremiumType }), imageSrc: tmp(10293).PremiumPerkImages.largeUploads };
+  intl22 = tmp(1113).intl;
+  intl23 = tmp(1113).intl;
+  obj16 = { title: intl24.string(tmp(1113).t.RSXQYO), description: intl25.string(tmp(1113).t.ymCPxp), imageSrc: tmp(10293).PremiumPerkImages.hdVideo };
+  intl24 = tmp(1113).intl;
+  intl25 = tmp(1113).intl;
+  obj17 = { title: intl26.string(tmp(1113).t["6S7kO7"]), description: intl27.string(tmp(1113).t.A0U9fk), imageSrc: tmp(10293).PremiumPerkImages.superReaction };
+  intl26 = tmp(1113).intl;
+  intl27 = tmp(1113).intl;
+  obj18 = { title: intl28.string(tmp(1113).t["f4M+H9"]), description: intl29.string(tmp(1113).t["7ZCYvC"]), imageSrc: tmp(10293).PremiumPerkImages.entranceSounds };
+  intl28 = tmp(1113).intl;
+  intl29 = tmp(1113).intl;
+  obj19 = { title: intl30.string(tmp(1113).t.dcFfSJ), description: intl31.string(tmp(1113).t["37MFFq"]), imageSrc: tmp(10293).PremiumPerkImages.badge };
+  intl30 = tmp(1113).intl;
+  intl31 = tmp(1113).intl;
+  obj20 = { title: intl32.string(tmp(1113).t.dcFfSJ), description: intl33.string(tmp(1113).t["37MFFq"]), imageSrc: tmp(10293).PremiumPerkImages.greyBadge, imageOverlayText: intl34.string(tmp(1113).t["/VzCKE"]) };
+  intl32 = tmp(1113).intl;
+  intl33 = tmp(1113).intl;
+  intl34 = tmp(1113).intl;
+  obj21 = { title: intl35.string(tmp(1113).t.aJE9i1), imageSrc: { uri: _modDef10342 }, imageStyle: { aspectRatio: 1.9789473684210526 }, imageOverlayText: stringResult, bodyComponent: closure_9(Text, obj23) };
+  intl35 = tmp(1113).intl;
   stringResult = null;
-  ({ uri: _modDef9454 });
+  ({ uri: _modDef10342 });
   if (state === UPSELL) {
-    const intl36 = tmp(1112).intl;
-    stringResult = intl36.string(tmp(1112).t["/VzCKE"]);
+    const intl36 = tmp(1113).intl;
+    stringResult = intl36.string(tmp(1113).t["/VzCKE"]);
   }
   obj23 = { variant: "body-sm/normal", children: format(prop, obj24) };
-  Text = tmp(5692).Text;
-  const intl37 = tmp(1112).intl;
+  Text = tmp(5708).Text;
+  const intl37 = tmp(1113).intl;
   format = intl37.format;
   obj24 = { termsLink: tmp12Result.getArticleURL(NITRO_2_POINT_0.NITRO_2_POINT_0) };
-  prop = tmp(1112).t["9Wv+8h"];
+  prop = tmp(1113).t["9Wv+8h"];
   tmp12Result = HelpdeskUtilsDefault;
   return obj4;
 }

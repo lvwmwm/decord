@@ -1,16 +1,16 @@
-// Module ID: 9501
-// Function ID: 9502
+// Module ID: 9483
+// Function ID: 9484
 // Name: VirtualCurrencyActionCreators
-// Dependencies: [5, 6418, 1071, 3, 572, 1286, 5850, 9371, 1243, 2]
+// Dependencies: [5, 6574, 1071, 3, 572, 1287, 5861, 9484, 1244, 2]
 // Exports: fetchVirtualCurrencyTotalRedeemed, redeemVirtualCurrencyForSKU, setBalancePillOverlay
 
-// Module 9501 (VirtualCurrencyActionCreators)
+// Module 9483 (VirtualCurrencyActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SKUStore from "SKUStore" /* 6418 */;
+import SKUStore from "SKUStore" /* 6574 */;
 import size from "module_2" /* 2 */;
 
 let applicationId, checkout_session_id, closure_2;

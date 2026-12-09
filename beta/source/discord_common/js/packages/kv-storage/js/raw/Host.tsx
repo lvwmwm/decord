@@ -1,10 +1,10 @@
-// Module ID: 4988
-// Function ID: 4989
+// Module ID: 5073
+// Function ID: 5074
 // Name: Host
-// Dependencies: [5, 4989, 4981, 2]
+// Dependencies: [5, 5074, 5066, 2]
 
-// Module 4988 (Host)
-import _mod4981 from "module_4981" /* 4981 */;
+// Module 5073 (Host)
+import _mod5066 from "module_5066" /* 5066 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -20,7 +20,7 @@ class Host {
     const Runtime = require("Runtime").Runtime;
     return Runtime.executeAsync("database_open", async (arg0) => {
       let flag;
-      const KV_RAW = _mod4981.KV_RAW;
+      const KV_RAW = _mod5066.KV_RAW;
       const obj = { database, invalidateDisabledHandles: flag };
       flag = undefined;
       const databaseOpen = KV_RAW.databaseOpen;
@@ -35,7 +35,7 @@ class Host {
   }
   static openSyncUnsafe(database, invalidateDisabledHandles) {
     let flag;
-    const KV_RAW = _mod4981.KV_RAW;
+    const KV_RAW = _mod5066.KV_RAW;
     const obj = { database, invalidateDisabledHandles: flag };
     flag = undefined;
     const databaseOpen = KV_RAW.databaseOpen;
@@ -51,7 +51,7 @@ class Host {
     _require = database;
     const Runtime = require("Runtime").Runtime;
     return Runtime.executeAsync("database_delete", async (arg0) => {
-      const KV_RAW = _mod4981.KV_RAW;
+      const KV_RAW = _mod5066.KV_RAW;
       const obj = { database };
       return KV_RAW.databaseDelete(arg0, obj);
     });
@@ -73,21 +73,21 @@ class Host {
     _require = aggressive;
     const Runtime = require("Runtime").Runtime;
     return Runtime.executeAsync("database_optimize", async (arg0) => {
-      const KV_RAW = _mod4981.KV_RAW;
+      const KV_RAW = _mod5066.KV_RAW;
       const obj = { aggressive };
       return KV_RAW.databaseOptimize(arg0, obj);
     });
   }
   static raise(arg0) {
-    const KV_RAW = _mod4981.KV_RAW;
+    const KV_RAW = _mod5066.KV_RAW;
     KV_RAW.raise(arg0);
   }
   static malformedValueCount() {
-    const KV_RAW = _mod4981.KV_RAW;
+    const KV_RAW = _mod5066.KV_RAW;
     return KV_RAW.malformedValueCount();
   }
   static malformedEntryCount() {
-    const KV_RAW = _mod4981.KV_RAW;
+    const KV_RAW = _mod5066.KV_RAW;
     return KV_RAW.malformedEntryCount();
   }
 }

@@ -1,14 +1,14 @@
-// Module ID: 17167
-// Function ID: 17168
+// Module ID: 17525
+// Function ID: 17526
 // Name: NotificationsSetting
-// Dependencies: [1071, 12030, 1112, 8656, 15919, 17168, 2]
+// Dependencies: [1071, 11776, 1113, 9193, 16258, 17526, 2]
 
-// Module 17167 (NotificationsSetting)
+// Module 17525 (NotificationsSetting)
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1112 */;
-import BellIcon from "BellIcon" /* 8656 */;
-import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 15919 */;
-import SettingBuilders from "SettingBuilders" /* 12030 */;
+import intl2 from "intl" /* 1113 */;
+import BellIcon from "BellIcon" /* 9193 */;
+import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16258 */;
+import SettingBuilders from "SettingBuilders" /* 11776 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,27 +1,27 @@
-// Module ID: 11694
-// Function ID: 11695
+// Module ID: 14765
+// Function ID: 14766
 // Name: UnlockWithNitroButton
-// Dependencies: [19, 9162, 6387, 1073, 21, 504, 9171, 11695, 1112, 5700, 5692, 9696, 2]
+// Dependencies: [19, 5986, 8298, 1073, 21, 504, 8545, 14766, 1113, 5723, 5708, 8688, 2]
 // Exports: UnlockWithNitroButton
 
-// Module 11694 (UnlockWithNitroButton)
+// Module 14765 (UnlockWithNitroButton)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
-import premium_ProductIds from "premium/ProductIds" /* 9171 */;
-import useOpenNitroSubscribeActionSheetDefault from "useOpenNitroSubscribeActionSheet" /* 11695 */;
+import ProductIds from "ProductIds" /* 8545 */;
+import useOpenNitroSubscribeActionSheetDefault from "useOpenNitroSubscribeActionSheet" /* 14766 */;
 import react from "react" /* 19 */;
-import IAPStore from "IAPStore" /* 9162 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 6387 */;
+import IAPStore from "IAPStore" /* 5986 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8298 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
 
 let tmp;
-const intl2 = tmp(1112);
-const Text_Text = tmp(5692);
-const BaseTextButton2 = tmp(5700);
-const NitroWheelIcon = tmp(9696);
+const intl2 = tmp(1113);
+const Text_Text = tmp(5708);
+const BaseTextButton2 = tmp(5723);
+const NitroWheelIcon = tmp(8688);
 const ShopCtaEnum = CollectiblesShopConstants.ShopCtaEnum;
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/collectibles/native/UnlockWithNitroButton.tsx");
@@ -42,7 +42,7 @@ export function UnlockWithNitroButton(shouldShrink) {
   const items = [CollectiblesPurchaseStore, IAPStore];
   const obj = get_initialized;
   const stateFromStores = obj.useStateFromStores(items, () => {
-    const isPurchasingProductResult = null != isClaiming.isClaiming || purchasingProduct.isPurchasingProduct(premium_ProductIds.ProductIds.GENERIC_CONSUMABLE);
+    const isPurchasingProductResult = null != isClaiming.isClaiming || purchasingProduct.isPurchasingProduct(ProductIds.ProductIds.GENERIC_CONSUMABLE);
     return isPurchasingProductResult;
   });
   importDefault = useOpenNitroSubscribeActionSheetDefault();

@@ -1,21 +1,21 @@
-// Module ID: 7551
-// Function ID: 7552
+// Module ID: 7581
+// Function ID: 7582
 // Name: DropdownOptionsActionSheet
-// Dependencies: [19, 17, 6941, 7513, 1391, 21, 5101, 563, 7546, 1414, 6217, 5692, 7552, 1630, 5315, 7565, 1112, 5329, 5333, 1187, 5699, 2]
+// Dependencies: [19, 17, 6064, 7412, 1392, 21, 5186, 563, 7576, 1416, 6816, 5708, 7582, 1633, 5617, 7595, 1113, 7596, 6939, 1188, 5722, 2]
 // Exports: default
 
-// Module 7551 (DropdownOptionsActionSheet)
+// Module 7581 (DropdownOptionsActionSheet)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
-import intl4 from "intl" /* 1112 */;
-import EmojiConstants from "EmojiConstants" /* 1391 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+import intl4 from "intl" /* 1113 */;
+import EmojiConstants from "EmojiConstants" /* 1392 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
 import react from "react" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6941 */;
-import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7513 */;
+import EmojiStore from "EmojiStore" /* 6064 */;
+import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7412 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -142,14 +142,14 @@ export default function DropdownOptionsActionSheet(arg0) {
     return null;
   } else {
     const obj3 = { title: intl.string(intl4.t.E2ICbC) };
-    const BottomSheetTitleHeader = tmp3(7565).BottomSheetTitleHeader;
-    intl = tmp3(1112).intl;
+    const BottomSheetTitleHeader = tmp3(7595).BottomSheetTitleHeader;
+    intl = tmp3(1113).intl;
     const obj4 = { scrollable: true, header: closure_8(BottomSheetTitleHeader, obj3), children: closure_9(BottomSheetScrollView, obj5) };
     closure_8(BottomSheetTitleHeader, obj3);
-    const BottomSheet = tmp3(5329).BottomSheet;
+    const BottomSheet = tmp3(7596).BottomSheet;
     obj5 = { contentContainerStyle: obj6, children: items2 };
     obj6 = { paddingBottom: bottom };
-    BottomSheetScrollView = tmp3(5333).BottomSheetScrollView;
+    BottomSheetScrollView = tmp3(6939).BottomSheetScrollView;
     const obj7 = {
       accessibilityRole: "radiogroup",
       accessibilityLabel: intl2.string(intl4.t.E2ICbC),
@@ -158,14 +158,14 @@ export default function DropdownOptionsActionSheet(arg0) {
           return metroImportAll(DropdownOptionRow, obj, option.id);
         })
     };
-    const CardSection = tmp3(1187).CardSection;
-    intl2 = tmp3(1112).intl;
+    const CardSection = tmp3(1188).CardSection;
+    intl2 = tmp3(1113).intl;
     options = stateFromStores.options;
     items2 = [closure_8(CardSection, obj7), ];
     const obj8 = { style: tmp.closeButtonWrapper, children: closure_8(Button, obj9) };
     obj9 = { onPress: tmp5, text: intl3.string(intl4.t.cpT0Cq), grow: true };
-    Button = tmp3(5699).Button;
-    intl3 = tmp3(1112).intl;
+    Button = tmp3(5722).Button;
+    intl3 = tmp3(1113).intl;
     items2[1] = closure_8(responses, obj8);
     return closure_8(BottomSheet, obj4);
   }

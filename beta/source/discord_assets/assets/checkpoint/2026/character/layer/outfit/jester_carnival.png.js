@@ -1,8 +1,8 @@
-// Module ID: 6658
-// Function ID: 6659
+// Module ID: 6322
+// Function ID: 6323
 // Dependencies: [2]
 
-// Module 6658
+// Module 6322
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/outfit/jester_carnival.png.js");

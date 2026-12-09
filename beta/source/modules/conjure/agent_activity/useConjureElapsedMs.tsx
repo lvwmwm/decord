@@ -1,10 +1,10 @@
-// Module ID: 18917
-// Function ID: 18918
+// Module ID: 19275
+// Function ID: 19276
 // Name: useConjureElapsedMs
 // Dependencies: [32, 19, 2]
 // Exports: useConjureElapsedMs
 
-// Module 18917 (useConjureElapsedMs)
+// Module 19275 (useConjureElapsedMs)
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

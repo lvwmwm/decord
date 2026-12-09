@@ -1,10 +1,10 @@
 // Module ID: 17323
 // Function ID: 17324
 // Name: AssetRegistry
-// Dependencies: [1118]
+// Dependencies: [1119]
 
 // Module 17323 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1118 */;
+import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9pbnRs", scales: [1], hash: "3adffc9213a038d780795feb55d27139", name: "cs.messages.3adffc9213a038d780795feb55d27139.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/avatars", width: 161, height: 160, scales: [1], hash: "483ce0fdce44b3dc03843ae26158121f", name: "amanda_1", type: "png" });

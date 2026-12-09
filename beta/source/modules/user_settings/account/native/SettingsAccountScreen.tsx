@@ -1,28 +1,28 @@
-// Module ID: 16248
-// Function ID: 16249
+// Module ID: 16598
+// Function ID: 16599
 // Name: SettingsAccountScreen
-// Dependencies: [32, 19, 17, 16249, 9614, 1071, 21, 5101, 575, 1502, 6203, 5788, 16250, 5692, 1112, 5699, 504, 16251, 7373, 6901, 6198, 16252, 12030, 16253, 16256, 5662, 12608, 2]
+// Dependencies: [32, 19, 17, 16599, 8417, 1071, 21, 5186, 575, 1505, 6802, 5904, 16600, 5708, 1113, 5722, 504, 16601, 7275, 5871, 6891, 16602, 11776, 16603, 16606, 5717, 12454, 2]
 
-// Module 16248 (SettingsAccountScreen)
+// Module 16598 (SettingsAccountScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl4 from "intl" /* 1112 */;
-import useMountEffectDefault from "useMountEffect" /* 5662 */;
-import FastImageDefault from "FastImage" /* 5788 */;
-import TableRowGroup from "TableRowGroup" /* 6198 */;
-import WebAuthnActionCreators from "WebAuthnActionCreators" /* 6901 */;
-import MFAUtils from "MFAUtils" /* 7373 */;
-import SettingsConstants from "SettingsConstants" /* 9614 */;
-import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12608 */;
-import AgeNoticeSettingsPredicate from "AgeNoticeSettingsPredicate" /* 16252 */;
-import SettingsAccountHeaderDefault from "SettingsAccountHeader" /* 16253 */;
-import SettingLayoutDefault from "SettingLayout" /* 16256 */;
+import intl4 from "intl" /* 1113 */;
+import useMountEffectDefault from "useMountEffect" /* 5717 */;
+import WebAuthnActionCreators from "WebAuthnActionCreators" /* 5871 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import TableRowGroup from "TableRowGroup" /* 6891 */;
+import MFAUtils from "MFAUtils" /* 7275 */;
+import SettingsConstants from "SettingsConstants" /* 8417 */;
+import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12454 */;
+import AgeNoticeSettingsPredicate from "AgeNoticeSettingsPredicate" /* 16602 */;
+import SettingsAccountHeaderDefault from "SettingsAccountHeader" /* 16603 */;
+import SettingLayoutDefault from "SettingLayout" /* 16606 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import WebAuthnStore from "WebAuthnStore" /* 16249 */;
+import WebAuthnStore from "WebAuthnStore" /* 16599 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -95,7 +95,7 @@ function AccountTwoFALabel() {
   }), 2);
   first = tmp3[0];
   let closure_1 = tmp5;
-  const obj2 = first(16251);
+  const obj2 = first(16601);
   const isUserVerified = obj2.useIsUserVerified();
   const items1 = [tmp3[1], first, isUserVerified];
   const memo = react.useMemo(() => {
@@ -118,9 +118,9 @@ function AccountTwoFALabel() {
   }
   const obj3 = { children: items3 };
   items3 = [tmp11, ];
-  const obj4 = { title: intl.string(tmp(1112).t.fuTmEJ) };
-  const TableRowGroupTitle = tmp(6198).TableRowGroupTitle;
-  intl = tmp(1112).intl;
+  const obj4 = { title: intl.string(tmp(1113).t.fuTmEJ) };
+  const TableRowGroupTitle = tmp(6891).TableRowGroupTitle;
+  intl = tmp(1113).intl;
   items3[1] = closure_10(TableRowGroupTitle, obj4);
   return tmp9(tmp10, obj3);
 }

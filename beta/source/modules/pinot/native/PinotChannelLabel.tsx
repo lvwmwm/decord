@@ -1,19 +1,19 @@
-// Module ID: 11954
-// Function ID: 11955
+// Module ID: 11700
+// Function ID: 11701
 // Name: PinotChannelLabel
-// Dependencies: [19, 17, 21, 5101, 1112, 3583, 11955, 11956, 11961, 2]
+// Dependencies: [19, 17, 21, 5186, 1113, 3626, 11701, 11702, 11707, 2]
 // Exports: PinotChannelLabel, getPinotChannelLabelText
 
-// Module 11954 (PinotChannelLabel)
+// Module 11700 (PinotChannelLabel)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import intl2 from "intl" /* 1112 */;
-import _modDef3583 from "module_3583" /* 3583 */;
-import PinotChannelLabelAnchor from "PinotChannelLabelAnchor" /* 11955 */;
-import useAttachPinotMemberCoachmark from "useAttachPinotMemberCoachmark" /* 11956 */;
-import ChannelHeaderShared from "ChannelHeaderShared" /* 11961 */;
+import intl2 from "intl" /* 1113 */;
+import _modDef3626 from "module_3626" /* 3626 */;
+import PinotChannelLabelAnchor from "PinotChannelLabelAnchor" /* 11701 */;
+import useAttachPinotMemberCoachmark from "useAttachPinotMemberCoachmark" /* 11702 */;
+import ChannelHeaderShared from "ChannelHeaderShared" /* 11707 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;
@@ -26,7 +26,7 @@ const result = size.fileFinishedImporting("modules/pinot/native/PinotChannelLabe
 
 export function getPinotChannelLabelText() {
   const intl = intl2.intl;
-  return intl.string(_modDef3583.uneDIi);
+  return intl.string(_modDef3626.uneDIi);
 }
 export function PinotChannelLabel(arg0) {
   let channel;
@@ -45,7 +45,7 @@ export function PinotChannelLabel(arg0) {
   const obj2 = useAttachPinotMemberCoachmark;
   const attachPinotMemberCoachmark = obj2.useAttachPinotMemberCoachmark(ref1, channel, "bottom");
   const items = [ref];
-  ({ children: intl.string(_modDef3583.uneDIi) });
+  ({ children: intl.string(_modDef3626.uneDIi) });
   const SubtitleText = ChannelHeaderShared.SubtitleText;
   intl = intl2.intl;
   return <View ref={react.useCallback((current) => {

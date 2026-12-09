@@ -1,25 +1,25 @@
-// Module ID: 14543
-// Function ID: 14544
+// Module ID: 14787
+// Function ID: 14788
 // Name: transformMessageAttachments
-// Dependencies: [8283, 1071, 1406, 14129, 6461, 8906, 6864, 1380, 8907, 1112, 12150, 8897, 8875, 8192, 8895, 2]
+// Dependencies: [8347, 1071, 1407, 11485, 5800, 8601, 5802, 1381, 8600, 1113, 12043, 8623, 8845, 6523, 8621, 2]
 // Exports: default
 
-// Module 14543 (transformMessageAttachments)
+// Module 14787 (transformMessageAttachments)
 import Constants from "Constants" /* 1071 */;
-import intl8 from "intl" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import FlagUtils from "FlagUtils" /* 1406 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 6461 */;
-import MediaFormatParamUtils from "MediaFormatParamUtils" /* 6864 */;
-import _modDef8192 from "module_8192" /* 8192 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8283 */;
-import getDisplayFilenameDefault from "getDisplayFilename" /* 8875 */;
-import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8895 */;
-import SuspiciousDownloadUtils from "SuspiciousDownloadUtils" /* 8897 */;
-import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8906 */;
-import sanitizeMediaDimension3 from "sanitizeMediaDimension" /* 8907 */;
-import PlaintextFilePreviewHelpers from "PlaintextFilePreviewHelpers" /* 12150 */;
-import MediaPlaybackFacts from "MediaPlaybackFacts" /* 14129 */;
+import intl8 from "intl" /* 1113 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import FlagUtils from "FlagUtils" /* 1407 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 5800 */;
+import MediaFormatParamUtils from "MediaFormatParamUtils" /* 5802 */;
+import _modDef6523 from "module_6523" /* 6523 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8347 */;
+import sanitizeMediaDimension3 from "sanitizeMediaDimension" /* 8600 */;
+import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8601 */;
+import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8621 */;
+import SuspiciousDownloadUtils from "SuspiciousDownloadUtils" /* 8623 */;
+import getDisplayFilenameDefault from "getDisplayFilename" /* 8845 */;
+import MediaPlaybackFacts from "MediaPlaybackFacts" /* 11485 */;
+import PlaintextFilePreviewHelpers from "PlaintextFilePreviewHelpers" /* 12043 */;
 import size from "module_2" /* 2 */;
 
 const AttachmentType = RowGeneratorConstants.AttachmentType;
@@ -69,7 +69,7 @@ export default function transformMessageAttachments(arg0) {
     let stringResult1;
     let stringResult2;
     let tmp18;
-    let tmp36;
+    let tmp37;
     let uploaderId;
     let uploaderItemId;
     let url;
@@ -108,7 +108,7 @@ export default function transformMessageAttachments(arg0) {
       if (null != width) {
         if (null != height) {
           const obj7 = RowGeneratorUtilsDefault;
-          imageSrc = obj7.getImageSrc(proxy_url, width, height, !dependencyMap);
+          imageSrc = obj7.getImageSrc(proxy_url, width, height, !dependencyMap, hasFlagResult);
         }
         let str4 = "default";
         const tmpResult11 = PlatformUtils;
@@ -163,12 +163,12 @@ export default function transformMessageAttachments(arg0) {
         if (flags == null) {
           flags = 0;
         }
-        let tmp33;
+        let tmp34;
         if (hasFlag2(flags, tmp11.IS_CLIP)) {
           const obj6 = { attachmentTagText: intl.string(intl8.t.gESDiU), attachmentTagIconType: "clip", attachmentTagBackgroundColor: null, attachmentTagTextColor: null };
-          intl = tmp(1112).intl;
+          intl = tmp(1113).intl;
           ({ clipTagBackgroundColor: obj9.attachmentTagBackgroundColor, clipTagTextColor: obj9.attachmentTagTextColor } = closure_9);
-          tmp33 = obj6;
+          tmp34 = obj6;
         }
         let localUri = imageSrc;
         if (null != size2) {
@@ -188,37 +188,37 @@ export default function transformMessageAttachments(arg0) {
           const tmpResult15 = PlaintextFilePreviewHelpers;
           result3 = tmpResult15.isPlaintextPreviewableFile(filename);
         }
-        const size1 = { url: localUri, isSuspiciousDownload: tmp36, textPreviewLabel: stringResult, textPreviewHint: stringResult1, videoUrl: tmp18, filename: getDisplayFilenameDefault(attachment), size: obj13.filesize(size), description, alt: str6.toUpperCase(), altTextHint: intl5.string(intl8.t.fSiQ3A), showDescription: AttachmentType, durationSecs: duration_secs, waveform, width: result1, height: result2, hint: stringResult2, role: string2Result, attachmentType: AUDIO, id, isAnimated: !MessageAttachmentFlags, uploaderId, uploaderItemId, backgroundColor, placeholder, placeholderVersion: placeholder_version, mediaViewerBufferForPlaybackMs: 1000, mediaViewerBufferForPlaybackAfterRebufferMs: 1000, mediaViewerMinBufferMs: 20000, mediaViewerMaxBufferMs: 20000, mediaViewerEnableDecoderFallback: false, mediaViewerEnableAsyncBufferQueueing: true, mediaViewerHttpEngine: str4, srcIsAnimated: hasFlagResult, inlinePlaybackDisabled: isWebPlayerVideoFileResult };
-        tmp36 = null != localUri;
-        if (tmp36) {
+        const size1 = { url: localUri, isSuspiciousDownload: tmp37, textPreviewLabel: stringResult, textPreviewHint: stringResult1, videoUrl: tmp18, filename: getDisplayFilenameDefault(attachment), size: obj13.filesize(size), description, alt: str6.toUpperCase(), altTextHint: intl5.string(intl8.t.fSiQ3A), showDescription: AttachmentType, durationSecs: duration_secs, waveform, width: result1, height: result2, hint: stringResult2, role: string2Result, attachmentType: AUDIO, id, isAnimated: !MessageAttachmentFlags, uploaderId, uploaderItemId, backgroundColor, placeholder, placeholderVersion: placeholder_version, mediaViewerBufferForPlaybackMs: 1000, mediaViewerBufferForPlaybackAfterRebufferMs: 1000, mediaViewerMinBufferMs: 20000, mediaViewerMaxBufferMs: 20000, mediaViewerEnableDecoderFallback: false, mediaViewerEnableAsyncBufferQueueing: true, mediaViewerHttpEngine: str4, srcIsAnimated: hasFlagResult, inlinePlaybackDisabled: isWebPlayerVideoFileResult };
+        tmp37 = null != localUri;
+        if (tmp37) {
           const tmpResult16 = SuspiciousDownloadUtils;
-          tmp36 = null != tmpResult16.isSuspiciousDownload(localUri);
+          tmp37 = null != tmpResult16.isSuspiciousDownload(localUri);
         }
         stringResult = undefined;
         if (result3) {
-          const intl2 = tmp(1112).intl;
-          stringResult = intl2.string(tmp(1112).t["HO/oXl"]);
+          const intl2 = tmp(1113).intl;
+          stringResult = intl2.string(tmp(1113).t["HO/oXl"]);
         }
         stringResult1 = undefined;
         if (result3) {
-          const intl3 = tmp(1112).intl;
-          stringResult1 = intl3.string(tmp(1112).t["0PQYk3"]);
+          const intl3 = tmp(1113).intl;
+          stringResult1 = intl3.string(tmp(1113).t["0PQYk3"]);
         }
-        obj13 = _modDef8192;
-        const intl4 = tmp(1112).intl;
+        obj13 = _modDef6523;
+        const intl4 = tmp(1113).intl;
         str6 = intl4.string(intl8.t.jCV1Tz);
-        intl5 = tmp(1112).intl;
-        const intl6 = tmp(1112).intl;
+        intl5 = tmp(1113).intl;
+        const intl6 = tmp(1113).intl;
         const string = intl6.string;
-        const t = tmp(1112).t;
+        const t = tmp(1113).t;
         if (isVideoFileResult) {
           stringResult2 = string(t["BEWw/7"]);
         } else {
           stringResult2 = string(t.IPzNKE);
         }
-        const intl7 = tmp(1112).intl;
+        const intl7 = tmp(1113).intl;
         const string2 = intl7.string;
-        const t2 = tmp(1112).t;
+        const t2 = tmp(1113).t;
         if (isVideoFileResult) {
           string2Result = string2(t2["/SCpvi"]);
         } else if (tmp14) {
@@ -227,13 +227,13 @@ export default function transformMessageAttachments(arg0) {
           string2Result = string2(t2.fKyfca);
         }
         if (isImageFileResult) {
-          AUDIO = tmp43.IMAGE;
+          AUDIO = tmp44.IMAGE;
         } else if (isVideoFileResult) {
-          AUDIO = tmp43.VIDEO;
+          AUDIO = tmp44.VIDEO;
         } else if (isAudioFileResult) {
-          AUDIO = tmp43.AUDIO;
+          AUDIO = tmp44.AUDIO;
         } else {
-          AUDIO = result3 ? tmp43.PLAINTEXT : tmp43.OTHER;
+          AUDIO = result3 ? tmp44.PLAINTEXT : tmp44.OTHER;
         }
         uploaderId = undefined;
         if (size2 != null) {
@@ -246,7 +246,7 @@ export default function transformMessageAttachments(arg0) {
         const obj8 = { attachment, shouldObscureSpoiler, enabledContentHarmTypeFlags, shouldAgeVerify };
         const tmpResult17 = ExplicitMediaUtils;
         const merged = Object.assign(tmpResult17.getAttachmentObscurityProps(obj8));
-        const merged1 = Object.assign(tmp33);
+        const merged1 = Object.assign(tmp34);
         return size1;
       }
     }

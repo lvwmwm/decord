@@ -1,14 +1,14 @@
-// Module ID: 12159
-// Function ID: 12160
+// Module ID: 12052
+// Function ID: 12053
 // Name: useCanInviteToLinkedGameOrganization
-// Dependencies: [5013, 5007, 5033, 1071, 12158, 504, 2]
+// Dependencies: [5098, 5092, 5118, 1071, 11493, 504, 2]
 // Exports: canInviteToLinkedGameOrganization, default, hasCanInviteRole
 
-// Module 12159 (useCanInviteToLinkedGameOrganization)
+// Module 12052 (useCanInviteToLinkedGameOrganization)
 import Constants from "Constants" /* 1071 */;
-import GuildMemberStore from "GuildMemberStore" /* 5013 */;
-import GuildRoleStore from "GuildRoleStore" /* 5007 */;
-import PermissionStore from "PermissionStore" /* 5033 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import GuildRoleStore from "GuildRoleStore" /* 5092 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,26 +1,26 @@
-// Module ID: 19015
-// Function ID: 19016
+// Module ID: 19376
+// Function ID: 19377
 // Name: SearchBar
-// Dependencies: [19, 17, 4950, 4972, 5043, 1388, 13368, 9077, 9076, 1071, 21, 5101, 1112, 5717, 504, 19012, 5707, 13354, 13385, 5110, 13381, 13362, 8619, 19016, 2]
+// Dependencies: [19, 17, 5035, 5057, 5128, 1389, 13227, 9035, 9034, 1071, 21, 5186, 1113, 5804, 504, 19373, 5729, 13212, 13241, 5195, 13234, 13221, 9162, 19377, 2]
 
-// Module 19015 (SearchBar)
+// Module 19376 (SearchBar)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import intl8 from "intl" /* 1112 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5110 */;
-import TrackingConstants from "TrackingConstants" /* 9076 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 13354 */;
-import TrackingDefault from "Tracking" /* 13381 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13385 */;
+import intl8 from "intl" /* 1113 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5195 */;
+import TrackingConstants from "TrackingConstants" /* 9034 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 13212 */;
+import TrackingDefault from "Tracking" /* 13234 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13241 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import RelationshipStore from "RelationshipStore" /* 5043 */;
-import UserStore from "UserStore" /* 1388 */;
-import SearchQueryStore from "SearchQueryStore" /* 13368 */;
-import SearchConstants from "SearchConstants" /* 9077 */;
-import createStyles from "createStyles" /* 5101 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
+import UserStore from "UserStore" /* 1389 */;
+import SearchQueryStore from "SearchQueryStore" /* 13227 */;
+import SearchConstants from "SearchConstants" /* 9035 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const SearchPlatformUtilsDefault = SearchPlatformUtils;
@@ -218,7 +218,7 @@ const memoResult = react.memo(function SearchBarWithRef(searchContext) {
       const tmp2 = importDefault;
       if (!SearchQueryStore.isAutocompleteVisible(searchContext)) {
         const isInitialSearchQueryResult = SearchQueryStore.isInitialSearchQuery(searchContext);
-        const tmp2Result = tmp2(13354);
+        const tmp2Result = tmp2(13212);
         if (isInitialSearchQueryResult) {
           const initialMessages = tmp2Result.fetchInitialMessages(tmp);
         } else {
@@ -256,7 +256,7 @@ const memoResult = react.memo(function SearchBarWithRef(searchContext) {
       const searchResultsQuery = SearchQueryStore.getSearchResultsQuery(searchContext);
       const tmp6 = importDefault;
       if (queryString !== searchResultsQuery) {
-        const tmp6Result = tmp6(13354);
+        const tmp6Result = tmp6(13212);
         if (tmp11) {
           const initialMessages = tmp6Result.fetchInitialMessages(tmp);
         } else {

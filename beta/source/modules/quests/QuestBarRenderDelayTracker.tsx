@@ -1,15 +1,15 @@
-// Module ID: 9978
-// Function ID: 9979
+// Module ID: 9791
+// Function ID: 9792
 // Name: QuestBarRenderDelayTracker
-// Dependencies: [1071, 5869, 5874, 6936, 1257, 7020, 2]
+// Dependencies: [1071, 5944, 5949, 6059, 1258, 9792, 2]
 
-// Module 9978 (QuestBarRenderDelayTracker)
+// Module 9791 (QuestBarRenderDelayTracker)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5869 */;
-import MetricEvents from "MetricEvents" /* 5874 */;
-import AdCreativeType from "AdCreativeType" /* 6936 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 7020 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5944 */;
+import MetricEvents from "MetricEvents" /* 5949 */;
+import AdCreativeType from "AdCreativeType" /* 6059 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 9792 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

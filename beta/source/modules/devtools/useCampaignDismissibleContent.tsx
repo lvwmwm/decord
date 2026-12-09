@@ -1,17 +1,17 @@
-// Module ID: 17417
-// Function ID: 17418
+// Module ID: 17775
+// Function ID: 17776
 // Name: useCampaignDismissibleContent
-// Dependencies: [32, 5, 19, 1232, 1388, 4941, 4931, 5760, 504, 9270, 2]
+// Dependencies: [32, 5, 19, 1233, 1389, 5026, 5016, 10742, 504, 9609, 2]
 // Exports: default
 
-// Module 17417 (useCampaignDismissibleContent)
-import DismissibleContentTypes from "DismissibleContentTypes" /* 4941 */;
-import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9270 */;
+// Module 17775 (useCampaignDismissibleContent)
+import DismissibleContentTypes from "DismissibleContentTypes" /* 5026 */;
+import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9609 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
-import UserSettingsProtoStore_mod from "UserSettingsProtoStore" /* 1232 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserSettingsProtoStore_mod from "UserSettingsProtoStore" /* 1233 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -174,7 +174,7 @@ export default function useCampaignDismissibleContent(arg0, arg1) {
                         return obj3;
                       } else if (c0 !== ref.current) {
                         c1 = 3;
-                        const obj4 = { value: { v: "isArray" }, done: true };
+                        const obj4 = { value: { v: "fill" }, done: true };
                         return obj4;
                       } else if (closure_1_5.some((content) => content.content === closure_0)) {
                         c2 = 1;
@@ -375,7 +375,7 @@ export default function useCampaignDismissibleContent(arg0, arg1) {
       if (obj.isSnowflakeBoundDismissibleContent(content)) {
         const obj2 = { content, label: tmp, status: campaignPromotionDismissalStatus(tmp2, tmp7) };
         tmp7 = undefined;
-        campaignPromotionDismissalStatus = tmp3(9270).campaignPromotionDismissalStatus;
+        campaignPromotionDismissalStatus = tmp3(9609).campaignPromotionDismissalStatus;
         CampaignDevToolsUtils;
         if (closure_1 != null) {
           tmp7 = closure_1.recurringDismissibleContentStates[content];

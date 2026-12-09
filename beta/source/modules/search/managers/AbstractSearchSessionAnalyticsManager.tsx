@@ -1,16 +1,18 @@
-// Module ID: 13383
-// Function ID: 13384
+// Module ID: 13236
+// Function ID: 13237
 // Name: AbstractSearchSessionAnalyticsManager
-// Dependencies: [1270, 13361, 2]
+// Dependencies: [1271, 13220, 13219, 13237, 2]
 
-// Module 13383 (AbstractSearchSessionAnalyticsManager)
-import SearchUtils from "SearchUtils" /* 13361 */;
+// Module 13236 (AbstractSearchSessionAnalyticsManager)
+import isSupportedSearchContext from "isSupportedSearchContext" /* 13219 */;
+import SearchUtils from "SearchUtils" /* 13220 */;
+import SmartSearchExperiments from "SmartSearchExperiments" /* 13237 */;
 import size from "module_2" /* 2 */;
 
 let set;
 
 let tmp;
-const v1 = tmp(1270);
+const v1 = tmp(1271);
 let result = size.fileFinishedImporting("modules/search/managers/AbstractSearchSessionAnalyticsManager.tsx");
 class AbstractSearchSessionAnalyticsManager {
   constructor() {
@@ -82,14 +84,30 @@ class AbstractSearchSessionAnalyticsManager {
     obj2 = v1;
     setSession(searchContext, obj);
   }
-  initialize(arg0) {
-    let obj2;
-    const items = [arg0, ...HermesBuiltin.copyRestArgs()];
+  initialize(guildId) {
+    let tmp2Result2;
+    const substr = [...arguments].slice();
+    const obj = isSupportedSearchContext;
+    let enabled = obj.isSupportedSearchContext(guildId);
+    if (enabled) {
+      const tmp2Result = SmartSearchExperiments;
+      enabled = tmp2Result.guildIsDiscoverable(guildId.guildId);
+    }
+    if (enabled) {
+      const NlpSearchGuildExperiment = tmp2(13237).NlpSearchGuildExperiment;
+      const obj2 = { guildId: guildId.guildId, location: "guild_search_opened" };
+      enabled = NlpSearchGuildExperiment.getConfig(obj2, { autoTrackExposure: false }).enabled;
+    }
+    if (enabled) {
+      const NlpSearchUserExperiment = tmp2(13237).NlpSearchUserExperiment;
+      const config = NlpSearchUserExperiment.getConfig({ location: "guild_search_opened" });
+    }
+    const items = [guildId, ...substr];
     this._initialize.apply(items);
     const setSession = this.setSession;
-    const obj = { sessionId: obj2.v4(), searchQueryId: null };
-    obj2 = v1;
-    setSession(arg0, obj);
+    const obj3 = { sessionId: tmp2Result2.v4(), searchQueryId: null };
+    tmp2Result2 = v1;
+    setSession(guildId, obj3);
   }
   terminate(searchContext) {
     this._terminate(searchContext);

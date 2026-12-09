@@ -1,12 +1,12 @@
-// Module ID: 5058
-// Function ID: 5059
+// Module ID: 5143
+// Function ID: 5144
 // Name: DeviceUtils
-// Dependencies: [1352, 1380, 510, 2]
-// Exports: getDevice, getDeviceBrand, getDeviceInfo, getDeviceManufacturer, getDeviceMediaPerformanceClass, getDeviceModel, getDeviceProduct, getIsRunningOnSimulator, getMaxCpuFreq, getRamSize, getSmallestScreenWidthDp, getSocName, getSystemVersion, getSystemVersionMajor, getSystemVersionMinor, getTimeZone, isDuo, isGestureNavigationEnabled, isIpadOS, isOrientationLockSupported
+// Dependencies: [1353, 1381, 510, 2]
+// Exports: getDevice, getDeviceBrand, getDeviceInfo, getDeviceManufacturer, getDeviceMediaPerformanceClass, getDeviceModel, getDeviceName, getDeviceProduct, getDeviceType, getIsRunningOnSimulator, getMaxCpuFreq, getRamSize, getSmallestScreenWidthDp, getSocName, getSystemVersion, getSystemVersionMajor, getSystemVersionMinor, getTimeZone, isDuo, isGestureNavigationEnabled, isIpadOS, isOrientationLockSupported
 
-// Module 5058 (DeviceUtils)
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import react_native from "react-native" /* 1352 */;
+// Module 5143 (DeviceUtils)
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import react_native from "react-native" /* 1353 */;
 import size from "module_2" /* 2 */;
 
 const constants = react_native.getConstants();
@@ -103,6 +103,12 @@ export function getDeviceBrand() {
 }
 export function getDeviceProduct() {
   return closure_3.deviceProduct;
+}
+export function getDeviceName() {
+  return closure_3.deviceName;
+}
+export function getDeviceType() {
+  return closure_3.deviceType;
 }
 export function getDeviceManufacturer() {
   return closure_3.deviceManufacturer;

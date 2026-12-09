@@ -1,10 +1,10 @@
-// Module ID: 7753
-// Function ID: 7754
+// Module ID: 7802
+// Function ID: 7803
 // Name: ConjurePerfTraceBatches
 // Dependencies: [2]
 // Exports: applyTimingTraceBatch
 
-// Module 7753 (ConjurePerfTraceBatches)
+// Module 7802 (ConjurePerfTraceBatches)
 import size from "module_2" /* 2 */;
 
 function foldRecord(_Map1, nextResult) {
@@ -135,7 +135,8 @@ export function applyTimingTraceBatch(found, batch, live) {
       return tmp;
     }),
     dropped: max(num, batch.dropped),
-    live
+    live,
+    category_set: "agent"
   };
   let items = [..._Map1.values()];
   sorted = items.sort((id, id2) => id.id - id2.id);

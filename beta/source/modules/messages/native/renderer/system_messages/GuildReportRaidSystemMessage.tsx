@@ -1,20 +1,20 @@
-// Module ID: 14481
-// Function ID: 14482
+// Module ID: 8495
+// Function ID: 8496
 // Name: GuildReportRaidSystemMessage
-// Dependencies: [4950, 4972, 14435, 12068, 14478, 14439, 14479, 14440, 1112, 1417, 1414, 2]
+// Dependencies: [5035, 5057, 8396, 8403, 8488, 8405, 8489, 8407, 1113, 1419, 1416, 2]
 // Exports: createGuildReportRaidSystemMessage
 
-// Module 14481 (GuildReportRaidSystemMessage)
-import intl3 from "intl" /* 1112 */;
-import AvatarUtils from "AvatarUtils" /* 1414 */;
-import utils_AvatarUtils from "utils/AvatarUtils" /* 1417 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12068 */;
-import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 14435 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14439 */;
-import GuildAlertModeSystemMessage from "GuildAlertModeSystemMessage" /* 14478 */;
-import getTagPropertiesDefault from "getTagProperties" /* 14479 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import GuildStore from "GuildStore" /* 4972 */;
+// Module 8495 (GuildReportRaidSystemMessage)
+import intl3 from "intl" /* 1113 */;
+import AvatarUtils from "AvatarUtils" /* 1416 */;
+import utils_AvatarUtils from "utils/AvatarUtils" /* 1419 */;
+import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8396 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8403 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8405 */;
+import GuildAlertModeSystemMessage from "GuildAlertModeSystemMessage" /* 8488 */;
+import getTagPropertiesDefault from "getTagProperties" /* 8489 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildStore from "GuildStore" /* 5057 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/GuildReportRaidSystemMessage.tsx");
@@ -52,9 +52,9 @@ export function createGuildReportRaidSystemMessage(roleStyle) {
   }
   const obj4 = { content: intl.formatToParts(intl3.t["MTmH+u"], obj3), username: intl2.string(intl3.t.hG1StD), usernameColor: automodUsernameColor, avatarURL: ensureAvatarSource(makeSource(tmp8Result4.getAutomodAvatarURL())).uri };
   const tmp11 = getTagPropertiesDefault({ message, channel, isSystemDM: true, colors: tmp3 });
-  const merged = Object.assign(tmp(14440)(roleStyle));
-  intl = tmp8(1112).intl;
-  intl2 = tmp8(1112).intl;
+  const merged = Object.assign(tmp(8407)(roleStyle));
+  intl = tmp8(1113).intl;
+  intl2 = tmp8(1113).intl;
   if (automodUsernameColor == null) {
     automodUsernameColor = null;
   }

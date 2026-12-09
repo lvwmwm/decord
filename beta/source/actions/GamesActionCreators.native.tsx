@@ -1,14 +1,14 @@
-// Module ID: 12358
-// Function ID: 12359
+// Module ID: 12157
+// Function ID: 12158
 // Name: GamesActionCreators
-// Dependencies: [5, 1071, 10251, 12359, 1091, 8460, 5780, 572, 1286, 12360, 12362, 10256, 2]
+// Dependencies: [5, 1071, 12158, 12159, 9299, 5896, 572, 1287, 12160, 12162, 12163, 2]
 
-// Module 12358 (GamesActionCreators)
+// Module 12157 (GamesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LinkingDefault from "Linking" /* 5780 */;
-import Constants2 from "Constants" /* 10251 */;
-import getOrFetchApplicationDefault from "getOrFetchApplication" /* 12359 */;
-import fetchDetectableGamesDefault from "fetchDetectableGames" /* 12360 */;
+import LinkingDefault from "Linking" /* 5896 */;
+import Constants2 from "Constants" /* 12158 */;
+import getOrFetchApplicationDefault from "getOrFetchApplication" /* 12159 */;
+import fetchDetectableGamesDefault from "fetchDetectableGames" /* 12160 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -31,7 +31,8 @@ let obj = function _joinViaDeeplink() {
     let parentApplicationId = tmp;
     let c2 = 0;
     const applicationId = closure_0.applicationId;
-    let closure_2 = await getOrFetchApplicationDefault(applicationId);
+    await getOrFetchApplicationDefault(applicationId);
+    let closure_2 = arg1;
     if (closure_2 != null) {
       parentId = closure_2.parentId;
     }
@@ -40,30 +41,28 @@ let obj = function _joinViaDeeplink() {
       c1 = null;
     }
     parentApplicationId = c1;
-    if (applicationId === closure_131_0(closure_131_2[4]).DISCORD_CONNECT_EXAMPLE_APP_APPLICATION_ID) {
-      deepLinkUri = closure_131_0(closure_131_2[4]).DISCORD_CONNECT_EXAMPLE_APP_DEEPLINK_URI;
-    } else if (closure_2 != null) {
+    if (closure_2 != null) {
       deepLinkUri = closure_2.deepLinkUri;
     }
-    let tmp18 = null == deepLinkUri;
-    if (tmp18) {
-      tmp18 = !closure_131_1(closure_131_2[5])(closure_0.activity, closure_131_7.SUPPORTS_JOIN_URL);
+    let tmp11 = null == deepLinkUri;
+    if (tmp11) {
+      tmp11 = !closure_131_1(closure_131_2[4])(closure_0.activity, closure_131_7.SUPPORTS_JOIN_URL);
     }
-    let tmp25 = !tmp18;
-    if (tmp25) {
-      tmp25 = closure_131_10(closure_0, (body) => {
+    let tmp18 = !tmp11;
+    if (tmp18) {
+      tmp18 = closure_131_10(closure_0, (body) => {
         let flag;
         let flag2;
         let flag3;
         const join_url = body.body.join_url;
         const secret = body.body.secret;
         if (null != join_url) {
-          const obj3 = applicationId(c2[6]);
-          obj3.openURL(join_url, constants.SAFARI);
+          const obj3 = applicationId(c2[5]);
+          obj3.openURL(join_url, constants.EXTERNAL);
           const obj2 = { type: "ACTIVITY_JOIN", applicationId, parentApplicationId, secret, intent: constants2.PLAY, embedded: flag3 };
           flag3 = closure_1_0.embedded;
-          const dispatch = applicationId(c2[7]).dispatch;
-          applicationId(c2[7]);
+          const dispatch = applicationId(c2[6]).dispatch;
+          applicationId(c2[6]);
           if (flag3 == null) {
             flag3 = false;
           }
@@ -71,18 +70,18 @@ let obj = function _joinViaDeeplink() {
           flag2 = true;
         } else if (null == closure_1_4) {
           const obj4 = { type: "ACTIVITY_JOIN_FAILED", applicationId };
-          obj = applicationId(c2[7]);
+          obj = applicationId(c2[6]);
           obj.dispatch(obj4);
           flag2 = false;
         } else {
           const _HermesInternal = HermesInternal;
           const combined = "" + closure_1_4.replace(/\/+$/, "") + constants.GAME_INVITE_FRAGMENT + secret;
-          const obj5 = applicationId(c2[6]);
-          obj5.openURL(combined, constants.SAFARI);
+          const obj5 = applicationId(c2[5]);
+          obj5.openURL(combined, constants.EXTERNAL);
           const obj6 = { type: "ACTIVITY_JOIN", applicationId, parentApplicationId, secret, intent: constants2.PLAY, embedded: flag };
           flag = closure_1_0.embedded;
-          const dispatch2 = applicationId(c2[7]).dispatch;
-          applicationId(c2[7]);
+          const dispatch2 = applicationId(c2[6]).dispatch;
+          applicationId(c2[6]);
           if (flag == null) {
             flag = false;
           }
@@ -92,7 +91,7 @@ let obj = function _joinViaDeeplink() {
         return flag2;
       });
     }
-    return tmp25;
+    return tmp18;
   });
   return obj(...arguments);
 };
@@ -155,7 +154,7 @@ obj = {
     return (async () => {
       let c1;
       let value;
-      const obj3 = value(c2[10]);
+      const obj3 = value(c2[9]);
       value = await obj3.tryStartAsEmbeddedApp(closure_0);
       if (arg1 == null) {
         value = false;
@@ -218,7 +217,7 @@ obj = {
               c4 = 1;
               c5 = 1;
               const obj4 = { value: obj7.tryJoinAsFrame(_false), done: false };
-              obj7 = _false(closure_2[10]);
+              obj7 = _false(closure_2[9]);
               return obj4;
             }
           } else {
@@ -240,7 +239,7 @@ obj = {
                   if (tmp40) {
                     const obj6 = { applicationId, activityChannelId, source, locationObject, analyticsLocations };
                     activityChannelId = channelId;
-                    const tmp18 = activityChannelId(closure_2[11]);
+                    const tmp18 = activityChannelId(closure_2[10]);
                     if (channelId == null) {
                       activityChannelId = undefined;
                     }
@@ -287,7 +286,7 @@ obj = {
   joinWithSecret(str, arg1) {
     const combined = "" + str.replace(/\/+$/, "") + hasOwnProperty.GAME_INVITE_FRAGMENT + arg1;
     obj = LinkingDefault;
-    obj.openURL(combined, metroRequire.SAFARI);
+    obj.openURL(combined, metroRequire.EXTERNAL);
   }
 };
 const result = size.fileFinishedImporting("actions/GamesActionCreators.native.tsx");

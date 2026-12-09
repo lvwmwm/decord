@@ -1,14 +1,14 @@
-// Module ID: 17049
-// Function ID: 17050
+// Module ID: 17407
+// Function ID: 17408
 // Name: EmojiAngryFaceWithHornsIcon
-// Dependencies: [19, 21, 575, 5787, 17050, 2]
+// Dependencies: [19, 21, 575, 5903, 17408, 2]
 // Exports: EmojiAngryFaceWithHornsIcon
 
-// Module 17049 (EmojiAngryFaceWithHornsIcon)
+// Module 17407 (EmojiAngryFaceWithHornsIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5787 */;
-import AssetRegistry from "AssetRegistry" /* 17050 */;
+import BaseIconImage2 from "BaseIconImage" /* 5903 */;
+import AssetRegistry from "AssetRegistry" /* 17408 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

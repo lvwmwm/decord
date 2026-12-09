@@ -1,20 +1,20 @@
-// Module ID: 16057
-// Function ID: 16058
+// Module ID: 16397
+// Function ID: 16398
 // Name: ICYMIManager
-// Dependencies: [8979, 8981, 1088, 2123, 572, 8984, 2]
+// Dependencies: [8920, 8922, 1088, 2126, 572, 8928, 2]
 
-// Module 16057 (ICYMIManager)
+// Module 16397 (ICYMIManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8981 */;
-import ICYMIExperiment from "ICYMIExperiment" /* 8984 */;
-import LifecycleManager from "LifecycleManager" /* 2123 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8922 */;
+import ICYMIExperiment from "ICYMIExperiment" /* 8928 */;
+import LifecycleManager from "LifecycleManager" /* 2126 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 
 let tmp;
-const WaterwheelsDiscoverExperiment = tmp(8979);
+const WaterwheelsDiscoverExperiment = tmp(8920);
 let closure_3 = null;
 class ICYMIManager extends LifecycleManager {
   _initialize() {
@@ -27,7 +27,7 @@ class ICYMIManager extends LifecycleManager {
   }
   handlePostConnectionOpen() {
     let timeout;
-    const f109885 = () => {
+    const f111269 = () => {
       let timeout;
       const obj = WaterwheelsDiscoverExperiment;
       if (!obj.getWaterwheelsDiscoverEnabled("ICYMIManager")) {
@@ -39,7 +39,7 @@ class ICYMIManager extends LifecycleManager {
         const _clearTimeout = clearTimeout;
         clearTimeout(timeout);
       }
-      timeout = setTimeout(f109885, 15 * require("Durations").Millis.MINUTE);
+      timeout = setTimeout(f111269, 15 * require("Durations").Millis.MINUTE);
     };
     const tmp = require;
     let obj = ICYMIExperiment;
@@ -55,11 +55,14 @@ class ICYMIManager extends LifecycleManager {
         clearTimeout(timeout);
       }
       const _setTimeout = setTimeout;
-      timeout = setTimeout(f109885, 15 * DurationsDefault.Millis.MINUTE);
-      const obj5 = ICYMIActionCreatorsDefault;
-      const guildChannelScores = obj5.getGuildChannelScores();
-      const obj6 = ICYMIActionCreatorsDefault;
-      const recommendedGuilds = obj6.getRecommendedGuilds();
+      timeout = setTimeout(f111269, 15 * DurationsDefault.Millis.MINUTE);
+      const tmpResult2 = WaterwheelsDiscoverExperiment;
+      if (!tmpResult2.getWaterwheelsDiscoverEnabled("ICYMIManager")) {
+        const tmp11Result = ICYMIActionCreatorsDefault;
+        const guildChannelScores = tmp11Result.getGuildChannelScores();
+        const tmp11Result2 = ICYMIActionCreatorsDefault;
+        const recommendedGuilds = tmp11Result2.getRecommendedGuilds();
+      }
     }
   }
 }

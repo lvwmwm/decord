@@ -1,26 +1,26 @@
-// Module ID: 11451
-// Function ID: 11452
+// Module ID: 10590
+// Function ID: 10591
 // Name: MedalFirstBadge
-// Dependencies: [19, 21, 11452, 11453, 11454, 7319, 5788, 2]
+// Dependencies: [19, 21, 10591, 10592, 10593, 6900, 5904, 2]
 // Exports: MedalFirstBadge
 
-// Module 11451 (MedalFirstBadge)
+// Module 10590 (MedalFirstBadge)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7319 */;
-import _modDef11452 from "module_11452" /* 11452 */;
-import _modDef11453 from "module_11453" /* 11453 */;
-import _modDef11454 from "module_11454" /* 11454 */;
+import react_native from "react-native" /* 6900 */;
+import _modDef10591 from "module_10591" /* 10591 */;
+import _modDef10592 from "module_10592" /* 10592 */;
+import _modDef10593 from "module_10593" /* 10593 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef11452 };
+let obj2 = { uri: _modDef10591 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef11453 };
+let obj3 = { uri: _modDef10592 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef11454 };
-({ uri: _modDef11454 });
+obj[3] = { uri: _modDef10593 };
+({ uri: _modDef10593 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/MedalFirstBadge.native.tsx");
 

@@ -1,14 +1,14 @@
-// Module ID: 20031
-// Function ID: 20032
+// Module ID: 20406
+// Function ID: 20407
 // Name: useGuildBotApplications
-// Dependencies: [19, 8633, 504, 8641, 20032, 1256, 2]
+// Dependencies: [19, 9176, 504, 9181, 20407, 1257, 2]
 // Exports: useGuildBotApplications
 
-// Module 20031 (useGuildBotApplications)
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import GuildSettingsFetchActionCreators from "GuildSettingsFetchActionCreators" /* 8641 */;
+// Module 20406 (useGuildBotApplications)
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import GuildSettingsFetchActionCreators from "GuildSettingsFetchActionCreators" /* 9181 */;
 import react from "react" /* 19 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 8633 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9176 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,15 +1,15 @@
-// Module ID: 1240
-// Function ID: 1241
+// Module ID: 1241
+// Function ID: 1242
 // Name: ClientThemesUtils
-// Dependencies: [1241, 1195, 1082, 5108, 574, 2]
+// Dependencies: [1242, 1196, 1082, 5193, 574, 2]
 // Exports: areThemesEqualForGradientThemes, getBaseTheme, getCustomThemeBaseTheme, getLinearGradientForBackgroundGradient, getThemeForColor, getThemeName, hasCustomTheme, resolveThemeWithCustomSettings
 
-// Module 1240 (ClientThemesUtils)
+// Module 1241 (ClientThemesUtils)
 import shims from "shims" /* 574 */;
 import Constants from "Constants" /* 1082 */;
-import ThemeConstants from "ThemeConstants" /* 1195 */;
-import ClientThemesConstants from "ClientThemesConstants" /* 1241 */;
-import shared from "shared" /* 5108 */;
+import ThemeConstants from "ThemeConstants" /* 1196 */;
+import ClientThemesConstants from "ClientThemesConstants" /* 1242 */;
+import shared from "shared" /* 5193 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = ClientThemesConstants.REFRESH_STANDARD_BACKGROUND_THEMES;

@@ -1,12 +1,12 @@
-// Module ID: 6466
-// Function ID: 6467
+// Module ID: 6130
+// Function ID: 6131
 // Name: getTimestampString
-// Dependencies: [1112, 2170, 2]
+// Dependencies: [1113, 2174, 2]
 // Exports: default, getAbbreviatedFormatter, getFullFormatter
 
-// Module 6466 (getTimestampString)
-import intl8 from "intl" /* 1112 */;
-import _modDef2170 from "module_2170" /* 2170 */;
+// Module 6130 (getTimestampString)
+import intl8 from "intl" /* 1113 */;
+import _modDef2174 from "module_2174" /* 2174 */;
 import size from "module_2" /* 2 */;
 
 function getDurationString(getFormatter) {
@@ -87,9 +87,9 @@ export default function getTimestampString(arg0) {
   let includeWeeks;
   let obj2;
   let since;
-  const obj = { seconds: obj2.diff(_modDef2170(since), "s"), getFormatter, includeWeeks };
+  const obj = { seconds: obj2.diff(_modDef2174(since), "s"), getFormatter, includeWeeks };
   ({ since, getFormatter, includeWeeks } = arg0);
-  obj2 = _modDef2170();
+  obj2 = _modDef2174();
   return getDurationString(obj);
 };
 export function getAbbreviatedFormatter() {

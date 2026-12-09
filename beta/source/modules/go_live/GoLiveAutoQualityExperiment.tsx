@@ -1,16 +1,16 @@
-// Module ID: 10421
-// Function ID: 10422
+// Module ID: 12197
+// Function ID: 12198
 // Name: GoLiveAutoQualityExperiment
-// Dependencies: [1247, 6087, 6001, 1453, 504, 510, 8478, 2]
+// Dependencies: [1248, 5587, 5493, 1455, 504, 510, 11907, 2]
 // Exports: getGoLiveAutoQualityExperimentConfig, maybeMigrateToAutoQuality, useGoLiveAutoQualityExperimentConfig
 
-// Module 10421 (GoLiveAutoQualityExperiment)
+// Module 12197 (GoLiveAutoQualityExperiment)
 import Storage3 from "Storage" /* 510 */;
-import StreamSettingsConstants from "StreamSettingsConstants" /* 6001 */;
-import StreamActionCreators from "StreamActionCreators" /* 8478 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 6087 */;
-import ApexExperiment from "apex/ApexExperiment" /* 1453 */;
+import StreamSettingsConstants from "StreamSettingsConstants" /* 5493 */;
+import StreamActionCreators from "StreamActionCreators" /* 11907 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5587 */;
+import ApexExperiment from "apex/ApexExperiment" /* 1455 */;
 import size from "module_2" /* 2 */;
 
 let obj3;

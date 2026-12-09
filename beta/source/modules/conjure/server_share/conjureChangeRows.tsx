@@ -1,13 +1,13 @@
-// Module ID: 18633
-// Function ID: 18634
+// Module ID: 19000
+// Function ID: 19001
 // Name: conjureChangeRows
-// Dependencies: [1112, 4284, 6993, 2]
+// Dependencies: [1113, 4338, 5371, 2]
 // Exports: conjureMakePersonalRows, conjureMoveRows, conjureShareRows
 
-// Module 18633 (conjureChangeRows)
-import intl8 from "intl" /* 1112 */;
-import _modDef4284 from "module_4284" /* 4284 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 6993 */;
+// Module 19000 (conjureChangeRows)
+import intl8 from "intl" /* 1113 */;
+import _modDef4338 from "module_4338" /* 4338 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5371 */;
 import size from "module_2" /* 2 */;
 
 function conjureLeaveServerRows(canRemoveBot) {
@@ -22,7 +22,7 @@ function conjureLeaveServerRows(canRemoveBot) {
     const intl = intl8.intl;
     const formatToPlainString = intl.formatToPlainString;
     canRemoveBot = canRemoveBot.canRemoveBot;
-    const tmp5 = _modDef4284;
+    const tmp5 = _modDef4338;
     if (canRemoveBot) {
       PDLHwR = tmp5["cU/7df"];
       tmp = tmp4;
@@ -37,12 +37,12 @@ function conjureLeaveServerRows(canRemoveBot) {
       const _Intl = Intl;
       const self = this;
       const self2 = this;
-      const listFormat = new Intl.ListFormat(tmp2(1112).intl.currentLocale, { type: "conjunction" });
+      const listFormat = new Intl.ListFormat(tmp2(1113).intl.currentLocale, { type: "conjunction" });
       const channelNames = canRemoveBot.channelNames;
       const push = items.push;
-      const obj3 = { key: "channels", text: intl2.formatToPlainString(tmp(4284).DbZ8af, obj4) };
+      const obj3 = { key: "channels", text: intl2.formatToPlainString(tmp(4338).DbZ8af, obj4) };
       const formatResult = listFormat.format(channelNames.map((item) => "#" + item));
-      intl2 = tmp2(1112).intl;
+      intl2 = tmp2(1113).intl;
       obj4 = { channels: formatResult };
       push(obj3);
     }
@@ -60,35 +60,16 @@ export function conjureShareRows(stateFromStores, name) {
   let intl6;
   let intl7;
   let obj3;
-  const obj = { key: "bots", text: intl.string(_modDef4284.eSpjGV) };
+  const obj = { key: "bots", text: intl.string(_modDef4338.eSpjGV) };
   intl = intl8.intl;
-  const items = [obj, ];
-  const obj2 = { key: "location", text: intl2.formatToPlainString(_modDef4284.c3xGbr, obj3) };
+  const items = [obj, , ];
+  const obj2 = { key: "location", text: intl2.formatToPlainString(_modDef4338.c3xGbr, obj3) };
   intl2 = intl8.intl;
   obj3 = { server: name };
   items[1] = obj2;
-  let prop;
-  if (stateFromStores != null) {
-    prop = stateFromStores.preview_application_id;
-  }
-  let usesPreviewAppResult = null != prop;
-  if (usesPreviewAppResult) {
-    const tmp2Result = ConjureProjectTypes;
-    usesPreviewAppResult = tmp2Result.usesPreviewApp(stateFromStores);
-  }
-  if (!usesPreviewAppResult) {
-    let preview_app_chosen;
-    if (stateFromStores != null) {
-      preview_app_chosen = stateFromStores.preview_app_chosen;
-    }
-    usesPreviewAppResult = true === preview_app_chosen;
-  }
-  if (!usesPreviewAppResult) {
-    const push = items.push;
-    const obj4 = { key: "test_app", text: intl3.string(_modDef4284["+5f47F"]) };
-    intl3 = tmp2(1112).intl;
-    push(obj4);
-  }
+  const obj4 = { key: "test_app", text: intl3.string(_modDef4338["+5f47F"]) };
+  intl3 = intl8.intl;
+  items[2] = obj4;
   let supported_surfaces;
   if (stateFromStores != null) {
     supported_surfaces = stateFromStores.supported_surfaces;
@@ -97,36 +78,36 @@ export function conjureShareRows(stateFromStores, name) {
     supported_surfaces = [];
   }
   const items1 = [...supported_surfaces];
-  let prop1;
+  let prop;
   if (stateFromStores != null) {
-    prop1 = stateFromStores.preview_supported_surfaces;
+    prop = stateFromStores.preview_supported_surfaces;
   }
-  if (prop1 == null) {
-    prop1 = [];
+  if (prop == null) {
+    prop = [];
   }
-  HermesBuiltin.arraySpread(items1, prop1, tmp9);
+  HermesBuiltin.arraySpread(items1, prop, tmp5);
   if (items1.includes(ConjureProjectTypes.ConjureSupportedSurface.PROFILE_WIDGET)) {
-    const push2 = items.push;
-    const obj5 = { key: "profile_widget", text: intl4.string(_modDef4284.u6ckHo) };
-    intl4 = tmp2(1112).intl;
-    push2(obj5);
+    const push = items.push;
+    const obj5 = { key: "profile_widget", text: intl4.string(_modDef4338.u6ckHo) };
+    intl4 = tmp2(1113).intl;
+    push(obj5);
   }
   if (items1.includes(ConjureProjectTypes.ConjureSupportedSurface.OVERLAY)) {
-    const push3 = items.push;
-    const obj6 = { key: "overlay", text: intl5.string(_modDef4284.UZHlmt) };
-    intl5 = tmp2(1112).intl;
-    push3(obj6);
+    const push2 = items.push;
+    const obj6 = { key: "overlay", text: intl5.string(_modDef4338.UZHlmt) };
+    intl5 = tmp2(1113).intl;
+    push2(obj6);
   }
   if (items1.includes(ConjureProjectTypes.ConjureSupportedSurface.AUTOMOD)) {
-    const push4 = items.push;
-    const obj7 = { key: "automod", text: intl6.string(_modDef4284.IPtiUf) };
-    intl6 = tmp2(1112).intl;
-    push4(obj7);
+    const push3 = items.push;
+    const obj7 = { key: "automod", text: intl6.string(_modDef4338.IPtiUf) };
+    intl6 = tmp2(1113).intl;
+    push3(obj7);
   }
-  const push5 = items.push;
-  const obj8 = { key: "collaboration", text: intl7.string(_modDef4284["s3/5nF"]) };
-  intl7 = tmp2(1112).intl;
-  push5(obj8);
+  const push4 = items.push;
+  const obj8 = { key: "collaboration", text: intl7.string(_modDef4338["s3/5nF"]) };
+  intl7 = tmp2(1113).intl;
+  push4(obj8);
   return items;
 }
 export function conjureMoveRows(stateFromStores, target, name) {
@@ -134,11 +115,11 @@ export function conjureMoveRows(stateFromStores, target, name) {
   let intl2;
   let intl3;
   let obj2;
-  const obj = { key: "server", text: intl.formatToPlainString(_modDef4284.YFZDXO, obj2) };
+  const obj = { key: "server", text: intl.formatToPlainString(_modDef4338.YFZDXO, obj2) };
   intl = intl8.intl;
   obj2 = { server: name };
   const items = [obj, ...conjureLeaveServerRows(target)];
-  const obj3 = { key: "settings", text: intl2.string(_modDef4284.F058cu) };
+  const obj3 = { key: "settings", text: intl2.string(_modDef4338.F058cu) };
   intl2 = intl8.intl;
   items[tmp4] = obj3;
   const prop = stateFromStores.collaborator_role_ids;
@@ -151,64 +132,59 @@ export function conjureMoveRows(stateFromStores, target, name) {
   }
   if (num > 0) {
     const push = items.push;
-    const obj4 = { key: "collaboration", text: intl3.string(_modDef4284.SDpkkt) };
+    const obj4 = { key: "collaboration", text: intl3.string(_modDef4338.SDpkkt) };
     intl3 = intl8.intl;
     push(obj4);
   }
   return items;
 }
-export function conjureMakePersonalRows(preview_app_chosen, target) {
+export function conjureMakePersonalRows(supported_surfaces, target) {
   let intl;
   let intl2;
   let intl3;
   let intl4;
   let intl5;
   let intl6;
-  const arr = conjureLeaveServerRows(target);
-  const obj = ConjureProjectTypes;
-  const usesPreviewAppResult = obj.usesPreviewApp(preview_app_chosen) && true !== preview_app_chosen.preview_app_chosen;
-  if (usesPreviewAppResult) {
-    const push = arr.push;
-    const obj2 = { key: "test_app", text: intl.string(_modDef4284.jKXaUH) };
-    intl = tmp(1112).intl;
-    push(obj2);
-  }
-  const supported_surfaces = preview_app_chosen.supported_surfaces;
+  const items = [...conjureLeaveServerRows(target)];
+  const obj = { key: "test_app", text: intl.string(_modDef4338.jKXaUH) };
+  intl = intl8.intl;
+  items[tmp] = obj;
+  supported_surfaces = supported_surfaces.supported_surfaces;
   let hasItem;
   if (supported_surfaces != null) {
-    hasItem = supported_surfaces.includes(tmp(6993).ConjureSupportedSurface.PROFILE_WIDGET);
+    hasItem = supported_surfaces.includes(tmp2(5371).ConjureSupportedSurface.PROFILE_WIDGET);
   }
   if (true === hasItem) {
-    const push2 = arr.push;
-    const obj3 = { key: "profile_widget", text: intl2.string(_modDef4284.HHZxrL) };
-    intl2 = tmp(1112).intl;
-    push2(obj3);
+    const push = items.push;
+    const obj2 = { key: "profile_widget", text: intl2.string(_modDef4338.HHZxrL) };
+    intl2 = tmp2(1113).intl;
+    push(obj2);
   }
-  const supported_surfaces2 = preview_app_chosen.supported_surfaces;
+  const supported_surfaces2 = supported_surfaces.supported_surfaces;
   let hasItem1;
   if (supported_surfaces2 != null) {
-    hasItem1 = supported_surfaces2.includes(tmp(6993).ConjureSupportedSurface.OVERLAY);
+    hasItem1 = supported_surfaces2.includes(tmp2(5371).ConjureSupportedSurface.OVERLAY);
   }
   if (true === hasItem1) {
-    const push3 = arr.push;
-    const obj4 = { key: "overlay", text: intl3.string(_modDef4284.rVTFDs) };
-    intl3 = tmp(1112).intl;
+    const push2 = items.push;
+    const obj3 = { key: "overlay", text: intl3.string(_modDef4338.rVTFDs) };
+    intl3 = tmp2(1113).intl;
+    push2(obj3);
+  }
+  const tmp2Result = ConjureProjectTypes;
+  if (tmp2Result.isProjectGuildCollaborationEnabled(supported_surfaces)) {
+    const push3 = items.push;
+    const obj4 = { key: "collaboration", text: intl4.string(_modDef4338["+a1lOS"]) };
+    intl4 = tmp2(1113).intl;
     push3(obj4);
   }
-  const tmpResult = ConjureProjectTypes;
-  if (tmpResult.isProjectGuildCollaborationEnabled(preview_app_chosen)) {
-    const push4 = arr.push;
-    const obj5 = { key: "collaboration", text: intl4.string(_modDef4284["+a1lOS"]) };
-    intl4 = tmp(1112).intl;
-    push4(obj5);
-  }
-  const push5 = arr.push;
-  const obj6 = { key: "only_you", text: intl5.string(_modDef4284.TrTx1Z) };
-  intl5 = tmp(1112).intl;
+  const push4 = items.push;
+  const obj5 = { key: "only_you", text: intl5.string(_modDef4338.TrTx1Z) };
+  intl5 = tmp2(1113).intl;
+  push4(obj5);
+  const push5 = items.push;
+  const obj6 = { key: "location", text: intl6.string(_modDef4338["GC/COK"]) };
+  intl6 = tmp2(1113).intl;
   push5(obj6);
-  const push6 = arr.push;
-  const obj7 = { key: "location", text: intl6.string(_modDef4284["GC/COK"]) };
-  intl6 = tmp(1112).intl;
-  push6(obj7);
-  return arr;
+  return items;
 }

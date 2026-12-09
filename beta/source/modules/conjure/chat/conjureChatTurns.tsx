@@ -1,12 +1,12 @@
-// Module ID: 7718
-// Function ID: 7719
+// Module ID: 7750
+// Function ID: 7751
 // Name: conjureChatTurns
-// Dependencies: [7719, 7720, 2]
+// Dependencies: [7751, 7752, 2]
 // Exports: findTurnSegment, hasOpenTurn, hasShownMessages, isCopyMarker, isOutsideTurn, isSegmentOfTurn, isStrandedSegment, replaceAt, resolveTurnIndex, stoppable, turnSettled
 
-// Module 7718 (conjureChatTurns)
-import conjureStepTimeline from "conjureStepTimeline" /* 7719 */;
-import conjureChatHistory from "conjureChatHistory" /* 7720 */;
+// Module 7750 (conjureChatTurns)
+import conjureStepTimeline from "conjureStepTimeline" /* 7751 */;
+import conjureChatHistory from "conjureChatHistory" /* 7752 */;
 import size from "module_2" /* 2 */;
 
 function findOpenTurn(messages) {
@@ -21,7 +21,7 @@ function findOpenTurn(messages) {
         tmp = messages[diff];
         let tmp4 = flag2;
         if ("assistant" === tmp.role) {
-          let tmp5 = "side_reply" === tmp.kind || "publish_notice" === tmp.kind || "project_event" === tmp.kind || "context_boundary" === tmp.kind;
+          let tmp5 = "side_reply" === tmp.kind || "publish_notice" === tmp.kind || "project_event" === tmp.kind;
           tmp4 = flag2;
           if (!tmp5) {
             let flag = flag2;
@@ -209,13 +209,13 @@ export function replaceAt(value, findIndexResult, arg2) {
   return substr;
 }
 export function isOutsideTurn(value) {
-  return "side_reply" === value.kind || "publish_notice" === value.kind || "project_event" === value.kind || "context_boundary" === value.kind;
+  return "side_reply" === value.kind || "publish_notice" === value.kind || "project_event" === value.kind;
 }
 export function stoppable(role) {
   let tmp = "assistant" === role.role;
   if (tmp) {
-    tmp = !("side_reply" === role.kind || "publish_notice" === role.kind || "project_event" === role.kind || "context_boundary" === role.kind);
-    const tmp2 = "side_reply" === role.kind || "publish_notice" === role.kind || "project_event" === role.kind || "context_boundary" === role.kind;
+    tmp = !("side_reply" === role.kind || "publish_notice" === role.kind || "project_event" === role.kind);
+    const tmp2 = "side_reply" === role.kind || "publish_notice" === role.kind || "project_event" === role.kind;
   }
   if (tmp) {
     let hasTerminalStepResult = true === role.finished || true === role.continued || "" !== role.content || null != role.proposal || null != role.clarification || null != role.intake;

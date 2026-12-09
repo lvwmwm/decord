@@ -1,10 +1,10 @@
-// Module ID: 6171
-// Function ID: 6172
+// Module ID: 5705
+// Function ID: 5706
 // Name: BackPressTracking
-// Dependencies: [19, 17, 6172, 2]
+// Dependencies: [19, 17, 5706, 2]
 // Exports: addBackPressListener, useTrackNavigationBackPress
 
-// Module 6171 (BackPressTracking)
+// Module 5705 (BackPressTracking)
 import react_native from "react-native" /* 17 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

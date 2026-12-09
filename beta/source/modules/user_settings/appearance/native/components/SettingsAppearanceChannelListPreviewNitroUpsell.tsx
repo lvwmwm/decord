@@ -1,26 +1,26 @@
-// Module ID: 16987
-// Function ID: 16988
+// Module ID: 17345
+// Function ID: 17346
 // Name: SettingsAppearanceChannelListPreviewNitroUpsell
-// Dependencies: [19, 17, 5102, 1071, 21, 1655, 5656, 5702, 5703, 5101, 575, 6437, 6438, 9159, 9754, 5699, 1112, 1187, 504, 9633, 2]
+// Dependencies: [19, 17, 5187, 1071, 21, 1658, 5735, 5719, 5725, 5186, 575, 7610, 7637, 10177, 10056, 5722, 1113, 1188, 504, 8685, 2]
 
-// Module 16987 (SettingsAppearanceChannelListPreviewNitroUpsell)
+// Module 17345 (SettingsAppearanceChannelListPreviewNitroUpsell)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import LinearGradientDefault from "LinearGradient" /* 5656 */;
-import spring_spring from "spring/spring" /* 5702 */;
-import springPresets from "springPresets" /* 5703 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6437 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
-import openPremiumModalDefault from "openPremiumModal" /* 9159 */;
-import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 9633 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 9754 */;
+import spring_spring from "spring/spring" /* 5719 */;
+import springPresets from "springPresets" /* 5725 */;
+import LinearGradientDefault from "LinearGradient" /* 5735 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7610 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
+import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8685 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10056 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10177 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5102 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import module_1655 from "module_1655" /* 1655 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import module_1658 from "module_1658" /* 1658 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let c10;
@@ -51,10 +51,10 @@ function SettingsAppearanceChannelListPreviewNitroUpsellComponent(theme) {
   theme = theme.theme;
   let tmp = closure_16();
   const items = [closure_17, theme, closure_9, StyleSheet, , ];
-  const useAnimatedStyle = analyticsLocations(1655).useAnimatedStyle;
-  analyticsLocations(1655);
-  items[4] = analyticsLocations(5702).withSpring;
-  items[5] = analyticsLocations(5703).springStandard;
+  const useAnimatedStyle = analyticsLocations(1658).useAnimatedStyle;
+  analyticsLocations(1658);
+  items[4] = analyticsLocations(5719).withSpring;
+  items[5] = analyticsLocations(5725).springStandard;
   let c0;
   let c1;
   let c2;
@@ -90,9 +90,9 @@ function SettingsAppearanceChannelListPreviewNitroUpsellComponent(theme) {
     tmp(obj);
   }, items2);
   items3 = [closure_10(LinearGradient, obj2), ];
-  const obj3 = { text: intl.string(analyticsLocations(1112).t.pj0XBN), icon: closure_10(analyticsLocations(1187).NitroWheel, obj4), variant: "active", onPress: callback, size: "md" };
-  const Button = tmp2(5699).Button;
-  intl = tmp2(1112).intl;
+  const obj3 = { text: intl.string(analyticsLocations(1113).t.pj0XBN), icon: closure_10(analyticsLocations(1188).NitroWheel, obj4), variant: "active", onPress: callback, size: "md" };
+  const Button = tmp2(5722).Button;
+  intl = tmp2(1113).intl;
   obj4 = { style: tmp.nitroWheelIcon };
   items3[1] = closure_10(Button, obj3);
   return closure_11(View, obj);
@@ -101,7 +101,7 @@ const StyleSheet = react_native.StyleSheet;
 let View = react_native.View;
 ({ AnalyticsPages: metroImportDefault, AnalyticsSections: metroImportAll, ThemeTypes: c9 } = Constants);
 ({ jsx: c10, jsxs: unpackModuleId } = Fragment);
-const LinearGradient = module_1655.createAnimatedComponent(LinearGradientDefault);
+const LinearGradient = module_1658.createAnimatedComponent(LinearGradientDefault);
 const colors = ["rgba(0, 0, 0, 0)", "rgba(0, 0, 0, 1)"];
 let items = [{ code: "(function animationEntering_SettingsAppearanceChannelListPreviewNitroUpsellTsx1(visible){let[withSpring,springStandard]=this.__closure;return{opacity:withSpring(visible,springStandard)};})" }, spring_spring.withSpring, springPresets.springStandard];
 [tmp5, tmp6, tmp7] = items;
@@ -162,7 +162,7 @@ const memoResult = react.memo(function SettingsAppearanceChannelListPreviewNitro
     let tmpResult;
     const obj = { style, pointerEvents: "box-none", children: tmpResult };
     tmpResult = null;
-    View = module_1655.View;
+    View = module_1658.View;
     if (null != arg0) {
       const obj2 = {};
       const merged = Object.assign(arg0);

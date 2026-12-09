@@ -1,18 +1,18 @@
-// Module ID: 15669
-// Function ID: 15670
+// Module ID: 16008
+// Function ID: 16009
 // Name: SpeakerPulse
-// Dependencies: [19, 17, 5102, 21, 5101, 575, 504, 1655, 5311, 2]
+// Dependencies: [19, 17, 5187, 21, 5186, 575, 504, 1658, 5734, 2]
 // Exports: default
 
-// Module 15669 (SpeakerPulse)
+// Module 16008 (SpeakerPulse)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import timing_timing from "timing/timing" /* 5311 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import timing_timing from "timing/timing" /* 5734 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5102 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -63,24 +63,24 @@ export default function SpeakerPulse(style) {
     if (stateFromStores) {
       const result = set(0);
       const result1 = sharedValue1.set(0);
-      const withRepeat = _mod1655.withRepeat;
-      _mod1655;
-      const withSequence = _mod1655.withSequence;
-      _mod1655;
-      const withDelay = _mod1655.withDelay;
-      _mod1655;
+      const withRepeat = _mod1658.withRepeat;
+      _mod1658;
+      const withSequence = _mod1658.withSequence;
+      _mod1658;
+      const withDelay = _mod1658.withDelay;
+      _mod1658;
       const obj2 = timing_timing;
       const withDelayResult = withDelay(100, obj2.withTiming(c9, { duration: 250 }));
-      const withDelay2 = _mod1655.withDelay;
-      _mod1655;
+      const withDelay2 = _mod1658.withDelay;
+      _mod1658;
       const obj3 = timing_timing;
       const withRepeatResult = withRepeat(withSequence(withDelayResult, withDelay2(250, obj3.withTiming(0, { duration: 500 }))), -1, false);
-      const withRepeat2 = _mod1655.withRepeat;
-      _mod1655;
-      const withSequence2 = _mod1655.withSequence;
-      _mod1655;
-      const withDelay3 = _mod1655.withDelay;
-      _mod1655;
+      const withRepeat2 = _mod1658.withRepeat;
+      _mod1658;
+      const withSequence2 = _mod1658.withSequence;
+      _mod1658;
+      const withDelay3 = _mod1658.withDelay;
+      _mod1658;
       const obj4 = timing_timing;
       const withDelay3Result = withDelay3(350, obj4.withTiming(c9, { duration: 250 }));
       const obj5 = timing_timing;

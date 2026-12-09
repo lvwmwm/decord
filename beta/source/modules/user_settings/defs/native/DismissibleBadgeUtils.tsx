@@ -1,13 +1,13 @@
-// Module ID: 16292
-// Function ID: 16293
+// Module ID: 16643
+// Function ID: 16644
 // Name: DismissibleBadgeUtils
-// Dependencies: [32, 19, 4947, 21, 9620, 16291, 2]
+// Dependencies: [32, 19, 5032, 21, 9644, 16642, 2]
 // Exports: createDismissibleBadgePreNavigationAction, createDismissibleBadgeRouteProps
 
-// Module 16292 (DismissibleBadgeUtils)
+// Module 16643 (DismissibleBadgeUtils)
 import Fragment from "Fragment" /* 21 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4947 */;
-import DismissiblePremiumNewBadgeDefault from "DismissiblePremiumNewBadge" /* 16291 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
+import DismissiblePremiumNewBadgeDefault from "DismissiblePremiumNewBadge" /* 16642 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

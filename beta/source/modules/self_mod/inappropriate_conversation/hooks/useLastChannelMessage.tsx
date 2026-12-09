@@ -1,11 +1,11 @@
-// Module ID: 11919
-// Function ID: 11920
+// Module ID: 11665
+// Function ID: 11666
 // Name: useLastChannelMessage
-// Dependencies: [6449, 504, 2]
+// Dependencies: [6114, 504, 2]
 // Exports: useLastChannelMessage
 
-// Module 11919 (useLastChannelMessage)
-import MessageStore from "MessageStore" /* 6449 */;
+// Module 11665 (useLastChannelMessage)
+import MessageStore from "MessageStore" /* 6114 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

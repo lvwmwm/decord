@@ -1,10 +1,10 @@
-// Module ID: 17180
-// Function ID: 17181
+// Module ID: 17538
+// Function ID: 17539
 // Name: CallKitMetricCollectionExperiment
-// Dependencies: [1452, 2]
+// Dependencies: [1454, 2]
 
-// Module 17180 (CallKitMetricCollectionExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 17538 (CallKitMetricCollectionExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

@@ -1,20 +1,20 @@
-// Module ID: 17002
-// Function ID: 17003
+// Module ID: 17360
+// Function ID: 17361
 // Name: useMessagePreviews
-// Dependencies: [1232, 6990, 4926, 504, 9084, 5762, 17003, 2]
+// Dependencies: [1233, 5379, 5011, 504, 9043, 9036, 17361, 2]
 // Exports: default, useMessagePreviewSetting
 
-// Module 17002 (useMessagePreviews)
-import useIsNsfwGatedDefault from "useIsNsfwGated" /* 9084 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
-import ReadStateStore from "ReadStateStore" /* 6990 */;
+// Module 17360 (useMessagePreviews)
+import useIsNsfwGatedDefault from "useIsNsfwGated" /* 9043 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
+import ReadStateStore from "ReadStateStore" /* 5379 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
 let tmp5;
-const useLatestChannelMessageDefault = tmp5(17003);
+const useLatestChannelMessageDefault = tmp5(17361);
 const result = size.fileFinishedImporting("modules/main_tabs_v2/useMessagePreviews.tsx");
 
 export default function useMessagePreview(guild_id, arg1) {
@@ -64,10 +64,10 @@ export default function useMessagePreview(guild_id, arg1) {
     disabled = useIsNsfwGatedDefault(guild_id);
   }
   if (!disabled) {
-    disabled = stateFromStores === tmp(5762).MessagePreviewTypes.NONE;
+    disabled = stateFromStores === tmp(9036).MessagePreviewTypes.NONE;
   }
   if (!disabled) {
-    let tmp6 = stateFromStores === tmp(5762).MessagePreviewTypes.UNREADS;
+    let tmp6 = stateFromStores === tmp(9036).MessagePreviewTypes.UNREADS;
     if (tmp6) {
       if (unread == null) {
         unread = stateFromStores1;

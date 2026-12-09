@@ -1,33 +1,33 @@
-// Module ID: 10632
-// Function ID: 10633
+// Module ID: 14455
+// Function ID: 14456
 // Name: CallTile
-// Dependencies: [19, 17, 6871, 1388, 10068, 5751, 21, 5101, 5098, 575, 6437, 1630, 504, 6187, 6191, 10195, 10601, 10217, 10250, 10633, 10638, 10639, 7831, 10640, 10641, 1187, 10076, 1655, 5311, 10642, 2]
+// Dependencies: [19, 17, 5768, 1389, 9850, 5394, 21, 5186, 5183, 575, 7610, 1633, 504, 5751, 5759, 14169, 14427, 14190, 14222, 14456, 14461, 14462, 7877, 14463, 14464, 1188, 9858, 1658, 5734, 14465, 2]
 
-// Module 10632 (CallTile)
+// Module 14455 (CallTile)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1187 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import timing_timing from "timing/timing" /* 5311 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6187 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6191 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7831 */;
-import RevealProvider from "RevealProvider" /* 10076 */;
-import TouchableStreamPreviewDefault from "TouchableStreamPreview" /* 10633 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 10638 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 10639 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 10640 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 10641 */;
-import ParticipantTitleDefault from "ParticipantTitle" /* 10642 */;
+import native from "native" /* 1188 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import timing_timing from "timing/timing" /* 5734 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5751 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5759 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7877 */;
+import RevealProvider from "RevealProvider" /* 9858 */;
+import TouchableStreamPreviewDefault from "TouchableStreamPreview" /* 14456 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14461 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 14462 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 14463 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 14464 */;
+import ParticipantTitleDefault from "ParticipantTitle" /* 14465 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6871 */;
-import UserStore from "UserStore" /* 1388 */;
-import ChannelCallStore from "ChannelCallStore" /* 10068 */;
-import CallConstants from "CallConstants" /* 5751 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
+import UserStore from "UserStore" /* 1389 */;
+import ChannelCallStore from "ChannelCallStore" /* 9850 */;
+import CallConstants from "CallConstants" /* 5394 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
-import ColorUtils_mod from "ColorUtils" /* 5098 */;
+import createStyles_mod from "createStyles" /* 5186 */;
+import ColorUtils_mod from "ColorUtils" /* 5183 */;
 import size from "module_2" /* 2 */;
 
 let obj1;
@@ -125,8 +125,8 @@ class TileOverlay {
     useSafeAreaInsetsDefault();
     const reveal = react.useContext(RevealProvider.RevealContext).reveal;
     const items = [closure_19, , , ];
-    const useAnimatedStyle = _mod1655.useAnimatedStyle;
-    _mod1655;
+    const useAnimatedStyle = _mod1658.useAnimatedStyle;
+    _mod1658;
     items[1] = timing_timing.withTiming;
     items[2] = reveal;
     items[3] = native.STANDARD_EASING;
@@ -171,7 +171,7 @@ class TileOverlay {
     }
     let obj = { pointerEvents: "none", style: items2, children: items3 };
     items2 = [absoluteFill.absoluteFill, rect, animatedStyle];
-    const View = tmp2(1655).View;
+    const View = tmp2(1658).View;
     if (isActiveStream) {
       const obj2 = { style: tmp.liveContainer, children: map1(native.LiveTag, {}) };
       isActiveStream = map1(hasOwnProperty, obj2);

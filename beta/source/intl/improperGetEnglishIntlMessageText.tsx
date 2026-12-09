@@ -1,12 +1,12 @@
-// Module ID: 19810
-// Function ID: 19811
+// Module ID: 20184
+// Function ID: 20185
 // Name: improperGetEnglishIntlMessageText
-// Dependencies: [1112, 1152, 2]
+// Dependencies: [1113, 1153, 2]
 // Exports: improperGetEnglishIntlMessageText
 
-// Module 19810 (improperGetEnglishIntlMessageText)
-import intl from "intl" /* 1112 */;
-import _mod1152 from "module_1152" /* 1152 */;
+// Module 20184 (improperGetEnglishIntlMessageText)
+import intl from "intl" /* 1113 */;
+import _mod1153 from "module_1153" /* 1153 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("intl/improperGetEnglishIntlMessageText.tsx");
@@ -16,7 +16,7 @@ export function improperGetEnglishIntlMessageText(CALL_FEEDBACK_OPTION_OTHER) {
   let t;
   ({ intl, t } = intl);
   intl;
-  const obj = _mod1152;
+  const obj = _mod1153;
   intl.currentLocale = intl.currentLocale;
   return intl.string(t[obj.runtimeHashMessageKey(obj, CALL_FEEDBACK_OPTION_OTHER)]);
 }

@@ -1,21 +1,21 @@
-// Module ID: 17597
-// Function ID: 17598
+// Module ID: 17952
+// Function ID: 17953
 // Name: FeaturedCategorySubblock
-// Dependencies: [19, 6369, 1073, 1071, 21, 5101, 1502, 11274, 11325, 504, 17579, 17592, 6210, 1112, 575, 1257, 6368, 6438, 5788, 6381, 11284, 2]
+// Dependencies: [19, 8282, 1073, 1071, 21, 5186, 1505, 8674, 9493, 504, 17943, 17947, 6809, 1113, 575, 1258, 8281, 7637, 5904, 8294, 8687, 2]
 // Exports: default
 
-// Module 17597 (FeaturedCategorySubblock)
+// Module 17952 (FeaturedCategorySubblock)
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6368 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
-import VisibilitySensorDefault from "VisibilitySensor" /* 17592 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8281 */;
+import VisibilitySensorDefault from "VisibilitySensor" /* 17947 */;
 import react from "react" /* 19 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 6369 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8282 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -25,7 +25,7 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let tmp10;
-const FastImageDefault = tmp10(5788);
+const FastImageDefault = tmp10(5904);
 let closure_4 = CollectiblesShopConstants.CollectiblesMobileShopScreen;
 ({ AnalyticEvents: hasOwnProperty, UserSettingsSections: metroRequire } = Constants);
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
@@ -45,18 +45,18 @@ export default function _default(subblock) {
   subblock = subblock.subblock;
   dependencyMap = undefined;
   const tmp = closure_9();
-  let obj = subblock(1502);
+  let obj = subblock(1505);
   importDefault = obj.useNavigation();
-  const obj2 = subblock(11274);
+  const obj2 = subblock(8674);
   dependencyMap = obj2.useCollectiblesAnalyticsContext();
   const assetUrl = subblock.assetUrl;
-  let obj3 = subblock(11325);
+  let obj3 = subblock(9493);
   let closure_3 = obj3.useIsInImprovedMobileShopLoading();
   let obj4 = subblock(504);
   let items = [closure_3];
   const stateFromStores = obj4.useStateFromStores(items, () => CollectiblesCategoryStore.getCategoryByStoreListingId(subblock.categoryStoreListingId));
   let unpublishedAt = subblock.unpublishedAt;
-  const obj5 = subblock(17579);
+  const obj5 = subblock(17943);
   const handleCardVisibilityChange = obj5.useTrackProductCardImpression(subblock.categoryStoreListingId, "mobile_home", "featured_block").handleCardVisibilityChange;
   if (unpublishedAt == null) {
     let unpublishedAt1;
@@ -77,8 +77,8 @@ export default function _default(subblock) {
   const tmp11 = VisibilitySensorDefault;
   obj7 = {
     accessibilityRole: "button",
-    accessibilityLabel: intl.formatToPlainString(tmp2(1112).t.FNtLb3, obj8),
-    accessibilityHint: intl2.string(tmp2(1112).t.F8ma9x),
+    accessibilityLabel: intl.formatToPlainString(tmp2(1113).t.FNtLb3, obj8),
+    accessibilityHint: intl2.string(tmp2(1113).t.F8ma9x),
     activeOpacity: 0.8,
     androidRippleConfig: { radius: nativeDefault.radii.lg },
     hitSlop: 8,
@@ -134,10 +134,10 @@ export default function _default(subblock) {
     style: tmp.container,
     children: items1
   };
-  PressableOpacity = tmp2(6210).PressableOpacity;
-  intl = tmp2(1112).intl;
+  PressableOpacity = tmp2(6809).PressableOpacity;
+  intl = tmp2(1113).intl;
   obj8 = { category: subblock.name };
-  intl2 = tmp2(1112).intl;
+  intl2 = tmp2(1113).intl;
   let tmp9Result = null != assetUrl;
   ({ radius: nativeDefault.radii.lg });
   if (tmp9Result) {
@@ -146,11 +146,11 @@ export default function _default(subblock) {
     tmp9Result = tmp9(FastImageDefault, obj10);
   }
   items1 = [tmp9Result, ];
-  const tmp2Result = subblock(6381);
+  const tmp2Result = subblock(8294);
   let result = tmp2Result.shouldShowLimitedTimeBadge(date);
   if (result) {
     const obj12 = { style: tmp.limitedTimeBadge };
-    result = tmp9(tmp2(11284).LimitedTimeBadge, obj12);
+    result = tmp9(tmp2(8687).LimitedTimeBadge, obj12);
   }
   items1[1] = result;
   return closure_7(tmp11, obj6);

@@ -1,26 +1,27 @@
 // Module ID: 502
 // Function ID: 503
 // Name: AuthenticationStore
-// Dependencies: [503, 1070, 1071, 1096, 3, 1097, 510, 1098, 1257, 15690, 572, 15691, 7370, 5851, 1255, 15692, 1243, 13455, 504, 12046, 2121, 15693, 8390, 2119, 2]
+// Dependencies: [503, 1070, 1071, 1096, 1097, 3, 1098, 510, 1099, 1258, 16029, 572, 16030, 7272, 5862, 1256, 16031, 1244, 13314, 504, 11792, 2124, 16032, 9754, 2122, 2]
 
 // Module 502 (AuthenticationStore)
 import LoggerDefault from "Logger" /* 3 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage6 from "Storage" /* 510 */;
 import Dispatcher2 from "Dispatcher" /* 572 */;
-import TokenManagerAll from "TokenManager" /* 1097 */;
-import router_utils from "router_utils" /* 1098 */;
-import SentryUtilsDefault from "SentryUtils" /* 1243 */;
-import FingerprintUtils from "FingerprintUtils" /* 1255 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import Server from "Server" /* 2119 */;
-import APIErrorDefault from "APIError" /* 5851 */;
-import getAuthenticationErrorsFromAPIError from "getAuthenticationErrorsFromAPIError" /* 7370 */;
-import AuthenticationUtils from "AuthenticationUtils" /* 8390 */;
-import isStaffFromRawUserDefault from "isStaffFromRawUser" /* 13455 */;
-import fetchExperiments2 from "fetchExperiments" /* 15690 */;
-import awaitExperiments from "awaitExperiments" /* 15691 */;
-import TrackingConsentUtilsDefault from "TrackingConsentUtils" /* 15692 */;
+import CollectiblesSequencedOfferRevealConstants from "CollectiblesSequencedOfferRevealConstants" /* 1097 */;
+import TokenManagerAll from "TokenManager" /* 1098 */;
+import router_utils from "router_utils" /* 1099 */;
+import SentryUtilsDefault from "SentryUtils" /* 1244 */;
+import FingerprintUtils from "FingerprintUtils" /* 1256 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import Server from "Server" /* 2122 */;
+import APIErrorDefault from "APIError" /* 5862 */;
+import getAuthenticationErrorsFromAPIError from "getAuthenticationErrorsFromAPIError" /* 7272 */;
+import AuthenticationUtils from "AuthenticationUtils" /* 9754 */;
+import isStaffFromRawUserDefault from "isStaffFromRawUser" /* 13314 */;
+import fetchExperiments2 from "fetchExperiments" /* 16029 */;
+import awaitExperiments from "awaitExperiments" /* 16030 */;
+import TrackingConsentUtilsDefault from "TrackingConsentUtils" /* 16031 */;
 import BrowserHandoffStore from "BrowserHandoffStore" /* 503 */;
 import MobileCacheSnapshotStore from "MobileCacheSnapshotStore" /* 1070 */;
 import Constants from "Constants" /* 1071 */;
@@ -29,7 +30,7 @@ import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 const Dispatcher = Dispatcher2;
-let _null, c33, c4, c5, challenge;
+let _null, c34, c4, c5, challenge;
 
 let EXISTING_USER_AGE_GATE_MODAL_KEY;
 let LoginStates;
@@ -38,7 +39,7 @@ let c10;
 let closure_12;
 let metroImportAll;
 let unpackModuleId;
-const f79800 = (body) => {
+const f80747 = (body) => {
   let assignments;
   let guild_experiments;
   body = body.body;
@@ -60,16 +61,16 @@ const f79800 = (body) => {
   }
   const obj5 = Dispatcher;
   obj5.dispatch({ type: "EXPERIMENTS_FETCH_SUCCESS", fingerprint, experiments: assignments, guildExperiments: guild_experiments });
-  c33 = null;
+  c34 = null;
   const obj6 = awaitExperiments;
   obj6.onExperimentsLoaded();
 };
-const f79801 = () => {
-  c33 = null;
+const f80748 = () => {
+  c34 = null;
   const obj = Dispatcher;
   obj.dispatch({ type: "EXPERIMENTS_FETCH_FAILURE" });
 };
-const f79802 = () => {
+const f80749 = () => {
   const obj = router_utils;
   obj.transitionTo(constants.REGISTER);
 };
@@ -100,8 +101,8 @@ function fetchFingerprint(arg0) {
     value = tmp4;
   }
   installation = value;
-  if (null != closure_33) {
-    return closure_33;
+  if (null != closure_34) {
+    return closure_34;
   } else {
     if (null != _null) {
       let token = _null;
@@ -132,8 +133,8 @@ function fetchFingerprint(arg0) {
           fetchExperiments2;
           tmpResult4 = router_utils;
           const experiments = fetchExperiments(obj3);
-          nextPromise = experiments.then(f79800, f79801);
-          closure_33 = nextPromise;
+          nextPromise = experiments.then(f80747, f80748);
+          closure_34 = nextPromise;
         }
         return nextPromise;
       }
@@ -147,12 +148,12 @@ function handleLogout(isSwitchingAccount) {
   const tmp2 = null != obj.getToken();
   const Storage = Storage6.Storage;
   const obj2 = { tokenManagerHasToken: tmp2, storageHasToken: null != Storage.get(authStore2) };
-  closure_13.verbose("handleLogout called.", obj2);
+  closure_14.verbose("handleLogout called.", obj2);
   const obj3 = TokenManagerAll;
   const tmp5 = null != obj3.getToken();
   const Storage2 = Storage6.Storage;
   const obj4 = { tokenManagerHasToken: tmp5, storageHasToken: null != Storage2.get(authStore2) };
-  closure_13.verbose("removeAuthToken called.", obj4);
+  closure_14.verbose("removeAuthToken called.", obj4);
   const obj5 = TokenManagerAll;
   obj5.removeAnalyticsToken();
   let flag;
@@ -166,17 +167,19 @@ function handleLogout(isSwitchingAccount) {
   }
   if (!flag) {
     if (removeTokenResult) {
-      closure_22 = c21;
-      c21 = null;
+      closure_23 = c22;
+      c22 = null;
       const Storage3 = tmp3(510).Storage;
       Storage3.remove(fingerprint);
     }
     fetchFingerprint();
+    const Storage4 = tmp3(510).Storage;
+    Storage4.remove(closure_13);
   }
   const PersistedStore = get_initializedDefault.PersistedStore;
   isSwitchingAccount = undefined;
   const clearAll = PersistedStore.clearAll;
-  const obj7 = { omit: ["InstallationManagerStore", "AgeGateStore", "NativePermissionsStore", "MultiAccountStore", "DraftStore", "OverlayStoreV2", "StreamerModeStore", "LoginRequiredActionStore", "LayoutStore", "OverlaySettingsStore", "ApexExperimentStore", "AccessibilityStore", "DerivedQosDataStore"], type: str };
+  const obj7 = { omit: ["InstallationManagerStore", "AgeGateStore", "NativePermissionsStore", "MultiAccountStore", "DraftStore", "ChannelTabsStore", "OverlayStoreV2", "StreamerModeStore", "LoginRequiredActionStore", "LayoutStore", "OverlaySettingsStore", "ApexExperimentStore", "AccessibilityStore", "DerivedQosDataStore"], type: str };
   if (isSwitchingAccount != null) {
     isSwitchingAccount = isSwitchingAccount.isSwitchingAccount;
   }
@@ -185,44 +188,45 @@ function handleLogout(isSwitchingAccount) {
     str = "user-data-only";
   }
   clearAll(obj7);
-  const Store = tmp14(504).Store;
+  const Store = tmp16(504).Store;
   const result = Store.removeAllConditionalListeners();
   MobileCacheSnapshotStore.clearAll();
-  const tmp14Result = SentryUtilsDefault;
-  tmp14Result.clearUser();
-  const Storage4 = tmp3(510).Storage;
-  Storage4.remove(user_id_cache);
+  const tmp16Result = SentryUtilsDefault;
+  tmp16Result.clearUser();
+  const Storage5 = tmp3(510).Storage;
+  Storage5.remove(user_id_cache);
   id = null;
   sessionId = null;
   let isSwitchingAccount1;
   if (isSwitchingAccount != null) {
     isSwitchingAccount1 = isSwitchingAccount.isSwitchingAccount;
   }
-  NONE = isSwitchingAccount1 ? tmp22.LOGGING_IN : tmp22.NONE;
-  c28 = "";
-  let c30 = null;
-  c29 = false;
-  c36 = false;
-  closure_37 = false;
+  NONE = isSwitchingAccount1 ? tmp24.LOGGING_IN : tmp24.NONE;
+  c29 = "";
+  let c31 = null;
+  c30 = false;
+  c37 = false;
+  closure_38 = false;
   items = [];
-  const tmp23 = c31;
-  if (tmp23) {
-    items.push({ type: "totp" });
-  }
   const tmp25 = c32;
   if (tmp25) {
+    items.push({ type: "totp" });
+  }
+  const tmp27 = c33;
+  if (tmp27) {
     items.push({ type: "backup" });
   }
-  const tmp27 = c29;
-  if (tmp27) {
+  const tmp29 = c30;
+  if (tmp29) {
     items.push({ type: "sms" });
   }
 }
 ({ AnalyticEvents: metroImportAll, LoginStates } = Constants);
 ({ Platforms: c10, Routes: unpackModuleId, TOKEN_KEY: closure_12 } = Constants);
 ({ EXISTING_USER_AGE_GATE_MODAL_KEY, NEW_USER_AGE_GATE_MODAL_KEY } = AgeGateConstants);
+let closure_13 = CollectiblesSequencedOfferRevealConstants.COLLECTIBLES_SEQUENCED_OFFER_REVEAL_STORAGE_KEY;
 let tmp4 = new LoggerDefault("AuthenticationStore");
-let closure_13 = tmp4;
+let closure_14 = tmp4;
 let fingerprint = "fingerprint";
 const analytics_installation = "analytics_installation";
 const user_id_cache = "user_id_cache";
@@ -230,23 +234,23 @@ let id = null;
 let sessionId = null;
 let authSessionIdHash = null;
 const staticAuthSessionId = null;
-let c21 = null;
-let closure_22 = null;
+let c22 = null;
+let closure_23 = null;
 let installation = null;
 let analyticsToken = null;
 let NONE = LoginStates.NONE;
-let c26 = false;
+let c27 = false;
 let authenticator_types = [];
-let c28 = "";
-let c29 = false;
-let c30 = null;
-let c31 = false;
+let c29 = "";
+let c30 = false;
+let c31 = null;
 let c32 = false;
-let closure_33 = null;
-let c34 = null;
-let c35 = false;
+let c33 = false;
+let closure_34 = null;
+let c35 = null;
 let c36 = false;
-let closure_37 = false;
+let c37 = false;
+let closure_38 = false;
 let items = [];
 let Store = get_initializedDefault.Store;
 class AuthenticationStore extends Store {
@@ -278,7 +282,7 @@ class AuthenticationStore extends Store {
       let promise = fetchFingerprint();
       if (tmp7) {
         function fireApex() {
-          const promise = require("asyncRequire")(paths[19], paths.paths);
+          const promise = require("asyncRequire")(paths[20], paths.paths);
           promise.then((fetchInstallationExperiments) => fetchInstallationExperiments.fetchInstallationExperiments(null));
         }
         promise.then(fireApex, fireApex);
@@ -313,7 +317,7 @@ class AuthenticationStore extends Store {
     return obj.isAuthenticated();
   }
   getFingerprint() {
-    return c21;
+    return c22;
   }
   getInstallationForTracking() {
     let tmp = null;
@@ -331,7 +335,7 @@ class AuthenticationStore extends Store {
     return analyticsToken;
   }
   getMFATicket() {
-    return c28;
+    return c29;
   }
   getMFAMethods() {
     return items;
@@ -354,19 +358,19 @@ class AuthenticationStore extends Store {
     }
   }
   allowLogoutRedirect() {
-    return !c26;
+    return !c27;
   }
   getSuspendedUserToken() {
-    return c34;
+    return c35;
   }
   isSuspendedUserTokenExpired() {
-    return null != c34 && c35;
+    return null != c35 && c36;
   }
   getIsPasswordlessActive() {
-    return c36;
+    return c37;
   }
   attemptedPasswordLogin() {
-    return closure_37;
+    return closure_38;
   }
 }
 const prototype = AuthenticationStore.prototype;
@@ -384,7 +388,7 @@ let obj = {
     const tmp3 = null != obj.getToken();
     const Storage = Storage6.Storage;
     const obj2 = { tokenManagerHasToken: tmp3, storageHasToken: null != Storage.get(authStore2) };
-    closure_13.verbose("handleConnectionOpen called", obj2);
+    closure_14.verbose("handleConnectionOpen called", obj2);
     ({ id, username, email } = user);
     const setUser = SentryUtilsDefault.setUser;
     SentryUtilsDefault;
@@ -436,7 +440,7 @@ let obj = {
     const tmp6 = null != obj.getToken();
     const Storage = Storage6.Storage;
     const obj2 = { tokenManagerHasToken: tmp6, storageHasToken: null != Storage.get(authStore2) };
-    closure_13.verbose("setAuthToken called.", obj2);
+    closure_14.verbose("setAuthToken called.", obj2);
     const tmp9 = null != id2 && id2 === id;
     if (!tmp9) {
       const tmp5Result = TokenManagerAll;
@@ -448,8 +452,8 @@ let obj = {
       const tmp5Result4 = TokenManagerAll;
       tmp5Result4.setAnalyticsToken(analyticsToken);
     }
-    closure_22 = c21;
-    c21 = null;
+    closure_23 = c22;
+    c22 = null;
     const Storage2 = tmp7(510).Storage;
     Storage2.remove(fingerprint);
     id = user.id;
@@ -464,14 +468,14 @@ let obj = {
     const tmp3 = null != obj.getToken();
     const Storage = Storage6.Storage;
     const obj2 = { tokenManagerHasToken: tmp3, storageHasToken: null != Storage.get(authStore2) };
-    closure_13.verbose(combined, obj2);
+    closure_14.verbose(combined, obj2);
     if (4004 === code) {
-      const tmp6 = c26;
+      const tmp6 = c27;
       if (tmp6) {
-        c26 = true;
+        c27 = true;
         handleLogout();
         const obj4 = Dispatcher;
-        obj4.wait(f79802);
+        obj4.wait(f80749);
       } else {
         const obj3 = { user_id: Storage2.get(user_id_cache) };
         const track = AnalyticsUtilsDefault.track;
@@ -493,8 +497,8 @@ let obj = {
   },
   LOGIN: function handleLogin(arg0) {
     NONE = LoginStates.LOGGING_IN;
-    const tmp2 = closure_37 || true === tmp;
-    closure_37 = tmp2;
+    const tmp2 = closure_38 || true === tmp;
+    closure_38 = tmp2;
   },
   LOGIN_SUCCESS: function handleLoginSuccess(token) {
     NONE = LoginStates.NONE;
@@ -503,50 +507,50 @@ let obj = {
     const tmp = null != obj.getToken();
     const Storage = Storage6.Storage;
     const obj2 = { tokenManagerHasToken: tmp, storageHasToken: null != Storage.get(authStore2) };
-    closure_13.verbose("setAuthToken called.", obj2);
+    closure_14.verbose("setAuthToken called.", obj2);
     const obj3 = TokenManagerAll;
     obj3.removeAnalyticsToken();
     const obj4 = TokenManagerAll;
     obj4.setToken(token, undefined);
-    closure_22 = c21;
-    c21 = null;
+    closure_23 = c22;
+    c22 = null;
     const Storage2 = Storage6.Storage;
     Storage2.remove(fingerprint);
-    c28 = "";
-    c29 = false;
-    let c30 = null;
+    c29 = "";
+    c30 = false;
+    let c31 = null;
     c5 = null;
     items = [];
-    const tmp6 = c31;
+    const tmp6 = c32;
     if (tmp6) {
       items.push({ type: "totp" });
     }
-    const tmp8 = c32;
+    const tmp8 = c33;
     if (tmp8) {
       items.push({ type: "backup" });
     }
-    const tmp10 = c29;
+    const tmp10 = c30;
     if (tmp10) {
       items.push({ type: "sms" });
     }
-    c36 = false;
-    c34 = null;
+    c37 = false;
+    c35 = null;
   },
   LOGIN_FAILURE: function handleLoginFailure(error) {
-    c28 = "";
-    c29 = false;
-    let c30 = null;
+    c29 = "";
+    c30 = false;
+    let c31 = null;
     c5 = null;
     items = [];
     error = error.error;
-    if (c31) {
+    if (c32) {
       items.push({ type: "totp" });
     }
-    const tmp2 = c32;
+    const tmp2 = c33;
     if (tmp2) {
       items.push({ type: "backup" });
     }
-    const tmp4 = c29;
+    const tmp4 = c30;
     if (tmp4) {
       items.push({ type: "sms" });
     }
@@ -562,29 +566,29 @@ let obj = {
     let webauthn;
     ({ ticket, webauthn } = arg0);
     if (null != ticket) {
-      c28 = ticket;
-      c29 = tmp;
+      c29 = ticket;
+      c30 = tmp;
       if (webauthn == null) {
         webauthn = null;
       }
       challenge = webauthn;
-      c32 = tmp2;
-      c31 = tmp3;
+      c33 = tmp2;
+      c32 = tmp3;
       c5 = tmp4;
       items = [];
       if (null != webauthn) {
         const obj = { type: "webauthn", challenge };
         items.push(obj);
       }
-      const tmp7 = c31;
+      const tmp7 = c32;
       if (tmp7) {
         items.push({ type: "totp" });
       }
-      const tmp9 = c32;
+      const tmp9 = c33;
       if (tmp9) {
         items.push({ type: "backup" });
       }
-      const tmp11 = c29;
+      const tmp11 = c30;
       if (tmp11) {
         items.push({ type: "sms" });
       }
@@ -612,22 +616,22 @@ let obj = {
   },
   LOGIN_RESET: function handleLoginReset(isMultiAccount) {
     NONE = LoginStates.NONE;
-    c28 = "";
-    c29 = false;
-    let c30 = null;
+    c29 = "";
+    c30 = false;
+    let c31 = null;
     c5 = null;
     c4 = null;
     if (!isMultiAccount.isMultiAccount) {
       items = [];
-      const tmp = c31;
+      const tmp = c32;
       if (tmp) {
         items.push({ type: "totp" });
       }
-      const tmp3 = c32;
+      const tmp3 = c33;
       if (tmp3) {
         items.push({ type: "backup" });
       }
-      const tmp5 = c29;
+      const tmp5 = c30;
       if (tmp5) {
         items.push({ type: "sms" });
       }
@@ -635,7 +639,7 @@ let obj = {
       const tmp9 = null != obj.getToken();
       const Storage = Storage6.Storage;
       const obj2 = { tokenManagerHasToken: tmp9, storageHasToken: null != Storage.get(authStore2) };
-      closure_13.verbose("removeAuthToken called.", obj2);
+      closure_14.verbose("removeAuthToken called.", obj2);
       const obj3 = TokenManagerAll;
       obj3.removeAnalyticsToken();
       const obj4 = TokenManagerAll;
@@ -647,9 +651,9 @@ let obj = {
     NONE = LoginStates.NONE;
   },
   LOGIN_SUSPENDED_USER: function handleSuspendedUserLogin(suspendedUserToken) {
-    c36 = false;
+    c37 = false;
     suspendedUserToken = suspendedUserToken.suspendedUserToken;
-    c35 = false;
+    c36 = false;
     setImmediate(() => {
       const obj = router_utils;
       return obj.transitionTo(constants.ACCOUNT_STANDING);
@@ -661,30 +665,30 @@ let obj = {
     let obj3;
     let obj6;
     fingerprint = fingerprint.fingerprint;
-    if (null == c21) {
+    if (null == c22) {
       if (null != fingerprint) {
         let extractIdResult = null;
         const track2 = AnalyticsUtilsDefault.track;
         const USER_FINGERPRINT_CHANGED = metroImportAll.USER_FINGERPRINT_CHANGED;
         AnalyticsUtilsDefault;
-        if (null != closure_22) {
+        if (null != closure_23) {
           const obj4 = FingerprintUtils;
-          extractIdResult = obj4.extractId(closure_22);
+          extractIdResult = obj4.extractId(closure_23);
         }
         const obj5 = { old_fingerprint: extractIdResult, new_fingerprint: obj6.extractId(fingerprint) };
         obj6 = FingerprintUtils;
         track2(USER_FINGERPRINT_CHANGED, obj5);
-        c21 = fingerprint;
-        closure_22 = fingerprint;
+        c22 = fingerprint;
+        closure_23 = fingerprint;
         const Storage = Storage6.Storage;
-        const result = Storage.set(fingerprint, c21);
+        const result = Storage.set(fingerprint, c22);
       } else {
         fetchFingerprint();
       }
     } else {
-      const tmp2 = null != fingerprint && c21 !== fingerprint;
+      const tmp2 = null != fingerprint && c22 !== fingerprint;
       if (tmp2) {
-        const obj = { fingerprint: obj2.extractId(c21), dropped_fingerprint: obj3.extractId(fingerprint) };
+        const obj = { fingerprint: obj2.extractId(c22), dropped_fingerprint: obj3.extractId(fingerprint) };
         const track = AnalyticsUtilsDefault.track;
         const EXTERNAL_FINGERPRINT_DROPPED = metroImportAll.EXTERNAL_FINGERPRINT_DROPPED;
         AnalyticsUtilsDefault;
@@ -713,13 +717,13 @@ let obj = {
     const tmp = null != obj.getToken();
     const Storage = Storage6.Storage;
     const obj2 = { tokenManagerHasToken: tmp, storageHasToken: null != Storage.get(authStore2) };
-    closure_13.verbose("setAuthToken called.", obj2);
+    closure_14.verbose("setAuthToken called.", obj2);
     const obj3 = TokenManagerAll;
     obj3.removeAnalyticsToken();
     const obj4 = TokenManagerAll;
     obj4.setToken(token, undefined);
-    closure_22 = c21;
-    c21 = null;
+    closure_23 = c22;
+    c22 = null;
     const Storage2 = Storage6.Storage;
     Storage2.remove(fingerprint);
   },
@@ -736,12 +740,12 @@ let obj = {
     const tmp3 = null != obj.getToken();
     const Storage = Storage6.Storage;
     const obj2 = { tokenManagerHasToken: tmp3, storageHasToken: null != Storage.get(authStore2) };
-    closure_13.verbose("handleUpdateToken called", obj2);
+    closure_14.verbose("handleUpdateToken called", obj2);
     const obj3 = TokenManagerAll;
     const tmp6 = null != obj3.getToken();
     const Storage2 = Storage6.Storage;
     const obj4 = { tokenManagerHasToken: tmp6, storageHasToken: null != Storage2.get(authStore2) };
-    closure_13.verbose("setAuthToken called.", obj4);
+    closure_14.verbose("setAuthToken called.", obj4);
     let tmp8 = null != userId;
     if (tmp8) {
       tmp8 = userId === id;
@@ -752,8 +756,8 @@ let obj = {
     }
     const tmpResult2 = TokenManagerAll;
     tmpResult2.setToken(token, userId);
-    closure_22 = c21;
-    c21 = null;
+    closure_23 = c22;
+    c22 = null;
     const Storage3 = Storage6.Storage;
     Storage3.remove(fingerprint);
   },
@@ -780,7 +784,7 @@ let obj = {
     const fetchExperiments = tmp5.fetchExperiments;
     obj5 = router_utils;
     const experiments = fetchExperiments(obj3);
-    closure_33 = experiments.then(f79800, f79801);
+    closure_34 = experiments.then(f80747, f80748);
   },
   CURRENT_USER_UPDATE: function handleUserUpdate(user) {
     user = user.user;
@@ -792,13 +796,13 @@ let obj = {
     const result = Storage.set(user_id_cache, user.id);
   },
   AGE_GATE_LOGOUT_UNDERAGE_NEW_USER: function handleAgeGateUnderage() {
-    c26 = true;
+    c27 = true;
     handleLogout();
     const obj = Dispatcher;
-    obj.wait(f79802);
+    obj.wait(f80749);
   },
   CLOSE_SUSPENDED_USER: function handleSuspendedUserClosed() {
-    c34 = null;
+    c35 = null;
     NONE = LoginStates.NONE;
     handleLogout();
     setImmediate(() => {
@@ -807,20 +811,20 @@ let obj = {
     });
   },
   SUSPENDED_USER_TOKEN_EXPIRED: function handleSuspendedUserTokenExpired() {
-    if (null != c34) {
-      const tmp = c35;
+    if (null != c35) {
+      const tmp = c36;
       if (!tmp) {
-        c35 = true;
+        c36 = true;
       }
     }
     return false;
   },
   PASSWORDLESS_FAILURE: function handlePasswordlessFailure(error) {
     error = error.error;
-    c28 = "";
-    c29 = false;
-    let c30 = null;
-    c36 = false;
+    c29 = "";
+    c30 = false;
+    let c31 = null;
+    c37 = false;
     c5 = null;
     if (error instanceof APIErrorDefault) {
       const obj = getAuthenticationErrorsFromAPIError;
@@ -834,7 +838,7 @@ let obj = {
     }
   },
   PASSWORDLESS_START: function handlePasswordlessStart() {
-    c36 = true;
+    c37 = true;
     NONE = LoginStates.LOGGING_IN;
   }
 };

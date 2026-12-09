@@ -1,8 +1,8 @@
-// Module ID: 6591
-// Function ID: 6592
+// Module ID: 6255
+// Function ID: 6256
 // Dependencies: [2]
 
-// Module 6591
+// Module 6255
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/outfit/magical.png.js");

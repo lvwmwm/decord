@@ -1,15 +1,15 @@
-// Module ID: 16941
-// Function ID: 16942
+// Module ID: 17299
+// Function ID: 17300
 // Name: EchoCancellationSetting
-// Dependencies: [2133, 9614, 504, 12030, 1112, 10477, 2]
+// Dependencies: [2136, 8417, 504, 11776, 1113, 14378, 2]
 
-// Module 16941 (EchoCancellationSetting)
+// Module 17299 (EchoCancellationSetting)
 import get_initialized from "get initialized" /* 504 */;
-import intl2 from "intl" /* 1112 */;
-import SettingsConstants from "SettingsConstants" /* 9614 */;
-import UserSettingsVoiceUtils from "UserSettingsVoiceUtils" /* 10477 */;
-import MediaEngineStore from "MediaEngineStore" /* 2133 */;
-import SettingBuilders from "SettingBuilders" /* 12030 */;
+import intl2 from "intl" /* 1113 */;
+import SettingsConstants from "SettingsConstants" /* 8417 */;
+import UserSettingsVoiceUtils from "UserSettingsVoiceUtils" /* 14378 */;
+import MediaEngineStore from "MediaEngineStore" /* 2136 */;
+import SettingBuilders from "SettingBuilders" /* 11776 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

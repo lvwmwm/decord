@@ -1,21 +1,23 @@
-// Module ID: 14838
-// Function ID: 14839
+// Module ID: 15105
+// Function ID: 15106
 // Name: searchSounds
-// Dependencies: [6941, 1071, 551, 1257, 5047, 7046, 10464, 2]
-// Exports: searchSounds, trackSearchResultViewed, trackSearchStart
+// Dependencies: [6064, 1071, 551, 1258, 6691, 5132, 6577, 14368, 2]
+// Exports: rankSounds, searchSounds, trackSearchResultViewed, trackSearchStart, trackSoundSearch
 
-// Module 14838 (searchSounds)
+// Module 15105 (searchSounds)
 import debounceDefault from "debounce" /* 551 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5047 */;
-import fuzzysearchDefault from "fuzzysearch" /* 7046 */;
-import SoundboardUtils from "SoundboardUtils" /* 10464 */;
-import EmojiStore from "EmojiStore" /* 6941 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5132 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6577 */;
+import NitroPremiumSoundUtils from "NitroPremiumSoundUtils" /* 6691 */;
+import EmojiStore from "EmojiStore" /* 6064 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
 let hasOwnProperty;
+let tmp4;
+const SoundboardUtils = tmp4(14368);
 function trackSearchStart(location_stack, channel_id) {
   const obj = AnalyticsUtilsDefault;
   const obj2 = { channel_id, search_type: hasOwnProperty.SOUNDBOARD, location_stack };
@@ -33,38 +35,32 @@ let result = size.fileFinishedImporting("modules/soundboard/searchSounds.tsx");
 
 export { trackSearchStart };
 export { trackSearchResultViewed };
-export function searchSounds(arg0, availableSounds, stateFromStores, channel, arg4) {
+export function rankSounds(arg0, arr, arg2, arg3) {
   let closure_0 = arg0;
-  let closure_1 = stateFromStores;
-  let closure_2 = channel;
-  let closure_3 = arg4;
-  let closure_4 = availableSounds.reduce((acc, soundId) => {
+  let closure_1 = arg2;
+  let closure_2 = arg3;
+  let closure_3 = arr.reduce((acc, soundId) => {
     let names;
-    let id;
-    const tmp = closure_6;
-    const tmp2 = closure_3;
-    if (channel != null) {
-      id = tmp3.id;
-    }
-    tmp(tmp2, id);
     soundId = soundId.soundId;
     const toLocaleLowerCaseResult = closure_0.toLocaleLowerCase();
-    const name = soundId.name;
-    const toLocaleLowerCaseResult1 = name.toLocaleLowerCase();
+    const obj = NitroPremiumSoundUtils;
+    const soundboardSoundName = obj.getSoundboardSoundName(soundId);
+    const toLocaleLowerCaseResult1 = soundboardSoundName.toLocaleLowerCase();
     let customEmojiById = null;
-    const tmp7 = stateFromStores;
+    const tmp2 = stateFromStores;
+    const tmp3 = channel;
     if (null != soundId.emojiId) {
       customEmojiById = EmojiStore.getCustomEmojiById(soundId.emojiId);
     }
     let result = null;
     if (null != soundId.emojiName) {
-      const obj2 = UnicodeEmojisDefault;
-      result = obj2.convertSurrogateToName(soundId.emojiName, false);
+      const obj4 = UnicodeEmojisDefault;
+      result = obj4.convertSurrogateToName(soundId.emojiName, false);
     }
     let byName = null;
     if (null != result) {
-      const obj3 = UnicodeEmojisDefault;
-      byName = obj3.getByName(result);
+      const obj5 = UnicodeEmojisDefault;
+      byName = obj5.getByName(result);
     }
     if (null != customEmojiById) {
       const items = [customEmojiById.name];
@@ -102,20 +98,18 @@ export function searchSounds(arg0, availableSounds, stateFromStores, channel, ar
     if (names.some((item) => item.endsWith(toLocaleLowerCaseResult))) {
       sum4 = sum3 + 3;
     }
-    const name2 = soundId.name;
     let sum5 = sum4;
-    const tmp22 = fuzzysearchDefault;
-    if (tmp22(toLocaleLowerCaseResult, name2.toLocaleLowerCase())) {
+    if (fuzzysearchDefault(toLocaleLowerCaseResult, toLocaleLowerCaseResult1)) {
       sum5 = sum4 + 2;
     }
     let sum6 = sum5;
-    if (names.some((item) => stateFromStores(channel[5])(toLocaleLowerCaseResult, item))) {
+    if (names.some((item) => stateFromStores(channel[6])(toLocaleLowerCaseResult, item))) {
       sum6 = sum5 + 1;
     }
     let result1 = sum6 > 0;
     if (0 < sum6) {
-      const obj4 = SoundboardUtils;
-      result1 = obj4.canUseSoundboardSound(tmp7, soundId, tmp3);
+      const tmp4Result = SoundboardUtils;
+      result1 = tmp4Result.canUseSoundboardSound(tmp2, soundId, tmp3);
     }
     let sum7 = sum6;
     if (result1) {
@@ -124,13 +118,124 @@ export function searchSounds(arg0, availableSounds, stateFromStores, channel, ar
     acc[soundId] = sum7;
     return acc;
   }, {});
-  const found = availableSounds.filter((item) => closure_4[item.soundId] > 0);
-  const sorted = found.sort((arg0, arg1) => closure_4[arg1.soundId] - closure_4[arg0.soundId]);
-  let id;
-  let tmp2 = closure_7;
-  if (channel != null) {
-    id = channel.id;
+  const found = arr.filter((item) => closure_3[item.soundId] > 0);
+  return found.sort((arg0, arg1) => closure_3[arg1.soundId] - closure_3[arg0.soundId]);
+}
+export function trackSoundSearch(arg0, arg1, arg2, id, arg4) {
+  if (arg1.length > 0) {
+    id = undefined;
+    const tmp = closure_6;
+    if (id != null) {
+      id = id.id;
+    }
+    tmp(arg4, id);
   }
-  tmp2(sorted, arg4, id, arg0);
+  let id1;
+  const tmp5 = closure_7;
+  if (id != null) {
+    id1 = id.id;
+  }
+  tmp5(arg2, arg4, id1, arg0);
+}
+export function searchSounds(arg0, availableSounds, stateFromStores, channel, arg4) {
+  let closure_0 = arg0;
+  let closure_1 = stateFromStores;
+  let closure_2 = channel;
+  let closure_3 = availableSounds.reduce((acc, soundId) => {
+    let names;
+    soundId = soundId.soundId;
+    const toLocaleLowerCaseResult = closure_0.toLocaleLowerCase();
+    const obj = NitroPremiumSoundUtils;
+    const soundboardSoundName = obj.getSoundboardSoundName(soundId);
+    const toLocaleLowerCaseResult1 = soundboardSoundName.toLocaleLowerCase();
+    let customEmojiById = null;
+    const tmp2 = stateFromStores;
+    const tmp3 = channel;
+    if (null != soundId.emojiId) {
+      customEmojiById = EmojiStore.getCustomEmojiById(soundId.emojiId);
+    }
+    let result = null;
+    if (null != soundId.emojiName) {
+      const obj4 = UnicodeEmojisDefault;
+      result = obj4.convertSurrogateToName(soundId.emojiName, false);
+    }
+    let byName = null;
+    if (null != result) {
+      const obj5 = UnicodeEmojisDefault;
+      byName = obj5.getByName(result);
+    }
+    if (null != customEmojiById) {
+      const items = [customEmojiById.name];
+      names = items;
+    } else {
+      names = undefined;
+      if (byName != null) {
+        names = byName.names;
+      }
+      if (names == null) {
+        names = [];
+      }
+    }
+    let num = 0;
+    if (toLocaleLowerCaseResult === toLocaleLowerCaseResult1) {
+      num = 8;
+    }
+    let sum = num;
+    if (names.includes(toLocaleLowerCaseResult)) {
+      sum = num + 7;
+    }
+    let sum1 = sum;
+    if (toLocaleLowerCaseResult1.startsWith(toLocaleLowerCaseResult)) {
+      sum1 = sum + 6;
+    }
+    let sum2 = sum1;
+    if (names.some((item) => item.startsWith(toLocaleLowerCaseResult))) {
+      sum2 = sum1 + 5;
+    }
+    let sum3 = sum2;
+    if (toLocaleLowerCaseResult1.endsWith(toLocaleLowerCaseResult)) {
+      sum3 = sum2 + 4;
+    }
+    let sum4 = sum3;
+    if (names.some((item) => item.endsWith(toLocaleLowerCaseResult))) {
+      sum4 = sum3 + 3;
+    }
+    let sum5 = sum4;
+    if (fuzzysearchDefault(toLocaleLowerCaseResult, toLocaleLowerCaseResult1)) {
+      sum5 = sum4 + 2;
+    }
+    let sum6 = sum5;
+    if (names.some((item) => stateFromStores(channel[6])(toLocaleLowerCaseResult, item))) {
+      sum6 = sum5 + 1;
+    }
+    let result1 = sum6 > 0;
+    if (0 < sum6) {
+      const tmp4Result = SoundboardUtils;
+      result1 = tmp4Result.canUseSoundboardSound(tmp2, soundId, tmp3);
+    }
+    let sum7 = sum6;
+    if (result1) {
+      sum7 = sum6 + 100;
+    }
+    acc[soundId] = sum7;
+    return acc;
+  }, {});
+  const found = availableSounds.filter((item) => closure_3[item.soundId] > 0);
+  const sorted = found.sort((arg0, arg1) => closure_3[arg1.soundId] - closure_3[arg0.soundId]);
+  if (availableSounds.length > 0) {
+    let tmp3 = null;
+    let id;
+    let tmp2 = closure_6;
+    if (channel != null) {
+      id = channel.id;
+    }
+    tmp2(arg4, id);
+  }
+  let id1;
+  const tmp6 = closure_7;
+  if (channel != null) {
+    id1 = channel.id;
+  }
+  tmp6(sorted, arg4, id1, arg0);
   return sorted;
 }

@@ -1,24 +1,24 @@
-// Module ID: 14289
-// Function ID: 14290
+// Module ID: 9511
+// Function ID: 9512
 // Name: GameProfileSimilarGames
-// Dependencies: [19, 17, 8849, 21, 575, 5101, 8804, 8812, 8807, 1112, 8854, 14255, 14254, 14261, 14290, 1496, 7540, 14234, 2]
+// Dependencies: [19, 17, 9367, 21, 575, 5186, 9329, 9337, 9332, 1113, 9372, 9436, 9435, 9445, 9512, 1499, 7570, 9383, 2]
 // Exports: default
 
-// Module 14289 (GameProfileSimilarGames)
+// Module 9511 (GameProfileSimilarGames)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
-import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 8807 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8812 */;
-import GameProfileConstants from "GameProfileConstants" /* 8849 */;
-import GameProfileHorizontalScrollViewDefault from "GameProfileHorizontalScrollView" /* 14234 */;
-import GameProfileSectionDefault from "GameProfileSection" /* 14254 */;
-import GameProfileSkeleton from "GameProfileSkeleton" /* 14255 */;
-import GameProfileSkeletonCardRowDefault from "GameProfileSkeletonCardRow" /* 14261 */;
-import useSimilarGamesDefault from "useSimilarGames" /* 14290 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
+import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9332 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9337 */;
+import GameProfileConstants from "GameProfileConstants" /* 9367 */;
+import GameProfileHorizontalScrollViewDefault from "GameProfileHorizontalScrollView" /* 9383 */;
+import GameProfileSectionDefault from "GameProfileSection" /* 9435 */;
+import GameProfileSkeleton from "GameProfileSkeleton" /* 9436 */;
+import GameProfileSkeletonCardRowDefault from "GameProfileSkeletonCardRow" /* 9445 */;
+import useSimilarGamesDefault from "useSimilarGames" /* 9512 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let importDefault;
@@ -32,10 +32,10 @@ let obj5;
 let obj6;
 let obj7;
 function Spacer() {
-  return <hasOwnProperty style={closure_11().spacer} />;
+  return <hasOwnProperty style={closure_12().spacer} />;
 }
 function ListPadding() {
-  return <hasOwnProperty style={closure_11().listPadding} />;
+  return <hasOwnProperty style={closure_12().listPadding} />;
 }
 ({ Pressable: closure_4, View: hasOwnProperty } = react_native);
 let closure_6 = GameProfileConstants.MOBILE_GAME_PROFILE_MAX_WIDTH;
@@ -43,6 +43,7 @@ const jsx = Fragment.jsx;
 const PX_12 = nativeDefault.space.PX_12;
 const PX_16 = nativeDefault.space.PX_16;
 const PX_122 = nativeDefault.space.PX_12;
+const maintainVisibleContentPosition = { disabled: true };
 let createStyles = createStyles_mod;
 let obj = { container: obj2, header: obj3, card: obj4, spacer: { width: PX_12 }, listPadding: { width: PX_16 }, coverArtContainer: obj5, coverArt: { width: "100%", height: "100%" }, skeletonCards: obj6, skeletonArtwork: obj7 };
 obj2 = { gap: nativeDefault.space.PX_8, marginHorizontal: -1 * nativeDefault.space.PX_16 };
@@ -54,14 +55,14 @@ obj5 = { borderRadius: nativeDefault.radii.sm, overflow: "hidden" };
 obj6 = { paddingHorizontal: nativeDefault.space.PX_16 };
 obj7 = { borderRadius: nativeDefault.radii.sm };
 const merged1 = Object.assign(nativeDefault.shadows.SHADOW_LOW);
-let closure_11 = createStyles(obj);
-let closure_14 = react.memo(function SimilarGameCard(game) {
+let closure_12 = createStyles(obj);
+let closure_15 = react.memo(function SimilarGameCard(game) {
   let items2;
   game = game.game;
   const trackAction = game.trackAction;
   const cardWidth = game.cardWidth;
   let shouldOpenGameProfile;
-  let tmp = closure_11();
+  let tmp = closure_12();
   let obj = { gameId: game.id, source: game(shouldOpenGameProfile[7]).GameProfileSources.SimilarGames };
   const tmp2 = trackAction(shouldOpenGameProfile[6]);
   const tmp2Result = tmp2(obj);
@@ -94,21 +95,21 @@ let closure_14 = react.memo(function SimilarGameCard(game) {
     }
   }, items)} accessibilityRole="button" accessibilityLabel={intl.formatToPlainString(game(shouldOpenGameProfile[9]).t["8QLQB+"], obj3)}>{null}</closure_4>;
 });
-let closure_15 = react.memo(function GameProfileSimilarGameSkeleton(cardWidth) {
+let closure_16 = react.memo(function GameProfileSimilarGameSkeleton(cardWidth) {
   cardWidth = cardWidth.cardWidth;
   const animationDelayMs = cardWidth.animationDelayMs;
-  const tmp = closure_11();
+  const tmp = closure_12();
   const GameProfileSkeletonContainer = GameProfileSkeleton.GameProfileSkeletonContainer;
   const items = [tmp.skeletonArtwork, ];
   size = { width: cardWidth, height: cardWidth / 0.75 };
   items[1] = size;
   return <GameProfileSkeletonContainer animationDelayMs={animationDelayMs} style={{ width: cardWidth }}>{null}</GameProfileSkeletonContainer>;
 });
-let closure_16 = react.memo(function GameProfileSimilarGamesSkeleton(cardWidth) {
+let closure_17 = react.memo(function GameProfileSimilarGamesSkeleton(cardWidth) {
   cardWidth = cardWidth.cardWidth;
-  const tmp = closure_11();
-  const GameProfileSectionSkeleton = cardWidth(14254).GameProfileSectionSkeleton;
-  ({ contentContainerStyle: tmp.skeletonCards, children: Array.from({ length: 4 }, (arg0, arg1) => <closure_15 key={arg1} animationDelayMs={arg1 * GameProfileSkeleton.SKELETON_CARD_ANIMATION_DELAY_MS} cardWidth={cardWidth} />) });
+  const tmp = closure_12();
+  const GameProfileSectionSkeleton = cardWidth(9435).GameProfileSectionSkeleton;
+  ({ contentContainerStyle: tmp.skeletonCards, children: Array.from({ length: 4 }, (arg0, arg1) => <closure_16 key={arg1} animationDelayMs={arg1 * GameProfileSkeleton.SKELETON_CARD_ANIMATION_DELAY_MS} cardWidth={cardWidth} />) });
   GameProfileSkeletonCardRowDefault;
   return <GameProfileSectionSkeleton style={tmp.container} headerStyle={tmp.header} showViewAllSkeleton={false} skeletonTitleWidth={124}>{null}</GameProfileSectionSkeleton>;
 });
@@ -122,35 +123,36 @@ export default function GameProfileSimilarGames(trackAction) {
   let tmp7;
   trackAction = trackAction.trackAction;
   const gameId = trackAction.gameId;
-  const tmp = closure_11();
+  const tmp = closure_12();
   ({ similarGames, isFetching } = useSimilarGamesDefault(gameId));
   useSimilarGamesDefault(gameId);
   const result = (Math.min(useWindowDimensionsDefault().width, closure_6) - 2 * PX_16 - 2 * PX_12 - PX_122) / 3;
   importDefault = result;
   if (isFetching) {
-    tmp7 = <closure_16 cardWidth={result} />;
+    tmp7 = <closure_17 cardWidth={result} />;
   } else {
     tmp7 = null;
     if (0 !== similarGames.length) {
       ({ container: obj2.style, header: obj2.headerStyle } = tmp);
       GameProfileSectionDefault;
-      const intl = trackAction(1112).intl;
+      const intl = trackAction(1113).intl;
       ({
         horizontal: true,
         renderScrollComponent: GameProfileHorizontalScrollViewDefault,
         data: similarGames,
         renderItem(game) {
-              return <closure_14 game={arg0.item} trackAction={trackAction} cardWidth={cardWidth} />;
+              return <closure_15 game={arg0.item} trackAction={trackAction} cardWidth={cardWidth} />;
             },
         showsHorizontalScrollIndicator: false,
         ItemSeparatorComponent: Spacer,
         ListHeaderComponent: ListPadding,
         ListFooterComponent: ListPadding,
         decelerationRate: "fast",
-        snapToInterval: result + tmp5
+        snapToInterval: result + tmp5,
+        maintainVisibleContentPosition
       });
-      const FlashList = trackAction(7540).FlashList;
-      tmp7 = <tmp2Result style={null} headerStyle={null} title={intl.string(trackAction(1112).t["6rLyQB"])}>{null}</tmp2Result>;
+      const FlashList = trackAction(7570).FlashList;
+      tmp7 = <tmp2Result style={null} headerStyle={null} title={intl.string(trackAction(1113).t["6rLyQB"])}>{null}</tmp2Result>;
     }
   }
   return tmp7;

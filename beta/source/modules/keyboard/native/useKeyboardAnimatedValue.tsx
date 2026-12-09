@@ -1,21 +1,21 @@
-// Module ID: 7107
-// Function ID: 7108
+// Module ID: 6648
+// Function ID: 6649
 // Name: useKeyboardAnimatedValue
-// Dependencies: [19, 1655, 1380, 5311, 7108, 2]
+// Dependencies: [19, 1658, 1381, 5734, 6649, 2]
 // Exports: default
 
-// Module 7107 (useKeyboardAnimatedValue)
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import timing_timing from "timing/timing" /* 5311 */;
-import useKeyboardDuration from "useKeyboardDuration" /* 7108 */;
+// Module 6648 (useKeyboardAnimatedValue)
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import timing_timing from "timing/timing" /* 5734 */;
+import useKeyboardDuration from "useKeyboardDuration" /* 6649 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-const Easing = _mod1655.Easing;
+const Easing = _mod1658.Easing;
 const bezierResult = Easing.bezier(0.2, 0, 0, 1);
 let c3 = bezierResult;
 const result = size.fileFinishedImporting("modules/keyboard/native/useKeyboardAnimatedValue.tsx");
@@ -27,7 +27,7 @@ export default function useKeyboardAnimatedValue(point) {
   if (arg1 === undefined) {
     flag = true;
   }
-  let obj = require("module_1655");
+  let obj = require("module_1658");
   const sharedValue = obj.useSharedValue(point);
   const items = [sharedValue, point, flag];
   const effect = sharedValue.useEffect(() => {

@@ -1,19 +1,19 @@
-// Module ID: 14401
-// Function ID: 14402
+// Module ID: 14578
+// Function ID: 14579
 // Name: GuildEventRsvpPickerActionSheet
-// Dependencies: [32, 19, 17, 4956, 21, 5101, 575, 8542, 1112, 5329, 7565, 7538, 7309, 7311, 5699, 8532, 5315, 2]
+// Dependencies: [32, 19, 17, 5041, 21, 5186, 575, 9087, 1113, 7596, 7595, 7568, 6889, 6892, 5722, 9077, 5617, 2]
 // Exports: default
 
-// Module 14401 (GuildEventRsvpPickerActionSheet)
+// Module 14578 (GuildEventRsvpPickerActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 4956 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
-import GuildEventRsvpUtils from "GuildEventRsvpUtils" /* 8542 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5041 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import GuildEventRsvpUtils from "GuildEventRsvpUtils" /* 9087 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -21,7 +21,7 @@ let metroImportDefault;
 let obj2;
 let obj3;
 let tmp;
-const GuildScheduledEventModalActionCreators = tmp(8532);
+const GuildScheduledEventModalActionCreators = tmp(9077);
 const View = react_native.View;
 const constants = GuildScheduledEventsConstants.GuildScheduledEventUserResponses;
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
@@ -50,8 +50,8 @@ export default function GuildEventRsvpPickerActionSheet(event) {
   let closure_5;
   let tmp = closure_9();
   let tmp3 = dependencyMap;
-  [defaultValue, tmp6] = defaultValue.useState(event(8542).ResponseOptions.SERIES);
-  let obj = event(8542);
+  [defaultValue, tmp6] = defaultValue.useState(event(9087).ResponseOptions.SERIES);
+  let obj = event(9087);
   const existingRsvp = obj.getExistingRsvp(event.id, null);
   let response;
   if (existingRsvp != null) {
@@ -60,16 +60,16 @@ export default function GuildEventRsvpPickerActionSheet(event) {
   const tmp10 = response === constants.INTERESTED ? constants.UNINTERESTED : constants.INTERESTED;
   closure_5 = tmp10;
   if (tmp10 === constants.INTERESTED) {
-    const intl2 = tmp2(1112).intl;
-    stringResult = intl2.string(tmp2(1112).t.WtORed);
+    const intl2 = tmp2(1113).intl;
+    stringResult = intl2.string(tmp2(1113).t.WtORed);
   } else {
-    const intl = tmp2(1112).intl;
-    stringResult = intl.string(tmp2(1112).t["8MPCVr"]);
+    const intl = tmp2(1113).intl;
+    stringResult = intl.string(tmp2(1113).t["8MPCVr"]);
   }
-  let obj2 = { header: closure_7(tmp2(7565).BottomSheetTitleHeader, { title: stringResult }), children: closure_8(SafeAreaPaddingView, obj3) };
-  const BottomSheet = tmp2(5329).BottomSheet;
+  let obj2 = { header: closure_7(tmp2(7595).BottomSheetTitleHeader, { title: stringResult }), children: closure_8(SafeAreaPaddingView, obj3) };
+  const BottomSheet = tmp2(7596).BottomSheet;
   obj3 = { bottom: true, style: tmp.container, children: items };
-  SafeAreaPaddingView = tmp2(7538).SafeAreaPaddingView;
+  SafeAreaPaddingView = tmp2(7568).SafeAreaPaddingView;
   const obj4 = {
     defaultValue,
     onChange: tmp6,
@@ -79,8 +79,8 @@ export default function GuildEventRsvpPickerActionSheet(event) {
       return closure_1_7(event(dependencyMap[13]).TableRadioRow, obj, value.value);
     })
   };
-  const TableRadioGroup = tmp2(7309).TableRadioGroup;
-  const tmp2Result = event(8542);
+  const TableRadioGroup = tmp2(6889).TableRadioGroup;
+  const tmp2Result = event(9087);
   responseOptions = tmp2Result.getResponseOptions();
   items = [closure_7(TableRadioGroup, obj4), ];
   const obj5 = { style: tmp.buttonWrapper, children: closure_7(Button, obj6) };
@@ -98,10 +98,10 @@ export default function GuildEventRsvpPickerActionSheet(event) {
       const obj2 = ActionSheetActionCreatorsDefault;
       obj2.hideActionSheet();
     },
-    text: intl3.string(event(1112).t.TyCVIq)
+    text: intl3.string(event(1113).t.TyCVIq)
   };
-  Button = tmp2(5699).Button;
-  intl3 = tmp2(1112).intl;
+  Button = tmp2(5722).Button;
+  intl3 = tmp2(1113).intl;
   items[1] = closure_7(closure_5, obj5);
   return closure_7(BottomSheet, obj2);
 };

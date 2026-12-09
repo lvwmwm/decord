@@ -1,10 +1,10 @@
-// Module ID: 5696
-// Function ID: 5697
+// Module ID: 5712
+// Function ID: 5713
 // Name: PlainTextExperimentContext
 // Dependencies: [19, 21, 2]
 // Exports: PlainTextExperimentProvider, usePlainTextExperimentEnabled
 
-// Module 5696 (PlainTextExperimentContext)
+// Module 5712 (PlainTextExperimentContext)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

@@ -1,14 +1,14 @@
-// Module ID: 11792
-// Function ID: 11793
+// Module ID: 11518
+// Function ID: 11519
 // Name: SavedMessageHelpers
-// Dependencies: [5, 11786, 1071, 11793, 11789, 6104, 1112, 11781, 11782, 5783, 5810, 11794, 5110, 2]
+// Dependencies: [5, 11512, 1071, 11519, 11515, 5615, 1113, 11507, 11508, 5899, 5926, 11520, 5195, 1381, 2]
 // Exports: addOrUpdateSavedMessage, removeSavedMessage
 
-// Module 11792 (SavedMessageHelpers)
+// Module 11518 (SavedMessageHelpers)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11786 */;
-import SavedMessagesConstants from "SavedMessagesConstants" /* 11793 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11512 */;
+import SavedMessagesConstants from "SavedMessagesConstants" /* 11519 */;
 import size from "module_2" /* 2 */;
 
 let text;
@@ -206,8 +206,8 @@ obj = function _removeSavedMessage() {
       if (arg0 === 1) {
         throw value;
       } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
+        const obj3 = { value, done: true };
+        return obj3;
       } else {
         return { value: "JSON", done: null };
       }
@@ -223,8 +223,8 @@ obj = function _removeSavedMessage() {
             throw value;
           } else if (arg0 === 2) {
             c4 = 3;
-            const obj3 = { value, done: true };
-            return obj3;
+            const obj4 = { value, done: true };
+            return obj4;
           } else {
             let closure_1 = tmp;
             c0 = undefined;
@@ -242,13 +242,13 @@ obj = function _removeSavedMessage() {
             throw value;
           } else if (arg0 === 2) {
             c4 = 3;
-            const obj6 = { value, done: true };
-            return obj6;
+            const obj7 = { value, done: true };
+            return obj7;
           } else {
-            const obj4 = closure_130_0(closure_130_2[4]);
+            const obj5 = closure_130_0(closure_130_2[4]);
             text = 2;
             c4 = 1;
-            const obj7 = {
+            const obj8 = {
               value: deleteSavedMessageResult.catch((error) => {
                         let message;
                         const open = closure_1_1(closure_1_2[9]).open;
@@ -268,16 +268,16 @@ obj = function _removeSavedMessage() {
                       }),
               done: false
             };
-            deleteSavedMessageResult = obj4.deleteSavedMessage(closure_2);
-            return obj7;
+            deleteSavedMessageResult = obj5.deleteSavedMessage(closure_2);
+            return obj8;
           }
         } else if (arg0 === 1) {
           c4 = 3;
           throw value;
         } else if (arg0 === 2) {
           c4 = 3;
-          const obj8 = { value, done: true };
-          return obj8;
+          const obj9 = { value, done: true };
+          return obj9;
         } else {
           if (null != value) {
             if (null == closure_2.dueAt) {
@@ -291,18 +291,25 @@ obj = function _removeSavedMessage() {
               const tmp19 = c0;
               if (tmp19) {
                 if (null == closure_2.dueAt) {
-                  const tmp27 = c1;
-                  if (!tmp27) {
+                  const tmp29 = c1;
+                  if (!tmp29) {
                     ClockIcon = closure_130_0(closure_130_2[11]).BookmarkIcon;
                   }
-                  const obj9 = { text, icon: ClockIcon };
-                  obj = closure_130_1(closure_130_2[9]);
-                  const openResult = obj.open("SAVED_MESSAGE_REMOVE_SUCCESS", obj9);
+                  const obj10 = { text, icon: ClockIcon };
+                  const obj2 = closure_130_1(closure_130_2[9]);
+                  const openResult = obj2.open("SAVED_MESSAGE_REMOVE_SUCCESS", obj10);
                 }
                 ClockIcon = closure_130_0(closure_130_2[10]).ClockIcon;
               } else {
                 const AccessibilityAnnouncer = closure_130_0(closure_130_2[12]).AccessibilityAnnouncer;
-                AccessibilityAnnouncer.announce(text, "polite");
+                const announce = AccessibilityAnnouncer.announce;
+                let str = "polite";
+                obj = closure_130_0(closure_130_2[13]);
+                const tmp23 = text;
+                if (obj.isAndroid()) {
+                  str = "assertive";
+                }
+                announce(tmp23, str);
               }
             }
             const intl2 = closure_130_0(closure_130_2[6]).intl;
@@ -311,9 +318,9 @@ obj = function _removeSavedMessage() {
           c4 = 3;
           return { value: "JSON", done: null };
         }
-      } catch (tmp49) {
+      } catch (tmp51) {
         c4 = 3;
-        throw tmp49;
+        throw tmp51;
       }
     }
   });

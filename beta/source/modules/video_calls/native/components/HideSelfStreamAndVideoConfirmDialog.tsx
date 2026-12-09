@@ -1,17 +1,17 @@
-// Module ID: 19676
-// Function ID: 19677
+// Module ID: 20047
+// Function ID: 20048
 // Name: HideSelfStreamAndVideoConfirmDialog
-// Dependencies: [19, 17, 19675, 21, 5101, 1112, 6176, 5692, 6076, 2]
+// Dependencies: [19, 17, 20046, 21, 5186, 1113, 5740, 5708, 5576, 2]
 // Exports: default
 
-// Module 19676 (HideSelfStreamAndVideoConfirmDialog)
+// Module 20047 (HideSelfStreamAndVideoConfirmDialog)
 import react_native from "react-native" /* 17 */;
-import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 6076 */;
-import AlertDefault from "Alert" /* 6176 */;
-import HideSelfStreamAndVideoConstants from "HideSelfStreamAndVideoConstants" /* 19675 */;
+import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5576 */;
+import AlertDefault from "Alert" /* 5740 */;
+import HideSelfStreamAndVideoConstants from "HideSelfStreamAndVideoConstants" /* 20046 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -40,34 +40,34 @@ export default function HideSelfStreamAndVideoConfirmDialog(arg0) {
   const tmp2 = closure_7();
   const tmp3 = constants;
   if (type === constants.STREAM) {
-    const intl2 = onConfirm(1112).intl;
-    stringResult = intl2.string(onConfirm(1112).t["/lFMWr"]);
+    const intl2 = onConfirm(1113).intl;
+    stringResult = intl2.string(onConfirm(1113).t["/lFMWr"]);
     tmp6 = onConfirm;
   } else {
-    const intl = onConfirm(1112).intl;
+    const intl = onConfirm(1113).intl;
     tmp6 = onConfirm;
-    stringResult = intl.string(onConfirm(1112).t.xzxhZS);
+    stringResult = intl.string(onConfirm(1113).t.xzxhZS);
   }
   if (type === tmp3.STREAM) {
-    const intl4 = tmp6(1112).intl;
-    stringResult1 = intl4.string(tmp6(1112).t.xaOX7d);
+    const intl4 = tmp6(1113).intl;
+    stringResult1 = intl4.string(tmp6(1113).t.xaOX7d);
   } else {
-    const intl3 = tmp6(1112).intl;
-    stringResult1 = intl3.string(tmp6(1112).t.oU1p9O);
+    const intl3 = tmp6(1113).intl;
+    stringResult1 = intl3.string(tmp6(1113).t.oU1p9O);
   }
-  let obj = { title: stringResult, style: tmp2.wrapper, cancelText: intl5.string(tmp6(1112).t["ETE/oC"]), onCancel: onClose, confirmText: intl6.string(tmp6(1112).t["cY+Oob"]), onConfirm, children: closure_6(View, obj2) };
+  let obj = { title: stringResult, style: tmp2.wrapper, cancelText: intl5.string(tmp6(1113).t["ETE/oC"]), onCancel: onClose, confirmText: intl6.string(tmp6(1113).t["cY+Oob"]), onConfirm, children: closure_6(View, obj2) };
   const tmp12 = AlertDefault;
   const merged1 = Object.assign(merged);
-  intl5 = tmp6(1112).intl;
+  intl5 = tmp6(1113).intl;
   onClose = undefined;
   if (merged != null) {
     onClose = merged.onClose;
   }
-  intl6 = tmp6(1112).intl;
+  intl6 = tmp6(1113).intl;
   obj2 = { style: tmp2.body, children: items };
   items = [, ];
   const obj3 = { style: tmp2.description, variant: "body-sm/medium", children: stringResult1 };
-  items[0] = closure_5(tmp6(5692).Text, obj3);
+  items[0] = closure_5(tmp6(5708).Text, obj3);
   const obj4 = {
     accessibilityRole: "link",
     style: items1,
@@ -77,12 +77,12 @@ export default function HideSelfStreamAndVideoConfirmDialog(arg0) {
       onConfirm();
     },
     variant: "body-sm/medium",
-    children: intl7.string(tmp6(1112).t["JdIQ/Y"])
+    children: intl7.string(tmp6(1113).t["JdIQ/Y"])
   };
   items1 = [, ];
   ({ ctaLink: arr2[0], description: arr2[1] } = tmp2);
-  const Text = tmp6(5692).Text;
-  intl7 = tmp6(1112).intl;
+  const Text = tmp6(5708).Text;
+  intl7 = tmp6(1113).intl;
   items[1] = closure_5(Text, obj4);
   return closure_5(tmp12, obj);
 };

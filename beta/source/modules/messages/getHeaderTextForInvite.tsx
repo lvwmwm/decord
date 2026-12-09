@@ -1,11 +1,11 @@
-// Module ID: 14569
-// Function ID: 14570
+// Module ID: 14814
+// Function ID: 14815
 // Name: getHeaderTextForInvite
-// Dependencies: [1112, 2]
+// Dependencies: [1113, 2]
 // Exports: getHeaderTextForInvite
 
-// Module 14569 (getHeaderTextForInvite)
-import intl2 from "intl" /* 1112 */;
+// Module 14814 (getHeaderTextForInvite)
+import intl2 from "intl" /* 1113 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/getHeaderTextForInvite.tsx");

@@ -1,11 +1,11 @@
-// Module ID: 7924
-// Function ID: 7925
+// Module ID: 6014
+// Function ID: 6015
 // Name: createResolvedGuildTemplate
-// Dependencies: [7925, 2]
+// Dependencies: [6013, 2]
 // Exports: default
 
-// Module 7924 (createResolvedGuildTemplate)
-import GuildTemplatesConstants from "GuildTemplatesConstants" /* 7925 */;
+// Module 6014 (createResolvedGuildTemplate)
+import GuildTemplatesConstants from "GuildTemplatesConstants" /* 6013 */;
 import size from "module_2" /* 2 */;
 
 const GuildTemplateStates = GuildTemplatesConstants.GuildTemplateStates;

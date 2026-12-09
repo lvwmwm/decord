@@ -1,14 +1,14 @@
-// Module ID: 5161
-// Function ID: 5162
+// Module ID: 5246
+// Function ID: 5247
 // Name: ThemeActionCreators
-// Dependencies: [1194, 1195, 572, 1231, 2]
+// Dependencies: [1195, 1196, 572, 1232, 2]
 // Exports: clearSyncedClientThemes, clearThemeOverride, refreshTheme, setSameAsDeviceThemeEnabled, setSystemTheme, setSystemThemeIfNeeded, setThemeOverride, setUseSystemTheme, updateSyncedClientTheme, updateThemePreferences
 
-// Module 5161 (ThemeActionCreators)
+// Module 5246 (ThemeActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ThemeConstants from "ThemeConstants" /* 1195 */;
-import getSystemThemeDefault from "getSystemTheme" /* 1231 */;
-import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1194 */;
+import ThemeConstants from "ThemeConstants" /* 1196 */;
+import getSystemThemeDefault from "getSystemTheme" /* 1232 */;
+import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
 import size from "module_2" /* 2 */;
 
 const SystemThemeState = ThemeConstants.SystemThemeState;

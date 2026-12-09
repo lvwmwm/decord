@@ -1,16 +1,16 @@
-// Module ID: 5717
-// Function ID: 5718
+// Module ID: 5804
+// Function ID: 5805
 // Name: useChannelName
-// Dependencies: [32, 5718, 5043, 1388, 1071, 1256, 5157, 1112, 504, 2]
+// Dependencies: [32, 5606, 5128, 1389, 1071, 1257, 5242, 1113, 504, 2]
 // Exports: computeDefaultGroupDmName, computeDefaultGroupDmNameFromUserIds, computeGroupDmName, default, escapeChannelName, unescapeChannelName, useComputedGroupDmName
 
-// Module 5717 (useChannelName)
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import UserUtilsDefault from "UserUtils" /* 5157 */;
+// Module 5804 (useChannelName)
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import UserUtilsDefault from "UserUtils" /* 5242 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ExperimentStore from "ExperimentStore" /* 5718 */;
-import RelationshipStore from "RelationshipStore" /* 5043 */;
-import UserStore from "UserStore" /* 1388 */;
+import ExperimentStore from "ExperimentStore" /* 5606 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -19,7 +19,7 @@ let _require, nickname;
 
 let metroImportAll;
 let metroImportDefault;
-const f89024 = (id) => {
+const f90109 = (id) => {
   nickname = nickname.getNickname(id.id);
   if (nickname == null) {
     const obj = closure_2_1(closure_2_2[6]);
@@ -86,14 +86,14 @@ function computeChannelName(channel, UserStore, RelationshipStore, flag, arg4) {
         _require = RelationshipStore;
         const mapped1 = recipients1.map(UserStore.getUser);
         const found = mapped1.filter(require("GlobalUtils").isNotNullish);
-        const mapped2 = found.map(f89024);
+        const mapped2 = found.map(f90109);
         if (mapped2.length > 0) {
           joined = mapped2.join(", ");
         } else {
-          const intl2 = tmp24(1112).intl;
+          const intl2 = tmp24(1113).intl;
           const formatToPlainString = intl2.formatToPlainString;
           const obj = { name: obj2.getName(UserStore.getCurrentUser()) };
-          const v9Uk8PF = tmp24(1112).t["9Uk8PF"];
+          const v9Uk8PF = tmp24(1113).t["9Uk8PF"];
           obj2 = UserUtilsDefault;
           joined = formatToPlainString(v9Uk8PF, obj);
         }
@@ -199,14 +199,14 @@ export function computeDefaultGroupDmNameFromUserIds(arr, getUser, arg2) {
   _require = arg2;
   const mapped = arr.map(getUser.getUser);
   const found = mapped.filter(require("GlobalUtils").isNotNullish);
-  const mapped1 = found.map(f89024);
+  const mapped1 = found.map(f90109);
   if (mapped1.length > 0) {
     joined = mapped1.join(", ");
   } else {
-    const intl = tmp(1112).intl;
+    const intl = tmp(1113).intl;
     const formatToPlainString = intl.formatToPlainString;
     const obj = { name: obj2.getName(getUser.getCurrentUser()) };
-    const v9Uk8PF = tmp(1112).t["9Uk8PF"];
+    const v9Uk8PF = tmp(1113).t["9Uk8PF"];
     obj2 = UserUtilsDefault;
     joined = formatToPlainString(v9Uk8PF, obj);
   }
@@ -220,14 +220,14 @@ export function computeDefaultGroupDmName(recipients, getUser, arg2) {
   _require = arg2;
   const mapped = recipients.map(getUser.getUser);
   const found = mapped.filter(require("GlobalUtils").isNotNullish);
-  const mapped1 = found.map(f89024);
+  const mapped1 = found.map(f90109);
   if (mapped1.length > 0) {
     joined = mapped1.join(", ");
   } else {
-    const intl = tmp(1112).intl;
+    const intl = tmp(1113).intl;
     const formatToPlainString = intl.formatToPlainString;
     const obj = { name: obj2.getName(getUser.getCurrentUser()) };
-    const v9Uk8PF = tmp(1112).t["9Uk8PF"];
+    const v9Uk8PF = tmp(1113).t["9Uk8PF"];
     obj2 = UserUtilsDefault;
     joined = formatToPlainString(v9Uk8PF, obj);
   }
@@ -249,15 +249,15 @@ export function useComputedGroupDmName(stateFromStores) {
         closure_0 = RelationshipStore;
         const mapped = recipients.map(UserStore.getUser);
         const found = mapped.filter(GlobalUtils.isNotNullish);
-        const mapped1 = found.map(f89024);
+        const mapped1 = found.map(f90109);
         const obj2 = UserStore;
         if (mapped1.length > 0) {
           joined = mapped1.join(", ");
         } else {
-          const intl = tmp3(1112).intl;
+          const intl = tmp3(1113).intl;
           const formatToPlainString = intl.formatToPlainString;
           const obj3 = { name: obj4.getName(obj2.getCurrentUser()) };
-          const v9Uk8PF = tmp3(1112).t["9Uk8PF"];
+          const v9Uk8PF = tmp3(1113).t["9Uk8PF"];
           obj4 = UserUtilsDefault;
           joined = formatToPlainString(v9Uk8PF, obj3);
         }

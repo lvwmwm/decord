@@ -1,15 +1,15 @@
-// Module ID: 10063
-// Function ID: 10064
+// Module ID: 9845
+// Function ID: 9846
 // Name: fetchDeveloperApplications
-// Dependencies: [5, 2144, 1071, 572, 1286, 2]
+// Dependencies: [5, 2147, 1071, 572, 1287, 2]
 // Exports: fetchDeveloperApplications
 
-// Module 10063 (fetchDeveloperApplications)
+// Module 9845 (fetchDeveloperApplications)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationRecord from "ApplicationRecord" /* 2144 */;
+import ApplicationRecord from "ApplicationRecord" /* 2147 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5;

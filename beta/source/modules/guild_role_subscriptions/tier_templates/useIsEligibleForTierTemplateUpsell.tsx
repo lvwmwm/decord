@@ -1,12 +1,12 @@
-// Module ID: 18052
-// Function ID: 18053
+// Module ID: 18404
+// Function ID: 18405
 // Name: useIsEligibleForTierTemplateUpsell
-// Dependencies: [4972, 1071, 504, 15367, 7675, 2]
+// Dependencies: [5057, 1071, 504, 15245, 7691, 2]
 // Exports: default
 
-// Module 18052 (useIsEligibleForTierTemplateUpsell)
+// Module 18404 (useIsEligibleForTierTemplateUpsell)
 import Constants from "Constants" /* 1071 */;
-import GuildStore from "GuildStore" /* 4972 */;
+import GuildStore from "GuildStore" /* 5057 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -37,7 +37,7 @@ export default function useIsEligibleForTierTemplateUpsell(guildId) {
     }
     result = false === hasItem1;
   }
-  const tmpResult = tmp(7675);
+  const tmpResult = tmp(7691);
   if (result) {
     result = tmpResult.canManageGuildRoleSubscriptions(stateFromStores);
   }

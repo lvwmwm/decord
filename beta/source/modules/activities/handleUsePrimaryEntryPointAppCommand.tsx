@@ -1,17 +1,17 @@
-// Module ID: 12367
-// Function ID: 12368
+// Module ID: 12188
+// Function ID: 12189
 // Name: handleUsePrimaryEntryPointAppCommand
-// Dependencies: [5, 4950, 1388, 10177, 5747, 12368, 10106, 2]
+// Dependencies: [5, 5035, 1389, 12165, 12164, 12189, 9895, 2]
 // Exports: default
 
-// Module 12367 (handleUsePrimaryEntryPointAppCommand)
-import getCachedOrFetchActivityApplicationForLaunchDefault from "getCachedOrFetchActivityApplicationForLaunch" /* 10177 */;
+// Module 12188 (handleUsePrimaryEntryPointAppCommand)
+import getCachedOrFetchActivityApplicationForLaunchDefault from "getCachedOrFetchActivityApplicationForLaunch" /* 12165 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import UserStore from "UserStore" /* 1388 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
-let analyticsLocations, channelId, commandOrigin, componentId, customId, inviterUserId, locationObject, onConfirmActivityLaunchChecksAlertOpen, referrerId, sectionName, source;
+let analyticsLocations, channelId, commandOrigin, componentId, customId, inviterUserId, launchApplication, locationObject, onConfirmActivityLaunchChecksAlertOpen, referrerId, sectionName, source;
 
 let obj = function _handleUsePrimaryEntryPointAppCommand() {
   obj = _asyncToGenerator(async (arg0) => {
@@ -103,9 +103,8 @@ let obj = function _handleUsePrimaryEntryPointAppCommand() {
   return obj(...arguments);
 };
 obj = function _handleUsePrimaryEntryPointAppCommandInternal() {
-  obj = _asyncToGenerator(async (arg0) => {
+  obj = _asyncToGenerator(async (launchApplication) => {
     let onExecutedCallback;
-    let user = arg0;
     let c3 = 0;
     let c4 = 0;
     const iter = (async (arg0, value) => {
@@ -148,7 +147,7 @@ obj = function _handleUsePrimaryEntryPointAppCommandInternal() {
             } else {
               let closure_2 = tmp4;
               let closure_1 = tmp;
-              user = undefined;
+              launchApplication = undefined;
               locationObject = undefined;
               channelId = undefined;
               commandOrigin = undefined;
@@ -179,12 +178,12 @@ obj = function _handleUsePrimaryEntryPointAppCommandInternal() {
                 if (tmp16) {
                   let tmp10 = null != closure_130_5.getChannel(channelId);
                   if (tmp10) {
-                    tmp5 = null != currentUser && null != user;
-                    const tmp13 = null != currentUser && null != user;
+                    tmp5 = null != currentUser && null != launchApplication;
+                    const tmp13 = null != currentUser && null != launchApplication;
                     if (tmp5) {
                       const obj3 = closure_130_2(closure_130_3[5]);
-                      obj3.markActivityUsed(user.id);
-                      const obj7 = { channelId, applicationId: user.id, isStart: true, componentId, commandOrigin, sectionName, locationObject, analyticsLocations, source, onExecutedCallback, referrerId, customId, inviterUserId, onConfirmActivityLaunchChecksAlertOpen };
+                      obj3.markActivityUsed(launchApplication.id);
+                      const obj7 = { channelId, applicationId: launchApplication.id, isStart: true, componentId, commandOrigin, sectionName, locationObject, analyticsLocations, source, onExecutedCallback, referrerId, customId, inviterUserId, onConfirmActivityLaunchChecksAlertOpen, launchApplication };
                       analyticsLocations = 2;
                       componentId = 1;
                       const obj8 = { value: obj4.runPrimaryAppCommandOrJoinEmbeddedActivity(obj7), done: false };
@@ -209,9 +208,9 @@ obj = function _handleUsePrimaryEntryPointAppCommandInternal() {
             }
             tmp10 = tmp5;
           }
-        } catch (tmp37) {
+        } catch (tmp38) {
           componentId = 3;
-          throw tmp37;
+          throw tmp38;
         }
       }
     })();

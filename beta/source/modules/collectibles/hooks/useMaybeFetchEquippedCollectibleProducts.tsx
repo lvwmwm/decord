@@ -1,28 +1,28 @@
-// Module ID: 14915
-// Function ID: 14916
+// Module ID: 13893
+// Function ID: 13894
 // Name: useMaybeFetchEquippedCollectibleProducts
-// Dependencies: [19, 1388, 504, 6220, 7002, 11443, 11672, 2]
+// Dependencies: [19, 1389, 504, 8733, 9864, 10579, 9508, 2]
 // Exports: default
 
-// Module 14915 (useMaybeFetchEquippedCollectibleProducts)
-import StorefrontProductActionCreators from "StorefrontProductActionCreators" /* 11672 */;
+// Module 13893 (useMaybeFetchEquippedCollectibleProducts)
+import StorefrontProductActionCreators from "StorefrontProductActionCreators" /* 9508 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-function useEquippedCollectibleSkuIds(id, guildId) {
+function useEquippedCollectibleSkuIds(currentUserId, guildId) {
   let skuId;
   let skuId1;
   let skuId3;
-  _require = id;
+  _require = currentUserId;
   let items = [skuId3];
-  const items1 = [id];
+  const items1 = [currentUserId];
   const obj = require("get initialized");
-  const stateFromStores = obj.useStateFromStores(items, () => UserStore.getUser(id), items1);
-  const tmp2 = skuId(skuId1[3])(id, guildId);
+  const stateFromStores = obj.useStateFromStores(items, () => UserStore.getUser(currentUserId), items1);
+  const tmp2 = skuId(skuId1[3])(currentUserId, guildId);
   const obj2 = require("useAvatarDecoration");
   const avatarDecoration = obj2.useAvatarDecoration(stateFromStores, guildId);
   const obj3 = require("useNameplate");
@@ -58,9 +58,9 @@ function useEquippedCollectibleSkuIds(id, guildId) {
 }
 let result = size.fileFinishedImporting("modules/collectibles/hooks/useMaybeFetchEquippedCollectibleProducts.tsx");
 
-export default function useMaybeFetchEquippedCollectibleProducts(id, guildId, arg2) {
+export default function useMaybeFetchEquippedCollectibleProducts(currentUserId, guildId, arg2) {
   let closure_0 = arg2;
-  let tmp = useEquippedCollectibleSkuIds(id, guildId);
+  let tmp = useEquippedCollectibleSkuIds(currentUserId, guildId);
   const skuIds = tmp;
   const items = [arg2, tmp];
   const effect = react.useEffect(() => {

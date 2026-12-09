@@ -1,29 +1,33 @@
-// Module ID: 18918
-// Function ID: 18919
+// Module ID: 19276
+// Function ID: 19277
 // Name: ConjurePublishEvalCard
-// Dependencies: [19, 17, 21, 5101, 575, 5163, 9827, 9825, 11547, 5692, 18919, 1112, 4284, 7498, 11550, 5699, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 5248, 9816, 9814, 10785, 5708, 19277, 1658, 5734, 1113, 4338, 7398, 10788, 5722, 8039, 6884, 2]
 // Exports: default
 
-// Module 18918 (ConjurePublishEvalCard)
+// Module 19276 (ConjurePublishEvalCard)
 import nativeDefault from "native" /* 575 */;
-import _modDef4284 from "module_4284" /* 4284 */;
-import react_native from "react-native" /* 5163 */;
-import conjurePublishEval from "conjurePublishEval" /* 11547 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import react_native from "react-native" /* 5248 */;
+import timing_timing from "timing/timing" /* 5734 */;
+import conjurePublishEval from "conjurePublishEval" /* 10785 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
-let c3;
+let set;
+
 let closure_4;
 let hasOwnProperty;
+let metroImportDefault;
 let metroRequire;
 let obj2;
 let obj3;
 let obj4;
 let obj5;
 let obj6;
+let rect;
 function ScoreStar(score) {
   let StarOutlineIcon;
   let closure_129_1;
@@ -34,14 +38,14 @@ function ScoreStar(score) {
   score = score.score;
   ({ value, disabled, onChange: closure_129_1 } = score);
   const dimension = score.dimension;
-  const tmp = closure_7();
+  const tmp = closure_8();
   const obj = react_native;
   const obj2 = { selected: value === score, disabled };
   const radioA11yNative = obj.useRadioA11yNative(obj2);
   if (null != value && score <= value) {
-    StarOutlineIcon = tmp2(9827).StarIcon;
+    StarOutlineIcon = tmp2(9816).StarIcon;
   } else {
-    StarOutlineIcon = tmp2(9825).StarOutlineIcon;
+    StarOutlineIcon = tmp2(9814).StarOutlineIcon;
   }
   const obj3 = {
     style: tmp.star,
@@ -51,83 +55,128 @@ function ScoreStar(score) {
     onPress() {
       return closure_1_1(score);
     },
-    children: hasOwnProperty(StarOutlineIcon, obj4)
+    children: metroRequire(StarOutlineIcon, obj4)
   };
   const merged = Object.assign(radioA11yNative);
   tmp2Result = conjurePublishEval;
   const colors = nativeDefault.colors;
   obj4 = { size: "md", color: null != value && score <= value ? colors.ICON_BRAND : colors.ICON_MUTED };
-  return hasOwnProperty(_false, obj3);
+  return metroRequire(React3, obj3);
 }
 function ScoreRow(dimension) {
-  let closure_3;
   let disabled;
   let items;
   let onChange;
   let prop;
   let value;
   dimension = dimension.dimension;
-  ({ value: importDefault, disabled: dependencyMap, onChange: closure_3 } = dimension);
-  const tmp = closure_7();
-  let obj = dimension(11547);
+  ({ value: importDefault, disabled: dependencyMap, onChange: react } = dimension);
+  const tmp = closure_8();
+  let obj = dimension(10785);
   const result = obj.conjurePublishEvalDimensionLabel(dimension);
   const obj2 = { style: tmp.scoreRow, children: items };
-  items = [closure_5(dimension(5692).Text, { variant: "body-sm/medium", color: "text-default", children: result }), ];
+  items = [closure_6(dimension(5708).Text, { variant: "body-sm/medium", color: "text-default", children: result }), ];
   const obj3 = {
     style: tmp.stars,
     accessibilityRole: "radiogroup",
     accessibilityLabel: result,
     children: prop.map((score) => {
-      const obj = { dimension, score, value: importDefault, disabled: dependencyMap, onChange };
-      return hasOwnProperty(ScoreStar, obj, score);
+      const obj = { dimension, score, value: importDefault, disabled: dependencyMap, onChange: react };
+      return metroRequire(ScoreStar, obj, score);
     })
   };
-  prop = dimension(18919).CONJURE_PUBLISH_RATINGS;
-  items[1] = closure_5(closure_4, obj3);
-  return closure_6(closure_4, obj2);
+  prop = dimension(19277).CONJURE_PUBLISH_RATINGS;
+  items[1] = closure_6(closure_5, obj3);
+  return closure_7(closure_5, obj2);
 }
-({ Pressable: c3, View: closure_4 } = react_native2);
-({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
+({ Pressable: closure_4, View: hasOwnProperty } = react_native2);
+({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
 let createStyles = createStyles_mod;
-let obj = { card: obj2, header: obj3, scores: obj4, scoreRow: obj5, stars: { flexDirection: "row" }, star: obj6 };
+let obj = { card: obj2, header: obj3, dismiss: rect, scores: obj4, scoreRow: obj5, stars: { flexDirection: "row" }, star: obj6 };
 obj2 = { gap: nativeDefault.space.PX_12, padding: nativeDefault.space.PX_16, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.md, backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };
 createStyles = createStyles.createStyles;
-obj3 = { gap: nativeDefault.space.PX_4 };
+obj3 = { gap: nativeDefault.space.PX_4, paddingRight: nativeDefault.space.PX_32 };
+rect = { position: "absolute", top: nativeDefault.space.PX_4, right: nativeDefault.space.PX_4 };
 obj4 = { gap: nativeDefault.space.PX_4 };
 obj5 = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8 };
 obj6 = { padding: nativeDefault.space.PX_6 };
-let closure_7 = createStyles(obj);
+let closure_8 = createStyles(obj);
+let closure_11 = { code: "(function ConjurePublishEvalCardTsx1(){let[entered,ENTER_OFFSET]=this.__closure;return{opacity:entered.get(),transform:[{translateY:(1-entered.get())*ENTER_OFFSET}]};})" };
 let result = size.fileFinishedImporting("modules/conjure/publish_eval/native/ConjurePublishEvalCard.tsx");
 
 export default function ConjurePublishEvalCard(pending) {
+  let IconButton;
   let intl;
   let intl2;
   let intl3;
   let intl4;
   let intl5;
   let intl6;
-  let items;
-  let items1;
-  let items2;
+  let intl7;
+  let items3;
+  let items4;
+  let items5;
+  let items6;
+  let obj27;
+  let tmp7;
+  let tmp8;
+  let tmp9;
   let conjurePublishEvalForm;
   pending = pending.pending;
-  const tmp = closure_7();
-  let obj = conjurePublishEvalForm(11547);
+  const tmp = closure_8();
+  let obj = conjurePublishEvalForm(10785);
   conjurePublishEvalForm = obj.useConjurePublishEvalForm(pending);
-  const obj2 = { style: tmp.card, children: items1 };
-  const obj3 = { style: tmp.header, children: items };
-  const obj4 = { variant: "heading-md/semibold", children: intl.string(_modDef4284.GVLtfq) };
-  const Heading = conjurePublishEvalForm(5692).Heading;
-  intl = conjurePublishEvalForm(1112).intl;
-  items = [closure_5(Heading, obj4), ];
-  const obj5 = { variant: "body-sm/normal", color: "text-muted", children: intl2.string(_modDef4284["Zj4E+A"]) };
-  const Text = conjurePublishEvalForm(5692).Text;
-  intl2 = conjurePublishEvalForm(1112).intl;
-  items[1] = closure_5(Text, obj5);
-  items1 = [closure_6(closure_4, obj3), , , , ];
+  const obj2 = conjurePublishEvalForm(1658);
+  const sharedValue = obj2.useSharedValue(0);
+  let items = [sharedValue];
+  const effect = react.useEffect(() => {
+    let Easing;
+    set = sharedValue.set;
+    let obj = { duration: 240, easing: Easing.out(_mod1658.Easing.ease) };
+    const withTiming = timing_timing.withTiming;
+    timing_timing;
+    Easing = _mod1658.Easing;
+    const result = set(withTiming(1, obj));
+    return () => {
+      const obj = conjurePublishEvalForm(dependencyMap[11]);
+      return obj.cancelAnimation(sharedValue);
+    };
+  }, items);
+  const items1 = [closure_11, sharedValue, 10];
+  let c0;
+  let c1;
+  [tmp7, tmp8, tmp9] = items1;
+  const obj3 = conjurePublishEvalForm(1658);
+  class ConjurePublishEvalCardTsx1 {
+    constructor() {
+      let items;
+      const obj = { opacity: _undefined.get(), transform: items };
+      items = [{ translateY: (1 - _undefined.get()) * c1 }];
+      ({ translateY: (1 - _undefined.get()) * c1 });
+      return obj;
+    }
+  }
+  const items2 = [tmp8, tmp9];
+  ConjurePublishEvalCardTsx1.__closure = items2;
+  ConjurePublishEvalCardTsx1.__workletHash = 7883000829673;
+  ConjurePublishEvalCardTsx1.__initData = tmp7;
+  const animatedStyle = obj3.useAnimatedStyle(ConjurePublishEvalCardTsx1);
+  const obj4 = { style: items3, children: items5 };
+  items3 = [tmp.card, animatedStyle];
+  const obj5 = { style: tmp.header, children: items4 };
+  const View = sharedValue(1658).View;
+  const obj6 = { variant: "heading-md/semibold", children: intl.string(sharedValue(4338).GVLtfq) };
+  const Heading = tmp2(5708).Heading;
+  intl = tmp2(1113).intl;
+  items4 = [closure_6(Heading, obj6), ];
+  const obj7 = { variant: "body-sm/normal", color: "text-muted", children: intl2.string(sharedValue(4338)["Zj4E+A"]) };
+  const Text = tmp2(5708).Text;
+  intl2 = tmp2(1113).intl;
+  items4[1] = closure_6(Text, obj7);
+  items5 = [closure_7(closure_5, obj5), , , , , ];
   const dimensions = conjurePublishEvalForm.dimensions;
-  const obj6 = { style: tmp.scores, children: items2 };
-  items2 = [
+  const obj8 = { style: tmp.scores, children: items6 };
+  items6 = [
     dimensions.map((dimension) => {
       conjurePublishEvalForm = dimension;
       const obj = {
@@ -138,33 +187,40 @@ export default function ConjurePublishEvalCard(pending) {
           return conjurePublishEvalForm.setScore(dimension, arg0);
         }
       };
-      return closure_1_5(ScoreRow, obj, dimension);
+      return closure_1_6(ScoreRow, obj, dimension);
     }),
 
   ];
-  const obj7 = { variant: "body-xs/normal", color: "text-muted", children: intl3.string(_modDef4284.BvaFUc) };
-  const Text2 = conjurePublishEvalForm(5692).Text;
-  intl3 = conjurePublishEvalForm(1112).intl;
-  items2[1] = closure_5(Text2, obj7);
-  items1[1] = closure_6(closure_4, obj6);
-  const obj9 = { label: intl4.string(_modDef4284.d28g0o), placeholder: intl5.string(_modDef4284.EBB7lL), maxLength: conjurePublishEvalForm(11550).CONJURE_PUBLISH_EVAL_FEEDBACK_MAX_LENGTH, value: null, onChange: null, disabled: null };
-  const TextArea = conjurePublishEvalForm(7498).TextArea;
-  intl4 = conjurePublishEvalForm(1112).intl;
-  intl5 = conjurePublishEvalForm(1112).intl;
-  ({ feedback: obj8.value, setFeedback: obj8.onChange, submitting: obj8.disabled } = conjurePublishEvalForm);
-  items1[2] = closure_5(TextArea, obj9);
-  let tmp7Result = null;
-  const tmp5 = closure_6;
-  const tmp6 = closure_4;
+  const obj9 = { variant: "body-xs/normal", color: "text-muted", children: intl3.string(sharedValue(4338).BvaFUc) };
+  const Text2 = tmp2(5708).Text;
+  intl3 = tmp2(1113).intl;
+  items6[1] = closure_6(Text2, obj9);
+  items5[1] = closure_7(closure_5, obj8);
+  const obj11 = { label: intl4.string(sharedValue(4338).d28g0o), placeholder: intl5.string(sharedValue(4338).EBB7lL), maxLength: conjurePublishEvalForm(10788).CONJURE_PUBLISH_EVAL_FEEDBACK_MAX_LENGTH, value: null, onChange: null, disabled: null };
+  const TextArea = tmp2(7398).TextArea;
+  intl4 = tmp2(1113).intl;
+  intl5 = tmp2(1113).intl;
+  ({ feedback: obj10.value, setFeedback: obj10.onChange, submitting: obj10.disabled } = conjurePublishEvalForm);
+  items5[2] = closure_6(TextArea, obj11);
+  let tmp14Result = null;
+  const tmp11 = closure_7;
+  const tmp12 = sharedValue;
+  const tmp13 = closure_5;
   if (null != conjurePublishEvalForm.error) {
-    const obj19 = { variant: "body-sm/normal", color: "text-feedback-critical", accessibilityRole: "alert", children: conjurePublishEvalForm.error };
-    tmp7Result = tmp7(tmp2(5692).Text, obj19);
+    const obj13 = { variant: "body-sm/normal", color: "text-feedback-critical", accessibilityRole: "alert", children: conjurePublishEvalForm.error };
+    tmp14Result = tmp14(tmp2(5708).Text, obj13);
   }
-  items1[3] = tmp7Result;
-  const obj20 = { variant: "primary", text: intl6.string(_modDef4284.CYQood), disabled: !conjurePublishEvalForm.canSubmit, loading: null, onPress: null };
-  const Button = tmp2(5699).Button;
-  intl6 = tmp2(1112).intl;
-  ({ submitting: obj10.loading, submit: obj10.onPress } = conjurePublishEvalForm);
-  items1[4] = closure_5(Button, obj20);
-  return tmp5(tmp6, obj2);
+  items5[3] = tmp14Result;
+  const obj25 = { variant: "primary", text: intl6.string(tmp12(4338).CYQood), disabled: !conjurePublishEvalForm.canSubmit, loading: null, onPress: null };
+  const Button = tmp2(5722).Button;
+  intl6 = tmp2(1113).intl;
+  ({ submitting: obj12.loading, submit: obj12.onPress } = conjurePublishEvalForm);
+  items5[4] = closure_6(Button, obj25);
+  const obj26 = { style: tmp.dismiss, children: closure_6(IconButton, obj27) };
+  obj27 = { variant: "tertiary", size: "sm", icon: closure_6(conjurePublishEvalForm(6884).XSmallIcon, { size: "sm" }), disabled: null, onPress: null, accessibilityLabel: intl7.string(conjurePublishEvalForm(1113).t.WAI6xu) };
+  IconButton = tmp2(8039).IconButton;
+  ({ submitting: obj14.disabled, dismiss: obj14.onPress } = conjurePublishEvalForm);
+  intl7 = tmp2(1113).intl;
+  items5[5] = closure_6(tmp13, obj26);
+  return tmp11(View, obj4);
 };

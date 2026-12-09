@@ -1,15 +1,15 @@
-// Module ID: 7538
-// Function ID: 7539
+// Module ID: 7568
+// Function ID: 7569
 // Name: common/SafeAreaView
-// Dependencies: [19, 17, 21, 1630, 7112, 1345, 2]
+// Dependencies: [19, 17, 21, 1633, 6653, 1346, 2]
 // Exports: SafeAreaPaddingView
 
-// Module 7538 (common/SafeAreaView)
+// Module 7568 (common/SafeAreaView)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import _modDef1345 from "module_1345" /* 1345 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
-import useRefValueDefault from "useRefValue" /* 7112 */;
+import _modDef1346 from "module_1346" /* 1346 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
+import useRefValueDefault from "useRefValue" /* 6653 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -76,8 +76,8 @@ export function SafeAreaPaddingView(top) {
   items[4] = tmp12;
   closure_1 = items;
   const tmp13 = useRefValueDefault(ref);
-  closure_2 = _modDef1345(items, tmp13);
-  const tmp14 = _modDef1345(items, tmp13);
+  closure_2 = _modDef1346(items, tmp13);
+  const tmp14 = _modDef1346(items, tmp13);
   if (closure_2) {
     closure_1 = tmp13;
     items = tmp13;

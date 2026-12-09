@@ -1,10 +1,10 @@
-// Module ID: 15562
-// Function ID: 15563
+// Module ID: 15902
+// Function ID: 15903
 // Name: WGCDirtyRegionsAllExperiment
-// Dependencies: [1452, 2]
+// Dependencies: [1454, 2]
 
-// Module 15562 (WGCDirtyRegionsAllExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 15902 (WGCDirtyRegionsAllExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

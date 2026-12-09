@@ -1,13 +1,13 @@
-// Module ID: 14259
-// Function ID: 14260
+// Module ID: 9442
+// Function ID: 9443
 // Name: DisplayedInviteActionCreators
-// Dependencies: [10493, 572, 7877, 2]
+// Dependencies: [9443, 572, 7924, 2]
 // Exports: clearDisplayedInvite, showInvite
 
-// Module 14259 (DisplayedInviteActionCreators)
+// Module 9442 (DisplayedInviteActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7877 */;
-import DisplayedInviteStore from "DisplayedInviteStore" /* 10493 */;
+import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7924 */;
+import DisplayedInviteStore from "DisplayedInviteStore" /* 9443 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("actions/native/DisplayedInviteActionCreators.tsx");

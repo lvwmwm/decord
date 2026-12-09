@@ -1,33 +1,31 @@
-// Module ID: 12645
-// Function ID: 12646
+// Module ID: 12480
+// Function ID: 12481
 // Name: AppealIngestionConfirmSubmission
-// Dependencies: [19, 17, 7970, 1071, 21, 5101, 504, 12607, 1112, 12622, 12646, 7943, 5692, 5315, 12644, 2121, 572, 12625, 12641, 2]
+// Dependencies: [19, 17, 8007, 21, 5186, 504, 12453, 1113, 12468, 12481, 7980, 5708, 5617, 12479, 2124, 572, 12471, 12476, 2]
 // Exports: default
 
-// Module 12645 (AppealIngestionConfirmSubmission)
+// Module 12480 (AppealIngestionConfirmSubmission)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
-import Constants from "Constants" /* 1071 */;
-import intl5 from "intl" /* 1112 */;
-import SafetyHubUtils from "SafetyHubUtils" /* 7943 */;
-import useSafetyHubClassifications from "useSafetyHubClassifications" /* 12607 */;
-import AppealIngestionModal from "AppealIngestionModal" /* 12622 */;
-import AppealIngestionPolicySummaryDefault from "AppealIngestionPolicySummary" /* 12641 */;
-import AppealIngestionBreadcrumbsDefault from "AppealIngestionBreadcrumbs" /* 12646 */;
+import intl5 from "intl" /* 1113 */;
+import SafetyHubUtils from "SafetyHubUtils" /* 7980 */;
+import useSafetyHubClassifications from "useSafetyHubClassifications" /* 12453 */;
+import AppealIngestionModal from "AppealIngestionModal" /* 12468 */;
+import AppealIngestionPolicySummaryDefault from "AppealIngestionPolicySummary" /* 12476 */;
+import AppealIngestionBreadcrumbsDefault from "AppealIngestionBreadcrumbs" /* 12481 */;
 import react from "react" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 7970 */;
+import SafetyHubStore from "SafetyHubStore" /* 8007 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 
-let metroImportDefault;
+let hasOwnProperty;
 let metroRequire;
 const View = react_native.View;
-const EMPTY_STRING_SNOWFLAKE_ID = Constants.EMPTY_STRING_SNOWFLAKE_ID;
-({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
-let closure_8 = createStyles.createStyles({ container: { flex: 1, paddingHorizontal: 16 }, detailsAction: { marginBottom: 16 } });
+({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
+let closure_7 = createStyles.createStyles({ container: { flex: 1, paddingHorizontal: 16 }, detailsAction: { marginBottom: 16 } });
 const result = size.fileFinishedImporting("modules/safety_hub/native/AppealIngestionConfirmSubmission.tsx");
 
 export default function AppealIngestionConfirmSubmission(isDsaEligible) {
@@ -36,22 +34,18 @@ export default function AppealIngestionConfirmSubmission(isDsaEligible) {
   let paths;
   let stringResult2;
   isDsaEligible = isDsaEligible.isDsaEligible;
-  const tmp = closure_8();
+  const tmp = closure_7();
   let obj = get_initialized;
   const items = [SafetyHubStore];
-  let stateFromStores = obj.useStateFromStores(items, () => SafetyHubStore.getAppealClassificationId());
-  const useSafetyHubClassification = useSafetyHubClassifications.useSafetyHubClassification;
-  useSafetyHubClassifications;
-  if (stateFromStores == null) {
-    stateFromStores = EMPTY_STRING_SNOWFLAKE_ID;
-  }
-  const safetyHubClassification = useSafetyHubClassification(stateFromStores);
+  const stateFromStores = obj.useStateFromStores(items, () => SafetyHubStore.getAppealClassificationId());
+  let obj2 = useSafetyHubClassifications;
+  const safetyHubClassification = obj2.useSafetyHubClassification(stateFromStores);
+  let obj3 = get_initialized;
   const items1 = [SafetyHubStore];
-  const tmp2Result = get_initialized;
-  const stateFromStores1 = tmp2Result.useStateFromStores(items1, () => SafetyHubStore.getAppealSignal());
+  const stateFromStores1 = obj3.useStateFromStores(items1, () => SafetyHubStore.getAppealSignal());
   const items2 = [SafetyHubStore];
-  const tmp2Result3 = get_initialized;
-  const stateFromStores2 = tmp2Result3.useStateFromStores(items2, () => SafetyHubStore.getFreeTextAppealReason());
+  const obj4 = get_initialized;
+  const stateFromStores2 = obj4.useStateFromStores(items2, () => SafetyHubStore.getFreeTextAppealReason());
   const classification = safetyHubClassification.classification;
   let flagged_content;
   if (classification != null) {
@@ -60,23 +54,23 @@ export default function AppealIngestionConfirmSubmission(isDsaEligible) {
   if (flagged_content == null) {
     flagged_content = [];
   }
-  const intl = tmp2(1112).intl;
+  const intl = tmp2(1113).intl;
   const stringResult = intl.string(intl5.t["C5q+pW"]);
-  const intl2 = tmp2(1112).intl;
+  const intl2 = tmp2(1113).intl;
   const stringResult1 = intl2.string(intl5.t["G2g/g5"]);
-  const AppealIngestionModalScreen = tmp2(12622).AppealIngestionModalScreen;
-  const items3 = [metroRequire(AppealIngestionModal.AppealIngestionModalHeader, { headerText: stringResult, subHeaderText: stringResult1 }), ];
-  let obj2 = { style: tmp.container, children: items5 };
-  let obj3 = { reasons: items4.filter((item) => item.length > 0) };
+  const AppealIngestionModalScreen = tmp2(12468).AppealIngestionModalScreen;
+  const items3 = [hasOwnProperty(AppealIngestionModal.AppealIngestionModalHeader, { headerText: stringResult, subHeaderText: stringResult1 }), ];
+  const obj5 = { style: tmp.container, children: items5 };
+  const obj6 = { reasons: items4.filter((item) => item.length > 0) };
   items4 = [, ];
-  const tmp15 = AppealIngestionBreadcrumbsDefault;
-  const tmp2Result4 = SafetyHubUtils;
-  items4[0] = tmp2Result4.getAppealSignalDisplayText(stateFromStores1);
+  const tmp13 = AppealIngestionBreadcrumbsDefault;
+  const tmp2Result = SafetyHubUtils;
+  items4[0] = tmp2Result.getAppealSignalDisplayText(stateFromStores1);
   items4[1] = stateFromStores2;
-  items5 = [metroRequire(tmp15, obj3), , , ];
-  const tmp13 = View;
+  items5 = [hasOwnProperty(tmp13, obj6), , , ];
+  const tmp11 = View;
   if (isDsaEligible) {
-    const obj4 = {
+    const obj7 = {
       variant: "heading-sm/medium",
       color: "text-link",
       style: tmp.detailsAction,
@@ -84,41 +78,41 @@ export default function AppealIngestionConfirmSubmission(isDsaEligible) {
           let obj = require("ActionSheetActionCreators");
           let obj2 = {
             onSave(userInput) {
-              const obj = closure_1_1(paths[16]);
+              const obj = closure_1_1(paths[15]);
               const obj2 = { type: "SAFETY_HUB_APPEAL_SIGNAL_CUSTOM_INPUT_CHANGE", userInput };
               obj.dispatch(obj2);
-              const obj3 = closure_1_1(paths[13]);
+              const obj3 = closure_1_1(paths[12]);
               obj3.hideActionSheet("AppealIngestionFreeTextAppealReasonActionSheet");
             },
             onClose() {
-              const obj = closure_1_1(paths[13]);
+              const obj = closure_1_1(paths[12]);
               return obj.hideActionSheet("AppealIngestionFreeTextAppealReasonActionSheet");
             }
           };
-          return obj.openLazy(require("asyncRequire")(paths[14], paths.paths), "AppealIngestionFreeTextAppealReasonActionSheet", obj2);
+          return obj.openLazy(require("asyncRequire")(paths[13], paths.paths), "AppealIngestionFreeTextAppealReasonActionSheet", obj2);
         },
       children: stringResult2
     };
-    const Text = tmp2(5692).Text;
+    const Text = tmp2(5708).Text;
     if (stateFromStores2.length > 0) {
-      const intl4 = tmp2(1112).intl;
-      stringResult2 = intl4.string(tmp2(1112).t.tnE3bZ);
+      const intl4 = tmp2(1113).intl;
+      stringResult2 = intl4.string(tmp2(1113).t.tnE3bZ);
     } else {
-      const intl3 = tmp2(1112).intl;
-      stringResult2 = intl3.string(tmp2(1112).t.uoQFIp);
+      const intl3 = tmp2(1113).intl;
+      stringResult2 = intl3.string(tmp2(1113).t.uoQFIp);
     }
-    isDsaEligible = tmp12(Text, obj4);
+    isDsaEligible = tmp10(Text, obj7);
   }
   items5[1] = isDsaEligible;
-  let tmp12Result = flagged_content.length > 0;
-  if (tmp12Result) {
-    const obj5 = { flaggedContent: flagged_content };
-    tmp12Result = tmp12(tmp14(12625), obj5);
+  let tmp10Result = flagged_content.length > 0;
+  if (tmp10Result) {
+    const obj8 = { flaggedContent: flagged_content };
+    tmp10Result = tmp10(tmp12(12471), obj8);
   }
-  const obj6 = { children: items3 };
-  items5[2] = tmp12Result;
-  const obj7 = { classification: safetyHubClassification.classification };
-  items5[3] = metroRequire(AppealIngestionPolicySummaryDefault, obj7);
-  items3[1] = metroImportDefault(tmp13, obj2);
-  return metroImportDefault(AppealIngestionModalScreen, obj6);
+  const obj9 = { children: items3 };
+  items5[2] = tmp10Result;
+  const obj10 = { classification: safetyHubClassification.classification };
+  items5[3] = hasOwnProperty(AppealIngestionPolicySummaryDefault, obj10);
+  items3[1] = metroRequire(tmp11, obj5);
+  return metroRequire(AppealIngestionModalScreen, obj9);
 };

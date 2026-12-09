@@ -1,13 +1,13 @@
-// Module ID: 12459
-// Function ID: 12460
+// Module ID: 12295
+// Function ID: 12296
 // Name: socialLayerStorefrontEmbedTap
-// Dependencies: [32, 12058, 12059, 5844, 2]
+// Dependencies: [32, 11805, 11806, 5829, 2]
 // Exports: getSocialLayerStorefrontEmbedTap
 
-// Module 12459 (socialLayerStorefrontEmbedTap)
-import storefrontCodedLink from "storefrontCodedLink" /* 5844 */;
-import SocialLayerStorefrontMobileEmbedExperiment from "SocialLayerStorefrontMobileEmbedExperiment" /* 12058 */;
-import SocialLayerStorefrontMobileMultiSkuEmbedExperiment from "SocialLayerStorefrontMobileMultiSkuEmbedExperiment" /* 12059 */;
+// Module 12295 (socialLayerStorefrontEmbedTap)
+import storefrontCodedLink from "storefrontCodedLink" /* 5829 */;
+import SocialLayerStorefrontMobileEmbedExperiment from "SocialLayerStorefrontMobileEmbedExperiment" /* 11805 */;
+import SocialLayerStorefrontMobileMultiSkuEmbedExperiment from "SocialLayerStorefrontMobileMultiSkuEmbedExperiment" /* 11806 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

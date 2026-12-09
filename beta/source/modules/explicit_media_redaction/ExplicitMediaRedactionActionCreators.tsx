@@ -1,12 +1,12 @@
-// Module ID: 10140
-// Function ID: 10141
+// Module ID: 11994
+// Function ID: 11995
 // Name: ExplicitMediaRedactionActionCreators
-// Dependencies: [1071, 1286, 2]
+// Dependencies: [1071, 1287, 2]
 // Exports: reportFailedSendFalsePositive, reportFalsePositive, sendMessagesForScanning, sendMultiChannelMessagesForScanning
 
-// Module 10140 (ExplicitMediaRedactionActionCreators)
+// Module 11994 (ExplicitMediaRedactionActionCreators)
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
 import size from "module_2" /* 2 */;
 
 const Endpoints = Constants.Endpoints;

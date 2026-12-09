@@ -1,15 +1,15 @@
-// Module ID: 18597
-// Function ID: 18598
+// Module ID: 18962
+// Function ID: 18963
 // Name: conjureAttachmentRequests
-// Dependencies: [5, 14813, 14809, 2]
+// Dependencies: [5, 15078, 15074, 2]
 // Exports: deleteStagedAttachment, importAttachmentFromUrl, isAttachmentAvailable, listStoredAttachments, uploadAttachment
 
-// Module 18597 (conjureAttachmentRequests)
-import conjureWorkerFetch from "conjureWorkerFetch" /* 14813 */;
+// Module 18962 (conjureAttachmentRequests)
+import conjureWorkerFetch from "conjureWorkerFetch" /* 15078 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
-let c3, c4;
+let c4, c5;
 
 let obj = function _listStoredAttachments() {
   obj = _asyncToGenerator(async function(arg0, value) {
@@ -195,29 +195,34 @@ function uploadAttachmentBytes() {
 obj = function _uploadAttachmentBytes() {
   obj = _asyncToGenerator(async (arg0, arg1, name, arg3) => {
     let closure_4;
+    let closure_5;
     let closure_0 = arg0;
     let closure_1 = arg1;
     let closure_3 = arg3;
-    let c5 = 0;
     let c6 = 0;
+    let c7 = 0;
     return (async function(arg0, value, arg2, arg3) {
       let obj4;
       let obj5;
-      let tmp18;
+      let tmp22;
       const fetchConjureWorker = conjureWorkerFetch.fetchConjureWorker;
-      const request = { method: "POST", query: obj4, headers: obj5, body: tmp18 };
-      let str3 = "application/octet-stream";
+      const request = { method: "POST", query: obj4, headers: obj5, body: tmp22 };
+      let str4 = "application/octet-stream";
       obj4 = { name };
       conjureWorkerFetch;
-      const tmp17 = closure_0;
-      tmp18 = closure_1;
-      const tmp20 = closure_3;
-      const tmp25 = attachmentPath();
+      const tmp21 = closure_0;
+      tmp22 = closure_1;
+      const tmp24 = closure_3;
+      const tmp29 = attachmentPath();
       if ("" !== closure_3) {
-        str3 = tmp20;
+        str4 = tmp24;
       }
-      obj5 = { "content-type": str3 };
-      closure_0 = await fetchConjureWorker(tmp17, tmp25, request);
+      obj5 = { "content-type": str4 };
+      closure_0 = await fetchConjureWorker(tmp21, tmp29, request);
+      if (413 === closure_0.status) {
+        const self3 = this;
+        throw new closure_133_7("attachment upload over the size limit (413)");
+      }
       if (!closure_0.ok) {
         const _Error = Error;
         const _HermesInternal = HermesInternal;
@@ -389,7 +394,7 @@ obj = function _getAttachmentUrl() {
           }
           const _HermesInternal = HermesInternal;
           c6 = 3;
-          obj = { value: "" + baseUrl + closure_132_11(closure_1) + "?" + uRLSearchParams, done: true };
+          obj = { value: "" + baseUrl + closure_132_12(closure_1) + "?" + uRLSearchParams, done: true };
           return obj;
         }
       } catch (tmp22) {
@@ -401,11 +406,12 @@ obj = function _getAttachmentUrl() {
   return obj(...arguments);
 };
 obj = function _isAttachmentAvailable() {
-  obj = _asyncToGenerator(async function(arg0, value) {
+  obj = _asyncToGenerator(async function(arg0, value, arg2) {
     let closure_1;
+    let closure_2;
     let closure_0 = arg0;
-    if (c5 === 2) {
-      c5 = 3;
+    if (c6 === 2) {
+      c6 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
     } else if (tmp3 === 3) {
       if (arg0 === 1) {
@@ -418,75 +424,76 @@ obj = function _isAttachmentAvailable() {
       }
     } else {
       try {
-        let closure_4;
+        let closure_5;
         let probe;
-        c5 = 2;
-        const tmp4 = c4;
-        if (0 === c4) {
+        c6 = 2;
+        const tmp4 = c5;
+        if (0 === c5) {
           if (arg0 === 1) {
-            c5 = 3;
+            c6 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c5 = 3;
+            c6 = 3;
             const obj4 = { value, done: true };
             return obj4;
           } else {
-            let closure_3 = tmp4;
-            let closure_2 = tmp;
-            closure_4 = undefined;
+            let closure_4 = tmp4;
+            let closure_3 = tmp;
+            closure_5 = undefined;
             probe = function probe() {
-              return closure_1_3(...arguments);
+              return closure_1_4(...arguments);
             };
             obj = function _probe() {
               obj = closure_2_2(function*() {
-                let c1;
                 let c2;
+                let c3;
                 const _fetch = fetch;
-                yield closure_1_8(closure_2_0, closure_2_1);
-                return fetch(arg1, { method: "HEAD" });
+                yield closure_1_9(closure_2_0, closure_2_1);
+                obj = { method: "HEAD", cache: closure_129_2 };
+                return fetch(arg1, obj);
               });
               return obj(...arguments);
             };
-            c4 = 1;
             c5 = 1;
+            c6 = 1;
             const obj5 = { value: probe(), done: false };
             return obj5;
           }
         } else {
           if (1 === tmp4) {
             if (arg0 === 1) {
-              c5 = 3;
+              c6 = 3;
               throw value;
             } else if (arg0 === 2) {
-              c5 = 3;
+              c6 = 3;
               const obj6 = { value, done: true };
               return obj6;
             } else {
-              closure_4 = value;
-              if (401 === closure_4.status) {
-                const obj2 = closure_131_0(closure_131_1[2]);
+              closure_5 = value;
+              if (401 === closure_5.status) {
+                const obj2 = closure_132_0(closure_132_1[2]);
                 obj2.retireMediaTicket(closure_0);
-                c4 = 2;
-                c5 = 1;
+                c5 = 2;
+                c6 = 1;
                 const obj7 = { value: probe(), done: false };
                 return obj7;
               }
             }
           } else if (arg0 === 1) {
-            c5 = 3;
+            c6 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c5 = 3;
+            c6 = 3;
             obj = { value, done: true };
             return obj;
           } else {
-            closure_4 = value;
+            closure_5 = value;
           }
-          if (404 === closure_4.status) {
-            c5 = 3;
+          if (404 === closure_5.status) {
+            c6 = 3;
             return { value: false, done: true };
-          } else if (closure_4.ok) {
-            c5 = 3;
+          } else if (closure_5.ok) {
+            c6 = 3;
             return { value: true, done: true };
           } else {
             const tmp11 = globalThis;
@@ -495,13 +502,13 @@ obj = function _isAttachmentAvailable() {
             const str = ")";
             const self = this;
             const self2 = this;
-            const error = new Error("attachment availability check failed (" + closure_4.status + ")");
+            const error = new Error("attachment availability check failed (" + closure_5.status + ")");
             throw error;
           }
         }
-      } catch (tmp24) {
-        c5 = 3;
-        throw tmp24;
+      } catch (tmp25) {
+        c6 = 3;
+        throw tmp25;
       }
     }
   });
@@ -516,6 +523,8 @@ function attachmentPath(arg0) {
   }
   return str;
 }
+class ConjureAttachmentTooLargeError extends Error {
+}
 let result = size.fileFinishedImporting("modules/conjure/chat/conjureAttachmentRequests.tsx");
 
 export function uploadAttachment(arg0, name) {
@@ -528,6 +537,7 @@ export function importAttachmentFromUrl() {
   return obj(...arguments);
 }
 export { uploadAttachmentBytes };
+export { ConjureAttachmentTooLargeError };
 export function deleteStagedAttachment() {
   return obj(...arguments);
 }

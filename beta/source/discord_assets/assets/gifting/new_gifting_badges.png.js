@@ -1,8 +1,8 @@
-// Module ID: 19374
-// Function ID: 19375
+// Module ID: 19744
+// Function ID: 19745
 // Dependencies: [2]
 
-// Module 19374
+// Module 19744
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/gifting/new_gifting_badges.png.js");

@@ -1,19 +1,19 @@
-// Module ID: 17871
-// Function ID: 17872
+// Module ID: 18223
+// Function ID: 18224
 // Name: HappeningNowCardPlaceholder
-// Dependencies: [19, 17, 16980, 21, 5101, 575, 1655, 1708, 5311, 16981, 2]
+// Dependencies: [19, 17, 17338, 21, 5186, 575, 1658, 1711, 5734, 17339, 2]
 // Exports: HappeningNowCardPlaceholder
 
-// Module 17871 (HappeningNowCardPlaceholder)
+// Module 18223 (HappeningNowCardPlaceholder)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import _mod1708 from "module_1708" /* 1708 */;
-import timing_timing from "timing/timing" /* 5311 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 16980 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import _mod1711 from "module_1711" /* 1711 */;
+import timing_timing from "timing/timing" /* 5734 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 17338 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -59,7 +59,7 @@ export function HappeningNowCardPlaceholder(panelVariant) {
   importDefault = 0.6;
   let sharedValue;
   const tmp2 = sharedValue;
-  let obj = require("module_1655");
+  let obj = require("module_1658");
   sharedValue = obj.useSharedValue(0.3);
   let items = [sharedValue, 1000, 0.6];
   const effect = react.useEffect(() => {
@@ -71,13 +71,13 @@ export function HappeningNowCardPlaceholder(panelVariant) {
     let tmp7;
     let tmp8;
     const items = [closure_8, sharedValue, , , , , ];
-    const scheduleOnUI = _mod1708.scheduleOnUI;
-    _mod1708;
-    items[2] = _mod1655.withRepeat;
+    const scheduleOnUI = _mod1711.scheduleOnUI;
+    _mod1711;
+    items[2] = _mod1658.withRepeat;
     items[3] = timing_timing.withTiming;
     items[4] = c1;
     items[5] = c0;
-    items[6] = _mod1655.Easing;
+    items[6] = _mod1658.Easing;
     c0 = undefined;
     c1 = undefined;
     let c2;
@@ -99,7 +99,7 @@ export function HappeningNowCardPlaceholder(panelVariant) {
     scheduleOnUI(HappeningNowCardPlaceholderTsx1);
   }, items);
   let items1 = [closure_9, sharedValue];
-  const obj2 = require("module_1655");
+  const obj2 = require("module_1658");
   _require = undefined;
   [tmp5, tmp6] = items1;
   class HappeningNowCardPlaceholderTsx2 {

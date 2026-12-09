@@ -1,29 +1,29 @@
-// Module ID: 10666
-// Function ID: 10667
+// Module ID: 8430
+// Function ID: 8431
 // Name: SystemMessageUtils
-// Dependencies: [32, 5044, 502, 4950, 4972, 5043, 1388, 1071, 1112, 11, 7237, 10667, 6865, 5717, 10668, 10670, 6828, 6451, 10671, 10672, 8298, 10673, 2]
+// Dependencies: [32, 5129, 502, 5035, 5057, 5128, 1389, 1071, 1113, 11, 6794, 8431, 5803, 5804, 8432, 8434, 6492, 6116, 8435, 8436, 8362, 8392, 2]
 
-// Module 10666 (SystemMessageUtils)
+// Module 8430 (SystemMessageUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import intl21 from "intl" /* 1112 */;
-import useChannelName from "useChannelName" /* 5717 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6451 */;
-import useMessageAuthor from "useMessageAuthor" /* 6828 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6865 */;
-import markup_MarkupParser from "markup/MarkupParser" /* 7237 */;
-import AutomodNotificationEmbedTypeKeys from "AutomodNotificationEmbedTypeKeys" /* 10667 */;
-import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 10668 */;
-import GuildProductSystemMessageUtils from "GuildProductSystemMessageUtils" /* 10670 */;
-import ApplicationSubscriptionSystemMessageUtils from "ApplicationSubscriptionSystemMessageUtils" /* 10671 */;
-import PrivateChannelIntegrationSystemMessageUtils from "PrivateChannelIntegrationSystemMessageUtils" /* 10672 */;
-import GuildSpaceSystemMessageUtils from "GuildSpaceSystemMessageUtils" /* 10673 */;
+import intl21 from "intl" /* 1113 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5803 */;
+import useChannelName from "useChannelName" /* 5804 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6116 */;
+import useMessageAuthor from "useMessageAuthor" /* 6492 */;
+import markup_MarkupParser from "markup/MarkupParser" /* 6794 */;
+import GuildSpaceSystemMessageUtils from "GuildSpaceSystemMessageUtils" /* 8392 */;
+import AutomodNotificationEmbedTypeKeys from "AutomodNotificationEmbedTypeKeys" /* 8431 */;
+import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8432 */;
+import GuildProductSystemMessageUtils from "GuildProductSystemMessageUtils" /* 8434 */;
+import ApplicationSubscriptionSystemMessageUtils from "ApplicationSubscriptionSystemMessageUtils" /* 8435 */;
+import PrivateChannelIntegrationSystemMessageUtils from "PrivateChannelIntegrationSystemMessageUtils" /* 8436 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import MessageRecord from "MessageRecord" /* 5044 */;
+import MessageRecord from "MessageRecord" /* 5129 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import RelationshipStore from "RelationshipStore" /* 5043 */;
-import UserStore from "UserStore" /* 1388 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -312,21 +312,21 @@ let obj = {
                     if (AutomodNotificationEmbedTypeKeys.AutomodNotificationEmbedTypeKeys.ACTIVITY_ALERTS_ENABLED === value) {
                       const astToString5 = markup_MarkupParser.astToString;
                       markup_MarkupParser;
-                      const intl5 = tmp36(1112).intl;
+                      const intl5 = tmp36(1113).intl;
                       const obj27 = { guildName: guild.name };
-                      astToString5Result = astToString5(intl5.formatToParts(tmp36(1112).t.wt3ZUM, obj27));
+                      astToString5Result = astToString5(intl5.formatToParts(tmp36(1113).t.wt3ZUM, obj27));
                     } else if (AutomodNotificationEmbedTypeKeys.AutomodNotificationEmbedTypeKeys.INTERACTION_BLOCKED === value) {
                       const astToString4 = markup_MarkupParser.astToString;
                       markup_MarkupParser;
-                      const intl4 = tmp36(1112).intl;
+                      const intl4 = tmp36(1113).intl;
                       const obj28 = { guildName: guild.name };
-                      astToString5Result = astToString4(intl4.formatToParts(tmp36(1112).t.AkqI0g, obj28));
+                      astToString5Result = astToString4(intl4.formatToParts(tmp36(1113).t.AkqI0g, obj28));
                     } else {
                       const astToString3 = markup_MarkupParser.astToString;
                       markup_MarkupParser;
-                      const intl3 = tmp36(1112).intl;
+                      const intl3 = tmp36(1113).intl;
                       const obj29 = { guildName: guild.name };
-                      astToString5Result = astToString3(intl3.formatToParts(tmp36(1112).t["a+lJKl"], obj29));
+                      astToString5Result = astToString3(intl3.formatToParts(tmp36(1113).t["a+lJKl"], obj29));
                     }
                   }
                 }
@@ -355,7 +355,7 @@ let obj = {
                     const self = this;
                     const self2 = this;
                     const date = new Date(content);
-                    str = date.toLocaleString(tmp24(1112).intl.currentLocale, { hour: "numeric", minute: "2-digit" });
+                    str = date.toLocaleString(tmp24(1113).intl.currentLocale, { hour: "numeric", minute: "2-digit" });
                   }
                   astToString2Result = astToString2(formatToParts(iOuWPk, obj30));
                 }

@@ -1,24 +1,24 @@
-// Module ID: 17995
-// Function ID: 17996
+// Module ID: 18347
+// Function ID: 18348
 // Name: FavoritesGuildSuggestedChannels
-// Dependencies: [19, 17, 17996, 1071, 6181, 21, 575, 5101, 17906, 1112, 3877, 7305, 7463, 17997, 17998, 5699, 9003, 2]
+// Dependencies: [19, 17, 18348, 1071, 5745, 21, 575, 5186, 18258, 1113, 3920, 6884, 7363, 18349, 18350, 5722, 8953, 2]
 // Exports: default, getFavoritesSuggestionsNoticeHeight
 
-// Module 17995 (FavoritesGuildSuggestedChannels)
+// Module 18347 (FavoritesGuildSuggestedChannels)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1112 */;
-import components_Button_Button from "components/Button/Button" /* 5699 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 6181 */;
-import XSmallIcon from "XSmallIcon" /* 7305 */;
-import useScaledRowHeightDefault from "useScaledRowHeight" /* 7463 */;
-import SearchableDestinationListRowDefault from "SearchableDestinationListRow" /* 17997 */;
-import handleFavoritesGuildAddSuggestedChannelDefault from "handleFavoritesGuildAddSuggestedChannel" /* 17998 */;
+import intl2 from "intl" /* 1113 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5745 */;
+import XSmallIcon from "XSmallIcon" /* 6884 */;
+import useScaledRowHeightDefault from "useScaledRowHeight" /* 7363 */;
+import SearchableDestinationListRowDefault from "SearchableDestinationListRow" /* 18349 */;
+import handleFavoritesGuildAddSuggestedChannelDefault from "handleFavoritesGuildAddSuggestedChannel" /* 18350 */;
 import react_mod from "react" /* 19 */;
-import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 17996 */;
+import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 18348 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -28,7 +28,7 @@ let c9;
 let hasOwnProperty;
 let metroRequire;
 let tmp7;
-const _modDef3877 = tmp7(3877);
+const _modDef3920 = tmp7(3920);
 let react = react_mod;
 const View = react_native.View;
 ({ useFavoritesGuildSuggestions: hasOwnProperty, useFavoritesGuildSuggestionsDismissal: metroRequire } = FavoritesGuildSuggestionsStore);
@@ -50,7 +50,7 @@ export default function FavoritesGuildSuggestedChannels() {
   let perform;
   let style;
   let tmp = closure_13();
-  let obj = arr(17906);
+  let obj = arr(18258);
   const categoryStyles = obj.useCategoryStyles();
   arr = closure_5();
   const tmp5 = closure_6();
@@ -58,7 +58,7 @@ export default function FavoritesGuildSuggestedChannels() {
   const items = [tmp5];
   const memo = react.useMemo(() => {
     let intl;
-    const obj = { label: intl.string(_modDef3877.F3dWTe), perform, Icon: XSmallIcon.XSmallIcon };
+    const obj = { label: intl.string(_modDef3920.F3dWTe), perform, Icon: XSmallIcon.XSmallIcon };
     intl = intl2.intl;
     return obj;
   }, items);
@@ -69,10 +69,10 @@ export default function FavoritesGuildSuggestedChannels() {
   let tmp9 = null;
   if (0 !== arr.length) {
     let obj2 = { style: tmp.container, children: items2 };
-    let obj3 = { name: intl.string(_modDef3877.oHWnLy), withMarginTop: false, styles: categoryStyles, trailingAction: memo };
-    const renderCategoryItem = arr(17906).renderCategoryItem;
-    arr(17906);
-    intl = tmp2(1112).intl;
+    let obj3 = { name: intl.string(_modDef3920.oHWnLy), withMarginTop: false, styles: categoryStyles, trailingAction: memo };
+    const renderCategoryItem = arr(18258).renderCategoryItem;
+    arr(18258);
+    intl = tmp2(1113).intl;
     items2 = [renderCategoryItem(obj3), ];
     const obj4 = {
       style: tmp.rows,

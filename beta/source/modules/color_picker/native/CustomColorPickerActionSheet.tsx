@@ -1,22 +1,22 @@
-// Module ID: 16105
-// Function ID: 16106
+// Module ID: 12385
+// Function ID: 12386
 // Name: CustomColorPickerActionSheet
-// Dependencies: [32, 19, 17, 21, 5101, 575, 16106, 1089, 1655, 16107, 5098, 671, 5315, 5329, 7565, 1112, 5699, 7332, 12, 16108, 1708, 2]
+// Dependencies: [32, 19, 17, 21, 5186, 575, 12386, 1089, 1658, 12387, 5183, 671, 5617, 7596, 7595, 1113, 5722, 6913, 12, 12388, 1711, 2]
 // Exports: default
 
-// Module 16105 (CustomColorPickerActionSheet)
+// Module 12385 (CustomColorPickerActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import _mod1708 from "module_1708" /* 1708 */;
-import ColorUtils from "ColorUtils" /* 5098 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
-import ColorPickerUtils from "ColorPickerUtils" /* 16107 */;
+import _mod1711 from "module_1711" /* 1711 */;
+import ColorUtils from "ColorUtils" /* 5183 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import ColorPickerUtils from "ColorPickerUtils" /* 12387 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -84,6 +84,7 @@ export default function CustomColorPickerActionSheet(arg0) {
   let obj17;
   let obj7;
   let obj9;
+  let onDismiss;
   let onSelect;
   let s;
   let suggestedColors;
@@ -91,13 +92,13 @@ export default function CustomColorPickerActionSheet(arg0) {
   let tmp14;
   let v;
   ({ color, onSelect } = arg0);
-  ({ suggestedColors, actionButtonVariant } = arg0);
+  ({ onDismiss, suggestedColors, actionButtonVariant } = arg0);
   if (actionButtonVariant === undefined) {
     actionButtonVariant = "secondary";
   }
   let memo;
   let sharedValue;
-  let onDismiss;
+  let callback;
   function updateInputHexValueFromHsv(h) {
     const obj = ColorPickerUtils;
     const hsvToRgbWorkletResult = obj.hsvToRgbWorklet(h);
@@ -129,11 +130,11 @@ export default function CustomColorPickerActionSheet(arg0) {
       }
     }
   }, items);
-  const obj4 = onSelect(1655);
+  const obj4 = onSelect(1658);
   sharedValue = obj4.useSharedValue(h);
-  const obj6 = onSelect(1655);
+  const obj6 = onSelect(1658);
   const sharedValue1 = obj6.useSharedValue(s);
-  const obj8 = onSelect(1655);
+  const obj8 = onSelect(1658);
   const sharedValue2 = obj8.useSharedValue(v);
   let combined;
   if (suggestedColors != null) {
@@ -144,7 +145,7 @@ export default function CustomColorPickerActionSheet(arg0) {
     combined = mapped.concat(color);
   }
   const items1 = [sharedValue, sharedValue1, sharedValue2, onSelect, memo, value];
-  onDismiss = obj3.useCallback(() => {
+  callback = obj3.useCallback(() => {
     if (null != first) {
       const obj = ColorUtils;
       if (null != obj.hex2rgb2hsv(tmp)) {
@@ -158,23 +159,26 @@ export default function CustomColorPickerActionSheet(arg0) {
     const hsvResult = hsv(value, value2, sharedValue2.get());
     onSelect(hsvResult.num());
   }, items1);
-  const items2 = [onDismiss];
+  const items2 = [callback];
   const callback1 = obj3.useCallback(() => {
     callback();
     const obj = ActionSheetActionCreatorsDefault;
     obj.hideActionSheet();
   }, items2);
+  const BottomSheet = tmp2(7596).BottomSheet;
+  if (onDismiss == null) {
+    onDismiss = callback;
+  }
   const obj5 = { onDismiss, startExpanded: true, header: sharedValue2(BottomSheetTitleHeader, obj7), children: tmp13(tmp14, obj10) };
-  const BottomSheet = tmp2(5329).BottomSheet;
-  obj7 = { title: intl.string(onSelect(1112).t.WTqQ5e), trailing: sharedValue2(Button, obj9) };
-  BottomSheetTitleHeader = tmp2(7565).BottomSheetTitleHeader;
-  intl = tmp2(1112).intl;
-  obj9 = { variant: actionButtonVariant, size: "sm", text: intl2.string(onSelect(1112).t.XqMe3N), onPress: callback1 };
-  Button = tmp2(5699).Button;
-  intl2 = tmp2(1112).intl;
+  obj7 = { title: intl.string(onSelect(1113).t.WTqQ5e), trailing: sharedValue2(Button, obj9) };
+  BottomSheetTitleHeader = tmp2(7595).BottomSheetTitleHeader;
+  intl = tmp2(1113).intl;
+  obj9 = { variant: actionButtonVariant, size: "sm", text: intl2.string(onSelect(1113).t.XqMe3N), onPress: callback1 };
+  Button = tmp2(5722).Button;
+  intl2 = tmp2(1113).intl;
   obj10 = { style: tmp.container, children: items3 };
   const obj11 = {
-    accessibilityLabel: intl3.string(onSelect(1112).t["ozfa/h"]),
+    accessibilityLabel: intl3.string(onSelect(1113).t["5J59hU"]),
     value,
     onChange: function onTextInputChange(first4) {
       let text = first4;
@@ -193,8 +197,8 @@ export default function CustomColorPickerActionSheet(arg0) {
     },
     maxLength: 7
   };
-  const TextInput = tmp2(7332).TextInput;
-  intl3 = tmp2(1112).intl;
+  const TextInput = tmp2(6913).TextInput;
+  intl3 = tmp2(1113).intl;
   items3 = [sharedValue2(TextInput, obj11), , ];
   const obj12 = {
     suggestedColors: obj17.uniq(combined),
@@ -230,11 +234,11 @@ export default function CustomColorPickerActionSheet(arg0) {
     saturation: sharedValue1,
     value: sharedValue2,
     onPanFinalize() {
-      const obj = _mod1708;
+      const obj = _mod1711;
       const obj2 = { h: sharedValue.get(), s: sharedValue1.get(), v: sharedValue2.get() };
       obj.scheduleOnRN(updateInputHexValueFromHsv, obj2);
     }
   };
-  items3[2] = sharedValue2(tmp16(16108), obj13);
+  items3[2] = sharedValue2(tmp16(12388), obj13);
   return sharedValue2(BottomSheet, obj5);
 };

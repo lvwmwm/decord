@@ -1,14 +1,14 @@
-// Module ID: 7208
-// Function ID: 7209
+// Module ID: 6752
+// Function ID: 6753
 // Name: ExperimentalLfgLockIcon
-// Dependencies: [19, 21, 575, 5787, 7188, 2]
+// Dependencies: [19, 21, 575, 5903, 6732, 2]
 // Exports: ExperimentalLfgLockIcon
 
-// Module 7208 (ExperimentalLfgLockIcon)
+// Module 6752 (ExperimentalLfgLockIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5787 */;
-import AssetRegistry from "AssetRegistry" /* 7188 */;
+import BaseIconImage2 from "BaseIconImage" /* 5903 */;
+import AssetRegistry from "AssetRegistry" /* 6732 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

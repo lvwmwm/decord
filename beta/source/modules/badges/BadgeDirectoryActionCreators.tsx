@@ -1,13 +1,13 @@
-// Module ID: 6446
-// Function ID: 6447
+// Module ID: 8835
+// Function ID: 8836
 // Name: BadgeDirectoryActionCreators
-// Dependencies: [5, 1388, 1071, 572, 1286, 5869, 5874, 559, 1088, 1243, 2]
+// Dependencies: [5, 1389, 1071, 572, 1287, 5944, 5949, 559, 1088, 1244, 2]
 // Exports: ackBadge, fetchBadgeDirectory, fetchBadgeSummary, markBadgeDirectoryBadgeIndicatorSeen
 
-// Module 6446 (BadgeDirectoryActionCreators)
-import HTTPUtils from "HTTPUtils" /* 1286 */;
+// Module 8835 (BadgeDirectoryActionCreators)
+import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
@@ -625,7 +625,7 @@ export function fetchBadgeDirectory(id, arg1) {
   }
 }
 export { fetchBadge };
-export function fetchBadgeSummary(GIFTING, id) {
+export function fetchBadgeSummary(arg0, id) {
   function requestBadgeSummary() {
     return obj(...arguments);
   }
@@ -642,7 +642,7 @@ export function fetchBadgeSummary(GIFTING, id) {
     return Promise.resolve();
   } else {
     const _HermesInternal = HermesInternal;
-    const combined = "" + tmp + "#" + GIFTING;
+    const combined = "" + tmp + "#" + arg0;
     obj = map2;
     const value = map2.get(combined);
     if (null != value) {
@@ -660,7 +660,7 @@ export function fetchBadgeSummary(GIFTING, id) {
       if (Date.now() < num) {
         return Promise.resolve();
       } else {
-        const promise = requestBadgeSummary(combined, GIFTING, tmp);
+        const promise = requestBadgeSummary(combined, arg0, tmp);
         const cleanupPromise = promise.finally(() => {
           obj = map2;
           const tmp = combined;

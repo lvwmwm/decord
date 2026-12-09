@@ -1,14 +1,14 @@
-// Module ID: 5276
-// Function ID: 5277
+// Module ID: 5361
+// Function ID: 5362
 // Name: useRoutedActiveGuildTheme
-// Dependencies: [32, 19, 1071, 5277, 5278, 5303, 5304, 2]
+// Dependencies: [32, 19, 1071, 5362, 5363, 13754, 15269, 2]
 // Exports: default
 
-// Module 5276 (useRoutedActiveGuildTheme)
+// Module 5361 (useRoutedActiveGuildTheme)
 import Constants from "Constants" /* 1071 */;
-import RootNavigationRef from "RootNavigationRef" /* 5278 */;
-import reactDefault from "react" /* 5303 */;
-import GuildThemeResolver from "GuildThemeResolver" /* 5304 */;
+import RootNavigationRef from "RootNavigationRef" /* 5363 */;
+import reactDefault from "react" /* 13754 */;
+import GuildThemeResolver from "GuildThemeResolver" /* 15269 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -16,7 +16,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 
 let tmp;
-const NavigationRouteUtils = tmp(5277);
+const NavigationRouteUtils = tmp(5362);
 function getGuildIdFromNavigationState(routes) {
   if (null != routes) {
     routes = routes.routes;

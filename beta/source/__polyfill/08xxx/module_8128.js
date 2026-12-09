@@ -1,123 +1,14 @@
 // Module ID: 8128
 // Function ID: 8129
-// Dependencies: []
-// Exports: bool, exists, hash, isBytes, number, output
+// Dependencies: [26, 65]
 
 // Module 8128
-function number(blockLen) {
-  const error = new Error("positive integer expected, not " + blockLen);
-  throw error;
-}
-function bool(flag) {
-  if (typeof flag !== "boolean") {
-    const _Error = Error;
-    const _HermesInternal = HermesInternal;
-    const self = this;
-    const self2 = this;
-    const error = new Error("boolean expected, not " + flag);
-    throw error;
-  }
-}
-function bytes(obj) {
-  const substr = [...arguments].slice();
-  let tmp = obj instanceof Uint8Array;
-  if (!tmp) {
-    tmp = null != obj && typeof obj === "object" && "Uint8Array" === obj.constructor.name;
-    const tmp3 = null != obj && typeof obj === "object" && "Uint8Array" === obj.constructor.name;
-  }
-  if (tmp) {
-    if (substr.length > 0) {
-      if (!substr.includes(obj.length)) {
-        const _Error2 = Error;
-        const _HermesInternal = HermesInternal;
-        const self3 = this;
-        const self4 = this;
-        const error = new Error("Uint8Array expected of length " + substr + ", not of length=" + obj.length);
-        throw error;
-      }
-    }
-  } else {
-    const _Error = Error;
-    const self = this;
-    const self2 = this;
-    const error1 = new Error("Uint8Array expected");
-    throw error1;
-  }
-}
-function hash(create) {
-  if (typeof create === "function") {
-    if (typeof create.create === "function") {
-      const outputLen = create.outputLen;
-      const _Number2 = Number;
-      if (Number.isSafeInteger(outputLen)) {
-        if (outputLen >= 0) {
-          const blockLen = create.blockLen;
-          const _Number = Number;
-          const _Error = Error;
-          const _HermesInternal = HermesInternal;
-          const self = this;
-          const self2 = this;
-          const error = new Error("positive integer expected, not " + blockLen);
-          throw error;
-        }
-      }
-      const _Error2 = Error;
-      const _HermesInternal2 = HermesInternal;
-      const self3 = this;
-      const self4 = this;
-      const error1 = new Error("positive integer expected, not " + outputLen);
-      throw error1;
-    }
-  }
-  const error2 = new Error("Hash should be wrapped by utils.wrapConstructor");
-  throw error2;
-}
-function exists(destroyed) {
-  let flag = arg1;
-  if (arg1 === undefined) {
-    flag = true;
-  }
-  if (destroyed.destroyed) {
-    const _Error2 = Error;
-    const self3 = this;
-    const self4 = this;
-    const error = new Error("Hash instance has been destroyed");
-    throw error;
-  } else if (flag) {
-    if (destroyed.finished) {
-      const _Error = Error;
-      const self = this;
-      const self2 = this;
-      const error1 = new Error("Hash#digest() has already been called");
-      throw error1;
-    }
-  }
-}
-function output(arg0, outputLen) {
-  bytes(arg0);
-  outputLen = outputLen.outputLen;
-  if (arg0.length < outputLen) {
-    const _Error = Error;
-    const _HermesInternal = HermesInternal;
-    const self = this;
-    const self2 = this;
-    const error = new Error("digestInto() expects output buffer of length at least " + outputLen);
-    throw error;
-  }
-}
+import _mod26 from "module_26" /* 26 */;
+import module_65 from "module_65" /* 65 */;
 
-export function isBytes(obj) {
-  let tmp = obj instanceof Uint8Array;
-  if (!tmp) {
-    tmp = null != obj && typeof obj === "object" && "Uint8Array" === obj.constructor.name;
-    const tmp3 = null != obj && typeof obj === "object" && "Uint8Array" === obj.constructor.name;
-  }
-  return tmp;
-}
-export { number };
-export { bool };
-export { bytes };
-export { hash };
-export { exists };
-export { output };
-export default { number, bool, bytes, hash, exists, output };
+let size;
+const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "RNSVGPattern", validAttributes: size };
+size = { name: true, opacity: true, matrix: true, mask: true, markerStart: true, markerMid: true, markerEnd: true, clipPath: true, clipRule: true, responsible: true, display: true, pointerEvents: true, color: _mod26.colorAttribute, fill: true, fillOpacity: true, fillRule: true, stroke: true, strokeOpacity: true, strokeWidth: true, strokeLinecap: true, strokeLinejoin: true, strokeDasharray: true, strokeDashoffset: true, strokeMiterlimit: true, vectorEffect: true, propList: true, filter: true, fontSize: true, fontWeight: true, font: true, x: true, y: true, height: true, width: true, patternUnits: true, patternContentUnits: true, patternTransform: true, minX: true, minY: true, vbWidth: true, vbHeight: true, align: true, meetOrSlice: true };
+
+export default module_65.get("RNSVGPattern", () => obj);
+export { __INTERNAL_VIEW_CONFIG };

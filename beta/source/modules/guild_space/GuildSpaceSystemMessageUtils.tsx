@@ -1,17 +1,17 @@
-// Module ID: 10673
-// Function ID: 10674
+// Module ID: 8392
+// Function ID: 8393
 // Name: GuildSpaceSystemMessageUtils
-// Dependencies: [5044, 1388, 10674, 10675, 6865, 1112, 5021, 10676, 2]
+// Dependencies: [5129, 1389, 8393, 8394, 5803, 1113, 5106, 8395, 2]
 // Exports: stringifyGuildSpaceSystemMessage
 
-// Module 10673 (GuildSpaceSystemMessageUtils)
-import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5021 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6865 */;
-import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 10674 */;
-import PopularMusicSystemMessageCopy from "PopularMusicSystemMessageCopy" /* 10675 */;
-import GuildLeaderboardSystemMessageCopy from "GuildLeaderboardSystemMessageCopy" /* 10676 */;
-import MessageRecord from "MessageRecord" /* 5044 */;
-import UserStore from "UserStore" /* 1388 */;
+// Module 8392 (GuildSpaceSystemMessageUtils)
+import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5106 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5803 */;
+import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8393 */;
+import PopularMusicSystemMessageCopy from "PopularMusicSystemMessageCopy" /* 8394 */;
+import GuildLeaderboardSystemMessageCopy from "GuildLeaderboardSystemMessageCopy" /* 8395 */;
+import MessageRecord from "MessageRecord" /* 5129 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/guild_space/GuildSpaceSystemMessageUtils.tsx");
@@ -52,7 +52,7 @@ export function stringifyGuildSpaceSystemMessage(message5, channel) {
     if (null == musicSystemMessage) {
       content2 = message5.content;
     } else {
-      const intl2 = tmp(1112).intl;
+      const intl2 = tmp(1113).intl;
       const formatToPlainString2 = intl2.formatToPlainString;
       const message2 = musicSystemMessage.message;
       const obj = {
@@ -110,14 +110,14 @@ export function stringifyGuildSpaceSystemMessage(message5, channel) {
       obj6 = NicknameUtilsDefault;
       const tmp31 = importDefault;
       if (guildSpaceLeaderboardMessage.data.event === GuildLeaderboardTypes.GuildSpaceLeaderboardEvent.LEADER_CHANGED) {
-        const tmp31Result = tmp31(6865);
+        const tmp31Result = tmp31(5803);
         str = tmp31Result.getName(guildId, channel_id, guildSpaceLeaderboardMessage.previousLeader);
       }
       const leaderboardSystemMessage = getLeaderboardSystemMessage(data, obj2);
       if (null == leaderboardSystemMessage) {
         content = message5.content;
       } else {
-        const intl = tmp(1112).intl;
+        const intl = tmp(1113).intl;
         const formatToPlainString = intl.formatToPlainString;
         const message = leaderboardSystemMessage.message;
         const obj4 = {

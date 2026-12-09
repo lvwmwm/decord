@@ -1,20 +1,20 @@
-// Module ID: 13291
-// Function ID: 13292
+// Module ID: 13149
+// Function ID: 13150
 // Name: JumpToPresentButton
-// Dependencies: [19, 17, 9148, 5907, 6449, 21, 5101, 575, 1380, 5665, 504, 10330, 1112, 13292, 13293, 13294, 2]
+// Dependencies: [19, 17, 9869, 5762, 6114, 21, 5186, 575, 1381, 5699, 504, 11549, 1113, 13150, 13151, 13152, 2]
 // Exports: default
 
-// Module 13291 (JumpToPresentButton)
+// Module 13149 (JumpToPresentButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5665 */;
+import useToken from "useToken" /* 5699 */;
 import react from "react" /* 19 */;
-import useChatBottomManagerUIStore_mod from "useChatBottomManagerUIStore" /* 9148 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5907 */;
-import MessageStore from "MessageStore" /* 6449 */;
-import createStyles from "createStyles" /* 5101 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
+import useChatBottomManagerUIStore_mod from "useChatBottomManagerUIStore" /* 9869 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5762 */;
+import MessageStore from "MessageStore" /* 6114 */;
+import createStyles from "createStyles" /* 5186 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, showingAutoComplete;
@@ -75,9 +75,9 @@ export default function JumpToPresentButton(channelId) {
     }
     return tmp;
   });
-  const obj2 = channelId(10330);
+  const obj2 = channelId(11549);
   const isVoicePanelMounted = obj2.useIsVoicePanelMounted(channelId);
-  const obj3 = channelId(10330);
+  const obj3 = channelId(11549);
   const isVoicePanelOpen = obj3.useIsVoicePanelOpen(channelId);
   const items1 = [MessageStore];
   const obj4 = channelId(504);
@@ -86,14 +86,14 @@ export default function JumpToPresentButton(channelId) {
     return null;
   }
   let tmp10 = tmp2;
-  const tmp3Result = tmp3(1380);
+  const tmp3Result = tmp3(1381);
   if (tmp3Result.isIOS()) {
     const items2 = [tmp.containerIOS, tmp2];
     tmp10 = items2;
   }
-  const intl = tmp3(1112).intl;
+  const intl = tmp3(1113).intl;
   const string = intl.string;
-  const t = tmp3(1112).t;
+  const t = tmp3(1113).t;
   if (stateFromStores) {
     stringResult = string(t.dpjpOp);
   } else {
@@ -101,11 +101,11 @@ export default function JumpToPresentButton(channelId) {
   }
   const items3 = [tmp.container, tmp10];
   if (tmp5) {
-    const obj6 = { accessibilityLabel: stringResult, icon: screenIndex(13293), onPress: onJumpToPresent };
-    const tmp16 = screenIndex(13292);
+    const obj6 = { accessibilityLabel: stringResult, icon: screenIndex(13151), onPress: onJumpToPresent };
+    const tmp16 = screenIndex(13150);
     tmp12Result = tmp12(tmp16, obj6);
   } else {
-    tmp12Result = tmp12(tmp3(13294).MemoedVoicePanelDismissChatButton, {});
+    tmp12Result = tmp12(tmp3(13152).MemoedVoicePanelDismissChatButton, {});
   }
   return <tmp13 style={items3}>{tmp12Result}</tmp13>;
 };

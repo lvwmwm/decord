@@ -1,20 +1,20 @@
-// Module ID: 14460
-// Function ID: 14461
+// Module ID: 8466
+// Function ID: 8467
 // Name: NewThreadSystemMessage
-// Dependencies: [4950, 5043, 1388, 12068, 1112, 14439, 5717, 14440, 2]
+// Dependencies: [5035, 5128, 1389, 8403, 1113, 8405, 5804, 8407, 2]
 // Exports: createNewThreadSystemMessage
 
-// Module 14460 (NewThreadSystemMessage)
-import useChannelName from "useChannelName" /* 5717 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12068 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14439 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import RelationshipStore from "RelationshipStore" /* 5043 */;
-import UserStore from "UserStore" /* 1388 */;
+// Module 8466 (NewThreadSystemMessage)
+import useChannelName from "useChannelName" /* 5804 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8403 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8405 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 let tmp7;
-const createCommonMessageDefault = tmp7(14440);
+const createCommonMessageDefault = tmp7(8407);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/NewThreadSystemMessage.tsx");
 
 export function createNewThreadSystemMessage(message) {
@@ -31,10 +31,10 @@ export function createNewThreadSystemMessage(message) {
     channel_id = messageReference.channel_id;
   }
   const channel = getChannel(channel_id);
-  const intl = tmp(1112).intl;
+  const intl = tmp(1113).intl;
   const formatToParts = intl.formatToParts;
   const obj2 = { actorName: messageAuthorWithProcessedColor.nick, actorHook: formatUsernameOnClickDefault({ message, author: messageAuthorWithProcessedColor, roleStyle }), threadName: content, threadOnClick: { action: "bindOpenThreadChannel", threadId: channel_id1, medium: true } };
-  const veX9jq = tmp(1112).t.veX9jq;
+  const veX9jq = tmp(1113).t.veX9jq;
   if (null != channel) {
     const tmpResult = useChannelName;
     content = tmpResult.computeChannelName(channel, UserStore, RelationshipStore);

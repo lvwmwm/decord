@@ -1,27 +1,27 @@
-// Module ID: 18153
-// Function ID: 18154
+// Module ID: 18520
+// Function ID: 18521
 // Name: useGuildsBarProps
-// Dependencies: [19, 5907, 5034, 7004, 7005, 15304, 6224, 5013, 4972, 15311, 5134, 6222, 18146, 18143, 21, 18154, 18168, 18169, 18171, 18174, 18198, 18201, 18203, 18204, 18205, 18207, 18208, 18209, 18210, 18211, 18213, 5665, 575, 1630, 16747, 16759, 8979, 17010, 12696, 504, 7032, 18215, 18216, 5331, 1496, 18218, 7486, 2]
+// Dependencies: [19, 5762, 5119, 5377, 5378, 15602, 6045, 5098, 5057, 15610, 5219, 6043, 18513, 18510, 21, 18521, 18535, 18536, 18538, 18541, 18565, 18568, 18570, 18571, 18572, 18574, 18575, 18576, 18577, 18578, 18580, 18581, 5699, 575, 1633, 17106, 17118, 8920, 17368, 12535, 504, 15871, 18583, 18584, 5691, 1499, 18586, 7386, 2]
 // Exports: default
 
-// Module 18153 (useGuildsBarProps)
-import Fragment from "Fragment" /* 21 */;
-import useWindowDimensions from "useWindowDimensions" /* 1496 */;
-import SortedGuildStore2 from "SortedGuildStore" /* 6222 */;
-import GuildsBarFooterWrapperDefault from "GuildsBarFooterWrapper" /* 18207 */;
+// Module 18520 (useGuildsBarProps)
+import useWindowDimensions from "useWindowDimensions" /* 1499 */;
+import SortedGuildStore2 from "SortedGuildStore" /* 6043 */;
+import GuildsBarFooterWrapperDefault from "GuildsBarFooterWrapper" /* 18574 */;
 import react from "react" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5907 */;
-import LurkingStore from "LurkingStore" /* 5034 */;
-import MessageRequestStore from "MessageRequestStore" /* 7004 */;
-import SpamMessageRequestStore from "SpamMessageRequestStore" /* 7005 */;
-import GeoRestrictedGuildStore from "GeoRestrictedGuildStore" /* 15304 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6224 */;
-import GuildMemberStore from "GuildMemberStore" /* 5013 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15311 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5134 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18146 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18143 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5762 */;
+import LurkingStore from "LurkingStore" /* 5119 */;
+import MessageRequestStore from "MessageRequestStore" /* 5377 */;
+import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5378 */;
+import GeoRestrictedGuildStore from "GeoRestrictedGuildStore" /* 15602 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6045 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15610 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18513 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 18510 */;
+import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -30,6 +30,9 @@ let _require, importDefault;
 
 let closure_17;
 let closure_18;
+let closure_19;
+let closure_20;
+let closure_21;
 function findGuildSectionIndex(arg0) {
   const fastListGuildFolders = SortedGuildStore.getFastListGuildFolders();
   let num = -1;
@@ -89,8 +92,8 @@ function isAnchorIdEqual(arg0, arg1, arg2) {
 }
 const GuildsNodeType = SortedGuildStore2.GuildsNodeType;
 ({ FastListRenderSections: closure_17, useGuildWrapperSize: closure_18 } = GuildsBarConstants);
-const jsx = Fragment.jsx;
-let closure_21 = { MESSAGES: "section-messages", FAVORITES: "section-favorites", PENDING_JOIN_REQUESTS: "section-pending-join-requests", LURKING_GUILDS: "section-lurking-guilds", GUEST_GUILDS: "section-guest-guilds", UNREAD_PRIVATE_CHANNELS: "section-private-channels", CHECKPOINT_INTRO: "section-checkpoint-intro", SEPARATOR: "section-separator", GUILDS: "section-guilds" };
+({ jsx: closure_19, Fragment: closure_20, jsxs: closure_21 } = Fragment);
+let closure_23 = { MESSAGES: "section-messages", FAVORITES: "section-favorites", PENDING_JOIN_REQUESTS: "section-pending-join-requests", LURKING_GUILDS: "section-lurking-guilds", GUEST_GUILDS: "section-guest-guilds", UNREAD_PRIVATE_CHANNELS: "section-private-channels", CHECKPOINT_INTRO: "section-checkpoint-intro", SEPARATOR: "section-separator", GUILDS: "section-guilds" };
 let result = size.fileFinishedImporting("modules/guilds_bar/native/hooks/useGuildsBarProps.tsx");
 
 export default function useGuildsBarProps(arg0) {
@@ -100,7 +103,7 @@ export default function useGuildsBarProps(arg0) {
   let stateFromStoresArray;
   let token;
   _require = arg0;
-  const tmp = expanded();
+  let tmp = expanded();
   importDefault = tmp;
   let tmp2 = _require;
   const tmp3 = token;
@@ -129,49 +132,49 @@ export default function useGuildsBarProps(arg0) {
   if (require("useIsFavoritesGuildVisible")()) {
     num = 1;
   }
-  const tmp2Result = tmp2(tmp3[38]);
+  const tmp2Result = tmp2(tmp3[39]);
   const checkpointGuildsBarEntrypoint = tmp2Result.useCheckpointGuildsBarEntrypoint("GuildsBar");
   const visible = checkpointGuildsBarEntrypoint.visible;
   const markAsDismissed = checkpointGuildsBarEntrypoint.markAsDismissed;
   let items1 = [stateFromStoresArray, youBarTotalHeight, youBarTotalHeight1];
-  const tmp2Result9 = tmp2(tmp3[39]);
+  const tmp2Result9 = tmp2(tmp3[40]);
   stateFromStoresArray = tmp2Result9.useStateFromStoresArray(items1, () => {
     const unreadPrivateChannelIds = stateFromStoresArray.getUnreadPrivateChannelIds();
     const items = [youBarTotalHeight, youBarTotalHeight1];
-    const obj = ref(token[40]);
+    const obj = ref(token[41]);
     return obj.filterOutMessageRequestsAndSpamById(unreadPrivateChannelIds, items);
   }, []);
   const items2 = [bottom];
-  const tmp2Result10 = tmp2(tmp3[39]);
+  const tmp2Result10 = tmp2(tmp3[40]);
   const stateFromStores = tmp2Result10.useStateFromStores(items2, () => bottom.isConnected());
   const items3 = [waterwheelsDiscoverEnabled];
-  const tmp2Result11 = tmp2(tmp3[39]);
+  const tmp2Result11 = tmp2(tmp3[40]);
   const stateFromStoresArray1 = tmp2Result11.useStateFromStoresArray(items3, () => waterwheelsDiscoverEnabled.getGeoRestrictedGuilds());
   const items4 = [mobileQuestDockHeight];
-  const tmp2Result12 = tmp2(tmp3[39]);
+  const tmp2Result12 = tmp2(tmp3[40]);
   const stateFromStores1 = tmp2Result12.useStateFromStores(items4, () => mobileQuestDockHeight.lurkingGuildIds());
   const items5 = [markAsDismissed, visible];
-  const tmp2Result13 = tmp2(tmp3[39]);
+  const tmp2Result13 = tmp2(tmp3[40]);
   const stateFromStoresArray2 = tmp2Result13.useStateFromStoresArray(items5, () => {
     let currentUserGuest;
     const guildIds = markAsDismissed.getGuildIds();
     return guildIds.filter((item) => currentUserGuest.isCurrentUserGuest(item));
   });
   const items6 = [stateFromStoresArray1];
-  const tmp2Result14 = tmp2(tmp3[39]);
+  const tmp2Result14 = tmp2(tmp3[40]);
   const stateFromStores2 = tmp2Result14.useStateFromStores(items6, () => {
     const obj = { guildsNFolders: stateFromStoresArray1.getFastListGuildFolders(), version: stateFromStoresArray1.getGuildsTree().version };
     return obj;
-  }, [], tmp4(tmp3[41]));
+  }, [], tmp4(tmp3[42]));
   const guildsNFolders = stateFromStores2.guildsNFolders;
   const version = stateFromStores2.version;
-  let tmp18 = tmp4(tmp3[42])();
+  let tmp18 = tmp4(tmp3[43])();
   expanded = tmp18.expanded;
   const pendingFolderNode = tmp18.pendingFolderNode;
   const items7 = [num];
-  const tmp2Result15 = tmp2(tmp3[39]);
+  const tmp2Result15 = tmp2(tmp3[40]);
   const stateFromStores3 = tmp2Result15.useStateFromStores(items7, () => num.totalUnavailableGuilds);
-  const tmp2Result16 = tmp2(tmp3[43]);
+  const tmp2Result16 = tmp2(tmp3[44]);
   const isScreenReaderEnabled = tmp2Result16.useIsScreenReaderEnabled();
   const items8 = [isScreenReaderEnabled, token, youBarTotalHeight, bottom, top, mobileQuestDockHeight, youBarTotalHeight1];
   const memo = obj5.useMemo(() => {
@@ -211,12 +214,12 @@ export default function useGuildsBarProps(arg0) {
       }
     }
   }, items9);
-  let tmp23 = tmp4(tmp3[45])(callback);
+  let tmp23 = tmp4(tmp3[46])(callback);
   const memo1 = obj5.useMemo(() => {
     const guildId = stateFromStores.getGuildId();
     let tmp2;
     if (null != guildId) {
-      tmp2 = stateFromStores3(guildId);
+      tmp2 = memo(guildId);
     }
     if (null != tmp2) {
       const obj = { initialScrollItem: null, initialScrollSection: null };
@@ -232,7 +235,8 @@ export default function useGuildsBarProps(arg0) {
       let guestGuildIds;
       let lurkingGuildsIds;
       let privateChannelIds;
-      const items = [1, num];
+      let tmp;
+      let items = [1, num];
       num = 0;
       if (null != pendingFolderNode) {
         const tmp2 = expanded;
@@ -505,18 +509,21 @@ export default function useGuildsBarProps(arg0) {
           return tmp9;
         },
         renderFooter() {
-          GuildsBarFooterWrapperDefault;
-          return <tmp>{items1.map((item) => {
-            if ("unavailable-guilds" === item) {
-              return pendingFolderNode(closure_1_1(closure_1_2[26]), {}, item);
-            } else if ("empty-nux" === item) {
-              return pendingFolderNode(closure_1_1(closure_1_2[27]), {}, item);
-            } else if ("waterwheels" === item) {
-              return pendingFolderNode(closure_1_1(closure_1_2[28]), {}, item);
-            } else if ("create-join-guild" === item) {
-              return pendingFolderNode(closure_1_1(closure_1_2[29]), {}, item);
-            }
-          })}</tmp>;
+          const obj = {
+            children: items1.map((item) => {
+              if ("unavailable-guilds" === item) {
+                return pendingFolderNode(closure_1_1(closure_1_2[26]), {}, item);
+              } else if ("empty-nux" === item) {
+                return pendingFolderNode(closure_1_1(closure_1_2[27]), {}, item);
+              } else if ("waterwheels" === item) {
+                return pendingFolderNode(closure_1_1(closure_1_2[28]), {}, item);
+              } else if ("create-join-guild" === item) {
+                return pendingFolderNode(closure_1_1(closure_1_2[29]), {}, item);
+              }
+            })
+          };
+          const tmp = GuildsBarFooterWrapperDefault;
+          return pendingFolderNode(tmp, obj);
         },
         getRecyclerKey(SECTION, section, item1) {
           if (section >= guildsNFolders.GUILDS) {
@@ -536,8 +543,14 @@ export default function useGuildsBarProps(arg0) {
           }
         },
         renderAccessory(memo1) {
-          const obj = { fastList: memo1 };
-          return pendingFolderNode(closure_1_1(token[30]), obj);
+          let items;
+          const obj = { children: items };
+          items = [, ];
+          const obj2 = { scrollPosition: memo1.scrollPosValue };
+          items[0] = pendingFolderNode(closure_1_1(token[30]), obj2);
+          const obj3 = { fastList: memo1 };
+          items[1] = pendingFolderNode(closure_1_1(token[31]), obj3);
+          return isScreenReaderEnabled(stateFromStores3, obj);
         },
         getAnchorIdFromIndex(arg0, arg1) {
           const obj = stateFromStoresArray2;
@@ -545,12 +558,12 @@ export default function useGuildsBarProps(arg0) {
             if (null == obj.getState().dragSpecs) {
               let SEPARATOR;
               if (guildsNFolders.MESSAGES === arg0) {
-                SEPARATOR = isScreenReaderEnabled.MESSAGES;
+                SEPARATOR = memo1.MESSAGES;
               } else if (guildsNFolders.FAVORITES === arg0) {
-                SEPARATOR = isScreenReaderEnabled.FAVORITES;
+                SEPARATOR = memo1.FAVORITES;
               } else if (guildsNFolders.PENDING_JOIN_REQUESTS === arg0) {
                 if (null == arg1) {
-                  SEPARATOR = isScreenReaderEnabled.PENDING_JOIN_REQUESTS;
+                  SEPARATOR = memo1.PENDING_JOIN_REQUESTS;
                 } else {
                   let id1;
                   if (pendingFolderNode != null) {
@@ -561,41 +574,41 @@ export default function useGuildsBarProps(arg0) {
                   let combined;
                   if (null != id1) {
                     const _HermesInternal5 = HermesInternal;
-                    combined = "" + isScreenReaderEnabled.PENDING_JOIN_REQUESTS + ":" + id1;
+                    combined = "" + memo1.PENDING_JOIN_REQUESTS + ":" + id1;
                   }
                   SEPARATOR = combined;
                 }
               } else if (guildsNFolders.LURKING_GUILDS === arg0) {
                 let LURKING_GUILDS;
                 if (null == arg1) {
-                  LURKING_GUILDS = isScreenReaderEnabled.LURKING_GUILDS;
+                  LURKING_GUILDS = memo1.LURKING_GUILDS;
                 } else {
                   const _HermesInternal4 = HermesInternal;
-                  LURKING_GUILDS = "" + isScreenReaderEnabled.LURKING_GUILDS + ":" + tmp2[arg1];
+                  LURKING_GUILDS = "" + memo1.LURKING_GUILDS + ":" + tmp2[arg1];
                 }
                 SEPARATOR = LURKING_GUILDS;
               } else if (guildsNFolders.GUEST_GUILDS === arg0) {
                 let GUEST_GUILDS;
                 if (null == arg1) {
-                  GUEST_GUILDS = isScreenReaderEnabled.GUEST_GUILDS;
+                  GUEST_GUILDS = memo1.GUEST_GUILDS;
                 } else {
                   const _HermesInternal3 = HermesInternal;
-                  GUEST_GUILDS = "" + isScreenReaderEnabled.GUEST_GUILDS + ":" + tmp3[arg1];
+                  GUEST_GUILDS = "" + memo1.GUEST_GUILDS + ":" + tmp3[arg1];
                 }
                 SEPARATOR = GUEST_GUILDS;
               } else if (guildsNFolders.UNREAD_PRIVATE_CHANNELS === arg0) {
                 let UNREAD_PRIVATE_CHANNELS;
                 if (null == arg1) {
-                  UNREAD_PRIVATE_CHANNELS = isScreenReaderEnabled.UNREAD_PRIVATE_CHANNELS;
+                  UNREAD_PRIVATE_CHANNELS = memo1.UNREAD_PRIVATE_CHANNELS;
                 } else {
                   const _HermesInternal2 = HermesInternal;
-                  UNREAD_PRIVATE_CHANNELS = "" + isScreenReaderEnabled.UNREAD_PRIVATE_CHANNELS + ":" + tmp4[arg1];
+                  UNREAD_PRIVATE_CHANNELS = "" + memo1.UNREAD_PRIVATE_CHANNELS + ":" + tmp4[arg1];
                 }
                 SEPARATOR = UNREAD_PRIVATE_CHANNELS;
               } else if (guildsNFolders.CHECKPOINT_INTRO === arg0) {
-                SEPARATOR = isScreenReaderEnabled.CHECKPOINT_INTRO;
+                SEPARATOR = memo1.CHECKPOINT_INTRO;
               } else if (guildsNFolders.SEPARATOR === arg0) {
-                SEPARATOR = isScreenReaderEnabled.SEPARATOR;
+                SEPARATOR = memo1.SEPARATOR;
               } else {
                 let id;
                 const GUILDS = tmp7.GUILDS;
@@ -619,7 +632,7 @@ export default function useGuildsBarProps(arg0) {
                 }
                 if (null != id) {
                   const _HermesInternal = HermesInternal;
-                  SEPARATOR = "" + isScreenReaderEnabled.GUILDS + ":" + id;
+                  SEPARATOR = "" + memo1.GUILDS + ":" + id;
                 }
               }
               return SEPARATOR;
@@ -650,7 +663,7 @@ export default function useGuildsBarProps(arg0) {
             } else if (id.startsWith(constants2.LURKING_GUILDS)) {
               let num12 = 0;
               for (const item10164 of lurkingGuildsIds) {
-                if (closure_1_22(constants2.LURKING_GUILDS, id, item10164)) {
+                if (closure_1_24(constants2.LURKING_GUILDS, id, item10164)) {
                   let obj16 = { section: constants.LURKING_GUILDS, item: num12 };
                   obj12.return();
                   return obj16;
@@ -665,7 +678,7 @@ export default function useGuildsBarProps(arg0) {
                   num = 0;
                   const children2 = pendingFolderNode.children;
                   for (const item10025 of children2) {
-                    if (closure_1_22(constants2.PENDING_JOIN_REQUESTS, id, item10025.id)) {
+                    if (closure_1_24(constants2.PENDING_JOIN_REQUESTS, id, item10025.id)) {
                       let obj = { section: constants.PENDING_JOIN_REQUESTS, item: num };
                       obj22.return();
                       return obj;
@@ -680,7 +693,7 @@ export default function useGuildsBarProps(arg0) {
               if (id.startsWith(constants2.GUEST_GUILDS)) {
                 let num10 = 0;
                 for (const item10146 of guestGuildIds) {
-                  if (closure_1_22(constants2.GUEST_GUILDS, id, item10146)) {
+                  if (closure_1_24(constants2.GUEST_GUILDS, id, item10146)) {
                     let obj17 = { section: constants.GUEST_GUILDS, item: num10 };
                     obj10.return();
                     return obj17;
@@ -693,7 +706,7 @@ export default function useGuildsBarProps(arg0) {
                 if (id.startsWith(tmp14.UNREAD_PRIVATE_CHANNELS)) {
                   let num4 = 0;
                   for (const item10057 of privateChannelIds) {
-                    if (closure_1_22(constants2.UNREAD_PRIVATE_CHANNELS, id, item10057)) {
+                    if (closure_1_24(constants2.UNREAD_PRIVATE_CHANNELS, id, item10057)) {
                       let obj18 = { section: constants.UNREAD_PRIVATE_CHANNELS, item: num4 };
                       obj2.return();
                       return obj18;
@@ -708,14 +721,14 @@ export default function useGuildsBarProps(arg0) {
                   let num7 = 0;
                   for (const item10081 of guildsNFolders) {
                     let tmp28 = item10081;
-                    if (closure_1_22(constants2.GUILDS, id, item10081.id)) {
+                    if (closure_1_24(constants2.GUILDS, id, item10081.id)) {
                       let obj19 = { section: num6 + constants.GUILDS };
                       obj4.return();
                       return obj19;
                     } else {
                       let children = tmp28.children;
                       for (const item10095 of children) {
-                        if (closure_1_22(constants2.GUILDS, id, item10095.id)) {
+                        if (closure_1_24(constants2.GUILDS, id, item10095.id)) {
                           let obj20 = { section: num6 + constants.GUILDS, item: num7 };
                           obj5.return();
                           obj4.return();
@@ -732,7 +745,7 @@ export default function useGuildsBarProps(arg0) {
                   }
                   let num8 = 0;
                   for (const item10125 of geoRestrictedGuilds) {
-                    if (closure_1_22(constants2.GUILDS, id, item10125.id)) {
+                    if (closure_1_24(constants2.GUILDS, id, item10125.id)) {
                       let obj21 = { section: num6 + constants.GUILDS, item: num8 };
                       obj8.return();
                       return obj21;

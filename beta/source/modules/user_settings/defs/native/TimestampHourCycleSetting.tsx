@@ -1,16 +1,16 @@
-// Module ID: 17160
-// Function ID: 17161
+// Module ID: 17518
+// Function ID: 17519
 // Name: TimestampHourCycleSetting
-// Dependencies: [19, 9614, 4926, 1112, 1196, 12030, 5772, 2]
+// Dependencies: [19, 8417, 5011, 1113, 1197, 11776, 15884, 2]
 
-// Module 17160 (TimestampHourCycleSetting)
-import intl4 from "intl" /* 1112 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
-import UserSettings from "UserSettings" /* 4926 */;
-import SystemDateFormatter from "SystemDateFormatter" /* 5772 */;
-import SettingsConstants from "SettingsConstants" /* 9614 */;
+// Module 17518 (TimestampHourCycleSetting)
+import intl4 from "intl" /* 1113 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
+import UserSettings from "UserSettings" /* 5011 */;
+import SettingsConstants from "SettingsConstants" /* 8417 */;
+import SystemDateFormatter from "SystemDateFormatter" /* 15884 */;
 import react from "react" /* 19 */;
-import SettingBuilders from "SettingBuilders" /* 12030 */;
+import SettingBuilders from "SettingBuilders" /* 11776 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

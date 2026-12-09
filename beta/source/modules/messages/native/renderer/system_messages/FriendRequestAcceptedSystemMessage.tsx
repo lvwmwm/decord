@@ -1,18 +1,18 @@
-// Module ID: 14504
-// Function ID: 14505
+// Module ID: 8566
+// Function ID: 8567
 // Name: FriendRequestAcceptedSystemMessage
-// Dependencies: [4950, 1388, 12068, 14439, 5101, 575, 1112, 8879, 14505, 14440, 2]
+// Dependencies: [5035, 1389, 8403, 8405, 5186, 575, 1113, 8379, 8567, 8407, 2]
 // Exports: createFriendRequestAcceptedSystemMessage
 
-// Module 14504 (FriendRequestAcceptedSystemMessage)
+// Module 8566 (FriendRequestAcceptedSystemMessage)
 import nativeDefault from "native" /* 575 */;
-import createStyles from "createStyles" /* 5101 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8879 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12068 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14439 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14505 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import UserStore from "UserStore" /* 1388 */;
+import createStyles from "createStyles" /* 5186 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8379 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8403 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8405 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8567 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/FriendRequestAcceptedSystemMessage.tsx");
@@ -45,9 +45,9 @@ export function createFriendRequestAcceptedSystemMessage(message) {
               const createNativeStyleProperties = createStyles.createNativeStyleProperties;
               createStyles;
               const baseTextColor = createNativeStyleProperties(obj3)(message.theme).baseTextColor;
-              const intl2 = tmp18(1112).intl;
+              const intl2 = tmp18(1113).intl;
               const formatToParts2 = intl2.formatToParts;
-              const t2 = tmp18(1112).t;
+              const t2 = tmp18(1113).t;
               if (message.author.id === currentUser.id) {
                 const v6pQebO = t2["6pQebO"];
                 const obj4 = { note: content, formattedNote: obj5 };
@@ -66,12 +66,12 @@ export function createFriendRequestAcceptedSystemMessage(message) {
             }
             const obj8 = { content: formatToPartsResult, iconUrl: tmp18Result2.getAssetUriForEmbed(AssetRegistryDefault), textColor: tmp6 };
             tmp18Result2 = renderer_EmbedUtils;
-            const merged2 = Object.assign(tmp21(14440)(message));
+            const merged2 = Object.assign(tmp21(8407)(message));
             return obj8;
           }
-          const intl = tmp18(1112).intl;
+          const intl = tmp18(1113).intl;
           const formatToParts = intl.formatToParts;
-          const t = tmp18(1112).t;
+          const t = tmp18(1113).t;
           if (message.author.id === currentUser.id) {
             formatToPartsResult = formatToParts(t.REfFZs, obj2);
           } else {

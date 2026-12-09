@@ -1,20 +1,20 @@
-// Module ID: 9637
-// Function ID: 9638
+// Module ID: 10733
+// Function ID: 10734
 // Name: Graphic
-// Dependencies: [19, 17, 21, 5101, 5788, 5162, 5264, 2]
+// Dependencies: [19, 17, 21, 5186, 5904, 5247, 5349, 2]
 // Exports: Graphic
 
-// Module 9637 (Graphic)
+// Module 10733 (Graphic)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import native from "native" /* 5162 */;
-import FastImageDefault from "FastImage" /* 5788 */;
+import native from "native" /* 5247 */;
+import FastImageDefault from "FastImage" /* 5904 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const GraphicTypes = tmp(5264);
+const GraphicTypes = tmp(5349);
 function ImageGraphic(src) {
   src = src.src;
   return jsx(FastImageDefault, { source: src, style: closure_7().image, resizeMode: "contain", accessibilityElementsHidden: true });

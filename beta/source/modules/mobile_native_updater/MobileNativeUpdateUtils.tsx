@@ -1,15 +1,15 @@
-// Module ID: 15379
-// Function ID: 15380
+// Module ID: 15262
+// Function ID: 15263
 // Name: MobileNativeUpdateUtils
-// Dependencies: [5, 5817, 3, 1286, 5780, 1380, 1091, 2]
+// Dependencies: [5, 5933, 3, 1287, 5896, 1381, 1091, 2]
 // Exports: checkForNewerBuild, openBuildInstaller
 
-// Module 15379 (MobileNativeUpdateUtils)
+// Module 15262 (MobileNativeUpdateUtils)
 import LoggerDefault from "Logger" /* 3 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import Linking from "Linking" /* 5780 */;
-import MobileNativeUpdateConstants from "MobileNativeUpdateConstants" /* 5817 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import Linking from "Linking" /* 5896 */;
+import MobileNativeUpdateConstants from "MobileNativeUpdateConstants" /* 5933 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -121,7 +121,7 @@ function openBuildInstallerUrl(install) {
       obj = PlatformUtils;
       const tmp7 = require;
       if (obj.isIOS()) {
-        openURLExternally(uRL.toString(), tmp7(1091).WebBrowserType.SAFARI);
+        openURLExternally(uRL.toString(), tmp7(1091).WebBrowserType.EXTERNAL);
       } else {
         openURLExternally(uRL.toString());
       }

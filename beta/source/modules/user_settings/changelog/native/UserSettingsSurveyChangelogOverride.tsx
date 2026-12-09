@@ -1,28 +1,28 @@
-// Module ID: 17421
-// Function ID: 17422
+// Module ID: 17779
+// Function ID: 17780
 // Name: UserSettingsSurveyChangelogOverride
-// Dependencies: [32, 19, 17, 7906, 7914, 21, 5101, 575, 7604, 7565, 7606, 5801, 7596, 7332, 5699, 17422, 5315, 504, 6889, 6198, 6202, 5692, 13490, 6173, 2]
+// Dependencies: [32, 19, 17, 7954, 7962, 21, 5186, 575, 7651, 7595, 7653, 5917, 7643, 6913, 5722, 17780, 5617, 504, 5848, 6891, 6800, 5708, 8506, 5707, 2]
 
-// Module 17421 (UserSettingsSurveyChangelogOverride)
+// Module 17779 (UserSettingsSurveyChangelogOverride)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import Stack_Stack from "Stack/Stack" /* 6173 */;
-import TableRowGroup2 from "TableRowGroup" /* 6198 */;
-import TableRow2 from "TableRow" /* 6202 */;
-import usePreviousDefault from "usePrevious" /* 6889 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7565 */;
-import ActionSheet2 from "ActionSheet" /* 7604 */;
-import ActionSheetRow2 from "ActionSheetRow" /* 7606 */;
-import ChangeLogActionCreatorsDefault from "ChangeLogActionCreators" /* 13490 */;
-import SurveyActionCreatorsAll from "SurveyActionCreators" /* 17422 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import Stack_Stack from "Stack/Stack" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import usePreviousDefault from "usePrevious" /* 5848 */;
+import TableRow2 from "TableRow" /* 6800 */;
+import TableRowGroup2 from "TableRowGroup" /* 6891 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7595 */;
+import ActionSheet2 from "ActionSheet" /* 7651 */;
+import ActionSheetRow2 from "ActionSheetRow" /* 7653 */;
+import ChangeLogActionCreatorsDefault from "ChangeLogActionCreators" /* 8506 */;
+import SurveyActionCreatorsAll from "SurveyActionCreators" /* 17780 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChangelogStore from "ChangelogStore" /* 7906 */;
-import SurveyStore from "SurveyStore" /* 7914 */;
+import ChangelogStore from "ChangelogStore" /* 7954 */;
+import SurveyStore from "SurveyStore" /* 7962 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -89,11 +89,11 @@ function SurveyOverrideActionSheet() {
     }
     return surveyOverride;
   });
-  let obj = { header: closure_9(first(7565).BottomSheetTitleHeader, { title: "Survey Override" }), children: items };
-  const ActionSheet = first(7604).ActionSheet;
-  items = [closure_9(first(7332).TextInput, { label: "Survey Override", size: "md", placeholder: "Enter the ID of the Survey you want to test", onChange: tmp3, clearable: true }), ];
+  let obj = { header: closure_9(first(7595).BottomSheetTitleHeader, { title: "Survey Override" }), children: items };
+  const ActionSheet = first(7651).ActionSheet;
+  items = [closure_9(first(6913).TextInput, { label: "Survey Override", size: "md", placeholder: "Enter the ID of the Survey you want to test", onChange: tmp3, clearable: true }), ];
   let str = "Fetch Survey";
-  const Button = first(5699).Button;
+  const Button = first(5722).Button;
   const tmp4 = closure_10;
   const tmp5 = closure_9;
   if ("" === first) {
@@ -182,11 +182,11 @@ function ChangelogOverrideActionSheet() {
   let str2;
   let tmp3;
   [first, tmp3] = react.useState(() => ChangelogStore.overrideId());
-  let obj = { header: closure_9(first(7565).BottomSheetTitleHeader, { title: "Changelog Override" }), children: items };
-  const ActionSheet = first(7604).ActionSheet;
-  items = [closure_9(first(7332).TextInput, { label: "Changelog Override", size: "md", placeholder: "Enter the ID of the changelog you want to test", onChange: tmp3, clearable: true }), ];
+  let obj = { header: closure_9(first(7595).BottomSheetTitleHeader, { title: "Changelog Override" }), children: items };
+  const ActionSheet = first(7651).ActionSheet;
+  items = [closure_9(first(6913).TextInput, { label: "Changelog Override", size: "md", placeholder: "Enter the ID of the changelog you want to test", onChange: tmp3, clearable: true }), ];
   let str = "Fetch Changelog";
-  const Button = first(5699).Button;
+  const Button = first(5722).Button;
   const tmp4 = closure_10;
   const tmp5 = closure_9;
   if ("" === first) {

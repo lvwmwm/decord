@@ -1,11 +1,11 @@
-// Module ID: 7136
-// Function ID: 7137
+// Module ID: 6678
+// Function ID: 6679
 // Name: StaticRouteRendering
-// Dependencies: [1112, 2]
+// Dependencies: [1113, 2]
 // Exports: staticRouteToItemString, staticRouteToTranslation
 
-// Module 7136 (StaticRouteRendering)
-import intl5 from "intl" /* 1112 */;
+// Module 6678 (StaticRouteRendering)
+import intl5 from "intl" /* 1113 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/markup/StaticRouteRendering.tsx");

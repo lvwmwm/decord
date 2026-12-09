@@ -1,31 +1,14 @@
-// Module ID: 13551
-// Function ID: 13552
+// Module ID: 13432
+// Function ID: 13433
 // Name: useGuildPowerupRollbackEnabled
-// Dependencies: [8359, 13552, 2]
-// Exports: default, isGuildPowerupRollbackEnabled, isGuildPowerupRollbackEnabledForSku
+// Dependencies: [2]
+// Exports: default
 
-// Module 13551 (useGuildPowerupRollbackEnabled)
-import Powerups from "Powerups" /* 8359 */;
-import ServerThemeExperiment from "ServerThemeExperiment" /* 13552 */;
+// Module 13432 (useGuildPowerupRollbackEnabled)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/powerups/hooks/useGuildPowerupRollbackEnabled.tsx");
 
-export default function useGuildPowerupRollbackEnabled(guildId, skuId, useMarketablePowerupPerks) {
-  const obj = ServerThemeExperiment;
-  const serverThemeRollbackEnabled = obj.useServerThemeRollbackEnabled(guildId, useMarketablePowerupPerks);
-  const tmp2 = skuId.skuId === Powerups.GUILD_POWERUP_GUILD_THEME_SKU_ID && serverThemeRollbackEnabled;
-  return tmp2;
+export default function useGuildPowerupRollbackEnabled() {
+  return false;
 };
-export function isGuildPowerupRollbackEnabledForSku(arg0, arg1) {
-  const tmp = arg0 === Powerups.GUILD_POWERUP_GUILD_THEME_SKU_ID && arg1;
-  return tmp;
-}
-export function isGuildPowerupRollbackEnabled(guildId, skuId, maybeGetPerkPurchaseablePopoutDCF) {
-  let serverThemeRollbackEnabled = skuId.skuId === Powerups.GUILD_POWERUP_GUILD_THEME_SKU_ID;
-  if (serverThemeRollbackEnabled) {
-    const tmpResult = ServerThemeExperiment;
-    serverThemeRollbackEnabled = tmpResult.getServerThemeRollbackEnabled(guildId, maybeGetPerkPurchaseablePopoutDCF);
-  }
-  return serverThemeRollbackEnabled;
-}

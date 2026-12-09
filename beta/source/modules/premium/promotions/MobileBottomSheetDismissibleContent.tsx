@@ -1,12 +1,12 @@
-// Module ID: 9279
-// Function ID: 9280
+// Module ID: 9618
+// Function ID: 9619
 // Name: MobileBottomSheetDismissibleContent
-// Dependencies: [4941, 4934, 2]
+// Dependencies: [5026, 5019, 2]
 // Exports: getMobileBottomSheetDismissibleContent
 
-// Module 9279 (MobileBottomSheetDismissibleContent)
-import dismissible_content from "dismissible_content" /* 4934 */;
-import DismissibleContentTypes from "DismissibleContentTypes" /* 4941 */;
+// Module 9618 (MobileBottomSheetDismissibleContent)
+import dismissible_content from "dismissible_content" /* 5019 */;
+import DismissibleContentTypes from "DismissibleContentTypes" /* 5026 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/promotions/MobileBottomSheetDismissibleContent.tsx");

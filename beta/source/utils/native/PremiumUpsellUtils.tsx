@@ -1,29 +1,28 @@
-// Module ID: 9645
-// Function ID: 9646
+// Module ID: 9920
+// Function ID: 9921
 // Name: PremiumUpsellUtils
-// Dependencies: [19, 1388, 1071, 1390, 21, 9646, 1112, 9647, 9648, 9649, 2175, 9650, 9651, 9652, 6105, 9716, 2121, 9194, 9754, 5286, 1257, 5315, 9159, 2]
+// Dependencies: [19, 1389, 1071, 1391, 21, 9921, 1113, 9922, 9950, 2179, 9951, 9952, 9953, 5616, 10024, 2124, 6000, 10056, 5773, 1258, 5617, 10177, 2]
 // Exports: getUpsellItems, usePremiumUpsellConfig
 
-// Module 9645 (PremiumUpsellUtils)
+// Module 9920 (PremiumUpsellUtils)
 import Fragment from "Fragment" /* 21 */;
-import intl20 from "intl" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import asyncRequire from "asyncRequire" /* 2121 */;
-import PremiumUtils from "PremiumUtils" /* 2175 */;
-import ChatInputUtils from "ChatInputUtils" /* 5286 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
-import openPremiumModalDefault from "openPremiumModal" /* 9159 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9646 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 9647 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 9648 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 9649 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 9650 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 9651 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 9754 */;
+import intl20 from "intl" /* 1113 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import PremiumUtils from "PremiumUtils" /* 2179 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import ChatInputUtils from "ChatInputUtils" /* 5773 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9921 */;
+import PremiumUpsellAlertImages from "PremiumUpsellAlertImages" /* 9922 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 9950 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 9951 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 9952 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10056 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10177 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -178,48 +177,48 @@ let obj = {
     let flag = false;
     if (null != currentUser) {
       if (constants3.UPLOAD === initialUpsellKey) {
-        const obj15 = analyticsLocation(analyticsLocations[10]);
+        const obj15 = analyticsLocation(analyticsLocations[9]);
         flag = !obj15.isPremiumExactly(currentUser, TIER_2.TIER_2);
       } else if (constants3.GLOBAL_EMOJI === initialUpsellKey) {
-        const obj14 = analyticsLocation(analyticsLocations[10]);
+        const obj14 = analyticsLocation(analyticsLocations[9]);
         flag = !obj14.canUseEmojisEverywhere(currentUser);
       } else if (constants3.ANIMATED_AVATAR === initialUpsellKey) {
-        const obj13 = analyticsLocation(analyticsLocations[10]);
+        const obj13 = analyticsLocation(analyticsLocations[9]);
         flag = !obj13.canUseAnimatedAvatar(currentUser);
       } else if (constants3.BADGE === initialUpsellKey) {
-        const obj12 = analyticsLocation(analyticsLocations[10]);
+        const obj12 = analyticsLocation(analyticsLocations[9]);
         flag = !obj12.canUseBadges(currentUser);
       } else if (constants3.ANIMATED_EMOJI === initialUpsellKey) {
-        const obj11 = analyticsLocation(analyticsLocations[10]);
+        const obj11 = analyticsLocation(analyticsLocations[9]);
         flag = !obj11.canUseAnimatedEmojis(currentUser);
       } else if (constants3.EMOJI_AUTOCOMPLETE === initialUpsellKey) {
-        const obj9 = analyticsLocation(analyticsLocations[10]);
+        const obj9 = analyticsLocation(analyticsLocations[9]);
         const canUseAnimatedEmojisResult = obj9.canUseAnimatedEmojis(currentUser);
         let tmp19 = !canUseAnimatedEmojisResult;
         const tmp16 = analyticsLocation;
         const tmp17 = analyticsLocations;
         if (canUseAnimatedEmojisResult) {
-          const tmp16Result = tmp16(tmp17[10]);
+          const tmp16Result = tmp16(tmp17[9]);
           tmp19 = !tmp16Result.canUseEmojisEverywhere(currentUser);
         }
         flag = tmp19;
       } else if (constants3.CUSTOM_PROFILES === initialUpsellKey) {
-        const obj8 = analyticsLocation(analyticsLocations[10]);
+        const obj8 = analyticsLocation(analyticsLocations[9]);
         flag = !obj8.canUsePremiumProfileCustomization(currentUser);
       } else if (constants3.APP_ICONS === initialUpsellKey) {
-        const obj7 = analyticsLocation(analyticsLocations[10]);
+        const obj7 = analyticsLocation(analyticsLocations[9]);
         flag = !obj7.canUsePremiumAppIcons(currentUser);
       } else if (constants3.GLOBAL_STICKER === initialUpsellKey) {
-        const obj6 = analyticsLocation(analyticsLocations[10]);
+        const obj6 = analyticsLocation(analyticsLocations[9]);
         flag = !obj6.canUseCustomStickersEverywhere(currentUser);
       } else if (constants3.PREMIUM_GUILD_PROFILE === initialUpsellKey) {
-        const obj5 = analyticsLocation(analyticsLocations[10]);
+        const obj5 = analyticsLocation(analyticsLocations[9]);
         flag = !obj5.canUsePremiumGuildMemberProfile(currentUser);
       } else if (constants3.LONGER_MESSAGE === initialUpsellKey) {
-        const obj4 = analyticsLocation(analyticsLocations[10]);
+        const obj4 = analyticsLocation(analyticsLocations[9]);
         flag = !obj4.canUseIncreasedMessageLength(currentUser);
       } else if (constants3.GUILD_CAP === initialUpsellKey) {
-        const obj3 = analyticsLocation(analyticsLocations[10]);
+        const obj3 = analyticsLocation(analyticsLocations[9]);
         flag = !obj3.canUseIncreasedGuildCap(currentUser);
       } else {
         flag = false;
@@ -231,12 +230,12 @@ let obj = {
     if (flag) {
       const tmp31 = analyticsLocation;
       const tmp32 = analyticsLocations;
-      if (!analyticsLocation(analyticsLocations[13])(initialUpsellKey)) {
+      if (!analyticsLocation(analyticsLocations[12])(initialUpsellKey)) {
         const obj = {
           importer() {
                 let imageSource;
                 let largestFileSize;
-                const promise = asyncRequire(9716, dependencyMap.paths);
+                const promise = asyncRequire(10024, dependencyMap.paths);
                 return promise.then((result) => {
                   let closure_0 = result.default;
                   return (arg0) => {
@@ -247,7 +246,7 @@ let obj = {
               },
           isDismissable: tmp
         };
-        const tmp31Result = tmp31(tmp32[14]);
+        const tmp31Result = tmp31(tmp32[13]);
         tmp31Result.openLazy(obj);
       }
     }
@@ -285,17 +284,17 @@ export function getUpsellItems() {
   intl2 = intl20.intl;
   intl3 = intl20.intl;
   const items = [obj, , , , , ];
-  const obj2 = { key: metroImportDefault.ANIMATED_EMOJI, image: AssetRegistryDefault2, activeTitle: intl4.string(intl20.t.F6rmyq), passiveTitle: intl5.string(intl20.t.e4cKNt), description: intl6.format(intl20.t.JxTzzb, {}) };
+  const obj2 = { key: metroImportDefault.ANIMATED_EMOJI, image: PremiumUpsellAlertImages.ANIMATED_EMOJI_UPSELL_IMAGE, activeTitle: intl4.string(intl20.t.F6rmyq), passiveTitle: intl5.string(intl20.t.e4cKNt), description: intl6.format(intl20.t.JxTzzb, {}) };
   intl4 = intl20.intl;
   intl5 = intl20.intl;
   intl6 = intl20.intl;
   items[1] = obj2;
-  const obj3 = { key: metroImportDefault.ANIMATED_AVATAR, image: AssetRegistryDefault3, activeTitle: intl7.string(intl20.t["tQh+gF"]), passiveTitle: intl8.string(intl20.t.HGSXTM), description: intl9.format(intl20.t["Tso/Fn"], {}) };
+  const obj3 = { key: metroImportDefault.ANIMATED_AVATAR, image: AssetRegistryDefault2, activeTitle: intl7.string(intl20.t["tQh+gF"]), passiveTitle: intl8.string(intl20.t.HGSXTM), description: intl9.format(intl20.t["Tso/Fn"], {}) };
   intl7 = intl20.intl;
   intl8 = intl20.intl;
   intl9 = intl20.intl;
   items[2] = obj3;
-  const obj4 = { key: metroImportDefault.UPLOAD, image: AssetRegistryDefault4, activeTitle: intl10.string(intl20.t["1EOZqw"]), passiveTitle: intl11.string(intl20.t.tB51W4), description: format(DUT5IC, obj5) };
+  const obj4 = { key: metroImportDefault.UPLOAD, image: PremiumUpsellAlertImages.FILE_UPLOAD_UPSELL_IMAGE, activeTitle: intl10.string(intl20.t["1EOZqw"]), passiveTitle: intl11.string(intl20.t.tB51W4), description: format(DUT5IC, obj5) };
   intl10 = intl20.intl;
   intl11 = intl20.intl;
   const intl12 = intl20.intl;
@@ -305,12 +304,12 @@ export function getUpsellItems() {
   intl13 = intl20.intl;
   items[3] = obj4;
   obj6 = PremiumUtils;
-  const obj7 = { key: metroImportDefault.BADGE, image: AssetRegistryDefault5, activeTitle: intl14.string(intl20.t["602BK4"]), passiveTitle: intl15.string(intl20.t.j0TXTX), description: intl16.format(intl20.t["p7i+li"], {}) };
+  const obj7 = { key: metroImportDefault.BADGE, image: AssetRegistryDefault3, activeTitle: intl14.string(intl20.t["602BK4"]), passiveTitle: intl15.string(intl20.t.j0TXTX), description: intl16.format(intl20.t["p7i+li"], {}) };
   intl14 = intl20.intl;
   intl15 = intl20.intl;
   intl16 = intl20.intl;
   items[4] = obj7;
-  const obj8 = { key: metroImportDefault.APP_ICONS, image: AssetRegistryDefault6, activeTitle: intl17.string(intl20.t["1B1Cyn"]), passiveTitle: intl18.string(intl20.t["1B1Cyn"]), description: intl19.string(intl20.t.VL5TYT) };
+  const obj8 = { key: metroImportDefault.APP_ICONS, image: AssetRegistryDefault4, activeTitle: intl17.string(intl20.t["1B1Cyn"]), passiveTitle: intl18.string(intl20.t["1B1Cyn"]), description: intl19.string(intl20.t.VL5TYT) };
   intl17 = intl20.intl;
   intl18 = intl20.intl;
   intl19 = intl20.intl;

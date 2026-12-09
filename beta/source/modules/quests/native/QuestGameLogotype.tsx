@@ -1,16 +1,16 @@
-// Module ID: 16815
-// Function ID: 16816
+// Module ID: 17172
+// Function ID: 17173
 // Name: QuestGameLogotype
-// Dependencies: [32, 19, 17, 21, 5703, 5101, 575, 1655, 5702, 8004, 5788, 2]
+// Dependencies: [32, 19, 17, 21, 5725, 5186, 575, 1658, 5719, 8041, 5904, 2]
 
-// Module 16815 (QuestGameLogotype)
+// Module 17172 (QuestGameLogotype)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import springPresets from "springPresets" /* 5703 */;
+import springPresets from "springPresets" /* 5725 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;

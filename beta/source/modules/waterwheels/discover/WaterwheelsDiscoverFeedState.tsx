@@ -1,10 +1,10 @@
-// Module ID: 18090
-// Function ID: 18091
+// Module ID: 18443
+// Function ID: 18444
 // Name: WaterwheelsDiscoverFeedState
 // Dependencies: [2]
 // Exports: getWaterwheelsDiscoverFeedStatus, selectWaterwheelsDiscoverEntries, shouldRequestWaterwheelsDiscover, toDiscoverAnalyticsItem
 
-// Module 18090 (WaterwheelsDiscoverFeedState)
+// Module 18443 (WaterwheelsDiscoverFeedState)
 import size from "module_2" /* 2 */;
 
 let set;
@@ -28,29 +28,38 @@ export function selectWaterwheelsDiscoverEntries(EMPTY_DISCOVER_SNAPSHOT, fn) {
       const self3 = this;
       const self4 = this;
       const set1 = new Set();
+      let flag = false;
       const items = EMPTY_DISCOVER_SNAPSHOT.items;
       const iter = items[Symbol.iterator]();
       const nextResult = iter.next();
       while (iter !== undefined) {
         let tmp5 = nextResult;
-        let hasItem = set.has(nextResult.id);
-        if (!hasItem) {
-          hasItem = set1.has(tmp5.card.id);
-        }
-        if (!hasItem) {
-          hasItem = !fn(tmp5.card);
-        }
-        if (!hasItem) {
-          let addResult = set.add(tmp5.id);
-          let addResult1 = set1.add(tmp5.card.id);
-          let obj = { key: "" + loadId + ":" + tmp5.id, itemId: tmp5.card.id, displayIndex: items1.length, brokerPosition: tmp5.brokerPosition, loadId, score, card: tmp5.card };
-          let _HermesInternal = HermesInternal;
-          let push = items1.push;
-          score = tmp5.score;
-          if (score == null) {
-            score = null;
+        if (!set.has(nextResult.id)) {
+          if (!set1.has(tmp5.card.id)) {
+            if (fn(tmp5.card)) {
+              if ("connection" !== tmp5.card.type) {
+                let addResult = set.add(tmp5.id);
+                let addResult1 = set1.add(tmp5.card.id);
+                let obj = { key: "" + loadId + ":" + tmp5.id, itemId: tmp5.card.id, displayIndex: items1.length, brokerPosition: tmp5.brokerPosition, loadId, score, card: tmp5.card };
+                let _HermesInternal = HermesInternal;
+                let push = items1.push;
+                score = tmp5.score;
+                if (score == null) {
+                  score = null;
+                }
+                let arr = push(obj);
+              } else {
+                let tmp9 = flag;
+                if (!tmp9) {
+                  if (items1.length >= 4) {
+                    flag = true;
+                  }
+                }
+                continue;
+              }
+              continue;
+            }
           }
-          let arr = push(obj);
         }
         continue;
       }
@@ -59,11 +68,11 @@ export function selectWaterwheelsDiscoverEntries(EMPTY_DISCOVER_SNAPSHOT, fn) {
   }
   return [];
 }
-export function getWaterwheelsDiscoverFeedStatus(EMPTY_DISCOVER_SNAPSHOT, length) {
+export function getWaterwheelsDiscoverFeedStatus(snapshot, length) {
   if (length > 0) {
     return "cards";
   } else {
-    const status = EMPTY_DISCOVER_SNAPSHOT.status;
+    const status = snapshot.status;
     if ("success" === status) {
       return "empty";
     } else if ("error" === status) {

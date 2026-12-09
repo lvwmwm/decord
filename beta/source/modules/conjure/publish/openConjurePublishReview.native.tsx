@@ -1,11 +1,11 @@
-// Module ID: 18539
-// Function ID: 18540
+// Module ID: 18913
+// Function ID: 18914
 // Name: openConjurePublishReview
-// Dependencies: [18540, 2]
+// Dependencies: [18914, 2]
 // Exports: openConjurePublishReview
 
-// Module 18539 (openConjurePublishReview)
-import showConjurePublishSheetDefault from "showConjurePublishSheet" /* 18540 */;
+// Module 18913 (openConjurePublishReview)
+import showConjurePublishSheetDefault from "showConjurePublishSheet" /* 18914 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/publish/openConjurePublishReview.native.tsx");

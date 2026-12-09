@@ -1,10 +1,10 @@
-// Module ID: 11525
-// Function ID: 11526
+// Module ID: 10795
+// Function ID: 10796
 // Name: conjureProjectLeaveRequests
 // Dependencies: [19, 2]
 // Exports: requestConjureProjectLeave, useConjureProjectLeaveRequests
 
-// Module 11525 (conjureProjectLeaveRequests)
+// Module 10795 (conjureProjectLeaveRequests)
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,18 +1,18 @@
-// Module ID: 18531
-// Function ID: 18532
+// Module ID: 18905
+// Function ID: 18906
 // Name: ConjureSafetyHoldSheet
-// Dependencies: [19, 17, 21, 5101, 575, 18532, 7604, 7565, 5692, 5699, 1112, 4284, 11531, 5315, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 18906, 7651, 7595, 5708, 5722, 1113, 4338, 10769, 5617, 2]
 // Exports: default
 
-// Module 18531 (ConjureSafetyHoldSheet)
+// Module 18905 (ConjureSafetyHoldSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5315 */;
-import conjurePublishConnection from "conjurePublishConnection" /* 11531 */;
-import useConjureSafetyRecheckDefault from "useConjureSafetyRecheck" /* 18532 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5617 */;
+import conjurePublishConnection from "conjurePublishConnection" /* 10769 */;
+import useConjureSafetyRecheckDefault from "useConjureSafetyRecheck" /* 18906 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const ActionSheetActionCreatorsDefault = ActionSheetActionCreators;
@@ -21,7 +21,7 @@ let closure_4;
 let hasOwnProperty;
 let obj2;
 let tmp2;
-const _modDef4284 = tmp2(4284);
+const _modDef4338 = tmp2(4338);
 function ConjureSafetyHoldSheet(projectId) {
   let intl;
   let intl2;
@@ -35,28 +35,28 @@ function ConjureSafetyHoldSheet(projectId) {
   projectId = projectId.projectId;
   const tmp = closure_8();
   const tmp4 = useConjureSafetyRecheckDefault(projectId);
-  let obj = projectId(18532);
+  let obj = projectId(18906);
   const conjureSafetyRecheckNotice = obj.getConjureSafetyRecheckNotice(tmp4);
-  const obj2 = projectId(18532);
+  const obj2 = projectId(18906);
   const conjureSafetyHoldCopy = obj2.getConjureSafetyHoldCopy(tmp4);
   let status;
   if (tmp4 != null) {
     status = tmp4.status;
   }
-  const obj3 = { header: closure_4(projectId(7565).BottomSheetTitleHeader, obj4), children: tmp10(tmp11, obj5) };
-  const ActionSheet = tmp5(7604).ActionSheet;
+  const obj3 = { header: closure_4(projectId(7595).BottomSheetTitleHeader, obj4), children: tmp10(tmp11, obj5) };
+  const ActionSheet = tmp5(7651).ActionSheet;
   obj5 = { style: tmp.content, children: items };
   items = [, , , ];
   obj4 = { title: conjureSafetyHoldCopy.title };
   const obj6 = { variant: "body-md/normal", color: "text-muted", children: conjureSafetyHoldCopy.body };
-  items[0] = closure_4(projectId(5692).Text, obj6);
+  items[0] = closure_4(projectId(5708).Text, obj6);
   let tmp9Result = null;
   tmp10 = closure_5;
   tmp11 = View;
   if (null != conjureSafetyRecheckNotice) {
     const obj7 = { variant: "body-md/medium", color: closure_7[conjureSafetyRecheckNotice.type], accessibilityRole: str2, accessibilityLiveRegion: "polite", children: conjureSafetyRecheckNotice.message };
     str2 = undefined;
-    const Text = tmp5(5692).Text;
+    const Text = tmp5(5708).Text;
     if ("critical" === conjureSafetyRecheckNotice.type) {
       str2 = "alert";
     }
@@ -67,15 +67,15 @@ function ConjureSafetyHoldSheet(projectId) {
   if ("cleared" !== status) {
     const obj8 = {
       variant: "primary",
-      text: intl.string(_modDef4284["nmwy0/"]),
+      text: intl.string(_modDef4338["nmwy0/"]),
       loading: "pending" === status1,
       onPress() {
           const obj = conjurePublishConnection;
           return obj.requestConjureSafetyRecheck(projectId);
         }
     };
-    const Button = tmp5(5699).Button;
-    intl = tmp5(1112).intl;
+    const Button = tmp5(5722).Button;
+    intl = tmp5(1113).intl;
     status1 = undefined;
     if (tmp4 != null) {
       status1 = tmp4.status;
@@ -84,19 +84,19 @@ function ConjureSafetyHoldSheet(projectId) {
   }
   items[2] = tmp9Result2;
   let str4 = "secondary";
-  const Button2 = tmp5(5699).Button;
+  const Button2 = tmp5(5722).Button;
   if ("cleared" === status) {
     str4 = "primary";
   }
   const obj9 = {
     variant: str4,
-    text: intl2.string(projectId(1112).t.BddRzS),
+    text: intl2.string(projectId(1113).t.BddRzS),
     onPress: function close() {
       const obj = ActionSheetActionCreatorsDefault;
       obj.hideActionSheet(ConjureSafetyHoldSheet_str);
     }
   };
-  intl2 = tmp5(1112).intl;
+  intl2 = tmp5(1113).intl;
   items[3] = closure_4(Button2, obj9);
   return closure_4(ActionSheet, obj3);
 }

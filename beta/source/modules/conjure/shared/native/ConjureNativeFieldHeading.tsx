@@ -1,19 +1,19 @@
-// Module ID: 18607
-// Function ID: 18608
+// Module ID: 18972
+// Function ID: 18973
 // Name: ConjureNativeFieldHeading
-// Dependencies: [19, 17, 21, 5101, 575, 1112, 4284, 5692, 18591, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 1113, 4338, 5708, 18956, 2]
 // Exports: conjureFieldAccessibilityLabel, default
 
-// Module 18607 (ConjureNativeFieldHeading)
+// Module 18972 (ConjureNativeFieldHeading)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1112 */;
-import _modDef4284 from "module_4284" /* 4284 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import ConjureNativeLinkedTextDefault from "ConjureNativeLinkedText" /* 18591 */;
+import intl2 from "intl" /* 1113 */;
+import _modDef4338 from "module_4338" /* 4338 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import ConjureNativeLinkedTextDefault from "ConjureNativeLinkedText" /* 18956 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -50,9 +50,9 @@ export default function ConjureNativeFieldHeading(label) {
   items[0] = React3(Text_Text.Text, obj3);
   let tmp4Result = null;
   if (optional) {
-    const obj4 = { variant: "body-xs/normal", color: "text-muted", children: intl.string(_modDef4284["3q5CYS"]) };
-    const Text = tmp5(5692).Text;
-    intl = tmp5(1112).intl;
+    const obj4 = { variant: "body-xs/normal", color: "text-muted", children: intl.string(_modDef4338["3q5CYS"]) };
+    const Text = tmp5(5708).Text;
+    intl = tmp5(1113).intl;
     tmp4Result = tmp4(Text, obj4);
   }
   items[1] = tmp4Result;
@@ -79,7 +79,7 @@ export function conjureFieldAccessibilityLabel(label, arg1) {
   if (arg1) {
     const intl = intl2.intl;
     const _HermesInternal = HermesInternal;
-    combined = "" + label + ", " + intl.string(_modDef4284["3q5CYS"]);
+    combined = "" + label + ", " + intl.string(_modDef4338["3q5CYS"]);
   }
   return combined;
 }

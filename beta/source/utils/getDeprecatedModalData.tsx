@@ -1,12 +1,12 @@
-// Module ID: 6189
-// Function ID: 6190
+// Module ID: 5756
+// Function ID: 5757
 // Name: getDeprecatedModalData
-// Dependencies: [5102, 1071, 2]
+// Dependencies: [5187, 1071, 2]
 // Exports: default
 
-// Module 6189 (getDeprecatedModalData)
+// Module 5756 (getDeprecatedModalData)
 import Constants from "Constants" /* 1071 */;
-import AccessibilityStore from "AccessibilityStore" /* 5102 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import size from "module_2" /* 2 */;
 
 const ModalAnimation = Constants.ModalAnimation;

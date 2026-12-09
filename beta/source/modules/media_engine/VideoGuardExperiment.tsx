@@ -1,10 +1,10 @@
-// Module ID: 14150
-// Function ID: 14151
+// Module ID: 14621
+// Function ID: 14622
 // Name: VideoGuardExperiment
-// Dependencies: [1452, 2]
+// Dependencies: [1454, 2]
 
-// Module 14150 (VideoGuardExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 14621 (VideoGuardExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

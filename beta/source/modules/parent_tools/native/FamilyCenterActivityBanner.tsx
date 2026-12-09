@@ -1,22 +1,22 @@
-// Module ID: 16448
-// Function ID: 16449
+// Module ID: 16803
+// Function ID: 16804
 // Name: FamilyCenterActivityBanner
-// Dependencies: [19, 17, 21, 5101, 8270, 8275, 16449, 575, 12661, 1112, 2867, 5788, 16456, 16457, 5692, 2]
+// Dependencies: [19, 17, 21, 5186, 8276, 12500, 16804, 575, 12499, 1113, 2874, 5904, 16811, 16812, 5708, 2]
 // Exports: default
 
-// Module 16448 (FamilyCenterActivityBanner)
+// Module 16803 (FamilyCenterActivityBanner)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl5 from "intl" /* 1112 */;
-import _modDef2867 from "module_2867" /* 2867 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import FastImageDefault from "FastImage" /* 5788 */;
-import useUserLinks from "useUserLinks" /* 8270 */;
-import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8275 */;
-import useAgeSpecificText3 from "useAgeSpecificText" /* 12661 */;
+import intl5 from "intl" /* 1113 */;
+import _modDef2874 from "module_2874" /* 2874 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import useUserLinks from "useUserLinks" /* 8276 */;
+import useAgeSpecificText3 from "useAgeSpecificText" /* 12499 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12500 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -25,13 +25,13 @@ let obj2;
 let obj3;
 let obj4;
 let tmp2;
-const FamilyCenterBannerButton = tmp2(16449);
+const FamilyCenterBannerButton = tmp2(16804);
 function FamilyCenterActivityBannerButton() {
   let tmp2Result;
   const tmp = closure_6();
   const obj = useUserLinks;
   const hasActiveLinks = obj.useHasActiveLinks();
-  const tmp5 = useIsInAdultAgeGroupDefault();
+  const tmp5 = useIsParentExperienceDefault();
   let tmp7Result = null;
   const obj2 = useUserLinks;
   if (!obj2.useHasMaxConnections()) {
@@ -60,24 +60,24 @@ const result = size.fileFinishedImporting("modules/parent_tools/native/FamilyCen
 
 export default function FamilyCenterActivityBanner() {
   let items;
-  const tmp3 = useIsInAdultAgeGroupDefault();
+  const tmp3 = useIsParentExperienceDefault();
   const tmp4 = closure_8();
   const obj = useUserLinks;
   const hasMaxConnections = obj.useHasMaxConnections();
   const useAgeSpecificText = useAgeSpecificText3.useAgeSpecificText;
   useAgeSpecificText3;
   const intl = intl5.intl;
-  const stringResult = intl.string(_modDef2867["T7GyW+"]);
+  const stringResult = intl.string(_modDef2874["T7GyW+"]);
   const intl2 = intl5.intl;
-  const ageSpecificText = useAgeSpecificText(stringResult, intl2.string(_modDef2867.goKE2b));
+  const ageSpecificText = useAgeSpecificText(stringResult, intl2.string(_modDef2874.goKE2b));
   const useAgeSpecificText2 = useAgeSpecificText3.useAgeSpecificText;
   useAgeSpecificText3;
   const intl3 = intl5.intl;
-  const formatResult = intl3.format(_modDef2867.MXjDSv, { articleLink: "https://support.discord.com/hc/articles/14155060633623" });
+  const formatResult = intl3.format(_modDef2874.MXjDSv, { articleLink: "https://support.discord.com/hc/articles/14155060633623" });
   const intl4 = intl5.intl;
   const obj2 = { style: tmp4.container, children: items };
-  const ageSpecificText2 = useAgeSpecificText2(formatResult, intl4.format(_modDef2867.EMCf6j, { articleLink: "https://support.discord.com/hc/articles/14155043715735" }));
-  const obj3 = { source: importDefault(tmp3 ? 16456 : 16457), style: tmp4.art };
+  const ageSpecificText2 = useAgeSpecificText2(formatResult, intl4.format(_modDef2874.EMCf6j, { articleLink: "https://support.discord.com/hc/articles/14155043715735" }));
+  const obj3 = { source: importDefault(tmp3 ? 16811 : 16812), style: tmp4.art };
   const tmp16 = FastImageDefault;
   items = [React3(tmp16, obj3), , , ];
   const obj4 = { style: tmp4.header, variant: "heading-lg/semibold", children: ageSpecificText };

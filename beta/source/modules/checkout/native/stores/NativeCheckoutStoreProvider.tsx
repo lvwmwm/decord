@@ -1,28 +1,28 @@
-// Module ID: 9326
-// Function ID: 9327
+// Module ID: 10487
+// Function ID: 10488
 // Name: NativeCheckoutStoreProvider
-// Dependencies: [5, 32, 19, 17, 9176, 1071, 5818, 1082, 21, 5101, 5680, 9327, 572, 9181, 9182, 7105, 1270, 1243, 5662, 9317, 1257, 9328, 2]
+// Dependencies: [5, 32, 19, 17, 5972, 1071, 5934, 1082, 21, 5186, 6662, 10059, 572, 5982, 5985, 6645, 1271, 1244, 5717, 10233, 1258, 10488, 2]
 // Exports: default
 
-// Module 9326 (NativeCheckoutStoreProvider)
+// Module 10487 (NativeCheckoutStoreProvider)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
-import SentryUtilsDefault from "SentryUtils" /* 1243 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import v1 from "v1" /* 1270 */;
-import PaymentConstants from "PaymentConstants" /* 5818 */;
-import PaymentFlowStartedTriggerPoint from "PaymentFlowStartedTriggerPoint" /* 9317 */;
-import OrderUtils from "OrderUtils" /* 9328 */;
+import SentryUtilsDefault from "SentryUtils" /* 1244 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import v1 from "v1" /* 1271 */;
+import PaymentConstants from "PaymentConstants" /* 5934 */;
+import PaymentFlowStartedTriggerPoint from "PaymentFlowStartedTriggerPoint" /* 10233 */;
+import OrderUtils from "OrderUtils" /* 10488 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import NativeCheckoutStore from "NativeCheckoutStore" /* 9176 */;
-import createStyles from "createStyles" /* 5101 */;
+import NativeCheckoutStore from "NativeCheckoutStore" /* 5972 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
-let c5, country, redux;
+let c5, redux;
 
 let c9;
 let metroImportAll;
@@ -39,7 +39,7 @@ function NativeCheckoutStoreProvider(children) {
   ({ checkoutInitParameters: require, order } = children);
   ({ paymentGateway: dependencyMap, orderRequired: _asyncToGenerator, onOrderRetryCancellation: _slicedToArray, initialSubscriptionFacet: react, checkoutAnalyticsFields: View, analyticsInitialStep: closure_7 } = children);
   children = children.children;
-  const contextMetadata = order(5680)(() => {
+  const contextMetadata = order(6662)(() => {
     let id;
     if (order != null) {
       id = order.id;
@@ -54,7 +54,7 @@ function NativeCheckoutStoreProvider(children) {
     const obj4 = { loadId: id, startTime: Date.now() };
     return obj4;
   });
-  redux = order(5680)(() => {
+  redux = order(6662)(() => {
     const obj = { load_id: contextMetadata.loadId, payment_gateway };
     const merged = Object.assign(View);
     return obj;
@@ -63,7 +63,7 @@ function NativeCheckoutStoreProvider(children) {
     const obj = { order, checkoutInitParameters: require, contextMetadata, analyticsFields, paymentGateway, orderRequired: _asyncToGenerator, onOrderRetryCancellation: _slicedToArray, initialSubscriptionFacet: react };
     return metroImportDefault(obj);
   }), 1)[0];
-  const tmp2 = order(5662)(() => {
+  const tmp2 = order(5717)(() => {
     if (null != View) {
       let obj = PaymentFlowStartedTriggerPoint;
       const result = obj.trackPaymentFlowStartedAnalyticsAndCTP(analyticsFields);
@@ -129,26 +129,27 @@ const jsx = Fragment.jsx;
 let closure_14 = createStyles.createStyles({ loadingSpinnerContainer: { display: "flex", alignItems: "center", justifyContent: "center", height: "100%" } });
 let result = size.fileFinishedImporting("modules/checkout/native/stores/NativeCheckoutStoreProvider.tsx");
 
-export default function NativeCheckoutStoreProviderWrapper(orderRequired) {
+export default function NativeCheckoutStoreProviderWrapper(isGift) {
   let analyticsInitialStep;
   let c9;
   let checkoutAnalyticsFields;
+  let children;
+  let initialExternalGatewayFacet;
   let obj4;
+  let orderRequired;
   let paymentGateway;
   let skuIds;
-  let tmp18;
-  let tmp3;
-  orderRequired = orderRequired.orderRequired;
-  ({ skuIds, paymentGateway } = orderRequired);
-  let isGift = orderRequired.isGift;
-  const onOrderCreated = orderRequired.onOrderCreated;
-  const activeSubscription = orderRequired.activeSubscription;
-  const defaultPlans = orderRequired.defaultPlans;
-  const onOrderRetryCancellation = orderRequired.onOrderRetryCancellation;
-  const initialSubscriptionFacet = orderRequired.initialSubscriptionFacet;
-  const initialExternalGatewayFacet = orderRequired.initialExternalGatewayFacet;
-  let flag = orderRequired.headless;
-  const children = orderRequired.children;
+  let tmp20;
+  let tmp7;
+  ({ skuIds, paymentGateway } = isGift);
+  isGift = isGift.isGift;
+  const onOrderCreated = isGift.onOrderCreated;
+  const activeSubscription = isGift.activeSubscription;
+  const defaultPlans = isGift.defaultPlans;
+  const onOrderRetryCancellation = isGift.onOrderRetryCancellation;
+  const initialSubscriptionFacet = isGift.initialSubscriptionFacet;
+  let flag = isGift.headless;
+  ({ orderRequired, children, initialExternalGatewayFacet } = isGift);
   if (flag === undefined) {
     flag = false;
   }
@@ -157,78 +158,77 @@ export default function NativeCheckoutStoreProviderWrapper(orderRequired) {
   let mobileStoreFront;
   let callback;
   let callback2;
-  ({ checkoutAnalyticsFields, analyticsInitialStep } = orderRequired);
-  let obj = defaultPlans;
-  const tmp = callback();
-  const tmp2 = activeSubscription(defaultPlans.useState(null), 2);
-  [tmp3, c9] = tmp2;
-  const tmp4 = activeSubscription(defaultPlans.useState(orderRequired), 2);
-  let closure_10 = tmp4[1];
-  const first = tmp4[0];
-  const ref = defaultPlans.useRef(false);
-  let tmp7 = isGift;
+  const tmp2 = onOrderCreated;
+  ({ checkoutAnalyticsFields, analyticsInitialStep } = isGift);
+  const tmp = isGift;
+  const tmp3 = isGift(onOrderCreated[10])(orderRequired);
+  let closure_7 = tmp3;
+  const tmp4 = isGift(onOrderCreated[10])(initialExternalGatewayFacet);
+  let closure_8 = tmp4;
+  let obj = onOrderRetryCancellation;
+  const tmp5 = callback();
+  [tmp7, c9] = defaultPlans(onOrderRetryCancellation.useState(null), 2);
+  const tmp6 = defaultPlans(onOrderRetryCancellation.useState(null), 2);
+  const tmp8 = defaultPlans(onOrderRetryCancellation.useState(tmp3), 2);
+  let closure_10 = tmp8[1];
+  const first = tmp8[0];
+  const ref = onOrderRetryCancellation.useRef(false);
   let first1 = null;
-  const tmp6 = paymentGateway;
-  const tmp8 = paymentGateway(isGift[10]);
+  let tmp10 = isGift(onOrderCreated[10]);
   if (skuIds.length > 0) {
     first1 = skuIds[0];
   }
-  const tmp8Result = tmp8(first1);
-  sku_id = tmp8Result;
-  if (null == tmp8Result) {
+  const tmp10Result = tmp10(first1);
+  sku_id = tmp10Result;
+  if (null == tmp10Result) {
     if (null == defaultPlans) {
-      if (orderRequired) {
+      if (tmp3) {
         const _Error = Error;
         throw Error("SkuIDs needs to a specified!");
       }
     }
   }
-  const tmp6Result = tmp6(tmp7[11]);
-  mobileStoreFront = tmp6Result.useMobileStoreFront();
+  const tmpResult = tmp(tmp2[11]);
+  mobileStoreFront = tmpResult.useMobileStoreFront();
   const effect = obj.useEffect(() => {
-    let obj = paymentGateway(isGift[12]);
+    let obj = isGift(onOrderCreated[12]);
     obj.dispatch({ type: "IAP_CHECKOUT_START" });
     return () => {
-      const obj = paymentGateway(isGift[12]);
+      const obj = isGift(onOrderCreated[12]);
       obj.dispatch({ type: "IAP_CHECKOUT_END" });
     };
   }, []);
   const useCallback = obj.useCallback;
-  onOrderCreated((orderLineItems) => {
+  activeSubscription(function*(arg0) {
+    let c0;
+    let c1;
+    let c3;
+    let c4;
     let closure_1;
-    let externalGatewayFacet;
-    let v2;
-    let c3 = 0;
-    let c4 = 0;
-    const iter = (function*(arg0) {
-      let c0;
-      let c1;
-      const obj5 = { orderLineItems, paymentGateway: tmp, isGift, subscriptionFacet: tmp, externalGatewayFacet, countryCode: country };
-      const createOrder = orderLineItems(closure_2_2[13]).createOrder;
-      orderLineItems(closure_2_2[13]);
-      if (country != null) {
-        country = country.country;
-      }
-      isGift = yield createOrder(obj5);
-      closure_1_9(isGift);
-      if (null != v2) {
-        v2(isGift);
-      }
-      closure_1_10(false);
-      yield "JSON";
-      isGift = tmp4;
-      ({ orderLineItems: c0, subscriptionFacet: c1 } = orderLineItems);
-      return "formatToPlainString";
-    })();
-    iter.next();
-    return iter;
+    let country;
+    const obj5 = { orderLineItems, paymentGateway, isGift: tmp, subscriptionFacet: tmp, externalGatewayFacet, countryCode: country };
+    const createOrder = paymentGateway(onOrderCreated[13]).createOrder;
+    const tmp30 = paymentGateway(onOrderCreated[13]);
+    if (country != null) {
+      country = country.country;
+    }
+    let closure_2 = yield createOrder(obj5);
+    closure_1_9(closure_2);
+    if (null != closure_2) {
+      closure_2(closure_2);
+    }
+    closure_1_10(false);
+    yield "JSON";
+    closure_2 = tmp4;
+    ({ orderLineItems: c0, subscriptionFacet: c1 } = paymentGateway);
+    return "formatToPlainString";
   });
-  let items = [paymentGateway, onOrderCreated, isGift, mobileStoreFront, initialExternalGatewayFacet];
+  let items = [paymentGateway, onOrderCreated, isGift, mobileStoreFront, tmp4];
   callback = useCallback(function() {
     return closure_0(...arguments);
   }, items);
   const useCallback2 = obj.useCallback;
-  let closure_0 = onOrderCreated(function*(arg0, value) {
+  let closure_0 = activeSubscription(function*(arg0, value) {
     closure_0 = arg0;
     if (c5 === 2) {
       c5 = 3;
@@ -266,10 +266,10 @@ export default function NativeCheckoutStoreProviderWrapper(orderRequired) {
         } else {
           if (1 === c4) {
             c3 = 0;
-            const obj2 = closure_0(isGift[14]);
+            const obj2 = closure_0(onOrderCreated[14]);
             const result = obj2.showCheckoutOrderErrorModal(() => closure_2_14(closure_1_0), () => {
               closure_1_10(false);
-              closure_1_6();
+              closure_1_5();
             });
           } else if (arg0 === 1) {
             c5 = 3;
@@ -299,12 +299,12 @@ export default function NativeCheckoutStoreProviderWrapper(orderRequired) {
   callback2 = useCallback2(function() {
     return closure_0(...arguments);
   }, items1);
-  const items2 = [tmp8Result, orderRequired, callback2, defaultPlans, mobileStoreFront, paymentGateway, activeSubscription, initialSubscriptionFacet];
+  const items2 = [tmp10Result, tmp3, callback2, defaultPlans, mobileStoreFront, paymentGateway, activeSubscription, initialSubscriptionFacet];
   const effect1 = obj.useEffect(() => {
     let obj3;
     if (!ref.current) {
       if (null != mobileStoreFront) {
-        const tmp7 = orderRequired;
+        const tmp7 = closure_7;
         if (tmp7) {
           if (null != sku_id) {
             let tmp10;
@@ -342,16 +342,16 @@ export default function NativeCheckoutStoreProviderWrapper(orderRequired) {
     }
   }, items2);
   if (first) {
-    let tmp19 = null;
+    let tmp21 = null;
     if (!flag) {
-      let obj2 = { style: tmp.loadingSpinnerContainer, children: mobileStoreFront(orderRequired(tmp7[15]).ActivityIndicator, { animating: true, size: "large" }) };
-      tmp19 = mobileStoreFront(onOrderRetryCancellation, obj2);
+      let obj2 = { style: tmp5.loadingSpinnerContainer, children: mobileStoreFront(paymentGateway(tmp2[15]).ActivityIndicator, { animating: true, size: "large" }) };
+      tmp21 = mobileStoreFront(initialSubscriptionFacet, obj2);
     }
-    tmp18 = tmp19;
+    tmp20 = tmp21;
   } else {
-    let obj3 = { checkoutInitParameters: obj4, order: tmp3, paymentGateway, onOrderRetryCancellation, orderRequired, initialSubscriptionFacet, checkoutAnalyticsFields, analyticsInitialStep, children };
+    let obj3 = { checkoutInitParameters: obj4, order: tmp7, paymentGateway, onOrderRetryCancellation, orderRequired: tmp3, initialSubscriptionFacet, checkoutAnalyticsFields, analyticsInitialStep, children };
     obj4 = { skuIds, isGift, activeSubscription, referralTrialOfferId: null };
-    tmp18 = mobileStoreFront(callback2, obj3);
+    tmp20 = mobileStoreFront(callback2, obj3);
   }
-  return tmp18;
+  return tmp20;
 };

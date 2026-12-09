@@ -1,60 +1,31 @@
-// Module ID: 12064
-// Function ID: 12065
+// Module ID: 11811
+// Function ID: 11812
 // Name: conjureSharedProjectSurfaces
-// Dependencies: [6993, 4284, 1112, 2]
-// Exports: conjureSharedProjectPrimaryType, conjureSharedProjectSurfaceLabels, conjureSharedProjectTypeLabel, conjureSharedProjectTypes
+// Dependencies: [5371, 4338, 1113, 2]
+// Exports: conjureSharedProjectPrimaryType, conjureSharedProjectTypeLabel, conjureSharedProjectTypes
 
-// Module 12064 (conjureSharedProjectSurfaces)
-import intl2 from "intl" /* 1112 */;
-import _modDef4284 from "module_4284" /* 4284 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 6993 */;
+// Module 11811 (conjureSharedProjectSurfaces)
+import intl2 from "intl" /* 1113 */;
+import _modDef4338 from "module_4338" /* 4338 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5371 */;
 import size from "module_2" /* 2 */;
 
 let set;
 
-const f101806 = (item) => closure_1_3[item];
-const items = [ConjureProjectTypes.ConjureSupportedSurface.APP_CHANNEL, _modDef4284.bHLrO8];
-const items1 = [items, , , , , , , ];
-const items2 = [ConjureProjectTypes.ConjureSupportedSurface.ACTIVITY, _modDef4284["hp+8nc"]];
-items1[1] = items2;
-const items3 = [ConjureProjectTypes.ConjureSupportedSurface.VOICE_CHANNEL, _modDef4284["4V2QWl"]];
-items1[2] = items3;
-const items4 = [ConjureProjectTypes.ConjureSupportedSurface.PROFILE_WIDGET, _modDef4284.oJ06Po];
-items1[3] = items4;
-const items5 = [ConjureProjectTypes.ConjureSupportedSurface.OVERLAY, _modDef4284.Qbnej2];
-items1[4] = items5;
-const items6 = [ConjureProjectTypes.ConjureSupportedSurface.APPLICATION_COMMANDS, _modDef4284.pEwndv];
-items1[5] = items6;
-const items7 = [ConjureProjectTypes.ConjureSupportedSurface.BOT, _modDef4284.HWOzBW];
-items1[6] = items7;
-const items8 = [ConjureProjectTypes.ConjureSupportedSurface.AUTOMOD, _modDef4284.gsIXM9];
-items1[7] = items8;
-let closure_3 = { [ConjureProjectTypes.ConjureSupportedSurface.APP_CHANNEL]: "app", [ConjureProjectTypes.ConjureSupportedSurface.VOICE_CHANNEL]: "app", [ConjureProjectTypes.ConjureSupportedSurface.ACTIVITY]: "app", [ConjureProjectTypes.ConjureSupportedSurface.OVERLAY]: "overlay", [ConjureProjectTypes.ConjureSupportedSurface.PROFILE_WIDGET]: "profile_widget", [ConjureProjectTypes.ConjureSupportedSurface.BOT]: "bot", [ConjureProjectTypes.ConjureSupportedSurface.APPLICATION_COMMANDS]: "bot", [ConjureProjectTypes.ConjureSupportedSurface.AUTOMOD]: "automod" };
-let closure_4 = ["app", "overlay", "profile_widget", "bot", "automod"];
-let closure_5 = ["app", "bot", "profile_widget", "overlay", "automod"];
-const obj = { app: _modDef4284.BM4Ymz, overlay: _modDef4284["0mGHfU"], profile_widget: _modDef4284.Jipr29, bot: _modDef4284.EbvC13, automod: _modDef4284.tiMvei };
+const f101870 = (item) => closure_1_2[item];
+let closure_2 = { [ConjureProjectTypes.ConjureSupportedSurface.APP_CHANNEL]: "app", [ConjureProjectTypes.ConjureSupportedSurface.VOICE_CHANNEL]: "app", [ConjureProjectTypes.ConjureSupportedSurface.ACTIVITY]: "app", [ConjureProjectTypes.ConjureSupportedSurface.OVERLAY]: "overlay", [ConjureProjectTypes.ConjureSupportedSurface.PROFILE_WIDGET]: "profile_widget", [ConjureProjectTypes.ConjureSupportedSurface.BOT]: "bot", [ConjureProjectTypes.ConjureSupportedSurface.APPLICATION_COMMANDS]: "bot", [ConjureProjectTypes.ConjureSupportedSurface.AUTOMOD]: "automod" };
+let closure_3 = ["app", "overlay", "profile_widget", "bot", "automod"];
+let closure_4 = ["app", "bot", "profile_widget", "overlay", "automod"];
+const obj = { app: _modDef4338.BM4Ymz, overlay: _modDef4338["0mGHfU"], profile_widget: _modDef4338.Jipr29, bot: _modDef4338.EbvC13, automod: _modDef4338.tiMvei };
 const result = size.fileFinishedImporting("modules/conjure/share/conjureSharedProjectSurfaces.tsx");
 
-export function conjureSharedProjectSurfaceLabels(supported_surfaces) {
-  const found = items1.filter((item) => {
-    let tmp;
-    [tmp] = item;
-    return supported_surfaces.includes(tmp);
-  });
-  return found.map((item) => {
-    let tmp;
-    [, tmp] = item;
-    const intl = supported_surfaces(dependencyMap[2]).intl;
-    return intl.string(tmp);
-  });
-}
 export function conjureSharedProjectTypes(supported_surfaces) {
-  set = new Set(supported_surfaces.map(f101806));
-  return closure_4.filter((item) => set.has(item));
+  set = new Set(supported_surfaces.map(f101870));
+  return closure_3.filter((item) => set.has(item));
 }
 export function conjureSharedProjectPrimaryType(arr) {
-  set = new Set(arr.map(f101806));
-  let first = closure_5.filter((item) => set.has(item))[0];
+  set = new Set(arr.map(f101870));
+  let first = closure_4.filter((item) => set.has(item))[0];
   if (first == null) {
     first = null;
   }

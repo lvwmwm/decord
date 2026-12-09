@@ -1,13 +1,13 @@
-// Module ID: 12164
-// Function ID: 12165
+// Module ID: 12058
+// Function ID: 12059
 // Name: getInvitableGameOrganizationsFullState
-// Dependencies: [32, 12165, 1112, 2671, 2]
+// Dependencies: [32, 11496, 1113, 2678, 2]
 // Exports: default, getGameOrganizationFullSubLabel, getInvitableGameOrganizationsFullSubLabel
 
-// Module 12164 (getInvitableGameOrganizationsFullState)
-import intl3 from "intl" /* 1112 */;
-import _modDef2671 from "module_2671" /* 2671 */;
-import isGameOrganizationFullDefault from "isGameOrganizationFull" /* 12165 */;
+// Module 12058 (getInvitableGameOrganizationsFullState)
+import intl3 from "intl" /* 1113 */;
+import _modDef2678 from "module_2678" /* 2678 */;
+import isGameOrganizationFullDefault from "isGameOrganizationFull" /* 11496 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -42,7 +42,7 @@ export function getGameOrganizationFullSubLabel(data, stateFromStores) {
   const intl = intl3.intl;
   const formatToPlainString = intl.formatToPlainString;
   const obj = { orgName: name, displayNoun: str };
-  const xuM052 = _modDef2671.xuM052;
+  const xuM052 = _modDef2678.xuM052;
   if (str == null) {
     str = "other";
   }
@@ -60,14 +60,14 @@ export function getInvitableGameOrganizationsFullSubLabel(kind) {
       const intl2 = intl3.intl;
       const formatToPlainString = intl2.formatToPlainString;
       const obj = { orgName: name, displayNoun: str2 };
-      const xuM052 = _modDef2671.xuM052;
+      const xuM052 = _modDef2678.xuM052;
       if (str2 == null) {
         str2 = "other";
       }
       return formatToPlainString(xuM052, obj);
     } else if ("all_full" === kind) {
       const intl = intl3.intl;
-      return intl.string(_modDef2671.bY80Jh);
+      return intl.string(_modDef2678.bY80Jh);
     }
   }
 }

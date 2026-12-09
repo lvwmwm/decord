@@ -1,120 +1,99 @@
-// Module ID: 16748
-// Function ID: 16749
+// Module ID: 17107
+// Function ID: 17108
 // Name: PlayableStore
-// Dependencies: [6994, 2120, 1071, 5727, 6995, 7020, 1091, 16749, 6936, 504, 572, 2]
+// Dependencies: [5381, 2123, 1071, 5382, 9792, 1091, 9790, 17108, 6059, 504, 572, 2]
 
-// Module 16748 (PlayableStore)
+// Module 17107 (PlayableStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5727 */;
-import AdCreativeType from "AdCreativeType" /* 6936 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 7020 */;
-import PlayableAnalytics from "PlayableAnalytics" /* 16749 */;
-import FramesStore from "FramesStore" /* 6994 */;
-import AppStateStore from "AppStateStore" /* 2120 */;
-import FramesConstants from "FramesConstants" /* 6995 */;
+import AdCreativeType from "AdCreativeType" /* 6059 */;
+import PlayableTypes from "PlayableTypes" /* 9790 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 9792 */;
+import PlayableAnalytics from "PlayableAnalytics" /* 17108 */;
+import FramesStore from "FramesStore" /* 5381 */;
+import AppStateStore from "AppStateStore" /* 2123 */;
+import FramesConstants from "FramesConstants" /* 5382 */;
 import size from "module_2" /* 2 */;
 
 let _null;
 
 let c10;
-let closure_12;
+let c9;
 let unpackModuleId;
 function pauseOrResumeTimer(startedAt) {
   let diff;
   startedAt = startedAt.startedAt;
-  obj = FramesStore;
-  const tmp3 = authStore(FramesStore.getFrame(startedAt.frameId));
-  const obj2 = DiscordAppStateDefault;
-  const state = obj2.getState();
-  let tmp8 = state === ConstantsIOS.AppStates.ACTIVE;
-  const tmp2 = authStore;
-  if (tmp8) {
-    let activityPanelMode;
-    if (tmp3 != null) {
-      activityPanelMode = tmp3.data.activityPanelMode;
-    }
-    tmp8 = activityPanelMode === ActivityPanelModes.PANEL;
-  }
-  if (tmp8) {
+  obj = DiscordAppStateDefault;
+  const state = obj.getState();
+  let tmp3 = state === ConstantsIOS.AppStates.ACTIVE && 0 === startedAt.pauseReasons.size;
+  if (tmp3) {
     let flag;
     if (null == startedAt) {
-      const obj3 = { startedAt: Date.now() };
+      const obj2 = { startedAt: Date.now() };
       const merged = Object.assign(startedAt);
       const _Date = Date;
-      obj = obj3;
+      obj = obj2;
       flag = true;
     }
     return flag;
   }
-  const tmp2Result = tmp2(obj.getFrame(startedAt.frameId));
-  const tmp4Result = DiscordAppStateDefault;
-  const state1 = tmp4Result.getState();
-  let tmp17 = state1 === ConstantsIOS.AppStates.ACTIVE;
-  if (tmp17) {
-    let activityPanelMode1;
-    if (tmp2Result != null) {
-      activityPanelMode1 = tmp2Result.data.activityPanelMode;
-    }
-    tmp17 = activityPanelMode1 === ActivityPanelModes.PANEL;
+  if (!tmp3) {
+    tmp3 = !tmp;
   }
-  if (!tmp17) {
-    tmp17 = !tmp;
-  }
-  let flag2 = !tmp17;
+  let flag2 = !tmp3;
   if (flag2) {
     const _Date2 = Date;
-    const obj4 = { playedMsBeforeRun: startedAt.playedMsBeforeRun + diff, startedAt: null };
+    const obj3 = { playedMsBeforeRun: startedAt.playedMsBeforeRun + diff, startedAt: null };
     diff = Date.now() - startedAt;
     const merged1 = Object.assign(startedAt);
-    obj = obj4;
+    obj = obj3;
     flag2 = true;
   }
   flag = flag2;
 }
-function attachPlayable(id, playable, impressionId) {
-  let obj4;
-  const mainFrame = FramesStore.getMainFrame();
-  id = undefined;
-  if (mainFrame != null) {
-    id = mainFrame.id;
-  }
-  let tmp3 = id === id && id === unpackModuleId(playable.applicationId, authStore2);
-  if (tmp3) {
-    let c3 = null;
-    let frameId;
-    if (obj != null) {
-      frameId = obj.frameId;
+function markPageLoaded(pauseReasons) {
+  let obj2;
+  pauseReasons = pauseReasons.pauseReasons;
+  if (pauseReasons.has(PlayableTypes.PlayableTimerPauseReason.LOADING)) {
+    if (!pauseReasons.hasLoaded) {
+      obj = { event: AnalyticEvents.AD_PLAYABLE_PROGRESSED, properties: obj2 };
+      obj2 = { progress: 0, threshold_met: pauseReasons.rewardReached, reward_timer_seconds: pauseReasons.playable.rewardTimerSeconds };
+      const tmpResult = PlayableAnalytics;
+      tmpResult.trackPlayableEvent(pauseReasons.playable.id, pauseReasons.impressionId, obj);
     }
-    if (frameId !== id) {
-      obj = { playable, impressionId, frameId: id, playedMsBeforeRun: 0, rewardReached: false, completionReached: false, startedAt: null };
-      pauseOrResumeTimer(obj);
-      const obj3 = { event: AnalyticEvents.AD_PLAYABLE_PROGRESSED, properties: obj4 };
-      obj4 = { progress: 0, threshold_met: obj.rewardReached, reward_timer_seconds: obj.playable.rewardTimerSeconds };
-      const obj2 = PlayableAnalytics;
-      obj2.trackPlayableEvent(obj.playable.id, obj.impressionId, obj3);
-    }
-    tmp3 = tmp7;
+    const _Set = Set;
+    const self = this;
+    const self2 = this;
+    set = new Set(pauseReasons.pauseReasons);
+    set.delete(PlayableTypes.PlayableTimerPauseReason.LOADING);
+    const obj3 = { pauseReasons: set, hasLoaded: true };
+    const merged = Object.assign(pauseReasons);
+    obj = obj3;
+    pauseOrResumeTimer(obj3);
+    return true;
+  } else {
+    return false;
   }
-  return tmp3;
-}
-function handleVisibilityChange() {
-  const tmp = null != obj && pauseOrResumeTimer(obj);
-  return tmp;
 }
 const AnalyticEvents = Constants.AnalyticEvents;
-const ActivityPanelModes = ActivityPanelConstants.ActivityPanelModes;
-({ asLaunched: c10, makeFrameId: unpackModuleId, MAIN_SURFACE: closure_12 } = FramesConstants);
-let c13 = 30000;
-let c3 = null;
+({ asLaunched: c9, makeFrameId: c10, MAIN_SURFACE: unpackModuleId } = FramesConstants);
+let c12 = 30000;
+const _false = null;
 let obj = null;
 let set = new Set();
 const Store = get_initializedDefault.Store;
 class PlayableStore extends Store {
   initialize() {
     this.waitFor(FramesStore, AppStateStore);
+  }
+  isPendingLaunch(id) {
+    let launchId;
+    if (_null != null) {
+      launchId = _null.launchId;
+    }
+    return launchId === id;
   }
   getPlayableForFrame(frameId) {
     frameId = undefined;
@@ -127,13 +106,28 @@ class PlayableStore extends Store {
     }
     return playable;
   }
-  getTimerState(playingPlayableId) {
-    let id;
+  getLaunchedPlayableForFrame(frameId) {
+    let playableForFrame = this.getPlayableForFrame(frameId);
+    if (playableForFrame == null) {
+      frameId = undefined;
+      if (_null != null) {
+        frameId = _null.frameId;
+      }
+      let playable = null;
+      if (frameId === frameId) {
+        playable = _null.playable;
+      }
+      playableForFrame = playable;
+    }
+    return playableForFrame;
+  }
+  getTimerState(id) {
+    id = undefined;
     if (obj != null) {
       id = obj.playable.id;
     }
     let tmp2 = null;
-    if (id === playingPlayableId) {
+    if (id === id) {
       tmp2 = obj;
     }
     return tmp2;
@@ -192,7 +186,7 @@ class PlayableStore extends Store {
     let bound = null;
     if (null != playedMs) {
       const _Math = Math;
-      bound = Math.max(0, c13 - playedMs);
+      bound = Math.max(0, c12 - playedMs);
     }
     return bound;
   }
@@ -208,11 +202,9 @@ obj = {
     let c3 = { playable: playable.playable, launchId: playable.launchId, impressionId: playable.impressionId };
     return false;
   },
-  PLAYABLE_LAUNCH_COMPLETE: function handlePlayableLaunchComplete(arg0) {
-    let launchId;
-    let success;
+  PLAYABLE_LAUNCH_COMPLETE: function handlePlayableLaunchComplete(launchId) {
     let launchId1;
-    ({ launchId, success } = arg0);
+    launchId = launchId.launchId;
     if (_null != null) {
       launchId1 = _null.launchId;
     }
@@ -220,57 +212,186 @@ obj = {
       return false;
     } else {
       const playable = _null.playable;
-      if (success) {
-        const mainFrame = FramesStore.getMainFrame();
+      if (launchId.success) {
+        obj = FramesStore;
+        const frame = FramesStore.getFrame(launchId.frameId);
         let applicationId;
-        if (mainFrame != null) {
-          applicationId = mainFrame.applicationId;
+        if (frame != null) {
+          applicationId = frame.applicationId;
         }
-        if (applicationId === playable.applicationId) {
-          let flag2;
-          if (mainFrame.id === unpackModuleId(playable.applicationId, authStore2)) {
-            const tmp8 = authStore(mainFrame);
-            let iframeId;
-            if (tmp8 != null) {
-              iframeId = tmp8.data.iframeId;
-            }
-            flag2 = null != iframeId && attachPlayable(mainFrame.id, playable, tmp12);
+        if (applicationId !== playable.applicationId) {
+          _null = null;
+          return false;
+        } else {
+          _null.frameId = frame.id;
+          const tmp14 = React4(frame);
+          let iframeId;
+          if (tmp14 != null) {
+            iframeId = tmp14.data.iframeId;
           }
-          return flag2;
+          let tmp5;
+          if (null != iframeId) {
+            const id = frame.id;
+            _null = null;
+            let frameId;
+            if (obj != null) {
+              frameId = obj.frameId;
+            }
+            if (frameId !== id) {
+              const _Set = Set;
+              const obj2 = { playable, impressionId: tmp11, frameId: id, iframeId, hasLoaded: false, playedMsBeforeRun: 0, pauseReasons: set, rewardReached: false, completionReached: false, startedAt: null };
+              const items = [PlayableTypes.PlayableTimerPauseReason.LOADING];
+              const self = this;
+              const self2 = this;
+              obj = obj2;
+              set = new Set(items);
+              if (obj.isPageLoaded(id, iframeId)) {
+                markPageLoaded(obj);
+              }
+            }
+            tmp5 = flag2;
+          }
+          return tmp5;
         }
-        _null = null;
-        flag2 = false;
       } else {
         _null = null;
         return false;
       }
     }
   },
-  FRAME_IFRAME_MOUNT: function handleFrameIframeMount(frameId) {
-    frameId = frameId.frameId;
-    const frame = FramesStore.getFrame(frameId);
-    let playable;
-    if (_null != null) {
-      playable = _null.playable;
+  FRAME_IFRAME_MOUNT: function handleFrameIframeMount(arg0) {
+    let frameId;
+    let iframeId;
+    let set1;
+    ({ frameId, iframeId } = arg0);
+    let frameId1;
+    if (obj != null) {
+      frameId1 = obj.frameId;
     }
-    let tmp5Result = null != playable;
-    if (tmp5Result) {
-      let applicationId1;
-      const applicationId = playable.applicationId;
-      if (frame != null) {
-        applicationId1 = frame.applicationId;
+    if (frameId1 === frameId) {
+      if (obj.iframeId !== iframeId) {
+        obj = { iframeId };
+        const merged = Object.assign(obj);
+        const LOADING = PlayableTypes.PlayableTimerPauseReason.LOADING;
+        let frameId2;
+        if (obj != null) {
+          frameId2 = obj.frameId;
+        }
+        if (frameId2 === frameId) {
+          const pauseReasons = obj.pauseReasons;
+          if (!pauseReasons.has(LOADING)) {
+            const _Set = Set;
+            const self = this;
+            const self2 = this;
+            set = new Set(obj.pauseReasons);
+            set.add(LOADING);
+            const obj2 = { pauseReasons: set };
+            const merged1 = Object.assign(obj);
+            obj = obj2;
+            pauseOrResumeTimer(obj2);
+          }
+        }
       }
-      tmp5Result = applicationId === applicationId1;
-    }
-    if (tmp5Result) {
-      let impressionId;
-      const tmp5 = attachPlayable;
+      return obj.iframeId !== iframeId;
+    } else {
+      const frame = FramesStore.getFrame(frameId);
+      let playable;
+      const obj4 = FramesStore;
       if (_null != null) {
-        impressionId = _null.impressionId;
+        playable = _null.playable;
       }
-      tmp5Result = tmp5(frameId, playable, impressionId);
+      let tmp3 = null != playable;
+      if (tmp3) {
+        let applicationId1;
+        const applicationId = playable.applicationId;
+        if (frame != null) {
+          applicationId1 = frame.applicationId;
+        }
+        tmp3 = applicationId === applicationId1;
+      }
+      if (tmp3) {
+        let frameId3;
+        if (_null != null) {
+          frameId3 = _null.frameId;
+        }
+        let tmp6 = frameId3 === frameId;
+        if (tmp6) {
+          let impressionId;
+          if (_null != null) {
+            impressionId = _null.impressionId;
+          }
+          _null = null;
+          let frameId4;
+          if (obj != null) {
+            frameId4 = obj.frameId;
+          }
+          if (frameId4 !== frameId) {
+            const _Set2 = Set;
+            const obj3 = { playable, impressionId, frameId, iframeId, hasLoaded: false, playedMsBeforeRun: 0, pauseReasons: set1, rewardReached: false, completionReached: false, startedAt: null };
+            const items = [PlayableTypes.PlayableTimerPauseReason.LOADING];
+            const self3 = this;
+            const self4 = this;
+            obj = obj3;
+            set1 = new Set(items);
+            if (obj4.isPageLoaded(frameId, iframeId)) {
+              markPageLoaded(obj);
+            }
+          }
+          tmp6 = flag;
+        }
+        tmp3 = tmp6;
+      }
+      return tmp3;
     }
-    return tmp5Result;
+  },
+  FRAME_PAGE_LOADED: function handleFramePageLoaded(arg0) {
+    let frameId;
+    let iframeId;
+    ({ frameId, iframeId } = arg0);
+    let frameId1;
+    if (obj != null) {
+      frameId1 = obj.frameId;
+    }
+    let tmp2 = frameId1 === frameId && obj.iframeId === iframeId;
+    if (tmp2) {
+      tmp2 = FramesStore.isPageLoaded(frameId, iframeId) && markPageLoaded(obj);
+      const isPageLoadedResult = FramesStore.isPageLoaded(frameId, iframeId) && markPageLoaded(obj);
+    }
+    return tmp2;
+  },
+  FRAME_IFRAME_UNMOUNT: function handleFrameIframeUnmount(frameId) {
+    frameId = frameId.frameId;
+    let frameId1;
+    const iframeId = frameId.iframeId;
+    if (obj != null) {
+      frameId1 = obj.frameId;
+    }
+    let tmp2 = frameId1 === frameId && obj.iframeId === iframeId;
+    if (tmp2) {
+      const LOADING = PlayableTypes.PlayableTimerPauseReason.LOADING;
+      let frameId2;
+      if (obj != null) {
+        frameId2 = obj.frameId;
+      }
+      let flag = false;
+      if (frameId2 === frameId) {
+        const pauseReasons = obj.pauseReasons;
+        flag = false;
+        if (!pauseReasons.has(LOADING)) {
+          const _Set = Set;
+          const self = this;
+          const self2 = this;
+          set = new Set(obj.pauseReasons);
+          set.add(LOADING);
+          obj = { pauseReasons: set };
+          const merged = Object.assign(obj);
+          pauseOrResumeTimer(obj);
+          flag = true;
+        }
+      }
+      tmp2 = flag;
+    }
+    return tmp2;
   },
   FRAME_STOP: function handleFrameStop(arg0) {
     let applicationId;
@@ -281,7 +402,7 @@ obj = {
     if (_null != null) {
       applicationId1 = _null.playable.applicationId;
     }
-    const tmp2 = applicationId1 === applicationId && frameId === unpackModuleId(applicationId, authStore2);
+    const tmp2 = applicationId1 === applicationId && frameId === authStore(applicationId, unpackModuleId);
     if (tmp2) {
       _null = null;
     }
@@ -306,7 +427,7 @@ obj = {
           obj = { rewardReached: true };
           const merged = Object.assign(obj);
           const _Math = Math;
-          const bound = Math.min(1, playableStore.getPlayedMs(playableId) / c13);
+          const bound = Math.min(1, playableStore.getPlayedMs(playableId) / c12);
           const obj3 = { event: AnalyticEvents.AD_PLAYABLE_PROGRESSED, properties: obj4 };
           obj4 = { progress: bound, threshold_met: obj.rewardReached, reward_timer_seconds: obj.playable.rewardTimerSeconds };
           const obj2 = PlayableAnalytics;
@@ -354,8 +475,56 @@ obj = {
     }
     return false;
   },
-  APP_STATE_UPDATE: handleVisibilityChange,
-  FRAME_SET_PANEL_MODE: handleVisibilityChange
+  APP_STATE_UPDATE: function handleVisibilityChange() {
+    const tmp = null != obj && pauseOrResumeTimer(obj);
+    return tmp;
+  },
+  PLAYABLE_TIMER_PAUSE: function handleTimerPause(reason) {
+    reason = reason.reason;
+    let frameId1;
+    const frameId = reason.frameId;
+    if (obj != null) {
+      frameId1 = obj.frameId;
+    }
+    if (frameId1 === frameId) {
+      const pauseReasons = obj.pauseReasons;
+      if (!pauseReasons.has(reason)) {
+        const _Set = Set;
+        const self = this;
+        const self2 = this;
+        set = new Set(obj.pauseReasons);
+        set.add(reason);
+        obj = { pauseReasons: set };
+        const merged = Object.assign(obj);
+        pauseOrResumeTimer(obj);
+        return true;
+      }
+    }
+    return false;
+  },
+  PLAYABLE_TIMER_RESUME: function handleTimerResume(reason) {
+    reason = reason.reason;
+    let frameId1;
+    const frameId = reason.frameId;
+    if (obj != null) {
+      frameId1 = obj.frameId;
+    }
+    if (frameId1 === frameId) {
+      const pauseReasons = obj.pauseReasons;
+      if (pauseReasons.has(reason)) {
+        const _Set = Set;
+        const self = this;
+        const self2 = this;
+        set = new Set(obj.pauseReasons);
+        set.delete(reason);
+        obj = { pauseReasons: set };
+        const merged = Object.assign(obj);
+        pauseOrResumeTimer(obj);
+        return true;
+      }
+    }
+    return false;
+  }
 };
 const playableStore = new PlayableStore(DispatcherDefault, obj);
 let result = size.fileFinishedImporting("modules/quests/native/PlayableStore.tsx");

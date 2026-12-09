@@ -1,17 +1,17 @@
-// Module ID: 20195
-// Function ID: 20196
+// Module ID: 20569
+// Function ID: 20570
 // Name: useGuildSettingsRoleExampleMessage
-// Dependencies: [19, 1407, 1071, 6451, 10156, 1112, 6192, 11816, 2]
+// Dependencies: [19, 1408, 1071, 6116, 11177, 1113, 7797, 11542, 2]
 // Exports: useGuildSettingsRoleExampleMessage
 
-// Module 20195 (useGuildSettingsRoleExampleMessage)
+// Module 20569 (useGuildSettingsRoleExampleMessage)
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1112 */;
-import UserActionCreatorsAll from "UserActionCreators" /* 6192 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6451 */;
-import createMessageDefault from "createMessage" /* 10156 */;
+import intl2 from "intl" /* 1113 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6116 */;
+import UserActionCreatorsAll from "UserActionCreators" /* 7797 */;
+import createMessageDefault from "createMessage" /* 11177 */;
 import react from "react" /* 19 */;
-import UserRecord from "UserRecord" /* 1407 */;
+import UserRecord from "UserRecord" /* 1408 */;
 import size from "module_2" /* 2 */;
 
 const MessageStates = Constants.MessageStates;

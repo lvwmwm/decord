@@ -1,9 +1,9 @@
-// Module ID: 7142
-// Function ID: 7143
+// Module ID: 6684
+// Function ID: 6685
 // Name: AttachmentUrlConstants
 // Dependencies: [2]
 
-// Module 7142 (AttachmentUrlConstants)
+// Module 6684 (AttachmentUrlConstants)
 import size from "module_2" /* 2 */;
 
 const set = new Set(["/attachments/", "/ephemeral-attachments/"]);

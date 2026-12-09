@@ -1,11 +1,11 @@
-// Module ID: 13926
-// Function ID: 13927
+// Module ID: 13964
+// Function ID: 13965
 // Name: BadgeSocialComparisonMobileExperiment
-// Dependencies: [1452, 2]
+// Dependencies: [1454, 2]
 // Exports: useBadgeSocialComparisonMobileEnabled
 
-// Module 13926 (BadgeSocialComparisonMobileExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 13964 (BadgeSocialComparisonMobileExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-11-badge-social-comparison-mobile", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

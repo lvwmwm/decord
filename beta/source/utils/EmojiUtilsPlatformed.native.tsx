@@ -1,21 +1,21 @@
-// Module ID: 5057
-// Function ID: 5058
+// Module ID: 5142
+// Function ID: 5143
 // Name: EmojiUtilsPlatformed
-// Dependencies: [32, 5, 17, 5048, 5058, 1380, 12, 1414, 2025, 5059, 1493, 5098, 5100, 5713, 2]
+// Dependencies: [32, 5, 17, 5133, 5143, 1381, 12, 1416, 2028, 5144, 1496, 5183, 5185, 15878, 2]
 
-// Module 5057 (EmojiUtilsPlatformed)
+// Module 5142 (EmojiUtilsPlatformed)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import react_nativeDefault from "react-native" /* 2025 */;
-import DeviceUtils from "DeviceUtils" /* 5058 */;
-import burst_reactions_BurstReactionEffectUtils from "burst_reactions/BurstReactionEffectUtils" /* 5059 */;
-import BurstReactionFirstSendActionSheet from "BurstReactionFirstSendActionSheet" /* 5100 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import react_nativeDefault from "react-native" /* 2028 */;
+import DeviceUtils from "DeviceUtils" /* 5143 */;
+import burst_reactions_BurstReactionEffectUtils from "burst_reactions/BurstReactionEffectUtils" /* 5144 */;
+import BurstReactionFirstSendActionSheet from "BurstReactionFirstSendActionSheet" /* 5185 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import module_5048 from "module_5048" /* 5048 */;
-import MemoizerUtils_mod from "MemoizerUtils" /* 5713 */;
+import module_5133 from "module_5133" /* 5133 */;
+import MemoizerUtils_mod from "MemoizerUtils" /* 15878 */;
 import size from "module_2" /* 2 */;
 
 let closure_1, closure_2, unicodeVersion;
@@ -24,7 +24,7 @@ let MemoizerUtils;
 function getURL(name) {
   let str;
   if (null == name) {
-    const convert = module_5048.convert;
+    const convert = module_5133.convert;
     const _HermesInternal = HermesInternal;
     str = "asset:/emoji-" + convert.toCodePoint(name) + ".png";
   } else {
@@ -154,83 +154,90 @@ LIGHT = {
         let flag = true;
         if (unicodeVersion > 8) {
           if (9 === unicodeVersion) {
-            let tmp21 = systemVersionMajor > 10;
+            let tmp23 = systemVersionMajor > 10;
+            if (!tmp23) {
+              tmp23 = 10 === systemVersionMajor && systemVersionMinor >= 2;
+              const tmp24 = 10 === systemVersionMajor && systemVersionMinor >= 2;
+            }
+            flag = tmp23;
+          } else if (10 === unicodeVersion) {
+            let tmp21 = systemVersionMajor > 11;
             if (!tmp21) {
-              tmp21 = 10 === systemVersionMajor && systemVersionMinor >= 2;
-              const tmp22 = 10 === systemVersionMajor && systemVersionMinor >= 2;
+              tmp21 = 11 === systemVersionMajor && systemVersionMinor >= 1;
+              const tmp22 = 11 === systemVersionMajor && systemVersionMinor >= 1;
             }
             flag = tmp21;
-          } else if (10 === unicodeVersion) {
-            let tmp19 = systemVersionMajor > 11;
+          } else if (11 === unicodeVersion) {
+            let tmp19 = systemVersionMajor > 12;
             if (!tmp19) {
-              tmp19 = 11 === systemVersionMajor && systemVersionMinor >= 1;
-              const tmp20 = 11 === systemVersionMajor && systemVersionMinor >= 1;
+              tmp19 = 12 === systemVersionMajor && systemVersionMinor >= 1;
+              const tmp20 = 12 === systemVersionMajor && systemVersionMinor >= 1;
             }
             flag = tmp19;
-          } else if (11 === unicodeVersion) {
-            let tmp17 = systemVersionMajor > 12;
-            if (!tmp17) {
-              tmp17 = 12 === systemVersionMajor && systemVersionMinor >= 1;
-              const tmp18 = 12 === systemVersionMajor && systemVersionMinor >= 1;
-            }
-            flag = tmp17;
           } else {
             if (12 !== unicodeVersion) {
               if (12.1 !== unicodeVersion) {
                 if (13 === unicodeVersion) {
+                  let tmp15 = systemVersionMajor > 14;
+                  if (!tmp15) {
+                    tmp15 = 14 === systemVersionMajor && systemVersionMinor >= 2;
+                    const tmp16 = 14 === systemVersionMajor && systemVersionMinor >= 2;
+                  }
+                  flag = tmp15;
+                } else if (13.1 === unicodeVersion) {
                   let tmp13 = systemVersionMajor > 14;
                   if (!tmp13) {
-                    tmp13 = 14 === systemVersionMajor && systemVersionMinor >= 2;
-                    const tmp14 = 14 === systemVersionMajor && systemVersionMinor >= 2;
+                    tmp13 = 14 === systemVersionMajor && systemVersionMinor >= 5;
+                    const tmp14 = 14 === systemVersionMajor && systemVersionMinor >= 5;
                   }
                   flag = tmp13;
-                } else if (13.1 === unicodeVersion) {
-                  let tmp11 = systemVersionMajor > 14;
+                } else if (14 === unicodeVersion) {
+                  let tmp11 = systemVersionMajor > 15;
                   if (!tmp11) {
-                    tmp11 = 14 === systemVersionMajor && systemVersionMinor >= 5;
-                    const tmp12 = 14 === systemVersionMajor && systemVersionMinor >= 5;
+                    tmp11 = 15 === systemVersionMajor && systemVersionMinor >= 4;
+                    const tmp12 = 15 === systemVersionMajor && systemVersionMinor >= 4;
                   }
                   flag = tmp11;
-                } else if (14 === unicodeVersion) {
-                  let tmp9 = systemVersionMajor > 15;
+                } else if (15 === unicodeVersion) {
+                  let tmp9 = systemVersionMajor > 16;
                   if (!tmp9) {
-                    tmp9 = 15 === systemVersionMajor && systemVersionMinor >= 4;
-                    const tmp10 = 15 === systemVersionMajor && systemVersionMinor >= 4;
+                    tmp9 = 16 === systemVersionMajor && systemVersionMinor >= 4;
+                    const tmp10 = 16 === systemVersionMajor && systemVersionMinor >= 4;
                   }
                   flag = tmp9;
-                } else if (15 === unicodeVersion) {
-                  let tmp7 = systemVersionMajor > 16;
+                } else if (15.1 === unicodeVersion) {
+                  let tmp7 = systemVersionMajor > 17;
                   if (!tmp7) {
-                    tmp7 = 16 === systemVersionMajor && systemVersionMinor >= 4;
-                    const tmp8 = 16 === systemVersionMajor && systemVersionMinor >= 4;
+                    tmp7 = 17 === systemVersionMajor && systemVersionMinor >= 4;
+                    const tmp8 = 17 === systemVersionMajor && systemVersionMinor >= 4;
                   }
                   flag = tmp7;
-                } else if (15.1 === unicodeVersion) {
-                  let tmp5 = systemVersionMajor > 17;
+                } else if (16 === unicodeVersion) {
+                  let tmp5 = systemVersionMajor > 18;
                   if (!tmp5) {
-                    tmp5 = 17 === systemVersionMajor && systemVersionMinor >= 4;
-                    const tmp6 = 17 === systemVersionMajor && systemVersionMinor >= 4;
+                    tmp5 = 18 === systemVersionMajor && systemVersionMinor >= 4;
+                    const tmp6 = 18 === systemVersionMajor && systemVersionMinor >= 4;
                   }
                   flag = tmp5;
                 } else {
                   flag = false;
-                  if (16 === unicodeVersion) {
-                    let tmp4 = systemVersionMajor > 18;
+                  if (17 === unicodeVersion) {
+                    let tmp4 = systemVersionMajor > 26;
                     if (!tmp4) {
-                      tmp4 = 18 === systemVersionMajor && systemVersionMinor >= 4;
-                      const tmp3 = 18 === systemVersionMajor && systemVersionMinor >= 4;
+                      tmp4 = 26 === systemVersionMajor && systemVersionMinor >= 4;
+                      const tmp3 = 26 === systemVersionMajor && systemVersionMinor >= 4;
                     }
                     flag = tmp4;
                   }
                 }
               }
             }
-            let tmp15 = systemVersionMajor > 13;
-            if (!tmp15) {
-              tmp15 = 13 === systemVersionMajor && systemVersionMinor >= 2;
-              const tmp16 = 13 === systemVersionMajor && systemVersionMinor >= 2;
+            let tmp17 = systemVersionMajor > 13;
+            if (!tmp17) {
+              tmp17 = 13 === systemVersionMajor && systemVersionMinor >= 2;
+              const tmp18 = 13 === systemVersionMajor && systemVersionMinor >= 2;
             }
-            flag = tmp15;
+            flag = tmp17;
           }
         }
         return flag;

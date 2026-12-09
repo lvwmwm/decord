@@ -1,21 +1,21 @@
-// Module ID: 7153
-// Function ID: 7154
+// Module ID: 6697
+// Function ID: 6698
 // Name: PlatformMarkupRules
-// Dependencies: [17, 7154, 7231, 2153, 1112, 5047, 2070, 7235, 7137, 1414, 7138, 7141, 2]
+// Dependencies: [17, 6698, 6775, 2157, 1113, 5132, 2073, 6792, 6679, 1416, 6680, 6683, 2]
 // Exports: decorateWithIcon, hydrateGameMention
 
-// Module 7153 (PlatformMarkupRules)
+// Module 6697 (PlatformMarkupRules)
 import react_native from "react-native" /* 17 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import _modDef2070 from "module_2070" /* 2070 */;
-import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2153 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5047 */;
-import MarkupTextRuleDefault from "MarkupTextRule" /* 7137 */;
-import MarkupChannelMentionRuleDefault from "MarkupChannelMentionRule" /* 7138 */;
-import MarkupAttachmentLinkRuleDefault from "MarkupAttachmentLinkRule" /* 7141 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 7154 */;
-import useGameMentionData from "useGameMentionData" /* 7231 */;
-import MarkupInvisibleUnicode from "MarkupInvisibleUnicode" /* 7235 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import _modDef2073 from "module_2073" /* 2073 */;
+import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2157 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5132 */;
+import MarkupTextRuleDefault from "MarkupTextRule" /* 6679 */;
+import MarkupChannelMentionRuleDefault from "MarkupChannelMentionRule" /* 6680 */;
+import MarkupAttachmentLinkRuleDefault from "MarkupAttachmentLinkRule" /* 6683 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6698 */;
+import useGameMentionData from "useGameMentionData" /* 6775 */;
+import MarkupInvisibleUnicode from "MarkupInvisibleUnicode" /* 6792 */;
 import size from "module_2" /* 2 */;
 
 let resolveAssetSource;
@@ -23,7 +23,7 @@ let resolveAssetSource;
 let obj2;
 let obj3;
 let obj4;
-const f91255 = (type) => {
+const f91443 = (type) => {
   let uri;
   let tmp = type;
   if ("channel" === type.type) {
@@ -114,7 +114,7 @@ let obj = {
             const items = [content];
             arr2 = items;
           }
-          mapped = arr2.map(f91255);
+          mapped = arr2.map(f91443);
         }
       }
       const inContent = parsed.inContent;
@@ -128,7 +128,7 @@ let obj = {
             const items1 = [inContent];
             arr4 = items1;
           }
-          mapped1 = arr4.map(f91255);
+          mapped1 = arr4.map(f91443);
         }
       }
       return obj;
@@ -150,8 +150,8 @@ let obj = {
         gameName = gameMentionData.gameName;
       }
       if (gameName == null) {
-        const intl = tmp2(1112).intl;
-        gameName = intl.string(tmp2(1112).t["11pdXZ"]);
+        const intl = tmp2(1113).intl;
+        gameName = intl.string(tmp2(1113).t["11pdXZ"]);
       }
       return obj2;
     }
@@ -175,7 +175,7 @@ let obj = {
             const items = [content];
             arr2 = items;
           }
-          mapped = arr2.map(f91255);
+          mapped = arr2.map(f91443);
         }
       }
       const inContent = parsed.inContent;
@@ -189,7 +189,7 @@ let obj = {
             const items1 = [inContent];
             arr4 = items1;
           }
-          mapped1 = arr4.map(f91255);
+          mapped1 = arr4.map(f91443);
         }
       }
       return obj;
@@ -214,7 +214,7 @@ let obj = {
             const items = [content];
             arr2 = items;
           }
-          mapped = arr2.map(f91255);
+          mapped = arr2.map(f91443);
         }
       }
       const inContent = parsed.inContent;
@@ -228,7 +228,7 @@ let obj = {
             const items1 = [inContent];
             arr4 = items1;
           }
-          mapped1 = arr4.map(f91255);
+          mapped1 = arr4.map(f91443);
         }
       }
       return obj;
@@ -252,7 +252,7 @@ obj2 = {
     return { type: "text", content: "" };
   }
 };
-let merged = Object.assign(_modDef2070.defaultRules.escape);
+let merged = Object.assign(_modDef2073.defaultRules.escape);
 obj3 = {
   order: MarkupTextRuleDefault.order,
   requiredFirstCharacters: ["<"],
@@ -306,7 +306,7 @@ export function decorateWithIcon(content) {
         const items = [content];
         arr2 = items;
       }
-      mapped = arr2.map(f91255);
+      mapped = arr2.map(f91443);
     }
   }
   return mapped;
@@ -326,8 +326,8 @@ export function hydrateGameMention(gameId, channelId) {
     gameName = gameMentionData.gameName;
   }
   if (gameName == null) {
-    const intl = tmp(1112).intl;
-    gameName = intl.string(tmp(1112).t["11pdXZ"]);
+    const intl = tmp(1113).intl;
+    gameName = intl.string(tmp(1113).t["11pdXZ"]);
   }
   return obj2;
 }

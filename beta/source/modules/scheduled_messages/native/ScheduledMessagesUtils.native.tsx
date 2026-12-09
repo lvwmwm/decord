@@ -1,17 +1,17 @@
-// Module ID: 9667
-// Function ID: 9668
+// Module ID: 9968
+// Function ID: 9969
 // Name: ScheduledMessagesUtils
-// Dependencies: [5, 8238, 5286, 1112, 2170, 9668, 6188, 9670, 2121, 9698, 9669, 9672, 9700, 7601, 5315, 9702, 2]
+// Dependencies: [5, 8235, 5773, 1113, 2174, 9969, 5755, 9971, 2124, 10005, 9970, 9973, 10006, 7648, 5617, 10008, 2]
 // Exports: cancelScheduledMessage, openRescheduleMessageActionSheet, openScheduleMessageActionSheet, openScheduledMessageEditContentModal, pickScheduledMessageTime, sendScheduledMessageNow, showScheduledMessagesModal
 
-// Module 9667 (ScheduledMessagesUtils)
-import intl3 from "intl" /* 1112 */;
-import asyncRequire from "asyncRequire" /* 2121 */;
-import _modDef2170 from "module_2170" /* 2170 */;
-import ChatInputUtils from "ChatInputUtils" /* 5286 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8238 */;
+// Module 9968 (ScheduledMessagesUtils)
+import intl3 from "intl" /* 1113 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import _modDef2174 from "module_2174" /* 2174 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
+import ChatInputUtils from "ChatInputUtils" /* 5773 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8235 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -19,7 +19,7 @@ const require = globalThis.__r;
 let _require, closure_2, closure_3, closure_4;
 
 let tmp2;
-const ScheduledMessageUtils = tmp2(9668);
+const ScheduledMessageUtils = tmp2(9969);
 function onSelect(toISOString) {
   return id(toISOString.toISOString());
 }
@@ -266,12 +266,12 @@ function openSendTimeActionSheet(title) {
   const tmp2 = title;
   let tmp3 = dependencyMap;
   ({ key, entryPoint, isEditing, channelId } = title);
-  obj = title(9668);
+  obj = title(9969);
   const result = obj.trackScheduledMessageTimePickerOpened({ entryPoint, isEditing, channelId });
   let obj2 = { key, header: { title }, hasIcons: false, options: items };
-  const showSimpleActionSheet = title(7601).showSimpleActionSheet;
-  title(7601);
-  let obj3 = title(9668);
+  const showSimpleActionSheet = title(7648).showSimpleActionSheet;
+  title(7648);
+  let obj3 = title(9969);
   const presetScheduledTimes = obj3.getPresetScheduledTimes();
   items = [
     ...presetScheduledTimes.map((label) => {
@@ -286,7 +286,7 @@ function openSendTimeActionSheet(title) {
     })
   ];
   let obj4 = {
-    label: intl.string(title(1112).t.stHooC),
+    label: intl.string(title(1113).t.stHooC),
     onPress() {
       let obj3;
       let obj4;
@@ -304,21 +304,21 @@ function openSendTimeActionSheet(title) {
           return obj.getScheduledTimeError(isBefore, closure_1_2);
         },
         createReminder(arg0) {
-          return closure_1_3(_modDef2170(arg0));
+          return closure_1_3(_modDef2174(arg0));
         },
         onClose: ModalActionCreatorsDefault.pop
       };
-      const tmp3 = asyncRequire(9702, dependencyMap.paths);
+      const tmp3 = asyncRequire(10008, dependencyMap.paths);
       obj3 = ScheduledMessageUtils;
       obj4 = ScheduledMessageUtils;
       pushLazy(tmp3, obj2, "scheduled-message-custom-time", { presentation: "modal" });
     }
   };
-  intl = title(1112).intl;
+  intl = title(1113).intl;
   items[tmp6] = obj4;
   if (null != onClear) {
-    const obj5 = { label: intl2.string(tmp2(1112).t.VkKicb), onPress: onClear };
-    intl2 = tmp2(1112).intl;
+    const obj5 = { label: intl2.string(tmp2(1113).t.VkKicb), onPress: onClear };
+    intl2 = tmp2(1113).intl;
     const items1 = [obj5];
     items2 = items1;
   } else {
@@ -360,9 +360,9 @@ export function openScheduleMessageActionSheet(id, ATTACH_MENU, scheduledTimesta
   const tmp = openSendTimeActionSheet;
   const tmp2 = _require;
   if (null != currentTimestamp) {
-    defaultScheduledTime = _modDef2170(currentTimestamp);
+    defaultScheduledTime = _modDef2174(currentTimestamp);
   } else {
-    const tmp2Result = tmp2(9668);
+    const tmp2Result = tmp2(9969);
     defaultScheduledTime = tmp2Result.getDefaultScheduledTime();
   }
   tmp(obj2);
@@ -381,7 +381,7 @@ export function pickScheduledMessageTime(arg0) {
   intl = intl3.intl;
   const tmp = openSendTimeActionSheet;
   if (null != currentTimestamp) {
-    defaultScheduledTime = _modDef2170(currentTimestamp);
+    defaultScheduledTime = _modDef2174(currentTimestamp);
   } else {
     const tmp2Result = ScheduledMessageUtils;
     defaultScheduledTime = tmp2Result.getDefaultScheduledTime();
@@ -390,12 +390,12 @@ export function pickScheduledMessageTime(arg0) {
 }
 export function showScheduledMessagesModal() {
   obj = ModalActionCreatorsDefault;
-  obj.pushLazy(asyncRequire(9670, dependencyMap.paths), {}, "scheduled-messages-modal", { presentation: "modal" });
+  obj.pushLazy(asyncRequire(9971, dependencyMap.paths), {}, "scheduled-messages-modal", { presentation: "modal" });
 }
 export function openScheduledMessageEditContentModal(scheduledMessage) {
   obj = ModalActionCreatorsDefault;
   const obj2 = { scheduledMessage };
-  obj.pushLazy(asyncRequire(9698, dependencyMap.paths), obj2, "scheduled-message-edit-content", { presentation: "modal" });
+  obj.pushLazy(asyncRequire(10005, dependencyMap.paths), obj2, "scheduled-message-edit-content", { presentation: "modal" });
 }
 export function openRescheduleMessageActionSheet(scheduledMessageId, sendAtTimestamp, channelId) {
   let intl;
@@ -403,7 +403,7 @@ export function openRescheduleMessageActionSheet(scheduledMessageId, sendAtTimes
   obj = {
     key: "reschedule-message",
     title: intl.string(require("intl").t.jbdHj3),
-    startDate: _modDef2170(sendAtTimestamp),
+    startDate: _modDef2174(sendAtTimestamp),
     scheduledMessageId,
     onSelect(toISOString) {
       obj = { scheduledTimestamp: toISOString.toISOString() };

@@ -1,28 +1,28 @@
-// Module ID: 4935
-// Function ID: 4936
+// Module ID: 5020
+// Function ID: 5021
 // Name: DismissibleContentUtils
-// Dependencies: [32, 5, 1232, 4936, 4937, 4942, 4947, 1071, 4941, 4948, 11, 4931, 5155, 504, 4934, 572, 5760, 1257, 4938, 5761, 2]
+// Dependencies: [32, 5, 1233, 5021, 5022, 5027, 5032, 1071, 5026, 5033, 11, 5016, 5240, 504, 5019, 572, 10742, 1258, 5023, 15883, 2]
 // Exports: UNSAFE_addGuildDismissedContent, UNSAFE_addSnowflakeBoundGuildDismissedContent, UNSAFE_addTimeRecurringGuildDismissedContent, UNSAFE_isSingleUseGuildDismissibleContentDismissed, UNSAFE_isSnowflakeBoundGuildDismissibleContentDismissed, UNSAFE_isTimeRecurringGuildDismissibleContentDismissed, UNSAFE_removeGuildDismissedContent, UNSAFE_removeSnowflakeBoundGuildDismissedContent, UNSAFE_removeTimeRecurringGuildDismissedContent, getDismissedRecurringDismissibleContentState, getGuildNextNumTimesDismissed, isDismissibleContentBlockedByOverlay, isTimeRecurringDismissibleContentDismissed, isTimeRecurringSnowflakeBoundDismissibleContentDismissed, isVersionedDismissibleContentDismissed, markLatestVersionDismissibleContentAsDismissed, markSnowflakeBoundDismissibleContentAsDismissed, markTimeRecurringDismissibleContentAsDismissed, requestMarkDismissibleContentAsShown, useIsSingleUseGuildDismissibleContentDismissed
 
-// Module 4935 (DismissibleContentUtils)
+// Module 5020 (DismissibleContentUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4931 */;
-import dismissible_content from "dismissible_content" /* 4934 */;
-import DCFEventStore from "DCFEventStore" /* 4936 */;
-import DismissibleContentTypes from "DismissibleContentTypes" /* 4941 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4947 */;
-import VersionedDismissibleContentUtils from "VersionedDismissibleContentUtils" /* 4948 */;
-import NewUserDismissibleContentRegistry from "NewUserDismissibleContentRegistry" /* 5155 */;
-import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 5760 */;
-import trackDismissibleContentActioned from "trackDismissibleContentActioned" /* 5761 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5016 */;
+import dismissible_content from "dismissible_content" /* 5019 */;
+import DCFEventStore from "DCFEventStore" /* 5021 */;
+import DismissibleContentTypes from "DismissibleContentTypes" /* 5026 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
+import VersionedDismissibleContentUtils from "VersionedDismissibleContentUtils" /* 5033 */;
+import NewUserDismissibleContentRegistry from "NewUserDismissibleContentRegistry" /* 5240 */;
+import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 10742 */;
+import trackDismissibleContentActioned from "trackDismissibleContentActioned" /* 15883 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
-import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 4937 */;
-import DismissibleContentShownStateStore from "DismissibleContentShownStateStore" /* 4942 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
+import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5022 */;
+import DismissibleContentShownStateStore from "DismissibleContentShownStateStore" /* 5027 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -33,7 +33,7 @@ let c9;
 let metroImportAll;
 let tmp7;
 let unpackModuleId;
-const DismissibleContentFatigueConfig = tmp7(4938);
+const DismissibleContentFatigueConfig = tmp7(5023);
 function addVersionedDismissedContent(GUILD_POWERUP_NOTIFICATION, versionedDismissibleContentCurrentVersion, nextNumTimesDismissed) {
   let str;
   obj = { lastDismissedVersion: versionedDismissibleContentCurrentVersion, lastDismissedAtMs: str.toString(), lastDismissedObjectId: "0", numTimesDismissed: nextNumTimesDismissed };
@@ -606,7 +606,7 @@ export function isTimeRecurringDismissibleContentDismissed(id, cooldownConfig) {
       }
     }
     if (undefined === tmp5) {
-      return { isDismissed: false, lastDismissedAtMs: "isArray" };
+      return { isDismissed: false, lastDismissedAtMs: "t" };
     } else {
       let flag = true;
       if (null != cooldownConfig) {

@@ -1,11 +1,11 @@
-// Module ID: 8413
-// Function ID: 8414
+// Module ID: 12854
+// Function ID: 12855
 // Name: activityBookmarkUtils
-// Dependencies: [1381, 2]
+// Dependencies: [1382, 2]
 // Exports: extractActivityBookmarkParams, getLinkChannelId
 
-// Module 8413 (activityBookmarkUtils)
-import URLUtilsDefault from "URLUtils" /* 1381 */;
+// Module 12854 (activityBookmarkUtils)
+import URLUtilsDefault from "URLUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/applications/message_embed/utils/activityBookmarkUtils.tsx");

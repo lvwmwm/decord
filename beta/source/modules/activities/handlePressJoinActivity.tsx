@@ -1,22 +1,22 @@
-// Module ID: 10259
-// Function ID: 10260
+// Module ID: 14226
+// Function ID: 14227
 // Name: handlePressJoinActivity
-// Dependencies: [5, 2144, 4950, 4972, 5033, 1388, 5749, 4949, 10254, 10186, 6104, 1112, 7029, 6891, 10097, 10256, 2]
+// Dependencies: [5, 2147, 5035, 5057, 5118, 1389, 5392, 5034, 14223, 14162, 5615, 1113, 7611, 5850, 9886, 12163, 2]
 // Exports: maybeJoinEmbeddedActivity
 
-// Module 10259 (handlePressJoinActivity)
-import intl11 from "intl" /* 1112 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 6104 */;
-import showActivitiesInvalidPermissionsAlert from "showActivitiesInvalidPermissionsAlert" /* 10186 */;
-import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 10254 */;
+// Module 14226 (handlePressJoinActivity)
+import intl11 from "intl" /* 1113 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5615 */;
+import showActivitiesInvalidPermissionsAlert from "showActivitiesInvalidPermissionsAlert" /* 14162 */;
+import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 14223 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationRecord from "ApplicationRecord" /* 2144 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import PermissionStore from "PermissionStore" /* 5033 */;
-import UserStore from "UserStore" /* 1388 */;
-import VoiceStateStore from "VoiceStateStore" /* 5749 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
+import ApplicationRecord from "ApplicationRecord" /* 2147 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
+import UserStore from "UserStore" /* 1389 */;
+import VoiceStateStore from "VoiceStateStore" /* 5392 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
 import size from "module_2" /* 2 */;
 
 let application, currentUser;
@@ -46,36 +46,36 @@ function handlePressJoinActivity(arg0) {
     const obj2 = { title: intl9.string(intl11.t.PtobXW), body: intl10.string(intl11.t.UXoQTp), hideActionSheet: false };
     const show5 = AlertActionCreatorsDefault.show;
     AlertActionCreatorsDefault;
-    intl9 = tmp(1112).intl;
-    intl10 = tmp(1112).intl;
+    intl9 = tmp(1113).intl;
+    intl10 = tmp(1113).intl;
     show5(obj2);
   } else if (getEmbeddedActivityJoinability.EmbeddedActivityJoinability.ACTIVITY_NOT_SUPPORTED_ON_OS === embeddedActivityJoinability) {
     const obj3 = { title: intl7.string(intl11.t.PtobXW), body: intl8.string(intl11.t.uGDCcw), hideActionSheet: false };
     const show4 = AlertActionCreatorsDefault.show;
     AlertActionCreatorsDefault;
-    intl7 = tmp(1112).intl;
-    intl8 = tmp(1112).intl;
+    intl7 = tmp(1113).intl;
+    intl8 = tmp(1113).intl;
     show4(obj3);
   } else if (getEmbeddedActivityJoinability.EmbeddedActivityJoinability.ACTIVITY_AGE_GATED === embeddedActivityJoinability) {
     const obj4 = { title: intl5.string(intl11.t.PtobXW), body: intl6.string(intl11.t["4WuFRE"]), hideActionSheet: false };
     const show3 = AlertActionCreatorsDefault.show;
     AlertActionCreatorsDefault;
-    intl5 = tmp(1112).intl;
-    intl6 = tmp(1112).intl;
+    intl5 = tmp(1113).intl;
+    intl6 = tmp(1113).intl;
     show3(obj4);
   } else if (getEmbeddedActivityJoinability.EmbeddedActivityJoinability.CHANNEL_CONTENT_GATED === embeddedActivityJoinability) {
     const obj5 = { title: intl3.string(intl11.t.PtobXW), body: intl4.string(intl11.t.pKLV22), hideActionSheet: false };
     const show2 = AlertActionCreatorsDefault.show;
     AlertActionCreatorsDefault;
-    intl3 = tmp(1112).intl;
-    intl4 = tmp(1112).intl;
+    intl3 = tmp(1113).intl;
+    intl4 = tmp(1113).intl;
     show2(obj5);
   } else {
     obj = { title: intl.string(intl11.t.PtobXW), body: intl2.string(intl11.t.FUCQco), hideActionSheet: false };
     const show = AlertActionCreatorsDefault.show;
     AlertActionCreatorsDefault;
-    intl = tmp(1112).intl;
-    intl2 = tmp(1112).intl;
+    intl = tmp(1113).intl;
+    intl2 = tmp(1113).intl;
     show(obj);
   }
 }

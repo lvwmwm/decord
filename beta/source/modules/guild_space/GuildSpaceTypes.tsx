@@ -1,9 +1,9 @@
-// Module ID: 7644
-// Function ID: 7645
+// Module ID: 10585
+// Function ID: 10586
 // Name: GuildSpaceTypes
 // Dependencies: [2]
 
-// Module 7644 (GuildSpaceTypes)
+// Module 10585 (GuildSpaceTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_space/GuildSpaceTypes.tsx");

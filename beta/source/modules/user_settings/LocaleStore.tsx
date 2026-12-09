@@ -1,16 +1,16 @@
-// Module ID: 2190
-// Function ID: 2191
+// Module ID: 2195
+// Function ID: 2196
 // Name: LocaleStore
-// Dependencies: [5, 2191, 1232, 4912, 1112, 504, 572, 2]
+// Dependencies: [5, 2196, 1233, 4996, 1113, 504, 572, 2]
 
-// Module 2190 (LocaleStore)
+// Module 2195 (LocaleStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import intl from "intl" /* 1112 */;
-import IntlLoaderStore from "IntlLoaderStore" /* 2191 */;
-import DiscordNativeDefault from "DiscordNative" /* 4912 */;
+import intl from "intl" /* 1113 */;
+import IntlLoaderStore from "IntlLoaderStore" /* 2196 */;
+import DiscordNativeDefault from "DiscordNative" /* 4996 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3;

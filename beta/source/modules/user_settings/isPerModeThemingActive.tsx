@@ -1,13 +1,13 @@
-// Module ID: 5160
-// Function ID: 5161
+// Module ID: 5245
+// Function ID: 5246
 // Name: isPerModeThemingActive
-// Dependencies: [1192, 1194, 1195, 2]
+// Dependencies: [1193, 1195, 1196, 2]
 // Exports: isPerModeThemingActive
 
-// Module 5160 (isPerModeThemingActive)
-import ThemeConstants from "ThemeConstants" /* 1195 */;
-import ThemeStore from "ThemeStore" /* 1192 */;
-import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1194 */;
+// Module 5245 (isPerModeThemingActive)
+import ThemeConstants from "ThemeConstants" /* 1196 */;
+import ThemeStore from "ThemeStore" /* 1193 */;
+import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
 import size from "module_2" /* 2 */;
 
 const SystemThemeState = ThemeConstants.SystemThemeState;

@@ -1,13 +1,13 @@
-// Module ID: 15002
-// Function ID: 15003
+// Module ID: 15712
+// Function ID: 15713
 // Name: getActivityChannelId
-// Dependencies: [4954, 4950, 5749, 2]
+// Dependencies: [5039, 5035, 5392, 2]
 // Exports: default
 
-// Module 15002 (getActivityChannelId)
-import ChannelRecord from "ChannelRecord" /* 4954 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import VoiceStateStore from "VoiceStateStore" /* 5749 */;
+// Module 15712 (getActivityChannelId)
+import ChannelRecord from "ChannelRecord" /* 5039 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import VoiceStateStore from "VoiceStateStore" /* 5392 */;
 import size from "module_2" /* 2 */;
 
 const isTextChannel = ChannelRecord.isTextChannel;

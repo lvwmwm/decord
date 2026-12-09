@@ -1,14 +1,14 @@
-// Module ID: 17650
-// Function ID: 17651
+// Module ID: 18005
+// Function ID: 18006
 // Name: SafetyPrivacyPolicySetting
-// Dependencies: [9614, 1071, 5780, 12030, 1112, 2]
+// Dependencies: [8417, 1071, 5896, 11776, 1113, 2]
 
-// Module 17650 (SafetyPrivacyPolicySetting)
+// Module 18005 (SafetyPrivacyPolicySetting)
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1112 */;
-import LinkingDefault from "Linking" /* 5780 */;
-import SettingsConstants from "SettingsConstants" /* 9614 */;
-import SettingBuilders from "SettingBuilders" /* 12030 */;
+import intl2 from "intl" /* 1113 */;
+import LinkingDefault from "Linking" /* 5896 */;
+import SettingsConstants from "SettingsConstants" /* 8417 */;
+import SettingBuilders from "SettingBuilders" /* 11776 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

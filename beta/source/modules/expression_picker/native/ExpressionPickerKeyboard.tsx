@@ -1,15 +1,15 @@
-// Module ID: 18707
-// Function ID: 18708
+// Module ID: 19066
+// Function ID: 19067
 // Name: ExpressionPickerKeyboard
-// Dependencies: [32, 19, 13067, 21, 1655, 5331, 13468, 2020, 1628, 5288, 11878, 5162, 13109, 10862, 2]
+// Dependencies: [32, 19, 12911, 21, 1658, 5691, 13328, 2023, 1631, 5775, 11615, 5247, 12963, 11009, 2]
 
-// Module 18707 (ExpressionPickerKeyboard)
+// Module 19066 (ExpressionPickerKeyboard)
 import Fragment from "Fragment" /* 21 */;
-import KeyboardTypes from "KeyboardTypes" /* 1628 */;
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2020 */;
-import native from "native" /* 5162 */;
-import PortalKeyboardConstants from "PortalKeyboardConstants" /* 13067 */;
-import getEmojiTextDefault from "getEmojiText" /* 13468 */;
+import KeyboardTypes from "KeyboardTypes" /* 1631 */;
+import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2023 */;
+import native from "native" /* 5247 */;
+import PortalKeyboardConstants from "PortalKeyboardConstants" /* 12911 */;
+import getEmojiTextDefault from "getEmojiText" /* 13328 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -72,11 +72,14 @@ const memoResult = react.memo(function ExpressionPickerKeyboard(chatInputRef) {
   const items3 = [chatInputRef];
   const callback2 = isScreenReaderEnabled.useCallback((sticker) => {
     const current = chatInputRef.current;
-    current.handleSelectSticker(sticker);
     const current2 = chatInputRef.current;
+    const handleSelectStickerResult = current.handleSelectSticker(sticker);
     current2.openSystemKeyboard();
-    const current3 = chatInputRef.current;
-    current3.setText("");
+    const tmp = chatInputRef;
+    if (handleSelectStickerResult) {
+      const current3 = tmp.current;
+      current3.setText("");
+    }
   }, items2);
   const callback3 = isScreenReaderEnabled.useCallback(() => {
     const current = chatInputRef.current;

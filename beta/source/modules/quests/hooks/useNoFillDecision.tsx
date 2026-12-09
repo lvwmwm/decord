@@ -1,14 +1,14 @@
-// Module ID: 16885
-// Function ID: 16886
+// Module ID: 17244
+// Function ID: 17245
 // Name: useNoFillDecision
-// Dependencies: [32, 19, 8421, 8433, 16886, 504, 9953, 2]
+// Dependencies: [32, 19, 9660, 9626, 504, 9651, 2]
 // Exports: default
 
-// Module 16885 (useNoFillDecision)
+// Module 17244 (useNoFillDecision)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 8421 */;
-import QuestStore from "QuestStore" /* 8433 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 9660 */;
+import QuestStore from "QuestStore" /* 9626 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -16,24 +16,22 @@ let _require;
 
 const result = size.fileFinishedImporting("modules/quests/hooks/useNoFillDecision.tsx");
 
-export default function useNoFillDecision(arg0, location) {
+export default function useNoFillDecision(arg0) {
   let closure_0;
   let closure_2;
   let first;
   let stateFromStores;
   _require = arg0;
-  const tmp = dependencyMap;
-  const obj = stateFromStores(16886);
-  const obj2 = { location };
-  const enableNoFill = obj.useConfig(obj2).enableNoFill;
+  const tmp = _require;
   const items = [AdDeliveryStore];
   const items1 = [arg0];
-  const obj3 = require("get initialized");
-  stateFromStores = obj3.useStateFromStores(items, () => AdDeliveryStore.getNoFillForPlacement(closure_0), items1);
+  const obj = require("get initialized");
+  const tmp2 = stateFromStores;
+  stateFromStores = obj.useStateFromStores(items, () => AdDeliveryStore.getNoFillForPlacement(closure_0), items1);
   const items2 = [QuestStore];
-  const obj4 = require("get initialized");
-  const stateFromStores1 = obj4.useStateFromStores(items2, () => null != QuestStore.questEnrollmentBlockedUntil);
-  [first, dependencyMap] = react.useState(null);
+  const obj2 = require("get initialized");
+  const stateFromStores1 = obj2.useStateFromStores(items2, () => null != QuestStore.questEnrollmentBlockedUntil);
+  [first, _slicedToArray] = react.useState(null);
   const items3 = [stateFromStores];
   const effect = react.useEffect(() => {
     let decisionId;
@@ -47,19 +45,15 @@ export default function useNoFillDecision(arg0, location) {
     }
   }, items3);
   let tmp8 = null;
-  const tmp2 = _require;
-  if (enableNoFill) {
+  if (null != stateFromStores) {
     tmp8 = null;
-    if (null != stateFromStores) {
+    if (stateFromStores.decisionId !== first) {
       tmp8 = null;
-      if (stateFromStores.decisionId !== first) {
+      const tmpResult = tmp(tmp2[5]);
+      if (tmpResult.getIsEligibleForQuests()) {
         tmp8 = null;
-        const tmp2Result = tmp2(9953);
-        if (tmp2Result.getIsEligibleForQuests()) {
-          tmp8 = null;
-          if (!stateFromStores1) {
-            tmp8 = stateFromStores;
-          }
+        if (!stateFromStores1) {
+          tmp8 = stateFromStores;
         }
       }
     }

@@ -1,15 +1,15 @@
-// Module ID: 10320
-// Function ID: 10321
+// Module ID: 14282
+// Function ID: 14283
 // Name: ModeratorStartStageView
-// Dependencies: [32, 19, 4972, 21, 504, 8522, 10321, 8530, 8671, 10322, 8525, 10323, 1112, 10353, 10354, 2]
+// Dependencies: [32, 19, 5057, 21, 504, 9067, 14283, 9075, 9206, 14284, 9070, 14285, 1113, 14303, 14304, 2]
 // Exports: default
 
-// Module 10320 (ModeratorStartStageView)
-import useCanCreateAnEventDefault from "useCanCreateAnEvent" /* 8671 */;
-import useCurrentUserStageRolesDefault from "useCurrentUserStageRoles" /* 10321 */;
+// Module 14282 (ModeratorStartStageView)
+import useCanCreateAnEventDefault from "useCanCreateAnEvent" /* 9206 */;
+import useCurrentUserStageRolesDefault from "useCurrentUserStageRoles" /* 14283 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4972 */;
+import GuildStore from "GuildStore" /* 5057 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -17,7 +17,7 @@ let hasOwnProperty;
 let metroImportDefault;
 let metroRequire;
 let tmp5;
-const StageViewWithPromptsDefault = tmp5(10323);
+const StageViewWithPromptsDefault = tmp5(14285);
 ({ jsx: hasOwnProperty, Fragment: metroRequire, jsxs: metroImportDefault } = Fragment);
 const result = size.fileFinishedImporting("modules/stage_channels/native/components/ModeratorStartStageView.tsx");
 
@@ -34,22 +34,22 @@ export default function ModeratorStartStageView(channel) {
   const items1 = [guild_id];
   const obj = guild_id(504);
   const stateFromStores = obj.useStateFromStores(items, () => GuildStore.getGuild(guild_id), items1);
-  const obj2 = guild_id(8522);
+  const obj2 = guild_id(9067);
   const first = _slicedToArray(obj2.useGuildChannelScheduledEvents(channel.id), 1)[0];
   const moderator = useCurrentUserStageRolesDefault(channel.id, true).moderator;
-  const obj3 = guild_id(8530);
+  const obj3 = guild_id(9075);
   const canManageGuildEventResult = obj3.useManageResourcePermissions(channel).canManageGuildEvent(first);
   const tmp7 = useCanCreateAnEventDefault(guild_id);
-  const obj4 = guild_id(10322);
+  const obj4 = guild_id(14284);
   const isLive = obj4.useStageChannelStartEvent(channel.id).isLive;
-  const obj5 = guild_id(8525);
+  const obj5 = guild_id(9070);
   const nextRecurrenceIdInEvent = obj5.getNextRecurrenceIdInEvent(first);
   let tmp10Result6 = null;
   if (null != stateFromStores) {
-    const obj6 = { title: intl.string(guild_id(1112).t.QGnDLs), body: intl2.string(guild_id(1112).t["s/uXzq"]), children: tmp12(tmp13, obj10) };
+    const obj6 = { title: intl.string(guild_id(1113).t.QGnDLs), body: intl2.string(guild_id(1113).t["s/uXzq"]), children: tmp12(tmp13, obj10) };
     const tmp5Result = StageViewWithPromptsDefault;
-    intl = tmp(1112).intl;
-    intl2 = tmp(1112).intl;
+    intl = tmp(1113).intl;
+    intl2 = tmp(1113).intl;
     let tmp10Result = null;
     tmp12 = closure_7;
     tmp13 = closure_6;
@@ -57,25 +57,25 @@ export default function ModeratorStartStageView(channel) {
       tmp10Result = null;
       if (null != first) {
         const obj7 = { channel, event: first, isLive, guild: stateFromStores, recurrenceId: nextRecurrenceIdInEvent };
-        tmp10Result = tmp10(tmp(10353).StartEventPrompt, obj7);
+        tmp10Result = tmp10(tmp(14303).StartEventPrompt, obj7);
       }
     }
     const items2 = [tmp10Result, , , ];
     let tmp10Result4 = null;
     if (moderator) {
       const obj8 = { channel, isLive };
-      tmp10Result4 = tmp10(tmp(10354).StartStagePrompt, obj8);
+      tmp10Result4 = tmp10(tmp(14304).StartStagePrompt, obj8);
     }
     items2[1] = tmp10Result4;
     let tmp10Result5 = null;
     if (tmp7) {
       const obj9 = { channel, isLive, guild: stateFromStores };
-      tmp10Result5 = tmp10(tmp(10353).ScheduleEventPrompt, obj9);
+      tmp10Result5 = tmp10(tmp(14303).ScheduleEventPrompt, obj9);
     }
     obj10 = { children: items2 };
     items2[2] = tmp10Result5;
     const obj11 = { onContinue: onSkip };
-    items2[3] = closure_5(guild_id(10354).ContinueToStagePrompt, obj11);
+    items2[3] = closure_5(guild_id(14304).ContinueToStagePrompt, obj11);
     tmp10Result6 = tmp10(tmp5Result, obj6);
   }
   return tmp10Result6;

@@ -1,16 +1,16 @@
-// Module ID: 11642
-// Function ID: 11643
+// Module ID: 13842
+// Function ID: 13843
 // Name: OrbCheckoutAmountTag
-// Dependencies: [17, 21, 5101, 575, 9524, 5692, 1112, 2]
+// Dependencies: [17, 21, 5186, 575, 8692, 5708, 1113, 2]
 // Exports: default
 
-// Module 11642 (OrbCheckoutAmountTag)
+// Module 13842 (OrbCheckoutAmountTag)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import OrbsIcon from "OrbsIcon" /* 9524 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import OrbsIcon from "OrbsIcon" /* 8692 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -38,12 +38,12 @@ export default function OrbCheckoutAmountTag(orbAmount) {
   const tmp3 = View;
   const tmp4 = _false;
   if (null == orbAmount) {
-    const intl2 = tmp5(1112).intl;
-    stringResult = intl2.string(tmp5(1112).t.pfChQr);
+    const intl2 = tmp5(1113).intl;
+    stringResult = intl2.string(tmp5(1113).t.pfChQr);
   } else {
-    const intl = tmp5(1112).intl;
+    const intl = tmp5(1113).intl;
     const obj3 = { orbAmount };
-    stringResult = intl.formatToPlainString(tmp5(1112).t.W4DfeF, obj3);
+    stringResult = intl.formatToPlainString(tmp5(1113).t.W4DfeF, obj3);
   }
   const obj4 = { variant: "body-md/semibold", accessibilityLabel: stringResult, children: str };
   str = "--";

@@ -1,12 +1,12 @@
-// Module ID: 19762
-// Function ID: 19763
+// Module ID: 20135
+// Function ID: 20136
 // Name: CommonTriggerPointManager
-// Dependencies: [7533, 19763, 19330, 2]
+// Dependencies: [7563, 20136, 19690, 2]
 
-// Module 19762 (CommonTriggerPointManager)
-import OpenUserSettingsTriggerPoint2 from "OpenUserSettingsTriggerPoint" /* 19330 */;
-import VoiceCallTriggerPoint2 from "VoiceCallTriggerPoint" /* 19763 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
+// Module 20135 (CommonTriggerPointManager)
+import OpenUserSettingsTriggerPoint2 from "OpenUserSettingsTriggerPoint" /* 19690 */;
+import VoiceCallTriggerPoint2 from "VoiceCallTriggerPoint" /* 20136 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
 import size from "module_2" /* 2 */;
 
 class CommonTriggerPointManager extends AutomaticLifecycleManager {

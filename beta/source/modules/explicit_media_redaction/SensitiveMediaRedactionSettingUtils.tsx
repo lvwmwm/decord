@@ -1,12 +1,12 @@
-// Module ID: 8266
-// Function ID: 8267
+// Module ID: 8272
+// Function ID: 8273
 // Name: SensitiveMediaRedactionSettingUtils
-// Dependencies: [1196, 12, 2]
+// Dependencies: [1197, 12, 2]
 // Exports: areSettingsEqual, getShouldObscureForSetting
 
-// Module 8266 (SensitiveMediaRedactionSettingUtils)
+// Module 8272 (SensitiveMediaRedactionSettingUtils)
 import _mod12 from "module_12" /* 12 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/explicit_media_redaction/SensitiveMediaRedactionSettingUtils.tsx");

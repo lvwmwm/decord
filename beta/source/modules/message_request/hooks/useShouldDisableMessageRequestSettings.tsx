@@ -1,13 +1,13 @@
-// Module ID: 17654
-// Function ID: 17655
+// Module ID: 18009
+// Function ID: 18010
 // Name: useShouldDisableMessageRequestSettings
-// Dependencies: [6883, 5763, 5771, 2]
+// Dependencies: [5834, 5847, 8271, 2]
 // Exports: useShouldDisableMessageRequestSettings
 
-// Module 17654 (useShouldDisableMessageRequestSettings)
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5763 */;
-import SettingsDefaultFeature from "SettingsDefaultFeature" /* 5771 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 6883 */;
+// Module 18009 (useShouldDisableMessageRequestSettings)
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5834 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5847 */;
+import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8271 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/message_request/hooks/useShouldDisableMessageRequestSettings.tsx");

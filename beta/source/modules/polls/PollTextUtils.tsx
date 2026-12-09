@@ -1,12 +1,12 @@
-// Module ID: 12297
-// Function ID: 12298
+// Module ID: 8498
+// Function ID: 8499
 // Name: PollTextUtils
-// Dependencies: [7125, 7237, 2]
+// Dependencies: [6667, 6794, 2]
 // Exports: getPollPlainText
 
-// Module 12297 (PollTextUtils)
-import MarkupUtilsDefault from "MarkupUtils" /* 7125 */;
-import markup_MarkupParser from "markup/MarkupParser" /* 7237 */;
+// Module 8498 (PollTextUtils)
+import MarkupUtilsDefault from "MarkupUtils" /* 6667 */;
+import markup_MarkupParser from "markup/MarkupParser" /* 6794 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/polls/PollTextUtils.tsx");
@@ -18,6 +18,11 @@ export function getPollPlainText(questionText) {
   obj2.walkAst(parsePollToASTResult, (type) => {
     if ("timestamp" === type.type) {
       type.content = type.formatted;
+    } else {
+      const tmp = "emoji" === type.type && typeof type.surrogate === "string";
+      if (tmp) {
+        type.content = type.surrogate;
+      }
     }
   });
   const obj3 = markup_MarkupParser;

@@ -1,10 +1,10 @@
 // Module ID: 2834
 // Function ID: 2835
 // Name: AssetRegistry
-// Dependencies: [1118]
+// Dependencies: [1119]
 
 // Module 2834 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1118 */;
+import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/guild_settings/discovery/web", scales: [1], hash: "94306b69d4faf0f478351808640b1a83", name: "GuildSettingsDiscoveryLandingPage.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9ndWlsZF9zZXR0aW5ncy9kaXNjb3Zlcnkvd2Vi", scales: [1], hash: "cbda9bbd34831c589f696ecca4f8428f", name: "sv-SE.messages.cbda9bbd34831c589f696ecca4f8428f.compiled.messages", type: "jsona" });

@@ -1,12 +1,12 @@
-// Module ID: 7364
-// Function ID: 7365
+// Module ID: 7267
+// Function ID: 7268
 // Name: PhoneStore
-// Dependencies: [5765, 504, 572, 2]
+// Dependencies: [5836, 504, 572, 2]
 
-// Module 7364 (PhoneStore)
+// Module 7267 (PhoneStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import CountryCodeUtils from "CountryCodeUtils" /* 5765 */;
+import CountryCodeUtils from "CountryCodeUtils" /* 5836 */;
 import size from "module_2" /* 2 */;
 
 function handleSetLocationMetadata(countryCode) {

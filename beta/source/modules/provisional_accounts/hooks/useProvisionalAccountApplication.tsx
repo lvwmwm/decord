@@ -1,11 +1,11 @@
-// Module ID: 13696
-// Function ID: 13697
+// Module ID: 13559
+// Function ID: 13560
 // Name: useProvisionalAccountApplication
-// Dependencies: [8380, 504, 7573, 2]
+// Dependencies: [9746, 504, 7616, 2]
 // Exports: default
 
-// Module 13696 (useProvisionalAccountApplication)
-import GameRelationshipStore from "GameRelationshipStore" /* 8380 */;
+// Module 13559 (useProvisionalAccountApplication)
+import GameRelationshipStore from "GameRelationshipStore" /* 9746 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

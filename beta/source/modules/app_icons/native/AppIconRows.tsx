@@ -1,24 +1,24 @@
-// Module ID: 17222
-// Function ID: 17223
+// Module ID: 17580
+// Function ID: 17581
 // Name: AppIconRows
-// Dependencies: [32, 19, 17, 1388, 21, 5101, 5127, 6198, 1112, 17223, 13968, 504, 2110, 5129, 17224, 2]
+// Dependencies: [32, 19, 17, 1389, 21, 5186, 5212, 6891, 1113, 17581, 13995, 504, 2113, 5214, 17582, 2]
 // Exports: default
 
-// Module 17222 (AppIconRows)
+// Module 17580 (AppIconRows)
 import react_native from "react-native" /* 17 */;
 import react2 from "react" /* 19 */;
 import get_initialized from "get initialized" /* 504 */;
-import intl4 from "intl" /* 1112 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2110 */;
-import AppIconTypes from "AppIconTypes" /* 5127 */;
-import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5129 */;
-import AppIconUtils from "AppIconUtils" /* 13968 */;
-import AppIconRowDefault from "AppIconRow" /* 17223 */;
-import HexagonCampaignAppIconSectionDefault from "HexagonCampaignAppIconSection" /* 17224 */;
+import intl4 from "intl" /* 1113 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
+import AppIconTypes from "AppIconTypes" /* 5212 */;
+import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5214 */;
+import AppIconUtils from "AppIconUtils" /* 13995 */;
+import AppIconRowDefault from "AppIconRow" /* 17581 */;
+import HexagonCampaignAppIconSectionDefault from "HexagonCampaignAppIconSection" /* 17582 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const react = react2;
@@ -56,7 +56,7 @@ function BackwardsCompatibleAppIconRows(arg0) {
     obj2 = {
       title: merged.title,
       accessibilityRole: "radiogroup",
-      accessibilityLabel: intl.string(merged(1112).t.N4YDao),
+      accessibilityLabel: intl.string(merged(1113).t.N4YDao),
       hasIcons: true,
       children: icons.map((id) => {
           AppIconRowDefault;
@@ -65,8 +65,8 @@ function BackwardsCompatibleAppIconRows(arg0) {
         })
     };
     onLongPress(react.useState(false), 2);
-    TableRowGroup = merged(6198).TableRowGroup;
-    intl = merged(1112).intl;
+    TableRowGroup = merged(6891).TableRowGroup;
+    intl = merged(1113).intl;
     return closure_8(View, obj);
   }
 }
@@ -104,11 +104,11 @@ export default function AppIconRows(onSelect) {
     return !result && !id.isHidden;
   });
   if (someResult) {
-    const intl2 = tmp2(1112).intl;
-    stringResult = intl2.string(tmp2(1112).t.w9v0yp);
+    const intl2 = tmp2(1113).intl;
+    stringResult = intl2.string(tmp2(1113).t.w9v0yp);
   } else if (found.length > 0) {
-    const intl = tmp2(1112).intl;
-    stringResult = intl.string(tmp2(1112).t.Ipxkog);
+    const intl = tmp2(1113).intl;
+    stringResult = intl.string(tmp2(1113).t.Ipxkog);
   }
   let tmp12 = null;
   const tmp10 = authStore;
@@ -122,7 +122,7 @@ export default function AppIconRows(onSelect) {
   let tmp16 = null;
   if (found.length > 0) {
     const obj5 = { hasNitro: isPremiumResult, icons: found, currentAppIcon, title: intl3.string(intl4.t.anqaFd), onSelect };
-    intl3 = tmp2(1112).intl;
+    intl3 = tmp2(1113).intl;
     tmp16 = metroImportAll(BackwardsCompatibleAppIconRows, obj5);
   }
   items1[1] = tmp16;

@@ -1,0 +1,11 @@
+// Module ID: 20375
+// Function ID: 20376
+// Dependencies: [2]
+
+// Module 20375
+import size from "module_2" /* 2 */;
+
+const result = size.fileFinishedImporting("../discord_assets/assets/images/native/guild_settings/overview/asset_gradient-2x.png.js");
+
+export default "https://cdn.discordapp.com/assets/content/7e2c0e9fd8545697bce207e61616b8b14ce7bd3177d77732768dbfee3b534435.png";
+export const metadata = { fileBytes: 116177 };

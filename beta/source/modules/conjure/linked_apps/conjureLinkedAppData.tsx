@@ -1,12 +1,12 @@
-// Module ID: 18618
-// Function ID: 18619
+// Module ID: 18984
+// Function ID: 18985
 // Name: conjureLinkedAppData
-// Dependencies: [4284, 1112, 2]
+// Dependencies: [4338, 1113, 2]
 // Exports: linkedAppCallerSides, linkedAppChatAria, linkedAppChatData, linkedAppDataSummary, linkedAppHeaderAria, linkedAppPurpose, linkedAppSettings, linkedAppTargetSides
 
-// Module 18618 (conjureLinkedAppData)
-import intl6 from "intl" /* 1112 */;
-import _modDef4284 from "module_4284" /* 4284 */;
+// Module 18984 (conjureLinkedAppData)
+import intl6 from "intl" /* 1113 */;
+import _modDef4338 from "module_4338" /* 4338 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -19,7 +19,7 @@ function settingOption(targetLive, data, arg2, arg3) {
     if (!targetLive.targetLive) {
       const intl = intl6.intl;
       obj = { target: targetLive.target };
-      formatToPlainStringResult = intl.formatToPlainString(_modDef4284.GNcOoY, obj);
+      formatToPlainStringResult = intl.formatToPlainString(_modDef4338.GNcOoY, obj);
     }
     obj2 = { data, label: intl3.string(obj[data]), description: formatToPlainStringResult, disabled: tmp13 };
     intl3 = intl6.intl;
@@ -30,19 +30,19 @@ function settingOption(targetLive, data, arg2, arg3) {
     if ("preview" === data) {
       if (targetLive.callerLiveOnVibeyard) {
         const intl2 = intl6.intl;
-        stringResult = intl2.string(_modDef4284.bSQXpN);
+        stringResult = intl2.string(_modDef4338.bSQXpN);
       }
     }
   }
   formatToPlainStringResult = stringResult;
 }
-let obj = { live: _modDef4284.MLa86y, preview: _modDef4284["6uafcy"] };
-let obj2 = { live: _modDef4284["PeX+1n"], preview: _modDef4284["Gtd/KL"] };
-let obj3 = { gets: _modDef4284.aiHmSc, sends: _modDef4284.i1D8eM, both: _modDef4284.QEIP5j };
+let obj = { live: _modDef4338.MLa86y, preview: _modDef4338["6uafcy"] };
+let obj2 = { live: _modDef4338["PeX+1n"], preview: _modDef4338["Gtd/KL"] };
+let obj3 = { gets: _modDef4338.aiHmSc, sends: _modDef4338.i1D8eM, both: _modDef4338.QEIP5j };
 const result = size.fileFinishedImporting("modules/conjure/linked_apps/conjureLinkedAppData.tsx");
 
-export function linkedAppCallerSides(project_id, has_preview) {
-  return { caller: project_id.names[has_preview.project_id], target: project_id.name, targetLive: project_id.live, targetHasPreview: project_id.hasPreview, callerHasPreview: false !== has_preview.has_preview, callerLiveOnVibeyard: true === has_preview.live_on_vibeyard };
+export function linkedAppCallerSides(project_id, callerHasPreview) {
+  return { caller: project_id.names[callerHasPreview.project_id], target: project_id.name, targetLive: project_id.live, targetHasPreview: project_id.hasPreview, callerHasPreview: callerHasPreview.has_preview, callerLiveOnVibeyard: true === callerHasPreview.live_on_vibeyard };
 }
 export function linkedAppTargetSides(project_id, live) {
   return { caller: project_id.name, target: project_id.names[live.project_id], targetLive: live.live, targetHasPreview: live.has_preview, callerHasPreview: project_id.hasPreview, callerLiveOnVibeyard: false };
@@ -56,7 +56,7 @@ export function linkedAppChatData(targetHasPreview, build) {
     obj2 = { target: targetHasPreview.target };
     let str = "preview";
     if ("preview" === build) {
-      obj3 = { sentence: intl5.formatToPlainString(_modDef4284.Q0D9Ie, obj2), options: [] };
+      obj3 = { sentence: intl5.formatToPlainString(_modDef4338.Q0D9Ie, obj2), options: [] };
       intl5 = intl6.intl;
       return obj3;
     } else if (targetHasPreview.callerHasPreview) {
@@ -68,17 +68,17 @@ export function linkedAppChatData(targetHasPreview, build) {
       const intl2 = intl6.intl;
       const formatToPlainString = intl2.formatToPlainString;
       if ("live" === str) {
-        FKHnHv = _modDef4284["9iFuxr"];
+        FKHnHv = _modDef4338["9iFuxr"];
       } else {
-        FKHnHv = _modDef4284.FKHnHv;
+        FKHnHv = _modDef4338.FKHnHv;
       }
       const obj4 = { sentence: formatToPlainString(FKHnHv, obj2), options: null };
       if (targetHasPreview.targetLive) {
         const obj5 = { build: "published", label: intl3.string(obj.live) };
-        intl3 = tmp5(1112).intl;
+        intl3 = tmp5(1113).intl;
         const items = [obj5, ];
         const obj6 = { build: "auto", label: intl4.string(obj.preview) };
-        intl4 = tmp5(1112).intl;
+        intl4 = tmp5(1113).intl;
         items[1] = obj6;
         obj4.options = items;
         tmp9 = obj4;
@@ -88,7 +88,7 @@ export function linkedAppChatData(targetHasPreview, build) {
       }
       return tmp9;
     } else {
-      const obj7 = { sentence: intl.formatToPlainString(_modDef4284.QhPlAe, obj2), options: [] };
+      const obj7 = { sentence: intl.formatToPlainString(_modDef4338.QhPlAe, obj2), options: [] };
       intl = intl6.intl;
       return obj7;
     }
@@ -118,7 +118,7 @@ export function linkedAppSettings(targetHasPreview, build) {
     const intl = require("intl").intl;
     const formatToPlainString = intl.formatToPlainString;
     const callerHasPreview = targetHasPreview.callerHasPreview;
-    const tmp5 = require("module_4284");
+    const tmp5 = require("module_4338");
     if (callerHasPreview) {
       YbEDjJ = tmp5.zxQdoh;
       tmp6 = tmp4;
@@ -201,7 +201,7 @@ export function linkedAppDataSummary(linkedAppTargetSidesResult, build) {
     const callerHasPreview = linkedAppTargetSidesResult.callerHasPreview;
     const intl = intl6.intl;
     const formatToPlainString = intl.formatToPlainString;
-    const tmp6 = _modDef4284;
+    const tmp6 = _modDef4338;
     if (callerHasPreview) {
       obj2 = { caller: linkedAppTargetSidesResult.caller, preview: intl3.string(obj2[str5]), live: intl4.string(tmp9[str6]) };
       str5 = "preview";
@@ -209,13 +209,13 @@ export function linkedAppDataSummary(linkedAppTargetSidesResult, build) {
       if ("published" === build) {
         str5 = "live";
       }
-      intl3 = tmp3(1112).intl;
+      intl3 = tmp3(1113).intl;
       str6 = "live";
       tmp9 = obj2;
       if ("preview" === build) {
         str6 = "preview";
       }
-      intl4 = tmp3(1112).intl;
+      intl4 = tmp3(1113).intl;
       formatToPlainStringResult = formatToPlainString(MZuPO3, obj2);
     } else {
       obj = { caller: linkedAppTargetSidesResult.caller, live: intl2.string(obj2[str]) };
@@ -224,7 +224,7 @@ export function linkedAppDataSummary(linkedAppTargetSidesResult, build) {
       if ("preview" === build) {
         str = "preview";
       }
-      intl2 = tmp3(1112).intl;
+      intl2 = tmp3(1113).intl;
       formatToPlainStringResult = formatToPlainString(Tt5ih9, obj);
     }
     return formatToPlainStringResult;
@@ -253,7 +253,7 @@ export function linkedAppHeaderAria(caller, flow) {
   const intl = intl6.intl;
   const formatToPlainString = intl.formatToPlainString;
   if (null == flow) {
-    tkCyiM = _modDef4284.tkCyiM;
+    tkCyiM = _modDef4338.tkCyiM;
   } else {
     tkCyiM = obj3[flow];
   }
@@ -263,5 +263,5 @@ export function linkedAppHeaderAria(caller, flow) {
 export function linkedAppChatAria(caller) {
   const intl = intl6.intl;
   obj = { caller: caller.caller, target: caller.target };
-  return intl.formatToPlainString(_modDef4284.rCqv8t, obj);
+  return intl.formatToPlainString(_modDef4338.rCqv8t, obj);
 }

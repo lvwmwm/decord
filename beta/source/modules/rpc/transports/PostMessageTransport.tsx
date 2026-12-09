@@ -1,20 +1,20 @@
-// Module ID: 10274
-// Function ID: 10275
+// Module ID: 14241
+// Function ID: 14242
 // Name: PostMessageTransport
-// Dependencies: [5, 32, 4949, 6994, 5855, 1071, 6995, 1088, 10275, 568, 1107, 1257, 5022, 7702, 7745, 7743, 6996, 10276, 7746, 6997, 7698, 2121, 10278, 10279, 2]
+// Dependencies: [5, 32, 5034, 5381, 5866, 1071, 5382, 1088, 14242, 568, 1108, 1258, 5107, 7733, 7781, 7779, 5388, 14243, 7782, 5389, 7729, 2124, 14245, 14246, 2]
 
-// Module 10274 (PostMessageTransport)
+// Module 14241 (PostMessageTransport)
 import _mod568 from "module_568" /* 568 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import FramesConstants from "FramesConstants" /* 6995 */;
-import RPCErrorDefault from "RPCError" /* 7702 */;
-import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 7745 */;
-import RPCOpcodesDefault from "RPCOpcodes" /* 10275 */;
+import FramesConstants from "FramesConstants" /* 5382 */;
+import RPCErrorDefault from "RPCError" /* 7733 */;
+import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 7781 */;
+import RPCOpcodesDefault from "RPCOpcodes" /* 14242 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
-import FramesStore from "FramesStore" /* 6994 */;
-import Constants_mod from "Constants" /* 5855 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
+import FramesStore from "FramesStore" /* 5381 */;
+import Constants_mod from "Constants" /* 5866 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -262,9 +262,9 @@ class PostMessageTransport extends EventEmitter {
                       const self5 = this;
                       const self6 = this;
                       const obj9 = { closeCode: closure_1_11.CLOSE_UNSUPPORTED };
-                      const tmp112 = closure_1(postMessageToRPCClient[13]);
-                      const tmp1122 = new tmp112(obj9, "Failed to build embedded context for iframe ID " + frame_id);
-                      throw tmp1122;
+                      const tmp114 = closure_1(postMessageToRPCClient[13]);
+                      const tmp1142 = new tmp114(obj9, "Failed to build embedded context for iframe ID " + frame_id);
+                      throw tmp1142;
                     } else {
                       if (null != closure_4.sdk_version) {
                         const obj10 = { application_id: closure_4.client_id, sdk_version: closure_4.sdk_version };
@@ -299,9 +299,9 @@ class PostMessageTransport extends EventEmitter {
                 const self7 = this;
                 const self8 = this;
                 const obj13 = { closeCode: closure_1_11.CLOSE_UNSUPPORTED };
-                const tmp126 = closure_1(postMessageToRPCClient[13]);
-                const tmp1262 = new tmp126(obj13, "Unrecognized iframe ID " + frame_id);
-                throw tmp1262;
+                const tmp128 = closure_1(postMessageToRPCClient[13]);
+                const tmp1282 = new tmp128(obj13, "Unrecognized iframe ID " + frame_id);
+                throw tmp1282;
               }
             } else if (2 === c8) {
               c7 = 0;
@@ -309,8 +309,8 @@ class PostMessageTransport extends EventEmitter {
               const self3 = this;
               const self4 = this;
               const obj14 = { closeCode: closure_1_11.CLOSE_UNSUPPORTED };
-              const tmp72 = new closure_1(postMessageToRPCClient[13])(obj14, closure_9.message);
-              throw tmp72;
+              const tmp74 = new closure_1(postMessageToRPCClient[13])(obj14, closure_9.message);
+              throw tmp74;
             } else if (3 === c8) {
               c7 = 0;
               let closure_10 = contextSource;
@@ -343,7 +343,7 @@ class PostMessageTransport extends EventEmitter {
               const frameLaunchTimingForIframe = obj2.getFrameLaunchTimingForIframe(source.iframeId);
               if (frameLaunchTimingForIframe != null) {
                 const event = frameLaunchTimingForIframe.event;
-                const obj17 = { step: source(postMessageToRPCClient[15]).LaunchStep.READY };
+                const obj17 = { step: source(postMessageToRPCClient[15]).LaunchStep.READY, iframeId: source.iframeId };
                 event(obj17);
               }
               const logger2 = closure_133_1.logger;
@@ -361,14 +361,14 @@ class PostMessageTransport extends EventEmitter {
               const self2 = this;
               const obj = { closeCode: closure_1_11.CLOSE_UNSUPPORTED };
               const tmp10 = closure_1(postMessageToRPCClient[13]);
-              const tmp109 = new tmp10(obj, "Unrecognized iframe ID " + source.iframeId);
-              throw tmp109;
+              const tmp1011 = new tmp10(obj, "Unrecognized iframe ID " + source.iframeId);
+              throw tmp1011;
             }
-          } catch (tmp138) {
-            contextSource = tmp138;
+          } catch (tmp140) {
+            contextSource = tmp140;
             if (0 === c7) {
               c9 = 3;
-              throw tmp138;
+              throw tmp140;
             } else if (1 === c7) {
               c8 = 2;
             } else if (2 === c7) {
@@ -506,7 +506,7 @@ class PostMessageTransport extends EventEmitter {
         const tmp31 = require;
         if (frameLaunchTimingForIframe != null) {
           const event = frameLaunchTimingForIframe.event;
-          const obj2 = { step: tmp31(7743).LaunchStep.HANDSHAKE, sdkVersion: sdk_version };
+          const obj2 = { step: tmp31(7779).LaunchStep.HANDSHAKE, sdkVersion: sdk_version };
           event(obj2);
         }
         if (null != value) {

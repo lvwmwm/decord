@@ -1,26 +1,26 @@
-// Module ID: 16631
-// Function ID: 16632
+// Module ID: 16993
+// Function ID: 16994
 // Name: AdvertiserCtaBanner
-// Dependencies: [109, 19, 17, 21, 1655, 5101, 575, 9963, 5706, 8149, 5788, 5692, 5699, 2]
+// Dependencies: [109, 19, 17, 21, 1658, 575, 5186, 9776, 5728, 8186, 5904, 5708, 5722, 2]
 // Exports: default
 
-// Module 16631 (AdvertiserCtaBanner)
+// Module 16993 (AdvertiserCtaBanner)
 import nativeDefault from "native" /* 575 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import components_Button_Button from "components/Button/Button" /* 5699 */;
-import ButtonHooks from "ButtonHooks" /* 5706 */;
-import FastImageDefault from "FastImage" /* 5788 */;
-import BackgroundBlurView2 from "BackgroundBlurView" /* 8149 */;
-import AssetUtils from "AssetUtils" /* 9963 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import ButtonHooks from "ButtonHooks" /* 5728 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import BackgroundBlurView2 from "BackgroundBlurView" /* 8186 */;
+import AssetUtils from "AssetUtils" /* 9776 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
-const module_1655 = _mod1655;
+const module_1658 = _mod1658;
 
 let Pressable;
 let hasOwnProperty;
@@ -30,7 +30,8 @@ let metroRequire;
 let closure_3 = ["style"];
 ({ StyleSheet: hasOwnProperty, View: metroRequire, Pressable } = react_native);
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
-let closure_9 = module_1655.createAnimatedComponent(Pressable);
+let closure_9 = module_1658.createAnimatedComponent(Pressable);
+const result = 2 * nativeDefault.space.PX_12;
 let closure_10 = createStyles.createStyles(() => {
   let obj2;
   let obj4;
@@ -46,7 +47,7 @@ let closure_10 = createStyles.createStyles(() => {
   return obj;
 });
 let size = size_mod;
-const result = size.fileFinishedImporting("modules/quests/native/AdvertiserCtaBanner.tsx");
+const result1 = size.fileFinishedImporting("modules/quests/native/AdvertiserCtaBanner.tsx");
 
 export default function AdvertiserCtaBanner(ctaInfo) {
   let BackgroundBlurView;
@@ -60,9 +61,10 @@ export default function AdvertiserCtaBanner(ctaInfo) {
   let obj8;
   let onButtonPress;
   let onContainerPress;
+  let onLayout;
   let style;
   ctaInfo = ctaInfo.ctaInfo;
-  ({ style, onContainerPress, onButtonPress } = ctaInfo);
+  ({ style, onContainerPress, onButtonPress, onLayout } = ctaInfo);
   const tmp = closure_10();
   let scaledImageUrl;
   if (null != ctaInfo.iconImageUri) {
@@ -70,16 +72,16 @@ export default function AdvertiserCtaBanner(ctaInfo) {
     const obj = AssetUtils;
     scaledImageUrl = obj.getScaledImageUrl(size);
   }
-  const obj3 = _mod1655;
+  const obj3 = _mod1658;
   const sharedValue = obj3.useSharedValue(0);
   const obj4 = ButtonHooks;
   const buttonPressAnimationProps = obj4.useButtonPressAnimationProps(sharedValue);
   const style2 = buttonPressAnimationProps.style;
-  const obj2 = { style: items, children: metroImportDefault(closure_9, obj5) };
+  const obj2 = { style: items, onLayout, children: metroImportDefault(closure_9, obj5) };
   items = [tmp.outerContainer, style];
   obj5 = { onPress: onContainerPress, accessibilityRole: "button", accessibilityLabel: ctaInfo.label, style: items1, children: metroImportAll(BackgroundBlurView, obj6) };
   const tmp7 = _objectWithoutProperties(buttonPressAnimationProps, closure_3);
-  const View = module_1655.View;
+  const View = module_1658.View;
   const merged = Object.assign(tmp7);
   items1 = [tmp.ctaPressable, style2];
   obj6 = { blurTheme: "dark", style: tmp.cta, pressed: sharedValue, children: items2 };
@@ -95,3 +97,4 @@ export default function AdvertiserCtaBanner(ctaInfo) {
   items2[2] = metroImportDefault(metroRequire, obj11);
   return metroImportDefault(View, obj2);
 };
+export const ADVERTISER_CTA_BANNER_MIN_HEIGHT = 40 + result;

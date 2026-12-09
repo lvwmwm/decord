@@ -1,15 +1,15 @@
-// Module ID: 10105
-// Function ID: 10106
+// Module ID: 9894
+// Function ID: 9895
 // Name: IgnoreThermalStateAlert
-// Dependencies: [19, 21, 5101, 6176, 1112, 10106, 5692, 2]
+// Dependencies: [19, 21, 5186, 5740, 1113, 9895, 5708, 2]
 // Exports: IgnoreThermalStateAlert
 
-// Module 10105 (IgnoreThermalStateAlert)
-import AlertDefault from "Alert" /* 6176 */;
-import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 10106 */;
+// Module 9894 (IgnoreThermalStateAlert)
+import AlertDefault from "Alert" /* 5740 */;
+import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 9895 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -28,7 +28,7 @@ export function IgnoreThermalStateAlert(onConfirm) {
   const merged = Object.assign(onConfirm, Object.assign({ onConfirm: 0 }));
   const tmp2 = closure_5();
   let obj = {
-    cancelText: intl.string(onConfirm(1112).t["1fRDnT"]),
+    cancelText: intl.string(onConfirm(1113).t["1fRDnT"]),
     onCancel() {
       if (onConfirm != null) {
         tmp();
@@ -36,20 +36,20 @@ export function IgnoreThermalStateAlert(onConfirm) {
       const obj = EmbeddedActivitiesActionCreators;
       const result = obj.disregardSeriousThermalState();
     },
-    confirmText: intl2.string(onConfirm(1112).t.oEAioF),
+    confirmText: intl2.string(onConfirm(1113).t.oEAioF),
     children: items
   };
   const tmp3 = AlertDefault;
   const merged1 = Object.assign(merged);
-  intl = onConfirm(1112).intl;
-  intl2 = onConfirm(1112).intl;
-  const obj2 = { style: tmp2.header, variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: intl3.string(onConfirm(1112).t.v5X4fZ) };
-  const Text = onConfirm(5692).Text;
-  intl3 = onConfirm(1112).intl;
+  intl = onConfirm(1113).intl;
+  intl2 = onConfirm(1113).intl;
+  const obj2 = { style: tmp2.header, variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: intl3.string(onConfirm(1113).t.v5X4fZ) };
+  const Text = onConfirm(5708).Text;
+  intl3 = onConfirm(1113).intl;
   items = [closure_3(Text, obj2), ];
-  const obj3 = { style: tmp2.text, variant: "body-md/medium", children: intl4.string(onConfirm(1112).t.VOgTjy) };
-  const Text2 = onConfirm(5692).Text;
-  intl4 = onConfirm(1112).intl;
+  const obj3 = { style: tmp2.text, variant: "body-md/medium", children: intl4.string(onConfirm(1113).t.VOgTjy) };
+  const Text2 = onConfirm(5708).Text;
+  intl4 = onConfirm(1113).intl;
   items[1] = closure_3(Text2, obj3);
   return closure_4(tmp3, obj);
 }

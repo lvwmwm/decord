@@ -1,15 +1,15 @@
-// Module ID: 2180
-// Function ID: 2181
+// Module ID: 2184
+// Function ID: 2185
 // Name: SubscriptionStore
-// Dependencies: [1389, 2172, 2181, 502, 1071, 504, 572, 2]
+// Dependencies: [1390, 2176, 2185, 502, 1071, 504, 572, 2]
 // Exports: getSubscriptionOfType
 
-// Module 2180 (SubscriptionStore)
+// Module 2184 (SubscriptionStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SubscriptionPlanRecord from "SubscriptionPlanRecord" /* 2172 */;
-import SubscriptionRecord2 from "SubscriptionRecord" /* 2181 */;
-import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1389 */;
+import SubscriptionPlanRecord from "SubscriptionPlanRecord" /* 2176 */;
+import SubscriptionRecord2 from "SubscriptionRecord" /* 2185 */;
+import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1390 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -271,10 +271,15 @@ obj = {
     });
   },
   BILLING_SUBSCRIPTION_UPDATE_SUCCESS: function handleSubscriptionUpdate(subscription) {
-    const f84263 = (id) => id.id === result.id;
+    const f85213 = (id) => id.id === result1.id;
     subscription = subscription.subscription;
     if (subscription.user_id === AuthenticationStore.getId()) {
+      let activeDiscount;
       const fromServer = SubscriptionRecord.createFromServer(subscription);
+      let tmp2;
+      if (obj != null) {
+        tmp2 = tmp39[fromServer.id];
+      }
       let result = fromServer;
       if (undefined === fromServer.giftSubscription) {
         result = fromServer;
@@ -282,57 +287,76 @@ obj = {
           result = fromServer.set("giftSubscription", tmp2.giftSubscription);
         }
       }
+      if (tmp2 != null) {
+        activeDiscount = tmp2.activeDiscount;
+      }
+      let result1 = result;
+      if (null == result.activeDiscount) {
+        result1 = result;
+        if (null != activeDiscount) {
+          const metadata = result.metadata;
+          let active_discount_id;
+          const id = activeDiscount.id;
+          if (metadata != null) {
+            active_discount_id = metadata.active_discount_id;
+          }
+          result1 = result;
+          if (id === active_discount_id) {
+            result1 = result.set("activeDiscount", activeDiscount);
+          }
+        }
+      }
       obj = {};
       const merged = Object.assign(obj);
-      obj[result.id] = result;
-      if (result.status !== constants.UNPAID) {
+      obj[result1.id] = result1;
+      if (result1.status !== constants.UNPAID) {
         obj2 = {};
         const merged1 = Object.assign(obj2);
-        obj2[result.id] = result;
+        obj2[result1.id] = result1;
       }
-      const tmp12 = null != items3 && result.type === hasOwnProperty.GUILD;
-      if (tmp12) {
-        let tmp20;
-        const findIndexResult = items3.findIndex(f84263);
+      const tmp13 = null != items3 && result1.type === hasOwnProperty.GUILD;
+      if (tmp13) {
+        let tmp21;
+        const findIndexResult = items3.findIndex(f85213);
         if (-1 === findIndexResult) {
-          const items = [result];
+          const items = [result1];
           HermesBuiltin.arraySpread(items, items3, 1);
-          tmp20 = items;
+          tmp21 = items;
         } else {
           const items1 = [];
           HermesBuiltin.arraySpread(items1, items3, 0);
-          if (result.status !== constants.UNPAID) {
-            if (result.status !== constants.ENDED) {
-              items1[findIndexResult] = result;
-              tmp20 = items1;
+          if (result1.status !== constants.UNPAID) {
+            if (result1.status !== constants.ENDED) {
+              items1[findIndexResult] = result1;
+              tmp21 = items1;
             }
           }
           items1.splice(findIndexResult, 1);
-          tmp20 = items1;
+          tmp21 = items1;
         }
-        items3 = tmp20;
+        items3 = tmp21;
       }
-      const tmp25 = null != _null && result.type === hasOwnProperty.APPLICATION;
-      if (tmp25) {
-        let tmp33;
-        const findIndexResult1 = _null.findIndex(f84263);
+      const tmp26 = null != _null && result1.type === hasOwnProperty.APPLICATION;
+      if (tmp26) {
+        let tmp34;
+        const findIndexResult1 = _null.findIndex(f85213);
         if (-1 === findIndexResult1) {
-          const items2 = [result];
+          const items2 = [result1];
           HermesBuiltin.arraySpread(items2, _null, 1);
-          tmp33 = items2;
+          tmp34 = items2;
         } else {
           items3 = [];
           HermesBuiltin.arraySpread(items3, _null, 0);
-          if (result.status !== constants.UNPAID) {
-            if (result.status !== constants.ENDED) {
-              items3[findIndexResult1] = result;
-              tmp33 = items3;
+          if (result1.status !== constants.UNPAID) {
+            if (result1.status !== constants.ENDED) {
+              items3[findIndexResult1] = result1;
+              tmp34 = items3;
             }
           }
           items3.splice(findIndexResult1, 1);
-          tmp33 = items3;
+          tmp34 = items3;
         }
-        items3 = tmp33;
+        items3 = tmp34;
       }
     }
   },

@@ -1,28 +1,38 @@
-// Module ID: 14356
-// Function ID: 14357
+// Module ID: 12280
+// Function ID: 12281
 // Name: openConjureProject
-// Dependencies: [1071, 4957, 1098, 2]
+// Dependencies: [1071, 5042, 1099, 2]
 // Exports: openConjureProject
 
-// Module 14356 (openConjureProject)
+// Module 12280 (openConjureProject)
 import Constants from "Constants" /* 1071 */;
-import router_utils from "router_utils" /* 1098 */;
-import ChannelConstants from "ChannelConstants" /* 4957 */;
+import router_utils from "router_utils" /* 1099 */;
+import ChannelConstants from "ChannelConstants" /* 5042 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;
 const StaticChannelRoute = ChannelConstants.StaticChannelRoute;
 const result = size.fileFinishedImporting("modules/conjure/projects/openConjureProject.tsx");
 
-export function openConjureProject(guildId, id) {
+export function openConjureProject(guildId, id, arg2) {
   let CHANNELResult;
+  let obj = arg2;
+  if (arg2 === undefined) {
+    obj = {};
+  }
+  const navigationReplace = obj.navigationReplace;
   const CONJURE_PROJECT = StaticChannelRoute.CONJURE_PROJECT;
-  const transitionTo = router_utils.transitionTo;
-  router_utils;
   if (null == id) {
     CHANNELResult = Routes.CHANNEL(guildId, CONJURE_PROJECT);
   } else {
     CHANNELResult = Routes.CHANNEL(guildId, CONJURE_PROJECT, id);
   }
-  transitionTo(CHANNELResult);
+  if (null == navigationReplace) {
+    const obj4 = router_utils;
+    obj4.transitionTo(CHANNELResult);
+  } else {
+    const obj3 = { navigationReplace };
+    const obj2 = router_utils;
+    obj2.transitionTo(CHANNELResult, obj3);
+  }
 }

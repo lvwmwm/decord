@@ -1,31 +1,31 @@
-// Module ID: 17722
-// Function ID: 17723
+// Module ID: 18077
+// Function ID: 18078
 // Name: MainNavigator
-// Dependencies: [32, 19, 17, 502, 17723, 1071, 21, 5101, 1380, 5058, 15543, 17724, 17725, 17792, 19151, 19158, 19191, 19223, 9104, 19288, 19289, 19292, 19296, 19298, 19327, 19333, 19334, 5286, 1500, 1628, 19335, 6071, 9062, 19339, 19413, 563, 10080, 5280, 7413, 12071, 19204, 19416, 19447, 10333, 19449, 11478, 2]
+// Dependencies: [32, 19, 17, 502, 18078, 1071, 21, 5186, 1381, 5143, 15428, 18079, 18080, 18145, 19512, 19519, 19551, 19583, 11879, 19648, 19649, 19652, 19656, 19658, 19687, 19693, 19694, 5773, 1503, 1631, 19695, 19705, 5567, 9013, 19709, 19783, 563, 9867, 5365, 7312, 11816, 19564, 19786, 19817, 14292, 19819, 10628, 2]
 // Exports: getChannelScreen
 
-// Module 17722 (MainNavigator)
+// Module 18077 (MainNavigator)
 import react_native from "react-native" /* 17 */;
-import KeyboardUIStore from "KeyboardUIStore" /* 1500 */;
-import KeyboardTypes from "KeyboardTypes" /* 1628 */;
-import DeviceUtils from "DeviceUtils" /* 5058 */;
-import ChatInputUtils from "ChatInputUtils" /* 5286 */;
-import GlobalStatusIndicatorDefault from "GlobalStatusIndicator" /* 10333 */;
-import StartupProfiler from "StartupProfiler" /* 12071 */;
-import createAccessibleNativeStackNavigatorDefault from "createAccessibleNativeStackNavigator" /* 15543 */;
-import NavigationConstants from "NavigationConstants" /* 17723 */;
-import createChatPanelNativeStackNavigatorDefault from "createChatPanelNativeStackNavigator" /* 17724 */;
-import AutoAnalytics from "AutoAnalytics" /* 19151 */;
-import VisualEffectViewTargetDefault from "VisualEffectViewTarget" /* 19204 */;
-import LaunchPadContainerDefault from "LaunchPadContainer" /* 19416 */;
-import ParentalConsentWarningBannerDefault from "ParentalConsentWarningBanner" /* 19447 */;
+import KeyboardUIStore from "KeyboardUIStore" /* 1503 */;
+import KeyboardTypes from "KeyboardTypes" /* 1631 */;
+import DeviceUtils from "DeviceUtils" /* 5143 */;
+import ChatInputUtils from "ChatInputUtils" /* 5773 */;
+import StartupProfiler from "StartupProfiler" /* 11816 */;
+import GlobalStatusIndicatorDefault from "GlobalStatusIndicator" /* 14292 */;
+import createAccessibleNativeStackNavigatorDefault from "createAccessibleNativeStackNavigator" /* 15428 */;
+import NavigationConstants from "NavigationConstants" /* 18078 */;
+import createChatPanelNativeStackNavigatorDefault from "createChatPanelNativeStackNavigator" /* 18079 */;
+import AutoAnalytics from "AutoAnalytics" /* 19512 */;
+import VisualEffectViewTargetDefault from "VisualEffectViewTarget" /* 19564 */;
+import LaunchPadContainerDefault from "LaunchPadContainer" /* 19786 */;
+import ParentalConsentWarningBannerDefault from "ParentalConsentWarningBanner" /* 19817 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
-import PlatformUtils_mod from "PlatformUtils" /* 1380 */;
+import createStyles from "createStyles" /* 5186 */;
+import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -38,7 +38,7 @@ let closure_12;
 let metroImportAll;
 let tmp2;
 let unpackModuleId;
-const getNavigationModalPresentationDefault = tmp2(11478);
+const getNavigationModalPresentationDefault = tmp2(10628);
 function getId(params) {
   return params.params.screenKey;
 }
@@ -59,9 +59,9 @@ function beforeRemove(data) {
       type = action.type;
     }
   }
-  const trackWithMetadata = closure_1_1(closure_1_2[31]).trackWithMetadata;
+  const trackWithMetadata = closure_1_1(closure_1_2[32]).trackWithMetadata;
   const CHANNEL_BACK_NAVIGATED = constants.CHANNEL_BACK_NAVIGATED;
-  closure_1_1(closure_1_2[31]);
+  closure_1_1(closure_1_2[32]);
   if ("GO_BACK" === type) {
     SWIPE = constants2.BACK_BUTTON;
   } else {
@@ -126,6 +126,9 @@ function resetChatKeyboard() {
     setKeyboardType(obj2);
   }
 }
+function getPlayableGameComponent() {
+  return require("PlayableGameScreen").default;
+}
 function getOrbsArcadeGameComponent() {
   return require("OrbsArcadeGameScreen").default;
 }
@@ -153,8 +156,8 @@ function getChannelScreen() {
     options(arg0) {
       let route;
       ({ navigation, route } = arg0);
-      const obj = { headerShown: true, header: closure_2_0(closure_2_2[32]).renderHeader, animation };
-      const obj2 = closure_2_0(closure_2_2[32]);
+      const obj = { headerShown: true, header: closure_2_0(closure_2_2[33]).renderHeader, animation };
+      const obj2 = closure_2_0(closure_2_2[33]);
       const merged = Object.assign(obj2.getDefaultChannelStackHeaderProps(navigation, route));
       const merged1 = Object.assign(animation2);
       return obj;
@@ -182,14 +185,14 @@ const memoResult = react.memo(function StackNavigator() {
   const screenReaderEnabled = obj.useScreenReaderEnabled();
   let obj2 = require("MainShared");
   const appKeyCommands = obj2.useAppKeyCommands();
-  let tmp4 = stateFromStores(first[34])();
+  let tmp4 = stateFromStores(first[35])();
   let obj3 = require("useStateFromStores");
   let items = [accessibilityNativeStackOptions];
   stateFromStores = obj3.useStateFromStores(items, () => null != accessibilityNativeStackOptions.getSessionId());
   [first, _slicedToArray] = homeIndicatorStore.useState(closure_7.animation);
   let obj4 = require("HomeIndicator");
   homeIndicatorStore = obj4.useHomeIndicatorStore((autoHideHomeIndicator) => autoHideHomeIndicator.autoHideHomeIndicator);
-  const isChatBesideChannelList = stateFromStores(first[37])().isChatBesideChannelList;
+  const isChatBesideChannelList = stateFromStores(first[38])().isChatBesideChannelList;
   let obj5 = require("Navigator");
   accessibilityNativeStackOptions = obj5.useAccessibilityNativeStackOptions();
   let items1 = [tmp, stateFromStores, homeIndicatorStore, accessibilityNativeStackOptions, first, isChatBesideChannelList];
@@ -200,10 +203,10 @@ const memoResult = react.memo(function StackNavigator() {
     let items1;
     let items2;
     let obj12;
-    let obj17;
     let obj18;
+    let obj19;
     let obj2;
-    let obj24;
+    let obj25;
     let obj4;
     let obj9;
     let tmp6;
@@ -224,7 +227,7 @@ const memoResult = react.memo(function StackNavigator() {
       tmpResult = tmp(WrappedAutoAnalytics, {});
     }
     let items = [tmpResult, ];
-    let obj3 = { profile: tmp5(12071).Profiles.StackNavigator, children: tmp6(Navigator, obj4) };
+    let obj3 = { profile: tmp5(11816).Profiles.StackNavigator, children: tmp6(Navigator, obj4) };
     obj4 = {
       id: "root",
       screenOptions() {
@@ -248,7 +251,7 @@ const memoResult = react.memo(function StackNavigator() {
               str = "default";
             }
             const obj = { orientation: str, headerShown: false };
-            const obj2 = closure_1_0(closure_1_2[32]);
+            const obj2 = closure_1_0(closure_1_2[33]);
             const merged = Object.assign(obj2.getDefaultStackHeaderProps(navigation));
             const merged1 = Object.assign(animation2);
             return obj;
@@ -279,8 +282,8 @@ const memoResult = react.memo(function StackNavigator() {
           options(arg0) {
             let route;
             ({ navigation, route } = arg0);
-            const obj = { headerShown: true, header: closure_2_0(closure_2_2[32]).renderHeader, animation };
-            const obj2 = closure_2_0(closure_2_2[32]);
+            const obj = { headerShown: true, header: closure_2_0(closure_2_2[33]).renderHeader, animation };
+            const obj2 = closure_2_0(closure_2_2[33]);
             const merged = Object.assign(obj2.getDefaultChannelStackHeaderProps(navigation, route));
             const merged1 = Object.assign(animation2);
             return obj;
@@ -288,20 +291,20 @@ const memoResult = react.memo(function StackNavigator() {
           getComponent: getComponent2
         };
         items[1] = tmp4(tmp3.Screen, obj4);
-        items1 = [tmp(Navigator, obj), styles(first[44]).APP_EXTRA_COMPONENTS_VOICE_AND_VIDEO];
+        items1 = [tmp(Navigator, obj), styles(first[45]).APP_EXTRA_COMPONENTS_VOICE_AND_VIDEO];
         return closure_2_11(tmp2, obj3);
       }
     };
     Navigator = closure_16.Navigator;
     const tmp2Result = StartupProfilerDefault;
-    items1 = [tmp(closure_16.Screen, obj5), , , , , , , , , , , , , , ];
+    items1 = [tmp(closure_16.Screen, obj5), , , , , , , , , , , , , , , ];
     const obj6 = { name: "search", getComponent: getSearchComponent };
     items1[1] = tmp(closure_16.Screen, obj6);
     const obj7 = {
       name: "conversations",
       getComponent: getConversationsComponent,
       options() {
-        return stateFromStores(first[45])();
+        return stateFromStores(first[46])();
       }
     };
     items1[2] = tmp(closure_16.Screen, obj7);
@@ -309,7 +312,7 @@ const memoResult = react.memo(function StackNavigator() {
       name: "channel-secondary-view-chat",
       getComponent: getChannelSecondaryViewChatComponent,
       options() {
-        return stateFromStores(first[45])();
+        return stateFromStores(first[46])();
       },
       listeners: obj9
     };
@@ -322,13 +325,15 @@ const memoResult = react.memo(function StackNavigator() {
     obj12 = { presentation: "fullScreenModal", gestureEnabled: false };
     let merged = Object.assign(options);
     items1[5] = tmp(Screen, obj11);
-    const obj13 = { name: "orbs-arcade-game", getComponent: getOrbsArcadeGameComponent, options: { presentation: "fullScreenModal", animation: "slide_from_bottom", gestureEnabled: false, orientation: "portrait" } };
+    const obj13 = { name: "playable-game", getComponent: getPlayableGameComponent, options: { presentation: "fullScreenModal", animation: "slide_from_bottom", gestureEnabled: false, orientation: "portrait" } };
     items1[6] = tmp(closure_16.Screen, obj13);
-    const obj14 = {
+    const obj14 = { name: "orbs-arcade-game", getComponent: getOrbsArcadeGameComponent, options: { presentation: "fullScreenModal", animation: "slide_from_bottom", gestureEnabled: false, orientation: "portrait" } };
+    items1[7] = tmp(closure_16.Screen, obj14);
+    const obj15 = {
       name: "you",
       options() {
         let obj4;
-        const tmp2 = stateFromStores(first[45]);
+        const tmp2 = stateFromStores(first[46]);
         const obj = styles(first[9]);
         if (obj.isIpadOS()) {
           let obj2;
@@ -358,16 +363,16 @@ const memoResult = react.memo(function StackNavigator() {
       },
       getComponent: getYouComponent
     };
-    items1[7] = tmp(closure_16.Screen, obj14);
+    items1[8] = tmp(closure_16.Screen, obj15);
     const Screen2 = closure_16.Screen;
-    const obj15 = {
+    const obj16 = {
       name: "friends",
       options(route) {
         let presentation;
         route = route.route;
         const params = route.params;
         let str;
-        const tmp = stateFromStores(first[45]);
+        const tmp = stateFromStores(first[46]);
         if (params != null) {
           const params2 = params.params;
           if (params2 != null) {
@@ -400,15 +405,15 @@ const memoResult = react.memo(function StackNavigator() {
         const timerId = setTimeout(() => closure_1_3(animation2.animation), closure_2_7.duration);
       };
     }
-    const obj16 = { children: tmp(tmp9, obj17) };
-    obj17 = { children: tmp6(tmp10, obj18) };
-    obj18 = { children: items };
-    items1[8] = tmp(Screen2, obj15);
-    const obj19 = {
+    const obj17 = { children: tmp(tmp9, obj18) };
+    obj18 = { children: tmp6(tmp10, obj19) };
+    obj19 = { children: items };
+    items1[9] = tmp(Screen2, obj16);
+    const obj20 = {
       name: "settings",
       options() {
         let obj2;
-        const tmp2 = stateFromStores(first[45]);
+        const tmp2 = stateFromStores(first[46]);
         const obj = styles(first[9]);
         const tmp = first;
         const tmp3 = styles;
@@ -424,25 +429,25 @@ const memoResult = react.memo(function StackNavigator() {
       },
       getComponent: getSettingsComponent
     };
-    items1[9] = tmp(closure_16.Screen, obj19);
-    const obj20 = {
+    items1[10] = tmp(closure_16.Screen, obj20);
+    const obj21 = {
       name: "sidebar",
       getComponent: getChannelDetailsComponent,
       options() {
-        return stateFromStores(first[45])({ lockOrientation: false });
+        return stateFromStores(first[46])({ lockOrientation: false });
       }
     };
-    items1[10] = tmp(closure_16.Screen, obj20);
-    const obj21 = { name: "message-requests", options: getNavigationModalPresentationDefault(), getComponent: getMessageRequestsComponent };
     items1[11] = tmp(closure_16.Screen, obj21);
-    const obj22 = { name: "context-menu-commands", options: getNavigationModalPresentationDefault(), getComponent: getContextMenuCommandNavigatorComponent };
+    const obj22 = { name: "message-requests", options: getNavigationModalPresentationDefault(), getComponent: getMessageRequestsComponent };
     items1[12] = tmp(closure_16.Screen, obj22);
-    const obj23 = { name: "conjure", options: obj24, getComponent: getConjureHomeComponent };
+    const obj23 = { name: "context-menu-commands", options: getNavigationModalPresentationDefault(), getComponent: getContextMenuCommandNavigatorComponent };
+    items1[13] = tmp(closure_16.Screen, obj23);
+    const obj24 = { name: "conjure", options: obj25, getComponent: getConjureHomeComponent };
     const Screen3 = tmp14.Screen;
-    obj24 = { gestureEnabled: true };
+    obj25 = { gestureEnabled: true };
     let merged1 = Object.assign(animation2);
-    items1[13] = tmp(Screen3, obj23);
-    const obj25 = {
+    items1[14] = tmp(Screen3, obj24);
+    const obj26 = {
       name: "modal",
       getId(params) {
         return params.params.modal.key;
@@ -456,7 +461,7 @@ const memoResult = react.memo(function StackNavigator() {
           str = "slide_from_bottom";
         }
         let str2 = "transparentModal";
-        const tmp = stateFromStores(first[45]);
+        const tmp = stateFromStores(first[46]);
         if ("card" !== route.params.presentation) {
           let str3 = route.params.presentation;
           if (str3 == null) {
@@ -469,9 +474,9 @@ const memoResult = react.memo(function StackNavigator() {
       },
       getComponent: getModalComponent
     };
-    items1[14] = tmp(closure_16.Screen, obj25);
+    items1[15] = tmp(closure_16.Screen, obj26);
     items[1] = tmp(tmp2Result, obj3);
-    items2 = [tmp(tmp8, obj16), tmp5(19449).APP_EXTRA_COMPONENTS, tmp5(19449).APP_EXTRA_COMPONENTS_NEVER_FREEZE, tmp5(19449).APP_EXTRA_COMPONENTS_EXTERNAL_PIP];
+    items2 = [tmp(tmp8, obj17), tmp5(19819).APP_EXTRA_COMPONENTS, tmp5(19819).APP_EXTRA_COMPONENTS_NEVER_FREEZE, tmp5(19819).APP_EXTRA_COMPONENTS_EXTERNAL_PIP];
     return tmp(tmp4, obj);
   }, items1);
 });

@@ -1,20 +1,20 @@
-// Module ID: 11926
-// Function ID: 11927
+// Module ID: 11672
+// Function ID: 11673
 // Name: InappropriateConversationUtils
-// Dependencies: [1232, 1388, 11468, 11894, 2]
+// Dependencies: [1233, 1389, 10608, 11637, 2]
 // Exports: getInappropriateConversationTakeoverForChannel, getSafetyAlertsSettingOrDefault, shouldShowInappropriateConversationTakeoverForChannelRecord, shouldShowTakeoverForWarnings
 
-// Module 11926 (InappropriateConversationUtils)
-import ChannelSafetyWarningsStore2 from "ChannelSafetyWarningsStore" /* 11468 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 11894 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
-import UserStore from "UserStore" /* 1388 */;
+// Module 11672 (InappropriateConversationUtils)
+import ChannelSafetyWarningsStore2 from "ChannelSafetyWarningsStore" /* 10608 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 11637 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const ChannelSafetyWarningsStore = ChannelSafetyWarningsStore2;
 
-const f101459 = (type) => type.type === SafetyWarningTypes.INAPPROPRIATE_CONVERSATION_TIER_1;
-const f101460 = (dismiss_timestamp) => null == dismiss_timestamp.dismiss_timestamp;
+const f101521 = (type) => type.type === SafetyWarningTypes.INAPPROPRIATE_CONVERSATION_TIER_1;
+const f101522 = (dismiss_timestamp) => null == dismiss_timestamp.dismiss_timestamp;
 const SafetyWarningTypes = ChannelSafetyWarningsStore2.SafetyWarningTypes;
 const result = size.fileFinishedImporting("modules/self_mod/inappropriate_conversation/InappropriateConversationUtils.tsx");
 
@@ -56,14 +56,14 @@ export function shouldShowInappropriateConversationTakeoverForChannelRecord(safe
   let tmp = null != safetyWarnings.safetyWarnings;
   if (tmp) {
     safetyWarnings = safetyWarnings.safetyWarnings;
-    const found = safetyWarnings.filter(f101459);
-    tmp = found.length > 0 && found.every(f101460);
-    const everyResult = found.length > 0 && found.every(f101460);
+    const found = safetyWarnings.filter(f101521);
+    tmp = found.length > 0 && found.every(f101522);
+    const everyResult = found.length > 0 && found.every(f101522);
   }
   return tmp;
 }
 export function shouldShowTakeoverForWarnings(inappropriateConversationWarningsForChannel) {
-  const found = inappropriateConversationWarningsForChannel.filter(f101459);
-  const everyResult = found.length > 0 && found.every(f101460);
+  const found = inappropriateConversationWarningsForChannel.filter(f101521);
+  const everyResult = found.length > 0 && found.every(f101522);
   return everyResult;
 }

@@ -1,13 +1,13 @@
-// Module ID: 5702
-// Function ID: 5703
+// Module ID: 5719
+// Function ID: 5720
 // Name: spring/spring
-// Dependencies: [5312, 5313, 1655, 2]
+// Dependencies: [5720, 5721, 1658, 2]
 // Exports: withSpring
 
-// Module 5702 (spring/spring)
-import _mod1655 from "module_1655" /* 1655 */;
-import ReanimatedConstants from "ReanimatedConstants" /* 5312 */;
-import reanimated_AccessibilityPreferencesSharedValue from "reanimated/AccessibilityPreferencesSharedValue" /* 5313 */;
+// Module 5719 (spring/spring)
+import _mod1658 from "module_1658" /* 1658 */;
+import ReanimatedConstants from "ReanimatedConstants" /* 5720 */;
+import reanimated_AccessibilityPreferencesSharedValue from "reanimated/AccessibilityPreferencesSharedValue" /* 5721 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;
@@ -19,8 +19,8 @@ const items = [{ code: "(function withSpring_springTsx1(toValue,config,shouldAni
 const CONFIG_NEVER_ANIMATE = ReanimatedConstants.CONFIG_NEVER_ANIMATE;
 items[1] = reanimated_AccessibilityPreferencesSharedValue.accessibilityPreferencesSharedValue;
 items[2] = CONFIG_NEVER_ANIMATE;
-items[3] = _mod1655.ReduceMotion;
-items[4] = _mod1655.withSpring;
+items[3] = _mod1658.ReduceMotion;
+items[4] = _mod1658.withSpring;
 let c0;
 let c1;
 let c2;

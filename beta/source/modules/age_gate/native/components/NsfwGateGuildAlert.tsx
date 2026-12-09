@@ -1,18 +1,18 @@
-// Module ID: 12220
-// Function ID: 12221
+// Module ID: 11903
+// Function ID: 11904
 // Name: NsfwGateGuildAlert
-// Dependencies: [19, 5013, 1388, 7627, 1071, 21, 1257, 7628, 6110, 1112, 5780, 2189, 6106, 2]
+// Dependencies: [19, 5098, 1389, 7672, 1071, 21, 1258, 7673, 5634, 1113, 5896, 2194, 5630, 2]
 // Exports: showNsfwGateGuildAlert
 
-// Module 12220 (NsfwGateGuildAlert)
+// Module 11903 (NsfwGateGuildAlert)
 import Fragment from "Fragment" /* 21 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import useAlertStore from "useAlertStore" /* 6106 */;
-import Constants2 from "Constants" /* 7627 */;
-import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7628 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import useAlertStore from "useAlertStore" /* 5630 */;
+import Constants2 from "Constants" /* 7672 */;
+import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7673 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5013 */;
-import UserStore from "UserStore" /* 1388 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -53,13 +53,13 @@ class NsfwGateGuildAlert {
       }
       track(GUILD_NSFW_GATE_VIEWED, obj);
     }, items);
-    const AlertModal = guildId(6110).AlertModal;
-    const intl = guildId(1112).intl;
-    const intl2 = guildId(1112).intl;
-    const AlertActionButton = guildId(6110).AlertActionButton;
-    const intl3 = guildId(1112).intl;
+    const AlertModal = guildId(5634).AlertModal;
+    const intl = guildId(1113).intl;
+    const intl2 = guildId(1113).intl;
+    const AlertActionButton = guildId(5634).AlertActionButton;
+    const intl3 = guildId(1113).intl;
     const items1 = [
-      <AlertActionButton key="help-center" text={intl3.string(guildId(1112).t.wi6hPV)} onPress={function onPress() {
+      <AlertActionButton key="help-center" text={intl3.string(guildId(1113).t.wi6hPV)} onPress={function onPress() {
         const openURL = currentUser(dependencyMap[10]).openURL;
         currentUser(dependencyMap[10]);
         const obj = currentUser(dependencyMap[11]);
@@ -67,10 +67,10 @@ class NsfwGateGuildAlert {
       }} />,
 
     ];
-    const AlertActionButton2 = guildId(6110).AlertActionButton;
-    const intl4 = guildId(1112).intl;
-    items1[1] = <AlertActionButton2 key="dismiss" variant="secondary" text={intl4.string(guildId(1112).t.WAI6xu)} />;
-    return <AlertModal title={intl.string(guildId(1112).t.JqfHGt)} content={intl2.string(guildId(1112).t["24d90k"])} actions={items1} />;
+    const AlertActionButton2 = guildId(5634).AlertActionButton;
+    const intl4 = guildId(1113).intl;
+    items1[1] = <AlertActionButton2 key="dismiss" variant="secondary" text={intl4.string(guildId(1113).t.WAI6xu)} />;
+    return <AlertModal title={intl.string(guildId(1113).t.JqfHGt)} content={intl2.string(guildId(1113).t["24d90k"])} actions={items1} />;
   }
 }
 const NsfwGateSource = Constants2.NsfwGateSource;

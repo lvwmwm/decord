@@ -1,21 +1,21 @@
-// Module ID: 20118
-// Function ID: 20119
+// Module ID: 20492
+// Function ID: 20493
 // Name: GuildSettingsServerTagUpsellCard
-// Dependencies: [19, 17, 8355, 1071, 21, 5101, 575, 504, 8359, 13575, 13543, 5162, 5656, 6173, 13578, 5692, 1112, 5699, 18014, 2]
+// Dependencies: [19, 17, 8456, 1071, 21, 5186, 575, 504, 8376, 13434, 13404, 5247, 5735, 5707, 13437, 5708, 1113, 5722, 18366, 2]
 // Exports: default
 
-// Module 20118 (GuildSettingsServerTagUpsellCard)
+// Module 20492 (GuildSettingsServerTagUpsellCard)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import LinearGradientDefault from "LinearGradient" /* 5656 */;
-import Powerups from "Powerups" /* 8359 */;
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13543 */;
-import useGetGuildPowerupBannerImageDefault from "useGetGuildPowerupBannerImage" /* 13575 */;
+import LinearGradientDefault from "LinearGradient" /* 5735 */;
+import Powerups from "Powerups" /* 8376 */;
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13404 */;
+import useGetGuildPowerupBannerImageDefault from "useGetGuildPowerupBannerImage" /* 13434 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8355 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8456 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -73,7 +73,7 @@ export default function GuildSettingsServerTagUpsellCard(guildId) {
   }, items2);
   const obj2 = { theme: ThemeTypes.DARK, children: closure_8(closure_4, obj3) };
   obj3 = { style: tmp.card, children: items4 };
-  const ThemeContextProvider = guildId(5162).ThemeContextProvider;
+  const ThemeContextProvider = guildId(5247).ThemeContextProvider;
   const obj4 = { style: tmp.backgroundLayer, colors: items3, locations: [0, 0.7], start: { x: 0.5, y: 0 }, end: { x: 0.5, y: 1 }, pointerEvents: "none" };
   items3 = ["rgba(41, 41, 45, 0)", c13];
   items4 = [closure_7(LinearGradientDefault, obj4), , , ];
@@ -82,30 +82,30 @@ export default function GuildSettingsServerTagUpsellCard(guildId) {
   const obj6 = { style: tmp.backgroundLayer, colors: colors2, start, end, pointerEvents: "none" };
   items4[2] = closure_7(LinearGradientDefault, obj6);
   const obj7 = { spacing: nativeDefault.space.PX_16, children: items5 };
-  const Stack = guildId(6173).Stack;
+  const Stack = guildId(5707).Stack;
   const obj8 = { style: tmp.imageContainer, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: tmp8Result };
   tmp8Result = null != tmp6;
   if (tmp8Result) {
     const obj9 = { imageUrl: tmp6, style: tmp.powerupImage };
-    tmp8Result = tmp8(tmp5(13578), obj9);
+    tmp8Result = tmp8(tmp5(13437), obj9);
   }
   items5 = [closure_7(closure_4, obj8), , ];
   const obj10 = { spacing: nativeDefault.space.PX_8, style: tmp.textBlock, children: items6 };
-  const Stack2 = tmp2(6173).Stack;
-  const obj11 = { variant: "heading-xl/semibold", color: "text-strong", style: tmp.centerText, children: intl.string(tmp2(1112).t["2QmKZ2"]) };
-  const Text = tmp2(5692).Text;
-  intl = tmp2(1112).intl;
+  const Stack2 = tmp2(5707).Stack;
+  const obj11 = { variant: "heading-xl/semibold", color: "text-strong", style: tmp.centerText, children: intl.string(tmp2(1113).t["2QmKZ2"]) };
+  const Text = tmp2(5708).Text;
+  intl = tmp2(1113).intl;
   items6 = [closure_7(Text, obj11), ];
-  const obj12 = { variant: "body-sm/medium", color: "text-subtle", style: items7, children: intl2.string(tmp2(1112).t.Tg0fDm) };
+  const obj12 = { variant: "body-sm/medium", color: "text-subtle", style: items7, children: intl2.string(tmp2(1113).t.Tg0fDm) };
   items7 = [, ];
   ({ centerText: arr8[0], body: arr8[1] } = tmp);
-  const Text2 = tmp2(5692).Text;
-  intl2 = tmp2(1112).intl;
+  const Text2 = tmp2(5708).Text;
+  intl2 = tmp2(1113).intl;
   items6[1] = closure_7(Text2, obj12);
   items5[1] = closure_8(Stack2, obj10);
-  const obj13 = { variant: "primary", size: "lg", text: intl3.string(tmp2(1112).t.kMRDWs), icon: closure_7(tmp2(18014).BoostTier2Icon, { color: "white" }), iconPosition: "start", onPress: onUnlockPress };
-  const Button = tmp2(5699).Button;
-  intl3 = tmp2(1112).intl;
+  const obj13 = { variant: "primary", size: "lg", text: intl3.string(tmp2(1113).t.kMRDWs), icon: closure_7(tmp2(18366).BoostTier2Icon, { color: "white" }), iconPosition: "start", onPress: onUnlockPress };
+  const Button = tmp2(5722).Button;
+  intl3 = tmp2(1113).intl;
   items5[2] = closure_7(Button, obj13);
   items4[3] = closure_8(Stack, obj7);
   return closure_7(ThemeContextProvider, obj2);

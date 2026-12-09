@@ -1,14 +1,14 @@
-// Module ID: 8984
-// Function ID: 8985
+// Module ID: 8928
+// Function ID: 8929
 // Name: ICYMIExperiment
-// Dependencies: [1247, 502, 1388, 504, 8979, 2]
-// Exports: getICYMIEnabled, icymiEnabled, useICYMIEnabled
+// Dependencies: [1248, 502, 1389, 504, 8920, 2]
+// Exports: getICYMIEnabled, icymiEnabled, isLegacyICYMIAccessEnabled, useICYMIEnabled
 
-// Module 8984 (ICYMIExperiment)
-import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 8979 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
+// Module 8928 (ICYMIExperiment)
+import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 8920 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -29,6 +29,9 @@ export function useICYMIEnabled(TabsNavigator) {
 export function getICYMIEnabled(ICYMIManager) {
   const obj = WaterwheelsDiscoverExperiment;
   return obj.getWaterwheelsDiscoverEnabled(ICYMIManager);
+}
+export function isLegacyICYMIAccessEnabled() {
+  return false;
 }
 export function icymiEnabled(customScores) {
   const obj = WaterwheelsDiscoverExperiment;

@@ -1,12 +1,12 @@
-// Module ID: 14451
-// Function ID: 14452
+// Module ID: 8438
+// Function ID: 8439
 // Name: transformSticker
-// Dependencies: [4929, 6837, 10742, 8904, 1112, 4926, 2]
+// Dependencies: [5014, 6501, 8439, 8384, 1113, 5011, 2]
 // Exports: transformSticker
 
-// Module 14451 (transformSticker)
-import intl3 from "intl" /* 1112 */;
-import StickersConstants from "StickersConstants" /* 4929 */;
+// Module 8438 (transformSticker)
+import intl3 from "intl" /* 1113 */;
+import StickersConstants from "StickersConstants" /* 5014 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -42,7 +42,7 @@ export function transformSticker(tmp2Result4) {
   if (str2 == null) {
     str2 = "";
   }
-  NativeLottieRenderMode = tmp(10742).NativeLottieRenderMode;
+  NativeLottieRenderMode = tmp(8439).NativeLottieRenderMode;
   obj3 = {
     expensive() {
       const intl = intl3.intl;
@@ -53,7 +53,7 @@ export function transformSticker(tmp2Result4) {
   };
   getAccessibilityLabelOrCheapFallbackUnsafe = require("getAccessibilityLabelOrCheapFallbackUnsafe").getAccessibilityLabelOrCheapFallbackUnsafe;
   require("getAccessibilityLabelOrCheapFallbackUnsafe");
-  intl = tmp(1112).intl;
-  intl2 = tmp(1112).intl;
+  intl = tmp(1113).intl;
+  intl2 = tmp(1113).intl;
   return obj;
 }

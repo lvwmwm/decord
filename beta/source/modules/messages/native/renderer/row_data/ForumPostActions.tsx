@@ -1,13 +1,13 @@
-// Module ID: 14433
-// Function ID: 14434
+// Module ID: 8381
+// Function ID: 8382
 // Name: ForumPostActions
-// Dependencies: [1071, 8879, 7245, 8657, 1243, 5798, 1112, 2189, 14434, 7502, 1414, 8904, 5045, 5051, 2]
+// Dependencies: [1071, 8379, 6824, 8382, 1244, 5914, 1113, 2194, 8383, 7402, 1416, 8384, 5130, 5136, 2]
 // Exports: createDefaultReaction, createForumPostActions
 
-// Module 14433 (ForumPostActions)
+// Module 8381 (ForumPostActions)
 import Constants from "Constants" /* 1071 */;
-import ReactionUtils from "ReactionUtils" /* 5045 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8879 */;
+import ReactionUtils from "ReactionUtils" /* 5130 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8379 */;
 import size from "module_2" /* 2 */;
 
 const HelpdeskArticles = Constants.HelpdeskArticles;
@@ -102,56 +102,56 @@ export function createForumPostActions(arg0) {
   const getAssetUriForEmbed = renderer_EmbedUtils.getAssetUriForEmbed;
   renderer_EmbedUtils;
   if (isFollowing) {
-    assetUriForEmbed = getAssetUriForEmbed(tmp4(7245));
+    assetUriForEmbed = getAssetUriForEmbed(tmp4(6824));
     tmp6 = tmp4;
     tmp8 = tmp;
   } else {
-    assetUriForEmbed = getAssetUriForEmbed(tmp4(8657));
+    assetUriForEmbed = getAssetUriForEmbed(tmp4(8382));
     tmp6 = tmp4;
     tmp8 = tmp;
   }
   if (null == assetUriForEmbed) {
     const _HermesInternal = HermesInternal;
-    const tmp6Result = tmp6(1243);
-    tmp6Result.captureMessage("Forum follow is null. isFollowing: " + isFollowing + " icon: " + tmp6(isFollowing ? 7245 : 8657));
+    const tmp6Result = tmp6(1244);
+    tmp6Result.captureMessage("Forum follow is null. isFollowing: " + isFollowing + " icon: " + tmp6(isFollowing ? 6824 : 8382));
   }
   let stringResult;
-  const tmp8Result = tmp8(8879);
-  const assetUriForEmbed1 = tmp8Result.getAssetUriForEmbed(tmp6(5798));
+  const tmp8Result = tmp8(8379);
+  const assetUriForEmbed1 = tmp8Result.getAssetUriForEmbed(tmp6(5914));
   if (!hasReactions) {
     let emoji;
     if (defaultReaction != null) {
       emoji = defaultReaction.emoji;
     }
     if (null == emoji) {
-      const intl = tmp8(1112).intl;
-      stringResult = intl.string(tmp8(1112).t.xpOyTO);
+      const intl = tmp8(1113).intl;
+      stringResult = intl.string(tmp8(1113).t.xpOyTO);
     }
   }
   let tmp14;
   if (showMediaPostSharePrompt) {
-    const obj = { title: intl2.string(tmp8(1112).t["5uAO7d"]), subtitle: formatToParts(YtCu5p, obj2), cta: intl4.string(tmp8(1112).t.C5UQC9), icon: tmp8Result3.getAssetUriForEmbed(tmp6(14434)), closeIcon: tmp8Result4.getAssetUriForEmbed(tmp6(7502)) };
-    intl2 = tmp8(1112).intl;
-    const intl3 = tmp8(1112).intl;
+    const obj = { title: intl2.string(tmp8(1113).t["5uAO7d"]), subtitle: formatToParts(YtCu5p, obj2), cta: intl4.string(tmp8(1113).t.C5UQC9), icon: tmp8Result3.getAssetUriForEmbed(tmp6(8383)), closeIcon: tmp8Result4.getAssetUriForEmbed(tmp6(7402)) };
+    intl2 = tmp8(1113).intl;
+    const intl3 = tmp8(1113).intl;
     formatToParts = intl3.formatToParts;
     obj2 = { helpArticleUrl: obj3 };
     obj3 = { url: tmp6Result2.getCreatorSupportArticleURL(HelpdeskArticles.MEDIA_CHANNEL) };
-    YtCu5p = tmp8(1112).t.YtCu5p;
-    tmp6Result2 = tmp6(2189);
-    intl4 = tmp8(1112).intl;
-    tmp8Result3 = tmp8(8879);
+    YtCu5p = tmp8(1113).t.YtCu5p;
+    tmp6Result2 = tmp6(2194);
+    intl4 = tmp8(1113).intl;
+    tmp8Result3 = tmp8(8379);
     tmp14 = obj;
-    tmp8Result4 = tmp8(8879);
+    tmp8Result4 = tmp8(8379);
   }
-  const obj4 = { numDisplayedReactions: 3, isFollowing, followIcon: assetUriForEmbed, followLabel: stringResult1, shareIcon: assetUriForEmbed1, shareLabel: intl6.string(tmp8(1112).t.Ej3B3Y), defaultReaction, addReactLabel: stringResult, sharePrompt: tmp14 };
-  const intl5 = tmp8(1112).intl;
+  const obj4 = { numDisplayedReactions: 3, isFollowing, followIcon: assetUriForEmbed, followLabel: stringResult1, shareIcon: assetUriForEmbed1, shareLabel: intl6.string(tmp8(1113).t.Ej3B3Y), defaultReaction, addReactLabel: stringResult, sharePrompt: tmp14 };
+  const intl5 = tmp8(1113).intl;
   const string = intl5.string;
-  const t = tmp8(1112).t;
+  const t = tmp8(1113).t;
   if (isFollowing) {
     stringResult1 = string(t["OtF+lC"]);
   } else {
     stringResult1 = string(t["0rQinA"]);
   }
-  intl6 = tmp8(1112).intl;
+  intl6 = tmp8(1113).intl;
   return obj4;
 }

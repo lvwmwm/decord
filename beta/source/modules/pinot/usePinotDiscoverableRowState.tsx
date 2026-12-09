@@ -1,16 +1,16 @@
-// Module ID: 8608
-// Function ID: 8609
+// Module ID: 9152
+// Function ID: 9153
 // Name: usePinotDiscoverableRowState
-// Dependencies: [4972, 5033, 8590, 1071, 8589, 8609, 8611, 504, 2]
+// Dependencies: [5057, 5118, 9134, 1071, 9133, 9153, 9155, 504, 2]
 // Exports: getPinotDiscoverableOption, usePinotDiscoverableRowState
 
-// Module 8608 (usePinotDiscoverableRowState)
+// Module 9152 (usePinotDiscoverableRowState)
 import Constants from "Constants" /* 1071 */;
-import PinotDiscoverable from "PinotDiscoverable" /* 8589 */;
-import PinotConstants from "PinotConstants" /* 8590 */;
-import PinotEligibility from "PinotEligibility" /* 8609 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import PermissionStore from "PermissionStore" /* 5033 */;
+import PinotDiscoverable from "PinotDiscoverable" /* 9133 */;
+import PinotConstants from "PinotConstants" /* 9134 */;
+import PinotEligibility from "PinotEligibility" /* 9153 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -24,7 +24,7 @@ function getPinotDiscoverableRowState(guild) {
   guild = guild.guild;
   let tmp = guild;
   ({ flags, isPrivate, canManageGuild } = guild);
-  const values = Object.values(guild(8609).PINOT_FEATURES);
+  const values = Object.values(guild(9153).PINOT_FEATURES);
   const reduced = values.reduce((acc, channelFlag) => {
     let tmp = acc;
     obj = PinotEligibility;
@@ -35,7 +35,7 @@ function getPinotDiscoverableRowState(guild) {
   }, 0);
   if (!(reduced & PinotChannelFlags.SWP_CHANNEL_SUMMARIES_EXCLUDED)) {
     if (!(reduced & PinotChannelFlags.SWP_CHANNEL_MESSAGES_EXCLUDED)) {
-      SUMMARIES = tmp(8589).PinotDiscoverableOption.ALL_CONTENT;
+      SUMMARIES = tmp(9133).PinotDiscoverableOption.ALL_CONTENT;
     }
     if (0 === tmp4[SUMMARIES].length) {
       obj = { kind: "hidden" };
@@ -45,11 +45,11 @@ function getPinotDiscoverableRowState(guild) {
       let SUMMARIES2;
       if (!((flags | reduced) & PinotChannelFlags.SWP_CHANNEL_SUMMARIES_EXCLUDED)) {
         if (!((flags | reduced) & PinotChannelFlags.SWP_CHANNEL_MESSAGES_EXCLUDED)) {
-          SUMMARIES2 = tmp(8589).PinotDiscoverableOption.ALL_CONTENT;
+          SUMMARIES2 = tmp(9133).PinotDiscoverableOption.ALL_CONTENT;
         }
         obj = { kind: "select", value: SUMMARIES2, options: tmp4[SUMMARIES], serverFlags: reduced, readOnly: !canManageGuild };
       }
-      const PinotDiscoverableOption2 = tmp(8589).PinotDiscoverableOption;
+      const PinotDiscoverableOption2 = tmp(9133).PinotDiscoverableOption;
       if (!((flags | reduced) & PinotChannelFlags.SWP_CHANNEL_SUMMARIES_EXCLUDED)) {
         SUMMARIES2 = PinotDiscoverableOption2.SUMMARIES;
       } else {
@@ -58,7 +58,7 @@ function getPinotDiscoverableRowState(guild) {
     }
     return obj;
   }
-  const PinotDiscoverableOption = tmp(8589).PinotDiscoverableOption;
+  const PinotDiscoverableOption = tmp(9133).PinotDiscoverableOption;
   if (!(reduced & PinotChannelFlags.SWP_CHANNEL_SUMMARIES_EXCLUDED)) {
     SUMMARIES = PinotDiscoverableOption.SUMMARIES;
   } else {

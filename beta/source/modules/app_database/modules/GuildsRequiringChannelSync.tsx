@@ -1,24 +1,24 @@
-// Module ID: 8374
-// Function ID: 8375
+// Module ID: 9740
+// Function ID: 9741
 // Name: GuildsRequiringChannelSync
-// Dependencies: [4954, 502, 4950, 5013, 5007, 4972, 5033, 1071, 4957, 1082, 1083, 3, 4979, 5023, 1270, 1257, 1406, 2]
+// Dependencies: [5039, 502, 5035, 5098, 5092, 5057, 5118, 1071, 5042, 1082, 1083, 3, 5064, 5108, 1271, 1258, 1407, 2]
 
-// Module 8374 (GuildsRequiringChannelSync)
+// Module 9740 (GuildsRequiringChannelSync)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants2 from "Constants" /* 1082 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import v1 from "v1" /* 1270 */;
-import FlagUtils from "FlagUtils" /* 1406 */;
-import ChannelConstants from "ChannelConstants" /* 4957 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 4979 */;
-import PremiumRoleUtils from "PremiumRoleUtils" /* 5023 */;
-import ChannelRecord from "ChannelRecord" /* 4954 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import v1 from "v1" /* 1271 */;
+import FlagUtils from "FlagUtils" /* 1407 */;
+import ChannelConstants from "ChannelConstants" /* 5042 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5064 */;
+import PremiumRoleUtils from "PremiumRoleUtils" /* 5108 */;
+import ChannelRecord from "ChannelRecord" /* 5039 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import GuildMemberStore from "GuildMemberStore" /* 5013 */;
-import GuildRoleStore from "GuildRoleStore" /* 5007 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import PermissionStore from "PermissionStore" /* 5033 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import GuildRoleStore from "GuildRoleStore" /* 5092 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;
@@ -120,7 +120,7 @@ class GuildsRequiringChannelSync {
       let obj3 = PremiumRoleUtils;
       let isSubscriptionRoleResult1 = obj3.isSubscriptionRole(tmp17);
       if (isSubscriptionRoleResult1) {
-        let tmp6Result = tmp6(5023);
+        let tmp6Result = tmp6(5108);
         isSubscriptionRoleResult1 = tmp6Result.isSubscriptionRoleAvailableForPurchase(tmp17);
       }
       if (!isSubscriptionRoleResult) {

@@ -1,22 +1,22 @@
-// Module ID: 19933
-// Function ID: 19934
+// Module ID: 20305
+// Function ID: 20306
 // Name: ProximitySensorManager
-// Dependencies: [4949, 6871, 5909, 5921, 19934, 5922, 1380, 7533, 2]
+// Dependencies: [5034, 5768, 5396, 5414, 20306, 5415, 1381, 7563, 2]
 
-// Module 19933 (ProximitySensorManager)
-import VoiceCallTypes from "VoiceCallTypes" /* 5922 */;
-import react_nativeDefault from "react-native" /* 19934 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6871 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5909 */;
-import AudioRouteStore from "AudioRouteStore" /* 5921 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
+// Module 20305 (ProximitySensorManager)
+import VoiceCallTypes from "VoiceCallTypes" /* 5415 */;
+import react_nativeDefault from "react-native" /* 20306 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
+import AudioRouteStore from "AudioRouteStore" /* 5414 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
 import size from "module_2" /* 2 */;
 
 let map;
 
 let tmp7;
-const PlatformUtils = tmp7(1380);
+const PlatformUtils = tmp7(1381);
 function handleChange() {
   const currentRouteType = AudioRouteStore.getCurrentRouteType();
   const isConnectedResult = RTCConnectionStore.isConnected();

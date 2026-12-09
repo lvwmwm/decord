@@ -1,27 +1,27 @@
-// Module ID: 14167
-// Function ID: 14168
+// Module ID: 14638
+// Function ID: 14639
 // Name: ConjureAppChannelSheet
-// Dependencies: [19, 14164, 4950, 5033, 1071, 21, 5101, 575, 5717, 7661, 6173, 5692, 14165, 14135, 11618, 11523, 11615, 504, 5315, 11510, 11522, 8170, 10488, 6198, 6202, 6213, 14144, 1112, 10373, 11508, 4284, 11555, 6214, 5805, 10514, 11567, 10138, 7213, 10609, 9850, 5329, 5333, 7538, 2]
+// Dependencies: [19, 14635, 5035, 5118, 1071, 21, 5186, 575, 5804, 7680, 5707, 5708, 14636, 14608, 13791, 9654, 13787, 504, 5617, 10746, 10761, 8207, 10652, 6891, 6800, 6812, 13819, 1113, 13758, 10744, 4338, 10799, 6813, 5921, 10674, 10818, 10797, 6757, 10801, 11094, 7596, 6939, 7568, 2]
 
-// Module 14167 (ConjureAppChannelSheet)
+// Module 14638 (ConjureAppChannelSheet)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5315 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import useChannelNameDefault from "useChannelName" /* 5717 */;
-import Stack_Stack from "Stack/Stack" /* 6173 */;
-import useAppChannelApplication from "useAppChannelApplication" /* 7661 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8170 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10488 */;
-import ConjureRemixSheet from "ConjureRemixSheet" /* 11510 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11522 */;
-import openConjureAppChannelSheet from "openConjureAppChannelSheet" /* 14165 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5617 */;
+import Stack_Stack from "Stack/Stack" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import useChannelNameDefault from "useChannelName" /* 5804 */;
+import useAppChannelApplication from "useAppChannelApplication" /* 7680 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8207 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10652 */;
+import ConjureRemixSheet from "ConjureRemixSheet" /* 10746 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10761 */;
+import openConjureAppChannelSheet from "openConjureAppChannelSheet" /* 14636 */;
 import react_mod from "react" /* 19 */;
-import ChannelMemberCountStore from "ChannelMemberCountStore" /* 14164 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import PermissionStore from "PermissionStore" /* 5033 */;
+import ChannelMemberCountStore from "ChannelMemberCountStore" /* 14635 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const ConjureRemixSheetDefault = ConjureRemixSheet;
@@ -90,8 +90,8 @@ function ConjureAppChannelSheetContent(channel) {
   let obj9;
   let string;
   let t;
-  let tmp22Result;
-  const f106180 = () => {
+  let tmp23Result;
+  const f107637 = () => {
     let fn = null;
     if (null != report) {
       fn = () => {
@@ -114,13 +114,14 @@ function ConjureAppChannelSheetContent(channel) {
   const tmp3 = remixProject;
   let obj = channel(remixProject[13]);
   const appChannelAppActions = obj.useAppChannelAppActions(channel);
-  remixProject = guild_id(remixProject[14])(channel, true).remixProject;
+  const tmp6 = guild_id(remixProject[14]);
+  remixProject = tmp6(channel, true, channel(remixProject[12]).closeConjureAppChannelSheet).remixProject;
   let obj2 = channel(remixProject[15]);
   const isConjureMobileEnabled = obj2.useIsConjureMobileEnabled(null != remixProject, "ConjureAppChannelSheet");
-  const tmp7 = guild_id(remixProject[16])(channel);
-  react = tmp7;
+  const tmp8 = guild_id(remixProject[16])(channel);
+  react = tmp8;
   let obj3 = channel(remixProject[15]);
-  const isConjureMobileEnabled1 = obj3.useIsConjureMobileEnabled(null != tmp7, "ConjureAppChannelSheet");
+  const isConjureMobileEnabled1 = obj3.useIsConjureMobileEnabled(null != tmp8, "ConjureAppChannelSheet");
   const items = [PermissionStore];
   const items1 = [channel];
   const obj4 = channel(remixProject[17]);
@@ -142,21 +143,21 @@ function ConjureAppChannelSheetContent(channel) {
   }, items4);
   const reload = appChannelAppActions.reload;
   const items5 = [reload];
-  const memo = react.useMemo(f106180, items5);
+  const memo = react.useMemo(f107637, items5);
   const close = appChannelAppActions.close;
   const items6 = [close];
-  const memo1 = react.useMemo(f106180, items6);
+  const memo1 = react.useMemo(f107637, items6);
   const appInfo = appChannelAppActions.appInfo;
   const items7 = [appInfo];
-  const memo2 = react.useMemo(f106180, items7);
+  const memo2 = react.useMemo(f107637, items7);
   const devicePermissions = appChannelAppActions.devicePermissions;
   const items8 = [devicePermissions];
-  const memo3 = react.useMemo(f106180, items8);
+  const memo3 = react.useMemo(f107637, items8);
   const report = appChannelAppActions.report;
   const items9 = [report];
-  const memo4 = react.useMemo(f106180, items9);
+  const memo4 = react.useMemo(f107637, items9);
   const items10 = [guild_id, remixProject];
-  const items11 = [tmp7];
+  const items11 = [tmp8];
   const callback = react.useCallback(() => {
     let obj3;
     let tmp2 = null != remixProject;
@@ -212,9 +213,9 @@ function ConjureAppChannelSheetContent(channel) {
     const result1 = obj2.showInstantInviteActionSheet(channel, obj3);
   }, items14);
   const children = [closure_10(ConjureAppChannelSheetHeader, { channel }), , , , ];
-  const tmp23 = closure_12;
+  const tmp24 = closure_12;
   if (null != memo) {
-    let tmp24Result = null;
+    let tmp25Result = null;
     const TableRowGroup = tmp2(tmp3[23]).TableRowGroup;
     if (null != memo) {
       const obj6 = { onPress: memo, icon: closure_10(TableRowIcon, obj7), label: intl.string(tmp2(tmp3[27]).t.kHie4V) };
@@ -222,68 +223,68 @@ function ConjureAppChannelSheetContent(channel) {
       obj7 = { IconComponent: tmp2(tmp3[26]).RefreshIcon };
       TableRowIcon = tmp2(tmp3[25]).TableRowIcon;
       intl = tmp2(tmp3[27]).intl;
-      tmp24Result = tmp24(TableRow, obj6);
+      tmp25Result = tmp25(TableRow, obj6);
     }
-    const items16 = [tmp24Result, ];
-    let tmp24Result8 = null;
+    const items16 = [tmp25Result, ];
+    let tmp25Result8 = null;
     if (null != memo1) {
       const obj8 = { onPress: memo1, icon: closure_10(TableRowIcon2, obj9), label: intl2.string(tmp2(tmp3[27]).t.VkMnR2) };
       const TableRow2 = tmp2(tmp3[24]).TableRow;
       obj9 = { IconComponent: tmp2(tmp3[28]).DoorExitIcon };
       TableRowIcon2 = tmp2(tmp3[25]).TableRowIcon;
       intl2 = tmp2(tmp3[27]).intl;
-      tmp24Result8 = tmp24(TableRow2, obj8);
+      tmp25Result8 = tmp25(TableRow2, obj8);
     }
     const obj10 = { hasIcons: true, children: items16 };
-    items16[1] = tmp24Result8;
-    tmp22Result = tmp22(TableRowGroup, obj10);
+    items16[1] = tmp25Result8;
+    tmp23Result = tmp23(TableRowGroup, obj10);
   } else {
-    tmp22Result = null;
+    tmp23Result = null;
   }
-  children[1] = tmp22Result;
-  let tmp24Result9 = null;
+  children[1] = tmp23Result;
+  let tmp25Result9 = null;
   const TableRowGroup2 = tmp2(tmp3[23]).TableRowGroup;
   if (isConjureMobileEnabled) {
-    tmp24Result9 = null;
+    tmp25Result9 = null;
     if (null != remixProject) {
-      tmp24Result9 = null;
+      tmp25Result9 = null;
       if (null != guild_id) {
         const obj11 = { onPress: callback, icon: closure_10(TableRowIcon3, obj12), label: intl3.string(guild_id(tmp3[30]).XWgAfc) };
         const TableRow3 = tmp2(tmp3[24]).TableRow;
         obj12 = { IconComponent: tmp2(tmp3[29]).PaperPlusIcon };
         TableRowIcon3 = tmp2(tmp3[25]).TableRowIcon;
         intl3 = tmp2(tmp3[27]).intl;
-        tmp24Result9 = tmp24(TableRow3, obj11);
+        tmp25Result9 = tmp25(TableRow3, obj11);
       }
     }
   }
-  const items17 = [tmp24Result9, , , , ];
-  let tmp24Result10 = null;
+  const items17 = [tmp25Result9, , , , ];
+  let tmp25Result10 = null;
   if (isConjureMobileEnabled1) {
-    tmp24Result10 = null;
-    if (null != tmp7) {
-      tmp24Result10 = null;
+    tmp25Result10 = null;
+    if (null != tmp8) {
+      tmp25Result10 = null;
       if (null != guild_id) {
         const obj13 = { onPress: callback1, icon: closure_10(TableRowIcon4, obj14), label: intl4.string(guild_id(tmp3[30]).jMMrDM), trailing: closure_10(tmp2(tmp3[32]).TableRowArrow, {}) };
         const TableRow4 = tmp2(tmp3[24]).TableRow;
         obj14 = { IconComponent: tmp2(tmp3[31]).MagicWandIcon };
         TableRowIcon4 = tmp2(tmp3[25]).TableRowIcon;
         intl4 = tmp2(tmp3[27]).intl;
-        tmp24Result10 = tmp24(TableRow4, obj13);
+        tmp25Result10 = tmp25(TableRow4, obj13);
       }
     }
   }
-  items17[1] = tmp24Result10;
-  let tmp24Result11 = null;
+  items17[1] = tmp25Result10;
+  let tmp25Result11 = null;
   if (null != memo2) {
     const obj15 = { onPress: memo2, icon: closure_10(TableRowIcon5, obj16), label: intl5.string(tmp2(tmp3[27]).t.Sh2z9g) };
     const TableRow5 = tmp2(tmp3[24]).TableRow;
     obj16 = { IconComponent: tmp2(tmp3[33]).CircleInformationIcon };
     TableRowIcon5 = tmp2(tmp3[25]).TableRowIcon;
     intl5 = tmp2(tmp3[27]).intl;
-    tmp24Result11 = tmp24(TableRow5, obj15);
+    tmp25Result11 = tmp25(TableRow5, obj15);
   }
-  items17[2] = tmp24Result11;
+  items17[2] = tmp25Result11;
   const obj17 = { onPress: callback2, icon: closure_10(TableRowIcon6, { IconComponent: ChannelNotificationIcon }), label: string(canManageChannel ? t.XPDhcc : t.h850Ss), trailing: closure_10(tmp2(tmp3[32]).TableRowArrow, {}) };
   const TableRow6 = tmp2(tmp3[24]).TableRow;
   TableRowIcon6 = tmp2(tmp3[25]).TableRowIcon;
@@ -296,16 +297,16 @@ function ConjureAppChannelSheetContent(channel) {
   string = intl6.string;
   t = tmp2(tmp3[27]).t;
   items17[3] = closure_10(TableRow6, obj17);
-  let tmp24Result12 = null;
+  let tmp25Result12 = null;
   if (null != memo3) {
     const obj18 = { onPress: memo3, icon: closure_10(TableRowIcon7, obj19), label: intl7.string(guild_id(tmp3[30]).wum6n2), trailing: closure_10(tmp2(tmp3[32]).TableRowArrow, {}) };
     const TableRow7 = tmp2(tmp3[24]).TableRow;
     obj19 = { IconComponent: tmp2(tmp3[36]).ShieldIcon };
     TableRowIcon7 = tmp2(tmp3[25]).TableRowIcon;
     intl7 = tmp2(tmp3[27]).intl;
-    tmp24Result12 = tmp24(TableRow7, obj18);
+    tmp25Result12 = tmp25(TableRow7, obj18);
   }
-  items17[4] = tmp24Result12;
+  items17[4] = tmp25Result12;
   children[2] = closure_11(TableRowGroup2, { hasIcons: true, children: items17 });
   const TableRowGroup3 = tmp2(tmp3[23]).TableRowGroup;
   const obj20 = { onPress: callback3, icon: closure_10(TableRowIcon8, obj21), label: formatToPlainStringResult, trailing: closure_10(tmp2(tmp3[32]).TableRowArrow, {}) };
@@ -321,18 +322,18 @@ function ConjureAppChannelSheetContent(channel) {
     formatToPlainStringResult = intl8.string(tmp2(tmp3[27]).t.x87QCk);
   }
   const items18 = [closure_10(TableRow8, obj20), ];
-  let tmp24Result13 = null;
+  let tmp25Result13 = null;
   if (canInvite) {
     const obj23 = { onPress: callback4, icon: closure_10(TableRowIcon9, obj24), label: intl10.string(tmp2(tmp3[27]).t["f1+QIK"]), trailing: closure_10(tmp2(tmp3[32]).TableRowArrow, {}) };
     const TableRow9 = tmp2(tmp3[24]).TableRow;
     obj24 = { IconComponent: tmp2(tmp3[38]).GroupPlusIcon };
     TableRowIcon9 = tmp2(tmp3[25]).TableRowIcon;
     intl10 = tmp2(tmp3[27]).intl;
-    tmp24Result13 = tmp24(TableRow9, obj23);
+    tmp25Result13 = tmp25(TableRow9, obj23);
   }
-  items18[1] = tmp24Result13;
+  items18[1] = tmp25Result13;
   children[3] = closure_11(TableRowGroup3, { hasIcons: true, children: items18 });
-  let tmp24Result14 = null;
+  let tmp25Result14 = null;
   if (null != memo4) {
     const obj25 = { hasIcons: true, children: closure_10(TableRow10, obj26) };
     const TableRowGroup4 = tmp2(tmp3[23]).TableRowGroup;
@@ -341,10 +342,10 @@ function ConjureAppChannelSheetContent(channel) {
     obj27 = { IconComponent: tmp2(tmp3[39]).FlagIcon, variant: "danger" };
     TableRowIcon10 = tmp2(tmp3[25]).TableRowIcon;
     intl11 = tmp2(tmp3[27]).intl;
-    tmp24Result14 = tmp24(TableRowGroup4, obj25);
+    tmp25Result14 = tmp25(TableRowGroup4, obj25);
   }
-  children[4] = tmp24Result14;
-  return closure_11(tmp23, { children });
+  children[4] = tmp25Result14;
+  return closure_11(tmp24, { children });
 }
 let react = react_mod;
 ({ ChannelSettingsSections: metroImportDefault, InstantInviteSources: metroImportAll, Permissions: c9 } = Constants);
@@ -376,13 +377,13 @@ const memoResult = react.memo(function ConjureAppChannelSheet(channelId) {
   let tmp6 = null;
   if (null != stateFromStores) {
     const obj2 = { startExpanded: true, scrollable: true, children: closure_10(BottomSheetScrollView, obj3) };
-    const BottomSheet = tmp2(5329).BottomSheet;
+    const BottomSheet = tmp2(7596).BottomSheet;
     obj3 = { children: closure_10(SafeAreaPaddingView, obj4) };
-    BottomSheetScrollView = tmp2(5333).BottomSheetScrollView;
+    BottomSheetScrollView = tmp2(6939).BottomSheetScrollView;
     obj4 = { bottom: true, style: tmp.content, children: closure_10(Stack, obj5) };
-    SafeAreaPaddingView = tmp2(7538).SafeAreaPaddingView;
+    SafeAreaPaddingView = tmp2(7568).SafeAreaPaddingView;
     obj5 = { spacing: stateFromStores(575).space.PX_24, children: closure_10(ConjureAppChannelSheetContent, obj6) };
-    Stack = tmp2(6173).Stack;
+    Stack = tmp2(5707).Stack;
     obj6 = { channel: stateFromStores };
     tmp6 = closure_10(BottomSheet, obj2);
   }

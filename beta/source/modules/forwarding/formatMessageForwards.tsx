@@ -1,22 +1,22 @@
-// Module ID: 14436
-// Function ID: 14437
+// Module ID: 8397
+// Function ID: 8398
 // Name: formatMessageForwards
-// Dependencies: [11988, 4950, 4972, 5033, 5043, 1388, 1414, 1112, 5715, 4923, 11, 5717, 2]
+// Dependencies: [8398, 5035, 5057, 5118, 5128, 1389, 1416, 1113, 6573, 5008, 11, 5804, 2]
 // Exports: maybeCreateSingleForwardForMessage
 
-// Module 14436 (formatMessageForwards)
+// Module 8397 (formatMessageForwards)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import intl4 from "intl" /* 1112 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import DateUtils from "DateUtils" /* 4923 */;
-import isForwardMessageDefault from "isForwardMessage" /* 5715 */;
-import useChannelName from "useChannelName" /* 5717 */;
-import BasicGuildStore from "BasicGuildStore" /* 11988 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import PermissionStore from "PermissionStore" /* 5033 */;
-import RelationshipStore from "RelationshipStore" /* 5043 */;
-import UserStore from "UserStore" /* 1388 */;
+import intl4 from "intl" /* 1113 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import DateUtils from "DateUtils" /* 5008 */;
+import useChannelName from "useChannelName" /* 5804 */;
+import isForwardMessageDefault from "isForwardMessage" /* 6573 */;
+import BasicGuildStore from "BasicGuildStore" /* 8398 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 class MessageForward {
@@ -119,7 +119,7 @@ class MessageForward {
             obj8 = { id: null, size: 16, icon: null, canAnimate: false };
             ({ id: obj22.id, icon: obj22.icon } = guild);
             tmp3Result3 = AvatarUtilsDefault;
-            intl3 = tmp8(1112).intl;
+            intl3 = tmp8(1113).intl;
             obj9 = { origin: guild.name, timestamp: result };
           }
           return obj6;
@@ -130,7 +130,7 @@ class MessageForward {
             const tmp8Result = useChannelName;
             const channelName = tmp8Result.computeChannelName(channel1, tmp, tmp2, true);
             obj11 = { originLabel: channelName, timestampLabel: result, accessibilityLabel: intl.formatToPlainString(intl4.t["+l04BN"], obj12) };
-            intl = tmp8(1112).intl;
+            intl = tmp8(1113).intl;
             obj13 = obj10;
             obj12 = { origin: channelName, timestamp: result };
           } else {
@@ -162,7 +162,7 @@ class MessageForward {
         obj19 = { id: null, size: 16, icon: null, canAnimate: false };
         ({ id: obj18.id, icon: obj18.icon } = guild1);
         tmp3Result4 = AvatarUtilsDefault;
-        intl2 = tmp8(1112).intl;
+        intl2 = tmp8(1113).intl;
         obj20 = { origin: guild1.name, timestamp: result };
       }
       return obj16;

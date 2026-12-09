@@ -1,14 +1,14 @@
-// Module ID: 9019
-// Function ID: 9020
+// Module ID: 8969
+// Function ID: 8970
 // Name: ShareConstants
-// Dependencies: [9005, 2]
+// Dependencies: [8955, 2]
 // Exports: isAllowedType
 
-// Module 9019 (ShareConstants)
-import _mod9005 from "module_9005" /* 9005 */;
+// Module 8969 (ShareConstants)
+import _mod8955 from "module_8955" /* 8955 */;
 import size from "module_2" /* 2 */;
 
-const items = [_mod9005.AutocompleterResultTypes.USER, _mod9005.AutocompleterResultTypes.TEXT_CHANNEL, _mod9005.AutocompleterResultTypes.VOICE_CHANNEL, _mod9005.AutocompleterResultTypes.GROUP_DM];
+const items = [_mod8955.AutocompleterResultTypes.USER, _mod8955.AutocompleterResultTypes.TEXT_CHANNEL, _mod8955.AutocompleterResultTypes.VOICE_CHANNEL, _mod8955.AutocompleterResultTypes.GROUP_DM];
 const ALLOWED_TYPES = Array.from(items);
 const result = size.fileFinishedImporting("modules/share/ShareConstants.tsx");
 

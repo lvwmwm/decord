@@ -1,15 +1,15 @@
-// Module ID: 17159
-// Function ID: 17160
+// Module ID: 17517
+// Function ID: 17518
 // Name: TextAndMediaSyncSetting
-// Dependencies: [1193, 9614, 504, 12030, 1112, 6076, 2]
+// Dependencies: [1194, 8417, 504, 11776, 1113, 5576, 2]
 
-// Module 17159 (TextAndMediaSyncSetting)
+// Module 17517 (TextAndMediaSyncSetting)
 import get_initialized from "get initialized" /* 504 */;
-import intl2 from "intl" /* 1112 */;
-import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 6076 */;
-import SettingsConstants from "SettingsConstants" /* 9614 */;
-import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1193 */;
-import SettingBuilders from "SettingBuilders" /* 12030 */;
+import intl2 from "intl" /* 1113 */;
+import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5576 */;
+import SettingsConstants from "SettingsConstants" /* 8417 */;
+import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1194 */;
+import SettingBuilders from "SettingBuilders" /* 11776 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

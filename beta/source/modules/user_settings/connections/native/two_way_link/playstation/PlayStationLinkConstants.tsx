@@ -1,9 +1,9 @@
-// Module ID: 7843
-// Function ID: 7844
+// Module ID: 7889
+// Function ID: 7890
 // Name: PlayStationLinkConstants
 // Dependencies: [2]
 
-// Module 7843 (PlayStationLinkConstants)
+// Module 7889 (PlayStationLinkConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/connections/native/two_way_link/playstation/PlayStationLinkConstants.tsx");

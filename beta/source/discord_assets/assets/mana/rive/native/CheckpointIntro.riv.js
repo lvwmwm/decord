@@ -1,8 +1,8 @@
-// Module ID: 5241
-// Function ID: 5242
+// Module ID: 5326
+// Function ID: 5327
 // Dependencies: [2]
 
-// Module 5241
+// Module 5326
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/rive/native/CheckpointIntro.riv.js");

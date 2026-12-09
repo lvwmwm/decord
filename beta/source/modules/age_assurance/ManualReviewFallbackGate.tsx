@@ -1,20 +1,19 @@
-// Module ID: 7968
-// Function ID: 7969
+// Module ID: 8005
+// Function ID: 8006
 // Name: ManualReviewFallbackGate
-// Dependencies: [5, 7969, 7943, 7975, 572, 7976, 2]
+// Dependencies: [5, 8006, 8012, 8013, 2]
 // Exports: shouldShowManualReviewFallback
 
-// Module 7968 (ManualReviewFallbackGate)
-import SafetyHubUtils from "SafetyHubUtils" /* 7943 */;
-import ManualAgeAssuranceFallbackExperiment from "ManualAgeAssuranceFallbackExperiment" /* 7969 */;
-import AgeVerificationMethodsV2 from "AgeVerificationMethodsV2" /* 7975 */;
+// Module 8005 (ManualReviewFallbackGate)
+import ManualAgeAssuranceFallbackExperiment from "ManualAgeAssuranceFallbackExperiment" /* 8006 */;
+import AgeVerificationMethodsV2ActionCreators from "AgeVerificationMethodsV2ActionCreators" /* 8012 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4;
 
 let cleanupPromise = null;
-let result = size.fileFinishedImporting("modules/age_assurance/ManualReviewFallbackGate.tsx");
+const result = size.fileFinishedImporting("modules/age_assurance/ManualReviewFallbackGate.tsx");
 
 export function shouldShowManualReviewFallback(AUTOMATED_UNDERAGE_APPEALS) {
   let resolved;
@@ -23,8 +22,10 @@ export function shouldShowManualReviewFallback(AUTOMATED_UNDERAGE_APPEALS) {
     const tmp3 = cleanupPromise;
     const tmp4 = null;
     if (null == cleanupPromise) {
+      let tmp5 = _asyncToGenerator;
       const promise = (async (arg0, value) => {
-        let obj5;
+        let obj3;
+        let obj6;
         if (c4 === 2) {
           c4 = 3;
           throw new TypeError("Generator functions may not be called on executing generators");
@@ -54,26 +55,18 @@ export function shouldShowManualReviewFallback(AUTOMATED_UNDERAGE_APPEALS) {
                 let closure_1 = tmp;
                 closure_0 = undefined;
                 c2 = 1;
-                const obj13 = SafetyHubUtils;
-                const result = obj13.isCurrentUserSuspended();
-                const obj14 = AgeVerificationMethodsV2;
-                if (result) {
-                  c3 = 3;
-                  c4 = 1;
-                  const obj6 = { value: obj14.fetchAgeVerificationMethodsV2SuspendedUser(), done: false };
-                  return obj6;
-                } else {
-                  c3 = 2;
-                  c4 = 1;
-                  const obj7 = { value: obj14.fetchAgeVerificationMethodsV2(), done: false };
-                  return obj7;
-                }
+                c3 = 2;
+                c4 = 1;
+                const obj5 = { value: obj6.getAgeVerificationMethodsV2(), done: false };
+                obj6 = AgeVerificationMethodsV2ActionCreators;
+                return obj5;
               }
             } else if (1 === c3) {
               c2 = 0;
               c4 = 3;
               return { value: false, done: true };
             } else {
+              let tmp5;
               if (2 === c3) {
                 if (arg0 === 1) {
                   c4 = 3;
@@ -81,54 +74,39 @@ export function shouldShowManualReviewFallback(AUTOMATED_UNDERAGE_APPEALS) {
                 } else if (arg0 === 2) {
                   c2 = 0;
                   c4 = 3;
-                  const obj8 = { value, done: true };
-                  return obj8;
-                }
-              } else {
-                let flag;
-                if (3 === c3) {
-                  if (arg0 === 1) {
-                    c4 = 3;
-                    throw value;
-                  } else if (arg0 === 2) {
-                    c2 = 0;
-                    c4 = 3;
-                    const obj9 = { value, done: true };
-                    return obj9;
-                  }
-                } else if (arg0 === 1) {
-                  c4 = 3;
-                  throw value;
-                } else if (arg0 === 2) {
-                  c2 = 0;
-                  c4 = 3;
-                  const obj = { value, done: true };
-                  return obj;
+                  const obj7 = { value, done: true };
+                  return obj7;
                 } else {
-                  flag = 0 === value.length;
+                  closure_0 = value;
+                  tmp5 = null == closure_0.outageBannerMessage;
+                  if (tmp5) {
+                    c3 = 3;
+                    c4 = 1;
+                    const obj8 = { value: obj3.getAvailableMethodsV2(closure_0.methods), done: false };
+                    obj3 = closure_129_0(closure_129_1[3]);
+                    return obj8;
+                  }
                 }
+              } else if (arg0 === 1) {
+                c4 = 3;
+                throw value;
+              } else if (arg0 === 2) {
                 c2 = 0;
                 c4 = 3;
-                const obj10 = { value: flag, done: true };
-                return obj10;
+                const obj = { value, done: true };
+                return obj;
+              } else {
+                tmp5 = 0 === value.length;
               }
-              closure_0 = value;
-              const obj11 = { type: "AGE_VERIFICATION_METHODS_V2_LOAD_SUCCESS", methods: closure_0.methods, footerMessage: closure_0.footerMessage, outageBannerMessage: closure_0.outageBannerMessage };
-              const obj3 = closure_129_1(closure_129_2[4]);
-              obj3.dispatch(obj11);
-              flag = false;
-              if (null == closure_0.outageBannerMessage) {
-                c3 = 4;
-                c4 = 1;
-                const obj12 = { value: obj5.getAvailableMethodsV2(closure_0.methods), done: false };
-                obj5 = closure_129_0(closure_129_2[5]);
-                return obj12;
-              }
+              c2 = 0;
+              c4 = 3;
+              const obj9 = { value: tmp5, done: true };
+              return obj9;
             }
-          } catch (tmp19) {
+          } catch (tmp13) {
             if (0 === c2) {
               c4 = 3;
-              throw tmp19;
+              throw tmp13;
             } else {
               c3 = 1;
             }
@@ -136,13 +114,12 @@ export function shouldShowManualReviewFallback(AUTOMATED_UNDERAGE_APPEALS) {
         }
       })();
       cleanupPromise = promise.finally(() => {
-        c4 = null;
+        c3 = null;
       });
     }
     resolved = cleanupPromise;
   } else {
     const tmp = globalThis;
-    let flag = false;
     resolved = Promise.resolve(false);
   }
   return resolved;

@@ -1,31 +1,31 @@
-// Module ID: 8577
-// Function ID: 8578
+// Module ID: 9121
+// Function ID: 9122
 // Name: StageChannelUpsell
-// Dependencies: [32, 19, 17, 4954, 8578, 8533, 1071, 21, 5101, 575, 6210, 1187, 7810, 5788, 8579, 5692, 1112, 5699, 6188, 8580, 2121, 5315, 2]
+// Dependencies: [32, 19, 17, 5039, 9122, 9078, 1071, 21, 5186, 575, 6809, 1188, 7856, 5904, 9123, 5708, 1113, 5722, 5755, 9124, 2124, 5617, 2]
 // Exports: default
 
-// Module 8577 (StageChannelUpsell)
+// Module 9121 (StageChannelUpsell)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl5 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import asyncRequire from "asyncRequire" /* 2121 */;
-import ChannelRecord from "ChannelRecord" /* 4954 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import components_Button_Button from "components/Button/Button" /* 5699 */;
-import FastImageDefault from "FastImage" /* 5788 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
-import Pressables from "Pressables" /* 6210 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7810 */;
-import GuildEventModalConstants from "GuildEventModalConstants" /* 8533 */;
-import StageChannelUpsellCardStore from "StageChannelUpsellCardStore" /* 8578 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 8579 */;
+import intl5 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import ChannelRecord from "ChannelRecord" /* 5039 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import components_Button_Button from "components/Button/Button" /* 5722 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import Pressables from "Pressables" /* 6809 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7856 */;
+import GuildEventModalConstants from "GuildEventModalConstants" /* 9078 */;
+import StageChannelUpsellCardStore from "StageChannelUpsellCardStore" /* 9122 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 9123 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -117,7 +117,7 @@ export default function StageChannelUpsell(arg0) {
               obj.popWithKey(closure_1_11);
             }
           };
-          obj2.pushLazy(asyncRequire(8580, dependencyMap.paths), obj3, CREATE_CHANNEL_MODAL_KEY);
+          obj2.pushLazy(asyncRequire(9124, dependencyMap.paths), obj3, CREATE_CHANNEL_MODAL_KEY);
           closure_2();
           const obj4 = ActionSheetActionCreatorsDefault;
           obj4.hideActionSheet();

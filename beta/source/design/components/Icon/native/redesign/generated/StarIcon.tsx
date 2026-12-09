@@ -1,14 +1,14 @@
-// Module ID: 9827
-// Function ID: 9828
+// Module ID: 9816
+// Function ID: 9817
 // Name: StarIcon
-// Dependencies: [19, 21, 575, 5787, 9828, 2]
+// Dependencies: [19, 21, 575, 5903, 9817, 2]
 // Exports: StarIcon
 
-// Module 9827 (StarIcon)
+// Module 9816 (StarIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5787 */;
-import AssetRegistry from "AssetRegistry" /* 9828 */;
+import BaseIconImage2 from "BaseIconImage" /* 5903 */;
+import AssetRegistry from "AssetRegistry" /* 9817 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

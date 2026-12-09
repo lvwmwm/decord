@@ -1,10 +1,10 @@
 // Module ID: 3482
 // Function ID: 3483
 // Name: AssetRegistry
-// Dependencies: [1118]
+// Dependencies: [1119]
 
 // Module 3482 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1118 */;
+import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/voice_panel/native/dock", scales: [1], hash: "d24bba461b937c817a1f5469143e0980", name: "VoicePanelDock.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9yZXF1ZXN0X3RvX3N0cmVhbQ==", scales: [1], hash: "2238f72a60ed31c11394a56b253f12d5", name: "pl.messages.2238f72a60ed31c11394a56b253f12d5.compiled.messages", type: "jsona" });

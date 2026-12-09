@@ -1,10 +1,10 @@
-// Module ID: 5041
-// Function ID: 5042
+// Module ID: 5126
+// Function ID: 5127
 // Name: ThreadActionUtils
 // Dependencies: [502, 2]
 // Exports: doesThreadMembersActionAffectMe
 
-// Module 5041 (ThreadActionUtils)
+// Module 5126 (ThreadActionUtils)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 

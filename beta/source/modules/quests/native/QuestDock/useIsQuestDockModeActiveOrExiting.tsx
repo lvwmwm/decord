@@ -1,21 +1,21 @@
-// Module ID: 16870
-// Function ID: 16871
+// Module ID: 17228
+// Function ID: 17229
 // Name: useIsQuestDockModeActiveOrExiting
-// Dependencies: [19, 16753, 16754, 1655, 5702, 8678, 2]
+// Dependencies: [19, 17112, 17113, 1658, 5719, 8846, 2]
 // Exports: default
 
-// Module 16870 (useIsQuestDockModeActiveOrExiting)
-import _mod1655 from "module_1655" /* 1655 */;
-import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8678 */;
-import QuestDockConstants from "QuestDockConstants" /* 16753 */;
-import QuestDockGestureContext from "QuestDockGestureContext" /* 16754 */;
+// Module 17228 (useIsQuestDockModeActiveOrExiting)
+import _mod1658 from "module_1658" /* 1658 */;
+import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8846 */;
+import QuestDockConstants from "QuestDockConstants" /* 17112 */;
+import QuestDockGestureContext from "QuestDockGestureContext" /* 17113 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let _undefined, _undefined2, _undefined3;
 
 let tmp;
-const spring_spring = tmp(5702);
+const spring_spring = tmp(5719);
 let closure_4 = QuestDockConstants.QUEST_DOCK_MODE_CHANGE_PHYSICS;
 let closure_5 = { code: "(function useIsQuestDockModeActiveOrExitingTsx1(){let[activeQuestDockMode,mode]=this.__closure;return activeQuestDockMode.get()===mode;})" };
 let closure_6 = { code: "(function useIsQuestDockModeActiveOrExitingTsx2(finished){let[activeQuestDockMode,mode,isActiveOrExiting]=this.__closure;if(finished===true&&activeQuestDockMode.get()!==mode){isActiveOrExiting.set(false);}})" };
@@ -37,11 +37,11 @@ export default function useIsQuestDockModeActiveOrExiting(arg0) {
   let tmp2 = dependencyMap;
   let tmp = require;
   const activeQuestDockMode = react.useContext(QuestDockGestureContext.QuestDockGestureContext).activeQuestDockMode;
-  const obj = _mod1655;
+  const obj = _mod1658;
   const sharedValue = obj.useSharedValue(activeQuestDockMode.get() === arg0);
-  const obj2 = _mod1655;
+  const obj2 = _mod1658;
   const sharedValue1 = obj2.useSharedValue(0);
-  const tmp5 = _mod1655;
+  const tmp5 = _mod1658;
   let items = [closure_5, activeQuestDockMode, arg0];
   [tmp6, tmp7, tmp8] = items;
   function useIsQuestDockModeActiveOrExitingTsx1() {

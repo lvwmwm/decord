@@ -1,27 +1,27 @@
-// Module ID: 14960
-// Function ID: 14961
+// Module ID: 15676
+// Function ID: 15677
 // Name: ContentInventoryActivityImageUtils
-// Dependencies: [19, 2166, 1071, 2146, 8815, 7709, 1112, 14961, 8777, 14963, 11438, 1414, 14967, 6236, 14968, 7724, 7573, 504, 1257, 8818, 2]
+// Dependencies: [19, 2170, 1071, 2149, 8738, 7741, 1113, 15677, 9303, 15678, 10572, 1416, 15608, 7421, 15682, 5571, 7616, 504, 1258, 8741, 2]
 // Exports: getApplicationImage, useImageForActivity, useImageForContentEntry
 
-// Module 14960 (ContentInventoryActivityImageUtils)
+// Module 15676 (ContentInventoryActivityImageUtils)
 import react from "react" /* 19 */;
-import intl5 from "intl" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import Constants2 from "Constants" /* 2146 */;
-import PlatformsDefault from "Platforms" /* 6236 */;
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7573 */;
-import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7709 */;
-import conjurePresenceActivity from "conjurePresenceActivity" /* 7724 */;
-import useGame2 from "useGame" /* 8777 */;
-import ContentInventoryTypes from "ContentInventoryTypes" /* 8815 */;
-import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 8818 */;
-import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 11438 */;
-import useEntryActivityAndApplicationDefault from "useEntryActivityAndApplication" /* 14961 */;
-import isOnXboxDefault from "isOnXbox" /* 14967 */;
-import isOnPlayStationDefault from "isOnPlayStation" /* 14968 */;
-import ApplicationStore from "ApplicationStore" /* 2166 */;
+import intl5 from "intl" /* 1113 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import Constants2 from "Constants" /* 2149 */;
+import conjurePresenceActivity from "conjurePresenceActivity" /* 5571 */;
+import PlatformsDefault from "Platforms" /* 7421 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7616 */;
+import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7741 */;
+import ContentInventoryTypes from "ContentInventoryTypes" /* 8738 */;
+import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 8741 */;
+import useGame2 from "useGame" /* 9303 */;
+import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 10572 */;
+import isOnXboxDefault from "isOnXbox" /* 15608 */;
+import useEntryActivityAndApplicationDefault from "useEntryActivityAndApplication" /* 15677 */;
+import isOnPlayStationDefault from "isOnPlayStation" /* 15682 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -69,21 +69,21 @@ function useComputedImagesForActivity(activity, activityApplication) {
         tmp17 = { src: guildIconURL };
         const obj3 = { src: guildIconURL };
       }
-      obj14 = { largeImage: tmp17, smallImage: "isArray" };
-      const obj4 = { largeImage: tmp17, smallImage: "isArray" };
+      obj14 = { largeImage: tmp17, smallImage: "t" };
+      const obj4 = { largeImage: tmp17, smallImage: "t" };
     } else if (isOnXboxDefault(activity)) {
-      const obj5 = { largeImage: obj6, smallImage: "isArray" };
+      const obj5 = { largeImage: obj6, smallImage: "t" };
       obj6 = { src: tmp2Result3.get(metroRequire.XBOX).icon.customPNG, alt: intl4.string(intl5.t.Nfvo72) };
       tmp2Result3 = PlatformsDefault;
-      intl4 = tmp18(1112).intl;
+      intl4 = tmp18(1113).intl;
       obj14 = obj5;
     } else {
       if (null == smallImage) {
         if (isOnPlayStationDefault(activity)) {
-          const obj7 = { largeImage: obj8, smallImage: "isArray" };
+          const obj7 = { largeImage: obj8, smallImage: "t" };
           obj8 = { src: tmp2Result4.get(metroRequire.PLAYSTATION).icon.lightPNG, alt: intl3.string(intl5.t.fFl4jo) };
           tmp2Result4 = PlatformsDefault;
-          intl3 = tmp18(1112).intl;
+          intl3 = tmp18(1113).intl;
           obj14 = obj7;
         }
       }
@@ -94,8 +94,8 @@ function useComputedImagesForActivity(activity, activityApplication) {
         if (activity != null) {
           name1 = activity.name;
         }
-        obj14 = { largeImage: obj9, smallImage: "isArray" };
-        const obj10 = { largeImage: obj9, smallImage: "isArray" };
+        obj14 = { largeImage: obj9, smallImage: "t" };
+        const obj10 = { largeImage: obj9, smallImage: "t" };
       } else {
         let name;
         let iconURL;
@@ -109,12 +109,12 @@ function useComputedImagesForActivity(activity, activityApplication) {
         if (null != iconURL) {
           const obj11 = { src: iconURL, alt: stringResult };
           if (null == name) {
-            const intl2 = tmp18(1112).intl;
-            stringResult = intl2.string(tmp18(1112).t["2B/phM"]);
+            const intl2 = tmp18(1113).intl;
+            stringResult = intl2.string(tmp18(1113).t["2B/phM"]);
           } else {
-            const intl = tmp18(1112).intl;
+            const intl = tmp18(1113).intl;
             const obj12 = { applicationName: name };
-            stringResult = intl.formatToPlainString(tmp18(1112).t.tiKyYg, obj12);
+            stringResult = intl.formatToPlainString(tmp18(1113).t.tiKyYg, obj12);
           }
           tmp7 = obj11;
         }
@@ -122,7 +122,7 @@ function useComputedImagesForActivity(activity, activityApplication) {
           obj14 = { largeImage: tmp7, smallImage };
           const obj13 = { largeImage: tmp7, smallImage };
         } else {
-          obj14 = { largeImage: smallImage, smallImage: "isArray" };
+          obj14 = { largeImage: smallImage, smallImage: "t" };
         }
       }
     }
@@ -239,7 +239,7 @@ function useRichImageForActivity(activity, activityApplication) {
   }
   const data = useGame(canonicalGameId).data;
   if (null == activity) {
-    return { largeImage: "t", smallImage: "formatToPlainString" };
+    return { largeImage: "find", smallImage: "AnalyticEvents" };
   } else {
     let large_image;
     if (activity != null) {
@@ -308,7 +308,7 @@ function useRichImageForActivity(activity, activityApplication) {
       if (null != data) {
         if (null != iconURL) {
           const obj3 = { src: iconURL, alt: intl.formatToPlainString(intl5.t.tiKyYg, obj4) };
-          intl = tmp(1112).intl;
+          intl = tmp(1113).intl;
           tmp20 = obj3;
           obj4 = { applicationName: data.name };
         }
@@ -328,12 +328,12 @@ function useRichImageForActivity(activity, activityApplication) {
       if (null != iconURL1) {
         const obj5 = { src: iconURL1, alt: stringResult };
         if (null == name) {
-          const intl3 = tmp(1112).intl;
-          stringResult = intl3.string(tmp(1112).t["2B/phM"]);
+          const intl3 = tmp(1113).intl;
+          stringResult = intl3.string(tmp(1113).t["2B/phM"]);
         } else {
-          const intl2 = tmp(1112).intl;
+          const intl2 = tmp(1113).intl;
           const obj6 = { applicationName: name };
-          stringResult = intl2.formatToPlainString(tmp(1112).t.tiKyYg, obj6);
+          stringResult = intl2.formatToPlainString(tmp(1113).t.tiKyYg, obj6);
         }
         tmp23 = obj5;
       }
@@ -416,17 +416,17 @@ export function useImageForContentEntry(trackingSource) {
       obj8 = { largeImage, smallImage };
       const obj4 = { largeImage, smallImage };
     } else if (null != tmp7) {
-      obj8 = { largeImage: tmp7, smallImage: "isArray" };
-      const obj5 = { largeImage: tmp7, smallImage: "isArray" };
+      obj8 = { largeImage: tmp7, smallImage: "t" };
+      const obj5 = { largeImage: tmp7, smallImage: "t" };
     } else {
       if (null != coverURL) {
         if (showCoverImage) {
-          const obj6 = { largeImage: obj7, smallImage: "isArray" };
+          const obj6 = { largeImage: obj7, smallImage: "t" };
           obj8 = obj6;
           obj7 = { src: coverURL };
         }
       }
-      obj8 = { largeImage: largeImage2, smallImage: "isArray" };
+      obj8 = { largeImage: largeImage2, smallImage: "t" };
     }
     const obj9 = { activity, application: fallbackApplication, largeImageSrc: src, trackingSource };
     const tmp9 = useTrackActivityDefaultIcon;

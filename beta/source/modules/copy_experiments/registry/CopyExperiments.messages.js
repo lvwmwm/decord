@@ -1,11 +1,11 @@
-// Module ID: 2573
-// Function ID: 2574
-// Dependencies: [1116, 2574, 1152, 2]
+// Module ID: 2580
+// Function ID: 2581
+// Dependencies: [1117, 2581, 1153, 2]
 
-// Module 2573
-import AssetJsonUtils from "AssetJsonUtils" /* 1116 */;
-import AssetRegistry from "AssetRegistry" /* 2574 */;
-import module_1152_mod from "module_1152" /* 1152 */;
+// Module 2580
+import AssetJsonUtils from "AssetJsonUtils" /* 1117 */;
+import AssetRegistry from "AssetRegistry" /* 2581 */;
+import module_1153_mod from "module_1153" /* 1153 */;
 import size from "module_2" /* 2 */;
 
 let obj = {
@@ -15,10 +15,10 @@ let obj = {
     return jsonAsset.then((result) => ({ default: result }));
   }
 };
-let module_1152 = module_1152_mod;
-const loader = module_1152.createLoader(obj, "en-US");
-module_1152 = module_1152_mod;
-const messagesProxy = module_1152.makeMessagesProxy(loader);
+let module_1153 = module_1153_mod;
+const loader = module_1153.createLoader(obj, "en-US");
+module_1153 = module_1153_mod;
+const messagesProxy = module_1153.makeMessagesProxy(loader);
 const result = size.fileFinishedImporting("modules/copy_experiments/registry/CopyExperiments.messages.js");
 
 export default messagesProxy;

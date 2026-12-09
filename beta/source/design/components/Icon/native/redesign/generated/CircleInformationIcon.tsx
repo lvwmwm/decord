@@ -1,15 +1,15 @@
-// Module ID: 5805
-// Function ID: 5806
+// Module ID: 5921
+// Function ID: 5922
 // Name: CircleInformationIcon
-// Dependencies: [19, 17, 21, 575, 5787, 5806, 5807, 2]
+// Dependencies: [19, 17, 21, 575, 5903, 5922, 5923, 2]
 // Exports: CircleInformationIcon
 
-// Module 5805 (CircleInformationIcon)
+// Module 5921 (CircleInformationIcon)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage3 from "BaseIconImage" /* 5787 */;
-import AssetRegistry from "AssetRegistry" /* 5806 */;
-import AssetRegistry2 from "AssetRegistry" /* 5807 */;
+import BaseIconImage3 from "BaseIconImage" /* 5903 */;
+import AssetRegistry from "AssetRegistry" /* 5922 */;
+import AssetRegistry2 from "AssetRegistry" /* 5923 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

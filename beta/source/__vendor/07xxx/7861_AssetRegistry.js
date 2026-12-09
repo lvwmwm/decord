@@ -1,10 +1,10 @@
 // Module ID: 7861
 // Function ID: 7862
 // Name: AssetRegistry
-// Dependencies: [1118]
+// Dependencies: [1119]
 
 // Module 7861 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1118 */;
+import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/user_settings", width: 152, height: 123, scales: [2, 3], hash: "0669c0bbd186eac68c76b3fb934f05f4", name: "crunchyroll_connect", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "f675dc68337355a0cf14fc6856097557", name: "GameControllerIcon", type: "png" });

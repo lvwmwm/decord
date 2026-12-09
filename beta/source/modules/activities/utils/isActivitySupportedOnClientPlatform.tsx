@@ -1,11 +1,11 @@
-// Module ID: 10255
-// Function ID: 10256
+// Module ID: 14224
+// Function ID: 14225
 // Name: isActivitySupportedOnClientPlatform
-// Dependencies: [1380, 2148, 2]
+// Dependencies: [1381, 2151, 2]
 // Exports: default
 
-// Module 10255 (isActivitySupportedOnClientPlatform)
-import PlatformUtils from "PlatformUtils" /* 1380 */;
+// Module 14224 (isActivitySupportedOnClientPlatform)
+import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/utils/isActivitySupportedOnClientPlatform.tsx");
@@ -14,11 +14,11 @@ export default function isActivitySupportedOnClientPlatform(arr) {
   let IOS;
   const obj = PlatformUtils;
   if (obj.isIOS()) {
-    IOS = tmp(2148).EmbeddedActivitySupportedPlatforms.IOS;
+    IOS = tmp(2151).EmbeddedActivitySupportedPlatforms.IOS;
   } else {
     const tmpResult = PlatformUtils;
     const isAndroidResult = tmpResult.isAndroid();
-    const EmbeddedActivitySupportedPlatforms = tmp(2148).EmbeddedActivitySupportedPlatforms;
+    const EmbeddedActivitySupportedPlatforms = tmp(2151).EmbeddedActivitySupportedPlatforms;
     IOS = isAndroidResult ? EmbeddedActivitySupportedPlatforms.ANDROID : EmbeddedActivitySupportedPlatforms.WEB;
   }
   let flag;

@@ -1,12 +1,12 @@
-// Module ID: 6195
-// Function ID: 6196
+// Module ID: 8714
+// Function ID: 8715
 // Name: Constants
-// Dependencies: [1071, 6196, 2]
+// Dependencies: [1071, 8715, 2]
 // Exports: getBadgeAssetFromCDN, getBadgeName
 
-// Module 6195 (Constants)
+// Module 8714 (Constants)
 import Constants from "Constants" /* 1071 */;
-import BadgeId from "BadgeId" /* 6196 */;
+import BadgeId from "BadgeId" /* 8715 */;
 import size from "module_2" /* 2 */;
 
 const Endpoints = Constants.Endpoints;
@@ -25,7 +25,7 @@ export function getBadgeName(GIFTING) {
   return formatted;
 }
 export const USER_PROFILE_POPOUT_KEY = "user-profile-popout";
-export const UserProfileSections = { FEATURED: "FEATURED", USER_INFO: "USER_INFO", BOT_INFO: "BOT_INFO", ACTIVITY: "ACTIVITY", MUTUALS: "MUTUALS", MUTUAL_GUILDS: "MUTUAL_GUILDS", MUTUAL_FRIENDS: "MUTUAL_FRIENDS", BOT_DATA_ACCESS: "BOT_DATA_ACCESS", WIDGETS: "WIDGETS", WISHLIST: "WISHLIST", MAIN: "MAIN" };
+export const UserProfileSections = { FEATURED: "FEATURED", USER_INFO: "USER_INFO", BOT_COMMANDS: "BOT_COMMANDS", ACTIVITY: "ACTIVITY", MUTUALS: "MUTUALS", MUTUAL_GUILDS: "MUTUAL_GUILDS", MUTUAL_FRIENDS: "MUTUAL_FRIENDS", BOT_DATA_ACCESS: "BOT_DATA_ACCESS", WIDGETS: "WIDGETS", WISHLIST: "WISHLIST", MAIN: "MAIN" };
 export const UserProfileSubsections = { ROLES: "ROLES", CONNECTIONS: "CONNECTIONS", APPS: "APPS", NOTE: "NOTE", RECENT_ACTIVITY: "RECENT_ACTIVITY" };
 export const UserProfileActivityDisplays = { LIVE: "live", RECENT: "recent", VOICE: "voice" };
 export const TrackUserProfileLayouts = { POPOUT: "POPOUT", MODAL: "MODAL", MODAL_V2: "MODAL_V2", SIDEBAR: "SIDEBAR", ACCOUNT_POPOUT: "ACCOUNT_POPOUT", ACTION_SHEET: "ACTION_SHEET", YOU_SCREEN: "YOU_SCREEN", EMBED: "EMBED" };

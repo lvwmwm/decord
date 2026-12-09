@@ -1,9 +1,9 @@
-// Module ID: 18068
-// Function ID: 18069
+// Module ID: 18420
+// Function ID: 18421
 // Name: MobileGameCommunitiesConstants
 // Dependencies: [2]
 
-// Module 18068 (MobileGameCommunitiesConstants)
+// Module 18420 (MobileGameCommunitiesConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_community_upsell/native/MobileGameCommunitiesConstants.tsx");

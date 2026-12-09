@@ -1,14 +1,14 @@
-// Module ID: 11983
-// Function ID: 11984
+// Module ID: 11735
+// Function ID: 11736
 // Name: VoiceChannelStartTimeStore
-// Dependencies: [5907, 1088, 504, 1092, 572, 2]
+// Dependencies: [5762, 1088, 504, 1092, 572, 2]
 
-// Module 11983 (VoiceChannelStartTimeStore)
+// Module 11735 (VoiceChannelStartTimeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5907 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5762 */;
 import size from "module_2" /* 2 */;
 
 function _toTimestampMs(arg0) {

@@ -1,14 +1,14 @@
-// Module ID: 17838
-// Function ID: 17839
+// Module ID: 18190
+// Function ID: 18191
 // Name: usePrivateChannelWaveEligible
-// Dependencies: [6449, 5043, 4957, 1071, 504, 11, 4923, 2170, 11888, 2]
+// Dependencies: [6114, 5128, 5042, 1071, 504, 11, 5008, 2174, 11625, 2]
 // Exports: usePrivateChannelWaveEligible
 
-// Module 17838 (usePrivateChannelWaveEligible)
+// Module 18190 (usePrivateChannelWaveEligible)
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 4957 */;
-import MessageStore from "MessageStore" /* 6449 */;
-import RelationshipStore from "RelationshipStore" /* 5043 */;
+import ChannelConstants from "ChannelConstants" /* 5042 */;
+import MessageStore from "MessageStore" /* 6114 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -64,8 +64,8 @@ export function usePrivateChannelWaveEligible(isDM, arg1) {
   const extractTimestampResult = obj5.extractTimestamp(isDM.id);
   const isWithinInterval = require("DateUtils").isWithinInterval;
   require("DateUtils");
-  const tmp10 = recipientId(2170)();
-  const isWithinIntervalResult = isWithinInterval(tmp10, recipientId(2170)(extractTimestampResult), 1814400000);
+  const tmp10 = recipientId(2174)();
+  const isWithinIntervalResult = isWithinInterval(tmp10, recipientId(2174)(extractTimestampResult), 1814400000);
   const obj6 = require("useStrangerDangerWarning");
   const strangerDangerWarning = obj6.useStrangerDangerWarning(isDM.id);
   if (tmp) {

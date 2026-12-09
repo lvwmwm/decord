@@ -1,15 +1,15 @@
-// Module ID: 12044
-// Function ID: 12045
+// Module ID: 11790
+// Function ID: 11791
 // Name: useLegacyExperiments
-// Dependencies: [32, 19, 5718, 5719, 5829, 5826, 5827, 504, 2]
+// Dependencies: [32, 19, 5606, 5607, 5814, 5610, 5812, 504, 2]
 // Exports: getLegacyExperiments, useLegacyExperiments
 
-// Module 12044 (useLegacyExperiments)
+// Module 11790 (useLegacyExperiments)
 import react from "react" /* 19 */;
-import ExperimentManager from "ExperimentManager" /* 5826 */;
+import ExperimentManager from "ExperimentManager" /* 5610 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ExperimentStore from "ExperimentStore" /* 5718 */;
-import ExperimentConstants from "ExperimentConstants" /* 5719 */;
+import ExperimentStore from "ExperimentStore" /* 5606 */;
+import ExperimentConstants from "ExperimentConstants" /* 5607 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;

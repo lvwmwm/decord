@@ -1,10 +1,10 @@
-// Module ID: 4945
-// Function ID: 4946
+// Module ID: 5030
+// Function ID: 5031
 // Name: Timers
 // Dependencies: [5, 2]
 // Exports: timeoutPromise
 
-// Module 4945 (Timers)
+// Module 5030 (Timers)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

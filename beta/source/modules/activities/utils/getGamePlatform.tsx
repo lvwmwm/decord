@@ -1,12 +1,12 @@
-// Module ID: 19157
-// Function ID: 19158
+// Module ID: 19518
+// Function ID: 19519
 // Name: getGamePlatform
-// Dependencies: [6073, 14967, 7826, 2]
+// Dependencies: [5570, 15608, 7872, 2]
 // Exports: default
 
-// Module 19157 (getGamePlatform)
-import ActivityTypes from "ActivityTypes" /* 6073 */;
-import isOnXboxDefault from "isOnXbox" /* 14967 */;
+// Module 19518 (getGamePlatform)
+import ActivityTypes from "ActivityTypes" /* 5570 */;
+import isOnXboxDefault from "isOnXbox" /* 15608 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/utils/getGamePlatform.tsx");
@@ -20,11 +20,11 @@ export default function getGamePlatform(type) {
       if (type.type === ActivityTypes.ActivityTypes.PLAYING) {
         let DESKTOP;
         if (isOnXboxDefault(type)) {
-          DESKTOP = tmp2(7826).ActivityGamePlatforms.XBOX;
+          DESKTOP = tmp2(7872).ActivityGamePlatforms.XBOX;
         } else if (null != type.platform) {
           DESKTOP = type.platform;
         } else {
-          DESKTOP = tmp2(7826).ActivityGamePlatforms.DESKTOP;
+          DESKTOP = tmp2(7872).ActivityGamePlatforms.DESKTOP;
         }
         tmp = DESKTOP;
       }

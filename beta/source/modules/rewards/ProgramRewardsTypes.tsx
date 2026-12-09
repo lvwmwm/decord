@@ -1,11 +1,11 @@
-// Module ID: 15286
-// Function ID: 15287
+// Module ID: 15583
+// Function ID: 15584
 // Name: ProgramRewardsTypes
-// Dependencies: [2, 15287, 15288]
+// Dependencies: [2, 15584, 15585]
 
-// Module 15286 (ProgramRewardsTypes)
-import RewardProgram from "RewardProgram" /* 15287 */;
-import ProgramCurrentState from "ProgramCurrentState" /* 15288 */;
+// Module 15583 (ProgramRewardsTypes)
+import RewardProgram from "RewardProgram" /* 15584 */;
+import ProgramCurrentState from "ProgramCurrentState" /* 15585 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/rewards/ProgramRewardsTypes.tsx");

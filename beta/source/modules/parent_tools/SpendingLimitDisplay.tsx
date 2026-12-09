@@ -1,17 +1,17 @@
-// Module ID: 16483
-// Function ID: 16484
+// Module ID: 16838
+// Function ID: 16839
 // Name: SpendingLimitDisplay
-// Dependencies: [1232, 8271, 1390, 504, 16392, 6383, 6384, 1112, 2867, 2]
+// Dependencies: [1233, 8277, 1391, 504, 16744, 5976, 5977, 1113, 2874, 2]
 // Exports: useSpendingLimitDisplayState, useSpendingLimitFromUserSettings
 
-// Module 16483 (SpendingLimitDisplay)
+// Module 16838 (SpendingLimitDisplay)
 import get_initialized from "get initialized" /* 504 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import _modDef2867 from "module_2867" /* 2867 */;
-import PriceUtils from "PriceUtils" /* 6383 */;
-import SpendingLimitUtils from "SpendingLimitUtils" /* 16392 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8271 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
+import _modDef2874 from "module_2874" /* 2874 */;
+import PriceUtils from "PriceUtils" /* 5976 */;
+import SpendingLimitUtils from "SpendingLimitUtils" /* 16744 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8277 */;
 import size from "module_2" /* 2 */;
 
 function getSpendingLimitDisplayState(amount, arg1) {
@@ -33,17 +33,17 @@ function getSpendingLimitDisplayState(amount, arg1) {
       return { kind: "spent", monthlyText: formatRateResult };
     } else {
       let obj;
-      let num = tmp6(6384).CurrencyExponents[amount.currency];
+      let num = tmp6(5977).CurrencyExponents[amount.currency];
       if (num == null) {
         num = 2;
       }
       const diff = amount.amount - arg1;
       if (diff <= 10 * 10 ** num) {
         const obj3 = { kind: "close-to-limit", monthlyText: formatRateResult, remainingText: formatToPlainString(prop, obj4) };
-        const intl = tmp6(1112).intl;
+        const intl = tmp6(1113).intl;
         formatToPlainString = intl.formatToPlainString;
         obj4 = { amount: tmp6Result.formatPrice(diff, currency) };
-        prop = _modDef2867["+Q+bU1"];
+        prop = _modDef2874["+Q+bU1"];
         obj = obj3;
         tmp6Result = PriceUtils;
       } else {

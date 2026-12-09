@@ -1,10 +1,10 @@
-// Module ID: 19406
-// Function ID: 19407
+// Module ID: 19776
+// Function ID: 19777
 // Name: RecurringReferralReminderExperiment
-// Dependencies: [1452, 2]
+// Dependencies: [1454, 2]
 
-// Module 19406 (RecurringReferralReminderExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 19776 (RecurringReferralReminderExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

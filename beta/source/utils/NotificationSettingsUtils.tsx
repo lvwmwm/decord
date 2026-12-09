@@ -1,19 +1,19 @@
-// Module ID: 7529
-// Function ID: 7530
+// Module ID: 7559
+// Function ID: 7560
 // Name: NotificationSettingsUtils
-// Dependencies: [7530, 4950, 6449, 6225, 1071, 5046, 6226, 1081, 1406, 6071, 1257, 2]
+// Dependencies: [7560, 5035, 6114, 6046, 1071, 5131, 6047, 1081, 1407, 5567, 1258, 2]
 // Exports: getCurrentChannelSettings, getCurrentGuildSettings, getManyCurrentChannelSettings, getManyCurrentGuildSettings, muteConfigToTimestamp, trackAccountNotificationSettingUpdated, trackChannelNotificationSettingsUpdate, trackGuildNotificationSettingsUpdate
 
-// Module 7529 (NotificationSettingsUtils)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import FlagUtils from "FlagUtils" /* 1406 */;
-import NotificationConstants from "NotificationConstants" /* 5046 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6071 */;
-import ReadStateConstants from "ReadStateConstants" /* 6226 */;
-import LastMentionTimestampStore from "LastMentionTimestampStore" /* 7530 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import MessageStore from "MessageStore" /* 6449 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6225 */;
+// Module 7559 (NotificationSettingsUtils)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import FlagUtils from "FlagUtils" /* 1407 */;
+import NotificationConstants from "NotificationConstants" /* 5131 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
+import ReadStateConstants from "ReadStateConstants" /* 6047 */;
+import LastMentionTimestampStore from "LastMentionTimestampStore" /* 7560 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import MessageStore from "MessageStore" /* 6114 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import size from "module_2" /* 2 */;
@@ -68,13 +68,13 @@ let obj2 = {
     }
     return UnreadsDefault;
   },
-  notifications(ONLY_MENTIONS) {
+  notifications(arg0) {
     let NotificationsDefault;
-    if (ONLY_MENTIONS === UserNotificationSettings.ALL_MESSAGES) {
+    if (arg0 === UserNotificationSettings.ALL_MESSAGES) {
       NotificationsDefault = obj.NotificationsAll;
-    } else if (ONLY_MENTIONS === UserNotificationSettings.ONLY_MENTIONS) {
+    } else if (arg0 === UserNotificationSettings.ONLY_MENTIONS) {
       NotificationsDefault = obj.NotificationsMentions;
-    } else if (ONLY_MENTIONS === UserNotificationSettings.NO_MESSAGES) {
+    } else if (arg0 === UserNotificationSettings.NO_MESSAGES) {
       NotificationsDefault = obj.NotificationsNothing;
     } else {
       NotificationsDefault = obj.NotificationsDefault;
@@ -339,7 +339,7 @@ export function trackChannelNotificationSettingsUpdate(updateType) {
     num2 = 0;
   }
   const tmp10 = num2 ^ num;
-  const obj4 = guildId(1406);
+  const obj4 = guildId(1407);
   const removeFlagsResult = obj4.removeFlags(tmp10, constants3.FAVORITED, constants3.OPT_IN_ENABLED);
   const lastMessage = MessageStore.getLastMessage(channelId);
   let type;

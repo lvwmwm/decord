@@ -1,11 +1,11 @@
-// Module ID: 10288
-// Function ID: 10289
+// Module ID: 14255
+// Function ID: 14256
 // Name: makeShellBridgeSecret
-// Dependencies: [1270, 2]
+// Dependencies: [1271, 2]
 // Exports: default
 
-// Module 10288 (makeShellBridgeSecret)
-import v1 from "v1" /* 1270 */;
+// Module 14255 (makeShellBridgeSecret)
+import v1 from "v1" /* 1271 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/embedded_apps/shim_host/native/makeShellBridgeSecret.tsx");

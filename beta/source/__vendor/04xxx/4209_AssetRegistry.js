@@ -1,10 +1,10 @@
 // Module ID: 4209
 // Function ID: 4210
 // Name: AssetRegistry
-// Dependencies: [1118]
+// Dependencies: [1119]
 
 // Module 4209 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1118 */;
+import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9zcGF0aWFsX2F1ZGlv", scales: [1], hash: "b665e4523fa9d27e23fc55c8c97b7a07", name: "nl.messages.b665e4523fa9d27e23fc55c8c97b7a07.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/slayer_storefront/intl", scales: [1], hash: "7cc27009fa0ffd2b1b3b713a32e1897f", name: "SlayerStorefront.compiled.messages", type: "jsona" });

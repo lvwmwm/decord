@@ -1,14 +1,14 @@
-// Module ID: 14387
-// Function ID: 14388
+// Module ID: 14564
+// Function ID: 14565
 // Name: getConsoleIcon
-// Dependencies: [1071, 5751, 7831, 10640, 2]
+// Dependencies: [1071, 5394, 7877, 14463, 2]
 // Exports: default, getConsoleIconForVoicePlatform
 
-// Module 14387 (getConsoleIcon)
+// Module 14564 (getConsoleIcon)
 import Constants from "Constants" /* 1071 */;
-import CallConstants from "CallConstants" /* 5751 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7831 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 10640 */;
+import CallConstants from "CallConstants" /* 5394 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7877 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14463 */;
 import size from "module_2" /* 2 */;
 
 let PLAYSTATION;

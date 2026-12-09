@@ -1,13 +1,13 @@
-// Module ID: 20136
-// Function ID: 20137
+// Module ID: 20510
+// Function ID: 20511
 // Name: IntegrationPermissionStore
-// Dependencies: [8242, 8243, 504, 572, 2]
+// Dependencies: [8244, 8245, 504, 572, 2]
 
-// Module 20136 (IntegrationPermissionStore)
+// Module 20510 (IntegrationPermissionStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8242 */;
-import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8243 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8244 */;
+import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8245 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, closure_3;
@@ -141,7 +141,7 @@ let obj = {
           let command = obj3.buildCommand(obj2);
           let tmp18 = fromEntriesResult[tmp4.id];
           if (null != tmp18) {
-            let tmp14Result = tmp14(8243);
+            let tmp14Result = tmp14(8245);
             command.permissions = tmp14Result.keyPermissions(tmp19);
           }
           obj[tmp4.id] = command;

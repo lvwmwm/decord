@@ -1,23 +1,23 @@
-// Module ID: 19592
-// Function ID: 19593
+// Module ID: 19957
+// Function ID: 19958
 // Name: ActivityShelfItemSummary
-// Dependencies: [32, 19, 17, 21, 5101, 575, 5098, 19593, 10629, 1187, 5710, 5692, 1655, 5712, 2]
+// Dependencies: [32, 19, 17, 21, 5186, 575, 5183, 19958, 11861, 1188, 5732, 5708, 1658, 5739, 2]
 // Exports: default
 
-// Module 19592 (ActivityShelfItemSummary)
+// Module 19957 (ActivityShelfItemSummary)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1187 */;
-import _modDef1655 from "module_1655" /* 1655 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import ButtonPill from "ButtonPill" /* 5710 */;
-import UserSummaryItemDefault from "UserSummaryItem" /* 10629 */;
-import useActivityUsersDefault from "useActivityUsers" /* 19593 */;
+import native from "native" /* 1188 */;
+import _modDef1658 from "module_1658" /* 1658 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import ButtonPill from "ButtonPill" /* 5732 */;
+import UserSummaryItemDefault from "UserSummaryItem" /* 11861 */;
+import useActivityUsersDefault from "useActivityUsers" /* 19958 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
-import ColorUtils_mod from "ColorUtils" /* 5098 */;
+import createStyles_mod from "createStyles" /* 5186 */;
+import ColorUtils_mod from "ColorUtils" /* 5183 */;
 import size from "module_2" /* 2 */;
 
 let ColorUtils;
@@ -26,7 +26,7 @@ let metroRequire;
 let obj2;
 let obj3;
 let tmp2;
-const ButtonEllipsis = tmp2(5712);
+const ButtonEllipsis = tmp2(5739);
 function ParticipantsSummary(arg0) {
   let applicationId;
   let channelId;
@@ -69,7 +69,7 @@ export default function ActivityShelfItemSummary(submitting) {
   items[0] = hasOwnProperty(Text_Text.Text, obj4);
   const obj5 = { style: items1, children: tmp8Result };
   items1 = [tmp.ellipsis, tmp5];
-  View = _modDef1655.View;
+  View = _modDef1658.View;
   if (tmp8Result) {
     tmp8Result = tmp8(ButtonEllipsis.Ellipsis, { variant: "active", size: "md" });
   }

@@ -1,22 +1,22 @@
-// Module ID: 10490
-// Function ID: 10491
+// Module ID: 10654
+// Function ID: 10655
 // Name: InstantInviteUtils
-// Dependencies: [4949, 4950, 5013, 6990, 5043, 1388, 7636, 1071, 6927, 5835, 10491, 1112, 2]
+// Dependencies: [5034, 5035, 5098, 5379, 5128, 1389, 5376, 1071, 6050, 5820, 10655, 1113, 2]
 // Exports: generateRowsForQuery, getMostRecentDMedUser, getUsersAlreadyJoined, groupInviteSuggestions, maxAgeString, urgentShareMessageString
 
-// Module 10490 (InstantInviteUtils)
+// Module 10654 (InstantInviteUtils)
 import Constants from "Constants" /* 1071 */;
-import intl6 from "intl" /* 1112 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 5835 */;
-import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6927 */;
-import utils_InstantInviteUtils from "utils/InstantInviteUtils" /* 10491 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import GuildMemberStore from "GuildMemberStore" /* 5013 */;
-import ReadStateStore from "ReadStateStore" /* 6990 */;
-import RelationshipStore from "RelationshipStore" /* 5043 */;
-import UserStore from "UserStore" /* 1388 */;
-import PrivateChannelSortStore from "PrivateChannelSortStore" /* 7636 */;
+import intl6 from "intl" /* 1113 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 5820 */;
+import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6050 */;
+import utils_InstantInviteUtils from "utils/InstantInviteUtils" /* 10655 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import ReadStateStore from "ReadStateStore" /* 5379 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
+import UserStore from "UserStore" /* 1389 */;
+import PrivateChannelSortStore from "PrivateChannelSortStore" /* 5376 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -370,9 +370,9 @@ export function generateRowsForQuery(arg0) {
       _require = undefined;
       importDefault = undefined;
       ({ rows: c0, counts: c1, query: query5, inviteTargetType: inviteTargetType2 } = obj10);
-      if (inviteTargetType2 === tmp39(5835).InviteTargetTypes.EMBEDDED_APPLICATION) {
+      if (inviteTargetType2 === tmp39(5820).InviteTargetTypes.EMBEDDED_APPLICATION) {
         let obj2 = AutocompleteUtilsDefault;
-        const obj12 = { query: query5, limit: 3, guildId: "backgroundColor" };
+        const obj12 = { query: query5, limit: 3, guildId: "colors" };
         const queryChannelsResult = obj2.queryChannels(obj12);
         let item = queryChannelsResult.forEach((record) => {
           obj = { type: obj.CHANNEL, item: record.record, isSuggested: false, score: record.score };
@@ -553,10 +553,10 @@ export function maxAgeString(maxAge, maxUses) {
     let stringResult;
     const intl4 = intl6.intl;
     if (0 === maxUses) {
-      stringResult = intl4.string(tmp12(1112).t["/WbTXD"]);
+      stringResult = intl4.string(tmp12(1113).t["/WbTXD"]);
     } else {
       const obj2 = { numUses: maxUses };
-      stringResult = intl4.formatToPlainString(tmp12(1112).t.eDRWJK, obj2);
+      stringResult = intl4.formatToPlainString(tmp12(1113).t.eDRWJK, obj2);
     }
     return stringResult;
   } else if (hours === type) {
@@ -589,10 +589,10 @@ export function maxAgeString(maxAge, maxUses) {
     let stringResult1;
     const intl = intl6.intl;
     if (0 === maxUses) {
-      stringResult1 = intl.string(tmp3(1112).t.QrHBnC);
+      stringResult1 = intl.string(tmp3(1113).t.QrHBnC);
     } else {
       obj = { numUses: maxUses };
-      stringResult1 = intl.formatToPlainString(tmp3(1112).t.yJnTxI, obj);
+      stringResult1 = intl.formatToPlainString(tmp3(1113).t.yJnTxI, obj);
     }
     return stringResult1;
   } else {

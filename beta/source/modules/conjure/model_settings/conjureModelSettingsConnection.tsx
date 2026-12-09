@@ -1,31 +1,20 @@
-// Module ID: 7781
-// Function ID: 7782
+// Module ID: 7826
+// Function ID: 7827
 // Name: conjureModelSettingsConnection
-// Dependencies: [572, 7731, 2]
+// Dependencies: [572, 7761, 2]
 // Exports: sendModelSettings
 
-// Module 7781 (conjureModelSettingsConnection)
+// Module 7826 (conjureModelSettingsConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7731 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7761 */;
 import size from "module_2" /* 2 */;
 
 let obj = {
-  model_settings(settings, projectId) {
-    let tier_settings;
-    let tiers;
+  model_settings(tierSettings, projectId) {
     projectId = projectId.projectId;
-    const obj = { type: "CONJURE_MODEL_SETTINGS_SET", projectId, settings: settings.settings, tierSettings: tier_settings, tiers, choices: settings.choices };
-    tier_settings = settings.tier_settings;
-    const dispatch = DispatcherDefault.dispatch;
-    DispatcherDefault;
-    if (tier_settings == null) {
-      tier_settings = null;
-    }
-    tiers = settings.tiers;
-    if (tiers == null) {
-      tiers = null;
-    }
-    dispatch(obj);
+    const obj = DispatcherDefault;
+    const obj2 = { type: "CONJURE_MODEL_SETTINGS_SET", projectId, tierSettings: tierSettings.tier_settings, tiers: tierSettings.tiers, choices: tierSettings.choices };
+    obj.dispatch(obj2);
   }
 };
 const result = size.fileFinishedImporting("modules/conjure/model_settings/conjureModelSettingsConnection.tsx");

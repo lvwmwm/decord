@@ -1,0 +1,11 @@
+// Module ID: 14037
+// Function ID: 14038
+// Dependencies: [2]
+
+// Module 14037
+import size from "module_2" /* 2 */;
+
+const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/illustrations/img_tier_0_marketing_boosting-3x.png.js");
+
+export default "https://cdn.discordapp.com/assets/content/6ba5ae583c871e2e805f5342c9822c185592595ea81513456dd5cbf9d4c2a117.png";
+export const metadata = { fileBytes: 17935 };

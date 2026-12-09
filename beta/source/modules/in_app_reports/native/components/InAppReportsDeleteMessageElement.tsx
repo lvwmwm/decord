@@ -1,17 +1,17 @@
-// Module ID: 14757
-// Function ID: 14758
+// Module ID: 15018
+// Function ID: 15019
 // Name: InAppReportsDeleteMessageElement
-// Dependencies: [32, 19, 6449, 1071, 21, 504, 6071, 8303, 14753, 1112, 5808, 2]
+// Dependencies: [32, 19, 6114, 1071, 21, 504, 5567, 6009, 15013, 1113, 5924, 2]
 // Exports: default
 
-// Module 14757 (InAppReportsDeleteMessageElement)
+// Module 15018 (InAppReportsDeleteMessageElement)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6071 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 8303 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6009 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import MessageStore from "MessageStore" /* 6449 */;
+import MessageStore from "MessageStore" /* 6114 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -45,9 +45,9 @@ export default function DeleteMessageElement(message) {
     const obj3 = MessageActionCreatorsDefault;
     obj3.deleteMessage(message.getChannelId(), message.id);
   }, items3);
-  reportId(14753);
-  const intl = message(1112).intl;
-  const intl2 = message(1112).intl;
-  const intl3 = message(1112).intl;
-  return <tmp6 title={intl.string(message(1112).t.c9BHL9)} disabledTitle={intl2.string(message(1112).t.AT2KSd)} description={intl3.string(message(1112).t.dK8S0w)} disabled={first} variant="danger" onPress={callback} icon={null} />;
+  reportId(15013);
+  const intl = message(1113).intl;
+  const intl2 = message(1113).intl;
+  const intl3 = message(1113).intl;
+  return <tmp6 title={intl.string(message(1113).t.c9BHL9)} disabledTitle={intl2.string(message(1113).t.AT2KSd)} description={intl3.string(message(1113).t.dK8S0w)} disabled={first} variant="danger" onPress={callback} icon={null} />;
 };

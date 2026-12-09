@@ -1,15 +1,15 @@
-// Module ID: 17702
-// Function ID: 17703
+// Module ID: 18057
+// Function ID: 18058
 // Name: DeclarativeSystemNotifPermissionAnalytics
-// Dependencies: [15915, 1071, 15919, 15917, 1257, 2]
+// Dependencies: [16254, 1071, 16258, 16256, 1258, 2]
 // Exports: trackSystemNotifSettingsOpened, trackSystemNotifSettingsReenabled
 
-// Module 17702 (DeclarativeSystemNotifPermissionAnalytics)
+// Module 18057 (DeclarativeSystemNotifPermissionAnalytics)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import NotificationSettingsConstants from "NotificationSettingsConstants" /* 15915 */;
-import NotifTypes from "NotifTypes" /* 15917 */;
-import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 15919 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import NotificationSettingsConstants from "NotificationSettingsConstants" /* 16254 */;
+import NotifTypes from "NotifTypes" /* 16256 */;
+import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16258 */;
 import size from "module_2" /* 2 */;
 
 let set;

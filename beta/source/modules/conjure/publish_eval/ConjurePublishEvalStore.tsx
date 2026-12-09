@@ -1,17 +1,34 @@
-// Module ID: 11549
-// Function ID: 11550
+// Module ID: 10787
+// Function ID: 10788
 // Name: ConjurePublishEvalStore
-// Dependencies: [504, 572, 2]
+// Dependencies: [504, 10788, 572, 2]
 
-// Module 11549 (ConjurePublishEvalStore)
+// Module 10787 (ConjurePublishEvalStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
+import ConjurePublishEvalTypes from "ConjurePublishEvalTypes" /* 10788 */;
 import size from "module_2" /* 2 */;
 
-let closure_1;
+let closure_3;
 
+function handleAnswered(publishTurnId) {
+  const pending = closure_3.pending;
+  let flag = null != pending;
+  publishTurnId = publishTurnId.publishTurnId;
+  if (flag) {
+    flag = pending.projectId === tmp;
+  }
+  if (flag) {
+    flag = pending.publishTurnId === publishTurnId;
+  }
+  if (flag) {
+    closure_3 = { pending: null };
+    flag = true;
+  }
+  return flag;
+}
 function handleProjectGone(projectId) {
-  const pending = closure_1.pending;
+  const pending = closure_3.pending;
   let projectId1;
   projectId = projectId.projectId;
   if (pending != null) {
@@ -19,52 +36,51 @@ function handleProjectGone(projectId) {
   }
   let flag = projectId1 === projectId;
   if (flag) {
-    closure_1 = { pending: null };
+    closure_3 = { pending: null };
     flag = true;
   }
   return flag;
 }
-const obj = { pending: null };
+let obj = { pending: null };
+const _false = obj;
 const PersistedStore = get_initializedDefault.PersistedStore;
 class ConjurePublishEvalStore extends PersistedStore {
-  initialize(arg0) {
-    let tmp = arg0;
-    if (arg0 == null) {
-      tmp = obj;
+  initialize(pending) {
+    pending = undefined;
+    if (pending != null) {
+      pending = pending.pending;
     }
-    closure_1 = tmp;
+    if (pending == null) {
+      pending = null;
+    }
+    if (null != pending) {
+      let obj2;
+      obj = ConjurePublishEvalTypes;
+      const _Date = Date;
+      if (!obj.isConjurePublishEvalExpired(pending, Date.now())) {
+        obj2 = { pending };
+      }
+      closure_3 = obj2;
+    }
+    obj2 = obj;
   }
   getState() {
-    return closure_1;
+    return closure_3;
   }
   getPending() {
-    return closure_1.pending;
+    return closure_3.pending;
   }
 }
 const prototype = ConjurePublishEvalStore.prototype;
 ConjurePublishEvalStore.displayName = "ConjurePublishEvalStore";
 ConjurePublishEvalStore.persistKey = "ConjurePublishEval";
-const obj2 = {
+let obj2 = {
   CONJURE_PUBLISH_EVAL_PENDING: function handlePending(pending) {
-    closure_1 = { pending: pending.pending };
+    closure_3 = { pending: pending.pending };
     return true;
   },
-  CONJURE_PUBLISH_EVAL_SUBMITTED: function handleSubmitted(publishTurnId) {
-    const pending = closure_1.pending;
-    let flag = null != pending;
-    publishTurnId = publishTurnId.publishTurnId;
-    if (flag) {
-      flag = pending.projectId === tmp;
-    }
-    if (flag) {
-      flag = pending.publishTurnId === publishTurnId;
-    }
-    if (flag) {
-      closure_1 = { pending: null };
-      flag = true;
-    }
-    return flag;
-  },
+  CONJURE_PUBLISH_EVAL_SUBMITTED: handleAnswered,
+  CONJURE_PUBLISH_EVAL_DISMISSED: handleAnswered,
   CONJURE_PROJECT_DELETE_SUCCESS: handleProjectGone,
   CONJURE_PUBLISH_EVAL_PROJECT_GONE: handleProjectGone
 };

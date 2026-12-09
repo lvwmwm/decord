@@ -1,12 +1,12 @@
-// Module ID: 9808
-// Function ID: 9809
+// Module ID: 11057
+// Function ID: 11058
 // Name: useEmojiPickerViewableItemsCallback
-// Dependencies: [19, 1388, 504, 2175, 12, 2]
+// Dependencies: [19, 1389, 504, 2179, 12, 2]
 // Exports: default
 
-// Module 9808 (useEmojiPickerViewableItemsCallback)
+// Module 11057 (useEmojiPickerViewableItemsCallback)
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

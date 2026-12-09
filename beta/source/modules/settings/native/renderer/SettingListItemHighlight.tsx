@@ -1,15 +1,15 @@
-// Module ID: 16263
-// Function ID: 16264
+// Module ID: 16613
+// Function ID: 16614
 // Name: SettingListItemHighlight
-// Dependencies: [19, 17, 16258, 21, 5101, 575, 1655, 5311, 1708, 2]
+// Dependencies: [19, 17, 16608, 21, 5186, 575, 1658, 5734, 1711, 2]
 
-// Module 16263 (SettingListItemHighlight)
+// Module 16613 (SettingListItemHighlight)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 16258 */;
-import createStyles from "createStyles" /* 5101 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 16608 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let _undefined2, tmp2;
@@ -64,15 +64,15 @@ const memoResult = react.memo(function SettingListItemHighlight(start) {
     state.setState({ selected: null });
   }, []);
   let tmp4 = dependencyMap;
-  const tmp5 = start(1655);
+  const tmp5 = start(1658);
   let items1 = [closure_9, , , , , , , ];
   const useAnimatedStyle = tmp5.useAnimatedStyle;
-  items1[1] = start(1655).withSequence;
-  items1[2] = start(1655).withDelay;
-  items1[3] = start(5311).withTiming;
-  items1[4] = start(1655).Easing;
+  items1[1] = start(1658).withSequence;
+  items1[2] = start(1658).withDelay;
+  items1[3] = start(5734).withTiming;
+  items1[4] = start(1658).Easing;
   items1[5] = closure_8;
-  items1[6] = start(1708).scheduleOnRN;
+  items1[6] = start(1711).scheduleOnRN;
   items1[7] = callback;
   let c0;
   let c1;
@@ -125,7 +125,7 @@ const memoResult = react.memo(function SettingListItemHighlight(start) {
   SettingListItemHighlightTsx2.__initData = tmp6;
   const animatedStyle = useAnimatedStyle(SettingListItemHighlightTsx2);
   const items3 = [StyleSheet.absoluteFill, tmp.background, memo, animatedStyle, style];
-  return jsx(end(1655).View, { pointerEvents: "none", style: items3 });
+  return jsx(end(1658).View, { pointerEvents: "none", style: items3 });
 });
 const result = size.fileFinishedImporting("modules/settings/native/renderer/SettingListItemHighlight.tsx");
 

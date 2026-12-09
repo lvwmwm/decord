@@ -1,9 +1,9 @@
-// Module ID: 10842
-// Function ID: 10843
+// Module ID: 10987
+// Function ID: 10988
 // Name: UploaderQueue
 // Dependencies: [5, 3, 2]
 
-// Module 10842 (UploaderQueue)
+// Module 10987 (UploaderQueue)
 import LoggerDefault from "Logger" /* 3 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;

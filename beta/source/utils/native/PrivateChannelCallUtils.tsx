@@ -1,32 +1,32 @@
-// Module ID: 8508
-// Function ID: 8509
+// Module ID: 9053
+// Function ID: 9054
 // Name: PrivateChannelCallUtils
-// Dependencies: [5, 19, 5316, 7023, 4950, 5043, 5004, 1388, 1071, 1096, 7930, 21, 6891, 6187, 7893, 1107, 7452, 6896, 5315, 8509, 2121, 6188, 6855, 6105, 1112, 1257, 6438, 7931, 5286, 14422, 6106, 7907, 2]
+// Dependencies: [5, 19, 5618, 7941, 5035, 5128, 5089, 1389, 1071, 1096, 6527, 21, 5850, 5751, 7940, 1108, 7351, 5855, 5617, 9054, 2124, 5755, 6020, 5616, 1113, 1258, 7637, 6534, 5773, 14599, 5630, 7955, 2]
 // Exports: dismissVoiceChannelScreens, getVoiceChannelKey, getVoiceChannelKeyByChannelId, handleJoinCall, handleRedesignGroupDMCall, handleRedesignJoinCall, handleStartCall, hideVoiceChannelActionSheet, isVoiceChannelModalKey, maybeShowAgeGateModal, navigateToVoiceChannel, openChannelCallModal, openGuildVoiceModal, openVoiceChannelActionSheet, showGuardCallAlert
 
-// Module 8508 (PrivateChannelCallUtils)
+// Module 9053 (PrivateChannelCallUtils)
 import Fragment from "Fragment" /* 21 */;
 import AgeGateConstants from "AgeGateConstants" /* 1096 */;
-import intl4 from "intl" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import asyncRequire from "asyncRequire" /* 2121 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6105 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6187 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6855 */;
-import AgeGateUtils from "AgeGateUtils" /* 6891 */;
-import AgeGateModalActionCreators from "AgeGateModalActionCreators" /* 6896 */;
-import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 7893 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 7930 */;
+import intl4 from "intl" /* 1113 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5616 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5751 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
+import AgeGateUtils from "AgeGateUtils" /* 5850 */;
+import AgeGateModalActionCreators from "AgeGateModalActionCreators" /* 5855 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6020 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6527 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
+import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 7940 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5316 */;
-import VoicePanelStore from "VoicePanelStore" /* 7023 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import RelationshipStore from "RelationshipStore" /* 5043 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
-import UserStore from "UserStore" /* 1388 */;
+import ActionSheetStore from "ActionSheetStore" /* 5618 */;
+import VoicePanelStore from "VoicePanelStore" /* 7941 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -38,7 +38,7 @@ let closure_14;
 let map1;
 let tmp2;
 let unpackModuleId;
-const ActionSheetActionCreatorsDefault = tmp2(5315);
+const ActionSheetActionCreatorsDefault = tmp2(5617);
 function openChannelCallModal(channel) {
   const obj = AgeGateUtils;
   if (!obj.maybeOpenAgeGateForVoiceChannel(channel.id)) {
@@ -52,7 +52,7 @@ function openChannelCallModal(channel) {
     }
     const state = VoicePanelStore.getState();
     state.openChannel(channel.id);
-    const ComponentDispatch = tmp(1107).ComponentDispatch;
+    const ComponentDispatch = tmp(1108).ComponentDispatch;
     const obj3 = { channelId: channel.id };
     ComponentDispatch.dispatch(map1.VOICE_PANEL_OPEN, obj3);
   }
@@ -191,7 +191,7 @@ export function maybeShowAgeGateModal(channelId) {
   let obj = require("AgeGateUtils");
   const tmp = _require;
   if (obj.shouldShowAgeGateForChannelId(channelId)) {
-    const tmpResult = tmp(7452);
+    const tmpResult = tmp(7351);
     tmpResult.runAfterInteractions(() => {
       const obj = AgeGateModalActionCreators;
       obj.openAgeGateModal(AgeGateSource.NSFW_VOICE_CHANNEL, channelId);
@@ -202,7 +202,7 @@ export function openVoiceChannelActionSheet(channel) {
   const openLazy = ActionSheetActionCreatorsDefault.openLazy;
   ActionSheetActionCreatorsDefault;
   const obj = { channel };
-  const tmp2 = asyncRequire(8509, dependencyMap.paths);
+  const tmp2 = asyncRequire(9054, dependencyMap.paths);
   openLazy(tmp2, "" + c18 + "-" + channel.id, obj);
 }
 export function hideVoiceChannelActionSheet(id) {

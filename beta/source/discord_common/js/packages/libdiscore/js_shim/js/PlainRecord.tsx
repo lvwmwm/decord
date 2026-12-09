@@ -1,9 +1,9 @@
-// Module ID: 4966
-// Function ID: 4967
+// Module ID: 5051
+// Function ID: 5052
 // Name: js_shim/PlainRecord
 // Dependencies: [2]
 
-// Module 4966 (js_shim/PlainRecord)
+// Module 5051 (js_shim/PlainRecord)
 import size from "module_2" /* 2 */;
 
 const forResult = Symbol.for("PlainRecord.TypeTag");

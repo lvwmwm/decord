@@ -1,22 +1,22 @@
-// Module ID: 13877
-// Function ID: 13878
+// Module ID: 13744
+// Function ID: 13745
 // Name: CreateGameInvitePostModal
-// Dependencies: [32, 19, 17, 4950, 8409, 21, 5101, 575, 6437, 504, 7255, 13876, 5676, 13878, 6184, 5315, 11767, 2121, 1112, 6210, 7305, 5692, 4220, 7498, 12530, 6198, 6202, 7607, 5679, 13049, 5699, 2]
+// Dependencies: [32, 19, 17, 5035, 9911, 21, 5186, 575, 7610, 504, 6834, 13743, 7296, 13745, 5748, 5617, 11435, 2124, 1113, 6809, 6884, 5708, 4274, 7398, 12367, 6891, 6800, 7654, 7604, 12893, 5722, 2]
 // Exports: default
 
-// Module 13877 (CreateGameInvitePostModal)
+// Module 13744 (CreateGameInvitePostModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl10 from "intl" /* 1112 */;
-import asyncRequire from "asyncRequire" /* 2121 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6437 */;
-import SlowmodeStore from "SlowmodeStore" /* 8409 */;
+import intl10 from "intl" /* 1113 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7610 */;
+import SlowmodeStore from "SlowmodeStore" /* 9911 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, set;
@@ -67,7 +67,7 @@ function CreateGameInvitePostContent(parentChannel) {
   const tmp = closure_11();
   let tmp2 = tags;
   let tmp3 = dependencyMap;
-  const insets = tags(5676)({ includeKeyboardHeight: true }).insets;
+  const insets = tags(7296)({ includeKeyboardHeight: true }).insets;
   let availableTags = parentChannel.availableTags;
   if (availableTags == null) {
     availableTags = [];
@@ -82,7 +82,7 @@ function CreateGameInvitePostContent(parentChannel) {
     set = new Set(first.map((id) => id.id));
     return set;
   }, items);
-  let obj = parentChannel(13878);
+  let obj = parentChannel(13745);
   let obj2 = {
     parentChannel,
     description: tmp5,
@@ -124,62 +124,62 @@ function CreateGameInvitePostContent(parentChannel) {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     const obj = { parentChannel, onSave, title: intl.string(intl10.t.HPu3kq), tags };
     ActionSheetActionCreatorsDefault;
-    const tmp2 = asyncRequire(11767, dependencyMap.paths);
+    const tmp2 = asyncRequire(11435, dependencyMap.paths);
     intl = intl10.intl;
     openLazy(tmp2, "ForumPostTagsActionSheet", obj);
   }, items2);
   const obj5 = {
     style: tmp.closeButton,
     accessibilityRole: "button",
-    accessibilityLabel: intl.string(parentChannel(1112).t.cpT0Cq),
+    accessibilityLabel: intl.string(parentChannel(1113).t.cpT0Cq),
     onPress() {
       const obj = parentChannel(onSave[11]);
       return obj.closeCreateGameInvitePostModal();
     },
-    children: closure_8(parentChannel(7305).XSmallIcon, {})
+    children: closure_8(parentChannel(6884).XSmallIcon, {})
   };
-  const PressableOpacity = parentChannel(6210).PressableOpacity;
-  intl = parentChannel(1112).intl;
+  const PressableOpacity = parentChannel(6809).PressableOpacity;
+  intl = parentChannel(1113).intl;
   items4 = [closure_8(PressableOpacity, obj5), ];
-  const obj6 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: intl2.string(tmp2(4220).tOsHsu) };
-  const Text = parentChannel(5692).Text;
-  intl2 = parentChannel(1112).intl;
+  const obj6 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: intl2.string(tmp2(4274).tOsHsu) };
+  const Text = parentChannel(5708).Text;
+  intl2 = parentChannel(1113).intl;
   items4[1] = closure_8(Text, obj6);
   items5 = [closure_9(View, obj4), , ];
   const obj7 = { style: tmp.body, children: items6 };
-  const obj8 = { label: intl3.string(tmp2(4220)["/mEbGf"]), placeholder: intl4.string(tmp2(4220)["SU/IAE"]), value: tmp5, onChange: tmp6, maxLength: parentChannel(12530).GAME_INVITE_POST_MESSAGE_MAX_LENGTH, autoFocus: true };
-  const TextArea = parentChannel(7498).TextArea;
-  intl3 = parentChannel(1112).intl;
-  intl4 = parentChannel(1112).intl;
+  const obj8 = { label: intl3.string(tmp2(4274)["/mEbGf"]), placeholder: intl4.string(tmp2(4274)["SU/IAE"]), value: tmp5, onChange: tmp6, maxLength: parentChannel(12367).GAME_INVITE_POST_MESSAGE_MAX_LENGTH, autoFocus: true };
+  const TextArea = parentChannel(7398).TextArea;
+  intl3 = parentChannel(1113).intl;
+  intl4 = parentChannel(1113).intl;
   items6 = [closure_8(TextArea, obj8), , ];
   let tmp15Result = availableTags.length > 0;
-  const TableRowGroup = parentChannel(6198).TableRowGroup;
+  const TableRowGroup = parentChannel(6891).TableRowGroup;
   if (tmp15Result) {
-    const obj9 = { label: intl5.string(parentChannel(1112).t.KM6lRG), subLabel: joined, arrow: true, trailing: closure_8(View, obj10), onPress: callback1 };
-    const TableRow = tmp9(6202).TableRow;
-    intl5 = tmp9(1112).intl;
+    const obj9 = { label: intl5.string(parentChannel(1113).t.KM6lRG), subLabel: joined, arrow: true, trailing: closure_8(View, obj10), onPress: callback1 };
+    const TableRow = tmp9(6800).TableRow;
+    intl5 = tmp9(1113).intl;
     joined = undefined;
     if (tags.length > 0) {
       const mapped = tags.map((name) => name.name);
       joined = mapped.join(", ");
     }
-    obj10 = { style: tmp.tagsTrailing, children: closure_8(parentChannel(5692).Text, obj11) };
+    obj10 = { style: tmp.tagsTrailing, children: closure_8(parentChannel(5708).Text, obj11) };
     obj11 = { variant: "body-md/medium", color: "text-muted", children: tags.length };
     tmp15Result = tmp15(TableRow, obj9);
   }
   const obj12 = { hasIcons: false, children: items7 };
   items7 = [tmp15Result, ];
-  const obj13 = { label: intl6.string(tmp2(4220).Xd2NFi), subLabel: intl7.string(tmp2(4220).G91SYQ), value: voiceChatEnabled, onValueChange: callback, disabled: voiceToggleDisabled };
-  const TableSwitchRow = tmp9(7607).TableSwitchRow;
-  intl6 = tmp9(1112).intl;
-  intl7 = tmp9(1112).intl;
+  const obj13 = { label: intl6.string(tmp2(4274).Xd2NFi), subLabel: intl7.string(tmp2(4274).G91SYQ), value: voiceChatEnabled, onValueChange: callback, disabled: voiceToggleDisabled };
+  const TableSwitchRow = tmp9(7654).TableSwitchRow;
+  intl6 = tmp9(1113).intl;
+  intl7 = tmp9(1113).intl;
   items7[1] = closure_8(TableSwitchRow, obj13);
   items6[1] = closure_9(TableRowGroup, obj12);
   let tmp15Result3 = null;
   if (hasTagRequiredError) {
-    const obj14 = { variant: "body-sm/medium", color: "text-feedback-critical", children: intl8.string(parentChannel(1112).t.xPfNQi) };
-    const Text2 = tmp9(5692).Text;
-    intl8 = tmp9(1112).intl;
+    const obj14 = { variant: "body-sm/medium", color: "text-feedback-critical", children: intl8.string(parentChannel(1113).t.xPfNQi) };
+    const Text2 = tmp9(5708).Text;
+    intl8 = tmp9(1113).intl;
     tmp15Result3 = tmp15(Text2, obj14);
   }
   items6[2] = tmp15Result3;
@@ -187,17 +187,17 @@ function CreateGameInvitePostContent(parentChannel) {
   const obj15 = { style: items8, children: items9 };
   items8 = [tmp.footer, { marginBottom: insets.bottom }];
   let tmp15Result4 = null;
-  const LayerScope = tmp9(5679).LayerScope;
+  const LayerScope = tmp9(7604).LayerScope;
   if (isSlowmodeEnabled) {
-    const obj16 = { style: tmp.slowmodeRow, children: closure_8(tmp2(13049), obj17) };
+    const obj16 = { style: tmp.slowmodeRow, children: closure_8(tmp2(12893), obj17) };
     obj17 = { channel: parentChannel, hasTypingText: false, slowmodeType: SlowmodeType.CreateThread };
     tmp15Result4 = tmp15(tmp14, obj16);
   }
   items9 = [tmp15Result4, ];
   const obj18 = { children: closure_9(View, obj15) };
-  const obj19 = { variant: "primary", size: "lg", grow: true, text: intl9.string(parentChannel(1112).t.CumH4u), loading: submitting, disabled: !canSubmit, onPress: submit };
-  const Button = tmp9(5699).Button;
-  intl9 = tmp9(1112).intl;
+  const obj19 = { variant: "primary", size: "lg", grow: true, text: intl9.string(parentChannel(1113).t.CumH4u), loading: submitting, disabled: !canSubmit, onPress: submit };
+  const Button = tmp9(5722).Button;
+  intl9 = tmp9(1113).intl;
   items9[1] = closure_8(Button, obj19);
   items5[2] = closure_8(LayerScope, obj18);
   return closure_9(View, obj3);
@@ -229,7 +229,7 @@ export default function CreateGameInvitePostModal(parentChannelId) {
   const items = [ChannelStore];
   const items1 = [parentChannelId];
   const stateFromStores = obj.useStateFromStores(items, () => ChannelStore.getChannel(parentChannelId), items1);
-  const obj3 = parentChannelId(7255);
+  const obj3 = parentChannelId(6834);
   obj3.useNavigatorBackPressHandler(() => {
     const obj = parentChannelId(dependencyMap[11]);
     const result = obj.closeCreateGameInvitePostModal();
@@ -242,7 +242,7 @@ export default function CreateGameInvitePostModal(parentChannelId) {
     if (stateFromStores.isGameInvitesChannel()) {
       const obj2 = { value: analyticsLocations, children: closure_8(CreateGameInvitePostContent, obj4) };
       obj4 = { parentChannel: stateFromStores };
-      const AnalyticsLocationProvider = tmp2(6437).AnalyticsLocationProvider;
+      const AnalyticsLocationProvider = tmp2(7610).AnalyticsLocationProvider;
       tmp4 = closure_8(AnalyticsLocationProvider, obj2);
     }
   }

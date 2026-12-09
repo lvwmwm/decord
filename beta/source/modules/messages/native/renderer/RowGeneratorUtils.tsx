@@ -1,22 +1,21 @@
-// Module ID: 8906
-// Function ID: 8907
+// Module ID: 8601
+// Function ID: 8602
 // Name: RowGeneratorUtils
-// Dependencies: [5102, 4950, 4972, 5106, 8283, 1071, 5101, 5098, 575, 7684, 6451, 1444, 1495, 2]
+// Dependencies: [5187, 5035, 5057, 5191, 8347, 1071, 5186, 5183, 575, 7715, 6116, 1498, 2]
 
-// Module 8906 (RowGeneratorUtils)
+// Module 8601 (RowGeneratorUtils)
 import nativeDefault from "native" /* 575 */;
-import utils_ImageUtilsDefault from "utils/ImageUtils" /* 1495 */;
-import ColorUtils from "ColorUtils" /* 5098 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6451 */;
-import GuildOfficialMessageUtils from "GuildOfficialMessageUtils" /* 7684 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8283 */;
-import AccessibilityStore from "AccessibilityStore" /* 5102 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import MessageConstants from "MessageConstants" /* 5106 */;
+import utils_ImageUtilsDefault from "utils/ImageUtils" /* 1498 */;
+import ColorUtils from "ColorUtils" /* 5183 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6116 */;
+import GuildOfficialMessageUtils from "GuildOfficialMessageUtils" /* 7715 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8347 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import MessageConstants from "MessageConstants" /* 5191 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles_mod from "createStyles" /* 5101 */;
-import react_native from "react-native" /* 1444 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -34,28 +33,20 @@ const result = createStyles.experimental_createToken(() => {
 createStyles = createStyles_mod;
 let obj = { ephemeralBackgroundColor: nativeDefault.colors.INTERACTIVE_BACKGROUND_ACTIVE, ephemeralGutterColor: nativeDefault.colors.BACKGROUND_BRAND, giftIntentEphemeralBackgroundColor: result, mentionedBackgroundColor: nativeDefault.colors.MESSAGE_MENTIONED_BACKGROUND_DEFAULT, mentionedGutterColor: nativeDefault.unsafe_rawColors.YELLOW_300, automodBlockedBackgroundColor: nativeDefault.colors.MESSAGE_AUTOMOD_BACKGROUND_DEFAULT, automodBlockedGutterColor: nativeDefault.unsafe_rawColors.RED_345, editingColor: nativeDefault.colors.MESSAGE_HIGHLIGHT_BACKGROUND_DEFAULT };
 const nativeStyleProperties = createStyles.createNativeStyleProperties(obj);
-const set = new Set(react_native.getConstants().supportedExtensions);
 const obj2 = {
-  getImageSrc(proxy_url, width, height, arg3) {
-    let hasItem = !proxy_url.endsWith(".webp");
-    proxy_url.endsWith(".webp");
-    if (hasItem) {
-      hasItem = !proxy_url.endsWith(".avif");
+  getImageSrc(animatedMediaUrl, width, height, animated) {
+    let flag = arg4;
+    if (arg4 === undefined) {
+      flag = false;
     }
-    if (!hasItem) {
-      hasItem = set.has("webp");
-    }
-    let flag = arg3;
-    if (!hasItem) {
-      flag = true;
-    }
-    let str3 = null;
+    let str = null;
     const getMobileOptimizedSrc = utils_ImageUtilsDefault.getMobileOptimizedSrc;
     utils_ImageUtilsDefault;
-    if (flag) {
-      str3 = "png";
+    if (animated) {
+      str = "png";
     }
-    return getMobileOptimizedSrc(proxy_url, width, height, str3);
+    const obj = { animated: !animated, srcIsAnimated: flag };
+    return getMobileOptimizedSrc(animatedMediaUrl, width, height, str, obj);
   },
   createBackgroundHighlight(message) {
     let isAutomodBlockedMessage;

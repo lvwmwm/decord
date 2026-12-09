@@ -1,32 +1,32 @@
-// Module ID: 10696
-// Function ID: 10697
+// Module ID: 10864
+// Function ID: 10865
 // Name: MessagePreviewText
-// Dependencies: [19, 17, 4950, 10687, 1082, 21, 5101, 1360, 575, 10697, 10698, 10686, 5692, 5788, 1089, 10718, 6828, 10723, 10724, 1093, 5715, 1112, 5762, 2]
+// Dependencies: [19, 17, 5035, 10847, 1082, 21, 5186, 1361, 575, 10865, 10866, 10846, 5708, 5904, 1089, 10885, 6492, 10890, 10891, 1093, 6573, 1113, 9036, 2]
 // Exports: default
 
-// Module 10696 (MessagePreviewText)
+// Module 10864 (MessagePreviewText)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import MessageEmbedTypes from "MessageEmbedTypes" /* 1093 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import isForwardMessageDefault from "isForwardMessage" /* 5715 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 5762 */;
-import FastImageDefault from "FastImage" /* 5788 */;
-import useMessageAuthor from "useMessageAuthor" /* 6828 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 10686 */;
-import useTruncatedGradientColorsDefault from "useTruncatedGradientColors" /* 10697 */;
-import ChannelRowPreview2 from "ChannelRowPreview" /* 10698 */;
-import usePreviewableMedia from "usePreviewableMedia" /* 10718 */;
-import usePreviewableMediaText from "usePreviewableMediaText" /* 10723 */;
-import useGetInitialMessagePreview from "useGetInitialMessagePreview" /* 10724 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import useMessageAuthor from "useMessageAuthor" /* 6492 */;
+import isForwardMessageDefault from "isForwardMessage" /* 6573 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9036 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 10846 */;
+import useTruncatedGradientColorsDefault from "useTruncatedGradientColors" /* 10865 */;
+import ChannelRowPreview2 from "ChannelRowPreview" /* 10866 */;
+import usePreviewableMedia from "usePreviewableMedia" /* 10885 */;
+import usePreviewableMediaText from "usePreviewableMediaText" /* 10890 */;
+import useGetInitialMessagePreview from "useGetInitialMessagePreview" /* 10891 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import InAppNotificationConstants from "InAppNotificationConstants" /* 10687 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import InAppNotificationConstants from "InAppNotificationConstants" /* 10847 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
-import PlatformUtils from "utils/PlatformUtils" /* 1360 */;
+import createStyles_mod from "createStyles" /* 5186 */;
+import PlatformUtils from "utils/PlatformUtils" /* 1361 */;
 import size_mod from "module_2" /* 2 */;
 
 let c9;
@@ -231,17 +231,17 @@ export default function MessagePreviewText(message) {
   } else if (isForwardMessageDefault(message)) {
     let tmp30 = previewableMedia.length > 0;
     if (tmp30) {
-      tmp30 = previewableMedia[0].type === tmp(10718).PreviewableMediaTypes.GIF;
+      tmp30 = previewableMedia[0].type === tmp(10885).PreviewableMediaTypes.GIF;
     }
     if (previewableMedia.length > 0) {
       let formatResult;
       if (null != nullableMessageAuthor) {
-        const intl4 = tmp(1112).intl;
+        const intl4 = tmp(1113).intl;
         const obj6 = { username: nullableMessageAuthor.nick };
-        formatResult = intl4.format(tmp(1112).t.sLDHDi, obj6);
+        formatResult = intl4.format(tmp(1113).t.sLDHDi, obj6);
       } else {
-        const intl3 = tmp(1112).intl;
-        formatResult = intl3.string(tmp(1112).t["9ddYKt"]);
+        const intl3 = tmp(1113).intl;
+        formatResult = intl3.string(tmp(1113).t["9ddYKt"]);
       }
       const obj7 = { text: formatResult };
       return metroImportAll(SystemMessageText, obj7);
@@ -254,7 +254,7 @@ export default function MessagePreviewText(message) {
       InAppNotificationUtils;
       if (null != channel) {
         const obj9 = { channel, message, color: "text-default", layout: ChannelListLayoutTypes.ChannelListLayoutTypes.COZY, variant: tmp25, muted: false, lineClamp: metroImportDefault };
-        const ChannelRowPreview = tmp(10698).ChannelRowPreview;
+        const ChannelRowPreview = tmp(10866).ChannelRowPreview;
         return metroImportAll(ChannelRowPreview, obj9);
       }
     }
@@ -271,7 +271,7 @@ export default function MessagePreviewText(message) {
         const tmp18 = metroImportAll;
         if (tmp18Result) {
           const obj12 = { variant: "heading-sm/medium", color: "text-link", lineClamp: metroImportDefault, children: secondaryText };
-          tmp18Result = tmp18(tmp(5692).Text, obj12);
+          tmp18Result = tmp18(tmp(5708).Text, obj12);
         }
         const obj13 = { children: items2 };
         items2[1] = tmp18Result;
@@ -282,12 +282,12 @@ export default function MessagePreviewText(message) {
       let formatResult1;
       const text2 = message.poll.question.text;
       if (null != nullableMessageAuthor) {
-        const intl2 = tmp(1112).intl;
+        const intl2 = tmp(1113).intl;
         const obj14 = { username: nullableMessageAuthor.nick };
-        formatResult1 = intl2.format(tmp(1112).t["1wtRlq"], obj14);
+        formatResult1 = intl2.format(tmp(1113).t["1wtRlq"], obj14);
       } else {
-        const intl = tmp(1112).intl;
-        formatResult1 = intl.string(tmp(1112).t.n3shVJ);
+        const intl = tmp(1113).intl;
+        formatResult1 = intl.string(tmp(1113).t.n3shVJ);
       }
       const obj15 = { children: items3 };
       const obj16 = { text: formatResult1 };

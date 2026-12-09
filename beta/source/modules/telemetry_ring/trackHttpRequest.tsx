@@ -1,14 +1,14 @@
-// Module ID: 19703
-// Function ID: 19704
+// Module ID: 20076
+// Function ID: 20077
 // Name: trackHttpRequest
-// Dependencies: [1071, 19704, 19705, 1257, 2]
+// Dependencies: [1071, 20077, 20078, 1258, 2]
 // Exports: default
 
-// Module 19703 (trackHttpRequest)
+// Module 20076 (trackHttpRequest)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import HttpRequestSampleExperiment from "HttpRequestSampleExperiment" /* 19704 */;
-import trackZoomedInHttpRequestDefault from "trackZoomedInHttpRequest" /* 19705 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import HttpRequestSampleExperiment from "HttpRequestSampleExperiment" /* 20077 */;
+import trackZoomedInHttpRequestDefault from "trackZoomedInHttpRequest" /* 20078 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;
@@ -28,7 +28,7 @@ export default function trackHttpRequest(url) {
   const obj2 = HttpRequestSampleExperiment;
   if (random < obj2.getHttpRequestSampleRate()) {
     const obj3 = { source: "sample" };
-    const track = tmp3(1257).track;
+    const track = tmp3(1258).track;
     const HTTP_REQUEST = AnalyticEvents.HTTP_REQUEST;
     AnalyticsUtilsDefault;
     const merged1 = Object.assign(obj);

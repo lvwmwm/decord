@@ -1,27 +1,27 @@
-// Module ID: 18079
-// Function ID: 18080
+// Module ID: 18431
+// Function ID: 18432
 // Name: GameCommunityMultiGuildUpsellCard
-// Dependencies: [5, 32, 19, 17, 5102, 5034, 4972, 1071, 21, 5101, 575, 504, 1414, 1449, 1496, 8659, 8993, 7049, 7053, 1112, 9479, 5788, 8793, 1187, 5692, 5699, 9125, 8002, 7803, 2]
+// Dependencies: [5, 32, 19, 17, 5187, 5119, 5057, 1071, 21, 5186, 575, 504, 1416, 1451, 1499, 8936, 8935, 6580, 6584, 1113, 8766, 5904, 9318, 1188, 5708, 5722, 9989, 8039, 7849, 2]
 // Exports: default
 
-// Module 18079 (GameCommunityMultiGuildUpsellCard)
+// Module 18431 (GameCommunityMultiGuildUpsellCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl7 from "intl" /* 1112 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1449 */;
-import MoreHorizontalIcon from "MoreHorizontalIcon" /* 7803 */;
-import IconButton2 from "IconButton" /* 8002 */;
-import transitionToGuild from "transitionToGuild" /* 8659 */;
+import intl7 from "intl" /* 1113 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1451 */;
+import MoreHorizontalIcon from "MoreHorizontalIcon" /* 7849 */;
+import IconButton2 from "IconButton" /* 8039 */;
+import transitionToGuild from "transitionToGuild" /* 8936 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5102 */;
-import LurkingStore from "LurkingStore" /* 5034 */;
-import GuildStore from "GuildStore" /* 4972 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import LurkingStore from "LurkingStore" /* 5119 */;
+import GuildStore from "GuildStore" /* 5057 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let c4, c5;

@@ -1,63 +1,63 @@
-// Module ID: 6927
-// Function ID: 6928
+// Module ID: 6050
+// Function ID: 6051
 // Name: AutocompleteUtils
-// Dependencies: [32, 6928, 6941, 6981, 6984, 6985, 6989, 5035, 4954, 5008, 1407, 4950, 7043, 5031, 5013, 5007, 4972, 6449, 5033, 6072, 5043, 5004, 5134, 1388, 6418, 1071, 7044, 4957, 3, 7045, 4964, 5726, 7046, 2154, 5157, 7047, 6838, 12, 2162, 1256, 7048, 5038, 5717, 1112, 11, 9271, 4926, 7638, 12097, 14837, 4931, 10892, 10466, 7145, 14838, 2]
+// Dependencies: [32, 6051, 6064, 5395, 6104, 6105, 6110, 5120, 5039, 5093, 1408, 5035, 6113, 5116, 5098, 5092, 5057, 6114, 5118, 5569, 5128, 5089, 5219, 1389, 6574, 1071, 6575, 5042, 3, 6576, 5049, 5754, 6577, 2158, 5242, 6578, 6107, 12, 2166, 1257, 6579, 5123, 5804, 15103, 1113, 11, 9610, 5011, 7706, 11836, 15104, 5016, 11129, 11756, 6687, 15105, 2]
 // Exports: getBoosterMap, getGameProfileMatchTier
 
-// Module 6927 (AutocompleteUtils)
+// Module 6050 (AutocompleteUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
-import intl13 from "intl" /* 1112 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import StringUtils from "StringUtils" /* 2154 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4931 */;
-import ChannelConstants from "ChannelConstants" /* 4957 */;
-import GuildRoleRecord from "GuildRoleRecord" /* 5008 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5038 */;
-import UserUtilsDefault from "UserUtils" /* 5157 */;
-import useChannelName from "useChannelName" /* 5717 */;
-import RegexUtilsDefault from "RegexUtils" /* 5726 */;
-import StickersTypes from "StickersTypes" /* 6838 */;
-import autocompleter_AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 7044 */;
-import utils_AutocompleteUtils from "utils/AutocompleteUtils" /* 7045 */;
-import fuzzysearchDefault from "fuzzysearch" /* 7046 */;
-import sortByMatchScoreDefault from "sortByMatchScore" /* 7047 */;
-import GuildUtilsDefault from "GuildUtils" /* 7048 */;
-import isSoundValidDefault from "isSoundValid" /* 7145 */;
-import OnboardingHomeUtils from "OnboardingHomeUtils" /* 7638 */;
-import useGuildOnboardingAvailable from "useGuildOnboardingAvailable" /* 12097 */;
-import compareChannelsByScoreAndPositionDefault from "compareChannelsByScoreAndPosition" /* 14837 */;
+import intl13 from "intl" /* 1113 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import StringUtils from "StringUtils" /* 2158 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5016 */;
+import ChannelConstants from "ChannelConstants" /* 5042 */;
+import GuildRoleRecord from "GuildRoleRecord" /* 5093 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5123 */;
+import UserUtilsDefault from "UserUtils" /* 5242 */;
+import RegexUtilsDefault from "RegexUtils" /* 5754 */;
+import useChannelName from "useChannelName" /* 5804 */;
+import StickersTypes from "StickersTypes" /* 6107 */;
+import autocompleter_AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6575 */;
+import utils_AutocompleteUtils from "utils/AutocompleteUtils" /* 6576 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6577 */;
+import sortByMatchScoreDefault from "sortByMatchScore" /* 6578 */;
+import GuildUtilsDefault from "GuildUtils" /* 6579 */;
+import isSoundValidDefault from "isSoundValid" /* 6687 */;
+import OnboardingHomeUtils from "OnboardingHomeUtils" /* 7706 */;
+import useGuildOnboardingAvailable from "useGuildOnboardingAvailable" /* 11836 */;
+import compareChannelsByScoreAndPositionDefault from "compareChannelsByScoreAndPosition" /* 15104 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import InAppNavigationRecord from "InAppNavigationRecord" /* 6928 */;
-import EmojiStore from "EmojiStore" /* 6941 */;
-import SoundboardStore from "SoundboardStore" /* 6981 */;
-import StickersPersistedStore from "StickersPersistedStore" /* 6984 */;
-import StickersStore from "StickersStore" /* 6985 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6989 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5035 */;
-import ChannelRecord from "ChannelRecord" /* 4954 */;
-import UserRecord from "UserRecord" /* 1407 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import FrecencyStore from "FrecencyStore" /* 7043 */;
-import GuildChannelStore_mod from "GuildChannelStore" /* 5031 */;
-import GuildMemberStore from "GuildMemberStore" /* 5013 */;
-import GuildRoleStore from "GuildRoleStore" /* 5007 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import MessageStore from "MessageStore" /* 6449 */;
-import PermissionStore from "PermissionStore" /* 5033 */;
-import PresenceStore from "PresenceStore" /* 6072 */;
-import RelationshipStore from "RelationshipStore" /* 5043 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5134 */;
-import UserStore from "UserStore" /* 1388 */;
-import SKUStore from "SKUStore" /* 6418 */;
+import InAppNavigationRecord from "InAppNavigationRecord" /* 6051 */;
+import EmojiStore from "EmojiStore" /* 6064 */;
+import SoundboardStore from "SoundboardStore" /* 5395 */;
+import StickersPersistedStore from "StickersPersistedStore" /* 6104 */;
+import StickersStore from "StickersStore" /* 6105 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6110 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5120 */;
+import ChannelRecord from "ChannelRecord" /* 5039 */;
+import UserRecord from "UserRecord" /* 1408 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import FrecencyStore from "FrecencyStore" /* 6113 */;
+import GuildChannelStore_mod from "GuildChannelStore" /* 5116 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import GuildRoleStore from "GuildRoleStore" /* 5092 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import MessageStore from "MessageStore" /* 6114 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
+import PresenceStore from "PresenceStore" /* 5569 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
+import UserStore from "UserStore" /* 1389 */;
+import SKUStore from "SKUStore" /* 6574 */;
 import Constants from "Constants" /* 1071 */;
-import FunctionUtils from "FunctionUtils" /* 2162 */;
+import FunctionUtils from "FunctionUtils" /* 2166 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, dependencyMap, displayName, importDefault, record, set;
+let _require, dependencyMap, displayName, importDefault, nickname, record, set;
 
 let ChannelTypes;
 let closure_14;
@@ -73,14 +73,14 @@ let closure_42;
 let hasOwnProperty;
 let map1;
 let metroRequire;
-const f90756 = (author) => author.author.id;
-const f90757 = (author) => user.getUser(author.author.id);
+const f90869 = (author) => author.author.id;
+const f90870 = (author) => user.getUser(author.author.id);
 function NOOP() {
   return true;
 }
-function calculateScore(gameProfileMatchTier, boosters) {
-  let num = gameProfileMatchTier;
-  if (gameProfileMatchTier === undefined) {
+function calculateScore(score, boosters) {
+  let num = score;
+  if (score === undefined) {
     num = 0;
   }
   let num2 = boosters;
@@ -208,10 +208,10 @@ function queryMemberList(allowSnowflake) {
           if (null == str) {
             items2 = [null, null];
           } else {
-            let tmp15Result = tmp15(2154);
+            let tmp15Result = tmp15(2158);
             let stripDiacriticsResult = tmp15Result.stripDiacritics(str);
             items2 = [stripDiacriticsResult, ];
-            let normalizer3 = tmp15(2154);
+            let normalizer3 = tmp15(2158);
             items2[1] = normalizer3.normalize(stripDiacriticsResult);
           }
           let tmp17 = _slicedToArray;
@@ -220,10 +220,10 @@ function queryMemberList(allowSnowflake) {
           if (null == str2) {
             items3 = [null, null];
           } else {
-            let tmp15Result2 = tmp15(2154);
+            let tmp15Result2 = tmp15(2158);
             let stripDiacriticsResult1 = tmp15Result2.stripDiacritics(str2);
             items3 = [stripDiacriticsResult1, ];
-            let normalizer4 = tmp15(2154);
+            let normalizer4 = tmp15(2158);
             items3[1] = normalizer4.normalize(stripDiacriticsResult1);
           }
           let tmp17Result = tmp17(items3, 2);
@@ -264,21 +264,21 @@ function queryMemberList(allowSnowflake) {
                             if (substr5 !== normalizeResult) {
                               let tmp32 = num < 50;
                               if (num < 50) {
-                                let tmp27 = tmp11(7046)(toLocaleLowerCaseResult, str4) || tmp11(7046)(normalizeResult, str5);
+                                let tmp27 = tmp11(6577)(toLocaleLowerCaseResult, str4) || tmp11(6577)(normalizeResult, str5);
                                 if (!tmp27) {
-                                  let tmp28 = null != str6 && tmp11(7046)(toLocaleLowerCaseResult, str6);
+                                  let tmp28 = null != str6 && tmp11(6577)(toLocaleLowerCaseResult, str6);
                                   tmp27 = tmp28;
                                 }
                                 if (!tmp27) {
-                                  let tmp29 = null != str7 && tmp11(7046)(normalizeResult, str7);
+                                  let tmp29 = null != str7 && tmp11(6577)(normalizeResult, str7);
                                   tmp27 = tmp29;
                                 }
                                 if (!tmp27) {
-                                  let tmp30 = null != str8 && tmp11(7046)(toLocaleLowerCaseResult, str8);
+                                  let tmp30 = null != str8 && tmp11(6577)(toLocaleLowerCaseResult, str8);
                                   tmp27 = tmp30;
                                 }
                                 if (!tmp27) {
-                                  let tmp31 = null != str9 && tmp11(7046)(normalizeResult, str9);
+                                  let tmp31 = null != str9 && tmp11(6577)(normalizeResult, str9);
                                   tmp27 = tmp31;
                                 }
                                 tmp32 = tmp27;
@@ -740,8 +740,8 @@ let obj = {
                   const messages = MessageStore.getMessages(id);
                   const tmp16Result = tmp16(messages.toArray());
                   const reversed = tmp16Result.reverse();
-                  const uniqByResult = reversed.uniqBy(f90756);
-                  const mapped1 = uniqByResult.map(f90757);
+                  const uniqByResult = reversed.uniqBy(f90869);
+                  const mapped1 = uniqByResult.map(f90870);
                   const found = mapped1.filter((isNonUserBot) => {
                     if (null == isNonUserBot) {
                       return false;
@@ -852,8 +852,8 @@ let obj = {
               const messages = MessageStore.getMessages(channelId);
               const tmp14Result = tmp14(messages.toArray());
               const reversed = tmp14Result.reverse();
-              const uniqByResult = reversed.uniqBy(f90756);
-              const mapped = uniqByResult.map(f90757);
+              const uniqByResult = reversed.uniqBy(f90869);
+              const mapped = uniqByResult.map(f90870);
               const found = mapped.filter((isNonUserBot) => {
                 if (null == isNonUserBot) {
                   return false;
@@ -1299,7 +1299,7 @@ let obj = {
   },
   queryGroupDMs(fuzzy) {
     let limit;
-    let obj10;
+    let obj12;
     let query;
     let regExp;
     let regExp1;
@@ -1319,81 +1319,114 @@ let obj = {
     if (boosters === undefined) {
       boosters = {};
     }
-    const stripDiacritics = StringUtils.stripDiacritics;
-    StringUtils;
-    const normalizer = StringUtils;
+    let obj;
+    function normalizeName(toLocaleLowerCase) {
+      const stripDiacritics = flag(obj[33]).stripDiacritics;
+      flag(obj[33]);
+      const normalizer = flag(obj[33]);
+      return stripDiacritics(normalizer.normalize(toLocaleLowerCase.toLocaleLowerCase()));
+    }
+    const tmp = flag(obj[33]);
+    let stripDiacritics = tmp.stripDiacritics;
+    let normalizer = flag(obj[33]);
     const stripDiacriticsResult = stripDiacritics(normalizer.normalize(query.toLocaleLowerCase()));
-    const obj = { exactQuery: regExp, containQuery: regExp1, queryLower: stripDiacriticsResult };
-    const obj3 = RegexUtilsDefault;
-    regExp = new RegExp("^" + obj3.escape(stripDiacriticsResult), "i");
-    const obj4 = RegexUtilsDefault;
-    regExp1 = new RegExp(obj4.escape(stripDiacriticsResult), "i");
-    const tmp5 = _modDef12;
-    const tmp5Result = tmp5(ChannelStore.getMutablePrivateChannels());
+    let obj2 = flag(obj[43]);
+    const groupDMQueryTokens = obj2.getGroupDMQueryTokens(query, flag, normalizeName);
+    obj = { exactQuery: regExp, containQuery: regExp1, queryLower: stripDiacriticsResult };
+    const obj4 = normalizeName(obj[31]);
+    regExp = new RegExp("^" + obj4.escape(stripDiacriticsResult), "i");
+    const obj5 = normalizeName(obj[31]);
+    regExp1 = new RegExp(obj5.escape(stripDiacriticsResult), "i");
+    const obj6 = normalizeName(obj[37]);
+    const memoizeResult = obj6.memoize((id) => {
+      let tmp15;
+      const user = UserStore.getUser(id);
+      let username;
+      if (user != null) {
+        username = user.username;
+      }
+      items = [username, , ];
+      obj = UserUtilsDefault;
+      items[1] = obj.getGlobalName(user);
+      items[2] = RelationshipStore.getNickname(id);
+      const found = items.filter(GlobalUtils.isNotNullish);
+      const mapped = found.map(normalizeName);
+      let num = 0;
+      if (null != user) {
+        const tmp6 = mapped[Symbol.iterator]();
+        while (tmp6 !== undefined) {
+          let _Math = Math;
+          let _Math2 = Math;
+          num = Math.max(num, Math.min(5, getMatchValue(tmp9, obj, flag)));
+          continue;
+        }
+      }
+      const obj2 = { score: num, names: tmp15 };
+      tmp15 = mapped;
+      if (groupDMQueryTokens.length > 1) {
+        const items1 = [];
+        const arraySpreadResult = HermesBuiltin.arraySpread(items1, mapped, 0);
+        const nicknames = GuildMemberStore.getNicknames(id);
+        HermesBuiltin.arraySpread(items1, nicknames.map(normalizeName), arraySpreadResult);
+        tmp15 = items1;
+      }
+      return obj2;
+    });
+    let tmp6 = normalizeName(obj[37]);
+    const tmp6Result = tmp6(ChannelStore.getMutablePrivateChannels());
     items = [];
-    const iter = tmp5Result.values();
+    const iter = tmp6Result.values();
     const valueResult = iter.value();
     const iter2 = valueResult[Symbol.iterator]();
     const nextResult = iter2.next();
     while (iter2 !== undefined) {
-      let tmp7 = nextResult;
+      let tmp8 = nextResult;
       if (nextResult.isMultiUserDM()) {
-        if (filter(tmp7)) {
-          let obj7 = useChannelName;
-          let channelName = obj7.computeChannelName(tmp7, UserStore, RelationshipStore);
+        let tmp9 = nextResult;
+        if (filter(tmp8)) {
+          let tmp11 = obj;
+          let obj9 = flag(obj[42]);
+          let tmp12 = nextResult;
+          let tmp13 = UserStore;
+          let tmp14 = RelationshipStore;
+          let channelName = obj9.computeChannelName(tmp8, UserStore, RelationshipStore);
           let toLocaleLowerCaseResult = channelName.toLocaleLowerCase();
-          let tmp15 = StringUtils;
-          let stripDiacritics2 = tmp15.stripDiacritics;
-          let normalizer2 = StringUtils;
+          let tmp16 = flag(obj[33]);
+          let stripDiacritics2 = tmp16.stripDiacritics;
+          let normalizer2 = flag(obj[33]);
           let stripDiacritics2Result = stripDiacritics2(normalizer2.normalize(toLocaleLowerCaseResult));
-          let tmp17 = stripDiacritics2Result;
-          let tmp19 = getMatchValue(stripDiacritics2Result, obj, flag);
+          let tmp18 = stripDiacritics2Result;
+          let score = getMatchValue(stripDiacritics2Result, obj, flag);
           let items1 = [];
-          let recipients = tmp7.recipients;
-          for (const item10107 of recipients) {
-            let tmp22 = item10107;
-            let user = UserStore.getUser(item10107);
-            let tmp25 = user;
-            if (null != user) {
-              let username = tmp25.username;
-              let tmp59 = username;
-              let obj11 = UserUtilsDefault;
-              let globalName = obj11.getGlobalName(tmp25);
-              let nickname = RelationshipStore.getNickname(tmp22);
-              if (null != username) {
-                let arr = items1.push(tmp59);
-              }
-              if (null != globalName) {
-                let arr2 = items1.push(globalName);
-              }
-              if (null != nickname) {
-                let arr6 = items1.push(nickname);
-              }
+          let recipients = tmp8.recipients;
+          for (const item10112 of recipients) {
+            let memoizeResultResult = memoizeResult(item10112);
+            let tmp23 = memoizeResultResult;
+            if (memoizeResultResult.score > score) {
+              score = tmp23.score;
             }
+            let arr = items1.push(tmp23.names);
             continue;
           }
-          for (const item10133 of items1) {
-            let tmp41 = StringUtils;
-            let stripDiacritics3 = tmp41.stripDiacritics;
-            let normalizer3 = StringUtils;
+          let tmp29 = groupDMQueryTokens.length > 1;
+          if (tmp29) {
+            tmp29 = normalizeName(obj[43])(groupDMQueryTokens, items1);
+          }
+          if (tmp29) {
             let _Math = Math;
-            let bound = Math.min(5, getMatchValue(stripDiacritics3(normalizer3.normalize(item10133.toLocaleLowerCase())), obj, flag));
-            if (bound > tmp19) {
-              tmp19 = bound;
-            }
-            continue;
+            score = Math.max(score, 8);
           }
-          if (tmp19 > 0) {
-            let obj2 = { type: AutocompleterResultTypes.GROUP_DM, record: tmp7, score: calculateScore(tmp19, boosters[tmp7.id]), comparator: obj10.computeChannelName(tmp7, UserStore, RelationshipStore), sortable: tmp17 };
+          if (score > 0) {
+            let obj3 = { type: AutocompleterResultTypes.GROUP_DM, record: tmp8, score: calculateScore(score, boosters[tmp8.id]), comparator: obj12.computeChannelName(tmp8, UserStore, RelationshipStore), sortable: tmp18 };
             let push = items.push;
-            obj10 = useChannelName;
-            let arr7 = push(obj2);
+            obj12 = flag(obj[42]);
+            let arr2 = push(obj3);
           }
         }
       }
       continue;
     }
-    const sorted = items.sort(sortByMatchScoreDefault);
+    const sorted = items.sort(normalizeName(obj[35]));
     if (items.length > limit) {
       items.length = limit;
     }
@@ -1591,8 +1624,8 @@ let obj = {
         const messages = MessageStore.getMessages(channelId1);
         const tmp6Result = tmp6(messages.toArray());
         const reversed = tmp6Result.reverse();
-        const uniqByResult = reversed.uniqBy(f90756);
-        const mapped = uniqByResult.map(f90757);
+        const uniqByResult = reversed.uniqBy(f90869);
+        const mapped = uniqByResult.map(f90870);
         const found = mapped.filter((isNonUserBot) => {
           if (null == isNonUserBot) {
             return false;
@@ -1750,7 +1783,7 @@ let obj = {
           });
           const obj4 = { keys: ["name"] };
           const valueResult = iter.value();
-          const obj3 = channel(flag7[45]);
+          const obj3 = channel(flag7[46]);
           const matchSorterResult = obj3.matchSorter(valueResult, query, obj4);
           substr = matchSorterResult.slice(0, limit - closure_7);
           closure_7 = closure_7 + substr.length;
@@ -1814,7 +1847,7 @@ let obj = {
         }
       }
     }
-    const IncludeGameMentionsInAutocomplete = channel(flag7[46]).IncludeGameMentionsInAutocomplete;
+    const IncludeGameMentionsInAutocomplete = channel(flag7[47]).IncludeGameMentionsInAutocomplete;
     if (IncludeGameMentionsInAutocomplete.getSetting()) {
       let tmp28;
       if (MENTION_GAME != null) {
@@ -1994,13 +2027,13 @@ let obj = {
       result = features3.has(tmp8.COMMUNITY);
     }
     const obj5 = { id: StaticChannelId.SERVER_GUIDE, name: intl.string(intl13.t.VbpLyU) };
-    intl = tmp5(1112).intl;
+    intl = tmp5(1113).intl;
     items = [obj5, , ];
     const obj6 = { id: StaticChannelId.CHANNEL_BROWSER, name: intl2.string(intl13.t.et6wav) };
-    intl2 = tmp5(1112).intl;
+    intl2 = tmp5(1113).intl;
     items[1] = obj6;
     const obj7 = { id: StaticChannelId.CUSTOMIZE_COMMUNITY, name: intl3.string(intl13.t.h9mGOP) };
-    intl3 = tmp5(1112).intl;
+    intl3 = tmp5(1113).intl;
     items[2] = obj7;
     const items1 = [];
     const iter = items[Symbol.iterator]();
@@ -2150,7 +2183,7 @@ let obj = {
     set = new Set();
     items1 = [];
     let closure_5 = items1;
-    const FrecencyUserSettingsActionCreators = flag(4931).FrecencyUserSettingsActionCreators;
+    const FrecencyUserSettingsActionCreators = flag(5016).FrecencyUserSettingsActionCreators;
     const ifNecessary = FrecencyUserSettingsActionCreators.loadIfNecessary();
     function _loop() {
       let obj = closure_6;
@@ -2186,7 +2219,7 @@ let obj = {
             let tmp = null;
             const stickerById = StickersStore.getStickerById(index);
             if (null != stickerById) {
-              const obj2 = flag(closure_3[51]);
+              const obj2 = flag(closure_3[52]);
               if (regExp1(stickerById, obj2.getStickerSendability(stickerById, closure_2_3, regExp))) {
                 const iter = item[Symbol.iterator]();
                 const iter2 = iter.next();

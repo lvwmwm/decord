@@ -1,12 +1,16 @@
-// Module ID: 9861
-// Function ID: 9862
+// Module ID: 14715
+// Function ID: 14716
 // Name: maybeShowUnsavedChangesAlert
-// Dependencies: [5, 32, 19, 21, 6106, 6110, 1112, 5286, 9862, 5315, 6105, 2]
+// Dependencies: [5, 32, 19, 21, 5630, 5634, 1113, 5773, 5617, 5616, 2]
 // Exports: default
 
-// Module 9861 (maybeShowUnsavedChangesAlert)
-import intl5 from "intl" /* 1112 */;
-import AlertModal2 from "AlertModal" /* 6110 */;
+// Module 14715 (maybeShowUnsavedChangesAlert)
+import intl5 from "intl" /* 1113 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5616 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import useAlertStore2 from "useAlertStore" /* 5630 */;
+import AlertModal2 from "AlertModal" /* 5634 */;
+import ChatInputUtils from "ChatInputUtils" /* 5773 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -146,49 +150,18 @@ function UnsavedChangesSavePromptAlert(arg0) {
 let c9 = "unsaved-changes-save-prompt";
 const result = size.fileFinishedImporting("modules/user_settings/profiles/native/maybeShowUnsavedChangesAlert.tsx");
 
-export default function maybeShowUnsavedChangesAlert(onReset) {
-  let intl;
-  let intl2;
-  let intl3;
-  let intl4;
-  onReset = onReset.onReset;
-  const onContinue = onReset.onContinue;
-  if (onReset.hasUnsavedChanges) {
-    let obj = onReset(5286);
+export default function maybeShowUnsavedChangesAlert(onContinue) {
+  onContinue = onContinue.onContinue;
+  if (onContinue.hasUnsavedChanges) {
+    const obj = ChatInputUtils;
     obj.dismissKeyboard();
-    const obj2 = onReset(9862);
-    if (obj2.getIsUserProfileMobileSavePromptEnabled(tmp)) {
-      const tmp7Result = onContinue(5315);
-      tmp7Result.hideActionSheet();
-      const tmp7Result3 = onContinue(6105);
-      tmp7Result3.close();
-      const obj3 = { onReset, onContinue, onSave: tmp2 };
-      const tmp4Result = onReset(6106);
-      tmp4Result.openAlert(c9, closure_6(UnsavedChangesSavePromptAlert, obj3), undefined, { dismissable: true });
-    } else {
-      const obj4 = {
-        title: intl.string(onReset(1112).t.pvRCSu),
-        body: intl2.string(onReset(1112).t.DRi46S),
-        confirmText: intl3.string(onReset(1112).t["6GQDFu"]),
-        cancelText: intl4.string(onReset(1112).t.DmDzZB),
-        onConfirm() {
-              onReset();
-              onContinue();
-            },
-        onCancel() {
-              const obj = onContinue(dependencyMap[10]);
-              obj.close();
-            },
-        isDismissable: false
-      };
-      const show = onContinue(6105).show;
-      onContinue(6105);
-      intl = tmp4(1112).intl;
-      intl2 = tmp4(1112).intl;
-      intl3 = tmp4(1112).intl;
-      intl4 = tmp4(1112).intl;
-      show(obj4);
-    }
+    const obj2 = ActionSheetActionCreatorsDefault;
+    obj2.hideActionSheet();
+    const obj3 = actions_AlertActionCreatorsDefault;
+    obj3.close();
+    const obj4 = useAlertStore2;
+    const obj5 = { onReset: tmp, onContinue, onSave: tmp2 };
+    obj4.openAlert(c9, metroRequire(UnsavedChangesSavePromptAlert, obj5), undefined, { dismissable: true });
   } else {
     onContinue();
   }

@@ -1,21 +1,21 @@
-// Module ID: 11758
-// Function ID: 11759
+// Module ID: 11424
+// Function ID: 11425
 // Name: AddImageDescriptionModal
-// Dependencies: [32, 19, 17, 8175, 8182, 11759, 21, 5101, 575, 504, 1496, 1502, 5676, 9859, 9062, 1112, 10122, 11757, 7498, 11477, 2]
+// Dependencies: [32, 19, 17, 8212, 8219, 11425, 21, 5186, 575, 504, 1499, 1505, 7296, 11426, 9013, 1113, 9913, 11423, 7398, 10617, 2]
 // Exports: default
 
-// Module 11758 (AddImageDescriptionModal)
+// Module 11424 (AddImageDescriptionModal)
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1112 */;
-import DraftStore from "DraftStore" /* 8175 */;
-import ModalStackNavigatorDefault from "ModalStackNavigator" /* 11477 */;
-import AttachmentConstants from "AttachmentConstants" /* 11759 */;
+import intl3 from "intl" /* 1113 */;
+import DraftStore from "DraftStore" /* 8212 */;
+import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10617 */;
+import AttachmentConstants from "AttachmentConstants" /* 11425 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8182 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8219 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let ChannelMessage, navigation;

@@ -1,16 +1,16 @@
-// Module ID: 13967
-// Function ID: 13968
+// Module ID: 13994
+// Function ID: 13995
 // Name: PremiumPerkCarousel
-// Dependencies: [32, 19, 17, 21, 5101, 9433, 5692, 9753, 1187, 2]
+// Dependencies: [32, 19, 17, 21, 5186, 10288, 5708, 10055, 1188, 2]
 // Exports: default
 
-// Module 13967 (PremiumPerkCarousel)
+// Module 13994 (PremiumPerkCarousel)
 import react_native from "react-native" /* 17 */;
-import PremiumPerkCard from "PremiumPerkCard" /* 9433 */;
+import PremiumPerkCard from "PremiumPerkCard" /* 10288 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

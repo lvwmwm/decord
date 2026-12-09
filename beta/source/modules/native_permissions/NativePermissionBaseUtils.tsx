@@ -1,14 +1,14 @@
-// Module ID: 7933
-// Function ID: 7934
+// Module ID: 6537
+// Function ID: 6538
 // Name: NativePermissionBaseUtils
-// Dependencies: [5, 7934, 7930, 1071, 1257, 7935, 1112, 2]
+// Dependencies: [5, 6538, 6527, 1071, 1258, 6539, 1113, 2]
 
-// Module 7933 (NativePermissionBaseUtils)
+// Module 6537 (NativePermissionBaseUtils)
 import Constants from "Constants" /* 1071 */;
-import intl14 from "intl" /* 1112 */;
+import intl14 from "intl" /* 1113 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import NativePermissionStore from "NativePermissionStore" /* 7934 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 7930 */;
+import NativePermissionStore from "NativePermissionStore" /* 6538 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6527 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -109,9 +109,9 @@ class NativePermissionBaseUtils {
         cancelText: intl12.string(intl14.t["ETE/oC"]),
         confirmText: intl13.string(intl14.t["XgZk+u"])
       };
-      intl11 = tmp(1112).intl;
-      intl12 = tmp(1112).intl;
-      intl13 = tmp(1112).intl;
+      intl11 = tmp(1113).intl;
+      intl12 = tmp(1113).intl;
+      intl13 = tmp(1113).intl;
       openAlertModal(obj2);
     }
   }

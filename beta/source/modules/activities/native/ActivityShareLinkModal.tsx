@@ -1,31 +1,31 @@
-// Module ID: 15971
-// Function ID: 15972
+// Module ID: 16312
+// Function ID: 16313
 // Name: ActivityShareLinkModal
-// Dependencies: [5, 32, 19, 17, 4950, 1388, 4949, 9002, 5106, 21, 5101, 575, 504, 9003, 13160, 15970, 7573, 1256, 15972, 8303, 8403, 5783, 1112, 7596, 5782, 1496, 1380, 9061, 7809, 5797, 10651, 11592, 11606, 2]
+// Dependencies: [5, 32, 19, 17, 5035, 1389, 5034, 8952, 5191, 21, 5186, 575, 504, 8953, 13016, 16311, 7616, 1257, 16313, 6009, 8574, 5899, 1113, 7643, 5898, 1499, 1381, 9012, 7855, 5913, 10545, 13769, 13779, 2]
 // Exports: default
 
-// Module 15971 (ActivityShareLinkModal)
+// Module 16312 (ActivityShareLinkModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import MessageConstants from "MessageConstants" /* 5106 */;
-import ToastUtils from "ToastUtils" /* 5782 */;
-import LinkIcon from "LinkIcon" /* 5797 */;
-import ClipboardUtils from "ClipboardUtils" /* 7596 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7809 */;
-import UserRowConstants from "UserRowConstants" /* 9002 */;
-import formatResults from "formatResults" /* 9003 */;
-import getApplicationInstallURL from "getApplicationInstallURL" /* 13160 */;
-import openActivityShareLinkModal from "openActivityShareLinkModal" /* 15970 */;
+import intl4 from "intl" /* 1113 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import MessageConstants from "MessageConstants" /* 5191 */;
+import ToastUtils from "ToastUtils" /* 5898 */;
+import LinkIcon from "LinkIcon" /* 5913 */;
+import ClipboardUtils from "ClipboardUtils" /* 7643 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 7855 */;
+import UserRowConstants from "UserRowConstants" /* 8952 */;
+import formatResults from "formatResults" /* 8953 */;
+import getApplicationInstallURL from "getApplicationInstallURL" /* 13016 */;
+import openActivityShareLinkModal from "openActivityShareLinkModal" /* 16311 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import UserStore from "UserStore" /* 1388 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import UserStore from "UserStore" /* 1389 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, c3, channel, closure_0;

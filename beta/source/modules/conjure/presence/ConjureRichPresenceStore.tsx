@@ -1,26 +1,26 @@
-// Module ID: 7716
-// Function ID: 7717
+// Module ID: 7748
+// Function ID: 7749
 // Name: ConjureRichPresenceStore
-// Dependencies: [32, 5, 109, 502, 6854, 5004, 5134, 7717, 7723, 6992, 4957, 7724, 7633, 7718, 6073, 7725, 2121, 7027, 7751, 504, 572, 2]
+// Dependencies: [32, 5, 109, 502, 6019, 5089, 5219, 7749, 7755, 5370, 5042, 5571, 5372, 7750, 5570, 7756, 2124, 5573, 7800, 504, 572, 2]
 
-// Module 7716 (ConjureRichPresenceStore)
+// Module 7748 (ConjureRichPresenceStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelConstants from "ChannelConstants" /* 4957 */;
-import ActivityTypes from "ActivityTypes" /* 6073 */;
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 7027 */;
-import conjureServerProject from "conjureServerProject" /* 7633 */;
-import conjurePresenceActivity from "conjurePresenceActivity" /* 7724 */;
+import ChannelConstants from "ChannelConstants" /* 5042 */;
+import conjureServerProject from "conjureServerProject" /* 5372 */;
+import ActivityTypes from "ActivityTypes" /* 5570 */;
+import conjurePresenceActivity from "conjurePresenceActivity" /* 5571 */;
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5573 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import IdleStore from "IdleStore" /* 6854 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5134 */;
-import ConjureChatStore from "ConjureChatStore" /* 7717 */;
-import ConjurePagesStore from "ConjurePagesStore" /* 7723 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6992 */;
+import IdleStore from "IdleStore" /* 6019 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
+import ConjureChatStore from "ConjureChatStore" /* 7749 */;
+import ConjurePagesStore from "ConjurePagesStore" /* 7755 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -33,7 +33,7 @@ function updateActivity(withGracePeriod) {
   let obj8;
   let timeout;
   let timeout2;
-  const f92212 = () => {
+  const f93192 = () => {
     let found;
     let timeout = null;
     if (null != _null) {
@@ -51,7 +51,7 @@ function updateActivity(withGracePeriod) {
         timeout = null;
       }
       const _setTimeout = setTimeout;
-      timeout = setTimeout(f92212, closure_1_14);
+      timeout = setTimeout(f93192, closure_1_14);
       conjureRichPresenceStore.emitChange();
     }
   };
@@ -187,7 +187,7 @@ function updateActivity(withGracePeriod) {
         const tmp19 = require;
         if (null != obj2.conjureServerProjectGuildId(project)) {
           const messages = ConjureChatStore.getMessages(tmp11);
-          const tmp19Result = tmp19(7718);
+          const tmp19Result = tmp19(7750);
           const findOpenTurnResult = tmp19Result.findOpenTurn(messages);
           tmp18 = null;
           if (null != findOpenTurnResult) {
@@ -276,7 +276,7 @@ function updateActivity(withGracePeriod) {
         timeout2 = null;
       }
       let _setTimeout = setTimeout;
-      timeout2 = setTimeout(f92212, c14);
+      timeout2 = setTimeout(f93192, c14);
       flag = true;
     }
   }
@@ -331,7 +331,7 @@ let obj = function _fetchOwnedProjects() {
       }
     } else {
       try {
-        let listProjects;
+        let listMyProjects;
         c3 = 2;
         let tmp3 = c2;
         if (0 === c2) {
@@ -345,7 +345,7 @@ let obj = function _fetchOwnedProjects() {
           } else {
             let closure_1 = tmp3;
             let c0 = 0;
-            listProjects = undefined;
+            listMyProjects = undefined;
             if ("success" !== ownedProjectsFetchState.getOwnedProjectsFetchState()) {
               c2 = 1;
               c3 = 1;
@@ -362,10 +362,10 @@ let obj = function _fetchOwnedProjects() {
             const obj5 = { value, done: true };
             return obj5;
           } else {
-            listProjects = value.listProjects;
+            listMyProjects = value.listMyProjects;
             c2 = 2;
             c3 = 1;
-            const obj6 = { value: listProjects(), done: false };
+            const obj6 = { value: listMyProjects(), done: false };
             return obj6;
           }
         } else if (2 === tmp3) {

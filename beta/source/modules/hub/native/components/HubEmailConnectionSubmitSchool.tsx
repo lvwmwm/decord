@@ -1,26 +1,26 @@
-// Module ID: 13842
-// Function ID: 13843
+// Module ID: 13709
+// Function ID: 13710
 // Name: HubEmailConnectionSubmitSchool
-// Dependencies: [5, 32, 19, 17, 13821, 1071, 21, 5101, 575, 1502, 5676, 13835, 5850, 13829, 1187, 1112, 5692, 7331, 5699, 2]
+// Dependencies: [5, 32, 19, 17, 13686, 1071, 21, 5186, 575, 1505, 7296, 13702, 5861, 13696, 1188, 1113, 5708, 6913, 5722, 2]
 // Exports: default
 
-// Module 13842 (HubEmailConnectionSubmitSchool)
+// Module 13709 (HubEmailConnectionSubmitSchool)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl6 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import useNavigation from "useNavigation" /* 1502 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 5676 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import FreeFormInputGroupDefault from "FreeFormInputGroup" /* 7331 */;
-import HubConstants from "HubConstants" /* 13821 */;
-import HubEmailConnectionModal from "HubEmailConnectionModal" /* 13829 */;
+import intl6 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import useNavigation from "useNavigation" /* 1505 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import TextInput_TextInput from "TextInput/TextInput" /* 6913 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7296 */;
+import HubConstants from "HubConstants" /* 13686 */;
+import HubEmailConnectionModal from "HubEmailConnectionModal" /* 13696 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let c5, closure_2, dependencyMap;
@@ -32,19 +32,17 @@ let metroRequire;
 let obj2;
 let obj3;
 let obj4;
-let obj5;
 let _slicedToArray = _slicedToArray_mod;
 ({ View: metroRequire, ScrollView: metroImportDefault } = react_native);
 const HubEmailConnectionSteps = HubConstants.HubEmailConnectionSteps;
 const Fonts = Constants.Fonts;
 ({ jsx: c9, jsxs: c10 } = Fragment);
 let createStyles = createStyles_mod;
-let obj = { container: { paddingHorizontal: 16 }, title: obj2, description: { textAlign: "center", marginBottom: 24 }, scrollViewContainer: { flexGrow: 2 }, input: { marginBottom: 8 }, redesignTextInput: obj3, redesignGrowSpacing: obj4, redesignSubmit: obj5 };
+let obj = { container: { paddingHorizontal: 16 }, title: obj2, description: { textAlign: "center", marginBottom: 24 }, scrollViewContainer: { flexGrow: 2 }, input: { marginBottom: 8 }, redesignGrowSpacing: obj3, redesignSubmit: obj4 };
 obj2 = { fontFamily: Fonts.PRIMARY_BOLD, color: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY, fontSize: 24, textAlign: "center", marginBottom: 8 };
 createStyles = createStyles.createStyles;
-obj3 = { borderRadius: nativeDefault.radii.lg };
-obj4 = { flexGrow: 2, minHeight: nativeDefault.space.PX_24 };
-obj5 = { paddingHorizontal: nativeDefault.space.PX_16 };
+obj3 = { flexGrow: 2, minHeight: nativeDefault.space.PX_24 };
+obj4 = { paddingHorizontal: nativeDefault.space.PX_16 };
 let closure_11 = createStyles(obj);
 const result = size.fileFinishedImporting("modules/hub/native/components/HubEmailConnectionSubmitSchool.tsx");
 
@@ -64,8 +62,8 @@ export default function HubEmailConnectionSubmitSchool(arg0) {
   let items;
   let items1;
   let items2;
+  let obj12;
   let obj2;
-  let obj22;
   let tmp10;
   ({ onClose: require, email: importDefault } = arg0);
   dependencyMap = undefined;
@@ -184,15 +182,15 @@ export default function HubEmailConnectionSubmitSchool(arg0) {
   const Text = Text_Text.Text;
   intl2 = intl6.intl;
   items1[1] = closure_9(Text, obj7);
-  const obj9 = {
+  const obj8 = {
     label: intl3.string(intl6.t["L+AfJr"]),
+    required: true,
     placeholder: intl4.string(intl6.t.Y1btJd),
     value: first1,
-    onChangeText: tmp10,
-    style: null,
-    textStyle: null,
-    clearButtonVisibility: native.ClearButtonVisibility.WITH_CONTENT,
-    error: anyErrorMessage,
+    onChange: tmp10,
+    containerStyle: tmp.input,
+    clearable: true,
+    errorMessage: anyErrorMessage,
     onFocus() {
       const timerId = setTimeout(() => {
         const current = ref.current;
@@ -210,22 +208,21 @@ export default function HubEmailConnectionSubmitSchool(arg0) {
       }, 100);
     }
   };
-  const tmp15 = FreeFormInputGroupDefault;
+  const TextInput = TextInput_TextInput.TextInput;
   intl3 = intl6.intl;
   intl4 = intl6.intl;
-  ({ input: obj8.style, redesignTextInput: obj8.textStyle } = tmp);
   anyErrorMessage = undefined;
   const tmp13 = obj;
   if (obj2 != null) {
     anyErrorMessage = obj2.getAnyErrorMessage();
   }
-  const obj10 = { children: closure_10(tmp13, obj3) };
-  items1[2] = closure_9(tmp15, obj9);
+  const obj9 = { children: closure_10(tmp13, obj3) };
+  items1[2] = closure_9(TextInput, obj8);
   items2 = [tmp12(tmp14, obj5), , ];
-  const obj11 = { style: tmp.redesignGrowSpacing };
-  items2[1] = closure_9(first1, obj11);
-  const obj12 = { style: tmp.redesignSubmit, children: closure_9(Button, obj22) };
-  obj22 = {
+  const obj10 = { style: tmp.redesignGrowSpacing };
+  items2[1] = closure_9(first1, obj10);
+  const obj11 = { style: tmp.redesignSubmit, children: closure_9(Button, obj12) };
+  obj12 = {
     size: "lg",
     loading: first,
     text: intl5.string(intl6.t.PDsYAo),
@@ -233,8 +230,8 @@ export default function HubEmailConnectionSubmitSchool(arg0) {
       return obj(...arguments);
     }
   };
-  Button = tmp2(5699).Button;
-  intl5 = tmp2(1112).intl;
-  items2[2] = closure_9(first1, obj12);
-  return closure_9(HubEmailConnectionScreen, obj10);
+  Button = tmp2(5722).Button;
+  intl5 = tmp2(1113).intl;
+  items2[2] = closure_9(first1, obj11);
+  return closure_9(HubEmailConnectionScreen, obj9);
 };

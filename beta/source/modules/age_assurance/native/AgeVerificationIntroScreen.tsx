@@ -1,20 +1,20 @@
-// Module ID: 12614
-// Function ID: 12615
+// Module ID: 12460
+// Function ID: 12461
 // Name: AgeVerificationIntroScreen
-// Dependencies: [5, 19, 17, 1071, 21, 5101, 575, 1630, 7993, 7949, 5692, 6883, 6198, 12615, 11905, 1112, 7928, 2189, 6886, 5699, 12543, 2]
+// Dependencies: [5, 19, 17, 1071, 21, 5186, 575, 1633, 8030, 7986, 5708, 5834, 6891, 12461, 11648, 1113, 7975, 2194, 5844, 5722, 12381, 2]
 // Exports: default
 
-// Module 12614 (AgeVerificationIntroScreen)
+// Module 12460 (AgeVerificationIntroScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6886 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7928 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5844 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7975 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let c1, description;
@@ -67,8 +67,8 @@ export default function GetStartedScreen(modalSessionId) {
   let initiateAgeVerification;
   const onClose = modalSessionId.onClose;
   const tmp = closure_10();
-  const bottom = initiateAgeVerification(1630)().bottom;
-  let obj = modalSessionId(7993);
+  const bottom = initiateAgeVerification(1633)().bottom;
+  let obj = modalSessionId(8030);
   initiateAgeVerification = obj.useInitiateAgeVerification({ onComplete: onClose, entryPoint });
   initiateAgeVerification = initiateAgeVerification.initiateAgeVerification;
   let obj2 = { children: items2 };
@@ -76,14 +76,14 @@ export default function GetStartedScreen(modalSessionId) {
   obj4 = { style: tmp.getStartedContainer, children: items1 };
   const loading = initiateAgeVerification.loading;
   const obj5 = { style: tmp.getStartedHeaderContainer, children: items };
-  items = [closure_7(modalSessionId(7949).ShieldSpotIllustration, {}), , ];
+  items = [closure_7(modalSessionId(7986).ShieldSpotIllustration, {}), , ];
   const obj6 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: tmp.getStartedHeaderText, children: obj7.getAgeVerificationGetStartedTitle(entryPoint) };
-  const Text = modalSessionId(5692).Text;
-  obj7 = modalSessionId(6883);
+  const Text = modalSessionId(5708).Text;
+  obj7 = modalSessionId(5834);
   items[1] = closure_7(Text, obj6);
   const obj8 = { variant: "heading-sm/medium", color: "text-default", style: tmp.getStartedHeaderText, children: obj9.getAgeVerificationGetStartedSubtitle(entryPoint) };
-  const Text2 = modalSessionId(5692).Text;
-  obj9 = modalSessionId(6883);
+  const Text2 = modalSessionId(5708).Text;
+  obj9 = modalSessionId(5834);
   items[2] = closure_7(Text2, obj8);
   items1 = [closure_8(closure_5, obj5), , ];
   const obj10 = {
@@ -104,14 +104,14 @@ export default function GetStartedScreen(modalSessionId) {
       return closure_1_7(tmp3, obj, index);
     })
   };
-  const TableRowGroup = modalSessionId(6198).TableRowGroup;
-  const obj11 = modalSessionId(12615);
+  const TableRowGroup = modalSessionId(6891).TableRowGroup;
+  const obj11 = modalSessionId(12461);
   ageVerificationGetStartedSteps = obj11.getAgeVerificationGetStartedSteps(modalSessionId);
   items1[1] = closure_7(TableRowGroup, obj10);
   const obj12 = { style: tmp.ageGroupLearnMoreContainer, children: closure_7(Text3, obj13) };
-  obj13 = { variant: "body-xs/medium", color: "text-muted", children: intl.format(modalSessionId(1112).t["L+FgkZ"], obj14) };
-  Text3 = modalSessionId(5692).Text;
-  intl = modalSessionId(1112).intl;
+  obj13 = { variant: "body-xs/medium", color: "text-muted", children: intl.format(modalSessionId(1113).t["L+FgkZ"], obj14) };
+  Text3 = modalSessionId(5708).Text;
+  intl = modalSessionId(1113).intl;
   obj14 = {
     handleOnHelpUrlHook() {
       const openUrl = AgeVerificationActionCreatorsDefault.openUrl;
@@ -131,7 +131,7 @@ export default function GetStartedScreen(modalSessionId) {
   obj17 = {
     variant: "primary",
     size: "lg",
-    text: intl2.string(modalSessionId(1112).t.SJMnkX),
+    text: intl2.string(modalSessionId(1113).t.SJMnkX),
     onPress: _asyncToGenerator(async (arg0, value) => {
       let v3;
       if (modalSessionId === 2) {
@@ -187,10 +187,10 @@ export default function GetStartedScreen(modalSessionId) {
     loading,
     iconPosition: "end"
   };
-  Button = modalSessionId(5699).Button;
-  intl2 = modalSessionId(1112).intl;
+  Button = modalSessionId(5722).Button;
+  intl2 = modalSessionId(1113).intl;
   obj18 = { color: initiateAgeVerification(575).colors.WHITE };
-  LinkExternalSmallIcon = modalSessionId(12543).LinkExternalSmallIcon;
+  LinkExternalSmallIcon = modalSessionId(12381).LinkExternalSmallIcon;
   items2[1] = closure_7(closure_5, obj15);
   return closure_8(closure_9, obj2);
 };

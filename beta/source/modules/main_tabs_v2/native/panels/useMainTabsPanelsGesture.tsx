@@ -1,18 +1,18 @@
-// Module ID: 17798
-// Function ID: 17799
+// Module ID: 18150
+// Function ID: 18151
 // Name: useMainTabsPanelsGesture
-// Dependencies: [19, 12026, 1380, 17799, 12027, 1630, 1496, 1655, 1708, 5311, 5314, 5702, 17800, 5361, 2]
+// Dependencies: [19, 11772, 1381, 18151, 11773, 1633, 1499, 1658, 1711, 5734, 6639, 5719, 18152, 6967, 2]
 // Exports: default
 
-// Module 17798 (useMainTabsPanelsGesture)
-import _mod1708 from "module_1708" /* 1708 */;
-import timing_timing from "timing/timing" /* 5311 */;
-import timingPresets from "timingPresets" /* 5314 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5361 */;
-import LaunchPadConstants from "LaunchPadConstants" /* 12026 */;
+// Module 18150 (useMainTabsPanelsGesture)
+import _mod1711 from "module_1711" /* 1711 */;
+import timing_timing from "timing/timing" /* 5734 */;
+import timingPresets from "timingPresets" /* 6639 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6967 */;
+import LaunchPadConstants from "LaunchPadConstants" /* 11772 */;
 import react from "react" /* 19 */;
-import PlatformUtils_mod from "PlatformUtils" /* 1380 */;
-import PanelsConfig from "PanelsConfig" /* 17799 */;
+import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
+import PanelsConfig from "PanelsConfig" /* 18151 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -26,11 +26,11 @@ let closure_8 = { code: "(function handleAnimationFinish_useMainTabsPanelsGestur
 let closure_9 = { code: "(function useMainTabsPanelsGestureTsx3(show,isFling,velocity,force){let[translateX,width,onVisibilityChange,scheduleOnRN,onPreMovement,panelsConfig,_worklet_7013338449266_init_data,isTimingConfig,withTiming,withSpring]=this.__closure;if(!force&&translateX.get()!==0&&translateX.get()!==width){return false;}const targetTranslationX=show?0:width;if(translateX.get()===targetTranslationX){if(onVisibilityChange!=null){scheduleOnRN(onVisibilityChange,show);}return false;}if(onPreMovement!=null){scheduleOnRN(onPreMovement,show);}const animationConfig=show?isFling?panelsConfig.swipeSidePanelOpen:panelsConfig.nonSwipeSidePanelOpen:isFling?panelsConfig.swipeSidePanelClose:panelsConfig.nonSwipeSidePanelClose;const handleAnimationFinish=function handleAnimationFinish_useMainTabsPanelsGestureTsx2Factory([_worklet_7013338449266_init_data,onVisibilityChange,scheduleOnRN,show]){const handleAnimationFinish=function(finished){if(!finished)return;if(onVisibilityChange!=null){scheduleOnRN(onVisibilityChange,show);}};handleAnimationFinish.__closure=[onVisibilityChange,scheduleOnRN,show];handleAnimationFinish.__workletHash=7013338449266;handleAnimationFinish.__initData=_worklet_7013338449266_init_data;return handleAnimationFinish;}([_worklet_7013338449266_init_data,onVisibilityChange,scheduleOnRN,show]);translateX.set(isTimingConfig(animationConfig)?withTiming(targetTranslationX,animationConfig,'respect-motion-settings',handleAnimationFinish):withSpring(targetTranslationX,{...animationConfig,velocity:velocity},'respect-motion-settings',handleAnimationFinish));return true;})" };
 let closure_10 = { code: "(function useMainTabsPanelsGestureTsx4(){let[disallowGesture]=this.__closure;return disallowGesture.get();})" };
 let closure_11 = { code: "(function useMainTabsPanelsGestureTsx5(currentDisallow,previousDisallow){let[didJustAllowGesture]=this.__closure;if(currentDisallow===previousDisallow)return;if(currentDisallow)return;didJustAllowGesture.set(true);})" };
-let closure_12 = { code: "(function useMainTabsPanelsGestureTsx6(event,manager){let[edgeSwipeOnly,translateX,insets,EDGE_SWIPE_WIDTH,startPosition]=this.__closure;const touch=event.allTouches[0];if(touch==null)return;if(edgeSwipeOnly.get()&&translateX.get()===0&&touch.x>insets.left+EDGE_SWIPE_WIDTH){manager.fail();return;}startPosition.set({x:touch.x,y:touch.y});})" };
+let closure_12 = { code: "(function useMainTabsPanelsGestureTsx6(event,manager){let[edgeSwipeOnly,translateX,EDGE_SWIPE_WIDTH,startPosition]=this.__closure;const touch=event.allTouches[0];if(touch==null)return;if(edgeSwipeOnly.get()&&translateX.get()===0&&touch.x>EDGE_SWIPE_WIDTH){manager.fail();return;}startPosition.set({x:touch.x,y:touch.y});})" };
 let closure_13 = { code: "(function useMainTabsPanelsGestureTsx7(event,manager){let[State,startPosition,GESTURE_MIN_DISTANCE,disallowGesture,translateX,cancelOnSwipeRightFromStart,width,launchPadType,LaunchPadTypes,windowWidth,LAUNCHPAD_GESTURE_INSET]=this.__closure;if(event.state!==State.BEGAN)return;const touch=event.allTouches[0];if(touch==null)return;const xDiff=touch.x-startPosition.get().x;const xDiffAbs=Math.abs(xDiff);if(xDiffAbs<=GESTURE_MIN_DISTANCE)return;if(disallowGesture.get()){return;}const yDiffAbs=Math.abs(touch.y-startPosition.get().y);if(xDiffAbs<=yDiffAbs||xDiffAbs*xDiffAbs+yDiffAbs*yDiffAbs<GESTURE_MIN_DISTANCE*GESTURE_MIN_DISTANCE){return;}if(xDiff<=0){if(translateX.get()===0){manager.fail();return;}}else{if(cancelOnSwipeRightFromStart===true&&translateX.get()>=width){manager.fail();return;}}const isGestureBasedLaunchPad=launchPadType===LaunchPadTypes.GESTURE_EDGE||launchPadType===LaunchPadTypes.GESTURE_FULL;if(isGestureBasedLaunchPad&&xDiff<0){const launchpadGestureEdge=windowWidth-LAUNCHPAD_GESTURE_INSET;if(launchPadType===LaunchPadTypes.GESTURE_FULL&&startPosition.get().x<launchpadGestureEdge||launchPadType===LaunchPadTypes.GESTURE_EDGE&&startPosition.get().x>=launchpadGestureEdge){manager.fail();return;}}manager.activate();})" };
 let closure_14 = { code: "(function useMainTabsPanelsGestureTsx8(){let[isDragging,scheduleOnRN,setIsDraggingRef,onDragStart]=this.__closure;isDragging.set(true);scheduleOnRN(setIsDraggingRef,true);if(onDragStart!=null){scheduleOnRN(onDragStart);}})" };
 let closure_15 = { code: "(function useMainTabsPanelsGestureTsx9(e){let[disallowGesture,translateX,width,didJustAllowGesture]=this.__closure;if(disallowGesture.get()){const currentTranslateX=translateX.get();if(currentTranslateX===0||currentTranslateX===width){return;}translateX.set(0);return;}translateX.set(Math.max(0,Math.min(width,translateX.get()+e.changeX)));didJustAllowGesture.set(false);})" };
-let closure_16 = { code: "(function useMainTabsPanelsGestureTsx10(e){let[isDragging,disallowGesture,didJustAllowGesture,scheduleOnRN,setIsDraggingRef,panelsConfig,movePanel,translateX,width]=this.__closure;try{if(!isDragging.get()||disallowGesture.get()||didJustAllowGesture.get()){return;}}finally{isDragging.set(false);didJustAllowGesture.set(false);scheduleOnRN(setIsDraggingRef,false);}if(Math.abs(e.velocityX)>panelsConfig.minFlingVelocityX){movePanel(e.velocityX<0,true,e.velocityX,true);}else{movePanel(translateX.get()<width/2,false,e.velocityX,true);}})" };
+let closure_16 = { code: "(function useMainTabsPanelsGestureTsx10(e){let[isDragging,disallowGesture,translateX,width,withTiming,timingStandard,didJustAllowGesture,scheduleOnRN,setIsDraggingRef,panelsConfig,movePanel]=this.__closure;try{if(isDragging.get()&&disallowGesture.get()){const currentTranslateX=translateX.get();if(currentTranslateX!==0&&currentTranslateX!==width){translateX.set(withTiming(0,timingStandard,'respect-motion-settings'));}return;}if(!isDragging.get()||disallowGesture.get()||didJustAllowGesture.get()){return;}}finally{isDragging.set(false);didJustAllowGesture.set(false);scheduleOnRN(setIsDraggingRef,false);}if(Math.abs(e.velocityX)>panelsConfig.minFlingVelocityX){movePanel(e.velocityX<0,true,e.velocityX,true);}else{movePanel(translateX.get()<width/2,false,e.velocityX,true);}})" };
 let result = size.fileFinishedImporting("modules/main_tabs_v2/native/panels/useMainTabsPanelsGesture.tsx");
 
 export default function useMainTabsPanelsGesture(canDrag) {
@@ -117,7 +117,7 @@ export default function useMainTabsPanelsGesture(canDrag) {
     let tmp9;
     ref.current = foldSeam;
     const current = ref.current;
-    const tmp = _mod1708;
+    const tmp = _mod1711;
     const items = [closure_7, sharedValue1, sharedValue, PlatformUtils, , , , ];
     const scheduleOnUI = tmp.scheduleOnUI;
     items[4] = timing_timing.withTiming;
@@ -270,7 +270,7 @@ export default function useMainTabsPanelsGesture(canDrag) {
   let items9 = [tmp4, sharedValue, openWidth, width, sharedValue1, callback1, onDragStart, canDrag, sharedValue5, tmp3, cancelOnSwipeRightFromStart, sharedValue2, sharedValue3, callback, context, sharedValue4];
   memo = obj2.useMemo(() => {
     let tmp10;
-    let tmp11;
+    let tmp14;
     let tmp15;
     let tmp16;
     let tmp17;
@@ -282,17 +282,17 @@ export default function useMainTabsPanelsGesture(canDrag) {
     let tmp23;
     let tmp24;
     let tmp25;
-    let tmp26;
+    let tmp29;
     let tmp30;
     let tmp31;
     let tmp32;
     let tmp33;
-    let tmp34;
+    let tmp35;
     let tmp36;
     let tmp37;
     let tmp38;
     let tmp39;
-    let tmp40;
+    let tmp41;
     let tmp42;
     let tmp43;
     let tmp44;
@@ -303,6 +303,7 @@ export default function useMainTabsPanelsGesture(canDrag) {
     let tmp49;
     let tmp50;
     let tmp51;
+    let tmp52;
     let tmp6;
     let tmp7;
     let tmp8;
@@ -313,40 +314,40 @@ export default function useMainTabsPanelsGesture(canDrag) {
     const enabledResult = PanResult.enabled(canDrag);
     let result = enabledResult.requireExternalGestureToFail(context);
     const manualActivation = result.manualActivation;
-    const rect = { top: -closure_5.top, left: -closure_5.left, bottom: -closure_5.bottom, right: -closure_5.right };
-    const obj3 = PlatformUtils;
-    const items = [closure_12, sharedValue3, , , , ];
+    let obj3 = PlatformUtils;
+    const rect = { top: -closure_5.top, bottom: -closure_5.bottom };
+    const items = [closure_12, sharedValue3, , , ];
     items[2] = sharedValue;
-    items[3] = closure_5;
-    items[4] = 24;
-    items[5] = sharedValue5;
-    [tmp6, tmp7, tmp8, tmp9, tmp10, tmp11] = items;
+    items[3] = 24;
+    items[4] = sharedValue5;
+    [tmp6, tmp7, tmp8, tmp9, tmp10] = items;
     function useMainTabsPanelsGestureTsx6(arg0, fail) {
       const first = arg0.allTouches[0];
       if (null != first) {
         if (_undefined.get()) {
           if (0 === _undefined2.get()) {
-            if (first.x > _undefined3.left + c3) {
+            if (first.x > c2) {
               fail.fail();
             }
           }
         }
         const point = { x: null, y: null };
         ({ x: obj.x, y: obj.y } = first);
-        const result = _undefined4.set(point);
+        const result = _undefined3.set(point);
       }
     }
-    const items1 = [tmp7, tmp8, tmp9, tmp10, tmp11];
+    const items1 = [tmp7, tmp8, tmp9, tmp10];
     useMainTabsPanelsGestureTsx6.__closure = items1;
-    useMainTabsPanelsGestureTsx6.__workletHash = 4480021236652;
+    useMainTabsPanelsGestureTsx6.__workletHash = 5241080018462;
     useMainTabsPanelsGestureTsx6.__initData = tmp6;
+    const tmp5 = sharedValue5;
     const manualActivationResult = manualActivation(obj3.isAndroid());
     const hitSlopResult = manualActivationResult.hitSlop(rect);
     const items2 = [closure_13, , , , , , , , , , , ];
     const onTouchesMove = hitSlopResult.onTouchesDown(useMainTabsPanelsGestureTsx6).onTouchesMove;
     hitSlopResult.onTouchesDown(useMainTabsPanelsGestureTsx6);
     items2[1] = LegacyBaseButton.State;
-    items2[2] = sharedValue5;
+    items2[2] = tmp5;
     items2[3] = 12;
     items2[4] = sharedValue2;
     items2[5] = sharedValue;
@@ -356,9 +357,7 @@ export default function useMainTabsPanelsGesture(canDrag) {
     items2[9] = LaunchPadTypes;
     items2[10] = width;
     items2[11] = 48;
-    let c9;
-    let c10;
-    [tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26] = items2;
+    [tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25] = items2;
     function useMainTabsPanelsGestureTsx7(state, fail) {
       if (state.state === _undefined.BEGAN) {
         const point = state.allTouches[0];
@@ -395,18 +394,17 @@ export default function useMainTabsPanelsGesture(canDrag) {
         }
       }
     }
-    const items3 = [tmp16, tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26];
+    const items3 = [tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25];
     useMainTabsPanelsGestureTsx7.__closure = items3;
     useMainTabsPanelsGestureTsx7.__workletHash = 6803230960781;
-    useMainTabsPanelsGestureTsx7.__initData = tmp15;
+    useMainTabsPanelsGestureTsx7.__initData = tmp14;
     const items4 = [closure_14, sharedValue1, , , ];
     const onStart = onTouchesMove(useMainTabsPanelsGestureTsx7).onStart;
-    const tmp28 = sharedValue1;
     onTouchesMove(useMainTabsPanelsGestureTsx7);
-    items4[2] = _mod1708.scheduleOnRN;
+    items4[2] = _mod1711.scheduleOnRN;
     items4[3] = callback;
     items4[4] = onDragStart;
-    [tmp30, tmp31, tmp32, tmp33, tmp34] = items4;
+    [tmp29, tmp30, tmp31, tmp32, tmp33] = items4;
     function useMainTabsPanelsGestureTsx8() {
       const result = _undefined.set(true);
       _undefined2(c2, true);
@@ -415,12 +413,12 @@ export default function useMainTabsPanelsGesture(canDrag) {
         tmp2(c3);
       }
     }
-    const items5 = [tmp31, tmp32, tmp33, tmp34];
+    const items5 = [tmp30, tmp31, tmp32, tmp33];
     useMainTabsPanelsGestureTsx8.__closure = items5;
     useMainTabsPanelsGestureTsx8.__workletHash = 15588107934398;
-    useMainTabsPanelsGestureTsx8.__initData = tmp30;
-    const items6 = [closure_15, tmp13, tmp4, tmp14, sharedValue4];
-    [tmp36, tmp37, tmp38, tmp39, tmp40] = items6;
+    useMainTabsPanelsGestureTsx8.__initData = tmp29;
+    const items6 = [closure_15, tmp12, tmp4, tmp13, sharedValue4];
+    [tmp35, tmp36, tmp37, tmp38, tmp39] = items6;
     function useMainTabsPanelsGestureTsx9(changeX) {
       if (_undefined.get()) {
         const value = obj.get();
@@ -436,20 +434,22 @@ export default function useMainTabsPanelsGesture(canDrag) {
         const result2 = _undefined2.set(false);
       }
     }
-    const items7 = [tmp37, tmp38, tmp39, tmp40];
+    const items7 = [tmp36, tmp37, tmp38, tmp39];
     useMainTabsPanelsGestureTsx9.__closure = items7;
     useMainTabsPanelsGestureTsx9.__workletHash = 13482277131208;
-    useMainTabsPanelsGestureTsx9.__initData = tmp36;
+    useMainTabsPanelsGestureTsx9.__initData = tmp35;
+    let tmp34 = sharedValue4;
     const onStartResult = onStart(useMainTabsPanelsGestureTsx8);
-    const items8 = [closure_16, tmp28, tmp13, sharedValue4, , , , , , ];
+    const items8 = [closure_16, sharedValue1, tmp12, tmp4, tmp13, , , , , , , ];
     const onFinalize = onStartResult.onChange(useMainTabsPanelsGestureTsx9).onFinalize;
     onStartResult.onChange(useMainTabsPanelsGestureTsx9);
-    items8[4] = _mod1708.scheduleOnRN;
-    items8[5] = callback;
-    items8[6] = closure_6;
-    items8[7] = callback1;
-    items8[8] = sharedValue;
-    items8[9] = openWidth;
+    items8[5] = timing_timing.withTiming;
+    items8[6] = timingPresets.timingStandard;
+    items8[7] = tmp34;
+    items8[8] = _mod1711.scheduleOnRN;
+    items8[9] = callback;
+    items8[10] = closure_6;
+    items8[11] = callback1;
     let c0;
     let c1;
     let c2;
@@ -459,39 +459,57 @@ export default function useMainTabsPanelsGesture(canDrag) {
     let c6;
     let c7;
     let c8;
-    [tmp42, tmp43, tmp44, tmp45, tmp46, tmp47, tmp48, tmp49, tmp50, tmp51] = items8;
+    let c9;
+    let c10;
+    [tmp41, tmp42, tmp43, tmp44, tmp45, tmp46, tmp47, tmp48, tmp49, tmp50, tmp51, tmp52] = items8;
     function useMainTabsPanelsGestureTsx10(velocityX) {
       try {
         if (_undefined.get()) {
+          if (_undefined2.get()) {
+            const value = _undefined3.get();
+            let tmp34 = 0 !== value;
+            const obj3 = _undefined3;
+            if (tmp34) {
+              tmp34 = tmp33 !== c3;
+            }
+            if (tmp34) {
+              const result = obj3.set(_undefined4(0, c5, "respect-motion-settings"));
+            }
+            const result1 = obj.set(false);
+            const result2 = _undefined5.set(false);
+            _undefined6(c8, false);
+          }
+        }
+        if (_undefined.get()) {
           if (!_undefined2.get()) {
-            const obj2 = _undefined3;
-            if (!_undefined3.get()) {
-              const result = obj.set(false);
-              const result1 = obj2.set(false);
-              _undefined4(c4, false);
+            const obj2 = _undefined5;
+            if (!_undefined5.get()) {
+              const result3 = obj.set(false);
+              const result4 = obj2.set(false);
+              _undefined6(c8, false);
               const _Math = Math;
-              if (Math.abs(velocityX.velocityX) > _undefined5.minFlingVelocityX) {
-                _undefined6(velocityX.velocityX < 0, true, velocityX.velocityX, true);
+              if (Math.abs(velocityX.velocityX) > _undefined7.minFlingVelocityX) {
+                _undefined8(velocityX.velocityX < 0, true, velocityX.velocityX, true);
               } else {
-                _undefined6(_undefined7.get() < c8 / 2, false, velocityX.velocityX, true);
+                _undefined8(_undefined3.get() < c3 / 2, false, velocityX.velocityX, true);
               }
             }
           }
         }
-        const result2 = obj.set(false);
-        const result3 = _undefined3.set(false);
-        _undefined4(c4, false);
-      } catch (tmp28) {
-        const result4 = _undefined.set(false);
-        const result5 = _undefined3.set(false);
-        _undefined4(c4, false);
-        throw tmp28;
+        const result5 = obj.set(false);
+        const result6 = _undefined5.set(false);
+        _undefined6(c8, false);
+      } catch (tmp49) {
+        const result7 = _undefined.set(false);
+        const result8 = _undefined5.set(false);
+        _undefined6(c8, false);
+        throw tmp49;
       }
     }
-    const items9 = [tmp43, tmp44, tmp45, tmp46, tmp47, tmp48, tmp49, tmp50, tmp51];
+    const items9 = [tmp42, tmp43, tmp44, tmp45, tmp46, tmp47, tmp48, tmp49, tmp50, tmp51, tmp52];
     useMainTabsPanelsGestureTsx10.__closure = items9;
-    useMainTabsPanelsGestureTsx10.__workletHash = 7511309601893;
-    useMainTabsPanelsGestureTsx10.__initData = tmp42;
+    useMainTabsPanelsGestureTsx10.__workletHash = 14018706315864;
+    useMainTabsPanelsGestureTsx10.__initData = tmp41;
     return onFinalize(useMainTabsPanelsGestureTsx10);
   }, items9);
   const items10 = [memo, sharedValue2, sharedValue3, sharedValue];

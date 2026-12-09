@@ -1,10 +1,10 @@
-// Module ID: 20432
-// Function ID: 20433
+// Module ID: 20806
+// Function ID: 20807
 // Name: NotificationLoadMessagesExperiment
-// Dependencies: [1452, 2]
+// Dependencies: [1454, 2]
 
-// Module 20432 (NotificationLoadMessagesExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 20806 (NotificationLoadMessagesExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

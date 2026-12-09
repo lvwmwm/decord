@@ -1,12 +1,12 @@
-// Module ID: 9201
-// Function ID: 9202
+// Module ID: 6007
+// Function ID: 6008
 // Name: UserTrialOfferRecord
-// Dependencies: [1408, 9202, 1390, 2]
+// Dependencies: [1409, 6008, 1391, 2]
 
-// Module 9201 (UserTrialOfferRecord)
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import Record from "Record" /* 1408 */;
-import SubscriptionTrialRecord from "SubscriptionTrialRecord" /* 9202 */;
+// Module 6007 (UserTrialOfferRecord)
+import PremiumConstants from "PremiumConstants" /* 1391 */;
+import Record from "Record" /* 1409 */;
+import SubscriptionTrialRecord from "SubscriptionTrialRecord" /* 6008 */;
 import size from "module_2" /* 2 */;
 
 let closure_1 = PremiumConstants.PREMIUM_TIER_2_REFERRAL_TRIAL_ID;

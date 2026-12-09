@@ -1,11 +1,11 @@
-// Module ID: 2108
-// Function ID: 2109
+// Module ID: 2111
+// Function ID: 2112
 // Name: CollectiblesAssetUtils
-// Dependencies: [2, 2107]
+// Dependencies: [2, 2110]
 // Exports: getCollectiblesItemAssetUrl
 
-// Module 2108 (CollectiblesAssetUtils)
-import mappers from "mappers" /* 2107 */;
+// Module 2111 (CollectiblesAssetUtils)
+import mappers from "mappers" /* 2110 */;
 import size from "module_2" /* 2 */;
 
 let str = "https://cdn.discordapp.com";

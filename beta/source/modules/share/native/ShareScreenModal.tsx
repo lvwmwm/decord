@@ -1,19 +1,19 @@
-// Module ID: 15371
-// Function ID: 15372
+// Module ID: 15249
+// Function ID: 15250
 // Name: ShareScreenModal
-// Dependencies: [5, 32, 19, 4950, 15322, 21, 3, 6188, 8750, 504, 7905, 1092, 15372, 2]
+// Dependencies: [5, 32, 19, 5035, 15200, 21, 3, 5755, 8939, 504, 7953, 1092, 15250, 2]
 // Exports: default
 
-// Module 15371 (ShareScreenModal)
+// Module 15249 (ShareScreenModal)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
-import ShareScreenConstants from "ShareScreenConstants" /* 15322 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
+import ShareScreenConstants from "ShareScreenConstants" /* 15200 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, closure_2;

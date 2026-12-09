@@ -1,150 +1,30 @@
-// Module ID: 13101
-// Function ID: 13102
+// Module ID: 12948
+// Function ID: 12949
 // Name: ApplicationDirectoryActionCreators
-// Dependencies: [5, 5695, 2190, 1362, 7030, 13102, 13103, 13098, 13104, 13105, 1071, 572, 559, 1286, 13099, 1380, 13106, 13107, 13108, 2]
+// Dependencies: [5, 5711, 2195, 1363, 7612, 12949, 12950, 12945, 12951, 12952, 1071, 572, 12953, 1287, 12946, 1381, 12960, 12961, 12962, 2]
 // Exports: fetchCollections, fetchIntegrationApplicationIdsForMyGuilds, getApplication, getCategories, getEmbedApplication, getSimilarApplications, search
 
-// Module 13101 (ApplicationDirectoryActionCreators)
-import BackoffDefault from "Backoff" /* 559 */;
-import DispatcherDefault from "Dispatcher" /* 572 */;
+// Module 12948 (ApplicationDirectoryActionCreators)
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import ApplicationDirectoryApplicationsStore2 from "ApplicationDirectoryApplicationsStore" /* 7030 */;
-import ApplicationDirectorySearchStore2 from "ApplicationDirectorySearchStore" /* 13098 */;
-import ApplicationDirectoryCollectionsStore2 from "ApplicationDirectoryCollectionsStore" /* 13103 */;
-import ApplicationDirectorySimilarApplicationsStore2 from "ApplicationDirectorySimilarApplicationsStore" /* 13104 */;
-import MyGuildApplicationsStore2 from "MyGuildApplicationsStore" /* 13105 */;
-import ApplicationCollectionSurface from "ApplicationCollectionSurface" /* 13107 */;
-import ApplicationCollectionActiveState from "ApplicationCollectionActiveState" /* 13108 */;
-import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import DevSettingsStore from "DevSettingsStore" /* 5695 */;
-import LocaleStore from "LocaleStore" /* 2190 */;
-import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1362 */;
-import ApplicationDirectoryCategoriesStore from "ApplicationDirectoryCategoriesStore" /* 13102 */;
+import ApplicationDirectoryApplicationsStore2 from "ApplicationDirectoryApplicationsStore" /* 7612 */;
+import ApplicationDirectorySearchStore2 from "ApplicationDirectorySearchStore" /* 12945 */;
+import ApplicationDirectoryCollectionsStore2 from "ApplicationDirectoryCollectionsStore" /* 12950 */;
+import ApplicationDirectorySimilarApplicationsStore2 from "ApplicationDirectorySimilarApplicationsStore" /* 12951 */;
+import MyGuildApplicationsStore2 from "MyGuildApplicationsStore" /* 12952 */;
+import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
+import DevSettingsStore from "DevSettingsStore" /* 5711 */;
+import LocaleStore from "LocaleStore" /* 2195 */;
+import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1363 */;
+import ApplicationDirectoryCategoriesStore from "ApplicationDirectoryCategoriesStore" /* 12949 */;
+import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
+const require = globalThis.__r;
+const ApplicationDirectoryApplicationsStore = ApplicationDirectoryApplicationsStore2;
 const MyGuildApplicationsStore = MyGuildApplicationsStore2;
+let _require, c5, importDefault, isInvalidApplication;
 
-let obj = function _getEmbedApplication() {
-  let applicationFetchState;
-  obj = _asyncToGenerator(async (applicationId) => {
-    let c6 = 0;
-    let c7 = 0;
-    let c5 = 0;
-    return (async function(arg0, value) {
-      let obj14;
-      if (c7 === 2) {
-        c7 = 3;
-        throw new TypeError("Generator functions may not be called on executing generators");
-      } else if (tmp3 === 3) {
-        if (arg0 === 1) {
-          throw value;
-        } else if (arg0 === 2) {
-          return { value, done: true };
-        } else {
-          return { value: "JSON", done: null };
-        }
-      } else {
-        try {
-          let body;
-          c7 = 2;
-          if (0 === c6) {
-            if (arg0 === 1) {
-              c7 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c7 = 3;
-              return { value, done: true };
-            } else {
-              closure_3 = tmp;
-              closure_2 = tmp4;
-              let closure_1;
-              let interceptResponse;
-              body = undefined;
-              const _Date = Date;
-              const timestamp = Date.now();
-              value = map.get(applicationId);
-              c1 = value;
-              const obj10 = map;
-              if (value == null) {
-                c1 = 0;
-              }
-              const obj6 = applicationFetchState;
-              const tmp18 = c1;
-              if (applicationFetchState.getApplicationFetchState(applicationId) !== constants.FETCHING) {
-                if (!obj6.isInvalidApplication(applicationId)) {
-                  if (timestamp >= tmp18 + closure_2_18) {
-                    const result = obj10.set(tmp29, timestamp);
-                    const obj5 = { type: "APPLICATION_DIRECTORY_FETCH_APPLICATION", applicationId };
-                    const obj11 = DispatcherDefault;
-                    obj11.dispatch(obj5);
-                    const self = this;
-                    const self2 = this;
-                    const tmp38 = new BackoffDefault(1000, 5000);
-                    closure_1 = tmp38;
-                    interceptResponse = function interceptResponse(status, arg1) {
-                      let closure_0 = arg1;
-                      let flag = 429 === status.status;
-                      if (flag) {
-                        flag = closure_1.fails < 10;
-                      }
-                      if (flag) {
-                        closure_1.fail(() => {
-                          closure_0(undefined, closure_2_2);
-                        });
-                        flag = true;
-                      }
-                      return flag;
-                    };
-                    c5 = 1;
-                    const HTTP = HTTPUtils.HTTP;
-                    const get = HTTP.get;
-                    const obj7 = { url: Endpoints.APPLICATION_DIRECTORY_EMBED_APPLICATION(applicationId), backoff: tmp38, retries: 10, interceptResponse, rejectWithError: obj14.rejectWithMigratedError() };
-                    c6 = 2;
-                    c7 = 1;
-                    obj14 = HTTPUtils;
-                    const obj8 = { value: get(obj7), done: false };
-                    return obj8;
-                  }
-                }
-              }
-            }
-          } else if (1 === c6) {
-            c5 = 0;
-            const obj9 = { type: "APPLICATION_DIRECTORY_FETCH_APPLICATION_FAILURE", applicationId, isInvalidApplication: true };
-            const obj4 = closure_131_1(closure_131_2[11]);
-            obj4.dispatch(obj9);
-          } else if (arg0 === 1) {
-            c7 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c5 = 0;
-            c7 = 3;
-            return { value, done: true };
-          } else {
-            body = value.body;
-            const obj13 = { type: "APPLICATION_DIRECTORY_FETCH_APPLICATION_SUCCESS", application: body };
-            obj = closure_131_1(closure_131_2[11]);
-            obj.dispatch(obj13);
-            c5 = 0;
-          }
-          c7 = 3;
-          return { value: "JSON", done: null };
-        } catch (tmp21) {
-          closure_4 = tmp21;
-          if (0 === c5) {
-            c7 = 3;
-            throw tmp21;
-          } else {
-            c6 = 1;
-          }
-        }
-      }
-    })();
-  });
-  return obj(...arguments);
-};
-obj = function _getApplication() {
+let obj = function _getApplication() {
   obj = _asyncToGenerator(async (applicationId) => {
     let closure_3;
     let closure_4;
@@ -256,11 +136,11 @@ obj = function _getCategories() {
             const _Date = Date;
             const timestamp = Date.now();
             lastFetchTimeMs = lastFetchTimeMs.getLastFetchTimeMs();
-            const HTTP = HTTPUtils.HTTP;
+            const HTTP = require("HTTPUtils").HTTP;
             const request = { url: constants.APPLICATION_DIRECTORY_CATEGORIES, query: obj4, rejectWithError: obj6.rejectWithMigratedError() };
             obj4 = { locale: locale.locale };
             const get = HTTP.get;
-            obj6 = HTTPUtils;
+            obj6 = require("HTTPUtils");
             c2 = 1;
             c3 = 1;
             const obj5 = { value: get(request), done: false };
@@ -555,8 +435,8 @@ obj = function _fetchCollections() {
     if (closure_0 === undefined) {
       obj5 = {};
     }
-    APPLICATION_DIRECTORY = obj5.surface ?? ApplicationCollectionSurface.ApplicationCollectionSurface.APPLICATION_DIRECTORY;
-    ACTIVE = obj5.activeState ?? ApplicationCollectionActiveState.ApplicationCollectionActiveState.ACTIVE;
+    APPLICATION_DIRECTORY = obj5.surface ?? require("ApplicationCollectionSurface").ApplicationCollectionSurface.APPLICATION_DIRECTORY;
+    ACTIVE = obj5.activeState ?? require("ApplicationCollectionActiveState").ApplicationCollectionActiveState.ACTIVE;
     return "formatToPlainString";
   });
   return obj(...arguments);
@@ -602,13 +482,13 @@ obj = function _fetchIntegrationApplicationIdsForMyGuilds() {
             const nextFetchRetryTimeMs = MyGuildApplicationsStore.getNextFetchRetryTimeMs();
             if (fetchState !== constants.FETCHING) {
               if (null == lastFetchTimeMs) {
-                const obj5 = DispatcherDefault;
+                const obj5 = Dispatcher;
                 obj5.dispatch({ type: "FETCH_INTEGRATION_APPLICATION_IDS_FOR_MY_GUILDS" });
                 c3 = 1;
-                const HTTP = HTTPUtils.HTTP;
+                const HTTP = require("HTTPUtils").HTTP;
                 const obj4 = { url: constants2.INTEGRATION_APPLICATION_IDS_FOR_MY_GUILDS, rejectWithError: obj7.rejectWithMigratedError() };
                 const get = HTTP.get;
-                obj7 = HTTPUtils;
+                obj7 = require("HTTPUtils");
                 c4 = 2;
                 c5 = 1;
                 const obj6 = { value: get(obj4), done: false };
@@ -667,14 +547,212 @@ obj = function _fetchIntegrationApplicationIdsForMyGuilds() {
   });
   return obj(...arguments);
 };
+let _asyncToGenerator = _asyncToGenerator_mod;
 const FetchState = MyGuildApplicationsStore2.FetchState;
 const Endpoints = Constants.Endpoints;
 let c18 = 600000;
 const map = new Map();
+let closure_20 = 0;
+const map1 = new Map();
+const subscription = Dispatcher.subscribe("LOGOUT", () => {
+  closure_20 = closure_20 + 1;
+  map.clear();
+  const item = map1.forEach((item) => clearTimeout(item));
+  map1.clear();
+});
 let result = size.fileFinishedImporting("modules/global_discovery_apps/ApplicationDirectoryActionCreators.tsx");
 
-export function getEmbedApplication() {
-  return obj(...arguments);
+export function getEmbedApplication(applicationId) {
+  let c1;
+  let closure_3;
+  const f103984 = async (arg0, value) => {
+    let obj7;
+    let tmp;
+    let tmp2;
+    let tmp3;
+    if (c5 === 2) {
+      let num11 = 3;
+      let num12 = 3;
+      c5 = 3;
+      let str = "Generator functions may not be called on executing generators";
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else {
+      let tmp45 = value;
+      let tmp46 = arg0;
+      let tmp47 = tmp2;
+      let num13 = 3;
+      let num14 = 1;
+      let num15 = 0;
+      let num16 = 404;
+      let num17 = 400;
+      let tmp48 = null;
+      if (tmp3 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          let obj2 = { value, done: true };
+          return obj2;
+        } else {
+          return { value: "JSON", done: null };
+        }
+      } else {
+        try {
+          let status;
+          let num = 2;
+          c5 = 2;
+          let tmp4 = c4;
+          if (0 === c4) {
+            if (arg0 === 1) {
+              let num9 = 3;
+              c5 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              let num8 = 3;
+              c5 = 3;
+              let obj3 = { value, done: true };
+              return obj3;
+            } else {
+              closure_0 = undefined;
+              status = undefined;
+              isInvalidApplication = undefined;
+              let tmp49 = closure_3;
+              let tmp50 = closure_1_20;
+              if (closure_3 === closure_1_20) {
+                c3 = 1;
+                let tmp37 = closure_0;
+                let tmp38 = isInvalidApplication;
+                let HTTP = closure_0(isInvalidApplication[13]).HTTP;
+                let obj5 = { url: closure_1_17.APPLICATION_DIRECTORY_EMBED_APPLICATION(closure_0), timeout: 30000, rejectWithError: obj7.rejectWithMigratedError() };
+                let tmp39 = closure_1_17;
+                let tmp40 = closure_0;
+                let get = HTTP.get;
+                let tmp41 = isInvalidApplication;
+                obj7 = closure_0(isInvalidApplication[13]);
+                c4 = 2;
+                let num7 = 1;
+                c5 = 1;
+                let obj6 = { value: get(obj5), done: false };
+                return obj6;
+              }
+            }
+          } else if (1 === tmp4) {
+            let tmp13 = closure_0;
+            let tmp14 = tmp;
+            let tmp15 = isInvalidApplication;
+            let tmp16 = isInvalidApplication;
+            c3 = 0;
+            closure_3 = isInvalidApplication;
+            let tmp17 = closure_129_3;
+            let tmp18 = closure_1_20;
+            if (closure_129_3 !== closure_1_20) {
+              let num5 = 3;
+              c5 = 3;
+              return { value: "JSON", done: null };
+            } else {
+              status = undefined;
+              if (tmp15 != null) {
+                status = tmp15.status;
+              }
+              let tmp20 = closure_0;
+              let tmp21 = status;
+              let tmp22 = 400 === status;
+              if (!tmp22) {
+                let tmp23 = status;
+                tmp22 = 404 === status;
+              }
+              let tmp24 = tmp;
+              isInvalidApplication = tmp22;
+              let tmp25 = tmp;
+              let tmp26 = isInvalidApplication;
+              let obj4 = tmp(isInvalidApplication[11]);
+              let obj8 = { type: "APPLICATION_DIRECTORY_FETCH_APPLICATION_FAILURE", applicationId: closure_129_0, isInvalidApplication };
+              let tmp27 = closure_129_0;
+              let tmp28 = isInvalidApplication;
+              let dispatchResult = obj4.dispatch(obj8);
+              let tmp30 = isInvalidApplication;
+              if (!tmp30) {
+                let tmp31 = tmp;
+                tmp30 = closure_129_1;
+              }
+              if (!tmp30) {
+                let tmp32 = closure_0;
+                let tmp33 = tmp;
+                let tmp34 = closure_129_0;
+                let tmp35 = closure_129_2;
+                let tmp36 = scheduleEmbedApplicationRetry(closure_129_0, closure_129_2);
+              }
+            }
+          } else if (arg0 === 1) {
+            let num4 = 3;
+            c5 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c3 = 0;
+            let num3 = 3;
+            c5 = 3;
+            let obj9 = { value, done: true };
+            return obj9;
+          } else {
+            let tmp5 = closure_0;
+            let tmp6 = tmp;
+            closure_0 = value;
+            let tmp7 = closure_129_3;
+            let tmp8 = closure_1_20;
+            if (closure_129_3 !== closure_1_20) {
+              c3 = 0;
+              let num2 = 3;
+              c5 = 3;
+              return { value: "JSON", done: null };
+            } else {
+              let tmp9 = tmp;
+              let tmp10 = isInvalidApplication;
+              let obj = tmp(isInvalidApplication[11]);
+              let obj10 = { type: "APPLICATION_DIRECTORY_FETCH_APPLICATION_SUCCESS", application: closure_0.body };
+              let tmp11 = closure_0;
+              let dispatchResult1 = obj.dispatch(obj10);
+              c3 = 0;
+            }
+          }
+          let num6 = 3;
+          c5 = 3;
+          return { value: "JSON", done: null };
+        } catch (tmp42) {
+          let tmp43 = tmp42;
+          isInvalidApplication = tmp42;
+          let tmp44 = c3;
+          if (0 === c3) {
+            let num10 = 3;
+            c5 = 3;
+            throw tmp42;
+          } else {
+            c4 = 1;
+          }
+        }
+      }
+    }
+  };
+  _require = applicationId;
+  importDefault = false;
+  const timestamp = Date.now();
+  let num = map.get(applicationId);
+  obj = map;
+  if (num == null) {
+    num = 0;
+  }
+  const obj2 = ApplicationDirectoryApplicationsStore;
+  if (ApplicationDirectoryApplicationsStore.getApplicationFetchState(applicationId) !== FetchState.FETCHING) {
+    if (!obj2.isInvalidApplication(applicationId)) {
+      if (timestamp >= num + c18) {
+        const result = obj.set(applicationId, timestamp);
+        const obj4 = { type: "APPLICATION_DIRECTORY_FETCH_APPLICATION", applicationId };
+        const obj3 = require("Dispatcher");
+        obj3.dispatch(obj4);
+        _asyncToGenerator = closure_20;
+        const obj5 = require("codedLinkQueue");
+        const result1 = obj5.queueMessageLinkFetch(_asyncToGenerator(f103984));
+      }
+    }
+  }
 }
 export function getApplication() {
   return obj(...arguments);

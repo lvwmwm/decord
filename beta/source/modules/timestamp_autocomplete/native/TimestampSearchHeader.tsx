@@ -1,20 +1,19 @@
-// Module ID: 13429
-// Function ID: 13430
+// Module ID: 13283
+// Function ID: 13284
 // Name: TimestampSearchHeader
-// Dependencies: [19, 17, 21, 6182, 5101, 575, 5810, 5692, 1112, 8146, 2]
+// Dependencies: [19, 17, 21, 5746, 5186, 575, 5926, 5708, 1113, 8183, 2]
 // Exports: useTimestampSearchHeaderHeight
 
-// Module 13429 (TimestampSearchHeader)
+// Module 13283 (TimestampSearchHeader)
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import ClockIcon from "ClockIcon" /* 5810 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6182 */;
-import _mod8146 from "module_8146" /* 8146 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5746 */;
+import ClockIcon from "ClockIcon" /* 5926 */;
+import _mod8183 from "module_8183" /* 8183 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let c2;
@@ -33,28 +32,36 @@ obj2 = { backgroundColor: nativeDefault.colors.MOBILE_FLOATING_ACCESSORY_BACKGRO
 createStyles = createStyles.createStyles;
 obj3 = { marginLeft: 0, backgroundColor: nativeDefault.colors.MOBILE_COMMAND_BAR_DIVIDER };
 let closure_8 = createStyles(obj);
-const memoResult = react.memo(function TimestampSearchHeader() {
-  let intl;
+const memoResult = react.memo(function TimestampSearchHeader(error) {
   let items;
-  let items1;
   let items2;
+  let str;
+  let string;
+  let t;
+  error = error.error;
   const tmp = closure_8();
-  const obj3 = { style: tmp.headerRow, children: items };
+  const obj2 = { style: tmp.headerRow, children: items };
   items = [, ];
   const obj = { style: tmp.container, children: items2 };
-  const obj2 = { accessible: true, accessibilityRole: "header", children: items1 };
-  const obj4 = { size: "sm", style: tmp.icon };
-  items[0] = React3(ClockIcon.ClockIcon, obj4);
-  const obj5 = { variant, color: "mobile-text-heading-primary", children: "@time" };
-  items[1] = React3(Text_Text.Text, obj5);
-  items1 = [hasOwnProperty(_false, obj3), ];
-  const obj6 = { style: tmp.description, variant: variant2, color: "text-muted", children: intl.string(intl2.t.V6L3TV) };
+  const obj3 = { size: "sm", style: tmp.icon };
+  items[0] = React3(ClockIcon.ClockIcon, obj3);
+  const obj4 = { variant, color: "mobile-text-heading-primary", children: "@time" };
+  items[1] = React3(Text_Text.Text, obj4);
+  const items1 = [hasOwnProperty(_false, obj2), ];
+  const obj5 = { style: tmp.description, variant: variant2, color: str, children: string(error ? t.qNorwt : t.V6L3TV) };
+  str = "text-muted";
   const Text = Text_Text.Text;
-  intl = intl2.intl;
-  items1[1] = React3(Text, obj6);
-  items2 = [hasOwnProperty(_false, obj2), ];
+  if (error) {
+    str = "text-feedback-critical";
+  }
+  const intl = tmp5(1113).intl;
+  string = intl.string;
+  t = tmp5(1113).t;
+  const obj6 = { accessible: true, accessibilityRole: "header", children: items1 };
+  items1[1] = React3(Text, obj5);
+  items2 = [hasOwnProperty(_false, obj6), ];
   const obj7 = { style: tmp.divider };
-  items2[1] = React3(_mod8146.FormDivider, obj7);
+  items2[1] = React3(_mod8183.FormDivider, obj7);
   return hasOwnProperty(_false, obj);
 });
 const result = size.fileFinishedImporting("modules/timestamp_autocomplete/native/TimestampSearchHeader.tsx");

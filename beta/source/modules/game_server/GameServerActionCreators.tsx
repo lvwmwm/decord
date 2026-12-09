@@ -1,22 +1,22 @@
-// Module ID: 13537
-// Function ID: 13538
+// Module ID: 13398
+// Function ID: 13399
 // Name: GameServerActionCreators
-// Dependencies: [2190, 1388, 13538, 8357, 1071, 572, 13539, 5861, 1286, 13541, 10432, 1257, 13542, 13540, 2]
+// Dependencies: [2195, 1389, 13399, 8458, 1071, 572, 13400, 5938, 1287, 13402, 8455, 1258, 13403, 13401, 2]
 // Exports: acceptGameServerToS, disableGameServerForGuild, enableGameServerForGuild, fetchGameServerCatalog, fetchGameServerGlobalCatalog, fetchGameServerInstances, fetchGameServerInstructions, fetchGameServerRegions, fetchMyGameServerRegions, fetchMyGameServers, optimisticallyMarkGameServerResizing, resetGameServerRegionState, updateGameServerForGuild, updateGameServerRegionPingState, updateMyGameServerName, wakeGameServer, wakeMyGameServer
 
-// Module 13537 (GameServerActionCreators)
+// Module 13398 (GameServerActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import StoreUtils from "StoreUtils" /* 5861 */;
-import GameServerConstants from "GameServerConstants" /* 8357 */;
-import gameServerResponseToInstanceDefault from "gameServerResponseToInstance" /* 10432 */;
-import GameServerMocks from "GameServerMocks" /* 13539 */;
-import GameServerStatus from "GameServerStatus" /* 13540 */;
-import regionResponseToRegionDefault from "regionResponseToRegion" /* 13542 */;
-import LocaleStore from "LocaleStore" /* 2190 */;
-import UserStore from "UserStore" /* 1388 */;
-import OwnedGameServersStore from "OwnedGameServersStore" /* 13538 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import StoreUtils from "StoreUtils" /* 5938 */;
+import gameServerResponseToInstanceDefault from "gameServerResponseToInstance" /* 8455 */;
+import GameServerConstants from "GameServerConstants" /* 8458 */;
+import GameServerMocks from "GameServerMocks" /* 13400 */;
+import GameServerStatus from "GameServerStatus" /* 13401 */;
+import regionResponseToRegionDefault from "regionResponseToRegion" /* 13403 */;
+import LocaleStore from "LocaleStore" /* 2195 */;
+import UserStore from "UserStore" /* 1389 */;
+import OwnedGameServersStore from "OwnedGameServersStore" /* 13399 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -25,7 +25,7 @@ let _require;
 
 let metroImportAll;
 let metroImportDefault;
-const f104984 = (body) => {
+const f105257 = (body) => {
   body = body.body;
   let game_servers = body.game_servers;
   const dispatch = closure_1_1(closure_1_2[5]).dispatch;
@@ -288,7 +288,7 @@ export function fetchMyGameServers() {
   const HTTP = HTTPUtils.HTTP;
   const obj = { url: metroImportAll.GAME_SERVERS_ME, rejectWithError: true, oldFormErrors: true, retries: 3 };
   const value = HTTP.get(obj);
-  return value.then(f104984);
+  return value.then(f105257);
 }
 export function optimisticallyMarkGameServerResizing(arg0) {
   let obj2;
@@ -330,7 +330,7 @@ export function updateMyGameServerName(arg0, name) {
       const HTTP = closure_0(dependencyMap[8]).HTTP;
       const obj = { url: constants.GAME_SERVERS_ME, rejectWithError: true, oldFormErrors: true, retries: 3 };
       const value = HTTP.get(obj);
-      const nextPromise = value.then(f104984);
+      const nextPromise = value.then(f105257);
       nextPromise.catch(() => {
 
       });
@@ -339,7 +339,7 @@ export function updateMyGameServerName(arg0, name) {
       const HTTP = closure_0(dependencyMap[8]).HTTP;
       const obj = { url: constants.GAME_SERVERS_ME, rejectWithError: true, oldFormErrors: true, retries: 3 };
       const value = HTTP.get(obj);
-      const nextPromise = value.then(f104984);
+      const nextPromise = value.then(f105257);
       nextPromise.catch(() => {
 
       });
@@ -385,7 +385,7 @@ export function wakeMyGameServer(arg0) {
     const HTTP = closure_0(dependencyMap[8]).HTTP;
     let obj = { url: constants.GAME_SERVERS_ME, rejectWithError: true, oldFormErrors: true, retries: 3 };
     const value = HTTP.get(obj);
-    const nextPromise = value.then(f104984);
+    const nextPromise = value.then(f105257);
     nextPromise.catch(() => {
 
     });

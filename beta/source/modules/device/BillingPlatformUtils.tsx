@@ -1,12 +1,12 @@
-// Module ID: 2187
-// Function ID: 2188
+// Module ID: 2192
+// Function ID: 2193
 // Name: BillingPlatformUtils
-// Dependencies: [1627, 1380, 2]
+// Dependencies: [1630, 1381, 2]
 // Exports: isCollectibleGiftingSupported, isGooglePlayBillingSupported, isPremiumGiftingSupported, isSocialLayerStorefrontGiftingSupported, isSocialLayerStorefrontPurchaseSupported
 
-// Module 2187 (BillingPlatformUtils)
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
+// Module 2192 (BillingPlatformUtils)
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/device/BillingPlatformUtils.tsx");

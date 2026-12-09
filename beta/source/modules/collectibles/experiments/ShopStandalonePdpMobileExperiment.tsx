@@ -1,11 +1,11 @@
-// Module ID: 11690
-// Function ID: 11691
+// Module ID: 8654
+// Function ID: 8655
 // Name: ShopStandalonePdpMobileExperiment
-// Dependencies: [1452, 2]
+// Dependencies: [1454, 2]
 // Exports: useIsShopStandalonePdpMobileEnabled
 
-// Module 11690 (ShopStandalonePdpMobileExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 8654 (ShopStandalonePdpMobileExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-08-shop-standalone-pdp-mobile", kind: "user", defaultConfig: { standalonePdpEnabled: false }, variations: { 0: { standalonePdpEnabled: false }, 1: { standalonePdpEnabled: true } } };

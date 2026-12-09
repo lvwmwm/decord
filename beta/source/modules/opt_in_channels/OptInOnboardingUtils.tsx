@@ -1,18 +1,18 @@
-// Module ID: 12103
-// Function ID: 12104
+// Module ID: 11842
+// Function ID: 11843
 // Name: OptInOnboardingUtils
-// Dependencies: [1232, 5031, 5013, 6225, 5019, 7033, 1406, 7528, 7518, 1196, 2]
+// Dependencies: [1233, 5116, 5098, 6046, 5104, 9022, 1407, 7558, 7417, 1197, 2]
 // Exports: hasClearedGuildOnboardingNotice, hasNotSetUpChannelOptIn, toggleShowAllChannels
 
-// Module 12103 (OptInOnboardingUtils)
-import GuildMemberConstants from "GuildMemberConstants" /* 5019 */;
-import isOptInEnabled from "isOptInEnabled" /* 7033 */;
-import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7518 */;
-import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7528 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
-import GuildChannelStore_mod from "GuildChannelStore" /* 5031 */;
-import GuildMemberStore from "GuildMemberStore" /* 5013 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6225 */;
+// Module 11842 (OptInOnboardingUtils)
+import GuildMemberConstants from "GuildMemberConstants" /* 5104 */;
+import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7417 */;
+import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7558 */;
+import isOptInEnabled from "isOptInEnabled" /* 9022 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
+import GuildChannelStore_mod from "GuildChannelStore" /* 5116 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
 import size from "module_2" /* 2 */;
 
 let channel, set;
@@ -20,7 +20,7 @@ let channel, set;
 let closure_4;
 let hasOwnProperty;
 let tmp;
-const FlagUtils = tmp(1406);
+const FlagUtils = tmp(1407);
 function optIntoAllChannelsForExistingMember(id, arg1) {
   let obj = arg1;
   if (arg1 === undefined) {
@@ -139,7 +139,7 @@ export function hasClearedGuildOnboardingNotice(arg0) {
     if (num == null) {
       num = 0;
     }
-    hasFlagResult = hasFlag(num, tmp3(1196).GuildOnboardingProgress.GUILD_NOTICE_CLEARED);
+    hasFlagResult = hasFlag(num, tmp3(1197).GuildOnboardingProgress.GUILD_NOTICE_CLEARED);
   }
   return hasFlagResult;
 }

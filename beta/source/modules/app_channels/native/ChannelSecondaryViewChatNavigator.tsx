@@ -1,20 +1,20 @@
-// Module ID: 19288
-// Function ID: 19289
+// Module ID: 19648
+// Function ID: 19649
 // Name: ChannelSecondaryViewChatNavigator
-// Dependencies: [19, 21, 9105, 5101, 575, 9062, 1380, 10652, 11841, 18699, 5273, 7413, 14154, 9074, 5162, 2]
+// Dependencies: [19, 21, 10618, 5186, 575, 9013, 1381, 10825, 11574, 19058, 5358, 7312, 14625, 9032, 5247, 2]
 // Exports: default
 
-// Module 19288 (ChannelSecondaryViewChatNavigator)
+// Module 19648 (ChannelSecondaryViewChatNavigator)
 import nativeDefault from "native" /* 575 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import HeaderShared from "HeaderShared" /* 9062 */;
-import ChannelContainer2 from "ChannelContainer" /* 10652 */;
-import ChatViewDefault from "ChatView" /* 11841 */;
-import PortalKeyboardRenderer from "PortalKeyboardRenderer" /* 18699 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import HeaderShared from "HeaderShared" /* 9013 */;
+import ChannelContainer2 from "ChannelContainer" /* 10825 */;
+import ChatViewDefault from "ChatView" /* 11574 */;
+import PortalKeyboardRenderer from "PortalKeyboardRenderer" /* 19058 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import NativeStackView from "NativeStackView" /* 9105 */;
-import createStyles from "createStyles" /* 5101 */;
+import NativeStackView from "NativeStackView" /* 10618 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -61,8 +61,8 @@ export default function ChannelSecondaryViewChatNavigator(navigation) {
   const params = navigation.route.params;
   const tmp = closure_7();
   dependencyMap = tmp;
-  const tmp2 = params(5273)();
-  let obj = navigation(7413);
+  const tmp2 = params(5358)();
+  let obj = navigation(7312);
   const accessibilityNativeStackOptions = obj.useAccessibilityNativeStackOptions();
   const channelId = params.channelId;
   const items = [channelId, tmp, navigation, accessibilityNativeStackOptions];
@@ -94,7 +94,7 @@ export default function ChannelSecondaryViewChatNavigator(navigation) {
       return React3(ChannelSecondaryViewChatScreen, obj);
     }
   };
-  const ThemeContextProvider = navigation(5162).ThemeContextProvider;
+  const ThemeContextProvider = navigation(5247).ThemeContextProvider;
   Navigator = closure_6.Navigator;
   return channelId(ThemeContextProvider, obj2);
 };

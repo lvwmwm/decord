@@ -1,13 +1,13 @@
-// Module ID: 7463
-// Function ID: 7464
+// Module ID: 7363
+// Function ID: 7364
 // Name: useScaledRowHeight
-// Dependencies: [5707, 5665, 575, 2]
+// Dependencies: [5729, 5699, 575, 2]
 // Exports: default, useScaledRowHeightData
 
-// Module 7463 (useScaledRowHeight)
+// Module 7363 (useScaledRowHeight)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5665 */;
-import useFontScale from "useFontScale" /* 5707 */;
+import useToken from "useToken" /* 5699 */;
+import useFontScale from "useFontScale" /* 5729 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/main_tabs_v2/native/shared_components/user_list/useScaledRowHeight.tsx");

@@ -1,16 +1,16 @@
-// Module ID: 14162
-// Function ID: 14163
+// Module ID: 14633
+// Function ID: 14634
 // Name: ForumChannelHeader
-// Dependencies: [19, 17, 9063, 21, 5101, 11967, 14148, 14163, 2]
+// Dependencies: [19, 17, 9014, 21, 5186, 11718, 14619, 14634, 2]
 
-// Module 14162 (ForumChannelHeader)
+// Module 14633 (ForumChannelHeader)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import react_native2 from "react-native" /* 9063 */;
-import useIsForumChannelSearchActive from "useIsForumChannelSearchActive" /* 11967 */;
-import GuildChannelHeaderDefault from "GuildChannelHeader" /* 14163 */;
+import react_native2 from "react-native" /* 9014 */;
+import useIsForumChannelSearchActive from "useIsForumChannelSearchActive" /* 11718 */;
+import GuildChannelHeaderDefault from "GuildChannelHeader" /* 14634 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;

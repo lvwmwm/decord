@@ -1,14 +1,14 @@
-// Module ID: 8979
-// Function ID: 8980
+// Module ID: 8920
+// Function ID: 8921
 // Name: WaterwheelsDiscoverExperiment
-// Dependencies: [1247, 502, 1388, 1452, 504, 2]
+// Dependencies: [1248, 502, 1389, 1454, 504, 2]
 // Exports: getWaterwheelsDiscoverEnabled, useWaterwheelsDiscoverEnabled
 
-// Module 8979 (WaterwheelsDiscoverExperiment)
-import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
+// Module 8920 (WaterwheelsDiscoverExperiment)
+import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import UserStore from "UserStore" /* 1388 */;
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+import UserStore from "UserStore" /* 1389 */;
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -19,9 +19,13 @@ const apexExperiment = ApexExperiment.createApexExperiment(obj);
 const result = size.fileFinishedImporting("modules/waterwheels/WaterwheelsDiscoverExperiment.tsx");
 
 export const WaterwheelsDiscoverExperiment = apexExperiment;
-export function getWaterwheelsDiscoverEnabled(fetchDehydrated) {
+export function getWaterwheelsDiscoverEnabled(fetchDehydrated, arg1) {
+  let autoTrackExposure = arg1;
+  if (arg1 === undefined) {
+    autoTrackExposure = true;
+  }
   const obj = { location: fetchDehydrated };
-  return apexExperiment.getConfig(obj).enabled;
+  return apexExperiment.getConfig(obj, { autoTrackExposure }).enabled;
 }
 export function useWaterwheelsDiscoverEnabled(WaterwheelsDiscoverPanel_str) {
   let _location;
@@ -31,6 +35,6 @@ export function useWaterwheelsDiscoverEnabled(WaterwheelsDiscoverPanel_str) {
   const items1 = [WaterwheelsDiscoverPanel_str];
   return obj.useStateFromStores(items, () => {
     const obj = { location: _location };
-    return apexExperiment.getConfig(obj).enabled;
+    return apexExperiment.getConfig(obj, { autoTrackExposure: true }).enabled;
   }, items1);
 }

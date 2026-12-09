@@ -1,10 +1,10 @@
-// Module ID: 10273
-// Function ID: 10274
+// Module ID: 14240
+// Function ID: 14241
 // Name: stripSensitiveLoggingData
 // Dependencies: [1071, 2]
 // Exports: default
 
-// Module 10273 (stripSensitiveLoggingData)
+// Module 14240 (stripSensitiveLoggingData)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -35,7 +35,7 @@ export default function stripSensitiveLoggingData(arg0) {
     }
     const obj3 = { args: obj4 };
     const merged2 = Object.assign(obj);
-    obj4 = { access_token };
+    obj4 = { access_token: removed };
     const merged3 = Object.assign(obj.args);
     obj2 = obj3;
   }
@@ -47,19 +47,26 @@ export default function stripSensitiveLoggingData(arg0) {
   let tmp14 = tmp3;
   if (tmp13) {
     const cmd2 = tmp3.cmd;
-    if (RPCCommands.AUTHENTICATE !== cmd2) {
+    if (RPCCommands.GET_LOCAL_CLIPS !== cmd2) {
       let obj5;
-      if (RPCCommands.GET_PROVIDER_ACCESS_TOKEN !== cmd2) {
-        obj5 = {};
-        const merged4 = Object.assign(tmp3);
+      if (RPCCommands.READ_LOCAL_CLIP_VIDEO !== cmd2) {
+        if (RPCCommands.AUTHENTICATE !== cmd2) {
+          if (RPCCommands.GET_PROVIDER_ACCESS_TOKEN !== cmd2) {
+            obj5 = {};
+            const merged4 = Object.assign(tmp3);
+          }
+        }
+        const obj6 = { data: obj7 };
+        const merged5 = Object.assign(tmp3);
+        obj7 = { access_token: removed };
+        const merged6 = Object.assign(tmp3.data);
+        obj5 = obj6;
       }
       tmp14 = obj5;
     }
-    const obj6 = { data: obj7 };
-    const merged5 = Object.assign(tmp3);
-    obj7 = { access_token };
-    const merged6 = Object.assign(tmp3.data);
-    obj5 = obj6;
+    const obj8 = { data: removed };
+    const merged7 = Object.assign(tmp3);
+    obj5 = obj8;
   }
   return tmp14;
 };

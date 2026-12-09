@@ -1,14 +1,14 @@
-// Module ID: 12494
-// Function ID: 12495
+// Module ID: 12330
+// Function ID: 12331
 // Name: FileUpIcon
-// Dependencies: [19, 21, 575, 5787, 12495, 2]
+// Dependencies: [19, 21, 575, 5903, 12331, 2]
 // Exports: FileUpIcon
 
-// Module 12494 (FileUpIcon)
+// Module 12330 (FileUpIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5787 */;
-import AssetRegistry from "AssetRegistry" /* 12495 */;
+import BaseIconImage2 from "BaseIconImage" /* 5903 */;
+import AssetRegistry from "AssetRegistry" /* 12331 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

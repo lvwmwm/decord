@@ -1,11 +1,11 @@
-// Module ID: 6045
-// Function ID: 6046
+// Module ID: 5539
+// Function ID: 5540
 // Name: Avx512EntropyHistogramExperiment
-// Dependencies: [1452, 2]
+// Dependencies: [1454, 2]
 // Exports: getIsAvx512EntropyHistogramEnabled
 
-// Module 6045 (Avx512EntropyHistogramExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 5539 (Avx512EntropyHistogramExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-10-avx512-entropy-histogram", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

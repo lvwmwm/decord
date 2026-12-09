@@ -1,12 +1,12 @@
-// Module ID: 7452
-// Function ID: 7453
+// Module ID: 7351
+// Function ID: 7352
 // Name: RunAfterInteractionsUtils
-// Dependencies: [17, 4945, 2]
+// Dependencies: [17, 5030, 2]
 // Exports: runAfterInteractions
 
-// Module 7452 (RunAfterInteractionsUtils)
+// Module 7351 (RunAfterInteractionsUtils)
 import react_native from "react-native" /* 17 */;
-import Timers from "Timers" /* 4945 */;
+import Timers from "Timers" /* 5030 */;
 import size from "module_2" /* 2 */;
 
 function runAfterInteractions(arg0, MINUTE) {

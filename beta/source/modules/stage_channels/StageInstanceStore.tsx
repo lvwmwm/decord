@@ -1,12 +1,12 @@
-// Module ID: 4955
-// Function ID: 4956
+// Module ID: 5040
+// Function ID: 5041
 // Name: StageInstanceStore
-// Dependencies: [4956, 504, 572, 2]
+// Dependencies: [5041, 504, 572, 2]
 
-// Module 4955 (StageInstanceStore)
+// Module 5040 (StageInstanceStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 4956 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5041 */;
 import size from "module_2" /* 2 */;
 
 let closure_1, closure_2;

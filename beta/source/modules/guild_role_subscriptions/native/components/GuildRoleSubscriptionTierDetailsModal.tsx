@@ -1,24 +1,24 @@
-// Module ID: 20383
-// Function ID: 20384
+// Module ID: 20757
+// Function ID: 20758
 // Name: GuildRoleSubscriptionTierDetailsModal
-// Dependencies: [32, 19, 17, 16889, 1071, 21, 20346, 20356, 16909, 16896, 20341, 6198, 1112, 20347, 7332, 7498, 20384, 20348, 2]
+// Dependencies: [32, 19, 17, 17247, 1071, 21, 20720, 20730, 17267, 17254, 20715, 6891, 1113, 20721, 6913, 7398, 20758, 20722, 2]
 // Exports: default
 
-// Module 20383 (GuildRoleSubscriptionTierDetailsModal)
+// Module 20757 (GuildRoleSubscriptionTierDetailsModal)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import intl8 from "intl" /* 1112 */;
-import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 16896 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 16909 */;
-import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20341 */;
-import FormStylesDefault from "FormStyles" /* 20346 */;
-import FormImagePicker from "FormImagePicker" /* 20347 */;
-import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 20348 */;
-import EditStateContextProvider from "EditStateContextProvider" /* 20356 */;
-import FormPriceTierDefault from "FormPriceTier" /* 20384 */;
+import intl8 from "intl" /* 1113 */;
+import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17254 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17267 */;
+import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20715 */;
+import FormStylesDefault from "FormStyles" /* 20720 */;
+import FormImagePicker from "FormImagePicker" /* 20721 */;
+import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 20722 */;
+import EditStateContextProvider from "EditStateContextProvider" /* 20730 */;
+import FormPriceTierDefault from "FormPriceTier" /* 20758 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 16889 */;
+import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17247 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -83,8 +83,8 @@ function Content() {
   const obj7 = { style: tmp3.container, children: items1 };
   const obj8 = { children: items };
   const obj9 = { title: intl.string(intl8.t["6XpbbR"]) };
-  const TableRowGroupTitle = tmp4(6198).TableRowGroupTitle;
-  intl = tmp4(1112).intl;
+  const TableRowGroupTitle = tmp4(6891).TableRowGroupTitle;
+  intl = tmp4(1113).intl;
   items = [authStore(TableRowGroupTitle, obj9), ];
   const obj10 = {
     description: intl2.string(intl8.t.pNZfgG),
@@ -97,22 +97,22 @@ function Content() {
     disabled: roleSubscriptionSettingsDisabled
   };
   const tmpResult = FormImagePickerDefault;
-  intl2 = tmp4(1112).intl;
+  intl2 = tmp4(1113).intl;
   items[1] = authStore(tmpResult, obj10);
   items1 = [unpackModuleId(View, obj8), , , ];
   const obj11 = { label: intl3.string(intl8.t.rJ6Oad), maxLength: metroImportAll, value: tmp7, placeholder: intl4.string(intl8.t["i4/g+E"]), onChange: tmp8, returnKeyType: "done", clearable: true, disabled: roleSubscriptionSettingsDisabled };
-  const TextInput = tmp4(7332).TextInput;
-  intl3 = tmp4(1112).intl;
-  intl4 = tmp4(1112).intl;
+  const TextInput = tmp4(6913).TextInput;
+  intl3 = tmp4(1113).intl;
+  intl4 = tmp4(1113).intl;
   items1[1] = authStore(TextInput, obj11);
   const obj12 = { label: intl5.string(intl8.t["74JctW"]), maxLength: metroImportDefault, value: tmp15, placeholder: intl6.string(intl8.t["3YHwoG"]), onChange: tmp16, disabled: roleSubscriptionSettingsDisabled };
-  const TextArea = tmp4(7498).TextArea;
-  intl5 = tmp4(1112).intl;
-  intl6 = tmp4(1112).intl;
+  const TextArea = tmp4(7398).TextArea;
+  intl5 = tmp4(1113).intl;
+  intl6 = tmp4(1113).intl;
   items1[2] = authStore(TextArea, obj12);
   const obj13 = { title: intl7.string(intl8.t.CrRVAx), hasIcons: false, children: authStore(tmpResult2, obj14) };
-  const TableRowGroup = tmp4(6198).TableRowGroup;
-  intl7 = tmp4(1112).intl;
+  const TableRowGroup = tmp4(6891).TableRowGroup;
+  intl7 = tmp4(1113).intl;
   const tmp22 = unpackModuleId;
   const tmp23 = View;
   tmpResult2 = FormPriceTierDefault;
@@ -158,8 +158,8 @@ export default function GuildRoleSubscriptionTierDetailsModal(arg0) {
   }
   const obj6 = { title: intl.string(intl8.t.o3pHas), description: intl2.string(intl8.t.oOOME5), canProceedToNextStep: tmp5, nextStep: metroRequire.CHANNEL_BENEFITS, children: authStore(map1, {}) };
   const tmp8 = GuildRoleSubscriptionTierEditStepDefault;
-  intl = tmp(1112).intl;
-  intl2 = tmp(1112).intl;
+  intl = tmp(1113).intl;
+  intl2 = tmp(1113).intl;
   const merged = Object.assign(arg0);
   return authStore(tmp8, obj6);
 };

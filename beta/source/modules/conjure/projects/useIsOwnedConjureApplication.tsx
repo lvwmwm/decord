@@ -1,16 +1,16 @@
-// Module ID: 13656
-// Function ID: 13657
+// Module ID: 13515
+// Function ID: 13516
 // Name: useIsOwnedConjureApplication
-// Dependencies: [19, 4972, 6992, 559, 504, 7660, 7725, 2]
+// Dependencies: [19, 5057, 5370, 559, 504, 7679, 7756, 2]
 // Exports: default
 
-// Module 13656 (useIsOwnedConjureApplication)
+// Module 13515 (useIsOwnedConjureApplication)
 import BackoffDefault from "Backoff" /* 559 */;
-import ConjureProjectStore2 from "ConjureProjectStore" /* 6992 */;
-import ConjureUtils from "ConjureUtils" /* 7660 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7725 */;
+import ConjureProjectStore2 from "ConjureProjectStore" /* 5370 */;
+import ConjureUtils from "ConjureUtils" /* 7679 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7756 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4972 */;
+import GuildStore from "GuildStore" /* 5057 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -64,12 +64,12 @@ export default function useIsOwnedConjureApplication(arg0, arg1) {
         if (!pending) {
           closure_6.fail(() => {
             const obj = closure_1_0(closure_1_1[6]);
-            return obj.listProjects();
+            return obj.listMyProjects();
           });
         }
       } else {
         let obj = ConjureActionCreators;
-        obj.listProjects();
+        obj.listMyProjects();
       }
     }
   }, items3);

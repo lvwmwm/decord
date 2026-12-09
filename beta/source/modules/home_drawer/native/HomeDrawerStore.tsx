@@ -1,22 +1,22 @@
-// Module ID: 17816
-// Function ID: 17817
+// Module ID: 18168
+// Function ID: 18169
 // Name: HomeDrawerStore
-// Dependencies: [1071, 1259, 1655, 5311, 17817, 5016, 2]
+// Dependencies: [1071, 1260, 1658, 5734, 18169, 5101, 2]
 // Exports: computeMaxX
 
-// Module 17816 (HomeDrawerStore)
+// Module 18168 (HomeDrawerStore)
 import Constants from "Constants" /* 1071 */;
-import _slicedToArray from "_slicedToArray" /* 5016 */;
-import timing_timing from "timing/timing" /* 5311 */;
-import HomeDrawerAnimations from "HomeDrawerAnimations" /* 17817 */;
-import module_1259 from "module_1259" /* 1259 */;
+import _slicedToArray from "_slicedToArray" /* 5101 */;
+import timing_timing from "timing/timing" /* 5734 */;
+import HomeDrawerAnimations from "HomeDrawerAnimations" /* 18169 */;
+import module_1260 from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, dependencyMap, set, set2, set3;
 
 const DM_WIDTH = Constants.DM_WIDTH;
-const withEqualityFn = module_1259.createWithEqualityFn((arg0, arg1) => {
+const withEqualityFn = module_1260.createWithEqualityFn((arg0, arg1) => {
   let closure_0;
   let closure_1;
   let obj2;
@@ -54,7 +54,7 @@ const withEqualityFn = module_1259.createWithEqualityFn((arg0, arg1) => {
         set3(withTiming(num, HomeDrawerAnimations.HOME_DRAWER_SETTLE_TIMING, "animate-always"));
         set = snapX.set;
         const tmp9Result = timing_timing;
-        const result1 = set(tmp9Result.withTiming(0, tmp9(17817).HOME_DRAWER_SETTLE_TIMING, "animate-always"));
+        const result1 = set(tmp9Result.withTiming(0, tmp9(18169).HOME_DRAWER_SETTLE_TIMING, "animate-always"));
         const obj = { active: false };
         set2 = gestureState.set;
         const merged = Object.assign(gestureState.get());
@@ -69,11 +69,11 @@ const withEqualityFn = module_1259.createWithEqualityFn((arg0, arg1) => {
       closure_1().lastInteractionAt.current = Date.now();
     }
   };
-  obj2 = require("module_1655");
-  obj3 = require("module_1655");
-  obj4 = require("module_1655");
-  obj5 = require("module_1655");
-  obj6 = require("module_1655");
+  obj2 = require("module_1658");
+  obj3 = require("module_1658");
+  obj4 = require("module_1658");
+  obj5 = require("module_1658");
+  obj6 = require("module_1658");
   return obj;
 }, _slicedToArray.shallow);
 let result = size.fileFinishedImporting("modules/home_drawer/native/HomeDrawerStore.tsx");

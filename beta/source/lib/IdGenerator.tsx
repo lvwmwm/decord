@@ -1,10 +1,10 @@
-// Module ID: 19700
-// Function ID: 19701
+// Module ID: 20071
+// Function ID: 20072
 // Name: IdGenerator
-// Dependencies: [2, 1267]
+// Dependencies: [2, 1268]
 
-// Module 19700 (IdGenerator)
-import discord_common_IdGenerator from "discord_common/IdGenerator" /* 1267 */;
+// Module 20071 (IdGenerator)
+import discord_common_IdGenerator from "discord_common/IdGenerator" /* 1268 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("lib/IdGenerator.tsx");

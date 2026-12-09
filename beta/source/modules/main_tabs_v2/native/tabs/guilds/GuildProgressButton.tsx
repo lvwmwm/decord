@@ -1,16 +1,16 @@
-// Module ID: 17991
-// Function ID: 17992
+// Module ID: 18343
+// Function ID: 18344
 // Name: GuildProgressButton
-// Dependencies: [19, 21, 13221, 575, 6182, 13526, 13529, 8148, 17992, 1112, 13651, 2]
+// Dependencies: [19, 21, 13078, 575, 5746, 13387, 13390, 8185, 18344, 1113, 13510, 2]
 // Exports: default, getScaledGuildProgressButtonHeight
 
-// Module 17991 (GuildProgressButton)
+// Module 18343 (GuildProgressButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6182 */;
-import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13221 */;
-import GuildProgressUtils from "GuildProgressUtils" /* 13526 */;
-import GuildProgressActionCreatorsDefault from "GuildProgressActionCreators" /* 13529 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5746 */;
+import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13078 */;
+import GuildProgressUtils from "GuildProgressUtils" /* 13387 */;
+import GuildProgressActionCreatorsDefault from "GuildProgressActionCreators" /* 13390 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -21,7 +21,7 @@ export default function GuildProgressButton(guild) {
   let percentComplete;
   let subtitle;
   guild = guild.guild;
-  let obj = guild(13526);
+  let obj = guild(13387);
   const guildProgressStep = obj.useGuildProgressStep(guild);
   const completed = guildProgressStep.completed;
   const items = [completed, guild.id];
@@ -43,11 +43,11 @@ export default function GuildProgressButton(guild) {
     const obj2 = GuildProgressUtils;
     obj2.openActionSheet(guild);
   }, items1);
-  const RowButton = guild(8148).RowButton;
-  ({ source: completed(17992) });
-  const Icon = guild(8148).RowButton.Icon;
-  const intl = guild(1112).intl;
-  return <RowButton icon={null} label={intl.string(guild(1112).t.o3HK3d)} subLabel={subtitle} onPress={callback} trailing={null} />;
+  const RowButton = guild(8185).RowButton;
+  ({ source: completed(18344) });
+  const Icon = guild(8185).RowButton.Icon;
+  const intl = guild(1113).intl;
+  return <RowButton icon={null} label={intl.string(guild(1113).t.o3HK3d)} subLabel={subtitle} onPress={callback} trailing={null} />;
 };
 export function getScaledGuildProgressButtonHeight(fontScale) {
   const obj = MobileVisualRefreshExperiment;

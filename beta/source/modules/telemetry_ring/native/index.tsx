@@ -1,15 +1,15 @@
-// Module ID: 1245
-// Function ID: 1246
+// Module ID: 1246
+// Function ID: 1247
 // Name: TelemetryRingLifecycle
-// Dependencies: [2, 1246, 2124, 15633, 15634, 2125, 2128]
+// Dependencies: [2, 1247, 2127, 15972, 15973, 2128, 2131]
 
-// Module 1245 (TelemetryRingLifecycle)
-import telemetry_ring_TelemetryRingLifecycleDefault from "telemetry_ring/TelemetryRingLifecycle" /* 1246 */;
-import ZoomedInTelemetryDefault from "ZoomedInTelemetry" /* 2124 */;
-import ZoomedInAnalyticsExperiment from "ZoomedInAnalyticsExperiment" /* 2125 */;
-import TelemetryRingNative from "TelemetryRingNative" /* 2128 */;
-import SentryTelemetryDefault from "SentryTelemetry" /* 15633 */;
-import NormalTelemetryDefault from "NormalTelemetry" /* 15634 */;
+// Module 1246 (TelemetryRingLifecycle)
+import telemetry_ring_TelemetryRingLifecycleDefault from "telemetry_ring/TelemetryRingLifecycle" /* 1247 */;
+import ZoomedInTelemetryDefault from "ZoomedInTelemetry" /* 2127 */;
+import ZoomedInAnalyticsExperiment from "ZoomedInAnalyticsExperiment" /* 2128 */;
+import TelemetryRingNative from "TelemetryRingNative" /* 2131 */;
+import SentryTelemetryDefault from "SentryTelemetry" /* 15972 */;
+import NormalTelemetryDefault from "NormalTelemetry" /* 15973 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/telemetry_ring/native/index.tsx");

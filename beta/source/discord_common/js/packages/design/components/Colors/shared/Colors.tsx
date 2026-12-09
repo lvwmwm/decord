@@ -1,10 +1,10 @@
-// Module ID: 5124
-// Function ID: 5125
+// Module ID: 5209
+// Function ID: 5210
 // Name: shared/Colors
 // Dependencies: [32, 671, 2]
 // Exports: brightenColor, darkenColor, getContrastingColor, setColorOpacity
 
-// Module 5124 (shared/Colors)
+// Module 5209 (shared/Colors)
 import _modDef671 from "module_671" /* 671 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;

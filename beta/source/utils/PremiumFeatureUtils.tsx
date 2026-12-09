@@ -1,19 +1,22 @@
-// Module ID: 9751
-// Function ID: 9752
+// Module ID: 10052
+// Function ID: 10053
 // Name: PremiumFeatureUtils
-// Dependencies: [1389, 1071, 1390, 2110, 8187, 2]
+// Dependencies: [1390, 1071, 1391, 2113, 6518, 10053, 2]
 // Exports: getUserMaxFileSize
 
-// Module 9751 (PremiumFeatureUtils)
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2110 */;
-import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1389 */;
+// Module 10052 (PremiumFeatureUtils)
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6518 */;
+import EclairExperiment from "EclairExperiment" /* 10053 */;
+import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1390 */;
 import Constants from "Constants" /* 1071 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 let c3;
 let closure_4;
 let hasOwnProperty;
+let metroImportDefault;
 let metroRequire;
 function getUserMaxFileSize(currentUser) {
   let tmp2;
@@ -28,14 +31,19 @@ function getUserMaxFileSize(currentUser) {
     if (null != currentUser.premiumType) {
       let tmp5;
       const obj = PremiumTypeUtils;
-      const tmp3 = require;
       if (obj.isPremium(currentUser)) {
         let fileSize;
-        if (currentUser.premiumType === hasOwnProperty.TIER_2) {
-          const tmp3Result = tmp3(8187);
+        if (currentUser.premiumType === metroRequire.TIER_2) {
+          const tmp3Result = NitroFileUploadExperiments;
           fileSize = tmp3Result.getNitroFileUploadLimitBytes({ location: "getUserMaxFileSize" });
         } else {
-          fileSize = metroRequire[currentUser.premiumType].fileSize;
+          if (currentUser.premiumType === tmp6.TIER_0) {
+            const tmp3Result2 = EclairExperiment;
+            if (tmp3Result2.getIsEclairEnabled("getUserMaxFileSize")) {
+              fileSize = hasOwnProperty;
+            }
+          }
+          fileSize = metroImportDefault[currentUser.premiumType].fileSize;
         }
         tmp5 = fileSize;
       }
@@ -46,7 +54,7 @@ function getUserMaxFileSize(currentUser) {
   return tmp2;
 }
 ({ MAX_ATTACHMENT_SIZE: c3, MAX_STAFF_ATTACHMENT_SIZE: closure_4 } = Constants);
-({ PremiumTypes: hasOwnProperty, PremiumUserLimits: metroRequire } = PremiumConstants);
+({ MAX_ECLAIR_SIZE: hasOwnProperty, PremiumTypes: metroRequire, PremiumUserLimits: metroImportDefault } = PremiumConstants);
 const result = size.fileFinishedImporting("utils/PremiumFeatureUtils.tsx");
 
 export default { getUserMaxFileSize };

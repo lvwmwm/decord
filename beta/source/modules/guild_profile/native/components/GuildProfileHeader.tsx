@@ -1,25 +1,25 @@
-// Module ID: 8789
-// Function ID: 8790
+// Module ID: 9314
+// Function ID: 9315
 // Name: GuildProfileHeader
-// Dependencies: [19, 17, 2190, 502, 5013, 8790, 21, 5101, 575, 504, 5836, 11, 4964, 8791, 8792, 5783, 5315, 8659, 7110, 5692, 6210, 8793, 1112, 2]
+// Dependencies: [19, 17, 2195, 502, 5098, 9315, 21, 5186, 575, 504, 5821, 11, 5049, 9316, 9317, 5899, 5617, 8936, 6651, 5708, 6809, 9318, 1113, 2]
 // Exports: default
 
-// Module 8789 (GuildProfileHeader)
+// Module 9314 (GuildProfileHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 4964 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5783 */;
-import transitionToGuild from "transitionToGuild" /* 8659 */;
-import GuildBadgeConstants from "GuildBadgeConstants" /* 8790 */;
-import GuildTraits from "GuildTraits" /* 8791 */;
-import BadgeCategory from "BadgeCategory" /* 8792 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5049 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5899 */;
+import transitionToGuild from "transitionToGuild" /* 8936 */;
+import GuildBadgeConstants from "GuildBadgeConstants" /* 9315 */;
+import GuildTraits from "GuildTraits" /* 9316 */;
+import BadgeCategory from "BadgeCategory" /* 9317 */;
 import react from "react" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2190 */;
+import LocaleStore from "LocaleStore" /* 2195 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5013 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let c10;

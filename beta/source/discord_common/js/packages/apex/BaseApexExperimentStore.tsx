@@ -1,16 +1,16 @@
-// Module ID: 1248
-// Function ID: 1249
+// Module ID: 1249
+// Function ID: 1250
 // Name: BaseApexExperimentStore
-// Dependencies: [109, 32, 1082, 4, 1249, 1250, 1252, 504, 510, 2]
+// Dependencies: [109, 32, 1082, 4, 1250, 1251, 1253, 504, 510, 2]
 
-// Module 1248 (BaseApexExperimentStore)
+// Module 1249 (BaseApexExperimentStore)
 import logger_Logger from "logger/Logger" /* 4 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1082 */;
-import _mod1249 from "module_1249" /* 1249 */;
-import ApexTypes from "ApexTypes" /* 1250 */;
-import _modDef1252 from "module_1252" /* 1252 */;
+import _mod1250 from "module_1250" /* 1250 */;
+import ApexTypes from "ApexTypes" /* 1251 */;
+import _modDef1253 from "module_1253" /* 1253 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
@@ -59,7 +59,7 @@ if (!tmp3) {
   tmp3 = tmp4;
 }
 if (!tmp3) {
-  const _module = _mod1249;
+  const _module = _mod1250;
 }
 let items = [ApexTypes.UnitType.User, ApexTypes.UnitType.Installation];
 let obj = { user: {}, guild: {}, installation: {} };
@@ -153,7 +153,7 @@ class BaseApexExperimentStore extends PersistedStore {
       for (const key10020 in buildOverrideExperiments) {
         let tmp9 = closure_20[key10020];
         if (null == tmp9) {
-          let obj2 = _modDef1252;
+          let obj2 = _modDef1253;
           let v3Result = obj2.v3(key10020);
           tmp12[key10020] = v3Result;
           tmp9 = v3Result;
@@ -313,7 +313,7 @@ class BaseApexExperimentStore extends PersistedStore {
     const merged = Object.assign(closure_11);
     let tmp3 = closure_20[experimentName];
     if (null == tmp3) {
-      const obj2 = _modDef1252;
+      const obj2 = _modDef1253;
       const v3Result = obj2.v3(experimentName);
       tmp2[experimentName] = v3Result;
       tmp3 = v3Result;
@@ -331,7 +331,7 @@ class BaseApexExperimentStore extends PersistedStore {
     const merged = Object.assign(closure_12);
     let tmp3 = closure_20[experimentName];
     if (null == tmp3) {
-      const obj2 = _modDef1252;
+      const obj2 = _modDef1253;
       const v3Result = obj2.v3(experimentName);
       tmp2[experimentName] = v3Result;
       tmp3 = v3Result;
@@ -414,7 +414,7 @@ class BaseApexExperimentStore extends PersistedStore {
   getServerAssignment(kind, id, name) {
     let tmp2 = closure_20[name];
     if (null == tmp2) {
-      obj = _modDef1252;
+      obj = _modDef1253;
       const v3Result = obj.v3(name);
       tmp[name] = v3Result;
       tmp2 = v3Result;
@@ -443,7 +443,7 @@ class BaseApexExperimentStore extends PersistedStore {
         let tmp3 = closure_20[name];
         const assignments = tmp10.assignments;
         if (null == tmp3) {
-          obj = _modDef1252;
+          obj = _modDef1253;
           const v3Result = obj.v3(name);
           tmp2[name] = v3Result;
           tmp3 = v3Result;
@@ -528,7 +528,7 @@ class BaseApexExperimentStore extends PersistedStore {
     const combined = "" + experimentName + "|" + revision + "|" + trackedVariantId + "|" + location + "|" + arg6 + "|1";
     let tmp3 = closure_20[combined];
     if (null == tmp3) {
-      obj = _modDef1252;
+      obj = _modDef1253;
       const v3Result = obj.v3(combined);
       tmp2[combined] = v3Result;
       tmp3 = v3Result;
@@ -560,7 +560,7 @@ class BaseApexExperimentStore extends PersistedStore {
       const combined = "" + evaluation + "|" + exposure_location;
       let tmp5 = closure_20[combined];
       if (null == tmp5) {
-        obj = _modDef1252;
+        obj = _modDef1253;
         const v3Result = obj.v3(combined);
         tmp4[combined] = v3Result;
         tmp5 = v3Result;
@@ -577,7 +577,7 @@ class BaseApexExperimentStore extends PersistedStore {
         const combined1 = "" + evaluation1 + "|" + exposure_location;
         let tmp14 = closure_20[combined1];
         if (null == tmp14) {
-          const obj2 = _modDef1252;
+          const obj2 = _modDef1253;
           const v3Result1 = obj2.v3(combined1);
           tmp13[combined1] = v3Result1;
           tmp14 = v3Result1;
@@ -711,7 +711,7 @@ class BaseApexExperimentStore extends PersistedStore {
   getHash(arg0) {
     let tmp2 = closure_20[arg0];
     if (null == tmp2) {
-      obj = _modDef1252;
+      obj = _modDef1253;
       const v3Result = obj.v3(arg0);
       tmp[arg0] = v3Result;
       tmp2 = v3Result;

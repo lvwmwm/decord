@@ -1,12 +1,12 @@
-// Module ID: 10870
-// Function ID: 10871
+// Module ID: 11106
+// Function ID: 11107
 // Name: GIFPickerUtils
-// Dependencies: [1071, 10869, 2]
+// Dependencies: [1071, 11105, 2]
 // Exports: calculateAnalyticsMetadata, getGIFThumbnailForFavorite, isKlipyProvider, shouldUseAnimatedWebPThumbnail
 
-// Module 10870 (GIFPickerUtils)
+// Module 11106 (GIFPickerUtils)
 import Constants from "Constants" /* 1071 */;
-import GifProvider from "GifProvider" /* 10869 */;
+import GifProvider from "GifProvider" /* 11105 */;
 import size from "module_2" /* 2 */;
 
 const SearchTypes = Constants.SearchTypes;
@@ -33,16 +33,16 @@ export function getGIFThumbnailForFavorite(providerName) {
     }
   }
 }
-export function calculateAnalyticsMetadata(analyticsID, TRENDING_GIFS, arg2) {
+export function calculateAnalyticsMetadata(analyticsID, type, arg2) {
   let limit;
   let num2;
   let obj;
   let offset;
   let tmp2;
   let totalResults;
-  if (null != TRENDING_GIFS) {
+  if (null != type) {
     const obj2 = {};
-    obj2[TRENDING_GIFS] = 1;
+    obj2[type] = 1;
     obj = obj2;
   } else {
     obj = {};

@@ -1,29 +1,29 @@
-// Module ID: 5004
-// Function ID: 5005
+// Module ID: 5089
+// Function ID: 5090
 // Name: SelectedChannelStore
-// Dependencies: [5005, 4954, 502, 4950, 5031, 4972, 2133, 5033, 5134, 1071, 4957, 510, 12, 1256, 1083, 5277, 1098, 5723, 504, 572, 2]
+// Dependencies: [5090, 5039, 502, 5035, 5116, 5057, 2136, 5118, 5219, 1071, 5042, 510, 12, 1257, 1083, 5362, 1099, 15101, 504, 572, 2]
 // Exports: findFirstVoiceChannelId, handleConnectionOpen
 
-// Module 5004 (SelectedChannelStore)
+// Module 5089 (SelectedChannelStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import router_utils from "router_utils" /* 1098 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import ChannelConstants from "ChannelConstants" /* 4957 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5277 */;
-import isAccessibleNonStaticChannelPathDefault from "isAccessibleNonStaticChannelPath" /* 5723 */;
-import GatedChannelStore from "GatedChannelStore" /* 5005 */;
-import ChannelRecord from "ChannelRecord" /* 4954 */;
+import router_utils from "router_utils" /* 1099 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import ChannelConstants from "ChannelConstants" /* 5042 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5362 */;
+import isAccessibleNonStaticChannelPathDefault from "isAccessibleNonStaticChannelPath" /* 15101 */;
+import GatedChannelStore from "GatedChannelStore" /* 5090 */;
+import ChannelRecord from "ChannelRecord" /* 5039 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import GuildChannelStore from "GuildChannelStore" /* 5031 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import MediaEngineStore from "MediaEngineStore" /* 2133 */;
-import PermissionStore from "PermissionStore" /* 5033 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5134 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildChannelStore from "GuildChannelStore" /* 5116 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import MediaEngineStore from "MediaEngineStore" /* 2136 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -144,7 +144,7 @@ function handleConnectionOpen(sessionId) {
 function navigateAwayFromChannel(id, guild_id, id2, hasItem, arg4) {
   let channelId;
   let iter;
-  let tmp9;
+  let tmp11;
   let flag = hasItem;
   if (hasItem === undefined) {
     flag = false;
@@ -168,7 +168,8 @@ function navigateAwayFromChannel(id, guild_id, id2, hasItem, arg4) {
     tmp7 = tmp2;
   }
   let flag3 = false;
-  if (channelId === id) {
+  const tmp8 = flag2 && channelId === id;
+  if (tmp8) {
     channelId = null;
     flag3 = true;
   }
@@ -181,27 +182,27 @@ function navigateAwayFromChannel(id, guild_id, id2, hasItem, arg4) {
         id = defaultChannel.id;
       }
     }
-    tmp9 = id;
+    tmp11 = id;
   } else {
-    tmp9 = id2;
+    tmp11 = id2;
   }
   if (selectedChannelIds[StringResult] === id) {
-    selectedChannelIds[StringResult] = tmp9;
+    selectedChannelIds[StringResult] = tmp11;
     flag3 = true;
   }
-  const tmp14 = null != tmp7 && mostRecentSelectedTextChannelIds[tmp7] === id;
-  if (tmp14) {
+  const tmp16 = null != tmp7 && mostRecentSelectedTextChannelIds[tmp7] === id;
+  if (tmp16) {
     delete mostRecentSelectedTextChannelIds[tmp7];
     flag3 = true;
   }
-  let tmp16 = SelectedGuildStore.getGuildId() === tmp7;
-  if (tmp16) {
-    tmp16 = flag2 && NavigationRouteUtils.getSelectedChannelFromRoute() === id;
-    const tmp17 = flag2 && NavigationRouteUtils.getSelectedChannelFromRoute() === id;
+  let tmp18 = SelectedGuildStore.getGuildId() === tmp7;
+  if (tmp18) {
+    tmp18 = flag2 && NavigationRouteUtils.getSelectedChannelFromRoute() === id;
+    const tmp19 = flag2 && NavigationRouteUtils.getSelectedChannelFromRoute() === id;
   }
-  if (tmp16) {
+  if (tmp18) {
     const obj = router_utils;
-    obj.replaceWith(closure_24.CHANNEL(tmp2, tmp9));
+    obj.replaceWith(closure_24.CHANNEL(tmp2, tmp11));
   }
   if (flag3) {
     const Storage = Storage3.Storage;

@@ -1,36 +1,36 @@
-// Module ID: 10727
-// Function ID: 10728
+// Module ID: 10894
+// Function ID: 10895
 // Name: ChannelSettingsNotifications
-// Dependencies: [19, 4954, 4950, 5722, 5043, 6225, 1388, 1071, 6226, 1081, 21, 1112, 10728, 5101, 575, 5162, 6071, 7534, 5315, 10729, 2121, 7529, 5717, 6198, 6202, 10733, 7607, 7309, 7311, 5692, 8146, 6173, 504, 10734, 2]
+// Dependencies: [19, 5039, 5035, 5568, 5128, 6046, 1389, 1071, 6047, 1081, 21, 1113, 10895, 5186, 575, 5247, 5567, 7564, 5617, 10896, 2124, 7559, 5804, 6891, 6800, 10900, 7654, 6889, 6892, 5708, 8183, 5707, 504, 10901, 2]
 // Exports: default
 
-// Module 10727 (ChannelSettingsNotifications)
+// Module 10894 (ChannelSettingsNotifications)
 import nativeDefault from "native" /* 575 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import intl16 from "intl" /* 1112 */;
-import native from "native" /* 5162 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import useChannelName from "useChannelName" /* 5717 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6071 */;
-import Stack_Stack from "Stack/Stack" /* 6173 */;
-import TableRowGroup2 from "TableRowGroup" /* 6198 */;
-import TableRow2 from "TableRow" /* 6202 */;
-import ReadStateConstants from "ReadStateConstants" /* 6226 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7529 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7534 */;
-import TableSwitchRow2 from "TableSwitchRow" /* 7607 */;
-import _mod8146 from "module_8146" /* 8146 */;
-import MutedUntilTextDefault from "MutedUntilText" /* 10733 */;
+import intl16 from "intl" /* 1113 */;
+import native from "native" /* 5247 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
+import Stack_Stack from "Stack/Stack" /* 5707 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import useChannelName from "useChannelName" /* 5804 */;
+import ReadStateConstants from "ReadStateConstants" /* 6047 */;
+import TableRow2 from "TableRow" /* 6800 */;
+import TableRowGroup2 from "TableRowGroup" /* 6891 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7559 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7564 */;
+import TableSwitchRow2 from "TableSwitchRow" /* 7654 */;
+import _mod8183 from "module_8183" /* 8183 */;
+import MutedUntilTextDefault from "MutedUntilText" /* 10900 */;
 import react from "react" /* 19 */;
-import ChannelRecord from "ChannelRecord" /* 4954 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5722 */;
-import RelationshipStore from "RelationshipStore" /* 5043 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6225 */;
-import UserStore from "UserStore" /* 1388 */;
+import ChannelRecord from "ChannelRecord" /* 5039 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5568 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -222,9 +222,9 @@ class ChannelSettingsNotifications extends PureComponent {
       const obj6 = { muteConfig, type: CHANNEL };
       const tmp10 = MutedUntilTextDefault;
       if (channel.type === map1.GUILD_CATEGORY) {
-        CHANNEL = tmp(10733).MuteSettingType.CATEGORY;
+        CHANNEL = tmp(10900).MuteSettingType.CATEGORY;
       } else {
-        CHANNEL = tmp(10733).MuteSettingType.CHANNEL;
+        CHANNEL = tmp(10900).MuteSettingType.CHANNEL;
       }
       tmp6Result = tmp6(tmp10, obj6);
     }
@@ -299,25 +299,25 @@ class ChannelSettingsNotifications extends PureComponent {
     }
     const tmp10 = useNewNotifications && defaultSetting === constants2.ONLY_MENTIONS && defaultUnreadSetting === UnreadSetting.ALL_MESSAGES;
     if (tmp10) {
-      const intl5 = tmp5(1112).intl;
-      stringResult1 = intl5.string(tmp5(1112).t.JzbSEY);
+      const intl5 = tmp5(1113).intl;
+      stringResult1 = intl5.string(tmp5(1113).t.JzbSEY);
     } else if (constants2.ALL_MESSAGES === defaultSetting) {
-      const intl4 = tmp5(1112).intl;
-      stringResult1 = intl4.string(tmp5(1112).t["n/bTaY"]);
+      const intl4 = tmp5(1113).intl;
+      stringResult1 = intl4.string(tmp5(1113).t["n/bTaY"]);
     } else if (constants2.ONLY_MENTIONS === defaultSetting) {
-      const intl3 = tmp5(1112).intl;
-      stringResult1 = intl3.format(tmp5(1112).t.L2hmYy, {});
+      const intl3 = tmp5(1113).intl;
+      stringResult1 = intl3.format(tmp5(1113).t.L2hmYy, {});
     } else if (constants2.NO_MESSAGES === defaultSetting) {
-      const intl15 = tmp5(1112).intl;
-      stringResult1 = intl15.string(tmp5(1112).t.CtVGyQ);
+      const intl15 = tmp5(1113).intl;
+      stringResult1 = intl15.string(tmp5(1113).t.CtVGyQ);
     }
     if (channel.isGuildStageVoice()) {
       ({ handleTypeChange: obj7.onChange, radioGroupRef: obj7.groupRef } = self);
-      const obj2 = { value: messageNotifications, onChange: null, groupRef: null, title: intl12.string(tmp7(1112).t.h850Ss), hasIcons: false, children: items };
-      const TableRadioGroup2 = tmp7(7309).TableRadioGroup;
-      intl12 = tmp7(1112).intl;
+      const obj2 = { value: messageNotifications, onChange: null, groupRef: null, title: intl12.string(tmp7(1113).t.h850Ss), hasIcons: false, children: items };
+      const TableRadioGroup2 = tmp7(6889).TableRadioGroup;
+      intl12 = tmp7(1113).intl;
       let tmp27 = muted;
-      const TableRadioRow6 = tmp7(7311).TableRadioRow;
+      const TableRadioRow6 = tmp7(6892).TableRadioRow;
       const tmp25 = closure_20;
       if (!muted) {
         tmp27 = guildMuted;
@@ -325,19 +325,19 @@ class ChannelSettingsNotifications extends PureComponent {
       const obj3 = { disabled: tmp27, label: stringResult, subLabel: stringResult1, value: constants2.NULL };
       items = [closure_18(TableRadioRow6, obj3), , ];
       let tmp29 = muted;
-      const TableRadioRow7 = tmp7(7311).TableRadioRow;
+      const TableRadioRow7 = tmp7(6892).TableRadioRow;
       if (!muted) {
         tmp29 = guildMuted;
       }
-      const obj4 = { disabled: tmp29, value: constants2.ONLY_MENTIONS, label: intl13.string(tmp7(1112).t["BENn/6"]) };
-      intl13 = tmp7(1112).intl;
+      const obj4 = { disabled: tmp29, value: constants2.ONLY_MENTIONS, label: intl13.string(tmp7(1113).t["BENn/6"]) };
+      intl13 = tmp7(1113).intl;
       items[1] = closure_18(TableRadioRow7, obj4);
-      const TableRadioRow8 = tmp7(7311).TableRadioRow;
+      const TableRadioRow8 = tmp7(6892).TableRadioRow;
       if (!muted) {
         muted = guildMuted;
       }
-      const obj5 = { disabled: muted, value: constants2.NO_MESSAGES, label: intl14.string(tmp7(1112).t.CtVGyQ) };
-      intl14 = tmp7(1112).intl;
+      const obj5 = { disabled: muted, value: constants2.NO_MESSAGES, label: intl14.string(tmp7(1113).t.CtVGyQ) };
+      intl14 = tmp7(1113).intl;
       items[2] = closure_18(TableRadioRow8, obj5);
       return tmp25(TableRadioGroup2, obj2);
     } else {
@@ -352,47 +352,47 @@ class ChannelSettingsNotifications extends PureComponent {
           }
         }
       }
-      const obj = { value: tmp15, onChange: null, groupRef: null, title: intl6.string(tmp7(1112).t.h850Ss), hasIcons: false, children: items1 };
+      const obj = { value: tmp15, onChange: null, groupRef: null, title: intl6.string(tmp7(1113).t.h850Ss), hasIcons: false, children: items1 };
       ({ handleTypeChange: obj.onChange, radioGroupRef: obj.groupRef } = self);
-      const TableRadioGroup = tmp7(7309).TableRadioGroup;
-      intl6 = tmp7(1112).intl;
+      const TableRadioGroup = tmp7(6889).TableRadioGroup;
+      intl6 = tmp7(1113).intl;
       const obj6 = { label: stringResult, subLabel: stringResult1, disabled: tmp20, value: constants2.NULL };
       tmp20 = muted;
-      const TableRadioRow = tmp7(7311).TableRadioRow;
+      const TableRadioRow = tmp7(6892).TableRadioRow;
       const tmp18 = closure_20;
       if (!muted) {
         tmp20 = guildMuted;
       }
       items1 = [closure_18(TableRadioRow, obj6), , , , ];
-      const obj8 = { label: intl7.string(tmp7(1112).t["n/bTaY"]), disabled: muted || guildMuted, subLabel: stringResult2, value: constants2.ALL_MESSAGES };
-      const TableRadioRow2 = tmp7(7311).TableRadioRow;
-      intl7 = tmp7(1112).intl;
+      const obj8 = { label: intl7.string(tmp7(1113).t["n/bTaY"]), disabled: muted || guildMuted, subLabel: stringResult2, value: constants2.ALL_MESSAGES };
+      const TableRadioRow2 = tmp7(6892).TableRadioRow;
+      intl7 = tmp7(1113).intl;
       stringResult2 = null;
       if (null != guildMemberCount) {
         stringResult2 = null;
         if (guildMemberCount >= closure_15) {
-          const intl8 = tmp7(1112).intl;
-          stringResult2 = intl8.string(tmp7(1112).t.Dh5p5j);
+          const intl8 = tmp7(1113).intl;
+          stringResult2 = intl8.string(tmp7(1113).t.Dh5p5j);
         }
       }
       items1[1] = closure_18(TableRadioRow2, obj8);
       if (useNewNotifications) {
-        const obj9 = { label: intl9.string(tmp7(1112).t.JzbSEY), disabled: muted || guildMuted, value: hybrid };
-        const TableRadioRow3 = tmp7(7311).TableRadioRow;
-        intl9 = tmp7(1112).intl;
+        const obj9 = { label: intl9.string(tmp7(1113).t.JzbSEY), disabled: muted || guildMuted, value: hybrid };
+        const TableRadioRow3 = tmp7(6892).TableRadioRow;
+        intl9 = tmp7(1113).intl;
         const items2 = [closure_18(TableRadioRow3, obj9, hybrid)];
         items3 = items2;
       } else {
         items3 = [];
       }
       items1[2] = items3;
-      const obj10 = { label: intl10.format(tmp7(1112).t.L2hmYy, {}), disabled: muted || guildMuted, value: constants2.ONLY_MENTIONS };
-      const TableRadioRow4 = tmp7(7311).TableRadioRow;
-      intl10 = tmp7(1112).intl;
+      const obj10 = { label: intl10.format(tmp7(1113).t.L2hmYy, {}), disabled: muted || guildMuted, value: constants2.ONLY_MENTIONS };
+      const TableRadioRow4 = tmp7(6892).TableRadioRow;
+      intl10 = tmp7(1113).intl;
       items1[3] = closure_18(TableRadioRow4, obj10);
-      const obj19 = { label: intl11.string(tmp7(1112).t.CtVGyQ), disabled: muted || guildMuted, value: constants2.NO_MESSAGES };
-      const TableRadioRow5 = tmp7(7311).TableRadioRow;
-      intl11 = tmp7(1112).intl;
+      const obj19 = { label: intl11.string(tmp7(1113).t.CtVGyQ), disabled: muted || guildMuted, value: constants2.NO_MESSAGES };
+      const TableRadioRow5 = tmp7(6892).TableRadioRow;
+      intl11 = tmp7(1113).intl;
       items1[4] = closure_18(TableRadioRow5, obj19);
       return tmp18(TableRadioGroup, obj);
     }
@@ -442,7 +442,7 @@ class ChannelSettingsNotifications extends PureComponent {
         tmp5 = closure_18(Text2, obj3);
       }
       const obj5 = { style: tmp.screenContainer, children: tmp12(Stack, obj6) };
-      const Form = _mod8146.Form;
+      const Form = _mod8183.Form;
       obj6 = { spacing: nativeDefault.space.PX_24, style: tmp.stackPadding, children: items };
       Stack = Stack_Stack.Stack;
       let renderMuteSectionResult = null;
@@ -454,8 +454,8 @@ class ChannelSettingsNotifications extends PureComponent {
       let tmp9Result = null;
       if (channel.isForumLikeChannel()) {
         const obj7 = { title: intl2.string(intl16.t.bK11jO), hasIcons: false, children: self.renderForumSettings() };
-        const TableRowGroup = tmp10(6198).TableRowGroup;
-        intl2 = tmp10(1112).intl;
+        const TableRowGroup = tmp10(6891).TableRowGroup;
+        intl2 = tmp10(1113).intl;
         tmp9Result = tmp9(TableRowGroup, obj7);
       }
       items[2] = tmp9Result;

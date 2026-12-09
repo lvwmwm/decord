@@ -1,20 +1,20 @@
-// Module ID: 14482
-// Function ID: 14483
+// Module ID: 8496
+// Function ID: 8497
 // Name: GuildReportFalseAlarmSystemMessage
-// Dependencies: [4950, 14435, 12068, 14478, 14439, 14479, 14440, 1112, 1417, 1414, 2]
+// Dependencies: [5035, 8396, 8403, 8488, 8405, 8489, 8407, 1113, 1419, 1416, 2]
 // Exports: createGuildReportFalseAlarmSystemMessage
 
-// Module 14482 (GuildReportFalseAlarmSystemMessage)
-import intl3 from "intl" /* 1112 */;
-import AvatarUtils from "AvatarUtils" /* 1414 */;
-import utils_AvatarUtils from "utils/AvatarUtils" /* 1417 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12068 */;
-import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 14435 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14439 */;
-import createCommonMessageDefault from "createCommonMessage" /* 14440 */;
-import GuildAlertModeSystemMessage from "GuildAlertModeSystemMessage" /* 14478 */;
-import getTagPropertiesDefault from "getTagProperties" /* 14479 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
+// Module 8496 (GuildReportFalseAlarmSystemMessage)
+import intl3 from "intl" /* 1113 */;
+import AvatarUtils from "AvatarUtils" /* 1416 */;
+import utils_AvatarUtils from "utils/AvatarUtils" /* 1419 */;
+import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8396 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8403 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8405 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8407 */;
+import GuildAlertModeSystemMessage from "GuildAlertModeSystemMessage" /* 8488 */;
+import getTagPropertiesDefault from "getTagProperties" /* 8489 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/GuildReportFalseAlarmSystemMessage.tsx");

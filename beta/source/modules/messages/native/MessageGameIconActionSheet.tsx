@@ -1,19 +1,19 @@
-// Module ID: 12466
-// Function ID: 12467
+// Module ID: 12302
+// Function ID: 12303
 // Name: MessageGameIconActionSheet
-// Dependencies: [19, 17, 2166, 1071, 21, 5101, 1380, 575, 504, 5329, 1187, 5692, 1112, 2189, 2]
+// Dependencies: [19, 17, 2170, 1071, 21, 5186, 1381, 575, 504, 7596, 1188, 5708, 1113, 2194, 2]
 // Exports: default
 
-// Module 12466 (MessageGameIconActionSheet)
+// Module 12302 (MessageGameIconActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2166 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
+import createStyles_mod from "createStyles" /* 5186 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -51,10 +51,10 @@ export default function MessageGameIconActionSheet(applicationId) {
   if (null != stateFromStores) {
     const obj2 = { style: tmp.contentWrapper, children: closure_7(View, obj3) };
     obj3 = { style: tmp.gameDescriptionWrapperOuter, children: items1 };
-    const BottomSheet = tmp2(5329).BottomSheet;
+    const BottomSheet = tmp2(7596).BottomSheet;
     let str;
     const obj4 = { style: tmp.gameIcon, resizeMode: "contain", source: obj6, disableColor: true };
-    const Icon = tmp2(1187).Icon;
+    const Icon = tmp2(1188).Icon;
     if (stateFromStores != null) {
       str = stateFromStores.getIconURL(56);
     }
@@ -66,16 +66,16 @@ export default function MessageGameIconActionSheet(applicationId) {
     items1 = [closure_6(Icon, obj4), ];
     const obj7 = { style: tmp.gameDescriptionWrapper, children: items2 };
     const obj8 = { style: tmp.timestamp, variant: "body-xs/medium", color: "text-muted", children: messageTimestamp };
-    items2 = [closure_6(applicationId(5692).Text, obj8), ];
+    items2 = [closure_6(applicationId(5708).Text, obj8), ];
     const obj9 = { variant: "body-sm/medium", children: items3 };
-    const Text = tmp2(5692).Text;
-    const intl = tmp2(1112).intl;
+    const Text = tmp2(5708).Text;
+    const intl = tmp2(1113).intl;
     const obj10 = { applicationName: stateFromStores.name };
-    items3 = [intl.format(applicationId(1112).t.J3s8JP, obj10), " ", ];
-    const intl2 = tmp2(1112).intl;
+    items3 = [intl.format(applicationId(1113).t.J3s8JP, obj10), " ", ];
+    const intl2 = tmp2(1113).intl;
     const format = intl2.format;
     const obj11 = { helpdeskArticle: obj13.getArticleURL(HelpdeskArticles.SOCIAL_LAYER_CONNECTIONS) };
-    const BPDKoA = tmp2(1112).t.BPDKoA;
+    const BPDKoA = tmp2(1113).t.BPDKoA;
     obj13 = HelpdeskUtilsDefault;
     items3[2] = format(BPDKoA, obj11);
     items2[1] = closure_7(Text, obj9);

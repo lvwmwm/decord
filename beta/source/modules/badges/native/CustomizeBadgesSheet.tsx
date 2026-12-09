@@ -1,46 +1,46 @@
-// Module ID: 16168
-// Function ID: 16169
+// Module ID: 16561
+// Function ID: 16562
 // Name: CustomizeBadgesSheet
-// Dependencies: [19, 17, 6434, 1388, 6441, 1071, 5330, 1390, 21, 5101, 575, 5317, 9126, 16169, 9125, 1112, 7348, 7346, 5805, 6203, 9915, 5692, 9930, 8548, 7386, 1655, 5311, 5314, 15100, 1708, 9127, 5361, 5110, 9922, 1630, 504, 2175, 6437, 6438, 5660, 9159, 9754, 6440, 1257, 6446, 5783, 5329, 11604, 16170, 7105, 7565, 5333, 2]
+// Dependencies: [19, 17, 8640, 1389, 8830, 1071, 7597, 1391, 21, 5186, 575, 5619, 9990, 16562, 9989, 1113, 6929, 6927, 5921, 6802, 13954, 5708, 13935, 9092, 7288, 1658, 5734, 6639, 15810, 1711, 9991, 6967, 5195, 1633, 504, 2179, 7610, 7637, 7599, 10177, 10056, 8829, 1258, 8835, 5899, 7596, 12968, 16563, 6645, 7595, 6939, 2]
 // Exports: default
 
-// Module 16168 (CustomizeBadgesSheet)
+// Module 16561 (CustomizeBadgesSheet)
 import nativeDefault from "native" /* 575 */;
-import intl7 from "intl" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import _mod1708 from "module_1708" /* 1708 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5110 */;
-import timing_timing from "timing/timing" /* 5311 */;
-import timingPresets from "timingPresets" /* 5314 */;
-import HapticUtils from "HapticUtils" /* 5317 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 5330 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5783 */;
-import CircleInformationIcon2 from "CircleInformationIcon" /* 5805 */;
-import Card_Card from "Card/Card" /* 6203 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 6440 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 6446 */;
-import EyeSlashIcon2 from "EyeSlashIcon" /* 7346 */;
-import native from "native" /* 8548 */;
-import ContextMenu2 from "ContextMenu" /* 9125 */;
-import ContextMenuConstants from "ContextMenuConstants" /* 9126 */;
-import ContextMenuState from "ContextMenuState" /* 9127 */;
-import openPremiumModalDefault from "openPremiumModal" /* 9159 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 9754 */;
-import BadgeCatalogIconDefault from "BadgeCatalogIcon" /* 9915 */;
-import BadgeUtils from "BadgeUtils" /* 9930 */;
-import PendingBadgeSettings from "PendingBadgeSettings" /* 15100 */;
-import BadgeGrid from "BadgeGrid" /* 16169 */;
+import intl7 from "intl" /* 1113 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import _mod1711 from "module_1711" /* 1711 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5195 */;
+import HapticUtils from "HapticUtils" /* 5619 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import timing_timing from "timing/timing" /* 5734 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5899 */;
+import CircleInformationIcon2 from "CircleInformationIcon" /* 5921 */;
+import timingPresets from "timingPresets" /* 6639 */;
+import Card_Card from "Card/Card" /* 6802 */;
+import EyeSlashIcon2 from "EyeSlashIcon" /* 6927 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7597 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8829 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8835 */;
+import native from "native" /* 9092 */;
+import ContextMenu2 from "ContextMenu" /* 9989 */;
+import ContextMenuConstants from "ContextMenuConstants" /* 9990 */;
+import ContextMenuState from "ContextMenuState" /* 9991 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10056 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10177 */;
+import BadgeUtils from "BadgeUtils" /* 13935 */;
+import BadgeCatalogIconDefault from "BadgeCatalogIcon" /* 13954 */;
+import PendingBadgeSettings from "PendingBadgeSettings" /* 15810 */;
+import BadgeGrid from "BadgeGrid" /* 16562 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6434 */;
-import UserStore from "UserStore" /* 1388 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 6441 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8640 */;
+import UserStore from "UserStore" /* 1389 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8830 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let gesture, set, set2;
@@ -92,13 +92,13 @@ function BadgeVisibilityMenu(badge) {
   };
   const tmp = gesture;
   if (flag) {
-    EyeSlashIcon = tmp2(7348).EyeIcon;
+    EyeSlashIcon = tmp2(6929).EyeIcon;
   } else {
-    EyeSlashIcon = tmp2(7346).EyeSlashIcon;
+    EyeSlashIcon = tmp2(6927).EyeSlashIcon;
   }
   const obj2 = { items, align: str, disableGesture: true, triggerOnLongPress: true, children };
   items = [obj];
-  const result = index % tmp2(16169).BADGE_GRID_COLUMNS;
+  const result = index % tmp2(16562).BADGE_GRID_COLUMNS;
   str = "right";
   if (0 !== result) {
     let str2 = "above";
@@ -215,14 +215,14 @@ let closure_21 = react.memo(function FixedBadgeTile(badge) {
         ref = ref.ref;
       }
       let obj = { ref, accessibilityLabel: formatToPlainString(hidden ? t["dXg/Dl"] : t["21W3EN"], obj2), accessibilityActions, onAccessibilityAction: prop, onPress, onLongPress: fn, delayLongPress: ContextMenuConstants.CONTEXT_MENU_LONG_PRESS_DURATION_MS, style: items1, children: tmp(BadgeTileContent, { badge, alwaysVisible }) };
-      const intl = tmp2(1112).intl;
+      const intl = tmp2(1113).intl;
       formatToPlainString = intl.formatToPlainString;
       hidden = badge.hidden;
-      t = tmp2(1112).t;
+      t = tmp2(1113).t;
       let stringResult;
       obj2 = { badgeName: badge.name, position: index + 1 };
       if (alwaysVisible) {
-        const intl2 = tmp2(1112).intl;
+        const intl2 = tmp2(1113).intl;
         const string = intl2.string;
         const tmp2Result = BadgeUtils;
         stringResult = string(tmp2Result.getAlwaysVisibleCopy(tmp8));
@@ -593,12 +593,12 @@ let closure_34 = react.memo(function DraggableBadgeTile(badge) {
       const items = [closure_27, isDragActive, , , , , , , , , , , , , , , ];
       let tmp2 = sharedValue;
       items[2] = sharedValue;
-      items[3] = _mod1708.scheduleOnRN;
+      items[3] = _mod1711.scheduleOnRN;
       items[4] = ContextMenuState.hideContextMenu;
       items[5] = sharedValue4;
       items[6] = sharedValue2;
       items[7] = sharedValue3;
-      items[8] = _mod1655.measure;
+      items[8] = _mod1658.measure;
       items[9] = scrollRef;
       items[10] = sharedValue1;
       items[11] = sharedValue5;
@@ -636,7 +636,7 @@ let closure_34 = react.memo(function DraggableBadgeTile(badge) {
       handleStart.__workletHash = 76261641207;
       handleStart.__initData = tmp9;
       const items2 = [closure_28, tmp2, sharedValue2, tmp6, callback, tmp7, 80, autoScrollSpeed, ];
-      items2[8] = _mod1655.clamp;
+      items2[8] = _mod1658.clamp;
       [tmp27, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33, tmp34, tmp35] = items2;
       function handleChange(changeX) {
         if (_undefined.get()) {
@@ -661,7 +661,7 @@ let closure_34 = react.memo(function DraggableBadgeTile(badge) {
       handleChange.__closure = items3;
       handleChange.__workletHash = 3274388629829;
       handleChange.__initData = tmp27;
-      const items4 = [closure_29, tmp2, autoScrollSpeed, tmp7, orderShared, badge_id, getSlotOffset, slotOffset, tileSize, sharedValue2, tmp3(5311).withTiming, tmp3(5314).timingStandard, tmp6, sharedValue5, isDragActive, tmp3(1708).scheduleOnRN, tmp3(5317).triggerHapticFeedback, tmp3(5317).HapticFeedbackTypes, onCommitOrder];
+      const items4 = [closure_29, tmp2, autoScrollSpeed, tmp7, orderShared, badge_id, getSlotOffset, slotOffset, tileSize, sharedValue2, tmp3(5734).withTiming, tmp3(6639).timingStandard, tmp6, sharedValue5, isDragActive, tmp3(1711).scheduleOnRN, tmp3(5619).triggerHapticFeedback, tmp3(5619).HapticFeedbackTypes, onCommitOrder];
       let c1;
       let c2;
       let c3;
@@ -703,7 +703,7 @@ let closure_34 = react.memo(function DraggableBadgeTile(badge) {
       handleFinalize.__closure = items5;
       handleFinalize.__workletHash = 3320936971344;
       handleFinalize.__initData = tmp36;
-      const Gesture = tmp3(5361).Gesture;
+      const Gesture = tmp3(6967).Gesture;
       const items6 = [closure_30, handleStart];
       let c0;
       [tmp55, tmp56] = items6;
@@ -805,8 +805,8 @@ let closure_34 = react.memo(function DraggableBadgeTile(badge) {
         const value = orderShared.get();
         index = value.indexOf(badge_id);
         let num2 = 1;
-        const clamp = _mod1655.clamp;
-        _mod1655;
+        const clamp = _mod1658.clamp;
+        _mod1658;
         const obj = orderShared;
         if ("moveup" === actionName) {
           num2 = -1;
@@ -817,9 +817,9 @@ let closure_34 = react.memo(function DraggableBadgeTile(badge) {
         if (result !== value) {
           const result1 = obj.set(result);
           onCommitOrder(result);
-          const AccessibilityAnnouncer = tmp4(5110).AccessibilityAnnouncer;
+          const AccessibilityAnnouncer = tmp4(5195).AccessibilityAnnouncer;
           const announce = AccessibilityAnnouncer.announce;
-          const intl = tmp4(1112).intl;
+          const intl = tmp4(1113).intl;
           const obj2 = { from: index + slotOffset + 1, to: clampResult + slotOffset + 1 };
           announce(intl.formatToPlainString(intl7.t.qPHr0x, obj2));
         }
@@ -957,13 +957,13 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
   let intl3;
   let intl4;
   let intl5;
+  let items21;
   let items22;
   let items23;
-  let items24;
-  let obj11;
+  let obj10;
+  let obj13;
   let obj14;
-  let obj15;
-  let obj7;
+  let obj6;
   let string;
   let t;
   let tmp34;
@@ -992,7 +992,6 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
   let pendingBadgeDisplayOrder;
   let pendingBadgeHiddenBadges;
   let memo;
-  set = undefined;
   let fixedBadges;
   let reorderableBadges;
   let hiddenBadges;
@@ -1000,61 +999,60 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
   let sharedValue;
   let onCommitOrder;
   let sharedValue1;
-  closure_18 = undefined;
+  closure_16 = undefined;
   let onPress;
-  let closure_20;
+  closure_18 = undefined;
   let onSetHidden;
   let badgeTileSize;
   let animatedRef;
   let scrollOffset;
   let sharedValue2;
   let frameCallback;
-  let tmp = onCommitOrder();
-  let tmp2 = stateFromStores;
-  let obj = stateFromStores(stateFromStores1[33]);
-  const tenureBadgeHideable = obj.useConfig({ location: "CustomizeBadgesSheet" }).tenureBadgeHideable;
-  const sum = Math.max(stateFromStores(stateFromStores1[34])().bottom, reorderableBadges) + 4;
-  let obj2 = tenureBadgeHideable(stateFromStores1[35]);
-  const items = [hasCatalog];
-  stateFromStores = obj2.useStateFromStores(items, () => {
-    const currentUser = hasCatalog.getCurrentUser();
+  let tmp = closure_16();
+  let tmp2 = stateFromStores1;
+  const sum = Math.max(stateFromStores1(analyticsLocations[33])().bottom, memo2) + 4;
+  let obj = stateFromStores(analyticsLocations[34]);
+  const items = [pendingBadgeDisplayOrder];
+  stateFromStores = obj.useStateFromStores(items, () => {
+    const currentUser = pendingBadgeDisplayOrder.getCurrentUser();
     let id;
     if (currentUser != null) {
       id = currentUser.id;
     }
     return id;
   });
-  let obj3 = tenureBadgeHideable(stateFromStores1[35]);
-  const items1 = [hasCatalog];
-  stateFromStores1 = obj3.useStateFromStores(items1, () => {
-    const obj = stateFromStores(stateFromStores1[36]);
-    return obj.canUsePremiumProfileCustomization(hasCatalog.getCurrentUser());
+  let obj2 = stateFromStores(analyticsLocations[34]);
+  const items1 = [pendingBadgeDisplayOrder];
+  stateFromStores1 = obj2.useStateFromStores(items1, () => {
+    const obj = stateFromStores1(analyticsLocations[35]);
+    return obj.canUsePremiumProfileCustomization(pendingBadgeDisplayOrder.getCurrentUser());
   });
-  const tmp8 = stateFromStores(stateFromStores1[37]);
+  const tmp8 = stateFromStores1(analyticsLocations[36]);
   if (analyticsLocations1 == null) {
     analyticsLocations1 = [];
   }
-  analyticsLocations = tmp8(analyticsLocations1, tmp2(tmp3[38]).BADGES_REORDER_ACTION_SHEET).analyticsLocations;
-  context = analyticsLocations.useContext(tmp2(tmp3[39]));
+  analyticsLocations = tmp8(analyticsLocations1, tmp2(tmp3[37]).BADGES_REORDER_ACTION_SHEET).analyticsLocations;
+  let obj3 = context;
+  context = context.useContext(tmp2(tmp3[38]));
   const items2 = [context, analyticsLocations];
-  const callback = analyticsLocations.useCallback(() => {
+  const callback = context.useCallback(() => {
     let obj3;
     const obj = context;
     if (context != null) {
       obj.close();
     }
     const obj2 = { analyticsLocation: obj3, analyticsLocations, premiumFeatureCardOrder: PremiumFeaturesCards.PremiumFeatureCardOrder.TIER_2_LEADING };
-    obj3 = { page: authStore.USER_SETTINGS, section: unpackModuleId.USER_PROFILE, object: memo.BUTTON_CTA };
+    obj3 = { page: authStore.USER_SETTINGS, section: unpackModuleId.USER_PROFILE, object: fixedBadges.BUTTON_CTA };
     const tmp2 = openPremiumModalDefault;
     tmp2(obj2);
   }, items2);
-  const items3 = [pendingBadgeDisplayOrder];
+  const items3 = [pendingBadgeHiddenBadges];
   const items4 = [stateFromStores];
-  const tmp5Result = tenureBadgeHideable(stateFromStores1[35]);
+  const tmp5Result = stateFromStores(analyticsLocations[34]);
   stateFromStoresArray = tmp5Result.useStateFromStoresArray(items3, () => BadgeDirectoryStore.getBadges(stateFromStores), items4);
-  const items5 = [pendingBadgeDisplayOrder];
+  const items5 = [pendingBadgeHiddenBadges];
   const items6 = [stateFromStores];
-  const tmp5Result13 = tenureBadgeHideable(stateFromStores1[35]);
+  const tmp5Result13 = stateFromStores(analyticsLocations[34]);
   const stateFromStoresObject = tmp5Result13.useStateFromStoresObject(items5, () => {
     const hasCatalogForResult = null != stateFromStores && BadgeDirectoryStore.hasCatalogFor(tmp);
     const obj = { hasCatalog: hasCatalogForResult, hasCatalogError: BadgeDirectoryStore.hasCatalogFetchErrorFor(stateFromStores) };
@@ -1062,13 +1060,13 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
   }, items6);
   hasCatalog = stateFromStoresObject.hasCatalog;
   const hasCatalogError = stateFromStoresObject.hasCatalogError;
-  const effect = analyticsLocations.useEffect(() => {
+  const effect = context.useEffect(() => {
     const obj = UserProfileAnalyticsUtils;
     const obj2 = { action: "VIEW_BADGE_CUSTOMIZATION", analyticsLocations };
     const result = obj.trackUserProfileAction(obj2);
   }, []);
   const items7 = [stateFromStores1, hasCatalog, analyticsLocations];
-  const effect1 = analyticsLocations.useEffect(() => {
+  const effect1 = context.useEffect(() => {
     let obj3;
     const tmp = !stateFromStores1 && hasCatalog;
     if (tmp) {
@@ -1079,7 +1077,7 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
     }
   }, items7);
   const items8 = [stateFromStores];
-  const effect2 = analyticsLocations.useEffect(() => {
+  const effect2 = context.useEffect(() => {
     if (null != stateFromStores) {
       const tmp2 = BadgeDirectoryStore.hasCatalogFor(stateFromStores) && !BadgeDirectoryStore.isCatalogStaleFor(stateFromStores);
       if (!tmp2) {
@@ -1088,51 +1086,45 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
       }
     }
   }, items8);
-  const items9 = [stateFromStoresArray];
-  const tmp5Result14 = tenureBadgeHideable(stateFromStores1[35]);
+  const items9 = [hasCatalog];
+  const tmp5Result14 = stateFromStores(analyticsLocations[34]);
   const stateFromStoresObject1 = tmp5Result14.useStateFromStoresObject(items9, () => {
-    const pendingChanges = stateFromStoresArray.getPendingChanges();
+    const pendingChanges = hasCatalog.getPendingChanges();
     return { pendingBadgeDisplayOrder: pendingChanges.pendingBadgeDisplayOrder, pendingBadgeHiddenBadges: pendingChanges.pendingBadgeHiddenBadges };
   }, []);
   pendingBadgeDisplayOrder = stateFromStoresObject1.pendingBadgeDisplayOrder;
   pendingBadgeHiddenBadges = stateFromStoresObject1.pendingBadgeHiddenBadges;
   const items10 = [stateFromStoresArray, pendingBadgeDisplayOrder, pendingBadgeHiddenBadges];
-  memo = analyticsLocations.useMemo(() => {
+  memo = context.useMemo(() => {
     const obj = PendingBadgeSettings;
     const obj2 = { pendingBadgeDisplayOrder, pendingBadgeHiddenBadges };
     return obj.applyPendingBadgeSettings(stateFromStoresArray, obj2);
   }, items10);
-  const items11 = [tenureBadgeHideable];
-  set = analyticsLocations.useMemo(() => {
-    const obj = BadgeUtils;
-    const obj2 = { tenureBadgeHideable };
-    return obj.getUnhideableBadgeIds(obj2);
-  }, items11);
-  const items12 = [memo];
-  const memo1 = analyticsLocations.useMemo(() => {
+  const items11 = [memo];
+  const memo1 = context.useMemo(() => {
     const obj = BadgeUtils;
     return obj.groupCustomizableBadges(memo);
-  }, items12);
+  }, items11);
   fixedBadges = memo1.fixedBadges;
   reorderableBadges = memo1.reorderableBadges;
   hiddenBadges = memo1.hiddenBadges;
-  const items13 = [reorderableBadges];
-  memo2 = analyticsLocations.useMemo(() => reorderableBadges.map((badge_id) => badge_id.badge_id), items13);
-  const tmp5Result15 = tenureBadgeHideable(stateFromStores1[25]);
+  const items12 = [reorderableBadges];
+  memo2 = context.useMemo(() => reorderableBadges.map((badge_id) => badge_id.badge_id), items12);
+  const tmp5Result15 = stateFromStores(analyticsLocations[25]);
   sharedValue = tmp5Result15.useSharedValue(memo2);
   onCommitOrder = tmp2(tmp3[24])((arr) => {
-    const obj = tenureBadgeHideable(stateFromStores1[28]);
+    const obj = stateFromStores(analyticsLocations[28]);
     const result = obj.setPendingBadgeDisplayOrder(arr);
   });
-  const tmp5Result16 = tenureBadgeHideable(stateFromStores1[25]);
+  const tmp5Result16 = stateFromStores(analyticsLocations[25]);
   sharedValue1 = tmp5Result16.useSharedValue(false);
-  const items14 = [memo2, sharedValue1, sharedValue];
-  const effect3 = analyticsLocations.useEffect(() => {
+  const items13 = [memo2, sharedValue1, sharedValue];
+  const effect3 = context.useEffect(() => {
     if (!sharedValue1.get()) {
       const result = sharedValue.set(memo2);
     }
-  }, items14);
-  closure_18 = tmp2(tmp3[24])((badgeId) => {
+  }, items13);
+  closure_16 = tmp2(tmp3[24])((badgeId) => {
     const obj = PendingBadgeSettings;
     const obj2 = { badgeId: badgeId.badge_id, hidden: false, reorderableBadgeIds: memo2, hiddenBadgeIds: hiddenBadges.map((badge_id) => badge_id.badge_id), canReorder: stateFromStores1 };
     const result = obj.setPendingBadgeVisibility(obj2);
@@ -1143,24 +1135,27 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
     announce(intl.formatToPlainString(intl7.t.mehuPg, obj3));
   });
   onPress = tmp2(tmp3[24])((badge_id) => {
-    let obj2;
     let string;
+    let tmpResult;
     let closure_0 = badge_id;
     if (hiddenBadges.some((badge_id) => badge_id.badge_id === badge_id.badge_id)) {
-      closure_18(badge_id);
-    } else if (set.has(badge_id.badge_id)) {
-      const _HermesInternal = HermesInternal;
-      const open = ToastActionCreatorsDefault.open;
-      const obj = { text: string(obj2.getAlwaysVisibleCopy(badge_id.badge_id)) };
-      ToastActionCreatorsDefault;
-      const combined = "BADGE_ALWAYS_VISIBLE-" + badge_id.badge_id;
-      const intl = intl7.intl;
-      string = intl.string;
-      obj2 = BadgeUtils;
-      open(combined, obj);
+      closure_16(badge_id);
+    } else {
+      const UNHIDEABLE_BADGE_IDS = BadgeUtils.UNHIDEABLE_BADGE_IDS;
+      if (UNHIDEABLE_BADGE_IDS.has(badge_id.badge_id)) {
+        const _HermesInternal = HermesInternal;
+        const open = ToastActionCreatorsDefault.open;
+        const obj = { text: string(tmpResult.getAlwaysVisibleCopy(badge_id.badge_id)) };
+        ToastActionCreatorsDefault;
+        const combined = "BADGE_ALWAYS_VISIBLE-" + badge_id.badge_id;
+        const intl = tmp(1113).intl;
+        string = intl.string;
+        tmpResult = BadgeUtils;
+        open(combined, obj);
+      }
     }
   });
-  closure_20 = tmp2(tmp3[24])((badgeId) => {
+  closure_18 = tmp2(tmp3[24])((badgeId) => {
     const obj = PendingBadgeSettings;
     const obj2 = { badgeId: badgeId.badge_id, hidden: true, reorderableBadgeIds: memo2, hiddenBadgeIds: hiddenBadges.map((badge_id) => badge_id.badge_id), canReorder: stateFromStores1 };
     const result = obj.setPendingBadgeVisibility(obj2);
@@ -1172,38 +1167,37 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
   onSetHidden = tmp2(tmp3[24])((arg0, arg1) => {
     const tmp = arg1;
     if (tmp) {
-      closure_20(arg0);
-    } else {
       closure_18(arg0);
+    } else {
+      closure_16(arg0);
     }
   });
-  const tmp5Result17 = tenureBadgeHideable(stateFromStores1[46]);
+  const tmp5Result17 = stateFromStores(analyticsLocations[45]);
   const bottomSheetWidth = tmp5Result17.useBottomSheetWidth();
-  const tmp5Result18 = tenureBadgeHideable(stateFromStores1[13]);
+  const tmp5Result18 = stateFromStores(analyticsLocations[13]);
   badgeTileSize = tmp5Result18.getBadgeTileSize(bottomSheetWidth);
   const sum1 = fixedBadges.length + reorderableBadges.length + hiddenBadges.length;
   const rounded = Math.ceil(sum1 / tmp5(tmp3[13]).BADGE_GRID_COLUMNS);
   let num = 0;
-  const obj4 = analyticsLocations;
   if (rounded > 0) {
     let result = rounded * badgeTileSize;
     const diff = rounded - 1;
     num = result + diff * tmp5(tmp3[13]).BADGE_GRID_GAP;
   }
-  const tmp5Result19 = tenureBadgeHideable(stateFromStores1[25]);
+  const tmp5Result19 = stateFromStores(analyticsLocations[25]);
   animatedRef = tmp5Result19.useAnimatedRef();
-  const tmp5Result20 = tenureBadgeHideable(stateFromStores1[25]);
+  const tmp5Result20 = stateFromStores(analyticsLocations[25]);
   scrollOffset = tmp5Result20.useScrollOffset(animatedRef);
-  const tmp5Result21 = tenureBadgeHideable(stateFromStores1[25]);
+  const tmp5Result21 = stateFromStores(analyticsLocations[25]);
   sharedValue2 = tmp5Result21.useSharedValue(0);
-  const tmp5Result22 = tenureBadgeHideable(stateFromStores1[25]);
+  const tmp5Result22 = stateFromStores(analyticsLocations[25]);
   const sharedValue3 = tmp5Result22.useSharedValue(0);
-  const items15 = [closure_35, sharedValue2, sharedValue3, 16.666666666666668, 700, , , , ];
-  const useFrameCallback = tenureBadgeHideable(stateFromStores1[25]).useFrameCallback;
-  items15[5] = tenureBadgeHideable(stateFromStores1[25]).scrollTo;
-  items15[6] = animatedRef;
-  items15[7] = tmp2(stateFromStores1[47]);
-  items15[8] = scrollOffset;
+  const items14 = [closure_35, sharedValue2, sharedValue3, 16.666666666666668, 700, , , , ];
+  const useFrameCallback = stateFromStores(analyticsLocations[25]).useFrameCallback;
+  items14[5] = stateFromStores(analyticsLocations[25]).scrollTo;
+  items14[6] = animatedRef;
+  items14[7] = tmp2(analyticsLocations[46]);
+  items14[8] = scrollOffset;
   let c0;
   let c1;
   let c2;
@@ -1212,7 +1206,7 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
   let c5;
   let c6;
   let c7;
-  [tmp34, tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42] = items15;
+  [tmp34, tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42] = items14;
   class CustomizeBadgesSheetTsx14 {
     constructor(timeSincePreviousFrame) {
       timeSincePreviousFrame = timeSincePreviousFrame.timeSincePreviousFrame;
@@ -1233,36 +1227,36 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
       }
     }
   }
-  const items16 = [tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42];
-  CustomizeBadgesSheetTsx14.__closure = items16;
+  const items15 = [tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42];
+  CustomizeBadgesSheetTsx14.__closure = items15;
   CustomizeBadgesSheetTsx14.__workletHash = 4169091470516;
   CustomizeBadgesSheetTsx14.__initData = tmp34;
   frameCallback = useFrameCallback(CustomizeBadgesSheetTsx14, false);
-  const items17 = [frameCallback];
-  const callback1 = obj4.useCallback((arg0) => {
+  const items16 = [frameCallback];
+  const callback1 = obj3.useCallback((arg0) => {
     frameCallback.setActive(arg0);
-  }, items17);
-  const items18 = [closure_36, sharedValue2];
+  }, items16);
+  const items17 = [closure_36, sharedValue2];
   c0 = undefined;
-  [tmp46, tmp47] = items18;
-  const tmp5Result24 = tenureBadgeHideable(stateFromStores1[25]);
+  [tmp46, tmp47] = items17;
+  const tmp5Result24 = stateFromStores(analyticsLocations[25]);
   class CustomizeBadgesSheetTsx15 {
     constructor() {
       return 0 !== _undefined.get();
     }
   }
-  const items19 = [tmp47];
-  CustomizeBadgesSheetTsx15.__closure = items19;
+  const items18 = [tmp47];
+  CustomizeBadgesSheetTsx15.__closure = items18;
   CustomizeBadgesSheetTsx15.__workletHash = 17434103373145;
   CustomizeBadgesSheetTsx15.__initData = tmp46;
-  const items20 = [closure_37, sharedValue3, , ];
+  const items19 = [closure_37, sharedValue3, , ];
   const useAnimatedReaction = tmp5Result24.useAnimatedReaction;
-  items20[2] = tenureBadgeHideable(stateFromStores1[29]).scheduleOnRN;
-  items20[3] = callback1;
+  items19[2] = stateFromStores(analyticsLocations[29]).scheduleOnRN;
+  items19[3] = callback1;
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
-  [tmp48, tmp49, tmp50, tmp51] = items20;
+  [tmp48, tmp49, tmp50, tmp51] = items19;
   class CustomizeBadgesSheetTsx16 {
     constructor(arg0, arg1) {
       const tmp = null != arg1 && arg0 !== arg1;
@@ -1272,75 +1266,83 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
       }
     }
   }
-  const items21 = [tmp49, tmp50, tmp51];
-  CustomizeBadgesSheetTsx16.__closure = items21;
+  const items20 = [tmp49, tmp50, tmp51];
+  CustomizeBadgesSheetTsx16.__closure = items20;
   CustomizeBadgesSheetTsx16.__workletHash = 12780194212895;
   CustomizeBadgesSheetTsx16.__initData = tmp48;
   const animatedReaction = useAnimatedReaction(CustomizeBadgesSheetTsx15, CustomizeBadgesSheetTsx16);
   if (hasCatalog) {
     let tmp58 = !stateFromStores1;
-    const obj5 = { style: tmp.gridInset, children: items22 };
+    const obj4 = { style: tmp.gridInset, children: items21 };
     if (tmp58) {
-      const obj6 = { style: tmp.upsell, ctaText: intl2.string(tenureBadgeHideable(stateFromStores1[15]).t.pj0XBN), cardStyle: null, contentStyle: null, ctaStyle: null, showLinearGradient: true, onPress: callback, children: memo2(Text2, obj7) };
-      const tmp2Result = tmp2(stateFromStores1[48]);
+      const obj5 = { style: tmp.upsell, ctaText: intl2.string(stateFromStores(analyticsLocations[15]).t.pj0XBN), cardStyle: null, contentStyle: null, ctaStyle: null, showLinearGradient: true, onPress: callback, children: onCommitOrder(Text2, obj6) };
+      const tmp2Result = tmp2(analyticsLocations[47]);
       intl2 = tmp5(tmp3[15]).intl;
-      ({ upsellCard: obj20.cardStyle, upsellContent: obj20.contentStyle, upsellCta: obj20.ctaStyle } = tmp);
-      obj7 = { variant: "body-sm/normal", style: tmp.upsellText, children: intl3.string(tenureBadgeHideable(stateFromStores1[15]).t.JrOki0) };
+      ({ upsellCard: obj19.cardStyle, upsellContent: obj19.contentStyle, upsellCta: obj19.ctaStyle } = tmp);
+      obj6 = { variant: "body-sm/normal", style: tmp.upsellText, children: intl3.string(stateFromStores(analyticsLocations[15]).t.JrOki0) };
       Text2 = tmp5(tmp3[21]).Text;
       intl3 = tmp5(tmp3[15]).intl;
-      tmp58 = memo2(tmp2Result, obj6);
+      tmp58 = onCommitOrder(tmp2Result, obj5);
     }
-    items22 = [tmp58, ];
-    const obj8 = { accessibilityRole: "list", style: items23, children: items24 };
-    items23 = [tmp.grid, ];
-    const obj9 = { height: num };
-    items23[1] = obj9;
-    items24 = [
+    items21 = [tmp58, ];
+    const obj7 = { accessibilityRole: "list", style: items22, children: items23 };
+    items22 = [tmp.grid, ];
+    const obj8 = { height: num };
+    items22[1] = obj8;
+    items23 = [
       fixedBadges.map((badge, index) => {
-          const obj = { badge, index, tileSize: badgeTileSize, alwaysVisible: set.has(badge.badge_id), onPress };
+          let UNHIDEABLE_BADGE_IDS;
+          const obj = { badge, index, tileSize: badgeTileSize, alwaysVisible: UNHIDEABLE_BADGE_IDS.has(badge.badge_id), onPress };
+          UNHIDEABLE_BADGE_IDS = BadgeUtils.UNHIDEABLE_BADGE_IDS;
           return gesture(closure_21, obj, badge.badge_id);
         }),
       reorderableBadges.map((badge, index) => {
+          let UNHIDEABLE_BADGE_IDS;
+          let UNHIDEABLE_BADGE_IDS2;
           let tmpResult;
           if (stateFromStores1) {
-            const obj2 = { badge, index: fixedBadges.length + index, tileSize: badgeTileSize, slotOffset: fixedBadges.length, isFirst: 0 === index, isLast: index === reorderableBadges.length - 1, alwaysVisible: set.has(badge.badge_id), orderShared: sharedValue, isDragActive: sharedValue1, scrollRef: animatedRef, scrollOffset, autoScrollSpeed: sharedValue2, onCommitOrder, onSetHidden, onPress };
+            const obj2 = { badge, index: fixedBadges.length + index, tileSize: badgeTileSize, slotOffset: fixedBadges.length, isFirst: 0 === index, isLast: index === reorderableBadges.length - 1, alwaysVisible: UNHIDEABLE_BADGE_IDS2.has(badge.badge_id), orderShared: sharedValue, isDragActive: sharedValue1, scrollRef: animatedRef, scrollOffset, autoScrollSpeed: sharedValue2, onCommitOrder, onSetHidden, onPress };
+            UNHIDEABLE_BADGE_IDS2 = BadgeUtils.UNHIDEABLE_BADGE_IDS;
             tmpResult = tmp(closure_34, obj2, badge.badge_id);
           } else {
-            const obj = { badge, index: fixedBadges.length + index, tileSize: badgeTileSize, alwaysVisible: set.has(badge.badge_id), onPress, onSetHidden };
-            tmpResult = tmp(onSetHidden, obj, badge.badge_id);
+            const obj = { badge, index: fixedBadges.length + index, tileSize: badgeTileSize, alwaysVisible: UNHIDEABLE_BADGE_IDS.has(badge.badge_id), onPress, onSetHidden };
+            UNHIDEABLE_BADGE_IDS = BadgeUtils.UNHIDEABLE_BADGE_IDS;
+            tmpResult = tmp(closure_21, obj, badge.badge_id);
           }
           return tmpResult;
         }),
       hiddenBadges.map((badge, index) => {
-          const obj = { badge, index: fixedBadges.length + reorderableBadges.length + index, tileSize: badgeTileSize, alwaysVisible: set.has(badge.badge_id), onPress, onSetHidden };
-          return gesture(onSetHidden, obj, badge.badge_id);
+          let UNHIDEABLE_BADGE_IDS;
+          const obj = { badge, index: fixedBadges.length + reorderableBadges.length + index, tileSize: badgeTileSize, alwaysVisible: UNHIDEABLE_BADGE_IDS.has(badge.badge_id), onPress, onSetHidden };
+          UNHIDEABLE_BADGE_IDS = BadgeUtils.UNHIDEABLE_BADGE_IDS;
+          return gesture(closure_21, obj, badge.badge_id);
         })
     ];
-    items22[1] = sharedValue(context, obj8);
-    tmp53Result = tmp56(tmp57, obj5);
+    items21[1] = sharedValue1(stateFromStoresArray, obj7);
+    tmp53Result = tmp56(tmp57, obj4);
   } else {
-    let obj12;
-    const tmp54 = context;
+    let obj11;
+    const tmp54 = stateFromStoresArray;
     if (hasCatalogError) {
-      const obj10 = { style: tmp.message, accessibilityRole: "alert", children: memo2(Text, obj11) };
-      obj11 = { variant: "body-md/normal", color: "text-muted", style: tmp.messageText, children: intl.string(tenureBadgeHideable(stateFromStores1[15]).t["rTU7/z"]) };
+      const obj9 = { style: tmp.message, accessibilityRole: "alert", children: onCommitOrder(Text, obj10) };
+      obj10 = { variant: "body-md/normal", color: "text-muted", style: tmp.messageText, children: intl.string(stateFromStores(analyticsLocations[15]).t["rTU7/z"]) };
       Text = tmp5(tmp3[21]).Text;
       intl = tmp5(tmp3[15]).intl;
-      obj12 = obj10;
+      obj11 = obj9;
     } else {
-      obj12 = { style: tmp.message, children: memo2(tmp5(tmp3[49]).ActivityIndicator, { animating: true, size: "large" }) };
+      obj11 = { style: tmp.message, children: onCommitOrder(tmp5(tmp3[48]).ActivityIndicator, { animating: true, size: "large" }) };
     }
-    tmp53Result = tmp53(tmp54, obj12);
+    tmp53Result = tmp53(tmp54, obj11);
   }
-  const obj13 = { startExpanded: true, scrollable: true, dismissAccessibilityLabel: intl4.string(tenureBadgeHideable(stateFromStores1[15]).t.x5SfWU), header: memo2(BottomSheetTitleHeader, obj14), children: memo2(tenureBadgeHideable(stateFromStores1[51]).BottomSheetScrollView, obj15) };
-  const BottomSheet = tmp5(tmp3[46]).BottomSheet;
+  const obj12 = { startExpanded: true, scrollable: true, dismissAccessibilityLabel: intl4.string(stateFromStores(analyticsLocations[15]).t.x5SfWU), header: onCommitOrder(BottomSheetTitleHeader, obj13), children: onCommitOrder(stateFromStores(analyticsLocations[50]).BottomSheetScrollView, obj14) };
+  const BottomSheet = tmp5(tmp3[45]).BottomSheet;
   intl4 = tmp5(tmp3[15]).intl;
-  obj14 = { title: intl5.string(tenureBadgeHideable(stateFromStores1[15]).t.x5SfWU), subtitle: string(stateFromStores1 ? t["Vzc4+8"] : t.ZuXSRp) };
-  BottomSheetTitleHeader = tmp5(tmp3[50]).BottomSheetTitleHeader;
+  obj13 = { title: intl5.string(stateFromStores(analyticsLocations[15]).t.x5SfWU), subtitle: string(stateFromStores1 ? t["Vzc4+8"] : t.ZuXSRp) };
+  BottomSheetTitleHeader = tmp5(tmp3[49]).BottomSheetTitleHeader;
   intl5 = tmp5(tmp3[15]).intl;
   const intl6 = tmp5(tmp3[15]).intl;
   string = intl6.string;
   t = tmp5(tmp3[15]).t;
-  obj15 = { ref: animatedRef, contentContainerStyle: { paddingBottom: sum }, children: tmp53Result };
-  return memo2(BottomSheet, obj13);
+  obj14 = { ref: animatedRef, contentContainerStyle: { paddingBottom: sum }, children: tmp53Result };
+  return onCommitOrder(BottomSheet, obj12);
 };

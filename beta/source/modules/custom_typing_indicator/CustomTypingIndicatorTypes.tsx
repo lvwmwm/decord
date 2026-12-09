@@ -1,18 +1,91 @@
-// Module ID: 1410
-// Function ID: 1411
+// Module ID: 1411
+// Function ID: 1412
 // Name: CustomTypingIndicatorTypes
-// Dependencies: [1401, 2]
-// Exports: getCustomTypingIndicatorEmojisKey, getEffectiveCustomTypingIndicatorAnimation, hasCustomTypingIndicatorEmojis, isValidCustomTypingIndicatorEmojiSelection, parseServerTypingIndicatorStyle, serializeTypingIndicatorStyle
+// Dependencies: [1402, 1412, 2]
+// Exports: getCustomTypingIndicatorConfigToSave, getCustomTypingIndicatorEmojisKey, getEffectiveCustomTypingIndicatorAnimation, hasCustomTypingIndicatorEmojis, isSameCustomTypingIndicatorStyle, isValidCustomTypingIndicatorEmojiSelection, parseServerTypingIndicatorStyle, serializeTypingIndicatorStyle, toCustomTypingIndicatorEmoji
 
-// Module 1410 (CustomTypingIndicatorTypes)
-import user from "user" /* 1401 */;
+// Module 1411 (CustomTypingIndicatorTypes)
+import user from "user" /* 1402 */;
+import isEqualDefault from "isEqual" /* 1412 */;
 import size from "module_2" /* 2 */;
 
-let obj = { emojis: [], typingSuggestion: user.TypingSuggestion.UNSPECIFIED, animation: user.TypingIndicatorAnimation.UNSPECIFIED };
+const f83041 = (id) => {
+  let obj;
+  if (null != id.id) {
+    obj = { custom_emoji_id: id.id };
+    const obj2 = { custom_emoji_id: id.id };
+  } else {
+    obj = { unicode_emoji: id.name };
+  }
+  return obj;
+};
+const EMPTY_CUSTOM_TYPING_INDICATOR_CONFIG = { emojis: [], typingSuggestion: user.TypingSuggestion.UNSPECIFIED, animation: user.TypingIndicatorAnimation.UNSPECIFIED };
 const result = size.fileFinishedImporting("modules/custom_typing_indicator/CustomTypingIndicatorTypes.tsx");
 
 export const CUSTOM_TYPING_INDICATOR_EMOJI_COUNT = 3;
-export const EMPTY_CUSTOM_TYPING_INDICATOR_CONFIG = obj;
+export function toCustomTypingIndicatorEmoji(id) {
+  let str2;
+  id = id.id;
+  const obj = { id, name: null, animated: null };
+  if (null == id.id) {
+    if (null != id.optionallyDiverseSequence) {
+      if ("" !== id.optionallyDiverseSequence) {
+        str2 = id.optionallyDiverseSequence;
+      }
+      obj.name = str2;
+      obj.animated = id.animated;
+      return obj;
+    }
+  }
+  str2 = id.name;
+  if (str2 == null) {
+    str2 = "";
+  }
+}
+export { EMPTY_CUSTOM_TYPING_INDICATOR_CONFIG };
+export function getCustomTypingIndicatorConfigToSave(arg0) {
+  let tmp = null;
+  if (!isEqualDefault(arg0, obj)) {
+    tmp = arg0;
+  }
+  return tmp;
+}
+export function isSameCustomTypingIndicatorStyle(arg0, arg1) {
+  let emojis;
+  let emojis1;
+  let obj;
+  let tmp = null;
+  if (null != arg0) {
+    let tmp5 = null;
+    if (!isEqualDefault(arg0, obj)) {
+      tmp5 = arg0;
+    }
+    tmp = tmp5;
+  }
+  let tmp6 = null;
+  if (null != arg1) {
+    let tmp10 = null;
+    if (!isEqualDefault(arg1, obj)) {
+      tmp10 = arg1;
+    }
+    tmp6 = tmp10;
+  }
+  if (null != tmp) {
+    let tmp15Result;
+    if (null != tmp6) {
+      obj = { emojis: emojis.map(f83041), animation: null, typing_suggestion: null };
+      emojis = tmp.emojis;
+      ({ animation: obj.animation, typingSuggestion: obj.typing_suggestion } = tmp);
+      const tmp15 = isEqualDefault;
+      const obj3 = { emojis: emojis1.map(f83041), animation: null, typing_suggestion: null };
+      emojis1 = tmp6.emojis;
+      ({ animation: obj2.animation, typingSuggestion: obj2.typing_suggestion } = tmp6);
+      tmp15Result = tmp15(obj, obj3);
+    }
+    return tmp15Result;
+  }
+  tmp15Result = null == tmp && null == tmp6;
+}
 export function hasCustomTypingIndicatorEmojis(emojis) {
   return 3 === emojis.length;
 }
@@ -50,20 +123,7 @@ export function getEffectiveCustomTypingIndicatorAnimation(config) {
 }
 export function serializeTypingIndicatorStyle(typingIndicatorStyle) {
   let emojis;
-  let obj = {
-    emojis: emojis.map((id) => {
-      let obj;
-      if (null != id.id) {
-        obj = { custom_emoji_id: id.id };
-        const obj2 = { custom_emoji_id: id.id };
-      } else {
-        obj = { unicode_emoji: id.name };
-      }
-      return obj;
-    }),
-    animation: typingIndicatorStyle.animation,
-    typing_suggestion: typingIndicatorStyle.typingSuggestion
-  };
+  const obj = { emojis: emojis.map(f83041), animation: typingIndicatorStyle.animation, typing_suggestion: typingIndicatorStyle.typingSuggestion };
   emojis = typingIndicatorStyle.emojis;
   return obj;
 }

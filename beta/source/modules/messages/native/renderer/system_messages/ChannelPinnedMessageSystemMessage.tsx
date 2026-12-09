@@ -1,18 +1,18 @@
-// Module ID: 14448
-// Function ID: 14449
+// Module ID: 8428
+// Function ID: 8429
 // Name: ChannelPinnedMessageSystemMessage
-// Dependencies: [12068, 14439, 1112, 14440, 12674, 2]
+// Dependencies: [8403, 8405, 1113, 8407, 8410, 2]
 // Exports: createChannelPinnedMessageSystemMessage
 
-// Module 14448 (ChannelPinnedMessageSystemMessage)
-import intl5 from "intl" /* 1112 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 12068 */;
-import MessageAccessibilityActions from "MessageAccessibilityActions" /* 12674 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 14439 */;
+// Module 8428 (ChannelPinnedMessageSystemMessage)
+import intl5 from "intl" /* 1113 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8403 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8405 */;
+import MessageAccessibilityActions from "MessageAccessibilityActions" /* 8410 */;
 import size from "module_2" /* 2 */;
 
 let tmp4;
-const createCommonMessageDefault = tmp4(14440);
+const createCommonMessageDefault = tmp4(8407);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/ChannelPinnedMessageSystemMessage.tsx");
 
 export function createChannelPinnedMessageSystemMessage(message) {
@@ -27,17 +27,17 @@ export function createChannelPinnedMessageSystemMessage(message) {
   const obj2 = { username: messageAuthorWithProcessedColor.nick, usernameOnClick: formatUsernameOnClickDefault({ message, author: messageAuthorWithProcessedColor, roleStyle }), pinsOnClick: { action: "bindOpenPins", messageChannelId: message.channel_id, medium: true } };
   const messageReference = message.messageReference;
   if (null != messageReference) {
-    const intl2 = tmp(1112).intl;
+    const intl2 = tmp(1113).intl;
     const formatToParts = intl2.formatToParts;
     const obj3 = { messageOnClick: obj5 };
-    const v7mvRNF = tmp(1112).t["7mvRNF"];
+    const v7mvRNF = tmp(1113).t["7mvRNF"];
     const merged = Object.assign(obj2);
     obj5 = { action: "bindJumpToMessage", targetChannelId: null, targetMessageId: null, medium: true };
     ({ channel_id: obj4.targetChannelId, message_id: obj4.targetMessageId } = messageReference);
     formatToPartsResult = formatToParts(v7mvRNF, obj3);
   } else {
-    const intl = tmp(1112).intl;
-    formatToPartsResult = intl.formatToParts(tmp(1112).t["6TrHq2"], obj2);
+    const intl = tmp(1113).intl;
+    formatToPartsResult = intl.formatToParts(tmp(1113).t["6TrHq2"], obj2);
   }
   const tmp10 = createCommonMessageDefault(message);
   let accessibilityActions = tmp10.accessibilityActions;
@@ -47,12 +47,12 @@ export function createChannelPinnedMessageSystemMessage(message) {
   const items = [...accessibilityActions];
   const push = items.push;
   const obj6 = { label: intl3.string(intl5.t["mp1N/2"]), name: MessageAccessibilityActions.MessageAccessibilityAction.OPEN_PINS };
-  intl3 = tmp(1112).intl;
+  intl3 = tmp(1113).intl;
   push(obj6);
   if (null != messageReference) {
     const push2 = items.push;
     const obj7 = { label: intl4.string(intl5.t["+TSRGD"]), name: MessageAccessibilityActions.MessageAccessibilityAction.JUMP_TO_MESSAGE };
-    intl4 = tmp(1112).intl;
+    intl4 = tmp(1113).intl;
     push2(obj7);
   }
   const obj13 = { content: formatToPartsResult, accessibilityActions: items };

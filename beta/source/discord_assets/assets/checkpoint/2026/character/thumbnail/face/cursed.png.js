@@ -1,8 +1,8 @@
-// Module ID: 6728
-// Function ID: 6729
+// Module ID: 6392
+// Function ID: 6393
 // Dependencies: [2]
 
-// Module 6728
+// Module 6392
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/face/cursed.png.js");

@@ -1,27 +1,27 @@
-// Module ID: 8802
-// Function ID: 8803
+// Module ID: 9327
+// Function ID: 9328
 // Name: GuildProfileGames
-// Dependencies: [19, 17, 21, 5101, 575, 8803, 8812, 14368, 5692, 14372, 5783, 5315, 14373, 2121, 6210, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 9328, 9337, 14544, 5708, 14548, 5899, 5617, 14549, 2124, 6809, 2]
 // Exports: default
 
-// Module 8802 (GuildProfileGames)
+// Module 9327 (GuildProfileGames)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import asyncRequire from "asyncRequire" /* 2121 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 8803 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8812 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9328 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9337 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
 let metroRequire;
 let rect;
 let tmp;
-const GameIconDefault = tmp(14368);
+const GameIconDefault = tmp(14544);
 function ClickableGameIcon(game) {
   let activityLevel;
   let onPress;
@@ -53,16 +53,17 @@ function FavoriteGame(game) {
   let items;
   game = game.game;
   const activityLevel = game.activityLevel;
-  const obj = { style: styles().favoriteGame, children: items };
+  const tmp = styles();
+  const obj = { style: tmp.favoriteGame, children: items };
   items = [hasOwnProperty(ClickableGameIcon, { game, activityLevel }), ];
-  const obj2 = { variant: "body-sm/medium", color: "text-subtle", children: game.name };
+  const obj2 = { style: tmp.gameName, variant: "body-sm/medium", color: "text-subtle", children: game.name };
   items[1] = hasOwnProperty(Text_Text.Text, obj2);
   return metroRequire(View, obj);
 }
 let react = react_mod;
 const View = react_native.View;
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
-let obj = { container: { display: "flex", flexDirection: "row", gap: 8 }, favoriteGame: { display: "flex", flexDirection: "row", alignItems: "center", gap: 8 }, lastItem: { position: "relative", width: 32, height: 32 }, lastItemOverlay: rect, lastItemImage: { position: "absolute" }, lastItemText: { display: "flex", justifyContent: "center", alignItems: "center", width: 32, height: 32 } };
+let obj = { container: { display: "flex", flexDirection: "row", gap: 8 }, favoriteGame: { display: "flex", flexDirection: "row", flex: 1, alignItems: "center", gap: 8 }, gameName: { flex: 1 }, lastItem: { position: "relative", width: 32, height: 32 }, lastItemOverlay: rect, lastItemImage: { position: "absolute" }, lastItemText: { display: "flex", justifyContent: "center", alignItems: "center", width: 32, height: 32 } };
 rect = { position: "absolute", top: 0, left: 0, right: 0, bottom: 0, backgroundColor: nativeDefault.colors.BACKGROUND_SCRIM, borderRadius: nativeDefault.radii.xs };
 const styles = createStyles.createStyles(obj);
 const result = size.fileFinishedImporting("modules/guild_profile/native/components/GuildProfileGames.tsx");

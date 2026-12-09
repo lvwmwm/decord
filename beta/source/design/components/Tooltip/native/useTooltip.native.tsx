@@ -1,14 +1,14 @@
-// Module ID: 9628
-// Function ID: 9629
+// Module ID: 8680
+// Function ID: 8681
 // Name: useTooltip
-// Dependencies: [32, 5, 19, 21, 3, 1270, 5681, 9629, 1496, 9634, 2]
+// Dependencies: [32, 5, 19, 21, 3, 1271, 7605, 8681, 1499, 8686, 2]
 // Exports: useTooltip, useTooltipHelper
 
-// Module 9628 (useTooltip)
+// Module 8680 (useTooltip)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1496 */;
-import AnimatedTooltip2 from "AnimatedTooltip" /* 9629 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
+import AnimatedTooltip2 from "AnimatedTooltip" /* 8681 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -41,10 +41,10 @@ export function useTooltip(ref, memo) {
     context.add(arg0, <AnimatedTooltip targetMeasurements={arg1} surfaceMeasurements={arg2} />);
   }, items);
   let closure_1 = ref;
-  const tmp8 = context(1496)();
+  const tmp8 = context(1499)();
   let closure_3 = tmp8;
   let closure_4 = obj.useRef(tmp8);
-  const context1 = obj.useContext(tmp(5681).LayerContext);
+  const context1 = obj.useContext(tmp(7605).LayerContext);
   let closure_6 = obj.useRef(null);
   const items1 = [context1, ref];
   const effect = obj.useEffect(() => {

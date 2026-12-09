@@ -1,23 +1,23 @@
-// Module ID: 11271
-// Function ID: 11272
+// Module ID: 9459
+// Function ID: 9460
 // Name: CollectiblesShopCardV2
-// Dependencies: [19, 17, 1192, 6369, 1073, 21, 5101, 575, 11272, 6380, 11273, 9474, 11278, 11279, 1112, 5783, 6437, 11281, 11283, 504, 5108, 6210, 6381, 5692, 11284, 11285, 11287, 9696, 9524, 11288, 11293, 11304, 11274, 5315, 11330, 2175, 11291, 11358, 11705, 11707, 1270, 2]
+// Dependencies: [19, 17, 1193, 8282, 1073, 21, 5186, 575, 9460, 8293, 9461, 8658, 8797, 8712, 1113, 5899, 7610, 9462, 8794, 504, 5193, 6809, 8294, 5708, 8687, 8689, 8691, 8688, 8692, 8707, 9464, 9475, 8674, 5617, 8656, 2179, 8795, 9498, 9499, 1271, 2]
 
-// Module 11271 (CollectiblesShopCardV2)
+// Module 9459 (CollectiblesShopCardV2)
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1112 */;
-import v1 from "v1" /* 1270 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5783 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 11274 */;
-import openProductDetailsActionSheet2 from "openProductDetailsActionSheet" /* 11330 */;
+import intl4 from "intl" /* 1113 */;
+import v1 from "v1" /* 1271 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5899 */;
+import openProductDetailsActionSheet2 from "openProductDetailsActionSheet" /* 8656 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8674 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ThemeStore from "ThemeStore" /* 1192 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 6369 */;
+import ThemeStore from "ThemeStore" /* 1193 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8282 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let PixelRatio;
@@ -30,7 +30,6 @@ let obj2;
 let obj3;
 let obj4;
 let size;
-let unpackModuleId;
 function CollectiblesShopCardInternalV2(product) {
   let Text;
   let cardStyle;
@@ -78,7 +77,7 @@ function CollectiblesShopCardInternalV2(product) {
   handleToggle = undefined;
   let closure_9;
   ({ disableBundleStaticBackground, muteBundleStaticBackground } = product);
-  let tmp = closure_12();
+  let tmp = closure_11();
   let obj = require("useDefaultVariantIndex");
   const defaultVariantIndex = obj.useDefaultVariantIndex(product);
   let obj2 = require("CollectiblesProductUtils");
@@ -270,13 +269,12 @@ function CollectiblesShopCardV2Inner(product) {
   let muteBundleStaticBackground;
   let preferVCPrice;
   let solidBackground;
-  let tmp16Result;
+  let tmp14Result;
   let unpublishedAt;
   product = product.product;
   require = product;
   let onPress = product.onPress;
   let analyticsLocations;
-  const tmp2 = analyticsLocations;
   ({ unpublishedAt, solidBackground, preferVCPrice, cardWidth, cardStyle, hideWishlistButton, hidePrice, disableBundleStaticBackground, muteBundleStaticBackground } = product);
   let obj = require("useDefaultVariantIndex");
   const defaultVariantIndex = obj.useDefaultVariantIndex(product);
@@ -312,7 +310,7 @@ function CollectiblesShopCardV2Inner(product) {
   let result = obj9.isPremiumCollectiblesProduct(selectedProduct);
   const obj10 = require("CollectiblesUtils");
   let result1 = obj10.isFreeCollectiblesProduct(selectedProduct);
-  let closure_6 = tmp13;
+  let closure_6 = tmp11;
   if (!result1) {
     if (result) {
       result = canUseCollectiblesResult;
@@ -321,31 +319,21 @@ function CollectiblesShopCardV2Inner(product) {
   }
   const items1 = [result1, isPartiallyOwnedBundle, isPurchased, result && !canUseCollectiblesResult && !result1];
   if (product.skuId !== result1.FRACTIONAL_PREMIUM_1_DAY) {
-    let tmp19 = null;
-    const tmp16 = closure_10;
-    const tmp17 = closure_11;
-    const tmpResult = require("FractionalNitroPricingExperiment");
-    if (tmpResult.isFractionalNitroPricingSku(product.skuId)) {
-      tmp19 = closure_9(tmp(tmp2[39]).FractionalNitroPricingExposure, { location: "product_card" });
-    }
-    const items2 = [tmp19, ];
-    const obj11 = { product, onPress, collectibleProductState: tmp14, unpublishedAt, solidBackground, preferVCPrice, isDisabled, cardWidth, cardStyle, hideWishlistButton, hidePrice, disableBundleStaticBackground, muteBundleStaticBackground };
-    const tmp21 = closure_9;
-    const tmp22 = CollectiblesShopCardInternalV2;
+    const obj11 = { product, onPress, collectibleProductState: tmp12, unpublishedAt, solidBackground, preferVCPrice, isDisabled, cardWidth, cardStyle, hideWishlistButton, hidePrice, disableBundleStaticBackground, muteBundleStaticBackground };
+    const tmp14 = closure_9;
+    const tmp15 = CollectiblesShopCardInternalV2;
     if (onPress == null) {
       onPress = callback;
     }
-    const obj12 = { children: items2 };
-    items2[1] = tmp21(tmp22, obj11);
-    tmp16Result = tmp16(tmp17, obj12);
+    tmp14Result = tmp14(tmp15, obj11);
   } else {
-    tmp16Result = null;
+    tmp14Result = null;
   }
-  return tmp16Result;
+  return tmp14Result;
 }
 ({ PixelRatio, View: closure_4 } = react_native);
 ({ EXTERNAL_PRODUCT_SKU_IDS: metroImportDefault, ShopCtaEnum: metroImportAll } = CollectiblesShopConstants);
-({ jsx: c9, jsxs: c10, Fragment: unpackModuleId } = Fragment);
+({ jsx: c9, jsxs: c10 } = Fragment);
 let num = 170;
 if (PixelRatio.getFontScale() >= 1.78) {
   num = 302;
@@ -357,7 +345,7 @@ createStyles = createStyles.createStyles;
 obj2 = { paddingHorizontal: nativeDefault.space.PX_4, paddingVertical: 1.5, borderRadius: nativeDefault.radii.round, flexShrink: 1 };
 obj3 = { backgroundColor: nativeDefault.colors.WHITE };
 obj4 = { backgroundColor: nativeDefault.colors.BADGE_PRIMARY_BACKGROUND };
-let closure_12 = createStyles(obj);
+let closure_11 = createStyles(obj);
 const memoResult = react.memo(function CollectiblesShopCardV2(arg0) {
   let obj2;
   if (arg0 == null) {

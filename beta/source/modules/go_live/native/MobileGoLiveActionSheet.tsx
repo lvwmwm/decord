@@ -1,40 +1,40 @@
-// Module ID: 10418
-// Function ID: 10419
+// Module ID: 12194
+// Function ID: 12195
 // Name: MobileGoLiveActionSheet
-// Dependencies: [32, 19, 6087, 6871, 4950, 4972, 5004, 1388, 6001, 1071, 5913, 21, 5101, 575, 1360, 5315, 10418, 2121, 1265, 504, 10419, 10434, 6437, 6438, 1655, 8478, 6054, 7382, 1112, 2607, 10435, 10437, 7113, 5692, 5787, 9694, 5329, 5333, 7538, 6198, 7309, 9645, 1091, 7311, 9810, 9656, 9695, 7607, 5699, 10414, 2]
+// Dependencies: [32, 19, 5587, 5768, 5035, 5057, 5089, 1389, 5493, 1071, 5398, 21, 5186, 575, 1361, 5617, 12194, 2124, 1266, 504, 12195, 12199, 7610, 7637, 1658, 11907, 5548, 7284, 1113, 2614, 12200, 12202, 6654, 5708, 5903, 10003, 7596, 6939, 7568, 6891, 6889, 9920, 1091, 6892, 11059, 9957, 10004, 7654, 5722, 12193, 2]
 // Exports: showMobileGoLiveActionSheet
 
-// Module 10418 (MobileGoLiveActionSheet)
+// Module 12194 (MobileGoLiveActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import intl8 from "intl" /* 1112 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
-import asyncRequire from "asyncRequire" /* 2121 */;
-import _modDef2607 from "module_2607" /* 2607 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
-import Constants2 from "Constants" /* 5913 */;
-import StreamSettingsConstants from "StreamSettingsConstants" /* 6001 */;
-import NativeViewDefault from "NativeView" /* 7113 */;
-import TableRadioRow2 from "TableRadioRow" /* 7311 */;
-import MobilePhoneIcon from "MobilePhoneIcon" /* 7382 */;
-import StreamActionCreators from "StreamActionCreators" /* 8478 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9645 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9694 */;
-import getStreamSettingsForPreset from "getStreamSettingsForPreset" /* 10419 */;
-import SpeedometerIcon from "SpeedometerIcon" /* 10435 */;
-import ImageSparkleIcon from "ImageSparkleIcon" /* 10437 */;
+import intl8 from "intl" /* 1113 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import _modDef2614 from "module_2614" /* 2614 */;
+import Constants2 from "Constants" /* 5398 */;
+import StreamSettingsConstants from "StreamSettingsConstants" /* 5493 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import NativeViewDefault from "NativeView" /* 6654 */;
+import TableRadioRow2 from "TableRadioRow" /* 6892 */;
+import MobilePhoneIcon from "MobilePhoneIcon" /* 7284 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9920 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10003 */;
+import StreamActionCreators from "StreamActionCreators" /* 11907 */;
+import getStreamSettingsForPreset from "getStreamSettingsForPreset" /* 12195 */;
+import SpeedometerIcon from "SpeedometerIcon" /* 12200 */;
+import ImageSparkleIcon from "ImageSparkleIcon" /* 12202 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 6087 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6871 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
-import UserStore from "UserStore" /* 1388 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5587 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
+import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
-import PlatformUtils_mod from "utils/PlatformUtils" /* 1360 */;
+import createStyles_mod from "createStyles" /* 5186 */;
+import PlatformUtils_mod from "utils/PlatformUtils" /* 1361 */;
 import size from "module_2" /* 2 */;
 
 const getStreamSettingsForPresetDefault = getStreamSettingsForPreset;
@@ -47,7 +47,7 @@ let obj2;
 let obj3;
 let obj4;
 let tmp;
-const AudioActionCreatorsDefault = tmp(6054);
+const AudioActionCreatorsDefault = tmp(5548);
 let ApplicationStreamPresets = StreamSettingsConstants.ApplicationStreamPresets;
 const ApplicationStreamStates = Constants.ApplicationStreamStates;
 const MediaEngineContextTypes = Constants2.MediaEngineContextTypes;
@@ -263,38 +263,38 @@ const memoResult = react.memo(function MobileGoLiveActionSheet() {
           const maxSettingsForPreset2 = obj3.getMaxSettingsForPreset(ApplicationStreamPresets.PRESET_MOBILE_HIGH_QUALITY);
           const obj4 = { value };
           const PRESET_MOBILE_DEFAULT = ApplicationStreamPresets.PRESET_MOBILE_DEFAULT;
-          const obj5 = { icon: gesture(MobilePhoneIcon.MobilePhoneIcon, {}), label: intl.string(_modDef2607["2qmQ8N"]), subLabel: str2 };
+          const obj5 = { icon: gesture(MobilePhoneIcon.MobilePhoneIcon, {}), label: intl.string(_modDef2614["2qmQ8N"]), subLabel: str2 };
           intl = intl8.intl;
           let str = "";
           str2 = "";
           if (null != maxSettingsForPreset) {
-            const intl2 = tmp2(1112).intl;
-            str2 = intl2.formatToPlainString(tmp8(2607).ibH7vy, maxSettingsForPreset);
+            const intl2 = tmp2(1113).intl;
+            str2 = intl2.formatToPlainString(tmp8(2614).ibH7vy, maxSettingsForPreset);
           }
           const obj6 = { [PRESET_MOBILE_DEFAULT]: obj5 };
           const PRESET_MOBILE_PERFORMANCE = tmp4.PRESET_MOBILE_PERFORMANCE;
-          const obj7 = { icon: gesture(SpeedometerIcon.SpeedometerIcon, {}), label: intl3.string(_modDef2607["5eO4/m"]), subLabel: formatToPlainStringResult };
-          intl3 = tmp2(1112).intl;
+          const obj7 = { icon: gesture(SpeedometerIcon.SpeedometerIcon, {}), label: intl3.string(_modDef2614["5eO4/m"]), subLabel: formatToPlainStringResult };
+          intl3 = tmp2(1113).intl;
           formatToPlainStringResult = str;
           if (null != maxSettingsForPreset1) {
-            const intl4 = tmp2(1112).intl;
-            formatToPlainStringResult = intl4.formatToPlainString(tmp8(2607).fN0UQY, maxSettingsForPreset1);
+            const intl4 = tmp2(1113).intl;
+            formatToPlainStringResult = intl4.formatToPlainString(tmp8(2614).fN0UQY, maxSettingsForPreset1);
           }
           obj6[PRESET_MOBILE_PERFORMANCE] = obj7;
           const PRESET_MOBILE_HIGH_QUALITY = tmp4.PRESET_MOBILE_HIGH_QUALITY;
           const obj8 = { icon: gesture(ImageSparkleIcon.ImageSparkleIcon, {}), label: closure_15(tmp8Result, obj9), subLabel: str };
           obj9 = { style: currentUserActiveStream.highQualityLabel, children: items };
-          const obj10 = { variant: "body-md/semibold", color: "text-strong", children: intl5.string(_modDef2607.nMcXo1) };
+          const obj10 = { variant: "body-md/semibold", color: "text-strong", children: intl5.string(_modDef2614.nMcXo1) };
           tmp8Result = NativeViewDefault;
-          const Text = tmp2(5692).Text;
-          intl5 = tmp2(1112).intl;
+          const Text = tmp2(5708).Text;
+          intl5 = tmp2(1113).intl;
           items = [gesture(Text, obj10), ];
           const obj11 = { source: AssetRegistryDefault, size: "xs" };
-          const BaseIconImage = tmp2(5787).BaseIconImage;
+          const BaseIconImage = tmp2(5903).BaseIconImage;
           items[1] = gesture(BaseIconImage, obj11);
           if (null != maxSettingsForPreset2) {
-            const intl6 = tmp2(1112).intl;
-            str = intl6.formatToPlainString(tmp8(2607).q4gYBi, maxSettingsForPreset2);
+            const intl6 = tmp2(1113).intl;
+            str = intl6.formatToPlainString(tmp8(2614).q4gYBi, maxSettingsForPreset2);
           }
           const obj12 = {};
           obj6[PRESET_MOBILE_HIGH_QUALITY] = obj8;
@@ -397,6 +397,6 @@ export function showMobileGoLiveActionSheet(location_stack) {
   const obj = { impressionName: discord_common_AnalyticsUtils.ImpressionNames.MOBILE_GO_LIVE_ACTION_SHEET, impressionProperties: obj2 };
   ActionSheetActionCreatorsDefault;
   obj2 = { location_stack };
-  const tmp2 = asyncRequire(10418, dependencyMap.paths);
+  const tmp2 = asyncRequire(12194, dependencyMap.paths);
   openLazy(tmp2, MobileGoLiveActionSheet_str, obj);
 }

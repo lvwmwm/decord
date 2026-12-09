@@ -1,29 +1,28 @@
-// Module ID: 13357
-// Function ID: 13358
+// Module ID: 13215
+// Function ID: 13216
 // Name: SmartSearchUtils
-// Dependencies: [13358, 13356, 1071, 9077, 13360, 13361, 13359, 2]
-// Exports: getChannelFilterKey, getChannelIdsForFilterKey, getSmartSearchCitationsCount, getSmartSearchQuery, getSmartSearchStatus, isSmartSearchEmptyOrErrored, isSupportedSearchContext, parseConversationId
+// Dependencies: [13216, 13214, 1071, 9035, 13218, 13219, 13220, 13217, 2]
+// Exports: getChannelFilterKey, getChannelIdsForFilterKey, getSmartSearchCitationsCount, getSmartSearchQuery, getSmartSearchStatus, isSmartSearchEmptyOrErrored, parseConversationId
 
-// Module 13357 (SmartSearchUtils)
-import SearchConstants from "SearchConstants" /* 9077 */;
-import SmartSearchTypes from "SmartSearchTypes" /* 13359 */;
-import QueryTokenizer from "QueryTokenizer" /* 13360 */;
-import SearchUtils from "SearchUtils" /* 13361 */;
-import SmartSearchResultsStore from "SmartSearchResultsStore" /* 13358 */;
-import SmartSearchConstants from "SmartSearchConstants" /* 13356 */;
+// Module 13215 (SmartSearchUtils)
 import Constants from "Constants" /* 1071 */;
+import SearchConstants from "SearchConstants" /* 9035 */;
+import SmartSearchTypes from "SmartSearchTypes" /* 13217 */;
+import QueryTokenizer from "QueryTokenizer" /* 13218 */;
+import isSupportedSearchContext from "isSupportedSearchContext" /* 13219 */;
+import SearchUtils from "SearchUtils" /* 13220 */;
+import SmartSearchResultsStore from "SmartSearchResultsStore" /* 13216 */;
+import SmartSearchConstants from "SmartSearchConstants" /* 13214 */;
 import size from "module_2" /* 2 */;
 
-let SearchTokenTypes;
 let c3;
 let closure_4;
-let hasOwnProperty;
 function isUnsupportedFilterToken(type) {
   const tmp = type.type !== QueryTokenizer.NON_TOKEN_TYPE && !set.has(type.type);
   return tmp;
 }
 ({ MAX_PRESENTED_CITATIONS: c3, SUGGESTED_SEARCH_CHANNEL_KEY_DELIMITER: closure_4 } = SmartSearchConstants);
-({ SearchTokenTypes, SearchTypes: hasOwnProperty } = Constants);
+const SearchTokenTypes = Constants.SearchTokenTypes;
 const SearchTabs = SearchConstants.SearchTabs;
 let items = [, ];
 ({ FILTER_IN: arr[0], ANSWER_IN: arr[1] } = SearchTokenTypes);
@@ -32,38 +31,35 @@ const result = size.fileFinishedImporting("modules/intelligence_layer/search/Sma
 
 export function getSmartSearchQuery(searchContext, c1) {
   let channel_id;
-  const tmp2 = searchContext.type === hasOwnProperty.GUILD || searchContext.type === tmp.GUILD_CHANNEL;
-  if (tmp2) {
-    const obj = SearchUtils;
-    const guildIdFromSearchContext = obj.getGuildIdFromSearchContext(searchContext);
+  const obj = isSupportedSearchContext;
+  if (obj.isSupportedSearchContext(searchContext)) {
+    const tmpResult = SearchUtils;
+    const guildIdFromSearchContext = tmpResult.getGuildIdFromSearchContext(searchContext);
     if (null == guildIdFromSearchContext) {
       return null;
     } else {
-      const tmp4Result = SearchUtils;
-      const searchTabFetchId = tmp4Result.getSearchTabFetchId(searchContext, SearchTabs.MESSAGES, c1);
-      const tmp4Result4 = SearchUtils;
-      const tokenizeQueryResult = tmp4Result4.tokenizeQuery(c1);
-      const tmp4Result5 = SearchUtils;
-      const searchQueryFromTokens = tmp4Result5.getSearchQueryFromTokens(tokenizeQueryResult);
-      const tmp4Result6 = SearchUtils;
-      const nonTokenQuery = tmp4Result6.getNonTokenQuery(tokenizeQueryResult);
-      let tmp8 = null;
+      const tmpResult5 = SearchUtils;
+      const searchTabFetchId = tmpResult5.getSearchTabFetchId(searchContext, SearchTabs.MESSAGES, c1);
+      const tmpResult6 = SearchUtils;
+      const tokenizeQueryResult = tmpResult6.tokenizeQuery(c1);
+      const tmpResult7 = SearchUtils;
+      const searchQueryFromTokens = tmpResult7.getSearchQueryFromTokens(tokenizeQueryResult);
+      const tmpResult8 = SearchUtils;
+      const nonTokenQuery = tmpResult8.getNonTokenQuery(tokenizeQueryResult);
+      let tmp6 = null;
       if (!tokenizeQueryResult.some(isUnsupportedFilterToken)) {
         const obj2 = { queryText: nonTokenQuery, requestKey: searchTabFetchId, guildId: guildIdFromSearchContext, channelIds: channel_id, searchContext, searchQueryString: c1 };
         channel_id = searchQueryFromTokens.channel_id;
         if (channel_id == null) {
           channel_id = [];
         }
-        tmp8 = obj2;
+        tmp6 = obj2;
       }
-      return tmp8;
+      return tmp6;
     }
   } else {
     return null;
   }
-}
-export function isSupportedSearchContext(type) {
-  return type.type === hasOwnProperty.GUILD || type.type === tmp.GUILD_CHANNEL;
 }
 export function getChannelFilterKey(channelIds) {
   const items = [...channelIds];

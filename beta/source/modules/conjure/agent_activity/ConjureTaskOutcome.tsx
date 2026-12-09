@@ -1,13 +1,13 @@
-// Module ID: 18849
-// Function ID: 18850
+// Module ID: 19206
+// Function ID: 19207
 // Name: ConjureTaskOutcome
-// Dependencies: [1112, 4284, 11554, 2]
+// Dependencies: [1113, 4338, 10794, 2]
 // Exports: describeTaskOutcome, taskTitle
 
-// Module 18849 (ConjureTaskOutcome)
-import intl7 from "intl" /* 1112 */;
-import _modDef4284 from "module_4284" /* 4284 */;
-import ConjureDuration from "ConjureDuration" /* 11554 */;
+// Module 19206 (ConjureTaskOutcome)
+import intl7 from "intl" /* 1113 */;
+import _modDef4338 from "module_4338" /* 4338 */;
+import ConjureDuration from "ConjureDuration" /* 10794 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/agent_activity/ConjureTaskOutcome.tsx");
@@ -21,7 +21,7 @@ export function taskTitle(task) {
     return labelText;
   }
   const intl = intl7.intl;
-  labelText = intl.string(_modDef4284.KcFvbo);
+  labelText = intl.string(_modDef4338.KcFvbo);
 }
 export function describeTaskOutcome(task) {
   let obj;
@@ -46,11 +46,11 @@ export function describeTaskOutcome(task) {
     if ("failed" === status) {
       const intl6 = intl7.intl;
       const obj3 = { task: sum };
-      return intl6.formatToPlainString(_modDef4284.YrVgOf, obj3);
+      return intl6.formatToPlainString(_modDef4338.YrVgOf, obj3);
     } else if ("cancelled" === status) {
       const intl5 = intl7.intl;
       const obj4 = { task: sum };
-      return intl5.formatToPlainString(_modDef4284.kWfWa6, obj4);
+      return intl5.formatToPlainString(_modDef4338.kWfWa6, obj4);
     } else if ("done" === status) {
       let resultText;
       if (null != task.resultText) {
@@ -63,20 +63,20 @@ export function describeTaskOutcome(task) {
         const intl4 = intl7.intl;
         const formatToPlainString = intl4.formatToPlainString;
         const obj5 = { task: sum, duration: obj6.describeDuration(task.durationMs) };
-        const prop = _modDef4284["++9woZ"];
+        const prop = _modDef4338["++9woZ"];
         obj6 = ConjureDuration;
         resultText = formatToPlainString(prop, obj5);
       } else {
         const intl3 = intl7.intl;
         const obj7 = { task: sum };
-        resultText = intl3.formatToPlainString(_modDef4284.nmI9Uh, obj7);
+        resultText = intl3.formatToPlainString(_modDef4338.nmI9Uh, obj7);
       }
     } else {
       const intl2 = intl7.intl;
       const obj8 = { task: sum };
-      return intl2.formatToPlainString(_modDef4284.nmI9Uh, obj8);
+      return intl2.formatToPlainString(_modDef4338.nmI9Uh, obj8);
     }
   }
   const intl = intl7.intl;
-  str2 = intl.string(_modDef4284.KcFvbo);
+  str2 = intl.string(_modDef4338.KcFvbo);
 }

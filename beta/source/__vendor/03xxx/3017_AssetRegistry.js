@@ -1,10 +1,10 @@
 // Module ID: 3017
 // Function ID: 3018
 // Name: AssetRegistry
-// Dependencies: [1118]
+// Dependencies: [1119]
 
 // Module 3017 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1118 */;
+import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL25pdHJvX3NvdW5kcw==", scales: [1], hash: "f43cc323539e6bfdda1677295560777e", name: "ko.messages.f43cc323539e6bfdda1677295560777e.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL3dlYg==", scales: [1], hash: "940865294e3fe40c7bdd6dc3baa685b8", name: "el.messages.940865294e3fe40c7bdd6dc3baa685b8.compiled.messages", type: "jsona" });

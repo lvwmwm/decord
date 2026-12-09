@@ -1,24 +1,25 @@
-// Module ID: 8706
-// Function ID: 8707
+// Module ID: 9240
+// Function ID: 9241
 // Name: FormComponents
-// Dependencies: [19, 6072, 21, 5101, 575, 7113, 6198, 8707, 1187, 6437, 8708, 8720, 7921, 6829, 8772, 6191, 504, 8458, 8774, 8776, 5692, 1112, 6202, 5699, 7907, 8779, 5157, 8780, 14384, 2]
+// Dependencies: [19, 5569, 21, 5186, 575, 6654, 6891, 9241, 9243, 1188, 7610, 9254, 7969, 6493, 9295, 5759, 504, 9297, 9300, 9302, 5708, 1113, 6800, 5722, 7955, 9305, 5242, 9306, 14561, 2]
 // Exports: MemberRowItem, VoicePanelFormSection
 
-// Module 8706 (FormComponents)
+// Module 9240 (FormComponents)
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6191 */;
-import TableRowGroup2 from "TableRowGroup" /* 6198 */;
-import NativeViewDefault from "NativeView" /* 7113 */;
-import CallActionCreatorsDefault from "CallActionCreators" /* 7907 */;
-import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 8458 */;
-import VoiceStateIcons from "VoiceStateIcons" /* 8707 */;
+import intl3 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5759 */;
+import NativeViewDefault from "NativeView" /* 6654 */;
+import TableRowGroup2 from "TableRowGroup" /* 6891 */;
+import CallActionCreatorsDefault from "CallActionCreators" /* 7955 */;
+import VoiceStateIconUtils from "VoiceStateIconUtils" /* 9241 */;
+import VoiceStateIcons from "VoiceStateIcons" /* 9243 */;
+import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9297 */;
 import react from "react" /* 19 */;
-import PresenceStore from "PresenceStore" /* 6072 */;
+import PresenceStore from "PresenceStore" /* 5569 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -31,7 +32,9 @@ function VoiceBadges(arg0) {
   let items;
   let muteDeafenIconState;
   let obj3;
-  let obj5;
+  let obj4;
+  let obj6;
+  let obj7;
   let videoIconState;
   ({ muteDeafenIconState, videoIconState } = arg0);
   const tmp = closure_7();
@@ -40,20 +43,22 @@ function VoiceBadges(arg0) {
   const tmp2 = metroRequire;
   const tmp5 = NativeViewDefault;
   if (null != muteDeafenIconState) {
-    const obj2 = { style: tmp.iconWrapper, children: hasOwnProperty(MuteDeafenIcon, obj3) };
-    obj3 = { state: muteDeafenIconState, size: native.IconSizes.SMALL, style: tmp.icon };
+    const obj2 = { style: tmp.iconWrapper, accessibilityLabel: obj3.getMuteDeafenIconAccessibilityLabel(muteDeafenIconState), children: hasOwnProperty(MuteDeafenIcon, obj4) };
     const tmp3Result = NativeViewDefault;
+    obj3 = VoiceStateIconUtils;
+    obj4 = { state: muteDeafenIconState, size: native.IconSizes.SMALL, style: tmp.icon };
     MuteDeafenIcon = VoiceStateIcons.MuteDeafenIcon;
     tmp6 = hasOwnProperty(tmp3Result, obj2);
   }
   items = [tmp6, ];
   let tmp10 = null;
   if (null != videoIconState) {
-    const obj4 = { style: tmp.iconWrapper, children: hasOwnProperty(VideoIcon, obj5) };
-    obj5 = { state: videoIconState, size: native.IconSizes.SMALL, style: tmp.icon };
+    const obj5 = { style: tmp.iconWrapper, accessibilityLabel: obj6.getVideoIconAccessibilityLabel(videoIconState), children: hasOwnProperty(VideoIcon, obj7) };
     const tmp3Result2 = NativeViewDefault;
+    obj6 = VoiceStateIconUtils;
+    obj7 = { state: videoIconState, size: native.IconSizes.SMALL, style: tmp.icon };
     VideoIcon = VoiceStateIcons.VideoIcon;
-    tmp10 = hasOwnProperty(tmp3Result2, obj4);
+    tmp10 = hasOwnProperty(tmp3Result2, obj5);
   }
   items[1] = tmp10;
   return tmp2(tmp5, obj);
@@ -118,10 +123,10 @@ export function MemberRowItem(user) {
   }
   let tmp = closure_7();
   const tmp2 = channelId;
-  const analyticsLocations = channelId(flag[9])().analyticsLocations;
-  let obj = user(flag[10]);
+  const analyticsLocations = channelId(flag[10])().analyticsLocations;
+  let obj = user(flag[7]);
   const muteDeafenIconState = obj.useMuteDeafenIconState(user.id, guildId);
-  let obj2 = user(flag[10]);
+  let obj2 = user(flag[7]);
   const videoIconState = obj2.useVideoIconState(user.id, guildId);
   const id = user.id;
   const obj3 = user(flag[11]);
@@ -185,8 +190,8 @@ export function MemberRowItem(user) {
   }
   const obj9 = { onPress: callback, icon: stateFromStores(Avatar, obj10), subLabel: memo, trailing: null, label: null };
   const TableRow = tmp4(tmp3[22]).TableRow;
-  obj10 = { user, guildId, size: user(flag[8]).AvatarSizes.REFRESH_MEDIUM_32, style: notConnectedAvatar };
-  Avatar = tmp4(tmp3[8]).Avatar;
+  obj10 = { user, guildId, size: user(flag[9]).AvatarSizes.REFRESH_MEDIUM_32, style: notConnectedAvatar };
+  Avatar = tmp4(tmp3[9]).Avatar;
   notConnectedAvatar = undefined;
   if (notConnected) {
     notConnectedAvatar = tmp.notConnectedAvatar;

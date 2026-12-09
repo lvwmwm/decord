@@ -1,11 +1,11 @@
-// Module ID: 14019
-// Function ID: 14020
+// Module ID: 14053
+// Function ID: 14054
 // Name: SubscriptionGroupMemberRecord
-// Dependencies: [1408, 1407, 2]
+// Dependencies: [1409, 1408, 2]
 
-// Module 14019 (SubscriptionGroupMemberRecord)
-import Record from "Record" /* 1408 */;
-import UserRecord from "UserRecord" /* 1407 */;
+// Module 14053 (SubscriptionGroupMemberRecord)
+import Record from "Record" /* 1409 */;
+import UserRecord from "UserRecord" /* 1408 */;
 import size from "module_2" /* 2 */;
 
 const SubscriptionMemberTypes = { PRIMARY: 1, [1]: "PRIMARY", MEMBER: 2, [2]: "MEMBER" };

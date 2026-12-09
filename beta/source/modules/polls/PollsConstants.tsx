@@ -1,10 +1,10 @@
-// Module ID: 12300
-// Function ID: 12301
+// Module ID: 8390
+// Function ID: 8391
 // Name: PollsConstants
-// Dependencies: [1228, 2]
+// Dependencies: [1229, 2]
 
-// Module 12300 (PollsConstants)
-import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1228 */;
+// Module 8390 (PollsConstants)
+import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1229 */;
 import size from "module_2" /* 2 */;
 
 const items = [, ];

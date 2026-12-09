@@ -1,9 +1,9 @@
-// Module ID: 18488
-// Function ID: 18489
+// Module ID: 18860
+// Function ID: 18861
 // Name: OnboardingHomeConstants
 // Dependencies: [2]
 
-// Module 18488 (OnboardingHomeConstants)
+// Module 18860 (OnboardingHomeConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_onboarding_home/native/OnboardingHomeConstants.tsx");

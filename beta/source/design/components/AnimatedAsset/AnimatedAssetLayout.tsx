@@ -1,13 +1,13 @@
-// Module ID: 17544
-// Function ID: 17545
+// Module ID: 17904
+// Function ID: 17905
 // Name: AnimatedAssetLayout
 // Dependencies: [2]
 // Exports: getAnimatedAssetLayout, getMediaWidthScale
 
-// Module 17544 (AnimatedAssetLayout)
+// Module 17904 (AnimatedAssetLayout)
 import size_mod from "module_2" /* 2 */;
 
-function getAnimatedAssetBox(padColor) {
+function getAnimatedAssetBox(usePlainPoster) {
   let aspectRatio;
   let asset;
   let height;
@@ -18,7 +18,7 @@ function getAnimatedAssetBox(padColor) {
   let tmp10;
   let tmp7;
   let width;
-  ({ asset, width, height, aspectRatio, measured } = padColor);
+  ({ asset, width, height, aspectRatio, measured } = usePlainPoster);
   let tmp;
   if (null != measured) {
     if (measured.width > 0) {
@@ -308,10 +308,10 @@ export function getAnimatedAssetLayout(padColor) {
   }
 }
 export { getAnimatedAssetBox };
-export function getMediaWidthScale(arg0, width, arg2) {
+export function getMediaWidthScale(ratio, asset, fit) {
   let tmp2;
-  const result = width.width / width.height / arg0;
-  if ("crop" === arg2) {
+  const result = asset.width / asset.height / ratio;
+  if ("crop" === fit) {
     tmp2 = result < 1;
   } else {
     tmp2 = result >= 1;

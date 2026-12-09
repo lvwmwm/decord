@@ -1,17 +1,17 @@
-// Module ID: 14223
-// Function ID: 14224
+// Module ID: 14694
+// Function ID: 14695
 // Name: MediaViewerItem
-// Dependencies: [32, 19, 17, 21, 1380, 5286, 14224, 14225, 8868, 8867, 12275, 8863, 5361, 14226, 10209, 2]
+// Dependencies: [32, 19, 17, 21, 1381, 5773, 14695, 14696, 8844, 8843, 11975, 8839, 6967, 14697, 14183, 2]
 
-// Module 14223 (MediaViewerItem)
+// Module 14694 (MediaViewerItem)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5361 */;
-import useMediaViewerSources from "useMediaViewerSources" /* 8863 */;
-import useEntranceAnimation from "useEntranceAnimation" /* 14225 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6967 */;
+import useMediaViewerSources from "useMediaViewerSources" /* 8839 */;
+import useEntranceAnimation from "useEntranceAnimation" /* 14696 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size_mod from "module_2" /* 2 */;
 
 const ScrollView = react_native.ScrollView;
@@ -205,7 +205,7 @@ const memoResult = react.memo(function MediaViewerItem(index) {
     }
     const maxDistanceResult = maxDistance(num2);
     const onStartResult = maxDistanceResult.onStart(callback5);
-    const Gesture2 = tmp(5361).Gesture;
+    const Gesture2 = tmp(6967).Gesture;
     const TapResult1 = Gesture2.Tap();
     const runOnJSResult1 = TapResult1.runOnJS(true);
     const enabledResult1 = runOnJSResult1.enabled(!mediaItemHasSpoiler);
@@ -218,7 +218,7 @@ const memoResult = react.memo(function MediaViewerItem(index) {
     }
     const maxDistance2Result = maxDistance2(num3);
     const onStartResult1 = maxDistance2Result.onStart(callback4);
-    const Gesture3 = tmp(5361).Gesture;
+    const Gesture3 = tmp(6967).Gesture;
     const TapResult2 = Gesture3.Tap();
     let tmp9 = tmp3;
     const enabled = TapResult2.runOnJS(true).enabled;
@@ -235,14 +235,14 @@ const memoResult = react.memo(function MediaViewerItem(index) {
     }
     const maxDistance3Result = maxDistance3(num);
     const onStartResult2 = maxDistance3Result.onStart(callback6);
-    const Gesture4 = tmp(5361).Gesture;
+    const Gesture4 = tmp(6967).Gesture;
     const ExclusiveResult = Gesture4.Exclusive(onStartResult2, onStartResult, onStartResult1);
-    const Gesture5 = tmp(5361).Gesture;
+    const Gesture5 = tmp(6967).Gesture;
     const LongPressResult = Gesture5.LongPress();
     const runOnJSResult3 = LongPressResult.runOnJS(true);
     const enabledResult3 = runOnJSResult3.enabled(!mediaItemHasSpoiler);
     const onStartResult3 = enabledResult3.onStart(callback3);
-    const Gesture6 = tmp(5361).Gesture;
+    const Gesture6 = tmp(6967).Gesture;
     return Gesture6.Simultaneous(ExclusiveResult, onStartResult3, panGesture);
   }, items6);
   ref3 = obj.useRef(false);

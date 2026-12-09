@@ -1,14 +1,14 @@
-// Module ID: 7206
-// Function ID: 7207
+// Module ID: 6750
+// Function ID: 6751
 // Name: ForumWarningIcon
-// Dependencies: [19, 21, 575, 5787, 7176, 2]
+// Dependencies: [19, 21, 575, 5903, 6720, 2]
 // Exports: ForumWarningIcon
 
-// Module 7206 (ForumWarningIcon)
+// Module 6750 (ForumWarningIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5787 */;
-import AssetRegistry from "AssetRegistry" /* 7176 */;
+import BaseIconImage2 from "BaseIconImage" /* 5903 */;
+import AssetRegistry from "AssetRegistry" /* 6720 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

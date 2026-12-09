@@ -1,11 +1,11 @@
-// Module ID: 9234
-// Function ID: 9235
+// Module ID: 9573
+// Function ID: 9574
 // Name: payment_modal_banner
-// Dependencies: [32, 1197, 9227, 2]
+// Dependencies: [32, 1198, 9566, 2]
 
-// Module 9234 (payment_modal_banner)
-import _mod1197 from "module_1197" /* 1197 */;
-import localized_string from "localized_string" /* 9227 */;
+// Module 9573 (payment_modal_banner)
+import _mod1198 from "module_1198" /* 1198 */;
+import localized_string from "localized_string" /* 9566 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -21,7 +21,7 @@ const T3 = function T() {
   return items;
 };
 const PaymentModalBannerGradient = { UNSPECIFIED: 0, [0]: "UNSPECIFIED", BLURPLE: 1, [1]: "BLURPLE", NITRO_PINK: 2, [2]: "NITRO_PINK" };
-const MessageType = _mod1197.MessageType;
+const MessageType = _mod1198.MessageType;
 class PaymentModalBanner$Type extends MessageType {
   constructor() {
     let items = [{ no: 1, name: "asset_url", kind: "scalar", T: 9 }, { no: 2, name: "header", kind: "scalar", T: 9 }, { no: 3, name: "body", kind: "scalar", T: 9 }, { no: 4, name: "header_localized", kind: "message", T: T2 }, , ];
@@ -40,9 +40,9 @@ class PaymentModalBanner$Type extends MessageType {
     const obj = { assetUrl: "", header: "", body: "", gradient: 0 };
     const _Object = Object;
     const obj2 = { enumerable: false, value: this };
-    _Object.defineProperty(obj, _mod1197.MESSAGE_TYPE, obj2);
+    _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, obj2);
     if (undefined !== partialSettings) {
-      const tmpResult = _mod1197;
+      const tmpResult = _mod1198;
       const result = tmpResult.reflectionMergePartial(this, obj, partialSettings);
     }
     return obj;
@@ -91,7 +91,7 @@ class PaymentModalBanner$Type extends MessageType {
             let skipResult = pos.skip(tmp6);
             if (false !== onRead) {
               if (true === onRead) {
-                onRead = _mod1197.UnknownFieldHandler.onRead;
+                onRead = _mod1198.UnknownFieldHandler.onRead;
               }
               let onReadResult = onRead(self.typeName, obj, tmp5, tmp6, skipResult);
             }
@@ -103,22 +103,22 @@ class PaymentModalBanner$Type extends MessageType {
   }
   internalBinaryWrite(assetUrl, tag, writeUnknownFields) {
     if ("" !== assetUrl.assetUrl) {
-      const tagResult = tag.tag(1, _mod1197.WireType.LengthDelimited);
+      const tagResult = tag.tag(1, _mod1198.WireType.LengthDelimited);
       tagResult.string(assetUrl.assetUrl);
     }
     if ("" !== assetUrl.header) {
-      const tagResult1 = tag.tag(2, _mod1197.WireType.LengthDelimited);
+      const tagResult1 = tag.tag(2, _mod1198.WireType.LengthDelimited);
       tagResult1.string(assetUrl.header);
     }
     if ("" !== assetUrl.body) {
-      const tagResult2 = tag.tag(3, _mod1197.WireType.LengthDelimited);
+      const tagResult2 = tag.tag(3, _mod1198.WireType.LengthDelimited);
       tagResult2.string(assetUrl.body);
     }
     if (assetUrl.headerLocalized) {
       const LocalizedString = localized_string.LocalizedString;
       internalBinaryWrite = LocalizedString.internalBinaryWrite;
       const headerLocalized = assetUrl.headerLocalized;
-      const tagResult3 = tag.tag(4, _mod1197.WireType.LengthDelimited);
+      const tagResult3 = tag.tag(4, _mod1198.WireType.LengthDelimited);
       const internalBinaryWriteResult = internalBinaryWrite(headerLocalized, tagResult3.fork(), writeUnknownFields);
       const joined = internalBinaryWriteResult.join();
     }
@@ -126,18 +126,18 @@ class PaymentModalBanner$Type extends MessageType {
       const LocalizedString2 = localized_string.LocalizedString;
       internalBinaryWrite2 = LocalizedString2.internalBinaryWrite;
       const bodyLocalized = assetUrl.bodyLocalized;
-      const tagResult4 = tag.tag(5, _mod1197.WireType.LengthDelimited);
+      const tagResult4 = tag.tag(5, _mod1198.WireType.LengthDelimited);
       const internalBinaryWrite2Result = internalBinaryWrite2(bodyLocalized, tagResult4.fork(), writeUnknownFields);
       const joined1 = internalBinaryWrite2Result.join();
     }
     if (0 !== assetUrl.gradient) {
-      const tagResult5 = tag.tag(6, _mod1197.WireType.Varint);
+      const tagResult5 = tag.tag(6, _mod1198.WireType.Varint);
       tagResult5.int32(assetUrl.gradient);
     }
     let onWrite = writeUnknownFields.writeUnknownFields;
     if (false !== onWrite) {
       if (1 == onWrite) {
-        onWrite = _mod1197.UnknownFieldHandler.onWrite;
+        onWrite = _mod1198.UnknownFieldHandler.onWrite;
       }
       const self = this;
       onWrite(this.typeName, assetUrl, tag);

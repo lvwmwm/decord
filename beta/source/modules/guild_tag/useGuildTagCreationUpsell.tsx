@@ -1,27 +1,27 @@
-// Module ID: 14377
-// Function ID: 14378
+// Module ID: 14553
+// Function ID: 14554
 // Name: useGuildTagCreationUpsell
-// Dependencies: [19, 4972, 5033, 1388, 2176, 2180, 14378, 504, 12, 8637, 13568, 2110, 5864, 2]
+// Dependencies: [19, 5057, 5118, 1389, 2180, 2184, 14554, 504, 12, 8645, 13425, 2113, 5939, 2]
 // Exports: useGuildTagCreationUpsell
 
-// Module 14377 (useGuildTagCreationUpsell)
+// Module 14553 (useGuildTagCreationUpsell)
 import _modDef12 from "module_12" /* 12 */;
 import get_initialized from "get initialized" /* 504 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2110 */;
-import ServerTagUpsellOnProfileExperimentDefault from "ServerTagUpsellOnProfileExperiment" /* 14378 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
+import ServerTagUpsellOnProfileExperimentDefault from "ServerTagUpsellOnProfileExperiment" /* 14554 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4972 */;
-import PermissionStore from "PermissionStore" /* 5033 */;
-import UserStore from "UserStore" /* 1388 */;
-import BillingInfoStore from "BillingInfoStore" /* 2176 */;
-import SubscriptionStore from "SubscriptionStore" /* 2180 */;
+import GuildStore from "GuildStore" /* 5057 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
+import UserStore from "UserStore" /* 1389 */;
+import BillingInfoStore from "BillingInfoStore" /* 2180 */;
+import SubscriptionStore from "SubscriptionStore" /* 2184 */;
 import size from "module_2" /* 2 */;
 
 let guildsArray;
 
 let result = size.fileFinishedImporting("modules/guild_tag/useGuildTagCreationUpsell.tsx");
 
-export function useGuildTagCreationUpsell(GuildProfileCreateTagUpsell, arg1) {
+export function useGuildTagCreationUpsell(GuildProfileCreateTagUpsell_str, arg1) {
   let combined;
   let tmp = arg1;
   if (arg1 === undefined) {
@@ -92,9 +92,9 @@ export function useGuildTagCreationUpsell(GuildProfileCreateTagUpsell, arg1) {
   if (!tmp6) {
     const _HermesInternal = HermesInternal;
     let str = "-Disabled";
-    combined = "" + GuildProfileCreateTagUpsell + "-Disabled";
+    combined = "" + GuildProfileCreateTagUpsell_str + "-Disabled";
   } else {
-    combined = GuildProfileCreateTagUpsell;
+    combined = GuildProfileCreateTagUpsell_str;
   }
   const config = useConfig({ location: combined });
   let enabled = config.enabled;

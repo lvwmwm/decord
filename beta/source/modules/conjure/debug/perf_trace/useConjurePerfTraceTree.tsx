@@ -1,11 +1,12 @@
-// Module ID: 18971
-// Function ID: 18972
+// Module ID: 19332
+// Function ID: 19333
 // Name: useConjurePerfTraceTree
-// Dependencies: [32, 19, 7775, 2]
+// Dependencies: [32, 19, 7820, 19329, 2]
 // Exports: default
 
-// Module 18971 (useConjurePerfTraceTree)
-import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7775 */;
+// Module 19332 (useConjurePerfTraceTree)
+import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7820 */;
+import ConjurePerfTraceCategories from "ConjurePerfTraceCategories" /* 19329 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -30,8 +31,10 @@ export default function useConjurePerfTraceTree(arg0) {
   const memo = react.useMemo(() => {
     let perfTraceTreeResult = null;
     if (null != closure_0) {
-      obj = ConjurePerfTraceLayout;
-      perfTraceTreeResult = obj.perfTraceTree(tmp);
+      const perfTraceTree = ConjurePerfTraceLayout.perfTraceTree;
+      ConjurePerfTraceLayout;
+      obj = ConjurePerfTraceCategories;
+      perfTraceTreeResult = perfTraceTree(tmp, obj.perfTraceCategorySet(tmp));
     }
     return perfTraceTreeResult;
   }, items);

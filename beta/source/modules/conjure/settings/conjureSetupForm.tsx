@@ -1,14 +1,14 @@
-// Module ID: 18589
-// Function ID: 18590
+// Module ID: 18954
+// Function ID: 18955
 // Name: conjureSetupForm
-// Dependencies: [18587, 14819, 1112, 4284, 2]
+// Dependencies: [18952, 15084, 1113, 4338, 2]
 // Exports: conjureSettingDraftError, conjureSetupFieldErrorText, conjureSetupItems, conjureSetupNeededText, conjureSetupStatusText, conjureSetupTitle
 
-// Module 18589 (conjureSetupForm)
-import intl5 from "intl" /* 1112 */;
-import _modDef4284 from "module_4284" /* 4284 */;
-import conjureSettingValues from "conjureSettingValues" /* 14819 */;
-import conjureSettingsRequest from "conjureSettingsRequest" /* 18587 */;
+// Module 18954 (conjureSetupForm)
+import intl5 from "intl" /* 1113 */;
+import _modDef4338 from "module_4338" /* 4338 */;
+import conjureSettingValues from "conjureSettingValues" /* 15084 */;
+import conjureSettingsRequest from "conjureSettingsRequest" /* 18952 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/conjure/settings/conjureSetupForm.tsx");
@@ -18,7 +18,7 @@ export function conjureSetupItems(found1, stateFromStores, arg2) {
   let closure_1 = arg2;
   return found1.flatMap((key) => {
     let label;
-    let tmpResult6;
+    let tmpResult4;
     const obj = conjureSettingsRequest;
     const result = obj.conjureSettingsRequestEntry(key, stateFromStores);
     const tmp3 = stateFromStores;
@@ -46,31 +46,28 @@ export function conjureSetupItems(found1, stateFromStores, arg2) {
       return items;
     } else {
       const def2 = result.def;
-      const values = closure_1.values;
-      const tmpResult = conjureSettingValues;
-      const tmp11 = values[tmpResult.conjureSettingDraftKey(tmpResult, def2, closure_1.serverId)];
       let result1;
-      if (undefined !== tmp11) {
-        const tmpResult4 = conjureSettingValues;
-        result1 = tmpResult4.conjureSettingSubmitValue(def2, tmp11);
+      if (undefined !== closure_1.values[key]) {
+        const tmpResult = conjureSettingValues;
+        result1 = tmpResult.conjureSettingSubmitValue(def2, tmp11);
       }
       if (undefined === result1) {
-        const tmpResult5 = conjureSettingValues;
-        result1 = tmpResult5.conjureSettingAnyStoredValue(tmp3, def2);
+        const tmpResult3 = conjureSettingValues;
+        result1 = tmpResult3.conjureSettingFilledValue(tmp3, def2);
       }
-      const obj3 = { key, label: def2.label, filled: null != result1 && "" !== result1, needed: tmpResult6.conjureSettingsEntryRequired(result) && !(null != result1 && "" !== result1) };
-      tmpResult6 = conjureSettingsRequest;
+      const obj3 = { key, label: def2.label, filled: null != result1 && "" !== result1, needed: tmpResult4.conjureSettingsEntryRequired(result) && !(null != result1 && "" !== result1) };
+      tmpResult4 = conjureSettingsRequest;
       const items1 = [obj3];
-      tmpResult6.conjureSettingsEntryRequired(result) && !(null != result1 && "" !== result1);
+      tmpResult4.conjureSettingsEntryRequired(result) && !(null != result1 && "" !== result1);
       return items1;
     }
   });
 }
-export function conjureSettingDraftError(type, values) {
+export function conjureSettingDraftError(type, arg1) {
   if ("number" === type.type) {
-    if (undefined !== values) {
+    if (undefined !== arg1) {
       const obj3 = conjureSettingValues;
-      const result = obj3.conjureSettingSubmitValue(type, values);
+      const result = obj3.conjureSettingSubmitValue(type, arg1);
       let tmp2 = null;
       if (null !== result) {
         let obj2;
@@ -110,11 +107,11 @@ export function conjureSetupTitle(name) {
   }
   if ("" === str) {
     const intl2 = intl5.intl;
-    stringResult = intl2.string(_modDef4284.AP0svk);
+    stringResult = intl2.string(_modDef4338.AP0svk);
   } else {
     const intl = intl5.intl;
     const obj = { name: str };
-    stringResult = intl.formatToPlainString(_modDef4284.x1ppJb, obj);
+    stringResult = intl.formatToPlainString(_modDef4338.x1ppJb, obj);
   }
   return stringResult;
 }
@@ -124,7 +121,7 @@ export function conjureSetupNeededText(join) {
   if (join.length > 2) {
     const intl = intl5.intl;
     const obj = { count: join.length };
-    formatToPlainStringResult = intl.formatToPlainString(_modDef4284.GCBZ4y, obj);
+    formatToPlainStringResult = intl.formatToPlainString(_modDef4338.GCBZ4y, obj);
   } else {
     formatToPlainStringResult = join.join(", ");
   }
@@ -139,7 +136,7 @@ export function conjureSetupStatusText(conjureSetupItemsResult) {
       stringResult = null;
       if (conjureSetupItemsResult.every((filled) => filled.filled)) {
         const intl4 = intl5.intl;
-        stringResult = intl4.string(_modDef4284["7dCuuy"]);
+        stringResult = intl4.string(_modDef4338["7dCuuy"]);
       }
     }
     formatToPlainStringResult1 = stringResult;
@@ -147,14 +144,14 @@ export function conjureSetupStatusText(conjureSetupItemsResult) {
     let formatToPlainStringResult;
     const intl2 = intl5.intl;
     const formatToPlainString = intl2.formatToPlainString;
-    const LqdG9C = _modDef4284.LqdG9C;
+    const LqdG9C = _modDef4338.LqdG9C;
     const mapped = found.map((label) => label.label);
     const tmp5 = require;
     const tmp7 = importDefault;
     if (mapped.length > 2) {
-      const intl3 = tmp5(1112).intl;
+      const intl3 = tmp5(1113).intl;
       const obj = { count: mapped.length };
-      formatToPlainStringResult = intl3.formatToPlainString(tmp7(4284).GCBZ4y, obj);
+      formatToPlainStringResult = intl3.formatToPlainString(tmp7(4338).GCBZ4y, obj);
     } else {
       formatToPlainStringResult = mapped.join(", ");
     }
@@ -164,7 +161,7 @@ export function conjureSetupStatusText(conjureSetupItemsResult) {
     formatToPlainStringResult1 = null;
     if (conjureSetupItemsResult.length > 1) {
       const intl = intl5.intl;
-      formatToPlainStringResult1 = intl.string(_modDef4284.t5po6q);
+      formatToPlainStringResult1 = intl.string(_modDef4338.t5po6q);
     }
   }
   return formatToPlainStringResult1;
@@ -172,5 +169,5 @@ export function conjureSetupStatusText(conjureSetupItemsResult) {
 export function conjureSetupFieldErrorText(label, draftErrorOfResult) {
   const intl = intl5.intl;
   const obj = { label, error: draftErrorOfResult };
-  return intl.formatToPlainString(_modDef4284.fsStRX, obj);
+  return intl.formatToPlainString(_modDef4338.fsStRX, obj);
 }

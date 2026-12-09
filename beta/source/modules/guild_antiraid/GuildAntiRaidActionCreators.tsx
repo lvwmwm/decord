@@ -1,19 +1,19 @@
-// Module ID: 12550
-// Function ID: 12551
+// Module ID: 12395
+// Function ID: 12396
 // Name: GuildAntiRaidActionCreators
-// Dependencies: [5, 4972, 10657, 1071, 1257, 6071, 8632, 2170, 1286, 10691, 2]
+// Dependencies: [5, 5057, 8471, 1071, 1258, 5567, 9175, 2174, 1287, 10851, 2]
 // Exports: handleReportRaid, handleResolveRaid, setGuildIncidentActions, setGuildRaidAlerts, trackReportRaidViewed
 
-// Module 12550 (GuildAntiRaidActionCreators)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import _modDef2170 from "module_2170" /* 2170 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6071 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 8632 */;
-import GuildAntiRaidConstants from "GuildAntiRaidConstants" /* 10657 */;
-import getGuildSafetyAlertsChannelIdDefault from "getGuildSafetyAlertsChannelId" /* 10691 */;
+// Module 12395 (GuildAntiRaidActionCreators)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import _modDef2174 from "module_2174" /* 2174 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5567 */;
+import GuildAntiRaidConstants from "GuildAntiRaidConstants" /* 8471 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9175 */;
+import getGuildSafetyAlertsChannelIdDefault from "getGuildSafetyAlertsChannelId" /* 10851 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 4972 */;
+import GuildStore from "GuildStore" /* 5057 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -116,7 +116,7 @@ obj = function _setGuildIncidentActions() {
     }
     let toISOStringResult = null;
     if (tmp4) {
-      const obj3 = _modDef2170();
+      const obj3 = _modDef2174();
       const addResult = obj3.add(closure_4, "hours");
       toISOStringResult = addResult.toISOString();
     }

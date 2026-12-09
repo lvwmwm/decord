@@ -1,16 +1,16 @@
-// Module ID: 13758
-// Function ID: 13759
+// Module ID: 13623
+// Function ID: 13624
 // Name: SkipHeaderButton
-// Dependencies: [19, 21, 5101, 575, 1112, 9062, 2]
+// Dependencies: [19, 21, 5186, 575, 1113, 9013, 2]
 // Exports: default
 
-// Module 13758 (SkipHeaderButton)
+// Module 13623 (SkipHeaderButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1112 */;
-import HeaderShared from "HeaderShared" /* 9062 */;
+import intl2 from "intl" /* 1113 */;
+import HeaderShared from "HeaderShared" /* 9013 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

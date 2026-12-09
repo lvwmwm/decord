@@ -1,16 +1,16 @@
-// Module ID: 16932
-// Function ID: 16933
+// Module ID: 17290
+// Function ID: 17291
 // Name: InputModeSetting
-// Dependencies: [2133, 9614, 5913, 504, 1112, 12030, 10454, 2]
+// Dependencies: [2136, 8417, 5398, 504, 1113, 11776, 14360, 2]
 
-// Module 16932 (InputModeSetting)
+// Module 17290 (InputModeSetting)
 import get_initialized from "get initialized" /* 504 */;
-import intl3 from "intl" /* 1112 */;
-import Constants from "Constants" /* 5913 */;
-import SettingsConstants from "SettingsConstants" /* 9614 */;
-import UserSettingsVoiceInputOptions from "UserSettingsVoiceInputOptions" /* 10454 */;
-import MediaEngineStore from "MediaEngineStore" /* 2133 */;
-import SettingBuilders from "SettingBuilders" /* 12030 */;
+import intl3 from "intl" /* 1113 */;
+import Constants from "Constants" /* 5398 */;
+import SettingsConstants from "SettingsConstants" /* 8417 */;
+import UserSettingsVoiceInputOptions from "UserSettingsVoiceInputOptions" /* 14360 */;
+import MediaEngineStore from "MediaEngineStore" /* 2136 */;
+import SettingBuilders from "SettingBuilders" /* 11776 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;
@@ -27,11 +27,11 @@ let obj = {
     const items = [MediaEngineStore];
     const obj = get_initialized;
     if (obj.useStateFromStores(items, () => mode.getMode()) === InputModes.PUSH_TO_TALK) {
-      const intl2 = tmp(1112).intl;
-      stringResult = intl2.string(tmp(1112).t.Q8gkVL);
+      const intl2 = tmp(1113).intl;
+      stringResult = intl2.string(tmp(1113).t.Q8gkVL);
     } else {
-      const intl = tmp(1112).intl;
-      stringResult = intl.string(tmp(1112).t.cHCEOJ);
+      const intl = tmp(1113).intl;
+      stringResult = intl.string(tmp(1113).t.cHCEOJ);
     }
     return stringResult;
   },

@@ -1,8 +1,8 @@
-// Module ID: 17970
-// Function ID: 17971
+// Module ID: 18322
+// Function ID: 18323
 // Dependencies: [2]
 
-// Module 17970
+// Module 18322
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/powerups/file-upload-static-2x.png.js");

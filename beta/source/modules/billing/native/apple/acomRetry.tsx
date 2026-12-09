@@ -1,24 +1,23 @@
-// Module ID: 9368
-// Function ID: 9369
+// Module ID: 10231
+// Function ID: 10232
 // Name: acomRetry
-// Dependencies: [5, 502, 9364, 559, 1480, 4945, 2]
+// Dependencies: [5, 10227, 10232, 2]
 // Exports: retryACOMRequest
 
-// Module 9368 (acomRetry)
-import BackoffDefault from "Backoff" /* 559 */;
-import ErrorUtilsAll from "ErrorUtils" /* 9364 */;
+// Module 10231 (acomRetry)
+import ErrorUtilsAll from "ErrorUtils" /* 10227 */;
+import networkAwareRetryDefault from "networkAwareRetry" /* 10232 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 
-let c6, c7;
+let c5, c6, constants, importDefault;
 
 function parseACOMErrorCode(message) {
-  obj = ErrorUtilsAll;
+  const obj = ErrorUtilsAll;
   const underlyingIOSError = obj.getUnderlyingIOSError(message);
   let match = null;
   if (null != underlyingIOSError) {
-    match = re7.exec(underlyingIOSError);
+    match = re5.exec(underlyingIOSError);
   }
   if (null != match) {
     const _Number2 = Number;
@@ -27,7 +26,7 @@ function parseACOMErrorCode(message) {
     const _Error = Error;
     let match1 = null;
     if (message instanceof Error) {
-      match1 = re7.exec(message.message);
+      match1 = re5.exec(message.message);
     }
     let NumberResult = null;
     if (null != match1) {
@@ -37,17 +36,60 @@ function parseACOMErrorCode(message) {
     return NumberResult;
   }
 }
-function isRetryableACOMCode(arg0) {
-  return arg0 === constants.GENERAL_INTERNAL_RETRYABLE || arg0 === constants.RATE_LIMIT_EXCEEDED;
-}
-let obj = function _retryACOMRequest() {
-  let id;
-  obj = _asyncToGenerator(async function(arg0, value) {
-    let closure_2;
-    let obj11;
-    let closure_0 = arg0;
-    if (c7 === 2) {
-      c7 = 3;
+let closure_4 = { REPEATED_REQUEST_REFERENCE_ID: 4000097, [4000097]: "REPEATED_REQUEST_REFERENCE_ID", RATE_LIMIT_EXCEEDED: 4290000, [4290000]: "RATE_LIMIT_EXCEEDED", GENERAL_INTERNAL_RETRYABLE: 5000001, [5000001]: "GENERAL_INTERNAL_RETRYABLE" };
+const re5 = /code:\s*(\d{7})(?!\d)/;
+const result = size.fileFinishedImporting("modules/billing/native/apple/acomRetry.tsx");
+
+export { parseACOMErrorCode };
+export function retryACOMRequest(arg0) {
+  let closure_0;
+  importDefault = arg0;
+  let closure_1 = Date.now() + 60000;
+  const tmp = networkAwareRetryDefault;
+  const range = {
+    maxAttempts: 3,
+    min: 500,
+    max: 4000,
+    isRetryable(message) {
+      let NumberResult;
+      const obj = ErrorUtilsAll;
+      const underlyingIOSError = obj.getUnderlyingIOSError(message);
+      let match = null;
+      if (null != underlyingIOSError) {
+        match = re5.exec(underlyingIOSError);
+      }
+      if (null != match) {
+        const _Number2 = Number;
+        NumberResult = Number(match[1]);
+      } else {
+        const _Error = Error;
+        let match1 = null;
+        if (message instanceof Error) {
+          match1 = re5.exec(message.message);
+        }
+        NumberResult = null;
+        if (null != match1) {
+          const _Number = Number;
+          NumberResult = Number(match1[1]);
+        }
+      }
+      let tmp9 = NumberResult === constants.GENERAL_INTERNAL_RETRYABLE || NumberResult === constants.RATE_LIMIT_EXCEEDED;
+      if (tmp9) {
+        const _Date = Date;
+        tmp9 = Date.now() < closure_1;
+      }
+      return tmp9;
+    },
+    onlineTimeoutMs() {
+      return closure_1 - Date.now();
+    },
+    onUserChange: "throwLastError"
+  };
+  return tmp(_asyncToGenerator(async (arg0, value) => {
+    let error;
+    let v3;
+    if (c6 === 2) {
+      c6 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
     } else if (tmp3 === 3) {
       if (arg0 === 1) {
@@ -59,139 +101,63 @@ let obj = function _retryACOMRequest() {
         return { value: "JSON", done: null };
       }
     } else {
-      let c4;
-      let closure_5;
+      let c3;
       try {
-        let id2;
-        let closure_3;
-        let closure_4;
-        let error;
-        c7 = 2;
-        if (0 === c6) {
+        let obj4;
+        c6 = 2;
+        if (0 === c5) {
           if (arg0 === 1) {
-            c7 = 3;
+            c6 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c7 = 3;
+            c6 = 3;
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            closure_5 = undefined;
-            const self5 = this;
-            const self6 = this;
-            const tmp59 = new BackoffDefault(500, 4000);
-            let closure_1 = tmp59;
-            id2 = id.getId();
-            const _Date3 = Date;
-            closure_3 = Date.now() + 60000;
-            closure_4 = 1;
-            if (closure_4 > 3) {
-              const _Error = Error;
-              const self3 = this;
-              const self4 = this;
-              error = new Error("Unreachable code in retryACOMRequest");
-              throw error;
-            }
-          }
-        } else if (1 === c6) {
-          c4 = 0;
-          error = closure_5;
-          closure_5 = closure_131_8(error);
-          if (closure_5 === closure_131_6.REPEATED_REQUEST_REFERENCE_ID) {
-            const obj4 = { kind: "already_applied", error };
-            c7 = 3;
-            const obj5 = { value: obj4, done: true };
+            let closure_2 = tmp;
+            closure_1 = tmp4;
+            c3 = 1;
+            obj4 = { kind: "completed" };
+            c5 = 2;
+            c6 = 1;
+            const obj5 = { value: error(), done: false };
             return obj5;
-          } else {
-            if (closure_131_9(closure_5)) {
-              if (3 !== closure_4) {
-                const _Date = Date;
-                if (Date.now() < closure_3) {
-                  const self = this;
-                  const self2 = this;
-                  const promise = new Promise((arg0) => obj11.fail(arg0));
-                  c6 = 3;
-                  c7 = 1;
-                  const obj6 = { value: promise, done: false };
-                  return obj6;
-                }
-              }
-            }
-            throw error;
           }
-        } else if (2 === c6) {
-          if (arg0 === 1) {
-            c7 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c4 = 0;
-            c7 = 3;
-            const obj7 = { value, done: true };
+        } else if (1 === c5) {
+          c3 = 0;
+          error = constants;
+          if (c6(error) === constants.REPEATED_REQUEST_REFERENCE_ID) {
+            const obj6 = { kind: "already_applied", error };
+            c6 = 3;
+            const obj7 = { value: obj6, done: true };
             return obj7;
           } else {
-            obj11.value = value;
-            c4 = 0;
-            c7 = 3;
-            const obj8 = { value: obj11, done: true };
-            return obj8;
-          }
-        } else if (3 === c6) {
-          if (arg0 === 1) {
-            c7 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c7 = 3;
-            const obj9 = { value, done: true };
-            return obj9;
-          } else {
-            const items = [, ];
-            const obj13 = closure_131_1(closure_131_3[4]);
-            items[0] = obj13.awaitOnline();
-            const _Math = Math;
-            const _Date2 = Date;
-            const obj14 = closure_131_0(closure_131_3[5]);
-            items[1] = obj14.timeoutPromise(Math.max(0, closure_3 - Date.now()));
-            c6 = 4;
-            c7 = 1;
-            const obj10 = { value: race(items), done: false };
-            return obj10;
+            throw error;
           }
         } else if (arg0 === 1) {
-          c7 = 3;
+          c6 = 3;
           throw value;
         } else if (arg0 === 2) {
-          c7 = 3;
-          obj = { value, done: true };
+          c3 = 0;
+          c6 = 3;
+          const obj8 = { value, done: true };
+          return obj8;
+        } else {
+          obj4.value = value;
+          c3 = 0;
+          c6 = 3;
+          const obj = { value: obj4, done: true };
           return obj;
-        } else if (id2 !== closure_131_5.getId()) {
-          throw error;
-        } else {
-          closure_4 = closure_4 + 1;
         }
-        c4 = 1;
-        obj11 = { kind: "completed" };
-        c6 = 2;
-        c7 = 1;
-        const obj12 = { value: closure_0(), done: false };
-        return obj12;
-      } catch (tmp38) {
-        closure_5 = tmp38;
-        if (0 === c4) {
-          c7 = 3;
-          throw tmp38;
+      } catch (tmp19) {
+        constants = tmp19;
+        if (0 === c3) {
+          c6 = 3;
+          throw tmp19;
         } else {
-          c6 = 1;
+          c5 = 1;
         }
       }
     }
-  });
-  return obj(...arguments);
-};
-const constants = { REPEATED_REQUEST_REFERENCE_ID: 4000097, [4000097]: "REPEATED_REQUEST_REFERENCE_ID", RATE_LIMIT_EXCEEDED: 4290000, [4290000]: "RATE_LIMIT_EXCEEDED", GENERAL_INTERNAL_RETRYABLE: 5000001, [5000001]: "GENERAL_INTERNAL_RETRYABLE" };
-const re7 = /code:\s*(\d{7})(?!\d)/;
-const result = size.fileFinishedImporting("modules/billing/native/apple/acomRetry.tsx");
-
-export { parseACOMErrorCode };
-export function retryACOMRequest() {
-  return obj(...arguments);
+  }), range);
 }

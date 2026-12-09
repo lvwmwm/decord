@@ -1,22 +1,22 @@
-// Module ID: 7687
-// Function ID: 7688
+// Module ID: 7718
+// Function ID: 7719
 // Name: ThreadMemberListStore
-// Dependencies: [32, 4950, 5013, 7688, 6072, 7712, 1388, 1071, 12, 11, 5038, 5157, 1256, 504, 572, 2]
+// Dependencies: [32, 5035, 5098, 7719, 5569, 7744, 1389, 1071, 12, 11, 5123, 5242, 1257, 504, 572, 2]
 
-// Module 7687 (ThreadMemberListStore)
+// Module 7718 (ThreadMemberListStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5038 */;
-import UserUtilsDefault from "UserUtils" /* 5157 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5123 */;
+import UserUtilsDefault from "UserUtils" /* 5242 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import GuildMemberStore from "GuildMemberStore" /* 5013 */;
-import GuildSubscriptionsStore from "GuildSubscriptionsStore" /* 7688 */;
-import PresenceStore from "PresenceStore" /* 6072 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7712 */;
-import UserStore from "UserStore" /* 1388 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import GuildSubscriptionsStore from "GuildSubscriptionsStore" /* 7719 */;
+import PresenceStore from "PresenceStore" /* 5569 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7744 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

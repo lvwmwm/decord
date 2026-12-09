@@ -1,16 +1,16 @@
-// Module ID: 2191
-// Function ID: 2192
+// Module ID: 2196
+// Function ID: 2197
 // Name: IntlLoaderStore
-// Dependencies: [5, 2028, 1259, 1112, 2192, 1152, 4851, 4882, 2170, 1243, 2]
+// Dependencies: [5, 2031, 1260, 1113, 2197, 1153, 4935, 4966, 2174, 1244, 2]
 // Exports: setAppLocale, subscribeToIntlLoadingSuccess, useLocaleData
 
-// Module 2191 (IntlLoaderStore)
-import intl2 from "intl" /* 1112 */;
-import formatjs from "formatjs" /* 4851 */;
-import moment from "moment" /* 4882 */;
+// Module 2196 (IntlLoaderStore)
+import intl2 from "intl" /* 1113 */;
+import formatjs from "formatjs" /* 4935 */;
+import moment from "moment" /* 4966 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import module_2028 from "module_2028" /* 2028 */;
-import module_1259 from "module_1259" /* 1259 */;
+import module_2031 from "module_2031" /* 2031 */;
+import module_1260 from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
 
 let c0, c2, c3, c4, state;
@@ -330,14 +330,14 @@ obj = function _setMomentLocale() {
   });
   return obj(...arguments);
 };
-const withEqualityFn = module_1259.createWithEqualityFn((arg0, arg1) => {
+const withEqualityFn = module_1260.createWithEqualityFn((arg0, arg1) => {
   let closure_0 = arg0;
   let closure_1 = arg1;
   obj = {
     isLoading: false,
     inProgressLocale: "y",
-    error: "JSON",
-    localeData: "backgroundColor",
+    error: "flexDirection",
+    localeData: "set",
     setLoadingStarted(inProgressLocale) {
       obj = { isLoading: true, inProgressLocale };
       return closure_0(obj);

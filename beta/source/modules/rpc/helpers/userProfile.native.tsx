@@ -1,14 +1,14 @@
-// Module ID: 15991
-// Function ID: 15992
+// Module ID: 16332
+// Function ID: 16333
 // Name: userProfile
-// Dependencies: [5, 5316, 1388, 6191, 6192, 2]
+// Dependencies: [5, 5618, 1389, 5759, 7797, 2]
 // Exports: isAnyUserProfileOpen, openUserProfile
 
-// Module 15991 (userProfile)
-import showUserProfileActionSheet from "showUserProfileActionSheet" /* 6191 */;
+// Module 16332 (userProfile)
+import showUserProfileActionSheet from "showUserProfileActionSheet" /* 5759 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ActionSheetStore from "ActionSheetStore" /* 5316 */;
-import UserStore from "UserStore" /* 1388 */;
+import ActionSheetStore from "ActionSheetStore" /* 5618 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 let c1, c3, key;
@@ -26,7 +26,7 @@ export function openUserProfile(arg0) {
   function open() {
     return obj(...arguments);
   }
-  ({ userId: require, channelId: importDefault, onOpen: dependencyMap, onClose: _asyncToGenerator } = arg0);
+  ({ userId: require, channelId: importDefault, canOpen: dependencyMap, onOpen: _asyncToGenerator, onClose: ActionSheetStore } = arg0);
   let obj = function _open() {
     obj = _asyncToGenerator(async (arg0, value) => {
       let closure_0;
@@ -69,7 +69,7 @@ export function openUserProfile(arg0) {
           } else {
             if (1 === c1) {
               c2 = 0;
-              closure_128_3();
+              closure_128_4();
             } else if (2 === c1) {
               if (arg0 === 1) {
                 c3 = 3;
@@ -80,7 +80,7 @@ export function openUserProfile(arg0) {
                 const obj5 = { value, done: true };
                 return obj5;
               } else {
-                closure_128_2();
+                closure_128_3();
                 c2 = 0;
               }
             } else if (arg0 === 1) {
@@ -95,23 +95,28 @@ export function openUserProfile(arg0) {
             c3 = 3;
             return { value: "JSON", done: null };
           }
-          if (null == authStore.getUser(closure_128_0)) {
-            closure_128_3();
-            c2 = 0;
-            c3 = 3;
-            const obj7 = { value: undefined, done: true };
-            return obj7;
-          } else {
-            const obj8 = { userId: closure_128_0, channelId: closure_128_1, onClose: closure_128_3 };
-            c1 = 2;
-            c3 = 1;
-            const obj9 = { value: c1(c2[3])(obj8), done: false };
-            return obj9;
+          if (null != authStore.getUser(closure_128_0)) {
+            let tmp15;
+            if (closure_128_2 != null) {
+              tmp15 = closure_128_2();
+            }
+            if (false !== tmp15) {
+              const obj7 = { userId: closure_128_0, channelId: closure_128_1, onClose: closure_128_4 };
+              c1 = 2;
+              c3 = 1;
+              const obj8 = { value: c1(c2[3])(obj7), done: false };
+              return obj8;
+            }
           }
-        } catch (tmp26) {
+          closure_128_4();
+          c2 = 0;
+          c3 = 3;
+          const obj9 = { value: undefined, done: true };
+          return obj9;
+        } catch (tmp28) {
           if (0 === c2) {
             c3 = 3;
-            throw tmp26;
+            throw tmp28;
           } else {
             c1 = 1;
           }

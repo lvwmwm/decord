@@ -1,13 +1,13 @@
-// Module ID: 8588
-// Function ID: 8589
+// Module ID: 9132
+// Function ID: 9133
 // Name: CreateChannelModalActionCreators
-// Dependencies: [4954, 4950, 6184, 6188, 8580, 2121, 2]
+// Dependencies: [5039, 5035, 5748, 5755, 9124, 2124, 2]
 
-// Module 8588 (CreateChannelModalActionCreators)
-import ChannelRecord from "ChannelRecord" /* 4954 */;
-import transitionToChannel from "transitionToChannel" /* 6184 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
+// Module 9132 (CreateChannelModalActionCreators)
+import ChannelRecord from "ChannelRecord" /* 5039 */;
+import transitionToChannel from "transitionToChannel" /* 5748 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
 import size from "module_2" /* 2 */;
 
 const isGuildReadableType = ChannelRecord.isGuildReadableType;
@@ -37,7 +37,7 @@ let obj = {
           }
       };
       tmp3 = arg3;
-      const tmp10 = self(2121)(8580, dependencyMap.paths);
+      const tmp10 = self(2124)(9124, dependencyMap.paths);
       pushLazy(tmp10, obj, CREATE_CHANNEL_MODAL_KEY);
       tmp2 = arg2;
     }

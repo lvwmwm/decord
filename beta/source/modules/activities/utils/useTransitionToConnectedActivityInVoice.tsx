@@ -1,16 +1,16 @@
-// Module ID: 19520
-// Function ID: 19521
+// Module ID: 19885
+// Function ID: 19886
 // Name: useTransitionToConnectedActivityInVoice
-// Dependencies: [5, 19, 4950, 5004, 1071, 5022, 5748, 10187, 10067, 1107, 2]
+// Dependencies: [5, 19, 5035, 5089, 1071, 5107, 11731, 12175, 9849, 1108, 2]
 // Exports: default
 
-// Module 19520 (useTransitionToConnectedActivityInVoice)
+// Module 19885 (useTransitionToConnectedActivityInVoice)
 import Constants from "Constants" /* 1071 */;
-import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
+import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import size from "module_2" /* 2 */;
 
 let channelId, guild_id;

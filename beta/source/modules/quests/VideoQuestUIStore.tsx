@@ -1,13 +1,13 @@
-// Module ID: 8435
-// Function ID: 8436
+// Module ID: 9628
+// Function ID: 9629
 // Name: VideoQuestUIStore
-// Dependencies: [109, 1259, 5291, 8436, 1264, 8437, 2]
+// Dependencies: [109, 1260, 5778, 9629, 1265, 9630, 2]
 
-// Module 8435 (VideoQuestUIStore)
-import react_native from "react-native" /* 1264 */;
+// Module 9628 (VideoQuestUIStore)
+import react_native from "react-native" /* 1265 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import module_1259_mod from "module_1259" /* 1259 */;
-import combine_mod from "combine" /* 5291 */;
+import module_1260_mod from "module_1260" /* 1260 */;
+import combine_mod from "combine" /* 5778 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -42,8 +42,8 @@ function _toPropertyKey(obj) {
   return text;
 }
 const VideoProgressState = { UNKNOWN: "UNKNOWN", NOT_STARTED: "NOT_STARTED", IN_PROGRESS: "IN_PROGRESS", COMPLETED: "COMPLETED" };
-let module_1259 = module_1259_mod;
-module_1259 = module_1259.createWithEqualityFn();
+let module_1260 = module_1260_mod;
+module_1260 = module_1260.createWithEqualityFn();
 let combine = combine_mod;
 let obj2 = {
   name: "videoQuestUIState",
@@ -55,7 +55,7 @@ let obj2 = {
 };
 const persist = combine.persist;
 combine = combine_mod;
-const withEqualityFnResult = module_1259(persist((arg0, arg1) => {
+const withEqualityFnResult = module_1260(persist((arg0, arg1) => {
   _require = arg0;
   let closure_1 = arg1;
   let obj = {

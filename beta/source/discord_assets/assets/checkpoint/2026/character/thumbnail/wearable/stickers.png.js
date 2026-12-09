@@ -1,8 +1,8 @@
-// Module ID: 6768
-// Function ID: 6769
+// Module ID: 6432
+// Function ID: 6433
 // Dependencies: [2]
 
-// Module 6768
+// Module 6432
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/wearable/stickers.png.js");

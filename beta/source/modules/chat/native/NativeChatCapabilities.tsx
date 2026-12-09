@@ -1,16 +1,16 @@
-// Module ID: 14519
-// Function ID: 14520
+// Module ID: 8604
+// Function ID: 8605
 // Name: NativeChatCapabilities
-// Dependencies: [17, 1380, 12079, 2]
-// Exports: nativeChatSupportsAudioEmbeds
+// Dependencies: [17, 1381, 8605, 2]
+// Exports: nativeChatSupportsAudioEmbeds, nativeChatSupportsUserProfileEmbed
 
-// Module 14519 (NativeChatCapabilities)
+// Module 8604 (NativeChatCapabilities)
 import react_native from "react-native" /* 17 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import react_nativeDefault from "react-native" /* 12079 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import react_nativeDefault from "react-native" /* 8605 */;
 import size from "module_2" /* 2 */;
 
-let closure_3, constants;
+let closure_3, constants, isAndroidResult;
 
 const NativeModules = react_native.NativeModules;
 const result = size.fileFinishedImporting("modules/chat/native/NativeChatCapabilities.tsx");
@@ -43,4 +43,23 @@ export function nativeChatSupportsAudioEmbeds() {
     tmp = tmp4;
   }
   return tmp;
+}
+export function nativeChatSupportsUserProfileEmbed() {
+  if (null == isAndroidResult) {
+    const obj = PlatformUtils;
+    isAndroidResult = obj.isAndroid();
+    if (isAndroidResult) {
+      const getConstants = react_nativeDefault.getConstants;
+      let prop;
+      react_nativeDefault;
+      if (getConstants != null) {
+        constants = getConstants();
+        if (constants != null) {
+          prop = constants.supportsUserProfileEmbed;
+        }
+      }
+      isAndroidResult = true === prop;
+    }
+  }
+  return isAndroidResult;
 }

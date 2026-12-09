@@ -1,16 +1,16 @@
-// Module ID: 16890
-// Function ID: 16891
+// Module ID: 17248
+// Function ID: 17249
 // Name: useUserRoleSubscriptionRelationship
-// Dependencies: [5056, 16889, 504, 2]
+// Dependencies: [5141, 17247, 504, 2]
 // Exports: default, getUserRoleSubscriptionRelationship
 
-// Module 16890 (useUserRoleSubscriptionRelationship)
+// Module 17248 (useUserRoleSubscriptionRelationship)
 import get_initialized from "get initialized" /* 504 */;
-import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 16889 */;
-import SubscriptionRoleStore from "SubscriptionRoleStore" /* 5056 */;
+import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17247 */;
+import SubscriptionRoleStore from "SubscriptionRoleStore" /* 5141 */;
 import size from "module_2" /* 2 */;
 
-const f111886 = (item) => {
+const f113279 = (item) => {
   if (userSubscriptionRoles.getUserSubscriptionRoles(item).size > 0) {
     c1 = true;
   }
@@ -28,7 +28,7 @@ export default function useUserRoleSubscriptionRelationship() {
     [obj] = items;
     const guildIdsWithPurchasableRoles = obj.getGuildIdsWithPurchasableRoles();
     let c1 = false;
-    const item = guildIdsWithPurchasableRoles.forEach(f111886);
+    const item = guildIdsWithPurchasableRoles.forEach(f113279);
     const tmp2 = c1;
     if (tmp2) {
       IN_SUBSCRIPTION_SERVER = constants.SUBSCRIBED;
@@ -51,7 +51,7 @@ export function getUserRoleSubscriptionRelationship() {
   [obj] = tmp;
   const guildIdsWithPurchasableRoles = obj.getGuildIdsWithPurchasableRoles();
   let c1 = false;
-  const item = guildIdsWithPurchasableRoles.forEach(f111886);
+  const item = guildIdsWithPurchasableRoles.forEach(f113279);
   const tmp4 = c1;
   if (tmp4) {
     IN_SUBSCRIPTION_SERVER = constants.SUBSCRIBED;

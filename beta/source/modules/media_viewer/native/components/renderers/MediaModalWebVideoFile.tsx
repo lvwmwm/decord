@@ -1,13 +1,13 @@
-// Module ID: 8937
-// Function ID: 8938
+// Module ID: 8876
+// Function ID: 8877
 // Name: MediaModalWebVideoFile
-// Dependencies: [32, 19, 21, 8936, 6889, 8864, 8866, 2]
+// Dependencies: [32, 19, 21, 8875, 5848, 8840, 8842, 2]
 // Exports: createWebFileVideoControls
 
-// Module 8937 (MediaModalWebVideoFile)
+// Module 8876 (MediaModalWebVideoFile)
 import Fragment from "Fragment" /* 21 */;
-import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 8864 */;
-import MediaModalWebViewBase from "MediaModalWebViewBase" /* 8936 */;
+import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 8840 */;
+import MediaModalWebViewBase from "MediaModalWebViewBase" /* 8875 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;

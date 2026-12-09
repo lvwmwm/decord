@@ -1,14 +1,14 @@
-// Module ID: 7572
-// Function ID: 7573
+// Module ID: 7615
+// Function ID: 7616
 // Name: useAuthorizationApp
-// Dependencies: [19, 2166, 2144, 1365, 2119, 7573, 2]
+// Dependencies: [19, 2170, 2147, 1366, 2122, 7616, 2]
 // Exports: getAuthorizationApp, useAuthorizationApp
 
-// Module 7572 (useAuthorizationApp)
-import ApplicationConstants from "ApplicationConstants" /* 1365 */;
+// Module 7615 (useAuthorizationApp)
+import ApplicationConstants from "ApplicationConstants" /* 1366 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2166 */;
-import ApplicationRecord from "ApplicationRecord" /* 2144 */;
+import ApplicationStore from "ApplicationStore" /* 2170 */;
+import ApplicationRecord from "ApplicationRecord" /* 2147 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

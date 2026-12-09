@@ -1,11 +1,11 @@
-// Module ID: 17748
-// Function ID: 17749
+// Module ID: 18101
+// Function ID: 18102
 // Name: react-native
-// Dependencies: [1113, 2]
+// Dependencies: [1114, 2]
 // Exports: getDeviceCountry
 
-// Module 17748 (react-native)
-import react_native from "react-native" /* 1113 */;
+// Module 18101 (react-native)
+import react_native from "react-native" /* 1114 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/auth/native/components/utils/getDeviceCountry.tsx");

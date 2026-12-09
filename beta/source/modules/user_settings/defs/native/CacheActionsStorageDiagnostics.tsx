@@ -1,12 +1,12 @@
-// Module ID: 17269
-// Function ID: 17270
+// Module ID: 17627
+// Function ID: 17628
 // Name: CacheActionsStorageDiagnostics
-// Dependencies: [5, 32, 19, 21, 5783, 5805, 17267, 1112, 6173, 5692, 5699, 2]
+// Dependencies: [5, 32, 19, 21, 5899, 5921, 17625, 1113, 5707, 5708, 5722, 2]
 // Exports: default
 
-// Module 17269 (CacheActionsStorageDiagnostics)
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5783 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5805 */;
+// Module 17627 (CacheActionsStorageDiagnostics)
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5899 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5921 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -144,22 +144,22 @@ export default function CacheActionsStorageDiagnostics(onBusyChange) {
   [tmp2, c1] = tmp;
   dependencyMap = react.useRef(false);
   obj = { children: items };
-  const Stack = onBusyChange(6173).Stack;
-  let obj2 = { variant: "body-sm/normal", color: "text-subtle", children: intl.string(onBusyChange(1112).t.Fzi4HX) };
-  const Text = onBusyChange(5692).Text;
-  intl = onBusyChange(1112).intl;
+  const Stack = onBusyChange(5707).Stack;
+  let obj2 = { variant: "body-sm/normal", color: "text-subtle", children: intl.string(onBusyChange(1113).t.Fzi4HX) };
+  const Text = onBusyChange(5708).Text;
+  intl = onBusyChange(1113).intl;
   items = [closure_6(Text, obj2), ];
   let obj3 = {
     variant: "secondary",
-    text: intl2.string(onBusyChange(1112).t.VSunuT),
+    text: intl2.string(onBusyChange(1113).t.VSunuT),
     loading: tmp2,
     disabled: tmp2,
     onPress: function handleUpload() {
       return obj(...arguments);
     }
   };
-  const Button = onBusyChange(5699).Button;
-  intl2 = onBusyChange(1112).intl;
+  const Button = onBusyChange(5722).Button;
+  intl2 = onBusyChange(1113).intl;
   items[1] = closure_6(Button, obj3);
   return closure_7(Stack, obj);
 };

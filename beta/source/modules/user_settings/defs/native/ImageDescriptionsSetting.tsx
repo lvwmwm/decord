@@ -1,16 +1,16 @@
-// Module ID: 17148
-// Function ID: 17149
+// Module ID: 17506
+// Function ID: 17507
 // Name: ImageDescriptionsSetting
-// Dependencies: [1194, 9614, 4926, 17149, 12030, 1112, 2]
+// Dependencies: [1195, 8417, 5011, 17507, 11776, 1113, 2]
 // Exports: onImageDescriptionSettingValueChange
 
-// Module 17148 (ImageDescriptionsSetting)
-import intl2 from "intl" /* 1112 */;
-import UserSettings from "UserSettings" /* 4926 */;
-import SettingsConstants from "SettingsConstants" /* 9614 */;
-import UserSettingsText from "UserSettingsText" /* 17149 */;
-import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1194 */;
-import SettingBuilders from "SettingBuilders" /* 12030 */;
+// Module 17506 (ImageDescriptionsSetting)
+import intl2 from "intl" /* 1113 */;
+import UserSettings from "UserSettings" /* 5011 */;
+import SettingsConstants from "SettingsConstants" /* 8417 */;
+import UserSettingsText from "UserSettingsText" /* 17507 */;
+import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
+import SettingBuilders from "SettingBuilders" /* 11776 */;
 import size from "module_2" /* 2 */;
 
 function onImageDescriptionSettingValueChange(viewImageDescriptions) {

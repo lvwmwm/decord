@@ -1,29 +1,29 @@
-// Module ID: 16344
-// Function ID: 16345
+// Module ID: 16695
+// Function ID: 16696
 // Name: AccountSmsBackupSetting
-// Dependencies: [1388, 9614, 1071, 7457, 504, 16338, 1112, 16333, 16341, 6105, 6188, 7456, 2121, 7459, 12, 12030, 16251, 2]
+// Dependencies: [1389, 8417, 1071, 7357, 504, 16689, 1113, 16684, 16692, 5616, 5755, 7356, 2124, 7359, 12, 11776, 16601, 2]
 
-// Module 16344 (AccountSmsBackupSetting)
+// Module 16695 (AccountSmsBackupSetting)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
-import intl4 from "intl" /* 1112 */;
-import asyncRequire from "asyncRequire" /* 2121 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6105 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
-import PhoneConstants from "PhoneConstants" /* 7457 */;
-import PhoneActionCreators from "PhoneActionCreators" /* 7459 */;
-import SettingsConstants from "SettingsConstants" /* 9614 */;
-import SettingsAccountUtils from "SettingsAccountUtils" /* 16251 */;
-import MFAActionCreatorsDefault from "MFAActionCreators" /* 16333 */;
-import showUserSettingsInputAlertDefault from "showUserSettingsInputAlert" /* 16341 */;
-import UserStore from "UserStore" /* 1388 */;
+import intl4 from "intl" /* 1113 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5616 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
+import PhoneConstants from "PhoneConstants" /* 7357 */;
+import PhoneActionCreators from "PhoneActionCreators" /* 7359 */;
+import SettingsConstants from "SettingsConstants" /* 8417 */;
+import SettingsAccountUtils from "SettingsAccountUtils" /* 16601 */;
+import MFAActionCreatorsDefault from "MFAActionCreators" /* 16684 */;
+import showUserSettingsInputAlertDefault from "showUserSettingsInputAlert" /* 16692 */;
+import UserStore from "UserStore" /* 1389 */;
 import module_12 from "module_12" /* 12 */;
-import SettingBuilders from "SettingBuilders" /* 12030 */;
+import SettingBuilders from "SettingBuilders" /* 11776 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const account_MFAUtils = tmp(16338);
-const f110500 = () => currentUser.getCurrentUser();
+const account_MFAUtils = tmp(16689);
+const f111896 = () => currentUser.getCurrentUser();
 const MobileUserSettings = SettingsConstants.MobileUserSettings;
 const UserFlags = Constants.UserFlags;
 let closure_5 = PhoneConstants.PHONE_VERIFICATION_MODAL_KEY;
@@ -61,7 +61,7 @@ let closure_6 = module_12.debounce(function toggleSMS(user) {
     const pushLazy = ModalActionCreatorsDefault.pushLazy;
     let obj = { reason: PhoneActionCreators.ChangePhoneReason.USER_SETTINGS_UPDATE };
     ModalActionCreatorsDefault;
-    const tmp6 = asyncRequire(7456, dependencyMap.paths);
+    const tmp6 = asyncRequire(7356, dependencyMap.paths);
     pushLazy(tmp6, obj, closure_5);
   }
 }, 200);
@@ -75,7 +75,7 @@ let obj = {
     let currentUser;
     const items = [UserStore];
     const obj = get_initialized;
-    const stateFromStores = obj.useStateFromStores(items, f110500);
+    const stateFromStores = obj.useStateFromStores(items, f111896);
     let sMSBackupDisabledMessage = null;
     if (null != stateFromStores) {
       const tmpResult = account_MFAUtils;
@@ -107,7 +107,7 @@ let obj = {
   useDescription: function useAccountSMSBackupSettingDescription() {
     const items = [UserStore];
     const obj = get_initialized;
-    const stateFromStores = obj.useStateFromStores(items, f110500);
+    const stateFromStores = obj.useStateFromStores(items, f111896);
     let sMSBackupDisabledMessage = null;
     if (null != stateFromStores) {
       const tmpResult = account_MFAUtils;

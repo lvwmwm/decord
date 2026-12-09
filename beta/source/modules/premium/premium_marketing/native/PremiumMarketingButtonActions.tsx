@@ -1,21 +1,21 @@
-// Module ID: 9464
-// Function ID: 9465
+// Module ID: 10350
+// Function ID: 10351
 // Name: PremiumMarketingButtonActions
-// Dependencies: [9220, 1390, 1071, 9229, 9465, 9174, 9171, 9468, 11173, 6438, 6368, 8167, 2]
+// Dependencies: [9559, 1391, 1071, 9568, 10351, 5970, 8545, 10354, 10402, 7637, 8281, 8204, 2]
 // Exports: getButtonActionHandler
 
-// Module 9464 (PremiumMarketingButtonActions)
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6368 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
-import openUserSettings from "openUserSettings" /* 8167 */;
-import premium_ProductIds from "premium/ProductIds" /* 9171 */;
-import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 9174 */;
-import cta_button from "cta_button" /* 9229 */;
-import navigateToSocialLayerStorefrontDefault from "navigateToSocialLayerStorefront" /* 9465 */;
-import showMarketingMomentRewardScreen from "showMarketingMomentRewardScreen" /* 9468 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 11173 */;
-import PromotionsStore from "PromotionsStore" /* 9220 */;
+// Module 10350 (PremiumMarketingButtonActions)
+import PremiumConstants from "PremiumConstants" /* 1391 */;
+import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 5970 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
+import openUserSettings from "openUserSettings" /* 8204 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8281 */;
+import ProductIds from "ProductIds" /* 8545 */;
+import cta_button from "cta_button" /* 9568 */;
+import navigateToSocialLayerStorefrontDefault from "navigateToSocialLayerStorefront" /* 10351 */;
+import showMarketingMomentRewardScreen from "showMarketingMomentRewardScreen" /* 10354 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10402 */;
+import PromotionsStore from "PromotionsStore" /* 9559 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -121,7 +121,7 @@ export function getButtonActionHandler(giftModalDestination) {
             const obj = { productId, isSuccess };
             tmp(obj);
           }
-          const tmp5 = productId === premium_ProductIds.ProductIds.PREMIUM_TIER_2_MONTHLY || productId === premium_ProductIds.ProductIds.PREMIUM_TIER_2_YEARLY;
+          const tmp5 = productId === ProductIds.ProductIds.PREMIUM_TIER_2_MONTHLY || productId === ProductIds.ProductIds.PREMIUM_TIER_2_YEARLY;
           if (isSuccess) {
             isSuccess = tmp5;
           }

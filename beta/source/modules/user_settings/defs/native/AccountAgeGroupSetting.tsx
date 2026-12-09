@@ -1,24 +1,24 @@
-// Module ID: 16283
-// Function ID: 16284
+// Module ID: 16633
+// Function ID: 16634
 // Name: AccountAgeGroupSetting
-// Dependencies: [17, 9614, 1071, 21, 5101, 575, 12223, 16284, 16291, 4934, 6202, 12030, 1112, 16292, 16252, 16293, 2]
+// Dependencies: [17, 8417, 1071, 21, 5186, 575, 16634, 16635, 16642, 5019, 6800, 11776, 1113, 16643, 16602, 16644, 2]
 
-// Module 16283 (AccountAgeGroupSetting)
+// Module 16633 (AccountAgeGroupSetting)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1112 */;
-import dismissible_content from "dismissible_content" /* 4934 */;
-import TableRow from "TableRow" /* 6202 */;
-import SettingsConstants from "SettingsConstants" /* 9614 */;
-import useAgeGroupPresentation from "useAgeGroupPresentation" /* 12223 */;
-import AgeNoticeSettingsPredicate from "AgeNoticeSettingsPredicate" /* 16252 */;
-import AgeNoticeLazy from "AgeNoticeLazy" /* 16284 */;
-import DismissiblePremiumNewBadgeDefault from "DismissiblePremiumNewBadge" /* 16291 */;
+import intl2 from "intl" /* 1113 */;
+import dismissible_content from "dismissible_content" /* 5019 */;
+import TableRow from "TableRow" /* 6800 */;
+import SettingsConstants from "SettingsConstants" /* 8417 */;
+import AgeNoticeSettingsPredicate from "AgeNoticeSettingsPredicate" /* 16602 */;
+import useAgeGroupPresentation from "useAgeGroupPresentation" /* 16634 */;
+import AgeNoticeLazy from "AgeNoticeLazy" /* 16635 */;
+import DismissiblePremiumNewBadgeDefault from "DismissiblePremiumNewBadge" /* 16642 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
-import SettingBuilders from "SettingBuilders" /* 12030 */;
-import DismissibleBadgeUtils from "DismissibleBadgeUtils" /* 16292 */;
+import createStyles from "createStyles" /* 5186 */;
+import SettingBuilders from "SettingBuilders" /* 11776 */;
+import DismissibleBadgeUtils from "DismissibleBadgeUtils" /* 16643 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

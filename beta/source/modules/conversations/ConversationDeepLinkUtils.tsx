@@ -1,15 +1,15 @@
-// Module ID: 9123
-// Function ID: 9124
+// Module ID: 11873
+// Function ID: 11874
 // Name: ConversationDeepLinkUtils
-// Dependencies: [5, 5905, 8364, 5725, 6859, 9098, 5724, 11, 9124, 2]
+// Dependencies: [5, 5760, 8373, 5753, 5795, 11874, 5752, 11, 11878, 2]
 // Exports: consumeConversationFocusParam, getConversationPermalink
 
-// Module 9123 (ConversationDeepLinkUtils)
-import ConversationConstants from "ConversationConstants" /* 5725 */;
-import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5905 */;
-import ChannelUtils from "ChannelUtils" /* 6859 */;
+// Module 11873 (ConversationDeepLinkUtils)
+import ConversationConstants from "ConversationConstants" /* 5753 */;
+import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5760 */;
+import ChannelUtils from "ChannelUtils" /* 5795 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
-import ConversationPreviewStore from "ConversationPreviewStore" /* 8364 */;
+import ConversationPreviewStore from "ConversationPreviewStore" /* 8373 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4;

@@ -1,24 +1,24 @@
-// Module ID: 20107
-// Function ID: 20108
+// Module ID: 20482
+// Function ID: 20483
 // Name: SoundboardSoundEditModalRootScreen
-// Dependencies: [5, 32, 19, 17, 6983, 1391, 21, 5101, 575, 20108, 20109, 9572, 5662, 1148, 9553, 1502, 7386, 20102, 10466, 5851, 5782, 7249, 7809, 1112, 20110, 7332, 5692, 6210, 9596, 7546, 1414, 9763, 10457, 5699, 2]
+// Dependencies: [5, 32, 19, 17, 6688, 1392, 21, 5186, 575, 20483, 20484, 8818, 5717, 1149, 8780, 1505, 7288, 20477, 11756, 5862, 5898, 6828, 7855, 1113, 20485, 6913, 5708, 6809, 11452, 7576, 1416, 9452, 14364, 5722, 2]
 // Exports: default
 
-// Module 20107 (SoundboardSoundEditModalRootScreen)
+// Module 20482 (SoundboardSoundEditModalRootScreen)
 import nativeDefault from "native" /* 575 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 9596 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11452 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SoundboardConstants from "SoundboardConstants" /* 6983 */;
-import EmojiConstants from "EmojiConstants" /* 1391 */;
+import SoundboardConstants from "SoundboardConstants" /* 6688 */;
+import EmojiConstants from "EmojiConstants" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
-import size_mod from "module_2" /* 2 */;
+import createStyles_mod from "createStyles" /* 5186 */;
+import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _undefined, c7, c8, maxLength, navigation;
+let _undefined, c7, c8, navigation;
 
 let c10;
 let c9;
@@ -45,15 +45,12 @@ obj3 = { marginTop: nativeDefault.space.PX_8, marginBottom: nativeDefault.space.
 obj4 = { marginTop: nativeDefault.space.PX_24 };
 obj5 = { backgroundColor: nativeDefault.colors.INPUT_BACKGROUND_DEFAULT, paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_12, marginBottom: nativeDefault.space.PX_16, borderRadius: nativeDefault.radii.lg, flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 };
 let closure_14 = createStyles(obj);
-let size = size_mod;
 const result = size.fileFinishedImporting("modules/soundboard/native/edit_modal/SoundboardSoundEditModalRootScreen.tsx");
 
 export default function SoundboardSoundEditModalRootScreen(localSource) {
   let Button;
   let c6;
-  let closure_10;
   let closure_5;
-  let closure_8;
   let combined;
   let emojiName;
   let emojiURL;
@@ -68,7 +65,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
   let obj15;
   let sound;
   let str2;
-  let tmp40Result;
+  let tmp41Result;
   let tmp5;
   ({ guildId: require, sound } = localSource);
   localSource = localSource.localSource;
@@ -77,20 +74,19 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
   react = undefined;
   c6 = undefined;
   let first1;
-  maxLength = undefined;
   let first2;
-  size = undefined;
+  let closure_9;
   let first3;
-  let closure_12;
+  let closure_11;
   let first4;
   let first5;
+  closure_14 = undefined;
   let closure_15;
-  let closure_16;
   navigation = undefined;
+  let closure_17;
   let closure_18;
   let closure_19;
-  let closure_20;
-  let tmp = first5();
+  let tmp = closure_14();
   let obj = react;
   let str;
   const useState = react.useState;
@@ -115,8 +111,8 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
   }
   const tmp2Result = defaultValue(useState2(num), 2);
   first1 = tmp2Result[0];
-  maxLength = tmp2Result[1];
   let emojiId;
+  let tmp8 = tmp2Result[1];
   const useState3 = obj.useState;
   if (sound != null) {
     emojiId = sound.emojiId;
@@ -128,28 +124,28 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
   }
   const tmp2Result5 = defaultValue(useState3(obj2), 2);
   first2 = tmp2Result5[0];
-  size = tmp2Result5[1];
+  closure_9 = tmp2Result5[1];
   const tmp2Result6 = defaultValue(obj.useState(false), 2);
   first3 = tmp2Result6[0];
-  closure_12 = tmp2Result6[1];
+  closure_11 = tmp2Result6[1];
   const tmp2Result7 = defaultValue(obj.useState(0), 2);
   first4 = tmp2Result7[0];
-  let tmp16 = tmp2Result7[1];
+  let tmp17 = tmp2Result7[1];
   const tmp2Result8 = defaultValue(obj.useState(null), 2);
   first5 = tmp2Result8[0];
-  let tmp20 = sound;
-  let tmp21 = localSource;
-  let tmp19 = tmp2Result8[1];
-  const tmp22 = sound(localSource[9])(first2);
+  let tmp21 = sound;
+  const tmp22 = localSource;
+  let tmp20 = tmp2Result8[1];
+  let tmp23 = sound(localSource[9])(first2);
   let soundId;
-  let tmp23 = sound(localSource[10]);
+  let tmp24 = sound(localSource[10]);
   if (sound != null) {
     soundId = sound.soundId;
   }
-  const tmp23Result = tmp23(soundId, first1);
-  closure_15 = tmp20(tmp21[11])();
-  closure_16 = obj.useRef(null);
-  let tmp26 = require;
+  const tmp24Result = tmp24(soundId, first1);
+  closure_14 = tmp21(tmp22[11])();
+  closure_15 = obj.useRef(null);
+  let tmp27 = require;
   let obj3 = require("useMountEffect");
   const unmountEffect = obj3.useUnmountEffect(() => {
     function removeLocalSource(uri) {
@@ -290,9 +286,9 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
   });
   let obj4 = require("useNavigation");
   navigation = obj4.useNavigation();
-  closure_18 = obj.useRef(false);
-  const tmp20Result = tmp20(tmp21[16]);
-  const tmp20ResultResult = tmp20Result(onSaved(function*(arg0, value) {
+  closure_17 = obj.useRef(false);
+  const tmp21Result = tmp21(tmp22[16]);
+  const tmp21ResultResult = tmp21Result(onSaved(function*(arg0, value) {
     let closure_2;
     let emojiName;
     let v2;
@@ -329,7 +325,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
             firstFieldErrorMessage = undefined;
             if (!ref2.current) {
               ref2.current = true;
-              closure_12(true);
+              closure_11(true);
               _undefined(null);
               c5 = 2;
               if (null != localSource) {
@@ -360,10 +356,10 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
           }
         } else if (1 === _undefined) {
           c5 = 0;
-          closure_131_18.current = false;
+          closure_131_17.current = false;
           const tmp59 = closure_4;
-          if (closure_131_15()) {
-            closure_131_12(false);
+          if (closure_131_14()) {
+            closure_131_11(false);
           }
           throw tmp59;
         } else if (2 === _undefined) {
@@ -375,13 +371,13 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
           emojiId = tmp35;
           firstFieldErrorMessage = emojiId.getFirstFieldErrorMessage("name");
           if (null != firstFieldErrorMessage) {
-            if (closure_131_15()) {
+            if (closure_131_14()) {
               closure_131_6(firstFieldErrorMessage);
             }
             c5 = 0;
-            closure_131_18.current = false;
-            if (closure_131_15()) {
-              closure_131_12(false);
+            closure_131_17.current = false;
+            if (closure_131_14()) {
+              closure_131_11(false);
             }
             c7 = 3;
             const obj11 = { value: undefined, done: true };
@@ -396,9 +392,9 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
               throw value;
             } else if (arg0 === 2) {
               c5 = 0;
-              closure_131_18.current = false;
-              if (closure_131_15()) {
-                closure_131_12(false);
+              closure_131_17.current = false;
+              if (closure_131_14()) {
+                closure_131_11(false);
               }
               c7 = 3;
               const obj19 = { value, done: true };
@@ -409,20 +405,20 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
             throw value;
           } else if (arg0 === 2) {
             c5 = 0;
-            closure_131_18.current = false;
-            if (closure_131_15()) {
-              closure_131_12(false);
+            closure_131_17.current = false;
+            if (closure_131_14()) {
+              closure_131_11(false);
             }
             c7 = 3;
             const obj = { value, done: true };
             return obj;
           }
           c5 = 0;
-          closure_131_18.current = false;
-          if (closure_131_15()) {
-            closure_131_12(false);
+          closure_131_17.current = false;
+          if (closure_131_14()) {
+            closure_131_11(false);
           }
-          if (closure_131_15()) {
+          if (closure_131_14()) {
             closure_131_3();
           }
         }
@@ -441,52 +437,53 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
       }
     }
   }));
-  closure_19 = tmp20ResultResult;
+  closure_18 = tmp21ResultResult;
   if (null != first5) {
     first4 = first5.endMs - first5.startMs;
   }
-  let tmp31 = defaultValue.length >= 2;
-  if (tmp31) {
-    let tmp32 = null == localSource;
-    if (!tmp32) {
-      let tmp33 = first4 > 0;
-      if (tmp33) {
+  let tmp32 = defaultValue.length >= 2;
+  if (tmp32) {
+    let tmp33 = null == localSource;
+    if (!tmp33) {
+      let tmp34 = first4 > 0;
+      if (tmp34) {
+        let tmp35 = closure_9;
         let num2 = 1000;
-        tmp33 = first4 <= 1000 * first2;
+        tmp34 = first4 <= 1000 * closure_9;
       }
-      tmp32 = tmp33;
+      tmp33 = tmp34;
     }
-    tmp31 = tmp32;
+    tmp32 = tmp33;
   }
-  closure_20 = tmp31;
-  let items = [navigation, first3, tmp31, tmp20ResultResult];
+  closure_19 = tmp32;
+  let items = [navigation, first3, tmp32, tmp21ResultResult];
   const layoutEffect = obj.useLayoutEffect(() => {
     let onPress;
     let obj = {
-      headerRight: first3 ? (() => closure_1_12(guildId(localSource[21]).HeaderSubmittingIndicator, {})) : (() => {
+      headerRight: first3 ? (() => first4(guildId(localSource[21]).HeaderSubmittingIndicator, {})) : (() => {
         let intl;
-        const obj = { text: intl.string(require("intl").t.bZY171), onPress, disabled: !closure_1_20 };
+        const obj = { text: intl.string(require("intl").t.bZY171), onPress, disabled: !closure_1_19 };
         const HeaderActionButton = require("HeaderActionButton").HeaderActionButton;
         intl = require("intl").intl;
-        return closure_12(HeaderActionButton, obj);
+        return first4(HeaderActionButton, obj);
       })
     };
     navigation.setOptions(obj);
   }, items);
-  let tmp36 = first4;
+  let tmp37 = first5;
   let obj5 = { contentContainerStyle: tmp.container, keyboardShouldPersistTaps: "always", children: items1 };
-  let tmp38 = null;
-  let tmp37 = c6;
+  let tmp39 = null;
+  let tmp38 = c6;
   if (null != localSource) {
-    let tmp39 = closure_12;
-    let obj6 = { source: localSource, volume: first1, onDurationChange: tmp16, onTrimChange: tmp19 };
-    tmp38 = closure_12(tmp20(tmp21[24]), obj6);
+    let tmp40 = first4;
+    let obj6 = { source: localSource, volume: first1, onDurationChange: tmp17, onTrimChange: tmp20 };
+    tmp39 = first4(tmp21(tmp22[24]), obj6);
   }
-  items1 = [tmp38, , , , , , ];
-  let tmp40 = closure_12;
+  items1 = [tmp39, , , , , , ];
+  let tmp41 = first4;
   let obj7 = {
-    label: intl.string(tmp26(tmp21[23]).t.NpJGaM),
-    maxLength,
+    label: intl.string(tmp27(tmp22[23]).t.NpJGaM),
+    maxLength: first2,
     defaultValue,
     onChange(arg0) {
       closure_5(arg0);
@@ -495,13 +492,13 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
     errorMessage: tmp5,
     clearable: true
   };
-  const TextInput = tmp26(tmp21[25]).TextInput;
-  intl = tmp26(tmp21[23]).intl;
-  items1[1] = tmp40(TextInput, obj7);
-  let obj8 = { variant: "body-sm/semibold", color: "text-subtle", style: tmp.label, children: intl2.string(tmp26(tmp21[23]).t["3BQmiC"]) };
-  const Text = tmp26(tmp21[26]).Text;
-  intl2 = tmp26(tmp21[23]).intl;
-  items1[2] = tmp40(Text, obj8);
+  const TextInput = tmp27(tmp22[25]).TextInput;
+  intl = tmp27(tmp22[23]).intl;
+  items1[1] = tmp41(TextInput, obj7);
+  let obj8 = { variant: "body-sm/semibold", color: "text-subtle", style: tmp.label, children: intl2.string(tmp27(tmp22[23]).t["3BQmiC"]) };
+  const Text = tmp27(tmp22[26]).Text;
+  intl2 = tmp27(tmp22[23]).intl;
+  items1[2] = tmp41(Text, obj8);
   let obj9 = {
     style: tmp.emojiPreview,
     onPress() {
@@ -512,10 +509,10 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
         onPressEmoji(id) {
           if (null != id.id) {
             const obj2 = { emojiId: id.id };
-            closure_1_10(obj2);
+            closure_1_9(obj2);
           } else if (null != id.optionallyDiverseSequence) {
             const obj = { emojiName: id.optionallyDiverseSequence };
-            closure_1_10(obj);
+            closure_1_9(obj);
           }
         }
       };
@@ -523,63 +520,63 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
     },
     children: items2
   };
-  const PressableHighlight = tmp26(tmp21[27]).PressableHighlight;
-  if (null != tmp22) {
+  const PressableHighlight = tmp27(tmp22[27]).PressableHighlight;
+  if (null != tmp23) {
     let obj10 = { fastImageStyle: { width: 24, height: 24 }, name: str2, src: emojiURL };
     str2 = first2.emojiName;
-    const tmp20Result4 = tmp20(tmp21[29]);
+    const tmp21Result3 = tmp21(tmp22[29]);
     if (str2 == null) {
       str2 = "";
     }
     emojiURL = undefined;
     if (null != first2.emojiId) {
-      let obj11 = { id: first2.emojiId, animated: false, size };
-      const tmp20Result5 = tmp20(tmp21[30]);
-      emojiURL = tmp20Result5.getEmojiURL(obj11);
+      let obj11 = { id: first2.emojiId, animated: false, size: first3 };
+      const tmp21Result4 = tmp21(tmp22[30]);
+      emojiURL = tmp21Result4.getEmojiURL(obj11);
     }
-    tmp40Result = tmp40(tmp20Result4, obj10);
+    tmp41Result = tmp41(tmp21Result3, obj10);
   } else {
-    tmp40Result = tmp40(tmp26(tmp21[31]).ReactionIcon, { size: "md", color: "text-subtle" });
+    tmp41Result = tmp41(tmp27(tmp22[31]).ReactionIcon, { size: "md", color: "text-subtle" });
   }
-  items2 = [tmp40Result, ];
-  const Text2 = tmp26(tmp21[26]).Text;
-  if (null != tmp22) {
+  items2 = [tmp41Result, ];
+  const Text2 = tmp27(tmp22[26]).Text;
+  if (null != tmp23) {
     let _HermesInternal = HermesInternal;
-    combined = ":" + tmp22 + ":";
+    combined = ":" + tmp23 + ":";
   } else {
-    const intl3 = tmp26(tmp21[23]).intl;
-    combined = intl3.string(tmp26(tmp21[23]).t["59QgaD"]);
+    const intl3 = tmp27(tmp22[23]).intl;
+    combined = intl3.string(tmp27(tmp22[23]).t["59QgaD"]);
   }
-  items2[1] = tmp40(Text2, { variant: "body-md/semibold", color: "input-placeholder-text-default", children: combined });
-  items1[3] = tmp36(PressableHighlight, obj9);
-  const obj12 = { variant: "body-sm/semibold", color: "text-subtle", style: tmp.label, children: intl4.string(tmp26(tmp21[23]).t["3CJlb1"]) };
-  const Text3 = tmp26(tmp21[26]).Text;
-  intl4 = tmp26(tmp21[23]).intl;
-  items1[4] = tmp40(Text3, obj12);
+  items2[1] = tmp41(Text2, { variant: "body-md/semibold", color: "input-placeholder-text-default", children: combined });
+  items1[3] = tmp37(PressableHighlight, obj9);
+  const obj12 = { variant: "body-sm/semibold", color: "text-subtle", style: tmp.label, children: intl4.string(tmp27(tmp22[23]).t["3CJlb1"]) };
+  const Text3 = tmp27(tmp22[26]).Text;
+  intl4 = tmp27(tmp22[23]).intl;
+  items1[4] = tmp41(Text3, obj12);
   const obj13 = {
-    value: 100 * first1,
-    maxVolume: 100,
-    onValueChange(arg0) {
-      return closure_8(arg0 / 100);
+    minValue: 0,
+    maxValue: 1,
+    value: first1,
+    onChange: tmp8,
+    formatValue(arg0) {
+      return "" + Math.round(100 * arg0) + "%";
     },
-    accessibilityLabel: intl5.string(tmp26(tmp21[23]).t["3CJlb1"]),
-    showIcons: false,
-    linear: true
+    accessibilityLabel: intl5.string(tmp27(tmp22[23]).t["3CJlb1"])
   };
-  const tmp20Result6 = tmp20(tmp21[32]);
-  intl5 = tmp26(tmp21[23]).intl;
-  items1[5] = tmp40(tmp20Result6, obj13);
-  let tmp40Result2 = null;
+  const Slider = tmp27(tmp22[32]).Slider;
+  intl5 = tmp27(tmp22[23]).intl;
+  items1[5] = tmp41(Slider, obj13);
+  let tmp41Result2 = null;
   if (null != sound) {
-    const obj14 = { style: tmp.previewButton, children: tmp40(Button, obj15) };
-    Button = tmp26(tmp21[33]).Button;
-    const intl6 = tmp26(tmp21[23]).intl;
+    const obj14 = { style: tmp.previewButton, children: tmp41(Button, obj15) };
+    Button = tmp27(tmp22[33]).Button;
+    const intl6 = tmp27(tmp22[23]).intl;
     const string = intl6.string;
-    const isPlaying = tmp23Result.isPlaying;
-    const t = tmp26(tmp21[23]).t;
-    obj15 = { variant: "secondary", text: string(isPlaying ? t.hHBkuG : t.CCRKNz), onPress: tmp23Result.isPlaying ? tmp23Result.stop : tmp23Result.play };
-    tmp40Result2 = tmp40(first1, obj14);
+    const isPlaying = tmp24Result.isPlaying;
+    const t = tmp27(tmp22[23]).t;
+    obj15 = { variant: "secondary", text: string(isPlaying ? t.hHBkuG : t.CCRKNz), onPress: tmp24Result.isPlaying ? tmp24Result.stop : tmp24Result.play };
+    tmp41Result2 = tmp41(first1, obj14);
   }
-  items1[6] = tmp40Result2;
-  return tmp36(tmp37, obj5);
+  items1[6] = tmp41Result2;
+  return tmp37(tmp38, obj5);
 };

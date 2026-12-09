@@ -1,19 +1,19 @@
-// Module ID: 12292
-// Function ID: 12293
+// Module ID: 11995
+// Function ID: 11996
 // Name: EditAttachmentActionSheet
-// Dependencies: [5, 32, 19, 6449, 5106, 1071, 11759, 21, 8782, 8875, 1406, 1112, 5110, 8303, 7604, 7565, 6173, 575, 5692, 7498, 7239, 5699, 2]
+// Dependencies: [5, 32, 19, 6114, 5191, 1071, 11425, 21, 8650, 8845, 1407, 1113, 5195, 6009, 7651, 7595, 5707, 575, 5708, 7398, 6799, 5722, 2]
 // Exports: default
 
-// Module 12292 (EditAttachmentActionSheet)
+// Module 11995 (EditAttachmentActionSheet)
 import Constants from "Constants" /* 1071 */;
-import MessageConstants from "MessageConstants" /* 5106 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5110 */;
-import react2 from "react" /* 8782 */;
-import AttachmentConstants from "AttachmentConstants" /* 11759 */;
+import MessageConstants from "MessageConstants" /* 5191 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5195 */;
+import react2 from "react" /* 8650 */;
+import AttachmentConstants from "AttachmentConstants" /* 11425 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import MessageStore from "MessageStore" /* 6449 */;
+import MessageStore from "MessageStore" /* 6114 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -22,15 +22,15 @@ let c1, c3, dependencyMap, id;
 let c10;
 let tmp;
 let unpackModuleId;
-const intl7 = tmp(1112);
-const FlagUtils = tmp(1406);
-const Text_Text = tmp(5692);
-const components_Button_Button = tmp(5699);
-const Stack_Stack = tmp(6173);
-const TableCheckboxRow2 = tmp(7239);
-const TextArea2 = tmp(7498);
-const BottomSheetTitleHeader = tmp(7565);
-const ActionSheet2 = tmp(7604);
+const intl7 = tmp(1113);
+const FlagUtils = tmp(1407);
+const Stack_Stack = tmp(5707);
+const Text_Text = tmp(5708);
+const components_Button_Button = tmp(5722);
+const TableCheckboxRow2 = tmp(6799);
+const TextArea2 = tmp(7398);
+const BottomSheetTitleHeader = tmp(7595);
+const ActionSheet2 = tmp(7651);
 let closure_7 = MessageConstants.LEGACY_SPOILER_ATTACHMENT_PREFIX;
 const MessageAttachmentFlags = Constants.MessageAttachmentFlags;
 let closure_9 = AttachmentConstants.MAX_ATTACHMENT_DESCRIPTION_LENGTH;
@@ -163,7 +163,7 @@ export default function EditAttachmentActionSheet(arg0) {
   ({ bottomSheetClose: c2, bottomSheetRef } = bottomSheetRef1);
   const tmp4 = attachment;
   const filename = attachment.filename;
-  const tmp5 = attachment(8875)(attachment);
+  const tmp5 = attachment(8845)(attachment);
   const startsWithResult = filename.startsWith(c7);
   let obj2 = first2;
   let str = attachment.description;

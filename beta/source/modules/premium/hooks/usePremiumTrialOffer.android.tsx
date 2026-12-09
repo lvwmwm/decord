@@ -1,11 +1,11 @@
-// Module ID: 9194
-// Function ID: 9195
+// Module ID: 6000
+// Function ID: 6001
 // Name: usePremiumTrialOffer
-// Dependencies: [9195, 2]
+// Dependencies: [6001, 2]
 // Exports: usePremiumTrialOffer
 
-// Module 9194 (usePremiumTrialOffer)
-import useAndroidAndLegacyIOSPremiumTrialOfferCandidates from "useAndroidAndLegacyIOSPremiumTrialOfferCandidates" /* 9195 */;
+// Module 6000 (usePremiumTrialOffer)
+import useAndroidAndLegacyIOSPremiumTrialOfferCandidates from "useAndroidAndLegacyIOSPremiumTrialOfferCandidates" /* 6001 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/hooks/usePremiumTrialOffer.android.tsx");

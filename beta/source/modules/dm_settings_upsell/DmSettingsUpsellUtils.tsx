@@ -1,12 +1,12 @@
-// Module ID: 19779
-// Function ID: 19780
+// Module ID: 20153
+// Function ID: 20154
 // Name: DmSettingsUpsellUtils
-// Dependencies: [1071, 1257, 2]
+// Dependencies: [1071, 1258, 2]
 // Exports: trackEvent
 
-// Module 19779 (DmSettingsUpsellUtils)
+// Module 20153 (DmSettingsUpsellUtils)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

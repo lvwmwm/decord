@@ -1,9 +1,9 @@
-// Module ID: 11600
-// Function ID: 11601
+// Module ID: 11796
+// Function ID: 11797
 // Name: DimensionActionCreators
 // Dependencies: [572, 2]
 
-// Module 11600 (DimensionActionCreators)
+// Module 11796 (DimensionActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

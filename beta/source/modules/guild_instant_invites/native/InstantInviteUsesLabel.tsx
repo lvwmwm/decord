@@ -1,12 +1,12 @@
-// Module ID: 11502
-// Function ID: 11503
+// Module ID: 10720
+// Function ID: 10721
 // Name: InstantInviteUsesLabel
-// Dependencies: [19, 21, 5692, 2]
+// Dependencies: [19, 21, 5708, 2]
 // Exports: default
 
-// Module 11502 (InstantInviteUsesLabel)
+// Module 10720 (InstantInviteUsesLabel)
 import Fragment from "Fragment" /* 21 */;
-import Text_Text from "Text/Text" /* 5692 */;
+import Text_Text from "Text/Text" /* 5708 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

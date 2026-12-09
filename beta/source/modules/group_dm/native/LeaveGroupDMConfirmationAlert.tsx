@@ -1,16 +1,16 @@
-// Module ID: 10118
-// Function ID: 10119
+// Module ID: 9907
+// Function ID: 9908
 // Name: LeaveGroupDMConfirmationAlert
-// Dependencies: [32, 19, 21, 6110, 6198, 7239, 1112, 5315, 6106, 2]
+// Dependencies: [32, 19, 21, 5634, 6891, 6799, 1113, 5617, 5630, 2]
 // Exports: openLeaveGroupDMConfirmationAlert
 
-// Module 10118 (LeaveGroupDMConfirmationAlert)
-import intl2 from "intl" /* 1112 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
-import useAlertStore from "useAlertStore" /* 6106 */;
-import AlertModal2 from "AlertModal" /* 6110 */;
-import TableRowGroup2 from "TableRowGroup" /* 6198 */;
-import TableCheckboxRow2 from "TableCheckboxRow" /* 7239 */;
+// Module 9907 (LeaveGroupDMConfirmationAlert)
+import intl2 from "intl" /* 1113 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import useAlertStore from "useAlertStore" /* 5630 */;
+import AlertModal2 from "AlertModal" /* 5634 */;
+import TableCheckboxRow2 from "TableCheckboxRow" /* 6799 */;
+import TableRowGroup2 from "TableRowGroup" /* 6891 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

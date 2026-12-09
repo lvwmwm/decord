@@ -1,23 +1,23 @@
-// Module ID: 14440
-// Function ID: 14441
+// Module ID: 8407
+// Function ID: 8408
 // Name: createCommonMessage
-// Dependencies: [4950, 5101, 5108, 5098, 575, 4923, 8879, 14441, 9684, 12674, 2]
+// Dependencies: [5035, 5186, 5193, 5183, 575, 5008, 8379, 8408, 8409, 8410, 2]
 // Exports: default
 
-// Module 14440 (createCommonMessage)
+// Module 8407 (createCommonMessage)
 import nativeDefault from "native" /* 575 */;
-import DateUtils from "DateUtils" /* 4923 */;
-import shared from "shared" /* 5108 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8879 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9684 */;
-import MessageAccessibilityActions from "MessageAccessibilityActions" /* 12674 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14441 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import DateUtils from "DateUtils" /* 5008 */;
+import shared from "shared" /* 5193 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8379 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8408 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 8409 */;
+import MessageAccessibilityActions from "MessageAccessibilityActions" /* 8410 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const ColorUtils = tmp(5098);
+const ColorUtils = tmp(5183);
 let createStyles = createStyles_mod;
 const result = createStyles.experimental_createToken((theme) => {
   theme = theme.theme;
@@ -46,7 +46,7 @@ export default function createCommonMessage(reactions) {
   ({ message, theme } = reactions);
   reactions = reactions.reactions;
   const tmp = closure_4(theme);
-  const obj = { id: message.id, channelId: message.channel_id, type: message.type, mentioned: message.mentioned, timestamp: obj2.calendarFormat(message.timestamp, true), timestampColor: tmp.timestampColor, dark: obj3.isThemeDark(theme), highlightColor: tmp.highlightColor, reactions, swipeToReplyIconUrl: obj4.getAssetUriForEmbed(AssetRegistryDefault2), swipeToEditIconUrl: obj5.getAssetUriForEmbed(AssetRegistryDefault), accessibilityActions: obj6.createMessageAccessibilityActions(message, channel) };
+  const obj = { id: message.id, channelId: message.channel_id, type: message.type, mentioned: message.mentioned, timestamp: obj2.calendarFormat(message.timestamp, true), timestampColor: tmp.timestampColor, dark: obj3.isThemeDark(theme), highlightColor: tmp.highlightColor, reactions, swipeToReplyIconUrl: obj4.getAssetUriForEmbed(AssetRegistryDefault), swipeToEditIconUrl: obj5.getAssetUriForEmbed(AssetRegistryDefault2), accessibilityActions: obj6.createMessageAccessibilityActions(message, channel) };
   channel = ChannelStore.getChannel(message.channel_id);
   obj2 = DateUtils;
   obj3 = shared;

@@ -1,12 +1,12 @@
-// Module ID: 12385
-// Function ID: 12386
+// Module ID: 12223
+// Function ID: 12224
 // Name: ApplyBuildOverrideUtils
-// Dependencies: [5, 502, 12386, 1286, 1377, 2]
+// Dependencies: [5, 502, 10927, 1287, 1378, 2]
 // Exports: applyPublicBuildOverride, applyStaffBuildOverride, clearBuildOverride, getPublicBuildOverrideLink
 
-// Module 12385 (ApplyBuildOverrideUtils)
-import HTTPUtils from "HTTPUtils" /* 1286 */;
-import BuildOverrideUtils from "BuildOverrideUtils" /* 1377 */;
+// Module 12223 (ApplyBuildOverrideUtils)
+import HTTPUtils from "HTTPUtils" /* 1287 */;
+import BuildOverrideUtils from "BuildOverrideUtils" /* 1378 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
@@ -207,11 +207,11 @@ obj = function _clearBuildOverride() {
     let c2;
     let c3;
     let closure_1;
-    let obj9;
+    let obj6;
     const HTTP = HTTPUtils.HTTP;
-    const obj4 = { url: obj9.getAPIEndpoint(closure_2_5), oldFormErrors: true, rejectWithError: false };
+    const obj4 = { url: obj6.getAPIEndpoint(closure_2_5), oldFormErrors: true, rejectWithError: false };
     const del = HTTP.del;
-    obj9 = BuildOverrideUtils;
+    obj6 = BuildOverrideUtils;
     const value = await del(obj4);
     await closure_129_2(value);
     return value;

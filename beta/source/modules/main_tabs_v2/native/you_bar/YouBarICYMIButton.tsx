@@ -1,19 +1,19 @@
-// Module ID: 18256
-// Function ID: 18257
+// Module ID: 18624
+// Function ID: 18625
 // Name: YouBarICYMIButton
-// Dependencies: [19, 16756, 21, 5101, 575, 18257, 18255, 14976, 5278, 1112, 2]
+// Dependencies: [19, 17115, 21, 5186, 575, 18625, 18623, 15690, 5363, 1113, 2]
 
-// Module 18256 (YouBarICYMIButton)
+// Module 18624 (YouBarICYMIButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1112 */;
-import RootNavigationRef from "RootNavigationRef" /* 5278 */;
-import FlashIcon2 from "FlashIcon" /* 14976 */;
-import YouBarConstants from "YouBarConstants" /* 16756 */;
-import YouBarButtonDefault from "YouBarButton" /* 18255 */;
-import useICYMITabBadgeDefault from "useICYMITabBadge" /* 18257 */;
+import intl2 from "intl" /* 1113 */;
+import RootNavigationRef from "RootNavigationRef" /* 5363 */;
+import FlashIcon2 from "FlashIcon" /* 15690 */;
+import YouBarConstants from "YouBarConstants" /* 17115 */;
+import YouBarButtonDefault from "YouBarButton" /* 18623 */;
+import useICYMITabBadgeDefault from "useICYMITabBadge" /* 18625 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -34,7 +34,7 @@ const memoResult = react.memo(function YouBarICYMIButton(hasNameplate) {
   if (hasNameplate) {
     str = "white";
   }
-  const intl = tmp5(1112).intl;
+  const intl = tmp5(1113).intl;
   return <tmp4 hasNameplate={hasNameplate} icon={null} hasBadge={showDot} badgeStyle={tmp.badge} onPress={function onPress() {
     const obj = RootNavigationRef;
     const rootNavigationRef = obj.getRootNavigationRef();

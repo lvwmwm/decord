@@ -1,17 +1,17 @@
-// Module ID: 6840
-// Function ID: 6841
+// Module ID: 6503
+// Function ID: 6504
 // Name: ChannelMessages
-// Dependencies: [1071, 3, 6841, 11, 6451, 12, 6842, 6843, 6844, 2]
+// Dependencies: [1071, 3, 6504, 11, 6116, 12, 6505, 6506, 6507, 2]
 // Exports: flatMapChannelMessages
 
-// Module 6840 (ChannelMessages)
+// Module 6503 (ChannelMessages)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6451 */;
-import EnsureReceivedMessagesAddedInOrderExperimentDefault from "EnsureReceivedMessagesAddedInOrderExperiment" /* 6841 */;
-import flow_Client from "flow/Client" /* 6842 */;
-import SortedArrayUtilsAll from "SortedArrayUtils" /* 6844 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6116 */;
+import EnsureReceivedMessagesAddedInOrderExperimentDefault from "EnsureReceivedMessagesAddedInOrderExperiment" /* 6504 */;
+import flow_Client from "flow/Client" /* 6505 */;
+import SortedArrayUtilsAll from "SortedArrayUtils" /* 6507 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -1506,7 +1506,7 @@ class ChannelMessages {
           jumpType = jump.jumpType;
         }
         if (jumpType == null) {
-          jumpType = id(6842).JumpType.ANIMATED;
+          jumpType = id(6505).JumpType.ANIMATED;
         }
         let obj2 = { ready: true, loadingMore: false, jumpType, jumpFlash: flag8, jumped: null != jump, jumpedToPresent: flag9, jumpTargetId: messageId, jumpTargetOffset: num, jumpSequenceId: null, jumpReturnTargetId: null, onJumpComplete: null, hasMoreBefore: null, hasMoreAfter: null, cached: null, hasFetched: null, error: false, initialScrollSequenceId: null, suppressRowAnimationSequenceId: null };
         flag8 = undefined;
@@ -1675,7 +1675,7 @@ class ChannelMessages {
     let reversed;
     let sum;
     const self = this;
-    let obj = reversed(6843);
+    let obj = reversed(6506);
     const result = obj.requireSortedDescending(messages);
     const mapped = messages.map((item) => mergeMessage(self, item));
     reversed = mapped.reverse();

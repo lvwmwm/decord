@@ -1,18 +1,18 @@
-// Module ID: 15007
-// Function ID: 15008
+// Module ID: 15717
+// Function ID: 15718
 // Name: GroupAvatar
-// Dependencies: [19, 17, 5102, 21, 5101, 575, 5108, 7112, 563, 1655, 5311, 5702, 5692, 5788, 2]
+// Dependencies: [19, 17, 5187, 21, 5186, 575, 5193, 6653, 563, 1658, 5734, 5719, 5708, 5904, 2]
 // Exports: default
 
-// Module 15007 (GroupAvatar)
+// Module 15717 (GroupAvatar)
 import react_native from "react-native" /* 17 */;
 import react2 from "react" /* 19 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import FastImageDefault from "FastImage" /* 5788 */;
-import AccessibilityStore from "AccessibilityStore" /* 5102 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import AccessibilityStore from "AccessibilityStore" /* 5187 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 const react_mod = react2;

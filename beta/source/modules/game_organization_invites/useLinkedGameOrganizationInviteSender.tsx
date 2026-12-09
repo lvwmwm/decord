@@ -1,37 +1,37 @@
-// Module ID: 15441
-// Function ID: 15442
+// Module ID: 15327
+// Function ID: 15328
 // Name: useLinkedGameOrganizationInviteSender
-// Dependencies: [19, 10556, 4972, 504, 12193, 12205, 12208, 2]
+// Dependencies: [19, 10715, 5057, 504, 12088, 12100, 12103, 2]
 // Exports: default
 
-// Module 15441 (useLinkedGameOrganizationInviteSender)
-import InstantInviteSendStateStore from "InstantInviteSendStateStore" /* 10556 */;
-import getGameOrganizationInviteSendStateKeyDefault from "getGameOrganizationInviteSendStateKey" /* 12193 */;
-import sendGameOrganizationInviteDefault from "sendGameOrganizationInvite" /* 12205 */;
-import showGameOrganizationInviteErrorToastDefault from "showGameOrganizationInviteErrorToast" /* 12208 */;
+// Module 15327 (useLinkedGameOrganizationInviteSender)
+import InstantInviteSendStateStore from "InstantInviteSendStateStore" /* 10715 */;
+import getGameOrganizationInviteSendStateKeyDefault from "getGameOrganizationInviteSendStateKey" /* 12088 */;
+import sendGameOrganizationInviteDefault from "sendGameOrganizationInvite" /* 12100 */;
+import showGameOrganizationInviteErrorToastDefault from "showGameOrganizationInviteErrorToast" /* 12103 */;
 import react_mod from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4972 */;
+import GuildStore from "GuildStore" /* 5057 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, dependencyMap;
+let _require, importDefault;
 
 let react = react_mod;
 let closure_4 = InstantInviteSendStateStore.useInstantInviteSendStates;
 const result = size.fileFinishedImporting("modules/game_organization_invites/useLinkedGameOrganizationInviteSender.tsx");
 
-export default function useLinkedGameOrganizationInviteSender(arg0) {
-  let closure_0;
-  let closure_2;
+export default function useLinkedGameOrganizationInviteSender(linkedGuildId, source) {
   let closure_3;
   let items1;
   let items2;
-  _require = arg0;
-  const tmp = dependencyMap;
+  let stateFromStores;
+  _require = linkedGuildId;
+  importDefault = source;
+  const tmp = stateFromStores;
+  let obj = require("get initialized");
   const items = [GuildStore];
-  const obj = require("get initialized");
-  const stateFromStores = obj.useStateFromStores(items, () => {
-    const guild = GuildStore.getGuild(closure_0);
+  stateFromStores = obj.useStateFromStores(items, () => {
+    const guild = GuildStore.getGuild(linkedGuildId);
     let prop;
     if (guild != null) {
       prop = guild.linkedGameOrganization;
@@ -43,21 +43,21 @@ export default function useLinkedGameOrganizationInviteSender(arg0) {
   });
   let tmp3 = null;
   if (null != stateFromStores) {
-    tmp3 = stateFromStores(12193)(stateFromStores);
+    tmp3 = require("getGameOrganizationInviteSendStateKey")(stateFromStores);
   }
-  dependencyMap = tmp3;
+  react = tmp3;
   let tmp5 = closure_4((arg0) => {
     let tmp2;
-    if (null != closure_2) {
+    if (null != closure_3) {
       tmp2 = arg0[tmp];
     }
     return tmp2;
   });
-  react = tmp5;
+  closure_4 = tmp5;
   const obj2 = {
     getSendState: react.useCallback((arg0) => {
       let tmp2;
-      if (closure_3 != null) {
+      if (closure_4 != null) {
         tmp2 = tmp[arg0];
       }
       if (tmp2 == null) {
@@ -68,12 +68,13 @@ export default function useLinkedGameOrganizationInviteSender(arg0) {
     handleInvite: react.useCallback((arg0) => {
       if (null != stateFromStores) {
         const tmp5 = sendGameOrganizationInviteDefault;
+        const obj = { source, linkedGuildId };
         const tmp6 = getGameOrganizationInviteSendStateKeyDefault(stateFromStores);
-        tmp5(tmp6, stateFromStores, arg0, showGameOrganizationInviteErrorToastDefault);
+        tmp5(tmp6, stateFromStores, arg0, showGameOrganizationInviteErrorToastDefault, obj);
       }
     }, items2)
   };
   items1 = [tmp5];
-  items2 = [stateFromStores];
+  items2 = [stateFromStores, source, linkedGuildId];
   return obj2;
 };

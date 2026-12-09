@@ -1,67 +1,75 @@
-// Module ID: 12049
-// Function ID: 12050
+// Module ID: 11492
+// Function ID: 11493
 // Name: MessageViewTrackingManager
-// Dependencies: [1071, 1265, 6438, 1256, 7533, 1456, 1257, 2]
+// Dependencies: [1071, 1266, 7637, 1257, 7563, 1458, 1258, 2]
 
-// Module 12049 (MessageViewTrackingManager)
+// Module 11492 (MessageViewTrackingManager)
 import Constants from "Constants" /* 1071 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
-import LRUCacheDefault from "LRUCache" /* 1456 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
+import LRUCacheDefault from "LRUCache" /* 1458 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
 import size from "module_2" /* 2 */;
 
 let set;
 
 function getAnalyticsConfig(type) {
   let items;
+  let items1;
   let obj;
-  let obj18;
-  let obj20;
+  let obj21;
+  let obj23;
+  let obj25;
   let obj4;
   let obj8;
   type = type.type;
   if (obj.ANNOUNCEMENT === type) {
     const obj2 = { event: AnalyticEvents.ANNOUNCEMENT_MESSAGE_VIEWED, properties: obj4 };
     obj4 = { message_id: null, channel_id: null, guild_id: null, source_channel_id: null, source_guild_id: null };
-    ({ messageId: obj9.message_id, channelId: obj9.channel_id, guildId: obj9.guild_id, sourceChannelId: obj9.source_channel_id, sourceGuildId: obj9.source_guild_id } = type);
+    ({ messageId: obj11.message_id, channelId: obj11.channel_id, guildId: obj11.guild_id, sourceChannelId: obj11.source_channel_id, sourceGuildId: obj11.source_guild_id } = type);
     return obj2;
   } else if (obj.APP_EMBED === type) {
     const obj6 = { event: AnalyticEvents.APP_EMBED_VIEWED, properties: obj8 };
     obj8 = { application_id: null, link_type: null, message_id: null, channel_id: null, guild_id: null };
-    ({ applicationId: obj7.application_id, linkType: obj7.link_type, messageId: obj7.message_id, channelId: obj7.channel_id, guildId: obj7.guild_id } = type);
+    ({ applicationId: obj9.application_id, linkType: obj9.link_type, messageId: obj9.message_id, channelId: obj9.channel_id, guildId: obj9.guild_id } = type);
     return obj6;
   } else if (obj.OFFICIAL_MESSAGE === type) {
-    const obj17 = { event: AnalyticEvents.OFFICIAL_MESSAGE_VIEWED, properties: obj18 };
-    obj18 = { message_id: null, channel_id: null, guild_id: null };
-    ({ messageId: obj5.message_id, channelId: obj5.channel_id, guildId: obj5.guild_id } = type);
-    return obj17;
+    const obj10 = { event: AnalyticEvents.OFFICIAL_MESSAGE_VIEWED, properties: obj21 };
+    obj21 = { message_id: null, channel_id: null, guild_id: null };
+    ({ messageId: obj7.message_id, channelId: obj7.channel_id, guildId: obj7.guild_id } = type);
+    return obj10;
   } else if (obj.VOICE_INVITE_EMBED === type) {
-    const obj19 = { event: discord_common_AnalyticsUtils.ImpressionNames.VOICE_INVITE_EMBED, properties: obj20 };
-    ({ inviteCode: obj3.invite_code, inviteGuildId: obj3.invite_guild_id, inviteChannelId: obj3.invite_channel_id, inviteInstanceId: obj3.invite_instance_id, hasActiveStream: obj3.has_active_stream } = type);
-    obj20 = { impression_type: discord_common_AnalyticsUtils.ImpressionTypes.VIEW, invite_code: null, invite_guild_id: null, invite_channel_id: null, invite_instance_id: null, has_active_stream: null, location_stack: items };
+    const obj22 = { event: discord_common_AnalyticsUtils.ImpressionNames.VOICE_INVITE_EMBED, properties: obj23 };
+    ({ inviteCode: obj5.invite_code, inviteGuildId: obj5.invite_guild_id, inviteChannelId: obj5.invite_channel_id, inviteInstanceId: obj5.invite_instance_id, hasActiveStream: obj5.has_active_stream } = type);
+    obj23 = { impression_type: discord_common_AnalyticsUtils.ImpressionTypes.VIEW, invite_code: null, invite_guild_id: null, invite_channel_id: null, invite_instance_id: null, has_active_stream: null, location_stack: items };
     items = [AnalyticsLocationDefault.INVITE_EMBED];
-    return obj19;
+    return obj22;
+  } else if (obj.GAME_ORGANIZATION_INVITE_EMBED === type) {
+    const obj24 = { event: discord_common_AnalyticsUtils.ImpressionNames.GAME_ORGANIZATION_INVITE_EMBED, properties: obj25 };
+    ({ guildId: obj3.guild_id, channelId: obj3.channel_id, inviteCode: obj3.invite_code, applicationId: obj3.application_id, gameOrganizationId: obj3.game_organization_id, linkedGuildId: obj3.linked_guild_id, isInviter: obj3.is_inviter, ctaState: obj3.cta_state, errorState: obj3.error_state } = type);
+    obj25 = { impression_type: discord_common_AnalyticsUtils.ImpressionTypes.VIEW, guild_id: null, channel_id: null, invite_code: null, application_id: null, game_organization_id: null, linked_guild_id: null, is_inviter: null, cta_state: null, error_state: null, location_stack: items1 };
+    items1 = [AnalyticsLocationDefault.GAME_ORGANIZATION_INVITE_EMBED];
+    return obj24;
   } else {
     obj = GlobalUtils;
     return obj.assertNever(type);
   }
 }
 function getMessageViewKey(type) {
-  let combined;
-  if (type.type === obj.VOICE_INVITE_EMBED) {
-    const _HermesInternal2 = HermesInternal;
-    combined = "" + type.messageId + "-" + type.inviteCode + "-" + type.type;
-  } else {
-    const _HermesInternal = HermesInternal;
-    combined = "" + type.messageId + "-" + type.type;
+  if (type.type !== obj.VOICE_INVITE_EMBED) {
+    let combined;
+    if (type.type !== tmp.GAME_ORGANIZATION_INVITE_EMBED) {
+      const _HermesInternal = HermesInternal;
+      combined = "" + type.messageId + "-" + type.type;
+    }
+    return combined;
   }
-  return combined;
+  combined = "" + type.messageId + "-" + type.inviteCode + "-" + type.type;
 }
 const AnalyticEvents = Constants.AnalyticEvents;
-const MessageViewTrackingType = { ANNOUNCEMENT: "announcement", APP_EMBED: "app_embed", OFFICIAL_MESSAGE: "official_message", VOICE_INVITE_EMBED: "voice_invite_embed" };
+const MessageViewTrackingType = { ANNOUNCEMENT: "announcement", APP_EMBED: "app_embed", OFFICIAL_MESSAGE: "official_message", VOICE_INVITE_EMBED: "voice_invite_embed", GAME_ORGANIZATION_INVITE_EMBED: "game_organization_invite_embed" };
 class MessageViewTrackingManager extends AutomaticLifecycleManager {
   constructor() {
     const applyArgumentsResult = HermesBuiltin.applyArguments(this, new.target);
@@ -80,36 +88,36 @@ class MessageViewTrackingManager extends AutomaticLifecycleManager {
     return applyArgumentsResult;
   }
   handleMessageBecameVisible(type) {
-    let combined;
     const self = this;
     let closure_1 = type;
-    if (type.type === obj.VOICE_INVITE_EMBED) {
-      const _HermesInternal2 = HermesInternal;
-      combined = "" + type.messageId + "-" + type.inviteCode + "-" + type.type;
-    } else {
-      const _HermesInternal = HermesInternal;
-      combined = "" + type.messageId + "-" + type.type;
-    }
-    if (null == self.currentlyVisibleMessageTimers[combined]) {
-      let viewsInCurrentChannel = self.viewsInCurrentChannel;
-      if (!viewsInCurrentChannel.has(combined)) {
-        let recentViewTimes = self.recentViewTimes;
-        const value = recentViewTimes.get(combined);
-        if (null == value) {
-          const _setTimeout = setTimeout;
-          self.currentlyVisibleMessageTimers[combined] = setTimeout(() => {
-            delete self.currentlyVisibleMessageTimers[combined];
-            const viewsInCurrentChannel = self.viewsInCurrentChannel;
-            viewsInCurrentChannel.add(combined);
-            const recentViewTimes = self.recentViewTimes;
-            const result = recentViewTimes.set(combined, Date.now());
-            self.bufferViewTrack(closure_1);
-          }, 1000);
-        } else {
-          const _Date = Date;
+    if (type.type !== obj.VOICE_INVITE_EMBED) {
+      let combined;
+      if (type.type !== tmp.GAME_ORGANIZATION_INVITE_EMBED) {
+        const _HermesInternal = HermesInternal;
+        combined = "" + type.messageId + "-" + type.type;
+      }
+      if (null == self.currentlyVisibleMessageTimers[combined]) {
+        let viewsInCurrentChannel = self.viewsInCurrentChannel;
+        if (!viewsInCurrentChannel.has(combined)) {
+          let recentViewTimes = self.recentViewTimes;
+          const value = recentViewTimes.get(combined);
+          if (null == value) {
+            const _setTimeout = setTimeout;
+            self.currentlyVisibleMessageTimers[combined] = setTimeout(() => {
+              delete self.currentlyVisibleMessageTimers[combined];
+              const viewsInCurrentChannel = self.viewsInCurrentChannel;
+              viewsInCurrentChannel.add(combined);
+              const recentViewTimes = self.recentViewTimes;
+              const result = recentViewTimes.set(combined, Date.now());
+              self.bufferViewTrack(closure_1);
+            }, 1000);
+          } else {
+            const _Date = Date;
+          }
         }
       }
     }
+    combined = "" + type.messageId + "-" + type.inviteCode + "-" + type.type;
   }
   handleMessageLostVisibility(arg0, arg1, arg2) {
     let combined;

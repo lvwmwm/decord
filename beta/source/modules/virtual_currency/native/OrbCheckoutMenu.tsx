@@ -1,16 +1,16 @@
-// Module ID: 17407
-// Function ID: 17408
+// Module ID: 17765
+// Function ID: 17766
 // Name: OrbCheckoutMenu
-// Dependencies: [32, 19, 21, 5101, 6188, 11676, 2121, 5783, 6203, 5692, 7332, 5699, 2]
+// Dependencies: [32, 19, 21, 5186, 5755, 14751, 2124, 5899, 6802, 5708, 6913, 5722, 2]
 // Exports: default
 
-// Module 17407 (OrbCheckoutMenu)
-import asyncRequire from "asyncRequire" /* 2121 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
+// Module 17765 (OrbCheckoutMenu)
+import asyncRequire from "asyncRequire" /* 2124 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -37,13 +37,13 @@ export default function OrbCheckoutMenu() {
             obj.open("ORB_CHECKOUT_SUCCESS", { text: "Successfully redeemed item with Orbs" });
           }
       };
-      obj.pushLazy(asyncRequire(11676, dependencyMap.paths), obj2);
+      obj.pushLazy(asyncRequire(14751, dependencyMap.paths), obj2);
     }
   }, items);
   let obj = { children: items1 };
-  const Card = value(6203).Card;
+  const Card = value(6802).Card;
   let obj2 = { style: tmp.title, variant: "body-md/semibold", children: "Redeem SKU for Orbs" };
-  items1 = [closure_5(value(5692).Text, obj2), , , ];
+  items1 = [closure_5(value(5708).Text, obj2), , , ];
   const obj3 = {
     containerStyle: tmp.textInput,
     label: "SKU ID",
@@ -53,10 +53,10 @@ export default function OrbCheckoutMenu() {
     },
     clearable: true
   };
-  items1[1] = closure_5(value(7332).TextInput, obj3);
+  items1[1] = closure_5(value(6913).TextInput, obj3);
   const obj4 = { style: tmp.title, variant: "body-md/semibold", children: "Checkout will open with the orb price of the product, if it exists" };
-  items1[2] = closure_5(value(5692).Text, obj4);
+  items1[2] = closure_5(value(5708).Text, obj4);
   const obj5 = { text: "Open Orbs Checkout", variant: "primary", onPress: callback, disabled: null == value };
-  items1[3] = closure_5(value(5699).Button, obj5);
+  items1[3] = closure_5(value(5722).Button, obj5);
   return closure_6(Card, obj);
 };

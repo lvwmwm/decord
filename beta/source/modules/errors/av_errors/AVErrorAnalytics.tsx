@@ -1,27 +1,28 @@
-// Module ID: 20464
-// Function ID: 20465
+// Module ID: 20838
+// Function ID: 20839
 // Name: AVErrorAnalytics
-// Dependencies: [32, 5918, 5920, 6087, 4950, 2133, 5909, 6000, 5004, 8462, 1071, 5913, 6093, 6874, 8468, 12, 6096, 6009, 1374, 5107, 1257, 2]
+// Dependencies: [32, 5411, 5413, 5587, 5035, 2136, 5396, 5492, 5089, 5764, 1071, 5398, 5594, 5769, 5886, 12, 5597, 5503, 1375, 5555, 5192, 1258, 2]
 // Exports: sendAVErrorAnalyticsEvent
 
-// Module 20464 (AVErrorAnalytics)
+// Module 20838 (AVErrorAnalytics)
 import Constants2 from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import ProcessUtilsDefault from "ProcessUtils" /* 1374 */;
-import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5107 */;
-import SystemAnalyticsStore from "SystemAnalyticsStore" /* 5920 */;
-import WindowVisibilityVideoManager2 from "WindowVisibilityVideoManager" /* 6009 */;
-import VideoQualityStats from "VideoQualityStats" /* 6096 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import ProcessUtilsDefault from "ProcessUtils" /* 1375 */;
+import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5192 */;
+import SystemAnalyticsStore from "SystemAnalyticsStore" /* 5413 */;
+import WindowVisibilityVideoManager2 from "WindowVisibilityVideoManager" /* 5503 */;
+import sanitizeAudioDeviceHardwareIdDefault from "sanitizeAudioDeviceHardwareId" /* 5555 */;
+import VideoQualityStats from "VideoQualityStats" /* 5597 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import MediaEngineStatsStore from "MediaEngineStatsStore" /* 5918 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 6087 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import MediaEngineStore from "MediaEngineStore" /* 2133 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5909 */;
-import RTCRegionStore from "RTCRegionStore" /* 6000 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 8462 */;
-import Constants from "Constants" /* 5913 */;
+import MediaEngineStatsStore from "MediaEngineStatsStore" /* 5411 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5587 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import MediaEngineStore from "MediaEngineStore" /* 2136 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
+import RTCRegionStore from "RTCRegionStore" /* 5492 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5764 */;
+import Constants from "Constants" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -89,22 +90,21 @@ const AnalyticEvents = Constants2.AnalyticEvents;
 const result = size.fileFinishedImporting("modules/errors/av_errors/AVErrorAnalytics.tsx");
 
 export function sendAVErrorAnalyticsEvent(error, context) {
-  let closure_21;
-  let closure_22;
   let closure_23;
   let closure_24;
   let closure_25;
   let closure_26;
+  let closure_27;
+  let closure_28;
   let closure_4;
   let errorInfo;
   let errorMessage;
   let inboundStats;
-  let tmp32;
+  let tmp34;
   let videoEncoder;
   _require = error;
-  let tmp = _require;
   let tmp2 = errorInfo;
-  let obj = require("AVError");
+  const obj = require("AVError");
   errorInfo = obj.getErrorInfo(error);
   let channelId;
   const voiceChannelId = videoEncoder.getVoiceChannelId();
@@ -166,6 +166,14 @@ export function sendAVErrorAnalyticsEvent(error, context) {
   if ("audioOutputDeviceName" in context) {
     prop1 = context.audioOutputDeviceName;
   }
+  let prop2 = null;
+  if ("audioInputDeviceHardwareId" in context) {
+    prop2 = context.audioInputDeviceHardwareId;
+  }
+  let prop3 = null;
+  if ("audioOutputDeviceHardwareId" in context) {
+    prop3 = context.audioOutputDeviceHardwareId;
+  }
   let videoDeviceName;
   if ("videoDeviceName" in context) {
     videoDeviceName = context.videoDeviceName;
@@ -174,13 +182,13 @@ export function sendAVErrorAnalyticsEvent(error, context) {
   if ("userId" in context) {
     userId = context.userId;
   }
-  let prop2;
+  let prop4;
   if ("voiceProcessingErrorDetails" in context) {
-    prop2 = context.voiceProcessingErrorDetails;
+    prop4 = context.voiceProcessingErrorDetails;
   }
   let decodeStreamKeyResult = null;
   if (null != streamKey) {
-    const tmpResult = tmp(tmp2[13]);
+    const tmpResult = require("StreamKeyUtils");
     decodeStreamKeyResult = tmpResult.decodeStreamKey(streamKey);
   }
   let rTCConnection = null;
@@ -189,9 +197,10 @@ export function sendAVErrorAnalyticsEvent(error, context) {
   }
   let rTCConnection1 = rTCConnection;
   if (null == streamKey) {
+    let tmp26 = rtcConnectionId;
     rTCConnection1 = rtcConnectionId.getRTCConnection();
   }
-  let tmp25 = null;
+  let tmp27 = null;
   if (null != streamKey) {
     let streamApplication;
     if (rTCConnection != null) {
@@ -200,16 +209,15 @@ export function sendAVErrorAnalyticsEvent(error, context) {
         streamApplication = analyticsContext.streamApplication;
       }
     }
-    tmp25 = streamApplication;
+    tmp27 = streamApplication;
   }
   const state = underlyingError.getState();
-  ({ resolution: closure_21, fps: closure_22 } = state);
-  const tmpResult2 = tmp(tmp2[14]);
-  const runningGameAnalytics = tmpResult2.getRunningGameAnalytics(tmp25);
-  ({ gameName: closure_23, gameId: closure_24, exe: closure_25, distributor: closure_26 } = runningGameAnalytics);
+  ({ resolution: closure_23, fps: closure_24 } = state);
+  const tmpResult2 = require("GameAnalyticsUtils");
+  const runningGameAnalytics = tmpResult2.getRunningGameAnalytics(tmp27);
+  ({ gameName: closure_25, gameId: closure_26, exe: closure_27, distributor: closure_28 } = runningGameAnalytics);
   const isErrorOutbound = errorInfo.isErrorOutbound;
   if (mediaContext == null) {
-    let tmp29 = audioInputDeviceName;
     mediaContext = audioInputDeviceName.DEFAULT;
   }
   if (null != decodeStreamKeyResult) {
@@ -236,21 +244,22 @@ export function sendAVErrorAnalyticsEvent(error, context) {
   }
   if (null != streamKey) {
     if (null != decodeStreamKeyResult) {
+      let tmp39 = rTCConnection1 == null;
       if (isErrorOutbound) {
         let found;
-        if (rTCConnection1 != null) {
+        if (!tmp39) {
           const outboundStats = rTCConnection1.getOutboundStats();
           if (outboundStats != null) {
             found = outboundStats.find((quality) => quality.quality === prop1);
           }
         }
         inboundStats = found;
-      } else if (rTCConnection1 != null) {
+      } else if (!tmp39) {
         inboundStats = rTCConnection1.getInboundStats(decodeStreamKeyResult.ownerId);
       }
-      tmp32 = inboundStats;
+      tmp34 = inboundStats;
     }
-    inboundStats = tmp32;
+    inboundStats = tmp34;
     const promise = mediaContext();
     promise.then((cpu_brand) => {
       let WindowVisibilityVideoManager;
@@ -271,6 +280,8 @@ export function sendAVErrorAnalyticsEvent(error, context) {
       let gpu_driver_version;
       let gpu_memory;
       let guild_id;
+      let hardwareId;
+      let hardwareId2;
       let hostname;
       let inputDeviceOSMuted;
       let inputDeviceOSVolume;
@@ -287,69 +298,73 @@ export function sendAVErrorAnalyticsEvent(error, context) {
       let parseDecoderResult;
       let parseEncoderResult;
       let processTimeUs;
-      let prop3;
-      let prop4;
       let region;
       let region1;
       let rtcWorkerVersion;
       let sampleRate;
       let setupCount;
-      let tmp;
       let tmp101;
-      let tmp102;
       let tmp103;
-      let tmp104;
+      let tmp105;
+      let tmp106;
+      let tmp107;
+      let tmp108;
       let tmp11;
-      let tmp116Result3;
-      let tmp123;
-      let tmp127;
-      let tmp131;
-      let tmp17;
-      let tmp2;
-      let tmp22;
+      let tmp120Result5;
+      let tmp120Result6;
+      let tmp120Result7;
+      let tmp128;
+      let tmp132;
+      let tmp135;
+      let tmp15;
+      let tmp21;
+      let tmp26;
       let tmp5;
-      let tmp58;
-      let tmp68;
-      let tmp7;
-      let tmp76;
-      let tmp91;
-      let tmp94;
-      let tmp97;
-      let tmp99;
+      let tmp6;
+      let tmp62;
+      let tmp72;
+      let tmp80;
+      let tmp9;
+      let tmp95;
+      let tmp98;
       let type;
       let voiceVersion;
-      const f121230 = (type) => "video" === type.type;
-      const f121231 = (type) => "video" === type.type;
-      const obj = { error_name: error.valueOf(), error_code: errorInfo.errorCode, error_severity: errorInfo.severity, error_category: errorInfo.category, underlying_error: tmp, error_message: tmp2, guild_id, channel_id: tmp5, channel_type: type, rtc_connection_id: tmp7, media_session_id: mediaSessionId, parent_media_session_id: parentMediaSessionId, context: tmp11, voice_backend_version: voiceVersion, rtc_worker_backend_version: rtcWorkerVersion, guild_region: region, hostname, duration: durationSeconds, participant_type: tmp17, num_frames: num, num_packets: num2, num_bytes: num3, num_packets_lost: num4, video_codec: parseCodecTypeResult, video_encoder: parseEncoderResult, video_decoder: parseDecoderResult, audio_capture_sample_rate_mismatch_percent: tmp58, audio_capture_processing_sample_rate: currentSampleRate, voice_processing_process_time_us: processTimeUs, voice_processing_frame_count: frameCount, voice_processing_sample_rate: sampleRate, voice_processing_setup_count: setupCount, incoming_video_stopped_for_occlusion: !WindowVisibilityVideoManager.isIncomingVideoEnabled(), bitrate, target_bitrate: tmp76, fps: frameRateDecode, target_fps: tmp91, sender_user_id: ownerId, stream_region: region1, stream_source_type: tmp94, num_stream_viewers: numViewers, video_input_resolution_height: tmp97, video_input_frame_rate: tmp99, screenshare_capture_method: getCurrentScreenshareCaptureMethod(mediaEngineConnectionId), share_application_name: tmp101, share_application_id: tmp102, share_application_executable: tmp103, share_application_distributor: tmp104, cpu_brand, cpu_vendor, cpu_memory, gpu_brand, gpu_count, gpu_memory, gpu_device_vendor_id, gpu_device_device_id, gpu_device_sub_sys_id: prop2, gpu_device_revision, gpu_driver_version, cpu_usage: currentCPUUsagePercent, memory_usage: currentMemoryUsageKB, outbound_bitrate_estimate: prop3, inbound_bitrate_estimate: prop4, hardware_enabled: MediaEngineStore.getHardwareEncoding(), audio_input_device_name: tmp123, audio_output_device_name: tmp127, video_device_name: tmp131, audio_subsystem: mediaEngine.getAudioSubsystem(), automatic_audio_subsystem: MediaEngineStore.getSettings().automaticAudioSubsystem, audio_layer: mediaEngine1.getAudioLayer(), audio_input_mode: MediaEngineStore.getSettings().mode, automatic_audio_input_sensitivity_enabled: MediaEngineStore.getSettings().modeOptions.autoThreshold, audio_input_sensitivity: MediaEngineStore.getSettings().modeOptions.threshold, echo_cancellation_enabled: MediaEngineStore.getEchoCancellation(), noise_suppression_enabled: MediaEngineStore.getNoiseSuppression(), noise_cancellation_enabled: MediaEngineStore.getNoiseCancellation(), automatic_gain_control_enabled: MediaEngineStore.getAutomaticGainControl(), sidechain_compression_enabled: MediaEngineStore.getSidechainCompression(), input_volume: MediaEngineStore.getInputVolume(), output_volume: MediaEngineStore.getOutputVolume(), audio_input_device_count: Object.keys(MediaEngineStore.getInputDevices()).length, audio_output_device_count: Object.keys(MediaEngineStore.getOutputDevices()).length, app_hardware_acceleration_enabled: tmp116Result3.getAppHardwareAccelerationEnabled(), input_device_os_muted: inputDeviceOSMuted, input_device_os_volume: inputDeviceOSVolume };
-      tmp = underlyingError;
+      const f122722 = (type) => "video" === type.type;
+      const f122723 = (type) => "video" === type.type;
+      const inputDevices = MediaEngineStore.getInputDevices();
+      const tmp2 = inputDevices[MediaEngineStore.getInputDeviceId(MediaEngineStore)];
+      const outputDevices = MediaEngineStore.getOutputDevices();
+      const tmp4 = outputDevices[MediaEngineStore.getOutputDeviceId(MediaEngineStore)];
+      const obj2 = { error_name: error.valueOf(), error_code: errorInfo.errorCode, error_severity: errorInfo.severity, error_category: errorInfo.category, underlying_error: tmp5, error_message: tmp6, guild_id, channel_id: tmp9, channel_type: type, rtc_connection_id: tmp11, media_session_id: mediaSessionId, parent_media_session_id: parentMediaSessionId, context: tmp15, voice_backend_version: voiceVersion, rtc_worker_backend_version: rtcWorkerVersion, guild_region: region, hostname, duration: durationSeconds, participant_type: tmp21, num_frames: num, num_packets: num2, num_bytes: num3, num_packets_lost: num4, video_codec: parseCodecTypeResult, video_encoder: parseEncoderResult, video_decoder: parseDecoderResult, audio_capture_sample_rate_mismatch_percent: tmp62, audio_capture_processing_sample_rate: currentSampleRate, voice_processing_process_time_us: processTimeUs, voice_processing_frame_count: frameCount, voice_processing_sample_rate: sampleRate, voice_processing_setup_count: setupCount, incoming_video_stopped_for_occlusion: !WindowVisibilityVideoManager.isIncomingVideoEnabled(), bitrate, target_bitrate: tmp80, fps: frameRateDecode, target_fps: tmp95, sender_user_id: ownerId, stream_region: region1, stream_source_type: tmp98, num_stream_viewers: numViewers, video_input_resolution_height: tmp101, video_input_frame_rate: tmp103, screenshare_capture_method: getCurrentScreenshareCaptureMethod(mediaEngineConnectionId), share_application_name: tmp105, share_application_id: tmp106, share_application_executable: tmp107, share_application_distributor: tmp108, cpu_brand, cpu_vendor, cpu_memory, gpu_brand, gpu_count, gpu_memory, gpu_device_vendor_id, gpu_device_device_id, gpu_device_sub_sys_id: prop2, gpu_device_revision, gpu_driver_version, cpu_usage: currentCPUUsagePercent, memory_usage: currentMemoryUsageKB, outbound_bitrate_estimate: prop3, inbound_bitrate_estimate: prop4, hardware_enabled: MediaEngineStore.getHardwareEncoding(), audio_input_device_name: tmp128, audio_input_device_hardware_id: tmp120Result5(hardwareId), audio_output_device_name: tmp132, audio_output_device_hardware_id: tmp120Result6(hardwareId2), video_device_name: tmp135, audio_subsystem: mediaEngine.getAudioSubsystem(), automatic_audio_subsystem: MediaEngineStore.getSettings().automaticAudioSubsystem, audio_layer: mediaEngine1.getAudioLayer(), audio_input_mode: MediaEngineStore.getSettings().mode, automatic_audio_input_sensitivity_enabled: MediaEngineStore.getSettings().modeOptions.autoThreshold, audio_input_sensitivity: MediaEngineStore.getSettings().modeOptions.threshold, echo_cancellation_enabled: MediaEngineStore.getEchoCancellation(), noise_suppression_enabled: MediaEngineStore.getNoiseSuppression(), noise_cancellation_enabled: MediaEngineStore.getNoiseCancellation(), automatic_gain_control_enabled: MediaEngineStore.getAutomaticGainControl(), sidechain_compression_enabled: MediaEngineStore.getSidechainCompression(), input_volume: MediaEngineStore.getInputVolume(), output_volume: MediaEngineStore.getOutputVolume(), audio_input_device_count: Object.keys(MediaEngineStore.getInputDevices()).length, audio_output_device_count: Object.keys(MediaEngineStore.getOutputDevices()).length, app_hardware_acceleration_enabled: tmp120Result7.getAppHardwareAccelerationEnabled(), input_device_os_muted: inputDeviceOSMuted, input_device_os_volume: inputDeviceOSVolume };
+      tmp5 = underlyingError;
       if (underlyingError == null) {
-        tmp = null;
+        tmp5 = null;
       }
-      tmp2 = errorMessage;
+      tmp6 = errorMessage;
       if (errorMessage == null) {
-        tmp2 = null;
+        tmp6 = null;
       }
       guild_id = undefined;
       if (closure_4 != null) {
-        guild_id = tmp3.guild_id;
+        guild_id = tmp7.guild_id;
       }
       if (guild_id == null) {
         guild_id = null;
       }
-      tmp5 = channelId;
+      tmp9 = channelId;
       if (channelId == null) {
-        tmp5 = null;
+        tmp9 = null;
       }
       type = undefined;
       if (closure_4 != null) {
-        type = tmp3.type;
+        type = tmp7.type;
       }
       if (type == null) {
         type = null;
       }
-      tmp7 = rtcConnectionId;
+      tmp11 = rtcConnectionId;
       if (rtcConnectionId == null) {
-        tmp7 = null;
+        tmp11 = null;
       }
       if (mediaSessionId == null) {
         mediaSessionId = RTCConnectionStore.getMediaSessionId();
@@ -359,14 +374,14 @@ export function sendAVErrorAnalyticsEvent(error, context) {
       }
       parentMediaSessionId = undefined;
       if (rTCConnection != null) {
-        parentMediaSessionId = obj2.parentMediaSessionId;
+        parentMediaSessionId = obj3.parentMediaSessionId;
       }
       if (parentMediaSessionId == null) {
         parentMediaSessionId = null;
       }
-      tmp11 = mediaContext;
+      tmp15 = mediaContext;
       if (mediaContext == null) {
-        tmp11 = null;
+        tmp15 = null;
       }
       rTCConnection = RTCConnectionStore.getRTCConnection();
       voiceVersion = undefined;
@@ -376,7 +391,7 @@ export function sendAVErrorAnalyticsEvent(error, context) {
       if (voiceVersion == null) {
         voiceVersion = null;
       }
-      rTCConnection1 = RTCConnectionStore.getRTCConnection();
+      rTCConnection1 = obj4.getRTCConnection();
       rtcWorkerVersion = undefined;
       if (rTCConnection1 != null) {
         rtcWorkerVersion = rTCConnection1.getRtcWorkerVersion();
@@ -384,122 +399,122 @@ export function sendAVErrorAnalyticsEvent(error, context) {
       if (rtcWorkerVersion == null) {
         rtcWorkerVersion = null;
       }
-      region = RTCRegionStore.getRegion(RTCConnectionStore.getHostname());
+      region = RTCRegionStore.getRegion(obj4.getHostname());
       if (region == null) {
         region = null;
       }
-      hostname = RTCConnectionStore.getHostname();
+      hostname = obj4.getHostname();
       if (hostname == null) {
         hostname = null;
       }
       durationSeconds = undefined;
-      const obj5 = rTCConnection1;
+      const obj7 = rTCConnection1;
       if (rTCConnection1 != null) {
-        durationSeconds = obj5.getDurationSeconds();
+        durationSeconds = obj7.getDurationSeconds();
       }
       if (durationSeconds == null) {
         durationSeconds = null;
       }
-      tmp17 = str;
+      tmp21 = str;
       if (str == null) {
-        tmp17 = null;
+        tmp21 = null;
       }
       num = undefined;
       if (inboundStats != null) {
-        num = tmp18.num_frames;
+        num = tmp22.num_frames;
       }
       if (num == null) {
         num = 0;
       }
       num2 = undefined;
       if (inboundStats != null) {
-        num2 = tmp18.num_packets;
+        num2 = tmp22.num_packets;
       }
       if (num2 == null) {
         num2 = 0;
       }
       num3 = undefined;
       if (inboundStats != null) {
-        num3 = tmp18.num_bytes;
+        num3 = tmp22.num_bytes;
       }
       if (num3 == null) {
         num3 = 0;
       }
       if (isErrorOutbound) {
-        const connectionStats = MediaEngineStatsStore.getConnectionStats(tmp20);
-        let tmp29 = null;
+        const connectionStats = MediaEngineStatsStore.getConnectionStats(tmp24);
+        let tmp33 = null;
         if (null != connectionStats) {
           const outbound = connectionStats.stats.rtp.outbound;
-          let found = outbound.find(f121230);
+          let found = outbound.find(f122722);
           if (found == null) {
             found = null;
           }
-          tmp29 = found;
+          tmp33 = found;
         }
-        tmp22 = tmp29;
+        tmp26 = tmp33;
       } else {
-        tmp22 = null;
+        tmp26 = null;
         if (null != userId) {
-          const connectionStats1 = MediaEngineStatsStore.getConnectionStats(tmp20);
-          tmp22 = null;
+          const connectionStats1 = MediaEngineStatsStore.getConnectionStats(tmp24);
+          tmp26 = null;
           if (null != connectionStats1) {
-            let tmp25 = null;
+            let tmp29 = null;
             if (null != connectionStats1.stats.rtp.inbound[userId]) {
-              let found1 = arr.find(f121231);
+              let found1 = arr.find(f122723);
               if (found1 == null) {
                 found1 = null;
               }
-              tmp25 = found1;
+              tmp29 = found1;
             }
-            tmp22 = tmp25;
+            tmp26 = tmp29;
           }
         }
       }
       num4 = undefined;
-      if (tmp22 != null) {
-        num4 = tmp22.packetsLost;
+      if (tmp26 != null) {
+        num4 = tmp26.packetsLost;
       }
       if (num4 == null) {
         num4 = 0;
       }
       parseCodecTypeResult = videoCodec;
       if (videoCodec == null) {
-        let tmp32;
+        let tmp36;
         const parseCodecType = VideoQualityStats.parseCodecType;
         VideoQualityStats;
         if (isErrorOutbound) {
-          const connectionStats2 = MediaEngineStatsStore.getConnectionStats(tmp20);
-          let tmp39 = null;
+          const connectionStats2 = MediaEngineStatsStore.getConnectionStats(tmp24);
+          let tmp43 = null;
           if (null != connectionStats2) {
             const outbound1 = connectionStats2.stats.rtp.outbound;
-            let found2 = outbound1.find(f121230);
+            let found2 = outbound1.find(f122722);
             if (found2 == null) {
               found2 = null;
             }
-            tmp39 = found2;
+            tmp43 = found2;
           }
-          tmp32 = tmp39;
+          tmp36 = tmp43;
         } else {
-          tmp32 = null;
+          tmp36 = null;
           if (null != userId) {
-            const connectionStats3 = MediaEngineStatsStore.getConnectionStats(tmp20);
-            tmp32 = null;
+            const connectionStats3 = MediaEngineStatsStore.getConnectionStats(tmp24);
+            tmp36 = null;
             if (null != connectionStats3) {
-              let tmp35 = null;
+              let tmp39 = null;
               if (null != connectionStats3.stats.rtp.inbound[userId]) {
-                let found3 = arr3.find(f121231);
+                let found3 = arr3.find(f122723);
                 if (found3 == null) {
                   found3 = null;
                 }
-                tmp35 = found3;
+                tmp39 = found3;
               }
-              tmp32 = tmp35;
+              tmp36 = tmp39;
             }
           }
         }
         let name;
-        if (tmp32 != null) {
-          name = tmp32.codec.name;
+        if (tmp36 != null) {
+          name = tmp36.codec.name;
         }
         parseCodecTypeResult = parseCodecType(name);
       }
@@ -510,19 +525,19 @@ export function sendAVErrorAnalyticsEvent(error, context) {
       if (videoEncoder == null) {
         const parseEncoder = VideoQualityStats.parseEncoder;
         VideoQualityStats;
-        const connectionStats4 = MediaEngineStatsStore.getConnectionStats(tmp20);
-        let tmp48 = null;
+        const connectionStats4 = MediaEngineStatsStore.getConnectionStats(tmp24);
+        let tmp52 = null;
         if (null != connectionStats4) {
           const outbound2 = connectionStats4.stats.rtp.outbound;
-          let found4 = outbound2.find(f121230);
+          let found4 = outbound2.find(f122722);
           if (found4 == null) {
             found4 = null;
           }
-          tmp48 = found4;
+          tmp52 = found4;
         }
         prop = undefined;
-        if (tmp48 != null) {
-          prop = tmp48.encoderImplementationName;
+        if (tmp52 != null) {
+          prop = tmp52.encoderImplementationName;
         }
         parseEncoderResult = parseEncoder(prop);
       }
@@ -531,38 +546,38 @@ export function sendAVErrorAnalyticsEvent(error, context) {
       }
       parseDecoderResult = videoDecoder;
       if (videoDecoder == null) {
-        let tmp54 = null;
+        let tmp58 = null;
         const parseDecoder = VideoQualityStats.parseDecoder;
         VideoQualityStats;
         if (null != userId) {
-          const connectionStats5 = MediaEngineStatsStore.getConnectionStats(tmp20);
-          tmp54 = null;
+          const connectionStats5 = MediaEngineStatsStore.getConnectionStats(tmp24);
+          tmp58 = null;
           if (null != connectionStats5) {
-            let tmp55 = null;
+            let tmp59 = null;
             if (null != connectionStats5.stats.rtp.inbound[userId]) {
-              let found5 = arr6.find(f121231);
+              let found5 = arr6.find(f122723);
               if (found5 == null) {
                 found5 = null;
               }
-              tmp55 = found5;
+              tmp59 = found5;
             }
-            tmp54 = tmp55;
+            tmp58 = tmp59;
           }
         }
         prop1 = undefined;
-        if (tmp54 != null) {
-          prop1 = tmp54.decoderImplementationName;
+        if (tmp58 != null) {
+          prop1 = tmp58.decoderImplementationName;
         }
         parseDecoderResult = parseDecoder(prop1);
       }
       if (parseDecoderResult == null) {
         parseDecoderResult = null;
       }
-      tmp58 = prop;
+      tmp62 = prop;
       if (prop == null) {
-        tmp58 = null;
+        tmp62 = null;
       }
-      const connectionStats6 = MediaEngineStatsStore.getConnectionStats(tmp20);
+      const connectionStats6 = MediaEngineStatsStore.getConnectionStats(tmp24);
       currentSampleRate = undefined;
       if (connectionStats6 != null) {
         const outbound3 = connectionStats6.stats.rtp.outbound;
@@ -575,131 +590,131 @@ export function sendAVErrorAnalyticsEvent(error, context) {
         currentSampleRate = null;
       }
       processTimeUs = undefined;
-      if (prop2 != null) {
-        processTimeUs = tmp62.processTimeUs;
+      if (prop4 != null) {
+        processTimeUs = tmp66.processTimeUs;
       }
       if (processTimeUs == null) {
         processTimeUs = null;
       }
       frameCount = undefined;
-      if (prop2 != null) {
-        frameCount = tmp62.frameCount;
+      if (prop4 != null) {
+        frameCount = tmp66.frameCount;
       }
       if (frameCount == null) {
         frameCount = null;
       }
       sampleRate = undefined;
-      if (prop2 != null) {
-        sampleRate = tmp62.sampleRate;
+      if (prop4 != null) {
+        sampleRate = tmp66.sampleRate;
       }
       if (sampleRate == null) {
         sampleRate = null;
       }
       setupCount = undefined;
-      if (prop2 != null) {
-        setupCount = tmp62.setupCount;
+      if (prop4 != null) {
+        setupCount = tmp66.setupCount;
       }
       if (setupCount == null) {
         setupCount = null;
       }
       WindowVisibilityVideoManager = WindowVisibilityVideoManager2.WindowVisibilityVideoManager;
       if (isErrorOutbound) {
-        const connectionStats7 = obj6.getConnectionStats(tmp20);
-        let tmp73 = null;
+        const connectionStats7 = obj8.getConnectionStats(tmp24);
+        let tmp77 = null;
         if (null != connectionStats7) {
           const outbound4 = connectionStats7.stats.rtp.outbound;
-          let found7 = outbound4.find(f121230);
+          let found7 = outbound4.find(f122722);
           if (found7 == null) {
             found7 = null;
           }
-          tmp73 = found7;
+          tmp77 = found7;
         }
-        tmp68 = tmp73;
+        tmp72 = tmp77;
       } else {
-        tmp68 = null;
+        tmp72 = null;
         if (null != userId) {
-          const connectionStats8 = obj6.getConnectionStats(tmp20);
-          tmp68 = null;
+          const connectionStats8 = obj8.getConnectionStats(tmp24);
+          tmp72 = null;
           if (null != connectionStats8) {
-            let tmp70 = null;
+            let tmp74 = null;
             if (null != connectionStats8.stats.rtp.inbound[userId]) {
-              let found8 = arr8.find(f121231);
+              let found8 = arr8.find(f122723);
               if (found8 == null) {
                 found8 = null;
               }
-              tmp70 = found8;
+              tmp74 = found8;
             }
-            tmp68 = tmp70;
+            tmp72 = tmp74;
           }
         }
       }
       bitrate = undefined;
-      if (tmp68 != null) {
-        bitrate = tmp68.bitrate;
+      if (tmp72 != null) {
+        bitrate = tmp72.bitrate;
       }
       if (bitrate == null) {
         bitrate = null;
       }
-      tmp76 = null;
+      tmp80 = null;
       if (isErrorOutbound) {
-        const connectionStats9 = obj6.getConnectionStats(tmp20);
-        let tmp78 = null;
+        const connectionStats9 = obj8.getConnectionStats(tmp24);
+        let tmp82 = null;
         if (null != connectionStats9) {
           const outbound5 = connectionStats9.stats.rtp.outbound;
-          let found9 = outbound5.find(f121230);
+          let found9 = outbound5.find(f122722);
           if (found9 == null) {
             found9 = null;
           }
-          tmp78 = found9;
+          tmp82 = found9;
         }
         let bitrateTarget;
-        if (tmp78 != null) {
-          bitrateTarget = tmp78.bitrateTarget;
+        if (tmp82 != null) {
+          bitrateTarget = tmp82.bitrateTarget;
         }
         if (bitrateTarget == null) {
           bitrateTarget = null;
         }
-        tmp76 = bitrateTarget;
+        tmp80 = bitrateTarget;
       }
       if (isErrorOutbound) {
-        const connectionStats10 = obj6.getConnectionStats(tmp81);
-        let tmp88 = null;
+        const connectionStats10 = obj8.getConnectionStats(tmp85);
+        let tmp92 = null;
         if (null != connectionStats10) {
           const outbound6 = connectionStats10.stats.rtp.outbound;
-          let found10 = outbound6.find(f121230);
+          let found10 = outbound6.find(f122722);
           if (found10 == null) {
             found10 = null;
           }
-          tmp88 = found10;
+          tmp92 = found10;
         }
         let frameRateEncode;
-        if (tmp88 != null) {
-          frameRateEncode = tmp88.frameRateEncode;
+        if (tmp92 != null) {
+          frameRateEncode = tmp92.frameRateEncode;
         }
         if (frameRateEncode == null) {
           frameRateEncode = null;
         }
         frameRateDecode = frameRateEncode;
       } else {
-        let tmp82 = null;
+        let tmp86 = null;
         if (null != userId) {
-          const connectionStats11 = obj6.getConnectionStats(tmp81);
-          tmp82 = null;
+          const connectionStats11 = obj8.getConnectionStats(tmp85);
+          tmp86 = null;
           if (null != connectionStats11) {
-            let tmp84 = null;
+            let tmp88 = null;
             if (null != connectionStats11.stats.rtp.inbound[userId]) {
-              let found11 = arr11.find(f121231);
+              let found11 = arr11.find(f122723);
               if (found11 == null) {
                 found11 = null;
               }
-              tmp84 = found11;
+              tmp88 = found11;
             }
-            tmp82 = tmp84;
+            tmp86 = tmp88;
           }
         }
         frameRateDecode = undefined;
-        if (tmp82 != null) {
-          frameRateDecode = tmp82.frameRateDecode;
+        if (tmp86 != null) {
+          frameRateDecode = tmp86.frameRateDecode;
         }
         if (frameRateDecode == null) {
           frameRateDecode = null;
@@ -708,11 +723,11 @@ export function sendAVErrorAnalyticsEvent(error, context) {
       if (frameRateDecode == null) {
         frameRateDecode = null;
       }
-      tmp91 = null;
+      tmp95 = null;
       if (mediaContext === audioInputDeviceName.STREAM) {
-        tmp91 = null;
+        tmp95 = null;
         if (isErrorOutbound) {
-          tmp91 = closure_22;
+          tmp95 = closure_24;
         }
       }
       ownerId = undefined;
@@ -724,16 +739,16 @@ export function sendAVErrorAnalyticsEvent(error, context) {
       }
       region1 = undefined;
       if (rTCConnection != null) {
-        region1 = obj2.getRegion();
+        region1 = obj3.getRegion();
       }
       if (region1 == null) {
         region1 = null;
       }
-      tmp94 = null;
+      tmp98 = null;
       if (isErrorOutbound) {
         let streamSourceType;
         if (rTCConnection != null) {
-          const analyticsContext = obj2.analyticsContext;
+          const analyticsContext = obj3.analyticsContext;
           if (analyticsContext != null) {
             streamSourceType = analyticsContext.streamSourceType;
           }
@@ -741,11 +756,11 @@ export function sendAVErrorAnalyticsEvent(error, context) {
         if (streamSourceType == null) {
           streamSourceType = null;
         }
-        tmp94 = streamSourceType;
+        tmp98 = streamSourceType;
       }
       numViewers = undefined;
       if (rTCConnection != null) {
-        const analyticsContext2 = obj2.analyticsContext;
+        const analyticsContext2 = obj3.analyticsContext;
         if (analyticsContext2 != null) {
           numViewers = analyticsContext2.numViewers;
         }
@@ -753,37 +768,37 @@ export function sendAVErrorAnalyticsEvent(error, context) {
       if (numViewers == null) {
         numViewers = null;
       }
-      tmp97 = null;
+      tmp101 = null;
       if (isErrorOutbound) {
-        let tmp98 = closure_21;
-        if (closure_21 == null) {
-          tmp98 = null;
+        let tmp102 = closure_23;
+        if (closure_23 == null) {
+          tmp102 = null;
         }
-        tmp97 = tmp98;
+        tmp101 = tmp102;
       }
-      tmp99 = null;
+      tmp103 = null;
       if (isErrorOutbound) {
-        let tmp100 = closure_22;
-        if (closure_22 == null) {
-          tmp100 = null;
+        let tmp104 = closure_24;
+        if (closure_24 == null) {
+          tmp104 = null;
         }
-        tmp99 = tmp100;
+        tmp103 = tmp104;
       }
-      tmp101 = closure_23;
-      if (closure_23 == null) {
-        tmp101 = null;
-      }
-      tmp102 = closure_24;
-      if (closure_24 == null) {
-        tmp102 = null;
-      }
-      tmp103 = closure_25;
+      tmp105 = closure_25;
       if (closure_25 == null) {
-        tmp103 = null;
+        tmp105 = null;
       }
-      tmp104 = closure_26;
+      tmp106 = closure_26;
       if (closure_26 == null) {
-        tmp104 = null;
+        tmp106 = null;
+      }
+      tmp107 = closure_27;
+      if (closure_27 == null) {
+        tmp107 = null;
+      }
+      tmp108 = closure_28;
+      if (closure_28 == null) {
+        tmp108 = null;
       }
       cpu_brand = undefined;
       if (cpu_brand != null) {
@@ -862,17 +877,17 @@ export function sendAVErrorAnalyticsEvent(error, context) {
       if (gpu_driver_version == null) {
         gpu_driver_version = null;
       }
-      const obj7 = ProcessUtilsDefault;
-      currentCPUUsagePercent = obj7.getCurrentCPUUsagePercent();
+      const obj9 = ProcessUtilsDefault;
+      currentCPUUsagePercent = obj9.getCurrentCPUUsagePercent();
       if (currentCPUUsagePercent == null) {
         currentCPUUsagePercent = null;
       }
-      const tmp116Result = ProcessUtilsDefault;
-      currentMemoryUsageKB = tmp116Result.getCurrentMemoryUsageKB();
+      const tmp120Result = ProcessUtilsDefault;
+      currentMemoryUsageKB = tmp120Result.getCurrentMemoryUsageKB();
       if (currentMemoryUsageKB == null) {
         currentMemoryUsageKB = null;
       }
-      const connectionStats12 = obj6.getConnectionStats(tmp20);
+      const connectionStats12 = obj8.getConnectionStats(tmp24);
       prop3 = undefined;
       if (connectionStats12 != null) {
         prop3 = connectionStats12.stats.transport.outboundBitrateEstimate;
@@ -880,7 +895,7 @@ export function sendAVErrorAnalyticsEvent(error, context) {
       if (prop3 == null) {
         prop3 = null;
       }
-      const connectionStats13 = obj6.getConnectionStats(tmp20);
+      const connectionStats13 = obj8.getConnectionStats(tmp24);
       prop4 = undefined;
       if (connectionStats13 != null) {
         prop4 = connectionStats13.stats.transport.inboundBitrateEstimate;
@@ -888,55 +903,66 @@ export function sendAVErrorAnalyticsEvent(error, context) {
       if (prop4 == null) {
         prop4 = null;
       }
-      tmp123 = audioInputDeviceName;
+      tmp128 = audioInputDeviceName;
+      const tmp127 = audioInputDeviceName;
       if (audioInputDeviceName == null) {
-        const inputDevices = obj9.getInputDevices();
-        const tmp125 = inputDevices[MediaEngineStore.getInputDeviceId(MediaEngineStore)];
         let name1;
-        if (tmp125 != null) {
-          name1 = tmp125.name;
+        if (tmp2 != null) {
+          name1 = tmp2.name;
         }
-        tmp123 = name1;
+        tmp128 = name1;
       }
-      tmp127 = prop1;
+      tmp120Result5 = sanitizeAudioDeviceHardwareIdDefault;
+      if (null != tmp127) {
+        hardwareId = prop2;
+      } else if (tmp2 != null) {
+        hardwareId = tmp2.hardwareId;
+      }
+      tmp132 = prop1;
+      const tmp131 = prop1;
       if (prop1 == null) {
-        const outputDevices = obj9.getOutputDevices();
-        const tmp129 = outputDevices[MediaEngineStore.getOutputDeviceId(MediaEngineStore)];
         let name2;
-        if (tmp129 != null) {
-          name2 = tmp129.name;
+        if (tmp4 != null) {
+          name2 = tmp4.name;
         }
-        tmp127 = name2;
+        tmp132 = name2;
       }
-      tmp131 = videoDeviceName;
+      tmp120Result6 = sanitizeAudioDeviceHardwareIdDefault;
+      if (null != tmp131) {
+        hardwareId2 = prop3;
+      } else if (tmp4 != null) {
+        hardwareId2 = tmp4.hardwareId;
+      }
+      tmp135 = videoDeviceName;
       if (videoDeviceName == null) {
-        const videoDevices = obj9.getVideoDevices();
-        const tmp133 = videoDevices[MediaEngineStore.getVideoDeviceId(MediaEngineStore)];
+        const videoDevices = obj.getVideoDevices();
+        const tmp137 = videoDevices[MediaEngineStore.getVideoDeviceId(MediaEngineStore)];
         let name3;
-        if (tmp133 != null) {
-          name3 = tmp133.name;
+        if (tmp137 != null) {
+          name3 = tmp137.name;
         }
-        tmp131 = name3;
+        tmp135 = name3;
       }
-      mediaEngine = obj9.getMediaEngine();
-      mediaEngine1 = obj9.getMediaEngine();
-      tmp116Result3 = CrossPlatformNativeUtilsDefault;
-      inputDeviceOSMuted = obj9.getInputDeviceOSMuted();
+      mediaEngine = obj.getMediaEngine();
+      mediaEngine1 = obj.getMediaEngine();
+      tmp120Result7 = CrossPlatformNativeUtilsDefault;
+      inputDeviceOSMuted = obj.getInputDeviceOSMuted();
       if (inputDeviceOSMuted == null) {
         inputDeviceOSMuted = null;
       }
-      inputDeviceOSVolume = obj9.getInputDeviceOSVolume();
+      inputDeviceOSVolume = obj.getInputDeviceOSVolume();
       if (inputDeviceOSVolume == null) {
         inputDeviceOSVolume = null;
       }
-      const tmp116Result4 = AnalyticsUtilsDefault;
-      tmp116Result4.track(AnalyticEvents.AV_ERROR_REPORTED, obj);
+      const tmp120Result8 = AnalyticsUtilsDefault;
+      tmp120Result8.track(AnalyticEvents.AV_ERROR_REPORTED, obj2);
     });
   }
   if (isErrorOutbound) {
-    let tmp35 = inboundStats(tmp2[15]);
+    let tmp36 = inboundStats;
     let outboundStats1;
-    const maxBy = tmp35.maxBy;
+    const maxBy = inboundStats(tmp2[15]).maxBy;
+    const tmp37 = inboundStats(tmp2[15]);
     if (rTCConnection1 != null) {
       outboundStats1 = rTCConnection1.getOutboundStats();
     }
@@ -947,15 +973,15 @@ export function sendAVErrorAnalyticsEvent(error, context) {
     if (maxByResult == null) {
       maxByResult = null;
     }
-    tmp32 = maxByResult;
+    tmp34 = maxByResult;
   } else {
-    tmp32 = null;
+    tmp34 = null;
     if (null != userId) {
       let inboundStats1;
       if (rTCConnection1 != null) {
         inboundStats1 = rTCConnection1.getInboundStats(userId);
       }
-      tmp32 = inboundStats1;
+      tmp34 = inboundStats1;
     }
   }
 }

@@ -1,24 +1,22 @@
-// Module ID: 9291
-// Function ID: 9292
+// Module ID: 10218
+// Function ID: 10219
 // Name: PremiumActivatedAlert
-// Dependencies: [19, 17, 1071, 21, 5101, 6926, 2175, 9292, 9293, 9294, 9295, 9296, 9205, 9206, 9297, 9298, 9299, 9300, 9301, 9302, 9303, 5108, 9304, 9305, 9306, 9307, 9308, 9309, 9310, 9311, 9312, 1112, 5310, 6176, 5788, 9313, 9314, 1187, 2]
+// Dependencies: [19, 17, 1071, 21, 5186, 6049, 2179, 10082, 10219, 8558, 10220, 5193, 10221, 10222, 1113, 5996, 5740, 10083, 5904, 10223, 10224, 1188, 2]
 // Exports: default
 
-// Module 9291 (PremiumActivatedAlert)
+// Module 10218 (PremiumActivatedAlert)
 import Constants from "Constants" /* 1071 */;
-import intl5 from "intl" /* 1112 */;
-import PremiumUtils from "PremiumUtils" /* 2175 */;
-import shared from "shared" /* 5108 */;
-import useThemeDefault from "useTheme" /* 5310 */;
-import FastImageDefault from "FastImage" /* 5788 */;
-import AlertDefault from "Alert" /* 6176 */;
-import LegacyTokens from "LegacyTokens" /* 6926 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9313 */;
-import ShineAnimationDefault from "ShineAnimation" /* 9314 */;
+import PremiumUtils from "PremiumUtils" /* 2179 */;
+import AlertDefault from "Alert" /* 5740 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import useThemeDefault from "useTheme" /* 5996 */;
+import LegacyTokens from "LegacyTokens" /* 6049 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10223 */;
+import ShineAnimationDefault from "ShineAnimation" /* 10224 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -27,6 +25,12 @@ let hasOwnProperty;
 let metroRequire;
 let obj2;
 let obj3;
+let tmp7;
+const intl5 = tmp7(1113);
+const native = tmp7(1188);
+const shared = tmp7(5193);
+const PremiumImages4 = tmp7(10082);
+const PremiumImage4 = tmp7(10083);
 ({ View: c3, StyleSheet } = react_native);
 const SubscriptionStatusTypes = Constants.SubscriptionStatusTypes;
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
@@ -71,14 +75,14 @@ let closure_9 = createStyles.createStyles((arg0) => {
 const result = size.fileFinishedImporting("modules/premium/native/PremiumActivatedAlert.tsx");
 
 export default function PremiumActivatedAlert(subscription) {
+  let boostActivated;
+  let boostHands;
+  let boostHeaderBackground;
   let intl;
   let items;
   let items1;
   let obj16;
-  let tmp4Result15;
-  let tmp4Result17;
-  let tmp4Result20;
-  let tmp4Result26;
+  let tier1Logo;
   let tmp7Result8;
   let tmp9;
   subscription = subscription.subscription;
@@ -123,120 +127,108 @@ export default function PremiumActivatedAlert(subscription) {
   const obj6 = { onClose, confirmText: intl.string(intl5.t.TkTvBz), style: tmp.alert, children: null };
   const tmp11 = closure_9(premiumBranding);
   const tmp4Result = AlertDefault;
-  intl = tmp7(1112).intl;
+  intl = intl5.intl;
   const obj7 = { style: tmp.header, children: items };
-  const tmp4Result14 = FastImageDefault;
+  const PremiumImage = PremiumImage4.PremiumImage;
   if (PremiumUtils.Branding.TIER_0 === premiumBranding) {
-    tmp4Result15 = tmp4(9292);
+    boostHeaderBackground = PremiumImages4.PremiumImages.tier0HeaderBackground;
   } else if (PremiumUtils.Branding.TIER_1 === premiumBranding) {
-    tmp4Result15 = tmp4(9293);
+    boostHeaderBackground = PremiumImages4.PremiumImages.tier1HeaderBackground;
   } else if (PremiumUtils.Branding.TIER_2 === premiumBranding) {
-    tmp4Result15 = tmp4(9294);
+    boostHeaderBackground = PremiumImages4.PremiumImages.tier2HeaderBackground;
   } else if (PremiumUtils.Branding.BUNDLE === premiumBranding) {
-    tmp4Result15 = tmp4(9295);
+    boostHeaderBackground = tmp4(10219);
   } else if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
-    tmp4Result15 = tmp4(9296);
+    boostHeaderBackground = PremiumImages4.PremiumImages.boostHeaderBackground;
   }
   items = [, , , ];
-  const obj8 = { source: tmp4Result15, style: tmp.headerBackground };
-  items[0] = hasOwnProperty(tmp4Result14, obj8);
-  const tmp4Result16 = FastImageDefault;
+  const obj8 = { image: boostHeaderBackground, style: tmp.headerBackground };
+  items[0] = hasOwnProperty(PremiumImage, obj8);
+  const PremiumImage2 = PremiumImage4.PremiumImage;
   if (PremiumUtils.Branding.TIER_0 === premiumBranding) {
-    tmp4Result17 = tmp4(9300);
+    tier1Logo = PremiumImages4.PremiumImages.tier0Logo;
   } else if (PremiumUtils.Branding.TIER_1 === premiumBranding) {
-    tmp4Result17 = tmp4(9301);
+    tier1Logo = PremiumImages4.PremiumImages.tier1Logo;
   } else {
     if (PremiumUtils.Branding.BUNDLE !== premiumBranding) {
       if (PremiumUtils.Branding.TIER_2 !== premiumBranding) {
         if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
-          tmp4Result17 = tmp4(9303);
+          tier1Logo = tmp4(10220);
         }
       }
     }
-    tmp4Result17 = tmp4(9302);
+    tier1Logo = tmp4(8558);
   }
-  const obj9 = { source: tmp4Result17, style: tmp9.logo };
-  items[1] = hasOwnProperty(tmp4Result16, obj9);
+  const obj9 = { image: tier1Logo, style: tmp9.logo };
+  items[1] = hasOwnProperty(PremiumImage2, obj9);
   let tmp15Result = null;
   if (premiumBranding === PremiumUtils.Branding.BUNDLE) {
     const obj10 = { source: AssetRegistryDefault, style: tmp.logoPlusPremiumGuild };
-    const tmp4Result18 = FastImageDefault;
-    tmp15Result = tmp15(tmp4Result18, obj10);
+    const tmp4Result4 = FastImageDefault;
+    tmp15Result = tmp15(tmp4Result4, obj10);
   }
   items[2] = tmp15Result;
-  const tmp4Result19 = FastImageDefault;
+  const PremiumImage3 = PremiumImage4.PremiumImage;
   if (PremiumUtils.Branding.TIER_0 === premiumBranding) {
-    tmp4Result20 = tmp4(9205);
+    boostHands = PremiumImages4.PremiumImages.tier0Wumpus;
   } else if (PremiumUtils.Branding.TIER_1 === premiumBranding) {
-    tmp4Result20 = tmp4(9206);
+    boostHands = PremiumImages4.PremiumImages.tier1Wumpus;
   } else if (PremiumUtils.Branding.TIER_2 === premiumBranding) {
-    tmp4Result20 = tmp4(9297);
+    boostHands = PremiumImages4.PremiumImages.tier2Wumpus;
   } else if (PremiumUtils.Branding.BUNDLE === premiumBranding) {
-    tmp4Result20 = tmp4(9298);
+    boostHands = PremiumImages4.PremiumImages.bundleBanner;
   } else if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
-    tmp4Result20 = tmp4(9299);
+    boostHands = PremiumImages4.PremiumImages.boostHands;
   }
-  const obj11 = { source: tmp4Result20, style: items1 };
+  const obj11 = { image: boostHands, style: items1 };
   items1 = [tmp10.headerImage, tmp.headerImage];
-  items[3] = hasOwnProperty(tmp4Result19, obj11);
+  items[3] = hasOwnProperty(PremiumImage3, obj11);
   const items2 = [metroRequire(_false, obj7), ];
   const obj12 = { style: tmp.body, children: null };
-  const tmp4Result21 = ShineAnimationDefault;
+  const tmp4Result5 = ShineAnimationDefault;
   if (PremiumUtils.Branding.TIER_0 === premiumBranding) {
-    let tmp4Result22;
     const tmp7Result = shared;
-    if (tmp7Result.isThemeDark(tmp6)) {
-      tmp4Result22 = tmp4(9304);
-    } else {
-      tmp4Result22 = tmp4(9305);
-    }
-    tmp4Result26 = tmp4Result22;
+    const isThemeDarkResult = tmp7Result.isThemeDark(tmp6);
+    const PremiumImages3 = PremiumImages4.PremiumImages;
+    boostActivated = isThemeDarkResult ? PremiumImages3.tier0ActivatedDark : PremiumImages3.tier0ActivatedLight;
   } else if (PremiumUtils.Branding.TIER_1 === premiumBranding) {
-    let tmp4Result23;
+    let tmp4Result6;
     const tmp7Result5 = shared;
     if (tmp7Result5.isThemeDark(tmp6)) {
-      tmp4Result23 = tmp4(9306);
+      tmp4Result6 = tmp4(10221);
     } else {
-      tmp4Result23 = tmp4(9307);
+      tmp4Result6 = tmp4(10222);
     }
-    tmp4Result26 = tmp4Result23;
+    boostActivated = tmp4Result6;
   } else if (PremiumUtils.Branding.TIER_2 === premiumBranding) {
-    let tmp4Result24;
     const tmp7Result6 = shared;
-    if (tmp7Result6.isThemeDark(tmp6)) {
-      tmp4Result24 = tmp4(9308);
-    } else {
-      tmp4Result24 = tmp4(9309);
-    }
-    tmp4Result26 = tmp4Result24;
+    const isThemeDarkResult1 = tmp7Result6.isThemeDark(tmp6);
+    const PremiumImages2 = PremiumImages4.PremiumImages;
+    boostActivated = isThemeDarkResult1 ? PremiumImages2.tier2ActivatedDark : PremiumImages2.tier2ActivatedLight;
   } else if (PremiumUtils.Branding.BUNDLE === premiumBranding) {
-    let tmp4Result25;
     const tmp7Result7 = shared;
-    if (tmp7Result7.isThemeDark(tmp6)) {
-      tmp4Result25 = tmp4(9310);
-    } else {
-      tmp4Result25 = tmp4(9311);
-    }
-    tmp4Result26 = tmp4Result25;
+    const isThemeDarkResult2 = tmp7Result7.isThemeDark(tmp6);
+    const PremiumImages = PremiumImages4.PremiumImages;
+    boostActivated = isThemeDarkResult2 ? PremiumImages.bundleActivatedDark : PremiumImages.bundleActivatedLight;
   } else if (PremiumUtils.Branding.PREMIUM_GUILD === premiumBranding) {
-    tmp4Result26 = tmp4(9312);
+    boostActivated = PremiumImages4.PremiumImages.boostActivated;
   }
   const items3 = [, ];
-  const obj13 = { source: tmp4Result26, style: tmp11.animation };
-  items3[0] = hasOwnProperty(tmp4Result21, obj13);
+  const obj13 = { image: boostActivated, style: tmp11.animation };
+  items3[0] = hasOwnProperty(tmp4Result5, obj13);
   const obj14 = { style: tmp.description, children: null };
-  const LegacyText = tmp7(1187).LegacyText;
+  const LegacyText = native.LegacyText;
   if (PremiumUtils.Branding.TIER_0 !== premiumBranding) {
     let stringResult;
     if (PremiumUtils.Branding.TIER_1 !== premiumBranding) {
       if (PremiumUtils.Branding.TIER_2 === premiumBranding) {
-        const intl3 = tmp7(1112).intl;
-        stringResult = intl3.string(tmp7(1112).t.aTUr3Z);
+        const intl3 = intl5.intl;
+        stringResult = intl3.string(intl5.t.aTUr3Z);
       } else if (PremiumUtils.Branding.BUNDLE === premiumBranding) {
-        const intl2 = tmp7(1112).intl;
+        const intl2 = intl5.intl;
         const format = intl2.format;
         const obj15 = { planName: tmp7Result8.getExternalPlanDisplayName(obj16) };
-        const YJUUH3 = tmp7(1112).t.YJUUH3;
+        const YJUUH3 = intl5.t.YJUUH3;
         obj16 = { planId: null, additionalPlans: null };
         ({ planId: obj21.planId, additionalPlans: obj21.additionalPlans } = renewalMutations);
         tmp7Result8 = PremiumUtils;
@@ -250,6 +242,6 @@ export default function PremiumActivatedAlert(subscription) {
     obj6.children = items2;
     return metroRequire(tmp4Result, obj6);
   }
-  const intl4 = tmp7(1112).intl;
-  stringResult = intl4.string(tmp7(1112).t.knvOVz);
+  const intl4 = intl5.intl;
+  stringResult = intl4.string(intl5.t.knvOVz);
 };

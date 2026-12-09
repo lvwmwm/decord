@@ -1,30 +1,34 @@
-// Module ID: 19515
-// Function ID: 19516
+// Module ID: 19702
+// Function ID: 19703
 // Name: PlayableFrameImpressionTracker
-// Dependencies: [19, 16748, 21, 504, 13909, 6936, 6932, 2]
+// Dependencies: [19, 17107, 21, 504, 14498, 6059, 6055, 2]
 // Exports: default
 
-// Module 19515 (PlayableFrameImpressionTracker)
+// Module 19702 (PlayableFrameImpressionTracker)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
-import PlayableStore from "PlayableStore" /* 16748 */;
+import PlayableStore from "PlayableStore" /* 17107 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/quests/native/PlayableFrameImpressionTracker.tsx");
 
 export default function PlayableFrameImpressionTracker(frameId) {
+  let visible;
   frameId = frameId.frameId;
-  const children = frameId.children;
+  ({ children: dependencyMap, visible } = frameId);
+  if (visible === undefined) {
+    visible = true;
+  }
   const items = [PlayableStore];
   const items1 = [frameId];
-  const obj = frameId(children[3]);
+  const obj = frameId(504);
   const stateFromStores = obj.useStateFromStores(items, () => PlayableStore.getPlayableForFrame(frameId), items1);
   let tmp4 = null;
   if (null != stateFromStores) {
-    const QuestContentImpressionTrackerNative = tmp(tmp2[4]).QuestContentImpressionTrackerNative;
-    tmp4 = <QuestContentImpressionTrackerNative adContentId={stateFromStores.id} adCreativeType={frameId(children[5]).AdCreativeType.PLAYABLE} questContent={frameId(children[6]).QuestContent.PLAYABLE_SHEET_MOBILE} sourceQuestContent={frameId(children[6]).QuestContent.QUEST_BAR_MOBILE} overrideVisibility>{function children() {
-      return children;
+    const QuestContentImpressionTrackerNative = tmp(14498).QuestContentImpressionTrackerNative;
+    tmp4 = <QuestContentImpressionTrackerNative adContentId={stateFromStores.id} adCreativeType={frameId(6059).AdCreativeType.PLAYABLE} questContent={frameId(6055).QuestContent.PLAYABLE_SHEET_MOBILE} sourceQuestContent={frameId(6055).QuestContent.QUEST_BAR_MOBILE} overrideVisibility={visible}>{function children() {
+      return dependencyMap;
     }}</QuestContentImpressionTrackerNative>;
   }
   return tmp4;

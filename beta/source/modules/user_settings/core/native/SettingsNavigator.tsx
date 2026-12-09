@@ -1,25 +1,25 @@
-// Module ID: 19328
-// Function ID: 19329
+// Module ID: 19688
+// Function ID: 19689
 // Name: SettingsNavigator
-// Dependencies: [19, 17, 2190, 16258, 1071, 21, 9105, 5101, 575, 19329, 1187, 5692, 1503, 13970, 19330, 7409, 563, 6437, 6438, 16260, 8308, 16261, 7413, 15542, 5665, 16134, 19331, 16090, 1112, 19332, 38, 2]
+// Dependencies: [19, 17, 2195, 16608, 1071, 21, 10618, 5186, 575, 19689, 1188, 5708, 1506, 13997, 19690, 7308, 563, 7610, 7637, 16610, 9684, 16611, 7312, 15427, 5699, 16469, 19691, 16430, 1113, 19692, 38, 2]
 
-// Module 19328 (SettingsNavigator)
+// Module 19688 (SettingsNavigator)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7409 */;
-import SettingRendererUtils from "SettingRendererUtils" /* 16260 */;
-import SettingRendererTypes from "SettingRendererTypes" /* 19329 */;
+import intl2 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7308 */;
+import SettingRendererUtils from "SettingRendererUtils" /* 16610 */;
+import SettingRendererTypes from "SettingRendererTypes" /* 19689 */;
 import react_mod from "react" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2190 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 16258 */;
+import LocaleStore from "LocaleStore" /* 2195 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 16608 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import NativeStackView from "NativeStackView" /* 9105 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import NativeStackView from "NativeStackView" /* 10618 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let closure_5, component, state;
@@ -34,7 +34,7 @@ let obj4;
 function SettingHeaderBadge(badge) {
   if (badge.badge.badgeType === SettingRendererTypes.SettingsBadgeType.BETA) {
     const obj = { size: native.BetaSizes.SMALL };
-    const BetaTag = tmp(1187).BetaTag;
+    const BetaTag = tmp(1188).BetaTag;
     return React4(BetaTag, obj);
   }
 }

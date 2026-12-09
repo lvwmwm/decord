@@ -1,8 +1,8 @@
-// Module ID: 6779
-// Function ID: 6780
+// Module ID: 6443
+// Function ID: 6444
 // Dependencies: [2]
 
-// Module 6779
+// Module 6443
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/wearable/mech_wings.png.js");

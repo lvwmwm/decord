@@ -1,19 +1,19 @@
-// Module ID: 15031
-// Function ID: 15032
+// Module ID: 15739
+// Function ID: 15740
 // Name: WishlistUtils
-// Dependencies: [32, 2168, 11179, 11180, 11181, 1071, 1390, 1112, 7651, 2]
+// Dependencies: [32, 2172, 8724, 8725, 8726, 1071, 1391, 1113, 7698, 2]
 // Exports: buildReorderedWishlistData, createNitroSuggestedSku, isEligibleWishlistItemOnMobile
 
-// Module 15031 (WishlistUtils)
+// Module 15739 (WishlistUtils)
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1112 */;
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import StorefrontUtils from "StorefrontUtils" /* 7651 */;
-import CollectiblesWishlistItemRecord from "CollectiblesWishlistItemRecord" /* 11179 */;
-import PremiumWishlistItemRecord from "PremiumWishlistItemRecord" /* 11180 */;
-import SKUWishlistItemRecord from "SKUWishlistItemRecord" /* 11181 */;
+import intl2 from "intl" /* 1113 */;
+import PremiumConstants from "PremiumConstants" /* 1391 */;
+import StorefrontUtils from "StorefrontUtils" /* 7698 */;
+import CollectiblesWishlistItemRecord from "CollectiblesWishlistItemRecord" /* 8724 */;
+import PremiumWishlistItemRecord from "PremiumWishlistItemRecord" /* 8725 */;
+import SKUWishlistItemRecord from "SKUWishlistItemRecord" /* 8726 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import SKURecord from "SKURecord" /* 2168 */;
+import SKURecord from "SKURecord" /* 2172 */;
 import size from "module_2" /* 2 */;
 
 let closure_4 = CollectiblesWishlistItemRecord.isCollectiblesWishlistItemRecord;

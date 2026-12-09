@@ -1,30 +1,30 @@
-// Module ID: 18536
-// Function ID: 18537
+// Module ID: 18910
+// Function ID: 18911
 // Name: conjurePublishReview
-// Dependencies: [6993, 4284, 1112, 11545, 2]
+// Dependencies: [5371, 4338, 1113, 10783, 2]
 // Exports: conjureAddedSurfaces, conjurePublishIncludes, conjurePublishReviewReason, conjureReviewComponents
 
-// Module 18536 (conjurePublishReview)
-import _modDef4284 from "module_4284" /* 4284 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 6993 */;
+// Module 18910 (conjurePublishReview)
+import _modDef4338 from "module_4338" /* 4338 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5371 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-let items = [ConjureProjectTypes.ConjureSupportedSurface.BOT, _modDef4284.UnoAgo];
+let items = [ConjureProjectTypes.ConjureSupportedSurface.BOT, _modDef4338.UnoAgo];
 let items1 = [items, , , , , ];
-let items2 = [ConjureProjectTypes.ConjureSupportedSurface.ACTIVITY, _modDef4284["I88/iG"]];
+let items2 = [ConjureProjectTypes.ConjureSupportedSurface.ACTIVITY, _modDef4338["I88/iG"]];
 items1[1] = items2;
-let items3 = [ConjureProjectTypes.ConjureSupportedSurface.VOICE_CHANNEL, _modDef4284.skjf5I];
+let items3 = [ConjureProjectTypes.ConjureSupportedSurface.VOICE_CHANNEL, _modDef4338.skjf5I];
 items1[2] = items3;
-let items4 = [ConjureProjectTypes.ConjureSupportedSurface.PROFILE_WIDGET, _modDef4284.gXY1x1];
+let items4 = [ConjureProjectTypes.ConjureSupportedSurface.PROFILE_WIDGET, _modDef4338.gXY1x1];
 items1[3] = items4;
-const items5 = [ConjureProjectTypes.ConjureSupportedSurface.AUTOMOD, _modDef4284.Q9ruoM];
+const items5 = [ConjureProjectTypes.ConjureSupportedSurface.AUTOMOD, _modDef4338.Q9ruoM];
 items1[4] = items5;
-const items6 = [ConjureProjectTypes.ConjureSupportedSurface.OVERLAY, _modDef4284.KR5R34];
+const items6 = [ConjureProjectTypes.ConjureSupportedSurface.OVERLAY, _modDef4338.KR5R34];
 items1[5] = items6;
-let obj = { screen_capture: _modDef4284["8/7kE7"], connect_user_to_voice: _modDef4284.uvDWXa };
+let obj = { screen_capture: _modDef4338["8/7kE7"], connect_user_to_voice: _modDef4338.uvDWXa };
 const items7 = [
   ConjureProjectTypes.ConjureSupportedSurface.APP_CHANNEL,
   ...items1.map((item) => {
@@ -52,7 +52,7 @@ export function conjureReviewComponents(arr) {
       found1 = arr.filter((item) => {
         let tmp;
         [tmp] = item;
-        return tmp === result1(items2[0]).ConjureSupportedSurface.BOT;
+        return tmp === result2(items2[0]).ConjureSupportedSurface.BOT;
       });
     }
   }
@@ -62,7 +62,7 @@ export function conjureReviewComponents(arr) {
     let tmp2;
     [tmp, tmp2] = item;
     const obj = { surface: tmp, label: intl.string(tmp2) };
-    intl = result1(items2[2]).intl;
+    intl = result2(items2[2]).intl;
     return obj;
   });
 }
@@ -83,16 +83,15 @@ export function conjureAddedSurfaces(supported_surfaces) {
     return hasItem;
   });
 }
-export function conjurePublishReviewReason(project, publishStatus) {
+export function conjurePublishReviewReason(project, publishStatus, stateFromStores2) {
   let _Set1;
   let tmp = null;
   if (null != publishStatus) {
     tmp = null;
     if (true !== publishStatus.safetyHold) {
-      let str = "first_publish";
-      const obj = _Set1(11545);
+      let str2 = "first_publish";
+      const obj = _Set1(10783);
       if (obj.isConjureLive(publishStatus.publishState)) {
-        let tmp7;
         let supported_surfaces = project.supported_surfaces;
         const _Set = Set;
         if (supported_surfaces == null) {
@@ -108,23 +107,25 @@ export function conjurePublishReviewReason(project, publishStatus) {
         if (prop.filter((item) => {
           const hasItem = APP_CHANNEL.has(item) && !_Set21.has(item);
           return hasItem;
-        }).length > 0) {
-          tmp7 = "adds_surfaces";
-        } else {
+        }).length <= 0) {
+          let str;
           let newAppChannels = publishStatus.newAppChannels;
           if (newAppChannels == null) {
             newAppChannels = [];
           }
-          tmp7 = null;
+          if (newAppChannels.length <= 0) {
+            str = null;
+          }
+          str2 = str;
         }
-        str = tmp7;
+        str = "adds_surfaces";
       }
-      tmp = str;
+      tmp = str2;
     }
   }
   return tmp;
 }
-export function conjurePublishIncludes(preview_supported_surfaces, stateFromStores, result1) {
+export function conjurePublishIncludes(preview_supported_surfaces, stateFromStores, result2) {
   let APP_CHANNEL;
   let closure_3;
   let found;
@@ -136,7 +137,7 @@ export function conjurePublishIncludes(preview_supported_surfaces, stateFromStor
   let tmp14;
   let tmp15;
   let tmp17;
-  _require = result1;
+  _require = result2;
   let prop = preview_supported_surfaces.preview_supported_surfaces;
   const _Set = Set;
   if (prop == null) {
@@ -150,7 +151,7 @@ export function conjurePublishIncludes(preview_supported_surfaces, stateFromStor
   HermesBuiltin.arraySpread(items, supported_surfaces, tmp2);
   const _Set1 = new _Set(items);
   items1 = [..._Set1];
-  if ("adds_surfaces" === result1) {
+  if ("adds_surfaces" === result2) {
     let supported_surfaces1 = preview_supported_surfaces.supported_surfaces;
     const _Set2 = Set;
     if (supported_surfaces1 == null) {
@@ -171,7 +172,7 @@ export function conjurePublishIncludes(preview_supported_surfaces, stateFromStor
   } else {
     found = [];
   }
-  if ("adds_surfaces" === result1) {
+  if ("adds_surfaces" === result2) {
     let newAppChannels;
     if (stateFromStores != null) {
       newAppChannels = stateFromStores.newAppChannels;
@@ -217,7 +218,7 @@ export function conjurePublishIncludes(preview_supported_surfaces, stateFromStor
       const obj = { key: "channel:" + item, icon: "app_channel", label: "#" + item, isNew: hasItem, creates: tmp6 };
       tmp6 = !tmp;
       if (tmp6) {
-        tmp6 = "first_publish" === result1 || hasItem;
+        tmp6 = "first_publish" === result2 || hasItem;
       }
       return obj;
     });
@@ -226,8 +227,8 @@ export function conjurePublishIncludes(preview_supported_surfaces, stateFromStor
     intl = tmp15(tmp14[2]).intl;
     tmp17 = !tmp9;
     if (tmp17) {
-      tmp17 = "first_publish" === result1 || found.includes(APP_CHANNEL);
-      "first_publish" === result1 || found.includes(APP_CHANNEL);
+      tmp17 = "first_publish" === result2 || found.includes(APP_CHANNEL);
+      "first_publish" === result2 || found.includes(APP_CHANNEL);
     }
     const items3 = [obj];
     mapped = items3;
@@ -238,7 +239,7 @@ export function conjurePublishIncludes(preview_supported_surfaces, stateFromStor
   if (mapped.length > 0) {
     found1 = items1;
     if ("user" === preview_supported_surfaces.install_scope) {
-      found1 = items1.filter((item) => item !== result1(items2[0]).ConjureSupportedSurface.ACTIVITY);
+      found1 = items1.filter((item) => item !== result2(items2[0]).ConjureSupportedSurface.ACTIVITY);
     }
   }
   const found2 = items1.filter((item) => {
@@ -254,7 +255,7 @@ export function conjurePublishIncludes(preview_supported_surfaces, stateFromStor
       found3 = arr13.filter((item) => {
         let tmp;
         [tmp] = item;
-        return tmp === result1(items2[0]).ConjureSupportedSurface.BOT;
+        return tmp === result2(items2[0]).ConjureSupportedSurface.BOT;
       });
     }
   }
@@ -264,7 +265,7 @@ export function conjurePublishIncludes(preview_supported_surfaces, stateFromStor
     let tmp2;
     [tmp, tmp2] = item;
     const obj = { surface: tmp, label: intl.string(tmp2) };
-    intl = result1(items2[2]).intl;
+    intl = result2(items2[2]).intl;
     return obj;
   });
   const mapped2 = mapped1.map((label) => {

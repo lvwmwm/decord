@@ -1,11 +1,11 @@
-// Module ID: 8390
-// Function ID: 8391
+// Module ID: 9754
+// Function ID: 9755
 // Name: AuthenticationUtils
-// Dependencies: [1097, 2]
+// Dependencies: [1098, 2]
 // Exports: getToken, isAuthenticated
 
-// Module 8390 (AuthenticationUtils)
-import TokenManagerAll from "TokenManager" /* 1097 */;
+// Module 9754 (AuthenticationUtils)
+import TokenManagerAll from "TokenManager" /* 1098 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("utils/AuthenticationUtils.tsx");

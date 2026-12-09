@@ -1,17 +1,17 @@
-// Module ID: 20410
-// Function ID: 20411
+// Module ID: 20784
+// Function ID: 20785
 // Name: useInviteAssignableRoles
-// Dependencies: [19, 5008, 5007, 5033, 1388, 1071, 504, 5038, 2]
+// Dependencies: [19, 5093, 5092, 5118, 1389, 1071, 504, 5123, 2]
 // Exports: default
 
-// Module 20410 (useInviteAssignableRoles)
+// Module 20784 (useInviteAssignableRoles)
 import Constants from "Constants" /* 1071 */;
-import GuildRoleRecord from "GuildRoleRecord" /* 5008 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5038 */;
+import GuildRoleRecord from "GuildRoleRecord" /* 5093 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5123 */;
 import react from "react" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5007 */;
-import PermissionStore from "PermissionStore" /* 5033 */;
-import UserStore from "UserStore" /* 1388 */;
+import GuildRoleStore from "GuildRoleStore" /* 5092 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

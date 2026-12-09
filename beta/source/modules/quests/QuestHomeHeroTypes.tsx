@@ -1,15 +1,14 @@
-// Module ID: 9981
-// Function ID: 9982
+// Module ID: 9795
+// Function ID: 9796
 // Name: QuestHomeHeroTypes
-// Dependencies: [9963, 8423, 1243, 9982, 9983, 2]
+// Dependencies: [9776, 9635, 1244, 9796, 2]
 // Exports: questHomeHeroFromServer
 
-// Module 9981 (QuestHomeHeroTypes)
-import SentryUtilsDefault from "SentryUtils" /* 1243 */;
-import QuestServerUtils from "QuestServerUtils" /* 8423 */;
-import AssetUtils from "AssetUtils" /* 9963 */;
-import QuestSeriesExperiment2 from "QuestSeriesExperiment" /* 9982 */;
-import QuestHomeHeroCta from "QuestHomeHeroCta" /* 9983 */;
+// Module 9795 (QuestHomeHeroTypes)
+import SentryUtilsDefault from "SentryUtils" /* 1244 */;
+import QuestServerUtils from "QuestServerUtils" /* 9635 */;
+import AssetUtils from "AssetUtils" /* 9776 */;
+import QuestHomeHeroCta from "QuestHomeHeroCta" /* 9796 */;
 import size from "module_2" /* 2 */;
 
 function questSeriesFromServer(quest_series) {
@@ -21,7 +20,7 @@ function questSeriesFromServer(quest_series) {
     const tmp3 = require;
     if (obj2.isQuestWithKnownConfigVersion(obj)) {
       const obj3 = { rewardQuest: tmp3Result.questWithUserStatusFromServer(obj) };
-      tmp3Result = tmp3(8423);
+      tmp3Result = tmp3(9635);
       return obj3;
     }
   } catch (tmp7) {
@@ -45,9 +44,7 @@ export function questHomeHeroFromServer(creative_content) {
   let tmpResult5;
   let tmpResult6;
   creative_content = creative_content.creative_content;
-  const QuestSeriesExperiment = QuestSeriesExperiment2.QuestSeriesExperiment;
   const obj = { id: creative_content.id, labelTitle: creative_content.label_title, labelSubtitle: creative_content.label_subtitle, heroImage: obj2.resolveAdCreativeCdnUrl(creative_content.hero_image), heroVideo: obj3.resolveOptionalAdCreativeCdnUrl(creative_content.hero_video), sponsorImage: obj4.resolveOptionalAdCreativeCdnUrl(creative_content.sponsor_image), cta: obj5.questHomeHeroCtaFromServer(creative_content.cta), questIds: creative_content.quest_ids, questHomeEntrypoint: tmp3, shelfImage: tmpResult5.resolveOptionalAdCreativeCdnUrl(creative_content.shelf_image), shelfVideo: tmpResult6.resolveOptionalAdCreativeCdnUrl(creative_content.shelf_video), features, questSeries: tmp4, startsAt: null, endsAt: null };
-  const enabled = QuestSeriesExperiment.getConfig({ location: "quest_home_hero" }).enabled;
   obj2 = AssetUtils;
   obj3 = AssetUtils;
   obj4 = AssetUtils;
@@ -69,10 +66,8 @@ export function questHomeHeroFromServer(creative_content) {
     features = [];
   }
   tmp4 = undefined;
-  if (enabled) {
-    if (null != creative_content.quest_series) {
-      tmp4 = questSeriesFromServer(creative_content.quest_series);
-    }
+  if (null != creative_content.quest_series) {
+    tmp4 = questSeriesFromServer(creative_content.quest_series);
   }
   ({ starts_at: obj.startsAt, ends_at: obj.endsAt } = creative_content);
   return obj;

@@ -1,16 +1,16 @@
-// Module ID: 18168
-// Function ID: 18169
+// Module ID: 18535
+// Function ID: 18536
 // Name: GuildsBarPendingGuildFolder
-// Dependencies: [19, 5134, 1071, 21, 18155, 12437, 504, 18148, 1655, 5317, 7049, 1112, 18154, 14741, 2]
+// Dependencies: [19, 5219, 1071, 21, 18522, 12276, 504, 18515, 1658, 5619, 6580, 1113, 18521, 14996, 2]
 
-// Module 18168 (GuildsBarPendingGuildFolder)
+// Module 18535 (GuildsBarPendingGuildFolder)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import usePendingFolderGuildIdsDefault from "usePendingFolderGuildIds" /* 12437 */;
-import GuildsBarFolderMenuItems from "GuildsBarFolderMenuItems" /* 18148 */;
-import GuildsBarAnimatedItemWrapperDefault from "GuildsBarAnimatedItemWrapper" /* 18155 */;
+import usePendingFolderGuildIdsDefault from "usePendingFolderGuildIds" /* 12276 */;
+import GuildsBarFolderMenuItems from "GuildsBarFolderMenuItems" /* 18515 */;
+import GuildsBarAnimatedItemWrapperDefault from "GuildsBarAnimatedItemWrapper" /* 18522 */;
 import react from "react" /* 19 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5134 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
 import size from "module_2" /* 2 */;
 
 let importDefault, includes;
@@ -24,7 +24,7 @@ const memoResult = react.memo(function GuildsBarPendingGuildFolder(id) {
   let onAccessibilityAction;
   id = id.id;
   ({ expanded, childNodes } = id);
-  let obj = id(18155);
+  let obj = id(18522);
   const guildsBarAnimatedWrapperStyles = obj.useGuildsBarAnimatedWrapperStyles({ disableSelectedColor: true, disableBGColor: false });
   importDefault = usePendingFolderGuildIdsDefault();
   let obj2 = id(504);
@@ -58,7 +58,7 @@ const memoResult = react.memo(function GuildsBarPendingGuildFolder(id) {
   }, items1);
   ({ accessibilityActions, onAccessibilityAction } = memo);
   const items2 = [id];
-  const obj3 = id(1655);
+  const obj3 = id(1658);
   const sharedValue = obj3.useSharedValue("" + id);
   const memo1 = react.useMemo(() => {
     let obj = {
@@ -72,14 +72,14 @@ const memoResult = react.memo(function GuildsBarPendingGuildFolder(id) {
     return obj;
   }, items2);
   GuildsBarAnimatedItemWrapperDefault;
-  const intl = id(1112).intl;
+  const intl = id(1113).intl;
   let tmp8Result = null;
   const tmp = id;
   if (expanded) {
     const obj5 = { folderId: id, totalItems: childNodes.length };
-    tmp8Result = tmp8(tmp(18154).GuildsBarGuildFolderBG, obj5);
+    tmp8Result = tmp8(tmp(18521).GuildsBarGuildFolderBG, obj5);
   }
-  return <tmp9 id={"" + id} accessibilityActions={accessibilityActions} onAccessibilityAction={onAccessibilityAction} selected={stateFromStores} unread={false} circle={false} styles={guildsBarAnimatedWrapperStyles} label={intl.string(id(1112).t["scsU+l"])} sharedId={sharedValue} cutouts="JSON" overState="Array" preventClipping config={memo1} externalChildren={tmp8Result}>{255}</tmp9>;
+  return <tmp9 id={"" + id} accessibilityActions={accessibilityActions} onAccessibilityAction={onAccessibilityAction} selected={stateFromStores} unread={false} circle={false} styles={guildsBarAnimatedWrapperStyles} label={intl.string(id(1113).t["scsU+l"])} sharedId={sharedValue} cutouts="JSON" overState="Array" preventClipping="CONJURE_CHAT_MESSAGE_CANCELLED" config={memo1} externalChildren={tmp8Result}>{true}</tmp9>;
 });
 let result = size.fileFinishedImporting("modules/guilds_bar/native/GuildsBarPendingGuildFolder.tsx");
 

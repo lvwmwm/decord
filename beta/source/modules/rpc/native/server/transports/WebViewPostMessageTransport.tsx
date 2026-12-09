@@ -1,14 +1,14 @@
-// Module ID: 10272
-// Function ID: 10273
+// Module ID: 14239
+// Function ID: 14240
 // Name: WebViewPostMessageTransport
-// Dependencies: [3, 10273, 10274, 10280, 10285, 2]
+// Dependencies: [3, 14240, 14241, 14247, 14252, 2]
 
-// Module 10272 (WebViewPostMessageTransport)
+// Module 14239 (WebViewPostMessageTransport)
 import LoggerDefault from "Logger" /* 3 */;
-import stripSensitiveLoggingDataDefault from "stripSensitiveLoggingData" /* 10273 */;
-import NativeRPCHelpers from "NativeRPCHelpers" /* 10280 */;
-import WebViewWindowProxySocketFactoryDefault from "WebViewWindowProxySocketFactory" /* 10285 */;
-import PostMessageTransport from "PostMessageTransport" /* 10274 */;
+import stripSensitiveLoggingDataDefault from "stripSensitiveLoggingData" /* 14240 */;
+import NativeRPCHelpers from "NativeRPCHelpers" /* 14247 */;
+import WebViewWindowProxySocketFactoryDefault from "WebViewWindowProxySocketFactory" /* 14252 */;
+import PostMessageTransport from "PostMessageTransport" /* 14241 */;
 import size from "module_2" /* 2 */;
 
 const tmp2 = new LoggerDefault("RPCServer:PostMessage");

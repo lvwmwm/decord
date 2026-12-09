@@ -1,20 +1,20 @@
-// Module ID: 19896
-// Function ID: 19897
+// Module ID: 20264
+// Function ID: 20265
 // Name: RedesignAddAvatarModal
-// Dependencies: [5, 32, 19, 17, 6434, 1071, 21, 5101, 575, 1630, 504, 16100, 19877, 9561, 9571, 8195, 12014, 6433, 5692, 1112, 19886, 5699, 19874, 2]
+// Dependencies: [5, 32, 19, 17, 8640, 1071, 21, 5186, 575, 1633, 504, 20245, 16440, 8649, 8817, 6526, 8644, 8646, 5708, 1113, 20254, 5722, 20242, 2]
 // Exports: default
 
-// Module 19896 (RedesignAddAvatarModal)
+// Module 20264 (RedesignAddAvatarModal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 19874 */;
+import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 20242 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6434 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8640 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -53,9 +53,9 @@ export default function RedesignAddAvatarModal(route) {
   let items2;
   let items3;
   let items4;
-  let obj14;
+  let obj15;
   let pendingChanges;
-  let tmp19Result;
+  let tmp20Result;
   let tmp3;
   let tmp9Result3;
   const onComplete = route.route.params.onComplete;
@@ -120,8 +120,8 @@ export default function RedesignAddAvatarModal(route) {
             pendingImage = undefined;
             if (null != base64) {
               obj = { imageUri: base64, description: obj2.generateAvatarDescription() };
-              const createPendingImage = tmp(c2[11]).createPendingImage;
-              const tmp17 = tmp(c2[11]);
+              const createPendingImage = tmp(c2[12]).createPendingImage;
+              const tmp17 = tmp(c2[12]);
               obj2 = tmp(c2[13]);
               pendingImage = createPendingImage(obj);
             }
@@ -154,62 +154,71 @@ export default function RedesignAddAvatarModal(route) {
   const bottom = require("useSafeAreaInsets")().bottom;
   obj = onComplete(selectedAvatar[10]);
   const items = [UserProfileSettingsStore];
-  pendingImage = undefined;
   const stateFromStores = obj.useStateFromStores(items, () => pendingChanges.getPendingChanges().pendingAvatar);
-  if (null != selectedAvatar) {
-    let obj2 = { imageUri: tmp9(tmp8[12]).DEFAULT_AVATARS[selectedAvatar], description: tmp9Result3.generateAvatarDescription() };
-    let createPendingImage = tmp9(tmp8[11]).createPendingImage;
-    onComplete(selectedAvatar[11]);
+  let obj2 = onComplete(selectedAvatar[11]);
+  const defaultAvatar = obj2.getDefaultAvatar(selectedAvatar);
+  pendingImage = undefined;
+  if (null != defaultAvatar) {
+    let obj3 = { imageUri: defaultAvatar.dataUri, description: tmp9Result3.generateAvatarDescription() };
+    let createPendingImage = tmp9(tmp8[12]).createPendingImage;
+    onComplete(selectedAvatar[12]);
     tmp9Result3 = onComplete(selectedAvatar[13]);
-    pendingImage = createPendingImage(obj2);
+    pendingImage = createPendingImage(obj3);
   }
   if (pendingImage == null) {
     pendingImage = stateFromStores;
   }
-  let imageUri;
-  const memoizedImageSource = tmp9(tmp8[14]).memoizedImageSource;
-  onComplete(selectedAvatar[14]);
-  if (pendingImage != null) {
-    imageUri = pendingImage.imageUri;
+  let source;
+  if (defaultAvatar != null) {
+    source = defaultAvatar.source;
   }
-  let obj3 = { style: tmp.container, alwaysBounceVertical: false, contentContainerStyle: items1, children: items4 };
+  if (source == null) {
+    let imageUri;
+    const memoizedImageSource = tmp9(tmp8[14]).memoizedImageSource;
+    onComplete(selectedAvatar[14]);
+    if (pendingImage != null) {
+      imageUri = pendingImage.imageUri;
+    }
+    source = memoizedImageSource(imageUri);
+  }
+  let tmp17 = closure_11;
+  let obj4 = { style: tmp.container, alwaysBounceVertical: false, contentContainerStyle: items1, children: items4 };
   items1 = [tmp.contentContainer, ];
-  let obj4 = { paddingBottom: bottom + tmp7(tmp8[8]).space.PX_16, paddingHorizontal: tmp7(tmp8[8]).space.PX_16 };
-  let tmp17 = closure_7;
-  items1[1] = obj4;
-  let obj5 = { style: tmp.headerContainer, children: items3 };
-  let obj6 = { children: items2 };
-  const memoizedImageSourceResult = memoizedImageSource(imageUri);
-  let obj7 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.string(tmp9(tmp8[19]).t.XQRWvR) };
+  let obj5 = { paddingBottom: bottom + tmp7(tmp8[8]).space.PX_16, paddingHorizontal: tmp7(tmp8[8]).space.PX_16 };
+  items1[1] = obj5;
+  let obj6 = { style: tmp.headerContainer, children: items3 };
+  let obj7 = { children: items2 };
+  let obj8 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.string(tmp9(tmp8[19]).t.XQRWvR) };
   const Text = tmp9(tmp8[18]).Text;
   intl = tmp9(tmp8[19]).intl;
-  items2 = [closure_10(Text, obj7), ];
-  let obj8 = { style: tmp.subtitle, variant: "body-sm/medium", color: "text-default", children: intl2.string(tmp9(tmp8[19]).t.fH9TLT) };
+  items2 = [closure_10(Text, obj8), ];
+  let obj9 = { style: tmp.subtitle, variant: "body-sm/medium", color: "text-default", children: intl2.string(tmp9(tmp8[19]).t.fH9TLT) };
   const Text2 = tmp9(tmp8[18]).Text;
   intl2 = tmp9(tmp8[19]).intl;
-  items2[1] = closure_10(Text2, obj8);
-  items3 = [closure_11(closure_6, obj6), , ];
-  let obj9 = {
-    avatarSource: memoizedImageSourceResult,
+  items2[1] = closure_10(Text2, obj9);
+  items3 = [closure_11(closure_6, obj7), , ];
+  let obj10 = {
+    avatarSource: source,
     showPendingAvatar: null != pendingImage,
     onSelectAvatar: function handleSelectAvatar() {
       return obj(...arguments);
     }
   };
-  items3[1] = closure_10(require("TouchableUploadAvatar"), obj9);
-  let obj10 = { style: tmp.errorContainer, children: tmp19Result };
-  if (tmp19Result) {
-    const obj11 = { variant: "body-sm/medium", color: "text-feedback-critical", children: intl3.string(onComplete(selectedAvatar[19]).t.XyLlVm) };
+  items3[1] = closure_10(require("TouchableUploadAvatar"), obj10);
+  const obj11 = { style: tmp.errorContainer, children: tmp20Result };
+  const tmp18 = closure_7;
+  if (tmp20Result) {
+    const obj12 = { variant: "body-sm/medium", color: "text-feedback-critical", children: intl3.string(onComplete(selectedAvatar[19]).t.XyLlVm) };
     const Text3 = tmp9(tmp8[18]).Text;
     intl3 = tmp9(tmp8[19]).intl;
-    tmp19Result = closure_10(Text3, obj11);
+    tmp20Result = closure_10(Text3, obj12);
   }
-  items3[2] = closure_10(closure_6, obj10);
-  items4 = [tmp16(tmp18, obj5), tmp19(tmp7(tmp8[12]), { onAvatarSelect: tmp6, selectedAvatar }), , ];
-  const obj12 = { style: tmp.growContainer };
-  items4[2] = closure_10(closure_6, obj12);
-  const obj13 = { style: tmp.buttonContainer, children: closure_10(Button, obj14) };
-  obj14 = {
+  items3[2] = closure_10(closure_6, obj11);
+  items4 = [tmp17(tmp19, obj6), tmp20(tmp7(tmp8[11]), { onAvatarSelect: tmp6, selectedAvatar }), , ];
+  const obj13 = { style: tmp.growContainer };
+  items4[2] = closure_10(closure_6, obj13);
+  const obj14 = { style: tmp.buttonContainer, children: closure_10(Button, obj15) };
+  obj15 = {
     variant: "primary",
     size: "lg",
     text: intl4.string(onComplete(selectedAvatar[19]).t.PDTjLN),
@@ -230,6 +239,6 @@ export default function RedesignAddAvatarModal(route) {
   };
   Button = tmp9(tmp8[21]).Button;
   intl4 = tmp9(tmp8[19]).intl;
-  items4[3] = closure_10(closure_6, obj13);
-  return closure_11(tmp17, obj3);
+  items4[3] = closure_10(closure_6, obj14);
+  return tmp17(tmp18, obj4);
 };

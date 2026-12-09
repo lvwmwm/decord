@@ -1,27 +1,27 @@
-// Module ID: 14937
-// Function ID: 14938
+// Module ID: 15649
+// Function ID: 15650
 // Name: ShopThisLookActionSheet
-// Dependencies: [19, 17, 11669, 5330, 7615, 21, 5101, 575, 11226, 5783, 1112, 11668, 504, 14938, 6380, 14940, 11733, 11288, 14915, 14941, 6437, 6438, 5315, 6368, 9866, 5692, 2]
+// Dependencies: [19, 17, 9504, 7597, 7661, 21, 5186, 575, 8717, 5899, 1113, 9503, 504, 15650, 8293, 15652, 13863, 8707, 13893, 15653, 7610, 7637, 5617, 8281, 13527, 5708, 2]
 // Exports: default
 
-// Module 14937 (ShopThisLookActionSheet)
+// Module 15649 (ShopThisLookActionSheet)
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1112 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 5330 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5783 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6368 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 6380 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
-import Constants from "Constants" /* 7615 */;
-import WishlistItemCardBase from "WishlistItemCardBase" /* 11226 */;
-import ShopThisLookUtils from "ShopThisLookUtils" /* 14938 */;
-import ShopThisLookAnalyticsUtils from "ShopThisLookAnalyticsUtils" /* 14940 */;
+import intl3 from "intl" /* 1113 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5899 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7597 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
+import Constants from "Constants" /* 7661 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8281 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8293 */;
+import WishlistItemCardBase from "WishlistItemCardBase" /* 8717 */;
+import ShopThisLookUtils from "ShopThisLookUtils" /* 15650 */;
+import ShopThisLookAnalyticsUtils from "ShopThisLookAnalyticsUtils" /* 15652 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import StorefrontProductStore from "StorefrontProductStore" /* 11669 */;
+import StorefrontProductStore from "StorefrontProductStore" /* 9504 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -47,7 +47,7 @@ function ShopThisLookCard(skuId) {
   let callback;
   const tmp = closure_11();
   let tmp2 = skuId;
-  let obj = skuId(11668);
+  let obj = skuId(9503);
   const collectiblesShopProduct = obj.useCollectiblesShopProduct(skuId, { needsCategory: false, shouldFetchProduct: false });
   const product = collectiblesShopProduct.product;
   dependencyMap = product;
@@ -90,7 +90,7 @@ function ShopThisLookCard(skuId) {
         const _Math = Math;
         const variants = tmp.variants;
         const bound = Math.max(0, variants.findIndex((skuId) => skuId.skuId === skuId));
-        const tmp2Result = tmp2(6380);
+        const tmp2Result = tmp2(8293);
         return tmp2Result.getSelectedProduct(c2, bound);
       } else {
         return c2;
@@ -129,7 +129,7 @@ function ShopThisLookCard(skuId) {
         },
       accessibilityHidden: true
     };
-    tmp22 = closure_9(onPress(11226), obj3);
+    tmp22 = closure_9(onPress(8717), obj3);
   } else {
     tmp22 = null;
     if (null != stateFromStores) {
@@ -137,7 +137,7 @@ function ShopThisLookCard(skuId) {
       if (memo) {
         const obj4 = { style: tmp.cardWrapper, children: items7 };
         const obj5 = { sku: stateFromStores, size, onPress: callback1 };
-        items7 = [closure_9(onPress(11733), obj5), ];
+        items7 = [closure_9(onPress(13863), obj5), ];
         let tmp19Result = null != memo1;
         const tmp17 = closure_10;
         const tmp18 = memo;
@@ -145,13 +145,13 @@ function ShopThisLookCard(skuId) {
         const tmp20 = onPress;
         if (tmp19Result) {
           const obj6 = { selectedProduct: memo1, style: tmp.wishlistButton };
-          tmp19Result = tmp19(tmp20(11288), obj6);
+          tmp19Result = tmp19(tmp20(8707), obj6);
         }
         items7[1] = tmp19Result;
         tmp17Result = tmp17(tmp18, obj4);
       } else {
-        const obj7 = { sku: stateFromStores, size, overlay: tmp2(11226).WishlistItemCardOverlay.LOCKED, onPress: tmp12 };
-        const tmp15 = onPress(11733);
+        const obj7 = { sku: stateFromStores, size, overlay: tmp2(8717).WishlistItemCardOverlay.LOCKED, onPress: tmp12 };
+        const tmp15 = onPress(13863);
         tmp17Result = closure_9(tmp15, obj7);
       }
       tmp22 = tmp17Result;
@@ -197,10 +197,10 @@ export default function ShopThisLookActionSheet(arg0) {
   let obj = require("useMaybeFetchEquippedCollectibleProducts");
   const equippedCollectibleSkuIds = obj.useEquippedCollectibleSkuIds(userId, guildId);
   let obj2 = { maxWidth: ACTION_SHEET_MAX_WIDTH };
-  ({ cardWidth: c0, rowWidth, gap } = analyticsLocations(14941)(obj2));
-  analyticsLocations(14941)(obj2);
-  const tmp3 = analyticsLocations(6437);
-  analyticsLocations = tmp3(analyticsLocations(6438).USER_PROFILE_OVERFLOW_MENU).analyticsLocations;
+  ({ cardWidth: c0, rowWidth, gap } = analyticsLocations(15653)(obj2));
+  analyticsLocations(15653)(obj2);
+  const tmp3 = analyticsLocations(7610);
+  analyticsLocations = tmp3(analyticsLocations(7637).USER_PROFILE_OVERFLOW_MENU).analyticsLocations;
   const items = [analyticsLocations];
   dependencyMap = react.useCallback((initialProductSkuId) => {
     const obj = ActionSheetActionCreatorsDefault;
@@ -211,9 +211,9 @@ export default function ShopThisLookActionSheet(arg0) {
   }, items);
   let obj3 = { value: items1, children: closure_9(tmp4, obj4) };
   const AnalyticsLocationProvider = require("useAnalyticsLocations").AnalyticsLocationProvider;
-  items1 = [analyticsLocations(6438).SHOP_THIS_LOOK_ACTION_SHEET];
+  items1 = [analyticsLocations(7637).SHOP_THIS_LOOK_ACTION_SHEET];
   obj4 = { startExpanded: true, title: intl.string(require("intl").t.xNdRDO), children: closure_10(closure_5, obj5) };
-  tmp4 = analyticsLocations(9866);
+  tmp4 = analyticsLocations(13527);
   intl = require("intl").intl;
   obj5 = { style: tmp.container, children: items2 };
   const obj6 = { variant: "body-sm/medium", color: "text-subtle", style: tmp.description, children: intl2.string(require("intl").t["ws+0Lr"]) };

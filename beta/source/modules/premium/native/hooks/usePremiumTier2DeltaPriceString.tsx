@@ -1,16 +1,16 @@
-// Module ID: 14082
-// Function ID: 14083
+// Module ID: 14116
+// Function ID: 14117
 // Name: usePremiumTier2DeltaPriceString
-// Dependencies: [19, 9176, 9162, 1390, 9209, 9171, 1380, 6383, 4914, 504, 2]
+// Dependencies: [19, 5972, 5986, 1391, 10074, 8545, 1381, 5976, 4998, 504, 2]
 // Exports: usePremiumTier2DeltaPriceString
 
-// Module 14082 (usePremiumTier2DeltaPriceString)
-import PremiumConstants from "PremiumConstants" /* 1390 */;
-import premium_ProductIds from "premium/ProductIds" /* 9171 */;
-import NativeCheckoutStore from "NativeCheckoutStore" /* 9176 */;
-import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 9209 */;
+// Module 14116 (usePremiumTier2DeltaPriceString)
+import PremiumConstants from "PremiumConstants" /* 1391 */;
+import NativeCheckoutStore from "NativeCheckoutStore" /* 5972 */;
+import ProductIds from "ProductIds" /* 8545 */;
+import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 10074 */;
 import react from "react" /* 19 */;
-import IAPStore from "IAPStore" /* 9162 */;
+import IAPStore from "IAPStore" /* 5986 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -26,8 +26,8 @@ function getViewerProductId(subscription) {
       try {
         const tmpResult = PremiumBundledPlansUtils;
         const productIdFromSubscription1 = tmpResult.getProductIdFromSubscription(subscription, true);
-        const tmp6 = premium_ProductIds.AppStorePremiumProductIdsToPremiumBundledItems[productIdFromSubscription];
-        const tmp8 = premium_ProductIds.AppStorePremiumProductIdsToPremiumBundledItems[productIdFromSubscription1];
+        const tmp6 = ProductIds.AppStorePremiumProductIdsToPremiumBundledItems[productIdFromSubscription];
+        const tmp8 = ProductIds.AppStorePremiumProductIdsToPremiumBundledItems[productIdFromSubscription1];
         if (null != tmp6) {
           if (null != tmp8) {
             let tmp9;
@@ -88,7 +88,7 @@ export function usePremiumTier2DeltaPriceString(plan, subscription, currencyCode
         const tmp2Result = tmp2(subscription);
         let tmp11 = null;
         if (null != tmp2Result) {
-          tmp11 = tmp4(9171).AppStorePremiumProductIdsToPremiumBundledItems[tmp2Result];
+          tmp11 = tmp4(8545).AppStorePremiumProductIdsToPremiumBundledItems[tmp2Result];
         }
         flag = null != tmp11 && tmp11.basePlanId === plan.basePlanId && tmp11.numPremiumGuild < plan.numPremiumGuild;
       }
@@ -112,7 +112,7 @@ export function usePremiumTier2DeltaPriceString(plan, subscription, currencyCode
             if (addOnPrice.majorUnits > 0) {
               let tmp17 = null;
               if (null != tmp3) {
-                tmp17 = tmp4(9171).AppStorePremiumProductIdsToPremiumBundledItems[tmp3];
+                tmp17 = tmp4(8545).AppStorePremiumProductIdsToPremiumBundledItems[tmp3];
               }
               if (null != tmp3) {
                 if (null != tmp17) {

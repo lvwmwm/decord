@@ -1,13 +1,13 @@
-// Module ID: 16020
-// Function ID: 16021
+// Module ID: 16361
+// Function ID: 16362
 // Name: FramePoolManager
-// Dependencies: [16021, 16023, 16022, 7749, 2]
+// Dependencies: [16362, 16364, 16363, 7785, 2]
 
-// Module 16020 (FramePoolManager)
-import leaveFrame from "leaveFrame" /* 7749 */;
-import FrameStackLevel from "FrameStackLevel" /* 16022 */;
-import FramePoolActionCreators from "FramePoolActionCreators" /* 16023 */;
-import AbstractFramePoolManager from "AbstractFramePoolManager" /* 16021 */;
+// Module 16361 (FramePoolManager)
+import leaveFrame from "leaveFrame" /* 7785 */;
+import FrameStackLevel from "FrameStackLevel" /* 16363 */;
+import FramePoolActionCreators from "FramePoolActionCreators" /* 16364 */;
+import AbstractFramePoolManager from "AbstractFramePoolManager" /* 16362 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;
@@ -38,9 +38,9 @@ class FramePoolManager extends AbstractFramePoolManager {
       self.emitChange();
     }
   }
-  isWebViewLoaded(frameId, arg1) {
+  isWebViewLoaded(frameId, frameEntry) {
     const loadedWebViewKeys = this.loadedWebViewKeys;
-    return loadedWebViewKeys.get(frameId) === arg1;
+    return loadedWebViewKeys.get(frameId) === frameEntry;
   }
   removeFrameEntry(frameId) {
     const loadedWebViewKeys = this.loadedWebViewKeys;

@@ -1,26 +1,26 @@
-// Module ID: 6883
-// Function ID: 6884
+// Module ID: 5834
+// Function ID: 5835
 // Name: AgeVerificationUtils
-// Dependencies: [5, 19, 5764, 502, 1388, 6884, 6885, 1096, 6886, 6888, 2119, 504, 5763, 6889, 1112, 3519, 6890, 2]
-// Exports: ageGateSourceHasLightboxBackdrop, getAgeVerificationGetStartedSubtitle, getAgeVerificationGetStartedTitle, isAdultStatus, isAgeVerified, isAssignedByDiscord, isFullscreenAgeVerificationEntryPoint, isVerifiedAdult, isVerifiedTeen, maybePerformReactiveCheck, needsAgeVerification, useIsAgeVerified, useIsAssignedByDiscord, useIsVerifiedAdult, useIsVerifiedTeen, useMaybePerformReactiveCheckForSource, useNeedsAgeVerification, useShowAssignedAgeGroupSettings, useWatchAgeVerificationStatusChange
+// Dependencies: [5, 19, 5835, 502, 1389, 5842, 5843, 1096, 5844, 5846, 2122, 504, 5847, 5848, 1113, 3562, 5849, 2]
+// Exports: ageGateSourceHasLightboxBackdrop, getAgeVerificationGetStartedSubtitle, getAgeVerificationGetStartedTitle, isAdultStatus, isAgeVerified, isAssignedByDiscord, isFullscreenAgeVerificationEntryPoint, isVerifiedAdult, isVerifiedTeen, maybePerformReactiveCheck, needsAgeVerification, useIsAgeVerified, useIsAssignedByDiscord, useIsVerifiedAdult, useIsVerifiedTeen, useMaybePerformReactiveCheckForSource, useNeedsAgeVerification, useOnAgeGroupChange, useShowAssignedAgeGroupSettings, useWatchAgeVerificationStatusChange
 
-// Module 6883 (AgeVerificationUtils)
+// Module 5834 (AgeVerificationUtils)
 import get_initialized from "get initialized" /* 504 */;
-import intl7 from "intl" /* 1112 */;
-import Server from "Server" /* 2119 */;
-import _modDef3519 from "module_3519" /* 3519 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5763 */;
-import AgeVerificationConstants from "AgeVerificationConstants" /* 6885 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6886 */;
-import AgeGatedFeature from "AgeGatedFeature" /* 6888 */;
-import usePreviousDefault from "usePrevious" /* 6889 */;
-import ReactiveCheckActionCreators from "ReactiveCheckActionCreators" /* 6890 */;
+import intl7 from "intl" /* 1113 */;
+import Server from "Server" /* 2122 */;
+import _modDef3562 from "module_3562" /* 3562 */;
+import AgeVerificationConstants from "AgeVerificationConstants" /* 5843 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5844 */;
+import AgeGatedFeature from "AgeGatedFeature" /* 5846 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5847 */;
+import usePreviousDefault from "usePrevious" /* 5848 */;
+import ReactiveCheckActionCreators from "ReactiveCheckActionCreators" /* 5849 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import react from "react" /* 19 */;
-import RegionalFeatureConfigStore from "RegionalFeatureConfigStore" /* 5764 */;
+import react_mod from "react" /* 19 */;
+import RegionalFeatureConfigStore from "RegionalFeatureConfigStore" /* 5835 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import UserStore from "UserStore" /* 1388 */;
-import AgeVerificationStore from "AgeVerificationStore" /* 6884 */;
+import UserStore from "UserStore" /* 1389 */;
+import AgeVerificationStore from "AgeVerificationStore" /* 5842 */;
 import AgeGateConstants from "AgeGateConstants" /* 1096 */;
 import size from "module_2" /* 2 */;
 
@@ -29,8 +29,8 @@ let _require, c0, c1, dependencyMap, importDefault;
 
 let AgeGateSource;
 let c10;
-const f90658 = () => currentUser.getCurrentUser();
-const f90659 = () => {
+const f90276 = () => authStore.getCurrentUser();
+const f90277 = () => {
   currentUser = currentUser.getCurrentUser();
   let prop;
   if (currentUser != null) {
@@ -39,29 +39,28 @@ const f90659 = () => {
   const tmp5 = prop === require("Server").AgeVerificationStatusUkAndAusOnly.INFERRED_ADULT || prop === require("Server").AgeVerificationStatusUkAndAusOnly.INFERRED_TEEN;
   return tmp5;
 };
-const f90660 = () => currentUser.getCurrentUser();
+const f90278 = () => authStore.getCurrentUser();
 function useShouldCallReactiveCheck() {
   let closure_0;
-  let currentUser;
   let tmp = _require;
   const items = [UserStore];
-  obj = require("get initialized");
-  const stateFromStores = obj.useStateFromStores(items, f90660);
+  const obj = require("get initialized");
+  const stateFromStores = obj.useStateFromStores(items, f90278);
   let prop;
   if (stateFromStores != null) {
     prop = stateFromStores.ageVerificationStatus;
   }
-  let tmp5 = prop !== tmp(2119).AgeVerificationStatusUkAndAusOnly.UNVERIFIED;
+  let tmp5 = prop !== tmp(2122).AgeVerificationStatusUkAndAusOnly.UNVERIFIED;
   if (tmp5) {
     let prop1;
     if (stateFromStores != null) {
       prop1 = stateFromStores.ageVerificationStatus;
     }
-    tmp5 = prop1 !== tmp(2119).AgeVerificationStatusUkAndAusOnly.CLIENT_ONLY_PENDING;
+    tmp5 = prop1 !== tmp(2122).AgeVerificationStatusUkAndAusOnly.CLIENT_ONLY_PENDING;
   }
   _require = tmp5;
-  const tmpResult = tmp(5763);
-  const isFeatureAgeGated = tmpResult.useIsFeatureAgeGated(tmp(6888).AgeGatedFeature.REACTIVE_CHECK);
+  const tmpResult = tmp(5847);
+  const isFeatureAgeGated = tmpResult.useIsFeatureAgeGated(tmp(5846).AgeGatedFeature.REACTIVE_CHECK);
   const items1 = [AgeVerificationStore];
   const items2 = [tmp5, isFeatureAgeGated];
   const tmpResult2 = tmp(504);
@@ -86,17 +85,17 @@ function shouldCallReactiveCheck() {
     if (currentUser != null) {
       prop1 = currentUser.ageVerificationStatus;
     }
-    tmp5 = prop1 !== tmp3(2119).AgeVerificationStatusUkAndAusOnly.CLIENT_ONLY_PENDING;
+    tmp5 = prop1 !== tmp3(2122).AgeVerificationStatusUkAndAusOnly.CLIENT_ONLY_PENDING;
   }
   let tmp7 = !tmp5;
   if (tmp7) {
-    tmp7 = RegionalFeatureConfigStore.isFeatureAgeGated(tmp3(6888).AgeGatedFeature.REACTIVE_CHECK) && AgeVerificationStore.shouldCallReactiveCheck();
-    const isFeatureAgeGatedResult = RegionalFeatureConfigStore.isFeatureAgeGated(tmp3(6888).AgeGatedFeature.REACTIVE_CHECK) && AgeVerificationStore.shouldCallReactiveCheck();
+    tmp7 = RegionalFeatureConfigStore.isFeatureAgeGated(tmp3(5846).AgeGatedFeature.REACTIVE_CHECK) && AgeVerificationStore.shouldCallReactiveCheck();
+    const isFeatureAgeGatedResult = RegionalFeatureConfigStore.isFeatureAgeGated(tmp3(5846).AgeGatedFeature.REACTIVE_CHECK) && AgeVerificationStore.shouldCallReactiveCheck();
   }
   return tmp7;
 }
-let obj = function _maybePerformReactiveCheck() {
-  obj = _asyncToGenerator(async (arg0, value) => {
+let current = function _maybePerformReactiveCheck() {
+  let obj = _asyncToGenerator(async (arg0, value) => {
     let obj3;
     if (c0 === 2) {
       c0 = 3;
@@ -139,7 +138,7 @@ let obj = function _maybePerformReactiveCheck() {
           tmp4 = value;
           if (arg0 === 2) {
             c0 = 3;
-            obj = { value, done: true };
+            const obj = { value, done: true };
             return obj;
           }
         }
@@ -154,6 +153,7 @@ let obj = function _maybePerformReactiveCheck() {
   });
   return obj(...arguments);
 };
+let react = react_mod;
 ({ AgeGateSource, REACTIVE_CHECK_AGE_GATE_SOURCES: c10 } = AgeGateConstants);
 let items = [AgeVerificationAnalyticsUtils.AgeVerificationModalEntryPoint.STAGE_CHANNEL_AGE_VERIFICATION_PROMPT, AgeVerificationAnalyticsUtils.AgeVerificationModalEntryPoint.START_STAGE_PROMPT, AgeVerificationAnalyticsUtils.AgeVerificationModalEntryPoint.STAGE_CHANNEL_RAISE_HAND];
 const set = new Set(items);
@@ -175,10 +175,9 @@ export function needsAgeVerification() {
   return !tmp5;
 }
 export function useNeedsAgeVerification() {
-  let currentUser;
   const items = [UserStore];
-  obj = get_initialized;
-  const stateFromStores = obj.useStateFromStores(items, f90658);
+  const obj = get_initialized;
+  const stateFromStores = obj.useStateFromStores(items, f90276);
   let prop;
   if (stateFromStores != null) {
     prop = stateFromStores.ageVerificationStatus;
@@ -197,7 +196,7 @@ export function isVerifiedTeen() {
 }
 export function useIsVerifiedTeen() {
   const items = [UserStore];
-  obj = get_initialized;
+  const obj = get_initialized;
   return obj.useStateFromStores(items, () => {
     currentUser = currentUser.getCurrentUser();
     let prop;
@@ -223,8 +222,8 @@ export function isVerifiedAdult() {
 }
 export function useIsVerifiedAdult() {
   const items = [UserStore];
-  obj = get_initialized;
-  const stateFromStores = obj.useStateFromStores(items, f90658);
+  const obj = get_initialized;
+  const stateFromStores = obj.useStateFromStores(items, f90276);
   let prop;
   if (stateFromStores != null) {
     prop = stateFromStores.ageVerificationStatus;
@@ -243,13 +242,13 @@ export function isAssignedByDiscord() {
 }
 export function useIsAssignedByDiscord() {
   const items = [UserStore];
-  obj = get_initialized;
-  return obj.useStateFromStores(items, f90659);
+  const obj = get_initialized;
+  return obj.useStateFromStores(items, f90277);
 }
 export function useShowAssignedAgeGroupSettings() {
   const items = [UserStore];
-  obj = get_initialized;
-  const stateFromStores = obj.useStateFromStores(items, f90659);
+  const obj = get_initialized;
+  const stateFromStores = obj.useStateFromStores(items, f90277);
   const obj2 = RegionalFeatureConfigUtils;
   const tmp2 = obj2.useIsFeatureAgeGated(AgeGatedFeature.AgeGatedFeature.REACTIVE_CHECK) && stateFromStores;
   return tmp2;
@@ -272,19 +271,19 @@ export function isAgeVerified() {
 }
 export function useIsAgeVerified() {
   const items = [UserStore];
-  obj = get_initialized;
-  const stateFromStores = obj.useStateFromStores(items, f90660);
+  const obj = get_initialized;
+  const stateFromStores = obj.useStateFromStores(items, f90278);
   let prop;
   if (stateFromStores != null) {
     prop = stateFromStores.ageVerificationStatus;
   }
-  let tmp5 = prop !== tmp(2119).AgeVerificationStatusUkAndAusOnly.UNVERIFIED;
+  let tmp5 = prop !== tmp(2122).AgeVerificationStatusUkAndAusOnly.UNVERIFIED;
   if (tmp5) {
     let prop1;
     if (stateFromStores != null) {
       prop1 = stateFromStores.ageVerificationStatus;
     }
-    tmp5 = prop1 !== tmp(2119).AgeVerificationStatusUkAndAusOnly.CLIENT_ONLY_PENDING;
+    tmp5 = prop1 !== tmp(2122).AgeVerificationStatusUkAndAusOnly.CLIENT_ONLY_PENDING;
   }
   return tmp5;
 }
@@ -293,7 +292,7 @@ export function useWatchAgeVerificationStatusChange(callback) {
   let closure_2;
   _require = callback;
   const items = [UserStore];
-  obj = require("get initialized");
+  const obj = require("get initialized");
   const stateFromStores = obj.useStateFromStores(items, () => {
     currentUser = currentUser.getCurrentUser();
     let prop;
@@ -326,6 +325,79 @@ export function useWatchAgeVerificationStatusChange(callback) {
     }
   }, items3);
 }
+export function useOnAgeGroupChange(set) {
+  let isVerifiedAdult;
+  let ref;
+  _require = set;
+  let tmp = _require;
+  const tmp3 = UserStore;
+  const items = [UserStore];
+  const obj = require("get initialized");
+  const stateFromStores = obj.useStateFromStores(items, f90278);
+  let prop;
+  if (stateFromStores != null) {
+    prop = stateFromStores.ageVerificationStatus;
+  }
+  let tmp6 = prop !== tmp(2122).AgeVerificationStatusUkAndAusOnly.UNVERIFIED;
+  if (tmp6) {
+    let prop1;
+    if (stateFromStores != null) {
+      prop1 = stateFromStores.ageVerificationStatus;
+    }
+    tmp6 = prop1 !== tmp(2122).AgeVerificationStatusUkAndAusOnly.CLIENT_ONLY_PENDING;
+  }
+  const isAgeVerified = tmp6;
+  const items1 = [tmp3];
+  const tmpResult = tmp(504);
+  const stateFromStores1 = tmpResult.useStateFromStores(items1, f90276);
+  let prop2;
+  if (stateFromStores1 != null) {
+    prop2 = stateFromStores1.ageVerificationStatus;
+  }
+  const tmp10 = prop2 === tmp(2122).AgeVerificationStatusUkAndAusOnly.VERIFIED_ADULT || prop2 === tmp(2122).AgeVerificationStatusUkAndAusOnly.INFERRED_ADULT;
+  dependencyMap = tmp10;
+  const items2 = [tmp3];
+  const tmpResult2 = tmp(504);
+  const stateFromStores2 = tmpResult2.useStateFromStores(items2, () => {
+    const currentUser = authStore.getCurrentUser();
+    let prop;
+    if (currentUser != null) {
+      prop = currentUser.ageVerificationStatus;
+    }
+    return prop === current(isVerifiedAdult[10]).AgeVerificationStatusUkAndAusOnly.CLIENT_ONLY_PENDING;
+  });
+  let tmp12 = null;
+  const useRef = react.useRef;
+  if (!stateFromStores2) {
+    tmp12 = { isAgeVerified: tmp6, isVerifiedAdult: tmp10 };
+    const obj2 = { isAgeVerified: tmp6, isVerifiedAdult: tmp10 };
+  }
+  react = useRef(tmp12);
+  const ref2 = obj4.useRef(set);
+  const items3 = [set];
+  const effect = obj4.useEffect(() => {
+    ref2.current = current;
+  }, items3);
+  const items4 = [stateFromStores2, tmp6, tmp10];
+  const effect1 = obj4.useEffect(() => {
+    const tmp = stateFromStores2;
+    if (!tmp) {
+      current = { isAgeVerified, isVerifiedAdult };
+      ref.current = current;
+      let tmp6 = null != current;
+      const tmp4 = isVerifiedAdult;
+      if (tmp6) {
+        tmp6 = tmp3 === current.isAgeVerified;
+      }
+      if (tmp6) {
+        tmp6 = tmp4 === current.isVerifiedAdult;
+      }
+      if (!tmp6) {
+        ref2.current();
+      }
+    }
+  }, items4);
+}
 export function isFullscreenAgeVerificationEntryPoint(arg0) {
   const hasItem = null != arg0 && set.has(arg0);
   return hasItem;
@@ -340,11 +412,11 @@ export function getAgeVerificationGetStartedTitle(entryPoint, arg1) {
   const intl = intl7.intl;
   const string = intl.string;
   if (hasItem) {
-    stringResult = string(tmp2(1112).t.lSWVTM);
+    stringResult = string(tmp2(1113).t.lSWVTM);
   } else if (flag) {
-    stringResult = string(_modDef3519["/kgWIg"]);
+    stringResult = string(_modDef3562["/kgWIg"]);
   } else {
-    stringResult = string(tmp2(1112).t.xYXsr6);
+    stringResult = string(tmp2(1113).t.xYXsr6);
   }
   return stringResult;
 }
@@ -363,14 +435,14 @@ export function getAgeVerificationGetStartedSubtitle(entryPoint, handleOnHelpUrl
     stringResult = intl6.string(intl7.t["S/xS/w"]);
   } else if (flag) {
     const intl5 = intl7.intl;
-    stringResult = intl5.string(_modDef3519.h7qzoa);
+    stringResult = intl5.string(_modDef3562.h7qzoa);
   } else {
     if (flag2) {
       if (null != handleOnHelpUrlHook) {
         if (null != fn) {
           const intl4 = intl7.intl;
           const obj2 = { handleOnHelpUrlHook, handleOnTrustedProvidersHook: fn };
-          stringResult = intl4.format(_modDef3519["+Ft5ch"], obj2);
+          stringResult = intl4.format(_modDef3562["+Ft5ch"], obj2);
         }
       }
     }
@@ -378,13 +450,13 @@ export function getAgeVerificationGetStartedSubtitle(entryPoint, handleOnHelpUrl
       if (null != handleOnHelpUrlHook) {
         const intl3 = intl7.intl;
         const obj3 = { handleOnHelpUrlHook };
-        stringResult = intl3.format(_modDef3519["22HSSI"], obj3);
+        stringResult = intl3.format(_modDef3562["22HSSI"], obj3);
       }
     }
     if (null != handleOnHelpUrlHook) {
       const intl2 = intl7.intl;
-      obj = { handleOnHelpUrlHook };
-      stringResult = intl2.format(_modDef3519.RpMIT0, obj);
+      const obj = { handleOnHelpUrlHook };
+      stringResult = intl2.format(_modDef3562.RpMIT0, obj);
     } else {
       const intl = intl7.intl;
       stringResult = intl.string(intl7.t.HxS3oQ);
@@ -401,7 +473,7 @@ export function useMaybePerformReactiveCheckForSource(arg0) {
   const effect = react.useEffect(() => {
     const hasItem = closure_1 && set.has(closure_0);
     if (hasItem) {
-      obj = ReactiveCheckActionCreators;
+      const obj = ReactiveCheckActionCreators;
       obj.fetchReactiveCheckResult();
     }
   }, items);

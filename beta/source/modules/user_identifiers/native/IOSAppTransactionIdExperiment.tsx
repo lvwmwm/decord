@@ -1,11 +1,11 @@
-// Module ID: 19838
-// Function ID: 19839
+// Module ID: 20212
+// Function ID: 20213
 // Name: IOSAppTransactionIdExperiment
-// Dependencies: [1452, 2]
+// Dependencies: [1454, 2]
 // Exports: isIOSAppTransactionIdTrackingEnabled
 
-// Module 19838 (IOSAppTransactionIdExperiment)
-import ApexExperiment from "ApexExperiment" /* 1452 */;
+// Module 20212 (IOSAppTransactionIdExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

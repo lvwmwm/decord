@@ -1,22 +1,22 @@
-// Module ID: 13939
-// Function ID: 13940
+// Module ID: 13899
+// Function ID: 13900
 // Name: TieredTenureBadgePerkCard
-// Dependencies: [19, 17, 1388, 1071, 21, 5101, 9924, 13940, 9922, 9910, 13941, 504, 9884, 1257, 9933, 6196, 5315, 9883, 2121, 9883, 1112, 13943, 5692, 9909, 9433, 5788, 2]
+// Dependencies: [19, 17, 1389, 1071, 21, 5186, 13900, 13901, 13905, 504, 13907, 1258, 13932, 8715, 5617, 13967, 2124, 13967, 1113, 13970, 5708, 13968, 10288, 5904, 2]
 // Exports: TieredTenureBadgePerkCard
 
-// Module 13939 (TieredTenureBadgePerkCard)
+// Module 13899 (TieredTenureBadgePerkCard)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import asyncRequire from "asyncRequire" /* 2121 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
-import BadgeId from "BadgeId" /* 6196 */;
-import TieredTenureBadgeActionSheet from "TieredTenureBadgeActionSheet" /* 9883 */;
-import openBadgeDetailsSheet2 from "openBadgeDetailsSheet" /* 9933 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import BadgeId from "BadgeId" /* 8715 */;
+import openBadgeDetailsSheet2 from "openBadgeDetailsSheet" /* 13932 */;
+import TieredTenureBadgeActionSheet from "TieredTenureBadgeActionSheet" /* 13967 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1388 */;
+import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -35,42 +35,32 @@ export function TieredTenureBadgePerkCard() {
   let intl6;
   let intl7;
   let intl8;
-  let isBadgeDirectoryUpdatesEnabled;
+  let isNitroHomeBadgeDirectoryEnabled;
   let items2;
   let large;
-  let obj13;
-  let obj14;
   let obj15;
-  let obj5;
+  let obj16;
+  let obj17;
+  let obj7;
   let stateFromStores;
-  let tmp28Result;
-  let tmp35;
-  let tmpResult10;
-  let obj = isBadgeDirectoryUpdatesEnabled(stateFromStores[6]);
-  isBadgeDirectoryUpdatesEnabled = obj.useIsBadgeDirectoryUpdatesEnabled({ location: "TieredTenureBadgePerkCard" });
-  let obj2 = isBadgeDirectoryUpdatesEnabled(stateFromStores[7]);
-  const isNitroHomeBadgeDirectoryEnabled = obj2.useIsNitroHomeBadgeDirectoryEnabled({ location: "TieredTenureBadgePerkCard" });
-  let obj3 = isBadgeDirectoryUpdatesEnabled(stateFromStores[8]);
-  const isBadgeManagementEnabled = obj3.useIsBadgeManagementEnabled({ location: "TieredTenureBadgePerkCard" });
-  if (isBadgeDirectoryUpdatesEnabled) {
-    isBadgeDirectoryUpdatesEnabled = isNitroHomeBadgeDirectoryEnabled;
-  }
-  if (isBadgeDirectoryUpdatesEnabled) {
-    isBadgeDirectoryUpdatesEnabled = isBadgeManagementEnabled;
-  }
-  const tmpResult = isBadgeDirectoryUpdatesEnabled(stateFromStores[9]);
-  const tieredTenureBadgeData = tmpResult.useTieredTenureBadgeData();
-  const tmpResult6 = isBadgeDirectoryUpdatesEnabled(stateFromStores[9]);
-  const premiumSince = tmpResult6.usePremiumSince();
-  const tmpResult7 = isBadgeDirectoryUpdatesEnabled(stateFromStores[10]);
-  const timeUntilNextBadge = tmpResult7.useTimeUntilNextBadge();
-  let tmp9 = closure_9();
+  let tmp26Result;
+  let tmp33;
+  let tmpResult;
+  let obj = isNitroHomeBadgeDirectoryEnabled(stateFromStores[6]);
+  isNitroHomeBadgeDirectoryEnabled = obj.useIsNitroHomeBadgeDirectoryEnabled({ location: "TieredTenureBadgePerkCard" });
+  let obj2 = isNitroHomeBadgeDirectoryEnabled(stateFromStores[7]);
+  const tieredTenureBadgeData = obj2.useTieredTenureBadgeData();
+  let obj3 = isNitroHomeBadgeDirectoryEnabled(stateFromStores[7]);
+  const premiumSince = obj3.usePremiumSince();
+  const obj4 = isNitroHomeBadgeDirectoryEnabled(stateFromStores[8]);
+  const timeUntilNextBadge = obj4.useTimeUntilNextBadge();
+  const tmp7 = closure_9();
   const items = [UserStore];
-  const tmpResult8 = isBadgeDirectoryUpdatesEnabled(stateFromStores[11]);
-  stateFromStores = tmpResult8.useStateFromStores(items, () => currentUser.getCurrentUser());
+  const obj5 = isNitroHomeBadgeDirectoryEnabled(stateFromStores[9]);
+  stateFromStores = obj5.useStateFromStores(items, () => currentUser.getCurrentUser());
+  let tmp9 = isNitroHomeBadgeDirectoryEnabled(stateFromStores[10]);
   let id;
-  const useMobileTenureBadgeImages = tmp(stateFromStores[12]).useMobileTenureBadgeImages;
-  isBadgeDirectoryUpdatesEnabled(stateFromStores[12]);
+  const useMobileTenureBadgeImages = tmp9.useMobileTenureBadgeImages;
   if (tieredTenureBadgeData != null) {
     id = tieredTenureBadgeData.id;
   }
@@ -84,89 +74,90 @@ export function TieredTenureBadgePerkCard() {
     id1 = tieredTenureBadgeData.id;
   }
   items1[1] = id1;
-  items1[2] = isBadgeDirectoryUpdatesEnabled;
+  items1[2] = isNitroHomeBadgeDirectoryEnabled;
   if (null == tieredTenureBadgeData) {
     return null;
   } else {
-    const intl9 = tmp(tmp2[20]).intl;
-    let stringResult = intl9.string(tmp(tmp2[20]).t["jyYgZ+"]);
-    if (tieredTenureBadgeData.status === isBadgeDirectoryUpdatesEnabled(stateFromStores[9]).TieredTenureBadgeStatus.UPCOMING) {
-      const intl2 = tmp(tmp2[20]).intl;
-      stringResult = intl2.string(tmp(tmp2[20]).t.O9TBwQ);
-    } else if (tieredTenureBadgeData.status === isBadgeDirectoryUpdatesEnabled(stateFromStores[9]).TieredTenureBadgeStatus.WITHHELD) {
-      const intl = tmp(tmp2[20]).intl;
-      stringResult = intl.string(tmp(tmp2[20]).t.lHYDUu);
+    const intl9 = tmp(tmp2[18]).intl;
+    let stringResult = intl9.string(tmp(tmp2[18]).t["jyYgZ+"]);
+    if (tieredTenureBadgeData.status === isNitroHomeBadgeDirectoryEnabled(stateFromStores[7]).TieredTenureBadgeStatus.UPCOMING) {
+      const intl2 = tmp(tmp2[18]).intl;
+      stringResult = intl2.string(tmp(tmp2[18]).t.O9TBwQ);
+    } else if (tieredTenureBadgeData.status === isNitroHomeBadgeDirectoryEnabled(stateFromStores[7]).TieredTenureBadgeStatus.WITHHELD) {
+      const intl = tmp(tmp2[18]).intl;
+      stringResult = intl.string(tmp(tmp2[18]).t.lHYDUu);
     }
     let formatResult = null;
-    let tmp18 = large;
+    let tmp16 = large;
     if (null != premiumSince) {
       const status = tieredTenureBadgeData.status;
-      if (isBadgeDirectoryUpdatesEnabled(stateFromStores[9]).TieredTenureBadgeStatus.EARNED !== status) {
-        if (isBadgeDirectoryUpdatesEnabled(stateFromStores[9]).TieredTenureBadgeStatus.WITHHELD !== status) {
+      if (isNitroHomeBadgeDirectoryEnabled(stateFromStores[7]).TieredTenureBadgeStatus.EARNED !== status) {
+        if (isNitroHomeBadgeDirectoryEnabled(stateFromStores[7]).TieredTenureBadgeStatus.WITHHELD !== status) {
           formatResult = null;
-          tmp18 = large;
-          if (isBadgeDirectoryUpdatesEnabled(stateFromStores[9]).TieredTenureBadgeStatus.UPCOMING === status) {
+          tmp16 = large;
+          if (isNitroHomeBadgeDirectoryEnabled(stateFromStores[7]).TieredTenureBadgeStatus.UPCOMING === status) {
             formatResult = null;
-            tmp18 = large;
+            tmp16 = large;
             if (null != timeUntilNextBadge) {
-              const intl3 = tmp(tmp2[20]).intl;
+              const intl3 = tmp(tmp2[18]).intl;
               const format = intl3.format;
-              const obj4 = { timeFrame: intl4.formatToPlainString(isBadgeDirectoryUpdatesEnabled(stateFromStores[20]).t["k2UNz+"], obj5), date };
-              const vwLvec = tmp(tmp2[20]).t.vwLvec;
-              intl4 = tmp(tmp2[20]).intl;
+              const obj6 = { timeFrame: intl4.formatToPlainString(isNitroHomeBadgeDirectoryEnabled(stateFromStores[18]).t["k2UNz+"], obj7), date };
+              const vwLvec = tmp(tmp2[18]).t.vwLvec;
+              intl4 = tmp(tmp2[18]).intl;
+              let tmp17 = globalThis;
               const _Date = Date;
               const self = this;
               const self2 = this;
-              obj5 = { days: timeUntilNextBadge.days };
+              obj7 = { days: timeUntilNextBadge.days };
               date = new Date(premiumSince);
-              formatResult = format(vwLvec, obj4);
-              tmp18 = tieredTenureBadgeData(tmp2[21]);
+              formatResult = format(vwLvec, obj6);
+              tmp16 = tieredTenureBadgeData(tmp2[19]);
             }
           }
         }
       }
-      const intl5 = tmp(tmp2[20]).intl;
+      const intl5 = tmp(tmp2[18]).intl;
       const format2 = intl5.format;
       const _Date2 = Date;
       const self3 = this;
       const self4 = this;
-      const obj6 = { date: date1 };
-      const Hu4jfi = tmp(tmp2[20]).t.Hu4jfi;
+      const obj8 = { date: date1 };
+      const Hu4jfi = tmp(tmp2[18]).t.Hu4jfi;
       date1 = new Date(premiumSince);
-      const tmp27 = date1;
-      formatResult = format2(Hu4jfi, obj6);
-      tmp18 = large;
+      formatResult = format2(Hu4jfi, obj8);
+      tmp16 = large;
     }
-    const obj7 = { style: tmp9.badgeNameContainer, children: items2 };
-    const obj8 = { variant: "heading-sm/medium", color: "text-default", children: intl6.string(tieredTenureBadgeData.nameUnformatted) };
-    const Text = tmp(tmp2[22]).Text;
-    intl6 = tmp(tmp2[20]).intl;
-    items2 = [closure_7(Text, obj8), ];
-    const obj9 = { variant: "heading-sm/medium", color: "text-muted", style: tmp9.tenureRequirements, children: tmpResult10.getTenureBadgeRequirementString(tieredTenureBadgeData.id, tieredTenureBadgeData.tenureReqNumMonths) };
-    const Text2 = tmp(tmp2[22]).Text;
-    tmpResult10 = isBadgeDirectoryUpdatesEnabled(stateFromStores[23]);
-    items2[1] = closure_7(Text2, obj9);
-    const items3 = [closure_8(View, obj7), ];
-    let tmp30Result = null != formatResult;
-    const tmp28 = closure_8;
-    if (tmp30Result) {
-      const obj10 = { variant: "heading-xs/medium", color: "text-muted", children: formatResult };
-      tmp30Result = tmp30(tmp(tmp2[22]).Text, obj10);
+    const tmp27 = View;
+    const obj9 = { style: tmp7.badgeNameContainer, children: items2 };
+    const obj10 = { variant: "heading-sm/medium", color: "text-default", children: intl6.string(tieredTenureBadgeData.nameUnformatted) };
+    const Text = tmp(tmp2[20]).Text;
+    intl6 = tmp(tmp2[18]).intl;
+    items2 = [closure_7(Text, obj10), ];
+    const obj11 = { variant: "heading-sm/medium", color: "text-muted", style: tmp7.tenureRequirements, children: tmpResult.getTenureBadgeRequirementString(tieredTenureBadgeData.id, tieredTenureBadgeData.tenureReqNumMonths) };
+    const Text2 = tmp(tmp2[20]).Text;
+    tmpResult = isNitroHomeBadgeDirectoryEnabled(stateFromStores[21]);
+    items2[1] = closure_7(Text2, obj11);
+    const items3 = [closure_8(View, obj9), ];
+    let tmp28Result = null != formatResult;
+    const tmp26 = closure_8;
+    if (tmp28Result) {
+      const obj12 = { variant: "heading-xs/medium", color: "text-muted", children: formatResult };
+      tmp28Result = tmp28(tmp(tmp2[20]).Text, obj12);
     }
-    const obj11 = { children: items3 };
-    items3[1] = tmp30Result;
-    const obj12 = { title: intl7.string(isBadgeDirectoryUpdatesEnabled(stateFromStores[20]).t.rnsqpa), titleStyle: tmp9.title, bodyComponent: tmp28Result, cta: intl8.string(isBadgeDirectoryUpdatesEnabled(stateFromStores[20]).t.VsY8ZW), buttonOnPress: tmp15, headerComponent: closure_7(View, obj13), pillText: stringResult };
-    tmp28Result = tmp28(View, obj11);
-    const tmp34 = tieredTenureBadgeData(stateFromStores[24]);
-    intl7 = tmp(tmp2[20]).intl;
-    intl8 = tmp(tmp2[20]).intl;
-    const items4 = [tmp9.image, ];
-    obj13 = { style: tmp9.imageContainer, children: closure_7(tmp35, obj14) };
-    tmp35 = tieredTenureBadgeData(stateFromStores[25]);
-    const upcomingBadge = (tieredTenureBadgeData.status === tmp(tmp2[9]).TieredTenureBadgeStatus.UPCOMING || tieredTenureBadgeData.status === tmp(tmp2[9]).TieredTenureBadgeStatus.WITHHELD) && tmp9.upcomingBadge;
-    obj14 = { resizeMode: "contain", style: items4, source: obj15 };
+    const obj13 = { children: items3 };
+    items3[1] = tmp28Result;
+    const obj14 = { title: intl7.string(isNitroHomeBadgeDirectoryEnabled(stateFromStores[18]).t.rnsqpa), titleStyle: tmp7.title, bodyComponent: tmp26Result, cta: intl8.string(isNitroHomeBadgeDirectoryEnabled(stateFromStores[18]).t.VsY8ZW), buttonOnPress: tmp13, headerComponent: closure_7(tmp27, obj15), pillText: stringResult };
+    tmp26Result = tmp26(tmp27, obj13);
+    const tmp32 = tieredTenureBadgeData(stateFromStores[22]);
+    intl7 = tmp(tmp2[18]).intl;
+    intl8 = tmp(tmp2[18]).intl;
+    const items4 = [tmp7.image, ];
+    obj15 = { style: tmp7.imageContainer, children: closure_7(tmp33, obj16) };
+    tmp33 = tieredTenureBadgeData(stateFromStores[23]);
+    const upcomingBadge = (tieredTenureBadgeData.status === tmp(tmp2[7]).TieredTenureBadgeStatus.UPCOMING || tieredTenureBadgeData.status === tmp(tmp2[7]).TieredTenureBadgeStatus.WITHHELD) && tmp7.upcomingBadge;
+    obj16 = { resizeMode: "contain", style: items4, source: obj17 };
     items4[1] = upcomingBadge;
-    obj15 = { uri: tmp18 };
-    return closure_7(tmp34, obj12);
+    obj17 = { uri: tmp16 };
+    return closure_7(tmp32, obj14);
   }
 }

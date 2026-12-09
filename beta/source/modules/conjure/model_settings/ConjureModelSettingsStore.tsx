@@ -1,9 +1,9 @@
-// Module ID: 7761
-// Function ID: 7762
+// Module ID: 7809
+// Function ID: 7810
 // Name: ConjureModelSettingsStore
 // Dependencies: [504, 572, 2]
 
-// Module 7761 (ConjureModelSettingsStore)
+// Module 7809 (ConjureModelSettingsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
@@ -21,9 +21,9 @@ class ConjureModelSettingsStore extends Store {
 }
 const prototype = ConjureModelSettingsStore.prototype;
 let obj = {
-  CONJURE_MODEL_SETTINGS_SET: function handleModelSettingsSet(settings) {
-    const obj = { settings: settings.settings, tierSettings: settings.tierSettings, tiers: settings.tiers, choices: settings.choices };
-    const result = map.set(settings.projectId, obj);
+  CONJURE_MODEL_SETTINGS_SET: function handleModelSettingsSet(tierSettings) {
+    const obj = { tierSettings: tierSettings.tierSettings, tiers: tierSettings.tiers, choices: tierSettings.choices };
+    const result = map.set(tierSettings.projectId, obj);
   }
 };
 const conjureModelSettingsStore = new ConjureModelSettingsStore(DispatcherDefault, obj);

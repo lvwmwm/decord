@@ -1,15 +1,15 @@
-// Module ID: 10815
-// Function ID: 10816
+// Module ID: 10741
+// Function ID: 10742
 // Name: LazyLoadedThreadManager
-// Dependencies: [5907, 4954, 4950, 5004, 1071, 4957, 572, 7637, 5139, 5152, 1286, 2]
+// Dependencies: [5762, 5039, 5035, 5089, 1071, 5042, 572, 8391, 5224, 5237, 1287, 2]
 
-// Module 10815 (LazyLoadedThreadManager)
+// Module 10741 (LazyLoadedThreadManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelConstants from "ChannelConstants" /* 4957 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5907 */;
-import ChannelRecord from "ChannelRecord" /* 4954 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
+import ChannelConstants from "ChannelConstants" /* 5042 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5762 */;
+import ChannelRecord from "ChannelRecord" /* 5039 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -20,7 +20,7 @@ let c9;
 let closure_4;
 let hasOwnProperty;
 let metroImportAll;
-const f98616 = () => {
+const f99235 = () => {
   closure_11 = {};
   channelId = channelId.getChannelId();
   const tmp2 = null != channelId && null == channel.getChannel(channelId);
@@ -33,7 +33,7 @@ function initialize() {
   if (!tmp) {
     c12 = true;
     const obj = DispatcherDefault;
-    const subscription = obj.subscribe("CONNECTION_OPEN", f98616);
+    const subscription = obj.subscribe("CONNECTION_OPEN", f99235);
   }
 }
 function dispatchLoadedThread(nextResult, arg1) {
@@ -64,7 +64,7 @@ function loadThread(c1) {
       c12 = true;
       let tmp2 = importDefault;
       let obj = DispatcherDefault;
-      const subscription = obj.subscribe("CONNECTION_OPEN", f98616);
+      const subscription = obj.subscribe("CONNECTION_OPEN", f99235);
     }
     if (GatewayConnectionStore.isConnected()) {
       if (null != closure_11[c1]) {
@@ -81,11 +81,11 @@ function loadThread(c1) {
         const matchPath = require("matchPathCompat").matchPath;
         CHANNEL = constants.CHANNEL;
         require("matchPathCompat");
-        const RouteParam = tmp13(5152).RouteParam;
+        const RouteParam = tmp13(5237).RouteParam;
         guildIdResult = RouteParam.guildId();
-        RouteParam2 = tmp13(5152).RouteParam;
+        RouteParam2 = tmp13(5237).RouteParam;
         importDefault = matchPath(pathname, obj2);
-        const HTTP = tmp13(1286).HTTP;
+        const HTTP = tmp13(1287).HTTP;
         const get = HTTP.get;
         const obj3 = { url: closure_8.CHANNEL(c1), rejectWithError: tmp13Result2.rejectWithMigratedError() };
         tmp13Result2 = require("HTTPUtils");
@@ -109,7 +109,7 @@ function loadThread(c1) {
         const catchPromise = nextPromise.catch(() => {
           let guildId;
           closure_11[id] = { type: "NOT_FOUND" };
-          const obj = { id, guild_id: guildId, parent_id: "t" };
+          const obj = { id, guild_id: guildId, parent_id: "fileFinishedImporting" };
           guildId = undefined;
           const dispatch = DispatcherDefault.dispatch;
           DispatcherDefault;
@@ -159,7 +159,7 @@ let obj = {
       let nextResult = iter.next();
       while (iter !== undefined) {
         let tmp10 = nextResult;
-        if (nextResult !== items1(7637).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID) {
+        if (nextResult !== items1(8391).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID) {
           if (!isStaticChannelRoute(tmp10)) {
             if (null == ChannelStore.getChannel(tmp10)) {
               let tmp19 = closure_11[tmp10];
@@ -180,11 +180,11 @@ let obj = {
 
         });
       } else {
-        const HTTP = items1(1286).HTTP;
+        const HTTP = items1(1287).HTTP;
         const request = { url: closure_8.THREADS_BULK, body: obj2, rejectWithError: obj4.rejectWithMigratedError() };
         const post = HTTP.post;
         obj2 = { thread_ids: items1 };
-        obj4 = items1(1286);
+        obj4 = items1(1287);
         const postResult = post(request);
         const nextPromise = postResult.then((body) => {
           body = body.body;

@@ -1,16 +1,16 @@
-// Module ID: 12257
-// Function ID: 12258
+// Module ID: 11968
+// Function ID: 11969
 // Name: FeedbackModal
-// Dependencies: [32, 19, 17, 21, 5101, 8146, 1112, 5692, 2189, 5699, 6188, 7413, 7249, 2]
+// Dependencies: [32, 19, 17, 21, 5186, 8183, 1113, 5708, 2194, 5722, 5755, 7312, 6828, 2]
 // Exports: default
 
-// Module 12257 (FeedbackModal)
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
+// Module 11968 (FeedbackModal)
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let _require, importDefault;
@@ -41,9 +41,9 @@ function FeedbackForm(result) {
   const tmp = closure_9();
   const reason = result.reason;
   [value, tmp4] = react.useState("");
-  const FormSection = require("module_8146").FormSection;
+  const FormSection = require("module_8183").FormSection;
   let label;
-  const FormInput = require("module_8146").FormInput;
+  const FormInput = require("module_8183").FormInput;
   const tmp6 = closure_6;
   if (reason != null) {
     label = reason.label;
@@ -53,7 +53,7 @@ function FeedbackForm(result) {
     const intl = tmp7(tmp8[6]).intl;
     titleLabel = intl.string(tmp7(tmp8[6]).t.vcqwCj);
   }
-  const items = [closure_7(FormInput, obj, "channel-input"), closure_7(require("module_8146").FormDivider, {}), ];
+  const items = [closure_7(FormInput, obj, "channel-input"), closure_7(require("module_8183").FormDivider, {}), ];
   const obj2 = { value, title: descriptionLabel, onChange: tmp4, multiline: true, numberOfLines: 4, autoCorrect: true };
   const FormInput2 = tmp7(tmp8[5]).FormInput;
   if (descriptionLabel == null) {

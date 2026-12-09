@@ -1,21 +1,21 @@
-// Module ID: 20143
-// Function ID: 20144
+// Module ID: 20517
+// Function ID: 20518
 // Name: useCommandPermissionList
-// Dependencies: [32, 19, 502, 5007, 1388, 6865, 11, 504, 8242, 5753, 8243, 7049, 1112, 2]
+// Dependencies: [32, 19, 502, 5092, 1389, 5803, 11, 504, 8244, 8246, 8245, 6580, 1113, 2]
 // Exports: default, getCommandPermissionEntryRestrictions
 
-// Module 20143 (useCommandPermissionList)
+// Module 20517 (useCommandPermissionList)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import intl6 from "intl" /* 1112 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5753 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6865 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8242 */;
-import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8243 */;
+import intl6 from "intl" /* 1113 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5803 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8244 */;
+import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8245 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8246 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildRoleStore from "GuildRoleStore" /* 5007 */;
-import UserStore from "UserStore" /* 1388 */;
+import GuildRoleStore from "GuildRoleStore" /* 5092 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -178,16 +178,16 @@ export function getCommandPermissionEntryRestrictions(arg0) {
       if (overwrite.type === ApplicationCommandTypes.ApplicationCommandPermissionType.USER) {
         let stringResult;
         if (overwrite.id === AuthenticationStore.getId()) {
-          const intl5 = tmp11(1112).intl;
-          stringResult = intl5.string(tmp11(1112).t["1VF/0x"]);
+          const intl5 = tmp11(1113).intl;
+          stringResult = intl5.string(tmp11(1113).t["1VF/0x"]);
         } else {
-          const intl4 = tmp11(1112).intl;
-          stringResult = intl4.string(tmp11(1112).t.P1GnEd);
+          const intl4 = tmp11(1113).intl;
+          stringResult = intl4.string(tmp11(1113).t.P1GnEd);
         }
         stringResult1 = stringResult;
       } else if (overwrite.type === ApplicationCommandTypes.ApplicationCommandPermissionType.ROLE) {
-        const intl3 = tmp11(1112).intl;
-        stringResult1 = intl3.string(tmp11(1112).t.mcAijf);
+        const intl3 = tmp11(1113).intl;
+        stringResult1 = intl3.string(tmp11(1113).t.mcAijf);
       }
       lockReason = stringResult1;
     }

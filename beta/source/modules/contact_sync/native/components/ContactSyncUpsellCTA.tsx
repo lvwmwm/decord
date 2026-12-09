@@ -1,18 +1,18 @@
-// Module ID: 15327
-// Function ID: 15328
+// Module ID: 15205
+// Function ID: 15206
 // Name: ContactSyncUpsellCTA
-// Dependencies: [19, 13740, 1071, 21, 5101, 575, 8146, 1257, 13737, 7601, 1112, 15328, 2]
+// Dependencies: [19, 13605, 1071, 21, 5186, 575, 8183, 1258, 13602, 7648, 1113, 15206, 2]
 
-// Module 15327 (ContactSyncUpsellCTA)
+// Module 15205 (ContactSyncUpsellCTA)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13737 */;
-import ContactSyncPersistedStore from "ContactSyncPersistedStore" /* 13740 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15328 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13602 */;
+import ContactSyncPersistedStore from "ContactSyncPersistedStore" /* 13605 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15206 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -29,9 +29,9 @@ const memoResult = react.memo(function ContactSyncUpsellCTA(location) {
   const style = location.style;
   let tmp = closure_7();
   let items = [tmp.container, style];
-  const FormCTA = location(8146).FormCTA;
-  let intl = location(1112).intl;
-  const intl2 = location(1112).intl;
+  const FormCTA = location(8183).FormCTA;
+  let intl = location(1113).intl;
+  const intl2 = location(1113).intl;
   return <FormCTA onPress={function handleOpen() {
     let str2;
     let str = location;
@@ -65,7 +65,7 @@ const memoResult = react.memo(function ContactSyncUpsellCTA(location) {
     intl = location(dependencyMap[10]).intl;
     items = [obj2];
     const result = showSimpleActionSheet(obj);
-  }} style={items} iconSource={AssetRegistryDefault} title={intl.string(location(1112).t.T6Rfd9)} subtitle={intl2.string(location(1112).t.c6KIpg)} />;
+  }} style={items} iconSource={AssetRegistryDefault} title={intl.string(location(1113).t.T6Rfd9)} subtitle={intl2.string(location(1113).t.c6KIpg)} />;
 });
 let result = size.fileFinishedImporting("modules/contact_sync/native/components/ContactSyncUpsellCTA.tsx");
 

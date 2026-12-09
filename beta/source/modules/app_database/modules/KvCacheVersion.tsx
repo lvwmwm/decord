@@ -1,11 +1,11 @@
-// Module ID: 8376
-// Function ID: 8377
+// Module ID: 9742
+// Function ID: 9743
 // Name: KvCacheVersion
-// Dependencies: [5, 499, 3, 4979, 2]
+// Dependencies: [5, 499, 3, 5064, 2]
 
-// Module 8376 (KvCacheVersion)
+// Module 9742 (KvCacheVersion)
 import LoggerDefault from "Logger" /* 3 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 4979 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5064 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import KvCacheVersionConstants from "KvCacheVersionConstants" /* 499 */;
 import size from "module_2" /* 2 */;

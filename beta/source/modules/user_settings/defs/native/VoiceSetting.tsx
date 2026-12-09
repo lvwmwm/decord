@@ -1,15 +1,15 @@
-// Module ID: 16930
-// Function ID: 16931
+// Module ID: 17288
+// Function ID: 17289
 // Name: VoiceSetting
-// Dependencies: [2133, 1071, 504, 1112, 12030, 10564, 16931, 2]
+// Dependencies: [2136, 1071, 504, 1113, 11776, 12551, 17289, 2]
 
-// Module 16930 (VoiceSetting)
+// Module 17288 (VoiceSetting)
 import get_initialized from "get initialized" /* 504 */;
-import intl3 from "intl" /* 1112 */;
-import MicrophoneIcon from "MicrophoneIcon" /* 10564 */;
-import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import intl3 from "intl" /* 1113 */;
+import MicrophoneIcon from "MicrophoneIcon" /* 12551 */;
+import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 import Constants from "Constants" /* 1071 */;
-import SettingBuilders from "SettingBuilders" /* 12030 */;
+import SettingBuilders from "SettingBuilders" /* 11776 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -30,11 +30,11 @@ let obj = {
     const items = [MediaEngineStore];
     const obj = get_initialized;
     if (obj.useStateFromStores(items, () => mode.getMode()) === constants.PUSH_TO_TALK) {
-      const intl2 = tmp(1112).intl;
-      stringResult = intl2.string(tmp(1112).t.Q8gkVL);
+      const intl2 = tmp(1113).intl;
+      stringResult = intl2.string(tmp(1113).t.Q8gkVL);
     } else {
-      const intl = tmp(1112).intl;
-      stringResult = intl.string(tmp(1112).t.cHCEOJ);
+      const intl = tmp(1113).intl;
+      stringResult = intl.string(tmp(1113).t.cHCEOJ);
     }
     return stringResult;
   },

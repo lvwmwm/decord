@@ -1,9 +1,9 @@
-// Module ID: 11519
-// Function ID: 11520
+// Module ID: 10758
+// Function ID: 10759
 // Name: ConjureWebSocket
 // Dependencies: [2]
 
-// Module 11519 (ConjureWebSocket)
+// Module 10758 (ConjureWebSocket)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/connection/ConjureWebSocket.tsx");
@@ -12,19 +12,25 @@ class ConjureWebSocket {
     return Object.assign({ socket: null, supportsPublishOptions: false });
   }
   open(ticket) {
+    let builder;
     let closure_1;
     let closure_2;
     let closure_3;
     let closure_4;
     let obj3;
+    let str2;
     let templateId;
     let url;
     const self = this;
-    ({ url, templateId, onEvent: closure_1, onPong: closure_2, onClose: closure_3, onError: closure_4 } = ticket);
-    let webSocket;
+    ({ url, templateId, builder } = ticket);
     ticket = ticket.ticket;
-    this.close();
-    const obj = { ticket, debug: "on_demand", preview_add_bot_prompt: "1" };
+    if (builder === undefined) {
+      builder = false;
+    }
+    ({ onEvent: closure_1, onPong: closure_2, onClose: closure_3, onError: closure_4 } = ticket);
+    let webSocket;
+    self.close();
+    const obj = { ticket, debug: "on_demand", preview_add_bot_prompt: "1", builder: str2 };
     const str = url.replace(/^https:/i, "wss:");
     const replaced = str.replace(/^http:/i, "ws:");
     const _URLSearchParams = URLSearchParams;
@@ -35,9 +41,13 @@ class ConjureWebSocket {
       obj3 = {};
     }
     const merged = Object.assign(obj3);
+    str2 = "0";
+    if (builder) {
+      str2 = "1";
+    }
     const _URLSearchParams1 = new _URLSearchParams(obj);
     webSocket = new WebSocket("" + replaced + "/agent/ws?" + _URLSearchParams1);
-    this.socket = webSocket;
+    self.socket = webSocket;
     const listener = webSocket.addEventListener("message", (event) => {
       if (self.socket === webSocket) {
         if ("pong" !== event.data) {
@@ -438,34 +448,6 @@ class ConjureWebSocket {
     const error = new Error("WebSocket not open");
     throw error;
   }
-  sendUndoContextSwitch(id) {
-    const self = this;
-    if (null != this.socket) {
-      const _WebSocket = WebSocket;
-      if (self.socket.readyState === WebSocket.OPEN) {
-        const socket = self.socket;
-        const _JSON = JSON;
-        const obj = { type: "undo_context_switch", id };
-        socket.send(JSON.stringify(obj));
-      }
-    }
-    const error = new Error("WebSocket not open");
-    throw error;
-  }
-  sendSmartContext(enabled) {
-    const self = this;
-    if (null != this.socket) {
-      const _WebSocket = WebSocket;
-      if (self.socket.readyState === WebSocket.OPEN) {
-        const socket = self.socket;
-        const _JSON = JSON;
-        const obj = { type: "set_smart_context", enabled };
-        socket.send(JSON.stringify(obj));
-      }
-    }
-    const error = new Error("WebSocket not open");
-    throw error;
-  }
   sendDownstreamUpdates(enabled) {
     const self = this;
     if (null != this.socket) {
@@ -493,15 +475,40 @@ class ConjureWebSocket {
     const error = new Error("WebSocket not open");
     throw error;
   }
-  sendPreviewBotAnswer(id, added) {
+  sendBuilderOpened() {
     const self = this;
     if (null != this.socket) {
       const _WebSocket = WebSocket;
       if (self.socket.readyState === WebSocket.OPEN) {
         const socket = self.socket;
         const _JSON = JSON;
-        const obj = { type: "preview_bot_answer", id, answer: added };
-        socket.send(JSON.stringify(obj));
+        socket.send(JSON.stringify({ type: "builder_opened" }));
+      }
+    }
+    const error = new Error("WebSocket not open");
+    throw error;
+  }
+  sendPreviewBotAnswer(id, answer, items) {
+    if (items === undefined) {
+      items = [];
+    }
+    const self = this;
+    if (null != this.socket) {
+      const _WebSocket = WebSocket;
+      if (self.socket.readyState === WebSocket.OPEN) {
+        let obj3;
+        const socket = self.socket;
+        const send = socket.send;
+        const _JSON = JSON;
+        const obj = { type: "preview_bot_answer", id, answer };
+        if (items.length > 0) {
+          obj3 = { allowed: items };
+          const obj2 = { allowed: items };
+        } else {
+          obj3 = {};
+        }
+        const merged = Object.assign(obj3);
+        send(stringify(obj));
       }
     }
     const error = new Error("WebSocket not open");

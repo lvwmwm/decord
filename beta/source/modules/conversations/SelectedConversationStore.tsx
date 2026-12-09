@@ -1,13 +1,13 @@
-// Module ID: 9099
-// Function ID: 9100
+// Module ID: 11795
+// Function ID: 11796
 // Name: SelectedConversationStore
-// Dependencies: [8361, 8364, 504, 572, 2]
+// Dependencies: [8370, 8373, 504, 572, 2]
 
-// Module 9099 (SelectedConversationStore)
+// Module 11795 (SelectedConversationStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 8361 */;
-import ConversationPreviewStore from "ConversationPreviewStore" /* 8364 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 8370 */;
+import ConversationPreviewStore from "ConversationPreviewStore" /* 8373 */;
 import size from "module_2" /* 2 */;
 
 let _null;

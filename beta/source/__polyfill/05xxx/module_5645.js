@@ -1,71 +1,50 @@
 // Module ID: 5645
 // Function ID: 5646
-// Dependencies: [19, 17, 21, 5338, 5646, 5334]
+// Dependencies: [19, 17, 5641]
+// Exports: useTabsHost
 
 // Module 5645
 import react_native from "react-native" /* 17 */;
-import Fragment from "Fragment" /* 21 */;
-import GESTURE_SOURCE from "GESTURE_SOURCE" /* 5334 */;
-import react_native2 from "react-native" /* 5646 */;
+import RNSLog2 from "RNSLog" /* 5641 */;
 import react_mod from "react" /* 19 */;
 
-let c2;
-let c3;
-let closure_4;
 let react = react_mod;
-({ useEffect: c2, useCallback: c3, useMemo: closure_4 } = react);
-const memo = react.memo;
-react = react_mod;
-const View = react_native.View;
-const jsx = Fragment.jsx;
-const memoResult = memo(function BottomSheetViewComponent(focusHook) {
-  let animatedScrollableType;
-  let children;
-  let style;
-  focusHook = focusHook.focusHook;
-  if (focusHook === undefined) {
-    focusHook = animatedScrollableType;
-  }
-  let flag = focusHook.enableFooterMarginAdjustment;
-  if (flag === undefined) {
-    flag = false;
-  }
-  const onLayout = focusHook.onLayout;
-  ({ style, children } = focusHook);
-  const merged = Object.assign(focusHook, Object.assign({ focusHook: 0, enableFooterMarginAdjustment: 0, onLayout: 0, style: 0, children: 0 }));
-  let animatedScrollableContentOffsetY;
-  const obj = onLayout(animatedScrollableContentOffsetY[3]);
-  const bottomSheetInternal = obj.useBottomSheetInternal();
-  animatedScrollableContentOffsetY = bottomSheetInternal.animatedScrollableContentOffsetY;
-  animatedScrollableType = bottomSheetInternal.animatedScrollableType;
-  const enableDynamicSizing = bottomSheetInternal.enableDynamicSizing;
-  const animatedContentHeight = bottomSheetInternal.animatedContentHeight;
-  const obj2 = onLayout(animatedScrollableContentOffsetY[3]);
-  const bottomSheetContentContainerStyle = obj2.useBottomSheetContentContainerStyle(flag, style);
-  let items = [bottomSheetContentContainerStyle];
-  const items1 = [animatedScrollableContentOffsetY, animatedScrollableType];
-  const tmp4 = animatedContentHeight(() => {
-    const items = [bottomSheetContentContainerStyle, react_native2.styles.container];
-    return items;
-  }, items);
-  const items2 = [onLayout, animatedContentHeight, enableDynamicSizing];
-  const tmp5 = enableDynamicSizing(() => {
-    animatedScrollableContentOffsetY.value = 0;
-    animatedScrollableType.value = GESTURE_SOURCE.SCROLLABLE_TYPE.VIEW;
-  }, items1);
-  const tmp6 = enableDynamicSizing((nativeEvent) => {
-    const tmp = enableDynamicSizing;
-    if (tmp) {
-      const result = animatedContentHeight.set(nativeEvent.nativeEvent.layout.height);
-    }
-    if (onLayout) {
-      tmp4(nativeEvent);
-    }
-  }, items2);
-  focusHook(tmp5);
-  const merged1 = Object.assign(merged);
-  return <bottomSheetContentContainerStyle onLayout={tmp6} style={tmp4}>{children}</bottomSheetContentContainerStyle>;
-});
-memoResult.displayName = "BottomSheetView";
+const findNodeHandle = react_native.findNodeHandle;
 
-export default memoResult;
+export function useTabsHost(arg0) {
+  let items;
+  let onTabSelected;
+  let ref;
+  let ref2;
+  ({ componentNodeRef: require, onTabSelected } = arg0);
+  react = undefined;
+  react = react.useRef(-1);
+  const effect = react.useEffect(() => {
+    if (null != require.current) {
+      let num2 = findNodeHandle(tmp.current);
+      const tmp3 = ref2;
+      if (num2 == null) {
+        num2 = -1;
+      }
+      tmp3.current = num2;
+    } else {
+      ref2.current = -1;
+    }
+  }, []);
+  const obj = {
+    onTabSelected: react.useCallback((nativeEvent) => {
+      const RNSLog = RNSLog2.RNSLog;
+      let num = ref2.current;
+      const log = RNSLog.log;
+      if (num == null) {
+        num = -1;
+      }
+      log("TabsHost [" + num + "] onTabSelected: " + JSON.stringify(nativeEvent.nativeEvent));
+      if (onTabSelected != null) {
+        onTabSelected(nativeEvent);
+      }
+    }, items)
+  };
+  items = [onTabSelected];
+  return obj;
+}

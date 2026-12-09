@@ -1,25 +1,25 @@
-// Module ID: 9006
-// Function ID: 9007
+// Module ID: 8956
+// Function ID: 8957
 // Name: Autocompleter
-// Dependencies: [7687, 9007, 5031, 5043, 1388, 7044, 6927, 9008, 4931, 7048, 9010, 9014, 2154, 5819, 5823, 2070, 1381, 12, 7047, 2]
+// Dependencies: [7718, 8957, 5116, 5128, 1389, 6575, 6050, 8958, 5016, 6579, 8960, 8964, 2158, 5805, 5809, 2073, 1382, 12, 6578, 2]
 
-// Module 9006 (Autocompleter)
+// Module 8956 (Autocompleter)
 import _modDef12 from "module_12" /* 12 */;
-import URLUtilsDefault from "URLUtils" /* 1381 */;
-import _modDef2070 from "module_2070" /* 2070 */;
-import StringUtils from "StringUtils" /* 2154 */;
-import GuildChannelStore from "GuildChannelStore" /* 5031 */;
-import findCodedLinks from "findCodedLinks" /* 5819 */;
-import CodedLink from "CodedLink" /* 5823 */;
-import AutocompleteUtils from "AutocompleteUtils" /* 6927 */;
-import autocompleter_AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 7044 */;
-import sortByMatchScoreDefault from "sortByMatchScore" /* 7047 */;
-import GuildUtilsDefault from "GuildUtils" /* 7048 */;
-import UserSearchManagerDefault from "UserSearchManager" /* 9008 */;
-import ThreadMemberListStore from "ThreadMemberListStore" /* 7687 */;
-import LinkRecord from "LinkRecord" /* 9007 */;
-import RelationshipStore from "RelationshipStore" /* 5043 */;
-import UserStore from "UserStore" /* 1388 */;
+import URLUtilsDefault from "URLUtils" /* 1382 */;
+import _modDef2073 from "module_2073" /* 2073 */;
+import StringUtils from "StringUtils" /* 2158 */;
+import GuildChannelStore from "GuildChannelStore" /* 5116 */;
+import findCodedLinks from "findCodedLinks" /* 5805 */;
+import CodedLink from "CodedLink" /* 5809 */;
+import AutocompleteUtils from "AutocompleteUtils" /* 6050 */;
+import autocompleter_AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6575 */;
+import sortByMatchScoreDefault from "sortByMatchScore" /* 6578 */;
+import GuildUtilsDefault from "GuildUtils" /* 6579 */;
+import UserSearchManagerDefault from "UserSearchManager" /* 8958 */;
+import ThreadMemberListStore from "ThreadMemberListStore" /* 7718 */;
+import LinkRecord from "LinkRecord" /* 8957 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
+import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -589,7 +589,7 @@ class Autocompleter {
         tmp3Result = AutocompleteUtils;
         return items;
       } else {
-        const obj8 = _modDef2070;
+        const obj8 = _modDef2073;
         const sanitizeUrlResult = obj8.sanitizeUrl(query);
         try {
           const _URL = URL;

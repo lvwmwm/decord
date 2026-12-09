@@ -1,11 +1,11 @@
-// Module ID: 6233
-// Function ID: 6234
+// Module ID: 7792
+// Function ID: 7793
 // Name: UserProfileClipsGalleryWidgetTypes
-// Dependencies: [6228, 1345, 2]
+// Dependencies: [7788, 1346, 2]
 
-// Module 6233 (UserProfileClipsGalleryWidgetTypes)
-import _modDef1345 from "module_1345" /* 1345 */;
-import WidgetType from "WidgetType" /* 6228 */;
+// Module 7792 (UserProfileClipsGalleryWidgetTypes)
+import _modDef1346 from "module_1346" /* 1346 */;
+import WidgetType from "WidgetType" /* 7788 */;
 import size from "module_2" /* 2 */;
 
 function isUploadedWidgetClip(status) {
@@ -68,7 +68,7 @@ class ClipsGalleryWidget {
     let tmp = getUploadedClips instanceof ClipsGalleryWidget;
     if (tmp) {
       const self = this;
-      const tmp4 = _modDef1345;
+      const tmp4 = _modDef1346;
       const uploadedClips = this.getUploadedClips();
       tmp = tmp4(uploadedClips, getUploadedClips.getUploadedClips());
     }

@@ -1,10 +1,10 @@
 // Module ID: 4637
 // Function ID: 4638
 // Name: AssetRegistry
-// Dependencies: [1118]
+// Dependencies: [1119]
 
 // Module 4637 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1118 */;
+import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/promotions/third_party/macaron", scales: [1], hash: "769d6c29e0fec3e25e8c18b9e94bd16a", name: "MacaronPhase2.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL3Byb21vdGlvbnMvdGhpcmRfcGFydHkvY29kZV9ibHVycGxl", scales: [1], hash: "1a5e09c6d86aab8d297aa2e41565c91d", name: "hi.messages.1a5e09c6d86aab8d297aa2e41565c91d.compiled.messages", type: "jsona" });

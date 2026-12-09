@@ -1,22 +1,22 @@
-// Module ID: 19424
-// Function ID: 19425
+// Module ID: 19794
+// Function ID: 19795
 // Name: LaunchPadUnreadServers
-// Dependencies: [19, 17, 4950, 6990, 1388, 1071, 21, 5101, 575, 8659, 19425, 504, 1187, 9675, 5788, 14571, 7905, 6184, 9067, 17906, 1496, 19430, 1112, 7486, 2]
+// Dependencies: [19, 17, 5035, 5379, 1389, 1071, 21, 5186, 575, 8936, 19795, 504, 1188, 9976, 5904, 14816, 7953, 5748, 9025, 18258, 1499, 19800, 1113, 7386, 2]
 
-// Module 19424 (LaunchPadUnreadServers)
+// Module 19794 (LaunchPadUnreadServers)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import transitionToChannel from "transitionToChannel" /* 6184 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7905 */;
-import transitionToGuild from "transitionToGuild" /* 8659 */;
-import isGuildSelectableDefault from "isGuildSelectable" /* 19430 */;
+import transitionToChannel from "transitionToChannel" /* 5748 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7953 */;
+import transitionToGuild from "transitionToGuild" /* 8936 */;
+import isGuildSelectableDefault from "isGuildSelectable" /* 19800 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import ReadStateStore from "ReadStateStore" /* 6990 */;
-import UserStore from "UserStore" /* 1388 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import ReadStateStore from "ReadStateStore" /* 5379 */;
+import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let c10;
@@ -55,7 +55,7 @@ let closure_13 = react.memo(function GuildItemInner(guildId) {
   const callback = react.useCallback(() => {
     onGuildSelect(guildId);
   }, items);
-  let obj = { style: tmp.guildWrapper, children: closure_10(onGuildSelect(19425), obj2) };
+  let obj = { style: tmp.guildWrapper, children: closure_10(onGuildSelect(19795), obj2) };
   const callback1 = react.useCallback(() => {
     const obj = transitionToGuild;
     obj.transitionToGuild(guildId);

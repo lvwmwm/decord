@@ -1,11 +1,11 @@
-// Module ID: 1369
-// Function ID: 1370
+// Module ID: 1370
+// Function ID: 1371
 // Name: clock
-// Dependencies: [1368, 2]
+// Dependencies: [1369, 2]
 // Exports: monotonicNowMs
 
-// Module 1369 (clock)
-import global_types from "global_types" /* 1368 */;
+// Module 1370 (clock)
+import global_types from "global_types" /* 1369 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/libdiscore/mobile/js/clock.tsx");

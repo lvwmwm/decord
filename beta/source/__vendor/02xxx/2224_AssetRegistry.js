@@ -1,10 +1,10 @@
 // Module ID: 2224
 // Function ID: 2225
 // Name: AssetRegistry
-// Dependencies: [1118]
+// Dependencies: [1119]
 
 // Module 2224 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1118 */;
+import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/stream_drawing/web", scales: [1], hash: "3f665ced965844f62d16fb53be78fff4", name: "StreamDrawing.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9zdHJlYW1fZHJhd2luZy93ZWI=", scales: [1], hash: "173101bcf2bc5a79f7bc855d535398aa", name: "tr.messages.173101bcf2bc5a79f7bc855d535398aa.compiled.messages", type: "jsona" });

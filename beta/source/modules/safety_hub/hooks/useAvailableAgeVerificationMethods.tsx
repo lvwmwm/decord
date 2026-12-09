@@ -1,11 +1,11 @@
-// Module ID: 16310
-// Function ID: 16311
+// Module ID: 16661
+// Function ID: 16662
 // Name: useAvailableAgeVerificationMethods
-// Dependencies: [32, 19, 7975, 572, 7976, 2]
+// Dependencies: [32, 19, 8012, 8013, 2]
 // Exports: useAvailableAgeVerificationMethods
 
-// Module 16310 (useAvailableAgeVerificationMethods)
-import AgeVerificationMethodsV2 from "AgeVerificationMethodsV2" /* 7975 */;
+// Module 16661 (useAvailableAgeVerificationMethods)
+import AgeVerificationMethodsV2ActionCreators from "AgeVerificationMethodsV2ActionCreators" /* 8012 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -21,14 +21,11 @@ export function useAvailableAgeVerificationMethods() {
   const effect = react.useEffect(() => {
     let _true;
     let c0 = false;
-    let obj = AgeVerificationMethodsV2;
-    const ageVerificationMethodsV2SuspendedUser = obj.fetchAgeVerificationMethodsV2SuspendedUser();
-    const nextPromise = ageVerificationMethodsV2SuspendedUser.then((methods) => {
-      const obj = closure_1_1(closure_1_2[3]);
-      const obj2 = { type: "AGE_VERIFICATION_METHODS_V2_LOAD_SUCCESS", methods: methods.methods, footerMessage: methods.footerMessage, outageBannerMessage: methods.outageBannerMessage };
-      obj.dispatch(obj2);
-      const obj3 = _true(closure_1_2[4]);
-      return obj3.getAvailableMethodsV2(methods.methods);
+    let obj = AgeVerificationMethodsV2ActionCreators;
+    const ageVerificationMethodsV2 = obj.getAgeVerificationMethodsV2();
+    const nextPromise = ageVerificationMethodsV2.then((methods) => {
+      const obj = _true(closure_1_1[3]);
+      return obj.getAvailableMethodsV2(methods.methods);
     });
     const nextPromise1 = nextPromise.then((methods) => {
       const tmp = c0;

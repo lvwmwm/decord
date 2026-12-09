@@ -1,12 +1,12 @@
-// Module ID: 9133
-// Function ID: 9134
+// Module ID: 11892
+// Function ID: 11893
 // Name: ConversationPreviewBlockedMessage
-// Dependencies: [19, 21, 6173, 575, 9134, 7346, 5692, 1112, 2]
+// Dependencies: [19, 21, 5707, 575, 11660, 6927, 5708, 1113, 2]
 // Exports: default
 
-// Module 9133 (ConversationPreviewBlockedMessage)
+// Module 11892 (ConversationPreviewBlockedMessage)
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 6173 */;
+import Stack_Stack from "Stack/Stack" /* 5707 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -24,17 +24,17 @@ export default function ConversationPreviewBlockedMessage(reason) {
   const Stack = Stack_Stack.Stack;
   const tmp = React3;
   if ("blocked" === reason) {
-    EyeSlashIcon = tmp2(9134).DenyIcon;
+    EyeSlashIcon = tmp2(11660).DenyIcon;
   } else {
-    EyeSlashIcon = tmp2(7346).EyeSlashIcon;
+    EyeSlashIcon = tmp2(6927).EyeSlashIcon;
   }
   items = [, ];
   const obj2 = { size: "sm", color: nativeDefault.colors.TEXT_MUTED };
   items[0] = _false(EyeSlashIcon, obj2);
-  const Text = tmp2(5692).Text;
-  const intl = tmp2(1112).intl;
+  const Text = tmp2(5708).Text;
+  const intl = tmp2(1113).intl;
   const string = intl.string;
-  const t = tmp2(1112).t;
+  const t = tmp2(1113).t;
   const obj3 = { variant: "body-md/normal", color: "text-muted", children: string("blocked" === reason ? t["WPe+xL"] : t.uxrh1O) };
   items[1] = _false(Text, obj3);
   return tmp(Stack, obj);

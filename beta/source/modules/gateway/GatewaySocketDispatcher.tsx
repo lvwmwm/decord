@@ -1,17 +1,16 @@
-// Module ID: 15177
-// Function ID: 15178
+// Module ID: 15462
+// Function ID: 15463
 // Name: GatewaySocketDispatcher
-// Dependencies: [32, 15178, 3, 15179, 15182, 5885, 15183, 15181, 15184, 504, 15185, 2]
+// Dependencies: [32, 15463, 3, 15464, 15467, 5402, 15466, 15468, 504, 15469, 2]
 
-// Module 15177 (GatewaySocketDispatcher)
+// Module 15462 (GatewaySocketDispatcher)
 import LoggerDefault from "Logger" /* 3 */;
-import TimeUtils from "TimeUtils" /* 5885 */;
-import DispatcherWorkConstants from "DispatcherWorkConstants" /* 15178 */;
-import WorkSchedulerTelemetry from "WorkSchedulerTelemetry" /* 15181 */;
-import GatewaySocketAnalytics from "GatewaySocketAnalytics" /* 15182 */;
-import VoiceServerUpdateImmediateExperiment from "VoiceServerUpdateImmediateExperiment" /* 15183 */;
-import ConnectionStateDefault from "ConnectionState" /* 15184 */;
-import ActionBatcherDefault from "ActionBatcher" /* 15185 */;
+import TimeUtils from "TimeUtils" /* 5402 */;
+import DispatcherWorkConstants from "DispatcherWorkConstants" /* 15463 */;
+import WorkSchedulerTelemetry from "WorkSchedulerTelemetry" /* 15466 */;
+import GatewaySocketAnalytics from "GatewaySocketAnalytics" /* 15467 */;
+import ConnectionStateDefault from "ConnectionState" /* 15468 */;
+import ActionBatcherDefault from "ActionBatcher" /* 15469 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -22,22 +21,21 @@ let closure_4 = DispatcherWorkConstants.DISPATCHER_IDEAL_TIME_LIMIT_MS;
 const tmp2 = new LoggerDefault("GatewaySocket");
 const hasOwnProperty = tmp2;
 const set = new Set(["INITIAL_GUILD", "READY"]);
-const set1 = new Set(["READY", "INITIAL_GUILD"]);
-const set2 = new Set(["VOICE_SERVER_UPDATE", "STREAM_SERVER_UPDATE"]);
-const set3 = new Set(["READY", "READY_SUPPLEMENTAL", "RESUMED"]);
-const set4 = new Set(["READY", "INITIAL_GUILD", "READY_SUPPLEMENTAL", "RESUMED", "VOICE_CHANNEL_SELECT", "VOICE_STATE_UPDATE", "VOICE_SERVER_UPDATE", "RTC_CONNECTION_STATE", "RTC_CONNECTION_VIDEO", "RTC_CONNECTION_CLIENT_CONNECT", "RTC_CONNECTION_PING", "MEDIA_SESSION_JOINED", "MEDIA_ENGINE_PERMISSION", "SESSIONS_REPLACE", "STREAM_CREATE", "STREAM_SERVER_UPDATE", "STREAM_DELETE", "STREAM_UPDATE"]);
-const unpackModuleId = { NotStarted: 0, [0]: "NotStarted", Loading: 1, [1]: "Loading", Loaded: 2, [2]: "Loaded" };
-let closure_12 = {};
+const set1 = new Set(["READY", "INITIAL_GUILD", "VOICE_SERVER_UPDATE", "STREAM_SERVER_UPDATE"]);
+const set2 = new Set(["READY", "READY_SUPPLEMENTAL", "RESUMED"]);
+const set3 = new Set(["READY", "INITIAL_GUILD", "READY_SUPPLEMENTAL", "RESUMED", "VOICE_CHANNEL_SELECT", "VOICE_STATE_UPDATE", "VOICE_SERVER_UPDATE", "RTC_CONNECTION_STATE", "RTC_CONNECTION_VIDEO", "RTC_CONNECTION_CLIENT_CONNECT", "RTC_CONNECTION_PING", "MEDIA_SESSION_JOINED", "MEDIA_ENGINE_PERMISSION", "SESSIONS_REPLACE", "STREAM_CREATE", "STREAM_SERVER_UPDATE", "STREAM_DELETE", "STREAM_UPDATE"]);
+const authStore = { NotStarted: 0, [0]: "NotStarted", Loading: 1, [1]: "Loading", Loaded: 2, [2]: "Loaded" };
+let closure_11 = {};
 let result = size.fileFinishedImporting("modules/gateway/GatewaySocketDispatcher.tsx");
 class GatewaySocketDispatcher {
   constructor(socket) {
     let logger;
     const obj3 = Object.create(new.target.prototype);
-    let obj = obj3(15179);
+    let obj = obj3(15464);
     obj3.scheduler = obj.createDispatcherWorkScheduler();
     obj3.queue = [];
     obj3.paused = true;
-    const obj2 = obj3(15182);
+    const obj2 = obj3(15467);
     obj3.resumeAnalytics = obj2.createResumeAnalytics();
     obj3.getDispatchHandler = null;
     obj3.flush = function flush(arg0) {
@@ -52,7 +50,7 @@ class GatewaySocketDispatcher {
           let num4 = 0;
           num2 = 0;
           obj = tmp;
-          if (obj3.queue[0].status === closure_11.Loaded) {
+          if (obj3.queue[0].status === closure_10.Loaded) {
             const sum = num4 + 1;
             num2 = sum;
             obj = obj3;
@@ -60,7 +58,7 @@ class GatewaySocketDispatcher {
               num4 = sum;
               num2 = sum;
               obj = tmp6;
-              if (tmp6.queue[sum].status !== closure_11.Loaded) {
+              if (tmp6.queue[sum].status !== closure_10.Loaded) {
                 break;
               }
             }
@@ -91,20 +89,20 @@ class GatewaySocketDispatcher {
     return obj3;
   }
   hasStuffToDispatchNow() {
-    return this.queue.length > 0 && this.queue[0].status === closure_11.Loaded;
+    return this.queue.length > 0 && this.queue[0].status === closure_10.Loaded;
   }
   processFirstQueuedDispatch(set) {
     const self = this;
     const items = [];
     if (this.queue.length > 0) {
       if (set.has(self.queue[0].type)) {
-        if (self.queue[0].status === closure_11.Loaded) {
+        if (self.queue[0].status === closure_10.Loaded) {
           const queue = self.queue;
           items.push(queue.shift());
           while (self.queue.length > 0) {
             if (!set.has(self.queue[0].type)) {
               break;
-            } else if (self.queue[0].status !== closure_11.Loaded) {
+            } else if (self.queue[0].status !== closure_10.Loaded) {
               break;
             }
           }
@@ -130,7 +128,7 @@ class GatewaySocketDispatcher {
       const _Error = Error;
       throw Error("getDispatchHandler needs to be passed in first!");
     } else {
-      const obj = { data, type, compressionAnalytics, status: closure_11.NotStarted, preloadPromise: null, preloadedData: null, receivedAt: obj2.now() };
+      const obj = { data, type, compressionAnalytics, status: closure_10.NotStarted, preloadPromise: null, preloadedData: null, receivedAt: obj2.now() };
       const queue = self.queue;
       obj2 = TimeUtils;
       queue.push(obj);
@@ -170,37 +168,25 @@ class GatewaySocketDispatcher {
     }
     return false;
   }
-  shouldFlushImmediately(arg0) {
-    let hasItem = set1.has(arg0);
-    if (!hasItem) {
-      let result = set2.has(arg0);
-      if (result) {
-        const obj = VoiceServerUpdateImmediateExperiment;
-        result = obj.isVoiceServerUpdateImmediateEnabled("GatewaySocketDispatcher");
-      }
-      hasItem = result;
-    }
-    return hasItem;
-  }
   scheduleFlush(arg0) {
     const self = this;
     if (!this.paused) {
       const scheduler = self.scheduler;
-      if (self.shouldFlushImmediately(arg0)) {
+      if (set1.has(arg0)) {
         scheduler.clearWorkTimeout();
         self.flush();
       } else if (!scheduler.hasWorkScheduled) {
         const scheduler2 = self.scheduler;
         const workTimeout = scheduler2.requestWorkTimeout(self.flush);
       }
-      if (set4.has(arg0)) {
+      if (set3.has(arg0)) {
         const scheduler3 = self.scheduler;
         const result = scheduler3.markCriticalWorkScheduled();
       }
     }
   }
   getDispatchTimings() {
-    return closure_12;
+    return closure_11;
   }
   getSchedulerTelemetry() {
     return this.scheduler.telemetry;
@@ -249,7 +235,7 @@ class GatewaySocketDispatcher {
               let tmp = items[num];
               type = tmp.type;
               if (!hasItem) {
-                hasItem = set3.has(tmp.type);
+                hasItem = set2.has(tmp.type);
               }
               let _performance = performance;
               let nowResult = performance.now();
@@ -258,9 +244,9 @@ class GatewaySocketDispatcher {
               let _performance2 = performance;
               closure_0 = performance.now() - nowResult;
               type = tmp.type;
-              items = closure_12[type];
+              items = closure_11[type];
               let tmp8 = closure_0;
-              let tmp9 = closure_12;
+              let tmp9 = closure_11;
               if (items == null) {
                 items = [0, 0];
               }
@@ -317,7 +303,7 @@ class GatewaySocketDispatcher {
         if (closure_5.length > 0) {
           let telemetry = self.scheduler.telemetry;
           let tmp8 = closure_5;
-          telemetry.measure(tmp21(15181).WorkSchedulerTelemetryMeasurement.COUNT_DISPATCHES_LEFT_AFTER_YIELD, closure_5.length);
+          telemetry.measure(tmp21(15466).WorkSchedulerTelemetryMeasurement.COUNT_DISPATCHES_LEFT_AFTER_YIELD, closure_5.length);
           const queue = self.queue;
           const unshift = queue.unshift;
           let tmp10 = closure_5;
@@ -375,7 +361,7 @@ class GatewaySocketDispatcher {
       if (dispatchHandler != null) {
         dispatchHandler.dispatch(data, type, preloadedData, receivedAt);
       }
-      const tmp16Result = tmp16(15182);
+      const tmp16Result = tmp16(15467);
       const result = tmp16Result.logReadyPayloadReceived(self.socket, data, nowResult, compressionAnalytics, readyPayloadByteSizeAnalytics);
     } else if ("RESUMED" === type) {
       const dispatchHandler1 = self.getDispatchHandler(type);

@@ -1,13 +1,13 @@
-// Module ID: 14611
-// Function ID: 14612
+// Module ID: 14855
+// Function ID: 14856
 // Name: transformStickers
-// Dependencies: [6837, 10742, 8904, 1112, 2]
+// Dependencies: [6501, 8439, 8384, 1113, 2]
 // Exports: default
 
-// Module 14611 (transformStickers)
-import intl3 from "intl" /* 1112 */;
-import StickersUtils from "StickersUtils" /* 6837 */;
-import getAccessibilityLabelOrCheapFallbackUnsafe2 from "getAccessibilityLabelOrCheapFallbackUnsafe" /* 8904 */;
+// Module 14855 (transformStickers)
+import intl3 from "intl" /* 1113 */;
+import StickersUtils from "StickersUtils" /* 6501 */;
+import getAccessibilityLabelOrCheapFallbackUnsafe2 from "getAccessibilityLabelOrCheapFallbackUnsafe" /* 8384 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/renderer/transformStickers.tsx");
@@ -40,7 +40,7 @@ export default function transformStickers(message) {
     if (str2 == null) {
       str2 = "";
     }
-    NativeLottieRenderMode = tmp(10742).NativeLottieRenderMode;
+    NativeLottieRenderMode = tmp(8439).NativeLottieRenderMode;
     obj4 = {
       expensive() {
         const intl = closure_2_0(closure_2_1[3]).intl;
@@ -51,8 +51,8 @@ export default function transformStickers(message) {
     };
     getAccessibilityLabelOrCheapFallbackUnsafe = getAccessibilityLabelOrCheapFallbackUnsafe2.getAccessibilityLabelOrCheapFallbackUnsafe;
     getAccessibilityLabelOrCheapFallbackUnsafe2;
-    intl = tmp(1112).intl;
-    intl2 = tmp(1112).intl;
+    intl = tmp(1113).intl;
+    intl2 = tmp(1113).intl;
     return obj2;
   });
 };

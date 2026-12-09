@@ -1,24 +1,24 @@
-// Module ID: 16148
-// Function ID: 16149
+// Module ID: 16543
+// Function ID: 16544
 // Name: UserProfileDisplayNameStylesEditButton
-// Dependencies: [32, 19, 17, 1071, 4947, 21, 5101, 575, 1502, 9620, 4934, 6433, 6829, 9871, 1399, 16149, 1257, 1112, 16152, 1187, 14535, 9868, 16153, 16155, 3323, 16156, 2]
+// Dependencies: [32, 19, 17, 1071, 5032, 21, 5186, 575, 1505, 9644, 5019, 8646, 6493, 10397, 1400, 16544, 1258, 1113, 16525, 1188, 14779, 10394, 16547, 16485, 3366, 16549, 2]
 // Exports: default
 
-// Module 16148 (UserProfileDisplayNameStylesEditButton)
+// Module 16543 (UserProfileDisplayNameStylesEditButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1112 */;
-import native from "native" /* 1187 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4947 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14535 */;
-import getDisplayNameStylesFontNameDefault from "getDisplayNameStylesFontName" /* 16152 */;
-import DisplayNameStylesColorSwatchDefault from "DisplayNameStylesColorSwatch" /* 16153 */;
+import intl3 from "intl" /* 1113 */;
+import native from "native" /* 1188 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14779 */;
+import getDisplayNameStylesFontNameDefault from "getDisplayNameStylesFontName" /* 16525 */;
+import DisplayNameStylesColorSwatchDefault from "DisplayNameStylesColorSwatch" /* 16547 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;

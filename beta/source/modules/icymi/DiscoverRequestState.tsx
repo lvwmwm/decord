@@ -1,10 +1,10 @@
-// Module ID: 8978
-// Function ID: 8979
+// Module ID: 8919
+// Function ID: 8920
 // Name: DiscoverRequestState
 // Dependencies: [2]
 // Exports: reduceDiscoverSnapshot
 
-// Module 8978 (DiscoverRequestState)
+// Module 8919 (DiscoverRequestState)
 import size from "module_2" /* 2 */;
 
 class DiscoverRequestGuard {
@@ -64,6 +64,7 @@ const EMPTY_DISCOVER_SNAPSHOT = { status: "idle", items: [], hasSnapshot: false,
 const prototype2 = DiscoverRequestGuard.prototype;
 const result = size.fileFinishedImporting("modules/icymi/DiscoverRequestState.tsx");
 
+export const DISCOVER_SNAPSHOT_MAX_AGE_MS = 1800000;
 export { DiscoverRequestGuard };
 export const discoverRequestGuard = Object.assign({ session: 0, commit: 0, gate: 0, gateEnabled: null });
 export { EMPTY_DISCOVER_SNAPSHOT };

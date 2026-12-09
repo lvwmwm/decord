@@ -1,15 +1,15 @@
-// Module ID: 15112
-// Function ID: 15113
+// Module ID: 15823
+// Function ID: 15824
 // Name: CheckpointProfileEntrypoint
-// Dependencies: [21, 5315, 15113, 2121, 6827, 6202, 1112, 3515, 14185, 12692, 2]
+// Dependencies: [21, 5617, 15824, 2124, 6491, 6800, 1113, 3558, 14656, 12531, 2]
 // Exports: default
 
-// Module 15112 (CheckpointProfileEntrypoint)
+// Module 15823 (CheckpointProfileEntrypoint)
 import Fragment from "Fragment" /* 21 */;
-import asyncRequire from "asyncRequire" /* 2121 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
-import CheckpointExperiments from "CheckpointExperiments" /* 6827 */;
-import openCheckpoint from "openCheckpoint" /* 12692 */;
+import asyncRequire from "asyncRequire" /* 2124 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import CheckpointExperiments from "CheckpointExperiments" /* 6491 */;
+import openCheckpoint from "openCheckpoint" /* 12531 */;
 import size from "module_2" /* 2 */;
 
 function CheckpointProfileEntrypointRow(source) {
@@ -17,11 +17,11 @@ function CheckpointProfileEntrypointRow(source) {
   let intl;
   let intl2;
   source = source.source;
-  let obj = source(6827);
+  let obj = source(6491);
   const checkpointQAMode = obj.useCheckpointQAMode("CheckpointProfileEntrypoint");
   let obj2 = {
-    label: intl.string(checkpointQAMode(3515)["8hclXY"]),
-    subLabel: intl2.string(checkpointQAMode(3515).BFc4lY),
+    label: intl.string(checkpointQAMode(3558)["8hclXY"]),
+    subLabel: intl2.string(checkpointQAMode(3558).BFc4lY),
     icon: null,
     onPress() {
       const obj = openCheckpoint;
@@ -32,18 +32,18 @@ function CheckpointProfileEntrypointRow(source) {
     start: true,
     end: true
   };
-  const TableRow = source(6202).TableRow;
-  intl = source(1112).intl;
-  intl2 = source(1112).intl;
-  ({ IconComponent: source(14185).ExperimentalCheckpointIcon });
-  const Icon = source(6202).TableRow.Icon;
+  const TableRow = source(6800).TableRow;
+  intl = source(1113).intl;
+  intl2 = source(1113).intl;
+  ({ IconComponent: source(14656).ExperimentalCheckpointIcon });
+  const Icon = source(6800).TableRow.Icon;
   fn = undefined;
   const tmp2 = jsx;
   if ("off" !== checkpointQAMode) {
     fn = () => {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { mode: checkpointQAMode };
-      obj.openLazy(asyncRequire(15113, dependencyMap.paths), "CheckpointTestingActionSheet", obj2);
+      obj.openLazy(asyncRequire(15824, dependencyMap.paths), "CheckpointTestingActionSheet", obj2);
     };
   }
   return tmp2(TableRow, obj2);

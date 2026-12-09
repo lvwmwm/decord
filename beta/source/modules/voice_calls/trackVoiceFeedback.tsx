@@ -1,13 +1,13 @@
-// Module ID: 19807
-// Function ID: 19808
+// Module ID: 20181
+// Function ID: 20182
 // Name: trackVoiceFeedback
-// Dependencies: [109, 5, 2133, 6029, 1257, 2]
+// Dependencies: [109, 5, 2136, 5523, 1258, 5555, 2]
 // Exports: default
 
-// Module 19807 (trackVoiceFeedback)
+// Module 20181 (trackVoiceFeedback)
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 import size from "module_2" /* 2 */;
 
 let obj = function _trackVoiceFeedback() {
@@ -20,8 +20,13 @@ let obj = function _trackVoiceFeedback() {
     let c6;
     let c7;
     let feedback;
+    let hardwareId;
+    let hardwareId1;
     let name1;
+    let name2;
     let obj9;
+    let tmp38;
+    let tmp46;
     let closure_0 = arg0;
     let closure_1 = value;
     if (c7 === 2) {
@@ -44,11 +49,11 @@ let obj = function _trackVoiceFeedback() {
         let reason_variant;
         let settings;
         let inputDeviceId;
-        let name;
+        let closure_10;
         let outputDeviceId;
-        let name2;
+        let closure_12;
         let videoDeviceId;
-        let name3;
+        let name;
         let noise_cancellation_enabled;
         let audio_subsystem;
         let audio_layer;
@@ -76,11 +81,11 @@ let obj = function _trackVoiceFeedback() {
             ({ rating: c1, category: c2, reasonCode: c3, reasonDescription: c4, variant: c5, feedback: c6, analyticsData: c7 } = closure_1);
             settings = undefined;
             inputDeviceId = undefined;
-            name = undefined;
+            closure_10 = undefined;
             outputDeviceId = undefined;
-            name2 = undefined;
+            closure_12 = undefined;
             videoDeviceId = undefined;
-            name3 = undefined;
+            name = undefined;
             noise_cancellation_enabled = undefined;
             audio_subsystem = undefined;
             audio_layer = undefined;
@@ -103,11 +108,11 @@ let obj = function _trackVoiceFeedback() {
           } else {
             settings = closure_133_5.getSettings();
             inputDeviceId = closure_133_5.getInputDeviceId();
-            name = closure_133_5.getInputDevices()[inputDeviceId];
+            closure_10 = closure_133_5.getInputDevices()[inputDeviceId];
             outputDeviceId = closure_133_5.getOutputDeviceId();
-            name2 = closure_133_5.getOutputDevices()[outputDeviceId];
+            closure_12 = closure_133_5.getOutputDevices()[outputDeviceId];
             videoDeviceId = closure_133_5.getVideoDeviceId();
-            name3 = closure_133_5.getVideoDevices()[videoDeviceId];
+            name = closure_133_5.getVideoDevices()[videoDeviceId];
             noise_cancellation_enabled = closure_133_5.getNoiseCancellation();
             const mediaEngine = closure_133_5.getMediaEngine();
             audio_subsystem = mediaEngine.getAudioSubsystem();
@@ -142,27 +147,37 @@ let obj = function _trackVoiceFeedback() {
           if (c1 == null) {
             noresponse = "no response";
           }
-          obj = { rating: noresponse, category, reason_code: noresponse, reason_description, reason_variant, feedback, audio_input_mode: settings.mode, automatic_audio_input_sensitivity_enabled: settings.modeOptions.autoThreshold, audio_input_sensitivity: settings.modeOptions.threshold, vad_use_advanced_voice_activity: settings.modeOptions.vadUseKrisp, echo_cancellation_enabled: settings.echoCancellation, noise_suppression_enabled: settings.noiseSuppression, automatic_gain_control_enabled: settings.automaticGainControl, voice_output_volume: settings.outputVolume, noise_cancellation_enabled, input_device_name: name, output_device_name: name1, video_device_name: name2, audio_subsystem, audio_layer, automatic_audio_subsystem: settings.automaticAudioSubsystem, krisp_nc_model, audio_output_mode: output_audio_route_type };
+          obj = { rating: noresponse, category, reason_code: noresponse, reason_description, reason_variant, feedback, audio_input_mode: settings.mode, automatic_audio_input_sensitivity_enabled: settings.modeOptions.autoThreshold, audio_input_sensitivity: settings.modeOptions.threshold, vad_use_advanced_voice_activity: settings.modeOptions.vadUseKrisp, echo_cancellation_enabled: settings.echoCancellation, noise_suppression_enabled: settings.noiseSuppression, automatic_gain_control_enabled: settings.automaticGainControl, voice_output_volume: settings.outputVolume, noise_cancellation_enabled, input_device_name: name, input_device_hardware_id: tmp38(hardwareId), output_device_name: name1, output_device_hardware_id: tmp46(hardwareId1), video_device_name: name2, audio_subsystem, audio_layer, automatic_audio_subsystem: settings.automaticAudioSubsystem, krisp_nc_model, audio_output_mode: output_audio_route_type };
           name = undefined;
-          if (name != null) {
-            name = name.name;
+          if (closure_10 != null) {
+            name = closure_10.name;
+          }
+          hardwareId = undefined;
+          tmp38 = closure_133_0(closure_133_1[5]);
+          if (closure_10 != null) {
+            hardwareId = closure_10.hardwareId;
           }
           name1 = undefined;
-          if (name2 != null) {
-            name1 = name2.name;
+          if (closure_12 != null) {
+            name1 = closure_12.name;
+          }
+          hardwareId1 = undefined;
+          tmp46 = closure_133_0(closure_133_1[5]);
+          if (closure_12 != null) {
+            hardwareId1 = closure_12.hardwareId;
           }
           name2 = undefined;
-          if (name3 != null) {
-            name2 = name3.name;
+          if (name != null) {
+            name2 = name.name;
           }
           const merged = Object.assign(closure_21);
           track(tmp15, obj);
           c7 = 3;
           return { value: "JSON", done: null };
         }
-      } catch (tmp48) {
+      } catch (tmp60) {
         c7 = 3;
-        throw tmp48;
+        throw tmp60;
       }
     }
   });

@@ -1,20 +1,20 @@
-// Module ID: 11749
-// Function ID: 11750
+// Module ID: 13895
+// Function ID: 13896
 // Name: PremiumGiftDMPurchaseSuccess
-// Dependencies: [19, 17, 21, 5101, 575, 11202, 1502, 11174, 5699, 1112, 2931, 11378, 5692, 2]
+// Dependencies: [19, 17, 21, 5186, 575, 10405, 1505, 10403, 5722, 1113, 2938, 10505, 5708, 2]
 // Exports: PremiumGiftDMSuccessActions, default
 
-// Module 11749 (PremiumGiftDMPurchaseSuccess)
+// Module 13895 (PremiumGiftDMPurchaseSuccess)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5692 */;
-import PremiumGiftModal from "PremiumGiftModal" /* 11174 */;
-import NativeGiftContext from "NativeGiftContext" /* 11202 */;
-import PremiumGiftBackgroundAnimationDefault from "PremiumGiftBackgroundAnimation" /* 11378 */;
+import intl3 from "intl" /* 1113 */;
+import Text_Text from "Text/Text" /* 5708 */;
+import PremiumGiftModal from "PremiumGiftModal" /* 10403 */;
+import NativeGiftContext from "NativeGiftContext" /* 10405 */;
+import PremiumGiftBackgroundAnimationDefault from "PremiumGiftBackgroundAnimation" /* 10505 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -57,23 +57,27 @@ export default function PremiumGiftDMSuccessBody() {
 export function PremiumGiftDMSuccessActions() {
   let intl;
   let onClose;
+  const tmp = onClose;
   let obj = onClose(navigation[5]);
   const nativeGiftContext = obj.useNativeGiftContext();
   onClose = nativeGiftContext.onClose;
-  const prePurchaseGiftingBadgeProgress = nativeGiftContext.prePurchaseGiftingBadgeProgress;
-  const obj2 = onClose(navigation[6]);
-  navigation = obj2.useNavigation();
-  const items = [prePurchaseGiftingBadgeProgress, navigation, onClose];
+  let prop = null;
+  if (nativeGiftContext.canShowGiftingBadgePostPurchase) {
+    prop = nativeGiftContext.prePurchaseGiftingBadgeProgress;
+  }
+  const tmpResult = tmp(navigation[6]);
+  navigation = tmpResult.useNavigation();
+  const items = [prop, navigation, onClose];
   const callback = react.useCallback(() => {
-    if (null != prePurchaseGiftingBadgeProgress) {
+    if (null != prop) {
       const obj = { currentProgress: tmp };
       navigation.navigate(PremiumGiftModal.PremiumGiftScreens.GIFTING_BADGE, obj);
     } else {
       onClose();
     }
   }, items);
-  const obj3 = { text: intl.string(prePurchaseGiftingBadgeProgress(navigation[10]).bGKjmg), variant: "primary", onPress: callback };
-  const Button = onClose(navigation[8]).Button;
-  intl = onClose(navigation[9]).intl;
-  return closure_5(Button, obj3);
+  const obj2 = { text: intl.string(prop(navigation[10]).bGKjmg), variant: "primary", onPress: callback };
+  const Button = tmp(tmp2[8]).Button;
+  intl = tmp(tmp2[9]).intl;
+  return closure_5(Button, obj2);
 }

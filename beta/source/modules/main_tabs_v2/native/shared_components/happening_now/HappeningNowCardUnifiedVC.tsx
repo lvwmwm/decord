@@ -1,19 +1,19 @@
-// Module ID: 17874
-// Function ID: 17875
+// Module ID: 18226
+// Function ID: 18227
 // Name: HappeningNowCardUnifiedVC
-// Dependencies: [19, 4949, 6871, 5043, 21, 17875, 17887, 17888, 563, 17865, 2]
+// Dependencies: [19, 5034, 5768, 5128, 21, 18227, 18239, 18240, 563, 18217, 2]
 // Exports: default, useCallActivityData
 
-// Module 17874 (HappeningNowCardUnifiedVC)
+// Module 18226 (HappeningNowCardUnifiedVC)
 import Fragment from "Fragment" /* 21 */;
-import findActivityWithMostParticipantsDefault from "findActivityWithMostParticipants" /* 17865 */;
-import HappeningNowCardActivityDefault from "HappeningNowCardActivity" /* 17875 */;
-import HappeningNowCardEmbeddedActivityDefault from "HappeningNowCardEmbeddedActivity" /* 17887 */;
-import HappeningNowCardVoiceDefault from "HappeningNowCardVoice" /* 17888 */;
+import findActivityWithMostParticipantsDefault from "findActivityWithMostParticipants" /* 18217 */;
+import HappeningNowCardActivityDefault from "HappeningNowCardActivity" /* 18227 */;
+import HappeningNowCardEmbeddedActivityDefault from "HappeningNowCardEmbeddedActivity" /* 18239 */;
+import HappeningNowCardVoiceDefault from "HappeningNowCardVoice" /* 18240 */;
 import react from "react" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 6871 */;
-import RelationshipStore from "RelationshipStore" /* 5043 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

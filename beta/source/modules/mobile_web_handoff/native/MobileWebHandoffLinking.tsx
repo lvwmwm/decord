@@ -1,13 +1,13 @@
-// Module ID: 11699
-// Function ID: 11700
+// Module ID: 9537
+// Function ID: 9538
 // Name: MobileWebHandoffLinking
-// Dependencies: [5, 502, 1071, 6188, 11700, 11702, 1257, 1255, 11703, 1381, 5780, 2]
+// Dependencies: [5, 502, 1071, 5755, 9538, 9540, 1258, 1256, 9541, 1382, 5896, 2]
 
-// Module 11699 (MobileWebHandoffLinking)
-import FingerprintUtils from "FingerprintUtils" /* 1255 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
-import SimpleLoadingModal from "SimpleLoadingModal" /* 11700 */;
-import MobileWebHandoffUtilsDefault from "MobileWebHandoffUtils" /* 11702 */;
+// Module 9537 (MobileWebHandoffLinking)
+import FingerprintUtils from "FingerprintUtils" /* 1256 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
+import SimpleLoadingModal from "SimpleLoadingModal" /* 9538 */;
+import MobileWebHandoffUtilsDefault from "MobileWebHandoffUtils" /* 9540 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Constants from "Constants" /* 1071 */;
@@ -20,7 +20,7 @@ let hasOwnProperty;
 let metroImportDefault;
 let metroRequire;
 let tmp;
-const AnalyticsUtilsDefault = tmp(1257);
+const AnalyticsUtilsDefault = tmp(1258);
 function createHandoffTokenWithLoadingModal(arg0) {
   let authenticated;
   let fingerprint;

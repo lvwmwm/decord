@@ -1,36 +1,36 @@
-// Module ID: 19632
-// Function ID: 19633
+// Module ID: 19997
+// Function ID: 19998
 // Name: VoicePanelControls
-// Dependencies: [32, 19, 17, 6991, 11850, 11853, 11848, 1071, 21, 5101, 575, 1627, 19633, 8548, 11849, 1655, 19542, 5665, 5361, 1708, 18275, 11855, 13295, 5317, 5331, 13064, 9855, 19634, 19523, 19635, 5162, 19639, 19641, 7112, 19644, 5702, 18320, 19668, 18309, 1264, 19669, 19670, 1107, 1630, 1496, 11604, 11880, 19640, 13133, 19671, 19611, 19643, 19672, 2]
+// Dependencies: [32, 19, 17, 5380, 11585, 11588, 11583, 1071, 21, 5186, 575, 1630, 19998, 9092, 11584, 1658, 19907, 5699, 6967, 1711, 18643, 11591, 13153, 5619, 5691, 12908, 9879, 19999, 19888, 20000, 5247, 20004, 20006, 6653, 20009, 5719, 18692, 20039, 18681, 1265, 20040, 20041, 1108, 1633, 1499, 12968, 11617, 20005, 12988, 20042, 19976, 20008, 20043, 2]
 
-// Module 19632 (VoicePanelControls)
+// Module 19997 (VoicePanelControls)
 import nativeDefault from "native" /* 575 */;
-import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
-import _mod1655 from "module_1655" /* 1655 */;
-import native from "native" /* 5162 */;
-import spring_spring from "spring/spring" /* 5702 */;
-import useRefValueDefault from "useRefValue" /* 7112 */;
-import native2 from "native" /* 8548 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11849 */;
-import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 18275 */;
-import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 19523 */;
-import useControlsLockDefault from "useControlsLock" /* 19542 */;
-import useDrawerToggleDefault from "useDrawerToggle" /* 19633 */;
-import useConsoleConnectingInfoDefault from "useConsoleConnectingInfo" /* 19635 */;
-import VoicePanelFloatingCTAContainer from "VoicePanelFloatingCTAContainer" /* 19639 */;
-import VoicePanelConsoleStatus from "VoicePanelConsoleStatus" /* 19641 */;
-import useControlsButtonsDefault from "useControlsButtons" /* 19644 */;
+import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
+import _mod1658 from "module_1658" /* 1658 */;
+import native from "native" /* 5247 */;
+import spring_spring from "spring/spring" /* 5719 */;
+import useRefValueDefault from "useRefValue" /* 6653 */;
+import native2 from "native" /* 9092 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11584 */;
+import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 18643 */;
+import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 19888 */;
+import useControlsLockDefault from "useControlsLock" /* 19907 */;
+import useDrawerToggleDefault from "useDrawerToggle" /* 19998 */;
+import useConsoleConnectingInfoDefault from "useConsoleConnectingInfo" /* 20000 */;
+import VoicePanelFloatingCTAContainer from "VoicePanelFloatingCTAContainer" /* 20004 */;
+import VoicePanelConsoleStatus from "VoicePanelConsoleStatus" /* 20006 */;
+import useControlsButtonsDefault from "useControlsButtons" /* 20009 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6991 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11850 */;
-import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11853 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11848 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5380 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11585 */;
+import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11588 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11583 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
+import createStyles_mod from "createStyles" /* 5186 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
 import size_mod from "module_2" /* 2 */;
 
 let _Math2, absolute, activateResult, closure_0, controlsProps, diff, diff1, failResult, failResult1, flag, flag2, flag3, flag4, height2, merged3, num3, obj1, result1, result2, set, set2, set2Result, set3, set3Result, set4, set4Result, str, str2, tmp18, value1, velocityY, width, width2;
@@ -55,7 +55,7 @@ let rect;
 let rect1;
 let tmp2;
 let unpackModuleId;
-const _modDef1655 = tmp2(1655);
+const _modDef1658 = tmp2(1658);
 let react = react_mod;
 ({ View: hasOwnProperty, StyleSheet } = react_native);
 ({ UI_SHOW_HIDE_PHYSICS: metroImportDefault, MODE_CHANGE_PHYSICS: metroImportAll, BORDER_RADIUS_PHYSICS: c9, PANEL_CONTROLS_HEIGHT_PHYSICS: c10, VoicePanelModes: unpackModuleId } = VoicePanelConstants);
@@ -134,7 +134,7 @@ let closure_37 = react.memo(function FloatingBars(controlsSpecs) {
   const obj2 = { item: tmp11, renderItem: VoicePanelFloatingCTAContainer.renderVoicePanelFloatingCTA };
   items2[0] = closure_18(TransitionItem, obj2);
   let tmp12;
-  const TransitionItem2 = tmp(5162).TransitionItem;
+  const TransitionItem2 = tmp(5247).TransitionItem;
   if (isConnectingOrConnectedToConsole) {
     tmp12 = memo;
   }
@@ -171,7 +171,7 @@ let closure_39 = react.memo(function VoicePanelButtonsInner(sharedTab) {
   ({ controlsSpecs, connected } = context);
   const arr = useControlsButtonsDefault();
   let items = [closure_38, controlsSpecs, connected, sharedTab, wrapperSpecs, c22, gesture, , ];
-  const useAnimatedStyle = _mod1655.useAnimatedStyle;
+  const useAnimatedStyle = _mod1658.useAnimatedStyle;
   items[7] = spring_spring.withSpring;
   items[8] = metroImportAll;
   let c0;
@@ -237,7 +237,7 @@ let closure_39 = react.memo(function VoicePanelButtonsInner(sharedTab) {
     ref.current = false;
   }, []);
   const obj2 = { skipEntering: tmp4, children: closure_18(View, obj3) };
-  const LayoutAnimationConfig = _mod1655.LayoutAnimationConfig;
+  const LayoutAnimationConfig = _mod1658.LayoutAnimationConfig;
   obj3 = {
     style: items2,
     children: arr.map((props) => {
@@ -246,7 +246,7 @@ let closure_39 = react.memo(function VoicePanelButtonsInner(sharedTab) {
     })
   };
   items2 = [tmp5.buttonsWrapper, animatedStyle];
-  View = _modDef1655.View;
+  View = _modDef1658.View;
   return closure_18(LayoutAnimationConfig, obj2);
 });
 let closure_40 = { code: "(function VoicePanelControlsTsx13(){let[wrapperSpecs,CALL_TILE_GUTTER,accessoryHeights]=this.__closure;return wrapperSpecs.get().height+CALL_TILE_GUTTER+accessoryHeights.get();})" };

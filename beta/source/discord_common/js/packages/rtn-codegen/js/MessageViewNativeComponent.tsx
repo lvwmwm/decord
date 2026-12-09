@@ -1,9 +1,9 @@
-// Module ID: 9140
-// Function ID: 9141
+// Module ID: 9980
+// Function ID: 9981
 // Name: MessageViewNativeComponent
 // Dependencies: [65, 2]
 
-// Module 9140 (MessageViewNativeComponent)
+// Module 9980 (MessageViewNativeComponent)
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;
 

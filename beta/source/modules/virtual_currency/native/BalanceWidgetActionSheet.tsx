@@ -1,25 +1,25 @@
-// Module ID: 9517
-// Function ID: 9518
+// Module ID: 10385
+// Function ID: 10386
 // Name: BalanceWidgetActionSheet
-// Dependencies: [19, 17, 1071, 4947, 21, 9518, 9519, 9520, 1112, 5776, 2189, 5115, 5665, 575, 1257, 5133, 4934, 5162, 5329, 5788, 8938, 5664, 9521, 9524, 5692, 5699, 5101, 1380, 2]
+// Dependencies: [19, 17, 1071, 5032, 21, 10386, 10387, 10388, 1113, 5892, 2194, 5200, 5699, 575, 1258, 5218, 5019, 5247, 7596, 5904, 8877, 7601, 10389, 8692, 5708, 5722, 5186, 1381, 2]
 // Exports: default
 
-// Module 9517 (BalanceWidgetActionSheet)
+// Module 10385 (BalanceWidgetActionSheet)
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
-import dismissible_content from "dismissible_content" /* 4934 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4947 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5133 */;
-import _mod9518 from "module_9518" /* 9518 */;
-import _mod9519 from "module_9519" /* 9519 */;
-import _mod9520 from "module_9520" /* 9520 */;
+import intl3 from "intl" /* 1113 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
+import dismissible_content from "dismissible_content" /* 5019 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5218 */;
+import _mod10386 from "module_10386" /* 10386 */;
+import _mod10387 from "module_10387" /* 10387 */;
+import _mod10388 from "module_10388" /* 10388 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5101 */;
+import createStyles from "createStyles" /* 5186 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -103,7 +103,7 @@ export default function _default(balance) {
     let intl;
     let tmp = null;
     if (num > 4100) {
-      const obj = { backgroundVideo: _mod9518.default, backgroundImage: _mod9519.default, bannerImage: _mod9520.default, bannerText: intl.string(intl3.t.LaMEFL) };
+      const obj = { backgroundVideo: _mod10386.default, backgroundImage: _mod10387.default, bannerImage: _mod10388.default, bannerText: intl.string(intl3.t.LaMEFL) };
       intl = intl3.intl;
       tmp = obj;
     }
@@ -124,7 +124,7 @@ export default function _default(balance) {
     if (!obj3.UNSAFE_isDismissibleContentDismissed(dismissible_content.DismissibleContent.VIRTUAL_CURRENCY_MOBILE_ONBOARDING_PILL)) {
       const obj4 = { dismissAction: ContentDismissActionType.AUTO_DISMISS };
       const tmp3Result = DismissibleContentUnsafeUtils;
-      const result = tmp3Result.UNSAFE_markDismissibleContentAsDismissed(tmp3(4934).DismissibleContent.VIRTUAL_CURRENCY_MOBILE_ONBOARDING_PILL, obj4);
+      const result = tmp3Result.UNSAFE_markDismissibleContentAsDismissed(tmp3(5019).DismissibleContent.VIRTUAL_CURRENCY_MOBILE_ONBOARDING_PILL, obj4);
     }
   }, []);
   let obj2 = { theme: themeOverride, children: closure_11(BottomSheet, obj3) };

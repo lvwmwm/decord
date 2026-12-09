@@ -1,18 +1,18 @@
-// Module ID: 16860
-// Function ID: 16861
+// Module ID: 17217
+// Function ID: 17218
 // Name: QuestDockBlurredHeaderPlaceholder
-// Dependencies: [19, 17, 6929, 16753, 21, 5101, 16754, 16861, 1655, 5788, 2]
+// Dependencies: [19, 17, 6052, 17112, 21, 5186, 17113, 17218, 1658, 5904, 2]
 
-// Module 16860 (QuestDockBlurredHeaderPlaceholder)
+// Module 17217 (QuestDockBlurredHeaderPlaceholder)
 import react_native from "react-native" /* 17 */;
-import _modDef1655 from "module_1655" /* 1655 */;
-import FastImageDefault from "FastImage" /* 5788 */;
-import QuestConstants from "QuestConstants" /* 6929 */;
-import _slicedToArray from "_slicedToArray" /* 16861 */;
+import _modDef1658 from "module_1658" /* 1658 */;
+import FastImageDefault from "FastImage" /* 5904 */;
+import QuestConstants from "QuestConstants" /* 6052 */;
+import _slicedToArray from "_slicedToArray" /* 17218 */;
 import react from "react" /* 19 */;
-import QuestDockConstants from "QuestDockConstants" /* 16753 */;
+import QuestDockConstants from "QuestDockConstants" /* 17112 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5101 */;
+import createStyles_mod from "createStyles" /* 5186 */;
 import size from "module_2" /* 2 */;
 
 let QUEST_DOCK_LANDSCAPE_MEDIA_EXPANDED_HEIGHT;
@@ -53,7 +53,7 @@ const memoResult = react.memo(function QuestDockBlurredHeaderPlaceholder(arg0) {
   let tmp9;
   ({ opacityAnimatedStyle, placeholder } = arg0);
   ({ layoutAnimation, layoutAnimatedStyle } = arg0);
-  const context = react.useContext(placeholder(16754).QuestDockGestureContext);
+  const context = react.useContext(placeholder(17113).QuestDockGestureContext);
   const items = [placeholder];
   ({ questDockWrapperSpecs, activeQuestDockMode } = context);
   const memo = react.useMemo(() => {
@@ -63,7 +63,7 @@ const memoResult = react.memo(function QuestDockBlurredHeaderPlaceholder(arg0) {
     return obj;
   }, items);
   const tmp4 = closure_10();
-  let obj = placeholder(1655);
+  let obj = placeholder(1658);
   const items1 = [closure_11, activeQuestDockMode, QuestDockMode, QUEST_DOCK_UNENROLLED_HEADER_INSET_EXPANDED, questDockWrapperSpecs];
   let c0;
   let c1;
@@ -88,12 +88,12 @@ const memoResult = react.memo(function QuestDockBlurredHeaderPlaceholder(arg0) {
   const animatedStyle = obj.useAnimatedStyle(QuestDockBlurredHeaderPlaceholderTsx1);
   const obj3 = { style: items3, layout: layoutAnimation, children: closure_7(FastImageDefault, obj4) };
   items3 = [tmp4.imageContainer, layoutAnimatedStyle, animatedStyle, opacityAnimatedStyle];
-  const View = _modDef1655.View;
+  const View = _modDef1658.View;
   obj4 = { source: memo, style: StyleSheet.absoluteFill };
   items4 = [closure_7(View, obj3), ];
   const obj5 = { style: items5 };
   items5 = [tmp4.overlay, opacityAnimatedStyle];
-  items4[1] = closure_7(_modDef1655.View, obj5);
+  items4[1] = closure_7(_modDef1658.View, obj5);
   return closure_9(closure_8, obj2);
 });
 const result = size.fileFinishedImporting("modules/quests/native/QuestDock/QuestDockBlurredHeaderPlaceholder.tsx");

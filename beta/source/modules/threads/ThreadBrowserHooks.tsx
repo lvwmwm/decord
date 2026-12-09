@@ -1,24 +1,24 @@
-// Module ID: 13868
-// Function ID: 13869
+// Module ID: 13735
+// Function ID: 13736
 // Name: ThreadBrowserHooks
-// Dependencies: [32, 19, 13869, 4950, 5033, 6990, 7009, 8173, 5035, 1082, 8244, 504, 12, 1256, 11, 8172, 9089, 2]
+// Dependencies: [32, 19, 13736, 5035, 5118, 5379, 6111, 8210, 5120, 1082, 8247, 504, 12, 1257, 11, 8209, 9047, 2]
 // Exports: useActiveGuildThreads, useActiveThreadIds, useActiveThreads, useArchivedThreads, useTrackThreadBrowserTab
 
-// Module 13868 (ThreadBrowserHooks)
+// Module 13735 (ThreadBrowserHooks)
 import _modDef12 from "module_12" /* 12 */;
 import Constants from "Constants" /* 1082 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8172 */;
-import ForumActionCreatorsDefault from "ForumActionCreators" /* 9089 */;
-import ReportToModChannelStore from "ReportToModChannelStore" /* 13869 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8209 */;
+import ForumActionCreatorsDefault from "ForumActionCreators" /* 9047 */;
+import ReportToModChannelStore from "ReportToModChannelStore" /* 13736 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import PermissionStore from "PermissionStore" /* 5033 */;
-import ReadStateStore from "ReadStateStore" /* 6990 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 7009 */;
-import ArchivedThreadsStore from "ArchivedThreadsStore" /* 8173 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5035 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
+import ReadStateStore from "ReadStateStore" /* 5379 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6111 */;
+import ArchivedThreadsStore from "ArchivedThreadsStore" /* 8210 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5120 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

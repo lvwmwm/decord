@@ -1,15 +1,15 @@
-// Module ID: 8777
-// Function ID: 8778
+// Module ID: 9303
+// Function ID: 9304
 // Name: useGame
-// Dependencies: [5, 19, 2142, 1071, 504, 1088, 8778, 2]
+// Dependencies: [5, 19, 2145, 1071, 504, 1088, 9304, 2]
 // Exports: useGames
 
-// Module 8777 (useGame)
+// Module 9303 (useGame)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GameStore from "GameStore" /* 2142 */;
+import GameStore from "GameStore" /* 2145 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
 
@@ -20,15 +20,15 @@ const QueryIds = Constants.QueryIds;
 let obj = {
   getQueryId: QueryIds.GAME,
   failureStaleAfter: 15 * DurationsDefault.Seconds.SECOND,
-  get(nextResult) {
+  get(gameId) {
     let tmp = null;
-    if (null != nextResult) {
+    if (null != gameId) {
       let NO_DATA;
       const obj = GameStore;
-      if (GameStore.hasNoData(nextResult)) {
+      if (GameStore.hasNoData(gameId)) {
         NO_DATA = require("get initialized").NO_DATA;
       } else {
-        NO_DATA = obj.getGame(nextResult);
+        NO_DATA = obj.getGame(gameId);
         if (NO_DATA == null) {
           NO_DATA = null;
         }

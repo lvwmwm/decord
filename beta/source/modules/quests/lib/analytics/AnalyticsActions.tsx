@@ -1,29 +1,29 @@
-// Module ID: 8441
-// Function ID: 8442
+// Module ID: 9666
+// Function ID: 9667
 // Name: AnalyticsActions
-// Dependencies: [5, 8442, 1362, 8433, 1071, 6853, 8444, 8420, 8446, 8448, 8451, 6936, 6071, 1257, 8452, 8307, 1380, 1270, 8457, 6932, 2]
+// Dependencies: [5, 9667, 1363, 9626, 1071, 6018, 9669, 9671, 9672, 9674, 9677, 6059, 5567, 1258, 9678, 9683, 1381, 1271, 9764, 6055, 2]
 // Exports: createAppStoreOverlayCarouselScrollTracker, getAdSessionProperties, getAppStoreOverlayStoreAppIds, trackAdContentAppStoreOverlayEvent, trackAdContentClicked, trackAdContentQuestBarOrDockModeChange, trackAdContentRenderingFailure, trackAppStoreOverlayCarouselScroll, trackAppStoreOverlayEvent, trackBountyCarouselEmptyStateViewed, trackBountyVerticalScroll, trackQuestContentClicked, trackQuestContentQuestBarOrDockModeChange, trackQuestContentRenderingFailure, trackQuestEmbedFallbackViewed, trackQuestHomeCarouselScroll, trackQuestHomeOrbShopCarouselScroll, trackQuestHomeOrbShopCarouselViewed, trackQuestHomeSearchClosed, trackQuestHomeSearchEntered, trackQuestHomeSearchQuerySubmitted
 
-// Module 8441 (AnalyticsActions)
+// Module 9666 (AnalyticsActions)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6071 */;
-import QuestTypes from "QuestTypes" /* 6932 */;
-import QuestDataUtils from "QuestDataUtils" /* 8420 */;
-import SessionAdGenerator from "SessionAdGenerator" /* 8444 */;
-import utils_QuestUtils from "utils/QuestUtils" /* 8446 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 8448 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 8451 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
+import QuestTypes from "QuestTypes" /* 6055 */;
+import SessionAdGenerator from "SessionAdGenerator" /* 9669 */;
+import QuestDataUtils from "QuestDataUtils" /* 9671 */;
+import utils_QuestUtils from "utils/QuestUtils" /* 9672 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9674 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9677 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import DevToolsSettingsStore from "DevToolsSettingsStore" /* 8442 */;
-import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1362 */;
-import QuestStore from "QuestStore" /* 8433 */;
+import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9667 */;
+import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1363 */;
+import QuestStore from "QuestStore" /* 9626 */;
 import size from "module_2" /* 2 */;
 
 let _null, _null2, _null3;
 
 let tmp;
-const SessionHeartbeatScheduler = tmp(6853);
+const SessionHeartbeatScheduler = tmp(6018);
 function getCommonProperties(adContentId, sourceQuestContent, QUEST, shouldExtendSession) {
   let creative_type;
   obj = SessionAdGenerator;
@@ -53,22 +53,27 @@ function getCommonProperties(adContentId, sourceQuestContent, QUEST, shouldExten
   }
   return obj4;
 }
-function trackQuestEvent(questId) {
+function trackQuestEvent(sourceQuestContent) {
   let allApplicationIds;
   let event;
   let obj7;
   let properties;
+  let quest;
+  let questId;
   let shouldExtendSession;
   let tmp21Result;
   let trackGuildAndChannelMetadata;
-  ({ event, properties, trackGuildAndChannelMetadata, shouldExtendSession } = questId);
-  questId = questId.questId;
+  ({ event, properties, trackGuildAndChannelMetadata, shouldExtendSession } = sourceQuestContent);
+  ({ questId, quest } = sourceQuestContent);
   if (shouldExtendSession === undefined) {
     shouldExtendSession = false;
   }
-  const sourceQuestContent = questId.sourceQuestContent;
+  sourceQuestContent = sourceQuestContent.sourceQuestContent;
   const quests = QuestStore.quests;
-  const value = quests.get(questId);
+  let value = quests.get(questId);
+  if (value == null) {
+    value = quest;
+  }
   if (null != value) {
     const obj2 = { quest_id: value.id, quest_type: obj7.getQuestType(value.config), application_ids: allApplicationIds, quest_status: tmp21Result.getQuestStatus(value) };
     obj7 = utils_QuestUtils;
@@ -80,7 +85,7 @@ function trackQuestEvent(questId) {
     obj = {};
     const id = value.id;
     tmp21Result = AnalyticsTypes;
-    const merged = Object.assign(getCommonProperties(id, sourceQuestContent, tmp21(6936).AdCreativeType.QUEST, shouldExtendSession));
+    const merged = Object.assign(getCommonProperties(id, sourceQuestContent, tmp21(6059).AdCreativeType.QUEST, shouldExtendSession));
     const merged1 = Object.assign(obj2);
     const merged2 = Object.assign(properties);
     const preview = value.preview;
@@ -812,16 +817,32 @@ export function trackQuestHomeSearchQuerySubmitted(arg0) {
   track(QUEST_HOME_SEARCH_QUERY_SUBMITTED, obj2);
 }
 export function trackQuestContentQuestBarOrDockModeChange(arg0) {
+  let adMetadataSealed;
+  let adTrafficMetadataSealed;
   let mode;
+  let obj3;
   let prevMode;
   let questContent;
   let questId;
   let sourceQuestContent;
-  ({ questContent, sourceQuestContent, questId, mode, prevMode } = arg0);
+  ({ sourceQuestContent, questId } = arg0);
+  ({ questContent, mode, prevMode } = arg0);
   obj = AnalyticsTypes;
   const contentProperties = obj.getContentProperties(questContent);
-  const obj2 = { questId, event: AnalyticEvents.QUEST_BAR_MODE_CHANGED, properties: { content_id: contentProperties.content_id, content_name: contentProperties.content_name, mode, previous_mode: prevMode }, sourceQuestContent };
-  trackQuestEvent(obj2);
+  const obj2 = { questId, event: AnalyticEvents.QUEST_BAR_MODE_CHANGED, properties: obj3, sourceQuestContent };
+  obj3 = { content_id: contentProperties.content_id, content_name: contentProperties.content_name, mode, previous_mode: prevMode, metadata_sealed: adMetadataSealed, traffic_metadata_sealed: adTrafficMetadataSealed };
+  const obj4 = QuestDataUtils;
+  adMetadataSealed = obj4.getAdMetadataSealed(sourceQuestContent, questId);
+  const tmp4 = trackQuestEvent;
+  if (adMetadataSealed == null) {
+    adMetadataSealed = null;
+  }
+  const tmpResult = QuestDataUtils;
+  adTrafficMetadataSealed = tmpResult.getAdTrafficMetadataSealed(sourceQuestContent, questId);
+  if (adTrafficMetadataSealed == null) {
+    adTrafficMetadataSealed = null;
+  }
+  tmp4(obj2);
 }
 export function trackAdContentQuestBarOrDockModeChange(arg0) {
   let adContentId;

@@ -1,16 +1,16 @@
-// Module ID: 8240
-// Function ID: 8241
+// Module ID: 8237
+// Function ID: 8238
 // Name: ApplicationCommandAutocompleteStore
-// Dependencies: [8241, 1071, 1380, 2119, 6071, 504, 572, 2]
+// Dependencies: [8238, 1071, 1381, 2122, 5567, 504, 572, 2]
 
-// Module 8240 (ApplicationCommandAutocompleteStore)
+// Module 8237 (ApplicationCommandAutocompleteStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import Server from "Server" /* 2119 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6071 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8241 */;
-import PlatformUtils from "PlatformUtils" /* 1380 */;
+import Server from "Server" /* 2122 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5567 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8238 */;
+import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
 let set, set2;

@@ -1,8 +1,8 @@
-// Module ID: 6787
-// Function ID: 6788
+// Module ID: 6451
+// Function ID: 6452
 // Dependencies: [2]
 
-// Module 6787
+// Module 6451
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/wearable/butterfly_wings.png.js");

@@ -1,10 +1,10 @@
-// Module ID: 4967
-// Function ID: 4968
+// Module ID: 5052
+// Function ID: 5053
 // Name: SetUtils
 // Dependencies: [2]
 // Exports: areSetsEqual, toSetInplace
 
-// Module 4967 (SetUtils)
+// Module 5052 (SetUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/utils/SetUtils.tsx");

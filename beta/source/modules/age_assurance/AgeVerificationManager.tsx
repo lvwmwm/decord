@@ -1,30 +1,34 @@
-// Module ID: 19737
-// Function ID: 19738
+// Module ID: 20110
+// Function ID: 20111
 // Name: AgeVerificationManager
-// Dependencies: [7010, 4950, 6449, 5004, 1388, 1071, 3, 1093, 12654, 8141, 8303, 11773, 7533, 6883, 6840, 2]
+// Dependencies: [5, 8239, 5035, 6114, 5089, 1389, 1071, 3, 1093, 12489, 8178, 6009, 11499, 5016, 7563, 5834, 5847, 8271, 6503, 2]
 
-// Module 19737 (AgeVerificationManager)
+// Module 20110 (AgeVerificationManager)
 import LoggerDefault from "Logger" /* 3 */;
 import MessageEmbedTypes from "MessageEmbedTypes" /* 1093 */;
-import UserStore2 from "UserStore" /* 1388 */;
-import ChannelMessagesDefault from "ChannelMessages" /* 6840 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 6883 */;
-import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8141 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 8303 */;
-import AgeVerificationSystemNotificationUtils from "AgeVerificationSystemNotificationUtils" /* 12654 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 7010 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import MessageStore from "MessageStore" /* 6449 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
+import UserStore2 from "UserStore" /* 1389 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5016 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5834 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5847 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6009 */;
+import ChannelMessagesDefault from "ChannelMessages" /* 6503 */;
+import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8178 */;
+import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8271 */;
+import AgeVerificationSystemNotificationUtils from "AgeVerificationSystemNotificationUtils" /* 12489 */;
+import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8239 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import MessageStore from "MessageStore" /* 6114 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
 import size from "module_2" /* 2 */;
 
 const UserStore = UserStore2;
-let channel;
+let c4, c5, channel, closure_2;
 
 let c10;
-let c9;
+let unpackModuleId;
 function handleMessageCreate(channelId) {
   const message = MessageStore.getMessage(channelId.channelId, channelId.message.id);
   let type;
@@ -63,13 +67,82 @@ function handleMessageCreate(channelId) {
 }
 function handleLoadChannelMessages(channelId) {
   const obj = MessageActionCreatorsDefault;
-  const obj2 = { channelId, limit };
+  const obj2 = { channelId, limit: unpackModuleId };
   const messages = obj.fetchMessages(obj2);
 }
+let actions = function _handleReloadSettings() {
+  let obj = _asyncToGenerator(async (arg0, value) => {
+    if (c5 === 2) {
+      c5 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp3 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj2 = { value, done: true };
+        return obj2;
+      } else {
+        return { value: "JSON", done: null };
+      }
+    } else {
+      let c3;
+      try {
+        let closure_0;
+        c5 = 2;
+        if (0 === c4) {
+          if (arg0 === 1) {
+            c5 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c5 = 3;
+            const obj3 = { value, done: true };
+            return obj3;
+          } else {
+            let closure_1 = tmp;
+            closure_0 = tmp4;
+            c3 = 1;
+            const PreloadedUserSettingsActionCreators = UserSettingsProtoActionCreators.PreloadedUserSettingsActionCreators;
+            c4 = 2;
+            c5 = 1;
+            const obj4 = { value: PreloadedUserSettingsActionCreators.loadIfNecessary(true), done: false };
+            return obj4;
+          }
+        } else {
+          if (1 === c4) {
+            c3 = 0;
+            closure_0 = closure_2;
+            closure_129_12.warn("Error reloading settings", closure_0);
+          } else if (arg0 === 1) {
+            c5 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c3 = 0;
+            c5 = 3;
+            const obj = { value, done: true };
+            return obj;
+          } else {
+            c3 = 0;
+          }
+          c5 = 3;
+          return { value: "JSON", done: null };
+        }
+      } catch (tmp14) {
+        closure_2 = tmp14;
+        if (0 === c3) {
+          c5 = 3;
+          throw tmp14;
+        } else {
+          c4 = 1;
+        }
+      }
+    }
+  });
+  return obj(...arguments);
+};
 const transformUser = UserStore2.transformUser;
-({ ChannelTypes: c9, MAX_MESSAGES_PER_CHANNEL: c10 } = Constants);
+({ ChannelTypes: c10, MAX_MESSAGES_PER_CHANNEL: unpackModuleId } = Constants);
 let tmp3 = new LoggerDefault("AgeVerificationManager");
-let closure_11 = tmp3;
+let closure_12 = tmp3;
 class AgeVerificationManager extends AutomaticLifecycleManager {
   constructor() {
     const applyArgumentsResult = HermesBuiltin.applyArguments(this, new.target);
@@ -88,6 +161,9 @@ class AgeVerificationManager extends AutomaticLifecycleManager {
       tmp._previousAgeVerificationStatus = prop;
     };
     applyArgumentsResult.handleCurrentUserUpdate = function handleCurrentUserUpdate(user) {
+      function handleReloadSettings() {
+        return closure_1_15(...arguments);
+      }
       function handleLoadForumPosts(arg0) {
         channel = channel.getChannel(arg0);
         let type;
@@ -103,7 +179,7 @@ class AgeVerificationManager extends AutomaticLifecycleManager {
           tmp4 = type1 !== tmp3.GUILD_MEDIA;
         }
         if (!tmp4) {
-          const obj = closure_1_0(closure_1_2[11]);
+          const obj = closure_1_0(closure_1_2[12]);
           obj.preloadForumThreads(channel);
         }
       }
@@ -123,31 +199,35 @@ class AgeVerificationManager extends AutomaticLifecycleManager {
       }
       try {
         if (isAdultStatusResult) {
+          const obj3 = RegionalFeatureConfigUtils;
+          if (obj3.isSettingTeenByDefault(SettingsDefaultFeature.SettingsDefaultFeature.PROFILE_VISIBILITY_FRIENDS_ONLY)) {
+            handleReloadSettings();
+          }
           const arr = ChannelMessagesDefault;
           const item = arr.forEach((channelId) => {
             channelId = channelId.channelId;
-            const obj = closure_1_1(closure_1_2[14]);
+            const obj = closure_1_1(closure_1_2[18]);
             return obj.clear(channelId);
           });
           let channelId = SelectedChannelStore.getChannelId();
           if (null != channelId) {
             handleLoadChannelMessages(channelId);
             handleLoadForumPosts(channelId);
-            const currentSidebarChannelId = ChannelSectionStore.getCurrentSidebarChannelId(tmp15);
-            const tmp16 = handleLoadChannelMessages;
+            const currentSidebarChannelId = ChannelSectionStore.getCurrentSidebarChannelId(tmp20);
+            const tmp21 = handleLoadChannelMessages;
             if (null != currentSidebarChannelId) {
-              tmp16(currentSidebarChannelId);
+              tmp21(currentSidebarChannelId);
             }
           }
         }
         require._previousAgeVerificationStatus = prop;
-      } catch (tmp24) {
+      } catch (tmp29) {
         require._previousAgeVerificationStatus = prop;
-        throw tmp24;
+        throw tmp29;
       }
     };
-    let obj = { POST_CONNECTION_OPEN: applyArgumentsResult.handlePostConnectionOpen, CURRENT_USER_UPDATE: applyArgumentsResult.handleCurrentUserUpdate, MESSAGE_CREATE: handleMessageCreate };
-    applyArgumentsResult.actions = obj;
+    actions = { POST_CONNECTION_OPEN: applyArgumentsResult.handlePostConnectionOpen, CURRENT_USER_UPDATE: applyArgumentsResult.handleCurrentUserUpdate, MESSAGE_CREATE: handleMessageCreate };
+    applyArgumentsResult.actions = actions;
     return applyArgumentsResult;
   }
 }

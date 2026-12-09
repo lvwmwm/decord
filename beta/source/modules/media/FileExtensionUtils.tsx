@@ -1,11 +1,11 @@
-// Module ID: 7086
-// Function ID: 7087
+// Module ID: 6623
+// Function ID: 6624
 // Name: FileExtensionUtils
-// Dependencies: [1381, 2]
+// Dependencies: [1382, 2]
 // Exports: decideFileExtension, getExtensionFromContentType
 
-// Module 7086 (FileExtensionUtils)
-import URLUtilsDefault from "URLUtils" /* 1381 */;
+// Module 6623 (FileExtensionUtils)
+import URLUtilsDefault from "URLUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = { "image/avif": "avif", "image/gif": "gif", "image/heic": "heic", "image/jpeg": "jpg", "image/png": "png", "image/webp": "webp", "video/mp4": "mp4", "video/quicktime": "mov", "video/webm": "webm" };

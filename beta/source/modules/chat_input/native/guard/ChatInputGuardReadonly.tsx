@@ -1,23 +1,23 @@
-// Module ID: 13519
-// Function ID: 13520
+// Module ID: 13379
+// Function ID: 13380
 // Name: ChatInputGuardReadonly
-// Dependencies: [19, 4954, 4950, 5031, 5033, 6990, 5043, 1388, 13028, 1071, 21, 13303, 504, 1256, 1112, 5717, 6071, 1098, 11, 13499, 2]
+// Dependencies: [19, 5039, 5035, 5116, 5118, 5379, 5128, 1389, 12873, 1071, 21, 13161, 504, 1257, 1113, 5804, 5567, 1099, 11, 13360, 2]
 
-// Module 13519 (ChatInputGuardReadonly)
+// Module 13379 (ChatInputGuardReadonly)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import Fragment from "Fragment" /* 21 */;
-import router_utils from "router_utils" /* 1098 */;
-import GlobalUtils from "GlobalUtils" /* 1256 */;
-import ChannelRecord from "ChannelRecord" /* 4954 */;
-import GuildChannelStore2 from "GuildChannelStore" /* 5031 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6071 */;
-import ChatInputConstants from "ChatInputConstants" /* 13028 */;
+import router_utils from "router_utils" /* 1099 */;
+import GlobalUtils from "GlobalUtils" /* 1257 */;
+import ChannelRecord from "ChannelRecord" /* 5039 */;
+import GuildChannelStore2 from "GuildChannelStore" /* 5116 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
+import ChatInputConstants from "ChatInputConstants" /* 12873 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4950 */;
-import PermissionStore from "PermissionStore" /* 5033 */;
-import ReadStateStore from "ReadStateStore" /* 6990 */;
-import RelationshipStore from "RelationshipStore" /* 5043 */;
-import UserStore from "UserStore" /* 1388 */;
+import ChannelStore from "ChannelStore" /* 5035 */;
+import PermissionStore from "PermissionStore" /* 5118 */;
+import ReadStateStore from "ReadStateStore" /* 5379 */;
+import RelationshipStore from "RelationshipStore" /* 5128 */;
+import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

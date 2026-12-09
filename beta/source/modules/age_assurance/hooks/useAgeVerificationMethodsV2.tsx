@@ -1,50 +1,48 @@
-// Module ID: 7992
-// Function ID: 7993
+// Module ID: 8029
+// Function ID: 8030
 // Name: useAgeVerificationMethodsV2
-// Dependencies: [5, 32, 19, 6884, 7943, 7975, 572, 2]
+// Dependencies: [5, 32, 19, 5842, 8012, 2]
 // Exports: useAgeVerificationMethodsV2
 
-// Module 7992 (useAgeVerificationMethodsV2)
-import DispatcherDefault from "Dispatcher" /* 572 */;
+// Module 8029 (useAgeVerificationMethodsV2)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import react_mod from "react" /* 19 */;
-import AgeVerificationStore from "AgeVerificationStore" /* 6884 */;
+import react from "react" /* 19 */;
+import AgeVerificationStore from "AgeVerificationStore" /* 5842 */;
 import size from "module_2" /* 2 */;
 
-let c4, c5, c6;
+let c4, c6;
 
-let react = react_mod;
-let result = size.fileFinishedImporting("modules/age_assurance/hooks/useAgeVerificationMethodsV2.tsx");
+const result = size.fileFinishedImporting("modules/age_assurance/hooks/useAgeVerificationMethodsV2.tsx");
 
 export function useAgeVerificationMethodsV2() {
   let closure_3;
   let closure_4;
-  let closure_5;
   let first;
   let first1;
   let items1;
   let tmp2;
   let tmp4;
   let tmp6;
-  const f92782 = () => callback.methodsV2OutageBannerMessage;
+  const f93793 = () => closure_5.methodsV2OutageBannerMessage;
   const tmp = _slicedToArray(react.useState(() => {
-    let methodsV2 = callback.methodsV2;
+    let methodsV2 = closure_5.methodsV2;
     if (methodsV2 == null) {
       methodsV2 = [];
     }
     return methodsV2;
   }), 2);
   [tmp2, require] = tmp;
-  const tmp3 = _slicedToArray(react.useState(() => callback.methodsV2FooterMessage), 2);
-  [tmp4, importDefault] = tmp3;
-  [tmp6, dependencyMap] = _slicedToArray(react.useState(f92782), 2);
-  const tmp5 = _slicedToArray(react.useState(f92782), 2);
-  [first, _asyncToGenerator] = react.useState(() => null == callback.methodsV2);
-  [first1, _slicedToArray] = react.useState(false);
-  react = react.useRef(true);
+  const tmp3 = _slicedToArray(react.useState(() => closure_5.methodsV2FooterMessage), 2);
+  [tmp4, dependencyMap] = tmp3;
+  [tmp6, _asyncToGenerator] = _slicedToArray(react.useState(f93793), 2);
+  const tmp5 = _slicedToArray(react.useState(f93793), 2);
+  [first, _slicedToArray] = react.useState(() => null == closure_5.methodsV2);
+  [first1, react] = react.useState(false);
+  let closure_5 = react.useRef(true);
   const useCallback = react.useCallback;
   let closure_0 = _asyncToGenerator(async (arg0, value) => {
+    let c5;
     let closure_2;
     let v0;
     closure_0 = arg0;
@@ -55,8 +53,8 @@ export function useAgeVerificationMethodsV2() {
       if (arg0 === 1) {
         throw value;
       } else if (arg0 === 2) {
-        const obj3 = { value, done: true };
-        return obj3;
+        const obj2 = { value, done: true };
+        return obj2;
       } else {
         return { value: "JSON", done: null };
       }
@@ -64,7 +62,7 @@ export function useAgeVerificationMethodsV2() {
       try {
         let current;
         c6 = 2;
-        if (0 === c5) {
+        if (0 === methodsV2) {
           if (arg0 === 1) {
             c6 = 3;
             throw value;
@@ -81,77 +79,51 @@ export function useAgeVerificationMethodsV2() {
                 closure_0(methodsV2);
                 current(current.methodsV2FooterMessage);
                 tmp(current.methodsV2OutageBannerMessage);
-                current = tmp66(false);
+                current = tmp53(false);
                 c4(false);
                 c6 = 3;
                 const obj5 = { value: undefined, done: true };
                 return obj5;
               }
             }
-            tmp66(true);
+            tmp53(true);
             c4(false);
             c4 = 2;
-            const obj6 = closure_0(dependencyMap[4]);
-            const result = obj6.isCurrentUserSuspended();
-            current = closure_0(dependencyMap[5]);
-            if (result) {
-              current = current.fetchAgeVerificationMethodsV2SuspendedUser();
-              c5 = 4;
-              c6 = 1;
-              const obj7 = { value: current, done: false };
-              return obj7;
-            } else {
-              c5 = 3;
-              c6 = 1;
-              const obj8 = { value: current.fetchAgeVerificationMethodsV2(), done: false };
-              return obj8;
-            }
+            const obj3 = closure_0(dependencyMap[4]);
+            current = obj3.getAgeVerificationMethodsV2();
+            methodsV2 = 3;
+            c6 = 1;
+            const obj6 = { value: current, done: false };
+            return obj6;
           }
-        } else if (1 === c5) {
+        } else if (1 === methodsV2) {
           c4 = 0;
-          current = c5.current;
-          const tmp44 = tmp66;
+          current = methodsV2.current;
+          const tmp33 = tmp53;
           if (current) {
-            current = tmp66(false);
+            current = tmp53(false);
           }
-          throw tmp44;
+          throw tmp33;
         } else {
-          if (2 === c5) {
+          if (2 === methodsV2) {
             c4 = 1;
-            if (c5.current) {
+            if (methodsV2.current) {
               c4(true);
             }
-          } else {
-            if (3 === c5) {
-              if (arg0 === 1) {
-                c6 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c4 = 0;
-                if (c5.current) {
-                  tmp66(false);
-                }
-                c6 = 3;
-                const obj9 = { value, done: true };
-                return obj9;
-              }
-            } else if (arg0 === 1) {
-              c6 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c4 = 0;
-              if (c5.current) {
-                tmp66(false);
-              }
-              c6 = 3;
-              const obj = { value, done: true };
-              return obj;
+          } else if (arg0 === 1) {
+            c6 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 0;
+            if (methodsV2.current) {
+              tmp53(false);
             }
+            c6 = 3;
+            const obj = { value, done: true };
+            return obj;
+          } else {
             closure_0 = value;
-            const obj10 = { type: "AGE_VERIFICATION_METHODS_V2_LOAD_SUCCESS", methods: closure_0.methods, footerMessage: closure_0.footerMessage, outageBannerMessage: closure_0.outageBannerMessage };
-            const obj2 = DispatcherDefault;
-            current = obj2.dispatch(obj10);
-            if (c5.current) {
+            if (methodsV2.current) {
               closure_0(closure_0.methods);
               current(closure_0.footerMessage);
               current = tmp;
@@ -160,20 +132,20 @@ export function useAgeVerificationMethodsV2() {
             c4 = 1;
           }
           c4 = 0;
-          if (c5.current) {
-            tmp66(false);
+          if (methodsV2.current) {
+            tmp53(false);
           }
           c6 = 3;
           return { value: "JSON", done: null };
         }
-      } catch (tmp66) {
+      } catch (tmp53) {
         if (0 === c4) {
           c6 = 3;
-          throw tmp66;
-        } else if (1 === tmp68) {
-          c5 = 1;
+          throw tmp53;
+        } else if (1 === tmp55) {
+          methodsV2 = 1;
         } else {
-          c5 = 2;
+          methodsV2 = 2;
         }
       }
     }
