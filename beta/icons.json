@@ -8000,6 +8000,20 @@
         "width": 24,
         "height": 24
     },
+    "SoundboardNewIcon-primary": {
+        "file": "app/design/components/Icon/native/redesign/generated/images/SoundboardNewIcon-primary.png",
+        "hash": "341401c9f234b8aff9bd7d65825d3b0f",
+        "scales": [],
+        "width": 24,
+        "height": 24
+    },
+    "SoundboardNewIcon-secondary": {
+        "file": "app/design/components/Icon/native/redesign/generated/images/SoundboardNewIcon-secondary.png",
+        "hash": "0c80e190da09dbb25fd3ac991f01fe49",
+        "scales": [],
+        "width": 24,
+        "height": 24
+    },
     "SoundboardSlashIcon": {
         "file": "app/design/components/Icon/native/redesign/generated/images/SoundboardSlashIcon.png",
         "hash": "7f6039bf3e89b748bf345decabdfb1bd",
