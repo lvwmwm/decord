@@ -1,27 +1,27 @@
-// Module ID: 17678
-// Function ID: 17679
+// Module ID: 17680
+// Function ID: 17681
 // Name: IntlTestingSettingsPage
-// Dependencies: [32, 5, 19, 17, 2196, 2195, 21, 5186, 575, 6889, 1113, 5576, 6892, 504, 2174, 6891, 6800, 1153, 5707, 5708, 17679, 17711, 2]
+// Dependencies: [32, 5, 19, 17, 2196, 2195, 21, 5188, 575, 6891, 1113, 5578, 6894, 504, 2174, 6893, 6802, 1153, 5709, 5710, 17681, 17713, 2]
 // Exports: default
 
-// Module 17678 (IntlTestingSettingsPage)
+// Module 17680 (IntlTestingSettingsPage)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
 import _mod1153 from "module_1153" /* 1153 */;
 import _modDef2174 from "module_2174" /* 2174 */;
 import IntlLoaderStore from "IntlLoaderStore" /* 2196 */;
-import TableRow6 from "TableRow" /* 6800 */;
-import TableRowGroup2 from "TableRowGroup" /* 6891 */;
-import _modDef17679 from "module_17679" /* 17679 */;
-import _modDef17711 from "module_17711" /* 17711 */;
+import TableRow6 from "TableRow" /* 6802 */;
+import TableRowGroup2 from "TableRowGroup" /* 6893 */;
+import _modDef17681 from "module_17681" /* 17681 */;
+import _modDef17713 from "module_17713" /* 17713 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import LocaleStore from "LocaleStore" /* 2195 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -188,19 +188,19 @@ export default function IntlTestingSettingsPage() {
   obj2 = { spacing: 24, style: tmp.container, children: items };
   Stack = require("Stack/Stack").Stack;
   items = [closure_10(LocaleInfo, {}), closure_10(TestLocaleSelector, {}), , , , , , ];
-  const obj3 = { variant: "body-md/normal", children: intl.format(_modDef17679.HMvEC5, {}) };
+  const obj3 = { variant: "body-md/normal", children: intl.format(_modDef17681.HMvEC5, {}) };
   const Text = require("Text/Text").Text;
   intl = require("intl").intl;
   items[2] = closure_10(Text, obj3);
-  const obj4 = { variant: "body-md/normal", children: intl2.format(_modDef17711.swfLzV, {}) };
+  const obj4 = { variant: "body-md/normal", children: intl2.format(_modDef17713.swfLzV, {}) };
   const Text2 = require("Text/Text").Text;
   intl2 = require("intl").intl;
   items[3] = closure_10(Text2, obj4);
-  const obj5 = { variant: "body-md/normal", children: intl3.format(_modDef17679.rmps8y, {}) };
+  const obj5 = { variant: "body-md/normal", children: intl3.format(_modDef17681.rmps8y, {}) };
   const Text3 = require("Text/Text").Text;
   intl3 = require("intl").intl;
   items[4] = closure_10(Text3, obj5);
-  const obj6 = { variant: "body-md/normal", children: intl4.format(_modDef17679.uczI4g, obj7) };
+  const obj6 = { variant: "body-md/normal", children: intl4.format(_modDef17681.uczI4g, obj7) };
   const Text4 = require("Text/Text").Text;
   intl4 = require("intl").intl;
   obj7 = {
@@ -209,11 +209,11 @@ export default function IntlTestingSettingsPage() {
     }
   };
   items[5] = closure_10(Text4, obj6);
-  const obj8 = { variant: "body-md/normal", children: intl5.format(_modDef17679.rdfRyh, {}) };
+  const obj8 = { variant: "body-md/normal", children: intl5.format(_modDef17681.rdfRyh, {}) };
   const Text5 = require("Text/Text").Text;
   intl5 = require("intl").intl;
   items[6] = closure_10(Text5, obj8);
-  const obj9 = { variant: "body-md/normal", children: intl6.format(_modDef17679.XOdbAy, obj10) };
+  const obj9 = { variant: "body-md/normal", children: intl6.format(_modDef17681.XOdbAy, obj10) };
   const Text6 = require("Text/Text").Text;
   intl6 = require("intl").intl;
   obj10 = {

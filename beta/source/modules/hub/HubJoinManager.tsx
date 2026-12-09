@@ -1,13 +1,13 @@
-// Module ID: 13712
-// Function ID: 13713
+// Module ID: 13714
+// Function ID: 13715
 // Name: HubJoinManager
-// Dependencies: [5057, 1071, 2126, 572, 8936, 2]
+// Dependencies: [5059, 1071, 2126, 572, 8938, 2]
 
-// Module 13712 (HubJoinManager)
+// Module 13714 (HubJoinManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import transitionToGuild from "transitionToGuild" /* 8936 */;
-import GuildStore from "GuildStore" /* 5057 */;
+import transitionToGuild from "transitionToGuild" /* 8938 */;
+import GuildStore from "GuildStore" /* 5059 */;
 import LifecycleManager from "LifecycleManager" /* 2126 */;
 import size from "module_2" /* 2 */;
 

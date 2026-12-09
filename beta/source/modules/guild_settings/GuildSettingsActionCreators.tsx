@@ -1,22 +1,22 @@
-// Module ID: 9175
-// Function ID: 9176
+// Module ID: 9177
+// Function ID: 9178
 // Name: GuildSettingsActionCreators
-// Dependencies: [5, 5091, 5119, 502, 5098, 5057, 9176, 1071, 3, 572, 1287, 7971, 9182, 6559, 7300, 5860, 1266, 5194, 1113, 1099, 6610, 2]
+// Dependencies: [5, 5093, 5121, 502, 5100, 5059, 9178, 1071, 3, 572, 1287, 7973, 9184, 6561, 7302, 5862, 1266, 5196, 1113, 1099, 6612, 2]
 
-// Module 9175 (GuildSettingsActionCreators)
+// Module 9177 (GuildSettingsActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5860 */;
-import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 7971 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5862 */;
+import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 7973 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
-import ImpersonateStore from "ImpersonateStore" /* 5091 */;
-import LurkingStore from "LurkingStore" /* 5119 */;
+import ImpersonateStore from "ImpersonateStore" /* 5093 */;
+import LurkingStore from "LurkingStore" /* 5121 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5098 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9176 */;
+import GuildMemberStore from "GuildMemberStore" /* 5100 */;
+import GuildStore from "GuildStore" /* 5059 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9178 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -291,7 +291,7 @@ let obj = {
     const obj5 = obj(572);
     obj5.dispatch({ type: "GUILD_SETTINGS_SUBMIT" });
     const pendingOriginalMd5s = GuildSettingsStore.getPendingOriginalMd5s();
-    const obj6 = obj(6559);
+    const obj6 = obj(6561);
     const obj7 = { [closure_0(closure_2[14]).SafetyScannedUploadSurface.GUILD_ICON]: pendingOriginalMd5s.icon, [closure_0(closure_2[14]).SafetyScannedUploadSurface.GUILD_BANNER]: pendingOriginalMd5s.banner, [closure_0(closure_2[14]).SafetyScannedUploadSurface.GUILD_INVITE_SPLASH]: pendingOriginalMd5s.splash, [closure_0(closure_2[14]).SafetyScannedUploadSurface.GUILD_DISCOVERY_SPLASH]: pendingOriginalMd5s.discoverySplash };
     const headersForMd5 = obj6.buildHeadersForMd5(obj7);
     const HTTP = require("HTTPUtils").HTTP;

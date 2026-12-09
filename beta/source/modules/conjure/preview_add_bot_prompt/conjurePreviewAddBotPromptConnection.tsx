@@ -1,15 +1,15 @@
-// Module ID: 15080
-// Function ID: 15081
+// Module ID: 15082
+// Function ID: 15083
 // Name: conjurePreviewAddBotPromptConnection
-// Dependencies: [5, 5370, 7798, 572, 7756, 7761, 2]
+// Dependencies: [5, 5372, 7800, 572, 7758, 7763, 2]
 
-// Module 15080 (conjurePreviewAddBotPromptConnection)
+// Module 15082 (conjurePreviewAddBotPromptConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7756 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7761 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7798 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7758 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7763 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7800 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5372 */;
 import size from "module_2" /* 2 */;
 
 let closure_2, closure_3, set;
@@ -26,7 +26,7 @@ function conjurePreviewBotAdded(arg0) {
     const obj = conjureBotPermissions;
     const tmp4 = require;
     if (obj.approvesConjureProjectPermissions(integrationStatus)) {
-      const tmp4Result = tmp4(7798);
+      const tmp4Result = tmp4(7800);
       tmp6 = null == tmp4Result.conjurePendingBotPermissions(integrationStatus);
     } else {
       tmp6 = true !== integrationStatus.bot_permissions_changed;
@@ -162,7 +162,7 @@ previewAddBotPromptFrameHandlers = {
         const obj = conjureBotPermissions;
         const tmp8 = require;
         if (obj.approvesConjureProjectPermissions(integrationStatus)) {
-          const tmp8Result = tmp8(7798);
+          const tmp8Result = tmp8(7800);
           tmp10 = null == tmp8Result.conjurePendingBotPermissions(integrationStatus);
         } else {
           tmp10 = true !== integrationStatus.bot_permissions_changed;

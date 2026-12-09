@@ -1,16 +1,16 @@
-// Module ID: 8413
-// Function ID: 8414
+// Module ID: 8415
+// Function ID: 8416
 // Name: canReactToMessage
-// Dependencies: [5098, 6022, 5118, 1389, 1071, 8414, 1407, 5105, 504, 2]
+// Dependencies: [5100, 6024, 5120, 1389, 1071, 8416, 1407, 5107, 504, 2]
 // Exports: canReactToMessage, useCanReactToMessage
 
-// Module 8413 (canReactToMessage)
+// Module 8415 (canReactToMessage)
 import FlagUtils from "FlagUtils" /* 1407 */;
-import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5105 */;
-import canAddNewReactionsDefault from "canAddNewReactions" /* 8414 */;
-import GuildMemberStore from "GuildMemberStore" /* 5098 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6022 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
+import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5107 */;
+import canAddNewReactionsDefault from "canAddNewReactions" /* 8416 */;
+import GuildMemberStore from "GuildMemberStore" /* 5100 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6024 */;
+import PermissionStore from "PermissionStore" /* 5120 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

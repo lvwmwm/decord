@@ -1,19 +1,19 @@
-// Module ID: 11077
-// Function ID: 11078
+// Module ID: 11079
+// Function ID: 11080
 // Name: ExpressionGuildDetails
-// Dependencies: [19, 17, 6652, 21, 5186, 575, 6651, 1416, 5904, 5708, 1113, 6809, 11076, 6655, 1188, 2]
+// Dependencies: [19, 17, 6654, 21, 5188, 575, 6653, 1416, 5906, 5710, 1113, 6811, 11078, 6657, 1188, 2]
 
-// Module 11077 (ExpressionGuildDetails)
+// Module 11079 (ExpressionGuildDetails)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import GuildIconDefault from "GuildIcon" /* 6651 */;
-import ExpressionSourceRecord from "ExpressionSourceRecord" /* 6652 */;
-import guild_GuildUtils from "guild/GuildUtils" /* 11076 */;
+import FastImageDefault from "FastImage" /* 5906 */;
+import GuildIconDefault from "GuildIcon" /* 6653 */;
+import ExpressionSourceRecord from "ExpressionSourceRecord" /* 6654 */;
+import guild_GuildUtils from "guild/GuildUtils" /* 11078 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -23,7 +23,7 @@ let obj2;
 let size;
 let size1;
 let tmp10;
-const GuildBadgeDefault = tmp10(6655);
+const GuildBadgeDefault = tmp10(6657);
 const View = react_native.View;
 const React3 = ExpressionSourceRecord.ExpressionSourceGuildRecord;
 ({ jsx: hasOwnProperty, Fragment: metroRequire, jsxs: metroImportDefault } = Fragment);
@@ -68,7 +68,7 @@ class ExpressionGuildDetails {
       }
       const obj5 = { style: tmp.guildDetailsContainer, children: null };
       const obj6 = { variant: "body-sm/medium", color: "text-default", children: title };
-      const items = [tmp12(guild(5708).Text, obj6), ];
+      const items = [tmp12(guild(5710).Text, obj6), ];
       const obj7 = { style: tmp.guildDetailsContent, children: null };
       const items1 = [tmp7, ];
       const obj8 = { style: tmp.guildNameAndOnlineMembers, children: null };
@@ -77,14 +77,14 @@ class ExpressionGuildDetails {
       const tmp10Result = GuildBadgeDefault;
       items2 = [tmp12(tmp10Result, obj10), ];
       const obj11 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: guild.name };
-      items2[1] = tmp12(guild(5708).Text, obj11);
+      items2[1] = tmp12(guild(5710).Text, obj11);
       const items3 = [closure_7(View, obj9), ];
       const obj12 = { style: tmp.guildDescriptionSection, children: null };
       if (isDiscoverableResult) {
         let tmp9Result1;
         if (null != fromGuildType.presenceCount) {
           const obj13 = { variant: "body-xs/medium", color: "text-default", children: intl2.format(guild(1113).t["LC+S+m"], obj14) };
-          const Text2 = tmp16(5708).Text;
+          const Text2 = tmp16(5710).Text;
           intl2 = tmp16(1113).intl;
           obj14 = { membersOnline: fromGuildType.presenceCount };
           const items4 = [tmp9(Text2, obj13), , ];
@@ -102,9 +102,9 @@ class ExpressionGuildDetails {
                           },
                 children: tmp9(Text3, obj17)
               };
-              const PressableOpacity = tmp16(6809).PressableOpacity;
+              const PressableOpacity = tmp16(6811).PressableOpacity;
               obj17 = { variant: "body-xs/medium", color: "text-default", children: intl3.string(guild(1113).t.riu2R5) };
-              Text3 = tmp16(5708).Text;
+              Text3 = tmp16(5710).Text;
               intl3 = tmp16(1113).intl;
               tmp9Result = tmp9(PressableOpacity, obj16);
             }
@@ -113,7 +113,7 @@ class ExpressionGuildDetails {
             tmp9Result1 = tmp14(tmp20, obj18);
           }
           const obj19 = { variant: "body-xs/medium", color: "text-default", children: intl4.string(guild(1113).t.inyJqO) };
-          const Text4 = tmp16(5708).Text;
+          const Text4 = tmp16(5710).Text;
           intl4 = tmp16(1113).intl;
           tmp9Result = tmp9(Text4, obj19);
         }
@@ -127,11 +127,11 @@ class ExpressionGuildDetails {
         return closure_7(View, obj5);
       }
       const obj20 = { variant: "body-xs/medium", color: "text-default", children: intl.string(guild(1113).t.H29mx4) };
-      const Text = tmp16(5708).Text;
+      const Text = tmp16(5710).Text;
       intl = tmp16(1113).intl;
       tmp9Result1 = tmp9(Text, obj20);
     }
-    const obj21 = { style: tmp.guildIcon, guild: fromGuildType, size: guild(6651).GuildIconSizes.XLARGE, animate: true };
+    const obj21 = { style: tmp.guildIcon, guild: fromGuildType, size: guild(6653).GuildIconSizes.XLARGE, animate: true };
     const tmp13 = GuildIconDefault;
     tmp7 = closure_5(tmp13, obj21);
     tmp9 = closure_5;

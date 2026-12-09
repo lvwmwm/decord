@@ -1,21 +1,21 @@
-// Module ID: 16007
-// Function ID: 16008
+// Module ID: 16009
+// Function ID: 16010
 // Name: Avatar
-// Dependencies: [19, 17, 1071, 1189, 21, 5186, 575, 15432, 15996, 15997, 8766, 8637, 16008, 8765, 15998, 5724, 14217, 14218, 2]
+// Dependencies: [19, 17, 1071, 1189, 21, 5188, 575, 15434, 15998, 15999, 8768, 8639, 16010, 8767, 16000, 5726, 14219, 14220, 2]
 
-// Module 16007 (Avatar)
+// Module 16009 (Avatar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import avatar_decorations_AvatarDecorationUtils from "avatar_decorations/AvatarDecorationUtils" /* 8637 */;
-import ClipView from "ClipView" /* 8766 */;
-import CutoutableAvatarImage from "CutoutableAvatarImage" /* 15432 */;
-import Status_StatusUtils from "Status/StatusUtils" /* 15996 */;
-import getStatusContainerStyleDefault from "getStatusContainerStyle" /* 15997 */;
+import avatar_decorations_AvatarDecorationUtils from "avatar_decorations/AvatarDecorationUtils" /* 8639 */;
+import ClipView from "ClipView" /* 8768 */;
+import CutoutableAvatarImage from "CutoutableAvatarImage" /* 15434 */;
+import Status_StatusUtils from "Status/StatusUtils" /* 15998 */;
+import getStatusContainerStyleDefault from "getStatusContainerStyle" /* 15999 */;
 import react from "react" /* 19 */;
 import StatusConstants from "StatusConstants" /* 1189 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 let c9;

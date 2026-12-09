@@ -1,25 +1,25 @@
-// Module ID: 19774
-// Function ID: 19775
+// Module ID: 19783
+// Function ID: 19784
 // Name: useMainViewTooltipActionSheetEligibilityMap
-// Dependencies: [32, 1248, 6005, 19734, 9559, 1233, 5029, 7614, 1391, 1081, 1088, 504, 19775, 1630, 8552, 19776, 8548, 6000, 19777, 10345, 9563, 17777, 10424, 10429, 5218, 5019, 19778, 19779, 19732, 19780, 17400, 19781, 19768, 7617, 7616, 2]
+// Dependencies: [32, 1248, 6007, 19743, 9561, 1233, 5031, 7616, 1391, 1081, 1088, 504, 19784, 1630, 8554, 19785, 8550, 6002, 19786, 10347, 9565, 17779, 10426, 10431, 5220, 5021, 19787, 19788, 19741, 19789, 17402, 19790, 19777, 7619, 7618, 2]
 // Exports: useMainViewTooltipActionSheetMap
 
-// Module 19774 (useMainViewTooltipActionSheetEligibilityMap)
+// Module 19783 (useMainViewTooltipActionSheetEligibilityMap)
 import get_initialized from "get initialized" /* 504 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import ApplicationAccountLinkingConstants from "ApplicationAccountLinkingConstants" /* 7614 */;
-import MainViewTooltipActionSheetsDisabledExperimentDefault from "MainViewTooltipActionSheetsDisabledExperiment" /* 19775 */;
-import RecurringReferralReminderExperiment2 from "RecurringReferralReminderExperiment" /* 19776 */;
-import useGiftingPromotionAssetsReadyDefault from "useGiftingPromotionAssetsReady" /* 19778 */;
-import useLaunchAccountLinkingCampaignDefault from "useLaunchAccountLinkingCampaign" /* 19780 */;
+import ApplicationAccountLinkingConstants from "ApplicationAccountLinkingConstants" /* 7616 */;
+import MainViewTooltipActionSheetsDisabledExperimentDefault from "MainViewTooltipActionSheetsDisabledExperiment" /* 19784 */;
+import RecurringReferralReminderExperiment2 from "RecurringReferralReminderExperiment" /* 19785 */;
+import useGiftingPromotionAssetsReadyDefault from "useGiftingPromotionAssetsReady" /* 19787 */;
+import useLaunchAccountLinkingCampaignDefault from "useLaunchAccountLinkingCampaign" /* 19789 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
-import ReferralTrialStore from "ReferralTrialStore" /* 6005 */;
-import GooglePlayPriceChangeStore from "GooglePlayPriceChangeStore" /* 19734 */;
-import PromotionsStore from "PromotionsStore" /* 9559 */;
+import ReferralTrialStore from "ReferralTrialStore" /* 6007 */;
+import GooglePlayPriceChangeStore from "GooglePlayPriceChangeStore" /* 19743 */;
+import PromotionsStore from "PromotionsStore" /* 9561 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 5029 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 5031 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;
 
@@ -29,24 +29,24 @@ let PREMIUM_TIER_2_LIKELIHOOD_TRIAL_ID;
 let PREMIUM_TIER_2_REACTIVATION_TRIAL_ID;
 let tmp;
 const MetaQuestUtils = tmp(1630);
-const dismissible_content = tmp(5019);
-const DismissibleContentUnsafeUtils = tmp(5218);
-const usePremiumTrialOffer = tmp(6000);
-const useGetOrFetchApplications = tmp(7616);
-const useAuthorizedAppsToken = tmp(7617);
-const useIsEligibleSenderForReferralProgram = tmp(8548);
-const usePremiumDiscountOffer = tmp(8552);
-const MarketingSurfaceType = tmp(9563);
-const usePromotionMarketingSurface = tmp(10345);
-const GiftPromotionReminderExperiment2 = tmp(10424);
-const GiftingBadgesUtils = tmp(10429);
-const CustomTypingIndicatorNewPresetsExperiment = tmp(17400);
-const MobileBottomSheetCopy = tmp(17777);
-const RobloxConnectionCoachmark = tmp(19732);
-const bloonsTDBattlesUpsellExperiment2 = tmp(19768);
-const PremiumTrialOfferActionSheetKillSwitchExperiment2 = tmp(19777);
-const useNitroFileUploadMarketingEligible = tmp(19779);
-const useHexagonCampaignExpirySheetEligibility = tmp(19781);
+const dismissible_content = tmp(5021);
+const DismissibleContentUnsafeUtils = tmp(5220);
+const usePremiumTrialOffer = tmp(6002);
+const useGetOrFetchApplications = tmp(7618);
+const useAuthorizedAppsToken = tmp(7619);
+const useIsEligibleSenderForReferralProgram = tmp(8550);
+const usePremiumDiscountOffer = tmp(8554);
+const MarketingSurfaceType = tmp(9565);
+const usePromotionMarketingSurface = tmp(10347);
+const GiftPromotionReminderExperiment2 = tmp(10426);
+const GiftingBadgesUtils = tmp(10431);
+const CustomTypingIndicatorNewPresetsExperiment = tmp(17402);
+const MobileBottomSheetCopy = tmp(17779);
+const RobloxConnectionCoachmark = tmp(19741);
+const bloonsTDBattlesUpsellExperiment2 = tmp(19777);
+const PremiumTrialOfferActionSheetKillSwitchExperiment2 = tmp(19786);
+const useNitroFileUploadMarketingEligible = tmp(19788);
+const useHexagonCampaignExpirySheetEligibility = tmp(19790);
 let closure_10 = ApplicationAccountLinkingConstants.ApplicationAccountLinkingConstants;
 ({ PREMIUM_TIER_0_LIKELIHOOD_TRIAL_ID, PREMIUM_TIER_2_HFU_TWO_WEEK_TRIAL_ID, PREMIUM_TIER_2_LIKELIHOOD_TRIAL_ID, PREMIUM_TIER_2_REACTIVATION_TRIAL_ID } = PremiumConstants);
 const UserSettingsTypes = UserSettingsConstants.UserSettingsTypes;
@@ -92,12 +92,12 @@ export function useMainViewTooltipActionSheetMap() {
   let tmp8;
   let tmp9;
   let token;
-  const f119924 = () => {
+  const f120046 = () => {
     const items = [, ];
     ({ shouldShowGooglePlayPriceChange: arr[0], priceChangeRecord: arr[1] } = GooglePlayPriceChangeStore);
     return items;
   };
-  const f119926 = () => {
+  const f120048 = () => {
     const items = [ReferralTrialStore.getReferralsRemaining({ bypassFetch: true }), ReferralTrialStore.getRecurringReminderStateId()];
     return items;
   };
@@ -122,8 +122,8 @@ export function useMainViewTooltipActionSheetMap() {
   }
   const items2 = [GooglePlayPriceChangeStore];
   const tmpResult22 = get_initialized;
-  [tmp8, tmp9] = tmpResult22.useStateFromStoresArray(items2, f119924);
-  _slicedToArray(tmpResult22.useStateFromStoresArray(items2, f119924), 2);
+  [tmp8, tmp9] = tmpResult22.useStateFromStoresArray(items2, f120046);
+  _slicedToArray(tmpResult22.useStateFromStoresArray(items2, f120046), 2);
   const tmpResult23 = usePremiumDiscountOffer;
   const premiumDiscountOffer = tmpResult23.usePremiumDiscountOffer();
   const items3 = [ApexExperimentStore];
@@ -137,8 +137,8 @@ export function useMainViewTooltipActionSheetMap() {
   const isEligibleSenderForReferralProgram = tmpResult25.useIsEligibleSenderForReferralProgram(!stateFromStores2);
   const items4 = [ReferralTrialStore];
   const tmpResult26 = get_initialized;
-  [tmp14, tmp15] = tmpResult26.useStateFromStoresArray(items4, f119926);
-  _slicedToArray(tmpResult26.useStateFromStoresArray(items4, f119926), 2);
+  [tmp14, tmp15] = tmpResult26.useStateFromStoresArray(items4, f120048);
+  _slicedToArray(tmpResult26.useStateFromStoresArray(items4, f120048), 2);
   const tmpResult27 = usePremiumTrialOffer;
   const premiumTrialOffer = tmpResult27.usePremiumTrialOffer();
   const PremiumTrialOfferActionSheetKillSwitchExperiment = PremiumTrialOfferActionSheetKillSwitchExperiment2.PremiumTrialOfferActionSheetKillSwitchExperiment;

@@ -1,25 +1,25 @@
-// Module ID: 19378
-// Function ID: 19379
+// Module ID: 19387
+// Function ID: 19388
 // Name: SearchFilterSuggestions
-// Dependencies: [32, 19, 17, 9034, 21, 5186, 575, 19379, 6800, 5708, 1658, 5719, 5725, 5247, 1711, 19373, 19382, 13212, 2]
+// Dependencies: [32, 19, 17, 9036, 21, 5188, 575, 19388, 6802, 5710, 1658, 5721, 5727, 5249, 1711, 19382, 19391, 13214, 2]
 
-// Module 19378 (SearchFilterSuggestions)
+// Module 19387 (SearchFilterSuggestions)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 5247 */;
-import TrackingConstants from "TrackingConstants" /* 9034 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13212 */;
-import SearchFilterUtils from "SearchFilterUtils" /* 19379 */;
+import native from "native" /* 5249 */;
+import TrackingConstants from "TrackingConstants" /* 9036 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13214 */;
+import SearchFilterUtils from "SearchFilterUtils" /* 19388 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, set, token;
 
 let obj2;
-const f118696 = (text) => text.text;
+const f118817 = (text) => text.text;
 function SearchFilterPrefixRow(text) {
   text = text.text;
   const require = text;
@@ -50,7 +50,7 @@ function SearchFilterPrefixRow(text) {
   return <TableRow icon={memo} onPress={callback} label={null} subLabel={memo1} />;
 }
 function getSuggestionsKey(arr) {
-  const mapped = arr.map(f118696);
+  const mapped = arr.map(f118817);
   return mapped.join(" ");
 }
 function AnimatedEnterExitContainer(state) {
@@ -73,12 +73,12 @@ function AnimatedEnterExitContainer(state) {
   const tmp3 = state(1658);
   let items = [closure_12, , , , , , , , ];
   const useAnimatedStyle = tmp3.useAnimatedStyle;
-  items[1] = state(5719).withSpring;
+  items[1] = state(5721).withSpring;
   items[2] = sharedValue;
-  items[3] = state(5725).springStandard;
+  items[3] = state(5727).springStandard;
   items[4] = closure_11;
   items[5] = state;
-  items[6] = state(5247).TransitionStates;
+  items[6] = state(5249).TransitionStates;
   items[7] = state(1711).scheduleOnRN;
   items[8] = cleanUp;
   let c0;
@@ -183,12 +183,12 @@ const memoResult = react.memo(function SearchFilterSuggestions(searchContext) {
   let tmp = memo();
   dependencyMap = tmp;
   let tmp2 = searchContext;
-  let obj = searchContext(19373);
+  let obj = searchContext(19382);
   const searchSuggestionsContext = obj.useSearchSuggestionsContext();
   const suggestionsRef = searchSuggestionsContext.suggestionsRef;
   const suggestionsMounted = searchSuggestionsContext.suggestionsMounted;
   const dismissed = searchSuggestionsContext.dismissed;
-  let obj2 = searchContext(19382);
+  let obj2 = searchContext(19391);
   const validFilterTokens = obj2.useValidFilterTokens(searchContext);
   const tmp6 = suggestionsRef(suggestionsMounted.useState([]), 2);
   const first = tmp6[0];
@@ -222,10 +222,10 @@ const memoResult = react.memo(function SearchFilterSuggestions(searchContext) {
               }
             });
             closure_7((arr) => {
-              const mapped = arr.map(f118696);
+              const mapped = arr.map(f118817);
               let tmp2 = closure_1;
               const joined = mapped.join(" ");
-              const mapped1 = closure_1.map(f118696);
+              const mapped1 = closure_1.map(f118817);
               if (joined === mapped1.join(" ")) {
                 tmp2 = arr;
               }
@@ -308,7 +308,7 @@ const memoResult = react.memo(function SearchFilterSuggestions(searchContext) {
     });
     return <AnimatedEnterExitContainer key={arg0} state={arg2} cleanUp={arg3}>{null}</AnimatedEnterExitContainer>;
   }, items8);
-  return jsx(tmp2(5247).TransitionGroup, { items: memo1, renderItem: callback, getItemKey: getSuggestionsKey });
+  return jsx(tmp2(5249).TransitionGroup, { items: memo1, renderItem: callback, getItemKey: getSuggestionsKey });
 });
 let result = size.fileFinishedImporting("modules/search/native/components/layout/autocomplete/SearchFilterSuggestions.tsx");
 

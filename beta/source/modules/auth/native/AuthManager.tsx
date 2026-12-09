@@ -1,21 +1,21 @@
-// Module ID: 18135
-// Function ID: 18136
+// Module ID: 18137
+// Function ID: 18138
 // Name: AuthManager
-// Dependencies: [5, 17, 13304, 1071, 6527, 13632, 2126, 572, 5031, 6541, 18136, 1381, 13311, 10652, 13719, 18142, 13631, 8936, 15186, 2]
+// Dependencies: [5, 17, 13306, 1071, 6529, 13634, 2126, 572, 5033, 6543, 18138, 1381, 13313, 10654, 13721, 18144, 13633, 8938, 15188, 2]
 
-// Module 18135 (AuthManager)
+// Module 18137 (AuthManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6527 */;
-import transitionToGuild from "transitionToGuild" /* 8936 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10652 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13304 */;
-import NUFActionCreators from "NUFActionCreators" /* 13631 */;
-import NUFConstants from "NUFConstants" /* 13632 */;
-import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 13719 */;
-import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 15186 */;
-import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 18142 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6529 */;
+import transitionToGuild from "transitionToGuild" /* 8938 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10654 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13306 */;
+import NUFActionCreators from "NUFActionCreators" /* 13633 */;
+import NUFConstants from "NUFConstants" /* 13634 */;
+import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 13721 */;
+import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 15188 */;
+import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 18144 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_native from "react-native" /* 17 */;
 import LifecycleManager from "LifecycleManager" /* 2126 */;
@@ -26,7 +26,7 @@ let DCDShortcutManager, LOGIN, c2;
 let closure_4;
 let hasOwnProperty;
 let tmp;
-const PushNotificationActionCreators = tmp(13311);
+const PushNotificationActionCreators = tmp(13313);
 ({ NativeModules: closure_4, Keyboard: hasOwnProperty } = react_native);
 const PermissionStateType = PushNotificationPermissionStore.PermissionStateType;
 const ME = Constants.ME;

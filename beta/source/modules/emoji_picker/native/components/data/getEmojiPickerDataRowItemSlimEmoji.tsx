@@ -1,11 +1,11 @@
-// Module ID: 11038
-// Function ID: 11039
+// Module ID: 11040
+// Function ID: 11041
 // Name: getEmojiPickerDataRowItemSlimEmoji
-// Dependencies: [11033, 5135, 2]
+// Dependencies: [11035, 5137, 2]
 // Exports: default
 
-// Module 11038 (getEmojiPickerDataRowItemSlimEmoji)
-import EmojiTypes from "EmojiTypes" /* 5135 */;
+// Module 11040 (getEmojiPickerDataRowItemSlimEmoji)
+import EmojiTypes from "EmojiTypes" /* 5137 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

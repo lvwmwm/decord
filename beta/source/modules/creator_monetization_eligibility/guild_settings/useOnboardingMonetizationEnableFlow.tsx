@@ -1,11 +1,11 @@
-// Module ID: 20698
-// Function ID: 20699
+// Module ID: 20707
+// Function ID: 20708
 // Name: useOnboardingMonetizationEnableFlow
-// Dependencies: [19, 5053, 1389, 1071, 7692, 563, 20699, 20700, 20701, 7684, 1113, 2194, 20702, 2]
+// Dependencies: [19, 5055, 1389, 1071, 7694, 563, 20708, 20709, 20710, 7686, 1113, 2194, 20711, 2]
 // Exports: default
 
-// Module 20698 (useOnboardingMonetizationEnableFlow)
-import GuildRecord from "GuildRecord" /* 5053 */;
+// Module 20707 (useOnboardingMonetizationEnableFlow)
+import GuildRecord from "GuildRecord" /* 5055 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
@@ -57,23 +57,23 @@ export default function useOnboardingMonetizationEnableFlow(features) {
     return tmp3;
   });
   let id;
-  const tmp10 = refresh(20699);
+  const tmp10 = refresh(20708);
   if (features != null) {
     id = features.id;
   }
   ({ submittedRequest, error, loading, createEnableRequest } = tmp10(id));
   let id1;
   tmp10(id);
-  const tmp9Result = refresh(20700);
+  const tmp9Result = refresh(20709);
   if (features != null) {
     id1 = features.id;
   }
   const tmp9ResultResult = tmp9Result(id1);
   refresh = tmp9ResultResult.refresh;
   ({ eligibility, loading: loading2, error: error2 } = tmp9ResultResult);
-  ({ isApplicationRejected, requestCooldownDuration } = refresh(20701)(eligibility));
+  ({ isApplicationRejected, requestCooldownDuration } = refresh(20710)(eligibility));
   let hasItem2;
-  refresh(20701)(eligibility);
+  refresh(20710)(eligibility);
   if (features != null) {
     const features3 = features.features;
     hasItem2 = features3.has(constants.CREATOR_MONETIZABLE_RESTRICTED);
@@ -88,8 +88,8 @@ export default function useOnboardingMonetizationEnableFlow(features) {
     tmp19 = true === hasItem3;
   }
   let id2;
-  const useIsMonetizationReapplicationDisabled = tmp(7684).useIsMonetizationReapplicationDisabled;
-  tmp(7684);
+  const useIsMonetizationReapplicationDisabled = tmp(7686).useIsMonetizationReapplicationDisabled;
+  tmp(7686);
   if (features != null) {
     id2 = features.id;
   }
@@ -129,7 +129,7 @@ export default function useOnboardingMonetizationEnableFlow(features) {
       isExpeditedOnboardingGuild = false === hasItem;
     }
     let formatResult1;
-    const tmpResult4 = tmp(20702);
+    const tmpResult4 = tmp(20711);
     const creatorMonetizationAcceptTermsCheckboxText = tmpResult4.getCreatorMonetizationAcceptTermsCheckboxText();
     if (isApplicationRejected) {
       if (true === canApply) {

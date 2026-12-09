@@ -1,12 +1,12 @@
-// Module ID: 11975
-// Function ID: 11976
+// Module ID: 11977
+// Function ID: 11978
 // Name: useShouldHideMediaOptions
-// Dependencies: [5035, 5042, 563, 2]
+// Dependencies: [5037, 5044, 563, 2]
 // Exports: default
 
-// Module 11975 (useShouldHideMediaOptions)
-import ChannelConstants from "ChannelConstants" /* 5042 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+// Module 11977 (useShouldHideMediaOptions)
+import ChannelConstants from "ChannelConstants" /* 5044 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

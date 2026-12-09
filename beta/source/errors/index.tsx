@@ -1,17 +1,17 @@
-// Module ID: 5861
-// Function ID: 5862
+// Module ID: 5863
+// Function ID: 5864
 // Name: V6OrEarlierAPIError
-// Dependencies: [2, 5007, 5862, 5863, 5864, 5865, 5868, 5869, 5870]
+// Dependencies: [2, 5009, 5864, 5865, 5866, 5867, 5870, 5871, 5872]
 
-// Module 5861 (V6OrEarlierAPIError)
-import errors_V6OrEarlierAPIErrorDefault from "errors/V6OrEarlierAPIError" /* 5007 */;
-import APIErrorDefault from "APIError" /* 5862 */;
-import BillingErrorDefault from "BillingError" /* 5863 */;
-import StripeErrorDefault from "StripeError" /* 5864 */;
-import NativeDispatchErrorDefault from "NativeDispatchError" /* 5865 */;
-import AppliedGuildBoostErrorDefault from "AppliedGuildBoostError" /* 5868 */;
-import ClientOutdatedAcceptGiftErrorDefault from "ClientOutdatedAcceptGiftError" /* 5869 */;
-import UploadVoiceDebugLogsError from "UploadVoiceDebugLogsError" /* 5870 */;
+// Module 5863 (V6OrEarlierAPIError)
+import errors_V6OrEarlierAPIErrorDefault from "errors/V6OrEarlierAPIError" /* 5009 */;
+import APIErrorDefault from "APIError" /* 5864 */;
+import BillingErrorDefault from "BillingError" /* 5865 */;
+import StripeErrorDefault from "StripeError" /* 5866 */;
+import NativeDispatchErrorDefault from "NativeDispatchError" /* 5867 */;
+import AppliedGuildBoostErrorDefault from "AppliedGuildBoostError" /* 5870 */;
+import ClientOutdatedAcceptGiftErrorDefault from "ClientOutdatedAcceptGiftError" /* 5871 */;
+import UploadVoiceDebugLogsError from "UploadVoiceDebugLogsError" /* 5872 */;
 import size from "module_2" /* 2 */;
 
 const UploadVoiceDebugLogsErrorDefault = UploadVoiceDebugLogsError;

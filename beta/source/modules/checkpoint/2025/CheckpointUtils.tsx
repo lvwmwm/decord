@@ -1,14 +1,12 @@
-// Module ID: 6129
-// Function ID: 6130
+// Module ID: 6131
+// Function ID: 6132
 // Name: CheckpointUtils
-// Dependencies: [5402, 6130, 1113, 6131, 6132, 6133, 6134, 6135, 6136, 6137, 6138, 6139, 6140, 2]
+// Dependencies: [5404, 6132, 1113, 6133, 6134, 6135, 6136, 6137, 6138, 6139, 6140, 6141, 6142, 2]
 // Exports: getAccessibleVoiceDurationString, getCardAssetUrl, getCheckpointPowerBarUnits, getVoiceDurationString
 
-// Module 6129 (CheckpointUtils)
-import TimeUtils from "TimeUtils" /* 5402 */;
-import getTimestampString from "getTimestampString" /* 6130 */;
-import _modDef6131 from "module_6131" /* 6131 */;
-import _modDef6132 from "module_6132" /* 6132 */;
+// Module 6131 (CheckpointUtils)
+import TimeUtils from "TimeUtils" /* 5404 */;
+import getTimestampString from "getTimestampString" /* 6132 */;
 import _modDef6133 from "module_6133" /* 6133 */;
 import _modDef6134 from "module_6134" /* 6134 */;
 import _modDef6135 from "module_6135" /* 6135 */;
@@ -17,6 +15,8 @@ import _modDef6137 from "module_6137" /* 6137 */;
 import _modDef6138 from "module_6138" /* 6138 */;
 import _modDef6139 from "module_6139" /* 6139 */;
 import _modDef6140 from "module_6140" /* 6140 */;
+import _modDef6141 from "module_6141" /* 6141 */;
+import _modDef6142 from "module_6142" /* 6142 */;
 import size from "module_2" /* 2 */;
 
 const items = [TimeUtils.TimeUnits.HOURS, TimeUtils.TimeUnits.MINUTES];
@@ -73,25 +73,25 @@ export function getAccessibleVoiceDurationString(rounded) {
 }
 export function getCardAssetUrl(cardId) {
   if (0 === cardId) {
-    return _modDef6131;
-  } else if (1 === cardId) {
-    return _modDef6132;
-  } else if (2 === cardId) {
     return _modDef6133;
-  } else if (3 === cardId) {
+  } else if (1 === cardId) {
     return _modDef6134;
-  } else if (4 === cardId) {
+  } else if (2 === cardId) {
     return _modDef6135;
-  } else if (5 === cardId) {
+  } else if (3 === cardId) {
     return _modDef6136;
-  } else if (6 === cardId) {
+  } else if (4 === cardId) {
     return _modDef6137;
-  } else if (7 === cardId) {
+  } else if (5 === cardId) {
     return _modDef6138;
-  } else if (8 === cardId) {
+  } else if (6 === cardId) {
     return _modDef6139;
-  } else {
+  } else if (7 === cardId) {
     return _modDef6140;
+  } else if (8 === cardId) {
+    return _modDef6141;
+  } else {
+    return _modDef6142;
   }
 }
 export function getCheckpointPowerBarUnits(checkpointData) {

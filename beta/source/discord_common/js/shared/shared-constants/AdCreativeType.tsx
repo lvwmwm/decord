@@ -1,9 +1,9 @@
-// Module ID: 6059
-// Function ID: 6060
+// Module ID: 6061
+// Function ID: 6062
 // Name: AdCreativeType
 // Dependencies: [2]
 
-// Module 6059 (AdCreativeType)
+// Module 6061 (AdCreativeType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/AdCreativeType.tsx");

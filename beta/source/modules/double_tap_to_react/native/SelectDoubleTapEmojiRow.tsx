@@ -1,21 +1,21 @@
-// Module ID: 13271
-// Function ID: 13272
+// Module ID: 13273
+// Function ID: 13274
 // Name: SelectDoubleTapEmojiRow
-// Dependencies: [19, 17, 5187, 7597, 1392, 21, 5186, 1381, 575, 504, 6809, 7576, 1416, 11018, 1499, 5136, 8411, 11452, 8389, 9452, 2]
+// Dependencies: [19, 17, 5189, 7599, 1392, 21, 5188, 1381, 575, 504, 6811, 7578, 1416, 11020, 1499, 5138, 8413, 11454, 8391, 9454, 2]
 
-// Module 13271 (SelectDoubleTapEmojiRow)
+// Module 13273 (SelectDoubleTapEmojiRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import EmojiDefault from "Emoji" /* 7576 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7597 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8389 */;
-import openEmojiPickerActionSheet2 from "openEmojiPickerActionSheet" /* 11452 */;
+import EmojiDefault from "Emoji" /* 7578 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7599 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8391 */;
+import openEmojiPickerActionSheet2 from "openEmojiPickerActionSheet" /* 11454 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import AccessibilityStore from "AccessibilityStore" /* 5189 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -89,7 +89,7 @@ let closure_13 = react.memo(function EmojiButton(emoji) {
   };
   items1 = [tmp.emojiPressable, ];
   let prop;
-  const PressableOpacity = emoji(6809).PressableOpacity;
+  const PressableOpacity = emoji(6811).PressableOpacity;
   if (selected) {
     prop = tmp.selectedEmojiPressable;
   }
@@ -180,7 +180,7 @@ const memoResult = react.memo(function SelectDoubleTapEmojiRow(selectedEmoji) {
   const obj4 = {
     accessibilityRole: "button",
     onPress() {
-      const obj = { onPressEmoji, channel: "isArray", pickerIntention: metroImportAll.DEFAULT_REACT_EMOJI, reactionType: MessageReactionsTypes.ReactionTypes.NORMAL, startExpanded: false };
+      const obj = { onPressEmoji, channel: "isArray", pickerIntention: metroImportAll.DEFAULT_REACT_EMOJI, reactionType: MessageReactionsTypes.ReactionTypes.NORMAL, startExpanded: null };
       const openEmojiPickerActionSheet = openEmojiPickerActionSheet2.openEmojiPickerActionSheet;
       openEmojiPickerActionSheet2;
       const result = openEmojiPickerActionSheet(obj, "stack");

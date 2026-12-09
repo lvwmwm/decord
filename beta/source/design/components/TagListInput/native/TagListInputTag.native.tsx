@@ -1,24 +1,24 @@
-// Module ID: 9165
-// Function ID: 9166
+// Module ID: 9167
+// Function ID: 9168
 // Name: TagListInputTag
-// Dependencies: [19, 17, 21, 5186, 575, 1113, 9166, 6809, 5708, 2]
+// Dependencies: [19, 17, 21, 5188, 575, 1113, 9168, 6811, 5710, 2]
 // Exports: TagListInputTagComponent
 
-// Module 9165 (TagListInputTag)
+// Module 9167 (TagListInputTag)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import Pressables from "Pressables" /* 6809 */;
-import reactDefault from "react" /* 9166 */;
+import Pressables from "Pressables" /* 6811 */;
+import reactDefault from "react" /* 9168 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
 let hasOwnProperty;
 let tmp2;
-const Text_Text = tmp2(5708);
+const Text_Text = tmp2(5710);
 const View = react_native.View;
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
 let closure_6 = createStyles.createStyles(() => {
@@ -40,7 +40,7 @@ export function TagListInputTagComponent(end) {
   let start;
   let str;
   let tag;
-  const f96289 = () => closure_1_0("remove");
+  const f96378 = () => closure_1_0("remove");
   ({ tag, selected, onPress: closure_129_0, start } = end);
   if (start === undefined) {
     start = false;
@@ -53,10 +53,10 @@ export function TagListInputTagComponent(end) {
   const intl = intl2.intl;
   const obj = { text: tag.text };
   const formatToPlainStringResult = intl.formatToPlainString(intl2.t["0Vb9FQ"], obj);
-  ({ onAccessibilityAction, accessibilityActions } = reactDefault(f96289, formatToPlainStringResult));
+  ({ onAccessibilityAction, accessibilityActions } = reactDefault(f96378, formatToPlainStringResult));
   const items = [tmp.tagWrapper, , , ];
   let prop;
-  reactDefault(f96289, formatToPlainStringResult);
+  reactDefault(f96378, formatToPlainStringResult);
   const PressableOpacity = Pressables.PressableOpacity;
   const tmp6 = hasOwnProperty;
   if (selected) {

@@ -1,19 +1,19 @@
-// Module ID: 12389
-// Function ID: 12390
+// Module ID: 12391
+// Function ID: 12392
 // Name: SaturationValueColorPicker
-// Dependencies: [32, 19, 17, 21, 5186, 575, 1658, 12387, 1711, 5735, 6967, 1113, 2]
+// Dependencies: [32, 19, 17, 21, 5188, 575, 1658, 12389, 1711, 5737, 6969, 1113, 2]
 // Exports: default
 
-// Module 12389 (SaturationValueColorPicker)
+// Module 12391 (SaturationValueColorPicker)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import LinearGradientDefault from "LinearGradient" /* 5735 */;
-import ColorPickerUtils from "ColorPickerUtils" /* 12387 */;
+import LinearGradientDefault from "LinearGradient" /* 5737 */;
+import ColorPickerUtils from "ColorPickerUtils" /* 12389 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

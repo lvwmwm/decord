@@ -1,14 +1,14 @@
-// Module ID: 14316
-// Function ID: 14317
+// Module ID: 14318
+// Function ID: 14319
 // Name: GroupArrowDownIcon
-// Dependencies: [19, 21, 575, 5903, 14317, 2]
+// Dependencies: [19, 21, 575, 5905, 14319, 2]
 // Exports: GroupArrowDownIcon
 
-// Module 14316 (GroupArrowDownIcon)
+// Module 14318 (GroupArrowDownIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5903 */;
-import AssetRegistry from "AssetRegistry" /* 14317 */;
+import BaseIconImage2 from "BaseIconImage" /* 5905 */;
+import AssetRegistry from "AssetRegistry" /* 14319 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

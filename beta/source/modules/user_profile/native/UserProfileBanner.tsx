@@ -1,17 +1,17 @@
-// Module ID: 8815
-// Function ID: 8816
+// Module ID: 8817
+// Function ID: 8818
 // Name: UserProfileBanner
-// Dependencies: [32, 19, 17, 1071, 21, 5186, 5011, 8816, 1416, 8823, 6809, 1113, 8511, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5188, 5013, 8818, 1416, 8825, 6811, 1113, 8513, 2]
 // Exports: default
 
-// Module 8815 (UserProfileBanner)
+// Module 8817 (UserProfileBanner)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import BannerDefault from "Banner" /* 8823 */;
+import BannerDefault from "Banner" /* 8825 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

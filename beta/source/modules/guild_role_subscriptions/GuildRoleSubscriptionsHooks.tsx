@@ -1,19 +1,19 @@
-// Module ID: 17254
-// Function ID: 17255
+// Module ID: 17256
+// Function ID: 17257
 // Name: GuildRoleSubscriptionsHooks
-// Dependencies: [5, 32, 19, 5762, 5111, 504, 7686, 6653, 17255, 17256, 13094, 1257, 2]
+// Dependencies: [5, 32, 19, 5764, 5113, 504, 7688, 6655, 17257, 17258, 13096, 1257, 2]
 // Exports: useArchiveSubscriptionListing, useCreateSubscriptionGroupListing, useDeleteSubscriptionGroupListing, useDeleteSubscriptionListing, useFetchListingsForSubscriptions, useFetchSubscriptionsSettings, useGroupListingsForGuild, usePublishSubscriptionListing, useSubscriptionGroupListing, useSubscriptionListing, useSubscriptionListingsForGroup, useSubscriptionListingsForGuild, useSubscriptionTrial, useSubscriptionTrialsForGroup, useSubscriptionTrialsForGuild, useSubscriptionsSettings, useUpdateSubscriptionGroupListing, useUpdateSubscriptionsSettings, useUpdateSubscriptionsTrial
 
-// Module 17254 (GuildRoleSubscriptionsHooks)
+// Module 17256 (GuildRoleSubscriptionsHooks)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import GuildRoleSubscriptionsStore2 from "GuildRoleSubscriptionsStore" /* 5111 */;
-import GuildRoleSubscriptionsActionCreatorsAll from "GuildRoleSubscriptionsActionCreators" /* 7686 */;
-import useRequestDefault from "useRequest" /* 13094 */;
-import subscriptionUtils from "subscriptionUtils" /* 17256 */;
+import GuildRoleSubscriptionsStore2 from "GuildRoleSubscriptionsStore" /* 5113 */;
+import GuildRoleSubscriptionsActionCreatorsAll from "GuildRoleSubscriptionsActionCreators" /* 7688 */;
+import useRequestDefault from "useRequest" /* 13096 */;
+import subscriptionUtils from "subscriptionUtils" /* 17258 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5762 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5764 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

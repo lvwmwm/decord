@@ -1,13 +1,13 @@
-// Module ID: 16491
-// Function ID: 16492
+// Module ID: 16493
+// Function ID: 16494
 // Name: openPremiumTryItOutModal
-// Dependencies: [1389, 8714, 8829, 5755, 16492, 2124, 2]
+// Dependencies: [1389, 8716, 8831, 5757, 16494, 2124, 2]
 // Exports: openPremiumTryItOutModal
 
-// Module 16491 (openPremiumTryItOutModal)
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
-import Constants from "Constants" /* 8714 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8829 */;
+// Module 16493 (openPremiumTryItOutModal)
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5757 */;
+import Constants from "Constants" /* 8716 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8831 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
@@ -29,5 +29,5 @@ export function openPremiumTryItOutModal(avatar) {
   const result = trackUserProfileEditAction(obj);
   const obj2 = ModalActionCreatorsDefault;
   const obj3 = { initialTarget: avatar };
-  obj2.pushLazy(asyncRequire(16492, tmp2.paths), obj3, undefined, { presentation: "fullScreenModal", fullScreenGestureEnabled: true });
+  obj2.pushLazy(asyncRequire(16494, tmp2.paths), obj3, undefined, { presentation: "fullScreenModal", fullScreenGestureEnabled: true });
 }

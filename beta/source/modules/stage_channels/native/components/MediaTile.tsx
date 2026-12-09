@@ -1,16 +1,16 @@
-// Module ID: 14454
-// Function ID: 14455
+// Module ID: 14456
+// Function ID: 14457
 // Name: MediaTile
-// Dependencies: [19, 17, 5380, 5394, 21, 5186, 575, 14445, 1499, 9891, 504, 14455, 1188, 2]
+// Dependencies: [19, 17, 5382, 5396, 21, 5188, 575, 14447, 1499, 9893, 504, 14457, 1188, 2]
 
-// Module 14454 (MediaTile)
+// Module 14456 (MediaTile)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import CallConstants from "CallConstants" /* 5394 */;
+import CallConstants from "CallConstants" /* 5396 */;
 import react from "react" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5380 */;
-import createStyles from "createStyles" /* 5186 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5382 */;
+import createStyles from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj2;
@@ -25,10 +25,10 @@ const memoResult = react.memo(function MediaTile(channel) {
   const participant = channel.participant;
   size = channel.size;
   const tmp = closure_7();
-  const obj = channel(14445);
+  const obj = channel(14447);
   const speakerTileStyles = obj.useSpeakerTileStyles();
   const width = participant(1499)().width;
-  const obj2 = channel(9891);
+  const obj2 = channel(9893);
   const isScreenLandscape = obj2.useIsScreenLandscape();
   const items = [ChannelRTCStore];
   const items1 = [channel.id, participant.id];
@@ -40,12 +40,12 @@ const memoResult = react.memo(function MediaTile(channel) {
     tmp8 = null;
     if (stateFromStores.type !== ParticipantTypes.ACTIVITY) {
       const items2 = [tmp.container, , ];
-      const tmp2Result = channel(14445);
+      const tmp2Result = channel(14447);
       items2[1] = tmp2Result.getSizeStyle(size, speakerTileStyles);
-      const tmp2Result2 = channel(14445);
+      const tmp2Result2 = channel(14447);
       items2[2] = tmp2Result2.getTileWidthStyle(size, width, isScreenLandscape);
       ({ hasBottomSafeArea: false, hasLeftSafeArea: false, hasRightSafeArea: false, hasTopSafeArea: false, participant: stateFromStores, avatarSize: channel(1188).AvatarSizes.XLARGE, channel, shrinkStreamEmptyState: false, contentStyle: tmp.media });
-      tmp5(14455);
+      tmp5(14457);
       tmp8 = <View style={items2}>{null}</View>;
     }
   }

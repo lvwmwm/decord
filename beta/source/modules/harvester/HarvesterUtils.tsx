@@ -1,16 +1,16 @@
-// Module ID: 16784
-// Function ID: 16785
+// Module ID: 16786
+// Function ID: 16787
 // Name: HarvesterUtils
-// Dependencies: [32, 19, 1389, 15556, 16785, 504, 2]
+// Dependencies: [32, 19, 1389, 15558, 16787, 504, 2]
 // Exports: harvestDisabled, useRequestHarvestStatus
 
-// Module 16784 (HarvesterUtils)
+// Module 16786 (HarvesterUtils)
 import get_initialized from "get initialized" /* 504 */;
-import HarvesterConstants from "HarvesterConstants" /* 16785 */;
+import HarvesterConstants from "HarvesterConstants" /* 16787 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import DataHarvestStore from "DataHarvestStore" /* 15556 */;
+import DataHarvestStore from "DataHarvestStore" /* 15558 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -48,16 +48,16 @@ export function useRequestHarvestStatus() {
   let obj6;
   let ref;
   let tmp3;
-  const f112030 = () => Date.now();
+  const f112129 = () => Date.now();
   const items = [UserStore];
   const obj = get_initialized;
   const stateFromStores = obj.useStateFromStores(items, () => currentUser.getCurrentUser());
   const items1 = [DataHarvestStore];
   const obj3 = get_initialized;
   const stateFromStores1 = obj3.useStateFromStores(items1, () => harvestType.harvestType);
-  [tmp3, require] = react.useState(f112030);
+  [tmp3, require] = react.useState(f112129);
   let sum = tmp3;
-  _slicedToArray(react.useState(f112030), 2);
+  _slicedToArray(react.useState(f112129), 2);
   if (null != stateFromStores1) {
     const _Date = Date;
     const self = this;

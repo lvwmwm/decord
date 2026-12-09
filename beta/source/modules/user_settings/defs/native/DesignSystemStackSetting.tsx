@@ -1,12 +1,12 @@
-// Module ID: 17875
-// Function ID: 17876
+// Module ID: 17877
+// Function ID: 17878
 // Name: DesignSystemStackSetting
-// Dependencies: [8417, 1071, 11776, 17876, 2]
+// Dependencies: [8419, 1071, 11778, 17878, 2]
 
-// Module 17875 (DesignSystemStackSetting)
+// Module 17877 (DesignSystemStackSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 8417 */;
-import SettingBuilders from "SettingBuilders" /* 11776 */;
+import SettingsConstants from "SettingsConstants" /* 8419 */;
+import SettingBuilders from "SettingBuilders" /* 11778 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,17 +1,17 @@
-// Module ID: 18734
-// Function ID: 18735
+// Module ID: 18743
+// Function ID: 18744
 // Name: ContactSuggestionActions
-// Dependencies: [19, 17, 21, 1658, 5186, 575, 18195, 1711, 5734, 5719, 1188, 18735, 5722, 1113, 2]
+// Dependencies: [19, 17, 21, 1658, 5188, 575, 18197, 1711, 5736, 5721, 1188, 18744, 5724, 1113, 2]
 // Exports: ContactSuggestionActions
 
-// Module 18734 (ContactSuggestionActions)
+// Module 18743 (ContactSuggestionActions)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18195 */;
+import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18197 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let _undefined2, _undefined4, _undefined5, _undefined6, _undefined7, _undefined8, _undefined9, closure_0, closure_1, num, num2, num3, num4, num5, tmp13, tmp7, tmp8;

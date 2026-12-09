@@ -1,15 +1,15 @@
-// Module ID: 11984
-// Function ID: 11985
+// Module ID: 11986
+// Function ID: 11987
 // Name: useChannelFollowerStats
-// Dependencies: [32, 19, 11985, 1088, 504, 11564, 2]
+// Dependencies: [32, 19, 11987, 1088, 504, 11566, 2]
 // Exports: default
 
-// Module 11984 (useChannelFollowerStats)
+// Module 11986 (useChannelFollowerStats)
 import DurationsDefault from "Durations" /* 1088 */;
-import ChannelFollowerActionCreatorsDefault from "ChannelFollowerActionCreators" /* 11564 */;
+import ChannelFollowerActionCreatorsDefault from "ChannelFollowerActionCreators" /* 11566 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelFollowerStatsStore from "ChannelFollowerStatsStore" /* 11985 */;
+import ChannelFollowerStatsStore from "ChannelFollowerStatsStore" /* 11987 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

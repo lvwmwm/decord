@@ -1,24 +1,24 @@
-// Module ID: 20187
-// Function ID: 20188
+// Module ID: 20196
+// Function ID: 20197
 // Name: FrecencyUserSettingsManager
-// Dependencies: [5, 9898, 9897, 6064, 5395, 6104, 6113, 1233, 1081, 1366, 1088, 7563, 5016, 1234, 1235, 12, 2]
+// Dependencies: [5, 9900, 9899, 6066, 5397, 6106, 6115, 1233, 1081, 1366, 1088, 7565, 5018, 1234, 1235, 12, 2]
 
-// Module 20187 (FrecencyUserSettingsManager)
+// Module 20196 (FrecencyUserSettingsManager)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import frecency_user_settings from "frecency_user_settings" /* 1234 */;
 import user_settings_UserSettingsUtils from "user_settings/UserSettingsUtils" /* 1235 */;
 import ApplicationConstants from "ApplicationConstants" /* 1366 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5016 */;
-import FrecencyStore2 from "FrecencyStore" /* 6113 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5018 */;
+import FrecencyStore2 from "FrecencyStore" /* 6115 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 9898 */;
-import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 9897 */;
-import EmojiStore from "EmojiStore" /* 6064 */;
-import SoundboardStore from "SoundboardStore" /* 5395 */;
-import StickersPersistedStore from "StickersPersistedStore" /* 6104 */;
+import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 9900 */;
+import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 9899 */;
+import EmojiStore from "EmojiStore" /* 6066 */;
+import SoundboardStore from "SoundboardStore" /* 5397 */;
+import StickersPersistedStore from "StickersPersistedStore" /* 6106 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;
 import size from "module_2" /* 2 */;
 
 const FrecencyStore = FrecencyStore2;

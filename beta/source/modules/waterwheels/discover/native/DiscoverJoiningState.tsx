@@ -1,10 +1,10 @@
-// Module ID: 18435
-// Function ID: 18436
+// Module ID: 18437
+// Function ID: 18438
 // Name: DiscoverJoiningState
 // Dependencies: [19, 2]
 // Exports: isDiscoverGuildJoining, setDiscoverGuildJoining, useDiscoverGuildJoining
 
-// Module 18435 (DiscoverJoiningState)
+// Module 18437 (DiscoverJoiningState)
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

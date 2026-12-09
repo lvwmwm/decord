@@ -1,10 +1,10 @@
-// Module ID: 17020
-// Function ID: 17021
+// Module ID: 17022
+// Function ID: 17023
 // Name: Shopfront
-// Dependencies: [5, 1071, 1287, 1340, 8335, 2]
+// Dependencies: [5, 1071, 1287, 1340, 8337, 2]
 // Exports: search
 
-// Module 17020 (Shopfront)
+// Module 17022 (Shopfront)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;

@@ -1,32 +1,32 @@
-// Module ID: 15764
-// Function ID: 15765
+// Module ID: 15766
+// Function ID: 15767
 // Name: ConjureServerWidgetUpsell
-// Dependencies: [19, 17, 1389, 21, 5186, 575, 15765, 5707, 6651, 5708, 1113, 4338, 15774, 5722, 15776, 14930, 504, 2]
+// Dependencies: [19, 17, 1389, 21, 5188, 575, 15767, 5709, 6653, 5710, 1113, 4340, 15776, 5724, 15778, 14932, 504, 2]
 // Exports: default
 
-// Module 15764 (ConjureServerWidgetUpsell)
+// Module 15766 (ConjureServerWidgetUpsell)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import useConjureServerWidgetUpsell from "useConjureServerWidgetUpsell" /* 15765 */;
-import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 15776 */;
+import useConjureServerWidgetUpsell from "useConjureServerWidgetUpsell" /* 15767 */;
+import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 15778 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let currentUser;
 
 let hasOwnProperty;
+let metroImportDefault;
 let metroRequire;
 let obj2;
 let obj3;
-function ServerWidgetUpsellCard(cardStyle) {
+function ServerWidgetUpsellCard(guildId) {
   let application;
   let creator;
   let guild;
-  let guildId;
   let intl;
   let intl2;
   let intl3;
@@ -38,92 +38,98 @@ function ServerWidgetUpsellCard(cardStyle) {
   let obj15;
   let obj7;
   let obj9;
-  let onDismiss;
   let rendererProps;
   let userId;
   let widget;
-  ({ userId, widget } = cardStyle);
-  ({ guildId, onDismiss } = cardStyle);
-  cardStyle = cardStyle.cardStyle;
-  const tmp = closure_7();
-  const obj = widget(15765);
+  ({ userId, widget } = guildId);
+  guildId = guildId.guildId;
+  let onDismiss;
+  const cardStyle = guildId.cardStyle;
+  const tmp = closure_8();
+  let obj = widget(15767);
   const conjureServerWidgetUpsellDetails = obj.useConjureServerWidgetUpsellDetails(userId, widget, guildId);
   if (null == conjureServerWidgetUpsellDetails) {
     return null;
   } else {
     ({ guild, creator } = conjureServerWidgetUpsellDetails);
+    onDismiss = function onDismiss() {
+      const obj = useConjureServerWidgetUpsell;
+      return obj.dismissServerWidgetUpsell(widget.applicationId);
+    };
     const obj2 = { style: tmp.cta, children: items2 };
     ({ application, rendererProps } = conjureServerWidgetUpsellDetails);
     const obj3 = { direction: "horizontal", spacing: onDismiss(575).space.PX_12, align: "flex-start", children: items };
-    const Stack2 = tmp2(5707).Stack;
-    const obj4 = { guild, size: widget(6651).GuildIconSizes.SMALL_36 };
-    const tmp11 = onDismiss(6651);
+    const Stack2 = tmp2(5709).Stack;
+    const obj4 = { guild, size: widget(6653).GuildIconSizes.SMALL_36 };
+    const tmp11 = onDismiss(6653);
     items = [closure_5(tmp11, obj4), ];
     const obj5 = { spacing: onDismiss(575).space.PX_4, style: tmp.copy, children: items1 };
-    const Stack3 = tmp2(5707).Stack;
-    const obj6 = { variant: "body-md/semibold", color: "text-strong", children: intl3.formatToPlainString(onDismiss(4338)["uIb8U+"], obj7) };
-    const Text = tmp2(5708).Text;
+    const Stack3 = tmp2(5709).Stack;
+    const obj6 = { variant: "body-md/semibold", color: "text-strong", children: intl3.formatToPlainString(onDismiss(4340)["uIb8U+"], obj7) };
+    const Text = tmp2(5710).Text;
     intl3 = tmp2(1113).intl;
     obj7 = { guildName: guild.name };
     items1 = [closure_5(Text, obj6), , ];
-    const obj8 = { variant: "body-sm/normal", color: "text-default", children: intl4.formatToPlainString(onDismiss(4338).ZZywee, obj9) };
-    const Text2 = tmp2(5708).Text;
+    const obj8 = { variant: "body-sm/normal", color: "text-default", children: intl4.formatToPlainString(onDismiss(4340).ZZywee, obj9) };
+    const Text2 = tmp2(5710).Text;
     intl4 = tmp2(1113).intl;
     obj9 = { applicationName: application.name };
     items1[1] = closure_5(Text2, obj8);
     let tmp10Result = null;
     if (null != creator) {
       const obj10 = { creator, guildId };
-      tmp10Result = tmp10(tmp9(15774), obj10);
+      tmp10Result = tmp10(tmp9(15776), obj10);
     }
     items1[2] = tmp10Result;
     items[1] = closure_6(Stack3, obj5);
     items2 = [closure_6(Stack2, obj3), ];
     const obj11 = { direction: "horizontal", spacing: onDismiss(575).space.PX_8, justify: "flex-end", children: items3 };
-    const Stack = tmp2(5707).Stack;
+    const Stack = tmp2(5709).Stack;
     const obj12 = { variant: "secondary", size: "sm", text: intl.string(widget(1113).t.WAI6xu), onPress: onDismiss };
-    const Button = tmp2(5722).Button;
+    const Button = tmp2(5724).Button;
     intl = tmp2(1113).intl;
     items3 = [closure_5(Button, obj12), ];
     const obj13 = {
       variant: "primary",
       size: "sm",
-      text: intl2.string(onDismiss(4338).j6ztO0),
+      text: intl2.string(onDismiss(4340).j6ztO0),
       onPress() {
           return turnOnConjureServerWidgetDefault(widget.applicationId, onDismiss);
         }
     };
-    const Button2 = tmp2(5722).Button;
+    const Button2 = tmp2(5724).Button;
     intl2 = tmp2(1113).intl;
     items3[1] = closure_5(Button2, obj13);
     items2[1] = closure_6(Stack, obj11);
-    const obj14 = { style: tmp.container, children: closure_5(onDismiss(14930), obj15) };
+    const obj14 = { style: tmp.container, children: closure_5(onDismiss(14932), obj15) };
     obj15 = { userId, widget, cardStyle, rendererProps, footer: closure_6(View, obj2) };
     closure_6(View, obj2);
     return closure_5(View, obj14);
   }
 }
-function ServerWidgetUpsellForUser(userId) {
-  userId = userId.userId;
-  const cardStyle = userId.cardStyle;
-  const obj = useConjureServerWidgetUpsell;
-  const conjureServerWidgetUpsellOffer = obj.useConjureServerWidgetUpsellOffer(userId);
-  let tmp2 = null;
-  if (null != conjureServerWidgetUpsellOffer) {
-    const obj3 = { userId, widget: null, guildId: null, cardStyle, onDismiss: conjureServerWidgetUpsellOffer.dismiss };
-    ({ widget: obj2.widget, guildId: obj2.guildId } = conjureServerWidgetUpsellOffer);
-    tmp2 = hasOwnProperty(ServerWidgetUpsellCard, obj3, conjureServerWidgetUpsellOffer.guildId);
-  }
-  return tmp2;
+function ServerWidgetUpsellForUser(arg0) {
+  let cardStyle;
+  let userId;
+  ({ userId: require, cardStyle: importDefault } = arg0);
+  let obj = useConjureServerWidgetUpsell;
+  const conjureServerWidgetUpsellOffers = obj.useConjureServerWidgetUpsellOffers();
+  const obj2 = {
+    children: conjureServerWidgetUpsellOffers.map((guildId) => {
+      const widget = guildId.widget;
+      const obj = { userId: require, widget, guildId: guildId.guildId, cardStyle: importDefault };
+      return hasOwnProperty(ServerWidgetUpsellCard, obj, widget.applicationId);
+    })
+  };
+  return closure_5(closure_7, obj2);
 }
 const View = react_native.View;
-({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
+({ jsx: hasOwnProperty, jsxs: metroRequire, Fragment: metroImportDefault } = Fragment);
 let createStyles = createStyles_mod;
 let obj = { container: obj2, cta: obj3, copy: { flex: 1 } };
 obj2 = { marginBottom: nativeDefault.space.PX_16 };
 createStyles = createStyles.createStyles;
 obj3 = { gap: nativeDefault.space.PX_12, marginTop: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_16, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_SUBTLE };
-let closure_7 = createStyles(obj);
+let closure_8 = createStyles(obj);
 const result = size.fileFinishedImporting("modules/conjure/server_widgets/native/ConjureServerWidgetUpsell.tsx");
 
 export default function ConjureServerWidgetUpsell(cardStyle) {

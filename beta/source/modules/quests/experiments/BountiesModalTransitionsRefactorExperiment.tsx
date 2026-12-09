@@ -1,10 +1,10 @@
-// Module ID: 16955
-// Function ID: 16956
+// Module ID: 16957
+// Function ID: 16958
 // Name: BountiesModalTransitionsRefactorExperiment
 // Dependencies: [1454, 2]
 // Exports: useIsBountiesModalTransitionsRefactorEnabled
 
-// Module 16955 (BountiesModalTransitionsRefactorExperiment)
+// Module 16957 (BountiesModalTransitionsRefactorExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

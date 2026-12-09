@@ -1,15 +1,15 @@
-// Module ID: 11160
-// Function ID: 11161
+// Module ID: 11162
+// Function ID: 11163
 // Name: StickerPickerListEmptyState
-// Dependencies: [19, 17, 1071, 21, 5186, 575, 11052, 6939, 1188, 1113, 11161, 2]
+// Dependencies: [19, 17, 1071, 21, 5188, 575, 11054, 6941, 1188, 1113, 11163, 2]
 
-// Module 11160 (StickerPickerListEmptyState)
+// Module 11162 (StickerPickerListEmptyState)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -32,10 +32,10 @@ const memoResult = react.memo(function StickerPickerListEmptyState(insetBottom) 
   const items = [insetBottom, insetTop];
   const tmp = closure_7();
   const memo = react.useMemo(() => ({ marginBottom: insetBottom + EXPRESSION_FOOTER_HEIGHT, marginTop: insetTop, flex: 1 }), items);
-  const obj = insetTop(11052);
+  const obj = insetTop(11054);
   const modalDismissGuardRefreshControl = obj.useModalDismissGuardRefreshControl();
   if (inActionSheet) {
-    let BottomSheetScrollView = tmp3(6939).BottomSheetScrollView;
+    let BottomSheetScrollView = tmp3(6941).BottomSheetScrollView;
   } else {
     BottomSheetScrollView = ScrollView;
   }
@@ -43,7 +43,7 @@ const memoResult = react.memo(function StickerPickerListEmptyState(insetBottom) 
   if (inActionSheet) {
     tmp7 = modalDismissGuardRefreshControl;
   }
-  ({ body: intl.string(insetTop(1113).t.jyiGfc), bodyStyle: null, containerStyle: null, imageStyle: null, source: insetBottom(11161), titleStyle: { marginBottom: 0 } });
+  ({ body: intl.string(insetTop(1113).t.jyiGfc), bodyStyle: null, containerStyle: null, imageStyle: null, source: insetBottom(11163), titleStyle: { marginBottom: 0 } });
   const RefreshEmptyState = tmp3(1188).RefreshEmptyState;
   intl = tmp3(1113).intl;
   ({ emptyStateBody: obj3.bodyStyle, emptyStateContainer: obj3.containerStyle, emptyStateImage: obj3.imageStyle } = tmp);

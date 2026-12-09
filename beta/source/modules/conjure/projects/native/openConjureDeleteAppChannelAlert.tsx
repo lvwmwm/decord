@@ -1,11 +1,11 @@
-// Module ID: 19590
-// Function ID: 19591
+// Module ID: 19599
+// Function ID: 19600
 // Name: openConjureDeleteAppChannelAlert
-// Dependencies: [5, 32, 19, 21, 12416, 19591, 1113, 4338, 5634, 12418, 5707, 5708, 5630, 2]
+// Dependencies: [5, 32, 19, 21, 12418, 19600, 1113, 4340, 5636, 12420, 5709, 5710, 5632, 2]
 // Exports: default
 
-// Module 19590 (openConjureDeleteAppChannelAlert)
-import useAlertStore from "useAlertStore" /* 5630 */;
+// Module 19599 (openConjureDeleteAppChannelAlert)
+import useAlertStore from "useAlertStore" /* 5632 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -128,7 +128,7 @@ function ConjureDeleteAppChannelAlert(arg0) {
   const tmp6 = tmp4[1];
   [tmp8, c5] = checked(react.useState(null), 2);
   const tmp7 = checked(react.useState(null), 2);
-  let obj2 = { title: intl.string(tmp(tmp2[6]).t["8D8Rsb"]), content: tmpResult2.formatWithAppTag(require("module_4338")["HmNT/r"], conjureServerApp.targetAppName), extraContent: tmp11Result, actions: closure_7(closure_8, obj6) };
+  let obj2 = { title: intl.string(tmp(tmp2[6]).t["8D8Rsb"]), content: tmpResult2.formatWithAppTag(require("module_4340")["HmNT/r"], conjureServerApp.targetAppName), extraContent: tmp11Result, actions: closure_7(closure_8, obj6) };
   const AlertModal = tmp(tmp2[8]).AlertModal;
   intl = tmp(tmp2[6]).intl;
   tmpResult2 = tmp(tmp2[9]);

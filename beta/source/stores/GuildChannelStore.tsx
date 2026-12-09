@@ -1,23 +1,23 @@
-// Module ID: 5116
-// Function ID: 5117
+// Module ID: 5118
+// Function ID: 5119
 // Name: GuildChannelStore
-// Dependencies: [5090, 5038, 5117, 5039, 502, 5035, 5098, 5057, 5118, 5128, 1389, 1071, 5060, 12, 5804, 1083, 5123, 504, 572, 2]
+// Dependencies: [5092, 5040, 5119, 5041, 502, 5037, 5100, 5059, 5120, 5130, 1389, 1071, 5062, 12, 5806, 1083, 5125, 504, 572, 2]
 
-// Module 5116 (GuildChannelStore)
+// Module 5118 (GuildChannelStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import createFavoritesGuildChannelRecord from "createFavoritesGuildChannelRecord" /* 5117 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5123 */;
-import GatedChannelStore from "GatedChannelStore" /* 5090 */;
-import FavoriteStore from "FavoriteStore" /* 5038 */;
-import ChannelRecord from "ChannelRecord" /* 5039 */;
+import createFavoritesGuildChannelRecord from "createFavoritesGuildChannelRecord" /* 5119 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5125 */;
+import GatedChannelStore from "GatedChannelStore" /* 5092 */;
+import FavoriteStore from "FavoriteStore" /* 5040 */;
+import ChannelRecord from "ChannelRecord" /* 5041 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildMemberStore from "GuildMemberStore" /* 5098 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
-import RelationshipStore from "RelationshipStore" /* 5128 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import GuildMemberStore from "GuildMemberStore" /* 5100 */;
+import GuildStore from "GuildStore" /* 5059 */;
+import PermissionStore from "PermissionStore" /* 5120 */;
+import RelationshipStore from "RelationshipStore" /* 5130 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -85,7 +85,7 @@ function rebuildGuildChannels(guildId) {
   closure_28[guildId] = [];
   const id = obj.id;
   const tmp2 = guildId;
-  const obj2 = obj(5060);
+  const obj2 = obj(5062);
   obj3 = {};
   if (obj2.isFavoritesGuildId(id)) {
     let tmp9 = FavoriteStore;

@@ -1,37 +1,30 @@
 // Module ID: 7056
 // Function ID: 7057
-// Dependencies: [7038, 7057, 7011, 7059]
-// Exports: useGestureCallbacks
+// Dependencies: [7040, 7057, 7031]
+// Exports: useTapGesture
 
 // Module 7056
-import _mod7038 from "module_7038" /* 7038 */;
-import react from "react" /* 7057 */;
-import useReanimatedEventHandler from "useReanimatedEventHandler" /* 7059 */;
+import ComposedGestureName from "ComposedGestureName" /* 7031 */;
+import _mod7040 from "module_7040" /* 7040 */;
+import _mod7057 from "module_7057" /* 7057 */;
 
-let closure_2 = {};
+function transformTapProps(shouldCancelWhenOutside) {
+  if (undefined === shouldCancelWhenOutside.shouldCancelWhenOutside) {
+    shouldCancelWhenOutside.shouldCancelWhenOutside = true;
+  }
+  return shouldCancelWhenOutside;
+}
+const items = [["maxDistance", "maxDist"], ["maxDuration", "maxDurationMs"], ["maxDelay", "maxDelayMs"]];
+const map = new Map(items);
+let closure_4 = {};
 
-export function useGestureCallbacks(arg0, disableReanimated) {
-  const obj = _mod7038;
-  const memoizedGestureCallbacks = obj.useMemoizedGestureCallbacks(disableReanimated);
-  let reanimatedEventHandler;
-  const obj2 = react;
-  const jsEventHandler = obj2.useGestureEventHandler(arg0, memoizedGestureCallbacks, disableReanimated);
-  if (!disableReanimated.disableReanimated) {
-    let tmp6 = memoizedGestureCallbacks;
-    if (true === disableReanimated.runOnJS) {
-      tmp6 = closure_2;
-    }
-    const Reanimated = tmp(7011).Reanimated;
-    let handler;
-    if (Reanimated != null) {
-      handler = Reanimated.useHandler(tmp6);
-    }
-    const tmpResult = useReanimatedEventHandler;
-    reanimatedEventHandler = tmpResult.useReanimatedEventHandler(arg0, tmp6, handler, disableReanimated.changeEventCalculator, disableReanimated.fillInDefaultValues);
+export function useTapGesture(tmp82Result) {
+  let tmp = tmp82Result;
+  if (tmp82Result === undefined) {
+    tmp = closure_4;
   }
-  let animatedEventHandler;
-  if (disableReanimated.dispatchesAnimatedEvents) {
-    animatedEventHandler = disableReanimated.onUpdate;
-  }
-  return { jsEventHandler, reanimatedEventHandler, animatedEventHandler };
+  const obj = _mod7040;
+  const clonedAndRemappedConfig = obj.useClonedAndRemappedConfig(tmp, map, transformTapProps);
+  const obj2 = _mod7057;
+  return obj2.useGesture(ComposedGestureName.SingleGestureName.Tap, clonedAndRemappedConfig);
 }

@@ -1,12 +1,12 @@
-// Module ID: 14616
-// Function ID: 14617
+// Module ID: 14618
+// Function ID: 14619
 // Name: showAppChannelReportErrorToast
-// Dependencies: [5898, 1113, 2]
+// Dependencies: [5900, 1113, 2]
 // Exports: default
 
-// Module 14616 (showAppChannelReportErrorToast)
+// Module 14618 (showAppChannelReportErrorToast)
 import intl2 from "intl" /* 1113 */;
-import ToastUtils from "ToastUtils" /* 5898 */;
+import ToastUtils from "ToastUtils" /* 5900 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_channels/showAppChannelReportErrorToast.native.tsx");

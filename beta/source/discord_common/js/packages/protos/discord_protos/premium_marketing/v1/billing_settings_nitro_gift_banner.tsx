@@ -1,14 +1,14 @@
-// Module ID: 9580
-// Function ID: 9581
+// Module ID: 9582
+// Function ID: 9583
 // Name: billing_settings_nitro_gift_banner
-// Dependencies: [32, 1198, 9576, 9570, 9566, 9567, 2]
+// Dependencies: [32, 1198, 9578, 9572, 9568, 9569, 2]
 
-// Module 9580 (billing_settings_nitro_gift_banner)
+// Module 9582 (billing_settings_nitro_gift_banner)
 import _mod1198 from "module_1198" /* 1198 */;
-import localized_string from "localized_string" /* 9566 */;
-import help_article from "help_article" /* 9567 */;
-import theme_aware_asset from "theme_aware_asset" /* 9570 */;
-import gradient2 from "gradient" /* 9576 */;
+import localized_string from "localized_string" /* 9568 */;
+import help_article from "help_article" /* 9569 */;
+import theme_aware_asset from "theme_aware_asset" /* 9572 */;
+import gradient2 from "gradient" /* 9578 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

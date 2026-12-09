@@ -1,10 +1,10 @@
-// Module ID: 12875
-// Function ID: 12876
+// Module ID: 12877
+// Function ID: 12878
 // Name: MobileRTCV2Experiment
 // Dependencies: [1454, 2]
 // Exports: useIsMobileRTCV2Enabled, useShouldAnimateSpeakerLevels
 
-// Module 12875 (MobileRTCV2Experiment)
+// Module 12877 (MobileRTCV2Experiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

@@ -1,9 +1,9 @@
-// Module ID: 5698
-// Function ID: 5699
+// Module ID: 5700
+// Function ID: 5701
 // Name: VisualEffectViewNativeComponent
 // Dependencies: [26, 65, 2]
 
-// Module 5698 (VisualEffectViewNativeComponent)
+// Module 5700 (VisualEffectViewNativeComponent)
 import _mod26 from "module_26" /* 26 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;

@@ -1,13 +1,13 @@
-// Module ID: 20017
-// Function ID: 20018
+// Module ID: 20026
+// Function ID: 20027
 // Name: VoicePanelMaxCapacityAlert
-// Dependencies: [19, 5035, 21, 563, 5634, 5634, 20015, 1113, 2]
+// Dependencies: [19, 5037, 21, 563, 5636, 5636, 20024, 1113, 2]
 // Exports: default
 
-// Module 20017 (VoicePanelMaxCapacityAlert)
+// Module 20026 (VoicePanelMaxCapacityAlert)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -30,13 +30,13 @@ export default function VoicePanelMaxCapacityAlert(channelId) {
     }
     return num;
   }, items1);
-  const obj2 = channelId(5634);
+  const obj2 = channelId(5636);
   const dismissModalCallback = obj2.useDismissModalCallback();
-  const AlertModal = channelId(5634).AlertModal;
+  const AlertModal = channelId(5636).AlertModal;
   const intl = channelId(1113).intl;
   const intl2 = channelId(1113).intl;
   ({ variant: "secondary", text: intl3.string(channelId(1113).t["NX+WJN"]), onPress: dismissModalCallback });
-  const AlertActionButton = channelId(5634).AlertActionButton;
+  const AlertActionButton = channelId(5636).AlertActionButton;
   intl3 = channelId(1113).intl;
   return <AlertModal header={null} title={intl.string(channelId(1113).t.hHbsQj)} content={intl2.formatToPlainString(channelId(1113).t["387SQH"], { count: stateFromStores })} actions={null} />;
 };

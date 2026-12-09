@@ -1,20 +1,20 @@
-// Module ID: 18074
-// Function ID: 18075
+// Module ID: 18076
+// Function ID: 18077
 // Name: VEVOOPropTintColor
-// Dependencies: [32, 19, 17, 5695, 21, 5186, 575, 18071, 5183, 8183, 7655, 18073, 12384, 1089, 2]
+// Dependencies: [32, 19, 17, 5697, 21, 5188, 575, 18073, 5185, 8185, 7657, 18075, 12386, 1089, 2]
 
-// Module 18074 (VEVOOPropTintColor)
+// Module 18076 (VEVOOPropTintColor)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import ColorUtils from "ColorUtils" /* 5183 */;
-import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12384 */;
-import VEVOO from "VEVOO" /* 18071 */;
+import ColorUtils from "ColorUtils" /* 5185 */;
+import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12386 */;
+import VEVOO from "VEVOO" /* 18073 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import VEVOOStore from "VEVOOStore" /* 5695 */;
+import VEVOOStore from "VEVOOStore" /* 5697 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -97,7 +97,7 @@ const memoResult = react.memo(function VEVOOPropTintColor() {
     style: visualEffectViewOverrideSharedStyles.zeroPaddingVertical,
     labelStyle: visualEffectViewOverrideSharedStyles.zeroHeight,
     leadingStyle: visualEffectViewOverrideSharedStyles.enabledSwitchStyle,
-    leading: closure_8(tmp2(7655).FormSwitch, obj4),
+    leading: closure_8(tmp2(7657).FormSwitch, obj4),
     subLabel: tmp14(tmp15, obj8),
     disabled: !tmp7,
     onPress() {
@@ -114,7 +114,7 @@ const memoResult = react.memo(function VEVOOPropTintColor() {
       tmp(obj);
     }
   };
-  const FormRow = tmp2(8183).FormRow;
+  const FormRow = tmp2(8185).FormRow;
   obj4 = {
     value: tmp7,
     onValueChange(arg0) {
@@ -129,11 +129,11 @@ const memoResult = react.memo(function VEVOOPropTintColor() {
   const obj5 = { style: visualEffectViewOverrideSharedStyles.zeroPadding, label: "Blur Tint", trailing: closure_8(closure_5, obj6) };
   obj6 = { style: items };
   items = [tmp.tintColor, { backgroundColor }];
-  const FormRow2 = tmp2(8183).FormRow;
+  const FormRow2 = tmp2(8185).FormRow;
   const items1 = [closure_8(FormRow2, obj5), ];
-  const obj7 = { style: visualEffectViewOverrideSharedStyles.zeroPaddingHorizontal, disabled: !tmp7, label: "Blur Tint Opacity " + str2, subLabel: closure_8(backgroundColor(18073), obj9) };
+  const obj7 = { style: visualEffectViewOverrideSharedStyles.zeroPaddingHorizontal, disabled: !tmp7, label: "Blur Tint Opacity " + str2, subLabel: closure_8(backgroundColor(18075), obj9) };
   str2 = undefined;
-  const FormRow3 = tmp2(8183).FormRow;
+  const FormRow3 = tmp2(8185).FormRow;
   tmp14 = closure_10;
   tmp15 = closure_9;
   if (first1 != null) {

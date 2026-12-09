@@ -1,15 +1,15 @@
-// Module ID: 13070
-// Function ID: 13071
+// Module ID: 13072
+// Function ID: 13073
 // Name: AppLauncherOptionIcon
-// Dependencies: [19, 17, 21, 5186, 575, 2]
+// Dependencies: [19, 17, 21, 5188, 575, 2]
 // Exports: default
 
-// Module 13070 (AppLauncherOptionIcon)
+// Module 13072 (AppLauncherOptionIcon)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;

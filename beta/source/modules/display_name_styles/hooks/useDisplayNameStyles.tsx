@@ -1,12 +1,12 @@
-// Module ID: 6493
-// Function ID: 6494
+// Module ID: 6495
+// Function ID: 6496
 // Name: useDisplayNameStyles
-// Dependencies: [19, 5098, 1389, 6494, 504, 6496, 2]
+// Dependencies: [19, 5100, 1389, 6496, 504, 6498, 2]
 // Exports: default
 
-// Module 6493 (useDisplayNameStyles)
+// Module 6495 (useDisplayNameStyles)
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import GuildMemberStore from "GuildMemberStore" /* 5100 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

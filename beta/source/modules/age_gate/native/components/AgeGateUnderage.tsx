@@ -1,17 +1,17 @@
-// Module ID: 18124
-// Function ID: 18125
+// Module ID: 18126
+// Function ID: 18127
 // Name: AgeGateUnderage
-// Dependencies: [19, 17, 1071, 21, 5186, 575, 7268, 1505, 6828, 6834, 1113, 6640, 7293, 7986, 7292, 5708, 2194, 5722, 2]
+// Dependencies: [19, 17, 1071, 21, 5188, 575, 7270, 1505, 6830, 6836, 1113, 6642, 7295, 7988, 7294, 5710, 2194, 5724, 2]
 // Exports: default
 
-// Module 18124 (AgeGateUnderage)
+// Module 18126 (AgeGateUnderage)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import NavigatorHeader from "NavigatorHeader" /* 6828 */;
+import NavigatorHeader from "NavigatorHeader" /* 6830 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let navigation;

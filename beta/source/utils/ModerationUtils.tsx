@@ -1,15 +1,15 @@
-// Module ID: 16762
-// Function ID: 16763
+// Module ID: 16764
+// Function ID: 16765
 // Name: ModerationUtils
-// Dependencies: [1071, 5013, 574, 16763, 1113, 1197, 2]
+// Dependencies: [1071, 5015, 574, 16765, 1113, 1197, 2]
 // Exports: generateContentFilterHighlightedOptions, generateContentFilterOptions, generateDmSpamOptions, generateExplicitImageOptions, generateVerificationLevelOptions, mapOptionToHighlightedRowOptions
 
-// Module 16762 (ModerationUtils)
+// Module 16764 (ModerationUtils)
 import shims from "shims" /* 574 */;
 import intl11 from "intl" /* 1113 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import DMSafetyConstants from "DMSafetyConstants" /* 5013 */;
-import HighlightedSettingsTypes from "HighlightedSettingsTypes" /* 16763 */;
+import DMSafetyConstants from "DMSafetyConstants" /* 5015 */;
+import HighlightedSettingsTypes from "HighlightedSettingsTypes" /* 16765 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

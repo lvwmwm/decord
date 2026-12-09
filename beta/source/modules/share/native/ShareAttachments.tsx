@@ -1,21 +1,21 @@
-// Module ID: 15256
-// Function ID: 15257
+// Module ID: 15258
+// Function ID: 15259
 // Name: ShareAttachments
-// Dependencies: [19, 17, 21, 1658, 5735, 1188, 5186, 575, 5734, 5183, 1113, 10940, 6526, 2]
+// Dependencies: [19, 17, 21, 1658, 5737, 1188, 5188, 575, 5736, 5185, 1113, 10942, 6528, 2]
 // Exports: default
 
-// Module 15256 (ShareAttachments)
+// Module 15258 (ShareAttachments)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import ColorUtils from "ColorUtils" /* 5183 */;
-import LinearGradientDefault from "LinearGradient" /* 5735 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 6526 */;
-import AttachmentPreviewDefault from "AttachmentPreview" /* 10940 */;
+import ColorUtils from "ColorUtils" /* 5185 */;
+import LinearGradientDefault from "LinearGradient" /* 5737 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 6528 */;
+import AttachmentPreviewDefault from "AttachmentPreview" /* 10942 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import module_1658 from "module_1658" /* 1658 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,20 +1,20 @@
-// Module ID: 16688
-// Function ID: 16689
+// Module ID: 16690
+// Function ID: 16691
 // Name: AccountRemove2faSetting
-// Dependencies: [5, 17, 8417, 21, 560, 16689, 1265, 16690, 1113, 5615, 16684, 11776, 16601, 2]
+// Dependencies: [5, 17, 8419, 21, 560, 16691, 1265, 16692, 1113, 5617, 16686, 11778, 16603, 2]
 
-// Module 16688 (AccountRemove2faSetting)
+// Module 16690 (AccountRemove2faSetting)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1113 */;
 import react_native2 from "react-native" /* 1265 */;
-import SettingsConstants from "SettingsConstants" /* 8417 */;
-import SettingsAccountUtils from "SettingsAccountUtils" /* 16601 */;
-import account_MFAUtils from "account/MFAUtils" /* 16689 */;
-import MfaFactorUtils from "MfaFactorUtils" /* 16690 */;
+import SettingsConstants from "SettingsConstants" /* 8419 */;
+import SettingsAccountUtils from "SettingsAccountUtils" /* 16603 */;
+import account_MFAUtils from "account/MFAUtils" /* 16691 */;
+import MfaFactorUtils from "MfaFactorUtils" /* 16692 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import module_560 from "module_560" /* 560 */;
-import SettingBuilders from "SettingBuilders" /* 11776 */;
+import SettingBuilders from "SettingBuilders" /* 11778 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, closure_2;
@@ -25,7 +25,7 @@ let obj = function _remove2FA() {
     let intl2;
     let intl3;
     let obj10;
-    const f142104 = () => closure_1_6.setState({ isCheckingLastFactor: false });
+    const f142244 = () => closure_1_6.setState({ isCheckingLastFactor: false });
     if (c5 === 2) {
       c5 = 3;
       const str = "Generator functions may not be called on executing generators";
@@ -70,7 +70,7 @@ let obj = function _remove2FA() {
         } else if (1 === tmp4) {
           c3 = 0;
           let obj4 = closure_129_0(closure_129_2[6]);
-          const batchUpdatesResult1 = obj4.batchUpdates(f142104);
+          const batchUpdatesResult1 = obj4.batchUpdates(f142244);
           throw closure_2;
         } else if (arg0 === 1) {
           c5 = 3;
@@ -78,7 +78,7 @@ let obj = function _remove2FA() {
         } else if (arg0 === 2) {
           c3 = 0;
           let obj2 = closure_129_0(closure_129_2[6]);
-          const batchUpdatesResult2 = obj2.batchUpdates(f142104);
+          const batchUpdatesResult2 = obj2.batchUpdates(f142244);
           c5 = 3;
           let obj7 = { value, done: true };
           return obj7;
@@ -86,7 +86,7 @@ let obj = function _remove2FA() {
           closure_0 = value;
           c3 = 0;
           let obj8 = closure_129_0(closure_129_2[6]);
-          const batchUpdatesResult3 = obj8.batchUpdates(f142104);
+          const batchUpdatesResult3 = obj8.batchUpdates(f142244);
           const t = closure_129_0(closure_129_2[8]).t;
           if (closure_0) {
             EA4ZEk = t.xlA7Tl;
@@ -108,7 +108,7 @@ let obj = function _remove2FA() {
           intl3 = closure_129_0(closure_129_2[8]).intl;
           closure_1 = closure_129_3(async (arg0, value) => {
             let obj6;
-            const f145480 = () => closure_1_6.setState({ isCheckingLastFactor: false });
+            const f145626 = () => closure_1_6.setState({ isCheckingLastFactor: false });
             if (c5 === 2) {
               c5 = 3;
               throw new TypeError("Generator functions may not be called on executing generators");
@@ -145,7 +145,7 @@ let obj = function _remove2FA() {
                 } else if (1 === tmp4) {
                   c3 = 0;
                   const obj4 = tmp(closure_2[6]);
-                  obj4.batchUpdates(f145480);
+                  obj4.batchUpdates(f145626);
                   throw closure_2;
                 } else if (arg0 === 1) {
                   c5 = 3;
@@ -153,14 +153,14 @@ let obj = function _remove2FA() {
                 } else if (arg0 === 2) {
                   c3 = 0;
                   const obj2 = tmp(closure_2[6]);
-                  obj2.batchUpdates(f145480);
+                  obj2.batchUpdates(f145626);
                   c5 = 3;
                   const obj9 = { value, done: true };
                   return obj9;
                 } else {
                   c3 = 0;
                   obj = tmp(closure_2[6]);
-                  obj.batchUpdates(f145480);
+                  obj.batchUpdates(f145626);
                   c5 = 3;
                   return { value: "JSON", done: null };
                 }

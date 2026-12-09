@@ -1,17 +1,17 @@
-// Module ID: 15018
-// Function ID: 15019
+// Module ID: 15020
+// Function ID: 15021
 // Name: InAppReportsDeleteMessageElement
-// Dependencies: [32, 19, 6114, 1071, 21, 504, 5567, 6009, 15013, 1113, 5924, 2]
+// Dependencies: [32, 19, 6116, 1071, 21, 504, 5569, 6011, 15015, 1113, 5926, 2]
 // Exports: default
 
-// Module 15018 (InAppReportsDeleteMessageElement)
+// Module 15020 (InAppReportsDeleteMessageElement)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6009 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5569 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6011 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import MessageStore from "MessageStore" /* 6114 */;
+import MessageStore from "MessageStore" /* 6116 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -45,7 +45,7 @@ export default function DeleteMessageElement(message) {
     const obj3 = MessageActionCreatorsDefault;
     obj3.deleteMessage(message.getChannelId(), message.id);
   }, items3);
-  reportId(15013);
+  reportId(15015);
   const intl = message(1113).intl;
   const intl2 = message(1113).intl;
   const intl3 = message(1113).intl;

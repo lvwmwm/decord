@@ -1,10 +1,10 @@
-// Module ID: 14548
-// Function ID: 14549
+// Module ID: 14550
+// Function ID: 14551
 // Name: useGuildProfileGames
-// Dependencies: [19, 2146, 2145, 502, 504, 9303, 1257, 2]
+// Dependencies: [19, 2146, 2145, 502, 504, 9305, 1257, 2]
 // Exports: default, useAllGuildProfileGames
 
-// Module 14548 (useGuildProfileGames)
+// Module 14550 (useGuildProfileGames)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import react from "react" /* 19 */;
 import GameRecord from "GameRecord" /* 2146 */;
@@ -15,7 +15,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require, dependencyMap, game, map, set;
 
-const f107436 = () => authenticated.isAuthenticated();
+const f107528 = () => authenticated.isAuthenticated();
 let result = size.fileFinishedImporting("modules/guild_profile/hooks/useGuildProfileGames.tsx");
 
 export default function useGuildProfileGames(gameActivity) {
@@ -33,7 +33,7 @@ export default function useGuildProfileGames(gameActivity) {
   const tmp2 = dependencyMap;
   let items = [AuthenticationStore];
   const obj = require("get initialized");
-  const stateFromStores = obj.useStateFromStores(items, f107436);
+  const stateFromStores = obj.useStateFromStores(items, f107528);
   require("useGame");
   if (null != games) {
     let items1;
@@ -125,7 +125,7 @@ export function useAllGuildProfileGames(profile) {
   const games = profile.games;
   const items = [AuthenticationStore];
   const obj = require("get initialized");
-  const stateFromStores = obj.useStateFromStores(items, f107436);
+  const stateFromStores = obj.useStateFromStores(items, f107528);
   require("useGame");
   const tmp = _require;
   if (null != games) {

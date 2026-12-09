@@ -1,9 +1,9 @@
-// Module ID: 14186
-// Function ID: 14187
+// Module ID: 14188
+// Function ID: 14189
 // Name: VideoRendererNativeComponent
 // Dependencies: [106, 65, 2]
 
-// Module 14186 (VideoRendererNativeComponent)
+// Module 14188 (VideoRendererNativeComponent)
 import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;

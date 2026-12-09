@@ -1,18 +1,18 @@
-// Module ID: 20148
-// Function ID: 20149
+// Module ID: 20157
+// Function ID: 20158
 // Name: DiceRollLifecycleManager
-// Dependencies: [5035, 5089, 12870, 9905, 5191, 7563, 1113, 6009, 8574, 2]
+// Dependencies: [5037, 5091, 12872, 9907, 5193, 7565, 1113, 6011, 8576, 2]
 
-// Module 20148 (DiceRollLifecycleManager)
+// Module 20157 (DiceRollLifecycleManager)
 import intl3 from "intl" /* 1113 */;
-import MessageConstants from "MessageConstants" /* 5191 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6009 */;
-import MessageParserDefault from "MessageParser" /* 8574 */;
-import DiceRollStore2 from "DiceRollStore" /* 12870 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
-import DiceRollConstants from "DiceRollConstants" /* 9905 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
+import MessageConstants from "MessageConstants" /* 5193 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6011 */;
+import MessageParserDefault from "MessageParser" /* 8576 */;
+import DiceRollStore2 from "DiceRollStore" /* 12872 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5091 */;
+import DiceRollConstants from "DiceRollConstants" /* 9907 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;
 import size from "module_2" /* 2 */;
 
 const DiceRollStore = DiceRollStore2;

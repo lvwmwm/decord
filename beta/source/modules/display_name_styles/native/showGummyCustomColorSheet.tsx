@@ -1,12 +1,12 @@
-// Module ID: 17389
-// Function ID: 17390
+// Module ID: 17391
+// Function ID: 17392
 // Name: showGummyCustomColorSheet
-// Dependencies: [5617, 17390, 2124, 2]
+// Dependencies: [5619, 17392, 2124, 2]
 // Exports: default
 
-// Module 17389 (showGummyCustomColorSheet)
+// Module 17391 (showGummyCustomColorSheet)
 import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
 import size from "module_2" /* 2 */;
 
 const DisplayNameStylesGummyCustomColorSheet = "DisplayNameStylesGummyCustomColorSheet";
@@ -14,6 +14,6 @@ const result = size.fileFinishedImporting("modules/display_name_styles/native/sh
 
 export default function showGummyCustomColorSheet(arg0) {
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequire(17390, dependencyMap.paths), DisplayNameStylesGummyCustomColorSheet, arg0, "stack");
+  obj.openLazy(asyncRequire(17392, dependencyMap.paths), DisplayNameStylesGummyCustomColorSheet, arg0, "stack");
 };
 export const DISPLAY_NAME_STYLES_GUMMY_CUSTOM_COLOR_SHEET_KEY = "DisplayNameStylesGummyCustomColorSheet";

@@ -1,10 +1,10 @@
-// Module ID: 17256
-// Function ID: 17257
+// Module ID: 17258
+// Function ID: 17259
 // Name: subscriptionUtils
 // Dependencies: [38, 2]
 // Exports: getRoleSubscriptionMutationPlanId, getRoleSubscriptionPlanId
 
-// Module 17256 (subscriptionUtils)
+// Module 17258 (subscriptionUtils)
 import _modDef38 from "module_38" /* 38 */;
 import size from "module_2" /* 2 */;
 

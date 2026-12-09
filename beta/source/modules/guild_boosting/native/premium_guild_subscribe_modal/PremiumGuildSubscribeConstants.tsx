@@ -1,9 +1,9 @@
-// Module ID: 6041
-// Function ID: 6042
+// Module ID: 6043
+// Function ID: 6044
 // Name: PremiumGuildSubscribeConstants
 // Dependencies: [2]
 
-// Module 6041 (PremiumGuildSubscribeConstants)
+// Module 6043 (PremiumGuildSubscribeConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_boosting/native/premium_guild_subscribe_modal/PremiumGuildSubscribeConstants.tsx");

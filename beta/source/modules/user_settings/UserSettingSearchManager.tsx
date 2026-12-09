@@ -1,11 +1,11 @@
-// Module ID: 16617
-// Function ID: 16618
+// Module ID: 16619
+// Function ID: 16620
 // Name: UserSettingSearchManager
-// Dependencies: [6577, 16618, 2]
+// Dependencies: [6579, 16620, 2]
 
-// Module 16617 (UserSettingSearchManager)
-import fuzzysearchDefault from "fuzzysearch" /* 6577 */;
-import StringMatchUtils from "StringMatchUtils" /* 16618 */;
+// Module 16619 (UserSettingSearchManager)
+import fuzzysearchDefault from "fuzzysearch" /* 6579 */;
+import StringMatchUtils from "StringMatchUtils" /* 16620 */;
 import size from "module_2" /* 2 */;
 
 let score, set;

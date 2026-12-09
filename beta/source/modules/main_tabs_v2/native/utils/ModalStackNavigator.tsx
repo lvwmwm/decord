@@ -1,16 +1,16 @@
-// Module ID: 10617
-// Function ID: 10618
+// Module ID: 10619
+// Function ID: 10620
 // Name: ModalStackNavigator
-// Dependencies: [19, 21, 10618, 7312, 9013, 10628, 1381, 2]
+// Dependencies: [19, 21, 10620, 7314, 9015, 10630, 1381, 2]
 
-// Module 10617 (ModalStackNavigator)
+// Module 10619 (ModalStackNavigator)
 import Fragment from "Fragment" /* 21 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import Navigator2 from "Navigator" /* 7312 */;
-import HeaderShared from "HeaderShared" /* 9013 */;
-import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10628 */;
+import Navigator2 from "Navigator" /* 7314 */;
+import HeaderShared from "HeaderShared" /* 9015 */;
+import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10630 */;
 import react from "react" /* 19 */;
-import NativeStackView from "NativeStackView" /* 10618 */;
+import NativeStackView from "NativeStackView" /* 10620 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

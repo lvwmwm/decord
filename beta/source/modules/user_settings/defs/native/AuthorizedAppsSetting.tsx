@@ -1,14 +1,14 @@
-// Module ID: 16869
-// Function ID: 16870
+// Module ID: 16871
+// Function ID: 16872
 // Name: AuthorizedAppsSetting
-// Dependencies: [8417, 1071, 11776, 1113, 7282, 16870, 2]
+// Dependencies: [8419, 1071, 11778, 1113, 7284, 16872, 2]
 
-// Module 16869 (AuthorizedAppsSetting)
+// Module 16871 (AuthorizedAppsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
-import KeyIcon from "KeyIcon" /* 7282 */;
-import SettingsConstants from "SettingsConstants" /* 8417 */;
-import SettingBuilders from "SettingBuilders" /* 11776 */;
+import KeyIcon from "KeyIcon" /* 7284 */;
+import SettingsConstants from "SettingsConstants" /* 8419 */;
+import SettingBuilders from "SettingBuilders" /* 11778 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

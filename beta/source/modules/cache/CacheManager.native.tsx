@@ -1,21 +1,21 @@
-// Module ID: 20126
-// Function ID: 20127
+// Module ID: 20135
+// Function ID: 20136
 // Name: CacheManager
-// Dependencies: [5762, 9685, 3, 1088, 7563, 9742, 17628, 1381, 1091, 2]
+// Dependencies: [5764, 9687, 3, 1088, 7565, 9744, 17630, 1381, 1091, 2]
 
-// Module 20126 (CacheManager)
+// Module 20135 (CacheManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import KvCacheVersionDefault from "KvCacheVersion" /* 9742 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5762 */;
-import CacheStore from "CacheStore" /* 9685 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
+import KvCacheVersionDefault from "KvCacheVersion" /* 9744 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5764 */;
+import CacheStore from "CacheStore" /* 9687 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const CacheActionCreators = tmp(17628);
+const CacheActionCreators = tmp(17630);
 const hasOwnProperty = new LoggerDefault("CacheStore");
 const tmp2 = new LoggerDefault("CacheStore");
 let closure_6 = 15 * DurationsDefault.Millis.MINUTE;

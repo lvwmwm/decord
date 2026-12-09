@@ -1,14 +1,14 @@
-// Module ID: 19112
-// Function ID: 19113
+// Module ID: 19121
+// Function ID: 19122
 // Name: ConjureBotPermissionsTip
-// Dependencies: [5, 19, 21, 19113, 10797, 1113, 4338, 7798, 18899, 5899, 19103, 2]
+// Dependencies: [5, 19, 21, 19122, 10799, 1113, 4340, 7800, 18908, 5901, 19112, 2]
 
-// Module 19112 (ConjureBotPermissionsTip)
+// Module 19121 (ConjureBotPermissionsTip)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7798 */;
-import ShieldIcon from "ShieldIcon" /* 10797 */;
-import conjureBotPermissionsTip from "conjureBotPermissionsTip" /* 19103 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7800 */;
+import ShieldIcon from "ShieldIcon" /* 10799 */;
+import conjureBotPermissionsTip from "conjureBotPermissionsTip" /* 19112 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -25,7 +25,7 @@ function BotPermissionsHint(arg0) {
   let tmp = null;
   if (null != pendingBotPermissions) {
     const tmp3 = pendingBotPermissions;
-    pendingBotPermissions(19113);
+    pendingBotPermissions(19122);
     let intl = intl2.intl;
     const format = intl.format;
     let obj2 = {
@@ -34,7 +34,7 @@ function BotPermissionsHint(arg0) {
           return closure_2(...arguments);
         }
     };
-    const wROpSg = pendingBotPermissions(4338).wROpSg;
+    const wROpSg = pendingBotPermissions(4340).wROpSg;
     let obj3 = conjureBotPermissions;
     result = obj3.conjureBotPermissionNames(pendingBotPermissions);
     dependencyMap = _asyncToGenerator(async (arg0, value) => {

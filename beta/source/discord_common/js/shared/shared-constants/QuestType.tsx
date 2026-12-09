@@ -1,9 +1,9 @@
-// Module ID: 9676
-// Function ID: 9677
+// Module ID: 9678
+// Function ID: 9679
 // Name: QuestType
 // Dependencies: [2]
 
-// Module 9676 (QuestType)
+// Module 9678 (QuestType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/QuestType.tsx");

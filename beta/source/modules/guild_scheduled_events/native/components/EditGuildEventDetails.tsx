@@ -1,22 +1,22 @@
-// Module ID: 9183
-// Function ID: 9184
+// Module ID: 9185
+// Function ID: 9186
 // Name: EditGuildEventDetails
-// Dependencies: [32, 19, 5818, 5041, 21, 5186, 2174, 1113, 9070, 5195, 1505, 5708, 5722, 2023, 9083, 9089, 9173, 9091, 2]
+// Dependencies: [32, 19, 5820, 5043, 21, 5188, 2174, 1113, 9072, 5197, 1505, 5710, 5724, 2023, 9085, 9091, 9175, 9093, 2]
 // Exports: default
 
-// Module 9183 (EditGuildEventDetails)
+// Module 9185 (EditGuildEventDetails)
 import intl9 from "intl" /* 1113 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2023 */;
 import _modDef2174 from "module_2174" /* 2174 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5041 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5195 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5818 */;
-import ScheduleUtils from "ScheduleUtils" /* 9070 */;
-import EditGuildEventUtils from "EditGuildEventUtils" /* 9083 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5043 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5197 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5820 */;
+import ScheduleUtils from "ScheduleUtils" /* 9072 */;
+import EditGuildEventUtils from "EditGuildEventUtils" /* 9085 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let current, navigation;
@@ -50,7 +50,7 @@ export default function EditGuildEventDetails(guildEvent) {
   let name;
   let scheduledStartTime;
   let tmp12;
-  const f96341 = () => {
+  const f96430 = () => {
     const obj = ScheduleUtils;
     return obj.recurrenceRuleToOption(_modDef2174(scheduledStartTime), recurrenceRule);
   };
@@ -83,8 +83,8 @@ export default function EditGuildEventDetails(guildEvent) {
     }
     return addResult;
   }, items1);
-  [c6, c7] = recurrenceRule(memo.useState(f96341), 2);
-  const tmp4 = recurrenceRule(memo.useState(f96341), 2);
+  [c6, c7] = recurrenceRule(memo.useState(f96430), 2);
+  const tmp4 = recurrenceRule(memo.useState(f96430), 2);
   const memo2 = memo.useMemo(() => onChange(scheduledEndTime[6])(), []);
   const items2 = [memo];
   const memo3 = memo.useMemo(() => {

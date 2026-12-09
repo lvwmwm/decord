@@ -1,15 +1,15 @@
-// Module ID: 14523
-// Function ID: 14524
+// Module ID: 14525
+// Function ID: 14526
 // Name: openConjureProjectsSheet
-// Dependencies: [5370, 14524, 10761, 5617, 14527, 2124, 2]
+// Dependencies: [5372, 14526, 10763, 5619, 14529, 2124, 2]
 // Exports: default, showConjureProjectsSheet
 
-// Module 14523 (openConjureProjectsSheet)
+// Module 14525 (openConjureProjectsSheet)
 import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10761 */;
-import useConjureProjectGroups from "useConjureProjectGroups" /* 14524 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10763 */;
+import useConjureProjectGroups from "useConjureProjectGroups" /* 14526 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5372 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/projects/native/openConjureProjectsSheet.tsx");
@@ -22,9 +22,9 @@ export default function openConjureProjectsSheet() {
     }
   }
   const obj2 = ActionSheetActionCreatorsDefault;
-  obj2.openLazy(asyncRequire(14527, dependencyMap.paths), "ConjureProjectsSheet");
+  obj2.openLazy(asyncRequire(14529, dependencyMap.paths), "ConjureProjectsSheet");
 };
 export function showConjureProjectsSheet() {
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequire(14527, dependencyMap.paths), "ConjureProjectsSheet");
+  obj.openLazy(asyncRequire(14529, dependencyMap.paths), "ConjureProjectsSheet");
 }

@@ -1,10 +1,10 @@
-// Module ID: 14839
-// Function ID: 14840
+// Module ID: 14841
+// Function ID: 14842
 // Name: EmbeddedApplicationInstanceUtils
-// Dependencies: [19, 1113, 12176, 14223, 2]
+// Dependencies: [19, 1113, 12178, 14225, 2]
 // Exports: useJoinOrStartButtonState
 
-// Module 14839 (EmbeddedApplicationInstanceUtils)
+// Module 14841 (EmbeddedApplicationInstanceUtils)
 import intl12 from "intl" /* 1113 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -30,7 +30,7 @@ function getJoinOrStartButtonState(channel) {
     stringResult = string(t.sqe0hj);
     tmp6 = tmp2;
   }
-  const tmp6Result = tmp6(12176);
+  const tmp6Result = tmp6(12178);
   const result = tmp6Result.isActivitiesInTextEnabled(channel);
   if (null != embeddedActivity) {
     if (null != currentEmbeddedActivity) {
@@ -53,27 +53,27 @@ function getJoinOrStartButtonState(channel) {
     return obj3;
   } else {
     if (null != joinability) {
-      if (joinability !== tmp6(14223).EmbeddedActivityJoinability.CAN_JOIN) {
+      if (joinability !== tmp6(14225).EmbeddedActivityJoinability.CAN_JOIN) {
         let stringResult2;
-        if (tmp6(14223).EmbeddedActivityJoinability.NO_USE_EMBEDDED_ACTIVITIES_PERMISSION === joinability) {
+        if (tmp6(14225).EmbeddedActivityJoinability.NO_USE_EMBEDDED_ACTIVITIES_PERMISSION === joinability) {
           const intl9 = tmp6(1113).intl;
           stringResult2 = intl9.string(tmp6(1113).t.hHGrWz);
-        } else if (tmp6(14223).EmbeddedActivityJoinability.ACTIVITY_AGE_GATED === joinability) {
+        } else if (tmp6(14225).EmbeddedActivityJoinability.ACTIVITY_AGE_GATED === joinability) {
           const intl8 = tmp6(1113).intl;
           stringResult2 = intl8.string(tmp6(1113).t["4WuFRE"]);
-        } else if (tmp6(14223).EmbeddedActivityJoinability.CHANNEL_CONTENT_GATED === joinability) {
+        } else if (tmp6(14225).EmbeddedActivityJoinability.CHANNEL_CONTENT_GATED === joinability) {
           const intl7 = tmp6(1113).intl;
           stringResult2 = intl7.string(tmp6(1113).t.pKLV22);
-        } else if (tmp6(14223).EmbeddedActivityJoinability.ACTIVITIES_FEATURE_NOT_ENABLED_FOR_OS === joinability) {
+        } else if (tmp6(14225).EmbeddedActivityJoinability.ACTIVITIES_FEATURE_NOT_ENABLED_FOR_OS === joinability) {
           const intl6 = tmp6(1113).intl;
           stringResult2 = intl6.string(tmp6(1113).t.uGDCcw);
-        } else if (tmp6(14223).EmbeddedActivityJoinability.ACTIVITY_NOT_SUPPORTED_ON_OS === joinability) {
+        } else if (tmp6(14225).EmbeddedActivityJoinability.ACTIVITY_NOT_SUPPORTED_ON_OS === joinability) {
           const intl5 = tmp6(1113).intl;
           stringResult2 = intl5.string(tmp6(1113).t.UXoQTp);
-        } else if (tmp6(14223).EmbeddedActivityJoinability.CHANNEL_FULL === joinability) {
+        } else if (tmp6(14225).EmbeddedActivityJoinability.CHANNEL_FULL === joinability) {
           const intl4 = tmp6(1113).intl;
           stringResult2 = intl4.string(tmp6(1113).t.rZfiNq);
-        } else if (tmp6(14223).EmbeddedActivityJoinability.NO_CHANNEL_CONNECT_PERMISSION === joinability) {
+        } else if (tmp6(14225).EmbeddedActivityJoinability.NO_CHANNEL_CONNECT_PERMISSION === joinability) {
           const intl3 = tmp6(1113).intl;
           stringResult2 = intl3.string(tmp6(1113).t.w5SAps);
         } else {

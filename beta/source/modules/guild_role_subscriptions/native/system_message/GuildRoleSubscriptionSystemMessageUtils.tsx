@@ -1,14 +1,14 @@
-// Module ID: 12391
-// Function ID: 12392
+// Module ID: 12393
+// Function ID: 12394
 // Name: system_message/GuildRoleSubscriptionSystemMessageUtils
-// Dependencies: [1071, 6009, 8432, 5567, 2]
+// Dependencies: [1071, 6011, 8434, 5569, 2]
 // Exports: handleRoleSubscriptionPurchaseSystemMessageCtaClicked
 
-// Module 12391 (system_message/GuildRoleSubscriptionSystemMessageUtils)
+// Module 12393 (system_message/GuildRoleSubscriptionSystemMessageUtils)
 import Constants from "Constants" /* 1071 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6009 */;
-import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8432 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5569 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6011 */;
+import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8434 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

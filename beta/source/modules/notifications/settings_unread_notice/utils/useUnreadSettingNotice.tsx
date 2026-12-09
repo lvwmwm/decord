@@ -1,12 +1,12 @@
-// Module ID: 11686
-// Function ID: 11687
+// Module ID: 11688
+// Function ID: 11689
 // Name: useUnreadSettingNotice
-// Dependencies: [32, 19, 5039, 10901, 504, 11687, 2]
+// Dependencies: [32, 19, 5041, 10903, 504, 11689, 2]
 // Exports: default
 
-// Module 11686 (useUnreadSettingNotice)
-import ChannelRecord from "ChannelRecord" /* 5039 */;
-import UnreadSettingNoticeStore2Default from "UnreadSettingNoticeStore2" /* 11687 */;
+// Module 11688 (useUnreadSettingNotice)
+import ChannelRecord from "ChannelRecord" /* 5041 */;
+import UnreadSettingNoticeStore2Default from "UnreadSettingNoticeStore2" /* 11689 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

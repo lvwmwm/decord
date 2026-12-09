@@ -1,9 +1,9 @@
-// Module ID: 7720
-// Function ID: 7721
+// Module ID: 7722
+// Function ID: 7723
 // Name: SpotifyStore
-// Dependencies: [2144, 502, 7419, 6019, 5569, 6027, 5392, 7721, 1071, 7421, 1088, 3, 5030, 572, 559, 7722, 12, 1258, 558, 7739, 7740, 1257, 504, 7741, 2]
+// Dependencies: [2144, 502, 7421, 6021, 5571, 6029, 5394, 7723, 1071, 7423, 1088, 3, 5032, 572, 559, 7724, 12, 1258, 558, 7741, 7742, 1257, 504, 7743, 2]
 
-// Module 7720 (SpotifyStore)
+// Module 7722 (SpotifyStore)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
@@ -11,21 +11,21 @@ import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Timers from "Timers" /* 5030 */;
-import SpotifyActionCreators from "SpotifyActionCreators" /* 7722 */;
-import stopSyncingUserActivityDefault from "stopSyncingUserActivity" /* 7739 */;
-import useIsSpeaking from "useIsSpeaking" /* 7740 */;
-import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7741 */;
+import Timers from "Timers" /* 5032 */;
+import SpotifyActionCreators from "SpotifyActionCreators" /* 7724 */;
+import stopSyncingUserActivityDefault from "stopSyncingUserActivity" /* 7741 */;
+import useIsSpeaking from "useIsSpeaking" /* 7742 */;
+import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7743 */;
 import RunningGameStore from "RunningGameStore" /* 2144 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7419 */;
-import IdleStore from "IdleStore" /* 6019 */;
-import PresenceStore from "PresenceStore" /* 5569 */;
-import SpeakingStore from "SpeakingStore" /* 6027 */;
-import VoiceStateStore from "VoiceStateStore" /* 5392 */;
-import SpotifyConstants from "SpotifyConstants" /* 7721 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7421 */;
+import IdleStore from "IdleStore" /* 6021 */;
+import PresenceStore from "PresenceStore" /* 5571 */;
+import SpeakingStore from "SpeakingStore" /* 6029 */;
+import VoiceStateStore from "VoiceStateStore" /* 5394 */;
+import SpotifyConstants from "SpotifyConstants" /* 7723 */;
 import Constants from "Constants" /* 1071 */;
-import Platforms from "Platforms" /* 7421 */;
+import Platforms from "Platforms" /* 7423 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -38,13 +38,13 @@ let closure_17;
 let closure_19;
 let closure_20;
 let map1;
-const f93057 = (is_active) => is_active.is_active;
-const f93058 = (party) => {
+const f93146 = (is_active) => is_active.is_active;
+const f93147 = (party) => {
   const tmp = null != party.party && null != party.party.id && closure_1_14(party.party.id);
   return tmp;
 };
-const f93061 = () => closure_1_35.stop();
-const f93068 = () => {
+const f93150 = () => closure_1_35.stop();
+const f93157 = () => {
   let accessToken;
   let accountId;
   let obj2;
@@ -85,12 +85,12 @@ function upsertAccount(accountId, accessToken) {
       obj._requestedDisconnect = false;
       obj._requestedConnect = false;
       const obj2 = _modDef12;
-      obj.handleDeviceStateChange = obj2.throttle(f93068, closure_29);
+      obj.handleDeviceStateChange = obj2.throttle(f93157, closure_29);
       obj.accountId = accountId;
       obj.accessToken = accessToken;
       const self2 = this;
       const self3 = this;
-      const interval = new obj(5030).Interval();
+      const interval = new obj(5032).Interval();
       obj.pingInterval = interval;
       const self4 = this;
       const self5 = this;
@@ -151,7 +151,7 @@ function activitySync(userId, activity, arg2) {
           continue;
         } else {
           let arr = tmp5[tmp4];
-          let found = arr.find(f93057);
+          let found = arr.find(f93146);
           if (null == found) {
             continue;
           } else {
@@ -260,7 +260,7 @@ function handleUserActivitySyncStop() {
           continue;
         } else {
           let arr = tmp15[tmp14];
-          let found = arr.find(f93057);
+          let found = arr.find(f93146);
           if (null == found) {
             continue;
           } else {
@@ -339,7 +339,7 @@ function autoPause() {
             continue;
           } else {
             let arr = tmp4[tmp3];
-            let found = arr.find(f93057);
+            let found = arr.find(f93146);
             if (null == found) {
               continue;
             } else {
@@ -576,10 +576,10 @@ class SpotifySocket {
     obj._requestedDisconnect = false;
     obj._requestedConnect = false;
     let obj2 = _modDef12;
-    obj.handleDeviceStateChange = obj2.throttle(f93068, closure_29);
+    obj.handleDeviceStateChange = obj2.throttle(f93157, closure_29);
     obj.accountId = accountId;
     obj.accessToken = accessToken;
-    const interval = new obj(5030).Interval();
+    const interval = new obj(5032).Interval();
     obj.pingInterval = interval;
     obj.backoff = new BackoffDefault(undefined, MINUTE);
     const tmp2 = new BackoffDefault(undefined, MINUTE);
@@ -597,7 +597,7 @@ class SpotifySocket {
       self._requestedDisconnect = false;
       self._requestedConnect = true;
       ({ accountId, accessToken } = self);
-      const SpotifyAPI = self(7722).SpotifyAPI;
+      const SpotifyAPI = self(7724).SpotifyAPI;
       const request = { url: constants.PLAYER, query: obj, onlyRetryOnAuthorizationErrors: true };
       const _HermesInternal = HermesInternal;
       const get = SpotifyAPI.get;
@@ -782,7 +782,7 @@ class SpotifyStore extends Store {
                 continue;
               } else {
                 let arr = tmp6[tmp5];
-                let found = arr.find(f93057);
+                let found = arr.find(f93146);
                 if (null == found) {
                   continue;
                 } else {
@@ -800,7 +800,7 @@ class SpotifyStore extends Store {
         flag = false;
         if (null != tmp3) {
           const userId = closure_4.userId;
-          const findActivityResult = closure_10.findActivity(userId, f93058);
+          const findActivityResult = closure_10.findActivity(userId, f93147);
           if (null == findActivityResult) {
             closure_37.start(closure_25, () => {
               const tmp = null != _null2 && _null2.userId === userId;
@@ -850,7 +850,7 @@ class SpotifyStore extends Store {
             continue;
           } else {
             let arr = tmp5[tmp4];
-            let found = arr.find(f93057);
+            let found = arr.find(f93146);
             if (null == found) {
               continue;
             } else {
@@ -909,7 +909,7 @@ class SpotifyStore extends Store {
             continue;
           } else {
             let arr = tmp5[tmp4];
-            let found = arr.find(f93057);
+            let found = arr.find(f93146);
             if (null == found) {
               continue;
             } else {
@@ -964,7 +964,7 @@ class SpotifyStore extends Store {
     if (null == _null) {
       let findActivityResult = null;
       if (null != _null2) {
-        findActivityResult = PresenceStore.findActivity(_null2.userId, f93058);
+        findActivityResult = PresenceStore.findActivity(_null2.userId, f93147);
       }
       return findActivityResult;
     } else {
@@ -1154,7 +1154,7 @@ let obj = {
       if (id === AuthenticationStore.getId()) {
         const result = VoiceStateStore.isCurrentClientInVoiceChannel();
         const obj5 = { userId: id, checkSoundSharing: true };
-        const obj8 = device(7740);
+        const obj8 = device(7742);
         if (result) {
           if (obj8.getIsSpeaking(obj5)) {
             if (null != closure_3) {
@@ -1163,7 +1163,7 @@ let obj = {
             }
           }
         }
-        timeout1.start(100, f93061, false);
+        timeout1.start(100, f93150, false);
       }
       if (null != tmp10) {
         if (!(null != device && null != _null2 && 0 === position && !isPlaying)) {
@@ -1246,7 +1246,7 @@ let obj = {
             continue;
           } else {
             let arr = tmp5[tmp4];
-            let found = arr.find(f93057);
+            let found = arr.find(f93146);
             if (null == found) {
               continue;
             } else {
@@ -1321,7 +1321,7 @@ let obj = {
           }
         }
       }
-      timeout1.start(100, f93061, false);
+      timeout1.start(100, f93150, false);
     }
     return false;
   },
@@ -1342,7 +1342,7 @@ let obj = {
             }
           }
         }
-        timeout1.start(100, f93061, false);
+        timeout1.start(100, f93150, false);
       }
       return acc;
     }, false);

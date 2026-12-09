@@ -1,10 +1,10 @@
-// Module ID: 17747
-// Function ID: 17748
+// Module ID: 17749
+// Function ID: 17750
 // Name: CaptchaTestUtils
-// Dependencies: [17748, 2]
+// Dependencies: [17750, 2]
 
-// Module 17747 (CaptchaTestUtils)
-import CaptchaTestActionCreators from "CaptchaTestActionCreators" /* 17748 */;
+// Module 17749 (CaptchaTestUtils)
+import CaptchaTestActionCreators from "CaptchaTestActionCreators" /* 17750 */;
 import size from "module_2" /* 2 */;
 
 const entries = Object.entries(CaptchaTestActionCreators.HCaptchaDifficulty);

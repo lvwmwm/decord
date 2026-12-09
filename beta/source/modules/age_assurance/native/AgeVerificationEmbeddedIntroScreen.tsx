@@ -1,20 +1,20 @@
-// Module ID: 12463
-// Function ID: 12464
+// Module ID: 12465
+// Function ID: 12466
 // Name: AgeVerificationEmbeddedIntroScreen
-// Dependencies: [19, 1071, 21, 5186, 575, 7980, 12459, 12464, 7983, 7985, 5707, 7986, 5708, 5834, 12466, 1113, 3562, 7975, 2194, 2]
+// Dependencies: [19, 1071, 21, 5188, 575, 7982, 12461, 12466, 7985, 7987, 5709, 7988, 5710, 5836, 12468, 1113, 3564, 7977, 2194, 2]
 // Exports: default
 
-// Module 12463 (AgeVerificationEmbeddedIntroScreen)
+// Module 12465 (AgeVerificationEmbeddedIntroScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
-import _modDef3562 from "module_3562" /* 3562 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7975 */;
-import AgeVerificationGetStartedModal from "AgeVerificationGetStartedModal" /* 12459 */;
-import useAgeVerificationMethodsDefault from "useAgeVerificationMethods" /* 12464 */;
+import _modDef3564 from "module_3564" /* 3564 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7977 */;
+import AgeVerificationGetStartedModal from "AgeVerificationGetStartedModal" /* 12461 */;
+import useAgeVerificationMethodsDefault from "useAgeVerificationMethods" /* 12466 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -45,7 +45,7 @@ export default function AgeVerificationEmbeddedIntroScreen(arg0) {
   ({ entryPoint, navigation } = arg0);
   ({ onClose, modalSessionId, classificationId } = arg0);
   const tmp = closure_7();
-  let obj = navigation(7980);
+  let obj = navigation(7982);
   const items = [navigation];
   const isSuspendedUser = obj.useIsSuspendedUser();
   const callback = react.useCallback(() => {
@@ -53,29 +53,29 @@ export default function AgeVerificationEmbeddedIntroScreen(arg0) {
   }, items);
   const ageVerificationMethods = useAgeVerificationMethodsDefault({ onClose, classificationId, onGoogleWalletSelect: callback }).ageVerificationMethods;
   const obj2 = { children: closure_6(ModalContent, obj3) };
-  const ModalScreen = navigation(7983).ModalScreen;
+  const ModalScreen = navigation(7985).ModalScreen;
   obj3 = { children: items4 };
-  ModalContent = navigation(7985).ModalContent;
+  ModalContent = navigation(7987).ModalContent;
   const obj4 = { align: "center", justify: "center", spacing: 24, children: items3 };
-  const Stack = navigation(5707).Stack;
+  const Stack = navigation(5709).Stack;
   const obj5 = { align: "center", justify: "center", spacing: 16, children: items1 };
-  const Stack2 = navigation(5707).Stack;
-  items1 = [closure_5(navigation(7986).ShieldSpotIllustration, { height: 100, width: 177 }), ];
+  const Stack2 = navigation(5709).Stack;
+  items1 = [closure_5(navigation(7988).ShieldSpotIllustration, { height: 100, width: 177 }), ];
   const obj6 = { align: "center", justify: "center", spacing: 8, children: items2 };
-  const Stack3 = navigation(5707).Stack;
+  const Stack3 = navigation(5709).Stack;
   const obj7 = { accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: obj8.getAgeVerificationGetStartedTitle(entryPoint) };
-  const Text = navigation(5708).Text;
-  obj8 = navigation(5834);
+  const Text = navigation(5710).Text;
+  obj8 = navigation(5836);
   items2 = [closure_5(Text, obj7), ];
   const obj9 = { variant: "body-md/medium", color: "text-strong", style: tmp.header, children: obj10.getAgeVerificationGetStartedSubtitle(entryPoint, undefined, isSuspendedUser) };
-  const Text2 = navigation(5708).Text;
-  obj10 = navigation(5834);
+  const Text2 = navigation(5710).Text;
+  obj10 = navigation(5836);
   items2[1] = closure_5(Text2, obj9);
   items1[1] = closure_6(Stack3, obj6);
-  items3 = [closure_6(Stack2, obj5), closure_5(navigation(12466).AgeVerificationMethodsContainer, { ageVerificationMethods, modalSessionId })];
+  items3 = [closure_6(Stack2, obj5), closure_5(navigation(12468).AgeVerificationMethodsContainer, { ageVerificationMethods, modalSessionId })];
   items4 = [closure_6(Stack, obj4), ];
-  const obj11 = { variant: "body-xs/medium", color: "text-muted", style: tmp.helpLink, children: intl.format(_modDef3562.lG69e1, obj12) };
-  const Text3 = navigation(5708).Text;
+  const obj11 = { variant: "body-xs/medium", color: "text-muted", style: tmp.helpLink, children: intl.format(_modDef3564.lG69e1, obj12) };
+  const Text3 = navigation(5710).Text;
   intl = navigation(1113).intl;
   obj12 = {
     handleOnHelpUrlHook() {

@@ -1,13 +1,13 @@
-// Module ID: 20831
-// Function ID: 20832
+// Module ID: 20840
+// Function ID: 20841
 // Name: AVErrorScreenshareOSError
-// Dependencies: [1381, 5594, 20820, 5769, 2]
+// Dependencies: [1381, 5596, 20829, 5771, 2]
 
-// Module 20831 (AVErrorScreenshareOSError)
+// Module 20840 (AVErrorScreenshareOSError)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AVError from "AVError" /* 5594 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5769 */;
-import AVErrorContext from "AVErrorContext" /* 20820 */;
+import AVError from "AVError" /* 5596 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5771 */;
+import AVErrorContext from "AVErrorContext" /* 20829 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = BigInt(-3821);

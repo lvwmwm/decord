@@ -1,29 +1,29 @@
-// Module ID: 18752
-// Function ID: 18753
+// Module ID: 18761
+// Function ID: 18762
 // Name: ICYMICustomScoresGuildScreen
-// Dependencies: [32, 19, 17, 9719, 5035, 5057, 6046, 8910, 21, 5186, 575, 504, 5804, 8921, 1113, 5617, 18753, 2124, 6698, 6800, 1188, 10899, 5708, 9721, 1633, 18754, 12842, 7570, 2]
+// Dependencies: [32, 19, 17, 9721, 5037, 5059, 6048, 8912, 21, 5188, 575, 504, 5806, 8923, 1113, 5619, 18762, 2124, 6700, 6802, 1188, 10901, 5710, 9723, 1633, 18763, 12844, 7572, 2]
 // Exports: default
 
-// Module 18752 (ICYMICustomScoresGuildScreen)
+// Module 18761 (ICYMICustomScoresGuildScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import ICYMIUtils from "ICYMIUtils" /* 8921 */;
-import ChannelListState from "ChannelListState" /* 9721 */;
-import ChevronSmallDownIcon2 from "ChevronSmallDownIcon" /* 12842 */;
-import ICYMIContentSettingControl from "ICYMIContentSettingControl" /* 18754 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import ICYMIUtils from "ICYMIUtils" /* 8923 */;
+import ChannelListState from "ChannelListState" /* 9723 */;
+import ChevronSmallDownIcon2 from "ChevronSmallDownIcon" /* 12844 */;
+import ICYMIContentSettingControl from "ICYMIContentSettingControl" /* 18763 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ChannelListStore from "ChannelListStore" /* 9719 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
-import ICYMIStore from "ICYMIStore" /* 8910 */;
+import ChannelListStore from "ChannelListStore" /* 9721 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import GuildStore from "GuildStore" /* 5059 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6048 */;
+import ICYMIStore from "ICYMIStore" /* 8912 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, item;
@@ -185,7 +185,7 @@ export default function ICYMICustomScoresGuildScreen(navigation) {
   const items2 = [ICYMIStore];
   const tmp2Result = navigation(504);
   const stateFromStores1 = tmp2Result.useStateFromStores(items2, () => ICYMIStore.getCustomGuildScore(guildId));
-  const tmp2Result3 = navigation(8921);
+  const tmp2Result3 = navigation(8923);
   const numberToCustomScoreResult = tmp2Result3.numberToCustomScore(stateFromStores1);
   react = numberToCustomScoreResult;
   const items3 = [ChannelListStore];
@@ -220,13 +220,13 @@ export default function ICYMICustomScoresGuildScreen(navigation) {
               if (0 !== arr3.length) {
                 let intl3 = tmp37(1113).intl;
                 let stringResult = intl3.string(tmp37(1113).t.GSfOoo);
-                if (first === tmp37(9721).SECTION_INDEX_FAVORITES) {
+                if (first === tmp37(9723).SECTION_INDEX_FAVORITES) {
                   let intl2 = tmp37(1113).intl;
                   stringResult = intl2.string(tmp37(1113).t.mlPMCy);
-                } else if (first === tmp37(9721).SECTION_INDEX_RECENTS) {
+                } else if (first === tmp37(9723).SECTION_INDEX_RECENTS) {
                   let intl = tmp37(1113).intl;
                   stringResult = intl.string(tmp37(1113).t.gKcrqM);
-                } else if (first >= tmp37(9721).SECTION_INDEX_FIRST_NAMED_CATEGORY) {
+                } else if (first >= tmp37(9723).SECTION_INDEX_FIRST_NAMED_CATEGORY) {
                   let namedCategoryFromSection = obj4.getNamedCategoryFromSection(first);
                   let str;
                   if (namedCategoryFromSection != null) {
@@ -310,6 +310,6 @@ export default function ICYMICustomScoresGuildScreen(navigation) {
   }, items5);
   obj4 = { contentInset: rect, showsVerticalScrollIndicator: false, renderItem: callback, data: memo, keyExtractor };
   rect = { bottom, top: guildId(575).space.PX_12 };
-  AnimatedFlashList = tmp2(7570).AnimatedFlashList;
+  AnimatedFlashList = tmp2(7572).AnimatedFlashList;
   return closure_11(guildChannels, obj3);
 };

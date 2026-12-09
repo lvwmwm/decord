@@ -1,14 +1,14 @@
-// Module ID: 18939
-// Function ID: 18940
+// Module ID: 18948
+// Function ID: 18949
 // Name: useConjureProjectSettingsDraft
-// Dependencies: [5, 32, 19, 5370, 504, 18940, 18917, 7822, 13809, 13808, 7679, 18942, 5371, 7798, 7786, 10767, 1113, 4338, 18922, 7756, 2]
+// Dependencies: [5, 32, 19, 5372, 504, 18949, 18926, 7824, 13811, 13810, 7681, 18951, 5373, 7800, 7788, 10769, 1113, 4340, 18931, 7758, 2]
 // Exports: default
 
-// Module 18939 (useConjureProjectSettingsDraft)
+// Module 18948 (useConjureProjectSettingsDraft)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5372 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

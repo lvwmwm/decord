@@ -1,10 +1,10 @@
-// Module ID: 11554
-// Function ID: 11555
+// Module ID: 11556
+// Function ID: 11557
 // Name: YYTextReplacementExperiment
 // Dependencies: [1454, 2]
 // Exports: shouldEnableYYTextReplacement
 
-// Module 11554 (YYTextReplacementExperiment)
+// Module 11556 (YYTextReplacementExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

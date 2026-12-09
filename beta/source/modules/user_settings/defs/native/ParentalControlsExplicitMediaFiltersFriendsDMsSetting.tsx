@@ -1,19 +1,19 @@
-// Module ID: 18028
-// Function ID: 18029
+// Module ID: 18030
+// Function ID: 18031
 // Name: ParentalControlsExplicitMediaFiltersFriendsDMsSetting
-// Dependencies: [8277, 8417, 16741, 8597, 16745, 1113, 16751, 1197, 11776, 2]
+// Dependencies: [8279, 8419, 16743, 8599, 16747, 1113, 16753, 1197, 11778, 2]
 
-// Module 18028 (ParentalControlsExplicitMediaFiltersFriendsDMsSetting)
+// Module 18030 (ParentalControlsExplicitMediaFiltersFriendsDMsSetting)
 import intl3 from "intl" /* 1113 */;
-import SettingsConstants from "SettingsConstants" /* 8417 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16741 */;
-import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 16745 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8277 */;
-import SettingBuilders from "SettingBuilders" /* 11776 */;
+import SettingsConstants from "SettingsConstants" /* 8419 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16743 */;
+import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 16747 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8279 */;
+import SettingBuilders from "SettingBuilders" /* 11778 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const ExplicitMediaRedactionUtils = tmp(8597);
+const ExplicitMediaRedactionUtils = tmp(8599);
 const MobileUserSettings = SettingsConstants.MobileUserSettings;
 let obj = {
   useTitle: function getTitle() {
@@ -40,7 +40,7 @@ let obj = {
     let items;
     const selectedTeenId = FamilyCenterStore.getSelectedTeenId();
     if (null != selectedTeenId) {
-      let obj = selectedTeenId(16745);
+      let obj = selectedTeenId(16747);
       const explicitContentFriendDm = obj.getExplicitContentSettingOrDefault(selectedTeenId).explicitContentFriendDm;
       const intl = selectedTeenId(1113).intl;
       const stringResult = intl.string(selectedTeenId(1113).t.GYpoAq);
@@ -55,8 +55,8 @@ let obj = {
         currentValue: explicitContentFriendDm,
         excluded: items
       };
-      const handleSensitiveMediaFilterPress = selectedTeenId(16751).handleSensitiveMediaFilterPress;
-      selectedTeenId(16751);
+      const handleSensitiveMediaFilterPress = selectedTeenId(16753).handleSensitiveMediaFilterPress;
+      selectedTeenId(16753);
       intl2 = selectedTeenId(1113).intl;
       items = [selectedTeenId(1197).ExplicitContentRedaction.SHOW];
       const result = handleSensitiveMediaFilterPress(obj2);

@@ -1,14 +1,14 @@
-// Module ID: 8514
-// Function ID: 8515
+// Module ID: 8516
+// Function ID: 8517
 // Name: FacebookNeutralIcon
-// Dependencies: [19, 21, 575, 5903, 8515, 2]
+// Dependencies: [19, 21, 575, 5905, 8517, 2]
 // Exports: FacebookNeutralIcon
 
-// Module 8514 (FacebookNeutralIcon)
+// Module 8516 (FacebookNeutralIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5903 */;
-import AssetRegistry from "AssetRegistry" /* 8515 */;
+import BaseIconImage2 from "BaseIconImage" /* 5905 */;
+import AssetRegistry from "AssetRegistry" /* 8517 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

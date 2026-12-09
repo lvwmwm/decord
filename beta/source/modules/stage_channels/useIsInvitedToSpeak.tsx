@@ -1,14 +1,14 @@
-// Module ID: 11548
-// Function ID: 11549
+// Module ID: 11550
+// Function ID: 11551
 // Name: useIsInvitedToSpeak
-// Dependencies: [502, 5089, 504, 5797, 2]
+// Dependencies: [502, 5091, 504, 5799, 2]
 // Exports: default
 
-// Module 11548 (useIsInvitedToSpeak)
+// Module 11550 (useIsInvitedToSpeak)
 import get_initialized from "get initialized" /* 504 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5797 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5799 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5091 */;
 import size from "module_2" /* 2 */;
 
 const useAudienceRequestToSpeakStateDefault = useAudienceRequestToSpeakState;

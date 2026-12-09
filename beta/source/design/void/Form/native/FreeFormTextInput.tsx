@@ -1,20 +1,20 @@
-// Module ID: 7263
-// Function ID: 7264
+// Module ID: 7265
+// Function ID: 7266
 // Name: FreeFormTextInput
-// Dependencies: [19, 17, 21, 5186, 575, 6809, 1113, 1188, 7264, 38, 2]
+// Dependencies: [19, 17, 21, 5188, 575, 6811, 1113, 1188, 7266, 38, 2]
 // Exports: default
 
-// Module 7263 (FreeFormTextInput)
+// Module 7265 (FreeFormTextInput)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import Pressables from "Pressables" /* 6809 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7264 */;
+import Pressables from "Pressables" /* 6811 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7266 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

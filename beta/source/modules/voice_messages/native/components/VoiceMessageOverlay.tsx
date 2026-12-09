@@ -1,9 +1,9 @@
-// Module ID: 13575
-// Function ID: 13576
+// Module ID: 13577
+// Function ID: 13578
 // Name: VoiceMessageOverlay
-// Dependencies: [32, 19, 17, 5187, 5035, 12871, 12872, 1071, 12873, 21, 1658, 1188, 5708, 12, 8041, 5186, 575, 6049, 504, 5699, 6653, 1113, 5734, 1711, 6736, 10966, 13576, 13141, 12875, 10886, 12551, 13302, 5691, 5701, 1108, 12445, 13577, 13144, 13579, 8039, 5925, 13138, 13117, 5915, 2]
+// Dependencies: [32, 19, 17, 5189, 5037, 12873, 12874, 1071, 12875, 21, 1658, 1188, 5710, 12, 8043, 5188, 575, 6051, 504, 5701, 6655, 1113, 5736, 1711, 6738, 10968, 13578, 13143, 12877, 10888, 12553, 13304, 5693, 5703, 1108, 12447, 13579, 13146, 13581, 8041, 5927, 13140, 13119, 5917, 2]
 
-// Module 13575 (VoiceMessageOverlay)
+// Module 13577 (VoiceMessageOverlay)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -11,24 +11,24 @@ import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import intl7 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5691 */;
-import useToken from "useToken" /* 5699 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import LegacyTokens from "LegacyTokens" /* 6049 */;
-import useRefValueDefault from "useRefValue" /* 6653 */;
-import inlineStyles from "inlineStyles" /* 8041 */;
-import VoiceMessagesUIStore from "VoiceMessagesUIStore" /* 12871 */;
-import VoiceMessageConstants from "VoiceMessageConstants" /* 12872 */;
-import ChatInputConstants from "ChatInputConstants" /* 12873 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13576 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5693 */;
+import useToken from "useToken" /* 5701 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import LegacyTokens from "LegacyTokens" /* 6051 */;
+import useRefValueDefault from "useRefValue" /* 6655 */;
+import inlineStyles from "inlineStyles" /* 8043 */;
+import VoiceMessagesUIStore from "VoiceMessagesUIStore" /* 12873 */;
+import VoiceMessageConstants from "VoiceMessageConstants" /* 12874 */;
+import ChatInputConstants from "ChatInputConstants" /* 12875 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13578 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5187 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+import AccessibilityStore from "AccessibilityStore" /* 5189 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
 import Fragment from "Fragment" /* 21 */;
 import module_12 from "module_12" /* 12 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -41,7 +41,7 @@ let hasOwnProperty;
 let map1;
 let metroRequire;
 let tmp;
-const react_native = tmp(5701);
+const react_native = tmp(5703);
 function useDerivedColors(voiceMessageAnimationState, token, RED_400, token2, token3) {
   let _undefined;
   let _undefined2;
@@ -410,7 +410,7 @@ function LockPill(voiceMessageAnimationState) {
   VoiceMessageOverlayTsx13.__initData = tmp64;
   const animatedStyle4 = useAnimatedStyle4(VoiceMessageOverlayTsx13);
   const items16 = [closure_38, initialAnimation, bottomInset, CHAT_INPUT_HEIGHT, 32, 8];
-  const tmp15Result = importDefault(tmp3 ? 6736 : 10966);
+  const tmp15Result = importDefault(tmp3 ? 6738 : 10968);
   const tmp5Result22 = require("module_1658");
   _require = undefined;
   importDefault = undefined;
@@ -502,17 +502,17 @@ const memoResult = react.memo(function VoiceMessageEllipse(arg0) {
   let tmp7;
   let useReducedMotion;
   let voiceMessageAnimationState;
-  const f105526 = (currWaveHeight) => currWaveHeight.currWaveHeight;
+  const f105618 = (currWaveHeight) => currWaveHeight.currWaveHeight;
   ({ radius, voiceMessageAnimationState } = arg0);
   ({ opacity, height, offsetThreshold } = arg0);
   let obj = get_initialized;
   items = [AccessibilityStore];
   const stateFromStores = obj.useStateFromStores(items, () => useReducedMotion.useReducedMotion, []);
-  const items1 = [closure_21, stateFromStores, useVoiceMessagesUIStore(f105526)];
+  const items1 = [closure_21, stateFromStores, useVoiceMessagesUIStore(f105618)];
   let c0;
   let c1;
   [tmp5, tmp6, tmp7] = items1;
-  const tmp4 = useVoiceMessagesUIStore(f105526);
+  const tmp4 = useVoiceMessagesUIStore(f105618);
   const obj2 = _mod1658;
   class VoiceMessageOverlayTsx1 {
     constructor() {
@@ -594,7 +594,7 @@ const memoResult = react.memo(function VoiceMessageEllipse(arg0) {
   const tmp26 = closure_18();
   const View = module_1658.View;
   obj4 = { children: map1(tmp26, { animatedProps, opacity }) };
-  Svg = tmp(8041).Svg;
+  Svg = tmp(8043).Svg;
   return map1(View, obj3);
 });
 let closure_26 = react.memo(function VoiceMessagePrompt(voiceMessageState) {
@@ -741,17 +741,17 @@ let closure_43 = react.memo(function VoiceMessageOverlay(channelId) {
   ({ voiceMessageAnimationState, exiting } = channelId);
   let ref;
   let tmp = channelId;
-  let obj = channelId(5699);
+  let obj = channelId(5701);
   const token = obj.useToken(ref(575).modules.mobile.CHAT_INPUT_FLOATING_INLINE_FULL_GRADIENT_HEIGHT);
   const tmp5 = closure_19();
-  const bottomInset = ref(13141)().bottomInset;
-  let obj2 = channelId(12875);
+  const bottomInset = ref(13143)().bottomInset;
+  let obj2 = channelId(12877);
   if (obj2.useIsMobileRTCV2Enabled("VoiceMessageOverlay")) {
-    SendMessageIcon = tmp(10886).WaveformIcon;
+    SendMessageIcon = tmp(10888).WaveformIcon;
   } else {
-    SendMessageIcon = tmp(12551).MicrophoneIcon;
+    SendMessageIcon = tmp(12553).MicrophoneIcon;
   }
-  let tmpResult = tmp(13302);
+  let tmpResult = tmp(13304);
   const keyboardOpenPaddingStyle = tmpResult.useKeyboardOpenPaddingStyle();
   const tmp7 = useVoiceMessagesUIStore((startTimeMillis) => null != startTimeMillis.startTimeMillis);
   _require = tmp7;
@@ -874,20 +874,20 @@ let closure_43 = react.memo(function VoiceMessageOverlay(channelId) {
   VoiceMessageOverlayTsx19.__workletHash = 8872010594998;
   VoiceMessageOverlayTsx19.__initData = tmp27;
   const animatedStyle = tmpResult9.useAnimatedStyle(VoiceMessageOverlayTsx19);
-  const tmpResult10 = tmp(13577);
+  const tmpResult10 = tmp(13579);
   const wakeLock = tmpResult10.useWakeLock("VoiceMessageOverlay");
   const obj3 = { style: items10, children: items12 };
   items10 = [tmp5.contentContainer, animatedStyle, ];
   const items11 = [tmp5.contentContainerFloating, keyboardOpenPaddingStyle];
   items10[2] = items11;
   const View = tmp3(1658).View;
-  items12 = [closure_13(tmp(13144).ChatInputScrimGradient, { gradientHeight: token, inline: true }), closure_13(closure_26, { initialAnimation: sharedValue, recordingAnimation: sharedValue1, voiceMessageState: tmp15, exiting }), ];
+  items12 = [closure_13(tmp(13146).ChatInputScrimGradient, { gradientHeight: token, inline: true }), closure_13(closure_26, { initialAnimation: sharedValue, recordingAnimation: sharedValue1, voiceMessageState: tmp15, exiting }), ];
   const obj4 = { style: tmp5.innerContainer, children: closure_13(closure_5, obj6) };
   obj6 = { style: tmp5.voiceChatContainer, children: closure_13(tmp3Result, obj7) };
   obj7 = { isRecording: tmp7, initialAnimation: sharedValue, leftAccessory: closure_13(IconButton, obj8), rightAccessory: closure_13(tmp3Result2, obj9) };
-  tmp3Result = tmp3(13579);
+  tmp3Result = tmp3(13581);
   obj8 = {
-    icon: ref(5925),
+    icon: ref(5927),
     variant: str,
     size: "sm",
     maxFontSizeMultiplier: 2,
@@ -901,7 +901,7 @@ let closure_43 = react.memo(function VoiceMessageOverlay(channelId) {
       ComponentDispatch.dispatchKeyed(ComponentActionsKeyed.VOICE_MESSAGE_SEND, channelId, { isCancelling: true });
     }
   };
-  IconButton = tmp(8039).IconButton;
+  IconButton = tmp(8041).IconButton;
   str = "tertiary";
   const tmp33 = closure_15;
   if (tmp15 === VoiceMessageAnimationState.CANCELLING) {
@@ -922,13 +922,13 @@ let closure_43 = react.memo(function VoiceMessageOverlay(channelId) {
     }
   };
   tmp38 = tmp15 === tmp13.SENDING;
-  tmp3Result2 = ref(13117);
+  tmp3Result2 = ref(13119);
   if (!tmp38) {
     tmp38 = tmp15 === tmp13.LOCKED;
   }
   ({ floatingSendButton: obj14.style, floatingSendButtonActive: obj14.activeStyle, floatingSendButtonIconActive: obj14.activeIconStyle } = tmp5);
   if (tmp7) {
-    SendMessageIcon = tmp(5915).SendMessageIcon;
+    SendMessageIcon = tmp(5917).SendMessageIcon;
   }
   const obj10 = { children: items13 };
   intl2 = tmp(1113).intl;

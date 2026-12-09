@@ -1,27 +1,27 @@
-// Module ID: 9158
-// Function ID: 9159
+// Module ID: 9160
+// Function ID: 9161
 // Name: ChannelOverwritesItem
-// Dependencies: [19, 17, 1389, 7948, 21, 5186, 5634, 1113, 7953, 5898, 6809, 6923, 6800, 9159, 9129, 5708, 1188, 9160, 9161, 5248, 6819, 2]
+// Dependencies: [19, 17, 1389, 7950, 21, 5188, 5636, 1113, 7955, 5900, 6811, 6925, 6802, 9161, 9131, 5710, 1188, 9162, 9163, 5250, 6821, 2]
 // Exports: ChannelOverwritesCheckboxItem
 
-// Module 9158 (ChannelOverwritesItem)
+// Module 9160 (ChannelOverwritesItem)
 import react_native from "react-native" /* 17 */;
 import intl4 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import react_native2 from "react-native" /* 5248 */;
-import AlertModal from "AlertModal" /* 5634 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import TableRow2 from "TableRow" /* 6800 */;
-import FormCheckbox from "FormCheckbox" /* 6819 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7948 */;
-import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9129 */;
-import ShieldUserIcon from "ShieldUserIcon" /* 9159 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9160 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 9161 */;
+import react_native2 from "react-native" /* 5250 */;
+import AlertModal from "AlertModal" /* 5636 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import TableRow2 from "TableRow" /* 6802 */;
+import FormCheckbox from "FormCheckbox" /* 6821 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7950 */;
+import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9131 */;
+import ShieldUserIcon from "ShieldUserIcon" /* 9161 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9162 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 9163 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -77,10 +77,10 @@ function RemoveIcon(item) {
         },
       children: tmp3(CircleXIcon, obj2)
     };
-    const PressableOpacity = item(6809).PressableOpacity;
+    const PressableOpacity = item(6811).PressableOpacity;
     intl = item(1113).intl;
     let prop;
-    CircleXIcon = item(6923).CircleXIcon;
+    CircleXIcon = item(6925).CircleXIcon;
     if (item.disabled) {
       prop = tmp.rowRemoveIconDisabled;
     }
@@ -154,7 +154,7 @@ function MemberItem(arg0) {
   }
   items1[1] = tmp4Result;
   const tmp2Result = tmp2(tmp3, obj);
-  const TableRow = tmp5(6800).TableRow;
+  const TableRow = tmp5(6802).TableRow;
   const Avatar = tmp5(1188).Avatar;
   const user = UserStore.getUser(item.id);
   let avatarSource;

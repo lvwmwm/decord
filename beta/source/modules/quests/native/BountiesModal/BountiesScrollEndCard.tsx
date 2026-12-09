@@ -1,27 +1,27 @@
-// Module ID: 16995
-// Function ID: 16996
+// Module ID: 16997
+// Function ID: 16998
 // Name: BountiesScrollEndCard
-// Dependencies: [19, 17, 5187, 6052, 21, 5186, 575, 5734, 6639, 1658, 5735, 16996, 16998, 16955, 504, 16956, 8685, 2]
+// Dependencies: [19, 17, 5189, 6054, 21, 5188, 575, 5736, 6641, 1658, 5737, 16998, 17000, 16957, 504, 16958, 8687, 2]
 // Exports: default
 
-// Module 16995 (BountiesScrollEndCard)
+// Module 16997 (BountiesScrollEndCard)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5734 */;
-import LinearGradientDefault from "LinearGradient" /* 5735 */;
-import QuestConstants from "QuestConstants" /* 6052 */;
-import timingPresets from "timingPresets" /* 6639 */;
-import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8685 */;
-import BountiesModalTransitionsRefactorExperiment from "BountiesModalTransitionsRefactorExperiment" /* 16955 */;
-import useVisibilityTransition from "useVisibilityTransition" /* 16956 */;
-import BountiesEndCardPressableCtaDefault from "BountiesEndCardPressableCta" /* 16996 */;
-import BountiesModalEndedCtaButtonsDefault from "BountiesModalEndedCtaButtons" /* 16998 */;
+import timing_timing from "timing/timing" /* 5736 */;
+import LinearGradientDefault from "LinearGradient" /* 5737 */;
+import QuestConstants from "QuestConstants" /* 6054 */;
+import timingPresets from "timingPresets" /* 6641 */;
+import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8687 */;
+import BountiesModalTransitionsRefactorExperiment from "BountiesModalTransitionsRefactorExperiment" /* 16957 */;
+import useVisibilityTransition from "useVisibilityTransition" /* 16958 */;
+import BountiesEndCardPressableCtaDefault from "BountiesEndCardPressableCta" /* 16998 */;
+import BountiesModalEndedCtaButtonsDefault from "BountiesModalEndedCtaButtons" /* 17000 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import AccessibilityStore from "AccessibilityStore" /* 5189 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 const _modDef1658 = _mod1658;

@@ -1,16 +1,16 @@
-// Module ID: 13372
-// Function ID: 13373
+// Module ID: 13374
+// Function ID: 13375
 // Name: ChatInputGuardRequiredLobbyApplicationAuthorization
-// Dependencies: [19, 21, 5186, 575, 13360, 5904, 1113, 5896, 2]
+// Dependencies: [19, 21, 5188, 575, 13362, 5906, 1113, 5898, 2]
 
-// Module 13372 (ChatInputGuardRequiredLobbyApplicationAuthorization)
+// Module 13374 (ChatInputGuardRequiredLobbyApplicationAuthorization)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import LinkingDefault from "Linking" /* 5896 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import ChatInputGuardDefault from "ChatInputGuard" /* 13360 */;
+import LinkingDefault from "Linking" /* 5898 */;
+import FastImageDefault from "FastImage" /* 5906 */;
+import ChatInputGuardDefault from "ChatInputGuard" /* 13362 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 let size;

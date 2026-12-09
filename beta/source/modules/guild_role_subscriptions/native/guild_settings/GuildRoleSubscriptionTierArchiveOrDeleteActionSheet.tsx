@@ -1,25 +1,25 @@
-// Module ID: 20725
-// Function ID: 20726
+// Module ID: 20734
+// Function ID: 20735
 // Name: GuildRoleSubscriptionTierArchiveOrDeleteActionSheet
-// Dependencies: [19, 17, 21, 5186, 575, 1633, 38, 20726, 7596, 6939, 5708, 1188, 5722, 5617, 1113, 2]
+// Dependencies: [19, 17, 21, 5188, 575, 1633, 38, 20735, 7598, 6941, 5710, 1188, 5724, 5619, 1113, 2]
 // Exports: default
 
-// Module 20725 (GuildRoleSubscriptionTierArchiveOrDeleteActionSheet)
+// Module 20734 (GuildRoleSubscriptionTierArchiveOrDeleteActionSheet)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import components_Button_Button from "components/Button/Button" /* 5722 */;
-import BottomSheetModal from "BottomSheetModal" /* 6939 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7596 */;
-import useArchiveOrDeleteDefault from "useArchiveOrDelete" /* 20726 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import components_Button_Button from "components/Button/Button" /* 5724 */;
+import BottomSheetModal from "BottomSheetModal" /* 6941 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7598 */;
+import useArchiveOrDeleteDefault from "useArchiveOrDelete" /* 20735 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -82,7 +82,7 @@ export default function GuildRoleSubscriptionTierArchiveOrDeleteActionSheet(grou
     children: hasOwnProperty(Text, obj6)
   };
   obj6 = { variant: "body-sm/semibold", color: "interactive-text-active", children: intl.string(intl2.t["ETE/oC"]) };
-  Text = tmp6(5708).Text;
+  Text = tmp6(5710).Text;
   intl = tmp6(1113).intl;
   items[6] = hasOwnProperty(_false, obj5);
   return hasOwnProperty(BottomSheet, obj4);

@@ -1,18 +1,10 @@
 // Module ID: 16189
 // Function ID: 16190
-// Dependencies: [16162]
+// Dependencies: []
 
 // Module 16189
-import _mod16162 from "module_16162" /* 16162 */;
+const tmp = Math.trunc || (function trunc(arg0) {
+  return 0 < +arg0 ? floor : ceil(+arg0);
+});
 
-
-export default function(arg0) {
-  if (_mod16162(arg0)) {
-    return arg0;
-  } else {
-    const self = this;
-    const self2 = this;
-    const tmp3 = new TypeError(String(arg0) + " is not an object");
-    throw tmp3;
-  }
-};
+export default tmp;

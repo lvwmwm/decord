@@ -1,14 +1,14 @@
-// Module ID: 20363
-// Function ID: 20364
+// Module ID: 20372
+// Function ID: 20373
 // Name: ModerationIcon
-// Dependencies: [19, 21, 575, 5903, 20364, 2]
+// Dependencies: [19, 21, 575, 5905, 20373, 2]
 // Exports: ModerationIcon
 
-// Module 20363 (ModerationIcon)
+// Module 20372 (ModerationIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5903 */;
-import AssetRegistry from "AssetRegistry" /* 20364 */;
+import BaseIconImage2 from "BaseIconImage" /* 5905 */;
+import AssetRegistry from "AssetRegistry" /* 20373 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,9 +1,9 @@
-// Module ID: 15439
-// Function ID: 15440
+// Module ID: 15441
+// Function ID: 15442
 // Name: VoiceEngineStreamingManager
-// Dependencies: [5, 5768, 5035, 5089, 1071, 3, 5030, 5011, 572, 1287, 15440, 2126, 2138, 38, 11907, 5751, 5769, 1499, 1381, 12193, 13305, 1113, 2]
+// Dependencies: [5, 5770, 5037, 5091, 1071, 3, 5032, 5013, 572, 1287, 15442, 2126, 2138, 38, 11909, 5753, 5771, 1499, 1381, 12195, 13307, 1113, 2]
 
-// Module 15439 (VoiceEngineStreamingManager)
+// Module 15441 (VoiceEngineStreamingManager)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -11,16 +11,16 @@ import intl2 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import useWindowDimensions from "useWindowDimensions" /* 1499 */;
 import inject from "inject" /* 2138 */;
-import UserSettings from "UserSettings" /* 5011 */;
-import Timers from "Timers" /* 5030 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5769 */;
-import StreamActionCreators from "StreamActionCreators" /* 11907 */;
-import PushNotificationDefault from "PushNotification" /* 13305 */;
-import AndroidStopAndPauseVideoExperimentDefault from "AndroidStopAndPauseVideoExperiment" /* 15440 */;
+import UserSettings from "UserSettings" /* 5013 */;
+import Timers from "Timers" /* 5032 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5771 */;
+import StreamActionCreators from "StreamActionCreators" /* 11909 */;
+import PushNotificationDefault from "PushNotification" /* 13307 */;
+import AndroidStopAndPauseVideoExperimentDefault from "AndroidStopAndPauseVideoExperiment" /* 15442 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5770 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5091 */;
 import Constants from "Constants" /* 1071 */;
 import LifecycleManager from "LifecycleManager" /* 2126 */;
 import size_mod from "module_2" /* 2 */;
@@ -33,7 +33,7 @@ let c9;
 let metroImportAll;
 let metroImportDefault;
 let tmp2;
-const useScreenshareUtils = tmp2(12193);
+const useScreenshareUtils = tmp2(12195);
 function handleThumbnailUpload() {
   return obj(...arguments);
 }

@@ -1,23 +1,23 @@
-// Module ID: 18345
-// Function ID: 18346
+// Module ID: 18347
+// Function ID: 18348
 // Name: GuildMFAWarning
-// Dependencies: [5, 19, 1071, 21, 5186, 575, 5746, 2194, 2124, 5896, 6809, 5904, 18346, 5708, 1113, 1188, 2]
+// Dependencies: [5, 19, 1071, 21, 5188, 575, 5748, 2194, 2124, 5898, 6811, 5906, 18348, 5710, 1113, 1188, 2]
 // Exports: default, getScaledGuildMFAWarningHeight
 
-// Module 18345 (GuildMFAWarning)
+// Module 18347 (GuildMFAWarning)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5746 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import Pressables from "Pressables" /* 6809 */;
-import AssetRegistryDefault from "AssetRegistry" /* 18346 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5748 */;
+import FastImageDefault from "FastImage" /* 5906 */;
+import Pressables from "Pressables" /* 6811 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18348 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

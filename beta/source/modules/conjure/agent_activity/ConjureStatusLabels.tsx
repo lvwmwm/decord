@@ -1,13 +1,13 @@
-// Module ID: 19096
-// Function ID: 19097
+// Module ID: 19105
+// Function ID: 19106
 // Name: ConjureStatusLabels
-// Dependencies: [4338, 1113, 7803, 2]
+// Dependencies: [4340, 1113, 7805, 2]
 // Exports: connectionLabel, isPublishLineSwitch, isRecallingLine, recallingLine, runesUsedLabels, thinkingLine
 
-// Module 19096 (ConjureStatusLabels)
+// Module 19105 (ConjureStatusLabels)
 import intl5 from "intl" /* 1113 */;
-import _modDef4338 from "module_4338" /* 4338 */;
-import ConjureUsageTypes from "ConjureUsageTypes" /* 7803 */;
+import _modDef4340 from "module_4340" /* 4340 */;
+import ConjureUsageTypes from "ConjureUsageTypes" /* 7805 */;
 import size from "module_2" /* 2 */;
 
 function thinkingLabel(saving) {
@@ -48,19 +48,19 @@ function thinkingLabel(saving) {
   }
   const tmp = null != activity && "end" !== activity.phase;
   if (flag5) {
-    xnCAaP = _modDef4338["1jqaAc"];
+    xnCAaP = _modDef4340["1jqaAc"];
   } else if (flag6) {
-    xnCAaP = _modDef4338.xCdlEF;
+    xnCAaP = _modDef4340.xCdlEF;
   } else if (flag7) {
-    xnCAaP = _modDef4338.Rhx0rn;
+    xnCAaP = _modDef4340.Rhx0rn;
   } else if (flag2) {
-    xnCAaP = _modDef4338.M4KI5F;
+    xnCAaP = _modDef4340.M4KI5F;
   } else if (flag3) {
-    xnCAaP = _modDef4338.j8tmjK;
+    xnCAaP = _modDef4340.j8tmjK;
   } else if (flag4) {
     xnCAaP = items[0];
   } else {
-    const tmp4 = _modDef4338;
+    const tmp4 = _modDef4340;
     if (flag) {
       xnCAaP = tmp4.mKK6wB;
     } else if (compacting) {
@@ -71,7 +71,7 @@ function thinkingLabel(saving) {
   }
   return xnCAaP;
 }
-const items = [_modDef4338["AX+5lk"], _modDef4338.VAU6A7, _modDef4338["1emysd"], _modDef4338.EXHX3L, _modDef4338.ChslmX];
+const items = [_modDef4340["AX+5lk"], _modDef4340.VAU6A7, _modDef4340["1emysd"], _modDef4340.EXHX3L, _modDef4340.ChslmX];
 const result = size.fileFinishedImporting("modules/conjure/agent_activity/ConjureStatusLabels.tsx");
 
 export const INDICATOR_PASS_MS = 1000;
@@ -79,16 +79,16 @@ export const INDICATOR_PASS_STAGGER_MS = 1800;
 export const RECALLING_LINES = items;
 export function isPublishLineSwitch(line, arg1) {
   const intl = intl5.intl;
-  let tmp4 = line === intl.string(_modDef4338.xCdlEF);
+  let tmp4 = line === intl.string(_modDef4340.xCdlEF);
   if (!tmp4) {
     const intl2 = tmp(1113).intl;
-    tmp4 = line === intl2.string(tmp3(4338).Rhx0rn);
+    tmp4 = line === intl2.string(tmp3(4340).Rhx0rn);
   }
   const intl3 = tmp(1113).intl;
-  let tmp5 = arg1 === intl3.string(tmp3(4338).xCdlEF);
+  let tmp5 = arg1 === intl3.string(tmp3(4340).xCdlEF);
   if (!tmp5) {
     const intl4 = tmp(1113).intl;
-    tmp5 = arg1 === intl4.string(tmp3(4338).Rhx0rn);
+    tmp5 = arg1 === intl4.string(tmp3(4340).Rhx0rn);
   }
   return tmp4 !== tmp5;
 }
@@ -106,13 +106,13 @@ export function isRecallingLine(current) {
 export function connectionLabel(stateFromStores8) {
   if ("connecting" === stateFromStores8) {
     const intl3 = intl5.intl;
-    return intl3.string(_modDef4338["ECl+Dx"]);
+    return intl3.string(_modDef4340["ECl+Dx"]);
   } else if ("closed" === stateFromStores8) {
     const intl2 = intl5.intl;
-    return intl2.string(_modDef4338.mQZSp1);
+    return intl2.string(_modDef4340.mQZSp1);
   } else if ("failed" === stateFromStores8) {
     const intl = intl5.intl;
-    return intl.string(_modDef4338.xzJSZ6);
+    return intl.string(_modDef4340.xzJSZ6);
   }
 }
 export { thinkingLabel };
@@ -127,11 +127,11 @@ export function runesUsedLabels(projectUsage) {
   let obj3;
   const obj = ConjureUsageTypes;
   const runesFromUsdResult = obj.runesFromUsd(projectUsage.cost_usd);
-  const obj2 = { text: formatToPlainString(gMuw5d, obj3), aria: intl2.formatToPlainString(_modDef4338.Z4LvGa, obj4) };
+  const obj2 = { text: formatToPlainString(gMuw5d, obj3), aria: intl2.formatToPlainString(_modDef4340.Z4LvGa, obj4) };
   const intl = intl5.intl;
   formatToPlainString = intl.formatToPlainString;
   obj3 = { runes: runesFromUsdResult.toLocaleString() };
-  gMuw5d = _modDef4338.gMuw5d;
+  gMuw5d = _modDef4340.gMuw5d;
   intl2 = intl5.intl;
   return obj2;
 }

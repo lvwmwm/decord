@@ -1,19 +1,19 @@
-// Module ID: 8343
-// Function ID: 8344
+// Module ID: 8345
+// Function ID: 8346
 // Name: InAppReportsTextLineElement
-// Dependencies: [5, 32, 19, 17, 21, 5186, 575, 6662, 5741, 1381, 5143, 5896, 5708, 5722, 1113, 7643, 5898, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5188, 575, 6664, 5743, 1381, 5145, 5898, 5710, 5724, 1113, 7645, 5900, 2]
 // Exports: default
 
-// Module 8343 (InAppReportsTextLineElement)
+// Module 8345 (InAppReportsTextLineElement)
 import nativeDefault from "native" /* 575 */;
-import ToastUtils from "ToastUtils" /* 5898 */;
-import ClipboardUtils from "ClipboardUtils" /* 7643 */;
+import ToastUtils from "ToastUtils" /* 5900 */;
+import ClipboardUtils from "ClipboardUtils" /* 7645 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let c3;

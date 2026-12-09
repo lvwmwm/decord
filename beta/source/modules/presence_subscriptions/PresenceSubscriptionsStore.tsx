@@ -1,16 +1,16 @@
-// Module ID: 11779
-// Function ID: 11780
+// Module ID: 11781
+// Function ID: 11782
 // Name: PresenceSubscriptionsStore
-// Dependencies: [32, 5569, 2149, 11780, 5030, 504, 572, 2]
+// Dependencies: [32, 5571, 2149, 11782, 5032, 504, 572, 2]
 
-// Module 11779 (PresenceSubscriptionsStore)
+// Module 11781 (PresenceSubscriptionsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 2149 */;
-import Timers from "Timers" /* 5030 */;
-import ActivitiesActionCreatorsDefault from "ActivitiesActionCreators" /* 11780 */;
+import Timers from "Timers" /* 5032 */;
+import ActivitiesActionCreatorsDefault from "ActivitiesActionCreators" /* 11782 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import PresenceStore from "PresenceStore" /* 5569 */;
+import PresenceStore from "PresenceStore" /* 5571 */;
 import size from "module_2" /* 2 */;
 
 function handleConnectionOpenOrResumed() {

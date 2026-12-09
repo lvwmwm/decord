@@ -1,19 +1,19 @@
-// Module ID: 7875
-// Function ID: 7876
+// Module ID: 7877
+// Function ID: 7878
 // Name: XboxLinkSuccess
-// Dependencies: [32, 19, 17, 7854, 7871, 21, 5186, 575, 7864, 1381, 1505, 5904, 7876, 5708, 1113, 7877, 7878, 1188, 7879, 7568, 5722, 2]
+// Dependencies: [32, 19, 17, 7856, 7873, 21, 5188, 575, 7866, 1381, 1505, 5906, 7878, 5710, 1113, 7879, 7880, 1188, 7881, 7570, 5724, 2]
 // Exports: default
 
-// Module 7875 (XboxLinkSuccess)
+// Module 7877 (XboxLinkSuccess)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import XboxLinkConstants from "XboxLinkConstants" /* 7854 */;
+import XboxLinkConstants from "XboxLinkConstants" /* 7856 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GameConsoleConstants from "GameConsoleConstants" /* 7871 */;
+import GameConsoleConstants from "GameConsoleConstants" /* 7873 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

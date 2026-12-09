@@ -1,18 +1,18 @@
-// Module ID: 18248
-// Function ID: 18249
+// Module ID: 18250
+// Function ID: 18251
 // Name: MessagesItemEmptyState
-// Dependencies: [19, 17, 21, 5186, 575, 5363, 5708, 1113, 5722, 2]
+// Dependencies: [19, 17, 21, 5188, 575, 5365, 5710, 1113, 5724, 2]
 
-// Module 18248 (MessagesItemEmptyState)
+// Module 18250 (MessagesItemEmptyState)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
-import RootNavigationRef from "RootNavigationRef" /* 5363 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import components_Button_Button from "components/Button/Button" /* 5722 */;
+import RootNavigationRef from "RootNavigationRef" /* 5365 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import components_Button_Button from "components/Button/Button" /* 5724 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

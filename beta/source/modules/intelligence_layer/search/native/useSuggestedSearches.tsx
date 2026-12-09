@@ -1,12 +1,12 @@
-// Module ID: 19389
-// Function ID: 19390
+// Module ID: 19398
+// Function ID: 19399
 // Name: useSuggestedSearches
-// Dependencies: [19, 19390, 13240, 13235, 2]
+// Dependencies: [19, 19399, 13242, 13237, 2]
 // Exports: useSuggestedSearches
 
-// Module 19389 (useSuggestedSearches)
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13235 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13240 */;
+// Module 19398 (useSuggestedSearches)
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13237 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13242 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

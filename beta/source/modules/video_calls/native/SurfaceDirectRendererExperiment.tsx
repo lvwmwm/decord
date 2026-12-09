@@ -1,10 +1,10 @@
-// Module ID: 5520
-// Function ID: 5521
+// Module ID: 5522
+// Function ID: 5523
 // Name: SurfaceDirectRendererExperiment
 // Dependencies: [502, 1454, 504, 2]
 // Exports: isSurfaceDirectRendererExperimentEnabled, useSurfaceDirectRendererExperiment
 
-// Module 5520 (SurfaceDirectRendererExperiment)
+// Module 5522 (SurfaceDirectRendererExperiment)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;

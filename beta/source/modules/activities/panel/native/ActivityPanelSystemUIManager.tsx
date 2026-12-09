@@ -1,14 +1,14 @@
-// Module ID: 19873
-// Function ID: 19874
+// Module ID: 19882
+// Function ID: 19883
 // Name: ActivityPanelSystemUIManager
-// Dependencies: [19, 5384, 21, 19853, 1381, 9865, 9867, 2]
+// Dependencies: [19, 5386, 21, 19862, 1381, 9867, 9869, 2]
 
-// Module 19873 (ActivityPanelSystemUIManager)
+// Module 19882 (ActivityPanelSystemUIManager)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5384 */;
-import StatusBarDefault from "StatusBar" /* 9865 */;
-import HomeIndicatorDefault from "HomeIndicator" /* 9867 */;
-import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 19853 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5386 */;
+import StatusBarDefault from "StatusBar" /* 9867 */;
+import HomeIndicatorDefault from "HomeIndicator" /* 9869 */;
+import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 19862 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

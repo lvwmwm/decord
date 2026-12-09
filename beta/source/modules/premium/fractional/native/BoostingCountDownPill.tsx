@@ -1,18 +1,18 @@
-// Module ID: 14079
-// Function ID: 14080
+// Module ID: 14081
+// Function ID: 14082
 // Name: BoostingCountDownPill
-// Dependencies: [17, 21, 5186, 575, 5617, 14080, 2124, 1113, 5708, 2]
+// Dependencies: [17, 21, 5188, 575, 5619, 14082, 2124, 1113, 5710, 2]
 // Exports: default
 
-// Module 14079 (BoostingCountDownPill)
+// Module 14081 (BoostingCountDownPill)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import Text_Text from "Text/Text" /* 5708 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
+import Text_Text from "Text/Text" /* 5710 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -26,7 +26,7 @@ function handlePress() {
   const openLazy = ActionSheetActionCreatorsDefault.openLazy;
   const obj = { aboutText: intl.string(intl2.t["07lzz7"]) };
   ActionSheetActionCreatorsDefault;
-  const tmp2 = asyncRequire(14080, dependencyMap.paths);
+  const tmp2 = asyncRequire(14082, dependencyMap.paths);
   intl = intl2.intl;
   openLazy(tmp2, "NitroCreditEducationActionSheet", obj);
 }

@@ -1,12 +1,12 @@
-// Module ID: 13551
-// Function ID: 13552
+// Module ID: 13553
+// Function ID: 13554
 // Name: UserProfileConfirmRemoveGameFriend
-// Dependencies: [19, 21, 8829, 10550, 5634, 1113, 5634, 2]
+// Dependencies: [19, 21, 8831, 10552, 5636, 1113, 5636, 2]
 // Exports: default
 
-// Module 13551 (UserProfileConfirmRemoveGameFriend)
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8829 */;
-import PeopleUtilsDefault from "PeopleUtils" /* 10550 */;
+// Module 13553 (UserProfileConfirmRemoveGameFriend)
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8831 */;
+import PeopleUtilsDefault from "PeopleUtils" /* 10552 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -38,17 +38,17 @@ export default function UserProfileConfirmRemoveGameFriend(applicationId) {
     obj2.removeFriend(obj3);
   }, items);
   let obj = { title: intl.formatToPlainString(userId(1113).t.fBKKfq, { name: userDisplayName }), content: intl2.formatToPlainString(userId(1113).t.dsU5bl, { name: userDisplayName, gameName }), actions: closure_5(AlertActions, obj2) };
-  const AlertModal = userId(5634).AlertModal;
+  const AlertModal = userId(5636).AlertModal;
   intl = userId(1113).intl;
   intl2 = userId(1113).intl;
   obj2 = { children: items1 };
-  AlertActions = userId(5634).AlertActions;
+  AlertActions = userId(5636).AlertActions;
   let obj3 = { variant: "destructive", text: intl3.string(userId(1113).t.RLcE6x), onPress: callback };
-  const AlertActionButton = userId(5634).AlertActionButton;
+  const AlertActionButton = userId(5636).AlertActionButton;
   intl3 = userId(1113).intl;
   items1 = [closure_4(AlertActionButton, obj3, "confirm-remove"), ];
   const obj4 = { variant: "secondary", text: intl4.string(userId(1113).t["eN6+rI"]) };
-  const AlertActionButton2 = userId(5634).AlertActionButton;
+  const AlertActionButton2 = userId(5636).AlertActionButton;
   intl4 = userId(1113).intl;
   items1[1] = closure_4(AlertActionButton2, obj4, "nevermind");
   return closure_4(AlertModal, obj);

@@ -1,11 +1,11 @@
-// Module ID: 12043
-// Function ID: 12044
+// Module ID: 12045
+// Function ID: 12046
 // Name: PlaintextFilePreviewHelpers
-// Dependencies: [11425, 2]
+// Dependencies: [11427, 2]
 // Exports: isPlaintextPreviewableFile
 
-// Module 12043 (PlaintextFilePreviewHelpers)
-import AttachmentConstants from "AttachmentConstants" /* 11425 */;
+// Module 12045 (PlaintextFilePreviewHelpers)
+import AttachmentConstants from "AttachmentConstants" /* 11427 */;
 import size from "module_2" /* 2 */;
 
 const PLAINTEXT_FILE_EXTENSIONS = AttachmentConstants.PLAINTEXT_FILE_EXTENSIONS;

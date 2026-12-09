@@ -1,27 +1,27 @@
-// Module ID: 16354
-// Function ID: 16355
+// Module ID: 16356
+// Function ID: 16357
 // Name: conjureBackgroundFrames
-// Dependencies: [19, 5381, 5035, 5382, 16355, 16357, 9838, 16270, 5383, 7785, 7768, 5389, 2]
+// Dependencies: [19, 5383, 5037, 5384, 16357, 16359, 9840, 16272, 5385, 7787, 7770, 5391, 2]
 // Exports: default, returnToConjureFrameSurface
 
-// Module 16354 (conjureBackgroundFrames)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5383 */;
-import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5389 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7768 */;
-import leaveFrame from "leaveFrame" /* 7785 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9838 */;
-import validateConjureAppFrame from "validateConjureAppFrame" /* 16270 */;
-import conjureBackgroundFramePlatformDefault from "conjureBackgroundFramePlatform" /* 16357 */;
+// Module 16356 (conjureBackgroundFrames)
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5385 */;
+import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5391 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7770 */;
+import leaveFrame from "leaveFrame" /* 7787 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9840 */;
+import validateConjureAppFrame from "validateConjureAppFrame" /* 16272 */;
+import conjureBackgroundFramePlatformDefault from "conjureBackgroundFramePlatform" /* 16359 */;
 import react from "react" /* 19 */;
-import FramesStore from "FramesStore" /* 5381 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import FramesConstants from "FramesConstants" /* 5382 */;
+import FramesStore from "FramesStore" /* 5383 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import FramesConstants from "FramesConstants" /* 5384 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
 let metroRequire;
 let tmp;
-const conjureBackgroundFrameRules = tmp(16355);
+const conjureBackgroundFrameRules = tmp(16357);
 function isRunningInBackground(surface) {
   let tmp3 = surface.surface.type !== EmbeddedSurfaceType.EmbeddedSurfaceType.OVERLAY;
   if (tmp3) {
@@ -45,7 +45,7 @@ function isRunningInBackground(surface) {
       obj4.isActivityPopoutOpen();
       const tmp11 = importDefault;
       if (isPictureInPictureResult) {
-        const tmp11Result = tmp11(16357);
+        const tmp11Result = tmp11(16359);
         isPictureInPictureResult = tmp11Result.isPictureInPicture(surface);
       }
       tmp10 = isPictureInPictureResult;
@@ -170,13 +170,13 @@ export function returnToConjureFrameSurface(frame) {
     const obj3 = conjurePreviewSurface;
     const tmp6 = require;
     if (!obj3.isConjurePreviewSurface(frame.surface)) {
-      const tmp6Result = tmp6(16270);
+      const tmp6Result = tmp6(16272);
       if (tmp6Result.isConjureApplication(frame.applicationId)) {
         const channel = ChannelStore.getChannel(getChannelIdForEmbeddedSurfaceDefault(frame.surface));
         let openSurfaceChannelResult = null != channel;
         const tmp2 = importDefault;
         if (openSurfaceChannelResult) {
-          const tmp2Result = tmp2(16357);
+          const tmp2Result = tmp2(16359);
           openSurfaceChannelResult = tmp2Result.openSurfaceChannel(frame.surface, channel);
         }
         return openSurfaceChannelResult;

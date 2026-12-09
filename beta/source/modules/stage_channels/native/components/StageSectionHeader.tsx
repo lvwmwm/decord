@@ -1,19 +1,19 @@
-// Module ID: 14452
-// Function ID: 14453
+// Module ID: 14454
+// Function ID: 14455
 // Name: StageSectionHeader
-// Dependencies: [19, 17, 21, 5186, 575, 1658, 5734, 5708, 1188, 7606, 2]
+// Dependencies: [19, 17, 21, 5188, 575, 1658, 5736, 5710, 1188, 7608, 2]
 // Exports: default
 
-// Module 14452 (StageSectionHeader)
+// Module 14454 (StageSectionHeader)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import timing_timing from "timing/timing" /* 5734 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7606 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import timing_timing from "timing/timing" /* 5736 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7608 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 const _modDef1658 = _mod1658;

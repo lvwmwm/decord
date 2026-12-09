@@ -1,12 +1,12 @@
-// Module ID: 8293
-// Function ID: 8294
+// Module ID: 8295
+// Function ID: 8296
 // Name: CollectiblesProductUtils
-// Dependencies: [32, 8288, 1071, 2117, 2]
+// Dependencies: [32, 8290, 1071, 2117, 2]
 // Exports: getHasNonOrbPrice, getHasOrbPrice, getIsVariantProduct, getProductFiatPrice, getProductOrbPrice, getProductSkuIds, getProductType, getProductsWithOrbsPrice, getSelectedProduct, isDynamicProduct, isOrbsExclusiveProduct
 
-// Module 8293 (CollectiblesProductUtils)
+// Module 8295 (CollectiblesProductUtils)
 import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
-import ProfileEffectRecord from "ProfileEffectRecord" /* 8288 */;
+import ProfileEffectRecord from "ProfileEffectRecord" /* 8290 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -15,8 +15,8 @@ let effects;
 
 let closure_4;
 let hasOwnProperty;
-const f94535 = (currency) => currency.currency === constants.DISCORD_ORB;
-const f94536 = (currency) => currency.currency !== constants.DISCORD_ORB;
+const f94624 = (currency) => currency.currency === constants.DISCORD_ORB;
+const f94625 = (currency) => currency.currency !== constants.DISCORD_ORB;
 const isProfileEffectRecord = ProfileEffectRecord.isProfileEffectRecord;
 ({ CurrencyCodes: closure_4, PriceSetAssignmentPurchaseTypes: hasOwnProperty } = Constants);
 const result = size.fileFinishedImporting("modules/collectibles/utils/CollectiblesProductUtils.tsx");
@@ -33,7 +33,7 @@ export function getProductOrbPrice(arg0) {
   if (prices == null) {
     prices = [];
   }
-  let found = prices.find(f94535);
+  let found = prices.find(f94624);
   if (found == null) {
     found = null;
   }
@@ -51,7 +51,7 @@ export function getProductFiatPrice(arg0) {
   if (prices == null) {
     prices = [];
   }
-  let found = prices.find(f94536);
+  let found = prices.find(f94625);
   if (found == null) {
     found = null;
   }
@@ -68,7 +68,7 @@ export function getHasOrbPrice(arg0) {
   if (prices == null) {
     prices = [];
   }
-  let found = prices.find(f94535);
+  let found = prices.find(f94624);
   if (found == null) {
     found = null;
   }
@@ -85,7 +85,7 @@ export function getHasNonOrbPrice(isFirstParty) {
   if (prices == null) {
     prices = [];
   }
-  let found = prices.find(f94536);
+  let found = prices.find(f94625);
   if (found == null) {
     found = null;
   }
@@ -106,7 +106,7 @@ export function isOrbsExclusiveProduct(product) {
     if (prices == null) {
       prices = [];
     }
-    let found = prices.find(f94535);
+    let found = prices.find(f94624);
     if (found == null) {
       found = null;
     }
@@ -121,7 +121,7 @@ export function isOrbsExclusiveProduct(product) {
     if (prices1 == null) {
       prices1 = [];
     }
-    let found1 = prices1.find(f94536);
+    let found1 = prices1.find(f94625);
     if (found1 == null) {
       found1 = null;
     }
@@ -182,7 +182,7 @@ export function getProductsWithOrbsPrice(arr) {
     if (prices == null) {
       prices = [];
     }
-    let found = prices.find(f94535);
+    let found = prices.find(f94624);
     if (found == null) {
       found = null;
     }
@@ -197,7 +197,7 @@ export function getProductsWithOrbsPrice(arr) {
     if (prices1 == null) {
       prices1 = [];
     }
-    let found1 = prices1.find(f94536);
+    let found1 = prices1.find(f94625);
     if (found1 == null) {
       found1 = null;
     }

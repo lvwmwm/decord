@@ -1,7 +1,9 @@
 // Module ID: 10697
 // Function ID: 10698
-// Dependencies: []
+// Dependencies: [10698]
 
 // Module 10697
+import _mod10698 from "module_10698" /* 10698 */;
 
-export default "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED";
+
+export default _mod10698();

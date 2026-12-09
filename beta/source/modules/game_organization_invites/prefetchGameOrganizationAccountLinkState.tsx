@@ -1,16 +1,16 @@
-// Module ID: 12274
-// Function ID: 12275
+// Module ID: 12276
+// Function ID: 12277
 // Name: prefetchGameOrganizationAccountLinkState
-// Dependencies: [5, 2170, 7552, 11487, 11488, 7611, 7615, 7618, 2]
+// Dependencies: [5, 2170, 7554, 11489, 11490, 7613, 7617, 7620, 2]
 // Exports: default
 
-// Module 12274 (prefetchGameOrganizationAccountLinkState)
-import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7552 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7611 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11488 */;
+// Module 12276 (prefetchGameOrganizationAccountLinkState)
+import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7554 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7613 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11490 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2170 */;
-import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11487 */;
+import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11489 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, invite;

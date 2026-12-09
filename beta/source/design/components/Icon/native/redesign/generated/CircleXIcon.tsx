@@ -1,15 +1,15 @@
-// Module ID: 6923
-// Function ID: 6924
+// Module ID: 6925
+// Function ID: 6926
 // Name: CircleXIcon
-// Dependencies: [19, 17, 21, 575, 5903, 6924, 6925, 2]
+// Dependencies: [19, 17, 21, 575, 5905, 6926, 6927, 2]
 // Exports: CircleXIcon
 
-// Module 6923 (CircleXIcon)
+// Module 6925 (CircleXIcon)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage3 from "BaseIconImage" /* 5903 */;
-import AssetRegistry from "AssetRegistry" /* 6924 */;
-import AssetRegistry2 from "AssetRegistry" /* 6925 */;
+import BaseIconImage3 from "BaseIconImage" /* 5905 */;
+import AssetRegistry from "AssetRegistry" /* 6926 */;
+import AssetRegistry2 from "AssetRegistry" /* 6927 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

@@ -1,16 +1,16 @@
-// Module ID: 17516
-// Function ID: 17517
+// Module ID: 17518
+// Function ID: 17519
 // Name: InlineEmojiSuggestionsSetting
-// Dependencies: [8417, 1071, 1258, 5011, 11776, 1113, 12874, 2]
+// Dependencies: [8419, 1071, 1258, 5013, 11778, 1113, 12876, 2]
 
-// Module 17516 (InlineEmojiSuggestionsSetting)
+// Module 17518 (InlineEmojiSuggestionsSetting)
 import intl2 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import UserSettings from "UserSettings" /* 5011 */;
-import SettingsConstants from "SettingsConstants" /* 8417 */;
-import MobileEmojiSuggestionsExperiment from "MobileEmojiSuggestionsExperiment" /* 12874 */;
+import UserSettings from "UserSettings" /* 5013 */;
+import SettingsConstants from "SettingsConstants" /* 8419 */;
+import MobileEmojiSuggestionsExperiment from "MobileEmojiSuggestionsExperiment" /* 12876 */;
 import Constants from "Constants" /* 1071 */;
-import SettingBuilders from "SettingBuilders" /* 11776 */;
+import SettingBuilders from "SettingBuilders" /* 11778 */;
 import size from "module_2" /* 2 */;
 
 let c3;

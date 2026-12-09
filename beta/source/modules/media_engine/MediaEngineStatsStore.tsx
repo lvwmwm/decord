@@ -1,9 +1,9 @@
-// Module ID: 5411
-// Function ID: 5412
+// Module ID: 5413
+// Function ID: 5414
 // Name: MediaEngineStatsStore
 // Dependencies: [502, 504, 572, 2]
 
-// Module 5411 (MediaEngineStatsStore)
+// Module 5413 (MediaEngineStatsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

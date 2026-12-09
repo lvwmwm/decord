@@ -1,9 +1,9 @@
-// Module ID: 7814
-// Function ID: 7815
+// Module ID: 7816
+// Function ID: 7817
 // Name: ConjureSpendLimitStore
 // Dependencies: [504, 572, 2]
 
-// Module 7814 (ConjureSpendLimitStore)
+// Module 7816 (ConjureSpendLimitStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

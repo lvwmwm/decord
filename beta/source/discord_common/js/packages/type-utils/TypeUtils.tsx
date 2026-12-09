@@ -1,10 +1,10 @@
-// Module ID: 5047
-// Function ID: 5048
+// Module ID: 5049
+// Function ID: 5050
 // Name: TypeUtils
 // Dependencies: [2]
 // Exports: arrayIsNotEmpty, assertUnreachable, dangerouslyCast, exact, hasOwnProperty
 
-// Module 5047 (TypeUtils)
+// Module 5049 (TypeUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/type-utils/TypeUtils.tsx");

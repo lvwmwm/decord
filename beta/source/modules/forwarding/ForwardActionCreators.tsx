@@ -1,15 +1,15 @@
-// Module ID: 9008
-// Function ID: 9009
+// Module ID: 9010
+// Function ID: 9011
 // Name: ForwardActionCreators
-// Dependencies: [32, 5, 5035, 5118, 1071, 5191, 8915, 8574, 1094, 8576, 1407, 6009, 8970, 2]
+// Dependencies: [32, 5, 5037, 5120, 1071, 5193, 8917, 8576, 1094, 8578, 1407, 6011, 8972, 2]
 
-// Module 9008 (ForwardActionCreators)
+// Module 9010 (ForwardActionCreators)
 import Constants from "Constants" /* 1071 */;
-import MessageConstants from "MessageConstants" /* 5191 */;
+import MessageConstants from "MessageConstants" /* 5193 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import PermissionStore from "PermissionStore" /* 5120 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3;

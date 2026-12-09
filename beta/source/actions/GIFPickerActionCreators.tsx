@@ -1,24 +1,24 @@
-// Module ID: 11104
-// Function ID: 11105
+// Module ID: 11106
+// Function ID: 11107
 // Name: GIFPickerActionCreators
-// Dependencies: [2195, 11103, 1071, 1081, 5567, 11105, 11106, 1287, 572, 12, 1271, 1382, 9006, 5016, 1234, 11107, 5615, 1113, 1258, 2]
+// Dependencies: [2195, 11105, 1071, 1081, 5569, 11107, 11108, 1287, 572, 12, 1271, 1382, 9008, 5018, 1234, 11109, 5617, 1113, 1258, 2]
 // Exports: addFavoriteGIF, fetchSuggestions, fetchTrending, fetchTrendingGIFs, fetchTrendingSearchTerms, gifUrlKey, initializeSearch, removeFavoriteGIF, resetSearch, search, trackSearchStart, trackSelectGIF
 
-// Module 11104 (GIFPickerActionCreators)
+// Module 11106 (GIFPickerActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl3 from "intl" /* 1113 */;
 import frecency_user_settings from "frecency_user_settings" /* 1234 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import v1 from "v1" /* 1271 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5615 */;
-import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9006 */;
-import GifProvider from "GifProvider" /* 11105 */;
-import GIFPickerUtils from "GIFPickerUtils" /* 11106 */;
-import FavoriteGIFCategoryUtils from "FavoriteGIFCategoryUtils" /* 11107 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5569 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5617 */;
+import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9008 */;
+import GifProvider from "GifProvider" /* 11107 */;
+import GIFPickerUtils from "GIFPickerUtils" /* 11108 */;
+import FavoriteGIFCategoryUtils from "FavoriteGIFCategoryUtils" /* 11109 */;
 import LocaleStore_mod from "LocaleStore" /* 2195 */;
-import GIFPickerViewStore from "GIFPickerViewStore" /* 11103 */;
+import GIFPickerViewStore from "GIFPickerViewStore" /* 11105 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import module_12 from "module_12" /* 12 */;
@@ -144,7 +144,7 @@ function addFavoriteGIFToSettings(gifs, src, arg2) {
           let result = obj6.isExternalProxiedAttachmentUrl(toURLSafeResult);
           const tmp10 = importAll;
           if (!result) {
-            const tmp10Result = tmp10(9006);
+            const tmp10Result = tmp10(9008);
             result = tmp10Result.isAttachmentPathUrl(toURLSafeResult);
           }
           tmp9 = result;
@@ -197,7 +197,7 @@ function addFavoriteGIFToSettings(gifs, src, arg2) {
           const obj11 = AttachmentUrlUtilsAll;
           const tmp24 = importAll;
           if (obj11.isAttachmentPathUrl(toURLSafeResult1)) {
-            const tmp24Result = tmp24(9006);
+            const tmp24Result = tmp24(9008);
             const str9 = tmp24Result.removeSignedUrlParameters(toURLSafeResult1);
             url = str9.toString();
           }
@@ -250,7 +250,7 @@ function addFavoriteGIFToSettings(gifs, src, arg2) {
     let result4 = obj3.isExternalProxiedAttachmentUrl(toURLSafeResult2);
     const tmp6 = importAll;
     if (!result4) {
-      const tmp6Result = tmp6(9006);
+      const tmp6Result = tmp6(9008);
       result4 = tmp6Result.isAttachmentPathUrl(toURLSafeResult2);
     }
     tmp5 = result4;
@@ -431,7 +431,7 @@ export function gifUrlKey(uri) {
     const obj2 = AttachmentUrlUtilsAll;
     const tmp5 = importAll;
     if (obj2.isAttachmentPathUrl(toURLSafeResult)) {
-      const tmp5Result = tmp5(9006);
+      const tmp5Result = tmp5(9008);
       const str = tmp5Result.removeSignedUrlParameters(toURLSafeResult);
       str1 = str.toString();
     }
@@ -463,7 +463,7 @@ export function removeFavoriteGIF(uri) {
         const obj2 = AttachmentUrlUtilsAll;
         const tmp7 = importAll;
         if (obj2.isAttachmentPathUrl(toURLSafeResult)) {
-          const tmp7Result = tmp7(9006);
+          const tmp7Result = tmp7(9008);
           const str = tmp7Result.removeSignedUrlParameters(toURLSafeResult);
           str1 = str.toString();
         }

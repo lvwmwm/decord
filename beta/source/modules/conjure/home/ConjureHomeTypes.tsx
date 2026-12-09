@@ -1,9 +1,9 @@
-// Module ID: 19299
-// Function ID: 19300
+// Module ID: 19308
+// Function ID: 19309
 // Name: ConjureHomeTypes
 // Dependencies: [2]
 
-// Module 19299 (ConjureHomeTypes)
+// Module 19308 (ConjureHomeTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/home/ConjureHomeTypes.tsx");

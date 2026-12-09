@@ -1,15 +1,15 @@
-// Module ID: 19256
-// Function ID: 19257
+// Module ID: 19265
+// Function ID: 19266
 // Name: ConjurePublishCtaCard
-// Dependencies: [19, 21, 18909, 5707, 5722, 10767, 19071, 19257, 5708, 2]
+// Dependencies: [19, 21, 18918, 5709, 5724, 10769, 19080, 19266, 5710, 2]
 // Exports: default
 
-// Module 19256 (ConjurePublishCtaCard)
-import Stack_Stack from "Stack/Stack" /* 5707 */;
-import components_Button_Button from "components/Button/Button" /* 5722 */;
-import useConjurePublishActionDefault from "useConjurePublishAction" /* 10767 */;
-import useConjureStartPublishDefault from "useConjureStartPublish" /* 18909 */;
-import conjurePublishCard from "conjurePublishCard" /* 19071 */;
+// Module 19265 (ConjurePublishCtaCard)
+import Stack_Stack from "Stack/Stack" /* 5709 */;
+import components_Button_Button from "components/Button/Button" /* 5724 */;
+import useConjurePublishActionDefault from "useConjurePublishAction" /* 10769 */;
+import useConjureStartPublishDefault from "useConjureStartPublish" /* 18918 */;
+import conjurePublishCard from "conjurePublishCard" /* 19080 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -17,7 +17,7 @@ import size from "module_2" /* 2 */;
 let c3;
 let closure_4;
 let tmp;
-const ConjureTipInlineCalloutDefault = tmp(19257);
+const ConjureTipInlineCalloutDefault = tmp(19266);
 function PublishCta(publish) {
   let tmp2;
   publish = publish.publish;
@@ -55,13 +55,13 @@ export default function ConjurePublishCtaCard(projectId) {
     if (obj.isConjurePublishCtaVisible(tmp3, cta)) {
       const obj2 = { projectId, publish: tmp3 };
       const tmpResult = ConjureTipInlineCalloutDefault;
-      const Stack = tmp5(5707).Stack;
+      const Stack = tmp5(5709).Stack;
       const items = [_false(PublishCta, obj2), ];
       let tmp6Result = null;
       const tmp8 = React3;
       if (null != tmp3.failure) {
         const obj3 = { variant: "body-sm/normal", color: "text-feedback-critical", accessibilityRole: "alert", children: tmp3.failure };
-        tmp6Result = tmp6(tmp5(5708).Text, obj3);
+        tmp6Result = tmp6(tmp5(5710).Text, obj3);
       }
       const obj4 = { children: tmp8(Stack, obj5) };
       obj5 = { spacing: 12, children: items };

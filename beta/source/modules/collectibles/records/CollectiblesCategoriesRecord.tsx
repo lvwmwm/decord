@@ -1,31 +1,31 @@
-// Module ID: 8299
-// Function ID: 8300
+// Module ID: 8301
+// Function ID: 8302
 // Name: CollectiblesCategoriesRecord
-// Dependencies: [8300, 8283, 2]
+// Dependencies: [8302, 8285, 2]
 
-// Module 8299 (CollectiblesCategoriesRecord)
-import StorefrontCollectionRecord from "StorefrontCollectionRecord" /* 8300 */;
-import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 8283 */;
+// Module 8301 (CollectiblesCategoriesRecord)
+import StorefrontCollectionRecord from "StorefrontCollectionRecord" /* 8302 */;
+import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 8285 */;
 import size from "module_2" /* 2 */;
 
-const f94552 = (item) => CollectiblesCategoryRecord.fromServer(item);
-const f94553 = (item) => StorefrontCollectionRecord.fromServer(item);
+const f94641 = (item) => CollectiblesCategoryRecord.fromServer(item);
+const f94642 = (item) => StorefrontCollectionRecord.fromServer(item);
 class CollectiblesCategoriesRecord {
   constructor(categories) {
     const obj = Object.create(new.target.prototype);
     categories = categories.categories;
-    obj.categories = categories.map(f94552);
+    obj.categories = categories.map(f94641);
     const collections = categories.collections;
-    obj.collections = collections.map(f94553);
+    obj.collections = collections.map(f94642);
     return obj;
   }
   static fromServer(categories) {
     if (typeof CollectiblesCategoriesRecord === "function") {
       const obj = Object.create(tmp.prototype);
       categories = categories.categories;
-      obj.categories = categories.map(f94552);
+      obj.categories = categories.map(f94641);
       const collections = categories.collections;
-      obj.collections = collections.map(f94553);
+      obj.collections = collections.map(f94642);
       return obj;
     } else {
       throw new TypeError("Trying to call a non-function");

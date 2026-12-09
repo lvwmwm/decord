@@ -1,27 +1,27 @@
-// Module ID: 16404
-// Function ID: 16405
+// Module ID: 16406
+// Function ID: 16407
 // Name: LocalMessageCacheManager
-// Dependencies: [5, 32, 5129, 502, 5035, 6114, 11981, 1071, 16405, 3, 1088, 510, 2174, 5008, 11177, 6009, 12132, 11989, 2124, 2126, 572, 6503, 8975, 2]
+// Dependencies: [5, 32, 5131, 502, 5037, 6116, 11983, 1071, 16407, 3, 1088, 510, 2174, 5010, 11179, 6011, 12134, 11991, 2124, 2126, 572, 6505, 8977, 2]
 
-// Module 16404 (LocalMessageCacheManager)
+// Module 16406 (LocalMessageCacheManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import _modDef2174 from "module_2174" /* 2174 */;
-import DateUtils from "DateUtils" /* 5008 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6009 */;
-import createMessageDefault from "createMessage" /* 11177 */;
-import UploadActionCreatorsDefault from "UploadActionCreators" /* 12132 */;
+import DateUtils from "DateUtils" /* 5010 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6011 */;
+import createMessageDefault from "createMessage" /* 11179 */;
+import UploadActionCreatorsDefault from "UploadActionCreators" /* 12134 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import MessageRecord from "MessageRecord" /* 5129 */;
+import MessageRecord from "MessageRecord" /* 5131 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import MessageStore from "MessageStore" /* 6114 */;
-import SendMessageOptionsStore from "SendMessageOptionsStore" /* 11981 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import MessageStore from "MessageStore" /* 6116 */;
+import SendMessageOptionsStore from "SendMessageOptionsStore" /* 11983 */;
 import Constants from "Constants" /* 1071 */;
-import MutexUtils from "MutexUtils" /* 16405 */;
+import MutexUtils from "MutexUtils" /* 16407 */;
 import LifecycleManager from "LifecycleManager" /* 2126 */;
 import size from "module_2" /* 2 */;
 

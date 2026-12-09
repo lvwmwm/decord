@@ -1,10 +1,10 @@
-// Module ID: 5802
-// Function ID: 5803
+// Module ID: 5804
+// Function ID: 5805
 // Name: MediaFormatParamUtils
 // Dependencies: [1382, 2]
 // Exports: withMediaFormat
 
-// Module 5802 (MediaFormatParamUtils)
+// Module 5804 (MediaFormatParamUtils)
 import URLUtilsDefault from "URLUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 

@@ -1,19 +1,19 @@
-// Module ID: 18203
-// Function ID: 18204
+// Module ID: 18205
+// Function ID: 18206
 // Name: ScreenAlignedThemedGradient
-// Dependencies: [17, 21, 5186, 12968, 9031, 10545, 18174, 1499, 1658, 2]
+// Dependencies: [17, 21, 5188, 12970, 9033, 10547, 18176, 1499, 1658, 2]
 // Exports: ScreenAlignedThemedGradientSliding, default
 
-// Module 18203 (ScreenAlignedThemedGradient)
+// Module 18205 (ScreenAlignedThemedGradient)
 import Fragment from "Fragment" /* 21 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1499 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import useActiveTheme from "useActiveTheme" /* 9031 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10545 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 12968 */;
-import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18174 */;
+import useActiveTheme from "useActiveTheme" /* 9033 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10547 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 12970 */;
+import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18176 */;
 import react_native from "react-native" /* 17 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let obj1, obj4;

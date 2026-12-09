@@ -1,9 +1,9 @@
-// Module ID: 12960
-// Function ID: 12961
+// Module ID: 12962
+// Function ID: 12963
 // Name: ApplicationCollectionPlatforms
 // Dependencies: [2]
 
-// Module 12960 (ApplicationCollectionPlatforms)
+// Module 12962 (ApplicationCollectionPlatforms)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ApplicationCollectionPlatforms.tsx");

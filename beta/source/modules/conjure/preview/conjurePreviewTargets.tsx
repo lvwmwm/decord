@@ -1,15 +1,15 @@
-// Module ID: 18901
-// Function ID: 18902
+// Module ID: 18910
+// Function ID: 18911
 // Name: conjurePreviewTargets
-// Dependencies: [5383, 10766, 1113, 4338, 18902, 2]
+// Dependencies: [5385, 10768, 1113, 4340, 18911, 2]
 // Exports: activePreviewTarget, getPreviewTabLabel, previewTargetKey, previewTargets, selectPreviewTarget
 
-// Module 18901 (conjurePreviewTargets)
+// Module 18910 (conjurePreviewTargets)
 import intl5 from "intl" /* 1113 */;
-import _modDef4338 from "module_4338" /* 4338 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5383 */;
-import ConjurePreviewMode from "ConjurePreviewMode" /* 10766 */;
-import slugConjureChannelNameDefault from "slugConjureChannelName" /* 18902 */;
+import _modDef4340 from "module_4340" /* 4340 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5385 */;
+import ConjurePreviewMode from "ConjurePreviewMode" /* 10768 */;
+import slugConjureChannelNameDefault from "slugConjureChannelName" /* 18911 */;
 import size from "module_2" /* 2 */;
 
 function getPreviewTargetLabel(mode) {
@@ -26,20 +26,20 @@ function getPreviewTargetLabel(mode) {
       const intl4 = intl5.intl;
       const formatToPlainString = intl4.formatToPlainString;
       const obj = { surface: obj2.getPreviewFrameSurfaceLabel(mode.surface), channel: mode.appChannel };
-      const prop = _modDef4338["6xVl+N"];
+      const prop = _modDef4340["6xVl+N"];
       obj2 = ConjurePreviewMode;
       name = formatToPlainString(prop, obj);
     }
     return name;
   } else if ("widget" === mode) {
     const intl3 = intl5.intl;
-    return intl3.string(_modDef4338.y5GiL1);
+    return intl3.string(_modDef4340.y5GiL1);
   } else if ("overlay" === mode) {
     const intl2 = intl5.intl;
-    return intl2.string(_modDef4338["2940LX"]);
+    return intl2.string(_modDef4340["2940LX"]);
   } else if ("bot" === mode) {
     const intl = intl5.intl;
-    return intl.string(_modDef4338.tjpaGN);
+    return intl.string(_modDef4340.tjpaGN);
   }
 }
 const result = size.fileFinishedImporting("modules/conjure/preview/conjurePreviewTargets.tsx");
@@ -135,7 +135,7 @@ export { getPreviewTargetLabel };
 export function getPreviewTabLabel(mode, arg1) {
   if ("bot" === mode.mode) {
     const intl = intl5.intl;
-    return intl.string(_modDef4338.gThNz6);
+    return intl.string(_modDef4340.gThNz6);
   } else {
     if ("frame" === mode.mode) {
       if (null != mode.view) {

@@ -1,12 +1,12 @@
-// Module ID: 19998
-// Function ID: 19999
+// Module ID: 20007
+// Function ID: 20008
 // Name: useDrawerToggle
-// Dependencies: [19, 11583, 11584, 1658, 8846, 18643, 1113, 2]
+// Dependencies: [19, 11585, 11586, 1658, 8848, 18649, 1113, 2]
 // Exports: default
 
-// Module 19998 (useDrawerToggle)
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11583 */;
-import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 18643 */;
+// Module 20007 (useDrawerToggle)
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11585 */;
+import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 18649 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

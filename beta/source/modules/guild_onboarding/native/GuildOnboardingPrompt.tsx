@@ -1,31 +1,31 @@
-// Module ID: 7569
-// Function ID: 7570
+// Module ID: 7571
+// Function ID: 7572
 // Name: GuildOnboardingPrompt
-// Dependencies: [32, 19, 17, 6064, 6632, 5057, 7412, 7409, 1392, 21, 5186, 6886, 575, 1505, 504, 1633, 5699, 671, 7568, 7570, 6666, 5708, 1113, 5722, 6605, 5735, 1091, 7418, 7571, 7572, 7576, 1416, 5617, 7581, 2124, 6809, 5904, 7606, 2]
+// Dependencies: [32, 19, 17, 6066, 6634, 5059, 7414, 7411, 1392, 21, 5188, 6888, 575, 1505, 504, 1633, 5701, 671, 7570, 7572, 6668, 5710, 1113, 5724, 6607, 5737, 1091, 7420, 7573, 7574, 7578, 1416, 5619, 7583, 2124, 6811, 5906, 7608, 2]
 // Exports: DropdownPrompt, MultipleChoicePrompt, RulesPrompt
 
-// Module 7569 (GuildOnboardingPrompt)
+// Module 7571 (GuildOnboardingPrompt)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import MemberVerificationActionCreatorsDefault from "MemberVerificationActionCreators" /* 6605 */;
-import TermsFieldListDefault from "TermsFieldList" /* 6666 */;
-import NavigatorConstants from "NavigatorConstants" /* 6886 */;
-import GuildOnboardingConstants from "GuildOnboardingConstants" /* 7409 */;
-import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7418 */;
-import EmojiDefault from "Emoji" /* 7576 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import MemberVerificationActionCreatorsDefault from "MemberVerificationActionCreators" /* 6607 */;
+import TermsFieldListDefault from "TermsFieldList" /* 6668 */;
+import NavigatorConstants from "NavigatorConstants" /* 6888 */;
+import GuildOnboardingConstants from "GuildOnboardingConstants" /* 7411 */;
+import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7420 */;
+import EmojiDefault from "Emoji" /* 7578 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import EmojiStore from "EmojiStore" /* 6064 */;
-import MemberVerificationFormStore from "MemberVerificationFormStore" /* 6632 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7412 */;
+import EmojiStore from "EmojiStore" /* 6066 */;
+import MemberVerificationFormStore from "MemberVerificationFormStore" /* 6634 */;
+import GuildStore from "GuildStore" /* 5059 */;
+import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7414 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -72,7 +72,7 @@ function PromptHeader(currentPrompt) {
     const obj5 = { style: tmp.requiredSeparator };
     items1 = [map1(hasOwnProperty, obj5), ];
     const obj6 = { variant: "body-sm/medium", color: "text-brand", children: intl2.string(intl3.t.Ur8Vrt) };
-    const Text2 = tmp6(5708).Text;
+    const Text2 = tmp6(5710).Text;
     intl2 = tmp6(1113).intl;
     items1[1] = map1(Text2, obj6);
     tmp2Result = tmp2(tmp3, obj4);
@@ -266,7 +266,7 @@ function DropdownOption(option) {
   }
   items1 = [closure_13(closure_5, obj3), ];
   const obj7 = { variant: "body-md/semibold", children: option.title };
-  items1[1] = closure_13(tmp2(5708).Text, obj7);
+  items1[1] = closure_13(tmp2(5710).Text, obj7);
   return tmp5(closure_5, obj2);
 }
 let _slicedToArray = _slicedToArray_mod;
@@ -559,7 +559,7 @@ export function DropdownPrompt(guildId) {
         return tmp(id, id2, flag);
       }
     };
-    obj.openLazy(asyncRequire(7581, dependencyMap.paths), "DropdownOptions", obj2);
+    obj.openLazy(asyncRequire(7583, dependencyMap.paths), "DropdownOptions", obj2);
   }, items2);
   items4 = [closure_13(PromptHeader, { currentPrompt, numberOfPrompts, currentPromptIndex }), ];
   let tmp11Result = 0 === found.length;

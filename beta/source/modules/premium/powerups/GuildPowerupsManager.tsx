@@ -1,20 +1,20 @@
-// Module ID: 20193
-// Function ID: 20194
+// Module ID: 20202
+// Function ID: 20203
 // Name: GuildPowerupsManager
-// Dependencies: [5057, 5118, 5219, 8456, 7563, 5060, 7714, 13425, 18313, 5599, 13404, 8449, 2]
+// Dependencies: [5059, 5120, 5221, 8458, 7565, 5062, 7716, 13427, 18315, 5601, 13406, 8451, 2]
 
-// Module 20193 (GuildPowerupsManager)
-import FavoritesUtils from "FavoritesUtils" /* 5060 */;
-import shared_PlatformUtils from "shared/PlatformUtils" /* 5599 */;
-import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8449 */;
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13404 */;
-import useHasAllocateBoostPermission from "useHasAllocateBoostPermission" /* 13425 */;
-import useIsCurrentUserEligibleForPowerupUpsells from "useIsCurrentUserEligibleForPowerupUpsells" /* 18313 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8456 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
+// Module 20202 (GuildPowerupsManager)
+import FavoritesUtils from "FavoritesUtils" /* 5062 */;
+import shared_PlatformUtils from "shared/PlatformUtils" /* 5601 */;
+import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8451 */;
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13406 */;
+import useHasAllocateBoostPermission from "useHasAllocateBoostPermission" /* 13427 */;
+import useIsCurrentUserEligibleForPowerupUpsells from "useIsCurrentUserEligibleForPowerupUpsells" /* 18315 */;
+import GuildStore from "GuildStore" /* 5059 */;
+import PermissionStore from "PermissionStore" /* 5120 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5221 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8458 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;
 import size from "module_2" /* 2 */;
 
 let map;
@@ -41,14 +41,14 @@ class GuildPowerupsManager extends AutomaticLifecycleManager {
       if (!obj6.isFavoritesGuildId(guildId)) {
         const guild = GuildStore.getGuild(guildId);
         if (null != guild) {
-          const GameServerExperiment = tmp7(7714).GameServerExperiment;
+          const GameServerExperiment = tmp7(7716).GameServerExperiment;
           const obj = { guildId: guild.id, location: "GuildPowerupsManager" };
           GameServerExperiment.trackExposure(obj);
           const tmp7Result = useHasAllocateBoostPermission;
           if (!tmp7Result.getHasAllocateBoostPermission(PermissionStore, guild)) {
             const tmp7Result5 = useIsCurrentUserEligibleForPowerupUpsells;
             let isCurrentUserEligibleForPowerupUpsells = tmp7Result5.getIsCurrentUserEligibleForPowerupUpsells();
-            let isMobile = tmp7(5599).isMobile;
+            let isMobile = tmp7(5601).isMobile;
             if (isMobile) {
               const tmp7Result6 = useIsCurrentUserEligibleForPowerupUpsells;
               isMobile = tmp7Result6.getIsCurrentUserEligibleForPowerupUpsells();

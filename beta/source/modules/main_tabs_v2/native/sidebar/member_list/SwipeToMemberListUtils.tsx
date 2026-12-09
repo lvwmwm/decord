@@ -1,13 +1,13 @@
-// Module ID: 11774
-// Function ID: 11775
+// Module ID: 11776
+// Function ID: 11777
 // Name: SwipeToMemberListUtils
-// Dependencies: [11775, 1197, 10840, 2]
+// Dependencies: [11777, 1197, 10842, 2]
 // Exports: isSwipeToMemberListEnabled, isSwipeToMemberListEnabledForChannel, useIsSwipeToMemberListEnabled
 
-// Module 11774 (SwipeToMemberListUtils)
+// Module 11776 (SwipeToMemberListUtils)
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import hasSecondaryViewChatDefault from "hasSecondaryViewChat" /* 10840 */;
-import ChatGestureSettings from "ChatGestureSettings" /* 11775 */;
+import hasSecondaryViewChatDefault from "hasSecondaryViewChat" /* 10842 */;
+import ChatGestureSettings from "ChatGestureSettings" /* 11777 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/sidebar/member_list/SwipeToMemberListUtils.tsx");

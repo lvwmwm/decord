@@ -1,10 +1,10 @@
-// Module ID: 16925
-// Function ID: 16926
+// Module ID: 16927
+// Function ID: 16928
 // Name: VirtualCurrencyAnalyticsUtil
 // Dependencies: [1071, 1258, 2]
 // Exports: trackOrbsClick
 
-// Module 16925 (VirtualCurrencyAnalyticsUtil)
+// Module 16927 (VirtualCurrencyAnalyticsUtil)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import size from "module_2" /* 2 */;

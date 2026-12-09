@@ -1,17 +1,17 @@
-// Module ID: 8753
-// Function ID: 8754
+// Module ID: 8755
+// Function ID: 8756
 // Name: ProfileEffectSampleV2
-// Dependencies: [17, 8752, 21, 5186, 575, 5904, 8754, 8755, 2]
+// Dependencies: [17, 8754, 21, 5188, 575, 5906, 8756, 8757, 2]
 // Exports: default
 
-// Module 8753 (ProfileEffectSampleV2)
+// Module 8755 (ProfileEffectSampleV2)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 8752 */;
-import _modDef8754 from "module_8754" /* 8754 */;
+import FastImageDefault from "FastImage" /* 5906 */;
+import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 8754 */;
+import _modDef8756 from "module_8756" /* 8756 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 let c3;
@@ -19,7 +19,7 @@ let closure_4;
 let obj2;
 let size;
 let tmp5;
-const ProfileEffectDefault = tmp5(8755);
+const ProfileEffectDefault = tmp5(8757);
 const View = react_native.View;
 const SAMPLE_PROFILE_ASPECT_RATIO = CollectiblesPreviewConstants.SAMPLE_PROFILE_ASPECT_RATIO;
 ({ jsx: c3, jsxs: closure_4 } = Fragment);
@@ -50,7 +50,7 @@ export default function ProfileEffectSample(hideBackground) {
   const obj = { style: items, children: items1 };
   items[1] = profileBackground;
   const obj2 = { style: tmp.sampleProfileImage, source: obj3, accessible: false, resizeMode: "cover" };
-  obj3 = { uri: _modDef8754 };
+  obj3 = { uri: _modDef8756 };
   const tmp7 = FastImageDefault;
   items1 = [_false(tmp7, obj2), , ];
   let tmp4Result = !flag;

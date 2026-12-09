@@ -1,140 +1,229 @@
 // Module ID: 9272
 // Function ID: 9273
-// Dependencies: []
-// Exports: byteLength, fromByteArray, toByteArray
+// Dependencies: [41, 42, 93, 95, 98, 9266, 9267]
+// Exports: Chi, Maj
 
 // Module 9272
-let items = [];
-let items1 = [];
-let closure_2 = typeof Uint8Array !== "undefined" ? Uint8Array : Array;
-let num = 0;
-do {
-  items[num] = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/"[num];
-  let charCodeAt = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/".charCodeAt;
-  items1["ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/".charCodeAt(num)] = num;
-  num = num + 1;
-} while (num < 64);
-items1["-".charCodeAt(0)] = 62;
-items1["_".charCodeAt(0)] = 63;
+import _mod9266 from "module_9266" /* 9266 */;
+import _mod9267 from "module_9267" /* 9267 */;
+import _classCallCheck from "_classCallCheck" /* 41 */;
+import _createClass from "_createClass" /* 42 */;
+import c3 from "_possibleConstructorReturn" /* 93 */;
+import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
+import _inherits from "_inherits" /* 98 */;
 
-export function byteLength(arr) {
-  if (0 < arr.length % 4) {
-    const _Error = Error;
-    const self = this;
-    const self2 = this;
-    const error = new Error("Invalid string. Length must be a multiple of 4");
-    throw error;
-  } else {
-    let index = arr.indexOf("=");
-    if (-1 === index) {
-      index = length;
-    }
-    items = [index, ];
-    let num2 = 0;
-    if (index !== arr.length) {
-      num2 = 4 - index % 4;
-    }
-    items[1] = num2;
-    return 3 * (items[0] + items[1]) / 4 - items[1];
+function _isNativeReflectConstruct() {
+  try {
+    const _Boolean = Boolean;
+    const _Reflect = Reflect;
+    const _Boolean2 = Boolean;
+    let closure_0 = !valueOf.call(Reflect.construct(Boolean, [], () => {
+
+    }));
+    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
+      return closure_0;
+    };
+    return _isNativeReflectConstruct();
+  } catch (err) {
   }
 }
-export function toByteArray(arr) {
-  let tmp2;
-  let tmp3;
-  if (0 < arr.length % 4) {
-    const _Error = Error;
-    const self3 = this;
-    const self4 = this;
-    const error = new Error("Invalid string. Length must be a multiple of 4");
-    throw error;
-  } else {
-    let index = arr.indexOf("=");
-    if (-1 === index) {
-      index = length;
+class HashMD {
+  constructor(blockLen, outputLen, padOffset, isLE) {
+    let constructResult;
+    const self = this;
+    _classCallCheck(this, HashMD);
+    const obj = _getPrototypeOf(HashMD);
+    const tmp2 = _getPrototypeOf;
+    const tmp3 = c3;
+    if (_isNativeReflectConstruct()) {
+      const _Reflect = Reflect;
+      constructResult = Reflect.construct(obj, [], tmp2(self).constructor);
+    } else {
+      constructResult = obj.apply(self, undefined);
     }
-    items = [index, ];
+    const tmp3Result = tmp3(self, constructResult);
+    tmp3Result.blockLen = blockLen;
+    tmp3Result.outputLen = outputLen;
+    tmp3Result.padOffset = padOffset;
+    tmp3Result.isLE = isLE;
+    tmp3Result.finished = false;
+    tmp3Result.length = 0;
+    tmp3Result.pos = 0;
+    tmp3Result.destroyed = false;
+    const uint8Array = new Uint8Array(blockLen);
+    tmp3Result.buffer = uint8Array;
+    tmp3Result.view = _mod9266.createView(tmp3Result.buffer);
+    return tmp3Result;
+  }
+}
+_inherits(HashMD, _mod9266.Hash);
+const entry = {
+  key: "update",
+  value: function update(arg0) {
+    let blockLen;
+    let buffer;
+    let diff;
+    let tmp8;
+    let view;
+    const self = this;
+    _mod9267.exists(this);
+    ({ buffer, blockLen, view } = this);
+    const toBytesResult = _mod9266.toBytes(arg0);
     let num = 0;
-    if (index !== arr.length) {
-      num = 4 - index % 4;
-    }
-    items[1] = num;
-    [tmp2, tmp3] = items;
-    const self = this;
-    const self2 = this;
-    const tmp5 = new closure_2(3 * (tmp2 + tmp3) / 4 - tmp3);
-    let diff = tmp2;
-    if (tmp3 > 0) {
-      diff = tmp2 - 4;
-    }
-    let num11 = 0;
-    let num12 = 0;
-    let num13 = 0;
-    let num14 = 0;
-    if (0 < diff) {
+    if (0 < toBytesResult.length) {
       do {
-        let tmp9 = items1[arr.charCodeAt(arr, num12)] << 18;
-        let tmp10 = items1[arr.charCodeAt(arr, num12 + 1)] << 12;
-        let tmp11 = items1[arr.charCodeAt(arr, num12 + 2)] << 6;
-        let tmp12 = tmp9 | tmp10 | tmp11 | items1[arr.charCodeAt(arr, num12 + 3)];
-        let sum = num11 + 1;
-        tmp5[num11] = tmp12 >> 16 & 255;
-        let sum1 = sum + 1;
-        tmp5[sum] = tmp12 >> 8 & 255;
-        num11 = sum1 + 1;
-        tmp5[sum1] = 255 & tmp12;
-        num12 = num12 + 4;
-        num13 = num11;
-        num14 = num12;
-      } while (num12 < diff);
+        let _Math = Math;
+        let bound = Math.min(blockLen - self.pos, length - num);
+        if (bound !== blockLen) {
+          let result = buffer.set(toBytesResult.subarray(num, num + bound), self.pos);
+          self.pos = self.pos + bound;
+          let sum = num + bound;
+          tmp8 = sum;
+          if (self.pos === blockLen) {
+            let processResult = self.process(view, 0);
+            self.pos = 0;
+            tmp8 = sum;
+          }
+        } else {
+          let tmp7 = num;
+          tmp8 = num;
+          if (blockLen <= length - num) {
+            do {
+              let processResult1 = self.process(tmp6, tmp7);
+              let sum1 = tmp7 + blockLen;
+              tmp7 = sum1;
+              tmp8 = sum1;
+              diff = length - sum1;
+            } while (blockLen <= diff);
+          }
+        }
+        num = tmp8;
+      } while (tmp8 < toBytesResult.length);
     }
-    let sum2 = num13;
-    if (2 === tmp3) {
-      sum2 = num13 + 1;
-      const tmp17 = items1[arr.charCodeAt(arr, num14)] << 2;
-      tmp5[num13] = 255 & (tmp17 | items1[arr.charCodeAt(arr, num14 + 1)] >> 4);
-    }
-    if (1 === tmp3) {
-      const tmp19 = items1[arr.charCodeAt(arr, num14)] << 10;
-      const tmp20 = items1[arr.charCodeAt(arr, num14 + 1)] << 4;
-      const tmp21 = tmp19 | tmp20 | items1[arr.charCodeAt(arr, num14 + 2)] >> 2;
-      tmp5[sum2] = tmp21 >> 8 & 255;
-      tmp5[sum2 + 1] = 255 & tmp21;
-    }
-    return tmp5;
+    self.length = self.length + toBytesResult.length;
+    self.roundClean();
+    return self;
   }
-}
-export function fromByteArray(arg0) {
-  let sum;
-  const result = length % 3;
-  items = [];
-  const diff = length - result;
-  let num = 0;
-  if (0 < diff) {
-    do {
-      sum = num + 16383;
-      let sum2 = num;
-      let tmp5 = sum;
-      let push = items.push;
-      if (diff < sum) {
-        tmp5 = diff;
+};
+let items = [
+  entry,
+  {
+    key: "digestInto",
+    value: function digestInto(arg0) {
+      let blockLen;
+      let buffer;
+      let isLE;
+      let view;
+      const self = this;
+      _mod9267.exists(this);
+      _mod9267.output(arg0, this);
+      this.finished = true;
+      ({ buffer, view, blockLen, isLE } = this);
+      let num = tmp3 + 1;
+      buffer[+this.pos] = 128;
+      const buffer2 = this.buffer;
+      const subarrayResult = buffer2.subarray(num);
+      subarrayResult.fill(0);
+      if (this.padOffset > blockLen - num) {
+        self.process(view, 0);
+        num = 0;
       }
-      items1 = [];
-      if (sum2 < tmp5) {
+      if (num < blockLen) {
         do {
-          let sum1 = (arg0[sum2] << 16 & 16711680) + (arg0[sum2 + 1] << 8 & 65280) + (255 & arg0[sum2 + 2]);
-          let arr = items1.push(items[sum1 >> 18 & 63] + items[sum1 >> 12 & 63] + items[sum1 >> 6 & 63] + items[63 & sum1]);
-          sum2 = sum2 + 3;
-        } while (sum2 < tmp5);
+          buffer[num] = 0;
+          num = num + 1;
+        } while (num < blockLen);
       }
-      let arr2 = push(items1.join(""));
-      num = sum;
-    } while (sum < diff);
+      const diff = blockLen - 8;
+      const BigIntResult = BigInt(8 * self.length);
+      if (typeof view.setBigUint64 === "function") {
+        view.setBigUint64(diff, BigIntResult, isLE);
+      } else {
+        const _BigInt = BigInt;
+        const _BigInt2 = BigInt;
+        const BigIntResult1 = BigInt(32);
+        const BigIntResult2 = BigInt(4294967295);
+        const _Number = Number;
+        const _Number2 = Number;
+        let num2 = 0;
+        const NumberResult = Number(BigIntResult >> BigIntResult1 & BigIntResult2);
+        const NumberResult1 = Number(BigIntResult & BigIntResult2);
+        if (isLE) {
+          num2 = 4;
+        }
+        let num3 = 4;
+        if (isLE) {
+          num3 = 0;
+        }
+        view.setUint32(diff + num2, NumberResult, isLE);
+        view.setUint32(diff + num3, NumberResult1, isLE);
+      }
+      self.process(view, 0);
+      const view1 = _mod9266.createView(arg0);
+      const outputLen = self.outputLen;
+      if (outputLen % 4) {
+        const _Error2 = Error;
+        const self4 = this;
+        const self5 = this;
+        const error = new Error("_sha2: outputLen should be aligned to 32bit");
+        throw error;
+      } else {
+        const result = outputLen / 4;
+        const value = self.get();
+        if (result > value.length) {
+          const _Error = Error;
+          const self2 = this;
+          const self3 = this;
+          const error1 = new Error("_sha2: outputLen bigger than state");
+          throw error1;
+        } else {
+          let num5 = 0;
+          if (0 < result) {
+            do {
+              let setUint32Result2 = view1.setUint32(4 * num5, value[num5], isLE);
+              num5 = num5 + 1;
+            } while (num5 < result);
+          }
+        }
+      }
+    }
+  },
+  {
+    key: "digest",
+    value: function digest() {
+      let buffer;
+      let outputLen;
+      ({ buffer, outputLen } = this);
+      this.digestInto(buffer);
+      const substr = buffer.slice(0, outputLen);
+      this.destroy();
+      return substr;
+    }
+  },
+  {
+    key: "_cloneInto",
+    value: function _cloneInto(arg0) {
+      const self = this;
+      let constructor = arg0;
+      if (!constructor) {
+        const self2 = this;
+        const self3 = this;
+        constructor = new self.constructor();
+      }
+      const items = [...self.get()];
+      constructor.set.apply(items);
+      constructor.length = self.length;
+      ({ pos: tmp.pos, finished: tmp.finished, destroyed: tmp.destroyed } = self);
+      if (self.length % self.blockLen) {
+        const buffer = constructor.buffer;
+        const result = buffer.set(tmp3);
+      }
+      return constructor;
+    }
   }
-  if (1 === result) {
-    items.push(`${items[arg0[arg0.length - 1] >> 2]}${items[arg0[arg0.length - 1] << 4 & 63]}==`);
-  } else if (2 === result) {
-    const sum3 = (arg0[length - 2] << 8) + arg0[length - 1];
-    items.push(`${items[tmp13 >> 10]}${items[tmp13 >> 4 & 63]}${items[tmp13 << 2 & 63]}=`);
-  }
-  return items.join("");
-}
+];
+const HashMD_export = _createClass(HashMD, items);
+
+export const Chi = (arg0, arg1, arg2) => arg0 & arg1 ^ ~arg0 & arg2;
+export const Maj = (arg0, arg1, arg2) => arg0 & arg1 ^ arg0 & arg2 ^ arg1 & arg2;
+export { HashMD_export as HashMD };

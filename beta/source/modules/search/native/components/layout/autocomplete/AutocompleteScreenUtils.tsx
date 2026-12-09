@@ -1,31 +1,31 @@
-// Module ID: 19498
-// Function ID: 19499
+// Module ID: 19507
+// Function ID: 19508
 // Name: AutocompleteScreenUtils
-// Dependencies: [5098, 5128, 1389, 13227, 9035, 1071, 1113, 9009, 5913, 15063, 11395, 9982, 10867, 6755, 13442, 10869, 12312, 12026, 19499, 13220, 5242, 2]
+// Dependencies: [5100, 5130, 1389, 13229, 9037, 1071, 1113, 9011, 5915, 15065, 11397, 9984, 10869, 6757, 13444, 10871, 12314, 12028, 19508, 13222, 5244, 2]
 // Exports: getSearchFilterAuthorTypeIcon, getSearchFilterHasIcon, getSearchQueryChannelIds, getSearchQueryUserIds, toSearchListChannelItem, toSearchListUserItem
 
-// Module 19498 (AutocompleteScreenUtils)
+// Module 19507 (AutocompleteScreenUtils)
 import Constants from "Constants" /* 1071 */;
 import intl10 from "intl" /* 1113 */;
-import UserUtilsDefault from "UserUtils" /* 5242 */;
-import LinkIcon from "LinkIcon" /* 5913 */;
-import ImageIcon from "ImageIcon" /* 6755 */;
-import ForwardingIconDefault from "ForwardingIcon" /* 9009 */;
-import SearchConstants from "SearchConstants" /* 9035 */;
-import AttachmentIcon from "AttachmentIcon" /* 9982 */;
-import VideoIcon from "VideoIcon" /* 10867 */;
-import StickerIcon from "StickerIcon" /* 10869 */;
-import PollsIcon from "PollsIcon" /* 11395 */;
-import RobotIcon from "RobotIcon" /* 12026 */;
-import UserIcon from "UserIcon" /* 12312 */;
-import SearchUtils from "SearchUtils" /* 13220 */;
-import SoundboardIcon from "SoundboardIcon" /* 13442 */;
-import EmbedIcon from "EmbedIcon" /* 15063 */;
-import WebhookIcon from "WebhookIcon" /* 19499 */;
-import GuildMemberStore from "GuildMemberStore" /* 5098 */;
-import RelationshipStore from "RelationshipStore" /* 5128 */;
+import UserUtilsDefault from "UserUtils" /* 5244 */;
+import LinkIcon from "LinkIcon" /* 5915 */;
+import ImageIcon from "ImageIcon" /* 6757 */;
+import ForwardingIconDefault from "ForwardingIcon" /* 9011 */;
+import SearchConstants from "SearchConstants" /* 9037 */;
+import AttachmentIcon from "AttachmentIcon" /* 9984 */;
+import VideoIcon from "VideoIcon" /* 10869 */;
+import StickerIcon from "StickerIcon" /* 10871 */;
+import PollsIcon from "PollsIcon" /* 11397 */;
+import RobotIcon from "RobotIcon" /* 12028 */;
+import UserIcon from "UserIcon" /* 12314 */;
+import SearchUtils from "SearchUtils" /* 13222 */;
+import SoundboardIcon from "SoundboardIcon" /* 13444 */;
+import EmbedIcon from "EmbedIcon" /* 15065 */;
+import WebhookIcon from "WebhookIcon" /* 19508 */;
+import GuildMemberStore from "GuildMemberStore" /* 5100 */;
+import RelationshipStore from "RelationshipStore" /* 5130 */;
 import UserStore from "UserStore" /* 1389 */;
-import SearchQueryStore from "SearchQueryStore" /* 13227 */;
+import SearchQueryStore from "SearchQueryStore" /* 13229 */;
 import size from "module_2" /* 2 */;
 
 let set;

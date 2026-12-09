@@ -1,16 +1,16 @@
-// Module ID: 15495
-// Function ID: 15496
+// Module ID: 15497
+// Function ID: 15498
 // Name: StreamDrawingChannel
-// Dependencies: [5035, 5057, 5396, 1071, 15496, 5769, 504, 2]
+// Dependencies: [5037, 5059, 5398, 1071, 15498, 5771, 504, 2]
 // Exports: isStreamDrawingChannelSupported, useIsStreamDrawingChannelSupported
 
-// Module 15495 (StreamDrawingChannel)
+// Module 15497 (StreamDrawingChannel)
 import Constants from "Constants" /* 1071 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5769 */;
-import isRearchVoiceEndpoint from "isRearchVoiceEndpoint" /* 15496 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5396 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5771 */;
+import isRearchVoiceEndpoint from "isRearchVoiceEndpoint" /* 15498 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import GuildStore from "GuildStore" /* 5059 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 function supportsStreamDrawing(channel, guild, rTCConnection) {

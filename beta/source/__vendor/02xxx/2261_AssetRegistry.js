@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/intl", scales: [1], hash: "6aa48a9465730536f802765463ff8869", name: "Mana.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/stream_drawing/web", scales: [1], hash: "119a2a434379a95b546ed86ff39a1e5d", name: "StreamDrawing.compiled.messages", type: "jsona" });

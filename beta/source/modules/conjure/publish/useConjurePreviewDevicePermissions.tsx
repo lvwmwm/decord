@@ -1,11 +1,11 @@
-// Module ID: 18920
-// Function ID: 18921
+// Module ID: 18929
+// Function ID: 18930
 // Name: useConjurePreviewDevicePermissions
-// Dependencies: [7765, 504, 2]
+// Dependencies: [7767, 504, 2]
 // Exports: default
 
-// Module 18920 (useConjurePreviewDevicePermissions)
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7765 */;
+// Module 18929 (useConjurePreviewDevicePermissions)
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7767 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

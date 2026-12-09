@@ -1,17 +1,18 @@
-// Module ID: 9582
-// Function ID: 9583
+// Module ID: 9584
+// Function ID: 9585
 // Name: gift_reminder_coachmark
-// Dependencies: [32, 1198, 9570, 9566, 2]
+// Dependencies: [32, 1198, 9572, 9568, 9569, 2]
 
-// Module 9582 (gift_reminder_coachmark)
+// Module 9584 (gift_reminder_coachmark)
 import _mod1198 from "module_1198" /* 1198 */;
-import localized_string from "localized_string" /* 9566 */;
-import theme_aware_asset from "theme_aware_asset" /* 9570 */;
+import localized_string from "localized_string" /* 9568 */;
+import help_article from "help_article" /* 9569 */;
+import theme_aware_asset from "theme_aware_asset" /* 9572 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let internalBinaryWrite, internalBinaryWrite2, internalBinaryWrite3;
+let internalBinaryWrite, internalBinaryWrite2, internalBinaryWrite3, internalBinaryWrite4;
 
 let tmp;
 const T2 = function T() {
@@ -20,18 +21,21 @@ const T2 = function T() {
 const T3 = function T() {
   return require("localized_string").LocalizedString;
 };
+const T4 = function T() {
+  return require("help_article").HelpArticle;
+};
 const MessageType = _mod1198.MessageType;
 class GiftReminderCoachmark$Type extends MessageType {
   constructor() {
-    const items = [{ no: 1, name: "header", kind: "scalar", T: 9 }, { no: 2, name: "body", kind: "scalar", T: 9 }, { no: 3, name: "asset_url", kind: "scalar", T: 9 }, { no: 4, name: "asset", kind: "message", T: T2 }, , ];
-    const obj = { no: 5, name: "header_localized", kind: "message", T };
+    const items = [{ no: 1, name: "header", kind: "scalar", T: 9 }, { no: 2, name: "body", kind: "scalar", T: 9 }, { no: 3, name: "asset_url", kind: "scalar", T: 9 }, { no: 4, name: "asset", kind: "message", T: T2 }, { no: 5, name: "header_localized", kind: "message", T: T3 }, , ];
+    const obj = { no: 6, name: "body_localized", kind: "message", T };
     class T {
       constructor() {
         return closure_1_0(closure_1_1[3]).LocalizedString;
       }
     }
-    items[4] = obj;
-    items[5] = { no: 6, name: "body_localized", kind: "message", T: T3 };
+    items[5] = obj;
+    items[6] = { no: 7, name: "help_article", kind: "message", T: T4 };
     const tmp2 = new tmp("discord_protos.premium_marketing.v1.GiftReminderCoachmark", items, T);
     return tmp2;
   }
@@ -74,6 +78,9 @@ class GiftReminderCoachmark$Type extends MessageType {
         } else if (6 === tmp5) {
           let LocalizedString = localized_string.LocalizedString;
           obj.bodyLocalized = LocalizedString.internalBinaryRead(pos, pos.uint32(), readUnknownField, obj.bodyLocalized);
+        } else if (7 === tmp5) {
+          let HelpArticle = help_article.HelpArticle;
+          obj.helpArticle = HelpArticle.internalBinaryRead(pos, pos.uint32(), readUnknownField, obj.helpArticle);
         } else {
           let onRead = readUnknownField.readUnknownField;
           if ("throw" === onRead) {
@@ -138,6 +145,14 @@ class GiftReminderCoachmark$Type extends MessageType {
       const internalBinaryWrite3Result = internalBinaryWrite3(bodyLocalized, tagResult5.fork(), writeUnknownFields);
       const joined2 = internalBinaryWrite3Result.join();
     }
+    if (header.helpArticle) {
+      const HelpArticle = help_article.HelpArticle;
+      internalBinaryWrite4 = HelpArticle.internalBinaryWrite;
+      const helpArticle = header.helpArticle;
+      const tagResult6 = tag.tag(7, _mod1198.WireType.LengthDelimited);
+      const internalBinaryWrite4Result = internalBinaryWrite4(helpArticle, tagResult6.fork(), writeUnknownFields);
+      const joined3 = internalBinaryWrite4Result.join();
+    }
     let onWrite = writeUnknownFields.writeUnknownFields;
     if (false !== onWrite) {
       if (1 == onWrite) {
@@ -150,15 +165,15 @@ class GiftReminderCoachmark$Type extends MessageType {
   }
 }
 const prototype = GiftReminderCoachmark$Type.prototype;
-let items = [{ no: 1, name: "header", kind: "scalar", T: 9 }, { no: 2, name: "body", kind: "scalar", T: 9 }, { no: 3, name: "asset_url", kind: "scalar", T: 9 }, { no: 4, name: "asset", kind: "message", T: T2 }, , ];
-let obj = { no: 5, name: "header_localized", kind: "message", T };
+let items = [{ no: 1, name: "header", kind: "scalar", T: 9 }, { no: 2, name: "body", kind: "scalar", T: 9 }, { no: 3, name: "asset_url", kind: "scalar", T: 9 }, { no: 4, name: "asset", kind: "message", T: T2 }, { no: 5, name: "header_localized", kind: "message", T: T3 }, , ];
+let obj = { no: 6, name: "body_localized", kind: "message", T };
 class T {
   constructor() {
     return require("localized_string").LocalizedString;
   }
 }
-items[4] = obj;
-items[5] = { no: 6, name: "body_localized", kind: "message", T: T3 };
+items[5] = obj;
+items[6] = { no: 7, name: "help_article", kind: "message", T: T4 };
 const prototype1 = new prototype("discord_protos.premium_marketing.v1.GiftReminderCoachmark", items, tmp, T, GiftReminderCoachmark$Type, prototype, items);
 let result = size.fileFinishedImporting("../discord_common/js/packages/protos/discord_protos/premium_marketing/v1/gift_reminder_coachmark.tsx");
 

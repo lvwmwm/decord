@@ -1,10 +1,10 @@
-// Module ID: 20327
-// Function ID: 20328
+// Module ID: 20336
+// Function ID: 20337
 // Name: sendStageRequestToSpeakEphemeralMessage
 // Dependencies: [1071, 572, 11, 2]
 // Exports: sendStageRequestToSpeakEphemeralMessage
 
-// Module 20327 (sendStageRequestToSpeakEphemeralMessage)
+// Module 20336 (sendStageRequestToSpeakEphemeralMessage)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;

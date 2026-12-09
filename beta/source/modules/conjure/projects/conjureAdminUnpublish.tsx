@@ -1,19 +1,19 @@
-// Module ID: 19031
-// Function ID: 19032
+// Module ID: 19040
+// Function ID: 19041
 // Name: conjureAdminUnpublish
-// Dependencies: [5, 19, 2170, 7787, 5116, 5057, 5118, 1389, 5370, 7786, 504, 7797, 12421, 2]
+// Dependencies: [5, 19, 2170, 7789, 5118, 5059, 5120, 1389, 5372, 7788, 504, 7799, 12423, 2]
 // Exports: conjureAdminUnpublishTarget, loadConjureAdminUnpublishLookup, useConjureAdminUnpublishLookup, useConjureAdminUnpublishTarget
 
-// Module 19031 (conjureAdminUnpublish)
-import ConjureProjectStore2 from "ConjureProjectStore" /* 5370 */;
-import conjureAppInServer from "conjureAppInServer" /* 7786 */;
+// Module 19040 (conjureAdminUnpublish)
+import ConjureProjectStore2 from "ConjureProjectStore" /* 5372 */;
+import conjureAppInServer from "conjureAppInServer" /* 7788 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2170 */;
-import UserProfileStore from "UserProfileStore" /* 7787 */;
-import GuildChannelStore from "GuildChannelStore" /* 5116 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
+import UserProfileStore from "UserProfileStore" /* 7789 */;
+import GuildChannelStore from "GuildChannelStore" /* 5118 */;
+import GuildStore from "GuildStore" /* 5059 */;
+import PermissionStore from "PermissionStore" /* 5120 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
@@ -21,7 +21,7 @@ const require = globalThis.__r;
 const ConjureProjectStore = ConjureProjectStore2;
 let _require, c1, c2;
 
-const f117677 = () => {
+const f117798 = () => {
   project = null;
   const tmp = readUnknownBotUserId;
   if (null != closure_0) {
@@ -218,7 +218,7 @@ export function useConjureAdminUnpublishLookup(projectId) {
   const items = [ConjureProjectStore, UserStore, GuildStore, GuildChannelStore, ApplicationStore, UserProfileStore, PermissionStore];
   const items1 = [projectId];
   obj = require("get initialized");
-  stateFromStores = obj.useStateFromStores(items, f117677, items1);
+  stateFromStores = obj.useStateFromStores(items, f117798, items1);
   const items2 = [stateFromStores];
   const effect = react.useEffect(() => {
     if (null != stateFromStores) {
@@ -235,7 +235,7 @@ export function useConjureAdminUnpublishTarget(id) {
   const items = [ConjureProjectStore, UserStore, GuildStore, GuildChannelStore, ApplicationStore, UserProfileStore, PermissionStore];
   const items1 = [id];
   obj = require("get initialized");
-  const stateFromStores = obj.useStateFromStores(items, f117677, items1);
+  const stateFromStores = obj.useStateFromStores(items, f117798, items1);
   const items2 = [stateFromStores];
   const effect = react.useEffect(() => {
     if (null != stateFromStores) {

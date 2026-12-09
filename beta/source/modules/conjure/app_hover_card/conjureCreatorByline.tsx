@@ -1,13 +1,13 @@
-// Module ID: 15775
-// Function ID: 15776
+// Module ID: 15777
+// Function ID: 15778
 // Name: conjureCreatorByline
-// Dependencies: [1113, 4338, 5242, 2]
+// Dependencies: [1113, 4340, 5244, 2]
 // Exports: formatConjureCreatorByline
 
-// Module 15775 (conjureCreatorByline)
+// Module 15777 (conjureCreatorByline)
 import intl2 from "intl" /* 1113 */;
-import _modDef4338 from "module_4338" /* 4338 */;
-import UserUtils from "UserUtils" /* 5242 */;
+import _modDef4340 from "module_4340" /* 4340 */;
+import UserUtils from "UserUtils" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/app_hover_card/conjureCreatorByline.tsx");
@@ -18,7 +18,7 @@ export function formatConjureCreatorByline(creator) {
   const intl = intl2.intl;
   const format = intl.format;
   const obj = { name: obj2.getName(creator) };
-  const prop = _modDef4338["6/x9LD"];
+  const prop = _modDef4340["6/x9LD"];
   obj2 = UserUtils;
   return format(prop, obj);
 }

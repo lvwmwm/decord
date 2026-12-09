@@ -1,10 +1,10 @@
-// Module ID: 8492
-// Function ID: 8493
+// Module ID: 8494
+// Function ID: 8495
 // Name: isCrosspost
 // Dependencies: [1071, 1407, 2]
 // Exports: default
 
-// Module 8492 (isCrosspost)
+// Module 8494 (isCrosspost)
 import FlagUtils from "FlagUtils" /* 1407 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

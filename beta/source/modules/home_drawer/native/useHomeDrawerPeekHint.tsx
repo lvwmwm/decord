@@ -1,21 +1,21 @@
-// Module ID: 18176
-// Function ID: 18177
+// Module ID: 18178
+// Function ID: 18179
 // Name: useHomeDrawerPeekHint
-// Dependencies: [32, 19, 5187, 18168, 1071, 5032, 1658, 5019, 1506, 18177, 504, 18170, 5218, 9644, 5734, 5719, 18174, 1711, 2]
+// Dependencies: [32, 19, 5189, 18170, 1071, 5034, 1658, 5021, 1506, 18179, 504, 18172, 5220, 9646, 5736, 5721, 18176, 1711, 2]
 // Exports: useHomeDrawerPeekHint
 
-// Module 18176 (useHomeDrawerPeekHint)
+// Module 18178 (useHomeDrawerPeekHint)
 import Constants from "Constants" /* 1071 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import dismissible_content from "dismissible_content" /* 5019 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
-import spring_spring from "spring/spring" /* 5719 */;
-import timing_timing from "timing/timing" /* 5734 */;
-import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18174 */;
+import dismissible_content from "dismissible_content" /* 5021 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5034 */;
+import spring_spring from "spring/spring" /* 5721 */;
+import timing_timing from "timing/timing" /* 5736 */;
+import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18176 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5187 */;
-import HomeDrawerStore_mod from "HomeDrawerStore" /* 18168 */;
+import AccessibilityStore from "AccessibilityStore" /* 5189 */;
+import HomeDrawerStore_mod from "HomeDrawerStore" /* 18170 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

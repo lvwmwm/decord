@@ -1,17 +1,17 @@
-// Module ID: 20340
-// Function ID: 20341
+// Module ID: 20349
+// Function ID: 20350
 // Name: FavoriteManager
-// Dependencies: [5, 502, 5038, 18348, 1071, 10726, 5060, 7563, 2]
+// Dependencies: [5, 502, 5040, 18350, 1071, 10728, 5062, 7565, 2]
 
-// Module 20340 (FavoriteManager)
+// Module 20349 (FavoriteManager)
 import Constants from "Constants" /* 1071 */;
-import FavoritesUtils from "FavoritesUtils" /* 5060 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10726 */;
+import FavoritesUtils from "FavoritesUtils" /* 5062 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 10728 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import FavoriteStore from "FavoriteStore" /* 5038 */;
-import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 18348 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
+import FavoriteStore from "FavoriteStore" /* 5040 */;
+import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 18350 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

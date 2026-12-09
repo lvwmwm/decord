@@ -1,15 +1,15 @@
-// Module ID: 17225
-// Function ID: 17226
+// Module ID: 17227
+// Function ID: 17228
 // Name: QuestDockUnenrolledBackground
-// Dependencies: [19, 6052, 17112, 21, 575, 17144, 17106, 17226, 17222, 9677, 17227, 2]
+// Dependencies: [19, 6054, 17114, 21, 575, 17146, 17108, 17228, 17224, 9679, 17229, 2]
 
-// Module 17225 (QuestDockUnenrolledBackground)
+// Module 17227 (QuestDockUnenrolledBackground)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import QuestConstants from "QuestConstants" /* 6052 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9677 */;
-import QuestDockConstants from "QuestDockConstants" /* 17112 */;
-import QuestDockVideoBackgroundDefault from "QuestDockVideoBackground" /* 17227 */;
+import QuestConstants from "QuestConstants" /* 6054 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9679 */;
+import QuestDockConstants from "QuestDockConstants" /* 17114 */;
+import QuestDockVideoBackgroundDefault from "QuestDockVideoBackground" /* 17229 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -24,15 +24,15 @@ const memoResult = react.memo(function QuestDockUnenrolledBackground() {
   let tmp9;
   let url;
   let videoAsset;
-  const obj = handleAcceptQuest(17144);
+  const obj = handleAcceptQuest(17146);
   const questDockQuest = obj.useQuestDockQuest();
-  const obj2 = handleAcceptQuest(17106);
+  const obj2 = handleAcceptQuest(17108);
   const questDockHeroAsset = obj2.useQuestDockHeroAsset(questDockQuest);
   ({ videoAsset, staticUrl } = questDockHeroAsset);
-  const QuestBarStartQuestOnClickExperiment = handleAcceptQuest(17226).QuestBarStartQuestOnClickExperiment;
+  const QuestBarStartQuestOnClickExperiment = handleAcceptQuest(17228).QuestBarStartQuestOnClickExperiment;
   const obj3 = { location: QuestsExperimentLocations.QUESTS_BAR_MOBILE };
   let enabled = QuestBarStartQuestOnClickExperiment.useConfig(obj3).enabled;
-  const obj4 = handleAcceptQuest(17222);
+  const obj4 = handleAcceptQuest(17224);
   const questDockAcceptQuest = obj4.useQuestDockAcceptQuest();
   handleAcceptQuest = questDockAcceptQuest.handleAcceptQuest;
   const items = [handleAcceptQuest];

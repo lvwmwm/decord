@@ -1,13 +1,13 @@
-// Module ID: 8406
-// Function ID: 8407
+// Module ID: 8408
+// Function ID: 8409
 // Name: createDisplayNameStylesMobile
-// Dependencies: [5187, 5098, 1389, 1399, 2]
+// Dependencies: [5189, 5100, 1389, 1399, 2]
 // Exports: createDisplayNameStylesMobile, getDisplayNameFontIdForMobileUser
 
-// Module 8406 (createDisplayNameStylesMobile)
+// Module 8408 (createDisplayNameStylesMobile)
 import DisplayNameFont from "DisplayNameFont" /* 1399 */;
-import AccessibilityStore from "AccessibilityStore" /* 5187 */;
-import GuildMemberStore from "GuildMemberStore" /* 5098 */;
+import AccessibilityStore from "AccessibilityStore" /* 5189 */;
+import GuildMemberStore from "GuildMemberStore" /* 5100 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

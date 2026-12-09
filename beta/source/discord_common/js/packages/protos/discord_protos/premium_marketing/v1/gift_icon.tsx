@@ -1,11 +1,11 @@
-// Module ID: 9575
-// Function ID: 9576
+// Module ID: 9577
+// Function ID: 9578
 // Name: gift_icon
-// Dependencies: [32, 1198, 9576, 2]
+// Dependencies: [32, 1198, 9578, 2]
 
-// Module 9575 (gift_icon)
+// Module 9577 (gift_icon)
 import _mod1198 from "module_1198" /* 1198 */;
-import gradient2 from "gradient" /* 9576 */;
+import gradient2 from "gradient" /* 9578 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

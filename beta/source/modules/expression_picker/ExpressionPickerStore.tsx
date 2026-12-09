@@ -1,14 +1,14 @@
-// Module ID: 18673
-// Function ID: 18674
+// Module ID: 18682
+// Function ID: 18683
 // Name: ExpressionPickerStore
-// Dependencies: [1229, 5716, 1260, 5778, 1265, 2]
+// Dependencies: [1229, 5718, 1260, 5780, 1265, 2]
 // Exports: closeExpressionPicker, openExpressionPicker, setExpressionPickerView, setSearchQuery, setShowEmojiPacks, toggleExpressionPicker, toggleMultiExpressionPicker
 
-// Module 18673 (ExpressionPickerStore)
+// Module 18682 (ExpressionPickerStore)
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1229 */;
-import uniqueIdDefault from "uniqueId" /* 5716 */;
+import uniqueIdDefault from "uniqueId" /* 5718 */;
 import module_1260_mod from "module_1260" /* 1260 */;
-import combine from "combine" /* 5778 */;
+import combine from "combine" /* 5780 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -198,7 +198,7 @@ export function setShowEmojiPacks(showEmojiPacks) {
   _require = showEmojiPacks;
   let obj = require("react-native");
   obj.batchUpdates(() => {
-    const obj = { showEmojiPacks, showSelectedEmojiPackId: "t" };
+    const obj = { showEmojiPacks, showSelectedEmojiPackId: "isArray" };
     return withEqualityFnResult.setState(obj);
   });
 }

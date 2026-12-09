@@ -1,13 +1,13 @@
-// Module ID: 9285
-// Function ID: 9286
+// Module ID: 9287
+// Function ID: 9288
 // Name: useSecureFramesUserVerifiedKeysCount
-// Dependencies: [19, 9257, 9258, 504, 2]
+// Dependencies: [19, 9259, 9260, 504, 2]
 // Exports: useSecureFramesUserVerifiedKeysCount
 
-// Module 9285 (useSecureFramesUserVerifiedKeysCount)
-import _mod9258 from "module_9258" /* 9258 */;
+// Module 9287 (useSecureFramesUserVerifiedKeysCount)
+import _mod9260 from "module_9260" /* 9260 */;
 import react from "react" /* 19 */;
-import VerifiedKeyStore from "VerifiedKeyStore" /* 9257 */;
+import VerifiedKeyStore from "VerifiedKeyStore" /* 9259 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/rtc/hooks/useSecureFramesUserVerifiedKeysCount.tsx");
@@ -25,7 +25,7 @@ export function useSecureFramesUserVerifiedKeysCount(userId) {
       const self = this;
       const self2 = this;
       const uint8Array = new Uint8Array(tmp);
-      const obj = _mod9258;
+      const obj = _mod9260;
       return obj.serializeKey(uint8Array);
     }
   }, items);

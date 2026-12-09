@@ -1,9 +1,9 @@
-// Module ID: 20923
-// Function ID: 20924
+// Module ID: 20932
+// Function ID: 20933
 // Name: HeadlessTaskUtils
 // Dependencies: [1071, 510, 2]
 
-// Module 20923 (HeadlessTaskUtils)
+// Module 20932 (HeadlessTaskUtils)
 import Storage2 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

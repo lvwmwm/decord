@@ -1,10 +1,10 @@
-// Module ID: 15358
-// Function ID: 15359
+// Module ID: 15360
+// Function ID: 15361
 // Name: Menu
-// Dependencies: [32, 19, 17, 1071, 21, 15359, 5186, 575, 1658, 1711, 5200, 1633, 1499, 1381, 5195, 1113, 5701, 5734, 5702, 15360, 15361, 5719, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 15361, 5188, 575, 1658, 1711, 5202, 1633, 1499, 1381, 5197, 1113, 5703, 5736, 5704, 15362, 15363, 5721, 2]
 // Exports: Menu
 
-// Module 15358 (Menu)
+// Module 15360 (Menu)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,14 +12,14 @@ import intl2 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import _mod1711 from "module_1711" /* 1711 */;
-import react_native from "react-native" /* 5701 */;
-import spring_spring from "spring/spring" /* 5719 */;
-import timing_timing from "timing/timing" /* 5734 */;
-import Easing_Easing from "Easing/Easing" /* 15359 */;
+import react_native from "react-native" /* 5703 */;
+import spring_spring from "spring/spring" /* 5721 */;
+import timing_timing from "timing/timing" /* 5736 */;
+import Easing_Easing from "Easing/Easing" /* 15361 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -124,7 +124,7 @@ export function Menu(toggleButtonRef) {
   function openMenuCallback() {
     obj = PlatformUtils;
     if (obj.isAndroid()) {
-      const AccessibilityAnnouncer = tmp(5195).AccessibilityAnnouncer;
+      const AccessibilityAnnouncer = tmp(5197).AccessibilityAnnouncer;
       const announce = AccessibilityAnnouncer.announce;
       const intl = tmp(1113).intl;
       announce(intl.string(intl2.t.ZqK0uI));

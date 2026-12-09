@@ -1,11 +1,11 @@
-// Module ID: 11939
-// Function ID: 11940
+// Module ID: 11941
+// Function ID: 11942
 // Name: ApplicationInteractionInfoUtils
-// Dependencies: [6123, 2122, 2]
+// Dependencies: [6125, 2122, 2]
 // Exports: canViewInteractionInfo, isPrimaryEntryPointCommandMessage
 
-// Module 11939 (ApplicationInteractionInfoUtils)
-import InteractionTypes from "InteractionTypes" /* 6123 */;
+// Module 11941 (ApplicationInteractionInfoUtils)
+import InteractionTypes from "InteractionTypes" /* 6125 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;

@@ -1,24 +1,24 @@
-// Module ID: 12049
-// Function ID: 12050
+// Module ID: 12051
+// Function ID: 12052
 // Name: useMemberListAction
-// Dependencies: [32, 19, 17, 5035, 5118, 5128, 1389, 10543, 1071, 11488, 21, 5186, 563, 12050, 12051, 9129, 12053, 12058, 7363, 12059, 12068, 12069, 1113, 10802, 10801, 5218, 5019, 12071, 12078, 10674, 12079, 2023, 10652, 5707, 8185, 12083, 12085, 2678, 2]
+// Dependencies: [32, 19, 17, 5037, 5120, 5130, 1389, 10545, 1071, 11490, 21, 5188, 563, 12052, 12053, 9131, 12055, 12060, 7365, 12061, 12070, 12071, 1113, 10804, 10803, 5220, 5021, 12073, 12080, 10676, 12081, 2023, 10654, 5709, 8187, 12085, 12087, 2680, 2]
 // Exports: default
 
-// Module 12049 (useMemberListAction)
+// Module 12051 (useMemberListAction)
 import react_native from "react-native" /* 17 */;
-import UsersFastListConstants from "UsersFastListConstants" /* 10543 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11488 */;
-import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12050 */;
-import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12059 */;
+import UsersFastListConstants from "UsersFastListConstants" /* 10545 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11490 */;
+import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12052 */;
+import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12061 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
-import RelationshipStore from "RelationshipStore" /* 5128 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import PermissionStore from "PermissionStore" /* 5120 */;
+import RelationshipStore from "RelationshipStore" /* 5130 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

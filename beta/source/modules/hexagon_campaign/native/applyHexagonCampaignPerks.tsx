@@ -1,15 +1,15 @@
-// Module ID: 17037
-// Function ID: 17038
+// Module ID: 17039
+// Function ID: 17040
 // Name: applyHexagonCampaignPerks
-// Dependencies: [5, 1389, 16235, 5211, 1242, 13995, 17038, 5214, 17039, 16460, 17040, 5212, 17043, 17044, 2]
+// Dependencies: [5, 1389, 16237, 5213, 1242, 13997, 17040, 5216, 17041, 16462, 17042, 5214, 17045, 17046, 2]
 // Exports: applyHexagonCampaignPerks
 
-// Module 17037 (applyHexagonCampaignPerks)
+// Module 17039 (applyHexagonCampaignPerks)
 import ClientThemesConstants from "ClientThemesConstants" /* 1242 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5211 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5213 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;
-import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16235 */;
+import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16237 */;
 import size from "module_2" /* 2 */;
 
 let c5, constants;

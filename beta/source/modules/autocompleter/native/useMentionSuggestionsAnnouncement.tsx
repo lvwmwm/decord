@@ -1,12 +1,12 @@
-// Module ID: 13286
-// Function ID: 13287
+// Module ID: 13288
+// Function ID: 13289
 // Name: useMentionSuggestionsAnnouncement
-// Dependencies: [19, 5195, 1113, 2]
+// Dependencies: [19, 5197, 1113, 2]
 // Exports: default
 
-// Module 13286 (useMentionSuggestionsAnnouncement)
+// Module 13288 (useMentionSuggestionsAnnouncement)
 import intl2 from "intl" /* 1113 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5195 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5197 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

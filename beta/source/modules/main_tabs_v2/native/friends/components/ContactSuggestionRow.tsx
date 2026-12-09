@@ -1,16 +1,16 @@
-// Module ID: 19536
-// Function ID: 19537
+// Module ID: 19545
+// Function ID: 19546
 // Name: ContactSuggestionRow
-// Dependencies: [19, 5187, 1071, 21, 5242, 1658, 1113, 563, 18195, 18194, 10548, 18733, 18734, 1258, 2]
+// Dependencies: [19, 5189, 1071, 21, 5244, 1658, 1113, 563, 18197, 18196, 10550, 18742, 18743, 1258, 2]
 // Exports: ContactSuggestionRow
 
-// Module 19536 (ContactSuggestionRow)
+// Module 19545 (ContactSuggestionRow)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18195 */;
+import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18197 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import AccessibilityStore from "AccessibilityStore" /* 5189 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

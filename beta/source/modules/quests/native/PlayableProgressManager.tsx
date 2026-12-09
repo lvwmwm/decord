@@ -1,14 +1,14 @@
-// Module ID: 20878
-// Function ID: 20879
+// Module ID: 20887
+// Function ID: 20888
 // Name: PlayableProgressManager
-// Dependencies: [5, 17107, 3, 7563, 17242, 6055, 5899, 16968, 572, 2]
+// Dependencies: [5, 17109, 3, 7565, 17244, 6057, 5901, 16970, 572, 2]
 
-// Module 20878 (PlayableProgressManager)
+// Module 20887 (PlayableProgressManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import PlayableStore from "PlayableStore" /* 17107 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
+import PlayableStore from "PlayableStore" /* 17109 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, closure_3, playingPlayableId;

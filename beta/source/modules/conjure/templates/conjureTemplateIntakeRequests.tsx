@@ -1,12 +1,12 @@
-// Module ID: 19316
-// Function ID: 19317
+// Module ID: 19325
+// Function ID: 19326
 // Name: conjureTemplateIntakeRequests
-// Dependencies: [5, 15078, 1113, 2]
+// Dependencies: [5, 15080, 1113, 2]
 // Exports: fetchStoredConjureIntake
 
-// Module 19316 (conjureTemplateIntakeRequests)
+// Module 19325 (conjureTemplateIntakeRequests)
 import intl from "intl" /* 1113 */;
-import conjureWorkerFetch from "conjureWorkerFetch" /* 15078 */;
+import conjureWorkerFetch from "conjureWorkerFetch" /* 15080 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

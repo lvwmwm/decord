@@ -1,13 +1,13 @@
-// Module ID: 5072
-// Function ID: 5073
+// Module ID: 5074
+// Function ID: 5075
 // Name: Database
-// Dependencies: [5, 5073, 5071, 5074, 10, 2]
+// Dependencies: [5, 5075, 5073, 5076, 10, 2]
 
-// Module 5072 (Database)
+// Module 5074 (Database)
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
-import TableId from "TableId" /* 5071 */;
-import Host2 from "Host" /* 5073 */;
-import Runtime2 from "Runtime" /* 5074 */;
+import TableId from "TableId" /* 5073 */;
+import Host2 from "Host" /* 5075 */;
+import Runtime2 from "Runtime" /* 5076 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -51,7 +51,7 @@ class Database {
       obj.name = openSyncUnsafeResult.name;
       obj.lastState = TableId.DatabaseState.Open;
       obj.handle = openSyncUnsafeResult.handle;
-      const Runtime = tmp2(5074).Runtime;
+      const Runtime = tmp2(5076).Runtime;
       obj.databaseStateCallback = Runtime.addDatabaseStateCallback((arg0, lastState) => {
         if (obj.handle === arg0) {
           tmp.lastState = lastState;
@@ -91,7 +91,7 @@ class Database {
   }
   execute(table, arg1) {
     let closure_0;
-    const f125818 = async (arg0) => {
+    const f125940 = async (arg0) => {
       raw = raw.raw;
       const execute = raw.execute;
       const obj = { handle: 0 };
@@ -123,7 +123,7 @@ class Database {
         if (type == null) {
           type = table.type;
         }
-        executeAsyncResult = executeAsync(type, f125818);
+        executeAsyncResult = executeAsync(type, f125940);
       } else {
         let type2 = type;
         const timeAsync = require("AppStartPerformance").timeAsync;
@@ -142,7 +142,7 @@ class Database {
           if (closure_0 == null) {
             type = table.type;
           }
-          return executeAsync(type, f125818);
+          return executeAsync(type, f125940);
         }
         executeAsyncResult = timeAsync("\u{1F4BE}", "" + type2 + " " + str, callback);
       }

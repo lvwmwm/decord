@@ -1,30 +1,30 @@
-// Module ID: 17266
-// Function ID: 17267
+// Module ID: 17268
+// Function ID: 17269
 // Name: UserSettingsGuildRoleSubscriptionsCancel
-// Dependencies: [5, 32, 19, 17, 2184, 21, 5186, 575, 17267, 2174, 1113, 6651, 1188, 5708, 17259, 5904, 17275, 7610, 7637, 10059, 5616, 5939, 5898, 5863, 5722, 17263, 17254, 17276, 17277, 504, 2]
+// Dependencies: [5, 32, 19, 17, 2184, 21, 5188, 575, 17269, 2174, 1113, 6653, 1188, 5710, 17261, 5906, 17277, 7612, 7639, 10061, 5618, 5941, 5900, 5865, 5724, 17265, 17256, 17278, 17279, 504, 2]
 // Exports: default
 
-// Module 17266 (UserSettingsGuildRoleSubscriptionsCancel)
+// Module 17268 (UserSettingsGuildRoleSubscriptionsCancel)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import _modDef2174 from "module_2174" /* 2174 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import GuildIconDefault from "GuildIcon" /* 6651 */;
-import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17254 */;
-import FormSeparatorDefault from "FormSeparator" /* 17259 */;
-import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17263 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17267 */;
-import AssetRegistryDefault from "AssetRegistry" /* 17275 */;
-import GuildRoleSubscriptionCardAll from "GuildRoleSubscriptionCard" /* 17277 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import FastImageDefault from "FastImage" /* 5906 */;
+import GuildIconDefault from "GuildIcon" /* 6653 */;
+import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17256 */;
+import FormSeparatorDefault from "FormSeparator" /* 17261 */;
+import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17265 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17269 */;
+import AssetRegistryDefault from "AssetRegistry" /* 17277 */;
+import GuildRoleSubscriptionCardAll from "GuildRoleSubscriptionCard" /* 17279 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import SubscriptionStore from "SubscriptionStore" /* 2184 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let _undefined, c4, c5, dependencyMap;
@@ -36,7 +36,7 @@ let obj2;
 let obj4;
 let tmp2;
 let unpackModuleId;
-const FastAssetImageDefault = tmp2(17276);
+const FastAssetImageDefault = tmp2(17278);
 function WhatYouLose(subscription) {
   let guild;
   let intl3;
@@ -104,9 +104,9 @@ function CancelSubscriptionButtonFooter(guild) {
   [tmp3, c3] = cancelSubscription(isPurchasedViaAppleGeneric.useState(false), 2);
   const tmp4 = dependencyMap;
   const tmp2 = cancelSubscription(isPurchasedViaAppleGeneric.useState(false), 2);
-  const tmp5 = subscription(7610);
-  const analyticsLocations = tmp5(subscription(7637).GUILD_ROLE_SUBSCRIPTION_CANCELLATION_MODAL).analyticsLocations;
-  let obj = subscription(10059);
+  const tmp5 = subscription(7612);
+  const analyticsLocations = tmp5(subscription(7639).GUILD_ROLE_SUBSCRIPTION_CANCELLATION_MODAL).analyticsLocations;
+  let obj = subscription(10061);
   const cancelSubscription1 = obj.useCancelSubscription(subscription.id, subscription.isACOM);
   cancelSubscription = cancelSubscription1.cancelSubscription;
   isPurchasedViaAppleGeneric = subscription.isPurchasedViaAppleGeneric;
@@ -281,7 +281,7 @@ function CancelSubscriptionButtonFooter(guild) {
       }
     }
   }), items);
-  Button = guild(5722).Button;
+  Button = guild(5724).Button;
   const tmp9 = closure_7;
   if (!tmp3) {
     if (isPurchasedViaAppleGeneric) {
@@ -328,7 +328,7 @@ function Content(subscription) {
       const obj5 = { guild, listingId: listing.id, subscription };
       items1 = [authStore(WhatYouLose, obj5), authStore(native.Spacer, { size: 24 }), , , ];
       const obj6 = { variant: "body-sm/semibold", color: "text-default", children: intl.string(intl4.t.xyvN8p) };
-      const Text = tmp5(5708).Text;
+      const Text = tmp5(5710).Text;
       intl = tmp5(1113).intl;
       items1[2] = authStore(Text, obj6);
       items1[3] = authStore(native.Spacer, { size: 16 });

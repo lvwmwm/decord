@@ -1,9 +1,9 @@
-// Module ID: 8332
-// Function ID: 8333
+// Module ID: 8334
+// Function ID: 8335
 // Name: EntitlementSourceTypes
 // Dependencies: [2]
 
-// Module 8332 (EntitlementSourceTypes)
+// Module 8334 (EntitlementSourceTypes)
 import size from "module_2" /* 2 */;
 
 const obj = { INVOICE_ITEMS: new Set([5, 10]) };

@@ -1,27 +1,27 @@
-// Module ID: 20451
-// Function ID: 20452
+// Module ID: 20460
+// Function ID: 20461
 // Name: GuildSettingsModalEmoji
-// Dependencies: [32, 19, 17, 5057, 20452, 21, 12, 11071, 5186, 575, 1113, 5140, 8446, 504, 9075, 5708, 20454, 20458, 1188, 20459, 6645, 7353, 7570, 1505, 6828, 2]
+// Dependencies: [32, 19, 17, 5059, 20461, 21, 12, 11073, 5188, 575, 1113, 5142, 8448, 504, 9077, 5710, 20463, 20467, 1188, 20468, 6647, 7355, 7572, 1505, 6830, 2]
 // Exports: computeSectionItem, default
 
-// Module 20451 (GuildSettingsModalEmoji)
+// Module 20460 (GuildSettingsModalEmoji)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import RoleSubscriptionEmojiUtils from "RoleSubscriptionEmojiUtils" /* 5140 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import EmojiActionCreators from "EmojiActionCreators" /* 11071 */;
-import EmojiRow2 from "EmojiRow" /* 20454 */;
-import HeaderRow from "HeaderRow" /* 20458 */;
-import EmptyServerSettingsEmoji from "EmptyServerSettingsEmoji" /* 20459 */;
+import RoleSubscriptionEmojiUtils from "RoleSubscriptionEmojiUtils" /* 5142 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import EmojiActionCreators from "EmojiActionCreators" /* 11073 */;
+import EmojiRow2 from "EmojiRow" /* 20463 */;
+import HeaderRow from "HeaderRow" /* 20467 */;
+import EmptyServerSettingsEmoji from "EmptyServerSettingsEmoji" /* 20468 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import GuildSettingsEmojiStore from "GuildSettingsEmojiStore" /* 20452 */;
+import GuildStore from "GuildStore" /* 5059 */;
+import GuildSettingsEmojiStore from "GuildSettingsEmojiStore" /* 20461 */;
 import Fragment from "Fragment" /* 21 */;
 import module_12_mod from "module_12" /* 12 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -197,7 +197,7 @@ const computeEmojiItems = module_12.memoize((arr, stateFromStores) => {
   let arr3;
   let items1;
   let items4;
-  const f121686 = (emoji) => !emoji.emoji.animated;
+  const f121808 = (emoji) => !emoji.emoji.animated;
   _require = stateFromStores;
   const found = arr.filter((item) => {
     const obj = RoleSubscriptionEmojiUtils;
@@ -208,8 +208,8 @@ const computeEmojiItems = module_12.memoize((arr, stateFromStores) => {
   const obj2 = require("GuildBoostingUtils");
   const maxEmojiSlots = obj2.getMaxEmojiSlots(stateFromStores);
   const obj3 = module_12;
-  [arr2, arr3] = obj3.partition(reversed, f121686);
-  _slicedToArray(obj3.partition(reversed, f121686), 2);
+  [arr2, arr3] = obj3.partition(reversed, f121808);
+  _slicedToArray(obj3.partition(reversed, f121808), 2);
   const intl = require("intl").intl;
   const stringResult = intl.string(require("intl").t.sMOuuS);
   const bound = Math.max(maxEmojiSlots - arr2.length, 0);

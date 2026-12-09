@@ -1,27 +1,27 @@
-// Module ID: 9803
-// Function ID: 9804
+// Module ID: 9805
+// Function ID: 9806
 // Name: QuestPlatformUtils
-// Dependencies: [6052, 1071, 9674, 6060, 9665, 9766, 6059, 7851, 1113, 1381, 9786, 5928, 9804, 9666, 1108, 9799, 5892, 9805, 9808, 1271, 9824, 9826, 9827, 9677, 8204, 572, 2]
+// Dependencies: [6054, 1071, 9676, 6062, 9667, 9768, 6061, 7853, 1113, 1381, 9788, 5930, 9806, 9668, 1108, 9801, 5894, 9807, 9810, 1271, 9826, 9828, 9829, 9679, 8206, 572, 2]
 // Exports: getExpiredCredentialsHintMessage, getPlatformTypeForHintMessage, isQuestSupportedOnWeb, openAdGameLinkDirectly, openAddConsoleConnectionModal, openAuthorizationConnectionModal, openConsoleConnectionSettings, openGameLinkDirectly, openSingleConsoleConnectionModal, supportedTaskPlatforms
 
-// Module 9803 (QuestPlatformUtils)
+// Module 9805 (QuestPlatformUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import BrowserManager from "BrowserManager" /* 5928 */;
-import QuestConstants from "QuestConstants" /* 6052 */;
-import AdCreativeType from "AdCreativeType" /* 6059 */;
-import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6060 */;
-import authorizeConnectionDefault from "authorizeConnection" /* 7851 */;
-import openUserSettings from "openUserSettings" /* 8204 */;
-import captureAdUserAction3 from "captureAdUserAction" /* 9665 */;
-import AnalyticsActions from "AnalyticsActions" /* 9666 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9674 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9677 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9766 */;
-import AppStoreOverlayTelemetryManager from "AppStoreOverlayTelemetryManager" /* 9804 */;
-import trackAppStoreOverlaySurfaceClicked from "trackAppStoreOverlaySurfaceClicked" /* 9826 */;
-import IosAttributionImpressionRegistry from "IosAttributionImpressionRegistry" /* 9827 */;
+import BrowserManager from "BrowserManager" /* 5930 */;
+import QuestConstants from "QuestConstants" /* 6054 */;
+import AdCreativeType from "AdCreativeType" /* 6061 */;
+import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6062 */;
+import authorizeConnectionDefault from "authorizeConnection" /* 7853 */;
+import openUserSettings from "openUserSettings" /* 8206 */;
+import captureAdUserAction3 from "captureAdUserAction" /* 9667 */;
+import AnalyticsActions from "AnalyticsActions" /* 9668 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9676 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9679 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9768 */;
+import AppStoreOverlayTelemetryManager from "AppStoreOverlayTelemetryManager" /* 9806 */;
+import trackAppStoreOverlaySurfaceClicked from "trackAppStoreOverlaySurfaceClicked" /* 9828 */;
+import IosAttributionImpressionRegistry from "IosAttributionImpressionRegistry" /* 9829 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -39,7 +39,7 @@ function supportedConsoles(quest) {
     let tmp2 = require;
     if (FirstPartyQuestTaskTypes.FirstPartyQuestTaskTypes.PLAY_ON_XBOX === item10013) {
       let arr = items.push(metroRequire.XBOX);
-    } else if (tmp2(6060).FirstPartyQuestTaskTypes.PLAY_ON_PLAYSTATION === item10013) {
+    } else if (tmp2(6062).FirstPartyQuestTaskTypes.PLAY_ON_PLAYSTATION === item10013) {
       let arr3 = items.push(metroRequire.PLAYSTATION);
     }
     continue;
@@ -480,7 +480,7 @@ export function openGameLinkDirectly(quest, impressionId) {
   if (null != impressionId) {
     const ctaConfig2 = quest.config.ctaConfig;
     let iosAppId;
-    const getIosAttributionClickFramework = tmp(9824).getIosAttributionClickFramework;
+    const getIosAttributionClickFramework = tmp(9826).getIosAttributionClickFramework;
     require("IosAttributionEligibility");
     if (ctaConfig2 != null) {
       const ios = ctaConfig2.ios;
@@ -594,8 +594,8 @@ export function openAdGameLinkDirectly(adCreativeType, impressionId) {
   if (null != impressionId) {
     const ios = cta.ios;
     let iosAppId;
-    const getIosAttributionClickFramework = tmp2(9824).getIosAttributionClickFramework;
-    adContentId(9824);
+    const getIosAttributionClickFramework = tmp2(9826).getIosAttributionClickFramework;
+    adContentId(9826);
     if (ios != null) {
       iosAppId = ios.iosAppId;
     }

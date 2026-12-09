@@ -1,9 +1,9 @@
-// Module ID: 6063
-// Function ID: 6064
+// Module ID: 6065
+// Function ID: 6066
 // Name: UserSettingsKeys
 // Dependencies: [2]
 
-// Module 6063 (UserSettingsKeys)
+// Module 6065 (UserSettingsKeys)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/UserSettingsKeys.tsx");

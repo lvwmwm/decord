@@ -1,13 +1,13 @@
-// Module ID: 18732
-// Function ID: 18733
+// Module ID: 18741
+// Function ID: 18742
 // Name: ChannelWrapper
-// Dependencies: [19, 17, 21, 10871, 2]
+// Dependencies: [19, 17, 21, 10873, 2]
 // Exports: renderChannelWrapper
 
-// Module 18732 (ChannelWrapper)
+// Module 18741 (ChannelWrapper)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import ChannelListLayout from "ChannelListLayout" /* 10871 */;
+import ChannelListLayout from "ChannelListLayout" /* 10873 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

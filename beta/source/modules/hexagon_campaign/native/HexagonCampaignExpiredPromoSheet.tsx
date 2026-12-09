@@ -1,14 +1,14 @@
-// Module ID: 19772
-// Function ID: 19773
+// Module ID: 19781
+// Function ID: 19782
 // Name: HexagonCampaignExpiredPromoSheet
-// Dependencies: [5, 32, 19, 5032, 21, 16461, 6055, 17044, 5717, 5899, 1113, 9677, 16553, 10732, 17057, 4722, 5708, 5722, 2]
+// Dependencies: [5, 32, 19, 5034, 21, 16463, 6057, 17046, 5719, 5901, 1113, 9679, 16555, 10734, 17059, 4724, 5710, 5724, 2]
 // Exports: default
 
-// Module 19772 (HexagonCampaignExpiredPromoSheet)
+// Module 19781 (HexagonCampaignExpiredPromoSheet)
 import Fragment from "Fragment" /* 21 */;
-import _modDef4722 from "module_4722" /* 4722 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
-import Text_Text from "Text/Text" /* 5708 */;
+import _modDef4724 from "module_4724" /* 4724 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5034 */;
+import Text_Text from "Text/Text" /* 5710 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -32,9 +32,9 @@ export default function HexagonCampaignExpiredPromoSheet(markAsDismissed) {
   importDefault = undefined;
   let callback;
   react = undefined;
-  const tmp = markAsDismissed(16461);
+  const tmp = markAsDismissed(16463);
   const useTrackHexagonCampaignContentViewed = tmp.useTrackHexagonCampaignContentViewed;
-  const trackHexagonCampaignContentViewed = useTrackHexagonCampaignContentViewed(markAsDismissed(6055).QuestContent.AD_PERK_MODAL, markAsDismissed(16461).HexagonCampaignContentSurface.EXPIRED_SHEET, true);
+  const trackHexagonCampaignContentViewed = useTrackHexagonCampaignContentViewed(markAsDismissed(6057).QuestContent.AD_PERK_MODAL, markAsDismissed(16463).HexagonCampaignContentSurface.EXPIRED_SHEET, true);
   const tmp3 = callback(react.useState(false), 2);
   [tmp4, c1] = tmp3;
   dependencyMap = react.useRef(false);
@@ -125,7 +125,7 @@ export default function HexagonCampaignExpiredPromoSheet(markAsDismissed) {
   callback = useCallback(function() {
     return closure_0(...arguments);
   }, items);
-  let obj = markAsDismissed(5717);
+  let obj = markAsDismissed(5719);
   const unmountEffect = obj.useUnmountEffect(() => {
     callback(ContentDismissActionType.AUTO_DISMISS);
   });
@@ -199,7 +199,7 @@ export default function HexagonCampaignExpiredPromoSheet(markAsDismissed) {
     const obj3 = markAsDismissed(ref[12]);
     const result1 = obj3.openHexagonCampaignLearnMore();
   }, []);
-  const PromoSheet = markAsDismissed(10732).PromoSheet;
+  const PromoSheet = markAsDismissed(10734).PromoSheet;
   let intl = markAsDismissed(1113).intl;
   const intl2 = markAsDismissed(1113).intl;
   let obj3 = {
@@ -208,7 +208,7 @@ export default function HexagonCampaignExpiredPromoSheet(markAsDismissed) {
     }
   };
   let obj4 = { size: "lg", grow: true, text: intl3.string(markAsDismissed(1113).t.i4jeWR), loading: tmp4, onPress: callback1 };
-  const Button = markAsDismissed(5722).Button;
+  const Button = markAsDismissed(5724).Button;
   intl3 = markAsDismissed(1113).intl;
-  return <PromoSheet illustration={null} title={intl.string(_modDef4722.bZTNDw)} description={intl2.format(_modDef4722.uL0TOA, obj3)} onDismiss={callback2} actions={null} />;
+  return <PromoSheet illustration={null} title={intl.string(_modDef4724.bZTNDw)} description={intl2.format(_modDef4724.uL0TOA, obj3)} onDismiss={callback2} actions={null} />;
 };

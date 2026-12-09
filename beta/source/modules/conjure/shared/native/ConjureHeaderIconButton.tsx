@@ -1,15 +1,15 @@
-// Module ID: 19043
-// Function ID: 19044
+// Module ID: 19052
+// Function ID: 19053
 // Name: ConjureHeaderIconButton
-// Dependencies: [19, 17, 21, 8766, 5186, 6809, 2]
+// Dependencies: [19, 17, 21, 8768, 5188, 6811, 2]
 // Exports: default
 
-// Module 19043 (ConjureHeaderIconButton)
+// Module 19052 (ConjureHeaderIconButton)
 import react_native from "react-native" /* 17 */;
-import ClipView from "ClipView" /* 8766 */;
+import ClipView from "ClipView" /* 8768 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 const ClipViewDefault = ClipView;
@@ -63,7 +63,7 @@ export default function ConjureHeaderIconButton(ref) {
     disabledIcon = true === dimmed;
   }
   const obj = { ref, accessibilityRole: "button", accessibilityLabel, accessibilityHint, accessibilityActions, onAccessibilityAction, accessibilityState, disabled, onPress, activeOpacity: 0.6, androidRippleConfig, style: tmp.button, children: tmp3Result };
-  const PressableOpacity = badgeSize(6809).PressableOpacity;
+  const PressableOpacity = badgeSize(6811).PressableOpacity;
   if (null != badge) {
     const obj2 = { style: tmp.icon, children: items2 };
     const obj3 = { cutouts: memo, style: items1, children: closure_5(IconComponent, {}) };

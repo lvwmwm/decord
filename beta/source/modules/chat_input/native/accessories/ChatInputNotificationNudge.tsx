@@ -1,27 +1,27 @@
-// Module ID: 13303
-// Function ID: 13304
+// Module ID: 13305
+// Function ID: 13306
 // Name: ChatInputNotificationNudge
-// Dependencies: [32, 19, 17, 5120, 6046, 13304, 1071, 5032, 13309, 21, 5186, 575, 1258, 10816, 5708, 6809, 13310, 1113, 13311, 6884, 504, 13034, 13319, 9644, 5019, 2]
+// Dependencies: [32, 19, 17, 5122, 6048, 13306, 1071, 5034, 13311, 21, 5188, 575, 1258, 10818, 5710, 6811, 13312, 1113, 13313, 6886, 504, 13036, 13321, 9646, 5021, 2]
 // Exports: default
 
-// Module 13303 (ChatInputNotificationNudge)
+// Module 13305 (ChatInputNotificationNudge)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
-import useIsAppDMDefault from "useIsAppDM" /* 13034 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13304 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13310 */;
-import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13311 */;
-import PostReactionPermissionNudgeExperimentDefault from "PostReactionPermissionNudgeExperiment" /* 13319 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5034 */;
+import useIsAppDMDefault from "useIsAppDM" /* 13036 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13306 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13312 */;
+import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13313 */;
+import PostReactionPermissionNudgeExperimentDefault from "PostReactionPermissionNudgeExperiment" /* 13321 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5120 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6046 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5122 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6048 */;
 import Constants from "Constants" /* 1071 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13309 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13311 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -149,19 +149,19 @@ export default function ChatInputNotificationNudge(channel) {
     return isMutedResult;
   });
   const tmp5 = !stateFromStores && !useIsAppDMDefault(channel);
-  const tmpResult = tmp(13310);
+  const tmpResult = tmp(13312);
   const shouldShowPushNotificationNudgeByPromptType = tmpResult.useShouldShowPushNotificationNudgeByPromptType(PermissionPromptType.CHANNEL_BANNER);
   const tmp4Result = PostReactionPermissionNudgeExperimentDefault;
   const enabled = tmp4Result.useConfig({ location: "ChatInputNotificationNudge" }).enabled;
-  const tmpResult4 = tmp(13310);
+  const tmpResult4 = tmp(13312);
   const shouldShowPushNotificationNudgeByPromptType1 = tmpResult4.useShouldShowPushNotificationNudgeByPromptType(PermissionPromptType.POST_REACTION_BANNER);
   let prop = null;
-  const useSelectedTimeRecurringDismissibleContent = tmp(9644).useSelectedTimeRecurringDismissibleContent;
-  tmp(9644);
+  const useSelectedTimeRecurringDismissibleContent = tmp(9646).useSelectedTimeRecurringDismissibleContent;
+  tmp(9646);
   if (tmp5) {
     prop = null;
     if (shouldShowPushNotificationNudgeByPromptType) {
-      prop = tmp(5019).DismissibleContent.NOTIFICATION_NUDGE_CHAT_BOTTOM_BANNER;
+      prop = tmp(5021).DismissibleContent.NOTIFICATION_NUDGE_CHAT_BOTTOM_BANNER;
     }
   }
   const obj2 = { cooldownDurationMs };
@@ -169,8 +169,8 @@ export default function ChatInputNotificationNudge(channel) {
   importDefault = tmp15;
   _slicedToArray(useSelectedTimeRecurringDismissibleContent(prop, obj2, undefined, true), 2);
   let prop1 = null;
-  const useSelectedTimeRecurringDismissibleContent2 = tmp(9644).useSelectedTimeRecurringDismissibleContent;
-  tmp(9644);
+  const useSelectedTimeRecurringDismissibleContent2 = tmp(9646).useSelectedTimeRecurringDismissibleContent;
+  tmp(9646);
   const tmp11 = cooldownDurationMs;
   const tmp12 = _slicedToArray;
   if (tmp5) {
@@ -180,7 +180,7 @@ export default function ChatInputNotificationNudge(channel) {
       if (shouldShowPushNotificationNudgeByPromptType1) {
         prop1 = null;
         if (null == tmp14) {
-          prop1 = tmp(5019).DismissibleContent.NOTIFICATION_NUDGE_POST_REACTION_BANNER;
+          prop1 = tmp(5021).DismissibleContent.NOTIFICATION_NUDGE_POST_REACTION_BANNER;
         }
       }
     }
@@ -193,13 +193,13 @@ export default function ChatInputNotificationNudge(channel) {
   const items2 = [tmp12Result[1]];
   const tmp21 = closure_4(() => _undefined(ContentDismissActionType.USER_DISMISS), items1);
   const tmp22 = closure_4(() => closure_2(ContentDismissActionType.USER_DISMISS), items2);
-  if (tmp14 === tmp(5019).DismissibleContent.NOTIFICATION_NUDGE_CHAT_BOTTOM_BANNER) {
+  if (tmp14 === tmp(5021).DismissibleContent.NOTIFICATION_NUDGE_CHAT_BOTTOM_BANNER) {
     const obj4 = { promptType: PermissionPromptType.CHANNEL_BANNER, location: constants2.CHANNEL_BANNER, surface: constants5.CHANNEL_BANNER, body: intl2.string(tmp(1113).t["/6SnPw"]), onDismiss: tmp21 };
     intl2 = tmp(1113).intl;
     tmp27 = closure_17(ChatInputNotificationNudgeImpl, obj4);
   } else {
     tmp27 = null;
-    if (first === tmp(5019).DismissibleContent.NOTIFICATION_NUDGE_POST_REACTION_BANNER) {
+    if (first === tmp(5021).DismissibleContent.NOTIFICATION_NUDGE_POST_REACTION_BANNER) {
       const obj5 = { promptType: PermissionPromptType.POST_REACTION_BANNER, location: constants2.POST_REACTION, surface: constants5.POST_REACTION_BANNER, body: intl.string(tmp(1113).t.VS6ey0), onDismiss: tmp22 };
       intl = tmp(1113).intl;
       tmp27 = closure_17(ChatInputNotificationNudgeImpl, obj5);

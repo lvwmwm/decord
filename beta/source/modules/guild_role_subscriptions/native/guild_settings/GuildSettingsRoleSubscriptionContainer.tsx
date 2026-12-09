@@ -1,21 +1,21 @@
-// Module ID: 20723
-// Function ID: 20724
+// Module ID: 20732
+// Function ID: 20733
 // Name: GuildSettingsRoleSubscriptionContainer
-// Dependencies: [19, 17, 5057, 1071, 21, 5186, 504, 20698, 13100, 20648, 1113, 17255, 20715, 2]
+// Dependencies: [19, 17, 5059, 1071, 21, 5188, 504, 20707, 13102, 20657, 1113, 17257, 20724, 2]
 // Exports: default
 
-// Module 20723 (GuildSettingsRoleSubscriptionContainer)
+// Module 20732 (GuildSettingsRoleSubscriptionContainer)
 import Constants from "Constants" /* 1071 */;
-import ErrorBlockDefault from "ErrorBlock" /* 13100 */;
-import GroupListingsFetchContext from "GroupListingsFetchContext" /* 17255 */;
-import WarningNoticeDefault from "WarningNotice" /* 20648 */;
-import useOnboardingMonetizationEnableFlowDefault from "useOnboardingMonetizationEnableFlow" /* 20698 */;
-import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20715 */;
+import ErrorBlockDefault from "ErrorBlock" /* 13102 */;
+import GroupListingsFetchContext from "GroupListingsFetchContext" /* 17257 */;
+import WarningNoticeDefault from "WarningNotice" /* 20657 */;
+import useOnboardingMonetizationEnableFlowDefault from "useOnboardingMonetizationEnableFlow" /* 20707 */;
+import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20724 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildStore from "GuildStore" /* 5057 */;
+import GuildStore from "GuildStore" /* 5059 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -54,7 +54,7 @@ function ApplicationRejectedNotice(guildId) {
     tmp14 = closure_7(tmp9Result, obj2);
   } else if (null != requestRejectedNoticeText) {
     const obj3 = { notice: requestRejectedNoticeText };
-    tmp14 = closure_7(tmp9(20648), obj3);
+    tmp14 = closure_7(tmp9(20657), obj3);
   } else if (tmp13) {
     const obj4 = { notice: intl3.string(guildId(1113).t.MyJpJT) };
     const tmp9Result5 = WarningNoticeDefault;

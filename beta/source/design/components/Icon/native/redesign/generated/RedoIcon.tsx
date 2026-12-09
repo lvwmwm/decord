@@ -1,14 +1,14 @@
-// Module ID: 17125
-// Function ID: 17126
+// Module ID: 17127
+// Function ID: 17128
 // Name: RedoIcon
-// Dependencies: [19, 21, 575, 5903, 17126, 2]
+// Dependencies: [19, 21, 575, 5905, 17128, 2]
 // Exports: RedoIcon
 
-// Module 17125 (RedoIcon)
+// Module 17127 (RedoIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5903 */;
-import AssetRegistry from "AssetRegistry" /* 17126 */;
+import BaseIconImage2 from "BaseIconImage" /* 5905 */;
+import AssetRegistry from "AssetRegistry" /* 17128 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

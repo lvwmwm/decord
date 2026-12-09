@@ -1,9 +1,9 @@
-// Module ID: 5946
-// Function ID: 5947
+// Module ID: 5948
+// Function ID: 5949
 // Name: ReleaseChannels
 // Dependencies: [2]
 
-// Module 5946 (ReleaseChannels)
+// Module 5948 (ReleaseChannels)
 import size from "module_2" /* 2 */;
 
 const obj = { WEB_AND_IOS: new Set(["canary", "ptb", "stable"]), ANDROID: new Set(["betaRelease", "canaryRelease", "googleRelease"]), QUEST_VR: new Set(["questBetaRelease", "questCanaryRelease", "questProductionRelease"]), OTHER: new Set(["N/A", "adhoc", "development", "staging"]), ALL: new Set(["N/A", "adhoc", "betaRelease", "canary", "canaryRelease", "development", "googleRelease", "ptb", "questBetaRelease", "questCanaryRelease", "questProductionRelease", "stable", "staging"]) };

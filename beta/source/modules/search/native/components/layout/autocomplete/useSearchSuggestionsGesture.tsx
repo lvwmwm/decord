@@ -1,13 +1,13 @@
-// Module ID: 19373
-// Function ID: 19374
+// Module ID: 19382
+// Function ID: 19383
 // Name: useSearchSuggestionsGesture
-// Dependencies: [19, 1658, 13212, 6967, 2]
+// Dependencies: [19, 1658, 13214, 6969, 2]
 // Exports: useSearchSuggestionsContext, useSearchSuggestionsGesture
 
-// Module 19373 (useSearchSuggestionsGesture)
+// Module 19382 (useSearchSuggestionsGesture)
 import _mod1658 from "module_1658" /* 1658 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6967 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13212 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6969 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 13214 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 

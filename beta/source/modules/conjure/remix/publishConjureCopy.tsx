@@ -1,17 +1,17 @@
-// Module ID: 10764
-// Function ID: 10765
+// Module ID: 10766
+// Function ID: 10767
 // Name: publishConjureCopy
-// Dependencies: [5, 5370, 1071, 10765, 7756, 7798, 10753, 10767, 10769, 10784, 1113, 4338, 572, 10779, 1099, 8936, 2]
+// Dependencies: [5, 5372, 1071, 10767, 7758, 7800, 10755, 10769, 10771, 10786, 1113, 4340, 572, 10781, 1099, 8938, 2]
 // Exports: openConjureCopy, publishConjureCopy
 
-// Module 10764 (publishConjureCopy)
+// Module 10766 (publishConjureCopy)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1099 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7756 */;
-import transitionToGuild from "transitionToGuild" /* 8936 */;
-import conjurePreviewModes from "conjurePreviewModes" /* 10765 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7758 */;
+import transitionToGuild from "transitionToGuild" /* 8938 */;
+import conjurePreviewModes from "conjurePreviewModes" /* 10767 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5372 */;
 import size from "module_2" /* 2 */;
 
 let c5, closure_5, closure_7, message2;

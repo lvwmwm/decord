@@ -1,9 +1,9 @@
-// Module ID: 9679
-// Function ID: 9680
+// Module ID: 9681
+// Function ID: 9682
 // Name: AdUserStore
 // Dependencies: [504, 572, 2]
 
-// Module 9679 (AdUserStore)
+// Module 9681 (AdUserStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 20478
-// Function ID: 20479
+// Module ID: 20487
+// Function ID: 20488
 // Name: SoundboardAudioNative
-// Dependencies: [32, 5, 19, 17, 1381, 5143, 2]
+// Dependencies: [32, 5, 19, 17, 1381, 5145, 2]
 // Exports: loadSoundboardAudioPreview, trimSoundboardAudio, useIsSoundboardSoundCreationSupported
 
-// Module 20478 (SoundboardAudioNative)
+// Module 20487 (SoundboardAudioNative)
 import react_native from "react-native" /* 17 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

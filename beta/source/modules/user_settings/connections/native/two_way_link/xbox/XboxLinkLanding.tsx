@@ -1,17 +1,17 @@
-// Module ID: 7857
-// Function ID: 7858
+// Module ID: 7859
+// Function ID: 7860
 // Name: XboxLinkLanding
-// Dependencies: [19, 7854, 1071, 21, 5186, 1113, 6769, 7858, 6757, 7860, 1505, 2194, 7862, 7863, 2]
+// Dependencies: [19, 7856, 1071, 21, 5188, 1113, 6771, 7860, 6759, 7862, 1505, 2194, 7864, 7865, 2]
 // Exports: default
 
-// Module 7857 (XboxLinkLanding)
+// Module 7859 (XboxLinkLanding)
 import Fragment from "Fragment" /* 21 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
-import XboxLinkConstants from "XboxLinkConstants" /* 7854 */;
-import _modDef7862 from "module_7862" /* 7862 */;
+import XboxLinkConstants from "XboxLinkConstants" /* 7856 */;
+import _modDef7864 from "module_7864" /* 7864 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -56,10 +56,10 @@ export default function XboxLinkLanding() {
     navigation.push(XboxLinkModalScenes.PRE_CONNECT);
   }, items);
   const memo1 = react.useMemo(() => {
-    const obj = { uri: _modDef7862 };
+    const obj = { uri: _modDef7864 };
     return obj;
   }, []);
-  const TwoWayLinkLanding = navigation(7863).TwoWayLinkLanding;
+  const TwoWayLinkLanding = navigation(7865).TwoWayLinkLanding;
   let intl2 = navigation(1113).intl;
   let intl3 = navigation(1113).intl;
   return <TwoWayLinkLanding platformType={constants2.XBOX} img={memo1} imgStyle={tmp.image} headerConnect={intl2.string(navigation(1113).t.m8aahn)} headerReconnect={intl3.string(navigation(1113).t.z3rAhq)} body={formatResult} onNext={callback} valueProps={memo} />;

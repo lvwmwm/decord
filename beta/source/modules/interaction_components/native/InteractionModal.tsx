@@ -1,27 +1,27 @@
-// Module ID: 20206
-// Function ID: 20207
+// Module ID: 20215
+// Function ID: 20216
 // Name: InteractionModal
-// Dependencies: [19, 17, 12324, 21, 5186, 575, 5755, 12323, 7296, 1188, 1416, 5708, 6809, 1113, 6884, 8036, 8608, 12317, 5722, 2]
+// Dependencies: [19, 17, 12326, 21, 5188, 575, 5757, 12325, 7298, 1188, 1416, 5710, 6811, 1113, 6886, 8038, 8610, 12319, 5724, 2]
 // Exports: openInteractionModal
 
-// Module 20206 (InteractionModal)
+// Module 20215 (InteractionModal)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
-import Pressables from "Pressables" /* 6809 */;
-import XSmallIcon from "XSmallIcon" /* 6884 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7296 */;
-import InlineNotice2 from "InlineNotice" /* 8036 */;
-import renderComponents from "renderComponents" /* 12317 */;
-import InteractionModalUtils from "InteractionModalUtils" /* 12323 */;
-import InteractionModalStore from "InteractionModalStore" /* 12324 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5757 */;
+import Pressables from "Pressables" /* 6811 */;
+import XSmallIcon from "XSmallIcon" /* 6886 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7298 */;
+import InlineNotice2 from "InlineNotice" /* 8038 */;
+import renderComponents from "renderComponents" /* 12319 */;
+import InteractionModalUtils from "InteractionModalUtils" /* 12325 */;
+import InteractionModalStore from "InteractionModalStore" /* 12326 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -99,17 +99,17 @@ class InteractionModal {
     const obj12 = { children: items3 };
     items3 = [tmp7Result, ];
     const obj13 = { type: "warning", message: intl2.format(intl4.t["dSTy/w"], { applicationName }), role: "none" };
-    const InlineNotice = tmp2(8036).InlineNotice;
+    const InlineNotice = tmp2(8038).InlineNotice;
     intl2 = tmp2(1113).intl;
     items3[1] = metroRequire(InlineNotice, obj13);
     items4 = [metroImportDefault(_false, obj12), , ];
     const obj14 = { modal, validators, validationErrors, setValidationErrors, children: tmp2Result.renderComponents(components) };
-    const ComponentStateContextProvider = tmp2(8608).ComponentStateContextProvider;
+    const ComponentStateContextProvider = tmp2(8610).ComponentStateContextProvider;
     tmp2Result = renderComponents;
     items4[1] = metroRequire(ComponentStateContextProvider, obj14);
     const obj15 = { style: tmp.footer, children: metroRequire(Button, obj16) };
     obj16 = { text: intl3.string(intl4.t.geKm7t), loading: submissionState === InteractionModalState.IN_FLIGHT, size: "lg", onPress: onSubmit };
-    Button = tmp2(5722).Button;
+    Button = tmp2(5724).Button;
     intl3 = tmp2(1113).intl;
     items4[2] = metroRequire(_false, obj15);
     items2[1] = metroImportDefault(tmp8, obj9);

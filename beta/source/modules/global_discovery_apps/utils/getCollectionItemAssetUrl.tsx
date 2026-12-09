@@ -1,10 +1,10 @@
-// Module ID: 13008
-// Function ID: 13009
+// Module ID: 13010
+// Function ID: 13011
 // Name: getCollectionItemAssetUrl
 // Dependencies: [1071, 1451, 1416, 2]
 // Exports: getCollectionItemAssetUrl
 
-// Module 13008 (getCollectionItemAssetUrl)
+// Module 13010 (getCollectionItemAssetUrl)
 import Constants from "Constants" /* 1071 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1451 */;

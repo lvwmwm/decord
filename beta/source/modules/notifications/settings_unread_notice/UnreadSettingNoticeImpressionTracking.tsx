@@ -1,12 +1,12 @@
-// Module ID: 11725
-// Function ID: 11726
+// Module ID: 11727
+// Function ID: 11728
 // Name: UnreadSettingNoticeImpressionTracking
-// Dependencies: [5715, 1266, 2]
+// Dependencies: [5717, 1266, 2]
 // Exports: default
 
-// Module 11725 (UnreadSettingNoticeImpressionTracking)
+// Module 11727 (UnreadSettingNoticeImpressionTracking)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 5715 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 5717 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/notifications/settings_unread_notice/UnreadSettingNoticeImpressionTracking.tsx");

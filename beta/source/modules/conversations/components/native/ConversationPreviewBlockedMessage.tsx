@@ -1,12 +1,12 @@
-// Module ID: 11892
-// Function ID: 11893
+// Module ID: 11894
+// Function ID: 11895
 // Name: ConversationPreviewBlockedMessage
-// Dependencies: [19, 21, 5707, 575, 11660, 6927, 5708, 1113, 2]
+// Dependencies: [19, 21, 5709, 575, 11662, 6929, 5710, 1113, 2]
 // Exports: default
 
-// Module 11892 (ConversationPreviewBlockedMessage)
+// Module 11894 (ConversationPreviewBlockedMessage)
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5707 */;
+import Stack_Stack from "Stack/Stack" /* 5709 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -24,14 +24,14 @@ export default function ConversationPreviewBlockedMessage(reason) {
   const Stack = Stack_Stack.Stack;
   const tmp = React3;
   if ("blocked" === reason) {
-    EyeSlashIcon = tmp2(11660).DenyIcon;
+    EyeSlashIcon = tmp2(11662).DenyIcon;
   } else {
-    EyeSlashIcon = tmp2(6927).EyeSlashIcon;
+    EyeSlashIcon = tmp2(6929).EyeSlashIcon;
   }
   items = [, ];
   const obj2 = { size: "sm", color: nativeDefault.colors.TEXT_MUTED };
   items[0] = _false(EyeSlashIcon, obj2);
-  const Text = tmp2(5708).Text;
+  const Text = tmp2(5710).Text;
   const intl = tmp2(1113).intl;
   const string = intl.string;
   const t = tmp2(1113).t;

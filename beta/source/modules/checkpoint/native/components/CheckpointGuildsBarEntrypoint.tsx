@@ -1,23 +1,23 @@
-// Module ID: 18568
-// Function ID: 18569
+// Module ID: 18570
+// Function ID: 18571
 // Name: CheckpointGuildsBarEntrypoint
-// Dependencies: [19, 17, 18513, 6119, 5032, 18510, 21, 1658, 1711, 5186, 575, 18534, 5708, 1113, 3558, 5699, 18522, 12531, 12535, 5362, 18569, 11458, 5735, 14656, 2]
+// Dependencies: [19, 17, 18515, 6121, 5034, 18512, 21, 1658, 1711, 5188, 575, 18536, 5710, 1113, 3560, 5701, 18524, 12533, 12537, 5364, 18571, 11460, 5737, 14658, 2]
 
-// Module 18568 (CheckpointGuildsBarEntrypoint)
+// Module 18570 (CheckpointGuildsBarEntrypoint)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
-import _modDef3558 from "module_3558" /* 3558 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import CheckpointConstants from "CheckpointConstants" /* 6119 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18510 */;
-import HomeDrawerShared from "HomeDrawerShared" /* 18534 */;
-import AssetRegistryDefault from "AssetRegistry" /* 18569 */;
+import _modDef3560 from "module_3560" /* 3560 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5034 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import CheckpointConstants from "CheckpointConstants" /* 6121 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 18512 */;
+import HomeDrawerShared from "HomeDrawerShared" /* 18536 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18571 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18513 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18515 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -33,7 +33,7 @@ function ExpandedChildren() {
   let obj2;
   const obj = { title: authStore(Text, obj2), subtitle: null };
   const HomeDrawerSharedItem = HomeDrawerShared.HomeDrawerSharedItem;
-  obj2 = { variant: "body-md/medium", color: "text-default", children: intl.string(_modDef3558["8hclXY"]) };
+  obj2 = { variant: "body-md/medium", color: "text-default", children: intl.string(_modDef3560["8hclXY"]) };
   Text = Text_Text.Text;
   intl = intl4.intl;
   return authStore(HomeDrawerSharedItem, obj);
@@ -156,8 +156,8 @@ const memoResult = react.memo(function CheckpointGuildsBarEntrypoint(markAsDismi
     let intl2;
     let intl3;
     const obj = {
-      title: intl.string(_modDef3558.tgYaeZ),
-      description: intl2.string(_modDef3558.BFc4lY),
+      title: intl.string(_modDef3560.tgYaeZ),
+      description: intl2.string(_modDef3560.BFc4lY),
       visible: !isModalOpen,
       position: "bottom",
       offsetY: 24,
@@ -165,7 +165,7 @@ const memoResult = react.memo(function CheckpointGuildsBarEntrypoint(markAsDismi
       onDismiss() {
         return markAsDismissed(constants.USER_DISMISS);
       },
-      buttonLabel: intl3.string(_modDef3558.UjtEWE),
+      buttonLabel: intl3.string(_modDef3560.UjtEWE),
       buttonVariant: "primary",
       onButtonPress
     };
@@ -183,7 +183,7 @@ const memoResult = react.memo(function CheckpointGuildsBarEntrypoint(markAsDismi
   const callback2 = obj3.useCallback(() => {
     coachmark(false);
   }, items8);
-  const obj7 = { selected: false, circle: false, unread: false, styles: memo, overState: "y", config: memo1, label: intl.string(require("module_3558")["8hclXY"]), expandedChildren: closure_10(ExpandedChildren, {}), children: items9 };
+  const obj7 = { selected: false, circle: false, unread: false, styles: memo, overState: "y", config: memo1, label: intl.string(require("module_3560")["8hclXY"]), expandedChildren: closure_10(ExpandedChildren, {}), children: items9 };
   const tmp3Result = require("GuildsBarAnimatedItemWrapper");
   intl = tmp(tmp2[13]).intl;
   items9 = [, ];

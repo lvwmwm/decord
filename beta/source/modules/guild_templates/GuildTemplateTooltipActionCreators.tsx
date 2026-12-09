@@ -1,13 +1,13 @@
-// Module ID: 7971
-// Function ID: 7972
+// Module ID: 7973
+// Function ID: 7974
 // Name: GuildTemplateTooltipActionCreators
-// Dependencies: [5, 5118, 1071, 7972, 572, 2]
+// Dependencies: [5, 5120, 1071, 7974, 572, 2]
 
-// Module 7971 (GuildTemplateTooltipActionCreators)
+// Module 7973 (GuildTemplateTooltipActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
+import PermissionStore from "PermissionStore" /* 5120 */;
 import size from "module_2" /* 2 */;
 
 let c1;

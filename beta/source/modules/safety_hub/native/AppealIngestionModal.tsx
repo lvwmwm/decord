@@ -1,23 +1,23 @@
-// Module ID: 12468
-// Function ID: 12469
+// Module ID: 12470
+// Function ID: 12471
 // Name: AppealIngestionModal
-// Dependencies: [5, 32, 19, 17, 8007, 7981, 21, 5186, 575, 5708, 504, 12453, 1505, 7982, 12467, 12454, 7980, 7568, 1113, 5722, 6828, 12469, 1266, 12478, 12480, 12482, 12484, 6662, 7312, 2]
+// Dependencies: [5, 32, 19, 17, 8009, 7983, 21, 5188, 575, 5710, 504, 12455, 1505, 7984, 12469, 12456, 7982, 7570, 1113, 5724, 6830, 12471, 1266, 12480, 12482, 12484, 12486, 6664, 7314, 2]
 // Exports: AppealIngestionModalHeader, AppealIngestionModalScreen, default
 
-// Module 12468 (AppealIngestionModal)
+// Module 12470 (AppealIngestionModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import NavigatorHeader from "NavigatorHeader" /* 6828 */;
-import AppealIngestionModalActionCreatorsDefault from "AppealIngestionModalActionCreators" /* 12467 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import NavigatorHeader from "NavigatorHeader" /* 6830 */;
+import AppealIngestionModalActionCreatorsDefault from "AppealIngestionModalActionCreators" /* 12469 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 8007 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 7981 */;
+import SafetyHubStore from "SafetyHubStore" /* 8009 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 7983 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -47,7 +47,7 @@ export default function AppealIngestionModal(classificationId) {
   let c0;
   let classification;
   let intl;
-  const f103420 = () => {
+  const f103512 = () => {
     let obj11;
     let obj3;
     let obj5;
@@ -60,7 +60,7 @@ export default function AppealIngestionModal(classificationId) {
     const obj2 = {
       headerLeft: obj3.getHeaderCloseButton(AppealIngestionModalActionCreatorsDefault.close),
       headerTitle() {
-        return closure_1_11(c0(closure_1_3[9]).Text, { variant: "body-md/normal", children: "backgroundColor" });
+        return closure_1_11(c0(closure_1_3[9]).Text, { variant: "body-md/normal", children: "assign" });
       },
       render() {
         const obj = { isDsaEligible, isCoppa, isDeveloperClassification };
@@ -75,7 +75,7 @@ export default function AppealIngestionModal(classificationId) {
     const obj4 = {
       headerLeft: obj5.getHeaderBackButton(),
       headerTitle() {
-        return closure_1_11(c0(closure_1_3[9]).Text, { variant: "body-md/normal", children: "backgroundColor" });
+        return closure_1_11(c0(closure_1_3[9]).Text, { variant: "body-md/normal", children: "assign" });
       },
       render() {
         const obj = { isDsaEligible };
@@ -90,7 +90,7 @@ export default function AppealIngestionModal(classificationId) {
     const obj6 = {
       headerLeft: obj7.getHeaderBackButton(),
       headerTitle() {
-        return closure_1_11(c0(closure_1_3[9]).Text, { variant: "body-md/normal", children: "backgroundColor" });
+        return closure_1_11(c0(closure_1_3[9]).Text, { variant: "body-md/normal", children: "assign" });
       },
       render() {
         const obj = { isDsaEligible };
@@ -105,7 +105,7 @@ export default function AppealIngestionModal(classificationId) {
     const obj8 = {
       headerLeft: obj9.getHeaderCloseButton(AppealIngestionModalActionCreatorsDefault.close),
       headerTitle() {
-        return closure_1_11(c0(closure_1_3[9]).Text, { variant: "body-md/normal", children: "backgroundColor" });
+        return closure_1_11(c0(closure_1_3[9]).Text, { variant: "body-md/normal", children: "assign" });
       },
       render() {
         return closure_1_11(flag(closure_1_3[25]), {});
@@ -119,7 +119,7 @@ export default function AppealIngestionModal(classificationId) {
     const obj10 = {
       headerLeft: obj11.getHeaderCloseButton(AppealIngestionModalActionCreatorsDefault.close),
       headerTitle() {
-        return closure_1_11(c0(closure_1_3[9]).Text, { variant: "body-md/normal", children: "backgroundColor" });
+        return closure_1_11(c0(closure_1_3[9]).Text, { variant: "body-md/normal", children: "assign" });
       },
       render() {
         return closure_1_11(flag(closure_1_3[26]), {});
@@ -152,9 +152,9 @@ export default function AppealIngestionModal(classificationId) {
   if (!flag2) {
     flag2 = false;
   }
-  let obj2 = { initialRouteName: constants.SPEED_BUMP, screens: flag(6662)(f103420), headerBackTitle: intl.string(require("intl").t["13/7kX"]), headerTitleAlign: "center" };
-  flag(6662)(f103420);
-  const Navigator = tmp(7312).Navigator;
+  let obj2 = { initialRouteName: constants.SPEED_BUMP, screens: flag(6664)(f103512), headerBackTitle: intl.string(require("intl").t["13/7kX"]), headerTitleAlign: "center" };
+  flag(6664)(f103512);
+  const Navigator = tmp(7314).Navigator;
   intl = tmp(1113).intl;
   return closure_11(Navigator, obj2);
 };

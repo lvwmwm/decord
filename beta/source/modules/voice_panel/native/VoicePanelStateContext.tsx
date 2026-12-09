@@ -1,18 +1,18 @@
-// Module ID: 11584
-// Function ID: 11585
+// Module ID: 11586
+// Function ID: 11587
 // Name: VoicePanelStateContext
-// Dependencies: [19, 11585, 11583, 11586, 7387, 11587, 1635, 11593, 2]
+// Dependencies: [19, 11587, 11585, 11588, 7389, 11589, 1635, 11595, 2]
 
-// Module 11584 (VoicePanelStateContext)
+// Module 11586 (VoicePanelStateContext)
 import SafeAreaConstants from "SafeAreaConstants" /* 1635 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11585 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11586 */;
-import VoicePanelCardLayoutManagerDefault from "VoicePanelCardLayoutManager" /* 11587 */;
-import VoicePanelPIPHandoffDefault from "VoicePanelPIPHandoff" /* 11593 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11587 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 11588 */;
+import VoicePanelCardLayoutManagerDefault from "VoicePanelCardLayoutManager" /* 11589 */;
+import VoicePanelPIPHandoffDefault from "VoicePanelPIPHandoff" /* 11595 */;
 import react from "react" /* 19 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11583 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11585 */;
 import "ReanimatedHelperTypes";
-import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7387 */;
+import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7389 */;
 import size from "module_2" /* 2 */;
 
 let CONTROLS_HEIGHT;
@@ -51,7 +51,7 @@ const obj = {
   dockPressed: ReanimatedHelperTypes.createFakeSharedValue(false),
   dockPTTPortalHostName: null,
   dockPTTMeasureHostRef: { current: null },
-  dismissToPIPGestureRef: { current: "fill" },
+  dismissToPIPGestureRef: { current: "includes" },
   dragScrolling: ReanimatedHelperTypes.createFakeSharedValue(false),
   focused: ReanimatedHelperTypes.createFakeSharedValue(null),
   generateStateLocker() {

@@ -1,11 +1,11 @@
-// Module ID: 7731
-// Function ID: 7732
+// Module ID: 7733
+// Function ID: 7734
 // Name: transformUser
-// Dependencies: [7732, 2]
+// Dependencies: [7734, 2]
 // Exports: default
 
-// Module 7731 (transformUser)
-import transformAvatarDecorationDefault from "transformAvatarDecoration" /* 7732 */;
+// Module 7733 (transformUser)
+import transformAvatarDecorationDefault from "transformAvatarDecoration" /* 7734 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/rpc/helpers/transformUser.tsx");

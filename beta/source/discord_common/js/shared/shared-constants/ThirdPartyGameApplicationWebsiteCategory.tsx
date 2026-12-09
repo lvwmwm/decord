@@ -1,9 +1,9 @@
-// Module ID: 9340
-// Function ID: 9341
+// Module ID: 9342
+// Function ID: 9343
 // Name: ThirdPartyGameApplicationWebsiteCategory
 // Dependencies: [2]
 
-// Module 9340 (ThirdPartyGameApplicationWebsiteCategory)
+// Module 9342 (ThirdPartyGameApplicationWebsiteCategory)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ThirdPartyGameApplicationWebsiteCategory.tsx");

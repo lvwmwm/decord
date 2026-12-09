@@ -1,13 +1,13 @@
-// Module ID: 18731
-// Function ID: 18732
+// Module ID: 18740
+// Function ID: 18741
 // Name: ChannelPressableWrapper
-// Dependencies: [19, 17, 21, 10871, 2]
+// Dependencies: [19, 17, 21, 10873, 2]
 // Exports: renderChannelPressableWrapper
 
-// Module 18731 (ChannelPressableWrapper)
+// Module 18740 (ChannelPressableWrapper)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import ChannelListLayout from "ChannelListLayout" /* 10871 */;
+import ChannelListLayout from "ChannelListLayout" /* 10873 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 7759
-// Function ID: 7760
+// Module ID: 7761
+// Function ID: 7762
 // Name: conjureProjectMute
-// Dependencies: [1233, 504, 5016, 1197, 2]
+// Dependencies: [1233, 504, 5018, 1197, 2]
 // Exports: isConjureProjectMuted, setConjureProjectMuted, useIsConjureProjectMuted
 
-// Module 7759 (conjureProjectMute)
+// Module 7761 (conjureProjectMute)
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import size from "module_2" /* 2 */;

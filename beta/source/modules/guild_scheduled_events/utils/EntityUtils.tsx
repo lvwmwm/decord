@@ -1,12 +1,12 @@
-// Module ID: 9084
-// Function ID: 9085
+// Module ID: 9086
+// Function ID: 9087
 // Name: EntityUtils
-// Dependencies: [5035, 5041, 2]
+// Dependencies: [5037, 5043, 2]
 // Exports: getChannelFromEvent, getChannelTypeFromEntity, getLocationFromEvent, getLocationFromEventData
 
-// Module 9084 (EntityUtils)
-import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5041 */;
+// Module 9086 (EntityUtils)
+import ChannelStore from "ChannelStore" /* 5037 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5043 */;
 import size from "module_2" /* 2 */;
 
 let c2;

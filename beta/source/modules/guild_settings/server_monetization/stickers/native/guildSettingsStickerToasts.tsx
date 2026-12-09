@@ -1,13 +1,13 @@
-// Module ID: 20470
-// Function ID: 20471
+// Module ID: 20479
+// Function ID: 20480
 // Name: guildSettingsStickerToasts
-// Dependencies: [5899, 1113, 5921, 2]
+// Dependencies: [5901, 1113, 5923, 2]
 // Exports: showGuildSettingsStickerError, showGuildSettingsStickerSuccess
 
-// Module 20470 (guildSettingsStickerToasts)
+// Module 20479 (guildSettingsStickerToasts)
 import intl2 from "intl" /* 1113 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5899 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5921 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5901 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5923 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_settings/server_monetization/stickers/native/guildSettingsStickerToasts.tsx");

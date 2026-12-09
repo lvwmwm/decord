@@ -1,25 +1,25 @@
-// Module ID: 19688
-// Function ID: 19689
+// Module ID: 19697
+// Function ID: 19698
 // Name: SettingsNavigator
-// Dependencies: [19, 17, 2195, 16608, 1071, 21, 10618, 5186, 575, 19689, 1188, 5708, 1506, 13997, 19690, 7308, 563, 7610, 7637, 16610, 9684, 16611, 7312, 15427, 5699, 16469, 19691, 16430, 1113, 19692, 38, 2]
+// Dependencies: [19, 17, 2195, 16610, 1071, 21, 10620, 5188, 575, 19698, 1188, 5710, 1506, 13999, 19699, 7310, 563, 7612, 7639, 16612, 9686, 16613, 7314, 15429, 5701, 16471, 19700, 16432, 1113, 19701, 38, 2]
 
-// Module 19688 (SettingsNavigator)
+// Module 19697 (SettingsNavigator)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7308 */;
-import SettingRendererUtils from "SettingRendererUtils" /* 16610 */;
-import SettingRendererTypes from "SettingRendererTypes" /* 19689 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7310 */;
+import SettingRendererUtils from "SettingRendererUtils" /* 16612 */;
+import SettingRendererTypes from "SettingRendererTypes" /* 19698 */;
 import react_mod from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2195 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 16608 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 16610 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import NativeStackView from "NativeStackView" /* 10618 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import NativeStackView from "NativeStackView" /* 10620 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let closure_5, component, state;

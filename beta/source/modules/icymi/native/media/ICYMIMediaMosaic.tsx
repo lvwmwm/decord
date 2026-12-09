@@ -1,35 +1,35 @@
-// Module ID: 18792
-// Function ID: 18793
+// Module ID: 18801
+// Function ID: 18802
 // Name: ICYMIMediaMosaic
-// Dependencies: [32, 19, 17, 5187, 5035, 5128, 1389, 8910, 1071, 21, 5186, 575, 5800, 1091, 504, 8877, 1658, 5734, 18793, 5904, 5708, 1113, 7902, 6526, 6809, 8922, 12824, 6769, 18748, 8844, 8915, 1257, 12, 7555, 8838, 5804, 2]
+// Dependencies: [32, 19, 17, 5189, 5037, 5130, 1389, 8912, 1071, 21, 5188, 575, 5802, 1091, 504, 8879, 1658, 5736, 18802, 5906, 5710, 1113, 7904, 6528, 6811, 8924, 12826, 6771, 18757, 8846, 8917, 1257, 12, 7557, 8840, 5806, 2]
 // Exports: default
 
-// Module 18792 (ICYMIMediaMosaic)
+// Module 18801 (ICYMIMediaMosaic)
 import _mod12 from "module_12" /* 12 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import _modDef1658 from "module_1658" /* 1658 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7555 */;
-import openMediaModal2 from "openMediaModal" /* 8838 */;
-import MediaSourceUtil from "MediaSourceUtil" /* 8844 */;
-import common_VideoDefault from "common/Video" /* 8877 */;
-import ICYMITypes from "ICYMITypes" /* 8915 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8922 */;
-import ICYMIContext from "ICYMIContext" /* 18748 */;
-import ThumbhashUtils from "ThumbhashUtils" /* 18793 */;
+import FastImageDefault from "FastImage" /* 5906 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7557 */;
+import openMediaModal2 from "openMediaModal" /* 8840 */;
+import MediaSourceUtil from "MediaSourceUtil" /* 8846 */;
+import common_VideoDefault from "common/Video" /* 8879 */;
+import ICYMITypes from "ICYMITypes" /* 8917 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8924 */;
+import ICYMIContext from "ICYMIContext" /* 18757 */;
+import ThumbhashUtils from "ThumbhashUtils" /* 18802 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5187 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import RelationshipStore from "RelationshipStore" /* 5128 */;
+import AccessibilityStore from "AccessibilityStore" /* 5189 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import RelationshipStore from "RelationshipStore" /* 5130 */;
 import UserStore from "UserStore" /* 1389 */;
-import ICYMIStore from "ICYMIStore" /* 8910 */;
+import ICYMIStore from "ICYMIStore" /* 8912 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -44,7 +44,7 @@ let hasOwnProperty;
 let map1;
 let metroRequire;
 let tmp4;
-const useChannelName = tmp4(5804);
+const useChannelName = tmp4(5806);
 function MediaMosaicVideo(source) {
   let autoplay;
   let height;
@@ -96,7 +96,7 @@ function MediaMosaicImage(source) {
   const items = [closure_20, , ];
   const useAnimatedStyle = source(1658).useAnimatedStyle;
   source(1658);
-  items[1] = source(5734).withTiming;
+  items[1] = source(5736).withTiming;
   items[2] = first;
   let c0;
   let c1;

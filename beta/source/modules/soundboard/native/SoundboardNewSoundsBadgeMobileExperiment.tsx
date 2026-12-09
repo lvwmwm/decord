@@ -1,11 +1,11 @@
-// Module ID: 18667
-// Function ID: 18668
+// Module ID: 18673
+// Function ID: 18674
 // Name: SoundboardNewSoundsBadgeMobileExperiment
-// Dependencies: [5035, 1454, 504, 18668, 2]
+// Dependencies: [5037, 1454, 504, 18674, 2]
 // Exports: useShowSoundboardNewSoundsDotMobile
 
-// Module 18667 (SoundboardNewSoundsBadgeMobileExperiment)
-import ChannelStore from "ChannelStore" /* 5035 */;
+// Module 18673 (SoundboardNewSoundsBadgeMobileExperiment)
+import ChannelStore from "ChannelStore" /* 5037 */;
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

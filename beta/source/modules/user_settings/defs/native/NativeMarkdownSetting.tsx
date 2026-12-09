@@ -1,15 +1,15 @@
-// Module ID: 17588
-// Function ID: 17589
+// Module ID: 17590
+// Function ID: 17591
 // Name: NativeMarkdownSetting
-// Dependencies: [8417, 8503, 8500, 17589, 11776, 1113, 2]
+// Dependencies: [8419, 8505, 8502, 17591, 11778, 1113, 2]
 
-// Module 17588 (NativeMarkdownSetting)
+// Module 17590 (NativeMarkdownSetting)
 import intl2 from "intl" /* 1113 */;
-import SettingsConstants from "SettingsConstants" /* 8417 */;
-import NativeMarkdownExperiment from "NativeMarkdownExperiment" /* 8500 */;
-import useLabFeatureDefault from "useLabFeature" /* 8503 */;
-import LabFeatureActions from "LabFeatureActions" /* 17589 */;
-import SettingBuilders from "SettingBuilders" /* 11776 */;
+import SettingsConstants from "SettingsConstants" /* 8419 */;
+import NativeMarkdownExperiment from "NativeMarkdownExperiment" /* 8502 */;
+import useLabFeatureDefault from "useLabFeature" /* 8505 */;
+import LabFeatureActions from "LabFeatureActions" /* 17591 */;
+import SettingBuilders from "SettingBuilders" /* 11778 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

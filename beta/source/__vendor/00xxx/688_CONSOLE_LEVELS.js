@@ -12,11 +12,11 @@ let _require, dependencyMap;
 
 let tmp;
 const _mod689 = tmp(689);
-const f81026 = () => ({ enabled: false });
+const f81084 = () => ({ enabled: false });
 function consoleSandbox(fn) {
   let closure_1;
   let console;
-  const f81024 = (item) => {
+  const f81082 = (item) => {
     console[item] = closure_1[item];
   };
   const tmp = console;
@@ -31,10 +31,10 @@ function consoleSandbox(fn) {
     });
     try {
       const tmp6 = fn();
-      const item1 = keys.forEach(f81024);
+      const item1 = keys.forEach(f81082);
       return tmp6;
     } catch (tmp8) {
-      const item2 = keys.forEach(f81024);
+      const item2 = keys.forEach(f81082);
       throw tmp8;
     }
   } else {
@@ -51,7 +51,7 @@ function _maybeLog(arg0) {
     let globalSingleton;
     if (require("DEBUG_BUILD").DEBUG_BUILD) {
       const tmpResult = require("module_689");
-      globalSingleton = tmpResult.getGlobalSingleton("loggerSettings", f81026);
+      globalSingleton = tmpResult.getGlobalSingleton("loggerSettings", f81084);
     } else {
       globalSingleton = { enabled: false };
     }
@@ -73,7 +73,7 @@ const obj2 = {
     let globalSingleton;
     if (DEBUG_BUILD.DEBUG_BUILD) {
       const tmpResult = _mod689;
-      globalSingleton = tmpResult.getGlobalSingleton("loggerSettings", f81026);
+      globalSingleton = tmpResult.getGlobalSingleton("loggerSettings", f81084);
     } else {
       globalSingleton = { enabled: false };
     }
@@ -83,7 +83,7 @@ const obj2 = {
     let globalSingleton;
     if (DEBUG_BUILD.DEBUG_BUILD) {
       const tmpResult = _mod689;
-      globalSingleton = tmpResult.getGlobalSingleton("loggerSettings", f81026);
+      globalSingleton = tmpResult.getGlobalSingleton("loggerSettings", f81084);
     } else {
       globalSingleton = { enabled: false };
     }
@@ -93,7 +93,7 @@ const obj2 = {
     let globalSingleton;
     if (DEBUG_BUILD.DEBUG_BUILD) {
       const tmpResult = _mod689;
-      globalSingleton = tmpResult.getGlobalSingleton("loggerSettings", f81026);
+      globalSingleton = tmpResult.getGlobalSingleton("loggerSettings", f81084);
     } else {
       globalSingleton = { enabled: false };
     }

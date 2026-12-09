@@ -1,19 +1,19 @@
-// Module ID: 14907
-// Function ID: 14908
+// Module ID: 14909
+// Function ID: 14910
 // Name: UserProfileWidgetDraggableCard
-// Dependencies: [19, 17, 21, 5186, 575, 6802, 6967, 6804, 14908, 1658, 2]
+// Dependencies: [19, 17, 21, 5188, 575, 6804, 6969, 6806, 14910, 1658, 2]
 
-// Module 14907 (UserProfileWidgetDraggableCard)
+// Module 14909 (UserProfileWidgetDraggableCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1658 from "module_1658" /* 1658 */;
-import Card_Card from "Card/Card" /* 6802 */;
-import DragHandle from "DragHandle" /* 6804 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6967 */;
-import useSortable from "useSortable" /* 14908 */;
+import Card_Card from "Card/Card" /* 6804 */;
+import DragHandle from "DragHandle" /* 6806 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6969 */;
+import useSortable from "useSortable" /* 14910 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

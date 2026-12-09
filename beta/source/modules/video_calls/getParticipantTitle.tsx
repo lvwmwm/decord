@@ -1,13 +1,13 @@
-// Module ID: 14447
-// Function ID: 14448
+// Module ID: 14449
+// Function ID: 14450
 // Name: getParticipantTitle
-// Dependencies: [5394, 14448, 5803, 1113, 2]
+// Dependencies: [5396, 14450, 5805, 1113, 2]
 // Exports: default
 
-// Module 14447 (getParticipantTitle)
-import CallConstants from "CallConstants" /* 5394 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5803 */;
-import useIsGuestOrLurker from "useIsGuestOrLurker" /* 14448 */;
+// Module 14449 (getParticipantTitle)
+import CallConstants from "CallConstants" /* 5396 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5805 */;
+import useIsGuestOrLurker from "useIsGuestOrLurker" /* 14450 */;
 import size from "module_2" /* 2 */;
 
 const ParticipantTypes = CallConstants.ParticipantTypes;

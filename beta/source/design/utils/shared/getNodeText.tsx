@@ -1,10 +1,10 @@
-// Module ID: 5352
-// Function ID: 5353
+// Module ID: 5354
+// Function ID: 5355
 // Name: getNodeText
-// Dependencies: [2, 5250]
+// Dependencies: [2, 5252]
 
-// Module 5352 (getNodeText)
-import react from "react" /* 5250 */;
+// Module 5354 (getNodeText)
+import react from "react" /* 5252 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/utils/shared/getNodeText.tsx");

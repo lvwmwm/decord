@@ -1,18 +1,9 @@
 // Module ID: 16163
 // Function ID: 16164
-// Dependencies: []
+// Dependencies: [16149]
 
 // Module 16163
-let all = typeof document === "object";
-if (typeof document === "object") {
-  const _document = document;
-  all = document.all;
-}
-if (undefined === all) {
-  let fn;
-  if (undefined !== all) {
-    fn = (fn) => typeof fn === "function" || fn === all;
-  }
-  module.exports = fn;
-}
-fn = (fn) => typeof fn === "function";
+import _mod16149 from "module_16149" /* 16149 */;
+
+
+export default (arg0) => Object(_mod16149(arg0));

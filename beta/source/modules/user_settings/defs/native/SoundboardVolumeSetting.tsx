@@ -1,15 +1,15 @@
-// Module ID: 17295
-// Function ID: 17296
+// Module ID: 17297
+// Function ID: 17298
 // Name: SoundboardVolumeSetting
-// Dependencies: [8417, 11776, 1113, 14368, 11756, 7637, 2]
+// Dependencies: [8419, 11778, 1113, 14370, 11758, 7639, 2]
 
-// Module 17295 (SoundboardVolumeSetting)
+// Module 17297 (SoundboardVolumeSetting)
 import intl2 from "intl" /* 1113 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
-import SettingsConstants from "SettingsConstants" /* 8417 */;
-import SoundboardActionCreators from "SoundboardActionCreators" /* 11756 */;
-import SoundboardUtils from "SoundboardUtils" /* 14368 */;
-import SettingBuilders from "SettingBuilders" /* 11776 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7639 */;
+import SettingsConstants from "SettingsConstants" /* 8419 */;
+import SoundboardActionCreators from "SoundboardActionCreators" /* 11758 */;
+import SoundboardUtils from "SoundboardUtils" /* 14370 */;
+import SettingBuilders from "SettingBuilders" /* 11778 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

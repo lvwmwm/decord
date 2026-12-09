@@ -1,19 +1,19 @@
-// Module ID: 17116
-// Function ID: 17117
+// Module ID: 17118
+// Function ID: 17119
 // Name: QuestDockExternalCoordinationContext
-// Dependencies: [19, 17110, 6052, 17112, 21, 1088, 7387, 1658, 17111, 9662, 1381, 17117, 1711, 2]
+// Dependencies: [19, 17112, 6054, 17114, 21, 1088, 7389, 1658, 17113, 9664, 1381, 17119, 1711, 2]
 // Exports: useExternalScrollEventHandler
 
-// Module 17116 (QuestDockExternalCoordinationContext)
+// Module 17118 (QuestDockExternalCoordinationContext)
 import Fragment from "Fragment" /* 21 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import QuestActionCreators from "QuestActionCreators" /* 9662 */;
-import QuestDockConstants from "QuestDockConstants" /* 17112 */;
+import QuestActionCreators from "QuestActionCreators" /* 9664 */;
+import QuestDockConstants from "QuestDockConstants" /* 17114 */;
 import react from "react" /* 19 */;
-import QuestDockStore from "QuestDockStore" /* 17110 */;
-import QuestConstants from "QuestConstants" /* 6052 */;
+import QuestDockStore from "QuestDockStore" /* 17112 */;
+import QuestConstants from "QuestConstants" /* 6054 */;
 import "ReanimatedHelperTypes";
-import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7387 */;
+import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7389 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 

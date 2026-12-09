@@ -1,18 +1,18 @@
-// Module ID: 16344
-// Function ID: 16345
+// Module ID: 16346
+// Function ID: 16347
 // Name: commands/activities
-// Dependencies: [5, 5866, 1071, 6527, 16278, 5824, 16305, 7733, 10652, 16296, 7727, 5389, 7768, 6528, 6534, 9895, 5862, 2]
+// Dependencies: [5, 5868, 1071, 6529, 16280, 5826, 16307, 7735, 10654, 16298, 7729, 5391, 7770, 6530, 6536, 9897, 5864, 2]
 
-// Module 16344 (commands/activities)
-import OAuth2Scopes from "OAuth2Scopes" /* 5824 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6527 */;
-import RPCErrorDefault from "RPCError" /* 7733 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10652 */;
-import validateOpenInviteDialog from "validateOpenInviteDialog" /* 16305 */;
+// Module 16346 (commands/activities)
+import OAuth2Scopes from "OAuth2Scopes" /* 5826 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6529 */;
+import RPCErrorDefault from "RPCError" /* 7735 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10654 */;
+import validateOpenInviteDialog from "validateOpenInviteDialog" /* 16307 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import Constants_mod from "Constants" /* 5866 */;
+import Constants_mod from "Constants" /* 5868 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16278 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16280 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, c4;
@@ -49,7 +49,7 @@ let obj2 = {
     } else {
       const obj3 = { source: constants.ACTIVITY_INVITE, targetApplicationId: id };
       id = socket.application.id;
-      const showInstantInviteActionSheet = tmp(10652).showInstantInviteActionSheet;
+      const showInstantInviteActionSheet = tmp(10654).showInstantInviteActionSheet;
       instant_invite_InstantInviteUtils;
       const result1 = showInstantInviteActionSheet(tmp4, obj3);
     }

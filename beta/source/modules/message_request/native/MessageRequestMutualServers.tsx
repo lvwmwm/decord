@@ -1,15 +1,15 @@
-// Module ID: 19664
-// Function ID: 19665
+// Module ID: 19673
+// Function ID: 19674
 // Name: MessageRequestMutualServers
-// Dependencies: [19, 17, 21, 5186, 6651, 19665, 1113, 13544, 5708, 6809, 2]
+// Dependencies: [19, 17, 21, 5188, 6653, 19674, 1113, 13546, 5710, 6811, 2]
 // Exports: default
 
-// Module 19664 (MessageRequestMutualServers)
+// Module 19673 (MessageRequestMutualServers)
 import react_native from "react-native" /* 17 */;
-import GuildIconDefault from "GuildIcon" /* 6651 */;
+import GuildIconDefault from "GuildIcon" /* 6653 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -31,7 +31,7 @@ export default function MessageRequestMutualServers(textVariant) {
   ({ onPress, iconSize } = textVariant);
   ({ userId, style } = textVariant);
   if (iconSize === undefined) {
-    iconSize = iconSize(6651).GuildIconSizes.XXSMALL_12;
+    iconSize = iconSize(6653).GuildIconSizes.XXSMALL_12;
   }
   let str = textVariant.textVariant;
   if (str === undefined) {
@@ -39,7 +39,7 @@ export default function MessageRequestMutualServers(textVariant) {
   }
   const suffix = textVariant.suffix;
   const tmp3 = closure_6();
-  let obj = iconSize(19665);
+  let obj = iconSize(19674);
   const mutualGuildsForMessageRequests = obj.useMutualGuildsForMessageRequests(userId);
   const substr = mutualGuildsForMessageRequests.slice(0, 3);
   if (mutualGuildsForMessageRequests.length > 0) {
@@ -64,13 +64,13 @@ export default function MessageRequestMutualServers(textVariant) {
           return React3(GuildIconDefault, obj, guild.id);
         })
     };
-    const GuildIconPile = tmp4(13544).GuildIconPile;
+    const GuildIconPile = tmp4(13546).GuildIconPile;
     tmp9 = closure_4(GuildIconPile, obj4);
   }
   items1 = [tmp9, ];
   const obj5 = { variant: str, color: "text-muted", lineClamp: 1, style: tmp3.label, children: combined };
   combined = formatResult;
-  const Text = tmp4(5708).Text;
+  const Text = tmp4(5710).Text;
   if (null != suffix) {
     const _HermesInternal = HermesInternal;
     combined = "" + formatResult + " \u00B7 " + suffix;
@@ -82,7 +82,7 @@ export default function MessageRequestMutualServers(textVariant) {
     tmp11Result = tmp7Result;
     if (mutualGuildsForMessageRequests.length > 0) {
       const obj6 = { accessibilityRole: "button", onPress, children: tmp7Result };
-      tmp11Result = tmp11(tmp4(6809).PressableOpacity, obj6);
+      tmp11Result = tmp11(tmp4(6811).PressableOpacity, obj6);
     }
   }
   return tmp11Result;

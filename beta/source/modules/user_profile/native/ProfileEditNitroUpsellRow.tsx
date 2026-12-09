@@ -1,15 +1,15 @@
-// Module ID: 16443
-// Function ID: 16444
+// Module ID: 16445
+// Function ID: 16446
 // Name: ProfileEditNitroUpsellRow
-// Dependencies: [19, 1071, 1391, 21, 7610, 9920, 1258, 9954, 9957, 6800, 16442, 2]
+// Dependencies: [19, 1071, 1391, 21, 7612, 9922, 1258, 9956, 9959, 6802, 16444, 2]
 // Exports: default
 
-// Module 16443 (ProfileEditNitroUpsellRow)
+// Module 16445 (ProfileEditNitroUpsellRow)
 import Fragment from "Fragment" /* 21 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 9954 */;
-import EntitlementFeatureNames from "EntitlementFeatureNames" /* 9957 */;
+import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 9956 */;
+import EntitlementFeatureNames from "EntitlementFeatureNames" /* 9959 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

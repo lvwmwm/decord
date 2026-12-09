@@ -1,13 +1,13 @@
-// Module ID: 9588
-// Function ID: 9589
+// Module ID: 9590
+// Function ID: 9591
 // Name: shop_nagbar
-// Dependencies: [32, 1198, 9568, 9567, 9566, 1228, 2]
+// Dependencies: [32, 1198, 9570, 9569, 9568, 1228, 2]
 
-// Module 9588 (shop_nagbar)
+// Module 9590 (shop_nagbar)
 import _mod1198 from "module_1198" /* 1198 */;
 import wrappers from "wrappers" /* 1228 */;
-import localized_string from "localized_string" /* 9566 */;
-import help_article from "help_article" /* 9567 */;
+import localized_string from "localized_string" /* 9568 */;
+import help_article from "help_article" /* 9569 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

@@ -1,15 +1,15 @@
-// Module ID: 5419
-// Function ID: 5420
+// Module ID: 5421
+// Function ID: 5422
 // Name: BaseConnectionEvent
-// Dependencies: [5398, 5420, 5491, 2, 5432, 5428]
+// Dependencies: [5400, 5422, 5493, 2, 5434, 5430]
 // Exports: determineMediaEngine, initializeMediaEngine
 
-// Module 5419 (BaseConnectionEvent)
-import MediaEngineNative from "MediaEngineNative" /* 5420 */;
-import MediaEngineEvent from "MediaEngineEvent" /* 5428 */;
-import BaseConnection from "BaseConnection" /* 5432 */;
-import MediaEngineDummy from "MediaEngineDummy" /* 5491 */;
-import Constants from "Constants" /* 5398 */;
+// Module 5421 (BaseConnectionEvent)
+import MediaEngineNative from "MediaEngineNative" /* 5422 */;
+import MediaEngineEvent from "MediaEngineEvent" /* 5430 */;
+import BaseConnection from "BaseConnection" /* 5434 */;
+import MediaEngineDummy from "MediaEngineDummy" /* 5493 */;
+import Constants from "Constants" /* 5400 */;
 import size from "module_2" /* 2 */;
 
 const MediaEngineImplementations = Constants.MediaEngineImplementations;

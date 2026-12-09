@@ -1,20 +1,20 @@
-// Module ID: 20371
-// Function ID: 20372
+// Module ID: 20380
+// Function ID: 20381
 // Name: editorUtils
-// Dependencies: [32, 20372, 10585, 1287, 5861, 2]
+// Dependencies: [32, 20381, 10587, 1287, 5863, 2]
 // Exports: createDefaultDraftWidgets, filterCatalogWidgetsAtMaxInstances, getWidgetSaveError, isDraftWidgetId, toWidgetConfigUpdateRequest
 
-// Module 20371 (editorUtils)
+// Module 20380 (editorUtils)
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import GuildSpaceTypes from "GuildSpaceTypes" /* 10585 */;
-import guildSpaceWidgetLayout from "guildSpaceWidgetLayout" /* 20372 */;
+import GuildSpaceTypes from "GuildSpaceTypes" /* 10587 */;
+import guildSpaceWidgetLayout from "guildSpaceWidgetLayout" /* 20381 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
 let map, set;
 
 let tmp;
-const V6OrEarlierAPIError = tmp(5861);
+const V6OrEarlierAPIError = tmp(5863);
 function createDraftWidget(type, name, locked) {
   const obj = { id: "" + c3 + +closure_4, position: { column: guildSpaceWidgetLayout.LEFT_COLUMN, order: 0 }, requires_hydration: false, default_title: name, locked };
   closure_4 = tmp + 1;

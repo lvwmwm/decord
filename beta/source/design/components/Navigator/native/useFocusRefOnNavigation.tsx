@@ -1,10 +1,10 @@
-// Module ID: 15429
-// Function ID: 15430
+// Module ID: 15431
+// Function ID: 15432
 // Name: useFocusRefOnNavigation
-// Dependencies: [19, 1506, 7351, 2]
+// Dependencies: [19, 1506, 7353, 2]
 // Exports: default
 
-// Module 15429 (useFocusRefOnNavigation)
+// Module 15431 (useFocusRefOnNavigation)
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

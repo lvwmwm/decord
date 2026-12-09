@@ -1,23 +1,23 @@
-// Module ID: 8751
-// Function ID: 8752
+// Module ID: 8753
+// Function ID: 8754
 // Name: BundleSampleV2
-// Dependencies: [19, 17, 8752, 21, 5904, 5186, 575, 38, 2117, 2114, 8753, 8763, 8770, 1188, 2]
+// Dependencies: [19, 17, 8754, 21, 5906, 5188, 575, 38, 2117, 2114, 8755, 8765, 8772, 1188, 2]
 // Exports: default
 
-// Module 8751 (BundleSampleV2)
+// Module 8753 (BundleSampleV2)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import utils from "utils" /* 2114 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 8752 */;
-import ProfileEffectSampleV2Default from "ProfileEffectSampleV2" /* 8753 */;
-import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 8763 */;
-import NameplateDummyUserPreview2 from "NameplateDummyUserPreview" /* 8770 */;
+import FastImageDefault from "FastImage" /* 5906 */;
+import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 8754 */;
+import ProfileEffectSampleV2Default from "ProfileEffectSampleV2" /* 8755 */;
+import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 8765 */;
+import NameplateDummyUserPreview2 from "NameplateDummyUserPreview" /* 8772 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 let StyleSheet;

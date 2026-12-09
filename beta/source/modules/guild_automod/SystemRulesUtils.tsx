@@ -1,10 +1,10 @@
-// Module ID: 20381
-// Function ID: 20382
+// Module ID: 20390
+// Function ID: 20391
 // Name: SystemRulesUtils
 // Dependencies: [2]
 // Exports: isDefaultRuleId
 
-// Module 20381 (SystemRulesUtils)
+// Module 20390 (SystemRulesUtils)
 import size from "module_2" /* 2 */;
 
 const set = new Set(["1030554520465440818"]);

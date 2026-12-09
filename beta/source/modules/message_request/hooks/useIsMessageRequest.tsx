@@ -1,12 +1,12 @@
-// Module ID: 11627
-// Function ID: 11628
+// Module ID: 11629
+// Function ID: 11630
 // Name: useIsMessageRequest
-// Dependencies: [5377, 5378, 504, 2]
+// Dependencies: [5379, 5380, 504, 2]
 // Exports: useIsEitherTypeOfMessageRequest, useIsMessageRequest
 
-// Module 11627 (useIsMessageRequest)
-import MessageRequestStore from "MessageRequestStore" /* 5377 */;
-import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5378 */;
+// Module 11629 (useIsMessageRequest)
+import MessageRequestStore from "MessageRequestStore" /* 5379 */;
+import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5380 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

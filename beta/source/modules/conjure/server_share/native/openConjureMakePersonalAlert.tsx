@@ -1,11 +1,11 @@
-// Module ID: 19264
-// Function ID: 19265
+// Module ID: 19273
+// Function ID: 19274
 // Name: openConjureMakePersonalAlert
-// Dependencies: [5, 19, 21, 19265, 5617, 5899, 5634, 1113, 4338, 5707, 19266, 5708, 5630, 2]
+// Dependencies: [5, 19, 21, 19274, 5619, 5901, 5636, 1113, 4340, 5709, 19275, 5710, 5632, 2]
 // Exports: default
 
-// Module 19264 (openConjureMakePersonalAlert)
-import useAlertStore from "useAlertStore" /* 5630 */;
+// Module 19273 (openConjureMakePersonalAlert)
+import useAlertStore from "useAlertStore" /* 5632 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -98,41 +98,41 @@ function ConjureMakePersonalAlert(project) {
     return obj(...arguments);
   };
   const tmp = obj;
-  const tmp3 = obj(19265)(project.project);
+  const tmp3 = obj(19274)(project.project);
   _require = tmp3;
   ({ keptChannels, error } = tmp3);
   const tmp4 = closure_4;
   ({ appName, rows } = tmp3);
-  obj = { title: intl.formatToPlainString(obj(4338).cAxBIL, { app: appName }), extraContent: tmp6(Stack, { spacing: 12, children: items }), actions: tmp6(closure_6, obj4) };
+  obj = { title: intl.formatToPlainString(obj(4340).cAxBIL, { app: appName }), extraContent: tmp6(Stack, { spacing: 12, children: items }), actions: tmp6(closure_6, obj4) };
   const AlertModal = require("AlertModal").AlertModal;
   intl = require("intl").intl;
   Stack = require("Stack/Stack").Stack;
-  items = [closure_4(obj(19266), { rows }), , ];
+  items = [closure_4(obj(19275), { rows }), , ];
   let tmp4Result = null;
   if (null != keptChannels) {
     let obj2 = { variant: "body-sm/normal", color: "text-muted", children: keptChannels };
-    tmp4Result = tmp4(tmp5(5708).Text, obj2);
+    tmp4Result = tmp4(tmp5(5710).Text, obj2);
   }
   items[1] = tmp4Result;
   let tmp4Result2 = null;
   if (null != error) {
     let obj3 = { variant: "body-sm/medium", color: "text-feedback-critical", accessibilityRole: "alert", children: error };
-    tmp4Result2 = tmp4(tmp5(5708).Text, obj3);
+    tmp4Result2 = tmp4(tmp5(5710).Text, obj3);
   }
   items[2] = tmp4Result2;
   obj4 = { children: items1 };
   let obj5 = {
     variant: "destructive",
-    text: intl2.string(tmp(4338).ErhKil),
+    text: intl2.string(tmp(4340).ErhKil),
     onPress: function submit() {
       return obj(...arguments);
     }
   };
-  const AlertActionButton = tmp5(5634).AlertActionButton;
+  const AlertActionButton = tmp5(5636).AlertActionButton;
   intl2 = tmp5(1113).intl;
   items1 = [tmp4(AlertActionButton, obj5), ];
   let obj6 = { variant: "secondary", text: intl3.string(tmp5(1113).t["ETE/oC"]) };
-  const AlertActionButton2 = tmp5(5634).AlertActionButton;
+  const AlertActionButton2 = tmp5(5636).AlertActionButton;
   intl3 = tmp5(1113).intl;
   items1[1] = tmp4(AlertActionButton2, obj6);
   return tmp4(AlertModal, obj);

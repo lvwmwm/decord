@@ -1,13 +1,13 @@
-// Module ID: 8014
-// Function ID: 8015
+// Module ID: 8016
+// Function ID: 8017
 // Name: AppStoreAgeSignalSupport
-// Dependencies: [1630, 5143, 1381, 2]
+// Dependencies: [1630, 5145, 1381, 2]
 // Exports: isAppStoreAgeSignalSupported
 
-// Module 8014 (AppStoreAgeSignalSupport)
+// Module 8016 (AppStoreAgeSignalSupport)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
-import DeviceUtils from "DeviceUtils" /* 5143 */;
+import DeviceUtils from "DeviceUtils" /* 5145 */;
 import size from "module_2" /* 2 */;
 
 let c2 = 26;

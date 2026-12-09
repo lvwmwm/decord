@@ -1,20 +1,20 @@
-// Module ID: 14078
-// Function ID: 14079
+// Module ID: 14080
+// Function ID: 14081
 // Name: PremiumGroupEducationActionSheet
-// Dependencies: [17, 2193, 21, 5186, 575, 7596, 6917, 5708, 1113, 3754, 2]
+// Dependencies: [17, 2193, 21, 5188, 575, 7598, 6919, 5710, 1113, 3756, 2]
 // Exports: default
 
-// Module 14078 (PremiumGroupEducationActionSheet)
+// Module 14080 (PremiumGroupEducationActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import PremiumGroupConstants from "PremiumGroupConstants" /* 2193 */;
-import _modDef3754 from "module_3754" /* 3754 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 6917 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7596 */;
+import _modDef3756 from "module_3756" /* 3756 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 6919 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7598 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -46,7 +46,7 @@ export default function PremiumGroupEducationActionSheet(aboutText) {
   const obj5 = { style: tmp.aboutTextContainer, children: hasOwnProperty(Text_Text.Text, { variant: "body-sm/medium", color: "text-overlay-light", children: aboutText }) };
   items[1] = hasOwnProperty(View, obj5);
   items1 = [metroRequire(View, obj3), ];
-  const obj6 = { variant: "body-sm/medium", color: "text-overlay-light", style: tmp.helpdeskText, children: intl.format(_modDef3754.ah1Ecm, obj7) };
+  const obj6 = { variant: "body-sm/medium", color: "text-overlay-light", style: tmp.helpdeskText, children: intl.format(_modDef3756.ah1Ecm, obj7) };
   const Text = Text_Text.Text;
   intl = intl2.intl;
   obj7 = { helpCenterLink: HELP_CENTER_LINK };

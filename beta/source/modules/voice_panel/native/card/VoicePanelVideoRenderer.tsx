@@ -1,22 +1,22 @@
-// Module ID: 19938
-// Function ID: 19939
+// Module ID: 19947
+// Function ID: 19948
 // Name: VoicePanelVideoRenderer
-// Dependencies: [32, 19, 17, 11585, 11583, 19837, 11586, 21, 1658, 14185, 5186, 11584, 5719, 9879, 1711, 5619, 6967, 5520, 11595, 14180, 14178, 19896, 11589, 19834, 5504, 5699, 575, 5734, 14182, 2]
+// Dependencies: [32, 19, 17, 11587, 11585, 19846, 11588, 21, 1658, 14187, 5188, 11586, 5721, 9881, 1711, 5621, 6969, 5522, 11597, 14182, 14180, 19905, 11591, 19843, 5506, 5701, 575, 5736, 14184, 2]
 
-// Module 19938 (VoicePanelVideoRenderer)
+// Module 19947 (VoicePanelVideoRenderer)
 import react_native from "react-native" /* 17 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11583 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11586 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11589 */;
-import DCDVideoRendererDefault from "DCDVideoRenderer" /* 14185 */;
-import VideoActionCreators from "VideoActionCreators" /* 19834 */;
-import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 19837 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11585 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 11588 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11591 */;
+import DCDVideoRendererDefault from "DCDVideoRenderer" /* 14187 */;
+import VideoActionCreators from "VideoActionCreators" /* 19843 */;
+import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 19846 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11585 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11587 */;
 import Fragment from "Fragment" /* 21 */;
 import module_1658 from "module_1658" /* 1658 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, diff2, diff3, failResult, set, set2, set2Result, set3, set3Result, timestamp, value1;

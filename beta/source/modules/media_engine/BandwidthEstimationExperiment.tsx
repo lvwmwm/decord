@@ -1,10 +1,10 @@
-// Module ID: 5603
-// Function ID: 5604
+// Module ID: 5605
+// Function ID: 5606
 // Name: BandwidthEstimationExperiment
-// Dependencies: [5604, 2]
+// Dependencies: [5606, 2]
 
-// Module 5603 (BandwidthEstimationExperiment)
-import createExperiment from "module_5604" /* 5604 */;
+// Module 5605 (BandwidthEstimationExperiment)
+import createExperiment from "module_5606" /* 5606 */;
 import size from "module_2" /* 2 */;
 
 let items;

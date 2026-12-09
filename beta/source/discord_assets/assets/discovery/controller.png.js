@@ -1,8 +1,8 @@
-// Module ID: 19559
-// Function ID: 19560
+// Module ID: 19568
+// Function ID: 19569
 // Dependencies: [2]
 
-// Module 19559
+// Module 19568
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/discovery/controller.png.js");

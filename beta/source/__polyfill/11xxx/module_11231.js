@@ -1,88 +1,133 @@
 // Module ID: 11231
 // Function ID: 11232
-// Dependencies: [41, 42, 93, 95, 98, 11186, 11232, 11213, 11193]
+// Dependencies: [11184, 11191, 11193, 11217, 11229, 11232, 11233, 11235, 11236, 11237, 11238, 11239, 11240, 11241, 11242, 11224]
+// Exports: createCasualConfiguration, parse, parseDate
 
 // Module 11231
-import repeatedTimeunitPattern from "repeatedTimeunitPattern" /* 11186 */;
-import AbstractParserWithWordBoundaryChecking from "AbstractParserWithWordBoundaryChecking" /* 11193 */;
+import _mod11217 from "module_11217" /* 11217 */;
+import includeCommonConfiguration2 from "includeCommonConfiguration" /* 11224 */;
+import _mod11229 from "module_11229" /* 11229 */;
 import _mod11232 from "module_11232" /* 11232 */;
-import _classCallCheck from "_classCallCheck" /* 41 */;
-import _createClass from "_createClass" /* 42 */;
-import c3 from "_possibleConstructorReturn" /* 93 */;
-import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
-import _inherits from "_inherits" /* 98 */;
+import _mod11233 from "module_11233" /* 11233 */;
+import _mod11235 from "module_11235" /* 11235 */;
+import _mod11236 from "module_11236" /* 11236 */;
+import _mod11237 from "module_11237" /* 11237 */;
+import _mod11238 from "module_11238" /* 11238 */;
+import _mod11239 from "module_11239" /* 11239 */;
+import _mod11240 from "module_11240" /* 11240 */;
+import _mod11241 from "module_11241" /* 11241 */;
+import _mod11242 from "module_11242" /* 11242 */;
+import { Chrono } from "module_11184" /* 11184 */;
 
-let tmp2;
-const _mod11213 = tmp2(11213);
-function _isNativeReflectConstruct() {
-  try {
-    const _Boolean = Boolean;
-    const _Reflect = Reflect;
-    const _Boolean2 = Boolean;
-    let closure_0 = !valueOf.call(Reflect.construct(Boolean, [], () => {
+const require = globalThis.__r;
 
-    }));
-    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
-      return closure_0;
-    };
-    return _isNativeReflectConstruct();
-  } catch (err) {
+function createConfiguration(flag, arg1) {
+  let items;
+  let items1;
+  if (flag === undefined) {
+    flag = true;
   }
+  let flag2 = arg1;
+  if (arg1 === undefined) {
+    flag2 = true;
+  }
+  const obj = { parsers: items, refiners: items1 };
+  const includeCommonConfiguration = includeCommonConfiguration2.includeCommonConfiguration;
+  items = [new module_11229.default(), , , , , , ];
+  new module_11229.default();
+  items[1] = new module_11217.default(flag2);
+  new module_11217.default(flag2);
+  items[2] = new module_11232.default();
+  new module_11232.default();
+  items[3] = new module_11235.default();
+  new module_11235.default();
+  items[4] = new module_11240.default();
+  new module_11240.default();
+  items[5] = new module_11233.default();
+  new module_11233.default();
+  items[6] = new module_11242.default();
+  new module_11242.default();
+  items1 = [new module_11236.default(), ];
+  new module_11236.default();
+  items1[1] = new module_11237.default();
+  new module_11237.default();
+  return includeCommonConfiguration(obj, flag);
 }
-const regExp = new RegExp("(?:(?:\\,|\\(|\\\uFF08)\\s*)?(?:a[mn]\\s*?)?(?:(diese[mn]|letzte[mn]|n(?:\u00E4|ae)chste[mn])\\s*)?(" + repeatedTimeunitPattern.matchAnyPattern(_mod11232.WEEKDAY_DICTIONARY) + ")(?:\\s*(?:\\,|\\)|\\\uFF09))?(?:\\s*(diese|letzte|n(?:\u00E4|ae)chste)\\s*woche)?(?=\\W|$)", "i");
-class DEWeekdayParser {
-  constructor() {
-    let constructResult;
-    const self = this;
-    _classCallCheck(this, DEWeekdayParser);
-    const obj = _getPrototypeOf(DEWeekdayParser);
-    const tmp2 = _getPrototypeOf;
-    const tmp3 = c3;
-    if (_isNativeReflectConstruct()) {
-      const _Reflect = Reflect;
-      constructResult = Reflect.construct(obj, arguments, tmp2(self).constructor);
-    } else {
-      constructResult = obj(...arguments);
-    }
-    return tmp3(self, constructResult);
+const fn = this && this.__importDefault || ((__esModule) => {
+  let tmp2;
+  const tmp = __esModule;
+  if (!tmp) {
+    tmp2 = { default: __esModule };
+    const obj = { default: __esModule };
+  } else {
+    tmp2 = __esModule;
   }
+  return tmp2;
+});
+function createCasualConfiguration() {
+  let flag = arg0;
+  if (arg0 === undefined) {
+    flag = true;
+  }
+  const tmp = createConfiguration(false, flag);
+  const parsers = tmp.parsers;
+  const unshift = parsers.unshift;
+  const _default = new module_11239.default();
+  unshift(_default);
+  const parsers1 = tmp.parsers;
+  const unshift2 = parsers1.unshift;
+  const _default1 = new module_11238.default();
+  unshift2(_default1);
+  const parsers2 = tmp.parsers;
+  const unshift3 = parsers2.unshift;
+  const _default2 = new module_11241.default();
+  unshift3(_default2);
+  return tmp;
 }
-_inherits(DEWeekdayParser, AbstractParserWithWordBoundaryChecking.AbstractParserWithWordBoundaryChecking);
-const entry = {
-  key: "innerPattern",
-  value: function innerPattern() {
-    return regExp;
-  }
-};
-const items = [
-  entry,
-  {
-    key: "innerExtract",
-    value: function innerExtract(reference, arg1) {
-      const str = arg1[2];
-      const formatted = str.toLowerCase();
-      let str2 = arg1[1];
-      const tmp4 = _mod11232.WEEKDAY_DICTIONARY[formatted];
-      if (!str2) {
-        str2 = arg1[3];
-      }
-      if (!str2) {
-        str2 = "";
-      }
-      const str3 = str2.toLowerCase();
-      let str4 = "last";
-      if (!str3.match(/letzte/)) {
-        str4 = "next";
-        if (!str3.match(/chste/)) {
-          str4 = null;
-          if (str3.match(/diese/)) {
-            str4 = "this";
-          }
-        }
-      }
-      return _mod11213.createParsingComponentsAtWeekday(reference.reference, tmp4, str4);
-    }
-  }
-];
+const module_11217 = fn(_mod11217);
+const module_11229 = fn(_mod11229);
+const module_11232 = fn(_mod11232);
+const module_11233 = fn(_mod11233);
+const module_11235 = fn(_mod11235);
+const module_11236 = fn(_mod11236);
+const module_11237 = fn(_mod11237);
+const module_11238 = fn(_mod11238);
+const module_11239 = fn(_mod11239);
+const module_11240 = fn(_mod11240);
+const module_11241 = fn(_mod11241);
+const module_11242 = fn(_mod11242);
+const configuration = createConfiguration(false, true);
+let parsers = configuration.parsers;
+let unshift = parsers.unshift;
+let _default = new module_11239.default();
+unshift(_default);
+let parsers1 = configuration.parsers;
+let unshift2 = parsers1.unshift;
+let _default1 = new module_11238.default();
+unshift2(_default1);
+let parsers2 = configuration.parsers;
+let unshift3 = parsers2.unshift;
+let _default2 = new module_11241.default();
+unshift3(_default2);
+const chrono = new Chrono(configuration);
+const chrono1 = new require("module_11184").Chrono(createConfiguration(true));
+const Chrono_export = require("module_11184").Chrono;
 
-export default _createClass(DEWeekdayParser, items);
+export function parse(arg0, arg1, arg2) {
+  const casual = exports.casual;
+  return casual.parse(arg0, arg1, arg2);
+}
+export function parseDate(arg0, arg1, arg2) {
+  const casual = exports.casual;
+  return casual.parseDate(arg0, arg1, arg2);
+}
+export { createCasualConfiguration };
+export { createConfiguration };
+export { Chrono_export as Chrono };
+export const ParsingResult = require("ReferenceWithTimezone").ParsingResult;
+export const ParsingComponents = require("ReferenceWithTimezone").ParsingComponents;
+export const ReferenceWithTimezone = require("ReferenceWithTimezone").ReferenceWithTimezone;
+export const Meridiem = require("Meridiem").Meridiem;
+export const Weekday = require("Meridiem").Weekday;
+export const casual = chrono;
+export const strict = chrono1;

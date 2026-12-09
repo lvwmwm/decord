@@ -1,10 +1,10 @@
-// Module ID: 5117
-// Function ID: 5118
+// Module ID: 5119
+// Function ID: 5120
 // Name: createFavoritesGuildChannelRecord
 // Dependencies: [1071, 2]
 // Exports: createFavoritesGuildChannelRecord
 
-// Module 5117 (createFavoritesGuildChannelRecord)
+// Module 5119 (createFavoritesGuildChannelRecord)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

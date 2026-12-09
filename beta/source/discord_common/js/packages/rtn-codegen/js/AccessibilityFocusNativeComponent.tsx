@@ -1,9 +1,9 @@
-// Module ID: 16010
-// Function ID: 16011
+// Module ID: 16012
+// Function ID: 16013
 // Name: AccessibilityFocusNativeComponent
 // Dependencies: [106, 65, 2]
 
-// Module 16010 (AccessibilityFocusNativeComponent)
+// Module 16012 (AccessibilityFocusNativeComponent)
 import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;

@@ -1,29 +1,29 @@
-// Module ID: 18636
-// Function ID: 18637
+// Module ID: 18642
+// Function ID: 18643
 // Name: VoicePanelDock
-// Dependencies: [19, 17, 5035, 11585, 11609, 11610, 21, 5186, 575, 18637, 1658, 9989, 1113, 9990, 5619, 11584, 504, 1647, 1381, 12908, 1633, 11617, 1711, 5504, 11589, 6967, 5734, 18635, 18660, 18666, 2]
+// Dependencies: [19, 17, 5037, 11587, 11611, 11612, 21, 5188, 575, 18643, 1658, 9991, 1113, 9992, 5621, 11586, 504, 1647, 1381, 12910, 1633, 11619, 1711, 5506, 11591, 6969, 5736, 18641, 18666, 18672, 2]
 
-// Module 18636 (VoicePanelDock)
+// Module 18642 (VoicePanelDock)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import _mod1711 from "module_1711" /* 1711 */;
-import HapticUtils from "HapticUtils" /* 5619 */;
-import timing_timing from "timing/timing" /* 5734 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6967 */;
-import ContextMenu from "ContextMenu" /* 9989 */;
-import ContextMenuConstants from "ContextMenuConstants" /* 9990 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11584 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11585 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11589 */;
-import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11617 */;
-import useVoicePanelDockContextMenuItemsDefault from "useVoicePanelDockContextMenuItems" /* 18637 */;
+import HapticUtils from "HapticUtils" /* 5621 */;
+import timing_timing from "timing/timing" /* 5736 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6969 */;
+import ContextMenu from "ContextMenu" /* 9991 */;
+import ContextMenuConstants from "ContextMenuConstants" /* 9992 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11586 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11587 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11591 */;
+import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 11619 */;
+import useVoicePanelDockContextMenuItemsDefault from "useVoicePanelDockContextMenuItems" /* 18643 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11609 */;
-import GestureConstants from "GestureConstants" /* 11610 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11611 */;
+import GestureConstants from "GestureConstants" /* 11612 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

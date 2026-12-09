@@ -1,9 +1,9 @@
-// Module ID: 7938
-// Function ID: 7939
+// Module ID: 7940
+// Function ID: 7941
 // Name: GuildInviteFlags
 // Dependencies: [2]
 
-// Module 7938 (GuildInviteFlags)
+// Module 7940 (GuildInviteFlags)
 import size from "module_2" /* 2 */;
 
 const obj = { ALL: new Set([1, 2, 4, 16]) };

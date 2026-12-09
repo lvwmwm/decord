@@ -1,16 +1,16 @@
-// Module ID: 15501
-// Function ID: 15502
+// Module ID: 15503
+// Function ID: 15504
 // Name: NotifSettingsProtoStore
-// Dependencies: [1233, 502, 1081, 15502, 15504, 1235, 504, 572, 2]
+// Dependencies: [1233, 502, 1081, 15504, 15506, 1235, 504, 572, 2]
 // Exports: createPendingEdit
 
-// Module 15501 (NotifSettingsProtoStore)
+// Module 15503 (NotifSettingsProtoStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import user_settings_UserSettingsUtils from "user_settings/UserSettingsUtils" /* 1235 */;
-import notification_settings from "notification_settings" /* 15502 */;
-import EffectiveNotifSettings from "EffectiveNotifSettings" /* 15504 */;
+import notification_settings from "notification_settings" /* 15504 */;
+import EffectiveNotifSettings from "EffectiveNotifSettings" /* 15506 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
@@ -138,7 +138,7 @@ function acceptEffectiveSettings(effectiveSettings) {
                   num4 = 0;
                 }
                 tmp19 = obj2;
-                tmp12Result = tmp12(15504);
+                tmp12Result = tmp12(15506);
               }
             }
             tmp16 = tmp19;
@@ -188,7 +188,7 @@ class NotifSettingsProtoStore extends PersistedStore {
       const b64ToProto = user_settings_UserSettingsUtils.b64ToProto;
       let proto = effectiveSettings.proto;
       user_settings_UserSettingsUtils;
-      const DeclarativeSettings = tmp9(15502).DeclarativeSettings;
+      const DeclarativeSettings = tmp9(15504).DeclarativeSettings;
       if (proto == null) {
         proto = null;
       }
@@ -199,7 +199,7 @@ class NotifSettingsProtoStore extends PersistedStore {
       const b64ToProto2 = user_settings_UserSettingsUtils.b64ToProto;
       let protoToSave = effectiveSettings.protoToSave;
       user_settings_UserSettingsUtils;
-      const DeclarativeSettings2 = tmp9(15502).DeclarativeSettings;
+      const DeclarativeSettings2 = tmp9(15504).DeclarativeSettings;
       if (protoToSave == null) {
         protoToSave = null;
       }
@@ -235,9 +235,9 @@ class NotifSettingsProtoStore extends PersistedStore {
       if (null != _undefined3) {
         let partialSettings;
         if (null != _undefined4) {
-          const DeclarativeSettings = tmp(15502).DeclarativeSettings;
+          const DeclarativeSettings = tmp(15504).DeclarativeSettings;
           const cloneResult = DeclarativeSettings.clone(_undefined3.partialSettings);
-          const DeclarativeSettings2 = tmp(15502).DeclarativeSettings;
+          const DeclarativeSettings2 = tmp(15504).DeclarativeSettings;
           DeclarativeSettings2.mergePartial(cloneResult, _undefined4.partialSettings);
           partialSettings = cloneResult;
         }
@@ -747,7 +747,7 @@ let obj = {
                     }
                     const tmp17 = snapshot === _undefined && null != _undefined3;
                     if (tmp17) {
-                      const tmp24Result = tmp24(15504);
+                      const tmp24Result = tmp24(15506);
                       const result1 = tmp24Result.legacySourceFingerprint(_undefined, tmp27.settings, _undefined3.partialSettings.values);
                       _undefined2.fingerprint = result1;
                     }

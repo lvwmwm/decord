@@ -1,13 +1,13 @@
-// Module ID: 10052
-// Function ID: 10053
+// Module ID: 10054
+// Function ID: 10055
 // Name: PremiumFeatureUtils
-// Dependencies: [1390, 1071, 1391, 2113, 6518, 10053, 2]
+// Dependencies: [1390, 1071, 1391, 2113, 6520, 10055, 2]
 // Exports: getUserMaxFileSize
 
-// Module 10052 (PremiumFeatureUtils)
+// Module 10054 (PremiumFeatureUtils)
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2113 */;
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6518 */;
-import EclairExperiment from "EclairExperiment" /* 10053 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6520 */;
+import EclairExperiment from "EclairExperiment" /* 10055 */;
 import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1390 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;

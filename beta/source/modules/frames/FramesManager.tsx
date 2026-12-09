@@ -1,17 +1,17 @@
-// Module ID: 16387
-// Function ID: 16388
+// Module ID: 16389
+// Function ID: 16390
 // Name: FramesManager
-// Dependencies: [5039, 5381, 1071, 7563, 16288, 7785, 5383, 16388, 1258, 2]
+// Dependencies: [5041, 5383, 1071, 7565, 16290, 7787, 5385, 16390, 1258, 2]
 
-// Module 16387 (FramesManager)
-import ChannelRecord from "ChannelRecord" /* 5039 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5383 */;
-import leaveFrame from "leaveFrame" /* 7785 */;
-import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16288 */;
-import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 16388 */;
-import FramesStore from "FramesStore" /* 5381 */;
+// Module 16389 (FramesManager)
+import ChannelRecord from "ChannelRecord" /* 5041 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5385 */;
+import leaveFrame from "leaveFrame" /* 7787 */;
+import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16290 */;
+import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 16390 */;
+import FramesStore from "FramesStore" /* 5383 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

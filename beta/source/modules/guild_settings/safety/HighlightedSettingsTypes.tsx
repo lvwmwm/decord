@@ -1,9 +1,9 @@
-// Module ID: 16763
-// Function ID: 16764
+// Module ID: 16765
+// Function ID: 16766
 // Name: HighlightedSettingsTypes
 // Dependencies: [2]
 
-// Module 16763 (HighlightedSettingsTypes)
+// Module 16765 (HighlightedSettingsTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_settings/safety/HighlightedSettingsTypes.tsx");

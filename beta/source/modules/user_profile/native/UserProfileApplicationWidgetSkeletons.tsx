@@ -1,16 +1,16 @@
-// Module ID: 14977
-// Function ID: 14978
+// Module ID: 14979
+// Function ID: 14980
 // Name: UserProfileApplicationWidgetSkeletons
-// Dependencies: [19, 17, 21, 5186, 575, 5708, 2]
+// Dependencies: [19, 17, 21, 5188, 575, 5710, 2]
 // Exports: ImageSkeleton, TextSkeleton
 
-// Module 14977 (UserProfileApplicationWidgetSkeletons)
+// Module 14979 (UserProfileApplicationWidgetSkeletons)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5708 */;
+import Text_Text from "Text/Text" /* 5710 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 const View = react_native.View;

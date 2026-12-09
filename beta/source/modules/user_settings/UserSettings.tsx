@@ -1,25 +1,25 @@
-// Module ID: 5011
-// Function ID: 5012
+// Module ID: 5013
+// Function ID: 5014
 // Name: UserSettings
-// Dependencies: [5012, 1081, 5013, 1071, 5014, 5015, 1228, 1197, 558, 9036, 12, 504, 5847, 8271, 1238, 2]
+// Dependencies: [5014, 1081, 5015, 1071, 5016, 5017, 1228, 1197, 558, 9038, 12, 504, 5849, 8273, 1238, 2]
 // Exports: explicitContentFromProto, explicitContentToProto, goreContentFromProto, goreContentToProto
 
-// Module 5011 (UserSettings)
+// Module 5013 (UserSettings)
 import _mod12 from "module_12" /* 12 */;
 import get_initialized from "get initialized" /* 504 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import wrappers from "wrappers" /* 1228 */;
 import GuildThemeSourcePreferenceUtils from "GuildThemeSourcePreferenceUtils" /* 1238 */;
-import StickersConstants from "StickersConstants" /* 5014 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5847 */;
-import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8271 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9036 */;
-import UserSettingsOverridesStore from "UserSettingsOverridesStore" /* 5012 */;
+import StickersConstants from "StickersConstants" /* 5016 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5849 */;
+import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8273 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9038 */;
+import UserSettingsOverridesStore from "UserSettingsOverridesStore" /* 5014 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import DMSafetyConstants from "DMSafetyConstants" /* 5013 */;
+import DMSafetyConstants from "DMSafetyConstants" /* 5015 */;
 import Constants from "Constants" /* 1071 */;
-import UserSettingDefinitions_mod from "UserSettingDefinitions" /* 5015 */;
+import UserSettingDefinitions_mod from "UserSettingDefinitions" /* 5017 */;
 import "UserSettingDefinitions";
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 8836
-// Function ID: 8837
+// Module ID: 8838
+// Function ID: 8839
 // Name: UserProfilePerformanceAnalyticsExperiment
 // Dependencies: [1454, 2]
 // Exports: isUserProfilePerformanceAnalyticsEnabled
 
-// Module 8836 (UserProfilePerformanceAnalyticsExperiment)
+// Module 8838 (UserProfilePerformanceAnalyticsExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

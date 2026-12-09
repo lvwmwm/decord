@@ -1,14 +1,14 @@
-// Module ID: 17628
-// Function ID: 17629
+// Module ID: 17630
+// Function ID: 17631
 // Name: CacheActionCreators
-// Dependencies: [5, 5035, 9685, 572, 2]
+// Dependencies: [5, 5037, 9687, 572, 2]
 // Exports: clearCaches, writeCaches
 
-// Module 17628 (CacheActionCreators)
+// Module 17630 (CacheActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import CacheStore from "CacheStore" /* 9685 */;
+import CacheStore from "CacheStore" /* 9687 */;
 import size from "module_2" /* 2 */;
 
 let c3;

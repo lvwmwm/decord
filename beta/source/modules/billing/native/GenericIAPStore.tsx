@@ -1,13 +1,13 @@
-// Module ID: 9505
-// Function ID: 9506
+// Module ID: 9507
+// Function ID: 9508
 // Name: GenericIAPStore
-// Dependencies: [504, 12, 8545, 572, 2]
+// Dependencies: [504, 12, 8547, 572, 2]
 
-// Module 9505 (GenericIAPStore)
+// Module 9507 (GenericIAPStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ProductIds from "ProductIds" /* 8545 */;
+import ProductIds from "ProductIds" /* 8547 */;
 import size from "module_2" /* 2 */;
 
 let c3 = null;

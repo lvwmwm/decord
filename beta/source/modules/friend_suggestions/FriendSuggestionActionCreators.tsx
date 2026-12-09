@@ -1,9 +1,9 @@
-// Module ID: 9749
-// Function ID: 9750
+// Module ID: 9751
+// Function ID: 9752
 // Name: FriendSuggestionActionCreators
 // Dependencies: [5, 1071, 1287, 572, 2]
 
-// Module 9749 (FriendSuggestionActionCreators)
+// Module 9751 (FriendSuggestionActionCreators)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

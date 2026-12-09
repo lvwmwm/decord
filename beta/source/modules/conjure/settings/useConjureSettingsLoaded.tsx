@@ -1,11 +1,11 @@
-// Module ID: 19134
-// Function ID: 19135
+// Module ID: 19143
+// Function ID: 19144
 // Name: useConjureSettingsLoaded
-// Dependencies: [7813, 504, 2]
+// Dependencies: [7815, 504, 2]
 // Exports: default
 
-// Module 19134 (useConjureSettingsLoaded)
-import ConjureSettingsStore from "ConjureSettingsStore" /* 7813 */;
+// Module 19143 (useConjureSettingsLoaded)
+import ConjureSettingsStore from "ConjureSettingsStore" /* 7815 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

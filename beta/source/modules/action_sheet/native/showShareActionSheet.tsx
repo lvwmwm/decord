@@ -1,14 +1,14 @@
-// Module ID: 8938
-// Function ID: 8939
+// Module ID: 8940
+// Function ID: 8941
 // Name: showShareActionSheet
-// Dependencies: [17, 1361, 8939, 8940, 8943, 1244, 2]
+// Dependencies: [17, 1361, 8941, 8942, 8945, 1244, 2]
 // Exports: showShareActionSheet
 
-// Module 8938 (showShareActionSheet)
+// Module 8940 (showShareActionSheet)
 import react_native from "react-native" /* 17 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import react_nativeDefault from "react-native" /* 8939 */;
-import ShowShareActionSheetUtils from "ShowShareActionSheetUtils" /* 8940 */;
+import react_nativeDefault from "react-native" /* 8941 */;
+import ShowShareActionSheetUtils from "ShowShareActionSheetUtils" /* 8942 */;
 import PlatformUtils from "utils/PlatformUtils" /* 1361 */;
 import size from "module_2" /* 2 */;
 

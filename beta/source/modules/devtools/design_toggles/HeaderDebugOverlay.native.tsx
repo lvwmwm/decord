@@ -1,17 +1,17 @@
-// Module ID: 6829
-// Function ID: 6830
+// Module ID: 6831
+// Function ID: 6832
 // Name: HeaderDebugOverlay
-// Dependencies: [19, 17, 21, 5186, 575, 6830, 5708, 2]
+// Dependencies: [19, 17, 21, 5188, 575, 6832, 5710, 2]
 // Exports: default
 
-// Module 6829 (HeaderDebugOverlay)
+// Module 6831 (HeaderDebugOverlay)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import useDesignToggleDefault from "useDesignToggle" /* 6830 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import useDesignToggleDefault from "useDesignToggle" /* 6832 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

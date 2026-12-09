@@ -1,19 +1,19 @@
-// Module ID: 18223
-// Function ID: 18224
+// Module ID: 18225
+// Function ID: 18226
 // Name: HappeningNowCardPlaceholder
-// Dependencies: [19, 17, 17338, 21, 5186, 575, 1658, 1711, 5734, 17339, 2]
+// Dependencies: [19, 17, 17340, 21, 5188, 575, 1658, 1711, 5736, 17341, 2]
 // Exports: HappeningNowCardPlaceholder
 
-// Module 18223 (HappeningNowCardPlaceholder)
+// Module 18225 (HappeningNowCardPlaceholder)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import _mod1711 from "module_1711" /* 1711 */;
-import timing_timing from "timing/timing" /* 5734 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 17338 */;
+import timing_timing from "timing/timing" /* 5736 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 17340 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

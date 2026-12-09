@@ -1,35 +1,35 @@
-// Module ID: 19997
-// Function ID: 19998
+// Module ID: 20006
+// Function ID: 20007
 // Name: VoicePanelControls
-// Dependencies: [32, 19, 17, 5380, 11585, 11588, 11583, 1071, 21, 5186, 575, 1630, 19998, 9092, 11584, 1658, 19907, 5699, 6967, 1711, 18643, 11591, 13153, 5619, 5691, 12908, 9879, 19999, 19888, 20000, 5247, 20004, 20006, 6653, 20009, 5719, 18692, 20039, 18681, 1265, 20040, 20041, 1108, 1633, 1499, 12968, 11617, 20005, 12988, 20042, 19976, 20008, 20043, 2]
+// Dependencies: [32, 19, 17, 5382, 11587, 11590, 11585, 1071, 21, 5188, 575, 1630, 20007, 9094, 11586, 1658, 19916, 5701, 6969, 1711, 18649, 11593, 13155, 5621, 5693, 12910, 9881, 20008, 19897, 20009, 5249, 20013, 20015, 6655, 20018, 5721, 18701, 20048, 18690, 1265, 20049, 20050, 1108, 1633, 1499, 12970, 11619, 20014, 12990, 20051, 19985, 20017, 20052, 2]
 
-// Module 19997 (VoicePanelControls)
+// Module 20006 (VoicePanelControls)
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import native from "native" /* 5247 */;
-import spring_spring from "spring/spring" /* 5719 */;
-import useRefValueDefault from "useRefValue" /* 6653 */;
-import native2 from "native" /* 9092 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11584 */;
-import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 18643 */;
-import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 19888 */;
-import useControlsLockDefault from "useControlsLock" /* 19907 */;
-import useDrawerToggleDefault from "useDrawerToggle" /* 19998 */;
-import useConsoleConnectingInfoDefault from "useConsoleConnectingInfo" /* 20000 */;
-import VoicePanelFloatingCTAContainer from "VoicePanelFloatingCTAContainer" /* 20004 */;
-import VoicePanelConsoleStatus from "VoicePanelConsoleStatus" /* 20006 */;
-import useControlsButtonsDefault from "useControlsButtons" /* 20009 */;
+import native from "native" /* 5249 */;
+import spring_spring from "spring/spring" /* 5721 */;
+import useRefValueDefault from "useRefValue" /* 6655 */;
+import native2 from "native" /* 9094 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11586 */;
+import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 18649 */;
+import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 19897 */;
+import useControlsLockDefault from "useControlsLock" /* 19916 */;
+import useDrawerToggleDefault from "useDrawerToggle" /* 20007 */;
+import useConsoleConnectingInfoDefault from "useConsoleConnectingInfo" /* 20009 */;
+import VoicePanelFloatingCTAContainer from "VoicePanelFloatingCTAContainer" /* 20013 */;
+import VoicePanelConsoleStatus from "VoicePanelConsoleStatus" /* 20015 */;
+import useControlsButtonsDefault from "useControlsButtons" /* 20018 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5380 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11585 */;
-import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11588 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11583 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5382 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11587 */;
+import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11590 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11585 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -134,7 +134,7 @@ let closure_37 = react.memo(function FloatingBars(controlsSpecs) {
   const obj2 = { item: tmp11, renderItem: VoicePanelFloatingCTAContainer.renderVoicePanelFloatingCTA };
   items2[0] = closure_18(TransitionItem, obj2);
   let tmp12;
-  const TransitionItem2 = tmp(5247).TransitionItem;
+  const TransitionItem2 = tmp(5249).TransitionItem;
   if (isConnectingOrConnectedToConsole) {
     tmp12 = memo;
   }

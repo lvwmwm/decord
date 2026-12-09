@@ -1,11 +1,11 @@
-// Module ID: 16267
-// Function ID: 16268
+// Module ID: 16269
+// Function ID: 16270
 // Name: NativeRPCServerManager
-// Dependencies: [16268, 16283, 2]
+// Dependencies: [16270, 16285, 2]
 
-// Module 16267 (NativeRPCServerManager)
-import NativeRPCImplementationDefault from "NativeRPCImplementation" /* 16283 */;
-import RPCServerManager from "RPCServerManager" /* 16268 */;
+// Module 16269 (NativeRPCServerManager)
+import NativeRPCImplementationDefault from "NativeRPCImplementation" /* 16285 */;
+import RPCServerManager from "RPCServerManager" /* 16270 */;
 import size from "module_2" /* 2 */;
 
 const importDefaultResult1 = new RPCServerManager(NativeRPCImplementationDefault);

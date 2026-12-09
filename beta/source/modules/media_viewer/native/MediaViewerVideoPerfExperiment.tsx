@@ -1,9 +1,9 @@
-// Module ID: 8852
-// Function ID: 8853
+// Module ID: 8854
+// Function ID: 8855
 // Name: MediaViewerVideoPerfExperiment
 // Dependencies: [1454, 1381, 2]
 
-// Module 8852 (MediaViewerVideoPerfExperiment)
+// Module 8854 (MediaViewerVideoPerfExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;

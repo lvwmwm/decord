@@ -1,16 +1,16 @@
-// Module ID: 13842
-// Function ID: 13843
+// Module ID: 13844
+// Function ID: 13845
 // Name: OrbCheckoutAmountTag
-// Dependencies: [17, 21, 5186, 575, 8692, 5708, 1113, 2]
+// Dependencies: [17, 21, 5188, 575, 8694, 5710, 1113, 2]
 // Exports: default
 
-// Module 13842 (OrbCheckoutAmountTag)
+// Module 13844 (OrbCheckoutAmountTag)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import OrbsIcon from "OrbsIcon" /* 8692 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import OrbsIcon from "OrbsIcon" /* 8694 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let c3;

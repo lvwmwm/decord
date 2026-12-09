@@ -1,12 +1,12 @@
-// Module ID: 20116
-// Function ID: 20117
+// Module ID: 20125
+// Function ID: 20126
 // Name: ATTManager
-// Dependencies: [7563, 9681, 1244, 2]
+// Dependencies: [7565, 9683, 1244, 2]
 
-// Module 20116 (ATTManager)
+// Module 20125 (ATTManager)
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import AdUserActionCreators from "AdUserActionCreators" /* 9681 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
+import AdUserActionCreators from "AdUserActionCreators" /* 9683 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;
 import size from "module_2" /* 2 */;
 
 class ATTManager extends AutomaticLifecycleManager {

@@ -1,14 +1,14 @@
-// Module ID: 8721
-// Function ID: 8722
+// Module ID: 8723
+// Function ID: 8724
 // Name: WishlistStore
-// Dependencies: [8722, 1244, 7787, 504, 572, 2]
+// Dependencies: [8724, 1244, 7789, 504, 572, 2]
 
-// Module 8721 (WishlistStore)
+// Module 8723 (WishlistStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import UserProfileStore from "UserProfileStore" /* 7787 */;
-import WishlistRecord_mod from "WishlistRecord" /* 8722 */;
+import UserProfileStore from "UserProfileStore" /* 7789 */;
+import WishlistRecord_mod from "WishlistRecord" /* 8724 */;
 import size from "module_2" /* 2 */;
 
 let c3;

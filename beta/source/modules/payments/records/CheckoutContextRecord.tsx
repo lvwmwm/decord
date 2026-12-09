@@ -1,11 +1,11 @@
-// Module ID: 5974
-// Function ID: 5975
+// Module ID: 5976
+// Function ID: 5977
 // Name: CheckoutContextRecord
-// Dependencies: [32, 1409, 5975, 5976, 2]
+// Dependencies: [32, 1409, 5977, 5978, 2]
 
-// Module 5974 (CheckoutContextRecord)
-import _modDef5975 from "module_5975" /* 5975 */;
-import PriceUtils from "PriceUtils" /* 5976 */;
+// Module 5976 (CheckoutContextRecord)
+import _modDef5977 from "module_5977" /* 5977 */;
+import PriceUtils from "PriceUtils" /* 5978 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import Record from "Record" /* 1409 */;
 import size from "module_2" /* 2 */;
@@ -125,7 +125,7 @@ class AvailablePlanRecord extends Record {
     const total = this.total;
     const formatPrice = PriceUtils.formatPrice;
     PriceUtils;
-    const obj = new _modDef5975(total.amount);
+    const obj = new _modDef5977(total.amount);
     const dividedByResult = obj.dividedBy(10 ** total.exponent);
     return formatPrice(dividedByResult.toNumber(), total.currency, { convertToMajorUnits: false });
   }
@@ -133,7 +133,7 @@ class AvailablePlanRecord extends Record {
     const price = this.price;
     const formatPrice = PriceUtils.formatPrice;
     PriceUtils;
-    const obj = new _modDef5975(price.amount);
+    const obj = new _modDef5977(price.amount);
     const dividedByResult = obj.dividedBy(10 ** price.exponent);
     return formatPrice(dividedByResult.toNumber(), price.currency, { convertToMajorUnits: false });
   }
@@ -145,7 +145,7 @@ class AvailablePlanRecord extends Record {
       const self = this;
       const self2 = this;
       PriceUtils;
-      const obj = new _modDef5975(discounted_price.amount);
+      const obj = new _modDef5977(discounted_price.amount);
       const dividedByResult = obj.dividedBy(10 ** discounted_price.exponent);
       formatPriceResult = formatPrice(dividedByResult.toNumber(), discounted_price.currency, { convertToMajorUnits: false });
     }
@@ -166,7 +166,7 @@ class AvailablePlanRecord extends Record {
       const reduced = addOnPlans.reduce((acc, price) => acc + price.price.amount * price.quantity, 0);
       const self2 = this;
       const self3 = this;
-      const obj2 = new _modDef5975(reduced);
+      const obj2 = new _modDef5977(reduced);
       dividedByResult = obj2.dividedBy(10 ** exponent);
       return obj;
     }

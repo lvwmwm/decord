@@ -1,17 +1,17 @@
-// Module ID: 20560
-// Function ID: 20561
+// Module ID: 20569
+// Function ID: 20570
 // Name: GuildSettingsRoleItem
-// Dependencies: [5, 19, 17, 1071, 21, 5186, 575, 5708, 6677, 7641, 5616, 1113, 11862, 6580, 5740, 8039, 5924, 7659, 7657, 5735, 1257, 1089, 9159, 6800, 6757, 1188, 11031, 6763, 2]
+// Dependencies: [5, 19, 17, 1071, 21, 5188, 575, 5710, 6679, 7643, 5618, 1113, 11864, 6582, 5742, 8041, 5926, 7661, 7659, 5737, 1257, 1089, 9161, 6802, 6759, 1188, 11033, 6765, 2]
 
-// Module 20560 (GuildSettingsRoleItem)
+// Module 20569 (GuildSettingsRoleItem)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import Text_Text from "Text/Text" /* 5708 */;
+import Text_Text from "Text/Text" /* 5710 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

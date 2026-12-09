@@ -1,17 +1,17 @@
-// Module ID: 19114
-// Function ID: 19115
+// Module ID: 19123
+// Function ID: 19124
 // Name: ConjureTipGutterRow
-// Dependencies: [19, 17, 21, 5186, 19115, 5708, 575, 2]
+// Dependencies: [19, 17, 21, 5188, 19124, 5710, 575, 2]
 // Exports: default
 
-// Module 19114 (ConjureTipGutterRow)
+// Module 19123 (ConjureTipGutterRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 19115 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 19124 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;

@@ -1,16 +1,16 @@
-// Module ID: 19549
-// Function ID: 19550
+// Module ID: 19558
+// Function ID: 19559
 // Name: SpamRequestsScreen
-// Dependencies: [19, 5128, 1389, 8952, 1071, 21, 7610, 7637, 504, 19548, 5715, 1266, 5759, 10542, 2]
+// Dependencies: [19, 5130, 1389, 8954, 1071, 21, 7612, 7639, 504, 19557, 5717, 1266, 5761, 10544, 2]
 // Exports: default
 
-// Module 19549 (SpamRequestsScreen)
+// Module 19558 (SpamRequestsScreen)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5759 */;
-import UserRowConstants from "UserRowConstants" /* 8952 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5761 */;
+import UserRowConstants from "UserRowConstants" /* 8954 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5128 */;
+import RelationshipStore from "RelationshipStore" /* 5130 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

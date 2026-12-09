@@ -1,36 +1,36 @@
-// Module ID: 15729
-// Function ID: 15730
+// Module ID: 15731
+// Function ID: 15732
 // Name: UserProfileModeratorActions
-// Dependencies: [19, 6028, 5035, 5116, 5098, 5057, 5118, 5392, 1071, 5104, 21, 5186, 575, 6800, 8828, 5617, 10558, 504, 7717, 12399, 5043, 12400, 5804, 5797, 5795, 5123, 1113, 14316, 7945, 14318, 8183, 6769, 11562, 2124, 6580, 10674, 5755, 12401, 1407, 12020, 5105, 12424, 12405, 9250, 12551, 9246, 13444, 9041, 5911, 12426, 12428, 12430, 15730, 13548, 8209, 7660, 6891, 2]
+// Dependencies: [19, 6030, 5037, 5118, 5100, 5059, 5120, 5394, 1071, 5106, 21, 5188, 575, 6802, 8830, 5619, 10560, 504, 7719, 12401, 5045, 12402, 5806, 5799, 5797, 5125, 1113, 14318, 7947, 14320, 8185, 6771, 11564, 2124, 6582, 10676, 5757, 12403, 1407, 12022, 5107, 12426, 12407, 9252, 12553, 9248, 13446, 9043, 5913, 12428, 12430, 12432, 15732, 13550, 8211, 7662, 6893, 2]
 // Exports: default
 
-// Module 15729 (UserProfileModeratorActions)
+// Module 15731 (UserProfileModeratorActions)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl18 from "intl" /* 1113 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
-import GuildMemberConstants from "GuildMemberConstants" /* 5104 */;
-import GuildChannelStore2 from "GuildChannelStore" /* 5116 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6580 */;
-import TableRow2 from "TableRow" /* 6800 */;
-import StageChannelActionCreators from "StageChannelActionCreators" /* 7945 */;
-import GuildMemberUtils from "GuildMemberUtils" /* 12399 */;
-import GuildDisableCommunicationActionCreators from "GuildDisableCommunicationActionCreators" /* 12405 */;
-import showKickConfirmModalDefault from "showKickConfirmModal" /* 12426 */;
-import showBanConfirmModalDefault from "showBanConfirmModal" /* 12430 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13548 */;
+import GuildMemberConstants from "GuildMemberConstants" /* 5106 */;
+import GuildChannelStore2 from "GuildChannelStore" /* 5118 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5757 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6582 */;
+import TableRow2 from "TableRow" /* 6802 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 7947 */;
+import GuildMemberUtils from "GuildMemberUtils" /* 12401 */;
+import GuildDisableCommunicationActionCreators from "GuildDisableCommunicationActionCreators" /* 12407 */;
+import showKickConfirmModalDefault from "showKickConfirmModal" /* 12428 */;
+import showBanConfirmModalDefault from "showBanConfirmModal" /* 12432 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13550 */;
 import react from "react" /* 19 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6028 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildMemberStore from "GuildMemberStore" /* 5098 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
-import VoiceStateStore from "VoiceStateStore" /* 5392 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6030 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import GuildMemberStore from "GuildMemberStore" /* 5100 */;
+import GuildStore from "GuildStore" /* 5059 */;
+import PermissionStore from "PermissionStore" /* 5120 */;
+import VoiceStateStore from "VoiceStateStore" /* 5394 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 const GuildChannelStore = GuildChannelStore2;
@@ -39,7 +39,7 @@ let closure_12;
 let map1;
 let obj2;
 let tmp;
-const StageChannelPermissions = tmp(5043);
+const StageChannelPermissions = tmp(5045);
 function ModeratorActionRow(isDestructive) {
   let combined;
   let disabled;
@@ -373,7 +373,7 @@ export default function UserProfileModeratorActions(user) {
                 selectedChannel: null
               };
               obj2 = { title: intl.string(intl18.t.r2ptsz) };
-              const tmp3 = asyncRequire(11562, dependencyMap.paths);
+              const tmp3 = asyncRequire(11564, dependencyMap.paths);
               intl = intl18.intl;
               openLazy(tmp3, "ChannelPicker", obj, "stack");
             }
@@ -408,7 +408,7 @@ export default function UserProfileModeratorActions(user) {
             arr.pop();
           }
         };
-        obj.pushLazy(asyncRequire(12401, dependencyMap.paths), obj2);
+        obj.pushLazy(asyncRequire(12403, dependencyMap.paths), obj2);
       }} />);
     }
     const features = stateFromStores.features;

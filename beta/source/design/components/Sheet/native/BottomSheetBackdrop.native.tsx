@@ -1,17 +1,17 @@
-// Module ID: 7602
-// Function ID: 7603
+// Module ID: 7604
+// Function ID: 7605
 // Name: Sheet/BottomSheetBackdrop
-// Dependencies: [19, 21, 5186, 6939, 6967, 1711, 1658, 5692, 2]
+// Dependencies: [19, 21, 5188, 6941, 6969, 1711, 1658, 5694, 2]
 
-// Module 7602 (Sheet/BottomSheetBackdrop)
+// Module 7604 (Sheet/BottomSheetBackdrop)
 import Fragment from "Fragment" /* 21 */;
 import _mod1658 from "module_1658" /* 1658 */;
 import _mod1711 from "module_1711" /* 1711 */;
-import Backdrop from "Backdrop" /* 5692 */;
-import BottomSheetModal from "BottomSheetModal" /* 6939 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6967 */;
+import Backdrop from "Backdrop" /* 5694 */;
+import BottomSheetModal from "BottomSheetModal" /* 6941 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6969 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -127,7 +127,7 @@ const memoResult = react.memo(function BottomSheetBackdropComponent(opacity) {
   const tmp20 = jsx;
   if ("none" !== str) {
     const obj3 = { gesture: onEndResult, children: tmp21 };
-    tmp20Result = tmp20(tmp2(6967).GestureDetector, obj3);
+    tmp20Result = tmp20(tmp2(6969).GestureDetector, obj3);
   }
   return tmp20Result;
 });

@@ -1,14 +1,14 @@
-// Module ID: 8560
-// Function ID: 8561
+// Module ID: 8562
+// Function ID: 8563
 // Name: VoiceSessionSystemMessage
-// Dependencies: [5035, 8424, 8403, 8561, 1113, 8405, 8407, 2]
+// Dependencies: [5037, 8426, 8405, 8563, 1113, 8407, 8409, 2]
 // Exports: createVoiceSessionSystemMessage
 
-// Module 8560 (VoiceSessionSystemMessage)
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8403 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8405 */;
-import getHumanizedCallDurationDefault from "getHumanizedCallDuration" /* 8424 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+// Module 8562 (VoiceSessionSystemMessage)
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8405 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8407 */;
+import getHumanizedCallDurationDefault from "getHumanizedCallDuration" /* 8426 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -60,7 +60,7 @@ export function createVoiceSessionSystemMessage(message) {
     tmp7 = undefined;
     if (null != mapped[0]) {
       const obj7 = { userId: mapped[0].user.id, message, author: mapped[0].messageAuthor, roleStyle };
-      tmp7 = tmp(8405)(obj7);
+      tmp7 = tmp(8407)(obj7);
     }
     nick1 = undefined;
     if (mapped[1] != null) {
@@ -69,11 +69,11 @@ export function createVoiceSessionSystemMessage(message) {
     tmp10 = undefined;
     if (null != mapped[1]) {
       const obj8 = { userId: mapped[1].user.id, message, author: mapped[1].messageAuthor, roleStyle };
-      tmp10 = tmp(8405)(obj8);
+      tmp10 = tmp(8407)(obj8);
     }
     formatToPartsResult = formatToParts2(atbXuX, obj5);
   }
   const obj9 = { content: formatToPartsResult };
-  const merged = Object.assign(tmp(8407)(message));
+  const merged = Object.assign(tmp(8409)(message));
   return obj9;
 }

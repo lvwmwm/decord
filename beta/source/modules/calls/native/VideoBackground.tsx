@@ -1,20 +1,20 @@
-// Module ID: 8817
-// Function ID: 8818
+// Module ID: 8819
+// Function ID: 8820
 // Name: VideoBackground
-// Dependencies: [32, 19, 17, 1071, 21, 5186, 12, 8818, 8819, 5183, 575, 2028, 8820, 1188, 5735, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5188, 12, 8820, 8821, 5185, 575, 2028, 8822, 1188, 5737, 2]
 // Exports: useDominantColorFromImage
 
-// Module 8817 (VideoBackground)
+// Module 8819 (VideoBackground)
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1188 */;
 import react_nativeDefault from "react-native" /* 2028 */;
-import VideoBackgroundManagerDefault from "VideoBackgroundManager" /* 8819 */;
-import useProfileTileGradientDefault from "useProfileTileGradient" /* 8820 */;
+import VideoBackgroundManagerDefault from "VideoBackgroundManager" /* 8821 */;
+import useProfileTileGradientDefault from "useProfileTileGradient" /* 8822 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 
@@ -26,7 +26,7 @@ let hasOwnProperty;
 let metroImportAll;
 let metroRequire;
 let tmp6;
-const LinearGradientDefault = tmp6(5735);
+const LinearGradientDefault = tmp6(5737);
 function useDominantRGBFromImage(arg0, arg1) {
   let closure_0;
   let closure_2;
@@ -40,13 +40,13 @@ function useDominantRGBFromImage(arg0, arg1) {
     tmp = first;
   }
   let tmp3 = first;
-  const tmp5 = first(8818)();
+  const tmp5 = first(8820)();
   dependencyMap = tmp5;
   let obj = react;
   let hexToRgbResult;
   const useState = react.useState;
   if (null != arg0) {
-    hexToRgbResult = tmp3(8819).cachedDominantColors[arg0];
+    hexToRgbResult = tmp3(8821).cachedDominantColors[arg0];
   }
   if (hexToRgbResult == null) {
     const obj2 = require("ColorUtils");

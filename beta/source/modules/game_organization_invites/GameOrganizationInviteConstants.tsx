@@ -1,9 +1,9 @@
-// Module ID: 11488
-// Function ID: 11489
+// Module ID: 11490
+// Function ID: 11491
 // Name: GameOrganizationInviteConstants
 // Dependencies: [2]
 
-// Module 11488 (GameOrganizationInviteConstants)
+// Module 11490 (GameOrganizationInviteConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_organization_invites/GameOrganizationInviteConstants.tsx");

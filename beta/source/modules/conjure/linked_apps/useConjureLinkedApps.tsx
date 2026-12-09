@@ -1,15 +1,15 @@
-// Module ID: 18976
-// Function ID: 18977
+// Module ID: 18985
+// Function ID: 18986
 // Name: useConjureLinkedApps
-// Dependencies: [5, 32, 19, 5370, 504, 7756, 18977, 1113, 4338, 2]
+// Dependencies: [5, 32, 19, 5372, 504, 7758, 18986, 1113, 4340, 2]
 // Exports: default
 
-// Module 18976 (useConjureLinkedApps)
-import ConjureActionCreators from "ConjureActionCreators" /* 7756 */;
+// Module 18985 (useConjureLinkedApps)
+import ConjureActionCreators from "ConjureActionCreators" /* 7758 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ConjureProjectStore_mod from "ConjureProjectStore" /* 5370 */;
+import ConjureProjectStore_mod from "ConjureProjectStore" /* 5372 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -98,10 +98,10 @@ export default function useConjureLinkedApps(projectId, arg1) {
   const items4 = [ConjureProjectStore];
   const items5 = [projectId];
   const stateFromStoresArray = obj3.useStateFromStoresArray(items4, () => {
-    const f135940 = (id) => id.id;
+    const f136073 = (id) => id.id;
     const items = [...ConjureProjectStore.getOwnedProjects(), ...ConjureProjectStore.getSharedWithMeProjects(), ...ConjureProjectStore.getRailProjects()];
-    const items1 = [...new Set(items.map(f135940))];
-    new Set(items.map(f135940));
+    const items1 = [...new Set(items.map(f136073))];
+    new Set(items.map(f136073));
     const found = items1.filter((item) => item !== current);
     return found.sort();
   }, items5);
@@ -499,7 +499,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
   if (name == null) {
     let intl = tmp28(tmp29[7]).intl;
     let obj6 = { projectId };
-    name = intl.formatToPlainString(require("module_4338").HHCa93, obj6);
+    name = intl.formatToPlainString(require("module_4340").HHCa93, obj6);
   }
   const obj9 = { name, project: stateFromStores1, live: null, hasPreview: null, callers, targets: first1, projects: stateFromStoresObject, names: memo, failed: first2, saved: first3, setBuild: callback, remove: callback2 };
   if (stateFromStores1 == null) {

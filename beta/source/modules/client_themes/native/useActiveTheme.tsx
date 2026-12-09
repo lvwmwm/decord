@@ -1,14 +1,14 @@
-// Module ID: 9031
-// Function ID: 9032
+// Module ID: 9033
+// Function ID: 9034
 // Name: useActiveTheme
-// Dependencies: [1195, 5210, 1240, 1196, 504, 5361, 2]
+// Dependencies: [1195, 5212, 1240, 1196, 504, 5363, 2]
 // Exports: useIsClientThemeOrCustomThemeActive, useIsCustomThemeActive
 
-// Module 9031 (useActiveTheme)
+// Module 9033 (useActiveTheme)
 import get_initialized from "get initialized" /* 504 */;
-import useRoutedActiveGuildThemeDefault from "useRoutedActiveGuildTheme" /* 5361 */;
+import useRoutedActiveGuildThemeDefault from "useRoutedActiveGuildTheme" /* 5363 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5210 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5212 */;
 import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1240 */;
 import ThemeConstants from "ThemeConstants" /* 1196 */;
 import size from "module_2" /* 2 */;

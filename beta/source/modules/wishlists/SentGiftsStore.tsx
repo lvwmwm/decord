@@ -1,9 +1,9 @@
-// Module ID: 13865
-// Function ID: 13866
+// Module ID: 13867
+// Function ID: 13868
 // Name: SentGiftsStore
 // Dependencies: [32, 504, 572, 2]
 
-// Module 13865 (SentGiftsStore)
+// Module 13867 (SentGiftsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

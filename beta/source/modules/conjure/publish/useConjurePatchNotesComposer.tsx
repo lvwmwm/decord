@@ -1,14 +1,14 @@
-// Module ID: 19153
-// Function ID: 19154
+// Module ID: 19162
+// Function ID: 19163
 // Name: useConjurePatchNotesComposer
-// Dependencies: [5, 32, 19, 5116, 5191, 504, 7679, 9909, 19154, 10769, 8574, 6009, 2]
+// Dependencies: [5, 32, 19, 5118, 5193, 504, 7681, 9911, 19163, 10771, 8576, 6011, 2]
 // Exports: default
 
-// Module 19153 (useConjurePatchNotesComposer)
-import GuildChannelStore2 from "GuildChannelStore" /* 5116 */;
-import MessageConstants from "MessageConstants" /* 5191 */;
-import ConjureUtils from "ConjureUtils" /* 7679 */;
-import ConjurePatchNotesChannel from "ConjurePatchNotesChannel" /* 19154 */;
+// Module 19162 (useConjurePatchNotesComposer)
+import GuildChannelStore2 from "GuildChannelStore" /* 5118 */;
+import MessageConstants from "MessageConstants" /* 5193 */;
+import ConjureUtils from "ConjureUtils" /* 7681 */;
+import ConjurePatchNotesChannel from "ConjurePatchNotesChannel" /* 19163 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

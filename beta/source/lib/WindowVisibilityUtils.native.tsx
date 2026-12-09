@@ -1,12 +1,12 @@
-// Module ID: 5507
-// Function ID: 5508
+// Module ID: 5509
+// Function ID: 5510
 // Name: WindowVisibilityUtils
-// Dependencies: [2123, 1071, 5504, 2]
+// Dependencies: [2123, 1071, 5506, 2]
 // Exports: default
 
-// Module 5507 (WindowVisibilityUtils)
+// Module 5509 (WindowVisibilityUtils)
 import Constants from "Constants" /* 1071 */;
-import ExternalPipDefault from "ExternalPip" /* 5504 */;
+import ExternalPipDefault from "ExternalPip" /* 5506 */;
 import AppStateStore from "AppStateStore" /* 2123 */;
 import size from "module_2" /* 2 */;
 

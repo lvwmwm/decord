@@ -1,29 +1,102 @@
 // Module ID: 16197
 // Function ID: 16198
-// Dependencies: [16140, 16160]
+// Dependencies: [16198, 16146, 16142, 16143, 16162, 16199, 16200, 16165]
 
 // Module 16197
-import _mod16160 from "module_16160" /* 16160 */;
-import getOwnPropertyDescriptor_mod from "module_16140" /* 16140 */;
+import _mod16142 from "module_16142" /* 16142 */;
+import _mod16143 from "module_16143" /* 16143 */;
+import _mod16146 from "module_16146" /* 16146 */;
+import _mod16162 from "module_16162" /* 16162 */;
+import _mod16165 from "module_16165" /* 16165 */;
+import _mod16199 from "module_16199" /* 16199 */;
+import _mod16200 from "module_16200" /* 16200 */;
+import prop from "module_16198" /* 16198 */;
 
-let getOwnPropertyDescriptor = getOwnPropertyDescriptor_mod;
-if (getOwnPropertyDescriptor) {
-  const _Object = Object;
-  getOwnPropertyDescriptor = Object.getOwnPropertyDescriptor;
-}
-const tmp = _mod16160(prototype, "name");
-let tmp3 = tmp;
-const tmp2 = tmp && "something" === (function something() {
+let closure_5 = _mod16146("".slice);
+let closure_6 = _mod16146("".replace);
+let closure_7 = _mod16146([].join);
+let tmp = _mod16142 && !_mod16143(() => 8 !== defineProperty(() => {
 
-}).name;
-if (tmp3) {
-  const _module = getOwnPropertyDescriptor;
-  let tmp5 = !_module;
-  if (_module) {
-    tmp5 = getOwnPropertyDescriptor && getOwnPropertyDescriptor(prototype, "name").configurable;
-    getOwnPropertyDescriptor && getOwnPropertyDescriptor(prototype, "name").configurable;
+}, "length", { value: 8 }).length);
+let closure_8 = tmp;
+const str = String(String);
+let closure_9 = str.split("String");
+const fn = (toString, toString2, arg2) => {
+  let text = toString2;
+  const tmp = String;
+  if ("Symbol(" === closure_5(String(toString2), 0, 7)) {
+    text = `${"[" + closure_6(tmp(toString2), /^Symbol\(([^)]*)\).*$/, "$1")}]`;
   }
-  tmp3 = tmp5;
+  let text1 = text;
+  const tmp4 = arg2 && arg2.getter;
+  if (tmp4) {
+    text1 = `get ${tmp2}`;
+  }
+  let text2 = text1;
+  const tmp6 = arg2 && arg2.setter;
+  if (tmp6) {
+    text2 = `set ${tmp5}`;
+  }
+  const tmp10 = _mod16162(toString, "name");
+  let tmp11 = !tmp10;
+  if (tmp10) {
+    tmp11 = _mod16199.CONFIGURABLE && toString.name !== text2;
+    _mod16199.CONFIGURABLE && toString.name !== text2;
+  }
+  if (tmp11) {
+    if (_mod16142) {
+      const obj = { value: text2, configurable: true };
+      defineProperty(toString, "name", obj);
+    } else {
+      toString.name = text2;
+    }
+  }
+  const tmp15 = closure_8 && arg2 && tmp8(16162)(arg2, "arity") && toString.length !== arg2.arity;
+  if (tmp15) {
+    const obj2 = { value: arg2.arity };
+    defineProperty(toString, "length", obj2);
+  }
+  try {
+    if (arg2) {
+      if (_mod16162(arg2, "constructor")) {
+        if (arg2.constructor) {
+          if (_mod16142) {
+            defineProperty(toString, "prototype", { writable: false });
+          }
+        }
+      }
+    }
+    if (toString.prototype) {
+      toString.prototype = undefined;
+    }
+  } catch (err) {
+  }
+  const tmp8Result = _mod16200;
+  const enforceResult = tmp8Result.enforce(toString);
+  if (!_mod16162(enforceResult, "source")) {
+    let str10 = "";
+    const tmp21 = closure_7;
+    const tmp22 = closure_9;
+    if (typeof text2 === "string") {
+      str10 = text2;
+    }
+    enforceResult.source = tmp21(tmp22, str10);
+  }
+  return toString;
+};
+function toString() {
+  const self = this;
+  let source = _mod16165(this);
+  if (source) {
+    const tmpResult = _mod16200;
+    source = tmpResult.get(self).source;
+  }
+  if (!source) {
+    source = prop(self);
+  }
+  return source;
 }
+fn(toString, "toString");
+prototype.toString = toString;
 
-export default { EXISTS: tmp, PROPER: tmp2, CONFIGURABLE: tmp3 };
+export default fn;

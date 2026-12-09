@@ -1,10 +1,10 @@
-// Module ID: 20554
-// Function ID: 20555
+// Module ID: 20563
+// Function ID: 20564
 // Name: actions/GuildActionCreators
 // Dependencies: [1071, 572, 1287, 2]
 // Exports: batchChannelUpdate, batchRoleUpdate
 
-// Module 20554 (actions/GuildActionCreators)
+// Module 20563 (actions/GuildActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;

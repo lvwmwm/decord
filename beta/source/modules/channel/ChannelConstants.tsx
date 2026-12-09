@@ -1,10 +1,10 @@
-// Module ID: 5042
-// Function ID: 5043
+// Module ID: 5044
+// Function ID: 5045
 // Name: ChannelConstants
 // Dependencies: [2]
 // Exports: buildGuildStaticChannelId, isGuildHomeChannel, isStaticChannelRoute
 
-// Module 5042 (ChannelConstants)
+// Module 5044 (ChannelConstants)
 import size from "module_2" /* 2 */;
 
 const StaticChannelRoute = { CONJURE: "conjuring", CONJURE_PROJECT: "conjure", ROLE_SUBSCRIPTIONS: "role-subscriptions", SERVER_MONETIZATION_ONBOARDING: "server-monetization-onboarding", GAME_SHOP: "game-shop", GUILD_SHOP: "shop", MEMBER_APPLICATIONS: "member-applications", GUILD_HOME: "@home", CHANNEL_BROWSER: "channel-browser", GUILD_ONBOARDING: "onboarding", CUSTOMIZE_COMMUNITY: "customize-community", MEMBER_SAFETY: "member-safety", GUILD_BOOSTS: "boosts", GAME_SERVERS: "game-servers", REPORT_TO_MOD: "report-to-mod", GUILD_OFFICIAL_MESSAGES: "official-messages", GUILD_SPACE: "guild-space" };

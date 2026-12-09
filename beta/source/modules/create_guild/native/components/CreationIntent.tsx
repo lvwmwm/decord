@@ -1,27 +1,27 @@
-// Module ID: 13666
-// Function ID: 13667
+// Module ID: 13668
+// Function ID: 13669
 // Name: CreationIntent
-// Dependencies: [19, 17, 7295, 1071, 21, 5186, 6886, 575, 1505, 5691, 5701, 13609, 1258, 7568, 5708, 1113, 6891, 13197, 13667, 13671, 2]
+// Dependencies: [19, 17, 7297, 1071, 21, 5188, 6888, 575, 1505, 5693, 5703, 13611, 1258, 7570, 5710, 1113, 6893, 13199, 13669, 13673, 2]
 // Exports: default
 
-// Module 13666 (CreationIntent)
+// Module 13668 (CreationIntent)
 import nativeDefault from "native" /* 575 */;
 import intl8 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import useNavigation from "useNavigation" /* 1505 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5691 */;
-import react_native from "react-native" /* 5701 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import NavigatorConstants from "NavigatorConstants" /* 6886 */;
-import TableRowGroup2 from "TableRowGroup" /* 6891 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7568 */;
-import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 13609 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5693 */;
+import react_native from "react-native" /* 5703 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import NavigatorConstants from "NavigatorConstants" /* 6888 */;
+import TableRowGroup2 from "TableRowGroup" /* 6893 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7570 */;
+import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 13611 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
-import CreateGuildConstants from "CreateGuildConstants" /* 7295 */;
+import CreateGuildConstants from "CreateGuildConstants" /* 7297 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -39,8 +39,8 @@ let obj3;
 let obj4;
 let tmp2;
 let unpackModuleId;
-const ChairIllocon = tmp2(13667);
-const WorldIllocon = tmp2(13671);
+const ChairIllocon = tmp2(13669);
+const WorldIllocon = tmp2(13673);
 ({ View: closure_4, ScrollView: hasOwnProperty } = react_native2);
 ({ CreateGuildModalStates: metroRequire, GuildTemplateTriggers: metroImportDefault, NUXGuildTemplatesAnalytics: metroImportAll } = CreateGuildConstants);
 ({ AnalyticEvents: c9, AnalyticsLocations: c10 } = Constants);
@@ -159,7 +159,7 @@ export default function CreationIntent(arg0) {
   const obj8 = { hasIcons: true, children: null };
   const obj7 = { style: tmp.sections, children: tmp9(TableRowGroup, tmp15) };
   TableRowGroup = TableRowGroup2.TableRowGroup;
-  const tmp13 = trigger(13197);
+  const tmp13 = trigger(13199);
   const obj9 = { Icon: null, message: null, onPress: null };
   tmp10 = onPress;
   const tmp11 = ref;
@@ -178,7 +178,7 @@ export default function CreationIntent(arg0) {
           onPress(true);
         }
     };
-    const tmp12Result = trigger(13197);
+    const tmp12Result = trigger(13199);
     intl6 = intl8.intl;
     items4[1] = tmp8(tmp12Result, obj10);
     obj8.children = items4;
@@ -198,7 +198,7 @@ export default function CreationIntent(arg0) {
           onPress(false);
         }
     };
-    const tmp12Result2 = trigger(13197);
+    const tmp12Result2 = trigger(13199);
     intl4 = intl8.intl;
     items5[1] = tmp8(tmp12Result2, obj11);
     obj8.children = items5;

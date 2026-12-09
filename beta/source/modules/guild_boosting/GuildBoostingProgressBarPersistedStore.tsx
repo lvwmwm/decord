@@ -1,9 +1,9 @@
-// Module ID: 18369
-// Function ID: 18370
+// Module ID: 18371
+// Function ID: 18372
 // Name: GuildBoostingProgressBarPersistedStore
 // Dependencies: [504, 572, 2]
 
-// Module 18369 (GuildBoostingProgressBarPersistedStore)
+// Module 18371 (GuildBoostingProgressBarPersistedStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

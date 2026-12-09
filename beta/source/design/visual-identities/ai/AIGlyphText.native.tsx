@@ -1,17 +1,17 @@
-// Module ID: 15368
-// Function ID: 15369
+// Module ID: 15370
+// Function ID: 15371
 // Name: AIGlyphText
-// Dependencies: [19, 17, 21, 1658, 5186, 15369, 5699, 2]
+// Dependencies: [19, 17, 21, 1658, 5188, 15371, 5701, 2]
 // Exports: AIGlyphText
 
-// Module 15368 (AIGlyphText)
+// Module 15370 (AIGlyphText)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import useToken2 from "useToken" /* 5699 */;
-import AIGlyphFont from "AIGlyphFont" /* 15369 */;
+import useToken2 from "useToken" /* 5701 */;
+import AIGlyphFont from "AIGlyphFont" /* 15371 */;
 import react from "react" /* 19 */;
 import module_1658 from "module_1658" /* 1658 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 const Text = react_native.Text;

@@ -1,10 +1,16 @@
 // Module ID: 16187
 // Function ID: 16188
-// Dependencies: []
+// Dependencies: [16188]
 
 // Module 16187
-const tmp = Math.trunc || (function trunc(arg0) {
-  return 0 < +arg0 ? floor : ceil(+arg0);
-});
+import _mod16188 from "module_16188" /* 16188 */;
 
-export default tmp;
+
+export default (arg0) => {
+  const tmp = _mod16188(arg0);
+  let num = 0;
+  if (tmp > 0) {
+    num = min(tmp, 9007199254740991);
+  }
+  return num;
+};

@@ -1,20 +1,20 @@
-// Module ID: 14440
-// Function ID: 14441
+// Module ID: 14442
+// Function ID: 14443
 // Name: StageChannelCallView
-// Dependencies: [19, 21, 14287, 5186, 1633, 14441, 14442, 1658, 9865, 14443, 2]
+// Dependencies: [19, 21, 14289, 5188, 1633, 14443, 14444, 1658, 9867, 14445, 2]
 // Exports: default
 
-// Module 14440 (StageChannelCallView)
+// Module 14442 (StageChannelCallView)
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1633 */;
 import _modDef1658 from "module_1658" /* 1658 */;
-import StatusBarDefault from "StatusBar" /* 9865 */;
-import FocusedControls from "FocusedControls" /* 14287 */;
-import StageChannelAnimationUtils from "StageChannelAnimationUtils" /* 14441 */;
-import StageChannelBackgroundDefault from "StageChannelBackground" /* 14442 */;
-import StageChannelCallListDefault from "StageChannelCallList" /* 14443 */;
+import StatusBarDefault from "StatusBar" /* 9867 */;
+import FocusedControls from "FocusedControls" /* 14289 */;
+import StageChannelAnimationUtils from "StageChannelAnimationUtils" /* 14443 */;
+import StageChannelBackgroundDefault from "StageChannelBackground" /* 14444 */;
+import StageChannelCallListDefault from "StageChannelCallList" /* 14445 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let c3;

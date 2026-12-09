@@ -1,32 +1,32 @@
-// Module ID: 7694
-// Function ID: 7695
+// Module ID: 7696
+// Function ID: 7697
 // Name: WishlistRecommendationRecord
 // Dependencies: [1409, 2172, 2147, 2]
 
-// Module 7694 (WishlistRecommendationRecord)
+// Module 7696 (WishlistRecommendationRecord)
 import Record from "Record" /* 1409 */;
 import SKURecord from "SKURecord" /* 2172 */;
 import ApplicationRecord from "ApplicationRecord" /* 2147 */;
 import size from "module_2" /* 2 */;
 
-const f92967 = (item) => SKURecord.createFromServer(item);
-const f92968 = (item) => {
+const f93056 = (item) => SKURecord.createFromServer(item);
+const f93057 = (item) => {
   let tmp;
   let tmp2;
   [tmp, tmp2] = item;
   const items = [tmp, tmp2];
   return items;
 };
-const f92969 = (item) => ApplicationRecord.createFromServer(item);
+const f93058 = (item) => ApplicationRecord.createFromServer(item);
 class WishlistRecommendationRecord extends Record {
   constructor(skus) {
     const tmp5 = new WishlistRecommendationRecord(tmp4, tmp3, tmp2, tmp);
     skus = skus.skus;
-    tmp5.skus = skus.map(f92967);
+    tmp5.skus = skus.map(f93056);
     const entries = Object.entries(skus.skus_to_user_and_reason);
-    tmp5.skusToUserAndReason = fromEntries(entries.map(f92968));
+    tmp5.skusToUserAndReason = fromEntries(entries.map(f93057));
     const applications = skus.applications;
-    tmp5.applications = applications.map(f92969);
+    tmp5.applications = applications.map(f93058);
     return tmp5;
   }
   static fromServer(skus) {
@@ -35,13 +35,13 @@ class WishlistRecommendationRecord extends Record {
       const self2 = this;
       const tmp7 = new WishlistRecommendationRecord(tmp4, tmp3, tmp2, tmp);
       skus = skus.skus;
-      tmp7.skus = skus.map(f92967);
+      tmp7.skus = skus.map(f93056);
       const _Object = Object;
       const _Object2 = Object;
       const entries = Object.entries(skus.skus_to_user_and_reason);
-      tmp7.skusToUserAndReason = fromEntries(entries.map(f92968));
+      tmp7.skusToUserAndReason = fromEntries(entries.map(f93057));
       const applications = skus.applications;
-      tmp7.applications = applications.map(f92969);
+      tmp7.applications = applications.map(f93058);
       return tmp7;
     } else {
       throw new TypeError("Trying to call a non-function");

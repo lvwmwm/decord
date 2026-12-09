@@ -1,20 +1,20 @@
-// Module ID: 5988
-// Function ID: 5989
+// Module ID: 5990
+// Function ID: 5991
 // Name: PremiumPlanActionSheetHeader
-// Dependencies: [19, 17, 1391, 5989, 21, 5186, 5990, 5991, 2179, 5735, 1091, 5904, 5992, 5993, 5994, 5995, 10083, 10082, 10175, 2]
+// Dependencies: [19, 17, 1391, 5991, 21, 5188, 5992, 5993, 2179, 5737, 1091, 5906, 5994, 5995, 5996, 5997, 10085, 10084, 10177, 2]
 // Exports: default
 
-// Module 5988 (PremiumPlanActionSheetHeader)
+// Module 5990 (PremiumPlanActionSheetHeader)
 import react_native from "react-native" /* 17 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import PremiumUtils from "PremiumUtils" /* 2179 */;
-import LinearGradientDefault from "LinearGradient" /* 5735 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import ColorConstants from "ColorConstants" /* 5989 */;
+import LinearGradientDefault from "LinearGradient" /* 5737 */;
+import FastImageDefault from "FastImage" /* 5906 */;
+import ColorConstants from "ColorConstants" /* 5991 */;
 import react from "react" /* 19 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 const PremiumUtilsDefault = PremiumUtils;
@@ -71,12 +71,12 @@ export default function PremiumPlanActionSheetHeader(arg0) {
   const tmp14 = LinearGradientDefault;
   tmp6Result = PremiumUtils;
   if (TIER_0.TIER_0 === premiumType) {
-    tmp17Result = tmp13(5990);
+    tmp17Result = tmp13(5992);
   } else {
     tmp17Result = null;
     if (TIER_0.TIER_1 !== premiumType) {
       if (TIER_0.TIER_2 === premiumType) {
-        tmp17Result = tmp13(5991);
+        tmp17Result = tmp13(5993);
       }
     }
   }
@@ -85,12 +85,12 @@ export default function PremiumPlanActionSheetHeader(arg0) {
     const tmp13Result5 = FastImageDefault;
     const tmp17 = metroImportDefault;
     if (TIER_0.TIER_0 === premiumType) {
-      tmp13Result6 = tmp13(5990);
+      tmp13Result6 = tmp13(5992);
     } else {
       tmp13Result6 = null;
       if (TIER_0.TIER_1 !== premiumType) {
         if (TIER_0.TIER_2 === premiumType) {
-          tmp13Result6 = tmp13(5991);
+          tmp13Result6 = tmp13(5993);
         }
       }
     }
@@ -102,33 +102,33 @@ export default function PremiumPlanActionSheetHeader(arg0) {
   const tmp13Result7 = FastImageDefault;
   const tmp20 = View;
   if (TIER_0.TIER_0 === premiumType) {
-    tmp13Result8 = tmp13(5992);
-  } else if (TIER_0.TIER_1 === premiumType) {
-    tmp13Result8 = tmp13(5993);
-  } else if (TIER_0.TIER_2 === premiumType) {
     tmp13Result8 = tmp13(5994);
+  } else if (TIER_0.TIER_1 === premiumType) {
+    tmp13Result8 = tmp13(5995);
+  } else if (TIER_0.TIER_2 === premiumType) {
+    tmp13Result8 = tmp13(5996);
   }
   items1 = [metroImportDefault(tmp13Result7, { source: tmp13Result8, resizeMode: "contain" }), , ];
   let tmp21Result = null;
   if (tmp2) {
     const obj5 = { style: tmp.discountPill, trialOffer, premiumType, useWhiteBackground: true, hideTrialCountdown: true };
-    tmp21Result = tmp21(tmp6(5995).PremiumPill, obj5);
+    tmp21Result = tmp21(tmp6(5997).PremiumPill, obj5);
   }
   items1[1] = tmp21Result;
   let tmp21Result2 = null;
   if (tmp10) {
     const obj6 = { style: tmp.discountPill, discountOffer, premiumType, shouldShowDiscountUpsell: true, useWhiteBackground: true };
-    tmp21Result2 = tmp21(tmp6(5995).PremiumPill, obj6);
+    tmp21Result2 = tmp21(tmp6(5997).PremiumPill, obj6);
   }
   items1[2] = tmp21Result2;
   items[1] = metroImportAll(tmp20, obj4);
-  const PremiumImage = tmp6(10083).PremiumImage;
+  const PremiumImage = tmp6(10085).PremiumImage;
   if (TIER_0.TIER_0 === premiumType) {
-    tier1Wumpus = tmp6(10082).PremiumImages.tier0Wumpus;
+    tier1Wumpus = tmp6(10084).PremiumImages.tier0Wumpus;
   } else if (TIER_0.TIER_1 === premiumType) {
-    tier1Wumpus = tmp6(10082).PremiumImages.tier1Wumpus;
+    tier1Wumpus = tmp6(10084).PremiumImages.tier1Wumpus;
   } else if (TIER_0.TIER_2 === premiumType) {
-    tier1Wumpus = tmp13(10175);
+    tier1Wumpus = tmp13(10177);
   }
   const obj7 = { image: tier1Wumpus, style: null, resizeMode: "contain" };
   const items2 = [tmp.imgWumpus, ];

@@ -6,12 +6,12 @@
 // Module 1569
 
 export function isArrayEqual(arr, arg1) {
-  const f83266 = (item, index) => Object.is(item, closure_0[index]);
+  const f83324 = (item, index) => Object.is(item, closure_0[index]);
   let closure_0 = arg1;
   let tmp = arr === arg1;
   if (!tmp) {
-    tmp = arr.length === arg1.length && arr.every(f83266);
-    arr.length === arg1.length && arr.every(f83266);
+    tmp = arr.length === arg1.length && arr.every(f83324);
+    arr.length === arg1.length && arr.every(f83324);
   }
   return tmp;
 }

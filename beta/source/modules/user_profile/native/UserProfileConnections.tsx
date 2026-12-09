@@ -1,35 +1,35 @@
-// Module ID: 15818
-// Function ID: 15819
+// Module ID: 15820
+// Function ID: 15821
 // Name: UserProfileConnections
-// Dependencies: [19, 17, 2195, 5243, 7661, 1071, 7635, 21, 1188, 5186, 575, 11864, 5699, 5193, 11869, 11870, 8828, 7634, 7421, 1416, 7916, 5567, 5896, 5619, 7643, 5898, 1113, 5708, 6800, 5903, 12381, 5247, 504, 15819, 7660, 6891, 15822, 2]
+// Dependencies: [19, 17, 2195, 5245, 7663, 1071, 7637, 21, 1188, 5188, 575, 11866, 5701, 5195, 11871, 11872, 8830, 7636, 7423, 1416, 7918, 5569, 5898, 5621, 7645, 5900, 1113, 5710, 6802, 5905, 12383, 5249, 504, 15821, 7662, 6893, 15824, 2]
 // Exports: UserProfileAccountConnectionsCard, UserProfileApplicationRoleConnectionsCard
 
-// Module 15818 (UserProfileConnections)
+// Module 15820 (UserProfileConnections)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import shared from "shared" /* 5193 */;
-import HapticUtils from "HapticUtils" /* 5619 */;
-import useToken from "useToken" /* 5699 */;
-import ToastUtils from "ToastUtils" /* 5898 */;
-import TableRowGroup from "TableRowGroup" /* 6891 */;
-import Constants2 from "Constants" /* 7635 */;
-import ClipboardUtils from "ClipboardUtils" /* 7643 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 7916 */;
-import ConnectionMetadataVanityItems from "ConnectionMetadataVanityItems" /* 11864 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11869 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 11870 */;
-import useUserProfileApplicationRoleConnectionsDefault from "useUserProfileApplicationRoleConnections" /* 15822 */;
+import shared from "shared" /* 5195 */;
+import HapticUtils from "HapticUtils" /* 5621 */;
+import useToken from "useToken" /* 5701 */;
+import ToastUtils from "ToastUtils" /* 5900 */;
+import TableRowGroup from "TableRowGroup" /* 6893 */;
+import Constants2 from "Constants" /* 7637 */;
+import ClipboardUtils from "ClipboardUtils" /* 7645 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 7918 */;
+import ConnectionMetadataVanityItems from "ConnectionMetadataVanityItems" /* 11866 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11871 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 11872 */;
+import useUserProfileApplicationRoleConnectionsDefault from "useUserProfileApplicationRoleConnections" /* 15824 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2195 */;
-import StreamerModeStore from "StreamerModeStore" /* 5243 */;
-import Constants_mod from "Constants" /* 7661 */;
+import StreamerModeStore from "StreamerModeStore" /* 5245 */;
+import Constants_mod from "Constants" /* 7663 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import native_mod from "native" /* 1188 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -46,7 +46,7 @@ let obj2;
 let obj3;
 let obj4;
 let tmp2;
-const UserProfileCardDefault = tmp2(7660);
+const UserProfileCardDefault = tmp2(7662);
 function VerifiedIcon(arg0) {
   let isTwitterVerifiedAccount;
   let items;
@@ -409,7 +409,7 @@ const memoResult = react.memo(function UserAccountConnection(applicationRoleConn
     tmp7 = null;
     if (null != applicationRoleConnection.platform_username) {
       const obj4 = { variant: "body-xs/medium", color: "text-subtle", children: applicationRoleConnection.platform_username };
-      tmp7 = authStore2(tmp2(5708).Text, obj4);
+      tmp7 = authStore2(tmp2(5710).Text, obj4);
     }
   }
   const items = [tmp7, , ];
@@ -425,7 +425,7 @@ const memoResult = react.memo(function UserAccountConnection(applicationRoleConn
   items[1] = tmp9;
   const obj7 = { style: tmp.poweredByContainer, children: authStore2(Text, obj8) };
   obj8 = { variant: "body-xs/medium", color: "text-muted", children: intl.format(intl3.t.zIT9YA, obj9) };
-  Text = tmp2(5708).Text;
+  Text = tmp2(5710).Text;
   intl = tmp2(1113).intl;
   obj9 = {
     applicationHook() {
@@ -435,7 +435,7 @@ const memoResult = react.memo(function UserAccountConnection(applicationRoleConn
   items[2] = authStore2(View, obj7);
   let name = applicationRoleConnection.platform_name;
   const tmp5Result = tmp5(tmp6, obj6);
-  const TableRow = tmp2(6800).TableRow;
+  const TableRow = tmp2(6802).TableRow;
   if (name == null) {
     name = applicationRoleConnection.platform_username;
   }
@@ -460,7 +460,7 @@ export function UserProfileAccountConnectionsCard(userId) {
   userId = userId.userId;
   const style = userId.style;
   const tmp2 = closure_16();
-  let obj = userId(5247);
+  let obj = userId(5249);
   const theme = obj.useThemeContext().theme;
   const items = [LocaleStore];
   const obj2 = userId(504);
@@ -468,8 +468,8 @@ export function UserProfileAccountConnectionsCard(userId) {
   const items1 = [StreamerModeStore];
   const obj3 = userId(504);
   const stateFromStores = obj3.useStateFromStores(items1, () => StreamerModeStore.hidePersonalInformation);
-  ({ connections, appIdentities } = theme(15819)(userId));
-  theme(15819)(userId);
+  ({ connections, appIdentities } = theme(15821)(userId));
+  theme(15821)(userId);
   const tmp6 = theme;
   if (!stateFromStores) {
     const items2 = [];
@@ -482,8 +482,8 @@ export function UserProfileAccountConnectionsCard(userId) {
       const obj = { identity, application: application.application };
       return closure_1_12(closure_1_19, obj, "" + identity.application_id + "-" + identity.provider_issued_user_id);
     }), arraySpreadResult);
-    const obj4 = { title: intl.string(userId(1113).t["3fe7U5"]), style, titleStyle: tmp2.refreshCardTitle, children: closure_12(userId(6891).TableRowGroup, obj5) };
-    const tmp6Result = tmp6(7660);
+    const obj4 = { title: intl.string(userId(1113).t["3fe7U5"]), style, titleStyle: tmp2.refreshCardTitle, children: closure_12(userId(6893).TableRowGroup, obj5) };
+    const tmp6Result = tmp6(7662);
     intl = tmp3(1113).intl;
     obj5 = { hasIcons: true, children: items2 };
     return closure_12(tmp6Result, obj4);

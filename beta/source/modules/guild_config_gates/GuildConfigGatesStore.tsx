@@ -1,9 +1,9 @@
-// Module ID: 20580
-// Function ID: 20581
+// Module ID: 20589
+// Function ID: 20590
 // Name: GuildConfigGatesStore
 // Dependencies: [504, 572, 2]
 
-// Module 20580 (GuildConfigGatesStore)
+// Module 20589 (GuildConfigGatesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

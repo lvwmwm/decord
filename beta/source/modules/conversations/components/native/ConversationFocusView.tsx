@@ -1,18 +1,18 @@
-// Module ID: 11896
-// Function ID: 11897
+// Module ID: 11898
+// Function ID: 11899
 // Name: ConversationFocusView
-// Dependencies: [19, 17, 21, 5186, 575, 5699, 11877, 11882, 1113, 5708, 5722, 11897, 2]
+// Dependencies: [19, 17, 21, 5188, 575, 5701, 11879, 11884, 1113, 5710, 5724, 11899, 2]
 // Exports: default
 
-// Module 11896 (ConversationFocusView)
+// Module 11898 (ConversationFocusView)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import ConversationsAnalytics2 from "ConversationsAnalytics" /* 11877 */;
-import ConversationNavigatorUtils from "ConversationNavigatorUtils" /* 11882 */;
+import ConversationsAnalytics2 from "ConversationsAnalytics" /* 11879 */;
+import ConversationNavigatorUtils from "ConversationNavigatorUtils" /* 11884 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

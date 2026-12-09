@@ -1,15 +1,15 @@
-// Module ID: 20144
-// Function ID: 20145
+// Module ID: 20153
+// Function ID: 20154
 // Name: CustomStatusManager
-// Dependencies: [7744, 1071, 5030, 7563, 5011, 10843, 5016, 1228, 10842, 2]
+// Dependencies: [7746, 1071, 5032, 7565, 5013, 10845, 5018, 1228, 10844, 2]
 
-// Module 20144 (CustomStatusManager)
-import UserSettings from "UserSettings" /* 5011 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5016 */;
-import Timers from "Timers" /* 5030 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7744 */;
+// Module 20153 (CustomStatusManager)
+import UserSettings from "UserSettings" /* 5013 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5018 */;
+import Timers from "Timers" /* 5032 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7746 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7563 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7565 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

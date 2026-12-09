@@ -1,15 +1,15 @@
-// Module ID: 18591
-// Function ID: 18592
+// Module ID: 18594
+// Function ID: 18595
 // Name: useYouBarCoachmark
-// Dependencies: [32, 19, 5219, 5032, 1113, 5019, 1658, 16635, 18592, 1506, 504, 15545, 5402, 9644, 18595, 11458, 2]
+// Dependencies: [32, 19, 5221, 5034, 1113, 5021, 1658, 16637, 18595, 1506, 504, 15547, 5404, 9646, 18598, 11460, 2]
 // Exports: useYouBarCoachmark
 
-// Module 18591 (useYouBarCoachmark)
-import dismissible_content from "dismissible_content" /* 5019 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
+// Module 18594 (useYouBarCoachmark)
+import dismissible_content from "dismissible_content" /* 5021 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5034 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5221 */;
 import size from "module_2" /* 2 */;
 
 const ContentDismissActionType = DismissibleContentConstants.ContentDismissActionType;

@@ -1,18 +1,18 @@
-// Module ID: 10492
-// Function ID: 10493
+// Module ID: 10494
+// Function ID: 10495
 // Name: SocialLayerStorefrontBadges
-// Dependencies: [19, 17, 21, 5186, 575, 1381, 10493, 5708, 1113, 2]
+// Dependencies: [19, 17, 21, 5188, 575, 1381, 10495, 5710, 1113, 2]
 // Exports: ExclusiveBadge
 
-// Module 10492 (SocialLayerStorefrontBadges)
+// Module 10494 (SocialLayerStorefrontBadges)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import ClydeIcon2 from "ClydeIcon" /* 10493 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import ClydeIcon2 from "ClydeIcon" /* 10495 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 

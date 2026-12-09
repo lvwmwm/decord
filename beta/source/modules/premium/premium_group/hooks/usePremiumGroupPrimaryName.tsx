@@ -1,13 +1,13 @@
-// Module ID: 14049
-// Function ID: 14050
+// Module ID: 14051
+// Function ID: 14052
 // Name: usePremiumGroupPrimaryName
-// Dependencies: [14050, 14054, 5242, 2]
+// Dependencies: [14052, 14056, 5244, 2]
 // Exports: default
 
-// Module 14049 (usePremiumGroupPrimaryName)
-import UserUtils from "UserUtils" /* 5242 */;
-import usePremiumGroupMembershipDefault from "usePremiumGroupMembership" /* 14050 */;
-import usePremiumGroupMembersDefault from "usePremiumGroupMembers" /* 14054 */;
+// Module 14051 (usePremiumGroupPrimaryName)
+import UserUtils from "UserUtils" /* 5244 */;
+import usePremiumGroupMembershipDefault from "usePremiumGroupMembership" /* 14052 */;
+import usePremiumGroupMembersDefault from "usePremiumGroupMembers" /* 14056 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/premium_group/hooks/usePremiumGroupPrimaryName.tsx");

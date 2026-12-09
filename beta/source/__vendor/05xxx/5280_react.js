@@ -1,0 +1,10 @@
+// Module ID: 5280
+// Function ID: 5281
+// Name: react
+// Dependencies: [5281]
+
+// Module 5280 (react)
+import react from "react" /* 5281 */;
+
+
+export default react;

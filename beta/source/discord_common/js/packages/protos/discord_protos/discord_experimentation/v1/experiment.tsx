@@ -1,14 +1,14 @@
-// Module ID: 5814
-// Function ID: 5815
+// Module ID: 5816
+// Function ID: 5817
 // Name: experiment
-// Dependencies: [32, 1198, 1227, 1228, 5815, 5816, 2]
+// Dependencies: [32, 1198, 1227, 1228, 5817, 5818, 2]
 
-// Module 5814 (experiment)
+// Module 5816 (experiment)
 import _mod1198 from "module_1198" /* 1198 */;
 import timestamp from "timestamp" /* 1227 */;
 import wrappers from "wrappers" /* 1228 */;
-import rules from "rules" /* 5815 */;
-import duration from "duration" /* 5816 */;
+import rules from "rules" /* 5817 */;
+import duration from "duration" /* 5818 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

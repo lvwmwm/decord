@@ -1,16 +1,16 @@
-// Module ID: 9826
-// Function ID: 9827
+// Module ID: 9828
+// Function ID: 9829
 // Name: trackAppStoreOverlaySurfaceClicked
-// Dependencies: [9666, 9665, 9766, 9677, 6055, 6059, 2]
+// Dependencies: [9668, 9667, 9768, 9679, 6057, 6061, 2]
 // Exports: trackAppStoreOverlaySurfaceClickedForAdContent, trackAppStoreOverlaySurfaceClickedForQuest
 
-// Module 9826 (trackAppStoreOverlaySurfaceClicked)
-import QuestTypes from "QuestTypes" /* 6055 */;
-import AdCreativeType from "AdCreativeType" /* 6059 */;
-import captureAdUserAction4 from "captureAdUserAction" /* 9665 */;
-import AnalyticsActions from "AnalyticsActions" /* 9666 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9677 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9766 */;
+// Module 9828 (trackAppStoreOverlaySurfaceClicked)
+import QuestTypes from "QuestTypes" /* 6057 */;
+import AdCreativeType from "AdCreativeType" /* 6061 */;
+import captureAdUserAction4 from "captureAdUserAction" /* 9667 */;
+import AnalyticsActions from "AnalyticsActions" /* 9668 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9679 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9768 */;
 import size from "module_2" /* 2 */;
 
 function captureAppStoreOverlaySurfaceClick(overlaySurface, arg1, arg2) {

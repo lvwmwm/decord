@@ -1,26 +1,26 @@
-// Module ID: 13120
-// Function ID: 13121
+// Module ID: 13122
+// Function ID: 13123
 // Name: AppLauncherOnboardingChatInputButtonAnimation
-// Dependencies: [19, 17, 5187, 21, 5186, 5727, 575, 5734, 6639, 504, 9029, 12912, 1658, 6588, 13121, 12940, 2]
+// Dependencies: [19, 17, 5189, 21, 5188, 5729, 575, 5736, 6641, 504, 9031, 12914, 1658, 6590, 13123, 12942, 2]
 // Exports: AppLauncherOnboardingChatInputButtonAnimation
 
-// Module 13120 (AppLauncherOnboardingChatInputButtonAnimation)
+// Module 13122 (AppLauncherOnboardingChatInputButtonAnimation)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1658 from "module_1658" /* 1658 */;
-import ButtonConstants from "ButtonConstants" /* 5727 */;
-import timing_timing from "timing/timing" /* 5734 */;
-import LottieAnimationViewDefault from "LottieAnimationView" /* 6588 */;
-import timingPresets from "timingPresets" /* 6639 */;
-import ClientThemesOverrides from "ClientThemesOverrides" /* 9029 */;
-import useAppLauncherOnboardingContentDefault from "useAppLauncherOnboardingContent" /* 12912 */;
-import AssetRegistry from "AssetRegistry" /* 12940 */;
-import AssetRegistry2 from "AssetRegistry" /* 13121 */;
+import ButtonConstants from "ButtonConstants" /* 5729 */;
+import timing_timing from "timing/timing" /* 5736 */;
+import LottieAnimationViewDefault from "LottieAnimationView" /* 6590 */;
+import timingPresets from "timingPresets" /* 6641 */;
+import ClientThemesOverrides from "ClientThemesOverrides" /* 9031 */;
+import useAppLauncherOnboardingContentDefault from "useAppLauncherOnboardingContent" /* 12914 */;
+import AssetRegistry from "AssetRegistry" /* 12942 */;
+import AssetRegistry2 from "AssetRegistry" /* 13123 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+import AccessibilityStore from "AccessibilityStore" /* 5189 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 let c3;

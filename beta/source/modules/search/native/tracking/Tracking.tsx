@@ -1,22 +1,22 @@
-// Module ID: 13234
-// Function ID: 13235
+// Module ID: 13236
+// Function ID: 13237
 // Name: Tracking
-// Dependencies: [5035, 5219, 13227, 9034, 1071, 13235, 13220, 5567, 5060, 13238, 13239, 1271, 5011, 13240, 2]
+// Dependencies: [5037, 5221, 13229, 9036, 1071, 13237, 13222, 5569, 5062, 13240, 13241, 1271, 5013, 13242, 2]
 
-// Module 13234 (Tracking)
+// Module 13236 (Tracking)
 import v1 from "v1" /* 1271 */;
-import UserSettings from "UserSettings" /* 5011 */;
-import FavoritesUtils from "FavoritesUtils" /* 5060 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
-import TrackingConstants from "TrackingConstants" /* 9034 */;
-import SearchUtils from "SearchUtils" /* 13220 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13235 */;
-import getSearchQueryContentCounts from "getSearchQueryContentCounts" /* 13238 */;
-import getSearchFilterCountsFromTokens from "getSearchFilterCountsFromTokens" /* 13239 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13240 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
-import SearchQueryStore from "SearchQueryStore" /* 13227 */;
+import UserSettings from "UserSettings" /* 5013 */;
+import FavoritesUtils from "FavoritesUtils" /* 5062 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5569 */;
+import TrackingConstants from "TrackingConstants" /* 9036 */;
+import SearchUtils from "SearchUtils" /* 13222 */;
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13237 */;
+import getSearchQueryContentCounts from "getSearchQueryContentCounts" /* 13240 */;
+import getSearchFilterCountsFromTokens from "getSearchFilterCountsFromTokens" /* 13241 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13242 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5221 */;
+import SearchQueryStore from "SearchQueryStore" /* 13229 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

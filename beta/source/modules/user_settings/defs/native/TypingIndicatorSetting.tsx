@@ -1,21 +1,21 @@
-// Module ID: 17399
-// Function ID: 17400
+// Module ID: 17401
+// Function ID: 17402
 // Name: TypingIndicatorSetting
-// Dependencies: [19, 1071, 21, 17400, 16643, 5019, 16642, 5016, 11776, 1113, 4340, 17401, 17403, 2]
+// Dependencies: [19, 1071, 21, 17402, 16645, 5021, 16644, 5018, 11778, 1113, 4342, 17403, 17405, 2]
 
-// Module 17399 (TypingIndicatorSetting)
+// Module 17401 (TypingIndicatorSetting)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
-import _modDef4340 from "module_4340" /* 4340 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5016 */;
-import dismissible_content from "dismissible_content" /* 5019 */;
-import DismissiblePremiumNewBadgeDefault from "DismissiblePremiumNewBadge" /* 16642 */;
-import CustomTypingIndicatorNewPresetsExperiment from "CustomTypingIndicatorNewPresetsExperiment" /* 17400 */;
-import ChatDotsIcon from "ChatDotsIcon" /* 17401 */;
+import _modDef4342 from "module_4342" /* 4342 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5018 */;
+import dismissible_content from "dismissible_content" /* 5021 */;
+import DismissiblePremiumNewBadgeDefault from "DismissiblePremiumNewBadge" /* 16644 */;
+import CustomTypingIndicatorNewPresetsExperiment from "CustomTypingIndicatorNewPresetsExperiment" /* 17402 */;
+import ChatDotsIcon from "ChatDotsIcon" /* 17403 */;
 import react from "react" /* 19 */;
-import DismissibleBadgeUtils_mod from "DismissibleBadgeUtils" /* 16643 */;
-import SettingBuilders from "SettingBuilders" /* 11776 */;
+import DismissibleBadgeUtils_mod from "DismissibleBadgeUtils" /* 16645 */;
+import SettingBuilders from "SettingBuilders" /* 11778 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -36,7 +36,7 @@ let closure_6 = DismissibleBadgeUtils.createDismissibleBadgePreNavigationAction(
 let obj = {
   useTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef4340["pT+BVM"]);
+    return intl.string(_modDef4342["pT+BVM"]);
   },
   parent: null,
   IconComponent: ChatDotsIcon.ChatDotsIcon,
@@ -50,7 +50,7 @@ let obj = {
   usePreNavigationAction() {
     let closure_2;
     let enabled;
-    let obj = enabled(17400);
+    let obj = enabled(17402);
     enabled = obj.useCustomTypingIndicatorNewPresetsConfig("TypingIndicatorSetting").enabled;
     const tmp = closure_5();
     let closure_1 = tmp;

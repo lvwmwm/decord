@@ -1,12 +1,12 @@
-// Module ID: 14592
-// Function ID: 14593
+// Module ID: 14594
+// Function ID: 14595
 // Name: useSelectedActiveStream
-// Dependencies: [5380, 5768, 504, 2]
+// Dependencies: [5382, 5770, 504, 2]
 // Exports: default
 
-// Module 14592 (useSelectedActiveStream)
-import ChannelRTCStore from "ChannelRTCStore" /* 5380 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5768 */;
+// Module 14594 (useSelectedActiveStream)
+import ChannelRTCStore from "ChannelRTCStore" /* 5382 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5770 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

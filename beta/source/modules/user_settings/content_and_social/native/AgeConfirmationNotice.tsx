@@ -1,19 +1,19 @@
-// Module ID: 16747
-// Function ID: 16748
+// Module ID: 16749
+// Function ID: 16750
 // Name: AgeConfirmationNotice
-// Dependencies: [19, 17, 7946, 21, 8274, 16605, 5896, 2194, 7975, 5844, 575, 8036, 1113, 5708, 2]
+// Dependencies: [19, 17, 7948, 21, 8276, 16607, 5898, 2194, 7977, 5846, 575, 8038, 1113, 5710, 2]
 // Exports: default
 
-// Module 16747 (AgeConfirmationNotice)
+// Module 16749 (AgeConfirmationNotice)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2194 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import LinkingDefault from "Linking" /* 5896 */;
-import SafetySettingsUtils from "SafetySettingsUtils" /* 16605 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import LinkingDefault from "Linking" /* 5898 */;
+import SafetySettingsUtils from "SafetySettingsUtils" /* 16607 */;
 import react from "react" /* 19 */;
-import Constants from "Constants" /* 7946 */;
+import Constants from "Constants" /* 7948 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -32,7 +32,7 @@ export default function AgeConfirmationNotice() {
   let obj6;
   let onPress;
   let sensitiveContentFilterHelpArticle;
-  let obj = sensitiveContentFilterHelpArticle(8274);
+  let obj = sensitiveContentFilterHelpArticle(8276);
   sensitiveContentFilterHelpArticle = obj.useSensitiveContentFilterHelpArticle();
   const effect = react.useEffect(() => {
     const obj = sensitiveContentFilterHelpArticle(dependencyMap[5]);
@@ -56,7 +56,7 @@ export default function AgeConfirmationNotice() {
     const result1 = obj3.trackSafetySettingsNoticeAnalytics(constants2.AGE_CONFIRMATION_NOTICE, constants.CONFIRM_AGE);
   }, []);
   ({ type: "info", message: intl.format(sensitiveContentFilterHelpArticle(1113).t.mFgsfg, obj5), role: "status", action: obj6 });
-  const InlineNotice = sensitiveContentFilterHelpArticle(8036).InlineNotice;
+  const InlineNotice = sensitiveContentFilterHelpArticle(8038).InlineNotice;
   intl = sensitiveContentFilterHelpArticle(1113).intl;
   obj5 = {
     hook(children) {

@@ -1,15 +1,15 @@
-// Module ID: 13451
-// Function ID: 13452
+// Module ID: 13453
+// Function ID: 13454
 // Name: useGuildPowerupOnActivate
-// Dependencies: [19, 5057, 8447, 8457, 13452, 504, 13453, 7610, 13454, 8446, 5617, 13429, 6039, 13455, 5755, 10178, 2]
+// Dependencies: [19, 5059, 8449, 8459, 13454, 504, 13455, 7612, 13456, 8448, 5619, 13431, 6041, 13457, 5757, 10180, 2]
 // Exports: default
 
-// Module 13451 (useGuildPowerupOnActivate)
-import GuildBoostingUtils from "GuildBoostingUtils" /* 8446 */;
+// Module 13453 (useGuildPowerupOnActivate)
+import GuildBoostingUtils from "GuildBoostingUtils" /* 8448 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8447 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8457 */;
+import GuildStore from "GuildStore" /* 5059 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8449 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8459 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -18,7 +18,7 @@ let _require, closure_4, importDefault;
 let metroImportDefault;
 let metroRequire;
 let tmp;
-const BoostingActionCreators = tmp(6039);
+const BoostingActionCreators = tmp(6041);
 ({ BoostPurchaseIntent: metroRequire, GuildPowerupType: metroImportDefault } = GuildPowerupsConstants);
 let result = size.fileFinishedImporting("modules/premium/powerups/native/hooks/useGuildPowerupOnActivate.tsx");
 
@@ -52,7 +52,7 @@ export default function useGuildPowerupOnActivate(arg0, arg1) {
           if (closure_4 >= PERK.cost) {
             onToggle(true);
           } else {
-            const diff = tmp15.cost - tmp16;
+            const diff = tmp16.cost - tmp17;
             const obj5 = diff(onToggle[9]);
             let availableGuildBoostSlots = obj5.getAvailableGuildBoostSlots(analyticsLocations.boostSlots);
             if (PERK.type === handleMobileWebRedirectCheckout.LEVEL) {
@@ -60,7 +60,7 @@ export default function useGuildPowerupOnActivate(arg0, arg1) {
             } else {
               PERK = shouldUseMobileWebRedirectCheckout.PERK;
             }
-            let obj = PERK(tmp19[10]);
+            let obj = PERK(tmp20[10]);
             obj.hideActionSheet(diff(onToggle[11]).GUILD_POWERUPS_BOTTOM_SHEET_KEY);
             if (availableGuildBoostSlots.length > 0) {
               let obj2 = {
@@ -78,8 +78,8 @@ export default function useGuildPowerupOnActivate(arg0, arg1) {
               diff(onToggle[12]);
               openTransferModal(obj2);
             } else {
-              const tmp22 = shouldUseMobileWebRedirectCheckout;
-              if (tmp22) {
+              const tmp6 = shouldUseMobileWebRedirectCheckout;
+              if (tmp6) {
                 handleMobileWebRedirectCheckout(analyticsLocations, tmp.id);
               } else {
                 const obj3 = {
@@ -116,8 +116,8 @@ export default function useGuildPowerupOnActivate(arg0, arg1) {
                               return obj.popWithKey(diff(onToggle[15]).PREMIUM_KEY);
                             }
                 };
-                const tmp18Result2 = diff(onToggle[13]);
-                const result = tmp18Result2.launchGuildBoostFlowOrAlert(obj3);
+                const tmp19Result2 = diff(onToggle[13]);
+                const result = tmp19Result2.launchGuildBoostFlowOrAlert(obj3);
               }
             }
           }

@@ -1,14 +1,14 @@
-// Module ID: 18513
-// Function ID: 18514
+// Module ID: 18515
+// Function ID: 18516
 // Name: GuildsBarDnDStore
-// Dependencies: [6043, 1260, 1658, 1265, 1244, 5101, 2]
+// Dependencies: [6045, 1260, 1658, 1265, 1244, 5103, 2]
 // Exports: useFolderBGHeightOffset, useItemDragState
 
-// Module 18513 (GuildsBarDnDStore)
+// Module 18515 (GuildsBarDnDStore)
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import react_native from "react-native" /* 1265 */;
-import _slicedToArray from "_slicedToArray" /* 5101 */;
-import SortedGuildStore from "SortedGuildStore" /* 6043 */;
+import _slicedToArray from "_slicedToArray" /* 5103 */;
+import SortedGuildStore from "SortedGuildStore" /* 6045 */;
 import module_1260 from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
 
@@ -77,7 +77,7 @@ const withEqualityFn = module_1260.createWithEqualityFn((arg0, arg1) => {
       } else {
         const obj4 = dropSpecs(tmp2[3]);
         obj4.batchUpdates(() => {
-          const obj = { dropSpecs, dragSpecs: "t", overSpecs: "JSON" };
+          const obj = { dropSpecs, dragSpecs: "t", overSpecs: "push" };
           return dropSpecs(obj);
         });
         const _clearTimeout = clearTimeout;
@@ -108,7 +108,7 @@ const withEqualityFn = module_1260.createWithEqualityFn((arg0, arg1) => {
       obj.addBreadcrumb(obj2);
       if (null != dropSpecs) {
         const obj4 = react_native;
-        obj4.batchUpdates(() => closure_1_0({ dropSpecs: "fill" }));
+        obj4.batchUpdates(() => closure_1_0({ dropSpecs: "includes" }));
         const _clearTimeout = clearTimeout;
         clearTimeout(c5);
         if (null == dragSpecs) {

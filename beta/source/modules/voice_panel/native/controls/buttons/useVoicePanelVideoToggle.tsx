@@ -1,25 +1,25 @@
-// Module ID: 18641
-// Function ID: 18642
+// Module ID: 18647
+// Function ID: 18648
 // Name: useVoicePanelVideoToggle
-// Dependencies: [19, 9870, 5035, 5057, 2136, 5118, 5398, 21, 504, 5793, 14621, 5630, 14624, 1113, 18642, 9229, 9893, 2]
+// Dependencies: [19, 9872, 5037, 5059, 2136, 5120, 5400, 21, 504, 5795, 14623, 5632, 14626, 1113, 18648, 9231, 9895, 2]
 // Exports: default
 
-// Module 18641 (useVoicePanelVideoToggle)
+// Module 18647 (useVoicePanelVideoToggle)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
-import Constants from "Constants" /* 5398 */;
-import useAlertStore from "useAlertStore" /* 5630 */;
-import StreamPermissionUtils from "StreamPermissionUtils" /* 5793 */;
-import CallsUtils from "CallsUtils" /* 9229 */;
-import openIgnoreThermalStateAlert from "openIgnoreThermalStateAlert" /* 9893 */;
-import VoicePanelVideoGuardErrorAlert from "VoicePanelVideoGuardErrorAlert" /* 14624 */;
-import VoicePanelNoVideoPermissionsAlert from "VoicePanelNoVideoPermissionsAlert" /* 18642 */;
+import Constants from "Constants" /* 5400 */;
+import useAlertStore from "useAlertStore" /* 5632 */;
+import StreamPermissionUtils from "StreamPermissionUtils" /* 5795 */;
+import CallsUtils from "CallsUtils" /* 9231 */;
+import openIgnoreThermalStateAlert from "openIgnoreThermalStateAlert" /* 9895 */;
+import VoicePanelVideoGuardErrorAlert from "VoicePanelVideoGuardErrorAlert" /* 14626 */;
+import VoicePanelNoVideoPermissionsAlert from "VoicePanelNoVideoPermissionsAlert" /* 18648 */;
 import react from "react" /* 19 */;
-import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 9870 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildStore from "GuildStore" /* 5057 */;
+import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 9872 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import GuildStore from "GuildStore" /* 5059 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
+import PermissionStore from "PermissionStore" /* 5120 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

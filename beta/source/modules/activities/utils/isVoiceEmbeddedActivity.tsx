@@ -1,15 +1,15 @@
-// Module ID: 11731
-// Function ID: 11732
+// Module ID: 11733
+// Function ID: 11734
 // Name: isVoiceEmbeddedActivity
-// Dependencies: [502, 5035, 5089, 5392, 1092, 2]
+// Dependencies: [502, 5037, 5091, 5394, 1092, 2]
 // Exports: default
 
-// Module 11731 (isVoiceEmbeddedActivity)
+// Module 11733 (isVoiceEmbeddedActivity)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
-import VoiceStateStore from "VoiceStateStore" /* 5392 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5091 */;
+import VoiceStateStore from "VoiceStateStore" /* 5394 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/utils/isVoiceEmbeddedActivity.tsx");

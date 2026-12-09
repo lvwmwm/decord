@@ -1,12 +1,12 @@
-// Module ID: 16393
-// Function ID: 16394
+// Module ID: 16395
+// Function ID: 16396
 // Name: getVolumeForSound
-// Dependencies: [2136, 5558, 5011, 2]
+// Dependencies: [2136, 5560, 5013, 2]
 // Exports: default, getPerceptualSoundboardVolume
 
-// Module 16393 (getVolumeForSound)
-import UserSettings from "UserSettings" /* 5011 */;
-import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 5558 */;
+// Module 16395 (getVolumeForSound)
+import UserSettings from "UserSettings" /* 5013 */;
+import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 5560 */;
 import MediaEngineStore from "MediaEngineStore" /* 2136 */;
 import size from "module_2" /* 2 */;
 

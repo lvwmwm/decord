@@ -1,12 +1,12 @@
-// Module ID: 8375
-// Function ID: 8376
+// Module ID: 8377
+// Function ID: 8378
 // Name: GuildTagConstants
-// Dependencies: [1071, 8376, 2]
+// Dependencies: [1071, 8378, 2]
 // Exports: getRandomGuildTagBadgeKind, getRandomGuildTagBadgePreset
 
-// Module 8375 (GuildTagConstants)
+// Module 8377 (GuildTagConstants)
 import Constants from "Constants" /* 1071 */;
-import Powerups from "Powerups" /* 8376 */;
+import Powerups from "Powerups" /* 8378 */;
 import size from "module_2" /* 2 */;
 
 let GUILD_TAGS_BADGE_PACK_CREEPY_CRAWLIES;

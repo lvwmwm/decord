@@ -1,13 +1,13 @@
-// Module ID: 18112
-// Function ID: 18113
+// Module ID: 18114
+// Function ID: 18115
 // Name: components/MFA
-// Dependencies: [19, 502, 21, 12, 1505, 7268, 504, 5856, 17725, 1361, 575, 2]
+// Dependencies: [19, 502, 21, 12, 1505, 7270, 504, 5858, 17727, 1361, 575, 2]
 // Exports: default
 
-// Module 18112 (components/MFA)
+// Module 18114 (components/MFA)
 import _modDef12 from "module_12" /* 12 */;
 import Fragment from "Fragment" /* 21 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5856 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5858 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
@@ -37,7 +37,7 @@ export default function ConnectedMFA() {
   let obj2 = isMultiAccount(1505);
   navigation = obj2.useNavigation();
   if (inContainer) {
-    inContainer = navigation(7268)();
+    inContainer = navigation(7270)();
   }
   const items = [AuthenticationStore];
   const items1 = [isMultiAccount];
@@ -61,7 +61,7 @@ export default function ConnectedMFA() {
   }, items2);
   const obj3 = { mfaChallenge: stateFromStores, finish: callback, handleOnClose: callback1, ignoreKeyboard: inContainer, containerStyle: tmp9, headerStatusBarHeight: num, headerLeftContainerStyle: tmp10, headerRightContainerStyle: tmp12 };
   tmp9 = undefined;
-  const MFAModal = tmp(17725).MFAModal;
+  const MFAModal = tmp(17727).MFAModal;
   const tmp8 = jsx;
   if (inContainer) {
     tmp9 = closure_7;

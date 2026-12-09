@@ -1,20 +1,20 @@
-// Module ID: 7846
-// Function ID: 7847
-// Dependencies: [19, 17, 21, 5186, 575, 7568, 5904, 7847, 5708, 1113, 5722, 5755, 2]
+// Module ID: 7848
+// Function ID: 7849
+// Dependencies: [19, 17, 21, 5188, 575, 7570, 5906, 7849, 5710, 1113, 5724, 5757, 2]
 // Exports: default
 
-// Module 7846
+// Module 7848
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7568 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7847 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5757 */;
+import FastImageDefault from "FastImage" /* 5906 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7570 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7849 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -63,7 +63,7 @@ export default function ErrorResult(error) {
           return arr.pop();
         }
     };
-    const Button = tmp3(5722).Button;
+    const Button = tmp3(5724).Button;
     intl2 = tmp3(1113).intl;
     tmp6Result = tmp6(Button, obj5);
   }

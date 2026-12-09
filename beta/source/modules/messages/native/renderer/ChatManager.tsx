@@ -1,12 +1,12 @@
-// Module ID: 11821
-// Function ID: 11822
+// Module ID: 11823
+// Function ID: 11824
 // Name: ChatManager
-// Dependencies: [8347, 11822, 1346, 2]
+// Dependencies: [8349, 11824, 1346, 2]
 
-// Module 11821 (ChatManager)
+// Module 11823 (ChatManager)
 import _modDef1346 from "module_1346" /* 1346 */;
-import getEmbeddedActivityKeyDefault from "getEmbeddedActivityKey" /* 11822 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8347 */;
+import getEmbeddedActivityKeyDefault from "getEmbeddedActivityKey" /* 11824 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8349 */;
 import size from "module_2" /* 2 */;
 
 let c2;

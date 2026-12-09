@@ -1,28 +1,28 @@
-// Module ID: 19695
-// Function ID: 19696
+// Module ID: 19704
+// Function ID: 19705
 // Name: PlayableGameScreen
-// Dependencies: [32, 19, 17, 5381, 17107, 1071, 5382, 21, 5186, 575, 1633, 16993, 19696, 19698, 1506, 19699, 504, 5630, 7785, 5634, 1113, 9865, 13577, 19053, 16363, 19700, 19702, 19703, 5247, 2]
+// Dependencies: [32, 19, 17, 5383, 17109, 1071, 5384, 21, 5188, 575, 1633, 16995, 19705, 19707, 1506, 19708, 504, 5632, 7787, 5636, 1113, 9867, 13579, 19062, 16365, 19709, 19711, 19712, 5249, 2]
 // Exports: default
 
-// Module 19695 (PlayableGameScreen)
+// Module 19704 (PlayableGameScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1113 */;
 import Link from "Link" /* 1506 */;
-import native from "native" /* 5247 */;
-import useAlertStore from "useAlertStore" /* 5630 */;
-import AlertModal from "AlertModal" /* 5634 */;
-import PlayableGameHeader from "PlayableGameHeader" /* 19696 */;
-import PlayableFrameBanner from "PlayableFrameBanner" /* 19698 */;
-import waitForPlayableOpenTransitionDefault from "waitForPlayableOpenTransition" /* 19699 */;
+import native from "native" /* 5249 */;
+import useAlertStore from "useAlertStore" /* 5632 */;
+import AlertModal from "AlertModal" /* 5636 */;
+import PlayableGameHeader from "PlayableGameHeader" /* 19705 */;
+import PlayableFrameBanner from "PlayableFrameBanner" /* 19707 */;
+import waitForPlayableOpenTransitionDefault from "waitForPlayableOpenTransition" /* 19708 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import FramesStore from "FramesStore" /* 5381 */;
-import PlayableStore from "PlayableStore" /* 17107 */;
-import FramesConstants from "FramesConstants" /* 5382 */;
+import FramesStore from "FramesStore" /* 5383 */;
+import PlayableStore from "PlayableStore" /* 17109 */;
+import FramesConstants from "FramesConstants" /* 5384 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -102,7 +102,7 @@ function PlayableGameScreenBody(navigation) {
       const tmp2 = require;
       const tmp7 = frameId;
       if (null != FramesStore.getFrame(frameId)) {
-        const tmp2Result = tmp2(7785);
+        const tmp2Result = tmp2(7787);
         tmp2Result.leaveFrame(tmp7);
       }
     }

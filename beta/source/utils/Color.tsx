@@ -1,9 +1,9 @@
-// Module ID: 5184
-// Function ID: 5185
+// Module ID: 5186
+// Function ID: 5187
 // Name: utils/Color
 // Dependencies: [32, 2]
 
-// Module 5184 (utils/Color)
+// Module 5186 (utils/Color)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

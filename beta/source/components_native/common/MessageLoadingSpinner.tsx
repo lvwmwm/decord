@@ -1,20 +1,20 @@
-// Module ID: 14182
-// Function ID: 14183
+// Module ID: 14184
+// Function ID: 14185
 // Name: MessageLoadingSpinner
-// Dependencies: [19, 17, 21, 1381, 5699, 575, 6645, 2]
+// Dependencies: [19, 17, 21, 1381, 5701, 575, 6647, 2]
 // Exports: default
 
-// Module 14182 (MessageLoadingSpinner)
+// Module 14184 (MessageLoadingSpinner)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useToken2 from "useToken" /* 5699 */;
+import useToken2 from "useToken" /* 5701 */;
 import react from "react" /* 19 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const ActivityIndicator_ActivityIndicator = tmp(6645);
+const ActivityIndicator_ActivityIndicator = tmp(6647);
 const requireNativeComponent = react_native.requireNativeComponent;
 const jsx = Fragment.jsx;
 let result = null;

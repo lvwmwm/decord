@@ -1,10 +1,10 @@
-// Module ID: 15645
-// Function ID: 15646
+// Module ID: 15647
+// Function ID: 15648
 // Name: ProfileEmbedShareButtonMobileExperiment
 // Dependencies: [1454, 2]
 // Exports: useIsProfileEmbedShareButtonMobileEnabled
 
-// Module 15645 (ProfileEmbedShareButtonMobileExperiment)
+// Module 15647 (ProfileEmbedShareButtonMobileExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

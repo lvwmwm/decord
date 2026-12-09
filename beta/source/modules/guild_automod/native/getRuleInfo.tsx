@@ -1,18 +1,18 @@
-// Module ID: 20392
-// Function ID: 20393
+// Module ID: 20401
+// Function ID: 20402
 // Name: getRuleInfo
-// Dependencies: [12435, 6758, 20393, 20395, 17961, 12026, 20396, 5913, 2]
+// Dependencies: [12437, 6760, 20402, 20404, 17963, 12028, 20405, 5915, 2]
 // Exports: getRuleInfo
 
-// Module 20392 (getRuleInfo)
-import LinkIcon from "LinkIcon" /* 5913 */;
-import AtIcon from "AtIcon" /* 6758 */;
-import RobotIcon from "RobotIcon" /* 12026 */;
-import Constants from "Constants" /* 12435 */;
-import MenuIcon from "MenuIcon" /* 17961 */;
-import ChannelListPlusIcon from "ChannelListPlusIcon" /* 20393 */;
-import AssetRegistryDefault from "AssetRegistry" /* 20395 */;
-import BaseRuleInfo from "BaseRuleInfo" /* 20396 */;
+// Module 20401 (getRuleInfo)
+import LinkIcon from "LinkIcon" /* 5915 */;
+import AtIcon from "AtIcon" /* 6760 */;
+import RobotIcon from "RobotIcon" /* 12028 */;
+import Constants from "Constants" /* 12437 */;
+import MenuIcon from "MenuIcon" /* 17963 */;
+import ChannelListPlusIcon from "ChannelListPlusIcon" /* 20402 */;
+import AssetRegistryDefault from "AssetRegistry" /* 20404 */;
+import BaseRuleInfo from "BaseRuleInfo" /* 20405 */;
 import size from "module_2" /* 2 */;
 
 const AutomodTriggerType = Constants.AutomodTriggerType;

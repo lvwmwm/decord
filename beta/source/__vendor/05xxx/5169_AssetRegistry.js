@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/burst_reactions/mobile", scales: [1], hash: "34c7fc264851f4c80ac13e4a1fb0ab75", name: "SuperReactions_Mobile_Fusion_v1", type: "lottiejson" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/burst_reactions/mobile", scales: [1], hash: "bbb79ec99b60b3175960b9efa0cd6722", name: "SuperReactions_Mobile_Crystal_v1", type: "lottiejson" });

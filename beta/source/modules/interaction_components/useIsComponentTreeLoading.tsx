@@ -1,13 +1,13 @@
-// Module ID: 12316
-// Function ID: 12317
+// Module ID: 12318
+// Function ID: 12319
 // Name: useIsComponentTreeLoading
-// Dependencies: [19, 6118, 8608, 6127, 5848, 2]
+// Dependencies: [19, 6120, 8610, 6129, 5850, 2]
 // Exports: useIsComponentTreeLoading
 
-// Module 12316 (useIsComponentTreeLoading)
-import usePreviousDefault from "usePrevious" /* 5848 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6118 */;
-import InteractionComponentTypes from "InteractionComponentTypes" /* 6127 */;
+// Module 12318 (useIsComponentTreeLoading)
+import usePreviousDefault from "usePrevious" /* 5850 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6120 */;
+import InteractionComponentTypes from "InteractionComponentTypes" /* 6129 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -41,7 +41,7 @@ export function useIsComponentTreeLoading(memo, callback) {
       obj = { loading: true, component: tmp };
       const obj2 = { loading: true, component: tmp };
     } else {
-      obj = { loading: false, component: "t" };
+      obj = { loading: false, component: "isArray" };
     }
     return obj;
   }, items1);

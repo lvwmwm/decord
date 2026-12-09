@@ -1,15 +1,15 @@
-// Module ID: 10566
-// Function ID: 10567
+// Module ID: 10568
+// Function ID: 10569
 // Name: PresenceActivityStatus
-// Dependencies: [19, 21, 9298, 5571, 7860, 6774, 5570, 10567, 10562, 10568, 10561, 10564, 2]
+// Dependencies: [19, 21, 9300, 5573, 7862, 6776, 5572, 10569, 10564, 10570, 10563, 10566, 2]
 // Exports: default
 
-// Module 10566 (PresenceActivityStatus)
-import ActivityTypes from "ActivityTypes" /* 5570 */;
-import conjurePresenceActivity from "conjurePresenceActivity" /* 5571 */;
-import AppsIcon from "AppsIcon" /* 6774 */;
-import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9298 */;
-import getActivityStatusTextDefault from "getActivityStatusText" /* 10568 */;
+// Module 10568 (PresenceActivityStatus)
+import ActivityTypes from "ActivityTypes" /* 5572 */;
+import conjurePresenceActivity from "conjurePresenceActivity" /* 5573 */;
+import AppsIcon from "AppsIcon" /* 6776 */;
+import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9300 */;
+import getActivityStatusTextDefault from "getActivityStatusText" /* 10570 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -46,19 +46,19 @@ export default function PresenceActivityStatus(hideText) {
     const obj = conjurePresenceActivity;
     if (!obj.isConjurePresenceActivity(activity)) {
       if (activity.type === ActivityTypes.ActivityTypes.PLAYING) {
-        GameControllerIcon = tmp3(7860).GameControllerIcon;
+        GameControllerIcon = tmp3(7862).GameControllerIcon;
       } else if (activity.type === ActivityTypes.ActivityTypes.LISTENING) {
-        GameControllerIcon = tmp3(10567).MusicIcon;
+        GameControllerIcon = tmp3(10569).MusicIcon;
       } else {
         if (activity.type !== ActivityTypes.ActivityTypes.WATCHING) {
           if (activity.type !== ActivityTypes.ActivityTypes.STREAMING) {
             GameControllerIcon = null;
             if (activity.type === ActivityTypes.ActivityTypes.COMPETING) {
-              GameControllerIcon = tmp3(7860).GameControllerIcon;
+              GameControllerIcon = tmp3(7862).GameControllerIcon;
             }
           }
         }
-        GameControllerIcon = tmp3(10562).TvIcon;
+        GameControllerIcon = tmp3(10564).TvIcon;
       }
     }
     let tmp7 = !hideIcon;
@@ -69,13 +69,13 @@ export default function PresenceActivityStatus(hideText) {
     }
     if (tmp7) {
       const obj2 = { icon: GameControllerIcon, style: iconStyle };
-      tmp7 = _false(tmp(10561), obj2);
+      tmp7 = _false(tmp(10563), obj2);
     }
     const items = [tmp7, ];
     let tmp10 = !flag;
     if (tmp10) {
       const obj3 = { style: textStyle, maxFontSizeMultiplier, children: text };
-      tmp10 = _false(tmp(10564), obj3);
+      tmp10 = _false(tmp(10566), obj3);
     }
     const obj4 = { children: items };
     items[1] = tmp10;

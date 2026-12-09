@@ -1,14 +1,14 @@
-// Module ID: 16821
-// Function ID: 16822
+// Module ID: 16823
+// Function ID: 16824
 // Name: useSelectedTeenUser
-// Dependencies: [1389, 8280, 8277, 12500, 563, 2]
+// Dependencies: [1389, 8282, 8279, 12502, 563, 2]
 // Exports: useHasLoadedSettingsForTeen, useSelectedTeenUser, useShouldLoadSettingsForSelectedTeenUser, useTeenUserForId
 
-// Module 16821 (useSelectedTeenUser)
-import useIsParentExperienceDefault from "useIsParentExperience" /* 12500 */;
+// Module 16823 (useSelectedTeenUser)
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12502 */;
 import UserStore from "UserStore" /* 1389 */;
-import FamilyCenterControlledSettingsStore from "FamilyCenterControlledSettingsStore" /* 8280 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8277 */;
+import FamilyCenterControlledSettingsStore from "FamilyCenterControlledSettingsStore" /* 8282 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8279 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

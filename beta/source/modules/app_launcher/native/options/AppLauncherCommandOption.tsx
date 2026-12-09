@@ -1,27 +1,27 @@
-// Module ID: 13054
-// Function ID: 13055
+// Module ID: 13056
+// Function ID: 13057
 // Name: AppLauncherCommandOption
-// Dependencies: [19, 17, 1504, 21, 5186, 575, 2122, 13055, 13061, 13063, 13066, 13068, 13069, 13071, 6576, 13074, 13075, 13081, 6809, 6923, 2]
+// Dependencies: [19, 17, 1504, 21, 5188, 575, 2122, 13057, 13063, 13065, 13068, 13070, 13071, 13073, 6578, 13076, 13077, 13083, 6811, 6925, 2]
 // Exports: default
 
-// Module 13054 (AppLauncherCommandOption)
+// Module 13056 (AppLauncherCommandOption)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1504 */;
-import utils_AutocompleteUtilsDefault from "utils/AutocompleteUtils" /* 6576 */;
-import AppLauncherChoicesOptionDefault from "AppLauncherChoicesOption" /* 13055 */;
-import AppLauncherAutocompleteOptionDefault from "AppLauncherAutocompleteOption" /* 13061 */;
-import AppLauncherTextInputOptionDefault from "AppLauncherTextInputOption" /* 13063 */;
-import AppLauncherAttachmentOptionDefault from "AppLauncherAttachmentOption" /* 13066 */;
-import AppLauncherBooleanOptionDefault from "AppLauncherBooleanOption" /* 13068 */;
-import AppLauncherMentionableOptionDefault from "AppLauncherMentionableOption" /* 13069 */;
-import AppLauncherMentionableListActionSheet from "AppLauncherMentionableListActionSheet" /* 13071 */;
-import AppLauncherRoleOptionDefault from "AppLauncherRoleOption" /* 13074 */;
-import AppLauncherUserOptionDefault from "AppLauncherUserOption" /* 13075 */;
-import AppLauncherChannelOptionDefault from "AppLauncherChannelOption" /* 13081 */;
+import utils_AutocompleteUtilsDefault from "utils/AutocompleteUtils" /* 6578 */;
+import AppLauncherChoicesOptionDefault from "AppLauncherChoicesOption" /* 13057 */;
+import AppLauncherAutocompleteOptionDefault from "AppLauncherAutocompleteOption" /* 13063 */;
+import AppLauncherTextInputOptionDefault from "AppLauncherTextInputOption" /* 13065 */;
+import AppLauncherAttachmentOptionDefault from "AppLauncherAttachmentOption" /* 13068 */;
+import AppLauncherBooleanOptionDefault from "AppLauncherBooleanOption" /* 13070 */;
+import AppLauncherMentionableOptionDefault from "AppLauncherMentionableOption" /* 13071 */;
+import AppLauncherMentionableListActionSheet from "AppLauncherMentionableListActionSheet" /* 13073 */;
+import AppLauncherRoleOptionDefault from "AppLauncherRoleOption" /* 13076 */;
+import AppLauncherUserOptionDefault from "AppLauncherUserOption" /* 13077 */;
+import AppLauncherChannelOptionDefault from "AppLauncherChannelOption" /* 13083 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -277,9 +277,9 @@ export default function AppLauncherCommandOption(option) {
           onPress() {
                   return onDismiss(option);
                 },
-          children: tmp13(tmp2(6923).CircleXIcon, { size: "md" })
+          children: tmp13(tmp2(6925).CircleXIcon, { size: "md" })
         };
-        const PressableOpacity = tmp2(6809).PressableOpacity;
+        const PressableOpacity = tmp2(6811).PressableOpacity;
         items[1] = tmp13(PressableOpacity, obj9);
         tmp61 = closure_6(View, obj7);
       }

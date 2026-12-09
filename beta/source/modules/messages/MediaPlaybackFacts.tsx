@@ -1,10 +1,10 @@
-// Module ID: 11485
-// Function ID: 11486
+// Module ID: 11487
+// Function ID: 11488
 // Name: MediaPlaybackFacts
 // Dependencies: [2]
 // Exports: clearMediaPlaybackFactsForTest, getMediaPlaybackFacts, mediaItemIdFromSource, rememberMediaPlaybackFacts, resolveReportedMediaFacts
 
-// Module 11485 (MediaPlaybackFacts)
+// Module 11487 (MediaPlaybackFacts)
 import size_mod from "module_2" /* 2 */;
 
 let set;

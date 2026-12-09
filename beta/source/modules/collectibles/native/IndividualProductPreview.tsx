@@ -1,23 +1,23 @@
-// Module ID: 8804
-// Function ID: 8805
+// Module ID: 8806
+// Function ID: 8807
 // Name: IndividualProductPreview
-// Dependencies: [19, 17, 1073, 21, 5186, 575, 5735, 8658, 8805, 10392, 14734, 14735, 2117, 1074, 14736, 14739, 2]
+// Dependencies: [19, 17, 1073, 21, 5188, 575, 5737, 8660, 8807, 10394, 14736, 14737, 2117, 1074, 14738, 14741, 2]
 // Exports: IndividualProductPreview
 
-// Module 8804 (IndividualProductPreview)
+// Module 8806 (IndividualProductPreview)
 import nativeDefault from "native" /* 575 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2117 */;
-import LinearGradientDefault from "LinearGradient" /* 5735 */;
-import useCurrentUser from "useCurrentUser" /* 8658 */;
-import ProfileEffectUserPreviewDefault from "ProfileEffectUserPreview" /* 8805 */;
-import ProfileFrameUserPreviewDefault from "ProfileFrameUserPreview" /* 10392 */;
-import AvatarDecorationProductPreviewDefault from "AvatarDecorationProductPreview" /* 14734 */;
-import NameplateProductPreviewDefault from "NameplateProductPreview" /* 14735 */;
+import LinearGradientDefault from "LinearGradient" /* 5737 */;
+import useCurrentUser from "useCurrentUser" /* 8660 */;
+import ProfileEffectUserPreviewDefault from "ProfileEffectUserPreview" /* 8807 */;
+import ProfileFrameUserPreviewDefault from "ProfileFrameUserPreview" /* 10394 */;
+import AvatarDecorationProductPreviewDefault from "AvatarDecorationProductPreview" /* 14736 */;
+import NameplateProductPreviewDefault from "NameplateProductPreview" /* 14737 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -151,11 +151,11 @@ export function IndividualProductPreview(arg0) {
     let tmp5;
     const ALL = tmp(1074).FractionalPremiumSKUsSets.ALL;
     if (ALL.has(product.skuId)) {
-      tmp5 = metroImportDefault(tmp(14736).FractionalNitroPreview, {});
+      tmp5 = metroImportDefault(tmp(14738).FractionalNitroPreview, {});
     } else {
       tmp5 = null;
       if (product.skuId === hasOwnProperty.ORB_PROFILE_BADGE) {
-        tmp5 = metroImportDefault(tmp(14739).OrbBadgePreview, {});
+        tmp5 = metroImportDefault(tmp(14741).OrbBadgePreview, {});
       }
     }
     return tmp5;

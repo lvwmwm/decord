@@ -1,14 +1,14 @@
-// Module ID: 14701
-// Function ID: 14702
+// Module ID: 14703
+// Function ID: 14704
 // Name: MediaViewerPager
-// Dependencies: [32, 19, 21, 8844, 8843, 11975, 14695, 1658, 14693, 5773, 6967, 8839, 1381, 14697, 14702, 14703, 2]
+// Dependencies: [32, 19, 21, 8846, 8845, 11977, 14697, 1658, 14695, 5775, 6969, 8841, 1381, 14699, 14704, 14705, 2]
 
-// Module 14701 (MediaViewerPager)
+// Module 14703 (MediaViewerPager)
 import Fragment from "Fragment" /* 21 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6967 */;
-import useMediaViewerSources from "useMediaViewerSources" /* 8839 */;
-import MediaViewerItemPresenterDefault from "MediaViewerItemPresenter" /* 14697 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 6969 */;
+import useMediaViewerSources from "useMediaViewerSources" /* 8841 */;
+import MediaViewerItemPresenterDefault from "MediaViewerItemPresenter" /* 14699 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -201,14 +201,14 @@ const memoResult = react.memo(function MediaViewerPager(entranceAnimationDriver)
     if (obj.isAndroid()) {
       num = 20;
     }
-    const Gesture = tmp(6967).Gesture;
+    const Gesture = tmp(6969).Gesture;
     const TapResult = Gesture.Tap();
     const runOnJSResult = TapResult.runOnJS(true);
     const enabledResult = runOnJSResult.enabled(!mediaItemHasSpoiler);
     const numberOfTapsResult = enabledResult.numberOfTaps(2);
     const maxDistanceResult = numberOfTapsResult.maxDistance(num);
     const onStartResult = maxDistanceResult.onStart(callback2);
-    const Gesture2 = tmp(6967).Gesture;
+    const Gesture2 = tmp(6969).Gesture;
     const TapResult1 = Gesture2.Tap();
     let tmp6 = !mediaItemHasSpoiler;
     const enabled = TapResult1.runOnJS(true).enabled;
@@ -223,16 +223,16 @@ const memoResult = react.memo(function MediaViewerPager(entranceAnimationDriver)
     const enabledResult1 = enabled(tmp6);
     const maxDistanceResult1 = enabledResult1.maxDistance(num);
     const onStartResult1 = maxDistanceResult1.onStart(callback1);
-    const Gesture3 = tmp(6967).Gesture;
+    const Gesture3 = tmp(6969).Gesture;
     const LongPressResult = Gesture3.LongPress();
     const runOnJSResult2 = LongPressResult.runOnJS(true);
     const enabledResult2 = runOnJSResult2.enabled(!mediaItemHasSpoiler);
     const onStartResult2 = enabledResult2.onStart(callback3);
-    const Gesture4 = tmp(6967).Gesture;
+    const Gesture4 = tmp(6969).Gesture;
     const Simultaneous = Gesture4.Simultaneous;
-    const Gesture5 = tmp(6967).Gesture;
+    const Gesture5 = tmp(6969).Gesture;
     const RaceResult = Gesture5.Race(onFinalizeResult, c19);
-    const Gesture6 = tmp(6967).Gesture;
+    const Gesture6 = tmp(6969).Gesture;
     return Simultaneous(RaceResult, Gesture6.Exclusive(onStartResult, onStartResult1), onStartResult2);
   }, items7);
   const items8 = [windowWidth, sharedValue1];

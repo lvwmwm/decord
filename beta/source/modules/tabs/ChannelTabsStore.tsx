@@ -1,29 +1,29 @@
-// Module ID: 13772
-// Function ID: 13773
+// Module ID: 13774
+// Function ID: 13775
 // Name: ChannelTabsStore
-// Dependencies: [109, 32, 1248, 502, 5223, 5089, 5219, 1389, 1071, 5042, 5410, 13773, 13774, 504, 572, 2]
+// Dependencies: [109, 32, 1248, 502, 5225, 5091, 5221, 1389, 1071, 5044, 5412, 13775, 13776, 504, 572, 2]
 
-// Module 13772 (ChannelTabsStore)
+// Module 13774 (ChannelTabsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 5042 */;
-import FrecencyDefault from "Frecency" /* 5410 */;
-import TabsExperiment from "TabsExperiment" /* 13774 */;
+import ChannelConstants from "ChannelConstants" /* 5044 */;
+import FrecencyDefault from "Frecency" /* 5412 */;
+import TabsExperiment from "TabsExperiment" /* 13776 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import DefaultRouteStore from "DefaultRouteStore" /* 5223 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
+import DefaultRouteStore from "DefaultRouteStore" /* 5225 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5091 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5221 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _null, _require;
 
-const f105993 = (arg0) => {
+const f106085 = (arg0) => {
   const tmp = handleChannelSelect(arg0);
   const found = items.find((id) => id.id === closure_1_14);
   let hasItem = null != found && set.has(found.id);
@@ -48,7 +48,7 @@ const f105993 = (arg0) => {
   }
   return false !== tmp || hasItem;
 };
-const f105995 = (id) => {
+const f106087 = (id) => {
   let diff;
   if (id.id !== closure_2_14) {
     return id;
@@ -63,9 +63,9 @@ const f105995 = (id) => {
     return obj;
   }
 };
-const f106002 = (pinned) => pinned.pinned;
-const f106003 = (pinned) => !pinned.pinned;
-const f106005 = (id) => id.id === closure_1_14;
+const f106094 = (pinned) => pinned.pinned;
+const f106095 = (pinned) => !pinned.pinned;
+const f106097 = (id) => id.id === closure_1_14;
 function _toPropertyKey(obj) {
   let StringResult = obj;
   if (typeof obj === "object") {
@@ -227,10 +227,10 @@ function navigateTo(routeTabForLocation2) {
                   return tmp;
                 });
                 const items1 = [];
-                const arraySpreadResult = HermesBuiltin.arraySpread(items1, mapped.filter(f106002), 0);
-                HermesBuiltin.arraySpread(items1, mapped.filter(f106003), arraySpreadResult);
+                const arraySpreadResult = HermesBuiltin.arraySpread(items1, mapped.filter(f106094), 0);
+                HermesBuiltin.arraySpread(items1, mapped.filter(f106095), arraySpreadResult);
                 _require = routeTabForLocation2;
-                items = items1.map(f105995);
+                items = items1.map(f106087);
               }
             }
             const tmp21 = createTab(routeTabForLocation2);
@@ -245,7 +245,7 @@ function navigateTo(routeTabForLocation2) {
           tmp15 = tmp26;
         } else {
           _require = routeTabForLocation2;
-          items = items.map(f105995);
+          items = items.map(f106087);
         }
         tmp7 = tmp15;
       }
@@ -266,7 +266,7 @@ function initializeTabs() {
     let tmp47;
     if (0 === items.length) {
       const _window3 = window;
-      const obj9 = routeTabForLocation2(13773);
+      const obj9 = routeTabForLocation2(13775);
       let routeTabForLocation = obj9.getRouteTabForLocation(window.location);
       if (null == routeTabForLocation) {
         const currentlySelectedChannelId = SelectedChannelStore.getCurrentlySelectedChannelId();
@@ -309,7 +309,7 @@ function initializeTabs() {
     if ("reload" === type) {
       if (items.some((id) => id.id === id)) {
         const _window2 = window;
-        const obj7 = routeTabForLocation2(13773);
+        const obj7 = routeTabForLocation2(13775);
         let routeTabForLocation1 = obj7.getRouteTabForLocation(window.location);
         const tmp35 = navigateTo;
         if (null == routeTabForLocation1) {
@@ -335,7 +335,7 @@ function initializeTabs() {
       }
       return flag2;
     }
-    let obj = routeTabForLocation2(13773);
+    let obj = routeTabForLocation2(13775);
     const _window = window;
     routeTabForLocation2 = obj.getRouteTabForLocation(window.location);
     if (null == routeTabForLocation2) {
@@ -356,7 +356,7 @@ function initializeTabs() {
     }
     if (routeTabForLocation2 == null) {
       const obj5 = { pathname: DefaultRouteStore.defaultRoute };
-      const tmp10Result = routeTabForLocation2(13773);
+      const tmp10Result = routeTabForLocation2(13775);
       routeTabForLocation2 = tmp10Result.getRouteTabForLocation(obj5);
     }
     flag2 = false;
@@ -390,14 +390,14 @@ function initializeTabs() {
             return tmp;
           });
           const items2 = [];
-          const arraySpreadResult = HermesBuiltin.arraySpread(items2, mapped.filter(f106002), 0);
-          HermesBuiltin.arraySpread(items2, mapped.filter(f106003), arraySpreadResult);
+          const arraySpreadResult = HermesBuiltin.arraySpread(items2, mapped.filter(f106094), 0);
+          HermesBuiltin.arraySpread(items2, mapped.filter(f106095), arraySpreadResult);
           items = items2;
         }
         flag2 = true;
-        const tmp10Result2 = routeTabForLocation2(13773);
+        const tmp10Result2 = routeTabForLocation2(13775);
         if (!tmp10Result2.isSameTabLocation(atResult, routeTabForLocation2)) {
-          items = items.map(f105995);
+          items = items.map(f106087);
           flag2 = true;
         }
       }
@@ -599,7 +599,7 @@ function loadTabsForUser(id) {
     }
     return tmp2;
   });
-  items = [...mapped.filter(f106002), ...mapped.filter(f106003)];
+  items = [...mapped.filter(f106094), ...mapped.filter(f106095)];
   activeTabId = undefined;
   if (tmp6 != null) {
     activeTabId = tmp6.activeTabId;
@@ -1149,10 +1149,10 @@ let obj2 = {
     }
     return false;
   },
-  CHANNEL_TABS_BACK: f105993,
-  CHANNEL_TABS_FORWARD: f105993,
-  CHANNEL_TABS_NAVIGATE_ROUTE: f105993,
-  CHANNEL_SELECT: f105993,
+  CHANNEL_TABS_BACK: f106085,
+  CHANNEL_TABS_FORWARD: f106085,
+  CHANNEL_TABS_NAVIGATE_ROUTE: f106085,
+  CHANNEL_SELECT: f106085,
   CHANNEL_DELETE: handleChannelDelete,
   CONNECTION_OPEN: function handleConnectionOpen() {
     c19 = true;
@@ -1203,15 +1203,15 @@ let obj2 = {
     return flag;
   }
 };
-let f60780 = () => {
+let f60820 = () => {
   let c15;
-  const found = closure_13.find(f106005);
+  const found = closure_13.find(f106097);
   let flag = false;
   if (closure_21) {
     flag = false;
     if (null != found) {
       const sum = found.index + -1;
-      f60780 = sum;
+      f60820 = sum;
       let closure_1 = tmp4;
       flag = false;
       if (null != found.entries[sum]) {
@@ -1233,7 +1233,7 @@ let f60780 = () => {
           let entries;
           let tmp = id;
           if (id.id === activeTabId) {
-            const obj = { id: id.id, pinned: true === id.pinned, entries, index: f60781 };
+            const obj = { id: id.id, pinned: true === id.pinned, entries, index: f60821 };
             entries = id.entries;
             const merged = Object.assign(closure_1);
             tmp = obj;
@@ -1245,15 +1245,15 @@ let f60780 = () => {
   }
   return flag;
 };
-let f60781 = () => {
+let f60821 = () => {
   let c15;
-  const found = closure_13.find(f106005);
+  const found = closure_13.find(f106097);
   let flag = false;
   if (closure_21) {
     flag = false;
     if (null != found) {
       const sum = found.index + 1;
-      f60781 = sum;
+      f60821 = sum;
       let closure_1 = tmp4;
       flag = false;
       if (null != found.entries[sum]) {
@@ -1275,7 +1275,7 @@ let f60781 = () => {
           let entries;
           let tmp = id;
           if (id.id === activeTabId) {
-            const obj = { id: id.id, pinned: true === id.pinned, entries, index: f60781 };
+            const obj = { id: id.id, pinned: true === id.pinned, entries, index: f60821 };
             entries = id.entries;
             const merged = Object.assign(closure_1);
             tmp = obj;
@@ -1352,7 +1352,7 @@ function handleNavigateRoute(arg0) {
           if (!hasItem) {
             tabId = null;
           }
-          closure_13 = closure_13.map(f105995);
+          closure_13 = closure_13.map(f106087);
         }
       }
     }

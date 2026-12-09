@@ -1,10 +1,10 @@
-// Module ID: 16608
-// Function ID: 16609
+// Module ID: 16610
+// Function ID: 16611
 // Name: UserSettingSearchStore
-// Dependencies: [5777, 2]
+// Dependencies: [5779, 2]
 
-// Module 16608 (UserSettingSearchStore)
-import ZustandStore from "ZustandStore" /* 5777 */;
+// Module 16610 (UserSettingSearchStore)
+import ZustandStore from "ZustandStore" /* 5779 */;
 import size from "module_2" /* 2 */;
 
 const zustandStore = ZustandStore.createZustandStore(() => ({ query: "", isActive: false, isFocused: false, selected: null }));

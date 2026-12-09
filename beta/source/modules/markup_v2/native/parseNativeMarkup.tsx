@@ -1,12 +1,12 @@
-// Module ID: 8521
-// Function ID: 8522
+// Module ID: 8523
+// Function ID: 8524
 // Name: parseNativeMarkup
-// Dependencies: [12, 8522, 8526, 2]
+// Dependencies: [12, 8524, 8528, 2]
 // Exports: default
 
-// Module 8521 (parseNativeMarkup)
-import Syntax from "Syntax" /* 8522 */;
-import transformNativeMarkupNode from "transformNativeMarkupNode" /* 8526 */;
+// Module 8523 (parseNativeMarkup)
+import Syntax from "Syntax" /* 8524 */;
+import transformNativeMarkupNode from "transformNativeMarkupNode" /* 8528 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 

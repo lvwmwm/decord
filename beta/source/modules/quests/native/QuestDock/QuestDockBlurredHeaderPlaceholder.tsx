@@ -1,18 +1,18 @@
-// Module ID: 17217
-// Function ID: 17218
+// Module ID: 17219
+// Function ID: 17220
 // Name: QuestDockBlurredHeaderPlaceholder
-// Dependencies: [19, 17, 6052, 17112, 21, 5186, 17113, 17218, 1658, 5904, 2]
+// Dependencies: [19, 17, 6054, 17114, 21, 5188, 17115, 17220, 1658, 5906, 2]
 
-// Module 17217 (QuestDockBlurredHeaderPlaceholder)
+// Module 17219 (QuestDockBlurredHeaderPlaceholder)
 import react_native from "react-native" /* 17 */;
 import _modDef1658 from "module_1658" /* 1658 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import QuestConstants from "QuestConstants" /* 6052 */;
-import _slicedToArray from "_slicedToArray" /* 17218 */;
+import FastImageDefault from "FastImage" /* 5906 */;
+import QuestConstants from "QuestConstants" /* 6054 */;
+import _slicedToArray from "_slicedToArray" /* 17220 */;
 import react from "react" /* 19 */;
-import QuestDockConstants from "QuestDockConstants" /* 17112 */;
+import QuestDockConstants from "QuestDockConstants" /* 17114 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let QUEST_DOCK_LANDSCAPE_MEDIA_EXPANDED_HEIGHT;
@@ -53,7 +53,7 @@ const memoResult = react.memo(function QuestDockBlurredHeaderPlaceholder(arg0) {
   let tmp9;
   ({ opacityAnimatedStyle, placeholder } = arg0);
   ({ layoutAnimation, layoutAnimatedStyle } = arg0);
-  const context = react.useContext(placeholder(17113).QuestDockGestureContext);
+  const context = react.useContext(placeholder(17115).QuestDockGestureContext);
   const items = [placeholder];
   ({ questDockWrapperSpecs, activeQuestDockMode } = context);
   const memo = react.useMemo(() => {

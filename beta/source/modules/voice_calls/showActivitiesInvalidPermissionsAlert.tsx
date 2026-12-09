@@ -1,12 +1,12 @@
-// Module ID: 14162
-// Function ID: 14163
+// Module ID: 14164
+// Function ID: 14165
 // Name: showActivitiesInvalidPermissionsAlert
-// Dependencies: [5615, 1113, 2]
+// Dependencies: [5617, 1113, 2]
 // Exports: showActivitiesInvalidPermissionsAlert
 
-// Module 14162 (showActivitiesInvalidPermissionsAlert)
+// Module 14164 (showActivitiesInvalidPermissionsAlert)
 import intl3 from "intl" /* 1113 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5615 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5617 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/voice_calls/showActivitiesInvalidPermissionsAlert.tsx");

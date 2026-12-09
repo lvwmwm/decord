@@ -1,23 +1,23 @@
-// Module ID: 17618
-// Function ID: 17619
+// Module ID: 17620
+// Function ID: 17621
 // Name: UserSettingsDebugLogs
-// Dependencies: [32, 19, 17, 1071, 21, 5186, 575, 6934, 1633, 5899, 510, 7, 5708, 7364, 16946, 1113, 17619, 5617, 17620, 7570, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5188, 575, 6936, 1633, 5901, 510, 7, 5710, 7366, 16948, 1113, 17621, 5619, 17622, 7572, 2]
 // Exports: default
 
-// Module 17618 (UserSettingsDebugLogs)
+// Module 17620 (UserSettingsDebugLogs)
 import LogAggregator from "LogAggregator" /* 7 */;
 import Storage2 from "Storage" /* 510 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5899 */;
-import InputTypes from "InputTypes" /* 6934 */;
-import UserSettingsDebugLogsActionSheet from "UserSettingsDebugLogsActionSheet" /* 17619 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5901 */;
+import InputTypes from "InputTypes" /* 6936 */;
+import UserSettingsDebugLogsActionSheet from "UserSettingsDebugLogsActionSheet" /* 17621 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -173,9 +173,9 @@ export default function UserSettingsDebugLogs() {
     items[2] = str;
     items1 = [metroImportDefault(Text, obj2), ];
     const obj3 = { style: closure_0.code, variant: "body-sm/normal", children: items2 };
-    const Text2 = tmp4(5708).Text;
+    const Text2 = tmp4(5710).Text;
     const obj4 = { style: closure_0.code, variant: "body-sm/normal", color: "text-brand", children: "[" + item.category + "]: " };
-    const Text3 = tmp4(5708).Text;
+    const Text3 = tmp4(5710).Text;
     items2 = [metroImportAll(Text3, obj4), item.message];
     items1[1] = metroImportDefault(Text2, obj3);
     return metroImportDefault(tmp2, obj, index);

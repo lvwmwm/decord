@@ -1,11 +1,11 @@
-// Module ID: 13797
-// Function ID: 13798
+// Module ID: 13799
+// Function ID: 13800
 // Name: useIsConjureProjectLive
-// Dependencies: [7765, 504, 10783, 2]
+// Dependencies: [7767, 504, 10785, 2]
 // Exports: default
 
-// Module 13797 (useIsConjureProjectLive)
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7765 */;
+// Module 13799 (useIsConjureProjectLive)
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7767 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/publish/useIsConjureProjectLive.tsx");
@@ -36,7 +36,7 @@ export default function useIsConjureProjectLive(id) {
     return tmp2;
   }, items1);
   if (null != stateFromStores) {
-    const tmp2Result = tmp2(10783);
+    const tmp2Result = tmp2(10785);
     isConjureLiveResult = tmp2Result.isConjureLive(stateFromStores);
   } else {
     let num;

@@ -1,13 +1,13 @@
-// Module ID: 9805
-// Function ID: 9806
+// Module ID: 9807
+// Function ID: 9808
 // Name: AppStoreOverlayContent
-// Dependencies: [5, 5896, 5892, 1113, 9806, 9807, 2]
+// Dependencies: [5, 5898, 5894, 1113, 9808, 9809, 2]
 // Exports: getAppStoreOverlayContent, getIosAppStoreReviewsUrl, openAppStoreReviews
 
-// Module 9805 (AppStoreOverlayContent)
-import openURL from "openURL" /* 5892 */;
-import LinkingDefault from "Linking" /* 5896 */;
-import AppStoreMetadataActionCreators from "AppStoreMetadataActionCreators" /* 9807 */;
+// Module 9807 (AppStoreOverlayContent)
+import openURL from "openURL" /* 5894 */;
+import LinkingDefault from "Linking" /* 5898 */;
+import AppStoreMetadataActionCreators from "AppStoreMetadataActionCreators" /* 9809 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

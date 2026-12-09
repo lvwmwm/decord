@@ -1,13 +1,13 @@
-// Module ID: 5370
-// Function ID: 5371
+// Module ID: 5372
+// Function ID: 5373
 // Name: ConjureProjectStore
-// Dependencies: [32, 1389, 5371, 504, 572, 2]
+// Dependencies: [32, 1389, 5373, 504, 572, 2]
 // Exports: canPublishProject, canRemixProject
 
-// Module 5370 (ConjureProjectStore)
+// Module 5372 (ConjureProjectStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5371 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5373 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
@@ -591,7 +591,7 @@ export function canPublishProject(project) {
     let result = obj.isProjectGuildCollaborationEnabled(project) && null != project.guild_id;
     const tmp4 = require;
     if (result) {
-      const tmp4Result = tmp4(5371);
+      const tmp4Result = tmp4(5373);
       result = tmp4Result.isFullConjureProjectRecord(project);
     }
     tmp3 = result;
@@ -611,7 +611,7 @@ export function canRemixProject(project) {
     let result = obj.isProjectGuildCollaborationEnabled(project) && null != project.guild_id;
     const tmp4 = require;
     if (result) {
-      const tmp4Result = tmp4(5371);
+      const tmp4Result = tmp4(5373);
       result = tmp4Result.isFullConjureProjectRecord(project);
     }
     isProjectPublicResult = result;

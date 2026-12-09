@@ -1,24 +1,24 @@
-// Module ID: 14256
-// Function ID: 14257
+// Module ID: 14258
+// Function ID: 14259
 // Name: BaseEmbeddedAppWebView
-// Dependencies: [32, 5, 19, 5387, 1071, 21, 5186, 3, 14257, 14258, 7991, 14259, 13790, 1380, 14244, 14260, 14261, 1382, 14262, 14263, 1258, 563, 5615, 1113, 14269, 14235, 5848, 2]
+// Dependencies: [32, 5, 19, 5389, 1071, 21, 5188, 3, 14259, 14260, 7993, 14261, 13792, 1380, 14246, 14262, 14263, 1382, 14264, 14265, 1258, 563, 5617, 1113, 14271, 14237, 5850, 2]
 // Exports: BaseEmbeddedAppWebView
 
-// Module 14256 (BaseEmbeddedAppWebView)
+// Module 14258 (BaseEmbeddedAppWebView)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5615 */;
-import WebView2 from "WebView" /* 7991 */;
-import useEmbeddedAppCSPDefault from "useEmbeddedAppCSP" /* 14257 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5617 */;
+import WebView2 from "WebView" /* 7993 */;
+import useEmbeddedAppCSPDefault from "useEmbeddedAppCSP" /* 14259 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5387 */;
-import createStyles from "createStyles" /* 5186 */;
+import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5389 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, c3, c8, c9, closure_6, constants;

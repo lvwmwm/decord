@@ -1,17 +1,17 @@
-// Module ID: 16800
-// Function ID: 16801
+// Module ID: 16802
+// Function ID: 16803
 // Name: FamilyCenterInlineWarningNotice
-// Dependencies: [19, 17, 21, 5186, 575, 8037, 5708, 2]
+// Dependencies: [19, 17, 21, 5188, 575, 8039, 5710, 2]
 // Exports: default
 
-// Module 16800 (FamilyCenterInlineWarningNotice)
+// Module 16802 (FamilyCenterInlineWarningNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import WarningIcon2 from "WarningIcon" /* 8037 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import WarningIcon2 from "WarningIcon" /* 8039 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

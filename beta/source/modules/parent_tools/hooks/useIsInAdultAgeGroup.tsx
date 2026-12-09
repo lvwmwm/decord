@@ -1,12 +1,12 @@
-// Module ID: 8339
-// Function ID: 8340
+// Module ID: 8341
+// Function ID: 8342
 // Name: useIsInAdultAgeGroup
-// Dependencies: [8277, 504, 2]
+// Dependencies: [8279, 504, 2]
 // Exports: default
 
-// Module 8339 (useIsInAdultAgeGroup)
+// Module 8341 (useIsInAdultAgeGroup)
 import get_initialized from "get initialized" /* 504 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8277 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8279 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/parent_tools/hooks/useIsInAdultAgeGroup.tsx");

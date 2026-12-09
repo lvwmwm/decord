@@ -1,12 +1,12 @@
-// Module ID: 8006
-// Function ID: 8007
+// Module ID: 8008
+// Function ID: 8009
 // Name: ManualAgeAssuranceFallbackExperiment
-// Dependencies: [8007, 1454, 7980, 2]
+// Dependencies: [8009, 1454, 7982, 2]
 // Exports: isManualAgeAssuranceFallbackEnabled
 
-// Module 8006 (ManualAgeAssuranceFallbackExperiment)
-import SafetyHubUtils from "SafetyHubUtils" /* 7980 */;
-import SafetyHubStore from "SafetyHubStore" /* 8007 */;
+// Module 8008 (ManualAgeAssuranceFallbackExperiment)
+import SafetyHubUtils from "SafetyHubUtils" /* 7982 */;
+import SafetyHubStore from "SafetyHubStore" /* 8009 */;
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

@@ -63,8 +63,8 @@ function _getGraphQLOperation(operationName) {
       } else {
         const match1 = query.match(/^(?:\s*)(query|mutation|subscription)(?:\s*)[{(]/);
         if (match1) {
-          obj = { operationType: match1[1], operationName: "t" };
-          const obj3 = { operationType: match1[1], operationName: "t" };
+          obj = { operationType: match1[1], operationName: "isArray" };
+          const obj3 = { operationType: match1[1], operationName: "isArray" };
         } else {
           obj = { operationType: "find", operationName: "AnalyticEvents" };
         }
@@ -350,8 +350,8 @@ export function parseGraphQLQuery(str) {
     let obj;
     const match1 = str.match(/^(?:\s*)(query|mutation|subscription)(?:\s*)[{(]/);
     if (match1) {
-      obj = { operationType: match1[1], operationName: "t" };
-      const obj3 = { operationType: match1[1], operationName: "t" };
+      obj = { operationType: match1[1], operationName: "isArray" };
+      const obj3 = { operationType: match1[1], operationName: "isArray" };
     } else {
       obj = { operationType: "find", operationName: "AnalyticEvents" };
     }

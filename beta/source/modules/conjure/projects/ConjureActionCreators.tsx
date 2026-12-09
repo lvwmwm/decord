@@ -1,30 +1,30 @@
-// Module ID: 7756
-// Function ID: 7757
+// Module ID: 7758
+// Function ID: 7759
 // Name: ConjureActionCreators
-// Dependencies: [109, 5, 5057, 5379, 1389, 7757, 5370, 1071, 6047, 4, 572, 1287, 7758, 5402, 7760, 559, 7761, 7762, 7764, 7782, 7768, 5383, 5371, 7611, 7783, 7786, 1083, 7797, 2]
+// Dependencies: [109, 5, 5059, 5381, 1389, 7759, 5372, 1071, 6049, 4, 572, 1287, 7760, 5404, 7762, 559, 7763, 7764, 7766, 7784, 7770, 5385, 5373, 7613, 7785, 7788, 1083, 7799, 2]
 // Exports: applyPublishedPreview, applyRemixPreview, approveConjureBotPermissions, clearGlobalChatProject, createProject, createRemix, deleteProjectInBackground, fetchApplicationChannels, fetchMissingConjureProjectNow, fetchProjectLimit, installConjureProjectForCollaborator, isConjureProjectReadDone, isConjureProjectUnavailable, listGuildProjects, loadMissingConjureProjects, makeConjureProjectPersonal, prefetchProject, refetchProjectsAfterReconnect, refreshPreviewApplication, selectGlobalChatProject, setConjureProjectServer, setSelectedProjectForGuild, takePrefetchedRead
 
-// Module 7756 (ConjureActionCreators)
+// Module 7758 (ConjureActionCreators)
 import logger_Logger from "logger/Logger" /* 4 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5383 */;
-import ReadStateConstants from "ReadStateConstants" /* 6047 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7761 */;
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7762 */;
-import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7764 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7768 */;
-import createProxyTicket from "createProxyTicket" /* 7782 */;
-import conjureAppInServer from "conjureAppInServer" /* 7786 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5385 */;
+import ReadStateConstants from "ReadStateConstants" /* 6049 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7763 */;
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7764 */;
+import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7766 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7770 */;
+import createProxyTicket from "createProxyTicket" /* 7784 */;
+import conjureAppInServer from "conjureAppInServer" /* 7788 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import ReadStateStore from "ReadStateStore" /* 5379 */;
+import GuildStore from "GuildStore" /* 5059 */;
+import ReadStateStore from "ReadStateStore" /* 5381 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7757 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
+import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7759 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5372 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,18 +1,18 @@
-// Module ID: 10176
-// Function ID: 10177
+// Module ID: 10178
+// Function ID: 10179
 // Name: PremiumFeatureList
-// Dependencies: [19, 17, 1071, 21, 5186, 5792, 575, 8183, 2]
+// Dependencies: [19, 17, 1071, 21, 5188, 5794, 575, 8185, 2]
 // Exports: default
 
-// Module 10176 (PremiumFeatureList)
+// Module 10178 (PremiumFeatureList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import _mod8183 from "module_8183" /* 8183 */;
+import _mod8185 from "module_8185" /* 8185 */;
 import react from "react" /* 19 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
-import TextStyles from "TextStyles" /* 5792 */;
+import createStyles_mod from "createStyles" /* 5188 */;
+import TextStyles from "TextStyles" /* 5794 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -55,7 +55,7 @@ export default function PremiumFeatureList(style) {
       items2 = [React3(View, obj2), ];
       const obj4 = { numberOfLines: 2, style: items3, text: color.label };
       items3 = [closure_4.label, react];
-      items2[1] = React3(_mod8183.FormRow.Label, obj4);
+      items2[1] = React3(_mod8185.FormRow.Label, obj4);
       const children = [hasOwnProperty(View, obj, index), ];
       let tmp3 = null;
       const tmp = hasOwnProperty;

@@ -1,32 +1,32 @@
-// Module ID: 8262
-// Function ID: 8263
+// Module ID: 8264
+// Function ID: 8265
 // Name: NodeView
-// Dependencies: [32, 19, 17, 5711, 5035, 5118, 8263, 8261, 1071, 1082, 21, 5186, 575, 6662, 5741, 5708, 5183, 5921, 504, 8264, 8265, 1505, 5691, 5701, 8258, 8254, 5567, 8267, 8275, 8276, 7568, 8342, 8343, 8344, 8345, 14866, 14867, 15001, 15002, 15003, 15004, 15005, 15008, 15009, 15010, 15014, 15015, 15016, 15017, 15018, 15012, 15019, 15020, 15021, 15024, 2]
+// Dependencies: [32, 19, 17, 5713, 5037, 5120, 8265, 8263, 1071, 1082, 21, 5188, 575, 6664, 5743, 5710, 5185, 5923, 504, 8266, 8267, 1505, 5693, 5703, 8260, 8256, 5569, 8269, 8277, 8278, 7570, 8344, 8345, 8346, 8347, 14868, 14869, 15003, 15004, 15005, 15006, 15007, 15010, 15011, 15012, 15016, 15017, 15018, 15019, 15020, 15014, 15021, 15022, 15023, 15026, 2]
 // Exports: default
 
-// Module 8262 (NodeView)
+// Module 8264 (NodeView)
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1082 */;
-import ColorUtils from "ColorUtils" /* 5183 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import CustomMarkupAll from "CustomMarkup" /* 5741 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5921 */;
-import reactDefault from "react" /* 6662 */;
-import MenuTypes from "MenuTypes" /* 8254 */;
-import InAppReportsConstants from "InAppReportsConstants" /* 8261 */;
-import MenuConstants from "MenuConstants" /* 8263 */;
-import InAppReportsOptionRowDefault from "InAppReportsOptionRow" /* 8264 */;
-import ArrowDefault from "Arrow" /* 8265 */;
+import ColorUtils from "ColorUtils" /* 5185 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5569 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import CustomMarkupAll from "CustomMarkup" /* 5743 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5923 */;
+import reactDefault from "react" /* 6664 */;
+import MenuTypes from "MenuTypes" /* 8256 */;
+import InAppReportsConstants from "InAppReportsConstants" /* 8263 */;
+import MenuConstants from "MenuConstants" /* 8265 */;
+import InAppReportsOptionRowDefault from "InAppReportsOptionRow" /* 8266 */;
+import ArrowDefault from "Arrow" /* 8267 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import DevSettingsStore from "DevSettingsStore" /* 5711 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
+import DevSettingsStore from "DevSettingsStore" /* 5713 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import PermissionStore from "PermissionStore" /* 5120 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -137,7 +137,7 @@ function ChildItem(child) {
   }
   if (stateFromStores) {
     const obj3 = { style: tmp.debugText, variant: "body-xs/normal", color: "text-muted", children: report_type };
-    stateFromStores = tmp10(tmp6(5708).Text, obj3);
+    stateFromStores = tmp10(tmp6(5710).Text, obj3);
   }
   return closure_16(tmp11, obj2);
 }

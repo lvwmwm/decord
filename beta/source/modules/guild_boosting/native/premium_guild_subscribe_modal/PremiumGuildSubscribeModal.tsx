@@ -1,19 +1,19 @@
-// Module ID: 6040
-// Function ID: 6041
+// Module ID: 6042
+// Function ID: 6043
 // Name: PremiumGuildSubscribeModal
-// Dependencies: [32, 19, 1193, 6041, 1071, 21, 6042, 6828, 6039, 7855, 5193, 15106, 15107, 10674, 1113, 7308, 8204, 1188, 15108, 15143, 6662, 5702, 7312, 2]
+// Dependencies: [32, 19, 1193, 6043, 1071, 21, 6044, 6830, 6041, 7857, 5195, 15108, 15109, 10676, 1113, 7310, 8206, 1188, 15110, 15145, 6664, 5704, 7314, 2]
 // Exports: default
 
-// Module 6040 (PremiumGuildSubscribeModal)
+// Module 6042 (PremiumGuildSubscribeModal)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
-import useBackPressHandlerDefault from "useBackPressHandler" /* 5702 */;
-import BoostingActionCreators from "BoostingActionCreators" /* 6039 */;
-import PremiumGuildSubscribeConstants from "PremiumGuildSubscribeConstants" /* 6041 */;
-import reactDefault from "react" /* 6662 */;
-import NavigatorHeader2 from "NavigatorHeader" /* 6828 */;
-import Navigator2 from "Navigator" /* 7312 */;
+import useBackPressHandlerDefault from "useBackPressHandler" /* 5704 */;
+import BoostingActionCreators from "BoostingActionCreators" /* 6041 */;
+import PremiumGuildSubscribeConstants from "PremiumGuildSubscribeConstants" /* 6043 */;
+import reactDefault from "react" /* 6664 */;
+import NavigatorHeader2 from "NavigatorHeader" /* 6830 */;
+import Navigator2 from "Navigator" /* 7314 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1193 */;

@@ -1,18 +1,18 @@
-// Module ID: 14835
-// Function ID: 14836
+// Module ID: 14837
+// Function ID: 14838
 // Name: UserProfileEmbed
-// Dependencies: [12848, 5819, 8377, 1113, 8350, 1089, 11788, 11787, 2]
+// Dependencies: [12850, 5821, 8379, 1113, 8352, 1089, 11790, 11789, 2]
 // Exports: createUserProfileEmbed
 
-// Module 14835 (UserProfileEmbed)
+// Module 14837 (UserProfileEmbed)
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import intl10 from "intl" /* 1113 */;
-import Constants from "Constants" /* 5819 */;
-import react_native from "react-native" /* 8350 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8377 */;
-import UserProfileEmbedCard from "UserProfileEmbedCard" /* 11787 */;
-import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 11788 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 12848 */;
+import Constants from "Constants" /* 5821 */;
+import react_native from "react-native" /* 8352 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8379 */;
+import UserProfileEmbedCard from "UserProfileEmbedCard" /* 11789 */;
+import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 11790 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 12850 */;
 import size from "module_2" /* 2 */;
 
 const CodedLinkExtendedType = CodedLinksConstants.CodedLinkExtendedType;

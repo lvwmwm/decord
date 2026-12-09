@@ -2172,7 +2172,7 @@ class VoiceAndVideoSettings$Type extends MessageType13 {
     return tmp2;
   }
   create(partialSettings) {
-    const obj = { videoBackgroundFilterDesktop: { oneofKind: "fill" } };
+    const obj = { videoBackgroundFilterDesktop: { oneofKind: "includes" } };
     const _Object = Object;
     const obj2 = { enumerable: false, value: this };
     _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, obj2);
@@ -7689,15 +7689,16 @@ let internalBinaryWrite28 = tmp53;
 const MessageType47 = _mod1198.MessageType;
 class ApplicationSettings$Type extends MessageType47 {
   constructor() {
-    const items = [, ];
+    const items = [, , ];
     const obj = { no: 1, name: "app_dm_settings", kind: "message", T: T56 };
     items[0] = obj;
     items[1] = { no: 2, name: "app_sharing_settings", kind: "message", T: T57 };
+    items[2] = { no: 3, name: "server_widget_upsell_dismissed", kind: "scalar", T: 8 };
     const tmp2 = new tmp("discord_protos.discord_users.v1.ApplicationSettings", items, new.target);
     return tmp2;
   }
   create(partialSettings) {
-    const obj = {};
+    const obj = { serverWidgetUpsellDismissed: false };
     const _Object = Object;
     const obj2 = { enumerable: false, value: this };
     _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, obj2);
@@ -7724,6 +7725,8 @@ class ApplicationSettings$Type extends MessageType47 {
           obj.appDmSettings = closure_71.internalBinaryRead(pos, pos.uint32(), readUnknownField, obj.appDmSettings);
         } else if (2 === tmp5) {
           obj.appSharingSettings = closure_72.internalBinaryRead(pos, pos.uint32(), readUnknownField, obj.appSharingSettings);
+        } else if (3 === tmp5) {
+          obj.serverWidgetUpsellDismissed = pos.bool();
         } else {
           let onRead = readUnknownField.readUnknownField;
           if ("throw" === onRead) {
@@ -7766,6 +7769,10 @@ class ApplicationSettings$Type extends MessageType47 {
       const internalBinaryWrite2Result = internalBinaryWrite2(appSharingSettings, tagResult1.fork(), writeUnknownFields);
       const joined1 = internalBinaryWrite2Result.join();
     }
+    if (false !== appDmSettings.serverWidgetUpsellDismissed) {
+      const tagResult2 = tag.tag(3, _mod1198.WireType.Varint);
+      tagResult2.bool(appDmSettings.serverWidgetUpsellDismissed);
+    }
     let onWrite = writeUnknownFields.writeUnknownFields;
     if (false !== onWrite) {
       if (1 == onWrite) {
@@ -7778,10 +7785,11 @@ class ApplicationSettings$Type extends MessageType47 {
   }
 }
 const prototype47 = ApplicationSettings$Type.prototype;
-const items40 = [, ];
+const items40 = [, , ];
 const obj54 = { no: 1, name: "app_dm_settings", kind: "message", T: T56 };
 items40[0] = obj54;
 items40[1] = { no: 2, name: "app_sharing_settings", kind: "message", T: T57 };
+items40[2] = { no: 3, name: "server_widget_upsell_dismissed", kind: "scalar", T: 8 };
 const tmp54 = new "binaryReadMap12"("discord_protos.discord_users.v1.ApplicationSettings", items40, tmp6, tmp5, "create", tmp4, "internalBinaryRead", "internalBinaryWrite", "binaryReadMap1", undefined, tmp, require, dependencyMap, InboxTab);
 let closure_70 = tmp54;
 const MessageType48 = _mod1198.MessageType;

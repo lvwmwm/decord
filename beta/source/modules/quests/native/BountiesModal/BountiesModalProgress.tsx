@@ -1,19 +1,19 @@
-// Module ID: 16974
-// Function ID: 16975
+// Module ID: 16976
+// Function ID: 16977
 // Name: BountiesModalProgress
-// Dependencies: [32, 19, 17, 21, 5186, 575, 1658, 5734, 6639, 2]
+// Dependencies: [32, 19, 17, 21, 5188, 575, 1658, 5736, 6641, 2]
 // Exports: default
 
-// Module 16974 (BountiesModalProgress)
+// Module 16976 (BountiesModalProgress)
 import nativeDefault from "native" /* 575 */;
 import _mod1658 from "module_1658" /* 1658 */;
-import timing_timing from "timing/timing" /* 5734 */;
-import timingPresets from "timingPresets" /* 6639 */;
+import timing_timing from "timing/timing" /* 5736 */;
+import timingPresets from "timingPresets" /* 6641 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 const _modDef1658 = _mod1658;

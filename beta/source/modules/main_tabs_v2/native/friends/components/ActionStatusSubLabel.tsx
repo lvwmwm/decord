@@ -1,19 +1,19 @@
-// Module ID: 18733
-// Function ID: 18734
+// Module ID: 18742
+// Function ID: 18743
 // Name: ActionStatusSubLabel
-// Dependencies: [19, 21, 5186, 5195, 1658, 5708, 5729, 5734, 1711, 2]
+// Dependencies: [19, 21, 5188, 5197, 1658, 5710, 5731, 5736, 1711, 2]
 // Exports: ActionStatusSubLabel
 
-// Module 18733 (ActionStatusSubLabel)
+// Module 18742 (ActionStatusSubLabel)
 import _mod1658 from "module_1658" /* 1658 */;
 import _mod1711 from "module_1711" /* 1711 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5195 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import useFontScale from "useFontScale" /* 5729 */;
-import timing_timing from "timing/timing" /* 5734 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5197 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import useFontScale from "useFontScale" /* 5731 */;
+import timing_timing from "timing/timing" /* 5736 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 const module_1658 = _mod1658;

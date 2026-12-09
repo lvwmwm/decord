@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/stream_drawing/web", scales: [1], hash: "119a2a434379a95b546ed86ff39a1e5d", name: "StreamDrawing.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/qualtrics", scales: [1], hash: "dcffd9c87ae7ab3ce679217e163666fb", name: "SentimentSurveyCard.compiled.messages", type: "jsona" });

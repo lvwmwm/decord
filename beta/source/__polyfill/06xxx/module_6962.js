@@ -1,14 +1,15 @@
 // Module ID: 6962
 // Function ID: 6963
 // Dependencies: []
-// Exports: isFabricInstalled
+// Exports: enableLogging, print
 
 // Module 6962
+function print() {
 
-export function isFabricInstalled() {
-  let prop;
-  if (global != null) {
-    prop = global.nativeFabricUIManager;
-  }
-  return null != prop;
 }
+const frozen = Object.freeze(print);
+
+export { print };
+export const enableLogging = (arg0) => {
+  console.warn("[BottomSheet] could not enable logging on production!");
+};

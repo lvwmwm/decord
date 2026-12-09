@@ -1,18 +1,18 @@
-// Module ID: 13000
-// Function ID: 13001
+// Module ID: 13002
+// Function ID: 13003
 // Name: AppLauncherGlobalSearchOnboardingBanner
-// Dependencies: [19, 17, 1504, 5032, 21, 5186, 575, 6774, 11460, 1113, 2]
+// Dependencies: [19, 17, 1504, 5034, 21, 5188, 575, 6776, 11462, 1113, 2]
 // Exports: default
 
-// Module 13000 (AppLauncherGlobalSearchOnboardingBanner)
+// Module 13002 (AppLauncherGlobalSearchOnboardingBanner)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1504 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5032 */;
-import AppsIcon2 from "AppsIcon" /* 6774 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5034 */;
+import AppsIcon2 from "AppsIcon" /* 6776 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -49,7 +49,7 @@ export default function GlobalSearchCoachmark(markAsDismissed) {
   }, items);
   let tmp3 = null;
   if (visible) {
-    const Coachmark = markAsDismissed(11460).Coachmark;
+    const Coachmark = markAsDismissed(11462).Coachmark;
     const intl = markAsDismissed(1113).intl;
     const intl2 = markAsDismissed(1113).intl;
     size = { x: 0, y: -40, width: diff, height: 40 };

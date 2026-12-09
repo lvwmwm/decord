@@ -1,9 +1,9 @@
-// Module ID: 13222
-// Function ID: 13223
+// Module ID: 13224
+// Function ID: 13225
 // Name: SearchRecentMessageStore
-// Dependencies: [6116, 504, 572, 2]
+// Dependencies: [6118, 504, 572, 2]
 
-// Module 13222 (SearchRecentMessageStore)
+// Module 13224 (SearchRecentMessageStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

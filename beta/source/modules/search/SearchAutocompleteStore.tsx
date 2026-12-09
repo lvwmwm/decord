@@ -1,27 +1,27 @@
-// Module ID: 19497
-// Function ID: 19498
+// Module ID: 19506
+// Function ID: 19507
 // Name: SearchAutocompleteStore
-// Dependencies: [5035, 5098, 5057, 5089, 5243, 1389, 13223, 1071, 6575, 13220, 8958, 5242, 1412, 6579, 6050, 13224, 13221, 504, 572, 2]
+// Dependencies: [5037, 5100, 5059, 5091, 5245, 1389, 13225, 1071, 6577, 13222, 8960, 5244, 1412, 6581, 6052, 13226, 13223, 504, 572, 2]
 
-// Module 19497 (SearchAutocompleteStore)
+// Module 19506 (SearchAutocompleteStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import isEqualDefault from "isEqual" /* 1412 */;
-import UserUtilsDefault from "UserUtils" /* 5242 */;
-import AutocompleteUtils from "AutocompleteUtils" /* 6050 */;
-import autocompleter_AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6575 */;
-import GuildUtilsDefault from "GuildUtils" /* 6579 */;
-import UserSearchManagerDefault from "UserSearchManager" /* 8958 */;
-import SearchUtils from "SearchUtils" /* 13220 */;
-import SearchTokens from "SearchTokens" /* 13221 */;
-import isGuildLikeSearchContext from "isGuildLikeSearchContext" /* 13224 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildMemberStore from "GuildMemberStore" /* 5098 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5089 */;
-import StreamerModeStore from "StreamerModeStore" /* 5243 */;
+import UserUtilsDefault from "UserUtils" /* 5244 */;
+import AutocompleteUtils from "AutocompleteUtils" /* 6052 */;
+import autocompleter_AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6577 */;
+import GuildUtilsDefault from "GuildUtils" /* 6581 */;
+import UserSearchManagerDefault from "UserSearchManager" /* 8960 */;
+import SearchUtils from "SearchUtils" /* 13222 */;
+import SearchTokens from "SearchTokens" /* 13223 */;
+import isGuildLikeSearchContext from "isGuildLikeSearchContext" /* 13226 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import GuildMemberStore from "GuildMemberStore" /* 5100 */;
+import GuildStore from "GuildStore" /* 5059 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5091 */;
+import StreamerModeStore from "StreamerModeStore" /* 5245 */;
 import UserStore from "UserStore" /* 1389 */;
-import SelectedSearchContextStore from "SelectedSearchContextStore" /* 13223 */;
+import SelectedSearchContextStore from "SelectedSearchContextStore" /* 13225 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

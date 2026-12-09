@@ -1,15 +1,15 @@
-// Module ID: 5801
-// Function ID: 5802
+// Module ID: 5803
+// Function ID: 5804
 // Name: WebViewWebmSupportTest
-// Dependencies: [1381, 5143, 2]
+// Dependencies: [1381, 5145, 2]
 // Exports: isIOSWithWebM
 
-// Module 5801 (WebViewWebmSupportTest)
+// Module 5803 (WebViewWebmSupportTest)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const DeviceUtils = tmp(5143);
+const DeviceUtils = tmp(5145);
 const ARM64_ = "ARM64_";
 const result = size.fileFinishedImporting("modules/messages/WebViewWebmSupportTest.native.tsx");
 

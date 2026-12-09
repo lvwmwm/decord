@@ -1,14 +1,14 @@
-// Module ID: 20547
-// Function ID: 20548
+// Module ID: 20556
+// Function ID: 20557
 // Name: GuildSettingsRoleConstants
-// Dependencies: [20548, 1071, 20550, 1083, 5123, 574, 1113, 2]
+// Dependencies: [20557, 1071, 20559, 1083, 5125, 574, 1113, 2]
 
-// Module 20547 (GuildSettingsRoleConstants)
+// Module 20556 (GuildSettingsRoleConstants)
 import intl5 from "intl" /* 1113 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5123 */;
-import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20548 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5125 */;
+import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20557 */;
 import Constants from "Constants" /* 1071 */;
-import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20550 */;
+import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20559 */;
 import BigFlagUtils_mod from "BigFlagUtils" /* 1083 */;
 import shims_mod from "shims" /* 574 */;
 import size from "module_2" /* 2 */;

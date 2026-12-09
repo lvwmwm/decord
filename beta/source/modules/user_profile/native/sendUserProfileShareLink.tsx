@@ -1,16 +1,16 @@
-// Module ID: 15658
-// Function ID: 15659
+// Module ID: 15660
+// Function ID: 15661
 // Name: sendUserProfileShareLink
-// Dependencies: [5, 5035, 5191, 8953, 6009, 8574, 2]
+// Dependencies: [5, 5037, 5193, 8955, 6011, 8576, 2]
 // Exports: default, resolveUserProfileShareDestinations
 
-// Module 15658 (sendUserProfileShareLink)
-import MessageConstants from "MessageConstants" /* 5191 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6009 */;
-import MessageParserDefault from "MessageParser" /* 8574 */;
-import formatResults from "formatResults" /* 8953 */;
+// Module 15660 (sendUserProfileShareLink)
+import MessageConstants from "MessageConstants" /* 5193 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6011 */;
+import MessageParserDefault from "MessageParser" /* 8576 */;
+import formatResults from "formatResults" /* 8955 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
 import size from "module_2" /* 2 */;
 
 let channel;

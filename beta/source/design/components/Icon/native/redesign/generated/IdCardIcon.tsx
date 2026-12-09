@@ -1,14 +1,14 @@
-// Module ID: 8020
-// Function ID: 8021
+// Module ID: 8022
+// Function ID: 8023
 // Name: IdCardIcon
-// Dependencies: [19, 21, 575, 5903, 8021, 2]
+// Dependencies: [19, 21, 575, 5905, 8023, 2]
 // Exports: IdCardIcon
 
-// Module 8020 (IdCardIcon)
+// Module 8022 (IdCardIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5903 */;
-import AssetRegistry from "AssetRegistry" /* 8021 */;
+import BaseIconImage2 from "BaseIconImage" /* 5905 */;
+import AssetRegistry from "AssetRegistry" /* 8023 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

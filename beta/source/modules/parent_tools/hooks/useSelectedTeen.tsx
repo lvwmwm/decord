@@ -1,13 +1,13 @@
-// Module ID: 8340
-// Function ID: 8341
+// Module ID: 8342
+// Function ID: 8343
 // Name: useSelectedTeen
-// Dependencies: [1389, 8277, 563, 2]
+// Dependencies: [1389, 8279, 563, 2]
 // Exports: useSelectedTeen, useSelectedTeenId
 
-// Module 8340 (useSelectedTeen)
+// Module 8342 (useSelectedTeen)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import UserStore from "UserStore" /* 1389 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8277 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8279 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

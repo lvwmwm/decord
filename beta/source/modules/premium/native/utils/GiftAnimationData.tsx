@@ -1,36 +1,36 @@
-// Module ID: 10506
-// Function ID: 10507
+// Module ID: 10508
+// Function ID: 10509
 // Name: GiftAnimationData
-// Dependencies: [1391, 8573, 10507, 10508, 10509, 10510, 10511, 10512, 10513, 10514, 10515, 10516, 10517, 10518, 10519, 10520, 10521, 10522, 10523, 10524, 10525, 10526, 10527, 10528, 10529, 10530, 2]
+// Dependencies: [1391, 8575, 10509, 10510, 10511, 10512, 10513, 10514, 10515, 10516, 10517, 10518, 10519, 10520, 10521, 10522, 10523, 10524, 10525, 10526, 10527, 10528, 10529, 10530, 10531, 10532, 2]
 // Exports: getGiftAnimationData, getLottieType
 
-// Module 10506 (GiftAnimationData)
+// Module 10508 (GiftAnimationData)
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import PremiumGiftingUtils from "PremiumGiftingUtils" /* 8573 */;
-import AssetRegistry from "AssetRegistry" /* 10507 */;
-import AssetRegistry2 from "AssetRegistry" /* 10508 */;
-import AssetRegistry3 from "AssetRegistry" /* 10509 */;
-import AssetRegistry4 from "AssetRegistry" /* 10510 */;
-import AssetRegistry5 from "AssetRegistry" /* 10511 */;
-import AssetRegistry6 from "AssetRegistry" /* 10512 */;
-import AssetRegistry7 from "AssetRegistry" /* 10513 */;
-import AssetRegistry8 from "AssetRegistry" /* 10514 */;
-import AssetRegistry9 from "AssetRegistry" /* 10515 */;
-import AssetRegistry10 from "AssetRegistry" /* 10516 */;
-import AssetRegistry11 from "AssetRegistry" /* 10517 */;
-import AssetRegistry12 from "AssetRegistry" /* 10518 */;
-import AssetRegistry13 from "AssetRegistry" /* 10519 */;
-import AssetRegistry14 from "AssetRegistry" /* 10520 */;
-import AssetRegistry15 from "AssetRegistry" /* 10521 */;
-import AssetRegistry16 from "AssetRegistry" /* 10522 */;
-import AssetRegistry17 from "AssetRegistry" /* 10523 */;
-import AssetRegistry18 from "AssetRegistry" /* 10524 */;
-import AssetRegistry19 from "AssetRegistry" /* 10525 */;
-import AssetRegistry20 from "AssetRegistry" /* 10526 */;
-import AssetRegistry21 from "AssetRegistry" /* 10527 */;
-import AssetRegistry22 from "AssetRegistry" /* 10528 */;
-import AssetRegistry23 from "AssetRegistry" /* 10529 */;
-import AssetRegistry24 from "AssetRegistry" /* 10530 */;
+import PremiumGiftingUtils from "PremiumGiftingUtils" /* 8575 */;
+import AssetRegistry from "AssetRegistry" /* 10509 */;
+import AssetRegistry2 from "AssetRegistry" /* 10510 */;
+import AssetRegistry3 from "AssetRegistry" /* 10511 */;
+import AssetRegistry4 from "AssetRegistry" /* 10512 */;
+import AssetRegistry5 from "AssetRegistry" /* 10513 */;
+import AssetRegistry6 from "AssetRegistry" /* 10514 */;
+import AssetRegistry7 from "AssetRegistry" /* 10515 */;
+import AssetRegistry8 from "AssetRegistry" /* 10516 */;
+import AssetRegistry9 from "AssetRegistry" /* 10517 */;
+import AssetRegistry10 from "AssetRegistry" /* 10518 */;
+import AssetRegistry11 from "AssetRegistry" /* 10519 */;
+import AssetRegistry12 from "AssetRegistry" /* 10520 */;
+import AssetRegistry13 from "AssetRegistry" /* 10521 */;
+import AssetRegistry14 from "AssetRegistry" /* 10522 */;
+import AssetRegistry15 from "AssetRegistry" /* 10523 */;
+import AssetRegistry16 from "AssetRegistry" /* 10524 */;
+import AssetRegistry17 from "AssetRegistry" /* 10525 */;
+import AssetRegistry18 from "AssetRegistry" /* 10526 */;
+import AssetRegistry19 from "AssetRegistry" /* 10527 */;
+import AssetRegistry20 from "AssetRegistry" /* 10528 */;
+import AssetRegistry21 from "AssetRegistry" /* 10529 */;
+import AssetRegistry22 from "AssetRegistry" /* 10530 */;
+import AssetRegistry23 from "AssetRegistry" /* 10531 */;
+import AssetRegistry24 from "AssetRegistry" /* 10532 */;
 import size from "module_2" /* 2 */;
 
 const PremiumGiftStyles = PremiumConstants.PremiumGiftStyles;

@@ -1,15 +1,15 @@
-// Module ID: 7892
-// Function ID: 7893
+// Module ID: 7894
+// Function ID: 7895
 // Name: PlayStationLinkPreConnect
-// Dependencies: [19, 7889, 21, 5186, 1505, 7893, 7868, 1113, 2]
+// Dependencies: [19, 7891, 21, 5188, 1505, 7895, 7870, 1113, 2]
 // Exports: PlayStationLinkPreConnect
 
-// Module 7892 (PlayStationLinkPreConnect)
+// Module 7894 (PlayStationLinkPreConnect)
 import Fragment from "Fragment" /* 21 */;
-import PlayStationLinkConstants from "PlayStationLinkConstants" /* 7889 */;
-import _modDef7893 from "module_7893" /* 7893 */;
+import PlayStationLinkConstants from "PlayStationLinkConstants" /* 7891 */;
+import _modDef7895 from "module_7895" /* 7895 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -36,10 +36,10 @@ export function PlayStationLinkPreConnect(arg0) {
     navigation.push(constants.ERROR, {});
   }, items1);
   const memo = react.useMemo(() => {
-    const obj = { uri: _modDef7893 };
+    const obj = { uri: _modDef7895 };
     return obj;
   }, []);
-  const TwoWayLinkPreConnect = navigation(7868).TwoWayLinkPreConnect;
+  const TwoWayLinkPreConnect = navigation(7870).TwoWayLinkPreConnect;
   const intl = navigation(1113).intl;
   const intl2 = navigation(1113).intl;
   return <TwoWayLinkPreConnect platformType={platformType} onError={callback1} onNext={callback} img={memo} imgStyle={tmp.image} title={intl.string(navigation(1113).t["6n+UPR"])} body={intl2.string(navigation(1113).t.JaaqIf)} autoStart={autoStart} />;

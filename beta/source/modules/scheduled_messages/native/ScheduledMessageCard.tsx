@@ -1,22 +1,22 @@
-// Module ID: 9974
-// Function ID: 9975
+// Module ID: 9976
+// Function ID: 9977
 // Name: ScheduledMessageCard
-// Dependencies: [19, 17, 5035, 1071, 21, 5186, 575, 504, 1099, 5755, 6802, 9975, 6645, 9977, 9982, 5708, 1113, 9969, 9984, 9985, 9987, 2]
+// Dependencies: [19, 17, 5037, 1071, 21, 5188, 575, 504, 1099, 5757, 6804, 9977, 6647, 9979, 9984, 5710, 1113, 9971, 9986, 9987, 9989, 2]
 
-// Module 9974 (ScheduledMessageCard)
+// Module 9976 (ScheduledMessageCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1099 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5755 */;
-import ScheduledMessageUtils from "ScheduledMessageUtils" /* 9969 */;
-import ForLaterCardStatusHeader2 from "ForLaterCardStatusHeader" /* 9984 */;
-import CalendarPlusIcon from "CalendarPlusIcon" /* 9985 */;
-import ScheduledMessageCardActionButtonsDefault from "ScheduledMessageCardActionButtons" /* 9987 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5757 */;
+import ScheduledMessageUtils from "ScheduledMessageUtils" /* 9971 */;
+import ForLaterCardStatusHeader2 from "ForLaterCardStatusHeader" /* 9986 */;
+import CalendarPlusIcon from "CalendarPlusIcon" /* 9987 */;
+import ScheduledMessageCardActionButtonsDefault from "ScheduledMessageCardActionButtons" /* 9989 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -71,26 +71,26 @@ const memoResult = react.memo(function ScheduledMessageCard(scheduledMessage) {
     let tmp10Result;
     let obj2 = { variant: "primary", border: "subtle", shadow: "none", style: tmp.card, onPress: tmp5, children: items1 };
     const obj3 = { scheduledMessage, isPendingRemoval };
-    const Card = tmp2(6802).Card;
+    const Card = tmp2(6804).Card;
     items1 = [closure_7(ScheduledMessageCardStatusHeader, obj3), , , ];
     const obj4 = { channel: stateFromStores, actions: null };
-    items1[1] = closure_7(scheduledMessage(9975).ForLaterCardHeader, obj4);
+    items1[1] = closure_7(scheduledMessage(9977).ForLaterCardHeader, obj4);
     const obj5 = { style: tmp.cardDivider };
     items1[2] = closure_7(View, obj5);
     if (isPendingRemoval) {
-      const obj6 = { style: tmp.pendingRemoval, children: closure_7(scheduledMessage(6645).ActivityIndicator, { size: "small" }) };
+      const obj6 = { style: tmp.pendingRemoval, children: closure_7(scheduledMessage(6647).ActivityIndicator, { size: "small" }) };
       tmp10Result = tmp10(tmp12, obj6);
     } else {
       const obj7 = { message: scheduledMessage.record, lineClamp: 10, maxHeight: 400, footer: tmp9Result };
       tmp9Result = undefined;
-      const ForLaterMessageRow = tmp2(9977).ForLaterMessageRow;
+      const ForLaterMessageRow = tmp2(9979).ForLaterMessageRow;
       if (scheduledMessage.attachmentUploads.length > 0) {
         const obj8 = { style: tmp.attachmentCount, children: items2 };
         const obj9 = { size: "xxs", color: stateFromStores(575).colors.TEXT_MUTED };
-        const AttachmentIcon = tmp2(9982).AttachmentIcon;
+        const AttachmentIcon = tmp2(9984).AttachmentIcon;
         items2 = [closure_7(AttachmentIcon, obj9), ];
         const obj10 = { variant: "body-sm/normal", color: "text-muted", children: intl.format(scheduledMessage(1113).t.ZJ1tPW, obj11) };
-        const Text = tmp2(5708).Text;
+        const Text = tmp2(5710).Text;
         intl = tmp2(1113).intl;
         obj11 = { count: scheduledMessage.attachmentUploads.length };
         items2[1] = closure_7(Text, obj10);

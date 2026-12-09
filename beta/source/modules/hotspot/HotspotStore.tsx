@@ -1,13 +1,13 @@
-// Module ID: 7667
-// Function ID: 7668
+// Module ID: 7669
+// Function ID: 7670
 // Name: hotspot/HotspotStore
-// Dependencies: [1078, 504, 6535, 572, 2]
+// Dependencies: [1078, 504, 6537, 572, 2]
 
-// Module 7667 (hotspot/HotspotStore)
+// Module 7669 (hotspot/HotspotStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ConferenceModeConstants from "ConferenceModeConstants" /* 1078 */;
-import ProcessArgs2 from "ProcessArgs" /* 6535 */;
+import ProcessArgs2 from "ProcessArgs" /* 6537 */;
 import size from "module_2" /* 2 */;
 
 const CONFERENCE_MODE_ENABLED = ConferenceModeConstants.CONFERENCE_MODE_ENABLED;

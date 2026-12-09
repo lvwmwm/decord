@@ -1,31 +1,31 @@
-// Module ID: 10864
-// Function ID: 10865
+// Module ID: 10866
+// Function ID: 10867
 // Name: MessagePreviewText
-// Dependencies: [19, 17, 5035, 10847, 1082, 21, 5186, 1361, 575, 10865, 10866, 10846, 5708, 5904, 1089, 10885, 6492, 10890, 10891, 1093, 6573, 1113, 9036, 2]
+// Dependencies: [19, 17, 5037, 10849, 1082, 21, 5188, 1361, 575, 10867, 10868, 10848, 5710, 5906, 1089, 10887, 6494, 10892, 10893, 1093, 6575, 1113, 9038, 2]
 // Exports: default
 
-// Module 10864 (MessagePreviewText)
+// Module 10866 (MessagePreviewText)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import MessageEmbedTypes from "MessageEmbedTypes" /* 1093 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import FastImageDefault from "FastImage" /* 5904 */;
-import useMessageAuthor from "useMessageAuthor" /* 6492 */;
-import isForwardMessageDefault from "isForwardMessage" /* 6573 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9036 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 10846 */;
-import useTruncatedGradientColorsDefault from "useTruncatedGradientColors" /* 10865 */;
-import ChannelRowPreview2 from "ChannelRowPreview" /* 10866 */;
-import usePreviewableMedia from "usePreviewableMedia" /* 10885 */;
-import usePreviewableMediaText from "usePreviewableMediaText" /* 10890 */;
-import useGetInitialMessagePreview from "useGetInitialMessagePreview" /* 10891 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import FastImageDefault from "FastImage" /* 5906 */;
+import useMessageAuthor from "useMessageAuthor" /* 6494 */;
+import isForwardMessageDefault from "isForwardMessage" /* 6575 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9038 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 10848 */;
+import useTruncatedGradientColorsDefault from "useTruncatedGradientColors" /* 10867 */;
+import ChannelRowPreview2 from "ChannelRowPreview" /* 10868 */;
+import usePreviewableMedia from "usePreviewableMedia" /* 10887 */;
+import usePreviewableMediaText from "usePreviewableMediaText" /* 10892 */;
+import useGetInitialMessagePreview from "useGetInitialMessagePreview" /* 10893 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import InAppNotificationConstants from "InAppNotificationConstants" /* 10847 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import InAppNotificationConstants from "InAppNotificationConstants" /* 10849 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import PlatformUtils from "utils/PlatformUtils" /* 1361 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -231,7 +231,7 @@ export default function MessagePreviewText(message) {
   } else if (isForwardMessageDefault(message)) {
     let tmp30 = previewableMedia.length > 0;
     if (tmp30) {
-      tmp30 = previewableMedia[0].type === tmp(10885).PreviewableMediaTypes.GIF;
+      tmp30 = previewableMedia[0].type === tmp(10887).PreviewableMediaTypes.GIF;
     }
     if (previewableMedia.length > 0) {
       let formatResult;
@@ -254,7 +254,7 @@ export default function MessagePreviewText(message) {
       InAppNotificationUtils;
       if (null != channel) {
         const obj9 = { channel, message, color: "text-default", layout: ChannelListLayoutTypes.ChannelListLayoutTypes.COZY, variant: tmp25, muted: false, lineClamp: metroImportDefault };
-        const ChannelRowPreview = tmp(10866).ChannelRowPreview;
+        const ChannelRowPreview = tmp(10868).ChannelRowPreview;
         return metroImportAll(ChannelRowPreview, obj9);
       }
     }
@@ -271,7 +271,7 @@ export default function MessagePreviewText(message) {
         const tmp18 = metroImportAll;
         if (tmp18Result) {
           const obj12 = { variant: "heading-sm/medium", color: "text-link", lineClamp: metroImportDefault, children: secondaryText };
-          tmp18Result = tmp18(tmp(5708).Text, obj12);
+          tmp18Result = tmp18(tmp(5710).Text, obj12);
         }
         const obj13 = { children: items2 };
         items2[1] = tmp18Result;

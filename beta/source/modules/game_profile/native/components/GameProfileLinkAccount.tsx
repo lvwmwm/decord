@@ -1,21 +1,21 @@
-// Module ID: 9434
-// Function ID: 9435
+// Module ID: 9436
+// Function ID: 9437
 // Name: GameProfileLinkAccount
-// Dependencies: [19, 17, 2170, 1389, 21, 5186, 575, 7269, 9435, 9436, 7613, 504, 9337, 1113, 5904, 1188, 5708, 5722, 9438, 2]
+// Dependencies: [19, 17, 2170, 1389, 21, 5188, 575, 7271, 9437, 9438, 7615, 504, 9339, 1113, 5906, 1188, 5710, 5724, 9440, 2]
 // Exports: default
 
-// Module 9434 (GameProfileLinkAccount)
+// Module 9436 (GameProfileLinkAccount)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7269 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9337 */;
-import GameProfileSection from "GameProfileSection" /* 9435 */;
-import GameProfileSkeleton from "GameProfileSkeleton" /* 9436 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7271 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9339 */;
+import GameProfileSection from "GameProfileSection" /* 9437 */;
+import GameProfileSkeleton from "GameProfileSkeleton" /* 9438 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2170 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 const GameProfileSkeletonDefault = GameProfileSkeleton;
@@ -105,7 +105,7 @@ let closure_11 = react.memo(function GameProfileLinkAccountSkeleton() {
   let tmp5Result = !tmp4;
   if (tmp5Result) {
     const obj13 = { style: tmp.skeletonCardContentBodySecondary };
-    tmp5Result = tmp5(tmp2(9436), obj13);
+    tmp5Result = tmp5(tmp2(9438), obj13);
   }
   items4[2] = tmp5Result;
   const obj14 = { showViewAllSkeleton: false, skeletonTitleWidth: 90, children: metroImportDefault(View, obj) };

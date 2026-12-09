@@ -1,13 +1,72 @@
 // Module ID: 5627
 // Function ID: 5628
-// Dependencies: [5628]
+// Dependencies: [19, 5624, 5628]
+// Exports: useHaptics
 
 // Module 5627
-import "PATTERN_CHARS";
-import PATTERN_CHARS_mod from "PATTERN_CHARS" /* 5628 */;
+import react from "react" /* 19 */;
+import _modDef5624 from "module_5624" /* 5624 */;
 
-let PATTERN_CHARS;
-const obj = { success: PATTERN_CHARS.pattern("oO.O"), error: PATTERN_CHARS.pattern("OO.OO"), warning: PATTERN_CHARS.pattern("O.O"), heartbeat: PATTERN_CHARS.pattern("oO--oO"), tripleClick: PATTERN_CHARS.pattern("o.o.o"), notification: PATTERN_CHARS.pattern("o-O=o") };
-PATTERN_CHARS = PATTERN_CHARS_mod;
+const useMemo = react.useMemo;
 
-export const Patterns = obj;
+export function useHaptics(enableVibrateFallback) {
+  let closure_0 = enableVibrateFallback;
+  let prop;
+  if (enableVibrateFallback != null) {
+    prop = enableVibrateFallback.enableVibrateFallback;
+  }
+  let prop1;
+  if (enableVibrateFallback != null) {
+    prop1 = enableVibrateFallback.ignoreAndroidSystemSettings;
+  }
+  const items = [prop, prop1];
+  return useMemo(() => {
+    let obj = {
+      trigger(arg0, arg1) {
+        const trigger = _modDef5624.trigger;
+        const obj = {};
+        _modDef5624;
+        const merged = Object.assign(enableVibrateFallback);
+        const merged1 = Object.assign(arg1);
+        trigger(arg0, obj);
+      },
+      triggerPattern(arg0, arg1) {
+        const triggerPattern = _modDef5624.triggerPattern;
+        const obj = {};
+        _modDef5624;
+        const merged = Object.assign(enableVibrateFallback);
+        const merged1 = Object.assign(arg1);
+        triggerPattern(arg0, obj);
+      },
+      stop() {
+        const obj = closure_1_1(closure_1_2[1]);
+        obj.stop();
+      },
+      isSupported() {
+        const obj = closure_1_1(closure_1_2[1]);
+        return obj.isSupported();
+      },
+      playHaptic(arg0, arg1, arg2) {
+        const playHaptic = closure_0(dependencyMap[2]).playHaptic;
+        const obj = {};
+        closure_0(dependencyMap[2]);
+        const merged = Object.assign(closure_1_0);
+        const merged1 = Object.assign(arg2);
+        return playHaptic(arg0, arg1, obj);
+      },
+      impact(arg0, arg1, arg2) {
+        const impact = _modDef5624.impact;
+        const obj = {};
+        _modDef5624;
+        const merged = Object.assign(enableVibrateFallback);
+        const merged1 = Object.assign(arg2);
+        impact(arg0, arg1, obj);
+      },
+      setEnabled: _modDef5624.setEnabled,
+      isEnabled: _modDef5624.isEnabled,
+      getSystemHapticStatus: _modDef5624.getSystemHapticStatus,
+      playAHAP: _modDef5624.playAHAP
+    };
+    return obj;
+  }, items);
+}

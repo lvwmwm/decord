@@ -1,30 +1,30 @@
-// Module ID: 11972
-// Function ID: 11973
+// Module ID: 11974
+// Function ID: 11975
 // Name: LongPressMessageActionSheet
-// Dependencies: [32, 19, 8352, 11973, 11512, 5129, 502, 5057, 5118, 5191, 1071, 21, 7610, 7637, 5567, 11971, 8418, 11974, 504, 7717, 11975, 11976, 5011, 7715, 11977, 6118, 1407, 11978, 8611, 11979, 7653, 11980, 7651, 1630, 12011, 12012, 1113, 10910, 5917, 5924, 5913, 9988, 12016, 9009, 6741, 11528, 10812, 12018, 9452, 6762, 10803, 12020, 12022, 12024, 11520, 5926, 12026, 6739, 6758, 5919, 11386, 11732, 11094, 10493, 3076, 6749, 10973, 10975, 6571, 5800, 8591, 8386, 11939, 2]
+// Dependencies: [32, 19, 8354, 11975, 11514, 5131, 502, 5059, 5120, 5193, 1071, 21, 7612, 7639, 5569, 11973, 8420, 11976, 504, 7719, 11977, 11978, 5013, 7717, 11979, 6120, 1407, 11980, 8613, 11981, 7655, 11982, 7653, 1630, 12013, 12014, 1113, 10912, 5919, 5926, 5915, 9990, 12018, 9011, 6743, 11530, 10814, 12020, 9454, 6764, 10805, 12022, 12024, 12026, 11522, 5928, 12028, 6741, 6760, 5921, 11388, 11734, 11096, 10495, 3078, 6751, 10975, 10977, 6573, 5802, 8593, 8388, 11941, 2]
 // Exports: default
 
-// Module 11972 (LongPressMessageActionSheet)
+// Module 11974 (LongPressMessageActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
-import MessageRecord from "MessageRecord" /* 5129 */;
-import MessageConstants from "MessageConstants" /* 5191 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5567 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 7610 */;
-import ActionSheet2 from "ActionSheet" /* 7651 */;
-import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 11971 */;
-import LongPressMessageActionSheetUtils from "LongPressMessageActionSheetUtils" /* 11980 */;
-import EmojiRowUtils from "EmojiRowUtils" /* 12011 */;
-import EmojiRowDefault from "EmojiRow" /* 12012 */;
+import MessageRecord from "MessageRecord" /* 5131 */;
+import MessageConstants from "MessageConstants" /* 5193 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5569 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7612 */;
+import ActionSheet2 from "ActionSheet" /* 7653 */;
+import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 11973 */;
+import LongPressMessageActionSheetUtils from "LongPressMessageActionSheetUtils" /* 11982 */;
+import EmojiRowUtils from "EmojiRowUtils" /* 12013 */;
+import EmojiRowDefault from "EmojiRow" /* 12014 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8352 */;
-import ReportToModStore from "ReportToModStore" /* 11973 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11512 */;
+import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8354 */;
+import ReportToModStore from "ReportToModStore" /* 11975 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11514 */;
 import AuthenticationStore_mod from "AuthenticationStore" /* 502 */;
-import GuildStore_mod from "GuildStore" /* 5057 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
+import GuildStore_mod from "GuildStore" /* 5059 */;
+import PermissionStore from "PermissionStore" /* 5120 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -114,11 +114,11 @@ export default function LongPressMessageActionSheet(analyticsLocation) {
   let tmp13;
   let tmp14;
   let user;
-  const f102353 = () => {
+  const f102443 = () => {
     const items = [SavedMessagesStore.isMessageReminder(channel.id, message.id), SavedMessagesStore.isMessageBookmarked(channel.id, message.id)];
     return items;
   };
-  const f102354 = (flags) => {
+  const f102444 = (flags) => {
     let tmp = null == flags.flags;
     if (!tmp) {
       const obj = analyticsLocation(analyticsLocation[26]);
@@ -170,8 +170,8 @@ export default function LongPressMessageActionSheet(analyticsLocation) {
   const guild = GuildStore.getGuild(channel.guild_id);
   let obj4 = require("get initialized");
   const items2 = [actionSheetSource];
-  [tmp13, tmp14] = message(obj4.useStateFromStoresArray(items2, f102353), 2);
-  const tmp12 = message(obj4.useStateFromStoresArray(items2, f102353), 2);
+  [tmp13, tmp14] = message(obj4.useStateFromStoresArray(items2, f102443), 2);
+  const tmp12 = message(obj4.useStateFromStoresArray(items2, f102443), 2);
   let obj5 = require("ThreadHooks");
   const isNonModInLockedThread = obj5.useIsNonModInLockedThread(channel);
   let id1;
@@ -256,8 +256,8 @@ export default function LongPressMessageActionSheet(analyticsLocation) {
   const attachments1 = message.attachments;
   let tmp50 = message.author.id === id3;
   if (tmp50) {
-    tmp50 = attachments1.filter(f102354).length > 1 || "" !== message.content;
-    const tmp51 = attachments1.filter(f102354).length > 1 || "" !== message.content;
+    tmp50 = attachments1.filter(f102444).length > 1 || "" !== message.content;
+    const tmp51 = attachments1.filter(f102444).length > 1 || "" !== message.content;
   }
   const items3 = [selectedMedia];
   const tmp8Result20 = tmp8(tmp3[18]);

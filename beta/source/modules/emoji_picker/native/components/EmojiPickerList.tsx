@@ -1,28 +1,28 @@
-// Module ID: 11021
-// Function ID: 11022
+// Module ID: 11023
+// Function ID: 11024
 // Name: EmojiPickerList
-// Dependencies: [19, 6067, 11022, 1071, 1392, 1229, 1391, 21, 7610, 7637, 11023, 11014, 11012, 11024, 11013, 11025, 9920, 10020, 9957, 5619, 5620, 5136, 5773, 11027, 5899, 1113, 11032, 11018, 11033, 5011, 11039, 11036, 11040, 11044, 11037, 11046, 11047, 11054, 11056, 11058, 2]
+// Dependencies: [19, 6069, 11024, 1071, 1392, 1229, 1391, 21, 7612, 7639, 11025, 11016, 11014, 11026, 11015, 11027, 9922, 10022, 9959, 5621, 5622, 5138, 5775, 11029, 5901, 1113, 11034, 11020, 11035, 5013, 11041, 11038, 11042, 11046, 11039, 11048, 11049, 11056, 11058, 11060, 2]
 
-// Module 11021 (EmojiPickerList)
+// Module 11023 (EmojiPickerList)
 import intl2 from "intl" /* 1113 */;
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1229 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 5136 */;
-import HapticUtils from "HapticUtils" /* 5619 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5620 */;
-import ChatInputUtils from "ChatInputUtils" /* 5773 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5899 */;
-import EmojiPickerConstants from "EmojiPickerConstants" /* 6067 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7637 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9920 */;
-import TopEmojisActionCreators from "TopEmojisActionCreators" /* 11012 */;
-import EmojiPickerUtils from "EmojiPickerUtils" /* 11018 */;
-import EmojiPickerListConstants from "EmojiPickerListConstants" /* 11022 */;
-import RoleSubscriptionUpsellUtilsDefault from "RoleSubscriptionUpsellUtils" /* 11027 */;
-import trackEmojiSuggestionSelectedDefault from "trackEmojiSuggestionSelected" /* 11032 */;
-import useEmojiPickerData from "useEmojiPickerData" /* 11033 */;
-import PremiumUpsellSectionDividerDefault from "PremiumUpsellSectionDivider" /* 11036 */;
-import EmojiPickerListComponents from "EmojiPickerListComponents" /* 11039 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 5138 */;
+import HapticUtils from "HapticUtils" /* 5621 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5622 */;
+import ChatInputUtils from "ChatInputUtils" /* 5775 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5901 */;
+import EmojiPickerConstants from "EmojiPickerConstants" /* 6069 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7639 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9922 */;
+import TopEmojisActionCreators from "TopEmojisActionCreators" /* 11014 */;
+import EmojiPickerUtils from "EmojiPickerUtils" /* 11020 */;
+import EmojiPickerListConstants from "EmojiPickerListConstants" /* 11024 */;
+import RoleSubscriptionUpsellUtilsDefault from "RoleSubscriptionUpsellUtils" /* 11029 */;
+import trackEmojiSuggestionSelectedDefault from "trackEmojiSuggestionSelected" /* 11034 */;
+import useEmojiPickerData from "useEmojiPickerData" /* 11035 */;
+import PremiumUpsellSectionDividerDefault from "PremiumUpsellSectionDivider" /* 11038 */;
+import EmojiPickerListComponents from "EmojiPickerListComponents" /* 11041 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
@@ -291,12 +291,12 @@ const memoResult = react.memo(function EmojiPickerList(emojiPickerListRef) {
             if (useEmojiPickerData.EmojiPickerItemType.EMOJI_ROW === type) {
               ({ emojis, emojisDisabled, footer, row, isSectionNitroLocked } = item);
               const obj4 = { emojis, emojisDisabled, category: footer, rowSize: rounded, containerWidth, onPressEmoji, onLongPressEmoji: callback1, animateEmoji: setting, row, isSectionNitroLocked };
-              tmp27Result = gesture(tmp(11040).EmojiPickerListRow, obj4);
+              tmp27Result = gesture(tmp(11042).EmojiPickerListRow, obj4);
             } else if (useEmojiPickerData.EmojiPickerItemType.EMOJI_ROW_NSFW === type) {
-              tmp27Result = gesture(tmp(11039).NSFWRow, {});
+              tmp27Result = gesture(tmp(11041).NSFWRow, {});
             } else if (useEmojiPickerData.EmojiPickerItemType.FOOTER_UPSELL === type) {
               let guild_id;
-              const PremiumSearchUpsell = tmp(11044).PremiumSearchUpsell;
+              const PremiumSearchUpsell = tmp(11046).PremiumSearchUpsell;
               const tmp27 = gesture;
               if (channel != null) {
                 guild_id = channel.guild_id;
@@ -309,7 +309,7 @@ const memoResult = react.memo(function EmojiPickerList(emojiPickerListRef) {
             const tmp15 = closure_15;
             if (tmp16) {
               const obj5 = { useTier0UpsellContent };
-              tmp16 = gesture(tmp(11037).PremiumUpsellGradientBackground, obj5);
+              tmp16 = gesture(tmp(11039).PremiumUpsellGradientBackground, obj5);
             }
             const obj6 = { children: items };
             items = [tmp16, tmp27Result];

@@ -1,10 +1,7 @@
 // Module ID: 8902
 // Function ID: 8903
-// Dependencies: [5227]
+// Dependencies: []
 
 // Module 8902
-import module_5227 from "module_5227" /* 5227 */;
 
-const point = { x: module_5227.number, y: module_5227.number };
-
-export default module_5227.shape(point);
+export default { DeprecatedAccessibilityRoles: ["none", "button", "togglebutton", "link", "search", "image", "keyboardkey", "text", "adjustable", "imagebutton", "header", "summary", "alert", "checkbox", "combobox", "menu", "menubar", "menuitem", "progressbar", "radio", "radiogroup", "scrollbar", "spinbutton", "switch", "tab", "tablist", "timer", "toolbar"] };

@@ -1,13 +1,13 @@
-// Module ID: 9135
-// Function ID: 9136
+// Module ID: 9137
+// Function ID: 9138
 // Name: sanitizeChannelName
-// Dependencies: [1092, 9136, 5832, 2]
+// Dependencies: [1092, 9138, 5834, 2]
 // Exports: default
 
-// Module 9135 (sanitizeChannelName)
+// Module 9137 (sanitizeChannelName)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import sanitizeGuildTextChannelNameDefault from "sanitizeGuildTextChannelName" /* 5832 */;
-import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9136 */;
+import sanitizeGuildTextChannelNameDefault from "sanitizeGuildTextChannelName" /* 5834 */;
+import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9138 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/channel/sanitizeChannelName.tsx");

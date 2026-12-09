@@ -1,13 +1,13 @@
-// Module ID: 11757
-// Function ID: 11758
+// Module ID: 11759
+// Function ID: 11760
 // Name: useGuildIdsToFetchSoundsFor
-// Dependencies: [19, 5057, 5395, 563, 2]
+// Dependencies: [19, 5059, 5397, 563, 2]
 // Exports: getGuildIdsToFetchSoundsFor, useGuildIdsToFetchSoundsFor
 
-// Module 11757 (useGuildIdsToFetchSoundsFor)
+// Module 11759 (useGuildIdsToFetchSoundsFor)
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5057 */;
-import SoundboardStore from "SoundboardStore" /* 5395 */;
+import GuildStore from "GuildStore" /* 5059 */;
+import SoundboardStore from "SoundboardStore" /* 5397 */;
 import size from "module_2" /* 2 */;
 
 const useMemo = react.useMemo;

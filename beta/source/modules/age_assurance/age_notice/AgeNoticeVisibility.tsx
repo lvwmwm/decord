@@ -1,14 +1,14 @@
-// Module ID: 16636
-// Function ID: 16637
+// Module ID: 16638
+// Function ID: 16639
 // Name: AgeNoticeVisibility
-// Dependencies: [1389, 2122, 5847, 5846, 504, 2]
+// Dependencies: [1389, 2122, 5849, 5848, 504, 2]
 // Exports: shouldShowAgeNotice, useShouldShowAgeNotice, useShouldShowAgeNoticePromo
 
-// Module 16636 (AgeNoticeVisibility)
+// Module 16638 (AgeNoticeVisibility)
 import get_initialized from "get initialized" /* 504 */;
 import Server from "Server" /* 2122 */;
-import AgeGatedFeature from "AgeGatedFeature" /* 5846 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5847 */;
+import AgeGatedFeature from "AgeGatedFeature" /* 5848 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5849 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

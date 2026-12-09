@@ -1,13 +1,13 @@
-// Module ID: 15732
-// Function ID: 15733
+// Module ID: 15734
+// Function ID: 15735
 // Name: UserProfileNote
-// Dependencies: [19, 21, 8828, 15733, 6800, 5708, 1113, 5617, 15734, 10744, 2]
+// Dependencies: [19, 21, 8830, 15735, 6802, 5710, 1113, 5619, 15736, 10746, 2]
 // Exports: default
 
-// Module 15732 (UserProfileNote)
+// Module 15734 (UserProfileNote)
 import Fragment from "Fragment" /* 21 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import openEditNoteModalDefault from "openEditNoteModal" /* 15734 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
+import openEditNoteModalDefault from "openEditNoteModal" /* 15736 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

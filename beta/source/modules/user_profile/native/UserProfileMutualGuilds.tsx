@@ -1,17 +1,17 @@
-// Module ID: 15668
-// Function ID: 15669
+// Module ID: 15670
+// Function ID: 15671
 // Name: UserProfileMutualGuilds
-// Dependencies: [19, 17, 8714, 21, 5186, 8828, 13526, 15669, 5617, 13525, 2124, 8936, 6809, 13544, 6651, 5708, 13528, 2]
+// Dependencies: [19, 17, 8716, 21, 5188, 8830, 13528, 15671, 5619, 13527, 2124, 8938, 6811, 13546, 6653, 5710, 13530, 2]
 // Exports: default
 
-// Module 15668 (UserProfileMutualGuilds)
+// Module 15670 (UserProfileMutualGuilds)
 import react_native from "react-native" /* 17 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import Constants from "Constants" /* 8714 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
+import Constants from "Constants" /* 8716 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -28,11 +28,11 @@ export default function UserProfileMutualGuilds(user) {
   let obj3;
   user = user.user;
   let tmp = closure_7();
-  let obj = user(8828);
+  let obj = user(8830);
   const trackUserProfileAction = obj.useUserProfileAnalyticsContext().trackUserProfileAction;
-  const mutualGuilds = trackUserProfileAction(13526)(user).mutualGuilds;
+  const mutualGuilds = trackUserProfileAction(13528)(user).mutualGuilds;
   const tmp4 = trackUserProfileAction;
-  if (trackUserProfileAction(15669)(user)) {
+  if (trackUserProfileAction(15671)(user)) {
     if (null != mutualGuilds) {
       if (0 !== mutualGuilds.length) {
         const substr = mutualGuilds.slice(0, 3);
@@ -55,13 +55,13 @@ export default function UserProfileMutualGuilds(user) {
                       obj2.hideAllActionSheets();
                     }
                   };
-                  obj2.openLazy(asyncRequire(13525, dependencyMap.paths), "UserProfileMutualGuildsActionSheet", obj3, "stack");
+                  obj2.openLazy(asyncRequire(13527, dependencyMap.paths), "UserProfileMutualGuildsActionSheet", obj3, "stack");
                 },
           children: items
         };
-        PressableOpacity = tmp2(6809).PressableOpacity;
+        PressableOpacity = tmp2(6811).PressableOpacity;
         const obj4 = {
-          size: user(6651).GuildIconSizes.XXSMALL,
+          size: user(6653).GuildIconSizes.XXSMALL,
           totalCount: mapped.length,
           names: mapped.map((name) => name.name),
           children: mapped.map((guild) => {
@@ -70,10 +70,10 @@ export default function UserProfileMutualGuilds(user) {
                   return closure_1_5(tmp, obj, guild.id);
                 })
         };
-        const GuildIconPile = tmp2(13544).GuildIconPile;
+        const GuildIconPile = tmp2(13546).GuildIconPile;
         items = [closure_5(GuildIconPile, obj4), ];
-        const obj5 = { variant: "body-sm/medium", color: "text-default", children: tmp4(13528)(mutualGuilds.length) };
-        const Text = tmp2(5708).Text;
+        const obj5 = { variant: "body-sm/medium", color: "text-default", children: tmp4(13530)(mutualGuilds.length) };
+        const Text = tmp2(5710).Text;
         items[1] = closure_5(Text, obj5);
         return closure_5(View, obj2);
       }

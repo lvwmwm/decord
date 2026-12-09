@@ -1,15 +1,15 @@
-// Module ID: 15763
-// Function ID: 15764
+// Module ID: 15765
+// Function ID: 15766
 // Name: UserProfileWidgetsBoardTab
-// Dependencies: [19, 17, 21, 8809, 14918, 14998, 15764, 15779, 15796, 15797, 14868, 2]
+// Dependencies: [19, 17, 21, 8811, 14920, 15000, 15766, 15781, 15798, 15799, 14870, 2]
 // Exports: default
 
-// Module 15763 (UserProfileWidgetsBoardTab)
+// Module 15765 (UserProfileWidgetsBoardTab)
 import react_native from "react-native" /* 17 */;
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8809 */;
-import UserProfileWidgetsBoardDefault from "UserProfileWidgetsBoard" /* 14868 */;
-import MobileWidgetEditingExperiment from "MobileWidgetEditingExperiment" /* 14918 */;
-import useDisplayableBoardWidgets from "useDisplayableBoardWidgets" /* 14998 */;
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8811 */;
+import UserProfileWidgetsBoardDefault from "UserProfileWidgetsBoard" /* 14870 */;
+import MobileWidgetEditingExperiment from "MobileWidgetEditingExperiment" /* 14920 */;
+import useDisplayableBoardWidgets from "useDisplayableBoardWidgets" /* 15000 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -37,14 +37,14 @@ export default function UserProfileWidgetsBoardTab(isVisible) {
   const tmp7 = View;
   if (isCurrentUser) {
     const obj4 = { cardStyle };
-    tmp8 = React3(tmp(15764), obj4);
+    tmp8 = React3(tmp(15766), obj4);
   }
   const items = [tmp8, ];
   if (isCurrentUser) {
     if (isMobileWidgetEditingEnabled) {
       let tmp6Result;
       if (!tmp5) {
-        tmp6Result = React3(tmp(15779), {});
+        tmp6Result = React3(tmp(15781), {});
       }
       items[1] = tmp6Result;
       obj3.children = items;
@@ -57,11 +57,11 @@ export default function UserProfileWidgetsBoardTab(isVisible) {
     tmp13 = !isMobileWidgetEditingEnabled;
   }
   if (tmp13) {
-    tmp13 = React3(tmp(15796), {});
+    tmp13 = React3(tmp(15798), {});
   }
   const items1 = [tmp13, , ];
   if (isCurrentUser) {
-    isCurrentUser = React3(tmp(15797), {});
+    isCurrentUser = React3(tmp(15799), {});
   }
   const obj5 = { children: items1 };
   items1[1] = isCurrentUser;

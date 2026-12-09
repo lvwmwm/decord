@@ -1,16 +1,16 @@
-// Module ID: 10655
-// Function ID: 10656
+// Module ID: 10657
+// Function ID: 10658
 // Name: utils/InstantInviteUtils
-// Dependencies: [5035, 5116, 5118, 1071, 1113, 9190, 504, 2]
+// Dependencies: [5037, 5118, 5120, 1071, 1113, 9192, 504, 2]
 // Exports: getInviteChannelId, shouldRenderInvite, useShouldShowInviteInActionBar
 
-// Module 10655 (utils/InstantInviteUtils)
+// Module 10657 (utils/InstantInviteUtils)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
-import canViewInviteModal from "canViewInviteModal" /* 9190 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import GuildChannelStore_mod from "GuildChannelStore" /* 5116 */;
-import PermissionStore from "PermissionStore" /* 5118 */;
+import canViewInviteModal from "canViewInviteModal" /* 9192 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import GuildChannelStore_mod from "GuildChannelStore" /* 5118 */;
+import PermissionStore from "PermissionStore" /* 5120 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -18,157 +18,157 @@ let _require;
 
 let c3;
 let closure_4;
-const f99132 = () => f53526();
-const f99133 = () => f53527();
+const f99222 = () => f53566();
+const f99223 = () => f53567();
 let GuildChannelStore = GuildChannelStore_mod;
 ({ GUILD_SELECTABLE_CHANNELS_KEY: c3, GUILD_VOCAL_CHANNELS_KEY: closure_4 } = GuildChannelStore);
 GuildChannelStore = GuildChannelStore_mod;
 const Permissions = Constants.Permissions;
-const f53501 = () => {
-  const intl = f53501(f53502[4]).intl;
-  return intl.string(f53501(f53502[4]).t.PqEzn8);
+const f53541 = () => {
+  const intl = f53541(f53542[4]).intl;
+  return intl.string(f53541(f53542[4]).t.PqEzn8);
 };
-const f53502 = () => {
-  const intl = f53501(f53502[4]).intl;
-  return intl.string(f53501(f53502[4]).t["5u4A6V"]);
+const f53542 = () => {
+  const intl = f53541(f53542[4]).intl;
+  return intl.string(f53541(f53542[4]).t["5u4A6V"]);
 };
 let obj = { value: 0 };
-Object.defineProperty(obj, "label", { get: f99132, set: undefined });
-Object.defineProperty(obj, "descriptiveLabel", { get: f99133, set: undefined });
+Object.defineProperty(obj, "label", { get: f99222, set: undefined });
+Object.defineProperty(obj, "descriptiveLabel", { get: f99223, set: undefined });
 const fn = () => {
   const intl = intl2.intl;
   return intl.formatToPlainString(intl2.t["k2UNz+"], { days: 7 });
 };
 let obj2 = { value: 604800 };
-Object.defineProperty(obj2, "label", { get: f99132, set: undefined });
-Object.defineProperty(obj2, "descriptiveLabel", { get: f99133, set: undefined });
+Object.defineProperty(obj2, "label", { get: f99222, set: undefined });
+Object.defineProperty(obj2, "descriptiveLabel", { get: f99223, set: undefined });
 const fn2 = () => {
   const intl = intl2.intl;
   return intl.formatToPlainString(intl2.t["k2UNz+"], { days: 14 });
 };
 const obj3 = { value: 1209600 };
-Object.defineProperty(obj3, "label", { get: f99132, set: undefined });
-Object.defineProperty(obj3, "descriptiveLabel", { get: f99133, set: undefined });
+Object.defineProperty(obj3, "label", { get: f99222, set: undefined });
+Object.defineProperty(obj3, "descriptiveLabel", { get: f99223, set: undefined });
 const fn3 = () => {
   const intl = intl2.intl;
   return intl.formatToPlainString(intl2.t["k2UNz+"], { days: 30 });
 };
 const obj4 = { value: 2592000 };
-Object.defineProperty(obj4, "label", { get: f99132, set: undefined });
-Object.defineProperty(obj4, "descriptiveLabel", { get: f99133, set: undefined });
+Object.defineProperty(obj4, "label", { get: f99222, set: undefined });
+Object.defineProperty(obj4, "descriptiveLabel", { get: f99223, set: undefined });
 const fn4 = () => {
   const intl = intl2.intl;
   return intl.formatToPlainString(intl2.t["k2UNz+"], { days: 60 });
 };
 const obj5 = { value: 5184000 };
-Object.defineProperty(obj5, "label", { get: f99132, set: undefined });
-Object.defineProperty(obj5, "descriptiveLabel", { get: f99133, set: undefined });
+Object.defineProperty(obj5, "label", { get: f99222, set: undefined });
+Object.defineProperty(obj5, "descriptiveLabel", { get: f99223, set: undefined });
 const fn5 = () => {
   const intl = intl2.intl;
   return intl.formatToPlainString(intl2.t["k2UNz+"], { days: 1 });
 };
 const obj6 = { value: 86400 };
-Object.defineProperty(obj6, "label", { get: f99132, set: undefined });
-Object.defineProperty(obj6, "descriptiveLabel", { get: f99133, set: undefined });
+Object.defineProperty(obj6, "label", { get: f99222, set: undefined });
+Object.defineProperty(obj6, "descriptiveLabel", { get: f99223, set: undefined });
 const fn6 = () => {
   const intl = intl2.intl;
   return intl.formatToPlainString(intl2.t.xCjYxK, { hours: 12 });
 };
 const obj7 = { value: 43200 };
-Object.defineProperty(obj7, "label", { get: f99132, set: undefined });
-Object.defineProperty(obj7, "descriptiveLabel", { get: f99133, set: undefined });
+Object.defineProperty(obj7, "label", { get: f99222, set: undefined });
+Object.defineProperty(obj7, "descriptiveLabel", { get: f99223, set: undefined });
 const fn7 = () => {
   const intl = intl2.intl;
   return intl.formatToPlainString(intl2.t.xCjYxK, { hours: 6 });
 };
 const obj8 = { value: 21600 };
-Object.defineProperty(obj8, "label", { get: f99132, set: undefined });
-Object.defineProperty(obj8, "descriptiveLabel", { get: f99133, set: undefined });
+Object.defineProperty(obj8, "label", { get: f99222, set: undefined });
+Object.defineProperty(obj8, "descriptiveLabel", { get: f99223, set: undefined });
 const fn8 = () => {
   const intl = intl2.intl;
   return intl.formatToPlainString(intl2.t.xCjYxK, { hours: 8 });
 };
 const obj9 = { value: 28800 };
-Object.defineProperty(obj9, "label", { get: f99132, set: undefined });
-Object.defineProperty(obj9, "descriptiveLabel", { get: f99133, set: undefined });
+Object.defineProperty(obj9, "label", { get: f99222, set: undefined });
+Object.defineProperty(obj9, "descriptiveLabel", { get: f99223, set: undefined });
 const fn9 = () => {
   const intl = intl2.intl;
   return intl.formatToPlainString(intl2.t.xCjYxK, { hours: 1 });
 };
 const obj10 = { value: 3600 };
-Object.defineProperty(obj10, "label", { get: f99132, set: undefined });
-Object.defineProperty(obj10, "descriptiveLabel", { get: f99133, set: undefined });
-const f53512 = () => {
-  const intl = f53512(f53513[4]).intl;
-  return intl.formatToPlainString(f53512(f53513[4]).t.opVZ9q, { mins: 30 });
+Object.defineProperty(obj10, "label", { get: f99222, set: undefined });
+Object.defineProperty(obj10, "descriptiveLabel", { get: f99223, set: undefined });
+const f53552 = () => {
+  const intl = f53552(f53553[4]).intl;
+  return intl.formatToPlainString(f53552(f53553[4]).t.opVZ9q, { mins: 30 });
 };
-const f53513 = () => {
-  const intl = f53512(f53513[4]).intl;
-  return intl.formatToPlainString(f53512(f53513[4]).t.iXLF9W, { minutes: 30 });
+const f53553 = () => {
+  const intl = f53552(f53553[4]).intl;
+  return intl.formatToPlainString(f53552(f53553[4]).t.iXLF9W, { minutes: 30 });
 };
 const obj11 = { value: 1800 };
-Object.defineProperty(obj11, "label", { get: f99132, set: undefined });
-Object.defineProperty(obj11, "descriptiveLabel", { get: f99133, set: undefined });
+Object.defineProperty(obj11, "label", { get: f99222, set: undefined });
+Object.defineProperty(obj11, "descriptiveLabel", { get: f99223, set: undefined });
 let items = [obj, obj5, obj4, obj3, obj2, obj6, obj7, obj8, obj10, obj11];
-const f53514 = () => {
-  const intl = f53514(f53515[4]).intl;
-  return intl.formatToPlainString(f53514(f53515[4]).t["r/IcuP"], { maxUses: 0 });
+const f53554 = () => {
+  const intl = f53554(f53555[4]).intl;
+  return intl.formatToPlainString(f53554(f53555[4]).t["r/IcuP"], { maxUses: 0 });
 };
-const f53515 = () => {
-  const intl = f53514(f53515[4]).intl;
-  return intl.formatToPlainString(f53514(f53515[4]).t.gPl14C, { maxUses: 0 });
+const f53555 = () => {
+  const intl = f53554(f53555[4]).intl;
+  return intl.formatToPlainString(f53554(f53555[4]).t.gPl14C, { maxUses: 0 });
 };
 const obj12 = { value: 0 };
-Object.defineProperty(obj12, "label", { get: f99132, set: undefined });
-Object.defineProperty(obj12, "descriptiveLabel", { get: f99133, set: undefined });
-const f53516 = () => "1";
-const f53517 = () => {
-  const intl = f53516(f53517[4]).intl;
-  return intl.formatToPlainString(f53516(f53517[4]).t.gPl14C, { maxUses: 1 });
+Object.defineProperty(obj12, "label", { get: f99222, set: undefined });
+Object.defineProperty(obj12, "descriptiveLabel", { get: f99223, set: undefined });
+const f53556 = () => "1";
+const f53557 = () => {
+  const intl = f53556(f53557[4]).intl;
+  return intl.formatToPlainString(f53556(f53557[4]).t.gPl14C, { maxUses: 1 });
 };
 const obj13 = { value: 1 };
-Object.defineProperty(obj13, "label", { get: f99132, set: undefined });
-Object.defineProperty(obj13, "descriptiveLabel", { get: f99133, set: undefined });
-const f53518 = () => "5";
-const f53519 = () => {
-  const intl = f53518(f53519[4]).intl;
-  return intl.formatToPlainString(f53518(f53519[4]).t.gPl14C, { maxUses: 5 });
+Object.defineProperty(obj13, "label", { get: f99222, set: undefined });
+Object.defineProperty(obj13, "descriptiveLabel", { get: f99223, set: undefined });
+const f53558 = () => "5";
+const f53559 = () => {
+  const intl = f53558(f53559[4]).intl;
+  return intl.formatToPlainString(f53558(f53559[4]).t.gPl14C, { maxUses: 5 });
 };
 const obj14 = { value: 5 };
-Object.defineProperty(obj14, "label", { get: f99132, set: undefined });
-Object.defineProperty(obj14, "descriptiveLabel", { get: f99133, set: undefined });
-const f53520 = () => "10";
-const f53521 = () => {
-  const intl = f53520(f53521[4]).intl;
-  return intl.formatToPlainString(f53520(f53521[4]).t.gPl14C, { maxUses: 10 });
+Object.defineProperty(obj14, "label", { get: f99222, set: undefined });
+Object.defineProperty(obj14, "descriptiveLabel", { get: f99223, set: undefined });
+const f53560 = () => "10";
+const f53561 = () => {
+  const intl = f53560(f53561[4]).intl;
+  return intl.formatToPlainString(f53560(f53561[4]).t.gPl14C, { maxUses: 10 });
 };
 const obj15 = { value: 10 };
-Object.defineProperty(obj15, "label", { get: f99132, set: undefined });
-Object.defineProperty(obj15, "descriptiveLabel", { get: f99133, set: undefined });
-const f53522 = () => "25";
-const f53523 = () => {
-  const intl = f53522(f53523[4]).intl;
-  return intl.formatToPlainString(f53522(f53523[4]).t.gPl14C, { maxUses: 25 });
+Object.defineProperty(obj15, "label", { get: f99222, set: undefined });
+Object.defineProperty(obj15, "descriptiveLabel", { get: f99223, set: undefined });
+const f53562 = () => "25";
+const f53563 = () => {
+  const intl = f53562(f53563[4]).intl;
+  return intl.formatToPlainString(f53562(f53563[4]).t.gPl14C, { maxUses: 25 });
 };
 const obj16 = { value: 25 };
-Object.defineProperty(obj16, "label", { get: f99132, set: undefined });
-Object.defineProperty(obj16, "descriptiveLabel", { get: f99133, set: undefined });
-const f53524 = () => "50";
-const f53525 = () => {
-  const intl = f53524(f53525[4]).intl;
-  return intl.formatToPlainString(f53524(f53525[4]).t.gPl14C, { maxUses: 50 });
+Object.defineProperty(obj16, "label", { get: f99222, set: undefined });
+Object.defineProperty(obj16, "descriptiveLabel", { get: f99223, set: undefined });
+const f53564 = () => "50";
+const f53565 = () => {
+  const intl = f53564(f53565[4]).intl;
+  return intl.formatToPlainString(f53564(f53565[4]).t.gPl14C, { maxUses: 50 });
 };
 const obj17 = { value: 50 };
-Object.defineProperty(obj17, "label", { get: f99132, set: undefined });
-Object.defineProperty(obj17, "descriptiveLabel", { get: f99133, set: undefined });
-const f53526 = () => "100";
-const f53527 = () => {
-  const intl = f53526(f53527[4]).intl;
-  return intl.formatToPlainString(f53526(f53527[4]).t.gPl14C, { maxUses: 100 });
+Object.defineProperty(obj17, "label", { get: f99222, set: undefined });
+Object.defineProperty(obj17, "descriptiveLabel", { get: f99223, set: undefined });
+const f53566 = () => "100";
+const f53567 = () => {
+  const intl = f53566(f53567[4]).intl;
+  return intl.formatToPlainString(f53566(f53567[4]).t.gPl14C, { maxUses: 100 });
 };
 const obj18 = { value: 100 };
-Object.defineProperty(obj18, "label", { get: f99132, set: undefined });
-Object.defineProperty(obj18, "descriptiveLabel", { get: f99133, set: undefined });
+Object.defineProperty(obj18, "label", { get: f99222, set: undefined });
+Object.defineProperty(obj18, "descriptiveLabel", { get: f99223, set: undefined });
 let items1 = [obj12, obj13, obj14, obj15, obj16, obj17, obj18];
 let result = size.fileFinishedImporting("utils/native/InstantInviteUtils.tsx");
 
@@ -266,7 +266,7 @@ export function useShouldShowInviteInActionBar(id) {
   }
   let tmp5 = null == vanityURLCode;
   if (!tmp5) {
-    const tmpResult = tmp(9190);
+    const tmpResult = tmp(9192);
     tmp5 = !tmpResult.canViewInviteModal(PermissionStore, id);
   }
   let tmp7 = !tmp5;

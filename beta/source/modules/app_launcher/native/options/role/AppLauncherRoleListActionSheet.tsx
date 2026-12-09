@@ -1,19 +1,19 @@
-// Module ID: 13072
-// Function ID: 13073
+// Module ID: 13074
+// Function ID: 13075
 // Name: AppLauncherRoleListActionSheet
-// Dependencies: [32, 19, 7574, 5093, 5092, 1071, 21, 13070, 9159, 504, 7575, 6800, 5708, 6757, 6577, 5617, 13057, 13058, 2]
+// Dependencies: [32, 19, 7576, 5095, 5094, 1071, 21, 13072, 9161, 504, 7577, 6802, 5710, 6759, 6579, 5619, 13059, 13060, 2]
 // Exports: default
 
-// Module 13072 (AppLauncherRoleListActionSheet)
+// Module 13074 (AppLauncherRoleListActionSheet)
 import Constants from "Constants" /* 1071 */;
-import GuildRoleRecord from "GuildRoleRecord" /* 5093 */;
-import GuildRoleMemberActionCreatorsAll from "GuildRoleMemberActionCreators" /* 7575 */;
-import ShieldUserIcon2 from "ShieldUserIcon" /* 9159 */;
-import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13070 */;
+import GuildRoleRecord from "GuildRoleRecord" /* 5095 */;
+import GuildRoleMemberActionCreatorsAll from "GuildRoleMemberActionCreators" /* 7577 */;
+import ShieldUserIcon2 from "ShieldUserIcon" /* 9161 */;
+import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13072 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7574 */;
-import GuildRoleStore from "GuildRoleStore" /* 5092 */;
+import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7576 */;
+import GuildRoleStore from "GuildRoleStore" /* 5094 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -59,16 +59,16 @@ class RoleRow {
       const obj = GuildRoleMemberActionCreatorsAll;
       const memberCounts = obj.fetchMemberCounts(guildId);
     }, items1);
-    const obj2 = { label: closure_10(guildRole(5708).Text, obj3), icon: closure_10(RoleIcon, { role: guildRole }), trailing: tmp8 };
-    const TableRow = guildRole(6800).TableRow;
+    const obj2 = { label: closure_10(guildRole(5710).Text, obj3), icon: closure_10(RoleIcon, { role: guildRole }), trailing: tmp8 };
+    const TableRow = guildRole(6802).TableRow;
     tmp8 = null;
     obj3 = { lineClamp: 1, variant: "body-md/semibold", color: "mobile-text-heading-primary", children: guildRole.name };
     if (!tmp5) {
       tmp8 = null;
       if (null != stateFromStores) {
         const obj4 = { variant: "body-sm/normal", color: "text-muted", children: items2 };
-        const Text = tmp2(5708).Text;
-        items2 = [closure_10(tmp2(6757).GroupIcon, { size: "xxs", color: "text-muted" }), " ", stateFromStores];
+        const Text = tmp2(5710).Text;
+        items2 = [closure_10(tmp2(6759).GroupIcon, { size: "xxs", color: "text-muted" }), " ", stateFromStores];
         tmp8 = closure_11(Text, obj4);
       }
     }

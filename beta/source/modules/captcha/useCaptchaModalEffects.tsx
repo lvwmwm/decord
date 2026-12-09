@@ -1,10 +1,10 @@
-// Module ID: 20081
-// Function ID: 20082
+// Module ID: 20090
+// Function ID: 20091
 // Name: useCaptchaModalEffects
-// Dependencies: [19, 1071, 5717, 5942, 1258, 2]
+// Dependencies: [19, 1071, 5719, 5944, 1258, 2]
 // Exports: default
 
-// Module 20081 (useCaptchaModalEffects)
+// Module 20090 (useCaptchaModalEffects)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import react from "react" /* 19 */;
@@ -24,7 +24,7 @@ export default function useCaptchaModalEffects(arg0) {
     analyticsType = "Guild Join Captcha";
   }
   dependencyMap = react.useRef(true);
-  const tmp = analyticsType(5717)(() => {
+  const tmp = analyticsType(5719)(() => {
     let ref;
     return () => {
       if (ref.current) {

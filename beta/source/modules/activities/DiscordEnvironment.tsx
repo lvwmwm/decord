@@ -1,15 +1,15 @@
-// Module ID: 14229
-// Function ID: 14230
+// Module ID: 14231
+// Function ID: 14232
 // Name: DiscordEnvironment
-// Dependencies: [5187, 1193, 5243, 14230, 5011, 2]
+// Dependencies: [5189, 1193, 5245, 14232, 5013, 2]
 // Exports: getDiscordBaseTheme, getDiscordEnvQueryParams, getDiscordEnvironment, getDiscordFontScale, getDiscordUIDensity
 
-// Module 14229 (DiscordEnvironment)
-import UserSettings from "UserSettings" /* 5011 */;
-import AccessibilityStore from "AccessibilityStore" /* 5187 */;
+// Module 14231 (DiscordEnvironment)
+import UserSettings from "UserSettings" /* 5013 */;
+import AccessibilityStore from "AccessibilityStore" /* 5189 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
-import StreamerModeStore from "StreamerModeStore" /* 5243 */;
-import UIDensityConstants from "UIDensityConstants" /* 14230 */;
+import StreamerModeStore from "StreamerModeStore" /* 5245 */;
+import UIDensityConstants from "UIDensityConstants" /* 14232 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

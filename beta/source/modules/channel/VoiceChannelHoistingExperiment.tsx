@@ -1,12 +1,12 @@
-// Module ID: 20137
-// Function ID: 20138
+// Module ID: 20146
+// Function ID: 20147
 // Name: VoiceChannelHoistingExperiment
-// Dependencies: [5607, 5604, 2]
+// Dependencies: [5609, 5606, 2]
 // Exports: useVoiceChannelHoistingExperiment
 
-// Module 20137 (VoiceChannelHoistingExperiment)
-import ExperimentConstants from "ExperimentConstants" /* 5607 */;
-import createExperiment from "module_5604" /* 5604 */;
+// Module 20146 (VoiceChannelHoistingExperiment)
+import ExperimentConstants from "ExperimentConstants" /* 5609 */;
+import createExperiment from "module_5606" /* 5606 */;
 import size from "module_2" /* 2 */;
 
 let items;

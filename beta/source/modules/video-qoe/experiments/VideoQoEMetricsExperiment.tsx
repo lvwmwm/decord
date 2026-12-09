@@ -1,10 +1,10 @@
-// Module ID: 17165
-// Function ID: 17166
+// Module ID: 17167
+// Function ID: 17168
 // Name: VideoQoEMetricsExperiment
 // Dependencies: [1454, 2]
 // Exports: getVideoQoEMetricsConfig
 
-// Module 17165 (VideoQoEMetricsExperiment)
+// Module 17167 (VideoQoEMetricsExperiment)
 import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

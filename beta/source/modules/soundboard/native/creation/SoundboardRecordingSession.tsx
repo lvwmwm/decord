@@ -1,10 +1,10 @@
-// Module ID: 20488
-// Function ID: 20489
+// Module ID: 20497
+// Function ID: 20498
 // Name: SoundboardRecordingSession
-// Dependencies: [5, 12872, 2]
+// Dependencies: [5, 12874, 2]
 
-// Module 20488 (SoundboardRecordingSession)
-import VoiceMessageConstants from "VoiceMessageConstants" /* 12872 */;
+// Module 20497 (SoundboardRecordingSession)
+import VoiceMessageConstants from "VoiceMessageConstants" /* 12874 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

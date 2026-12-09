@@ -1,17 +1,17 @@
-// Module ID: 18617
-// Function ID: 18618
+// Module ID: 18620
+// Function ID: 18621
 // Name: YouBarUser
-// Dependencies: [19, 17, 1389, 17115, 21, 5186, 575, 504, 1658, 5719, 5242, 18618, 18619, 18620, 2]
+// Dependencies: [19, 17, 1389, 17117, 21, 5188, 575, 504, 1658, 5721, 5244, 18621, 18622, 18623, 2]
 
-// Module 18617 (YouBarUser)
+// Module 18620 (YouBarUser)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import spring_spring from "spring/spring" /* 5719 */;
+import spring_spring from "spring/spring" /* 5721 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import YouBarConstants from "YouBarConstants" /* 17115 */;
+import YouBarConstants from "YouBarConstants" /* 17117 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -79,15 +79,15 @@ const memoResult = react.memo(function YouBarUser(isCondensed) {
   YouBarUserTsx1.__workletHash = 12382860773339;
   YouBarUserTsx1.__initData = tmp8;
   const animatedStyle = tmp2Result.useAnimatedStyle(YouBarUserTsx1);
-  const obj4 = sharedValue(5242);
+  const obj4 = sharedValue(5244);
   const name = obj4.useName(stateFromStores);
   if (null != stateFromStores) {
     let obj3;
     if (null != name) {
       obj3 = { style: tmp.youButton, children: items4 };
       const obj5 = { isLargeAvatar: !isCondensed, onPress: onAvatarPress, coachmarkAnchorRef: avatarCoachmarkAnchorRef };
-      items4 = [closure_9(sharedValue(18619), obj5), ];
-      const obj6 = { style: items5, children: closure_9(sharedValue(18620), obj7) };
+      items4 = [closure_9(sharedValue(18622), obj5), ];
+      const obj6 = { style: items5, children: closure_9(sharedValue(18623), obj7) };
       items5 = [tmp.userText, animatedStyle, { flexShrink: 1 }];
       const View2 = tmp11(1658).View;
       obj7 = { userId: stateFromStores.id, username: name };
@@ -96,7 +96,7 @@ const memoResult = react.memo(function YouBarUser(isCondensed) {
     return tmp13(View, obj3);
   }
   const obj8 = { style: tmp.youButton, children: items6 };
-  items6 = [closure_9(sharedValue(18618), { isLarge: !isCondensed }), ];
+  items6 = [closure_9(sharedValue(18621), { isLarge: !isCondensed }), ];
   const obj9 = { style: items7, children: closure_9(View, obj10) };
   items7 = [tmp.userText, animatedStyle, { flexShrink: 1 }];
   obj10 = { style: tmp.placeholder };

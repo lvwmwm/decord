@@ -1,12 +1,12 @@
-// Module ID: 6634
-// Function ID: 6635
+// Module ID: 6636
+// Function ID: 6637
 // Name: MemberVerificationModalHooks
-// Dependencies: [19, 1389, 6635, 504, 5222, 2]
+// Dependencies: [19, 1389, 6637, 504, 5224, 2]
 // Exports: useInitialVerification, useSetInitialVerificationEffect, useUserVerificationState
 
-// Module 6634 (MemberVerificationModalHooks)
+// Module 6636 (MemberVerificationModalHooks)
 import get_initialized from "get initialized" /* 504 */;
-import InitialMemberVerificationStore2 from "InitialMemberVerificationStore" /* 6635 */;
+import InitialMemberVerificationStore2 from "InitialMemberVerificationStore" /* 6637 */;
 import react_mod from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
@@ -15,7 +15,7 @@ const require = globalThis.__r;
 const InitialMemberVerificationStore = InitialMemberVerificationStore2;
 let _require, currentUser;
 
-const f91395 = () => {
+const f91484 = () => {
   let obj;
   currentUser = currentUser.getCurrentUser();
   let flag;
@@ -41,7 +41,7 @@ const f91395 = () => {
   obj[PHONE] = flag2;
   return obj;
 };
-const f91396 = () => initialVerificationState.getInitialVerificationState(closure_0);
+const f91485 = () => initialVerificationState.getInitialVerificationState(closure_0);
 let react = react_mod;
 const setInitialVerification = InitialMemberVerificationStore2.setInitialVerification;
 const result = size.fileFinishedImporting("modules/guild_member_verification/native/MemberVerificationModalHooks.tsx");
@@ -54,7 +54,7 @@ export function useSetInitialVerificationEffect(guildId) {
   let obj2;
   let obj3;
   let ref;
-  const current = { initial: obj2.useStateFromStores(items, f91396, items1), current: obj3.useStateFromStoresObject(items2, f91395) };
+  const current = { initial: obj2.useStateFromStores(items, f91485, items1), current: obj3.useStateFromStoresObject(items2, f91484) };
   _require = guildId;
   items = [InitialMemberVerificationStore];
   items1 = [guildId];
@@ -76,12 +76,12 @@ export function useSetInitialVerificationEffect(guildId) {
 export function useUserVerificationState() {
   const items = [UserStore];
   const obj = get_initialized;
-  return obj.useStateFromStoresObject(items, f91395);
+  return obj.useStateFromStoresObject(items, f91484);
 }
 export function useInitialVerification(id) {
   _require = id;
   const items = [InitialMemberVerificationStore];
   const items1 = [id];
   const obj = require("get initialized");
-  return obj.useStateFromStores(items, f91396, items1);
+  return obj.useStateFromStores(items, f91485, items1);
 }

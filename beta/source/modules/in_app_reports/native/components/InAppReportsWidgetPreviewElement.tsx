@@ -1,18 +1,18 @@
-// Module ID: 14867
-// Function ID: 14868
+// Module ID: 14869
+// Function ID: 14870
 // Name: InAppReportsWidgetPreviewElement
-// Dependencies: [19, 17, 21, 5186, 575, 8809, 7789, 14868, 5708, 1113, 2]
+// Dependencies: [19, 17, 21, 5188, 575, 8811, 7791, 14870, 5710, 1113, 2]
 // Exports: default
 
-// Module 14867 (InAppReportsWidgetPreviewElement)
+// Module 14869 (InAppReportsWidgetPreviewElement)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7789 */;
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8809 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7791 */;
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8811 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -40,14 +40,14 @@ export default function WidgetPreview(widget) {
     if (widget.games.length > 0) {
       const obj2 = { userId, widget, disableInteraction: true, cardStyle: items };
       items = [tmp3.card, tmp.card];
-      tmp5 = React3(tmp4(14868).WidgetSection, obj2);
+      tmp5 = React3(tmp4(14870).WidgetSection, obj2);
     }
   }
   let tmp7 = null;
   if (null !== tmp5) {
     const obj3 = { style: tmp.container, children: items1 };
     const obj4 = { style: tmp.title, accessibilityRole: "header", variant: "body-sm/medium", children: intl.string(intl2.t.SpsnDY) };
-    const Text = tmp4(5708).Text;
+    const Text = tmp4(5710).Text;
     intl = tmp4(1113).intl;
     items1 = [React3(Text, obj4), tmp5];
     tmp7 = hasOwnProperty(View, obj3);

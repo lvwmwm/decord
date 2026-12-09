@@ -1,12 +1,12 @@
-// Module ID: 16663
-// Function ID: 16664
+// Module ID: 16665
+// Function ID: 16666
 // Name: useSafetyHubLoading
-// Dependencies: [8007, 504, 2]
+// Dependencies: [8009, 504, 2]
 // Exports: default
 
-// Module 16663 (useSafetyHubLoading)
+// Module 16665 (useSafetyHubLoading)
 import get_initialized from "get initialized" /* 504 */;
-import SafetyHubStore from "SafetyHubStore" /* 8007 */;
+import SafetyHubStore from "SafetyHubStore" /* 8009 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/safety_hub/hooks/useSafetyHubLoading.tsx");

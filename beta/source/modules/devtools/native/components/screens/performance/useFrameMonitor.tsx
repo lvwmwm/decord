@@ -1,11 +1,11 @@
-// Module ID: 17803
-// Function ID: 17804
+// Module ID: 17805
+// Function ID: 17806
 // Name: useFrameMonitor
-// Dependencies: [32, 19, 17801, 2]
+// Dependencies: [32, 19, 17803, 2]
 // Exports: default
 
-// Module 17803 (useFrameMonitor)
-import startFrameMonitor from "startFrameMonitor" /* 17801 */;
+// Module 17805 (useFrameMonitor)
+import startFrameMonitor from "startFrameMonitor" /* 17803 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;

@@ -1,30 +1,30 @@
-// Module ID: 12932
-// Function ID: 12933
+// Module ID: 12934
+// Function ID: 12935
 // Name: useActivityShelfItem
-// Dependencies: [5, 5034, 2149, 1071, 12150, 1381, 12933, 12934, 12935, 2122, 7842, 12936, 12937, 7616, 5107, 7610, 12157, 12163, 9842, 2]
+// Dependencies: [5, 5036, 2149, 1071, 12152, 1381, 12935, 12936, 12937, 2122, 7844, 12938, 12939, 7618, 5109, 7612, 12159, 12165, 9844, 2]
 // Exports: default, getStaffReleasePhase
 
-// Module 12932 (useActivityShelfItem)
+// Module 12934 (useActivityShelfItem)
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import Constants2 from "Constants" /* 2149 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5107 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7610 */;
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7616 */;
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7842 */;
-import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 9842 */;
-import getPlatformDefault from "getPlatform" /* 12150 */;
-import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 12933 */;
-import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 12935 */;
-import useCurrentEmbeddedActivityDefault from "useCurrentEmbeddedActivity" /* 12936 */;
-import useCurrentEmbeddedApplicationDefault from "useCurrentEmbeddedApplication" /* 12937 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5109 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7612 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7618 */;
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7844 */;
+import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 9844 */;
+import getPlatformDefault from "getPlatform" /* 12152 */;
+import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 12935 */;
+import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 12937 */;
+import useCurrentEmbeddedActivityDefault from "useCurrentEmbeddedActivity" /* 12938 */;
+import useCurrentEmbeddedApplicationDefault from "useCurrentEmbeddedApplication" /* 12939 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5034 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5036 */;
 import size from "module_2" /* 2 */;
 
 let c2;
 
-const f103931 = (str) => str.toUpperCase();
+const f104023 = (str) => str.toUpperCase();
 function useActivityAction(applicationId) {
   let context;
   let fetchesApplication;
@@ -49,7 +49,7 @@ function useActivityAction(applicationId) {
     return START;
   } else {
     let JOIN;
-    const getEmbeddedActivityLocationChannelId = tmp6(5107).getEmbeddedActivityLocationChannelId;
+    const getEmbeddedActivityLocationChannelId = tmp6(5109).getEmbeddedActivityLocationChannelId;
     embeddedActivityLocationUtils;
     if (tmp4 != null) {
       const _location = tmp4.location;
@@ -316,7 +316,7 @@ export default function useActivityShelfItem(backgroundResolution) {
   const obj2 = { applicationId: application.id, size: num, names: assetNames, format: "webp" };
   const tmp8 = useEmbeddedActivityBackgroundDefault(obj2);
   if (null != activity.activity_preview_video_asset_id) {
-    tmp9 = tmp(12934)(application.id, activity.activity_preview_video_asset_id);
+    tmp9 = tmp(12936)(application.id, activity.activity_preview_video_asset_id);
   }
   let channel;
   const tmpResult = useEmbeddedAppsForChannelDefault;
@@ -339,7 +339,7 @@ export default function useActivityShelfItem(backgroundResolution) {
     let replaced;
     if (STAFF_RELEASE_PHASES.includes(str)) {
       const str4 = str.replace("_", " ");
-      replaced = str4.replace(/(^\w|\s\w)/g, f103931);
+      replaced = str4.replace(/(^\w|\s\w)/g, f104023);
     }
     tmp16 = replaced;
   } else {
@@ -366,7 +366,7 @@ export function getStaffReleasePhase(application, client_platform_config) {
   let replaced;
   if (STAFF_RELEASE_PHASES.includes(str)) {
     const str4 = str.replace("_", " ");
-    replaced = str4.replace(/(^\w|\s\w)/g, f103931);
+    replaced = str4.replace(/(^\w|\s\w)/g, f104023);
   }
   return replaced;
 }

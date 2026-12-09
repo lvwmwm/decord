@@ -1,17 +1,17 @@
-// Module ID: 6104
-// Function ID: 6105
+// Module ID: 6106
+// Function ID: 6107
 // Name: StickersPersistedStore
-// Dependencies: [1233, 6105, 1081, 1088, 5410, 12, 504, 572, 2]
+// Dependencies: [1233, 6107, 1081, 1088, 5412, 12, 504, 572, 2]
 
-// Module 6104 (StickersPersistedStore)
+// Module 6106 (StickersPersistedStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import FrecencyDefault from "Frecency" /* 5410 */;
+import FrecencyDefault from "Frecency" /* 5412 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import StickersStore from "StickersStore" /* 6105 */;
+import StickersStore from "StickersStore" /* 6107 */;
 import size from "module_2" /* 2 */;
 
 let closure_5, pendingUsages, recentUses;

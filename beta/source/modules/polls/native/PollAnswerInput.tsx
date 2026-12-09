@@ -1,26 +1,26 @@
-// Module ID: 13102
-// Function ID: 13103
+// Module ID: 13104
+// Function ID: 13105
 // Name: PollAnswerInput
-// Dependencies: [32, 19, 17, 5035, 8212, 8390, 1392, 21, 5186, 575, 13103, 1113, 8386, 6809, 1188, 11452, 9913, 6933, 5617, 13104, 2124, 9453, 8183, 5925, 13108, 2]
+// Dependencies: [32, 19, 17, 5037, 8214, 8392, 1392, 21, 5188, 575, 13105, 1113, 8388, 6811, 1188, 11454, 9915, 6935, 5619, 13106, 2124, 9455, 8185, 5927, 13110, 2]
 // Exports: default
 
-// Module 13102 (PollAnswerInput)
+// Module 13104 (PollAnswerInput)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import DraftStore from "DraftStore" /* 8212 */;
-import PollsUtils from "PollsUtils" /* 8386 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9913 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11452 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
+import DraftStore from "DraftStore" /* 8214 */;
+import PollsUtils from "PollsUtils" /* 8388 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9915 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11454 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 5035 */;
-import PollsConstants from "PollsConstants" /* 8390 */;
+import ChannelStore from "ChannelStore" /* 5037 */;
+import PollsConstants from "PollsConstants" /* 8392 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let maxLength;
@@ -211,7 +211,7 @@ export default function PollAnswerInput(answer) {
     openImageInputActionSheet() {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { channelId, index, answer, onSaveAltText: handleSaveAltText, onRemoveAnswerImage, openExpressionPicker };
-      obj.openLazy(asyncRequire(13104, dependencyMap.paths), unpackModuleId, obj2);
+      obj.openLazy(asyncRequire(13106, dependencyMap.paths), unpackModuleId, obj2);
     },
     iconSrc: index(channelId[21]),
     containerStyle: tmp.defaultImageContainer,
@@ -239,13 +239,13 @@ export default function PollAnswerInput(answer) {
     blurOnSubmit: false,
     style: tmp.pollAnswerTextInput,
     selectionColor: "color",
-    textContentType: "<string:2924544894>",
+    textContentType: -1370422365,
     accessibilityLabel: intl2.formatToPlainString(answer(channelId[11]).t["3+V8G9"], obj6),
     accessibilityHint: formatToPlainStringResult,
     maxLength,
-    returnKeyType: "diamond",
-    required: -48,
-    autoCorrect: 30,
+    returnKeyType: -1856908369,
+    required: -1697099351,
+    autoCorrect: 1370630225,
     "aria-invalid": error
   };
   const FormInput = tmp9(tmp10[22]).FormInput;

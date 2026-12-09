@@ -1,12 +1,12 @@
-// Module ID: 18038
-// Function ID: 18039
+// Module ID: 18040
+// Function ID: 18041
 // Name: ActivityPrivacyUpsellActionSheet
-// Dependencies: [19, 21, 16776, 16778, 2]
+// Dependencies: [19, 21, 16778, 16780, 2]
 // Exports: default
 
-// Module 18038 (ActivityPrivacyUpsellActionSheet)
+// Module 18040 (ActivityPrivacyUpsellActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import ActivityPrivacyUpsellUtils from "ActivityPrivacyUpsellUtils" /* 16776 */;
+import ActivityPrivacyUpsellUtils from "ActivityPrivacyUpsellUtils" /* 16778 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -21,8 +21,8 @@ export default function ActivityPrivacyUpsellActionSheet(direction) {
   direction = direction.direction;
   const affectedGuildIds = direction.affectedGuildIds;
   const settingName = direction.settingName;
-  const RESTRICTING = direction(16776).ChangeDirection.RESTRICTING;
-  let obj = direction(16776);
+  const RESTRICTING = direction(16778).ChangeDirection.RESTRICTING;
+  let obj = direction(16778);
   const upsellStrings = obj.getUpsellStrings(direction === RESTRICTING, settingName);
   const items = [direction, affectedGuildIds];
   ({ title, subtitle, confirmText, toastContent } = upsellStrings);
@@ -30,5 +30,5 @@ export default function ActivityPrivacyUpsellActionSheet(direction) {
     const obj = ActivityPrivacyUpsellUtils;
     const result = obj.applyBulkGuildRestrictionChange(direction, affectedGuildIds);
   }, items);
-  return jsx(affectedGuildIds(16778), { direction, affectedGuildIds, title, subtitle, confirmText, toastContent, onConfirm });
+  return jsx(affectedGuildIds(16780), { direction, affectedGuildIds, title, subtitle, confirmText, toastContent, onConfirm });
 };

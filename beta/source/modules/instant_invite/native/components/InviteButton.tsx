@@ -1,15 +1,15 @@
-// Module ID: 10717
-// Function ID: 10718
+// Module ID: 10719
+// Function ID: 10720
 // Name: InviteButton
-// Dependencies: [19, 17, 5819, 21, 5186, 1113, 5722, 2]
+// Dependencies: [19, 17, 5821, 21, 5188, 1113, 5724, 2]
 
-// Module 10717 (InviteButton)
+// Module 10719 (InviteButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl6 from "intl" /* 1113 */;
-import Constants from "Constants" /* 5819 */;
+import Constants from "Constants" /* 5821 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5186 */;
+import createStyles from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;
@@ -48,7 +48,7 @@ const memoResult = react.memo(function InviteButton(onPressSend) {
     stringResult1 = intl2.string(tmp2(1113).t.jYnGPG);
     flag = false;
   }
-  const Button = tmp2(5722).Button;
+  const Button = tmp2(5724).Button;
   if (!disabled) {
     disabled = flag;
   }

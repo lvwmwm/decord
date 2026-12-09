@@ -1,17 +1,17 @@
-// Module ID: 18898
-// Function ID: 18899
+// Module ID: 18907
+// Function ID: 18908
 // Name: useConjurePreviewAddBotPrompt
-// Dependencies: [5, 32, 19, 5370, 7811, 504, 7798, 10767, 15088, 18899, 15080, 2]
+// Dependencies: [5, 32, 19, 5372, 7813, 504, 7800, 10769, 15090, 18908, 15082, 2]
 // Exports: useConjurePreviewAddBotPrompt
 
-// Module 18898 (useConjurePreviewAddBotPrompt)
-import conjureBotPermissions from "conjureBotPermissions" /* 7798 */;
-import conjurePreviewAddBotPromptConnection from "conjurePreviewAddBotPromptConnection" /* 15080 */;
+// Module 18907 (useConjurePreviewAddBotPrompt)
+import conjureBotPermissions from "conjureBotPermissions" /* 7800 */;
+import conjurePreviewAddBotPromptConnection from "conjurePreviewAddBotPromptConnection" /* 15082 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5370 */;
-import ConjurePreviewAddBotPromptStore from "ConjurePreviewAddBotPromptStore" /* 7811 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5372 */;
+import ConjurePreviewAddBotPromptStore from "ConjurePreviewAddBotPromptStore" /* 7813 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

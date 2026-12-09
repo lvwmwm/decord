@@ -1,21 +1,21 @@
-// Module ID: 19537
-// Function ID: 19538
+// Module ID: 19546
+// Function ID: 19547
 // Name: AddFriendsContactSyncEmptyState
-// Dependencies: [19, 17, 21, 5186, 575, 19538, 5708, 1113, 13606, 5722, 13602, 2]
+// Dependencies: [19, 17, 21, 5188, 575, 19547, 5710, 1113, 13608, 5724, 13604, 2]
 // Exports: default
 
-// Module 19537 (AddFriendsContactSyncEmptyState)
+// Module 19546 (AddFriendsContactSyncEmptyState)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5708 */;
-import components_Button_Button from "components/Button/Button" /* 5722 */;
-import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13602 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 13606 */;
-import CompassSpotIllustration from "CompassSpotIllustration" /* 19538 */;
+import Text_Text from "Text/Text" /* 5710 */;
+import components_Button_Button from "components/Button/Button" /* 5724 */;
+import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13604 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 13608 */;
+import CompassSpotIllustration from "CompassSpotIllustration" /* 19547 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size from "module_2" /* 2 */;
 
 let c3;

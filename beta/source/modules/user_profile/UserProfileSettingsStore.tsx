@@ -1,15 +1,15 @@
-// Module ID: 8640
-// Function ID: 8641
+// Module ID: 8642
+// Function ID: 8643
 // Name: UserProfileSettingsStore
-// Dependencies: [1071, 5048, 8641, 1072, 504, 8642, 572, 2]
+// Dependencies: [1071, 5050, 8643, 1072, 504, 8644, 572, 2]
 
-// Module 8640 (UserProfileSettingsStore)
+// Module 8642 (UserProfileSettingsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import RouteConstants from "RouteConstants" /* 1072 */;
-import FavoritesConstants from "FavoritesConstants" /* 5048 */;
-import NotificationsInboxConstants from "NotificationsInboxConstants" /* 8641 */;
-import BioMaxLengthExperiment from "BioMaxLengthExperiment" /* 8642 */;
+import FavoritesConstants from "FavoritesConstants" /* 5050 */;
+import NotificationsInboxConstants from "NotificationsInboxConstants" /* 8643 */;
+import BioMaxLengthExperiment from "BioMaxLengthExperiment" /* 8644 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

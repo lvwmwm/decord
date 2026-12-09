@@ -1,10 +1,10 @@
-// Module ID: 5932
-// Function ID: 5933
+// Module ID: 5934
+// Function ID: 5935
 // Name: parseURL
-// Dependencies: [32, 1071, 1073, 5753, 5933, 5934, 1492, 2073, 1384, 5805, 5809, 5935, 5830, 5936, 5963, 1382, 5752, 11, 5822, 5964, 1630, 1381, 5965, 1258, 1256, 5966, 2]
+// Dependencies: [32, 1071, 1073, 5755, 5935, 5936, 1492, 2073, 1384, 5807, 5811, 5937, 5832, 5938, 5965, 1382, 5754, 11, 5824, 5966, 1630, 1381, 5967, 1258, 1256, 5968, 2]
 // Exports: default
 
-// Module 5932 (parseURL)
+// Module 5934 (parseURL)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
@@ -13,23 +13,23 @@ import urlParseDefault from "urlParse" /* 1384 */;
 import _modDef1492 from "module_1492" /* 1492 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1630 */;
 import _modDef2073 from "module_2073" /* 2073 */;
-import LinkUtils from "LinkUtils" /* 5752 */;
-import ConversationConstants from "ConversationConstants" /* 5753 */;
-import findCodedLinks from "findCodedLinks" /* 5805 */;
-import CodedLink from "CodedLink" /* 5809 */;
-import Authorize from "Authorize" /* 5822 */;
-import conjureProjectLink from "conjureProjectLink" /* 5830 */;
-import MobileNativeUpdateConstants from "MobileNativeUpdateConstants" /* 5933 */;
-import useVirtualCurrencyMobileEnabled from "useVirtualCurrencyMobileEnabled" /* 5935 */;
-import GiftCodeUtils from "GiftCodeUtils" /* 5936 */;
-import QRLoginUtils from "QRLoginUtils" /* 5963 */;
-import MobileWebRedirectCheckoutUtils from "MobileWebRedirectCheckoutUtils" /* 5964 */;
-import SecureFramesDeeplinkExperiment from "SecureFramesDeeplinkExperiment" /* 5965 */;
-import urlPartToSettingsEnumDefault from "urlPartToSettingsEnum" /* 5966 */;
+import LinkUtils from "LinkUtils" /* 5754 */;
+import ConversationConstants from "ConversationConstants" /* 5755 */;
+import findCodedLinks from "findCodedLinks" /* 5807 */;
+import CodedLink from "CodedLink" /* 5811 */;
+import Authorize from "Authorize" /* 5824 */;
+import conjureProjectLink from "conjureProjectLink" /* 5832 */;
+import MobileNativeUpdateConstants from "MobileNativeUpdateConstants" /* 5935 */;
+import useVirtualCurrencyMobileEnabled from "useVirtualCurrencyMobileEnabled" /* 5937 */;
+import GiftCodeUtils from "GiftCodeUtils" /* 5938 */;
+import QRLoginUtils from "QRLoginUtils" /* 5965 */;
+import MobileWebRedirectCheckoutUtils from "MobileWebRedirectCheckoutUtils" /* 5966 */;
+import SecureFramesDeeplinkExperiment from "SecureFramesDeeplinkExperiment" /* 5967 */;
+import urlPartToSettingsEnumDefault from "urlPartToSettingsEnum" /* 5968 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import Constants from "Constants" /* 1071 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
-import PaymentConstants from "PaymentConstants" /* 5934 */;
+import PaymentConstants from "PaymentConstants" /* 5936 */;
 import size from "module_2" /* 2 */;
 
 let c9;

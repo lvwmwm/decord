@@ -1,14 +1,14 @@
-// Module ID: 5120
-// Function ID: 5121
+// Module ID: 5122
+// Function ID: 5123
 // Name: JoinedThreadsStore
-// Dependencies: [5039, 502, 5121, 12, 504, 572, 2]
+// Dependencies: [5041, 502, 5123, 12, 504, 572, 2]
 
-// Module 5120 (JoinedThreadsStore)
+// Module 5122 (JoinedThreadsStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelRecord from "ChannelRecord" /* 5039 */;
-import MuteTimersDefault from "MuteTimers" /* 5121 */;
+import ChannelRecord from "ChannelRecord" /* 5041 */;
+import MuteTimersDefault from "MuteTimers" /* 5123 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 
@@ -312,7 +312,7 @@ obj = {
     if (tmp) {
       if (null !== guildId) {
         if (isJoining) {
-          obj = { threadId: id, guildId, flags: 0, muted: true, muteConfig: { end_time: "fill" }, joinTimestamp: date };
+          obj = { threadId: id, guildId, flags: 0, muted: true, muteConfig: { end_time: "includes" }, joinTimestamp: date };
           const _Date = Date;
           const self = this;
           const self2 = this;

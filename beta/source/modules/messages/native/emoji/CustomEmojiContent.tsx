@@ -1,33 +1,33 @@
-// Module ID: 11073
-// Function ID: 11074
+// Module ID: 11075
+// Function ID: 11076
 // Name: CustomEmojiContent
-// Dependencies: [19, 17, 6652, 5141, 5219, 1389, 1071, 21, 5186, 575, 2179, 1258, 10177, 5617, 11066, 504, 7610, 5140, 5135, 5110, 11018, 5011, 11074, 8204, 11067, 11071, 5899, 1113, 9814, 9816, 11075, 2124, 7849, 1188, 5722, 5904, 5708, 11076, 8183, 11077, 11078, 2]
+// Dependencies: [19, 17, 6654, 5143, 5221, 1389, 1071, 21, 5188, 575, 2179, 1258, 10179, 5619, 11068, 504, 7612, 5142, 5137, 5112, 11020, 5013, 11076, 8206, 11069, 11073, 5901, 1113, 9816, 9818, 11077, 2124, 7851, 1188, 5724, 5906, 5710, 11078, 8185, 11079, 11080, 2]
 // Exports: default
 
-// Module 11073 (CustomEmojiContent)
+// Module 11075 (CustomEmojiContent)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncRequire from "asyncRequire" /* 2124 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2179 */;
-import RoleSubscriptionEmojiUtilsAll from "RoleSubscriptionEmojiUtils" /* 5140 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5617 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5899 */;
-import ExpressionSourceRecord from "ExpressionSourceRecord" /* 6652 */;
-import openUserSettings from "openUserSettings" /* 8204 */;
-import StarOutlineIcon from "StarOutlineIcon" /* 9814 */;
-import StarIcon from "StarIcon" /* 9816 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10177 */;
-import EmojiActionCreators from "EmojiActionCreators" /* 11071 */;
-import guild_GuildUtils from "guild/GuildUtils" /* 11076 */;
+import RoleSubscriptionEmojiUtilsAll from "RoleSubscriptionEmojiUtils" /* 5142 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5619 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5901 */;
+import ExpressionSourceRecord from "ExpressionSourceRecord" /* 6654 */;
+import openUserSettings from "openUserSettings" /* 8206 */;
+import StarOutlineIcon from "StarOutlineIcon" /* 9816 */;
+import StarIcon from "StarIcon" /* 9818 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10179 */;
+import EmojiActionCreators from "EmojiActionCreators" /* 11073 */;
+import guild_GuildUtils from "guild/GuildUtils" /* 11078 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SubscriptionRoleStore from "SubscriptionRoleStore" /* 5141 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5219 */;
+import SubscriptionRoleStore from "SubscriptionRoleStore" /* 5143 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5221 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5186 */;
+import createStyles_mod from "createStyles" /* 5188 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_12;
@@ -254,7 +254,7 @@ export default function CustomEmojiContent(emojiNode) {
       handleOpenEmojiOptionsMenu = function handleOpenEmojiOptionsMenu() {
         const obj = ActionSheetActionCreatorsDefault;
         const obj2 = { emojiSrc: emojiNode.src };
-        obj.openLazy(asyncRequire(11075, dependencyMap.paths), "EmojiOptionsActionSheet", obj2, "stack");
+        obj.openLazy(asyncRequire(11077, dependencyMap.paths), "EmojiOptionsActionSheet", obj2, "stack");
       };
       intl4 = tmp2(tmp3[27]).intl;
       obj18 = { color: expressionSourceGuild(tmp3[9]).colors.INTERACTIVE_TEXT_DEFAULT };
