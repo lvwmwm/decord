@@ -11909,6 +11909,336 @@
             }
         ]
     },
+    "TEXT_CODE_BUILTIN": {
+        "ash": [
+            "#ffc252",
+            {
+                "raw": "YELLOW_NEW_29",
+                "opacity": 1
+            }
+        ],
+        "light": [
+            "#884800",
+            {
+                "raw": "YELLOW_NEW_75",
+                "opacity": 1
+            }
+        ],
+        "onyx": [
+            "#dc8d00",
+            {
+                "raw": "YELLOW_NEW_56",
+                "opacity": 1
+            }
+        ],
+        "dark": [
+            "#f49f00",
+            {
+                "raw": "YELLOW_NEW_51",
+                "opacity": 1
+            }
+        ]
+    },
+    "TEXT_CODE_COMMENT": {
+        "ash": [
+            "#b3b3b9",
+            {
+                "raw": "NEUTRAL_21",
+                "opacity": 1
+            }
+        ],
+        "light": [
+            "#696a73",
+            {
+                "raw": "NEUTRAL_42",
+                "opacity": 1
+            }
+        ],
+        "onyx": [
+            "#888991",
+            {
+                "raw": "NEUTRAL_33",
+                "opacity": 1
+            }
+        ],
+        "dark": [
+            "#999aa1",
+            {
+                "raw": "NEUTRAL_28",
+                "opacity": 1
+            }
+        ]
+    },
+    "TEXT_CODE_DECORATOR": {
+        "ash": [
+            "#ffc252",
+            {
+                "raw": "YELLOW_NEW_29",
+                "opacity": 1
+            }
+        ],
+        "light": [
+            "#884800",
+            {
+                "raw": "YELLOW_NEW_75",
+                "opacity": 1
+            }
+        ],
+        "onyx": [
+            "#dc8d00",
+            {
+                "raw": "YELLOW_NEW_56",
+                "opacity": 1
+            }
+        ],
+        "dark": [
+            "#f49f00",
+            {
+                "raw": "YELLOW_NEW_51",
+                "opacity": 1
+            }
+        ]
+    },
+    "TEXT_CODE_ERROR": {
+        "ash": [
+            "#ffbdb9",
+            {
+                "raw": "RED_NEW_10",
+                "opacity": 1
+            }
+        ],
+        "light": [
+            "#a9232e",
+            {
+                "raw": "RED_NEW_60",
+                "opacity": 1
+            }
+        ],
+        "onyx": [
+            "#f67774",
+            {
+                "raw": "RED_NEW_30",
+                "opacity": 1
+            }
+        ],
+        "dark": [
+            "#ff9691",
+            {
+                "raw": "RED_NEW_21",
+                "opacity": 1
+            }
+        ]
+    },
+    "TEXT_CODE_ESCAPE": {
+        "ash": [
+            "#ffb6ed",
+            {
+                "raw": "PINK_13",
+                "opacity": 1
+            }
+        ],
+        "light": [
+            "#9b277e",
+            {
+                "raw": "PINK_70",
+                "opacity": 1
+            }
+        ],
+        "onyx": [
+            "#ff59d5",
+            {
+                "raw": "PINK_46",
+                "opacity": 1
+            }
+        ],
+        "dark": [
+            "#ff8be2",
+            {
+                "raw": "PINK_29",
+                "opacity": 1
+            }
+        ]
+    },
+    "TEXT_CODE_KEYWORD": {
+        "ash": [
+            "#ffbdb9",
+            {
+                "raw": "RED_NEW_10",
+                "opacity": 1
+            }
+        ],
+        "light": [
+            "#a9232e",
+            {
+                "raw": "RED_NEW_60",
+                "opacity": 1
+            }
+        ],
+        "onyx": [
+            "#f67774",
+            {
+                "raw": "RED_NEW_30",
+                "opacity": 1
+            }
+        ],
+        "dark": [
+            "#ff9691",
+            {
+                "raw": "RED_NEW_21",
+                "opacity": 1
+            }
+        ]
+    },
+    "TEXT_CODE_NAMESPACE": {
+        "ash": [
+            "#abcfff",
+            {
+                "raw": "BLUE_NEW_14",
+                "opacity": 1
+            }
+        ],
+        "light": [
+            "#0158ab",
+            {
+                "raw": "BLUE_NEW_62",
+                "opacity": 1
+            }
+        ],
+        "onyx": [
+            "#5ea0f1",
+            {
+                "raw": "BLUE_NEW_33",
+                "opacity": 1
+            }
+        ],
+        "dark": [
+            "#82b7f8",
+            {
+                "raw": "BLUE_NEW_24",
+                "opacity": 1
+            }
+        ]
+    },
+    "TEXT_CODE_NUMBER": {
+        "ash": [
+            "#fcc0a1",
+            {
+                "raw": "ORANGE_NEW_12",
+                "opacity": 1
+            }
+        ],
+        "light": [
+            "#963b03",
+            {
+                "raw": "ORANGE_NEW_61",
+                "opacity": 1
+            }
+        ],
+        "onyx": [
+            "#e18752",
+            {
+                "raw": "ORANGE_NEW_31",
+                "opacity": 1
+            }
+        ],
+        "dark": [
+            "#efa275",
+            {
+                "raw": "ORANGE_NEW_22",
+                "opacity": 1
+            }
+        ]
+    },
+    "TEXT_CODE_OPERATOR": {
+        "ash": [
+            "#ffcfcd",
+            {
+                "raw": "RED_NEW_5",
+                "opacity": 1
+            }
+        ],
+        "light": [
+            "#971d28",
+            {
+                "raw": "RED_NEW_65",
+                "opacity": 1
+            }
+        ],
+        "onyx": [
+            "#fc8884",
+            {
+                "raw": "RED_NEW_25",
+                "opacity": 1
+            }
+        ],
+        "dark": [
+            "#ffaba6",
+            {
+                "raw": "RED_NEW_15",
+                "opacity": 1
+            }
+        ]
+    },
+    "TEXT_CODE_STRING": {
+        "ash": [
+            "#96dda9",
+            {
+                "raw": "GREEN_NEW_15",
+                "opacity": 1
+            }
+        ],
+        "light": [
+            "#006734",
+            {
+                "raw": "GREEN_NEW_62",
+                "opacity": 1
+            }
+        ],
+        "onyx": [
+            "#57af74",
+            {
+                "raw": "GREEN_NEW_33",
+                "opacity": 1
+            }
+        ],
+        "dark": [
+            "#73c48b",
+            {
+                "raw": "GREEN_NEW_25",
+                "opacity": 1
+            }
+        ]
+    },
+    "TEXT_CODE_TITLE": {
+        "ash": [
+            "#bccaff",
+            {
+                "raw": "BLURPLE_13",
+                "opacity": 1
+            }
+        ],
+        "light": [
+            "#404eb1",
+            {
+                "raw": "BLURPLE_62",
+                "opacity": 1
+            }
+        ],
+        "onyx": [
+            "#8195fb",
+            {
+                "raw": "BLURPLE_33",
+                "opacity": 1
+            }
+        ],
+        "dark": [
+            "#9db0ff",
+            {
+                "raw": "BLURPLE_23",
+                "opacity": 1
+            }
+        ]
+    },
     "TEXT_DEFAULT": {
         "ash": [
             "#f3f3f4",
