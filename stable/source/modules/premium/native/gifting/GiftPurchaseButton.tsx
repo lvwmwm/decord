@@ -1,17 +1,17 @@
-// Module ID: 14201
-// Function ID: 14202
+// Module ID: 14118
+// Function ID: 14119
 // Name: GiftPurchaseButton
-// Dependencies: [5, 19, 17, 2178, 8851, 1388, 21, 5518, 5504, 504, 8170, 9287, 9494, 7520, 9473, 5861, 1112, 2173, 9465, 5512, 14202, 2]
+// Dependencies: [5, 19, 17, 2180, 9162, 1390, 21, 5706, 5692, 504, 9171, 9337, 9756, 6437, 11207, 6105, 1112, 2175, 11173, 5700, 14119, 2]
 // Exports: default
 
-// Module 14201 (GiftPurchaseButton)
+// Module 14118 (GiftPurchaseButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import PremiumConstants from "PremiumConstants" /* 1388 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import SubscriptionStore from "SubscriptionStore" /* 2178 */;
-import IAPStore from "IAPStore" /* 8851 */;
+import SubscriptionStore from "SubscriptionStore" /* 2180 */;
+import IAPStore from "IAPStore" /* 9162 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;
@@ -77,7 +77,7 @@ export default function GiftPurchaseButton(variant) {
     const obj10 = { recipientUserId: closure_129_2, premiumType, planInterval, analyticsLocation: closure_129_1, analyticsLocations: closure_129_4, order };
     const obj9 = order(recipientUserId[18]);
     obj9.openGiftModal(obj10);
-    yield "HermesInternal";
+    yield "JSON";
     const obj6 = { title: intl.string(order(recipientUserId[16]).t.R0RpRX), body: intl2.string(order(recipientUserId[16]).t.CKsXk3) };
     const show = tmp(recipientUserId[15]).show;
     const tmp8 = tmp(recipientUserId[15]);

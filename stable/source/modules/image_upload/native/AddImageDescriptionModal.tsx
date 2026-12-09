@@ -1,21 +1,21 @@
-// Module ID: 11657
-// Function ID: 11658
+// Module ID: 11758
+// Function ID: 11759
 // Name: AddImageDescriptionModal
-// Dependencies: [32, 19, 17, 8315, 8467, 11658, 21, 4913, 575, 504, 1494, 1500, 5488, 11659, 8561, 1112, 10458, 11656, 7461, 10542, 2]
+// Dependencies: [32, 19, 17, 8175, 8182, 11759, 21, 5101, 575, 504, 1496, 1502, 5676, 9859, 9062, 1112, 10122, 11757, 7498, 11477, 2]
 // Exports: default
 
-// Module 11657 (AddImageDescriptionModal)
+// Module 11758 (AddImageDescriptionModal)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import DraftStore from "DraftStore" /* 8315 */;
-import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10542 */;
-import AttachmentConstants from "AttachmentConstants" /* 11658 */;
+import DraftStore from "DraftStore" /* 8175 */;
+import ModalStackNavigatorDefault from "ModalStackNavigator" /* 11477 */;
+import AttachmentConstants from "AttachmentConstants" /* 11759 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8467 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8182 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let ChannelMessage, navigation;
@@ -142,7 +142,7 @@ let obj = { contentContainer: obj2, imageContainer: obj3, image: size, placehold
 obj2 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 createStyles = createStyles.createStyles;
 obj3 = { alignItems: "center", borderRadius: nativeDefault.radii.sm };
-size = { width: "100%", resizeMode: "contain", height: "Array", borderRadius: nativeDefault.radii.sm };
+size = { width: "100%", resizeMode: "contain", height: "t", borderRadius: nativeDefault.radii.sm };
 obj4 = { color: nativeDefault.colors.TEXT_MUTED };
 let closure_13 = createStyles(obj);
 size = size_mod;

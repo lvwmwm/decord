@@ -1,14 +1,14 @@
-// Module ID: 13996
-// Function ID: 13997
+// Module ID: 9930
+// Function ID: 9931
 // Name: BadgeUtils
-// Dependencies: [8069, 8070, 1112, 8138, 2152, 2]
+// Dependencies: [6195, 6196, 1112, 6442, 2154, 2]
 // Exports: findTier, getAlwaysVisibleCopy, getBadgeUnlockLabel, getDirectoryBadges, getDisplayTier, getLegacyDescriptionByBadgeId, getLegacyIconUrlByBadgeId, getProfileBadgeLabel, getTierRowSubtitle, getUnhideableBadgeIds, groupCustomizableBadges, isBetaBadgeId, isPersonalizationGatedBadge
 
-// Module 13996 (BadgeUtils)
+// Module 9930 (BadgeUtils)
 import intl2 from "intl" /* 1112 */;
-import Constants from "Constants" /* 8069 */;
-import BadgeId from "BadgeId" /* 8070 */;
-import BadgeIdResolution from "BadgeIdResolution" /* 8138 */;
+import Constants from "Constants" /* 6195 */;
+import BadgeId from "BadgeId" /* 6196 */;
+import BadgeIdResolution from "BadgeIdResolution" /* 6442 */;
 import size from "module_2" /* 2 */;
 
 let map;
@@ -129,7 +129,7 @@ export function getProfileBadgeLabel(description, info_label) {
     const obj = BadgeIdResolution;
     const tmp = require;
     if (!obj.isLegacyBadgeId(info_label.badge_id)) {
-      tmp(2152);
+      tmp(2154);
     }
     return info_label;
   }
@@ -186,10 +186,10 @@ export function getLegacyIconUrlByBadgeId(badges) {
   }
   return map;
 }
-export function findTier(badge, next_tier) {
-  let closure_0 = next_tier;
+export function findTier(badge, current_tier) {
+  let closure_0 = current_tier;
   let found;
-  if (null != next_tier) {
+  if (null != current_tier) {
     const tiers = badge.tiers;
     found = tiers.find((key) => key.key === closure_0);
   }

@@ -1,14 +1,14 @@
-// Module ID: 20114
-// Function ID: 20115
+// Module ID: 20439
+// Function ID: 20440
 // Name: GlobalDiscoveryServersFeaturedSearchManager
-// Dependencies: [5, 14998, 7996, 1071, 7484, 20115, 572, 1284, 1488, 20116, 6834, 2]
+// Dependencies: [5, 15265, 8634, 1071, 7533, 20440, 572, 1286, 1490, 20441, 8993, 2]
 
-// Module 20114 (GlobalDiscoveryServersFeaturedSearchManager)
+// Module 20439 (GlobalDiscoveryServersFeaturedSearchManager)
 import Constants from "Constants" /* 1071 */;
-import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 7996 */;
-import GlobalDiscoveryServersSearchResultsStoreDefault from "GlobalDiscoveryServersSearchResultsStore" /* 14998 */;
+import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 8634 */;
+import GlobalDiscoveryServersSearchResultsStoreDefault from "GlobalDiscoveryServersSearchResultsStore" /* 15265 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7484 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
 import size from "module_2" /* 2 */;
 
 let categoryId, closure_1, closure_4, constants;
@@ -55,7 +55,7 @@ class GlobalDiscoveryServersFeaturedSearchManager extends AutomaticLifecycleMana
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         let c5;
@@ -139,7 +139,7 @@ class GlobalDiscoveryServersFeaturedSearchManager extends AutomaticLifecycleMana
             c5 = 0;
           }
           constants = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         } catch (tmp41) {
           closure_4 = tmp41;
           if (0 === c5) {
@@ -226,13 +226,13 @@ class GlobalDiscoveryServersFeaturedSearchManager extends AutomaticLifecycleMana
           obj18.dispatch(obj17);
           c4 = 0;
         }
-        await "HermesInternal";
+        await "JSON";
         closure_1 = tmp4;
         ({ categoryId: c0, forceRefresh } = categoryId);
         if (forceRefresh === undefined) {
           forceRefresh = false;
         }
-        return "Path";
+        return "formatToPlainString";
       })();
       iter.next();
       return iter;

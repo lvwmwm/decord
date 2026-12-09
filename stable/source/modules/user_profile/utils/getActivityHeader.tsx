@@ -1,21 +1,21 @@
-// Module ID: 14481
-// Function ID: 14482
+// Module ID: 14979
+// Function ID: 14980
 // Name: getActivityHeader
-// Dependencies: [1071, 14482, 14483, 5652, 1112, 14485, 14486, 13528, 2]
+// Dependencies: [1071, 14980, 14981, 6073, 1112, 14983, 14984, 11438, 2]
 // Exports: default
 
-// Module 14481 (getActivityHeader)
+// Module 14979 (getActivityHeader)
 import Constants from "Constants" /* 1071 */;
-import ActivityTypes from "ActivityTypes" /* 5652 */;
-import parseProviderRouteHeadlessSessionIdDefault from "parseProviderRouteHeadlessSessionId" /* 14482 */;
-import getActivityPlatformDefault from "getActivityPlatform" /* 14483 */;
-import isOnMetaHorizonDefault from "isOnMetaHorizon" /* 14485 */;
-import getActivityPlatformDisplayNameDefault from "getActivityPlatformDisplayName" /* 14486 */;
+import ActivityTypes from "ActivityTypes" /* 6073 */;
+import parseProviderRouteHeadlessSessionIdDefault from "parseProviderRouteHeadlessSessionId" /* 14980 */;
+import getActivityPlatformDefault from "getActivityPlatform" /* 14981 */;
+import isOnMetaHorizonDefault from "isOnMetaHorizon" /* 14983 */;
+import getActivityPlatformDisplayNameDefault from "getActivityPlatformDisplayName" /* 14984 */;
 import size from "module_2" /* 2 */;
 
 let tmp5;
 const intl23 = tmp5(1112);
-const StageChannelRichPresenceUtils = tmp5(13528);
+const StageChannelRichPresenceUtils = tmp5(11438);
 const PlatformTypes = Constants.PlatformTypes;
 const result = size.fileFinishedImporting("modules/user_profile/utils/getActivityHeader.tsx");
 
@@ -244,7 +244,7 @@ export default function getActivityHeader(session_id) {
             intl = intl23.intl;
             obj = obj28;
           } else {
-            obj = { text: "r", platformIcon: icon, platformLabel: str };
+            obj = { text: "isArray", platformIcon: icon, platformLabel: str };
           }
         }
       }

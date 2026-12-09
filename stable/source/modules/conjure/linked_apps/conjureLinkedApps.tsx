@@ -1,11 +1,11 @@
-// Module ID: 18342
-// Function ID: 18343
+// Module ID: 18612
+// Function ID: 18613
 // Name: conjureLinkedApps
-// Dependencies: [5, 14752, 2]
+// Dependencies: [5, 14813, 2]
 // Exports: fetchLinkedAppStart, fetchLinkedAppTargets, linkConjureApp, unlinkConjureApp
 
-// Module 18342 (conjureLinkedApps)
-import conjureWorkerFetch from "conjureWorkerFetch" /* 14752 */;
+// Module 18612 (conjureLinkedApps)
+import conjureWorkerFetch from "conjureWorkerFetch" /* 14813 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -26,7 +26,7 @@ let obj = function _fetchLinkedApps() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -180,7 +180,7 @@ obj = function _linkConjureApp() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -207,7 +207,7 @@ obj = function _linkConjureApp() {
               closure_5 = undefined;
               c5 = 1;
               c6 = 1;
-              return { value: "Path", done: true };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c5) {
             if (arg0 === 1) {
@@ -235,7 +235,7 @@ obj = function _linkConjureApp() {
             closure_5 = value;
             if (closure_5.ok) {
               c6 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: null };
             } else {
               const _Error = Error;
               const _HermesInternal = HermesInternal;
@@ -273,7 +273,7 @@ obj = function _unlinkConjureApp() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -306,7 +306,7 @@ obj = function _unlinkConjureApp() {
             closure_0 = value;
             if (closure_0.ok) {
               c4 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: null };
             } else {
               const _Error = Error;
               const _HermesInternal = HermesInternal;

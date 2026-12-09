@@ -1,155 +1,117 @@
 // Module ID: 5435
 // Function ID: 5436
-// Dependencies: [17, 19, 21, 5403, 5436, 5437, 5438]
-// Exports: useSecondaryProps
+// Dependencies: [19, 5382, 5368]
+// Exports: runCallback, touchEventTypeToCallbackType, useMemoizedGestureCallbacks
 
 // Module 5435
-import react2 from "react" /* 19 */;
-import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 5436 */;
-import react3 from "react" /* 5437 */;
-import react_native2 from "react-native" /* 5438 */;
-import react_native3 from "react-native" /* 17 */;
+import react from "react" /* 19 */;
+import TouchEventType from "TouchEventType" /* 5368 */;
+import CallbackType from "CallbackType" /* 5382 */;
 
-const react = react2;
-
-let c2;
-let c3;
-({ Animated: c2, RefreshControl: c3 } = react_native3);
-const useMemo = react2.useMemo;
-const jsx = Fragment.jsx;
-
-export function useSecondaryProps(ListHeaderComponent) {
-  let items5;
-  let tmp;
-  let tmp5Result;
-  ListHeaderComponent = ListHeaderComponent.ListHeaderComponent;
-  const ListHeaderComponentStyle = ListHeaderComponent.ListHeaderComponentStyle;
-  const ListFooterComponent = ListHeaderComponent.ListFooterComponent;
-  const ListFooterComponentStyle = ListHeaderComponent.ListFooterComponentStyle;
-  const ListEmptyComponent = ListHeaderComponent.ListEmptyComponent;
-  const ListEmptyComponentStyle = ListHeaderComponent.ListEmptyComponentStyle;
-  const renderScrollComponent = ListHeaderComponent.renderScrollComponent;
-  const refreshing = ListHeaderComponent.refreshing;
-  const progressViewOffset = ListHeaderComponent.progressViewOffset;
-  const onRefresh = ListHeaderComponent.onRefresh;
-  const data = ListHeaderComponent.data;
-  const refreshControl = ListHeaderComponent.refreshControl;
-  const stickyHeaderConfig = ListHeaderComponent.stickyHeaderConfig;
-  let invertedTransformStyle;
-  if (ListHeaderComponent.inverted) {
-    let tmp3 = ListHeaderComponent;
-    let tmp4 = ListHeaderComponentStyle;
-    let obj = ListHeaderComponent(ListHeaderComponentStyle[3]);
-    invertedTransformStyle = obj.getInvertedTransformStyle(tmp);
+let tmp2;
+let tmp3;
+let tmp4;
+let tmp5;
+let tmp6;
+let tmp7;
+let tmp8;
+const useMemo = react.useMemo;
+let items = [{ code: "(function getHandler_Pnpm_eventHandlersUtilsTs1(type,callbacks){let[CallbackType]=this.__closure;switch(type){case CallbackType.BEGAN:return callbacks.onBegin;case CallbackType.START:return callbacks.onActivate;case CallbackType.UPDATE:return callbacks.onUpdate;case CallbackType.END:return callbacks.onDeactivate;case CallbackType.FINALIZE:return callbacks.onFinalize;case CallbackType.TOUCHES_DOWN:return callbacks.onTouchesDown;case CallbackType.TOUCHES_MOVE:return callbacks.onTouchesMove;case CallbackType.TOUCHES_UP:return callbacks.onTouchesUp;case CallbackType.TOUCHES_CANCEL:return callbacks.onTouchesCancel;}})" }, CallbackType.CallbackType];
+[tmp2, tmp3] = items;
+function getHandler(arg0, onBegin) {
+  if (_undefined.BEGAN === arg0) {
+    return onBegin.onBegin;
+  } else if (_undefined.START === arg0) {
+    return onBegin.onActivate;
+  } else if (_undefined.UPDATE === arg0) {
+    return onBegin.onUpdate;
+  } else if (_undefined.END === arg0) {
+    return onBegin.onDeactivate;
+  } else if (_undefined.FINALIZE === arg0) {
+    return onBegin.onFinalize;
+  } else if (_undefined.TOUCHES_DOWN === arg0) {
+    return onBegin.onTouchesDown;
+  } else if (_undefined.TOUCHES_MOVE === arg0) {
+    return onBegin.onTouchesMove;
+  } else if (_undefined.TOUCHES_UP === arg0) {
+    return onBegin.onTouchesUp;
+  } else {
+    return _undefined.TOUCHES_CANCEL === arg0 ? onBegin.onTouchesCancel : undefined;
   }
-  const tmp5 = ListEmptyComponentStyle;
-  let items = [onRefresh, refreshing, progressViewOffset, refreshControl];
-  const items1 = [ListHeaderComponent, ListHeaderComponentStyle, invertedTransformStyle];
-  const items2 = [ListFooterComponent, ListFooterComponentStyle, invertedTransformStyle];
-  const tmp6 = ListEmptyComponentStyle(() => {
-    let tmp = refreshControl;
-    if (!tmp) {
-      let tmp3;
-      if (onRefresh) {
-        const _Boolean = Boolean;
-        tmp3 = <_false refreshing={Boolean(refreshing)} progressViewOffset={progressViewOffset} onRefresh={tmp2} />;
-      }
-      tmp = tmp3;
-    }
-    return tmp;
-  }, items);
-  let tmp7 = ListEmptyComponentStyle(() => {
-    let tmp2 = null;
-    if (ListHeaderComponent) {
-      const items = [ListHeaderComponentStyle, invertedTransformStyle];
-      const CompatView = react_native.CompatView;
-      tmp2 = <CompatView style={items}>{react3.getValidComponent(tmp)}</CompatView>;
-    }
-    return tmp2;
-  }, items1);
-  const items3 = [ListEmptyComponent, data, invertedTransformStyle, ListEmptyComponentStyle];
-  const tmp8 = ListEmptyComponentStyle(() => {
-    let tmp2 = null;
-    if (ListFooterComponent) {
-      const items = [ListFooterComponentStyle, invertedTransformStyle];
-      const CompatView = react_native.CompatView;
-      tmp2 = <CompatView style={items}>{react3.getValidComponent(tmp)}</CompatView>;
-    }
-    return tmp2;
-  }, items2);
-  let backdropComponent;
-  const tmp9 = ListEmptyComponentStyle(() => {
-    if (ListEmptyComponent) {
-      let tmp7;
-      const obj = react3;
-      const validComponent = obj.getValidComponent(tmp);
-      const tmp2 = require;
-      if (invertedTransformStyle) {
-        const items = [ListEmptyComponentStyle, tmp5];
-        tmp7 = jsx(tmp2(5436).CompatView, { style: items, children: validComponent });
-      } else {
-        tmp7 = validComponent;
-      }
-      return tmp7;
-    }
-    return null;
-  }, items3);
-  if (stickyHeaderConfig != null) {
-    backdropComponent = stickyHeaderConfig.backdropComponent;
-  }
-  const items4 = [backdropComponent, invertedTransformStyle];
-  let obj2 = {
-    refreshControl: tmp6,
-    renderHeader: tmp7,
-    renderFooter: tmp8,
-    renderEmpty: tmp9,
-    CompatScrollView: tmp5(() => {
-      let forwardRefResult;
-      const CompatAnimatedScroller = react_native2.CompatAnimatedScroller;
-      if (typeof renderScrollComponent === "function") {
-        const tmpResult = react3;
-        if (!tmpResult.isComponentClass(renderScrollComponent)) {
-          forwardRefResult = react.forwardRef((arg0, ref) => {
-            const obj = { ref };
-            const merged = Object.assign(arg0);
-            return renderScrollComponent(obj);
-          });
-          forwardRefResult.displayName = "CustomScrollView";
-        }
-        return React2.createAnimatedComponent(forwardRefResult);
-      }
-      forwardRefResult = CompatAnimatedScroller;
-      if (renderScrollComponent) {
-        forwardRefResult = tmp3;
-      }
-    }, items5),
-    renderStickyHeaderBackdrop: tmp5Result
-  };
-  items5 = [renderScrollComponent];
-  tmp5Result = tmp5(() => {
-    let backdropComponent1;
-    let getValidComponent;
-    let items;
-    let backdropComponent;
-    if (stickyHeaderConfig != null) {
-      backdropComponent = tmp.backdropComponent;
-    }
-    let tmp4Result = null;
-    if (backdropComponent) {
-      const obj = { style: items, children: getValidComponent(backdropComponent1) };
-      items = [{ position: "absolute", inset: 0, pointerEvents: "none" }, invertedTransformStyle];
-      const CompatView = react_native.CompatView;
-      backdropComponent1 = undefined;
-      getValidComponent = react3.getValidComponent;
-      react3;
-      const tmp4 = jsx;
-      if (stickyHeaderConfig != null) {
-        backdropComponent1 = tmp.backdropComponent;
-      }
-      tmp4Result = tmp4(CompatView, obj);
-    }
-    return tmp4Result;
-  }, items4);
-  return obj2;
 }
+const items1 = [tmp3];
+getHandler.__closure = items1;
+getHandler.__workletHash = 13046541192109;
+getHandler.__initData = tmp2;
+const items2 = [{ code: "(function touchEventTypeToCallbackType_Pnpm_eventHandlersUtilsTs2(eventType){let[TouchEventType,CallbackType]=this.__closure;switch(eventType){case TouchEventType.TOUCHES_DOWN:return CallbackType.TOUCHES_DOWN;case TouchEventType.TOUCHES_MOVE:return CallbackType.TOUCHES_MOVE;case TouchEventType.TOUCHES_UP:return CallbackType.TOUCHES_UP;case TouchEventType.TOUCHES_CANCEL:return CallbackType.TOUCHES_CANCEL;}return CallbackType.UNDEFINED;})" }, TouchEventType.TouchEventType, CallbackType.CallbackType];
+let c1;
+[tmp4, tmp5, tmp6] = items2;
+function touchEventTypeToCallbackType(arg0) {
+  if (_undefined.TOUCHES_DOWN === arg0) {
+    return _undefined2.TOUCHES_DOWN;
+  } else if (_undefined.TOUCHES_MOVE === arg0) {
+    return _undefined2.TOUCHES_MOVE;
+  } else if (_undefined.TOUCHES_UP === arg0) {
+    return _undefined2.TOUCHES_UP;
+  } else if (_undefined.TOUCHES_CANCEL === arg0) {
+    return _undefined2.TOUCHES_CANCEL;
+  } else {
+    return _undefined2.UNDEFINED;
+  }
+}
+const items3 = [tmp5, tmp6];
+touchEventTypeToCallbackType.__closure = items3;
+touchEventTypeToCallbackType.__workletHash = 6698033145431;
+touchEventTypeToCallbackType.__initData = tmp4;
+const items4 = [{ code: "(function runCallback_Pnpm_eventHandlersUtilsTs3(type,callbacks,event){let[getHandler]=this.__closure;const handler=getHandler(type,callbacks);if(!handler){return;}handler(event);})" }, getHandler];
+let c0;
+[tmp7, tmp8] = items4;
+function runCallback(arg0, arg1, arg2) {
+  const tmp = _undefined(arg0, arg1);
+  if (tmp) {
+    tmp(arg2);
+  }
+}
+const items5 = [tmp8];
+runCallback.__closure = items5;
+runCallback.__workletHash = 179583064692;
+runCallback.__initData = tmp7;
+
+export function useMemoizedGestureCallbacks(disableReanimated) {
+  let closure_0 = disableReanimated;
+  const items = [, , , , , , , , ];
+  ({ onActivate: arr[0], onBegin: arr[1], onDeactivate: arr[2], onFinalize: arr[3], onTouchesCancel: arr[4], onTouchesDown: arr[5], onTouchesMove: arr[6], onTouchesUp: arr[7], onUpdate: arr[8] } = disableReanimated);
+  return useMemo(() => {
+    const obj = {};
+    if (onBegin.onBegin) {
+      obj.onBegin = onBegin.onBegin;
+    }
+    if (onBegin.onActivate) {
+      obj.onActivate = onBegin.onActivate;
+    }
+    if (onBegin.onDeactivate) {
+      obj.onDeactivate = onBegin.onDeactivate;
+    }
+    if (onBegin.onFinalize) {
+      obj.onFinalize = onBegin.onFinalize;
+    }
+    if (onBegin.onUpdate) {
+      obj.onUpdate = onBegin.onUpdate;
+    }
+    if (onBegin.onTouchesDown) {
+      obj.onTouchesDown = onBegin.onTouchesDown;
+    }
+    if (onBegin.onTouchesMove) {
+      obj.onTouchesMove = onBegin.onTouchesMove;
+    }
+    if (onBegin.onTouchesUp) {
+      obj.onTouchesUp = onBegin.onTouchesUp;
+    }
+    if (onBegin.onTouchesCancel) {
+      obj.onTouchesCancel = onBegin.onTouchesCancel;
+    }
+    return obj;
+  }, items);
+}
+export { touchEventTypeToCallbackType };
+export { runCallback };

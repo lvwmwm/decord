@@ -1,20 +1,8 @@
 // Module ID: 15572
 // Function ID: 15573
-// Dependencies: [15557]
+// Dependencies: []
 
 // Module 15572
-import _mod15557 from "module_15557" /* 15557 */;
+const tmp = Number.MAX_SAFE_INTEGER || 9007199254740991;
 
-let _window = 0;
-let closure_1 = Math.random();
-let closure_2 = _mod15557((1).toString);
-
-export default (arg0) => {
-  let _window;
-  let str = "";
-  if (undefined !== arg0) {
-    str = arg0;
-  }
-  _window = _window + 1;
-  return `Symbol(${str}` + ")_" + closure_2(_window + closure_1, 36);
-};
+export default { MAX_LENGTH: 256, MAX_SAFE_COMPONENT_LENGTH: 16, MAX_SAFE_BUILD_LENGTH: 250, MAX_SAFE_INTEGER: tmp, RELEASE_TYPES: ["major", "premajor", "minor", "preminor", "patch", "prepatch", "prerelease"], SEMVER_SPEC_VERSION: "2.0.0", FLAG_INCLUDE_PRERELEASE: 1, FLAG_LOOSE: 2 };

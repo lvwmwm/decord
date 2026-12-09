@@ -1,18 +1,18 @@
-// Module ID: 11767
-// Function ID: 11768
+// Module ID: 11862
+// Function ID: 11863
 // Name: isSelectedFromHomeChannel
-// Dependencies: [6640, 4816, 4769, 5090, 5089, 2]
+// Dependencies: [7010, 5004, 4957, 5278, 5277, 2]
 // Exports: default
 
-// Module 11767 (isSelectedFromHomeChannel)
-import ChannelConstants from "ChannelConstants" /* 4769 */;
-import RootNavigationRef from "RootNavigationRef" /* 5090 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 6640 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4816 */;
+// Module 11862 (isSelectedFromHomeChannel)
+import ChannelConstants from "ChannelConstants" /* 4957 */;
+import RootNavigationRef from "RootNavigationRef" /* 5278 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 7010 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const NavigationRouteUtils = tmp(5089);
+const NavigationRouteUtils = tmp(5277);
 const isGuildHomeChannel = ChannelConstants.isGuildHomeChannel;
 const result = size.fileFinishedImporting("modules/guild_onboarding_home/isSelectedFromHomeChannel.native.tsx");
 
@@ -45,7 +45,7 @@ export default function isSelectedFromHomeChannel(id) {
                   let coerceChannelRouteResult = obj3.coerceChannelRoute(tmp4);
                   if (null != coerceChannelRouteResult) {
                     if (coerceChannelRouteResult.params.channelId === id.id) {
-                      let tmp6Result = tmp6(5089);
+                      let tmp6Result = tmp6(5277);
                       coerceChannelRouteResult1 = tmp6Result.coerceChannelRoute(state.routes[index - 1]);
                       if (null != coerceChannelRouteResult1) {
                         break;

@@ -1,21 +1,21 @@
-// Module ID: 19449
-// Function ID: 19450
+// Module ID: 19734
+// Function ID: 19735
 // Name: ExistingUserAgeGate
-// Dependencies: [5, 32, 19, 17, 4756, 1096, 19445, 1071, 21, 4913, 1500, 504, 1255, 1112, 2187, 38, 17478, 6429, 2168, 17500, 7017, 5504, 19450, 5511, 2]
+// Dependencies: [5, 32, 19, 17, 4944, 1096, 19730, 1071, 21, 5101, 1502, 504, 1257, 1112, 2189, 38, 17744, 6188, 2170, 17766, 7538, 5692, 19735, 5699, 2]
 // Exports: default
 
-// Module 19449 (ExistingUserAgeGate)
+// Module 19734 (ExistingUserAgeGate)
 import react_native from "react-native" /* 17 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import ExistingUserAgeGateConstants from "ExistingUserAgeGateConstants" /* 19445 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import ExistingUserAgeGateConstants from "ExistingUserAgeGateConstants" /* 19730 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 4756 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 4944 */;
 import AgeGateConstants from "AgeGateConstants" /* 1096 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -77,7 +77,7 @@ export default function ExistingUserAgeGate(source) {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -178,7 +178,7 @@ export default function ExistingUserAgeGate(source) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -221,7 +221,7 @@ export default function ExistingUserAgeGate(source) {
             return obj;
           }
           c0 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         } catch (tmp9) {
           c0 = 3;
           throw tmp9;

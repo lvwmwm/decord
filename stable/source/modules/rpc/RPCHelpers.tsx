@@ -1,37 +1,37 @@
-// Module ID: 10809
-// Function ID: 10810
+// Module ID: 10281
+// Function ID: 10282
 // Name: RPCHelpers
-// Dependencies: [5, 2164, 2142, 4766, 4784, 2131, 5964, 5651, 1386, 5561, 6354, 1071, 1379, 5538, 1088, 12, 6908, 8250, 10810, 5943, 6907, 1381, 6913, 1284, 6909, 5554, 10812, 2]
+// Dependencies: [5, 2166, 2144, 4954, 4972, 2133, 6449, 6072, 1388, 5749, 5855, 1071, 1381, 5726, 1088, 12, 7701, 8303, 10282, 6865, 7700, 1383, 5839, 1286, 7702, 5742, 10284, 2]
 // Exports: containsSameValues, getDeprecatedVoiceSettingsWithShortcut, getVoiceConnectionState, getVoiceSettingsWithShortcut, hasMessageReadPermission, isMatchingOrigin, processSocketThrottlers, transformApplicationRelationship, transformBaseRelationship, transformBigFlag, transformChannel, transformGuildMember, transformRole, transformVoiceState, validateActivityInvite, validateApplication, validateOriginAndUpdateSocket, validatePostMessageTransport, validateSocketApplication
 
-// Module 10809 (RPCHelpers)
+// Module 10281 (RPCHelpers)
 import _modDef12 from "module_12" /* 12 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
-import urlParseDefault from "urlParse" /* 1381 */;
-import ChannelRecord from "ChannelRecord" /* 4766 */;
-import getURLForApplicationDefault from "getURLForApplication" /* 5554 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5943 */;
-import transformUserDefault from "transformUser" /* 6907 */;
-import transformAvatarDecorationDefault from "transformAvatarDecoration" /* 6908 */;
-import RPCErrorDefault from "RPCError" /* 6909 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 6913 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 8250 */;
-import transformMessage from "transformMessage" /* 10810 */;
-import LeakyBucketDefault from "LeakyBucket" /* 10812 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import urlParseDefault from "urlParse" /* 1383 */;
+import ChannelRecord from "ChannelRecord" /* 4954 */;
+import getURLForApplicationDefault from "getURLForApplication" /* 5742 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5839 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6865 */;
+import transformUserDefault from "transformUser" /* 7700 */;
+import transformAvatarDecorationDefault from "transformAvatarDecoration" /* 7701 */;
+import RPCErrorDefault from "RPCError" /* 7702 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 8303 */;
+import transformMessage from "transformMessage" /* 10282 */;
+import LeakyBucketDefault from "LeakyBucket" /* 10284 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2164 */;
-import ApplicationRecord from "ApplicationRecord" /* 2142 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import MediaEngineStore from "MediaEngineStore" /* 2131 */;
-import MessageStore from "MessageStore" /* 5964 */;
-import PresenceStore from "PresenceStore" /* 5651 */;
-import UserStore from "UserStore" /* 1386 */;
-import VoiceStateStore from "VoiceStateStore" /* 5561 */;
-import Constants_mod from "Constants" /* 6354 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import ApplicationRecord from "ApplicationRecord" /* 2144 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import MessageStore from "MessageStore" /* 6449 */;
+import PresenceStore from "PresenceStore" /* 6072 */;
+import UserStore from "UserStore" /* 1388 */;
+import VoiceStateStore from "VoiceStateStore" /* 5749 */;
+import Constants_mod from "Constants" /* 5855 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import URLUtils from "URLUtils" /* 1379 */;
-import RegexUtils_mod from "RegexUtils" /* 5538 */;
+import URLUtils from "URLUtils" /* 1381 */;
+import RegexUtils_mod from "RegexUtils" /* 5726 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -81,7 +81,7 @@ let obj = function _validateSocketApplication() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -181,7 +181,7 @@ let obj = function _validateSocketApplication() {
             const obj10 = { id, parentId, name, icon, coverImage, flags, bot, embeddedSurfaces };
             transport.application = obj10;
             c8 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
           closure_5 = transport.transport === closure_133_14.POST_MESSAGE && !closure_133_4.isHydrated(closure_1);
           const tmp29 = transport.transport === closure_133_14.POST_MESSAGE && !closure_133_4.isHydrated(closure_1);
@@ -218,7 +218,7 @@ obj = function _processSocketThrottlers() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       let c6;
@@ -271,7 +271,7 @@ obj = function _processSocketThrottlers() {
         } else {
           c6 = 0;
           c7 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } catch (tmp19) {
         let closure_5 = tmp19;
@@ -617,18 +617,18 @@ export function getDeprecatedVoiceSettingsWithShortcut(fn) {
   let sorted;
   let sorted1;
   let tmp2;
-  const f126955 = (index, index2) => index.index - index2.index;
-  const f126956 = (id) => ({ id: id.id, name: id.name });
+  const f127983 = (index, index2) => index.index - index2.index;
+  const f127984 = (id) => ({ id: id.id, name: id.name });
   const settings = MediaEngineStore.getSettings();
   obj = { input: obj3, output: obj5, mode: { type: settings.mode, auto_threshold: settings.modeOptions.autoThreshold, threshold: settings.modeOptions.threshold, shortcut: tmp2, delay: settings.modeOptions.delay }, automatic_gain_control: null, echo_cancellation: null, noise_suppression: null, qos: null, silence_warning: null, deaf: null, mute: null };
-  obj3 = { available_devices: sorted.map(f126956), device_id: null, volume: null };
+  obj3 = { available_devices: sorted.map(f127984), device_id: null, volume: null };
   tmp2 = fn(settings);
   const values = Object.values(MediaEngineStore.getInputDevices());
-  sorted = values.sort(f126955);
+  sorted = values.sort(f127983);
   ({ inputDeviceId: obj2.device_id, inputVolume: obj2.volume } = settings);
-  obj5 = { available_devices: sorted1.map(f126956), device_id: null, volume: null };
+  obj5 = { available_devices: sorted1.map(f127984), device_id: null, volume: null };
   const values2 = Object.values(MediaEngineStore.getOutputDevices());
-  sorted1 = values2.sort(f126955);
+  sorted1 = values2.sort(f127983);
   ({ outputDeviceId: obj4.device_id, outputVolume: obj4.volume } = settings);
   ({ automaticGainControl: obj.automatic_gain_control, echoCancellation: obj.echo_cancellation, noiseSuppression: obj.noise_suppression, qos: obj.qos, silenceWarning: obj.silence_warning, deaf: obj.deaf, mute: obj.mute } = settings);
   return obj;

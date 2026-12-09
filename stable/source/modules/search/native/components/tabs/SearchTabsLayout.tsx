@@ -1,30 +1,30 @@
-// Module ID: 18737
-// Function ID: 18738
+// Module ID: 19024
+// Function ID: 19025
 // Name: SearchTabsLayout
-// Dependencies: [19, 17, 6641, 13217, 13229, 8576, 1071, 21, 4913, 12, 13224, 504, 13206, 18738, 18739, 18744, 1112, 18745, 13210, 18746, 13225, 13227, 13203, 18841, 13311, 5173, 1653, 13228, 13237, 13238, 1107, 18842, 18843, 13540, 18844, 18845, 18846, 18847, 2]
+// Dependencies: [19, 17, 7011, 13368, 13386, 9077, 1071, 21, 5101, 12, 13381, 504, 13357, 19025, 19026, 19032, 1112, 19033, 13361, 19034, 13382, 13384, 13354, 19128, 13474, 5361, 1655, 13385, 13394, 13395, 1107, 19129, 19130, 13682, 19131, 19132, 19133, 19134, 2]
 // Exports: default
 
-// Module 18737 (SearchTabsLayout)
+// Module 19024 (SearchTabsLayout)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5173 */;
-import SmartSearchUtils from "SmartSearchUtils" /* 13206 */;
-import SearchUtils from "SearchUtils" /* 13210 */;
-import TrackingDefault from "Tracking" /* 13224 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13225 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13227 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13228 */;
-import SearchActionCreatorsDefault from "SearchActionCreators" /* 13237 */;
-import SearchTabsFetchManagerDefault from "SearchTabsFetchManager" /* 13238 */;
-import SearchTabsPageDefault from "SearchTabsPage" /* 18746 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 5361 */;
+import SmartSearchUtils from "SmartSearchUtils" /* 13357 */;
+import SearchUtils from "SearchUtils" /* 13361 */;
+import TrackingDefault from "Tracking" /* 13381 */;
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13382 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13384 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13385 */;
+import SearchActionCreatorsDefault from "SearchActionCreators" /* 13394 */;
+import SearchTabsFetchManagerDefault from "SearchTabsFetchManager" /* 13395 */;
+import SearchTabsPageDefault from "SearchTabsPage" /* 19034 */;
 import react from "react" /* 19 */;
-import SearchMessageStore from "SearchMessageStore" /* 6641 */;
-import SearchQueryStore from "SearchQueryStore" /* 13217 */;
-import SearchTabsLayoutStore from "SearchTabsLayoutStore" /* 13229 */;
-import SearchConstants from "SearchConstants" /* 8576 */;
+import SearchMessageStore from "SearchMessageStore" /* 7011 */;
+import SearchQueryStore from "SearchQueryStore" /* 13368 */;
+import SearchTabsLayoutStore from "SearchTabsLayoutStore" /* 13386 */;
+import SearchConstants from "SearchConstants" /* 9077 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5101 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 
@@ -37,7 +37,7 @@ let closure_14;
 let map1;
 let metroImportAll;
 let tmp;
-const SearchPlatformUtilsDefault = tmp(13203);
+const SearchPlatformUtilsDefault = tmp(13354);
 function NoSearchResultsScreen(searchContext) {
   let intl;
   searchContext = searchContext.searchContext;
@@ -50,7 +50,7 @@ function NoSearchResultsScreen(searchContext) {
     const obj = SmartSearchUtils;
     return obj.getSmartSearchQuery(searchContext, stateFromStores);
   }, items2);
-  let obj2 = searchContext(18738);
+  let obj2 = searchContext(19025);
   const items3 = [searchContext];
   const smartSearchStatus = obj2.useSmartSearchStatus(memo);
   const effect = react.useEffect(() => {
@@ -60,15 +60,15 @@ function NoSearchResultsScreen(searchContext) {
   }, items3);
   if (null != memo) {
     let tmp8;
-    const tmpResult = searchContext(13206);
+    const tmpResult = searchContext(13357);
     if (tmpResult.isSmartSearchEmptyOrErrored(smartSearchStatus)) {
       const obj3 = { smartSearchQuery: memo };
-      tmp8 = closure_12(stateFromStores(18739), obj3);
+      tmp8 = closure_12(stateFromStores(19026), obj3);
     }
     return tmp8;
   }
   const obj4 = { text: intl.string(searchContext(1112).t.V6nAfF) };
-  const tmp7 = stateFromStores(18744);
+  const tmp7 = stateFromStores(19032);
   intl = tmp(1112).intl;
   tmp8 = closure_12(tmp7, obj4);
 }
@@ -361,13 +361,13 @@ export default function ConnectedSearchTabsLayout(searchContext) {
     set = new Set(candidateTabs);
     return set;
   }, items2);
-  const obj3 = searchContext(18844);
+  const obj3 = searchContext(19131);
   const autoSearchGuildChannelTab = obj3.useAutoSearchGuildChannelTab(searchContext, !memo.has(constants.GUILD_CHANNELS));
-  const obj4 = searchContext(18845);
+  const obj4 = searchContext(19132);
   const autoSearchMembersTab = obj4.useAutoSearchMembersTab(searchContext, !memo.has(constants.MEMBERS));
-  const obj5 = searchContext(18846);
+  const obj5 = searchContext(19133);
   const autoSearchPeopleTab = obj5.useAutoSearchPeopleTab(searchContext, !memo.has(constants.PEOPLE));
-  const obj6 = searchContext(18847);
+  const obj6 = searchContext(19134);
   const autoTrackSearchTabCountsViewedAnalytics = obj6.useAutoTrackSearchTabCountsViewedAnalytics({ searchContext, visibleTabCounts, visibleTabs });
   return closure_12(closure_21, { searchContext, visibleTabs, visibleTabCounts, width });
 };

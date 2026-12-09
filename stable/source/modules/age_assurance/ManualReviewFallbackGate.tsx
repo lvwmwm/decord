@@ -1,13 +1,13 @@
-// Module ID: 7833
-// Function ID: 7834
+// Module ID: 7968
+// Function ID: 7969
 // Name: ManualReviewFallbackGate
-// Dependencies: [5, 7834, 7808, 7840, 572, 7841, 2]
+// Dependencies: [5, 7969, 7943, 7975, 572, 7976, 2]
 // Exports: shouldShowManualReviewFallback
 
-// Module 7833 (ManualReviewFallbackGate)
-import SafetyHubUtils from "SafetyHubUtils" /* 7808 */;
-import ManualAgeAssuranceFallbackExperiment from "ManualAgeAssuranceFallbackExperiment" /* 7834 */;
-import AgeVerificationMethodsV2 from "AgeVerificationMethodsV2" /* 7840 */;
+// Module 7968 (ManualReviewFallbackGate)
+import SafetyHubUtils from "SafetyHubUtils" /* 7943 */;
+import ManualAgeAssuranceFallbackExperiment from "ManualAgeAssuranceFallbackExperiment" /* 7969 */;
+import AgeVerificationMethodsV2 from "AgeVerificationMethodsV2" /* 7975 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -35,7 +35,7 @@ export function shouldShowManualReviewFallback(AUTOMATED_UNDERAGE_APPEALS) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } else {
           let c2;

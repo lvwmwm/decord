@@ -1,12 +1,12 @@
-// Module ID: 5794
-// Function ID: 5795
+// Module ID: 6039
+// Function ID: 6040
 // Name: NetworkStore
-// Dependencies: [1071, 504, 1478, 572, 2]
+// Dependencies: [1071, 504, 1480, 572, 2]
 
-// Module 5794 (NetworkStore)
+// Module 6039 (NetworkStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import NetworkUtilsDefault from "NetworkUtils" /* 1478 */;
+import NetworkUtilsDefault from "NetworkUtils" /* 1480 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

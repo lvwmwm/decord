@@ -1,17 +1,19 @@
-// Module ID: 18839
-// Function ID: 18840
+// Module ID: 19126
+// Function ID: 19127
 // Name: smartSearchViewabilityConfig
-// Dependencies: [8576, 13227, 13225, 2]
+// Dependencies: [13356, 9077, 13384, 13382, 2]
 
-// Module 18839 (smartSearchViewabilityConfig)
-import SearchConstants from "SearchConstants" /* 8576 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13225 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13227 */;
+// Module 19126 (smartSearchViewabilityConfig)
+import SearchConstants from "SearchConstants" /* 9077 */;
+import SmartSearchConstants from "SmartSearchConstants" /* 13356 */;
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 13382 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13384 */;
 import size from "module_2" /* 2 */;
 
+const SMART_SEARCH_VIEWABILITY_THRESHOLD_PERCENT = SmartSearchConstants.SMART_SEARCH_VIEWABILITY_THRESHOLD_PERCENT;
 const SearchListItemTypes = SearchConstants.SearchListItemTypes;
 let obj = {
-  viewabilityConfig: { viewAreaCoveragePercentThreshold: 33, waitForInteraction: false },
+  viewabilityConfig: { viewAreaCoveragePercentThreshold: SMART_SEARCH_VIEWABILITY_THRESHOLD_PERCENT, waitForInteraction: false },
   onViewableItemsChanged(viewableItems) {
     viewableItems = viewableItems.viewableItems;
     const someResult = viewableItems.some((item) => item.item.type === constants.SMART_SEARCH);

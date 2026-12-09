@@ -1,13 +1,13 @@
-// Module ID: 18211
-// Function ID: 18212
+// Module ID: 18480
+// Function ID: 18481
 // Name: CancelSubscriptionModal
-// Dependencies: [19, 17, 21, 1628, 5492, 16641, 7095, 7092, 2]
+// Dependencies: [19, 17, 21, 1630, 5680, 16908, 7249, 7413, 2]
 // Exports: default
 
-// Module 18211 (CancelSubscriptionModal)
+// Module 18480 (CancelSubscriptionModal)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import NavigatorHeader from "NavigatorHeader" /* 7095 */;
+import NavigatorHeader from "NavigatorHeader" /* 7249 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

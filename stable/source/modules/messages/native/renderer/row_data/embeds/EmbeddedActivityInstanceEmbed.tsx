@@ -1,26 +1,26 @@
-// Module ID: 14334
-// Function ID: 14335
+// Module ID: 14594
+// Function ID: 14595
 // Name: EmbeddedActivityInstanceEmbed
-// Dependencies: [4761, 2164, 502, 4762, 5651, 1386, 10418, 12808, 1112, 12809, 14317, 14335, 12810, 12811, 6659, 13003, 2]
+// Dependencies: [4949, 2166, 502, 4950, 6072, 1388, 13003, 13004, 1112, 13005, 14577, 14595, 13006, 13007, 7029, 13160, 2]
 // Exports: createActivityInstanceEmbed
 
-// Module 14334 (EmbeddedActivityInstanceEmbed)
+// Module 14594 (EmbeddedActivityInstanceEmbed)
 import intl10 from "intl" /* 1112 */;
-import ApplicationActionCreators from "ApplicationActionCreators" /* 6659 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 10418 */;
-import ContentClassificationVisibility from "ContentClassificationVisibility" /* 12808 */;
-import CodedLinksTypes from "CodedLinksTypes" /* 12809 */;
-import getPlayInContext from "getPlayInContext" /* 12810 */;
-import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 12811 */;
-import getApplicationInstallURL from "getApplicationInstallURL" /* 13003 */;
-import useEmbeddedActivityParticipantAvatarUris from "useEmbeddedActivityParticipantAvatarUris" /* 14317 */;
-import EmbeddedApplicationInstanceUtils from "EmbeddedApplicationInstanceUtils" /* 14335 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4761 */;
-import ApplicationStore from "ApplicationStore" /* 2164 */;
+import ApplicationActionCreators from "ApplicationActionCreators" /* 7029 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 13003 */;
+import ContentClassificationVisibility from "ContentClassificationVisibility" /* 13004 */;
+import CodedLinksTypes from "CodedLinksTypes" /* 13005 */;
+import getPlayInContext from "getPlayInContext" /* 13006 */;
+import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 13007 */;
+import getApplicationInstallURL from "getApplicationInstallURL" /* 13160 */;
+import useEmbeddedActivityParticipantAvatarUris from "useEmbeddedActivityParticipantAvatarUris" /* 14577 */;
+import EmbeddedApplicationInstanceUtils from "EmbeddedApplicationInstanceUtils" /* 14595 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import PresenceStore from "PresenceStore" /* 5651 */;
-import UserStore from "UserStore" /* 1386 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import PresenceStore from "PresenceStore" /* 6072 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const CodedLinkExtendedType = CodedLinksConstants.CodedLinkExtendedType;

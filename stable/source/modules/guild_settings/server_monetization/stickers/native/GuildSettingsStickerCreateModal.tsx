@@ -1,14 +1,14 @@
-// Module ID: 19802
-// Function ID: 19803
+// Module ID: 20093
+// Function ID: 20094
 // Name: GuildSettingsStickerCreateModal
-// Dependencies: [19, 21, 10539, 1501, 5924, 10542, 1112, 19803, 2]
+// Dependencies: [19, 21, 11474, 1503, 6168, 11477, 1112, 20094, 2]
 // Exports: default
 
-// Module 19802 (GuildSettingsStickerCreateModal)
+// Module 20093 (GuildSettingsStickerCreateModal)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1112 */;
-import Link from "Link" /* 1501 */;
-import GuildSettingsStickerCreateDefault from "GuildSettingsStickerCreate" /* 19803 */;
+import Link from "Link" /* 1503 */;
+import GuildSettingsStickerCreateDefault from "GuildSettingsStickerCreate" /* 20094 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -28,15 +28,15 @@ export default function GuildSettingsStickerCreateModal(arg0) {
   ({ guildId: require, stickerId } = arg0);
   dependencyMap = undefined;
   c3 = undefined;
-  ({ onGoBack: c2, ref: c3 } = stickerId(10539)());
-  stickerId(10539)();
+  ({ onGoBack: c2, ref: c3 } = stickerId(11474)());
+  stickerId(11474)();
   const obj = Link;
   const isFocused = obj.useIsFocused();
-  stickerId(5924)(() => {
+  stickerId(6168)(() => {
     onFinish(true);
     return true;
   }, isFocused);
-  const tmp7 = stickerId(10542);
+  const tmp7 = stickerId(11477);
   const intl = intl2.intl;
   const string = intl.string;
   const tmp6 = c3;

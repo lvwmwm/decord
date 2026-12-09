@@ -1,19 +1,19 @@
-// Module ID: 7368
-// Function ID: 7369
+// Module ID: 7330
+// Function ID: 7331
 // Name: ConfirmEmailCode
-// Dependencies: [5, 32, 19, 17, 1386, 7344, 21, 4913, 575, 504, 6350, 5504, 1112, 7219, 7369, 5595, 5511, 2]
+// Dependencies: [5, 32, 19, 17, 1388, 7248, 21, 5101, 575, 504, 5851, 5692, 1112, 7331, 7363, 5783, 5699, 2]
 // Exports: default
 
-// Module 7368 (ConfirmEmailCode)
+// Module 7330 (ConfirmEmailCode)
 import nativeDefault from "native" /* 575 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserStore from "UserStore" /* 1386 */;
-import ChangeEmailStore from "ChangeEmailStore" /* 7344 */;
+import UserStore from "UserStore" /* 1388 */;
+import ChangeEmailStore from "ChangeEmailStore" /* 7248 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let _undefined, c4;
@@ -87,7 +87,7 @@ export default function ConfirmEmailCode(onFormSubmit) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -148,7 +148,7 @@ export default function ConfirmEmailCode(onFormSubmit) {
           c3 = 0;
           closure_129_5(false);
           _undefined = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } catch (tmp39) {
         onResend = tmp39;
@@ -197,7 +197,7 @@ export default function ConfirmEmailCode(onFormSubmit) {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: null };
             }
           } else {
             let c3;
@@ -251,7 +251,7 @@ export default function ConfirmEmailCode(onFormSubmit) {
                   c3 = 0;
                 }
                 c5 = 3;
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: null };
               }
             } catch (tmp29) {
               onResend = tmp29;

@@ -1,14 +1,14 @@
-// Module ID: 14205
-// Function ID: 14206
+// Module ID: 14122
+// Function ID: 14123
 // Name: ChevronSmallUpIcon
-// Dependencies: [19, 21, 575, 5599, 13563, 2]
+// Dependencies: [19, 21, 575, 5787, 13713, 2]
 // Exports: ChevronSmallUpIcon
 
-// Module 14205 (ChevronSmallUpIcon)
+// Module 14122 (ChevronSmallUpIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5599 */;
-import AssetRegistry from "AssetRegistry" /* 13563 */;
+import BaseIconImage2 from "BaseIconImage" /* 5787 */;
+import AssetRegistry from "AssetRegistry" /* 13713 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

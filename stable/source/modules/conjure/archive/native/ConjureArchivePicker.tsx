@@ -1,16 +1,16 @@
-// Module ID: 18404
-// Function ID: 18405
+// Module ID: 18682
+// Function ID: 18683
 // Name: ConjureArchivePicker
-// Dependencies: [5, 6967, 11186, 18291, 1112, 4190, 18331, 2]
+// Dependencies: [5, 7751, 10761, 18563, 1112, 4284, 18597, 2]
 // Exports: describeConjureArchiveRejection, pickConjureArchive, sendConjureArchiveImport
 
-// Module 18404 (ConjureArchivePicker)
-import _modDef4190 from "module_4190" /* 4190 */;
-import FilePickerUtils from "FilePickerUtils" /* 11186 */;
-import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 18291 */;
-import conjureAttachmentRequests from "conjureAttachmentRequests" /* 18331 */;
+// Module 18682 (ConjureArchivePicker)
+import _modDef4284 from "module_4284" /* 4284 */;
+import FilePickerUtils from "FilePickerUtils" /* 10761 */;
+import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 18563 */;
+import conjureAttachmentRequests from "conjureAttachmentRequests" /* 18597 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 6967 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7751 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4, c5, c6;
@@ -31,7 +31,7 @@ let obj = function _pickConjureArchive() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -145,7 +145,7 @@ obj = function _sendConjureArchiveImport() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -182,7 +182,7 @@ obj = function _sendConjureArchiveImport() {
           const items = [closure_2];
           closure_132_5(closure_0, closure_1, items);
           c6 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } catch (tmp13) {
         c6 = 3;
@@ -208,7 +208,7 @@ export function describeConjureArchiveRejection(bytes) {
     const intl = tmp(1112).intl;
     const formatToPlainString = intl.formatToPlainString;
     const obj2 = { size: formatConjureAttachmentLimit(tmpResult2.conjureAttachmentLimit(bytes.contentType)) };
-    const ThxcOX = _modDef4190.ThxcOX;
+    const ThxcOX = _modDef4284.ThxcOX;
     formatConjureAttachmentLimit = ConjureAttachmentTypes.formatConjureAttachmentLimit;
     ConjureAttachmentTypes;
     tmpResult2 = ConjureAttachmentTypes;

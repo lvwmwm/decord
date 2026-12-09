@@ -1,25 +1,25 @@
-// Module ID: 18573
-// Function ID: 18574
+// Module ID: 18857
+// Function ID: 18858
 // Name: conjurePlanDesign
-// Dependencies: [6622, 4190, 18574, 1112, 2]
+// Dependencies: [6993, 4284, 18858, 1112, 2]
 // Exports: conjurePlanDesignAlt, conjurePlanDesignSurface, conjurePlanReferenceImages
 
-// Module 18573 (conjurePlanDesign)
+// Module 18857 (conjurePlanDesign)
 import intl2 from "intl" /* 1112 */;
-import _modDef4190 from "module_4190" /* 4190 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 6622 */;
-import conjurePlanTags from "conjurePlanTags" /* 18574 */;
+import _modDef4284 from "module_4284" /* 4284 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 6993 */;
+import conjurePlanTags from "conjurePlanTags" /* 18858 */;
 import size from "module_2" /* 2 */;
 
-const f115184 = (item) => {
+const f116696 = (item) => {
   const obj = conjurePlanTags;
   return obj.planDeclaresSurface(proposal, item);
 };
 const CONJURE_PLAN_DESIGN_ALTS = {};
-CONJURE_PLAN_DESIGN_ALTS[ConjureProjectTypes.ConjureSupportedSurface.APP_CHANNEL] = _modDef4190["3/aHX6"];
-CONJURE_PLAN_DESIGN_ALTS[ConjureProjectTypes.ConjureSupportedSurface.VOICE_CHANNEL] = _modDef4190["3/aHX6"];
-CONJURE_PLAN_DESIGN_ALTS[ConjureProjectTypes.ConjureSupportedSurface.ACTIVITY] = _modDef4190["3/aHX6"];
-CONJURE_PLAN_DESIGN_ALTS[ConjureProjectTypes.ConjureSupportedSurface.OVERLAY] = _modDef4190["rPpf5/"];
+CONJURE_PLAN_DESIGN_ALTS[ConjureProjectTypes.ConjureSupportedSurface.APP_CHANNEL] = _modDef4284["3/aHX6"];
+CONJURE_PLAN_DESIGN_ALTS[ConjureProjectTypes.ConjureSupportedSurface.VOICE_CHANNEL] = _modDef4284["3/aHX6"];
+CONJURE_PLAN_DESIGN_ALTS[ConjureProjectTypes.ConjureSupportedSurface.ACTIVITY] = _modDef4284["3/aHX6"];
+CONJURE_PLAN_DESIGN_ALTS[ConjureProjectTypes.ConjureSupportedSurface.OVERLAY] = _modDef4284["rPpf5/"];
 CONJURE_PLAN_DESIGN_ALTS[ConjureProjectTypes.ConjureSupportedSurface.PROFILE_WIDGET] = null;
 CONJURE_PLAN_DESIGN_ALTS[ConjureProjectTypes.ConjureSupportedSurface.AUTOMOD] = null;
 CONJURE_PLAN_DESIGN_ALTS[ConjureProjectTypes.ConjureSupportedSurface.BOT] = null;
@@ -30,7 +30,7 @@ const result = size.fileFinishedImporting("modules/conjure/plan/conjurePlanDesig
 export { CONJURE_PLAN_DESIGN_ALTS };
 export function conjurePlanDesignSurface(experiences) {
   let closure_0 = experiences;
-  let found = items.find(f115184);
+  let found = items.find(f116696);
   if (found == null) {
     found = null;
   }
@@ -40,12 +40,12 @@ export function conjurePlanDesignAlt(proposal) {
   let obj;
   let prop;
   let closure_0 = proposal;
-  let found = items.find(f115184);
+  let found = items.find(f116696);
   if (found == null) {
     found = null;
   }
   if (null == found) {
-    prop = _modDef4190["3/aHX6"];
+    prop = _modDef4284["3/aHX6"];
   } else {
     prop = obj[found];
   }
@@ -58,7 +58,7 @@ export function conjurePlanReferenceImages(proposal) {
   }
   return reference_images.map((id, index) => {
     let intl;
-    const obj = { id: id.id, alt: intl.formatToPlainString(_modDef4190.xFgQ8L, obj2) };
+    const obj = { id: id.id, alt: intl.formatToPlainString(_modDef4284.xFgQ8L, obj2) };
     intl = intl2.intl;
     return obj;
   });

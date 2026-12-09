@@ -1,13 +1,13 @@
-// Module ID: 10054
-// Function ID: 10055
+// Module ID: 8994
+// Function ID: 8995
 // Name: MessagePreviewStore
-// Dependencies: [5966, 504, 12, 572, 2]
+// Dependencies: [6451, 504, 12, 572, 2]
 
-// Module 10054 (MessagePreviewStore)
+// Module 8994 (MessagePreviewStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 5966 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6451 */;
 import size from "module_2" /* 2 */;
 
 let unshift;

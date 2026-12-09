@@ -1,13 +1,13 @@
-// Module ID: 7735
-// Function ID: 7736
+// Module ID: 8586
+// Function ID: 8587
 // Name: ChannelSettingsPermissionsActionCreators
-// Dependencies: [5, 7736, 572, 7737, 2]
+// Dependencies: [5, 8587, 572, 7905, 2]
 // Exports: init, saveAndClearPermissionUpdates, savePermissionUpdates, selectPermission, setAdvancedMode, updatePermission
 
-// Module 7735 (ChannelSettingsPermissionsActionCreators)
+// Module 8586 (ChannelSettingsPermissionsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DefaultChannelThresholdUtils from "DefaultChannelThresholdUtils" /* 7736 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7737 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7905 */;
+import DefaultChannelThresholdUtils from "DefaultChannelThresholdUtils" /* 8587 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -29,7 +29,7 @@ let obj = function _updatePermission() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -76,7 +76,7 @@ let obj = function _updatePermission() {
           const obj2 = closure_133_1(closure_133_2[2]);
           obj2.dispatch(obj7);
           c7 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         } catch (tmp15) {
           c7 = 3;
           throw tmp15;

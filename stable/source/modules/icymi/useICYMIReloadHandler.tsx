@@ -1,10 +1,10 @@
-// Module ID: 18141
-// Function ID: 18142
+// Module ID: 18410
+// Function ID: 18411
 // Name: useICYMIReloadHandler
-// Dependencies: [5, 19, 15654, 10043, 2]
+// Dependencies: [5, 19, 15901, 8981, 2]
 // Exports: useICYMIReloadHandler
 
-// Module 18141 (useICYMIReloadHandler)
+// Module 18410 (useICYMIReloadHandler)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -29,7 +29,7 @@ export function useICYMIReloadHandler(showDot) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -98,7 +98,7 @@ export function useICYMIReloadHandler(showDot) {
           const obj = c1(c2[3]);
           const recommendedGuilds = obj.getRecommendedGuilds();
           c2 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } catch (tmp18) {
         c2 = 3;

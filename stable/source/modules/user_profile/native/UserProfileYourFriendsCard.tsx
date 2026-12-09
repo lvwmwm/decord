@@ -1,22 +1,22 @@
-// Module ID: 18935
-// Function ID: 18936
+// Module ID: 19222
+// Function ID: 19223
 // Name: UserProfileYourFriendsCard
-// Dependencies: [32, 19, 17, 8143, 4855, 1386, 1071, 21, 1186, 4913, 504, 14537, 9651, 12, 1254, 7045, 5504, 1112, 2]
+// Dependencies: [32, 19, 17, 8381, 5043, 1388, 1071, 21, 1187, 5101, 504, 15034, 10506, 12, 1256, 6202, 5692, 1112, 2]
 // Exports: default
 
-// Module 18935 (UserProfileYourFriendsCard)
+// Module 19222 (UserProfileYourFriendsCard)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import native from "native" /* 1186 */;
-import GlobalUtils from "GlobalUtils" /* 1254 */;
+import native from "native" /* 1187 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8143 */;
-import RelationshipStore from "RelationshipStore" /* 4855 */;
-import UserStore from "UserStore" /* 1386 */;
-import createStyles from "createStyles" /* 4913 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8381 */;
+import RelationshipStore from "RelationshipStore" /* 5043 */;
+import UserStore from "UserStore" /* 1388 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -96,7 +96,7 @@ export default function UserProfileYourFriendsCard(navigateToFriends) {
         items = [];
         const obj3 = { translateX: 4 * (first.length - 1 - index) };
         items[0] = obj3;
-        ({ user, guildId: "r", size: closure_0(closure_2[8]).AvatarSizes.XSMALL, cutout: tmp3 });
+        ({ user, guildId: "isArray", size: closure_0(closure_2[8]).AvatarSizes.XSMALL, cutout: tmp3 });
         const CutoutableAvatarImage = closure_0(closure_2[8]).CutoutableAvatarImage;
         tmp3 = undefined;
         if (index < first.length - 1) {

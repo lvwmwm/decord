@@ -1,13 +1,13 @@
-// Module ID: 10089
-// Function ID: 10090
+// Module ID: 11601
+// Function ID: 11602
 // Name: PlaygroundAccessExperiment
-// Dependencies: [1386, 1450, 504, 2]
+// Dependencies: [1388, 1452, 504, 2]
 // Exports: getHasPlaygroundAccess, getPlaygroundAccessExperiment, useHasPlaygroundAccess, usePlaygroundAccessExperiment
 
-// Module 10089 (PlaygroundAccessExperiment)
+// Module 11601 (PlaygroundAccessExperiment)
 import get_initialized from "get initialized" /* 504 */;
-import UserStore from "UserStore" /* 1386 */;
-import ApexExperiment from "ApexExperiment" /* 1450 */;
+import UserStore from "UserStore" /* 1388 */;
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

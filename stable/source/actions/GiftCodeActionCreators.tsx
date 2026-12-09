@@ -1,20 +1,20 @@
-// Module ID: 11911
-// Function ID: 11912
+// Module ID: 11996
+// Function ID: 11997
 // Name: GiftCodeActionCreators
-// Dependencies: [5, 2164, 8075, 8083, 1071, 1388, 572, 6347, 6659, 8074, 6349, 4734, 1241, 1284, 11912, 11913, 2]
+// Dependencies: [5, 2166, 6369, 6377, 1071, 1390, 572, 5848, 7029, 6368, 5850, 4922, 1243, 1286, 11997, 11998, 2]
 // Exports: deliverGiftCodes, reportUnexpectedGiftCodeError, resolveGiftCode
 
-// Module 11911 (GiftCodeActionCreators)
-import SentryUtilsDefault from "SentryUtils" /* 1241 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
-import PremiumConstants from "PremiumConstants" /* 1388 */;
-import errors_V6OrEarlierAPIErrorDefault from "errors/V6OrEarlierAPIError" /* 4734 */;
-import UnknownCollectiblesItemRecord from "UnknownCollectiblesItemRecord" /* 8083 */;
-import CodedLinkActionCreatorsDefault from "CodedLinkActionCreators" /* 11912 */;
-import actions_GiftCodeActionCreators from "actions/GiftCodeActionCreators" /* 11913 */;
+// Module 11996 (GiftCodeActionCreators)
+import SentryUtilsDefault from "SentryUtils" /* 1243 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import errors_V6OrEarlierAPIErrorDefault from "errors/V6OrEarlierAPIError" /* 4922 */;
+import UnknownCollectiblesItemRecord from "UnknownCollectiblesItemRecord" /* 6377 */;
+import CodedLinkActionCreatorsDefault from "CodedLinkActionCreators" /* 11997 */;
+import actions_GiftCodeActionCreators from "actions/GiftCodeActionCreators" /* 11998 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2164 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8075 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 6369 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -46,7 +46,7 @@ let obj = function _resolveGiftCode() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -71,7 +71,7 @@ let obj = function _resolveGiftCode() {
               product = undefined;
               c6 = 1;
               c7 = 1;
-              return { value: "Path", done: true };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c6) {
             if (arg0 === 1) {
@@ -256,7 +256,7 @@ obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -307,7 +307,7 @@ obj = {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } catch (tmp20) {
           closure_2 = tmp20;
@@ -351,7 +351,7 @@ obj = {
       const obj8 = { type: "GIFT_CODE_CREATE_FAILURE", skuId: closure_129_0, subscriptionPlanId: closure_129_1 };
       const obj5 = tmp(gift_style[6]);
       obj5.dispatch(obj8);
-      sku_id = await "HermesInternal";
+      sku_id = await "JSON";
       const obj11 = { type: "GIFT_CODE_CREATE_SUCCESS", giftCode: sku_id.body };
       obj = tmp(gift_style[6]);
       obj.dispatch(obj11);
@@ -372,7 +372,7 @@ obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -421,7 +421,7 @@ obj = {
               c3 = 0;
             }
             c4 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } catch (tmp16) {
           closure_2 = tmp16;

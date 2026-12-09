@@ -1,16 +1,16 @@
-// Module ID: 19594
-// Function ID: 19595
+// Module ID: 19872
+// Function ID: 19873
 // Name: NativeOnDemandResourceManager
-// Dependencies: [5, 2131, 2118, 1071, 7484, 9458, 510, 5809, 2]
+// Dependencies: [5, 2133, 2120, 1071, 7533, 1149, 510, 6054, 2]
 
-// Module 19594 (NativeOnDemandResourceManager)
+// Module 19872 (NativeOnDemandResourceManager)
 import Storage3 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1071 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5809 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 6054 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import MediaEngineStore from "MediaEngineStore" /* 2131 */;
-import AppStateStore from "AppStateStore" /* 2118 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7484 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import AppStateStore from "AppStateStore" /* 2120 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3;
@@ -51,7 +51,7 @@ class NativeOnDemandResourceManager extends AutomaticLifecycleManager {
           const obj7 = { value, done: true };
           return obj7;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -124,7 +124,7 @@ class NativeOnDemandResourceManager extends AutomaticLifecycleManager {
             closure_129_0.restoreAutoThreshold();
           }
           c3 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         } catch (tmp32) {
           c3 = 3;
           throw tmp32;

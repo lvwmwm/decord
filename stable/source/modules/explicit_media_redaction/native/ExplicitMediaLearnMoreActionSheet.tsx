@@ -1,26 +1,26 @@
-// Module ID: 12417
-// Function ID: 12418
+// Module ID: 12602
+// Function ID: 12603
 // Name: ExplicitMediaLearnMoreActionSheet
-// Dependencies: [19, 17, 8227, 1071, 21, 4913, 575, 12418, 6411, 8448, 8194, 5127, 5592, 2187, 7793, 1112, 3540, 6414, 10133, 2119, 5141, 7814, 5504, 5511, 2]
+// Dependencies: [19, 17, 6846, 1071, 21, 5101, 575, 12603, 6883, 8995, 8167, 5315, 5780, 2189, 7928, 1112, 3615, 6886, 12290, 2121, 5329, 7949, 5692, 5699, 2]
 // Exports: default
 
-// Module 12417 (ExplicitMediaLearnMoreActionSheet)
+// Module 12602 (ExplicitMediaLearnMoreActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl11 from "intl" /* 1112 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2187 */;
-import _modDef3540 from "module_3540" /* 3540 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import LinkingDefault from "Linking" /* 5592 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6414 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7793 */;
-import openUserSettings from "openUserSettings" /* 8194 */;
-import ExplicitMediaRedactionConstants from "ExplicitMediaRedactionConstants" /* 8227 */;
-import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8448 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
+import _modDef3615 from "module_3615" /* 3615 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+import LinkingDefault from "Linking" /* 5780 */;
+import ExplicitMediaRedactionConstants from "ExplicitMediaRedactionConstants" /* 6846 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6886 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7928 */;
+import openUserSettings from "openUserSettings" /* 8167 */;
+import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8995 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -140,7 +140,7 @@ export default function ExplicitMediaLearnMoreActionSheet(channelId) {
       const getArticleURL = HelpdeskUtilsDefault.getArticleURL;
       HelpdeskUtilsDefault;
       const intl = intl11.intl;
-      openUrl(getArticleURL(intl.string(_modDef3540.agiNYw)));
+      openUrl(getArticleURL(intl.string(_modDef3615.agiNYw)));
     }
     const intl5 = tmp4(tmp2[15]).intl;
     const obj8 = { handleOnTeenAgeGroupHook: handleNavigateToTeenAgeGroupArticle };

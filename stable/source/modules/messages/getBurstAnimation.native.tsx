@@ -1,204 +1,204 @@
-// Module ID: 4872
-// Function ID: 4873
+// Module ID: 5060
+// Function ID: 5061
 // Name: getBurstAnimation
-// Dependencies: [5, 4873, 4874, 4875, 4876, 4877, 4878, 4879, 4880, 4881, 4882, 4883, 4884, 4885, 4886, 4887, 4888, 4889, 4890, 4891, 4892, 4893, 4894, 4895, 4896, 4897, 4898, 4899, 4900, 4901, 4902, 4903, 4904, 4905, 4906, 4907, 4908, 4909, 2]
+// Dependencies: [5, 5061, 5062, 5063, 5064, 5065, 5066, 5067, 5068, 5069, 5070, 5071, 5072, 5073, 5074, 5075, 5076, 5077, 5078, 5079, 5080, 5081, 5082, 5083, 5084, 5085, 5086, 5087, 5088, 5089, 5090, 5091, 5092, 5093, 5094, 5095, 5096, 5097, 1116, 2]
 // Exports: getBurstAnimation
 
-// Module 4872 (getBurstAnimation)
+// Module 5060 (getBurstAnimation)
 import _asyncToGeneratorDefault from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let closure_5;
 
-const obj = {
+let obj = {
   load() {
-    return require("module_4873");
+    return require("AssetRegistry");
   }
 };
 const items = [
   obj,
   {
     load() {
-      return require("module_4874");
+      return require("AssetRegistry");
     }
   },
   {
     load() {
-      return require("module_4875");
+      return require("AssetRegistry");
     }
   },
   {
     load() {
-      return require("module_4876");
+      return require("AssetRegistry");
     }
   },
   {
     load() {
-      return require("module_4877");
+      return require("AssetRegistry");
     }
   },
   {
     load() {
-      return require("module_4878");
+      return require("AssetRegistry");
     }
   },
   {
     load() {
-      return require("module_4879");
+      return require("AssetRegistry");
     }
   },
   {
     load() {
-      return require("module_4880");
+      return require("AssetRegistry");
     }
   },
   {
     load() {
-      return require("module_4881");
+      return require("AssetRegistry");
     }
   },
   {
     load() {
-      return require("module_4882");
+      return require("AssetRegistry");
     }
   },
   {
     load() {
-      return require("module_4883");
+      return require("AssetRegistry");
     }
   },
   {
     load() {
-      return require("module_4884");
+      return require("AssetRegistry");
     }
   },
   {
     load() {
-      return require("module_4885");
+      return require("AssetRegistry");
     }
   },
   {
     load() {
-      return require("module_4886");
+      return require("AssetRegistry");
     }
   },
   {
     load() {
-      return require("module_4887");
+      return require("AssetRegistry");
     }
   },
   {
     load() {
-      return require("module_4888");
+      return require("AssetRegistry");
     }
   },
   {
     load() {
-      return require("module_4889");
+      return require("AssetRegistry");
     }
   },
   {
     load() {
-      return require("module_4890");
+      return require("AssetRegistry");
     }
   }
 ];
 const obj2 = {
   load() {
-    return require("module_4891");
+    return require("AssetRegistry");
   }
 };
 const items1 = [
   obj2,
   {
     load() {
-      return require("module_4892");
+      return require("AssetRegistry");
     }
   },
   {
     load() {
-      return require("module_4893");
+      return require("AssetRegistry");
     }
   },
   {
     load() {
-      return require("module_4894");
+      return require("AssetRegistry");
     }
   },
   {
     load() {
-      return require("module_4895");
+      return require("AssetRegistry");
     }
   },
   {
     load() {
-      return require("module_4896");
+      return require("AssetRegistry");
     }
   },
   {
     load() {
-      return require("module_4897");
+      return require("AssetRegistry");
     }
   },
   {
     load() {
-      return require("module_4898");
+      return require("AssetRegistry");
     }
   },
   {
     load() {
-      return require("module_4899");
+      return require("AssetRegistry");
     }
   },
   {
     load() {
-      return require("module_4900");
+      return require("AssetRegistry");
     }
   },
   {
     load() {
-      return require("module_4901");
+      return require("AssetRegistry");
     }
   },
   {
     load() {
-      return require("module_4902");
+      return require("AssetRegistry");
     }
   },
   {
     load() {
-      return require("module_4903");
+      return require("AssetRegistry");
     }
   },
   {
     load() {
-      return require("module_4904");
+      return require("AssetRegistry");
     }
   },
   {
     load() {
-      return require("module_4905");
+      return require("AssetRegistry");
     }
   },
   {
     load() {
-      return require("module_4906");
+      return require("AssetRegistry");
     }
   },
   {
     load() {
-      return require("module_4907");
+      return require("AssetRegistry");
     }
   },
   {
     load() {
-      return require("module_4908");
+      return require("AssetRegistry");
     }
   }
 ];
 let closure_0 = _asyncToGeneratorDefault((arg0, arg1, arg2) => {
   let closure_4;
+  let closure_5;
   closure_0 = arg0;
   let closure_1 = arg1;
   let closure_2 = arg2;
@@ -206,6 +206,7 @@ let closure_0 = _asyncToGeneratorDefault((arg0, arg1, arg2) => {
   let c6 = 0;
   let c7 = 0;
   const iter = (function*(arg0, value, arg2) {
+    let obj;
     if (c7 === 2) {
       c7 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
@@ -215,11 +216,13 @@ let closure_0 = _asyncToGeneratorDefault((arg0, arg1, arg2) => {
       } else if (arg0 === 2) {
         return { value, done: true };
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
+        let burstAnimationHash;
         let flag;
+        let tmp4;
         c7 = 2;
         if (0 === c6) {
           if (arg0 === 1) {
@@ -229,16 +232,16 @@ let closure_0 = _asyncToGeneratorDefault((arg0, arg1, arg2) => {
             c7 = 3;
             return { value, done: true };
           } else {
-            closure_5 = tmp4;
-            let burstAnimationHash = tmp;
+            burstAnimationHash = tmp;
             flag = length;
             if (length === undefined) {
               flag = false;
             }
             burstAnimationHash = undefined;
+            tmp4 = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "Path", done: true };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (arg0 === 1) {
           c7 = 3;
@@ -247,16 +250,24 @@ let closure_0 = _asyncToGeneratorDefault((arg0, arg1, arg2) => {
           c7 = 3;
           return { value, done: true };
         } else {
+          let tmp5;
           const _HermesInternal = HermesInternal;
           const obj6 = closure_0(closure_1[37]);
           burstAnimationHash = obj6.getBurstAnimationHash("" + closure_0 + closure_1 + closure_2);
+          if (flag) {
+            tmp5 = closure_2;
+          } else {
+            tmp5 = length;
+          }
+          tmp4 = tmp5[burstAnimationHash % length.length];
           c7 = 3;
-          const obj5 = { value: obj.load(), done: true };
+          const obj5 = { value: obj.loadLottieJson(tmp4.load()), done: true };
+          obj = closure_0(closure_1[38]);
           return obj5;
         }
-      } catch (tmp14) {
+      } catch (tmp17) {
         c7 = 3;
-        throw tmp14;
+        throw tmp17;
       }
     }
   })();

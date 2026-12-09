@@ -1,20 +1,20 @@
-// Module ID: 17044
-// Function ID: 17045
+// Module ID: 17309
+// Function ID: 17310
 // Name: GeneratedTestUserActionCreators
-// Dependencies: [5, 1405, 17021, 1071, 6504, 6425, 6509, 6432, 1263, 572, 17045, 2]
+// Dependencies: [5, 1407, 17286, 1071, 7898, 6897, 7903, 6193, 1265, 572, 17310, 2]
 // Exports: getGeneratedPoolById, loginAsGeneratedUser, removeGeneratedPoolFromList
 
-// Module 17044 (GeneratedTestUserActionCreators)
+// Module 17309 (GeneratedTestUserActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1263 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6425 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 6432 */;
-import Constants2 from "Constants" /* 6504 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 6509 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 6193 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6897 */;
+import Constants2 from "Constants" /* 7898 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 7903 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserRecord from "UserRecord" /* 1405 */;
-import GeneratedTestUsersStore from "GeneratedTestUsersStore" /* 17021 */;
+import UserRecord from "UserRecord" /* 1407 */;
+import GeneratedTestUsersStore from "GeneratedTestUsersStore" /* 17286 */;
 import size from "module_2" /* 2 */;
 
 let body, c2, c3;
@@ -35,7 +35,7 @@ let obj = function _getGeneratedPoolById() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

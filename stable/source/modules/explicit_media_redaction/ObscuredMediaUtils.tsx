@@ -1,31 +1,31 @@
-// Module ID: 8224
-// Function ID: 8225
+// Module ID: 8869
+// Function ID: 8870
 // Name: ObscuredMediaUtils
-// Dependencies: [32, 5507, 4762, 5964, 4855, 1386, 8225, 8227, 8228, 1254, 8230, 8234, 2117, 1404, 1195, 5527, 2]
+// Dependencies: [32, 5695, 4950, 6449, 5043, 1388, 8870, 6846, 8872, 1256, 8874, 6847, 2119, 1406, 1196, 5715, 2]
 // Exports: getEnabledHarmTypesBitmaskForChannelType, getMediaObscuredReasonFromBitmask, getUnscannedMediaIds, isEligibleForScanning, isMediaObscuredForHarmTypes, messageHasObscurableMedia, shouldRedactForSettingValue
 
-// Module 8224 (ObscuredMediaUtils)
-import preloaded_user_settings from "preloaded_user_settings" /* 1195 */;
-import FlagUtils from "FlagUtils" /* 1404 */;
-import isForwardMessage from "isForwardMessage" /* 5527 */;
-import ExplicitMediaRedactionConstants from "ExplicitMediaRedactionConstants" /* 8227 */;
-import HarmTypeConfiguration from "HarmTypeConfiguration" /* 8228 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8230 */;
-import findComponentMediaDefault from "findComponentMedia" /* 8234 */;
+// Module 8869 (ObscuredMediaUtils)
+import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
+import FlagUtils from "FlagUtils" /* 1406 */;
+import isForwardMessage from "isForwardMessage" /* 5715 */;
+import ExplicitMediaRedactionConstants from "ExplicitMediaRedactionConstants" /* 6846 */;
+import findComponentMediaDefault from "findComponentMedia" /* 6847 */;
+import HarmTypeConfiguration from "HarmTypeConfiguration" /* 8872 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8874 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import DevSettingsStore from "DevSettingsStore" /* 5507 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import MessageStore from "MessageStore" /* 5964 */;
-import RelationshipStore from "RelationshipStore" /* 4855 */;
-import UserStore from "UserStore" /* 1386 */;
-import ExplicitMediaStore from "ExplicitMediaStore" /* 8225 */;
+import DevSettingsStore from "DevSettingsStore" /* 5695 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import MessageStore from "MessageStore" /* 6449 */;
+import RelationshipStore from "RelationshipStore" /* 5043 */;
+import UserStore from "UserStore" /* 1388 */;
+import ExplicitMediaStore from "ExplicitMediaStore" /* 8870 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 const isForwardMessageDefault = isForwardMessage;
 let _require;
 
-const f92486 = (isEligible) => {
+const f94714 = (isEligible) => {
   let tmp = null == isEligible.isEligible;
   if (!tmp) {
     isEligible = isEligible.isEligible;
@@ -37,7 +37,7 @@ const f92486 = (isEligible) => {
   }
   return tmp;
 };
-const f92487 = (harmType) => {
+const f94715 = (harmType) => {
   const tmp = harmType.getUserSettingsWithDefaults()[GUILD];
   let hasItem = null != tmp;
   if (hasItem) {
@@ -50,10 +50,10 @@ const f92487 = (harmType) => {
   }
   return harmType;
 };
-const f92491 = (item) => EXPLICIT(closure_1_2[8]).CONTENT_SCAN_TYPE_REGISTRY[item].obscureReason;
+const f94719 = (item) => EXPLICIT(closure_1_2[8]).CONTENT_SCAN_TYPE_REGISTRY[item].obscureReason;
 function getEligibleHarmTypesConfigsForContext() {
   const values = Object.values(HarmTypeConfiguration.CONTENT_SCAN_TYPE_REGISTRY);
-  return values.filter(f92486);
+  return values.filter(f94714);
 }
 function getEnabledHarmTypesForMessage(message) {
   const channelId = getChannelIdAndAuthorIdFromMessage(message).channelId;
@@ -81,12 +81,12 @@ function getEnabledHarmTypesForChannelAndAuthorId(channelId, id) {
         _require = tmp10;
         const _Object = Object;
         const values = Object.values(require("HarmTypeConfiguration").CONTENT_SCAN_TYPE_REGISTRY);
-        const found = values.filter(f92486);
+        const found = values.filter(f94714);
         if (null == tmp10) {
-          NONE = tmp12(8228).ContentHarmTypeBitMask.NONE;
+          NONE = tmp12(8872).ContentHarmTypeBitMask.NONE;
         } else {
-          const mapped = found.map(f92487);
-          NONE = contentHarmTypesToFlags(mapped.filter(tmp12(1254).isNotNullish));
+          const mapped = found.map(f94715);
+          NONE = contentHarmTypesToFlags(mapped.filter(tmp12(1256).isNotNullish));
         }
       }
       return NONE;
@@ -113,7 +113,7 @@ function messageHasObscurableMediaForBitmask(firstMessage, EXPLICIT) {
               items = [];
             } else {
               const found = arr.filter((item) => closure_2_17(item, obj));
-              items = found.map(f92491);
+              items = found.map(f94719);
             }
           }
           return items.length > 0;
@@ -137,7 +137,7 @@ function messageHasObscurableMediaForBitmask(firstMessage, EXPLICIT) {
                 items = [];
               } else {
                 const found = arr.filter((item) => closure_2_17(item, obj));
-                items = found.map(f92491);
+                items = found.map(f94719);
               }
             }
             return items.length > 0;
@@ -199,7 +199,7 @@ function findMessageComponentMedia(components) {
 function isMediaScanPending(type, NONE) {
   let media;
   const tmp = media;
-  if (NONE === media(8228).ContentHarmTypeBitMask.NONE) {
+  if (NONE === media(8872).ContentHarmTypeBitMask.NONE) {
     return false;
   } else if (DevSettingsStore.get("explicit_media_redaction_ignore_pending_scan")) {
     return false;
@@ -209,7 +209,7 @@ function isMediaScanPending(type, NONE) {
       return false;
     } else {
       type = type.type;
-      if (tmp(8230).ObscuredMediaTypes.Embed === type) {
+      if (tmp(8874).ObscuredMediaTypes.Embed === type) {
         const media3 = type.media;
         let flag3 = false;
         if (0 !== arr.length) {
@@ -285,9 +285,9 @@ function isMediaScanPending(type, NONE) {
                 }
                 let tmp31 = content_scan_version !== FAILOVER_SCAN_VERSION;
                 if (tmp31) {
-                  if (!arr.includes(tmp(8228).ContentHarmType.GORE)) {
+                  if (!arr.includes(tmp(8872).ContentHarmType.GORE)) {
                     let tmp32;
-                    if (!arr.includes(tmp(8228).ContentHarmType.SELF_HARM)) {
+                    if (!arr.includes(tmp(8872).ContentHarmType.SELF_HARM)) {
                       tmp32 = null == content_scan_version;
                     }
                     tmp31 = tmp32;
@@ -306,7 +306,7 @@ function isMediaScanPending(type, NONE) {
           }
         }
         return flag3;
-      } else if (tmp(8230).ObscuredMediaTypes.Attachment === type) {
+      } else if (tmp(8874).ObscuredMediaTypes.Attachment === type) {
         const media2 = type.media;
         let tmp11 = 0 !== arr.length;
         if (tmp11) {
@@ -321,9 +321,9 @@ function isMediaScanPending(type, NONE) {
             }
             let tmp17 = contentScanVersion !== FAILOVER_SCAN_VERSION;
             if (tmp17) {
-              if (!arr.includes(tmp(8228).ContentHarmType.GORE)) {
+              if (!arr.includes(tmp(8872).ContentHarmType.GORE)) {
                 let tmp18;
-                if (!arr.includes(tmp(8228).ContentHarmType.SELF_HARM)) {
+                if (!arr.includes(tmp(8872).ContentHarmType.SELF_HARM)) {
                   tmp18 = null == contentScanVersion;
                 }
                 tmp17 = tmp18;
@@ -335,7 +335,7 @@ function isMediaScanPending(type, NONE) {
           tmp11 = tmp12;
         }
         return tmp11;
-      } else if (tmp(8230).ObscuredMediaTypes.GenericMedia === type) {
+      } else if (tmp(8874).ObscuredMediaTypes.GenericMedia === type) {
         media = type.media;
         let flag2 = false;
         if (0 !== arr.length) {
@@ -351,9 +351,9 @@ function isMediaScanPending(type, NONE) {
             }
             let tmp8 = version !== FAILOVER_SCAN_VERSION;
             if (tmp8) {
-              if (!arr.includes(tmp(8228).ContentHarmType.GORE)) {
+              if (!arr.includes(tmp(8872).ContentHarmType.GORE)) {
                 let tmp9;
-                if (!arr.includes(tmp(8228).ContentHarmType.SELF_HARM)) {
+                if (!arr.includes(tmp(8872).ContentHarmType.SELF_HARM)) {
                   tmp9 = null == version;
                 }
                 tmp8 = tmp9;
@@ -421,11 +421,11 @@ function contentHarmTypesToFlags(memo) {
   while (iter !== undefined) {
     let tmp3 = require;
     if (HarmTypeConfiguration.ContentHarmType.EXPLICIT === nextResult) {
-      NONE = NONE | tmp3(8228).ContentHarmTypeBitMask.EXPLICIT;
-    } else if (tmp3(8228).ContentHarmType.GORE === nextResult) {
-      NONE = NONE | tmp3(8228).ContentHarmTypeBitMask.GORE;
-    } else if (tmp3(8228).ContentHarmType.SELF_HARM === nextResult) {
-      NONE = NONE | tmp3(8228).ContentHarmTypeBitMask.SELF_HARM;
+      NONE = NONE | tmp3(8872).ContentHarmTypeBitMask.EXPLICIT;
+    } else if (tmp3(8872).ContentHarmType.GORE === nextResult) {
+      NONE = NONE | tmp3(8872).ContentHarmTypeBitMask.GORE;
+    } else if (tmp3(8872).ContentHarmType.SELF_HARM === nextResult) {
+      NONE = NONE | tmp3(8872).ContentHarmTypeBitMask.SELF_HARM;
     }
     continue;
   }
@@ -621,12 +621,12 @@ export function getEnabledHarmTypesBitmaskForChannelType(GUILD) {
   _require = GUILD;
   let tmp = _require;
   const values = Object.values(require("HarmTypeConfiguration").CONTENT_SCAN_TYPE_REGISTRY);
-  const found = values.filter(f92486);
+  const found = values.filter(f94714);
   if (null == GUILD) {
-    NONE = tmp(8228).ContentHarmTypeBitMask.NONE;
+    NONE = tmp(8872).ContentHarmTypeBitMask.NONE;
   } else {
-    const mapped = found.map(f92487);
-    NONE = contentHarmTypesToFlags(mapped.filter(tmp(1254).isNotNullish));
+    const mapped = found.map(f94715);
+    NONE = contentHarmTypesToFlags(mapped.filter(tmp(1256).isNotNullish));
   }
   return NONE;
 }
@@ -658,7 +658,7 @@ export function getUnscannedMediaIds(message) {
     if (null != message) {
       NONE = getEnabledHarmTypesForChannelAndAuthorId(channelId, tmp2);
     }
-    if (NONE === NONE(8228).ContentHarmTypeBitMask.NONE) {
+    if (NONE === NONE(8872).ContentHarmTypeBitMask.NONE) {
       return { attachmentIds: [], embedIds: [] };
     } else {
       const attachments = message.attachments;
@@ -699,7 +699,7 @@ export function getUnscannedMediaIds(message) {
       return obj;
     }
   }
-  NONE = NONE(8228).ContentHarmTypeBitMask.NONE;
+  NONE = NONE(8872).ContentHarmTypeBitMask.NONE;
 }
 export function getMediaObscuredReasonFromBitmask(arg0, enabledContentHarmTypeFlags) {
   let closure_0;
@@ -713,7 +713,7 @@ export function getMediaObscuredReasonFromBitmask(arg0, enabledContentHarmTypeFl
       items = [];
     } else {
       const found = arr.filter((item) => closure_2_17(item, obj));
-      items = found.map(f92491);
+      items = found.map(f94719);
     }
     return items;
   }

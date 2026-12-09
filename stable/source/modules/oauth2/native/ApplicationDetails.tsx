@@ -1,21 +1,21 @@
-// Module ID: 14736
-// Function ID: 14737
+// Module ID: 14797
+// Function ID: 14798
 // Name: ApplicationDetails
-// Dependencies: [19, 17, 21, 4913, 575, 7007, 7766, 14737, 11, 7005, 5609, 1112, 7695, 7009, 12397, 5622, 6913, 12175, 10138, 5504, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 7792, 8605, 14798, 11, 5838, 5797, 1112, 7219, 7794, 12582, 5810, 5839, 12337, 10138, 5692, 2]
 // Exports: default
 
-// Module 14736 (ApplicationDetails)
+// Module 14797 (ApplicationDetails)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import scopes from "scopes" /* 7005 */;
-import disclosures from "disclosures" /* 7007 */;
-import GlobeEarthIcon from "GlobeEarthIcon" /* 7766 */;
-import EmbedIcon from "EmbedIcon" /* 14737 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import scopes from "scopes" /* 5838 */;
+import disclosures from "disclosures" /* 7792 */;
+import GlobeEarthIcon from "GlobeEarthIcon" /* 8605 */;
+import EmbedIcon from "EmbedIcon" /* 14798 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -23,14 +23,14 @@ let hasOwnProperty;
 let size;
 let tmp4;
 const intl5 = tmp4(1112);
-const LinkIcon = tmp4(5609);
-const ClockIcon = tmp4(5622);
-const OAuth2Scopes = tmp4(6913);
-const Utils = tmp4(7009);
-const LockIcon = tmp4(7695);
+const LinkIcon = tmp4(5797);
+const ClockIcon = tmp4(5810);
+const OAuth2Scopes = tmp4(5839);
+const LockIcon = tmp4(7219);
+const Utils = tmp4(7794);
 const ShieldIcon = tmp4(10138);
-const RobotIcon = tmp4(12175);
-const HammerIcon = tmp4(12397);
+const RobotIcon = tmp4(12337);
+const HammerIcon = tmp4(12582);
 function ApplicationDetailsEntry(iconComponent) {
   let items;
   iconComponent = iconComponent.iconComponent;

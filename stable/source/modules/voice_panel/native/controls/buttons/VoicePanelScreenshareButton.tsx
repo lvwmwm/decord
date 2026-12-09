@@ -1,56 +1,43 @@
-// Module ID: 19375
-// Function ID: 19376
+// Module ID: 19660
+// Function ID: 19661
 // Name: VoicePanelScreenshareButton
-// Dependencies: [19, 4762, 21, 1625, 13427, 18009, 4913, 11754, 19361, 504, 38, 18003, 19376, 19362, 1112, 7324, 2]
+// Dependencies: [19, 4950, 21, 1627, 13587, 18278, 5101, 19646, 18272, 19661, 19647, 1112, 7113, 11849, 504, 2]
 // Exports: default
 
-// Module 19375 (VoicePanelScreenshareButton)
+// Module 19660 (VoicePanelScreenshareButton)
 import Fragment from "Fragment" /* 21 */;
-import _modDef38 from "module_38" /* 38 */;
-import NativeViewDefault from "NativeView" /* 7324 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11754 */;
-import ScreenArrowIcon from "ScreenArrowIcon" /* 13427 */;
-import useVoicePanelScreenshareToggleDefault from "useVoicePanelScreenshareToggle" /* 18003 */;
-import MobilePhoneShareIcon2 from "MobilePhoneShareIcon" /* 18009 */;
-import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 19362 */;
+import NativeViewDefault from "NativeView" /* 7113 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11849 */;
+import ScreenArrowIcon from "ScreenArrowIcon" /* 13587 */;
+import useVoicePanelScreenshareToggleDefault from "useVoicePanelScreenshareToggle" /* 18272 */;
+import MobilePhoneShareIcon2 from "MobilePhoneShareIcon" /* 18278 */;
+import VoicePanelStyles from "VoicePanelStyles" /* 19646 */;
+import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 19647 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1625 */;
-import createStyles from "createStyles" /* 4913 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
-const jsx = Fragment.jsx;
-if (MetaQuestUtils.isMetaQuest()) {
-  let MobilePhoneShareIcon = ScreenArrowIcon.ScreenArrowIcon;
-} else {
-  MobilePhoneShareIcon = MobilePhoneShareIcon2.MobilePhoneShareIcon;
-}
-let closure_7 = createStyles.createStyles({ iconContainer: { position: "absolute", justifyContent: "center", alignItems: "center", width: "100%", height: "100%" } });
-const result = size.fileFinishedImporting("modules/voice_panel/native/controls/buttons/VoicePanelScreenshareButton.tsx");
-
-export default function ScreenshareButton(arg0) {
+function ScreenshareButtonInner(arg0) {
+  let channel;
   let isActive;
   let props;
   let stringResult;
   let videoBlocked;
   let wrapperSpecs;
-  ({ props, wrapperSpecs } = arg0);
-  const channelId = react.useContext(VoicePanelStateContextDefault).channelId;
-  const tmp3 = closure_7();
-  const obj = channelId(19361);
+  ({ props, wrapperSpecs, channel } = arg0);
+  const tmp = closure_7();
+  const obj = VoicePanelStyles;
   const voicePanelButtonStyles = obj.useVoicePanelButtonStyles(wrapperSpecs);
-  const items = [ChannelStore];
-  const obj2 = channelId(504);
-  const stateFromStores = obj2.useStateFromStores(items, () => ChannelStore.getChannel(channelId));
-  _modDef38(null != stateFromStores, "null channel in VoicePanelScreenshareButton");
-  const tmp8 = useVoicePanelScreenshareToggleDefault(stateFromStores, "VoicePanelScreenshareButton", "connected button");
-  ({ isActive, videoBlocked } = tmp8);
-  let tmp9 = !videoBlocked;
-  const onPress = tmp8.onPress;
+  const tmp6 = useVoicePanelScreenshareToggleDefault(channel, "VoicePanelScreenshareButton", "connected button");
+  ({ isActive, videoBlocked } = tmp6);
+  let tmp7 = !videoBlocked;
+  const onPress = tmp6.onPress;
   if (!videoBlocked) {
-    tmp9 = !tmp8.isFeatureEnabled;
+    tmp7 = !tmp6.isFeatureEnabled;
   }
-  if (tmp9) {
+  if (tmp7) {
     let color = voicePanelButtonStyles.iconFillMuted.color;
   } else {
     color = voicePanelButtonStyles.iconFill.color;
@@ -59,14 +46,14 @@ export default function ScreenshareButton(arg0) {
     color = voicePanelButtonStyles.iconFillSelected.color;
   }
   if (videoBlocked) {
-    let MobilePhoneDenyIcon = tmp4(19376).MobilePhoneDenyIcon;
+    let MobilePhoneDenyIcon = tmp2(19661).MobilePhoneDenyIcon;
   } else {
     MobilePhoneDenyIcon = MobilePhoneShareIcon;
   }
   VoicePanelAnimatedButtonWrapperDefault;
-  const intl = tmp4(1112).intl;
+  const intl = tmp2(1112).intl;
   const string = intl.string;
-  const t = tmp4(1112).t;
+  const t = tmp2(1112).t;
   if (isActive) {
     stringResult = string(t.CpkXwZ);
   } else {
@@ -77,5 +64,27 @@ export default function ScreenshareButton(arg0) {
     iconBgSelected = voicePanelButtonStyles.iconBgSelected;
   }
   NativeViewDefault;
-  return <tmpResult onPress={onPress} disabled={tmp9} props={props} accessibilityLabel={stringResult} style={iconBgSelected}>{null}</tmpResult>;
+  return <tmp5Result onPress={onPress} disabled={tmp7} props={props} accessibilityLabel={stringResult} style={iconBgSelected}>{null}</tmp5Result>;
+}
+const jsx = Fragment.jsx;
+if (MetaQuestUtils.isMetaQuest()) {
+  let MobilePhoneShareIcon = ScreenArrowIcon.ScreenArrowIcon;
+} else {
+  MobilePhoneShareIcon = MobilePhoneShareIcon2.MobilePhoneShareIcon;
+}
+let closure_7 = createStyles.createStyles({ iconContainer: { position: "absolute", justifyContent: "center", alignItems: "center", width: "100%", height: "100%" } });
+const result = size.fileFinishedImporting("modules/voice_panel/native/controls/buttons/VoicePanelScreenshareButton.tsx");
+
+export default function ScreenshareButton(arg0) {
+  const channelId = react.useContext(VoicePanelStateContextDefault).channelId;
+  const items = [ChannelStore];
+  const items1 = [channelId];
+  const obj = channelId(504);
+  const stateFromStores = obj.useStateFromStores(items, () => ChannelStore.getChannel(channelId), items1);
+  let tmp2 = null;
+  if (null != stateFromStores) {
+    const merged = Object.assign(arg0);
+    tmp2 = <ScreenshareButtonInner channel={stateFromStores} />;
+  }
+  return tmp2;
 };

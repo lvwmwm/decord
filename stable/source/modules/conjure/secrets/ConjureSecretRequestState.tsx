@@ -1,13 +1,13 @@
-// Module ID: 18441
-// Function ID: 18442
+// Module ID: 18719
+// Function ID: 18720
 // Name: ConjureSecretRequestState
-// Dependencies: [32, 19, 1112, 4190, 6926, 2]
-// Exports: markMcpSecretRequestSaved, newestOpenSecretRequest, secretRequestStatuses, unmarkMcpSecretRequestSaved, useSecretRequestStatusChanged
+// Dependencies: [32, 19, 1112, 4284, 7718, 2]
+// Exports: markMcpSecretRequestSaved, secretRequestStatuses, unmarkMcpSecretRequestSaved, useSecretRequestStatusChanged
 
-// Module 18441 (ConjureSecretRequestState)
+// Module 18719 (ConjureSecretRequestState)
 import intl3 from "intl" /* 1112 */;
-import _modDef4190 from "module_4190" /* 4190 */;
-import conjureChatTurns from "conjureChatTurns" /* 6926 */;
+import _modDef4284 from "module_4284" /* 4284 */;
+import conjureChatTurns from "conjureChatTurns" /* 7718 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -18,10 +18,10 @@ function isSecretsSavedMessage(content) {
   const str = content.content;
   const trimmed = str.trim();
   const intl = intl3.intl;
-  let tmp5 = trimmed === intl.string(_modDef4190.UGqnoV);
+  let tmp5 = trimmed === intl.string(_modDef4284.UGqnoV);
   if (!tmp5) {
     const intl2 = intl3.intl;
-    tmp5 = trimmed === intl2.string(_modDef4190.sMQt5O);
+    tmp5 = trimmed === intl2.string(_modDef4284.sMQt5O);
   }
   return tmp5;
 }
@@ -142,27 +142,6 @@ export function secretRequestStatuses(memo, secrets) {
     } while (0 <= diff);
   }
   return map;
-}
-export function newestOpenSecretRequest(arg0, get) {
-  let tmp2;
-  let diff = arg0.length - 1;
-  if (0 <= diff) {
-    while (true) {
-      tmp2 = arg0[diff];
-      let secretRequest;
-      if (tmp2 != null) {
-        secretRequest = tmp2.secretRequest;
-      }
-      if (null != secretRequest) {
-        if ("open" === get.get(tmp2.render_id)) {
-          break;
-        }
-      }
-      diff = diff - 1;
-    }
-    return tmp2;
-  }
-  return null;
 }
 export function useSecretRequestStatusChanged(cardId, status) {
   let flag;

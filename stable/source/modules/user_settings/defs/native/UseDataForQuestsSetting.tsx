@@ -1,16 +1,16 @@
-// Module ID: 17361
-// Function ID: 17362
+// Module ID: 17627
+// Function ID: 17628
 // Name: UseDataForQuestsSetting
-// Dependencies: [8712, 17362, 16130, 4738, 11942, 1112, 17363, 2]
+// Dependencies: [9614, 17628, 16389, 4926, 12030, 1112, 17629, 2]
 
-// Module 17361 (UseDataForQuestsSetting)
+// Module 17627 (UseDataForQuestsSetting)
 import intl2 from "intl" /* 1112 */;
-import UserSettings from "UserSettings" /* 4738 */;
-import SettingsConstants from "SettingsConstants" /* 8712 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16130 */;
-import useAdPersonalizationTogglesDisabled from "useAdPersonalizationTogglesDisabled" /* 17362 */;
-import AdTopicOptOutClientExperiment from "AdTopicOptOutClientExperiment" /* 17363 */;
-import SettingBuilders_mod from "SettingBuilders" /* 11942 */;
+import UserSettings from "UserSettings" /* 4926 */;
+import SettingsConstants from "SettingsConstants" /* 9614 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16389 */;
+import useAdPersonalizationTogglesDisabled from "useAdPersonalizationTogglesDisabled" /* 17628 */;
+import AdTopicOptOutClientExperiment from "AdTopicOptOutClientExperiment" /* 17629 */;
+import SettingBuilders_mod from "SettingBuilders" /* 12030 */;
 import size from "module_2" /* 2 */;
 
 function useIsDisabled() {

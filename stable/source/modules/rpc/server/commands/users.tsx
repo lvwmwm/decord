@@ -1,14 +1,14 @@
-// Module ID: 15740
-// Function ID: 15741
+// Module ID: 15992
+// Function ID: 15993
 // Name: users
-// Dependencies: [1386, 6354, 1071, 15692, 6907, 2]
+// Dependencies: [1388, 5855, 1071, 15939, 7700, 2]
 
-// Module 15740 (users)
+// Module 15992 (users)
 import Constants2 from "Constants" /* 1071 */;
-import transformUserDefault from "transformUser" /* 6907 */;
-import UserStore from "UserStore" /* 1386 */;
-import Constants from "Constants" /* 6354 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 15692 */;
+import transformUserDefault from "transformUser" /* 7700 */;
+import UserStore from "UserStore" /* 1388 */;
+import Constants from "Constants" /* 5855 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 15939 */;
 import size from "module_2" /* 2 */;
 
 let RPC_EMBEDDED_APP_SCOPE;

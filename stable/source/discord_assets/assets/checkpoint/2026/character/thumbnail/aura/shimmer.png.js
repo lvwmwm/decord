@@ -1,8 +1,8 @@
-// Module ID: 6332
-// Function ID: 6333
+// Module ID: 6819
+// Function ID: 6820
 // Dependencies: [2]
 
-// Module 6332
+// Module 6819
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/aura/shimmer.png.js");

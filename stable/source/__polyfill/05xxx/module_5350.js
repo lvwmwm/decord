@@ -1,113 +1,26 @@
 // Module ID: 5350
 // Function ID: 5351
-// Dependencies: [19, 21, 5150, 5173, 5157, 1653]
+// Dependencies: [5351, 5352, 5353, 5354, 5355, 5356, 5357]
 
 // Module 5350
-import Fragment from "Fragment" /* 21 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5173 */;
-import react_mod from "react" /* 19 */;
+import normalizeSnapPoint from "normalizeSnapPoint" /* 5351 */;
+import animate from "animate" /* 5352 */;
+import getKeyboardAnimationConfigs from "getKeyboardAnimationConfigs" /* 5353 */;
+import _mod5354 from "module_5354" /* 5354 */;
+import noop from "noop" /* 5355 */;
+import _mod5356 from "module_5356" /* 5356 */;
+import react_native from "react-native" /* 5357 */;
 
-let nativeGestureRef;
+const normalizeSnapPoint_export = normalizeSnapPoint.normalizeSnapPoint;
+const animate_export = animate.animate;
+const getKeyboardAnimationConfigs_export = getKeyboardAnimationConfigs.getKeyboardAnimationConfigs;
+const noop_export = noop.noop;
 
-let c3;
-let memo;
-let react = react_mod;
-({ useMemo: c3, memo } = react);
-react = react_mod;
-const jsx = Fragment.jsx;
-const memoResult = memo((nativeGestureRef) => {
-  let Provider;
-  let View;
-  let children;
-  let obj4;
-  let obj5;
-  let style;
-  nativeGestureRef = nativeGestureRef.nativeGestureRef;
-  const refreshControlGestureRef = nativeGestureRef.refreshControlGestureRef;
-  ({ style, children } = nativeGestureRef);
-  const merged = Object.assign(nativeGestureRef, Object.assign({ nativeGestureRef: 0, refreshControlGestureRef: 0, style: 0, children: 0 }));
-  let enableContentPanningGesture;
-  const obj = nativeGestureRef(enableContentPanningGesture[2]);
-  const bottomSheetInternal = obj.useBottomSheetInternal();
-  enableContentPanningGesture = bottomSheetInternal.enableContentPanningGesture;
-  const simultaneousHandlers = bottomSheetInternal.simultaneousHandlers;
-  const waitFor = bottomSheetInternal.waitFor;
-  const activeOffsetX = bottomSheetInternal.activeOffsetX;
-  const activeOffsetY = bottomSheetInternal.activeOffsetY;
-  const failOffsetX = bottomSheetInternal.failOffsetX;
-  const failOffsetY = bottomSheetInternal.failOffsetY;
-  const obj2 = nativeGestureRef(enableContentPanningGesture[2]);
-  const contentPanGestureHandler = obj2.useBottomSheetGestureHandlers().contentPanGestureHandler;
-  let items = [simultaneousHandlers, nativeGestureRef, refreshControlGestureRef];
-  const tmp3 = simultaneousHandlers(() => {
-    const items = [];
-    if (nativeGestureRef) {
-      items.push(tmp2);
-    }
-    if (refreshControlGestureRef) {
-      items.push(tmp4);
-    }
-    if (simultaneousHandlers) {
-      const _Array = Array;
-      const push = items.push;
-      if (Array.isArray(simultaneousHandlers)) {
-        const items1 = [];
-        HermesBuiltin.arraySpread(items1, simultaneousHandlers, 0);
-        HermesBuiltin.apply(push, items1, items);
-      } else {
-        push(simultaneousHandlers);
-      }
-    }
-    return items;
-  }, items);
-  let closure_10 = tmp3;
-  let items1 = [activeOffsetX, activeOffsetY, enableContentPanningGesture, failOffsetX, failOffsetY, tmp3, waitFor, , , , ];
-  ({ handleOnChange: arr2[7], handleOnEnd: arr2[8], handleOnFinalize: arr2[9], handleOnStart: arr2[10] } = contentPanGestureHandler);
-  const tmp4 = simultaneousHandlers(() => {
-    const Gesture = LegacyBaseButton.Gesture;
-    const PanResult = Gesture.Pan();
-    const enabledResult = PanResult.enabled(enableContentPanningGesture);
-    const result = enabledResult.shouldCancelWhenOutside(false);
-    const runOnJSResult = result.runOnJS(false);
-    const onStartResult = runOnJSResult.onStart(contentPanGestureHandler.handleOnStart);
-    const onChangeResult = onStartResult.onChange(contentPanGestureHandler.handleOnChange);
-    const onEndResult = onChangeResult.onEnd(contentPanGestureHandler.handleOnEnd);
-    const onFinalizeResult = onEndResult.onFinalize(contentPanGestureHandler.handleOnFinalize);
-    let result1 = onFinalizeResult;
-    if (waitFor) {
-      result1 = onFinalizeResult.requireExternalGestureToFail(tmp);
-    }
-    let result2 = result1;
-    if (closure_10) {
-      result2 = result1.simultaneousWithExternalGesture(tmp2);
-    }
-    let activeOffsetXResult = result2;
-    if (activeOffsetX) {
-      activeOffsetXResult = result2.activeOffsetX(tmp3);
-    }
-    let activeOffsetYResult = activeOffsetXResult;
-    if (activeOffsetY) {
-      activeOffsetYResult = activeOffsetXResult.activeOffsetY(tmp4);
-    }
-    let failOffsetXResult = activeOffsetYResult;
-    if (failOffsetX) {
-      failOffsetXResult = activeOffsetYResult.failOffsetX(tmp5);
-    }
-    let failOffsetYResult = failOffsetXResult;
-    if (failOffsetY) {
-      failOffsetYResult = failOffsetXResult.failOffsetY(tmp6);
-    }
-    return failOffsetYResult;
-  }, items1);
-  const obj3 = { gesture: tmp4, children: waitFor(Provider, obj4) };
-  const GestureDetector = nativeGestureRef(enableContentPanningGesture[3]).GestureDetector;
-  obj4 = { value: tmp4, children: waitFor(View, obj5) };
-  Provider = nativeGestureRef(enableContentPanningGesture[4]).BottomSheetDraggableContext.Provider;
-  obj5 = { style, children };
-  View = refreshControlGestureRef(enableContentPanningGesture[5]).View;
-  const merged1 = Object.assign(merged);
-  return waitFor(GestureDetector, obj3);
-});
-memoResult.displayName = "BottomSheetDraggableView";
-
-export default memoResult;
+export { normalizeSnapPoint_export as normalizeSnapPoint };
+export { animate_export as animate };
+export { getKeyboardAnimationConfigs_export as getKeyboardAnimationConfigs };
+export const print = _mod5354.print;
+export { noop_export as noop };
+export const workletNoop = noop.workletNoop;
+export const isFabricInstalled = _mod5356.isFabricInstalled;
+export const findNodeHandle = react_native.findNodeHandle;

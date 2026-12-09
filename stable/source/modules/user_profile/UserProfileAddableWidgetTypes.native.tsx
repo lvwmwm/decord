@@ -1,10 +1,10 @@
-// Module ID: 14569
-// Function ID: 14570
+// Module ID: 15065
+// Function ID: 15066
 // Name: UserProfileAddableWidgetTypes
-// Dependencies: [6957, 2]
+// Dependencies: [6228, 2]
 
-// Module 14569 (UserProfileAddableWidgetTypes)
-import WidgetType from "WidgetType" /* 6957 */;
+// Module 15065 (UserProfileAddableWidgetTypes)
+import WidgetType from "WidgetType" /* 6228 */;
 import size from "module_2" /* 2 */;
 
 const items = [WidgetType.WidgetType.APPLICATION, WidgetType.WidgetType.FAVORITE_GAMES, WidgetType.WidgetType.PLAYED_GAMES, WidgetType.WidgetType.CURRENT_GAMES, WidgetType.WidgetType.WANT_TO_PLAY_GAMES];

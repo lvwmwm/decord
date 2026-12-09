@@ -1,9 +1,9 @@
-// Module ID: 12353
-// Function ID: 12354
+// Module ID: 8892
+// Function ID: 8893
 // Name: SnowflakeSelectDefaultValueTypes
 // Dependencies: [2]
 
-// Module 12353 (SnowflakeSelectDefaultValueTypes)
+// Module 8892 (SnowflakeSelectDefaultValueTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/SnowflakeSelectDefaultValueTypes.tsx");

@@ -1,17 +1,17 @@
-// Module ID: 10086
-// Function ID: 10087
+// Module ID: 11596
+// Function ID: 11597
 // Name: ChannelTabRoutes
-// Dependencies: [1071, 4769, 4964, 4951, 1112, 4190, 1099, 2]
+// Dependencies: [1071, 4957, 5152, 5139, 1112, 4284, 1099, 2]
 // Exports: getChannelTabPageName, getFriendsTabLocation, getTabLocationForPath, isSameTabLocation
 
-// Module 10086 (ChannelTabRoutes)
+// Module 11596 (ChannelTabRoutes)
 import _mod1099 from "module_1099" /* 1099 */;
 import intl6 from "intl" /* 1112 */;
-import _modDef4190 from "module_4190" /* 4190 */;
-import matchPathCompat from "matchPathCompat" /* 4951 */;
-import RouteUtils from "RouteUtils" /* 4964 */;
+import _modDef4284 from "module_4284" /* 4284 */;
+import matchPathCompat from "matchPathCompat" /* 5139 */;
+import RouteUtils from "RouteUtils" /* 5152 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 4769 */;
+import ChannelConstants from "ChannelConstants" /* 4957 */;
 import size from "module_2" /* 2 */;
 
 let Routes;
@@ -58,7 +58,7 @@ function getRouteTabForLocation(location) {
     const tmp2 = require;
     if (null != obj.matchPath(pathname, obj6)) {
       const _HermesInternal = HermesInternal;
-      const obj7 = { kind: "route", routePath: "" + pathname + search + str, routeLabel: intl.string(_modDef4190.uk6jhJ) };
+      const obj7 = { kind: "route", routePath: "" + pathname + search + str, routeLabel: intl.string(_modDef4284.uk6jhJ) };
       intl = tmp2(1112).intl;
       tmp5 = obj7;
     }

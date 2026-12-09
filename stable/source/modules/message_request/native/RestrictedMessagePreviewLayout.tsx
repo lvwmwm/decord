@@ -1,10 +1,10 @@
-// Module ID: 19037
-// Function ID: 19038
+// Module ID: 19324
+// Function ID: 19325
 // Name: RestrictedMessagePreviewLayout
-// Dependencies: [1186, 2]
+// Dependencies: [1187, 2]
 
-// Module 19037 (RestrictedMessagePreviewLayout)
-import native from "native" /* 1186 */;
+// Module 19324 (RestrictedMessagePreviewLayout)
+import native from "native" /* 1187 */;
 import size from "module_2" /* 2 */;
 
 const tmp2 = native.AVATAR_SIZE_MAP[native.AvatarSizes.NORMAL];

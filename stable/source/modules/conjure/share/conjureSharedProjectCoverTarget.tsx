@@ -1,12 +1,12 @@
-// Module ID: 11978
-// Function ID: 11979
+// Module ID: 12065
+// Function ID: 12066
 // Name: conjureSharedProjectCoverTarget
-// Dependencies: [11979, 11980, 2]
+// Dependencies: [12066, 12067, 2]
 // Exports: default
 
-// Module 11978 (conjureSharedProjectCoverTarget)
-import conjureSharedProjectHome from "conjureSharedProjectHome" /* 11979 */;
-import findLoadedAppChannelDefault from "findLoadedAppChannel" /* 11980 */;
+// Module 12065 (conjureSharedProjectCoverTarget)
+import conjureSharedProjectHome from "conjureSharedProjectHome" /* 12066 */;
+import findLoadedAppChannelDefault from "findLoadedAppChannel" /* 12067 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/share/conjureSharedProjectCoverTarget.tsx");

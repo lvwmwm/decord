@@ -1,10 +1,10 @@
-// Module ID: 11780
-// Function ID: 11781
+// Module ID: 11880
+// Function ID: 11881
 // Name: VoicePanelSheetMorph
 // Dependencies: [2]
 // Exports: getDockRect, getDockRowOpacity, getSheetMorphFadeProgress, isDockRowTouchable, scaleDockAroundCenter, shrinkDockAroundCenter
 
-// Module 11780 (VoicePanelSheetMorph)
+// Module 11880 (VoicePanelSheetMorph)
 import size_mod from "module_2" /* 2 */;
 
 let tmp10;

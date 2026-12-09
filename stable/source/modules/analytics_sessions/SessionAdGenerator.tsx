@@ -1,15 +1,15 @@
-// Module ID: 8424
-// Function ID: 8425
+// Module ID: 8444
+// Function ID: 8445
 // Name: SessionAdGenerator
-// Dependencies: [1088, 1268, 8265, 572, 1241, 2]
+// Dependencies: [1088, 1270, 8445, 572, 1243, 2]
 // Exports: clearAdSession, getCurrentAdSession, getOrRefreshAdSession, isAdSessionExpired
 
-// Module 8424 (SessionAdGenerator)
+// Module 8444 (SessionAdGenerator)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import SentryUtilsDefault from "SentryUtils" /* 1241 */;
-import v1 from "v1" /* 1268 */;
-import SessionUtils from "SessionUtils" /* 8265 */;
+import SentryUtilsDefault from "SentryUtils" /* 1243 */;
+import v1 from "v1" /* 1270 */;
+import SessionUtils from "SessionUtils" /* 8445 */;
 import size from "module_2" /* 2 */;
 
 let _null;

@@ -1,9 +1,9 @@
-// Module ID: 1228
-// Function ID: 1229
+// Module ID: 1230
+// Function ID: 1231
 // Name: StageAudienceSidebarConstants
 // Dependencies: [2]
 
-// Module 1228 (StageAudienceSidebarConstants)
+// Module 1230 (StageAudienceSidebarConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/stage_channels/StageAudienceSidebarConstants.tsx");

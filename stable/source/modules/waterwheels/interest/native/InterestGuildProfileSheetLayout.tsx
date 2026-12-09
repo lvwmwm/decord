@@ -1,10 +1,10 @@
-// Module ID: 17828
-// Function ID: 17829
+// Module ID: 18095
+// Function ID: 18096
 // Name: InterestGuildProfileSheetLayout
 // Dependencies: [2]
 // Exports: getInterestGuildProfileSheetLayout
 
-// Module 17828 (InterestGuildProfileSheetLayout)
+// Module 18095 (InterestGuildProfileSheetLayout)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/waterwheels/interest/native/InterestGuildProfileSheetLayout.tsx");

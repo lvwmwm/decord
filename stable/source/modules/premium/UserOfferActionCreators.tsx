@@ -1,18 +1,18 @@
-// Module ID: 8864
-// Function ID: 8865
+// Module ID: 9373
+// Function ID: 9374
 // Name: UserOfferActionCreators
-// Dependencies: [5, 8849, 8844, 8847, 1388, 1071, 1378, 572, 1255, 1284, 8865, 1241, 4945, 4746, 4743, 2]
+// Dependencies: [5, 9203, 9201, 9197, 1390, 1071, 1380, 572, 1257, 1286, 9374, 1243, 5133, 4934, 4931, 2]
 // Exports: acknowledgeUserOffer, fetchChurnDiscountOffer, fetchExistingChurnDiscountOffer, fetchUserOffer, triggerUserOffer
 
-// Module 8864 (UserOfferActionCreators)
+// Module 9373 (UserOfferActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
-import PlatformUtils from "PlatformUtils" /* 1378 */;
-import PremiumConstants from "PremiumConstants" /* 1388 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8849 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 8844 */;
-import UserOfferStore from "UserOfferStore" /* 8847 */;
+import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 9203 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 9201 */;
+import UserOfferStore from "UserOfferStore" /* 9197 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -58,7 +58,7 @@ let obj = function _fetchUserOffer() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         let c11;
@@ -90,7 +90,7 @@ let obj = function _fetchUserOffer() {
               }
               obj6 = closure_2;
               if (closure_2 === undefined) {
-                obj6 = { offerId: "flex", paymentGatewayOverride: "channel_id" };
+                obj6 = { offerId: "t", paymentGatewayOverride: "formatToPlainString" };
               }
               offerId = undefined;
               paymentGatewayOverride = undefined;
@@ -103,7 +103,7 @@ let obj = function _fetchUserOffer() {
               error = undefined;
               c12 = 1;
               c13 = 1;
-              return { value: "Path", done: true };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c12) {
             if (arg0 === 1) {
@@ -273,7 +273,7 @@ obj = function _fetchExistingChurnDiscountOffer() {
     await HTTP.get(obj4);
     const obj6 = closure_130_1(closure_130_2[7]);
     obj6.dispatch({ type: "BILLING_USER_OFFER_FETCH_FAIL" });
-    await "HermesInternal";
+    await "JSON";
     const offer = arg1.body.offer;
     let c0 = offer;
     if (offer == null) {
@@ -422,7 +422,7 @@ export function triggerUserOffer(triggerType, trigger_location_stack, fn) {
     }
     const _JSON = JSON;
     const obj5 = { payment_gateway: GOOGLE, trigger_type: triggerType, trigger_location_stack, trigger_metadata: JSON.stringify(tmp6), trigger_uptime_app: obj.getUptimeForTrigger() };
-    const HTTP = tmp7(1284).HTTP;
+    const HTTP = tmp7(1286).HTTP;
     const request = { url: constants.USER_OFFER_TRIGGER, body: obj5, rejectWithError: true };
     const postResult = HTTP.post(request);
     postResult.then((body) => {

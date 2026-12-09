@@ -1,16 +1,16 @@
-// Module ID: 17479
-// Function ID: 17480
+// Module ID: 17745
+// Function ID: 17746
 // Name: useInitialRegistrationStep
-// Dependencies: [19, 502, 6427, 17462, 17461, 504, 6425, 2]
+// Dependencies: [19, 502, 6899, 17728, 17727, 504, 6897, 2]
 // Exports: default
 
-// Module 17479 (useInitialRegistrationStep)
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6425 */;
-import RegistrationStepsUtils from "RegistrationStepsUtils" /* 17461 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 17462 */;
+// Module 17745 (useInitialRegistrationStep)
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6897 */;
+import RegistrationStepsUtils from "RegistrationStepsUtils" /* 17727 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 17728 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ConsentStore from "ConsentStore" /* 6427 */;
+import ConsentStore from "ConsentStore" /* 6899 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,18 +1,18 @@
-// Module ID: 11954
-// Function ID: 11955
+// Module ID: 12046
+// Function ID: 12047
 // Name: ApexActionCreators
-// Dependencies: [109, 5, 1245, 1071, 1284, 572, 8242, 1453, 504, 2]
+// Dependencies: [109, 5, 1247, 1071, 1286, 572, 5829, 1455, 504, 2]
 // Exports: fetchApexExperimentsMetadata, fetchInstallationExperiments, fetchUserExperimentAssignments
 
-// Module 11954 (ApexActionCreators)
+// Module 12046 (ApexActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
-import apex_ApexTypes from "apex/ApexTypes" /* 1453 */;
-import experiment from "experiment" /* 8242 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import apex_ApexTypes from "apex/ApexTypes" /* 1455 */;
+import experiment from "experiment" /* 5829 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1245 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
 import size from "module_2" /* 2 */;
 
 let obj = function _fetchApexExperimentsMetadata() {
@@ -29,7 +29,7 @@ let obj = function _fetchApexExperimentsMetadata() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -84,7 +84,7 @@ let obj = function _fetchApexExperimentsMetadata() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } catch (tmp16) {
         closure_3 = tmp16;
@@ -117,7 +117,7 @@ obj = function _fetchUserExperimentAssignments() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -180,7 +180,7 @@ obj = function _fetchUserExperimentAssignments() {
             obj3.dispatch(obj13);
           }
           c6 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         } catch (tmp38) {
           closure_3 = tmp38;
           if (0 === c4) {
@@ -211,7 +211,7 @@ obj = function _fetchInstallationExperiments() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -302,7 +302,7 @@ obj = function _fetchInstallationExperiments() {
           c4 = 0;
         }
         c6 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       } catch (tmp52) {
         installation = tmp52;
         if (0 === c4) {

@@ -1,26 +1,26 @@
-// Module ID: 13347
-// Function ID: 13348
+// Module ID: 13508
+// Function ID: 13509
 // Name: ChatInputGuardGuildMemberVerification
-// Dependencies: [19, 4914, 12831, 1071, 21, 4913, 13348, 4949, 13349, 1112, 5650, 6518, 13350, 7151, 7286, 504, 13339, 5600, 5498, 13351, 2]
+// Dependencies: [19, 5102, 13028, 1071, 21, 5101, 7067, 5137, 13509, 1112, 6071, 7055, 13510, 7305, 7089, 504, 13499, 5788, 5686, 13511, 2]
 
-// Module 13347 (ChatInputGuardGuildMemberVerification)
+// Module 13508 (ChatInputGuardGuildMemberVerification)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1112 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5650 */;
-import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6518 */;
-import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 7286 */;
-import ChatInputConstants from "ChatInputConstants" /* 12831 */;
-import ChatInputGuardDefault from "ChatInputGuard" /* 13339 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13349 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 13350 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6071 */;
+import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 7055 */;
+import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 7089 */;
+import ChatInputConstants from "ChatInputConstants" /* 13028 */;
+import ChatInputGuardDefault from "ChatInputGuard" /* 13499 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13509 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 13510 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 4914 */;
-import createStyles from "createStyles" /* 4913 */;
+import AccessibilityStore from "AccessibilityStore" /* 5102 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let tmp15;
-const LottieAnimationViewDefault = tmp15(5498);
+const LottieAnimationViewDefault = tmp15(5686);
 const TextAreaCta = ChatInputConstants.TextAreaCta;
 const AnalyticEvents = Constants.AnalyticEvents;
 const jsx = Fragment.jsx;
@@ -34,13 +34,13 @@ const memoResult = react.memo(function ChatInputGuardGuildMemberVerification(gui
   guildId = guildId.guildId;
   const tmp = closure_7();
   const tmp2 = guildId;
-  let obj = guildId(13348);
+  let obj = guildId(7067);
   const currentUserGuildJoinRequest = obj.useCurrentUserGuildJoinRequest(guildId);
   let applicationStatus;
   if (currentUserGuildJoinRequest != null) {
     applicationStatus = currentUserGuildJoinRequest.applicationStatus;
   }
-  if (tmp2(4949).GuildJoinRequestApplicationStatuses.REJECTED === applicationStatus) {
+  if (tmp2(5137).GuildJoinRequestApplicationStatuses.REJECTED === applicationStatus) {
     tmp8 = AssetRegistryDefault;
     const intl3 = tmp2(1112).intl;
     stringResult = intl3.string(tmp2(1112).t.lk30cY);
@@ -54,9 +54,9 @@ const memoResult = react.memo(function ChatInputGuardGuildMemberVerification(gui
         const result = obj3.openMemberVerificationRejectedAlert(obj4);
       }
     }
-  } else if (tmp2(4949).GuildJoinRequestApplicationStatuses.SUBMITTED === applicationStatus) {
+  } else if (tmp2(5137).GuildJoinRequestApplicationStatuses.SUBMITTED === applicationStatus) {
     tmp8 = AssetRegistryDefault2;
-    tmp7 = jsx(tmp2(7151).XSmallIcon, {});
+    tmp7 = jsx(tmp2(7305).XSmallIcon, {});
     const intl2 = tmp2(1112).intl;
     class I {
       constructor() {

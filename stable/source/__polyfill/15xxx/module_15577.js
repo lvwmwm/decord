@@ -1,21 +1,18 @@
 // Module ID: 15577
 // Function ID: 15578
-// Dependencies: [15568, 15578, 15576, 15579]
+// Dependencies: [15569]
 
 // Module 15577
-import _mod15568 from "module_15568" /* 15568 */;
-import _mod15576 from "module_15576" /* 15576 */;
-import _mod15578 from "module_15578" /* 15578 */;
+import _mod15569 from "module_15569" /* 15569 */;
 
-let tmp;
-const _mod15579 = tmp(15579);
 
-export default _mod15568 ? ((arg0) => typeof arg0 === "symbol") : ((arg0) => {
-  const tmp3 = _mod15578("Symbol");
-  let tmpResultResult = _mod15576(tmp3);
-  if (tmpResultResult) {
-    const tmpResult = _mod15579;
-    tmpResultResult = tmpResult(tmp3.prototype, Object(arg0));
+export default (str, arg1) => {
+  const tmp = _mod15569;
+  str = str.trim();
+  const tmpResult = tmp(str.replace(/^[=v]+/, ""), arg1);
+  let version = null;
+  if (tmpResult) {
+    version = tmpResult.version;
   }
-  return tmpResultResult;
-});
+  return version;
+};

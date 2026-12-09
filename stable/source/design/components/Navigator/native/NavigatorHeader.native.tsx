@@ -1,26 +1,26 @@
-// Module ID: 7095
-// Function ID: 7096
+// Module ID: 7249
+// Function ID: 7250
 // Name: NavigatorHeader
-// Dependencies: [5, 19, 17, 1071, 21, 4913, 575, 5504, 5519, 7096, 7099, 1501, 7101, 1112, 7102, 7151, 1378, 1628, 5467, 2]
+// Dependencies: [5, 19, 17, 1071, 21, 5101, 575, 5692, 5707, 7250, 7253, 1503, 7255, 1112, 7256, 7305, 1380, 1630, 5655, 2]
 // Exports: FauxHeader, HeaderSubmittingIndicator, NavigatorHeader, getHeaderBackButton, getHeaderCloseButton, getHeaderConditionalBackButton, getHeaderNoTitle, getHeaderTextButton, renderBackImage, useNavigatorHeaderSize
 
-// Module 7095 (NavigatorHeader)
+// Module 7249 (NavigatorHeader)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import PlatformUtils from "PlatformUtils" /* 1378 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1628 */;
-import NavigatorConstants from "NavigatorConstants" /* 5467 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import useFontScale from "useFontScale" /* 5519 */;
-import HeaderDebugOverlayDefault from "HeaderDebugOverlay" /* 7096 */;
-import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 7099 */;
-import _mod7102 from "module_7102" /* 7102 */;
-import XSmallIcon from "XSmallIcon" /* 7151 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import NavigatorConstants from "NavigatorConstants" /* 5655 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import useFontScale from "useFontScale" /* 5707 */;
+import HeaderDebugOverlayDefault from "HeaderDebugOverlay" /* 7250 */;
+import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 7253 */;
+import _mod7256 from "module_7256" /* 7256 */;
+import XSmallIcon from "XSmallIcon" /* 7305 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -80,7 +80,7 @@ function CloseButton(onPress) {
 function CustomHeaderBackButton(onPress) {
   onPress = onPress.onPress;
   const merged = Object.assign(onPress, Object.assign({ onPress: 0 }));
-  const obj = onPress(7101);
+  const obj = onPress(7255);
   obj.useNavigatorBackPressHandler(() => {
     if (null != onPress) {
       tmp();
@@ -94,7 +94,7 @@ function CustomHeaderBackButton(onPress) {
       return closure_1_6(HeaderBackImage, {});
     }
   };
-  const HeaderBackButton = onPress(7102).HeaderBackButton;
+  const HeaderBackButton = onPress(7256).HeaderBackButton;
   const merged1 = Object.assign(merged);
   return closure_6(HeaderBackButton, obj2);
 }
@@ -115,7 +115,7 @@ function HeaderTextButton(text) {
     },
     accessibilityLabel: tmp5
   };
-  const HeaderBackButton = _mod7102.HeaderBackButton;
+  const HeaderBackButton = _mod7256.HeaderBackButton;
   const merged2 = Object.assign(merged);
   tmp5 = undefined;
   const obj3 = PlatformUtils;
@@ -190,7 +190,7 @@ export function NavigatorHeader(subtitle) {
   }
   if (tmp9Result) {
     const obj4 = { lineClamp: 1, allowFontScaling: false, style: tmp.navigatorHeaderSubtitle, variant: subtitleVariant, color: "text-subtle", children: subtitle };
-    tmp9Result = tmp9(tmp4(5504).Text, obj4);
+    tmp9Result = tmp9(tmp4(5692).Text, obj4);
   }
   items1[1] = tmp9Result;
   items1[2] = tmp3;
@@ -225,7 +225,7 @@ export function getHeaderConditionalBackButton(callback1) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -258,7 +258,7 @@ export function getHeaderConditionalBackButton(callback1) {
                 }
               }
               c2 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: null };
             }
           } catch (tmp9) {
             c2 = 3;

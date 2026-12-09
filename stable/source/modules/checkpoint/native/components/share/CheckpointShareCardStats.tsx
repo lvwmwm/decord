@@ -1,24 +1,24 @@
-// Module ID: 12514
-// Function ID: 12515
+// Module ID: 12711
+// Function ID: 12712
 // Name: CheckpointShareCardStats
-// Dependencies: [19, 17, 21, 4913, 575, 7977, 5600, 12513, 5504, 9489, 2022, 1412, 11016, 7672, 12467, 7040, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 8116, 5788, 12710, 5692, 9763, 2024, 1414, 10564, 7195, 11505, 7814, 2]
 // Exports: default
 
-// Module 12514 (CheckpointShareCardStats)
+// Module 12711 (CheckpointShareCardStats)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1412 */;
-import react_nativeDefault from "react-native" /* 2022 */;
-import FastImageDefault from "FastImage" /* 5600 */;
-import GameControllerIcon from "GameControllerIcon" /* 7040 */;
-import ChatIcon from "ChatIcon" /* 7672 */;
-import UnknownGameIcon from "UnknownGameIcon" /* 7977 */;
-import ReactionIcon from "ReactionIcon" /* 9489 */;
-import MicrophoneIcon from "MicrophoneIcon" /* 11016 */;
-import ServerIcon from "ServerIcon" /* 12467 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import react_nativeDefault from "react-native" /* 2024 */;
+import FastImageDefault from "FastImage" /* 5788 */;
+import ChatIcon from "ChatIcon" /* 7195 */;
+import GameControllerIcon from "GameControllerIcon" /* 7814 */;
+import UnknownGameIcon from "UnknownGameIcon" /* 8116 */;
+import ReactionIcon from "ReactionIcon" /* 9763 */;
+import MicrophoneIcon from "MicrophoneIcon" /* 10564 */;
+import ServerIcon from "ServerIcon" /* 11505 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -27,7 +27,7 @@ let obj2;
 let obj3;
 let obj4;
 let tmp2;
-const Text_Text = tmp2(5504);
+const Text_Text = tmp2(5692);
 function StatIcon(size) {
   size = size.size;
   const obj = { size: "custom", color: nativeDefault.colors.BLACK, style: { width: size, height: size } };

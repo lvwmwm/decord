@@ -1,15 +1,15 @@
-// Module ID: 18478
-// Function ID: 18479
+// Module ID: 18759
+// Function ID: 18760
 // Name: ConjureIdeasIntroTip
-// Dependencies: [19, 21, 18479, 18480, 11341, 1112, 4190, 5511, 2]
+// Dependencies: [19, 21, 18760, 18761, 9838, 1112, 4284, 5699, 2]
 
-// Module 18478 (ConjureIdeasIntroTip)
+// Module 18759 (ConjureIdeasIntroTip)
 import intl4 from "intl" /* 1112 */;
-import _modDef4190 from "module_4190" /* 4190 */;
-import components_Button_Button from "components/Button/Button" /* 5511 */;
-import LightbulbIcon from "LightbulbIcon" /* 11341 */;
-import conjureIdeasIntroTip from "conjureIdeasIntroTip" /* 18479 */;
-import ConjureTipCallout from "ConjureTipCallout" /* 18480 */;
+import _modDef4284 from "module_4284" /* 4284 */;
+import components_Button_Button from "components/Button/Button" /* 5699 */;
+import LightbulbIcon from "LightbulbIcon" /* 9838 */;
+import conjureIdeasIntroTip from "conjureIdeasIntroTip" /* 18760 */;
+import ConjureTipCallout from "ConjureTipCallout" /* 18761 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -31,11 +31,11 @@ let obj = {
     const dismiss = context.dismiss;
     const obj = { icon: LightbulbIcon.LightbulbIcon, onDismiss: dismiss, children: items };
     const tmp = ConjureTipCalloutDefault;
-    const obj2 = { children: intl.string(_modDef4190.OJlbhX) };
+    const obj2 = { children: intl.string(_modDef4284.OJlbhX) };
     const ConjureTipTitle = ConjureTipCallout.ConjureTipTitle;
     intl = intl4.intl;
     items = [_false(ConjureTipTitle, obj2), , ];
-    const obj3 = { children: intl2.string(_modDef4190["3vJBni"]) };
+    const obj3 = { children: intl2.string(_modDef4284["3vJBni"]) };
     const ConjureTipBody = ConjureTipCallout.ConjureTipBody;
     intl2 = intl4.intl;
     items[1] = _false(ConjureTipBody, obj3);
@@ -44,7 +44,7 @@ let obj = {
     obj5 = {
       variant: "primary",
       size: "sm",
-      text: intl3.string(_modDef4190["U/bLzU"]),
+      text: intl3.string(_modDef4284["U/bLzU"]),
       disabled: null == onAskForIdeas,
       onPress() {
         if (dismiss != null) {

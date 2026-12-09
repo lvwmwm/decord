@@ -1,18 +1,18 @@
-// Module ID: 15995
-// Function ID: 15996
+// Module ID: 16254
+// Function ID: 16255
 // Name: SafetySettingsNotice
-// Dependencies: [19, 17, 6504, 21, 4913, 575, 15996, 5617, 5504, 1112, 2]
+// Dependencies: [19, 17, 7898, 21, 5101, 575, 16255, 5805, 5692, 1112, 2]
 // Exports: default
 
-// Module 15995 (SafetySettingsNotice)
+// Module 16254 (SafetySettingsNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import Constants from "Constants" /* 6504 */;
-import SafetySettingsUtils from "SafetySettingsUtils" /* 15996 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import Constants from "Constants" /* 7898 */;
+import SafetySettingsUtils from "SafetySettingsUtils" /* 16255 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

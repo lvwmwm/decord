@@ -1,118 +1,120 @@
-// Module ID: 10251
-// Function ID: 10252
+// Module ID: 14664
+// Function ID: 14665
 // Name: UserProfileWidgetGameCoverGridReorderActionSheet
-// Dependencies: [19, 17, 502, 21, 4913, 10205, 575, 10238, 1112, 10240, 7049, 504, 10218, 6958, 10222, 10227, 10250, 2]
+// Dependencies: [19, 17, 502, 21, 5101, 575, 14651, 14653, 5361, 6205, 504, 14633, 6229, 14637, 14642, 1655, 14663, 1112, 14665, 14625, 2]
 // Exports: default
 
-// Module 10251 (UserProfileWidgetGameCoverGridReorderActionSheet)
-import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1112 */;
-import DragHandle from "DragHandle" /* 7049 */;
-import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 10205 */;
-import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 10218 */;
-import WidgetUtils from "WidgetUtils" /* 10222 */;
-import useGameCoverLayoutDefault from "useGameCoverLayout" /* 10227 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 10238 */;
-import UserProfileReorderActionSheetDefault from "UserProfileReorderActionSheet" /* 10250 */;
-import react from "react" /* 19 */;
+// Module 14664 (UserProfileWidgetGameCoverGridReorderActionSheet)
 import react_native from "react-native" /* 17 */;
+import nativeDefault from "native" /* 575 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 5361 */;
+import DragHandle from "DragHandle" /* 6205 */;
+import WidgetUtils from "WidgetUtils" /* 14637 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 14651 */;
+import GameCoverImageDefault from "GameCoverImage" /* 14653 */;
+import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
-let dependencyMap, importDefault;
+const require = globalThis.__r;
+let importDefault;
 
-let closure_4;
-let hasOwnProperty;
 let metroImportAll;
 let metroImportDefault;
+let metroRequire;
 let obj2;
-let obj3;
-let tmp2;
-const GameCoverImageDefault = tmp2(10240);
-({ Pressable: closure_4, View: hasOwnProperty } = react_native);
-({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
-let createStyles = createStyles_mod;
-let obj = { grid: obj2, dragHandle: obj3 };
-obj2 = { flexDirection: "row", flexWrap: "wrap", gap: UserProfileGameWidgetConstants.GAME_COVER_GRID_GAP };
-createStyles = createStyles.createStyles;
-obj3 = { position: "absolute", top: nativeDefault.space.PX_8, start: 0 };
-let closure_9 = createStyles(obj);
+const View = react_native.View;
+({ jsx: metroRequire, Fragment: metroImportDefault, jsxs: metroImportAll } = Fragment);
+let obj = { dragHandle: obj2 };
+obj2 = { position: "absolute", top: nativeDefault.space.PX_8, start: 0 };
+let closure_9 = createStyles.createStyles(obj);
 let closure_10 = react.memo(function ReorderableGameCover(arg0) {
   let coverWidth;
-  let game;
-  let gameName;
+  let gameId;
+  let handleGesture;
   let items;
-  ({ game, coverWidth } = arg0);
-  const tmp = closure_9();
-  const tmp4 = useGameNameAndCoverImageDefault(game.gameId);
-  if (tmp4.isLoading) {
-    const intl = intl2.intl;
-    gameName = intl.string(intl2.t.ZTNur7);
-  } else {
-    gameName = tmp4.gameName;
-  }
-  const obj = { accessibilityLabel: gameName, children: items };
+  let obj4;
+  ({ gameId, coverWidth, handleGesture } = arg0);
+  const obj = { children: items };
   const obj2 = { width: coverWidth, accessible: false };
-  const tmp2Result = GameCoverImageDefault;
-  const merged = Object.assign(tmp4);
-  items = [metroImportDefault(tmp2Result, obj2), ];
-  const obj3 = { style: tmp.dragHandle, variant: "overlay", size: "sm", borderRadius: { topStart: 0, bottomStart: 0 } };
-  items[1] = metroImportDefault(DragHandle.DragHandle, obj3);
-  return metroImportAll(React3, obj);
+  const tmp = closure_9();
+  const tmp2 = useGameNameAndCoverImageDefault(gameId);
+  const tmp3 = GameCoverImageDefault;
+  const merged = Object.assign(tmp2);
+  items = [metroRequire(tmp3, obj2), ];
+  const obj3 = { gesture: handleGesture, children: metroRequire(View, obj4) };
+  obj4 = { style: tmp.dragHandle, children: metroRequire(DragHandle.DragHandle, { variant: "overlay", size: "sm", borderRadius: { topStart: 0, bottomStart: 0 } }) };
+  const GestureDetector = LegacyBaseButton.GestureDetector;
+  items[1] = metroRequire(GestureDetector, obj3);
+  return metroImportAll(metroImportDefault, obj);
 });
 const result = size.fileFinishedImporting("modules/user_profile/native/UserProfileWidgetGameCoverGridReorderActionSheet.tsx");
 
 export default function UserProfileWidgetGameCoverGridReorderActionSheet(widgetType) {
-  let c2;
   let closure_1;
+  let columns;
   let coverWidth;
   let id;
   let intl;
   let isMeasured;
-  let obj3;
+  let obj4;
   let onLayout;
   let ref;
-  let tmp7;
+  let tmp13;
   widgetType = widgetType.widgetType;
-  dependencyMap = undefined;
+  importDefault = undefined;
+  coverWidth = undefined;
+  const tmp2 = coverWidth;
   const returnFocusRef = widgetType.returnFocusRef;
-  const tmp = closure_9();
-  let obj = widgetType(504);
+  let obj = widgetType(coverWidth[10]);
   const items = [AuthenticationStore];
   const stateFromStores = obj.useStateFromStores(items, () => id.getId());
-  const tmp3 = useUserProfileWidgetsDefault(stateFromStores);
-  importDefault = tmp3;
-  const items1 = [tmp3, widgetType];
+  const tmp5 = require("useUserProfileWidgets")(stateFromStores);
+  const tmp4 = importDefault;
+  importDefault = tmp5;
+  const items1 = [tmp5, widgetType];
   const memo = react.useMemo(() => {
-    let uniqueWidgetGames;
+    let mapped;
     const found = closure_1.find((type) => {
-      const obj = widgetType(c2[13]);
+      const obj = widgetType(coverWidth[12]);
       const isGameWidgetResult = obj.isGameWidget(type) && type.type === closure_1_0;
       return isGameWidgetResult;
     });
     if (null != found) {
       let obj = WidgetUtils;
-      uniqueWidgetGames = obj.getUniqueWidgetGames(found);
+      const uniqueWidgetGames = obj.getUniqueWidgetGames(found);
+      mapped = uniqueWidgetGames.map((gameId) => gameId.gameId);
     } else {
-      uniqueWidgetGames = [];
+      mapped = [];
     }
-    return uniqueWidgetGames;
+    return mapped;
   }, items1);
-  const tmp4 = useGameCoverLayoutDefault();
-  ({ isMeasured, coverWidth: c2 } = tmp4);
-  ({ ref, onLayout } = tmp4);
-  const obj2 = { dismissAccessibilityLabel: intl.string(widgetType(1112).t.rnh54p), returnFocusRef, children: closure_7(tmp7, obj3) };
-  const tmp6 = UserProfileReorderActionSheetDefault;
-  intl = widgetType(1112).intl;
-  obj3 = { ref, onLayout, accessibilityRole: "list", style: tmp.grid, children: isMeasured };
-  tmp7 = closure_5;
+  const tmp7 = require("useGameCoverLayout")();
+  ({ isMeasured, coverWidth } = tmp7);
+  ({ ref, onLayout, columns } = tmp7);
+  const obj2 = widgetType(coverWidth[15]);
+  const animatedRef = obj2.useAnimatedRef();
+  const items2 = [widgetType];
+  const items3 = [coverWidth];
+  const callback = react.useCallback((arr) => {
+    const obj = WidgetUtils;
+    return obj.setGameOrderInWidget(widgetType, arr);
+  }, items2);
+  const callback1 = react.useCallback((gameId, handleGesture) => {
+    const obj = { gameId, coverWidth, handleGesture };
+    return metroRequire(closure_10, obj);
+  }, items3);
+  const obj3 = { dismissAccessibilityLabel: intl.string(widgetType(coverWidth[17]).t.rnh54p), returnFocusRef, scrollRef: animatedRef, children: closure_6(tmp13, obj4) };
+  const tmp12 = require("UserProfileReorderActionSheet");
+  intl = widgetType(coverWidth[17]).intl;
+  obj4 = { ref, onLayout, children: isMeasured };
+  tmp13 = View;
   if (isMeasured) {
-    isMeasured = memo.map((game) => {
-      const obj = { game, coverWidth };
-      return metroImportDefault(closure_10, obj, game.gameId);
-    });
+    const obj5 = { gameIds: memo, columns, itemWidth: coverWidth, itemHeight: coverWidth / widgetType(tmp2[19]).GAME_COVER_ASPECT_RATIO, gap: widgetType(tmp2[19]).GAME_COVER_GRID_GAP, scrollRef: animatedRef, onCommitOrder: callback, renderGame: callback1 };
+    const tmp4Result = tmp4(tmp2[18]);
+    isMeasured = tmp11(tmp4Result, obj5);
   }
-  return closure_7(tmp6, obj2);
+  return closure_6(tmp12, obj3);
 };

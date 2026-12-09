@@ -1,17 +1,17 @@
-// Module ID: 8984
-// Function ID: 8985
+// Module ID: 11177
+// Function ID: 11178
 // Name: WishlistRecord
-// Dependencies: [1406, 2142, 8985, 8986, 8987, 8988, 1071, 2]
+// Dependencies: [1408, 2144, 11178, 11179, 11180, 11181, 1071, 2]
 // Exports: getWishlistProductLines, getWishlistSkuIds, wishlistHasSkuId
 
-// Module 8984 (WishlistRecord)
+// Module 11177 (WishlistRecord)
 import Constants from "Constants" /* 1071 */;
-import Record from "Record" /* 1406 */;
-import ApplicationRecord from "ApplicationRecord" /* 2142 */;
-import BaseWishlistItemRecord from "BaseWishlistItemRecord" /* 8985 */;
-import CollectiblesWishlistItemRecord from "CollectiblesWishlistItemRecord" /* 8986 */;
-import PremiumWishlistItemRecord from "PremiumWishlistItemRecord" /* 8987 */;
-import SKUWishlistItemRecord from "SKUWishlistItemRecord" /* 8988 */;
+import Record from "Record" /* 1408 */;
+import ApplicationRecord from "ApplicationRecord" /* 2144 */;
+import BaseWishlistItemRecord from "BaseWishlistItemRecord" /* 11178 */;
+import CollectiblesWishlistItemRecord from "CollectiblesWishlistItemRecord" /* 11179 */;
+import PremiumWishlistItemRecord from "PremiumWishlistItemRecord" /* 11180 */;
+import SKUWishlistItemRecord from "SKUWishlistItemRecord" /* 11181 */;
 import size from "module_2" /* 2 */;
 
 let set, sku_product_line;

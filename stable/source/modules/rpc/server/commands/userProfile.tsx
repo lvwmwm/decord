@@ -1,17 +1,17 @@
-// Module ID: 15737
-// Function ID: 15738
+// Module ID: 15989
+// Function ID: 15990
 // Name: commands/userProfile
-// Dependencies: [5, 6354, 1071, 15713, 15685, 15738, 15739, 15692, 2]
+// Dependencies: [5, 5855, 1071, 15955, 15932, 15990, 15991, 15939, 2]
 
-// Module 15737 (commands/userProfile)
+// Module 15989 (commands/userProfile)
 import Constants from "Constants" /* 1071 */;
-import Constants2 from "Constants" /* 6354 */;
-import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 15685 */;
-import _asyncToGeneratorDefault from "_asyncToGenerator" /* 15713 */;
-import getFrameProfileContextDefault from "getFrameProfileContext" /* 15738 */;
-import userProfile from "userProfile" /* 15739 */;
+import Constants2 from "Constants" /* 5855 */;
+import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 15932 */;
+import _asyncToGeneratorDefault from "_asyncToGenerator" /* 15955 */;
+import getFrameProfileContextDefault from "getFrameProfileContext" /* 15990 */;
+import userProfile from "userProfile" /* 15991 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 15692 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 15939 */;
 import size from "module_2" /* 2 */;
 
 let c1, c3, c4, iframeId, userId;
@@ -37,7 +37,7 @@ let value = function _openUserProfileForSocket() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

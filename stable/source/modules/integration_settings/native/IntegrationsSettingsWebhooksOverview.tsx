@@ -1,31 +1,31 @@
-// Module ID: 18978
-// Function ID: 18979
+// Module ID: 19265
+// Function ID: 19266
 // Name: IntegrationsSettingsWebhooksOverview
-// Dependencies: [5, 19, 4762, 4843, 4784, 4845, 1386, 18979, 1071, 21, 4913, 575, 1500, 1412, 7045, 1186, 1112, 11, 4969, 504, 18980, 7711, 18981, 4974, 2187, 5504, 18983, 7348, 7709, 5929, 5487, 2]
+// Dependencies: [5, 19, 4950, 5031, 4972, 5033, 1388, 19266, 1071, 21, 5101, 575, 1502, 1414, 6202, 1187, 1112, 11, 5157, 504, 19267, 8148, 19268, 5162, 2189, 5692, 19270, 6198, 8146, 6173, 5675, 2]
 // Exports: default
 
-// Module 18978 (IntegrationsSettingsWebhooksOverview)
+// Module 19265 (IntegrationsSettingsWebhooksOverview)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import AvatarUtils from "AvatarUtils" /* 1412 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2187 */;
-import native from "native" /* 4974 */;
-import NavScrim from "NavScrim" /* 5487 */;
-import Stack_Stack from "Stack/Stack" /* 5929 */;
-import _mod7709 from "module_7709" /* 7709 */;
-import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 18980 */;
+import AvatarUtils from "AvatarUtils" /* 1414 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
+import native from "native" /* 5162 */;
+import NavScrim from "NavScrim" /* 5675 */;
+import Stack_Stack from "Stack/Stack" /* 6173 */;
+import _mod8146 from "module_8146" /* 8146 */;
+import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19267 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import GuildChannelStore_mod from "GuildChannelStore" /* 4843 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import PermissionStore from "PermissionStore" /* 4845 */;
-import UserStore from "UserStore" /* 1386 */;
-import WebhooksStore from "WebhooksStore" /* 18979 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import GuildChannelStore_mod from "GuildChannelStore" /* 5031 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import PermissionStore from "PermissionStore" /* 5033 */;
+import UserStore from "UserStore" /* 1388 */;
+import WebhooksStore from "WebhooksStore" /* 19266 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4, importDefault, navigation;
@@ -94,27 +94,29 @@ function WebhookItem(avatar) {
   }
   return tmp6(TableRow, obj2);
 }
-function ConnectedWebhookItem(arg0) {
-  let id;
-  let stateFromStores1;
-  ({ channelId: require, user: importDefault } = arg0);
-  const merged = Object.assign(arg0, Object.assign({ channelId: 0, user: 0 }));
-  const items = [UserStore];
-  const obj = get_initialized;
-  const stateFromStores = obj.useStateFromStores(items, () => {
-    importDefault = undefined;
-    const getUser = UserStore.getUser;
-    if (importDefault != null) {
-      importDefault = importDefault.id;
-    }
-    return getUser(importDefault);
-  });
-  const items1 = [ChannelStore];
-  const obj3 = { user: stateFromStores, channel: stateFromStores1 };
-  const obj2 = get_initialized;
-  stateFromStores1 = obj2.useStateFromStores(items1, () => ChannelStore.getChannel(require));
-  const merged1 = Object.assign(merged);
-  return closure_18(WebhookItem, obj3);
+class ConnectedWebhookItem {
+  constructor(arg0) {
+    let id;
+    let stateFromStores1;
+    ({ channelId: require, user: importDefault } = arg0);
+    const merged = Object.assign(arg0, Object.assign({ channelId: 0, user: 0 }));
+    const items = [UserStore];
+    const obj = get_initialized;
+    const stateFromStores = obj.useStateFromStores(items, () => {
+      importDefault = undefined;
+      const getUser = UserStore.getUser;
+      if (importDefault != null) {
+        importDefault = importDefault.id;
+      }
+      return getUser(importDefault);
+    });
+    const items1 = [ChannelStore];
+    const obj3 = { user: stateFromStores, channel: stateFromStores1 };
+    const obj2 = get_initialized;
+    stateFromStores1 = obj2.useStateFromStores(items1, () => ChannelStore.getChannel(require));
+    const merged1 = Object.assign(merged);
+    return closure_18(WebhookItem, obj3);
+  }
 }
 function CreateWebhookButton(guild) {
   let Icon;
@@ -157,7 +159,7 @@ function CreateWebhookButton(guild) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -203,7 +205,7 @@ function CreateWebhookButton(guild) {
           }
         }
         c4 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       } catch (tmp17) {
         c4 = 3;
         throw tmp17;
@@ -264,7 +266,7 @@ class WebhooksOverview extends PureComponent {
     }
     const helpText = self.getHelpText();
     const tmp2 = closure_20;
-    const children = [closure_18(webhookType(5504).Text, { variant: "body-sm/medium", color: "text-muted", children: helpText }), , ];
+    const children = [closure_18(webhookType(5692).Text, { variant: "body-sm/medium", color: "text-muted", children: helpText }), , ];
     let tmp4Result = webhookType === constants3.INCOMING;
     const tmp3 = closure_19;
     const tmp7 = constants3;
@@ -274,8 +276,8 @@ class WebhooksOverview extends PureComponent {
     }
     children[1] = tmp4Result;
     if (0 === found.length) {
-      const obj2 = { Illustration: webhookType(18983).WebhookEmpty, title: stringResult };
-      const EmptyState = tmp5(1186).EmptyState;
+      const obj2 = { Illustration: webhookType(19270).WebhookEmpty, title: stringResult };
+      const EmptyState = tmp5(1187).EmptyState;
       if (webhookType === tmp7.CHANNEL_FOLLOWER) {
         const intl2 = tmp5(1112).intl;
         stringResult = intl2.string(tmp5(1112).t.dkHRkE);
@@ -301,7 +303,7 @@ class WebhooksOverview extends PureComponent {
             return closure_1_18(ConnectedWebhookItem, obj, id);
           })
       };
-      const TableRowGroup = tmp5(7348).TableRowGroup;
+      const TableRowGroup = tmp5(6198).TableRowGroup;
       tmp4Result2 = tmp4(TableRowGroup, obj3);
     }
     children[2] = tmp4Result2;
@@ -314,7 +316,7 @@ class WebhooksOverview extends PureComponent {
     const tmp = closure_21(this.context);
     const obj = { children: items };
     const obj2 = { style: tmp.form, contentContainerStyle: this.props.contentContainerStyle, children: closure_18(Stack, obj3) };
-    const Form = _mod7709.Form;
+    const Form = _mod8146.Form;
     obj3 = { spacing: nativeDefault.space.PX_24, style: tmp.content, children: this.renderWebhooks() };
     Stack = Stack_Stack.Stack;
     items = [closure_18(Form, obj2), closure_18(NavScrim.NavScrim, {})];
@@ -402,3 +404,4 @@ export default function ConnectedWebhooksOverview(channelId) {
   }
   return tmp9;
 };
+export { ConnectedWebhookItem };

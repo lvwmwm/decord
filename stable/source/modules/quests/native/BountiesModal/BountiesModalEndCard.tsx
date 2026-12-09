@@ -1,20 +1,20 @@
-// Module ID: 16387
-// Function ID: 16388
+// Module ID: 16645
+// Function ID: 16646
 // Name: BountiesModalEndCard
-// Dependencies: [17, 21, 4913, 1653, 5123, 5126, 5468, 16376, 2]
+// Dependencies: [17, 21, 5101, 1655, 5311, 5314, 5656, 16634, 2]
 // Exports: default
 
-// Module 16387 (BountiesModalEndCard)
-import _mod1653 from "module_1653" /* 1653 */;
-import timing_timing from "timing/timing" /* 5123 */;
-import timingPresets from "timingPresets" /* 5126 */;
-import LinearGradientDefault from "LinearGradient" /* 5468 */;
+// Module 16645 (BountiesModalEndCard)
+import _mod1655 from "module_1655" /* 1655 */;
+import timing_timing from "timing/timing" /* 5311 */;
+import timingPresets from "timingPresets" /* 5314 */;
+import LinearGradientDefault from "LinearGradient" /* 5656 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
-const _modDef1653 = _mod1653;
+const _modDef1655 = _mod1655;
 let num;
 
 let c3;
@@ -48,7 +48,7 @@ export default function BountiesModalEndCard(visible) {
   visible = visible.visible;
   ({ bounty, sourceQuestContent } = visible);
   let tmp = closure_7();
-  _mod1653;
+  _mod1655;
   const items = [closure_8, timing_timing.withTiming, visible, timingPresets.timingStandard];
   let c0;
   let c1;
@@ -73,7 +73,7 @@ export default function BountiesModalEndCard(visible) {
     let obj = { style: items2, pointerEvents: "box-none", children: items3 };
     items2 = [tmp.container, tmp8];
     const obj2 = { style: tmp.backdropTint };
-    const View = _modDef1653.View;
+    const View = _modDef1655.View;
     items3 = [hasOwnProperty(React3, obj2), , ];
     const obj3 = { colors: ["rgba(0, 0, 0, 0.60)", "rgba(0, 0, 0, 1)"], locations: [0, 0.841], style: tmp.backdropGradient };
     items3[1] = hasOwnProperty(LinearGradientDefault, obj3);

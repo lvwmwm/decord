@@ -1,20 +1,20 @@
-// Module ID: 9319
-// Function ID: 9320
+// Module ID: 9369
+// Function ID: 9370
 // Name: SKUActionCreators
-// Dependencies: [5, 8925, 6674, 1071, 572, 6359, 1284, 4734, 9320, 8118, 6349, 6351, 4726, 6360, 6379, 1254, 2]
+// Dependencies: [5, 9370, 6418, 1071, 572, 5861, 1286, 4922, 9371, 6415, 5850, 5852, 4914, 5864, 5883, 1256, 2]
 // Exports: clearPurchaseError, fetchPublicSKU, fetchPublishedSKU, fetchSKU, fetchTestSKUsForApplication, grantChannelBranchEntitlement, orderSKU, previewPurchaseSku, purchaseSKU, resendPaymentVerificationEmail, showPurchaseConfirmationStep, updateSKUPaymentIsGift
 
-// Module 9319 (SKUActionCreators)
+// Module 9369 (SKUActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
-import BillingUtils from "BillingUtils" /* 4726 */;
-import StoreUtils from "StoreUtils" /* 6359 */;
-import PurchaseTokenUtils from "PurchaseTokenUtils" /* 6379 */;
-import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8118 */;
-import TestModeUtils from "TestModeUtils" /* 9320 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import BillingUtils from "BillingUtils" /* 4914 */;
+import StoreUtils from "StoreUtils" /* 5861 */;
+import PurchaseTokenUtils from "PurchaseTokenUtils" /* 5883 */;
+import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 6415 */;
+import TestModeUtils from "TestModeUtils" /* 9371 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import StorefrontPromotionOverrideStore from "StorefrontPromotionOverrideStore" /* 8925 */;
-import SKUStore from "SKUStore" /* 6674 */;
+import StorefrontPromotionOverrideStore from "StorefrontPromotionOverrideStore" /* 9370 */;
+import SKUStore from "SKUStore" /* 6418 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -38,7 +38,7 @@ let obj = function _fetchSKU() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -94,7 +94,7 @@ let obj = function _fetchSKU() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         } catch (tmp32) {
           closure_3 = tmp32;
           if (0 === c4) {
@@ -125,7 +125,7 @@ obj = function _fetchPublicSKU() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -181,7 +181,7 @@ obj = function _fetchPublicSKU() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         } catch (tmp32) {
           closure_3 = tmp32;
           if (0 === c4) {
@@ -215,7 +215,7 @@ obj = function _fetchPublishedSKU() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -308,7 +308,7 @@ obj = function _fetchPublishedSKU() {
             c7 = 0;
           }
           c9 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         } catch (tmp36) {
           closure_6 = tmp36;
           if (0 === c7) {
@@ -338,7 +338,7 @@ obj = function _fetchTestSKUsForApplication() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -363,7 +363,7 @@ obj = function _fetchTestSKUsForApplication() {
             body = undefined;
             c4 = 1;
             c5 = 1;
-            return { value: "Path", done: true };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === c4) {
           if (arg0 === 1) {
@@ -441,7 +441,7 @@ obj = function _previewPurchaseSku() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       let currency;
@@ -474,7 +474,7 @@ obj = function _previewPurchaseSku() {
             billingError = undefined;
             apply_wallet_balance = 1;
             previous_total = 1;
-            return { value: "Path", done: true };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === apply_wallet_balance) {
           if (arg0 === 1) {
@@ -572,7 +572,7 @@ obj = function _grantChannelBranchEntitlement() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -664,7 +664,7 @@ obj = function _orderSKU() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -776,7 +776,7 @@ obj = function _purchaseSKU() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -859,7 +859,7 @@ obj = function _purchaseSKU() {
                 return obj14;
               } else {
                 const obj19 = closure_136_0(closure_136_2[13]);
-                throw obj19.dispatchConfirmationError("payment id cannot be null on redirected confirmations.");
+                throw obj19.failBillingConfirmation("payment_confirmation", "payment id cannot be null on redirected confirmations.");
               }
             } else {
               let closure_5;
@@ -1026,7 +1026,7 @@ obj = function _resendPaymentVerificationEmail() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;

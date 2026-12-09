@@ -1,17 +1,17 @@
-// Module ID: 16248
-// Function ID: 16249
+// Module ID: 16507
+// Function ID: 16508
 // Name: FamilyCenterParentalControlsContentAndSocial
-// Dependencies: [19, 17, 1071, 8712, 21, 11942, 1112, 2187, 15997, 2]
+// Dependencies: [19, 17, 1071, 9614, 21, 12030, 1112, 2189, 16256, 2]
 // Exports: default
 
-// Module 16248 (FamilyCenterParentalControlsContentAndSocial)
+// Module 16507 (FamilyCenterParentalControlsContentAndSocial)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1112 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2187 */;
-import SettingsConstants from "SettingsConstants" /* 8712 */;
-import SettingBuilders from "SettingBuilders" /* 11942 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
+import SettingsConstants from "SettingsConstants" /* 9614 */;
+import SettingBuilders from "SettingBuilders" /* 12030 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

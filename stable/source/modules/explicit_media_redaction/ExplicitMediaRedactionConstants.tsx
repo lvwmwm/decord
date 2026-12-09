@@ -1,9 +1,9 @@
-// Module ID: 8227
-// Function ID: 8228
+// Module ID: 6846
+// Function ID: 6847
 // Name: ExplicitMediaRedactionConstants
 // Dependencies: [1093, 2]
 
-// Module 8227 (ExplicitMediaRedactionConstants)
+// Module 6846 (ExplicitMediaRedactionConstants)
 import MessageEmbedTypes from "MessageEmbedTypes" /* 1093 */;
 import size from "module_2" /* 2 */;
 

@@ -1,15 +1,15 @@
-// Module ID: 11910
-// Function ID: 11911
+// Module ID: 11995
+// Function ID: 11996
 // Name: GiftCodeStore
-// Dependencies: [9469, 502, 1071, 4757, 2168, 6347, 11911, 504, 572, 2]
+// Dependencies: [11203, 502, 1071, 4945, 2170, 5848, 11996, 504, 572, 2]
 
-// Module 11910 (GiftCodeStore)
+// Module 11995 (GiftCodeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import _modDef2168 from "module_2168" /* 2168 */;
-import GiftCodeUtils from "GiftCodeUtils" /* 6347 */;
-import GiftCodeActionCreatorsDefault from "GiftCodeActionCreators" /* 11911 */;
-import GiftCodeRecord from "GiftCodeRecord" /* 9469 */;
+import _modDef2170 from "module_2170" /* 2170 */;
+import GiftCodeUtils from "GiftCodeUtils" /* 5848 */;
+import GiftCodeActionCreatorsDefault from "GiftCodeActionCreators" /* 11996 */;
+import GiftCodeRecord from "GiftCodeRecord" /* 11203 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -22,7 +22,7 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 function updateGiftCode(giftCode) {
-  const f100861 = () => {
+  const f101614 = () => {
     let closure_0 = code;
     const value = map.get(code);
     const obj = map;
@@ -30,7 +30,7 @@ function updateGiftCode(giftCode) {
       if (null != value.expiresAt) {
         const expiresAt = value.expiresAt;
         const valueOfResult = expiresAt.valueOf();
-        const obj3 = _modDef2168();
+        const obj3 = _modDef2170();
         const diff = valueOfResult - obj3.valueOf();
         if (diff <= 0) {
           obj.delete(code);
@@ -38,7 +38,7 @@ function updateGiftCode(giftCode) {
           giftCodeStore.emitChange();
         } else if (null != closure_9[code]) {
           const _Math = Math;
-          closure_9[code].start(Math.min(metroRequire, diff), f100861);
+          closure_9[code].start(Math.min(metroRequire, diff), f101614);
         }
       }
     }
@@ -59,14 +59,14 @@ function updateGiftCode(giftCode) {
     if (null != fromServer.expiresAt) {
       const self = this;
       const self2 = this;
-      const timeout = new code(4757).Timeout();
+      const timeout = new code(4945).Timeout();
       closure_9[code] = timeout;
       const value2 = obj2.get(code);
       if (null != value2) {
         if (null != value2.expiresAt) {
           let expiresAt = value2.expiresAt;
           let valueOfResult = expiresAt.valueOf();
-          const obj4 = _modDef2168();
+          const obj4 = _modDef2170();
           let diff = valueOfResult - obj4.valueOf();
           if (diff <= 0) {
             map.delete(code);
@@ -76,7 +76,7 @@ function updateGiftCode(giftCode) {
             let obj3 = tmp11[code];
             if (null != obj3) {
               let _Math = Math;
-              obj3.start(Math.min(closure_6, diff), f100861);
+              obj3.start(Math.min(closure_6, diff), f101614);
             }
           }
         }

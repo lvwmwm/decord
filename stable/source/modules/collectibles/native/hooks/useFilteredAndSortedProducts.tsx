@@ -1,13 +1,13 @@
-// Module ID: 16400
-// Function ID: 16401
+// Module ID: 16660
+// Function ID: 16661
 // Name: useFilteredAndSortedProducts
-// Dependencies: [19, 1386, 1073, 16401, 16402, 16403, 504, 2173, 8086, 2]
+// Dependencies: [19, 1388, 1073, 16661, 16662, 16663, 504, 2175, 6380, 2]
 // Exports: useFilteredAndSortedProducts
 
-// Module 16400 (useFilteredAndSortedProducts)
+// Module 16660 (useFilteredAndSortedProducts)
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1386 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 let closure_5 = CollectiblesShopConstants.CollectiblesMobileShopScreen;

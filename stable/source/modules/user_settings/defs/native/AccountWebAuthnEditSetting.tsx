@@ -1,13 +1,13 @@
-// Module ID: 16106
-// Function ID: 16107
+// Module ID: 16365
+// Function ID: 16366
 // Name: AccountWebAuthnEditSetting
-// Dependencies: [8712, 1071, 11942, 1112, 16107, 2]
+// Dependencies: [9614, 1071, 12030, 1112, 16366, 2]
 
-// Module 16106 (AccountWebAuthnEditSetting)
+// Module 16365 (AccountWebAuthnEditSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import SettingsConstants from "SettingsConstants" /* 8712 */;
-import SettingBuilders from "SettingBuilders" /* 11942 */;
+import SettingsConstants from "SettingsConstants" /* 9614 */;
+import SettingBuilders from "SettingBuilders" /* 12030 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

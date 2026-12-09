@@ -1,11 +1,11 @@
-// Module ID: 19482
-// Function ID: 19483
+// Module ID: 19767
+// Function ID: 19768
 // Name: ConjureBackgroundFramesManager
-// Dependencies: [5, 7484, 5557, 15759, 2119, 2]
+// Dependencies: [5, 7533, 5745, 16013, 2121, 2]
 
-// Module 19482 (ConjureBackgroundFramesManager)
+// Module 19767 (ConjureBackgroundFramesManager)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7484 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -44,9 +44,9 @@ let actions = function _handleFrameLaunchStart() {
     } else {
       const result = value.closeBackgroundedConjureAppFrames(c0, c1);
     }
-    await "HermesInternal";
+    await "JSON";
     ({ applicationId: c0, frameId: c1, surface: c2 } = closure_0);
-    return "Path";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };

@@ -1,16 +1,16 @@
-// Module ID: 7491
-// Function ID: 7492
+// Module ID: 7541
+// Function ID: 7542
 // Name: usePromptHelpText
-// Dependencies: [4762, 4819, 4845, 4855, 1386, 1071, 1112, 504, 5529, 2]
+// Dependencies: [4950, 5007, 5033, 5043, 1388, 1071, 1112, 504, 5717, 2]
 // Exports: default, useCustomizeCommunityPromptHelpText
 
-// Module 7491 (usePromptHelpText)
+// Module 7541 (usePromptHelpText)
 import Constants from "Constants" /* 1071 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import GuildRoleStore from "GuildRoleStore" /* 4819 */;
-import PermissionStore from "PermissionStore" /* 4845 */;
-import RelationshipStore from "RelationshipStore" /* 4855 */;
-import UserStore from "UserStore" /* 1386 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import GuildRoleStore from "GuildRoleStore" /* 5007 */;
+import PermissionStore from "PermissionStore" /* 5033 */;
+import RelationshipStore from "RelationshipStore" /* 5043 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const Permissions = Constants.Permissions;

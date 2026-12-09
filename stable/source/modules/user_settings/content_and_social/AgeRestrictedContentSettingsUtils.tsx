@@ -1,16 +1,16 @@
-// Module ID: 10447
-// Function ID: 10448
+// Module ID: 7628
+// Function ID: 7629
 // Name: AgeRestrictedContentSettingsUtils
-// Dependencies: [1386, 4738, 6411, 10448, 5575, 6416, 2]
+// Dependencies: [1388, 4926, 6883, 7629, 5763, 6888, 2]
 // Exports: getViewNsfwCommandsOrDefault, getViewNsfwGuildsOrDefault, resolveNsfwTogglesWithDefaults, useViewNsfwCommandsOrDefault, useViewNsfwGuildsOrDefault
 
-// Module 10447 (AgeRestrictedContentSettingsUtils)
-import UserSettings from "UserSettings" /* 4738 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5575 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 6411 */;
-import AgeGatedFeature from "AgeGatedFeature" /* 6416 */;
-import useNSFWAllowed from "useNSFWAllowed" /* 10448 */;
-import UserStore from "UserStore" /* 1386 */;
+// Module 7628 (AgeRestrictedContentSettingsUtils)
+import UserSettings from "UserSettings" /* 4926 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5763 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 6883 */;
+import AgeGatedFeature from "AgeGatedFeature" /* 6888 */;
+import useNSFWAllowed from "useNSFWAllowed" /* 7629 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/content_and_social/AgeRestrictedContentSettingsUtils.tsx");

@@ -1,25 +1,25 @@
-// Module ID: 8459
-// Function ID: 8460
+// Module ID: 8172
+// Function ID: 8173
 // Name: ThreadActionCreators
-// Dependencies: [5, 4766, 502, 4762, 4845, 8460, 4847, 8513, 1071, 4769, 1284, 572, 5860, 1112, 5650, 8514, 8515, 8518, 8519, 8520, 1254, 4773, 2]
+// Dependencies: [5, 4954, 502, 4950, 5033, 8173, 5035, 8237, 1071, 4957, 1286, 572, 6104, 1112, 6071, 8238, 8239, 8244, 8246, 8247, 1256, 4961, 2]
 
-// Module 8459 (ThreadActionCreators)
+// Module 8172 (ThreadActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl11 from "intl" /* 1112 */;
-import GlobalUtils from "GlobalUtils" /* 1254 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
-import ChannelRecord from "ChannelRecord" /* 4766 */;
-import ChannelConstants from "ChannelConstants" /* 4769 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5650 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5860 */;
-import ArchivedThreadsStore2 from "ArchivedThreadsStore" /* 8460 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8514 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import ChannelRecord from "ChannelRecord" /* 4954 */;
+import ChannelConstants from "ChannelConstants" /* 4957 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6071 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 6104 */;
+import ArchivedThreadsStore2 from "ArchivedThreadsStore" /* 8173 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8238 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import PermissionStore from "PermissionStore" /* 4845 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 4847 */;
-import ThreadSummaryStore from "ThreadSummaryStore" /* 8513 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import PermissionStore from "PermissionStore" /* 5033 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5035 */;
+import ThreadSummaryStore from "ThreadSummaryStore" /* 8237 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -32,8 +32,8 @@ let closure_14;
 let closure_15;
 let map1;
 let tmp;
-const ApplicationCommandActionCreators = tmp(8515);
-const f93210 = (body) => {
+const ApplicationCommandActionCreators = tmp(8239);
+const f93200 = (body) => {
   const obj = DispatcherDefault;
   const obj2 = { type: "THREAD_UPDATE", channel: closure_4(body.body) };
   obj.dispatch(obj2);
@@ -56,7 +56,7 @@ function patchThread(id, body) {
   const patch = HTTP.patch;
   obj2 = require("HTTPUtils");
   const patchResult = patch(request);
-  return patchResult.then(f93210);
+  return patchResult.then(f93200);
 }
 function dispatchThreadMemberLocalUpdate(id, isJoining) {
   const obj = DispatcherDefault;
@@ -82,7 +82,7 @@ let obj = {
     const patch = HTTP.patch;
     obj3 = require("HTTPUtils");
     const patchResult = patch(request);
-    return patchResult.then(f93210);
+    return patchResult.then(f93200);
   },
   lockThread(channel) {
     let closure_0 = channel;
@@ -98,7 +98,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -157,7 +157,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -219,7 +219,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -383,7 +383,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -427,7 +427,7 @@ let obj = {
             return obj;
           }
           c0 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         } catch (tmp8) {
           c0 = 3;
           throw tmp8;
@@ -445,7 +445,7 @@ let obj = {
     const patch = HTTP.patch;
     obj3 = require("HTTPUtils");
     const patchResult = patch(request);
-    return patchResult.then(f93210);
+    return patchResult.then(f93200);
   },
   joinThread(channel, arg1) {
     let closure_0 = channel;
@@ -510,7 +510,7 @@ let obj = {
       if (closure_129_0.isForumPost()) {
         dispatchThreadMemberLocalUpdate(closure_129_0, false);
       }
-      await "HermesInternal";
+      await "JSON";
       return arg1;
     })();
   },
@@ -570,7 +570,7 @@ let obj = {
         intl4 = closure_0(_location[13]).intl;
         show2(obj7);
       }
-      await "HermesInternal";
+      await "JSON";
       return arg1;
     })();
   },
@@ -634,7 +634,7 @@ let obj = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -684,7 +684,7 @@ let obj = {
               c2 = 0;
             }
             c3 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } catch (tmp14) {
           if (0 === c2) {
@@ -758,7 +758,7 @@ let obj = {
       } else {
         c2 = 0;
       }
-      await "HermesInternal";
+      await "JSON";
       const obj17 = { type: "THREAD_UPDATE", channel: closure_128_0 };
       const obj6 = c1(c2[11]);
       obj6.dispatch(obj17);
@@ -797,7 +797,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -992,7 +992,7 @@ let obj = {
           flag = true;
         }
         obj2 = { ephemeral: flag };
-        tmp5Result = tmp5(1284);
+        tmp5Result = tmp5(1286);
         const postResult = post(request);
         const nextPromise = postResult.then(() => {
           const obj = DispatcherDefault;

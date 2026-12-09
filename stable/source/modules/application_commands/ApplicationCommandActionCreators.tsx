@@ -1,20 +1,20 @@
-// Module ID: 8515
-// Function ID: 8516
+// Module ID: 8239
+// Function ID: 8240
 // Name: ApplicationCommandActionCreators
-// Dependencies: [502, 8516, 1071, 38, 5565, 572, 1284, 8314, 11, 5973, 2]
+// Dependencies: [502, 8240, 1071, 38, 5753, 572, 1286, 8242, 11, 6458, 2]
 // Exports: fetchCommand, fetchCommands, fetchCommandsForApplication, performAutocomplete, setActiveCommand, setAppLauncherActiveCommand, setPreferredCommandId, updateApplicationGuildCommandPermissions, updateChannelState, updateOptionStates, updateOptionValidationStates, updateRegistry
 
-// Module 8515 (ApplicationCommandActionCreators)
+// Module 8239 (ApplicationCommandActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5565 */;
-import InteractionTypes from "InteractionTypes" /* 5973 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8314 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5753 */;
+import InteractionTypes from "InteractionTypes" /* 6458 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8242 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8516 */;
+import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8240 */;
 import size from "module_2" /* 2 */;
 
 const Endpoints = Constants.Endpoints;
@@ -75,10 +75,10 @@ export function updateChannelState(arg0) {
   const obj = DispatcherDefault;
   obj.dispatch({ type: "APPLICATION_COMMAND_UPDATE_CHANNEL_STATE", channelId, command, section, preferredCommandId, location: _location, changedOptionStates });
 }
-export function updateApplicationGuildCommandPermissions(arg0, arg1, arg2, permissions) {
+export function updateApplicationGuildCommandPermissions(c0, c4, c1, permissions) {
   let obj;
   const HTTP = HTTPUtils.HTTP;
-  const request = { body: obj, url: Endpoints.APPLICATION_BOT_GUILD_COMMAND_PERMISSIONS(arg0, arg1, arg2), rejectWithError: false };
+  const request = { body: obj, url: Endpoints.APPLICATION_BOT_GUILD_COMMAND_PERMISSIONS(c0, c4, c1), rejectWithError: false };
   obj = { permissions };
   return HTTP.put(request);
 }

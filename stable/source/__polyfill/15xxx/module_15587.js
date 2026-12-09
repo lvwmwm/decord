@@ -1,7 +1,14 @@
 // Module ID: 15587
 // Function ID: 15588
-// Dependencies: []
+// Dependencies: [15570]
 
 // Module 15587
+import _mod15570 from "module_15570" /* 15570 */;
 
-export default (arg0, value) => ({ enumerable: !(1 & arg0), configurable: !(2 & arg0), writable: !(4 & arg0), value });
+
+export default (arg0, arg1, arg2) => {
+  const obj = new _mod15570(arg0, arg2);
+  const tmp = new _mod15570(arg1, arg2);
+  const tmp2 = obj.compare(tmp) || obj.compareBuild(tmp);
+  return tmp2;
+};

@@ -1,21 +1,21 @@
-// Module ID: 13705
-// Function ID: 13706
+// Module ID: 13851
+// Function ID: 13852
 // Name: ChannelPrompt
-// Dependencies: [5, 32, 19, 17, 4843, 4784, 21, 4913, 5467, 504, 1500, 7095, 1112, 7737, 6349, 7017, 7322, 1412, 5504, 7219, 5511, 7251, 2]
+// Dependencies: [5, 32, 19, 17, 5031, 4972, 21, 5101, 5655, 504, 1502, 7249, 1112, 7905, 5850, 7538, 7110, 1414, 5692, 7331, 5699, 7362, 2]
 // Exports: default
 
-// Module 13705 (ChannelPrompt)
+// Module 13851 (ChannelPrompt)
 import intl5 from "intl" /* 1112 */;
-import NavigatorConstants from "NavigatorConstants" /* 5467 */;
-import NavigatorHeader from "NavigatorHeader" /* 7095 */;
+import NavigatorConstants from "NavigatorConstants" /* 5655 */;
+import NavigatorHeader from "NavigatorHeader" /* 7249 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildChannelStore from "GuildChannelStore" /* 4843 */;
-import GuildStore from "GuildStore" /* 4784 */;
+import GuildChannelStore from "GuildChannelStore" /* 5031 */;
+import GuildStore from "GuildStore" /* 4972 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, navigation;
@@ -114,7 +114,7 @@ export default function ChannelPrompt(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -170,7 +170,7 @@ export default function ChannelPrompt(guildId) {
           }
           closure_129_6(false);
           c5 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } catch (tmp28) {
         hasSkip = tmp28;

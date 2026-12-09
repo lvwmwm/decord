@@ -1,20 +1,20 @@
-// Module ID: 20157
-// Function ID: 20158
+// Module ID: 20482
+// Function ID: 20483
 // Name: SafetyFlowsUtils
-// Dependencies: [5, 19, 1386, 20151, 20153, 6429, 20152, 5595, 1112, 3120, 1500, 20156, 2]
+// Dependencies: [5, 19, 1388, 20476, 20478, 6188, 20477, 5783, 1112, 3195, 1502, 20481, 2]
 // Exports: getScreensForTaskType, useOnTaskComplete
 
-// Module 20157 (SafetyFlowsUtils)
+// Module 20482 (SafetyFlowsUtils)
 import intl2 from "intl" /* 1112 */;
-import _modDef3120 from "module_3120" /* 3120 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5595 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6429 */;
-import types from "types" /* 20151 */;
-import constants from "constants" /* 20152 */;
-import SafetyFlowsActionCreators from "SafetyFlowsActionCreators" /* 20153 */;
+import _modDef3195 from "module_3195" /* 3195 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5783 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
+import types from "types" /* 20476 */;
+import constants from "constants" /* 20477 */;
+import SafetyFlowsActionCreators from "SafetyFlowsActionCreators" /* 20478 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1386 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 let c2, closure_1, closure_2, data, navigation;
@@ -36,7 +36,7 @@ let obj = function _fetchAndUpdateTask() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -85,7 +85,7 @@ function navigateToScreenForTask(arr, task_type) {
   if (null == task_type) {
     obj = ModalActionCreatorsDefault;
     obj.popWithKey(constants.SAFETY_FLOWS_MODAL_KEY);
-    const obj2 = { text: intl.string(_modDef3120["/fHz9S"]), variant: "success" };
+    const obj2 = { text: intl.string(_modDef3195["/fHz9S"]), variant: "success" };
     const open = ToastActionCreatorsDefault.open;
     ToastActionCreatorsDefault;
     intl = intl2.intl;
@@ -165,7 +165,7 @@ export function useOnTaskComplete() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -211,7 +211,7 @@ export function useOnTaskComplete() {
             data = value;
             closure_2_8(data, data);
             c4 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } catch (tmp14) {
           c4 = 3;

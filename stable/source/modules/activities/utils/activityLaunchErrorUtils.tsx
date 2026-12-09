@@ -1,22 +1,22 @@
-// Module ID: 10632
-// Function ID: 10633
+// Module ID: 10061
+// Function ID: 10062
 // Name: activityLaunchErrorUtils
-// Dependencies: [5, 19, 10633, 5556, 1071, 21, 1112, 6950, 4738, 10634, 5972, 10635, 6425, 2187, 10637, 2]
+// Dependencies: [5, 19, 10062, 5744, 1071, 21, 1112, 7742, 4926, 10063, 6457, 8886, 6897, 2189, 10064, 2]
 // Exports: getActivityLaunchErrorInfo
 
-// Module 10632 (activityLaunchErrorUtils)
+// Module 10061 (activityLaunchErrorUtils)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl12 from "intl" /* 1112 */;
-import UserSettings from "UserSettings" /* 4738 */;
-import DeveloperActivityShelfStore2 from "DeveloperActivityShelfStore" /* 5556 */;
-import InteractionCallbackErrorDefault from "InteractionCallbackError" /* 5972 */;
-import EmbeddedActivityClientErrorDefault from "EmbeddedActivityClientError" /* 6950 */;
-import fetchDeveloperApplications from "fetchDeveloperApplications" /* 10634 */;
-import InteractionUtils from "InteractionUtils" /* 10635 */;
+import UserSettings from "UserSettings" /* 4926 */;
+import DeveloperActivityShelfStore2 from "DeveloperActivityShelfStore" /* 5744 */;
+import InteractionCallbackErrorDefault from "InteractionCallbackError" /* 6457 */;
+import EmbeddedActivityClientErrorDefault from "EmbeddedActivityClientError" /* 7742 */;
+import InteractionUtils from "InteractionUtils" /* 8886 */;
+import fetchDeveloperApplications from "fetchDeveloperApplications" /* 10063 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import LocationMetadataStore from "LocationMetadataStore" /* 10633 */;
+import LocationMetadataStore from "LocationMetadataStore" /* 10062 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, fetchState;
@@ -43,7 +43,7 @@ let obj = function _getActivityLaunchErrorInfo() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

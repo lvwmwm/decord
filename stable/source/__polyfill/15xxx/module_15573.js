@@ -1,14 +1,26 @@
 // Module ID: 15573
 // Function ID: 15574
-// Dependencies: [15557, 15574]
+// Dependencies: []
 
 // Module 15573
-import _mod15557 from "module_15557" /* 15557 */;
-import _mod15574 from "module_15574" /* 15574 */;
+if (typeof process === "object") {
+  const _process3 = process;
+  if (process.env) {
+    const _process = process;
+    if (process.env.NODE_DEBUG) {
+      let fn;
+      const _process2 = process;
+      const obj = /\bsemver\b/i;
+      if (obj.test(process.env.NODE_DEBUG)) {
+        fn = () => {
+          const items = ["SEMVER", ...HermesBuiltin.copyRestArgs()];
+          return console.error.apply(items);
+        };
+      }
+      module.exports = fn;
+    }
+  }
+}
+fn = () => {
 
-let closure_2 = _mod15557({}.hasOwnProperty);
-const tmp = Object.hasOwn || (function hasOwn(arg0, arg1) {
-  return closure_2(_mod15574(arg0), arg1);
-});
-
-export default tmp;
+};

@@ -1,9 +1,9 @@
-// Module ID: 10060
-// Function ID: 10061
+// Module ID: 9001
+// Function ID: 9002
 // Name: ForwardConstants
 // Dependencies: [2]
 
-// Module 10060 (ForwardConstants)
+// Module 9001 (ForwardConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/forwarding/ForwardConstants.tsx");

@@ -1,11 +1,11 @@
-// Module ID: 4948
-// Function ID: 4949
+// Module ID: 5136
+// Function ID: 5137
 // Name: GuildJoinRequestUtils
-// Dependencies: [4949, 2]
+// Dependencies: [5137, 2]
 // Exports: isActionedAndNotAcked, isActionedApplicationStatus, isApprovedAndAcked, isSubmittedApplicationStatus
 
-// Module 4948 (GuildJoinRequestUtils)
-import MemberVerificationTypes from "MemberVerificationTypes" /* 4949 */;
+// Module 5136 (GuildJoinRequestUtils)
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5137 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_member_verification/GuildJoinRequestUtils.tsx");

@@ -1,14 +1,14 @@
-// Module ID: 15140
-// Function ID: 15141
+// Module ID: 15388
+// Function ID: 15389
 // Name: GuildTagActionCreators
-// Dependencies: [5, 1386, 1071, 1284, 572, 2]
+// Dependencies: [5, 1388, 1071, 1286, 572, 2]
 // Exports: adoptGuildIdentity
 
-// Module 15140 (GuildTagActionCreators)
+// Module 15388 (GuildTagActionCreators)
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserStore from "UserStore" /* 1386 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 let closure_2, closure_3;
@@ -31,7 +31,7 @@ let obj = function _adoptGuildIdentity() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

@@ -1,20 +1,20 @@
-// Module ID: 10130
-// Function ID: 10131
+// Module ID: 11633
+// Function ID: 11634
 // Name: GuildIconWithChannelType
-// Dependencies: [19, 17, 21, 7322, 4913, 575, 7636, 10131, 9023, 1186, 2]
+// Dependencies: [19, 17, 21, 7110, 5101, 575, 7154, 11634, 9479, 1187, 2]
 // Exports: GuildIconWithChannelType
 
-// Module 10130 (GuildIconWithChannelType)
+// Module 11633 (GuildIconWithChannelType)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import GuildIcon from "GuildIcon" /* 7322 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 7636 */;
-import ClipView from "ClipView" /* 9023 */;
-import Pile2 from "Pile" /* 10131 */;
+import native from "native" /* 1187 */;
+import GuildIcon from "GuildIcon" /* 7110 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 7154 */;
+import ClipView from "ClipView" /* 9479 */;
+import Pile2 from "Pile" /* 11634 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;

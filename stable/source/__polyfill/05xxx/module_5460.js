@@ -1,52 +1,22 @@
 // Module ID: 5460
 // Function ID: 5461
-// Dependencies: [19, 21, 5150, 5173]
+// Dependencies: [5432, 5449, 5423]
+// Exports: useManualGesture
 
 // Module 5460
-import Fragment from "Fragment" /* 21 */;
-import _mod5150 from "module_5150" /* 5150 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5173 */;
-import react_mod from "react" /* 19 */;
+import ComposedGestureName from "ComposedGestureName" /* 5423 */;
+import _mod5432 from "module_5432" /* 5432 */;
+import _mod5449 from "module_5449" /* 5449 */;
 
-let onFocus;
+let closure_2 = {};
 
-let c2;
-let c3;
-let forwardRef;
-let memo;
-let react = react_mod;
-({ useCallback: c2, useEffect: c3 } = react);
-({ memo, forwardRef } = react);
-react = react_mod;
-const jsx = Fragment.jsx;
-const memoResult = memo(forwardRef((onFocus, ref) => {
-  onFocus = onFocus.onFocus;
-  const onBlur = onFocus.onBlur;
-  const merged = Object.assign(onFocus, Object.assign({ onFocus: 0, onBlur: 0 }));
-  const obj = _mod5150;
-  const shouldHandleKeyboardEvents = obj.useBottomSheetInternal().shouldHandleKeyboardEvents;
-  const items = [onFocus, shouldHandleKeyboardEvents];
-  const items1 = [onBlur, shouldHandleKeyboardEvents];
-  const items2 = [shouldHandleKeyboardEvents];
-  const tmp2 = React2((arg0) => {
-    shouldHandleKeyboardEvents.value = true;
-    if (onFocus) {
-      tmp(arg0);
-    }
-  }, items);
-  const tmp3 = React2((arg0) => {
-    shouldHandleKeyboardEvents.value = false;
-    if (onBlur) {
-      tmp(arg0);
-    }
-  }, items1);
-  _false(() => () => {
-    shouldHandleKeyboardEvents.value = false;
-  }, items2);
-  const TextInput = LegacyBaseButton.TextInput;
-  const merged1 = Object.assign(merged);
-  return <TextInput ref={arg1} onFocus={tmp2} onBlur={tmp3} />;
-}));
-memoResult.displayName = "BottomSheetTextInput";
-
-export default memoResult;
+export function useManualGesture(gestureHandlerProps) {
+  let tmp = gestureHandlerProps;
+  if (gestureHandlerProps === undefined) {
+    tmp = closure_2;
+  }
+  const obj = _mod5432;
+  const clonedAndRemappedConfig = obj.useClonedAndRemappedConfig(tmp);
+  const obj2 = _mod5449;
+  return obj2.useGesture(ComposedGestureName.SingleGestureName.Manual, clonedAndRemappedConfig);
+}

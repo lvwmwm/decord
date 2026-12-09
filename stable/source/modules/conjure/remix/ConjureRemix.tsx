@@ -1,42 +1,41 @@
-// Module ID: 12295
-// Function ID: 12296
+// Module ID: 11512
+// Function ID: 11513
 // Name: ConjureRemix
-// Dependencies: [5, 4784, 6967, 6622, 6865, 572, 1112, 4190, 6940, 12296, 8447, 6933, 2]
-// Exports: createConjureRemix, isValidCopyName
+// Dependencies: [5, 4972, 7751, 6993, 7660, 572, 1112, 4284, 7732, 11513, 10130, 7725, 2]
+// Exports: conjureCopyChangesType, createConjureRemix, isConjureRemixCreating, isValidCopyName
 
-// Module 12295 (ConjureRemix)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 6622 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 6933 */;
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 6940 */;
-import conjureRemixConnection from "conjureRemixConnection" /* 12296 */;
+// Module 11512 (ConjureRemix)
+import _modDef4284 from "module_4284" /* 4284 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 6993 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7725 */;
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7732 */;
+import conjureRemixConnection from "conjureRemixConnection" /* 11513 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore_mod from "GuildStore" /* 4784 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 6967 */;
+import GuildStore_mod from "GuildStore" /* 4972 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7751 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
-const require = globalThis.__r;
-let _require, c7, dependencyMap;
+let c7;
 
 let hasOwnProperty;
 let metroRequire;
-function startRemix(id, guildId, arg2, arg3, share_ticket) {
+function startRemix(id, guildId, arg2, arg3) {
   let c4;
-  let closure_2;
   let copy;
   let name;
   let obj4;
-  const f127844 = () => "rejected";
-  _require = guildId;
+  let shareTicket;
+  const f128685 = () => "rejected";
   ({ name, copy } = arg2);
-  dependencyMap = arg3;
+  ({ preloadPreview: importDefault, shareTicket, onReserved: dependencyMap } = arg3);
   GuildStore = undefined;
   let closure_5;
   let closure_6;
   map = undefined;
   let c8;
   let c9;
-  let c11;
+  let closure_11;
   let nonce;
   let promise;
   function accept(comma) {
@@ -44,14 +43,13 @@ function startRemix(id, guildId, arg2, arg3, share_ticket) {
     if (metroRequire == null) {
       const obj = conjureRemixConnection;
       const acceptRemixResult = obj.acceptRemix(c4, comma, copy);
-      metroRequire = acceptRemixResult.catch(f127844);
+      metroRequire = acceptRemixResult.catch(f128685);
     }
     return metroRequire;
   }
   let value = function _open() {
     const obj = _asyncToGenerator(async (arg0, value) => {
       let deleteProjectResult;
-      let tmp9;
       if (c3 === 2) {
         c3 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
@@ -62,7 +60,7 @@ function startRemix(id, guildId, arg2, arg3, share_ticket) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -125,7 +123,7 @@ function startRemix(id, guildId, arg2, arg3, share_ticket) {
                 value = obj11;
               } else if ("rejected" === closure_1) {
                 if (closure_129_5 != null) {
-                  tmp12();
+                  tmp10();
                 }
                 closure_1_5(v0.id);
                 const obj4 = v0(c2[11]);
@@ -140,11 +138,7 @@ function startRemix(id, guildId, arg2, arg3, share_ticket) {
                 deleteProjectResult = obj4.deleteProject(v0.id);
                 return obj12;
               } else {
-                const obj13 = { ok: true, projectId: v0.id, guildId: tmp9 };
-                tmp9 = null;
-                if (closure_129_11) {
-                  tmp9 = closure_129_0;
-                }
+                const obj13 = { ok: true, projectId: v0.id, guildId };
                 value = obj13;
               }
               c3 = 3;
@@ -161,24 +155,24 @@ function startRemix(id, guildId, arg2, arg3, share_ticket) {
           } else {
             value = { ok: false, message, kept: false };
           }
-        } catch (tmp35) {
+        } catch (tmp33) {
           c3 = 3;
-          throw tmp35;
+          throw tmp33;
         }
       }
     });
     return obj(...arguments);
   };
-  let tmp = _require;
-  let tmp2 = dependencyMap;
-  const intl = require("intl").intl;
-  let closure_3 = intl.string(copy(4190).Cn8H0Y);
-  const tmp3 = require("ConjureWorkerTickets");
+  let tmp = copy;
+  const tmp2 = dependencyMap;
+  const intl = copy(1112).intl;
+  let closure_3 = intl.string(_modDef4284.Cn8H0Y);
+  let tmp3 = copy(7732);
   let tmp4;
   const mintRemixTicket = tmp3.mintRemixTicket;
   id = id.id;
-  if (null != share_ticket) {
-    value = { share_ticket };
+  if (null != shareTicket) {
+    value = { share_ticket: shareTicket };
     tmp4 = value;
   }
   const mintRemixTicketResult = mintRemixTicket(id, tmp4);
@@ -190,63 +184,77 @@ function startRemix(id, guildId, arg2, arg3, share_ticket) {
   map = null;
   c8 = false;
   c9 = false;
-  const guild = GuildStore.getGuild(guildId);
-  let result = "guild" === id.install_scope && null != guild;
-  if (result) {
-    const tmpResult = tmp(6865);
-    result = tmpResult.canStartConjureProject(guild, "ConjureRemix");
+  let tmp6 = null;
+  if (null != guildId) {
+    let tmp7 = GuildStore;
+    const guild = GuildStore.getGuild(guildId);
+    let tmp9 = null;
+    if (null != guild) {
+      tmp9 = null;
+      const tmpResult = tmp(7660);
+      if (tmpResult.canStartConjureProject(guild, "ConjureRemix")) {
+        tmp9 = guildId;
+      }
+    }
+    tmp6 = tmp9;
   }
-  c11 = result;
-  const tmpResult3 = tmp(8447);
+  closure_11 = tmp6;
+  const tmpResult3 = tmp(10130);
   nonce = tmpResult3.createNonce();
-  const result1 = map.set(nonce, (id, ws_ticket) => {
+  let result = map.set(nonce, (id, ws_ticket) => {
     map.delete(nonce);
     c7 = id;
+    set.add(id);
     const obj = ConjureWorkerTickets;
     const result = obj.rememberCreatedProjectTicket(id, ws_ticket);
     metroRequire(id);
     if (metroRequire == null) {
-      const tmp2Result = conjureRemixConnection;
-      const acceptRemixResult = tmp2Result.acceptRemix(c4, id, copy);
-      metroRequire = acceptRemixResult.catch(f127844);
+      const tmp3Result = conjureRemixConnection;
+      const acceptRemixResult = tmp3Result.acceptRemix(c4, id, copy);
+      metroRequire = acceptRemixResult.catch(f128685);
+    }
+    if (dependencyMap != null) {
+      tmp9(id, guildId);
     }
   });
-  let obj2 = { name, remix_source_project_id: id.id, remix_share_ticket: share_ticket, nonce };
-  const createRemix = tmp(6933).createRemix;
-  tmp(6933);
-  if (result) {
-    let obj3 = { guild_id: guildId };
+  let obj2 = { name, remix_source_project_id: id.id, remix_share_ticket: shareTicket, nonce };
+  const createRemix = tmp(7725).createRemix;
+  tmp(7725);
+  if (null != tmp6) {
+    let obj3 = { guild_id: tmp6 };
     obj4 = obj3;
   } else {
     obj4 = {};
   }
   const merged = Object.assign(obj4);
   const remix = createRemix(obj2);
-  promise = remix.then((remix_preview) => {
+  promise = remix.then((id) => {
     map.delete(nonce);
-    if (null != remix_preview.remix_preview) {
+    set.delete(id.id);
+    if (null != id.remix_preview) {
       const obj = ConjureActionCreators;
-      obj.applyRemixPreview(remix_preview.id, remix_preview.remix_preview);
-      const tmp5 = c9;
-      if (!tmp5) {
-        let tmp6;
-        if (closure_2 != null) {
-          tmp6 = closure_2(remix_preview);
+      obj.applyRemixPreview(id.id, id.remix_preview);
+      const tmp6 = c9;
+      if (!tmp6) {
+        let tmp7;
+        if (importDefault != null) {
+          tmp7 = importDefault(id);
         }
-        closure_5 = tmp6;
+        closure_5 = tmp7;
       }
     }
-    const id = remix_preview.id;
+    id = id.id;
     metroRequire(id);
     if (metroRequire == null) {
       const obj2 = conjureRemixConnection;
       const acceptRemixResult = obj2.acceptRemix(c4, id, copy);
-      metroRequire = acceptRemixResult.catch(f127844);
+      metroRequire = acceptRemixResult.catch(f128685);
     }
-    return remix_preview;
+    return id;
   }, () => {
     map.delete(nonce);
     if (null != c7) {
+      set.delete(c7);
       hasOwnProperty(c7);
     }
     return null;
@@ -278,6 +286,7 @@ function startRemix(id, guildId, arg2, arg3, share_ticket) {
 let GuildStore = GuildStore_mod;
 ({ closeConnection: hasOwnProperty, ensureConnection: metroRequire } = ConjureConnectionStore);
 let map = new Map();
+const set = new Set();
 const subscription = Dispatcher.subscribe("CONJURE_PROJECT_CREATE_PROGRESS", (nonce) => {
   let projectId;
   let wsTicket;
@@ -292,18 +301,25 @@ let result = size.fileFinishedImporting("modules/conjure/remix/ConjureRemix.tsx"
 export function isValidCopyName(str) {
   return str.trim().length >= ConjureProjectTypes.MIN_PROJECT_NAME_LENGTH;
 }
+export function conjureCopyChangesType(install_scope, id) {
+  return "guild" === install_scope.install_scope !== (null != id);
+}
+export function isConjureRemixCreating(projectId) {
+  return set.has(projectId);
+}
 export function createConjureRemix(project, arg1, shareTicket) {
   let closure_0 = project;
   let closure_1 = arg1;
   let closure_2 = shareTicket;
   let obj = function _confirm() {
-    obj = _asyncToGenerator(async (arg0, value) => {
+    obj = _asyncToGenerator(async (arg0, value, arg2) => {
       let c1;
       let c2;
       let closure_0 = arg0;
       closure_1 = value;
-      if (c7 === 2) {
-        c7 = 3;
+      let closure_2 = arg2;
+      if (c8 === 2) {
+        c8 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
       } else if (tmp3 === 3) {
         if (arg0 === 1) {
@@ -312,102 +328,104 @@ export function createConjureRemix(project, arg1, shareTicket) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
-        let c5;
+        let c6;
         let copy;
         try {
+          let onReserved;
           let name;
-          c7 = 2;
-          if (0 === c6) {
+          c8 = 2;
+          if (0 === c7) {
             if (arg0 === 1) {
-              c7 = 3;
+              c8 = 3;
               throw value;
             } else if (arg0 === 2) {
-              c7 = 3;
+              c8 = 3;
               const obj4 = { value, done: true };
               return obj4;
             } else {
-              let closure_2 = tmp4;
               c1 = undefined;
               c2 = undefined;
               ({ name: c1, copy: c2 } = closure_1);
+              onReserved = closure_2;
               name = undefined;
               copy = undefined;
               value = undefined;
-              c6 = 1;
               c7 = 1;
-              return { value: "Path", done: true };
+              c8 = 1;
+              return { value: "formatToPlainString", done: true };
             }
-          } else if (1 === c6) {
+          } else if (1 === c7) {
             if (arg0 === 1) {
-              c7 = 3;
+              c8 = 3;
               throw value;
             } else if (arg0 === 2) {
-              c7 = 3;
+              c8 = 3;
               const obj5 = { value, done: true };
               return obj5;
             } else {
-              const tmp55 = c4;
-              if (tmp55) {
-                c7 = 3;
+              const tmp58 = c4;
+              if (tmp58) {
+                c8 = 3;
                 return { value: null, done: true };
               } else {
                 c4 = true;
                 name = c1.trim();
                 copy = true === c2;
-                c5 = 1;
+                c6 = 1;
                 let guildId;
-                if (name != null) {
-                  guildId = name.guildId;
+                if (onReserved != null) {
+                  guildId = onReserved.guildId;
                 }
-                const tmp23 = guildId === closure_0 && name.name === name && name.copy === copy;
+                const tmp23 = guildId === closure_0 && onReserved.name === name && onReserved.copy === copy;
                 if (!tmp23) {
-                  const obj3 = name;
-                  if (name != null) {
+                  const obj3 = onReserved;
+                  if (onReserved != null) {
                     obj3.abandon();
                   }
                   const obj6 = { name, copy };
-                  name = closure_1_8(closure_131_0, closure_0, obj6, closure_131_1, closure_131_2);
+                  const obj7 = { preloadPreview, shareTicket, onReserved };
+                  onReserved = closure_1_9(closure_132_0, closure_0, obj6, obj7);
                 }
-                c6 = 3;
-                c7 = 1;
-                const obj7 = { value: name.open(), done: false };
-                return obj7;
+                c7 = 3;
+                c8 = 1;
+                const obj8 = { value: onReserved.open(), done: false };
+                return obj8;
               }
             }
-          } else if (2 === c6) {
-            c5 = 0;
+          } else if (2 === c7) {
+            c6 = 0;
             c4 = false;
             throw copy;
           } else if (arg0 === 1) {
-            c7 = 3;
+            c8 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c5 = 0;
+            c6 = 0;
             c4 = false;
-            c7 = 3;
-            const obj8 = { value, done: true };
-            return obj8;
+            c8 = 3;
+            const obj9 = { value, done: true };
+            return obj9;
           } else {
             const kept = value.ok || value.kept;
             if (!kept) {
-              name = null;
+              onReserved = null;
             }
-            c5 = 0;
+            c6 = 0;
             c4 = false;
-            c7 = 3;
+            c8 = 3;
             obj = { value, done: true };
             return obj;
           }
-        } catch (tmp47) {
-          copy = tmp47;
-          if (0 === c5) {
-            c7 = 3;
-            throw tmp47;
+        } catch (tmp50) {
+          copy = tmp50;
+          if (0 === c6) {
+            c8 = 3;
+            throw tmp50;
           } else {
-            c6 = 2;
+            c7 = 2;
           }
         }
       }
@@ -417,7 +435,7 @@ export function createConjureRemix(project, arg1, shareTicket) {
   let c3 = null;
   let c4 = false;
   obj = {
-    confirm(arg0, arg1) {
+    confirm(arg0, arg1, arg2) {
       return obj(...arguments);
     },
     dismiss() {

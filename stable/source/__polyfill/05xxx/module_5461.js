@@ -1,10 +1,22 @@
 // Module ID: 5461
 // Function ID: 5462
-// Dependencies: [5462]
+// Dependencies: [5432, 5449, 5423]
+// Exports: useNativeGesture
 
 // Module 5461
-import BottomSheetBackdrop from "BottomSheetBackdrop" /* 5462 */;
+import ComposedGestureName from "ComposedGestureName" /* 5423 */;
+import _mod5432 from "module_5432" /* 5432 */;
+import _mod5449 from "module_5449" /* 5449 */;
 
-const BottomSheetBackdrop_export = BottomSheetBackdrop.BottomSheetBackdrop;
+let closure_2 = {};
 
-export { BottomSheetBackdrop_export as BottomSheetBackdrop };
+export function useNativeGesture(gestureHandlerProps) {
+  let tmp = gestureHandlerProps;
+  if (gestureHandlerProps === undefined) {
+    tmp = closure_2;
+  }
+  const obj = _mod5432;
+  const clonedAndRemappedConfig = obj.useClonedAndRemappedConfig(tmp);
+  const obj2 = _mod5449;
+  return obj2.useGesture(ComposedGestureName.SingleGestureName.Native, clonedAndRemappedConfig);
+}

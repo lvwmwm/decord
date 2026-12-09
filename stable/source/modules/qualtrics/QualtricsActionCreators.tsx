@@ -1,18 +1,18 @@
-// Module ID: 6483
-// Function ID: 6484
+// Module ID: 7913
+// Function ID: 7914
 // Name: QualtricsActionCreators
-// Dependencies: [32, 5, 6484, 6486, 6487, 6488, 1071, 1284, 572, 1241, 6489, 2]
+// Dependencies: [32, 5, 7914, 7916, 7917, 7918, 1071, 1286, 572, 1243, 7919, 2]
 // Exports: fetchSurveyDetails, fireSurveyAction, submitSurveyResponse
 
-// Module 6483 (QualtricsActionCreators)
+// Module 7913 (QualtricsActionCreators)
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
-import QualtricsResponseStore from "QualtricsResponseStore" /* 6486 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import QualtricsResponseStore from "QualtricsResponseStore" /* 7916 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SurveyStore from "SurveyStore" /* 6484 */;
-import QualtricsStore from "QualtricsStore" /* 6487 */;
-import QualtricsConstants from "QualtricsConstants" /* 6488 */;
+import SurveyStore from "SurveyStore" /* 7914 */;
+import QualtricsStore from "QualtricsStore" /* 7917 */;
+import QualtricsConstants from "QualtricsConstants" /* 7918 */;
 import size from "module_2" /* 2 */;
 
 let closure_1, closure_2, closure_3, closure_4, closure_5, force_survey_id, state;
@@ -37,7 +37,7 @@ let obj = function _fetchSurveyDetails() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -213,7 +213,7 @@ obj = function _submitSurveyResponse() {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -354,7 +354,7 @@ obj = function _fireSurveyAction() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -413,7 +413,7 @@ obj = function _fireSurveyAction() {
             c5 = 0;
           }
           c7 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         } catch (tmp15) {
           if (0 === c5) {
             c7 = 3;

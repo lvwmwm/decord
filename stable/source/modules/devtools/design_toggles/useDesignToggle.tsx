@@ -1,11 +1,11 @@
-// Module ID: 7097
-// Function ID: 7098
+// Module ID: 7251
+// Function ID: 7252
 // Name: useDesignToggle
-// Dependencies: [7098, 504, 2]
+// Dependencies: [7252, 504, 2]
 // Exports: default
 
-// Module 7097 (useDesignToggle)
-import DesignTogglesStore from "DesignTogglesStore" /* 7098 */;
+// Module 7251 (useDesignToggle)
+import DesignTogglesStore from "DesignTogglesStore" /* 7252 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

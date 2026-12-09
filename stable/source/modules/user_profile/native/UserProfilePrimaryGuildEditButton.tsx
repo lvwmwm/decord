@@ -1,18 +1,18 @@
-// Module ID: 15917
-// Function ID: 15918
+// Module ID: 16191
+// Function ID: 16192
 // Name: UserProfilePrimaryGuildEditButton
-// Dependencies: [19, 4784, 8000, 21, 4913, 575, 504, 15918, 13816, 7999, 8909, 1112, 1378, 5504, 15881, 5127, 15919, 2119, 7322, 9743, 2]
+// Dependencies: [19, 4972, 8638, 21, 5101, 575, 504, 16192, 14377, 8637, 12014, 1112, 1380, 5692, 16155, 5315, 16193, 2121, 7110, 8780, 2]
 // Exports: default
 
-// Module 15917 (UserProfilePrimaryGuildEditButton)
+// Module 16191 (UserProfilePrimaryGuildEditButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import asyncRequire from "asyncRequire" /* 2119 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import GuildTagConstants from "GuildTagConstants" /* 8000 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+import GuildTagConstants from "GuildTagConstants" /* 8638 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import createStyles from "createStyles" /* 4913 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -142,7 +142,7 @@ export default function UserProfilePrimaryGuildEditButton(arg0) {
     return <UserProfileEditFormButton label={intl2.string(pendingPrimaryGuildId(handleSelectPrimaryGuild[11]).t["DUD+5n"])} buttonText={name} accessibilityValue={obj5} onPress={function handleOpenSelectPrimaryGuild() {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { availableGuilds: userAvailableGuildsWithTags, selectedGuildId: pendingPrimaryGuildId, onSelectGuild: handleSelectPrimaryGuild };
-      obj.openLazy(asyncRequire(15919, dependencyMap.paths), "UserPrimaryGuildListBottomSheet", obj2);
+      obj.openLazy(asyncRequire(16193, dependencyMap.paths), "UserPrimaryGuildListBottomSheet", obj2);
     }} leading={tmp23Result} trailing={tmp23Result2} disabled={disabled} />;
   }
   return null;

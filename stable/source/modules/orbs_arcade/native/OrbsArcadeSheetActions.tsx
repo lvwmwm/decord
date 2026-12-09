@@ -1,18 +1,18 @@
-// Module ID: 16455
-// Function ID: 16456
+// Module ID: 16721
+// Function ID: 16722
 // Name: OrbsArcadeSheetActions
-// Dependencies: [19, 16435, 21, 4913, 1112, 5127, 16446, 504, 16436, 6545, 16456, 16459, 5511, 2]
+// Dependencies: [19, 16701, 21, 5101, 1112, 5315, 16712, 504, 16702, 6921, 16722, 16725, 5699, 2]
 // Exports: default
 
-// Module 16455 (OrbsArcadeSheetActions)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 16436 */;
-import OrbsArcadeClaimRewardButtonDefault from "OrbsArcadeClaimRewardButton" /* 16456 */;
-import OrbsArcadePlayButtonDefault from "OrbsArcadePlayButton" /* 16459 */;
+// Module 16721 (OrbsArcadeSheetActions)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 16702 */;
+import OrbsArcadeClaimRewardButtonDefault from "OrbsArcadeClaimRewardButton" /* 16722 */;
+import OrbsArcadePlayButtonDefault from "OrbsArcadePlayButton" /* 16725 */;
 import react from "react" /* 19 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 16435 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 16701 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -95,7 +95,7 @@ export default function OrbsArcadeSheetActions(game) {
       if (null != tmp7) {
         const obj5 = { grow: true, size: "lg", variant: "secondary", text: null, onPress: null };
         ({ text: obj6.text, onPress: obj6.onPress } = tmp7);
-        tmp19 = closure_4(tmp10(5511).Button, obj5);
+        tmp19 = closure_4(tmp10(5699).Button, obj5);
       }
       items3[1] = tmp19;
       obj4.children = items3;

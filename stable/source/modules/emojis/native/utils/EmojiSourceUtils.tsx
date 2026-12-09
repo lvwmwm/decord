@@ -1,10 +1,10 @@
-// Module ID: 17613
-// Function ID: 17614
+// Module ID: 17879
+// Function ID: 17880
 // Name: EmojiSourceUtils
-// Dependencies: [5, 4863, 1412, 2023, 2]
+// Dependencies: [5, 5051, 1414, 2025, 2]
 // Exports: getEmojiSource
 
-// Module 17613 (EmojiSourceUtils)
+// Module 17879 (EmojiSourceUtils)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -27,7 +27,7 @@ let obj = function _getEmojiSource() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -53,7 +53,7 @@ let obj = function _getEmojiSource() {
               closure_3 = undefined;
               c7 = 1;
               c8 = 1;
-              return { value: "Path", done: true };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === tmp4) {
             if (arg0 === 1) {

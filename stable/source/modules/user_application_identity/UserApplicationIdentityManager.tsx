@@ -1,11 +1,11 @@
-// Module ID: 20176
-// Function ID: 20177
+// Module ID: 20501
+// Function ID: 20502
 // Name: UserApplicationIdentityManager
-// Dependencies: [10339, 7484, 2]
+// Dependencies: [14733, 7533, 2]
 
-// Module 20176 (UserApplicationIdentityManager)
-import UserApplicationIdentityActionCreators from "UserApplicationIdentityActionCreators" /* 10339 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7484 */;
+// Module 20501 (UserApplicationIdentityManager)
+import UserApplicationIdentityActionCreators from "UserApplicationIdentityActionCreators" /* 14733 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
 import size from "module_2" /* 2 */;
 
 function handleUserApplicationIdentityGatewayEvent(user_id) {

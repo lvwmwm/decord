@@ -1,14 +1,14 @@
-// Module ID: 6638
-// Function ID: 6639
+// Module ID: 7008
+// Function ID: 7009
 // Name: NotificationCenterUtils
-// Dependencies: [5979, 4738, 11, 6637, 2]
+// Dependencies: [6466, 4926, 11, 7007, 2]
 // Exports: getRelativeTimestamp, incomingFriendRequestLocalItem, incomingGameFriendRequestLocalItem, isMentionItem, isRemoteAcked, mobileNativeUpdateAvailableLocalItem
 
-// Module 6638 (NotificationCenterUtils)
+// Module 7008 (NotificationCenterUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import UserSettings from "UserSettings" /* 4738 */;
-import getTimestampString from "getTimestampString" /* 5979 */;
-import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 6637 */;
+import UserSettings from "UserSettings" /* 4926 */;
+import getTimestampString from "getTimestampString" /* 6466 */;
+import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 7007 */;
 import size from "module_2" /* 2 */;
 
 const getTimestampStringDefault = getTimestampString;

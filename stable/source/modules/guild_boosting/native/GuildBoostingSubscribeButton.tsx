@@ -1,18 +1,18 @@
-// Module ID: 13484
-// Function ID: 13485
+// Module ID: 13646
+// Function ID: 13647
 // Name: GuildBoostingSubscribeButton
-// Dependencies: [5, 19, 17, 8744, 6548, 1071, 1388, 21, 13434, 6429, 6546, 13485, 1500, 7520, 563, 1399, 13433, 5511, 1112, 7695, 2]
+// Dependencies: [5, 19, 17, 10424, 6924, 1071, 1390, 21, 13596, 6188, 6922, 13647, 1502, 6437, 563, 1401, 13595, 5699, 1112, 7219, 2]
 // Exports: default
 
-// Module 13484 (GuildBoostingSubscribeButton)
+// Module 13646 (GuildBoostingSubscribeButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import PremiumConstants from "PremiumConstants" /* 1388 */;
-import PremiumGuildSubscribeConstants from "PremiumGuildSubscribeConstants" /* 6548 */;
-import GuildBoostPurchasingUtils from "GuildBoostPurchasingUtils" /* 13434 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import PremiumGuildSubscribeConstants from "PremiumGuildSubscribeConstants" /* 6924 */;
+import GuildBoostPurchasingUtils from "GuildBoostPurchasingUtils" /* 13596 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8744 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 10424 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -38,7 +38,7 @@ let location = function _handleBoostPress() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -78,7 +78,7 @@ let location = function _handleBoostPress() {
             const obj = closure_131_0(closure_131_2[10]);
             obj.closeApplyBoostModal();
             c5 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } catch (tmp9) {
           c5 = 3;

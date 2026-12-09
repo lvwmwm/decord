@@ -1,14 +1,14 @@
-// Module ID: 7499
-// Function ID: 7500
+// Module ID: 7549
+// Function ID: 7550
 // Name: CheckmarkSmallIcon
-// Dependencies: [19, 21, 575, 5599, 7500, 2]
+// Dependencies: [19, 21, 575, 5787, 7550, 2]
 // Exports: CheckmarkSmallIcon
 
-// Module 7499 (CheckmarkSmallIcon)
+// Module 7549 (CheckmarkSmallIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5599 */;
-import AssetRegistry from "AssetRegistry" /* 7500 */;
+import BaseIconImage2 from "BaseIconImage" /* 5787 */;
+import AssetRegistry from "AssetRegistry" /* 7550 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

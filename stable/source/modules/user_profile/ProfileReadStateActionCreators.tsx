@@ -1,19 +1,19 @@
-// Module ID: 14627
-// Function ID: 14628
+// Module ID: 15123
+// Function ID: 15124
 // Name: ProfileReadStateActionCreators
-// Dependencies: [5, 8983, 1386, 6956, 3, 14599, 6965, 1284, 14628, 6966, 572, 2]
+// Dependencies: [5, 11176, 1388, 6221, 3, 15095, 6365, 1286, 15124, 6366, 572, 2]
 // Exports: ackProfileWishlist
 
-// Module 14627 (ProfileReadStateActionCreators)
+// Module 15123 (ProfileReadStateActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
-import ProfileReadStateUtils from "ProfileReadStateUtils" /* 6965 */;
-import ProfileReadStateSection from "ProfileReadStateSection" /* 6966 */;
-import ProfileReadStateEndpoints2 from "ProfileReadStateEndpoints" /* 14628 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import ProfileReadStateUtils from "ProfileReadStateUtils" /* 6365 */;
+import ProfileReadStateSection from "ProfileReadStateSection" /* 6366 */;
+import ProfileReadStateEndpoints2 from "ProfileReadStateEndpoints" /* 15124 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import WishlistStore from "WishlistStore" /* 8983 */;
-import UserStore from "UserStore" /* 1386 */;
-import UserProfileStore from "UserProfileStore" /* 6956 */;
+import WishlistStore from "WishlistStore" /* 11176 */;
+import UserStore from "UserStore" /* 1388 */;
+import UserProfileStore from "UserProfileStore" /* 6221 */;
 import size from "module_2" /* 2 */;
 
 let ackedAt, c5, closure_3, closure_4, closure_5;
@@ -72,7 +72,7 @@ let obj = function _ackProfileWishlist() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -136,7 +136,7 @@ let obj = function _ackProfileWishlist() {
           closure_130_8.delete(combined);
         }
         c6 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       } catch (tmp31) {
         closure_3 = tmp31;
         if (0 === c4) {
@@ -169,7 +169,7 @@ obj = function _sendWishlistAck() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -220,7 +220,7 @@ obj = function _sendWishlistAck() {
                 if (id !== closure_1) {
                   c6 = 0;
                   c8 = 3;
-                  return { value: "HermesInternal", done: null };
+                  return { value: "JSON", done: null };
                 } else {
                   const obj7 = { type: "PROFILE_READ_STATE_ACK", ownerId, ackedAt };
                   const dispatch = closure_132_1(closure_132_2[10]).dispatch;
@@ -248,7 +248,7 @@ obj = function _sendWishlistAck() {
               c6 = 0;
             }
             c8 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } catch (tmp16) {
           closure_5 = tmp16;

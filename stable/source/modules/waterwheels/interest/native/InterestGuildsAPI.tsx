@@ -1,10 +1,10 @@
-// Module ID: 19622
-// Function ID: 19623
+// Module ID: 19900
+// Function ID: 19901
 // Name: InterestGuildsAPI
-// Dependencies: [5, 1071, 19623, 1284, 1255, 2]
+// Dependencies: [5, 1071, 19901, 1286, 1257, 2]
 // Exports: createInterestGuildsResource
 
-// Module 19622 (InterestGuildsAPI)
+// Module 19900 (InterestGuildsAPI)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -37,7 +37,7 @@ export function createInterestGuildsResource() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

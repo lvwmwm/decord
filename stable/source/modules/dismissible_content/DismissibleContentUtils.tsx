@@ -1,28 +1,28 @@
-// Module ID: 4747
-// Function ID: 4748
+// Module ID: 4935
+// Function ID: 4936
 // Name: DismissibleContentUtils
-// Dependencies: [32, 5, 1230, 4748, 4749, 4754, 4759, 1071, 4753, 4760, 11, 4743, 4967, 504, 4746, 572, 5572, 1255, 4750, 5573, 2]
+// Dependencies: [32, 5, 1232, 4936, 4937, 4942, 4947, 1071, 4941, 4948, 11, 4931, 5155, 504, 4934, 572, 5760, 1257, 4938, 5761, 2]
 // Exports: UNSAFE_addGuildDismissedContent, UNSAFE_addSnowflakeBoundGuildDismissedContent, UNSAFE_addTimeRecurringGuildDismissedContent, UNSAFE_isSingleUseGuildDismissibleContentDismissed, UNSAFE_isSnowflakeBoundGuildDismissibleContentDismissed, UNSAFE_isTimeRecurringGuildDismissibleContentDismissed, UNSAFE_removeGuildDismissedContent, UNSAFE_removeSnowflakeBoundGuildDismissedContent, UNSAFE_removeTimeRecurringGuildDismissedContent, getDismissedRecurringDismissibleContentState, getGuildNextNumTimesDismissed, isDismissibleContentBlockedByOverlay, isTimeRecurringDismissibleContentDismissed, isTimeRecurringSnowflakeBoundDismissibleContentDismissed, isVersionedDismissibleContentDismissed, markLatestVersionDismissibleContentAsDismissed, markSnowflakeBoundDismissibleContentAsDismissed, markTimeRecurringDismissibleContentAsDismissed, requestMarkDismissibleContentAsShown, useIsSingleUseGuildDismissibleContentDismissed
 
-// Module 4747 (DismissibleContentUtils)
+// Module 4935 (DismissibleContentUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4743 */;
-import dismissible_content from "dismissible_content" /* 4746 */;
-import DCFEventStore from "DCFEventStore" /* 4748 */;
-import DismissibleContentTypes from "DismissibleContentTypes" /* 4753 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4759 */;
-import VersionedDismissibleContentUtils from "VersionedDismissibleContentUtils" /* 4760 */;
-import NewUserDismissibleContentRegistry from "NewUserDismissibleContentRegistry" /* 4967 */;
-import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 5572 */;
-import trackDismissibleContentActioned from "trackDismissibleContentActioned" /* 5573 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4931 */;
+import dismissible_content from "dismissible_content" /* 4934 */;
+import DCFEventStore from "DCFEventStore" /* 4936 */;
+import DismissibleContentTypes from "DismissibleContentTypes" /* 4941 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4947 */;
+import VersionedDismissibleContentUtils from "VersionedDismissibleContentUtils" /* 4948 */;
+import NewUserDismissibleContentRegistry from "NewUserDismissibleContentRegistry" /* 5155 */;
+import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 5760 */;
+import trackDismissibleContentActioned from "trackDismissibleContentActioned" /* 5761 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1230 */;
-import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 4749 */;
-import DismissibleContentShownStateStore from "DismissibleContentShownStateStore" /* 4754 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 4937 */;
+import DismissibleContentShownStateStore from "DismissibleContentShownStateStore" /* 4942 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -33,7 +33,7 @@ let c9;
 let metroImportAll;
 let tmp7;
 let unpackModuleId;
-const DismissibleContentFatigueConfig = tmp7(4750);
+const DismissibleContentFatigueConfig = tmp7(4938);
 function addVersionedDismissedContent(GUILD_POWERUP_NOTIFICATION, versionedDismissibleContentCurrentVersion, nextNumTimesDismissed) {
   let str;
   obj = { lastDismissedVersion: versionedDismissibleContentCurrentVersion, lastDismissedAtMs: str.toString(), lastDismissedObjectId: "0", numTimesDismissed: nextNumTimesDismissed };
@@ -93,7 +93,7 @@ let obj = function _markLatestVersionDismissibleContentAsDismissed() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -122,7 +122,7 @@ let obj = function _markLatestVersionDismissibleContentAsDismissed() {
           return obj;
         } else {
           c2 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } catch (tmp9) {
         c2 = 3;
@@ -169,7 +169,7 @@ obj = function _markVersionedDismissibleContentAsDismissed() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -203,7 +203,7 @@ obj = function _markVersionedDismissibleContentAsDismissed() {
         } else {
           closure_132_20(closure_0, closure_1);
           c6 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } catch (tmp19) {
         c6 = 3;
@@ -229,7 +229,7 @@ obj = function _markSnowflakeBoundDismissibleContentAsDismissed() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -263,7 +263,7 @@ obj = function _markSnowflakeBoundDismissibleContentAsDismissed() {
           } else {
             closure_132_20(closure_0, snowflakeId);
             c6 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } catch (tmp22) {
           c6 = 3;
@@ -288,7 +288,7 @@ obj = function _markTimeRecurringDismissibleContentAsDismissed() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -321,7 +321,7 @@ obj = function _markTimeRecurringDismissibleContentAsDismissed() {
         } else {
           closure_131_20(closure_0, closure_1);
           c5 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } catch (tmp18) {
         c5 = 3;
@@ -606,7 +606,7 @@ export function isTimeRecurringDismissibleContentDismissed(id, cooldownConfig) {
       }
     }
     if (undefined === tmp5) {
-      return { isDismissed: false, lastDismissedAtMs: "r" };
+      return { isDismissed: false, lastDismissedAtMs: "isArray" };
     } else {
       let flag = true;
       if (null != cooldownConfig) {

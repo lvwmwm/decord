@@ -1,10 +1,10 @@
-// Module ID: 7048
-// Function ID: 7049
+// Module ID: 6204
+// Function ID: 6205
 // Name: CardTokens
-// Dependencies: [4913, 575, 2]
+// Dependencies: [5101, 575, 2]
 // Exports: createCardShadowToken
 
-// Module 7048 (CardTokens)
+// Module 6204 (CardTokens)
 import nativeDefault from "native" /* 575 */;
 import size from "module_2" /* 2 */;
 

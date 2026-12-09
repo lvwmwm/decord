@@ -1,13 +1,13 @@
-// Module ID: 13854
-// Function ID: 13855
+// Module ID: 11487
+// Function ID: 11488
 // Name: useShowUnlinkChannelAlert
-// Dependencies: [5, 19, 11256, 5861, 1112, 5932, 2]
+// Dependencies: [5, 19, 8170, 6105, 1112, 6176, 2]
 // Exports: default
 
-// Module 13854 (useShowUnlinkChannelAlert)
+// Module 11487 (useShowUnlinkChannelAlert)
 import intl5 from "intl" /* 1112 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5861 */;
-import AlertDefault from "Alert" /* 5932 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6105 */;
+import AlertDefault from "Alert" /* 6176 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -35,7 +35,7 @@ export default function useShowUnlinkChannelAlert(arg0, applicationName, arg2) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -81,7 +81,7 @@ export default function useShowUnlinkChannelAlert(arg0, applicationName, arg2) {
             c3 = 0;
           }
           c4 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } catch (tmp21) {
         closure_2 = tmp21;

@@ -1,17 +1,17 @@
-// Module ID: 17002
-// Function ID: 17003
+// Module ID: 17267
+// Function ID: 17268
 // Name: DiskUsageManager
-// Dependencies: [5, 1386, 1071, 3, 1356, 510, 8451, 1378, 17003, 1255, 8268, 7484, 11184, 11185, 2]
+// Dependencies: [5, 1388, 1071, 3, 1358, 510, 10838, 1380, 17268, 1257, 8308, 7533, 10759, 10760, 2]
 
-// Module 17002 (DiskUsageManager)
+// Module 17267 (DiskUsageManager)
 import LoggerDefault from "Logger" /* 3 */;
-import react_native from "react-native" /* 1356 */;
-import BackgroundTaskManagerDefault from "BackgroundTaskManager" /* 8451 */;
-import react_nativeDefault from "react-native" /* 17003 */;
+import react_native from "react-native" /* 1358 */;
+import BackgroundTaskManagerDefault from "BackgroundTaskManager" /* 10838 */;
+import react_nativeDefault from "react-native" /* 17268 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserStore from "UserStore" /* 1386 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7484 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
 import size_mod from "module_2" /* 2 */;
 
 let c2, c3, c5, c6, closure_3;
@@ -41,7 +41,7 @@ let obj = function _measureAndReportInstallSize() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -147,7 +147,7 @@ let obj = function _measureAndReportInstallSize() {
             obj3.endBackgroundTask(caches_directory_bytes);
           }
           c6 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } catch (tmp55) {
         closure_3 = tmp55;
@@ -199,7 +199,7 @@ class DiskUsageManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

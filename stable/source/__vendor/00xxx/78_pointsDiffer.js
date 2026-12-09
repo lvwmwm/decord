@@ -5,7 +5,7 @@
 // Exports: default
 
 // Module 78 (pointsDiffer)
-let closure_0 = { x: "flex", y: "channel_id" };
+let closure_0 = { x: "t", y: "formatToPlainString" };
 
 export default function pointsDiffer(arg0, arg1) {
   const point = arg0 || closure_0;

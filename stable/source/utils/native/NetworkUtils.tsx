@@ -1,11 +1,11 @@
-// Module ID: 1479
-// Function ID: 1480
+// Module ID: 1481
+// Function ID: 1482
 // Name: utils/NetworkUtils
-// Dependencies: [3, 1480, 2]
+// Dependencies: [3, 1482, 2]
 
-// Module 1479 (utils/NetworkUtils)
+// Module 1481 (utils/NetworkUtils)
 import LoggerDefault from "Logger" /* 3 */;
-import configure2 from "configure" /* 1480 */;
+import configure2 from "configure" /* 1482 */;
 import size from "module_2" /* 2 */;
 
 const configure_mod = configure2;
@@ -65,8 +65,8 @@ const obj2 = {
       c7 = obj.addEventListener(notifyListeners);
     }
   },
-  removeOnlineCallback(_handleNetworkOnline) {
-    const index = closure_4.indexOf(_handleNetworkOnline);
+  removeOnlineCallback(resumeInAppSkuRetry) {
+    const index = closure_4.indexOf(resumeInAppSkuRetry);
     if (-1 !== index) {
       closure_4.splice(index, 1);
       const tmp5 = null != _null && 0 === arr.length && 0 === closure_5.length && 0 === closure_6.length;

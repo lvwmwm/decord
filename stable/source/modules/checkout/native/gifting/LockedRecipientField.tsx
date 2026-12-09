@@ -1,18 +1,18 @@
-// Module ID: 9642
-// Function ID: 9643
+// Module ID: 11405
+// Function ID: 11406
 // Name: LockedRecipientField
-// Dependencies: [19, 17, 21, 4913, 575, 1186, 5504, 4969, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 1187, 5692, 5157, 2]
 // Exports: default
 
-// Module 9642 (LockedRecipientField)
+// Module 11405 (LockedRecipientField)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import UserUtilsDefault from "UserUtils" /* 4969 */;
-import Text_Text from "Text/Text" /* 5504 */;
+import native from "native" /* 1187 */;
+import UserUtilsDefault from "UserUtils" /* 5157 */;
+import Text_Text from "Text/Text" /* 5692 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -35,7 +35,7 @@ export default function LockedRecipientField(user) {
   user = user.user;
   const tmp = closure_6();
   const obj = { style: tmp.container, children: items };
-  const obj2 = { style: tmp.avatar, user, guildId: "Array", size: native.AvatarSizes.NORMAL };
+  const obj2 = { style: tmp.avatar, user, guildId: "t", size: native.AvatarSizes.NORMAL };
   const Avatar = native.Avatar;
   items = [React3(Avatar, obj2), ];
   const obj3 = { variant: "body-md/semibold", children: obj4.getName(user) };

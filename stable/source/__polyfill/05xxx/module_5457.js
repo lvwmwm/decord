@@ -1,71 +1,52 @@
 // Module ID: 5457
 // Function ID: 5458
-// Dependencies: [19, 17, 21, 5150, 5458, 5146]
+// Dependencies: [5432, 5449, 5423]
+// Exports: usePinchGesture
 
 // Module 5457
-import react_native from "react-native" /* 17 */;
-import Fragment from "Fragment" /* 21 */;
-import GESTURE_SOURCE from "GESTURE_SOURCE" /* 5146 */;
-import react_native2 from "react-native" /* 5458 */;
-import react_mod from "react" /* 19 */;
+import ComposedGestureName from "ComposedGestureName" /* 5423 */;
+import _mod5432 from "module_5432" /* 5432 */;
+import _mod5449 from "module_5449" /* 5449 */;
 
-let c2;
-let c3;
-let closure_4;
-let react = react_mod;
-({ useEffect: c2, useCallback: c3, useMemo: closure_4 } = react);
-const memo = react.memo;
-react = react_mod;
-const View = react_native.View;
-const jsx = Fragment.jsx;
-const memoResult = memo(function BottomSheetViewComponent(focusHook) {
-  let animatedScrollableType;
-  let children;
-  let style;
-  focusHook = focusHook.focusHook;
-  if (focusHook === undefined) {
-    focusHook = animatedScrollableType;
+let tmp2;
+let tmp3;
+function transformPinchProps(arg0) {
+  const obj = _mod5432;
+  arg0.changeEventCalculator = obj.getChangeEventCalculator(diffCalculator);
+  arg0.fillInDefaultValues = fillInDefaultValues;
+  return arg0;
+}
+const items = [{ code: "(function diffCalculator_Pnpm_usePinchGestureTs1(current,previous){return{scaleChange:previous?current.scale/previous.scale:current.scale};})" }];
+[tmp2] = items;
+function diffCalculator(scale, scale2) {
+  let scaleChange;
+  scale = scale.scale;
+  if (scale2) {
+    scaleChange = scale / scale2.scale;
+  } else {
+    scaleChange = scale;
   }
-  let flag = focusHook.enableFooterMarginAdjustment;
-  if (flag === undefined) {
-    flag = false;
-  }
-  const onLayout = focusHook.onLayout;
-  ({ style, children } = focusHook);
-  const merged = Object.assign(focusHook, Object.assign({ focusHook: 0, enableFooterMarginAdjustment: 0, onLayout: 0, style: 0, children: 0 }));
-  let animatedScrollableContentOffsetY;
-  const obj = onLayout(animatedScrollableContentOffsetY[3]);
-  const bottomSheetInternal = obj.useBottomSheetInternal();
-  animatedScrollableContentOffsetY = bottomSheetInternal.animatedScrollableContentOffsetY;
-  animatedScrollableType = bottomSheetInternal.animatedScrollableType;
-  const enableDynamicSizing = bottomSheetInternal.enableDynamicSizing;
-  const animatedContentHeight = bottomSheetInternal.animatedContentHeight;
-  const obj2 = onLayout(animatedScrollableContentOffsetY[3]);
-  const bottomSheetContentContainerStyle = obj2.useBottomSheetContentContainerStyle(flag, style);
-  let items = [bottomSheetContentContainerStyle];
-  const items1 = [animatedScrollableContentOffsetY, animatedScrollableType];
-  const tmp4 = animatedContentHeight(() => {
-    const items = [bottomSheetContentContainerStyle, react_native2.styles.container];
-    return items;
-  }, items);
-  const items2 = [onLayout, animatedContentHeight, enableDynamicSizing];
-  const tmp5 = enableDynamicSizing(() => {
-    animatedScrollableContentOffsetY.value = 0;
-    animatedScrollableType.value = GESTURE_SOURCE.SCROLLABLE_TYPE.VIEW;
-  }, items1);
-  const tmp6 = enableDynamicSizing((nativeEvent) => {
-    const tmp = enableDynamicSizing;
-    if (tmp) {
-      const result = animatedContentHeight.set(nativeEvent.nativeEvent.layout.height);
-    }
-    if (onLayout) {
-      tmp4(nativeEvent);
-    }
-  }, items2);
-  focusHook(tmp5);
-  const merged1 = Object.assign(merged);
-  return <bottomSheetContentContainerStyle onLayout={tmp6} style={tmp4}>{children}</bottomSheetContentContainerStyle>;
-});
-memoResult.displayName = "BottomSheetView";
+  return { scaleChange };
+}
+diffCalculator.__workletHash = 797719799396;
+diffCalculator.__initData = tmp2;
+const items1 = [{ code: "(function fillInDefaultValues_Pnpm_usePinchGestureTs2(event){event.scaleChange=1;})" }];
+[tmp3] = items1;
+function fillInDefaultValues(arg0) {
+  arg0.scaleChange = 1;
+}
+fillInDefaultValues.__workletHash = 16688050895505;
+fillInDefaultValues.__initData = tmp3;
+const map = new Map();
+let closure_6 = {};
 
-export default memoResult;
+export function usePinchGesture(gestureHandlerProps) {
+  let tmp = gestureHandlerProps;
+  if (gestureHandlerProps === undefined) {
+    tmp = closure_6;
+  }
+  const obj = _mod5432;
+  const clonedAndRemappedConfig = obj.useClonedAndRemappedConfig(tmp, map, transformPinchProps);
+  const obj2 = _mod5449;
+  return obj2.useGesture(ComposedGestureName.SingleGestureName.Pinch, clonedAndRemappedConfig);
+}

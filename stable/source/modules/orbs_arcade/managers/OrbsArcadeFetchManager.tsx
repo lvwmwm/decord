@@ -1,15 +1,15 @@
-// Module ID: 20101
-// Function ID: 20102
+// Module ID: 20426
+// Function ID: 20427
 // Name: OrbsArcadeFetchManager
-// Dependencies: [16435, 1088, 7484, 16442, 16436, 16437, 2]
+// Dependencies: [16701, 1088, 7533, 16708, 16702, 16703, 2]
 
-// Module 20101 (OrbsArcadeFetchManager)
+// Module 20426 (OrbsArcadeFetchManager)
 import DurationsDefault from "Durations" /* 1088 */;
-import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 16436 */;
-import OrbsArcadeTypes from "OrbsArcadeTypes" /* 16437 */;
-import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 16442 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 16435 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7484 */;
+import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 16702 */;
+import OrbsArcadeTypes from "OrbsArcadeTypes" /* 16703 */;
+import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 16708 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 16701 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
 import size from "module_2" /* 2 */;
 
 let game, gameStateForGame;

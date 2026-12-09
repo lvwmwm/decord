@@ -4,4 +4,4 @@
 
 // Module 1319
 
-export default Math.abs;
+export default URIError;

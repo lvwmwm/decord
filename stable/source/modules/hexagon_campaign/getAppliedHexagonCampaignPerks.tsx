@@ -1,23 +1,23 @@
-// Module ID: 16417
-// Function ID: 16418
+// Module ID: 16677
+// Function ID: 16678
 // Name: getAppliedHexagonCampaignPerks
-// Dependencies: [4937, 1191, 1386, 4938, 1194, 4941, 4972, 2]
+// Dependencies: [5125, 1192, 1388, 5126, 1195, 5129, 5160, 2]
 // Exports: getAppliedHexagonCampaignPerks, getHexagonCampaignClientThemeSystemThemes, isHexagonCampaignClientThemeApplied, isHexagonCampaignDisplayNameStyleApplied
 
-// Module 16417 (getAppliedHexagonCampaignPerks)
-import ThemeConstants from "ThemeConstants" /* 1194 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 4938 */;
-import isPerModeThemingActive from "isPerModeThemingActive" /* 4972 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 4937 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
-import UserStore from "UserStore" /* 1386 */;
+// Module 16677 (getAppliedHexagonCampaignPerks)
+import ThemeConstants from "ThemeConstants" /* 1195 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5126 */;
+import isPerModeThemingActive from "isPerModeThemingActive" /* 5160 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5125 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 let syncedClientTheme;
 
 let tmp;
-const HexagonCampaignUtils = tmp(4941);
-const f109832 = (item) => {
+const HexagonCampaignUtils = tmp(5129);
+const f111202 = (item) => {
   const isHexagonCampaignClientThemePreset = HexagonCampaignUtils.isHexagonCampaignClientThemePreset;
   HexagonCampaignUtils;
   syncedClientTheme = syncedClientTheme.getSyncedClientTheme(item);
@@ -34,7 +34,7 @@ const result = size.fileFinishedImporting("modules/hexagon_campaign/getAppliedHe
 export function getHexagonCampaignClientThemeSystemThemes() {
   const items = [, ];
   ({ LIGHT: arr[0], DARK: arr[1] } = SystemTheme);
-  return items.filter(f109832);
+  return items.filter(f111202);
 }
 export function isHexagonCampaignClientThemeApplied() {
   let tmp7;
@@ -42,7 +42,7 @@ export function isHexagonCampaignClientThemeApplied() {
   if (obj.isPerModeThemingActive()) {
     const items = [, ];
     ({ LIGHT: arr[0], DARK: arr[1] } = SystemTheme);
-    tmp7 = items.filter(f109832).length > 0;
+    tmp7 = items.filter(f111202).length > 0;
   } else {
     const gradientPreset = ClientThemesBackgroundStore.gradientPreset;
     let id;

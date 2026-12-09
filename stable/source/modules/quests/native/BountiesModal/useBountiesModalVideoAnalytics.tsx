@@ -1,22 +1,22 @@
-// Module ID: 16350
-// Function ID: 16351
+// Module ID: 16608
+// Function ID: 16609
 // Name: useBountiesModalVideoAnalytics
-// Dependencies: [5, 32, 19, 5794, 1071, 9996, 1268, 8431, 8430, 6563, 16351, 8421, 6565, 8377, 1378, 8412, 10620, 16341, 16352, 6365, 6370, 2]
+// Dependencies: [5, 32, 19, 6039, 1071, 9988, 1270, 8452, 8451, 6934, 16609, 8441, 6936, 8307, 1380, 8440, 10049, 16599, 16610, 5869, 5874, 2]
 // Exports: useBountiesModalVideoAnalytics
 
-// Module 16350 (useBountiesModalVideoAnalytics)
+// Module 16608 (useBountiesModalVideoAnalytics)
 import Constants from "Constants" /* 1071 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 6365 */;
-import MetricEvents from "MetricEvents" /* 6370 */;
-import AdCreativeType from "AdCreativeType" /* 6565 */;
-import AnalyticsActions from "AnalyticsActions" /* 8421 */;
-import VideoQuestUtils from "VideoQuestUtils" /* 10620 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 16341 */;
-import AdsVideoUtils from "AdsVideoUtils" /* 16352 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5869 */;
+import MetricEvents from "MetricEvents" /* 5874 */;
+import AdCreativeType from "AdCreativeType" /* 6936 */;
+import AnalyticsActions from "AnalyticsActions" /* 8441 */;
+import VideoQuestUtils from "VideoQuestUtils" /* 10049 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 16599 */;
+import AdsVideoUtils from "AdsVideoUtils" /* 16610 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import NetworkStore from "NetworkStore" /* 5794 */;
+import NetworkStore from "NetworkStore" /* 6039 */;
 import size_mod from "module_2" /* 2 */;
 
 let c5, c6, closure_3, set;
@@ -136,7 +136,7 @@ export function useBountiesModalVideoAnalytics(bountyId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         let c4;
@@ -214,7 +214,7 @@ export function useBountiesModalVideoAnalytics(bountyId) {
               trackAdContentEvent(obj8);
               c4 = 0;
               c6 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: null };
             }
           }
         } catch (tmp30) {

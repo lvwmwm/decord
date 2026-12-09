@@ -1,11 +1,11 @@
-// Module ID: 14894
-// Function ID: 14895
+// Module ID: 15159
+// Function ID: 15160
 // Name: acquireDatagramConnection
-// Dependencies: [14895, 14896, 14898, 2]
+// Dependencies: [15160, 15161, 15163, 2]
 // Exports: subscribeToDatagramConnection
 
-// Module 14894 (acquireDatagramConnection)
-import DatagramConnectionRecoveryDefault from "DatagramConnectionRecovery" /* 14898 */;
+// Module 15159 (acquireDatagramConnection)
+import DatagramConnectionRecoveryDefault from "DatagramConnectionRecovery" /* 15163 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

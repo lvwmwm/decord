@@ -1,10 +1,10 @@
-// Module ID: 10661
-// Function ID: 10662
+// Module ID: 9855
+// Function ID: 9856
 // Name: cheapWorkletShallowEqual
 // Dependencies: [2]
 // Exports: cheapWorkletArrayShallowEqual, cheapWorkletShallowEqual
 
-// Module 10661 (cheapWorkletShallowEqual)
+// Module 9855 (cheapWorkletShallowEqual)
 import size from "module_2" /* 2 */;
 
 let tmp2;

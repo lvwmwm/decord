@@ -1,27 +1,27 @@
-// Module ID: 8878
-// Function ID: 8879
+// Module ID: 12087
+// Function ID: 12088
 // Name: PremiumGiftingIntentStore
-// Dependencies: [5530, 1245, 8143, 1230, 6427, 4855, 1071, 8879, 4738, 8880, 12, 504, 572, 2]
+// Dependencies: [5718, 1247, 8381, 1232, 6899, 5043, 1071, 12088, 4926, 12089, 12, 504, 572, 2]
 
-// Module 8878 (PremiumGiftingIntentStore)
+// Module 12087 (PremiumGiftingIntentStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import UserSettings from "UserSettings" /* 4738 */;
-import FriendAnniversaryUtils from "FriendAnniversaryUtils" /* 8879 */;
-import FriendAnniversaryGate from "FriendAnniversaryGate" /* 8880 */;
-import ExperimentStore from "ExperimentStore" /* 5530 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1245 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8143 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1230 */;
-import ConsentStore from "ConsentStore" /* 6427 */;
-import RelationshipStore from "RelationshipStore" /* 4855 */;
+import UserSettings from "UserSettings" /* 4926 */;
+import FriendAnniversaryUtils from "FriendAnniversaryUtils" /* 12088 */;
+import FriendAnniversaryGate from "FriendAnniversaryGate" /* 12089 */;
+import ExperimentStore from "ExperimentStore" /* 5718 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1247 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8381 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+import ConsentStore from "ConsentStore" /* 6899 */;
+import RelationshipStore from "RelationshipStore" /* 5043 */;
 import size from "module_2" /* 2 */;
 
 let _null, closure_10, closure_14, set2;
 
-const f94068 = (userId) => {
+const f101969 = (userId) => {
   const userAffinity = UserAffinitiesV2Store.getUserAffinity(userId);
   let dmProbability;
   if (userAffinity != null) {
@@ -40,7 +40,7 @@ function getCurrentTime() {
 function categorizeTopAffinityFriendAnniversaries() {
   const flag = false;
   const obj = FriendAnniversaryUtils;
-  const result = obj.categorizeFriendAnniversariesByAffinity(closure_11, f94068, flag);
+  const result = obj.categorizeFriendAnniversariesByAffinity(closure_11, f101969, flag);
   ({ highestAffinity: set, highAffinity: set1 } = result);
 }
 function updateFriendAnniversaries() {
@@ -105,9 +105,9 @@ function generateFriendAnniversaries(c15) {
   new Set();
   new Set();
   closure_14 = {};
-  const obj2 = set2(8880);
+  const obj2 = set2(12089);
   if (obj2.getFriendAnniversaryGateConfig({ location: "PremiumGiftingIntentStore generateFriendAnniversaries" }).enabled) {
-    const EnableFriendAnniversaryNotifications = tmp3(4738).EnableFriendAnniversaryNotifications;
+    const EnableFriendAnniversaryNotifications = tmp3(4926).EnableFriendAnniversaryNotifications;
     if (EnableFriendAnniversaryNotifications.getSetting()) {
       let closure_15 = c15;
       const friendIDs = RelationshipStore.getFriendIDs();
@@ -136,8 +136,8 @@ function generateFriendAnniversaries(c15) {
             }
           });
           const sorted = obj.sort((arg0, arg1) => UserAffinitiesV2Store.compareByDmProbability(arg0, arg1));
-          const tmp3Result = set2(8879);
-          const result = tmp3Result.categorizeFriendAnniversariesByAffinity(obj, f94068, true);
+          const tmp3Result = set2(12088);
+          const result = tmp3Result.categorizeFriendAnniversariesByAffinity(obj, f101969, true);
           ({ highestAffinity: set, highAffinity: set1 } = result);
         }
       }

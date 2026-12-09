@@ -1,24 +1,24 @@
-// Module ID: 13073
-// Function ID: 13074
+// Module ID: 13229
+// Function ID: 13230
 // Name: AppLauncherViewAllScreen
-// Dependencies: [19, 17, 1499, 21, 4913, 575, 13002, 1628, 12111, 12925, 5565, 7030, 1112, 7099, 5504, 1186, 12966, 12930, 13000, 12971, 12974, 12975, 12926, 10681, 2]
+// Dependencies: [19, 17, 1501, 21, 5101, 575, 13159, 1630, 12212, 13082, 5753, 6210, 1112, 7253, 5692, 1187, 13123, 13087, 13157, 13128, 13131, 13132, 13083, 10149, 2]
 // Exports: default
 
-// Module 13073 (AppLauncherViewAllScreen)
+// Module 13229 (AppLauncherViewAllScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import native from "native" /* 1186 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import Pressables from "Pressables" /* 7030 */;
-import ArrowLargeLeftIcon2 from "ArrowLargeLeftIcon" /* 7099 */;
-import AppLauncherContext from "AppLauncherContext" /* 12111 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 12925 */;
-import AppLauncherBackButton from "AppLauncherBackButton" /* 13002 */;
+import native from "native" /* 1187 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import Pressables from "Pressables" /* 6210 */;
+import ArrowLargeLeftIcon2 from "ArrowLargeLeftIcon" /* 7253 */;
+import AppLauncherContext from "AppLauncherContext" /* 12212 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13082 */;
+import AppLauncherBackButton from "AppLauncherBackButton" /* 13159 */;
 import react from "react" /* 19 */;
-import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1499 */;
+import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1501 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let navigation;
@@ -30,7 +30,7 @@ let obj3;
 let obj4;
 let size;
 let tmp;
-const ApplicationCommandTypes = tmp(5565);
+const ApplicationCommandTypes = tmp(5753);
 const View = react_native.View;
 const DEFAULT_CONTENT_PADDING = AppLauncherNativeConstants.DEFAULT_CONTENT_PADDING;
 const FLASH_LIST_ITEM_IMPRESSION_VIEWABILITY_CONFIG = AppLauncherNativeConstants.FLASH_LIST_ITEM_IMPRESSION_VIEWABILITY_CONFIG;

@@ -1,20 +1,20 @@
-// Module ID: 15711
-// Function ID: 15712
+// Module ID: 15964
+// Function ID: 15965
 // Name: validateOpenInviteDialog
-// Dependencies: [4762, 4784, 4845, 1071, 6903, 6909, 6626, 6625, 6914, 7589, 2]
+// Dependencies: [4950, 4972, 5033, 1071, 7696, 7702, 6997, 6996, 7706, 8653, 2]
 // Exports: validateOpenInviteDialog
 
-// Module 15711 (validateOpenInviteDialog)
+// Module 15964 (validateOpenInviteDialog)
 import Constants from "Constants" /* 1071 */;
-import EmbeddedAppTypes from "EmbeddedAppTypes" /* 6625 */;
-import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 6626 */;
-import isPostMessageSocketDefault from "isPostMessageSocket" /* 6903 */;
-import RPCErrorDefault from "RPCError" /* 6909 */;
-import getGuildIdForEmbeddedSurfaceDefault from "getGuildIdForEmbeddedSurface" /* 6914 */;
-import canViewInviteModal from "canViewInviteModal" /* 7589 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import PermissionStore from "PermissionStore" /* 4845 */;
+import EmbeddedAppTypes from "EmbeddedAppTypes" /* 6996 */;
+import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 6997 */;
+import isPostMessageSocketDefault from "isPostMessageSocket" /* 7696 */;
+import RPCErrorDefault from "RPCError" /* 7702 */;
+import getGuildIdForEmbeddedSurfaceDefault from "getGuildIdForEmbeddedSurface" /* 7706 */;
+import canViewInviteModal from "canViewInviteModal" /* 8653 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import PermissionStore from "PermissionStore" /* 5033 */;
 import size from "module_2" /* 2 */;
 
 const RPCErrors = Constants.RPCErrors;
@@ -59,7 +59,7 @@ export function validateOpenInviteDialog(socket) {
         } else {
           const tmp10Result = canViewInviteModal;
           if (tmp10Result.canViewInviteModal(PermissionStore, guild, channel1)) {
-            return { frameId: "r", channel: channel1, guild };
+            return { frameId: "isArray", channel: channel1, guild };
           } else {
             const _HermesInternal2 = HermesInternal;
             const self7 = this;

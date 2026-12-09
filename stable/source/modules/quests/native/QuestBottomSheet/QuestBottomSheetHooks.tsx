@@ -1,17 +1,17 @@
-// Module ID: 16522
-// Function ID: 16523
+// Module ID: 16789
+// Function ID: 16790
 // Name: QuestBottomSheetHooks
-// Dependencies: [5, 19, 6558, 16491, 16518, 5127, 9996, 16523, 9961, 9964, 6565, 8430, 6561, 2]
+// Dependencies: [5, 19, 6929, 16757, 16785, 5315, 9988, 16790, 9917, 9921, 6936, 8451, 6932, 2]
 // Exports: useMobileActivityPressHandler, useWatchTaskPressHandler
 
-// Module 16522 (QuestBottomSheetHooks)
-import QuestConstants from "QuestConstants" /* 6558 */;
-import QuestTypes from "QuestTypes" /* 6561 */;
-import AdCreativeType from "AdCreativeType" /* 6565 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 8430 */;
-import captureAdUserAction2 from "captureAdUserAction" /* 9961 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9964 */;
-import openVideoQuestModalDefault from "openVideoQuestModal" /* 16523 */;
+// Module 16789 (QuestBottomSheetHooks)
+import QuestConstants from "QuestConstants" /* 6929 */;
+import QuestTypes from "QuestTypes" /* 6932 */;
+import AdCreativeType from "AdCreativeType" /* 6936 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 8451 */;
+import captureAdUserAction2 from "captureAdUserAction" /* 9917 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9921 */;
+import openVideoQuestModalDefault from "openVideoQuestModal" /* 16790 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -102,7 +102,7 @@ export function useMobileActivityPressHandler(questId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -145,7 +145,7 @@ export function useMobileActivityPressHandler(questId) {
           }
           captureAdUserAction(obj6);
           launchMobileActivity = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } catch (tmp11) {
         launchMobileActivity = 3;

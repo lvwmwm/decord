@@ -1,31 +1,31 @@
-// Module ID: 10211
-// Function ID: 10212
+// Module ID: 14631
+// Function ID: 14632
 // Name: UserProfileAddGameActionSheet
-// Dependencies: [32, 19, 17, 502, 10212, 8069, 21, 4913, 575, 7045, 2151, 2152, 7977, 5600, 10213, 5488, 7426, 10217, 504, 10218, 6958, 10219, 9931, 10225, 10220, 10221, 10222, 4922, 1112, 5923, 8136, 6680, 5127, 10210, 5141, 7515, 7427, 7020, 5504, 7432, 2]
+// Dependencies: [32, 19, 17, 502, 14632, 6195, 21, 5101, 575, 6202, 2153, 2154, 8116, 5788, 13422, 5676, 7463, 13421, 504, 14633, 6229, 14634, 10931, 14640, 14635, 14636, 14637, 5110, 1112, 6167, 6440, 9271, 5315, 14630, 5329, 7565, 7464, 7105, 5692, 7469, 2]
 // Exports: default
 
-// Module 10211 (UserProfileAddGameActionSheet)
+// Module 14631 (UserProfileAddGameActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;
-import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2151 */;
-import StringUtils from "StringUtils" /* 2152 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 4922 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import _extends from "_extends" /* 6680 */;
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 6958 */;
-import TableRow2 from "TableRow" /* 7045 */;
-import Constants from "Constants" /* 8069 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8136 */;
-import openUserProfileAddGameActionSheet from "openUserProfileAddGameActionSheet" /* 10210 */;
-import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 10213 */;
-import WidgetUtils from "WidgetUtils" /* 10222 */;
+import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2153 */;
+import StringUtils from "StringUtils" /* 2154 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5110 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+import Constants from "Constants" /* 6195 */;
+import TableRow2 from "TableRow" /* 6202 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 6229 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 6440 */;
+import _extends from "_extends" /* 9271 */;
+import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13422 */;
+import openUserProfileAddGameActionSheet from "openUserProfileAddGameActionSheet" /* 14630 */;
+import WidgetUtils from "WidgetUtils" /* 14637 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import WidgetStore from "WidgetStore" /* 10212 */;
+import WidgetStore from "WidgetStore" /* 14632 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let map, set;
@@ -91,13 +91,13 @@ let closure_12 = react.memo(function AddGameRow(option) {
     const tmp12 = require;
     if (obj3.isNullOrEmpty(tmp7Result)) {
       const obj4 = { size: "sm", style: tmp.gameIcon };
-      tmp11Result = tmp11(tmp12(7977).UnknownGameIcon, obj4);
+      tmp11Result = tmp11(tmp12(8116).UnknownGameIcon, obj4);
     } else {
       const obj5 = { style: items, source: obj6 };
       items = [, ];
       ({ gameIcon: arr[0], gameIconBackground: arr[1] } = tmp);
       obj6 = { uri: tmp7Result };
-      tmp11Result = tmp11(tmp5(5600), obj5);
+      tmp11Result = tmp11(tmp5(5788), obj5);
     }
     let platformAvailability;
     tmp5Result = GamePlatformBadgeRowDefault;
@@ -366,7 +366,7 @@ export default function UserProfileAddGameActionSheet(widgetType) {
       if (gameIds.includes(gameId)) {
         onAddGame(gameId);
       }
-      const AccessibilityAnnouncer = tmp5(4922).AccessibilityAnnouncer;
+      const AccessibilityAnnouncer = tmp5(5110).AccessibilityAnnouncer;
       const announce = AccessibilityAnnouncer.announce;
       const intl = tmp5(1112).intl;
       announce(intl.string(intl4.t.q0U3DE));

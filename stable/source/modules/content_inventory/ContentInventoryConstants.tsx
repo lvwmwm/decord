@@ -1,9 +1,9 @@
-// Module ID: 9776
-// Function ID: 9777
+// Module ID: 8819
+// Function ID: 8820
 // Name: ContentInventoryConstants
 // Dependencies: [2]
 
-// Module 9776 (ContentInventoryConstants)
+// Module 8819 (ContentInventoryConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/content_inventory/ContentInventoryConstants.tsx");

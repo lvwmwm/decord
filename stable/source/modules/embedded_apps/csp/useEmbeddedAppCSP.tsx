@@ -1,21 +1,21 @@
-// Module ID: 10818
-// Function ID: 10819
+// Module ID: 10290
+// Function ID: 10291
 // Name: useEmbeddedAppCSP
-// Dependencies: [5, 6947, 504, 6949, 6948, 5554, 2]
+// Dependencies: [5, 7739, 504, 7741, 7740, 5742, 2]
 // Exports: default
 
-// Module 10818 (useEmbeddedAppCSP)
-import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 6948 */;
-import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 6949 */;
+// Module 10290 (useEmbeddedAppCSP)
+import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 7740 */;
+import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 7741 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import EmbeddedAppCSPStore from "EmbeddedAppCSPStore" /* 6947 */;
+import EmbeddedAppCSPStore from "EmbeddedAppCSPStore" /* 7739 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;
 
 let tmp;
-const getURLForApplication = tmp(5554);
+const getURLForApplication = tmp(5742);
 let obj = {
   getQueryId(arg0) {
     let combined = null;
@@ -25,10 +25,10 @@ let obj = {
     }
     return combined;
   },
-  get(applicationRouterOrigin) {
+  get(arg0) {
     let policy = null;
-    if (null != applicationRouterOrigin) {
-      policy = EmbeddedAppCSPStore.getPolicy(applicationRouterOrigin);
+    if (null != arg0) {
+      policy = EmbeddedAppCSPStore.getPolicy(arg0);
     }
     return policy;
   },
@@ -50,7 +50,7 @@ let closure_2 = _asyncToGenerator(async (arg0, value) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -79,7 +79,7 @@ let closure_2 = _asyncToGenerator(async (arg0, value) => {
         return obj;
       }
       c1 = 3;
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: null };
     } catch (tmp8) {
       c1 = 3;
       throw tmp8;

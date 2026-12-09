@@ -1,12 +1,12 @@
-// Module ID: 10242
-// Function ID: 10243
+// Module ID: 14655
+// Function ID: 14656
 // Name: useWidgetGamePress
-// Dependencies: [9765, 9774, 2]
+// Dependencies: [8803, 8812, 2]
 // Exports: default
 
-// Module 10242 (useWidgetGamePress)
-import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9765 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9774 */;
+// Module 14655 (useWidgetGamePress)
+import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 8803 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8812 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/native/useWidgetGamePress.tsx");

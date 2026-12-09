@@ -1,11 +1,11 @@
-// Module ID: 18386
-// Function ID: 18387
+// Module ID: 18662
+// Function ID: 18663
 // Name: conjurePublishHistoryRequests
-// Dependencies: [5, 14752, 2]
+// Dependencies: [5, 14813, 2]
 // Exports: fetchPublishHistory, fetchPublishHistoryNotes
 
-// Module 18386 (conjurePublishHistoryRequests)
-import conjureWorkerFetch from "conjureWorkerFetch" /* 14752 */;
+// Module 18662 (conjurePublishHistoryRequests)
+import conjureWorkerFetch from "conjureWorkerFetch" /* 14813 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -54,7 +54,7 @@ obj = function _fetchPublishHistoryNotes() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

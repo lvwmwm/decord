@@ -1,12 +1,12 @@
-// Module ID: 15839
-// Function ID: 15840
+// Module ID: 16093
+// Function ID: 16094
 // Name: ProfileCustomizationSetting
-// Dependencies: [1071, 11942, 1112, 15840, 2]
+// Dependencies: [1071, 12030, 1112, 16094, 2]
 
-// Module 15839 (ProfileCustomizationSetting)
+// Module 16093 (ProfileCustomizationSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import SettingBuilders from "SettingBuilders" /* 11942 */;
+import SettingBuilders from "SettingBuilders" /* 12030 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -22,7 +22,7 @@ const obj = {
   screen: {
     route: UserSettingsSections.PROFILE_CUSTOMIZATION,
     getComponent() {
-      return require("ProfileCustomizationSettingScreen").default;
+      return require("ProfileCustomizationSettingScreenExperimentWrapper").default;
     }
   }
 };

@@ -1,25 +1,25 @@
-// Module ID: 9961
-// Function ID: 9962
+// Module ID: 9917
+// Function ID: 9918
 // Name: captureAdUserAction
-// Dependencies: [5, 8404, 1071, 6565, 8421, 8400, 8430, 8436, 1255, 1268, 1378, 8377, 9962, 8431, 8412, 9964, 2]
+// Dependencies: [5, 8433, 1071, 6936, 8441, 8420, 8451, 8457, 1257, 1270, 1380, 8307, 9918, 8452, 8440, 9921, 2]
 // Exports: captureAdUserAction
 
-// Module 9961 (captureAdUserAction)
+// Module 9917 (captureAdUserAction)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import PlatformUtils from "PlatformUtils" /* 1378 */;
-import AdCreativeType from "AdCreativeType" /* 6565 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 8377 */;
-import QuestDataUtils from "QuestDataUtils" /* 8400 */;
-import getQuestLogger from "getQuestLogger" /* 8412 */;
-import AnalyticsActions from "AnalyticsActions" /* 8421 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 8430 */;
-import AdDataUtils from "AdDataUtils" /* 8431 */;
-import QuestHomeSearchSession from "QuestHomeSearchSession" /* 8436 */;
-import BrandSafetyContext from "BrandSafetyContext" /* 9962 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9964 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import AdCreativeType from "AdCreativeType" /* 6936 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 8307 */;
+import QuestDataUtils from "QuestDataUtils" /* 8420 */;
+import getQuestLogger from "getQuestLogger" /* 8440 */;
+import AnalyticsActions from "AnalyticsActions" /* 8441 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 8451 */;
+import AdDataUtils from "AdDataUtils" /* 8452 */;
+import QuestHomeSearchSession from "QuestHomeSearchSession" /* 8457 */;
+import BrandSafetyContext from "BrandSafetyContext" /* 9918 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9921 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import QuestStore from "QuestStore" /* 8404 */;
+import QuestStore from "QuestStore" /* 8433 */;
 import size from "module_2" /* 2 */;
 
 let c2, c5, c7, c8, click_id;
@@ -55,7 +55,7 @@ let obj = function _emitClickEventWithCreative() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -151,7 +151,7 @@ let obj = function _emitClickEventWithCreative() {
             trackQuestEvent(obj13);
           }
           c8 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } catch (tmp54) {
         c8 = 3;
@@ -180,7 +180,7 @@ obj = function _handleClickInternalAction() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -230,7 +230,7 @@ obj = function _handleClickInternalAction() {
             return { value, done: true };
           }
           c3 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         } catch (tmp8) {
           c3 = 3;
           throw tmp8;
@@ -253,7 +253,7 @@ obj = function _handleClickExternalAdvertiserCtaAction() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -281,7 +281,7 @@ obj = function _handleClickExternalAdvertiserCtaAction() {
           return obj;
         } else {
           c1 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } catch (tmp6) {
         c1 = 3;
@@ -385,7 +385,7 @@ obj = function _handleViewInternalSurfaceImpressionAction() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -453,7 +453,7 @@ obj = function _handleViewInternalSurfaceImpressionAction() {
           track(QUEST_CONTENT_VIEWED, obj8);
         }
         c5 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       } catch (tmp30) {
         c5 = 3;
         throw tmp30;

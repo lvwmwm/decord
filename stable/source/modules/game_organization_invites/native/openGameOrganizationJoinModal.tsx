@@ -1,12 +1,12 @@
-// Module ID: 12231
-// Function ID: 12232
+// Module ID: 12391
+// Function ID: 12392
 // Name: openGameOrganizationJoinModal
-// Dependencies: [5, 11901, 12232, 12236, 6429, 12239, 2119, 2]
+// Dependencies: [5, 11985, 12392, 12396, 6188, 12399, 2121, 2]
 // Exports: default
 
-// Module 12231 (openGameOrganizationJoinModal)
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11901 */;
-import checkGameOrganizationJoinEligibilityDefault from "checkGameOrganizationJoinEligibility" /* 12232 */;
+// Module 12391 (openGameOrganizationJoinModal)
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11985 */;
+import checkGameOrganizationJoinEligibilityDefault from "checkGameOrganizationJoinEligibility" /* 12392 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -26,7 +26,7 @@ let obj = function _openGameOrganizationJoinModal() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -64,7 +64,7 @@ let obj = function _openGameOrganizationJoinModal() {
               }
             }
             c4 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } catch (tmp24) {
           c4 = 3;

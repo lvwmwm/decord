@@ -1,26 +1,26 @@
-// Module ID: 14025
-// Function ID: 14026
+// Module ID: 9883
+// Function ID: 9884
 // Name: TieredTenureBadgeActionSheet
-// Dependencies: [19, 17, 1386, 1388, 1071, 21, 4913, 575, 13968, 6963, 14026, 5600, 5504, 1112, 13962, 504, 14027, 2108, 5930, 1263, 1628, 8194, 5127, 8067, 10955, 10957, 5141, 5145, 2]
+// Dependencies: [19, 17, 1388, 1390, 1071, 21, 5101, 575, 9884, 6234, 9909, 5788, 5692, 1112, 9910, 504, 9880, 2110, 6174, 1265, 1630, 8167, 5315, 6191, 9692, 9695, 5329, 5333, 2]
 // Exports: default
 
-// Module 14025 (TieredTenureBadgeActionSheet)
+// Module 9883 (TieredTenureBadgeActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import FastImageDefault from "FastImage" /* 5600 */;
-import TieredTenureBadgeUtils from "TieredTenureBadgeUtils" /* 6963 */;
-import showUserProfileActionSheet from "showUserProfileActionSheet" /* 8067 */;
-import openUserSettings from "openUserSettings" /* 8194 */;
-import useMobileTenureBadgeImages from "useMobileTenureBadgeImages" /* 13968 */;
-import useTenureBadgeRequirementString from "useTenureBadgeRequirementString" /* 14026 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import FastImageDefault from "FastImage" /* 5788 */;
+import showUserProfileActionSheet from "showUserProfileActionSheet" /* 6191 */;
+import TieredTenureBadgeUtils from "TieredTenureBadgeUtils" /* 6234 */;
+import openUserSettings from "openUserSettings" /* 8167 */;
+import useMobileTenureBadgeImages from "useMobileTenureBadgeImages" /* 9884 */;
+import useTenureBadgeRequirementString from "useTenureBadgeRequirementString" /* 9909 */;
 import react_mod from "react" /* 19 */;
-import UserStore from "UserStore" /* 1386 */;
-import PremiumConstants from "PremiumConstants" /* 1388 */;
+import UserStore from "UserStore" /* 1388 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -71,7 +71,7 @@ function TieredTenureBadgeItem(arg0) {
     const obj3 = { resizeMode: "contain", source: small };
     items1 = [authStore(FastImageDefault, obj3), , , ];
     const obj4 = { style: tmp.badgeName, variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: intl.string(tieredTenureBadgeData.nameUnformatted) };
-    const Text = tmp2(5504).Text;
+    const Text = tmp2(5692).Text;
     intl = tmp2(1112).intl;
     items1[1] = authStore(Text, obj4);
     const obj5 = { style: tmp.badgeRequirement, variant: "body-xs/normal", color: "mobile-text-heading-primary", children: tmp7 };
@@ -82,7 +82,7 @@ function TieredTenureBadgeItem(arg0) {
     }
     if (isUsersBadge) {
       const obj6 = { style: tmp.badgePremiumSince, variant: "body-xs/normal", color: "text-muted", children: formatToPlainString(Hu4jfi, obj7) };
-      const Text2 = tmp2(5504).Text;
+      const Text2 = tmp2(5692).Text;
       const intl2 = tmp2(1112).intl;
       formatToPlainString = intl2.formatToPlainString;
       const _Date = Date;

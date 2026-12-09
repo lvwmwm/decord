@@ -1,14 +1,14 @@
-// Module ID: 11982
-// Function ID: 11983
+// Module ID: 11621
+// Function ID: 11622
 // Name: conjureMessageAuthors
-// Dependencies: [5, 19, 1386, 6954, 504, 2]
+// Dependencies: [5, 19, 1388, 6192, 504, 2]
 // Exports: requestMessageAuthor, resolveMessageAuthor, useMessageAuthorUser
 
-// Module 11982 (conjureMessageAuthors)
-import UserActionCreatorsAll from "UserActionCreators" /* 6954 */;
+// Module 11621 (conjureMessageAuthors)
+import UserActionCreatorsAll from "UserActionCreators" /* 6192 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1386 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -32,7 +32,7 @@ let obj = function _settle() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -64,7 +64,7 @@ let obj = function _settle() {
               c3 = 0;
             }
             c1 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } catch (tmp4) {
           if (0 === c3) {

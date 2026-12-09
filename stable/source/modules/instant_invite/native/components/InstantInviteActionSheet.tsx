@@ -1,28 +1,28 @@
-// Module ID: 8064
-// Function ID: 8065
+// Module ID: 10497
+// Function ID: 10498
 // Name: InstantInviteActionSheet
-// Dependencies: [32, 19, 17, 4767, 8053, 4784, 4845, 1071, 21, 4913, 575, 8065, 1628, 7520, 7539, 6864, 504, 5633, 8066, 8051, 7267, 5127, 8067, 13198, 1195, 14653, 5141, 7515, 1112, 1186, 14655, 14659, 14661, 7427, 13194, 13668, 14693, 2]
+// Dependencies: [32, 19, 17, 4955, 10489, 4972, 5033, 1071, 21, 5101, 575, 10498, 1630, 6437, 6438, 7573, 504, 5821, 10499, 10488, 5835, 5315, 6191, 10500, 1196, 10502, 5329, 7565, 1112, 1187, 10508, 10512, 10516, 7464, 10505, 10553, 10554, 2]
 // Exports: default
 
-// Module 8064 (InstantInviteActionSheet)
+// Module 10497 (InstantInviteActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1195 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import InviteCodeUtils from "InviteCodeUtils" /* 5633 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 8051 */;
-import UserPlaceholderRowDefault from "UserPlaceholderRow" /* 8065 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 8067 */;
-import HubProgressActionCreators from "HubProgressActionCreators" /* 13198 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+import InviteCodeUtils from "InviteCodeUtils" /* 5821 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6191 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10488 */;
+import UserPlaceholderRowDefault from "UserPlaceholderRow" /* 10498 */;
+import HubProgressActionCreators from "HubProgressActionCreators" /* 10500 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import StageInstanceStore from "StageInstanceStore" /* 4767 */;
-import CreateInviteModalStore from "CreateInviteModalStore" /* 8053 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import PermissionStore from "PermissionStore" /* 4845 */;
+import StageInstanceStore from "StageInstanceStore" /* 4955 */;
+import CreateInviteModalStore from "CreateInviteModalStore" /* 10489 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import PermissionStore from "PermissionStore" /* 5033 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_12;

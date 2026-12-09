@@ -1,16 +1,16 @@
-// Module ID: 16899
-// Function ID: 16900
+// Module ID: 17166
+// Function ID: 17167
 // Name: ClearWebBrowserDataSetting
-// Dependencies: [5, 8712, 5866, 1112, 5624, 5595, 11942, 1378, 1091, 2]
+// Dependencies: [5, 9614, 6110, 1112, 5812, 5783, 12030, 1380, 1091, 2]
 
-// Module 16899 (ClearWebBrowserDataSetting)
+// Module 17166 (ClearWebBrowserDataSetting)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import intl4 from "intl" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1378 */;
-import BrowserManager from "BrowserManager" /* 5624 */;
-import SettingsConstants from "SettingsConstants" /* 8712 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import BrowserManager from "BrowserManager" /* 5812 */;
+import SettingsConstants from "SettingsConstants" /* 9614 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SettingBuilders from "SettingBuilders" /* 11942 */;
+import SettingBuilders from "SettingBuilders" /* 12030 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -56,7 +56,7 @@ let obj = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -90,7 +90,7 @@ let obj = {
             intl = tmp3(c2[3]).intl;
             open("web-browser-data-cleared", obj6);
             c2 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } catch (tmp6) {
           c2 = 3;

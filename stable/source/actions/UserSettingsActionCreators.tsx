@@ -1,20 +1,20 @@
-// Module ID: 5826
-// Function ID: 5827
+// Module ID: 6076
+// Function ID: 6077
 // Name: UserSettingsActionCreators
-// Dependencies: [5, 4937, 1192, 1191, 1071, 1194, 4743, 1195, 1226, 572, 4973, 4738, 2]
+// Dependencies: [5, 5125, 1193, 1192, 1071, 1195, 4931, 1196, 1227, 572, 5161, 4926, 2]
 // Exports: saveClientTheme, saveGuildFolders
 
-// Module 5826 (UserSettingsActionCreators)
+// Module 6076 (UserSettingsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1195 */;
-import wrappers from "wrappers" /* 1226 */;
-import UserSettings from "UserSettings" /* 4738 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
+import wrappers from "wrappers" /* 1227 */;
+import UserSettings from "UserSettings" /* 4926 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 4937 */;
-import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1192 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
-import ThemeConstants from "ThemeConstants" /* 1194 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5125 */;
+import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1193 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
+import ThemeConstants from "ThemeConstants" /* 1195 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -86,7 +86,7 @@ let obj = {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         let c2;
@@ -170,7 +170,7 @@ let obj = {
           } else if (1 === tmp4) {
             c2 = 0;
             c3 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           } else if (arg0 === 1) {
             c3 = 3;
             throw value;
@@ -203,7 +203,7 @@ let obj = {
           obj9 = { appearance: obj5 };
           dispatch(obj8);
           c3 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         } catch (tmp25) {
           if (0 === c2) {
             c3 = 3;
@@ -357,7 +357,7 @@ export function saveClientTheme(backgroundGradientPresetId, INFREQUENT_USER_ACTI
       arg0.theme = DARK;
       let obj2;
       if (null != backgroundGradientPresetId) {
-        const UInt32Value = tmp3(1226).UInt32Value;
+        const UInt32Value = tmp3(1227).UInt32Value;
         const obj = { value: tmp13 };
         obj2 = UInt32Value.create(obj);
       }

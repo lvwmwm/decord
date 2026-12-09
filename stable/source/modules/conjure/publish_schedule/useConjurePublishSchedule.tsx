@@ -1,13 +1,13 @@
-// Module ID: 18344
-// Function ID: 18345
+// Module ID: 18614
+// Function ID: 18615
 // Name: useConjurePublishSchedule
-// Dependencies: [5, 32, 19, 6967, 504, 14755, 1112, 4190, 14756, 2]
+// Dependencies: [5, 32, 19, 7751, 504, 14816, 1112, 4284, 14817, 2]
 // Exports: default
 
-// Module 18344 (useConjurePublishSchedule)
+// Module 18614 (useConjurePublishSchedule)
 import intl3 from "intl" /* 1112 */;
-import _modDef4190 from "module_4190" /* 4190 */;
-import ConjureConnectionStore2 from "ConjureConnectionStore" /* 6967 */;
+import _modDef4284 from "module_4284" /* 4284 */;
+import ConjureConnectionStore2 from "ConjureConnectionStore" /* 7751 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -83,7 +83,7 @@ export default function useConjurePublishSchedule(arg0, arg1) {
         nextPromise.catch(() => {
           if (ref.current.value === closure_1) {
             const intl = intl3.intl;
-            closure_8(intl.string(_modDef4190.n25haz));
+            closure_8(intl.string(_modDef4284.n25haz));
             closure_4(false);
           }
         });
@@ -120,7 +120,7 @@ export default function useConjurePublishSchedule(arg0, arg1) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -207,7 +207,7 @@ export default function useConjurePublishSchedule(arg0, arg1) {
                   closure_129_7(false);
                 }
                 c5 = 3;
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: null };
               } else {
                 closure_129_3(tmp);
                 result = closure_129_9;
@@ -224,7 +224,7 @@ export default function useConjurePublishSchedule(arg0, arg1) {
             }
           }
           c5 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         } catch (tmp72) {
           message = tmp72;
           if (0 === c3) {

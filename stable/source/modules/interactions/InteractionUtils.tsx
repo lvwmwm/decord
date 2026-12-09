@@ -1,20 +1,20 @@
-// Module ID: 10635
-// Function ID: 10636
+// Module ID: 8886
+// Function ID: 8887
 // Name: InteractionUtils
-// Dependencies: [5, 502, 8249, 1071, 11, 8459, 10554, 5973, 1284, 2117, 8250, 10636, 572, 5974, 2, 5971]
+// Dependencies: [5, 502, 8302, 1071, 11, 8172, 8887, 6458, 1286, 2119, 8303, 8888, 572, 6459, 2, 6456]
 // Exports: canRetryInteractionData, executeMessageComponentInteraction, getInteractionInitialResponseDeadlineTimestamp, getInteractionStatusViewState, getInteractionTimeoutTimestamp
 
-// Module 10635 (InteractionUtils)
+// Module 8886 (InteractionUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import Server from "Server" /* 2117 */;
-import interactionCallbackErrorReason from "interactionCallbackErrorReason" /* 5971 */;
-import InteractionTypes from "InteractionTypes" /* 5973 */;
-import InteractionActionCreators from "InteractionActionCreators" /* 10554 */;
-import _slicedToArray from "_slicedToArray" /* 10636 */;
+import Server from "Server" /* 2119 */;
+import interactionCallbackErrorReason from "interactionCallbackErrorReason" /* 6456 */;
+import InteractionTypes from "InteractionTypes" /* 6458 */;
+import InteractionActionCreators from "InteractionActionCreators" /* 8887 */;
+import _slicedToArray from "_slicedToArray" /* 8888 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import InteractionStore from "InteractionStore" /* 8249 */;
+import InteractionStore from "InteractionStore" /* 8302 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -70,7 +70,7 @@ let obj = function _executeMessageComponentInteraction() {
       } else if (2 === tmp4) {
         custom_id = 0;
         application_id = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       } else if (3 === tmp4) {
         if (arg0 === 1) {
           application_id = 3;
@@ -129,9 +129,9 @@ let obj = function _executeMessageComponentInteraction() {
         obj = { value, done: true };
         return obj;
       }
-      await "HermesInternal";
+      await "JSON";
       ({ componentType: c0, messageId: c1, messageFlags: c2, customId: c3, componentId: c4, applicationId: c5, channelId: c6, guildId: c7, localState: c8 } = closure_0);
-      return "Path";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;
@@ -203,7 +203,7 @@ function handleInteractionResponse(nonce, ok, applicationId, channelId, guildId)
                   dispatch2(obj2);
                 }
                 let message;
-                const setFailed2 = tmp26(10554).setFailed;
+                const setFailed2 = tmp26(8887).setFailed;
                 InteractionActionCreators;
                 if (firstSkemaError != null) {
                   message = firstSkemaError.message;
@@ -378,7 +378,7 @@ export function canRetryInteractionData(interactionData) {
           } else {
             tmp4 = options1;
             items = options1;
-            if (options1[0].type !== tmp7(2117).ApplicationCommandOptionType.SUB_COMMAND) {
+            if (options1[0].type !== tmp7(2119).ApplicationCommandOptionType.SUB_COMMAND) {
               break;
             }
           }

@@ -1,13 +1,13 @@
-// Module ID: 8682
-// Function ID: 8683
+// Module ID: 14433
+// Function ID: 14434
 // Name: ForumPostActions
-// Dependencies: [1071, 8245, 7341, 8683, 1241, 5610, 1112, 2187, 8684, 7465, 1412, 8685, 4857, 4863, 2]
+// Dependencies: [1071, 8879, 7245, 8657, 1243, 5798, 1112, 2189, 14434, 7502, 1414, 8904, 5045, 5051, 2]
 // Exports: createDefaultReaction, createForumPostActions
 
-// Module 8682 (ForumPostActions)
+// Module 14433 (ForumPostActions)
 import Constants from "Constants" /* 1071 */;
-import ReactionUtils from "ReactionUtils" /* 4857 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8245 */;
+import ReactionUtils from "ReactionUtils" /* 5045 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8879 */;
 import size from "module_2" /* 2 */;
 
 const HelpdeskArticles = Constants.HelpdeskArticles;
@@ -37,7 +37,7 @@ export function createDefaultReaction(arg0) {
         if (str2 == null) {
           str2 = "";
         }
-        const obj4 = { id: emojiId, name: "a", animated: customGuildEmoji.animated, src: obj6.getEmojiURL(obj5), displayName: obj8.getAccessibilityLabelOrCheapFallbackUnsafe(obj7) };
+        const obj4 = { id: emojiId, name: "Array", animated: customGuildEmoji.animated, src: obj6.getEmojiURL(obj5), displayName: obj8.getAccessibilityLabelOrCheapFallbackUnsafe(obj7) };
         obj5 = { id: emojiId, animated: customGuildEmoji.animated, size: 48 };
         obj6 = emojiId(str2[10]);
         obj7 = {
@@ -57,11 +57,11 @@ export function createDefaultReaction(arg0) {
       if (emojiName == null) {
         str = "";
       }
-      let obj = { id: "Array", name: emojiName, animated: null, src: obj2.getURL(emojiName), displayName: obj3.getAccessibilityLabelOrCheapFallbackUnsafe(obj9) };
+      let obj = { id: "t", name: emojiName, animated: null, src: obj2.getURL(emojiName), displayName: obj3.getAccessibilityLabelOrCheapFallbackUnsafe(obj9) };
       obj2 = emojiId(str2[13]);
       obj9 = {
         expensive() {
-              const obj2 = { id: "Array", name: str, animated: null };
+              const obj2 = { id: "t", name: str, animated: null };
               const obj = ReactionUtils;
               return obj.getAccessibleEmojiDisplayName(false, 0, obj2);
             },
@@ -102,22 +102,22 @@ export function createForumPostActions(arg0) {
   const getAssetUriForEmbed = renderer_EmbedUtils.getAssetUriForEmbed;
   renderer_EmbedUtils;
   if (isFollowing) {
-    assetUriForEmbed = getAssetUriForEmbed(tmp4(7341));
+    assetUriForEmbed = getAssetUriForEmbed(tmp4(7245));
     tmp6 = tmp4;
     tmp8 = tmp;
   } else {
-    assetUriForEmbed = getAssetUriForEmbed(tmp4(8683));
+    assetUriForEmbed = getAssetUriForEmbed(tmp4(8657));
     tmp6 = tmp4;
     tmp8 = tmp;
   }
   if (null == assetUriForEmbed) {
     const _HermesInternal = HermesInternal;
-    const tmp6Result = tmp6(1241);
-    tmp6Result.captureMessage("Forum follow is null. isFollowing: " + isFollowing + " icon: " + tmp6(isFollowing ? 7341 : 8683));
+    const tmp6Result = tmp6(1243);
+    tmp6Result.captureMessage("Forum follow is null. isFollowing: " + isFollowing + " icon: " + tmp6(isFollowing ? 7245 : 8657));
   }
   let stringResult;
-  const tmp8Result = tmp8(8245);
-  const assetUriForEmbed1 = tmp8Result.getAssetUriForEmbed(tmp6(5610));
+  const tmp8Result = tmp8(8879);
+  const assetUriForEmbed1 = tmp8Result.getAssetUriForEmbed(tmp6(5798));
   if (!hasReactions) {
     let emoji;
     if (defaultReaction != null) {
@@ -130,18 +130,18 @@ export function createForumPostActions(arg0) {
   }
   let tmp14;
   if (showMediaPostSharePrompt) {
-    const obj = { title: intl2.string(tmp8(1112).t["5uAO7d"]), subtitle: formatToParts(YtCu5p, obj2), cta: intl4.string(tmp8(1112).t.C5UQC9), icon: tmp8Result3.getAssetUriForEmbed(tmp6(8684)), closeIcon: tmp8Result4.getAssetUriForEmbed(tmp6(7465)) };
+    const obj = { title: intl2.string(tmp8(1112).t["5uAO7d"]), subtitle: formatToParts(YtCu5p, obj2), cta: intl4.string(tmp8(1112).t.C5UQC9), icon: tmp8Result3.getAssetUriForEmbed(tmp6(14434)), closeIcon: tmp8Result4.getAssetUriForEmbed(tmp6(7502)) };
     intl2 = tmp8(1112).intl;
     const intl3 = tmp8(1112).intl;
     formatToParts = intl3.formatToParts;
     obj2 = { helpArticleUrl: obj3 };
     obj3 = { url: tmp6Result2.getCreatorSupportArticleURL(HelpdeskArticles.MEDIA_CHANNEL) };
     YtCu5p = tmp8(1112).t.YtCu5p;
-    tmp6Result2 = tmp6(2187);
+    tmp6Result2 = tmp6(2189);
     intl4 = tmp8(1112).intl;
-    tmp8Result3 = tmp8(8245);
+    tmp8Result3 = tmp8(8879);
     tmp14 = obj;
-    tmp8Result4 = tmp8(8245);
+    tmp8Result4 = tmp8(8879);
   }
   const obj4 = { numDisplayedReactions: 3, isFollowing, followIcon: assetUriForEmbed, followLabel: stringResult1, shareIcon: assetUriForEmbed1, shareLabel: intl6.string(tmp8(1112).t.Ej3B3Y), defaultReaction, addReactLabel: stringResult, sharePrompt: tmp14 };
   const intl5 = tmp8(1112).intl;

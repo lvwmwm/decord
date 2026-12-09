@@ -1,14 +1,14 @@
-// Module ID: 12483
-// Function ID: 12484
+// Module ID: 12676
+// Function ID: 12677
 // Name: handleForwardBreadcrumb
-// Dependencies: [5, 4762, 4784, 1071, 6834, 6511, 6516, 1255, 6867, 2]
+// Dependencies: [5, 4950, 4972, 1071, 8993, 7049, 7053, 1257, 7662, 2]
 // Exports: default
 
-// Module 12483 (handleForwardBreadcrumb)
-import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 6834 */;
+// Module 12676 (handleForwardBreadcrumb)
+import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 8993 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import GuildStore from "GuildStore" /* 4784 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import GuildStore from "GuildStore" /* 4972 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -33,7 +33,7 @@ let obj = function _handleForwardBreadcrumb() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -85,7 +85,7 @@ let obj = function _handleForwardBreadcrumb() {
               }
             }
             c6 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } else if (1 === did_lurk) {
           c4 = 0;

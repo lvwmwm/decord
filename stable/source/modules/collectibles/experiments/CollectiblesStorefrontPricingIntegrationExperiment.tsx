@@ -1,11 +1,11 @@
-// Module ID: 8964
-// Function ID: 8965
+// Module ID: 11312
+// Function ID: 11313
 // Name: CollectiblesStorefrontPricingIntegrationExperiment
-// Dependencies: [1450, 2]
+// Dependencies: [1452, 2]
 // Exports: getCollectiblesStorefrontPricingFetchOnShopButtonPrefetch, useCollectiblesStorefrontPricingIntegrationEnabled
 
-// Module 8964 (CollectiblesStorefrontPricingIntegrationExperiment)
-import ApexExperiment from "ApexExperiment" /* 1450 */;
+// Module 11312 (CollectiblesStorefrontPricingIntegrationExperiment)
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-10-collectibles-storefront-pricing-integration", kind: "user", defaultConfig: { enabled: false, fetchOnShopButtonPrefetch: false }, variations: { 0: { enabled: false, fetchOnShopButtonPrefetch: false }, 1: { enabled: true, fetchOnShopButtonPrefetch: true }, 2: { enabled: true, fetchOnShopButtonPrefetch: false } } };

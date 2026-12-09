@@ -1,15 +1,15 @@
-// Module ID: 12933
-// Function ID: 12934
+// Module ID: 13090
+// Function ID: 13091
 // Name: useEmbeddedAppsForChannel
-// Dependencies: [19, 5651, 1386, 4761, 504, 4834, 6864, 1254, 2]
+// Dependencies: [19, 6072, 1388, 4949, 504, 5022, 7573, 1256, 2]
 // Exports: default, useEmbeddedAppsByChannel, useEmbeddedAppsWithPresence
 
-// Module 12933 (useEmbeddedAppsForChannel)
-import EmbeddedActivitiesStore2 from "EmbeddedActivitiesStore" /* 4761 */;
-import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 6864 */;
+// Module 13090 (useEmbeddedAppsForChannel)
+import EmbeddedActivitiesStore2 from "EmbeddedActivitiesStore" /* 4949 */;
+import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7573 */;
 import react from "react" /* 19 */;
-import PresenceStore from "PresenceStore" /* 5651 */;
-import UserStore from "UserStore" /* 1386 */;
+import PresenceStore from "PresenceStore" /* 6072 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,12 +1,12 @@
-// Module ID: 8282
-// Function ID: 8283
+// Module ID: 8322
+// Function ID: 8323
 // Name: UserSettingsProto
-// Dependencies: [5, 1230, 502, 3, 4791, 4808, 12, 2]
+// Dependencies: [5, 1232, 502, 3, 4979, 4996, 12, 2]
 
-// Module 8282 (UserSettingsProto)
+// Module 8322 (UserSettingsProto)
 import LoggerDefault from "Logger" /* 3 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1230 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
@@ -79,7 +79,7 @@ class UserSettingsProto {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         while (true) {

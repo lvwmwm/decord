@@ -1,19 +1,19 @@
-// Module ID: 14870
-// Function ID: 14871
+// Module ID: 8521
+// Function ID: 8522
 // Name: GuildEventVoiceBanner
-// Dependencies: [19, 17, 4816, 6633, 21, 4913, 575, 8017, 504, 7633, 7575, 5127, 7592, 6494, 7568, 7030, 7587, 5511, 1112, 2]
+// Dependencies: [19, 17, 5004, 5833, 21, 5101, 575, 8522, 504, 8530, 8525, 5315, 8532, 8508, 8672, 6210, 8651, 5699, 1112, 2]
 
-// Module 14870 (GuildEventVoiceBanner)
+// Module 8521 (GuildEventVoiceBanner)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6633 */;
-import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 7568 */;
-import guild_scheduled_events_GuildScheduledEventModalActionCreators from "guild_scheduled_events/GuildScheduledEventModalActionCreators" /* 7592 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5833 */;
+import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 8532 */;
+import guild_scheduled_events_GuildScheduledEventModalActionCreators from "guild_scheduled_events/GuildScheduledEventModalActionCreators" /* 8672 */;
 import react from "react" /* 19 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4816 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -63,7 +63,7 @@ const memoResult = react.memo(function GuildEventVoiceBanner(channel) {
     if (tmp) {
       let obj = ActionSheetActionCreatorsDefault;
       obj.hideActionSheet();
-      const obj2 = guild_scheduled_events_GuildScheduledEventModalActionCreators;
+      const obj2 = GuildScheduledEventModalActionCreators;
       let result = obj2.openStartGuildEventModal(first, nextRecurrenceIdInEvent, () => {
         const obj = channel(first[13]);
         const result = obj.openVoiceChannelActionSheet(closure_1_0);

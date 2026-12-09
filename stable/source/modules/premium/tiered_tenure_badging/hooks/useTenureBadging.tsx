@@ -1,27 +1,27 @@
-// Module ID: 13962
-// Function ID: 13963
+// Module ID: 9910
+// Function ID: 9911
 // Name: useTenureBadging
-// Dependencies: [19, 6956, 1386, 2178, 1388, 504, 13963, 2108, 13964, 6963, 2]
+// Dependencies: [19, 6221, 1388, 2180, 1390, 504, 9911, 2110, 9881, 6234, 2]
 // Exports: usePremiumSinceForUser, useTieredTenureBadge, useTieredTenureBadgeData, useTieredTenureBadgeDataForUser, useTieredTenureBadgesFromSubscriptionData, useTieredTenureEarnedOnDate
 
-// Module 13962 (useTenureBadging)
+// Module 9910 (useTenureBadging)
 import react from "react" /* 19 */;
 import get_initialized from "get initialized" /* 504 */;
-import TieredTenureBadgeUtils from "TieredTenureBadgeUtils" /* 6963 */;
-import useTieredTenureBadgeForUser2 from "useTieredTenureBadgeForUser" /* 13963 */;
-import PremiumPerkGates from "PremiumPerkGates" /* 13964 */;
-import UserProfileStore from "UserProfileStore" /* 6956 */;
-import UserStore from "UserStore" /* 1386 */;
-import SubscriptionStore from "SubscriptionStore" /* 2178 */;
-import PremiumConstants from "PremiumConstants" /* 1388 */;
+import TieredTenureBadgeUtils from "TieredTenureBadgeUtils" /* 6234 */;
+import PremiumPerkGates from "PremiumPerkGates" /* 9881 */;
+import useTieredTenureBadgeForUser2 from "useTieredTenureBadgeForUser" /* 9911 */;
+import UserProfileStore from "UserProfileStore" /* 6221 */;
+import UserStore from "UserStore" /* 1388 */;
+import SubscriptionStore from "SubscriptionStore" /* 2180 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 let _require, userProfile;
 
 let metroImportDefault;
 let metroRequire;
-const f105336 = () => authStore.getCurrentUser();
-const f105342 = () => premiumTypeSubscription.getPremiumTypeSubscription();
+const f96909 = () => authStore.getCurrentUser();
+const f96915 = () => premiumTypeSubscription.getPremiumTypeSubscription();
 function usePremiumSince() {
   let currentUser;
   let require;
@@ -121,7 +121,7 @@ export { TieredTenureBadgeStatus };
 export function useTieredTenureBadge() {
   const items = [UserStore];
   const obj = get_initialized;
-  const stateFromStores = obj.useStateFromStores(items, f105336);
+  const stateFromStores = obj.useStateFromStores(items, f96909);
   let id;
   const useTieredTenureBadgeForUser = useTieredTenureBadgeForUser2.useTieredTenureBadgeForUser;
   useTieredTenureBadgeForUser2;
@@ -187,7 +187,7 @@ export function useTieredTenureBadgesFromSubscriptionData() {
   const obj3 = PremiumPerkGates;
   if (obj3.canUseTenureBadge(stateFromStores)) {
     let premiumSince;
-    const getEarnedTenureBadge = tmp(6963).getEarnedTenureBadge;
+    const getEarnedTenureBadge = tmp(6234).getEarnedTenureBadge;
     TieredTenureBadgeUtils;
     if (stateFromStores1 != null) {
       premiumSince = stateFromStores1.premiumSince;
@@ -199,7 +199,7 @@ export function useTieredTenureBadgesFromSubscriptionData() {
 export function useTieredTenureEarnedOnDate() {
   const items = [UserStore];
   const obj = get_initialized;
-  const stateFromStores = obj.useStateFromStores(items, f105336);
+  const stateFromStores = obj.useStateFromStores(items, f96909);
   let id;
   const useTieredTenureBadgeForUser = useTieredTenureBadgeForUser2.useTieredTenureBadgeForUser;
   useTieredTenureBadgeForUser2;
@@ -212,7 +212,7 @@ export function useTieredTenureEarnedOnDate() {
   }
   const items1 = [SubscriptionStore];
   const tmpResult = get_initialized;
-  const stateFromStores1 = tmpResult.useStateFromStores(items1, f105342);
+  const stateFromStores1 = tmpResult.useStateFromStores(items1, f96915);
   let earnedOnDate = null;
   if (null != tieredTenureBadgeForUser) {
     earnedOnDate = null;
@@ -245,7 +245,7 @@ export function useTieredTenureBadgeData() {
   }
   const items1 = [tmp3];
   const tmpResult8 = get_initialized;
-  const stateFromStores1 = tmpResult8.useStateFromStores(items1, f105336);
+  const stateFromStores1 = tmpResult8.useStateFromStores(items1, f96909);
   let id1;
   const useTieredTenureBadgeForUser = useTieredTenureBadgeForUser2.useTieredTenureBadgeForUser;
   useTieredTenureBadgeForUser2;
@@ -258,7 +258,7 @@ export function useTieredTenureBadgeData() {
   }
   const items2 = [SubscriptionStore];
   const tmpResult10 = get_initialized;
-  const stateFromStores2 = tmpResult10.useStateFromStores(items2, f105342);
+  const stateFromStores2 = tmpResult10.useStateFromStores(items2, f96915);
   let earnedOnDate = null;
   if (null != tieredTenureBadgeForUser1) {
     earnedOnDate = null;

@@ -1,11 +1,11 @@
-// Module ID: 11990
-// Function ID: 11991
+// Module ID: 12084
+// Function ID: 12085
 // Name: MobileTimestampUpdatingExperiment
-// Dependencies: [1450, 2]
+// Dependencies: [1452, 2]
 // Exports: useIsMobileTimestampUpdatingEnabled
 
-// Module 11990 (MobileTimestampUpdatingExperiment)
-import ApexExperiment from "ApexExperiment" /* 1450 */;
+// Module 12084 (MobileTimestampUpdatingExperiment)
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-10-mobile-timestamp-updating", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

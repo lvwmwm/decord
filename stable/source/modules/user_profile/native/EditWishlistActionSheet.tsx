@@ -1,28 +1,28 @@
-// Module ID: 14630
-// Function ID: 14631
+// Module ID: 15126
+// Function ID: 15127
 // Name: EditWishlistActionSheet
-// Dependencies: [32, 19, 17, 4914, 8983, 8984, 1386, 6956, 8069, 5142, 21, 4913, 575, 1653, 5123, 504, 1628, 7520, 7539, 14444, 14601, 14534, 8990, 8136, 13506, 1112, 5145, 7348, 7556, 13938, 7591, 5620, 2]
+// Dependencies: [32, 19, 17, 5102, 11176, 11177, 1388, 6221, 6195, 5330, 21, 5101, 575, 1655, 5311, 504, 1630, 6437, 6438, 14941, 15097, 15031, 11183, 6440, 9866, 1112, 5333, 6198, 7607, 11733, 8002, 5808, 2]
 // Exports: default
 
-// Module 14630 (EditWishlistActionSheet)
+// Module 15126 (EditWishlistActionSheet)
 import nativeDefault from "native" /* 575 */;
-import _mod1653 from "module_1653" /* 1653 */;
-import timing_timing from "timing/timing" /* 5123 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 5142 */;
-import Constants from "Constants" /* 8069 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8136 */;
-import WishlistRecord from "WishlistRecord" /* 8984 */;
-import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8990 */;
-import WishlistVisibility2 from "WishlistVisibility" /* 14601 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import timing_timing from "timing/timing" /* 5311 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 5330 */;
+import Constants from "Constants" /* 6195 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 6440 */;
+import WishlistRecord from "WishlistRecord" /* 11177 */;
+import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 11183 */;
+import WishlistVisibility2 from "WishlistVisibility" /* 15097 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 4914 */;
-import WishlistStore from "WishlistStore" /* 8983 */;
-import UserStore from "UserStore" /* 1386 */;
-import UserProfileStore from "UserProfileStore" /* 6956 */;
+import AccessibilityStore from "AccessibilityStore" /* 5102 */;
+import WishlistStore from "WishlistStore" /* 11176 */;
+import UserStore from "UserStore" /* 1388 */;
+import UserProfileStore from "UserProfileStore" /* 6221 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -51,7 +51,7 @@ obj3 = { flex: 1, justifyContent: "center", alignItems: "center", paddingTop: na
 obj4 = { marginBottom: nativeDefault.space.PX_16 };
 rect = { position: "absolute", top: nativeDefault.space.PX_8, right: nativeDefault.space.PX_8, zIndex: 1 };
 let closure_16 = createStyles(obj);
-const LinearTransition = _mod1653.LinearTransition;
+const LinearTransition = _mod1655.LinearTransition;
 const springifyResult = LinearTransition.springify();
 const massResult = springifyResult.mass(0.8);
 const dampingResult = massResult.damping(100);
@@ -112,15 +112,15 @@ export default function EditWishlistActionSheet(wishlistId) {
   let items = [stateFromStores2];
   _slicedToArray = obj.useStateFromStores(items, () => stateFromStores2.useReducedMotion);
   const tmp4 = analyticsContext;
-  const bottom = analyticsContext(1628)().bottom;
-  let tmp5 = analyticsContext(7520);
+  const bottom = analyticsContext(1630)().bottom;
+  let tmp5 = analyticsContext(6437);
   if (analyticsLocations1 == null) {
     analyticsLocations1 = [];
   }
-  analyticsLocations = tmp5(analyticsLocations1, tmp4(7539).USER_PROFILE_EDIT_WISHLIST_ACTION_SHEET).analyticsLocations;
+  analyticsLocations = tmp5(analyticsLocations1, tmp4(6438).USER_PROFILE_EDIT_WISHLIST_ACTION_SHEET).analyticsLocations;
   let obj2 = { maxWidth: ACTION_SHEET_MAX_WIDTH };
-  ({ cardWidth: c5, rowWidth } = tmp4(14444)(obj2));
-  const tmp6 = tmp4(14444)(obj2);
+  ({ cardWidth: c5, rowWidth } = tmp4(14941)(obj2));
+  const tmp6 = tmp4(14941)(obj2);
   if (null != rowWidth) {
     let obj3 = { width: rowWidth };
     tmp7 = obj3;
@@ -196,16 +196,16 @@ export default function EditWishlistActionSheet(wishlistId) {
     const result = obj.removeSkuFromWishlist(wishlistId, skuId, analyticsLocations);
   }, items7);
   let obj4 = { scrollable: true, startExpanded: true, title: intl.string(tmp2(1112).t["OEgx/4"]), children: null };
-  const tmp4Result = tmp4(13506);
+  const tmp4Result = tmp4(9866);
   intl = tmp2(1112).intl;
   let obj5 = { contentContainerStyle: { paddingBottom: bottom }, children: null };
   let obj6 = { style: tmp.container, children: null };
   const obj8 = { style: tmp.toggleRow, children: closure_14(TableRowGroup, obj9) };
-  const BottomSheetScrollView = tmp2(5145).BottomSheetScrollView;
+  const BottomSheetScrollView = tmp2(5333).BottomSheetScrollView;
   obj9 = { hasIcons: false, children: closure_14(TableSwitchRow, obj10) };
-  TableRowGroup = tmp2(7348).TableRowGroup;
+  TableRowGroup = tmp2(6198).TableRowGroup;
   obj10 = { label: intl2.string(tmp2(1112).t.b2nFyA), subLabel: intl3.string(tmp2(1112).t.dw58pE), value, onValueChange: callback };
-  TableSwitchRow = tmp2(7556).TableSwitchRow;
+  TableSwitchRow = tmp2(7607).TableSwitchRow;
   intl2 = tmp2(1112).intl;
   intl3 = tmp2(1112).intl;
   const items8 = [closure_14(stateFromStores, obj8), ];

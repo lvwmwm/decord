@@ -1,20 +1,20 @@
-// Module ID: 13698
-// Function ID: 13699
+// Module ID: 13844
+// Function ID: 13845
 // Name: HubEmailConnectionPinVerify
-// Dependencies: [32, 5, 19, 17, 4784, 21, 4913, 5595, 7457, 13699, 12113, 12, 13689, 1112, 6349, 6835, 13683, 5600, 13700, 5504, 7456, 2]
+// Dependencies: [32, 5, 19, 17, 4972, 21, 5101, 5783, 7494, 13845, 12214, 12, 13835, 1112, 5850, 8659, 13829, 5788, 13846, 5692, 7493, 2]
 // Exports: default
 
-// Module 13698 (HubEmailConnectionPinVerify)
+// Module 13844 (HubEmailConnectionPinVerify)
 import react_native from "react-native" /* 17 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5595 */;
-import EnvelopeIcon from "EnvelopeIcon" /* 7457 */;
-import HubJoinManagerDefault from "HubJoinManager" /* 13699 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5783 */;
+import EnvelopeIcon from "EnvelopeIcon" /* 7494 */;
+import HubJoinManagerDefault from "HubJoinManager" /* 13845 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4784 */;
+import GuildStore from "GuildStore" /* 4972 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -58,7 +58,7 @@ export default function HubEmailConnectionPinVerify(email) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         let c4;
@@ -112,7 +112,7 @@ export default function HubEmailConnectionPinVerify(email) {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } catch (tmp34) {
           closure_3 = tmp34;
@@ -157,7 +157,7 @@ export default function HubEmailConnectionPinVerify(email) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -216,7 +216,7 @@ export default function HubEmailConnectionPinVerify(email) {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } catch (tmp34) {
         closure_3 = tmp34;

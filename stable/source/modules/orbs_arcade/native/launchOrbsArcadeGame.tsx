@@ -1,22 +1,22 @@
-// Module ID: 16462
-// Function ID: 16463
+// Module ID: 16728
+// Function ID: 16729
 // Name: launchOrbsArcadeGame
-// Dependencies: [5, 2164, 6623, 16435, 1071, 6624, 1112, 5595, 16442, 6350, 5127, 6659, 10677, 16436, 6953, 10627, 5090, 572, 2]
+// Dependencies: [5, 2166, 6994, 16701, 1071, 6995, 1112, 5783, 16708, 5851, 5315, 7029, 10145, 16702, 7749, 10056, 5278, 572, 2]
 // Exports: default
 
-// Module 16462 (launchOrbsArcadeGame)
+// Module 16728 (launchOrbsArcadeGame)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1112 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5595 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 6659 */;
-import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 16442 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5783 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7029 */;
+import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 16708 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2164 */;
-import FramesStore from "FramesStore" /* 6623 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 16435 */;
-import FramesConstants from "FramesConstants" /* 6624 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import FramesStore from "FramesStore" /* 6994 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 16701 */;
+import FramesConstants from "FramesConstants" /* 6995 */;
 import size from "module_2" /* 2 */;
 
 let c3, c5, claimableRewardIdsAtLaunch, closure_3, closure_4, closure_5, currentRun, frameId, id, navigation, runIdAtLaunch;
@@ -47,7 +47,7 @@ let obj = function _ensureEnrollment() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -140,7 +140,7 @@ obj = function _launchGame() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         let c6;
@@ -178,13 +178,13 @@ obj = function _launchGame() {
                 }
               }
               c8 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: null };
             }
           } else if (1 === c7) {
             c6 = 0;
             closure_133_11();
             c8 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           } else if (2 === c7) {
             if (arg0 === 1) {
               c8 = 3;
@@ -253,7 +253,7 @@ obj = function _launchGame() {
           } else if (4 === c7) {
             c6 = 0;
             c8 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           } else if (arg0 === 1) {
             c8 = 3;
             throw value;
@@ -276,7 +276,7 @@ obj = function _launchGame() {
             obj2.leaveFrame(frameId);
             closure_133_11();
             c8 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
           c6 = 0;
           const obj13 = closure_133_0(closure_133_2[12]);
@@ -325,7 +325,7 @@ obj = function _launchOrbsArcadeGame() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -374,7 +374,7 @@ obj = function _launchOrbsArcadeGame() {
             obj.dispatch(obj12);
           }
           c8 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         } catch (tmp28) {
           closure_5 = tmp28;
           if (0 === c6) {

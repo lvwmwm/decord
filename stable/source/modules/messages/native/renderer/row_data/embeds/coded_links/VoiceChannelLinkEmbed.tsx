@@ -1,26 +1,26 @@
-// Module ID: 14323
-// Function ID: 14324
+// Module ID: 14583
+// Function ID: 14584
 // Name: VoiceChannelLinkEmbed
-// Dependencies: [32, 17, 4780, 4762, 4784, 4845, 4855, 1386, 1071, 8438, 8680, 1412, 1378, 1112, 7636, 5529, 2]
+// Dependencies: [32, 17, 4968, 4950, 4972, 5033, 5043, 1388, 1071, 5834, 12452, 1414, 1380, 1112, 7154, 5717, 2]
 // Exports: createVoiceChannelLinkEmbed
 
-// Module 14323 (VoiceChannelLinkEmbed)
+// Module 14583 (VoiceChannelLinkEmbed)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1378 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1412 */;
-import GuildRecord from "GuildRecord" /* 4780 */;
-import useChannelName from "useChannelName" /* 5529 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 7636 */;
-import Constants2 from "Constants" /* 8438 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8680 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import GuildRecord from "GuildRecord" /* 4968 */;
+import useChannelName from "useChannelName" /* 5717 */;
+import Constants2 from "Constants" /* 5834 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 7154 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 12452 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import PermissionStore from "PermissionStore" /* 4845 */;
-import RelationshipStore from "RelationshipStore" /* 4855 */;
-import UserStore from "UserStore" /* 1386 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import PermissionStore from "PermissionStore" /* 5033 */;
+import RelationshipStore from "RelationshipStore" /* 5043 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const Image = react_native.Image;
@@ -60,7 +60,7 @@ export function createVoiceChannelLinkEmbed(code, arg1) {
             }
             if (null != icon) {
               let id;
-              const getGuildIconURL = tmp5(1412).getGuildIconURL;
+              const getGuildIconURL = tmp5(1414).getGuildIconURL;
               AvatarUtilsDefault;
               if (guild != null) {
                 id = guild.id;

@@ -1,25 +1,25 @@
-// Module ID: 6425
-// Function ID: 6426
+// Module ID: 6897
+// Function ID: 6898
 // Name: AuthenticationActionCreators
-// Dependencies: [5, 6426, 502, 6427, 1071, 6428, 3, 4919, 572, 5090, 1098, 6429, 6432, 1263, 1284, 6349, 6433, 6434, 6435, 510, 1097, 2]
+// Dependencies: [5, 6898, 502, 6899, 1071, 6900, 3, 5107, 572, 5278, 1098, 6188, 6193, 1265, 1286, 5850, 6901, 6902, 6903, 510, 1097, 2]
 
-// Module 6425 (AuthenticationActionCreators)
+// Module 6897 (AuthenticationActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import TokenManagerAll from "TokenManager" /* 1097 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1263 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
-import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 4919 */;
-import RootNavigationRef from "RootNavigationRef" /* 5090 */;
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 6349 */;
-import PromoEmailConsentStore from "PromoEmailConsentStore" /* 6426 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6429 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 6432 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5107 */;
+import RootNavigationRef from "RootNavigationRef" /* 5278 */;
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5850 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 6193 */;
+import PromoEmailConsentStore from "PromoEmailConsentStore" /* 6898 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ConsentStore from "ConsentStore" /* 6427 */;
+import ConsentStore from "ConsentStore" /* 6899 */;
 import Constants from "Constants" /* 1071 */;
-import PushNotificationConstants from "PushNotificationConstants" /* 6428 */;
+import PushNotificationConstants from "PushNotificationConstants" /* 6900 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -32,7 +32,7 @@ let closure_14;
 let closure_15;
 let map1;
 let unpackModuleId;
-const f88951 = (error) => {
+const f90679 = (error) => {
   logger.error("Error while dispatching LOGOUT", error);
   if (DiscordErrors != null) {
     DiscordErrors.softCrash(error);
@@ -52,7 +52,7 @@ function handleLogout(source, CHANNELResult) {
   const merged = Object.assign(undefined);
   const tmp2Result = DispatcherDefault;
   const dispatchResult = tmp2Result.dispatch(obj2);
-  dispatchResult.catch(f88951);
+  dispatchResult.catch(f90679);
   if (null != DEFAULT_LOGGED_OUT) {
     const obj8 = RootNavigationRef;
     const rootNavigationRef = obj8.getRootNavigationRef();
@@ -168,7 +168,7 @@ let obj2 = {
             const merged = Object.assign({ isSwitchingAccount: true });
             const tmp21Result = DispatcherDefault;
             const dispatchResult = tmp21Result.dispatch(obj2);
-            dispatchResult.catch(f88951);
+            dispatchResult.catch(f90679);
           }
           const body3 = body.body;
           let suspended_user_token1;
@@ -234,7 +234,7 @@ let obj2 = {
     ({ isMultiAccount: require, loginInstanceId } = arg0);
     ({ code, ticket, source, giftCodeSKUId, mfaType } = arg0);
     let tmp = dependencyMap;
-    const tmp2 = self(6432);
+    const tmp2 = self(6193);
     const request = { url: closure_9.LOGIN_MFA(mfaType), body, retries: 2, oldFormErrors: true, trackedActionData: obj2, rejectWithError: true };
     const post = tmp2.post;
     body = { code, ticket, login_source: source, gift_code_sku_id: giftCodeSKUId, login_instance_id: loginInstanceId };
@@ -295,7 +295,7 @@ let obj2 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -395,7 +395,7 @@ let obj2 = {
               } else {
                 credential = 0;
                 c5 = 3;
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: null };
               }
             } else if (arg0 === 1) {
               c5 = 3;
@@ -431,9 +431,9 @@ let obj2 = {
     let self = this;
     isMultiAccount = isMultiAccount.isMultiAccount;
     ({ ticket, credential, source, giftCodeSKUId } = isMultiAccount);
-    obj = self(6432);
+    obj = self(6193);
     const request = { url: closure_9.WEBAUTHN_CONDITIONAL_UI_LOGIN, body: { credential, ticket, source, giftCodeSKUId }, retries: 1, trackedActionData: obj2, rejectWithError: true };
-    obj2 = { event: isMultiAccount(1263).NetworkActionNames.USER_LOGIN_PASSWORDLESS };
+    obj2 = { event: isMultiAccount(1265).NetworkActionNames.USER_LOGIN_PASSWORDLESS };
     const postResult = obj.post(request);
     nextPromise = postResult.then((body) => {
       let required_actions;
@@ -513,7 +513,7 @@ let obj2 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -623,7 +623,7 @@ let obj2 = {
     const merged = Object.assign(arg0);
     const tmpResult = DispatcherDefault;
     const dispatchResult = tmpResult.dispatch(obj2);
-    dispatchResult.catch(f88951);
+    dispatchResult.catch(f90679);
   },
   logout(logout_source) {
     let Storage;
@@ -640,7 +640,7 @@ let obj2 = {
     }
     importAll = arg2;
     let tmp2 = dependencyMap;
-    const tmp3 = DEFAULT_LOGGED_OUT(6432);
+    const tmp3 = DEFAULT_LOGGED_OUT(6193);
     const request = { url: closure_9.LOGOUT, body, oldFormErrors: true, trackedActionData: { event: require("discord_common/AnalyticsUtils").NetworkActionNames.USER_LOGOUT, properties: { logout_source } }, rejectWithError: tmp4Result.rejectWithMigratedError() };
     body = { provider: closure_15(), token: Storage.get(closure_10), voip_provider, voip_token: Storage2.get(closure_11) };
     const post = tmp3.post;
@@ -660,7 +660,7 @@ let obj2 = {
       obj5 = { authorization: str };
     }
     const merged = Object.assign(tmp5);
-    tmp4Result = tmp4(1284);
+    tmp4Result = tmp4(1286);
     const postResult = post(request);
     return postResult.finally(() => {
       const tmp2 = null != closure_2 && tmp !== AuthenticationStore.getId();
@@ -686,7 +686,7 @@ let obj2 = {
     const merged = Object.assign(obj2);
     const tmp3Result = DispatcherDefault;
     const dispatchResult = tmp3Result.dispatch(obj4);
-    dispatchResult.catch(f88951);
+    dispatchResult.catch(f90679);
     const loginTokenResult = this.loginToken(token, true);
     return loginTokenResult.then(() => {
       const tmp = token === AuthenticationStore.getToken();
@@ -780,7 +780,7 @@ let obj2 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         let c4;
@@ -950,7 +950,7 @@ let obj2 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

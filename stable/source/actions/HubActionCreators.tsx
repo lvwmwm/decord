@@ -1,14 +1,14 @@
-// Module ID: 13689
-// Function ID: 13690
+// Module ID: 13835
+// Function ID: 13836
 // Name: HubActionCreators
-// Dependencies: [5, 1071, 6432, 1263, 4774, 1284, 572, 2]
+// Dependencies: [5, 1071, 6193, 1265, 4962, 1286, 572, 2]
 
-// Module 13689 (HubActionCreators)
+// Module 13835 (HubActionCreators)
 import Constants from "Constants" /* 1071 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1263 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
-import TypeUtils from "TypeUtils" /* 4774 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 6432 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import TypeUtils from "TypeUtils" /* 4962 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 6193 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -89,7 +89,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -147,7 +147,7 @@ let obj = {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         } catch (tmp29) {
           body = tmp29;
           if (0 === c3) {
@@ -179,7 +179,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -213,7 +213,7 @@ let obj = {
                 return obj7;
               } else {
                 c5 = 3;
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: null };
               }
             }
           } else if (1 === constants) {

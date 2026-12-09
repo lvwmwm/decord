@@ -1,23 +1,23 @@
-// Module ID: 18168
-// Function ID: 18169
+// Module ID: 18437
+// Function ID: 18438
 // Name: ICYMIGuildEventRow
-// Dependencies: [19, 17, 6633, 4762, 4784, 21, 18106, 575, 7583, 1112, 7575, 5529, 7578, 8008, 10043, 7568, 6835, 7571, 18147, 11, 5504, 8013, 7038, 1186, 504, 2]
+// Dependencies: [19, 17, 5833, 4950, 4972, 21, 18375, 575, 8528, 1112, 8525, 5717, 8539, 8645, 8981, 8672, 8659, 8662, 18416, 11, 5692, 8650, 7213, 1187, 504, 2]
 // Exports: default
 
-// Module 18168 (ICYMIGuildEventRow)
+// Module 18437 (ICYMIGuildEventRow)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import transitionToGuild from "transitionToGuild" /* 6835 */;
-import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 7568 */;
-import ScheduleUtils from "ScheduleUtils" /* 7575 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 10043 */;
+import ScheduleUtils from "ScheduleUtils" /* 8525 */;
+import transitionToGuild from "transitionToGuild" /* 8659 */;
+import guild_scheduled_events_GuildScheduledEventModalActionCreators from "guild_scheduled_events/GuildScheduledEventModalActionCreators" /* 8672 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8981 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildScheduledEventStore_mod from "GuildScheduledEventStore" /* 6633 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import GuildStore from "GuildStore" /* 4784 */;
+import GuildScheduledEventStore_mod from "GuildScheduledEventStore" /* 5833 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import GuildStore from "GuildStore" /* 4972 */;
 import Fragment from "Fragment" /* 21 */;
-import createICYMIStyles from "createICYMIStyles" /* 18106 */;
+import createICYMIStyles from "createICYMIStyles" /* 18375 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -52,7 +52,7 @@ function ICYMIGuildEventRow(event) {
   ({ channel, guild } = event);
   react = undefined;
   const tmp = closure_13();
-  const tmp4 = guild(7583)(event, null);
+  const tmp4 = guild(8528)(event, null);
   const tmp5 = closure_7(event);
   dependencyMap = tmp5;
   let toISOStringResult;
@@ -75,14 +75,14 @@ function ICYMIGuildEventRow(event) {
     }
     return eventTimeData;
   }, items).startDateTimeString;
-  const tmp7 = guild(5529)(channel);
-  let obj = event(7578);
+  const tmp7 = guild(5717)(channel);
+  let obj = event(8539);
   const locationFromEvent = obj.getLocationFromEvent(event);
-  let obj2 = event(8008);
+  let obj2 = event(8645);
   const eventLocationIconSource = obj2.getEventLocationIconSource(event, channel, true);
-  let obj3 = event(8008);
+  let obj3 = event(8645);
   const eventLocationIconComponent = obj3.getEventLocationIconComponent(event, channel, true);
-  let obj4 = event(7575);
+  let obj4 = event(8525);
   const items1 = [event];
   const nextRecurrenceIdInEvent = obj4.getNextRecurrenceIdInEvent(event);
   const items2 = [guild.id, event.id];
@@ -92,7 +92,7 @@ function ICYMIGuildEventRow(event) {
     const obj2 = ICYMIActionCreatorsDefault;
     const obj3 = { itemId: event.id, itemType: "guild_event", actionParameters: { actionGestureType: "press", actionTargetElement: "item_body", actionIntentType: "navigate", actionDestinationType: "event" } };
     obj2.feedItemActioned(obj3);
-    const obj4 = GuildScheduledEventModalActionCreators;
+    const obj4 = guild_scheduled_events_GuildScheduledEventModalActionCreators;
     const obj5 = { eventId: event.id, event };
     const result = obj4.openGuildEventDetails(obj5);
   }, items1);
@@ -107,7 +107,7 @@ function ICYMIGuildEventRow(event) {
   }, items2);
   let title = null != event.description && event.description.length > 0;
   let guild_id;
-  const tmp2Result = guild(7571);
+  const tmp2Result = guild(8662);
   if (event != null) {
     guild_id = event.guild_id;
   }
@@ -117,7 +117,7 @@ function ICYMIGuildEventRow(event) {
   }
   let obj5 = { actionLabel: intl.string(event(1112).t["6pFsLQ"]), id: event.id, interactionType: "guild_event", channelId: id1, guildId: guild.id, timestamp: tmp2Result4.extractTimestamp(event.id), onHeaderPress: callback1, onHeaderLongPress: callback1, children: closure_12(tmp23, obj6) };
   const tmp2ResultResult = tmp2Result(guild_id, id, nextRecurrenceIdInEvent);
-  const tmp2Result3 = guild(18147);
+  const tmp2Result3 = guild(18416);
   intl = tmp8(1112).intl;
   id1 = undefined;
   if (channel != null) {
@@ -127,13 +127,13 @@ function ICYMIGuildEventRow(event) {
   tmp2Result4 = guild(11);
   const obj7 = { style: tmp.timeAndUserPillContainer, children: closure_11(Text, { variant: "body-sm/semibold", color: str, children: startDateTimeString }) };
   str = "text-brand";
-  Text = tmp8(5504).Text;
+  Text = tmp8(5692).Text;
   tmp23 = closure_4;
   if (tmp5) {
     str = "status-positive";
   }
   items3 = [closure_11(closure_5, obj7), , , , ];
-  const Text2 = tmp8(5504).Text;
+  const Text2 = tmp8(5692).Text;
   if (title) {
     title = tmp.title;
   }
@@ -142,9 +142,9 @@ function ICYMIGuildEventRow(event) {
   let tmp19Result = null != event.description && event.description.length > 0;
   if (tmp19Result) {
     const obj9 = { variant: "body-md/normal", color: "text-subtle", lineClamp: 5, children: tmp8Result.guildEventDetailsParser(event.description, true, obj10) };
-    const Text3 = tmp8(5504).Text;
+    const Text3 = tmp8(5692).Text;
     obj10 = { guildId: guild.id };
-    tmp8Result = event(8013);
+    tmp8Result = event(8650);
     tmp19Result = tmp19(Text3, obj9);
   }
   items3[2] = tmp19Result;
@@ -154,9 +154,9 @@ function ICYMIGuildEventRow(event) {
   items4 = [, ];
   const obj12 = { style: tmp.infoContainer, children: items5 };
   const obj14 = { size: "xs", style: tmp.eventsChannelIcon };
-  items4[0] = closure_11(event(7038).GroupIcon, obj14);
+  items4[0] = closure_11(event(7213).GroupIcon, obj14);
   const obj15 = { lineClamp: 1, variant: "body-xs/normal", color: "text-muted", children: intl2.format(event(1112).t["+DLsD8"], { count: tmp2ResultResult }) };
-  const Text4 = tmp8(5504).Text;
+  const Text4 = tmp8(5692).Text;
   intl2 = tmp8(1112).intl;
   items4[1] = closure_11(Text4, obj15);
   items5 = [closure_12(closure_5, obj13), ];
@@ -167,18 +167,18 @@ function ICYMIGuildEventRow(event) {
   } else {
     tmp19Result2 = null != eventLocationIconSource;
     if (tmp19Result2) {
-      const obj18 = { source: eventLocationIconSource, size: event(1186).Icon.Sizes.EXTRA_SMALL, style: tmp.eventsChannelIcon, disableColor: true };
-      const Icon = tmp8(1186).Icon;
+      const obj18 = { source: eventLocationIconSource, size: event(1187).Icon.Sizes.EXTRA_SMALL, style: tmp.eventsChannelIcon, disableColor: true };
+      const Icon = tmp8(1187).Icon;
       tmp19Result2 = tmp19(Icon, obj18);
     }
   }
   items6 = [tmp19Result2, ];
   let tmp27 = tmp7;
-  const Text5 = tmp8(5504).Text;
+  const Text5 = tmp8(5692).Text;
   if (tmp7 == null) {
     let result = null;
     if (null != locationFromEvent) {
-      const tmp8Result2 = event(8013);
+      const tmp8Result2 = event(8650);
       result = tmp8Result2.guildEventLocationParser(locationFromEvent, true);
     }
     tmp27 = result;

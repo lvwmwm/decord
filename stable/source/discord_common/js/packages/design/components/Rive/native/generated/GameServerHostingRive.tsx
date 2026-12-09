@@ -1,13 +1,13 @@
-// Module ID: 5060
-// Function ID: 5061
+// Module ID: 5248
+// Function ID: 5249
 // Name: GameServerHostingRive
-// Dependencies: [109, 19, 21, 4982, 5061, 5035, 2]
+// Dependencies: [109, 19, 21, 5170, 5249, 5223, 2]
 // Exports: GameServerHostingRive
 
-// Module 5060 (GameServerHostingRive)
+// Module 5248 (GameServerHostingRive)
 import Fragment from "Fragment" /* 21 */;
-import BaseRive2 from "BaseRive" /* 4982 */;
-import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5035 */;
+import BaseRive2 from "BaseRive" /* 5170 */;
+import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5223 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

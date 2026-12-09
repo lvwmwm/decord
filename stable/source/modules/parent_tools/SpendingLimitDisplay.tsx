@@ -1,17 +1,17 @@
-// Module ID: 16224
-// Function ID: 16225
+// Module ID: 16483
+// Function ID: 16484
 // Name: SpendingLimitDisplay
-// Dependencies: [1230, 8335, 1388, 504, 16133, 6856, 6857, 1112, 2824, 2]
+// Dependencies: [1232, 8271, 1390, 504, 16392, 6383, 6384, 1112, 2867, 2]
 // Exports: useSpendingLimitDisplayState, useSpendingLimitFromUserSettings
 
-// Module 16224 (SpendingLimitDisplay)
+// Module 16483 (SpendingLimitDisplay)
 import get_initialized from "get initialized" /* 504 */;
-import PremiumConstants from "PremiumConstants" /* 1388 */;
-import _modDef2824 from "module_2824" /* 2824 */;
-import PriceUtils from "PriceUtils" /* 6856 */;
-import SpendingLimitUtils from "SpendingLimitUtils" /* 16133 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1230 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8335 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import _modDef2867 from "module_2867" /* 2867 */;
+import PriceUtils from "PriceUtils" /* 6383 */;
+import SpendingLimitUtils from "SpendingLimitUtils" /* 16392 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8271 */;
 import size from "module_2" /* 2 */;
 
 function getSpendingLimitDisplayState(amount, arg1) {
@@ -33,7 +33,7 @@ function getSpendingLimitDisplayState(amount, arg1) {
       return { kind: "spent", monthlyText: formatRateResult };
     } else {
       let obj;
-      let num = tmp6(6857).CurrencyExponents[amount.currency];
+      let num = tmp6(6384).CurrencyExponents[amount.currency];
       if (num == null) {
         num = 2;
       }
@@ -43,7 +43,7 @@ function getSpendingLimitDisplayState(amount, arg1) {
         const intl = tmp6(1112).intl;
         formatToPlainString = intl.formatToPlainString;
         obj4 = { amount: tmp6Result.formatPrice(diff, currency) };
-        prop = _modDef2824["+Q+bU1"];
+        prop = _modDef2867["+Q+bU1"];
         obj = obj3;
         tmp6Result = PriceUtils;
       } else {

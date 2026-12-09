@@ -1,19 +1,19 @@
-// Module ID: 7030
-// Function ID: 7031
+// Module ID: 6210
+// Function ID: 6211
 // Name: Pressables
-// Dependencies: [19, 17, 5521, 1190, 21, 4913, 575, 1378, 7031, 2]
+// Dependencies: [19, 17, 5709, 1191, 21, 5101, 575, 1380, 6211, 2]
 // Exports: PressableHighlight, PressableOpacity
 
-// Module 7030 (Pressables)
+// Module 6210 (Pressables)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import FormConstants from "FormConstants" /* 1190 */;
-import PlatformUtils from "PlatformUtils" /* 1378 */;
-import react_native2 from "react-native" /* 5521 */;
-import StyleSheetUtilsDefault from "StyleSheetUtils" /* 7031 */;
+import FormConstants from "FormConstants" /* 1191 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import react_native2 from "react-native" /* 5709 */;
+import StyleSheetUtilsDefault from "StyleSheetUtils" /* 6211 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

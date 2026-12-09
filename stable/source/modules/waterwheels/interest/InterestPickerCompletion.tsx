@@ -1,10 +1,10 @@
-// Module ID: 17848
-// Function ID: 17849
+// Module ID: 18115
+// Function ID: 18116
 // Name: InterestPickerCompletion
 // Dependencies: [2]
 // Exports: getInterestPickerCompletion
 
-// Module 17848 (InterestPickerCompletion)
+// Module 18115 (InterestPickerCompletion)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/waterwheels/interest/InterestPickerCompletion.tsx");

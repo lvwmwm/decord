@@ -1,10 +1,10 @@
-// Module ID: 10736
-// Function ID: 10737
+// Module ID: 10207
+// Function ID: 10208
 // Name: VideoStreamReadyActionCreators
 // Dependencies: [572, 2]
 // Exports: clearVideoStreamTimeout, videoStreamTimedOut
 
-// Module 10736 (VideoStreamReadyActionCreators)
+// Module 10207 (VideoStreamReadyActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

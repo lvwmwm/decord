@@ -1,20 +1,20 @@
-// Module ID: 13217
-// Function ID: 13218
+// Module ID: 13368
+// Function ID: 13369
 // Name: SearchQueryStore
-// Dependencies: [4762, 4855, 1386, 8576, 8575, 1071, 5529, 1112, 13210, 13218, 2160, 504, 572, 2]
+// Dependencies: [4950, 5043, 1388, 9077, 9076, 1071, 5717, 1112, 13361, 13369, 2162, 504, 572, 2]
 
-// Module 13217 (SearchQueryStore)
+// Module 13368 (SearchQueryStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import TrackingConstants from "TrackingConstants" /* 8575 */;
-import SearchUtils from "SearchUtils" /* 13210 */;
-import SearchQueryTagManagerDefault from "SearchQueryTagManager" /* 13218 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import RelationshipStore from "RelationshipStore" /* 4855 */;
-import UserStore from "UserStore" /* 1386 */;
-import SearchConstants from "SearchConstants" /* 8576 */;
+import TrackingConstants from "TrackingConstants" /* 9076 */;
+import SearchUtils from "SearchUtils" /* 13361 */;
+import SearchQueryTagManagerDefault from "SearchQueryTagManager" /* 13369 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import RelationshipStore from "RelationshipStore" /* 5043 */;
+import UserStore from "UserStore" /* 1388 */;
+import SearchConstants from "SearchConstants" /* 9077 */;
 import Constants from "Constants" /* 1071 */;
-import FunctionUtils from "FunctionUtils" /* 2160 */;
+import FunctionUtils from "FunctionUtils" /* 2162 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -193,7 +193,7 @@ class SearchQueryStateManager {
       let items1;
       let channelName;
       if (null != channel) {
-        const obj2 = obj(5529);
+        const obj2 = obj(5717);
         channelName = obj2.computeChannelName(channel, UserStore, RelationshipStore);
       }
       if (null == channelName) {
@@ -205,7 +205,7 @@ class SearchQueryStateManager {
         let str = ": ";
         stringResult = intl.string(obj(1112).t.WNpFHa);
         items1 = [obj3];
-        obj4 = obj(13210);
+        obj4 = obj(13361);
       }
       items = items1;
     }

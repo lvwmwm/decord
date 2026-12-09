@@ -1,14 +1,14 @@
-// Module ID: 12389
-// Function ID: 12390
+// Module ID: 12574
+// Function ID: 12575
 // Name: useConjureRemoveFromServer
-// Dependencies: [5, 32, 19, 6622, 1112, 12313, 4190, 12390, 2]
+// Dependencies: [5, 32, 19, 6993, 1112, 11541, 4284, 12575, 2]
 // Exports: conjureRemoveTargetFromProject, conjureRemoveTargetFromServerApp, default
 
-// Module 12389 (useConjureRemoveFromServer)
+// Module 12574 (useConjureRemoveFromServer)
 import intl3 from "intl" /* 1112 */;
-import _modDef4190 from "module_4190" /* 4190 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 6622 */;
-import conjureRemoveApp from "conjureRemoveApp" /* 12390 */;
+import _modDef4284 from "module_4284" /* 4284 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 6993 */;
+import conjureRemoveApp from "conjureRemoveApp" /* 12575 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -131,7 +131,7 @@ export default function useConjureRemoveFromServer(arg0) {
     }
     return formatToPlainStringResult;
   }), items1);
-  let obj2 = { optionalItems: memo, body: intl.formatToPlainString(checked(4190)["8OKM1N"], { server: guildName }), notes: memo1, pending: first1, error: tmp8, submit: callback };
+  let obj2 = { optionalItems: memo, body: intl.formatToPlainString(checked(4284)["8OKM1N"], { server: guildName }), notes: memo1, pending: first1, error: tmp8, submit: callback };
   memo1 = obj.useMemo(() => {
     let items1;
     let items4;
@@ -143,7 +143,7 @@ export default function useConjureRemoveFromServer(arg0) {
     if (tmp5) {
       const intl = tmp2(1112).intl;
       const obj3 = { server: guildName };
-      const items = [intl.formatToPlainString(_modDef4190["9b3KdT"], obj3)];
+      const items = [intl.formatToPlainString(_modDef4284["9b3KdT"], obj3)];
       items1 = items;
     } else {
       items1 = [];
@@ -153,7 +153,7 @@ export default function useConjureRemoveFromServer(arg0) {
     if (tmp9) {
       const intl2 = tmp2(1112).intl;
       const formatToPlainString = intl2.formatToPlainString;
-      const tmp12 = _modDef4190;
+      const tmp12 = _modDef4284;
       const obj4 = { server: guildName };
       const items3 = [formatToPlainString(inOtherServers ? tmp12.oQ3WRg : tmp12["0a7JdI"], obj4)];
       items4 = items3;

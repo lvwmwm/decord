@@ -1,19 +1,40 @@
 // Module ID: 1306
 // Function ID: 1307
-// Dependencies: [1307, 1308, 1310, 1311]
+// Dependencies: [1298, 1307]
 
 // Module 1306
-import bind from "bind" /* 1308 */;
-import _mod1310 from "module_1310" /* 1310 */;
-import _mod1311 from "module_1311" /* 1311 */;
-import apply_mod from "module_1307" /* 1307 */;
+import _mod1298 from "module_1298" /* 1298 */;
+import callBindBasic from "callBindBasic" /* 1307 */;
 
-let apply = apply_mod;
-if (!apply) {
-  const _module1 = bind;
-  const call = _module1.call;
-  const _module2 = _mod1310;
-  apply = call(_module2, _mod1311);
+let getDunder;
+let tmp;
+try {
+  let tmp2 = globalThis;
+  const _Array = Array;
+  tmp = [].__proto__ === Array.prototype;
+} catch (tmp3) {
+  throw tmp3;
 }
-
-export default apply;
+let tmp4 = tmp && _mod1298;
+if (tmp4) {
+  const _Object = Object;
+  tmp4 = _mod1298(Object.prototype, "__proto__");
+}
+if (tmp4) {
+  if (typeof tmp4.get === "function") {
+    const items = [tmp4.get];
+    getDunder = callBindBasic(items);
+  }
+  module.exports = getDunder;
+}
+getDunder = typeof getPrototypeOf === "function";
+if (typeof getPrototypeOf === "function") {
+  getDunder = function getDunder(arg0) {
+    let tmp2 = arg0;
+    const tmp = getPrototypeOf;
+    if (null != arg0) {
+      tmp2 = Object(arg0);
+    }
+    return tmp(tmp2);
+  };
+}

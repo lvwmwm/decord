@@ -1,23 +1,23 @@
-// Module ID: 18022
-// Function ID: 18023
+// Module ID: 18291
+// Function ID: 18292
 // Name: VoicePanelDockStatusDisplay
-// Dependencies: [32, 19, 17, 6627, 4762, 5561, 18023, 11773, 21, 5504, 4913, 1653, 1112, 3376, 5123, 5514, 18024, 4974, 1706, 11754, 504, 2]
+// Dependencies: [32, 19, 17, 6998, 4950, 5749, 18292, 11873, 21, 5692, 5101, 1655, 1112, 3451, 5311, 5702, 18293, 5162, 1708, 11849, 504, 2]
 
-// Module 18022 (VoicePanelDockStatusDisplay)
-import _mod1653 from "module_1653" /* 1653 */;
-import timing_timing from "timing/timing" /* 5123 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import spring_spring from "spring/spring" /* 5514 */;
+// Module 18291 (VoicePanelDockStatusDisplay)
+import _mod1655 from "module_1655" /* 1655 */;
+import timing_timing from "timing/timing" /* 5311 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import spring_spring from "spring/spring" /* 5702 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import CallStore from "CallStore" /* 6627 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import VoiceStateStore from "VoiceStateStore" /* 5561 */;
-import VoicePanelDockStatusStore from "VoicePanelDockStatusStore" /* 18023 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11773 */;
+import CallStore from "CallStore" /* 6998 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import VoiceStateStore from "VoiceStateStore" /* 5749 */;
+import VoicePanelDockStatusStore from "VoicePanelDockStatusStore" /* 18292 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11873 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -111,8 +111,8 @@ function StatusText(status) {
     }
   }
   let num = 0;
-  const useSharedValue = require("module_1653").useSharedValue;
-  require("module_1653");
+  const useSharedValue = require("module_1655").useSharedValue;
+  require("module_1655");
   if (null != stringResult) {
     num = 1;
   }
@@ -122,8 +122,8 @@ function StatusText(status) {
     let withDelayResult;
     set = sharedValue.set;
     if (closure_0) {
-      const withDelay = _mod1653.withDelay;
-      _mod1653;
+      const withDelay = _mod1655.withDelay;
+      _mod1655;
       const obj2 = timing_timing;
       withDelayResult = withDelay(70, obj2.withTiming(1, { duration: 175 }));
     } else {
@@ -132,9 +132,9 @@ function StatusText(status) {
     }
     const result = set(withDelayResult);
   }, items);
-  const tmp27Result = require("module_1653");
+  const tmp27Result = require("module_1655");
   sharedValue1 = tmp27Result.useSharedValue(lineHeight);
-  const tmp27Result4 = require("module_1653");
+  const tmp27Result4 = require("module_1655");
   sharedValue2 = tmp27Result4.useSharedValue(lineHeight);
   const items1 = [sharedValue1];
   const items2 = [sharedValue2];
@@ -147,7 +147,7 @@ function StatusText(status) {
   let c3;
   let c4;
   [tmp37, tmp38, tmp39, tmp40, tmp41, tmp42] = items3;
-  const tmp27Result5 = require("module_1653");
+  const tmp27Result5 = require("module_1655");
   const tmp32 = lineHeight;
   class VoicePanelDockStatusDisplayTsx1 {
     constructor() {
@@ -168,12 +168,12 @@ function StatusText(status) {
   VoicePanelDockStatusDisplayTsx1.__initData = tmp37;
   const animatedStyle = tmp27Result5.useAnimatedStyle(VoicePanelDockStatusDisplayTsx1);
   const items5 = [closure_19, sharedValue1, 1, tmp32, , , , ];
-  const useAnimatedStyle = require("module_1653").useAnimatedStyle;
-  require("module_1653");
-  items5[4] = require("module_1653").interpolate;
+  const useAnimatedStyle = require("module_1655").useAnimatedStyle;
+  require("module_1655");
+  items5[4] = require("module_1655").interpolate;
   items5[5] = sharedValue;
   items5[6] = 0.5;
-  items5[7] = require("module_1653").Extrapolation;
+  items5[7] = require("module_1655").Extrapolation;
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -402,18 +402,18 @@ function StatusLayer(exit) {
         num2 = num + closure_0.fadeDelayMs;
       }
       set = sharedValue.set;
-      const withDelay = _mod1653.withDelay;
-      _mod1653;
+      const withDelay = _mod1655.withDelay;
+      _mod1655;
       const obj = spring_spring;
       const result = set(withDelay(num, obj.withSpring(point2.x, closure_0.spring)));
       set2 = sharedValue3.set;
-      const withDelay2 = _mod1653.withDelay;
-      _mod1653;
+      const withDelay2 = _mod1655.withDelay;
+      _mod1655;
       const obj2 = spring_spring;
       set2(withDelay2(num, obj2.withSpring(point2.y, closure_0.spring)));
       set3 = sharedValue5.set;
-      const withDelay3 = _mod1653.withDelay;
-      _mod1653;
+      const withDelay3 = _mod1655.withDelay;
+      _mod1655;
       const obj3 = timing_timing;
       set3(withDelay3(num2, obj3.withTiming(point2.fade, closure_3, "respect-motion-settings", VoicePanelDockStatusDisplayTsx3)));
     }
@@ -598,8 +598,8 @@ obj2 = { flexDirection: "row", alignItems: "center", gap: DOCK_GAP };
 createStyles = createStyles.createStyles;
 let merged = Object.assign(StyleSheet.absoluteFillObject);
 let closure_16 = createStyles(obj);
-let point = { x: 0, y: 0, delayMs: 0, faceLagMs: 0, textLagMs: 0, fadeStartProgress: 0.5, fadeMs: 120, fadeDelayMs: 0, fadeEasing: Easing.inOut(_mod1653.Easing.quad), spring: { mass: 0.5, stiffness: 300, damping: 15 } };
-Easing = _mod1653.Easing;
+let point = { x: 0, y: 0, delayMs: 0, faceLagMs: 0, textLagMs: 0, fadeStartProgress: 0.5, fadeMs: 120, fadeDelayMs: 0, fadeEasing: Easing.inOut(_mod1655.Easing.quad), spring: { mass: 0.5, stiffness: 300, damping: 15 } };
+Easing = _mod1655.Easing;
 let closure_18 = { code: "(function VoicePanelDockStatusDisplayTsx1(){let[SUBTEXT_GAP,nameHeight,NAME_LINE_HEIGHT,progress,subtextHeight]=this.__closure;const gap=SUBTEXT_GAP*nameHeight.get()/NAME_LINE_HEIGHT;return{transform:[{translateY:-progress.get()*(subtextHeight.get()+gap)/2}]};})" };
 let closure_19 = { code: "(function VoicePanelDockStatusDisplayTsx2(){let[nameHeight,SUBTEXT_GAP,NAME_LINE_HEIGHT,interpolate,progress,SUBTEXT_FADE_START,Extrapolation]=this.__closure;return{top:nameHeight.get()*(1+SUBTEXT_GAP/NAME_LINE_HEIGHT),opacity:interpolate(progress.get(),[SUBTEXT_FADE_START,1],[0,1],Extrapolation.CLAMP)};})" };
 let closure_21 = { code: "(function VoicePanelDockStatusDisplayTsx3(finished){let[scheduleOnRN,finishExit]=this.__closure;if(finished===true){scheduleOnRN(finishExit);}})" };
@@ -627,7 +627,7 @@ const memoResult = react.memo(function VoicePanelDockStatusDisplay() {
   let tmp12;
   let tmp17;
   let userId;
-  const f113505 = () => {
+  const f114909 = () => {
     let items;
     if ("channel" === obj5.kind) {
       items = [];
@@ -706,8 +706,8 @@ const memoResult = react.memo(function VoicePanelDockStatusDisplay() {
   }
   const tmp13 = first(obj.useState(() => ({ status: obj5, enter: null })), 2);
   first = tmp13[0];
-  [arr7, tmp17] = first(obj.useState(f113505), 2);
-  first(obj.useState(f113505), 2);
+  [arr7, tmp17] = first(obj.useState(f114909), 2);
+  first(obj.useState(f114909), 2);
   const tmp18 = first(obj.useState(() => {
     map = new Map();
     return map;

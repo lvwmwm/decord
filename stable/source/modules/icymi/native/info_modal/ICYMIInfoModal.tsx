@@ -1,12 +1,12 @@
-// Module ID: 18120
-// Function ID: 18121
+// Module ID: 18389
+// Function ID: 18390
 // Name: ICYMIInfoModal
-// Dependencies: [19, 21, 7092, 18121, 7095, 18122, 1263, 6429, 7029, 1112, 15654, 18130, 18136, 12048, 12272, 2]
+// Dependencies: [19, 21, 7413, 18390, 7249, 18391, 1265, 6188, 7809, 1112, 15901, 18399, 18405, 11686, 12432, 2]
 // Exports: default
 
-// Module 18120 (ICYMIInfoModal)
+// Module 18389 (ICYMIInfoModal)
 import Fragment from "Fragment" /* 21 */;
-import ICYMIInfoModalTypes from "ICYMIInfoModalTypes" /* 18121 */;
+import ICYMIInfoModalTypes from "ICYMIInfoModalTypes" /* 18390 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -20,7 +20,7 @@ export default function ICYMIInfoModal(extendedOnboarding) {
   const skipIntro = extendedOnboarding.skipIntro;
   let tmp = extendedOnboarding;
   const tmp2 = dependencyMap;
-  let obj = extendedOnboarding(7092);
+  let obj = extendedOnboarding(7413);
   let items = [extendedOnboarding, skipIntro];
   const navigatorScreens = obj.useNavigatorScreens(() => {
     let headerCloseButton;
@@ -106,12 +106,12 @@ export default function ICYMIInfoModal(extendedOnboarding) {
   let items1 = [extendedOnboarding, skipIntro];
   if (extendedOnboarding) {
     let obj2 = { screens: navigatorScreens, steps: tmp4, initialRouteName: skipIntro ? ICYMIInfoScreens.TOPICS_CLOUD : ICYMIInfoScreens.DEFAULT };
-    const StepModal = tmp(12272).StepModal;
-    ICYMIInfoScreens = tmp(18121).ICYMIInfoScreens;
+    const StepModal = tmp(12432).StepModal;
+    ICYMIInfoScreens = tmp(18390).ICYMIInfoScreens;
     tmp5Result = tmp5(StepModal, obj2);
   } else {
-    let obj3 = { screens: navigatorScreens, initialRouteName: tmp(18121).ICYMIInfoScreens.DEFAULT };
-    const Modal = tmp(12048).Modal;
+    let obj3 = { screens: navigatorScreens, initialRouteName: tmp(18390).ICYMIInfoScreens.DEFAULT };
+    const Modal = tmp(11686).Modal;
     tmp5Result = tmp5(Modal, obj3);
   }
   return tmp5Result;

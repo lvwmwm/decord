@@ -1,10 +1,10 @@
-// Module ID: 6648
-// Function ID: 6649
+// Module ID: 7017
+// Function ID: 7018
 // Name: networkAwareRetry
-// Dependencies: [5, 502, 4757, 1478, 2]
+// Dependencies: [5, 502, 4945, 1480, 2]
 // Exports: default
 
-// Module 6648 (networkAwareRetry)
+// Module 7017 (networkAwareRetry)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
@@ -104,7 +104,7 @@ let obj = function _networkAwareRetry() {
     if (closure_1 === undefined) {
       num14 = 3;
     }
-    return "Path";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };

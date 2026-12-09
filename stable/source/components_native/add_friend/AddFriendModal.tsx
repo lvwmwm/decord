@@ -1,26 +1,26 @@
-// Module ID: 15075
-// Function ID: 15076
+// Module ID: 15324
+// Function ID: 15325
 // Name: AddFriendModal
-// Dependencies: [32, 19, 17, 1386, 1071, 13589, 21, 4913, 6407, 575, 13591, 5474, 1255, 1378, 1503, 6429, 4969, 1112, 9718, 7029, 15076, 7095, 5504, 15077, 15078, 1628, 7092, 2]
+// Dependencies: [32, 19, 17, 1388, 1071, 13739, 21, 5101, 6880, 575, 13741, 5662, 1257, 1380, 1505, 6188, 5157, 1112, 8749, 7809, 15325, 7249, 5692, 15326, 15327, 1630, 7413, 2]
 // Exports: default
 
-// Module 15075 (AddFriendModal)
+// Module 15324 (AddFriendModal)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1628 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6429 */;
-import NavigatorHeader from "NavigatorHeader" /* 7095 */;
-import ContactSyncConstants from "ContactSyncConstants" /* 13589 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 13591 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
+import NavigatorHeader from "NavigatorHeader" /* 7249 */;
+import ContactSyncConstants from "ContactSyncConstants" /* 13739 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 13741 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserStore from "UserStore" /* 1386 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
-import TextStyles from "TextStyles" /* 6407 */;
+import createStyles_mod from "createStyles" /* 5101 */;
+import TextStyles from "TextStyles" /* 6880 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

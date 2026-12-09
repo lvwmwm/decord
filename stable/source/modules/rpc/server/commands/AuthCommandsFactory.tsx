@@ -1,21 +1,21 @@
-// Module ID: 15754
-// Function ID: 15755
+// Module ID: 16006
+// Function ID: 16007
 // Name: AuthCommandsFactory
-// Dependencies: [32, 5, 2164, 2142, 1386, 6354, 1071, 10812, 1088, 510, 6909, 2150, 5528, 10708, 7011, 7007, 7014, 4850, 1083, 1284, 572, 15692, 6913, 1488, 2]
+// Dependencies: [32, 5, 2166, 2144, 1388, 5855, 1071, 10284, 1088, 510, 7702, 2152, 5716, 10179, 7796, 7792, 7798, 5038, 1083, 1286, 572, 15939, 5839, 1490, 2]
 // Exports: default
 
-// Module 15754 (AuthCommandsFactory)
+// Module 16006 (AuthCommandsFactory)
 import Storage3 from "Storage" /* 510 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import RPCErrorDefault from "RPCError" /* 6909 */;
+import RPCErrorDefault from "RPCError" /* 7702 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2164 */;
-import ApplicationRecord from "ApplicationRecord" /* 2142 */;
-import UserStore from "UserStore" /* 1386 */;
-import Constants_mod from "Constants" /* 6354 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import ApplicationRecord from "ApplicationRecord" /* 2144 */;
+import UserStore from "UserStore" /* 1388 */;
+import Constants_mod from "Constants" /* 5855 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import LeakyBucket_mod from "LeakyBucket" /* 10812 */;
+import LeakyBucket_mod from "LeakyBucket" /* 10284 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -68,7 +68,7 @@ let obj = function _authorizeWithPrompt() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -136,7 +136,7 @@ let obj = function _authorizeWithPrompt() {
               map = undefined;
               _prompt = 1;
               disableGuildSelect = 1;
-              return { value: "Path", done: true };
+              return { value: "formatToPlainString", done: true };
             }
           } else {
             let createFromServer;
@@ -438,7 +438,7 @@ obj = function _authenticate() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       let c5;
@@ -611,7 +611,7 @@ export default function createAuthCommandHandlers(arg0, arg1) {
   let obj2 = require("CONTEXT_MENU_ICON_NAMES");
   let obj3 = {
     handler(socket) {
-      const f138415 = function(result) {
+      const f140274 = function(result) {
         let access_token;
         let expires_in;
         let scope;
@@ -717,7 +717,7 @@ export default function createAuthCommandHandlers(arg0, arg1) {
                   let obj3 = { client_id: tmp, scope: IDENTIFY, response_type: "token", signal, isSocketRpcPrivateScope: false };
                   let tmp8 = signal;
                   const promise = authorizeWithPrompt(obj3, closure_0, closure_1);
-                  return promise.then(f138415);
+                  return promise.then(f140274);
                 } else {
                   let str = "Trying to call a non-function";
                   throw new TypeError("Trying to call a non-function");
@@ -726,7 +726,7 @@ export default function createAuthCommandHandlers(arg0, arg1) {
             } else {
               let obj3 = { client_id: id, scope: IDENTIFY, response_type: "token", signal, isSocketRpcPrivateScope: false };
               let promise = authorizeWithPrompt(obj3, socket, signal);
-              catchPromise = promise.then(f138415);
+              catchPromise = promise.then(f140274);
             }
             return catchPromise;
           }

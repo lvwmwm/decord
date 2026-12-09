@@ -1,19 +1,19 @@
-// Module ID: 15835
-// Function ID: 15836
+// Module ID: 16089
+// Function ID: 16090
 // Name: DevToolsNavigator
-// Dependencies: [19, 17, 21, 8638, 7092, 15836, 8561, 17206, 12397, 5504, 575, 17013, 16001, 5127, 6429, 5097, 2]
+// Dependencies: [19, 17, 21, 9105, 7413, 16090, 9062, 17468, 12582, 5692, 575, 17278, 16260, 5315, 6188, 5285, 2]
 // Exports: navigateToDevTools
 
-// Module 15835 (DevToolsNavigator)
+// Module 16089 (DevToolsNavigator)
 import react_native from "react-native" /* 17 */;
-import Types from "Types" /* 5097 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6429 */;
-import HeaderShared from "HeaderShared" /* 8561 */;
-import SettingHookHarnessDefault from "SettingHookHarness" /* 15836 */;
+import Types from "Types" /* 5285 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
+import HeaderShared from "HeaderShared" /* 9062 */;
+import SettingHookHarnessDefault from "SettingHookHarness" /* 16090 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import NativeStackView from "NativeStackView" /* 8638 */;
+import NativeStackView from "NativeStackView" /* 9105 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -23,7 +23,7 @@ let closure_4;
 let hasOwnProperty;
 let metroRequire;
 let tmp6;
-const DevToolsContentDefault = tmp6(17206);
+const DevToolsContentDefault = tmp6(17468);
 const View = react_native.View;
 ({ jsx: closure_4, jsxs: hasOwnProperty, Fragment: metroRequire } = Fragment);
 let Navigator = NativeStackView.createNativeStackNavigator();
@@ -94,8 +94,8 @@ let closure_8 = react.memo(function DevToolsNavigator(screenKey) {
   };
   items1[0] = tmp5(tmp7.Screen, obj4);
   const obj5 = {};
-  let merged = Object.assign(tmp(17013).DevToolsScreens);
-  let merged1 = Object.assign(tmp(17013).PerformanceTestingScreens);
+  let merged = Object.assign(tmp(17278).DevToolsScreens);
+  let merged1 = Object.assign(tmp(17278).PerformanceTestingScreens);
   const entries1 = entries(obj5);
   items1[1] = entries1.map((item) => {
     let tmp;
@@ -113,7 +113,7 @@ let closure_8 = react.memo(function DevToolsNavigator(screenKey) {
     }
     return tmp3;
   });
-  let tmpResult = tmp(16001);
+  let tmpResult = tmp(16260);
   const designSystemScreens = tmpResult.getDesignSystemScreens();
   items1[2] = designSystemScreens.map((item) => {
     let tmp;

@@ -1,14 +1,14 @@
-// Module ID: 13159
-// Function ID: 13160
+// Module ID: 13314
+// Function ID: 13315
 // Name: useSearchContext
-// Dependencies: [19, 4762, 1071, 38, 563, 2]
+// Dependencies: [19, 4950, 1071, 38, 563, 2]
 // Exports: getChannelDetailsSearchContext, useChannelDetailsSearchContext, useGuildChannelSearchContext, useGuildSearchContext
 
-// Module 13159 (useSearchContext)
+// Module 13314 (useSearchContext)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

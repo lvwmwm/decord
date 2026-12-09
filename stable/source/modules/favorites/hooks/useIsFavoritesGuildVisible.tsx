@@ -1,13 +1,13 @@
-// Module ID: 16743
-// Function ID: 16744
+// Module ID: 17010
+// Function ID: 17011
 // Name: useIsFavoritesGuildVisible
-// Dependencies: [4946, 4765, 4787, 504, 2]
+// Dependencies: [5134, 4953, 4975, 504, 2]
 // Exports: default, isFavoritesGuildVisible
 
-// Module 16743 (useIsFavoritesGuildVisible)
-import FavoritesUtils from "FavoritesUtils" /* 4787 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 4946 */;
-import FavoriteStore from "FavoriteStore" /* 4765 */;
+// Module 17010 (useIsFavoritesGuildVisible)
+import FavoritesUtils from "FavoritesUtils" /* 4975 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5134 */;
+import FavoriteStore from "FavoriteStore" /* 4953 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/favorites/hooks/useIsFavoritesGuildVisible.tsx");

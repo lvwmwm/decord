@@ -1,14 +1,14 @@
-// Module ID: 14258
-// Function ID: 14259
+// Module ID: 11691
+// Function ID: 11692
 // Name: CollectiblesPromotionDiscountCtaUtils
-// Dependencies: [8960, 8964, 8970, 8966, 1112, 2]
+// Dependencies: [11337, 11312, 11309, 11314, 1112, 2]
 // Exports: useDiscountPromotionPurchaseCtaText
 
-// Module 14258 (CollectiblesPromotionDiscountCtaUtils)
-import useCollectiblesPromotionForProduct from "useCollectiblesPromotionForProduct" /* 8960 */;
-import CollectiblesStorefrontPricingIntegrationExperiment from "CollectiblesStorefrontPricingIntegrationExperiment" /* 8964 */;
-import CollectiblesPromotionDiscountUtils from "CollectiblesPromotionDiscountUtils" /* 8966 */;
-import CollectiblesTargetedOfferPromotionUtils from "CollectiblesTargetedOfferPromotionUtils" /* 8970 */;
+// Module 11691 (CollectiblesPromotionDiscountCtaUtils)
+import CollectiblesTargetedOfferPromotionUtils from "CollectiblesTargetedOfferPromotionUtils" /* 11309 */;
+import CollectiblesStorefrontPricingIntegrationExperiment from "CollectiblesStorefrontPricingIntegrationExperiment" /* 11312 */;
+import CollectiblesPromotionDiscountUtils from "CollectiblesPromotionDiscountUtils" /* 11314 */;
+import useCollectiblesPromotionForProduct from "useCollectiblesPromotionForProduct" /* 11337 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/utils/CollectiblesPromotionDiscountCtaUtils.tsx");

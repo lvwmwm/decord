@@ -1,11 +1,11 @@
-// Module ID: 6900
-// Function ID: 6901
+// Module ID: 7693
+// Function ID: 7694
 // Name: GameUtils
-// Dependencies: [6901, 6904, 2]
+// Dependencies: [7694, 7697, 2]
 
-// Module 6900 (GameUtils)
-import waitForFrameSubscriptionDefault from "waitForFrameSubscription" /* 6901 */;
-import NativeRPCServerDefault from "NativeRPCServer" /* 6904 */;
+// Module 7693 (GameUtils)
+import waitForFrameSubscriptionDefault from "waitForFrameSubscription" /* 7694 */;
+import NativeRPCServerDefault from "NativeRPCServer" /* 7697 */;
 import size from "module_2" /* 2 */;
 
 let c2 = "not supported";

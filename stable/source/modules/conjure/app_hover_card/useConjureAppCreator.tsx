@@ -1,15 +1,15 @@
-// Module ID: 13900
-// Function ID: 13901
+// Module ID: 11619
+// Function ID: 11620
 // Name: useConjureAppCreator
-// Dependencies: [5, 32, 19, 1386, 13901, 11982, 504, 13902, 2]
+// Dependencies: [5, 32, 19, 1388, 11620, 11621, 504, 11622, 2]
 // Exports: default
 
-// Module 13900 (useConjureAppCreator)
-import react_native from "react-native" /* 13902 */;
+// Module 11619 (useConjureAppCreator)
+import react_native from "react-native" /* 11622 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1386 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -67,7 +67,7 @@ export default function useConjureAppCreator(conjureProjectId, arg1, arg2) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -102,7 +102,7 @@ export default function useConjureAppCreator(conjureProjectId, arg1, arg2) {
                 closure_1_7(closure_0);
               }
               c4 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: null };
             }
           } catch (tmp19) {
             c4 = 3;

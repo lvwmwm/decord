@@ -1,19 +1,19 @@
-// Module ID: 9405
-// Function ID: 9406
+// Module ID: 9463
+// Function ID: 9464
 // Name: MarketingPageBannerTile
-// Dependencies: [19, 17, 21, 4913, 575, 7520, 9406, 5930, 1263, 13957, 5600, 5504, 5592, 10957, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 6437, 9464, 6174, 1265, 13938, 5788, 5692, 5780, 9695, 2]
 // Exports: default
 
-// Module 9405 (MarketingPageBannerTile)
+// Module 9463 (MarketingPageBannerTile)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import LinkingDefault from "Linking" /* 5592 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 5930 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7520 */;
-import NitroUpsellButtonDefault from "NitroUpsellButton" /* 10957 */;
+import LinkingDefault from "Linking" /* 5780 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 6174 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6437 */;
+import NitroUpsellButtonDefault from "NitroUpsellButton" /* 9695 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -61,7 +61,7 @@ export default function MarketingPageBannerTile(bannerFields) {
   const analyticsLocations = useAnalyticsLocationsDefault().analyticsLocations;
   const button = bannerFields.button;
   let buttonAction;
-  const getButtonActionHandler = helpArticleLinkProps(9406).getButtonActionHandler;
+  const getButtonActionHandler = helpArticleLinkProps(9464).getButtonActionHandler;
   if (button != null) {
     buttonAction = button.buttonAction;
   }
@@ -85,13 +85,13 @@ export default function MarketingPageBannerTile(bannerFields) {
   if (button4 != null) {
     giftModalDestination = button4.giftModalDestination;
   }
-  const obj2 = { type: helpArticleLinkProps(1263).ImpressionTypes.VIEW, name: helpArticleLinkProps(1263).ImpressionNames.PREMIUM_MARKETING_COMPONENT, properties: { component_type: componentType, component_id: componentId, promotion_id: promotionId } };
+  const obj2 = { type: helpArticleLinkProps(1265).ImpressionTypes.VIEW, name: helpArticleLinkProps(1265).ImpressionNames.PREMIUM_MARKETING_COMPONENT, properties: { component_type: componentType, component_id: componentId, promotion_id: promotionId } };
   const buttonActionHandler = getButtonActionHandler(obj);
   const tmp2Result = useTrackImpressionDefault;
   tmp2Result(obj2);
-  const tmp4Result = helpArticleLinkProps(13957);
+  const tmp4Result = helpArticleLinkProps(13938);
   const formatStringWithCommonPremiumParams = tmp4Result.useFormatStringWithCommonPremiumParams(bannerFields.body);
-  const tmp4Result2 = helpArticleLinkProps(13957);
+  const tmp4Result2 = helpArticleLinkProps(13938);
   helpArticleLinkProps = tmp4Result2.getHelpArticleLinkProps(bannerFields.helpArticle, bannerFields.helpArticleId);
   const obj3 = { style: items, children: closure_5(View, obj4) };
   items = [tmp.container, style];
@@ -101,15 +101,15 @@ export default function MarketingPageBannerTile(bannerFields) {
   if (tmp15Result) {
     const obj5 = { source: obj6, style: tmp.image, resizeMode: "contain" };
     obj6 = { uri: bannerFields.assetUrl };
-    tmp15Result = tmp15(tmp2(5600), obj5);
+    tmp15Result = tmp15(tmp2(5788), obj5);
   }
   items2 = [tmp15Result, , , ];
   const obj7 = { color: "mobile-text-heading-primary", variant: "body-lg/semibold", children: bannerFields.header };
-  items2[1] = closure_4(helpArticleLinkProps(5504).Text, obj7);
+  items2[1] = closure_4(helpArticleLinkProps(5692).Text, obj7);
   const obj8 = { color: "mobile-text-heading-primary", variant: "body-sm/medium", style: tmp.bodyText, children: items3 };
   items3 = [formatStringWithCommonPremiumParams, " ", ];
   let tmp15Result3 = null != helpArticleLinkProps;
-  const Text = tmp4(5504).Text;
+  const Text = tmp4(5692).Text;
   if (tmp15Result3) {
     const obj9 = {
       color: "text-link",
@@ -121,7 +121,7 @@ export default function MarketingPageBannerTile(bannerFields) {
         },
       children: helpArticleLinkProps.linkText
     };
-    tmp15Result3 = tmp15(tmp4(5504).Text, obj9);
+    tmp15Result3 = tmp15(tmp4(5692).Text, obj9);
   }
   items3[2] = tmp15Result3;
   items2[2] = closure_5(Text, obj8);

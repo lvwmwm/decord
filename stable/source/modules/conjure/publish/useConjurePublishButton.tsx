@@ -1,12 +1,12 @@
-// Module ID: 18265
-// Function ID: 18266
+// Module ID: 18534
+// Function ID: 18535
 // Name: useConjurePublishButton
-// Dependencies: [19, 12301, 1112, 4190, 2]
+// Dependencies: [19, 11529, 1112, 4284, 2]
 // Exports: default
 
-// Module 18265 (useConjurePublishButton)
+// Module 18534 (useConjurePublishButton)
 import intl4 from "intl" /* 1112 */;
-import useConjurePublishActionDefault from "useConjurePublishAction" /* 12301 */;
+import useConjurePublishActionDefault from "useConjurePublishAction" /* 11529 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -38,7 +38,7 @@ export default function useConjurePublishButton(arg0, arg1, arg2, arg3) {
   }
   if ("up_to_date" === str || "auto_synced" === str) {
     const intl2 = intl4.intl;
-    stringResult = intl2.string(tmp2(4190).kAfbEN);
+    stringResult = intl2.string(tmp2(4284).kAfbEN);
   } else {
     stringResult = undefined;
     if (tmp4 != null) {
@@ -46,7 +46,7 @@ export default function useConjurePublishButton(arg0, arg1, arg2, arg3) {
     }
     if (stringResult == null) {
       const intl = intl4.intl;
-      stringResult = intl.string(tmp2(4190)["120EFN"]);
+      stringResult = intl.string(tmp2(4284)["120EFN"]);
     }
   }
   str4 = "publishing";
@@ -60,7 +60,7 @@ export default function useConjurePublishButton(arg0, arg1, arg2, arg3) {
   stringResult1 = null;
   if ("auto_synced" === str) {
     const intl3 = intl4.intl;
-    stringResult1 = intl3.string(tmp2(4190).W4LzCY);
+    stringResult1 = intl3.string(tmp2(4284).W4LzCY);
   }
   tmp11 = null != tmp4;
   if (tmp11) {

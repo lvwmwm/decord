@@ -1,17 +1,18 @@
-// Module ID: 5498
-// Function ID: 5499
+// Module ID: 5686
+// Function ID: 5687
 // Name: LottieAnimationView
-// Dependencies: [109, 19, 17, 21, 5499, 2]
+// Dependencies: [109, 19, 17, 21, 1116, 5687, 2]
 
-// Module 5498 (LottieAnimationView)
+// Module 5686 (LottieAnimationView)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import LottieViewDefault from "LottieView" /* 5499 */;
+import AssetJsonUtils from "AssetJsonUtils" /* 1116 */;
+import LottieViewDefault from "LottieView" /* 5687 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
-let closure_2 = ["source", "style", "collapsable"];
+let closure_3 = ["source", "style", "collapsable"];
 const View = react_native.View;
 const jsx = Fragment.jsx;
 const PureComponent = react.PureComponent;
@@ -23,6 +24,17 @@ class LottieAnimationView extends PureComponent {
       applyArgumentsResult.animation = animation;
     };
     return applyArgumentsResult;
+  }
+  componentDidMount() {
+    const self = this;
+    const obj = AssetJsonUtils;
+    this.stopWaiting = obj.waitForLottieJson(this.props.source, () => self.forceUpdate());
+  }
+  componentWillUnmount() {
+    const stopWaiting = this.stopWaiting;
+    if (stopWaiting != null) {
+      stopWaiting();
+    }
   }
   play() {
     if (null != this.animation) {
@@ -49,29 +61,30 @@ class LottieAnimationView extends PureComponent {
     }
   }
   render() {
+    let collapsable;
     let source;
-    let style;
     const props = this.props;
-    ({ source, style } = props);
-    const collapsable = props.collapsable;
-    let json;
-    const tmp = _objectWithoutProperties(props, closure_2);
-    if (typeof source === "object") {
-      if (!source.uri) {
-        const _JSON = JSON;
-        json = JSON.stringify(source);
+    const style = props.style;
+    ({ source, collapsable } = props);
+    const tmp = _objectWithoutProperties(props, closure_3);
+    const obj = AssetJsonUtils;
+    const lottieJson = obj.loadLottieJson(source);
+    if (null == lottieJson) {
+      return null;
+    } else {
+      let tmp4;
+      if (typeof lottieJson === "object") {
+        if (!lottieJson.uri) {
+          tmp4 = { aspectRatio: lottieJson.w / lottieJson.h };
+          const obj2 = { aspectRatio: lottieJson.w / lottieJson.h };
+        }
       }
+      const items = [tmp4, style];
+      const items1 = [tmp4, style];
+      LottieViewDefault;
+      const merged = Object.assign(tmp);
+      return <View style={items} collapsable={collapsable}>{null}</View>;
     }
-    let tmp4;
-    if (undefined !== json) {
-      tmp4 = { aspectRatio: source.w / source.h };
-      const obj = { aspectRatio: source.w / source.h };
-    }
-    const items = [tmp4, style];
-    const items1 = [tmp4, style];
-    LottieViewDefault;
-    const merged = Object.assign(tmp);
-    return <View style={items} collapsable={collapsable}>{null}</View>;
   }
 }
 const prototype = LottieAnimationView.prototype;

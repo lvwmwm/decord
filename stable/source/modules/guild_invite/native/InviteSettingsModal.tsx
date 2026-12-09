@@ -1,27 +1,27 @@
-// Module ID: 20081
-// Function ID: 20082
+// Module ID: 20406
+// Function ID: 20407
 // Name: InviteSettingsModal
-// Dependencies: [32, 19, 4762, 8053, 4784, 4845, 1071, 21, 4913, 575, 1500, 504, 38, 12, 20082, 8062, 5860, 1112, 5474, 7029, 7709, 20083, 8054, 1263, 7095, 7092, 2]
+// Dependencies: [32, 19, 4950, 10489, 4972, 5033, 1071, 21, 5101, 575, 1502, 504, 38, 12, 20407, 10495, 6104, 1112, 5662, 7809, 8146, 20408, 10490, 1265, 7249, 7413, 2]
 // Exports: default
 
-// Module 20081 (InviteSettingsModal)
+// Module 20406 (InviteSettingsModal)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1263 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5860 */;
-import Navigator from "Navigator" /* 7092 */;
-import NavigatorHeader from "NavigatorHeader" /* 7095 */;
-import CreateInviteModalActionCreatorsDefault from "CreateInviteModalActionCreators" /* 8062 */;
-import CreateInstantInviteUtils from "CreateInstantInviteUtils" /* 20082 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 6104 */;
+import NavigatorHeader from "NavigatorHeader" /* 7249 */;
+import Navigator from "Navigator" /* 7413 */;
+import CreateInviteModalActionCreatorsDefault from "CreateInviteModalActionCreators" /* 10495 */;
+import CreateInstantInviteUtils from "CreateInstantInviteUtils" /* 20407 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import CreateInviteModalStore from "CreateInviteModalStore" /* 8053 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import PermissionStore from "PermissionStore" /* 4845 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import CreateInviteModalStore from "CreateInviteModalStore" /* 10489 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import PermissionStore from "PermissionStore" /* 5033 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, getGuild, navigation;
@@ -38,7 +38,7 @@ function AdvancedInstantInviteScreen() {
   let inviteSettings;
   let settings;
   let tmp = closure_12();
-  let obj = navigation(1500);
+  let obj = navigation(1502);
   navigation = obj.useNavigation();
   let obj2 = navigation(504);
   const items = [ChannelStore, CreateInviteModalStore, GuildStore];
@@ -97,7 +97,7 @@ function AdvancedInstantInviteScreen() {
       }
     }
   }, items1);
-  const tmp2Result2 = navigation(5474);
+  const tmp2Result2 = navigation(5662);
   const unmountEffect = tmp2Result2.useUnmountEffect(() => {
     const obj = channel(closure_2[15]);
     obj.resetSettings();
@@ -162,9 +162,9 @@ function AdvancedInstantInviteScreen() {
     const obj2 = { roleIds };
     obj.updateSettings(obj2);
   }, []);
-  const Form = tmp2(7709).Form;
-  ({ style: tmp.formContent, channel: first, guild, maxAge: settings.maxAge, maxUses: settings.maxUses, maxUsesOptions: channel(8054).getMaxUsesOptions, temporary: null, flags: null, roleIds: null, onChangeMaxAge: callback2, onChangeMaxUses: callback1, onChangeTemporary: callback3, onChangeFlags: callback4, onChangeRoleIds: callback5 });
-  channel(20083);
+  const Form = tmp2(8146).Form;
+  ({ style: tmp.formContent, channel: first, guild, maxAge: settings.maxAge, maxUses: settings.maxUses, maxUsesOptions: channel(10490).getMaxUsesOptions, temporary: null, flags: null, roleIds: null, onChangeMaxAge: callback2, onChangeMaxUses: callback1, onChangeTemporary: callback3, onChangeFlags: callback4, onChangeRoleIds: callback5 });
+  channel(20408);
   ({ temporary: obj7.temporary, flags: obj7.flags, roleIds: obj7.roleIds } = settings);
   return <Form contentContainerStyle={tmp.formContainer}>{null}</Form>;
 }

@@ -1,20 +1,20 @@
-// Module ID: 16727
-// Function ID: 16728
+// Module ID: 16994
+// Function ID: 16995
 // Name: SyncThemeSetting
-// Dependencies: [4937, 1192, 1191, 1230, 8712, 1071, 504, 1112, 16728, 5826, 11942, 2]
+// Dependencies: [5125, 1193, 1192, 1232, 9614, 1071, 504, 1112, 16995, 6076, 12030, 2]
 
-// Module 16727 (SyncThemeSetting)
+// Module 16994 (SyncThemeSetting)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5826 */;
-import SettingsConstants from "SettingsConstants" /* 8712 */;
-import actions_AnalyticsTrackingActionCreators from "actions/AnalyticsTrackingActionCreators" /* 16728 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 4937 */;
-import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1192 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1230 */;
-import SettingBuilders from "SettingBuilders" /* 11942 */;
+import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 6076 */;
+import SettingsConstants from "SettingsConstants" /* 9614 */;
+import actions_AnalyticsTrackingActionCreators from "actions/AnalyticsTrackingActionCreators" /* 16995 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5125 */;
+import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1193 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+import SettingBuilders from "SettingBuilders" /* 12030 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

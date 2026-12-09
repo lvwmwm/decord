@@ -1,21 +1,21 @@
-// Module ID: 16186
-// Function ID: 16187
+// Module ID: 16445
+// Function ID: 16446
 // Name: FamilyCenterActivityPage
-// Dependencies: [19, 17, 21, 4913, 575, 9136, 7017, 16187, 16189, 16199, 12465, 16203, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 8270, 7538, 16446, 16448, 16458, 12660, 16462, 2]
 // Exports: default
 
-// Module 16186 (FamilyCenterActivityPage)
+// Module 16445 (FamilyCenterActivityPage)
 import nativeDefault from "native" /* 575 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7017 */;
-import useUserLinks from "useUserLinks" /* 9136 */;
-import FamilyCenterDataConfirmationDefault from "FamilyCenterDataConfirmation" /* 12465 */;
-import FamilyCenterParentalConsentNoticeDefault from "FamilyCenterParentalConsentNotice" /* 16187 */;
-import FamilyCenterActivityBannerDefault from "FamilyCenterActivityBanner" /* 16189 */;
-import FamilyCenterFeatureRowDefault from "FamilyCenterFeatureRow" /* 16199 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7538 */;
+import useUserLinks from "useUserLinks" /* 8270 */;
+import FamilyCenterDataConfirmationDefault from "FamilyCenterDataConfirmation" /* 12660 */;
+import FamilyCenterParentalConsentNoticeDefault from "FamilyCenterParentalConsentNotice" /* 16446 */;
+import FamilyCenterActivityBannerDefault from "FamilyCenterActivityBanner" /* 16448 */;
+import FamilyCenterFeatureRowDefault from "FamilyCenterFeatureRow" /* 16458 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -56,7 +56,7 @@ export default function FamilyCenterActivityPage() {
     items1[2] = hasOwnProperty(_false, obj5);
     tmp3Result = tmp5(metroRequire, obj4);
   } else {
-    tmp3Result = tmp3(tmp7(16203), {});
+    tmp3Result = tmp3(tmp7(16462), {});
   }
   items[1] = tmp3Result;
   obj6 = { bottom: true, children: metroImportDefault(_false, obj3) };

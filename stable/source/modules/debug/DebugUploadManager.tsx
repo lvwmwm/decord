@@ -1,15 +1,15 @@
-// Module ID: 11178
-// Function ID: 11179
+// Module ID: 10753
+// Function ID: 10754
 // Name: DebugUploadManager
-// Dependencies: [5, 4762, 3, 17, 6349, 5843, 11179, 7, 11180, 11181, 1364, 5096, 11182, 11183, 11184, 11185, 2]
+// Dependencies: [5, 4950, 3, 17, 5850, 6093, 10754, 7, 10755, 10756, 1366, 5284, 10757, 10758, 10759, 10760, 2]
 // Exports: uploadDebugLogFiles
 
-// Module 11178 (DebugUploadManager)
+// Module 10753 (DebugUploadManager)
 import LoggerDefault from "Logger" /* 3 */;
 import LogAggregatorAll from "LogAggregator" /* 7 */;
 import react_native from "react-native" /* 17 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
 import size from "module_2" /* 2 */;
 
 let appFirstVisibleTimestamp, body, message;
@@ -45,7 +45,7 @@ let obj = function _uploadDebugLogFiles() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -104,7 +104,7 @@ let obj = function _uploadDebugLogFiles() {
           } else {
             c5 = 0;
             c7 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } catch (tmp33) {
           closure_4 = tmp33;
@@ -149,7 +149,7 @@ obj = function _uploadAppLogFiles() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         let tmp80;
@@ -308,7 +308,7 @@ obj = function _uploadAppLogFiles() {
               return obj13;
             }
             c7 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
           c5 = 3;
           appFirstVisibleTimestamp = closure_131_8;

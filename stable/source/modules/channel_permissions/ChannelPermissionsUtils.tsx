@@ -1,25 +1,25 @@
-// Module ID: 7734
-// Function ID: 7735
+// Module ID: 8585
+// Function ID: 8586
 // Name: ChannelPermissionsUtils
-// Dependencies: [4766, 4780, 4820, 4825, 1386, 6506, 1071, 4823, 1112, 1083, 11, 4969, 1254, 4850, 7735, 2117, 5948, 2]
+// Dependencies: [4954, 4968, 5008, 5013, 1388, 7900, 1071, 5011, 1112, 1083, 11, 5157, 1256, 5038, 8586, 2119, 6859, 2]
 // Exports: canCreatePrivateChannel, extractPermissionOverwrites, flipEveryonePermission, getAllExistingRolesWithPermission, getExistingMembers, getExistingMembersRows, getExistingRoles, getExistingRolesRowWithPermissionDisabled, getExistingRolesRows, getMembersRows, getNoRolesRow, getPrivateChannelHintText, getRemoveTooltipHint, getRolesRows, getRolesRowsWithPermissionDisabled, getRowTypeLabel, grantUserChannelAccess, isEveryoneRoleId, isPrivateGuildChannel, isPrivateTextChannel, toggleChannelEveryonePermission
 
-// Module 7734 (ChannelPermissionsUtils)
+// Module 8585 (ChannelPermissionsUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import intl8 from "intl" /* 1112 */;
-import Server from "Server" /* 2117 */;
-import ChannelRecord from "ChannelRecord" /* 4766 */;
-import GuildRecord from "GuildRecord" /* 4780 */;
-import GuildRoleUtils from "GuildRoleUtils" /* 4823 */;
-import PermissionUtilsAll from "PermissionUtils" /* 4850 */;
-import UserUtilsDefault from "UserUtils" /* 4969 */;
-import ChannelUtils from "ChannelUtils" /* 5948 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 6506 */;
-import ChannelSettingsPermissionsActionCreators from "ChannelSettingsPermissionsActionCreators" /* 7735 */;
-import GuildRoleRecord from "GuildRoleRecord" /* 4820 */;
-import GuildMemberStore from "GuildMemberStore" /* 4825 */;
-import UserStore from "UserStore" /* 1386 */;
+import Server from "Server" /* 2119 */;
+import ChannelRecord from "ChannelRecord" /* 4954 */;
+import GuildRecord from "GuildRecord" /* 4968 */;
+import GuildRoleUtils from "GuildRoleUtils" /* 5011 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5038 */;
+import UserUtilsDefault from "UserUtils" /* 5157 */;
+import ChannelUtils from "ChannelUtils" /* 6859 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7900 */;
+import ChannelSettingsPermissionsActionCreators from "ChannelSettingsPermissionsActionCreators" /* 8586 */;
+import GuildRoleRecord from "GuildRoleRecord" /* 5008 */;
+import GuildMemberStore from "GuildMemberStore" /* 5013 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

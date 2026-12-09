@@ -1,15 +1,15 @@
-// Module ID: 15291
-// Function ID: 15292
+// Module ID: 15539
+// Function ID: 15540
 // Name: SplitTextInput
-// Dependencies: [109, 19, 21, 4976, 7222, 15292, 7223, 2]
+// Dependencies: [109, 19, 21, 5164, 7333, 15540, 7334, 2]
 // Exports: SplitTextInput
 
-// Module 15291 (SplitTextInput)
+// Module 15539 (SplitTextInput)
 import Fragment from "Fragment" /* 21 */;
-import useFieldLabelA11yNative from "useFieldLabelA11yNative" /* 4976 */;
-import Input2 from "Input" /* 7222 */;
-import getRequiredFieldA11yName from "getRequiredFieldA11yName" /* 7223 */;
-import SplitTextField2 from "SplitTextField" /* 15292 */;
+import useFieldLabelA11yNative from "useFieldLabelA11yNative" /* 5164 */;
+import Input2 from "Input" /* 7333 */;
+import getRequiredFieldA11yName from "getRequiredFieldA11yName" /* 7334 */;
+import SplitTextField2 from "SplitTextField" /* 15540 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

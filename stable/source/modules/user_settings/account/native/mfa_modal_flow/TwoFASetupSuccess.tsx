@@ -1,25 +1,25 @@
-// Module ID: 16076
-// Function ID: 16077
+// Module ID: 16335
+// Function ID: 16336
 // Name: TwoFASetupSuccess
-// Dependencies: [5, 32, 19, 17, 21, 4913, 575, 6433, 1112, 16065, 7377, 16066, 5600, 16077, 5504, 1186, 5511, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5101, 575, 6901, 1112, 16324, 7371, 16325, 5788, 16336, 5692, 1187, 5699, 2]
 // Exports: default
 
-// Module 16076 (TwoFASetupSuccess)
+// Module 16335 (TwoFASetupSuccess)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1112 */;
-import native from "native" /* 1186 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import components_Button_Button from "components/Button/Button" /* 5511 */;
-import FastImageDefault from "FastImage" /* 5600 */;
-import NativeCeremoniesDefault from "NativeCeremonies" /* 7377 */;
-import TwoFASetupModal from "TwoFASetupModal" /* 16066 */;
-import AssetRegistry from "AssetRegistry" /* 16077 */;
+import native from "native" /* 1187 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import components_Button_Button from "components/Button/Button" /* 5699 */;
+import FastImageDefault from "FastImage" /* 5788 */;
+import NativeCeremoniesDefault from "NativeCeremonies" /* 7371 */;
+import TwoFASetupModal from "TwoFASetupModal" /* 16325 */;
+import AssetRegistry from "AssetRegistry" /* 16336 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -84,9 +84,9 @@ export default function TwoFASetupSuccess() {
           obj.close();
           c4 = 0;
         }
-        await "HermesInternal";
+        await "JSON";
         ({ ticket: c0, credential: c1 } = closure_0);
-        return "Path";
+        return "formatToPlainString";
       });
       return obj(...arguments);
     };

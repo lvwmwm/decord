@@ -1,15 +1,15 @@
-// Module ID: 8434
-// Function ID: 8435
+// Module ID: 8455
+// Function ID: 8456
 // Name: AdUserActionCreators
-// Dependencies: [5, 8432, 1071, 1255, 572, 8435, 2]
+// Dependencies: [5, 8453, 1071, 1257, 572, 8456, 2]
 // Exports: fetchAdUser
 
-// Module 8434 (AdUserActionCreators)
+// Module 8455 (AdUserActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import react_nativeDefault from "react-native" /* 8435 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import react_nativeDefault from "react-native" /* 8456 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AdUserStore from "AdUserStore" /* 8432 */;
+import AdUserStore from "AdUserStore" /* 8453 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -34,7 +34,7 @@ let obj = function _fetchAdUser() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         let c4;
@@ -126,7 +126,7 @@ let obj = function _fetchAdUser() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         } catch (tmp54) {
           duration_ms = tmp54;
           if (0 === c4) {

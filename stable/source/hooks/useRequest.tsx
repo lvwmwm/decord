@@ -1,10 +1,10 @@
-// Module ID: 13081
-// Function ID: 13082
+// Module ID: 13237
+// Function ID: 13238
 // Name: useRequest
-// Dependencies: [5, 32, 19, 1112, 6350, 2]
+// Dependencies: [5, 32, 19, 1112, 5851, 2]
 // Exports: default
 
-// Module 13081 (useRequest)
+// Module 13237 (useRequest)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -39,7 +39,7 @@ export default function useRequest(arg0) {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -55,7 +55,7 @@ export default function useRequest(arg0) {
                 closure_2 = tmp;
                 c5 = 1;
                 c6 = 1;
-                return { value: "Path", done: true };
+                return { value: "formatToPlainString", done: true };
               }
             } else if (1 === c5) {
               if (arg0 === 1) {
@@ -99,7 +99,7 @@ export default function useRequest(arg0) {
               c4 = 0;
               closure_130_1(false);
               c6 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: null };
             } else if (arg0 === 1) {
               c6 = 3;
               throw value;

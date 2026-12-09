@@ -1,17 +1,19 @@
 // Module ID: 15583
 // Function ID: 15584
-// Dependencies: [15558]
+// Dependencies: [15569]
 
 // Module 15583
-import _mod15558 from "module_15558" /* 15558 */;
+import _mod15569 from "module_15569" /* 15569 */;
 
-let fn;
-if (_mod15558) {
-  fn = call.bind(call);
-} else {
-  fn = function() {
-    return call(...arguments);
-  };
-}
 
-export default fn;
+export default (arg0, arg1) => {
+  const tmp = _mod15569(arg0, arg1);
+  let prerelease = null;
+  if (tmp) {
+    prerelease = null;
+    if (tmp.prerelease.length) {
+      prerelease = tmp.prerelease;
+    }
+  }
+  return prerelease;
+};

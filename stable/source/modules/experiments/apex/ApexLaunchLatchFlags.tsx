@@ -1,11 +1,11 @@
-// Module ID: 1251
-// Function ID: 1252
+// Module ID: 1253
+// Function ID: 1254
 // Name: ApexLaunchLatchFlags
-// Dependencies: [1252, 2]
+// Dependencies: [1254, 2]
 // Exports: resolveLaunchLatchFlags
 
-// Module 1251 (ApexLaunchLatchFlags)
-import ApexUnitUtils from "ApexUnitUtils" /* 1252 */;
+// Module 1253 (ApexLaunchLatchFlags)
+import ApexUnitUtils from "ApexUnitUtils" /* 1254 */;
 import size from "module_2" /* 2 */;
 
 let obj3;

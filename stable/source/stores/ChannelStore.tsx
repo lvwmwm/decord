@@ -1,9 +1,9 @@
-// Module ID: 4762
-// Function ID: 4763
+// Module ID: 4950
+// Function ID: 4951
 // Name: ChannelStore
-// Dependencies: [32, 5, 4763, 4765, 4766, 502, 4784, 1386, 1071, 4769, 3, 1254, 4791, 4811, 4812, 572, 4813, 10, 11, 4814, 12, 504, 2]
+// Dependencies: [32, 5, 4951, 4953, 4954, 502, 4972, 1388, 1071, 4957, 3, 1256, 4979, 4999, 5000, 572, 5001, 10, 11, 5002, 12, 504, 2]
 
-// Module 4762 (ChannelStore)
+// Module 4950 (ChannelStore)
 import LoggerDefault from "Logger" /* 3 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
@@ -11,19 +11,19 @@ import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 4769 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 4791 */;
-import ChannelReaderDefault from "ChannelReader" /* 4812 */;
-import deserializeChannels from "deserializeChannels" /* 4813 */;
-import isChangelogUserDefault from "isChangelogUser" /* 4814 */;
+import ChannelConstants from "ChannelConstants" /* 4957 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 4979 */;
+import ChannelReaderDefault from "ChannelReader" /* 5000 */;
+import deserializeChannels from "deserializeChannels" /* 5001 */;
+import isChangelogUserDefault from "isChangelogUser" /* 5002 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import BasicChannelCacheStore from "BasicChannelCacheStore" /* 4763 */;
-import FavoriteStore from "FavoriteStore" /* 4765 */;
-import ChannelRecord from "ChannelRecord" /* 4766 */;
+import BasicChannelCacheStore from "BasicChannelCacheStore" /* 4951 */;
+import FavoriteStore from "FavoriteStore" /* 4953 */;
+import ChannelRecord from "ChannelRecord" /* 4954 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import UserStore from "UserStore" /* 1386 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -36,7 +36,7 @@ let closure_12;
 let metroImportAll;
 let metroImportDefault;
 let unpackModuleId;
-const f86413 = (item) => isChangelogUserDefault(item);
+const f87603 = (item) => isChangelogUserDefault(item);
 function ensureGuildLoaded(guild_id, Full, getBasicChannel) {
   let arr;
   let tmp41;
@@ -198,7 +198,7 @@ function setChannel(isPrivate) {
     } else {
       delete closure_33[id3];
       const recipients = isPrivate.recipients;
-      if (null == recipients.find(f86413)) {
+      if (null == recipients.find(f87603)) {
         closure_22[isPrivate.id] = isPrivate;
         if (isPrivate.type === ChannelTypes.DM) {
           closure_26[isPrivate.getRecipientId()] = isPrivate.id;
@@ -255,7 +255,7 @@ function setChannel(isPrivate) {
 }
 function setPrivateChannel(recipients) {
   recipients = recipients.recipients;
-  if (null != recipients.find(f86413)) {
+  if (null != recipients.find(f87603)) {
     return false;
   } else {
     closure_22[recipients.id] = recipients;
@@ -586,7 +586,7 @@ class ChannelLoader {
     let closure_2;
     let found;
     const tmp = found;
-    found = items.filter(found(1254).isNotNullish);
+    found = items.filter(found(1256).isNotNullish);
     if (0 === found.length) {
       let tmp8 = null;
       return null;
@@ -603,7 +603,7 @@ class ChannelLoader {
         dependencyMap = closure_32;
         let tmp7 = _asyncToGenerator;
         let str = "loadChannels";
-        const tmpResult = tmp(4811);
+        const tmpResult = tmp(4999);
         return tmpResult.tryLoadOrResetCacheGatewayAsync("loadChannels", _asyncToGenerator(async (arg0, value) => {
           let closure_1;
           if (c7 === 2) {
@@ -619,7 +619,7 @@ class ChannelLoader {
                 const obj3 = { value, done: true };
                 return obj3;
               } else {
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: null };
               }
             } else {
               while (true) {

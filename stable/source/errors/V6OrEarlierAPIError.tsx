@@ -1,12 +1,12 @@
-// Module ID: 4734
-// Function ID: 4735
+// Module ID: 4922
+// Function ID: 4923
 // Name: errors/V6OrEarlierAPIError
-// Dependencies: [1071, 1284, 1112, 2]
+// Dependencies: [1071, 1286, 1112, 2]
 
-// Module 4734 (errors/V6OrEarlierAPIError)
+// Module 4922 (errors/V6OrEarlierAPIError)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1112 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
 import size from "module_2" /* 2 */;
 
 const Links = Constants.Links;

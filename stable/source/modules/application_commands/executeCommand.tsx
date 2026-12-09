@@ -1,25 +1,25 @@
-// Module ID: 10682
-// Function ID: 10683
+// Module ID: 10150
+// Function ID: 10151
 // Name: executeCommand
-// Dependencies: [5, 6573, 2188, 4784, 8467, 1386, 8517, 1071, 4918, 5565, 572, 8459, 8314, 2117, 10683, 10685, 38, 10686, 5650, 8515, 10458, 4859, 1254, 8447, 10554, 5973, 8526, 10635, 10687, 6954, 8446, 8250, 8485, 8470, 8442, 1112, 8537, 2]
+// Dependencies: [5, 6941, 2190, 4972, 8182, 1388, 8241, 1071, 5106, 5753, 572, 8172, 8242, 2119, 10151, 10153, 38, 10154, 6071, 8239, 10122, 5047, 1256, 10130, 8887, 6458, 6848, 8886, 10155, 6192, 10156, 8303, 8206, 8191, 8186, 1112, 10157, 2]
 // Exports: default, retryCommandMessage
 
-// Module 10682 (executeCommand)
-import MessageConstants from "MessageConstants" /* 4918 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5565 */;
-import UploadUtils from "UploadUtils" /* 8442 */;
-import FileUtils from "FileUtils" /* 8470 */;
-import UploadLimits from "UploadLimits" /* 8485 */;
-import MessageQueue from "MessageQueue" /* 8526 */;
-import InteractionActionCreatorsAll from "InteractionActionCreators" /* 10554 */;
-import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 10687 */;
+// Module 10150 (executeCommand)
+import MessageConstants from "MessageConstants" /* 5106 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 5753 */;
+import MessageQueue from "MessageQueue" /* 6848 */;
+import UploadUtils from "UploadUtils" /* 8186 */;
+import FileUtils from "FileUtils" /* 8191 */;
+import UploadLimits from "UploadLimits" /* 8206 */;
+import InteractionActionCreatorsAll from "InteractionActionCreators" /* 8887 */;
+import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 10155 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import EmojiStore from "EmojiStore" /* 6573 */;
-import LocaleStore from "LocaleStore" /* 2188 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8467 */;
-import UserStore from "UserStore" /* 1386 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8517 */;
+import EmojiStore from "EmojiStore" /* 6941 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8182 */;
+import UserStore from "UserStore" /* 1388 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8241 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -52,7 +52,7 @@ let obj = function _executeCommand() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         while (true) {
@@ -126,7 +126,7 @@ let obj = function _executeCommand() {
               obj25 = undefined;
               c15 = 1;
               c16 = 1;
-              return { value: "Path", done: true };
+              return { value: "formatToPlainString", done: true };
             }
           } else {
             if (1 === tmp4) {
@@ -652,7 +652,7 @@ let obj = function _executeCommand() {
               }
             }
             c16 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         }
       }
@@ -678,7 +678,7 @@ obj = function _retryCommandMessage() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -718,7 +718,7 @@ obj = function _retryCommandMessage() {
             closure_4(obj5);
           }
           c6 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         } catch (tmp12) {
           c6 = 3;
           throw tmp12;
@@ -753,12 +753,12 @@ function enqueueCommandInteraction(interactionLifecycleOptions) {
     message = { applicationId, channelId: id, guildId: id1, data: tmp, nonce, attachments, maxSizeCallback, analytics_location: tmp2, sectionName: tmp3, source: tmp4 };
     nonce = interactionLifecycleOptions.nonce;
     if (nonce == null) {
-      const obj2 = onMessageSuccess(8447);
+      const obj2 = onMessageSuccess(10130);
       nonce = obj2.createNonce();
     }
     const obj4 = { messageId: null, onCreate: null, onSuccess: null, onFailure: null, data: obj5 };
     ({ messageId: obj3.messageId, onCreate: obj3.onCreate, onSuccess: obj3.onSuccess, onFailure: obj3.onFailure } = interactionLifecycleOptions);
-    obj5 = { interactionType: onMessageSuccess(5973).InteractionTypes.APPLICATION_COMMAND, applicationId, channelId: id };
+    obj5 = { interactionType: onMessageSuccess(6458).InteractionTypes.APPLICATION_COMMAND, applicationId, channelId: id };
     const addQueued = InteractionActionCreatorsAll.addQueued;
     const nonce2 = message.nonce;
     InteractionActionCreatorsAll;
@@ -796,9 +796,9 @@ function enqueueCommandInteraction(interactionLifecycleOptions) {
         });
       }
     }
-    const obj8 = { type: tmp11(8526).MessageDataType.COMMAND, message };
-    let enqueue = message(8526).enqueue;
-    message(8526);
+    const obj8 = { type: tmp11(6848).MessageDataType.COMMAND, message };
+    let enqueue = message(6848).enqueue;
+    message(6848);
     enqueue(obj8, (ok) => {
       let applicationId;
       let channelId;
@@ -842,7 +842,7 @@ obj = function _displayInteractionLifecycleInChat() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1016,7 +1016,7 @@ obj = function _getMaxAndTotalFileSize() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         while (true) {

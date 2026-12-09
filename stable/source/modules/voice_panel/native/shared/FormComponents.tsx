@@ -1,24 +1,24 @@
-// Module ID: 9674
-// Function ID: 9675
+// Module ID: 8706
+// Function ID: 8707
 // Name: FormComponents
-// Dependencies: [19, 5651, 21, 4913, 575, 7324, 7348, 9675, 1186, 7520, 9676, 9688, 7745, 6342, 9456, 8067, 504, 8059, 9739, 9741, 5504, 1112, 7045, 5511, 7739, 9742, 4969, 9743, 13823, 2]
+// Dependencies: [19, 6072, 21, 5101, 575, 7113, 6198, 8707, 1187, 6437, 8708, 8720, 7921, 6829, 8772, 6191, 504, 8458, 8774, 8776, 5692, 1112, 6202, 5699, 7907, 8779, 5157, 8780, 14384, 2]
 // Exports: MemberRowItem, VoicePanelFormSection
 
-// Module 9674 (FormComponents)
+// Module 8706 (FormComponents)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import native from "native" /* 1186 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import NativeViewDefault from "NativeView" /* 7324 */;
-import TableRowGroup2 from "TableRowGroup" /* 7348 */;
-import CallActionCreatorsDefault from "CallActionCreators" /* 7739 */;
-import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 8059 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 8067 */;
-import VoiceStateIcons from "VoiceStateIcons" /* 9675 */;
+import native from "native" /* 1187 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6191 */;
+import TableRowGroup2 from "TableRowGroup" /* 6198 */;
+import NativeViewDefault from "NativeView" /* 7113 */;
+import CallActionCreatorsDefault from "CallActionCreators" /* 7907 */;
+import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 8458 */;
+import VoiceStateIcons from "VoiceStateIcons" /* 8707 */;
 import react from "react" /* 19 */;
-import PresenceStore from "PresenceStore" /* 5651 */;
+import PresenceStore from "PresenceStore" /* 6072 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;

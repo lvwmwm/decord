@@ -1,12 +1,12 @@
-// Module ID: 6661
-// Function ID: 6662
+// Module ID: 7031
+// Function ID: 7032
 // Name: ApplicationFlagUtils
-// Dependencies: [2142, 1083, 2]
+// Dependencies: [2144, 1083, 2]
 // Exports: hasApplicationFlag
 
-// Module 6661 (ApplicationFlagUtils)
+// Module 7031 (ApplicationFlagUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import ApplicationRecord from "ApplicationRecord" /* 2142 */;
+import ApplicationRecord from "ApplicationRecord" /* 2144 */;
 import size from "module_2" /* 2 */;
 
 function getApplicationFlags(application) {

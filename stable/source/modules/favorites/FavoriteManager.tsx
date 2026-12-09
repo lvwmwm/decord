@@ -1,15 +1,15 @@
-// Module ID: 19690
-// Function ID: 19691
+// Module ID: 19968
+// Function ID: 19969
 // Name: FavoriteManager
-// Dependencies: [502, 17730, 1071, 11224, 4787, 7484, 2]
+// Dependencies: [502, 17996, 1071, 10801, 4975, 7533, 2]
 
-// Module 19690 (FavoriteManager)
+// Module 19968 (FavoriteManager)
 import Constants from "Constants" /* 1071 */;
-import FavoritesUtils from "FavoritesUtils" /* 4787 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 11224 */;
+import FavoritesUtils from "FavoritesUtils" /* 4975 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 10801 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 17730 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7484 */;
+import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 17996 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
 import size from "module_2" /* 2 */;
 
 let c3;

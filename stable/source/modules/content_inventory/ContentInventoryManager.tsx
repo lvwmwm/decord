@@ -1,25 +1,25 @@
-// Module ID: 20099
-// Function ID: 20100
+// Module ID: 20424
+// Function ID: 20425
 // Name: ContentInventoryManager
-// Dependencies: [5, 6394, 6689, 6645, 6646, 12490, 9775, 9776, 1071, 1088, 12, 14595, 572, 14984, 20100, 7484, 2]
+// Dependencies: [5, 5907, 7520, 6854, 7015, 12682, 8813, 8819, 1071, 1088, 12, 15091, 572, 15251, 20425, 7533, 2]
 
-// Module 20099 (ContentInventoryManager)
+// Module 20424 (ContentInventoryManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import ContentInventoryConstants from "ContentInventoryConstants" /* 9776 */;
-import ContentInventoryHttpApi from "ContentInventoryHttpApi" /* 14595 */;
-import ContentInventoryExperiments from "ContentInventoryExperiments" /* 14984 */;
-import ContentInventoryFeature from "ContentInventoryFeature" /* 20100 */;
+import ContentInventoryConstants from "ContentInventoryConstants" /* 8819 */;
+import ContentInventoryHttpApi from "ContentInventoryHttpApi" /* 15091 */;
+import ContentInventoryExperiments from "ContentInventoryExperiments" /* 15251 */;
+import ContentInventoryFeature from "ContentInventoryFeature" /* 20425 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 6394 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 6689 */;
-import IdleStore from "IdleStore" /* 6645 */;
-import WindowStore from "WindowStore" /* 6646 */;
-import ContentInventoryPersistedStore from "ContentInventoryPersistedStore" /* 12490 */;
-import ContentInventoryStore from "ContentInventoryStore" /* 9775 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5907 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7520 */;
+import IdleStore from "IdleStore" /* 6854 */;
+import WindowStore from "WindowStore" /* 7015 */;
+import ContentInventoryPersistedStore from "ContentInventoryPersistedStore" /* 12682 */;
+import ContentInventoryStore from "ContentInventoryStore" /* 8813 */;
 import module_12 from "module_12" /* 12 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7484 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
 import size from "module_2" /* 2 */;
 
 let refresh_token;
@@ -258,14 +258,14 @@ let actions = function _fetchInventory() {
         }
         c5 = 0;
       }
-      await "HermesInternal";
+      await "JSON";
       refresh_token = tmp;
       force = tmp4;
       ({ feedId: c0, feature: c1, force } = feedId);
       if (force === undefined) {
         force = false;
       }
-      return "Path";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;

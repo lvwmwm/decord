@@ -1,12 +1,12 @@
-// Module ID: 17428
-// Function ID: 17429
+// Module ID: 17694
+// Function ID: 17695
 // Name: MobileNotifSettingsRendererConfig
-// Dependencies: [16908, 17429, 17446, 2]
+// Dependencies: [17175, 17695, 17712, 2]
 
-// Module 17428 (MobileNotifSettingsRendererConfig)
-import MobileNotifSettings from "MobileNotifSettings" /* 16908 */;
-import MobileNotifSettingsRoutesAll from "MobileNotifSettingsRoutes" /* 17429 */;
-import MobileNotifSettingsNodesAll from "MobileNotifSettingsNodes" /* 17446 */;
+// Module 17694 (MobileNotifSettingsRendererConfig)
+import MobileNotifSettings from "MobileNotifSettings" /* 17175 */;
+import MobileNotifSettingsRoutesAll from "MobileNotifSettingsRoutes" /* 17695 */;
+import MobileNotifSettingsNodesAll from "MobileNotifSettingsNodes" /* 17712 */;
 import size from "module_2" /* 2 */;
 
 const obj = {};
@@ -26,20 +26,20 @@ obj[MobileNotifSettings.MobileNotifSettings.NOTIF_REACTIONS_CHOICE] = MobileNoti
 obj[MobileNotifSettings.MobileNotifSettings.NOTIF_INVITES_RECONNECTING] = MobileNotifSettingsNodesAll.InvitesReconnecting;
 obj[MobileNotifSettings.MobileNotifSettings.NOTIF_TRENDING_SUGGESTIONS] = MobileNotifSettingsNodesAll.TrendingSuggestions;
 obj[MobileNotifSettings.MobileNotifSettings.NOTIF_UPDATES_OFFERS] = MobileNotifSettingsNodesAll.UpdatesOffers;
-obj[MobileNotifSettings.MobileNotifSettings.NOTIF_CUSTOM_STATUS_UPDATE] = MobileNotifSettingsNodesAll.CustomStatusUpdate;
 obj[MobileNotifSettings.MobileNotifSettings.NOTIF_FRIEND_ONLINE] = MobileNotifSettingsNodesAll.FriendOnline;
-obj[MobileNotifSettings.MobileNotifSettings.NOTIF_FRIEND_REQUEST_REMINDER] = MobileNotifSettingsNodesAll.FriendRequestReminder;
-obj[MobileNotifSettings.MobileNotifSettings.NOTIF_FRIEND_SUGGESTIONS] = MobileNotifSettingsNodesAll.FriendSuggestions;
-obj[MobileNotifSettings.MobileNotifSettings.NOTIF_NUDGE_NEW_FRIEND_DM] = MobileNotifSettingsNodesAll.NudgeNewFriendDm;
-obj[MobileNotifSettings.MobileNotifSettings.NOTIF_PROFILE_UPDATES] = MobileNotifSettingsNodesAll.ProfileUpdates;
 obj[MobileNotifSettings.MobileNotifSettings.NOTIF_FRIENDS_GAMING_LOW] = MobileNotifSettingsNodesAll.FriendsGamingLow;
 obj[MobileNotifSettings.MobileNotifSettings.NOTIF_FRIENDS_GAMING_DEFAULT] = MobileNotifSettingsNodesAll.FriendsGamingDefault;
-obj[MobileNotifSettings.MobileNotifSettings.NOTIF_GAMING_OTHER] = MobileNotifSettingsNodesAll.GamingOther;
+obj[MobileNotifSettings.MobileNotifSettings.NOTIF_CUSTOM_STATUS_UPDATE] = MobileNotifSettingsNodesAll.CustomStatusUpdate;
+obj[MobileNotifSettings.MobileNotifSettings.NOTIF_PROFILE_UPDATES] = MobileNotifSettingsNodesAll.ProfileUpdates;
+obj[MobileNotifSettings.MobileNotifSettings.NOTIF_FRIEND_REQUEST_REMINDER] = MobileNotifSettingsNodesAll.FriendRequestReminder;
+obj[MobileNotifSettings.MobileNotifSettings.NOTIF_NUDGE_NEW_FRIEND_DM] = MobileNotifSettingsNodesAll.NudgeNewFriendDm;
+obj[MobileNotifSettings.MobileNotifSettings.NOTIF_FRIEND_SUGGESTIONS] = MobileNotifSettingsNodesAll.FriendSuggestions;
 obj[MobileNotifSettings.MobileNotifSettings.NOTIF_GO_LIVE] = MobileNotifSettingsNodesAll.GoLive;
 obj[MobileNotifSettings.MobileNotifSettings.NOTIF_VOICE_ACTIVITY_LOW] = MobileNotifSettingsNodesAll.VoiceActivityLow;
 obj[MobileNotifSettings.MobileNotifSettings.NOTIF_VOICE_ACTIVITY_DEFAULT] = MobileNotifSettingsNodesAll.VoiceActivityDefault;
 obj[MobileNotifSettings.MobileNotifSettings.NOTIF_VOICE_CHANNEL_ACTIVITY] = MobileNotifSettingsNodesAll.VoiceChannelActivity;
 obj[MobileNotifSettings.MobileNotifSettings.NOTIF_POLLS] = MobileNotifSettingsNodesAll.Polls;
+obj[MobileNotifSettings.MobileNotifSettings.NOTIF_GAMING_OTHER] = MobileNotifSettingsNodesAll.GamingOther;
 obj[MobileNotifSettings.MobileNotifSettings.NOTIF_REACTIONS] = MobileNotifSettingsNodesAll.Reactions;
 obj[MobileNotifSettings.MobileNotifSettings.NOTIF_GUILD_EVENT_NOTIFICATIONS] = MobileNotifSettingsNodesAll.GuildEventNotifications;
 obj[MobileNotifSettings.MobileNotifSettings.NOTIF_UPCOMING_SERVER_EVENT] = MobileNotifSettingsNodesAll.UpcomingServerEvent;

@@ -1,16 +1,16 @@
-// Module ID: 8004
-// Function ID: 8005
+// Module ID: 8641
+// Function ID: 8642
 // Name: GuildSettingsFetchActionCreators
-// Dependencies: [5, 2142, 1405, 1071, 1284, 572, 2]
+// Dependencies: [5, 2144, 1407, 1071, 1286, 572, 2]
 // Exports: fetchGuildEmbed, fetchGuildIntegrationsApplications
 
-// Module 8004 (GuildSettingsFetchActionCreators)
+// Module 8641 (GuildSettingsFetchActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
-import ApplicationRecord from "ApplicationRecord" /* 2142 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import ApplicationRecord from "ApplicationRecord" /* 2144 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserRecord from "UserRecord" /* 1405 */;
+import UserRecord from "UserRecord" /* 1407 */;
 import size from "module_2" /* 2 */;
 
 let obj = function _fetchGuildIntegrationsApplications() {

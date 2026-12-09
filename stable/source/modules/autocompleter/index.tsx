@@ -1,14 +1,14 @@
-// Module ID: 10063
-// Function ID: 10064
-// Dependencies: [2, 10064, 6675, 10067, 10068, 6678]
+// Module ID: 9005
+// Function ID: 9006
+// Dependencies: [2, 9006, 7044, 9015, 9016, 7047]
 
-// Module 10063
-import sortByMatchScoreDefault from "sortByMatchScore" /* 6678 */;
-import AutocompleterDefault from "Autocompleter" /* 10064 */;
-import AutocompleterConstants2 from "AutocompleterConstants" /* 10067 */;
-import _modDef10068 from "module_10068" /* 10068 */;
+// Module 9005
+import sortByMatchScoreDefault from "sortByMatchScore" /* 7047 */;
+import AutocompleterDefault from "Autocompleter" /* 9006 */;
+import AutocompleterConstants2 from "AutocompleterConstants" /* 9015 */;
+import _modDef9016 from "module_9016" /* 9016 */;
 import size from "module_2" /* 2 */;
-import AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6675 */;
+import AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 7044 */;
 
 const result = size.fileFinishedImporting("modules/autocompleter/index.tsx");
 for (const key10022 in AutocompleterConstants) {
@@ -18,5 +18,5 @@ for (const key10022 in AutocompleterConstants) {
 
 export default AutocompleterDefault;
 export const createHeaderResult = AutocompleterConstants2.createHeaderResult;
-export const findNextSelectedResult = _modDef10068;
+export const findNextSelectedResult = _modDef9016;
 export const sortByMatchScore = sortByMatchScoreDefault;

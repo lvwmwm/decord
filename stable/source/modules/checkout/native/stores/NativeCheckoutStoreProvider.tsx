@@ -1,25 +1,25 @@
-// Module ID: 9246
-// Function ID: 9247
+// Module ID: 9326
+// Function ID: 9327
 // Name: NativeCheckoutStoreProvider
-// Dependencies: [5, 32, 19, 17, 9112, 1071, 5630, 1082, 21, 4913, 5492, 9247, 572, 9117, 9118, 7020, 1268, 1241, 5474, 9238, 1255, 9248, 2]
+// Dependencies: [5, 32, 19, 17, 9176, 1071, 5818, 1082, 21, 5101, 5680, 9327, 572, 9181, 9182, 7105, 1270, 1243, 5662, 9317, 1257, 9328, 2]
 // Exports: default
 
-// Module 9246 (NativeCheckoutStoreProvider)
+// Module 9326 (NativeCheckoutStoreProvider)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
-import SentryUtilsDefault from "SentryUtils" /* 1241 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import v1 from "v1" /* 1268 */;
-import PaymentConstants from "PaymentConstants" /* 5630 */;
-import PaymentFlowStartedTriggerPoint from "PaymentFlowStartedTriggerPoint" /* 9238 */;
-import OrderUtils from "OrderUtils" /* 9248 */;
+import SentryUtilsDefault from "SentryUtils" /* 1243 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import v1 from "v1" /* 1270 */;
+import PaymentConstants from "PaymentConstants" /* 5818 */;
+import PaymentFlowStartedTriggerPoint from "PaymentFlowStartedTriggerPoint" /* 9317 */;
+import OrderUtils from "OrderUtils" /* 9328 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import NativeCheckoutStore from "NativeCheckoutStore" /* 9112 */;
-import createStyles from "createStyles" /* 4913 */;
+import NativeCheckoutStore from "NativeCheckoutStore" /* 9176 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let c5, country, redux;
@@ -39,7 +39,7 @@ function NativeCheckoutStoreProvider(children) {
   ({ checkoutInitParameters: require, order } = children);
   ({ paymentGateway: dependencyMap, orderRequired: _asyncToGenerator, onOrderRetryCancellation: _slicedToArray, initialSubscriptionFacet: react, checkoutAnalyticsFields: View, analyticsInitialStep: closure_7 } = children);
   children = children.children;
-  const contextMetadata = order(5492)(() => {
+  const contextMetadata = order(5680)(() => {
     let id;
     if (order != null) {
       id = order.id;
@@ -54,7 +54,7 @@ function NativeCheckoutStoreProvider(children) {
     const obj4 = { loadId: id, startTime: Date.now() };
     return obj4;
   });
-  redux = order(5492)(() => {
+  redux = order(5680)(() => {
     const obj = { load_id: contextMetadata.loadId, payment_gateway };
     const merged = Object.assign(View);
     return obj;
@@ -63,7 +63,7 @@ function NativeCheckoutStoreProvider(children) {
     const obj = { order, checkoutInitParameters: require, contextMetadata, analyticsFields, paymentGateway, orderRequired: _asyncToGenerator, onOrderRetryCancellation: _slicedToArray, initialSubscriptionFacet: react };
     return metroImportDefault(obj);
   }), 1)[0];
-  const tmp2 = order(5474)(() => {
+  const tmp2 = order(5662)(() => {
     if (null != View) {
       let obj = PaymentFlowStartedTriggerPoint;
       const result = obj.trackPaymentFlowStartedAnalyticsAndCTP(analyticsFields);
@@ -215,10 +215,10 @@ export default function NativeCheckoutStoreProviderWrapper(orderRequired) {
         v2(isGift);
       }
       closure_1_10(false);
-      yield "HermesInternal";
+      yield "JSON";
       isGift = tmp4;
       ({ orderLineItems: c0, subscriptionFacet: c1 } = orderLineItems);
-      return "Path";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;
@@ -240,7 +240,7 @@ export default function NativeCheckoutStoreProviderWrapper(orderRequired) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -283,7 +283,7 @@ export default function NativeCheckoutStoreProviderWrapper(orderRequired) {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } catch (tmp12) {
         if (0 === c3) {

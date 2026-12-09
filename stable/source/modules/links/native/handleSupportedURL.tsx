@@ -1,52 +1,52 @@
-// Module ID: 15072
-// Function ID: 15073
+// Module ID: 5904
+// Function ID: 5905
 // Name: handleSupportedURL
-// Dependencies: [109, 5, 7263, 6633, 9109, 9373, 502, 4946, 1071, 4769, 6397, 6496, 10701, 8336, 5630, 15073, 8712, 13587, 6429, 5090, 15074, 8067, 8194, 14012, 9881, 12208, 2018, 11911, 1255, 11913, 6868, 10422, 9589, 9408, 15080, 6674, 7539, 12460, 15081, 13620, 7001, 2119, 10702, 10700, 15083, 15085, 1625, 7795, 15094, 5592, 15096, 4784, 6835, 7573, 7568, 9595, 6493, 11023, 5089, 6570, 1098, 572, 7068, 1379, 7994, 15099, 15114, 1378, 5861, 15123, 8051, 12455, 15131, 6360, 15132, 8074, 9711, 15219, 8421, 6563, 9955, 13755, 6564, 9465, 15220, 6546, 10628, 15221, 9774, 9769, 12293, 12280, 15299, 5624, 2]
+// Dependencies: [109, 5, 5905, 5833, 9173, 9426, 502, 5134, 1071, 4957, 6872, 7930, 10172, 8272, 5818, 15322, 9614, 13737, 6188, 5278, 15323, 6191, 8167, 9926, 9927, 14259, 12370, 2020, 11996, 1257, 11998, 7663, 12135, 11713, 9466, 9467, 6418, 6438, 12655, 15329, 13770, 7788, 2121, 10173, 10171, 15331, 15333, 1627, 7931, 15342, 5780, 15344, 4972, 8659, 8537, 8672, 11699, 8507, 10571, 5277, 5840, 1098, 572, 7590, 1381, 8632, 15347, 15362, 1380, 6105, 15371, 10488, 12650, 15379, 5864, 15380, 6368, 8743, 15467, 8441, 6934, 9949, 13901, 6935, 11173, 15468, 6922, 10057, 15469, 8812, 8807, 11522, 12440, 15547, 5812, 2]
 // Exports: default
 
-// Module 15072 (handleSupportedURL)
+// Module 5904 (handleSupportedURL)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2018 */;
-import asyncRequire from "asyncRequire" /* 2119 */;
-import ChannelConstants from "ChannelConstants" /* 4769 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5089 */;
-import PaymentConstants from "PaymentConstants" /* 5630 */;
-import Constants2 from "Constants" /* 6397 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6429 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6496 */;
-import BoostingActionCreators from "BoostingActionCreators" /* 6546 */;
-import QuestContent from "QuestContent" /* 6563 */;
-import AdPlacement from "AdPlacement" /* 6564 */;
-import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 7263 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7539 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 7994 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 8051 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8074 */;
-import openUserSettings from "openUserSettings" /* 8194 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8336 */;
-import AnalyticsActions from "AnalyticsActions" /* 8421 */;
-import SettingsConstants from "SettingsConstants" /* 8712 */;
-import PremiumPlanPurchasedStore from "PremiumPlanPurchasedStore" /* 9109 */;
-import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9711 */;
-import GameProfileActionCreators from "GameProfileActionCreators" /* 9769 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9774 */;
-import DisplayedInviteActionCreators from "DisplayedInviteActionCreators" /* 9881 */;
-import QuestUtils from "QuestUtils" /* 9955 */;
-import closeVoicePanelsDefault from "closeVoicePanels" /* 10628 */;
-import ApplicationUtils from "ApplicationUtils" /* 10700 */;
-import Constants3 from "Constants" /* 10701 */;
-import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12208 */;
-import BountyActionCreators from "BountyActionCreators" /* 13755 */;
-import ShareScreenConstants from "ShareScreenConstants" /* 15073 */;
-import MidjourneyOnboardingUtils from "MidjourneyOnboardingUtils" /* 15081 */;
-import GuildSettingsPickerActionCreators from "GuildSettingsPickerActionCreators" /* 15114 */;
-import AgeKeyReturnHandler from "AgeKeyReturnHandler" /* 15219 */;
+import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2020 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ChannelConstants from "ChannelConstants" /* 4957 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5277 */;
+import PaymentConstants from "PaymentConstants" /* 5818 */;
+import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5905 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 6368 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
+import Constants2 from "Constants" /* 6872 */;
+import BoostingActionCreators from "BoostingActionCreators" /* 6922 */;
+import QuestContent from "QuestContent" /* 6934 */;
+import AdPlacement from "AdPlacement" /* 6935 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 7930 */;
+import openUserSettings from "openUserSettings" /* 8167 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8272 */;
+import AnalyticsActions from "AnalyticsActions" /* 8441 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 8632 */;
+import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 8743 */;
+import GameProfileActionCreators from "GameProfileActionCreators" /* 8807 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 8812 */;
+import PremiumPlanPurchasedStore from "PremiumPlanPurchasedStore" /* 9173 */;
+import SettingsConstants from "SettingsConstants" /* 9614 */;
+import QuestUtils from "QuestUtils" /* 9949 */;
+import closeVoicePanelsDefault from "closeVoicePanels" /* 10057 */;
+import ApplicationUtils from "ApplicationUtils" /* 10171 */;
+import Constants3 from "Constants" /* 10172 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10488 */;
+import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12370 */;
+import BountyActionCreators from "BountyActionCreators" /* 13901 */;
+import DisplayedInviteActionCreators from "DisplayedInviteActionCreators" /* 14259 */;
+import ShareScreenConstants from "ShareScreenConstants" /* 15322 */;
+import MidjourneyOnboardingUtils from "MidjourneyOnboardingUtils" /* 15329 */;
+import GuildSettingsPickerActionCreators from "GuildSettingsPickerActionCreators" /* 15362 */;
+import AgeKeyReturnHandler from "AgeKeyReturnHandler" /* 15467 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6633 */;
-import PremiumNitroNavigationStore from "PremiumNitroNavigationStore" /* 9373 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5833 */;
+import PremiumNitroNavigationStore from "PremiumNitroNavigationStore" /* 9426 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 4946 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5134 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -60,9 +60,9 @@ let closure_18;
 let map1;
 let tmp;
 let tmp3;
-const authorizeCallbackDefault = tmp(10702);
-const FamilyCenterNativeUtils = tmp3(12460);
-const CreateGuildModalActionCreatorsDefault = tmp(13620);
+const authorizeCallbackDefault = tmp(10173);
+const FamilyCenterNativeUtils = tmp3(12655);
+const CreateGuildModalActionCreatorsDefault = tmp(13770);
 let closure_4 = ["code", "state"];
 PostConnectionCallbackStore.addPostConnectionCallback;
 let closure_9 = PremiumPlanPurchasedStore.handleMobileWebCheckoutStatus;
@@ -140,7 +140,7 @@ export default function handleSupportedURL(payload) {
     const tmp181 = inviteCode;
     if (null == rootNavigationRef1) {
       const tmp180Result = tmp180(tmp181[20]);
-      const result1 = tmp180Result.openAddFriendModalDeeplink();
+      let result1 = tmp180Result.openAddFriendModalDeeplink();
       flag = true;
     } else if (rootNavigationRef1.isReady()) {
       let obj7 = { screen: "add-friends", params: { sourcePage: "Deeplink" } };
@@ -187,7 +187,9 @@ export default function handleSupportedURL(payload) {
       const obj = rootNavigationRef1(inviteCode[18]);
       obj.popAll();
       const obj2 = payload(inviteCode[23]);
-      const result = obj2.openBadgeDirectoryScreen();
+      const result = obj2.trackOwnBadgeDirectoryOpened("link");
+      const obj3 = payload(inviteCode[24]);
+      const result1 = obj3.openBadgeDirectoryScreen();
     });
     flag = true;
   } else if (tmp.INVITE === type) {
@@ -197,7 +199,7 @@ export default function handleSupportedURL(payload) {
     if (!rootNavigationRef3.isAuthenticated()) {
       if (null != inviteCode) {
         const obj21 = { deeplinkAttemptId, location: "Deep Link" };
-        const obj39 = payload(inviteCode[24]);
+        const obj39 = payload(inviteCode[25]);
         obj39.showInvite(inviteCode, username, obj21);
         flag = true;
       }
@@ -231,13 +233,13 @@ export default function handleSupportedURL(payload) {
     let giftCode = payload.giftCode;
     let flag3 = null != giftCode;
     if (flag3) {
-      const obj38 = payload(inviteCode[27]);
+      const obj38 = payload(inviteCode[28]);
       const giftCode1 = obj38.resolveGiftCode(giftCode, { withGiftSubscriptionAgreement: true });
       let nextPromise = giftCode1.then((giftCode) => {
         giftCode = giftCode.giftCode;
-        const obj = rootNavigationRef1(inviteCode[28]);
+        const obj = rootNavigationRef1(inviteCode[29]);
         obj.track(constants.OPEN_MODAL, { type: "gift_accept", location: null });
-        const obj2 = payload(inviteCode[29]);
+        const obj2 = payload(inviteCode[30]);
         const result = obj2.openGiftCodeRedeemModal(giftCode.code);
       });
       nextPromise.catch(() => {
@@ -254,11 +256,11 @@ export default function handleSupportedURL(payload) {
       flag2 = null != channelId2;
     }
     if (flag2) {
-      const obj35 = payload(inviteCode[30]);
+      const obj35 = payload(inviteCode[31]);
       obj35.startDiceRoll(channelId2, diceCount, diceSides);
-      const obj24 = { guildId: guildId2, channelId: channelId2, messageId: "Array", navigationSettings: obj26 };
+      const obj24 = { guildId: guildId2, channelId: channelId2, messageId: "t", navigationSettings: obj26 };
       obj26 = { safe, navigationReplace, waitForConnection, skipMessageFetch, isAppStartupNavigation };
-      rootNavigationRef1(inviteCode[31])(obj24);
+      rootNavigationRef1(inviteCode[32])(obj24);
       flag2 = true;
     }
     flag = flag2;
@@ -279,7 +281,7 @@ export default function handleSupportedURL(payload) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -299,13 +301,13 @@ export default function handleSupportedURL(payload) {
               rootNavigationRef2 = undefined;
               const obj7 = tmp(inviteCode[18]);
               obj7.popAll();
-              const tmp40 = tmp2(inviteCode[32]);
+              const tmp40 = tmp2(inviteCode[33]);
               openSocialLayerStorefrontUnsupportedOnMobileAlert = tmp40.openSocialLayerStorefrontUnsupportedOnMobileAlert;
               tmp = tmp40.openSocialLayerStorefrontProductDetailsModal;
               if (null != payload.skuId) {
-                const fetchSocialLayerStorefrontSku = tmp38(inviteCode[33]).fetchSocialLayerStorefrontSku;
-                const _default = tmp2(inviteCode[34]).default;
-                rootNavigationRef2 = tmp38(inviteCode[35]).default;
+                const fetchSocialLayerStorefrontSku = tmp38(inviteCode[34]).fetchSocialLayerStorefrontSku;
+                const _default = tmp2(inviteCode[35]).default;
+                rootNavigationRef2 = tmp38(inviteCode[36]).default;
                 ({ guildId, skuId } = payload);
                 c2 = 1;
                 inviteCode = 1;
@@ -326,7 +328,7 @@ export default function handleSupportedURL(payload) {
             if (null != rootNavigationRef2.get(closure_129_0.skuId)) {
               if (!rootNavigationRef2.didFetchingSkuFail(closure_129_0.skuId)) {
                 const obj = { skuId: closure_129_0.skuId, analyticsLocations: items };
-                items = [tmp(inviteCode[36]).URI_SCHEME];
+                items = [tmp(inviteCode[37]).URI_SCHEME];
                 tmp(obj);
               }
             }
@@ -336,7 +338,7 @@ export default function handleSupportedURL(payload) {
             return obj6;
           }
           inviteCode = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         } catch (tmp22) {
           inviteCode = 3;
           throw tmp22;
@@ -399,21 +401,21 @@ export default function handleSupportedURL(payload) {
                   const pushLazy = rootNavigationRef1(inviteCode[18]).pushLazy;
                   const obj2 = {
                     guildId,
-                    callback: rootNavigationRef1(inviteCode[42]),
+                    callback: rootNavigationRef1(inviteCode[43]),
                     dismissOAuthModal() {
                         const obj = closure_1_1(closure_1_3[18]);
                         obj.popWithKey(closure_1_22);
                       }
                   };
                   rootNavigationRef1(inviteCode[18]);
-                  const tmp8 = payload(inviteCode[41])(inviteCode[40], inviteCode.paths);
+                  const tmp8 = payload(inviteCode[42])(inviteCode[41], inviteCode.paths);
                   const merged = Object.assign(tmp.props);
                   pushLazy(tmp8, obj2, closure_2_22);
                 }
               });
             } else {
               const obj3 = { callback: authorizeCallbackDefault };
-              const openOAuth2Modal = tmp4(10700).openOAuth2Modal;
+              const openOAuth2Modal = tmp4(10171).openOAuth2Modal;
               ApplicationUtils;
               let merged = Object.assign(payload.props);
               openOAuth2Modal(obj3);
@@ -425,26 +427,26 @@ export default function handleSupportedURL(payload) {
           obj29.popAll();
           const obj32 = { token: payload.token };
           const obj30 = rootNavigationRef1(inviteCode[18]);
-          obj30.pushLazy(payload(inviteCode[41])(inviteCode[44], inviteCode.paths), obj32, "ONE_TIME_LOGIN_MODAL");
+          obj30.pushLazy(payload(inviteCode[42])(inviteCode[45], inviteCode.paths), obj32, "ONE_TIME_LOGIN_MODAL");
           flag = true;
         } else if (tmp.REMOTE_AUTH === type) {
           remoteAuthFingerprint = payload.remoteAuthFingerprint;
           pathname(null != remoteAuthFingerprint ? (() => {
             const obj = ModalActionCreatorsDefault;
             const obj2 = { remoteAuthFingerprint };
-            obj.pushLazy(asyncRequire(15085, dependencyMap.paths), obj2, "REMOTE_AUTH_MODAL");
+            obj.pushLazy(asyncRequire(15333, dependencyMap.paths), obj2, "REMOTE_AUTH_MODAL");
           }) : (() => {
             let paths;
             let tmp = inviteCode;
-            let obj = payload(inviteCode[46]);
+            let obj = payload(inviteCode[47]);
             const tmp3 = obj.isMetaQuest() ? NativePermissionTypes.HEADSET_CAMERA : NativePermissionTypes.CAMERA;
-            const obj2 = rootNavigationRef1(tmp[47]);
+            const obj2 = rootNavigationRef1(tmp[48]);
             const permission = obj2.requestPermission(tmp3);
             const nextPromise = permission.then((result) => {
               const tmp = result;
               if (tmp) {
                 const obj = rootNavigationRef1(paths[18]);
-                obj.pushLazy(payload(paths[41])(paths[48], paths.paths), { showHelp: true });
+                obj.pushLazy(payload(paths[42])(paths[49], paths.paths), { showHelp: true });
               }
             });
             nextPromise.catch(() => {
@@ -453,11 +455,11 @@ export default function handleSupportedURL(payload) {
           }));
           flag = true;
         } else if (tmp.PROMOTIONS === type) {
-          const obj28 = rootNavigationRef1(inviteCode[49]);
+          const obj28 = rootNavigationRef1(inviteCode[50]);
           obj28.performURLNavigation(payload.url);
           flag = true;
         } else if (tmp.FEATURE_PROMO_URL === type) {
-          const obj27 = rootNavigationRef1(inviteCode[49]);
+          const obj27 = rootNavigationRef1(inviteCode[50]);
           obj27.openURLExternally(payload.promoUrl);
           flag = true;
         } else if (tmp.USER_PROFILE === type) {
@@ -474,7 +476,7 @@ export default function handleSupportedURL(payload) {
           obj22.popAll();
           const obj34 = { overrideUrl };
           const obj23 = rootNavigationRef1(inviteCode[18]);
-          obj23.pushLazy(payload(inviteCode[41])(inviteCode[50], inviteCode.paths), obj34);
+          obj23.pushLazy(payload(inviteCode[42])(inviteCode[51], inviteCode.paths), obj34);
           flag = true;
         } else if (tmp.GUILD_EVENT_DETAILS === type) {
           pathname(guildTemplateCode(function*(arg0, value) {
@@ -493,7 +495,7 @@ export default function handleSupportedURL(payload) {
                 const obj4 = { value, done: true };
                 return obj4;
               } else {
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: null };
               }
             } else {
               try {
@@ -516,7 +518,7 @@ export default function handleSupportedURL(payload) {
                     ({ guildId: c0, guildEventId: c1 } = payload);
                     inviteCode = 1;
                     c4 = 1;
-                    const obj7 = { value: guildScheduledEvent(inviteCode[41])(inviteCode[51], inviteCode.paths), done: false };
+                    const obj7 = { value: guildScheduledEvent(inviteCode[42])(inviteCode[52], inviteCode.paths), done: false };
                     return obj7;
                   }
                 } else {
@@ -531,12 +533,12 @@ export default function handleSupportedURL(payload) {
                     } else {
                       const _default = value.default;
                       if (null != _default.getGuild(c0)) {
-                        const obj2 = guildScheduledEvent(inviteCode[52]);
+                        const obj2 = guildScheduledEvent(inviteCode[53]);
                         obj2.transitionToGuild(c0);
                       }
                       guildScheduledEvent = guildScheduledEvent.getGuildScheduledEvent(c1);
                       if (guildScheduledEvent == null) {
-                        const obj5 = tmp2(inviteCode[53]);
+                        const obj5 = tmp2(inviteCode[54]);
                         const guildEvent = obj5.fetchGuildEvent(c0, c1, { priority: "foreground" });
                         inviteCode = 2;
                         c4 = 1;
@@ -557,11 +559,11 @@ export default function handleSupportedURL(payload) {
                   event = guildScheduledEvent;
                   if (null != event) {
                     const obj10 = { eventId: event.id, event };
-                    const obj3 = guildScheduledEvent(inviteCode[54]);
+                    const obj3 = guildScheduledEvent(inviteCode[55]);
                     const result = obj3.openGuildEventDetails(obj10);
                   }
                   c4 = 3;
-                  return { value: "HermesInternal", done: null };
+                  return { value: "JSON", done: null };
                 }
               } catch (tmp34) {
                 c4 = 3;
@@ -575,7 +577,7 @@ export default function handleSupportedURL(payload) {
           ({ nonce, fingerprint } = payload);
           const _HermesInternal = HermesInternal;
           const obj36 = { nonce, fingerprint, skipLoginRedirect: true };
-          const obj20 = rootNavigationRef1(inviteCode[55]);
+          const obj20 = rootNavigationRef1(inviteCode[56]);
           const result4 = obj20.redirectWithHandoffToken("" + redirectUrl.pathname + redirectUrl.search, obj36);
           flag = true;
         } else if (tmp.VOICE_CHANNEL === type) {
@@ -592,7 +594,7 @@ export default function handleSupportedURL(payload) {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: null };
               }
             } else {
               try {
@@ -612,7 +614,7 @@ export default function handleSupportedURL(payload) {
                       obj5.popAll();
                       rootNavigationRef1 = 1;
                       c2 = 1;
-                      const obj6 = { value: tmp3(paths[41])(paths[51], paths.paths), done: false };
+                      const obj6 = { value: tmp3(paths[42])(paths[52], paths.paths), done: false };
                       return obj6;
                     }
                   }
@@ -626,19 +628,19 @@ export default function handleSupportedURL(payload) {
                 } else {
                   const _default = value.default;
                   if (null != _default.getGuild(closure_128_0.guildId)) {
-                    const obj = tmp3(paths[52]);
+                    const obj = tmp3(paths[53]);
                     obj.transitionToGuild(closure_128_0.guildId);
                   }
                   const obj8 = { streamType: constants.GUILD, ownerId: closure_128_0.userId, guildId: closure_128_0.guildId, channelId: closure_128_0.channelId };
-                  rootNavigationRef1(paths[56])(obj8);
+                  rootNavigationRef1(paths[57])(obj8);
                 }
                 const tmp22 = "transfer_cancelled" === closure_128_0.action && "xbox" === closure_128_0.via;
                 if (tmp22) {
-                  const obj4 = tmp3(paths[57]);
+                  const obj4 = tmp3(paths[58]);
                   obj4.disconnectRemote();
                 }
                 c2 = 3;
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: null };
               } catch (tmp36) {
                 c2 = 3;
                 throw tmp36;
@@ -648,7 +650,7 @@ export default function handleSupportedURL(payload) {
           flag = true;
         } else if (tmp.ICYMI === type) {
           pathname(() => {
-            const obj = payload(inviteCode[58]);
+            const obj = payload(inviteCode[59]);
             obj.navigateToRootTab({ screen: "icymi" });
           });
           flag = true;
@@ -662,10 +664,10 @@ export default function handleSupportedURL(payload) {
                 obj40 = { highlight_channel_id: null, highlight_message_id: null };
                 ({ highlightChannelId: obj18.highlight_channel_id, highlightMessageId: obj18.highlight_message_id } = payload);
                 tmp90 = obj37;
-                obj17 = payload(inviteCode[59]);
+                obj17 = payload(inviteCode[60]);
               }
             }
-            const obj19 = payload(inviteCode[60]);
+            const obj19 = payload(inviteCode[61]);
             obj19.transitionTo(closure_15.CHANNEL(payload.guildId, StaticChannelRoute.GUILD_HOME), tmp90);
             flag = true;
           }
@@ -703,7 +705,7 @@ export default function handleSupportedURL(payload) {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: null };
               }
             } else {
               try {
@@ -775,7 +777,7 @@ export default function handleSupportedURL(payload) {
                       c7 = 1;
                       c8 = 1;
                       const obj11 = { value: obj8.callback(provider, obj7), done: false };
-                      obj8 = rootNavigationRef1(inviteCode[62]);
+                      obj8 = rootNavigationRef1(inviteCode[63]);
                       return obj11;
                     }
                   }
@@ -790,19 +792,19 @@ export default function handleSupportedURL(payload) {
                   payload = value;
                   const body = payload.body;
                   let redirect;
-                  const toURLSafe = rootNavigationRef1(inviteCode[63]).toURLSafe;
-                  const tmp37 = rootNavigationRef1(inviteCode[63]);
+                  const toURLSafe = rootNavigationRef1(inviteCode[64]).toURLSafe;
+                  const tmp37 = rootNavigationRef1(inviteCode[64]);
                   if (body != null) {
                     redirect = body.redirect;
                   }
                   rootNavigationRef1 = toURLSafe(redirect);
                   if (null != rootNavigationRef1) {
-                    const obj12 = rootNavigationRef1(inviteCode[49]);
+                    const obj12 = rootNavigationRef1(inviteCode[50]);
                     obj12.openURL(rootNavigationRef1.toString());
                   }
                 }
                 c8 = 3;
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: null };
               } catch (tmp29) {
                 c8 = 3;
                 throw tmp29;
@@ -828,7 +830,7 @@ export default function handleSupportedURL(payload) {
           });
           flag = true;
         } else if (tmp.ACTIVATE_DEVICE === type) {
-          const obj15 = rootNavigationRef1(inviteCode[65]);
+          const obj15 = rootNavigationRef1(inviteCode[66]);
           obj15.showModal(payload.userCode);
           flag = true;
         } else if (tmp.GUILD_SETTINGS_PICKER === type) {
@@ -839,18 +841,18 @@ export default function handleSupportedURL(payload) {
           });
           flag = true;
         } else if (tmp.SHARE === type) {
-          let obj10 = payload(inviteCode[67]);
+          let obj10 = payload(inviteCode[68]);
           flag = true;
           const tmp66 = payload;
           if (obj10.isIOS()) {
             let obj11 = rootNavigationRef1(tmp67[18]);
             obj11.popAll();
-            let obj12 = rootNavigationRef1(tmp67[68]);
+            let obj12 = rootNavigationRef1(tmp67[69]);
             obj12.closeAll();
             const obj43 = { text: null, channelId: null, shareId: null, attachmentManifest: null };
             ({ text: obj14.text, channelId: obj14.channelId, shareId: obj14.shareId, attachmentManifest: obj14.attachmentManifest } = payload);
             const obj13 = rootNavigationRef1(inviteCode[18]);
-            obj13.pushLazy(tmp66(inviteCode[41])(inviteCode[69], inviteCode.paths), obj43, SHARE_SCREEN_MODAL_KEY, { presentation: "modal" });
+            obj13.pushLazy(tmp66(inviteCode[42])(inviteCode[70], inviteCode.paths), obj43, SHARE_SCREEN_MODAL_KEY, { presentation: "modal" });
             flag = true;
           }
         } else {
@@ -860,13 +862,13 @@ export default function handleSupportedURL(payload) {
                 pathname(() => {
                   const obj = rootNavigationRef1(inviteCode[18]);
                   obj.popAll();
-                  const obj2 = payload(inviteCode[71]);
+                  const obj2 = payload(inviteCode[72]);
                   obj2.openAccountStanding();
                 });
                 flag = true;
               } else if (tmp.MOBILE_NATIVE_UPDATE === type) {
                 let tmp59 = rootNavigationRef2;
-                let obj9 = rootNavigationRef2(inviteCode[72]);
+                let obj9 = rootNavigationRef2(inviteCode[73]);
                 const result5 = obj9.openBuildInstallerUrl(payload.url);
                 flag = true;
               } else if (tmp.MOBILE_WEB_REDIRECT_CHECKOUT === type) {
@@ -887,7 +889,7 @@ export default function handleSupportedURL(payload) {
                       const obj2 = { value, done: true };
                       return obj2;
                     } else {
-                      return { value: "HermesInternal", done: null };
+                      return { value: "JSON", done: null };
                     }
                   } else {
                     try {
@@ -907,7 +909,7 @@ export default function handleSupportedURL(payload) {
                           if (deepLinkAction === constants.PREMIUM_CHECKOUT_SUCCESS) {
                             deepLinkAction("succeeded");
                           } else if (deepLinkAction === constants.PREMIUM_SUBSCRIPTION_UPDATE) {
-                            const obj3 = tmp2(inviteCode[73]);
+                            const obj3 = tmp2(inviteCode[74]);
                             const subscriptions = obj3.fetchSubscriptions();
                           } else if (deepLinkAction === constants.GUILD_BOOST_CHECKOUT_SUCCESS) {
                             const obj7 = tmp(inviteCode[18]);
@@ -915,7 +917,7 @@ export default function handleSupportedURL(payload) {
                             guildId = payload.guildId;
                             c2 = 1;
                             inviteCode = 1;
-                            const obj5 = { value: tmp2(inviteCode[41])(inviteCode[51], inviteCode.paths), done: false };
+                            const obj5 = { value: tmp2(inviteCode[42])(inviteCode[52], inviteCode.paths), done: false };
                             return obj5;
                           }
                         }
@@ -930,13 +932,13 @@ export default function handleSupportedURL(payload) {
                         const _default = value.default;
                         tmp = _default.getGuild(guildId);
                         if (null != tmp) {
-                          const obj6 = tmp2(inviteCode[52]);
+                          const obj6 = tmp2(inviteCode[53]);
                           obj6.transitionToGuild(guildId);
-                          tmp(inviteCode[74])(tmp);
+                          tmp(inviteCode[75])(tmp);
                         }
                       }
                       inviteCode = 3;
-                      return { value: "HermesInternal", done: null };
+                      return { value: "JSON", done: null };
                     } catch (tmp15) {
                       inviteCode = 3;
                       throw tmp15;
@@ -1047,10 +1049,10 @@ export default function handleSupportedURL(payload) {
                 pathname(() => {
                   let items;
                   const obj = { analyticsLocations: items };
-                  const openGiftModal = payload(inviteCode[83]).openGiftModal;
+                  const openGiftModal = payload(inviteCode[84]).openGiftModal;
                   items = [];
-                  payload(inviteCode[83]);
-                  items[0] = rootNavigationRef1(inviteCode[36]).DEEPLINK;
+                  payload(inviteCode[84]);
+                  items[0] = rootNavigationRef1(inviteCode[37]).DEEPLINK;
                   openGiftModal(obj);
                 });
                 flag = true;
@@ -1069,7 +1071,7 @@ export default function handleSupportedURL(payload) {
                 const tmp36 = inviteCode;
                 const obj44 = { applicationId: null, referrerId: null, customId: null, linkId: null, channelId: null, isDeepLink: null };
                 ({ applicationId: obj8.applicationId, referrerId: obj8.referrerId, customId: obj8.customId, linkId: obj8.linkId, channelId: obj8.channelId, isDeepLink: obj8.isDeepLink } = payload);
-                let tmp37 = rootNavigationRef1(inviteCode[84])(obj44);
+                let tmp37 = rootNavigationRef1(inviteCode[85])(obj44);
                 flag = true;
               } else if (tmp.CONNECTED_GAMES === type) {
                 const tmp34 = pathname(() => {
@@ -1117,7 +1119,7 @@ export default function handleSupportedURL(payload) {
                 pathname(() => {
                   const obj = rootNavigationRef1(inviteCode[18]);
                   obj.popAll();
-                  const obj2 = payload(inviteCode[87]);
+                  const obj2 = payload(inviteCode[88]);
                   const result = obj2.openSubscriptionSettingsFromDeepLink();
                 });
                 flag = true;
@@ -1159,7 +1161,7 @@ export default function handleSupportedURL(payload) {
                 let obj3 = rootNavigationRef1(inviteCode[18]);
                 obj3.popAll();
                 const tmp13 = payload;
-                let obj4 = payload(inviteCode[90]);
+                let obj4 = payload(inviteCode[91]);
                 const result6 = obj4.openConjureHomeScreenWhenReady(payload.projectId);
                 flag = true;
               } else if (tmp.CONJURE_PROJECT_LINK === type) {
@@ -1168,7 +1170,7 @@ export default function handleSupportedURL(payload) {
                 let obj = rootNavigationRef1(inviteCode[18]);
                 obj.popAll();
                 let tmp6 = SelectedGuildStore;
-                const tmp5 = rootNavigationRef1(inviteCode[91]);
+                const tmp5 = rootNavigationRef1(inviteCode[92]);
                 const applicationId = payload.applicationId;
                 let guildId1 = SelectedGuildStore.getGuildId();
                 let tmp8 = null;
@@ -1181,7 +1183,7 @@ export default function handleSupportedURL(payload) {
               } else {
                 flag = false;
                 if (tmp.CHECKPOINT === type) {
-                  const obj57 = payload(inviteCode[92]);
+                  const obj57 = payload(inviteCode[93]);
                   const result7 = obj57.openCheckpointFromLink();
                   flag = true;
                 }
@@ -1206,12 +1208,12 @@ export default function handleSupportedURL(payload) {
     if (tmp141) {
       const obj48 = { guildId, channelId, messageId, navigationSettings: obj49, summaryId, conversationId };
       obj49 = { safe, navigationReplace, waitForConnection, skipMessageFetch, isAppStartupNavigation };
-      rootNavigationRef1(inviteCode[31])(obj48);
+      rootNavigationRef1(inviteCode[32])(obj48);
       flag = true;
     }
   }
   if (flag) {
-    const obj56 = payload(inviteCode[93]);
+    const obj56 = payload(inviteCode[94]);
     const result8 = obj56.browserManagerCloseBrowser();
   }
   return flag;

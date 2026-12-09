@@ -1,14 +1,14 @@
-// Module ID: 8881
-// Function ID: 8882
+// Module ID: 11379
+// Function ID: 11380
 // Name: PremiumGiftingUtils
-// Dependencies: [5, 4762, 4918, 7737, 38, 6347, 8250, 8382, 2]
+// Dependencies: [5, 4950, 5106, 7905, 38, 5848, 8303, 8403, 2]
 // Exports: sendGiftMessage, unhandledGiftIntent
 
-// Module 8881 (PremiumGiftingUtils)
-import MessageConstants from "MessageConstants" /* 4918 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7737 */;
+// Module 11379 (PremiumGiftingUtils)
+import MessageConstants from "MessageConstants" /* 5106 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7905 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
 import size from "module_2" /* 2 */;
 
 let channel, closure_3;
@@ -31,7 +31,7 @@ let obj = function _sendGiftMessage() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

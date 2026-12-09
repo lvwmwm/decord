@@ -1,17 +1,18 @@
-// Module ID: 16915
-// Function ID: 16916
+// Module ID: 17182
+// Function ID: 17183
 // Name: SettingsEmailNotificationsScreen
-// Dependencies: [19, 15029, 8712, 21, 4913, 575, 15672, 16916, 504, 16917, 11942, 1112, 7190, 5929, 7762, 3152, 15997, 2]
+// Dependencies: [19, 15296, 9614, 21, 5101, 575, 15919, 17183, 504, 17184, 12030, 1112, 3227, 7453, 6173, 7999, 16256, 2]
 
-// Module 16915 (SettingsEmailNotificationsScreen)
+// Module 17182 (SettingsEmailNotificationsScreen)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import SettingsConstants from "SettingsConstants" /* 8712 */;
-import SettingBuilders from "SettingBuilders" /* 11942 */;
-import EmailSettingsActionCreators from "EmailSettingsActionCreators" /* 16917 */;
+import _modDef3227 from "module_3227" /* 3227 */;
+import SettingsConstants from "SettingsConstants" /* 9614 */;
+import SettingBuilders from "SettingBuilders" /* 12030 */;
+import EmailSettingsActionCreators from "EmailSettingsActionCreators" /* 17184 */;
 import react from "react" /* 19 */;
-import EmailSettingsStore from "EmailSettingsStore" /* 15029 */;
-import createStyles from "createStyles" /* 4913 */;
+import EmailSettingsStore from "EmailSettingsStore" /* 15296 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let emailSettings;
@@ -37,10 +38,12 @@ const memoResult = react.memo(function SettingsEmailNotificationsScreen() {
   let isDeclarativeSettingsUIAvailable;
   let obj7;
   let stateFromStores;
-  const tmp2 = isDeclarativeSettingsUIAvailable;
+  let tmp2 = isDeclarativeSettingsUIAvailable;
+  const tmp3 = stateFromStores;
   let tmp = closure_6();
   let obj = isDeclarativeSettingsUIAvailable(stateFromStores[6]);
   isDeclarativeSettingsUIAvailable = obj.useIsDeclarativeSettingsUIAvailable("SettingsEmailNotificationsScreen");
+  const tmp5 = enabled;
   let obj2 = enabled(stateFromStores[7]);
   enabled = obj2.useConfig({ location: "SettingsEmailNotificationsScreen" }).enabled;
   obj3 = isDeclarativeSettingsUIAvailable(stateFromStores[8]);
@@ -61,20 +64,32 @@ const memoResult = react.memo(function SettingsEmailNotificationsScreen() {
   const memo = react.useMemo(() => {
     let items;
     let items1;
+    let stringResult1;
+    const tmp2 = isDeclarativeSettingsUIAvailable ? obj4 : obj3;
     let stringResult;
-    const tmp = isDeclarativeSettingsUIAvailable ? obj4 : obj3;
-    const obj = { settings: tmp.categories, subLabel: stringResult };
-    stringResult = undefined;
     const createList = SettingBuilders.createList;
     SettingBuilders;
+    if (isDeclarativeSettingsUIAvailable) {
+      const intl = tmp3(1112).intl;
+      stringResult = intl.string(_modDef3227.dpeWco);
+    }
+    const obj = { label: stringResult, settings: tmp2.categories, subLabel: stringResult1 };
+    stringResult1 = undefined;
     if (enabled) {
-      const intl = tmp2(1112).intl;
-      stringResult = intl.string(tmp2(1112).t.WViBDk);
+      let WViBDk;
+      const intl2 = tmp3(1112).intl;
+      const string = intl2.string;
+      if (isDeclarativeSettingsUIAvailable) {
+        WViBDk = _modDef3227.aPtRHt;
+      } else {
+        WViBDk = tmp3(1112).t.WViBDk;
+      }
+      stringResult1 = string(WViBDk);
     }
     const obj2 = { sections: items };
     items = [obj, ];
     obj3 = { settings: items1 };
-    items1 = [tmp.unsubscribeFromAllMarketing];
+    items1 = [tmp2.unsubscribeFromAllMarketing];
     items[1] = obj3;
     return createList(obj2);
   }, items3);
@@ -82,14 +97,14 @@ const memoResult = react.memo(function SettingsEmailNotificationsScreen() {
     let tmp10Result;
     if (!stateFromStores) {
       if (stateFromStores1) {
-        tmp10Result = tmp10(tmp2(tmp3[12]).SceneLoadingIndicator, {});
+        tmp10Result = tmp10(tmp2(tmp3[13]).SceneLoadingIndicator, {});
       } else {
         const obj5 = { style: tmp.notice, children: null };
-        const Stack = tmp2(tmp3[13]).Stack;
-        ({ type: "warning", role: "status", message: intl.string(enabled(stateFromStores[15]).Nu2TMI), action: obj7 });
-        const InlineNotice = tmp2(tmp3[14]).InlineNotice;
+        const Stack = tmp2(tmp3[14]).Stack;
+        ({ type: "warning", role: "status", message: intl.string(tmp5(tmp3[12]).Nu2TMI), action: obj7 });
+        const InlineNotice = tmp2(tmp3[15]).InlineNotice;
         intl = tmp2(tmp3[11]).intl;
-        obj7 = { text: intl2.string(tmp2(stateFromStores[11]).t["5911Lb"]), onPress: tmp2(stateFromStores[9]).fetchEmailSettings };
+        obj7 = { text: intl2.string(tmp2(tmp3[11]).t["5911Lb"]), onPress: tmp2(tmp3[9]).fetchEmailSettings };
         intl2 = tmp2(tmp3[11]).intl;
         tmp10Result = tmp10(Stack, obj5);
       }

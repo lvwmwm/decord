@@ -1,8 +1,8 @@
-// Module ID: 9973
-// Function ID: 9974
+// Module ID: 9964
+// Function ID: 9965
 // Dependencies: [2]
 
-// Module 9973
+// Module 9964
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/orbs/tier1_rewardTile_animated.webm.js");

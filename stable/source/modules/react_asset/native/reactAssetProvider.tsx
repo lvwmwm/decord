@@ -1,13 +1,13 @@
-// Module ID: 20197
-// Function ID: 20198
+// Module ID: 20522
+// Function ID: 20523
 // Name: reactAssetProvider
-// Dependencies: [17, 20198, 20199, 2]
+// Dependencies: [17, 20523, 20524, 2]
 // Exports: default
 
-// Module 20197 (reactAssetProvider)
+// Module 20522 (reactAssetProvider)
 import react_native from "react-native" /* 17 */;
-import react_nativeDefault from "react-native" /* 20198 */;
-import native_required_assets from "native_required_assets" /* 20199 */;
+import react_nativeDefault from "react-native" /* 20523 */;
+import native_required_assets from "native_required_assets" /* 20524 */;
 import size from "module_2" /* 2 */;
 
 const Image = react_native.Image;

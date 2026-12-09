@@ -1,16 +1,16 @@
-// Module ID: 14844
-// Function ID: 14845
+// Module ID: 7068
+// Function ID: 7069
 // Name: useCanReapplyToRejectedMemberVerificationApplication
-// Dependencies: [5, 32, 19, 5632, 4947, 1071, 504, 7288, 2]
+// Dependencies: [5, 32, 19, 5820, 5135, 1071, 504, 7069, 2]
 // Exports: useCanReapplyToRejectedMemberVerificationApplication
 
-// Module 14844 (useCanReapplyToRejectedMemberVerificationApplication)
+// Module 7068 (useCanReapplyToRejectedMemberVerificationApplication)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import InviteStore from "InviteStore" /* 5632 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 4947 */;
+import InviteStore from "InviteStore" /* 5820 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5135 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -48,7 +48,7 @@ export function useCanReapplyToRejectedMemberVerificationApplication(guildId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -91,7 +91,7 @@ export function useCanReapplyToRejectedMemberVerificationApplication(guildId) {
         c4 = 0;
         tmp(false);
         c5 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       } catch (tmp15) {
         closure_3 = tmp15;
         if (0 === c4) {

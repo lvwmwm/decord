@@ -1,19 +1,19 @@
-// Module ID: 13295
-// Function ID: 13296
+// Module ID: 13458
+// Function ID: 13459
 // Name: RegionalTeenUtils
-// Dependencies: [19, 5576, 5579, 504, 11830, 10197, 2]
+// Dependencies: [19, 5764, 5767, 504, 11563, 8269, 2]
 // Exports: useIsTeenInCountrySet, useIsTeenInStrictCountry, useUserCountryCode
 
-// Module 13295 (RegionalTeenUtils)
-import CountryCodes from "CountryCodes" /* 5579 */;
-import MessageRequestActionCreators from "MessageRequestActionCreators" /* 11830 */;
+// Module 13458 (RegionalTeenUtils)
+import CountryCodes from "CountryCodes" /* 5767 */;
+import MessageRequestActionCreators from "MessageRequestActionCreators" /* 11563 */;
 import react from "react" /* 19 */;
-import RegionalFeatureConfigStore from "RegionalFeatureConfigStore" /* 5576 */;
+import RegionalFeatureConfigStore from "RegionalFeatureConfigStore" /* 5764 */;
 import size from "module_2" /* 2 */;
 
 let userCountryCode;
 
-const f103856 = () => userCountryCode.getUserCountryCode();
+const f104770 = () => userCountryCode.getUserCountryCode();
 let items = ["GB", "AU", ...CountryCodes.CountryCodesSets.EU_COUNTRIES];
 const set = new Set(items);
 const result = size.fileFinishedImporting("modules/regional_feature_config/RegionalTeenUtils.tsx");
@@ -22,7 +22,7 @@ export function useUserCountryCode() {
   let stateFromStores;
   const items = [RegionalFeatureConfigStore];
   const obj = stateFromStores(504);
-  stateFromStores = obj.useStateFromStores(items, f103856);
+  stateFromStores = obj.useStateFromStores(items, f104770);
   const items1 = [stateFromStores];
   const effect = react.useEffect(() => {
     if (null == stateFromStores) {
@@ -36,7 +36,7 @@ export function useIsTeenInCountrySet(set) {
   let stateFromStores;
   const items = [RegionalFeatureConfigStore];
   const obj = stateFromStores(504);
-  stateFromStores = obj.useStateFromStores(items, f103856);
+  stateFromStores = obj.useStateFromStores(items, f104770);
   const items1 = [stateFromStores];
   const effect = react.useEffect(() => {
     if (null == stateFromStores) {
@@ -44,7 +44,7 @@ export function useIsTeenInCountrySet(set) {
       userCountryCode = obj.fetchUserCountryCode();
     }
   }, items1);
-  const obj2 = stateFromStores(10197);
+  const obj2 = stateFromStores(8269);
   const userIsTeen = obj2.useUserIsTeen() && null != stateFromStores && set.has(stateFromStores.alpha2);
   return userIsTeen;
 }
@@ -53,7 +53,7 @@ export function useIsTeenInStrictCountry() {
   let obj = set;
   const items = [RegionalFeatureConfigStore];
   const obj2 = stateFromStores(504);
-  stateFromStores = obj2.useStateFromStores(items, f103856);
+  stateFromStores = obj2.useStateFromStores(items, f104770);
   const items1 = [stateFromStores];
   const effect = react.useEffect(() => {
     if (null == stateFromStores) {
@@ -61,7 +61,7 @@ export function useIsTeenInStrictCountry() {
       userCountryCode = obj.fetchUserCountryCode();
     }
   }, items1);
-  const obj3 = stateFromStores(10197);
+  const obj3 = stateFromStores(8269);
   const userIsTeen = obj3.useUserIsTeen() && null != stateFromStores && obj.has(stateFromStores.alpha2);
   return userIsTeen;
 }

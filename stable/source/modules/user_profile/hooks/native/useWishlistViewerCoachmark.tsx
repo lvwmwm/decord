@@ -1,11 +1,11 @@
-// Module ID: 14606
-// Function ID: 14607
+// Module ID: 15102
+// Function ID: 15103
 // Name: useWishlistViewerCoachmark
-// Dependencies: [32, 19, 4746, 9080, 2]
+// Dependencies: [32, 19, 4934, 9620, 2]
 // Exports: useWishlistViewerCoachmark
 
-// Module 14606 (useWishlistViewerCoachmark)
-import dismissible_content from "dismissible_content" /* 4746 */;
+// Module 15102 (useWishlistViewerCoachmark)
+import dismissible_content from "dismissible_content" /* 4934 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

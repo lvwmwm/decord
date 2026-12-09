@@ -1,55 +1,88 @@
 // Module ID: 15596
 // Function ID: 15597
-// Dependencies: [15555, 15597, 15601]
+// Dependencies: [15592, 15593, 15590, 15594, 15591, 15595]
 
 // Module 15596
-import _mod15555 from "module_15555" /* 15555 */;
-import _mod15597 from "module_15597" /* 15597 */;
+import _mod15590 from "module_15590" /* 15590 */;
+import _mod15591 from "module_15591" /* 15591 */;
+import _mod15592 from "module_15592" /* 15592 */;
+import _mod15593 from "module_15593" /* 15593 */;
+import _mod15594 from "module_15594" /* 15594 */;
+import _mod15595 from "module_15595" /* 15595 */;
 
-let tmp;
-const _mod15601 = tmp(15601);
-const f108073 = (arg0, arg1, arg2) => {
-  const tmp3 = _mod15555(arg0);
-  const tmp4 = _mod15597(tmp3);
-  if (0 === tmp4) {
-    return !c0 && -1;
-  } else {
-    let sum = _mod15601(arg2, tmp4);
-    const tmp16 = c0;
-    if (tmp16) {
-      if (arg1 != arg1) {
-        if (tmp4 > sum) {
-          while (tmp3[+sum] == tmp3[+sum]) {
-            sum = tmp7 + 1;
-          }
-          return true;
-        }
+
+export default function(version, arg1, version2, arg3) {
+  let tmp13;
+  let tmp13Result;
+  switch (arg1) {
+    case "===":
+    {
+      let version3 = version;
+      if (typeof version === "object") {
+        version3 = version.version;
       }
-      return !c0 && -1;
+      let version4 = version2;
+      if (typeof version2 === "object") {
+        version4 = version2.version;
+      }
+      return version3 === version4;
     }
-    let sum1 = sum;
-    if (tmp4 > sum) {
-      let num;
-      while (true) {
-        num = c0;
-        if (c0) {
-          if (tmp3[sum1] === arg1) {
-            break;
-          }
-        }
-        sum1 = sum1 + 1;
+    case "!==":
+    {
+      if (typeof version === "object") {
+        const versionValue = version.version;
       }
-      if (!num) {
-        num = sum1;
+      if (typeof version2 === "object") {
+        version2 = version2.version;
       }
-      if (!num) {
-        num = 0;
-      }
-      return num;
+      return version !== version2;
+    }
+    case "":
+    {
+      tmp13 = _mod15592;
+      tmp13Result = tmp13(version, version2, arg3);
+      return tmp13Result;
+    }
+    case "=":
+    {
+      tmp13 = _mod15592;
+      tmp13Result = tmp13(version, version2, arg3);
+      return tmp13Result;
+    }
+    case "==":
+    {
+      tmp13 = _mod15592;
+      tmp13Result = tmp13(version, version2, arg3);
+      return tmp13Result;
+    }
+    case "!=":
+    {
+      return _mod15593(version, version2, arg3);
+    }
+    case ">":
+    {
+      return _mod15590(version, version2, arg3);
+    }
+    case ">=":
+    {
+      return _mod15594(version, version2, arg3);
+    }
+    case "<":
+    {
+      return _mod15591(version, version2, arg3);
+    }
+    case "<=":
+    {
+      return _mod15595(version, version2, arg3);
+    }
+    default:
+    {
+      const _TypeError = TypeError;
+      const _HermesInternal = HermesInternal;
+      const self = this;
+      const self2 = this;
+      const typeError = new TypeError("Invalid operator: " + arg1);
+      throw typeError;
     }
   }
 };
-let c0 = false;
-const obj = { includes: f108073, indexOf: f108073 };
-
-export default obj;

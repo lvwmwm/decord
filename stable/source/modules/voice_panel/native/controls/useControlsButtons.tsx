@@ -1,29 +1,29 @@
-// Module ID: 19359
-// Function ID: 19360
+// Module ID: 19644
+// Function ID: 19645
 // Name: useControlsButtons
-// Dependencies: [19, 4762, 2131, 11753, 1071, 21, 19360, 19363, 19369, 19371, 19373, 19374, 19375, 19378, 19379, 19380, 19382, 19263, 1625, 11754, 19383, 504, 10860, 10672, 6533, 1653, 13140, 10603, 2]
+// Dependencies: [19, 4950, 2133, 11848, 1071, 21, 19645, 19648, 19654, 19656, 19658, 19659, 19660, 19663, 19664, 19665, 19667, 19550, 1627, 11849, 19668, 504, 10331, 10101, 6869, 1655, 13295, 8678, 2]
 // Exports: default
 
-// Module 19359 (useControlsButtons)
+// Module 19644 (useControlsButtons)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1625 */;
-import MobileGoLiveEntrypointExperiment from "MobileGoLiveEntrypointExperiment" /* 19263 */;
-import VoicePanelMicButton from "VoicePanelMicButton" /* 19360 */;
-import VoicePanelConnectButtonDefault from "VoicePanelConnectButton" /* 19363 */;
-import VoicePanelChatButtonDefault from "VoicePanelChatButton" /* 19369 */;
-import VoicePanelDisconnectCancelButtonDefault from "VoicePanelDisconnectCancelButton" /* 19371 */;
-import VoicePanelVideoButtonDefault from "VoicePanelVideoButton" /* 19373 */;
-import VoicePanelSoundboardButtonDefault from "VoicePanelSoundboardButton" /* 19374 */;
-import VoicePanelScreenshareButtonDefault from "VoicePanelScreenshareButton" /* 19375 */;
-import VoicePanelDrawerToggleButtonDefault from "VoicePanelDrawerToggleButton" /* 19378 */;
-import VoicePanelRaiseHandButtonDefault from "VoicePanelRaiseHandButton" /* 19379 */;
-import VoicePanelStageAudienceButtonDefault from "VoicePanelStageAudienceButton" /* 19380 */;
-import VoicePanelLeaveStageButtonDefault from "VoicePanelLeaveStageButton" /* 19382 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1627 */;
+import MobileGoLiveEntrypointExperiment from "MobileGoLiveEntrypointExperiment" /* 19550 */;
+import VoicePanelMicButton from "VoicePanelMicButton" /* 19645 */;
+import VoicePanelConnectButtonDefault from "VoicePanelConnectButton" /* 19648 */;
+import VoicePanelChatButtonDefault from "VoicePanelChatButton" /* 19654 */;
+import VoicePanelDisconnectCancelButtonDefault from "VoicePanelDisconnectCancelButton" /* 19656 */;
+import VoicePanelVideoButtonDefault from "VoicePanelVideoButton" /* 19658 */;
+import VoicePanelSoundboardButtonDefault from "VoicePanelSoundboardButton" /* 19659 */;
+import VoicePanelScreenshareButtonDefault from "VoicePanelScreenshareButton" /* 19660 */;
+import VoicePanelDrawerToggleButtonDefault from "VoicePanelDrawerToggleButton" /* 19663 */;
+import VoicePanelRaiseHandButtonDefault from "VoicePanelRaiseHandButton" /* 19664 */;
+import VoicePanelStageAudienceButtonDefault from "VoicePanelStageAudienceButton" /* 19665 */;
+import VoicePanelLeaveStageButtonDefault from "VoicePanelLeaveStageButton" /* 19667 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import MediaEngineStore from "MediaEngineStore" /* 2131 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11753 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11848 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -100,7 +100,7 @@ function getButtons(arg0, stateFromStores, treatment, memo) {
       const obj15 = { type: "icon-large", key: "connected-ptt", render: redux.ptt };
       items1.push(obj15);
     }
-    if (treatment === tmp11(19263).MobileGoLiveEntrypointTreatment.SCREENSHARE_REPLACES_SOUNDBOARD) {
+    if (treatment === tmp11(19550).MobileGoLiveEntrypointTreatment.SCREENSHARE_REPLACES_SOUNDBOARD) {
       const obj16 = { type: "icon-normal", key: "connected-screenshare", render: redux.screenshare };
       items1.push(obj16);
     } else {

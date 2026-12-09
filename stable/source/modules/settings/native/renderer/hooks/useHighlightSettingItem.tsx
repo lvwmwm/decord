@@ -1,11 +1,11 @@
-// Module ID: 16003
-// Function ID: 16004
+// Module ID: 16262
+// Function ID: 16263
 // Name: useHighlightSettingItem
-// Dependencies: [15999, 2]
+// Dependencies: [16258, 2]
 // Exports: useHighlightSettingItem
 
-// Module 16003 (useHighlightSettingItem)
-import UserSettingSearchStore from "UserSettingSearchStore" /* 15999 */;
+// Module 16262 (useHighlightSettingItem)
+import UserSettingSearchStore from "UserSettingSearchStore" /* 16258 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/settings/native/renderer/hooks/useHighlightSettingItem.tsx");

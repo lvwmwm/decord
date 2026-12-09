@@ -1,19 +1,19 @@
-// Module ID: 17796
-// Function ID: 17797
+// Module ID: 18063
+// Function ID: 18064
 // Name: useChannelNoticeRows
-// Dependencies: [32, 19, 13367, 4843, 4784, 1386, 8327, 1071, 4759, 563, 6659, 7521, 17797, 9080, 4746, 4945, 17712, 17798, 2]
+// Dependencies: [32, 19, 13527, 5031, 4972, 1388, 8351, 1071, 4947, 563, 7029, 7570, 18064, 9620, 4934, 5133, 17978, 18065, 2]
 // Exports: default
 
-// Module 17796 (useChannelNoticeRows)
+// Module 18063 (useChannelNoticeRows)
 import Constants from "Constants" /* 1071 */;
-import GuildSidebarConstants from "GuildSidebarConstants" /* 8327 */;
+import GuildSidebarConstants from "GuildSidebarConstants" /* 8351 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildProgressStore from "GuildProgressStore" /* 13367 */;
-import GuildChannelStore from "GuildChannelStore" /* 4843 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import UserStore from "UserStore" /* 1386 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4759 */;
+import GuildProgressStore from "GuildProgressStore" /* 13527 */;
+import GuildChannelStore from "GuildChannelStore" /* 5031 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import UserStore from "UserStore" /* 1388 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4947 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

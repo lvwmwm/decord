@@ -1,22 +1,22 @@
-// Module ID: 12199
-// Function ID: 12200
+// Module ID: 12362
+// Function ID: 12363
 // Name: tryJoinAsFrame
-// Dependencies: [5, 4761, 6620, 4762, 5651, 1071, 6624, 8061, 10678, 12196, 10784, 4834, 12200, 2150, 5557, 10691, 10690, 10627, 6629, 12204, 12205, 7737, 2]
+// Dependencies: [5, 4949, 6991, 4950, 6072, 1071, 6995, 8460, 10146, 12359, 10256, 5022, 12363, 2152, 5745, 10161, 10160, 10056, 7000, 12366, 12367, 7905, 2]
 // Exports: tryJoinAsFrame, tryStartAsEmbeddedApp
 
-// Module 12199 (tryJoinAsFrame)
+// Module 12362 (tryJoinAsFrame)
 import Constants from "Constants" /* 1071 */;
-import FramesConstants from "FramesConstants" /* 6624 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7737 */;
-import getFrameSurfaces from "getFrameSurfaces" /* 10678 */;
-import handleJoinEmbeddedActivityDefault from "handleJoinEmbeddedActivity" /* 10784 */;
-import getOrFetchApplicationDefault from "getOrFetchApplication" /* 12196 */;
-import handleUsePrimaryEntryPointAppCommandDefault from "handleUsePrimaryEntryPointAppCommand" /* 12205 */;
+import FramesConstants from "FramesConstants" /* 6995 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7905 */;
+import getFrameSurfaces from "getFrameSurfaces" /* 10146 */;
+import handleJoinEmbeddedActivityDefault from "handleJoinEmbeddedActivity" /* 10256 */;
+import getOrFetchApplicationDefault from "getOrFetchApplication" /* 12359 */;
+import handleUsePrimaryEntryPointAppCommandDefault from "handleUsePrimaryEntryPointAppCommand" /* 12367 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4761 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6620 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import PresenceStore from "PresenceStore" /* 5651 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 6991 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import PresenceStore from "PresenceStore" /* 6072 */;
 import size from "module_2" /* 2 */;
 
 let application, c8, c9, channelId2, customId, embeddedActivitiesForChannel, inviterUserId, referrerId, source, user;
@@ -47,7 +47,7 @@ let obj = function _tryJoinAsFrame() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -194,7 +194,7 @@ obj = function _startFrame() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -241,7 +241,7 @@ obj = function _startFrame() {
               frameParticipantId = undefined;
               referrerId = 1;
               source = 1;
-              return { value: "Path", done: true };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === referrerId) {
             if (arg0 === 1) {
@@ -348,7 +348,7 @@ obj = function _startActivity() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;

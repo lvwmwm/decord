@@ -1,13 +1,13 @@
-// Module ID: 13172
-// Function ID: 13173
+// Module ID: 13327
+// Function ID: 13328
 // Name: GuildDirectoryStore
-// Dependencies: [13165, 13164, 504, 572, 2]
+// Dependencies: [13320, 13319, 504, 572, 2]
 
-// Module 13172 (GuildDirectoryStore)
+// Module 13327 (GuildDirectoryStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildDirectoryUtils from "GuildDirectoryUtils" /* 13164 */;
-import GuildDirectoryConstants from "GuildDirectoryConstants" /* 13165 */;
+import GuildDirectoryUtils from "GuildDirectoryUtils" /* 13319 */;
+import GuildDirectoryConstants from "GuildDirectoryConstants" /* 13320 */;
 import size from "module_2" /* 2 */;
 
 let set;

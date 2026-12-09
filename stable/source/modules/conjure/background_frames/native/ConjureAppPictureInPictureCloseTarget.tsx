@@ -1,21 +1,21 @@
-// Module ID: 19188
-// Function ID: 19189
+// Module ID: 19475
+// Function ID: 19476
 // Name: ConjureAppPictureInPictureCloseTarget
-// Dependencies: [19, 21, 4913, 19185, 575, 1653, 5123, 5514, 10373, 2]
+// Dependencies: [19, 21, 5101, 19472, 575, 1655, 5311, 5702, 10373, 2]
 // Exports: default
 
-// Module 19188 (ConjureAppPictureInPictureCloseTarget)
+// Module 19475 (ConjureAppPictureInPictureCloseTarget)
 import nativeDefault from "native" /* 575 */;
-import _mod1653 from "module_1653" /* 1653 */;
-import timing_timing from "timing/timing" /* 5123 */;
-import spring_spring from "spring/spring" /* 5514 */;
-import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 19185 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import timing_timing from "timing/timing" /* 5311 */;
+import spring_spring from "spring/spring" /* 5702 */;
+import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 19472 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
-const _modDef1653 = _mod1653;
+const _modDef1655 = _mod1655;
 let diff, num, num2, num3, obj1, obj6, obj7, obj8, tmp3;
 
 let c3;
@@ -70,8 +70,8 @@ export default function ConjureAppPictureInPictureCloseTarget(shown) {
   let tmp2 = require;
   ({ x, y } = center);
   let items = [closure_8, , , , , , , , , , ];
-  const useAnimatedStyle = _mod1653.useAnimatedStyle;
-  _mod1653;
+  const useAnimatedStyle = _mod1655.useAnimatedStyle;
+  _mod1655;
   items[1] = timing_timing.withTiming;
   items[2] = shown;
   items[3] = closure_6;
@@ -132,8 +132,8 @@ export default function ConjureAppPictureInPictureCloseTarget(shown) {
   ConjureAppPictureInPictureCloseTargetTsx1.__initData = tmp6;
   const animatedStyle = useAnimatedStyle(ConjureAppPictureInPictureCloseTargetTsx1);
   const items2 = [closure_9, , , ];
-  const useAnimatedStyle2 = _mod1653.useAnimatedStyle;
-  _mod1653;
+  const useAnimatedStyle2 = _mod1655.useAnimatedStyle;
+  _mod1655;
   items2[1] = timing_timing.withTiming;
   items2[2] = hovered;
   items2[3] = tmp5;
@@ -159,13 +159,13 @@ export default function ConjureAppPictureInPictureCloseTarget(shown) {
   const animatedStyle2 = useAnimatedStyle2(ConjureAppPictureInPictureCloseTargetTsx2);
   let obj = { style: items4, pointerEvents: "none", importantForAccessibility: "no-hide-descendants", children: items5 };
   items4 = [tmp.target, animatedStyle];
-  const View = _modDef1653.View;
+  const View = _modDef1655.View;
   let obj2 = { size: "md", color: nativeDefault.colors.ICON_STRONG };
   const DoorExitIcon = DoorExitIcon3.DoorExitIcon;
   items5 = [_false(DoorExitIcon, obj2), ];
   let obj3 = { style: items6, children: _false(DoorExitIcon2, obj4) };
   items6 = [tmp.fill, animatedStyle2];
-  const View2 = _modDef1653.View;
+  const View2 = _modDef1655.View;
   obj4 = { size: "md", color: nativeDefault.colors.WHITE };
   DoorExitIcon2 = DoorExitIcon3.DoorExitIcon;
   items5[1] = _false(View2, obj3);

@@ -1,21 +1,21 @@
-// Module ID: 18361
-// Function ID: 18362
+// Module ID: 18637
+// Function ID: 18638
 // Name: ConjureShareAccess
-// Dependencies: [19, 17, 21, 4913, 575, 5127, 18304, 2119, 18304, 7348, 18362, 7045, 1112, 4190, 5929, 5504, 5511, 18365, 7545, 5594, 7057, 5609, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 5315, 18577, 2121, 18577, 6198, 18638, 6202, 1112, 4284, 6173, 5692, 5699, 18641, 7596, 5782, 6213, 5797, 2]
 // Exports: default
 
-// Module 18361 (ConjureShareAccess)
+// Module 18637 (ConjureShareAccess)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import asyncRequire from "asyncRequire" /* 2119 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import ToastUtils from "ToastUtils" /* 5594 */;
-import ClipboardUtils from "ClipboardUtils" /* 7545 */;
-import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 18304 */;
-import buildConjureProjectLinkDefault from "buildConjureProjectLink" /* 18365 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+import ToastUtils from "ToastUtils" /* 5782 */;
+import ClipboardUtils from "ClipboardUtils" /* 7596 */;
+import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 18577 */;
+import buildConjureProjectLinkDefault from "buildConjureProjectLink" /* 18641 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -115,7 +115,7 @@ export default function ConjureShareAccess(arg0) {
         return ref.current(AUTO_DISMISS);
       }
     };
-    const tmp2 = asyncRequire(18304, dependencyMap.paths);
+    const tmp2 = asyncRequire(18577, dependencyMap.paths);
     openLazy(tmp2, ConjureSharingModeSheet.CONJURE_SHARING_MODE_SHEET_KEY, obj, "stack");
   }, items1);
   if ("public" === mode) {

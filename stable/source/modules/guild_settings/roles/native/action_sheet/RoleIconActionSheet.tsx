@@ -1,17 +1,17 @@
-// Module ID: 19866
-// Function ID: 19867
+// Module ID: 20191
+// Function ID: 20192
 // Name: RoleIconActionSheet
-// Dependencies: [5, 19, 19849, 1071, 1389, 21, 504, 5127, 8474, 1491, 19867, 5594, 1112, 19863, 7553, 7515, 5504, 7348, 7045, 9063, 2]
+// Dependencies: [5, 19, 20174, 1071, 1391, 21, 504, 5315, 8195, 1493, 20192, 5782, 1112, 20188, 7604, 7565, 5692, 6198, 6202, 9596, 2]
 // Exports: default
 
-// Module 19866 (RoleIconActionSheet)
+// Module 20191 (RoleIconActionSheet)
 import Constants from "Constants" /* 1071 */;
-import EmojiConstants from "EmojiConstants" /* 1389 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 19863 */;
+import EmojiConstants from "EmojiConstants" /* 1391 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 20188 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 19849 */;
+import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20174 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -50,7 +50,7 @@ export default function RoleIconActionSheet(arg0) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -112,7 +112,7 @@ export default function RoleIconActionSheet(arg0) {
               presentError(intl.string(_var(closure_2[12]).t.HFyKsa));
             }
             c4 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } catch (tmp30) {
           c4 = 3;
@@ -189,7 +189,7 @@ export default function RoleIconActionSheet(arg0) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } else {
           let c6;
@@ -250,7 +250,7 @@ export default function RoleIconActionSheet(arg0) {
               c6 = 0;
             }
             c8 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           } catch (tmp29) {
             if (0 === c6) {
               c8 = 3;

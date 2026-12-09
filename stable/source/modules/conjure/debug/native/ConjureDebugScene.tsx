@@ -1,26 +1,26 @@
-// Module ID: 18677
-// Function ID: 18678
+// Module ID: 18964
+// Function ID: 18965
 // Name: ConjureDebugScene
-// Dependencies: [32, 19, 17, 6967, 6968, 21, 4913, 575, 1112, 4190, 1500, 1628, 18392, 7586, 504, 6988, 18254, 18678, 7545, 18687, 5595, 5613, 18408, 11283, 18688, 18694, 18696, 2]
+// Dependencies: [32, 19, 17, 7751, 7752, 21, 5101, 575, 1112, 4284, 1502, 1630, 18668, 8675, 504, 7774, 18523, 18965, 7596, 18974, 5783, 5801, 18686, 8676, 18975, 18981, 18983, 2]
 // Exports: default
 
-// Module 18677 (ConjureDebugScene)
+// Module 18964 (ConjureDebugScene)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;
-import _modDef4190 from "module_4190" /* 4190 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5595 */;
-import CopyIcon from "CopyIcon" /* 5613 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 6967 */;
-import conjureDebugConnection from "conjureDebugConnection" /* 6988 */;
-import ClipboardUtils from "ClipboardUtils" /* 7545 */;
-import conjureTraceRequests2 from "conjureTraceRequests" /* 18254 */;
-import ConjureDebugSnapshot from "ConjureDebugSnapshot" /* 18687 */;
+import _modDef4284 from "module_4284" /* 4284 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5783 */;
+import CopyIcon from "CopyIcon" /* 5801 */;
+import ClipboardUtils from "ClipboardUtils" /* 7596 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7751 */;
+import conjureDebugConnection from "conjureDebugConnection" /* 7774 */;
+import conjureTraceRequests2 from "conjureTraceRequests" /* 18523 */;
+import ConjureDebugSnapshot from "ConjureDebugSnapshot" /* 18974 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ConjureDebugStore from "ConjureDebugStore" /* 6968 */;
+import ConjureDebugStore from "ConjureDebugStore" /* 7752 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -129,7 +129,7 @@ export default function ConjureDebugScene(projectId) {
       const tmp4 = projectId;
       if (null != result) {
         setActiveIndex(memo.indexOf("trace"), false);
-        const tmp2Result = tmp2(18678);
+        const tmp2Result = tmp2(18965);
         tmp2Result.openPerfTrace(tmp4, result);
       }
     }
@@ -145,7 +145,7 @@ export default function ConjureDebugScene(projectId) {
     ClipboardUtils;
     const obj = ConjureDebugSnapshot;
     copy(obj.conjureDebugSnapshot(projectId));
-    const obj2 = { text: intl.string(_modDef4190.wI6fhl), icon: CopyIcon.CopyIcon };
+    const obj2 = { text: intl.string(_modDef4284.wI6fhl), icon: CopyIcon.CopyIcon };
     const open = ToastActionCreatorsDefault.open;
     ToastActionCreatorsDefault;
     intl = intl4.intl;

@@ -1,21 +1,22 @@
-// Module ID: 19549
-// Function ID: 19550
+// Module ID: 12481
+// Function ID: 12482
 // Name: renderComponents
-// Dependencies: [19, 21, 2117, 19550, 17160, 19551, 17163, 17164, 19552, 19553, 19555, 19556, 19557, 2]
+// Dependencies: [19, 21, 2119, 12482, 12483, 12486, 12489, 12490, 12492, 12493, 12538, 12539, 12540, 12542, 2]
 
-// Module 19549 (renderComponents)
+// Module 12481 (renderComponents)
 import Fragment from "Fragment" /* 21 */;
-import Server from "Server" /* 2117 */;
-import StringSelectActionComponentDefault from "StringSelectActionComponent" /* 17160 */;
-import SearchableSelectActionComponentDefault from "SearchableSelectActionComponent" /* 17163 */;
-import TextDisplayComponentDefault from "TextDisplayComponent" /* 17164 */;
-import ActionRowLayoutComponentDefault from "ActionRowLayoutComponent" /* 19550 */;
-import TextInputActionComponentDefault from "TextInputActionComponent" /* 19551 */;
-import LabelLayoutComponentDefault from "LabelLayoutComponent" /* 19552 */;
-import FileUploadActionComponentDefault from "FileUploadActionComponent" /* 19553 */;
-import RadioGroupActionComponentDefault from "RadioGroupActionComponent" /* 19555 */;
-import CheckboxGroupActionComponentDefault from "CheckboxGroupActionComponent" /* 19556 */;
-import CheckboxActionComponentDefault from "CheckboxActionComponent" /* 19557 */;
+import Server from "Server" /* 2119 */;
+import ActionRowLayoutComponentDefault from "ActionRowLayoutComponent" /* 12482 */;
+import StringSelectActionComponentDefault from "StringSelectActionComponent" /* 12483 */;
+import TextInputActionComponentDefault from "TextInputActionComponent" /* 12486 */;
+import SearchableSelectActionComponentDefault from "SearchableSelectActionComponent" /* 12489 */;
+import TextDisplayComponentDefault from "TextDisplayComponent" /* 12490 */;
+import LabelLayoutComponentDefault from "LabelLayoutComponent" /* 12492 */;
+import FileUploadActionComponentDefault from "FileUploadActionComponent" /* 12493 */;
+import RadioGroupActionComponentDefault from "RadioGroupActionComponent" /* 12538 */;
+import CheckboxGroupActionComponentDefault from "CheckboxGroupActionComponent" /* 12539 */;
+import CheckboxActionComponentDefault from "CheckboxActionComponent" /* 12540 */;
+import MenuActionItemComponentDefault from "MenuActionItemComponent" /* 12542 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -27,15 +28,15 @@ function renderComponent(component, arg1) {
   if (Server.ComponentType.ACTION_ROW === type) {
     ActionRowLayoutComponentDefault;
     const merged = Object.assign(component);
-    return <tmp60 key={arg1} renderComponents={renderComponents} />;
+    return <tmp66 key={arg1} renderComponents={renderComponents} />;
   } else if (Server.ComponentType.STRING_SELECT === type) {
     StringSelectActionComponentDefault;
     const merged1 = Object.assign(component);
-    return <tmp54 key={arg1} />;
+    return <tmp60 key={arg1} />;
   } else if (Server.ComponentType.TEXT_INPUT === type) {
     TextInputActionComponentDefault;
     const merged2 = Object.assign(component);
-    return <tmp48 key={arg1} />;
+    return <tmp54 key={arg1} />;
   } else {
     if (Server.ComponentType.USER_SELECT !== type) {
       if (Server.ComponentType.ROLE_SELECT !== type) {
@@ -44,26 +45,30 @@ function renderComponent(component, arg1) {
             if (Server.ComponentType.TEXT_DISPLAY === type) {
               TextDisplayComponentDefault;
               const merged3 = Object.assign(component);
-              return <tmp36 key={arg1} />;
+              return <tmp42 key={arg1} />;
             } else if (Server.ComponentType.LABEL === type) {
               LabelLayoutComponentDefault;
               const merged4 = Object.assign(component);
-              return <tmp29 key={arg1} renderComponent={renderComponent} />;
+              return <tmp35 key={arg1} renderComponent={renderComponent} />;
             } else if (Server.ComponentType.FILE_UPLOAD === type) {
               FileUploadActionComponentDefault;
               const merged5 = Object.assign(component);
-              return <tmp23 key={arg1} />;
+              return <tmp29 key={arg1} />;
             } else if (Server.ComponentType.RADIO_GROUP === type) {
               RadioGroupActionComponentDefault;
               const merged6 = Object.assign(component);
-              return <tmp17 key={arg1} />;
+              return <tmp23 key={arg1} />;
             } else if (Server.ComponentType.CHECKBOX_GROUP === type) {
               CheckboxGroupActionComponentDefault;
               const merged7 = Object.assign(component);
-              return <tmp11 key={arg1} />;
+              return <tmp17 key={arg1} />;
             } else if (Server.ComponentType.CHECKBOX === type) {
               CheckboxActionComponentDefault;
               const merged8 = Object.assign(component);
+              return <tmp11 key={arg1} />;
+            } else if (Server.ComponentType.MENU_ACTION_ITEM === type) {
+              MenuActionItemComponentDefault;
+              const merged9 = Object.assign(component);
               return <tmp5 key={arg1} />;
             }
           }
@@ -71,8 +76,8 @@ function renderComponent(component, arg1) {
       }
     }
     SearchableSelectActionComponentDefault;
-    const merged9 = Object.assign(component);
-    return <tmp42 key={arg1} />;
+    const merged10 = Object.assign(component);
+    return <tmp48 key={arg1} />;
   }
 }
 const jsx = Fragment.jsx;

@@ -1,32 +1,32 @@
-// Module ID: 10174
-// Function ID: 10175
+// Module ID: 14205
+// Function ID: 14206
 // Name: MediaMessagePreview
-// Dependencies: [32, 19, 17, 8462, 6641, 4762, 5964, 10054, 1071, 21, 8669, 10099, 4913, 10023, 10100, 1653, 1706, 575, 10175, 504, 10176, 1112, 11, 10178, 10385, 10386, 8458, 10421, 5173, 10429, 10440, 5646, 2]
+// Dependencies: [32, 19, 17, 8177, 7011, 4950, 6449, 8994, 1071, 21, 8282, 8896, 5101, 8932, 9138, 1655, 1708, 575, 14206, 504, 11774, 1112, 11, 14207, 12093, 9147, 9149, 12134, 5361, 12630, 12225, 6184, 2]
 // Exports: default
 
-// Module 10174 (MediaMessagePreview)
+// Module 14205 (MediaMessagePreview)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import _mod1653 from "module_1653" /* 1653 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 5173 */;
-import RowGeneratorDefault from "RowGenerator" /* 8669 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 10099 */;
-import showMediaMessagePreviewActionSheetDefault from "showMediaMessagePreviewActionSheet" /* 10178 */;
-import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 10385 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 10386 */;
-import handleMessagesTapLink from "handleMessagesTapLink" /* 10440 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 5361 */;
+import RowGeneratorDefault from "RowGenerator" /* 8282 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8896 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 9147 */;
+import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12093 */;
+import handleMessagesTapLink from "handleMessagesTapLink" /* 12225 */;
+import showMediaMessagePreviewActionSheetDefault from "showMediaMessagePreviewActionSheet" /* 14207 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8462 */;
-import SearchMessageStore from "SearchMessageStore" /* 6641 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import MessageStore from "MessageStore" /* 5964 */;
-import MessagePreviewStore from "MessagePreviewStore" /* 10054 */;
+import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8177 */;
+import SearchMessageStore from "SearchMessageStore" /* 7011 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import MessageStore from "MessageStore" /* 6449 */;
+import MessagePreviewStore from "MessagePreviewStore" /* 8994 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let flag, rowGenerator;
@@ -37,7 +37,7 @@ let hasOwnProperty;
 let map1;
 let metroRequire;
 let tmp5;
-const _mod1706 = tmp5(1706);
+const _mod1708 = tmp5(1708);
 function MeasureMessage(message) {
   let closure_4;
   let items1;
@@ -105,7 +105,7 @@ function MeasureMessageAfterEntrance(entranceAnimationDriver) {
   let c0;
   [tmp8, tmp9] = items;
   const tmp2 = _slicedToArray(react.useState(false), 2);
-  const tmp7 = _mod1653;
+  const tmp7 = _mod1655;
   class MediaMessagePreviewTsx1 {
     constructor() {
       return closure_0.get() >= 1;
@@ -117,7 +117,7 @@ function MeasureMessageAfterEntrance(entranceAnimationDriver) {
   MediaMessagePreviewTsx1.__initData = tmp8;
   const items2 = [closure_20, , ];
   const useAnimatedReaction = tmp7.useAnimatedReaction;
-  items2[1] = _mod1706.scheduleOnRN;
+  items2[1] = _mod1708.scheduleOnRN;
   items2[2] = tmp4;
   c0 = undefined;
   let c1;
@@ -314,7 +314,7 @@ export default function MediaMessagePreview(channelId) {
           const merged = Object.assign(reaction);
           tmp7 = obj;
         }
-        const result = handleAddOrRemoveReaction(tmp6, channel, tmp7, isBurst, tmp3(8458).ReactionLocations.MOBILE_MEDIA_VIEWER);
+        const result = handleAddOrRemoveReaction(tmp6, channel, tmp7, isBurst, tmp3(9149).ReactionLocations.MOBILE_MEDIA_VIEWER);
       }
     }
   }, items7);

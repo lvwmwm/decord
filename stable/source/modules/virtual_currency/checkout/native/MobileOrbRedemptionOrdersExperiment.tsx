@@ -1,10 +1,10 @@
-// Module ID: 14254
-// Function ID: 14255
+// Module ID: 11685
+// Function ID: 11686
 // Name: MobileOrbRedemptionOrdersExperiment
-// Dependencies: [1450, 2]
+// Dependencies: [1452, 2]
 
-// Module 14254 (MobileOrbRedemptionOrdersExperiment)
-import ApexExperiment from "ApexExperiment" /* 1450 */;
+// Module 11685 (MobileOrbRedemptionOrdersExperiment)
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-11-mobile-orb-redemption-thru-orders", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

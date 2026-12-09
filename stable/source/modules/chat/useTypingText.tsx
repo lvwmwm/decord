@@ -1,13 +1,13 @@
-// Module ID: 12838
-// Function ID: 12839
+// Module ID: 12526
+// Function ID: 12527
 // Name: useTypingText
-// Dependencies: [32, 1386, 504, 5943, 1112, 2]
+// Dependencies: [32, 1388, 504, 6865, 1112, 2]
 // Exports: default
 
-// Module 12838 (useTypingText)
-import NicknameUtilsDefault from "NicknameUtils" /* 5943 */;
+// Module 12526 (useTypingText)
+import NicknameUtilsDefault from "NicknameUtils" /* 6865 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import UserStore from "UserStore" /* 1386 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/chat/useTypingText.tsx");

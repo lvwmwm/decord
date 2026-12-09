@@ -1,15 +1,15 @@
-// Module ID: 10076
-// Function ID: 10077
+// Module ID: 9057
+// Function ID: 9058
 // Name: ForwardActionCreators
-// Dependencies: [32, 5, 4762, 4845, 1071, 4918, 10037, 8382, 1094, 8384, 1404, 8250, 10072, 2]
+// Dependencies: [32, 5, 4950, 5033, 1071, 5106, 8975, 8403, 1094, 8405, 1406, 8303, 9020, 2]
 
-// Module 10076 (ForwardActionCreators)
+// Module 9057 (ForwardActionCreators)
 import Constants from "Constants" /* 1071 */;
-import MessageConstants from "MessageConstants" /* 4918 */;
+import MessageConstants from "MessageConstants" /* 5106 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import PermissionStore from "PermissionStore" /* 4845 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import PermissionStore from "PermissionStore" /* 5033 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3;
@@ -34,7 +34,7 @@ let obj = {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -161,7 +161,7 @@ let obj = {
               return obj;
             }
             c3 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } catch (tmp56) {
           c3 = 3;

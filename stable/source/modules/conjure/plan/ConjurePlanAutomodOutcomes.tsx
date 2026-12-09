@@ -1,14 +1,14 @@
-// Module ID: 18597
-// Function ID: 18598
+// Module ID: 18882
+// Function ID: 18883
 // Name: ConjurePlanAutomodOutcomes
-// Dependencies: [4827, 1112, 4190, 5637, 2]
+// Dependencies: [5015, 1112, 4284, 7125, 2]
 // Exports: groupPlanAutomodExamples, planAutomodReasonText, renderPlanAutomodExampleContent
 
-// Module 18597 (ConjurePlanAutomodOutcomes)
+// Module 18882 (ConjurePlanAutomodOutcomes)
 import intl7 from "intl" /* 1112 */;
-import _modDef4190 from "module_4190" /* 4190 */;
-import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 4827 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 5637 */;
+import _modDef4284 from "module_4284" /* 4284 */;
+import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5015 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 7125 */;
 import size from "module_2" /* 2 */;
 
 const getFriendlyDurationString = GuildDisableCommunicationConstants.getFriendlyDurationString;
@@ -16,28 +16,28 @@ let obj = {
   alert: {
     label() {
       const intl = intl7.intl;
-      return intl.string(_modDef4190.Vi4cjL);
+      return intl.string(_modDef4284.Vi4cjL);
     },
     blockedStyle: false
   },
   block: {
     label() {
       const intl = intl7.intl;
-      return intl.string(_modDef4190.YdnZ8q);
+      return intl.string(_modDef4284.YdnZ8q);
     },
     blockedStyle: true
   },
   timeout: {
     label() {
       const intl = intl7.intl;
-      return intl.string(_modDef4190.QGrx9O);
+      return intl.string(_modDef4284.QGrx9O);
     },
     blockedStyle: true
   },
   allow: {
     label() {
       const intl = intl7.intl;
-      return intl.string(_modDef4190.RGzFNK);
+      return intl.string(_modDef4284.RGzFNK);
     },
     blockedStyle: false
   }
@@ -46,21 +46,21 @@ let obj2 = {
   blocked: {
     label() {
       const intl = intl7.intl;
-      return intl.string(_modDef4190.YdnZ8q);
+      return intl.string(_modDef4284.YdnZ8q);
     },
     tone: "red"
   },
   alert: {
     label() {
       const intl = intl7.intl;
-      return intl.string(_modDef4190["8ockl9"]);
+      return intl.string(_modDef4284["8ockl9"]);
     },
     tone: "blurple"
   },
   allowed: {
     label() {
       const intl = intl7.intl;
-      return intl.string(_modDef4190.RGzFNK);
+      return intl.string(_modDef4284.RGzFNK);
     },
     tone: "green"
   }

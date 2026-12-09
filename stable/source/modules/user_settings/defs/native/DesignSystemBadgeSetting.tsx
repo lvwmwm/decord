@@ -1,12 +1,12 @@
-// Module ID: 17268
-// Function ID: 17269
+// Module ID: 17530
+// Function ID: 17531
 // Name: DesignSystemBadgeSetting
-// Dependencies: [8712, 1071, 11942, 17269, 2]
+// Dependencies: [9614, 1071, 12030, 17531, 2]
 
-// Module 17268 (DesignSystemBadgeSetting)
+// Module 17530 (DesignSystemBadgeSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 8712 */;
-import SettingBuilders from "SettingBuilders" /* 11942 */;
+import SettingsConstants from "SettingsConstants" /* 9614 */;
+import SettingBuilders from "SettingBuilders" /* 12030 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

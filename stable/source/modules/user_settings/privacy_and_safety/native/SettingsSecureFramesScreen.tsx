@@ -1,22 +1,22 @@
-// Module ID: 17355
-// Function ID: 17356
+// Module ID: 17621
+// Function ID: 17622
 // Name: SettingsSecureFramesScreen
-// Dependencies: [19, 17, 1386, 1071, 21, 4913, 575, 504, 17356, 4969, 6954, 7520, 8067, 7045, 1186, 1112, 7058, 5477, 1500, 17354, 5504, 7490, 9707, 2]
+// Dependencies: [19, 17, 1388, 1071, 21, 5101, 575, 504, 17622, 5157, 6192, 6437, 6191, 6202, 1187, 1112, 6214, 5665, 1502, 17620, 5692, 7540, 8739, 2]
 // Exports: default
 
-// Module 17355 (SettingsSecureFramesScreen)
+// Module 17621 (SettingsSecureFramesScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import UserActionCreators from "UserActionCreators" /* 6954 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 8067 */;
-import SecureFramesUtils from "SecureFramesUtils" /* 9707 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6191 */;
+import UserActionCreators from "UserActionCreators" /* 6192 */;
+import SecureFramesUtils from "SecureFramesUtils" /* 8739 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1386 */;
+import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -60,7 +60,7 @@ function UserListItem(userId) {
   let tmp8Result = null != stateFromStores;
   const TableRow = userId(analyticsLocations[13]).TableRow;
   if (tmp8Result) {
-    const obj4 = { user: stateFromStores, guildId: "Array", size: userId(analyticsLocations[14]).AvatarSizes.REFRESH_MEDIUM_32 };
+    const obj4 = { user: stateFromStores, guildId: "t", size: userId(analyticsLocations[14]).AvatarSizes.REFRESH_MEDIUM_32 };
     const Avatar = tmp(tmp2[14]).Avatar;
     tmp8Result = tmp8(Avatar, obj4);
   }

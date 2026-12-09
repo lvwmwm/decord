@@ -1,17 +1,17 @@
-// Module ID: 16909
-// Function ID: 16910
+// Module ID: 17176
+// Function ID: 17177
 // Name: SystemNotificationsSetting
-// Dependencies: [5, 8712, 1071, 6496, 13286, 7802, 13294, 1255, 10866, 11942, 1112, 2]
+// Dependencies: [5, 9614, 1071, 7930, 13450, 7937, 13457, 1257, 10337, 12030, 1112, 2]
 
-// Module 16909 (SystemNotificationsSetting)
+// Module 17176 (SystemNotificationsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1112 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6496 */;
-import react_nativeDefault from "react-native" /* 7802 */;
-import SettingsConstants from "SettingsConstants" /* 8712 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 7930 */;
+import react_nativeDefault from "react-native" /* 7937 */;
+import SettingsConstants from "SettingsConstants" /* 9614 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13286 */;
-import SettingBuilders from "SettingBuilders" /* 11942 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13450 */;
+import SettingBuilders from "SettingBuilders" /* 12030 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3;
@@ -32,7 +32,7 @@ let obj = function _handleEnableSystemNotification() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -91,7 +91,7 @@ let obj = function _handleEnableSystemNotification() {
             let result = obj2.openNotificationSettings();
           }
           c3 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } catch (tmp26) {
         c3 = 3;

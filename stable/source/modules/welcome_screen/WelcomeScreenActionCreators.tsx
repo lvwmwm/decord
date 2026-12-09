@@ -1,13 +1,13 @@
-// Module ID: 13573
-// Function ID: 13574
+// Module ID: 13723
+// Function ID: 13724
 // Name: WelcomeScreenActionCreators
-// Dependencies: [5, 1071, 572, 1284, 2]
+// Dependencies: [5, 1071, 572, 1286, 2]
 // Exports: clearWelcomeScreenSettings, fetchWelcomeScreen, resetWelcomeScreen, saveWelcomeScreen, updateSettings, welcomeScreenViewed
 
-// Module 13573 (WelcomeScreenActionCreators)
+// Module 13723 (WelcomeScreenActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -29,7 +29,7 @@ let obj = function _fetchWelcomeScreen() {
       await get(obj4);
       const obj5 = closure_130_1(closure_130_2[2]);
       obj5.dispatch({ type: "WELCOME_SCREEN_FETCH_FAIL" });
-      closure_1 = await "HermesInternal";
+      closure_1 = await "JSON";
       const obj8 = { type: "WELCOME_SCREEN_FETCH_SUCCESS", guildId, welcomeScreen: closure_1.body };
       obj = closure_130_1(closure_130_2[2]);
       obj.dispatch(obj8);
@@ -55,7 +55,7 @@ obj = function _saveWelcomeScreen() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -104,7 +104,7 @@ obj = function _saveWelcomeScreen() {
               c5 = 0;
             }
             c7 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } catch (tmp17) {
           closure_4 = tmp17;

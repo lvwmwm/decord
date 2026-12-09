@@ -1,20 +1,20 @@
-// Module ID: 10727
-// Function ID: 10728
+// Module ID: 10198
+// Function ID: 10199
 // Name: VideoEmptyState
-// Dependencies: [19, 17, 4762, 1071, 21, 4913, 575, 10728, 1186, 1112, 5843, 504, 5474, 6456, 6401, 5504, 5511, 2]
+// Dependencies: [19, 17, 4950, 1071, 21, 5101, 575, 10199, 1187, 1112, 6093, 504, 5662, 8478, 6874, 5692, 5699, 2]
 // Exports: default
 
-// Module 10727 (VideoEmptyState)
+// Module 10198 (VideoEmptyState)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import useMountEffectDefault from "useMountEffect" /* 5474 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 6401 */;
-import StreamActionCreators from "StreamActionCreators" /* 6456 */;
+import useMountEffectDefault from "useMountEffect" /* 5662 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 6874 */;
+import StreamActionCreators from "StreamActionCreators" /* 8478 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -68,32 +68,32 @@ export default function VideoEmptyState(style) {
     const tmp8 = closure_7;
     const tmp9 = closure_6;
     if (!removeSplashImage) {
-      let obj2 = { style: tmp2.placeholderImage, children: closure_5(stream(10728).CouchSpotIllustration, { accessible: false, width: "100%", height: "100%" }) };
+      let obj2 = { style: tmp2.placeholderImage, children: closure_5(stream(10199).CouchSpotIllustration, { accessible: false, width: "100%", height: "100%" }) };
       tmp10 = closure_5(View, obj2);
     }
     const obj3 = { children: items };
     items = [tmp10, ];
     const obj4 = { style: tmp2.placeholderText, children: intl2.formatToMarkdownString(stream(1112).t["1Ww0Hi"], {}) };
-    const LegacyText2 = stream(1186).LegacyText;
+    const LegacyText2 = stream(1187).LegacyText;
     intl2 = stream(1112).intl;
     items[1] = closure_5(LegacyText2, obj4);
     tmp8Result = tmp8(tmp9, obj3);
   } else if (obj.STREAM_FAILED === type) {
     obj = { style: tmp2.placeholderText, children: intl.string(stream(1112).t.rSlOep) };
-    const LegacyText = stream(1186).LegacyText;
+    const LegacyText = stream(1187).LegacyText;
     intl = stream(1112).intl;
     tmp8Result = closure_5(LegacyText, obj);
   } else if (obj.NONE === type) {
     tmp8Result = null;
   }
   if (null != avError) {
-    const obj6 = stream(5843);
+    const obj6 = stream(6093);
     errorCode = obj6.getErrorInfo(avError).errorCode;
   } else {
     errorCode = null;
     if (type === obj.STREAM_FAILED) {
-      const obj5 = stream(5843);
-      errorCode = obj5.getErrorInfo(stream(5843).AVError.STREAM_FAILED_TO_START).errorCode;
+      const obj5 = stream(6093);
+      errorCode = obj5.getErrorInfo(stream(6093).AVError.STREAM_FAILED_TO_START).errorCode;
     }
   }
   const items1 = [ChannelStore];
@@ -121,7 +121,7 @@ export default function VideoEmptyState(style) {
   const tmp26 = closure_7;
   if (tmp29) {
     const obj9 = { variant: "body-sm/semibold", color: "text-muted", selectable: true, children: intl3.formatToPlainString(stream(1112).t.ejOT95, obj10) };
-    const Text = tmp23(5504).Text;
+    const Text = tmp23(5692).Text;
     intl3 = tmp23(1112).intl;
     obj10 = { errorCode };
     tmp29 = closure_5(Text, obj9);
@@ -143,7 +143,7 @@ export default function VideoEmptyState(style) {
           stopStream(obj.encodeStreamKey(stream));
         }
     };
-    Button = tmp23(5511).Button;
+    Button = tmp23(5699).Button;
     intl4 = tmp23(1112).intl;
     tmp31 = closure_5(tmp27, obj11);
   }

@@ -1,24 +1,24 @@
-// Module ID: 8910
-// Function ID: 8911
+// Module ID: 9493
+// Function ID: 9494
 // Name: UserProfileActionCreators
-// Dependencies: [5, 1386, 1071, 1388, 1107, 4920, 1112, 1255, 8911, 8382, 572, 7407, 1284, 7403, 6349, 2]
+// Dependencies: [5, 1388, 1071, 1390, 1107, 5108, 1112, 1257, 9494, 8403, 572, 7401, 1286, 7397, 5850, 2]
 // Exports: notifyUnsavedUserProfileChangesInModal, pinUserProfileBadgesOnClient, resetAllPendingChanges, resetAllTryItOutChanges, resetPendingProfileChanges, saveProfileChanges, setTryItOutAvatar, setTryItOutAvatarDecoration, setTryItOutBanner, setTryItOutCustomTypingIndicatorStyle, setTryItOutDisplayNameStyles, setTryItOutPreset, setTryItOutProfileEffect, setTryItOutThemeColors
 
-// Module 8910 (UserProfileActionCreators)
+// Module 9493 (UserProfileActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1107 */;
 import intl3 from "intl" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
-import shared from "shared" /* 4920 */;
-import InlineUploaderDefault from "InlineUploader" /* 7403 */;
-import safetyScannedUploadSurfaces from "safetyScannedUploadSurfaces" /* 7407 */;
-import MessageParserDefault from "MessageParser" /* 8382 */;
-import useShouldConvertBioEmoji from "useShouldConvertBioEmoji" /* 8911 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import shared from "shared" /* 5108 */;
+import InlineUploaderDefault from "InlineUploader" /* 7397 */;
+import safetyScannedUploadSurfaces from "safetyScannedUploadSurfaces" /* 7401 */;
+import MessageParserDefault from "MessageParser" /* 8403 */;
+import useShouldConvertBioEmoji from "useShouldConvertBioEmoji" /* 9494 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserStore from "UserStore" /* 1386 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
-import PremiumConstants from "PremiumConstants" /* 1388 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 let closure_3, closure_6, errors, guildId, value2;
@@ -49,7 +49,7 @@ let obj = function _saveProfileChanges() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -108,7 +108,7 @@ let obj = function _saveProfileChanges() {
                 return obj12;
               } else {
                 c9 = 3;
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: null };
               }
             }
           } else if (1 === c8) {

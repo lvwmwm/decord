@@ -1,14 +1,14 @@
-// Module ID: 8415
-// Function ID: 8416
+// Module ID: 8425
+// Function ID: 8426
 // Name: Task
-// Dependencies: [8416, 6566, 8417, 8418, 2]
+// Dependencies: [8426, 6937, 8427, 8428, 2]
 // Exports: questTaskConfigFromServer, questTaskConfigV2FromServer
 
-// Module 8415 (Task)
-import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6566 */;
-import QuestTaskConfigTypes from "QuestTaskConfigTypes" /* 8416 */;
-import v2_Video from "v2/Video" /* 8417 */;
-import QuestTaskJoinOperator from "QuestTaskJoinOperator" /* 8418 */;
+// Module 8425 (Task)
+import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6937 */;
+import QuestTaskConfigTypes from "QuestTaskConfigTypes" /* 8426 */;
+import v2_Video from "v2/Video" /* 8427 */;
+import QuestTaskJoinOperator from "QuestTaskJoinOperator" /* 8428 */;
 import size from "module_2" /* 2 */;
 
 function _firstPartyTasksFromServer(tasks) {

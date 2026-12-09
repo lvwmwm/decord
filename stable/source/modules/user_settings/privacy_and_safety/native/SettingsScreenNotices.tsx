@@ -1,30 +1,30 @@
-// Module ID: 16126
-// Function ID: 16127
+// Module ID: 16385
+// Function ID: 16386
 // Name: SettingsScreenNotices
-// Dependencies: [19, 17, 1386, 21, 4913, 575, 9139, 16127, 16128, 5575, 6416, 6411, 16136, 16137, 2]
+// Dependencies: [19, 17, 1388, 21, 5101, 575, 8277, 16386, 16387, 5763, 6888, 6883, 16395, 16396, 2]
 // Exports: default
 
-// Module 16126 (SettingsScreenNotices)
+// Module 16385 (SettingsScreenNotices)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5575 */;
-import AgeGatedFeature from "AgeGatedFeature" /* 6416 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 9139 */;
-import FamilyCenterSettingsNoticeDefault from "FamilyCenterSettingsNotice" /* 16127 */;
-import AgeNoticeSettingsNoticesLazy from "AgeNoticeSettingsNoticesLazy" /* 16128 */;
-import AgeConfirmationNoticeDefault from "AgeConfirmationNotice" /* 16136 */;
-import SensitiveContentFiltersNotices from "SensitiveContentFiltersNotices" /* 16137 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5763 */;
+import AgeGatedFeature from "AgeGatedFeature" /* 6888 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8277 */;
+import FamilyCenterSettingsNoticeDefault from "FamilyCenterSettingsNotice" /* 16386 */;
+import AgeNoticeSettingsNoticesLazy from "AgeNoticeSettingsNoticesLazy" /* 16387 */;
+import AgeConfirmationNoticeDefault from "AgeConfirmationNotice" /* 16395 */;
+import SensitiveContentFiltersNotices from "SensitiveContentFiltersNotices" /* 16396 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1386 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import UserStore from "UserStore" /* 1388 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let items;
 let items1;
 let items2;
 let tmp;
-const AgeVerificationUtils = tmp(6411);
+const AgeVerificationUtils = tmp(6883);
 function predicate() {
   const obj = RegionalFeatureConfigUtils;
   let isFeatureAgeGatedResult = obj.isFeatureAgeGated(AgeGatedFeature.AgeGatedFeature.REACTIVE_CHECK);

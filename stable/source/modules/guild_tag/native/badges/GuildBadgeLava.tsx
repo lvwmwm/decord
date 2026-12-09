@@ -1,12 +1,12 @@
-// Module ID: 15159
-// Function ID: 15160
+// Module ID: 15407
+// Function ID: 15408
 // Name: GuildBadgeLava
-// Dependencies: [19, 21, 15144, 7865, 2]
+// Dependencies: [19, 21, 15392, 8004, 2]
 // Exports: GuildBadgeLava
 
-// Module 15159 (GuildBadgeLava)
-import inlineStyles from "inlineStyles" /* 7865 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15144 */;
+// Module 15407 (GuildBadgeLava)
+import inlineStyles from "inlineStyles" /* 8004 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15392 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

@@ -1,12 +1,12 @@
-// Module ID: 16041
-// Function ID: 16042
+// Module ID: 16300
+// Function ID: 16301
 // Name: AgeGroupConfirmSetting
-// Dependencies: [8712, 11942, 16039, 2]
+// Dependencies: [9614, 12030, 16298, 2]
 
-// Module 16041 (AgeGroupConfirmSetting)
-import SettingsConstants from "SettingsConstants" /* 8712 */;
-import AgeGroupScreenRowProps from "AgeGroupScreenRowProps" /* 16039 */;
-import SettingBuilders from "SettingBuilders" /* 11942 */;
+// Module 16300 (AgeGroupConfirmSetting)
+import SettingsConstants from "SettingsConstants" /* 9614 */;
+import AgeGroupScreenRowProps from "AgeGroupScreenRowProps" /* 16298 */;
+import SettingBuilders from "SettingBuilders" /* 12030 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

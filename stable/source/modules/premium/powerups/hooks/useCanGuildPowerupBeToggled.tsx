@@ -1,14 +1,14 @@
-// Module ID: 13429
-// Function ID: 13430
+// Module ID: 13591
+// Function ID: 13592
 // Name: useCanGuildPowerupBeToggled
-// Dependencies: [19, 8331, 8332, 504, 13397, 1112, 2856, 2]
+// Dependencies: [19, 8355, 8356, 504, 13557, 1112, 2899, 2]
 // Exports: default
 
-// Module 13429 (useCanGuildPowerupBeToggled)
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8332 */;
-import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13397 */;
+// Module 13591 (useCanGuildPowerupBeToggled)
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8356 */;
+import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13557 */;
 import react from "react" /* 19 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8331 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8355 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -39,7 +39,7 @@ export default function useCanGuildPowerupBeToggled(arg0, arg1, arg2) {
     let unlockedPowerups;
     const tmp = stateFromStores;
     if (null == stateFromStores) {
-      return { disabled: true, reason: "Array" };
+      return { disabled: true, reason: "t" };
     } else {
       if (closure_4.type !== constants.LEVEL_ACTIVATED) {
         if (closure_4.type !== tmp15.TIER_OVERRIDE_ACTIVATED) {
@@ -84,7 +84,7 @@ export default function useCanGuildPowerupBeToggled(arg0, arg1, arg2) {
           return obj;
         }
       }
-      return { disabled: true, reason: "Array" };
+      return { disabled: true, reason: "t" };
     }
   }, items1);
 };

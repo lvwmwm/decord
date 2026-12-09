@@ -1,12 +1,12 @@
-// Module ID: 17125
-// Function ID: 17126
+// Module ID: 17390
+// Function ID: 17391
 // Name: CaptchaTestActionCreators
-// Dependencies: [5, 1071, 1284, 2]
+// Dependencies: [5, 1071, 1286, 2]
 // Exports: testCaptcha
 
-// Module 17125 (CaptchaTestActionCreators)
+// Module 17390 (CaptchaTestActionCreators)
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -25,7 +25,7 @@ let obj = function _testCaptcha() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -54,7 +54,7 @@ let obj = function _testCaptcha() {
             return { value, done: true };
           } else {
             c2 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } catch (tmp9) {
           c2 = 3;

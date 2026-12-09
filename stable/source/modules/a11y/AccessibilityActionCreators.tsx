@@ -1,17 +1,17 @@
-// Module ID: 15659
-// Function ID: 15660
+// Module ID: 15906
+// Function ID: 15907
 // Name: AccessibilityActionCreators
-// Dependencies: [4914, 1071, 4741, 1081, 572, 1255, 5826, 2]
+// Dependencies: [5102, 1071, 4929, 1081, 572, 1257, 6076, 2]
 // Exports: disableKeyboardMode, enableKeyboardMode, forcedColorsModalSeen, keyboardNavigationExplainerModalSeen, resetToDefault, setAlwaysShowLinkDecorations, setChatBarSettings, setContrast, setContrastMode, setDisplayNameStylesEnabled, setEnableCustomCursor, setFontSize, setHDRDynamicRange, setLowContrastMode, setMessageGroupSpacing, setMinToastDuration, setOfficialMessageStyle, setPrefersReducedMotion, setRoleStyle, setSaturation, setSwitchIconsEnabled, setSyncForcedColors, setYouBarAnimations, setZoom, systemColorPreferencesChanged, systemPrefersContrastChanged, systemPrefersCrossfadesChanged, systemPrefersReducedMotionChanged, toggleColorblindMode, toggleDesaturateUserColors, toggleSubmitButton, toggleSyncProfileThemeWithUserTheme
 
-// Module 15659 (AccessibilityActionCreators)
+// Module 15906 (AccessibilityActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import StickersConstants from "StickersConstants" /* 4741 */;
-import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5826 */;
-import AccessibilityStore from "AccessibilityStore" /* 4914 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import StickersConstants from "StickersConstants" /* 4929 */;
+import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 6076 */;
+import AccessibilityStore from "AccessibilityStore" /* 5102 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

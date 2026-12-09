@@ -1,17 +1,17 @@
-// Module ID: 20102
-// Function ID: 20103
+// Module ID: 20427
+// Function ID: 20428
 // Name: QuestFetchManager
-// Dependencies: [5, 8404, 1088, 7484, 9950, 1241, 9959, 1378, 6651, 20103, 2]
+// Dependencies: [5, 8433, 1088, 7533, 9953, 1243, 9954, 1380, 7020, 20428, 2]
 
-// Module 20102 (QuestFetchManager)
+// Module 20427 (QuestFetchManager)
 import DurationsDefault from "Durations" /* 1088 */;
-import SentryUtilsDefault from "SentryUtils" /* 1241 */;
-import PlatformUtils from "PlatformUtils" /* 1378 */;
-import QuestsEligibility from "QuestsEligibility" /* 9950 */;
-import QuestActionCreators from "QuestActionCreators" /* 9959 */;
+import SentryUtilsDefault from "SentryUtils" /* 1243 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import QuestsEligibility from "QuestsEligibility" /* 9953 */;
+import QuestActionCreators from "QuestActionCreators" /* 9954 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import QuestStore from "QuestStore" /* 8404 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7484 */;
+import QuestStore from "QuestStore" /* 8433 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
 import size from "module_2" /* 2 */;
 
 let c0;
@@ -57,7 +57,7 @@ class QuestFetchManager extends AutomaticLifecycleManager {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -76,7 +76,7 @@ class QuestFetchManager extends AutomaticLifecycleManager {
                 obj._fetch("post_connect_recurring");
               }
               c0 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: null };
             }
           } catch (tmp6) {
             c0 = 3;
@@ -159,7 +159,7 @@ class QuestFetchManager extends AutomaticLifecycleManager {
       const tmp6 = importDefault;
       const tmpResult2 = PlatformUtils;
       if (tmpResult2.isMac()) {
-        const tmp6Result = tmp6(6651);
+        const tmp6Result = tmp6(7020);
         const state = tmp6Result.getState();
       }
     }

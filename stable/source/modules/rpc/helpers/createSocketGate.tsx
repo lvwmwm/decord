@@ -1,10 +1,10 @@
-// Module ID: 15713
-// Function ID: 15714
+// Module ID: 15955
+// Function ID: 15956
 // Name: _asyncToGenerator
 // Dependencies: [5, 2]
 // Exports: default
 
-// Module 15713 (_asyncToGenerator)
+// Module 15955 (_asyncToGenerator)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -14,9 +14,9 @@ let result = size.fileFinishedImporting("modules/rpc/helpers/createSocketGate.ts
 
 export default function createSocketGate(cooldownMs) {
   cooldownMs = cooldownMs.cooldownMs;
-  function tryAcquire(arg0) {
+  function tryAcquire(socket) {
     obj = weakMap;
-    let obj1 = weakMap.get(arg0);
+    let obj1 = weakMap.get(socket);
     if (obj1 == null) {
       obj1 = { inFlight: false, readyAt: 0 };
     }
@@ -28,7 +28,7 @@ export default function createSocketGate(cooldownMs) {
       if (Date.now() >= obj1.readyAt) {
         let flag = true;
         obj1.inFlight = true;
-        const result = obj.set(arg0, obj1);
+        const result = obj.set(socket, obj1);
         fn = () => {
           obj = arg0;
           if (arg0 === undefined) {
@@ -67,7 +67,7 @@ export default function createSocketGate(cooldownMs) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         let c6;

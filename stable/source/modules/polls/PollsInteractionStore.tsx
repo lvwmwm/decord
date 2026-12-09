@@ -1,20 +1,20 @@
-// Module ID: 11908
-// Function ID: 11909
+// Module ID: 11993
+// Function ID: 11994
 // Name: PollsInteractionStore
-// Dependencies: [1257, 1262, 558, 11, 2]
+// Dependencies: [1259, 1264, 558, 11, 2]
 // Exports: clearChannelPollState, clearPollState, getPollState, updatePollState, useChannelPollInteractions, useMessagePollInteractions
 
-// Module 11908 (PollsInteractionStore)
+// Module 11993 (PollsInteractionStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
-import module_1257 from "module_1257" /* 1257 */;
+import module_1259 from "module_1259" /* 1259 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
 let closure_3 = {};
-let closure_4 = module_1257.createWithEqualityFn((arg0) => {
+let closure_4 = module_1259.createWithEqualityFn((arg0) => {
   let closure_0 = arg0;
   let obj = {
     pollsByChannelId: {},

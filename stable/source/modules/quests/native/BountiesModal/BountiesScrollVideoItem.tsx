@@ -1,21 +1,21 @@
-// Module ID: 16340
-// Function ID: 16341
+// Module ID: 16598
+// Function ID: 16599
 // Name: BountiesScrollVideoItem
-// Dependencies: [5, 32, 19, 17, 9429, 8403, 6558, 21, 16341, 504, 16342, 13755, 16347, 16349, 16350, 16345, 16353, 13763, 6565, 6563, 16375, 2]
+// Dependencies: [5, 32, 19, 17, 9500, 8432, 6929, 21, 16599, 504, 16600, 13901, 16605, 16607, 16608, 16603, 16611, 13909, 6936, 6934, 16633, 2]
 // Exports: BountiesScrollVideoItem
 
-// Module 16340 (BountiesScrollVideoItem)
+// Module 16598 (BountiesScrollVideoItem)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import QuestConstants from "QuestConstants" /* 6558 */;
-import QuestContent from "QuestContent" /* 6563 */;
-import AdCreativeType from "AdCreativeType" /* 6565 */;
-import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 13763 */;
+import QuestConstants from "QuestConstants" /* 6929 */;
+import QuestContent from "QuestContent" /* 6934 */;
+import AdCreativeType from "AdCreativeType" /* 6936 */;
+import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 13909 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import VirtualCurrencyStore_mod from "VirtualCurrencyStore" /* 9429 */;
-import BountyStore from "BountyStore" /* 8403 */;
+import VirtualCurrencyStore_mod from "VirtualCurrencyStore" /* 9500 */;
+import BountyStore from "BountyStore" /* 8432 */;
 import size_mod from "module_2" /* 2 */;
 
 let c4, c5;
@@ -58,7 +58,7 @@ function BountiesScrollVideoItemInner(bounty) {
   let tmp23;
   let tmp7;
   let tmp8;
-  const f109610 = () => {
+  const f110980 = () => {
     let currentBalance = null;
     if (isActive) {
       currentBalance = VirtualCurrencyStore.getCurrentBalance();
@@ -136,9 +136,9 @@ function BountiesScrollVideoItemInner(bounty) {
   }, items2);
   [tmp19, tmp20] = isActive(obj.useState(isActive), 2);
   isActive(obj.useState(isActive), 2);
-  [tmp22, tmp23] = isActive(obj.useState(f109610), 2);
+  [tmp22, tmp23] = isActive(obj.useState(f110980), 2);
   VirtualCurrencyStore = tmp23;
-  isActive(obj.useState(f109610), 2);
+  isActive(obj.useState(f110980), 2);
   const first = tmp5(obj.useState(0), 2)[0];
   isActive(obj.useState(0), 2);
   const tmp12 = flushProgress;
@@ -167,7 +167,7 @@ function BountiesScrollVideoItemInner(bounty) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -223,7 +223,7 @@ function BountiesScrollVideoItemInner(bounty) {
             });
           }
           c5 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } catch (tmp24) {
         width = tmp24;
@@ -359,14 +359,14 @@ export function BountiesScrollVideoItem(bounty) {
   }
   const obj = {
     adContentId: bounty.id,
-    adCreativeType: bounty(6565).AdCreativeType.BOUNTY,
-    questContent: bounty(6563).QuestContent.VIDEO_MODAL_MOBILE,
+    adCreativeType: bounty(6936).AdCreativeType.BOUNTY,
+    questContent: bounty(6934).QuestContent.VIDEO_MODAL_MOBILE,
     sourceQuestContent,
     overrideVisibility: isActive,
     children() {
       return <BountiesScrollVideoItemInner bounty={bounty} sourceQuestContent={sourceQuestContent} width={dependencyMap} height={_asyncToGenerator} index={_slicedToArray} isActive={isActive} isRecapPageRevealed={flag} isRecapPageOnTop={flag2} isScrollingInBoundsSharedValue={BountyStore} shouldLoadHls={shouldLoadHls} softDownloadCapsEnabled={flag3} isScrollIndicatorEnabled={flag4} />;
     }
   };
-  const BillableAdPlacementImpressionTrackerNative = bounty(13763).BillableAdPlacementImpressionTrackerNative;
+  const BillableAdPlacementImpressionTrackerNative = bounty(13909).BillableAdPlacementImpressionTrackerNative;
   return flag3(BillableAdPlacementImpressionTrackerNative, obj);
 }

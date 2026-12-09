@@ -1,26 +1,26 @@
-// Module ID: 13591
-// Function ID: 13592
+// Module ID: 13741
+// Function ID: 13742
 // Name: ContactSyncUtils
-// Dependencies: [5, 17, 6689, 13590, 13589, 1071, 1358, 6432, 1263, 572, 13592, 4738, 1241, 504, 1404, 2187, 5592, 6429, 2]
+// Dependencies: [5, 17, 7520, 13740, 13739, 1071, 1360, 6193, 1265, 572, 13742, 4926, 1243, 504, 1406, 2189, 5780, 6188, 2]
 // Exports: adminDeleteContactSync, bulkAddFriends, checkContactPermissions, getContacts, getImageForContactId, getOpenLearnMoreUrl, getStoredContacts, handleOpenLearnMoreLink, isContactSyncAvailable, isContactSyncEnabled, transitionToAddFriendsLandingPage, uploadContacts, useContactSyncAccount, useContactSyncEnabled, useContactSyncUserIsDiscoverable
 
-// Module 13591 (ContactSyncUtils)
+// Module 13741 (ContactSyncUtils)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
-import SentryUtilsDefault from "SentryUtils" /* 1241 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1263 */;
-import utils_PlatformUtils from "utils/PlatformUtils" /* 1358 */;
-import FlagUtils from "FlagUtils" /* 1404 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2187 */;
-import UserSettings from "UserSettings" /* 4738 */;
-import LinkingDefault from "Linking" /* 5592 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6429 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 6432 */;
-import ContactSyncManager from "ContactSyncManager" /* 13592 */;
+import SentryUtilsDefault from "SentryUtils" /* 1243 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
+import utils_PlatformUtils from "utils/PlatformUtils" /* 1360 */;
+import FlagUtils from "FlagUtils" /* 1406 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
+import UserSettings from "UserSettings" /* 4926 */;
+import LinkingDefault from "Linking" /* 5780 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 6193 */;
+import ContactSyncManager from "ContactSyncManager" /* 13742 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 6689 */;
-import ContactSyncPersistedStore from "ContactSyncPersistedStore" /* 13590 */;
-import ContactSyncConstants from "ContactSyncConstants" /* 13589 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7520 */;
+import ContactSyncPersistedStore from "ContactSyncPersistedStore" /* 13740 */;
+import ContactSyncConstants from "ContactSyncConstants" /* 13739 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -52,7 +52,7 @@ let obj = function _uploadContacts() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -79,7 +79,7 @@ let obj = function _uploadContacts() {
             body = undefined;
             c4 = 1;
             c5 = 1;
-            return { value: "Path", done: true };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === c4) {
           if (arg0 === 1) {

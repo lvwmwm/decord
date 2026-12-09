@@ -1,14 +1,14 @@
-// Module ID: 9078
-// Function ID: 9079
+// Module ID: 9618
+// Function ID: 9619
 // Name: SuperReactionIcon
-// Dependencies: [19, 21, 575, 5599, 9079, 2]
+// Dependencies: [19, 21, 575, 5787, 9619, 2]
 // Exports: SuperReactionIcon
 
-// Module 9078 (SuperReactionIcon)
+// Module 9618 (SuperReactionIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5599 */;
-import AssetRegistry from "AssetRegistry" /* 9079 */;
+import BaseIconImage2 from "BaseIconImage" /* 5787 */;
+import AssetRegistry from "AssetRegistry" /* 9619 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

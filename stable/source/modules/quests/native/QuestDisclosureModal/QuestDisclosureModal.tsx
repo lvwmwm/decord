@@ -1,18 +1,18 @@
-// Module ID: 16506
-// Function ID: 16507
+// Module ID: 16773
+// Function ID: 16774
 // Name: QuestDisclosureModal
-// Dependencies: [21, 7029, 7032, 16505, 1112, 7095, 16507, 7092, 2]
+// Dependencies: [21, 7809, 7810, 16772, 1112, 7249, 16774, 7413, 2]
 // Exports: default
 
-// Module 16506 (QuestDisclosureModal)
+// Module 16773 (QuestDisclosureModal)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1112 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7029 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7032 */;
-import Navigator2 from "Navigator" /* 7092 */;
-import NavigatorHeader2 from "NavigatorHeader" /* 7095 */;
-import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 16505 */;
-import QuestDisclosureModalInnerDefault from "QuestDisclosureModalInner" /* 16507 */;
+import NavigatorHeader2 from "NavigatorHeader" /* 7249 */;
+import Navigator2 from "Navigator" /* 7413 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 7809 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7810 */;
+import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 16772 */;
+import QuestDisclosureModalInnerDefault from "QuestDisclosureModalInner" /* 16774 */;
 import size from "module_2" /* 2 */;
 
 function CloseButton() {

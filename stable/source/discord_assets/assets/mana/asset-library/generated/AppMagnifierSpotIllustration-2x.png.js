@@ -1,0 +1,11 @@
+// Module ID: 20070
+// Function ID: 20071
+// Dependencies: [2]
+
+// Module 20070
+import size from "module_2" /* 2 */;
+
+const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/AppMagnifierSpotIllustration-2x.png.js");
+
+export default "https://cdn.discordapp.com/assets/content/ec0e127a7b1deafde279f3c21ad8d9dfaa42d18f328872cd5436919bb1e059ef.png";
+export const metadata = { fileBytes: 25432 };

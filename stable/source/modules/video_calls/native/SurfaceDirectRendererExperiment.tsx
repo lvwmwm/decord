@@ -1,12 +1,12 @@
-// Module ID: 5781
-// Function ID: 5782
+// Module ID: 6026
+// Function ID: 6027
 // Name: SurfaceDirectRendererExperiment
-// Dependencies: [502, 1450, 504, 2]
+// Dependencies: [502, 1452, 504, 2]
 // Exports: isSurfaceDirectRendererExperimentEnabled, useSurfaceDirectRendererExperiment
 
-// Module 5781 (SurfaceDirectRendererExperiment)
+// Module 6026 (SurfaceDirectRendererExperiment)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ApexExperiment from "ApexExperiment" /* 1450 */;
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

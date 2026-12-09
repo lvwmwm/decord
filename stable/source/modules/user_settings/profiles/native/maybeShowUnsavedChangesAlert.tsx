@@ -1,12 +1,12 @@
-// Module ID: 14208
-// Function ID: 14209
+// Module ID: 9861
+// Function ID: 9862
 // Name: maybeShowUnsavedChangesAlert
-// Dependencies: [5, 32, 19, 21, 5862, 5866, 1112, 5098, 14209, 5127, 5861, 2]
+// Dependencies: [5, 32, 19, 21, 6106, 6110, 1112, 5286, 9862, 5315, 6105, 2]
 // Exports: default
 
-// Module 14208 (maybeShowUnsavedChangesAlert)
+// Module 9861 (maybeShowUnsavedChangesAlert)
 import intl5 from "intl" /* 1112 */;
-import AlertModal2 from "AlertModal" /* 5866 */;
+import AlertModal2 from "AlertModal" /* 6110 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -43,7 +43,7 @@ function UnsavedChangesSavePromptAlert(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -94,7 +94,7 @@ function UnsavedChangesSavePromptAlert(arg0) {
             c3 = 0;
             closure_129_3(false);
             c5 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } catch (tmp24) {
           closure_2 = tmp24;
@@ -154,16 +154,16 @@ export default function maybeShowUnsavedChangesAlert(onReset) {
   onReset = onReset.onReset;
   const onContinue = onReset.onContinue;
   if (onReset.hasUnsavedChanges) {
-    let obj = onReset(5098);
+    let obj = onReset(5286);
     obj.dismissKeyboard();
-    const obj2 = onReset(14209);
+    const obj2 = onReset(9862);
     if (obj2.getIsUserProfileMobileSavePromptEnabled(tmp)) {
-      const tmp7Result = onContinue(5127);
+      const tmp7Result = onContinue(5315);
       tmp7Result.hideActionSheet();
-      const tmp7Result3 = onContinue(5861);
+      const tmp7Result3 = onContinue(6105);
       tmp7Result3.close();
       const obj3 = { onReset, onContinue, onSave: tmp2 };
-      const tmp4Result = onReset(5862);
+      const tmp4Result = onReset(6106);
       tmp4Result.openAlert(c9, closure_6(UnsavedChangesSavePromptAlert, obj3), undefined, { dismissable: true });
     } else {
       const obj4 = {
@@ -181,8 +181,8 @@ export default function maybeShowUnsavedChangesAlert(onReset) {
             },
         isDismissable: false
       };
-      const show = onContinue(5861).show;
-      onContinue(5861);
+      const show = onContinue(6105).show;
+      onContinue(6105);
       intl = tmp4(1112).intl;
       intl2 = tmp4(1112).intl;
       intl3 = tmp4(1112).intl;

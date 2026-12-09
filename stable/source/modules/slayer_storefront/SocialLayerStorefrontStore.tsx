@@ -1,12 +1,12 @@
-// Module ID: 6849
-// Function ID: 6850
+// Module ID: 7648
+// Function ID: 7649
 // Name: SocialLayerStorefrontStore
-// Dependencies: [2188, 502, 504, 572, 2]
+// Dependencies: [2190, 502, 504, 572, 2]
 
-// Module 6849 (SocialLayerStorefrontStore)
+// Module 7648 (SocialLayerStorefrontStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LocaleStore from "LocaleStore" /* 2188 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 
@@ -107,9 +107,11 @@ class SocialLayerStorefrontStore extends Store {
     return obj[arg0];
   }
   getConfig() {
-    let config = null;
+    let config;
     if ("success" === obj.state) {
       config = obj.config;
+    } else {
+      config = null;
     }
     return config;
   }
@@ -403,7 +405,7 @@ obj = {
       const merged7 = Object.assign(obj12);
       obj12 = obj8;
     } else {
-      obj = { state: "error", fetchedAt: Date.now(), storefront: "o" };
+      obj = { state: "error", fetchedAt: Date.now(), storefront: "Button" };
       const _Date = Date;
       if (null != guildId) {
         const obj9 = {};
@@ -449,7 +451,11 @@ obj = {
     obj[guildId] = { state: "error" };
   },
   SOCIAL_LAYER_STOREFRONT_CONFIG_FETCH_START: function handleStorefrontConfigFetchStart() {
-
+    let config = null;
+    if ("success" === obj.state) {
+      config = obj.config;
+    }
+    obj = { state: "loading", config };
   },
   SOCIAL_LAYER_STOREFRONT_CONFIG_FETCH_SUCCESS: function handleStorefrontConfigFetchSuccess(config) {
     config = config.config;

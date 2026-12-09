@@ -1,11 +1,11 @@
-// Module ID: 14787
-// Function ID: 14788
+// Module ID: 14847
+// Function ID: 14848
 // Name: GuildBoostingMarketingStars
-// Dependencies: [19, 21, 7865, 2]
+// Dependencies: [19, 21, 8004, 2]
 // Exports: default
 
-// Module 14787 (GuildBoostingMarketingStars)
-import inlineStyles from "inlineStyles" /* 7865 */;
+// Module 14847 (GuildBoostingMarketingStars)
+import inlineStyles from "inlineStyles" /* 8004 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

@@ -1,11 +1,18 @@
 // Module ID: 7957
 // Function ID: 7958
-// Dependencies: [65]
+// Dependencies: []
 
 // Module 7957
-import module_65 from "module_65" /* 65 */;
+const re0 = /[|\\{}()[\]^$+*?.-]/g;
 
-const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "RNSVGRadialGradient", validAttributes: { name: true, opacity: true, matrix: true, mask: true, markerStart: true, markerMid: true, markerEnd: true, clipPath: true, clipRule: true, responsible: true, display: true, pointerEvents: true, fx: true, fy: true, cx: true, cy: true, rx: true, ry: true, gradient: true, gradientUnits: true, gradientTransform: true } };
-
-export default module_65.get("RNSVGRadialGradient", () => obj);
-export { __INTERNAL_VIEW_CONFIG };
+export default function(str) {
+  if (typeof str !== "string") {
+    const _TypeError = TypeError;
+    const self = this;
+    const self2 = this;
+    const typeError = new TypeError("Expected a string");
+    throw typeError;
+  } else {
+    return str.replace(re0, "\\$&");
+  }
+};

@@ -1,11 +1,11 @@
-// Module ID: 7803
-// Function ID: 7804
+// Module ID: 7938
+// Function ID: 7939
 // Name: react-native
-// Dependencies: [7371, 2]
+// Dependencies: [7365, 2]
 // Exports: default
 
-// Module 7803 (react-native)
-import react_nativeDefault from "react-native" /* 7371 */;
+// Module 7938 (react-native)
+import react_nativeDefault from "react-native" /* 7365 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/native_permissions/mobile/openPrivacySettings.native.tsx");

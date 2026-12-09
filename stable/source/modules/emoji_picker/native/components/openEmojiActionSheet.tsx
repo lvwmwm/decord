@@ -1,19 +1,17 @@
-// Module ID: 11323
-// Function ID: 11324
+// Module ID: 9813
+// Function ID: 9814
 // Name: openEmojiActionSheet
-// Dependencies: [1389, 1412, 2018, 5127, 11324, 2119, 2]
+// Dependencies: [1391, 1414, 9814, 2]
 // Exports: openEmojiActionSheet
 
-// Module 11323 (openEmojiActionSheet)
-import EmojiConstants from "EmojiConstants" /* 1389 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1412 */;
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2018 */;
-import asyncRequire from "asyncRequire" /* 2119 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
+// Module 9813 (openEmojiActionSheet)
+import EmojiConstants from "EmojiConstants" /* 1391 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import showEmojiActionSheetDefault from "showEmojiActionSheet" /* 9814 */;
 import size from "module_2" /* 2 */;
 
 const EMOJI_URL_BASE_SIZE = EmojiConstants.EMOJI_URL_BASE_SIZE;
-let result = size.fileFinishedImporting("modules/emoji_picker/native/components/openEmojiActionSheet.tsx");
+const result = size.fileFinishedImporting("modules/emoji_picker/native/components/openEmojiActionSheet.tsx");
 
 export function openEmojiActionSheet(uniqueName) {
   let url;
@@ -29,18 +27,14 @@ export function openEmojiActionSheet(uniqueName) {
         obj = { surrogate: uniqueName.surrogates, content: ":" + name + ":" };
         const obj4 = { surrogate: uniqueName.surrogates, content: ":" + name + ":" };
       }
-      const obj5 = KeyboardManagerUtils;
-      const result = obj5.dismissGlobalKeyboard();
-      const obj6 = ActionSheetActionCreatorsDefault;
-      const obj7 = { emojiNode: obj };
-      obj6.openLazy(asyncRequire(11324, dependencyMap.paths), "MessageEmojiActionSheet", obj7, "stack");
+      showEmojiActionSheetDefault(obj);
     }
     obj = { id: uniqueName.id, alt: name, src: url };
     if (null != uniqueName.id) {
-      const obj10 = { id: null, animated: null, size: EMOJI_URL_BASE_SIZE };
+      const obj6 = { id: null, animated: null, size: EMOJI_URL_BASE_SIZE };
       ({ id: obj3.id, animated: obj3.animated } = uniqueName);
       const obj2 = AvatarUtilsDefault;
-      url = obj2.getEmojiURL(obj10);
+      url = obj2.getEmojiURL(obj6);
     } else {
       url = uniqueName.url;
     }

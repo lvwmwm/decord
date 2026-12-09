@@ -1,20 +1,20 @@
-// Module ID: 17722
-// Function ID: 17723
+// Module ID: 17988
+// Function ID: 17989
 // Name: AccountLinkBanner
-// Dependencies: [19, 17, 1386, 4759, 21, 575, 7526, 5643, 5517, 4913, 563, 7520, 7539, 7047, 7030, 7151, 1186, 5504, 1112, 5511, 9877, 2]
+// Dependencies: [19, 17, 1388, 4947, 21, 575, 7577, 6182, 5705, 5101, 563, 6437, 6438, 6203, 6210, 7305, 1187, 5692, 1112, 5699, 11731, 2]
 // Exports: getScaledAccountLinkBannerHeight
 
-// Module 17722 (AccountLinkBanner)
+// Module 17988 (AccountLinkBanner)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4759 */;
-import ButtonConstants from "ButtonConstants" /* 5517 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5643 */;
-import GameIcon from "GameIcon" /* 7526 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4947 */;
+import ButtonConstants from "ButtonConstants" /* 5705 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 6182 */;
+import GameIcon from "GameIcon" /* 7577 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1386 */;
+import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -77,7 +77,7 @@ function AccountLinkLargeBanner(arg0) {
     const obj9 = { style: tmp.ellipsisDot };
     items3[2] = closure_6(View, obj9);
     items2[1] = closure_7(View, obj6);
-    const obj10 = { user: stateFromStores, size: require("native").AvatarSizes.LARGE_48, guildId: "Array" };
+    const obj10 = { user: stateFromStores, size: require("native").AvatarSizes.LARGE_48, guildId: "t" };
     const Avatar = tmp2(tmp3[16]).Avatar;
     items2[2] = closure_6(Avatar, obj10);
     items1[1] = closure_7(View, obj4);

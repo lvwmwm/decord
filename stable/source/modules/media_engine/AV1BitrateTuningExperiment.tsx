@@ -1,10 +1,10 @@
-// Module ID: 5806
-// Function ID: 5807
+// Module ID: 6051
+// Function ID: 6052
 // Name: AV1BitrateTuningExperiment
-// Dependencies: [1450, 2]
+// Dependencies: [1452, 2]
 
-// Module 5806 (AV1BitrateTuningExperiment)
-import ApexExperiment from "ApexExperiment" /* 1450 */;
+// Module 6051 (AV1BitrateTuningExperiment)
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

@@ -1,15 +1,15 @@
-// Module ID: 6495
-// Function ID: 6496
+// Module ID: 7023
+// Function ID: 7024
 // Name: VoicePanelStore
-// Dependencies: [1257, 1262, 2]
+// Dependencies: [1259, 1264, 2]
 
-// Module 6495 (VoicePanelStore)
-import module_1257 from "module_1257" /* 1257 */;
+// Module 7023 (VoicePanelStore)
+import module_1259 from "module_1259" /* 1259 */;
 import size from "module_2" /* 2 */;
 
 let set, set2;
 
-const withEqualityFn = module_1257.createWithEqualityFn((arg0, arg1) => {
+const withEqualityFn = module_1259.createWithEqualityFn((arg0, arg1) => {
   let set1;
   let closure_0 = arg0;
   let closure_1 = arg1;

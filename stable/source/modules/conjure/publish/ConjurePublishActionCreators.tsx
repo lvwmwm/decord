@@ -1,21 +1,21 @@
-// Module ID: 12313
-// Function ID: 12314
+// Module ID: 11541
+// Function ID: 11542
 // Name: ConjurePublishActionCreators
-// Dependencies: [5, 1386, 6621, 6980, 1071, 6986, 1284, 6933, 572, 6954, 10341, 6996, 12314, 2]
+// Dependencies: [5, 1388, 6992, 7764, 1071, 7772, 1286, 7725, 572, 6192, 11542, 7783, 11544, 2]
 // Exports: refreshPreviewApplication, refreshPublishedProject, trackPublishFailed, unpublishLiveApp
 
-// Module 12313 (ConjurePublishActionCreators)
+// Module 11541 (ConjurePublishActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 6933 */;
-import ConjureAnalytics from "ConjureAnalytics" /* 6986 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 6996 */;
-import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 10341 */;
-import conjureLiveRelaunch from "conjureLiveRelaunch" /* 12314 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7725 */;
+import ConjureAnalytics from "ConjureAnalytics" /* 7772 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7783 */;
+import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 11542 */;
+import conjureLiveRelaunch from "conjureLiveRelaunch" /* 11544 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserStore from "UserStore" /* 1386 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6621 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 6980 */;
+import UserStore from "UserStore" /* 1388 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6992 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7764 */;
 import size from "module_2" /* 2 */;
 
 let also_remove_preview_bot, c4, closure_4, delete_channels;
@@ -43,7 +43,7 @@ let obj = function _unpublishProject() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -63,7 +63,7 @@ let obj = function _unpublishProject() {
               ({ guildId: c1, alsoRemovePreviewBot: c2, deleteChannels: c3 } = closure_1);
               c6 = 1;
               c7 = 1;
-              return { value: "Path", done: true };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c6) {
             if (arg0 === 1) {
@@ -123,7 +123,9 @@ let obj = function _unpublishProject() {
 obj = function _unpublishLiveApp() {
   obj = _asyncToGenerator(async (arg0, value) => {
     let closure_2;
+    let obj9;
     let promise2;
+    let tmp11;
     let closure_0 = arg0;
     if (c4 === 2) {
       c4 = 3;
@@ -135,7 +137,7 @@ obj = function _unpublishLiveApp() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -187,9 +189,17 @@ obj = function _unpublishLiveApp() {
           } else {
             tmp = closure_130_6.getPublishStatus(id);
             if (null != tmp) {
-              const obj8 = { type: "CONJURE_PROJECT_PUBLISH_STATUS_UPDATE", projectId: id, publishState: "not_live", surface: tmp.surface, previewAppChannels: tmp.previewAppChannels, previewDevicePermissions: tmp.previewDevicePermissions };
-              obj = closure_130_1(closure_130_2[8]);
-              obj.dispatch(obj8);
+              const obj8 = { type: "CONJURE_PROJECT_PUBLISH_STATUS_UPDATE", projectId: id, publishState: "not_live", surface: tmp.surface, previewAppChannels: tmp.previewAppChannels, previewDevicePermissions: tmp.previewDevicePermissions, views: tmp11 };
+              tmp11 = null;
+              const dispatch = closure_130_1(closure_130_2[8]).dispatch;
+              const tmp41 = closure_130_1(closure_130_2[8]);
+              if (null != tmp.views) {
+                obj = { mounts: obj9, placed: false, missingViews: [] };
+                const merged = Object.assign(tmp.views);
+                obj9 = { activity: null, voiceChannel: null, appChannels: [] };
+                tmp11 = obj;
+              }
+              dispatch(obj8);
             }
             const currentUser = closure_130_4.getCurrentUser();
             id1 = undefined;
@@ -207,9 +217,9 @@ obj = function _unpublishLiveApp() {
             return { value: true, done: true };
           }
         }
-      } catch (tmp29) {
+      } catch (tmp26) {
         c4 = 3;
-        throw tmp29;
+        throw tmp26;
       }
     }
   });
@@ -233,7 +243,7 @@ obj = function _refreshPublishedProject() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -271,7 +281,7 @@ obj = function _refreshPublishedProject() {
             obj8 = undefined;
             c4 = 1;
             c5 = 1;
-            return { value: "Path", done: true };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === c4) {
           if (arg0 === 1) {
@@ -371,7 +381,7 @@ obj = function _refreshPublishedProject() {
             return obj;
           }
           c5 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } catch (tmp53) {
         c5 = 3;
@@ -400,7 +410,7 @@ obj = function _refreshPublishedApplication() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -442,7 +452,7 @@ obj = function _refreshPublishedApplication() {
               closure_132_14(applicationId, closure_1, closure_2);
             }
             c6 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } catch (tmp15) {
           c6 = 3;

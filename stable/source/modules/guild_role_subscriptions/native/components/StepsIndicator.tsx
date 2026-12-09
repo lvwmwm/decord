@@ -1,27 +1,27 @@
-// Module ID: 20060
-// Function ID: 20061
+// Module ID: 20385
+// Function ID: 20386
 // Name: StepsIndicator
-// Dependencies: [19, 17, 4914, 21, 4913, 575, 1653, 5123, 5504, 504, 2]
+// Dependencies: [19, 17, 5102, 21, 5101, 575, 1655, 5311, 5692, 504, 2]
 // Exports: default
 
-// Module 20060 (StepsIndicator)
+// Module 20385 (StepsIndicator)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1653 from "module_1653" /* 1653 */;
+import _mod1655 from "module_1655" /* 1655 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 4914 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import AccessibilityStore from "AccessibilityStore" /* 5102 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
-const _modDef1653 = _mod1653;
+const _modDef1655 = _mod1655;
 let set;
 
 let obj2;
 let obj3;
 let tmp2;
-const timing_timing = tmp2(5123);
-const Text_Text = tmp2(5504);
+const timing_timing = tmp2(5311);
+const Text_Text = tmp2(5692);
 function StepNode(isCurrent) {
   let isDone;
   let label;
@@ -39,8 +39,8 @@ function StepNode(isCurrent) {
   let tmp2 = require;
   let tmp3 = dependencyMap;
   let num = 0;
-  const useSharedValue = _mod1653.useSharedValue;
-  _mod1653;
+  const useSharedValue = _mod1655.useSharedValue;
+  _mod1655;
   if (isCurrent) {
     num = 1;
   }
@@ -50,13 +50,13 @@ function StepNode(isCurrent) {
     num2 = 0;
   }
   let items = [closure_8, , , , , ];
-  const useAnimatedStyle = _mod1653.useAnimatedStyle;
-  _mod1653;
-  items[1] = _mod1653.interpolate;
+  const useAnimatedStyle = _mod1655.useAnimatedStyle;
+  _mod1655;
+  items[1] = _mod1655.interpolate;
   items[2] = sharedValue;
   items[3] = timing_timing.withTiming;
   items[4] = num2;
-  items[5] = _mod1653.Easing;
+  items[5] = _mod1655.Easing;
   let c0;
   let c1;
   let c2;
@@ -98,7 +98,7 @@ function StepNode(isCurrent) {
       filledNode = tmp.emptyNode;
     }
     const items3 = [tmp.node, animatedStyle, filledNode];
-    View = _modDef1653.View;
+    View = _modDef1655.View;
     if (isCurrent) {
       let obj2 = { variant: "body-xs/semibold", color: "interactive-text-active", children: label };
       isCurrent = tmp15(Text_Text.Text, obj2);

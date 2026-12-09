@@ -1,16 +1,16 @@
-// Module ID: 15890
-// Function ID: 15891
+// Module ID: 16164
+// Function ID: 16165
 // Name: HexagonCampaignDaysLeftBadge
-// Dependencies: [19, 21, 15891, 7061, 1112, 4597, 5622, 2]
+// Dependencies: [19, 21, 16165, 6217, 1112, 4702, 5810, 2]
 // Exports: default
 
-// Module 15890 (HexagonCampaignDaysLeftBadge)
+// Module 16164 (HexagonCampaignDaysLeftBadge)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1112 */;
-import _modDef4597 from "module_4597" /* 4597 */;
-import ClockIcon from "ClockIcon" /* 5622 */;
-import Badge_Badge from "Badge/Badge" /* 7061 */;
-import useHexagonCampaignDaysLeft from "useHexagonCampaignDaysLeft" /* 15891 */;
+import _modDef4702 from "module_4702" /* 4702 */;
+import ClockIcon from "ClockIcon" /* 5810 */;
+import Badge_Badge from "Badge/Badge" /* 6217 */;
+import useHexagonCampaignDaysLeft from "useHexagonCampaignDaysLeft" /* 16165 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -26,7 +26,7 @@ export default function HexagonCampaignDaysLeftBadge(variant) {
   }
   const obj = useHexagonCampaignDaysLeft;
   const hexagonCampaignDaysLeft = obj.useHexagonCampaignDaysLeft(perk);
-  const obj3 = { text: intl.formatToPlainString(_modDef4597["noGK/D"], { days: hexagonCampaignDaysLeft }) };
+  const obj3 = { text: intl.formatToPlainString(_modDef4702["noGK/D"], { days: hexagonCampaignDaysLeft }) };
   const Badge = Badge_Badge.Badge;
   intl = intl2.intl;
   return <Badge type={obj3} variant={str} icon={ClockIcon.ClockIcon} />;

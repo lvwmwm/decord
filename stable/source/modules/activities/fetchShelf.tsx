@@ -1,15 +1,15 @@
-// Module ID: 10670
-// Function ID: 10671
+// Module ID: 10099
+// Function ID: 10100
 // Name: fetchShelf
-// Dependencies: [5, 2164, 2142, 4761, 1071, 1254, 572, 6432, 1263, 2]
+// Dependencies: [5, 2166, 2144, 4949, 1071, 1256, 572, 6193, 1265, 2]
 // Exports: fetchShelf
 
-// Module 10670 (fetchShelf)
+// Module 10099 (fetchShelf)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2164 */;
-import ApplicationRecord from "ApplicationRecord" /* 2142 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4761 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import ApplicationRecord from "ApplicationRecord" /* 2144 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
 import size from "module_2" /* 2 */;
 
 let c8, c9, closure_4;
@@ -41,7 +41,7 @@ let obj = function _fetchShelf() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       let c7;
@@ -87,7 +87,7 @@ let obj = function _fetchShelf() {
             assets = undefined;
             c8 = 1;
             c9 = 1;
-            return { value: "Path", done: true };
+            return { value: "formatToPlainString", done: true };
           }
         } else {
           if (1 === c8) {

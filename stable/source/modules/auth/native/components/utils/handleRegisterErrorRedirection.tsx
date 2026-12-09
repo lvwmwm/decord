@@ -1,16 +1,16 @@
-// Module ID: 17513
-// Function ID: 17514
+// Module ID: 17779
+// Function ID: 17780
 // Name: handleRegisterErrorRedirection
-// Dependencies: [17463, 1071, 1091, 7385, 17461, 17471, 2]
+// Dependencies: [17729, 1071, 1091, 7379, 17727, 17737, 2]
 // Exports: default
 
-// Module 17513 (handleRegisterErrorRedirection)
+// Module 17779 (handleRegisterErrorRedirection)
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import getErrorDefault from "getError" /* 7385 */;
-import RegistrationStepsUtils from "RegistrationStepsUtils" /* 17461 */;
-import RegistrationUtils from "RegistrationUtils" /* 17471 */;
-import RegistrationConstants from "RegistrationConstants" /* 17463 */;
+import getErrorDefault from "getError" /* 7379 */;
+import RegistrationStepsUtils from "RegistrationStepsUtils" /* 17727 */;
+import RegistrationUtils from "RegistrationUtils" /* 17737 */;
+import RegistrationConstants from "RegistrationConstants" /* 17729 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -18,7 +18,7 @@ let closure_4;
 let hasOwnProperty;
 function getRedirectStepForErrorKey(arg0) {
   if ("email" !== arg0) {
-    if ("phoneToken" !== arg0) {
+    if ("phone_token" !== arg0) {
       if ("global_name" === arg0) {
         return ConstantsIOS.AuthStates.REGISTER_DISPLAY_NAME;
       } else {
@@ -35,10 +35,10 @@ function getRedirectStepForErrorKey(arg0) {
 }
 ({ RegisterTransitionSteps: c3, RegistrationTransitionActionTypes: closure_4, authStateToRegisterTransitionStep: hasOwnProperty } = RegistrationConstants);
 const AbortCodes = Constants.AbortCodes;
-let closure_7 = { [ConstantsIOS.AuthStates.REGISTER_IDENTITY]: ["email", "phoneToken"], [ConstantsIOS.AuthStates.REGISTER_DISPLAY_NAME]: ["global_name"], [ConstantsIOS.AuthStates.REGISTER_ACCOUNT_INFORMATION]: ["username", "password"] };
+let closure_7 = { [ConstantsIOS.AuthStates.REGISTER_IDENTITY]: ["email", "phone_token"], [ConstantsIOS.AuthStates.REGISTER_DISPLAY_NAME]: ["global_name"], [ConstantsIOS.AuthStates.REGISTER_ACCOUNT_INFORMATION]: ["username", "password"] };
 const result = size.fileFinishedImporting("modules/auth/native/components/utils/handleRegisterErrorRedirection.tsx");
 
-export default function handleRegisterErrorRedirection(navigate, fn, code, step) {
+export default function handleRegisterErrorRedirection(popTo, fn, code, step) {
   let items2;
   if (null == getErrorDefault("date_of_birth", code)) {
     const _Number = Number;
@@ -63,7 +63,7 @@ export default function handleRegisterErrorRedirection(navigate, fn, code, step)
               let obj3 = RegistrationUtils;
               items1[1] = obj3.getCommonErrorDetails(code.error_code);
               let tmp25 = fn(obj2);
-              let navigateResult = navigate.navigate(tmp18);
+              let popToResult = popTo.popTo(tmp18);
               obj.return();
               obj8.return();
             }
@@ -84,5 +84,5 @@ export default function handleRegisterErrorRedirection(navigate, fn, code, step)
   }
   const obj6 = { step: constants.AGE_GATE_UNDERAGE, actionType: constants2.VIEWED };
   fn(obj6);
-  navigate.push(ConstantsIOS.AuthStates.AGE_GATE_UNDERAGE, { fromRegister: true, disableSwipe: true });
+  popTo.push(ConstantsIOS.AuthStates.AGE_GATE_UNDERAGE, { fromRegister: true, disableSwipe: true });
 };

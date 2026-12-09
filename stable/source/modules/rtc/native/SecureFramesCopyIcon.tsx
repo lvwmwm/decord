@@ -1,13 +1,13 @@
-// Module ID: 9733
-// Function ID: 9734
+// Module ID: 8764
+// Function ID: 8765
 // Name: SecureFramesCopyIcon
-// Dependencies: [19, 21, 5594, 7545, 7591, 5613, 1112, 2]
+// Dependencies: [19, 21, 5782, 7596, 8002, 5801, 1112, 2]
 // Exports: default
 
-// Module 9733 (SecureFramesCopyIcon)
+// Module 8764 (SecureFramesCopyIcon)
 import Fragment from "Fragment" /* 21 */;
-import ToastUtils from "ToastUtils" /* 5594 */;
-import ClipboardUtils from "ClipboardUtils" /* 7545 */;
+import ToastUtils from "ToastUtils" /* 5782 */;
+import ClipboardUtils from "ClipboardUtils" /* 7596 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

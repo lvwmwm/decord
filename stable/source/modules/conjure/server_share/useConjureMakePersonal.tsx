@@ -1,20 +1,20 @@
-// Module ID: 18315
-// Function ID: 18316
+// Module ID: 18907
+// Function ID: 18908
 // Name: useConjureMakePersonal
-// Dependencies: [5, 32, 19, 6621, 6933, 12390, 18309, 1112, 4190, 18310, 2]
+// Dependencies: [5, 32, 19, 6992, 7725, 12575, 18633, 11520, 1112, 4284, 11516, 2]
 // Exports: default
 
-// Module 18315 (useConjureMakePersonal)
-import ConjureActionCreators from "ConjureActionCreators" /* 6933 */;
-import conjureChangeRows from "conjureChangeRows" /* 18309 */;
+// Module 18907 (useConjureMakePersonal)
+import ConjureActionCreators from "ConjureActionCreators" /* 7725 */;
+import conjureChangeRows from "conjureChangeRows" /* 18633 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6621 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6992 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, c3, c4;
+let _require, c2, c3, c4;
 
 let result = size.fileFinishedImporting("modules/conjure/server_share/useConjureMakePersonal.tsx");
 
@@ -63,7 +63,7 @@ export default function useConjureMakePersonal(id) {
   callback = obj.useCallback(conjureRemoveTarget(function*(arg0, value) {
     let closure_0;
     let integrationStatus;
-    let obj8;
+    let obj10;
     if (c4 === 2) {
       c4 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
@@ -74,10 +74,9 @@ export default function useConjureMakePersonal(id) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
-      let c2;
       try {
         c4 = 2;
         if (0 === c3) {
@@ -92,19 +91,23 @@ export default function useConjureMakePersonal(id) {
             id = undefined;
             tmp(true);
             closure_2(null);
-            const obj4 = { target: conjureRemoveTarget };
-            _slicedToArray(obj4);
+            const obj5 = { target: conjureRemoveTarget };
+            _slicedToArray(obj5);
+            const obj9 = id(c2[7]);
+            const result = obj9.startConjureMoveSettling(id.id);
             c2 = 1;
             c3 = 2;
             c4 = 1;
-            const obj5 = { value: obj8.makeConjureProjectPersonal(id.id), done: false };
-            obj8 = id(c2[4]);
-            return obj5;
+            const obj6 = { value: obj10.makeConjureProjectPersonal(id.id), done: false };
+            obj10 = id(c2[4]);
+            return obj6;
           }
         } else if (1 === c3) {
           c2 = 0;
-          const intl2 = id(c2[7]).intl;
-          closure_129_2(intl2.string(tmp(c2[8])["d+wTRF"]));
+          const obj4 = id(c2[7]);
+          const result1 = obj4.cancelConjureMoveSettling(closure_129_0.id);
+          const intl2 = id(c2[8]).intl;
+          closure_129_2(intl2.string(tmp(c2[9])["d+wTRF"]));
           closure_129_4(null);
           closure_129_1(false);
           c4 = 3;
@@ -115,22 +118,22 @@ export default function useConjureMakePersonal(id) {
         } else if (arg0 === 2) {
           c2 = 0;
           c4 = 3;
-          const obj6 = { value, done: true };
-          return obj6;
+          const obj7 = { value, done: true };
+          return obj7;
         } else {
           let TWYUzf;
           c2 = 0;
           closure_129_1(false);
-          tmp(c2[9])(closure_129_0, "removed");
+          tmp(c2[10])(closure_129_0, "removed");
           integrationStatus = integrationStatus.getIntegrationStatus(closure_129_0.id);
           let prop;
           if (integrationStatus != null) {
             prop = integrationStatus.owner_authorization_revoked;
           }
           id = true === prop;
-          const intl = id(c2[7]).intl;
+          const intl = id(c2[8]).intl;
           const formatToPlainString = intl.formatToPlainString;
-          const tmp14 = tmp(c2[8]);
+          const tmp14 = tmp(c2[9]);
           if (id) {
             TWYUzf = tmp14.tOu7uv;
           } else {
@@ -138,13 +141,13 @@ export default function useConjureMakePersonal(id) {
           }
           const obj = { app: closure_129_6 };
           c4 = 3;
-          const obj7 = { value: formatToPlainString(TWYUzf, obj), done: true };
-          return obj7;
+          const obj8 = { value: formatToPlainString(TWYUzf, obj), done: true };
+          return obj8;
         }
-      } catch (tmp28) {
+      } catch (tmp32) {
         if (0 === c2) {
           c4 = 3;
-          throw tmp28;
+          throw tmp32;
         } else {
           c3 = 1;
         }
@@ -152,7 +155,7 @@ export default function useConjureMakePersonal(id) {
     }
   }), items2);
   if (null != target) {
-    const tmp6Result = tmp6(12390);
+    const tmp6Result = tmp6(12575);
     result = tmp6Result.conjureRemoveAppKeptChannels(target);
   }
   return obj3;

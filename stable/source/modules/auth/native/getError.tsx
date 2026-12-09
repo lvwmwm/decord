@@ -1,10 +1,10 @@
-// Module ID: 7385
-// Function ID: 7386
+// Module ID: 7379
+// Function ID: 7380
 // Name: getError
 // Dependencies: [2]
 // Exports: default
 
-// Module 7385 (getError)
+// Module 7379 (getError)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/auth/native/getError.tsx");

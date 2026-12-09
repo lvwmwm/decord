@@ -1,10 +1,10 @@
-// Module ID: 6417
-// Function ID: 6418
+// Module ID: 6889
+// Function ID: 6890
 // Name: usePrevious
 // Dependencies: [19, 2]
 // Exports: default, useCurrentWhen, usePreviousWhen
 
-// Module 6417 (usePrevious)
+// Module 6889 (usePrevious)
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

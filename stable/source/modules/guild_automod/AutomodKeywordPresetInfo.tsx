@@ -1,12 +1,12 @@
-// Module ID: 19749
-// Function ID: 19750
+// Module ID: 20027
+// Function ID: 20028
 // Name: AutomodKeywordPresetInfo
-// Dependencies: [12404, 1112, 2]
+// Dependencies: [12589, 1112, 2]
 // Exports: getKeywordPresetInfo
 
-// Module 19749 (AutomodKeywordPresetInfo)
+// Module 20027 (AutomodKeywordPresetInfo)
 import intl7 from "intl" /* 1112 */;
-import Constants from "Constants" /* 12404 */;
+import Constants from "Constants" /* 12589 */;
 import size from "module_2" /* 2 */;
 
 const KeywordPreset = Constants.KeywordPreset;

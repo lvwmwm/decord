@@ -1,23 +1,23 @@
-// Module ID: 13851
-// Function ID: 13852
+// Module ID: 11484
+// Function ID: 11485
 // Name: GroupDMInviteManagementScreen
-// Dependencies: [5, 32, 19, 17, 7266, 11257, 1071, 21, 4913, 575, 5474, 1284, 12, 13852, 7190, 1186, 13867, 13868, 1112, 7490, 7095, 1263, 7092, 2]
+// Dependencies: [5, 32, 19, 17, 7879, 8171, 1071, 21, 5101, 575, 5662, 1286, 12, 11485, 7453, 1187, 11503, 11504, 1112, 7540, 7249, 1265, 7413, 2]
 
-// Module 13851 (GroupDMInviteManagementScreen)
+// Module 11484 (GroupDMInviteManagementScreen)
 import _modDef12 from "module_12" /* 12 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1263 */;
-import NavigatorHeader from "NavigatorHeader" /* 7095 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
+import NavigatorHeader from "NavigatorHeader" /* 7249 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import InviteRecord from "InviteRecord" /* 7266 */;
-import ChannelSettingsStore from "ChannelSettingsStore" /* 11257 */;
+import InviteRecord from "InviteRecord" /* 7879 */;
+import ChannelSettingsStore from "ChannelSettingsStore" /* 8171 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, dependencyMap, inviter;
@@ -40,7 +40,7 @@ function GroupDMInviteManagement(channelId) {
   const tmp = closure_11();
   [first, dependencyMap] = react.useState([]);
   [first1, closure_3] = react.useState(true);
-  first(5474)(() => {
+  first(5662)(() => {
     function fetchInvites() {
       return obj(...arguments);
     }
@@ -58,7 +58,7 @@ function GroupDMInviteManagement(channelId) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -102,7 +102,7 @@ function GroupDMInviteManagement(channelId) {
               c2(closure_0);
               c3(false);
               c3 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: null };
             }
           } catch (tmp12) {
             c3 = 3;
@@ -136,15 +136,15 @@ function GroupDMInviteManagement(channelId) {
   }, items);
   const callback = react.useCallback((code) => code.code, []);
   if (first1) {
-    tmp13 = jsx(channelId(7190).SceneLoadingIndicator, {});
+    tmp13 = jsx(channelId(7453).SceneLoadingIndicator, {});
   } else if (0 === first.length) {
-    const EmptyState = channelId(1186).EmptyState;
+    const EmptyState = channelId(1187).EmptyState;
     const intl = channelId(1112).intl;
     const intl2 = channelId(1112).intl;
-    tmp13 = <EmptyState lightSource={tmp5(13867)} darkSource={tmp5(13868)} title={intl.string(channelId(1112).t["+nLJkZ"])} body={intl2.string(channelId(1112).t.F53CAc)} />;
+    tmp13 = <EmptyState lightSource={tmp5(11503)} darkSource={tmp5(11504)} title={intl.string(channelId(1112).t["+nLJkZ"])} body={intl2.string(channelId(1112).t.F53CAc)} />;
   } else {
     const tmp12 = channelId;
-    tmp13 = jsx(channelId(7490).FlashList, { contentContainerStyle: tmp.listContent, data: memo, keyExtractor: callback, renderItem: tmp10 });
+    tmp13 = jsx(channelId(7540).FlashList, { contentContainerStyle: tmp.listContent, data: memo, keyExtractor: callback, renderItem: tmp10 });
   }
   return tmp13;
 }
@@ -178,7 +178,7 @@ const memoResult = react.memo(function GroupDMInviteManagementScreen(channelId) 
     obj3 = NavigatorHeader;
     return obj;
   }, items);
-  return jsx(channelId(7092).Navigator, { screens: memo, initialRouteName: constants.INSTANT_INVITES_MANAGEMENT });
+  return jsx(channelId(7413).Navigator, { screens: memo, initialRouteName: constants.INSTANT_INVITES_MANAGEMENT });
 });
 const result = size.fileFinishedImporting("modules/instant_invite/native/components/GroupDMInviteManagementScreen.tsx");
 

@@ -1,19 +1,19 @@
-// Module ID: 8220
-// Function ID: 8221
+// Module ID: 8865
+// Function ID: 8866
 // Name: useVideoControls
-// Dependencies: [32, 19, 4914, 21, 560, 1262, 8221, 4913, 504, 8222, 6417, 8223, 8218, 14424, 2]
+// Dependencies: [32, 19, 5102, 21, 560, 1264, 8866, 5101, 504, 8867, 6889, 8868, 8863, 8912, 2]
 // Exports: default, initVideoStateStore, setMuted, setPausedState, setVideoStateControls, toggleMuted, tryPauseCurrentVideo, unpauseCurrentVideoIfNeeded
 
-// Module 8220 (useVideoControls)
+// Module 8865 (useVideoControls)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 1262 */;
-import useMediaViewerSources from "useMediaViewerSources" /* 8218 */;
-import MediaPlayerMuteManager from "MediaPlayerMuteManager" /* 8221 */;
+import react_native from "react-native" /* 1264 */;
+import useMediaViewerSources from "useMediaViewerSources" /* 8863 */;
+import MediaPlayerMuteManager from "MediaPlayerMuteManager" /* 8866 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 4914 */;
+import AccessibilityStore from "AccessibilityStore" /* 5102 */;
 import module_560 from "module_560" /* 560 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -21,7 +21,7 @@ let _require, importDefault;
 
 let _slicedToArray = _slicedToArray_mod;
 const jsx = Fragment.jsx;
-const useVideoStateStore = module_560.create(() => ({ controls: "Path", paused: true }));
+const useVideoStateStore = module_560.create(() => ({ controls: "formatToPlainString", paused: true }));
 let closure_8 = createStyles.createStyles({ slider: { marginBottom: 8 } });
 let result = size.fileFinishedImporting("modules/media_viewer/native/useVideoControls.tsx");
 
@@ -82,7 +82,7 @@ export function initVideoStateStore() {
   let state;
   const obj = react_native;
   obj.batchUpdates(() => {
-    state.setState({ controls: "Path", paused: true });
+    state.setState({ controls: "formatToPlainString", paused: true });
   });
 }
 export function setMuted(isMuted) {

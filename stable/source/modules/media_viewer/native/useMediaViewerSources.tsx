@@ -1,11 +1,11 @@
-// Module ID: 8218
-// Function ID: 8219
+// Module ID: 8863
+// Function ID: 8864
 // Name: useMediaViewerSources
-// Dependencies: [5102, 2]
+// Dependencies: [5290, 2]
 // Exports: removeSpoiler, setMediaViewerSources, toggleSpoiler, updateMediaViewerSources
 
-// Module 8218 (useMediaViewerSources)
-import ZustandStore from "ZustandStore" /* 5102 */;
+// Module 8863 (useMediaViewerSources)
+import ZustandStore from "ZustandStore" /* 5290 */;
 import size from "module_2" /* 2 */;
 
 let set;

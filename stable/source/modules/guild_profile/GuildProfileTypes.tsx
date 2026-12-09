@@ -1,10 +1,10 @@
-// Module ID: 7291
-// Function ID: 7292
+// Module ID: 7072
+// Function ID: 7073
 // Name: GuildProfileTypes
-// Dependencies: [2, 7292]
+// Dependencies: [2, 7073]
 
-// Module 7291 (GuildProfileTypes)
-import GuildProfileVisibility from "GuildProfileVisibility" /* 7292 */;
+// Module 7072 (GuildProfileTypes)
+import GuildProfileVisibility from "GuildProfileVisibility" /* 7073 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_profile/GuildProfileTypes.tsx");

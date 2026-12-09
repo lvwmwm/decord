@@ -1,17 +1,17 @@
-// Module ID: 14308
-// Function ID: 14309
+// Module ID: 14570
+// Function ID: 14571
 // Name: GroupDMInvite
-// Dependencies: [4762, 4855, 1386, 8438, 8680, 10419, 1112, 14309, 1415, 5529, 2]
+// Dependencies: [4950, 5043, 1388, 5834, 12452, 14568, 1112, 14571, 1417, 5717, 2]
 // Exports: createGroupDMInvite
 
-// Module 14308 (GroupDMInvite)
+// Module 14570 (GroupDMInvite)
 import intl7 from "intl" /* 1112 */;
-import Constants from "Constants" /* 8438 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8680 */;
-import getChannelAndRecipientsFromInviteDefault from "getChannelAndRecipientsFromInvite" /* 10419 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import RelationshipStore from "RelationshipStore" /* 4855 */;
-import UserStore from "UserStore" /* 1386 */;
+import Constants from "Constants" /* 5834 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 12452 */;
+import getChannelAndRecipientsFromInviteDefault from "getChannelAndRecipientsFromInvite" /* 14568 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import RelationshipStore from "RelationshipStore" /* 5043 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const InviteTypes = Constants.InviteTypes;
@@ -72,19 +72,19 @@ export function createGroupDMInvite(invite, arg1, theme) {
   }
   let channelIconSource = null;
   if (null != channel) {
-    const tmp8Result = tmp8(14309);
+    const tmp8Result = tmp8(14571);
     channelIconSource = tmp8Result.getChannelIconSource(channel);
   }
   let uri = null;
   if (null != channelIconSource) {
-    const tmp8Result4 = tmp8(1415);
+    const tmp8Result4 = tmp8(1417);
     uri = tmp8Result4.ensureAvatarSource(channelIconSource).uri;
   }
   let channelName = null;
   if (flag) {
     channelName = null;
     if (null != channel) {
-      const tmp8Result5 = tmp8(5529);
+      const tmp8Result5 = tmp8(5717);
       channelName = tmp8Result5.computeChannelName(channel, UserStore, RelationshipStore);
     }
   }
@@ -127,7 +127,7 @@ export function createGroupDMInvite(invite, arg1, theme) {
   if (flag) {
     channelName1 = channelName;
     if (null != channel) {
-      const tmp8Result6 = tmp8(5529);
+      const tmp8Result6 = tmp8(5717);
       channelName1 = tmp8Result6.computeChannelName(channel, UserStore, RelationshipStore);
     }
   }

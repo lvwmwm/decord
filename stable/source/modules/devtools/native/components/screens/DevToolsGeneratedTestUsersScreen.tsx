@@ -1,44 +1,44 @@
-// Module ID: 17020
-// Function ID: 17021
+// Module ID: 17285
+// Function ID: 17286
 // Name: DevToolsGeneratedTestUsersScreen
-// Dependencies: [5, 32, 19, 17, 17021, 502, 21, 12357, 10138, 12471, 17022, 12472, 17024, 10948, 17026, 15063, 17028, 17030, 17032, 17034, 11345, 17036, 17038, 17040, 17042, 10376, 4913, 575, 5929, 7221, 5511, 5127, 17044, 5141, 7515, 7348, 7045, 7340, 504, 5488, 2]
+// Dependencies: [5, 32, 19, 17, 17286, 502, 21, 12476, 10138, 11367, 17287, 12664, 17289, 10435, 17291, 15149, 17293, 17295, 17297, 17299, 9842, 17301, 17303, 17305, 17307, 10514, 5101, 575, 6173, 7332, 5699, 5315, 17309, 5329, 7565, 6198, 6202, 7244, 504, 5676, 2]
 // Exports: default
 
-// Module 17020 (DevToolsGeneratedTestUsersScreen)
+// Module 17285 (DevToolsGeneratedTestUsersScreen)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 5488 */;
-import components_Button_Button from "components/Button/Button" /* 5511 */;
-import Stack_Stack from "Stack/Stack" /* 5929 */;
-import TextInput_TextInput from "TextInput/TextInput" /* 7221 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 5676 */;
+import components_Button_Button from "components/Button/Button" /* 5699 */;
+import Stack_Stack from "Stack/Stack" /* 6173 */;
+import TextInput_TextInput from "TextInput/TextInput" /* 7332 */;
+import FoodIcon from "FoodIcon" /* 9842 */;
 import ShieldIcon from "ShieldIcon" /* 10138 */;
-import SettingsIcon from "SettingsIcon" /* 10376 */;
-import SpeedometerIcon from "SpeedometerIcon" /* 10948 */;
-import FoodIcon from "FoodIcon" /* 11345 */;
-import UserIcon from "UserIcon" /* 12357 */;
-import GiftIcon from "GiftIcon" /* 12471 */;
-import PiggyBankIcon from "PiggyBankIcon" /* 12472 */;
-import SignPostIcon from "SignPostIcon" /* 15063 */;
-import AchievementsIcon from "AchievementsIcon" /* 17022 */;
-import TreehouseIcon from "TreehouseIcon" /* 17024 */;
-import CompassIcon from "CompassIcon" /* 17026 */;
-import CarIcon from "CarIcon" /* 17028 */;
-import TrainIcon from "TrainIcon" /* 17030 */;
-import TeacupIcon from "TeacupIcon" /* 17032 */;
-import InventoryIcon from "InventoryIcon" /* 17034 */;
-import BurgerIcon from "BurgerIcon" /* 17036 */;
-import MagicDoorIcon from "MagicDoorIcon" /* 17038 */;
-import PawPrintIcon from "PawPrintIcon" /* 17040 */;
-import RecordPlayerIcon from "RecordPlayerIcon" /* 17042 */;
-import GeneratedTestUserActionCreators from "GeneratedTestUserActionCreators" /* 17044 */;
+import SpeedometerIcon from "SpeedometerIcon" /* 10435 */;
+import SettingsIcon from "SettingsIcon" /* 10514 */;
+import GiftIcon from "GiftIcon" /* 11367 */;
+import UserIcon from "UserIcon" /* 12476 */;
+import PiggyBankIcon from "PiggyBankIcon" /* 12664 */;
+import SignPostIcon from "SignPostIcon" /* 15149 */;
+import AchievementsIcon from "AchievementsIcon" /* 17287 */;
+import TreehouseIcon from "TreehouseIcon" /* 17289 */;
+import CompassIcon from "CompassIcon" /* 17291 */;
+import CarIcon from "CarIcon" /* 17293 */;
+import TrainIcon from "TrainIcon" /* 17295 */;
+import TeacupIcon from "TeacupIcon" /* 17297 */;
+import InventoryIcon from "InventoryIcon" /* 17299 */;
+import BurgerIcon from "BurgerIcon" /* 17301 */;
+import MagicDoorIcon from "MagicDoorIcon" /* 17303 */;
+import PawPrintIcon from "PawPrintIcon" /* 17305 */;
+import RecordPlayerIcon from "RecordPlayerIcon" /* 17307 */;
+import GeneratedTestUserActionCreators from "GeneratedTestUserActionCreators" /* 17309 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GeneratedTestUsersStore from "GeneratedTestUsersStore" /* 17021 */;
+import GeneratedTestUsersStore from "GeneratedTestUsersStore" /* 17286 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, c4, dependencyMap, pools;
@@ -81,7 +81,7 @@ function PoolIdInput(onSubmit) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -126,7 +126,7 @@ function PoolIdInput(onSubmit) {
           closure_128_5(false);
         }
         c4 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       } catch (tmp26) {
         closure_2 = tmp26;
         if (0 === c3) {
@@ -172,9 +172,9 @@ function UserActionSheet(pool) {
     obj2.loginAsGeneratedUser(pool.id, arg0);
   }, items);
   let obj = { header: closure_10(BottomSheetTitleHeader, obj2), children: closure_10(closure_6, obj3) };
-  const BottomSheet = pool(5141).BottomSheet;
+  const BottomSheet = pool(5329).BottomSheet;
   obj2 = { title: pool.summary, subtitle: "" + usersForPool.length + " users" };
-  BottomSheetTitleHeader = pool(7515).BottomSheetTitleHeader;
+  BottomSheetTitleHeader = pool(7565).BottomSheetTitleHeader;
   obj3 = { style: { paddingHorizontal: usersForPool(575).space.PX_12 }, children: closure_10(TableRowGroup, obj5) };
   obj5 = {
     title: "Select User to Login As",
@@ -205,7 +205,7 @@ function UserActionSheet(pool) {
     })
   };
   ({ paddingHorizontal: usersForPool(575).space.PX_12 });
-  TableRowGroup = pool(7348).TableRowGroup;
+  TableRowGroup = pool(6198).TableRowGroup;
   return closure_10(BottomSheet, obj);
 }
 function PoolUsers(pool) {
@@ -226,7 +226,7 @@ function PoolUsers(pool) {
     obj.openLazy(Promise.resolve(obj2), "generated-test-users", obj3);
   }, items);
   let obj = { icon: closure_10(tmp, { size: "md", color: tmp2 }), label: summary, subLabel: "" + usersForPool.length + " users", arrow: true, onPress: callback, start, end };
-  const TableRow = pool(7045).TableRow;
+  const TableRow = pool(6202).TableRow;
   return closure_10(TableRow, obj);
 }
 ({ View: metroRequire, ScrollView: metroImportDefault } = react_native);
@@ -277,7 +277,7 @@ export default function DevToolsGeneratedTestUsersScreen() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -306,7 +306,7 @@ export default function DevToolsGeneratedTestUsersScreen() {
           return obj;
         } else {
           c2 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } catch (tmp8) {
         c2 = 3;
@@ -323,14 +323,14 @@ export default function DevToolsGeneratedTestUsersScreen() {
   }, []);
   items1[1] = obj4;
   tmp8 = closure_11;
-  Stack = stateFromStoresArray(5929).Stack;
+  Stack = stateFromStoresArray(6173).Stack;
   const items2 = [closure_10(PoolIdInput, { onSubmit: callback }), ];
   let tmp5Result = 0 === stateFromStoresArray.length;
-  const TableRowGroup = stateFromStoresArray(7348).TableRowGroup;
+  const TableRowGroup = stateFromStoresArray(6198).TableRowGroup;
   const tmp6 = closure_6;
   tmp7 = closure_7;
   if (tmp5Result) {
-    tmp5Result = tmp5(tmp2(7045).TableRow, { label: "No pools available." });
+    tmp5Result = tmp5(tmp2(6202).TableRow, { label: "No pools available." });
   }
   obj5 = { spacing: 16, children: items2 };
   const obj6 = { title: "Generated Test User Pools", hasIcons: true, children: items3 };

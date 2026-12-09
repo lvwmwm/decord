@@ -1,21 +1,21 @@
-// Module ID: 11127
-// Function ID: 11128
+// Module ID: 10695
+// Function ID: 10696
 // Name: MessageNotification
-// Dependencies: [19, 4914, 11119, 21, 4913, 11128, 504, 1186, 1112, 6341, 11157, 8382, 4922, 6429, 5646, 11158, 2119, 11165, 11169, 2]
+// Dependencies: [19, 5102, 10687, 21, 5101, 10696, 504, 1187, 1112, 6828, 10725, 8403, 5110, 6188, 6184, 10726, 2121, 10735, 10739, 2]
 
-// Module 11127 (MessageNotification)
+// Module 10695 (MessageNotification)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1112 */;
-import asyncRequire from "asyncRequire" /* 2119 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 4922 */;
-import transitionToChannel from "transitionToChannel" /* 5646 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6429 */;
-import MessageParserDefault from "MessageParser" /* 8382 */;
-import MessagePreviewTextDefault from "MessagePreviewText" /* 11128 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5110 */;
+import transitionToChannel from "transitionToChannel" /* 6184 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
+import MessageParserDefault from "MessageParser" /* 8403 */;
+import MessagePreviewTextDefault from "MessagePreviewText" /* 10696 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 4914 */;
-import InAppNotificationConstants from "InAppNotificationConstants" /* 11119 */;
-import createStyles from "createStyles" /* 4913 */;
+import AccessibilityStore from "AccessibilityStore" /* 5102 */;
+import InAppNotificationConstants from "InAppNotificationConstants" /* 10687 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -113,7 +113,7 @@ const memoResult = react.memo(function MessageNotification(notification) {
   const callback1 = guild.useCallback(() => {
     const obj = ModalActionCreatorsDefault;
     const obj2 = { channelId: channel.id };
-    return obj.pushLazy(asyncRequire(11158, dependencyMap.paths), obj2, "in-app-notification-settings-modal");
+    return obj.pushLazy(asyncRequire(10726, dependencyMap.paths), obj2, "in-app-notification-settings-modal");
   }, items3);
   const memo = guild.useMemo(() => ({ type: "message", channel, parentChannel, guild, author: nullableMessageAuthor, onDismiss: handleDismissNotification }), items4);
   const NotificationPressable = tmp11(tmp12[17]).NotificationPressable;

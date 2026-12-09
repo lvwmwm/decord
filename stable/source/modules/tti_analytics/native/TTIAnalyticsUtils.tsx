@@ -1,40 +1,40 @@
-// Module ID: 8268
-// Function ID: 8269
+// Module ID: 8308
+// Function ID: 8309
 // Name: TTIAnalyticsUtils
-// Dependencies: [32, 5, 8269, 5530, 1191, 502, 4762, 1360, 1071, 8370, 4769, 21, 4870, 5783, 1268, 1377, 3, 5090, 5089, 5096, 10, 1241, 1255, 8371, 8373, 9, 1088, 8374, 1372, 1378, 8375, 8376, 5861, 5932, 2119, 2]
+// Dependencies: [32, 5, 8309, 5718, 1192, 502, 4950, 1362, 1071, 8392, 4957, 21, 5058, 6028, 1270, 1379, 3, 5278, 5277, 5284, 10, 1243, 1257, 8393, 8395, 9, 1088, 8396, 1374, 1380, 8397, 8398, 6105, 6176, 2121, 2]
 // Exports: currentLoadId, getLastTrackedAppUiViewed2Properties, trackAppLaunchCompleted, trackAppOpened, trackAppUIViewed
 
-// Module 8268 (TTIAnalyticsUtils)
+// Module 8308 (TTIAnalyticsUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import SentryUtilsDefault from "SentryUtils" /* 1241 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import ChannelConstants from "ChannelConstants" /* 4769 */;
-import DeviceUtils from "DeviceUtils" /* 4870 */;
-import RootNavigationRef from "RootNavigationRef" /* 5090 */;
-import react_nativeDefault from "react-native" /* 5096 */;
-import getMediaPerformanceClassDefault from "getMediaPerformanceClass" /* 5783 */;
-import AcceptInviteConstants from "AcceptInviteConstants" /* 8370 */;
-import AppStartInfo2 from "AppStartInfo" /* 8371 */;
-import DidBackgroundAppNativeExperimentDefault from "DidBackgroundAppNativeExperiment" /* 8374 */;
+import SentryUtilsDefault from "SentryUtils" /* 1243 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import ChannelConstants from "ChannelConstants" /* 4957 */;
+import DeviceUtils from "DeviceUtils" /* 5058 */;
+import RootNavigationRef from "RootNavigationRef" /* 5278 */;
+import react_nativeDefault from "react-native" /* 5284 */;
+import getMediaPerformanceClassDefault from "getMediaPerformanceClass" /* 6028 */;
+import AcceptInviteConstants from "AcceptInviteConstants" /* 8392 */;
+import AppStartInfo2 from "AppStartInfo" /* 8393 */;
+import DidBackgroundAppNativeExperimentDefault from "DidBackgroundAppNativeExperiment" /* 8396 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import CacheStore from "CacheStore" /* 8269 */;
-import ExperimentStore from "ExperimentStore" /* 5530 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
+import CacheStore from "CacheStore" /* 8309 */;
+import ExperimentStore from "ExperimentStore" /* 5718 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1360 */;
-import v1 from "v1" /* 1268 */;
-import react_native from "react-native" /* 1377 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1362 */;
+import v1 from "v1" /* 1270 */;
+import react_native from "react-native" /* 1379 */;
 import size from "module_2" /* 2 */;
 
 let c6, c7, c8;
 
 let tmp;
-const NavigationRouteUtils = tmp(5089);
+const NavigationRouteUtils = tmp(5277);
 function getDeviceMetadata() {
   let obj2;
   let obj3;
@@ -144,7 +144,7 @@ let obj = function _consumeAppOpenBadgeState() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -215,7 +215,7 @@ obj = function _getLastBackgroundedAt() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -359,7 +359,7 @@ obj = function _trackAppUIViewedAsync() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -420,7 +420,7 @@ obj = function _trackAppUIViewedAsync() {
             }, 1000);
             scheduleTrackAppUiViewed2();
             c6 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } catch (tmp5) {
           c6 = 3;
@@ -449,7 +449,7 @@ obj = function _logLegacyAppUiViewed() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -509,7 +509,7 @@ obj = function _logLegacyAppUiViewed() {
           const merged2 = Object.assign(closure_0);
           track(APP_UI_VIEWED, obj8, { logEventProperties: true });
           c8 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } catch (tmp6) {
         c8 = 3;
@@ -567,7 +567,7 @@ obj = function _trackAppUIViewed() {
         let obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -755,7 +755,7 @@ obj = function _trackAppUIViewed() {
             logToDevice(obj18);
           }
           c6 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } catch (tmp89) {
         c6 = 3;
@@ -801,7 +801,7 @@ obj = function _trackAppLaunchCompletedAsync() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -842,7 +842,7 @@ obj = function _trackAppLaunchCompletedAsync() {
           obj = closure_132_1(closure_132_2[22]);
           obj.track(closure_132_11.APP_LAUNCH_COMPLETED, closure_0, { logEventProperties: true });
           c8 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } catch (tmp20) {
         c8 = 3;

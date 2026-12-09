@@ -1,19 +1,19 @@
-// Module ID: 14873
-// Function ID: 14874
+// Module ID: 14405
+// Function ID: 14406
 // Name: JoinVoiceChannelButton
-// Dependencies: [19, 17, 4845, 1071, 21, 4913, 10931, 504, 1112, 2018, 6529, 5511, 2]
+// Dependencies: [19, 17, 5033, 1071, 21, 5101, 10404, 504, 1112, 2020, 6855, 5699, 2]
 // Exports: default
 
-// Module 14873 (JoinVoiceChannelButton)
+// Module 14405 (JoinVoiceChannelButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2018 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6529 */;
-import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 10931 */;
+import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2020 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6855 */;
+import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 10404 */;
 import react from "react" /* 19 */;
-import PermissionStore from "PermissionStore" /* 4845 */;
-import createStyles from "createStyles" /* 4913 */;
+import PermissionStore from "PermissionStore" /* 5033 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;

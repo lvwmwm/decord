@@ -1,20 +1,20 @@
-// Module ID: 19056
-// Function ID: 19057
+// Module ID: 19343
+// Function ID: 19344
 // Name: BurstReactionAnimationContainer
-// Dependencies: [32, 19, 17, 4759, 21, 4913, 575, 4871, 5129, 5130, 572, 1653, 5123, 1706, 11617, 4746, 1186, 5496, 5504, 1112, 4974, 2]
+// Dependencies: [32, 19, 17, 4947, 21, 5101, 575, 5059, 5317, 5318, 572, 1655, 5311, 1708, 11135, 4934, 1187, 5684, 5692, 1112, 5162, 2]
 // Exports: default
 
-// Module 19056 (BurstReactionAnimationContainer)
+// Module 19343 (BurstReactionAnimationContainer)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4759 */;
-import burst_reactions_BurstReactionEffectUtils from "burst_reactions/BurstReactionEffectUtils" /* 4871 */;
-import native from "native" /* 4974 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4947 */;
+import burst_reactions_BurstReactionEffectUtils from "burst_reactions/BurstReactionEffectUtils" /* 5059 */;
+import native from "native" /* 5162 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -69,11 +69,11 @@ function BurstReactionAnimationContainerInner() {
   let tmp7 = dependencyMap;
   const tmp6 = _require;
   let items = [closure_13, first, first1, , , , ];
-  const useAnimatedStyle = require("module_1653").useAnimatedStyle;
-  const tmp8 = require("module_1653");
+  const useAnimatedStyle = require("module_1655").useAnimatedStyle;
+  const tmp8 = require("module_1655");
   items[3] = require("timing/timing").withTiming;
   items[4] = closure_12;
-  items[5] = require("module_1706").scheduleOnRN;
+  items[5] = require("module_1708").scheduleOnRN;
   items[6] = function handleComponentFinish() {
     if (false === ref.current) {
       closure_2(null);
@@ -208,8 +208,8 @@ function BurstReactionAnimationContainerInner() {
         }
     };
     items2 = [];
-    const tmp19 = first(11617);
-    items2[0] = tmp6(4746).DismissibleContent.SUPER_REACTIONS_MOBILE_FULLSCREEN_TAP_TO_DISMISS;
+    const tmp19 = first(11135);
+    items2[0] = tmp6(4934).DismissibleContent.SUPER_REACTIONS_MOBILE_FULLSCREEN_TAP_TO_DISMISS;
     tmp16 = closure_8(tmp19, obj);
   }
   return tmp16;

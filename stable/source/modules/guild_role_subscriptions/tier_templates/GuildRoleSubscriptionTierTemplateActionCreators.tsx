@@ -1,13 +1,13 @@
-// Module ID: 20076
-// Function ID: 20077
+// Module ID: 20401
+// Function ID: 20402
 // Name: GuildRoleSubscriptionTierTemplateActionCreators
-// Dependencies: [5, 1071, 572, 1284, 2]
+// Dependencies: [5, 1071, 572, 1286, 2]
 // Exports: getTemplates, stashTemplateChannels
 
-// Module 20076 (GuildRoleSubscriptionTierTemplateActionCreators)
+// Module 20401 (GuildRoleSubscriptionTierTemplateActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -28,7 +28,7 @@ let obj = function _getTemplates() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -68,7 +68,7 @@ let obj = function _getTemplates() {
               obj.dispatch(obj7);
             }
             c4 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } catch (tmp15) {
           c4 = 3;

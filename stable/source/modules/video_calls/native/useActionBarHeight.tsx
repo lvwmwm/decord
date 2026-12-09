@@ -1,17 +1,17 @@
-// Module ID: 10662
-// Function ID: 10663
+// Module ID: 10091
+// Function ID: 10092
 // Name: useActionBarHeight
-// Dependencies: [2131, 1071, 5142, 10663, 10666, 10672, 504, 2]
+// Dependencies: [2133, 1071, 5330, 10092, 10095, 10101, 504, 2]
 // Exports: default
 
-// Module 10662 (useActionBarHeight)
+// Module 10091 (useActionBarHeight)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 5142 */;
-import CallBarAction from "CallBarAction" /* 10663 */;
-import useIsFiveButtonLayout from "useIsFiveButtonLayout" /* 10666 */;
-import useCanSpeakInChannelDefault from "useCanSpeakInChannel" /* 10672 */;
-import MediaEngineStore from "MediaEngineStore" /* 2131 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 5330 */;
+import CallBarAction from "CallBarAction" /* 10092 */;
+import useIsFiveButtonLayout from "useIsFiveButtonLayout" /* 10095 */;
+import useCanSpeakInChannelDefault from "useCanSpeakInChannel" /* 10101 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
 import size from "module_2" /* 2 */;
 
 const InputModes = Constants.InputModes;

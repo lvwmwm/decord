@@ -1,14 +1,14 @@
-// Module ID: 16017
-// Function ID: 16018
+// Module ID: 16276
+// Function ID: 16277
 // Name: useUsernameLiveCheck
-// Dependencies: [19, 16018, 563, 12, 16019, 16020, 2]
+// Dependencies: [19, 16277, 563, 12, 16278, 16279, 2]
 // Exports: useUsernameLiveCheck
 
-// Module 16017 (useUsernameLiveCheck)
+// Module 16276 (useUsernameLiveCheck)
 import _mod12 from "module_12" /* 12 */;
-import UniqueUsernamesUtils from "UniqueUsernamesUtils" /* 16020 */;
+import UniqueUsernamesUtils from "UniqueUsernamesUtils" /* 16279 */;
 import react from "react" /* 19 */;
-import UniqueUsernamesStore from "UniqueUsernamesStore" /* 16018 */;
+import UniqueUsernamesStore from "UniqueUsernamesStore" /* 16277 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,12 +1,12 @@
-// Module ID: 10422
-// Function ID: 10423
+// Module ID: 12135
+// Function ID: 12136
 // Name: handleContentLinking
-// Dependencies: [5, 7263, 1071, 6429, 6867, 1098, 10423, 10428, 2]
+// Dependencies: [5, 5905, 1071, 6188, 7662, 1098, 11863, 12132, 2]
 // Exports: default
 
-// Module 10422 (handleContentLinking)
+// Module 12135 (handleContentLinking)
 import Constants from "Constants" /* 1071 */;
-import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 7263 */;
+import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5905 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -31,7 +31,7 @@ let obj = function _handleContentLinking() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -63,7 +63,7 @@ let obj = function _handleContentLinking() {
               isAppStartupNavigation = undefined;
               messageId = 1;
               c4 = 1;
-              return { value: "Path", done: true };
+              return { value: "formatToPlainString", done: true };
             }
           } else {
             if (1 === messageId) {
@@ -140,7 +140,7 @@ let obj = function _handleContentLinking() {
                 }
               }
               c4 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: null };
             }
             if (safe) {
               messageId = 3;

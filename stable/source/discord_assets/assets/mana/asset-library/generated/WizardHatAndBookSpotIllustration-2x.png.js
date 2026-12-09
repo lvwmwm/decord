@@ -1,8 +1,8 @@
-// Module ID: 16231
-// Function ID: 16232
+// Module ID: 16490
+// Function ID: 16491
 // Dependencies: [2]
 
-// Module 16231
+// Module 16490
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/WizardHatAndBookSpotIllustration-2x.png.js");

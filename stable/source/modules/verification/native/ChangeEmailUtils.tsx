@@ -1,14 +1,14 @@
-// Module ID: 7401
-// Function ID: 7402
+// Module ID: 7395
+// Function ID: 7396
 // Name: verification/ChangeEmailUtils
-// Dependencies: [5, 7344, 7402, 7412, 1091, 2]
+// Dependencies: [5, 7248, 7396, 7406, 1091, 2]
 // Exports: finishChangeEmailFlow, finishVerifyEmailFlow, saveEmail
 
-// Module 7401 (verification/ChangeEmailUtils)
+// Module 7395 (verification/ChangeEmailUtils)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import UserSettingsAccountActionCreatorsAll from "UserSettingsAccountActionCreators" /* 7402 */;
+import UserSettingsAccountActionCreatorsAll from "UserSettingsAccountActionCreators" /* 7396 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChangeEmailStore from "ChangeEmailStore" /* 7344 */;
+import ChangeEmailStore from "ChangeEmailStore" /* 7248 */;
 import size from "module_2" /* 2 */;
 
 let closure_3;
@@ -32,7 +32,7 @@ let obj = function _saveEmail() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

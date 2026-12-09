@@ -1,11 +1,11 @@
-// Module ID: 13961
-// Function ID: 13962
+// Module ID: 9922
+// Function ID: 9923
 // Name: BadgeManagementExperiment
-// Dependencies: [1450, 2]
+// Dependencies: [1452, 2]
 // Exports: useIsBadgeManagementEnabled
 
-// Module 13961 (BadgeManagementExperiment)
-import ApexExperiment from "ApexExperiment" /* 1450 */;
+// Module 9922 (BadgeManagementExperiment)
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

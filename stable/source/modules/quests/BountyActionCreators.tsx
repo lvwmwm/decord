@@ -1,24 +1,24 @@
-// Module ID: 13755
-// Function ID: 13756
+// Module ID: 13901
+// Function ID: 13902
 // Name: BountyActionCreators
-// Dependencies: [5, 8401, 5794, 8403, 8404, 6558, 1071, 1088, 3, 572, 6565, 9970, 8402, 6350, 8255, 8424, 1284, 6561, 9968, 9969, 8400, 2]
+// Dependencies: [5, 8421, 6039, 8432, 8433, 6929, 1071, 1088, 3, 572, 6936, 9961, 8422, 5851, 6853, 8444, 1286, 6932, 9959, 9960, 8420, 2]
 // Exports: claimBountyReward, dismissAdContent, fetchBountyPreview, fetchQuestBarCreativePreview, fetchQuestHomeBounties, resetCreativePreviewDeliveryState, resetPreviewDeliveryStateLookback, setBountyVideoProgress
 
-// Module 13755 (BountyActionCreators)
+// Module 13901 (BountyActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
-import QuestConstants from "QuestConstants" /* 6558 */;
-import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 8255 */;
-import QuestDataUtils from "QuestDataUtils" /* 8400 */;
-import SessionAdGenerator from "SessionAdGenerator" /* 8424 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6853 */;
+import QuestConstants from "QuestConstants" /* 6929 */;
+import QuestDataUtils from "QuestDataUtils" /* 8420 */;
+import SessionAdGenerator from "SessionAdGenerator" /* 8444 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 8401 */;
-import NetworkStore from "NetworkStore" /* 5794 */;
-import BountyStore from "BountyStore" /* 8403 */;
-import QuestStore from "QuestStore" /* 8404 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 8421 */;
+import NetworkStore from "NetworkStore" /* 6039 */;
+import BountyStore from "BountyStore" /* 8432 */;
+import QuestStore from "QuestStore" /* 8433 */;
 import size from "module_2" /* 2 */;
 
 let bounties, closure_6, creative, creative_type, error, fetchingAdToDeliverByPlacement, map, uuid2;
@@ -43,7 +43,7 @@ let obj = function _fetchBountiesAndDispatch() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -120,7 +120,7 @@ let obj = function _fetchBountiesAndDispatch() {
               c5 = 0;
             }
             c7 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } catch (tmp18) {
           bounties = tmp18;
@@ -150,7 +150,7 @@ obj = function _fetchQuestHomeBounties() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -200,7 +200,7 @@ obj = function _fetchQuestHomeBounties() {
           return obj;
         }
         c1 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       } catch (tmp8) {
         c1 = 3;
         throw tmp8;
@@ -224,7 +224,7 @@ obj = function _fetchBountyPreview() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -277,7 +277,7 @@ obj = function _fetchBountyPreview() {
           return obj;
         }
         c2 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       } catch (tmp9) {
         c2 = 3;
         throw tmp9;
@@ -317,7 +317,7 @@ obj = function _fetchQuestBarCreativePreview() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -601,7 +601,7 @@ obj = function _claimBountyReward() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         let adMetadataSealed;
@@ -696,7 +696,7 @@ obj = function _claimBountyReward() {
             c5 = 0;
           }
           c7 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         } catch (tmp40) {
           adMetadataSealed = tmp40;
           if (0 === c5) {
@@ -730,7 +730,7 @@ obj = function _dismissAdContent() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       let c5;
@@ -813,7 +813,7 @@ obj = function _dismissAdContent() {
           c5 = 0;
         }
         c7 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       } catch (tmp40) {
         closure_4 = tmp40;
         if (0 === c5) {
@@ -842,7 +842,7 @@ obj = function _resetCreativePreviewDeliveryState() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -882,7 +882,7 @@ obj = function _resetCreativePreviewDeliveryState() {
             obj = closure_131_1(closure_131_2[9]);
             obj.dispatch(obj7);
             c5 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } catch (tmp12) {
           c5 = 3;
@@ -908,7 +908,7 @@ obj = function _resetPreviewDeliveryStateLookback() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -940,7 +940,7 @@ obj = function _resetPreviewDeliveryStateLookback() {
             obj = closure_129_1(closure_129_2[9]);
             obj.dispatch({ type: "ADS_PREVIEW_DELIVERY_STATE_LOOKBACK_RESET" });
             c3 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } catch (tmp13) {
           c3 = 3;

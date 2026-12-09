@@ -1,13 +1,13 @@
-// Module ID: 15240
-// Function ID: 15241
+// Module ID: 15488
+// Function ID: 15489
 // Name: createWaveTransition
-// Dependencies: [15238, 5123, 1653, 1706, 2]
+// Dependencies: [15486, 5311, 1655, 1708, 2]
 // Exports: createWaveTransition
 
-// Module 15240 (createWaveTransition)
-import _mod1653 from "module_1653" /* 1653 */;
-import timing_timing from "timing/timing" /* 5123 */;
-import waveTransition from "waveTransition" /* 15238 */;
+// Module 15488 (createWaveTransition)
+import _mod1655 from "module_1655" /* 1655 */;
+import timing_timing from "timing/timing" /* 5311 */;
+import waveTransition from "waveTransition" /* 15486 */;
 import size from "module_2" /* 2 */;
 
 let c1, c7, closure_1, dependencyMap, set, set2;
@@ -45,7 +45,7 @@ export function createWaveTransition(duration) {
   let DEFAULT_PASS_DURATION = duration.duration;
   if (DEFAULT_PASS_DURATION == null) {
     let tmp = obj;
-    DEFAULT_PASS_DURATION = obj(15238).DEFAULT_PASS_DURATION;
+    DEFAULT_PASS_DURATION = obj(15486).DEFAULT_PASS_DURATION;
   }
   obj = { duration: DEFAULT_PASS_DURATION, random, reducedMotion: null, respectReducedMotion, animationProgress: null, crossFadeOpacity: null, glyphCount: null, onPass: null, onStart: null, onComplete: null };
   random = duration.rng;
@@ -78,7 +78,7 @@ export function createWaveTransition(duration) {
   if (0 < glyphCountResult) {
     do {
       let tmp6 = obj;
-      let str3 = obj(15238).GLYPH_PEAK;
+      let str3 = obj(15486).GLYPH_PEAK;
       let charAt = str3.charAt;
       let tmp5Result = tmp5();
       str = `${charAt(tmp8 * obj(c1[0]).GLYPH_PEAK.length | 0)}`;
@@ -95,7 +95,7 @@ export function createWaveTransition(duration) {
     closure_8 = closure_8 + 1;
     c6 = 0;
     c5 = false;
-    obj = _mod1653;
+    obj = _mod1655;
     obj.cancelAnimation(obj.animationProgress);
     if (c5) {
       const animationProgress = tmp4.animationProgress;
@@ -133,7 +133,7 @@ export function createWaveTransition(duration) {
       closure_8 = closure_8 + 1;
       c6 = 0;
       c5 = false;
-      obj = _mod1653;
+      obj = _mod1655;
       obj.cancelAnimation(obj.animationProgress);
       if (c5) {
         const animationProgress = obj2.animationProgress;
@@ -320,9 +320,9 @@ export function createWaveTransition(duration) {
       closure_8 = closure_8 + 1;
       c6 = 0;
       c5 = false;
-      obj = _mod1653;
+      obj = _mod1655;
       obj.cancelAnimation(obj.animationProgress);
-      const obj2 = _mod1653;
+      const obj2 = _mod1655;
       obj2.cancelAnimation(obj.crossFadeOpacity);
     }
   };

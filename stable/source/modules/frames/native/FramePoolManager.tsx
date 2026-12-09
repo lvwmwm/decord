@@ -1,13 +1,13 @@
-// Module ID: 15766
-// Function ID: 15767
+// Module ID: 16020
+// Function ID: 16021
 // Name: FramePoolManager
-// Dependencies: [15767, 15769, 15768, 6953, 2]
+// Dependencies: [16021, 16023, 16022, 7749, 2]
 
-// Module 15766 (FramePoolManager)
-import leaveFrame from "leaveFrame" /* 6953 */;
-import FrameStackLevel from "FrameStackLevel" /* 15768 */;
-import FramePoolActionCreators from "FramePoolActionCreators" /* 15769 */;
-import AbstractFramePoolManager from "AbstractFramePoolManager" /* 15767 */;
+// Module 16020 (FramePoolManager)
+import leaveFrame from "leaveFrame" /* 7749 */;
+import FrameStackLevel from "FrameStackLevel" /* 16022 */;
+import FramePoolActionCreators from "FramePoolActionCreators" /* 16023 */;
+import AbstractFramePoolManager from "AbstractFramePoolManager" /* 16021 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;

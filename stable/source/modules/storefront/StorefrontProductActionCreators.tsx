@@ -1,17 +1,17 @@
-// Module ID: 8167
-// Function ID: 8168
+// Module ID: 11672
+// Function ID: 11673
 // Name: StorefrontProductActionCreators
-// Dependencies: [5, 2188, 8168, 8094, 1071, 8171, 572, 6359, 6350, 8172, 2]
+// Dependencies: [5, 2190, 11669, 6391, 1071, 11673, 572, 5861, 5851, 11670, 2]
 // Exports: maybeFetchProductsBySkuIds, maybeFetchProductsWithSkus, shouldFetchProductBySku
 
-// Module 8167 (StorefrontProductActionCreators)
+// Module 11672 (StorefrontProductActionCreators)
 import Constants from "Constants" /* 1071 */;
-import StorefrontCacheUtils from "StorefrontCacheUtils" /* 8171 */;
-import getStorefrontNativeStoreQuery from "getStorefrontNativeStoreQuery" /* 8172 */;
+import getStorefrontNativeStoreQuery from "getStorefrontNativeStoreQuery" /* 11670 */;
+import StorefrontCacheUtils from "StorefrontCacheUtils" /* 11673 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import LocaleStore from "LocaleStore" /* 2188 */;
-import StorefrontProductStore from "StorefrontProductStore" /* 8168 */;
-import StorefrontProductRecord from "StorefrontProductRecord" /* 8094 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
+import StorefrontProductStore from "StorefrontProductStore" /* 11669 */;
+import StorefrontProductRecord from "StorefrontProductRecord" /* 6391 */;
 import size from "module_2" /* 2 */;
 
 let obj = function _maybeFetchProductsWithSkus() {
@@ -86,13 +86,13 @@ let obj = function _maybeFetchProductsWithSkus() {
       dispatch(obj);
       c4 = 0;
     }
-    await "HermesInternal";
+    await "JSON";
     length = tmp;
     ({ productIds: c0, ignoreCache } = closure_0);
     if (ignoreCache === undefined) {
       ignoreCache = false;
     }
-    return "Path";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };
@@ -195,13 +195,13 @@ obj = function _maybeFetchProductsBySkuIds() {
       dispatch(obj);
       c4 = 0;
     }
-    await "HermesInternal";
+    await "JSON";
     storefrontNativeStoreQuery = tmp;
     ({ skuIds: c0, ignoreCache } = closure_0);
     if (ignoreCache === undefined) {
       ignoreCache = false;
     }
-    return "Path";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };

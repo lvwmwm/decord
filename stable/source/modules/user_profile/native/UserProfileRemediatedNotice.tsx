@@ -1,20 +1,20 @@
-// Module ID: 14645
-// Function ID: 14646
+// Module ID: 15141
+// Function ID: 15142
 // Name: UserProfileRemediatedNotice
-// Dependencies: [19, 17, 4855, 1071, 21, 4913, 575, 8197, 563, 5504, 1112, 7740, 2]
+// Dependencies: [19, 17, 5043, 1071, 21, 5101, 575, 9546, 563, 5692, 1112, 7908, 2]
 // Exports: default
 
-// Module 14645 (UserProfileRemediatedNotice)
+// Module 15141 (UserProfileRemediatedNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7740 */;
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8197 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7908 */;
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9546 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 4855 */;
+import RelationshipStore from "RelationshipStore" /* 5043 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -55,7 +55,7 @@ export default function RemediatedUserNotice(user) {
     const tmp9 = View;
     if (isBlocked) {
       const obj3 = { variant: "body-sm/semibold", color: "text-default", lineClamp: 1, children: intl.string(user(1112).t["oC/fU6"]) };
-      const Text = tmp4(5504).Text;
+      const Text = tmp4(5692).Text;
       intl = tmp4(1112).intl;
       isBlocked = closure_6(Text, obj3);
     }
@@ -63,9 +63,9 @@ export default function RemediatedUserNotice(user) {
     if (isIgnored) {
       const obj4 = { children: items3 };
       const obj5 = { variant: "body-sm/semibold", color: "text-default", lineClamp: 1, children: intl2.string(user(1112).t.HXz5An) };
-      const Text2 = tmp4(5504).Text;
+      const Text2 = tmp4(5692).Text;
       intl2 = tmp4(1112).intl;
-      items3 = [closure_6(Text2, obj5), closure_6(user(5504).Text, { variant: "body-sm/semibold", color: "text-default", accessibilityElementsHidden: true, importantForAccessibility: "no", children: "\u2022" }), ];
+      items3 = [closure_6(Text2, obj5), closure_6(user(5692).Text, { variant: "body-sm/semibold", color: "text-default", accessibilityElementsHidden: true, importantForAccessibility: "no", children: "\u2022" }), ];
       const intl3 = tmp4(1112).intl;
       const obj6 = {
         unignoreHook(children) {

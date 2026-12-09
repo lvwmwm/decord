@@ -1,18 +1,18 @@
-// Module ID: 10280
-// Function ID: 10281
+// Module ID: 14675
+// Function ID: 14676
 // Name: UserProfileApplicationWidgetCard
-// Dependencies: [19, 17, 2188, 502, 21, 4913, 575, 10281, 10282, 10331, 10332, 10333, 10334, 5519, 504, 10283, 6864, 9053, 9765, 9774, 10335, 7521, 7520, 7539, 8135, 10343, 10344, 10322, 10350, 6913, 7566, 10230, 7563, 5504, 1112, 5511, 10351, 7030, 10348, 2]
+// Dependencies: [19, 17, 2190, 502, 21, 5101, 575, 14676, 14677, 14726, 14727, 14728, 14729, 5707, 504, 14678, 7573, 8777, 8803, 8812, 14730, 7570, 6437, 6438, 6439, 13656, 14736, 14717, 14740, 5839, 7617, 14645, 7614, 5692, 1112, 5699, 14741, 6210, 10745, 2]
 // Exports: default
 
-// Module 10280 (UserProfileApplicationWidgetCard)
+// Module 14675 (UserProfileApplicationWidgetCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod10283 from "module_10283" /* 10283 */;
+import _mod14678 from "module_14678" /* 14678 */;
 import react from "react" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2188 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -85,7 +85,7 @@ export default function UserProfileApplicationWidgetCard(userId) {
   stateFromStores = obj2.useStateFromStores(items, () => token.locale);
   const items1 = [stateFromStores];
   const memo = hasAlreadyLinked.useMemo(() => {
-    const obj = _mod10283;
+    const obj = _mod14678;
     return obj.createCompactNumberFormat(stateFromStores);
   }, items1);
   const items2 = [analyticsLocations];

@@ -1,11 +1,11 @@
-// Module ID: 8364
-// Function ID: 8365
+// Module ID: 8386
+// Function ID: 8387
 // Name: maybeDispatchDevOnlyDummyFriendSuggestions
-// Dependencies: [1386, 2]
+// Dependencies: [1388, 2]
 // Exports: default
 
-// Module 8364 (maybeDispatchDevOnlyDummyFriendSuggestions)
-import UserStore from "UserStore" /* 1386 */;
+// Module 8386 (maybeDispatchDevOnlyDummyFriendSuggestions)
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/friend_suggestions/maybeDispatchDevOnlyDummyFriendSuggestions.tsx");

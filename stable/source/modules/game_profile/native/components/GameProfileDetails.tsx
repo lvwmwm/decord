@@ -1,29 +1,29 @@
-// Module ID: 9903
-// Function ID: 9904
+// Module ID: 14292
+// Function ID: 14293
 // Name: GameProfileDetails
-// Dependencies: [19, 17, 9776, 21, 8997, 9904, 7388, 9798, 9906, 9908, 9788, 4913, 575, 5592, 9910, 9911, 9809, 1112, 2117, 4735, 9912, 5504, 2]
+// Dependencies: [19, 17, 8819, 21, 8816, 13424, 7382, 8841, 14293, 14295, 8831, 5101, 575, 5780, 14297, 14298, 8852, 1112, 2119, 4923, 14299, 5692, 2]
 // Exports: default
 
-// Module 9903 (GameProfileDetails)
+// Module 14292 (GameProfileDetails)
 import nativeDefault from "native" /* 575 */;
 import intl13 from "intl" /* 1112 */;
-import Server from "Server" /* 2117 */;
-import DateUtilsAll from "DateUtils" /* 4735 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import LinkingDefault from "Linking" /* 5592 */;
-import MobilePhoneIcon from "MobilePhoneIcon" /* 7388 */;
-import PlatformType from "PlatformType" /* 8997 */;
-import ContentInventoryConstants from "ContentInventoryConstants" /* 9776 */;
-import RobloxNeutralIcon from "RobloxNeutralIcon" /* 9788 */;
-import XboxNeutralIcon from "XboxNeutralIcon" /* 9798 */;
-import SKUUtils from "SKUUtils" /* 9809 */;
-import ScreenIcon from "ScreenIcon" /* 9904 */;
-import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 9906 */;
-import NintendoSwitchNeutralIcon from "NintendoSwitchNeutralIcon" /* 9908 */;
+import Server from "Server" /* 2119 */;
+import DateUtilsAll from "DateUtils" /* 4923 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import LinkingDefault from "Linking" /* 5780 */;
+import MobilePhoneIcon from "MobilePhoneIcon" /* 7382 */;
+import PlatformType from "PlatformType" /* 8816 */;
+import ContentInventoryConstants from "ContentInventoryConstants" /* 8819 */;
+import RobloxNeutralIcon from "RobloxNeutralIcon" /* 8831 */;
+import XboxNeutralIcon from "XboxNeutralIcon" /* 8841 */;
+import SKUUtils from "SKUUtils" /* 8852 */;
+import ScreenIcon from "ScreenIcon" /* 13424 */;
+import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 14293 */;
+import NintendoSwitchNeutralIcon from "NintendoSwitchNeutralIcon" /* 14295 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let c9;

@@ -1,19 +1,19 @@
-// Module ID: 7343
-// Function ID: 7344
+// Module ID: 7247
+// Function ID: 7248
 // Name: EmailVerificationModal
-// Dependencies: [32, 19, 1386, 7344, 1071, 21, 7342, 1263, 7095, 7345, 7352, 7358, 7364, 7367, 7400, 7413, 7418, 504, 5492, 7092, 1112, 2]
+// Dependencies: [32, 19, 1388, 7248, 1071, 21, 7246, 1265, 7249, 7307, 7314, 7320, 7326, 7329, 7394, 7407, 7412, 504, 5680, 7413, 1112, 2]
 // Exports: default
 
-// Module 7343 (EmailVerificationModal)
+// Module 7247 (EmailVerificationModal)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1263 */;
-import NavigatorHeader from "NavigatorHeader" /* 7095 */;
-import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 7342 */;
-import ChangeEmailStore from "ChangeEmailStore" /* 7344 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
+import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 7246 */;
+import ChangeEmailStore from "ChangeEmailStore" /* 7248 */;
+import NavigatorHeader from "NavigatorHeader" /* 7249 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1386 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

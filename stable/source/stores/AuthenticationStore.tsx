@@ -1,7 +1,7 @@
 // Module ID: 502
 // Function ID: 503
 // Name: AuthenticationStore
-// Dependencies: [503, 1070, 1071, 1096, 3, 1097, 510, 1098, 1255, 15442, 572, 15443, 7376, 6350, 1253, 15444, 1241, 13291, 504, 11954, 2119, 15445, 8368, 2117, 2]
+// Dependencies: [503, 1070, 1071, 1096, 3, 1097, 510, 1098, 1257, 15690, 572, 15691, 7370, 5851, 1255, 15692, 1243, 13455, 504, 12046, 2121, 15693, 8390, 2119, 2]
 
 // Module 502 (AuthenticationStore)
 import LoggerDefault from "Logger" /* 3 */;
@@ -10,17 +10,17 @@ import Storage6 from "Storage" /* 510 */;
 import Dispatcher2 from "Dispatcher" /* 572 */;
 import TokenManagerAll from "TokenManager" /* 1097 */;
 import router_utils from "router_utils" /* 1098 */;
-import SentryUtilsDefault from "SentryUtils" /* 1241 */;
-import FingerprintUtils from "FingerprintUtils" /* 1253 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import Server from "Server" /* 2117 */;
-import APIErrorDefault from "APIError" /* 6350 */;
-import getAuthenticationErrorsFromAPIError from "getAuthenticationErrorsFromAPIError" /* 7376 */;
-import AuthenticationUtils from "AuthenticationUtils" /* 8368 */;
-import isStaffFromRawUserDefault from "isStaffFromRawUser" /* 13291 */;
-import fetchExperiments2 from "fetchExperiments" /* 15442 */;
-import awaitExperiments from "awaitExperiments" /* 15443 */;
-import TrackingConsentUtilsDefault from "TrackingConsentUtils" /* 15444 */;
+import SentryUtilsDefault from "SentryUtils" /* 1243 */;
+import FingerprintUtils from "FingerprintUtils" /* 1255 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import Server from "Server" /* 2119 */;
+import APIErrorDefault from "APIError" /* 5851 */;
+import getAuthenticationErrorsFromAPIError from "getAuthenticationErrorsFromAPIError" /* 7370 */;
+import AuthenticationUtils from "AuthenticationUtils" /* 8390 */;
+import isStaffFromRawUserDefault from "isStaffFromRawUser" /* 13455 */;
+import fetchExperiments2 from "fetchExperiments" /* 15690 */;
+import awaitExperiments from "awaitExperiments" /* 15691 */;
+import TrackingConsentUtilsDefault from "TrackingConsentUtils" /* 15692 */;
 import BrowserHandoffStore from "BrowserHandoffStore" /* 503 */;
 import MobileCacheSnapshotStore from "MobileCacheSnapshotStore" /* 1070 */;
 import Constants from "Constants" /* 1071 */;
@@ -38,7 +38,7 @@ let c10;
 let closure_12;
 let metroImportAll;
 let unpackModuleId;
-const f78794 = (body) => {
+const f79800 = (body) => {
   let assignments;
   let guild_experiments;
   body = body.body;
@@ -64,12 +64,12 @@ const f78794 = (body) => {
   const obj6 = awaitExperiments;
   obj6.onExperimentsLoaded();
 };
-const f78795 = () => {
+const f79801 = () => {
   c33 = null;
   const obj = Dispatcher;
   obj.dispatch({ type: "EXPERIMENTS_FETCH_FAILURE" });
 };
-const f78796 = () => {
+const f79802 = () => {
   const obj = router_utils;
   obj.transitionTo(constants.REGISTER);
 };
@@ -132,7 +132,7 @@ function fetchFingerprint(arg0) {
           fetchExperiments2;
           tmpResult4 = router_utils;
           const experiments = fetchExperiments(obj3);
-          nextPromise = experiments.then(f78794, f78795);
+          nextPromise = experiments.then(f79800, f79801);
           closure_33 = nextPromise;
         }
         return nextPromise;
@@ -202,8 +202,8 @@ function handleLogout(isSwitchingAccount) {
   c28 = "";
   let c30 = null;
   c29 = false;
-  c35 = false;
-  closure_36 = false;
+  c36 = false;
+  closure_37 = false;
   items = [];
   const tmp23 = c31;
   if (tmp23) {
@@ -245,7 +245,8 @@ let c32 = false;
 let closure_33 = null;
 let c34 = null;
 let c35 = false;
-let closure_36 = false;
+let c36 = false;
+let closure_37 = false;
 let items = [];
 let Store = get_initializedDefault.Store;
 class AuthenticationStore extends Store {
@@ -358,11 +359,14 @@ class AuthenticationStore extends Store {
   getSuspendedUserToken() {
     return c34;
   }
+  isSuspendedUserTokenExpired() {
+    return null != c34 && c35;
+  }
   getIsPasswordlessActive() {
-    return c35;
+    return c36;
   }
   attemptedPasswordLogin() {
-    return closure_36;
+    return closure_37;
   }
 }
 const prototype = AuthenticationStore.prototype;
@@ -467,7 +471,7 @@ let obj = {
         c26 = true;
         handleLogout();
         const obj4 = Dispatcher;
-        obj4.wait(f78796);
+        obj4.wait(f79802);
       } else {
         const obj3 = { user_id: Storage2.get(user_id_cache) };
         const track = AnalyticsUtilsDefault.track;
@@ -489,8 +493,8 @@ let obj = {
   },
   LOGIN: function handleLogin(arg0) {
     NONE = LoginStates.LOGGING_IN;
-    const tmp2 = closure_36 || true === tmp;
-    closure_36 = tmp2;
+    const tmp2 = closure_37 || true === tmp;
+    closure_37 = tmp2;
   },
   LOGIN_SUCCESS: function handleLoginSuccess(token) {
     NONE = LoginStates.NONE;
@@ -525,7 +529,7 @@ let obj = {
     if (tmp10) {
       items.push({ type: "sms" });
     }
-    c35 = false;
+    c36 = false;
     c34 = null;
   },
   LOGIN_FAILURE: function handleLoginFailure(error) {
@@ -643,8 +647,9 @@ let obj = {
     NONE = LoginStates.NONE;
   },
   LOGIN_SUSPENDED_USER: function handleSuspendedUserLogin(suspendedUserToken) {
-    c35 = false;
+    c36 = false;
     suspendedUserToken = suspendedUserToken.suspendedUserToken;
+    c35 = false;
     setImmediate(() => {
       const obj = router_utils;
       return obj.transitionTo(constants.ACCOUNT_STANDING);
@@ -775,7 +780,7 @@ let obj = {
     const fetchExperiments = tmp5.fetchExperiments;
     obj5 = router_utils;
     const experiments = fetchExperiments(obj3);
-    closure_33 = experiments.then(f78794, f78795);
+    closure_33 = experiments.then(f79800, f79801);
   },
   CURRENT_USER_UPDATE: function handleUserUpdate(user) {
     user = user.user;
@@ -790,7 +795,7 @@ let obj = {
     c26 = true;
     handleLogout();
     const obj = Dispatcher;
-    obj.wait(f78796);
+    obj.wait(f79802);
   },
   CLOSE_SUSPENDED_USER: function handleSuspendedUserClosed() {
     c34 = null;
@@ -801,12 +806,21 @@ let obj = {
       return obj.transitionTo(constants.DEFAULT_LOGGED_OUT);
     });
   },
+  SUSPENDED_USER_TOKEN_EXPIRED: function handleSuspendedUserTokenExpired() {
+    if (null != c34) {
+      const tmp = c35;
+      if (!tmp) {
+        c35 = true;
+      }
+    }
+    return false;
+  },
   PASSWORDLESS_FAILURE: function handlePasswordlessFailure(error) {
     error = error.error;
     c28 = "";
     c29 = false;
     let c30 = null;
-    c35 = false;
+    c36 = false;
     c5 = null;
     if (error instanceof APIErrorDefault) {
       const obj = getAuthenticationErrorsFromAPIError;
@@ -820,7 +834,7 @@ let obj = {
     }
   },
   PASSWORDLESS_START: function handlePasswordlessStart() {
-    c35 = true;
+    c36 = true;
     NONE = LoginStates.LOGGING_IN;
   }
 };

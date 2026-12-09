@@ -1,32 +1,32 @@
-// Module ID: 9091
-// Function ID: 9092
+// Module ID: 9151
+// Function ID: 9152
 // Name: SuperReactionUpsellActionSheet
-// Dependencies: [19, 17, 1386, 1071, 21, 4746, 9092, 9093, 9094, 9095, 9096, 9097, 9098, 4913, 575, 7520, 504, 2173, 9099, 10510, 12, 14206, 4882, 14207, 1112, 4871, 1186, 5127, 2]
+// Dependencies: [19, 17, 1388, 1071, 21, 4934, 9152, 9153, 9154, 9155, 9156, 9157, 9158, 5101, 575, 6437, 504, 2175, 9159, 9754, 12, 14123, 5070, 14124, 1112, 5059, 1187, 5315, 2]
 // Exports: default
 
-// Module 9091 (SuperReactionUpsellActionSheet)
+// Module 9151 (SuperReactionUpsellActionSheet)
 import _modDef12 from "module_12" /* 12 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import native from "native" /* 1186 */;
-import dismissible_content from "dismissible_content" /* 4746 */;
-import _mod4882 from "module_4882" /* 4882 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import AssetRegistry from "AssetRegistry" /* 9092 */;
-import AssetRegistry2 from "AssetRegistry" /* 9093 */;
-import AssetRegistry3 from "AssetRegistry" /* 9094 */;
-import AssetRegistry4 from "AssetRegistry" /* 9095 */;
-import AssetRegistry5 from "AssetRegistry" /* 9096 */;
-import AssetRegistry6 from "AssetRegistry" /* 9097 */;
-import AssetRegistry7 from "AssetRegistry" /* 9098 */;
-import openPremiumModalDefault from "openPremiumModal" /* 9099 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10510 */;
-import SuperReactionLocalImageAnimationDefault from "SuperReactionLocalImageAnimation" /* 14206 */;
+import native from "native" /* 1187 */;
+import dismissible_content from "dismissible_content" /* 4934 */;
+import AssetRegistry from "AssetRegistry" /* 5070 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+import AssetRegistry2 from "AssetRegistry" /* 9152 */;
+import AssetRegistry3 from "AssetRegistry" /* 9153 */;
+import AssetRegistry4 from "AssetRegistry" /* 9154 */;
+import AssetRegistry5 from "AssetRegistry" /* 9155 */;
+import AssetRegistry6 from "AssetRegistry" /* 9156 */;
+import AssetRegistry7 from "AssetRegistry" /* 9157 */;
+import AssetRegistry8 from "AssetRegistry" /* 9158 */;
+import openPremiumModalDefault from "openPremiumModal" /* 9159 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 9754 */;
+import SuperReactionLocalImageAnimationDefault from "SuperReactionLocalImageAnimation" /* 14123 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserStore from "UserStore" /* 1386 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import UserStore from "UserStore" /* 1388 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -40,7 +40,7 @@ let size;
 const AnalyticsPages = Constants.AnalyticsPages;
 const jsx = Fragment.jsx;
 const dismissibleContent = dismissible_content.DismissibleContent.SUPER_REACTIONS_COACHMARK_MOBILE;
-let items = [AssetRegistry, AssetRegistry2, AssetRegistry3, AssetRegistry4, AssetRegistry2, AssetRegistry5, AssetRegistry6, AssetRegistry7];
+let items = [AssetRegistry2, AssetRegistry3, AssetRegistry4, AssetRegistry5, AssetRegistry3, AssetRegistry6, AssetRegistry7, AssetRegistry8];
 let createStyles = createStyles_mod;
 let obj = { fill: obj2, nitroIcon: size, description: { paddingHorizontal: 16 } };
 obj2 = { flex: 1, alignItems: "center", justifyContent: "center", top: -150 };

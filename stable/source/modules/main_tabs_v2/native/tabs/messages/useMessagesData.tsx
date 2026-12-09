@@ -1,16 +1,16 @@
-// Module ID: 17578
-// Function ID: 17579
+// Module ID: 17844
+// Function ID: 17845
 // Name: useMessagesData
-// Dependencies: [32, 19, 6394, 502, 4855, 6842, 504, 17579, 4738, 2]
+// Dependencies: [32, 19, 5907, 502, 5043, 7636, 504, 17845, 4926, 2]
 // Exports: default
 
-// Module 17578 (useMessagesData)
+// Module 17844 (useMessagesData)
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 6394 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5907 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RelationshipStore from "RelationshipStore" /* 4855 */;
-import PrivateChannelSortStore from "PrivateChannelSortStore" /* 6842 */;
+import RelationshipStore from "RelationshipStore" /* 5043 */;
+import PrivateChannelSortStore from "PrivateChannelSortStore" /* 7636 */;
 import size from "module_2" /* 2 */;
 
 let _slicedToArray = _slicedToArray_mod;

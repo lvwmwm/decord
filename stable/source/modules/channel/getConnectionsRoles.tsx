@@ -1,12 +1,12 @@
-// Module ID: 7070
-// Function ID: 7071
+// Module ID: 6430
+// Function ID: 6431
 // Name: getConnectionsRoles
-// Dependencies: [4819, 4784, 1071, 1083, 2]
+// Dependencies: [5007, 4972, 1071, 1083, 2]
 // Exports: default
 
-// Module 7070 (getConnectionsRoles)
-import GuildRoleStore from "GuildRoleStore" /* 4819 */;
-import GuildStore from "GuildStore" /* 4784 */;
+// Module 6430 (getConnectionsRoles)
+import GuildRoleStore from "GuildRoleStore" /* 5007 */;
+import GuildStore from "GuildStore" /* 4972 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;

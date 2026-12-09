@@ -1,17 +1,17 @@
-// Module ID: 15710
-// Function ID: 15711
+// Module ID: 15963
+// Function ID: 15964
 // Name: invites
-// Dependencies: [5, 4761, 4762, 6354, 1071, 1082, 15692, 6913, 6910, 10696, 15711, 1092, 10676, 2]
+// Dependencies: [5, 4949, 4950, 5855, 1071, 1082, 15939, 5839, 7703, 10166, 15964, 1092, 10106, 2]
 
-// Module 15710 (invites)
+// Module 15963 (invites)
 import Constants2 from "Constants" /* 1071 */;
-import Constants3 from "Constants" /* 6354 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 6913 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5839 */;
+import Constants3 from "Constants" /* 5855 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4761 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
 import Constants from "Constants" /* 1082 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 15692 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 15939 */;
 import size from "module_2" /* 2 */;
 
 let connectedActivityLocation, userId;
@@ -47,7 +47,7 @@ let obj2 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         let c2;
@@ -137,7 +137,7 @@ let obj2 = {
           } else {
             c2 = 0;
             connectedActivityLocation = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } catch (tmp48) {
           if (0 === c2) {

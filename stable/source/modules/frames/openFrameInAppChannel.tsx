@@ -1,10 +1,10 @@
-// Module ID: 10692
-// Function ID: 10693
+// Module ID: 10162
+// Function ID: 10163
 // Name: openFrameInAppChannel
-// Dependencies: [5, 10693, 10694, 2]
+// Dependencies: [5, 10163, 10164, 2]
 // Exports: default
 
-// Module 10692 (openFrameInAppChannel)
+// Module 10162 (openFrameInAppChannel)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -53,9 +53,9 @@ let obj = function _openFrameInAppChannel() {
       channel = tmp5;
       const obj7 = { applicationId, channel, analyticsContext, launch };
       closure_130_1(closure_130_2[1])(obj7);
-      await "HermesInternal";
+      await "JSON";
       ({ applicationId: c0, channelId: c1, analyticsContext: c2, launch: c3 } = closure_0);
-      return "Path";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;

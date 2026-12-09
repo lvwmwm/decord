@@ -1,10 +1,10 @@
-// Module ID: 5797
-// Function ID: 5798
+// Module ID: 6042
+// Function ID: 6043
 // Name: device/DeviceState
-// Dependencies: [5, 3, 1442, 5798, 2]
+// Dependencies: [5, 3, 1444, 6043, 2]
 // Exports: getDeviceState
 
-// Module 5797 (device/DeviceState)
+// Module 6042 (device/DeviceState)
 import LoggerDefault from "Logger" /* 3 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -13,6 +13,7 @@ let c5, c6, closure_3;
 
 let obj = function _getDeviceState() {
   obj = _asyncToGenerator(async (arg0, value) => {
+    let tmp;
     let closure_0 = arg0;
     if (c6 === 2) {
       c6 = 3;
@@ -24,7 +25,7 @@ let obj = function _getDeviceState() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -49,7 +50,7 @@ let obj = function _getDeviceState() {
             fallback = obj5.fallback;
             c5 = 1;
             c6 = 1;
-            return { value: "Path", done: true };
+            return { value: "formatToPlainString", done: true };
           }
         } else {
           let DEFAULT_DEVICE_STATE;

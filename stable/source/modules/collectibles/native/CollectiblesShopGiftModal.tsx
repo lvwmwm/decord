@@ -1,31 +1,31 @@
-// Module ID: 13913
-// Function ID: 13914
+// Module ID: 11370
+// Function ID: 11371
 // Name: CollectiblesShopGiftModal
-// Dependencies: [19, 17, 8075, 1071, 1082, 21, 8921, 1378, 2185, 13914, 13912, 9608, 9246, 9612, 13915, 13918, 7092, 1112, 7095, 1186, 8186, 8142, 8070, 504, 9897, 7520, 7539, 2152, 8074, 9611, 2]
+// Dependencies: [19, 17, 6369, 1071, 1082, 21, 9325, 1380, 2187, 11371, 11369, 11372, 9326, 11374, 11640, 11643, 7413, 1112, 7249, 1187, 11664, 6446, 6196, 504, 11668, 6437, 6438, 2154, 6368, 11675, 2]
 // Exports: default
 
-// Module 13913 (CollectiblesShopGiftModal)
+// Module 11370 (CollectiblesShopGiftModal)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
 import intl2 from "intl" /* 1112 */;
-import native from "native" /* 1186 */;
-import StringUtils from "StringUtils" /* 2152 */;
-import Navigator2 from "Navigator" /* 7092 */;
-import NavigatorHeader from "NavigatorHeader" /* 7095 */;
-import NoResults from "NoResults" /* 8186 */;
-import openGiftModal from "openGiftModal" /* 13912 */;
-import CollectiblesShopCheckoutDetailsDefault from "CollectiblesShopCheckoutDetails" /* 13915 */;
-import CollectiblesShopGiftPurchaseSectionDefault from "CollectiblesShopGiftPurchaseSection" /* 13918 */;
+import native from "native" /* 1187 */;
+import StringUtils from "StringUtils" /* 2154 */;
+import NavigatorHeader from "NavigatorHeader" /* 7249 */;
+import Navigator2 from "Navigator" /* 7413 */;
+import openGiftModal from "openGiftModal" /* 11369 */;
+import CollectiblesShopCheckoutDetailsDefault from "CollectiblesShopCheckoutDetails" /* 11640 */;
+import CollectiblesShopGiftPurchaseSectionDefault from "CollectiblesShopGiftPurchaseSection" /* 11643 */;
+import NoResults from "NoResults" /* 11664 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8075 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 6369 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
 let hasOwnProperty;
 let tmp;
-const CollectiblesActionCreators = tmp(8074);
+const CollectiblesActionCreators = tmp(6368);
 function CollectiblesShopGiftModalContent(product) {
   let GOOGLE;
   let analyticsLocations;
@@ -136,13 +136,13 @@ export default function CollectiblesShopGiftModal(skuId) {
   const items = [CollectiblesCategoryStore];
   const items1 = [skuId];
   const stateFromStores = obj.useStateFromStores(items, () => CollectiblesCategoryStore.getProduct(skuId), items1);
-  const obj2 = skuId(9897);
+  const obj2 = skuId(11668);
   const obj3 = { needsCategory: false, seedCategoryStore: true, shouldFetchProduct: null == stateFromStores };
   const state = obj2.useCollectiblesShopProduct(skuId, obj3).state;
   const items2 = [];
-  const tmp7 = skuId1(7520);
+  const tmp7 = skuId1(6437);
   const arraySpreadResult = HermesBuiltin.arraySpread(items2, analyticsLocations, 0);
-  items2[arraySpreadResult] = skuId1(7539).COLLECTIBLES_MOBILE_GIFT_MODAL;
+  items2[arraySpreadResult] = skuId1(6438).COLLECTIBLES_MOBILE_GIFT_MODAL;
   const tmp6 = skuId1;
   skuId1 = undefined;
   const analyticsLocations2 = tmp7(items2).analyticsLocations;
@@ -153,13 +153,13 @@ export default function CollectiblesShopGiftModal(skuId) {
   if (null == stateFromStores) {
     tmp16Result = <CollectiblesShopGiftModalPlaceholder isError={"error" === state} onGiftModalDismiss={onGiftModalDismiss} />;
   } else {
-    const tmp3Result = tmp3(2185);
+    const tmp3Result = tmp3(2187);
     if (tmp3Result.isCollectibleGiftingSupported()) {
       const obj5 = { product: stateFromStores, analyticsLocations: analyticsLocations2, lockedRecipientUser, onGiftModalDismiss, giftingOrigin, validateRecipient: tmp10 };
       tmp16Result = tmp16(CollectiblesShopGiftModalContent, obj5);
     } else {
       const obj6 = { onDismiss: onGiftModalDismiss, title: intl.string(tmp3(1112).t["JCFN/y"]) };
-      const tmp6Result = tmp6(9611);
+      const tmp6Result = tmp6(11675);
       intl = tmp3(1112).intl;
       tmp16Result = tmp16(tmp6Result, obj6);
     }

@@ -1,8 +1,8 @@
-// Module ID: 6269
-// Function ID: 6270
+// Module ID: 6756
+// Function ID: 6757
 // Dependencies: [2]
 
-// Module 6269
+// Module 6756
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/hat/halo.png.js");

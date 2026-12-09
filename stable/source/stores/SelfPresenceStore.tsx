@@ -1,26 +1,26 @@
-// Module ID: 6920
-// Function ID: 6921
+// Module ID: 7712
+// Function ID: 7713
 // Name: SelfPresenceStore
-// Dependencies: [4761, 6896, 1230, 4762, 2158, 6645, 2162, 6921, 5651, 5656, 1071, 5652, 8121, 4738, 14772, 13527, 1343, 12, 504, 572, 2]
+// Dependencies: [4949, 7689, 1232, 4950, 2160, 6854, 2164, 7713, 6072, 5911, 1071, 6073, 6419, 4926, 14832, 11437, 1345, 12, 504, 572, 2]
 
-// Module 6920 (SelfPresenceStore)
+// Module 7712 (SelfPresenceStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import _modDef1343 from "module_1343" /* 1343 */;
-import UserSettings from "UserSettings" /* 4738 */;
-import PresenceStore2 from "PresenceStore" /* 5651 */;
-import ActivityTypes from "ActivityTypes" /* 5652 */;
-import LibraryApplicationUtils from "LibraryApplicationUtils" /* 8121 */;
-import isGuildSpaceEmbeddedActivityDefault from "isGuildSpaceEmbeddedActivity" /* 14772 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4761 */;
-import SpotifyStore from "SpotifyStore" /* 6896 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1230 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import DetectableGameStore from "DetectableGameStore" /* 2158 */;
-import IdleStore from "IdleStore" /* 6645 */;
-import LibraryApplicationStore from "LibraryApplicationStore" /* 2162 */;
-import LocalActivityStore from "LocalActivityStore" /* 6921 */;
-import SessionsStore from "SessionsStore" /* 5656 */;
+import _modDef1345 from "module_1345" /* 1345 */;
+import UserSettings from "UserSettings" /* 4926 */;
+import PresenceStore2 from "PresenceStore" /* 6072 */;
+import ActivityTypes from "ActivityTypes" /* 6073 */;
+import LibraryApplicationUtils from "LibraryApplicationUtils" /* 6419 */;
+import isGuildSpaceEmbeddedActivityDefault from "isGuildSpaceEmbeddedActivity" /* 14832 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 4949 */;
+import SpotifyStore from "SpotifyStore" /* 7689 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import DetectableGameStore from "DetectableGameStore" /* 2160 */;
+import IdleStore from "IdleStore" /* 6854 */;
+import LibraryApplicationStore from "LibraryApplicationStore" /* 2164 */;
+import LocalActivityStore from "LocalActivityStore" /* 7713 */;
+import SessionsStore from "SessionsStore" /* 5911 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -29,7 +29,7 @@ const PresenceStore = PresenceStore2;
 let IDLE;
 let closure_18;
 let tmp;
-const isListeningOnSpotifyDefault = tmp(13527);
+const isListeningOnSpotifyDefault = tmp(11437);
 function filterPlayingActivities(arg0) {
   if (0 === arg0.length) {
     return arg0;
@@ -91,14 +91,14 @@ function shouldShowActivity(type) {
           const tmp3Result5 = LibraryApplicationUtils;
           result = tmp3Result5.shouldShareApplicationActivity(first, LibraryApplicationStore);
         } else {
-          const ShowCurrentGame = tmp3(4738).ShowCurrentGame;
+          const ShowCurrentGame = tmp3(4926).ShowCurrentGame;
           result = ShowCurrentGame.getSetting();
         }
       }
       return result;
     } else {
       if (ActivityTypes.ActivityTypes.STREAMING !== type) {
-        const WATCHING = tmp3(5652).ActivityTypes.WATCHING;
+        const WATCHING = tmp3(6073).ActivityTypes.WATCHING;
       }
       let result1 = null == type.application_id;
       if (!result1) {
@@ -149,7 +149,7 @@ function handleUpdate() {
     }
     let flag = false;
     const tmp15 = importDefault;
-    if (!_modDef1343(found, found)) {
+    if (!_modDef1345(found, found)) {
       let closure_21 = filterPlayingActivities(found);
       flag = true;
     }

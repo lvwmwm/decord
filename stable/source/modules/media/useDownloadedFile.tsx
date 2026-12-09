@@ -1,12 +1,12 @@
-// Module ID: 12039
-// Function ID: 12040
+// Module ID: 12141
+// Function ID: 12142
 // Name: useDownloadedFile
-// Dependencies: [5, 32, 19, 1112, 6355, 5940, 2]
+// Dependencies: [5, 32, 19, 1112, 5856, 5846, 2]
 // Exports: getBytesLeftNotice, useDownloadedFile
 
-// Module 12039 (useDownloadedFile)
+// Module 12141 (useDownloadedFile)
 import intl2 from "intl" /* 1112 */;
-import FileSizeUtils from "FileSizeUtils" /* 6355 */;
+import FileSizeUtils from "FileSizeUtils" /* 5856 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -95,7 +95,7 @@ export function useDownloadedFile(url, arg1) {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: null };
             }
           } else {
             let c6;
@@ -201,7 +201,7 @@ export function useDownloadedFile(url, arg1) {
                   c6 = 0;
                 }
                 c9 = 3;
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: null };
               }
             } catch (tmp44) {
               let closure_7 = tmp44;

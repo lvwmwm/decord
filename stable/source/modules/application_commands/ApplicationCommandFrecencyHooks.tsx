@@ -1,13 +1,13 @@
-// Module ID: 10450
-// Function ID: 10451
+// Module ID: 10114
+// Function ID: 10115
 // Name: ApplicationCommandFrecencyHooks
-// Dependencies: [19, 10443, 1081, 4743, 504, 2]
+// Dependencies: [19, 10109, 1081, 4931, 504, 2]
 // Exports: useTopCommands, useTopRealCommands
 
-// Module 10450 (ApplicationCommandFrecencyHooks)
+// Module 10114 (ApplicationCommandFrecencyHooks)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import react from "react" /* 19 */;
-import ApplicationCommandFrecencyStore_mod from "ApplicationCommandFrecencyStore" /* 10443 */;
+import ApplicationCommandFrecencyStore_mod from "ApplicationCommandFrecencyStore" /* 10109 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

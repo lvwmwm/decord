@@ -1,16 +1,16 @@
-// Module ID: 13207
-// Function ID: 13208
+// Module ID: 13358
+// Function ID: 13359
 // Name: SmartSearchResultsStore
-// Dependencies: [4855, 1386, 13205, 1454, 13208, 504, 572, 2]
+// Dependencies: [5043, 1388, 13356, 1456, 13359, 504, 572, 2]
 
-// Module 13207 (SmartSearchResultsStore)
+// Module 13358 (SmartSearchResultsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LRUCacheDefault from "LRUCache" /* 1454 */;
-import SmartSearchTypes from "SmartSearchTypes" /* 13208 */;
-import RelationshipStore from "RelationshipStore" /* 4855 */;
-import UserStore from "UserStore" /* 1386 */;
-import SmartSearchConstants from "SmartSearchConstants" /* 13205 */;
+import LRUCacheDefault from "LRUCache" /* 1456 */;
+import SmartSearchTypes from "SmartSearchTypes" /* 13359 */;
+import RelationshipStore from "RelationshipStore" /* 5043 */;
+import UserStore from "UserStore" /* 1388 */;
+import SmartSearchConstants from "SmartSearchConstants" /* 13356 */;
 import size from "module_2" /* 2 */;
 
 let MAX_CACHED_ANSWER_GUILDS;
@@ -56,11 +56,11 @@ class SmartSearchResultsStore extends Store {
     }
     return status;
   }
-  hasAnswer(guildId, requestKey) {
-    const peekResult = closure_6.peek(guildId);
+  hasAnswer(arg0, arg1) {
+    const peekResult = closure_6.peek(arg0);
     let peekResult1;
     if (peekResult != null) {
-      peekResult1 = peekResult.peek(requestKey);
+      peekResult1 = peekResult.peek(arg1);
     }
     if (peekResult1 == null) {
       peekResult1 = null;

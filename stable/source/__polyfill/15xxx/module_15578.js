@@ -1,27 +1,28 @@
 // Module ID: 15578
 // Function ID: 15579
-// Dependencies: [15576, 15550]
+// Dependencies: [15570]
 
 // Module 15578
-import _mod15550 from "module_15550" /* 15550 */;
-import _mod15576 from "module_15576" /* 15576 */;
+import _mod15570 from "module_15570" /* 15570 */;
 
 
-export default function(arg0, arg1) {
-  let tmp3;
-  if (arguments.length < 2) {
-    const tmp7 = _mod15550[arg0];
-    let tmp8;
-    if (_mod15576(tmp7)) {
-      tmp8 = tmp7;
-    }
-    tmp3 = tmp8;
-  } else {
-    tmp3 = _mod15550[arg0];
-    const tmp = require;
-    if (tmp3) {
-      tmp3 = tmp(15550)[arg0][arg1];
-    }
+export default function(version, pre, major2, arg3, arg4) {
+  let tmp = arg4;
+  let tmp2 = arg3;
+  if (typeof major2 === "string") {
+    tmp = arg3;
+    tmp2 = major2;
   }
-  return tmp3;
+  try {
+    const tmp7 = _mod15570;
+    if (version instanceof _mod15570) {
+      version = version.version;
+    }
+    const self = this;
+    const self2 = this;
+    const tmp72 = new tmp7(version, major2);
+    return tmp72.inc(pre, tmp2, tmp).version;
+  } catch (err) {
+    return null;
+  }
 };

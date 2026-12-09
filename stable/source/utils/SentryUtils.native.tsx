@@ -1,15 +1,15 @@
-// Module ID: 1241
-// Function ID: 1242
+// Module ID: 1243
+// Function ID: 1244
 // Name: SentryUtils
-// Dependencies: [17, 3, 1242, 674, 15389, 673, 1377, 2]
+// Dependencies: [17, 3, 1244, 674, 15637, 673, 1379, 2]
 
-// Module 1241 (SentryUtils)
+// Module 1243 (SentryUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import addSentryBreadcrumbDefault from "addSentryBreadcrumb" /* 673 */;
 import _modAll674 from "module_674" /* 674 */;
-import react_nativeAll from "react-native" /* 1377 */;
-import SentryInitUtils_mod from "SentryInitUtils" /* 1242 */;
+import react_nativeAll from "react-native" /* 1379 */;
+import SentryInitUtils_mod from "SentryInitUtils" /* 1244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

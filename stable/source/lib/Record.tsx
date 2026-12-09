@@ -1,9 +1,9 @@
-// Module ID: 1406
-// Function ID: 1407
+// Module ID: 1408
+// Function ID: 1409
 // Name: Record
 // Dependencies: [2]
 
-// Module 1406 (Record)
+// Module 1408 (Record)
 import size from "module_2" /* 2 */;
 
 class Record {

@@ -1,16 +1,16 @@
-// Module ID: 13244
-// Function ID: 13245
+// Module ID: 13401
+// Function ID: 13402
 // Name: SuggestedSearchActionCreators
-// Dependencies: [5, 13204, 13205, 1071, 559, 13243, 13227, 572, 1284, 2]
+// Dependencies: [5, 13355, 13356, 1071, 559, 13400, 13384, 572, 1286, 2]
 // Exports: advanceSuggestedSearches, fetchInitialSuggestedSearches
 
-// Module 13244 (SuggestedSearchActionCreators)
+// Module 13401 (SuggestedSearchActionCreators)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SmartSearchExperiments from "SmartSearchExperiments" /* 13243 */;
+import SmartSearchExperiments from "SmartSearchExperiments" /* 13400 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SuggestedSearchStore from "SuggestedSearchStore" /* 13204 */;
-import SmartSearchConstants from "SmartSearchConstants" /* 13205 */;
+import SuggestedSearchStore from "SuggestedSearchStore" /* 13355 */;
+import SmartSearchConstants from "SmartSearchConstants" /* 13356 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -96,14 +96,14 @@ let obj = function _performSuggestedSearchesFetch() {
         const result1 = trackSuggestedSearchesReturned2(obj15);
         c7 = 0;
       }
-      await "HermesInternal";
+      await "JSON";
       contextualProperties = tmp;
       let tmp28 = closure_2;
       if (closure_2 === undefined) {
         tmp28 = null;
       }
       windowSize = tmp28;
-      return "Path";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;
@@ -124,7 +124,7 @@ obj = function _fetchInitialSuggestedSearches() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -157,7 +157,7 @@ obj = function _fetchInitialSuggestedSearches() {
           return obj;
         }
         c2 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       } catch (tmp9) {
         c2 = 3;
         throw tmp9;

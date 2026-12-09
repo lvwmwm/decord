@@ -1,16 +1,16 @@
-// Module ID: 5117
-// Function ID: 5118
+// Module ID: 5305
+// Function ID: 5306
 // Name: GuildThemePreviewStore
-// Dependencies: [502, 5118, 4757, 572, 4783, 12, 504, 2]
+// Dependencies: [502, 5306, 4945, 572, 4971, 12, 504, 2]
 
-// Module 5117 (GuildThemePreviewStore)
+// Module 5305 (GuildThemePreviewStore)
 import _mod12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import Timers from "Timers" /* 4757 */;
-import guildThemeSerialization from "guildThemeSerialization" /* 4783 */;
+import Timers from "Timers" /* 4945 */;
+import guildThemeSerialization from "guildThemeSerialization" /* 4971 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildThemePreviewConstants from "GuildThemePreviewConstants" /* 5118 */;
+import GuildThemePreviewConstants from "GuildThemePreviewConstants" /* 5306 */;
 import size from "module_2" /* 2 */;
 
 let closure_5;
@@ -141,7 +141,7 @@ let obj = {
     if (null == closure_5.guildId) {
       return false;
     } else {
-      const obj2 = { presetId: tmp, customUserThemeSettings: "Array" };
+      const obj2 = { presetId: tmp, customUserThemeSettings: "isArray" };
       const obj3 = _mod12;
       const isEqualResult = obj3.isEqual(closure_5.draft, obj2);
       let flag = !isEqualResult;
@@ -165,7 +165,7 @@ let obj = {
     if (null == closure_5.guildId) {
       return false;
     } else {
-      const obj2 = { presetId: "Array", customUserThemeSettings: obj3 };
+      const obj2 = { presetId: "t", customUserThemeSettings: obj3 };
       obj3 = { colors: items, gradientColorStops: [], gradientAngle: tmp2, baseMix: tmp3 };
       items = [];
       HermesBuiltin.arraySpread(items, colors, 0);

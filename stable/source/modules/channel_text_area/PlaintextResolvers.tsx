@@ -1,28 +1,28 @@
-// Module ID: 10686
-// Function ID: 10687
+// Module ID: 10154
+// Function ID: 10155
 // Name: PlaintextResolvers
-// Dependencies: [32, 6573, 6618, 4762, 4843, 4825, 4819, 4784, 4845, 4855, 1386, 1071, 1389, 8387, 5529, 11, 6556, 4859, 8385, 4863, 2]
+// Dependencies: [32, 6941, 6989, 4950, 5031, 5013, 5007, 4972, 5033, 5043, 1388, 1071, 1391, 8408, 5717, 11, 6927, 5047, 8406, 5051, 2]
 // Exports: resolveApplicationCommandOption
 
-// Module 10686 (PlaintextResolvers)
+// Module 10154 (PlaintextResolvers)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import Constants from "Constants" /* 1071 */;
-import EmojiConstants from "EmojiConstants" /* 1389 */;
-import GuildChannelStore2 from "GuildChannelStore" /* 4843 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 4859 */;
-import useChannelName from "useChannelName" /* 5529 */;
-import AutocompleteUtils from "AutocompleteUtils" /* 6556 */;
-import SlateUtils from "SlateUtils" /* 8387 */;
+import EmojiConstants from "EmojiConstants" /* 1391 */;
+import GuildChannelStore2 from "GuildChannelStore" /* 5031 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5047 */;
+import useChannelName from "useChannelName" /* 5717 */;
+import AutocompleteUtils from "AutocompleteUtils" /* 6927 */;
+import SlateUtils from "SlateUtils" /* 8408 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import EmojiStore from "EmojiStore" /* 6573 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6618 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import GuildMemberStore from "GuildMemberStore" /* 4825 */;
-import GuildRoleStore from "GuildRoleStore" /* 4819 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import PermissionStore from "PermissionStore" /* 4845 */;
-import RelationshipStore from "RelationshipStore" /* 4855 */;
-import UserStore from "UserStore" /* 1386 */;
+import EmojiStore from "EmojiStore" /* 6941 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6989 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import GuildMemberStore from "GuildMemberStore" /* 5013 */;
+import GuildRoleStore from "GuildRoleStore" /* 5007 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import PermissionStore from "PermissionStore" /* 5033 */;
+import RelationshipStore from "RelationshipStore" /* 5043 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const GuildChannelStore = GuildChannelStore2;
@@ -208,7 +208,7 @@ function resolvePlaintextInlineVoid(text, id5, id, arg3) {
     if (null != match) {
       const tmp8 = match[1];
       const disambiguatedEmojiContext = EmojiStore.getDisambiguatedEmojiContext(id5);
-      let tmp11 = tmp4(8385)(disambiguatedEmojiContext, tmp8);
+      let tmp11 = tmp4(8406)(disambiguatedEmojiContext, tmp8);
       let channel = null;
       if (null != id) {
         let tmp13 = ChannelStore;
@@ -218,7 +218,7 @@ function resolvePlaintextInlineVoid(text, id5, id, arg3) {
       if (null != tmp11) {
         let obj2 = { emoji: tmp11, channel, intention: EmojiIntention.CHAT };
         tmp7 = null;
-        const tmp4Result = tmp4(4863);
+        const tmp4Result = tmp4(5051);
         if (!tmp4Result.isEmojiFiltered(obj2)) {
           const obj3 = { emojiId: tmp11.id, name: null, animated: null, jumboable: false };
           if ("require_colons" in tmp11) {

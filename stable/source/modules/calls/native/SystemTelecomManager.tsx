@@ -1,43 +1,43 @@
-// Module ID: 15662
-// Function ID: 15663
+// Module ID: 15909
+// Function ID: 15910
 // Name: SystemTelecomManager
-// Dependencies: [5, 32, 17, 6394, 4766, 502, 4762, 2131, 5654, 4855, 4816, 1386, 5561, 5657, 1071, 5658, 3, 15663, 572, 15664, 1255, 5650, 7539, 6529, 11, 7739, 5809, 8453, 1268, 15665, 5529, 7737, 1378, 2121, 2]
+// Dependencies: [5, 32, 17, 5907, 4954, 502, 4950, 2133, 5909, 5043, 5004, 1388, 5749, 5912, 1071, 5913, 3, 15910, 572, 15911, 1257, 6071, 6438, 6855, 11, 7907, 6054, 10416, 1270, 15912, 5717, 7905, 1380, 2123, 2]
 
-// Module 15662 (SystemTelecomManager)
+// Module 15909 (SystemTelecomManager)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import v1 from "v1" /* 1268 */;
-import PlatformUtils from "PlatformUtils" /* 1378 */;
-import ChannelRecord from "ChannelRecord" /* 4766 */;
-import useChannelName from "useChannelName" /* 5529 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5650 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5809 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6529 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7539 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7737 */;
-import CallActionCreatorsDefault from "CallActionCreators" /* 7739 */;
-import RequestGatewaySocketAll from "RequestGatewaySocket" /* 8453 */;
-import SystemTelecomPlatform from "SystemTelecomPlatform" /* 15664 */;
-import SystemTelecomUtils from "SystemTelecomUtils" /* 15665 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import v1 from "v1" /* 1270 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import ChannelRecord from "ChannelRecord" /* 4954 */;
+import useChannelName from "useChannelName" /* 5717 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 6054 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6071 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6855 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7905 */;
+import CallActionCreatorsDefault from "CallActionCreators" /* 7907 */;
+import RequestGatewaySocketAll from "RequestGatewaySocket" /* 10416 */;
+import SystemTelecomPlatform from "SystemTelecomPlatform" /* 15911 */;
+import SystemTelecomUtils from "SystemTelecomUtils" /* 15912 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 6394 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5907 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import MediaEngineStore from "MediaEngineStore" /* 2131 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5654 */;
-import RelationshipStore from "RelationshipStore" /* 4855 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4816 */;
-import UserStore from "UserStore" /* 1386 */;
-import VoiceStateStore from "VoiceStateStore" /* 5561 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5657 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5909 */;
+import RelationshipStore from "RelationshipStore" /* 5043 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
+import UserStore from "UserStore" /* 1388 */;
+import VoiceStateStore from "VoiceStateStore" /* 5749 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5912 */;
 import Constants_mod from "Constants" /* 1071 */;
-import Constants_mod2 from "Constants" /* 5658 */;
-import react_native2 from "react-native" /* 15663 */;
-import LifecycleManager from "LifecycleManager" /* 2121 */;
+import Constants_mod2 from "Constants" /* 5913 */;
+import react_native2 from "react-native" /* 15910 */;
+import LifecycleManager from "LifecycleManager" /* 2123 */;
 import size from "module_2" /* 2 */;
 
 let c3, c5;
@@ -269,7 +269,7 @@ class SystemTelecomManager {
         obj.call(channelId, c2, true);
         selectChannel();
       }
-      await "HermesInternal";
+      await "JSON";
       v0 = 0;
       ({ handle: c0, video: c1 } = closure_0);
       selectChannel = function selectChannel() {
@@ -279,7 +279,7 @@ class SystemTelecomManager {
           const privateChannel = obj.selectPrivateChannel(channel.id);
         }
       };
-      return "Path";
+      return "formatToPlainString";
     });
     obj.handleSystemStartCall = function() {
       return closure_0(...arguments);
@@ -579,7 +579,7 @@ class SystemTelecomManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -642,7 +642,7 @@ class SystemTelecomManager {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         } catch (tmp26) {
           if (0 === c3) {
             c5 = 3;

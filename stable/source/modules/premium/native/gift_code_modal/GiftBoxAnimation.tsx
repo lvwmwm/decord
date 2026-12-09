@@ -1,29 +1,29 @@
-// Module ID: 11928
-// Function ID: 11929
+// Module ID: 12015
+// Function ID: 12016
 // Name: GiftBoxAnimation
-// Dependencies: [19, 4914, 1388, 21, 504, 6382, 11929, 11930, 11931, 9620, 9629, 9626, 9623, 9632, 9635, 9638, 9641, 5498, 2]
+// Dependencies: [19, 5102, 1390, 21, 504, 5894, 12016, 12017, 12018, 11383, 11392, 11389, 11386, 11395, 11398, 11401, 11404, 5686, 2]
 // Exports: default
 
-// Module 11928 (GiftBoxAnimation)
+// Module 12015 (GiftBoxAnimation)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
-import PremiumConstants from "PremiumConstants" /* 1388 */;
-import LottieAnimationViewDefault from "LottieAnimationView" /* 5498 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import LottieAnimationViewDefault from "LottieAnimationView" /* 5686 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 4914 */;
+import AccessibilityStore from "AccessibilityStore" /* 5102 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 
 let tmp;
-const merged5 = tmp(6382);
+const merged5 = tmp(5894);
 const PremiumGiftStyles = PremiumConstants.PremiumGiftStyles;
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/premium/native/gift_code_modal/GiftBoxAnimation.tsx");
 
 export default function GiftBoxAnimation(giftStyle) {
   let useReducedMotion;
-  const f100929 = () => require("module_9620");
+  const f101685 = () => require("AssetRegistry");
   giftStyle = giftStyle.giftStyle;
   get_initialized;
   [][0] = AccessibilityStore;
@@ -32,18 +32,18 @@ export default function GiftBoxAnimation(giftStyle) {
   } else {
     const str = merged5;
     const match = str.match(giftStyle);
-    const withResult = match.with(PremiumGiftStyles.SNOWGLOBE, () => require("module_11929"));
-    const withResult1 = withResult.with(PremiumGiftStyles.BOX, () => require("module_11930"));
-    const withResult2 = withResult1.with(PremiumGiftStyles.CUP, () => require("module_11931"));
-    const withResult3 = withResult2.with(PremiumGiftStyles.STANDARD_BOX, () => require("module_9620"));
-    const withResult4 = withResult3.with(PremiumGiftStyles.COFFEE, () => require("module_9629"));
-    const withResult5 = withResult4.with(PremiumGiftStyles.CHEST, () => require("module_9626"));
-    const withResult6 = withResult5.with(PremiumGiftStyles.CAKE, () => require("module_9623"));
-    const withResult7 = withResult6.with(PremiumGiftStyles.SEASONAL_STANDARD_BOX, () => require("module_9632"));
-    const withResult8 = withResult7.with(PremiumGiftStyles.SEASONAL_CAKE, () => require("module_9635"));
-    const withResult9 = withResult8.with(PremiumGiftStyles.SEASONAL_CHEST, () => require("module_9638"));
-    const withResult10 = withResult9.with(PremiumGiftStyles.SEASONAL_COFFEE, () => require("module_9641"));
-    withResult10.otherwise(f100929);
-    return jsx(LottieAnimationViewDefault, { source: withResult10.otherwise(f100929), autoPlay: !tmp4, style: { width: 320, height: 212 } });
+    const withResult = match.with(PremiumGiftStyles.SNOWGLOBE, () => require("AssetRegistry"));
+    const withResult1 = withResult.with(PremiumGiftStyles.BOX, () => require("AssetRegistry"));
+    const withResult2 = withResult1.with(PremiumGiftStyles.CUP, () => require("AssetRegistry"));
+    const withResult3 = withResult2.with(PremiumGiftStyles.STANDARD_BOX, () => require("AssetRegistry"));
+    const withResult4 = withResult3.with(PremiumGiftStyles.COFFEE, () => require("AssetRegistry"));
+    const withResult5 = withResult4.with(PremiumGiftStyles.CHEST, () => require("AssetRegistry"));
+    const withResult6 = withResult5.with(PremiumGiftStyles.CAKE, () => require("AssetRegistry"));
+    const withResult7 = withResult6.with(PremiumGiftStyles.SEASONAL_STANDARD_BOX, () => require("AssetRegistry"));
+    const withResult8 = withResult7.with(PremiumGiftStyles.SEASONAL_CAKE, () => require("AssetRegistry"));
+    const withResult9 = withResult8.with(PremiumGiftStyles.SEASONAL_CHEST, () => require("AssetRegistry"));
+    const withResult10 = withResult9.with(PremiumGiftStyles.SEASONAL_COFFEE, () => require("AssetRegistry"));
+    withResult10.otherwise(f101685);
+    return jsx(LottieAnimationViewDefault, { source: withResult10.otherwise(f101685), autoPlay: !tmp4, style: { width: 320, height: 212 } });
   }
 };

@@ -1,17 +1,17 @@
-// Module ID: 17989
-// Function ID: 17990
+// Module ID: 18258
+// Function ID: 18259
 // Name: YouBarNotificationsButton
-// Dependencies: [19, 17, 11689, 16490, 21, 4913, 575, 15984, 1653, 5514, 504, 5129, 11684, 11685, 1112, 11244, 17986, 7591, 1186, 5090, 2]
+// Dependencies: [19, 17, 11786, 16756, 21, 5101, 575, 16136, 1655, 5702, 504, 5317, 11781, 11782, 1112, 8656, 18255, 8002, 1187, 5278, 2]
 
-// Module 17989 (YouBarNotificationsButton)
+// Module 18258 (YouBarNotificationsButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useNotificationsTabBadgeDefault from "useNotificationsTabBadge" /* 15984 */;
+import useNotificationsTabBadgeDefault from "useNotificationsTabBadge" /* 16136 */;
 import react from "react" /* 19 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11689 */;
-import YouBarConstants from "YouBarConstants" /* 16490 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11786 */;
+import YouBarConstants from "YouBarConstants" /* 16756 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let YOU_BAR_BUTTON_ICON_SIZE;
@@ -21,7 +21,7 @@ let metroImportDefault;
 let metroRequire;
 let obj2;
 let tmp2;
-const _modDef1653 = tmp2(1653);
+const _modDef1655 = tmp2(1655);
 let View = react_native.View;
 ({ YOU_BAR_SPRING_CONFIG: metroRequire, YOU_BAR_BUTTON_HIT_SLOP: metroImportDefault, YOU_BAR_BUTTON_ICON_SIZE } = YouBarConstants);
 ({ jsx: metroImportAll, jsxs: c9 } = Fragment);
@@ -45,9 +45,9 @@ const memoResult = react.memo(function YouBarNotificationsButton(hasNameplate) {
   const tmp = closure_10();
   const value = useNotificationsTabBadgeDefault().value;
   let items = [closure_11, , , , ];
-  const useAnimatedStyle = onLongPress(1653).useAnimatedStyle;
-  onLongPress(1653);
-  items[1] = onLongPress(5514).withSpring;
+  const useAnimatedStyle = onLongPress(1655).useAnimatedStyle;
+  onLongPress(1655);
+  items[1] = onLongPress(5702).withSpring;
   items[2] = value;
   items[3] = closure_6;
   items[4] = nativeDefault;
@@ -108,7 +108,7 @@ const memoResult = react.memo(function YouBarNotificationsButton(hasNameplate) {
   }, items3);
   let obj = { size: "custom", style: tmp.icon, color: str };
   str = undefined;
-  const BellIcon = tmp4(11244).BellIcon;
+  const BellIcon = tmp4(8656).BellIcon;
   if (hasNameplate) {
     str = "white";
   }
@@ -122,7 +122,7 @@ const memoResult = react.memo(function YouBarNotificationsButton(hasNameplate) {
     const _HermesInternal = HermesInternal;
     combined = "" + formatToPlainStringResult + ", " + intl2.formatToPlainString(tmp4(1112).t.yBmFPA, obj2);
   }
-  const YouBarButtonContainer = tmp4(17986).YouBarButtonContainer;
+  const YouBarButtonContainer = tmp4(18255).YouBarButtonContainer;
   const obj3 = {
     accessibilityLabel: combined,
     accessibilityActions: memo,
@@ -141,7 +141,7 @@ const memoResult = react.memo(function YouBarNotificationsButton(hasNameplate) {
     hitSlop
   };
   str4 = "secondary-overlay";
-  const IconButton = tmp4(7591).IconButton;
+  const IconButton = tmp4(8002).IconButton;
   if (!hasNameplate) {
     let str5 = "tertiary";
     if (value > 0) {
@@ -153,9 +153,9 @@ const memoResult = react.memo(function YouBarNotificationsButton(hasNameplate) {
   items4 = [, ];
   const obj4 = { children: closure_8(IconButton, obj3) };
   const obj6 = { icon: tmp17Result, hasBadge: stateFromStores > 0 && 0 === value, badgeStyle: tmp.overdueReminderDot };
-  items4[0] = closure_8(onLongPress(17986).YouBarButtonIcon, obj6);
-  const obj7 = { style: animatedStyle, children: closure_8(onLongPress(1186).Badge, { value }) };
-  View = _modDef1653.View;
+  items4[0] = closure_8(onLongPress(18255).YouBarButtonIcon, obj6);
+  const obj7 = { style: animatedStyle, children: closure_8(onLongPress(1187).Badge, { value }) };
+  View = _modDef1655.View;
   items4[1] = closure_8(View, obj7);
   return closure_8(YouBarButtonContainer, obj4);
 });

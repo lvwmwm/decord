@@ -1,15 +1,15 @@
-// Module ID: 9357
-// Function ID: 9358
+// Module ID: 9410
+// Function ID: 9411
 // Name: launchPremiumPlanSelect
-// Dependencies: [1071, 9131, 6429, 9100, 2119, 9100, 7415, 2]
+// Dependencies: [1071, 9209, 6188, 9160, 2121, 9160, 7409, 2]
 // Exports: launchPremiumPlanSelect
 
-// Module 9357 (launchPremiumPlanSelect)
+// Module 9410 (launchPremiumPlanSelect)
 import Constants from "Constants" /* 1071 */;
-import asyncRequire from "asyncRequire" /* 2119 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7415 */;
-import PremiumModal from "PremiumModal" /* 9100 */;
-import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 9131 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7409 */;
+import PremiumModal from "PremiumModal" /* 9160 */;
+import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 9209 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -60,10 +60,10 @@ export function launchPremiumPlanSelect(isBoostPurchaseFlow) {
     let obj = { predicate: wrappedPredicate, analyticsLocation, analyticsLocations, showCurrentPlan, isBoostPurchaseFlow: flag, planId, applicationId, guildId, onPaymentSuccess, onPaymentDismiss };
     navigation.push(PREMIUM_PLAN_SELECT, obj);
   } else {
-    const pushLazy = flag2(6429).pushLazy;
+    const pushLazy = flag2(6188).pushLazy;
     const obj3 = { initialRoute: PREMIUM_PLAN_SELECT, analyticsLocation, analyticsLocations, predicate: wrappedPredicate, showCurrentPlan, isBoostPurchaseFlow: flag, planId, applicationId, guildId, onBack: tmp, onPaymentSuccess, onPaymentDismiss };
-    flag2(6429);
-    const tmp8 = asyncRequire(9100, dependencyMap.paths);
+    flag2(6188);
+    const tmp8 = asyncRequire(9160, dependencyMap.paths);
     pushLazy(tmp8, obj3, PremiumModal.PREMIUM_KEY);
   }
   const obj2 = UserSettingsUtils;

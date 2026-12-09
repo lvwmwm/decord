@@ -1,21 +1,21 @@
-// Module ID: 15907
-// Function ID: 15908
+// Module ID: 16181
+// Function ID: 16182
 // Name: UserProfileFrameEditButton
-// Dependencies: [32, 19, 17, 7564, 4759, 1082, 21, 575, 4913, 9080, 4746, 8131, 11923, 2112, 5127, 15908, 2119, 1112, 15881, 7020, 9032, 1186, 14275, 2]
+// Dependencies: [32, 19, 17, 7615, 4947, 1082, 21, 575, 5101, 9620, 4934, 6433, 11679, 2114, 5315, 16182, 2121, 1112, 16155, 7105, 11229, 1187, 14535, 2]
 // Exports: default
 
-// Module 15907 (UserProfileFrameEditButton)
+// Module 16181 (UserProfileFrameEditButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
-import asyncRequire from "asyncRequire" /* 2119 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4759 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import Constants2 from "Constants" /* 7564 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4947 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+import Constants2 from "Constants" /* 7615 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -56,17 +56,17 @@ export default function UserProfileFrameEditButton(arg0) {
   ({ pendingProfileFrame, guildId } = arg0);
   let userProfileFrame;
   const tmp = closure_11();
-  const useSelectedDismissibleContent = user(9080).useSelectedDismissibleContent;
+  const useSelectedDismissibleContent = user(9620).useSelectedDismissibleContent;
   const items = [];
-  user(9080);
-  items[0] = user(4746).DismissibleContent.PROFILE_FRAME_USER_PROFILE_NEW_BADGE;
+  user(9620);
+  items[0] = user(4934).DismissibleContent.PROFILE_FRAME_USER_PROFILE_NEW_BADGE;
   const tmp5 = userProfileFrame(useSelectedDismissibleContent(items), 2);
   dependencyMap = tmp7;
   const first = tmp5[0];
   let obj = { pendingValue: pendingProfileFrame, userValue: profileFrame, guildValue: profileFrame1, guildId };
   profileFrame = undefined;
-  const getProfilePreviewValue = user(8131).getProfilePreviewValue;
-  user(8131);
+  const getProfilePreviewValue = user(6433).getProfilePreviewValue;
+  user(6433);
   if (displayProfile != null) {
     const _userProfile = displayProfile._userProfile;
     if (_userProfile != null) {
@@ -82,8 +82,8 @@ export default function UserProfileFrameEditButton(arg0) {
   }
   const profilePreviewValue = getProfilePreviewValue(obj);
   let skuId;
-  const useFetchCollectiblesProduct = tmp2(11923).useFetchCollectiblesProduct;
-  user(11923);
+  const useFetchCollectiblesProduct = tmp2(11679).useFetchCollectiblesProduct;
+  user(11679);
   if (profilePreviewValue != null) {
     skuId = profilePreviewValue.skuId;
   }
@@ -97,10 +97,10 @@ export default function UserProfileFrameEditButton(arg0) {
       type = first1.type;
     }
   }
-  if (type === user(2112).CollectiblesItemType.PROFILE_FRAME) {
+  if (type === user(2114).CollectiblesItemType.PROFILE_FRAME) {
     first2 = product.items[0];
   }
-  const tmp2Result2 = user(8131);
+  const tmp2Result2 = user(6433);
   userProfileFrame = tmp2Result2.useUserProfileFrame({ user, guildId });
   if (undefined !== pendingProfileFrame) {
     userProfileFrame = pendingProfileFrame;
@@ -110,7 +110,7 @@ export default function UserProfileFrameEditButton(arg0) {
   const callback = react.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { user, currentProfileFrame: userProfileFrame, guildId };
-    obj.openLazy(asyncRequire(15908, dependencyMap.paths), "Profile Frame", obj2);
+    obj.openLazy(asyncRequire(16182, dependencyMap.paths), "Profile Frame", obj2);
     closure_2(ContentDismissActionType.TAKE_ACTION);
   }, items1);
   if (product != null) {
@@ -129,7 +129,7 @@ export default function UserProfileFrameEditButton(arg0) {
       formatToPlainStringResult = intl2.formatToPlainString(tmp2(1112).t.ep5D4i, obj2);
     }
   }
-  const UserProfileEditFormButton = tmp2(15881).UserProfileEditFormButton;
+  const UserProfileEditFormButton = tmp2(16155).UserProfileEditFormButton;
   if (isFetching) {
     const obj3 = { label: intl4.string(user(1112).t.GWrZOd), buttonText: intl5.string(user(1112).t.MKDeyL), onPress: NOOP, leading: null, loading: true, disabled: true, hideArrow: true };
     intl4 = tmp2(1112).intl;
@@ -138,17 +138,17 @@ export default function UserProfileFrameEditButton(arg0) {
   } else {
     obj4 = { label: intl3.string(tmp2(1112).t.GWrZOd), labelTrailing: null, buttonText: formatToPlainStringResult, accessibilityValue: obj6, onPress: callback, leading: tmp22Result };
     intl3 = tmp2(1112).intl;
-    ({ showNewBadge: first === user(4746).DismissibleContent.PROFILE_FRAME_USER_PROFILE_NEW_BADGE });
-    const UserProfileEditFormLabelBadges = tmp2(15881).UserProfileEditFormLabelBadges;
+    ({ showNewBadge: first === user(4934).DismissibleContent.PROFILE_FRAME_USER_PROFILE_NEW_BADGE });
+    const UserProfileEditFormLabelBadges = tmp2(16155).UserProfileEditFormLabelBadges;
     obj6 = { text: formatToPlainStringResult };
     if (null != first2) {
       const obj7 = { style: tmp.previewContainer, children: null };
       ({ profileFrame: first2, previewWidth: COLLECTIBLES_PREVIEW_SIZE - 2 * guildId(575).space.PX_8, previewHeight: COLLECTIBLES_PREVIEW_SIZE - 2 * PX_4, profileBackgroundColor: guildId(575).colors.BACKGROUND_SURFACE_HIGH });
-      guildId(9032);
+      guildId(11229);
       tmp22Result = tmp22(View, obj7);
     } else {
-      const obj9 = { source: guildId(14275), style: tmp.noneIcon };
-      const Icon = tmp2(1186).Icon;
+      const obj9 = { source: guildId(14535), style: tmp.noneIcon };
+      const Icon = tmp2(1187).Icon;
       tmp22Result = tmp22(Icon, obj9);
     }
   }

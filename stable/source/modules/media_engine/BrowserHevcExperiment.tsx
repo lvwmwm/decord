@@ -1,10 +1,10 @@
-// Module ID: 15366
-// Function ID: 15367
+// Module ID: 15614
+// Function ID: 15615
 // Name: BrowserHevcExperiment
-// Dependencies: [1450, 2]
+// Dependencies: [1452, 2]
 
-// Module 15366 (BrowserHevcExperiment)
-import ApexExperiment from "ApexExperiment" /* 1450 */;
+// Module 15614 (BrowserHevcExperiment)
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

@@ -1,17 +1,18 @@
-// Module ID: 18266
-// Function ID: 18267
+// Module ID: 18535
+// Function ID: 18536
 // Name: useConjureStartPublish
-// Dependencies: [5, 19, 6621, 6980, 12301, 18267, 18268, 2]
+// Dependencies: [5, 19, 6992, 7764, 11529, 18536, 18537, 18539, 2]
 // Exports: default
 
-// Module 18266 (useConjureStartPublish)
-import useConjurePublishAction from "useConjurePublishAction" /* 12301 */;
-import conjurePublishReview from "conjurePublishReview" /* 18267 */;
-import openConjurePublishReview from "openConjurePublishReview" /* 18268 */;
+// Module 18535 (useConjureStartPublish)
+import useConjurePublishAction from "useConjurePublishAction" /* 11529 */;
+import conjurePublishReview from "conjurePublishReview" /* 18536 */;
+import conjureViewPlacement from "conjureViewPlacement" /* 18537 */;
+import openConjurePublishReview from "openConjurePublishReview" /* 18539 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6621 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 6980 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6992 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7764 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -33,7 +34,7 @@ let obj = function _publishNow() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       let c6;
@@ -70,7 +71,7 @@ let obj = function _publishNow() {
             c6 = 0;
           }
           c3 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } catch (tmp10) {
         let closure_5 = tmp10;
@@ -90,22 +91,45 @@ function startConjurePublish(projectId, entryPoint, context) {
     return obj(...arguments);
   }
   const project = ConjureProjectStore.getProject(projectId);
-  let tmp2 = null != project && true !== context.busy;
-  if (tmp2) {
-    obj = useConjurePublishAction;
-    tmp2 = !obj.approvalPending(projectId);
+  let flag = false;
+  if (null != project) {
+    flag = false;
+    if (true !== context.busy) {
+      flag = false;
+      const obj5 = useConjurePublishAction;
+      if (!obj5.approvalPending(projectId)) {
+        obj = ConjurePublishStatusStore;
+        flag = false;
+        if (!ConjurePublishStatusStore.isProjectPublishing(projectId)) {
+          const publishStatus = obj.getPublishStatus(projectId);
+          const tmp12Result = conjurePublishReview;
+          let tmp3 = null != tmp12Result.conjurePublishReviewReason(project, publishStatus);
+          if (!tmp3) {
+            let safetyHold;
+            if (publishStatus != null) {
+              safetyHold = publishStatus.safetyHold;
+            }
+            let result = true !== safetyHold;
+            if (result) {
+              let views;
+              const conjureViewPlacementNeeded = conjureViewPlacement.conjureViewPlacementNeeded;
+              conjureViewPlacement;
+              if (publishStatus != null) {
+                views = publishStatus.views;
+              }
+              result = conjureViewPlacementNeeded(views);
+            }
+            tmp3 = result;
+          }
+          flag = tmp3;
+        }
+      }
+    }
   }
-  if (tmp2) {
-    tmp2 = !ConjurePublishStatusStore.isProjectPublishing(projectId);
-  }
-  if (tmp2) {
-    const obj2 = conjurePublishReview;
-    tmp2 = null != obj2.conjurePublishReviewReason(project, ConjurePublishStatusStore.getPublishStatus(projectId));
-  }
-  if (tmp2) {
-    const obj4 = { projectId, publishOptions: context, entryPoint };
+  if (flag) {
+    const obj2 = { projectId, publishOptions: context, entryPoint };
     const obj3 = openConjurePublishReview;
-    const result = obj3.openConjurePublishReview(obj4);
+    const result1 = obj3.openConjurePublishReview(obj2);
   } else {
     publishNow(projectId, entryPoint, context);
   }

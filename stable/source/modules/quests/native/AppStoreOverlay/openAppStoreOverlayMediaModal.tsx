@@ -1,14 +1,14 @@
-// Module ID: 10015
-// Function ID: 10016
+// Module ID: 10003
+// Function ID: 10004
 // Name: openAppStoreOverlayMediaModal
-// Dependencies: [32, 5, 5128, 1071, 1494, 8218, 2119, 8219, 8220, 10016, 1112, 5127, 6429, 10017, 2]
+// Dependencies: [32, 5, 5316, 1071, 1496, 8863, 2121, 8864, 8865, 10004, 1112, 5315, 6188, 10005, 2]
 // Exports: openAppStoreOverlayMediaModal
 
-// Module 10015 (openAppStoreOverlayMediaModal)
+// Module 10003 (openAppStoreOverlayMediaModal)
 import Constants from "Constants" /* 1071 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ActionSheetStore from "ActionSheetStore" /* 5128 */;
+import ActionSheetStore from "ActionSheetStore" /* 5316 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj = function _openAppStoreOverlayMediaModal() {
@@ -93,7 +93,7 @@ let obj = function _openAppStoreOverlayMediaModal() {
       closure_1_11.markSessionStarted(obj3);
       closure_1_12();
     });
-    await "HermesInternal";
+    await "JSON";
     initialIndex = tmp;
     ({ originViewOrOriginLayout: c0, initialIndex } = closure_0);
     if (initialIndex === undefined) {
@@ -101,7 +101,7 @@ let obj = function _openAppStoreOverlayMediaModal() {
     }
     ({ initialSources: c2, analyticsSource: c3, channelId: c4, onGetGamePress: c5, onClose: c6 } = closure_0);
     let closure_7 = Object.assign(tmp42, Object.assign({ originViewOrOriginLayout: 0, initialIndex: 0, initialSources: 0, analyticsSource: 0, channelId: 0, onGetGamePress: 0, onClose: 0 }));
-    return "Path";
+    return "formatToPlainString";
   });
   return obj(...arguments);
 };

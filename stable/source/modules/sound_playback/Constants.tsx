@@ -1,9 +1,9 @@
-// Module ID: 5814
-// Function ID: 5815
+// Module ID: 6059
+// Function ID: 6060
 // Name: Constants
 // Dependencies: [2]
 
-// Module 5814 (Constants)
+// Module 6059 (Constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/sound_playback/Constants.tsx");

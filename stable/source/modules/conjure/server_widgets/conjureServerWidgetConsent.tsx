@@ -1,15 +1,15 @@
-// Module ID: 14571
-// Function ID: 14572
+// Module ID: 15067
+// Function ID: 15068
 // Name: conjureServerWidgetConsent
-// Dependencies: [5, 10212, 14562, 14572, 6961, 10222, 10224, 1112, 4190, 1241, 10345, 6913, 5528, 1379, 2]
+// Dependencies: [5, 14632, 15059, 15068, 6232, 14637, 14639, 1112, 4284, 1243, 14737, 5839, 5716, 1381, 2]
 // Exports: getConjureServerWidgetConsentRequest
 
-// Module 14571 (conjureServerWidgetConsent)
-import URLUtilsDefault from "URLUtils" /* 1379 */;
-import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 10224 */;
+// Module 15067 (conjureServerWidgetConsent)
+import URLUtilsDefault from "URLUtils" /* 1381 */;
+import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14639 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import WidgetStore from "WidgetStore" /* 10212 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 14562 */;
+import WidgetStore from "WidgetStore" /* 14632 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 15059 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -30,7 +30,7 @@ let obj = function _exchangeConsentCode() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -67,7 +67,7 @@ let obj = function _exchangeConsentCode() {
             project_id = value;
             if (project_id.ok) {
               c4 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: null };
             } else {
               const _Error = Error;
               const _HermesInternal = HermesInternal;
@@ -100,7 +100,7 @@ obj = function _addWidget() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -145,7 +145,7 @@ obj = function _addWidget() {
             return { value, done: true };
           }
           c1 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         } catch (tmp10) {
           c1 = 3;
           throw tmp10;
@@ -180,7 +180,7 @@ obj = function _exchangeAndAdd() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       let c7;
@@ -202,7 +202,7 @@ obj = function _exchangeAndAdd() {
             ({ onTurnedOn: c3, showToast: c4 } = closure_3);
             c8 = 1;
             c9 = 1;
-            return { value: "Path", done: true };
+            return { value: "formatToPlainString", done: true };
           }
         } else {
           let result;
@@ -278,7 +278,7 @@ obj = function _exchangeAndAdd() {
               return obj;
             } else {
               c9 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: null };
             }
             const obj6 = closure_133_0(closure_133_2[10]);
             result = obj6.refreshApplicationWidget(closure_1);
@@ -322,7 +322,7 @@ obj = function _finishTurnOn() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       let c7;
@@ -367,7 +367,7 @@ obj = function _finishTurnOn() {
           closure_133_7.delete(closure_0);
         }
         c9 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       } catch (tmp28) {
         closure_6 = tmp28;
         if (0 === c7) {

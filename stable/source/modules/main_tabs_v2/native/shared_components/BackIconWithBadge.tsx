@@ -1,27 +1,27 @@
-// Module ID: 15983
-// Function ID: 15984
+// Module ID: 16135
+// Function ID: 16136
 // Name: BackIconWithBadge
-// Dependencies: [19, 17, 6664, 21, 4913, 575, 504, 15984, 1186, 9023, 1358, 7099, 7151, 10278, 2]
+// Dependencies: [19, 17, 7034, 21, 5101, 575, 504, 16136, 1187, 9479, 1360, 7253, 7305, 10821, 2]
 // Exports: CloseIconWithBadgeOnSide, LeftBackIconWithBadge, SettingsLeftIconWithBadge
 
-// Module 15983 (BackIconWithBadge)
+// Module 16135 (BackIconWithBadge)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 7099 */;
-import XSmallIcon from "XSmallIcon" /* 7151 */;
-import ClipView from "ClipView" /* 9023 */;
-import XLargeIcon from "XLargeIcon" /* 10278 */;
+import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 7253 */;
+import XSmallIcon from "XSmallIcon" /* 7305 */;
+import ClipView from "ClipView" /* 9479 */;
+import XLargeIcon from "XLargeIcon" /* 10821 */;
 import react from "react" /* 19 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 6664 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 7034 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportDefault;
 let metroRequire;
 let obj2;
 let tmp4;
-const native = tmp4(1186);
+const native = tmp4(1187);
 function IconWithBadge(includeNotificationsCount) {
   let items5;
   let items6;

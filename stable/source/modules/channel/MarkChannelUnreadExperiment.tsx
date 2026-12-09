@@ -1,10 +1,10 @@
-// Module ID: 11239
-// Function ID: 11240
+// Module ID: 10816
+// Function ID: 10817
 // Name: MarkChannelUnreadExperiment
-// Dependencies: [1450, 2]
+// Dependencies: [1452, 2]
 
-// Module 11239 (MarkChannelUnreadExperiment)
-import ApexExperiment from "ApexExperiment" /* 1450 */;
+// Module 10816 (MarkChannelUnreadExperiment)
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

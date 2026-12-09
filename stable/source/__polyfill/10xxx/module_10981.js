@@ -1,152 +1,86 @@
 // Module ID: 10981
 // Function ID: 10982
-// Dependencies: [19, 17, 21, 10979, 10980, 10982, 10983]
-// Exports: StepsIndicator
+// Dependencies: [41, 42, 93, 95, 98, 10958]
 
 // Module 10981
-import react_native from "react-native" /* 10979 */;
-import styles from "styles" /* 10980 */;
-import SliderTrackMark from "SliderTrackMark" /* 10982 */;
-import react from "react" /* 19 */;
-import react_native2 from "react-native" /* 17 */;
-import Fragment_mod from "Fragment" /* 21 */;
+import _mod10958 from "module_10958" /* 10958 */;
+import _classCallCheck from "_classCallCheck" /* 41 */;
+import _createClass from "_createClass" /* 42 */;
+import map from "_possibleConstructorReturn" /* 93 */;
+import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
+import _inherits from "_inherits" /* 98 */;
 
-let tmp;
-let tmp2;
-let value;
-let weakMap;
-const StepNumber = tmp2(10983);
-if (typeof WeakMap === "function") {
-  const _WeakMap = WeakMap;
-  const self = this;
-  const self2 = this;
-  weakMap = new WeakMap();
-  const _WeakMap2 = WeakMap;
-  const self3 = this;
-  const weakMap1 = new WeakMap();
+function _isNativeReflectConstruct() {
+  try {
+    const _Boolean = Boolean;
+    const _Reflect = Reflect;
+    const _Boolean2 = Boolean;
+    let closure_0 = !valueOf.call(Reflect.construct(Boolean, [], () => {
+
+    }));
+    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
+      return closure_0;
+    };
+    return _isNativeReflectConstruct();
+  } catch (err) {
+  }
 }
-if (!react) {
-  const merged = Object.assign({ default: null });
-  merged[0] = react;
-  value = merged;
-  if (null !== react) {
-    if (typeof react === "object") {
-      if (!weakMap) {
-        value = merged;
-        const keys = Object.keys();
-        if (keys !== undefined) {
-          value = merged;
-          while (keys[tmp] !== undefined) {
-            let callResult = "default" !== tmp10;
-            if (callResult) {
-              let hasOwnProperty = {}.hasOwnProperty;
-              callResult = hasOwnProperty.call(react, tmp10);
-            }
-            if (!callResult) {
-              continue;
-            } else {
-              let _Object = Object;
-              let ownPropertyDescriptor = defineProperty;
-              if (ownPropertyDescriptor) {
-                let _Object2 = Object;
-                ownPropertyDescriptor = Object.getOwnPropertyDescriptor(react, tmp10);
-              }
-              if (!ownPropertyDescriptor) {
-                merged[tmp10] = react[tmp10];
-                continue;
-              } else {
-                let definePropertyResult1 = defineProperty(merged, tmp10, ownPropertyDescriptor);
-                continue;
-              }
-              continue;
-            }
-            continue;
-          }
-        }
-      } else if (weakMap.has(react)) {
-        value = weakMap.get(react);
-      } else {
-        const result = weakMap.set(react, merged);
+class MergeWeekdayComponentRefiner {
+  constructor() {
+    let constructResult;
+    const self = this;
+    _classCallCheck(this, MergeWeekdayComponentRefiner);
+    const obj = _getPrototypeOf(MergeWeekdayComponentRefiner);
+    const tmp2 = _getPrototypeOf;
+    const tmp3 = map;
+    if (_isNativeReflectConstruct()) {
+      const _Reflect = Reflect;
+      constructResult = Reflect.construct(obj, arguments, tmp2(self).constructor);
+    } else {
+      constructResult = obj(...arguments);
+    }
+    return tmp3(self, constructResult);
+  }
+}
+_inherits(MergeWeekdayComponentRefiner, _mod10958.MergingRefiner);
+const entry = {
+  key: "mergeResults",
+  value: function mergeResults(arg0, index, clone) {
+    const cloneResult = clone.clone();
+    cloneResult.index = index.index;
+    cloneResult.text = index.text + arg0 + cloneResult.text;
+    const start = cloneResult.start;
+    const start2 = index.start;
+    start.assign("weekday", start2.get("weekday"));
+    if (cloneResult.end) {
+      const end = cloneResult.end;
+      const start3 = index.start;
+      end.assign("weekday", start3.get("weekday"));
+    }
+    return cloneResult;
+  }
+};
+const items = [
+  entry,
+  {
+    key: "shouldMergeResults",
+    value: function shouldMergeResults(str, start, start2) {
+      start = start.start;
+      let result = start.isOnlyWeekdayComponent();
+      if (result) {
+        start2 = start.start;
+        result = !start2.isCertain("hour");
       }
-    } else {
-      value = merged;
+      if (result) {
+        const start3 = start2.start;
+        result = start3.isCertain("day");
+      }
+      if (result) {
+        result = null != str.match(/^,?\s*$/);
+      }
+      return result;
     }
   }
-} else {
-  value = react;
-}
-let c2 = value;
-let Fragment = Fragment_mod;
+];
 
-export function StepsIndicator(options) {
-  options = options.options;
-  const sliderWidth = options.sliderWidth;
-  const currentValue = options.currentValue;
-  const StepMarker = options.StepMarker;
-  const renderStepNumber = options.renderStepNumber;
-  const thumbImage = options.thumbImage;
-  let items = [options.length];
-  const isLTR = options.isLTR;
-  let obj = currentValue;
-  const memo = currentValue.useMemo(() => {
-    let fontSize;
-    if (options.length > 9) {
-      fontSize = react_native.constants.STEP_NUMBER_TEXT_FONT_SMALL;
-    } else {
-      fontSize = react_native.constants.STEP_NUMBER_TEXT_FONT_BIG;
-    }
-    return { fontSize };
-  }, items);
-  const items1 = [sliderWidth];
-  const memo1 = currentValue.useMemo(() => {
-    let stepIndicatorElement;
-    let stepsIndicator2;
-    let tmp6;
-    if ("web" === react_native2.Platform.OS) {
-      stepsIndicator2 = styles.styles.stepsIndicator;
-      tmp6 = require;
-    } else {
-      const _Object = Object;
-      const obj = { marginHorizontal: sliderWidth * react_native.constants.MARGIN_HORIZONTAL_PADDING };
-      const stepsIndicator = styles.styles.stepsIndicator;
-      stepsIndicator2 = assign({}, stepsIndicator, obj);
-      tmp6 = require;
-    }
-    const obj2 = { stepIndicatorContainerStyle: stepsIndicator2, stepIndicatorElementStyle: stepIndicatorElement };
-    if ("web" === react_native2.Platform.OS) {
-      const _Object2 = Object;
-      const assign2 = Object.assign;
-      const obj3 = { width: tmp6(10979).constants.THUMB_SIZE, justifyContent: "space-between" };
-      const stepIndicatorElement2 = tmp6(10980).styles.stepIndicatorElement;
-      stepIndicatorElement = assign2({}, stepIndicatorElement2, obj3);
-    } else {
-      stepIndicatorElement = tmp6(10980).styles.stepIndicatorElement;
-    }
-    return obj2;
-  }, items1);
-  let reversed = options;
-  if (isLTR) {
-    reversed = options.reverse();
-  }
-  const items2 = [currentValue, StepMarker, options, thumbImage, renderStepNumber, memo, memo1.stepIndicatorElementStyle];
-  let closure_8 = obj.useCallback((index, index2) => {
-    const jsx = Fragment.jsx;
-    const tmp = Fragment;
-    Fragment = currentValue.Fragment;
-    const jsxs = Fragment.jsxs;
-    const View = react_native.View;
-    const jsx2 = Fragment.jsx;
-    const range = { isTrue: currentValue === index, index, thumbImage, StepMarker, currentValue, min: options[0], max: options[options.length - 1] };
-    const items = [jsx2(SliderTrackMark.SliderTrackMark, range, "" + index2 + "-SliderTrackMark"), ];
-    let jsx3Result = null;
-    if (renderStepNumber) {
-      const jsx3 = tmp.jsx;
-      const _HermesInternal = HermesInternal;
-      const obj2 = { i: index, index: index2, style: memo };
-      jsx3Result = jsx3(StepNumber.StepNumber, obj2, "" + index2 + "th-step");
-    }
-    items[1] = jsx3Result;
-    return < key={arg1}><View key={"" + arg1 + "-View"} style={memo1.stepIndicatorElementStyle}>{items}</View></>;
-  }, items2);
-  return <StepMarker.View pointerEvents="none" testID="StepsIndicator-Container" style={memo1.stepIndicatorContainerStyle}>{reversed.map((item, index) => closure_8(item, index))}</StepMarker.View>;
-}
+export default _createClass(MergeWeekdayComponentRefiner, items);

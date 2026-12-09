@@ -1,20 +1,20 @@
-// Module ID: 20186
-// Function ID: 20187
+// Module ID: 20511
+// Function ID: 20512
 // Name: handleIncomingURL
-// Dependencies: [5, 4762, 5654, 2118, 1071, 3, 8268, 20185, 6494, 1255, 15072, 5628, 14776, 5633, 1253, 7262, 17460, 20187, 2]
+// Dependencies: [5, 4950, 5909, 2120, 1071, 3, 8308, 20510, 8508, 1257, 5904, 5816, 5903, 5821, 1255, 7877, 17726, 20512, 2]
 // Exports: default
 
-// Module 20186 (handleIncomingURL)
+// Module 20511 (handleIncomingURL)
 import LoggerDefault from "Logger" /* 3 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 6494 */;
-import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 8268 */;
-import handleSupportedURLDefault from "handleSupportedURL" /* 15072 */;
-import DeepLinkTypes from "DeepLinkTypes" /* 20185 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import handleSupportedURLDefault from "handleSupportedURL" /* 5904 */;
+import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 8308 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8508 */;
+import DeepLinkTypes from "DeepLinkTypes" /* 20510 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5654 */;
-import AppStateStore from "AppStateStore" /* 2118 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5909 */;
+import AppStateStore from "AppStateStore" /* 2120 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -53,7 +53,7 @@ let obj = function _handleIncomingURL() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -175,18 +175,18 @@ let obj = function _handleIncomingURL() {
                       }
                     }
                     c8 = 3;
-                    return { value: "HermesInternal", done: null };
+                    return { value: "JSON", done: null };
                   } else {
                     const parts = url.split("voice/");
                     if (2 !== parts.length) {
                       c8 = 3;
-                      return { value: "HermesInternal", done: null };
+                      return { value: "JSON", done: null };
                     } else {
                       const str36 = parts[1];
                       const parts1 = str36.split("/");
                       if (0 === parts1.length) {
                         c8 = 3;
-                        return { value: "HermesInternal", done: null };
+                        return { value: "JSON", done: null };
                       } else if ("user" !== parts1[0]) {
                         if ("invite" === parts1[0]) {
                           const obj13 = { payload: obj14, isAppStartupNavigation };
@@ -226,7 +226,7 @@ let obj = function _handleIncomingURL() {
                 }
               }
               c8 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: null };
             }
           } else if (1 === tmp4) {
             c6 = 0;

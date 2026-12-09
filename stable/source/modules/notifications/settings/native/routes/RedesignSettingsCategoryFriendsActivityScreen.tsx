@@ -1,17 +1,18 @@
-// Module ID: 17442
-// Function ID: 17443
+// Module ID: 17708
+// Function ID: 17709
 // Name: RedesignSettingsCategoryFriendsActivityScreen
-// Dependencies: [19, 8712, 21, 17432, 1112, 11942, 5474, 16906, 17433, 2]
+// Dependencies: [19, 9614, 21, 17698, 1112, 12030, 3227, 5662, 17173, 17699, 2]
 
-// Module 17442 (RedesignSettingsCategoryFriendsActivityScreen)
+// Module 17708 (RedesignSettingsCategoryFriendsActivityScreen)
 import Fragment from "Fragment" /* 21 */;
-import intl2 from "intl" /* 1112 */;
-import useMountEffectDefault from "useMountEffect" /* 5474 */;
-import SettingsConstants from "SettingsConstants" /* 8712 */;
-import SettingBuilders from "SettingBuilders" /* 11942 */;
-import FamilyCenterAgeGroupPrefetch from "FamilyCenterAgeGroupPrefetch" /* 16906 */;
-import MobileNotifSettingsRouteBuilders from "MobileNotifSettingsRouteBuilders" /* 17432 */;
-import SystemNotifPermissionLayoutDefault from "SystemNotifPermissionLayout" /* 17433 */;
+import intl5 from "intl" /* 1112 */;
+import _modDef3227 from "module_3227" /* 3227 */;
+import useMountEffectDefault from "useMountEffect" /* 5662 */;
+import SettingsConstants from "SettingsConstants" /* 9614 */;
+import SettingBuilders from "SettingBuilders" /* 12030 */;
+import FamilyCenterAgeGroupPrefetch from "FamilyCenterAgeGroupPrefetch" /* 17173 */;
+import MobileNotifSettingsRouteBuilders from "MobileNotifSettingsRouteBuilders" /* 17698 */;
+import SystemNotifPermissionLayoutDefault from "SystemNotifPermissionLayout" /* 17699 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -22,33 +23,47 @@ const memoResult = react.memo(function RedesignSettingsCategoryFriendsActivitySc
   let unavailableNode;
   const memo = react.useMemo(() => {
     let createList;
+    let createList2;
     let intl;
+    let intl2;
+    let intl3;
+    let intl4;
     let items1;
     let items2;
     let items3;
     let items4;
-    let obj4;
-    let obj6;
-    let obj7;
+    let obj5;
+    let obj8;
     const obj = MobileNotifSettingsRouteBuilders;
-    const categoryFriendsActivitySettingsSection = obj.buildCategoryFriendsActivitySettingsSection();
+    const friendActivityTitleSettingsSection = obj.buildFriendActivityTitleSettingsSection();
+    const obj2 = MobileNotifSettingsRouteBuilders;
+    const categoryFriendsActivitySettingsSection = obj2.buildCategoryFriendsActivitySettingsSection();
     const items = [constants.REDESIGN_FRIEND_ANNIVERSARY_NOTIFICATIONS];
-    const obj2 = { label: intl.string(intl2.t["0YtG+k"]), settings: items1 };
-    intl = intl2.intl;
+    const obj3 = { label: intl.string(intl5.t["0YtG+k"]), settings: items1 };
+    intl = intl5.intl;
     items1 = [, ];
     ({ REDESIGN_SCREEN_DOWNTIME_SCHEDULE_NOTIFICATIONS: arr2[0], REDESIGN_SCREEN_DOWNTIME_REMINDER_NOTIFICATIONS: arr2[1] } = constants);
-    const obj3 = { node: createList(obj4), unavailableNode: obj6.createList(obj7) };
-    obj4 = { sections: items3 };
-    const obj5 = { settings: items2 };
+    const obj4 = { node: createList(obj5), unavailableNode: createList2(obj8) };
+    obj5 = { sections: items3 };
+    const obj6 = { label: intl2.string(_modDef3227.B0OBFd), settings: items2 };
     createList = SettingBuilders.createList;
     SettingBuilders;
-    const merged = Object.assign(categoryFriendsActivitySettingsSection);
+    const merged = Object.assign(friendActivityTitleSettingsSection);
+    intl2 = intl5.intl;
     items2 = [...items];
-    items3 = [obj5, obj2];
-    obj7 = { sections: items4 };
-    items4 = [{ settings: items }, obj2];
-    obj6 = SettingBuilders;
-    return obj3;
+    items3 = [obj6, , ];
+    const obj7 = { label: intl3.string(_modDef3227.wB1ASV) };
+    const merged1 = Object.assign(categoryFriendsActivitySettingsSection);
+    intl3 = intl5.intl;
+    items3[1] = obj7;
+    items3[2] = obj3;
+    obj8 = { sections: items4 };
+    const obj9 = { label: intl4.string(_modDef3227.B0OBFd), settings: items };
+    createList2 = SettingBuilders.createList;
+    SettingBuilders;
+    intl4 = intl5.intl;
+    items4 = [obj9, obj3];
+    return obj4;
   }, []);
   ({ node, unavailableNode } = memo);
   const tmp2 = useMountEffectDefault;

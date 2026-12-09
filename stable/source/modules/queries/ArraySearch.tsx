@@ -1,10 +1,10 @@
-// Module ID: 12943
-// Function ID: 12944
+// Module ID: 13100
+// Function ID: 13101
 // Name: ArraySearch
 // Dependencies: [2]
 // Exports: queryData
 
-// Module 12943 (ArraySearch)
+// Module 13100 (ArraySearch)
 import size from "module_2" /* 2 */;
 
 function sortGroup(arr, arg1) {

@@ -1,19 +1,19 @@
-// Module ID: 14286
-// Function ID: 14287
+// Module ID: 14546
+// Function ID: 14547
 // Name: VoiceChannelBadge
-// Dependencies: [17, 4762, 4845, 5561, 1071, 14287, 7636, 6410, 6419, 2]
+// Dependencies: [17, 4950, 5033, 5749, 1071, 14547, 7154, 6882, 6891, 2]
 // Exports: createVoiceChannelBadge
 
-// Module 14286 (VoiceChannelBadge)
+// Module 14546 (VoiceChannelBadge)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import shouldAgeVerifyForAgeGate from "shouldAgeVerifyForAgeGate" /* 6410 */;
-import AgeGateUtils from "AgeGateUtils" /* 6419 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 7636 */;
-import VoiceChannelBadgeExperiment from "VoiceChannelBadgeExperiment" /* 14287 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import PermissionStore from "PermissionStore" /* 4845 */;
-import VoiceStateStore from "VoiceStateStore" /* 5561 */;
+import shouldAgeVerifyForAgeGate from "shouldAgeVerifyForAgeGate" /* 6882 */;
+import AgeGateUtils from "AgeGateUtils" /* 6891 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 7154 */;
+import VoiceChannelBadgeExperiment from "VoiceChannelBadgeExperiment" /* 14547 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import PermissionStore from "PermissionStore" /* 5033 */;
+import VoiceStateStore from "VoiceStateStore" /* 5749 */;
 import size from "module_2" /* 2 */;
 
 const Image = react_native.Image;

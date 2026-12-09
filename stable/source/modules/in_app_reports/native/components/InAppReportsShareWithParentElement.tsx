@@ -1,13 +1,13 @@
-// Module ID: 10364
-// Function ID: 10365
+// Module ID: 14754
+// Function ID: 14755
 // Name: InAppReportsShareWithParentElement
-// Dependencies: [32, 19, 21, 8337, 5594, 1112, 6509, 10363, 10142, 2]
+// Dependencies: [32, 19, 21, 8273, 5782, 1112, 7903, 14753, 12939, 2]
 // Exports: default
 
-// Module 10364 (InAppReportsShareWithParentElement)
+// Module 14754 (InAppReportsShareWithParentElement)
 import Fragment from "Fragment" /* 21 */;
-import FamilyCenterActionCreators from "FamilyCenterActionCreators" /* 8337 */;
-import InAppReportsUpsellsTableRowDefault from "InAppReportsUpsellsTableRow" /* 10363 */;
+import FamilyCenterActionCreators from "FamilyCenterActionCreators" /* 8273 */;
+import InAppReportsUpsellsTableRowDefault from "InAppReportsUpsellsTableRow" /* 14753 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -48,7 +48,7 @@ export default function _default(parents) {
     if (tmp5 != null) {
       username1 = tmp5.username;
     }
-    let obj = { title: formatToPlainString2(HqyWeO, obj2), disabledTitle: formatToPlainString(BlAMme, obj3), icon: tmp8(parents(10142).ShareIcon, {}), description: intl2.string(parents(1112).t["5l/hlt"]), disabled: first, onPress: tmp3 };
+    let obj = { title: formatToPlainString2(HqyWeO, obj2), disabledTitle: formatToPlainString(BlAMme, obj3), icon: tmp8(parents(12939).ShareIcon, {}), description: intl2.string(parents(1112).t["5l/hlt"]), disabled: first, onPress: tmp3 };
     formatToPlainString2(HqyWeO, obj2);
     const tmp10 = InAppReportsUpsellsTableRowDefault;
     let intl = tmp16(1112).intl;

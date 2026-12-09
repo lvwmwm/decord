@@ -1,13 +1,13 @@
-// Module ID: 2122
-// Function ID: 2123
+// Module ID: 2124
+// Function ID: 2125
 // Name: ZoomedInTelemetry
-// Dependencies: [5, 2123, 2124, 2126, 2128, 1255, 2]
+// Dependencies: [5, 2125, 2126, 2128, 2130, 1257, 2]
 
-// Module 2122 (ZoomedInTelemetry)
-import ZoomedInAnalyticsExperiment from "ZoomedInAnalyticsExperiment" /* 2123 */;
-import TelemetryRingNative2 from "TelemetryRingNative" /* 2126 */;
+// Module 2124 (ZoomedInTelemetry)
+import ZoomedInAnalyticsExperiment from "ZoomedInAnalyticsExperiment" /* 2125 */;
+import TelemetryRingNative2 from "TelemetryRingNative" /* 2128 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import BaseTelemetryExportChannel from "BaseTelemetryExportChannel" /* 2124 */;
+import BaseTelemetryExportChannel from "BaseTelemetryExportChannel" /* 2126 */;
 import size from "module_2" /* 2 */;
 
 const TelemetryRingNative = TelemetryRingNative2;
@@ -50,7 +50,7 @@ class ZoomedInTelemetryImpl extends BaseTelemetryExportChannel {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         while (true) {

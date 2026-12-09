@@ -1,17 +1,17 @@
-// Module ID: 7535
-// Function ID: 7536
+// Module ID: 7586
+// Function ID: 7587
 // Name: ProviderConnectionCard
-// Dependencies: [5, 19, 1071, 21, 5122, 6691, 1112, 7536, 7537, 1255, 5650, 1412, 4920, 1186, 5609, 7531, 2]
+// Dependencies: [5, 19, 1071, 21, 5310, 6236, 1112, 7587, 7588, 1257, 6071, 1414, 5108, 1187, 5797, 7582, 2]
 // Exports: default
 
-// Module 7535 (ProviderConnectionCard)
+// Module 7586 (ProviderConnectionCard)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import native from "native" /* 1186 */;
-import AvatarUtils from "AvatarUtils" /* 1412 */;
-import shared from "shared" /* 4920 */;
-import LinkIcon from "LinkIcon" /* 5609 */;
-import PlatformsDefault from "Platforms" /* 6691 */;
+import native from "native" /* 1187 */;
+import AvatarUtils from "AvatarUtils" /* 1414 */;
+import shared from "shared" /* 5108 */;
+import LinkIcon from "LinkIcon" /* 5797 */;
+import PlatformsDefault from "Platforms" /* 6236 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -75,7 +75,7 @@ export default function ProviderConnectionCard(connection) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -111,7 +111,7 @@ export default function ProviderConnectionCard(connection) {
             return obj;
           } else {
             guildId = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } catch (tmp8) {
           guildId = 3;

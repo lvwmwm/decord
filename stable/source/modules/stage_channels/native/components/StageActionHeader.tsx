@@ -1,50 +1,50 @@
-// Module ID: 11055
-// Function ID: 11056
+// Module ID: 10604
+// Function ID: 10605
 // Name: StageActionHeader
-// Dependencies: [19, 17, 6620, 4762, 6664, 4784, 4767, 10885, 1071, 21, 575, 4913, 4910, 5467, 1255, 5650, 10606, 6429, 6494, 504, 10916, 11056, 1112, 5649, 1186, 6543, 6537, 4320, 11057, 5504, 11058, 1628, 5529, 5468, 7619, 11059, 6497, 8017, 11060, 11061, 8051, 10887, 10895, 10896, 10900, 11062, 11063, 2]
+// Dependencies: [19, 17, 6991, 4950, 7034, 4972, 4955, 10355, 1071, 21, 575, 5101, 5098, 5655, 1257, 6071, 10078, 6188, 8508, 504, 10389, 10605, 1112, 6187, 1187, 6919, 6913, 4414, 8143, 5692, 10606, 1630, 5717, 5656, 8165, 10607, 7893, 8522, 10608, 10609, 10488, 10357, 10365, 10366, 10371, 10610, 10611, 2]
 // Exports: closeStageModal
 
-// Module 11055 (StageActionHeader)
+// Module 10604 (StageActionHeader)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import native from "native" /* 1186 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1628 */;
-import _modDef4320 from "module_4320" /* 4320 */;
-import NavigatorConstants from "NavigatorConstants" /* 5467 */;
-import LinearGradientDefault from "LinearGradient" /* 5468 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import useChannelNameDefault from "useChannelName" /* 5529 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5649 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5650 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6429 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 6494 */;
-import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 6497 */;
-import StageChannelParticipants from "StageChannelParticipants" /* 6537 */;
-import StageChannelParticipantStoreHooks from "StageChannelParticipantStoreHooks" /* 6543 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7619 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 8051 */;
-import StatusBarDefault from "StatusBar" /* 10606 */;
-import StageMusicActionCreators from "StageMusicActionCreators" /* 10900 */;
-import ChannelCallNavigatorIconDefault from "ChannelCallNavigatorIcon" /* 10916 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 11056 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 11057 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 11058 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 11059 */;
-import useMyCurrentStageChannelRoleDefault from "useMyCurrentStageChannelRole" /* 11062 */;
-import ChannelCallHeaderButtons from "ChannelCallHeaderButtons" /* 11063 */;
+import native from "native" /* 1187 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import _modDef4414 from "module_4414" /* 4414 */;
+import NavigatorConstants from "NavigatorConstants" /* 5655 */;
+import LinearGradientDefault from "LinearGradient" /* 5656 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import useChannelNameDefault from "useChannelName" /* 5717 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6071 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 6187 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
+import StageChannelParticipants from "StageChannelParticipants" /* 6913 */;
+import StageChannelParticipantStoreHooks from "StageChannelParticipantStoreHooks" /* 6919 */;
+import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 7893 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8143 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 8165 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 8508 */;
+import StatusBarDefault from "StatusBar" /* 10078 */;
+import StageMusicActionCreators from "StageMusicActionCreators" /* 10371 */;
+import ChannelCallNavigatorIconDefault from "ChannelCallNavigatorIcon" /* 10389 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10488 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 10605 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 10606 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 10607 */;
+import useMyCurrentStageChannelRoleDefault from "useMyCurrentStageChannelRole" /* 10610 */;
+import ChannelCallHeaderButtons from "ChannelCallHeaderButtons" /* 10611 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 6620 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 6664 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import StageInstanceStore from "StageInstanceStore" /* 4767 */;
-import StageMusicStore from "StageMusicStore" /* 10885 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 6991 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 7034 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import StageInstanceStore from "StageInstanceStore" /* 4955 */;
+import StageMusicStore from "StageMusicStore" /* 10355 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
-import ColorUtils_mod from "ColorUtils" /* 4910 */;
+import createStyles_mod from "createStyles" /* 5101 */;
+import ColorUtils_mod from "ColorUtils" /* 5098 */;
 import size from "module_2" /* 2 */;
 
 let ColorUtils;
@@ -69,7 +69,7 @@ function HideStageChannelCallIcon(channel) {
   items = [GuildReadStateStore];
   const stateFromStores = obj.useStateFromStores(items, () => totalMentionCount.getTotalMentionCount());
   let obj2 = {
-    source: AssetRegistryDefault2,
+    source: AssetRegistryDefault3,
     accessibilityLabel: intl.string(channel(1112).t.cpT0Cq),
     onPress: function handleClose() {
       const track = AnalyticsUtilsDefault.track;
@@ -90,7 +90,7 @@ function HideStageChannelCallIcon(channel) {
     },
     containerStyle: tmp.iconBackground,
     disableBackground: true,
-    children: closure_13(channel(1186).MaskedBadge, { value: stateFromStores, maskStyle: {} })
+    children: closure_13(channel(1187).MaskedBadge, { value: stateFromStores, maskStyle: {} })
   };
   const tmp3 = ChannelCallNavigatorIconDefault;
   intl = channel(1112).intl;
@@ -104,8 +104,8 @@ function StageParticipantCounts(channelId) {
   const obj2 = StageChannelParticipantStoreHooks;
   const stageParticipantsCount = obj2.useStageParticipantsCount(channelId, StageChannelParticipants.StageChannelParticipantNamedIndex.AUDIENCE);
   const intl = intl2.intl;
-  const obj3 = { style: tmp.counts, pointerEvents: "none", accessible: true, accessibilityLabel: intl.formatToPlainString(_modDef4320.TdMGe4, { speakerCount: actualStageSpeakerCount, audienceCount: stageParticipantsCount }), children: items };
-  const obj4 = { source: AssetRegistryDefault3, size: native.Icon.Sizes.SMALL, style: tmp.icon };
+  const obj3 = { style: tmp.counts, pointerEvents: "none", accessible: true, accessibilityLabel: intl.formatToPlainString(_modDef4414.TdMGe4, { speakerCount: actualStageSpeakerCount, audienceCount: stageParticipantsCount }), children: items };
+  const obj4 = { source: AssetRegistryDefault, size: native.Icon.Sizes.SMALL, style: tmp.icon };
   const Icon = native.Icon;
   items = [map1(Icon, obj4), map1(Text_Text.Text, { variant: "body-xs/normal", children: actualStageSpeakerCount }), , ];
   const obj5 = { source: AssetRegistryDefault4, size: native.Icon.Sizes.SMALL, style: tmp.icon };
@@ -166,7 +166,7 @@ class StageChannelCallHeader {
     items4 = [tmp13Result, , , ];
     let topic;
     const obj6 = { pointerEvents: "none", style: tmp.leftTitleContainer, children: items5 };
-    const Text = tmp8(5504).Text;
+    const Text = tmp8(5692).Text;
     if (stateFromStores != null) {
       topic = stateFromStores.topic;
     }
@@ -177,11 +177,11 @@ class StageChannelCallHeader {
     let tmp11Result = null != stateFromStores;
     if (tmp11Result) {
       const obj7 = { style: tmp.stageInfo, children: items6 };
-      const obj8 = { source: AssetRegistryDefault, size: channel(1186).Icon.Sizes.SMALL, disableColor: true };
-      const Icon = tmp8(1186).Icon;
+      const obj8 = { source: AssetRegistryDefault2, size: channel(1187).Icon.Sizes.SMALL, disableColor: true };
+      const Icon = tmp8(1187).Icon;
       items6 = [closure_13(Icon, obj8), ];
       const obj9 = { variant: "body-xs/normal", style: tmp.stageInfoTopic, lineClamp: 1, children: tmp7 };
-      items6[1] = closure_13(channel(5504).Text, obj9);
+      items6[1] = closure_13(channel(5692).Text, obj9);
       tmp11Result = tmp11(tmp12, obj7);
     }
     items5[1] = tmp11Result;
@@ -290,7 +290,7 @@ class MusicMuteButton {
     items = [StageMusicStore];
     stateFromStores = obj.useStateFromStores(items, () => muted.isMuted());
     let tmp6Result = null;
-    const obj2 = stateFromStores(10887);
+    const obj2 = stateFromStores(10357);
     if (obj2.useShowStageMusicMuteButton(channelId)) {
       let stringResult;
       const tmp8 = ChannelCallNavigatorIconDefault;
@@ -307,7 +307,7 @@ class MusicMuteButton {
       const obj3 = {
         accessibilityLabel: stringResult,
         containerStyle: tmp.iconBackground,
-        source: tmp7(stateFromStores ? 10895 : 10896),
+        source: tmp7(stateFromStores ? 10365 : 10366),
         onPress() {
             const obj = StageMusicActionCreators;
             return obj.updateStageMusicMuted(!stateFromStores);

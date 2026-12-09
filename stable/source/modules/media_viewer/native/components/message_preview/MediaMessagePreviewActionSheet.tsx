@@ -1,13 +1,13 @@
-// Module ID: 10179
-// Function ID: 10180
+// Module ID: 14208
+// Function ID: 14209
 // Name: MediaMessagePreviewActionSheet
-// Dependencies: [19, 21, 4738, 10180, 5127, 1098, 7545, 5594, 10181, 7553, 7555, 10146, 1112, 10383, 10274, 2]
+// Dependencies: [19, 21, 4926, 10833, 5315, 1098, 7596, 5782, 8250, 7604, 7606, 11802, 1112, 11141, 9850, 2]
 
-// Module 10179 (MediaMessagePreviewActionSheet)
+// Module 14208 (MediaMessagePreviewActionSheet)
 import router_utils from "router_utils" /* 1098 */;
-import ToastUtils from "ToastUtils" /* 5594 */;
-import ClipboardUtils from "ClipboardUtils" /* 7545 */;
-import ReportModals from "ReportModals" /* 10181 */;
+import ToastUtils from "ToastUtils" /* 5782 */;
+import ClipboardUtils from "ClipboardUtils" /* 7596 */;
+import ReportModals from "ReportModals" /* 8250 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

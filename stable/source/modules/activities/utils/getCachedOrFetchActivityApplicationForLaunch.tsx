@@ -1,15 +1,15 @@
-// Module ID: 10706
-// Function ID: 10707
+// Module ID: 10177
+// Function ID: 10178
 // Name: getCachedOrFetchActivityApplicationForLaunch
-// Dependencies: [5, 2164, 2142, 4762, 10670, 10707, 10708, 2]
+// Dependencies: [5, 2166, 2144, 4950, 10099, 10178, 10179, 2]
 // Exports: default
 
-// Module 10706 (getCachedOrFetchActivityApplicationForLaunch)
-import fetchShelf from "fetchShelf" /* 10670 */;
+// Module 10177 (getCachedOrFetchActivityApplicationForLaunch)
+import fetchShelf from "fetchShelf" /* 10099 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2164 */;
-import ApplicationRecord from "ApplicationRecord" /* 2142 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import ApplicationRecord from "ApplicationRecord" /* 2144 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
 import size from "module_2" /* 2 */;
 
 let application, channel, closure_2, closure_3;
@@ -31,7 +31,7 @@ let obj = function _getCachedOrFetchActivityApplicationForLaunch() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

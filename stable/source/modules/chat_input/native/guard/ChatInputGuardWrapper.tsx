@@ -1,27 +1,27 @@
-// Module ID: 13325
-// Function ID: 13326
+// Module ID: 13484
+// Function ID: 13485
 // Name: ChatInputGuardWrapper
-// Dependencies: [19, 4846, 4766, 4825, 4784, 6531, 4855, 1386, 12831, 1071, 7420, 21, 504, 6885, 4832, 4851, 13326, 13327, 11791, 11790, 13328, 13329, 5650, 7740, 6429, 7419, 2119, 7422, 7342, 12017, 11651, 13331, 13340, 13339, 5617, 1112, 13342, 13345, 13346, 13347, 13352, 13353, 13356, 13357, 8048, 13359, 2]
+// Dependencies: [19, 5034, 4954, 5013, 4972, 6857, 5043, 1388, 13028, 1071, 7457, 21, 504, 7121, 5020, 5039, 13485, 13486, 11890, 11889, 13487, 13488, 6071, 7908, 6188, 7456, 2121, 7459, 7246, 12118, 11752, 13491, 13500, 13499, 5805, 1112, 13502, 13506, 13507, 13508, 13512, 13513, 13516, 13517, 8667, 13519, 2]
 // Exports: default
 
-// Module 13325 (ChatInputGuardWrapper)
+// Module 13484 (ChatInputGuardWrapper)
 import Fragment from "Fragment" /* 21 */;
-import ChannelRecord from "ChannelRecord" /* 4766 */;
-import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 4832 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5650 */;
-import MemberVerificationUtils from "MemberVerificationUtils" /* 6885 */;
-import PhoneConstants from "PhoneConstants" /* 7420 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7740 */;
-import navigateToThreadCreation from "navigateToThreadCreation" /* 11651 */;
-import GuildRoleConnectionsModalActionCreators from "GuildRoleConnectionsModalActionCreators" /* 12017 */;
-import ChatInputConstants from "ChatInputConstants" /* 12831 */;
+import ChannelRecord from "ChannelRecord" /* 4954 */;
+import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5020 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 6071 */;
+import MemberVerificationUtils from "MemberVerificationUtils" /* 7121 */;
+import PhoneConstants from "PhoneConstants" /* 7457 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 7908 */;
+import navigateToThreadCreation from "navigateToThreadCreation" /* 11752 */;
+import GuildRoleConnectionsModalActionCreators from "GuildRoleConnectionsModalActionCreators" /* 12118 */;
+import ChatInputConstants from "ChatInputConstants" /* 13028 */;
 import react from "react" /* 19 */;
-import LurkingStore from "LurkingStore" /* 4846 */;
-import GuildMemberStore from "GuildMemberStore" /* 4825 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6531 */;
-import RelationshipStore from "RelationshipStore" /* 4855 */;
-import UserStore from "UserStore" /* 1386 */;
+import LurkingStore from "LurkingStore" /* 5034 */;
+import GuildMemberStore from "GuildMemberStore" /* 5013 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6857 */;
+import RelationshipStore from "RelationshipStore" /* 5043 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -29,7 +29,7 @@ let closure_12;
 let map1;
 let tmp6;
 let unpackModuleId;
-const AutomodPermissionUtils = tmp6(4851);
+const AutomodPermissionUtils = tmp6(5039);
 const isThread = ChannelRecord.isThread;
 const TextAreaCta = ChatInputConstants.TextAreaCta;
 ({ AnalyticEvents: unpackModuleId, ChannelTypes: closure_12, VerificationCriteria: map1 } = Constants);

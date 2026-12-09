@@ -1,20 +1,20 @@
-// Module ID: 17151
-// Function ID: 17152
+// Module ID: 17416
+// Function ID: 17417
 // Name: useCampaignDevTools
-// Dependencies: [32, 5, 19, 1387, 9143, 2188, 1386, 1388, 560, 1284, 504, 17152, 9193, 572, 17121, 2]
+// Dependencies: [32, 5, 19, 1389, 9220, 2190, 1388, 1390, 560, 1286, 504, 17417, 9270, 572, 17386, 2]
 // Exports: default
 
-// Module 17151 (useCampaignDevTools)
-import PremiumConstants from "PremiumConstants" /* 1388 */;
-import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9193 */;
-import OverridePremiumTypeActions from "OverridePremiumTypeActions" /* 17121 */;
+// Module 17416 (useCampaignDevTools)
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9270 */;
+import OverridePremiumTypeActions from "OverridePremiumTypeActions" /* 17386 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1387 */;
-import PromotionsStore from "PromotionsStore" /* 9143 */;
-import LocaleStore from "LocaleStore" /* 2188 */;
-import UserStore from "UserStore" /* 1386 */;
+import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1389 */;
+import PromotionsStore from "PromotionsStore" /* 9220 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
+import UserStore from "UserStore" /* 1388 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
@@ -65,7 +65,7 @@ let closure_13 = module_560.create((arg0) => {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -137,7 +137,7 @@ let closure_13 = module_560.create((arg0) => {
             closure_129_0({ campaignsLoading: false });
           }
           c5 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } catch (tmp29) {
         closure_2 = tmp29;
@@ -181,7 +181,7 @@ export default function useCampaignDevTools() {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -308,7 +308,7 @@ export default function useCampaignDevTools() {
   const obj3 = campaigns(504);
   const items1 = [closure_7];
   const stateFromStoresArray = obj3.useStateFromStoresArray(items1, () => closure_7.campaignOverrideRows);
-  const tmp9 = reload(17152)(stateFromStores, stateFromStoresArray);
+  const tmp9 = reload(17417)(stateFromStores, stateFromStoresArray);
   let obj4 = campaigns(504);
   const items2 = [obj];
   stateFromStores1 = obj4.useStateFromStores(items2, () => obj.locale);
@@ -323,7 +323,7 @@ export default function useCampaignDevTools() {
   if (componentsLoading) {
     items4 = [];
   } else {
-    const tmp4Result = campaigns(9193);
+    const tmp4Result = campaigns(9270);
     items4 = tmp4Result.campaignPreviewActions(tmp12, stateFromStoresArray, found);
   }
   const items5 = [end_date];
@@ -364,7 +364,7 @@ export default function useCampaignDevTools() {
   }
   if (!componentsLoading) {
     if (null != found) {
-      const tmp4Result4 = campaigns(9193);
+      const tmp4Result4 = campaigns(9270);
       tmp4Result4.campaignDetails(found, stateFromStoresArray);
     }
     obj5.details = [];

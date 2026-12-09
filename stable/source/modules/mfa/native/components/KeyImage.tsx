@@ -1,15 +1,15 @@
-// Module ID: 16099
-// Function ID: 16100
+// Module ID: 16358
+// Function ID: 16359
 // Name: KeyImage
-// Dependencies: [17, 21, 4913, 575, 16100, 2]
+// Dependencies: [17, 21, 5101, 575, 16359, 2]
 // Exports: KeyImage
 
-// Module 16099 (KeyImage)
+// Module 16358 (KeyImage)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import SecurityKeySpotIllustration from "SecurityKeySpotIllustration" /* 16100 */;
-import createStyles from "createStyles" /* 4913 */;
+import SecurityKeySpotIllustration from "SecurityKeySpotIllustration" /* 16359 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;

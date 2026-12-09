@@ -1,20 +1,20 @@
-// Module ID: 8120
-// Function ID: 8121
+// Module ID: 6417
+// Function ID: 6418
 // Name: EntitlementStore
-// Dependencies: [2165, 2162, 6674, 1388, 504, 12, 8121, 8122, 2172, 1074, 572, 2]
+// Dependencies: [2167, 2164, 6418, 1390, 504, 12, 6419, 6420, 2174, 1074, 572, 2]
 
-// Module 8120 (EntitlementStore)
+// Module 6417 (EntitlementStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedAll from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import FractionalPremiumSKUs from "FractionalPremiumSKUs" /* 1074 */;
-import PremiumConstants from "PremiumConstants" /* 1388 */;
-import EntitlementTypes from "EntitlementTypes" /* 2172 */;
-import LibraryApplicationUtils from "LibraryApplicationUtils" /* 8121 */;
-import EntitlementSourceTypes from "EntitlementSourceTypes" /* 8122 */;
-import EntitlementRecord from "EntitlementRecord" /* 2165 */;
-import LibraryApplicationStore from "LibraryApplicationStore" /* 2162 */;
-import SKUStore from "SKUStore" /* 6674 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import EntitlementTypes from "EntitlementTypes" /* 2174 */;
+import LibraryApplicationUtils from "LibraryApplicationUtils" /* 6419 */;
+import EntitlementSourceTypes from "EntitlementSourceTypes" /* 6420 */;
+import EntitlementRecord from "EntitlementRecord" /* 2167 */;
+import LibraryApplicationStore from "LibraryApplicationStore" /* 2164 */;
+import SKUStore from "SKUStore" /* 6418 */;
 import size from "module_2" /* 2 */;
 
 let closure_10, closure_7, closure_9, set2;

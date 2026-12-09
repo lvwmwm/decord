@@ -1,16 +1,7 @@
 // Module ID: 5190
 // Function ID: 5191
-// Dependencies: [19, 17, 5191]
-// Exports: useEnsureGestureHandlerRootView
+// Dependencies: []
 
 // Module 5190
-import react_native from "react-native" /* 17 */;
-import react from "react" /* 19 */;
-import reactDefault from "react" /* 5191 */;
 
-const use = react.use;
-const Platform = react_native.Platform;
-
-export function useEnsureGestureHandlerRootView() {
-  use(reactDefault);
-}
+export default { uiViewClassName: "RiveView", supportsRawText: false, bubblingEventTypes: {}, directEventTypes: {}, validAttributes: { artboardName: true, stateMachineName: true, autoPlay: true, file: true, alignment: true, fit: true, layoutScaleFactor: true, dataBind: true, onError: true, hybridRef: true } };

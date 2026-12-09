@@ -1,19 +1,19 @@
-// Module ID: 17473
-// Function ID: 17474
+// Module ID: 17739
+// Function ID: 17740
 // Name: useIdentityRegistrationStep
-// Dependencies: [5, 32, 19, 17462, 17463, 1071, 1500, 17459, 1112, 17474, 6363, 7376, 17471, 1091, 17461, 1501, 7391, 7385, 7260, 2]
+// Dependencies: [5, 32, 19, 17728, 17729, 1071, 1502, 17725, 1112, 17740, 5867, 7370, 17737, 1091, 17727, 1503, 7385, 7379, 7875, 2]
 // Exports: useIdentityRegistrationStep
 
-// Module 17473 (useIdentityRegistrationStep)
+// Module 17739 (useIdentityRegistrationStep)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1112 */;
-import ValidationUtilsDefault from "ValidationUtils" /* 7260 */;
-import PhoneOrEmailUtils from "PhoneOrEmailUtils" /* 7391 */;
+import PhoneOrEmailUtils from "PhoneOrEmailUtils" /* 7385 */;
+import ValidationUtilsDefault from "ValidationUtils" /* 7875 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 17462 */;
-import RegistrationConstants from "RegistrationConstants" /* 17463 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 17728 */;
+import RegistrationConstants from "RegistrationConstants" /* 17729 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -83,7 +83,7 @@ export function useIdentityRegistrationStep(REGISTER_IDENTITY, inputMode) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -102,7 +102,7 @@ export function useIdentityRegistrationStep(REGISTER_IDENTITY, inputMode) {
               found = undefined;
               const sum = ref.current + c6;
               phone = sum;
-              const obj7 = { email: "Array", phone: sum };
+              const obj7 = { email: "t", phone: sum };
               closure_2_7(obj7);
               step = closure_2_9(sourceState);
               ref = 1;
@@ -119,7 +119,7 @@ export function useIdentityRegistrationStep(REGISTER_IDENTITY, inputMode) {
             found = closure_5;
             if (closure_5 instanceof sourceState(navigation[10]).CaptchaCancelError) {
               c7 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: null };
             } else {
               let obj3 = sourceState(navigation[11]);
               tmp = obj3.getAuthenticationErrorsFromAPIError(closure_5);
@@ -171,7 +171,7 @@ export function useIdentityRegistrationStep(REGISTER_IDENTITY, inputMode) {
               sourceState,
               onPhoneTokenReceived(phoneToken) {
                       let obj3;
-                      const obj = { email: "r", phone, phoneToken };
+                      const obj = { email: "isArray", phone, phoneToken };
                       closure_3_7(obj);
                       const obj2 = { step: constants.PHONE_VERIFICATION, toStep: obj3.getNextRegistrationTransitionStep(closure_0), actionType: constants2.SUCCESS };
                       obj3 = closure_0(navigation[14]);
@@ -194,7 +194,7 @@ export function useIdentityRegistrationStep(REGISTER_IDENTITY, inputMode) {
             obj13 = { phone };
             push(VERIFY_PHONE, obj12);
             c7 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } catch (tmp51) {
           closure_4 = tmp51;
@@ -213,7 +213,12 @@ export function useIdentityRegistrationStep(REGISTER_IDENTITY, inputMode) {
     return closure_0(...arguments);
   }, items1);
   if (inputMode === require("PhoneOrEmailUtils").PhoneOrEmailSelectorForceMode.PHONE) {
-    tmp14 = require("getError")("phone", tmp10);
+    let tmp16 = require("getError")("phone", tmp10);
+    const tmp15 = importDefault;
+    if (tmp16 == null) {
+      tmp16 = tmp15(tmp[17])("phone_token", tmp10);
+    }
+    tmp14 = tmp16;
   } else {
     let str = "email";
     tmp14 = require("getError")("email", tmp10);

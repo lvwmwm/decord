@@ -1,16 +1,16 @@
-// Module ID: 13206
-// Function ID: 13207
+// Module ID: 13357
+// Function ID: 13358
 // Name: SmartSearchUtils
-// Dependencies: [13207, 13205, 1071, 8576, 13209, 13210, 13208, 2]
+// Dependencies: [13358, 13356, 1071, 9077, 13360, 13361, 13359, 2]
 // Exports: getChannelFilterKey, getChannelIdsForFilterKey, getSmartSearchCitationsCount, getSmartSearchQuery, getSmartSearchStatus, isSmartSearchEmptyOrErrored, isSupportedSearchContext, parseConversationId
 
-// Module 13206 (SmartSearchUtils)
-import SearchConstants from "SearchConstants" /* 8576 */;
-import SmartSearchTypes from "SmartSearchTypes" /* 13208 */;
-import QueryTokenizer from "QueryTokenizer" /* 13209 */;
-import SearchUtils from "SearchUtils" /* 13210 */;
-import SmartSearchResultsStore from "SmartSearchResultsStore" /* 13207 */;
-import SmartSearchConstants from "SmartSearchConstants" /* 13205 */;
+// Module 13357 (SmartSearchUtils)
+import SearchConstants from "SearchConstants" /* 9077 */;
+import SmartSearchTypes from "SmartSearchTypes" /* 13359 */;
+import QueryTokenizer from "QueryTokenizer" /* 13360 */;
+import SearchUtils from "SearchUtils" /* 13361 */;
+import SmartSearchResultsStore from "SmartSearchResultsStore" /* 13358 */;
+import SmartSearchConstants from "SmartSearchConstants" /* 13356 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -101,14 +101,18 @@ export function isSmartSearchEmptyOrErrored(smartSearchStatus) {
   return tmp3;
 }
 export function getSmartSearchCitationsCount(searchContext, searchResultsQuery, arg2) {
+  let tmp = arg3;
+  if (arg3 === undefined) {
+    tmp = SmartSearchResultsStore;
+  }
   const obj = SearchUtils;
   const guildIdFromSearchContext = obj.getGuildIdFromSearchContext(searchContext);
   if (null == guildIdFromSearchContext) {
     return 0;
   } else {
-    const getAnswer = SmartSearchResultsStore.getAnswer;
-    const tmpResult = SearchUtils;
-    const answer = getAnswer(guildIdFromSearchContext, tmpResult.getSearchTabFetchId(searchContext, SearchTabs.MESSAGES, searchResultsQuery));
+    const getAnswer = tmp.getAnswer;
+    const tmp2Result = SearchUtils;
+    const answer = getAnswer(guildIdFromSearchContext, tmp2Result.getSearchTabFetchId(searchContext, SearchTabs.MESSAGES, searchResultsQuery));
     let num;
     if (answer != null) {
       num = answer.citations.length;

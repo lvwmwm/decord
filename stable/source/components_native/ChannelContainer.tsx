@@ -1,23 +1,23 @@
-// Module ID: 11103
-// Function ID: 11104
+// Module ID: 10652
+// Function ID: 10653
 // Name: ChannelContainer
-// Dependencies: [19, 17, 4846, 4762, 4816, 1071, 4759, 21, 4913, 5092, 11104, 504, 10672, 6417, 4945, 4746, 11729, 11730, 10876, 2]
+// Dependencies: [19, 17, 5034, 4950, 5004, 1071, 4947, 21, 5101, 5280, 10653, 504, 10101, 6889, 5133, 4934, 11824, 11825, 10347, 2]
 // Exports: ChannelContainer
 
-// Module 11103 (ChannelContainer)
+// Module 10652 (ChannelContainer)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
-import dismissible_content from "dismissible_content" /* 4746 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 4759 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 4945 */;
-import useChatLayoutDefault from "useChatLayout" /* 5092 */;
+import dismissible_content from "dismissible_content" /* 4934 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 4947 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5133 */;
+import useChatLayoutDefault from "useChatLayout" /* 5280 */;
 import react_mod from "react" /* 19 */;
-import LurkingStore from "LurkingStore" /* 4846 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4816 */;
+import LurkingStore from "LurkingStore" /* 5034 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -26,8 +26,8 @@ let c10;
 let tmp;
 let tmp2;
 let unpackModuleId;
-const NotificationsDefault = tmp2(11104);
-const useChannelStylesShared = tmp(11729);
+const NotificationsDefault = tmp2(10653);
+const useChannelStylesShared = tmp(11824);
 function NotificationsContainer() {
   let tmp4 = null;
   const tmp = closure_12();
@@ -79,7 +79,7 @@ export function ChannelContainer(children) {
   let voiceChannelId = stateFromStoresObject.voiceChannelId;
   let tmp5 = !isStageChannel;
   if (isStageChannel) {
-    tmp5 = channelId(10672)(voiceChannelId);
+    tmp5 = channelId(10101)(voiceChannelId);
   }
   const items1 = [LurkingStore];
   let isPrivateResult = null != channel;
@@ -92,9 +92,9 @@ export function ChannelContainer(children) {
     isPrivateResult = channel.isPrivate();
   }
   dependencyMap = isPrivateResult;
-  const tmp8 = channelId(6417)(isPrivateResult);
+  const tmp8 = channelId(6889)(isPrivateResult);
   react = tmp8;
-  const tmp9 = channelId(6417)(channelId);
+  const tmp9 = channelId(6889)(channelId);
   closure_4 = tmp9;
   const items2 = [channelId, tmp9, isPrivateResult, tmp8];
   const effect = react.useEffect(() => {
@@ -128,13 +128,13 @@ export function ChannelContainer(children) {
     tmp15 = null;
     if (stateFromStores) {
       const obj4 = { channel };
-      tmp15 = closure_10(tmp4(11730), obj4);
+      tmp15 = closure_10(tmp4(11825), obj4);
     }
   }
   items3 = [tmp15, children, ];
   if (tmp5) {
     const obj5 = { style: channelStyles.callPTTButton };
-    tmp5 = closure_10(tmp4(10876), obj5);
+    tmp5 = closure_10(tmp4(10347), obj5);
   }
   items3[2] = tmp5;
   items4 = [closure_11(closure_4, obj3), closure_10(NotificationsContainer, {})];

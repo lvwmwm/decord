@@ -1,18 +1,18 @@
-// Module ID: 15797
-// Function ID: 15798
+// Module ID: 16051
+// Function ID: 16052
 // Name: SoundboardManager
-// Dependencies: [5, 2131, 4816, 5961, 3, 15798, 6830, 15799, 15800, 10888, 2]
+// Dependencies: [5, 2133, 5004, 6981, 3, 16052, 10466, 16053, 16054, 10358, 2]
 
-// Module 15797 (SoundboardManager)
+// Module 16051 (SoundboardManager)
 import LoggerDefault from "Logger" /* 3 */;
-import SoundboardActionCreators from "SoundboardActionCreators" /* 6830 */;
-import SoundUtils from "SoundUtils" /* 10888 */;
-import getVolumeForSoundDefault from "getVolumeForSound" /* 15799 */;
+import SoundUtils from "SoundUtils" /* 10358 */;
+import SoundboardActionCreators from "SoundboardActionCreators" /* 10466 */;
+import getVolumeForSoundDefault from "getVolumeForSound" /* 16053 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import MediaEngineStore from "MediaEngineStore" /* 2131 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4816 */;
-import SoundboardStore from "SoundboardStore" /* 5961 */;
-import BaseSoundboardManager from "BaseSoundboardManager" /* 15798 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
+import SoundboardStore from "SoundboardStore" /* 6981 */;
+import BaseSoundboardManager from "BaseSoundboardManager" /* 16052 */;
 import size from "module_2" /* 2 */;
 
 let closure_2;
@@ -58,7 +58,7 @@ class SoundboardManager extends BaseSoundboardManager {
             if (null != value) {
               value.stop();
             }
-            const tmp14 = tmp6(15800)(soundId);
+            const tmp14 = tmp6(16054)(soundId);
             const obj2 = SoundUtils;
             const sound = obj2.createSound(tmp14, "soundboard_sound", tmp8);
             sound.volume = tmp8;
@@ -104,10 +104,10 @@ class SoundboardManager extends BaseSoundboardManager {
         const obj3 = closure_0(closure_2[6]);
         const result = obj3.reportSoundFinishedPlaying(c2, c3);
       }
-      await "HermesInternal";
+      await "JSON";
       closure_2 = tmp;
       ({ sound: c0, soundKey: c1, soundId: c2, userId: c3 } = closure_0);
-      return "Path";
+      return "formatToPlainString";
     });
     applyArgumentsResult._playSoundWithListener = function() {
       return closure_0(...arguments);

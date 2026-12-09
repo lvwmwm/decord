@@ -1,18 +1,18 @@
-// Module ID: 7496
-// Function ID: 7497
+// Module ID: 7546
+// Function ID: 7547
 // Name: Emoji
-// Dependencies: [19, 17, 1191, 21, 1378, 4863, 1186, 5600, 4920, 7497, 7498, 2]
+// Dependencies: [19, 17, 1192, 21, 1380, 5051, 1187, 5788, 5108, 7547, 7548, 2]
 // Exports: default
 
-// Module 7496 (Emoji)
+// Module 7546 (Emoji)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import PlatformUtils from "PlatformUtils" /* 1378 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 4863 */;
-import shared from "shared" /* 4920 */;
-import FastImageDefault from "FastImage" /* 5600 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 5051 */;
+import shared from "shared" /* 5108 */;
+import FastImageDefault from "FastImage" /* 5788 */;
 import react from "react" /* 19 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;
@@ -50,9 +50,9 @@ export default function Emoji(arg0) {
         const tmp10 = FastImageDefault;
         const tmpResult = shared;
         if (tmpResult.isThemeDark(ThemeStore.theme)) {
-          tmp9Result = tmp9(7497);
+          tmp9Result = tmp9(7547);
         } else {
-          tmp9Result = tmp9(7498);
+          tmp9Result = tmp9(7548);
         }
         obj5 = { uri: uRL };
         tmp6Result = tmp6(tmp10, obj4);
@@ -61,5 +61,5 @@ export default function Emoji(arg0) {
       return <tmp7 {...obj3} />;
     }
   }
-  tmp6Result = tmp6(tmp(1186).LegacyText, { style: textEmojiStyle, allowFontScaling: false, adjustsFontSizeToFit, children: name });
+  tmp6Result = tmp6(tmp(1187).LegacyText, { style: textEmojiStyle, allowFontScaling: false, adjustsFontSizeToFit, children: name });
 };

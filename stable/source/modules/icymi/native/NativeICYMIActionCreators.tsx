@@ -1,9 +1,9 @@
-// Module ID: 18117
-// Function ID: 18118
+// Module ID: 18386
+// Function ID: 18387
 // Name: NativeICYMIActionCreators
-// Dependencies: [5, 1071, 10046, 1284, 572, 5595, 1112, 2]
+// Dependencies: [5, 1071, 8984, 1286, 572, 5783, 1112, 2]
 
-// Module 18117 (NativeICYMIActionCreators)
+// Module 18386 (NativeICYMIActionCreators)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -33,7 +33,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -93,7 +93,7 @@ let obj = {
             c3 = 0;
           }
           constants = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         } catch (tmp21) {
           guild_score = tmp21;
           if (0 === c3) {

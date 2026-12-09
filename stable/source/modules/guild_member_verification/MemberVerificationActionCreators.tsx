@@ -1,19 +1,19 @@
-// Module ID: 7288
-// Function ID: 7289
+// Module ID: 7069
+// Function ID: 7070
 // Name: MemberVerificationActionCreators
-// Dependencies: [5, 4818, 4825, 5632, 1386, 1071, 1284, 5633, 572, 7289, 7293, 4949, 7294, 5860, 1112, 6349, 1255, 2]
+// Dependencies: [5, 5006, 5013, 5820, 1388, 1071, 1286, 5821, 572, 7070, 7074, 5137, 7075, 6104, 1112, 5850, 1257, 2]
 // Exports: showCoachmark
 
-// Module 7288 (MemberVerificationActionCreators)
+// Module 7069 (MemberVerificationActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
-import InviteCodeUtils from "InviteCodeUtils" /* 5633 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import InviteCodeUtils from "InviteCodeUtils" /* 5821 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ImpersonateStore from "ImpersonateStore" /* 4818 */;
-import GuildMemberStore from "GuildMemberStore" /* 4825 */;
-import InviteStore from "InviteStore" /* 5632 */;
-import UserStore from "UserStore" /* 1386 */;
+import ImpersonateStore from "ImpersonateStore" /* 5006 */;
+import GuildMemberStore from "GuildMemberStore" /* 5013 */;
+import InviteStore from "InviteStore" /* 5820 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -63,7 +63,7 @@ let obj = function _fetchVerificationForm() {
       const obj7 = { type: "MEMBER_VERIFICATION_FORM_FETCH_FAIL", guildId };
       const obj5 = closure_132_1(closure_132_2[8]);
       obj5.dispatch(obj7);
-      closure_1 = await "HermesInternal";
+      closure_1 = await "JSON";
       if (null == closure_1.body) {
         throw closure_1;
       }
@@ -101,7 +101,7 @@ obj = function _updateVerificationForm() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -141,7 +141,7 @@ obj = function _updateVerificationForm() {
             const obj5 = closure_133_1(closure_133_2[8]);
             obj5.dispatch(obj7);
             c7 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } catch (tmp5) {
           c7 = 3;
@@ -169,7 +169,7 @@ obj = function _updateVerificationFormDescription() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -209,7 +209,7 @@ obj = function _updateVerificationFormDescription() {
             const obj5 = closure_131_1(closure_131_2[8]);
             obj5.dispatch(obj7);
             c5 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } catch (tmp5) {
           c5 = 3;
@@ -237,7 +237,7 @@ obj = function _enableVerificationForm() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -268,7 +268,7 @@ obj = function _enableVerificationForm() {
             return { value, done: true };
           } else {
             c2 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } catch (tmp4) {
           c2 = 3;
@@ -304,7 +304,7 @@ obj = function _submitVerificationForm() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -328,7 +328,7 @@ obj = function _submitVerificationForm() {
               body = undefined;
               c8 = 1;
               c9 = 1;
-              return { value: "Path", done: true };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c8) {
             if (arg0 === 1) {
@@ -342,7 +342,7 @@ obj = function _submitVerificationForm() {
               const obj11 = closure_133_0(closure_133_2[10]);
               const result = obj11.updateImpersonatedData(guildId, obj6);
               c9 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: null };
             } else {
               c7 = 1;
               const HTTP = closure_133_0(closure_133_2[6]).HTTP;

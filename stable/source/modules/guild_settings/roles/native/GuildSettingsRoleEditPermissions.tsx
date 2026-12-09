@@ -1,25 +1,25 @@
-// Module ID: 19873
-// Function ID: 19874
+// Module ID: 20198
+// Function ID: 20199
 // Name: GuildSettingsRoleEditPermissions
-// Dependencies: [32, 19, 17, 4780, 4845, 1386, 1071, 21, 4913, 575, 4850, 38, 5504, 1112, 5127, 19874, 2119, 18589, 19871, 7427, 1255, 1083, 18593, 7556, 7348, 1186, 7785, 2]
+// Dependencies: [32, 19, 17, 4968, 5033, 1388, 1071, 21, 5101, 575, 5038, 38, 5692, 1112, 5315, 20199, 2121, 18874, 20196, 7464, 1257, 1083, 18878, 7607, 6198, 1187, 8624, 2]
 // Exports: default
 
-// Module 19873 (GuildSettingsRoleEditPermissions)
+// Module 20198 (GuildSettingsRoleEditPermissions)
 import nativeDefault from "native" /* 575 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import asyncRequire from "asyncRequire" /* 2119 */;
-import GuildRecord from "GuildRecord" /* 4780 */;
-import PermissionUtilsAll from "PermissionUtils" /* 4850 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import GuildRecord from "GuildRecord" /* 4968 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5038 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import PermissionStore from "PermissionStore" /* 4845 */;
-import UserStore_mod from "UserStore" /* 1386 */;
+import PermissionStore from "PermissionStore" /* 5033 */;
+import UserStore_mod from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let permissions;
@@ -109,7 +109,7 @@ export default function GuildSettingsRoleEditPermission(guild) {
   }
   if (tmp19Result) {
     let obj3 = { variant: "body-sm/medium", color: "text-muted", children: intl.format(guild(1112).t.ZhSOBy, obj4) };
-    let Text = guild(5504).Text;
+    let Text = guild(5692).Text;
     intl = guild(1112).intl;
     obj4 = { onTemplateOpen: obj5 };
     obj5 = {
@@ -118,7 +118,7 @@ export default function GuildSettingsRoleEditPermission(guild) {
           const openLazy = ActionSheetActionCreatorsDefault.openLazy;
           ActionSheetActionCreatorsDefault;
           const obj = { permissionsEdited, onPermissionsChanged: dependencyMap, guildId: guild.id };
-          const tmp3 = asyncRequire(19874, dependencyMap.paths);
+          const tmp3 = asyncRequire(20199, dependencyMap.paths);
           openLazy(tmp3, "role-permission-templates-" + guild.id + "-" + role.id, obj);
         },
       accessibilityRole: "button"
@@ -126,7 +126,7 @@ export default function GuildSettingsRoleEditPermission(guild) {
     tmp19Result = tmp19(Text, obj3);
   }
   const tmp19Result3 = closure_14(closure_6, { children: tmp19Result });
-  const tmp15Result = role(18589);
+  const tmp15Result = role(18874);
   const guildPermissionSpec = tmp15Result.generateGuildPermissionSpec(guild);
   const mapped = guildPermissionSpec.map((permissions) => {
     const obj = {
@@ -146,8 +146,8 @@ export default function GuildSettingsRoleEditPermission(guild) {
   const mapped1 = found.map((title) => ({ title: title.title, data: title.permissions }));
   const children = [, , , ];
   const tmp25 = mapped1.length > 0;
-  children[0] = closure_14(role(19871), { role });
-  let obj6 = { children: tmp19(guild(7427).SearchBar, obj7) };
+  children[0] = closure_14(role(20196), { role });
+  let obj6 = { children: tmp19(guild(7464).SearchBar, obj7) };
   obj7 = {
     size: "md",
     onChange: function handleSearchQuery(str) {
@@ -256,8 +256,8 @@ export default function GuildSettingsRoleEditPermission(guild) {
     };
     tmp19Result4 = tmp19(closure_8, obj8);
   } else {
-    const obj9 = { Illustration: guild(7785).NoResultsAlt, style: null, bodyStyle: null, body: intl2.format(guild(1112).t.Psh5OO, obj11) };
-    const EmptyState = tmp28(1186).EmptyState;
+    const obj9 = { Illustration: guild(8624).NoResultsAlt, style: null, bodyStyle: null, body: intl2.format(guild(1112).t.Psh5OO, obj11) };
+    const EmptyState = tmp28(1187).EmptyState;
     ({ emptyState: obj10.style, emptyStateText: obj10.bodyStyle } = tmp);
     intl2 = tmp28(1112).intl;
     obj11 = { query };

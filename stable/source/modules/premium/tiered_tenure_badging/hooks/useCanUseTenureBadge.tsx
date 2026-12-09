@@ -1,13 +1,13 @@
-// Module ID: 14027
-// Function ID: 14028
+// Module ID: 9880
+// Function ID: 9881
 // Name: useCanUseTenureBadge
-// Dependencies: [1386, 504, 13964, 2]
+// Dependencies: [1388, 504, 9881, 2]
 // Exports: useCanUseTenureBadge
 
-// Module 14027 (useCanUseTenureBadge)
+// Module 9880 (useCanUseTenureBadge)
 import get_initialized from "get initialized" /* 504 */;
-import PremiumPerkGates from "PremiumPerkGates" /* 13964 */;
-import UserStore from "UserStore" /* 1386 */;
+import PremiumPerkGates from "PremiumPerkGates" /* 9881 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/tiered_tenure_badging/hooks/useCanUseTenureBadge.tsx");

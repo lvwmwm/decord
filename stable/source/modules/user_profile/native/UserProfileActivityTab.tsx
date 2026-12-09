@@ -1,18 +1,18 @@
-// Module ID: 14592
-// Function ID: 14593
+// Module ID: 15088
+// Function ID: 15089
 // Name: UserProfileActivityTab
-// Dependencies: [19, 17, 1071, 21, 4913, 575, 5504, 1112, 7255, 2187, 14593, 14596, 14459, 14597, 2]
+// Dependencies: [19, 17, 1071, 21, 5101, 575, 5692, 1112, 7870, 2189, 15089, 15092, 14957, 15093, 2]
 // Exports: default
 
-// Module 14592 (UserProfileActivityTab)
+// Module 15088 (UserProfileActivityTab)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import UserProfileRecentActivityCardDefault from "UserProfileRecentActivityCard" /* 14597 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import UserProfileRecentActivityCardDefault from "UserProfileRecentActivityCard" /* 15093 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -129,8 +129,8 @@ export default function UserProfileActivityTab(user) {
   ({ currentUser, guildId, cardStyle } = user);
   const channelId = user.channelId;
   let obj = { userId: user.id, currentUserId: currentUser.id, guildId };
-  ({ recent, isCurrentUser, hasCurrentActivity, hasRecentActivity } = cardStyle(14593)(obj));
-  cardStyle(14593)(obj);
+  ({ recent, isCurrentUser, hasCurrentActivity, hasRecentActivity } = cardStyle(15089)(obj));
+  cardStyle(15089)(obj);
   const tmp = cardStyle;
   if (!hasCurrentActivity) {
     let tmp10Result;
@@ -138,7 +138,7 @@ export default function UserProfileActivityTab(user) {
       if (tmp4) {
         tmp10Result = tmp5(UserProfileActivityTabSkeleton, {});
       } else {
-        const tmp7 = user(14596);
+        const tmp7 = user(15092);
         if (isCurrentUser) {
           tmp10Result = tmp5(tmp7.UserProfileActivityEmptyCurrentUser, {});
         } else {
@@ -152,7 +152,7 @@ export default function UserProfileActivityTab(user) {
   const tmp10 = closure_6;
   const tmp11 = closure_7;
   if (hasCurrentActivity) {
-    const obj3 = { heading: intl.string(user(1112).t.J6STd9), children: closure_5(tmp(14459), obj4) };
+    const obj3 = { heading: intl.string(user(1112).t.J6STd9), children: closure_5(tmp(14957), obj4) };
     intl = user(1112).intl;
     obj4 = { user, currentUser, guildId, style: cardStyle };
     hasCurrentActivity = closure_5(Section, obj3);

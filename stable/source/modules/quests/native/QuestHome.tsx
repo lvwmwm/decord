@@ -1,42 +1,42 @@
-// Module ID: 16328
-// Function ID: 16329
+// Module ID: 16586
+// Function ID: 16587
 // Name: QuestHome
-// Dependencies: [32, 19, 17, 4914, 9956, 8404, 8426, 6558, 1071, 21, 4913, 575, 504, 1500, 16329, 572, 6483, 6490, 16388, 5511, 1112, 6429, 8194, 9958, 16390, 5504, 16413, 16434, 9950, 1628, 8411, 9959, 6565, 8400, 5595, 1255, 5930, 1263, 16478, 14717, 13754, 16479, 16441, 1501, 6561, 16331, 8425, 16405, 16410, 13763, 16480, 16566, 4944, 7490, 2]
+// Dependencies: [32, 19, 17, 5102, 9950, 8433, 8447, 6929, 1071, 21, 5101, 575, 504, 1502, 16587, 572, 7913, 7920, 16646, 5699, 1112, 6188, 8167, 9952, 16650, 5692, 16673, 16700, 9953, 1630, 8439, 9954, 6936, 8420, 5783, 1257, 6174, 1265, 16744, 5847, 13900, 16745, 16707, 1503, 6932, 16589, 8446, 16665, 16670, 13909, 16746, 16833, 5132, 7540, 2]
 
-// Module 16328 (QuestHome)
+// Module 16586 (QuestHome)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import useNavigation from "useNavigation" /* 1500 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import components_Button_Button from "components/Button/Button" /* 5511 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5595 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6429 */;
-import QuestConstants from "QuestConstants" /* 6558 */;
-import QuestTypes from "QuestTypes" /* 6561 */;
-import AdCreativeType from "AdCreativeType" /* 6565 */;
-import openUserSettings from "openUserSettings" /* 8194 */;
-import QuestDataUtils from "QuestDataUtils" /* 8400 */;
-import QuestHomeNavigationStore2 from "QuestHomeNavigationStore" /* 9956 */;
-import hooks_QuestHooks from "hooks/QuestHooks" /* 9958 */;
-import QuestActionCreators from "QuestActionCreators" /* 9959 */;
-import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 13763 */;
-import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 16329 */;
-import BountiesModalTypes from "BountiesModalTypes" /* 16331 */;
-import QuestHomeEmptyStateDefault from "QuestHomeEmptyState" /* 16388 */;
-import QuestHomeBountiesDefault from "QuestHomeBounties" /* 16390 */;
-import HexagonCampaignQuestHomeHeaderDefault from "HexagonCampaignQuestHomeHeader" /* 16413 */;
-import QuestHomeOpenTriggerPoint2 from "QuestHomeOpenTriggerPoint" /* 16478 */;
-import QuestHomeRoundtripTrackerDefault from "QuestHomeRoundtripTracker" /* 16566 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import useNavigation from "useNavigation" /* 1502 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import components_Button_Button from "components/Button/Button" /* 5699 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5783 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
+import QuestConstants from "QuestConstants" /* 6929 */;
+import QuestTypes from "QuestTypes" /* 6932 */;
+import AdCreativeType from "AdCreativeType" /* 6936 */;
+import openUserSettings from "openUserSettings" /* 8167 */;
+import QuestDataUtils from "QuestDataUtils" /* 8420 */;
+import QuestHomeNavigationStore2 from "QuestHomeNavigationStore" /* 9950 */;
+import hooks_QuestHooks from "hooks/QuestHooks" /* 9952 */;
+import QuestActionCreators from "QuestActionCreators" /* 9954 */;
+import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 13909 */;
+import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 16587 */;
+import BountiesModalTypes from "BountiesModalTypes" /* 16589 */;
+import QuestHomeEmptyStateDefault from "QuestHomeEmptyState" /* 16646 */;
+import QuestHomeBountiesDefault from "QuestHomeBounties" /* 16650 */;
+import HexagonCampaignQuestHomeHeaderDefault from "HexagonCampaignQuestHomeHeader" /* 16673 */;
+import QuestHomeOpenTriggerPoint2 from "QuestHomeOpenTriggerPoint" /* 16744 */;
+import QuestHomeRoundtripTrackerDefault from "QuestHomeRoundtripTracker" /* 16833 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 4914 */;
-import QuestStore from "QuestStore" /* 8404 */;
-import QuestUtmStore from "QuestUtmStore" /* 8426 */;
+import AccessibilityStore from "AccessibilityStore" /* 5102 */;
+import QuestStore from "QuestStore" /* 8433 */;
+import QuestUtmStore from "QuestUtmStore" /* 8447 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let item, navigation;
@@ -53,7 +53,7 @@ let obj3;
 let obj4;
 let obj5;
 let tmp4;
-const OrbsArcadeQuestHomeSectionDefault = tmp4(16434);
+const OrbsArcadeQuestHomeSectionDefault = tmp4(16700);
 function EmptyStateNoQuestsAvailable(hasContentAbove) {
   let Button;
   let intl;
@@ -106,7 +106,7 @@ function HeaderPreviewButton() {
   if (obj.useShouldShowPreviewToolTab()) {
     let obj2 = { style: tmp.previewButton, children: closure_15(Button, obj3) };
     obj3 = { grow: true, onPress: callback, variant: "primary", text: intl.string(intl4.t.tx5Ax5) };
-    Button = tmp3(5511).Button;
+    Button = tmp3(5699).Button;
     intl = tmp3(1112).intl;
     tmp5 = closure_15(hasOwnProperty, obj2);
   }

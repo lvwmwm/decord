@@ -1,11 +1,11 @@
-// Module ID: 11328
-// Function ID: 11329
+// Module ID: 9819
+// Function ID: 9820
 // Name: useMaybeAddReactionMarketingEasterEggNote
-// Dependencies: [11329, 2]
+// Dependencies: [9820, 2]
 // Exports: default
 
-// Module 11328 (useMaybeAddReactionMarketingEasterEggNote)
-import useMaybeAddPollsMarketingEasterEggNoteDefault from "useMaybeAddPollsMarketingEasterEggNote" /* 11329 */;
+// Module 9819 (useMaybeAddReactionMarketingEasterEggNote)
+import useMaybeAddPollsMarketingEasterEggNoteDefault from "useMaybeAddPollsMarketingEasterEggNote" /* 9820 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/useMaybeAddReactionMarketingEasterEggNote.tsx");

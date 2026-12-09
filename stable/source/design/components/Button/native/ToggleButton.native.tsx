@@ -1,12 +1,12 @@
-// Module ID: 15272
-// Function ID: 15273
+// Module ID: 15520
+// Function ID: 15521
 // Name: ToggleButton
-// Dependencies: [19, 21, 15273, 5512, 2]
+// Dependencies: [19, 21, 15521, 5700, 2]
 
-// Module 15272 (ToggleButton)
+// Module 15520 (ToggleButton)
 import Fragment from "Fragment" /* 21 */;
-import BaseTextButton2 from "BaseTextButton" /* 5512 */;
-import useToggleButtonProps from "useToggleButtonProps" /* 15273 */;
+import BaseTextButton2 from "BaseTextButton" /* 5700 */;
+import useToggleButtonProps from "useToggleButtonProps" /* 15521 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

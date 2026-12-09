@@ -1,13 +1,13 @@
-// Module ID: 2156
-// Function ID: 2157
+// Module ID: 2158
+// Function ID: 2159
 // Name: ImageProxyUtils
-// Dependencies: [2157, 1447, 1379, 2]
+// Dependencies: [2159, 1449, 1381, 2]
 // Exports: getSizedImageAssetURL, isImageProxyURL
 
-// Module 2156 (ImageProxyUtils)
-import URLUtilsDefault from "URLUtils" /* 1379 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1447 */;
-import UrlHostUtils from "UrlHostUtils" /* 2157 */;
+// Module 2158 (ImageProxyUtils)
+import URLUtilsDefault from "URLUtils" /* 1381 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1449 */;
+import UrlHostUtils from "UrlHostUtils" /* 2159 */;
 import size_mod from "module_2" /* 2 */;
 
 function getSizedImageProxyURL(iconUrl, size) {

@@ -1,18 +1,18 @@
-// Module ID: 17346
-// Function ID: 17347
+// Module ID: 17612
+// Function ID: 17613
 // Name: DebugLogView
-// Dependencies: [19, 17, 5507, 8089, 21, 4913, 575, 504, 5504, 2]
+// Dependencies: [19, 17, 5695, 6386, 21, 5101, 575, 504, 5692, 2]
 // Exports: default
 
-// Module 17346 (DebugLogView)
+// Module 17612 (DebugLogView)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5504 */;
+import Text_Text from "Text/Text" /* 5692 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import DevSettingsStore from "DevSettingsStore" /* 5507 */;
-import CollectiblesDebugStore from "CollectiblesDebugStore" /* 8089 */;
+import DevSettingsStore from "DevSettingsStore" /* 5695 */;
+import CollectiblesDebugStore from "CollectiblesDebugStore" /* 6386 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -64,7 +64,7 @@ export default function DebugLogView() {
       const obj2 = { style: tmp.debugLogContainer, children: items4 };
       const obj3 = { style: tmp.debugLogHeader, children: items3 };
       obj5 = { color: "#ffffff" };
-      const Text = tmp2(5504).Text;
+      const Text = tmp2(5692).Text;
       const merged = Object.assign(tmp.debugLogText);
       items2 = ["Debug Log (", arr.length, " entries)"];
       items3 = [closure_9(Text, obj4), ];
@@ -73,7 +73,7 @@ export default function DebugLogView() {
               closure_1();
             },
         style: tmp.clearButton,
-        children: closure_10(arr(5504).Text, obj7)
+        children: closure_10(arr(5692).Text, obj7)
       };
       obj7 = { variant: "body-xs/semibold", style: tmp.clearButtonText, children: "Clear" };
       items3[1] = closure_10(closure_5, obj6);

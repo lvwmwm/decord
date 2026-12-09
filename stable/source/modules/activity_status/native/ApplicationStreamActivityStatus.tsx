@@ -1,13 +1,13 @@
-// Module ID: 13517
-// Function ID: 13518
+// Module ID: 11427
+// Function ID: 11428
 // Name: ApplicationStreamActivityStatus
-// Dependencies: [19, 21, 1112, 13518, 13519, 13521, 2]
+// Dependencies: [19, 21, 1112, 11428, 11429, 11431, 2]
 // Exports: default
 
-// Module 13517 (ApplicationStreamActivityStatus)
+// Module 11427 (ApplicationStreamActivityStatus)
 import intl3 from "intl" /* 1112 */;
-import ActivityStatusIconDefault from "ActivityStatusIcon" /* 13518 */;
-import ActivityStatusTextDefault from "ActivityStatusText" /* 13521 */;
+import ActivityStatusIconDefault from "ActivityStatusIcon" /* 11428 */;
+import ActivityStatusTextDefault from "ActivityStatusText" /* 11431 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -66,7 +66,7 @@ export default function ApplicationStreamActivityStatus(hideText) {
   const tmp10 = hasOwnProperty;
   const tmp11 = React3;
   if (!hideIcon) {
-    const obj2 = { icon: tmp7(13519).TvIcon, style: iconStyle };
+    const obj2 = { icon: tmp7(11429).TvIcon, style: iconStyle };
     const tmp15 = ActivityStatusIconDefault;
     tmp12 = _false(tmp15, obj2);
   }

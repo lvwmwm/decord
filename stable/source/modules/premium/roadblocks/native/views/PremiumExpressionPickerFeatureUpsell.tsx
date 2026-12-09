@@ -1,19 +1,19 @@
-// Module ID: 11322
-// Function ID: 11323
+// Module ID: 9809
+// Function ID: 9810
 // Name: PremiumExpressionPickerFeatureUpsell
-// Dependencies: [19, 17, 21, 4913, 575, 1628, 7245, 1091, 1653, 10953, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 1630, 7356, 1091, 1655, 9810, 2]
 // Exports: default
 
-// Module 11322 (PremiumExpressionPickerFeatureUpsell)
+// Module 9809 (PremiumExpressionPickerFeatureUpsell)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1628 */;
-import _mod1653 from "module_1653" /* 1653 */;
-import useKeyboardIsOpenDefault from "useKeyboardIsOpen" /* 7245 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import useKeyboardIsOpenDefault from "useKeyboardIsOpen" /* 7356 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let num, num2, tmp, tmp2, value;
@@ -43,7 +43,7 @@ export default function PremiumExpressionPickerFeatureUpsell(arg0) {
   const bottom = useSafeAreaInsetsDefault().bottom;
   const tmp3 = useKeyboardIsOpenDefault();
   const tmp4 = closure_5(ConstantsIOS.EXPRESSION_FOOTER_HEIGHT + bottom);
-  let tmp5 = _mod1653;
+  let tmp5 = _mod1655;
   const items = [closure_6, shouldShow, inPortalKeyboard, bottomSheetIndex];
   let c0;
   let c1;

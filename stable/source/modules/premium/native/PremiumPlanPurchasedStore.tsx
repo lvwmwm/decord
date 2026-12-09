@@ -1,15 +1,15 @@
-// Module ID: 9109
-// Function ID: 9110
+// Module ID: 9173
+// Function ID: 9174
 // Name: PremiumPlanPurchasedStore
-// Dependencies: [5128, 1388, 560, 1262, 9110, 7539, 2]
+// Dependencies: [5316, 1390, 560, 1264, 9174, 6438, 2]
 // Exports: handleMobileWebCheckoutStatus, reset, setInitiatedPurchaseFromNewFlow, setMobileWebRedirectCheckoutStatus, setPaymentSuccess, showOldPaymentFlowSuccess
 
-// Module 9109 (PremiumPlanPurchasedStore)
-import react_native from "react-native" /* 1262 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7539 */;
-import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 9110 */;
-import ActionSheetStore from "ActionSheetStore" /* 5128 */;
-import PremiumConstants from "PremiumConstants" /* 1388 */;
+// Module 9173 (PremiumPlanPurchasedStore)
+import react_native from "react-native" /* 1264 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
+import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 9174 */;
+import ActionSheetStore from "ActionSheetStore" /* 5316 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
@@ -29,7 +29,7 @@ export function setInitiatedPurchaseFromNewFlow(productId) {
   let onPaymentSuccess;
   productId = productId.productId;
   ({ onPaymentStart, onPaymentSuccess: importDefault, onPaymentDismiss: dependencyMap } = productId);
-  let obj = productId(1262);
+  let obj = productId(1264);
   obj.batchUpdates(() => {
     const obj = { productId, initiatedPurchaseFromNewFlow: true, onPaymentSuccess: importDefault, onPaymentDismiss: dependencyMap };
     obj.setState(obj);
@@ -114,6 +114,6 @@ export function reset() {
         str = "dismissed";
       }
     }
-    setState({ productId: "", initiatedPurchaseFromNewFlow: false, isPaymentSuccess: false, mobileWebRedirectCheckoutStatus: str, onPaymentSuccess: "r", onPaymentDismiss: "__d" });
+    setState({ productId: "", initiatedPurchaseFromNewFlow: false, isPaymentSuccess: false, mobileWebRedirectCheckoutStatus: str, onPaymentSuccess: "isArray", onPaymentDismiss: "color" });
   });
 }

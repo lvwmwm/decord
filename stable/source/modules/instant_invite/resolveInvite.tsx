@@ -1,18 +1,18 @@
-// Module ID: 14704
-// Function ID: 14705
+// Module ID: 14770
+// Function ID: 14771
 // Name: resolveInvite
-// Dependencies: [502, 4784, 8438, 1071, 7267, 8437, 5633, 1255, 6432, 1263, 4774, 2]
+// Dependencies: [502, 4972, 5834, 1071, 5835, 5832, 5821, 1257, 6193, 1265, 4962, 2]
 // Exports: default
 
-// Module 14704 (resolveInvite)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import TypeUtils from "TypeUtils" /* 4774 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 6432 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 7267 */;
-import InviteTypeUtils from "InviteTypeUtils" /* 8437 */;
-import Constants2 from "Constants" /* 8438 */;
+// Module 14770 (resolveInvite)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import TypeUtils from "TypeUtils" /* 4962 */;
+import InviteTypeUtils from "InviteTypeUtils" /* 5832 */;
+import Constants2 from "Constants" /* 5834 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 5835 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 6193 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 4784 */;
+import GuildStore from "GuildStore" /* 4972 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -69,10 +69,10 @@ export default function resolveInvite(inviteKey, _location, inviteInstanceId) {
       withGuildExperiments = inviteInstanceId.withGuildExperiments;
     }
     const request = { url: closure_6.INVITE(baseCode), query: obj4, oldFormErrors: true, trackedActionData: obj5, rejectWithError: false };
-    const get = tmp4(6432).get;
+    const get = tmp4(6193).get;
     TrackedHTTPUtilsDefault;
     obj5 = {
-      event: tmp(1263).NetworkActionNames.INVITE_RESOLVE,
+      event: tmp(1265).NetworkActionNames.INVITE_RESOLVE,
       properties(ok) {
           let STREAM;
           let getGuild;

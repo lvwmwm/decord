@@ -1,15 +1,15 @@
-// Module ID: 11331
-// Function ID: 11332
+// Module ID: 9824
+// Function ID: 9825
 // Name: getEmojiPopoutMessage
-// Dependencies: [7323, 1071, 1112, 4446, 2187, 2]
+// Dependencies: [7111, 1071, 1112, 4540, 2189, 2]
 // Exports: getEmojiPopoutData
 
-// Module 11331 (getEmojiPopoutMessage)
+// Module 9824 (getEmojiPopoutMessage)
 import Constants from "Constants" /* 1071 */;
 import intl12 from "intl" /* 1112 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2187 */;
-import _modDef4446 from "module_4446" /* 4446 */;
-import ExpressionSourceRecord from "ExpressionSourceRecord" /* 7323 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
+import _modDef4540 from "module_4540" /* 4540 */;
+import ExpressionSourceRecord from "ExpressionSourceRecord" /* 7111 */;
 import size from "module_2" /* 2 */;
 
 const EmojiSourceDataTypes = ExpressionSourceRecord.EmojiSourceDataTypes;
@@ -49,7 +49,7 @@ export function getEmojiPopoutData(sourceType) {
     const intl11 = intl12.intl;
     format = intl11.format;
     obj3 = { helpdeskArticle: obj9.getArticleURL(HelpdeskArticles.NITRO_EMOJI_PACKS) };
-    prop = _modDef4446["/jdd/7"];
+    prop = _modDef4540["/jdd/7"];
     obj9 = HelpdeskUtilsDefault;
     return obj2;
   } else {

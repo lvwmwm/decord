@@ -1,10 +1,10 @@
-// Module ID: 9479
-// Function ID: 9480
+// Module ID: 11213
+// Function ID: 11214
 // Name: useSelectPremiumGift
-// Dependencies: [5, 19, 1500, 9468, 9473, 2173, 8170, 5861, 1112, 9466, 2]
+// Dependencies: [5, 19, 1502, 11202, 11207, 2175, 9171, 6105, 1112, 11174, 2]
 // Exports: useSelectPremiumGift
 
-// Module 9479 (useSelectPremiumGift)
+// Module 11213 (useSelectPremiumGift)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -48,7 +48,7 @@ export function useSelectPremiumGift(PremiumGiftPlanSelect) {
       navigation = yield c5(obj4);
       v1(navigation);
       navigation.navigate(navigation(closure_2_2[9]).PremiumGiftScreens.CUSTOMIZATION);
-      yield "HermesInternal";
+      yield "JSON";
       const obj6 = { title: intl.string(navigation(closure_2_2[8]).t.R0RpRX), body: intl2.string(navigation(closure_2_2[8]).t.CKsXk3) };
       const show = setPremiumType(closure_2_2[7]).show;
       setPremiumType(closure_2_2[7]);

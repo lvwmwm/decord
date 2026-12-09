@@ -1,18 +1,18 @@
-// Module ID: 11981
-// Function ID: 11982
+// Module ID: 12070
+// Function ID: 12071
 // Name: loadConjureSharedProject
-// Dependencies: [5, 2164, 6621, 11975, 1071, 6933, 572, 8899, 559, 6659, 6938, 2]
+// Dependencies: [5, 2166, 6992, 12062, 1071, 7725, 572, 5845, 559, 7029, 7730, 2]
 // Exports: default
 
-// Module 11981 (loadConjureSharedProject)
+// Module 12070 (loadConjureSharedProject)
 import Constants from "Constants" /* 1071 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 6659 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 6933 */;
-import conjureProjectLink from "conjureProjectLink" /* 8899 */;
+import conjureProjectLink from "conjureProjectLink" /* 5845 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7029 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7725 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2164 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6621 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 11975 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6992 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12062 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
@@ -49,7 +49,7 @@ let obj = function _load() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       let c5;
@@ -144,7 +144,7 @@ let obj = function _load() {
               }
             }
             c7 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
           let hasItem;
           if (closure_132_8 != null) {
@@ -194,7 +194,7 @@ obj = function _resolveStatus() {
         obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       let c7;

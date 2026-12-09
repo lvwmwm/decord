@@ -1,24 +1,24 @@
-// Module ID: 19528
-// Function ID: 19529
+// Module ID: 19813
+// Function ID: 19814
 // Name: FrecencyUserSettingsManager
-// Dependencies: [5, 10443, 10442, 6573, 5961, 6613, 6673, 1230, 1081, 1363, 1088, 7484, 4743, 1231, 1232, 12, 2]
+// Dependencies: [5, 10109, 10108, 6941, 6981, 6984, 7043, 1232, 1081, 1365, 1088, 7533, 4931, 1233, 1234, 12, 2]
 
-// Module 19528 (FrecencyUserSettingsManager)
+// Module 19813 (FrecencyUserSettingsManager)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import frecency_user_settings from "frecency_user_settings" /* 1231 */;
-import user_settings_UserSettingsUtils from "user_settings/UserSettingsUtils" /* 1232 */;
-import ApplicationConstants from "ApplicationConstants" /* 1363 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4743 */;
-import FrecencyStore2 from "FrecencyStore" /* 6673 */;
+import frecency_user_settings from "frecency_user_settings" /* 1233 */;
+import user_settings_UserSettingsUtils from "user_settings/UserSettingsUtils" /* 1234 */;
+import ApplicationConstants from "ApplicationConstants" /* 1365 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 4931 */;
+import FrecencyStore2 from "FrecencyStore" /* 7043 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 10443 */;
-import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 10442 */;
-import EmojiStore from "EmojiStore" /* 6573 */;
-import SoundboardStore from "SoundboardStore" /* 5961 */;
-import StickersPersistedStore from "StickersPersistedStore" /* 6613 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1230 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7484 */;
+import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 10109 */;
+import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 10108 */;
+import EmojiStore from "EmojiStore" /* 6941 */;
+import SoundboardStore from "SoundboardStore" /* 6981 */;
+import StickersPersistedStore from "StickersPersistedStore" /* 6984 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7533 */;
 import size from "module_2" /* 2 */;
 
 const FrecencyStore = FrecencyStore2;
@@ -75,7 +75,7 @@ let actions = function _saveProtos() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -107,12 +107,12 @@ let actions = function _saveProtos() {
               }
             }
             c5 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } else if (1 === tmp4) {
           c3 = 0;
           c5 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         } else if (arg0 === 1) {
           c5 = 3;
           throw value;

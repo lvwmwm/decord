@@ -1,30 +1,30 @@
-// Module ID: 18747
-// Function ID: 18748
+// Module ID: 19035
+// Function ID: 19036
 // Name: RecentScreen
-// Dependencies: [32, 5, 19, 6641, 13230, 18748, 13217, 8576, 13219, 1071, 21, 7030, 13228, 1112, 5504, 9648, 18749, 7737, 13224, 13210, 504, 13206, 18741, 1501, 18752, 13203, 16140, 7793, 6414, 18753, 18754, 18757, 2]
+// Dependencies: [32, 5, 19, 7011, 13387, 19036, 13368, 9077, 13370, 1071, 21, 6210, 13385, 1112, 5692, 11410, 19037, 7905, 13381, 13361, 504, 13357, 19028, 1503, 19040, 13354, 16399, 7928, 6886, 19041, 19042, 19045, 2]
 
-// Module 18747 (RecentScreen)
+// Module 19035 (RecentScreen)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import Pressables from "Pressables" /* 7030 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7793 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 13203 */;
-import SmartSearchUtils from "SmartSearchUtils" /* 13206 */;
-import SearchUtils from "SearchUtils" /* 13210 */;
-import SearchPlatformConstants from "SearchPlatformConstants" /* 13219 */;
-import TrackingDefault from "Tracking" /* 13224 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13228 */;
-import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 16140 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import Pressables from "Pressables" /* 6210 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7928 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 13354 */;
+import SmartSearchUtils from "SmartSearchUtils" /* 13357 */;
+import SearchUtils from "SearchUtils" /* 13361 */;
+import SearchPlatformConstants from "SearchPlatformConstants" /* 13370 */;
+import TrackingDefault from "Tracking" /* 13381 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13385 */;
+import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 16399 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import SearchMessageStore from "SearchMessageStore" /* 6641 */;
-import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 13230 */;
-import SearchHistoryStore from "SearchHistoryStore" /* 18748 */;
-import SearchQueryStore from "SearchQueryStore" /* 13217 */;
-import SearchConstants from "SearchConstants" /* 8576 */;
+import SearchMessageStore from "SearchMessageStore" /* 7011 */;
+import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 13387 */;
+import SearchHistoryStore from "SearchHistoryStore" /* 19036 */;
+import SearchQueryStore from "SearchQueryStore" /* 13368 */;
+import SearchConstants from "SearchConstants" /* 9077 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -35,14 +35,14 @@ let closure_12;
 let map1;
 let tmp2;
 let unpackModuleId;
-const AgeVerificationAnalyticsUtils = tmp2(6414);
+const AgeVerificationAnalyticsUtils = tmp2(6886);
 function ClearAllHistory(searchContext) {
   let intl2;
   searchContext = searchContext.searchContext;
-  const PressableHighlight = searchContext(7030).PressableHighlight;
+  const PressableHighlight = searchContext(6210).PressableHighlight;
   const intl = searchContext(1112).intl;
   ({ variant: "body-sm/semibold", color: "text-brand", children: intl2.string(searchContext(1112).t.LFTAUp) });
-  const Text = searchContext(5504).Text;
+  const Text = searchContext(5692).Text;
   intl2 = searchContext(1112).intl;
   return <PressableHighlight onPress={function onPress() {
     const obj = SearchPlatformActionCreatorsDefault;
@@ -66,7 +66,7 @@ let closure_19 = react.memo(function RecentScreen(searchContext) {
   let _undefined;
   let c1;
   let tmp4;
-  const f132998 = () => memo.getSearchHistory(searchContextId);
+  const f134777 = () => memo.getSearchHistory(searchContextId);
   searchContext = searchContext.searchContext;
   const onJumpToMedia = searchContext.onJumpToMedia;
   const suggestedData = searchContext.suggestedData;
@@ -89,8 +89,8 @@ let closure_19 = react.memo(function RecentScreen(searchContext) {
   let obj2 = searchContext(suggestedData[19]);
   const searchContextId = obj2.getSearchContextId(searchContext);
   c1 = undefined;
-  [tmp4, c1] = messages(isInitialSearchQuery.useState(f132998), 2);
-  const tmp3 = messages(isInitialSearchQuery.useState(f132998), 2);
+  [tmp4, c1] = messages(isInitialSearchQuery.useState(f134777), 2);
+  const tmp3 = messages(isInitialSearchQuery.useState(f134777), 2);
   const obj3 = searchContext(suggestedData[23]);
   let items1 = [searchContextId];
   const focusEffect = obj3.useFocusEffect(isInitialSearchQuery.useCallback(() => {
@@ -243,7 +243,7 @@ let closure_20 = react.memo(function RecentUserScreen(searchContext) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -276,7 +276,7 @@ let closure_20 = react.memo(function RecentUserScreen(searchContext) {
             const result = obj.trackSuggestedSearchClicked(obj7);
             tmp4(searchContext, channelId);
             c4 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } catch (tmp19) {
           c4 = 3;

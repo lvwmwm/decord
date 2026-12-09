@@ -1,14 +1,14 @@
-// Module ID: 11830
-// Function ID: 11831
+// Module ID: 11563
+// Function ID: 11564
 // Name: MessageRequestActionCreators
-// Dependencies: [5, 1071, 1284, 11831, 572, 6425, 2]
+// Dependencies: [5, 1071, 1286, 11564, 572, 6897, 2]
 // Exports: acceptMessageRequest, clearMessageRequestState, fetchUserCountryCode, markAsMessageRequest, rejectMessageRequest, rejectMessageRequestBatch
 
-// Module 11830 (MessageRequestActionCreators)
+// Module 11563 (MessageRequestActionCreators)
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6425 */;
-import MessageRequestTypes from "MessageRequestTypes" /* 11831 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6897 */;
+import MessageRequestTypes from "MessageRequestTypes" /* 11564 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -30,7 +30,7 @@ let body = function _acceptMessageRequest() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -66,7 +66,7 @@ let body = function _acceptMessageRequest() {
             const obj = closure_130_1(closure_130_2[4]);
             obj.dispatch(obj7);
             c4 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } catch (tmp11) {
           c4 = 3;

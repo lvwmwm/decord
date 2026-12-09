@@ -1,12 +1,12 @@
-// Module ID: 17245
-// Function ID: 17246
+// Module ID: 17507
+// Function ID: 17508
 // Name: DesignSystemsToastSetting
-// Dependencies: [8712, 1071, 11942, 17246, 2]
+// Dependencies: [9614, 1071, 12030, 17508, 2]
 
-// Module 17245 (DesignSystemsToastSetting)
+// Module 17507 (DesignSystemsToastSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 8712 */;
-import SettingBuilders from "SettingBuilders" /* 11942 */;
+import SettingsConstants from "SettingsConstants" /* 9614 */;
+import SettingBuilders from "SettingBuilders" /* 12030 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

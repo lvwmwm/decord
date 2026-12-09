@@ -1,12 +1,12 @@
-// Module ID: 10541
-// Function ID: 10542
+// Module ID: 11476
+// Function ID: 11477
 // Name: maybeShowDiscardChangesAlert
-// Dependencies: [5861, 1112, 2]
+// Dependencies: [6105, 1112, 2]
 // Exports: default, showDiscardChangesAlert
 
-// Module 10541 (maybeShowDiscardChangesAlert)
+// Module 11476 (maybeShowDiscardChangesAlert)
 import intl5 from "intl" /* 1112 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5861 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 6105 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -41,8 +41,8 @@ export default function maybeShowDiscardChangesAlert(onHasEdits) {
         },
       isDismissable: false
     };
-    const show = onConfirm(5861).show;
-    onConfirm(5861);
+    const show = onConfirm(6105).show;
+    onConfirm(6105);
     intl = intl5.intl;
     intl2 = intl5.intl;
     intl3 = intl5.intl;

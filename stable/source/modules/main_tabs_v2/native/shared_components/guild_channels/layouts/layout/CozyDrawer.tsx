@@ -1,15 +1,15 @@
-// Module ID: 11136
-// Function ID: 11137
+// Module ID: 10704
+// Function ID: 10705
 // Name: CozyDrawer
-// Dependencies: [11137, 11138, 575, 1186, 7322, 7526, 2]
+// Dependencies: [10705, 10706, 575, 1187, 7110, 7577, 2]
 
-// Module 11136 (CozyDrawer)
+// Module 10704 (CozyDrawer)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import GuildIcon from "GuildIcon" /* 7322 */;
-import GameIcon from "GameIcon" /* 7526 */;
-import Compact from "Compact" /* 11138 */;
-import deepmerge_mod from "deepmerge" /* 11137 */;
+import native from "native" /* 1187 */;
+import GuildIcon from "GuildIcon" /* 7110 */;
+import GameIcon from "GameIcon" /* 7577 */;
+import Compact from "Compact" /* 10706 */;
+import deepmerge_mod from "deepmerge" /* 10705 */;
 import size from "module_2" /* 2 */;
 
 let items;

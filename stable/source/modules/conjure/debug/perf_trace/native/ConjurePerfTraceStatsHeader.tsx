@@ -1,17 +1,17 @@
-// Module ID: 18680
-// Function ID: 18681
+// Module ID: 18967
+// Function ID: 18968
 // Name: ConjurePerfTraceStatsHeader
-// Dependencies: [19, 17, 21, 4913, 575, 18681, 6989, 5504, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 18968, 7775, 5692, 2]
 // Exports: default
 
-// Module 18680 (ConjurePerfTraceStatsHeader)
+// Module 18967 (ConjurePerfTraceStatsHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import ConjurePerfTraceFormat from "ConjurePerfTraceFormat" /* 18681 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import ConjurePerfTraceFormat from "ConjurePerfTraceFormat" /* 18968 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -57,7 +57,7 @@ export default function ConjurePerfTraceStatsHeader(stats) {
   let items;
   stats = stats.stats;
   let tmp = stats;
-  let obj = stats(18681);
+  let obj = stats(18968);
   const perfModelSummaryResult = obj.perfModelSummary(stats);
   let tmp4 = closure_6();
   dependencyMap = tmp4;
@@ -113,13 +113,13 @@ export default function ConjurePerfTraceStatsHeader(stats) {
       return tmp4(tmp5, obj2, item);
     })
   };
-  PERF_CATEGORIES = stats(6989).PERF_CATEGORIES;
+  PERF_CATEGORIES = stats(7775).PERF_CATEGORIES;
   items[1] = closure_3(closure_2, obj4);
   let tmp7Result = null;
   const tmp7 = closure_3;
   if (null != perfModelSummaryResult) {
     let obj5 = { variant: "body-sm/normal", color: "text-default", children: perfModelSummaryResult };
-    tmp7Result = tmp7(tmp(5504).Text, obj5);
+    tmp7Result = tmp7(tmp(5692).Text, obj5);
   }
   items[2] = tmp7Result;
   return tmp5(tmp6, obj2);

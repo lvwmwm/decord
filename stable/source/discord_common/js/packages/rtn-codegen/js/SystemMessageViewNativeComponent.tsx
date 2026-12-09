@@ -1,9 +1,9 @@
-// Module ID: 10103
-// Function ID: 10104
+// Module ID: 9141
+// Function ID: 9142
 // Name: SystemMessageViewNativeComponent
 // Dependencies: [65, 2]
 
-// Module 10103 (SystemMessageViewNativeComponent)
+// Module 9141 (SystemMessageViewNativeComponent)
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;
 

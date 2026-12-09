@@ -1,17 +1,18 @@
 // Module ID: 15606
 // Function ID: 15607
-// Dependencies: [15553, 15604, 15587]
+// Dependencies: [15599]
 
 // Module 15606
-import _mod15553 from "module_15553" /* 15553 */;
-import _mod15587 from "module_15587" /* 15587 */;
-import defineProperty2 from "defineProperty2" /* 15604 */;
+import _mod15599 from "module_15599" /* 15599 */;
 
 
-export default _mod15553 ? ((arg0, arg1, arg2) => {
-  const obj = defineProperty2;
-  return obj.f(arg0, arg1, _mod15587(1, arg2));
-}) : ((arg0, arg1, arg2) => {
-  arg0[arg1] = arg2;
-  return arg0;
-});
+export default function(arg0, arg1) {
+  try {
+    const self = this;
+    const self2 = this;
+    const str = new _mod15599(arg0, arg1).range || "*";
+    return str;
+  } catch (err) {
+    return null;
+  }
+};

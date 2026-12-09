@@ -1,18 +1,18 @@
-// Module ID: 9132
-// Function ID: 9133
+// Module ID: 9211
+// Function ID: 9212
 // Name: handlePremiumPurchase
-// Dependencies: [109, 5, 19, 9133, 502, 2178, 8851, 1071, 1082, 1284, 9134, 6349, 9135, 1112, 6351, 5860, 8170, 504, 8859, 9141, 9142, 9208, 9209, 6857, 4726, 9210, 1255, 2]
+// Dependencies: [109, 5, 19, 9212, 502, 2180, 9162, 1071, 1082, 1286, 9213, 5850, 9214, 1112, 5852, 6104, 9171, 504, 9194, 9216, 9219, 9287, 9288, 6384, 4914, 9289, 1257, 2]
 // Exports: useHandlePremiumPurchase
 
-// Module 9132 (handlePremiumPurchase)
+// Module 9211 (handlePremiumPurchase)
 import Constants2 from "Constants" /* 1082 */;
-import GPlayAnalyticsStore from "GPlayAnalyticsStore" /* 9133 */;
+import GPlayAnalyticsStore from "GPlayAnalyticsStore" /* 9212 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SubscriptionStore from "SubscriptionStore" /* 2178 */;
-import IAPStore from "IAPStore" /* 8851 */;
+import SubscriptionStore from "SubscriptionStore" /* 2180 */;
+import IAPStore from "IAPStore" /* 9162 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -45,7 +45,7 @@ let obj = function _validatePurchase() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -67,7 +67,7 @@ let obj = function _validatePurchase() {
               ({ productId: c0, premiumSubscription: c1, offerId: c2, currency: c3, price: c4, isGift: c5 } = closure_0);
               is_gift = 1;
               c6 = 1;
-              return { value: "Path", done: true };
+              return { value: "formatToPlainString", done: true };
             }
           } else {
             let self;
@@ -110,7 +110,7 @@ let obj = function _validatePurchase() {
             } else {
               price = 0;
               c6 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: null };
             }
           }
         } catch (tmp19) {
@@ -476,7 +476,7 @@ export function useHandlePremiumPurchase() {
       obj = { value, done: true };
       return obj;
     }
-    yield "HermesInternal";
+    yield "JSON";
     closure_5 = tmp;
     ({ productId: c0, skuId: c1, analyticsLoadId: c2, analyticsLocation: c3, analyticsLocations: c4, analyticsData: c5, isGift } = premiumSubscription);
     if (isGift === undefined) {
@@ -485,7 +485,7 @@ export function useHandlePremiumPurchase() {
     flag = tmp207.isOneTimePurchase ?? false;
     flag2 = tmp207.allowPlanChange ?? true;
     ({ applicationId: c9, giftInfoOptions: c10, googleOfferId: c11, onPurchaseComplete: c12, onPurchaseError: c13 } = premiumSubscription);
-    return "Path";
+    return "formatToPlainString";
   });
   const items1 = [tmp5, paymentGatewayPlanId, prop, id, premiumTrialOffer, premiumDiscountOffer, stateFromStores, isEligibleForBogoOffer];
   return useCallback(function() {

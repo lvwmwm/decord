@@ -1,19 +1,19 @@
-// Module ID: 15123
-// Function ID: 15124
+// Module ID: 15371
+// Function ID: 15372
 // Name: ShareScreenModal
-// Dependencies: [5, 32, 19, 4762, 15073, 21, 3, 6429, 9719, 504, 7737, 1092, 15124, 2]
+// Dependencies: [5, 32, 19, 4950, 15322, 21, 3, 6188, 8750, 504, 7905, 1092, 15372, 2]
 // Exports: default
 
-// Module 15123 (ShareScreenModal)
+// Module 15371 (ShareScreenModal)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6429 */;
-import ShareScreenConstants from "ShareScreenConstants" /* 15073 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
+import ShareScreenConstants from "ShareScreenConstants" /* 15322 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, closure_2;
@@ -63,7 +63,7 @@ export default function ShareScreenModal(text) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -110,7 +110,7 @@ export default function ShareScreenModal(text) {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           } catch (tmp21) {
             closure_2 = tmp21;
             if (0 === c3) {
@@ -152,7 +152,7 @@ export default function ShareScreenModal(text) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } else {
           let c3;
@@ -200,7 +200,7 @@ export default function ShareScreenModal(text) {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           } catch (tmp21) {
             closure_2 = tmp21;
             if (0 === c3) {

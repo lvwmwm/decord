@@ -1,11 +1,11 @@
-// Module ID: 17486
-// Function ID: 17487
+// Module ID: 17752
+// Function ID: 17753
 // Name: usePasswordRegistrationStep
-// Dependencies: [5, 32, 19, 17462, 7385, 17487, 1112, 17474, 2]
+// Dependencies: [5, 32, 19, 17728, 7379, 17753, 1112, 17740, 2]
 // Exports: usePasswordRegistrationStep
 
-// Module 17486 (usePasswordRegistrationStep)
-import RegistrationUIStore from "RegistrationUIStore" /* 17462 */;
+// Module 17752 (usePasswordRegistrationStep)
+import RegistrationUIStore from "RegistrationUIStore" /* 17728 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -66,7 +66,7 @@ export function usePasswordRegistrationStep() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;

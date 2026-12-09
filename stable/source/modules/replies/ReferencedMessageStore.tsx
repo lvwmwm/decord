@@ -1,19 +1,19 @@
-// Module ID: 8339
-// Function ID: 8340
+// Module ID: 8360
+// Function ID: 8361
 // Name: ReferencedMessageStore
-// Dependencies: [32, 8340, 8343, 4762, 5964, 1071, 1454, 5966, 8344, 504, 572, 2]
+// Dependencies: [32, 8361, 8364, 4950, 6449, 1071, 1456, 6451, 6845, 504, 572, 2]
 
-// Module 8339 (ReferencedMessageStore)
+// Module 8360 (ReferencedMessageStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LRUCacheDefault from "LRUCache" /* 1454 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 5966 */;
-import handleExplicitMediaScanTimeoutForMessage from "handleExplicitMediaScanTimeoutForMessage" /* 8344 */;
+import LRUCacheDefault from "LRUCache" /* 1456 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6451 */;
+import handleExplicitMediaScanTimeoutForMessage from "handleExplicitMediaScanTimeoutForMessage" /* 6845 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 8340 */;
-import ConversationPreviewStore from "ConversationPreviewStore" /* 8343 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import MessageStore from "MessageStore" /* 5964 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 8361 */;
+import ConversationPreviewStore from "ConversationPreviewStore" /* 8364 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import MessageStore from "MessageStore" /* 6449 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

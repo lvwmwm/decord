@@ -1,14 +1,14 @@
-// Module ID: 9505
-// Function ID: 9506
+// Module ID: 11222
+// Function ID: 11223
 // Name: MarketingComponentHooks
-// Dependencies: [4914, 5122, 504, 4935, 2]
+// Dependencies: [5102, 5310, 504, 5123, 2]
 // Exports: getThemeAndReducedMotionAwareAssetUrl, useThemeAndReducedMotionAwareAssetUrl
 
-// Module 9505 (MarketingComponentHooks)
+// Module 11222 (MarketingComponentHooks)
 import get_initialized from "get initialized" /* 504 */;
-import themes from "themes" /* 4935 */;
-import useThemeDefault from "useTheme" /* 5122 */;
-import AccessibilityStore from "AccessibilityStore" /* 4914 */;
+import themes from "themes" /* 5123 */;
+import useThemeDefault from "useTheme" /* 5310 */;
+import AccessibilityStore from "AccessibilityStore" /* 5102 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/promotions/MarketingComponentHooks.tsx");

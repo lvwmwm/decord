@@ -1,22 +1,22 @@
-// Module ID: 17623
-// Function ID: 17624
+// Module ID: 17889
+// Function ID: 17890
 // Name: HappeningNowCardEvent
-// Dependencies: [19, 17, 2188, 1386, 16713, 1071, 21, 4913, 575, 1186, 9023, 504, 12383, 7575, 7571, 1255, 7568, 1412, 14695, 16714, 7038, 5504, 2025, 5600, 1112, 2]
+// Dependencies: [19, 17, 2190, 1388, 16980, 1071, 21, 5101, 575, 1187, 9479, 504, 12531, 8525, 8662, 1257, 8672, 1414, 8661, 16981, 7213, 5692, 2027, 5788, 1112, 2]
 
-// Module 17623 (HappeningNowCardEvent)
+// Module 17889 (HappeningNowCardEvent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import native from "native" /* 1186 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 7568 */;
-import ClipView from "ClipView" /* 9023 */;
+import native from "native" /* 1187 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import guild_scheduled_events_GuildScheduledEventModalActionCreators from "guild_scheduled_events/GuildScheduledEventModalActionCreators" /* 8672 */;
+import ClipView from "ClipView" /* 9479 */;
 import react from "react" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2188 */;
-import UserStore from "UserStore" /* 1386 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 16713 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
+import UserStore from "UserStore" /* 1388 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 16980 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let HAPPENING_NOW_EVENT_BANNER_WIDTH;
@@ -126,7 +126,7 @@ const memoResult = react.memo(function HappeningNowCardEvent(event) {
       tmp5 = items;
     }
     track(ACTIVITY_CARD_CLICKED, obj);
-    const obj2 = GuildScheduledEventModalActionCreators;
+    const obj2 = guild_scheduled_events_GuildScheduledEventModalActionCreators;
     const obj3 = { eventId: event.id, event };
     const result = obj2.openGuildEventDetails(obj3);
   }, items4);

@@ -1,11 +1,11 @@
-// Module ID: 9321
-// Function ID: 9322
+// Module ID: 9372
+// Function ID: 9373
 // Name: UserTrialActionCreators
-// Dependencies: [5, 8844, 1071, 1284, 572, 2]
+// Dependencies: [5, 9201, 1071, 1286, 572, 2]
 
-// Module 9321 (UserTrialActionCreators)
+// Module 9372 (UserTrialActionCreators)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 8844 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 9201 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -32,7 +32,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -90,7 +90,7 @@ let obj = {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         } catch (tmp24) {
           status = tmp24;
           if (0 === c3) {

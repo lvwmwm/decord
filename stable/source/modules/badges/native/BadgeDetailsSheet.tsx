@@ -1,36 +1,36 @@
-// Module ID: 13994
-// Function ID: 13995
+// Module ID: 9934
+// Function ID: 9935
 // Name: BadgeDetailsSheet
-// Dependencies: [5, 32, 19, 17, 4914, 1386, 13995, 8137, 1071, 5142, 21, 4913, 575, 5617, 5504, 1653, 13996, 504, 13997, 13998, 13999, 1706, 14000, 2152, 1390, 14001, 14010, 14011, 5127, 13993, 14012, 8194, 1112, 7061, 14018, 14016, 14023, 5511, 14024, 8142, 5123, 1628, 13959, 14017, 13936, 8149, 5472, 5141, 5145, 5476, 2]
+// Dependencies: [5, 32, 19, 17, 5102, 1388, 9932, 6441, 1071, 5330, 21, 5101, 575, 5805, 5692, 1655, 9930, 504, 9935, 9936, 9937, 1708, 9938, 2154, 1392, 9939, 9948, 9926, 5315, 9933, 9927, 8167, 1112, 6217, 13919, 9916, 13924, 13927, 5699, 13928, 6446, 5311, 1630, 9924, 9931, 9925, 8782, 5660, 5329, 5333, 5664, 2]
 // Exports: default
 
-// Module 13994 (BadgeDetailsSheet)
+// Module 9934 (BadgeDetailsSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import _mod1653 from "module_1653" /* 1653 */;
-import timing_timing from "timing/timing" /* 5123 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 5142 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import CircleInformationIcon2 from "CircleInformationIcon" /* 5617 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8142 */;
-import openBadgeDetailsSheet from "openBadgeDetailsSheet" /* 13993 */;
-import BadgeUtils from "BadgeUtils" /* 13996 */;
-import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 14011 */;
-import useBadgeDirectoryBadgeIndicators from "useBadgeDirectoryBadgeIndicators" /* 14017 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import timing_timing from "timing/timing" /* 5311 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 5330 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import CircleInformationIcon2 from "CircleInformationIcon" /* 5805 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 6446 */;
+import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 9926 */;
+import BadgeUtils from "BadgeUtils" /* 9930 */;
+import useBadgeDirectoryBadgeIndicators from "useBadgeDirectoryBadgeIndicators" /* 9931 */;
+import openBadgeDetailsSheet from "openBadgeDetailsSheet" /* 9933 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 4914 */;
-import UserStore from "UserStore" /* 1386 */;
-import BadgeDirectorySeenStore from "BadgeDirectorySeenStore" /* 13995 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8137 */;
+import AccessibilityStore from "AccessibilityStore" /* 5102 */;
+import UserStore from "UserStore" /* 1388 */;
+import BadgeDirectorySeenStore from "BadgeDirectorySeenStore" /* 9932 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 6441 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
-const _modDef1653 = _mod1653;
+const _modDef1655 = _mod1655;
 let c2, set;
 
 let Platform;
@@ -98,7 +98,7 @@ function BadgeUnlockLabel(unlock) {
   unlock = unlock.unlock;
   const opacity = unlock.opacity;
   const tmp = closure_16();
-  let obj = _mod1653;
+  let obj = _mod1655;
   const items = [closure_19, opacity];
   let c0;
   [tmp4, tmp5] = items;
@@ -115,9 +115,9 @@ function BadgeUnlockLabel(unlock) {
   const animatedStyle = obj.useAnimatedStyle(BadgeDetailsSheetTsx1);
   const obj2 = { style: items2, pointerEvents: "none", "aria-hidden": true, children: map1(Text, obj3) };
   items2 = [tmp.unlockLabel, animatedStyle];
-  const View = _modDef1653.View;
+  const View = _modDef1655.View;
   obj3 = { variant: "heading-lg/semibold", color: "text-strong", style: tmp.centeredText, children: tmp2Result.getBadgeUnlockLabel(unlock.badge, unlock.previousTierKey) };
-  Text = tmp2(5504).Text;
+  Text = tmp2(5692).Text;
   tmp2Result = BadgeUtils;
   return map1(View, obj2);
 }
@@ -150,19 +150,19 @@ function BadgeDetailsSheetContent(badge) {
   let items24;
   let items25;
   let items26;
-  let num2;
+  let num3;
   let obj11;
   let obj14;
   let obj18;
-  let obj20;
-  let obj25;
+  let obj24;
+  let obj27;
   let obj28;
-  let obj29;
   let obj33;
   let obj41;
   let obj42;
   let obj7;
   let obj9;
+  let result2;
   let sheetIndex;
   let showNewTag;
   let startsHidden;
@@ -181,7 +181,7 @@ function BadgeDetailsSheetContent(badge) {
   let tmp24;
   let tmp2Result20;
   let tmp2Result26;
-  let tmp34Result9;
+  let tmp37Result9;
   let tmp6Result;
   let tmp6Result2;
   let unlock;
@@ -191,9 +191,9 @@ function BadgeDetailsSheetContent(badge) {
   badge = badge.badge;
   ({ unlock, contentOpacity, titleScale, unlockLabelOpacity, viewerBadge, displayedUserId } = badge);
   const isViewingOtherUser = badge.isViewingOtherUser;
-  ({ isViewerOwnershipKnown, showNewTag } = badge);
+  ({ targetUsername, isViewerOwnershipKnown, showNewTag } = badge);
   let badgeDetailsCta;
-  ({ sheetIndex, startsHidden, targetUsername } = badge);
+  ({ sheetIndex, startsHidden } = badge);
   const tmp = closure_16();
   let obj = badge(isViewingOtherUser[17]);
   let items = [AccessibilityStore];
@@ -210,7 +210,7 @@ function BadgeDetailsSheetContent(badge) {
   });
   const tmp7 = displayedUserId(isViewingOtherUser[18])(badge.badge_id);
   const tmp8 = displayedUserId(isViewingOtherUser[19])({ badge, viewerBadge, isViewingOtherUser });
-  let tmp34Result12 = displayedUserId(isViewingOtherUser[20])({ badge, isViewingOtherUser });
+  let tmp37Result12 = displayedUserId(isViewingOtherUser[20])({ badge, isViewingOtherUser });
   let obj3 = badge(isViewingOtherUser[15]);
   const items2 = [closure_21, contentOpacity];
   let c0;
@@ -287,6 +287,14 @@ function BadgeDetailsSheetContent(badge) {
   const tmp2Result16 = badge(isViewingOtherUser[22]);
   const badgeArtUrls = tmp2Result16.getBadgeArtUrls(badge, displayTier, stateFromStores);
   ({ animatedUrl, imageUrl } = badgeArtUrls);
+  let tmp28 = null == animatedUrl;
+  if (tmp28) {
+    let prop;
+    if (displayTier != null) {
+      prop = displayTier.complex_icon_static_url;
+    }
+    tmp28 = null != prop || null != badge.complex_icon_static_url;
+  }
   let rarity;
   if (displayTier != null) {
     rarity = displayTier.rarity;
@@ -307,7 +315,7 @@ function BadgeDetailsSheetContent(badge) {
   if (num == null) {
     num = 0;
   }
-  let tmp50Result4 = num > 0;
+  let tmp53Result4 = num > 0;
   let flag;
   if (viewerBadge != null) {
     flag = viewerBadge.owned;
@@ -329,8 +337,8 @@ function BadgeDetailsSheetContent(badge) {
   Text = tmp2(tmp3[14]).Text;
   tmp2Result20 = badge(isViewingOtherUser[22]);
   push2(obj8);
-  const tmp36 = badge.owned && null != rarity && rarity !== badge(isViewingOtherUser[24]).BadgeRarity.COMMON;
-  if (tmp36) {
+  const tmp39 = badge.owned && null != rarity && rarity !== badge(isViewingOtherUser[24]).BadgeRarity.COMMON;
+  if (tmp39) {
     const push3 = items10.push;
     const obj10 = { key: "rarity", node: closure_13(displayedUserId(isViewingOtherUser[25]), obj11) };
     obj11 = { rarity };
@@ -378,28 +386,28 @@ function BadgeDetailsSheetContent(badge) {
     const tmp2Result25 = badge(isViewingOtherUser[22]);
     result1 = tmp2Result25.shouldShowLegacyUnavailableNotice(obj12);
   }
-  let tmp46 = badge;
+  let tmp49 = badge;
   if (!isViewingOtherUser) {
-    let tmp47 = viewerBadge;
+    let tmp50 = viewerBadge;
     if (viewerBadge == null) {
-      tmp47 = badge;
+      tmp50 = badge;
     }
-    tmp46 = tmp47;
+    tmp49 = tmp50;
   }
-  let tmp34Result = null;
+  let tmp37Result = null;
   if (result1) {
     const obj13 = { children: intl.format(badge(isViewingOtherUser[32]).t.vFekBs, obj14) };
     intl = tmp2(tmp3[32]).intl;
     obj14 = { onViewBadges: callback2 };
-    tmp34Result = tmp34(InfoNotice, obj13);
+    tmp37Result = tmp37(InfoNotice, obj13);
   }
   const obj15 = { style: tmp.header, children: items13 };
   if (showNewTag) {
     const obj16 = { style: items12, children: closure_13(badge(isViewingOtherUser[33]).Badge, { type: "new", variant: "primary" }) };
     items12 = [tmp.newTag, animatedStyle];
     const View = tmp6(tmp3[15]).View;
-    const merged = Object.assign(obj4);
-    showNewTag = tmp34(View, obj16);
+    let merged = Object.assign(obj4);
+    showNewTag = tmp37(View, obj16);
   }
   items13 = [showNewTag, , ];
   if (null != unlock) {
@@ -408,38 +416,42 @@ function BadgeDetailsSheetContent(badge) {
     tmp6Result = displayedUserId(isViewingOtherUser[34]);
     const merged1 = Object.assign(unlock);
     const _HermesInternal = HermesInternal;
-    tmp34Result9 = tmp34(tmp52, obj17);
+    tmp37Result9 = tmp37(tmp55, obj17);
   } else {
-    tmp34Result9 = null != imageUrl;
-    if (tmp34Result9) {
-      const obj19 = { style: animatedStyle, children: closure_13(tmp6Result2, obj20) };
+    tmp37Result9 = null != imageUrl;
+    if (tmp37Result9) {
+      const obj19 = { style: animatedStyle, children: closure_13(tmp6Result2, size) };
       const View2 = tmp6(tmp3[15]).View;
       const merged2 = Object.assign(obj4);
-      obj20 = { url: imageUrl, height: num2, animated: null != animatedUrl, style: items14 };
-      num2 = 120;
+      size = { url: imageUrl, height: num3, width: result2, animated: null != animatedUrl, style: items14 };
+      num3 = 120;
       tmp6Result2 = displayedUserId(isViewingOtherUser[35]);
       if (null != animatedUrl) {
-        num2 = 180;
+        num3 = 180;
+      }
+      result2 = undefined;
+      if (tmp28) {
+        result2 = 120 * tmp2(tmp3[35]).COMPLEX_BADGE_ASPECT_RATIO;
       }
       items14 = [tmp.graphic, null != animatedUrl && tmp.graphicAnimated];
-      tmp34Result9 = tmp34(View2, obj19);
+      tmp37Result9 = tmp37(View2, obj19);
     }
   }
-  items13[1] = tmp34Result9;
-  const obj22 = { style: items15, children: items17 };
+  items13[1] = tmp37Result9;
+  const obj21 = { style: items15, children: items17 };
   items15 = [tmp.identity, animatedStyle];
-  const obj21 = { style: tmp.identityArea, children: items20 };
+  const obj20 = { style: tmp.identityArea, children: items20 };
   const View3 = tmp6(tmp3[15]).View;
   const merged3 = Object.assign(obj4);
-  let tmp34Result10 = null != eyebrow;
-  if (tmp34Result10) {
-    const obj23 = { variant: "body-md/medium", color: "text-subtle", style: items16, children: eyebrow };
+  let tmp37Result10 = null != eyebrow;
+  if (tmp37Result10) {
+    const obj22 = { variant: "body-md/medium", color: "text-subtle", style: items16, children: eyebrow };
     items16 = [, ];
     ({ centeredText: arr18[0], eyebrow: arr18[1] } = tmp);
-    tmp34Result10 = tmp34(tmp2(tmp3[14]).Text, obj23);
+    tmp37Result10 = tmp37(tmp2(tmp3[14]).Text, obj22);
   }
-  items17 = [tmp34Result10, , ];
-  const obj24 = { style: items18, children: closure_13(Heading, obj25) };
+  items17 = [tmp37Result10, , ];
+  const obj23 = { style: items18, children: closure_13(Heading, obj24) };
   items18 = [tmp.title, animatedStyle1];
   const View4 = tmp6(tmp3[15]).View;
   let str3 = "display-sm";
@@ -447,43 +459,59 @@ function BadgeDetailsSheetContent(badge) {
   if (isNitro) {
     str3 = "nitro-sm";
   }
-  obj25 = { variant: str3, color: "text-strong", style: items19, children: displayName };
+  obj24 = { variant: str3, color: "text-strong", style: items19, children: displayName };
   items19 = [tmp.centeredText, isNitro && tmp.uppercase];
-  items17[1] = closure_13(View4, obj24);
+  items17[1] = closure_13(View4, obj23);
   items17[2] = closure_13(BadgeAccessoryLine, { segments: items10 });
-  items20 = [closure_14(View3, obj22), ];
-  let tmp34Result11 = null != unlock;
-  if (tmp34Result11) {
-    const obj26 = { unlock, opacity: unlockLabelOpacity };
-    tmp34Result11 = tmp34(BadgeUnlockLabel, obj26);
+  items20 = [closure_14(View3, obj21), ];
+  let tmp37Result11 = null != unlock;
+  if (tmp37Result11) {
+    const obj25 = { unlock, opacity: unlockLabelOpacity };
+    tmp37Result11 = tmp37(BadgeUnlockLabel, obj25);
   }
-  items20[1] = tmp34Result11;
-  items13[2] = closure_14(closure_6, obj21);
-  const items21 = [closure_14(closure_6, obj15), , ];
-  if (tmp34Result12) {
-    const obj27 = { style: animatedStyle, children: closure_13(InfoNotice, obj28) };
+  items20[1] = tmp37Result11;
+  items13[2] = closure_14(closure_6, obj20);
+  const items21 = [closure_14(closure_6, obj15), , , ];
+  if (tmp37Result12) {
+    const obj26 = { style: animatedStyle, children: closure_13(InfoNotice, obj27) };
     const View5 = tmp6(tmp3[15]).View;
     const merged4 = Object.assign(obj4);
-    obj28 = { children: intl2.format(badge(isViewingOtherUser[32]).t.Zh44ni, obj29) };
+    obj27 = { children: intl2.format(badge(isViewingOtherUser[32]).t.Zh44ni, obj28) };
     intl2 = tmp2(tmp3[32]).intl;
-    obj29 = { onGoToSettings: callback1 };
-    tmp34Result12 = tmp34(View5, obj27);
+    obj28 = { onGoToSettings: callback1 };
+    tmp37Result12 = tmp37(View5, obj26);
   }
-  items21[1] = tmp34Result12;
+  items21[1] = tmp37Result12;
+  let owned = isViewingOtherUser && isViewerOwnershipKnown;
+  if (owned) {
+    let owned1;
+    if (viewerBadge != null) {
+      owned1 = viewerBadge.owned;
+    }
+    owned = true === owned1;
+  }
+  if (owned) {
+    owned = badge.owned;
+  }
+  if (owned) {
+    const obj29 = { badge, viewerBadge, displayedUserId, targetUsername, contentOpacity, isContentShown: tmp17 };
+    owned = tmp37(tmp6(tmp3[36]), obj29);
+  }
+  items21[2] = owned;
   if (!tmp8) {
     if (isNullOrEmptyResult) {
-      let tmp34Result13;
-      if (!tmp50Result4) {
-        tmp34Result13 = null != tmp34Result;
-        if (tmp34Result13) {
-          const obj30 = { style: animatedStyle, children: tmp34Result };
+      let tmp37Result13;
+      if (!tmp53Result4) {
+        tmp37Result13 = null != tmp37Result;
+        if (tmp37Result13) {
+          const obj30 = { style: animatedStyle, children: tmp37Result };
           const View6 = tmp6(tmp3[15]).View;
           const merged5 = Object.assign(obj4);
-          tmp34Result13 = tmp34(View6, obj30);
+          tmp37Result13 = tmp37(View6, obj30);
         }
       }
       const obj31 = { children: items21 };
-      items21[2] = tmp34Result13;
+      items21[3] = tmp37Result13;
       return closure_14(closure_15, obj31);
     }
   }
@@ -492,63 +520,63 @@ function BadgeDetailsSheetContent(badge) {
   items22 = [tmp.cardContent, animatedStyle];
   View7 = tmp6(tmp3[15]).View;
   const merged6 = Object.assign(obj4);
-  let tmp50Result = tmp8;
-  if (tmp50Result) {
+  let tmp53Result = tmp8;
+  if (tmp53Result) {
     const obj34 = { children: items23 };
     const obj35 = { badge, viewerBadge };
-    items23 = [closure_13(tmp6(tmp3[36]), obj35), ];
+    items23 = [closure_13(tmp6(tmp3[37]), obj35), ];
     const obj36 = { style: tmp.divider };
     items23[1] = closure_13(closure_6, obj36);
-    tmp50Result = tmp50(tmp51, obj34);
+    tmp53Result = tmp53(tmp54, obj34);
   }
-  items24 = [tmp50Result, , , , ];
-  let tmp50Result3 = tmp41;
+  items24 = [tmp53Result, , , , ];
+  let tmp53Result3 = tmp44;
   if (!isNullOrEmptyResult) {
-    let tmp34Result14 = isLegacyDisplayBadgeResult;
+    let tmp37Result14 = isLegacyDisplayBadgeResult;
     const obj37 = { style: tmp.descriptionGroup, children: items25 };
-    if (tmp34Result14) {
+    if (tmp37Result14) {
       const obj38 = { variant: "body-sm/medium", color: "text-subtle", children: intl3.string(badge(isViewingOtherUser[32]).t["/Gmn3f"]) };
       const Text2 = tmp2(tmp3[14]).Text;
       intl3 = tmp2(tmp3[32]).intl;
-      tmp34Result14 = tmp34(Text2, obj38);
+      tmp37Result14 = tmp37(Text2, obj38);
     }
-    items25 = [tmp34Result14, ];
+    items25 = [tmp37Result14, ];
     const obj39 = { variant: "body-md/medium", color: "text-default", children: badgeDescriptionText };
     items25[1] = closure_13(badge(isViewingOtherUser[14]).Text, obj39);
-    tmp50Result3 = tmp50(tmp52, obj37);
+    tmp53Result3 = tmp53(tmp55, obj37);
   }
-  items24[1] = tmp50Result3;
-  let tmp34Result15 = tmp41;
+  items24[1] = tmp53Result3;
+  let tmp37Result15 = tmp44;
   if (!isNullOrEmptyResult) {
-    tmp34Result15 = null != badgeDetailsCta;
+    tmp37Result15 = null != badgeDetailsCta;
   }
-  if (tmp34Result15) {
-    tmp34Result15 = isViewerOwnershipKnown;
+  if (tmp37Result15) {
+    tmp37Result15 = isViewerOwnershipKnown;
   }
-  if (tmp34Result15) {
+  if (tmp37Result15) {
     const obj40 = { variant: tmp2Result26.getBadgeCtaVariant(obj41), size: "md", onPress: callback, text: badgeDetailsCta.ctaLabel(obj42) };
-    const Button = tmp2(tmp3[37]).Button;
+    const Button = tmp2(tmp3[38]).Button;
     obj41 = { isNitro, isViewerOnUpgradeableNitro: result, viewerOwnsBadge: flag };
     obj42 = { owned: flag, isViewerOnUpgradeableNitro: result };
     tmp2Result26 = badge(isViewingOtherUser[22]);
-    tmp34Result15 = tmp34(Button, obj40);
+    tmp37Result15 = tmp37(Button, obj40);
   }
-  items24[2] = tmp34Result15;
-  if (tmp50Result4) {
-    let tmp34Result16 = !tmp8 && tmp41;
-    if (tmp34Result16) {
+  items24[2] = tmp37Result15;
+  if (tmp53Result4) {
+    let tmp37Result16 = !tmp8 && tmp44;
+    if (tmp37Result16) {
       const obj43 = { style: tmp.divider };
-      tmp34Result16 = tmp34(tmp52, obj43);
+      tmp37Result16 = tmp37(tmp55, obj43);
     }
     const obj44 = { children: items26 };
-    items26 = [tmp34Result16, ];
-    const obj45 = { badge: tmp46, isViewingOtherUser, targetUsername, isViewerOnUpgradeableNitro: result };
-    items26[1] = closure_13(displayedUserId(isViewingOtherUser[38]), obj45);
-    tmp50Result4 = tmp50(tmp51, obj44);
+    items26 = [tmp37Result16, ];
+    const obj45 = { badge: tmp49, isViewingOtherUser, targetUsername, isViewerOnUpgradeableNitro: result };
+    items26[1] = closure_13(displayedUserId(isViewingOtherUser[39]), obj45);
+    tmp53Result4 = tmp53(tmp54, obj44);
   }
-  items24[3] = tmp50Result4;
-  items24[4] = tmp34Result;
-  tmp34Result13 = tmp34(tmp52, obj32);
+  items24[3] = tmp53Result4;
+  items24[4] = tmp37Result;
+  tmp37Result13 = tmp37(tmp55, obj32);
 }
 function BadgeDetailsPage(badgeId) {
   let badge1;
@@ -743,7 +771,7 @@ export default function BadgeDetailsSheet(badgeId) {
   let tmp3 = isViewingOtherUser;
   let tmp2 = displayedUserId;
   let tmp5 = badgeId;
-  const sum = Math.max(displayedUserId(isViewingOtherUser[41])().bottom, closure_12) + 4;
+  const sum = Math.max(displayedUserId(isViewingOtherUser[42])().bottom, closure_12) + 4;
   let obj = badgeId(isViewingOtherUser[17]);
   const items = [ref];
   const stateFromStores = obj.useStateFromStores(items, () => {
@@ -765,7 +793,7 @@ export default function BadgeDetailsSheet(badgeId) {
     }
     return tmp;
   }, items2);
-  let obj3 = badgeId(isViewingOtherUser[42]);
+  let obj3 = badgeId(isViewingOtherUser[43]);
   const isBadgeDirectoryUpdatesEnabled = obj3.useIsBadgeDirectoryUpdatesEnabled({ location: "BadgeDetailsSheet" });
   let obj4 = badgeId(isViewingOtherUser[17]);
   const items3 = [BadgeDirectoryStore];
@@ -815,8 +843,8 @@ export default function BadgeDetailsSheet(badgeId) {
     pageKey1 = first.pageKey;
   }
   let tmp26 = tmp12;
-  const useIsBadgeUnreadStateEnabled = tmp5(tmp3[44]).useIsBadgeUnreadStateEnabled;
-  tmp5(tmp3[44]);
+  const useIsBadgeUnreadStateEnabled = tmp5(tmp3[45]).useIsBadgeUnreadStateEnabled;
+  tmp5(tmp3[45]);
   if (!tmp12) {
     tmp26 = tmp24;
   }
@@ -850,7 +878,7 @@ export default function BadgeDetailsSheet(badgeId) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -868,7 +896,7 @@ export default function BadgeDetailsSheet(badgeId) {
                 c1 = 1;
                 c2 = 1;
                 const obj5 = { value: obj2.fetchBadgeDirectory(c1), done: false };
-                obj2 = closure_2_0(isViewingOtherUser[39]);
+                obj2 = closure_2_0(isViewingOtherUser[40]);
                 return obj5;
               }
             } else if (arg0 === 1) {
@@ -881,7 +909,7 @@ export default function BadgeDetailsSheet(badgeId) {
             } else {
               closure_1_6(true);
               c2 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: null };
             }
           } catch (tmp10) {
             c2 = 3;
@@ -906,10 +934,10 @@ export default function BadgeDetailsSheet(badgeId) {
   const effect1 = obj7.useEffect(() => {
     const tmp = isViewingOtherUser && null != stateFromStores;
     if (tmp) {
-      const tmp5 = stateFromStores;
-      if (!BadgeDirectoryStore.hasCatalogFor(stateFromStores)) {
-        const obj = BadgeDirectoryActionCreators;
-        const badgeDirectory = obj.fetchBadgeDirectory(tmp5);
+      const tmp5 = BadgeDirectoryStore.hasCatalogFor(stateFromStores) && !BadgeDirectoryStore.isCatalogStaleFor(stateFromStores);
+      if (!tmp5) {
+        const obj2 = BadgeDirectoryActionCreators;
+        const badgeDirectory = obj2.fetchBadgeDirectory(tmp4, { isAutomatic: true });
       }
     }
   }, items15);
@@ -929,7 +957,7 @@ export default function BadgeDetailsSheet(badgeId) {
     }
   }, items16);
   const obj8 = { badgeId, enabled: !isViewingOtherUser };
-  const tmp5Result10 = tmp5(tmp3[43]);
+  const tmp5Result10 = tmp5(tmp3[44]);
   const dismissBadgeDirectoryBadgeIndicator = tmp5Result10.useDismissBadgeDirectoryBadgeIndicator(obj8);
   let tmp50Result2 = stateFromStores5 || stateFromStores2;
   const tmp5Result11 = tmp5(tmp3[15]);
@@ -947,10 +975,10 @@ export default function BadgeDetailsSheet(badgeId) {
   if (!(isBadgeUnreadStateEnabled && tmp12)) {
     tmp50Result = tmp42 === combined;
   }
-  const tmp5Result12 = tmp5(tmp3[45]);
+  const tmp5Result12 = tmp5(tmp3[46]);
   const bottomSheetRef1 = tmp5Result12.useBottomSheetRef();
   ({ bottomSheetRef, bottomSheetClose } = bottomSheetRef1);
-  const context = obj7.useContext(tmp2(tmp3[46]));
+  const context = obj7.useContext(tmp2(tmp3[47]));
   let str;
   if (context != null) {
     str = context.transitionState;
@@ -960,16 +988,16 @@ export default function BadgeDetailsSheet(badgeId) {
   }
   const obj9 = { startExpanded: !isBadgeDirectoryUpdatesEnabled, scrollable: true, dismissAccessibilityLabel: name, ref: bottomSheetRef, handleDisabled: tmp50Result, animatedIndex: sharedValue, children: closure_14(BottomSheetScrollView, obj10) };
   name = undefined;
-  const BottomSheet = tmp5(tmp3[47]).BottomSheet;
+  const BottomSheet = tmp5(tmp3[48]).BottomSheet;
   if (stateFromStores3 != null) {
     name = stateFromStores3.name;
   }
   obj10 = { contentContainerStyle: items18, children: items19 };
   items18 = [tmp.content, { paddingBottom: sum }];
-  BottomSheetScrollView = tmp5(tmp3[48]).BottomSheetScrollView;
+  BottomSheetScrollView = tmp5(tmp3[49]).BottomSheetScrollView;
   if (tmp50Result) {
     let name1;
-    const ActionSheetHeaderBar = tmp5(tmp3[49]).ActionSheetHeaderBar;
+    const ActionSheetHeaderBar = tmp5(tmp3[50]).ActionSheetHeaderBar;
     if (stateFromStores3 != null) {
       name1 = stateFromStores3.name;
     }
@@ -988,7 +1016,7 @@ export default function BadgeDetailsSheet(badgeId) {
     const tmp56 = closure_6;
     if (tmp50Result2) {
       const obj14 = { variant: "secondary", size: "sm", onPress: callback, text: intl2.string(tmp5(tmp3[32]).t["7NqTJn"]) };
-      const Button = tmp5(tmp3[37]).Button;
+      const Button = tmp5(tmp3[38]).Button;
       intl2 = tmp5(tmp3[32]).intl;
       tmp50Result2 = tmp50(Button, obj14);
     }

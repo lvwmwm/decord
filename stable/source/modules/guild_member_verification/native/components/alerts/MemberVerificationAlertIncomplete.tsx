@@ -1,15 +1,15 @@
-// Module ID: 14847
-// Function ID: 14848
+// Module ID: 7505
+// Function ID: 7506
 // Name: MemberVerificationAlertIncomplete
-// Dependencies: [19, 4947, 21, 563, 7286, 6518, 1112, 6522, 14848, 5511, 2]
+// Dependencies: [19, 5135, 21, 563, 7089, 7055, 1112, 7059, 7506, 5699, 2]
 // Exports: default
 
-// Module 14847 (MemberVerificationAlertIncomplete)
+// Module 7505 (MemberVerificationAlertIncomplete)
 import intl5 from "intl" /* 1112 */;
-import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6518 */;
-import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 7286 */;
+import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 7055 */;
+import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 7089 */;
 import react from "react" /* 19 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 4947 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5135 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -66,16 +66,16 @@ export default function MemberVerificationAlertIncomplete(guildId) {
     let intl = tmp2(1112).intl;
     formatToPlainStringResult = intl.string(tmp2(1112).t["0sTyEb"]);
   }
-  const obj3 = { icon: guildId(14848).ListViewIcon, header: formatToPlainStringResult, buttons: closure_7(closure_6, obj4) };
-  const tmp9 = onClose(6522);
+  const obj3 = { icon: guildId(7506).ListViewIcon, header: formatToPlainStringResult, buttons: closure_7(closure_6, obj4) };
+  const tmp9 = onClose(7059);
   const merged1 = Object.assign(merged);
   obj4 = { children: items4 };
   const obj5 = { variant: "secondary", text: intl3.string(guildId(1112).t.h3aGmv), onPress: callback };
-  const Button = tmp2(5511).Button;
+  const Button = tmp2(5699).Button;
   intl3 = tmp2(1112).intl;
   items4 = [closure_5(Button, obj5), ];
   const obj6 = { text: intl4.string(guildId(1112).t.OQFlFD), variant: "destructive", onPress: callback1 };
-  const Button2 = tmp2(5511).Button;
+  const Button2 = tmp2(5699).Button;
   intl4 = tmp2(1112).intl;
   items4[1] = closure_5(Button2, obj6);
   return closure_5(tmp9, obj3);

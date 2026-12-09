@@ -1,18 +1,18 @@
-// Module ID: 17851
-// Function ID: 17852
+// Module ID: 18121
+// Function ID: 18122
 // Name: useInterestGameSearch
-// Dependencies: [5, 32, 19, 8825, 9932, 8826, 9930, 9931, 9929, 2]
+// Dependencies: [5, 32, 19, 7232, 9014, 7233, 9013, 10931, 9012, 2]
 // Exports: default
 
-// Module 17851 (useInterestGameSearch)
-import GameAutocompleteUtils from "GameAutocompleteUtils" /* 8826 */;
-import GameSearchSession from "GameSearchSession" /* 9930 */;
-import GameSearchSurfaces from "GameSearchSurfaces" /* 9931 */;
-import GameSearchFilterGroup from "GameSearchFilterGroup" /* 9932 */;
+// Module 18121 (useInterestGameSearch)
+import GameAutocompleteUtils from "GameAutocompleteUtils" /* 7233 */;
+import GameSearchSession from "GameSearchSession" /* 9013 */;
+import GameSearchFilterGroup from "GameSearchFilterGroup" /* 9014 */;
+import GameSearchSurfaces from "GameSearchSurfaces" /* 10931 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GameAutocompleteStore from "GameAutocompleteStore" /* 8825 */;
+import GameAutocompleteStore from "GameAutocompleteStore" /* 7232 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, closure_3, dependencyMap, results;
@@ -67,7 +67,7 @@ export default function useInterestGameSearch(name) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } else {
           let c4;
@@ -97,7 +97,7 @@ export default function useInterestGameSearch(name) {
                 } else if (query.signal.aborted) {
                   c4 = 0;
                   c6 = 3;
-                  return { value: "HermesInternal", done: null };
+                  return { value: "JSON", done: null };
                 } else {
                   results = GameAutocompleteStore.getResults(query, DEFAULT);
                   query = results;
@@ -127,7 +127,7 @@ export default function useInterestGameSearch(name) {
               return obj;
             }
             c6 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           } catch (tmp39) {
             closure_3 = tmp39;
             if (0 === c4) {

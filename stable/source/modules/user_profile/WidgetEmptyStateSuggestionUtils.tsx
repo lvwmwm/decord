@@ -1,11 +1,11 @@
-// Module ID: 14581
-// Function ID: 14582
+// Module ID: 15077
+// Function ID: 15078
 // Name: WidgetEmptyStateSuggestionUtils
-// Dependencies: [14582, 6961, 6957, 2]
+// Dependencies: [15078, 6232, 6228, 2]
 // Exports: getWidgetEmptyStateSuggestions
 
-// Module 14581 (WidgetEmptyStateSuggestionUtils)
-import ApplicationWidgetConstants from "ApplicationWidgetConstants" /* 14582 */;
+// Module 15077 (WidgetEmptyStateSuggestionUtils)
+import ApplicationWidgetConstants from "ApplicationWidgetConstants" /* 15078 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -16,7 +16,7 @@ let c3;
 const result = size.fileFinishedImporting("modules/user_profile/WidgetEmptyStateSuggestionUtils.tsx");
 
 export function getWidgetEmptyStateSuggestions(addableWidgets) {
-  const f129615 = (type) => type.type === WANT_TO_PLAY_GAMES;
+  const f131460 = (type) => type.type === WANT_TO_PLAY_GAMES;
   addableWidgets = addableWidgets.addableWidgets;
   const prop = addableWidgets.applicationAffinityData;
   const items = [];
@@ -33,7 +33,7 @@ export function getWidgetEmptyStateSuggestions(addableWidgets) {
     }
     return isConnected;
   });
-  const toSortedResult = found.toSorted((isConnected, isConnected2) => {
+  const sorted = found.sort((isConnected, isConnected2) => {
     if (isConnected.isConnected !== isConnected2.isConnected) {
       let num4 = 1;
       if (isConnected.isConnected) {
@@ -56,7 +56,7 @@ export function getWidgetEmptyStateSuggestions(addableWidgets) {
       return diff;
     }
   });
-  const substr = toSortedResult.slice(0, 2);
+  const substr = sorted.slice(0, 2);
   const mapped = substr.map((applicationId) => applicationId.applicationId);
   const item = mapped.forEach(function appendByApplicationId(item) {
     let closure_0 = item;
@@ -75,7 +75,7 @@ export function getWidgetEmptyStateSuggestions(addableWidgets) {
   if (hasClips) {
     let tmp2 = addableWidgets;
     const CLIPS_GALLERY = addableWidgets(items[2]).WidgetType.CLIPS_GALLERY;
-    const found1 = addableWidgets.find(f129615);
+    const found1 = addableWidgets.find(f131460);
     if (null != found1) {
       if (!set.has(found1.getUniqueKey())) {
         items.push(found1);
@@ -84,7 +84,7 @@ export function getWidgetEmptyStateSuggestions(addableWidgets) {
     }
   }
   const FAVORITE_GAMES = addableWidgets(items[2]).WidgetType.FAVORITE_GAMES;
-  const found2 = addableWidgets.find(f129615);
+  const found2 = addableWidgets.find(f131460);
   if (null != found2) {
     if (!set.has(found2.getUniqueKey())) {
       items.push(found2);
@@ -92,7 +92,7 @@ export function getWidgetEmptyStateSuggestions(addableWidgets) {
     }
   }
   const PLAYED_GAMES = tmp7(tmp8[2]).WidgetType.PLAYED_GAMES;
-  const found3 = addableWidgets.find(f129615);
+  const found3 = addableWidgets.find(f131460);
   if (null != found3) {
     if (!set.has(found3.getUniqueKey())) {
       items.push(found3);
@@ -111,7 +111,7 @@ export function getWidgetEmptyStateSuggestions(addableWidgets) {
     }
   }
   const CURRENT_GAMES = tmp7(tmp8[2]).WidgetType.CURRENT_GAMES;
-  const found5 = addableWidgets.find(f129615);
+  const found5 = addableWidgets.find(f131460);
   if (null != found5) {
     if (!set.has(found5.getUniqueKey())) {
       items.push(found5);
@@ -119,7 +119,7 @@ export function getWidgetEmptyStateSuggestions(addableWidgets) {
     }
   }
   const WANT_TO_PLAY_GAMES = tmp7(tmp8[2]).WidgetType.WANT_TO_PLAY_GAMES;
-  const found6 = addableWidgets.find(f129615);
+  const found6 = addableWidgets.find(f131460);
   if (null != found6) {
     if (!set.has(found6.getUniqueKey())) {
       items.push(found6);

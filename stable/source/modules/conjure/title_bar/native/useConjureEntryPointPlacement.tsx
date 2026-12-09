@@ -1,12 +1,12 @@
-// Module ID: 9951
-// Function ID: 9952
+// Module ID: 14331
+// Function ID: 14332
 // Name: useConjureEntryPointPlacement
-// Dependencies: [9952, 6657, 504, 1450, 9953, 2]
+// Dependencies: [14332, 7027, 504, 1452, 11523, 2]
 // Exports: default
 
-// Module 9951 (useConjureEntryPointPlacement)
-import ConjureMobileExperimentDefault from "ConjureMobileExperiment" /* 9953 */;
-import ConjureYouBarPinStore from "ConjureYouBarPinStore" /* 9952 */;
+// Module 14331 (useConjureEntryPointPlacement)
+import ConjureMobileExperimentDefault from "ConjureMobileExperiment" /* 11523 */;
+import ConjureYouBarPinStore from "ConjureYouBarPinStore" /* 14332 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

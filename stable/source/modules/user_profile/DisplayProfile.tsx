@@ -1,12 +1,12 @@
-// Module ID: 8130
-// Function ID: 8131
+// Module ID: 6432
+// Function ID: 6433
 // Name: DisplayProfile
-// Dependencies: [1388, 6958, 2173, 1412, 8131, 2]
+// Dependencies: [1390, 6229, 2175, 1414, 6433, 2]
 
-// Module 8130 (DisplayProfile)
-import PremiumConstants from "PremiumConstants" /* 1388 */;
-import AvatarUtils from "AvatarUtils" /* 1412 */;
-import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8131 */;
+// Module 6432 (DisplayProfile)
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import AvatarUtils from "AvatarUtils" /* 1414 */;
+import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 6433 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -214,10 +214,10 @@ class DisplayProfile {
     }
     return getProfilePreviewValue(obj);
   }
-  getPreviewPronouns(pendingValue) {
+  getPreviewPronouns(pendingPronouns) {
     let pronouns;
     const _guildMemberProfile = this._guildMemberProfile;
-    const obj = { pendingValue, userValue: this._userProfile.pronouns, guildValue: pronouns, guildId: this.guildId };
+    const obj = { pendingValue: pendingPronouns, userValue: this._userProfile.pronouns, guildValue: pronouns, guildId: this.guildId };
     pronouns = undefined;
     const getProfilePreviewValue = ProfileCustomizationUtils.getProfilePreviewValue;
     ProfileCustomizationUtils;

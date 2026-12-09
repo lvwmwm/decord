@@ -1,16 +1,16 @@
-// Module ID: 9075
-// Function ID: 9076
+// Module ID: 9615
+// Function ID: 9616
 // Name: DoubleTapEmojiUpdatedToast
-// Dependencies: [4914, 1389, 1412, 5143, 4922, 1112, 5595, 2]
+// Dependencies: [5102, 1391, 1414, 5331, 5110, 1112, 5783, 2]
 // Exports: getToastEmojiEntity, showDoubleTapEmojiUpdatedToast
 
-// Module 9075 (DoubleTapEmojiUpdatedToast)
+// Module 9615 (DoubleTapEmojiUpdatedToast)
 import intl3 from "intl" /* 1112 */;
-import EmojiConstants from "EmojiConstants" /* 1389 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1412 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5143 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5595 */;
-import AccessibilityStore from "AccessibilityStore" /* 4914 */;
+import EmojiConstants from "EmojiConstants" /* 1391 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5331 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5783 */;
+import AccessibilityStore from "AccessibilityStore" /* 5102 */;
 import size from "module_2" /* 2 */;
 
 const EMOJI_URL_BASE_SIZE = EmojiConstants.EMOJI_URL_BASE_SIZE;
@@ -49,7 +49,7 @@ export function showDoubleTapEmojiUpdatedToast(emoji) {
   emoji = emoji.emoji;
   const obj = useIsScreenReaderEnabled;
   if (obj.getIsScreenReaderEnabled()) {
-    const AccessibilityAnnouncer = tmp(4922).AccessibilityAnnouncer;
+    const AccessibilityAnnouncer = tmp(5110).AccessibilityAnnouncer;
     const announce = AccessibilityAnnouncer.announce;
     const intl2 = tmp(1112).intl;
     const obj2 = { emojiName: emoji.name };
@@ -64,7 +64,7 @@ export function showDoubleTapEmojiUpdatedToast(emoji) {
       const useReducedMotion = AccessibilityStore.useReducedMotion;
       const obj5 = { id: emoji.id, animated, size: EMOJI_URL_BASE_SIZE };
       animated = !useReducedMotion;
-      const getEmojiURL = tmp3(1412).getEmojiURL;
+      const getEmojiURL = tmp3(1414).getEmojiURL;
       AvatarUtilsDefault;
       if (!useReducedMotion) {
         animated = emoji.animated;

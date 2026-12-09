@@ -1,16 +1,16 @@
-// Module ID: 12232
-// Function ID: 12233
+// Module ID: 12392
+// Function ID: 12393
 // Name: checkGameOrganizationJoinEligibility
-// Dependencies: [5, 4816, 12233, 11900, 11901, 12234, 12235, 2]
+// Dependencies: [5, 5004, 12393, 11984, 11985, 12394, 12395, 2]
 // Exports: default
 
-// Module 12232 (checkGameOrganizationJoinEligibility)
-import withGameOrganizationJoinFlowPendingDefault from "withGameOrganizationJoinFlowPending" /* 12234 */;
+// Module 12392 (checkGameOrganizationJoinEligibility)
+import withGameOrganizationJoinFlowPendingDefault from "withGameOrganizationJoinFlowPending" /* 12394 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4816 */;
-import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore" /* 12233 */;
-import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11900 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11901 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
+import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore" /* 12393 */;
+import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11984 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11985 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4, invite;
@@ -34,7 +34,7 @@ let obj = function _checkGameOrganizationJoinEligibility() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

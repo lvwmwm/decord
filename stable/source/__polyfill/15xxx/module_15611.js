@@ -1,112 +1,88 @@
 // Module ID: 15611
 // Function ID: 15612
-// Dependencies: [15575, 15550, 15612, 15566, 15613, 15595, 15573, 15606]
+// Dependencies: [32, 15584, 15601]
 
 // Module 15611
-import _mod15550 from "module_15550" /* 15550 */;
-import _mod15566 from "module_15566" /* 15566 */;
-import _mod15575 from "module_15575" /* 15575 */;
-import _mod15595 from "module_15595" /* 15595 */;
-import _mod15606 from "module_15606" /* 15606 */;
-import _mod15612 from "module_15612" /* 15612 */;
-import _mod15613 from "module_15613" /* 15613 */;
+import _mod15584 from "module_15584" /* 15584 */;
+import _slicedToArray from "_slicedToArray" /* 32 */;
 
 const require = globalThis.__r;
+let _require;
 
-let fn4;
-let fn5;
-let fn6;
-if (!_mod15612) {
-  let fn;
-  let fn2;
-  let fn3;
-  if (!_mod15566.state) {
-    let tmp = _mod15613("state");
-    let closure_6 = tmp;
-    _mod15595[tmp] = true;
-    fn = function t(facade, arg1) {
-      const tmp3 = closure_6;
-      if (require("module_15573")(facade, closure_6)) {
-        const self = this;
-        const self2 = this;
-        const typeError = new tmp(15550).TypeError("Object already initialized");
-        throw typeError;
-      } else {
-        arg1.facade = facade;
-        _mod15606(facade, tmp3, arg1);
-        return arg1;
+
+export default (arr, arg1, arg2) => {
+  let closure_0;
+  let first;
+  let raw;
+  let tmp22;
+  let tmp = arg1;
+  _require = arg2;
+  const items = [];
+  let tmp2 = null;
+  let tmp3 = null;
+  const sorted = arr.sort((arg0, arg1) => _mod15584(arg0, arg1, closure_0));
+  for (const item10017 of sorted) {
+    if (require("module_15601")(item10017, tmp, arg2)) {
+      tmp3 = item10017;
+      let tmp12 = tmp2;
+      if (!tmp12) {
+        tmp2 = item10017;
       }
-    };
-    fn4 = fn;
-    fn2 = function n(arg0) {
-      return require("module_15573")(arg0, closure_6) ? arg0[closure_6] : {};
-    };
-    fn5 = fn2;
-    fn3 = function u(arg0) {
-      return require("module_15573")(arg0, closure_6);
-    };
-    fn6 = fn3;
+    } else {
+      let tmp8 = tmp3;
+      if (tmp8) {
+        let items1 = [tmp2, ];
+        items1[1] = tmp3;
+        arr = items.push(items1);
+      }
+      tmp3 = null;
+      tmp2 = null;
+    }
+    continue;
   }
-  let obj = {
-    set: fn,
-    get: fn2,
-    has: fn3,
-    enforce(toString) {
-        let tmp2;
-        if (fn6(toString)) {
-          tmp2 = fn5(toString);
-        } else {
-          tmp2 = fn4(toString, {});
+  const tmp13 = tmp2;
+  if (tmp13) {
+    const items2 = [tmp2, null];
+    items.push(items2);
+  }
+  const items3 = [];
+  const tmp16 = items[Symbol.iterator]();
+  while (tmp16 !== undefined) {
+    [first, tmp22] = tmp17;
+    let tmp21 = first;
+    let tmp23 = tmp22;
+    if (first === tmp22) {
+      let arr3 = items3.push(tmp21);
+    } else {
+      if (!tmp23) {
+        if (tmp21 === sorted[0]) {
+          let arr4 = items3.push("*");
         }
-        return tmp2;
-      },
-    getterFor(arg0) {
-        let closure_0 = arg0;
-        return (arg0) => {
-          if (_mod15575(arg0)) {
-            const tmp4 = fn5(arg0);
-            if (tmp4.type === closure_0) {
-              return tmp4;
-            }
-          }
-          const typeError = new _mod15550.TypeError("Incompatible receiver, " + closure_0 + " required");
-          throw typeError;
-        };
       }
-  };
-  module.exports = obj;
-}
-let state = _mod15566.state;
-if (!state) {
-  const _module = _mod15566;
-  let self = this;
-  let self2 = this;
-  const weakMap = new _mod15550.WeakMap();
-  let tmp4 = weakMap;
-  _module.state = weakMap;
-  state = weakMap;
-}
-({ get: state.get, has: state.has, set: state.set } = state);
-fn4 = function t(facade, arg1) {
-  const obj = state;
-  if (state.has(facade)) {
-    const self = this;
-    const self2 = this;
-    const typeError = new _mod15550.TypeError("Object already initialized");
-    throw typeError;
-  } else {
-    arg1.facade = facade;
-    const result = obj.set(facade, arg1);
-    return arg1;
+      if (tmp23) {
+        if (tmp21 === sorted[0]) {
+          let _HermesInternal3 = HermesInternal;
+          let arr5 = items3.push("<=" + tmp23);
+        } else {
+          let _HermesInternal2 = HermesInternal;
+          let arr6 = items3.push("" + tmp21 + " - " + tmp23);
+        }
+      } else {
+        let _HermesInternal = HermesInternal;
+        let arr13 = items3.push(">=" + tmp21);
+      }
+    }
+    continue;
   }
-};
-fn5 = function n(arg0) {
-  const tmp = state.get(arg0) || {};
+  const joined = items3.join(" || ");
+  if (typeof tmp.raw === "string") {
+    raw = tmp.raw;
+  } else {
+    const _String = String;
+    raw = String(tmp);
+  }
+  if (joined.length < raw.length) {
+    tmp = joined;
+  }
   return tmp;
 };
-fn6 = function u(arg0) {
-  return state.has(arg0);
-};
-fn3 = fn6;
-fn2 = fn5;
-fn = fn4;

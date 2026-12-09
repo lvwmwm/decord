@@ -1,23 +1,23 @@
-// Module ID: 9545
-// Function ID: 9546
+// Module ID: 11271
+// Function ID: 11272
 // Name: CollectiblesShopCardV2
-// Dependencies: [19, 17, 1191, 8075, 1073, 21, 4913, 575, 9546, 8086, 9547, 8920, 9040, 8978, 1112, 5595, 7520, 9548, 9037, 504, 4920, 7030, 8087, 5504, 8949, 8953, 8955, 8952, 8958, 8973, 9550, 9561, 8936, 5127, 8918, 2173, 9038, 9580, 9581, 9583, 1268, 2]
+// Dependencies: [19, 17, 1192, 6369, 1073, 21, 5101, 575, 11272, 6380, 11273, 9474, 11278, 11279, 1112, 5783, 6437, 11281, 11283, 504, 5108, 6210, 6381, 5692, 11284, 11285, 11287, 9696, 9524, 11288, 11293, 11304, 11274, 5315, 11330, 2175, 11291, 11358, 11705, 11707, 1270, 2]
 
-// Module 9545 (CollectiblesShopCardV2)
+// Module 11271 (CollectiblesShopCardV2)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1112 */;
-import v1 from "v1" /* 1268 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5595 */;
-import openProductDetailsActionSheet2 from "openProductDetailsActionSheet" /* 8918 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8936 */;
+import v1 from "v1" /* 1270 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5783 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 11274 */;
+import openProductDetailsActionSheet2 from "openProductDetailsActionSheet" /* 11330 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ThemeStore from "ThemeStore" /* 1191 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8075 */;
+import ThemeStore from "ThemeStore" /* 1192 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 6369 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let PixelRatio;

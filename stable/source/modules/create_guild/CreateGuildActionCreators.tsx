@@ -1,12 +1,12 @@
-// Module ID: 13180
-// Function ID: 13181
+// Module ID: 13335
+// Function ID: 13336
 // Name: create_guild/CreateGuildActionCreators
-// Dependencies: [5, 1071, 6432, 1263, 6483, 6490, 6349, 2]
+// Dependencies: [5, 1071, 6193, 1265, 7913, 7920, 5850, 2]
 
-// Module 13180 (create_guild/CreateGuildActionCreators)
+// Module 13335 (create_guild/CreateGuildActionCreators)
 import Constants from "Constants" /* 1071 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1263 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 6432 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 6193 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -31,7 +31,7 @@ let obj = function _createGuildFromTemplate() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

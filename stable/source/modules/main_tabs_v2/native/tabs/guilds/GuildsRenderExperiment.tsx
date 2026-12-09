@@ -1,10 +1,10 @@
-// Module ID: 17548
-// Function ID: 17549
+// Module ID: 17814
+// Function ID: 17815
 // Name: GuildsRenderExperiment
-// Dependencies: [1450, 2]
+// Dependencies: [1452, 2]
 
-// Module 17548 (GuildsRenderExperiment)
-import ApexExperiment from "ApexExperiment" /* 1450 */;
+// Module 17814 (GuildsRenderExperiment)
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

@@ -1,21 +1,21 @@
-// Module ID: 15972
-// Function ID: 15973
+// Module ID: 16129
+// Function ID: 16130
 // Name: useGuildProfileEditForm
-// Dependencies: [109, 5, 19, 8132, 6956, 4825, 4784, 6550, 1386, 1071, 4938, 504, 12413, 4757, 9427, 15973, 9422, 4941, 7409, 15866, 6561, 15867, 6349, 1112, 8910, 2]
+// Dependencies: [109, 5, 19, 6434, 6221, 5013, 4972, 6222, 1388, 1071, 5126, 504, 12598, 4945, 9498, 16130, 9491, 5129, 7403, 16126, 6932, 16127, 5850, 1112, 9493, 2]
 // Exports: default
 
-// Module 15972 (useGuildProfileEditForm)
+// Module 16129 (useGuildProfileEditForm)
 import Constants from "Constants" /* 1071 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 4938 */;
-import UserProfileSettingsStore2 from "UserProfileSettingsStore" /* 8132 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5126 */;
+import UserProfileSettingsStore2 from "UserProfileSettingsStore" /* 6434 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 6956 */;
-import GuildMemberStore from "GuildMemberStore" /* 4825 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import SortedGuildStore from "SortedGuildStore" /* 6550 */;
-import UserStore from "UserStore" /* 1386 */;
+import UserProfileStore from "UserProfileStore" /* 6221 */;
+import GuildMemberStore from "GuildMemberStore" /* 5013 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import SortedGuildStore from "SortedGuildStore" /* 6222 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6;
@@ -141,7 +141,7 @@ export default function useGuildProfileEditForm() {
         const obj = { value, done: true };
         return obj;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -240,7 +240,7 @@ export default function useGuildProfileEditForm() {
               }
             }
             c6 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } else if (1 === tmp5) {
           if (arg0 === 1) {

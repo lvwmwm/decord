@@ -6,13 +6,13 @@
 import _mod15599 from "module_15599" /* 15599 */;
 
 
-export default (arg0, arg1) => {
-  let tmp3;
-  const tmp = _mod15599(arg0);
-  if (tmp < 0) {
-    tmp3 = max(tmp + arg1, 0);
-  } else {
-    tmp3 = min(tmp, arg1);
+export default function(arg0, arg1, arg2) {
+  try {
+    const self = this;
+    const self2 = this;
+    const tmp5 = new _mod15599(arg1, arg2);
+    return tmp5.test(arg0);
+  } catch (err) {
+    return false;
   }
-  return tmp3;
 };

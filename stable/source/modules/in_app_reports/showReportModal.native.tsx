@@ -1,11 +1,11 @@
-// Module ID: 10183
-// Function ID: 10184
+// Module ID: 8252
+// Function ID: 8253
 // Name: showReportModal
-// Dependencies: [5, 10184, 10185, 6429, 10186, 2119, 2]
+// Dependencies: [5, 8253, 8254, 6188, 8255, 2121, 2]
 // Exports: hideReportModal, showReportModal
 
-// Module 10183 (showReportModal)
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6429 */;
+// Module 8252 (showReportModal)
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -29,7 +29,7 @@ let obj = function _showReportModal() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -53,7 +53,7 @@ let obj = function _showReportModal() {
               menu = undefined;
               c6 = 1;
               c7 = 1;
-              return { value: "Path", done: true };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c6) {
             if (arg0 === 1) {
@@ -107,7 +107,7 @@ let obj = function _showReportModal() {
               c5 = 0;
             }
             c7 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } catch (tmp26) {
           if (0 === c5) {

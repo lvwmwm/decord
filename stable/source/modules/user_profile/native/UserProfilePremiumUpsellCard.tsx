@@ -1,21 +1,21 @@
-// Module ID: 15970
-// Function ID: 15971
+// Module ID: 16239
+// Function ID: 16240
 // Name: UserProfilePremiumUpsellCard
-// Dependencies: [19, 1071, 21, 7539, 4913, 15896, 5504, 1500, 7411, 1112, 9126, 7520, 9099, 10510, 1628, 2]
+// Dependencies: [19, 1071, 21, 6438, 5101, 16170, 5692, 1502, 7405, 1112, 9193, 6437, 9159, 9754, 1630, 2]
 // Exports: UserProfilePremiumUpsellCard
 
-// Module 15970 (UserProfilePremiumUpsellCard)
+// Module 16239 (UserProfilePremiumUpsellCard)
 import Fragment from "Fragment" /* 21 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1628 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7411 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7520 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7539 */;
-import openPremiumModalDefault from "openPremiumModal" /* 9099 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10510 */;
-import UserProfileUpsellCardDefault from "UserProfileUpsellCard" /* 15896 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 6437 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7405 */;
+import openPremiumModalDefault from "openPremiumModal" /* 9159 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 9754 */;
+import UserProfileUpsellCardDefault from "UserProfileUpsellCard" /* 16170 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -36,7 +36,7 @@ function UpsellCardLayout(arg0) {
 function PreviewNitroCard(style) {
   navigation = undefined;
   style = style.style;
-  let obj = navigation(1500);
+  let obj = navigation(1502);
   navigation = obj.useNavigation();
   items = [navigation];
   const callback = react.useCallback(() => {
@@ -54,7 +54,7 @@ function GetNitroCard(style) {
   let analyticsLocations;
   let tmp = analyticsLocations;
   style = style.style;
-  let obj = analyticsLocations(9126);
+  let obj = analyticsLocations(9193);
   let nitroTrialCtaOverride = obj.useNitroTrialCtaOverride();
   analyticsLocations = useAnalyticsLocationsDefault(items).analyticsLocations;
   items = [analyticsLocations];

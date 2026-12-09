@@ -1,24 +1,24 @@
-// Module ID: 18045
-// Function ID: 18046
+// Module ID: 18314
+// Function ID: 18315
 // Name: SoundboardSoundPreviewActionSheet
-// Dependencies: [32, 19, 17, 4762, 1386, 5961, 1071, 21, 4913, 575, 1378, 18043, 504, 6830, 10989, 1255, 7553, 1112, 7496, 12488, 5504, 5511, 7695, 7208, 11151, 5600, 14853, 10011, 10009, 2]
+// Dependencies: [32, 19, 17, 4950, 1388, 6981, 1071, 21, 5101, 575, 1380, 18312, 504, 10466, 10464, 1257, 7604, 1112, 7546, 12680, 5692, 5699, 7219, 7856, 10719, 5788, 8166, 9827, 9825, 2]
 // Exports: default
 
-// Module 18045 (SoundboardSoundPreviewActionSheet)
+// Module 18314 (SoundboardSoundPreviewActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import SoundboardActionCreators from "SoundboardActionCreators" /* 6830 */;
-import SoundboardUtils from "SoundboardUtils" /* 10989 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import SoundboardUtils from "SoundboardUtils" /* 10464 */;
+import SoundboardActionCreators from "SoundboardActionCreators" /* 10466 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import UserStore from "UserStore" /* 1386 */;
-import SoundboardStore from "SoundboardStore" /* 5961 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import UserStore from "UserStore" /* 1388 */;
+import SoundboardStore from "SoundboardStore" /* 6981 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
-import PlatformUtils from "PlatformUtils" /* 1378 */;
+import createStyles_mod from "createStyles" /* 5101 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import size_mod from "module_2" /* 2 */;
 
 let currentUser;
@@ -42,7 +42,7 @@ let createStyles = createStyles_mod;
 let obj = { soundPresentation: obj2, soundPresentationPlaying: obj3, emoji: size, emojiFastImage: { width: 128, height: 128 }, emojiText: { fontSize: num, lineHeight: 74 }, text: obj4, buttonContainer: obj5, star: size1, primaryIcon: size2 };
 obj2 = { borderWidth: 2, borderColor: "transparent", borderRadius: nativeDefault.radii.lg, paddingBottom: nativeDefault.space.PX_16 };
 createStyles = createStyles.createStyles;
-obj3 = { borderColor: nativeDefault.colors.STATUS_SPEAKING };
+obj3 = { borderColor: nativeDefault.colors.REDESIGN_INPUT_CONTROL_SELECTED };
 size = { marginTop: nativeDefault.space.PX_16, width: 64, height: 64, alignSelf: "center" };
 num = undefined;
 if (PlatformUtils.isIOS()) {

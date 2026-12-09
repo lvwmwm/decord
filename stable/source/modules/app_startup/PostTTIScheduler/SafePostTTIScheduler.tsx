@@ -1,11 +1,11 @@
-// Module ID: 8366
-// Function ID: 8367
+// Module ID: 8388
+// Function ID: 8389
 // Name: SafePostTTIScheduler
-// Dependencies: [8367, 2]
+// Dependencies: [8389, 2]
 // Exports: waitSafelyForPostTTI
 
-// Module 8366 (SafePostTTIScheduler)
-import PostTTIScheduler from "PostTTIScheduler" /* 8367 */;
+// Module 8388 (SafePostTTIScheduler)
+import PostTTIScheduler from "PostTTIScheduler" /* 8389 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_startup/PostTTIScheduler/SafePostTTIScheduler.tsx");

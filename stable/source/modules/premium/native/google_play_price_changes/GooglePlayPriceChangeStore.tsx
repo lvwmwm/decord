@@ -1,14 +1,14 @@
-// Module ID: 19077
-// Function ID: 19078
+// Module ID: 19364
+// Function ID: 19365
 // Name: GooglePlayPriceChangeStore
-// Dependencies: [2178, 1071, 1378, 504, 572, 2]
+// Dependencies: [2180, 1071, 1380, 504, 572, 2]
 
-// Module 19077 (GooglePlayPriceChangeStore)
+// Module 19364 (GooglePlayPriceChangeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import PlatformUtils from "PlatformUtils" /* 1378 */;
-import SubscriptionStore from "SubscriptionStore" /* 2178 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import SubscriptionStore from "SubscriptionStore" /* 2180 */;
 import size from "module_2" /* 2 */;
 
 function onInitializeSync() {

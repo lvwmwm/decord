@@ -1,39 +1,39 @@
-// Module ID: 5964
-// Function ID: 5965
+// Module ID: 6449
+// Function ID: 6450
 // Name: MessageStore
-// Dependencies: [32, 4818, 5965, 2188, 502, 4762, 6388, 4843, 4825, 4784, 4845, 4855, 4816, 4946, 1386, 1071, 3, 11, 6389, 6394, 5966, 1404, 12, 8344, 6341, 4857, 8526, 15055, 504, 12177, 5973, 2117, 572, 2]
+// Dependencies: [32, 5006, 6450, 2190, 502, 4950, 6839, 5031, 5013, 4972, 5033, 5043, 5004, 5134, 1388, 1071, 3, 11, 6840, 5907, 6451, 1406, 12, 6845, 6828, 5045, 6848, 14909, 504, 12339, 6458, 2119, 572, 2]
 
-// Module 5964 (MessageStore)
+// Module 6449 (MessageStore)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import FlagUtils from "FlagUtils" /* 1404 */;
-import ReactionUtils from "ReactionUtils" /* 4857 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 5966 */;
-import InteractionTypes from "InteractionTypes" /* 5973 */;
-import ChannelMessagesDefault from "ChannelMessages" /* 6389 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 6394 */;
-import handleExplicitMediaScanTimeoutForMessage from "handleExplicitMediaScanTimeoutForMessage" /* 8344 */;
-import MessageQueue from "MessageQueue" /* 8526 */;
-import canEditMessageDefault from "canEditMessage" /* 12177 */;
-import GuildAutomodMessageStoreUtils from "GuildAutomodMessageStoreUtils" /* 15055 */;
+import FlagUtils from "FlagUtils" /* 1406 */;
+import ReactionUtils from "ReactionUtils" /* 5045 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5907 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6451 */;
+import InteractionTypes from "InteractionTypes" /* 6458 */;
+import ChannelMessagesDefault from "ChannelMessages" /* 6840 */;
+import handleExplicitMediaScanTimeoutForMessage from "handleExplicitMediaScanTimeoutForMessage" /* 6845 */;
+import MessageQueue from "MessageQueue" /* 6848 */;
+import canEditMessageDefault from "canEditMessage" /* 12339 */;
+import GuildAutomodMessageStoreUtils from "GuildAutomodMessageStoreUtils" /* 14909 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ImpersonateStore from "ImpersonateStore" /* 4818 */;
-import EphemeralMessageStore from "EphemeralMessageStore" /* 5965 */;
-import LocaleStore from "LocaleStore" /* 2188 */;
+import ImpersonateStore from "ImpersonateStore" /* 5006 */;
+import EphemeralMessageStore from "EphemeralMessageStore" /* 6450 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import DimensionStore from "DimensionStore" /* 6388 */;
-import GuildChannelStore from "GuildChannelStore" /* 4843 */;
-import GuildMemberStore from "GuildMemberStore" /* 4825 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import PermissionStore from "PermissionStore" /* 4845 */;
-import RelationshipStore from "RelationshipStore" /* 4855 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4816 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 4946 */;
-import UserStore from "UserStore" /* 1386 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import DimensionStore from "DimensionStore" /* 6839 */;
+import GuildChannelStore from "GuildChannelStore" /* 5031 */;
+import GuildMemberStore from "GuildMemberStore" /* 5013 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import PermissionStore from "PermissionStore" /* 5033 */;
+import RelationshipStore from "RelationshipStore" /* 5043 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5134 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -47,7 +47,7 @@ let closure_22;
 let closure_23;
 let closure_24;
 let tmp2;
-const Server = tmp2(2117);
+const Server = tmp2(2119);
 function reinjectEphemerals(channelId, truncateResult) {
   let closure_0 = truncateResult;
   if (truncateResult.hasMoreAfter) {
@@ -122,7 +122,7 @@ function receiveMediaMentionMessage(item10041) {
     }
     const receiveMessageResult = orCreate.receiveMessage(obj, false);
     const mutation = receiveMessageResult.mutate({ ready: true });
-    const tmp5Result = tmp5(6389);
+    const tmp5Result = tmp5(6840);
     tmp5Result.commit(mutation);
   }
 }
@@ -854,7 +854,7 @@ let obj = {
               const obj = FlagUtils;
               return set("flags", obj.addFlag(set.flags, constants.EPHEMERAL));
             });
-            const tmp11Result = tmp11(6389);
+            const tmp11Result = tmp11(6840);
             tmp11Result.commit(updateResult);
             const result = map.set(message.id, tmp);
           }
@@ -983,7 +983,7 @@ let obj = {
     ids = ids.ids;
     let mutation;
     const channelId = ids.channelId;
-    let obj = mutation(6389);
+    let obj = mutation(6840);
     const orCreate = obj.getOrCreate(channelId);
     if (null == orCreate) {
       return false;
@@ -1008,7 +1008,7 @@ let obj = {
               }
               if (null != message_id) {
                 const removeResult = value2.remove(message_id);
-                const tmp3Result = tmp3(6389);
+                const tmp3Result = tmp3(6840);
                 tmp3Result.commit(removeResult);
               }
             }
@@ -1036,7 +1036,7 @@ let obj = {
             mutation = removeManyResult.mutate({ revealedMessageId: null });
           }
         }
-        const tmpResult2 = mutation(6389);
+        const tmpResult2 = mutation(6840);
         tmpResult2.commit(tmp3);
         const item1 = ids.forEach((item) => {
           set.delete(item);
@@ -1247,7 +1247,7 @@ let obj = {
           const removeResult = orCreate.remove(messageId);
           const mergeResult = removeResult.merge(items);
           obj5.delete(messageId);
-          const tmp2Result = tmp2(6389);
+          const tmp2Result = tmp2(6840);
           tmp2Result.commit(mergeResult);
         }
       } else {

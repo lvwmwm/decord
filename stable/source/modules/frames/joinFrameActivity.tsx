@@ -1,18 +1,18 @@
-// Module ID: 12200
-// Function ID: 12201
+// Module ID: 12363
+// Function ID: 12364
 // Name: joinFrameActivity
-// Dependencies: [5, 2164, 4762, 5561, 6624, 1071, 10779, 572, 10678, 5557, 10694, 10639, 1112, 10716, 12201, 11946, 10632, 6350, 12203, 10693, 6900, 7737, 12181, 2]
+// Dependencies: [5, 2166, 4950, 5749, 6995, 1071, 10251, 572, 10146, 5745, 10164, 10066, 1112, 10187, 12364, 12034, 10061, 5851, 11578, 10163, 7693, 7905, 12343, 2]
 // Exports: default
 
-// Module 12200 (joinFrameActivity)
-import FramesConstants from "FramesConstants" /* 6624 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7737 */;
-import Constants2 from "Constants" /* 10779 */;
-import UserActivityActionCreators from "UserActivityActionCreators" /* 12181 */;
+// Module 12363 (joinFrameActivity)
+import FramesConstants from "FramesConstants" /* 6995 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7905 */;
+import Constants2 from "Constants" /* 10251 */;
+import UserActivityActionCreators from "UserActivityActionCreators" /* 12343 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2164 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import VoiceStateStore from "VoiceStateStore" /* 5561 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import VoiceStateStore from "VoiceStateStore" /* 5749 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -47,7 +47,7 @@ let obj = function _joinFrameActivity() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         let c8;
@@ -105,7 +105,7 @@ let obj = function _joinFrameActivity() {
                 };
                 preferredChannelId = 1;
                 c10 = 1;
-                return { value: "Path", done: true };
+                return { value: "formatToPlainString", done: true };
               }
               break;
             }
@@ -473,7 +473,7 @@ obj = function _getVoiceChannelAppChannelId() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -563,7 +563,7 @@ obj = function _getActivityChannelId() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -590,7 +590,7 @@ obj = function _getActivityChannelId() {
         } else if (1 === c3) {
           c4 = 0;
           c5 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         } else if (arg0 === 1) {
           c5 = 3;
           throw value;

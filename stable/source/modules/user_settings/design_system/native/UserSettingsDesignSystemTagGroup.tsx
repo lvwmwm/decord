@@ -1,20 +1,20 @@
-// Module ID: 17267
-// Function ID: 17268
+// Module ID: 17529
+// Function ID: 17530
 // Name: UserSettingsDesignSystemTagGroup
-// Dependencies: [19, 17, 21, 4913, 575, 5477, 5929, 5504, 7047, 15275, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 5665, 6173, 5692, 6203, 15523, 2]
 // Exports: default
 
-// Module 17267 (UserSettingsDesignSystemTagGroup)
+// Module 17529 (UserSettingsDesignSystemTagGroup)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5477 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import Stack_Stack from "Stack/Stack" /* 5929 */;
-import Card_Card from "Card/Card" /* 7047 */;
-import TagGroup from "TagGroup" /* 15275 */;
+import useToken from "useToken" /* 5665 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import Stack_Stack from "Stack/Stack" /* 6173 */;
+import Card_Card from "Card/Card" /* 6203 */;
+import TagGroup from "TagGroup" /* 15523 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let c3;

@@ -1,8 +1,8 @@
-// Module ID: 6205
-// Function ID: 6206
+// Module ID: 6692
+// Function ID: 6693
 // Dependencies: [2]
 
-// Module 6205
+// Module 6692
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/outfit/knight_petal.png.js");

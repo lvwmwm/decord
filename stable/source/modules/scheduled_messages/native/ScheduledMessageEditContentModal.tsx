@@ -1,24 +1,24 @@
-// Module ID: 14411
-// Function ID: 14412
+// Module ID: 9698
+// Function ID: 9699
 // Name: ScheduledMessageEditContentModal
-// Dependencies: [5, 32, 19, 17, 4762, 21, 4913, 575, 1628, 10124, 504, 8382, 8540, 8558, 6429, 1112, 7102, 8561, 1378, 7095, 7030, 5504, 7461, 2]
+// Dependencies: [5, 32, 19, 17, 4950, 21, 5101, 575, 1630, 9699, 504, 8403, 9668, 9667, 6188, 1112, 7256, 9062, 1380, 7249, 6210, 5692, 7498, 2]
 // Exports: default
 
-// Module 14411 (ScheduledMessageEditContentModal)
+// Module 9698 (ScheduledMessageEditContentModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import Pressables from "Pressables" /* 7030 */;
-import MessageParserDefault from "MessageParser" /* 8382 */;
-import ScheduledMessageUtils from "ScheduledMessageUtils" /* 8540 */;
-import HeaderShared from "HeaderShared" /* 8561 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import Pressables from "Pressables" /* 6210 */;
+import MessageParserDefault from "MessageParser" /* 8403 */;
+import HeaderShared from "HeaderShared" /* 9062 */;
+import ScheduledMessageUtils from "ScheduledMessageUtils" /* 9668 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -84,7 +84,7 @@ export default function ScheduledMessageEditContentModal(scheduledMessage) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -120,7 +120,7 @@ export default function ScheduledMessageEditContentModal(scheduledMessage) {
             arr.pop();
           }
           stateFromStores = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } catch (tmp8) {
         stateFromStores = 3;

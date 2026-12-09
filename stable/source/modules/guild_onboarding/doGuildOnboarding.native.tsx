@@ -1,23 +1,24 @@
-// Module ID: 7467
-// Function ID: 7468
+// Module ID: 7508
+// Function ID: 7509
 // Name: doGuildOnboarding
-// Dependencies: [32, 5, 17, 4946, 6841, 7468, 1071, 7469, 5127, 6429, 6511, 7470, 1412, 2022, 2023, 7472, 7473, 7474, 7487, 2119, 1098, 2]
+// Dependencies: [32, 5, 17, 5134, 7509, 7510, 1071, 1116, 7511, 5315, 6188, 7049, 7512, 1414, 2024, 2025, 7516, 7517, 7518, 7536, 2121, 1098, 2]
 // Exports: default, discardOnboardingPromise, isOnboardingActiveForGuild
 
-// Module 7467 (doGuildOnboarding)
+// Module 7508 (doGuildOnboarding)
 import react_native from "react-native" /* 17 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1412 */;
-import react_nativeDefault from "react-native" /* 2022 */;
-import react_nativeDefault2 from "react-native" /* 2023 */;
-import asyncRequire from "asyncRequire" /* 2119 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6429 */;
-import GuildOnboardingConstants from "GuildOnboardingConstants" /* 7468 */;
-import _mod7469 from "module_7469" /* 7469 */;
-import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7474 */;
+import AssetJsonUtils from "AssetJsonUtils" /* 1116 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import react_nativeDefault from "react-native" /* 2024 */;
+import react_nativeDefault2 from "react-native" /* 2025 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
+import GuildOnboardingConstants from "GuildOnboardingConstants" /* 7510 */;
+import AssetRegistry from "AssetRegistry" /* 7511 */;
+import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7518 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 4946 */;
-import GuildOnboardingStore from "GuildOnboardingStore" /* 6841 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5134 */;
+import GuildOnboardingStore from "GuildOnboardingStore" /* 7509 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -27,7 +28,8 @@ let _require, c4;
 let c10;
 let c9;
 function getBaseAnimationData() {
-  return JSON.parse(JSON.stringify(_mod7469));
+  obj = AssetJsonUtils;
+  return parse(stringify(obj.loadLottieJson(AssetRegistry)));
 }
 let obj = function _doGuildOnboarding() {
   obj = _asyncToGenerator(async (arg0) => {
@@ -49,7 +51,7 @@ let obj = function _doGuildOnboarding() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -69,7 +71,7 @@ let obj = function _doGuildOnboarding() {
               closure_1 = undefined;
               c5 = 1;
               c6 = 1;
-              return { value: "Path", done: true };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c5) {
             if (arg0 === 1) {
@@ -79,14 +81,14 @@ let obj = function _doGuildOnboarding() {
               c6 = 3;
               return { value, done: true };
             } else {
-              const obj9 = closure_131_1(closure_131_2[8]);
+              const obj9 = closure_131_1(closure_131_2[9]);
               obj9.hideActionSheet();
-              const obj10 = closure_131_1(closure_131_2[9]);
+              const obj10 = closure_131_1(closure_131_2[10]);
               obj10.popAll();
               c5 = 2;
               c6 = 1;
               const obj5 = { value: obj11.waitForGuild(guildId), done: false };
-              obj11 = closure_131_0(closure_131_2[10]);
+              obj11 = closure_131_0(closure_131_2[11]);
               return obj5;
             }
           } else {
@@ -109,7 +111,7 @@ let obj = function _doGuildOnboarding() {
                   c5 = 3;
                   c6 = 1;
                   const obj8 = { value: obj6.maybeFetchOnboardingPrompts(guildId), done: false };
-                  obj6 = closure_131_0(closure_131_2[11]);
+                  obj6 = closure_131_0(closure_131_2[12]);
                   return obj8;
                 }
               }
@@ -150,7 +152,7 @@ let obj = function _doGuildOnboarding() {
               return { value, done: true };
             }
             c6 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } catch (tmp41) {
           c6 = 3;
@@ -179,7 +181,7 @@ obj = function _fetchLandingAsset() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -237,7 +239,7 @@ obj = function _fetchLandingAsset() {
             c4 = 3;
             c5 = 1;
             const obj9 = { value: obj3.getDominantColors(assetSource), done: false };
-            obj3 = closure_130_1(closure_130_2[14]);
+            obj3 = closure_130_1(closure_130_2[15]);
             return obj9;
           }
         } else if (arg0 === 1) {
@@ -255,7 +257,7 @@ obj = function _fetchLandingAsset() {
           closure_5 = closure_3[1];
           closure_6 = closure_3[2];
           const _HermesInternal = HermesInternal;
-          const tmp27 = closure_130_1(closure_130_2[15]);
+          const tmp27 = closure_130_1(closure_130_2[16]);
           const items = [closure_4, closure_5, closure_6];
           c3 = 0;
           c5 = 3;
@@ -302,10 +304,10 @@ function openAndWaitForOnboarding(guildId) {
       landingAnimation: closure_13[guildId],
       isFirstOpen: true
     };
-    const pushLazyResult = obj.pushLazy(asyncRequire(7487, dependencyMap.paths), obj2, closure_8);
+    const pushLazyResult = obj.pushLazy(asyncRequire(7536, dependencyMap.paths), obj2, closure_8);
     pushLazyResult.then(() => {
       if (guildId.getGuildId() !== closure_1_0) {
-        obj = closure_0(dependencyMap[20]);
+        obj = closure_0(dependencyMap[21]);
         obj.transitionTo(closure_2_10.CHANNEL(tmp));
       }
     });

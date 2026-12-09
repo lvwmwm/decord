@@ -1,20 +1,20 @@
-// Module ID: 19618
-// Function ID: 19619
+// Module ID: 19896
+// Function ID: 19897
 // Name: RedesignAddAvatarModal
-// Dependencies: [5, 32, 19, 17, 8132, 1071, 21, 4913, 575, 1628, 504, 15848, 19599, 8912, 8204, 8474, 8909, 8131, 5504, 1112, 19608, 5511, 19596, 2]
+// Dependencies: [5, 32, 19, 17, 6434, 1071, 21, 5101, 575, 1630, 504, 16100, 19877, 9561, 9571, 8195, 12014, 6433, 5692, 1112, 19886, 5699, 19874, 2]
 // Exports: default
 
-// Module 19618 (RedesignAddAvatarModal)
+// Module 19896 (RedesignAddAvatarModal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 19596 */;
+import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 19874 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8132 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6434 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -75,7 +75,7 @@ export default function RedesignAddAvatarModal(route) {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -115,7 +115,7 @@ export default function RedesignAddAvatarModal(route) {
                 closure_129_1(true);
               }
               c3 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: null };
             }
             pendingImage = undefined;
             if (null != base64) {

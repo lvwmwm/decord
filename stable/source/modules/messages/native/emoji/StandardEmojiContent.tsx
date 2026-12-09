@@ -1,20 +1,20 @@
-// Module ID: 11325
-// Function ID: 11326
+// Module ID: 9816
+// Function ID: 9817
 // Name: StandardEmojiContent
-// Dependencies: [19, 17, 4946, 21, 4913, 575, 11326, 4863, 5600, 5504, 11327, 4859, 9067, 11328, 1112, 7709, 5511, 10399, 2]
+// Dependencies: [19, 17, 5134, 21, 5101, 575, 9817, 5051, 5788, 5692, 9818, 5047, 9600, 9819, 1112, 8146, 5699, 9821, 2]
 // Exports: default
 
-// Module 11325 (StandardEmojiContent)
+// Module 9816 (StandardEmojiContent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 4859 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 4863 */;
-import EmojiActionCreators from "EmojiActionCreators" /* 10399 */;
-import useSharedMessageEmojiStyles from "useSharedMessageEmojiStyles" /* 11326 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5047 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 5051 */;
+import useSharedMessageEmojiStyles from "useSharedMessageEmojiStyles" /* 9817 */;
+import EmojiActionCreators from "EmojiActionCreators" /* 9821 */;
 import react from "react" /* 19 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 4946 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5134 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -23,8 +23,8 @@ let metroRequire;
 let obj2;
 let tmp2;
 let tmp5;
-const Text_Text = tmp2(5504);
-const FastImageDefault = tmp5(5600);
+const Text_Text = tmp2(5692);
+const FastImageDefault = tmp5(5788);
 function Emoji(surrogate) {
   let obj5;
   let obj7;

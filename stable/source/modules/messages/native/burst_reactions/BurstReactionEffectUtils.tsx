@@ -1,19 +1,19 @@
-// Module ID: 4871
-// Function ID: 4872
+// Module ID: 5059
+// Function ID: 5060
 // Name: burst_reactions/BurstReactionEffectUtils
-// Dependencies: [5, 32, 19, 17, 4863, 4872, 2023, 1378, 4909, 2]
+// Dependencies: [5, 32, 19, 17, 5051, 5060, 2025, 1380, 5097, 1116, 2]
 // Exports: useBurstReactionAnimationSource, useSuperReactionAnimationSourceFromLocalImage
 
-// Module 4871 (burst_reactions/BurstReactionEffectUtils)
+// Module 5059 (burst_reactions/BurstReactionEffectUtils)
 import react_native from "react-native" /* 17 */;
-import EmojiUtils from "EmojiUtils" /* 4863 */;
-import getBurstAnimation from "getBurstAnimation" /* 4872 */;
+import EmojiUtils from "EmojiUtils" /* 5051 */;
+import getBurstAnimation from "getBurstAnimation" /* 5060 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
-let c2, stringify;
+let c2, c6, stringify;
 
 let obj = function _generateAnimationSource() {
   obj = _asyncToGenerator(async (arg0, arg1, uri, arg3) => {
@@ -36,7 +36,7 @@ let obj = function _generateAnimationSource() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         let c9;
@@ -205,146 +205,151 @@ let obj = function _generateAnimationSource() {
   return obj(...arguments);
 };
 obj = function _generateAnimationSourceFromLocalImage() {
-  obj = _asyncToGenerator(async (arg0) => {
-    let closure_7;
+  obj = _asyncToGenerator(async (arg0, value) => {
+    let c0;
+    let c1;
+    let closure_10;
     let closure_8;
     let closure_9;
-    let assets = arg0;
-    let c5 = 0;
-    let c6 = 0;
-    let c4 = 0;
-    const iter = (async (arg0, value) => {
-      let c0;
-      let c1;
-      let obj12;
-      let obj5;
-      if (c6 === 2) {
-        c6 = 3;
-        throw new TypeError("Generator functions may not be called on executing generators");
-      } else if (tmp3 === 3) {
-        if (arg0 === 1) {
-          throw value;
-        } else if (arg0 === 2) {
-          return { value, done: true };
-        } else {
-          return { value: "HermesInternal", done: null };
-        }
+    let obj12;
+    let obj5;
+    let closure_0 = arg0;
+    if (c6 === 2) {
+      c6 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp3 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj2 = { value, done: true };
+        return obj2;
       } else {
-        try {
-          let closure_4;
-          let closure_5;
-          let closure_6;
-          let r;
-          let g;
-          let b;
-          c6 = 2;
-          if (0 === c5) {
-            if (arg0 === 1) {
-              c6 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c6 = 3;
-              return { value, done: true };
-            } else {
-              closure_1 = tmp4;
-              assets = undefined;
-              c1 = undefined;
-              ({ animationSource: c0, localImageSource: c1 } = closure_0);
-              closure_2 = undefined;
-              closure_3 = undefined;
-              closure_4 = undefined;
-              closure_5 = undefined;
-              closure_6 = undefined;
-              r = undefined;
-              g = undefined;
-              b = undefined;
-              c5 = 1;
-              c6 = 1;
-              return { value: "Path", done: true };
-            }
-          } else if (1 === c5) {
-            if (arg0 === 1) {
-              c6 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c6 = 3;
-              return { value, done: true };
-            } else {
-              let first;
-              c4 = 1;
-              const _Array = Array;
-              const resolveAssetSource = closure_130_6.resolveAssetSource;
-              if (Array.isArray(c1)) {
-                first = tmp47[0];
-              } else {
-                first = tmp47;
-              }
-              closure_2 = resolveAssetSource(first);
-              c5 = 3;
-              c6 = 1;
-              const obj6 = { value: obj5.getAvatarBase64(closure_2), done: false };
-              obj5 = closure_130_1(closure_130_2[6]);
-              return obj6;
-            }
-          } else if (2 === c5) {
-            c4 = 0;
+        return { value: "JSON", done: null };
+      }
+    } else {
+      let c4;
+      let closure_3;
+      try {
+        let assets;
+        let closure_4;
+        let closure_5;
+        let closure_6;
+        let closure_7;
+        let r;
+        let g;
+        let b;
+        c6 = 2;
+        if (0 === c5) {
+          if (arg0 === 1) {
             c6 = 3;
-            return { value: null, done: true };
-          } else if (3 === c5) {
-            if (arg0 === 1) {
-              c6 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c4 = 0;
-              c6 = 3;
-              return { value, done: true };
+            throw value;
+          } else if (arg0 === 2) {
+            c6 = 3;
+            const obj3 = { value, done: true };
+            return obj3;
+          } else {
+            let closure_1 = tmp4;
+            c0 = undefined;
+            c1 = undefined;
+            ({ animationSource: c0, localImageSource: c1 } = closure_0);
+            assets = undefined;
+            closure_3 = undefined;
+            closure_4 = undefined;
+            closure_5 = undefined;
+            closure_6 = undefined;
+            closure_7 = undefined;
+            r = undefined;
+            g = undefined;
+            b = undefined;
+            c5 = 1;
+            c6 = 1;
+            return { value: "formatToPlainString", done: true };
+          }
+        } else if (1 === c5) {
+          if (arg0 === 1) {
+            c6 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c6 = 3;
+            const obj4 = { value, done: true };
+            return obj4;
+          } else {
+            let first;
+            c4 = 1;
+            const obj13 = closure_130_0(closure_130_2[9]);
+            assets = obj13.loadLottieJson(c0);
+            const _Array = Array;
+            const resolveAssetSource = closure_130_6.resolveAssetSource;
+            if (Array.isArray(c1)) {
+              first = tmp50[0];
             } else {
-              closure_3 = value;
-              const _HermesInternal = HermesInternal;
-              assets.assets[0].p = "data:image/png;base64," + closure_3;
-              const _JSON2 = JSON;
-              closure_4 = JSON.stringify(assets);
-              c5 = 4;
-              c6 = 1;
-              const obj8 = { value: obj12.getDominantColors(closure_2), done: false };
-              obj12 = closure_130_1(closure_130_2[6]);
-              return obj8;
+              first = tmp50;
             }
-          } else if (arg0 === 1) {
+            closure_3 = resolveAssetSource(first);
+            c5 = 3;
+            c6 = 1;
+            const obj6 = { value: obj5.getAvatarBase64(closure_3), done: false };
+            obj5 = closure_130_1(closure_130_2[6]);
+            return obj6;
+          }
+        } else if (2 === c5) {
+          c4 = 0;
+          c6 = 3;
+          return { value: null, done: true };
+        } else if (3 === c5) {
+          if (arg0 === 1) {
             c6 = 3;
             throw value;
           } else if (arg0 === 2) {
             c4 = 0;
             c6 = 3;
-            return { value, done: true };
+            const obj7 = { value, done: true };
+            return obj7;
           } else {
-            closure_5 = value;
-            closure_6 = closure_130_4(closure_5[0], 3);
-            r = closure_6[0];
-            g = closure_6[1];
-            b = closure_6[2];
-            const obj11 = { r, g, b };
-            const obj10 = closure_130_0(closure_130_2[8]);
-            closure_4 = obj10.replaceAnimationColors(closure_4, obj11);
-            const _JSON = JSON;
-            c4 = 0;
-            c6 = 3;
-            obj = { value: JSON.parse(closure_4), done: true };
-            return obj;
+            closure_4 = value;
+            const _HermesInternal = HermesInternal;
+            assets.assets[0].p = "data:image/png;base64," + closure_4;
+            const _JSON2 = JSON;
+            closure_5 = JSON.stringify(assets);
+            c5 = 4;
+            c6 = 1;
+            const obj8 = { value: obj12.getDominantColors(closure_3), done: false };
+            obj12 = closure_130_1(closure_130_2[6]);
+            return obj8;
           }
-        } catch (tmp13) {
-          closure_3 = tmp13;
-          if (0 === c4) {
-            c6 = 3;
-            throw tmp13;
-          } else {
-            c5 = 2;
-          }
+        } else if (arg0 === 1) {
+          c6 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c4 = 0;
+          c6 = 3;
+          const obj9 = { value, done: true };
+          return obj9;
+        } else {
+          closure_6 = value;
+          closure_7 = closure_130_4(closure_6[0], 3);
+          r = closure_7[0];
+          g = closure_7[1];
+          b = closure_7[2];
+          const obj11 = { r, g, b };
+          const obj10 = closure_130_0(closure_130_2[8]);
+          closure_5 = obj10.replaceAnimationColors(closure_5, obj11);
+          const _JSON = JSON;
+          c4 = 0;
+          c6 = 3;
+          obj = { value: JSON.parse(closure_5), done: true };
+          return obj;
+        }
+      } catch (tmp13) {
+        closure_3 = tmp13;
+        if (0 === c4) {
+          c6 = 3;
+          throw tmp13;
+        } else {
+          c5 = 2;
         }
       }
-    })();
-    iter.next();
-    return iter;
+    }
   });
   return obj(...arguments);
 };
@@ -381,7 +386,7 @@ export function useBurstReactionAnimationSource(channelId) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -417,7 +422,7 @@ export function useBurstReactionAnimationSource(channelId) {
               closure_1_4(closure_0);
             }
             c3 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           } catch (tmp17) {
             c3 = 3;
             throw tmp17;
@@ -458,7 +463,7 @@ export function useSuperReactionAnimationSourceFromLocalImage(animationSource) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -491,7 +496,7 @@ export function useSuperReactionAnimationSourceFromLocalImage(animationSource) {
               animationSource = value;
               c2(animationSource);
               c3 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: null };
             }
           } catch (tmp13) {
             c3 = 3;

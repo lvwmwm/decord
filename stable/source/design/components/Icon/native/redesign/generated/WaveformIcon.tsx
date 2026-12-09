@@ -1,14 +1,14 @@
-// Module ID: 11151
-// Function ID: 11152
+// Module ID: 10719
+// Function ID: 10720
 // Name: WaveformIcon
-// Dependencies: [19, 21, 575, 5599, 11152, 2]
+// Dependencies: [19, 21, 575, 5787, 10720, 2]
 // Exports: WaveformIcon
 
-// Module 11151 (WaveformIcon)
+// Module 10719 (WaveformIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5599 */;
-import AssetRegistry from "AssetRegistry" /* 11152 */;
+import BaseIconImage2 from "BaseIconImage" /* 5787 */;
+import AssetRegistry from "AssetRegistry" /* 10720 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

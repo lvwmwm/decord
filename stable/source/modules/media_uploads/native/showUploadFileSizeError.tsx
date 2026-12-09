@@ -1,29 +1,29 @@
-// Module ID: 10461
-// Function ID: 10462
+// Module ID: 10125
+// Function ID: 10126
 // Name: showUploadFileSizeError
-// Dependencies: [1193, 1386, 1071, 4918, 1388, 2108, 8538, 5650, 10462, 10463, 8443, 8474, 10464, 1091, 7539, 1112, 6355, 8442, 5860, 2]
+// Dependencies: [1194, 1388, 1071, 5106, 1390, 2110, 10126, 6071, 10127, 10128, 8187, 8195, 9645, 1091, 6438, 1112, 5856, 8186, 6104, 2]
 // Exports: default
 
-// Module 10461 (showUploadFileSizeError)
+// Module 10125 (showUploadFileSizeError)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import intl5 from "intl" /* 1112 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2108 */;
-import MessageConstants from "MessageConstants" /* 4918 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5650 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5860 */;
-import FileSizeUtils from "FileSizeUtils" /* 6355 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7539 */;
-import UploadUtils from "UploadUtils" /* 8442 */;
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 8443 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 8474 */;
-import logMessageSendFailure from "logMessageSendFailure" /* 8538 */;
-import buildFileSizeLimitEventProperties2 from "buildFileSizeLimitEventProperties" /* 10462 */;
-import getUploaderFileSizeMetrics from "getUploaderFileSizeMetrics" /* 10463 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10464 */;
-import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1193 */;
-import UserStore from "UserStore" /* 1386 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2110 */;
+import MessageConstants from "MessageConstants" /* 5106 */;
+import FileSizeUtils from "FileSizeUtils" /* 5856 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 6071 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 6104 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 6438 */;
+import UploadUtils from "UploadUtils" /* 8186 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 8187 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 8195 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9645 */;
+import logMessageSendFailure from "logMessageSendFailure" /* 10126 */;
+import buildFileSizeLimitEventProperties2 from "buildFileSizeLimitEventProperties" /* 10127 */;
+import getUploaderFileSizeMetrics from "getUploaderFileSizeMetrics" /* 10128 */;
+import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1194 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
-import PremiumConstants from "PremiumConstants" /* 1388 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 let c9;

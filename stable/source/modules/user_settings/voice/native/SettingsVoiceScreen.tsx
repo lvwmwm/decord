@@ -1,26 +1,26 @@
-// Module ID: 16664
-// Function ID: 16665
+// Module ID: 16931
+// Function ID: 16932
 // Name: SettingsVoiceScreen
-// Dependencies: [19, 17, 2131, 8712, 1071, 21, 2187, 4913, 5122, 4920, 11005, 11006, 5600, 1112, 5173, 11004, 5504, 11001, 11942, 15997, 2]
+// Dependencies: [19, 17, 2133, 9614, 1071, 21, 2189, 5101, 5310, 5108, 10482, 10483, 5788, 1112, 5361, 10481, 5692, 10478, 12030, 16256, 2]
 // Exports: default
 
-// Module 16664 (SettingsVoiceScreen)
+// Module 16931 (SettingsVoiceScreen)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl10 from "intl" /* 1112 */;
-import shared from "shared" /* 4920 */;
-import useThemeDefault from "useTheme" /* 5122 */;
-import FastImageDefault from "FastImage" /* 5600 */;
-import SettingsConstants from "SettingsConstants" /* 8712 */;
-import NoiseCancellationUtils from "NoiseCancellationUtils" /* 11001 */;
-import KrispLogo2 from "KrispLogo" /* 11004 */;
-import SettingBuilders from "SettingBuilders" /* 11942 */;
-import SettingLayoutDefault from "SettingLayout" /* 15997 */;
+import shared from "shared" /* 5108 */;
+import useThemeDefault from "useTheme" /* 5310 */;
+import FastImageDefault from "FastImage" /* 5788 */;
+import SettingsConstants from "SettingsConstants" /* 9614 */;
+import NoiseCancellationUtils from "NoiseCancellationUtils" /* 10478 */;
+import KrispLogo2 from "KrispLogo" /* 10481 */;
+import SettingBuilders from "SettingBuilders" /* 12030 */;
+import SettingLayoutDefault from "SettingLayout" /* 16256 */;
 import react from "react" /* 19 */;
-import MediaEngineStore from "MediaEngineStore" /* 2131 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
 import Fragment from "Fragment" /* 21 */;
-import HelpdeskUtils from "HelpdeskUtils" /* 2187 */;
-import createStyles from "createStyles" /* 4913 */;
+import HelpdeskUtils from "HelpdeskUtils" /* 2189 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let mediaEngine;
@@ -40,9 +40,9 @@ function KrispLogo() {
   const tmp4 = useThemeDefault();
   const obj = shared;
   if (obj.isThemeLight(tmp4)) {
-    tmp2Result = tmp2(11005);
+    tmp2Result = tmp2(10482);
   } else {
-    tmp2Result = tmp2(11006);
+    tmp2Result = tmp2(10483);
   }
   const obj2 = { style: tmp.krisp, children: items };
   const obj3 = { style: tmp.logo, source: tmp2Result, accessibilityLabel: intl.string(intl10.t.vFiCSx) };
@@ -50,10 +50,10 @@ function KrispLogo() {
   intl = tmp5(1112).intl;
   items = [metroImportAll(tmp2Result2, obj3), ];
   const obj4 = { accessibilityRole: "link", accessibilityLabel: intl2.string(intl10.t.hvVgAZ), onPress: KrispLogo2.handleKrispLinkPressed, children: metroImportAll(Text, obj5) };
-  const LegacyPressable = tmp5(5173).LegacyPressable;
+  const LegacyPressable = tmp5(5361).LegacyPressable;
   intl2 = tmp5(1112).intl;
   obj5 = { variant: "body-sm/medium", color: "text-link", children: intl3.string(intl10.t.hvVgAZ) };
-  Text = tmp5(5504).Text;
+  Text = tmp5(5692).Text;
   intl3 = tmp5(1112).intl;
   items[1] = metroImportAll(LegacyPressable, obj4);
   return React4(View, obj2);
@@ -65,7 +65,7 @@ function SystemProcessingSubLabel() {
   const obj = NoiseCancellationUtils;
   if (obj.useNoiseCancellationDeferredToSystem()) {
     const obj2 = { variant: "body-sm/medium", children: intl.format(intl10.t.EUNgko, obj3) };
-    const Text = tmp(5504).Text;
+    const Text = tmp(5692).Text;
     intl = tmp(1112).intl;
     obj3 = {
       onSettingsClick() {

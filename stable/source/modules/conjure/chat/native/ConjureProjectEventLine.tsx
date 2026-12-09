@@ -1,15 +1,15 @@
-// Module ID: 18499
-// Function ID: 18500
+// Module ID: 18781
+// Function ID: 18782
 // Name: ConjureProjectEventLine
-// Dependencies: [19, 21, 18492, 18488, 18500, 18466, 18502, 5504, 18504, 2]
+// Dependencies: [19, 21, 18773, 18769, 18782, 18748, 18784, 5692, 18786, 2]
 // Exports: default
 
-// Module 18499 (ConjureProjectEventLine)
-import Text_Text from "Text/Text" /* 5504 */;
-import useConjureRemixSettingsRequestDefault from "useConjureRemixSettingsRequest" /* 18466 */;
-import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 18488 */;
-import ConjureSelectedMentionDefault from "ConjureSelectedMention" /* 18492 */;
-import useConjureProjectEventLineDefault from "useConjureProjectEventLine" /* 18500 */;
+// Module 18781 (ConjureProjectEventLine)
+import Text_Text from "Text/Text" /* 5692 */;
+import useConjureRemixSettingsRequestDefault from "useConjureRemixSettingsRequest" /* 18748 */;
+import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 18769 */;
+import ConjureSelectedMentionDefault from "ConjureSelectedMention" /* 18773 */;
+import useConjureProjectEventLineDefault from "useConjureProjectEventLine" /* 18782 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -33,16 +33,18 @@ function renderMention(arg0, arg1, arg2) {
 ({ jsx: c3, Fragment: closure_4, jsxs: hasOwnProperty } = Fragment);
 const result = size.fileFinishedImporting("modules/conjure/chat/native/ConjureProjectEventLine.tsx");
 
-export default function ConjureProjectEventLine(arg0) {
+export default function ConjureProjectEventLine(onInputFocusChange) {
+  let askId;
   let event;
   let projectId;
   let tmp8Result;
-  ({ projectId, event } = arg0);
+  ({ projectId, askId, event } = onInputFocusChange);
+  onInputFocusChange = onInputFocusChange.onInputFocusChange;
   const tmp3 = useConjureProjectEventLineDefault(projectId, event, renderMention);
-  const tmp4 = useConjureRemixSettingsRequestDefault(projectId, event);
+  const tmp4 = useConjureRemixSettingsRequestDefault(projectId, event, askId);
   if ("voice_channel_pin" === event.type) {
     const obj2 = { projectId };
-    tmp8Result = _false(tmp(18502), obj2);
+    tmp8Result = _false(tmp(18784), obj2);
   } else {
     const obj3 = { variant: "body-md/normal", color: "text-default", children: tmp3 };
     const items = [_false(Text_Text.Text, obj3), ];
@@ -51,8 +53,8 @@ export default function ConjureProjectEventLine(arg0) {
     const tmp8 = hasOwnProperty;
     const tmp9 = React3;
     if (null != tmp4) {
-      const obj = { projectId, request: tmp4, notifyAgent: false };
-      tmp10Result = tmp10(tmp(18504), obj);
+      const obj = { projectId, kind: "settings", request: tmp4.request, askId, onInputFocusChange };
+      tmp10Result = tmp10(tmp(18786), obj);
     }
     const obj4 = { children: items };
     items[1] = tmp10Result;

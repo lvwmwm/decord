@@ -1,26 +1,26 @@
-// Module ID: 16678
-// Function ID: 16679
+// Module ID: 16945
+// Function ID: 16946
 // Name: AppearanceSetting
-// Dependencies: [4937, 1194, 1071, 5122, 504, 1238, 8572, 1112, 3056, 11942, 16679, 16681, 2]
+// Dependencies: [5125, 1195, 1071, 5310, 504, 1240, 9073, 1112, 3131, 12030, 16946, 16948, 2]
 // Exports: useAppearanceSettingTrailing
 
-// Module 16678 (AppearanceSetting)
+// Module 16945 (AppearanceSetting)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1112 */;
-import ThemeConstants from "ThemeConstants" /* 1194 */;
-import ClientThemesUtils from "ClientThemesUtils" /* 1238 */;
-import useThemeDefault from "useTheme" /* 5122 */;
-import useActiveTheme from "useActiveTheme" /* 8572 */;
-import PaintPaletteIcon from "PaintPaletteIcon" /* 16679 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 4937 */;
-import SettingBuilders from "SettingBuilders" /* 11942 */;
+import ThemeConstants from "ThemeConstants" /* 1195 */;
+import ClientThemesUtils from "ClientThemesUtils" /* 1240 */;
+import useThemeDefault from "useTheme" /* 5310 */;
+import useActiveTheme from "useActiveTheme" /* 9073 */;
+import PaintPaletteIcon from "PaintPaletteIcon" /* 16946 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5125 */;
+import SettingBuilders from "SettingBuilders" /* 12030 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 
 let tmp;
-const _modDef3056 = tmp(3056);
+const _modDef3131 = tmp(3131);
 function useAppearanceSettingTrailing() {
   let gradientPreset;
   const items = [ClientThemesBackgroundStore];
@@ -33,7 +33,7 @@ function useAppearanceSettingTrailing() {
   const activeThemeType = obj3.useActiveThemeType();
   if (ActiveThemeType.CUSTOM === activeThemeType) {
     const intl2 = tmp4(1112).intl;
-    return intl2.string(_modDef3056.KSBBpC);
+    return intl2.string(_modDef3131.KSBBpC);
   } else if (ActiveThemeType.CLIENT === activeThemeType) {
     let name;
     if (stateFromStores != null) {

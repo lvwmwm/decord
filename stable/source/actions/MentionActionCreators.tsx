@@ -1,11 +1,11 @@
-// Module ID: 18060
-// Function ID: 18061
+// Module ID: 18329
+// Function ID: 18330
 // Name: MentionActionCreators
-// Dependencies: [1071, 572, 1284, 2]
+// Dependencies: [1071, 572, 1286, 2]
 
-// Module 18060 (MentionActionCreators)
+// Module 18329 (MentionActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -53,7 +53,7 @@ let obj = {
     const feature = before.feature;
     let obj = DispatcherDefault;
     obj.dispatch({ type: "LOAD_RECENT_MENTIONS", guildId });
-    const HTTP = before(1284).HTTP;
+    const HTTP = before(1286).HTTP;
     const request = { url: constants.MENTIONS, query: { before, limit, guild_id: guildId, roles: flag, everyone: flag2, feature }, retries: 2, oldFormErrors: true, rejectWithError: true };
     const value = HTTP.get(request);
     return value.then((body) => {

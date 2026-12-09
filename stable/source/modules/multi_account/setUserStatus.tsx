@@ -1,14 +1,14 @@
-// Module ID: 11115
-// Function ID: 11116
+// Module ID: 10678
+// Function ID: 10679
 // Name: setUserStatus
-// Dependencies: [5, 7481, 6920, 1071, 4969, 1112, 11116, 4743, 1226, 4921, 1255, 2]
+// Dependencies: [5, 7530, 7712, 1071, 5157, 1112, 10679, 4931, 1227, 5109, 1257, 2]
 // Exports: default
 
-// Module 11115 (setUserStatus)
+// Module 10678 (setUserStatus)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import LastMentionTimestampStore from "LastMentionTimestampStore" /* 7481 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 6920 */;
+import LastMentionTimestampStore from "LastMentionTimestampStore" /* 7530 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7712 */;
 import size from "module_2" /* 2 */;
 
 let closure_2, prev_status, statusCreatedAtMs;
@@ -102,14 +102,14 @@ let obj = function _setUserStatus() {
         let obj4 = closure_130_1(closure_130_2[10]);
         obj4.track(closure_130_6.USER_STATUS_UPDATED, obj9);
       }
-      await "HermesInternal";
+      await "JSON";
       closure_2 = tmp4;
       prev_status = tmp;
       ({ nextStatus: c0, prevStatus: closure_1, analyticsContext: c2, durationMillis: c3, disableTracking } = value);
       if (disableTracking === undefined) {
         disableTracking = false;
       }
-      return "Path";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;

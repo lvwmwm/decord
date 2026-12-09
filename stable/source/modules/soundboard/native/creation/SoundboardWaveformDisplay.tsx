@@ -1,104 +1,121 @@
-// Module ID: 19821
-// Function ID: 19822
+// Module ID: 20113
+// Function ID: 20114
 // Name: SoundboardWaveformDisplay
-// Dependencies: [19, 17, 12830, 21, 4913, 575, 206, 13126, 2]
+// Dependencies: [32, 19, 17, 13027, 21, 5101, 13714, 575, 206, 13281, 2]
 // Exports: default
 
-// Module 19821 (SoundboardWaveformDisplay)
+// Module 20113 (SoundboardWaveformDisplay)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import VoiceMessageConstants from "VoiceMessageConstants" /* 12830 */;
-import downsampleWaveformDefault from "downsampleWaveform" /* 13126 */;
-import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import VoiceMessageConstants from "VoiceMessageConstants" /* 13027 */;
+import downsampleWaveformDefault from "downsampleWaveform" /* 13281 */;
+import VoiceMessageChat from "VoiceMessageChat" /* 13714 */;
+import _slicedToArray from "_slicedToArray" /* 32 */;
+import react_mod from "react" /* 19 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
+let react = react_mod;
 const View = react_native.View;
 const WAVEFORM_WAVE_MAX_VALUE = VoiceMessageConstants.WAVEFORM_WAVE_MAX_VALUE;
-let jsx = Fragment.jsx;
+const jsx = Fragment.jsx;
 let createStyles = createStyles_mod;
-let obj = { container: { flexDirection: "row", alignItems: "center" }, bar: obj2, barActive: { backgroundColor: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE }, barTrimmedOut: { backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED } };
-obj2 = { flex: 1, marginHorizontal: 1, borderRadius: nativeDefault.radii.round };
+let obj = { container: { flexDirection: "row", alignItems: "center", justifyContent: "space-between" }, bar: obj2, barActive: { backgroundColor: nativeDefault.colors.MOBILE_VOICE_MESSAGE_RECORDING_WAVEFORM_BAR_BACKGROUND }, barTrimmedOut: { backgroundColor: nativeDefault.colors.ICON_MUTED } };
+obj2 = { width: VoiceMessageChat.WAVE_WIDTH, borderRadius: VoiceMessageChat.WAVE_WIDTH / 2 };
 createStyles = createStyles.createStyles;
-({ backgroundColor: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE });
-({ backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED });
-let closure_6 = createStyles(obj);
-const result = size.fileFinishedImporting("modules/soundboard/native/creation/SoundboardWaveformDisplay.tsx");
+({ backgroundColor: nativeDefault.colors.MOBILE_VOICE_MESSAGE_RECORDING_WAVEFORM_BAR_BACKGROUND });
+({ backgroundColor: nativeDefault.colors.ICON_MUTED });
+let closure_8 = createStyles(obj);
+let result = size.fileFinishedImporting("modules/soundboard/native/creation/SoundboardWaveformDisplay.tsx");
 
 export default function SoundboardWaveformDisplay(waveform) {
   let bar;
+  let items1;
   waveform = waveform.waveform;
-  let num = waveform.barCount;
+  const height = waveform.height;
+  let num = waveform.trimStartRatio;
   if (num === undefined) {
-    num = 32;
+    num = 0;
   }
-  let num2 = waveform.height;
+  let num2 = waveform.trimEndRatio;
   if (num2 === undefined) {
-    num2 = 32;
+    num2 = 1;
   }
-  let num3 = waveform.trimStartRatio;
-  if (num3 === undefined) {
-    num3 = 0;
-  }
-  let num4 = waveform.trimEndRatio;
-  if (num4 === undefined) {
-    num4 = 1;
-  }
-  let memo;
-  const tmp = memo();
-  jsx = tmp;
-  let items = [waveform, num];
-  memo = num2.useMemo(function() {
-    let fillResult;
+  const tmp = closure_8();
+  react = tmp;
+  const tmp2 = num2(react.useState(0), 2);
+  const first = tmp2[0];
+  let closure_6 = tmp2[1];
+  let items = [waveform, first];
+  const callback = react.useCallback((nativeEvent) => {
+    const sum = nativeEvent.nativeEvent.layout.width + VoiceMessageChat.WAVE_PADDING;
+    closure_6(max(0, floor(sum / (VoiceMessageChat.WAVE_WIDTH + VoiceMessageChat.WAVE_PADDING))));
+  }, []);
+  const memo = react.useMemo(function() {
     function decodeWaveform(waveform) {
       if (null == waveform) {
         return [];
       } else {
         try {
           const _Array = Array;
-          const obj = waveform(num[6]);
+          const obj = height(num[8]);
           return from(obj.toByteArray(waveform));
         } catch (err) {
           return [];
         }
       }
     }
-    const arr = decodeWaveform(waveform);
-    if (0 === arr.length) {
-      let _Array = Array;
-      const self = this;
-      const self2 = this;
-      const array = new Array(num);
-      fillResult = array.fill(0);
+    if (0 === first) {
+      return [];
     } else {
-      fillResult = arr;
-      if (arr.length > num) {
-        fillResult = downsampleWaveformDefault(arr, tmp);
+      let fillResult;
+      const arr = decodeWaveform(waveform);
+      if (0 === arr.length) {
+        let _Array = Array;
+        const self = this;
+        const self2 = this;
+        const array = new Array(tmp);
+        fillResult = array.fill(0);
+      } else {
+        fillResult = arr;
+        if (arr.length > first) {
+          fillResult = downsampleWaveformDefault(arr, tmp);
+        }
       }
+      return fillResult;
     }
-    return fillResult;
   }, items);
-  const items1 = [tmp.container, { height: num2 }];
-  return <num3 style={items1}>{memo.map((item, index) => {
-    num = 0;
-    if (memo.length > 1) {
-      num = index / (memo.length - 1);
-    }
-    const items = [bar.bar, , ];
-    if (num >= num3) {
-      let barTrimmedOut;
-      if (num <= num4) {
-        barTrimmedOut = tmp3.barActive;
+  let obj = {
+    style: items1,
+    onLayout: callback,
+    children: memo.map((item, index) => {
+      let max;
+      let result;
+      num = 0;
+      if (memo.length > 1) {
+        num = index / (memo.length - 1);
       }
-      const obj = { style: items };
-      items[1] = barTrimmedOut;
-      const _Math = Math;
-      items[2] = { height: Math.max(2, item / WAVEFORM_WAVE_MAX_VALUE * 2) };
-      const obj2 = { height: Math.max(2, item / WAVEFORM_WAVE_MAX_VALUE * 2) };
-      return tmp(tmp2, obj, index);
-    }
-    barTrimmedOut = tmp3.barTrimmedOut;
-  })}</num3>;
+      const items = [bar.bar, , ];
+      if (num >= num) {
+        let barTrimmedOut;
+        if (num <= num2) {
+          barTrimmedOut = tmp3.barActive;
+        }
+        const obj = { style: items };
+        items[1] = barTrimmedOut;
+        const _Math = Math;
+        const obj2 = { height: max(VoiceMessageChat.WAVE_MIN_HEIGHT, Math.min(1, result * VoiceMessageChat.WAVEFORM_SCALE_FACTOR) * height) };
+        max = Math.max;
+        const _Math2 = Math;
+        result = item / WAVEFORM_WAVE_MAX_VALUE;
+        items[2] = obj2;
+        return tmp(tmp2, obj, index);
+      }
+      barTrimmedOut = tmp3.barTrimmedOut;
+    })
+  };
+  items1 = [tmp.container, { height }];
+  return memo(first, obj);
 };

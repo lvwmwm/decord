@@ -1,20 +1,20 @@
-// Module ID: 17886
-// Function ID: 17887
+// Module ID: 18155
+// Function ID: 18156
 // Name: GuildsBarAnimatedItemWrapper
-// Dependencies: [19, 5521, 17874, 21, 4913, 575, 5477, 4974, 1653, 5514, 1706, 17887, 17556, 17559, 1112, 4922, 17888, 7324, 9023, 2]
+// Dependencies: [19, 5709, 18143, 21, 5101, 575, 5665, 5162, 1655, 5702, 1708, 18156, 17822, 17825, 1112, 5110, 18157, 7113, 9479, 2]
 // Exports: default, useGuildsBarAnimatedWrapperStyles
 
-// Module 17886 (GuildsBarAnimatedItemWrapper)
+// Module 18155 (GuildsBarAnimatedItemWrapper)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 4922 */;
-import native from "native" /* 4974 */;
-import useToken from "useToken" /* 5477 */;
-import react_native from "react-native" /* 5521 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5110 */;
+import native from "native" /* 5162 */;
+import useToken from "useToken" /* 5665 */;
+import react_native from "react-native" /* 5709 */;
 import react from "react" /* 19 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 17874 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 18143 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

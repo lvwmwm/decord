@@ -1,8 +1,8 @@
-// Module ID: 17703
-// Function ID: 17704
+// Module ID: 17969
+// Function ID: 17970
 // Dependencies: [2]
 
-// Module 17703
+// Module 17969
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/powerups/guild_tag_badge_packs_wave_two_powerup_2x.png.js");

@@ -1,28 +1,28 @@
-// Module ID: 6895
-// Function ID: 6896
+// Module ID: 7688
+// Function ID: 7689
 // Name: GuildSubscriptionsStore
-// Dependencies: [32, 5530, 4846, 6896, 502, 6919, 6640, 4762, 6551, 4825, 4784, 5654, 4855, 4816, 4946, 1071, 14773, 572, 12, 4787, 504, 2]
+// Dependencies: [32, 5718, 5034, 7689, 502, 7711, 7010, 4950, 6224, 5013, 4972, 5909, 5043, 5004, 5134, 1071, 14833, 572, 12, 4975, 504, 2]
 
-// Module 6895 (GuildSubscriptionsStore)
+// Module 7688 (GuildSubscriptionsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import FavoritesUtils from "FavoritesUtils" /* 4787 */;
-import ChannelMemberStore from "ChannelMemberStore" /* 6919 */;
-import GuildSubscriptionsDefault from "GuildSubscriptions" /* 14773 */;
+import FavoritesUtils from "FavoritesUtils" /* 4975 */;
+import ChannelMemberStore from "ChannelMemberStore" /* 7711 */;
+import GuildSubscriptionsDefault from "GuildSubscriptions" /* 14833 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ExperimentStore from "ExperimentStore" /* 5530 */;
-import LurkingStore from "LurkingStore" /* 4846 */;
-import SpotifyStore from "SpotifyStore" /* 6896 */;
+import ExperimentStore from "ExperimentStore" /* 5718 */;
+import LurkingStore from "LurkingStore" /* 5034 */;
+import SpotifyStore from "SpotifyStore" /* 7689 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 6640 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6551 */;
-import GuildMemberStore from "GuildMemberStore" /* 4825 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5654 */;
-import RelationshipStore from "RelationshipStore" /* 4855 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4816 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 4946 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 7010 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6224 */;
+import GuildMemberStore from "GuildMemberStore" /* 5013 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5909 */;
+import RelationshipStore from "RelationshipStore" /* 5043 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5134 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -75,7 +75,7 @@ function handleConnectionOpenOrResumed(type) {
   if (null != guildId) {
     const channelId = SelectedChannelStore.getChannelId(guildId);
     let tmp11 = guildId;
-    const obj5 = obj4(4787);
+    const obj5 = obj4(4975);
     if (obj5.isFavoritesGuildId(guildId)) {
       tmp11 = guildId;
       if (null != channelId) {

@@ -1,20 +1,20 @@
-// Module ID: 8400
-// Function ID: 8401
+// Module ID: 8420
+// Function ID: 8421
 // Name: QuestDataUtils
-// Dependencies: [8401, 2188, 8403, 8404, 6558, 6561, 1404, 8411, 8402, 1241, 2]
+// Dependencies: [8421, 2190, 8432, 8433, 6929, 6932, 1406, 8439, 8422, 1243, 2]
 // Exports: captureQuestsException, earnedDecisionIsValid, findQuestOrReplacement, getAdContext, getAdDecisionData, getAdMetadataSealed, getAdProvenanceMetadataSealed, getAdTrafficMetadataSealed, getBountyByPlacementAndId, getIsQuestExpiredButWithinThirtyDayLookback, getQuestFormattedDate, getQuestPlacementFromQuestContent, hasUnclaimedReward, isBillableQuestContent, isBountyQuestHomePlacement, isDismissed, isDismissible
 
-// Module 8400 (QuestDataUtils)
-import SentryUtilsDefault from "SentryUtils" /* 1241 */;
-import FlagUtils from "FlagUtils" /* 1404 */;
-import QuestTypes from "QuestTypes" /* 6561 */;
-import AdDecisionUtils from "AdDecisionUtils" /* 8402 */;
-import QuestExpirationUtils from "QuestExpirationUtils" /* 8411 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 8401 */;
-import LocaleStore from "LocaleStore" /* 2188 */;
-import BountyStore from "BountyStore" /* 8403 */;
-import QuestStore from "QuestStore" /* 8404 */;
-import QuestConstants from "QuestConstants" /* 6558 */;
+// Module 8420 (QuestDataUtils)
+import SentryUtilsDefault from "SentryUtils" /* 1243 */;
+import FlagUtils from "FlagUtils" /* 1406 */;
+import QuestTypes from "QuestTypes" /* 6932 */;
+import AdDecisionUtils from "AdDecisionUtils" /* 8422 */;
+import QuestExpirationUtils from "QuestExpirationUtils" /* 8439 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 8421 */;
+import LocaleStore from "LocaleStore" /* 2190 */;
+import BountyStore from "BountyStore" /* 8432 */;
+import QuestStore from "QuestStore" /* 8433 */;
+import QuestConstants from "QuestConstants" /* 6929 */;
 import size from "module_2" /* 2 */;
 
 let map, map1;

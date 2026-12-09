@@ -1,13 +1,13 @@
-// Module ID: 12296
-// Function ID: 12297
+// Module ID: 11513
+// Function ID: 11514
 // Name: conjureRemixConnection
-// Dependencies: [32, 5, 572, 6940, 6939, 2]
+// Dependencies: [32, 5, 572, 7732, 7731, 2]
 // Exports: acceptRemix, sendRetryRemix
 
-// Module 12296 (conjureRemixConnection)
+// Module 11513 (conjureRemixConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 6939 */;
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 6940 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7731 */;
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7732 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -32,7 +32,7 @@ let obj = function _acceptRemix() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -69,7 +69,7 @@ let obj = function _acceptRemix() {
             closure_9 = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "Path", done: true };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === c5) {
           if (arg0 === 1) {
@@ -205,7 +205,7 @@ obj = function _mintUpstreamTicket() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       let c6;
@@ -260,7 +260,7 @@ obj = function _mintUpstreamTicket() {
             c6 = 0;
           }
           c7 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } catch (tmp21) {
         status = tmp21;

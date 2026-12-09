@@ -1,15 +1,15 @@
-// Module ID: 13939
-// Function ID: 13940
+// Module ID: 11734
+// Function ID: 11735
 // Name: CollectiblesWishlistItemCard
-// Dependencies: [19, 8079, 13940, 21, 504, 9040, 8980, 8981, 2]
+// Dependencies: [19, 6373, 11735, 21, 504, 11278, 11225, 11226, 2]
 // Exports: default
 
-// Module 13939 (CollectiblesWishlistItemCard)
+// Module 11734 (CollectiblesWishlistItemCard)
 import Fragment from "Fragment" /* 21 */;
-import CollectiblesItemRecord from "CollectiblesItemRecord" /* 8079 */;
-import SKUPreview from "SKUPreview" /* 8980 */;
+import CollectiblesItemRecord from "CollectiblesItemRecord" /* 6373 */;
+import SKUPreview from "SKUPreview" /* 11225 */;
 import react from "react" /* 19 */;
-import SentGiftsStore from "SentGiftsStore" /* 13940 */;
+import SentGiftsStore from "SentGiftsStore" /* 11735 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4 = CollectiblesItemRecord.transformSKUToCollectiblesItem;

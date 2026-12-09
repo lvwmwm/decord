@@ -1,51 +1,51 @@
-// Module ID: 7708
-// Function ID: 7709
+// Module ID: 8580
+// Function ID: 8581
 // Name: CreateChannelModal
-// Dependencies: [32, 19, 17, 4766, 4780, 4762, 4784, 4845, 4855, 1386, 1071, 6506, 21, 4913, 575, 7681, 7689, 7034, 7620, 7694, 7688, 7704, 7679, 7687, 7697, 7696, 7693, 7686, 7703, 1112, 5504, 2187, 4975, 7045, 7350, 7709, 1186, 5488, 504, 38, 5529, 6532, 7726, 7727, 1500, 7728, 7734, 5650, 7095, 7746, 7029, 7747, 12, 7749, 5929, 7221, 7348, 7751, 7758, 7556, 7695, 7762, 7765, 5948, 7774, 1263, 7789, 5492, 7092, 2]
+// Dependencies: [32, 19, 17, 4954, 4968, 4950, 4972, 5033, 5043, 1388, 1071, 7900, 21, 5101, 575, 7204, 7212, 7225, 7221, 7218, 7211, 7230, 7202, 7210, 7222, 7220, 7217, 7209, 7229, 1112, 5692, 2189, 5163, 6202, 7312, 8146, 1187, 5676, 504, 38, 5717, 6867, 8581, 8582, 1502, 8583, 8585, 6071, 7249, 8588, 7809, 8589, 12, 8591, 6173, 7332, 6198, 8593, 8600, 7607, 7219, 7999, 8604, 6859, 8613, 1265, 8628, 5680, 7413, 2]
 // Exports: default
 
-// Module 7708 (CreateChannelModal)
+// Module 8580 (CreateChannelModal)
 import nativeDefault from "native" /* 575 */;
 import intl16 from "intl" /* 1112 */;
-import native from "native" /* 1186 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1263 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2187 */;
-import ChannelRecord from "ChannelRecord" /* 4766 */;
-import GuildRecord from "GuildRecord" /* 4780 */;
-import react_native from "react-native" /* 4975 */;
-import reactDefault from "react" /* 5492 */;
-import ChannelUtils from "ChannelUtils" /* 5948 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 6506 */;
-import HeaderActionButton from "HeaderActionButton" /* 7029 */;
-import VoiceNormalIcon from "VoiceNormalIcon" /* 7034 */;
-import NavigatorHeader from "NavigatorHeader" /* 7095 */;
-import FormRadio from "FormRadio" /* 7350 */;
-import StageIcon from "StageIcon" /* 7620 */;
-import TextLockIcon from "TextLockIcon" /* 7679 */;
-import TextIcon from "TextIcon" /* 7681 */;
-import ImageLockIcon from "ImageLockIcon" /* 7686 */;
-import ForumLockIcon from "ForumLockIcon" /* 7687 */;
-import ImageIcon from "ImageIcon" /* 7688 */;
-import ForumIcon from "ForumIcon" /* 7689 */;
-import AnnouncementsLockIcon from "AnnouncementsLockIcon" /* 7693 */;
-import AnnouncementsIcon from "AnnouncementsIcon" /* 7694 */;
-import StageLockIcon from "StageLockIcon" /* 7696 */;
-import VoiceLockIcon from "VoiceLockIcon" /* 7697 */;
-import AppsLockIcon from "AppsLockIcon" /* 7703 */;
-import AppsIcon from "AppsIcon" /* 7704 */;
-import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 7746 */;
-import sanitizeChannelNameDefault from "sanitizeChannelName" /* 7749 */;
+import native from "native" /* 1187 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1265 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2189 */;
+import ChannelRecord from "ChannelRecord" /* 4954 */;
+import GuildRecord from "GuildRecord" /* 4968 */;
+import react_native from "react-native" /* 5163 */;
+import reactDefault from "react" /* 5680 */;
+import ChannelUtils from "ChannelUtils" /* 6859 */;
+import TextLockIcon from "TextLockIcon" /* 7202 */;
+import TextIcon from "TextIcon" /* 7204 */;
+import ImageLockIcon from "ImageLockIcon" /* 7209 */;
+import ForumLockIcon from "ForumLockIcon" /* 7210 */;
+import ImageIcon from "ImageIcon" /* 7211 */;
+import ForumIcon from "ForumIcon" /* 7212 */;
+import AnnouncementsLockIcon from "AnnouncementsLockIcon" /* 7217 */;
+import AnnouncementsIcon from "AnnouncementsIcon" /* 7218 */;
+import StageLockIcon from "StageLockIcon" /* 7220 */;
+import StageIcon from "StageIcon" /* 7221 */;
+import VoiceLockIcon from "VoiceLockIcon" /* 7222 */;
+import VoiceNormalIcon from "VoiceNormalIcon" /* 7225 */;
+import AppsLockIcon from "AppsLockIcon" /* 7229 */;
+import AppsIcon from "AppsIcon" /* 7230 */;
+import NavigatorHeader from "NavigatorHeader" /* 7249 */;
+import FormRadio from "FormRadio" /* 7312 */;
+import HeaderActionButton from "HeaderActionButton" /* 7809 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7900 */;
+import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 8588 */;
+import sanitizeChannelNameDefault from "sanitizeChannelName" /* 8591 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import PermissionStore_mod from "PermissionStore" /* 4845 */;
-import RelationshipStore from "RelationshipStore" /* 4855 */;
-import UserStore from "UserStore" /* 1386 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import PermissionStore_mod from "PermissionStore" /* 5033 */;
+import RelationshipStore from "RelationshipStore" /* 5043 */;
+import UserStore from "UserStore" /* 1388 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -134,11 +134,11 @@ function ChannelTypeRow(selected) {
     intl13 = tmp2(1112).intl;
     obj9 = { children: items };
     const obj10 = { variant: "body-xs/normal", color: "text-muted", children: intl14.string(intl16.t.JyCrwS) };
-    const Text = tmp2(5504).Text;
+    const Text = tmp2(5692).Text;
     intl14 = tmp2(1112).intl;
     items = [closure_20(Text, obj10), ];
     obj11 = { variant: "body-xs/normal", children: format(v2Sapx1, obj12) };
-    const Text2 = tmp2(5504).Text;
+    const Text2 = tmp2(5692).Text;
     const intl15 = tmp2(1112).intl;
     format = intl15.format;
     obj12 = { hcArticleUrl: obj15.getCreatorSupportArticleURL(constants3.MEDIA_CHANNEL) };
@@ -164,15 +164,15 @@ function ChannelTypeRow(selected) {
     subLabel: description
   };
   obj14 = { style: tmp.flexRow, children: closure_20(IconComponent, {}) };
-  const TableRow = tmp2(7045).TableRow;
+  const TableRow = tmp2(6202).TableRow;
   tmp9 = label;
   const tmp8 = metroRequire;
   if (true === isBeta) {
     const obj16 = { style: tmp.horizontalContainer, children: items1 };
     const obj17 = { text: label };
-    items1 = [closure_20(tmp2(7709).FormLabel, obj17), ];
+    items1 = [closure_20(tmp2(8146).FormLabel, obj17), ];
     const obj18 = { size: native.BetaSizes.SMALL };
-    const BetaTag = tmp2(1186).BetaTag;
+    const BetaTag = tmp2(1187).BetaTag;
     items1[1] = closure_20(BetaTag, obj18);
     tmp9 = authStore5(tmp8, obj16);
   }

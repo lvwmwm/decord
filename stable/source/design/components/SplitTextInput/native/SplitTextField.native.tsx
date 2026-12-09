@@ -1,15 +1,15 @@
-// Module ID: 15292
-// Function ID: 15293
+// Module ID: 15540
+// Function ID: 15541
 // Name: SplitTextField
-// Dependencies: [19, 17, 21, 7241, 7229, 7230, 7239, 7243, 2]
+// Dependencies: [19, 17, 21, 7352, 7340, 7341, 7350, 7354, 2]
 // Exports: SplitTextField
 
-// Module 15292 (SplitTextField)
+// Module 15540 (SplitTextField)
 import Fragment from "Fragment" /* 21 */;
-import useTextField from "useTextField" /* 7229 */;
-import useInputClearButton from "useInputClearButton" /* 7230 */;
-import useInputAttachments from "useInputAttachments" /* 7239 */;
-import InputFieldContainer from "InputFieldContainer" /* 7241 */;
+import useTextField from "useTextField" /* 7340 */;
+import useInputClearButton from "useInputClearButton" /* 7341 */;
+import useInputAttachments from "useInputAttachments" /* 7350 */;
+import InputFieldContainer from "InputFieldContainer" /* 7352 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import size from "module_2" /* 2 */;
@@ -66,7 +66,7 @@ export function SplitTextField(ref) {
       tmp2Result2 = useInputAttachments;
     }
   }
-  const BaseTextField = tmp2(7243).BaseTextField;
+  const BaseTextField = tmp2(7354).BaseTextField;
   const merged2 = Object.assign(inputProps);
   return <BaseTextField ref={innerRef} leading={tmp9} trailing={trailing} inputStyle={inputStyle} />;
 }

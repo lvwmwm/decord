@@ -1,14 +1,14 @@
-// Module ID: 10507
-// Function ID: 10508
+// Module ID: 9751
+// Function ID: 9752
 // Name: PremiumFeatureUtils
-// Dependencies: [1387, 1071, 1388, 2108, 8443, 2]
+// Dependencies: [1389, 1071, 1390, 2110, 8187, 2]
 // Exports: getUserMaxFileSize
 
-// Module 10507 (PremiumFeatureUtils)
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2108 */;
-import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1387 */;
+// Module 9751 (PremiumFeatureUtils)
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2110 */;
+import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
-import PremiumConstants from "PremiumConstants" /* 1388 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -32,7 +32,7 @@ function getUserMaxFileSize(currentUser) {
       if (obj.isPremium(currentUser)) {
         let fileSize;
         if (currentUser.premiumType === hasOwnProperty.TIER_2) {
-          const tmp3Result = tmp3(8443);
+          const tmp3Result = tmp3(8187);
           fileSize = tmp3Result.getNitroFileUploadLimitBytes({ location: "getUserMaxFileSize" });
         } else {
           fileSize = metroRequire[currentUser.premiumType].fileSize;

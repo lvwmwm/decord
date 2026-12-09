@@ -1,15 +1,15 @@
-// Module ID: 18971
-// Function ID: 18972
+// Module ID: 19258
+// Function ID: 19259
 // Name: ChannelSettingsPermissionsOverrideCheckbox
-// Dependencies: [19, 17, 21, 575, 4913, 4850, 1112, 8667, 9005, 18972, 4975, 2]
+// Dependencies: [19, 17, 21, 575, 5101, 5038, 1112, 9134, 8767, 19259, 5163, 2]
 
-// Module 18971 (ChannelSettingsPermissionsOverrideCheckbox)
+// Module 19258 (ChannelSettingsPermissionsOverrideCheckbox)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import PermissionUtils from "PermissionUtils" /* 4850 */;
+import PermissionUtils from "PermissionUtils" /* 5038 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -125,20 +125,23 @@ let closure_9 = createStyles(obj);
 let items = [PermissionUtils.DENY, PermissionUtils.PASSTHROUGH, PermissionUtils.ALLOW];
 const memoResult = react.memo(function ChannelSettingsPermissionsOverrideCheckbox(permissionTitle) {
   let disabled;
-  let length;
+  let states;
   let str;
   permissionTitle = permissionTitle.permissionTitle;
   ({ value: importDefault, disabled } = permissionTitle);
   if (disabled === undefined) {
     disabled = false;
   }
-  const onValueChange = permissionTitle.onValueChange;
+  ({ onValueChange: dependencyMap, states } = permissionTitle);
+  if (states === undefined) {
+    states = items;
+  }
   let tmp = closure_9();
   const styles = tmp;
   items = [tmp.ternaryCheckBox, ];
   let disabled2 = disabled;
   let tmp2 = jsx;
-  const tmp3 = closure_4;
+  const tmp3 = styles;
   if (disabled) {
     disabled2 = tmp.disabled;
   }
@@ -147,7 +150,7 @@ const memoResult = react.memo(function ChannelSettingsPermissionsOverrideCheckbo
     pointerEvents: str,
     accessibilityRole: "radiogroup",
     accessibilityLabel: permissionTitle,
-    children: items.map((type, index) => {
+    children: states.map((type, index) => {
       let tmp4;
       permissionTitle = type;
       const tmp = jsx;
@@ -158,7 +161,7 @@ const memoResult = react.memo(function ChannelSettingsPermissionsOverrideCheckbo
         styles,
         hitSlop: tmp4,
         onPress() {
-          if (onValueChange != null) {
+          if (dependencyMap != null) {
             tmp(type);
           }
         }
@@ -167,7 +170,7 @@ const memoResult = react.memo(function ChannelSettingsPermissionsOverrideCheckbo
       if (0 === index) {
         tmp4 = closure_1_6;
       } else {
-        tmp4 = index === items.length - 1 ? closure_1_8 : closure_1_7;
+        tmp4 = index === tmp3 - 1 ? closure_1_8 : closure_1_7;
       }
       return tmp(tmp2, obj, "checkbox-" + index);
     })

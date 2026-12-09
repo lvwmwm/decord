@@ -1,20 +1,20 @@
-// Module ID: 12439
-// Function ID: 12440
+// Module ID: 12623
+// Function ID: 12624
 // Name: AppealIngestionSpeedBump
-// Dependencies: [19, 17, 7835, 7809, 1071, 21, 4913, 504, 12421, 12440, 1112, 12438, 12441, 12446, 12447, 5504, 2]
+// Dependencies: [19, 17, 7970, 7944, 1071, 21, 5101, 504, 12607, 12624, 1112, 12622, 12625, 12641, 12642, 5692, 2]
 // Exports: default
 
-// Module 12439 (AppealIngestionSpeedBump)
+// Module 12623 (AppealIngestionSpeedBump)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import AppealIngestionActivitySummaryDefault from "AppealIngestionActivitySummary" /* 12441 */;
-import AppealIngestionPolicySummaryDefault from "AppealIngestionPolicySummary" /* 12446 */;
-import AppealIngestionExternalLinkDefault from "AppealIngestionExternalLink" /* 12447 */;
+import AppealIngestionActivitySummaryDefault from "AppealIngestionActivitySummary" /* 12625 */;
+import AppealIngestionPolicySummaryDefault from "AppealIngestionPolicySummary" /* 12641 */;
+import AppealIngestionExternalLinkDefault from "AppealIngestionExternalLink" /* 12642 */;
 import react from "react" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 7835 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 7809 */;
+import SafetyHubStore from "SafetyHubStore" /* 7970 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 7944 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -77,7 +77,7 @@ export default function AppealIngestionSpeedBump(arg0) {
   const stringResult = intl.string(require("intl").t["C5q+pW"]);
   const intl2 = tmp2(1112).intl;
   const stringResult1 = intl2.string(require("intl").t.URt7VI);
-  const AppealIngestionModalScreen = tmp2(12438).AppealIngestionModalScreen;
+  const AppealIngestionModalScreen = tmp2(12622).AppealIngestionModalScreen;
   const items1 = [closure_8(require("AppealIngestionModal").AppealIngestionModalHeader, { headerText: stringResult, subHeaderText: stringResult1 }), ];
   let tmp10Result = flagged_content.length > 0;
   const obj2 = { style: tmp.container, children: items2 };
@@ -132,7 +132,7 @@ export default function AppealIngestionSpeedBump(arg0) {
   items2[4] = tmp10Result4;
   if (isDsaEligible) {
     const obj8 = { variant: "body-xs/normal", children: intl6.format(require("intl").t.WMUgCX, {}) };
-    const Text = tmp2(5504).Text;
+    const Text = tmp2(5692).Text;
     intl6 = tmp2(1112).intl;
     isDsaEligible = tmp10(Text, obj8);
   }

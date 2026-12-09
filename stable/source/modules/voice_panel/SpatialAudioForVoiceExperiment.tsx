@@ -1,10 +1,10 @@
-// Module ID: 5812
-// Function ID: 5813
+// Module ID: 6057
+// Function ID: 6058
 // Name: SpatialAudioForVoiceExperiment
-// Dependencies: [1450, 2]
+// Dependencies: [1452, 2]
 
-// Module 5812 (SpatialAudioForVoiceExperiment)
-import ApexExperiment from "ApexExperiment" /* 1450 */;
+// Module 6057 (SpatialAudioForVoiceExperiment)
+import ApexExperiment from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

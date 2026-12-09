@@ -1,27 +1,27 @@
-// Module ID: 8631
-// Function ID: 8632
+// Module ID: 9098
+// Function ID: 9099
 // Name: ConversationsActionCreators
-// Dependencies: [5, 8340, 8343, 8632, 8633, 5537, 1071, 8629, 572, 1284, 8250, 8634, 6483, 6490, 2]
+// Dependencies: [5, 8361, 8364, 9099, 9100, 5725, 1071, 9096, 572, 1286, 8303, 9101, 7913, 7920, 2]
 // Exports: clearConversationSelection, fetchChannelConversations, requestConversationFocus, setConversationFeedbackRating, setSelectedConversation, toggleConversationHighlighting, trackTopicalNavigationEntrypointImpression
 
-// Module 8631 (ConversationsActionCreators)
+// Module 9098 (ConversationsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1284 */;
-import ConversationConstants from "ConversationConstants" /* 5537 */;
-import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 6483 */;
-import ConversationsAnalytics2 from "ConversationsAnalytics" /* 8634 */;
+import HTTPUtils from "HTTPUtils" /* 1286 */;
+import ConversationConstants from "ConversationConstants" /* 5725 */;
+import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 7913 */;
+import ConversationsAnalytics2 from "ConversationsAnalytics" /* 9101 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 8340 */;
-import ConversationPreviewStore from "ConversationPreviewStore" /* 8343 */;
-import SelectedConversationStore from "SelectedConversationStore" /* 8632 */;
-import TopicalNavigationSurveyStore from "TopicalNavigationSurveyStore" /* 8633 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 8361 */;
+import ConversationPreviewStore from "ConversationPreviewStore" /* 8364 */;
+import SelectedConversationStore from "SelectedConversationStore" /* 9099 */;
+import TopicalNavigationSurveyStore from "TopicalNavigationSurveyStore" /* 9100 */;
 import size from "module_2" /* 2 */;
 
 let _false, _undefined, isJump, requestKey;
 
 let tmp;
-const SurveyActionTypes = tmp(6490);
+const SurveyActionTypes = tmp(7920);
 let obj = function _fetchChannelConversations() {
   obj = _asyncToGenerator(async (channelId) => {
     let closure_4;
@@ -129,7 +129,7 @@ let obj = function _fetchChannelConversations() {
         c8 = 3;
         return { value: conversations, done: true };
       }
-      await "HermesInternal";
+      await "JSON";
       ({ channelId: c0, guildId: c1, direction: c2, anchor: c3, limit: limit2 } = closure_0);
       if (limit2 === undefined) {
         limit2 = FETCH_LIMIT;
@@ -139,7 +139,7 @@ let obj = function _fetchChannelConversations() {
         throwOnError = false;
       }
       hydrateMessages = tmp92.hydrateMessages;
-      return "Path";
+      return "formatToPlainString";
     })();
     iter.next();
     return iter;
@@ -165,7 +165,7 @@ obj = function _fetchConversation() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -211,7 +211,7 @@ obj = function _fetchConversation() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         } catch (tmp15) {
           if (0 === c4) {
             c6 = 3;
@@ -241,7 +241,7 @@ obj = function _hydrateSelectedConversation() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -273,7 +273,7 @@ obj = function _hydrateSelectedConversation() {
           const obj5 = { includeReactions: true, includeMessageReferences: true, cacheType };
           closure_132_14(closure_0, closure_1, obj5);
           c6 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         } catch (tmp13) {
           c6 = 3;
           throw tmp13;
@@ -309,7 +309,7 @@ obj = function _fetchConversationMessages() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -339,7 +339,7 @@ obj = function _fetchConversationMessages() {
                 }
                 if (isFullyHydratedResult) {
                   c7 = 3;
-                  return { value: "HermesInternal", done: null };
+                  return { value: "JSON", done: null };
                 }
               } else {
                 let hydratedMessages;
@@ -350,7 +350,7 @@ obj = function _fetchConversationMessages() {
                 }
                 if (null != hydratedMessages) {
                   c7 = 3;
-                  return { value: "HermesInternal", done: null };
+                  return { value: "JSON", done: null };
                 }
               }
               if ("preview" === cacheType) {
@@ -393,7 +393,7 @@ obj = function _fetchConversationMessages() {
             c5 = 0;
           }
           c7 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         } catch (tmp29) {
           if (0 === c5) {
             c7 = 3;
@@ -443,7 +443,7 @@ export function setSelectedConversation(channelId, id, arg2) {
       }
       if (null != startMessageId) {
         const obj2 = { channelId, messageId: startMessageId, flash: false };
-        const tmp6Result = tmp6(8250);
+        const tmp6Result = tmp6(8303);
         tmp6Result.jumpToMessage(obj2);
       }
     }
@@ -454,9 +454,10 @@ export function clearConversationSelection(channelId, conversationId) {
   const obj2 = { type: "CLEAR_CONVERSATION_SELECTION", channelId, conversationId };
   obj.dispatch(obj2);
 }
-export function requestConversationFocus() {
+export function requestConversationFocus(messageId) {
   obj = DispatcherDefault;
-  obj.dispatch({ type: "CONVERSATION_FOCUS_REQUEST" });
+  const obj2 = { type: "CONVERSATION_FOCUS_REQUEST", messageId };
+  obj.dispatch(obj2);
 }
 export function setConversationFeedbackRating(channelId, conversationId, down) {
   obj = DispatcherDefault;

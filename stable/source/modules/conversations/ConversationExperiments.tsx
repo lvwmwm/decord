@@ -1,13 +1,13 @@
-// Module ID: 8629
-// Function ID: 8630
+// Module ID: 9096
+// Function ID: 9097
 // Name: ConversationExperiments
-// Dependencies: [4784, 1071, 1450, 504, 2]
+// Dependencies: [4972, 1071, 1452, 504, 2]
 // Exports: isConversationDebugUXEnabled, isTopicalNavEnabled, useIsConversationDebugUXEnabled, useIsTopicalNavEnabled
 
-// Module 8629 (ConversationExperiments)
+// Module 9096 (ConversationExperiments)
 import Constants from "Constants" /* 1071 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import ApexExperiment_mod from "ApexExperiment" /* 1450 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import ApexExperiment_mod from "ApexExperiment" /* 1452 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

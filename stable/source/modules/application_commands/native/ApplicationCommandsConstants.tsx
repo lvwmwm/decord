@@ -1,10 +1,10 @@
-// Module ID: 11266
-// Function ID: 11267
+// Module ID: 10850
+// Function ID: 10851
 // Name: ApplicationCommandsConstants
-// Dependencies: [1378, 2]
+// Dependencies: [1380, 2]
 
-// Module 11266 (ApplicationCommandsConstants)
-import PlatformUtils from "PlatformUtils" /* 1378 */;
+// Module 10850 (ApplicationCommandsConstants)
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
 
 let num = 56;

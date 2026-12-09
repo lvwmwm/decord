@@ -1,18 +1,18 @@
-// Module ID: 9962
-// Function ID: 9963
+// Module ID: 9918
+// Function ID: 9919
 // Name: BrandSafetyContext
-// Dependencies: [9960, 4762, 4784, 4855, 4946, 1386, 9963, 8400, 1412, 5529, 2]
+// Dependencies: [9919, 4950, 4972, 5043, 5134, 1388, 9920, 8420, 1414, 5717, 2]
 // Exports: getBrandSafetyContext
 
-// Module 9962 (BrandSafetyContext)
-import AvatarUtilsDefault from "AvatarUtils" /* 1412 */;
-import ContentImpressionTrackerConstants from "ContentImpressionTrackerConstants" /* 9963 */;
-import SidebarVisibilityMethodStore from "SidebarVisibilityMethodStore" /* 9960 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import RelationshipStore from "RelationshipStore" /* 4855 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 4946 */;
-import UserStore from "UserStore" /* 1386 */;
+// Module 9918 (BrandSafetyContext)
+import AvatarUtilsDefault from "AvatarUtils" /* 1414 */;
+import ContentImpressionTrackerConstants from "ContentImpressionTrackerConstants" /* 9920 */;
+import SidebarVisibilityMethodStore from "SidebarVisibilityMethodStore" /* 9919 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import RelationshipStore from "RelationshipStore" /* 5043 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5134 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

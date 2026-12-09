@@ -1,17 +1,17 @@
-// Module ID: 13275
-// Function ID: 13276
+// Module ID: 13439
+// Function ID: 13440
 // Name: ApplicationCommandLoadingItem
-// Dependencies: [19, 17, 11266, 21, 4913, 575, 5519, 2]
+// Dependencies: [19, 17, 10850, 21, 5101, 575, 5707, 2]
 // Exports: default
 
-// Module 13275 (ApplicationCommandLoadingItem)
+// Module 13439 (ApplicationCommandLoadingItem)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useFontScale from "useFontScale" /* 5519 */;
-import ApplicationCommandsConstants from "ApplicationCommandsConstants" /* 11266 */;
+import useFontScale from "useFontScale" /* 5707 */;
+import ApplicationCommandsConstants from "ApplicationCommandsConstants" /* 10850 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;

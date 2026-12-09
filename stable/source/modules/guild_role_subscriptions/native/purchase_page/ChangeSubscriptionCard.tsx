@@ -1,24 +1,24 @@
-// Module ID: 18210
-// Function ID: 18211
+// Module ID: 18479
+// Function ID: 18480
 // Name: ChangeSubscriptionCard
-// Dependencies: [32, 19, 17, 1071, 21, 4913, 575, 5504, 1628, 16642, 2168, 5141, 1112, 1186, 18203, 6429, 18211, 2119, 5127, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5101, 575, 5692, 1630, 16909, 2170, 5329, 1112, 1187, 18472, 6188, 18480, 2121, 5315, 2]
 // Exports: default
 
-// Module 18210 (ChangeSubscriptionCard)
+// Module 18479 (ChangeSubscriptionCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1628 */;
-import asyncRequire from "asyncRequire" /* 2119 */;
-import _modDef2168 from "module_2168" /* 2168 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6429 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 16642 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import _modDef2170 from "module_2170" /* 2170 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 16909 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -54,7 +54,7 @@ export default function ChangeSubscriptionCard(activeSubscription) {
   const first = _slicedToArray(obj.useName(activeListingId), 1)[0];
   let obj2 = GuildRoleSubscriptionListingEditStateUtilsAll;
   const first1 = _slicedToArray(obj2.useName(changeToListingId), 1)[0];
-  let obj3 = _modDef2168(activeSubscription.currentPeriodEnd);
+  let obj3 = _modDef2170(activeSubscription.currentPeriodEnd);
   const status = activeSubscription.status;
   const CANCELED = SubscriptionStatusTypes.CANCELED;
   const obj4 = { style: items, children: items1 };
@@ -62,13 +62,13 @@ export default function ChangeSubscriptionCard(activeSubscription) {
   const obj5 = { paddingBottom: 16 + bottom };
   items[1] = obj5;
   const formatResult = obj3.format("MMMM Do");
-  const BottomSheet = activeSubscription(5141).BottomSheet;
+  const BottomSheet = activeSubscription(5329).BottomSheet;
   const obj6 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: intl.format(activeSubscription(1112).t.l3uCCX, { activeListingName: first }) };
-  const Text = activeSubscription(5504).Text;
+  const Text = activeSubscription(5692).Text;
   intl = activeSubscription(1112).intl;
-  items1 = [closure_7(Text, obj6), closure_7(activeSubscription(1186).Spacer, { size: 16 }), , ];
+  items1 = [closure_7(Text, obj6), closure_7(activeSubscription(1187).Spacer, { size: 16 }), , ];
   const obj7 = { variant: "body-sm/normal", color: "text-default", children: items2 };
-  const Text2 = activeSubscription(5504).Text;
+  const Text2 = activeSubscription(5692).Text;
   const intl2 = activeSubscription(1112).intl;
   items2 = [, , ];
   const obj8 = { activeListingName: first, changeToListingName: first1, billingEndDate: formatResult, emphasisHook };
@@ -82,18 +82,18 @@ export default function ChangeSubscriptionCard(activeSubscription) {
   const tmp9 = View;
   if (status !== CANCELED) {
     const obj10 = { children: items3 };
-    items3 = [closure_7(activeSubscription(1186).Spacer, { size: 16 }), ];
+    items3 = [closure_7(activeSubscription(1187).Spacer, { size: 16 }), ];
     const obj11 = {
       text: intl4.string(activeSubscription(1112).t.UwHVxr),
       onPress: function handleCancelSubscription() {
           const obj = ModalActionCreatorsDefault;
           const obj2 = { subscriptionId: activeSubscription.id };
-          obj.pushLazy(asyncRequire(18211, dependencyMap.paths), obj2);
+          obj.pushLazy(asyncRequire(18480, dependencyMap.paths), obj2);
           const obj3 = ActionSheetActionCreatorsDefault;
           obj3.hideActionSheet();
         }
     };
-    const ArrowButton = tmp7(18203).ArrowButton;
+    const ArrowButton = tmp7(18472).ArrowButton;
     intl4 = tmp7(1112).intl;
     items3[1] = closure_7(ArrowButton, obj11);
     tmp8Result = tmp8(closure_9, obj10);

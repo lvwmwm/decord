@@ -1,16 +1,16 @@
-// Module ID: 10355
-// Function ID: 10356
+// Module ID: 14745
+// Function ID: 14746
 // Name: BoardWidgetUtils
-// Dependencies: [6961, 6958, 10222, 2]
+// Dependencies: [6232, 6229, 14637, 2]
 // Exports: reorderBoardWidgets
 
-// Module 10355 (BoardWidgetUtils)
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 6961 */;
-import WidgetUtils from "WidgetUtils" /* 10222 */;
+// Module 14745 (BoardWidgetUtils)
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 6232 */;
+import WidgetUtils from "WidgetUtils" /* 14637 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const UserProfileGameWidgetTypes = tmp(6958);
+const UserProfileGameWidgetTypes = tmp(6229);
 function isBoardWidget(widget) {
   let isGameWidgetResult = widget instanceof UserProfileApplicationWidgetTypes.ApplicationWidget;
   if (!isGameWidgetResult) {

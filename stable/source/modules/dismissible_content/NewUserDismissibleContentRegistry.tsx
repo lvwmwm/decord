@@ -1,15 +1,15 @@
-// Module ID: 4967
-// Function ID: 4968
+// Module ID: 5155
+// Function ID: 5156
 // Name: NewUserDismissibleContentRegistry
-// Dependencies: [502, 4749, 4746, 4968, 563, 11, 2]
+// Dependencies: [502, 4937, 4934, 5156, 563, 11, 2]
 // Exports: disableNewUserDismissibleContent, isUserAccountOldEnough, useNewUserDismissibleContent
 
-// Module 4967 (NewUserDismissibleContentRegistry)
+// Module 5155 (NewUserDismissibleContentRegistry)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import dismissible_content from "dismissible_content" /* 4746 */;
-import DcfNewUserCooldownExperiment from "DcfNewUserCooldownExperiment" /* 4968 */;
+import dismissible_content from "dismissible_content" /* 4934 */;
+import DcfNewUserCooldownExperiment from "DcfNewUserCooldownExperiment" /* 5156 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 4749 */;
+import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 4937 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

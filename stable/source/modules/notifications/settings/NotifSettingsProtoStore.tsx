@@ -1,16 +1,16 @@
-// Module ID: 14949
-// Function ID: 14950
+// Module ID: 15216
+// Function ID: 15217
 // Name: NotifSettingsProtoStore
-// Dependencies: [1230, 502, 14950, 14952, 1232, 504, 572, 2]
+// Dependencies: [1232, 502, 15217, 15219, 1234, 504, 572, 2]
 // Exports: createPendingEdit
 
-// Module 14949 (NotifSettingsProtoStore)
+// Module 15216 (NotifSettingsProtoStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import user_settings_UserSettingsUtils from "user_settings/UserSettingsUtils" /* 1232 */;
-import notification_settings from "notification_settings" /* 14950 */;
-import EffectiveNotifSettings from "EffectiveNotifSettings" /* 14952 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1230 */;
+import user_settings_UserSettingsUtils from "user_settings/UserSettingsUtils" /* 1234 */;
+import notification_settings from "notification_settings" /* 15217 */;
+import EffectiveNotifSettings from "EffectiveNotifSettings" /* 15219 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1232 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 
@@ -134,7 +134,7 @@ class NotifSettingsProtoStore extends PersistedStore {
       const b64ToProto = user_settings_UserSettingsUtils.b64ToProto;
       let proto = effectiveSettings.proto;
       user_settings_UserSettingsUtils;
-      const DeclarativeSettings = tmp9(14950).DeclarativeSettings;
+      const DeclarativeSettings = tmp9(15217).DeclarativeSettings;
       if (proto == null) {
         proto = null;
       }
@@ -145,7 +145,7 @@ class NotifSettingsProtoStore extends PersistedStore {
       const b64ToProto2 = user_settings_UserSettingsUtils.b64ToProto;
       let protoToSave = effectiveSettings.protoToSave;
       user_settings_UserSettingsUtils;
-      const DeclarativeSettings2 = tmp9(14950).DeclarativeSettings;
+      const DeclarativeSettings2 = tmp9(15217).DeclarativeSettings;
       if (protoToSave == null) {
         protoToSave = null;
       }
@@ -181,9 +181,9 @@ class NotifSettingsProtoStore extends PersistedStore {
       if (null != _undefined) {
         let partialSettings;
         if (null != _undefined2) {
-          const DeclarativeSettings = tmp(14950).DeclarativeSettings;
+          const DeclarativeSettings = tmp(15217).DeclarativeSettings;
           const cloneResult = DeclarativeSettings.clone(_undefined.partialSettings);
-          const DeclarativeSettings2 = tmp(14950).DeclarativeSettings;
+          const DeclarativeSettings2 = tmp(15217).DeclarativeSettings;
           DeclarativeSettings2.mergePartial(cloneResult, _undefined2.partialSettings);
           partialSettings = cloneResult;
         }

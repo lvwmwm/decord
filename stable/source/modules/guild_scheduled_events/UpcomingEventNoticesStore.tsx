@@ -1,15 +1,15 @@
-// Module ID: 8018
-// Function ID: 8019
+// Module ID: 8523
+// Function ID: 8524
 // Name: UpcomingEventNoticesStore
-// Dependencies: [502, 6633, 4768, 8019, 504, 572, 2]
+// Dependencies: [502, 5833, 4956, 8524, 504, 572, 2]
 
-// Module 8018 (UpcomingEventNoticesStore)
+// Module 8523 (UpcomingEventNoticesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildScheduledEventUtils from "GuildScheduledEventUtils" /* 8019 */;
+import GuildScheduledEventUtils from "GuildScheduledEventUtils" /* 8524 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6633 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 4768 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5833 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 4956 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

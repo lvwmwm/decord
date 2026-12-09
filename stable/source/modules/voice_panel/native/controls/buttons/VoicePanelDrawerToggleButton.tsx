@@ -1,18 +1,18 @@
-// Module ID: 19378
-// Function ID: 19379
+// Module ID: 19663
+// Function ID: 19664
 // Name: VoicePanelDrawerToggleButton
-// Dependencies: [19, 21, 4913, 575, 19361, 19348, 19362, 7324, 12802, 14205, 2]
+// Dependencies: [19, 21, 5101, 575, 19646, 19633, 19647, 7113, 9876, 14122, 2]
 // Exports: default
 
-// Module 19378 (VoicePanelDrawerToggleButton)
+// Module 19663 (VoicePanelDrawerToggleButton)
 import nativeDefault from "native" /* 575 */;
-import NativeViewDefault from "NativeView" /* 7324 */;
-import useDrawerToggleDefault from "useDrawerToggle" /* 19348 */;
-import VoicePanelStyles from "VoicePanelStyles" /* 19361 */;
-import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 19362 */;
+import NativeViewDefault from "NativeView" /* 7113 */;
+import useDrawerToggleDefault from "useDrawerToggle" /* 19633 */;
+import VoicePanelStyles from "VoicePanelStyles" /* 19646 */;
+import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 19647 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let c3;
@@ -53,9 +53,9 @@ export default function VoicePanelDrawerToggleButton(arg0) {
   const tmp6 = React3;
   const tmp9 = NativeViewDefault;
   if (isDrawerOpen) {
-    ChevronSmallUpIcon = tmp2(12802).ChevronSmallDownIcon;
+    ChevronSmallUpIcon = tmp2(9876).ChevronSmallDownIcon;
   } else {
-    ChevronSmallUpIcon = tmp2(14205).ChevronSmallUpIcon;
+    ChevronSmallUpIcon = tmp2(14122).ChevronSmallUpIcon;
   }
   items1[1] = _false(tmp9, obj3);
   return tmp6(tmp7, element);

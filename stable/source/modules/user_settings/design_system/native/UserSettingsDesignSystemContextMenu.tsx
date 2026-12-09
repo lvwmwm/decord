@@ -1,27 +1,27 @@
-// Module ID: 17242
-// Function ID: 17243
+// Module ID: 17504
+// Function ID: 17505
 // Name: UserSettingsDesignSystemContextMenu
-// Dependencies: [19, 17, 21, 13733, 14849, 8704, 12016, 5623, 17243, 17244, 12011, 4913, 575, 12, 8658, 5511, 7047, 5504, 2]
+// Dependencies: [19, 17, 21, 13879, 7507, 9684, 12117, 5811, 17505, 17506, 12112, 5101, 575, 12, 9125, 5699, 6203, 5692, 2]
 // Exports: default
 
-// Module 17242 (UserSettingsDesignSystemContextMenu)
+// Module 17504 (UserSettingsDesignSystemContextMenu)
 import _mod12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import components_Button_Button from "components/Button/Button" /* 5511 */;
-import AssetRegistryDefault from "AssetRegistry" /* 5623 */;
-import Card_Card from "Card/Card" /* 7047 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 8704 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 12011 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 12016 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 13733 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 14849 */;
-import AssetRegistryDefault7 from "AssetRegistry" /* 17243 */;
-import AssetRegistryDefault8 from "AssetRegistry" /* 17244 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import components_Button_Button from "components/Button/Button" /* 5699 */;
+import AssetRegistryDefault from "AssetRegistry" /* 5811 */;
+import Card_Card from "Card/Card" /* 6203 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 7507 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 9684 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 12112 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 12117 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 13879 */;
+import AssetRegistryDefault7 from "AssetRegistry" /* 17505 */;
+import AssetRegistryDefault8 from "AssetRegistry" /* 17506 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -72,7 +72,7 @@ function DemoContextMenu(align) {
           let str;
           const obj = {
             label: length[index % length.length],
-            IconComponent: "a",
+            IconComponent: "Array",
             iconSource: length2[index % length2.length],
             variant: str,
             action() {
@@ -99,7 +99,7 @@ function DemoContextMenu(align) {
         let str;
         const obj = {
           label: length[index % length.length],
-          IconComponent: "a",
+          IconComponent: "Array",
           iconSource: length2[index % length2.length],
           variant: str,
           action() {
@@ -133,7 +133,7 @@ function DemoContextMenu(align) {
 }
 ({ View: c3, ScrollView: closure_4 } = react_native);
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
-let items = [AssetRegistryDefault5, AssetRegistryDefault6, AssetRegistryDefault2, AssetRegistryDefault4, AssetRegistryDefault, AssetRegistryDefault7, AssetRegistryDefault8, AssetRegistryDefault3];
+let items = [AssetRegistryDefault6, AssetRegistryDefault2, AssetRegistryDefault3, AssetRegistryDefault5, AssetRegistryDefault, AssetRegistryDefault7, AssetRegistryDefault8, AssetRegistryDefault4];
 let closure_8 = ["Launch Probe!", "Activate Laser", "Teleport Widget", "Engage Hyperdrive", "Deploy Robots", "Initiate Time Warp", "Beam Up Snacks", "Hack Database", "Trigger Cosmic Boom", "Unleash Space Vortex", "Activate Cloaking Device"];
 let obj = { container: { flexDirection: "column", gap: 12, padding: 16 }, card: { gap: 12 }, divider: obj2 };
 obj2 = { height: 1, backgroundColor: nativeDefault.colors.BORDER_SUBTLE, marginVertical: 12 };

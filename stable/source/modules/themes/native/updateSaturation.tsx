@@ -1,11 +1,11 @@
-// Module ID: 15660
-// Function ID: 15661
+// Module ID: 15907
+// Function ID: 15908
 // Name: react-native
-// Dependencies: [15661, 2]
+// Dependencies: [15908, 2]
 // Exports: updateSaturation
 
-// Module 15660 (react-native)
-import react_nativeDefault from "react-native" /* 15661 */;
+// Module 15907 (react-native)
+import react_nativeDefault from "react-native" /* 15908 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/themes/native/updateSaturation.tsx");

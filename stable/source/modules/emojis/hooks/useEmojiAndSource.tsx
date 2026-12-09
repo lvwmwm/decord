@@ -1,18 +1,18 @@
-// Module ID: 10398
-// Function ID: 10399
+// Module ID: 9822
+// Function ID: 9823
 // Name: useEmojiAndSource
-// Dependencies: [5, 32, 19, 4784, 6573, 7323, 1071, 4862, 563, 2]
+// Dependencies: [5, 32, 19, 4972, 6941, 7111, 1071, 5050, 563, 2]
 // Exports: useEmojiAndSource
 
-// Module 10398 (useEmojiAndSource)
+// Module 9822 (useEmojiAndSource)
 import Constants from "Constants" /* 1071 */;
-import EmojiTypes from "EmojiTypes" /* 4862 */;
+import EmojiTypes from "EmojiTypes" /* 5050 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import EmojiStore from "EmojiStore" /* 6573 */;
-import ExpressionSourceRecord from "ExpressionSourceRecord" /* 7323 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import EmojiStore from "EmojiStore" /* 6941 */;
+import ExpressionSourceRecord from "ExpressionSourceRecord" /* 7111 */;
 import size from "module_2" /* 2 */;
 
 let c2;
@@ -141,7 +141,7 @@ export function useEmojiAndSource(emojiId) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -196,7 +196,7 @@ export function useEmojiAndSource(emojiId) {
               current();
             }
             c3 = 3;
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           } catch (tmp33) {
             c3 = 3;
             throw tmp33;

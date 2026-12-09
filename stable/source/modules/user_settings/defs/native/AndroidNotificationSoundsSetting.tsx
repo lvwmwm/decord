@@ -1,29 +1,30 @@
-// Module ID: 16924
-// Function ID: 16925
+// Module ID: 17191
+// Function ID: 17192
 // Name: AndroidNotificationSoundsSetting
-// Dependencies: [16902, 8712, 1378, 16904, 1112, 11942, 15672, 16908, 2]
+// Dependencies: [17169, 9614, 1380, 17171, 1112, 12030, 15919, 3227, 17175, 2]
 
-// Module 16924 (AndroidNotificationSoundsSetting)
+// Module 17191 (AndroidNotificationSoundsSetting)
 import intl2 from "intl" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1378 */;
-import SettingsConstants from "SettingsConstants" /* 8712 */;
-import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 15672 */;
-import SettingsNotificationUtils from "SettingsNotificationUtils" /* 16904 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 16908 */;
-import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 16902 */;
-import SettingBuilders_mod from "SettingBuilders" /* 11942 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import _modDef3227 from "module_3227" /* 3227 */;
+import SettingsConstants from "SettingsConstants" /* 9614 */;
+import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 15919 */;
+import SettingsNotificationUtils from "SettingsNotificationUtils" /* 17171 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17175 */;
+import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 17169 */;
+import SettingBuilders_mod from "SettingBuilders" /* 12030 */;
 import size from "module_2" /* 2 */;
 
-let c2;
+let c3;
 let setAndroidNotificationSoundsEnabled;
-({ useAndroidNotificationSoundsEnabled: c2, setAndroidNotificationSoundsEnabled } = AndroidNotificationSettingsStore);
+({ useAndroidNotificationSoundsEnabled: c3, setAndroidNotificationSoundsEnabled } = AndroidNotificationSettingsStore);
 let obj = {
   useTitle() {
     const intl = intl2.intl;
     return intl.string(intl2.t["1CWknJ"]);
   },
   useValue: function useAndroidNotificationSoundsSettingValue() {
-    let flag = React2();
+    let flag = _false();
     if (flag == null) {
       flag = false;
     }
@@ -37,7 +38,7 @@ const createToggle = SettingBuilders.createToggle;
 const obj2 = {
   parent: MobileUserSettings.NOTIFICATIONS,
   usePredicate() {
-    const tmp = React2();
+    const tmp = _false();
     const obj = PlatformUtils;
     let tmp5 = !obj.isIOS();
     obj.isIOS();
@@ -60,9 +61,13 @@ const toggle = createToggle(obj2);
 SettingBuilders = SettingBuilders_mod;
 const createToggle2 = SettingBuilders.createToggle;
 const obj3 = {
+  useTitle() {
+    const intl = intl2.intl;
+    return intl.string(_modDef3227["8klfHo"]);
+  },
   parent: MobileNotifSettings.MobileNotifSettings.NOTIFICATIONS_REDESIGN,
   usePredicate() {
-    const tmp = React2();
+    const tmp = _false();
     const obj = PlatformUtils;
     let isDeclarativeSettingsUIAvailable = !obj.isIOS();
     obj.isIOS();

@@ -1,19 +1,19 @@
-// Module ID: 9561
-// Function ID: 9562
+// Module ID: 11304
+// Function ID: 11305
 // Name: CollectiblesShopCardCardDetailsV2
-// Dependencies: [19, 17, 8851, 1071, 21, 4913, 575, 9546, 8086, 9562, 9564, 9565, 8087, 9573, 5504, 1112, 8958, 1378, 9041, 8952, 8920, 2173, 5477, 4910, 9574, 9575, 504, 5468, 9576, 2]
+// Dependencies: [19, 17, 9162, 1071, 21, 5101, 575, 11272, 6380, 11305, 11307, 11315, 6381, 11323, 5692, 1112, 9524, 1380, 11137, 9696, 9474, 2175, 5665, 5098, 11324, 11325, 504, 5656, 11326, 2]
 
-// Module 9561 (CollectiblesShopCardCardDetailsV2)
+// Module 11304 (CollectiblesShopCardCardDetailsV2)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2173 */;
-import LinearGradientDefault from "LinearGradient" /* 5468 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8087 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
+import LinearGradientDefault from "LinearGradient" /* 5656 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 6381 */;
 import react from "react" /* 19 */;
-import IAPStore from "IAPStore" /* 8851 */;
+import IAPStore from "IAPStore" /* 9162 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let c9;
@@ -23,7 +23,7 @@ let metroRequire;
 let obj2;
 let size;
 let tmp4;
-const CollectiblesShopCardVariantsDefault = tmp4(9576);
+const CollectiblesShopCardVariantsDefault = tmp4(11326);
 const View = react_native.View;
 ({ CurrencyCodes: metroRequire, VerticalGradient: metroImportDefault } = Constants);
 ({ jsx: metroImportAll, jsxs: c9 } = Fragment);
@@ -68,15 +68,15 @@ const memoResult = react.memo((arg0) => {
   ({ product, hasShopDiscount } = arg0);
   ({ styles, collectibleProductState } = arg0);
   ({ discountSource, isFetchingGoogleSkus, preferVCPrice, isDisabled } = arg0);
-  let obj = hasShopDiscount(9546);
+  let obj = hasShopDiscount(11272);
   const defaultVariantIndex = obj.useDefaultVariantIndex(product);
-  const obj2 = hasShopDiscount(8086);
+  const obj2 = hasShopDiscount(6380);
   const selectedProduct = obj2.getSelectedProduct(product, defaultVariantIndex);
-  const obj3 = hasShopDiscount(9562);
+  const obj3 = hasShopDiscount(11305);
   const formattedPriceForCollectiblesProduct = obj3.getFormattedPriceForCollectiblesProduct(selectedProduct, hasShopDiscount, true);
-  const obj4 = hasShopDiscount(9564);
+  const obj4 = hasShopDiscount(11307);
   const isFiatExclusiveTargetedOfferPromotion = obj4.useIsFiatExclusiveTargetedOfferPromotion(selectedProduct);
-  const obj5 = hasShopDiscount(9565);
+  const obj5 = hasShopDiscount(11315);
   const virtualCurrencyData = obj5.useVirtualCurrencyData(selectedProduct, hasShopDiscount);
   ({ price, canAfford } = virtualCurrencyData);
   const items = [selectedProduct, hasShopDiscount];
@@ -92,31 +92,31 @@ const memoResult = react.memo((arg0) => {
   }, items1);
   if (isFetchingGoogleSkus) {
     if (null == formattedPriceForCollectiblesProduct) {
-      return closure_8(hasShopDiscount(9573).CollectiblesShopPricePlaceholder, {});
+      return closure_8(hasShopDiscount(11323).CollectiblesShopPricePlaceholder, {});
     }
   }
   if ("partiallyOwnedBundle" === collectibleProductState) {
     const obj6 = { style: styles.priceDescription, children: closure_8(Text9, obj7) };
     obj7 = { variant: "body-xs/semibold", color: "mobile-text-heading-primary", lineClamp: 1, style: styles.text, children: intl6.string(hasShopDiscount(1112).t.BEjTij) };
-    Text9 = tmp(5504).Text;
+    Text9 = tmp(5692).Text;
     intl6 = tmp(1112).intl;
     return closure_8(View, obj6);
   } else if ("purchased" === collectibleProductState) {
     const obj8 = { style: styles.priceDescription, children: closure_8(Text8, obj9) };
     obj9 = { variant: "body-xs/semibold", color: "mobile-text-heading-primary", lineClamp: 1, style: styles.text, children: intl5.string(hasShopDiscount(1112).t["6cfuDj"]) };
-    Text8 = tmp(5504).Text;
+    Text8 = tmp(5692).Text;
     intl5 = tmp(1112).intl;
     return closure_8(View, obj8);
   } else if ("nitroUpsell" === collectibleProductState) {
     const obj10 = { style: styles.priceDescription, children: closure_8(Text7, obj11) };
     obj11 = { variant: "body-xs/semibold", color: "mobile-text-heading-primary", lineClamp: 1, style: styles.text, children: intl4.string(hasShopDiscount(1112).t.sEAnVH) };
-    Text7 = tmp(5504).Text;
+    Text7 = tmp(5692).Text;
     intl4 = tmp(1112).intl;
     return closure_8(View, obj10);
   } else if ("nitroClaim" === collectibleProductState) {
     const obj12 = { style: styles.priceDescription, children: closure_8(Text6, obj13) };
     obj13 = { variant: "body-xs/semibold", color: "mobile-text-heading-primary", lineClamp: 1, style: styles.text, children: intl3.string(hasShopDiscount(1112).t.rt69oo) };
-    Text6 = tmp(5504).Text;
+    Text6 = tmp(5692).Text;
     intl3 = tmp(1112).intl;
     return closure_8(View, obj12);
   } else {
@@ -124,7 +124,7 @@ const memoResult = react.memo((arg0) => {
     if (isDisabled) {
       const obj14 = { style: styles.priceDescription, children: closure_8(Text5, obj15) };
       obj15 = { variant: "body-xs/semibold", color: "mobile-text-heading-primary", lineClamp: 1, style: styles.text, children: intl2.string(hasShopDiscount(1112).t.wu4gyV) };
-      Text5 = tmp(5504).Text;
+      Text5 = tmp(5692).Text;
       intl2 = tmp(1112).intl;
       tmp11Result = closure_8(View, obj14);
     } else {
@@ -144,23 +144,23 @@ const memoResult = react.memo((arg0) => {
           const obj17 = { opacity: num };
           items2[1] = obj17;
           const obj18 = { size: "xxs", color: "mobile-text-heading-primary", style: styles.wheelIcon };
-          items3 = [closure_8(hasShopDiscount(8958).OrbsIcon, obj18), , ];
+          items3 = [closure_8(hasShopDiscount(9524).OrbsIcon, obj18), , ];
           const obj19 = { variant: "body-xs/semibold", color: "mobile-text-heading-primary", lineClamp: 1, accessibilityLabel: intl.formatToPlainString(hasShopDiscount(1112).t.W4DfeF, obj20), style: items4, children: price.amount };
-          const Text = tmp(5504).Text;
+          const Text = tmp(5692).Text;
           intl = tmp(1112).intl;
           items4 = [styles.text, ];
           obj20 = { orbAmount: price.amount };
-          const tmpResult = hasShopDiscount(1378);
+          const tmpResult = hasShopDiscount(1380);
           items4[1] = tmpResult.isAndroid() && styles.androidTextPadding;
           tmpResult.isAndroid() && styles.androidTextPadding;
           items3[1] = closure_8(Text, obj19);
-          let tmp14Result = memo1 >= tmp(8087).DISCOUNT_DISPLAY_MINIMUM_THRESHOLD;
+          let tmp14Result = memo1 >= tmp(6381).DISCOUNT_DISPLAY_MINIMUM_THRESHOLD;
           if (tmp14Result) {
             const items5 = [, , ];
             ({ discountPercentage: arr6[0], text: arr6[1] } = styles);
-            const Text2 = tmp(5504).Text;
+            const Text2 = tmp(5692).Text;
             let androidTextPadding;
-            const tmpResult4 = hasShopDiscount(1378);
+            const tmpResult4 = hasShopDiscount(1380);
             if (tmpResult4.isAndroid()) {
               androidTextPadding = styles.androidTextPadding;
             }
@@ -176,30 +176,30 @@ const memoResult = react.memo((arg0) => {
       const obj22 = { style: styles.priceDescription, children: items6 };
       if (tmp19) {
         let tmp21;
-        if (discountSource === hasShopDiscount(8087).ShopDiscountSource.THIRDPARTY) {
+        if (discountSource === hasShopDiscount(6381).ShopDiscountSource.THIRDPARTY) {
           const obj23 = { size: "xs", color: "mobile-text-heading-primary", style: styles.wheelIcon };
-          tmp21 = closure_8(tmp(9041).TagIcon, obj23);
+          tmp21 = closure_8(tmp(11137).TagIcon, obj23);
         } else {
           const obj24 = { size: "xs", color: "mobile-text-heading-primary", style: styles.wheelIcon };
-          tmp21 = closure_8(tmp(8952).NitroWheelIcon, obj24);
+          tmp21 = closure_8(tmp(9696).NitroWheelIcon, obj24);
         }
         tmp19 = tmp21;
       }
       items6 = [tmp19, , ];
       const items7 = [styles.text, ];
-      const Text3 = tmp(5504).Text;
-      const tmpResult5 = hasShopDiscount(1378);
+      const Text3 = tmp(5692).Text;
+      const tmpResult5 = hasShopDiscount(1380);
       const obj25 = { variant: "body-xs/semibold", color: "mobile-text-heading-primary", lineClamp: 1, style: items7, children: formattedPriceForCollectiblesProduct };
       items7[1] = tmpResult5.isAndroid() && styles.androidTextPadding;
       tmpResult5.isAndroid() && styles.androidTextPadding;
       items6[1] = closure_8(Text3, obj25);
-      let tmp23Result = memo >= tmp(8087).DISCOUNT_DISPLAY_MINIMUM_THRESHOLD;
+      let tmp23Result = memo >= tmp(6381).DISCOUNT_DISPLAY_MINIMUM_THRESHOLD;
       if (tmp23Result) {
         const items8 = [, , ];
         ({ discountPercentage: arr9[0], text: arr9[1] } = styles);
-        const Text4 = tmp(5504).Text;
+        const Text4 = tmp(5692).Text;
         let androidTextPadding1;
-        const tmpResult6 = hasShopDiscount(1378);
+        const tmpResult6 = hasShopDiscount(1380);
         if (tmpResult6.isAndroid()) {
           androidTextPadding1 = styles.androidTextPadding;
         }
@@ -229,25 +229,25 @@ const memoResult1 = react.memo(function CardDetailsV2(arg0) {
   let isInImprovedMobileShopLoading;
   ({ collectibleProductState, preferVCPrice, isDisabled } = arg0);
   const tmp = closure_10();
-  const obj = isInImprovedMobileShopLoading(8920);
+  const obj = isInImprovedMobileShopLoading(9474);
   const currentUser = obj.useCurrentUser();
   const obj2 = PremiumUtilsDefault;
   const canUseShopDiscountsResult = obj2.canUseShopDiscounts(currentUser);
-  const obj3 = isInImprovedMobileShopLoading(8087);
+  const obj3 = isInImprovedMobileShopLoading(6381);
   const shopDiscountSource = obj3.getShopDiscountSource(currentUser);
-  const obj4 = isInImprovedMobileShopLoading(5477);
+  const obj4 = isInImprovedMobileShopLoading(5665);
   const token = obj4.useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
-  const hexToRgbaString = isInImprovedMobileShopLoading(4910).hexToRgbaString;
-  isInImprovedMobileShopLoading(4910);
-  const obj5 = isInImprovedMobileShopLoading(4910);
+  const hexToRgbaString = isInImprovedMobileShopLoading(5098).hexToRgbaString;
+  isInImprovedMobileShopLoading(5098);
+  const obj5 = isInImprovedMobileShopLoading(5098);
   const hexToRgbaStringResult = hexToRgbaString(obj5.hexWithOpacity(token, 0.9));
-  const hexToRgbaString2 = isInImprovedMobileShopLoading(4910).hexToRgbaString;
-  isInImprovedMobileShopLoading(4910);
-  const obj6 = isInImprovedMobileShopLoading(4910);
+  const hexToRgbaString2 = isInImprovedMobileShopLoading(5098).hexToRgbaString;
+  isInImprovedMobileShopLoading(5098);
+  const obj6 = isInImprovedMobileShopLoading(5098);
   const hexToRgbaString2Result = hexToRgbaString2(obj6.hexWithOpacity(token, 0));
-  const obj7 = isInImprovedMobileShopLoading(9574);
+  const obj7 = isInImprovedMobileShopLoading(11324);
   const cardProductName = obj7.getCardProductName(product);
-  const obj8 = isInImprovedMobileShopLoading(9575);
+  const obj8 = isInImprovedMobileShopLoading(11325);
   isInImprovedMobileShopLoading = obj8.useIsInImprovedMobileShopLoading();
   const items = [IAPStore];
   const items1 = [isInImprovedMobileShopLoading];
@@ -261,7 +261,7 @@ const memoResult1 = react.memo(function CardDetailsV2(arg0) {
   items3 = [, ];
   const obj11 = { style: tmp.assetName, variant: "heading-xs/semibold", color: "mobile-text-heading-primary", lineClamp: 1, accessibilityRole: "header", children: cardProductName };
   const tmp16 = LinearGradientDefault;
-  items3[0] = closure_8(isInImprovedMobileShopLoading(5504).Text, obj11);
+  items3[0] = closure_8(isInImprovedMobileShopLoading(5692).Text, obj11);
   let tmp15Result = !hidePrice;
   if (tmp15Result) {
     const obj12 = { style: tmp.priceVariantsContainer, children: items4 };

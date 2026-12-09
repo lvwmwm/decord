@@ -1,19 +1,19 @@
-// Module ID: 10830
-// Function ID: 10831
+// Module ID: 10302
+// Function ID: 10303
 // Name: createShellHtml
-// Dependencies: [10795, 10831, 10799, 1378, 2]
+// Dependencies: [10267, 10303, 10271, 1380, 2]
 // Exports: createShellHtml
 
-// Module 10830 (createShellHtml)
-import PlatformUtils from "PlatformUtils" /* 1378 */;
-import _modDef10831 from "module_10831" /* 10831 */;
-import EmbeddedAppConstants from "EmbeddedAppConstants" /* 10795 */;
+// Module 10302 (createShellHtml)
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import _modDef10303 from "module_10303" /* 10303 */;
+import EmbeddedAppConstants from "EmbeddedAppConstants" /* 10267 */;
 import size from "module_2" /* 2 */;
 
 let c3;
 let closure_4;
 let tmp4;
-const bridgeProtocol = tmp4(10799);
+const bridgeProtocol = tmp4(10271);
 ({ EMBEDDED_APP_DISALLOWED_NAVIGATION_MESSAGE: c3, EMBEDDED_APP_FRAME_ELEMENT_ID: closure_4 } = EmbeddedAppConstants);
 const result = size.fileFinishedImporting("modules/embedded_apps/native/shell/createShellHtml.tsx");
 
@@ -43,7 +43,7 @@ export function createShellHtml(shimVersion) {
   }
   if (null != shellBridgeSecret) {
     const _JSON2 = JSON;
-    const tmp9 = _modDef10831;
+    const tmp9 = _modDef10303;
     const SHELL_BRIDGE_GLOBAL = bridgeProtocol.SHELL_BRIDGE_GLOBAL;
     const _JSON3 = JSON;
     const json = JSON.stringify(shellBridgeSecret);

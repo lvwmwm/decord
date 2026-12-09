@@ -1,29 +1,29 @@
-// Module ID: 16992
-// Function ID: 16993
+// Module ID: 17257
+// Function ID: 17258
 // Name: ViewDebugLogsSetting
-// Dependencies: [19, 17, 21, 5127, 7555, 6429, 10542, 7553, 7515, 1112, 16993, 16995, 5622, 16998, 1378, 11672, 16999, 11942, 15065, 4738, 2]
+// Dependencies: [19, 17, 21, 5315, 7606, 6188, 11477, 7604, 7565, 1112, 17258, 17260, 5810, 17263, 1380, 11567, 17264, 12030, 15151, 4926, 2]
 
-// Module 16992 (ViewDebugLogsSetting)
+// Module 17257 (ViewDebugLogsSetting)
 import react_native from "react-native" /* 17 */;
 import react from "react" /* 19 */;
 import intl5 from "intl" /* 1112 */;
-import PlatformUtils from "PlatformUtils" /* 1378 */;
-import UserSettings from "UserSettings" /* 4738 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import ClockIcon from "ClockIcon" /* 5622 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 6429 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7515 */;
-import ActionSheet2 from "ActionSheet" /* 7553 */;
-import ActionSheetRow from "ActionSheetRow" /* 7555 */;
-import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10542 */;
-import ChannelNotificationIcon from "ChannelNotificationIcon" /* 11672 */;
-import ChannelListMagnifyingGlassIcon from "ChannelListMagnifyingGlassIcon" /* 15065 */;
-import WrenchIcon from "WrenchIcon" /* 16993 */;
-import UserSettingsDebugLogsDefault from "UserSettingsDebugLogs" /* 16995 */;
-import UserSettingsStartupTimingsDefault from "UserSettingsStartupTimings" /* 16998 */;
-import UserSettingsPushNotificationLogsDefault from "UserSettingsPushNotificationLogs" /* 16999 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import UserSettings from "UserSettings" /* 4926 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+import ClockIcon from "ClockIcon" /* 5810 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 6188 */;
+import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7565 */;
+import ActionSheet2 from "ActionSheet" /* 7604 */;
+import ActionSheetRow from "ActionSheetRow" /* 7606 */;
+import ModalStackNavigatorDefault from "ModalStackNavigator" /* 11477 */;
+import ChannelNotificationIcon from "ChannelNotificationIcon" /* 11567 */;
+import ChannelListMagnifyingGlassIcon from "ChannelListMagnifyingGlassIcon" /* 15151 */;
+import WrenchIcon from "WrenchIcon" /* 17258 */;
+import UserSettingsDebugLogsDefault from "UserSettingsDebugLogs" /* 17260 */;
+import UserSettingsStartupTimingsDefault from "UserSettingsStartupTimings" /* 17263 */;
+import UserSettingsPushNotificationLogsDefault from "UserSettingsPushNotificationLogs" /* 17264 */;
 import Fragment from "Fragment" /* 21 */;
-import SettingBuilders from "SettingBuilders" /* 11942 */;
+import SettingBuilders from "SettingBuilders" /* 12030 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -49,7 +49,7 @@ function ViewDebugLogsActionSheetRow(icon) {
       obj2.pushLazy(Promise.resolve(obj3));
     }
   };
-  return closure_5(title(7555).ActionSheetRow, obj);
+  return closure_5(title(7606).ActionSheetRow, obj);
 }
 function ViewDebugLogsActionSheet() {
   let BottomSheetTitleHeader;

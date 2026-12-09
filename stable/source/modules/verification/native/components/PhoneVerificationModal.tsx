@@ -1,17 +1,17 @@
-// Module ID: 7419
-// Function ID: 7420
+// Module ID: 7456
+// Function ID: 7457
 // Name: PhoneVerificationModal
-// Dependencies: [5, 19, 1071, 7420, 21, 7095, 7421, 7422, 6429, 1263, 7454, 7413, 7092, 1112, 2]
+// Dependencies: [5, 19, 1071, 7457, 21, 7249, 7458, 7459, 6188, 1265, 7491, 7407, 7413, 1112, 2]
 // Exports: default
 
-// Module 7419 (PhoneVerificationModal)
+// Module 7456 (PhoneVerificationModal)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import UserSettingsConfirmPasswordDefault from "UserSettingsConfirmPassword" /* 7413 */;
-import PhoneConstants from "PhoneConstants" /* 7420 */;
-import AddPhoneDefault from "AddPhone" /* 7421 */;
-import PhoneActionCreatorsDefault from "PhoneActionCreators" /* 7422 */;
-import VerifyPhoneDefault from "VerifyPhone" /* 7454 */;
+import UserSettingsConfirmPasswordDefault from "UserSettingsConfirmPassword" /* 7407 */;
+import PhoneConstants from "PhoneConstants" /* 7457 */;
+import AddPhoneDefault from "AddPhone" /* 7458 */;
+import PhoneActionCreatorsDefault from "PhoneActionCreators" /* 7459 */;
+import VerifyPhoneDefault from "VerifyPhone" /* 7491 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -153,7 +153,7 @@ export default function PhoneVerificationModal(onClose) {
               } else if (arg0 === 2) {
                 return { value, done: true };
               } else {
-                return { value: "HermesInternal", done: null };
+                return { value: "JSON", done: null };
               }
             } else {
               try {

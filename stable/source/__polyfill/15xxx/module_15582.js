@@ -1,13 +1,12 @@
 // Module ID: 15582
 // Function ID: 15583
-// Dependencies: []
+// Dependencies: [15570]
 
 // Module 15582
+import _mod15570 from "module_15570" /* 15570 */;
 
-export default (arg0) => {
-  try {
-    return String(arg0);
-  } catch (err) {
-    return "Object";
-  }
+
+export default (arg0, arg1) => {
+  const tmp = new _mod15570(arg0, arg1);
+  return tmp.patch;
 };

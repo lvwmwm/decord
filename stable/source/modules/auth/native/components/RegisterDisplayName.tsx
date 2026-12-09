@@ -1,20 +1,20 @@
-// Module ID: 17484
-// Function ID: 17485
+// Module ID: 17750
+// Function ID: 17751
 // Name: RegisterDisplayName
-// Dependencies: [5, 32, 19, 17, 16018, 17462, 17463, 21, 4913, 575, 1112, 7372, 1500, 17459, 17480, 17461, 1091, 17479, 15296, 16019, 7029, 7385, 7394, 7221, 5511, 7076, 2]
+// Dependencies: [5, 32, 19, 17, 16277, 17728, 17729, 21, 5101, 575, 1112, 7366, 1502, 17725, 17746, 17727, 1091, 17745, 15544, 16278, 7809, 7379, 7388, 7332, 5699, 7106, 2]
 // Exports: default
 
-// Module 17484 (RegisterDisplayName)
+// Module 17750 (RegisterDisplayName)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UniqueUsernamesStore from "UniqueUsernamesStore" /* 16018 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 17462 */;
-import RegistrationConstants from "RegistrationConstants" /* 17463 */;
+import UniqueUsernamesStore from "UniqueUsernamesStore" /* 16277 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 17728 */;
+import RegistrationConstants from "RegistrationConstants" /* 17729 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -123,7 +123,7 @@ export default function RegisterDisplayName() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -155,7 +155,7 @@ export default function RegisterDisplayName() {
               const obj4 = globalName(str[15]);
               const result = obj4.handleNextOrSubmitRegistration(globalName(str[16]).AuthStates.REGISTER_DISPLAY_NAME, globalName, closure_1_4);
               c3 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: null };
             }
           } else if (arg0 === 1) {
             c3 = 3;

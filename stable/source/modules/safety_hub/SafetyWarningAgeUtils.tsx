@@ -1,20 +1,20 @@
-// Module ID: 14356
-// Function ID: 14357
+// Module ID: 14616
+// Function ID: 14617
 // Name: SafetyWarningAgeUtils
-// Dependencies: [2168, 1112, 2]
+// Dependencies: [2170, 1112, 2]
 // Exports: formatSafetyWarningAge, getDaysAgo
 
-// Module 14356 (SafetyWarningAgeUtils)
+// Module 14616 (SafetyWarningAgeUtils)
 import intl3 from "intl" /* 1112 */;
-import _modDef2168 from "module_2168" /* 2168 */;
+import _modDef2170 from "module_2170" /* 2170 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/safety_hub/SafetyWarningAgeUtils.tsx");
 
 export function getDaysAgo(parsed) {
-  const diff = _modDef2168().diff;
-  _modDef2168();
-  const obj = _modDef2168;
+  const diff = _modDef2170().diff;
+  _modDef2170();
+  const obj = _modDef2170;
   return diff(obj.unix(parsed), "days");
 }
 export function formatSafetyWarningAge(daysAgo, isSafetyWarningAgeTextEnabled) {

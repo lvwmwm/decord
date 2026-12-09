@@ -1,13 +1,13 @@
-// Module ID: 15765
-// Function ID: 15766
+// Module ID: 16019
+// Function ID: 16020
 // Name: isLeftBuilderPreviewFrame
-// Dependencies: [14746, 6943, 6632, 2]
+// Dependencies: [14807, 7735, 7003, 2]
 // Exports: default
 
-// Module 15765 (isLeftBuilderPreviewFrame)
-import isConjureApplicationDefault from "isConjureApplication" /* 6632 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 6943 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 14746 */;
+// Module 16019 (isLeftBuilderPreviewFrame)
+import isConjureApplicationDefault from "isConjureApplication" /* 7003 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7735 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 14807 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/conjure/background_frames/isLeftBuilderPreviewFrame.tsx");

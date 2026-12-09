@@ -1,15 +1,21 @@
 // Module ID: 15571
 // Function ID: 15572
-// Dependencies: [15550]
+// Dependencies: []
 
 // Module 15571
-import _mod15550 from "module_15550" /* 15550 */;
+let closure_0 = Object.freeze({ loose: true });
+let closure_1 = Object.freeze({});
 
-const tmp = _mod15550.navigator && _mod15550.navigator.userAgent;
-let str = "";
-if (tmp) {
-  const _String = String;
-  str = String(tmp);
-}
-
-export default str;
+export default (arg0) => {
+  let tmp2;
+  let tmp = arg0;
+  if (tmp) {
+    if (typeof tmp !== "object") {
+      tmp = closure_0;
+    }
+    tmp2 = tmp;
+  } else {
+    tmp2 = closure_1;
+  }
+  return tmp2;
+};

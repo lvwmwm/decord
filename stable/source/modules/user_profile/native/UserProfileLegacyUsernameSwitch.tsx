@@ -1,13 +1,13 @@
-// Module ID: 15920
-// Function ID: 15921
+// Module ID: 16194
+// Function ID: 16195
 // Name: UserProfileLegacyUsernameSwitch
-// Dependencies: [19, 21, 4738, 15881, 1112, 7402, 8909, 2]
+// Dependencies: [19, 21, 4926, 16155, 1112, 7396, 12014, 2]
 // Exports: default
 
-// Module 15920 (UserProfileLegacyUsernameSwitch)
+// Module 16194 (UserProfileLegacyUsernameSwitch)
 import Fragment from "Fragment" /* 21 */;
-import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7402 */;
-import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8909 */;
+import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7396 */;
+import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 12014 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -21,7 +21,7 @@ export default function UserProfileLegacyUsernameSwitch(pendingLegacyUsernameDis
   pendingLegacyUsernameDisabled = pendingLegacyUsernameDisabled.pendingLegacyUsernameDisabled;
   let setting;
   const legacyUsername = pendingLegacyUsernameDisabled.legacyUsername;
-  const LegacyUsernameDisabled = setting(4738).LegacyUsernameDisabled;
+  const LegacyUsernameDisabled = setting(4926).LegacyUsernameDisabled;
   setting = LegacyUsernameDisabled.useSetting();
   let tmp4 = setting;
   if (undefined !== pendingLegacyUsernameDisabled) {
@@ -43,7 +43,7 @@ export default function UserProfileLegacyUsernameSwitch(pendingLegacyUsernameDis
       }
     }
   };
-  const UserProfileEditFormSwitch = tmp(15881).UserProfileEditFormSwitch;
+  const UserProfileEditFormSwitch = tmp(16155).UserProfileEditFormSwitch;
   intl = tmp(1112).intl;
   const intl2 = tmp(1112).intl;
   const tmp5 = jsx;

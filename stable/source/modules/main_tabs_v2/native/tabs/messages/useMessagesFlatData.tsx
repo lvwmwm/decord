@@ -1,12 +1,12 @@
-// Module ID: 17592
-// Function ID: 17593
+// Module ID: 17858
+// Function ID: 17859
 // Name: useMessagesFlatData
-// Dependencies: [19, 17578, 17593, 17630, 17631, 2]
+// Dependencies: [19, 17844, 17859, 17896, 17897, 2]
 // Exports: default
 
-// Module 17592 (useMessagesFlatData)
-import useMessagesData from "useMessagesData" /* 17578 */;
-import MessagesItemHappeningNow from "MessagesItemHappeningNow" /* 17593 */;
+// Module 17858 (useMessagesFlatData)
+import useMessagesData from "useMessagesData" /* 17844 */;
+import MessagesItemHappeningNow from "MessagesItemHappeningNow" /* 17859 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -30,7 +30,7 @@ export default function useMessagesFlatData(channels, listItemHeight) {
     } else {
       listHeaderHeight = 0;
       if (tmp === useMessagesData.MessagesDataHeader.EmptyState) {
-        listHeaderHeight = tmp2(17630).MESSAGES_ITEM_EMPTY_STATE_HEIGHT;
+        listHeaderHeight = tmp2(17896).MESSAGES_ITEM_EMPTY_STATE_HEIGHT;
       }
     }
     const listData = [];
@@ -64,7 +64,7 @@ export default function useMessagesFlatData(channels, listItemHeight) {
     const tmp16 = sections;
     if (sections[useMessagesData.MessagesDataSections.Separator] > 0) {
       listData.push({ kind: "separator" });
-      sum2 = tmp12 + tmp17(17631).MESSAGES_ITEM_SEPERATOR_HEIGHT;
+      sum2 = tmp12 + tmp17(17897).MESSAGES_ITEM_SEPERATOR_HEIGHT;
     }
     const tmp21 = tmp16[useMessagesData.MessagesDataSections.SuggestedFriends];
     let friendsHeaderOffset;

@@ -1,17 +1,17 @@
-// Module ID: 12058
-// Function ID: 12059
+// Module ID: 12160
+// Function ID: 12161
 // Name: useInvitableGameOrganizations
-// Dependencies: [5, 12059, 1071, 504, 1088, 12060, 12061, 12055, 2]
+// Dependencies: [5, 12161, 1071, 504, 1088, 12162, 12163, 12157, 2]
 // Exports: default
 
-// Module 12058 (useInvitableGameOrganizations)
+// Module 12160 (useInvitableGameOrganizations)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import useCanInviteGuildIdsDefault from "useCanInviteGuildIds" /* 12055 */;
-import isRetryableFetchErrorDefault from "isRetryableFetchError" /* 12060 */;
-import GameOrganizationInviteActionCreatorsDefault from "GameOrganizationInviteActionCreators" /* 12061 */;
+import useCanInviteGuildIdsDefault from "useCanInviteGuildIds" /* 12157 */;
+import isRetryableFetchErrorDefault from "isRetryableFetchError" /* 12162 */;
+import GameOrganizationInviteActionCreatorsDefault from "GameOrganizationInviteActionCreators" /* 12163 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import InvitableGameOrganizationStore from "InvitableGameOrganizationStore" /* 12059 */;
+import InvitableGameOrganizationStore from "InvitableGameOrganizationStore" /* 12161 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
 
@@ -46,7 +46,7 @@ let closure_2 = _asyncToGenerator(async (arg0, value) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "HermesInternal", done: null };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -75,7 +75,7 @@ let closure_2 = _asyncToGenerator(async (arg0, value) => {
         return obj;
       } else {
         c1 = 3;
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } catch (tmp7) {
       c1 = 3;

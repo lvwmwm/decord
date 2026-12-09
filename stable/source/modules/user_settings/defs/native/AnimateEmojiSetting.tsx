@@ -1,13 +1,13 @@
-// Module ID: 16839
-// Function ID: 16840
+// Module ID: 17106
+// Function ID: 17107
 // Name: AnimateEmojiSetting
-// Dependencies: [8712, 11942, 1112, 4738, 2]
+// Dependencies: [9614, 12030, 1112, 4926, 2]
 
-// Module 16839 (AnimateEmojiSetting)
+// Module 17106 (AnimateEmojiSetting)
 import intl2 from "intl" /* 1112 */;
-import UserSettings from "UserSettings" /* 4738 */;
-import SettingsConstants from "SettingsConstants" /* 8712 */;
-import SettingBuilders from "SettingBuilders" /* 11942 */;
+import UserSettings from "UserSettings" /* 4926 */;
+import SettingsConstants from "SettingsConstants" /* 9614 */;
+import SettingBuilders from "SettingBuilders" /* 12030 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

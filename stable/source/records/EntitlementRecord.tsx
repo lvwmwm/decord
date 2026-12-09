@@ -1,14 +1,14 @@
-// Module ID: 2165
-// Function ID: 2166
+// Module ID: 2167
+// Function ID: 2168
 // Name: EntitlementRecord
-// Dependencies: [1406, 2166, 1405, 2172, 2173, 15300, 2]
+// Dependencies: [1408, 2168, 1407, 2174, 2175, 15548, 2]
 
-// Module 2165 (EntitlementRecord)
-import PremiumUtilsDefault from "PremiumUtils" /* 2173 */;
-import EntitlementTenantFulfillmentStatus from "EntitlementTenantFulfillmentStatus" /* 15300 */;
-import Record from "Record" /* 1406 */;
-import SKURecord from "SKURecord" /* 2166 */;
-import UserRecord from "UserRecord" /* 1405 */;
+// Module 2167 (EntitlementRecord)
+import PremiumUtilsDefault from "PremiumUtils" /* 2175 */;
+import EntitlementTenantFulfillmentStatus from "EntitlementTenantFulfillmentStatus" /* 15548 */;
+import Record from "Record" /* 1408 */;
+import SKURecord from "SKURecord" /* 2168 */;
+import UserRecord from "UserRecord" /* 1407 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

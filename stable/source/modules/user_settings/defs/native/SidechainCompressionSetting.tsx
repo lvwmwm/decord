@@ -1,16 +1,16 @@
-// Module ID: 16675
-// Function ID: 16676
+// Module ID: 16942
+// Function ID: 16943
 // Name: SidechainCompressionSetting
-// Dependencies: [2131, 8712, 5658, 504, 11942, 1112, 5809, 2]
+// Dependencies: [2133, 9614, 5913, 504, 12030, 1112, 6054, 2]
 
-// Module 16675 (SidechainCompressionSetting)
+// Module 16942 (SidechainCompressionSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1112 */;
-import Constants from "Constants" /* 5658 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5809 */;
-import SettingsConstants from "SettingsConstants" /* 8712 */;
-import MediaEngineStore from "MediaEngineStore" /* 2131 */;
-import SettingBuilders from "SettingBuilders" /* 11942 */;
+import Constants from "Constants" /* 5913 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 6054 */;
+import SettingsConstants from "SettingsConstants" /* 9614 */;
+import MediaEngineStore from "MediaEngineStore" /* 2133 */;
+import SettingBuilders from "SettingBuilders" /* 12030 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

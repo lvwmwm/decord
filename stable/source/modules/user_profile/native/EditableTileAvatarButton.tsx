@@ -1,23 +1,23 @@
-// Module ID: 15964
-// Function ID: 15965
+// Module ID: 16233
+// Function ID: 16234
 // Name: EditableTileAvatarButton
-// Dependencies: [19, 4914, 8132, 21, 504, 4738, 8912, 1186, 1412, 15963, 1112, 15952, 15958, 2]
+// Dependencies: [19, 5102, 6434, 21, 504, 4926, 9561, 1187, 1414, 16232, 1112, 16224, 16119, 2]
 // Exports: TryItOutEditableTileAvatarButton
 
-// Module 15964 (EditableTileAvatarButton)
+// Module 16233 (EditableTileAvatarButton)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1112 */;
-import native from "native" /* 1186 */;
-import AvatarUtils from "AvatarUtils" /* 1412 */;
-import UserSettings from "UserSettings" /* 4738 */;
-import RecentAvatarUtils from "RecentAvatarUtils" /* 8912 */;
-import UserProfileEditingAccessibilityUtils from "UserProfileEditingAccessibilityUtils" /* 15952 */;
-import SpinAnimationDefault from "SpinAnimation" /* 15958 */;
-import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 15963 */;
+import native from "native" /* 1187 */;
+import AvatarUtils from "AvatarUtils" /* 1414 */;
+import UserSettings from "UserSettings" /* 4926 */;
+import RecentAvatarUtils from "RecentAvatarUtils" /* 9561 */;
+import SpinAnimationDefault from "SpinAnimation" /* 16119 */;
+import UserProfileEditingAccessibilityUtils from "UserProfileEditingAccessibilityUtils" /* 16224 */;
+import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16232 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 4914 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8132 */;
+import AccessibilityStore from "AccessibilityStore" /* 5102 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 6434 */;
 import size from "module_2" /* 2 */;
 
 class EditableTileAvatarButtonBase {
@@ -41,7 +41,7 @@ class EditableTileAvatarButtonBase {
     const obj2 = { userId: user.id, image: avatarChange };
     const tmpResult = RecentAvatarUtils;
     const pendingAvatarSrc = tmpResult.getPendingAvatarSrc(obj2);
-    const AVATAR_SIZE_MAP = tmp(1186).AVATAR_SIZE_MAP;
+    const AVATAR_SIZE_MAP = tmp(1187).AVATAR_SIZE_MAP;
     if (null === avatarChange) {
       const tmpResult4 = AvatarUtils;
       defaultAvatarURL = tmpResult4.getDefaultAvatarURL(user.id, user.discriminator);
@@ -59,7 +59,7 @@ class EditableTileAvatarButtonBase {
       tmp4 = enableSpinAnimation;
     }
     ({ source: tmpResult6.makeSource(defaultAvatarURL), size: native.AvatarSizes.XLARGE_72 });
-    const Avatar = tmp(1186).Avatar;
+    const Avatar = tmp(1187).Avatar;
     tmpResult6 = AvatarUtils;
     return <tmp9 accessibilityLabel={intl.string(intl2.t.lqaIxI)} accessibilityValue={tmpResult5.getAvatarAccessibleValue(avatarChange, user.avatar)} onPress={onPress}>{null}</tmp9>;
   }

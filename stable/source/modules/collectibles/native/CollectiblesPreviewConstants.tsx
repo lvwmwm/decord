@@ -1,9 +1,9 @@
-// Module ID: 9010
-// Function ID: 9011
+// Module ID: 9526
+// Function ID: 9527
 // Name: CollectiblesPreviewConstants
 // Dependencies: [2]
 
-// Module 9010 (CollectiblesPreviewConstants)
+// Module 9526 (CollectiblesPreviewConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/native/CollectiblesPreviewConstants.tsx");

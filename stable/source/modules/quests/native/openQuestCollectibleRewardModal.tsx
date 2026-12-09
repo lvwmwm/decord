@@ -1,22 +1,22 @@
-// Module ID: 13770
-// Function ID: 13771
+// Module ID: 13916
+// Function ID: 13917
 // Name: openQuestCollectibleRewardModal
-// Dependencies: [1386, 6558, 21, 4913, 575, 504, 9977, 9958, 5504, 1112, 8412, 9410, 2]
+// Dependencies: [1388, 6929, 21, 5101, 575, 504, 9968, 9952, 5692, 1112, 8440, 9469, 2]
 // Exports: openQuestCollectibleRewardModal
 
-// Module 13770 (openQuestCollectibleRewardModal)
+// Module 13916 (openQuestCollectibleRewardModal)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import QuestConstants from "QuestConstants" /* 6558 */;
-import getQuestLogger from "getQuestLogger" /* 8412 */;
-import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 9410 */;
-import hooks_QuestHooks from "hooks/QuestHooks" /* 9958 */;
-import QuestRewardUtils from "QuestRewardUtils" /* 9977 */;
-import UserStore from "UserStore" /* 1386 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import QuestConstants from "QuestConstants" /* 6929 */;
+import getQuestLogger from "getQuestLogger" /* 8440 */;
+import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 9469 */;
+import hooks_QuestHooks from "hooks/QuestHooks" /* 9952 */;
+import QuestRewardUtils from "QuestRewardUtils" /* 9968 */;
+import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

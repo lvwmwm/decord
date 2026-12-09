@@ -1,43 +1,47 @@
 // Module ID: 5338
 // Function ID: 5339
-// Dependencies: [19, 21, 5150, 1653, 5146, 5156]
-// Exports: default
+// Dependencies: [5339, 5341, 5343, 5348, 5349, 5358, 5359, 5513, 5514, 5517, 5518, 5519, 5520, 5521, 5522, 5523, 5524]
 
 // Module 5338
-import react2 from "react" /* 19 */;
-import Fragment from "Fragment" /* 21 */;
-import _mod1653 from "module_1653" /* 1653 */;
-import GESTURE_SOURCE from "GESTURE_SOURCE" /* 5146 */;
-import _mod5150 from "module_5150" /* 5150 */;
-import BottomSheetContext from "BottomSheetContext" /* 5156 */;
+import react from "react" /* 5339 */;
+import react2 from "react" /* 5341 */;
+import react3 from "react" /* 5343 */;
+import react4 from "react" /* 5348 */;
+import _mod5349 from "module_5349" /* 5349 */;
+import _mod5358 from "module_5358" /* 5358 */;
+import useScrollHandler from "useScrollHandler" /* 5359 */;
+import useGestureHandler from "useGestureHandler" /* 5513 */;
+import useGestureEventsHandlersDefault from "useGestureEventsHandlersDefault" /* 5514 */;
+import react5 from "react" /* 5517 */;
+import useKeyboard from "useKeyboard" /* 5518 */;
+import react6 from "react" /* 5519 */;
+import _mod5520 from "module_5520" /* 5520 */;
+import useAnimatedSnapPoints from "useAnimatedSnapPoints" /* 5521 */;
+import react7 from "react" /* 5522 */;
+import react8 from "react" /* 5523 */;
+import useBottomSheetContentContainerStyle from "useBottomSheetContentContainerStyle" /* 5524 */;
 
-const useMemo = react2.useMemo;
-const jsx = Fragment.jsx;
+const useScrollHandler_export = useScrollHandler.useScrollHandler;
+const useGestureHandler_export = useGestureHandler.useGestureHandler;
+const useGestureEventsHandlersDefault_export = useGestureEventsHandlersDefault.useGestureEventsHandlersDefault;
+const useKeyboard_export = useKeyboard.useKeyboard;
+const useAnimatedSnapPoints_export = useAnimatedSnapPoints.useAnimatedSnapPoints;
+const useBottomSheetContentContainerStyle_export = useBottomSheetContentContainerStyle.useBottomSheetContentContainerStyle;
 
-export default function _default(gestureEventsHandlersHook) {
-  let animatedContentGestureState;
-  let animatedHandleGestureState;
-  let handleOnChange;
-  let handleOnEnd;
-  let handleOnFinalize;
-  let handleOnStart;
-  let useGestureEventsHandlersDefault = gestureEventsHandlersHook.gestureEventsHandlersHook;
-  if (useGestureEventsHandlersDefault === undefined) {
-    useGestureEventsHandlersDefault = _mod5150.useGestureEventsHandlersDefault;
-  }
-  const children = gestureEventsHandlersHook.children;
-  const obj = _mod1653;
-  const sharedValue = obj.useSharedValue(GESTURE_SOURCE.GESTURE_SOURCE.UNDETERMINED);
-  const obj2 = _mod5150;
-  const bottomSheetInternal = obj2.useBottomSheetInternal();
-  ({ animatedHandleGestureState, animatedContentGestureState } = bottomSheetInternal);
-  ({ handleOnStart, handleOnChange, handleOnEnd, handleOnFinalize } = useGestureEventsHandlersDefault());
-  useGestureEventsHandlersDefault();
-  const obj3 = _mod5150;
-  const gestureHandler = obj3.useGestureHandler(GESTURE_SOURCE.GESTURE_SOURCE.CONTENT, animatedContentGestureState, sharedValue, handleOnStart, handleOnChange, handleOnEnd, handleOnFinalize);
-  const obj4 = _mod5150;
-  const gestureHandler1 = obj4.useGestureHandler(GESTURE_SOURCE.GESTURE_SOURCE.HANDLE, animatedHandleGestureState, sharedValue, handleOnStart, handleOnChange, handleOnEnd, handleOnFinalize);
-  const items = [gestureHandler, gestureHandler1, sharedValue];
-  const value = useMemo(() => ({ contentPanGestureHandler: gestureHandler, handlePanGestureHandler: gestureHandler1, animatedGestureSource: sharedValue }), items);
-  return jsx(BottomSheetContext.BottomSheetGestureHandlersContext.Provider, { value, children });
-};
+export const useBottomSheet = react.useBottomSheet;
+export const useBottomSheetInternal = react2.useBottomSheetInternal;
+export const useBottomSheetModal = react3.useBottomSheetModal;
+export const useBottomSheetModalInternal = react4.useBottomSheetModalInternal;
+export const useScrollable = _mod5349.useScrollable;
+export const useScrollableSetter = _mod5358.useScrollableSetter;
+export { useScrollHandler_export as useScrollHandler };
+export { useGestureHandler_export as useGestureHandler };
+export { useGestureEventsHandlersDefault_export as useGestureEventsHandlersDefault };
+export const useBottomSheetGestureHandlers = react5.useBottomSheetGestureHandlers;
+export { useKeyboard_export as useKeyboard };
+export const useStableCallback = react6.useStableCallback;
+export const usePropsValidator = _mod5520.usePropsValidator;
+export { useAnimatedSnapPoints_export as useAnimatedSnapPoints };
+export const useReactiveSharedValue = react7.useReactiveSharedValue;
+export const useBoundingClientRect = react8.useBoundingClientRect;
+export { useBottomSheetContentContainerStyle_export as useBottomSheetContentContainerStyle };

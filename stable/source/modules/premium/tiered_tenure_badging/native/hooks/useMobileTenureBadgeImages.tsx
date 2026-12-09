@@ -1,55 +1,55 @@
-// Module ID: 13968
-// Function ID: 13969
+// Module ID: 9884
+// Function ID: 9885
 // Name: useMobileTenureBadgeImages
-// Dependencies: [1388, 13969, 13970, 13971, 13972, 13973, 13974, 13975, 13976, 13977, 13978, 13979, 13980, 13981, 13982, 13983, 13984, 13985, 13986, 13987, 13988, 13989, 13990, 13991, 13992, 2]
+// Dependencies: [1390, 9885, 9886, 9887, 9888, 9889, 9890, 9891, 9892, 9893, 9894, 9895, 9896, 9897, 9898, 9899, 9900, 9901, 9902, 9903, 9904, 9905, 9906, 9907, 9908, 2]
 // Exports: getMobileTenureBadgeImages, useMobileTenureBadgeImages
 
-// Module 13968 (useMobileTenureBadgeImages)
-import PremiumConstants from "PremiumConstants" /* 1388 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13969 */;
-import _modDef13970 from "module_13970" /* 13970 */;
-import _modDef13971 from "module_13971" /* 13971 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 13972 */;
-import _modDef13973 from "module_13973" /* 13973 */;
-import _modDef13974 from "module_13974" /* 13974 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 13975 */;
-import _modDef13976 from "module_13976" /* 13976 */;
-import _modDef13977 from "module_13977" /* 13977 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 13978 */;
-import _modDef13979 from "module_13979" /* 13979 */;
-import _modDef13980 from "module_13980" /* 13980 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 13981 */;
-import _modDef13982 from "module_13982" /* 13982 */;
-import _modDef13983 from "module_13983" /* 13983 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 13984 */;
-import _modDef13985 from "module_13985" /* 13985 */;
-import _modDef13986 from "module_13986" /* 13986 */;
-import AssetRegistryDefault7 from "AssetRegistry" /* 13987 */;
-import _modDef13988 from "module_13988" /* 13988 */;
-import _modDef13989 from "module_13989" /* 13989 */;
-import AssetRegistryDefault8 from "AssetRegistry" /* 13990 */;
-import _modDef13991 from "module_13991" /* 13991 */;
-import _modDef13992 from "module_13992" /* 13992 */;
+// Module 9884 (useMobileTenureBadgeImages)
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9885 */;
+import _modDef9886 from "module_9886" /* 9886 */;
+import _modDef9887 from "module_9887" /* 9887 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 9888 */;
+import _modDef9889 from "module_9889" /* 9889 */;
+import _modDef9890 from "module_9890" /* 9890 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 9891 */;
+import _modDef9892 from "module_9892" /* 9892 */;
+import _modDef9893 from "module_9893" /* 9893 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 9894 */;
+import _modDef9895 from "module_9895" /* 9895 */;
+import _modDef9896 from "module_9896" /* 9896 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 9897 */;
+import _modDef9898 from "module_9898" /* 9898 */;
+import _modDef9899 from "module_9899" /* 9899 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 9900 */;
+import _modDef9901 from "module_9901" /* 9901 */;
+import _modDef9902 from "module_9902" /* 9902 */;
+import AssetRegistryDefault7 from "AssetRegistry" /* 9903 */;
+import _modDef9904 from "module_9904" /* 9904 */;
+import _modDef9905 from "module_9905" /* 9905 */;
+import AssetRegistryDefault8 from "AssetRegistry" /* 9906 */;
+import _modDef9907 from "module_9907" /* 9907 */;
+import _modDef9908 from "module_9908" /* 9908 */;
 import size from "module_2" /* 2 */;
 
 const TieredTenureBadge = PremiumConstants.TieredTenureBadge;
 const obj = {};
-obj[TieredTenureBadge.PREMIUM_TENURE_1_MONTH] = { small: AssetRegistryDefault, medium: _modDef13970, large: _modDef13971 };
-({ small: AssetRegistryDefault, medium: _modDef13970, large: _modDef13971 });
-obj[TieredTenureBadge.PREMIUM_TENURE_3_MONTH] = { small: AssetRegistryDefault2, medium: _modDef13973, large: _modDef13974 };
-({ small: AssetRegistryDefault2, medium: _modDef13973, large: _modDef13974 });
-obj[TieredTenureBadge.PREMIUM_TENURE_6_MONTH] = { small: AssetRegistryDefault3, medium: _modDef13976, large: _modDef13977 };
-({ small: AssetRegistryDefault3, medium: _modDef13976, large: _modDef13977 });
-obj[TieredTenureBadge.PREMIUM_TENURE_12_MONTH] = { small: AssetRegistryDefault4, medium: _modDef13979, large: _modDef13980 };
-({ small: AssetRegistryDefault4, medium: _modDef13979, large: _modDef13980 });
-obj[TieredTenureBadge.PREMIUM_TENURE_24_MONTH] = { small: AssetRegistryDefault5, medium: _modDef13982, large: _modDef13983 };
-({ small: AssetRegistryDefault5, medium: _modDef13982, large: _modDef13983 });
-obj[TieredTenureBadge.PREMIUM_TENURE_36_MONTH] = { small: AssetRegistryDefault6, medium: _modDef13985, large: _modDef13986 };
-({ small: AssetRegistryDefault6, medium: _modDef13985, large: _modDef13986 });
-obj[TieredTenureBadge.PREMIUM_TENURE_60_MONTH] = { small: AssetRegistryDefault7, medium: _modDef13988, large: _modDef13989 };
-({ small: AssetRegistryDefault7, medium: _modDef13988, large: _modDef13989 });
-obj[TieredTenureBadge.PREMIUM_TENURE_72_MONTH] = { small: AssetRegistryDefault8, medium: _modDef13991, large: _modDef13992 };
-({ small: AssetRegistryDefault8, medium: _modDef13991, large: _modDef13992 });
+obj[TieredTenureBadge.PREMIUM_TENURE_1_MONTH] = { small: AssetRegistryDefault, medium: _modDef9886, large: _modDef9887 };
+({ small: AssetRegistryDefault, medium: _modDef9886, large: _modDef9887 });
+obj[TieredTenureBadge.PREMIUM_TENURE_3_MONTH] = { small: AssetRegistryDefault2, medium: _modDef9889, large: _modDef9890 };
+({ small: AssetRegistryDefault2, medium: _modDef9889, large: _modDef9890 });
+obj[TieredTenureBadge.PREMIUM_TENURE_6_MONTH] = { small: AssetRegistryDefault3, medium: _modDef9892, large: _modDef9893 };
+({ small: AssetRegistryDefault3, medium: _modDef9892, large: _modDef9893 });
+obj[TieredTenureBadge.PREMIUM_TENURE_12_MONTH] = { small: AssetRegistryDefault4, medium: _modDef9895, large: _modDef9896 };
+({ small: AssetRegistryDefault4, medium: _modDef9895, large: _modDef9896 });
+obj[TieredTenureBadge.PREMIUM_TENURE_24_MONTH] = { small: AssetRegistryDefault5, medium: _modDef9898, large: _modDef9899 };
+({ small: AssetRegistryDefault5, medium: _modDef9898, large: _modDef9899 });
+obj[TieredTenureBadge.PREMIUM_TENURE_36_MONTH] = { small: AssetRegistryDefault6, medium: _modDef9901, large: _modDef9902 };
+({ small: AssetRegistryDefault6, medium: _modDef9901, large: _modDef9902 });
+obj[TieredTenureBadge.PREMIUM_TENURE_60_MONTH] = { small: AssetRegistryDefault7, medium: _modDef9904, large: _modDef9905 };
+({ small: AssetRegistryDefault7, medium: _modDef9904, large: _modDef9905 });
+obj[TieredTenureBadge.PREMIUM_TENURE_72_MONTH] = { small: AssetRegistryDefault8, medium: _modDef9907, large: _modDef9908 };
+({ small: AssetRegistryDefault8, medium: _modDef9907, large: _modDef9908 });
 const result = size.fileFinishedImporting("modules/premium/tiered_tenure_badging/native/hooks/useMobileTenureBadgeImages.tsx");
 
 export function useMobileTenureBadgeImages(id) {

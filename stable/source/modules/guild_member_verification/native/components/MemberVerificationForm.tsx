@@ -1,19 +1,19 @@
-// Module ID: 7331
-// Function ID: 7332
+// Module ID: 7120
+// Function ID: 7121
 // Name: MemberVerificationForm
-// Dependencies: [5, 32, 19, 17, 7309, 1071, 21, 4913, 5595, 1112, 7311, 5492, 4949, 504, 6885, 7288, 7332, 7251, 5511, 2]
+// Dependencies: [5, 32, 19, 17, 7093, 1071, 21, 5101, 5783, 1112, 7095, 5680, 5137, 504, 7121, 7069, 7122, 7362, 5699, 2]
 // Exports: default
 
-// Module 7331 (MemberVerificationForm)
+// Module 7120 (MemberVerificationForm)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 4949 */;
-import MemberVerificationFormStore2 from "MemberVerificationFormStore" /* 7309 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5137 */;
+import MemberVerificationFormStore2 from "MemberVerificationFormStore" /* 7093 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 4913 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -72,7 +72,7 @@ export default function MemberVerificationForm(guild) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         let c4;
@@ -98,7 +98,7 @@ export default function MemberVerificationForm(guild) {
                 if (tmp33) {
                   showIncompleteToast();
                   c6 = 3;
-                  return { value: "HermesInternal", done: null };
+                  return { value: "JSON", done: null };
                 } else {
                   _undefined2(null);
                   _undefined(true);
@@ -171,7 +171,7 @@ export default function MemberVerificationForm(guild) {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         } catch (tmp49) {
           body = tmp49;
           if (0 === c4) {

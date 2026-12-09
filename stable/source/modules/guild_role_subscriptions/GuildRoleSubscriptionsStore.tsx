@@ -1,14 +1,14 @@
-// Module ID: 4838
-// Function ID: 4839
+// Module ID: 5026
+// Function ID: 5027
 // Name: GuildRoleSubscriptionsStore
-// Dependencies: [4839, 4840, 504, 38, 572, 2]
+// Dependencies: [5027, 5028, 504, 38, 572, 2]
 
-// Module 4838 (GuildRoleSubscriptionsStore)
+// Module 5026 (GuildRoleSubscriptionsStore)
 import _modDef38 from "module_38" /* 38 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import CreatorMonetizationReviewConstants from "CreatorMonetizationReviewConstants" /* 4839 */;
-import SecondaryIndexMap from "SecondaryIndexMap" /* 4840 */;
+import CreatorMonetizationReviewConstants from "CreatorMonetizationReviewConstants" /* 5027 */;
+import SecondaryIndexMap from "SecondaryIndexMap" /* 5028 */;
 import size from "module_2" /* 2 */;
 
 let closure_10, closure_11, closure_12, closure_7, closure_9;
@@ -19,10 +19,10 @@ function makeGroupListingIndexSubscriptionListingTag(arg0) {
 function getSubscriptionGroupListingsForGuild(arg0) {
   return secondaryIndexMap.values("guild:" + arg0);
 }
-function saveGroupListing(groupListing) {
-  const result = secondaryIndexMap.set(groupListing.id, groupListing);
-  const result1 = map.set(groupListing.guild_id, groupListing.application_id);
-  let prop = groupListing.subscription_listings;
+function saveGroupListing(id) {
+  const result = secondaryIndexMap.set(id.id, id);
+  const result1 = map.set(id.guild_id, id.application_id);
+  let prop = id.subscription_listings;
   if (prop == null) {
     prop = [];
   }
@@ -82,13 +82,13 @@ class GuildRoleSubscriptionsStore extends Store {
   getSubscriptionGroupListingsForGuild(arg0) {
     return secondaryIndexMap.values("guild:" + arg0);
   }
-  getSubscriptionGroupListingForSubscriptionListing(id) {
-    const values = secondaryIndexMap.values("subscription_listing:" + id);
+  getSubscriptionGroupListingForSubscriptionListing(arg0) {
+    const values = secondaryIndexMap.values("subscription_listing:" + arg0);
     _modDef38(values.length <= 1, "Found multiple group listings for listing");
     return values[0];
   }
-  getSubscriptionListing(editStateId) {
-    return secondaryIndexMap1.get(editStateId);
+  getSubscriptionListing(arg0) {
+    return secondaryIndexMap1.get(arg0);
   }
   getSubscriptionListingsForGuild(arg0) {
     let values;

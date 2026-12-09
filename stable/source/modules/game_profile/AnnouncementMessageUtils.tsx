@@ -1,14 +1,14 @@
-// Module ID: 9884
-// Function ID: 9885
+// Module ID: 14262
+// Function ID: 14263
 // Name: AnnouncementMessageUtils
-// Dependencies: [4856, 2117, 5975, 5953, 1089, 9885, 5966, 9886, 1112, 1447, 1379, 2]
+// Dependencies: [5044, 2119, 6460, 6461, 1089, 12264, 6451, 12302, 1112, 1449, 1381, 2]
 // Exports: getAnnouncementMediaURL, getPollExpiryLabel, getPosterUrl, toAnnouncementMessages
 
-// Module 9884 (AnnouncementMessageUtils)
-import URLUtilsDefault from "URLUtils" /* 1379 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1447 */;
-import MessageRecord from "MessageRecord" /* 4856 */;
-import useFormattedExpirationLabel from "useFormattedExpirationLabel" /* 9886 */;
+// Module 14262 (AnnouncementMessageUtils)
+import URLUtilsDefault from "URLUtils" /* 1381 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1449 */;
+import MessageRecord from "MessageRecord" /* 5044 */;
+import useFormattedExpirationLabel from "useFormattedExpirationLabel" /* 12302 */;
 import size from "module_2" /* 2 */;
 
 let reactions;
@@ -29,6 +29,7 @@ export function toAnnouncementMessages(messages) {
     let found5;
     let found6;
     let joined;
+    let mapped1;
     let obj11;
     let obj13;
     let obj3;
@@ -183,11 +184,19 @@ export function toAnnouncementMessages(messages) {
             tmp35 = tmp37;
           }
         }
-        return { id: tmp2Result.id, media: result, title, body, content: joined, timestamp: reactions.timestamp, reactionCount: num5, embedSource: tmp35, poll: tmp2Result.poll };
+        const obj7 = { id: tmp2Result.id, media: result, title, body, content: joined, timestamp: reactions.timestamp, reactionCount: num5, embedSource: tmp35, attachmentFilenames: mapped1, poll: tmp2Result.poll };
+        mapped1 = undefined;
+        if (null == result) {
+          if (0 === joined.trim().length) {
+            const attachments = tmp2Result.attachments;
+            mapped1 = attachments.map((filename) => filename.filename);
+          }
+        }
+        return obj7;
       }
     }
-    const attachments = tmp2Result.attachments;
-    const found2 = attachments.find((content_type) => {
+    const attachments1 = tmp2Result.attachments;
+    const found2 = attachments1.find((content_type) => {
       const obj = found4(found6[3]);
       return obj.isImageContentType(content_type.content_type);
     });
@@ -195,8 +204,8 @@ export function toAnnouncementMessages(messages) {
       const tmp3Result8 = found4(found6[2]);
       result = tmp3Result8.messageAttachmentToMediaItem(found2, tmp2Result);
     } else {
-      const attachments1 = tmp2Result.attachments;
-      const found3 = attachments1.find((content_type) => {
+      const attachments2 = tmp2Result.attachments;
+      const found3 = attachments2.find((content_type) => {
         const obj = found4(found6[3]);
         return obj.isVideoContentType(content_type.content_type);
       });

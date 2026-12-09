@@ -1,21 +1,21 @@
-// Module ID: 18761
-// Function ID: 18762
+// Module ID: 19049
+// Function ID: 19050
 // Name: GuildVoiceOrStageChannelRow
-// Dependencies: [19, 17, 4767, 8576, 21, 11135, 4969, 1112, 4913, 504, 18762, 6543, 6537, 18763, 18765, 13151, 2]
+// Dependencies: [19, 17, 4955, 9077, 21, 10703, 5157, 1112, 5101, 504, 19050, 6919, 6913, 19051, 19053, 13306, 2]
 
-// Module 18761 (GuildVoiceOrStageChannelRow)
+// Module 19049 (GuildVoiceOrStageChannelRow)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1112 */;
-import UserUtilsDefault from "UserUtils" /* 4969 */;
-import StageChannelParticipantStoreHooks from "StageChannelParticipantStoreHooks" /* 6543 */;
-import SearchConstants from "SearchConstants" /* 8576 */;
-import ChannelListLayout from "ChannelListLayout" /* 11135 */;
-import guild_channels_ChannelSubtitle from "guild_channels/ChannelSubtitle" /* 18762 */;
-import GuildChannelRowDefault from "GuildChannelRow" /* 18765 */;
+import UserUtilsDefault from "UserUtils" /* 5157 */;
+import StageChannelParticipantStoreHooks from "StageChannelParticipantStoreHooks" /* 6919 */;
+import SearchConstants from "SearchConstants" /* 9077 */;
+import ChannelListLayout from "ChannelListLayout" /* 10703 */;
+import guild_channels_ChannelSubtitle from "guild_channels/ChannelSubtitle" /* 19050 */;
+import GuildChannelRowDefault from "GuildChannelRow" /* 19053 */;
 import react from "react" /* 19 */;
-import StageInstanceStore from "StageInstanceStore" /* 4767 */;
-import createStyles from "createStyles" /* 4913 */;
+import StageInstanceStore from "StageInstanceStore" /* 4955 */;
+import createStyles from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 function GuildVoiceChannelSubtitle(channel) {

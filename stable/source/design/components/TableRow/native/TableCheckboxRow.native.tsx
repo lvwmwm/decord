@@ -1,16 +1,16 @@
-// Module ID: 7335
-// Function ID: 7336
+// Module ID: 7239
+// Function ID: 7240
 // Name: TableCheckboxRow
-// Dependencies: [19, 21, 1653, 4975, 7045, 7063, 7336, 2]
+// Dependencies: [19, 21, 1655, 5163, 6202, 6219, 7240, 2]
 // Exports: TableCheckboxRow
 
-// Module 7335 (TableCheckboxRow)
+// Module 7239 (TableCheckboxRow)
 import Fragment from "Fragment" /* 21 */;
-import _mod1653 from "module_1653" /* 1653 */;
-import react_native from "react-native" /* 4975 */;
-import TableRow2 from "TableRow" /* 7045 */;
-import TableRowBadge from "TableRowBadge" /* 7063 */;
-import FormCheckbox from "FormCheckbox" /* 7336 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import react_native from "react-native" /* 5163 */;
+import TableRow2 from "TableRow" /* 6202 */;
+import TableRowBadge from "TableRowBadge" /* 6219 */;
+import FormCheckbox from "FormCheckbox" /* 7240 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -30,9 +30,10 @@ export function TableCheckboxRow(checked) {
     disabled = false;
   }
   const onPress = checked.onPress;
+  let accessibilityLabel = checked.accessibilityLabel;
   const accessibilityHint = checked.accessibilityHint;
-  const merged = Object.assign(checked, Object.assign({ checked: 0, label: 0, subLabel: 0, badge: 0, disabled: 0, onPress: 0, accessibilityHint: 0 }));
-  const obj = _mod1653;
+  const merged = Object.assign(checked, Object.assign({ checked: 0, label: 0, subLabel: 0, badge: 0, disabled: 0, onPress: 0, accessibilityLabel: 0, accessibilityHint: 0 }));
+  const obj = _mod1655;
   const sharedValue = obj.useSharedValue(0);
   const items = [sharedValue];
   const items1 = [onPress, sharedValue, checked];
@@ -48,6 +49,9 @@ export function TableCheckboxRow(checked) {
   ({ accessibilityRole, accessibilityState } = checkboxA11yNative);
   const TableRow = TableRow2.TableRow;
   const merged1 = Object.assign(merged);
-  const obj4 = TableRowBadge;
-  return <TableRow arrow={false} label={label} subLabel={subLabel} badge={badge} disabled={disabled} accessibilityState={accessibilityState} accessible accessibilityRole={accessibilityRole} accessibilityLabel={obj4.getTableRowAccessibilityLabel(label, subLabel, badge)} accessibilityHint={accessibilityHint} onPressIn={callback} onPress={callback1} trailing={jsx(FormCheckbox.FormCheckbox, { checked })} />;
+  if (accessibilityLabel == null) {
+    const tmp2Result = TableRowBadge;
+    accessibilityLabel = tmp2Result.getTableRowAccessibilityLabel(label, subLabel, badge);
+  }
+  return <TableRow arrow={false} label={label} subLabel={subLabel} badge={badge} disabled={disabled} accessibilityState={accessibilityState} accessible accessibilityRole={accessibilityRole} accessibilityLabel={accessibilityLabel} accessibilityHint={accessibilityHint} onPressIn={callback} onPress={callback1} trailing={jsx(FormCheckbox.FormCheckbox, { checked })} />;
 }

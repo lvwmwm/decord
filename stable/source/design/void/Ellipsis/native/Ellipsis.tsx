@@ -1,18 +1,18 @@
-// Module ID: 15397
-// Function ID: 15398
+// Module ID: 15645
+// Function ID: 15646
 // Name: Ellipsis
-// Dependencies: [19, 17, 4914, 21, 4913, 575, 1653, 5123, 504, 2]
+// Dependencies: [19, 17, 5102, 21, 5101, 575, 1655, 5311, 504, 2]
 
-// Module 15397 (Ellipsis)
+// Module 15645 (Ellipsis)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1653 from "module_1653" /* 1653 */;
-import timing_timing from "timing/timing" /* 5123 */;
+import _mod1655 from "module_1655" /* 1655 */;
+import timing_timing from "timing/timing" /* 5311 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 4914 */;
-import createStyles from "createStyles" /* 4913 */;
+import AccessibilityStore from "AccessibilityStore" /* 5102 */;
+import createStyles from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, set2;
@@ -45,7 +45,7 @@ function AnimatedEllipsisDot(disableScale) {
     let tmp7;
     let tmp8;
     let tmp9;
-    const items = [closure_10, _mod1653.withRepeat, _mod1653.withSequence, _mod1653.withDelay, sequenceStartDelay, timing_timing.withTiming, delay, 350, sequenceEndDelay];
+    const items = [closure_10, _mod1655.withRepeat, _mod1655.withSequence, _mod1655.withDelay, sequenceStartDelay, timing_timing.withTiming, delay, 350, sequenceEndDelay];
     let c0;
     let c1;
     let c2;

@@ -1,11 +1,11 @@
-// Module ID: 11099
-// Function ID: 11100
+// Module ID: 10647
+// Function ID: 10648
 // Name: ModeratorStartStageHeader
-// Dependencies: [19, 21, 11062, 11055, 2]
+// Dependencies: [19, 21, 10610, 10604, 2]
 
-// Module 11099 (ModeratorStartStageHeader)
-import StageActionHeader from "StageActionHeader" /* 11055 */;
-import useMyCurrentStageChannelRoleDefault from "useMyCurrentStageChannelRole" /* 11062 */;
+// Module 10647 (ModeratorStartStageHeader)
+import StageActionHeader from "StageActionHeader" /* 10604 */;
+import useMyCurrentStageChannelRoleDefault from "useMyCurrentStageChannelRole" /* 10610 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -26,7 +26,7 @@ const memoResult = react.memo(function ModeratorStartStageHeader(channel) {
   const tmp4 = React3;
   if (speaker) {
     const obj2 = { channelId: channel.id };
-    speaker = _false(tmp5(11055).MusicMuteButton, obj2);
+    speaker = _false(tmp5(10604).MusicMuteButton, obj2);
   }
   items = [speaker, ];
   const obj3 = { channelId: channel.id };

@@ -24,7 +24,7 @@ export function extractSystemInstructions(arr) {
   if (Array.isArray(arr)) {
     const findIndexResult = arr.findIndex((role) => role && typeof role === "object" && "role" in role && "system" === role.role);
     if (-1 === findIndexResult) {
-      return { systemInstructions: "Array", filteredMessages: arr };
+      return { systemInstructions: "t", filteredMessages: arr };
     } else {
       let content;
       let obj5;
@@ -44,12 +44,12 @@ export function extractSystemInstructions(arr) {
         HermesBuiltin.arraySpread(items1, arr.slice(findIndexResult + 1), arraySpreadResult);
         obj5 = obj3;
       } else {
-        obj5 = { systemInstructions: "Array", filteredMessages: arr };
+        obj5 = { systemInstructions: "t", filteredMessages: arr };
       }
       return obj5;
     }
   } else {
-    return { systemInstructions: "Array", filteredMessages: arr };
+    return { systemInstructions: "t", filteredMessages: arr };
   }
 }
 export function getFinalOperationName(arr) {

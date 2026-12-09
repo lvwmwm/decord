@@ -1,12 +1,12 @@
-// Module ID: 8419
-// Function ID: 8420
+// Module ID: 8429
+// Function ID: 8430
 // Name: Reward
-// Dependencies: [6561, 8409, 2]
+// Dependencies: [6932, 8430, 2]
 // Exports: questRewardsConfigV2FromServer
 
-// Module 8419 (Reward)
-import QuestTypes from "QuestTypes" /* 6561 */;
-import QuestRewardTypes from "QuestRewardTypes" /* 8409 */;
+// Module 8429 (Reward)
+import QuestTypes from "QuestTypes" /* 6932 */;
+import QuestRewardTypes from "QuestRewardTypes" /* 8430 */;
 import size from "module_2" /* 2 */;
 
 function _rewardRedemptionInstructionsFromServer(redemption_instructions_by_platform) {

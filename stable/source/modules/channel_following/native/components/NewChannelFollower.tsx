@@ -1,28 +1,28 @@
-// Module ID: 11732
-// Function ID: 11733
+// Module ID: 11827
+// Function ID: 11828
 // Name: NewChannelFollower
-// Dependencies: [32, 19, 17, 4766, 4762, 4843, 4784, 4845, 6550, 1071, 21, 4913, 575, 8149, 5122, 504, 5529, 5474, 4920, 11733, 11734, 5141, 5145, 5600, 7322, 1186, 7636, 5504, 1112, 5929, 7348, 7045, 5127, 7612, 2119, 11735, 7709, 6545, 5511, 11738, 5476, 2]
+// Dependencies: [32, 19, 17, 4954, 4950, 5031, 4972, 5033, 6222, 1071, 21, 5101, 575, 8782, 5310, 504, 5717, 5662, 5108, 11828, 11829, 5329, 5333, 5788, 7110, 1187, 7154, 5692, 1112, 6173, 6198, 6202, 5315, 8558, 2121, 11830, 8146, 6921, 5699, 11833, 5664, 2]
 // Exports: default
 
-// Module 11732 (NewChannelFollower)
+// Module 11827 (NewChannelFollower)
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1112 */;
-import asyncRequire from "asyncRequire" /* 2119 */;
-import ChannelRecord from "ChannelRecord" /* 4766 */;
-import GuildChannelStore2 from "GuildChannelStore" /* 4843 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5127 */;
-import openChannelPickerDefault from "openChannelPicker" /* 11735 */;
-import ChannelFollowerActionCreatorsDefault from "ChannelFollowerActionCreators" /* 11738 */;
+import asyncRequire from "asyncRequire" /* 2121 */;
+import ChannelRecord from "ChannelRecord" /* 4954 */;
+import GuildChannelStore2 from "GuildChannelStore" /* 5031 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5315 */;
+import openChannelPickerDefault from "openChannelPicker" /* 11830 */;
+import ChannelFollowerActionCreatorsDefault from "ChannelFollowerActionCreators" /* 11833 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import PermissionStore from "PermissionStore" /* 4845 */;
-import SortedGuildStore from "SortedGuildStore" /* 6550 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import PermissionStore from "PermissionStore" /* 5033 */;
+import SortedGuildStore from "SortedGuildStore" /* 6222 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -232,7 +232,7 @@ export default function NewChannelFollower(targetChannelId) {
         },
         hasIcons: false
       };
-      const tmp2 = asyncRequire(7612, dependencyMap.paths);
+      const tmp2 = asyncRequire(8558, dependencyMap.paths);
       intl = intl10.intl;
       const flattenedGuildIds = SortedGuildStore.getFlattenedGuildIds();
       reduce = flattenedGuildIds.reduce;

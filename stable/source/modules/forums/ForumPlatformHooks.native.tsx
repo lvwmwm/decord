@@ -1,16 +1,16 @@
-// Module ID: 13726
-// Function ID: 13727
+// Module ID: 13872
+// Function ID: 13873
 // Name: ForumPlatformHooks
-// Dependencies: [19, 5090, 5089, 8624, 2]
+// Dependencies: [19, 5278, 5277, 9091, 2]
 
-// Module 13726 (ForumPlatformHooks)
-import RootNavigationRef from "RootNavigationRef" /* 5090 */;
-import ForumChannelSeenManagerDefault from "ForumChannelSeenManager" /* 8624 */;
+// Module 13872 (ForumPlatformHooks)
+import RootNavigationRef from "RootNavigationRef" /* 5278 */;
+import ForumChannelSeenManagerDefault from "ForumChannelSeenManager" /* 9091 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const NavigationRouteUtils = tmp(5089);
+const NavigationRouteUtils = tmp(5277);
 let obj = {
   useForumChannelSeenManager(guildId) {
     guildId = guildId.guildId;

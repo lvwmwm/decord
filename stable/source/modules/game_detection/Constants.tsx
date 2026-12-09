@@ -1,12 +1,12 @@
-// Module ID: 12198
-// Function ID: 12199
+// Module ID: 12361
+// Function ID: 12362
 // Name: Constants
-// Dependencies: [1071, 1254, 2]
+// Dependencies: [1071, 1256, 2]
 // Exports: detectableGamesPayloadCdnUrl, detectableNonGamesPayloadCdnUrl
 
-// Module 12198 (Constants)
+// Module 12361 (Constants)
 import Constants from "Constants" /* 1071 */;
-import GlobalUtils from "GlobalUtils" /* 1254 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
 import size from "module_2" /* 2 */;
 
 const Endpoints = Constants.Endpoints;

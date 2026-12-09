@@ -1,19 +1,19 @@
-// Module ID: 12923
-// Function ID: 12924
+// Module ID: 13080
+// Function ID: 13081
 // Name: ActivitiesBanner
-// Dependencies: [32, 19, 21, 12912, 12924, 12935, 1112, 2]
+// Dependencies: [32, 19, 21, 13069, 13081, 13092, 1112, 2]
 // Exports: default
 
-// Module 12923 (ActivitiesBanner)
+// Module 13080 (ActivitiesBanner)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1112 */;
-import useActivityApplications from "useActivityApplications" /* 12912 */;
+import useActivityApplications from "useActivityApplications" /* 13069 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp7;
-const BannerBaseDefault = tmp7(12935);
+const BannerBaseDefault = tmp7(13092);
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/app_launcher/native/onboarding/banner/ActivitiesBanner.tsx");
 

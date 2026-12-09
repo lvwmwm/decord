@@ -1,18 +1,18 @@
-// Module ID: 13547
-// Function ID: 13548
+// Module ID: 13697
+// Function ID: 13698
 // Name: MessageRequestEmptyChat
-// Dependencies: [19, 17, 1082, 21, 4913, 1378, 5504, 1112, 2]
+// Dependencies: [19, 17, 1082, 21, 5101, 1380, 5692, 1112, 2]
 // Exports: default
 
-// Module 13547 (MessageRequestEmptyChat)
+// Module 13697 (MessageRequestEmptyChat)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1082 */;
 import intl2 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5504 */;
+import Text_Text from "Text/Text" /* 5692 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 4913 */;
-import PlatformUtils from "PlatformUtils" /* 1378 */;
+import createStyles_mod from "createStyles" /* 5101 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

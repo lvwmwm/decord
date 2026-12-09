@@ -1,19 +1,19 @@
-// Module ID: 18716
-// Function ID: 18717
+// Module ID: 19003
+// Function ID: 19004
 // Name: ConjureChannelChatToasts
-// Dependencies: [19, 17, 21, 4913, 575, 1112, 4969, 7047, 1186, 5504, 18717, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 1112, 5157, 6203, 1187, 5692, 19004, 2]
 // Exports: default
 
-// Module 18716 (ConjureChannelChatToasts)
+// Module 19003 (ConjureChannelChatToasts)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1186 */;
-import UserUtils from "UserUtils" /* 4969 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import useConjureChatToastMessagesDefault from "useConjureChatToastMessages" /* 18717 */;
+import native from "native" /* 1187 */;
+import UserUtils from "UserUtils" /* 5157 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import useConjureChatToastMessagesDefault from "useConjureChatToastMessages" /* 19004 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -49,9 +49,9 @@ function ChatToast(message) {
   const obj2 = { style: tmp.opaque, children: metroRequire(Card, obj3) };
   const callback = react.useCallback(() => onOpenChat(message), items);
   obj3 = { variant: "primary", shadow: "high", border: "subtle", style: tmp.card, onPress: callback, children: items1 };
-  Card = tmp2(7047).Card;
-  const obj4 = { size: native.AvatarSizes.SMALL, user: message.author, guildId: "Array" };
-  const Avatar = tmp2(1186).Avatar;
+  Card = tmp2(6203).Card;
+  const obj4 = { size: native.AvatarSizes.SMALL, user: message.author, guildId: "t" };
+  const Avatar = tmp2(1187).Avatar;
   items1 = [hasOwnProperty(Avatar, obj4), ];
   const obj5 = { style: tmp.body, children: items2 };
   items2 = [hasOwnProperty(Text_Text.Text, { variant: "body-xs/semibold", color: "text-default", lineClamp: 1, children: name }), hasOwnProperty(Text_Text.Text, { variant: "body-sm/normal", color: "text-default", lineClamp: 1, children: trimmed })];

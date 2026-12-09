@@ -1,13 +1,13 @@
-// Module ID: 8632
-// Function ID: 8633
+// Module ID: 9099
+// Function ID: 9100
 // Name: SelectedConversationStore
-// Dependencies: [8340, 8343, 504, 572, 2]
+// Dependencies: [8361, 8364, 504, 572, 2]
 
-// Module 8632 (SelectedConversationStore)
+// Module 9099 (SelectedConversationStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 8340 */;
-import ConversationPreviewStore from "ConversationPreviewStore" /* 8343 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 8361 */;
+import ConversationPreviewStore from "ConversationPreviewStore" /* 8364 */;
 import size from "module_2" /* 2 */;
 
 let _null;
@@ -15,6 +15,7 @@ let _null;
 const React2 = null;
 let closure_3 = 0;
 let closure_4 = 0;
+let closure_5 = null;
 const Store = get_initializedDefault.Store;
 class SelectedConversationStore extends Store {
   initialize() {
@@ -112,13 +113,16 @@ class SelectedConversationStore extends Store {
       }
     }
   }
-  consumeFocusRequest() {
-    let flag = closure_3 !== closure_4;
-    if (flag) {
-      closure_4 = closure_3;
-      flag = true;
+  getFocusRequest() {
+    let tmp = null;
+    if (closure_3 !== closure_4) {
+      tmp = closure_5;
     }
-    return flag;
+    return tmp;
+  }
+  consumeFocusRequest() {
+    closure_4 = closure_3;
+    return this.getFocusRequest();
   }
 }
 const prototype = SelectedConversationStore.prototype;
@@ -138,6 +142,7 @@ const obj = {
     if (tmp2) {
       if (null == conversationId || _null.conversationId === conversationId) {
         _null = null;
+        closure_4 = closure_3;
       }
       tmp2 = tmp3;
     }
@@ -147,6 +152,7 @@ const obj = {
     if (null != _null) {
       if (_null.channelId !== tmp) {
         _null = null;
+        closure_4 = closure_3;
       }
     }
     return false;
@@ -161,13 +167,20 @@ const obj = {
       return false;
     } else {
       _null = null;
+      closure_4 = closure_3;
     }
   },
-  CONVERSATION_FOCUS_REQUEST: function handleConversationFocusRequest() {
+  CONVERSATION_FOCUS_REQUEST: function handleConversationFocusRequest(messageId) {
+    messageId = messageId.messageId;
     closure_3 = closure_3 + 1;
+    if (messageId == null) {
+      messageId = null;
+    }
+    closure_5 = { messageId };
   },
   LOGOUT: function handleLogout() {
     let c2 = null;
+    closure_4 = closure_3;
   }
 };
 const selectedConversationStore = new SelectedConversationStore(DispatcherDefault, obj);

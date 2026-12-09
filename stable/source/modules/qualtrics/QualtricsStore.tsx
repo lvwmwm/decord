@@ -1,9 +1,9 @@
-// Module ID: 6487
-// Function ID: 6488
+// Module ID: 7917
+// Function ID: 7918
 // Name: QualtricsStore
 // Dependencies: [504, 572, 2]
 
-// Module 6487 (QualtricsStore)
+// Module 7917 (QualtricsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

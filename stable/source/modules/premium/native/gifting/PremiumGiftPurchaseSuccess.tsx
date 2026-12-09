@@ -1,23 +1,23 @@
-// Module ID: 13953
-// Function ID: 13954
+// Module ID: 11748
+// Function ID: 11749
 // Name: PremiumGiftPurchaseSuccess
-// Dependencies: [19, 17, 6674, 1388, 1071, 21, 4913, 575, 9468, 1500, 6347, 9466, 9718, 5511, 1112, 2173, 7545, 5594, 9616, 5504, 7600, 5614, 2]
+// Dependencies: [19, 17, 6418, 1390, 1071, 21, 5101, 575, 11202, 1502, 5848, 11174, 8749, 5699, 1112, 2175, 7596, 5782, 11378, 5692, 8548, 5802, 2]
 // Exports: PremiumGiftSuccessActions, default
 
-// Module 13953 (PremiumGiftPurchaseSuccess)
+// Module 11748 (PremiumGiftPurchaseSuccess)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import PremiumConstants from "PremiumConstants" /* 1388 */;
-import ToastUtils from "ToastUtils" /* 5594 */;
-import GiftCodeUtils from "GiftCodeUtils" /* 6347 */;
-import ClipboardUtils from "ClipboardUtils" /* 7545 */;
-import PremiumGiftModal from "PremiumGiftModal" /* 9466 */;
-import showShareActionSheet from "showShareActionSheet" /* 9718 */;
+import PremiumConstants from "PremiumConstants" /* 1390 */;
+import ToastUtils from "ToastUtils" /* 5782 */;
+import GiftCodeUtils from "GiftCodeUtils" /* 5848 */;
+import ClipboardUtils from "ClipboardUtils" /* 7596 */;
+import showShareActionSheet from "showShareActionSheet" /* 8749 */;
+import PremiumGiftModal from "PremiumGiftModal" /* 11174 */;
 import react from "react" /* 19 */;
-import SKUStore from "SKUStore" /* 6674 */;
+import SKUStore from "SKUStore" /* 6418 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -58,10 +58,10 @@ export default function PremiumGiftSuccessBody(giftCodeRecord) {
   let subscriptionPlanId;
   giftCodeRecord = giftCodeRecord.giftCodeRecord;
   let tmp = closure_11();
-  let obj = giftCodeRecord(9468);
+  let obj = giftCodeRecord(11202);
   const nativeGiftContext = obj.useNativeGiftContext();
   ({ giftStyle, premiumType, planInterval } = nativeGiftContext);
-  let obj2 = giftCodeRecord(6347);
+  let obj2 = giftCodeRecord(5848);
   const giftCodeURL = obj2.getGiftCodeURL(giftCodeRecord.code);
   if (null != giftCodeRecord.giftStyle) {
     giftStyle = giftCodeRecord.giftStyle;
@@ -69,16 +69,16 @@ export default function PremiumGiftSuccessBody(giftCodeRecord) {
   if (null != giftCodeRecord.subscriptionPlanId) {
     subscriptionPlanId = giftCodeRecord.subscriptionPlanId;
   } else {
-    const tmp2Result = giftCodeRecord(2173);
+    const tmp2Result = giftCodeRecord(2175);
     subscriptionPlanId = tmp2Result.getPlanIdForPremiumType(premiumType, planInterval);
   }
-  const obj4 = giftCodeURL(2173);
+  const obj4 = giftCodeURL(2175);
   const tierDisplayNameByPlanId = obj4.getTierDisplayNameByPlanId(subscriptionPlanId);
   const items = [giftCodeRecord, giftCodeURL];
-  const obj5 = giftCodeURL(2173);
+  const obj5 = giftCodeURL(2175);
   const intervalType = obj5.getInterval(subscriptionPlanId).intervalType;
   const YEAR = SubscriptionIntervalTypes.YEAR;
-  let obj3 = { children: closure_8(giftCodeURL(9616), { giftStyle }) };
+  let obj3 = { children: closure_8(giftCodeURL(11378), { giftStyle }) };
   const callback = react.useCallback(() => {
     const value = SKUStore.get(giftCodeRecord.skuId);
     const tmp = giftCodeRecord;
@@ -93,11 +93,11 @@ export default function PremiumGiftSuccessBody(giftCodeRecord) {
   }, items);
   const items1 = [closure_8(View, obj3), , , , ];
   const obj6 = { style: tmp.title, variant: "heading-lg/semibold", children: intl.string(giftCodeRecord(1112).t["/s1xR7"]) };
-  const Text = tmp2(5504).Text;
+  const Text = tmp2(5692).Text;
   intl = tmp2(1112).intl;
   items1[1] = closure_8(Text, obj6);
   const obj7 = { style: tmp.description, variant: "body-md/medium", children: format(bUdTqI, { intervalCount: 1, name: tierDisplayNameByPlanId }) };
-  const Text2 = tmp2(5504).Text;
+  const Text2 = tmp2(5692).Text;
   const intl2 = tmp2(1112).intl;
   format = intl2.format;
   const tmp10 = closure_9;
@@ -112,15 +112,15 @@ export default function PremiumGiftSuccessBody(giftCodeRecord) {
   items1[2] = closure_8(Text2, obj7);
   const obj9 = { style: tmp.input, children: items2 };
   const obj10 = { style: tmp.inputLabel, variant: "heading-sm/semibold", children: intl3.string(giftCodeRecord(1112).t["qS+yMo"]) };
-  const Text3 = tmp2(5504).Text;
+  const Text3 = tmp2(5692).Text;
   intl3 = tmp2(1112).intl;
   items2 = [closure_8(Text3, obj10), ];
-  const obj11 = { text: giftCodeURL, icon: tmp6(5614), iconPosition: "end", onPress: callback };
-  const InputButton = tmp2(7600).InputButton;
+  const obj11 = { text: giftCodeURL, icon: tmp6(5802), iconPosition: "end", onPress: callback };
+  const InputButton = tmp2(8548).InputButton;
   items2[1] = closure_8(InputButton, obj11);
   items1[3] = closure_10(tmp12, obj9);
   const obj12 = { style: tmp.disclaimer, variant: "body-xs/normal", children: intl4.string(giftCodeRecord(1112).t.As9eLl) };
-  const Text4 = tmp2(5504).Text;
+  const Text4 = tmp2(5692).Text;
   intl4 = tmp2(1112).intl;
   items1[4] = closure_8(Text4, obj12);
   return closure_10(tmp10, obj8);

@@ -1,19 +1,19 @@
-// Module ID: 18160
-// Function ID: 18161
+// Module ID: 18429
+// Function ID: 18430
 // Name: ContentInventoryEntryContainer
-// Dependencies: [19, 17, 1386, 21, 18106, 575, 1378, 10043, 8067, 504, 7030, 18145, 1186, 2]
+// Dependencies: [19, 17, 1388, 21, 18375, 575, 1380, 8981, 6191, 504, 6210, 18414, 1187, 2]
 // Exports: default
 
-// Module 18160 (ContentInventoryEntryContainer)
+// Module 18429 (ContentInventoryEntryContainer)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import PlatformUtils from "PlatformUtils" /* 1378 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 8067 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 10043 */;
+import PlatformUtils from "PlatformUtils" /* 1380 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 6191 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8981 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1386 */;
+import UserStore from "UserStore" /* 1388 */;
 import Fragment from "Fragment" /* 21 */;
-import createICYMIStyles from "createICYMIStyles" /* 18106 */;
+import createICYMIStyles from "createICYMIStyles" /* 18375 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -110,7 +110,7 @@ export default function ContentInventoryEntryContainer(contentId) {
     obj4 = { style: items2, children: items5 };
     items2[1] = screenshotContainer;
     let obj5 = { style: tmp.header, children: items3 };
-    let obj6 = { animate: true, size: tmp3(tmp4[12]).AvatarSizes.NORMAL, user: stateFromStores, guildId: "Array" };
+    let obj6 = { animate: true, size: tmp3(tmp4[12]).AvatarSizes.NORMAL, user: stateFromStores, guildId: "t" };
     const Avatar = tmp3(tmp4[12]).Avatar;
     items3 = [tmp7(Avatar, obj6, stateFromStores.id), ];
     let obj7 = { style: tmp.headerInfo, children: items4 };

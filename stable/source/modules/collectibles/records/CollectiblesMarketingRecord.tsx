@@ -1,15 +1,15 @@
-// Module ID: 8095
-// Function ID: 8096
+// Module ID: 6392
+// Function ID: 6393
 // Name: CollectiblesMarketingRecord
-// Dependencies: [8096, 8098, 8099, 8100, 8097, 2]
+// Dependencies: [6393, 6395, 6396, 6397, 6394, 2]
 // Exports: rehydratePersistedMarketings
 
-// Module 8095 (CollectiblesMarketingRecord)
-import CollectiblesMarketingBadgeRecord from "CollectiblesMarketingBadgeRecord" /* 8096 */;
-import CollectiblesMarketingType from "CollectiblesMarketingType" /* 8097 */;
-import CollectiblesMarketingBannerRecord from "CollectiblesMarketingBannerRecord" /* 8098 */;
-import CollectiblesMarketingCoachmarkRecord from "CollectiblesMarketingCoachmarkRecord" /* 8099 */;
-import CollectiblesMarketingTabTooltipRecord from "CollectiblesMarketingTabTooltipRecord" /* 8100 */;
+// Module 6392 (CollectiblesMarketingRecord)
+import CollectiblesMarketingBadgeRecord from "CollectiblesMarketingBadgeRecord" /* 6393 */;
+import CollectiblesMarketingType from "CollectiblesMarketingType" /* 6394 */;
+import CollectiblesMarketingBannerRecord from "CollectiblesMarketingBannerRecord" /* 6395 */;
+import CollectiblesMarketingCoachmarkRecord from "CollectiblesMarketingCoachmarkRecord" /* 6396 */;
+import CollectiblesMarketingTabTooltipRecord from "CollectiblesMarketingTabTooltipRecord" /* 6397 */;
 import size from "module_2" /* 2 */;
 
 let marketings;

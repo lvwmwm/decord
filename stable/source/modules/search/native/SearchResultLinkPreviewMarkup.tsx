@@ -1,13 +1,13 @@
-// Module ID: 18786
-// Function ID: 18787
+// Module ID: 19073
+// Function ID: 19074
 // Name: SearchResultLinkPreviewMarkup
-// Dependencies: [5935, 5936, 18787, 8726, 2]
+// Dependencies: [7129, 7130, 19074, 7237, 2]
 
-// Module 18786 (SearchResultLinkPreviewMarkup)
-import MarkupRulesDefault from "MarkupRules" /* 5936 */;
-import combineMarkupRules from "combineMarkupRules" /* 5935 */;
-import MarkupSearchResultLinkPreviewReactRules from "MarkupSearchResultLinkPreviewReactRules" /* 18787 */;
-import MarkupParser from "markup/MarkupParser" /* 8726 */;
+// Module 19073 (SearchResultLinkPreviewMarkup)
+import MarkupRulesDefault from "MarkupRules" /* 7130 */;
+import combineMarkupRules from "combineMarkupRules" /* 7129 */;
+import MarkupSearchResultLinkPreviewReactRules from "MarkupSearchResultLinkPreviewReactRules" /* 19074 */;
+import MarkupParser from "markup/MarkupParser" /* 7237 */;
 import size from "module_2" /* 2 */;
 
 const items = [MarkupRulesDefault.NATIVE_SEARCH_RESULT_LINK_RULES, ];

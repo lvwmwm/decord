@@ -1,22 +1,22 @@
-// Module ID: 19627
-// Function ID: 19628
+// Module ID: 19905
+// Function ID: 19906
 // Name: RedesignDiscoverabilityLanding
-// Dependencies: [19, 17, 21, 4913, 575, 1628, 5467, 5504, 1112, 19628, 13591, 5511, 2]
+// Dependencies: [19, 17, 21, 5101, 575, 1630, 5655, 5692, 1112, 19906, 13741, 5699, 2]
 // Exports: default
 
-// Module 19627 (RedesignDiscoverabilityLanding)
+// Module 19905 (RedesignDiscoverabilityLanding)
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1112 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1628 */;
-import NavigatorConstants from "NavigatorConstants" /* 5467 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import components_Button_Button from "components/Button/Button" /* 5511 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 13591 */;
-import LanternSpotIllustration from "LanternSpotIllustration" /* 19628 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1630 */;
+import NavigatorConstants from "NavigatorConstants" /* 5655 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import components_Button_Button from "components/Button/Button" /* 5699 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 13741 */;
+import LanternSpotIllustration from "LanternSpotIllustration" /* 19906 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size from "module_2" /* 2 */;
 
 let c3;

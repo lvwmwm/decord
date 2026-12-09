@@ -1,19 +1,19 @@
-// Module ID: 9747
-// Function ID: 9748
+// Module ID: 8785
+// Function ID: 8786
 // Name: RestrictedGuildProfileView
-// Dependencies: [19, 17, 21, 9748, 5122, 5477, 575, 5468, 7322, 5504, 1112, 2]
+// Dependencies: [19, 17, 21, 8786, 5310, 5665, 575, 5656, 7110, 5692, 1112, 2]
 // Exports: default
 
-// Module 9747 (RestrictedGuildProfileView)
+// Module 8785 (RestrictedGuildProfileView)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1112 */;
-import useThemeDefault from "useTheme" /* 5122 */;
-import LinearGradientDefault from "LinearGradient" /* 5468 */;
-import useToken from "useToken" /* 5477 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import GuildIcon from "GuildIcon" /* 7322 */;
-import GuildProfileView from "GuildProfileView" /* 9748 */;
+import useThemeDefault from "useTheme" /* 5310 */;
+import LinearGradientDefault from "LinearGradient" /* 5656 */;
+import useToken from "useToken" /* 5665 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import GuildIcon from "GuildIcon" /* 7110 */;
+import GuildProfileView from "GuildProfileView" /* 8786 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

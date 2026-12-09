@@ -1,12 +1,12 @@
-// Module ID: 10716
-// Function ID: 10717
+// Module ID: 10187
+// Function ID: 10188
 // Name: selectAndWaitForVoiceChannelJoin
-// Dependencies: [5, 4816, 6529, 2]
+// Dependencies: [5, 5004, 6855, 2]
 // Exports: default
 
-// Module 10716 (selectAndWaitForVoiceChannelJoin)
+// Module 10187 (selectAndWaitForVoiceChannelJoin)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 4816 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5004 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, closure_3;
@@ -26,7 +26,7 @@ let obj = function _selectAndWaitForVoiceChannelJoin() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -54,7 +54,7 @@ let obj = function _selectAndWaitForVoiceChannelJoin() {
             promise = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "Path", done: true };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === tmp4) {
           if (arg0 === 1) {

@@ -1,20 +1,20 @@
-// Module ID: 11117
-// Function ID: 11118
+// Module ID: 10680
+// Function ID: 10681
 // Name: useFormattedMessagePreview
-// Dependencies: [502, 4855, 1386, 1071, 1087, 504, 8720, 6341, 1112, 5953, 5527, 12, 8725, 8871, 2]
+// Dependencies: [502, 5043, 1388, 1071, 1087, 504, 10681, 6828, 1112, 6461, 5715, 12, 10666, 10682, 2]
 // Exports: isMessageContentPreviewable, useFormattedMessagePreview
 
-// Module 11117 (useFormattedMessagePreview)
+// Module 10680 (useFormattedMessagePreview)
 import Constants from "Constants" /* 1071 */;
 import MessageTypes from "MessageTypes" /* 1087 */;
 import intl31 from "intl" /* 1112 */;
-import isForwardMessageDefault from "isForwardMessage" /* 5527 */;
-import useMessageAuthorDefault from "useMessageAuthor" /* 6341 */;
-import useIsCallActiveDefault from "useIsCallActive" /* 8720 */;
-import SystemMessageUtilsDefault from "SystemMessageUtils" /* 8725 */;
+import isForwardMessageDefault from "isForwardMessage" /* 5715 */;
+import useMessageAuthorDefault from "useMessageAuthor" /* 6828 */;
+import SystemMessageUtilsDefault from "SystemMessageUtils" /* 10666 */;
+import useIsCallActiveDefault from "useIsCallActive" /* 10681 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RelationshipStore from "RelationshipStore" /* 4855 */;
-import UserStore from "UserStore" /* 1386 */;
+import RelationshipStore from "RelationshipStore" /* 5043 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -415,7 +415,7 @@ function formatMessagePreview(type, isBlocked) {
                         } else if (type.type === tmp4(1087).MessageTypes.VOICE_SESSION) {
                           const obj57 = { type: "text", text: tmp4Result.getVoiceSessionMessageContent(type) };
                           tmp21 = obj57;
-                          tmp4Result = tmp4(8871);
+                          tmp4Result = tmp4(10682);
                         }
                       }
                     }
@@ -495,12 +495,12 @@ export function useFormattedMessagePreview(message, channel) {
     }
     return user;
   });
-  const tmpResult3 = tmp(6341);
+  const tmpResult3 = tmp(6828);
   const nick2 = tmpResult3.useNullableUserAuthor(stateFromStores1, channel).nick;
   const obj3 = { message, channel, currentUserId: stateFromStores, authorNick: stringResult, actorNick: nick1, otherUser: stateFromStores1, otherUserNick: nick2, isBlocked, isIgnored, isCallActive: tmp4 };
   nick1 = undefined;
   const tmp8 = formatMessagePreview;
-  const tmpResult4 = tmp(6341);
+  const tmpResult4 = tmp(6828);
   if (null != message.actor) {
     nick1 = tmpResult4.useNullableUserAuthor(message.actor, channel).nick;
   }

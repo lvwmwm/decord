@@ -1,8 +1,8 @@
-// Module ID: 13989
-// Function ID: 13990
+// Module ID: 9905
+// Function ID: 9906
 // Dependencies: [2]
 
-// Module 13989
+// Module 9905
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/tiered_tenure_badging/mobile_ruby_badge_large.png.js");

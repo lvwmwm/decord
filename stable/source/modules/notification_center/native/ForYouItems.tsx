@@ -1,44 +1,44 @@
-// Module ID: 18070
-// Function ID: 18071
+// Module ID: 18339
+// Function ID: 18340
 // Name: ForYouItems
-// Dependencies: [5, 32, 19, 17, 4914, 2164, 4762, 4784, 1386, 18064, 1071, 6428, 21, 4913, 5504, 575, 5933, 18069, 1112, 1404, 8831, 8456, 11665, 11408, 11057, 504, 8236, 1186, 13544, 18071, 1500, 5628, 15072, 6637, 1255, 14291, 11341, 10555, 5595, 10578, 2119, 5127, 18072, 5620, 18066, 7550, 18073, 18074, 11, 7030, 18075, 6638, 14642, 1501, 4738, 5574, 18085, 18086, 18087, 18088, 18089, 18095, 674, 18096, 18097, 1254, 18068, 7597, 11772, 7490, 18098, 2]
+// Dependencies: [5, 32, 19, 17, 5102, 2166, 4950, 4972, 1388, 18333, 1071, 6900, 21, 5101, 5692, 575, 6177, 18338, 1112, 1406, 14491, 12298, 11764, 10926, 8143, 504, 8876, 1187, 13694, 18340, 1502, 5816, 5904, 7007, 1257, 14551, 9838, 12232, 5783, 12255, 2121, 5315, 18341, 5808, 18335, 7601, 18342, 18343, 11, 6210, 18344, 7008, 15138, 1503, 4926, 5762, 18354, 18355, 18356, 18357, 18358, 18364, 674, 18365, 18366, 1256, 18337, 8545, 11872, 7540, 18367, 2]
 
-// Module 18070 (ForYouItems)
+// Module 18339 (ForYouItems)
 import nativeDefault from "native" /* 575 */;
 import _mod674 from "module_674" /* 674 */;
-import GlobalUtils from "GlobalUtils" /* 1254 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1255 */;
-import Link from "Link" /* 1501 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import parseURLDefault from "parseURL" /* 5628 */;
-import CustomMarkupAll from "CustomMarkup" /* 5933 */;
-import PushNotificationConstants from "PushNotificationConstants" /* 6428 */;
-import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 6637 */;
-import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 13544 */;
-import handleSupportedURLDefault from "handleSupportedURL" /* 15072 */;
-import NotificationCenterStoreActions from "NotificationCenterStoreActions" /* 18068 */;
-import ForYouMentionPlaceholder from "ForYouMentionPlaceholder" /* 18069 */;
-import ForYouReadSectionHeader from "ForYouReadSectionHeader" /* 18085 */;
-import ForYouRecentActivitySectionHeader from "ForYouRecentActivitySectionHeader" /* 18086 */;
-import ForYouHoistedItemsHeader from "ForYouHoistedItemsHeader" /* 18087 */;
-import ForYouSuggestedFriendsSectionHeaderDefault from "ForYouSuggestedFriendsSectionHeader" /* 18088 */;
-import ForYouSuggestedFriendRowDefault from "ForYouSuggestedFriendRow" /* 18089 */;
-import ForYouShowAllRow from "ForYouShowAllRow" /* 18095 */;
-import ForYouUnreadClearedState from "ForYouUnreadClearedState" /* 18096 */;
-import ForYouLoadMore from "ForYouLoadMore" /* 18097 */;
+import GlobalUtils from "GlobalUtils" /* 1256 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1257 */;
+import Link from "Link" /* 1503 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import parseURLDefault from "parseURL" /* 5816 */;
+import handleSupportedURLDefault from "handleSupportedURL" /* 5904 */;
+import CustomMarkupAll from "CustomMarkup" /* 6177 */;
+import PushNotificationConstants from "PushNotificationConstants" /* 6900 */;
+import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 7007 */;
+import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 13694 */;
+import NotificationCenterStoreActions from "NotificationCenterStoreActions" /* 18337 */;
+import ForYouMentionPlaceholder from "ForYouMentionPlaceholder" /* 18338 */;
+import ForYouReadSectionHeader from "ForYouReadSectionHeader" /* 18354 */;
+import ForYouRecentActivitySectionHeader from "ForYouRecentActivitySectionHeader" /* 18355 */;
+import ForYouHoistedItemsHeader from "ForYouHoistedItemsHeader" /* 18356 */;
+import ForYouSuggestedFriendsSectionHeaderDefault from "ForYouSuggestedFriendsSectionHeader" /* 18357 */;
+import ForYouSuggestedFriendRowDefault from "ForYouSuggestedFriendRow" /* 18358 */;
+import ForYouShowAllRow from "ForYouShowAllRow" /* 18364 */;
+import ForYouUnreadClearedState from "ForYouUnreadClearedState" /* 18365 */;
+import ForYouLoadMore from "ForYouLoadMore" /* 18366 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 4914 */;
-import ApplicationStore from "ApplicationStore" /* 2164 */;
-import ChannelStore from "ChannelStore" /* 4762 */;
-import GuildStore from "GuildStore" /* 4784 */;
-import UserStore from "UserStore" /* 1386 */;
-import NotificationCenterStore from "NotificationCenterStore" /* 18064 */;
+import AccessibilityStore from "AccessibilityStore" /* 5102 */;
+import ApplicationStore from "ApplicationStore" /* 2166 */;
+import ChannelStore from "ChannelStore" /* 4950 */;
+import GuildStore from "GuildStore" /* 4972 */;
+import UserStore from "UserStore" /* 1388 */;
+import NotificationCenterStore from "NotificationCenterStore" /* 18333 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let c1, c4, navigation;
@@ -115,14 +115,14 @@ function ForYouMessagePreviewV2(item) {
   let message_channel_id;
   ({ compactMode, roleStyle } = item);
   const tmp = closure_29();
-  const obj = message_channel_id(5933);
+  const obj = message_channel_id(6177);
   const notifCenterV2MessagePreviewParser = obj.getNotifCenterV2MessagePreviewParser(closure_27(), closure_28, roleStyle);
   const intl = item(1112).intl;
   const stringResult = intl.string(item(1112).t.BOi07B);
   let message = item.message;
   let num;
-  const hasFlag = item(1404).hasFlag;
-  item(1404);
+  const hasFlag = item(1406).hasFlag;
+  item(1406);
   if (message != null) {
     num = message.flags;
   }
@@ -177,10 +177,10 @@ function ForYouMessagePreviewV2(item) {
         first = embeds[0];
       }
     }
-    const tmp19 = guild_id(8831)(first);
+    const tmp19 = guild_id(14491)(first);
     result = stringResult;
     if (null != tmp19) {
-      const tmp4Result = item(8456);
+      const tmp4Result = item(12298);
       result = tmp4Result.formatPollResultNotificationCenterText(tmp19);
     }
   } else if (length2 > 0) {
@@ -197,8 +197,8 @@ function ForYouMessagePreviewV2(item) {
   } else {
     const message7 = item.message;
     let num2;
-    const hasFlag2 = item(1404).hasFlag;
-    item(1404);
+    const hasFlag2 = item(1406).hasFlag;
+    item(1406);
     if (message7 != null) {
       num2 = message7.flags;
     }
@@ -267,7 +267,7 @@ function ForYouMessagePreviewV2(item) {
   items3[0] = closure_21(closure_7, obj3);
   const items4 = [acked ? tmp.messagePreviewTextV2Acked : tmp.messagePreviewTextV2NotAcked, ];
   let prop;
-  const Text = tmp4(5504).Text;
+  const Text = tmp4(5692).Text;
   if (!(null != content && "" !== content)) {
     prop = tmp.messagePreviewSystemTextV2;
   }
@@ -280,8 +280,8 @@ function ForYouMessagePreviewV2(item) {
   const message10 = item.message;
   const obj5 = { content: result, guildId: guild_id, channelId: message_channel_id, messageId: message_id, authorId: id };
   id = undefined;
-  const renderMessageContentMarkup = item(8236).renderMessageContentMarkup;
-  item(8236);
+  const renderMessageContentMarkup = item(8876).renderMessageContentMarkup;
+  item(8876);
   if (message10 != null) {
     id = message10.author.id;
   }
@@ -294,18 +294,18 @@ function ForYouMessagePreviewV2(item) {
   if (tmp27Result) {
     let tmp33;
     const obj6 = { style: tmp.messagePreviewIconV2Container, children: closure_21(Icon, obj7) };
-    Icon = tmp4(1186).Icon;
+    Icon = tmp4(1187).Icon;
     if (constants4.ATTACHMENT === ATTACHMENT) {
-      tmp33 = guild_id(11665);
+      tmp33 = guild_id(11764);
     } else if (constants4.STICKER === ATTACHMENT) {
-      tmp33 = guild_id(11408);
+      tmp33 = guild_id(10926);
     } else {
       tmp33 = null;
       if (constants4.VOICE_MESSAGE === ATTACHMENT) {
-        tmp33 = guild_id(11057);
+        tmp33 = guild_id(8143);
       }
     }
-    obj7 = { source: tmp33, size: item(1186).IconSizes.SMALL, style: tmp.messagePreviewIconV2 };
+    obj7 = { source: tmp33, size: item(1187).IconSizes.SMALL, style: tmp.messagePreviewIconV2 };
     tmp27Result = tmp27(tmp26, obj6);
   }
   items5[1] = tmp27Result;
@@ -565,7 +565,7 @@ let closure_35 = react.memo(function ForYouRowWrapped(item) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "HermesInternal", done: null };
+            return { value: "JSON", done: null };
           }
         } else {
           let c3;
@@ -607,7 +607,7 @@ let closure_35 = react.memo(function ForYouRowWrapped(item) {
                 c3 = 0;
               }
               c4 = 3;
-              return { value: "HermesInternal", done: null };
+              return { value: "JSON", done: null };
             }
           } catch (tmp18) {
             let closure_2 = tmp18;

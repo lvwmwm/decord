@@ -1,27 +1,27 @@
-// Module ID: 19599
-// Function ID: 19600
+// Module ID: 19877
+// Function ID: 19878
 // Name: PresetAvatarSelect
-// Dependencies: [19, 17, 21, 19600, 19601, 19602, 19603, 19604, 19605, 19606, 19607, 1112, 4913, 575, 5504, 7030, 5600, 2]
+// Dependencies: [19, 17, 21, 19878, 19879, 19880, 19881, 19882, 19883, 19884, 19885, 1112, 5101, 575, 5692, 6210, 5788, 2]
 // Exports: default
 
-// Module 19599 (PresetAvatarSelect)
+// Module 19877 (PresetAvatarSelect)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import FastImageDefault from "FastImage" /* 5600 */;
-import Pressables from "Pressables" /* 7030 */;
-import defaultAvatar1Default from "defaultAvatar1" /* 19600 */;
-import defaultAvatar2Default from "defaultAvatar2" /* 19601 */;
-import defaultAvatar3Default from "defaultAvatar3" /* 19602 */;
-import defaultAvatar4Default from "defaultAvatar4" /* 19603 */;
-import defaultAvatar5Default from "defaultAvatar5" /* 19604 */;
-import defaultAvatar6Default from "defaultAvatar6" /* 19605 */;
-import defaultAvatar7Default from "defaultAvatar7" /* 19606 */;
-import defaultAvatar8Default from "defaultAvatar8" /* 19607 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import FastImageDefault from "FastImage" /* 5788 */;
+import Pressables from "Pressables" /* 6210 */;
+import defaultAvatar1Default from "defaultAvatar1" /* 19878 */;
+import defaultAvatar2Default from "defaultAvatar2" /* 19879 */;
+import defaultAvatar3Default from "defaultAvatar3" /* 19880 */;
+import defaultAvatar4Default from "defaultAvatar4" /* 19881 */;
+import defaultAvatar5Default from "defaultAvatar5" /* 19882 */;
+import defaultAvatar6Default from "defaultAvatar6" /* 19883 */;
+import defaultAvatar7Default from "defaultAvatar7" /* 19884 */;
+import defaultAvatar8Default from "defaultAvatar8" /* 19885 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;

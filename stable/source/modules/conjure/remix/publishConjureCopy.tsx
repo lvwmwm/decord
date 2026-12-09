@@ -1,17 +1,17 @@
-// Module ID: 12298
-// Function ID: 12299
+// Module ID: 11526
+// Function ID: 11527
 // Name: publishConjureCopy
-// Dependencies: [5, 6621, 1071, 12299, 12301, 12303, 12316, 1112, 4190, 572, 12313, 1098, 6835, 2]
+// Dependencies: [5, 6992, 1071, 11527, 11529, 11531, 11546, 1112, 4284, 572, 11541, 1098, 8659, 2]
 // Exports: openConjureCopy, publishConjureCopy
 
-// Module 12298 (publishConjureCopy)
+// Module 11526 (publishConjureCopy)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1098 */;
-import transitionToGuild from "transitionToGuild" /* 6835 */;
-import conjurePreviewModes from "conjurePreviewModes" /* 12299 */;
-import useConjurePublishAction from "useConjurePublishAction" /* 12301 */;
+import transitionToGuild from "transitionToGuild" /* 8659 */;
+import conjurePreviewModes from "conjurePreviewModes" /* 11527 */;
+import useConjurePublishAction from "useConjurePublishAction" /* 11529 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 6621 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 6992 */;
 import size from "module_2" /* 2 */;
 
 let closure_6, message, ok;
@@ -70,7 +70,7 @@ let obj = function _publishConjureCopy() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -126,6 +126,10 @@ let obj = function _publishConjureCopy() {
                 c5 = 0;
                 c8 = 3;
                 return { value, done: true };
+              } else if ("approved" !== value) {
+                c5 = 0;
+                c8 = 3;
+                return { value: null, done: true };
               } else {
                 c5 = 0;
                 if (closure_132_6(projectId)) {

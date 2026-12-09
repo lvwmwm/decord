@@ -1,23 +1,23 @@
-// Module ID: 14810
-// Function ID: 14811
+// Module ID: 14870
+// Function ID: 14871
 // Name: GuildBoostingMarketingTopPerksCards
-// Dependencies: [19, 17, 4914, 21, 4913, 575, 1112, 5600, 14811, 5498, 14812, 14813, 5504, 13460, 2]
+// Dependencies: [19, 17, 5102, 21, 5101, 575, 1112, 5788, 14871, 5686, 14872, 14873, 5692, 13622, 2]
 // Exports: default
 
-// Module 14810 (GuildBoostingMarketingTopPerksCards)
+// Module 14870 (GuildBoostingMarketingTopPerksCards)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1112 */;
-import LottieAnimationViewDefault from "LottieAnimationView" /* 5498 */;
-import Text_Text from "Text/Text" /* 5504 */;
-import FastImageDefault from "FastImage" /* 5600 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14811 */;
-import _mod14812 from "module_14812" /* 14812 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14813 */;
+import LottieAnimationViewDefault from "LottieAnimationView" /* 5686 */;
+import Text_Text from "Text/Text" /* 5692 */;
+import FastImageDefault from "FastImage" /* 5788 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14871 */;
+import AssetRegistry from "AssetRegistry" /* 14872 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14873 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 4914 */;
+import AccessibilityStore from "AccessibilityStore" /* 5102 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 4913 */;
+import createStyles_mod from "createStyles" /* 5101 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -62,7 +62,7 @@ let items = [
       return intl.string(intl2.t.wOYbTv);
     },
     getGraphic(style) {
-      const obj = { source: _mod14812, autoPlay: !AccessibilityStore.useReducedMotion, style };
+      const obj = { source: AssetRegistry, autoPlay: !AccessibilityStore.useReducedMotion, style };
       const tmp = LottieAnimationViewDefault;
       return hasOwnProperty(tmp, obj);
     }

@@ -1,18 +1,18 @@
-// Module ID: 16477
-// Function ID: 16478
+// Module ID: 16743
+// Function ID: 16744
 // Name: OrbsArcadeGameContextMenu
-// Dependencies: [5, 19, 1386, 21, 16442, 5595, 1112, 504, 9449, 16445, 16446, 14379, 8658, 7591, 7023, 2]
+// Dependencies: [5, 19, 1388, 21, 16708, 5783, 1112, 504, 9521, 16711, 16712, 14144, 9125, 8002, 7804, 2]
 // Exports: default
 
-// Module 16477 (OrbsArcadeGameContextMenu)
+// Module 16743 (OrbsArcadeGameContextMenu)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1112 */;
-import CircleQuestionIcon from "CircleQuestionIcon" /* 9449 */;
-import RefreshIcon from "RefreshIcon" /* 14379 */;
-import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 16442 */;
+import CircleQuestionIcon from "CircleQuestionIcon" /* 9521 */;
+import RefreshIcon from "RefreshIcon" /* 14144 */;
+import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 16708 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1386 */;
+import UserStore from "UserStore" /* 1388 */;
 import size from "module_2" /* 2 */;
 
 let c2, c4, currentUser;
@@ -32,7 +32,7 @@ let obj = function _handleResetGame() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "HermesInternal", done: null };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -75,7 +75,7 @@ let obj = function _handleResetGame() {
             c3 = 0;
           }
           c4 = 3;
-          return { value: "HermesInternal", done: null };
+          return { value: "JSON", done: null };
         }
       } catch (tmp17) {
         if (0 === c3) {
@@ -147,7 +147,7 @@ export default function OrbsArcadeGameContextMenu(game) {
     const items = [obj];
     return items;
   }, items2);
-  const ContextMenu = game(8658).ContextMenu;
+  const ContextMenu = game(9125).ContextMenu;
   const tmp4 = jsx;
   if (stateFromStores) {
     const items3 = [memo, memo1];
