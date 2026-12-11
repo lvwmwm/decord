@@ -21,7 +21,7 @@ export default function parseUserProfileCollectibles(collectibles) {
     collectibles1 = collectibles.collectibles;
   }
   if (null == collectibles1) {
-    return { collectibles: "icon", profileEffect: "color", profileFrame: "height" };
+    return { collectibles: "t", profileEffect: "assign", profileFrame: "PX_16" };
   } else {
     const items = [];
     collectibles = collectibles.collectibles;

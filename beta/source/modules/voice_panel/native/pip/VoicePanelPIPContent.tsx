@@ -654,7 +654,7 @@ function Stream(participantId) {
   let layoutTransition;
   let obj5;
   let onStreamReady;
-  let tmp23;
+  let tmp22;
   let transitionCleanUp;
   let transitionState;
   participantId = participantId.participantId;
@@ -811,23 +811,23 @@ function Stream(participantId) {
   }, items7);
   if (stateFromStores === constants.ENDED) {
     const obj3 = { style: tmp.streamEmptyImage, resizeMode: "contain" };
-    tmp23 = closure_21(tmp2(20000).StreamEnded, obj3);
+    tmp22 = closure_21(tmp2(20000).StreamEnded, obj3);
   } else {
-    tmp23 = null;
+    tmp22 = null;
     if (stateFromStores !== tmp17.FAILED) {
-      let tmp18Result;
+      let tmp24Result;
       if (null != streamId) {
         const obj4 = { style: tmp5, participantId, children: closure_21(VideoStream, obj5) };
         obj5 = { useSurfaceDirectRenderer: surfaceDirectRendererExperiment, streamId, style: tmp.video, onSize: callback, onLayout: callback1, onReady: onStreamReady };
-        tmp18Result = tmp18(AnimatedVideoWrapper, obj4);
+        tmp24Result = tmp24(AnimatedVideoWrapper, obj4);
       } else {
         const obj6 = { participantId, layoutTransition };
-        tmp18Result = tmp18(User, obj6);
+        tmp24Result = tmp24(User, obj6);
       }
-      tmp23 = tmp18Result;
+      tmp22 = tmp24Result;
     }
   }
-  return tmp23;
+  return tmp22;
 }
 function getFocusedKey(id) {
   return id.id;

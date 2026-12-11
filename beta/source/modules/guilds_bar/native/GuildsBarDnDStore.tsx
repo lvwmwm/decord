@@ -108,7 +108,7 @@ const withEqualityFn = module_1260.createWithEqualityFn((arg0, arg1) => {
       obj.addBreadcrumb(obj2);
       if (null != dropSpecs) {
         const obj4 = react_native;
-        obj4.batchUpdates(() => closure_1_0({ dropSpecs: "includes" }));
+        obj4.batchUpdates(() => closure_1_0({ dropSpecs: "names" }));
         const _clearTimeout = clearTimeout;
         clearTimeout(c5);
         if (null == dragSpecs) {

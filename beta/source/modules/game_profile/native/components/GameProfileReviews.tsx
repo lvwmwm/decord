@@ -139,7 +139,7 @@ function OpenCriticReview(url) {
     opencritic = reviews.opencritic;
   }
   if (opencritic == null) {
-    opencritic = { topCriticRating: "icon", topCriticRatingCount: "color", tier: "height" };
+    opencritic = { topCriticRating: "t", topCriticRatingCount: "assign", tier: "PX_16" };
   }
   ({ tier, topCriticRating } = opencritic);
   if (topCriticRating == null) {

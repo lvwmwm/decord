@@ -29,7 +29,7 @@ export default function useEaseInEaseOutLayoutAnimations() {
     let easingResult2;
     const obj = PlatformUtils;
     if (obj.isAndroid()) {
-      return { entering: "icon", exiting: "color", layout: "height" };
+      return { entering: "t", exiting: "assign", layout: "PX_16" };
     } else {
       const ReduceMotion = tmp(1658).ReduceMotion;
       const tmp4 = stateFromStores ? ReduceMotion.Always : ReduceMotion.Never;
@@ -63,7 +63,7 @@ export function useTriggeredLayoutTransition() {
     let easingResult2;
     const obj = PlatformUtils;
     if (obj.isAndroid()) {
-      return { entering: "icon", exiting: "color", layout: "height" };
+      return { entering: "t", exiting: "assign", layout: "PX_16" };
     } else {
       const ReduceMotion = tmp(1658).ReduceMotion;
       const tmp4 = stateFromStores ? ReduceMotion.Always : ReduceMotion.Never;

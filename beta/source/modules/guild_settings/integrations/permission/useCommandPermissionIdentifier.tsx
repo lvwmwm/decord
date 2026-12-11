@@ -33,7 +33,7 @@ export function useCommandPermissionChannel(id, id2, getChannelIconComponentWith
     let channelName1;
     const tmp = closure_3;
     if (tmp) {
-      return { icon: "icon", name: "color", categoryName: "height" };
+      return { icon: "t", name: "assign", categoryName: "PX_16" };
     } else {
       const channel = ChannelStore.getChannel(closure_1);
       let parent_id;

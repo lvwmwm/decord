@@ -11009,7 +11009,7 @@ const items11 = [
                     }
                   });
                 }
-                let closure_10 = { video: "icon", audio: "color", totalBitrate: "height" };
+                let closure_10 = { video: "t", audio: "assign", totalBitrate: "PX_16" };
                 fn4 = function x(newQuality, arg1, arg2) {
                   let closure_0 = newQuality;
                   if (typeof newQuality.newQuality === "number") {

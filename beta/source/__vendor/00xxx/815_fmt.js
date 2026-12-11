@@ -68,6 +68,6 @@ export function warn(message, attributes) {
   }
   const scope = obj.scope;
   const obj2 = _INTERNAL_captureLog;
-  const obj3 = { level: "warn", message, attributes, severityNumber: "construct" };
+  const obj3 = { level: "warn", message, attributes, severityNumber: "constructor" };
   obj2._INTERNAL_captureLog(obj3, scope);
 }

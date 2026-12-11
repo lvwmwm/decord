@@ -193,7 +193,7 @@ let react = react_mod;
 let closure_7 = BadgeDirectoryStore.getSingleRequirementThreshold;
 ({ jsx: metroImportAll, jsxs: c9 } = Fragment);
 let createStyles = createStyles_mod;
-let obj = { tiers: obj2, tier: { alignItems: "center" }, tierTrack: obj3, connector: obj4, connectorIncoming: obj5, connectorOutgoing: obj6, connectorSpacer: { flex: 1 }, connectorFill: obj7, tierFrame: size, tierFrameCurrent: { borderWidth: 2, borderColor: nativeDefault.colors.BORDER_FOCUS }, tierFrameLocked: obj9, tierIconLocked: { opacity: 0.3 }, tierLabel: { textAlign: "center" }, footer: { padding: nativeDefault.space.PX_12 } };
+let obj = { tiers: obj2, tier: { alignItems: "center" }, tierTrack: obj3, connector: obj4, connectorIncoming: obj5, connectorOutgoing: obj6, connectorSpacer: { flex: 1 }, connectorFill: obj7, tierFrame: size, tierFrameCurrent: { borderWidth: 2, borderColor: nativeDefault.colors.BACKGROUND_BRAND }, tierFrameLocked: obj9, tierIconLocked: { opacity: 0.3 }, tierLabel: { textAlign: "center" }, footer: { padding: nativeDefault.space.PX_12 } };
 obj2 = { flexGrow: 1, paddingVertical: nativeDefault.space.PX_12 };
 createStyles = createStyles.createStyles;
 obj3 = { flexDirection: "row", alignItems: "center", alignSelf: "stretch", gap: nativeDefault.space.PX_4, marginBottom: nativeDefault.space.PX_4 };
@@ -202,7 +202,7 @@ obj5 = { borderTopRightRadius: nativeDefault.radii.round, borderBottomRightRadiu
 obj6 = { borderTopLeftRadius: nativeDefault.radii.round, borderBottomLeftRadius: nativeDefault.radii.round };
 obj7 = { height: "100%", backgroundColor: nativeDefault.colors.BACKGROUND_BRAND };
 size = { width: 60, height: 60, alignItems: "center", justifyContent: "center", borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL };
-({ borderWidth: 2, borderColor: nativeDefault.colors.BORDER_FOCUS });
+({ borderWidth: 2, borderColor: nativeDefault.colors.BACKGROUND_BRAND });
 obj9 = { backgroundColor: "transparent", borderWidth: 1.5, borderStyle: "dashed", borderColor: nativeDefault.colors.BORDER_STRONG };
 ({ padding: nativeDefault.space.PX_12 });
 let closure_10 = createStyles(obj);

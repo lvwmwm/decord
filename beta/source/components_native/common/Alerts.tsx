@@ -300,7 +300,7 @@ function renderAlertItem(arg0, item, transitionState, cleanUp) {
   const obj = { item, transitionState, cleanUp };
   return unpackModuleId(AlertWrapper, obj, arg0);
 }
-let closure_23 = Object.freeze({ renderAlert: "icon", renderKey: "color", props: "height" });
+let closure_23 = Object.freeze({ renderAlert: "t", renderKey: "assign", props: "PX_16" });
 const memoResult = react.memo(function Alerts() {
   let alertDismissable;
   let ref;
@@ -337,7 +337,7 @@ const memoResult = react.memo(function Alerts() {
           return <component />;
         };
       } else {
-        return { renderAlert: "icon", renderKey: "color", props: "height" };
+        return { renderAlert: "t", renderKey: "assign", props: "PX_16" };
       }
     }
   });

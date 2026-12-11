@@ -20,7 +20,7 @@ export function reflectionCreate(value) {
     let localName = nextResult.localName;
     if (!nextResult.opt) {
       if (tmp3.oneof) {
-        obj[tmp3.oneof] = { oneofKind: "includes" };
+        obj[tmp3.oneof] = { oneofKind: "names" };
       } else if (tmp3.repeat) {
         obj[localName] = [];
       } else {

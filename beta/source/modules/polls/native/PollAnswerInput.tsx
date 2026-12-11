@@ -243,9 +243,9 @@ export default function PollAnswerInput(answer) {
     accessibilityLabel: intl2.formatToPlainString(answer(channelId[11]).t["3+V8G9"], obj6),
     accessibilityHint: formatToPlainStringResult,
     maxLength,
-    returnKeyType: -1856908369,
-    required: -1697099351,
-    autoCorrect: 1370630225,
+    returnKeyType: 40,
+    required: 1904786513,
+    autoCorrect: null,
     "aria-invalid": error
   };
   const FormInput = tmp9(tmp10[22]).FormInput;

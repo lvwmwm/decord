@@ -199,7 +199,7 @@ let result = size.fileFinishedImporting("modules/application_commands/Applicatio
 export function getCachedCommand(type, commandId, applicationId) {
   let closure_0 = applicationId;
   if (null == commandId) {
-    return { application: "icon", command: "color", section: "height" };
+    return { application: "t", command: "assign", section: "PX_16" };
   } else {
     const userState = ApplicationCommandIndexStore.getUserState();
     const result2 = userState.result;
@@ -250,7 +250,7 @@ export function getCachedCommand(type, commandId, applicationId) {
         }
       }
     }
-    return { application: "icon", command: "color", section: "height" };
+    return { application: "t", command: "assign", section: "PX_16" };
   }
 }
 export function getCachedApplicationSection(type, CHAT, applicationId) {

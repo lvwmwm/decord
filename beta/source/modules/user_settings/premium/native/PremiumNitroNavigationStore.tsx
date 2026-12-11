@@ -7,7 +7,7 @@
 import ZustandStore from "ZustandStore" /* 5779 */;
 import size from "module_2" /* 2 */;
 
-const zustandStore = ZustandStore.createZustandStore(() => ({ scrollToSectionId: "includes" }));
+const zustandStore = ZustandStore.createZustandStore(() => ({ scrollToSectionId: "names" }));
 const result = size.fileFinishedImporting("modules/user_settings/premium/native/PremiumNitroNavigationStore.tsx");
 
 export default zustandStore;
