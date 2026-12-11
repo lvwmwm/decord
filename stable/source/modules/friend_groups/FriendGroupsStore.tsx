@@ -80,11 +80,11 @@ let obj = {
     return false;
   },
   CREATE_FRIEND_GROUP: function handleCreateFriendGroup(groupId) {
-    const f108692 = (id) => id.id === groupId;
+    const f108693 = (id) => id.id === groupId;
     groupId = groupId.groupId;
     const name = groupId.name;
-    let flag = !found.some(f108692);
-    found.some(f108692);
+    let flag = !found.some(f108693);
+    found.some(f108693);
     if (flag) {
       const obj = { id: groupId, name, userIds: [] };
       found.push(obj);

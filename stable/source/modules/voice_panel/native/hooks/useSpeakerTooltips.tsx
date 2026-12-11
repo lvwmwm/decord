@@ -46,13 +46,13 @@ export default function useSpeakerTooltips(targetRef, arg1) {
   let tmp17;
   let tmp18;
   let voiceUpsellDismissed;
-  const f118831 = () => {
+  const f118832 = () => {
     const obj = memo2;
     if (memo2.visible) {
       obj.onDismiss();
     }
   };
-  const f118832 = () => {
+  const f118833 = () => {
     const tmp = closure_1;
     if (!tmp) {
       callback1();
@@ -195,16 +195,16 @@ export default function useSpeakerTooltips(targetRef, arg1) {
     }
   }, items7);
   const items8 = [memo1];
-  const callback = obj2.useCallback(f118831, items8);
+  const callback = obj2.useCallback(f118832, items8);
   const items9 = [tmp, callback];
-  const effect1 = obj2.useEffect(f118832, items9);
+  const effect1 = obj2.useEffect(f118833, items9);
   const tmp6Result3 = require("useCoachmark");
   const coachmark = tmp6Result3.useCoachmark(targetRef, memo1);
   importDefault = tmp;
   const items10 = [memo2];
-  const callback1 = obj2.useCallback(f118831, items10);
+  const callback1 = obj2.useCallback(f118832, items10);
   const items11 = [tmp, callback1];
-  const effect2 = obj2.useEffect(f118832, items11);
+  const effect2 = obj2.useEffect(f118833, items11);
   const tmp6Result4 = require("useCoachmark");
   const coachmark1 = tmp6Result4.useCoachmark(targetRef, memo2);
 };

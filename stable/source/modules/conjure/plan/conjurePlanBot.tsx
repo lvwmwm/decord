@@ -10,11 +10,11 @@ import ConjureProjectTypes from "ConjureProjectTypes" /* 6993 */;
 import conjurePlanTags from "conjurePlanTags" /* 18858 */;
 import size from "module_2" /* 2 */;
 
-const f116729 = (bot) => {
+const f116730 = (bot) => {
   const str = bot.bot;
   return "" !== str.trim();
 };
-const f116730 = (item) => {
+const f116731 = (item) => {
   let bot;
   let obj2;
   let user;
@@ -32,7 +32,7 @@ const f116730 = (item) => {
   }
   return obj2;
 };
-const f116731 = (kind) => {
+const f116732 = (kind) => {
   let tmp = "command" === kind.kind;
   if (!tmp) {
     tmp = "user_command" === kind.kind || "message_command" === kind.kind;
@@ -127,14 +127,14 @@ export function getConjurePlanBotInteraction(bot) {
   return tmp2;
 }
 export function getConjurePlanExperienceBotExchanges(arr) {
-  const found = arr.filter(f116729);
+  const found = arr.filter(f116730);
   const substr = found.slice(0, 3);
-  return substr.map(f116730);
+  return substr.map(f116731);
 }
 export function mergeConjurePlanBotExchanges(arr, arg1) {
   if (0 !== arg1.length) {
     let items;
-    if (!arr.some(f116731)) {
+    if (!arr.some(f116732)) {
       items = [];
       items[HermesBuiltin.arraySpread(items, arr.slice(0, 2), 0)] = arg1[0];
     }
@@ -151,15 +151,15 @@ export function getConjurePlanSectionBotExchanges(kind, arg1, arg2) {
       example_exchanges = [];
     }
     let arr2 = arg1;
-    const found = example_exchanges.filter(f116729);
+    const found = example_exchanges.filter(f116730);
     const substr = found.slice(0, 3);
-    const mapped = substr.map(f116730);
+    const mapped = substr.map(f116731);
     if (mapped.length > 0) {
       arr2 = mapped;
     }
     if (0 !== arg2.length) {
       let items;
-      if (!arr2.some(f116731)) {
+      if (!arr2.some(f116732)) {
         items = [];
         let tmp2 = items;
         items[HermesBuiltin.arraySpread(items, arr2.slice(0, 2), 0)] = arg2[0];

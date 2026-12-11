@@ -314,7 +314,7 @@ export function getLeftWidgetSpecs(arg0, arg1, width) {
     point = { x: 0, y: 0 };
   }
   ({ width, height } = arg1);
-  const rect = { top: top + point.y, left: left + point.x, bottom: "isArray", right: "JSON" };
+  const rect = { top: top + point.y, left: left + point.x, bottom: "isArray", right: "AnalyticEvents" };
   ({ width: width2, height: height2 } = width);
   let num = 0;
   const tmp = getAnchorPercentageFromLayoutSize;
@@ -496,7 +496,7 @@ export function getRightWidgetSpecs(arg0, arg1, width) {
   return items;
 }
 export function convertFullCordsToMatchingOrientedCoords(top, top2) {
-  const rect = { top: "color", bottom: "color", left: "status", right: "setTimeout" };
+  const rect = { top: "t", bottom: "Symbol", left: "color", right: "user" };
   if (null != top2.top) {
     rect.top = top.top;
   }

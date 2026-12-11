@@ -58,7 +58,7 @@ export default function PlayableActivityFrameHeader(arg0) {
   let productName;
   let tmp9;
   let wrapperOffset;
-  const f135310 = () => {
+  const f135311 = () => {
     const obj = require("leaveFrame");
     return obj.leaveFrame(closure_1_0);
   };
@@ -67,7 +67,7 @@ export default function PlayableActivityFrameHeader(arg0) {
   let setMode;
   function onLeave() {
     setMode(ActivityPanelModes.DISCONNECTED);
-    const timerId = setTimeout(f135310, 400);
+    const timerId = setTimeout(f135311, 400);
   }
   let tmp = closure_9();
   const tmp4 = isClaimed(setMode[7])(playable.id);
@@ -133,7 +133,7 @@ export default function PlayableActivityFrameHeader(arg0) {
       } else {
         setMode(ActivityPanelModes.DISCONNECTED);
         const _setTimeout = setTimeout;
-        const timerId = setTimeout(f135310, 400);
+        const timerId = setTimeout(f135311, 400);
       }
     }
   };

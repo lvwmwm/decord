@@ -185,7 +185,7 @@ export default function PhoenixSettingsScreen() {
     const tmp5Result = require("PlatformUtils");
     const isAndroidResult = tmp5Result.isAndroid();
     const tmp2Result2 = bottom(4787);
-    obj6.note = string2(isAndroidResult ? tmp2Result2.IJohaD : tmp2Result2.sDKQNC);
+    obj6.note = string2(isAndroidResult ? tmp2Result2.EbZ9Ec : tmp2Result2.sDKQNC);
     const Button2 = tmp5(5699).Button;
     if (shouldLaunchPhoenix) {
       const obj7 = { variant: "secondary", text: intl6.string(bottom(4787).TUZMAM), loading: tmp10, onPress: callback2 };
@@ -221,7 +221,7 @@ export default function PhoenixSettingsScreen() {
   items4 = [, , ];
   const obj14 = { variant: "display-sm", style: tmp.heading, children: title };
   items4[0] = tmp16(require("Text/Text").Heading, obj14);
-  const obj15 = { variant: "body-sm/medium", color: "text-subtle", children: intl7.string(bottom(4787).yfoIbN) };
+  const obj15 = { variant: "body-sm/medium", color: "text-subtle", children: intl7.string(bottom(4787).Ej7Ybg) };
   const Text = tmp5(5692).Text;
   intl7 = tmp5(1112).intl;
   items4[1] = tmp16(Text, obj15);

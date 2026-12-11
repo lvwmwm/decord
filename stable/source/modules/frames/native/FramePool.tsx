@@ -29,7 +29,7 @@ function PooledFrame(frame) {
   let _undefined;
   let tmp2;
   let tmp3;
-  const f118522 = () => {
+  const f118523 = () => {
     const obj = { iframeId: makeIframeIdDefault(), proxyTicket };
     return obj;
   };
@@ -38,9 +38,9 @@ function PooledFrame(frame) {
   const id = frame.id;
   const proxyTicket = frame.data.proxyTicket;
   let obj = react;
-  [tmp2, tmp3] = iframeId(react.useState(f118522), 2);
+  [tmp2, tmp3] = iframeId(react.useState(f118523), 2);
   dependencyMap = tmp3;
-  const tmp = iframeId(react.useState(f118522), 2);
+  const tmp = iframeId(react.useState(f118523), 2);
   if (tmp2.proxyTicket !== proxyTicket) {
     let obj2 = { iframeId: proxyTicket(10265)(), proxyTicket };
     tmp3(obj2);

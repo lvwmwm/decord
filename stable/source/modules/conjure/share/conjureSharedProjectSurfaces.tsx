@@ -12,7 +12,7 @@ import size from "module_2" /* 2 */;
 
 let set;
 
-const f101806 = (item) => closure_1_3[item];
+const f101807 = (item) => closure_1_3[item];
 const items = [ConjureProjectTypes.ConjureSupportedSurface.APP_CHANNEL, _modDef4284.bHLrO8];
 const items1 = [items, , , , , , , ];
 const items2 = [ConjureProjectTypes.ConjureSupportedSurface.ACTIVITY, _modDef4284["hp+8nc"]];
@@ -49,11 +49,11 @@ export function conjureSharedProjectSurfaceLabels(supported_surfaces) {
   });
 }
 export function conjureSharedProjectTypes(supported_surfaces) {
-  set = new Set(supported_surfaces.map(f101806));
+  set = new Set(supported_surfaces.map(f101807));
   return closure_4.filter((item) => set.has(item));
 }
 export function conjureSharedProjectPrimaryType(arr) {
-  set = new Set(arr.map(f101806));
+  set = new Set(arr.map(f101807));
   let first = closure_5.filter((item) => set.has(item))[0];
   if (first == null) {
     first = null;

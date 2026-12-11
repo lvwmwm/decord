@@ -226,7 +226,7 @@ export default function GuildSettingsRoleSubscriptionTierEdit(guildId) {
   let obj7;
   let obj8;
   let tmp17;
-  const f121012 = (currentScene) => {
+  const f121013 = (currentScene) => {
     let DETAILS = currentScene.currentScene;
     if (DETAILS == null) {
       DETAILS = handleCreateOrUpdateFromEditState.DETAILS;
@@ -306,9 +306,9 @@ export default function GuildSettingsRoleSubscriptionTierEdit(guildId) {
       presentError(anyErrorMessage);
     }
   }, items1);
-  [tmp17, c14] = _slicedToArray(loading.useRoleTierEditStore(f121012), 2);
+  [tmp17, c14] = _slicedToArray(loading.useRoleTierEditStore(f121013), 2);
   const items2 = [navigation, hasChanges, first1, loading, callback];
-  _slicedToArray(loading.useRoleTierEditStore(f121012), 2);
+  _slicedToArray(loading.useRoleTierEditStore(f121013), 2);
   const layoutEffect1 = obj.useLayoutEffect(() => {
     let onPress;
     let title;

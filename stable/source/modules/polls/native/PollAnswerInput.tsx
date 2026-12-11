@@ -239,13 +239,13 @@ export default function PollAnswerInput(answer) {
     blurOnSubmit: false,
     style: tmp.pollAnswerTextInput,
     selectionColor: "color",
-    textContentType: -1370422447,
+    textContentType: 16192375614642940000000000000000000000000000000000000000000000000000000000000000000,
     accessibilityLabel: intl2.formatToPlainString(answer(channelId[11]).t["3+V8G9"], obj6),
     accessibilityHint: formatToPlainStringResult,
     maxLength,
-    returnKeyType: 0,
-    required: 0,
-    autoCorrect: 1090519040,
+    returnKeyType: 70844522,
+    required: 58785792,
+    autoCorrect: 14155776,
     "aria-invalid": error
   };
   const FormInput = tmp9(tmp10[22]).FormInput;

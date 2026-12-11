@@ -63,7 +63,7 @@ const obj2 = {
     guildId = guildId.guildId;
     const count = guildId.count;
     if (null == closure_6[guildId]) {
-      closure_6[guildId] = { activeChannelsCount: "t", onlineCount: "color", memberCount: "IconComponent" };
+      closure_6[guildId] = { activeChannelsCount: "t", onlineCount: "color", memberCount: "t" };
     }
     closure_6[guildId].memberCount = count;
   },
@@ -71,7 +71,7 @@ const obj2 = {
     guildId = guildId.guildId;
     const count = guildId.count;
     if (null == closure_6[guildId]) {
-      closure_6[guildId] = { activeChannelsCount: "t", onlineCount: "color", memberCount: "IconComponent" };
+      closure_6[guildId] = { activeChannelsCount: "t", onlineCount: "color", memberCount: "t" };
     }
     closure_6[guildId].onlineCount = count;
   },
@@ -79,7 +79,7 @@ const obj2 = {
     guildId = guildId.guildId;
     const count = guildId.count;
     if (null == closure_6[guildId]) {
-      closure_6[guildId] = { activeChannelsCount: "t", onlineCount: "color", memberCount: "IconComponent" };
+      closure_6[guildId] = { activeChannelsCount: "t", onlineCount: "color", memberCount: "t" };
     }
     closure_6[guildId].activeChannelsCount = count;
   }

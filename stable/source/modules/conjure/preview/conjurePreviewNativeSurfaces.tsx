@@ -215,15 +215,15 @@ let obj = {
   },
   [RPCCommands.REQUEST_DEVICE_PERMISSIONS]: (args) => {
     let found;
-    const f107532 = (permission) => ({ permission, state: "denied" });
+    const f107533 = (permission) => ({ permission, state: "denied" });
     if (Array.isArray(args.args.permissions)) {
       const permissions = args.args.permissions;
       found = permissions.filter((item) => typeof item === "string");
     } else {
       found = [];
     }
-    obj = { result: { permissions: found.map(f107532) }, answered: "denied; an agent may not grant device access", options: found };
-    ({ permissions: found.map(f107532) });
+    obj = { result: { permissions: found.map(f107533) }, answered: "denied; an agent may not grant device access", options: found };
+    ({ permissions: found.map(f107533) });
     return obj;
   },
   [RPCCommands.CAPTURE_SCREEN]: () => ({ result: { status: "permission_denied" }, answered: "denied; an agent may not capture the screen" }),

@@ -423,7 +423,7 @@
 { "file": "__polyfill/00xxx/module_820.js", "size": 15193 }
 { "file": "__polyfill/00xxx/module_83.js", "size": 351 }
 { "file": "__polyfill/00xxx/module_841.js", "size": 40175 }
-{ "file": "__polyfill/00xxx/module_842.js", "size": 11502 }
+{ "file": "__polyfill/00xxx/module_842.js", "size": 11503 }
 { "file": "__polyfill/00xxx/module_848.js", "size": 533 }
 { "file": "__polyfill/00xxx/module_85.js", "size": 6561 }
 { "file": "__polyfill/00xxx/module_850.js", "size": 17508 }
@@ -593,7 +593,7 @@
 { "file": "__polyfill/01xxx/module_1544.js", "size": 1077 }
 { "file": "__polyfill/01xxx/module_1545.js", "size": 764 }
 { "file": "__polyfill/01xxx/module_1548.js", "size": 17977 }
-{ "file": "__polyfill/01xxx/module_1552.js", "size": 6551 }
+{ "file": "__polyfill/01xxx/module_1552.js", "size": 6541 }
 { "file": "__polyfill/01xxx/module_1554.js", "size": 1471 }
 { "file": "__polyfill/01xxx/module_1555.js", "size": 465 }
 { "file": "__polyfill/01xxx/module_1556.js", "size": 12357 }
@@ -930,7 +930,7 @@
 { "file": "__polyfill/05xxx/module_5212.js", "size": 2859 }
 { "file": "__polyfill/05xxx/module_5213.js", "size": 11551 }
 { "file": "__polyfill/05xxx/module_5214.js", "size": 6615 }
-{ "file": "__polyfill/05xxx/module_5215.js", "size": 10571 }
+{ "file": "__polyfill/05xxx/module_5215.js", "size": 10577 }
 { "file": "__polyfill/05xxx/module_5294.js", "size": 2417 }
 { "file": "__polyfill/05xxx/module_5295.js", "size": 1522 }
 { "file": "__polyfill/05xxx/module_5320.js", "size": 5493 }
@@ -1419,7 +1419,7 @@
 { "file": "__polyfill/13xxx/module_13892.js", "size": 3406 }
 { "file": "__polyfill/14xxx/module_14274.js", "size": 849 }
 { "file": "__polyfill/14xxx/module_14695.js", "size": 1052 }
-{ "file": "__polyfill/14xxx/module_14701.js", "size": 37118 }
+{ "file": "__polyfill/14xxx/module_14701.js", "size": 37122 }
 { "file": "__polyfill/14xxx/module_14704.js", "size": 994 }
 { "file": "__polyfill/14xxx/module_14708.js", "size": 4177 }
 { "file": "__polyfill/14xxx/module_14711.js", "size": 54303 }
@@ -1588,7 +1588,7 @@
 { "file": "__polyfill/15xxx/module_15888.js", "size": 2631 }
 { "file": "__polyfill/15xxx/module_15889.js", "size": 4658 }
 { "file": "__polyfill/16xxx/module_16072.js", "size": 603 }
-{ "file": "__polyfill/16xxx/module_16805.js", "size": 494816 }
+{ "file": "__polyfill/16xxx/module_16805.js", "size": 495428 }
 { "file": "__polyfill/17xxx/module_17239.js", "size": 497 }
 { "file": "__polyfill/17xxx/module_17240.js", "size": 1147 }
 { "file": "__polyfill/17xxx/module_17244.js", "size": 11056 }
@@ -1625,7 +1625,7 @@
 { "file": "__vendor/00xxx/149_topLevelTypeToEventType.js", "size": 3038 }
 { "file": "__vendor/00xxx/153_NativePerformanceCxx.js", "size": 683 }
 { "file": "__vendor/00xxx/155_setUpPerformanceModern.js", "size": 2554 }
-{ "file": "__vendor/00xxx/156_Performance_public.js", "size": 20390 }
+{ "file": "__vendor/00xxx/156_Performance_public.js", "size": 20379 }
 { "file": "__vendor/00xxx/162_PerformanceEventTiming.js", "size": 7703 }
 { "file": "__vendor/00xxx/163_PerformanceEntry.js", "size": 1338 }
 { "file": "__vendor/00xxx/164_warnNoNativePerformance.js", "size": 647 }
@@ -1704,7 +1704,7 @@
 { "file": "__vendor/00xxx/323_clamp.js", "size": 311 }
 { "file": "__vendor/00xxx/324_CellRenderMask.js", "size": 4942 }
 { "file": "__vendor/00xxx/327_memoizeOne.js", "size": 1470 }
-{ "file": "__vendor/00xxx/328_Image.js", "size": 11243 }
+{ "file": "__vendor/00xxx/328_Image.js", "size": 11231 }
 { "file": "__vendor/00xxx/329_ImageLoader.js", "size": 302 }
 { "file": "__vendor/00xxx/332_convertObjectFitToResizeMode.js", "size": 444 }
 { "file": "__vendor/00xxx/333_unstable_setImageComponentDecorator.js", "size": 1576 }
@@ -1932,7 +1932,7 @@
 { "file": "__vendor/00xxx/703_GEN_AI_CONVERSATION_ID_ATTRIBUTE.js", "size": 1545 }
 { "file": "__vendor/00xxx/704_SPAN_STATUS_ERROR.js", "size": 3046 }
 { "file": "__vendor/00xxx/706_AsyncContextStack.js", "size": 8427 }
-{ "file": "__vendor/00xxx/707_Scope.js", "size": 17718 }
+{ "file": "__vendor/00xxx/707_Scope.js", "size": 17708 }
 { "file": "__vendor/00xxx/709_closeSession.js", "size": 3955 }
 { "file": "__vendor/00xxx/71_defineLazyObjectProperty.js", "size": 1524 }
 { "file": "__vendor/00xxx/710_merge.js", "size": 1042 }
@@ -1979,7 +1979,7 @@
 { "file": "__vendor/00xxx/787_generateIteratee.js", "size": 5444 }
 { "file": "__vendor/00xxx/788_basename.js", "size": 6868 }
 { "file": "__vendor/00xxx/789_DB_OPERATIONS_TO_INSTRUMENT.js", "size": 20930 }
-{ "file": "__vendor/00xxx/79_insetsDiffer.js", "size": 522 }
+{ "file": "__vendor/00xxx/79_insetsDiffer.js", "size": 512 }
 { "file": "__vendor/00xxx/790_applyZodErrorsToEvent.js", "size": 5606 }
 { "file": "__vendor/00xxx/791_thirdPartyErrorFilterIntegration.js", "size": 5710 }
 { "file": "__vendor/00xxx/793_featureFlagsIntegration.js", "size": 925 }
@@ -2014,11 +2014,11 @@
 { "file": "__vendor/00xxx/827_instrumentOpenAiClient.js", "size": 23469 }
 { "file": "__vendor/00xxx/828_extractRequestParameters.js", "size": 15377 }
 { "file": "__vendor/00xxx/829_INSTRUMENTED_METHODS.js", "size": 819 }
-{ "file": "__vendor/00xxx/830_instrumentStream.js", "size": 45230 }
+{ "file": "__vendor/00xxx/830_instrumentStream.js", "size": 45219 }
 { "file": "__vendor/00xxx/834_instrumentAnthropicAiClient.js", "size": 23333 }
 { "file": "__vendor/00xxx/835_messagesFromParams.js", "size": 3353 }
 { "file": "__vendor/00xxx/836_ANTHROPIC_AI_INSTRUMENTED_METHODS.js", "size": 479 }
-{ "file": "__vendor/00xxx/837_instrumentAsyncIterableStream.js", "size": 46908 }
+{ "file": "__vendor/00xxx/837_instrumentAsyncIterableStream.js", "size": 46890 }
 { "file": "__vendor/00xxx/838_extractModel.js", "size": 20817 }
 { "file": "__vendor/00xxx/839_CHATS_CREATE_METHOD.js", "size": 560 }
 { "file": "__vendor/00xxx/84_AssetRegistry.js", "size": 292 }
@@ -2165,7 +2165,7 @@
 { "file": "__vendor/01xxx/1063_defaultConfiguration.js", "size": 1582 }
 { "file": "__vendor/01xxx/1064_defaultButtonStyles.js", "size": 3064 }
 { "file": "__vendor/01xxx/1065_feedbackIcon.js", "size": 15284 }
-{ "file": "__vendor/01xxx/1067_FeedbackWidget.js", "size": 31335 }
+{ "file": "__vendor/01xxx/1067_FeedbackWidget.js", "size": 31323 }
 { "file": "__vendor/01xxx/1068_sentryLogo.js", "size": 1570 }
 { "file": "__vendor/01xxx/1100_locationsAreEqual.js", "size": 43400 }
 { "file": "__vendor/01xxx/1101_resolvePathname.js", "size": 215 }
@@ -2274,7 +2274,7 @@
 { "file": "__vendor/01xxx/1287_Request.js", "size": 26636 }
 { "file": "__vendor/01xxx/1288_type.js", "size": 6846 }
 { "file": "__vendor/01xxx/1294_getSideChannel.js", "size": 1398 }
-{ "file": "__vendor/01xxx/1296_GetIntrinsic.js", "size": 27194 }
+{ "file": "__vendor/01xxx/1296_GetIntrinsic.js", "size": 26810 }
 { "file": "__vendor/01xxx/1300_hasNativeSymbols.js", "size": 953 }
 { "file": "__vendor/01xxx/1301_hasSymbols.js", "size": 2645 }
 { "file": "__vendor/01xxx/1307_callBindBasic.js", "size": 608 }
@@ -2552,7 +2552,7 @@
 { "file": "__vendor/01xxx/1843_clamp.js", "size": 8882 }
 { "file": "__vendor/01xxx/1844_utilNative.js", "size": 5878 }
 { "file": "__vendor/01xxx/1845_IN_STYLE_UPDATER.js", "size": 25233 }
-{ "file": "__vendor/01xxx/1850_decay.js", "size": 8186 }
+{ "file": "__vendor/01xxx/1850_decay.js", "size": 8195 }
 { "file": "__vendor/01xxx/1851_SLOPE_FACTOR.js", "size": 321 }
 { "file": "__vendor/01xxx/1853_rubberBandDecay.js", "size": 2682 }
 { "file": "__vendor/01xxx/1854_rigidDecay.js", "size": 2327 }
@@ -5397,7 +5397,7 @@
 { "file": "__vendor/05xxx/5441_react-native.js", "size": 372 }
 { "file": "__vendor/05xxx/5442_InterceptingGestureDetector.js", "size": 9044 }
 { "file": "__vendor/05xxx/5443_react.js", "size": 512 }
-{ "file": "__vendor/05xxx/5444_VirtualDetector.js", "size": 4371 }
+{ "file": "__vendor/05xxx/5444_VirtualDetector.js", "size": 4422 }
 { "file": "__vendor/05xxx/5451_react.js", "size": 970 }
 { "file": "__vendor/05xxx/5452_eventHandler.js", "size": 6898 }
 { "file": "__vendor/05xxx/5453_useReanimatedEventHandler.js", "size": 4636 }
@@ -5502,7 +5502,7 @@
 { "file": "__vendor/05xxx/5624_react-native.js", "size": 274 }
 { "file": "__vendor/05xxx/5625_react.js", "size": 829 }
 { "file": "__vendor/05xxx/5626_react-native.js", "size": 294 }
-{ "file": "__vendor/05xxx/5627_StickyHeaders.js", "size": 7102 }
+{ "file": "__vendor/05xxx/5627_StickyHeaders.js", "size": 7114 }
 { "file": "__vendor/05xxx/5628_ViewHolder.js", "size": 4988 }
 { "file": "__vendor/05xxx/5629_ScrollAnchor.js", "size": 1409 }
 { "file": "__vendor/05xxx/5630_ViewHolderCollection.js", "size": 4401 }
@@ -6587,7 +6587,7 @@
 { "file": "__vendor/11xxx/11256_dealWithAnimation.js", "size": 3125 }
 { "file": "__vendor/11xxx/11257_react.js", "size": 1911 }
 { "file": "__vendor/11xxx/11258_ScrollViewGesture.js", "size": 31770 }
-{ "file": "__vendor/11xxx/11259_usePanGestureProxy.js", "size": 6286 }
+{ "file": "__vendor/11xxx/11259_usePanGestureProxy.js", "size": 6288 }
 { "file": "__vendor/11xxx/11260_react.js", "size": 474 }
 { "file": "__vendor/11xxx/11261_ItemRenderer.js", "size": 3974 }
 { "file": "__vendor/11xxx/11262_useVisibleRanges.js", "size": 5096 }
@@ -6645,7 +6645,7 @@
 { "file": "__vendor/11xxx/11566_AssetRegistry.js", "size": 454 }
 { "file": "__vendor/11xxx/11568_AssetRegistry.js", "size": 464 }
 { "file": "__vendor/11xxx/11638_AnimatedLegendList.js", "size": 20338 }
-{ "file": "__vendor/11xxx/11639_LegendList.js", "size": 1025162 }
+{ "file": "__vendor/11xxx/11639_LegendList.js", "size": 1025243 }
 { "file": "__vendor/11xxx/11650_AssetRegistry.js", "size": 422 }
 { "file": "__vendor/11xxx/11651_AssetRegistry.js", "size": 423 }
 { "file": "__vendor/11xxx/11652_AssetRegistry.js", "size": 424 }
@@ -7762,9 +7762,9 @@
 { "file": "components_native/chat/JumpToPresentButton.tsx", "size": 4304 }
 { "file": "components_native/common/ActionButton.tsx", "size": 1039 }
 { "file": "components_native/common/Alert.tsx", "size": 13276 }
-{ "file": "components_native/common/Alerts.tsx", "size": 14059 }
+{ "file": "components_native/common/Alerts.tsx", "size": 14035 }
 { "file": "components_native/common/Carousel.tsx", "size": 4935 }
-{ "file": "components_native/common/ChatPreview.tsx", "size": 26906 }
+{ "file": "components_native/common/ChatPreview.tsx", "size": 26892 }
 { "file": "components_native/common/color_picker/ColorBlock.tsx", "size": 3296 }
 { "file": "components_native/common/color_picker/RoleColorPickerActionSheet.tsx", "size": 5117 }
 { "file": "components_native/common/CountDown.tsx", "size": 4155 }
@@ -9778,7 +9778,7 @@
 { "file": "discord_common/js/packages/flux/LoggingUtils.tsx", "size": 7931 }
 { "file": "discord_common/js/packages/flux/PersistedStore.tsx", "size": 12251 }
 { "file": "discord_common/js/packages/flux/Store.tsx", "size": 6776 }
-{ "file": "discord_common/js/packages/flux/useStateFromStores.tsx", "size": 2957 }
+{ "file": "discord_common/js/packages/flux/useStateFromStores.tsx", "size": 2973 }
 { "file": "discord_common/js/packages/flux/useStateFromStoresPerformanceDebugging.tsx", "size": 8608 }
 { "file": "discord_common/js/packages/http-utils/convertSkemaError.tsx", "size": 1119 }
 { "file": "discord_common/js/packages/http-utils/HTTPUtils.tsx", "size": 22092 }
@@ -10364,7 +10364,7 @@
 { "file": "intl/defaultMessageProxy.tsx", "size": 831 }
 { "file": "intl/improperGetEnglishIntlMessageText.tsx", "size": 715 }
 { "file": "intl/index.native.tsx", "size": 3156 }
-{ "file": "intl/IntlLoaderStore.tsx", "size": 11691 }
+{ "file": "intl/IntlLoaderStore.tsx", "size": 11683 }
 { "file": "intl/locale-data/formatjs.tsx", "size": 2494 }
 { "file": "intl/locale-data/moment.tsx", "size": 2422 }
 { "file": "intl/messages/en-US.messages.js", "size": 7937 }
@@ -10444,7 +10444,7 @@
 { "file": "lib/uploader/native/getPreCompressionFileSize.tsx", "size": 2205 }
 { "file": "lib/uploader/stageAttachmentFiles.tsx", "size": 2795 }
 { "file": "lib/uploader/Upload.tsx", "size": 2486 }
-{ "file": "lib/uploader/UploaderBase.tsx", "size": 17177 }
+{ "file": "lib/uploader/UploaderBase.tsx", "size": 17166 }
 { "file": "lib/uploader/UploaderQueue.tsx", "size": 4127 }
 { "file": "lib/uploader/UploadTargets.tsx", "size": 2819 }
 { "file": "lib/uploader/UploadUtils.tsx", "size": 8477 }
@@ -10847,7 +10847,7 @@
 { "file": "modules/analytics_sessions/SkippedClientHeartbeatUtil.tsx", "size": 828 }
 { "file": "modules/analytics/sendUnloadRequest.tsx", "size": 338 }
 { "file": "modules/analytics/updateDynamicSuperProperties.tsx", "size": 1526 }
-{ "file": "modules/animations/native/useEaseInEaseOutLayoutAnimations.tsx", "size": 3974 }
+{ "file": "modules/animations/native/useEaseInEaseOutLayoutAnimations.tsx", "size": 3950 }
 { "file": "modules/api_request_config/native/ApiRequestConfigManager.tsx", "size": 1948 }
 { "file": "modules/app_analytics/AnalyticsLocation.tsx", "size": 39426 }
 { "file": "modules/app_analytics/AnalyticsLocationsProvider.tsx", "size": 824 }
@@ -10947,7 +10947,7 @@
 { "file": "modules/app_icons/native/SettingsItemAppIcon.tsx", "size": 1658 }
 { "file": "modules/app_launcher/AppLauncherConstants.tsx", "size": 1150 }
 { "file": "modules/app_launcher/AppLauncherLastUsedCommandStore.tsx", "size": 1918 }
-{ "file": "modules/app_launcher/AppLauncherStore.tsx", "size": 3770 }
+{ "file": "modules/app_launcher/AppLauncherStore.tsx", "size": 3771 }
 { "file": "modules/app_launcher/AppLauncherTypes.tsx", "size": 1162 }
 { "file": "modules/app_launcher/hooks/useAppLauncherFrecents.tsx", "size": 7558 }
 { "file": "modules/app_launcher/hooks/useAppsInThisServer.tsx", "size": 4099 }
@@ -11061,7 +11061,7 @@
 { "file": "modules/app_startup/AllCacheStores.native.tsx", "size": 2620 }
 { "file": "modules/app_startup/AllGatewayConnectionStores.native.tsx", "size": 17015 }
 { "file": "modules/app_startup/awaitExperiments.tsx", "size": 801 }
-{ "file": "modules/app_startup/ManagerRegistry.native.tsx", "size": 37534 }
+{ "file": "modules/app_startup/ManagerRegistry.native.tsx", "size": 37639 }
 { "file": "modules/app_startup/ManagerRegistryShared.tsx", "size": 2373 }
 { "file": "modules/app_startup/native/DeepLinkProcessor/DeepLinkEventMapping.tsx", "size": 991 }
 { "file": "modules/app_startup/native/DeepLinkProcessor/DeepLinkProcessor.tsx", "size": 1965 }
@@ -11115,7 +11115,7 @@
 { "file": "modules/application_commands/ApplicationCommandIndexActionCreators.tsx", "size": 9503 }
 { "file": "modules/application_commands/ApplicationCommandIndexStore.tsx", "size": 83473 }
 { "file": "modules/application_commands/ApplicationCommandOptionUtils.tsx", "size": 11236 }
-{ "file": "modules/application_commands/ApplicationCommandQueryApi.tsx", "size": 23657 }
+{ "file": "modules/application_commands/ApplicationCommandQueryApi.tsx", "size": 23633 }
 { "file": "modules/application_commands/ApplicationCommandQueryTypes.tsx", "size": 553 }
 { "file": "modules/application_commands/ApplicationCommandStore.tsx", "size": 14039 }
 { "file": "modules/application_commands/ApplicationCommandTypes.tsx", "size": 2917 }
@@ -11338,7 +11338,7 @@
 { "file": "modules/badges/native/useBadgeDirectoryNuxCoachmarkVariant.tsx", "size": 1815 }
 { "file": "modules/badges/native/useBadgeDirectoryNuxEntryPoint.tsx", "size": 988 }
 { "file": "modules/badges/native/useCanOpenBadgeDirectoryFromProfile.tsx", "size": 989 }
-{ "file": "modules/badges/PendingBadgeSettings.tsx", "size": 12687 }
+{ "file": "modules/badges/PendingBadgeSettings.tsx", "size": 12682 }
 { "file": "modules/badges/trackBadgeDirectoryAction.tsx", "size": 3184 }
 { "file": "modules/badges/useBadgeDirectoryBadgeIndicators.tsx", "size": 2819 }
 { "file": "modules/badges/useBadgeDirectoryNuxPopoverVariant.tsx", "size": 5164 }
@@ -11588,14 +11588,14 @@
 { "file": "modules/chat_input/native/accessories/ChatInputImageCarousel.tsx", "size": 1868 }
 { "file": "modules/chat_input/native/accessories/ChatInputNotificationNudge.tsx", "size": 10575 }
 { "file": "modules/chat_input/native/accessories/ChatInputSendButton.tsx", "size": 8843 }
-{ "file": "modules/chat_input/native/accessories/ChatInputSendUtils.tsx", "size": 19266 }
+{ "file": "modules/chat_input/native/accessories/ChatInputSendUtils.tsx", "size": 19426 }
 { "file": "modules/chat_input/native/action_buttons/ChatInputActionButton.tsx", "size": 3898 }
 { "file": "modules/chat_input/native/action_buttons/ChatInputActionButtonApps.tsx", "size": 5867 }
 { "file": "modules/chat_input/native/action_buttons/ChatInputActionButtonGift.tsx", "size": 8654 }
 { "file": "modules/chat_input/native/action_buttons/ChatInputActionButtonGiftOrThread.tsx", "size": 3080 }
 { "file": "modules/chat_input/native/action_buttons/ChatInputActionButtonTransitionItem.tsx", "size": 6499 }
 { "file": "modules/chat_input/native/action_buttons/ChatInputActions.tsx", "size": 15124 }
-{ "file": "modules/chat_input/native/action_buttons/ChatInputRightActions.tsx", "size": 5582 }
+{ "file": "modules/chat_input/native/action_buttons/ChatInputRightActions.tsx", "size": 5571 }
 { "file": "modules/chat_input/native/action_buttons/useChatInputFloatingBounce.tsx", "size": 6528 }
 { "file": "modules/chat_input/native/action_buttons/useChatInputFloatingWidth.tsx", "size": 2653 }
 { "file": "modules/chat_input/native/ApplicationCommandOptionValueParser.tsx", "size": 21936 }
@@ -11973,7 +11973,7 @@
 { "file": "modules/collectibles/nameplates/native/NameplateCardPreview.tsx", "size": 3485 }
 { "file": "modules/collectibles/nameplates/native/NameplateDummyUserPreview.tsx", "size": 4273 }
 { "file": "modules/collectibles/nameplates/native/NameplatePreview.tsx", "size": 6411 }
-{ "file": "modules/collectibles/nameplates/native/NameplateProductPreview.tsx", "size": 7471 }
+{ "file": "modules/collectibles/nameplates/native/NameplateProductPreview.tsx", "size": 7476 }
 { "file": "modules/collectibles/nameplates/native/NameplateUtils.tsx", "size": 899 }
 { "file": "modules/collectibles/nameplates/types.tsx", "size": 710 }
 { "file": "modules/collectibles/nameplates/useNameplateSections.tsx", "size": 3502 }
@@ -12121,7 +12121,7 @@
 { "file": "modules/collectibles/records/CollectiblesMarketingCoachmarkRecord.tsx", "size": 3636 }
 { "file": "modules/collectibles/records/CollectiblesMarketingRecord.tsx", "size": 2258 }
 { "file": "modules/collectibles/records/CollectiblesMarketingTabTooltipRecord.tsx", "size": 3406 }
-{ "file": "modules/collectibles/records/CollectiblesProductRecord.tsx", "size": 16533 }
+{ "file": "modules/collectibles/records/CollectiblesProductRecord.tsx", "size": 16538 }
 { "file": "modules/collectibles/records/CollectiblesPurchaseRecord.tsx", "size": 4587 }
 { "file": "modules/collectibles/records/CollectiblesShopHomeRecord.tsx", "size": 1958 }
 { "file": "modules/collectibles/records/CollectiblesStoreListingRecord.tsx", "size": 2848 }
@@ -13448,7 +13448,7 @@
 { "file": "modules/external_pip/ExternalPipViewVideo.android.tsx", "size": 9940 }
 { "file": "modules/external_pip/getExternalPipTileNativeId.tsx", "size": 424 }
 { "file": "modules/external_pip/useExternalPipEnabler.android.tsx", "size": 1751 }
-{ "file": "modules/external_pip/useExternalPipParticipant.android.tsx", "size": 5357 }
+{ "file": "modules/external_pip/useExternalPipParticipant.android.tsx", "size": 5302 }
 { "file": "modules/external_pip/useExternalPipSelectedTile.android.tsx", "size": 3152 }
 { "file": "modules/fastest_list/FastestList.android.tsx", "size": 9383 }
 { "file": "modules/fastest_list/FastestList.ios.tsx", "size": 7966 }
@@ -13458,7 +13458,7 @@
 { "file": "modules/fastest_list/placeholders/useFastestListTableRowPlaceholderConfig.native.tsx", "size": 3662 }
 { "file": "modules/fastest_list/props/FastestListPropsPlaceholder.tsx", "size": 417 }
 { "file": "modules/fastest_list/props/useFastestListPropsEstimatedListSize.native.tsx", "size": 970 }
-{ "file": "modules/fastest_list/props/useFastestListPropsPlaceholder.android.tsx", "size": 7384 }
+{ "file": "modules/fastest_list/props/useFastestListPropsPlaceholder.android.tsx", "size": 8451 }
 { "file": "modules/fastest_list/props/useFastestListPropsScrollReporting.native.tsx", "size": 2085 }
 { "file": "modules/fastest_list/useFastestListComputedStyles.android.tsx", "size": 4344 }
 { "file": "modules/fastest_list/useFastestListSections.android.tsx", "size": 4992 }
@@ -13754,7 +13754,7 @@
 { "file": "modules/game_detection/calculateSteamReviewScoreDescription.tsx", "size": 2315 }
 { "file": "modules/game_detection/Constants.tsx", "size": 1583 }
 { "file": "modules/game_detection/fetchDetectableGames.tsx", "size": 4600 }
-{ "file": "modules/game_detection/GameAnalyticsUtils.tsx", "size": 3715 }
+{ "file": "modules/game_detection/GameAnalyticsUtils.tsx", "size": 3717 }
 { "file": "modules/game_detection/GameDetectionDebugLevel.tsx", "size": 397 }
 { "file": "modules/game_detection/GameDetectionTypes.tsx", "size": 2554 }
 { "file": "modules/game_detection/native/GameIcon.tsx", "size": 3647 }
@@ -13895,7 +13895,7 @@
 { "file": "modules/game_profile/native/components/GameProfileNavigationHeader.tsx", "size": 7636 }
 { "file": "modules/game_profile/native/components/GameProfileRankPill.tsx", "size": 2354 }
 { "file": "modules/game_profile/native/components/GameProfileReportButton.tsx", "size": 1715 }
-{ "file": "modules/game_profile/native/components/GameProfileReviews.tsx", "size": 16291 }
+{ "file": "modules/game_profile/native/components/GameProfileReviews.tsx", "size": 16279 }
 { "file": "modules/game_profile/native/components/GameProfileScreen.tsx", "size": 18487 }
 { "file": "modules/game_profile/native/components/GameProfileSection.tsx", "size": 4106 }
 { "file": "modules/game_profile/native/components/GameProfileShopCarousel.tsx", "size": 5538 }
@@ -14033,7 +14033,7 @@
 { "file": "modules/global_discovery_servers/GlobalDiscoveryServersSearchCountsStore.tsx", "size": 4403 }
 { "file": "modules/global_discovery_servers/GlobalDiscoveryServersSearchLayoutStore.tsx", "size": 1702 }
 { "file": "modules/global_discovery_servers/GlobalDiscoveryServersSearchResultsStore.tsx", "size": 9086 }
-{ "file": "modules/global_discovery_servers/GlobalDiscoveryServersUtils.tsx", "size": 10712 }
+{ "file": "modules/global_discovery_servers/GlobalDiscoveryServersUtils.tsx", "size": 11025 }
 { "file": "modules/global_discovery_servers/GuildDiscoveryCategoryActionCreators.tsx", "size": 16726 }
 { "file": "modules/global_discovery_servers/GuildDiscoveryCategoryStore.tsx", "size": 4069 }
 { "file": "modules/global_discovery/games/GlobalDiscoveryGames.messages.js", "size": 846 }
@@ -14113,7 +14113,7 @@
 { "file": "modules/guild_action_sheet/native/GuildActionSheetAnalyticsUtils.tsx", "size": 921 }
 { "file": "modules/guild_action_sheet/native/GuildActionSheetTypes.tsx", "size": 441 }
 { "file": "modules/guild_action_sheet/native/GuildActionSheetUtils.tsx", "size": 1360 }
-{ "file": "modules/guild_action_sheet/native/GuildHeaderCountsStore.tsx", "size": 3069 }
+{ "file": "modules/guild_action_sheet/native/GuildHeaderCountsStore.tsx", "size": 3033 }
 { "file": "modules/guild_action_sheet/native/openGuildActionSheet.tsx", "size": 2239 }
 { "file": "modules/guild_action_sheet/native/useGuildHeaderCounts.tsx", "size": 2987 }
 { "file": "modules/guild_antiraid/getGuildSafetyAlertsChannelId.tsx", "size": 623 }
@@ -14330,7 +14330,7 @@
 { "file": "modules/guild_mod_dash_member_safety/GuildMemberSafetyMembers.tsx", "size": 9468 }
 { "file": "modules/guild_mod_dash_member_safety/GuildMemberSafetyPageStore.tsx", "size": 24524 }
 { "file": "modules/guild_mod_dash_member_safety/GuildMemberSafetyPagination.tsx", "size": 7811 }
-{ "file": "modules/guild_mod_dash_member_safety/GuildMemberSafetySearch.tsx", "size": 11692 }
+{ "file": "modules/guild_mod_dash_member_safety/GuildMemberSafetySearch.tsx", "size": 11699 }
 { "file": "modules/guild_mod_dash_member_safety/GuildMemberSafetySearchUtils.tsx", "size": 809 }
 { "file": "modules/guild_mod_dash_member_safety/MemberSafetyConstants.tsx", "size": 725 }
 { "file": "modules/guild_mod_dash_member_safety/MemberSafetyElasticSearchQueryTypes.tsx", "size": 1199 }
@@ -14496,7 +14496,7 @@
 { "file": "modules/guild_role_subscriptions/native/components/FormTrialIntervalPicker.tsx", "size": 2565 }
 { "file": "modules/guild_role_subscriptions/native/components/GuildPremiumRoleSubscribeButton.tsx", "size": 1077 }
 { "file": "modules/guild_role_subscriptions/native/components/GuildRoleSubscriptionBenefitEditorModal.tsx", "size": 12223 }
-{ "file": "modules/guild_role_subscriptions/native/components/GuildRoleSubscriptionBenefitEditorModalStateStore.tsx", "size": 3672 }
+{ "file": "modules/guild_role_subscriptions/native/components/GuildRoleSubscriptionBenefitEditorModalStateStore.tsx", "size": 3682 }
 { "file": "modules/guild_role_subscriptions/native/components/GuildRoleSubscriptionBenefitModalHeader.tsx", "size": 3598 }
 { "file": "modules/guild_role_subscriptions/native/components/GuildRoleSubscriptionBenefitPreview.tsx", "size": 6735 }
 { "file": "modules/guild_role_subscriptions/native/components/GuildRoleSubscriptionBenefitTableRow.tsx", "size": 3581 }
@@ -14670,7 +14670,7 @@
 { "file": "modules/guild_scheduled_events/native/guild_sidebar/GuildLiveChannelNotice.tsx", "size": 23328 }
 { "file": "modules/guild_scheduled_events/native/GuildEventModalConstants.tsx", "size": 699 }
 { "file": "modules/guild_scheduled_events/native/GuildScheduledEventHeaderUtils.tsx", "size": 3967 }
-{ "file": "modules/guild_scheduled_events/native/GuildScheduledEventModalActionCreators.tsx", "size": 22655 }
+{ "file": "modules/guild_scheduled_events/native/GuildScheduledEventModalActionCreators.tsx", "size": 22656 }
 { "file": "modules/guild_scheduled_events/native/handleAcceptEventInstantInvite.tsx", "size": 1882 }
 { "file": "modules/guild_scheduled_events/native/hooks/useEventsButtonProps.tsx", "size": 3482 }
 { "file": "modules/guild_scheduled_events/PermissionsConstants.tsx", "size": 1039 }
@@ -14763,7 +14763,7 @@
 { "file": "modules/guild_settings/integrations/permission/native/showCommandPermissionLockoutAlert.tsx", "size": 1467 }
 { "file": "modules/guild_settings/integrations/permission/native/useCommandPermissionEntryDisplay.tsx", "size": 3688 }
 { "file": "modules/guild_settings/integrations/permission/useAddCommandPermissions.tsx", "size": 5997 }
-{ "file": "modules/guild_settings/integrations/permission/useCommandPermissionIdentifier.tsx", "size": 3891 }
+{ "file": "modules/guild_settings/integrations/permission/useCommandPermissionIdentifier.tsx", "size": 3879 }
 { "file": "modules/guild_settings/integrations/permission/useCommandPermissionList.tsx", "size": 7568 }
 { "file": "modules/guild_settings/integrations/permission/useCommandPermissionSections.tsx", "size": 7958 }
 { "file": "modules/guild_settings/integrations/permission/useIntegrationPermissionChannelSearch.tsx", "size": 2956 }
@@ -14820,7 +14820,7 @@
 { "file": "modules/guild_settings/roles/native/GuildSettingsRoleCreateModalActionCreators.tsx", "size": 896 }
 { "file": "modules/guild_settings/roles/native/GuildSettingsRoleEdit.tsx", "size": 29542 }
 { "file": "modules/guild_settings/roles/native/GuildSettingsRoleEditConnectionConfiguration.tsx", "size": 33630 }
-{ "file": "modules/guild_settings/roles/native/GuildSettingsRoleEditConnectionsControls.tsx", "size": 18676 }
+{ "file": "modules/guild_settings/roles/native/GuildSettingsRoleEditConnectionsControls.tsx", "size": 18662 }
 { "file": "modules/guild_settings/roles/native/GuildSettingsRoleEditDisplay.tsx", "size": 13140 }
 { "file": "modules/guild_settings/roles/native/GuildSettingsRoleEditPermissions.tsx", "size": 9834 }
 { "file": "modules/guild_settings/roles/native/GuildSettingsRoleItem.tsx", "size": 12913 }
@@ -15026,23 +15026,23 @@
 { "file": "modules/guilds_bar/native/GuildsBarConstants.tsx", "size": 1506 }
 { "file": "modules/guilds_bar/native/GuildsBarCreateJoinButton.tsx", "size": 6016 }
 { "file": "modules/guilds_bar/native/GuildsBarDirectMessage.tsx", "size": 5478 }
-{ "file": "modules/guilds_bar/native/GuildsBarDnDStore.tsx", "size": 8456 }
-{ "file": "modules/guilds_bar/native/GuildsBarDragPreview.tsx", "size": 18883 }
-{ "file": "modules/guilds_bar/native/GuildsBarFavorites.tsx", "size": 3288 }
+{ "file": "modules/guilds_bar/native/GuildsBarDnDStore.tsx", "size": 8455 }
+{ "file": "modules/guilds_bar/native/GuildsBarDragPreview.tsx", "size": 19208 }
+{ "file": "modules/guilds_bar/native/GuildsBarFavorites.tsx", "size": 3290 }
 { "file": "modules/guilds_bar/native/GuildsBarFolderMenuItems.tsx", "size": 4534 }
 { "file": "modules/guilds_bar/native/GuildsBarFolderSettingsModal.tsx", "size": 7750 }
 { "file": "modules/guilds_bar/native/GuildsBarFolderSettingsModalActionCreators.tsx", "size": 980 }
 { "file": "modules/guilds_bar/native/GuildsBarFooterWrapper.tsx", "size": 1732 }
 { "file": "modules/guilds_bar/native/GuildsBarGeoRestrictedBadge.tsx", "size": 1775 }
-{ "file": "modules/guilds_bar/native/GuildsBarGeoRestrictedGuild.tsx", "size": 4215 }
+{ "file": "modules/guilds_bar/native/GuildsBarGeoRestrictedGuild.tsx", "size": 4562 }
 { "file": "modules/guilds_bar/native/GuildsBarGuild.tsx", "size": 14059 }
 { "file": "modules/guilds_bar/native/GuildsBarGuildFolder.tsx", "size": 28844 }
 { "file": "modules/guilds_bar/native/GuildsBarGuildJoinRequestBadge.tsx", "size": 2563 }
 { "file": "modules/guilds_bar/native/GuildsBarItemEmptyNUX.tsx", "size": 7067 }
 { "file": "modules/guilds_bar/native/GuildsBarItemUnavailableGuilds.tsx", "size": 2570 }
-{ "file": "modules/guilds_bar/native/GuildsBarMessages.tsx", "size": 2370 }
+{ "file": "modules/guilds_bar/native/GuildsBarMessages.tsx", "size": 2373 }
 { "file": "modules/guilds_bar/native/GuildsBarPendingGuild.tsx", "size": 7203 }
-{ "file": "modules/guilds_bar/native/GuildsBarPendingGuildFolder.tsx", "size": 3575 }
+{ "file": "modules/guilds_bar/native/GuildsBarPendingGuildFolder.tsx", "size": 3574 }
 { "file": "modules/guilds_bar/native/GuildsBarSeparator.tsx", "size": 3176 }
 { "file": "modules/guilds_bar/native/GuildsBarUnreadBars.tsx", "size": 13130 }
 { "file": "modules/guilds_bar/native/GuildsBarWaterwheelsButton.tsx", "size": 3932 }
@@ -15338,7 +15338,7 @@
 { "file": "modules/in_app_reports/native/components/InAppReportsWidgetPreviewElement.tsx", "size": 2182 }
 { "file": "modules/in_app_reports/native/components/NodeView.tsx", "size": 26906 }
 { "file": "modules/in_app_reports/ReportModals.tsx", "size": 19083 }
-{ "file": "modules/in_app_reports/ReportUtils.tsx", "size": 30067 }
+{ "file": "modules/in_app_reports/ReportUtils.tsx", "size": 30077 }
 { "file": "modules/in_app_reports/SafetyExperienceIarUserReportingExperiment.tsx", "size": 1115 }
 { "file": "modules/in_app_reports/showReportModal.native.tsx", "size": 4341 }
 { "file": "modules/in_app_reports/trackInAppReportsFeedback.tsx", "size": 1063 }
@@ -15525,7 +15525,7 @@
 { "file": "modules/launchpad/native/LaunchPadConstants.tsx", "size": 1719 }
 { "file": "modules/launchpad/native/LaunchPadContainer.tsx", "size": 8240 }
 { "file": "modules/launchpad/native/LaunchPadGestureRefContext.tsx", "size": 369 }
-{ "file": "modules/launchpad/native/LaunchPadMembers.tsx", "size": 2927 }
+{ "file": "modules/launchpad/native/LaunchPadMembers.tsx", "size": 2999 }
 { "file": "modules/launchpad/native/LaunchPadNotificationCenter.tsx", "size": 792 }
 { "file": "modules/launchpad/native/LaunchPadPullTab.tsx", "size": 13694 }
 { "file": "modules/launchpad/native/LaunchPadPullTabCache.tsx", "size": 3573 }
@@ -15710,7 +15710,7 @@
 { "file": "modules/main_tabs_v2/native/shared_components/guild_channels/useFlashListAnimationDisabler.tsx", "size": 2899 }
 { "file": "modules/main_tabs_v2/native/shared_components/guild_channels/useTextChannelPressEvents.tsx", "size": 2064 }
 { "file": "modules/main_tabs_v2/native/shared_components/guild_channels/VoiceOrStageSummaryRow.tsx", "size": 5169 }
-{ "file": "modules/main_tabs_v2/native/shared_components/happening_now/HappeningNow.tsx", "size": 15135 }
+{ "file": "modules/main_tabs_v2/native/shared_components/happening_now/HappeningNow.tsx", "size": 15122 }
 { "file": "modules/main_tabs_v2/native/shared_components/happening_now/HappeningNowActions.tsx", "size": 7808 }
 { "file": "modules/main_tabs_v2/native/shared_components/happening_now/HappeningNowAnalytics.tsx", "size": 3040 }
 { "file": "modules/main_tabs_v2/native/shared_components/happening_now/HappeningNowAvatarStack.tsx", "size": 11937 }
@@ -15852,7 +15852,7 @@
 { "file": "modules/main_tabs_v2/native/you_bar/YouBarAvatar.tsx", "size": 25822 }
 { "file": "modules/main_tabs_v2/native/you_bar/YouBarAvatarDefault.tsx", "size": 6010 }
 { "file": "modules/main_tabs_v2/native/you_bar/YouBarBackground.tsx", "size": 7295 }
-{ "file": "modules/main_tabs_v2/native/you_bar/YouBarButton.tsx", "size": 4670 }
+{ "file": "modules/main_tabs_v2/native/you_bar/YouBarButton.tsx", "size": 4661 }
 { "file": "modules/main_tabs_v2/native/you_bar/YouBarConstants.tsx", "size": 2421 }
 { "file": "modules/main_tabs_v2/native/you_bar/YouBarFloatingShade.tsx", "size": 3963 }
 { "file": "modules/main_tabs_v2/native/you_bar/YouBarICYMIButton.tsx", "size": 2088 }
@@ -15873,7 +15873,7 @@
 { "file": "modules/markup_v2/native/parseNativeMarkup.tsx", "size": 880 }
 { "file": "modules/markup_v2/native/transformNativeMarkupEmoji.tsx", "size": 1673 }
 { "file": "modules/markup_v2/native/transformNativeMarkupLink.tsx", "size": 3833 }
-{ "file": "modules/markup_v2/native/transformNativeMarkupMention.tsx", "size": 4418 }
+{ "file": "modules/markup_v2/native/transformNativeMarkupMention.tsx", "size": 4385 }
 { "file": "modules/markup_v2/native/transformNativeMarkupNode.tsx", "size": 7747 }
 { "file": "modules/markup_v2/native/transformNativeMarkupTimestamp.tsx", "size": 1046 }
 { "file": "modules/markup_v2/NativeMarkdownExperiment.tsx", "size": 2064 }
@@ -15891,7 +15891,7 @@
 { "file": "modules/markup/MarkupListRule.tsx", "size": 4621 }
 { "file": "modules/markup/MarkupLiteralImageRule.tsx", "size": 671 }
 { "file": "modules/markup/MarkupReactLinkUtils.tsx", "size": 753 }
-{ "file": "modules/markup/MarkupReactRules.native.tsx", "size": 53365 }
+{ "file": "modules/markup/MarkupReactRules.native.tsx", "size": 53362 }
 { "file": "modules/markup/MarkupRules.tsx", "size": 58466 }
 { "file": "modules/markup/MarkupRulesUtils.tsx", "size": 813 }
 { "file": "modules/markup/MarkupSubtextRule.tsx", "size": 1205 }
@@ -16025,7 +16025,7 @@
 { "file": "modules/media_uploads/UploadLimits.tsx", "size": 447 }
 { "file": "modules/media_uploads/uploadMessageAttachments.native.tsx", "size": 5977 }
 { "file": "modules/media_uploads/UploadPlatform.tsx", "size": 336 }
-{ "file": "modules/media_viewer/MediaViewerAnalyticsManager.tsx", "size": 6036 }
+{ "file": "modules/media_viewer/MediaViewerAnalyticsManager.tsx", "size": 6037 }
 { "file": "modules/media_viewer/native/components/MediaModal.tsx", "size": 13695 }
 { "file": "modules/media_viewer/native/components/MediaModalLoadingOverlay.tsx", "size": 2658 }
 { "file": "modules/media_viewer/native/components/MediaModalSheetWrapper.tsx", "size": 1514 }
@@ -16095,7 +16095,7 @@
 { "file": "modules/media/native/Caption.tsx", "size": 1498 }
 { "file": "modules/media/native/ImageLoadMetricsManager.native.tsx", "size": 3866 }
 { "file": "modules/media/native/IosImageTypesManager.tsx", "size": 3699 }
-{ "file": "modules/media/native/MediaPlayerManager.tsx", "size": 22105 }
+{ "file": "modules/media/native/MediaPlayerManager.tsx", "size": 22094 }
 { "file": "modules/media/native/openPlaintextFilePreview.tsx", "size": 772 }
 { "file": "modules/media/native/PlaintextFileMarkdownPreview.tsx", "size": 18326 }
 { "file": "modules/media/native/PlaintextFilePreviewModal.tsx", "size": 7924 }
@@ -16250,12 +16250,12 @@
 { "file": "modules/messages/native/MobileTimestampUpdatingExperiment.tsx", "size": 804 }
 { "file": "modules/messages/native/openPinnedMessages.tsx", "size": 884 }
 { "file": "modules/messages/native/renderer/ChatManager.tsx", "size": 9996 }
-{ "file": "modules/messages/native/renderer/createMessageContent.tsx", "size": 65540 }
+{ "file": "modules/messages/native/renderer/createMessageContent.tsx", "size": 65539 }
 { "file": "modules/messages/native/renderer/createMessageFailedEmbed.tsx", "size": 2896 }
 { "file": "modules/messages/native/renderer/EmbedUtils.tsx", "size": 841 }
 { "file": "modules/messages/native/renderer/ExplicitMediaUtils.tsx", "size": 5651 }
 { "file": "modules/messages/native/renderer/getRoleIcon.tsx", "size": 1202 }
-{ "file": "modules/messages/native/renderer/getTagProperties.tsx", "size": 3729 }
+{ "file": "modules/messages/native/renderer/getTagProperties.tsx", "size": 3758 }
 { "file": "modules/messages/native/renderer/MarkupParsers.tsx", "size": 7235 }
 { "file": "modules/messages/native/renderer/MessageWithContent.tsx", "size": 3675 }
 { "file": "modules/messages/native/renderer/redactRestrictedContent.tsx", "size": 3701 }
@@ -16263,7 +16263,7 @@
 { "file": "modules/messages/native/renderer/resolveMessageContentColors.tsx", "size": 2966 }
 { "file": "modules/messages/native/renderer/row_data/ConnectionsRoleTag.tsx", "size": 1320 }
 { "file": "modules/messages/native/renderer/row_data/CtaButton.tsx", "size": 3335 }
-{ "file": "modules/messages/native/renderer/row_data/embeds/ActivityRichPresenceInviteEmbed.tsx", "size": 30758 }
+{ "file": "modules/messages/native/renderer/row_data/embeds/ActivityRichPresenceInviteEmbed.tsx", "size": 30744 }
 { "file": "modules/messages/native/renderer/row_data/embeds/coded_links/BuildOverrideEmbed.tsx", "size": 6151 }
 { "file": "modules/messages/native/renderer/row_data/embeds/coded_links/CodedLinks.tsx", "size": 13320 }
 { "file": "modules/messages/native/renderer/row_data/embeds/coded_links/CodedLinksConstants.tsx", "size": 944 }
@@ -16491,7 +16491,7 @@
 { "file": "modules/notification_center/native/NotificationCenterForYou.tsx", "size": 19961 }
 { "file": "modules/notification_center/native/NotificationCenterPermissionNudge.tsx", "size": 6808 }
 { "file": "modules/notification_center/NotificationCenterItemsActions.tsx", "size": 16284 }
-{ "file": "modules/notification_center/NotificationCenterItemsStore.tsx", "size": 24956 }
+{ "file": "modules/notification_center/NotificationCenterItemsStore.tsx", "size": 24952 }
 { "file": "modules/notification_center/NotificationCenterItemsTypes.tsx", "size": 2098 }
 { "file": "modules/notification_center/NotificationCenterStore.tsx", "size": 3992 }
 { "file": "modules/notification_center/NotificationCenterStoreActions.tsx", "size": 895 }
@@ -16548,7 +16548,7 @@
 { "file": "modules/notifications/settings/DeclarativeSystemNotifPermissionHelpers.android.tsx", "size": 6404 }
 { "file": "modules/notifications/settings/DeclarativeSystemNotifPermissionManager.tsx", "size": 1236 }
 { "file": "modules/notifications/settings/DeclarativeSystemNotifPermissionStore.tsx", "size": 3162 }
-{ "file": "modules/notifications/settings/EffectiveNotifSettings.tsx", "size": 3576 }
+{ "file": "modules/notifications/settings/EffectiveNotifSettings.tsx", "size": 4503 }
 { "file": "modules/notifications/settings/EffectiveNotifSettingsActionCreators.tsx", "size": 7161 }
 { "file": "modules/notifications/settings/native/EffectiveNotifSettingsLayout.tsx", "size": 5454 }
 { "file": "modules/notifications/settings/native/MobileNotifSettingsNodes.tsx", "size": 32484 }
@@ -16565,8 +16565,8 @@
 { "file": "modules/notifications/settings/native/SystemNotifPermissionLayout.tsx", "size": 12821 }
 { "file": "modules/notifications/settings/native/useIsNotifSettingDisabled.tsx", "size": 1965 }
 { "file": "modules/notifications/settings/NotifSettingsActionCreators.tsx", "size": 18834 }
-{ "file": "modules/notifications/settings/NotifSettingsProtoManager.tsx", "size": 7574 }
-{ "file": "modules/notifications/settings/NotifSettingsProtoStore.tsx", "size": 22159 }
+{ "file": "modules/notifications/settings/NotifSettingsProtoManager.tsx", "size": 7743 }
+{ "file": "modules/notifications/settings/NotifSettingsProtoStore.tsx", "size": 26900 }
 { "file": "modules/notifications/settings/NotifSettingsUtils.tsx", "size": 6037 }
 { "file": "modules/notifications/settings/utils/notficationSettingsChannelFlagUtils.tsx", "size": 2084 }
 { "file": "modules/notifications/settings/utils/notificationSettingsFlagUtils.tsx", "size": 1639 }
@@ -16918,7 +16918,7 @@
 { "file": "modules/polls/native/EditPollCreationImageAltTextModalActionCreators.tsx", "size": 934 }
 { "file": "modules/polls/native/formatPollMessageChatData.tsx", "size": 1315 }
 { "file": "modules/polls/native/ImageInputActionSheet.tsx", "size": 4712 }
-{ "file": "modules/polls/native/PollAnswerInput.tsx", "size": 10191 }
+{ "file": "modules/polls/native/PollAnswerInput.tsx", "size": 10275 }
 { "file": "modules/polls/native/PollBadge.tsx", "size": 1791 }
 { "file": "modules/polls/native/PollCreation.tsx", "size": 18449 }
 { "file": "modules/polls/native/PollCreationInputError.tsx", "size": 1838 }
@@ -17176,7 +17176,7 @@
 { "file": "modules/premium/powerups/hooks/useMarketablePowerupPerks.tsx", "size": 2418 }
 { "file": "modules/premium/powerups/hooks/useMaybeGetSortedBoosts.tsx", "size": 5949 }
 { "file": "modules/premium/powerups/hooks/useMultiPerkStatusValues.tsx", "size": 3548 }
-{ "file": "modules/premium/powerups/hooks/usePowerupActiveStatus.tsx", "size": 10440 }
+{ "file": "modules/premium/powerups/hooks/usePowerupActiveStatus.tsx", "size": 10500 }
 { "file": "modules/premium/powerups/hooks/useTotalPossibleBoostCount.tsx", "size": 2035 }
 { "file": "modules/premium/powerups/mocks/GuildPowerupMocks.tsx", "size": 2301 }
 { "file": "modules/premium/powerups/native/BoostProgressBarCoachmark.tsx", "size": 2658 }
@@ -17645,7 +17645,7 @@
 { "file": "modules/quests/QuestHomeRoundtripTracker.tsx", "size": 3082 }
 { "file": "modules/quests/QuestStore.tsx", "size": 35814 }
 { "file": "modules/quests/QuestTypes.tsx", "size": 1537 }
-{ "file": "modules/quests/QuestUtmStore.tsx", "size": 909 }
+{ "file": "modules/quests/QuestUtmStore.tsx", "size": 932 }
 { "file": "modules/quests/SponsoredQuestUtils.native.tsx", "size": 622 }
 { "file": "modules/quests/types/v2/CTA.tsx", "size": 869 }
 { "file": "modules/quests/types/v2/Quest.tsx", "size": 2467 }
@@ -18309,8 +18309,8 @@
 { "file": "modules/slayer_storefront/native/SocialLayerStorefrontGiftPurchaseSection.tsx", "size": 8858 }
 { "file": "modules/slayer_storefront/native/SocialLayerStorefrontNativeActionCreators.tsx", "size": 7788 }
 { "file": "modules/slayer_storefront/native/SocialLayerStorefrontPoductPurchaseSuccessModal.tsx", "size": 28256 }
-{ "file": "modules/slayer_storefront/native/SocialLayerStorefrontProductDetailsModal.tsx", "size": 34333 }
-{ "file": "modules/slayer_storefront/native/useFetchSocialLayerStorefrontEmbedWishlist.tsx", "size": 4313 }
+{ "file": "modules/slayer_storefront/native/SocialLayerStorefrontProductDetailsModal.tsx", "size": 34322 }
+{ "file": "modules/slayer_storefront/native/useFetchSocialLayerStorefrontEmbedWishlist.tsx", "size": 4308 }
 { "file": "modules/slayer_storefront/native/useSocialLayerStorefrontEmbedData.tsx", "size": 17929 }
 { "file": "modules/slayer_storefront/navigateToSocialLayerStorefront.tsx", "size": 7483 }
 { "file": "modules/slayer_storefront/resolveStorefrontCodedLink.tsx", "size": 9055 }
@@ -18336,7 +18336,7 @@
 { "file": "modules/soundboard/getVolumeForSound.tsx", "size": 1374 }
 { "file": "modules/soundboard/muteCustomJoinSound.tsx", "size": 519 }
 { "file": "modules/soundboard/native/creation/SoundboardAudioNative.tsx", "size": 8971 }
-{ "file": "modules/soundboard/native/creation/SoundboardCreationUtils.tsx", "size": 16334 }
+{ "file": "modules/soundboard/native/creation/SoundboardCreationUtils.tsx", "size": 16436 }
 { "file": "modules/soundboard/native/creation/SoundboardRecordingSession.tsx", "size": 13391 }
 { "file": "modules/soundboard/native/creation/SoundboardRecordSoundActionSheet.tsx", "size": 17997 }
 { "file": "modules/soundboard/native/creation/SoundboardSoundCreationPreview.tsx", "size": 23661 }
@@ -18560,7 +18560,7 @@
 { "file": "modules/storefront/StorefrontPromotionOverrideStore.tsx", "size": 1159 }
 { "file": "modules/storefront/StorefrontPromotionStore.tsx", "size": 3544 }
 { "file": "modules/storefront/StorefrontTypes.tsx", "size": 1751 }
-{ "file": "modules/storefront/StorefrontUtils.tsx", "size": 17775 }
+{ "file": "modules/storefront/StorefrontUtils.tsx", "size": 17755 }
 { "file": "modules/stream_drawing/StreamDrawingChannel.tsx", "size": 2493 }
 { "file": "modules/stream_drawing/StreamDrawingExperiment.tsx", "size": 3671 }
 { "file": "modules/stream_drawing/web/StreamDrawing.messages.js", "size": 7730 }
@@ -18739,7 +18739,7 @@
 { "file": "modules/user_profile/experiments/UserProfilePremiumTryItOutMobileRefreshExperiment.tsx", "size": 1186 }
 { "file": "modules/user_profile/experiments/UserProfileWYSIWYGEditingExperiment.tsx", "size": 1045 }
 { "file": "modules/user_profile/hooks/native/useAddProfileWidget.tsx", "size": 2041 }
-{ "file": "modules/user_profile/hooks/native/useCardGridLayout.tsx", "size": 2164 }
+{ "file": "modules/user_profile/hooks/native/useCardGridLayout.tsx", "size": 2184 }
 { "file": "modules/user_profile/hooks/native/useOpenChangeAvatarActionSheet.tsx", "size": 3572 }
 { "file": "modules/user_profile/hooks/native/useOpenChangeBannerActionSheet.tsx", "size": 2529 }
 { "file": "modules/user_profile/hooks/native/useOpenThemeColorPickerActionSheet.tsx", "size": 2110 }
@@ -19007,7 +19007,7 @@
 { "file": "modules/user_profile/UserProfileRoleUtils.tsx", "size": 946 }
 { "file": "modules/user_profile/UserProfileSettingsActionCreators.tsx", "size": 10409 }
 { "file": "modules/user_profile/UserProfileSettingsStore.tsx", "size": 12401 }
-{ "file": "modules/user_profile/UserProfileStore.tsx", "size": 34304 }
+{ "file": "modules/user_profile/UserProfileStore.tsx", "size": 34302 }
 { "file": "modules/user_profile/UserProfileWidgetConstants.tsx", "size": 2356 }
 { "file": "modules/user_profile/utils/getActivityHeader.tsx", "size": 8875 }
 { "file": "modules/user_profile/utils/getActivityPlatform.tsx", "size": 2467 }
@@ -19018,7 +19018,7 @@
 { "file": "modules/user_profile/utils/getMutualGuildsLabel.tsx", "size": 788 }
 { "file": "modules/user_profile/utils/native/openEditNoteModal.tsx", "size": 633 }
 { "file": "modules/user_profile/utils/parseProviderRouteHeadlessSessionId.tsx", "size": 1116 }
-{ "file": "modules/user_profile/utils/parseUserProfileCollectibles.tsx", "size": 2375 }
+{ "file": "modules/user_profile/utils/parseUserProfileCollectibles.tsx", "size": 2363 }
 { "file": "modules/user_profile/utils/shouldShowActivityTimeBar.tsx", "size": 814 }
 { "file": "modules/user_profile/utils/trackUserAvatarUpdated.tsx", "size": 1635 }
 { "file": "modules/user_profile/utils/UserProfileStackedActivityCardUtils.tsx", "size": 2069 }
@@ -19448,7 +19448,7 @@
 { "file": "modules/user_settings/design_system/native/UserSettingsDesignSystemAILoader.tsx", "size": 3203 }
 { "file": "modules/user_settings/design_system/native/UserSettingsDesignSystemAIShimmer.tsx", "size": 6267 }
 { "file": "modules/user_settings/design_system/native/UserSettingsDesignSystemAlertModal.tsx", "size": 3086 }
-{ "file": "modules/user_settings/design_system/native/UserSettingsDesignSystemAnimatedAsset.tsx", "size": 14519 }
+{ "file": "modules/user_settings/design_system/native/UserSettingsDesignSystemAnimatedAsset.tsx", "size": 15480 }
 { "file": "modules/user_settings/design_system/native/UserSettingsDesignSystemAnimatedAssetPicker.tsx", "size": 4231 }
 { "file": "modules/user_settings/design_system/native/UserSettingsDesignSystemBackdrop.tsx", "size": 6095 }
 { "file": "modules/user_settings/design_system/native/UserSettingsDesignSystemBadge.tsx", "size": 18801 }
@@ -19518,7 +19518,7 @@
 { "file": "modules/user_settings/notifications/native/SettingsEmailNotificationsScreen.tsx", "size": 5076 }
 { "file": "modules/user_settings/notifications/native/SettingsNotificationScreen.tsx", "size": 8357 }
 { "file": "modules/user_settings/notifications/native/SettingsNotificationUtils.tsx", "size": 767 }
-{ "file": "modules/user_settings/notifications/native/stores/AndroidNotificationSettingsStore.tsx", "size": 7024 }
+{ "file": "modules/user_settings/notifications/native/stores/AndroidNotificationSettingsStore.tsx", "size": 7014 }
 { "file": "modules/user_settings/notifications/native/UserSettingsCommunityNotifications.tsx", "size": 3590 }
 { "file": "modules/user_settings/notifications/native/UserSettingsHighlightNotifications.tsx", "size": 3229 }
 { "file": "modules/user_settings/notifications/native/UserSettingsPushNotificationLogs.tsx", "size": 9563 }
@@ -19528,7 +19528,7 @@
 { "file": "modules/user_settings/phoenix_launch/native/PhoenixEntrypoint.tsx", "size": 1770 }
 { "file": "modules/user_settings/phoenix_launch/native/PhoenixLaunchState.tsx", "size": 19127 }
 { "file": "modules/user_settings/phoenix_launch/native/PhoenixRolloutExperiment.tsx", "size": 2453 }
-{ "file": "modules/user_settings/phoenix_launch/native/PhoenixRolloutManager.tsx", "size": 16244 }
+{ "file": "modules/user_settings/phoenix_launch/native/PhoenixRolloutManager.tsx", "size": 16578 }
 { "file": "modules/user_settings/phoenix_launch/native/PhoenixSettingsScreen.tsx", "size": 8859 }
 { "file": "modules/user_settings/phoenix_launch/native/PhoenixSwitchEntrypointExperiment.tsx", "size": 755 }
 { "file": "modules/user_settings/phoenix_launch/native/switchToPhoenix.tsx", "size": 6715 }
@@ -19623,7 +19623,7 @@
 { "file": "modules/user_settings/UserGuildSettingsManager.tsx", "size": 9788 }
 { "file": "modules/user_settings/UserSettingDefinitions.tsx", "size": 6543 }
 { "file": "modules/user_settings/UserSettings.tsx", "size": 66575 }
-{ "file": "modules/user_settings/UserSettingsConstants.tsx", "size": 4334 }
+{ "file": "modules/user_settings/UserSettingsConstants.tsx", "size": 4897 }
 { "file": "modules/user_settings/UserSettingSearchManager.tsx", "size": 4185 }
 { "file": "modules/user_settings/UserSettingSearchStore.tsx", "size": 486 }
 { "file": "modules/user_settings/UserSettingsKeys.tsx", "size": 29559 }
@@ -19696,8 +19696,8 @@
 { "file": "modules/video_backgrounds/VirtualBackgroundsIosExperiment.tsx", "size": 640 }
 { "file": "modules/video_calls/getParticipantTitle.tsx", "size": 1421 }
 { "file": "modules/video_calls/native/ChannelCallConstants.tsx", "size": 1228 }
-{ "file": "modules/video_calls/native/ChannelCallLifecycleStore.tsx", "size": 4632 }
-{ "file": "modules/video_calls/native/ChannelCallStore.tsx", "size": 8376 }
+{ "file": "modules/video_calls/native/ChannelCallLifecycleStore.tsx", "size": 4868 }
+{ "file": "modules/video_calls/native/ChannelCallStore.tsx", "size": 8612 }
 { "file": "modules/video_calls/native/ChannelCallUtils.tsx", "size": 7303 }
 { "file": "modules/video_calls/native/components/ActivityTile.tsx", "size": 12068 }
 { "file": "modules/video_calls/native/components/CallBarAction.tsx", "size": 8934 }
@@ -19817,7 +19817,7 @@
 { "file": "modules/virtual_currency/OrbChallengeTypes.tsx", "size": 482 }
 { "file": "modules/virtual_currency/shared/AnimationUtils.tsx", "size": 1006 }
 { "file": "modules/virtual_currency/stores/OrbChallengeActionCreators.tsx", "size": 5035 }
-{ "file": "modules/virtual_currency/stores/OrbChallengesStore.tsx", "size": 13485 }
+{ "file": "modules/virtual_currency/stores/OrbChallengesStore.tsx", "size": 13505 }
 { "file": "modules/virtual_currency/stores/VirtualCurrencyStore.tsx", "size": 7680 }
 { "file": "modules/virtual_currency/types.tsx", "size": 396 }
 { "file": "modules/virtual_currency/VirtualCurrencyActionCreators.tsx", "size": 10009 }
@@ -19862,7 +19862,7 @@
 { "file": "modules/voice_calls/native/ConfirmStartCall.tsx", "size": 1714 }
 { "file": "modules/voice_calls/native/ProximitySensorManager.tsx", "size": 2063 }
 { "file": "modules/voice_calls/native/VoiceActionSheetManager.tsx", "size": 1855 }
-{ "file": "modules/voice_calls/native/VoiceNotificationManager.android.tsx", "size": 18998 }
+{ "file": "modules/voice_calls/native/VoiceNotificationManager.android.tsx", "size": 18986 }
 { "file": "modules/voice_calls/PastVcActivityMessagesExperiment.tsx", "size": 1418 }
 { "file": "modules/voice_calls/RTCConnectionDesyncHooks.tsx", "size": 7808 }
 { "file": "modules/voice_calls/showActivitiesInvalidPermissionsAlert.tsx", "size": 822 }
@@ -19904,7 +19904,7 @@
 { "file": "modules/voice_messages/native/useVoiceMessageBottomInset.tsx", "size": 2104 }
 { "file": "modules/voice_messages/native/useVoiceMessageTooltip.tsx", "size": 1997 }
 { "file": "modules/voice_messages/native/VoiceMessagesPlaybackManager.tsx", "size": 4432 }
-{ "file": "modules/voice_messages/native/VoiceMessagesUIStore.tsx", "size": 5135 }
+{ "file": "modules/voice_messages/native/VoiceMessagesUIStore.tsx", "size": 5150 }
 { "file": "modules/voice_messages/native/VoiceMessageUtils.tsx", "size": 12382 }
 { "file": "modules/voice_messages/VoiceMessageAnalytics.tsx", "size": 2331 }
 { "file": "modules/voice_messages/VoiceMessageConstants.tsx", "size": 951 }
@@ -19920,7 +19920,7 @@
 { "file": "modules/voice_panel/native/card/DominantColorUtils.tsx", "size": 6260 }
 { "file": "modules/voice_panel/native/card/useUserTileBackground.tsx", "size": 1007 }
 { "file": "modules/voice_panel/native/card/VoicePanelAnimatedActivityCard.tsx", "size": 22490 }
-{ "file": "modules/voice_panel/native/card/VoicePanelCard.tsx", "size": 78744 }
+{ "file": "modules/voice_panel/native/card/VoicePanelCard.tsx", "size": 78736 }
 { "file": "modules/voice_panel/native/card/VoicePanelCardConstants.tsx", "size": 1179 }
 { "file": "modules/voice_panel/native/card/VoicePanelCardFloatingControls.tsx", "size": 42264 }
 { "file": "modules/voice_panel/native/card/VoicePanelCardLayoutManager.tsx", "size": 34067 }
@@ -20040,7 +20040,7 @@
 { "file": "modules/voice_panel/native/hooks/useVoicePanelNavArrowPressed.tsx", "size": 1310 }
 { "file": "modules/voice_panel/native/hooks/useVoicePanelParticipants.tsx", "size": 8694 }
 { "file": "modules/voice_panel/native/pip/PIPSpeakerStore.tsx", "size": 2683 }
-{ "file": "modules/voice_panel/native/pip/useControllerPIPState.tsx", "size": 8582 }
+{ "file": "modules/voice_panel/native/pip/useControllerPIPState.tsx", "size": 8585 }
 { "file": "modules/voice_panel/native/pip/usePIPAvoidanceSpecs.tsx", "size": 7246 }
 { "file": "modules/voice_panel/native/pip/VoicePanelPIP.tsx", "size": 62012 }
 { "file": "modules/voice_panel/native/pip/VoicePanelPIPCardThaw.tsx", "size": 5212 }
@@ -20049,7 +20049,7 @@
 { "file": "modules/voice_panel/native/pip/VoicePanelPIPHandoff.tsx", "size": 3490 }
 { "file": "modules/voice_panel/native/pip/VoicePanelPIPPushToTalkOverlay.tsx", "size": 12251 }
 { "file": "modules/voice_panel/native/pip/VoicePanelPIPScaleCache.tsx", "size": 883 }
-{ "file": "modules/voice_panel/native/pip/VoicePanelPIPStateContext.tsx", "size": 919 }
+{ "file": "modules/voice_panel/native/pip/VoicePanelPIPStateContext.tsx", "size": 922 }
 { "file": "modules/voice_panel/native/pip/VoicePanelPIPUtils.tsx", "size": 24367 }
 { "file": "modules/voice_panel/native/pip/VoicePanelSecondaryPIPContent.tsx", "size": 9566 }
 { "file": "modules/voice_panel/native/prejoin/VoicePanelGamesSection.tsx", "size": 2706 }
@@ -20288,7 +20288,7 @@
 { "file": "stores/channel_notices/GuildMFAWarningStore.tsx", "size": 1692 }
 { "file": "stores/channel_notices/HubLinkNoticeStore.tsx", "size": 2223 }
 { "file": "stores/ChannelFollowerStatsStore.tsx", "size": 2518 }
-{ "file": "stores/ChannelMemberStore.tsx", "size": 20737 }
+{ "file": "stores/ChannelMemberStore.tsx", "size": 20739 }
 { "file": "stores/ChannelPinsStore.tsx", "size": 8441 }
 { "file": "stores/ChannelSectionStore.tsx", "size": 21292 }
 { "file": "stores/ChannelSettingsPermissionsStore.tsx", "size": 9415 }
@@ -20325,7 +20325,7 @@
 { "file": "stores/GuildMemberCountStore.tsx", "size": 2879 }
 { "file": "stores/GuildMemberRequesterStore.tsx", "size": 10153 }
 { "file": "stores/GuildMembershipStore.tsx", "size": 2758 }
-{ "file": "stores/GuildMemberStore.tsx", "size": 70053 }
+{ "file": "stores/GuildMemberStore.tsx", "size": 70044 }
 { "file": "stores/GuildNSFWAgreeStore.tsx", "size": 1491 }
 { "file": "stores/GuildReadStateStore.tsx", "size": 43062 }
 { "file": "stores/GuildRoleStore.tsx", "size": 9821 }
@@ -20338,13 +20338,13 @@
 { "file": "stores/InviteStore.tsx", "size": 7237 }
 { "file": "stores/InviteSuggestionsStore.tsx", "size": 12901 }
 { "file": "stores/LayerStore.tsx", "size": 1361 }
-{ "file": "stores/LayoutStore.tsx", "size": 31715 }
+{ "file": "stores/LayoutStore.tsx", "size": 31732 }
 { "file": "stores/LayoutStoreTypes.tsx", "size": 381 }
 { "file": "stores/LibraryApplicationStore.tsx", "size": 11149 }
 { "file": "stores/LocalActivityStore.tsx", "size": 15147 }
 { "file": "stores/MaskedLinkStore.tsx", "size": 5475 }
 { "file": "stores/MaskedLinkStoreMethodsAdditional.native.tsx", "size": 741 }
-{ "file": "stores/MediaEngineStore.tsx", "size": 249203 }
+{ "file": "stores/MediaEngineStore.tsx", "size": 249204 }
 { "file": "stores/MessageReactionsStore.tsx", "size": 3779 }
 { "file": "stores/MessageStore.tsx", "size": 43886 }
 { "file": "stores/MFAStore.tsx", "size": 2187 }
@@ -20371,9 +20371,9 @@
 { "file": "stores/PresenceStore.tsx", "size": 24280 }
 { "file": "stores/PrivateChannelReadStateStore.tsx", "size": 6766 }
 { "file": "stores/PrivateChannelRecipientsInviteStore.tsx", "size": 11726 }
-{ "file": "stores/ReadStateStore.tsx", "size": 147240 }
+{ "file": "stores/ReadStateStore.tsx", "size": 147284 }
 { "file": "stores/RegionStore.tsx", "size": 2600 }
-{ "file": "stores/RelationshipStore.tsx", "size": 20811 }
+{ "file": "stores/RelationshipStore.tsx", "size": 20801 }
 { "file": "stores/RTCConnectionDesyncStore.tsx", "size": 7644 }
 { "file": "stores/RTCConnectionStore.tsx", "size": 20439 }
 { "file": "stores/RTCDebugStore.tsx", "size": 21057 }
@@ -20461,7 +20461,7 @@
 { "file": "utils/GuildUtils.tsx", "size": 4263 }
 { "file": "utils/HelpdeskUtils.tsx", "size": 2621 }
 { "file": "utils/ImageUtils.tsx", "size": 11008 }
-{ "file": "utils/InstantInviteUtils.tsx", "size": 23324 }
+{ "file": "utils/InstantInviteUtils.tsx", "size": 23314 }
 { "file": "utils/InviteErrorUtils.tsx", "size": 4102 }
 { "file": "utils/LayoutUtils.tsx", "size": 12280 }
 { "file": "utils/LazyAPIPromise.tsx", "size": 3139 }

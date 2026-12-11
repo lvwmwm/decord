@@ -48,13 +48,13 @@ export default function useAutocompleter(searchOptions) {
     search: react.useCallback((arg0) => {
       let query;
       let resultTypes;
-      const f139379 = (item) => resultTypes2.has(item);
+      const f139380 = (item) => resultTypes2.has(item);
       ({ query, resultTypes } = arg0);
       let tmp = null != options.resultTypes;
       if (tmp) {
         const resultTypes2 = obj.resultTypes;
-        tmp = resultTypes.length === resultTypes2.size && resultTypes.every(f139379);
-        resultTypes.length === resultTypes2.size && resultTypes.every(f139379);
+        tmp = resultTypes.length === resultTypes2.size && resultTypes.every(f139380);
+        resultTypes.length === resultTypes2.size && resultTypes.every(f139380);
       }
       if (!tmp) {
         options.setResultTypes(resultTypes);

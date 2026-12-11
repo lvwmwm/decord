@@ -21,7 +21,7 @@ let items1;
 let items2;
 let items3;
 let items4;
-const f116413 = (answer) => {
+const f116414 = (answer) => {
   let tmp = null != answer.answer;
   if (tmp) {
     const str = answer.answer.text;
@@ -29,7 +29,7 @@ const f116413 = (answer) => {
   }
   return tmp;
 };
-const f116414 = (answer) => {
+const f116415 = (answer) => {
   const sum = answer.index + 1;
   const str = answer.answer.text;
   return "" + sum + ". " + answer.question.question + " \u2192 " + str.trim();
@@ -272,8 +272,8 @@ export function skippedClarificationAnswers(clarification, arg1, bound) {
     } else {
       const questions1 = clarification.questions;
       const mapped = questions1.map((question, index) => ({ question, index, answer: closure_0[question.id] }));
-      const found = mapped.filter(f116413);
-      const mapped1 = found.map(f116414);
+      const found = mapped.filter(f116414);
+      const mapped1 = found.map(f116415);
       tmp10 = null;
     }
     return tmp10;
@@ -283,8 +283,8 @@ export function formatClarificationAnswers(questions, arg1) {
   let closure_0 = arg1;
   questions = questions.questions;
   const mapped = questions.map((question, index) => ({ question, index, answer: closure_0[question.id] }));
-  const found = mapped.filter(f116413);
-  const mapped1 = found.map(f116414);
+  const found = mapped.filter(f116414);
+  const mapped1 = found.map(f116415);
   return mapped1.join("\n");
 }
 export function toggleClarificationOption(options, arr, id) {
@@ -381,7 +381,7 @@ export function clarificationEntities(project, items, arg2, arg3) {
     let tmp;
     let closure_0 = id;
     obj = { id, name: tmp };
-    tmp = f116425(id);
+    tmp = f116426(id);
     if (tmp == null) {
       const found = closure_2.find((id) => id.id === closure_0);
       let name;
@@ -438,7 +438,7 @@ export function clarificationChannelEntities(stateFromStores1, arg1) {
   let closure_0 = stateFromStores1;
   const items = [stateFromStores1.id];
   let channel = "channel";
-  const f116425 = () => {
+  const f116426 = () => {
     obj = channel(dependencyMap[6]);
     return obj.computeChannelName(channel, user, RelationshipStore);
   };
@@ -449,7 +449,7 @@ export function clarificationChannelEntities(stateFromStores1, arg1) {
     let tmp;
     let closure_0 = id;
     obj = { id, name: tmp };
-    tmp = f116425(id);
+    tmp = f116426(id);
     if (tmp == null) {
       const found = closure_2.find((id) => id.id === closure_0);
       let name;
@@ -658,8 +658,8 @@ export function submitClarificationAnswers(projectId, clarification, arg2, build
   _require = arg2;
   let questions = clarification.questions;
   const mapped = questions.map((question, index) => ({ question, index, answer: closure_0[question.id] }));
-  const found = mapped.filter(f116413);
-  const mapped1 = found.map(f116414);
+  const found = mapped.filter(f116414);
+  const mapped1 = found.map(f116415);
   const joined = mapped1.join("\n");
   if ("" !== joined) {
     let tmp2 = projectId;

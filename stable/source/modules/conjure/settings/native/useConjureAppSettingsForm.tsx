@@ -319,7 +319,7 @@ export default function useConjureAppSettingsForm(projectId) {
   let tmp53;
   let tmp64;
   let values;
-  const f115921 = (filled) => filled.filled;
+  const f115922 = (filled) => filled.filled;
   projectId = projectId.projectId;
   ({ note, notifyAgent } = projectId);
   const scopeKeys = projectId.scopeKeys;
@@ -1649,8 +1649,8 @@ export default function useConjureAppSettingsForm(projectId) {
     items13 = [c12(Text5, obj22), memo1.map(renderSecret), tmp42];
     tmp64 = null;
     if (null != conjureSetupItemsResult) {
-      tmp64 = { filled: conjureSetupItemsResult.filter(f115921).length, total: conjureSetupItemsResult.length };
-      const obj23 = { filled: conjureSetupItemsResult.filter(f115921).length, total: conjureSetupItemsResult.length };
+      tmp64 = { filled: conjureSetupItemsResult.filter(f115922).length, total: conjureSetupItemsResult.length };
+      const obj23 = { filled: conjureSetupItemsResult.filter(f115922).length, total: conjureSetupItemsResult.length };
     }
     if (null != found7) {
       if (null != draftErrorOfResult) {

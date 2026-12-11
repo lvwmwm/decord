@@ -15,48 +15,7 @@ function timing(arg0, arg1) {
     start: (arg0) => {
       let fn = arg0;
       let closure_0 = arg0;
-      const tmp = f79657;
-      if (null != arg0) {
-        fn = () => {
-          const items = [...arguments];
-          const tmp2 = c0;
-          if (tmp2) {
-            const _console = console;
-            console.warn("Ignoring recursive animation callback when running mock animations");
-          } else {
-            c0 = true;
-            try {
-              const items1 = [];
-              HermesBuiltin.arraySpread(items1, items, 0);
-              HermesBuiltin.apply(closure_0, items1, undefined);
-              c0 = false;
-            } catch (tmp10) {
-              c0 = false;
-              throw tmp10;
-            }
-          }
-        };
-      }
-      tmp(fn);
-    }
-  };
-  const merged = Object.assign(obj);
-  const f79658 = (fn) => {
-    value.setValue(toValue.toValue);
-    if (fn != null) {
-      fn({ finished: true });
-    }
-  };
-  return obj;
-}
-function spring(animation, arg1) {
-  let closure_0 = arg1;
-  let closure_1 = animation;
-  obj = {
-    start: (arg0) => {
-      let fn = arg0;
-      let closure_0 = arg0;
-      const tmp = f79657;
+      const tmp = f79658;
       if (null != arg0) {
         fn = () => {
           const items = [...arguments];
@@ -90,6 +49,47 @@ function spring(animation, arg1) {
   };
   return obj;
 }
+function spring(animation, arg1) {
+  let closure_0 = arg1;
+  let closure_1 = animation;
+  obj = {
+    start: (arg0) => {
+      let fn = arg0;
+      let closure_0 = arg0;
+      const tmp = f79658;
+      if (null != arg0) {
+        fn = () => {
+          const items = [...arguments];
+          const tmp2 = c0;
+          if (tmp2) {
+            const _console = console;
+            console.warn("Ignoring recursive animation callback when running mock animations");
+          } else {
+            c0 = true;
+            try {
+              const items1 = [];
+              HermesBuiltin.arraySpread(items1, items, 0);
+              HermesBuiltin.apply(closure_0, items1, undefined);
+              c0 = false;
+            } catch (tmp10) {
+              c0 = false;
+              throw tmp10;
+            }
+          }
+        };
+      }
+      tmp(fn);
+    }
+  };
+  const merged = Object.assign(obj);
+  const f79660 = (fn) => {
+    value.setValue(toValue.toValue);
+    if (fn != null) {
+      fn({ finished: true });
+    }
+  };
+  return obj;
+}
 function delay(arg0) {
   return obj;
 }
@@ -100,7 +100,7 @@ function sequence(arg0) {
       start: (arg0) => {
           let fn = arg0;
           let closure_0 = arg0;
-          const tmp = f79657;
+          const tmp = f79658;
           if (null != arg0) {
             fn = () => {
               const items = [...arguments];
@@ -126,7 +126,7 @@ function sequence(arg0) {
         }
     };
     const merged = Object.assign(obj);
-    const f79657 = (fn) => {
+    const f79658 = (fn) => {
       const item = closure_0.forEach((start) => start.start());
       if (fn != null) {
         fn({ finished: true });
@@ -144,7 +144,7 @@ function parallel(items, arg1) {
       start: (arg0) => {
           let fn = arg0;
           let closure_0 = arg0;
-          const tmp = f79657;
+          const tmp = f79658;
           if (null != arg0) {
             fn = () => {
               const items = [...arguments];
@@ -170,7 +170,7 @@ function parallel(items, arg1) {
         }
     };
     const merged = Object.assign(obj);
-    const f79657 = (fn) => {
+    const f79658 = (fn) => {
       const item = closure_0.forEach((start) => start.start());
       if (fn != null) {
         fn({ finished: true });
@@ -189,7 +189,7 @@ function stagger(arg0, arg1) {
       start: (arg0) => {
           let fn = arg0;
           let closure_0 = arg0;
-          const tmp = f79657;
+          const tmp = f79658;
           if (null != arg0) {
             fn = () => {
               const items = [...arguments];
@@ -216,7 +216,7 @@ function stagger(arg0, arg1) {
     };
     let tmp2 = obj;
     const merged = Object.assign(obj);
-    const f79657 = (fn) => {
+    const f79658 = (fn) => {
       const item = closure_0.forEach((start) => start.start());
       if (fn != null) {
         fn({ finished: true });

@@ -18,8 +18,8 @@ let _require;
 
 let c3;
 let closure_4;
-const f98131 = () => f53202();
-const f98132 = () => f53203();
+const f98132 = () => f53202();
+const f98133 = () => f53203();
 let GuildChannelStore = GuildChannelStore_mod;
 ({ GUILD_SELECTABLE_CHANNELS_KEY: c3, GUILD_VOCAL_CHANNELS_KEY: closure_4 } = GuildChannelStore);
 GuildChannelStore = GuildChannelStore_mod;
@@ -33,71 +33,71 @@ const f53178 = () => {
   return intl.string(f53177(f53178[4]).t["5u4A6V"]);
 };
 let obj = { value: 0 };
-Object.defineProperty(obj, "label", { get: f98131, set: undefined });
-Object.defineProperty(obj, "descriptiveLabel", { get: f98132, set: undefined });
+Object.defineProperty(obj, "label", { get: f98132, set: undefined });
+Object.defineProperty(obj, "descriptiveLabel", { get: f98133, set: undefined });
 const fn = () => {
   const intl = intl2.intl;
   return intl.formatToPlainString(intl2.t["k2UNz+"], { days: 7 });
 };
 let obj2 = { value: 604800 };
-Object.defineProperty(obj2, "label", { get: f98131, set: undefined });
-Object.defineProperty(obj2, "descriptiveLabel", { get: f98132, set: undefined });
+Object.defineProperty(obj2, "label", { get: f98132, set: undefined });
+Object.defineProperty(obj2, "descriptiveLabel", { get: f98133, set: undefined });
 const fn2 = () => {
   const intl = intl2.intl;
   return intl.formatToPlainString(intl2.t["k2UNz+"], { days: 14 });
 };
 const obj3 = { value: 1209600 };
-Object.defineProperty(obj3, "label", { get: f98131, set: undefined });
-Object.defineProperty(obj3, "descriptiveLabel", { get: f98132, set: undefined });
+Object.defineProperty(obj3, "label", { get: f98132, set: undefined });
+Object.defineProperty(obj3, "descriptiveLabel", { get: f98133, set: undefined });
 const fn3 = () => {
   const intl = intl2.intl;
   return intl.formatToPlainString(intl2.t["k2UNz+"], { days: 30 });
 };
 const obj4 = { value: 2592000 };
-Object.defineProperty(obj4, "label", { get: f98131, set: undefined });
-Object.defineProperty(obj4, "descriptiveLabel", { get: f98132, set: undefined });
+Object.defineProperty(obj4, "label", { get: f98132, set: undefined });
+Object.defineProperty(obj4, "descriptiveLabel", { get: f98133, set: undefined });
 const fn4 = () => {
   const intl = intl2.intl;
   return intl.formatToPlainString(intl2.t["k2UNz+"], { days: 60 });
 };
 const obj5 = { value: 5184000 };
-Object.defineProperty(obj5, "label", { get: f98131, set: undefined });
-Object.defineProperty(obj5, "descriptiveLabel", { get: f98132, set: undefined });
+Object.defineProperty(obj5, "label", { get: f98132, set: undefined });
+Object.defineProperty(obj5, "descriptiveLabel", { get: f98133, set: undefined });
 const fn5 = () => {
   const intl = intl2.intl;
   return intl.formatToPlainString(intl2.t["k2UNz+"], { days: 1 });
 };
 const obj6 = { value: 86400 };
-Object.defineProperty(obj6, "label", { get: f98131, set: undefined });
-Object.defineProperty(obj6, "descriptiveLabel", { get: f98132, set: undefined });
+Object.defineProperty(obj6, "label", { get: f98132, set: undefined });
+Object.defineProperty(obj6, "descriptiveLabel", { get: f98133, set: undefined });
 const fn6 = () => {
   const intl = intl2.intl;
   return intl.formatToPlainString(intl2.t.xCjYxK, { hours: 12 });
 };
 const obj7 = { value: 43200 };
-Object.defineProperty(obj7, "label", { get: f98131, set: undefined });
-Object.defineProperty(obj7, "descriptiveLabel", { get: f98132, set: undefined });
+Object.defineProperty(obj7, "label", { get: f98132, set: undefined });
+Object.defineProperty(obj7, "descriptiveLabel", { get: f98133, set: undefined });
 const fn7 = () => {
   const intl = intl2.intl;
   return intl.formatToPlainString(intl2.t.xCjYxK, { hours: 6 });
 };
 const obj8 = { value: 21600 };
-Object.defineProperty(obj8, "label", { get: f98131, set: undefined });
-Object.defineProperty(obj8, "descriptiveLabel", { get: f98132, set: undefined });
+Object.defineProperty(obj8, "label", { get: f98132, set: undefined });
+Object.defineProperty(obj8, "descriptiveLabel", { get: f98133, set: undefined });
 const fn8 = () => {
   const intl = intl2.intl;
   return intl.formatToPlainString(intl2.t.xCjYxK, { hours: 8 });
 };
 const obj9 = { value: 28800 };
-Object.defineProperty(obj9, "label", { get: f98131, set: undefined });
-Object.defineProperty(obj9, "descriptiveLabel", { get: f98132, set: undefined });
+Object.defineProperty(obj9, "label", { get: f98132, set: undefined });
+Object.defineProperty(obj9, "descriptiveLabel", { get: f98133, set: undefined });
 const fn9 = () => {
   const intl = intl2.intl;
   return intl.formatToPlainString(intl2.t.xCjYxK, { hours: 1 });
 };
 const obj10 = { value: 3600 };
-Object.defineProperty(obj10, "label", { get: f98131, set: undefined });
-Object.defineProperty(obj10, "descriptiveLabel", { get: f98132, set: undefined });
+Object.defineProperty(obj10, "label", { get: f98132, set: undefined });
+Object.defineProperty(obj10, "descriptiveLabel", { get: f98133, set: undefined });
 const f53188 = () => {
   const intl = f53188(f53189[4]).intl;
   return intl.formatToPlainString(f53188(f53189[4]).t.opVZ9q, { mins: 30 });
@@ -107,8 +107,8 @@ const f53189 = () => {
   return intl.formatToPlainString(f53188(f53189[4]).t.iXLF9W, { minutes: 30 });
 };
 const obj11 = { value: 1800 };
-Object.defineProperty(obj11, "label", { get: f98131, set: undefined });
-Object.defineProperty(obj11, "descriptiveLabel", { get: f98132, set: undefined });
+Object.defineProperty(obj11, "label", { get: f98132, set: undefined });
+Object.defineProperty(obj11, "descriptiveLabel", { get: f98133, set: undefined });
 let items = [obj, obj5, obj4, obj3, obj2, obj6, obj7, obj8, obj10, obj11];
 const f53190 = () => {
   const intl = f53190(f53191[4]).intl;
@@ -119,56 +119,56 @@ const f53191 = () => {
   return intl.formatToPlainString(f53190(f53191[4]).t.gPl14C, { maxUses: 0 });
 };
 const obj12 = { value: 0 };
-Object.defineProperty(obj12, "label", { get: f98131, set: undefined });
-Object.defineProperty(obj12, "descriptiveLabel", { get: f98132, set: undefined });
+Object.defineProperty(obj12, "label", { get: f98132, set: undefined });
+Object.defineProperty(obj12, "descriptiveLabel", { get: f98133, set: undefined });
 const f53192 = () => "1";
 const f53193 = () => {
   const intl = f53192(f53193[4]).intl;
   return intl.formatToPlainString(f53192(f53193[4]).t.gPl14C, { maxUses: 1 });
 };
 const obj13 = { value: 1 };
-Object.defineProperty(obj13, "label", { get: f98131, set: undefined });
-Object.defineProperty(obj13, "descriptiveLabel", { get: f98132, set: undefined });
+Object.defineProperty(obj13, "label", { get: f98132, set: undefined });
+Object.defineProperty(obj13, "descriptiveLabel", { get: f98133, set: undefined });
 const f53194 = () => "5";
 const f53195 = () => {
   const intl = f53194(f53195[4]).intl;
   return intl.formatToPlainString(f53194(f53195[4]).t.gPl14C, { maxUses: 5 });
 };
 const obj14 = { value: 5 };
-Object.defineProperty(obj14, "label", { get: f98131, set: undefined });
-Object.defineProperty(obj14, "descriptiveLabel", { get: f98132, set: undefined });
+Object.defineProperty(obj14, "label", { get: f98132, set: undefined });
+Object.defineProperty(obj14, "descriptiveLabel", { get: f98133, set: undefined });
 const f53196 = () => "10";
 const f53197 = () => {
   const intl = f53196(f53197[4]).intl;
   return intl.formatToPlainString(f53196(f53197[4]).t.gPl14C, { maxUses: 10 });
 };
 const obj15 = { value: 10 };
-Object.defineProperty(obj15, "label", { get: f98131, set: undefined });
-Object.defineProperty(obj15, "descriptiveLabel", { get: f98132, set: undefined });
+Object.defineProperty(obj15, "label", { get: f98132, set: undefined });
+Object.defineProperty(obj15, "descriptiveLabel", { get: f98133, set: undefined });
 const f53198 = () => "25";
 const f53199 = () => {
   const intl = f53198(f53199[4]).intl;
   return intl.formatToPlainString(f53198(f53199[4]).t.gPl14C, { maxUses: 25 });
 };
 const obj16 = { value: 25 };
-Object.defineProperty(obj16, "label", { get: f98131, set: undefined });
-Object.defineProperty(obj16, "descriptiveLabel", { get: f98132, set: undefined });
+Object.defineProperty(obj16, "label", { get: f98132, set: undefined });
+Object.defineProperty(obj16, "descriptiveLabel", { get: f98133, set: undefined });
 const f53200 = () => "50";
 const f53201 = () => {
   const intl = f53200(f53201[4]).intl;
   return intl.formatToPlainString(f53200(f53201[4]).t.gPl14C, { maxUses: 50 });
 };
 const obj17 = { value: 50 };
-Object.defineProperty(obj17, "label", { get: f98131, set: undefined });
-Object.defineProperty(obj17, "descriptiveLabel", { get: f98132, set: undefined });
+Object.defineProperty(obj17, "label", { get: f98132, set: undefined });
+Object.defineProperty(obj17, "descriptiveLabel", { get: f98133, set: undefined });
 const f53202 = () => "100";
 const f53203 = () => {
   const intl = f53202(f53203[4]).intl;
   return intl.formatToPlainString(f53202(f53203[4]).t.gPl14C, { maxUses: 100 });
 };
 const obj18 = { value: 100 };
-Object.defineProperty(obj18, "label", { get: f98131, set: undefined });
-Object.defineProperty(obj18, "descriptiveLabel", { get: f98132, set: undefined });
+Object.defineProperty(obj18, "label", { get: f98132, set: undefined });
+Object.defineProperty(obj18, "descriptiveLabel", { get: f98133, set: undefined });
 let items1 = [obj12, obj13, obj14, obj15, obj16, obj17, obj18];
 let result = size.fileFinishedImporting("utils/native/InstantInviteUtils.tsx");
 

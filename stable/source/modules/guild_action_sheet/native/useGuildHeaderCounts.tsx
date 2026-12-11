@@ -18,7 +18,7 @@ const result = size.fileFinishedImporting("modules/guild_action_sheet/native/use
 export function useGuildHeaderCounts(id) {
   let items10;
   let obj6;
-  const f108987 = () => {
+  const f108988 = () => {
     let guildId;
     let type;
     let obj = GUILD_HEADER_ONLINE_COUNT(dependencyMap[3]);
@@ -28,8 +28,8 @@ export function useGuildHeaderCounts(id) {
       obj.dispatch(obj2);
     }, 3000);
   };
-  const f108988 = () => () => memo1.cancel();
-  const f108989 = () => {
+  const f108989 = () => () => memo1.cancel();
+  const f108990 = () => {
     if (stateFromStores2 > 0) {
       memo1(tmp);
     }
@@ -46,11 +46,11 @@ export function useGuildHeaderCounts(id) {
   });
   const GUILD_HEADER_MEMBER_COUNT = "GUILD_HEADER_MEMBER_COUNT";
   const items1 = ["GUILD_HEADER_MEMBER_COUNT", id];
-  const memo = react.useMemo(f108987, items1);
+  const memo = react.useMemo(f108988, items1);
   const items2 = [memo];
-  const effect = react.useEffect(f108988, items2);
+  const effect = react.useEffect(f108989, items2);
   const items3 = [memo, stateFromStores];
-  const effect1 = react.useEffect(f108989, items3);
+  const effect1 = react.useEffect(f108990, items3);
   let obj2 = require("get initialized");
   const items4 = [GuildHeaderCountsStore];
   _require = id;
@@ -67,11 +67,11 @@ export function useGuildHeaderCounts(id) {
   const GUILD_HEADER_ONLINE_COUNT = "GUILD_HEADER_ONLINE_COUNT";
   let closure_1 = id;
   const items6 = ["GUILD_HEADER_ONLINE_COUNT", id];
-  const memo1 = react.useMemo(f108987, items6);
+  const memo1 = react.useMemo(f108988, items6);
   const items7 = [memo1];
-  const effect2 = react.useEffect(f108988, items7);
+  const effect2 = react.useEffect(f108989, items7);
   const items8 = [memo1, stateFromStores2];
-  const effect3 = react.useEffect(f108989, items8);
+  const effect3 = react.useEffect(f108990, items8);
   const items9 = [GuildHeaderCountsStore];
   const obj4 = require("get initialized");
   const obj5 = { memberCount: stateFromStores1, onlineCount: obj4.useStateFromStores(items9, () => GuildHeaderCountsStore.getOnlineCount(closure_0)), activeChannelsCount: obj6.useStateFromStores(items10, () => GuildHeaderCountsStore.getActiveChannelsCount(id)) };

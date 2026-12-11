@@ -13,8 +13,8 @@ import size from "module_2" /* 2 */;
 
 const ChannelSafetyWarningsStore = ChannelSafetyWarningsStore2;
 
-const f101459 = (type) => type.type === SafetyWarningTypes.INAPPROPRIATE_CONVERSATION_TIER_1;
-const f101460 = (dismiss_timestamp) => null == dismiss_timestamp.dismiss_timestamp;
+const f101460 = (type) => type.type === SafetyWarningTypes.INAPPROPRIATE_CONVERSATION_TIER_1;
+const f101461 = (dismiss_timestamp) => null == dismiss_timestamp.dismiss_timestamp;
 const SafetyWarningTypes = ChannelSafetyWarningsStore2.SafetyWarningTypes;
 const result = size.fileFinishedImporting("modules/self_mod/inappropriate_conversation/InappropriateConversationUtils.tsx");
 
@@ -56,14 +56,14 @@ export function shouldShowInappropriateConversationTakeoverForChannelRecord(safe
   let tmp = null != safetyWarnings.safetyWarnings;
   if (tmp) {
     safetyWarnings = safetyWarnings.safetyWarnings;
-    const found = safetyWarnings.filter(f101459);
-    tmp = found.length > 0 && found.every(f101460);
-    const everyResult = found.length > 0 && found.every(f101460);
+    const found = safetyWarnings.filter(f101460);
+    tmp = found.length > 0 && found.every(f101461);
+    const everyResult = found.length > 0 && found.every(f101461);
   }
   return tmp;
 }
 export function shouldShowTakeoverForWarnings(inappropriateConversationWarningsForChannel) {
-  const found = inappropriateConversationWarningsForChannel.filter(f101459);
-  const everyResult = found.length > 0 && found.every(f101460);
+  const found = inappropriateConversationWarningsForChannel.filter(f101460);
+  const everyResult = found.length > 0 && found.every(f101461);
   return everyResult;
 }

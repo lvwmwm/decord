@@ -1,10 +1,11 @@
 // Module ID: 15219
 // Function ID: 15220
 // Name: EffectiveNotifSettings
-// Dependencies: [32, 15220, 2]
+// Dependencies: [32, 15220, 1196, 2]
 // Exports: legacySourceFingerprint, parseEffectiveNotifSettings
 
 // Module 15219 (EffectiveNotifSettings)
+import preloaded_user_settings from "preloaded_user_settings" /* 1196 */;
 import _mod15220 from "module_15220" /* 15220 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
@@ -25,8 +26,8 @@ let z3;
 let z4;
 let z5;
 const z = _mod15220.z;
+let obj = { value: z2.boolean(), source: z3.enum(["legacy_proto", "legacy_default", "declarative", "declarative_sibling", "declarative_retired", "declarative_predecessor"]), explicit: z4.boolean(), inherited: z5.boolean(), setting_id: intResult.positive(), source_setting_id: positiveResult.nullable(), legacy_path: stringResult.regex(/^[a-z][a-z_]*\.[a-z][a-z_]*$/) };
 const object = z.object;
-const obj = { value: z2.boolean(), source: z3.enum(["legacy_proto", "legacy_default", "declarative", "declarative_sibling", "declarative_retired", "declarative_predecessor"]), explicit: z4.boolean(), inherited: z5.boolean(), setting_id: intResult.positive(), source_setting_id: positiveResult.nullable(), legacy_path: stringResult.regex(/^[a-z][a-z_]*\.[a-z][a-z_]*$/) };
 z2 = _mod15220.z;
 z3 = _mod15220.z;
 z4 = _mod15220.z;
@@ -64,11 +65,11 @@ const intResult4 = numberResult4.int();
 minResult = intResult4.min(0);
 extendResult = extend(obj4);
 object4Result = object3(obj3);
-let closure_1 = object2(obj2);
+let closure_3 = object2(obj2);
 const result = size.fileFinishedImporting("modules/notifications/settings/EffectiveNotifSettings.tsx");
 
 export function parseEffectiveNotifSettings(body) {
-  const safeParseResult = closure_1.safeParse(body);
+  const safeParseResult = closure_3.safeParse(body);
   let data;
   if (safeParseResult.success) {
     const _Object = Object;
@@ -78,19 +79,40 @@ export function parseEffectiveNotifSettings(body) {
   }
   return data;
 }
-export function legacySourceFingerprint(c2, settings) {
-  const values = Object.values(c2.preferences);
-  return stringify(values.map((legacy_path) => {
-    let str2;
-    let str3;
-    [str2, str3] = legacy_path.legacy_path.split(".");
-    _slicedToArray(legacy_path.legacy_path.split("."), 2);
-    const replaced = str3.replace(/_([a-z])/g, (arg0, str) => str.toUpperCase());
-    const tmp3 = settings[str2.replace(str2, /_([a-z])/g, (arg0, str) => str.toUpperCase())];
-    let tmp4;
-    if (tmp3 != null) {
-      tmp4 = tmp3[replaced];
+export function legacySourceFingerprint(c2, settings, values) {
+  const entries = Object.entries(c2.preferences);
+  return stringify(entries.map((item) => {
+    let str4;
+    let str5;
+    let tmp;
+    [tmp, ] = item;
+    let tmp3;
+    if (values != null) {
+      tmp3 = values[tmp2];
     }
-    return tmp4;
+    if (null != tmp3) {
+      let obj;
+      if ("custom_status_update" === tmp) {
+        const toggle = tmp3.toggle;
+        const CustomStatusPushNotificationType = preloaded_user_settings.CustomStatusPushNotificationType;
+        obj = toggle ? CustomStatusPushNotificationType.STATUS_PUSH_ENABLED : CustomStatusPushNotificationType.STATUS_PUSH_DISABLED;
+      } else if ("reactions" === tmp) {
+        const items = [preloaded_user_settings.ReactionNotificationType.NOTIFICATIONS_DISABLED, preloaded_user_settings.ReactionNotificationType.ONLY_DMS, preloaded_user_settings.ReactionNotificationType.NOTIFICATIONS_ENABLED];
+        obj = items[tmp3.radio];
+      } else {
+        obj = { value: tmp3.toggle };
+      }
+      return obj;
+    } else {
+      [str4, str5] = str.split(".");
+      _slicedToArray(str.split("."), 2);
+      const replaced = str5.replace(/_([a-z])/g, (arg0, str) => str.toUpperCase());
+      const tmp18 = settings[str4.replace(str4, /_([a-z])/g, (arg0, str) => str.toUpperCase())];
+      let tmp4;
+      if (tmp18 != null) {
+        tmp4 = tmp18[replaced];
+      }
+      return tmp4;
+    }
   }));
 }

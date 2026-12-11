@@ -171,11 +171,11 @@ export default function ConjureNativeChat(projectId) {
   let tmp81;
   let tmp82;
   let tmp95;
-  const f116349 = () => {
+  const f116350 = () => {
     map = new Map();
     return map;
   };
-  const f116352 = () => {
+  const f116353 = () => {
     map = new Map();
     return map;
   };
@@ -395,8 +395,8 @@ export default function ConjureNativeChat(projectId) {
   }, items29);
   const tmp2Result19 = tmp2(18720);
   const conjureSetupAskBar = tmp2Result19.useConjureSetupAskBar(projectId, memo);
-  [c15, c16] = tmp20(obj4.useState(f116349), 2);
-  tmp20(obj4.useState(f116349), 2);
+  [c15, c16] = tmp20(obj4.useState(f116350), 2);
+  tmp20(obj4.useState(f116350), 2);
   onToggleChecklist = obj4.useCallback((arg0, arg1) => {
     let closure_0 = arg0;
     let closure_1 = arg1;
@@ -410,8 +410,8 @@ export default function ConjureNativeChat(projectId) {
     const obj = conjurePendingPlan;
     return obj.planVersions(memo);
   }, items30);
-  [c19, c20] = tmp20(obj4.useState(f116352), 2);
-  tmp20(obj4.useState(f116352), 2);
+  [c19, c20] = tmp20(obj4.useState(f116353), 2);
+  tmp20(obj4.useState(f116353), 2);
   onTogglePlan = obj4.useCallback((arg0, arg1) => {
     let closure_0 = arg0;
     let closure_1 = arg1;

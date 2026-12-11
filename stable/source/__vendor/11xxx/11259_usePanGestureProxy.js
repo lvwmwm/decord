@@ -47,7 +47,7 @@ export const usePanGestureProxy = (onConfigurePanGesture) => {
     const Gesture = LegacyBaseButton.Gesture;
     const PanResult = Gesture.Pan();
     const withTestIdResult = PanResult.withTestId("rnrc-gesture-handler");
-    let obj = { onBegin: "Object", onStart: "color", onUpdate: "delete", onEnd: "clearTimeout", onFinalize: "HermesInternal" };
+    let obj = { onBegin: "no", onStart: "backgroundColor", onUpdate: "accessibilityRole", onEnd: "PX_4", onFinalize: "isArray" };
     withTestIdResult.onBegin = (onBegin) => {
       obj.onBegin = onBegin;
       return withTestIdResult;

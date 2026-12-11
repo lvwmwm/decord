@@ -21,7 +21,7 @@ let images, results;
 
 let tmp;
 const GlobalUtils = tmp(1256);
-const f97752 = (emoji) => {
+const f97753 = (emoji) => {
   let id;
   let obj2;
   const obj = { emoji: obj2 };
@@ -415,7 +415,7 @@ export function transformMessageRecord(id) {
       return items;
     }),
     components: found1,
-    reactions: mapped2.map(f97752),
+    reactions: mapped2.map(f97753),
     nonce: null,
     pinned: null,
     webhook_id: null,
@@ -658,7 +658,7 @@ export function transformServerMessage(message) {
   mapped1 = undefined;
   if (null != message.reactions) {
     const reactions = message.reactions;
-    mapped1 = reactions.map(f97752);
+    mapped1 = reactions.map(f97753);
   }
   ({ nonce: obj.nonce, pinned: obj.pinned, webhook_id: obj.webhook_id, type: obj.type, activity: obj.activity, application: obj.application, application_id: obj.application_id, message_reference: obj.message_reference, flags: obj.flags, sticker_items: obj.sticker_items, poll: obj.poll } = message);
   tmp12 = undefined;

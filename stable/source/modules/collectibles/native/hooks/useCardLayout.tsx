@@ -18,7 +18,7 @@ export function useCardLayout() {
   let ref;
   let result4;
   let tmp3;
-  const f113213 = () => {
+  const f113214 = () => {
     const obj = ref(dependencyMap[3]);
     return obj.getWindowDimensions().width;
   };
@@ -34,8 +34,8 @@ export function useCardLayout() {
     }
     tmp.current = nativeScrollRef;
   }, []);
-  [tmp3, dependencyMap] = _slicedToArray(react.useState(f113213), 2);
-  const tmp2 = _slicedToArray(react.useState(f113213), 2);
+  [tmp3, dependencyMap] = _slicedToArray(react.useState(f113214), 2);
+  const tmp2 = _slicedToArray(react.useState(f113214), 2);
   const layoutEffect = react.useLayoutEffect(() => {
     const current = ref.current;
     if (current != null) {

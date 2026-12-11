@@ -26,7 +26,7 @@ function startRemix(id, guildId, arg2, arg3) {
   let name;
   let obj4;
   let shareTicket;
-  const f128685 = () => "rejected";
+  const f128686 = () => "rejected";
   ({ name, copy } = arg2);
   ({ preloadPreview: importDefault, shareTicket, onReserved: dependencyMap } = arg3);
   GuildStore = undefined;
@@ -43,7 +43,7 @@ function startRemix(id, guildId, arg2, arg3) {
     if (metroRequire == null) {
       const obj = conjureRemixConnection;
       const acceptRemixResult = obj.acceptRemix(c4, comma, copy);
-      metroRequire = acceptRemixResult.catch(f128685);
+      metroRequire = acceptRemixResult.catch(f128686);
     }
     return metroRequire;
   }
@@ -211,7 +211,7 @@ function startRemix(id, guildId, arg2, arg3) {
     if (metroRequire == null) {
       const tmp3Result = conjureRemixConnection;
       const acceptRemixResult = tmp3Result.acceptRemix(c4, id, copy);
-      metroRequire = acceptRemixResult.catch(f128685);
+      metroRequire = acceptRemixResult.catch(f128686);
     }
     if (dependencyMap != null) {
       tmp9(id, guildId);
@@ -248,7 +248,7 @@ function startRemix(id, guildId, arg2, arg3) {
     if (metroRequire == null) {
       const obj2 = conjureRemixConnection;
       const acceptRemixResult = obj2.acceptRemix(c4, id, copy);
-      metroRequire = acceptRemixResult.catch(f128685);
+      metroRequire = acceptRemixResult.catch(f128686);
     }
     return id;
   }, () => {

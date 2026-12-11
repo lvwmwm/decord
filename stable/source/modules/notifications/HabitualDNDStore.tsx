@@ -12,7 +12,7 @@ import UserSettings from "UserSettings" /* 4926 */;
 import SelfPresenceStore from "SelfPresenceStore" /* 7712 */;
 import size from "module_2" /* 2 */;
 
-const f108745 = (item) => {
+const f108746 = (item) => {
   const timestamp = Date.now();
   return item < timestamp - 3 * DurationsDefault.Millis.DAY;
 };
@@ -60,7 +60,7 @@ let obj = {
           return item > timestamp - 5 * DurationsDefault.Millis.DAY;
         });
         sessionStartsWithDND = found;
-        const someResult = found.length >= 4 && sessionStartsWithDND.some(f108745);
+        const someResult = found.length >= 4 && sessionStartsWithDND.some(f108746);
         if (someResult) {
           const _setTimeout = setTimeout;
           const timerId = setTimeout(() => {
@@ -73,8 +73,8 @@ let obj = {
     sessionStartsWithDND = [];
   },
   HABITUAL_DND_CLEAR: function handleDNDClear() {
-    c6 = sessionStartsWithDND.length >= 4 && sessionStartsWithDND.some(f108745);
-    const someResult = sessionStartsWithDND.length >= 4 && sessionStartsWithDND.some(f108745);
+    c6 = sessionStartsWithDND.length >= 4 && sessionStartsWithDND.some(f108746);
+    const someResult = sessionStartsWithDND.length >= 4 && sessionStartsWithDND.some(f108746);
     sessionStartsWithDND = [];
   }
 };

@@ -181,25 +181,29 @@ obj = function _refreshAfterFailure() {
 function isCurrentUser(shouldShowWishlistTab) {
   return AuthenticationStore.getId() === shouldShowWishlistTab;
 }
-function trackClientStarted(id, arg1) {
+function trackRolloutExposures(id, arg1) {
   LEGACY = arg1;
-  if (arg1 == null) {
-    LEGACY = LaunchClient.LaunchClient.LEGACY;
-  }
-  let tmp3 = LEGACY === LEGACY;
-  if (tmp3) {
-    obj = PhoenixRolloutExperiment;
-    tmp3 = obj.getPhoenixRolloutConfig(id, PhoenixRolloutManager_str).forcedClient === arg1;
-  }
-  if (tmp3) {
-    const obj2 = PhoenixRolloutExperimentDefault;
-    const config = obj2.getConfig({ location: "client_started" });
+  obj = PhoenixRolloutExperiment;
+  if (obj.getPhoenixRolloutConfig(id, PhoenixRolloutManager_str).forcedClient === arg1) {
     let closure_0 = id;
     const users = MultiAccountStore.getUsers();
-    const tmp7 = importDefault;
-    if (users.every((id) => id.id === closure_0)) {
-      const tmp7Result = tmp7(19931);
-      const config1 = tmp7Result.getConfig({ location: "client_started_single_account" });
+    const everyResult = users.every((id) => id.id === closure_0);
+    const obj6 = PhoenixRolloutExperimentDefault;
+    const config = obj6.getConfig({ location: "rollout_applied" });
+    if (everyResult) {
+      const tmp10Result = PhoenixRolloutExperimentDefault;
+      const config1 = tmp10Result.getConfig({ location: "rollout_applied_single_account" });
+    }
+    if (LEGACY == null) {
+      LEGACY = LaunchClient.LaunchClient.LEGACY;
+    }
+    if (LEGACY === LEGACY) {
+      const tmp10Result3 = PhoenixRolloutExperimentDefault;
+      const config2 = tmp10Result3.getConfig({ location: "client_started" });
+      if (everyResult) {
+        const tmp10Result4 = PhoenixRolloutExperimentDefault;
+        const config3 = tmp10Result4.getConfig({ location: "client_started_single_account" });
+      }
     }
   }
 }

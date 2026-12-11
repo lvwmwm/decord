@@ -83,15 +83,15 @@ let obj = function _pickSoundboardSoundFile() {
             first = undefined;
             localUri = undefined;
             closure_3 = undefined;
-            code = undefined;
             str = undefined;
             closure_6 = undefined;
             closure_7 = undefined;
             preview = undefined;
+            code = undefined;
             CacheDirPath = undefined;
             const obj4 = { pickMultiple: false, extensions, types: items, iosMode: "import" };
             const handleDocumentSelection = require("FilePickerUtils").handleDocumentSelection;
-            const tmp112 = require("FilePickerUtils");
+            const tmp118 = require("FilePickerUtils");
             items = undefined;
             const obj20 = require("PlatformUtils");
             if (!obj20.isIOS()) {
@@ -138,7 +138,7 @@ let obj = function _pickSoundboardSoundFile() {
                 const name = first.name;
                 fileName = name;
                 const keepLocalCopy = closure_131_0(closure_131_2[6]).keepLocalCopy;
-                const tmp88 = closure_131_0(closure_131_2[6]);
+                const tmp94 = closure_131_0(closure_131_2[6]);
                 if (name == null) {
                   const _HermesInternal = HermesInternal;
                   fileName = "sound." + str;
@@ -171,13 +171,15 @@ let obj = function _pickSoundboardSoundFile() {
           if ("SOUNDBOARD_AUDIO_TOO_LONG" === code) {
             const obj12 = { title: intl2.string(closure_131_0(closure_131_2[2]).t["/tGlcj"]), body: formatToPlainString(prop, obj13) };
             const show = closure_131_1(closure_131_2[3]).show;
-            const tmp36 = closure_131_1(closure_131_2[3]);
+            const tmp42 = closure_131_1(closure_131_2[3]);
             intl2 = closure_131_0(closure_131_2[2]).intl;
             const intl3 = closure_131_0(closure_131_2[2]).intl;
             formatToPlainString = intl3.formatToPlainString;
             obj13 = { limit: closure_131_0(closure_131_2[7]).MAX_SOUNDBOARD_SOURCE_DURATION_MS / 1000 };
             prop = closure_131_0(closure_131_2[2]).t["e12/z4"];
             show(obj12);
+          } else if ("SOUNDBOARD_AUDIO_UNSUPPORTED_CODEC" === code) {
+            closure_131_7();
           } else {
             const intl = closure_131_0(closure_131_2[2]).intl;
             closure_131_7(intl.string(closure_131_0(closure_131_2[2]).t["6w+Dyr"]));
@@ -187,7 +189,7 @@ let obj = function _pickSoundboardSoundFile() {
           CacheDirPath = obj10.getConstants().CacheDirPath;
           const _decodeURI = decodeURI;
           const removeFile = closure_131_0(closure_131_2[9]).removeFile;
-          const tmp55 = closure_131_0(closure_131_2[9]);
+          const tmp61 = closure_131_0(closure_131_2[9]);
           c6 = 7;
           c7 = 1;
           const obj14 = { value: removeFile("cache", decodeURIResult.slice(CacheDirPath.length + 1)), done: false };
@@ -255,11 +257,11 @@ let obj = function _pickSoundboardSoundFile() {
           c7 = 3;
           return { value: null, done: true };
         }
-      } catch (tmp94) {
-        code = tmp94;
+      } catch (tmp100) {
+        code = tmp100;
         if (0 === c5) {
           c7 = 3;
-          throw tmp94;
+          throw tmp100;
         } else if (1 === c5) {
           c6 = 2;
         } else if (2 === c5) {

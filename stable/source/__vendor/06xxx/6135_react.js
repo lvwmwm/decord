@@ -12,7 +12,7 @@ let _window;
 let c2;
 let map;
 function Suspender(freeze) {
-  const f90001 = (current) => {
+  const f90002 = (current) => {
     ref1.current = current;
   };
   freeze = freeze.freeze;
@@ -23,8 +23,8 @@ function Suspender(freeze) {
   if (tmp2) {
     const self = this;
     const self2 = this;
-    ref.current = new Promise(f90001);
-    const promise = new Promise(f90001);
+    ref.current = new Promise(f90002);
+    const promise = new Promise(f90002);
   }
   const tmp6 = freeze || null == ref1.current;
   if (!tmp6) {

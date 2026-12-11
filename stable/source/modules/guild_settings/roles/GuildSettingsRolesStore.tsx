@@ -868,13 +868,13 @@ let obj2 = {
     let id;
     let role;
     let roles;
-    const f120580 = (item) => map1.get(item);
-    const f120581 = (item, index) => {
+    const f120581 = (item) => map1.get(item);
+    const f120582 = (item, index) => {
       if (!set1.has(index)) {
         found1.push(item);
       }
     };
-    const f120582 = (item, index) => {
+    const f120583 = (item, index) => {
       const obj = { position: length - 1 - index };
       const merged = Object.assign(item);
       return obj;
@@ -885,22 +885,22 @@ let obj2 = {
       return items;
     }));
     let result = map.set(role.id, role);
-    const mapped = roles.map(f120580);
+    const mapped = roles.map(f120581);
     const found = mapped.filter(id(1256).isNotNullish);
     set = new Set(roles);
-    const item = map.forEach(f120581);
-    items = found.map(f120582);
+    const item = map.forEach(f120582);
+    items = found.map(f120583);
     map1 = new Map(items2.map((id) => {
       items = [id.id, id];
       return items;
     }));
     const result1 = map1.set(role.id, role);
-    const mapped1 = roles.map(f120580);
+    const mapped1 = roles.map(f120581);
     const found1 = mapped1.filter(id(1256).isNotNullish);
     const set1 = new Set(roles);
-    const item1 = map1.forEach(f120581);
+    const item1 = map1.forEach(f120582);
     const length = found1.length;
-    items2 = found1.map(f120582);
+    items2 = found1.map(f120583);
     id = undefined;
     if (user != null) {
       id = user.id;

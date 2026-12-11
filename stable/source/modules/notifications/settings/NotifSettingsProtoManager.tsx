@@ -17,7 +17,7 @@ import size from "module_2" /* 2 */;
 
 let c3;
 
-const f119748 = () => {
+const f119749 = () => {
   c3 = undefined;
   const obj = closure_1_0(closure_1_2[2]);
   const effectiveNotifSettings = obj.fetchEffectiveNotifSettings();
@@ -37,7 +37,7 @@ function handleRemoteSettingsUpdate() {
         const _clearTimeout = clearTimeout;
         clearTimeout(timeout);
         const _setTimeout = setTimeout;
-        timeout = setTimeout(f119748, 250);
+        timeout = setTimeout(f119749, 250);
       }
     }
   }
@@ -55,7 +55,7 @@ function handleConnectionRestored() {
     const _clearTimeout = clearTimeout;
     clearTimeout(timeout);
     const _setTimeout = setTimeout;
-    timeout = setTimeout(f119748, 250);
+    timeout = setTimeout(f119749, 250);
   }
 }
 function handleAppStateUpdate(state) {
@@ -67,14 +67,14 @@ function handleAppStateUpdate(state) {
   }
 }
 function handleAssignmentChange() {
-  const f119750 = (item) => null != item;
+  const f119751 = (item) => null != item;
   let obj = DeclarativeNotificationSettingsRedesignExperiment;
   const result = obj.isDeclarativeNotificationSettingsRedesignEnabled("effectiveNotifSettingsAssignment");
   require = result;
   const mapped = NOTIF_SETTINGS.map((experiment) => experiment.experiment);
-  let items = [...new Set(mapped.filter(f119750))];
+  let items = [...new Set(mapped.filter(f119751))];
   const items1 = [result];
-  new Set(mapped.filter(f119750));
+  new Set(mapped.filter(f119751));
   const sorted = items.sort();
   HermesBuiltin.arraySpread(items1, sorted.map((item) => {
     const items = [item, ];
@@ -113,7 +113,7 @@ class NotifSettingsProtoManager extends AutomaticLifecycleManager {
             const _clearTimeout = clearTimeout;
             clearTimeout(timeout);
             const _setTimeout = setTimeout;
-            timeout = setTimeout(f119748, 250);
+            timeout = setTimeout(f119749, 250);
           }
         }
       },
@@ -132,7 +132,7 @@ class NotifSettingsProtoManager extends AutomaticLifecycleManager {
             const _clearTimeout = clearTimeout;
             clearTimeout(timeout);
             const _setTimeout = setTimeout;
-            timeout = setTimeout(f119748, 250);
+            timeout = setTimeout(f119749, 250);
           }
         }
       },
@@ -154,11 +154,13 @@ class NotifSettingsProtoManager extends AutomaticLifecycleManager {
               const _clearTimeout = clearTimeout;
               clearTimeout(timeout);
               const _setTimeout = setTimeout;
-              timeout = setTimeout(f119748, 250);
+              timeout = setTimeout(f119749, 250);
             }
           }
         }
       },
+      DECLARATIVE_NOTIFICATION_SETTINGS_EDIT_APPLY_FAILED: handleRemoteSettingsUpdate,
+      DECLARATIVE_NOTIFICATION_SETTINGS_EDIT_SKIPPED: handleRemoteSettingsUpdate,
       LOGOUT: cancelRefresh
     };
     applyArgumentsResult.actions = obj;
