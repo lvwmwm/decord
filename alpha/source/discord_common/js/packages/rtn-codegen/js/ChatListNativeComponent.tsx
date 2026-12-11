@@ -1,9 +1,9 @@
-// Module ID: 12156
-// Function ID: 12157
+// Module ID: 12199
+// Function ID: 12200
 // Name: ChatListNativeComponent
 // Dependencies: [17, 106, 65, 2]
 
-// Module 12156 (ChatListNativeComponent)
+// Module 12199 (ChatListNativeComponent)
 import react_native from "react-native" /* 17 */;
 import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;
 import module_65 from "module_65" /* 65 */;

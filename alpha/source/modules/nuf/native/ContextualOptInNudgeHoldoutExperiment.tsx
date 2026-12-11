@@ -1,9 +1,9 @@
-// Module ID: 17565
-// Function ID: 17566
+// Module ID: 17610
+// Function ID: 17611
 // Name: ContextualOptInNudgeHoldoutExperiment
 // Dependencies: [1453, 2]
 
-// Module 17565 (ContextualOptInNudgeHoldoutExperiment)
+// Module 17610 (ContextualOptInNudgeHoldoutExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

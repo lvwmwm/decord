@@ -1,10 +1,10 @@
-// Module ID: 5746
-// Function ID: 5747
+// Module ID: 5780
+// Function ID: 5781
 // Name: useFontScale
 // Dependencies: [19, 1501, 1503, 2]
 // Exports: getFontScale, useFontScale
 
-// Module 5746 (useFontScale)
+// Module 5780 (useFontScale)
 import AppEntryKeyContext from "AppEntryKeyContext" /* 1503 */;
 import react from "react" /* 19 */;
 import DimensionsStore from "DimensionsStore" /* 1501 */;

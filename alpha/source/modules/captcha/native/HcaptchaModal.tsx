@@ -1,18 +1,18 @@
-// Module ID: 20169
-// Function ID: 20170
+// Module ID: 20217
+// Function ID: 20218
 // Name: HcaptchaModal
-// Dependencies: [109, 19, 17, 2196, 1389, 1071, 21, 5204, 504, 1506, 2123, 1634, 1113, 5959, 5719, 5724, 575, 5725, 1381, 20167, 6826, 10600, 2]
+// Dependencies: [109, 19, 17, 2196, 1389, 1071, 21, 5238, 504, 1506, 2123, 1634, 1113, 5993, 5753, 5758, 575, 5759, 1381, 20215, 6860, 10636, 2]
 
-// Module 20169 (HcaptchaModal)
+// Module 20217 (HcaptchaModal)
 import Constants from "Constants" /* 1071 */;
-import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5959 */;
+import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5993 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -65,7 +65,7 @@ class HcaptchaModal {
         tmp(obj);
       }
     }, items1);
-    onPress(5719)(() => {
+    onPress(5753)(() => {
       callback();
       return true;
     });
@@ -73,9 +73,9 @@ class HcaptchaModal {
     const obj3 = { style: tmp2.container, children: items3 };
     if (tmp13Result) {
       const obj4 = { spacing: onPress(575).space.PX_16, align: "center", children: items2 };
-      const Stack = tmp3(5724).Stack;
+      const Stack = tmp3(5758).Stack;
       const obj5 = { accessibilityRole: "header", variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp2.title, children: stringResult };
-      items2 = [closure_11(tmp3(5725).Text, obj5), ];
+      items2 = [closure_11(tmp3(5759).Text, obj5), ];
       let WHITE;
       const tmp16 = closure_11;
       const tmp17 = closure_6;
@@ -90,17 +90,17 @@ class HcaptchaModal {
     items3 = [tmp13Result, , ];
     const obj7 = { style: absoluteFillObject.absoluteFillObject, children: closure_11(tmp9Result, obj8) };
     obj8 = { languageCode: LocaleStore.locale, onMessage };
-    tmp9Result = onPress(20167);
+    tmp9Result = onPress(20215);
     const merged = Object.assign(tmp);
     items3[1] = closure_11(closure_7, obj7);
     const obj9 = { style: items4, pointerEvents: "box-none", children: closure_11(PressableOpacity, obj11) };
     items4 = [tmp2.closeButtonContainer, { paddingTop: rect.top + onPress(575).space.PX_8, paddingLeft: rect.left + onPress(575).space.PX_16 }];
     obj11 = { accessibilityRole: "button", accessibilityLabel: intl2.string(onMessage(1113).t.cpT0Cq), onPress, style: tmp2.closeButtonHitArea, children: closure_11(XLargeIcon, obj12) };
     ({ paddingTop: rect.top + onPress(575).space.PX_8, paddingLeft: rect.left + onPress(575).space.PX_16 });
-    PressableOpacity = tmp3(6826).PressableOpacity;
+    PressableOpacity = tmp3(6860).PressableOpacity;
     intl2 = tmp3(1113).intl;
     obj12 = { color: onPress(575).colors.INTERACTIVE_ICON_DEFAULT };
-    XLargeIcon = tmp3(10600).XLargeIcon;
+    XLargeIcon = tmp3(10636).XLargeIcon;
     items3[2] = closure_11(closure_7, obj9);
     return closure_12(closure_7, obj3);
   }

@@ -1,15 +1,15 @@
-// Module ID: 6034
-// Function ID: 6035
+// Module ID: 6068
+// Function ID: 6069
 // Name: stores/AnalyticsTrackingStore
-// Dependencies: [502, 1071, 1266, 572, 6035, 1258, 11011, 15213, 2]
+// Dependencies: [502, 1071, 1266, 572, 6069, 1258, 11048, 15257, 2]
 
-// Module 6034 (stores/AnalyticsTrackingStore)
+// Module 6068 (stores/AnalyticsTrackingStore)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtils2 from "AnalyticsUtils" /* 1258 */;
-import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6035 */;
-import requestSafeIdleCallback from "requestSafeIdleCallback" /* 11011 */;
-import sendUnloadRequest from "sendUnloadRequest" /* 15213 */;
+import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6069 */;
+import requestSafeIdleCallback from "requestSafeIdleCallback" /* 11048 */;
+import sendUnloadRequest from "sendUnloadRequest" /* 15257 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import size from "module_2" /* 2 */;

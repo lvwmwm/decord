@@ -1,14 +1,14 @@
-// Module ID: 19562
-// Function ID: 19563
+// Module ID: 19609
+// Function ID: 19610
 // Name: SearchTabsGradient
-// Dependencies: [19, 21, 5716, 575, 5201, 13767, 2]
+// Dependencies: [19, 21, 5750, 575, 5235, 13807, 2]
 // Exports: default
 
-// Module 19562 (SearchTabsGradient)
+// Module 19609 (SearchTabsGradient)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import ColorUtils from "ColorUtils" /* 5201 */;
-import TabsGradientDefault from "TabsGradient" /* 13767 */;
+import ColorUtils from "ColorUtils" /* 5235 */;
+import TabsGradientDefault from "TabsGradient" /* 13807 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -18,7 +18,7 @@ const result = size.fileFinishedImporting("modules/search/native/components/tabs
 export default function SearchTabsGradient(state) {
   let token;
   state = state.state;
-  let obj = token(5716);
+  let obj = token(5750);
   token = obj.useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
   let items = [token];
   const colors = react.useMemo(() => {

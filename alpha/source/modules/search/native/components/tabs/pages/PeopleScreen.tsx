@@ -1,18 +1,18 @@
-// Module ID: 19530
-// Function ID: 19531
+// Module ID: 19577
+// Function ID: 19578
 // Name: PeopleScreen
-// Dependencies: [5, 32, 19, 13280, 13262, 9059, 9058, 21, 13255, 504, 19473, 19469, 7971, 13269, 19531, 19464, 19477, 2]
+// Dependencies: [5, 32, 19, 13323, 13305, 9095, 9094, 21, 13298, 504, 19520, 19516, 8007, 13312, 19578, 19511, 19524, 2]
 
-// Module 19530 (PeopleScreen)
+// Module 19577 (PeopleScreen)
 import Fragment from "Fragment" /* 21 */;
-import TrackingConstants from "TrackingConstants" /* 9058 */;
-import TrackingDefault from "Tracking" /* 13269 */;
+import TrackingConstants from "TrackingConstants" /* 9094 */;
+import TrackingDefault from "Tracking" /* 13312 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import SearchPeopleTabStore from "SearchPeopleTabStore" /* 13280 */;
-import SearchQueryStore from "SearchQueryStore" /* 13262 */;
-import SearchConstants from "SearchConstants" /* 9059 */;
+import SearchPeopleTabStore from "SearchPeopleTabStore" /* 13323 */;
+import SearchQueryStore from "SearchQueryStore" /* 13305 */;
+import SearchConstants from "SearchConstants" /* 9095 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

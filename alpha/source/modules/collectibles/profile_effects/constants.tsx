@@ -1,9 +1,9 @@
-// Module ID: 8781
-// Function ID: 8782
+// Module ID: 8817
+// Function ID: 8818
 // Name: profile_effects/constants
 // Dependencies: [2]
 
-// Module 8781 (profile_effects/constants)
+// Module 8817 (profile_effects/constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/profile_effects/constants.tsx");

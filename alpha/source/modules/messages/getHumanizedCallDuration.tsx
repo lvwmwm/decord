@@ -1,10 +1,10 @@
-// Module ID: 8446
-// Function ID: 8447
+// Module ID: 8482
+// Function ID: 8483
 // Name: getHumanizedCallDuration
 // Dependencies: [2]
 // Exports: default
 
-// Module 8446 (getHumanizedCallDuration)
+// Module 8482 (getHumanizedCallDuration)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/getHumanizedCallDuration.tsx");

@@ -1,19 +1,19 @@
-// Module ID: 9236
-// Function ID: 9237
+// Module ID: 9272
+// Function ID: 9273
 // Name: SegmentedControlItem
-// Dependencies: [19, 17, 21, 5204, 575, 8870, 1659, 5736, 1381, 1113, 5725, 2]
+// Dependencies: [19, 17, 21, 5238, 575, 8906, 1659, 5770, 1381, 1113, 5759, 2]
 // Exports: SegmentedControlItem
 
-// Module 9236 (SegmentedControlItem)
+// Module 9272 (SegmentedControlItem)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import spring_spring from "spring/spring" /* 5736 */;
-import useStateFromSharedValue from "useStateFromSharedValue" /* 8870 */;
+import spring_spring from "spring/spring" /* 5770 */;
+import useStateFromSharedValue from "useStateFromSharedValue" /* 8906 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -119,7 +119,7 @@ export function SegmentedControlItem(index) {
   items3 = [icon, ];
   const obj5 = { animated: true, variant: "body-sm/semibold", style: animatedStyle, lineClamp: 1, maxFontSizeMultiplier: num2, children: label };
   num2 = undefined;
-  const Text = tmp3(5725).Text;
+  const Text = tmp3(5759).Text;
   tmp18 = metroRequire;
   tmp19 = React3;
   if ("experimental_Large" === variant) {

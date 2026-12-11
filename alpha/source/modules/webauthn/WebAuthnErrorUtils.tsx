@@ -1,11 +1,11 @@
-// Module ID: 5889
-// Function ID: 5890
+// Module ID: 5923
+// Function ID: 5924
 // Name: WebAuthnErrorUtils
-// Dependencies: [5878, 2]
+// Dependencies: [5912, 2]
 // Exports: isUnknownPasskeyError
 
-// Module 5889 (WebAuthnErrorUtils)
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5878 */;
+// Module 5923 (WebAuthnErrorUtils)
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5912 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/webauthn/WebAuthnErrorUtils.tsx");

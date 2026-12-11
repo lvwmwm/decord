@@ -1,9 +1,9 @@
-// Module ID: 8630
-// Function ID: 8631
+// Module ID: 8666
+// Function ID: 8667
 // Name: InteractionComponentConstants
 // Dependencies: [2]
 
-// Module 8630 (InteractionComponentConstants)
+// Module 8666 (InteractionComponentConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/interaction_components/InteractionComponentConstants.tsx");

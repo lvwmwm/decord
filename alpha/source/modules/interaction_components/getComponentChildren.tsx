@@ -1,10 +1,10 @@
-// Module ID: 6142
-// Function ID: 6143
+// Module ID: 6176
+// Function ID: 6177
 // Name: getComponentChildren
 // Dependencies: [32, 2123, 1257, 2]
 // Exports: getComponentChildren
 
-// Module 6142 (getComponentChildren)
+// Module 6176 (getComponentChildren)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import Server from "Server" /* 2123 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

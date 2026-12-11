@@ -1,17 +1,17 @@
-// Module ID: 7790
-// Function ID: 7791
+// Module ID: 7824
+// Function ID: 7825
 // Name: conjurePreviewFrameSurfaces
-// Dependencies: [5400, 5388, 2]
+// Dependencies: [5434, 5422, 2]
 // Exports: builderPreviewFrameSurfaceOptions, declaresPreviewFrame, previewFrameLaunchType, previewFrameSurfaceOptions, resolvePreviewAppChannel, resolvePreviewFrameSurface, resolvePreviewFrameTarget
 
-// Module 7790 (conjurePreviewFrameSurfaces)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5388 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5400 */;
+// Module 7824 (conjurePreviewFrameSurfaces)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5422 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5434 */;
 import size from "module_2" /* 2 */;
 
 let id, view;
 
-const f93723 = (type) => type.type;
+const f93906 = (type) => type.type;
 let obj = { type: EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL, declaredBy: ConjureProjectTypes.ConjureSupportedSurface.APP_CHANNEL };
 const items = [obj, , ];
 let obj2 = { type: EmbeddedSurfaceType.EmbeddedSurfaceType.VOICE_CHANNEL, declaredBy: ConjureProjectTypes.ConjureSupportedSurface.VOICE_CHANNEL };
@@ -43,7 +43,7 @@ export function previewFrameSurfaceOptions(arg0) {
     }
     return true === hasItem;
   });
-  let mapped = found.map(f93723);
+  let mapped = found.map(f93906);
   if (mapped.length <= 0) {
     mapped = items1;
   }
@@ -75,7 +75,7 @@ export function builderPreviewFrameSurfaceOptions(previewSupportedSurfaces, item
       }
       return true === hasItem;
     });
-    mapped = found.map(f93723);
+    mapped = found.map(f93906);
     if (mapped.length <= 0) {
       mapped = items1;
     }

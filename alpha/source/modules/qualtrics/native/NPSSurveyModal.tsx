@@ -1,26 +1,26 @@
-// Module ID: 18676
-// Function ID: 18677
+// Module ID: 18721
+// Function ID: 18722
 // Name: NPSSurveyModal
-// Dependencies: [32, 19, 17, 7980, 1071, 7614, 21, 5204, 575, 6845, 1113, 2199, 17751, 7313, 5718, 7596, 5725, 5739, 18677, 7415, 5724, 504, 5772, 1258, 17817, 7329, 12089, 2]
+// Dependencies: [32, 19, 17, 8016, 1071, 7648, 21, 5238, 575, 6879, 1113, 2199, 17796, 7347, 5752, 7630, 5759, 5773, 18722, 7449, 5758, 504, 5806, 1258, 17862, 7363, 12132, 2]
 // Exports: default
 
-// Module 18676 (NPSSurveyModal)
+// Module 18721 (NPSSurveyModal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl11 from "intl" /* 1113 */;
+import intl10 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import _modDef2199 from "module_2199" /* 2199 */;
-import react_native from "react-native" /* 5718 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
-import NavigatorHeader2 from "NavigatorHeader" /* 6845 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7614 */;
-import ClipboardCheckIcon2 from "ClipboardCheckIcon" /* 17751 */;
+import react_native from "react-native" /* 5752 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5806 */;
+import NavigatorHeader2 from "NavigatorHeader" /* 6879 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7648 */;
+import ClipboardCheckIcon2 from "ClipboardCheckIcon" /* 17796 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
-import SurveyStore from "SurveyStore" /* 7980 */;
+import SurveyStore from "SurveyStore" /* 8016 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_12;
@@ -37,7 +37,7 @@ function SurveyHeader() {
   const obj = { title: intl.string(_modDef2199["8I9sPr"]), icon: unpackModuleId(metroImportDefault, obj2) };
   const tmp = closure_14();
   const NavigatorHeader = NavigatorHeader2.NavigatorHeader;
-  intl = intl11.intl;
+  intl = intl10.intl;
   obj2 = { style: tmp.headerIcon, children: unpackModuleId(ClipboardCheckIcon, obj3) };
   obj3 = { size: "sm", color: nativeDefault.colors.ICON_DEFAULT };
   ClipboardCheckIcon = ClipboardCheckIcon2.ClipboardCheckIcon;
@@ -45,7 +45,6 @@ function SurveyHeader() {
 }
 function SurveyScreen(step) {
   let Button2;
-  let Button3;
   let Stack;
   let intl2;
   let intl3;
@@ -54,14 +53,12 @@ function SurveyScreen(step) {
   let intl6;
   let intl7;
   let intl8;
-  let intl9;
   let items5;
-  let items6;
   let obj11;
   let obj13;
   let obj17;
+  let obj18;
   let obj19;
-  let obj21;
   let obj3;
   let onClose;
   let onNext;
@@ -76,7 +73,7 @@ function SurveyScreen(step) {
   ({ score, reason } = step);
   ({ onNext, onFinish: dependencyMap } = step);
   ({ onScoreChange, onReasonChange, onClose } = step);
-  const tmp3 = closure_14(reason(7313)().insets.bottom);
+  const tmp3 = closure_14(reason(7347)().insets.bottom);
   const ref = react.useRef(null);
   const items = [step];
   const effect = react.useEffect(() => {
@@ -103,19 +100,19 @@ function SurveyScreen(step) {
   if ("thanks" === step) {
     obj5.style = tmp3.successIcon;
     const obj6 = { size: "md", color: reason(575).colors.ICON_FEEDBACK_POSITIVE };
-    const CheckmarkSmallIcon = step(7596).CheckmarkSmallIcon;
+    const CheckmarkSmallIcon = step(7630).CheckmarkSmallIcon;
     obj5.children = closure_11(CheckmarkSmallIcon, obj6);
     const items2 = [closure_11(closure_7, obj5), , , ];
     const obj7 = { ref, variant: "heading-lg/semibold", children: intl6.string(step(1113).t.kZbFIO) };
-    const Heading = step(5725).Heading;
+    const Heading = step(5759).Heading;
     intl6 = step(1113).intl;
     items2[1] = closure_11(Heading, obj7);
     const obj8 = { variant: "body-md/normal", color: "text-subtle", style: tmp3.thanksBody, children: intl7.string(reason(2199)["4xWajj"]) };
-    const Text2 = step(5725).Text;
+    const Text2 = step(5759).Text;
     intl7 = step(1113).intl;
     items2[2] = closure_11(Text2, obj8);
     const obj9 = { text: intl8.string(step(1113).t.cpT0Cq), variant: "secondary", onPress: onClose };
-    const Button = step(5739).Button;
+    const Button = step(5773).Button;
     intl8 = step(1113).intl;
     items2[3] = closure_11(Button, obj9);
     obj4.children = items2;
@@ -124,7 +121,7 @@ function SurveyScreen(step) {
   } else {
     let tmp8Result;
     obj5.style = tmp3.progress;
-    const Text = step(5725).Text;
+    const Text = step(5759).Text;
     let intl = step(1113).intl;
     const format = intl.format;
     let num = 2;
@@ -152,13 +149,13 @@ function SurveyScreen(step) {
               return intl.formatToPlainString(reason(dependencyMap[11]).BcGrrr, obj);
             }
       };
-      const tmpResult = reason(18677);
+      const tmpResult = reason(18722);
       intl4 = tmp12(1113).intl;
       intl5 = tmp12(1113).intl;
       tmp8Result = tmp8(tmpResult, obj14);
     } else {
       const obj15 = { label: intl2.string(reason(2199).nUuUpI), description: intl3.string(reason(2199).oQE6BC), value: reason, onChange: onReasonChange, maxLength: 500, autoFocus: true };
-      const TextArea = tmp12(7415).TextArea;
+      const TextArea = tmp12(7449).TextArea;
       intl2 = tmp12(1113).intl;
       intl3 = tmp12(1113).intl;
       tmp8Result = tmp8(TextArea, obj15);
@@ -169,39 +166,23 @@ function SurveyScreen(step) {
     tmp17 = obj4;
   }
   items5 = [closure_11(tmp9, obj2), ];
-  let tmp8Result4 = null;
+  let tmp8Result2 = null;
   if ("thanks" !== step) {
-    const obj16 = { style: tmp3.footer, children: closure_13(Stack, obj17) };
-    obj17 = { direction: "horizontal", spacing: reason(575).space.PX_8, style: tmp3.actions, children: items6 };
-    Stack = tmp16(5724).Stack;
-    let tmp8Result3 = null;
-    if ("reason" === step) {
-      const obj18 = { style: tmp3.action, children: closure_11(Button2, obj19) };
-      obj19 = {
-        text: intl9.string(tmp16(1113).t["5Wxrcd"]),
-        variant: "secondary",
-        onPress() {
-              return dependencyMap("");
-            }
-      };
-      Button2 = tmp16(5739).Button;
-      intl9 = tmp16(1113).intl;
-      tmp8Result3 = tmp8(tmp7, obj18);
-    }
-    items6 = [tmp8Result3, ];
-    const obj20 = { style: tmp3.action, children: closure_11(Button3, obj21) };
-    Button3 = tmp16(5739).Button;
-    const intl10 = tmp16(1113).intl;
-    const string = intl10.string;
+    const obj16 = { style: tmp3.footer, children: closure_11(Stack, obj17) };
+    obj17 = { direction: "horizontal", spacing: reason(575).space.PX_8, style: tmp3.actions, children: closure_11(closure_7, obj18) };
+    Stack = tmp16(5758).Stack;
+    obj18 = { style: tmp3.action, children: closure_11(Button2, obj19) };
+    Button2 = tmp16(5773).Button;
+    const intl9 = tmp16(1113).intl;
+    const string = intl9.string;
     const t = tmp16(1113).t;
-    obj21 = { text: string("score" === step ? t.PDTjLN : t.geKm7t), disabled: null == score, onPress: onNext };
+    obj19 = { text: string("score" === step ? t.PDTjLN : t.geKm7t), disabled: null == score, onPress: onNext };
     if ("score" !== step) {
       onNext = () => dependencyMap(reason);
     }
-    items6[1] = closure_11(closure_7, obj20);
-    tmp8Result4 = tmp8(tmp7, obj16);
+    tmp8Result2 = tmp8(tmp7, obj16);
   }
-  items5[1] = tmp8Result4;
+  items5[1] = tmp8Result2;
   return closure_13(closure_7, obj);
 }
 let react = react_mod;

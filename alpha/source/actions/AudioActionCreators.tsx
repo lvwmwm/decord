@@ -1,27 +1,27 @@
-// Module ID: 5565
-// Function ID: 5566
+// Module ID: 5599
+// Function ID: 5600
 // Name: AudioActionCreators
-// Dependencies: [5, 5566, 5569, 5053, 2137, 5413, 5107, 1389, 1071, 5571, 5415, 3, 1258, 5572, 551, 572, 5573, 5528, 5577, 5603, 2]
+// Dependencies: [5, 5600, 5603, 5087, 2137, 5447, 5141, 1389, 1071, 5605, 5449, 3, 1258, 5606, 551, 572, 5607, 5562, 5611, 5637, 2]
 
-// Module 5565 (AudioActionCreators)
+// Module 5599 (AudioActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import debounceDefault from "debounce" /* 551 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Constants2 from "Constants" /* 5415 */;
-import trackVoiceAndVideoSettingsUpdateDefault from "trackVoiceAndVideoSettingsUpdate" /* 5528 */;
-import Constants3 from "Constants" /* 5571 */;
-import sanitizeAudioDeviceHardwareIdDefault from "sanitizeAudioDeviceHardwareId" /* 5572 */;
-import AudioSettingsUtils from "AudioSettingsUtils" /* 5573 */;
-import applyBackgroundOption from "applyBackgroundOption" /* 5577 */;
-import StreamQualityUtils from "StreamQualityUtils" /* 5603 */;
+import Constants2 from "Constants" /* 5449 */;
+import trackVoiceAndVideoSettingsUpdateDefault from "trackVoiceAndVideoSettingsUpdate" /* 5562 */;
+import Constants3 from "Constants" /* 5605 */;
+import sanitizeAudioDeviceHardwareIdDefault from "sanitizeAudioDeviceHardwareId" /* 5606 */;
+import AudioSettingsUtils from "AudioSettingsUtils" /* 5607 */;
+import applyBackgroundOption from "applyBackgroundOption" /* 5611 */;
+import StreamQualityUtils from "StreamQualityUtils" /* 5637 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SpatialAudioStore from "SpatialAudioStore" /* 5566 */;
-import CertifiedDeviceStore from "CertifiedDeviceStore" /* 5569 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
+import SpatialAudioStore from "SpatialAudioStore" /* 5600 */;
+import CertifiedDeviceStore from "CertifiedDeviceStore" /* 5603 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5413 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5447 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

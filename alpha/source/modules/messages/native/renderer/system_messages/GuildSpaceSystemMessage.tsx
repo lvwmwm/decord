@@ -1,18 +1,18 @@
-// Module ID: 8607
-// Function ID: 8608
+// Module ID: 8643
+// Function ID: 8644
 // Name: GuildSpaceSystemMessage
-// Dependencies: [32, 5053, 1389, 1257, 1113, 2749, 8425, 8427, 8429, 8608, 8610, 2]
+// Dependencies: [32, 5087, 1389, 1257, 1113, 2751, 8461, 8463, 8465, 8644, 8646, 2]
 // Exports: createGuildSpaceSystemMessage
 
-// Module 8607 (GuildSpaceSystemMessage)
+// Module 8643 (GuildSpaceSystemMessage)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import _modDef2749 from "module_2749" /* 2749 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8425 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8427 */;
-import GuildSpaceLeaderboardSystemMessage from "GuildSpaceLeaderboardSystemMessage" /* 8608 */;
-import GuildSpaceMusicSystemMessage from "GuildSpaceMusicSystemMessage" /* 8610 */;
+import _modDef2751 from "module_2751" /* 2751 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8461 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8463 */;
+import GuildSpaceLeaderboardSystemMessage from "GuildSpaceLeaderboardSystemMessage" /* 8644 */;
+import GuildSpaceMusicSystemMessage from "GuildSpaceMusicSystemMessage" /* 8646 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
@@ -53,21 +53,21 @@ export function createGuildSpaceSystemMessage(message) {
         tmp15 = importDefault;
         const formatToParts = intl2.formatToParts;
         const obj3 = { displayCount: substr.length, username: userAuthorWithProcessedColor.nick, usernameOnClick: formatUsernameOnClickDefault(obj4), username2: userAuthorWithProcessedColor1.nick, username2OnClick: tmp12, additionalCount: diff };
-        const zUiZPF = _modDef2749.zUiZPF;
+        const zUiZPF = _modDef2751.zUiZPF;
         tmp12 = undefined;
         obj4 = { userId: tmp22.id, message, author: userAuthorWithProcessedColor, roleStyle };
         if (null != tmp23) {
           const obj5 = { userId: tmp23.id, message, author: userAuthorWithProcessedColor1, roleStyle };
-          tmp12 = tmp15(8427)(obj5);
+          tmp12 = tmp15(8463)(obj5);
         }
         formatToPartsResult = formatToParts(zUiZPF, obj3);
       }
       const obj6 = { content: formatToPartsResult };
-      const merged = Object.assign(tmp15(8429)(message));
+      const merged = Object.assign(tmp15(8465)(message));
       guildSpaceLeaderboardSystemMessage = obj6;
     }
     const intl = tmp9(1113).intl;
-    formatToPartsResult = intl.string(_modDef2749.Sxxqdx);
+    formatToPartsResult = intl.string(_modDef2751.Sxxqdx);
     tmp15 = importDefault;
   } else {
     const guildSpaceData3 = message.message.guildSpaceData;

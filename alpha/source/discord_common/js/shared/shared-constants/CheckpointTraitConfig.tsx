@@ -1,9 +1,9 @@
-// Module ID: 6180
-// Function ID: 6181
+// Module ID: 6214
+// Function ID: 6215
 // Name: CheckpointTraitConfig
 // Dependencies: [2]
 
-// Module 6180 (CheckpointTraitConfig)
+// Module 6214 (CheckpointTraitConfig)
 import size from "module_2" /* 2 */;
 
 const set = new Set([1, 6, 9, 11, 13]);

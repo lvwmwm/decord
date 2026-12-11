@@ -1,20 +1,20 @@
-// Module ID: 11409
-// Function ID: 11410
+// Module ID: 11447
+// Function ID: 11448
 // Name: verifyGuildMembers
-// Dependencies: [32, 5779, 502, 5116, 1389, 5122, 1407, 572, 11206, 559, 6597, 5047, 2]
+// Dependencies: [32, 5813, 502, 5150, 1389, 5156, 1407, 572, 11244, 559, 6631, 5081, 2]
 // Exports: verifyGuildMembers
 
-// Module 11409 (verifyGuildMembers)
+// Module 11447 (verifyGuildMembers)
 import BackoffDefault from "Backoff" /* 559 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import Timers from "Timers" /* 5047 */;
-import GuildMemberConstants from "GuildMemberConstants" /* 5122 */;
-import GatewayConnectionStore2 from "GatewayConnectionStore" /* 5779 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6597 */;
-import createMessage from "createMessage" /* 11206 */;
+import Timers from "Timers" /* 5081 */;
+import GuildMemberConstants from "GuildMemberConstants" /* 5156 */;
+import GatewayConnectionStore2 from "GatewayConnectionStore" /* 5813 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6631 */;
+import createMessage from "createMessage" /* 11244 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5116 */;
+import GuildMemberStore from "GuildMemberStore" /* 5150 */;
 import UserStore from "UserStore" /* 1389 */;
 import Dispatcher_mod from "Dispatcher" /* 572 */;
 import size_mod from "module_2" /* 2 */;

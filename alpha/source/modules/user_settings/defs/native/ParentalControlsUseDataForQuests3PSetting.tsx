@@ -1,16 +1,16 @@
-// Module ID: 18074
-// Function ID: 18075
+// Module ID: 18119
+// Function ID: 18120
 // Name: ParentalControlsUseDataForQuests3PSetting
-// Dependencies: [8300, 8439, 8363, 16794, 16798, 11818, 1113, 2]
+// Dependencies: [8336, 8475, 8399, 16837, 16841, 11856, 1113, 2]
 
-// Module 18074 (ParentalControlsUseDataForQuests3PSetting)
+// Module 18119 (ParentalControlsUseDataForQuests3PSetting)
 import intl2 from "intl" /* 1113 */;
-import useSelectedTeen from "useSelectedTeen" /* 8363 */;
-import SettingsConstants from "SettingsConstants" /* 8439 */;
-import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16794 */;
-import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 16798 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8300 */;
-import SettingBuilders from "SettingBuilders" /* 11818 */;
+import useSelectedTeen from "useSelectedTeen" /* 8399 */;
+import SettingsConstants from "SettingsConstants" /* 8475 */;
+import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16837 */;
+import FamilyCenterSaveErrorUtils from "FamilyCenterSaveErrorUtils" /* 16841 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8336 */;
+import SettingBuilders from "SettingBuilders" /* 11856 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

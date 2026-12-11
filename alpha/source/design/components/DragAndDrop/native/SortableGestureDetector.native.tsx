@@ -1,39 +1,38 @@
-// Module ID: 14953
-// Function ID: 14954
+// Module ID: 14996
+// Function ID: 14997
 // Name: SortableGestureDetector
-// Dependencies: [32, 19, 21, 1659, 14947, 13003, 14954, 6984, 1712, 6671, 14955, 2]
+// Dependencies: [32, 19, 21, 1659, 14990, 14997, 13046, 14998, 7018, 1712, 6705, 14999, 2]
 // Exports: SortableGestureDetector
 
-// Module 14953 (SortableGestureDetector)
+// Module 14996 (SortableGestureDetector)
 import _mod1712 from "module_1712" /* 1712 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6984 */;
-import SortableHaptics from "SortableHaptics" /* 14954 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7018 */;
+import SortableAnnouncements from "SortableAnnouncements" /* 14997 */;
+import SortableHaptics from "SortableHaptics" /* 14998 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size_mod from "module_2" /* 2 */;
 
-let absolute, activateResult, activateResult1, failResult, failResult1, flag, initialX, map, merged2, nativeEvent, obj1, point, ref, set, set2, set2Result, set3, set3Result, str2, str3, str4, str5, str6, tmp14, tmp15;
+let absolute, activateResult, activateResult1, failResult, failResult1, flag, initialX, map, merged2, nativeEvent, obj1, point, ref, set, set2, set2Result, set3, set3Result, str2, str3, str4, str5, str6, tmp14, tmp15, tmp27;
 
 let hasOwnProperty;
 let metroRequire;
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
 let c7 = 160;
 let closure_8 = { code: "(function SortableGestureDetectorNativeTsx1(touch){let[measure,scrollerRef,dragRegion]=this.__closure;const layout=measure(scrollerRef);if(layout==null)return;const pageX=touch.absoluteX-touch.x;const pageY=touch.absoluteY-touch.y;dragRegion.set({top:pageY,bottom:pageY+layout.height,left:pageX,right:pageX+layout.width,height:layout.height,width:layout.width});})" };
-let closure_9 = { code: "(function registerItem_SortableGestureDetectorNativeTsx2(id,layout,updateLayout,disabled,recyclerKey){let[panItems]=this.__closure;panItems.current.set(id,{layout:layout,updateLayout:updateLayout,disabled:disabled,recyclerKey:recyclerKey});})" };
-let closure_10 = { code: "(function unregisterItem_SortableGestureDetectorNativeTsx3(id){let[panItems]=this.__closure;panItems.current.delete(id);})" };
-let closure_11 = { code: "(function SortableGestureDetectorNativeTsx4(absoluteX,absoluteY){let[panItems,dragSource,scrollPosition,dragRegion]=this.__closure;var _dragSource$get$id,_dragSource$get,_dragSource$get$heigh,_dragSource$get2;const listHeightAdjustment=panItems.current.has((_dragSource$get$id=(_dragSource$get=dragSource.get())===null||_dragSource$get===void 0?void 0:_dragSource$get.id)!==null&&_dragSource$get$id!==void 0?_dragSource$get$id:'')?0:(_dragSource$get$heigh=(_dragSource$get2=dragSource.get())===null||_dragSource$get2===void 0?void 0:_dragSource$get2.height)!==null&&_dragSource$get$heigh!==void 0?_dragSource$get$heigh:0;const currentScrollPosition=scrollPosition.get();const top=Math.min(Math.max(absoluteY-dragRegion.get().top,0),dragRegion.get().bottom-20);const left=absoluteX-dragRegion.get().left;for(const[id,{layout:layout,disabled:disabled,recyclerKey:recyclerKey}]of panItems.current.entries()){if(layout.top<=top+currentScrollPosition+listHeightAdjustment&&layout.bottom>=top+currentScrollPosition+listHeightAdjustment&&layout.left<=left&&layout.right>=left){const overPercentageX=(left-layout.left)/layout.width;const overPercentageY=(top-(layout.top-currentScrollPosition))/layout.height;return{id:id,...layout,overPercentageX:overPercentageX,overPercentageY:overPercentageY,disabled:disabled,recyclerKey:recyclerKey};}}return null;})" };
-let closure_12 = { code: "(function SortableGestureDetectorNativeTsx5({timeSincePreviousFrame:timeSincePreviousFrame}){let[gestureState,pushScrollAccumulatedTime,MS_PER_FRAME_60FPS,pushScroll,scrollTo,scrollerRef,roundToNearestPixel,scrollPosition]=this.__closure;if(timeSincePreviousFrame==null||timeSincePreviousFrame<=0||gestureState.get().mode!=='drag'){return;}pushScrollAccumulatedTime.set(pushScrollAccumulatedTime.get()+timeSincePreviousFrame);if(pushScrollAccumulatedTime.get()<MS_PER_FRAME_60FPS){return;}const scrollSpeed=1000*pushScroll.get();const timeInSeconds=pushScrollAccumulatedTime.get()/1000;pushScrollAccumulatedTime.set(0);scrollTo(scrollerRef,0,Math.max(roundToNearestPixel(scrollPosition.get()+timeInSeconds*scrollSpeed),0),false);})" };
-let closure_13 = { code: "(function SortableGestureDetectorNativeTsx6(event,manager){let[updateDragRegion,gestureState,dragRegion,scheduleOnRN,handleTouchesDown]=this.__closure;var _touch$absoluteY;const touch=event.changedTouches[0];if(touch!=null){updateDragRegion(touch);}const pointerY=(_touch$absoluteY=touch===null||touch===void 0?void 0:touch.absoluteY)!==null&&_touch$absoluteY!==void 0?_touch$absoluteY:0;if(touch==null||gestureState.get().mode==='cancel'||pointerY<dragRegion.get().top||pointerY>dragRegion.get().bottom){manager.fail();}else if(event.changedTouches.length===1){scheduleOnRN(handleTouchesDown,touch.absoluteX,touch.absoluteY);}})" };
-let closure_14 = { code: "(function SortableGestureDetectorNativeTsx7(event,manager){let[gestureState]=this.__closure;if(gestureState.get().mode==='cancel'){manager.fail();}})" };
-let closure_15 = { code: "(function SortableGestureDetectorNativeTsx8({absoluteX:absoluteX,absoluteY:absoluteY}){let[longPressActivated,gestureState,scheduleOnRN,handleLongPress]=this.__closure;longPressActivated.set(true);if(gestureState.get().mode!=='cancel'){scheduleOnRN(handleLongPress,absoluteX,absoluteY);}})" };
-let closure_16 = { code: "(function SortableGestureDetectorNativeTsx9(){let[gestureState,scheduleOnRN,handleGestureEnd]=this.__closure;if(gestureState.get().mode==='cancel'||gestureState.get().mode==='pressed'){scheduleOnRN(handleGestureEnd,'cancel');}})" };
-let closure_17 = { code: "(function SortableGestureDetectorNativeTsx10(){let[gestureState,scheduleOnRN,handleGestureEnd]=this.__closure;if(gestureState.get().mode==null||gestureState.get().mode==='cancel'){scheduleOnRN(handleGestureEnd,'cancel');}})" };
-let closure_18 = { code: "(function SortableGestureDetectorNativeTsx11(event){let[longPressActivated,panTouchStart]=this.__closure;const touch=event.changedTouches[0];if(event.numberOfTouches!==1||touch==null)return;longPressActivated.set(false);panTouchStart.set({x:touch.absoluteX,y:touch.absoluteY});})" };
-let closure_19 = { code: "(function SortableGestureDetectorNativeTsx12(event,manager){let[gestureState,longPressActivated,panTouchStart,LONG_PRESS_MAX_DISTANCE,hasContextMenu,panMinDistance,scheduleOnRN,handleDrag]=this.__closure;const touch=event.changedTouches[0];const _gestureState=gestureState.get();if(touch==null||_gestureState.mode==='cancel'){manager.fail();return;}if(!longPressActivated.get()){const start=panTouchStart.get();if(Math.hypot(touch.absoluteX-start.x,touch.absoluteY-start.y)>LONG_PRESS_MAX_DISTANCE){manager.fail();}return;}if(!(_gestureState.mode==='pressed'||_gestureState.mode==='pan'))return;const diffX=touch.absoluteX-_gestureState.initialX;const absDiffY=Math.abs(touch.absoluteY-_gestureState.absoluteY);if(hasContextMenu&&diffX>panMinDistance&&diffX>absDiffY){gestureState.set({..._gestureState,mode:'contextmenu',absoluteX:touch.absoluteX,absoluteY:touch.absoluteY});manager.activate();}else if(absDiffY>panMinDistance||diffX>panMinDistance){gestureState.set({..._gestureState,mode:'drag',initialX:touch.absoluteX,initialY:touch.absoluteY,absoluteX:touch.absoluteX,absoluteY:touch.absoluteY});manager.activate();scheduleOnRN(handleDrag,touch.absoluteX,touch.absoluteY);}else{gestureState.set({..._gestureState,mode:'pan'});}})" };
-let closure_20 = { code: "(function SortableGestureDetectorNativeTsx13({absoluteX:absoluteX,absoluteY:absoluteY}){let[gestureState,dragRegion,listInsets,GESTURE_ACCELERATION_RANGE,scheduleOnRN,handleDrag]=this.__closure;if(gestureState.get().mode==='drag'){if(absoluteX!==gestureState.get().absoluteX||absoluteY!==gestureState.get().absoluteY){let{initialY:initialY,initialX:initialX}=gestureState.get();const minPushRange=dragRegion.get().top+listInsets.top+GESTURE_ACCELERATION_RANGE;const maxPushRange=dragRegion.get().bottom-listInsets.bottom-GESTURE_ACCELERATION_RANGE;if(initialY<minPushRange&&absoluteY>initialY){initialY=absoluteY;}else if(initialY>maxPushRange&&absoluteY<initialY){initialY=absoluteY;}gestureState.set({...gestureState.get(),absoluteX:absoluteX,absoluteY:absoluteY,initialY:initialY,initialX:initialX});scheduleOnRN(handleDrag,absoluteX,absoluteY);}}})" };
-let closure_21 = { code: "(function SortableGestureDetectorNativeTsx14(){let[gestureState,scheduleOnRN,handleGestureEnd]=this.__closure;if(gestureState.get().mode==='drag'){scheduleOnRN(handleGestureEnd,'drop');}else{scheduleOnRN(handleGestureEnd,'cancel');}})" };
-let closure_22 = { code: "(function SortableGestureDetectorNativeTsx15(){let[scheduleOnRN,handleGestureEnd]=this.__closure;scheduleOnRN(handleGestureEnd,'cancel');})" };
+let closure_9 = { code: "(function SortableGestureDetectorNativeTsx2(absoluteX,absoluteY){let[panItems,dragSource,scrollPosition,dragRegion]=this.__closure;var _dragSource$get$id,_dragSource$get,_dragSource$get$heigh,_dragSource$get2;const listHeightAdjustment=panItems.current.has((_dragSource$get$id=(_dragSource$get=dragSource.get())===null||_dragSource$get===void 0?void 0:_dragSource$get.id)!==null&&_dragSource$get$id!==void 0?_dragSource$get$id:'')?0:(_dragSource$get$heigh=(_dragSource$get2=dragSource.get())===null||_dragSource$get2===void 0?void 0:_dragSource$get2.height)!==null&&_dragSource$get$heigh!==void 0?_dragSource$get$heigh:0;const currentScrollPosition=scrollPosition.get();const top=Math.min(Math.max(absoluteY-dragRegion.get().top,0),dragRegion.get().bottom-20);const left=absoluteX-dragRegion.get().left;for(const[id,{layout:layout,disabled:disabled,recyclerKey:recyclerKey}]of panItems.current.entries()){if(layout.top<=top+currentScrollPosition+listHeightAdjustment&&layout.bottom>=top+currentScrollPosition+listHeightAdjustment&&layout.left<=left&&layout.right>=left){const overPercentageX=(left-layout.left)/layout.width;const overPercentageY=(top-(layout.top-currentScrollPosition))/layout.height;return{id:id,...layout,overPercentageX:overPercentageX,overPercentageY:overPercentageY,disabled:disabled,recyclerKey:recyclerKey};}}return null;})" };
+let closure_10 = { code: "(function SortableGestureDetectorNativeTsx3({timeSincePreviousFrame:timeSincePreviousFrame}){let[gestureState,pushScrollAccumulatedTime,MS_PER_FRAME_60FPS,pushScroll,scrollTo,scrollerRef,roundToNearestPixel,scrollPosition]=this.__closure;if(timeSincePreviousFrame==null||timeSincePreviousFrame<=0||gestureState.get().mode!=='drag'){return;}pushScrollAccumulatedTime.set(pushScrollAccumulatedTime.get()+timeSincePreviousFrame);if(pushScrollAccumulatedTime.get()<MS_PER_FRAME_60FPS){return;}const scrollSpeed=1000*pushScroll.get();const timeInSeconds=pushScrollAccumulatedTime.get()/1000;pushScrollAccumulatedTime.set(0);scrollTo(scrollerRef,0,Math.max(roundToNearestPixel(scrollPosition.get()+timeInSeconds*scrollSpeed),0),false);})" };
+let closure_11 = { code: "(function SortableGestureDetectorNativeTsx4(event,manager){let[updateDragRegion,gestureState,dragRegion,scheduleOnRN,handleTouchesDown]=this.__closure;var _touch$absoluteY;const touch=event.changedTouches[0];if(touch!=null){updateDragRegion(touch);}const pointerY=(_touch$absoluteY=touch===null||touch===void 0?void 0:touch.absoluteY)!==null&&_touch$absoluteY!==void 0?_touch$absoluteY:0;if(touch==null||gestureState.get().mode==='cancel'||pointerY<dragRegion.get().top||pointerY>dragRegion.get().bottom){manager.fail();}else if(event.changedTouches.length===1){scheduleOnRN(handleTouchesDown,touch.absoluteX,touch.absoluteY);}})" };
+let closure_12 = { code: "(function SortableGestureDetectorNativeTsx5(event,manager){let[gestureState]=this.__closure;if(gestureState.get().mode==='cancel'){manager.fail();}})" };
+let closure_13 = { code: "(function SortableGestureDetectorNativeTsx6({absoluteX:absoluteX,absoluteY:absoluteY}){let[longPressActivated,gestureState,scheduleOnRN,handleLongPress]=this.__closure;longPressActivated.set(true);if(gestureState.get().mode!=='cancel'){scheduleOnRN(handleLongPress,absoluteX,absoluteY);}})" };
+let closure_14 = { code: "(function SortableGestureDetectorNativeTsx7(){let[gestureState,scheduleOnRN,handleGestureEnd]=this.__closure;if(gestureState.get().mode==='cancel'||gestureState.get().mode==='pressed'){scheduleOnRN(handleGestureEnd,'cancel');}})" };
+let closure_15 = { code: "(function SortableGestureDetectorNativeTsx8(){let[gestureState,scheduleOnRN,handleGestureEnd]=this.__closure;if(gestureState.get().mode==null||gestureState.get().mode==='cancel'){scheduleOnRN(handleGestureEnd,'cancel');}})" };
+let closure_16 = { code: "(function SortableGestureDetectorNativeTsx9(event){let[longPressActivated,panTouchStart]=this.__closure;const touch=event.changedTouches[0];if(event.numberOfTouches!==1||touch==null)return;longPressActivated.set(false);panTouchStart.set({x:touch.absoluteX,y:touch.absoluteY});})" };
+let closure_17 = { code: "(function SortableGestureDetectorNativeTsx10(event,manager){let[gestureState,longPressActivated,panTouchStart,LONG_PRESS_MAX_DISTANCE,hasContextMenu,panMinDistance,scheduleOnRN,handleDrag]=this.__closure;const touch=event.changedTouches[0];const _gestureState=gestureState.get();if(touch==null||_gestureState.mode==='cancel'){manager.fail();return;}if(!longPressActivated.get()){const start=panTouchStart.get();if(Math.hypot(touch.absoluteX-start.x,touch.absoluteY-start.y)>LONG_PRESS_MAX_DISTANCE){manager.fail();}return;}if(!(_gestureState.mode==='pressed'||_gestureState.mode==='pan'))return;const diffX=touch.absoluteX-_gestureState.initialX;const absDiffY=Math.abs(touch.absoluteY-_gestureState.absoluteY);if(hasContextMenu&&diffX>panMinDistance&&diffX>absDiffY){gestureState.set({..._gestureState,mode:'contextmenu',absoluteX:touch.absoluteX,absoluteY:touch.absoluteY});manager.activate();}else if(absDiffY>panMinDistance||diffX>panMinDistance){gestureState.set({..._gestureState,mode:'drag',initialX:touch.absoluteX,initialY:touch.absoluteY,absoluteX:touch.absoluteX,absoluteY:touch.absoluteY});manager.activate();scheduleOnRN(handleDrag,touch.absoluteX,touch.absoluteY);}else{gestureState.set({..._gestureState,mode:'pan'});}})" };
+let closure_18 = { code: "(function SortableGestureDetectorNativeTsx11({absoluteX:absoluteX,absoluteY:absoluteY}){let[gestureState,dragRegion,listInsets,GESTURE_ACCELERATION_RANGE,scheduleOnRN,handleDrag]=this.__closure;if(gestureState.get().mode==='drag'){if(absoluteX!==gestureState.get().absoluteX||absoluteY!==gestureState.get().absoluteY){let{initialY:initialY,initialX:initialX}=gestureState.get();const minPushRange=dragRegion.get().top+listInsets.top+GESTURE_ACCELERATION_RANGE;const maxPushRange=dragRegion.get().bottom-listInsets.bottom-GESTURE_ACCELERATION_RANGE;if(initialY<minPushRange&&absoluteY>initialY){initialY=absoluteY;}else if(initialY>maxPushRange&&absoluteY<initialY){initialY=absoluteY;}gestureState.set({...gestureState.get(),absoluteX:absoluteX,absoluteY:absoluteY,initialY:initialY,initialX:initialX});scheduleOnRN(handleDrag,absoluteX,absoluteY);}}})" };
+let closure_19 = { code: "(function SortableGestureDetectorNativeTsx12(){let[gestureState,scheduleOnRN,handleGestureEnd]=this.__closure;if(gestureState.get().mode==='drag'){scheduleOnRN(handleGestureEnd,'drop');}else{scheduleOnRN(handleGestureEnd,'cancel');}})" };
+let closure_20 = { code: "(function SortableGestureDetectorNativeTsx13(){let[scheduleOnRN,handleGestureEnd]=this.__closure;scheduleOnRN(handleGestureEnd,'cancel');})" };
 let size = size_mod;
 let result = size.fileFinishedImporting("design/components/DragAndDrop/native/SortableGestureDetector.native.tsx");
 
@@ -41,8 +40,8 @@ export function SortableGestureDetector(simultaneousWith) {
   let GestureDetector;
   let children;
   let fastListRef;
-  let items21;
-  let items22;
+  let items19;
+  let items20;
   let listInsets;
   let obj12;
   let obj15;
@@ -52,18 +51,12 @@ export function SortableGestureDetector(simultaneousWith) {
   let tmp21;
   let tmp22;
   let tmp23;
-  let tmp25;
-  let tmp26;
-  let tmp27;
-  let tmp28;
-  let tmp29;
-  let tmp30;
   let tmp31;
   let tmp32;
   let tmp33;
-  let tmp36Result;
-  let tmp37;
-  let tmp38;
+  let tmp34;
+  let tmp35;
+  let tmp38Result;
   let tmp39;
   let tmp40;
   let tmp41;
@@ -71,6 +64,8 @@ export function SortableGestureDetector(simultaneousWith) {
   let tmp43;
   let tmp44;
   let tmp45;
+  let tmp46;
+  let tmp47;
   simultaneousWith = simultaneousWith.simultaneousWith;
   const longPressGestureRef = simultaneousWith.longPressGestureRef;
   const panGestureRef = simultaneousWith.panGestureRef;
@@ -82,15 +77,20 @@ export function SortableGestureDetector(simultaneousWith) {
   }
   const onDragEnd = simultaneousWith.onDragEnd;
   let callback;
-  let registerItem;
-  let unregisterItem;
   let callback1;
-  let frameCallback;
+  let callback2;
   let callback3;
   let callback4;
+  let ref2;
   let callback5;
   let callback6;
   let callback7;
+  let frameCallback;
+  let callback9;
+  let callback10;
+  let callback11;
+  let callback12;
+  let callback13;
   let tmp = simultaneousWith;
   let tmp2 = panGestureRef;
   let obj = simultaneousWith(panGestureRef[3]);
@@ -107,6 +107,7 @@ export function SortableGestureDetector(simultaneousWith) {
   const sharedValue4 = obj7.useSharedValue(false);
   let obj8 = simultaneousWith(panGestureRef[3]);
   const sharedValue5 = obj8.useSharedValue({ x: 0, y: 0 });
+  let obj9 = num;
   let tmp9 = fastListRef(num.useState(null), 2);
   closure_12 = tmp9[1];
   let first = tmp9[0];
@@ -163,34 +164,87 @@ export function SortableGestureDetector(simultaneousWith) {
   SortableGestureDetectorNativeTsx1.__initData = tmp20;
   let items3 = [sharedValue9, animatedRef];
   callback = useCallback(SortableGestureDetectorNativeTsx1, items3);
-  let items4 = [sharedValue3, ref];
-  [tmp25, tmp26] = items4;
-  registerItem = function registerItem(arg0, layout, updateLayout, disabled, recyclerKey) {
-    const current = _undefined.current;
-    const obj = { layout, updateLayout, disabled, recyclerKey };
-    const result = current.set(arg0, obj);
-  };
-  let items5 = [tmp26];
-  registerItem.__closure = items5;
-  registerItem.__workletHash = 8272586481137;
-  registerItem.__initData = tmp25;
-  let items6 = [sharedValue4, ref];
-  [tmp27, tmp28] = items6;
-  unregisterItem = function unregisterItem(arg0) {
-    const current = _undefined.current;
+  callback1 = obj9.useCallback((arg0, arg1) => {
+    const current = ref.current;
+    const result = current.set(arg0, arg1);
+  }, []);
+  callback2 = obj9.useCallback((arg0) => {
+    const current = ref.current;
     current.delete(arg0);
-  };
-  let items7 = [tmp28];
-  unregisterItem.__closure = items7;
-  unregisterItem.__workletHash = 14005351669045;
-  unregisterItem.__initData = tmp27;
-  let items8 = [sharedValue5, ref, sharedValue6, sharedValue1, sharedValue9];
+  }, []);
+  callback3 = obj9.useCallback((arg0) => {
+    const current = ref.current;
+    const value = current.get(arg0);
+    let accessibilityLabel;
+    if (value != null) {
+      accessibilityLabel = value.getAccessibilityLabel();
+    }
+    return accessibilityLabel;
+  }, []);
+  callback4 = obj9.useCallback(() => {
+    const current = ref.current;
+    const items = [...current.entries()];
+    return items.sort((arg0, arg1) => {
+      let tmp;
+      let tmp2;
+      [, tmp] = arg0;
+      [, tmp2] = arg1;
+      return tmp.layout.top - tmp2.layout.top;
+    });
+  }, []);
+  ref2 = obj9.useRef(-1);
+  let items4 = [callback4];
+  callback5 = obj9.useCallback((arg0, arg1) => {
+    let closure_0 = arg0;
+    const obj = callback4();
+    const findIndexResult = obj.findIndex((item) => {
+      let tmp;
+      [tmp] = item;
+      return tmp === closure_0;
+    });
+    let sum = findIndexResult;
+    if ("after" === arg1) {
+      sum = findIndexResult + 1;
+    }
+    return sum;
+  }, items4);
+  let items5 = [callback4, onDragEnd];
+  callback6 = obj9.useCallback((id, arg1) => {
+    let first;
+    let obj2;
+    let closure_0 = id;
+    const obj = callback4();
+    const findIndexResult = obj.findIndex((item) => {
+      let tmp;
+      [tmp] = item;
+      return tmp === closure_0;
+    });
+    if (-1 !== findIndexResult) {
+      const tmp2 = obj["up" === arg1 ? findIndexResult - 1 : findIndexResult + 1];
+      if (null != tmp2) {
+        if (!tmp2[1].disabled) {
+          [first, obj2] = tmp2;
+          let str = "after";
+          if ("up" === arg1) {
+            str = "before";
+          }
+          if (onDragEnd != null) {
+            const obj3 = { canceled: false, id, targetId: first, targetPosition: str };
+            tmp7(obj3);
+          }
+          const obj4 = SortableAnnouncements;
+          obj4.announceMoved(obj2.getAccessibilityLabel(), str);
+        }
+      }
+    }
+  }, items5);
+  let items6 = [sharedValue3, ref, sharedValue6, sharedValue1, sharedValue9];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
   let c3;
-  [tmp29, tmp30, tmp31, tmp32, tmp33] = items8;
-  class SortableGestureDetectorNativeTsx4 {
+  [tmp31, tmp32, tmp33, tmp34, tmp35] = items6;
+  class SortableGestureDetectorNativeTsx2 {
     constructor(arg0, arg1) {
       let result;
       let result1;
@@ -248,18 +302,18 @@ export function SortableGestureDetector(simultaneousWith) {
       return null;
     }
   }
-  let items9 = [tmp30, tmp31, tmp32, tmp33];
-  SortableGestureDetectorNativeTsx4.__closure = items9;
-  SortableGestureDetectorNativeTsx4.__workletHash = 7544733881628;
-  SortableGestureDetectorNativeTsx4.__initData = tmp29;
-  let items10 = [sharedValue9, sharedValue6, sharedValue1];
-  callback1 = obj9.useCallback(SortableGestureDetectorNativeTsx4, items10);
-  let items11 = [closure_12, sharedValue, sharedValue3, 16.666666666666668, sharedValue2, , , , ];
+  let items7 = [tmp32, tmp33, tmp34, tmp35];
+  SortableGestureDetectorNativeTsx2.__closure = items7;
+  SortableGestureDetectorNativeTsx2.__workletHash = 5972034530458;
+  SortableGestureDetectorNativeTsx2.__initData = tmp31;
+  let items8 = [sharedValue9, sharedValue6, sharedValue1];
+  callback7 = obj9.useCallback(SortableGestureDetectorNativeTsx2, items8);
+  let items9 = [sharedValue4, sharedValue, sharedValue3, 16.666666666666668, sharedValue2, , , , ];
   const useFrameCallback = tmp(tmp2[3]).useFrameCallback;
-  items11[5] = tmp(tmp2[3]).scrollTo;
-  items11[6] = animatedRef;
-  items11[7] = longPressGestureRef(tmp2[5]);
-  items11[8] = sharedValue1;
+  items9[5] = tmp(tmp2[3]).scrollTo;
+  items9[6] = animatedRef;
+  items9[7] = longPressGestureRef(tmp2[6]);
+  items9[8] = sharedValue1;
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -268,9 +322,9 @@ export function SortableGestureDetector(simultaneousWith) {
   let c5;
   let c6;
   let c7;
-  [tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44, tmp45] = items11;
-  const tmp36 = longPressGestureRef;
-  class SortableGestureDetectorNativeTsx5 {
+  [tmp39, tmp40, tmp41, tmp42, tmp43, tmp44, tmp45, tmp46, tmp47] = items9;
+  const tmp38 = longPressGestureRef;
+  class SortableGestureDetectorNativeTsx3 {
     constructor(timeSincePreviousFrame) {
       timeSincePreviousFrame = timeSincePreviousFrame.timeSincePreviousFrame;
       if (null != timeSincePreviousFrame) {
@@ -289,14 +343,14 @@ export function SortableGestureDetector(simultaneousWith) {
       }
     }
   }
-  let items12 = [tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44, tmp45];
-  SortableGestureDetectorNativeTsx5.__closure = items12;
-  SortableGestureDetectorNativeTsx5.__workletHash = 3244843828194;
-  SortableGestureDetectorNativeTsx5.__initData = tmp37;
-  frameCallback = useFrameCallback(SortableGestureDetectorNativeTsx5, false);
-  let items13 = [sharedValue1, sharedValue8];
-  let items14 = [sharedValue, callback1];
-  const callback2 = obj9.useCallback((nativeEvent) => {
+  let items10 = [tmp40, tmp41, tmp42, tmp43, tmp44, tmp45, tmp46, tmp47];
+  SortableGestureDetectorNativeTsx3.__closure = items10;
+  SortableGestureDetectorNativeTsx3.__workletHash = 9674556346212;
+  SortableGestureDetectorNativeTsx3.__initData = tmp39;
+  frameCallback = useFrameCallback(SortableGestureDetectorNativeTsx3, false);
+  let items11 = [sharedValue1, sharedValue8];
+  let items12 = [sharedValue, callback7];
+  const callback8 = obj9.useCallback((nativeEvent) => {
     let contentSize;
     let layoutMeasurement;
     if (null != nativeEvent.nativeEvent) {
@@ -318,9 +372,9 @@ export function SortableGestureDetector(simultaneousWith) {
         }
       }
     }
-  }, items13);
-  callback3 = obj9.useCallback((arg0, arg1) => {
-    const tmp = callback1(arg0, arg1);
+  }, items11);
+  callback9 = obj9.useCallback((arg0, arg1) => {
+    const tmp = callback7(arg0, arg1);
     let id;
     if (tmp != null) {
       id = tmp.id;
@@ -333,10 +387,10 @@ export function SortableGestureDetector(simultaneousWith) {
         const result = set(obj2);
       }
     }
-  }, items14);
-  let items15 = [sharedValue, sharedValue6, sharedValue7, sharedValue1, callback1];
-  callback4 = obj9.useCallback((initialX, initialY) => {
-    const tmp = callback1(initialX, initialY);
+  }, items12);
+  let items13 = [sharedValue, sharedValue6, sharedValue7, sharedValue1, callback7, callback3, callback5];
+  callback10 = obj9.useCallback((initialX, initialY) => {
+    const tmp = callback7(initialX, initialY);
     if (null != tmp) {
       const obj2 = { mode: "pressed", initialY, initialX, absoluteY: initialY, absoluteX: initialX };
       const result = sharedValue.set(obj2);
@@ -352,15 +406,18 @@ export function SortableGestureDetector(simultaneousWith) {
       }
       const obj4 = SortableHaptics;
       obj4.longPressHaptic();
+      ref2.current = callback5(tmp.id, "self");
+      const obj5 = SortableAnnouncements;
+      obj5.announcePickUp(callback3(tmp.id));
     } else {
       const obj = { mode: null };
       set = sharedValue.set;
       const merged1 = Object.assign(sharedValue.get());
       const result3 = set(obj);
     }
-  }, items15);
-  let items16 = [sharedValue6, sharedValue7];
-  callback5 = obj9.useCallback(() => {
+  }, items13);
+  let items14 = [sharedValue6, sharedValue7];
+  callback11 = obj9.useCallback(() => {
     let result = sharedValue6.set(null);
     const result1 = sharedValue7.set(null);
     let tmp3 = closure_12(null);
@@ -381,9 +438,9 @@ export function SortableGestureDetector(simultaneousWith) {
         continue;
       }
     });
-  }, items16);
-  let items17 = [sharedValue2, sharedValue3, frameCallback, sharedValue, sharedValue6, sharedValue7, onDragEnd];
-  callback6 = obj9.useCallback((arg0) => {
+  }, items14);
+  let items15 = [sharedValue2, sharedValue3, frameCallback, sharedValue, sharedValue6, sharedValue7, onDragEnd];
+  callback12 = obj9.useCallback((arg0) => {
     let id1;
     let id3;
     let state2;
@@ -393,7 +450,8 @@ export function SortableGestureDetector(simultaneousWith) {
     if (frameCallback.isActive) {
       obj.setActive(false);
     }
-    if ("drop" === arg0) {
+    let tmp4 = "drop" === arg0;
+    if (tmp4) {
       const obj2 = sharedValue6;
       if (null != sharedValue6.get()) {
         if (null != sharedValue7.get()) {
@@ -426,16 +484,23 @@ export function SortableGestureDetector(simultaneousWith) {
                 if (value11 != null) {
                   state2 = value11.state;
                 }
-                tmp14(obj4);
+                tmp15(obj4);
               }
               const obj6 = SortableHaptics;
               obj6.dragAndDropHaptic("end");
             }
+            if (tmp4) {
+              tmp4 = null != sharedValue6.get();
+            }
+            if (tmp4) {
+              const obj7 = SortableAnnouncements;
+              obj7.announceDrop();
+            }
             const value12 = sharedValue.get();
-            const tmp25 = sharedValue;
+            const tmp31 = sharedValue;
             if (null != value12.mode) {
               const obj5 = { mode: null };
-              set = tmp25.set;
+              set = tmp31.set;
               const merged = Object.assign(value12);
               const result2 = set(obj5);
             }
@@ -446,22 +511,22 @@ export function SortableGestureDetector(simultaneousWith) {
     if (onDragEnd != null) {
       const value13 = sharedValue6.get();
       let id2;
-      const obj8 = sharedValue6;
+      const obj9 = sharedValue6;
       if (value13 != null) {
         id2 = value13.id;
       }
-      const obj7 = { canceled: true, id: id2, targetId: id3, targetPosition: "self" };
-      const value14 = obj8.get();
+      const obj8 = { canceled: true, id: id2, targetId: id3, targetPosition: "self" };
+      const value14 = obj9.get();
       id3 = undefined;
       if (value14 != null) {
         id3 = value14.id;
       }
-      tmp9(obj7);
+      tmp10(obj8);
     }
-  }, items17);
-  let items18 = [sharedValue8, sharedValue1, sharedValue9, sharedValue6, sharedValue7, sharedValue, sharedValue2, sharedValue3, frameCallback, callback1, , ];
-  ({ top: arr19[10], bottom: arr19[11] } = rect);
-  callback7 = obj9.useCallback((arg0, arg1) => {
+  }, items15);
+  let items16 = [callback5, callback3, sharedValue8, sharedValue1, sharedValue9, sharedValue6, sharedValue7, sharedValue, sharedValue2, sharedValue3, frameCallback, callback7, , ];
+  ({ top: arr17[12], bottom: arr17[13] } = rect);
+  callback13 = obj9.useCallback((arg0, arg1) => {
     const obj = sharedValue6;
     if (null != sharedValue6.get()) {
       let num2;
@@ -472,14 +537,14 @@ export function SortableGestureDetector(simultaneousWith) {
         const _Math4 = Math;
         const _Math5 = Math;
         const _Math6 = Math;
-        num2 = -1 * Math.max(Math.min(Math.min(value.initialY, sum) - arg1, tmp41) / tmp41, 0);
+        num2 = -1 * Math.max(Math.min(Math.min(value.initialY, sum) - arg1, tmp44) / tmp44, 0);
       } else {
         num2 = 0;
         if (arg1 > diff) {
           const _Math = Math;
           const _Math2 = Math;
           const _Math3 = Math;
-          num2 = Math.max(Math.min(arg1 - Math.max(value.initialY, diff), tmp41) / tmp41, 0);
+          num2 = Math.max(Math.min(arg1 - Math.max(value.initialY, diff), tmp44) / tmp44, 0);
         }
       }
       const result = sharedValue2.set(num2);
@@ -490,7 +555,7 @@ export function SortableGestureDetector(simultaneousWith) {
           const result1 = sharedValue3.set(0);
           obj2.setActive(false);
         }
-        const tmp13 = callback1(arg0, arg1);
+        const tmp13 = callback7(arg0, arg1);
         if (null != tmp13) {
           if (!tmp13.disabled) {
             if (!sharedValue8.get()) {
@@ -504,6 +569,7 @@ export function SortableGestureDetector(simultaneousWith) {
                 set2 = sharedValue7.set;
                 const merged = Object.assign(tmp13);
                 set2(obj4);
+                ref2.current = callback5(tmp13.id, "self");
               } else {
                 let str = "after";
                 if (tmp13.overPercentageY < 0.5) {
@@ -514,22 +580,26 @@ export function SortableGestureDetector(simultaneousWith) {
                 if (value5 != null) {
                   id1 = value5.id;
                 }
-                let tmp19 = id1 === tmp13.id;
-                if (tmp19) {
-                  const value6 = obj3.get();
-                  let state;
-                  if (value6 != null) {
-                    state = value6.state;
-                  }
-                  tmp19 = state === str;
-                }
-                if (!tmp19) {
+                if (id1 !== tmp13.id) {
                   const obj6 = { state: str, pageY: tmp13.top - sharedValue1.get() };
                   set = sharedValue7.set;
                   const merged1 = Object.assign(tmp13);
                   const result2 = set(obj6);
                   const obj5 = SortableHaptics;
                   obj5.dragAndDropHaptic("move");
+                  const tmp30 = callback5(tmp13.id, str);
+                  const tmp26 = require;
+                  if (tmp30 !== ref2.current) {
+                    ref2.current = tmp30;
+                    const tmp26Result = tmp26(14997);
+                    tmp26Result.announceMove(callback3(tmp13.id), str);
+                  }
+                } else {
+                  const value6 = obj3.get();
+                  let state;
+                  if (value6 != null) {
+                    state = value6.state;
+                  }
                 }
               }
             }
@@ -543,15 +613,15 @@ export function SortableGestureDetector(simultaneousWith) {
         frameCallback.setActive(true);
       }
     }
-  }, items18);
-  let items19 = [0, sharedValue, sharedValue9, simultaneousWith, longPressGestureRef, panGestureRef, sharedValue4, sharedValue5, false];
-  ({ top: arr20[9], bottom: arr20[10] } = rect);
-  items19[11] = callback;
-  items19[12] = callback3;
-  items19[13] = callback4;
-  items19[14] = callback6;
-  items19[15] = callback7;
-  const items20 = [num, sharedValue, sharedValue9, sharedValue6, sharedValue7, sharedValue8, sharedValue1, callback5];
+  }, items16);
+  let items17 = [0, sharedValue, sharedValue9, simultaneousWith, longPressGestureRef, panGestureRef, sharedValue4, sharedValue5, false];
+  ({ top: arr18[9], bottom: arr18[10] } = rect);
+  items17[11] = callback;
+  items17[12] = callback9;
+  items17[13] = callback10;
+  items17[14] = callback12;
+  items17[15] = callback13;
+  let items18 = [num, sharedValue, sharedValue9, sharedValue6, sharedValue7, sharedValue8, sharedValue1, callback11, callback1, callback2, callback6];
   const memo = obj9.useMemo(() => {
     let tmp10;
     let tmp11;
@@ -604,14 +674,15 @@ export function SortableGestureDetector(simultaneousWith) {
     let tmp2 = dependencyMap;
     const Gesture = LegacyBaseButton.Gesture;
     const LongPressResult = Gesture.LongPress();
-    const maxDistanceResult = LongPressResult.maxDistance(10);
+    const minDurationResult = LongPressResult.minDuration(250);
+    const maxDistanceResult = minDurationResult.maxDistance(10);
     let result = maxDistanceResult.shouldCancelWhenOutside(false);
-    const items = [closure_13, callback, , , , ];
+    const items = [closure_11, callback, , , , ];
     items[2] = sharedValue;
     items[3] = sharedValue9;
     const onTouchesDown = result.onTouchesDown;
     items[4] = _mod1712.scheduleOnRN;
-    items[5] = callback3;
+    items[5] = callback9;
     let c0;
     let c1;
     let c2;
@@ -619,7 +690,7 @@ export function SortableGestureDetector(simultaneousWith) {
     let c4;
     [tmp6, tmp7, tmp8, tmp9, tmp10, tmp11] = items;
     const tmp5 = sharedValue9;
-    class SortableGestureDetectorNativeTsx6 {
+    class SortableGestureDetectorNativeTsx4 {
       constructor(arg0, arg1) {
         first = arg0.changedTouches[0];
         if (null != first) {
@@ -656,14 +727,14 @@ export function SortableGestureDetector(simultaneousWith) {
       }
     }
     const items1 = [tmp7, tmp8, tmp9, tmp10, tmp11];
-    SortableGestureDetectorNativeTsx6.__closure = items1;
-    SortableGestureDetectorNativeTsx6.__workletHash = 11530963810278;
-    SortableGestureDetectorNativeTsx6.__initData = tmp6;
-    const items2 = [closure_14, tmp4];
+    SortableGestureDetectorNativeTsx4.__closure = items1;
+    SortableGestureDetectorNativeTsx4.__workletHash = 9637869121636;
+    SortableGestureDetectorNativeTsx4.__initData = tmp6;
+    const items2 = [closure_12, tmp4];
     c0 = undefined;
     [tmp12, tmp13] = items2;
-    const onTouchesDownResult = onTouchesDown(SortableGestureDetectorNativeTsx6);
-    class SortableGestureDetectorNativeTsx7 {
+    const onTouchesDownResult = onTouchesDown(SortableGestureDetectorNativeTsx4);
+    class SortableGestureDetectorNativeTsx5 {
       constructor(arg0, arg1) {
         if ("cancel" === closure_0.get().mode) {
           tmp = arg1;
@@ -673,22 +744,22 @@ export function SortableGestureDetector(simultaneousWith) {
       }
     }
     const items3 = [tmp13];
-    SortableGestureDetectorNativeTsx7.__closure = items3;
-    SortableGestureDetectorNativeTsx7.__workletHash = 8709142786002;
-    SortableGestureDetectorNativeTsx7.__initData = tmp12;
-    const items4 = [closure_15, , , , ];
+    SortableGestureDetectorNativeTsx5.__closure = items3;
+    SortableGestureDetectorNativeTsx5.__workletHash = 11671363144016;
+    SortableGestureDetectorNativeTsx5.__initData = tmp12;
+    const items4 = [closure_13, , , , ];
     items4[1] = sharedValue4;
     items4[2] = sharedValue;
-    const onStart = onTouchesDownResult.onTouchesMove(SortableGestureDetectorNativeTsx7).onStart;
-    onTouchesDownResult.onTouchesMove(SortableGestureDetectorNativeTsx7);
+    const onStart = onTouchesDownResult.onTouchesMove(SortableGestureDetectorNativeTsx5).onStart;
+    onTouchesDownResult.onTouchesMove(SortableGestureDetectorNativeTsx5);
     items4[3] = _mod1712.scheduleOnRN;
-    items4[4] = callback4;
+    items4[4] = callback10;
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
     c3 = undefined;
     [tmp16, tmp17, tmp18, tmp19, tmp20] = items4;
-    class SortableGestureDetectorNativeTsx8 {
+    class SortableGestureDetectorNativeTsx6 {
       constructor(arg0) {
         ({ absoluteX, absoluteY } = arg0);
         result = closure_0.set(true);
@@ -701,19 +772,19 @@ export function SortableGestureDetector(simultaneousWith) {
       }
     }
     const items5 = [tmp17, tmp18, tmp19, tmp20];
-    SortableGestureDetectorNativeTsx8.__closure = items5;
-    SortableGestureDetectorNativeTsx8.__workletHash = 13124831529002;
-    SortableGestureDetectorNativeTsx8.__initData = tmp16;
-    const items6 = [closure_16, tmp4, , ];
-    const onEnd = onStart(SortableGestureDetectorNativeTsx8).onEnd;
-    onStart(SortableGestureDetectorNativeTsx8);
+    SortableGestureDetectorNativeTsx6.__closure = items5;
+    SortableGestureDetectorNativeTsx6.__workletHash = 12875072961444;
+    SortableGestureDetectorNativeTsx6.__initData = tmp16;
+    const items6 = [closure_14, tmp4, , ];
+    const onEnd = onStart(SortableGestureDetectorNativeTsx6).onEnd;
+    onStart(SortableGestureDetectorNativeTsx6);
     items6[2] = _mod1712.scheduleOnRN;
-    items6[3] = callback6;
+    items6[3] = callback12;
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
     [tmp23, tmp24, tmp25, tmp26] = items6;
-    class SortableGestureDetectorNativeTsx9 {
+    class SortableGestureDetectorNativeTsx7 {
       constructor() {
         obj = closure_0;
         tmp = "cancel" !== closure_0.get().mode;
@@ -730,19 +801,19 @@ export function SortableGestureDetector(simultaneousWith) {
       }
     }
     const items7 = [tmp24, tmp25, tmp26];
-    SortableGestureDetectorNativeTsx9.__closure = items7;
-    SortableGestureDetectorNativeTsx9.__workletHash = 17547561387269;
-    SortableGestureDetectorNativeTsx9.__initData = tmp23;
-    const items8 = [closure_17, tmp4, , ];
-    const onTouchesCancelled = onEnd(SortableGestureDetectorNativeTsx9).onTouchesCancelled;
-    onEnd(SortableGestureDetectorNativeTsx9);
+    SortableGestureDetectorNativeTsx7.__closure = items7;
+    SortableGestureDetectorNativeTsx7.__workletHash = 12762364735627;
+    SortableGestureDetectorNativeTsx7.__initData = tmp23;
+    const items8 = [closure_15, tmp4, , ];
+    const onTouchesCancelled = onEnd(SortableGestureDetectorNativeTsx7).onTouchesCancelled;
+    onEnd(SortableGestureDetectorNativeTsx7);
     items8[2] = _mod1712.scheduleOnRN;
-    items8[3] = callback6;
+    items8[3] = callback12;
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
     [tmp28, tmp29, tmp30, tmp31] = items8;
-    class SortableGestureDetectorNativeTsx10 {
+    class SortableGestureDetectorNativeTsx8 {
       constructor() {
         obj = closure_0;
         tmp = null != closure_0.get().mode;
@@ -760,10 +831,10 @@ export function SortableGestureDetector(simultaneousWith) {
       }
     }
     const items9 = [tmp29, tmp30, tmp31];
-    SortableGestureDetectorNativeTsx10.__closure = items9;
-    SortableGestureDetectorNativeTsx10.__workletHash = 1784417729117;
-    SortableGestureDetectorNativeTsx10.__initData = tmp28;
-    const onTouchesCancelledResult = onTouchesCancelled(SortableGestureDetectorNativeTsx10);
+    SortableGestureDetectorNativeTsx8.__closure = items9;
+    SortableGestureDetectorNativeTsx8.__workletHash = 1013560113732;
+    SortableGestureDetectorNativeTsx8.__initData = tmp28;
+    const onTouchesCancelledResult = onTouchesCancelled(SortableGestureDetectorNativeTsx8);
     const Gesture2 = LegacyBaseButton.Gesture;
     const PanResult = Gesture2.Pan();
     const manualActivationResult = PanResult.manualActivation(true);
@@ -778,11 +849,11 @@ export function SortableGestureDetector(simultaneousWith) {
     if (null != panGestureRef) {
       result1.withRef(tmp37);
     }
-    const items10 = [closure_18, tmp15, sharedValue5];
+    const items10 = [closure_16, tmp15, sharedValue5];
     c0 = undefined;
     c1 = undefined;
     [tmp40, tmp41, tmp42] = items10;
-    class SortableGestureDetectorNativeTsx11 {
+    class SortableGestureDetectorNativeTsx9 {
       constructor(arg0) {
         first = arg0.changedTouches[0];
         tmp2 = 1 === arg0.numberOfTouches;
@@ -803,14 +874,14 @@ export function SortableGestureDetector(simultaneousWith) {
       }
     }
     const items11 = [tmp41, tmp42];
-    SortableGestureDetectorNativeTsx11.__closure = items11;
-    SortableGestureDetectorNativeTsx11.__workletHash = 4116305436394;
-    SortableGestureDetectorNativeTsx11.__initData = tmp40;
-    const items12 = [closure_19, tmp4, tmp15, sharedValue5, 10, c20, 0, , ];
-    const onTouchesMove = result1.onTouchesDown(SortableGestureDetectorNativeTsx11).onTouchesMove;
-    result1.onTouchesDown(SortableGestureDetectorNativeTsx11);
+    SortableGestureDetectorNativeTsx9.__closure = items11;
+    SortableGestureDetectorNativeTsx9.__workletHash = 1321395497299;
+    SortableGestureDetectorNativeTsx9.__initData = tmp40;
+    const items12 = [closure_17, tmp4, tmp15, sharedValue5, 10, c20, 0, , ];
+    const onTouchesMove = result1.onTouchesDown(SortableGestureDetectorNativeTsx9).onTouchesMove;
+    result1.onTouchesDown(SortableGestureDetectorNativeTsx9);
     items12[7] = _mod1712.scheduleOnRN;
-    items12[8] = callback7;
+    items12[8] = callback13;
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -820,7 +891,7 @@ export function SortableGestureDetector(simultaneousWith) {
     let c6;
     let c7;
     [tmp45, tmp46, tmp47, tmp48, tmp49, tmp50, tmp51, tmp52, tmp53] = items12;
-    class SortableGestureDetectorNativeTsx12 {
+    class SortableGestureDetectorNativeTsx10 {
       constructor(arg0, arg1) {
         first = arg0.changedTouches[0];
         tmp2 = closure_0;
@@ -900,14 +971,14 @@ export function SortableGestureDetector(simultaneousWith) {
       }
     }
     const items13 = [tmp46, tmp47, tmp48, tmp49, tmp50, tmp51, tmp52, tmp53];
-    SortableGestureDetectorNativeTsx12.__closure = items13;
-    SortableGestureDetectorNativeTsx12.__workletHash = 6773232173290;
-    SortableGestureDetectorNativeTsx12.__initData = tmp45;
-    const items14 = [closure_20, tmp4, tmp5, rect, c7, , ];
-    const onUpdate = onTouchesMove(SortableGestureDetectorNativeTsx12).onUpdate;
-    onTouchesMove(SortableGestureDetectorNativeTsx12);
+    SortableGestureDetectorNativeTsx10.__closure = items13;
+    SortableGestureDetectorNativeTsx10.__workletHash = 3152986999336;
+    SortableGestureDetectorNativeTsx10.__initData = tmp45;
+    const items14 = [closure_18, tmp4, tmp5, rect, c7, , ];
+    const onUpdate = onTouchesMove(SortableGestureDetectorNativeTsx10).onUpdate;
+    onTouchesMove(SortableGestureDetectorNativeTsx10);
     items14[5] = _mod1712.scheduleOnRN;
-    items14[6] = callback7;
+    items14[6] = callback13;
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -915,7 +986,7 @@ export function SortableGestureDetector(simultaneousWith) {
     c4 = undefined;
     c5 = undefined;
     [tmp55, tmp56, tmp57, tmp58, tmp59, tmp60, tmp61] = items14;
-    class SortableGestureDetectorNativeTsx13 {
+    class SortableGestureDetectorNativeTsx11 {
       constructor(arg0) {
         ({ absoluteX, absoluteY } = arg0);
         obj = closure_0;
@@ -958,19 +1029,19 @@ export function SortableGestureDetector(simultaneousWith) {
       }
     }
     const items15 = [tmp56, tmp57, tmp58, tmp59, tmp60, tmp61];
-    SortableGestureDetectorNativeTsx13.__closure = items15;
-    SortableGestureDetectorNativeTsx13.__workletHash = 12628612558100;
-    SortableGestureDetectorNativeTsx13.__initData = tmp55;
-    const items16 = [closure_21, tmp4, , ];
-    const onEnd2 = onUpdate(SortableGestureDetectorNativeTsx13).onEnd;
-    onUpdate(SortableGestureDetectorNativeTsx13);
+    SortableGestureDetectorNativeTsx11.__closure = items15;
+    SortableGestureDetectorNativeTsx11.__workletHash = 12585541231574;
+    SortableGestureDetectorNativeTsx11.__initData = tmp55;
+    const items16 = [closure_19, tmp4, , ];
+    const onEnd2 = onUpdate(SortableGestureDetectorNativeTsx11).onEnd;
+    onUpdate(SortableGestureDetectorNativeTsx11);
     items16[2] = _mod1712.scheduleOnRN;
-    items16[3] = callback6;
+    items16[3] = callback12;
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
     [tmp63, tmp64, tmp65, tmp66] = items16;
-    class SortableGestureDetectorNativeTsx14 {
+    class SortableGestureDetectorNativeTsx12 {
       constructor() {
         if ("drag" === closure_0.get().mode) {
           tmp4 = closure_1;
@@ -987,43 +1058,43 @@ export function SortableGestureDetector(simultaneousWith) {
       }
     }
     const items17 = [tmp64, tmp65, tmp66];
-    SortableGestureDetectorNativeTsx14.__closure = items17;
-    SortableGestureDetectorNativeTsx14.__workletHash = 13541090406092;
-    SortableGestureDetectorNativeTsx14.__initData = tmp63;
-    const items18 = [closure_22, , ];
-    const onTouchesCancelled2 = onEnd2(SortableGestureDetectorNativeTsx14).onTouchesCancelled;
-    onEnd2(SortableGestureDetectorNativeTsx14);
+    SortableGestureDetectorNativeTsx12.__closure = items17;
+    SortableGestureDetectorNativeTsx12.__workletHash = 7298706257418;
+    SortableGestureDetectorNativeTsx12.__initData = tmp63;
+    const items18 = [closure_20, , ];
+    const onTouchesCancelled2 = onEnd2(SortableGestureDetectorNativeTsx12).onTouchesCancelled;
+    onEnd2(SortableGestureDetectorNativeTsx12);
     items18[1] = _mod1712.scheduleOnRN;
-    items18[2] = callback6;
+    items18[2] = callback12;
     c0 = undefined;
     c1 = undefined;
     [tmp68, tmp69, tmp70] = items18;
-    class SortableGestureDetectorNativeTsx15 {
+    class SortableGestureDetectorNativeTsx13 {
       constructor() {
         tmp = closure_0(closure_1, "cancel");
         return;
       }
     }
     const items19 = [tmp69, tmp70];
-    SortableGestureDetectorNativeTsx15.__closure = items19;
-    SortableGestureDetectorNativeTsx15.__workletHash = 12966068397900;
-    SortableGestureDetectorNativeTsx15.__initData = tmp68;
-    onTouchesCancelled2(SortableGestureDetectorNativeTsx15);
+    SortableGestureDetectorNativeTsx13.__closure = items19;
+    SortableGestureDetectorNativeTsx13.__workletHash = 6476182564490;
+    SortableGestureDetectorNativeTsx13.__initData = tmp68;
+    onTouchesCancelled2(SortableGestureDetectorNativeTsx13);
     const Gesture3 = LegacyBaseButton.Gesture;
     return Gesture3.Simultaneous(onTouchesCancelledResult, result1);
-  }, items19);
-  const memo1 = obj9.useMemo(() => ({ gap: num, gestureState: sharedValue, dragRegion: sharedValue9, dragSource: sharedValue6, dropTarget: sharedValue7, isScrolling: sharedValue8, scrollPosition: sharedValue1, handleGestureEndCleanup: callback5, registerItem, unregisterItem }), items20);
+  }, items17);
+  const memo1 = obj9.useMemo(() => ({ gap: num, gestureState: sharedValue, dragRegion: sharedValue9, dragSource: sharedValue6, dropTarget: sharedValue7, isScrolling: sharedValue8, scrollPosition: sharedValue1, handleGestureEndCleanup: callback11, registerItem: callback1, unregisterItem: callback2, moveItem: callback6 }), items18);
   let obj3 = { value: memo1, children: onDragEnd(GestureDetector, obj12) };
   const Provider = tmp(tmp2[4]).SortableListContext.Provider;
-  obj12 = { gesture: memo, children: sharedValue(tmp36Result, obj15) };
-  GestureDetector = tmp(tmp2[7]).GestureDetector;
-  obj15 = { style: items21, collapsable: false, children: items22 };
-  items21 = [{ position: "relative" }, style];
-  items22 = [, ];
-  tmp36Result = tmp36(tmp2[9]);
-  items22[0] = children({ scrollerRef: animatedRef, onScroll: callback2 });
+  obj12 = { gesture: memo, children: sharedValue(tmp38Result, obj15) };
+  GestureDetector = tmp(tmp2[8]).GestureDetector;
+  obj15 = { style: items19, collapsable: false, children: items20 };
+  items19 = [{ position: "relative" }, style];
+  items20 = [, ];
+  tmp38Result = tmp38(tmp2[10]);
+  items20[0] = children({ scrollerRef: animatedRef, onScroll: callback8 });
   const obj16 = { children: renderDragPreview(first) };
-  const SortableDragPreview = tmp(tmp2[10]).SortableDragPreview;
-  items22[1] = onDragEnd(SortableDragPreview, obj16);
+  const SortableDragPreview = tmp(tmp2[11]).SortableDragPreview;
+  items20[1] = onDragEnd(SortableDragPreview, obj16);
   return onDragEnd(Provider, obj3);
 }

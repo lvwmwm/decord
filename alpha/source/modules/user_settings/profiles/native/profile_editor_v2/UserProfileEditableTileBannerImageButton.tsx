@@ -1,18 +1,18 @@
-// Module ID: 16528
-// Function ID: 16529
+// Module ID: 16574
+// Function ID: 16575
 // Name: UserProfileEditableTileBannerImageButton
-// Dependencies: [19, 8664, 7808, 21, 7627, 7654, 504, 16478, 8670, 16529, 2]
+// Dependencies: [19, 8700, 7842, 21, 7661, 7688, 504, 16520, 8706, 16575, 2]
 // Exports: default
 
-// Module 16528 (UserProfileEditableTileBannerImageButton)
+// Module 16574 (UserProfileEditableTileBannerImageButton)
 import Fragment from "Fragment" /* 21 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7627 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7654 */;
-import useOpenChangeBannerActionSheetDefault from "useOpenChangeBannerActionSheet" /* 16478 */;
-import EditableTileBannerImageButtonDefault from "EditableTileBannerImageButton" /* 16529 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7661 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7688 */;
+import useOpenChangeBannerActionSheetDefault from "useOpenChangeBannerActionSheet" /* 16520 */;
+import EditableTileBannerImageButtonDefault from "EditableTileBannerImageButton" /* 16575 */;
 import react from "react" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8664 */;
-import UserProfileStore from "UserProfileStore" /* 7808 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8700 */;
+import UserProfileStore from "UserProfileStore" /* 7842 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -42,6 +42,6 @@ export default function UserProfileEditableTileBannerImageButton(user) {
   ({ pendingBanner, currentProfileBanner } = stateFromStoresObject);
   const obj2 = { user, analyticsLocations, showRemoveBanner: obj3.showRemoveBanner(pendingBanner, currentProfileBanner) };
   const tmp3 = useOpenChangeBannerActionSheetDefault;
-  obj3 = user(8670);
+  obj3 = user(8706);
   return jsx(EditableTileBannerImageButtonDefault, { userId: user.id, bannerChange: pendingBanner, currentProfileBanner, onPress: tmp3(obj2), disabled });
 };

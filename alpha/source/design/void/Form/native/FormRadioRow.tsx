@@ -1,19 +1,19 @@
-// Module ID: 8220
-// Function ID: 8221
+// Module ID: 8256
+// Function ID: 8257
 // Name: FormRadioRow
-// Dependencies: [19, 21, 6907, 5265, 6909, 7600, 7606, 2]
+// Dependencies: [19, 21, 6941, 5299, 6943, 7634, 7640, 2]
 // Exports: default
 
-// Module 8220 (FormRadioRow)
+// Module 8256 (FormRadioRow)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 5265 */;
-import RedesignCompat from "RedesignCompat" /* 6907 */;
-import FormRowDefault from "FormRow" /* 7600 */;
+import react_native from "react-native" /* 5299 */;
+import RedesignCompat from "RedesignCompat" /* 6941 */;
+import FormRowDefault from "FormRow" /* 7634 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;
-const TableRadioRow2 = tmp2(6909);
+const TableRadioRow2 = tmp2(6943);
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("design/void/Form/native/FormRadioRow.tsx");
 
@@ -49,12 +49,12 @@ export default function FormRadioRow(arg0) {
     tmp8Result3 = null;
     if ("right" === align) {
       const obj4 = { selected };
-      tmp8Result3 = tmp8(tmp9(7606), obj4);
+      tmp8Result3 = tmp8(tmp9(7640), obj4);
     }
     tmp8Result4 = leading;
     if ("left" === align) {
       const obj5 = { selected };
-      tmp8Result4 = tmp8(tmp9(7606), obj5);
+      tmp8Result4 = tmp8(tmp9(7640), obj5);
     }
     tmp8Result = tmp8(tmp10, obj3);
   }

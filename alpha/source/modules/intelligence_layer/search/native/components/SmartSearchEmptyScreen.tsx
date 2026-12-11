@@ -1,20 +1,20 @@
-// Module ID: 19458
-// Function ID: 19459
+// Module ID: 19505
+// Function ID: 19506
 // Name: SmartSearchEmptyScreen
-// Dependencies: [19, 17, 21, 5204, 575, 7313, 5213, 1113, 19459, 5725, 4569, 2]
+// Dependencies: [19, 17, 21, 5238, 575, 7347, 5247, 1113, 19506, 5759, 4603, 2]
 
-// Module 19458 (SmartSearchEmptyScreen)
+// Module 19505 (SmartSearchEmptyScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import _modDef4569 from "module_4569" /* 4569 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5213 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7313 */;
-import SuggestedSearchListDefault from "SuggestedSearchList" /* 19459 */;
+import _modDef4603 from "module_4603" /* 4603 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5247 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7347 */;
+import SuggestedSearchListDefault from "SuggestedSearchList" /* 19506 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -48,11 +48,11 @@ const memoResult = react.memo(function SmartSearchEmptyScreen(smartSearchQuery) 
   items = [tmp.container, { paddingBottom: insets.bottom }];
   items1 = [hasOwnProperty(SuggestedSearchListDefault, { smartSearchQuery, source: "error_screen" }), ];
   const obj2 = { style: tmp.copy, children: items2 };
-  const obj3 = { variant: "body-sm/semibold", color: "text-muted", accessibilityRole: "header", children: intl.string(_modDef4569["HX/WYf"]) };
+  const obj3 = { variant: "body-sm/semibold", color: "text-muted", accessibilityRole: "header", children: intl.string(_modDef4603["HX/WYf"]) };
   const Text = Text_Text.Text;
   intl = intl3.intl;
   items2 = [hasOwnProperty(Text, obj3), ];
-  const obj4 = { variant: "body-sm/semibold", color: "text-muted", accessibilityRole: "header", children: intl2.string(_modDef4569["0ySxbu"]) };
+  const obj4 = { variant: "body-sm/semibold", color: "text-muted", accessibilityRole: "header", children: intl2.string(_modDef4603["0ySxbu"]) };
   const Text2 = Text_Text.Text;
   intl2 = intl3.intl;
   items2[1] = hasOwnProperty(Text2, obj4);

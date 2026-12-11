@@ -1,15 +1,15 @@
-// Module ID: 18590
-// Function ID: 18591
+// Module ID: 18635
+// Function ID: 18636
 // Name: MentionSubtitle
-// Dependencies: [19, 17, 21, 18591, 6715, 6765, 5725, 1113, 2]
+// Dependencies: [19, 17, 21, 18636, 6749, 6799, 5759, 1113, 2]
 // Exports: default
 
-// Module 18590 (MentionSubtitle)
+// Module 18635 (MentionSubtitle)
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6715 */;
-import useSubtitleStyles from "useSubtitleStyles" /* 18591 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6749 */;
+import useSubtitleStyles from "useSubtitleStyles" /* 18636 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -22,13 +22,12 @@ const result = size.fileFinishedImporting("modules/home_drawer/native/subtitles/
 
 export default function MentionSubtitle(channel) {
   let channelName;
-  let count;
   let guild;
   let intl;
   let items;
   let obj5;
   channel = channel.channel;
-  ({ guild, channelName, count } = channel);
+  ({ guild, channelName } = channel);
   let obj = useSubtitleStyles;
   const subtitleStyles = obj.useSubtitleStyles();
   let channelIconComponentWithGuild;
@@ -37,18 +36,17 @@ export default function MentionSubtitle(channel) {
     channelIconComponentWithGuild = tmpResult.getChannelIconComponentWithGuild(channel, guild);
   }
   if (channelIconComponentWithGuild == null) {
-    channelIconComponentWithGuild = tmp(6765).TextIcon;
+    channelIconComponentWithGuild = tmp(6799).TextIcon;
   }
   const obj2 = { style: subtitleStyles.subtitleRow, children: items };
   items = [, ];
   const obj3 = { size: "xxs", color: "icon-muted", style: subtitleStyles.channelIcon };
   items[0] = _false(channelIconComponentWithGuild, obj3);
   const obj4 = { variant: "body-xs/medium", color: "text-muted", lineClamp: 1, style: subtitleStyles.subtitleText, children: intl.format(intl2.t.L9YdGH, obj5) };
-  const Text = tmp(5725).Text;
+  const Text = tmp(5759).Text;
   intl = tmp(1113).intl;
   obj5 = {
     channelName,
-    count: count - 1,
     channelHook(children, arg1) {
       const obj = { variant: "body-xs/medium", children };
       return closure_1_3(Text_Text.Text, obj, arg1);

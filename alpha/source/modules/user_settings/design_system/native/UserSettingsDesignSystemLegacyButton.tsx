@@ -1,20 +1,20 @@
-// Module ID: 17882
-// Function ID: 17883
+// Module ID: 17927
+// Function ID: 17928
 // Name: UserSettingsDesignSystemLegacyButton
-// Dependencies: [19, 17, 21, 1188, 5725, 5739, 5204, 575, 5724, 8206, 2]
+// Dependencies: [19, 17, 21, 1188, 5759, 5773, 5238, 575, 5758, 8242, 2]
 // Exports: default
 
-// Module 17882 (UserSettingsDesignSystemLegacyButton)
+// Module 17927 (UserSettingsDesignSystemLegacyButton)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import Stack_Stack from "Stack/Stack" /* 5724 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import components_Button_Button from "components/Button/Button" /* 5739 */;
-import _mod8206 from "module_8206" /* 8206 */;
+import Stack_Stack from "Stack/Stack" /* 5758 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import components_Button_Button from "components/Button/Button" /* 5773 */;
+import _mod8242 from "module_8242" /* 8242 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let c2;
@@ -43,7 +43,7 @@ function ComparisonRow(entry) {
   const tmp9 = hasItem && tmp.darkBg;
   items[1] = tmp9;
   let str = "text-muted";
-  const Text = tmp4(5725).Text;
+  const Text = tmp4(5759).Text;
   if (hasItem) {
     str = "text-default";
   }
@@ -326,7 +326,7 @@ export default function UserSettingsDesignSystemLegacyButton() {
         return closure_1_5(closure_1_8, obj, index);
       })
     };
-    const FormSection = _mod8206.FormSection;
+    const FormSection = _mod8242.FormSection;
     return closure_1_5(FormSection, obj, "cmp-" + tmp);
   });
   const obj4 = { spacing: 4, style: tmp.header, children: items2 };
@@ -345,7 +345,7 @@ export default function UserSettingsDesignSystemLegacyButton() {
         return closure_1_5(closure_1_9, obj, index);
       })
     };
-    const FormSection = _mod8206.FormSection;
+    const FormSection = _mod8242.FormSection;
     return closure_1_5(FormSection, obj, tmp);
   });
   return React3(React2, obj2);

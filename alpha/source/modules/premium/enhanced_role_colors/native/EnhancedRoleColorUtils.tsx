@@ -1,15 +1,15 @@
-// Module ID: 8426
-// Function ID: 8427
+// Module ID: 8462
+// Function ID: 8463
 // Name: enhanced_role_colors/EnhancedRoleColorUtils
-// Dependencies: [32, 19, 17, 1193, 1082, 671, 1257, 6694, 2]
+// Dependencies: [32, 19, 17, 1193, 1082, 671, 1257, 6728, 2]
 // Exports: isNativeMessageEligibleForEnhancedRoleColors, processColorStringsArray, useIsRoleStyleAndRoleColorsEligibleForERC, useProcessColorStringsArray
 
-// Module 8426 (enhanced_role_colors/EnhancedRoleColorUtils)
+// Module 8462 (enhanced_role_colors/EnhancedRoleColorUtils)
 import react_native from "react-native" /* 17 */;
 import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1082 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6694 */;
+import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6728 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1193 */;

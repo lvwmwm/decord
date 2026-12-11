@@ -1,22 +1,22 @@
-// Module ID: 19302
-// Function ID: 19303
+// Module ID: 19349
+// Function ID: 19350
 // Name: PermissionSpecUtils
-// Dependencies: [5057, 5075, 1071, 7966, 19303, 7700, 6703, 19304, 1113, 2195, 7735, 6042, 19305, 7734, 19306, 9199, 8234, 2]
+// Dependencies: [5091, 5109, 1071, 8002, 19350, 7734, 6737, 19351, 1113, 2195, 7769, 6076, 19352, 7768, 19353, 9235, 8270, 2]
 
-// Module 19302 (PermissionSpecUtils)
+// Module 19349 (PermissionSpecUtils)
 import intl34 from "intl" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import ChannelRecord from "ChannelRecord" /* 5057 */;
-import SoundmojiRenderingExperiment from "SoundmojiRenderingExperiment" /* 6703 */;
-import useIsCreatorMonetizationEnabledGuild from "useIsCreatorMonetizationEnabledGuild" /* 7700 */;
-import GuildOfficialMessagesExperimentDefault from "GuildOfficialMessagesExperiment" /* 7734 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7966 */;
-import Tracking from "Tracking" /* 8234 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9199 */;
-import useGuildEligibleForStageChannels from "useGuildEligibleForStageChannels" /* 19303 */;
-import HangoutWindowExperiment from "HangoutWindowExperiment" /* 19304 */;
-import permissions_PermissionUtilsAll from "permissions/PermissionUtils" /* 19306 */;
-import GuildStore from "GuildStore" /* 5075 */;
+import ChannelRecord from "ChannelRecord" /* 5091 */;
+import SoundmojiRenderingExperiment from "SoundmojiRenderingExperiment" /* 6737 */;
+import useIsCreatorMonetizationEnabledGuild from "useIsCreatorMonetizationEnabledGuild" /* 7734 */;
+import GuildOfficialMessagesExperimentDefault from "GuildOfficialMessagesExperiment" /* 7768 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8002 */;
+import Tracking from "Tracking" /* 8270 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9235 */;
+import useGuildEligibleForStageChannels from "useGuildEligibleForStageChannels" /* 19350 */;
+import HangoutWindowExperiment from "HangoutWindowExperiment" /* 19351 */;
+import permissions_PermissionUtilsAll from "permissions/PermissionUtils" /* 19353 */;
+import GuildStore from "GuildStore" /* 5109 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -79,9 +79,9 @@ let obj = {
     const VoiceInThreadsExperiment = require("ThreadHooks").VoiceInThreadsExperiment;
     let obj2 = { guildId: guild_id, location: "3ad37d_1" };
     const enabled = VoiceInThreadsExperiment.getCurrentConfig(obj2).enabled && set.has(stateFromStores.type);
-    const tmp4Result = tmp4(6042);
+    const tmp4Result = tmp4(6076);
     const isStageVideoEnabledResult = tmp4Result.isStageVideoEnabled(guild_id);
-    const tmp4Result2 = tmp4(19305);
+    const tmp4Result2 = tmp4(19352);
     let result = tmp4Result2.canCurrentUserManageMessageFilters(guild_id);
     const isMediaChannelResult = stateFromStores.isMediaChannel();
     importDefault = isMediaChannelResult;
@@ -219,7 +219,7 @@ let obj = {
       }
       const obj9 = { sectionDescription: formatResult1, inSoundmojiExperiment };
       items4[5] = generateChannelVoiceChatSection(tmp3, stringResult1, obj9);
-      const generateChannelAppsSection2 = tmp33(19306).generateChannelAppsSection;
+      const generateChannelAppsSection2 = tmp33(19353).generateChannelAppsSection;
       permissions_PermissionUtilsAll;
       const intl15 = tmp4(1113).intl;
       items4[6] = generateChannelAppsSection2(tmp3, intl15.string(tmp4(1113).t["rrh/W6"]), { showActivities: false });
@@ -248,7 +248,7 @@ let obj = {
           const intl33 = tmp4(1113).intl;
           items5[3] = generateChannelAppsSection5(tmp3, intl33.string(tmp4(1113).t["rrh/W6"]));
           if (enabled) {
-            const generateChannelVoiceSection = tmp64(19306).generateChannelVoiceSection;
+            const generateChannelVoiceSection = tmp64(19353).generateChannelVoiceSection;
             permissions_PermissionUtilsAll;
             const intl = tmp4(1113).intl;
             const items6 = [generateChannelVoiceSection(tmp3, intl.string(tmp4(1113).t["46Ra1b"]))];

@@ -1,10 +1,10 @@
-// Module ID: 18271
-// Function ID: 18272
+// Module ID: 18316
+// Function ID: 18317
 // Name: utils/EmojiColorUtils
 // Dependencies: [5, 17, 1457, 2029, 2]
 // Exports: getEmojiDominantColors
 
-// Module 18271 (utils/EmojiColorUtils)
+// Module 18316 (utils/EmojiColorUtils)
 import react_native from "react-native" /* 17 */;
 import LRUCacheDefault from "LRUCache" /* 1457 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

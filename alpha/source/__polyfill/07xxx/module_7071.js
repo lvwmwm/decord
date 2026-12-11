@@ -1,30 +1,28 @@
 // Module ID: 7071
 // Function ID: 7072
-// Dependencies: [7055, 7072, 7046]
-// Exports: useTapGesture
+// Dependencies: [19, 7054, 7066]
+// Exports: useViewRefHandler
 
 // Module 7071
-import ComposedGestureName from "ComposedGestureName" /* 7046 */;
-import _mod7055 from "module_7055" /* 7055 */;
-import _mod7072 from "module_7072" /* 7072 */;
+import react from "react" /* 19 */;
+import react_nativeDefault from "react-native" /* 7054 */;
+import assignRef from "assignRef" /* 7066 */;
 
-function transformTapProps(shouldCancelWhenOutside) {
-  if (undefined === shouldCancelWhenOutside.shouldCancelWhenOutside) {
-    shouldCancelWhenOutside.shouldCancelWhenOutside = true;
-  }
-  return shouldCancelWhenOutside;
-}
-const items = [["maxDistance", "maxDist"], ["maxDuration", "maxDurationMs"], ["maxDelay", "maxDelayMs"]];
-const map = new Map(items);
-let closure_4 = {};
+const useCallback = react.useCallback;
 
-export function useTapGesture(tmp82Result) {
-  let tmp = tmp82Result;
-  if (tmp82Result === undefined) {
-    tmp = closure_4;
-  }
-  const obj = _mod7055;
-  const clonedAndRemappedConfig = obj.useClonedAndRemappedConfig(tmp, map, transformTapProps);
-  const obj2 = _mod7072;
-  return obj2.useGesture(ComposedGestureName.SingleGestureName.Tap, clonedAndRemappedConfig);
+export function useViewRefHandler(current, detectorUpdater) {
+  const items = [current, detectorUpdater];
+  return useCallback((viewRef) => {
+    if (null !== viewRef) {
+      current.viewRef = viewRef;
+      if (-1 === current.previousViewTag) {
+        const tmp4 = react_nativeDefault;
+        const obj = assignRef;
+        current.previousViewTag = tmp4(obj.resolveHostInstance(current.viewRef));
+      }
+      if (!current.firstRender) {
+        detectorUpdater(true);
+      }
+    }
+  }, items);
 }

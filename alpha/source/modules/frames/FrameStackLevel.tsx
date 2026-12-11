@@ -1,9 +1,9 @@
-// Module ID: 16404
-// Function ID: 16405
+// Module ID: 16446
+// Function ID: 16447
 // Name: FrameStackLevel
 // Dependencies: [2]
 
-// Module 16404 (FrameStackLevel)
+// Module 16446 (FrameStackLevel)
 import size from "module_2" /* 2 */;
 
 const obj = { Backstage: "backstage", WithinAppContent: "within-app-content", WithinCallContent: "within-call-content", AboveAppContent: "above-app-content" };

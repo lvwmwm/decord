@@ -1,11 +1,11 @@
-// Module ID: 8864
-// Function ID: 8865
+// Module ID: 8900
+// Function ID: 8901
 // Name: MediaViewerAnalyticsManager
-// Dependencies: [5053, 1071, 560, 1258, 2]
+// Dependencies: [5087, 1071, 560, 1258, 2]
 
-// Module 8864 (MediaViewerAnalyticsManager)
+// Module 8900 (MediaViewerAnalyticsManager)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
 import Constants from "Constants" /* 1071 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
@@ -22,7 +22,7 @@ let obj2 = {
   channelType: "AnalyticEvents",
   numMediaItems: "t",
   hasMediaOptions: "color",
-  source: "OWNS_MIN_SKUS",
+  source: false,
   incrementableActions: fromEntries(values.map((item) => {
     const items = [item, 0];
     return items;

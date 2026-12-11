@@ -1,12 +1,12 @@
-// Module ID: 5609
-// Function ID: 5610
+// Module ID: 5643
+// Function ID: 5644
 // Name: classifyOutputDevice
-// Dependencies: [5415, 5610, 2]
+// Dependencies: [5449, 5644, 2]
 // Exports: default
 
-// Module 5609 (classifyOutputDevice)
-import Constants from "Constants" /* 5415 */;
-import isBluetoothHardwareIdDefault from "isBluetoothHardwareId" /* 5610 */;
+// Module 5643 (classifyOutputDevice)
+import Constants from "Constants" /* 5449 */;
+import isBluetoothHardwareIdDefault from "isBluetoothHardwareId" /* 5644 */;
 import size from "module_2" /* 2 */;
 
 const DEFAULT_DEVICE_ID = Constants.DEFAULT_DEVICE_ID;

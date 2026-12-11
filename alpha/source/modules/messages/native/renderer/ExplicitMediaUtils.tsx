@@ -1,16 +1,16 @@
-// Module ID: 8644
-// Function ID: 8645
+// Module ID: 8680
+// Function ID: 8681
 // Name: ExplicitMediaUtils
-// Dependencies: [1071, 1407, 8614, 8619, 5851, 1113, 2]
+// Dependencies: [1071, 1407, 8650, 8655, 5885, 1113, 2]
 // Exports: getAttachmentObscurityDefaults, getAttachmentObscurityProps, getUnfurledMediaItemObscurityProps
 
-// Module 8644 (ExplicitMediaUtils)
+// Module 8680 (ExplicitMediaUtils)
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1113 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5851 */;
-import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8614 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8619 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5885 */;
+import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8650 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8655 */;
 import size from "module_2" /* 2 */;
 
 const MessageAttachmentFlags = Constants.MessageAttachmentFlags;

@@ -1,10 +1,10 @@
-// Module ID: 17024
-// Function ID: 17025
+// Module ID: 17069
+// Function ID: 17070
 // Name: engagedViewMilestone
 // Dependencies: [2]
 // Exports: createEngagedViewEmitter, resetEngagedViewMilestoneStateForTests
 
-// Module 17024 (engagedViewMilestone)
+// Module 17069 (engagedViewMilestone)
 import size from "module_2" /* 2 */;
 
 const set = new Set();

@@ -1,10 +1,10 @@
-// Module ID: 11082
-// Function ID: 11083
+// Module ID: 11120
+// Function ID: 11121
 // Name: PortalKeyboardModalContext
 // Dependencies: [19, 2]
 // Exports: useIsPortalKeyboardInModal
 
-// Module 11082 (PortalKeyboardModalContext)
+// Module 11120 (PortalKeyboardModalContext)
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

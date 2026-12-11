@@ -1,16 +1,16 @@
-// Module ID: 19483
-// Function ID: 19484
+// Module ID: 19530
+// Function ID: 19531
 // Name: guild_channels/VoiceOrStageSummaryRow
-// Dependencies: [19, 17, 21, 5204, 575, 10899, 5725, 1188, 19484, 2]
+// Dependencies: [19, 17, 21, 5238, 575, 10936, 5759, 1188, 19531, 2]
 
-// Module 19483 (guild_channels/VoiceOrStageSummaryRow)
+// Module 19530 (guild_channels/VoiceOrStageSummaryRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5725 */;
+import Text_Text from "Text/Text" /* 5759 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

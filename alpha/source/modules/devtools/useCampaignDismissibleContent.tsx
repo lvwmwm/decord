@@ -1,12 +1,12 @@
-// Module ID: 17812
-// Function ID: 17813
+// Module ID: 17857
+// Function ID: 17858
 // Name: useCampaignDismissibleContent
-// Dependencies: [32, 5, 19, 1233, 1389, 5043, 5033, 10765, 504, 9633, 2]
+// Dependencies: [32, 5, 19, 1233, 1389, 5077, 5067, 10802, 504, 9668, 2]
 // Exports: default
 
-// Module 17812 (useCampaignDismissibleContent)
-import DismissibleContentTypes from "DismissibleContentTypes" /* 5043 */;
-import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9633 */;
+// Module 17857 (useCampaignDismissibleContent)
+import DismissibleContentTypes from "DismissibleContentTypes" /* 5077 */;
+import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9668 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
@@ -174,7 +174,7 @@ export default function useCampaignDismissibleContent(arg0, arg1) {
                         return obj3;
                       } else if (c0 !== ref.current) {
                         c1 = 3;
-                        const obj4 = { value: { v: "guild" }, done: true };
+                        const obj4 = { value: { v: "useCallback" }, done: true };
                         return obj4;
                       } else if (closure_1_5.some((content) => content.content === closure_0)) {
                         c2 = 1;
@@ -375,7 +375,7 @@ export default function useCampaignDismissibleContent(arg0, arg1) {
       if (obj.isSnowflakeBoundDismissibleContent(content)) {
         const obj2 = { content, label: tmp, status: campaignPromotionDismissalStatus(tmp2, tmp7) };
         tmp7 = undefined;
-        campaignPromotionDismissalStatus = tmp3(9633).campaignPromotionDismissalStatus;
+        campaignPromotionDismissalStatus = tmp3(9668).campaignPromotionDismissalStatus;
         CampaignDevToolsUtils;
         if (closure_1 != null) {
           tmp7 = closure_1.recurringDismissibleContentStates[content];

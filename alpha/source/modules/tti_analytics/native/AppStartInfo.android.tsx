@@ -1,11 +1,11 @@
-// Module ID: 9781
-// Function ID: 9782
+// Module ID: 9816
+// Function ID: 9817
 // Name: AppStartInfo
-// Dependencies: [32, 5, 9782, 9780, 2]
+// Dependencies: [32, 5, 9817, 9815, 2]
 
-// Module 9781 (AppStartInfo)
-import react_nativeDefault from "react-native" /* 9780 */;
-import react_nativeDefault2 from "react-native" /* 9782 */;
+// Module 9816 (AppStartInfo)
+import react_nativeDefault from "react-native" /* 9815 */;
+import react_nativeDefault2 from "react-native" /* 9817 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;

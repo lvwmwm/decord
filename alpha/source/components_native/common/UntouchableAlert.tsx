@@ -1,15 +1,15 @@
-// Module ID: 17317
-// Function ID: 17318
+// Module ID: 17362
+// Function ID: 17363
 // Name: UntouchableAlert
-// Dependencies: [19, 17, 21, 5204, 5264, 6662, 2]
+// Dependencies: [19, 17, 21, 5238, 5298, 6696, 2]
 
-// Module 17317 (UntouchableAlert)
+// Module 17362 (UntouchableAlert)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import native from "native" /* 5264 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6662 */;
+import native from "native" /* 5298 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6696 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;

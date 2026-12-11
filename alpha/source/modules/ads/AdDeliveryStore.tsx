@@ -1,23 +1,23 @@
-// Module ID: 9684
-// Function ID: 9685
+// Module ID: 9719
+// Function ID: 9720
 // Name: AdDeliveryStore
-// Dependencies: [717, 1088, 9667, 559, 6076, 6075, 9659, 504, 572, 2]
+// Dependencies: [717, 1088, 9702, 559, 6109, 6110, 9694, 504, 572, 2]
 
-// Module 9684 (AdDeliveryStore)
+// Module 9719 (AdDeliveryStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import AdPlacement from "AdPlacement" /* 6075 */;
-import QuestServerUtils from "QuestServerUtils" /* 9659 */;
-import AdDecisionUtils from "AdDecisionUtils" /* 9667 */;
+import AdPlacement from "AdPlacement" /* 6109 */;
+import QuestServerUtils from "QuestServerUtils" /* 9694 */;
+import AdDecisionUtils from "AdDecisionUtils" /* 9702 */;
 import _toArray from "_toArray" /* 717 */;
 import size from "module_2" /* 2 */;
 
 let set2;
 
 let tmp;
-const AdCreativeType = tmp(6076);
+const AdCreativeType = tmp(6110);
 function updateQuestSeriesRewardUserStatus(fn, fn2) {
   let obj3;
   let obj4;
@@ -59,7 +59,7 @@ function updateQuestSeriesRewardUserStatus(fn, fn2) {
         const merged3 = Object.assign(questHomeHero);
         obj5 = { rewardQuest: obj };
         const merged4 = Object.assign(questSeries);
-        const items = [obj2];
+        items = [obj2];
         HermesBuiltin.arraySpread(items, substr, 1);
         const result = set(QUEST_HOME_BANNER_DESKTOP, items);
         return true;
@@ -82,7 +82,10 @@ const map4 = new Map();
 let closure_13 = null;
 let c14 = false;
 let set = new Set();
+let items = [, ];
 new Set();
+items[0] = AdPlacement.AdPlacement.DESKTOP_ACCOUNT_PANEL_AREA;
+items[1] = AdPlacement.AdPlacement.MOBILE_HOME_DOCK_AREA;
 const Store = get_initializedDefault.Store;
 class AdDeliveryStore extends Store {
   isFetchingAdToDeliverByPlacement(QUEST_HOME_BANNER_DESKTOP) {
@@ -240,7 +243,7 @@ let obj = {
         map1 = map2;
         set2 = map2.set;
         if (adDecisions == null) {
-          const items = [obj2];
+          items = [obj2];
           adDecisions = items;
         }
         set2(placement, adDecisions);
@@ -270,7 +273,6 @@ let obj = {
   },
   QUESTS_CLEAR_EXPIRED_QUEST_TO_DELIVER: function handleClearExpiredQuestToDeliver(arg0) {
     let fetchedAt;
-    let items;
     let obj2;
     let placement;
     let refetchOnFocus;
@@ -287,6 +289,19 @@ let obj = {
       obj2 = AdDecisionUtils;
     }
     const result = set(placement, items);
+  },
+  QUEST_PREVIEW_UPDATE: function handleQuestPreviewUpdate() {
+    let flag = false;
+    map = new Map(map1);
+    for (const item10014 of items) {
+      if (map.delete(item10014)) {
+        flag = true;
+      }
+      continue;
+    }
+    if (!flag) {
+      return false;
+    }
   },
   QUESTS_FETCH_QUEST_HOME_HERO_BEGIN: function handleFetchQuestHomeHeroBegin(placement) {
     c14 = true;
@@ -315,7 +330,7 @@ let obj = {
     ({ adDecisionData: obj4.adDecisionData, adContext: obj4.adContext, metadataSealed: obj4.metadataSealed, trafficMetadataSealed: obj4.trafficMetadataSealed, provenanceMetadataSealed: obj4.provenanceMetadataSealed } = fetchedAt);
     obj5 = AdDecisionUtils;
     map1 = new Map(map1);
-    const items = [obj2];
+    items = [obj2];
     const result1 = map1.set(fetchedAt.placement, items);
   },
   QUESTS_FETCH_QUEST_HOME_HERO_FAILURE: function handleFetchQuestHomeHeroFailure(placement) {

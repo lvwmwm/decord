@@ -1,9 +1,9 @@
-// Module ID: 5922
-// Function ID: 5923
+// Module ID: 5956
+// Function ID: 5957
 // Name: FastImageNativeComponent
 // Dependencies: [17, 26, 106, 65, 2]
 
-// Module 5922 (FastImageNativeComponent)
+// Module 5956 (FastImageNativeComponent)
 import react_native from "react-native" /* 17 */;
 import _mod26 from "module_26" /* 26 */;
 import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;

@@ -1,16 +1,16 @@
-// Module ID: 8533
-// Function ID: 8534
+// Module ID: 8569
+// Function ID: 8570
 // Name: GifTag
-// Dependencies: [17, 21, 5204, 575, 671, 5725, 1113, 2]
+// Dependencies: [17, 21, 5238, 575, 671, 5759, 1113, 2]
 // Exports: default
 
-// Module 8533 (GifTag)
+// Module 8569 (GifTag)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import module_671 from "module_671" /* 671 */;
 import size from "module_2" /* 2 */;
 

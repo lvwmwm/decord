@@ -1,11 +1,11 @@
-// Module ID: 13486
-// Function ID: 13487
+// Module ID: 13529
+// Function ID: 13530
 // Name: useGuildPowerupOnToggle
-// Dependencies: [32, 19, 13438, 2]
+// Dependencies: [32, 19, 13481, 2]
 // Exports: default
 
-// Module 13486 (useGuildPowerupOnToggle)
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13438 */;
+// Module 13529 (useGuildPowerupOnToggle)
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13481 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;

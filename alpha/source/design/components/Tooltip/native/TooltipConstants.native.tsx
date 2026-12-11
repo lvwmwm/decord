@@ -1,11 +1,11 @@
-// Module ID: 8708
-// Function ID: 8709
+// Module ID: 8744
+// Function ID: 8745
 // Name: TooltipConstants
-// Dependencies: [5736, 2]
+// Dependencies: [5770, 2]
 // Exports: tooltipEnterExitAnimation
 
-// Module 8708 (TooltipConstants)
-import spring_spring from "spring/spring" /* 5736 */;
+// Module 8744 (TooltipConstants)
+import spring_spring from "spring/spring" /* 5770 */;
 import size from "module_2" /* 2 */;
 
 let obj, obj1, obj4, tmpResult;

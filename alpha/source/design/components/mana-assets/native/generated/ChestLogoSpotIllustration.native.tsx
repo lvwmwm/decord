@@ -1,26 +1,26 @@
-// Module ID: 17124
-// Function ID: 17125
+// Module ID: 17169
+// Function ID: 17170
 // Name: ChestLogoSpotIllustration
-// Dependencies: [19, 21, 17125, 17126, 17127, 6917, 5921, 2]
+// Dependencies: [19, 21, 17170, 17171, 17172, 6951, 5955, 2]
 // Exports: ChestLogoSpotIllustration
 
-// Module 17124 (ChestLogoSpotIllustration)
+// Module 17169 (ChestLogoSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 6917 */;
-import _modDef17125 from "module_17125" /* 17125 */;
-import _modDef17126 from "module_17126" /* 17126 */;
-import _modDef17127 from "module_17127" /* 17127 */;
+import react_native from "react-native" /* 6951 */;
+import _modDef17170 from "module_17170" /* 17170 */;
+import _modDef17171 from "module_17171" /* 17171 */;
+import _modDef17172 from "module_17172" /* 17172 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef17125 };
+let obj2 = { uri: _modDef17170 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef17126 };
+let obj3 = { uri: _modDef17171 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef17127 };
-({ uri: _modDef17127 });
+obj[3] = { uri: _modDef17172 };
+({ uri: _modDef17172 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ChestLogoSpotIllustration.native.tsx");
 

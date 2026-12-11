@@ -1,13 +1,13 @@
-// Module ID: 13429
-// Function ID: 13430
+// Module ID: 13472
+// Function ID: 13473
 // Name: openGuildPowerupsModal
-// Dependencies: [5379, 5772, 13430, 2125, 2]
+// Dependencies: [5413, 5806, 13473, 2125, 2]
 // Exports: default
 
-// Module 13429 (openGuildPowerupsModal)
+// Module 13472 (openGuildPowerupsModal)
 import asyncRequire from "asyncRequire" /* 2125 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5379 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5413 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5806 */;
 import size from "module_2" /* 2 */;
 
 let combined;
@@ -33,7 +33,7 @@ export default function openGuildPowerupsModal(navigationParams) {
   const pushLazy = ModalActionCreatorsDefault.pushLazy;
   ModalActionCreatorsDefault;
   const obj2 = { modalKey: tmp3 };
-  const tmp13 = asyncRequire(13430, dependencyMap.paths);
+  const tmp13 = asyncRequire(13473, dependencyMap.paths);
   const merged1 = Object.assign(merged);
   pushLazy(tmp13, obj2, tmp3, navigationParams);
 };

@@ -1,15 +1,15 @@
-// Module ID: 7987
-// Function ID: 7988
+// Module ID: 8023
+// Function ID: 8024
 // Name: useCanRing
-// Dependencies: [502, 7988, 5053, 5146, 1071, 504, 2]
+// Dependencies: [502, 8024, 5087, 5180, 1071, 504, 2]
 // Exports: canRingUsersInChannel, useCanRing
 
-// Module 7987 (useCanRing)
+// Module 8023 (useCanRing)
 import Constants from "Constants" /* 1071 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CallStore from "CallStore" /* 7988 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import RelationshipStore from "RelationshipStore" /* 5146 */;
+import CallStore from "CallStore" /* 8024 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import RelationshipStore from "RelationshipStore" /* 5180 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

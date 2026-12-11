@@ -1,9 +1,9 @@
-// Module ID: 5832
-// Function ID: 5833
+// Module ID: 5866
+// Function ID: 5867
 // Name: rules
 // Dependencies: [32, 1198, 1228, 2]
 
-// Module 5832 (rules)
+// Module 5866 (rules)
 import _mod1198 from "module_1198" /* 1198 */;
 import wrappers from "wrappers" /* 1228 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -659,7 +659,7 @@ class Filter$Type extends MessageType3 {
     return tmp2;
   }
   create(partialSettings) {
-    obj = { filter: { oneofKind: "guild" }, negate: false };
+    obj = { filter: { oneofKind: "useCallback" }, negate: false };
     const _Object = Object;
     obj2 = { enumerable: false, value: this };
     _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, obj2);
@@ -1736,7 +1736,7 @@ class ClientLocation_Location$Type extends MessageType13 {
     return tmp2;
   }
   create(partialSettings) {
-    obj = { location: { oneofKind: "guild" } };
+    obj = { location: { oneofKind: "useCallback" } };
     const _Object = Object;
     obj2 = { enumerable: false, value: this };
     _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, obj2);

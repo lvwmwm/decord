@@ -1,8 +1,8 @@
-// Module ID: 13543
-// Function ID: 13544
+// Module ID: 13586
+// Function ID: 13587
 // Dependencies: [2]
 
-// Module 13543
+// Module 13586
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/PencilIllocon-2x.png.js");

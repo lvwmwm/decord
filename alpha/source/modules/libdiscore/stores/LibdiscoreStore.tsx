@@ -1,9 +1,9 @@
-// Module ID: 5076
-// Function ID: 5077
+// Module ID: 5110
+// Function ID: 5111
 // Name: LibdiscoreStore
-// Dependencies: [3, 504, 572, 5077, 2]
+// Dependencies: [3, 504, 572, 5111, 2]
 
-// Module 5076 (LibdiscoreStore)
+// Module 5110 (LibdiscoreStore)
 import LoggerDefault from "Logger" /* 3 */;
 import get_initialized from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

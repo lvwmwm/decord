@@ -1,11 +1,11 @@
-// Module ID: 6049
-// Function ID: 6050
+// Module ID: 6083
+// Function ID: 6084
 // Name: GuildMemberRequester
-// Dependencies: [5047, 12, 2]
+// Dependencies: [5081, 12, 2]
 
-// Module 6049 (GuildMemberRequester)
+// Module 6083 (GuildMemberRequester)
 import _modDef12 from "module_12" /* 12 */;
-import Timers from "Timers" /* 5047 */;
+import Timers from "Timers" /* 5081 */;
 import size from "module_2" /* 2 */;
 
 let set, set2;

@@ -1,32 +1,32 @@
-// Module ID: 9297
-// Function ID: 9298
+// Module ID: 9333
+// Function ID: 9334
 // Name: SecureFramesUtils
-// Dependencies: [32, 5, 502, 2137, 5413, 5781, 1389, 5429, 9298, 1071, 2195, 9299, 9300, 9282, 9301, 1113, 5259, 2175, 1088, 38, 206, 1287, 1244, 5632, 5820, 2]
+// Dependencies: [32, 5, 502, 2137, 5447, 5815, 1389, 5463, 9334, 1071, 2195, 9335, 9336, 9318, 9337, 1113, 5293, 2175, 1088, 38, 206, 1287, 1244, 5666, 5854, 2]
 // Exports: addVerification, deletePersistentVerification, deleteUserPersistentVerifications, deleteVerification, ensureCurrentUserPublicKey, getSecureFramesHelpdeskArticle, getSecureFramesPersistentCodesHelpdeskArticle, getSecureFramesUserVerifiedTimestamp, getSecureFramesVerifiedDevicesHelpdeskArticle, getUserVerificationDeeplink, getUserVerificationFooterText, getUserVerifyStateText, isCurrentUserPublicKeyMatch, showSecureFramesKeyInconsistentAlert, validateSecureFramesKeyConsistent
 
-// Module 9297 (SecureFramesUtils)
+// Module 9333 (SecureFramesUtils)
 import _modDef38 from "module_38" /* 38 */;
 import byteLengthDefault from "byteLength" /* 206 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import intl15 from "intl" /* 1113 */;
 import _modDef2175 from "module_2175" /* 2175 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import UserUtilsDefault from "UserUtils" /* 5259 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5632 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5820 */;
-import _mod9282 from "module_9282" /* 9282 */;
-import SecureFramesActionCreatorsDefault from "SecureFramesActionCreators" /* 9299 */;
-import SecureFramesTracking from "SecureFramesTracking" /* 9300 */;
-import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9301 */;
+import UserUtilsDefault from "UserUtils" /* 5293 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5666 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5854 */;
+import _mod9318 from "module_9318" /* 9318 */;
+import SecureFramesActionCreatorsDefault from "SecureFramesActionCreators" /* 9335 */;
+import SecureFramesTracking from "SecureFramesTracking" /* 9336 */;
+import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9337 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5413 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5781 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5447 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5815 */;
 import UserStore from "UserStore" /* 1389 */;
-import SecureFramesPersistedStore from "SecureFramesPersistedStore" /* 5429 */;
-import SecureFramesConstants from "SecureFramesConstants" /* 9298 */;
+import SecureFramesPersistedStore from "SecureFramesPersistedStore" /* 5463 */;
+import SecureFramesConstants from "SecureFramesConstants" /* 9334 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -478,8 +478,8 @@ export function deleteVerification(userId, arg1, isOtherUserKeyPersistent) {
     const _Uint8Array = Uint8Array;
     const self = this;
     const self2 = this;
-    const serializeKey = _mod9282.serializeKey;
-    _mod9282;
+    const serializeKey = _mod9318.serializeKey;
+    _mod9318;
     const uint8Array = new Uint8Array(arg1);
     const serializeKeyResult = serializeKey(uint8Array);
     const obj2 = SecureFramesActionCreatorsDefault;

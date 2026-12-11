@@ -1,18 +1,18 @@
-// Module ID: 16638
-// Function ID: 16639
+// Module ID: 16681
+// Function ID: 16682
 // Name: UserProfilePremiumUpsellCard
-// Dependencies: [19, 1071, 21, 7654, 16545, 5725, 1506, 7321, 1113, 6016, 7627, 10201, 10078, 16637, 2]
+// Dependencies: [19, 1071, 21, 7688, 16591, 5759, 1506, 7355, 1113, 6050, 7661, 10236, 10113, 16680, 2]
 // Exports: UserProfilePremiumUpsellCard
 
-// Module 16638 (UserProfilePremiumUpsellCard)
+// Module 16681 (UserProfilePremiumUpsellCard)
 import Fragment from "Fragment" /* 21 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7321 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7627 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7654 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10078 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10201 */;
-import UserProfileUpsellCardDefault from "UserProfileUpsellCard" /* 16545 */;
-import UserProfileAnimatedFloatingUpsellDefault from "UserProfileAnimatedFloatingUpsell" /* 16637 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7355 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7661 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7688 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10113 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10236 */;
+import UserProfileUpsellCardDefault from "UserProfileUpsellCard" /* 16591 */;
+import UserProfileAnimatedFloatingUpsellDefault from "UserProfileAnimatedFloatingUpsell" /* 16680 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -48,7 +48,7 @@ function GetNitroCard() {
   let analyticsLocations;
   let intl2;
   let tmp = analyticsLocations;
-  let obj = analyticsLocations(6016);
+  let obj = analyticsLocations(6050);
   const nitroTrialCtaOverride = obj.useNitroTrialCtaOverride();
   analyticsLocations = useAnalyticsLocationsDefault(items).analyticsLocations;
   items = [analyticsLocations];

@@ -1,10 +1,10 @@
-// Module ID: 18632
-// Function ID: 18633
+// Module ID: 18677
+// Function ID: 18678
 // Name: NPSSurveyInviteStore
 // Dependencies: [560, 2]
 // Exports: setNPSSurveyInviteVisible, useIsNPSSurveyInviteVisible
 
-// Module 18632 (NPSSurveyInviteStore)
+// Module 18677 (NPSSurveyInviteStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

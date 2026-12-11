@@ -1,8 +1,8 @@
-// Module ID: 12603
-// Function ID: 12604
+// Module ID: 12646
+// Function ID: 12647
 // Dependencies: [2]
 
-// Module 12603
+// Module 12646
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/sfx/summary-reveal.mp3.js");

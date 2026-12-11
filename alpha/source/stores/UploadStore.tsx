@@ -1,12 +1,12 @@
-// Module ID: 8396
-// Function ID: 8397
+// Module ID: 8432
+// Function ID: 8433
 // Name: UploadStore
-// Dependencies: [6131, 504, 572, 2]
+// Dependencies: [6165, 504, 572, 2]
 
-// Module 8396 (UploadStore)
+// Module 8432 (UploadStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MessageStore from "MessageStore" /* 6131 */;
+import MessageStore from "MessageStore" /* 6165 */;
 import size_mod from "module_2" /* 2 */;
 
 let cancel, closure_8, item;

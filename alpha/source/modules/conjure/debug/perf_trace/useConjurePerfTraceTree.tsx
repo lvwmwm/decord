@@ -1,12 +1,12 @@
-// Module ID: 19403
-// Function ID: 19404
+// Module ID: 19450
+// Function ID: 19451
 // Name: useConjurePerfTraceTree
-// Dependencies: [32, 19, 7838, 19400, 2]
+// Dependencies: [32, 19, 7874, 19447, 2]
 // Exports: default
 
-// Module 19403 (useConjurePerfTraceTree)
-import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7838 */;
-import ConjurePerfTraceCategories from "ConjurePerfTraceCategories" /* 19400 */;
+// Module 19450 (useConjurePerfTraceTree)
+import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7874 */;
+import ConjurePerfTraceCategories from "ConjurePerfTraceCategories" /* 19447 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;

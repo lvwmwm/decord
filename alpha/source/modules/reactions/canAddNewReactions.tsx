@@ -1,13 +1,13 @@
-// Module ID: 8436
-// Function ID: 8437
+// Module ID: 8472
+// Function ID: 8473
 // Name: canAddNewReactions
-// Dependencies: [6039, 5136, 1071, 2]
+// Dependencies: [6073, 5170, 1071, 2]
 // Exports: default
 
-// Module 8436 (canAddNewReactions)
+// Module 8472 (canAddNewReactions)
 import Constants from "Constants" /* 1071 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6039 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6073 */;
+import PermissionStore from "PermissionStore" /* 5170 */;
 import size from "module_2" /* 2 */;
 
 const Permissions = Constants.Permissions;

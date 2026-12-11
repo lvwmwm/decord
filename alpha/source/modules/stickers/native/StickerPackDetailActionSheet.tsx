@@ -1,18 +1,18 @@
-// Module ID: 11166
-// Function ID: 11167
+// Module ID: 11204
+// Function ID: 11205
 // Name: StickerPackDetailActionSheet
-// Dependencies: [32, 19, 11034, 1071, 7614, 21, 5204, 1500, 1634, 12, 1258, 7613, 11167, 11171, 7618, 6956, 11172, 6826, 10936, 2]
+// Dependencies: [32, 19, 11071, 1071, 7648, 21, 5238, 1500, 1634, 12, 1258, 7647, 11205, 11209, 7652, 6990, 11210, 6860, 10973, 2]
 
-// Module 11166 (StickerPackDetailActionSheet)
+// Module 11204 (StickerPackDetailActionSheet)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7614 */;
-import StickerPickerListRowDefault from "StickerPickerListRow" /* 11172 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7648 */;
+import StickerPickerListRowDefault from "StickerPickerListRow" /* 11210 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import StickerPickerConstants from "StickerPickerConstants" /* 11034 */;
+import StickerPickerConstants from "StickerPickerConstants" /* 11071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -25,7 +25,7 @@ let _slicedToArray = _slicedToArray_mod;
 const AnalyticEvents = Constants.AnalyticEvents;
 const ACTION_SHEET_MAX_WIDTH = ActionSheetConstants.ACTION_SHEET_MAX_WIDTH;
 ({ jsx: c9, Fragment: c10, jsxs: unpackModuleId } = Fragment);
-let closure_12 = createStyles.createStyles({ focusedStickerPreviewContainer: { position: "absolute", left: 0, top: 0, height: "100%", width: "100%", alignItems: "center", justifyContent: "center", backgroundColor: "rgba(0, 0, 0, 0.85)" }, header: { marginHorizontal: 16, marginVertical: 8, backgroundColor: "transparent", height: "exports" }, stickers: { paddingHorizontal: 16, marginBottom: 16 }, popoutContainer: { position: "absolute", bottom: 50 } });
+let closure_12 = createStyles.createStyles({ focusedStickerPreviewContainer: { position: "absolute", left: 0, top: 0, height: "100%", width: "100%", alignItems: "center", justifyContent: "center", backgroundColor: "rgba(0, 0, 0, 0.85)" }, header: { marginHorizontal: 16, marginVertical: 8, backgroundColor: "transparent", height: "backgroundColor" }, stickers: { paddingHorizontal: 16, marginBottom: 16 }, popoutContainer: { position: "absolute", bottom: 50 } });
 const memoResult = react.memo(function StickerPackDetailActionSheet(stickerPack) {
   let BottomSheetScrollView;
   let _undefined;

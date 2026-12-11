@@ -1,12 +1,12 @@
-// Module ID: 9631
-// Function ID: 9632
+// Module ID: 9666
+// Function ID: 9667
 // Name: orbs_confirmation_modal
-// Dependencies: [32, 1198, 9594, 9590, 2]
+// Dependencies: [32, 1198, 9629, 9625, 2]
 
-// Module 9631 (orbs_confirmation_modal)
+// Module 9666 (orbs_confirmation_modal)
 import _mod1198 from "module_1198" /* 1198 */;
-import localized_string from "localized_string" /* 9590 */;
-import theme_aware_asset from "theme_aware_asset" /* 9594 */;
+import localized_string from "localized_string" /* 9625 */;
+import theme_aware_asset from "theme_aware_asset" /* 9629 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

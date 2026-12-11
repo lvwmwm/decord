@@ -1,22 +1,22 @@
-// Module ID: 6528
-// Function ID: 6529
+// Module ID: 6562
+// Function ID: 6563
 // Name: MessageQueue
-// Dependencies: [109, 5728, 502, 5550, 1071, 5209, 1088, 6529, 3, 5584, 6530, 6033, 1287, 6140, 38, 6531, 6534, 6568, 6539, 2]
+// Dependencies: [109, 5762, 502, 5584, 1071, 5243, 1088, 6563, 3, 5618, 6564, 6067, 1287, 6174, 38, 6565, 6568, 6602, 6573, 2]
 // Exports: getFailedMessageId, isMessageDataCommand, isMessageDataEdit, isMessageDataSend
 
-// Module 6528 (MessageQueue)
+// Module 6562 (MessageQueue)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import MessageConstants from "MessageConstants" /* 5209 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5584 */;
-import NetStats from "NetStats" /* 6033 */;
-import getOverlayMessageAnaylticsLocationDefault from "getOverlayMessageAnaylticsLocation" /* 6530 */;
+import MessageConstants from "MessageConstants" /* 5243 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5618 */;
+import NetStats from "NetStats" /* 6067 */;
+import getOverlayMessageAnaylticsLocationDefault from "getOverlayMessageAnaylticsLocation" /* 6564 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import DevSettingsStore from "DevSettingsStore" /* 5728 */;
+import DevSettingsStore from "DevSettingsStore" /* 5762 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import NetworkStore from "NetworkStore" /* 5550 */;
+import NetworkStore from "NetworkStore" /* 5584 */;
 import Constants from "Constants" /* 1071 */;
-import Queue from "Queue" /* 6529 */;
+import Queue from "Queue" /* 6563 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

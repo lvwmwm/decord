@@ -1,10 +1,10 @@
-// Module ID: 9560
-// Function ID: 9561
+// Module ID: 9595
+// Function ID: 9596
 // Name: GameProfileGameClaimCta
-// Dependencies: [5, 19, 1071, 21, 9361, 9561, 9565, 2123, 5739, 1113, 2]
+// Dependencies: [5, 19, 1071, 21, 9397, 9596, 9600, 2123, 5773, 1113, 2]
 // Exports: default
 
-// Module 9560 (GameProfileGameClaimCta)
+// Module 9595 (GameProfileGameClaimCta)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -87,7 +87,7 @@ export default function GameProfileGameClaimCta(trackAction) {
     tmp2 = null;
     if (!flag) {
       const tmp4 = trackAction;
-      const Button = trackAction(5739).Button;
+      const Button = trackAction(5773).Button;
       const intl = trackAction(1113).intl;
       tmp2 = <Button variant="secondary" size="md" text={intl.string(trackAction(1113).t["mqg+to"])} onPress={callback} />;
     }

@@ -1,15 +1,15 @@
-// Module ID: 18716
-// Function ID: 18717
+// Module ID: 18761
+// Function ID: 18762
 // Name: CallTransferDevices
-// Dependencies: [5, 5408, 15558, 18717, 18718, 3529, 504, 1113, 2]
+// Dependencies: [5, 5442, 15602, 18762, 18763, 3533, 504, 1113, 2]
 // Exports: getLocalTransferDeviceInfo, useTransferDevice
 
-// Module 18716 (CallTransferDevices)
-import _modDef3529 from "module_3529" /* 3529 */;
-import DeviceType from "DeviceType" /* 18717 */;
+// Module 18761 (CallTransferDevices)
+import _modDef3533 from "module_3533" /* 3533 */;
+import DeviceType from "DeviceType" /* 18762 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SessionsStore from "SessionsStore" /* 5408 */;
-import CallTransferStore from "CallTransferStore" /* 15558 */;
+import SessionsStore from "SessionsStore" /* 5442 */;
+import CallTransferStore from "CallTransferStore" /* 15602 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -133,18 +133,18 @@ let obj = function _getLocalTransferDeviceInfo() {
 };
 const re5 = /^(DESKTOP|LAPTOP)-[A-Z0-9]{7}$/i;
 let closure_6 = { ios: "ios", android: "android", macos: "mac", windows: "windows", linux: "linux" };
-obj = { iphone: _modDef3529.IOfV3x, ipad: _modDef3529.iDW5G5, android_phone: _modDef3529.zKgXUd, android_tablet: _modDef3529.SdgFJP, mac: _modDef3529.PLgAGy, macbook: _modDef3529.bhO39t, windows_desktop: _modDef3529.lkFZEk, windows_laptop: _modDef3529.BqYryl, linux_desktop: _modDef3529.RwbjOr, linux_laptop: _modDef3529["Vg/Uvb"], laptop: _modDef3529.Wm4OMS, desktop: _modDef3529.oRVh5u, browser: _modDef3529["s4p+ge"] };
+obj = { iphone: _modDef3533.IOfV3x, ipad: _modDef3533.iDW5G5, android_phone: _modDef3533.zKgXUd, android_tablet: _modDef3533.SdgFJP, mac: _modDef3533.PLgAGy, macbook: _modDef3533.bhO39t, windows_desktop: _modDef3533.lkFZEk, windows_laptop: _modDef3533.BqYryl, linux_desktop: _modDef3533.RwbjOr, linux_laptop: _modDef3533["Vg/Uvb"], laptop: _modDef3533.Wm4OMS, desktop: _modDef3533.oRVh5u, browser: _modDef3533["s4p+ge"] };
 let items = [SessionsStore, CallTransferStore];
 const result = size.fileFinishedImporting("modules/call_transfer/CallTransferDevices.tsx");
 
 export function getLocalTransferDeviceInfo() {
   return obj(...arguments);
 }
-export function useTransferDevice(dockedSessionId) {
-  _require = dockedSessionId;
+export function useTransferDevice(sessionId) {
+  _require = sessionId;
   const tmp = _require;
   obj = require("get initialized");
-  items = [dockedSessionId];
+  items = [sessionId];
   const stateFromStoresObject = obj.useStateFromStoresObject(items, () => {
     let formFactor;
     let platform;
@@ -152,12 +152,12 @@ export function useTransferDevice(dockedSessionId) {
     let str35;
     let str45;
     let deviceInfo;
-    if (null != dockedSessionId) {
+    if (null != sessionId) {
       deviceInfo = CallTransferStore.getDeviceInfo(tmp);
     }
     if (null == deviceInfo) {
       let tmp7 = null;
-      if (null != dockedSessionId) {
+      if (null != sessionId) {
         const sessionById = SessionsStore.getSessionById(tmp);
         let clientInfo;
         if (sessionById != null) {

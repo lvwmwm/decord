@@ -1,16 +1,16 @@
-// Module ID: 10081
-// Function ID: 10082
+// Module ID: 10116
+// Function ID: 10117
 // Name: NativePaymentHooks
-// Dependencies: [5, 32, 19, 502, 6003, 3, 504, 12, 10082, 2193, 2]
+// Dependencies: [5, 32, 19, 502, 6037, 3, 504, 12, 10117, 2193, 2]
 // Exports: useCancelSubscription, useCreateSubscription, useGoogleSkuIds, useLoadedGoogleSkuIds, useMobileStoreFront, useNativeIAPPayments, useResubscribeSubscription
 
-// Module 10081 (NativePaymentHooks)
+// Module 10116 (NativePaymentHooks)
 import LoggerDefault from "Logger" /* 3 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import IAPStore from "IAPStore" /* 6003 */;
+import IAPStore from "IAPStore" /* 6037 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,10 +1,10 @@
-// Module ID: 5374
-// Function ID: 5375
+// Module ID: 5408
+// Function ID: 5409
 // Name: OverlayOpacityMultiplier
 // Dependencies: [2]
 // Exports: normalizeOverlayOpacityMultiplier
 
-// Module 5374 (OverlayOpacityMultiplier)
+// Module 5408 (OverlayOpacityMultiplier)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/client_themes/OverlayOpacityMultiplier.tsx");

@@ -1,15 +1,15 @@
-// Module ID: 20226
-// Function ID: 20227
+// Module ID: 20274
+// Function ID: 20275
 // Name: CustomStatusManager
-// Dependencies: [7762, 1071, 5047, 7580, 5028, 10871, 5033, 1228, 10870, 2]
+// Dependencies: [7796, 1071, 5081, 7614, 5062, 10908, 5067, 1228, 10907, 2]
 
-// Module 20226 (CustomStatusManager)
-import UserSettings from "UserSettings" /* 5028 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5033 */;
-import Timers from "Timers" /* 5047 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7762 */;
+// Module 20274 (CustomStatusManager)
+import UserSettings from "UserSettings" /* 5062 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5067 */;
+import Timers from "Timers" /* 5081 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7796 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

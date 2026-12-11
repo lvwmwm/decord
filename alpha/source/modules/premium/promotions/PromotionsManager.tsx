@@ -1,16 +1,16 @@
-// Module ID: 20387
-// Function ID: 20388
+// Module ID: 20435
+// Function ID: 20436
 // Name: PromotionsManager
-// Dependencies: [2196, 2185, 9583, 1082, 7580, 9646, 2179, 2]
+// Dependencies: [2196, 2185, 9618, 1082, 7614, 9681, 2179, 2]
 
-// Module 20387 (PromotionsManager)
+// Module 20435 (PromotionsManager)
 import Constants from "Constants" /* 1082 */;
 import EntitlementTypes from "EntitlementTypes" /* 2179 */;
-import PromotionsActionCreators from "PromotionsActionCreators" /* 9646 */;
+import PromotionsActionCreators from "PromotionsActionCreators" /* 9681 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import SubscriptionStore from "SubscriptionStore" /* 2185 */;
-import PromotionsStore from "PromotionsStore" /* 9583 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
+import PromotionsStore from "PromotionsStore" /* 9618 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
 import size from "module_2" /* 2 */;
 
 let map;
@@ -25,9 +25,11 @@ class PromotionsManager extends AutomaticLifecycleManager {
     let onOfferUpdated3;
     let onPostConnectionOpen;
     let onPostConnectionOpen2;
+    let onUserOfferResponse;
+    let onUserOfferResponse2;
     let onVCRedeemed;
     const applyArgumentsResult = HermesBuiltin.applyArguments(this, new.target);
-    const obj = { POST_CONNECTION_OPEN: onPostConnectionOpen.bind(applyArgumentsResult), EXPERIMENTS_FETCH_SUCCESS: onPostConnectionOpen2.bind(applyArgumentsResult), IAP_PURCHASE_PRODUCT_SUCCESS: onMobilePurchaseSuccess.bind(applyArgumentsResult), GPLAY_PURCHASE_VERIFIED: onMobilePurchaseSuccess2.bind(applyArgumentsResult), BILLING_USER_OFFER_ACKNOWLEDGED_SUCCESS: onOfferUpdated.bind(applyArgumentsResult), BILLING_USER_TRIAL_OFFER_ACKNOWLEDGED_SUCCESS: onOfferUpdated2.bind(applyArgumentsResult), BILLING_REFERRAL_RESOLVE_SUCCESS: onOfferUpdated3.bind(applyArgumentsResult), VIRTUAL_CURRENCY_REDEEM_SUCCESS: onVCRedeemed.bind(applyArgumentsResult) };
+    const obj = { POST_CONNECTION_OPEN: onPostConnectionOpen.bind(applyArgumentsResult), EXPERIMENTS_FETCH_SUCCESS: onPostConnectionOpen2.bind(applyArgumentsResult), IAP_PURCHASE_PRODUCT_SUCCESS: onMobilePurchaseSuccess.bind(applyArgumentsResult), GPLAY_PURCHASE_VERIFIED: onMobilePurchaseSuccess2.bind(applyArgumentsResult), BILLING_USER_OFFER_ACKNOWLEDGED_SUCCESS: onOfferUpdated.bind(applyArgumentsResult), BILLING_USER_TRIAL_OFFER_ACKNOWLEDGED_SUCCESS: onOfferUpdated2.bind(applyArgumentsResult), BILLING_REFERRAL_RESOLVE_SUCCESS: onOfferUpdated3.bind(applyArgumentsResult), VIRTUAL_CURRENCY_REDEEM_SUCCESS: onVCRedeemed.bind(applyArgumentsResult), BILLING_USER_OFFER_FETCH_SUCCESS: onUserOfferResponse.bind(applyArgumentsResult), BILLING_USER_OFFER_TRIGGER_SUCCESS: onUserOfferResponse2.bind(applyArgumentsResult) };
     onPostConnectionOpen = applyArgumentsResult.onPostConnectionOpen;
     onPostConnectionOpen2 = applyArgumentsResult.onPostConnectionOpen;
     onMobilePurchaseSuccess = applyArgumentsResult.onMobilePurchaseSuccess;
@@ -36,6 +38,8 @@ class PromotionsManager extends AutomaticLifecycleManager {
     onOfferUpdated2 = applyArgumentsResult.onOfferUpdated;
     onOfferUpdated3 = applyArgumentsResult.onOfferUpdated;
     onVCRedeemed = applyArgumentsResult.onVCRedeemed;
+    onUserOfferResponse = applyArgumentsResult.onUserOfferResponse;
+    onUserOfferResponse2 = applyArgumentsResult.onUserOfferResponse;
     applyArgumentsResult.actions = obj;
     const onLocaleChanged = applyArgumentsResult.onLocaleChanged;
     map = new Map();
@@ -115,6 +119,17 @@ class PromotionsManager extends AutomaticLifecycleManager {
     if (entitlements.some((type) => type.type === EntitlementTypes.EntitlementTypes.FRACTIONAL_REDEMPTION)) {
       const obj = PromotionsActionCreators;
       const result = obj.maybeFetchActivePromotions(false);
+    }
+  }
+  onUserOfferResponse(offerCreated) {
+    if (offerCreated.offerCreated) {
+      if (PromotionsStore.isFetchingActivePromotions) {
+        const self = this;
+        this.hasPendingSubscriptionRefetch = true;
+      } else {
+        const obj = PromotionsActionCreators;
+        const result = obj.maybeFetchActivePromotions(false);
+      }
     }
   }
 }

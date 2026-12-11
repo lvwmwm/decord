@@ -1,45 +1,45 @@
-// Module ID: 11941
-// Function ID: 11942
+// Module ID: 11984
+// Function ID: 11985
 // Name: ChatPreview
-// Dependencies: [19, 17, 5205, 5635, 5053, 1389, 8370, 21, 5204, 575, 5264, 11864, 8369, 11468, 11511, 11942, 5025, 1113, 11510, 12, 11917, 5765, 11943, 12013, 11875, 6144, 2024, 12015, 8436, 11469, 8410, 11874, 11876, 12072, 12073, 11616, 11618, 12149, 1381, 7585, 6826, 5725, 5028, 504, 1500, 5896, 5867, 2]
+// Dependencies: [19, 17, 5239, 5669, 5087, 1389, 8406, 21, 5238, 575, 5298, 11907, 8405, 11506, 11549, 11985, 5059, 1113, 11548, 12, 11960, 5799, 11986, 12056, 11918, 6178, 2024, 12058, 8472, 11507, 8446, 11917, 11919, 12115, 12116, 11654, 11656, 12192, 1381, 7619, 6860, 5759, 5062, 504, 1500, 5930, 5901, 2]
 // Exports: ChatPreview
 
-// Module 11941 (ChatPreview)
+// Module 11984 (ChatPreview)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2024 */;
-import native from "native" /* 5264 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import transitionToChannel from "transitionToChannel" /* 5765 */;
-import InteractionComponentTypes from "InteractionComponentTypes" /* 6144 */;
-import RowGeneratorDefault from "RowGenerator" /* 8369 */;
-import canAddNewReactionsDefault from "canAddNewReactions" /* 8436 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11468 */;
-import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11469 */;
-import computeScrollDataDefault from "computeScrollData" /* 11510 */;
-import NativeChatUtils from "NativeChatUtils" /* 11511 */;
-import GuildNSFWDefault from "GuildNSFW" /* 11616 */;
-import ChannelSpoilerDefault from "ChannelSpoiler" /* 11618 */;
-import ChatManagerDefault from "ChatManager" /* 11864 */;
-import handleMessagesTapImage from "handleMessagesTapImage" /* 11874 */;
-import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 11875 */;
-import handleMessagesTapChannel from "handleMessagesTapChannel" /* 11876 */;
-import handleMessagesTapLink2 from "handleMessagesTapLink" /* 11943 */;
-import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12013 */;
-import showLongPressMessageActionSheet2 from "showLongPressMessageActionSheet" /* 12015 */;
-import contentHandlers2 from "contentHandlers" /* 12073 */;
-import ChatDefault from "Chat" /* 12149 */;
+import native from "native" /* 5298 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import transitionToChannel from "transitionToChannel" /* 5799 */;
+import InteractionComponentTypes from "InteractionComponentTypes" /* 6178 */;
+import RowGeneratorDefault from "RowGenerator" /* 8405 */;
+import canAddNewReactionsDefault from "canAddNewReactions" /* 8472 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11506 */;
+import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11507 */;
+import computeScrollDataDefault from "computeScrollData" /* 11548 */;
+import NativeChatUtils from "NativeChatUtils" /* 11549 */;
+import GuildNSFWDefault from "GuildNSFW" /* 11654 */;
+import ChannelSpoilerDefault from "ChannelSpoiler" /* 11656 */;
+import ChatManagerDefault from "ChatManager" /* 11907 */;
+import handleMessagesTapImage from "handleMessagesTapImage" /* 11917 */;
+import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 11918 */;
+import handleMessagesTapChannel from "handleMessagesTapChannel" /* 11919 */;
+import handleMessagesTapLink2 from "handleMessagesTapLink" /* 11986 */;
+import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12056 */;
+import showLongPressMessageActionSheet2 from "showLongPressMessageActionSheet" /* 12058 */;
+import contentHandlers2 from "contentHandlers" /* 12116 */;
+import ChatDefault from "Chat" /* 12192 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5205 */;
-import ActionSheetStore from "ActionSheetStore" /* 5635 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
+import AccessibilityStore from "AccessibilityStore" /* 5239 */;
+import ActionSheetStore from "ActionSheetStore" /* 5669 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
 import UserStore from "UserStore" /* 1389 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8370 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8406 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 const NativeChatUtilsDefault = NativeChatUtils;
@@ -56,7 +56,7 @@ let obj3;
 let obj4;
 let tmp;
 let unpackModuleId;
-const handleMessagesLongPressChannel = tmp(12072);
+const handleMessagesLongPressChannel = tmp(12115);
 ({ View: hasOwnProperty, StyleSheet } = react_native);
 ({ Changeset: c10, RowType: unpackModuleId, SeparatorType: closure_12 } = RowGeneratorConstants);
 ({ jsx: map1, jsxs: closure_14 } = Fragment);
@@ -157,7 +157,7 @@ class ChatPreviewBase extends PureComponent {
         let item1 = items.forEach((arr, index) => {
           let c1;
           let obj8;
-          const f145119 = (message) => {
+          const f145399 = (message) => {
             const content = obj3.content;
             const obj = { rowType: constants2.MESSAGE, changeType: constants.NOOP, roleStyle, message, isFirst: message === closure_0 };
             content.unshift(obj);
@@ -195,7 +195,7 @@ class ChatPreviewBase extends PureComponent {
               tmp8 = obj3;
             }
             obj3 = tmp8;
-            const item = arr.forEach(f145119);
+            const item = arr.forEach(f145399);
             tmp8.revealed = arr[arr.length - 1].id === messages.revealedMessageId;
             tmp8.context = arr[arr.length - 1].id;
             const intl2 = _undefined(changeType[17]).intl;
@@ -211,7 +211,7 @@ class ChatPreviewBase extends PureComponent {
               tmp14 = obj5;
             }
             obj5 = tmp14;
-            const item1 = arr.forEach(f145119);
+            const item1 = arr.forEach(f145399);
             tmp14.revealed = arr[arr.length - 1].id === messages.revealedMessageId;
             tmp14.context = arr[arr.length - 1].id;
             const intl = _undefined(changeType[17]).intl;
@@ -257,7 +257,7 @@ class ChatPreviewBase extends PureComponent {
         const chatManager4 = require.chatManager;
         const jumpTargetId = tmp3.jumpTargetId;
         const previousRows = chatManager4.getPreviousRows();
-        let obj3 = { rows: previousRows, scrollToMessageId: jumpTargetId, jumpTargetId, jumpType: "String", shouldInitialScroll: "t", animated: "CONJURE_BOT_PERMISSIONS_UPDATE", scrollPosition: null, focusTargetId: true };
+        let obj3 = { rows: previousRows, scrollToMessageId: jumpTargetId, jumpTargetId, jumpType: "String", shouldInitialScroll: "t", animated: "sm", scrollPosition: "control-primary-text-default", focusTargetId: "public" };
         require.scrollData = computeScrollDataDefault(obj3);
         if (!tmp7) {
           if (obj.didPositionInitialScroll) {
@@ -394,7 +394,7 @@ class ChatPreviewBase extends PureComponent {
       const reaction = nativeSyntheticEventData.reaction;
       if (!require.props.hasActionSheetOpen) {
         let emoji;
-        const handleViewPreviewReactions = tmp(11469).handleViewPreviewReactions;
+        const handleViewPreviewReactions = tmp(11507).handleViewPreviewReactions;
         reactions_ReactionUtils;
         if (null != reaction) {
           emoji = reaction.emoji;
@@ -424,7 +424,7 @@ class ChatPreviewBase extends PureComponent {
             }
             let MESSAGE = nativeEvent.nativeEvent.location;
             if (MESSAGE == null) {
-              MESSAGE = tmp15(8410).ReactionLocations.MESSAGE;
+              MESSAGE = tmp15(8446).ReactionLocations.MESSAGE;
             }
             const result = handleAddOrRemoveReaction(messageId, channel, tmp5, isBurst, MESSAGE);
           }
@@ -566,9 +566,9 @@ class ChatPreviewBase extends PureComponent {
     }
     const obj9 = { bottom: true, style: tmp.jumpToChatButtonContainer, children: map1(PressableOpacity, obj10) };
     const tmp6Result = map1(tmp8, obj);
-    const SafeAreaPaddingView = tmp9(7585).SafeAreaPaddingView;
+    const SafeAreaPaddingView = tmp9(7619).SafeAreaPaddingView;
     obj10 = { accessibilityRole: "button", style: tmp.jumpToChatButton, onPress: self.handleJumpToChat, children: map1(Text_Text.Text, obj17) };
-    PressableOpacity = tmp9(6826).PressableOpacity;
+    PressableOpacity = tmp9(6860).PressableOpacity;
     tmp14 = tmp6Result;
     obj17 = { style: tmp.jumpToChatText, variant: "body-md/medium", color: "interactive-text-default", children: self.props.jumpToChatProps.jumpToChatText };
     tmp6Result2 = map1(SafeAreaPaddingView, obj9);
@@ -584,11 +584,11 @@ export function ChatPreview(channelId) {
   let roleStyle;
   let stateFromStores2;
   channelId = channelId.channelId;
-  const InlineAttachmentMedia = channelId(5028).InlineAttachmentMedia;
+  const InlineAttachmentMedia = channelId(5062).InlineAttachmentMedia;
   const setting = InlineAttachmentMedia.useSetting();
-  const InlineEmbedMedia = channelId(5028).InlineEmbedMedia;
+  const InlineEmbedMedia = channelId(5062).InlineEmbedMedia;
   const setting1 = InlineEmbedMedia.useSetting();
-  const RenderEmbeds = channelId(5028).RenderEmbeds;
+  const RenderEmbeds = channelId(5062).RenderEmbeds;
   const setting2 = RenderEmbeds.useSetting();
   const items = [AccessibilityStore];
   const obj = channelId(504);
@@ -597,9 +597,9 @@ export function ChatPreview(channelId) {
   const obj2 = channelId(504);
   const stateFromStores1 = obj2.useStateFromStores(items1, () => ChannelStore.getChannel(channelId));
   const width = useWindowDimensionsDefault().width;
-  const obj3 = channelId(5896);
+  const obj3 = channelId(5930);
   const isChannelSpoilerGated = obj3.useIsChannelSpoilerGated(stateFromStores1);
-  const obj4 = channelId(5867);
+  const obj4 = channelId(5901);
   const isChannelContentGated = obj4.useIsChannelContentGated(stateFromStores1);
   const items2 = [ActionSheetStore];
   const obj6 = { inlineAttachmentMedia: setting, inlineEmbedMedia: setting1, renderEmbeds: setting2, roleStyle: stateFromStores, channel: stateFromStores1, width, isSpoilerHidden: isChannelSpoilerGated, isNSFWHidden: isChannelContentGated, canAccessChannel: !isChannelSpoilerGated && !isChannelContentGated, hasActionSheetOpen: stateFromStores2 };

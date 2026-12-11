@@ -1,12 +1,12 @@
-// Module ID: 18305
-// Function ID: 18306
+// Module ID: 18350
+// Function ID: 18351
 // Name: showThreadLongPressActionSheet
-// Dependencies: [5634, 18306, 2125, 2]
+// Dependencies: [5668, 18351, 2125, 2]
 // Exports: default
 
-// Module 18305 (showThreadLongPressActionSheet)
+// Module 18350 (showThreadLongPressActionSheet)
 import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/threads/native/components/showThreadLongPressActionSheet.tsx");
@@ -20,5 +20,5 @@ export default function showThreadLongPressActionSheet(channelId) {
       obj.hideActionSheet("ThreadLongPressActionSheet");
     }
   };
-  obj.openLazy(asyncRequire(18306, dependencyMap.paths), "ThreadLongPressActionSheet", obj2);
+  obj.openLazy(asyncRequire(18351, dependencyMap.paths), "ThreadLongPressActionSheet", obj2);
 };

@@ -1,75 +1,31 @@
-// Module ID: 10009
-// Function ID: 10010
+// Module ID: 10032
+// Function ID: 10033
 // Name: ScheduledMessageCardActionButtons
-// Dependencies: [21, 1113, 5932, 9990, 10010, 5943, 6940, 10011, 8059, 7868, 2]
-// Exports: default
+// Dependencies: [17, 21, 1113, 5966, 10025, 10033, 5977, 6974, 10034, 8095, 7904, 2]
+// Exports: default, useScheduledMessageCardMenuItems
 
-// Module 10009 (ScheduledMessageCardActionButtons)
+// Module 10032 (ScheduledMessageCardActionButtons)
+import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl5 from "intl" /* 1113 */;
-import SendMessageIcon from "SendMessageIcon" /* 5932 */;
-import ClockIcon from "ClockIcon" /* 5943 */;
-import CircleXIcon from "CircleXIcon" /* 6940 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7868 */;
-import IconButton2 from "IconButton" /* 8059 */;
-import ScheduledMessagesUtils from "ScheduledMessagesUtils" /* 9990 */;
-import PencilIcon from "PencilIcon" /* 10010 */;
-import ContextMenu from "ContextMenu" /* 10011 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7904 */;
+import IconButton2 from "IconButton" /* 8095 */;
+import ScheduledMessagesUtils from "ScheduledMessagesUtils" /* 10025 */;
 import size from "module_2" /* 2 */;
 
+const require = globalThis.__r;
+let _require;
+
+const View = react_native.View;
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/scheduled_messages/native/ScheduledMessageCardActionButtons.tsx");
 
-export default function ScheduledMessageCardActionButtons(arg0) {
-  let disabled;
-  let intl;
-  let intl2;
-  let intl3;
-  let intl4;
-  ({ scheduledMessage: require, isPendingRemoval: importDefault } = arg0);
-  let obj = {
-    label: intl.string(intl5.t.JLba51),
-    IconComponent: SendMessageIcon.SendMessageIcon,
-    action() {
-      const obj = ScheduledMessagesUtils;
-      return obj.sendScheduledMessageNow(require.scheduledMessageId);
-    }
-  };
-  intl = intl5.intl;
-  const items = [obj, , , ];
-  const obj2 = {
-    label: intl2.string(intl5.t.ZXE1s4),
-    IconComponent: PencilIcon.PencilIcon,
-    action() {
-      const obj = ScheduledMessagesUtils;
-      return obj.openScheduledMessageEditContentModal(require);
-    }
-  };
-  intl2 = intl5.intl;
-  items[1] = obj2;
-  const obj3 = {
-    label: intl3.string(intl5.t.SBcdAN),
-    IconComponent: ClockIcon.ClockIcon,
-    action() {
-      const obj = ScheduledMessagesUtils;
-      return obj.openRescheduleMessageActionSheet(require.scheduledMessageId, require.sendAtTimestamp, require.createArgs.channelId);
-    }
-  };
-  intl3 = intl5.intl;
-  items[2] = obj3;
-  const obj4 = {
-    label: intl4.string(intl5.t.O3sL8F),
-    IconComponent: CircleXIcon.CircleXIcon,
-    action() {
-      const obj = ScheduledMessagesUtils;
-      return obj.cancelScheduledMessage(require.scheduledMessageId);
-    },
-    variant: "destructive"
-  };
-  intl4 = intl5.intl;
-  items[3] = obj4;
-  return jsx(ContextMenu.ContextMenu, {
-    items,
+export default function ScheduledMessageCardActionButtons(isPendingRemoval) {
+  isPendingRemoval = isPendingRemoval.isPendingRemoval;
+  const menuItems = isPendingRemoval.menuItems;
+  let merged = Object.assign(Object.assign(isPendingRemoval, Object.assign({ menuItems: 0, isPendingRemoval: 0 })));
+  return <View>{jsx(isPendingRemoval(10034).ContextMenu, {
+    items: menuItems,
     keyboardShouldPersistTaps: "handled",
     triggerOnTap: true,
     children(ref) {
@@ -78,7 +34,56 @@ export default function ScheduledMessageCardActionButtons(arg0) {
       const IconButton = IconButton2.IconButton;
       const merged1 = Object.assign(merged);
       const intl = intl5.intl;
-      return <IconButton ref={ref} variant="secondary" accessibilityLabel={intl.string(intl5.t.sHmiIC)} size="sm" disabled={importDefault} icon={AssetRegistryDefault} />;
+      return <IconButton ref={ref} variant="secondary" accessibilityLabel={intl.string(intl5.t.sHmiIC)} size="sm" disabled={isPendingRemoval} icon={AssetRegistryDefault} />;
     }
-  });
+  })}</View>;
 };
+export function useScheduledMessageCardMenuItems(scheduledMessage) {
+  let intl;
+  let intl2;
+  let intl3;
+  let intl4;
+  _require = scheduledMessage;
+  let obj = {
+    label: intl.string(require("intl").t.JLba51),
+    IconComponent: require("SendMessageIcon").SendMessageIcon,
+    action() {
+      const obj = ScheduledMessagesUtils;
+      return obj.sendScheduledMessageNow(scheduledMessage.scheduledMessageId);
+    }
+  };
+  intl = require("intl").intl;
+  const items = [obj, , , ];
+  const obj2 = {
+    label: intl2.string(require("intl").t.ZXE1s4),
+    IconComponent: require("PencilIcon").PencilIcon,
+    action() {
+      const obj = ScheduledMessagesUtils;
+      return obj.openScheduledMessageEditContentModal(scheduledMessage);
+    }
+  };
+  intl2 = require("intl").intl;
+  items[1] = obj2;
+  const obj3 = {
+    label: intl3.string(require("intl").t.SBcdAN),
+    IconComponent: require("ClockIcon").ClockIcon,
+    action() {
+      const obj = ScheduledMessagesUtils;
+      return obj.openRescheduleMessageActionSheet(scheduledMessage.scheduledMessageId, scheduledMessage.sendAtTimestamp, scheduledMessage.createArgs.channelId);
+    }
+  };
+  intl3 = require("intl").intl;
+  items[2] = obj3;
+  const obj4 = {
+    label: intl4.string(require("intl").t.O3sL8F),
+    IconComponent: require("CircleXIcon").CircleXIcon,
+    action() {
+      const obj = ScheduledMessagesUtils;
+      return obj.cancelScheduledMessage(scheduledMessage.scheduledMessageId);
+    },
+    variant: "destructive"
+  };
+  intl4 = require("intl").intl;
+  items[3] = obj4;
+  return items;
+}

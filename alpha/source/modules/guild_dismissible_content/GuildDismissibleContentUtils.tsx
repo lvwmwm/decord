@@ -1,15 +1,15 @@
-// Module ID: 13444
-// Function ID: 13445
+// Module ID: 13487
+// Function ID: 13488
 // Name: GuildDismissibleContentUtils
-// Dependencies: [1233, 1071, 5050, 1081, 5035, 504, 5033, 1258, 5036, 2]
+// Dependencies: [1233, 1071, 5084, 1081, 5069, 504, 5067, 1258, 5070, 2]
 // Exports: isContentDismissed, markContentAsDismissed, unmarkContentAsDismissed, useIsContentDismissed
 
-// Module 13444 (GuildDismissibleContentUtils)
+// Module 13487 (GuildDismissibleContentUtils)
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Uint8ArrayUtils from "Uint8ArrayUtils" /* 5035 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5050 */;
+import Uint8ArrayUtils from "Uint8ArrayUtils" /* 5069 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5084 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import size from "module_2" /* 2 */;
 
@@ -70,7 +70,7 @@ export function markContentAsDismissed(GAME_SERVER_HOSTING_GUILD_ELIGIBLE_COACHM
   const tmp4 = arg2;
   if (tmp4) {
     let UNKNOWN = AUTO_DISMISS;
-    const obj2 = { type: tmp(5036).DismissibleGuildContent[GAME_SERVER_HOSTING_GUILD_ELIGIBLE_COACHMARK], guild_id: guildId, action: UNKNOWN };
+    const obj2 = { type: tmp(5070).DismissibleGuildContent[GAME_SERVER_HOSTING_GUILD_ELIGIBLE_COACHMARK], guild_id: guildId, action: UNKNOWN };
     const track = AnalyticsUtilsDefault.track;
     const DISMISSIBLE_CONTENT_DISMISSED = AnalyticEvents.DISMISSIBLE_CONTENT_DISMISSED;
     AnalyticsUtilsDefault;

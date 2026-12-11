@@ -1,28 +1,28 @@
-// Module ID: 12453
-// Function ID: 12454
+// Module ID: 12496
+// Function ID: 12497
 // Name: GuildDisableCommunication
-// Dependencies: [5, 32, 19, 17, 5118, 1071, 21, 1113, 5204, 575, 7313, 11455, 5734, 1258, 12454, 5916, 5820, 5725, 6906, 6909, 7415, 5739, 2]
+// Dependencies: [5, 32, 19, 17, 5152, 1071, 21, 1113, 5238, 575, 7347, 11493, 5768, 1258, 12497, 5950, 5854, 5759, 6940, 6943, 7449, 5773, 2]
 
-// Module 12453 (GuildDisableCommunication)
+// Module 12496 (GuildDisableCommunication)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import useMountEffectDefault from "useMountEffect" /* 5734 */;
-import components_Button_Button from "components/Button/Button" /* 5739 */;
-import TableRadioGroup2 from "TableRadioGroup" /* 6906 */;
-import TableRadioRow2 from "TableRadioRow" /* 6909 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7313 */;
-import TextArea2 from "TextArea" /* 7415 */;
-import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11455 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import useMountEffectDefault from "useMountEffect" /* 5768 */;
+import components_Button_Button from "components/Button/Button" /* 5773 */;
+import TableRadioGroup2 from "TableRadioGroup" /* 6940 */;
+import TableRadioRow2 from "TableRadioRow" /* 6943 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7347 */;
+import TextArea2 from "TextArea" /* 7449 */;
+import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11493 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5118 */;
+import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5152 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let c2;

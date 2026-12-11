@@ -1,10 +1,10 @@
-// Module ID: 14577
-// Function ID: 14578
+// Module ID: 14621
+// Function ID: 14622
 // Name: GameProfileCommunitiesMobileExperiment
 // Dependencies: [1453, 2]
 // Exports: useIsGameProfileCommunitiesMobileEnabled
 
-// Module 14577 (GameProfileCommunitiesMobileExperiment)
+// Module 14621 (GameProfileCommunitiesMobileExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

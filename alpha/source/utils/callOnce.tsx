@@ -1,10 +1,10 @@
-// Module ID: 9778
-// Function ID: 9779
+// Module ID: 9813
+// Function ID: 9814
 // Name: callOnce
 // Dependencies: [2]
 // Exports: callOnce
 
-// Module 9778 (callOnce)
+// Module 9813 (callOnce)
 import size from "module_2" /* 2 */;
 
 let closure_1;

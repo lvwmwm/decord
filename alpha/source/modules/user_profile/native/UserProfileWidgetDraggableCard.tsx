@@ -1,19 +1,19 @@
-// Module ID: 14945
-// Function ID: 14946
+// Module ID: 14988
+// Function ID: 14989
 // Name: UserProfileWidgetDraggableCard
-// Dependencies: [19, 17, 21, 5204, 575, 6819, 6984, 6821, 14946, 1659, 2]
+// Dependencies: [19, 17, 21, 5238, 575, 6853, 7018, 6855, 14989, 1659, 2]
 
-// Module 14945 (UserProfileWidgetDraggableCard)
+// Module 14988 (UserProfileWidgetDraggableCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1659 from "module_1659" /* 1659 */;
-import Card_Card from "Card/Card" /* 6819 */;
-import DragHandle from "DragHandle" /* 6821 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6984 */;
-import useSortable from "useSortable" /* 14946 */;
+import Card_Card from "Card/Card" /* 6853 */;
+import DragHandle from "DragHandle" /* 6855 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7018 */;
+import useSortable from "useSortable" /* 14989 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -25,7 +25,12 @@ let obj = { handleCard: { flexDirection: "row", alignItems: "stretch", overflow:
 obj2 = { flexGrow: 0, flexShrink: 1, flexBasis: "100%", padding: nativeDefault.space.PX_16, paddingStart: nativeDefault.space.PX_4 };
 let closure_6 = createStyles.createStyles(obj);
 const memoResult = react.memo(function UserProfileWidgetDraggableCardBase(isPreview) {
+  let accessibilityActions;
+  let accessibilityHint;
+  let disabled;
   let obj2;
+  let onAccessibilityAction;
+  let onLayout;
   let str;
   let str2;
   let flag = isPreview.isPreview;
@@ -33,7 +38,8 @@ const memoResult = react.memo(function UserProfileWidgetDraggableCardBase(isPrev
   if (flag === undefined) {
     flag = false;
   }
-  const obj = { onLayout: isPreview.onLayout, draggable: true, radius: 12, variant: str, shadow: str2, style: obj2, children };
+  ({ onLayout, disabled, accessibilityHint, accessibilityActions, onAccessibilityAction } = isPreview);
+  const obj = { onLayout, disabled, accessibilityHint, accessibilityActions, onAccessibilityAction, draggable: true, radius: 12, variant: str, shadow: str2, style: obj2, children };
   str = "primary";
   const Card = Card_Card.Card;
   const tmp = React3;
@@ -79,8 +85,9 @@ const memoResult2 = react.memo(function UserProfileWidgetDraggableCard(isPreview
   if (flag === undefined) {
     flag = false;
   }
+  const accessibilityLabel = isPreview.accessibilityLabel;
   const obj = useSortable;
-  const sortable = obj.useSortable(id);
+  const sortable = obj.useSortable(id, accessibilityLabel);
   const itemProps = sortable.itemProps;
   const animatedWrapperProps = sortable.animatedWrapperProps;
   const obj2 = { children: React3(metroImportDefault, obj3) };

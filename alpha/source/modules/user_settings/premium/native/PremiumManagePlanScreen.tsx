@@ -1,12 +1,12 @@
-// Module ID: 16964
-// Function ID: 16965
+// Module ID: 17009
+// Function ID: 17010
 // Name: PremiumManagePlanScreen
-// Dependencies: [19, 21, 14091, 2]
+// Dependencies: [19, 21, 14131, 2]
 // Exports: default
 
-// Module 16964 (PremiumManagePlanScreen)
+// Module 17009 (PremiumManagePlanScreen)
 import Fragment from "Fragment" /* 21 */;
-import PremiumManagePlanDefault from "PremiumManagePlan" /* 14091 */;
+import PremiumManagePlanDefault from "PremiumManagePlan" /* 14131 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

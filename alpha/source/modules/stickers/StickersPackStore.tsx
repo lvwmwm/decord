@@ -1,13 +1,13 @@
-// Module ID: 6125
-// Function ID: 6126
+// Module ID: 6159
+// Function ID: 6160
 // Name: StickersPackStore
-// Dependencies: [32, 5069, 5076, 1088, 6124, 2]
+// Dependencies: [32, 5103, 5110, 1088, 6158, 2]
 
-// Module 6125 (StickersPackStore)
+// Module 6159 (StickersPackStore)
 import DurationsDefault from "Durations" /* 1088 */;
-import js_shim_PlainRecord from "js_shim/PlainRecord" /* 5069 */;
-import LibdiscoreStore2 from "LibdiscoreStore" /* 5076 */;
-import StickersTypes from "StickersTypes" /* 6124 */;
+import js_shim_PlainRecord from "js_shim/PlainRecord" /* 5103 */;
+import LibdiscoreStore2 from "LibdiscoreStore" /* 5110 */;
+import StickersTypes from "StickersTypes" /* 6158 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

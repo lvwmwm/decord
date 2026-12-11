@@ -1,9 +1,9 @@
-// Module ID: 15646
-// Function ID: 15647
+// Module ID: 15690
+// Function ID: 15691
 // Name: MFAStore
 // Dependencies: [1098, 12, 504, 572, 2]
 
-// Module 15646 (MFAStore)
+// Module 15690 (MFAStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

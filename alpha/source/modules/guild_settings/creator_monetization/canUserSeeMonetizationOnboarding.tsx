@@ -1,13 +1,13 @@
-// Module ID: 7708
-// Function ID: 7709
+// Module ID: 7742
+// Function ID: 7743
 // Name: canUserSeeMonetizationOnboarding
-// Dependencies: [1389, 7709, 7710, 5128, 2]
+// Dependencies: [1389, 7743, 7744, 5162, 2]
 // Exports: canUserSeeMonetizationOnboarding
 
-// Module 7708 (canUserSeeMonetizationOnboarding)
-import CreatorMonetizationRestrictionsUtils from "CreatorMonetizationRestrictionsUtils" /* 5128 */;
-import GuildRoleSubscriptionSettingUtils from "GuildRoleSubscriptionSettingUtils" /* 7709 */;
-import CreatorMonetizationEligibilityExperimentUtils from "CreatorMonetizationEligibilityExperimentUtils" /* 7710 */;
+// Module 7742 (canUserSeeMonetizationOnboarding)
+import CreatorMonetizationRestrictionsUtils from "CreatorMonetizationRestrictionsUtils" /* 5162 */;
+import GuildRoleSubscriptionSettingUtils from "GuildRoleSubscriptionSettingUtils" /* 7743 */;
+import CreatorMonetizationEligibilityExperimentUtils from "CreatorMonetizationEligibilityExperimentUtils" /* 7744 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

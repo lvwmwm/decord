@@ -1,21 +1,21 @@
-// Module ID: 6119
-// Function ID: 6120
+// Module ID: 6153
+// Function ID: 6154
 // Name: IAPEligibility
-// Dependencies: [19, 5075, 1071, 1381, 6120, 563, 2]
+// Dependencies: [19, 5109, 1071, 1381, 6154, 563, 2]
 // Exports: canUseRoleSubscriptionIAP, useCanUseRoleSubscriptionIAP
 
-// Module 6119 (IAPEligibility)
+// Module 6153 (IAPEligibility)
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5075 */;
+import GuildStore from "GuildStore" /* 5109 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
 let tmp;
-const getSystemVersion = tmp(6120);
+const getSystemVersion = tmp(6154);
 let c4 = "13.2";
 let items = [Constants.GuildFeatures.ROLE_SUBSCRIPTIONS_AVAILABLE_FOR_PURCHASE];
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/feature_gating/IAPEligibility.tsx");

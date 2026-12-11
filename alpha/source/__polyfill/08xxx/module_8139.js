@@ -1,18 +1,14 @@
 // Module ID: 8139
 // Function ID: 8140
-// Dependencies: [41, 42, 93, 95, 98, 19, 21, 8140, 8141, 8086]
+// Dependencies: [42, 41, 93, 95, 98, 19]
 
 // Module 8139
-import Fragment from "Fragment" /* 21 */;
-import multiplyMatricesDefault from "multiplyMatrices" /* 8086 */;
-import react_nativeDefault from "react-native" /* 8140 */;
-import extractGradientDefault from "extractGradient" /* 8141 */;
-import _classCallCheck from "_classCallCheck" /* 41 */;
+import react from "react" /* 19 */;
 import _createClass from "_createClass" /* 42 */;
-import c3 from "_possibleConstructorReturn" /* 93 */;
+import _classCallCheck from "_classCallCheck" /* 41 */;
+import map from "_possibleConstructorReturn" /* 93 */;
 import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
 import _inherits from "_inherits" /* 98 */;
-import react from "react" /* 19 */;
 
 function _isNativeReflectConstruct() {
   try {
@@ -29,42 +25,40 @@ function _isNativeReflectConstruct() {
   } catch (err) {
   }
 }
-const jsx = Fragment.jsx;
-class LinearGradient {
+class FilterPrimitive {
   constructor() {
     let constructResult;
     const self = this;
-    _classCallCheck(this, LinearGradient);
-    const obj = _getPrototypeOf(LinearGradient);
+    const items = [...arguments];
+    let closure_0;
+    _classCallCheck(this, FilterPrimitive);
+    const items1 = [...items];
+    const obj = _getPrototypeOf(FilterPrimitive);
     const tmp2 = _getPrototypeOf;
-    const tmp3 = c3;
+    const tmp3 = map;
     if (_isNativeReflectConstruct()) {
       const _Reflect = Reflect;
-      constructResult = Reflect.construct(obj, arguments, tmp2(self).constructor);
+      constructResult = Reflect.construct(obj, items1, tmp2(self).constructor);
     } else {
-      constructResult = obj(...arguments);
+      constructResult = obj.apply(self, items1);
     }
-    return tmp3(self, constructResult);
+    const tmp3Result = tmp3(self, constructResult);
+    closure_0 = tmp3Result;
+    tmp3Result.root = null;
+    tmp3Result.refMethod = (root) => {
+      root.root = root;
+    };
+    tmp3Result.setNativeProps = (arg0) => {
+      root = root.root;
+      if (root != null) {
+        root.setNativeProps(arg0);
+      }
+    };
+    return tmp3Result;
   }
 }
-_inherits(LinearGradient, multiplyMatricesDefault);
-const entry = {
-  key: "render",
-  value: function render() {
-    const self = this;
-    const props = this.props;
-    const obj = { x1: props.x1, y1: props.y1, x2: props.x2, y2: props.y2 };
-    react_nativeDefault;
-    const merged = Object.assign(obj);
-    const merged1 = Object.assign(extractGradientDefault(props, this));
-    return <tmp ref={function ref(arg0) {
-      return self.refMethod(arg0);
-    }} />;
-  }
-};
-const items = [entry];
-const importDefaultResultResult = _createClass(LinearGradient, items);
-importDefaultResultResult.displayName = "LinearGradient";
-importDefaultResultResult.defaultProps = { x1: "0%", y1: "0%", x2: "100%", y2: "0%" };
+_inherits(FilterPrimitive, react.Component);
+const importDefaultResultResult = _createClass(FilterPrimitive);
+importDefaultResultResult.defaultPrimitiveProps = {};
 
 export default importDefaultResultResult;

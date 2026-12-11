@@ -1,13 +1,13 @@
-// Module ID: 18758
-// Function ID: 18759
+// Module ID: 18804
+// Function ID: 18805
 // Name: useAccessiblePTT
-// Dependencies: [32, 19, 5708, 18759, 7305, 2]
+// Dependencies: [32, 19, 5742, 18805, 7339, 2]
 // Exports: default
 
-// Module 18758 (useAccessiblePTT)
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5708 */;
-import useStableCallbackDefault from "useStableCallback" /* 7305 */;
-import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18759 */;
+// Module 18804 (useAccessiblePTT)
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5742 */;
+import useStableCallbackDefault from "useStableCallback" /* 7339 */;
+import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 18805 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -15,11 +15,11 @@ import size from "module_2" /* 2 */;
 const result = size.fileFinishedImporting("modules/voice_panel/native/dock/useAccessiblePTT.tsx");
 
 export default function useAccessiblePTT(arg0, arg1, arg2) {
-  let closure_5;
-  let first;
+  let closure_129_5;
   let obj3;
   let str;
-  let tmp11;
+  let tmp12;
+  let tmp4;
   let closure_0 = arg1;
   let closure_1 = arg2;
   const obj = useIsScreenReaderEnabled;
@@ -27,12 +27,13 @@ export default function useAccessiblePTT(arg0, arg1, arg2) {
   const tmp2 = useIsConnectedToVoiceChannelDefault(arg0);
   let closure_3 = tmp2;
   let closure_4 = react.useRef(false);
-  [first, closure_5] = react.useState(false);
+  [tmp4, closure_129_5] = _slicedToArray(react.useState(false), 2);
   const items = [arg1, arg2];
+  const tmp3 = _slicedToArray(react.useState(false), 2);
   const callback = react.useCallback((current) => {
     if (ref.current !== current) {
       ref.current = current;
-      closure_5(current);
+      closure_1_5(current);
       if (current) {
         closure_0();
       } else {
@@ -48,39 +49,46 @@ export default function useAccessiblePTT(arg0, arg1, arg2) {
       callback(true);
     }
   }, items1);
-  const items3 = [tmp2, isScreenReaderEnabled, callback];
+  const items3 = [tmp2, callback];
   const callback2 = react.useCallback(() => {
     const tmp = isScreenReaderEnabled;
     if (!tmp) {
       callback(false);
     }
   }, items2);
-  const callback3 = react.useCallback(() => {
+  const items4 = [tmp2, isScreenReaderEnabled, callback];
+  const callback3 = react.useCallback((arg0) => {
+    const tmp = arg0 && !closure_3;
+    if (!tmp) {
+      callback(arg0);
+    }
+  }, items3);
+  const callback4 = react.useCallback(() => {
     const tmp = closure_3 && isScreenReaderEnabled;
     if (tmp) {
       callback(!ref.current);
     }
-  }, items3);
-  const tmp9 = useStableCallbackDefault(() => callback(false));
-  let closure_7 = tmp9;
-  const items4 = [arg0, tmp2, isScreenReaderEnabled, tmp9];
+  }, items4);
+  const tmp10 = useStableCallbackDefault(() => callback(false));
+  let closure_7 = tmp10;
+  const items5 = [arg0, tmp2, isScreenReaderEnabled, tmp10];
   const layoutEffect = react.useLayoutEffect(() => {
     const tmp = closure_3;
     if (!tmp) {
       closure_7();
     }
     return closure_7;
-  }, items4);
-  const obj2 = { isScreenReaderEnabled, startGesture: callback1, endGesture: callback2, accessibilityProps: obj3 };
-  obj3 = { onPress: callback3, accessibilityRole: str, accessibilityState: tmp11 };
+  }, items5);
+  const obj2 = { isScreenReaderEnabled, isActive: tmp4, setActiveFromScreenReader: callback3, startGesture: callback1, endGesture: callback2, accessibilityProps: obj3 };
+  obj3 = { onPress: callback4, accessibilityRole: str, accessibilityState: tmp12 };
   str = "button";
   if (isScreenReaderEnabled) {
     str = "togglebutton";
   }
-  tmp11 = undefined;
+  tmp12 = undefined;
   if (isScreenReaderEnabled) {
-    tmp11 = { checked: first };
-    const obj4 = { checked: first };
+    tmp12 = { checked: tmp4 };
+    const obj4 = { checked: tmp4 };
   }
   return obj2;
 };

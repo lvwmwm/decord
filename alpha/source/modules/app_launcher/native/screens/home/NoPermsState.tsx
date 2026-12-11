@@ -1,20 +1,20 @@
-// Module ID: 13032
-// Function ID: 13033
+// Module ID: 13075
+// Function ID: 13076
 // Name: NoPermsState
-// Dependencies: [19, 17, 21, 5204, 575, 5211, 6013, 13033, 13034, 12961, 12164, 5921, 5725, 1113, 2]
+// Dependencies: [19, 17, 21, 5238, 575, 5245, 6047, 13076, 13077, 13004, 12207, 5955, 5759, 1113, 2]
 // Exports: default
 
-// Module 13032 (NoPermsState)
+// Module 13075 (NoPermsState)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import shared from "shared" /* 5211 */;
-import FastImageDefault from "FastImage" /* 5921 */;
-import useThemeDefault from "useTheme" /* 6013 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 12961 */;
+import shared from "shared" /* 5245 */;
+import FastImageDefault from "FastImage" /* 5955 */;
+import useThemeDefault from "useTheme" /* 6047 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13004 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -32,15 +32,15 @@ export default function EmptyState() {
   let items;
   const tmp = closure_6();
   const obj = shared;
-  const tmp4Result = importDefault(obj.isThemeLight(useThemeDefault()) ? 13033 : 13034);
+  const tmp4Result = importDefault(obj.isThemeLight(useThemeDefault()) ? 13076 : 13077);
   const tmp2Result = AppLauncherNativeUtils;
-  const logAppLauncherEmptyStateView = tmp2Result.useLogAppLauncherEmptyStateView(tmp2(12164).AppLauncherEmptyStateType.HOME_NO_PERMISSIONS);
+  const logAppLauncherEmptyStateView = tmp2Result.useLogAppLauncherEmptyStateView(tmp2(12207).AppLauncherEmptyStateType.HOME_NO_PERMISSIONS);
   const obj2 = { style: tmp.container, children: items };
   items = [, ];
   const obj3 = { style: tmp.image, resizeMode: "contain", source: tmp4Result };
   items[0] = React3(FastImageDefault, obj3);
   const obj4 = { style: tmp.textContainer, variant: "body-sm/medium", color: "text-muted", children: intl.string(intl2.t.uDnXXj) };
-  const Text = tmp2(5725).Text;
+  const Text = tmp2(5759).Text;
   intl = tmp2(1113).intl;
   items[1] = React3(Text, obj4);
   return hasOwnProperty(View, obj2);

@@ -1,25 +1,25 @@
-// Module ID: 20827
-// Function ID: 20828
+// Module ID: 20875
+// Function ID: 20876
 // Name: GuildRoleSubscriptionBenefitEditorModal
-// Dependencies: [5, 32, 19, 17, 5146, 1389, 20826, 17276, 21, 5204, 575, 5739, 1113, 5941, 20806, 1634, 6908, 20828, 5821, 6930, 20830, 20831, 7415, 2]
+// Dependencies: [5, 32, 19, 17, 5180, 1389, 20874, 17321, 21, 5238, 575, 5773, 1113, 5975, 20854, 1634, 6942, 20876, 5855, 6964, 20878, 20879, 7449, 2]
 // Exports: default
 
-// Module 20827 (GuildRoleSubscriptionBenefitEditorModal)
+// Module 20875 (GuildRoleSubscriptionBenefitEditorModal)
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1113 */;
-import components_Button_Button from "components/Button/Button" /* 5739 */;
-import useChannelName from "useChannelName" /* 5821 */;
-import TrashIcon2 from "TrashIcon" /* 5941 */;
+import components_Button_Button from "components/Button/Button" /* 5773 */;
+import useChannelName from "useChannelName" /* 5855 */;
+import TrashIcon2 from "TrashIcon" /* 5975 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import RelationshipStore from "RelationshipStore" /* 5146 */;
+import RelationshipStore from "RelationshipStore" /* 5180 */;
 import UserStore from "UserStore" /* 1389 */;
-import GuildRoleSubscriptionBenefitEditorModalStateStore_mod from "GuildRoleSubscriptionBenefitEditorModalStateStore" /* 20826 */;
-import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17276 */;
+import GuildRoleSubscriptionBenefitEditorModalStateStore_mod from "GuildRoleSubscriptionBenefitEditorModalStateStore" /* 20874 */;
+import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17321 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let c1, c4, closure_2, dependencyMap;
@@ -236,7 +236,7 @@ export default function GuildRoleSubscriptionBenefitEditorModal(arg0) {
   const tmp2 = closure_15();
   const tmp3 = value;
   const tmp4 = dependencyMap;
-  const tmp5 = value(20806)();
+  const tmp5 = value(20854)();
   const tmp6 = _slicedToArray(GuildRoleSubscriptionBenefitEditorModalStateStore.useNameState(), 2);
   value = tmp6[0];
   dependencyMap = tmp7;
@@ -304,8 +304,8 @@ export default function GuildRoleSubscriptionBenefitEditorModal(arg0) {
     stringResult2 = intl5.string(tmp21(1113).t.NNqncc);
   }
   if (merged.benefitType === obj.CHANNEL) {
-    let obj2 = { title: stringResult1, hasIcons: true, children: closure_13(tmp3(20828), obj3) };
-    const TableRowGroup = tmp21(6908).TableRowGroup;
+    let obj2 = { title: stringResult1, hasIcons: true, children: closure_13(tmp3(20876), obj3) };
+    const TableRowGroup = tmp21(6942).TableRowGroup;
     obj3 = {
       channelId: first4,
       guildId: merged.guildId,
@@ -320,7 +320,7 @@ export default function GuildRoleSubscriptionBenefitEditorModal(arg0) {
   } else {
     obj = { label: stringResult1, maxLength, value, placeholder: intl7.string(tmp21(1113).t["kV54/Y"]), onChange: tmp6[1], returnKeyType: "done", autoFocus: true, clearable: true };
     const tmp26 = maxLength;
-    const TextInput = tmp21(6930).TextInput;
+    const TextInput = tmp21(6964).TextInput;
     intl7 = tmp21(1113).intl;
     tmp27 = closure_13(TextInput, obj);
     tmp28 = closure_13;
@@ -335,15 +335,15 @@ export default function GuildRoleSubscriptionBenefitEditorModal(arg0) {
     },
     listingId: merged.listingId
   };
-  items = [tmp28(tmp3(20830), obj5), ];
+  items = [tmp28(tmp3(20878), obj5), ];
   const obj6 = { keyboardShouldPersistTaps: "handled", showsVerticalScrollIndicator: false, alwaysBounceVertical: false, contentContainerStyle: items1, children: items2 };
   items1 = [tmp2.scrollContainer, tmp5.container, ];
   const obj7 = { paddingBottom: sum + tmp3(575).space.PX_16 };
   sum = bottom + tmp3(575).space.PX_32;
   items1[2] = obj7;
   items2 = [tmp27, , , ];
-  const obj8 = { title: intl8.string(tmp21(1113).t.sMOuuS), hasIcons: true, children: tmp28(tmp3(20831), obj9) };
-  const TableRowGroup2 = tmp21(6908).TableRowGroup;
+  const obj8 = { title: intl8.string(tmp21(1113).t.sMOuuS), hasIcons: true, children: tmp28(tmp3(20879), obj9) };
+  const TableRowGroup2 = tmp21(6942).TableRowGroup;
   intl8 = tmp21(1113).intl;
   obj9 = {
     emoji: { emojiId: first1, emojiName: first2 },
@@ -355,7 +355,7 @@ export default function GuildRoleSubscriptionBenefitEditorModal(arg0) {
   };
   items2[1] = tmp28(TableRowGroup2, obj8);
   const obj10 = { label: intl9.string(tmp21(1113).t["74JctW"]), maxLength: obj, value: first3, onChange: tmp12, placeholder: stringResult2 };
-  const TextArea = tmp21(7415).TextArea;
+  const TextArea = tmp21(7449).TextArea;
   intl9 = tmp21(1113).intl;
   items2[2] = tmp28(TextArea, obj10);
   let tmp28Result = null;

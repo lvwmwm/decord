@@ -1,14 +1,14 @@
-// Module ID: 16334
-// Function ID: 16335
+// Module ID: 16376
+// Function ID: 16377
 // Name: commands/config
-// Dependencies: [5883, 1071, 16319, 7751, 572, 2]
+// Dependencies: [5917, 1071, 16361, 7785, 572, 2]
 
-// Module 16334 (commands/config)
+// Module 16376 (commands/config)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import RPCErrorDefault from "RPCError" /* 7751 */;
-import Constants_mod from "Constants" /* 5883 */;
+import RPCErrorDefault from "RPCError" /* 7785 */;
+import Constants_mod from "Constants" /* 5917 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16319 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16361 */;
 import size from "module_2" /* 2 */;
 
 let RPCCommands;

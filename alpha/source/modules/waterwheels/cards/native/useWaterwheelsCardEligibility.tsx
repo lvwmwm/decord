@@ -1,14 +1,14 @@
-// Module ID: 18479
-// Function ID: 18480
+// Module ID: 18524
+// Function ID: 18525
 // Name: useWaterwheelsCardEligibility
-// Dependencies: [19, 7436, 13338, 504, 18480, 2]
+// Dependencies: [19, 7470, 13381, 504, 18525, 2]
 // Exports: default
 
-// Module 18479 (useWaterwheelsCardEligibility)
-import WaterwheelsCard from "WaterwheelsCard" /* 18480 */;
+// Module 18524 (useWaterwheelsCardEligibility)
+import WaterwheelsCard from "WaterwheelsCard" /* 18525 */;
 import react from "react" /* 19 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7436 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13338 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7470 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13381 */;
 import size from "module_2" /* 2 */;
 
 let accounts;

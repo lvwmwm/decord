@@ -1,14 +1,14 @@
-// Module ID: 14731
-// Function ID: 14732
+// Module ID: 14775
+// Function ID: 14776
 // Name: MediaViewerItemPresenter
-// Dependencies: [19, 17, 21, 1381, 5161, 14730, 8867, 14729, 1659, 14711, 14732, 2]
+// Dependencies: [19, 17, 21, 1381, 5195, 14774, 8903, 14773, 1659, 14755, 14776, 2]
 // Exports: default
 
-// Module 14731 (MediaViewerItemPresenter)
+// Module 14775 (MediaViewerItemPresenter)
 import Fragment from "Fragment" /* 21 */;
-import DeviceUtils from "DeviceUtils" /* 5161 */;
-import MediaViewerEntranceJankExperiment from "MediaViewerEntranceJankExperiment" /* 14711 */;
-import MediaViewerItemTransformPresenterDefault from "MediaViewerItemTransformPresenter" /* 14732 */;
+import DeviceUtils from "DeviceUtils" /* 5195 */;
+import MediaViewerEntranceJankExperiment from "MediaViewerEntranceJankExperiment" /* 14755 */;
+import MediaViewerItemTransformPresenterDefault from "MediaViewerItemTransformPresenter" /* 14776 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
@@ -17,7 +17,7 @@ import size_mod from "module_2" /* 2 */;
 let StyleSheet;
 let closure_4;
 let tmp;
-const MediaViewerItemTransformPresenter = tmp(14732);
+const MediaViewerItemTransformPresenter = tmp(14776);
 function MediaViewerItemPresenter(windowHeight) {
   let diff;
   let diff1;

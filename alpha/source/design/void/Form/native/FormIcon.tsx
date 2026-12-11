@@ -1,14 +1,14 @@
-// Module ID: 7611
-// Function ID: 7612
+// Module ID: 7645
+// Function ID: 7646
 // Name: FormIcon
-// Dependencies: [19, 21, 5204, 1188, 2]
+// Dependencies: [19, 21, 5238, 1188, 2]
 // Exports: default
 
-// Module 7611 (FormIcon)
+// Module 7645 (FormIcon)
 import Fragment from "Fragment" /* 21 */;
 import native from "native" /* 1188 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

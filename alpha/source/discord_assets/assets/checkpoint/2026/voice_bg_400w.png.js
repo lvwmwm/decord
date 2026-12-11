@@ -1,8 +1,8 @@
-// Module ID: 12823
-// Function ID: 12824
+// Module ID: 12866
+// Function ID: 12867
 // Dependencies: [2]
 
-// Module 12823
+// Module 12866
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/voice_bg_400w.png.js");

@@ -1,21 +1,21 @@
-// Module ID: 16283
-// Function ID: 16284
+// Module ID: 16325
+// Function ID: 16326
 // Name: AccessibilityManager
-// Dependencies: [5, 17, 5205, 1071, 1196, 16284, 572, 1258, 16287, 11625, 16285, 5263, 5211, 2]
+// Dependencies: [5, 17, 5239, 1071, 1196, 16326, 572, 1258, 16329, 11663, 16327, 5297, 5245, 2]
 
-// Module 16283 (AccessibilityManager)
+// Module 16325 (AccessibilityManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import ThemeConstants from "ThemeConstants" /* 1196 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ThemeActionCreators from "ThemeActionCreators" /* 5263 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11625 */;
-import AccessibilitySystemFeaturesDefault from "AccessibilitySystemFeatures" /* 16284 */;
-import AccessibilityPreferencesSharedValue from "AccessibilityPreferencesSharedValue" /* 16285 */;
-import react_native from "react-native" /* 16287 */;
+import ThemeActionCreators from "ThemeActionCreators" /* 5297 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11663 */;
+import AccessibilitySystemFeaturesDefault from "AccessibilitySystemFeatures" /* 16326 */;
+import AccessibilityPreferencesSharedValue from "AccessibilityPreferencesSharedValue" /* 16327 */;
+import react_native from "react-native" /* 16329 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_native2 from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5205 */;
+import AccessibilityStore from "AccessibilityStore" /* 5239 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, set;

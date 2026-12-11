@@ -1,9 +1,9 @@
-// Module ID: 9506
-// Function ID: 9507
+// Module ID: 9542
+// Function ID: 9543
 // Name: VirtualCurrencyStore
 // Dependencies: [504, 572, 2]
 
-// Module 9506 (VirtualCurrencyStore)
+// Module 9542 (VirtualCurrencyStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
@@ -12,15 +12,6 @@ const Store = get_initializedDefault.Store;
 class VirtualCurrencyStore extends Store {
   constructor() {
     const obj = {
-      VIRTUAL_CURRENCY_REDEEM_START(skuId) {
-        return closure_0.handleRedeemVirtualCurrencyStart(skuId);
-      },
-      VIRTUAL_CURRENCY_REDEEM_SUCCESS(entitlements) {
-        return closure_0.handleRedeemVirtualCurrencySuccess(entitlements);
-      },
-      VIRTUAL_CURRENCY_REDEEM_FAIL(error) {
-        return closure_0.handleRedeemVirtualCurrencyFail(error);
-      },
       VIRTUAL_CURRENCY_BALANCE_FETCH(arg0) {
         return closure_0.handleBalanceFetch(arg0);
       },
@@ -57,10 +48,6 @@ class VirtualCurrencyStore extends Store {
     };
     const tmp22 = new tmp2(DispatcherDefault, obj, new.target, tmp2, tmp, this, undefined);
     let closure_0 = tmp22;
-    tmp22._entitlements = null;
-    tmp22._redeemingSkuId = null;
-    tmp22._isRedeemingVirtualCurrency = false;
-    tmp22._redeemVirtualCurrencyError = null;
     tmp22._balance = null;
     tmp22._fetchBalanceError = null;
     tmp22._isFetchingBalance = false;
@@ -127,23 +114,6 @@ class VirtualCurrencyStore extends Store {
     this._isFetchingTotalRedeemed = false;
     this._fetchTotalRedeemedError = error.error;
   }
-  handleRedeemVirtualCurrencyStart(skuId) {
-    this._entitlements = null;
-    this._redeemingSkuId = skuId.skuId;
-    this._redeemVirtualCurrencyError = null;
-    this._isRedeemingVirtualCurrency = true;
-  }
-  handleRedeemVirtualCurrencySuccess(entitlements) {
-    this._entitlements = entitlements.entitlements;
-    this._redeemingSkuId = null;
-    this._isRedeemingVirtualCurrency = false;
-  }
-  handleRedeemVirtualCurrencyFail(error) {
-    this._entitlements = null;
-    this._redeemVirtualCurrencyError = error.error;
-    this._redeemingSkuId = null;
-    this._isRedeemingVirtualCurrency = false;
-  }
   handleOnboardingModalOpen(arg0) {
     if (arg0 == null) {
       throw new TypeError("Cannot destructure 'undefined' or 'null'.");
@@ -152,40 +122,8 @@ class VirtualCurrencyStore extends Store {
       this._onboardingModalOpenedPrior = true;
     }
   }
-  handleOnboardingModalReset(arg0) {
-    if (arg0 == null) {
-      throw new TypeError("Cannot destructure 'undefined' or 'null'.");
-    } else {
-      const self = this;
-      this._onboardingModalOpenedPrior = false;
-    }
-  }
 }
 const prototype = VirtualCurrencyStore.prototype;
-Object.defineProperty(prototype, "redeemError", {
-  get: function redeemError() {
-    return this._redeemVirtualCurrencyError;
-  },
-  set: undefined
-});
-Object.defineProperty(prototype, "isRedeeming", {
-  get: function isRedeeming() {
-    return this._isRedeemingVirtualCurrency;
-  },
-  set: undefined
-});
-Object.defineProperty(prototype, "redeemingSkuId", {
-  get: function redeemingSkuId() {
-    return this._redeemingSkuId;
-  },
-  set: undefined
-});
-Object.defineProperty(prototype, "entitlements", {
-  get: function entitlements() {
-    return this._entitlements;
-  },
-  set: undefined
-});
 Object.defineProperty(prototype, "balance", {
   get: function balance() {
     return this._balance;
@@ -234,8 +172,60 @@ Object.defineProperty(prototype, "balancePillOverlay", {
   },
   set: undefined
 });
+function handleOnboardingModalReset(arg0) {
+  if (arg0 == null) {
+    throw new TypeError("Cannot destructure 'undefined' or 'null'.");
+  } else {
+    const self = this;
+    this._onboardingModalOpenedPrior = false;
+  }
+}
+prototype["handleOnboardingModalReset"] = handleOnboardingModalReset;
 VirtualCurrencyStore.displayName = "VirtualCurrencyStore";
-const virtualCurrencyStore = new VirtualCurrencyStore();
+let obj = {
+  VIRTUAL_CURRENCY_BALANCE_FETCH(arg0) {
+    return closure_0.handleBalanceFetch(arg0);
+  },
+  VIRTUAL_CURRENCY_BALANCE_FETCH_SUCCESS(balance) {
+    return closure_0.handleBalanceFetchSuccess(balance);
+  },
+  VIRTUAL_CURRENCY_BALANCE_FETCH_FAIL(error) {
+    return closure_0.handleBalanceFetchFail(error);
+  },
+  VIRTUAL_CURRENCY_BALANCE_UPDATE(arg0) {
+    return closure_0.handleBalanceUpdate(arg0);
+  },
+  VIRTUAL_CURRENCY_TOTAL_REDEEMED_FETCH(arg0) {
+    return closure_0.handleTotalRedeemedFetch(arg0);
+  },
+  VIRTUAL_CURRENCY_TOTAL_REDEEMED_FETCH_SUCCESS(totalRedeemed) {
+    return closure_0.handleTotalRedeemedFetchSuccess(totalRedeemed);
+  },
+  VIRTUAL_CURRENCY_TOTAL_REDEEMED_FETCH_FAIL(error) {
+    return closure_0.handleTotalRedeemedFetchFail(error);
+  },
+  VIRTUAL_CURRENCY_ONBOARDING_MODAL_OPEN(arg0) {
+    return closure_0.handleOnboardingModalOpen(arg0);
+  },
+  VIRTUAL_CURRENCY_ONBOARDING_MODAL_RESET(arg0) {
+    return closure_0.handleOnboardingModalReset(arg0);
+  },
+  LOGIN_SUCCESS() {
+    return closure_0.handleBalanceStateReset();
+  },
+  VIRTUAL_CURRENCY_SET_BALANCE_PILL_OVERLAY(balancePillOverlay) {
+    const result = closure_0.setBalancePillOverlay(balancePillOverlay.balancePillOverlay);
+  }
+};
+const object = new Object(DispatcherDefault, obj, tmp, VirtualCurrencyStore, Object, prototype, this, undefined, handleOnboardingModalReset, dependencyMap);
+object._balance = null;
+object._fetchBalanceError = null;
+object._isFetchingBalance = false;
+object._totalRedeemed = null;
+object._fetchTotalRedeemedError = null;
+object._isFetchingTotalRedeemed = false;
+object._onboardingModalOpenedPrior = false;
+object._balancePillOverlay = false;
 let result = size.fileFinishedImporting("modules/virtual_currency/stores/VirtualCurrencyStore.tsx");
 
-export default virtualCurrencyStore;
+export default object;

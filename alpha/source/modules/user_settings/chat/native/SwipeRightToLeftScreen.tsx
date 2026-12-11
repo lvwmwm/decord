@@ -1,14 +1,14 @@
-// Module ID: 17557
-// Function ID: 17558
+// Module ID: 17602
+// Function ID: 17603
 // Name: SwipeRightToLeftScreen
-// Dependencies: [19, 8439, 21, 11818, 16655, 2]
+// Dependencies: [19, 8475, 21, 11856, 16698, 2]
 // Exports: default
 
-// Module 17557 (SwipeRightToLeftScreen)
+// Module 17602 (SwipeRightToLeftScreen)
 import Fragment from "Fragment" /* 21 */;
-import SettingsConstants from "SettingsConstants" /* 8439 */;
-import SettingBuilders from "SettingBuilders" /* 11818 */;
-import SettingLayoutDefault from "SettingLayout" /* 16655 */;
+import SettingsConstants from "SettingsConstants" /* 8475 */;
+import SettingBuilders from "SettingBuilders" /* 11856 */;
+import SettingLayoutDefault from "SettingLayout" /* 16698 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

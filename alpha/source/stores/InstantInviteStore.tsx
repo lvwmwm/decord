@@ -1,16 +1,16 @@
-// Module ID: 7943
-// Function ID: 7944
+// Module ID: 7979
+// Function ID: 7980
 // Name: InstantInviteStore
-// Dependencies: [7944, 5837, 7945, 7947, 7948, 504, 572, 2]
+// Dependencies: [7980, 5871, 7981, 7983, 7984, 504, 572, 2]
 
-// Module 7943 (InstantInviteStore)
+// Module 7979 (InstantInviteStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 5837 */;
-import headDefault from "head" /* 7945 */;
-import reverseDefault from "reverse" /* 7947 */;
-import _modDef7948 from "module_7948" /* 7948 */;
-import InviteRecord from "InviteRecord" /* 7944 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 5871 */;
+import headDefault from "head" /* 7981 */;
+import reverseDefault from "reverse" /* 7983 */;
+import _modDef7984 from "module_7984" /* 7984 */;
+import InviteRecord from "InviteRecord" /* 7980 */;
 import size from "module_2" /* 2 */;
 
 let c3, closure_5, closure_6, closure_7;
@@ -92,7 +92,7 @@ let obj = {
     closure_8[invite.invite.code] = InviteRecord.createFromServer(invite.invite);
     const tmp = headDefault;
     const tmp2 = reverseDefault;
-    const tmp3 = _modDef7948;
+    const tmp3 = _modDef7984;
     let tmpResult = tmp(tmp2(tmp3(Object.values(closure_8), "createdAt")));
     if (tmpResult == null) {
       tmpResult = null;
@@ -114,7 +114,7 @@ let obj = {
     }
     const tmp2 = headDefault;
     const tmp3 = reverseDefault;
-    const tmp4 = _modDef7948;
+    const tmp4 = _modDef7984;
     let tmp2Result = tmp2(tmp3(tmp4(Object.values(closure_8), "createdAt")));
     if (tmp2Result == null) {
       tmp2Result = null;
@@ -167,7 +167,7 @@ let obj = {
     });
     const tmp2 = headDefault;
     const tmp3 = reverseDefault;
-    const tmp4 = _modDef7948;
+    const tmp4 = _modDef7984;
     let tmp2Result = tmp2(tmp3(tmp4(Object.values(closure_8), "createdAt")));
     if (tmp2Result == null) {
       tmp2Result = null;

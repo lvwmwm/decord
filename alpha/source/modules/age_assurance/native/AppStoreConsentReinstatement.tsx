@@ -1,16 +1,16 @@
-// Module ID: 20371
-// Function ID: 20372
+// Module ID: 20419
+// Function ID: 20420
 // Name: AppStoreConsentReinstatement
-// Dependencies: [5, 5852, 1389, 3, 8185, 8180, 1381, 8192, 8193, 2]
+// Dependencies: [5, 5886, 1389, 3, 8221, 8216, 1381, 8228, 8229, 2]
 // Exports: beginAppStoreConsentReinstatement, cancelAppStoreConsentReinstatement, isAppStoreConsentReinstatementEnabledForSession, settleAppStoreConsentReinstatement
 
-// Module 20371 (AppStoreConsentReinstatement)
+// Module 20419 (AppStoreConsentReinstatement)
 import LoggerDefault from "Logger" /* 3 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AppStoreAgeSignalReport from "AppStoreAgeSignalReport" /* 8180 */;
-import AppStoreConsentReinstateEndpointExperiment from "AppStoreConsentReinstateEndpointExperiment" /* 8185 */;
+import AppStoreAgeSignalReport from "AppStoreAgeSignalReport" /* 8216 */;
+import AppStoreConsentReinstateEndpointExperiment from "AppStoreConsentReinstateEndpointExperiment" /* 8221 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import RegionalFeatureConfigStore from "RegionalFeatureConfigStore" /* 5852 */;
+import RegionalFeatureConfigStore from "RegionalFeatureConfigStore" /* 5886 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

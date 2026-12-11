@@ -1,10 +1,10 @@
-// Module ID: 10944
-// Function ID: 10945
+// Module ID: 10981
+// Function ID: 10982
 // Name: BugReportUtils
-// Dependencies: [5, 3, 1271, 6543, 1244, 2]
+// Dependencies: [5, 3, 1271, 6577, 1244, 2]
 // Exports: getAttachments
 
-// Module 10944 (BugReportUtils)
+// Module 10981 (BugReportUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;

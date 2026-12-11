@@ -1,26 +1,26 @@
-// Module ID: 20546
-// Function ID: 20547
+// Module ID: 20594
+// Function ID: 20595
 // Name: GuildSettingsModalStickers
-// Dependencies: [19, 17, 5075, 5136, 1389, 1071, 5031, 21, 1113, 8468, 20547, 10093, 14119, 5204, 575, 1634, 504, 9099, 20549, 7369, 5725, 5884, 5739, 20550, 8206, 20556, 6817, 10936, 1188, 5820, 6830, 20557, 2]
+// Dependencies: [19, 17, 5109, 5170, 1389, 1071, 5065, 21, 1113, 8504, 20595, 10128, 14163, 5238, 575, 1634, 504, 9135, 20597, 7403, 5759, 5918, 5773, 20598, 8242, 20604, 6851, 10973, 1188, 5854, 6864, 20605, 2]
 
-// Module 20546 (GuildSettingsModalStickers)
+// Module 20594 (GuildSettingsModalStickers)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
-import StickersConstants from "StickersConstants" /* 5031 */;
-import BoostGemIcon from "BoostGemIcon" /* 10093 */;
-import BoostTier3Icon from "BoostTier3Icon" /* 14119 */;
-import BoostGemOutlineIcon from "BoostGemOutlineIcon" /* 20547 */;
-import showGuildSettingsStickerCreateModalDefault from "showGuildSettingsStickerCreateModal" /* 20550 */;
-import showGuildSettingsModalStickerInfoActionSheet from "showGuildSettingsModalStickerInfoActionSheet" /* 20557 */;
+import StickersConstants from "StickersConstants" /* 5065 */;
+import BoostGemIcon from "BoostGemIcon" /* 10128 */;
+import BoostTier3Icon from "BoostTier3Icon" /* 14163 */;
+import BoostGemOutlineIcon from "BoostGemOutlineIcon" /* 20595 */;
+import showGuildSettingsStickerCreateModalDefault from "showGuildSettingsStickerCreateModal" /* 20598 */;
+import showGuildSettingsModalStickerInfoActionSheet from "showGuildSettingsModalStickerInfoActionSheet" /* 20605 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
+import GuildStore from "GuildStore" /* 5109 */;
+import PermissionStore from "PermissionStore" /* 5170 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import GuildBoostingUtils_mod from "GuildBoostingUtils" /* 8468 */;
-import createStyles from "createStyles" /* 5204 */;
+import GuildBoostingUtils_mod from "GuildBoostingUtils" /* 8504 */;
+import createStyles from "createStyles" /* 5238 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

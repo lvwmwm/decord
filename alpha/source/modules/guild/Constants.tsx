@@ -1,9 +1,9 @@
-// Module ID: 13617
-// Function ID: 13618
+// Module ID: 13657
+// Function ID: 13658
 // Name: Constants
 // Dependencies: [2]
 
-// Module 13617 (Constants)
+// Module 13657 (Constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild/Constants.tsx");

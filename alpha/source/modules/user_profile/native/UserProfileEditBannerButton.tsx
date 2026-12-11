@@ -1,24 +1,24 @@
-// Module ID: 16487
-// Function ID: 16488
+// Module ID: 16529
+// Function ID: 16530
 // Name: UserProfileEditBannerButton
-// Dependencies: [19, 17, 10393, 8738, 21, 5204, 575, 7627, 8852, 8853, 5776, 6826, 1113, 5725, 10010, 8825, 15670, 8839, 16488, 2]
+// Dependencies: [19, 17, 10429, 8774, 21, 5238, 575, 7661, 8888, 8889, 5810, 6860, 1113, 5759, 10033, 8861, 15714, 8875, 16530, 2]
 // Exports: default
 
-// Module 16487 (UserProfileEditBannerButton)
+// Module 16529 (UserProfileEditBannerButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5776 */;
-import Pressables from "Pressables" /* 6826 */;
-import Constants from "Constants" /* 8738 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8825 */;
-import UserProfileBannerDefault from "UserProfileBanner" /* 8839 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8853 */;
-import PencilIcon2 from "PencilIcon" /* 10010 */;
-import useUserProfileBannerHeightDefault from "useUserProfileBannerHeight" /* 15670 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5810 */;
+import Pressables from "Pressables" /* 6860 */;
+import Constants from "Constants" /* 8774 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8861 */;
+import UserProfileBannerDefault from "UserProfileBanner" /* 8875 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8889 */;
+import PencilIcon2 from "PencilIcon" /* 10033 */;
+import useUserProfileBannerHeightDefault from "useUserProfileBannerHeight" /* 15714 */;
 import react from "react" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10393 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10429 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -26,7 +26,7 @@ let metroImportDefault;
 let rect;
 let size;
 let tmp2;
-const EditButtonDefault = tmp2(16488);
+const EditButtonDefault = tmp2(16530);
 function ProfilePreviewButton(userId) {
   let Text;
   let constants;

@@ -1,11 +1,11 @@
-// Module ID: 12988
-// Function ID: 12989
+// Module ID: 13031
+// Function ID: 13032
 // Name: codedLinkQueue
-// Dependencies: [12989, 3, 2]
+// Dependencies: [13032, 3, 2]
 // Exports: queueMessageInviteFetch, queueMessageLinkFetch
 
-// Module 12988 (codedLinkQueue)
-import module_12989 from "module_12989" /* 12989 */;
+// Module 13031 (codedLinkQueue)
+import module_13032 from "module_13032" /* 13032 */;
 import Logger from "Logger" /* 3 */;
 import size from "module_2" /* 2 */;
 
@@ -100,7 +100,7 @@ Object.defineProperty(RemovableQueue.prototype, "size", {
   },
   set: undefined
 });
-class MessageLinkQueue extends module_12989 {
+class MessageLinkQueue extends module_13032 {
   constructor() {
     const obj = { concurrency: 5, intervalCap: 10, interval: 2000, queueClass: RemovableQueue };
     const tmp2 = new tmp(obj, new.target);
@@ -161,8 +161,8 @@ importDefaultResult12.on("add", () => {
 const result = size.fileFinishedImporting("modules/coded_links/codedLinkQueue.tsx");
 
 export { MessageLinkQueue };
-export function queueMessageLinkFetch(arg0, arg1) {
-  return importDefaultResult12.fetch(arg0, arg1);
+export function queueMessageLinkFetch(arg0, signal) {
+  return importDefaultResult12.fetch(arg0, signal);
 }
 export function queueMessageInviteFetch(arg0, signal, arg2) {
   return prototype1.fetch(arg0, signal, arg2);

@@ -1,17 +1,17 @@
-// Module ID: 17060
-// Function ID: 17061
+// Module ID: 17105
+// Function ID: 17106
 // Name: BountiesModalEndCard
-// Dependencies: [17, 21, 5204, 1659, 5751, 6656, 5752, 17049, 2]
+// Dependencies: [17, 21, 5238, 1659, 5785, 6690, 5786, 17094, 2]
 // Exports: default
 
-// Module 17060 (BountiesModalEndCard)
+// Module 17105 (BountiesModalEndCard)
 import _mod1659 from "module_1659" /* 1659 */;
-import timing_timing from "timing/timing" /* 5751 */;
-import LinearGradientDefault from "LinearGradient" /* 5752 */;
-import timingPresets from "timingPresets" /* 6656 */;
+import timing_timing from "timing/timing" /* 5785 */;
+import LinearGradientDefault from "LinearGradient" /* 5786 */;
+import timingPresets from "timingPresets" /* 6690 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 const _modDef1659 = _mod1659;

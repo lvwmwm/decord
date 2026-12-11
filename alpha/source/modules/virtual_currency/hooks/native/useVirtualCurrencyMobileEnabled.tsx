@@ -1,10 +1,10 @@
-// Module ID: 5952
-// Function ID: 5953
+// Module ID: 5986
+// Function ID: 5987
 // Name: useVirtualCurrencyMobileEnabled
 // Dependencies: [1631, 2]
 // Exports: isVirtualCurrencyEnabled, useVirtualCurrencyMobileEnabled
 
-// Module 5952 (useVirtualCurrencyMobileEnabled)
+// Module 5986 (useVirtualCurrencyMobileEnabled)
 import MetaQuestUtils from "MetaQuestUtils" /* 1631 */;
 import size from "module_2" /* 2 */;
 

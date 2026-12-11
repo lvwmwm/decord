@@ -1,21 +1,21 @@
-// Module ID: 15784
-// Function ID: 15785
+// Module ID: 15826
+// Function ID: 15827
 // Name: UserProfileGameFriendActionSheet
-// Dependencies: [5, 32, 19, 17, 5146, 1071, 21, 5204, 575, 13582, 7671, 6901, 1188, 5725, 15785, 7633, 5820, 7974, 5915, 5634, 7669, 7612, 1113, 2]
+// Dependencies: [5, 32, 19, 17, 5180, 1071, 21, 5238, 575, 13622, 7705, 6935, 1188, 5759, 15827, 7667, 5854, 8010, 5949, 5668, 7703, 7646, 1113, 2]
 // Exports: default
 
-// Module 15784 (UserProfileGameFriendActionSheet)
+// Module 15826 (UserProfileGameFriendActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13582 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13622 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import RelationshipStore from "RelationshipStore" /* 5146 */;
+import RelationshipStore from "RelationshipStore" /* 5180 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size_mod from "module_2" /* 2 */;
 
 let _undefined;

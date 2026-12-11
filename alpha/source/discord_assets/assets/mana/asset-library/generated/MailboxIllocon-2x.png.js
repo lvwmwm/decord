@@ -1,8 +1,8 @@
-// Module ID: 13426
-// Function ID: 13427
+// Module ID: 13469
+// Function ID: 13470
 // Dependencies: [2]
 
-// Module 13426
+// Module 13469
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/MailboxIllocon-2x.png.js");

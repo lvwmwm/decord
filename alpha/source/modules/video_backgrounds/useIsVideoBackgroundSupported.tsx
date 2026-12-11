@@ -1,12 +1,12 @@
-// Module ID: 14391
-// Function ID: 14392
+// Module ID: 14435
+// Function ID: 14436
 // Name: useIsVideoBackgroundSupported
-// Dependencies: [2137, 504, 5601, 2]
+// Dependencies: [2137, 504, 5635, 2]
 // Exports: default
 
-// Module 14391 (useIsVideoBackgroundSupported)
+// Module 14435 (useIsVideoBackgroundSupported)
 import get_initialized from "get initialized" /* 504 */;
-import isVideoBackgroundSupportedDefault from "isVideoBackgroundSupported" /* 5601 */;
+import isVideoBackgroundSupportedDefault from "isVideoBackgroundSupported" /* 5635 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 import size from "module_2" /* 2 */;
 

@@ -1,8 +1,8 @@
-// Module ID: 16570
-// Function ID: 16571
+// Module ID: 16616
+// Function ID: 16617
 // Dependencies: [2]
 
-// Module 16570
+// Module 16616
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/upsells/profiles/banners/fantasy_land_banner.gif.js");

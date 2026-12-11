@@ -1,15 +1,15 @@
-// Module ID: 11128
-// Function ID: 11129
+// Module ID: 11166
+// Function ID: 11167
 // Name: EmojiPickerCategoriesBackspaceItem
-// Dependencies: [19, 17, 1071, 21, 5047, 1113, 11129, 2]
+// Dependencies: [19, 17, 1071, 21, 5081, 1113, 11167, 2]
 // Exports: default
 
-// Module 11128 (EmojiPickerCategoriesBackspaceItem)
+// Module 11166 (EmojiPickerCategoriesBackspaceItem)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
-import Timers from "Timers" /* 5047 */;
+import Timers from "Timers" /* 5081 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,9 +1,9 @@
-// Module ID: 7631
-// Function ID: 7632
+// Module ID: 7665
+// Function ID: 7666
 // Name: ApplicationAccountLinkingConstants
 // Dependencies: [2]
 
-// Module 7631 (ApplicationAccountLinkingConstants)
+// Module 7665 (ApplicationAccountLinkingConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/application_account_linking/ApplicationAccountLinkingConstants.tsx");

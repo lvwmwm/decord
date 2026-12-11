@@ -1,9 +1,9 @@
-// Module ID: 17422
-// Function ID: 17423
+// Module ID: 17467
+// Function ID: 17468
 // Name: DisplayNameStylesColorPickerConstants
 // Dependencies: [2]
 
-// Module 17422 (DisplayNameStylesColorPickerConstants)
+// Module 17467 (DisplayNameStylesColorPickerConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/display_name_styles/native/DisplayNameStylesColorPickerConstants.tsx");

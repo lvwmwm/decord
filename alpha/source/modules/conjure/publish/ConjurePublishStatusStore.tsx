@@ -1,14 +1,14 @@
-// Module ID: 7786
-// Function ID: 7787
+// Module ID: 7820
+// Function ID: 7821
 // Name: ConjurePublishStatusStore
-// Dependencies: [5387, 504, 558, 7787, 572, 2]
+// Dependencies: [5421, 504, 558, 7821, 572, 2]
 
-// Module 7786 (ConjurePublishStatusStore)
+// Module 7820 (ConjurePublishStatusStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import shallowEqual from "shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureViewsStatus from "conjureViewsStatus" /* 7787 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
+import conjureViewsStatus from "conjureViewsStatus" /* 7821 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5421 */;
 import size from "module_2" /* 2 */;
 
 const map = new Map();
@@ -369,7 +369,7 @@ let obj = {
         patchNotesSent = closure_10;
       }
       items = [];
-      items[HermesBuiltin.arraySpread(items, patchNotesSent.filter((publishedRevision) => publishedRevision.publishedRevision !== closure_0.publishedRevision), 0)] = sent;
+      items[HermesBuiltin.arraySpread(items, patchNotesSent.filter((publishedRevision) => publishedRevision.publishedRevision !== publishedRevision.publishedRevision), 0)] = sent;
       const result = set(projectId, obj);
     }
   },

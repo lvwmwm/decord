@@ -1,28 +1,28 @@
-// Module ID: 5037
-// Function ID: 5038
+// Module ID: 5071
+// Function ID: 5072
 // Name: DismissibleContentUtils
-// Dependencies: [32, 5, 1233, 5038, 5039, 5044, 5050, 1071, 5043, 5051, 11, 5033, 5257, 504, 5036, 572, 10765, 1258, 5040, 15924, 2]
+// Dependencies: [32, 5, 1233, 5072, 5073, 5078, 5084, 1071, 5077, 5085, 11, 5067, 5291, 504, 5070, 572, 10802, 1258, 5074, 15966, 2]
 // Exports: UNSAFE_addGuildDismissedContent, UNSAFE_addSnowflakeBoundGuildDismissedContent, UNSAFE_addTimeRecurringGuildDismissedContent, UNSAFE_isSingleUseGuildDismissibleContentDismissed, UNSAFE_isSnowflakeBoundGuildDismissibleContentDismissed, UNSAFE_isTimeRecurringGuildDismissibleContentDismissed, UNSAFE_removeGuildDismissedContent, UNSAFE_removeSnowflakeBoundGuildDismissedContent, UNSAFE_removeTimeRecurringGuildDismissedContent, getDismissedRecurringDismissibleContentState, getGuildNextNumTimesDismissed, isDismissibleContentBlockedByOverlay, isTimeRecurringDismissibleContentDismissed, isTimeRecurringSnowflakeBoundDismissibleContentDismissed, isVersionedDismissibleContentDismissed, markLatestVersionDismissibleContentAsDismissed, markSnowflakeBoundDismissibleContentAsDismissed, markTimeRecurringDismissibleContentAsDismissed, requestMarkDismissibleContentAsShown, useIsSingleUseGuildDismissibleContentDismissed
 
-// Module 5037 (DismissibleContentUtils)
+// Module 5071 (DismissibleContentUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5033 */;
-import dismissible_content from "dismissible_content" /* 5036 */;
-import DCFEventStore from "DCFEventStore" /* 5038 */;
-import DismissibleContentTypes from "DismissibleContentTypes" /* 5043 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5050 */;
-import VersionedDismissibleContentUtils from "VersionedDismissibleContentUtils" /* 5051 */;
-import NewUserDismissibleContentRegistry from "NewUserDismissibleContentRegistry" /* 5257 */;
-import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 10765 */;
-import trackDismissibleContentActioned from "trackDismissibleContentActioned" /* 15924 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5067 */;
+import dismissible_content from "dismissible_content" /* 5070 */;
+import DCFEventStore from "DCFEventStore" /* 5072 */;
+import DismissibleContentTypes from "DismissibleContentTypes" /* 5077 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5084 */;
+import VersionedDismissibleContentUtils from "VersionedDismissibleContentUtils" /* 5085 */;
+import NewUserDismissibleContentRegistry from "NewUserDismissibleContentRegistry" /* 5291 */;
+import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 10802 */;
+import trackDismissibleContentActioned from "trackDismissibleContentActioned" /* 15966 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5039 */;
-import DismissibleContentShownStateStore from "DismissibleContentShownStateStore" /* 5044 */;
+import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5073 */;
+import DismissibleContentShownStateStore from "DismissibleContentShownStateStore" /* 5078 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -33,7 +33,7 @@ let c9;
 let metroImportAll;
 let tmp7;
 let unpackModuleId;
-const DismissibleContentFatigueConfig = tmp7(5040);
+const DismissibleContentFatigueConfig = tmp7(5074);
 function addVersionedDismissedContent(GUILD_POWERUP_NOTIFICATION, versionedDismissibleContentCurrentVersion, nextNumTimesDismissed) {
   let str;
   obj = { lastDismissedVersion: versionedDismissibleContentCurrentVersion, lastDismissedAtMs: str.toString(), lastDismissedObjectId: "0", numTimesDismissed: nextNumTimesDismissed };

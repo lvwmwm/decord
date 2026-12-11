@@ -1,15 +1,17 @@
 // Module ID: 7125
 // Function ID: 7126
-// Dependencies: [7126, 7128, 7129, 7130]
+// Dependencies: [19, 21, 7126, 7137]
+// Exports: default
 
 // Module 7125
-import _modDef7126 from "module_7126" /* 7126 */;
-import _modDef7128 from "module_7128" /* 7128 */;
-import _modDef7129 from "module_7129" /* 7129 */;
-import _modDef7130 from "module_7130" /* 7130 */;
+import Fragment from "Fragment" /* 21 */;
+import react from "react" /* 19 */;
 
+const jsx = Fragment.jsx;
 
-export const TouchableHighlight = _modDef7126;
-export const TouchableNativeFeedback = _modDef7128;
-export const TouchableOpacity = _modDef7129;
-export const TouchableWithoutFeedback = _modDef7130;
+export default function _default(simultaneousWith) {
+  const tmp = null != simultaneousWith.simultaneousWith || null != simultaneousWith.requireToFail || null != simultaneousWith.block;
+  importDefault(tmp ? 7126 : 7137);
+  const merged = Object.assign(simultaneousWith);
+  return <tmp4 />;
+};

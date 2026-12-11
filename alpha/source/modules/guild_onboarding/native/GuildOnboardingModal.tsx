@@ -1,21 +1,21 @@
-// Module ID: 7583
-// Function ID: 7584
+// Module ID: 7617
+// Function ID: 7618
 // Name: GuildOnboardingModal
-// Dependencies: [19, 6649, 5053, 5075, 5107, 7429, 7426, 1071, 21, 1099, 7584, 6845, 7624, 7435, 7655, 7586, 504, 7434, 6622, 7329, 1113, 2]
+// Dependencies: [19, 6683, 5087, 5109, 5141, 7463, 7460, 1071, 21, 1099, 7618, 6879, 7658, 7469, 7689, 7620, 504, 7468, 6656, 7363, 1113, 2]
 // Exports: default
 
-// Module 7583 (GuildOnboardingModal)
+// Module 7617 (GuildOnboardingModal)
 import Fragment from "Fragment" /* 21 */;
-import MemberVerificationActionCreatorsDefault from "MemberVerificationActionCreators" /* 6622 */;
-import NavigatorHeader from "NavigatorHeader" /* 6845 */;
-import GuildOnboardingConstants from "GuildOnboardingConstants" /* 7426 */;
-import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7434 */;
+import MemberVerificationActionCreatorsDefault from "MemberVerificationActionCreators" /* 6656 */;
+import NavigatorHeader from "NavigatorHeader" /* 6879 */;
+import GuildOnboardingConstants from "GuildOnboardingConstants" /* 7460 */;
+import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7468 */;
 import react from "react" /* 19 */;
-import MemberVerificationFormStore from "MemberVerificationFormStore" /* 6649 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
-import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7429 */;
+import MemberVerificationFormStore from "MemberVerificationFormStore" /* 6683 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import GuildStore from "GuildStore" /* 5109 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
+import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7463 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

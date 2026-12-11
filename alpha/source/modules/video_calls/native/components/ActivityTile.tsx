@@ -1,25 +1,25 @@
-// Module ID: 14254
-// Function ID: 14255
+// Module ID: 14298
+// Function ID: 14299
 // Name: ActivityTile
-// Dependencies: [5, 32, 19, 17, 5052, 1389, 1071, 1192, 12203, 21, 1188, 5204, 575, 504, 1257, 7633, 5820, 5259, 12972, 7627, 7654, 11090, 1113, 14255, 12208, 14257, 14258, 6826, 14259, 14305, 5725, 5740, 5264, 2]
+// Dependencies: [5, 32, 19, 17, 5086, 1389, 1071, 1192, 12246, 21, 1188, 5238, 575, 504, 1257, 7667, 5854, 5293, 13015, 7661, 7688, 11128, 1113, 14299, 12251, 14301, 14302, 6860, 14303, 14349, 5759, 5774, 5298, 2]
 // Exports: default
 
-// Module 14254 (ActivityTile)
+// Module 14298 (ActivityTile)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import FormConstants from "FormConstants" /* 1192 */;
-import native2 from "native" /* 5264 */;
-import Constants2 from "Constants" /* 12203 */;
-import handlePressJoinActivityDefault from "handlePressJoinActivity" /* 14258 */;
+import native2 from "native" /* 5298 */;
+import Constants2 from "Constants" /* 12246 */;
+import handlePressJoinActivityDefault from "handlePressJoinActivity" /* 14302 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5052 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5086 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size_mod from "module_2" /* 2 */;
 
 let applicationId, c2;

@@ -1,10 +1,10 @@
-// Module ID: 10999
-// Function ID: 11000
+// Module ID: 11036
+// Function ID: 11037
 // Name: ForumComposer
-// Dependencies: [5, 32, 19, 17, 5205, 1193, 8235, 5116, 5136, 5107, 9933, 8242, 1389, 1071, 5060, 5050, 1229, 1112, 1082, 21, 5204, 575, 7627, 504, 5211, 5792, 9931, 5821, 9068, 8597, 11000, 5259, 7313, 1659, 8258, 5765, 6026, 12, 9071, 8230, 11005, 11017, 5633, 1113, 11018, 11020, 1381, 11021, 11022, 11025, 5036, 11026, 2125, 11027, 11028, 8206, 1188, 9160, 1632, 1504, 7282, 5776, 11031, 5725, 11032, 11193, 11411, 11412, 8822, 11413, 11417, 7873, 11462, 6772, 11421, 8234, 5634, 11464, 9476, 5739, 6756, 2]
+// Dependencies: [5, 32, 19, 17, 5239, 1193, 8271, 5150, 5170, 5141, 9968, 8278, 1389, 1071, 5094, 5084, 1229, 1112, 1082, 21, 5238, 575, 7661, 504, 5245, 5826, 9966, 5855, 9104, 8633, 11037, 5293, 7347, 1659, 8294, 5799, 6060, 12, 9107, 8266, 11042, 11054, 5667, 1113, 11055, 11057, 1381, 11058, 11059, 11062, 5070, 11063, 2125, 11064, 11065, 8242, 1188, 9196, 1632, 1504, 7316, 5810, 11068, 5759, 11069, 11231, 11449, 11450, 8858, 11451, 11455, 7909, 11500, 6806, 11459, 8270, 5668, 11502, 9512, 5773, 6790, 2]
 // Exports: default
 
-// Module 10999 (ForumComposer)
+// Module 11036 (ForumComposer)
 import nativeDefault from "native" /* 575 */;
 import ThreadConstants from "ThreadConstants" /* 1112 */;
 import intl6 from "intl" /* 1113 */;
@@ -13,40 +13,40 @@ import PlatformUtils from "PlatformUtils" /* 1381 */;
 import KeyboardUIStore from "KeyboardUIStore" /* 1504 */;
 import KeyboardTypes from "KeyboardTypes" /* 1632 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import dismissible_content from "dismissible_content" /* 5036 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5050 */;
-import ChannelConstants from "ChannelConstants" /* 5060 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
-import transitionToChannel from "transitionToChannel" /* 5765 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5776 */;
-import useKeyboardTypeDefault from "useKeyboardType" /* 5792 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7313 */;
-import Tracking from "Tracking" /* 8234 */;
-import DraftStore2 from "DraftStore" /* 8235 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8258 */;
-import MessageParser from "MessageParser" /* 8597 */;
-import TagIcon from "TagIcon" /* 8822 */;
-import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9160 */;
-import SlowmodeStore2 from "SlowmodeStore" /* 9933 */;
-import useFocusHandlers from "useFocusHandlers" /* 11020 */;
-import ForumGuidelinesActionSheet from "ForumGuidelinesActionSheet" /* 11028 */;
-import openExpressionPickerActionSheet from "openExpressionPickerActionSheet" /* 11032 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11421 */;
+import dismissible_content from "dismissible_content" /* 5070 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5084 */;
+import ChannelConstants from "ChannelConstants" /* 5094 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
+import transitionToChannel from "transitionToChannel" /* 5799 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5810 */;
+import useKeyboardTypeDefault from "useKeyboardType" /* 5826 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7347 */;
+import Tracking from "Tracking" /* 8270 */;
+import DraftStore2 from "DraftStore" /* 8271 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8294 */;
+import MessageParser from "MessageParser" /* 8633 */;
+import TagIcon from "TagIcon" /* 8858 */;
+import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9196 */;
+import SlowmodeStore2 from "SlowmodeStore" /* 9968 */;
+import useFocusHandlers from "useFocusHandlers" /* 11057 */;
+import ForumGuidelinesActionSheet from "ForumGuidelinesActionSheet" /* 11065 */;
+import openExpressionPickerActionSheet from "openExpressionPickerActionSheet" /* 11069 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11459 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5205 */;
+import AccessibilityStore from "AccessibilityStore" /* 5239 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
-import GuildMemberStore from "GuildMemberStore" /* 5116 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8242 */;
+import GuildMemberStore from "GuildMemberStore" /* 5150 */;
+import PermissionStore from "PermissionStore" /* 5170 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8278 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants_mod from "Constants" /* 1071 */;
 import Constants_mod2 from "Constants" /* 1082 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -76,8 +76,8 @@ let size;
 let size1;
 let tmp;
 let tmp5;
-const DismissibleActionSheet = tmp(11412);
-const ImageCarouselDefault = tmp5(11417);
+const DismissibleActionSheet = tmp(11450);
+const ImageCarouselDefault = tmp5(11455);
 function Tags(tags) {
   let items;
   tags = tags.tags;
@@ -194,15 +194,15 @@ function ActionBar(channel) {
         },
       foregroundRipple: true
     };
-    const HeaderActionButton = tmp2(7873).HeaderActionButton;
+    const HeaderActionButton = tmp2(7909).HeaderActionButton;
     intl = tmp2(1113).intl;
     items4 = [, ];
     ({ actionButton: arr7[0], mediaButton: arr7[1] } = tmp);
     const tmp16 = closure_29;
     if (tmp8) {
-      ImageIcon = tmp2(11462).KeyboardIcon;
+      ImageIcon = tmp2(11500).KeyboardIcon;
     } else {
-      ImageIcon = tmp2(6772).ImageIcon;
+      ImageIcon = tmp2(6806).ImageIcon;
     }
     tmp16Result = tmp16(HeaderActionButton, obj6);
   }
@@ -211,7 +211,7 @@ function ActionBar(channel) {
     const obj7 = {
       accessibilityLabel: intl2.string(tmp2(1113).t["112vVE"]),
       style: items6,
-      IconComponent: tmp2(8822).TagIcon,
+      IconComponent: tmp2(8858).TagIcon,
       onPress: function handlePressTagsButton() {
           let intl;
           metroRequire.dismiss();
@@ -234,29 +234,29 @@ function ActionBar(channel) {
               }
             }
           };
-          const tmp3 = asyncRequire(11464, dependencyMap.paths);
+          const tmp3 = asyncRequire(11502, dependencyMap.paths);
           intl = intl6.intl;
           openLazy(tmp3, "ForumPostTagsActionSheet", obj);
         },
       foregroundRipple: true
     };
-    const HeaderActionButton2 = tmp2(7873).HeaderActionButton;
+    const HeaderActionButton2 = tmp2(7909).HeaderActionButton;
     intl2 = tmp2(1113).intl;
     items6 = [, ];
     ({ actionButton: arr9[0], mediaButton: arr9[1] } = tmp);
     tmp10 = closure_29(HeaderActionButton2, obj7);
   }
   items5[1] = tmp10;
-  let tmp18 = lastInput === tmp2(11020).PostComposerInputs.CONTENT;
+  let tmp18 = lastInput === tmp2(11057).PostComposerInputs.CONTENT;
   if (tmp18) {
-    const obj8 = { accessibilityLabel: intl3.string(tmp2(1113).t.iZ7Mz9), style: tmp.actionButton, IconComponent: tmp2(9476).ReactionIcon, onPress: onShowExpressionPicker, foregroundRipple: true };
-    const HeaderActionButton3 = tmp2(7873).HeaderActionButton;
+    const obj8 = { accessibilityLabel: intl3.string(tmp2(1113).t.iZ7Mz9), style: tmp.actionButton, IconComponent: tmp2(9512).ReactionIcon, onPress: onShowExpressionPicker, foregroundRipple: true };
+    const HeaderActionButton3 = tmp2(7909).HeaderActionButton;
     intl3 = tmp2(1113).intl;
     tmp18 = closure_29(HeaderActionButton3, obj8);
   }
   items5[2] = tmp18;
   const obj9 = { style: tmp.postButtonWrapper, children: closure_29(Button, obj10) };
-  Button = tmp2(5739).Button;
+  Button = tmp2(5773).Button;
   const intl4 = tmp2(1113).intl;
   const string = intl4.string;
   const t = tmp2(1113).t;
@@ -281,7 +281,7 @@ function ActionBar(channel) {
     submitting = !canPost;
   }
   obj11 = { size: "sm", color: nativeDefault.colors.WHITE };
-  ChatIcon = tmp2(6756).ChatIcon;
+  ChatIcon = tmp2(6790).ChatIcon;
   items5[3] = closure_29(closure_9, obj9);
   items3[1] = closure_30(closure_9, obj5);
   return closure_30(closure_9, obj3);
@@ -1167,7 +1167,7 @@ export default function ForumComposer(parentChannel) {
               }
               if (tmp7Result !== name2) {
                 const obj = { name: tmp7Result };
-                const tmp5Result = tmp5(8258);
+                const tmp5Result = tmp5(8294);
                 tmp5Result.changeThreadSettings(parentChannel.id, obj);
                 closure_15(tmp7Result);
               }

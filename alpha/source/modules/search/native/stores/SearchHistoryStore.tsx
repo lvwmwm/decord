@@ -1,13 +1,13 @@
-// Module ID: 19468
-// Function ID: 19469
+// Module ID: 19515
+// Function ID: 19516
 // Name: SearchHistoryStore
-// Dependencies: [9059, 5065, 12, 504, 572, 2]
+// Dependencies: [9095, 5099, 12, 504, 572, 2]
 
-// Module 19468 (SearchHistoryStore)
+// Module 19515 (SearchHistoryStore)
 import _mod12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SearchConstants from "SearchConstants" /* 9059 */;
+import SearchConstants from "SearchConstants" /* 9095 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

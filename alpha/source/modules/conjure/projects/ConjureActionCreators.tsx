@@ -1,31 +1,31 @@
-// Module ID: 7774
-// Function ID: 7775
+// Module ID: 7808
+// Function ID: 7809
 // Name: ConjureActionCreators
-// Dependencies: [109, 5, 5075, 5396, 1389, 7775, 7778, 5387, 1071, 6064, 4, 572, 1287, 7779, 5419, 7781, 559, 7782, 7783, 7785, 7803, 7789, 5400, 5388, 7628, 7804, 7807, 1083, 7818, 2]
+// Dependencies: [109, 5, 5109, 5430, 1389, 7809, 7812, 5421, 1071, 6098, 4, 572, 1287, 7813, 5453, 7815, 559, 7816, 7817, 7819, 7837, 7823, 5434, 5422, 7662, 7838, 5357, 7841, 1083, 7852, 2]
 // Exports: applyPublishedPreview, applyRemixPreview, approveConjureBotPermissions, clearGlobalChatProject, createProject, createRemix, deleteProjectInBackground, fetchApplicationChannels, fetchMissingConjureProjectNow, fetchProjectLimit, installConjureProjectForCollaborator, isConjureProjectReadDone, isConjureProjectUnavailable, listGuildProjects, loadMissingConjureProjects, makeConjureProjectPersonal, prefetchProject, refetchProjectsAfterReconnect, refreshPreviewApplication, selectGlobalChatProject, setConjureProjectServer, setSelectedProjectForGuild, takePrefetchedRead
 
-// Module 7774 (ConjureActionCreators)
+// Module 7808 (ConjureActionCreators)
 import logger_Logger from "logger/Logger" /* 4 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5400 */;
-import ReadStateConstants from "ReadStateConstants" /* 6064 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7782 */;
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7783 */;
-import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7785 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7789 */;
-import createProxyTicket from "createProxyTicket" /* 7803 */;
-import conjureAppInServer from "conjureAppInServer" /* 7807 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5434 */;
+import ReadStateConstants from "ReadStateConstants" /* 6098 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7816 */;
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7817 */;
+import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7819 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7823 */;
+import createProxyTicket from "createProxyTicket" /* 7837 */;
+import conjureAppInServer from "conjureAppInServer" /* 7841 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import ReadStateStore from "ReadStateStore" /* 5396 */;
+import GuildStore from "GuildStore" /* 5109 */;
+import ReadStateStore from "ReadStateStore" /* 5430 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureTurnedOffBotPermissionsStore from "ConjureTurnedOffBotPermissionsStore" /* 7775 */;
-import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7778 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
+import ConjureTurnedOffBotPermissionsStore from "ConjureTurnedOffBotPermissionsStore" /* 7809 */;
+import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7812 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5421 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -848,9 +848,9 @@ function applyProjectRead(projectId, project, applied, arg3) {
     DispatcherDefault;
     const merged = Object.assign(arg3);
     dispatch(obj);
-    const obj4 = { bot_permissions_changed: null, integration_installed: null, preview_ready: null, has_activity: null, owner_authorization_revoked: null, test_app_authorization_missing: true === project.test_app_authorization_missing, preview_app_channels: null, approvable_bot_permissions: null, pending_bot_permissions: null, approved_bot_permissions: null };
+    const obj4 = { bot_permissions_changed: null, integration_installed: null, preview_ready: null, has_activity: null, owner_authorization_revoked: null, test_app_authorization_missing: true === project.test_app_authorization_missing, preview_app_channels: null, approvable_bot_permissions: null, pending_bot_permissions: null, approved_bot_permissions: null, removed_bot_permissions: null, cover_image: null, preview_cover_image: null };
     ({ bot_permissions_changed: obj2.bot_permissions_changed, integration_installed: obj2.integration_installed, preview_ready: obj2.preview_ready, has_activity: obj2.has_activity, owner_authorization_revoked: obj2.owner_authorization_revoked } = project);
-    ({ preview_app_channels: obj2.preview_app_channels, approvable_bot_permissions: obj2.approvable_bot_permissions, pending_bot_permissions: obj2.pending_bot_permissions, approved_bot_permissions: obj2.approved_bot_permissions } = project);
+    ({ preview_app_channels: obj2.preview_app_channels, approvable_bot_permissions: obj2.approvable_bot_permissions, pending_bot_permissions: obj2.pending_bot_permissions, approved_bot_permissions: obj2.approved_bot_permissions, removed_bot_permissions: obj2.removed_bot_permissions, cover_image: obj2.cover_image, preview_cover_image: obj2.preview_cover_image } = project);
     const obj6 = { type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE", projectId, integrationStatus: obj4, staleBotPermissions: "color" };
     const obj3 = DispatcherDefault;
     obj3.dispatch(obj6);
@@ -1148,21 +1148,21 @@ obj = function _updateProjectSettings() {
   obj = _asyncToGenerator(async (arg0, arg1) => {
     let c4;
     let c5;
-    let closure_3;
+    let closure_2;
     let prop;
     function patchProject() {
       return closure_1_52(...arguments);
     }
+    let closure_0 = arg0;
     let closure_1 = arg1;
-    let value = tmp;
-    let closure_0 = closure_1;
+    let value = tmp4;
     project = project.getProject(closure_0);
-    const tmp33 = closure_0;
-    const tmp34 = closure_1;
+    const tmp52 = closure_0;
+    const tmp53 = closure_1;
     if (project != null) {
       prop = project.preview_application_id;
     }
-    value = await patchProject(tmp33, tmp34);
+    value = await patchProject(tmp52, tmp53);
     const preview_application_id = value.body.preview_application_id;
     const tmp8 = null != prop && prop !== preview_application_id;
     if (tmp8) {
@@ -1170,7 +1170,7 @@ obj = function _updateProjectSettings() {
     }
     let tmp17 = null == preview_application_id;
     if (!tmp17) {
-      const tmp20 = null == closure_0.name && null == closure_0.icon && null == closure_0.description && !("cover_image" in closure_0);
+      const tmp20 = null == closure_1.name && null == closure_1.icon && null == closure_1.description && !("cover_image" in closure_1);
       tmp17 = tmp20;
     }
     if (!tmp17) {
@@ -1178,6 +1178,10 @@ obj = function _updateProjectSettings() {
       promise.catch(() => {
 
       });
+    }
+    if ("cover_image" in closure_1) {
+      obj = closure_131_0(closure_131_3[26]);
+      obj.ignoreErrors(closure_131_42(closure_0, undefined, closure_131_23()));
     }
     return value;
   });
@@ -1344,8 +1348,8 @@ obj = function _deleteProject() {
               c6 = 3;
               return { value, done: true };
             } else {
-              closure_2 = tmp;
               value = undefined;
+              closure_2 = undefined;
               const obj4 = { type: "CONJURE_PROJECT_DELETE_START", projectId };
               const obj10 = DispatcherDefault;
               obj10.dispatch(obj4);
@@ -1360,11 +1364,10 @@ obj = function _deleteProject() {
             }
           } else if (1 === c5) {
             c4 = 0;
-            closure_2 = closure_3;
             const obj8 = { type: "CONJURE_PROJECT_DELETE_FAIL", projectId };
             const obj5 = closure_130_1(closure_130_3[11]);
             obj5.dispatch(obj8);
-            throw closure_2;
+            throw closure_3;
           } else if (arg0 === 1) {
             c6 = 3;
             throw value;
@@ -1374,6 +1377,10 @@ obj = function _deleteProject() {
             return { value, done: true };
           } else {
             c4 = 0;
+            closure_2 = closure_130_44.get(projectId);
+            if (null != closure_2) {
+              closure_2.applied = closure_130_45(projectId);
+            }
             const obj11 = { type: "CONJURE_PROJECT_DELETE_SUCCESS", projectId };
             obj = closure_130_1(closure_130_3[11]);
             obj.dispatch(obj11);
@@ -1381,11 +1388,11 @@ obj = function _deleteProject() {
             c6 = 3;
             return { value, done: true };
           }
-        } catch (tmp23) {
-          closure_3 = tmp23;
+        } catch (tmp28) {
+          closure_3 = tmp28;
           if (0 === c4) {
             c6 = 3;
-            throw tmp23;
+            throw tmp28;
           } else {
             c5 = 1;
           }
@@ -1626,13 +1633,10 @@ let result = size.fileFinishedImporting("modules/conjure/projects/ConjureActionC
 
 export function applyPublishedPreview(projectId, project) {
   let botPermissionsChanged;
+  let flag;
   let flag2;
   let hasActivity;
   let integrationInstalled;
-  let obj10;
-  let obj12;
-  let obj6;
-  let obj8;
   project = project.project;
   ({ hasActivity, integrationInstalled, botPermissionsChanged } = project);
   const project1 = ConjureProjectStore.getProject(projectId);
@@ -1651,14 +1655,15 @@ export function applyPublishedPreview(projectId, project) {
   if (integrationStatus == null) {
     integrationStatus = ConjureLastIntegrationStatusStore.getIntegrationStatus(projectId);
   }
-  let flag;
+  const obj4 = { owner_authorization_revoked: flag, test_app_authorization_missing: flag2, preview_ready: true, has_activity: hasActivity, integration_installed: integrationInstalled, bot_permissions_changed: botPermissionsChanged };
+  const merged1 = Object.assign(integrationStatus);
+  flag = undefined;
   if (integrationStatus != null) {
     flag = integrationStatus.owner_authorization_revoked;
   }
   if (flag == null) {
     flag = false;
   }
-  const obj4 = { owner_authorization_revoked: flag, test_app_authorization_missing: flag2, preview_ready: true, has_activity: hasActivity, integration_installed: integrationInstalled, bot_permissions_changed: botPermissionsChanged };
   flag2 = undefined;
   if (integrationStatus != null) {
     flag2 = integrationStatus.test_app_authorization_missing;
@@ -1666,53 +1671,9 @@ export function applyPublishedPreview(projectId, project) {
   if (flag2 == null) {
     flag2 = false;
   }
-  let preview_app_channels;
-  if (integrationStatus != null) {
-    preview_app_channels = integrationStatus.preview_app_channels;
-  }
-  if (null != preview_app_channels) {
-    obj6 = { preview_app_channels: integrationStatus.preview_app_channels };
-    const obj5 = { preview_app_channels: integrationStatus.preview_app_channels };
-  } else {
-    obj6 = {};
-  }
-  const merged1 = Object.assign(obj6);
-  let prop;
-  if (integrationStatus != null) {
-    prop = integrationStatus.approvable_bot_permissions;
-  }
-  if (null != prop) {
-    obj8 = { approvable_bot_permissions: integrationStatus.approvable_bot_permissions };
-    const obj7 = { approvable_bot_permissions: integrationStatus.approvable_bot_permissions };
-  } else {
-    obj8 = {};
-  }
-  const merged2 = Object.assign(obj8);
-  let prop1;
-  if (integrationStatus != null) {
-    prop1 = integrationStatus.pending_bot_permissions;
-  }
-  if (null != prop1) {
-    obj10 = { pending_bot_permissions: integrationStatus.pending_bot_permissions };
-    const obj9 = { pending_bot_permissions: integrationStatus.pending_bot_permissions };
-  } else {
-    obj10 = {};
-  }
-  const merged3 = Object.assign(obj10);
-  let prop2;
-  if (integrationStatus != null) {
-    prop2 = integrationStatus.approved_bot_permissions;
-  }
-  if (null != prop2) {
-    obj12 = { approved_bot_permissions: integrationStatus.approved_bot_permissions };
-    const obj11 = { approved_bot_permissions: integrationStatus.approved_bot_permissions };
-  } else {
-    obj12 = {};
-  }
-  const merged4 = Object.assign(obj12);
-  const obj13 = { type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE", projectId, integrationStatus: obj4, staleBotPermissions: true };
+  const obj5 = { type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE", projectId, integrationStatus: obj4, staleBotPermissions: true };
   const tmp2Result = DispatcherDefault;
-  tmp2Result.dispatch(obj13);
+  tmp2Result.dispatch(obj5);
 }
 export { listMyProjects };
 export function listGuildProjects() {

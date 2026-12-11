@@ -1,370 +1,412 @@
 // Module ID: 15993
 // Function ID: 15994
-// Dependencies: [15980, 15979, 15965, 15982]
+// Dependencies: [41, 42, 15994, 15995, 15996, 15997, 15998]
 
 // Module 15993
-import _mod15965 from "module_15965" /* 15965 */;
-import _mod15979 from "module_15979" /* 15979 */;
-import _mod15980 from "module_15980" /* 15980 */;
-import _mod15982 from "module_15982" /* 15982 */;
+import _createClass from "_createClass" /* 42 */;
+import _mod15994 from "module_15994" /* 15994 */;
+import _mod15995 from "module_15995" /* 15995 */;
+import _mod15996 from "module_15996" /* 15996 */;
+import _mod15998 from "module_15998" /* 15998 */;
+import _classCallCheck from "_classCallCheck" /* 41 */;
 
-let set;
-
-let tmp = new _mod15979(">=0.0.0-0");
-const items = [tmp];
-let tmp2 = new _mod15979(">=0.0.0");
-const items1 = [tmp2];
-function simpleSubset(arg0, item10015, includePrerelease) {
-  let tmp;
-  let tmp2;
-  let tmp3;
-  let tmp4;
-  if (arg0 === item10015) {
-    return true;
-  } else {
-    let tmp9 = arg0;
-    if (1 === arg0.length) {
-      tmp9 = arg0;
-      const tmp6 = require;
-      if (arg0[0].semver === _mod15979.ANY) {
-        if (1 === item10015.length) {
-          if (item10015[0].semver === tmp6(15979).ANY) {
-            return true;
-          }
-        }
-        tmp9 = includePrerelease.includePrerelease ? items : items1;
-      }
-    }
-    let tmp12 = item10015;
-    if (1 === item10015.length) {
-      tmp12 = item10015;
-      if (item10015[0].semver === _mod15979.ANY) {
-        if (includePrerelease.includePrerelease) {
-          return true;
-        } else {
-          tmp12 = items1;
-        }
-      }
-    }
-    const _Set = Set;
+class SemVer {
+  constructor(loose, arg1) {
+    let version;
     const self = this;
-    const self2 = this;
-    set = new Set();
-    const iter = tmp9[Symbol.iterator]();
-    const nextResult = iter.next();
-    const tmp18 = set;
-    while (iter !== undefined) {
-      let tmp23 = nextResult;
-      if (">" !== nextResult.operator) {
-        if (">=" !== tmp23.operator) {
-          if ("<" !== tmp23.operator) {
-            if ("<=" !== tmp23.operator) {
-              let addResult = set.add(tmp23.semver);
-            }
-          }
-          tmp2 = lowerLT(tmp2, tmp23, includePrerelease);
+    _classCallCheck(this, SemVer);
+    const tmp4 = _mod15994(arg1);
+    if (loose instanceof SemVer) {
+      if (loose.loose === tmp4.loose) {
+        if (loose.includePrerelease === tmp4.includePrerelease) {
+          return loose;
         }
-        continue;
       }
-      tmp = higherGT(tmp, tmp23, includePrerelease);
-    }
-    if (set.size > 1) {
-      return null;
+      version = loose.version;
     } else {
-      let tmp36;
-      if (tmp) {
-        if (tmp2) {
-          const tmp43 = _mod15965(tmp.semver, tmp2.semver, includePrerelease);
-          if (tmp43 > 0) {
-            return null;
-          } else {
-            tmp36 = tmp43;
-            if (0 === tmp43) {
-              if (">=" === tmp.operator) {
-                tmp36 = tmp43;
-              }
-              return null;
-            }
-          }
-        }
+      version = loose;
+      if (typeof loose !== "string") {
+        const _TypeError6 = TypeError;
+        const _HermesInternal3 = HermesInternal;
+        const self12 = this;
+        const self13 = this;
+        const typeError = new TypeError("Invalid version. Must be a string. Got type \"" + typeof loose + "\".");
+        throw typeError;
       }
-      const iter2 = tmp18[Symbol.iterator]();
-      const nextResult1 = iter2.next();
-      if (iter2 === undefined) {
-        includePrerelease = !tmp2;
-        if (tmp2) {
-          includePrerelease = includePrerelease.includePrerelease;
-        }
-        if (!includePrerelease) {
-          includePrerelease = !tmp2.semver.prerelease.length;
-        }
-        const semver = !includePrerelease && tmp2.semver;
-        let flag3 = semver;
-        let includePrerelease2 = !tmp;
-        if (tmp) {
-          includePrerelease2 = includePrerelease.includePrerelease;
-        }
-        if (!includePrerelease2) {
-          includePrerelease2 = !tmp.semver.prerelease.length;
-        }
-        const semver2 = !includePrerelease2 && tmp.semver;
-        let flag4 = semver2;
-        const tmp86 = flag3 && 1 === flag3.prerelease.length && "<" === tmp2.operator && 0 === flag3.prerelease[0];
-        if (tmp86) {
-          flag3 = false;
-        }
-        const iter3 = tmp12[Symbol.iterator]();
-        const nextResult2 = iter3.next();
-        while (iter3 !== undefined) {
-          let tmp94 = nextResult2;
-          let tmp95 = tmp4;
-          if (!tmp95) {
-            tmp95 = ">" === tmp94.operator;
-          }
-          if (!tmp95) {
-            tmp95 = ">=" === tmp94.operator;
-          }
-          tmp4 = tmp95;
-          let tmp98 = tmp3;
-          if (!tmp98) {
-            tmp98 = "<" === tmp94.operator;
-          }
-          if (!tmp98) {
-            tmp98 = "<=" === tmp94.operator;
-          }
-          tmp3 = tmp98;
-          let tmp101 = tmp;
-          if (tmp101) {
-            let length = flag4;
-            if (length) {
-              length = tmp94.semver.prerelease;
-            }
-            if (length) {
-              length = tmp94.semver.prerelease.length;
-            }
-            if (length) {
-              length = tmp94.semver.major === flag4.major;
-            }
-            if (length) {
-              length = tmp94.semver.minor === flag4.minor;
-            }
-            if (length) {
-              length = tmp94.semver.patch === flag4.patch;
-            }
-            if (length) {
-              flag4 = false;
-            }
-            if (">" !== tmp94.operator) {
-              if (">=" !== tmp94.operator) {
-                if (">=" === tmp.operator) {
-                  let _String4 = String;
-                  let tmp117 = _mod15982;
-                  if (!tmp117(tmp.semver, String(tmp94), includePrerelease)) {
-                    iter3.return();
-                    return false;
+    }
+    if (version.length > _mod15995.MAX_LENGTH) {
+      const _TypeError5 = TypeError;
+      const _HermesInternal2 = HermesInternal;
+      const self10 = this;
+      const self11 = this;
+      const typeError1 = new TypeError("version is longer than " + tmp2(15995).MAX_LENGTH + " characters");
+      throw typeError1;
+    } else {
+      let tmp5;
+      _mod15996("SemVer", version, tmp4);
+      self.options = tmp4;
+      self.loose = tmp4.loose;
+      self.includePrerelease = tmp4.includePrerelease;
+      const match = version.trim().match;
+      loose = tmp4.loose;
+      version.trim();
+      const safeRe = tmp2(15997).safeRe;
+      const t = tmp2(15997).t;
+      if (loose) {
+        tmp5 = safeRe[t.LOOSE];
+      } else {
+        tmp5 = safeRe[t.FULL];
+      }
+      const match1 = match(tmp5);
+      if (match1) {
+        self.raw = version;
+        self.major = +match1[1];
+        self.minor = +match1[2];
+        self.patch = +match1[3];
+        if (self.major <= _mod15995.MAX_SAFE_INTEGER) {
+          if (self.major >= 0) {
+            if (self.minor <= _mod15995.MAX_SAFE_INTEGER) {
+              if (self.minor >= 0) {
+                if (self.patch <= _mod15995.MAX_SAFE_INTEGER) {
+                  if (self.patch >= 0) {
+                    let parts1;
+                    if (match1[4]) {
+                      const str2 = match1[4];
+                      const parts = str2.split(".");
+                      self.prerelease = parts.map((item) => {
+                        const obj = /^[0-9]+$/;
+                        if (obj.test(item)) {
+                          if (0 <= +item) {
+                            if (+item < SemVer(closure_1_1[3]).MAX_SAFE_INTEGER) {
+                              return +item;
+                            }
+                          }
+                        }
+                        return item;
+                      });
+                    } else {
+                      self.prerelease = [];
+                    }
+                    if (match1[5]) {
+                      const str4 = match1[5];
+                      parts1 = str4.split(".");
+                    } else {
+                      parts1 = [];
+                    }
+                    self.build = parts1;
+                    self.format();
                   }
                 }
+                const _TypeError2 = TypeError;
+                const self4 = this;
+                const self5 = this;
+                const typeError2 = new TypeError("Invalid patch version");
+                throw typeError2;
               }
             }
-            let tmp124 = higherGT(tmp, tmp94, includePrerelease);
-            if (tmp124 === tmp94) {
-              if (tmp125 !== tmp) {
-                iter3.return();
-                return false;
-              }
-            }
+            const _TypeError3 = TypeError;
+            const self6 = this;
+            const self7 = this;
+            const typeError3 = new TypeError("Invalid minor version");
+            throw typeError3;
           }
-          let tmp128 = tmp2;
-          if (tmp128) {
-            let length2 = flag3;
-            if (length2) {
-              length2 = tmp94.semver.prerelease;
-            }
-            if (length2) {
-              length2 = tmp94.semver.prerelease.length;
-            }
-            if (length2) {
-              length2 = tmp94.semver.major === flag3.major;
-            }
-            if (length2) {
-              length2 = tmp94.semver.minor === flag3.minor;
-            }
-            if (length2) {
-              length2 = tmp94.semver.patch === flag3.patch;
-            }
-            if (length2) {
-              flag3 = false;
-            }
-            if ("<" !== tmp94.operator) {
-              if ("<=" !== tmp94.operator) {
-                if ("<=" === tmp2.operator) {
-                  let _String5 = String;
-                  let tmp144 = _mod15982;
-                  if (!tmp144(tmp2.semver, String(tmp94), includePrerelease)) {
-                    iter3.return();
-                    return false;
-                  }
-                }
-              }
-            }
-            let tmp151 = lowerLT(tmp2, tmp94, includePrerelease);
-            if (tmp151 === tmp94) {
-              if (tmp152 !== tmp2) {
-                iter3.return();
-                return false;
-              }
-            }
-          }
-          if (!tmp94.operator) {
-            let tmp156 = tmp2;
-            if (tmp156) {
-              if (0 !== tmp36) {
-                iter3.return();
-                return false;
-              }
-            }
-          }
-          continue;
         }
-        let tmp163 = !(tmp && tmp3 && !tmp2 && 0 !== tmp36);
-        const tmp161 = tmp && tmp3 && !tmp2 && 0 !== tmp36;
-        if (tmp163) {
-          if (tmp2) {
-            tmp2 = tmp4;
-          }
-          if (tmp2) {
-            tmp2 = !tmp;
-          }
-          if (tmp2) {
-            tmp2 = 0 !== tmp36;
-          }
-          let tmp164 = !tmp2;
-          if (tmp164) {
-            tmp164 = !flag4 && !flag3;
-          }
-          tmp163 = tmp164;
-        }
-        return tmp163;
+        const _TypeError4 = TypeError;
+        const self8 = this;
+        const self9 = this;
+        const typeError4 = new TypeError("Invalid major version");
+        throw typeError4;
       } else {
-        const tmp49 = tmp;
-        if (tmp49) {
-          const _String = String;
-          const tmp54 = _mod15982;
-          if (!tmp54(nextResult1, String(tmp), includePrerelease)) {
-            iter2.return();
-            return null;
-          }
-        }
-        const tmp59 = tmp2;
-        if (tmp59) {
-          const _String2 = String;
-          const tmp64 = _mod15982;
-          if (!tmp64(nextResult1, String(tmp2), includePrerelease)) {
-            iter2.return();
-            return null;
-          }
-        }
-        for (const item10133 of tmp12) {
-          let _String3 = String;
-          let tmp75 = _mod15982;
-          if (tmp75(tmp48, String(item10133), includePrerelease)) {
-            continue;
-          } else {
-            obj2.return();
-            iter2.return();
-            let flag = false;
-            return false;
-          }
-        }
-        iter2.return();
-        return true;
+        const _TypeError = TypeError;
+        const _HermesInternal = HermesInternal;
+        const self2 = this;
+        const self3 = this;
+        const typeError5 = new TypeError("Invalid Version: " + version);
+        throw typeError5;
       }
     }
   }
 }
-function higherGT(semver, semver2, includePrerelease) {
-  if (semver) {
-    const tmp4 = _mod15965(semver.semver, semver2.semver, includePrerelease);
-    let tmp5 = semver;
-    if (tmp4 <= 0) {
-      let tmp6;
-      if (tmp4 < 0) {
-        tmp6 = semver2;
-      } else {
-        tmp6 = semver;
-        if (">" === semver2.operator) {
-          tmp6 = semver;
-        }
-      }
-      tmp5 = tmp6;
-    }
-    return tmp5;
-  } else {
-    return semver2;
-  }
-}
-function lowerLT(semver, semver2, includePrerelease) {
-  if (semver) {
-    const tmp4 = _mod15965(semver.semver, semver2.semver, includePrerelease);
-    let tmp5 = semver;
-    if (tmp4 >= 0) {
-      let tmp6;
-      if (tmp4 > 0) {
-        tmp6 = semver2;
-      } else {
-        tmp6 = semver;
-        if ("<" === semver2.operator) {
-          tmp6 = semver;
-        }
-      }
-      tmp5 = tmp6;
-    }
-    return tmp5;
-  } else {
-    return semver2;
-  }
-}
-
-export default function(arg0, arg1, includePrerelease) {
-  let obj = includePrerelease;
-  if (includePrerelease === undefined) {
-    obj = {};
-  }
-  if (arg0 === arg1) {
-    return true;
-  } else {
+const entry = {
+  key: "format",
+  value: function format() {
+    let prerelease;
+    let version;
     const self = this;
-    const self2 = this;
-    const self3 = this;
-    const self4 = this;
-    const tmp20 = new _mod15980(arg0, obj);
-    let flag = false;
-    const tmp23 = new _mod15980(arg1, obj);
-    const iter = tmp20.set[Symbol.iterator]();
-    const nextResult = iter.next();
-    label0:
-    while (iter !== undefined) {
-      set = tmp23.set;
-      for (const item10015 of set) {
-        let tmp9 = simpleSubset(tmp4, item10015, obj);
-        let tmp10 = flag;
-        if (!tmp10) {
-          tmp10 = null !== tmp9;
-        }
-        flag = tmp10;
-        let tmp12 = tmp9;
-        if (tmp12) {
-          obj2.return();
-          continue label0;
-        }
-        continue;
-      }
-      let tmp14 = flag;
-      if (tmp14) {
-        iter.return();
-        return false;
-      }
+    this.version = "" + this.major + "." + this.minor + "." + this.patch;
+    if (this.prerelease.length) {
+      ({ prerelease, version } = self);
+      const _HermesInternal = HermesInternal;
+      self.version = version + "-" + prerelease.join(".");
     }
-    return true;
+    return self.version;
   }
 };
+let items = [
+  entry,
+  {
+    key: "toString",
+    value: function toString() {
+      return this.version;
+    }
+  },
+  {
+    key: "compare",
+    value: function compare(tmp2Result) {
+      const self = this;
+      _mod15996("SemVer.compare", this.version, this.options, tmp2Result);
+      const tmp2 = SemVer;
+      if (!(tmp2Result instanceof SemVer)) {
+        if (typeof tmp2Result === "string") {
+          if (tmp2Result === self.version) {
+            return 0;
+          }
+        }
+        tmp2Result = tmp2(tmp2Result, self.options);
+      }
+      let num2 = 0;
+      if (tmp2Result.version !== self.version) {
+        num2 = self.compareMain(tmp2Result) || self.comparePre(tmp2Result);
+        self.compareMain(tmp2Result) || self.comparePre(tmp2Result);
+      }
+      return num2;
+    }
+  },
+  {
+    key: "compareMain",
+    value: function compareMain(tmp2Result) {
+      const self = this;
+      let tmpResult = tmp2Result;
+      const tmp = SemVer;
+      if (!(tmp2Result instanceof SemVer)) {
+        tmpResult = tmp(tmp2Result, self.options);
+      }
+      const obj = _mod15998;
+      let compareIdentifiersResult = obj.compareIdentifiers(self.major, tmpResult.major);
+      if (!compareIdentifiersResult) {
+        const tmp3Result = _mod15998;
+        compareIdentifiersResult = tmp3Result.compareIdentifiers(self.minor, tmpResult.minor);
+      }
+      if (!compareIdentifiersResult) {
+        const tmp3Result2 = _mod15998;
+        compareIdentifiersResult = tmp3Result2.compareIdentifiers(self.patch, tmpResult.patch);
+      }
+      return compareIdentifiersResult;
+    }
+  },
+  {
+    key: "comparePre",
+    value: function comparePre(tmp2Result) {
+      const self = this;
+      let tmpResult = tmp2Result;
+      const tmp = SemVer;
+      if (!(tmp2Result instanceof SemVer)) {
+        tmpResult = tmp(tmp2Result, self.options);
+      }
+      if (self.prerelease.length) {
+        if (!tmpResult.prerelease.length) {
+          return -1;
+        }
+      }
+      if (!self.prerelease.length) {
+        if (tmpResult.prerelease.length) {
+          return 1;
+        }
+      }
+      let num3 = 0;
+      if (!self.prerelease.length) {
+        num3 = 0;
+        if (!tmpResult.prerelease.length) {
+          return 0;
+        }
+      }
+      while (true) {
+        let tmp3 = self.prerelease[num3];
+        let tmp4 = tmpResult.prerelease[num3];
+        let tmp5 = require;
+        let str = "prerelease compare";
+        let tmp10 = _mod15996("prerelease compare", num3, tmp3, tmp4);
+        let tmp11 = undefined === tmp3;
+        if (tmp11) {
+          if (undefined === tmp4) {
+            break;
+          }
+        }
+        if (undefined === tmp4) {
+          return 1;
+        } else if (tmp11) {
+          return -1;
+        } else if (tmp3 !== tmp4) {
+          let tmp5Result = tmp5(15998);
+          return tmp5Result.compareIdentifiers(tmp3, tmp4);
+        } else {
+          num3 = num3 + 1;
+        }
+      }
+      return 0;
+    }
+  },
+  {
+    key: "compareBuild",
+    value: function compareBuild(arg0) {
+      const self = this;
+      let tmpResult = arg0;
+      const tmp = SemVer;
+      if (!(arg0 instanceof SemVer)) {
+        tmpResult = tmp(arg0, self.options);
+      }
+      let num = 0;
+      while (true) {
+        let tmp3 = self.build[num];
+        let tmp4 = tmpResult.build[num];
+        let tmp5 = require;
+        let str = "build compare";
+        let tmp10 = _mod15996("build compare", num, tmp3, tmp4);
+        let tmp11 = undefined === tmp3;
+        if (tmp11) {
+          if (undefined === tmp4) {
+            break;
+          }
+        }
+        if (undefined === tmp4) {
+          return 1;
+        } else if (tmp11) {
+          return -1;
+        } else if (tmp3 !== tmp4) {
+          let tmp5Result = tmp5(15998);
+          return tmp5Result.compareIdentifiers(tmp3, tmp4);
+        } else {
+          num = num + 1;
+        }
+      }
+      return 0;
+    }
+  },
+  {
+    key: "inc",
+    value: function inc(pre, major2, arg2) {
+      const self = this;
+      if ("premajor" === pre) {
+        self.prerelease.length = 0;
+        self.patch = 0;
+        self.minor = 0;
+        self.major = self.major + 1;
+        self.inc("pre", major2, arg2);
+      } else if ("preminor" === pre) {
+        self.prerelease.length = 0;
+        self.patch = 0;
+        self.minor = self.minor + 1;
+        self.inc("pre", major2, arg2);
+      } else if ("prepatch" === pre) {
+        self.prerelease.length = 0;
+        self.inc("patch", major2, arg2);
+        self.inc("pre", major2, arg2);
+      } else if ("prerelease" === pre) {
+        if (0 === self.prerelease.length) {
+          self.inc("patch", major2, arg2);
+        }
+        self.inc("pre", major2, arg2);
+      } else if ("major" === pre) {
+        const tmp16 = 0 === self.minor && 0 === self.patch && 0 !== self.prerelease.length;
+        if (!tmp16) {
+          self.major = self.major + 1;
+        }
+        self.minor = 0;
+        self.patch = 0;
+        self.prerelease = [];
+      } else if ("minor" === pre) {
+        const tmp15 = 0 === self.patch && 0 !== self.prerelease.length;
+        if (!tmp15) {
+          self.minor = self.minor + 1;
+        }
+        self.patch = 0;
+        self.prerelease = [];
+      } else if ("patch" === pre) {
+        if (0 === self.prerelease.length) {
+          self.patch = self.patch + 1;
+        }
+        self.prerelease = [];
+      } else if ("pre" === pre) {
+        const _Number = Number;
+        let num2 = 0;
+        if (Number(arg2)) {
+          num2 = 1;
+        }
+        if (!major2) {
+          if (false === arg2) {
+            const _Error2 = Error;
+            const self4 = this;
+            const self5 = this;
+            const error = new Error("invalid increment argument: identifier is empty");
+            throw error;
+          }
+        }
+        if (0 === self.prerelease.length) {
+          const items = [num2];
+          self.prerelease = items;
+        } else {
+          let diff = self.prerelease.length - 1;
+          let tmp9 = diff;
+          if (diff >= 0) {
+            do {
+              let num3 = diff;
+              if (typeof self.prerelease[diff] === "number") {
+                let prerelease2 = self.prerelease;
+                prerelease2[diff] = prerelease2[diff] + 1;
+                num3 = -2;
+              }
+              diff = num3 - 1;
+              tmp9 = diff;
+            } while (diff >= 0);
+          }
+          if (-1 === tmp9) {
+            const prerelease = self.prerelease;
+            if (major2 === prerelease.join(".")) {
+              if (false === arg2) {
+                const _Error3 = Error;
+                const self6 = this;
+                const self7 = this;
+                const error1 = new Error("invalid increment argument: identifier already exists");
+                throw error1;
+              }
+            }
+            const prerelease1 = self.prerelease;
+            prerelease1.push(num2);
+          }
+        }
+        if (major2) {
+          let items1 = [major2, num2];
+          if (false === arg2) {
+            const items2 = [major2];
+            items1 = items2;
+          }
+          const obj = _mod15998;
+          if (0 === obj.compareIdentifiers(self.prerelease[0], major2)) {
+            const _isNaN = isNaN;
+            if (isNaN(self.prerelease[1])) {
+              self.prerelease = items1;
+            }
+          } else {
+            self.prerelease = items1;
+          }
+        }
+      } else {
+        const _Error = Error;
+        const _HermesInternal = HermesInternal;
+        const self2 = this;
+        const self3 = this;
+        const error2 = new Error("invalid increment argument: " + pre);
+        throw error2;
+      }
+      self.raw = self.format();
+      if (self.build.length) {
+        const build = self.build;
+        const _HermesInternal2 = HermesInternal;
+        self.raw = self.raw + "+" + build.join(".");
+      }
+      return self;
+    }
+  }
+];
+
+export default _createClass(SemVer, items);

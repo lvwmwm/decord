@@ -1,15 +1,15 @@
-// Module ID: 11142
-// Function ID: 11143
+// Module ID: 11180
+// Function ID: 11181
 // Name: GIFPickerSearchSuggestions
-// Dependencies: [19, 17, 11132, 21, 5204, 575, 504, 5725, 1113, 5739, 2]
+// Dependencies: [19, 17, 11170, 21, 5238, 575, 504, 5759, 1113, 5773, 2]
 
-// Module 11142 (GIFPickerSearchSuggestions)
+// Module 11180 (GIFPickerSearchSuggestions)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
-import GIFPickerViewStore from "GIFPickerViewStore" /* 11132 */;
+import GIFPickerViewStore from "GIFPickerViewStore" /* 11170 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -39,7 +39,7 @@ const memoResult = react.memo(function GIFPickerSearchSuggestions(onClickSuggest
   if (0 !== stateFromStoresArray.length) {
     const obj2 = { style: tmp.footerSuggestionsContainer, children: items1 };
     const obj3 = { style: tmp.footerSuggestionsTitle, variant: "body-md/medium", color: "text-default", children: intl.string(onClickSuggestion(1113).t["3JGJo2"]) };
-    const Text = tmp2(5725).Text;
+    const Text = tmp2(5759).Text;
     intl = tmp2(1113).intl;
     items1 = [closure_5(Text, obj3), ];
     const obj4 = {

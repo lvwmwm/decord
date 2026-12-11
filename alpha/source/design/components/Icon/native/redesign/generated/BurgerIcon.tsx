@@ -1,14 +1,14 @@
-// Module ID: 17696
-// Function ID: 17697
+// Module ID: 17741
+// Function ID: 17742
 // Name: BurgerIcon
-// Dependencies: [19, 21, 575, 5920, 17697, 2]
+// Dependencies: [19, 21, 575, 5954, 17742, 2]
 // Exports: BurgerIcon
 
-// Module 17696 (BurgerIcon)
+// Module 17741 (BurgerIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5920 */;
-import AssetRegistry from "AssetRegistry" /* 17697 */;
+import BaseIconImage2 from "BaseIconImage" /* 5954 */;
+import AssetRegistry from "AssetRegistry" /* 17742 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

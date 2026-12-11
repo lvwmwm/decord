@@ -1,15 +1,15 @@
-// Module ID: 7370
-// Function ID: 7371
+// Module ID: 7404
+// Function ID: 7405
 // Name: NavScrim
-// Dependencies: [19, 17, 21, 5204, 575, 7313, 2]
+// Dependencies: [19, 17, 21, 5238, 575, 7347, 2]
 
-// Module 7370 (NavScrim)
+// Module 7404 (NavScrim)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7313 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7347 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;

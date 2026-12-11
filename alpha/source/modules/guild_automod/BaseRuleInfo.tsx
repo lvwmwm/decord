@@ -1,13 +1,13 @@
-// Module ID: 20479
-// Function ID: 20480
+// Module ID: 20527
+// Function ID: 20528
 // Name: BaseRuleInfo
-// Dependencies: [12481, 20467, 20466, 1113, 2]
+// Dependencies: [12524, 20515, 20514, 1113, 2]
 // Exports: getBaseRuleInfo
 
-// Module 20479 (BaseRuleInfo)
-import Constants from "Constants" /* 12481 */;
-import AutomodRuleUtils from "AutomodRuleUtils" /* 20466 */;
-import AutomodTriggerConfigs from "AutomodTriggerConfigs" /* 20467 */;
+// Module 20527 (BaseRuleInfo)
+import Constants from "Constants" /* 12524 */;
+import AutomodRuleUtils from "AutomodRuleUtils" /* 20514 */;
+import AutomodTriggerConfigs from "AutomodTriggerConfigs" /* 20515 */;
 import size from "module_2" /* 2 */;
 
 const AutomodTriggerType = Constants.AutomodTriggerType;

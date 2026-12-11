@@ -1,10 +1,10 @@
-// Module ID: 11858
-// Function ID: 11859
+// Module ID: 11901
+// Function ID: 11902
 // Name: conjureProjectLinkExpansion
 // Dependencies: [109, 560, 2]
 // Exports: isConjureProjectLinkDescriptionExpanded, toggleConjureProjectLinkDescription
 
-// Module 11858 (conjureProjectLinkExpansion)
+// Module 11901 (conjureProjectLinkExpansion)
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;

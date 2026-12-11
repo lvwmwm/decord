@@ -1,9 +1,9 @@
-// Module ID: 7793
-// Function ID: 7794
+// Module ID: 7827
+// Function ID: 7828
 // Name: EmbeddedAppCSPStore
 // Dependencies: [504, 572, 2]
 
-// Module 7793 (EmbeddedAppCSPStore)
+// Module 7827 (EmbeddedAppCSPStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

@@ -1,21 +1,21 @@
-// Module ID: 15179
-// Function ID: 15180
+// Module ID: 15223
+// Function ID: 15224
 // Name: GuildBoostingMarketingFaq
-// Dependencies: [32, 19, 17, 1071, 21, 5204, 15147, 575, 1113, 2195, 5725, 6826, 1188, 15180, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5238, 15191, 575, 1113, 2195, 5759, 6860, 1188, 15224, 2]
 // Exports: default
 
-// Module 15179 (GuildBoostingMarketingFaq)
+// Module 15223 (GuildBoostingMarketingFaq)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import GuildBoostingMarketingPersistentCta from "GuildBoostingMarketingPersistentCta" /* 15147 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15180 */;
+import GuildBoostingMarketingPersistentCta from "GuildBoostingMarketingPersistentCta" /* 15191 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15224 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

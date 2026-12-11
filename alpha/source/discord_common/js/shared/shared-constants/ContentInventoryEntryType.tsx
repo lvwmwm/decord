@@ -1,9 +1,9 @@
-// Module ID: 8649
-// Function ID: 8650
+// Module ID: 8685
+// Function ID: 8686
 // Name: ContentInventoryEntryType
 // Dependencies: [2]
 
-// Module 8649 (ContentInventoryEntryType)
+// Module 8685 (ContentInventoryEntryType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ContentInventoryEntryType.tsx");

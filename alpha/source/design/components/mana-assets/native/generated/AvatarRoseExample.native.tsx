@@ -1,26 +1,26 @@
-// Module ID: 20757
-// Function ID: 20758
+// Module ID: 20805
+// Function ID: 20806
 // Name: AvatarRoseExample
-// Dependencies: [19, 21, 20758, 20759, 20760, 6917, 5921, 2]
+// Dependencies: [19, 21, 20806, 20807, 20808, 6951, 5955, 2]
 // Exports: AvatarRoseExample
 
-// Module 20757 (AvatarRoseExample)
+// Module 20805 (AvatarRoseExample)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 6917 */;
-import _modDef20758 from "module_20758" /* 20758 */;
-import _modDef20759 from "module_20759" /* 20759 */;
-import _modDef20760 from "module_20760" /* 20760 */;
+import react_native from "react-native" /* 6951 */;
+import _modDef20806 from "module_20806" /* 20806 */;
+import _modDef20807 from "module_20807" /* 20807 */;
+import _modDef20808 from "module_20808" /* 20808 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef20758 };
+let obj2 = { uri: _modDef20806 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef20759 };
+let obj3 = { uri: _modDef20807 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef20760 };
-({ uri: _modDef20760 });
+obj[3] = { uri: _modDef20808 };
+({ uri: _modDef20808 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/AvatarRoseExample.native.tsx");
 

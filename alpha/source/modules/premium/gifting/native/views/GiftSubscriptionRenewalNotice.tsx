@@ -1,14 +1,14 @@
-// Module ID: 11799
-// Function ID: 11800
+// Module ID: 11837
+// Function ID: 11838
 // Name: GiftSubscriptionRenewalNotice
-// Dependencies: [19, 1391, 21, 1113, 2941, 5725, 2]
+// Dependencies: [19, 1391, 21, 1113, 2943, 5759, 2]
 // Exports: GiftSubscriptionRenewalNotice
 
-// Module 11799 (GiftSubscriptionRenewalNotice)
+// Module 11837 (GiftSubscriptionRenewalNotice)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import _modDef2941 from "module_2941" /* 2941 */;
+import _modDef2943 from "module_2943" /* 2943 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -25,11 +25,11 @@ export function GiftSubscriptionRenewalNotice(renews) {
     const string = intl.string;
     const tmp8 = require;
     if (tmp === SubscriptionIntervalTypes.MONTH) {
-      RdrnRc = _modDef2941.p3wUY4;
+      RdrnRc = _modDef2943.p3wUY4;
     } else {
-      RdrnRc = _modDef2941.RdrnRc;
+      RdrnRc = _modDef2943.RdrnRc;
     }
     string(RdrnRc);
-    return jsx(tmp8(5725).Text, { variant: "body-md/medium", style: tmp2, children: string(RdrnRc) });
+    return jsx(tmp8(5759).Text, { variant: "body-md/medium", style: tmp2, children: string(RdrnRc) });
   }
 }

@@ -1,19 +1,19 @@
-// Module ID: 15062
-// Function ID: 15063
+// Module ID: 15106
+// Function ID: 15107
 // Name: InAppReportsBottomButton
-// Dependencies: [19, 17, 1082, 21, 5204, 575, 1113, 3079, 5725, 5739, 1188, 2]
+// Dependencies: [19, 17, 1082, 21, 5238, 575, 1113, 3083, 5759, 5773, 1188, 2]
 // Exports: default
 
-// Module 15062 (InAppReportsBottomButton)
+// Module 15106 (InAppReportsBottomButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import intl6 from "intl" /* 1113 */;
-import _modDef3079 from "module_3079" /* 3079 */;
-import components_Button_Button from "components/Button/Button" /* 5739 */;
+import _modDef3083 from "module_3083" /* 3083 */;
+import components_Button_Button from "components/Button/Button" /* 5773 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -54,7 +54,7 @@ export default function InAppReportsBottomButton(button) {
       const intl2 = tmp15(1113).intl;
       const string = intl2.string;
       if (isModeratorReport) {
-        stringResult = string(_modDef3079.ZUyreS);
+        stringResult = string(_modDef3083.ZUyreS);
       } else {
         const stringResult1 = string(intl6.t["G+vU89"]);
         const intl3 = tmp15(1113).intl;
@@ -77,7 +77,7 @@ export default function InAppReportsBottomButton(button) {
     const intl4 = tmp15(1113).intl;
     const string2 = intl4.string;
     if (isModeratorReport) {
-      string2Result = string2(_modDef3079.psKFdJ);
+      string2Result = string2(_modDef3083.psKFdJ);
     } else {
       string2Result = string2(tmp15(1113).t.h6D8Vy);
     }
@@ -88,7 +88,7 @@ export default function InAppReportsBottomButton(button) {
     const obj3 = { style: tmp.paddingHorizontal, children: items1 };
     if (null != tmp3) {
       const obj4 = { style: tmp.descriptionText, variant: "body-xs/medium", color: "text-default", children: tmp3 };
-      tmp12Result = tmp12(tmp15(5725).Text, obj4);
+      tmp12Result = tmp12(tmp15(5759).Text, obj4);
     }
     items1 = [tmp12Result, , ];
     const obj5 = {

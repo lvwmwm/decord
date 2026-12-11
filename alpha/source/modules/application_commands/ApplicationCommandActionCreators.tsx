@@ -1,20 +1,20 @@
-// Module ID: 8259
-// Function ID: 8260
+// Module ID: 8295
+// Function ID: 8296
 // Name: ApplicationCommandActionCreators
-// Dependencies: [502, 8260, 1071, 38, 8269, 572, 1287, 8267, 11, 6140, 2]
+// Dependencies: [502, 8296, 1071, 38, 8305, 572, 1287, 8303, 11, 6174, 2]
 // Exports: fetchCommand, fetchCommands, fetchCommandsForApplication, performAutocomplete, setActiveCommand, setAppLauncherActiveCommand, setMentionInputErrorLocations, setPreferredCommandId, updateApplicationGuildCommandPermissions, updateChannelState, updateOptionStates, updateOptionValidationStates, updateRegistry
 
-// Module 8259 (ApplicationCommandActionCreators)
+// Module 8295 (ApplicationCommandActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import InteractionTypes from "InteractionTypes" /* 6140 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8267 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8269 */;
+import InteractionTypes from "InteractionTypes" /* 6174 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8303 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8305 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8260 */;
+import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8296 */;
 import size from "module_2" /* 2 */;
 
 const Endpoints = Constants.Endpoints;

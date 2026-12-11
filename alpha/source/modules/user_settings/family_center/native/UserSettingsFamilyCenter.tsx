@@ -1,36 +1,36 @@
-// Module ID: 16846
-// Function ID: 16847
+// Module ID: 16889
+// Function ID: 16890
 // Name: UserSettingsFamilyCenter
-// Dependencies: [19, 17, 8300, 1389, 1071, 1096, 8301, 21, 5724, 1113, 2877, 5213, 575, 6934, 5725, 5739, 8302, 5204, 1506, 7627, 7654, 8299, 16847, 16848, 8363, 563, 16849, 8825, 9234, 16850, 16893, 1258, 5961, 5966, 5734, 16911, 5851, 5872, 572, 9235, 13576, 2]
+// Dependencies: [19, 17, 8336, 1389, 1071, 1096, 8337, 21, 5758, 1113, 2879, 5247, 575, 6968, 5759, 5773, 8338, 5238, 1506, 7661, 7688, 8335, 16890, 16891, 8399, 563, 16892, 8861, 9270, 16893, 16938, 1258, 5995, 6000, 5768, 16956, 5885, 5906, 572, 9271, 13616, 2]
 // Exports: default
 
-// Module 16846 (UserSettingsFamilyCenter)
+// Module 16889 (UserSettingsFamilyCenter)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AgeGateConstants from "AgeGateConstants" /* 1096 */;
 import intl3 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import _modDef2877 from "module_2877" /* 2877 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5213 */;
-import Stack_Stack from "Stack/Stack" /* 5724 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import components_Button_Button from "components/Button/Button" /* 5739 */;
-import AgeGateModalActionCreators from "AgeGateModalActionCreators" /* 5872 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5961 */;
-import MetricEvents from "MetricEvents" /* 5966 */;
-import CircleErrorIcon2 from "CircleErrorIcon" /* 6934 */;
-import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8302 */;
+import _modDef2879 from "module_2879" /* 2879 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5247 */;
+import Stack_Stack from "Stack/Stack" /* 5758 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import components_Button_Button from "components/Button/Button" /* 5773 */;
+import AgeGateModalActionCreators from "AgeGateModalActionCreators" /* 5906 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5995 */;
+import MetricEvents from "MetricEvents" /* 6000 */;
+import CircleErrorIcon2 from "CircleErrorIcon" /* 6968 */;
+import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8338 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8300 */;
-import UserStore_mod from "UserStore" /* 1389 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8301 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8336 */;
+import UserStore from "UserStore" /* 1389 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8337 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
-let closure_6, navigation;
+let navigation;
 
 let FamilyCenterSubPages;
 let c10;
@@ -52,7 +52,7 @@ function FamilyCenterLoadError() {
   let items2;
   const tmp = closure_18();
   const intl = intl3.intl;
-  const stringResult = intl.string(_modDef2877.nGX8Co);
+  const stringResult = intl.string(_modDef2879.nGX8Co);
   require = stringResult;
   items = [stringResult];
   const effect = react.useEffect(() => {
@@ -88,13 +88,15 @@ function FamilyCenter() {
   let intl2;
   let isLoading;
   let items1;
-  let items5;
+  let items6;
   let obj11;
   let obj13;
+  let obj9;
   let onLayout;
   let ref;
+  let setActiveIndex;
   let tmp16Result;
-  let tmp26;
+  let tmp28;
   let tmp = closure_18();
   let tmp2 = navigation;
   let obj = navigation(isLoading[18]);
@@ -107,16 +109,16 @@ function FamilyCenter() {
   const selectedTab = familyCenterInitialized(isLoading[23])().selectedTab;
   let obj3 = navigation(isLoading[24]);
   const selectedTeenId = obj3.useSelectedTeenId();
-  items = [closure_6];
+  items = [setActiveIndex];
   const obj4 = navigation(isLoading[25]);
   const stateFromStoresObject = obj4.useStateFromStoresObject(items, () => {
-    const obj = { familyCenterInitialized: closure_6.getIsInitialized(), isLoading: closure_6.isLoading(), hasLoadFailed: closure_6.hasInitialLoadFailed() };
+    const obj = { familyCenterInitialized: setActiveIndex.getIsInitialized(), isLoading: setActiveIndex.isLoading(), hasLoadFailed: setActiveIndex.hasInitialLoadFailed() };
     return obj;
   });
   familyCenterInitialized = stateFromStoresObject.familyCenterInitialized;
   isLoading = stateFromStoresObject.isLoading;
   const hasLoadFailed = stateFromStoresObject.hasLoadFailed;
-  const currentUser = UserStore.getCurrentUser();
+  const currentUser = obj9.getCurrentUser();
   react = tmp12;
   let tmp13 = familyCenterInitialized;
   const obj5 = familyCenterInitialized(isLoading[26]);
@@ -162,13 +164,21 @@ function FamilyCenter() {
   intl2 = tmp2(tmp3[9]).intl;
   items1[1] = obj8;
   const segmentedControlState = useSegmentedControlState(obj6);
-  const obj9 = { ageGroup: tmp8, numOfAcceptedRequests: acceptedRequestsCount, selectedTab, selectedTeenId };
-  closure_6 = react.useRef(obj9);
+  const index = items.indexOf(selectedTab);
+  setActiveIndex = segmentedControlState.setActiveIndex;
+  const items2 = [index, setActiveIndex];
   const effect = react.useEffect(() => {
-    closure_6.current = obj9;
-  });
-  const items2 = [familyCenterInitialized, null != tmp8];
+    if (index >= 0) {
+      setActiveIndex(tmp, false);
+    }
+  }, items2);
+  obj9 = { ageGroup: tmp8, numOfAcceptedRequests: acceptedRequestsCount, selectedTab, selectedTeenId };
+  ref = react.useRef(obj9);
   const effect1 = react.useEffect(() => {
+    ref.current = obj9;
+  });
+  const items3 = [familyCenterInitialized, null != tmp8];
+  const effect2 = react.useEffect(() => {
     let ageGroup;
     let numOfAcceptedRequests;
     let selectedTab;
@@ -177,7 +187,7 @@ function FamilyCenter() {
     if (tmp) {
       const tmp2 = closure_3;
       if (tmp2) {
-        ({ ageGroup, numOfAcceptedRequests, selectedTab, selectedTeenId } = closure_6.current);
+        ({ ageGroup, numOfAcceptedRequests, selectedTab, selectedTeenId } = ref.current);
         const obj2 = { is_considered_adult: "adult" === ageGroup, num_of_accepted_links: numOfAcceptedRequests, selected_teen_id: selectedTeenId, initial_page: unpackModuleId[selectedTab], source: constants.SETTINGS };
         const obj = AnalyticsUtilsDefault;
         obj.track(AnalyticEvents.FAMILY_CENTER_VIEWED, obj2);
@@ -187,7 +197,7 @@ function FamilyCenter() {
         increment(obj3);
       }
     }
-  }, items2);
+  }, items3);
   familyCenterInitialized(isLoading[34])(() => {
     const canRefetchResult = !isLoading && FamilyCenterStore.canRefetch();
     if (canRefetchResult) {
@@ -201,18 +211,18 @@ function FamilyCenter() {
     const obj = familyCenterInitialized(isLoading[16]);
     return obj.initialPageLoad({ showLoading: false });
   });
-  UserStore = react.useRef(false);
-  const items3 = [tmp13];
-  const effect2 = react.useEffect(() => {
-    const tmp = closure_4 && !ref.current;
+  const ref2 = react.useRef(false);
+  const items4 = [tmp13];
+  const effect3 = react.useEffect(() => {
+    const tmp = closure_4 && !ref2.current;
     if (tmp) {
-      ref.current = true;
+      ref2.current = true;
       const obj = AgeGateModalActionCreators;
       obj.openAgeGateModal(AgeGateSource.FAMILY_CENTER);
     }
-  }, items3);
-  const items4 = [navigation];
-  const effect3 = react.useEffect(() => {
+  }, items4);
+  const items5 = [navigation];
+  const effect4 = react.useEffect(() => {
     function handleGateClose(arg0) {
       if (ref.current) {
         tmp2.current = false;
@@ -227,17 +237,17 @@ function FamilyCenter() {
       const obj = DispatcherDefault;
       obj.unsubscribe("AGE_GATE_MODAL_CLOSE", handleGateClose);
     };
-  }, items4);
+  }, items5);
   let tmp16Result2 = null;
   if (!tmp13) {
-    const obj10 = { value: analyticsLocations, children: tmp26(closure_4, obj11) };
-    obj11 = { style: tmp.container, ref, onLayout, children: items5 };
+    const obj10 = { value: analyticsLocations, children: tmp28(closure_4, obj11) };
+    obj11 = { style: tmp.container, ref, onLayout, children: items6 };
     const obj12 = { style: tmp.segmentedControlContainer, children: closure_13(tmp2(isLoading[39]).SegmentedControl, obj13) };
     const AnalyticsLocationProvider = tmp2(tmp3[19]).AnalyticsLocationProvider;
     obj13 = { state: segmentedControlState };
-    items5 = [closure_13(closure_4, obj12), ];
+    items6 = [closure_13(closure_4, obj12), ];
     const obj14 = { style: tmp.container, children: tmp16Result };
-    tmp26 = closure_14;
+    tmp28 = closure_14;
     if (hasLoadFailed) {
       tmp16Result = tmp16(FamilyCenterLoadError, {});
     } else if (isLoading) {
@@ -246,14 +256,13 @@ function FamilyCenter() {
       const obj15 = { state: segmentedControlState };
       tmp16Result = tmp16(tmp2(tmp3[40]).SegmentedControlPages, obj15);
     }
-    items5[1] = closure_13(closure_4, obj14);
+    items6[1] = closure_13(closure_4, obj14);
     tmp16Result2 = tmp16(AnalyticsLocationProvider, obj10);
   }
   return tmp16Result2;
 }
 let react = react_mod;
 ({ View: closure_4, ActivityIndicator: hasOwnProperty } = react_native);
-let UserStore = UserStore_mod;
 const AnalyticEvents = Constants.AnalyticEvents;
 const AgeGateSource = AgeGateConstants.AgeGateSource;
 ({ FamilyCenterPageLocationAnalyticsIds: c10, FamilyCenterSubPageAnalyticsIds: unpackModuleId, FamilyCenterSubPages } = FamilyCenterConstants);

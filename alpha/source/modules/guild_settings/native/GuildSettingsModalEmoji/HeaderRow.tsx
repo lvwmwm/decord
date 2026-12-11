@@ -1,22 +1,22 @@
-// Module ID: 20541
-// Function ID: 20542
+// Module ID: 20589
+// Function ID: 20590
 // Name: HeaderRow
-// Dependencies: [5, 32, 19, 17, 20535, 1071, 1392, 21, 5204, 575, 9099, 11100, 1258, 1113, 1271, 6543, 5739, 5725, 504, 2]
+// Dependencies: [5, 32, 19, 17, 20583, 1071, 1392, 21, 5238, 575, 9135, 11138, 1258, 1113, 1271, 6577, 5773, 5759, 504, 2]
 // Exports: ConnectedHeaderRow
 
-// Module 20541 (HeaderRow)
+// Module 20589 (HeaderRow)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
-import Text_Text from "Text/Text" /* 5725 */;
+import Text_Text from "Text/Text" /* 5759 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GuildSettingsEmojiStore from "GuildSettingsEmojiStore" /* 20535 */;
+import GuildSettingsEmojiStore from "GuildSettingsEmojiStore" /* 20583 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let c8, closure_1, id, upload_id;
@@ -230,7 +230,7 @@ function HeaderRow(guild) {
   [c6, c7] = tmp6;
   let tmp7 = guild;
   let tmp8 = dependencyMap;
-  obj = guild(9099);
+  obj = guild(9135);
   let canCreateExpressions = obj.useManageResourcePermissions(guild).canCreateExpressions;
   let intl = guild(1113).intl;
   let obj2 = { id: "GUILD_SETTINGS_EMOJI_UPLOAD_REQUIREMENTS_" + 1, text: stringResult };
@@ -255,7 +255,7 @@ function HeaderRow(guild) {
   stringResult2 = intl4.string(guild(1113).t["8Vr5Qd"]);
   const tmp14 = closure_14;
   if (canCreateExpressions) {
-    const Button = tmp7(5739).Button;
+    const Button = tmp7(5773).Button;
     if (!tmp3) {
       tmp3 = isUploading;
     }
@@ -275,14 +275,14 @@ function HeaderRow(guild) {
   let tmp13Result = null != tmp5;
   if (tmp13Result) {
     let obj9 = { style: tmp.errorText, variant: "body-sm/medium", color: "text-feedback-critical", children: tmp5 };
-    tmp13Result = tmp13(tmp7(5725).Text, obj9);
+    tmp13Result = tmp13(tmp7(5759).Text, obj9);
   }
   let obj10 = { children: tmp15(tmp16, obj7) };
   items1[1] = tmp13Result;
   let obj11 = { style: tmp.uploadInstructionsContainer, children: items2 };
-  items2 = [tmp13(tmp7(5725).Text, { variant: "body-sm/medium", color: "text-muted", children: description }), , ];
+  items2 = [tmp13(tmp7(5759).Text, { variant: "body-sm/medium", color: "text-muted", children: description }), , ];
   const obj12 = { variant: "body-xs/semibold", color: "text-muted", style: tmp.uploadInstructionsHeading, children: str.toUpperCase() };
-  const Text = tmp7(5725).Text;
+  const Text = tmp7(5759).Text;
   const intl6 = tmp7(1113).intl;
   str = intl6.string(tmp7(1113).t.jrXfyw);
   items2[1] = tmp13(Text, obj12);

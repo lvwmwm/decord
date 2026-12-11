@@ -1,20 +1,20 @@
-// Module ID: 7724
-// Function ID: 7725
+// Module ID: 7758
+// Function ID: 7759
 // Name: OnboardingHomeUtils
-// Dependencies: [5109, 5053, 5075, 7725, 1071, 5060, 7726, 7727, 563, 5078, 7728, 7435, 2]
+// Dependencies: [5143, 5087, 5109, 7759, 1071, 5094, 7760, 7761, 563, 5112, 7762, 7469, 2]
 // Exports: canSeeOnboardingHome, useCanSeeOnboardingHome
 
-// Module 7724 (OnboardingHomeUtils)
-import ChannelConstants from "ChannelConstants" /* 5060 */;
-import FavoritesUtils from "FavoritesUtils" /* 5078 */;
-import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7435 */;
-import GuildOnboardingHomeTypes from "GuildOnboardingHomeTypes" /* 7726 */;
-import useIsNewMemberDefault from "useIsNewMember" /* 7727 */;
-import guildHasOnboardingHomeDefault from "guildHasOnboardingHome" /* 7728 */;
-import ImpersonateStore from "ImpersonateStore" /* 5109 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7725 */;
+// Module 7758 (OnboardingHomeUtils)
+import ChannelConstants from "ChannelConstants" /* 5094 */;
+import FavoritesUtils from "FavoritesUtils" /* 5112 */;
+import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7469 */;
+import GuildOnboardingHomeTypes from "GuildOnboardingHomeTypes" /* 7760 */;
+import useIsNewMemberDefault from "useIsNewMember" /* 7761 */;
+import guildHasOnboardingHomeDefault from "guildHasOnboardingHome" /* 7762 */;
+import ImpersonateStore from "ImpersonateStore" /* 5143 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import GuildStore from "GuildStore" /* 5109 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7759 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -51,7 +51,7 @@ export function useCanSeeOnboardingHome(guild_id) {
           let tmp11;
           if (ImpersonateStore.isFullServerPreview(guild_id)) {
             const id = guild.id;
-            const tmp25Result = tmp25(7726);
+            const tmp25Result = tmp25(7760);
             const isSettingsEmptyResult = tmp25Result.isSettingsEmpty(GuildOnboardingHomeSettingsStore.getSettings(id));
             let hasItem1 = !isSettingsEmptyResult;
             const enabled = GuildOnboardingHomeSettingsStore.getEnabled(id);

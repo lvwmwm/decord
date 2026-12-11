@@ -1,10 +1,10 @@
-// Module ID: 5553
-// Function ID: 5554
+// Module ID: 5587
+// Function ID: 5588
 // Name: device/DeviceState
-// Dependencies: [5, 3, 1445, 5554, 2]
+// Dependencies: [5, 3, 1445, 5588, 2]
 // Exports: getDeviceState
 
-// Module 5553 (device/DeviceState)
+// Module 5587 (device/DeviceState)
 import LoggerDefault from "Logger" /* 3 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;

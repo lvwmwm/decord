@@ -1,10 +1,10 @@
-// Module ID: 8616
-// Function ID: 8617
+// Module ID: 8652
+// Function ID: 8653
 // Name: SensitiveContentSelfHarmExperiment
 // Dependencies: [1453, 2]
 // Exports: isSensitiveContentSelfHarmEnabled, useIsSensitiveContentSelfHarmEnabled
 
-// Module 8616 (SensitiveContentSelfHarmExperiment)
+// Module 8652 (SensitiveContentSelfHarmExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

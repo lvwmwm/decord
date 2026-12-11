@@ -1,22 +1,22 @@
-// Module ID: 19907
-// Function ID: 19908
+// Module ID: 19954
+// Function ID: 19955
 // Name: FrameView
-// Dependencies: [32, 19, 5387, 7797, 5399, 21, 7628, 504, 19908, 572, 7806, 19909, 14259, 19910, 5633, 1113, 5405, 19911, 14276, 16402, 14304, 2]
+// Dependencies: [32, 19, 5421, 7831, 5433, 21, 7662, 504, 19955, 572, 7840, 19956, 14303, 19957, 5667, 1113, 5439, 19958, 14320, 16444, 14348, 2]
 // Exports: default
 
-// Module 19907 (FrameView)
+// Module 19954 (FrameView)
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl3 from "intl" /* 1113 */;
-import FramesConstants from "FramesConstants" /* 5399 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5633 */;
-import leaveFrame from "leaveFrame" /* 7806 */;
-import FramePoolManagerDefault from "FramePoolManager" /* 16402 */;
-import frames_getDefaultOrientationLockState from "frames/getDefaultOrientationLockState" /* 19909 */;
+import FramesConstants from "FramesConstants" /* 5433 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5667 */;
+import leaveFrame from "leaveFrame" /* 7840 */;
+import FramePoolManagerDefault from "FramePoolManager" /* 16444 */;
+import frames_getDefaultOrientationLockState from "frames/getDefaultOrientationLockState" /* 19956 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
-import FrameTraceGrantStore from "FrameTraceGrantStore" /* 7797 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5421 */;
+import FrameTraceGrantStore from "FrameTraceGrantStore" /* 7831 */;
 import size from "module_2" /* 2 */;
 
 const FrameLayoutModes = FramesConstants.FrameLayoutModes;

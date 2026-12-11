@@ -1,33 +1,33 @@
-// Module ID: 16720
-// Function ID: 16721
+// Module ID: 16763
+// Function ID: 16764
 // Name: UserSettingsAccountEditPassword
-// Dependencies: [19, 17, 5045, 8228, 1389, 1071, 21, 5204, 575, 5264, 7316, 7322, 12, 1258, 7321, 7327, 5921, 16721, 5725, 1113, 5724, 6930, 5739, 7324, 504, 38, 1506, 2]
+// Dependencies: [19, 17, 5079, 8264, 1389, 1071, 21, 5238, 575, 5298, 7350, 7356, 12, 1258, 7355, 7361, 5955, 16764, 5759, 1113, 5758, 6964, 5773, 7358, 504, 38, 1506, 2]
 // Exports: default
 
-// Module 16720 (UserSettingsAccountEditPassword)
+// Module 16763 (UserSettingsAccountEditPassword)
 import _modDef12 from "module_12" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import native from "native" /* 5264 */;
-import Stack_Stack from "Stack/Stack" /* 5724 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import FastImageDefault from "FastImage" /* 5921 */;
-import TextInput_TextInput from "TextInput/TextInput" /* 6930 */;
-import UserSettingsAccountActionCreatorsAll from "UserSettingsAccountActionCreators" /* 7316 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7321 */;
-import showInvalidUsernameToastNative from "showInvalidUsernameToastNative" /* 7322 */;
-import UserSettingsAccountUnverifiedHeader from "UserSettingsAccountUnverifiedHeader" /* 7327 */;
-import AssetRegistryDefault from "AssetRegistry" /* 16721 */;
+import native from "native" /* 5298 */;
+import Stack_Stack from "Stack/Stack" /* 5758 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import FastImageDefault from "FastImage" /* 5955 */;
+import TextInput_TextInput from "TextInput/TextInput" /* 6964 */;
+import UserSettingsAccountActionCreatorsAll from "UserSettingsAccountActionCreators" /* 7350 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7355 */;
+import showInvalidUsernameToastNative from "showInvalidUsernameToastNative" /* 7356 */;
+import UserSettingsAccountUnverifiedHeader from "UserSettingsAccountUnverifiedHeader" /* 7361 */;
+import AssetRegistryDefault from "AssetRegistry" /* 16764 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import LoginRequiredActionStore from "LoginRequiredActionStore" /* 5045 */;
-import UserSettingsAccountStore from "UserSettingsAccountStore" /* 8228 */;
+import LoginRequiredActionStore from "LoginRequiredActionStore" /* 5079 */;
+import UserSettingsAccountStore from "UserSettingsAccountStore" /* 8264 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 const UserSettingsAccountUnverifiedHeaderDefault = UserSettingsAccountUnverifiedHeader;
@@ -215,14 +215,14 @@ class EditPassword extends Component {
     const TextInput = TextInput_TextInput.TextInput;
     const items3 = [unpackModuleId(TextInput, obj10), , ];
     const obj11 = { label: newPasswordLabel, ref: self.handleSetNewPasswordRef, secureTextEntry: true, revealable: true, errorMessage: self.getError("new_password"), onChange: self.handleNewPasswordChange, value: newPassword, returnKeyType: "done", autoCapitalize: "none", autoComplete: "new-password", textContentType: "newPassword", onSubmitEditing: handleSubmit, required: true };
-    const TextInput2 = tmp16(6930).TextInput;
+    const TextInput2 = tmp16(6964).TextInput;
     handleSubmit = undefined;
     if (self.canSubmit()) {
       handleSubmit = self.handleSubmit;
     }
     items3[1] = unpackModuleId(TextInput2, obj11);
     const obj12 = { text: intl5.string(intl6.t["FRep5/"]), onPress: self.handleSubmit, loading: submitting, disabled: submitting };
-    const Button = tmp16(5739).Button;
+    const Button = tmp16(5773).Button;
     intl5 = tmp16(1113).intl;
     if (!submitting) {
       submitting = null == password;
@@ -244,7 +244,7 @@ let result = size.fileFinishedImporting("modules/user_settings/account/native/Us
 export default function EditPasswordWrapper() {
   let flag;
   const tmp2 = dependencyMap;
-  let obj = flag(7324);
+  let obj = flag(7358);
   const params = obj.useSettingNavigationRoute().params;
   flag = undefined;
   if (params != null) {

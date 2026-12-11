@@ -1,15 +1,15 @@
-// Module ID: 14787
-// Function ID: 14788
+// Module ID: 14831
+// Function ID: 14832
 // Name: OrbCheckoutHooks
-// Dependencies: [19, 1389, 6591, 504, 2180, 7716, 9790, 11795, 8316, 5016, 9510, 2]
+// Dependencies: [19, 1389, 6625, 504, 2180, 7750, 9825, 11833, 8352, 5050, 9545, 2]
 // Exports: useOrbCheckoutRedemption, useOrbProductContext
 
-// Module 14787 (OrbCheckoutHooks)
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8316 */;
-import useRedeemVirtualCurrency from "useRedeemVirtualCurrency" /* 9510 */;
+// Module 14831 (OrbCheckoutHooks)
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8352 */;
+import useRedeemVirtualCurrency from "useRedeemVirtualCurrency" /* 9545 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import SKUStore from "SKUStore" /* 6591 */;
+import SKUStore from "SKUStore" /* 6625 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -92,13 +92,12 @@ export function useOrbCheckoutRedemption(skuId) {
   let onSetIsSubmitting;
   let onSignFailure;
   let order;
-  let useOrdersAPI;
   skuId = skuId.skuId;
   const loadId = skuId.loadId;
   const onCheckoutSuccess = skuId.onCheckoutSuccess;
-  ({ useOrdersAPI, onSignFailure, order, onSetIsSubmitting } = skuId);
+  ({ onSignFailure, order, onSetIsSubmitting } = skuId);
   let obj = useRedeemVirtualCurrency;
-  const redeemVirtualCurrency1 = obj.useRedeemVirtualCurrency({ skuId, loadId, useOrdersAPI, order, onSignFailure, onSetIsSubmitting });
+  const redeemVirtualCurrency1 = obj.useRedeemVirtualCurrency({ skuId, loadId, order, onSignFailure, onSetIsSubmitting });
   const redeemVirtualCurrency = redeemVirtualCurrency1.redeemVirtualCurrency;
   const obj2 = {
     onRedeemVirtualCurrency: _false((arg0) => {

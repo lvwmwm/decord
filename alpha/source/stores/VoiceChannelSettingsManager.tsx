@@ -1,17 +1,17 @@
-// Module ID: 20426
-// Function ID: 20427
+// Module ID: 20474
+// Function ID: 20475
 // Name: VoiceChannelSettingsManager
-// Dependencies: [502, 15937, 5053, 5107, 15938, 1071, 572, 7580, 2]
+// Dependencies: [502, 15979, 5087, 5141, 15980, 1071, 572, 7614, 2]
 
-// Module 20426 (VoiceChannelSettingsManager)
+// Module 20474 (VoiceChannelSettingsManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import BitRateStore from "BitRateStore" /* 15937 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
-import VideoQualityModeStore from "VideoQualityModeStore" /* 15938 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
+import BitRateStore from "BitRateStore" /* 15979 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
+import VideoQualityModeStore from "VideoQualityModeStore" /* 15980 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
 import size from "module_2" /* 2 */;
 
 function updateVoiceSettings() {

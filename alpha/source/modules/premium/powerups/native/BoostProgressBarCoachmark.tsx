@@ -1,18 +1,18 @@
-// Module ID: 18353
-// Function ID: 18354
+// Module ID: 18398
+// Function ID: 18399
 // Name: BoostProgressBarCoachmark
-// Dependencies: [19, 17, 5050, 21, 5204, 9199, 1113, 2909, 5328, 11487, 2]
+// Dependencies: [19, 17, 5084, 21, 5238, 9235, 1113, 2911, 5362, 11525, 2]
 // Exports: default
 
-// Module 18353 (BoostProgressBarCoachmark)
+// Module 18398 (BoostProgressBarCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1113 */;
-import _modDef2909 from "module_2909" /* 2909 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5050 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9199 */;
+import _modDef2911 from "module_2911" /* 2911 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5084 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9235 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -48,8 +48,8 @@ export default function BoostProgressBarCoachmark(guild) {
     let intl3;
     let riveContainer;
     const obj = {
-      title: intl.string(_modDef2909.uwV2dH),
-      description: intl2.string(_modDef2909.MIwlcR),
+      title: intl.string(_modDef2911.uwV2dH),
+      description: intl2.string(_modDef2911.MIwlcR),
       visible: true,
       position: "bottom",
       offsetY: 8,
@@ -66,7 +66,7 @@ export default function BoostProgressBarCoachmark(guild) {
     intl3 = intl4.intl;
     return obj;
   }, items2);
-  let obj = guild(11487);
+  let obj = guild(11525);
   const coachmark = obj.useCoachmark(targetRef, memo);
   return null;
 };

@@ -1,8 +1,8 @@
-// Module ID: 6473
-// Function ID: 6474
+// Module ID: 6507
+// Function ID: 6508
 // Dependencies: [2]
 
-// Module 6473
+// Module 6507
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/wearable/dragon_wings.png.js");

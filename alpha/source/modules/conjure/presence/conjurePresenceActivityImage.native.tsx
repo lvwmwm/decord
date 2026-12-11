@@ -1,11 +1,11 @@
-// Module ID: 15722
-// Function ID: 15723
+// Module ID: 15764
+// Function ID: 15765
 // Name: conjurePresenceActivityImage
-// Dependencies: [15723, 15724, 2]
+// Dependencies: [15765, 15766, 2]
 
-// Module 15722 (conjurePresenceActivityImage)
-import AssetRegistryDefault from "AssetRegistry" /* 15723 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 15724 */;
+// Module 15764 (conjurePresenceActivityImage)
+import AssetRegistryDefault from "AssetRegistry" /* 15765 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 15766 */;
 import size from "module_2" /* 2 */;
 
 const obj = { light: AssetRegistryDefault, dark: AssetRegistryDefault2 };

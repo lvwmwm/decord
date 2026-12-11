@@ -1,11 +1,11 @@
-// Module ID: 9905
-// Function ID: 9906
+// Module ID: 9940
+// Function ID: 9941
 // Name: CircleWithCutoutUtils
-// Dependencies: [19, 21, 8062, 2]
+// Dependencies: [19, 21, 8098, 2]
 // Exports: default, getBadgeLeft, getBadgeTop, getCutoutCenterX, getCutoutCenterY
 
-// Module 9905 (CircleWithCutoutUtils)
-import inlineStyles from "inlineStyles" /* 8062 */;
+// Module 9940 (CircleWithCutoutUtils)
+import inlineStyles from "inlineStyles" /* 8098 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size_mod from "module_2" /* 2 */;

@@ -1,15 +1,15 @@
-// Module ID: 9692
-// Function ID: 9693
+// Module ID: 9727
+// Function ID: 9728
 // Name: SessionAdGenerator
-// Dependencies: [1088, 1271, 9693, 572, 1244, 2]
+// Dependencies: [1088, 1271, 9728, 572, 1244, 2]
 // Exports: clearAdSession, getCurrentAdSession, getOrRefreshAdSession, isAdSessionExpired
 
-// Module 9692 (SessionAdGenerator)
+// Module 9727 (SessionAdGenerator)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import v1 from "v1" /* 1271 */;
-import SessionUtils from "SessionUtils" /* 9693 */;
+import SessionUtils from "SessionUtils" /* 9728 */;
 import size from "module_2" /* 2 */;
 
 let _null;

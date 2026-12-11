@@ -1,10 +1,10 @@
-// Module ID: 5500
-// Function ID: 5501
+// Module ID: 5534
+// Function ID: 5535
 // Name: transformStatsUtils
 // Dependencies: [2]
 // Exports: formatSinkWantAsInt, formatSinkWantStat
 
-// Module 5500 (transformStatsUtils)
+// Module 5534 (transformStatsUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/media-engine/utils/transformStatsUtils.tsx");

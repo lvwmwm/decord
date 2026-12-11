@@ -1,25 +1,93 @@
 // Module ID: 7070
 // Function ID: 7071
-// Dependencies: [7071, 7078, 7079, 7080, 7081, 7082, 7083, 7084, 7085]
+// Dependencies: [7042, 7051, 7047, 7049, 7021]
+// Exports: updateHandlers
 
 // Module 7070
-import _mod7071 from "module_7071" /* 7071 */;
-import _mod7078 from "module_7078" /* 7078 */;
-import _mod7079 from "module_7079" /* 7079 */;
-import _mod7080 from "module_7080" /* 7080 */;
-import _mod7081 from "module_7081" /* 7081 */;
-import _mod7082 from "module_7082" /* 7082 */;
-import _mod7083 from "module_7083" /* 7083 */;
-import _mod7084 from "module_7084" /* 7084 */;
-import _mod7085 from "module_7085" /* 7085 */;
+import handlerIDToTag from "handlerIDToTag" /* 7021 */;
+import ALLOWED_PROPS from "ALLOWED_PROPS" /* 7042 */;
+import react_nativeDefault from "react-native" /* 7047 */;
+import selectProperties from "selectProperties" /* 7049 */;
+
+const require = globalThis.__r;
+let _require;
 
 
-export const useTapGesture = _mod7071.useTapGesture;
-export const useFlingGesture = _mod7078.useFlingGesture;
-export const useLongPressGesture = _mod7079.useLongPressGesture;
-export const usePinchGesture = _mod7080.usePinchGesture;
-export const useRotationGesture = _mod7081.useRotationGesture;
-export const useHoverGesture = _mod7082.useHoverGesture;
-export const useManualGesture = _mod7083.useManualGesture;
-export const useNativeGesture = _mod7084.useNativeGesture;
-export const usePanGesture = _mod7085.usePanGesture;
+export function updateHandlers(attachedGestures, prepare, arg2) {
+  let num;
+  _require = attachedGestures;
+  let closure_1 = arg2;
+  prepare.prepare();
+  for (let num = 0; num < arg2.length; num = num + 1) {
+    let tmp2 = attachedGestures.attachedGestures[num];
+    let tmp3 = _require;
+    let tmp4 = attachedGestures;
+    let obj = require("ALLOWED_PROPS");
+    let result = obj.checkGestureCallbacksForWorklets(tmp2);
+    let tmp6 = num;
+    if (arg2[num].handlerTag !== tmp2.handlerTag) {
+      ({ handlerTag: arg2[num].handlerTag, handlerTag: arg2[num].handlers.handlerTag } = tmp2);
+    }
+  }
+  attachedGestures = attachedGestures.attachedGestures;
+  attachedGestures.hasExternalRelations = true;
+  let obj2 = require("ghQueueMicrotask");
+  obj2.ghQueueMicrotask(() => {
+    let arr2;
+    if (attachedGestures.isMounted) {
+      let arr = attachedGestures;
+      if (attachedGestures === tmp.attachedGestures) {
+        let tmp25 = closure_1;
+        let tmp23 = arr.length !== closure_1.length;
+        let num = 0;
+        let tmp24 = tmp23;
+        if (0 < closure_1.length) {
+          do {
+            let tmp3 = attachedGestures[num];
+            arr2 = closure_1;
+            let tmp4 = tmp3.handlers.gestureId !== closure_1[num].handlers.gestureId;
+            let flag = tmp23;
+            let tmp2 = attachedGestures;
+            if (tmp4) {
+              let tmp6 = arr2[num].shouldUseReanimated || tmp3.shouldUseReanimated;
+              tmp4 = tmp6;
+            }
+            if (tmp4) {
+              flag = true;
+            }
+            tmp3.config = arr2[num].config;
+            tmp3.handlers = arr2[num].handlers;
+            let tmp9 = react_nativeDefault;
+            let setGestureHandlerConfig = tmp9.setGestureHandlerConfig;
+            let handlerTag = tmp3.handlerTag;
+            let obj = selectProperties;
+            let result = setGestureHandlerConfig(handlerTag, obj.filterConfig(tmp3.config, ALLOWED_PROPS.ALLOWED_PROPS));
+            let tmp16 = react_nativeDefault;
+            let configureRelations = tmp16.configureRelations;
+            let handlerTag2 = tmp3.handlerTag;
+            let obj2 = ALLOWED_PROPS;
+            let configureRelationsResult = configureRelations(handlerTag2, obj2.extractGestureRelations(tmp3));
+            let obj3 = handlerIDToTag;
+            let registerHandlerResult = obj3.registerHandler(tmp3.handlerTag, tmp3, tmp3.config.testId);
+            num = num + 1;
+            tmp23 = flag;
+            tmp24 = flag;
+            tmp25 = arr2;
+            arr = tmp2;
+          } while (num < arr2.length);
+        }
+        const obj4 = ALLOWED_PROPS;
+        attachedGestures.hasExternalRelations = obj4.hasExternalRelations(tmp25);
+        const tmp26 = attachedGestures;
+        if (attachedGestures.animatedHandlers) {
+          if (tmp24) {
+            const found = arr.filter((shouldUseReanimated) => shouldUseReanimated.shouldUseReanimated);
+            tmp26.animatedHandlers.value = found.map((handlers) => handlers.handlers);
+          }
+        }
+        const obj5 = selectProperties;
+        const result1 = obj5.scheduleFlushOperations();
+      }
+    }
+  });
+}

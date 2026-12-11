@@ -1,25 +1,25 @@
-// Module ID: 9264
-// Function ID: 9265
+// Module ID: 9300
+// Function ID: 9301
 // Name: FormComponents
-// Dependencies: [19, 5586, 21, 5204, 575, 6671, 6908, 9265, 9267, 1188, 7627, 9278, 7987, 6510, 9319, 5776, 504, 9321, 9324, 9326, 5725, 1113, 6817, 5739, 7973, 9329, 5259, 9330, 14595, 2]
+// Dependencies: [19, 5620, 21, 5238, 575, 6705, 6942, 9301, 9303, 1188, 7661, 9314, 8023, 6544, 9355, 5810, 504, 9357, 9360, 9362, 5759, 1113, 6851, 5773, 8009, 9365, 5293, 9366, 14639, 2]
 // Exports: MemberRowItem, VoicePanelFormSection
 
-// Module 9264 (FormComponents)
+// Module 9300 (FormComponents)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5776 */;
-import NativeViewDefault from "NativeView" /* 6671 */;
-import TableRowGroup2 from "TableRowGroup" /* 6908 */;
-import CallActionCreatorsDefault from "CallActionCreators" /* 7973 */;
-import VoiceStateIconUtils from "VoiceStateIconUtils" /* 9265 */;
-import VoiceStateIcons from "VoiceStateIcons" /* 9267 */;
-import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9321 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5810 */;
+import NativeViewDefault from "NativeView" /* 6705 */;
+import TableRowGroup2 from "TableRowGroup" /* 6942 */;
+import CallActionCreatorsDefault from "CallActionCreators" /* 8009 */;
+import VoiceStateIconUtils from "VoiceStateIconUtils" /* 9301 */;
+import VoiceStateIcons from "VoiceStateIcons" /* 9303 */;
+import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9357 */;
 import react from "react" /* 19 */;
-import PresenceStore from "PresenceStore" /* 5586 */;
+import PresenceStore from "PresenceStore" /* 5620 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;

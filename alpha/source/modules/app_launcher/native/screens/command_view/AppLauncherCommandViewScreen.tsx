@@ -1,47 +1,47 @@
-// Module ID: 13079
-// Function ID: 13080
+// Module ID: 13122
+// Function ID: 13123
 // Name: AppLauncherCommandViewScreen
-// Dependencies: [5, 32, 19, 17, 5205, 9918, 5110, 1505, 1071, 1630, 21, 1659, 5752, 5204, 575, 13080, 504, 5751, 6656, 1712, 5636, 5201, 5740, 1113, 5932, 12163, 5584, 7313, 13082, 8269, 5865, 12961, 1265, 12421, 13084, 2123, 12193, 12384, 12420, 1500, 11655, 6665, 11421, 12378, 11422, 6543, 2024, 6532, 13085, 12164, 6956, 5725, 13086, 13087, 13118, 1188, 38, 13047, 11203, 8267, 9923, 11204, 13119, 13120, 13033, 13034, 2]
+// Dependencies: [5, 32, 19, 17, 5239, 9953, 5144, 1505, 1071, 1630, 21, 1659, 5786, 5238, 575, 13123, 504, 5785, 6690, 1712, 5670, 5235, 5774, 1113, 5966, 12206, 5618, 7347, 13125, 8305, 5899, 13004, 1265, 12464, 13127, 2123, 12236, 12427, 12463, 1500, 11693, 6699, 11459, 12421, 11460, 6577, 2024, 6566, 13128, 12207, 6990, 5759, 13129, 13130, 13161, 1188, 38, 13090, 11241, 8303, 9958, 11242, 13162, 13163, 13076, 13077, 2]
 // Exports: default
 
-// Module 13079 (AppLauncherCommandViewScreen)
+// Module 13122 (AppLauncherCommandViewScreen)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1630 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5584 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import BaseTextButton2 from "BaseTextButton" /* 5740 */;
-import LinearGradientDefault from "LinearGradient" /* 5752 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 6543 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8269 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11421 */;
-import showMediaKeyboardActionSheet from "showMediaKeyboardActionSheet" /* 11422 */;
-import AppLauncherContext from "AppLauncherContext" /* 12163 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 12164 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 12193 */;
-import ApplicationCommandOptionValueParser from "ApplicationCommandOptionValueParser" /* 12384 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 12961 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13033 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 13034 */;
-import AppLauncherCommandViewHeader from "AppLauncherCommandViewHeader" /* 13080 */;
-import ApplicationCommandValidationUtils from "ApplicationCommandValidationUtils" /* 13082 */;
-import application_commands_ApplicationCommandValidationUtils from "application_commands/ApplicationCommandValidationUtils" /* 13084 */;
-import CommandOptionViewDefault from "CommandOptionView" /* 13086 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 13119 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 13120 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5618 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import BaseTextButton2 from "BaseTextButton" /* 5774 */;
+import LinearGradientDefault from "LinearGradient" /* 5786 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 6577 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8305 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11459 */;
+import showMediaKeyboardActionSheet from "showMediaKeyboardActionSheet" /* 11460 */;
+import AppLauncherContext from "AppLauncherContext" /* 12206 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 12207 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 12236 */;
+import ApplicationCommandOptionValueParser from "ApplicationCommandOptionValueParser" /* 12427 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13004 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13076 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 13077 */;
+import AppLauncherCommandViewHeader from "AppLauncherCommandViewHeader" /* 13123 */;
+import ApplicationCommandValidationUtils from "ApplicationCommandValidationUtils" /* 13125 */;
+import application_commands_ApplicationCommandValidationUtils from "application_commands/ApplicationCommandValidationUtils" /* 13127 */;
+import CommandOptionViewDefault from "CommandOptionView" /* 13129 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 13162 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 13163 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5205 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9918 */;
-import GuildRoleStore from "GuildRoleStore" /* 5110 */;
+import AccessibilityStore from "AccessibilityStore" /* 5239 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9953 */;
+import GuildRoleStore from "GuildRoleStore" /* 5144 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1505 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import module_1659 from "module_1659" /* 1659 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -118,12 +118,12 @@ function AppLauncherCommandViewFooter(onHeightChange) {
   const useAnimatedStyle = onHeightChange(1659).useAnimatedStyle;
   const tmp9 = onHeightChange(1659);
   items1[3] = onHeightChange(1659).withDelay;
-  items1[4] = onHeightChange(5751).withTiming;
-  items1[5] = onHeightChange(6656).timingStandard;
+  items1[4] = onHeightChange(5785).withTiming;
+  items1[5] = onHeightChange(6690).timingStandard;
   items1[6] = closure_25;
   items1[7] = onHeightChange(1712).scheduleOnRN;
-  items1[8] = onHeightChange(5636).triggerHapticFeedback;
-  items1[9] = onHeightChange(5636).HapticFeedbackTypes;
+  items1[8] = onHeightChange(5670).triggerHapticFeedback;
+  items1[9] = onHeightChange(5670).HapticFeedbackTypes;
   items1[10] = isSending;
   let c0;
   let c1;
@@ -227,7 +227,7 @@ function AppLauncherCommandViewFooter(onHeightChange) {
   point = { x: 0, y: 12 / (first + 12) };
   const View = module_1659.View;
   items7 = [, ];
-  const tmp4Result2 = tmp4(5201);
+  const tmp4Result2 = tmp4(5235);
   items7[0] = tmp4Result2.hexWithOpacity(tmp.linearGradient.backgroundColor, 0);
   items7[1] = tmp.linearGradient.backgroundColor;
   items8 = [closure_20(LinearGradient, obj3), ];
@@ -245,12 +245,12 @@ function AppLauncherCommandViewFooter(onHeightChange) {
     icon: closure_20(View2, obj5),
     iconPosition: "end"
   };
-  const BaseTextButton = tmp4(5740).BaseTextButton;
+  const BaseTextButton = tmp4(5774).BaseTextButton;
   intl = tmp4(1113).intl;
   obj5 = { style: animatedStyle1, children: closure_20(SendMessageIcon, obj6) };
   View2 = module_1659.View;
   obj6 = { style: { marginLeft: 8 }, color: nativeDefault.unsafe_rawColors.WHITE, size: "sm" };
-  SendMessageIcon = tmp4(5932).SendMessageIcon;
+  SendMessageIcon = tmp4(5966).SendMessageIcon;
   items8[1] = closure_20(BaseTextButton, obj4);
   return closure_21(View, obj2);
 }
@@ -949,7 +949,7 @@ function AppLauncherCommandViewInner(command) {
               }
             }
             const tmpResult2 = MediaKeyboardUtils;
-            const result2 = tmpResult2.addAttachmentForCommand(channelId, chatInputRef, result1, obj, tmp(6532).UploadOrigin.IMAGE_PICKER);
+            const result2 = tmpResult2.addAttachmentForCommand(channelId, chatInputRef, result1, obj, tmp(6566).UploadOrigin.IMAGE_PICKER);
           },
         onViewAll() {
             obj = { draftType: mediaKeyboardDraftType };

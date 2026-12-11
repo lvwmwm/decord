@@ -1,13 +1,13 @@
-// Module ID: 13289
-// Function ID: 13290
+// Module ID: 13332
+// Function ID: 13333
 // Name: SearchFetcher
-// Dependencies: [5, 5053, 1071, 1088, 3, 1287, 1493, 2]
+// Dependencies: [5, 5087, 1071, 1088, 3, 1287, 1493, 2]
 
-// Module 13289 (SearchFetcher)
+// Module 13332 (SearchFetcher)
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _modDef1493 from "module_1493" /* 1493 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

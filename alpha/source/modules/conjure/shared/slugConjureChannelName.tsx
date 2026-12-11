@@ -1,10 +1,10 @@
-// Module ID: 18969
-// Function ID: 18970
+// Module ID: 19015
+// Function ID: 19016
 // Name: slugConjureChannelName
 // Dependencies: [2]
 // Exports: default
 
-// Module 18969 (slugConjureChannelName)
+// Module 19015 (slugConjureChannelName)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/shared/slugConjureChannelName.tsx");

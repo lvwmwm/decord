@@ -1,28 +1,28 @@
-// Module ID: 11421
-// Function ID: 11422
+// Module ID: 11459
+// Function ID: 11460
 // Name: MediaKeyboardUtils
-// Dependencies: [5, 1195, 5053, 8235, 5107, 8242, 1630, 1071, 6544, 6532, 9935, 6541, 6543, 6551, 1258, 6545, 6533, 1381, 5161, 11422, 1108, 10425, 5718, 11447, 10956, 12, 2]
+// Dependencies: [5, 1195, 5087, 8271, 5141, 8278, 1630, 1071, 6578, 6566, 9970, 6575, 6577, 6585, 1258, 6579, 6567, 1381, 5195, 11460, 1108, 10461, 5752, 11485, 10993, 12, 2]
 // Exports: addAttachmentForCommand, addImagesFromPicker, animatedIndexThreshold, cropResultToUploadItem, getMediaKeyboardDraftType, handleCameraDialog, handleSelectGift, handleSelectThread, handleViewAllDialog, mediaNodeToUploadItem
 
-// Module 11421 (MediaKeyboardUtils)
+// Module 11459 (MediaKeyboardUtils)
 import _modDef12 from "module_12" /* 12 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import react_native from "react-native" /* 5718 */;
-import Upload from "Upload" /* 6532 */;
-import UploadPlatform from "UploadPlatform" /* 6533 */;
-import uploader_UploadUtils from "uploader/UploadUtils" /* 6541 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 6543 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6544 */;
-import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6551 */;
-import DraftStore from "DraftStore" /* 8235 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9935 */;
-import showMediaKeyboardActionSheet from "showMediaKeyboardActionSheet" /* 11422 */;
+import react_native from "react-native" /* 5752 */;
+import Upload from "Upload" /* 6566 */;
+import UploadPlatform from "UploadPlatform" /* 6567 */;
+import uploader_UploadUtils from "uploader/UploadUtils" /* 6575 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 6577 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6578 */;
+import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6585 */;
+import DraftStore from "DraftStore" /* 8271 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9970 */;
+import showMediaKeyboardActionSheet from "showMediaKeyboardActionSheet" /* 11460 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8242 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8278 */;
 import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1630 */;
 import Constants from "Constants" /* 1071 */;
 import size_mod from "module_2" /* 2 */;
@@ -42,8 +42,8 @@ let map1;
 let tmp;
 let tmp4;
 let unpackModuleId;
-const DeviceUtils = tmp(5161);
-const f101461 = (item) => {
+const DeviceUtils = tmp(5195);
+const f101647 = (item) => {
   obj = { origin };
   const merged = Object.assign(item);
   return obj;
@@ -312,7 +312,7 @@ function handleSelectKeyboardItem(channelId, node, isIncluded, createdUsingInApp
     if (uri == null) {
       uri = image.uri;
     }
-    size = { id: uri, origin: image(6532).UploadOrigin.IMAGE_PICKER, uri: null, originalUri: null, mimeType: null, width: null, height: null, filename: null, playableDuration: null, platform: image(6533).UploadPlatform.REACT_NATIVE };
+    size = { id: uri, origin: image(6566).UploadOrigin.IMAGE_PICKER, uri: null, originalUri: null, mimeType: null, width: null, height: null, filename: null, playableDuration: null, platform: image(6567).UploadPlatform.REACT_NATIVE };
     ({ uri: obj2.uri, uri: obj2.originalUri, mimeType: obj2.mimeType, width: obj2.width, height: obj2.height, filename: obj2.filename, playableDuration: obj2.playableDuration } = image);
     let tmp8 = null != createdUsingInAppCamera;
     if (tmp8) {
@@ -362,7 +362,7 @@ function addImagesFromPicker(id, items, IMAGE_PICKER) {
       }
       return tmp2;
     });
-    const mapped = found.map(f101461);
+    const mapped = found.map(f101647);
     const obj2 = { files: mapped, channelId: id, draftType: DraftType.ChannelMessage };
     const obj3 = UploadAttachmentActionCreatorsDefault;
     obj3.addFiles(obj2);
@@ -648,7 +648,7 @@ function showSimpleMediaKeyboard(channel) {
               }
               return tmp2;
             });
-            const mapped = found.map(f101461);
+            const mapped = found.map(f101647);
             const obj2 = { files: mapped, channelId: id, draftType: DraftType.ChannelMessage };
             const obj3 = UploadAttachmentActionCreatorsDefault;
             obj3.addFiles(obj2);
@@ -705,7 +705,7 @@ function showSimpleMediaKeyboard(channel) {
               }
               return tmp2;
             });
-            const mapped = found.map(f101461);
+            const mapped = found.map(f101647);
             const obj2 = { files: mapped, channelId: id, draftType: DraftType.ChannelMessage };
             const obj3 = UploadAttachmentActionCreatorsDefault;
             obj3.addFiles(obj2);
@@ -853,7 +853,7 @@ function showSimpleMediaKeyboard(channel) {
               }
               return tmp2;
             });
-            const mapped = found.map(f101461);
+            const mapped = found.map(f101647);
             const obj2 = { files: mapped, channelId: id, draftType: DraftType.ChannelMessage };
             const obj3 = UploadAttachmentActionCreatorsDefault;
             obj3.addFiles(obj2);
@@ -1068,7 +1068,7 @@ export function handleSelectGift(analyticsLocations, chatInput, current2) {
   }
   track(CHAT_INPUT_COMPONENT_VIEWED, obj2);
   let recipientId;
-  const openGiftModal = tmp3(10425).openGiftModal;
+  const openGiftModal = tmp3(10461).openGiftModal;
   require("utils/openGiftModal");
   if (null != channel) {
     if (channel.isDM()) {
@@ -1110,7 +1110,7 @@ export function handleSelectThread(channel, chatInput) {
       const current2 = chatInput.current;
       current2.blur();
     }
-    const tmp7Result = tmp7(11447);
+    const tmp7Result = tmp7(11485);
     const result = tmp7Result.navigateToThreadCreation(channel, "Plus Button");
   }
 }

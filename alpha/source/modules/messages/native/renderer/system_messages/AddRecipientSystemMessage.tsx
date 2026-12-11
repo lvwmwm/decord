@@ -1,20 +1,20 @@
-// Module ID: 8443
-// Function ID: 8444
+// Module ID: 8479
+// Function ID: 8480
 // Name: AddRecipientSystemMessage
-// Dependencies: [5057, 5053, 1389, 8425, 8427, 1113, 8429, 2]
+// Dependencies: [5091, 5087, 1389, 8461, 8463, 1113, 8465, 2]
 // Exports: createAddRecipientSystemMessage
 
-// Module 8443 (AddRecipientSystemMessage)
+// Module 8479 (AddRecipientSystemMessage)
 import intl2 from "intl" /* 1113 */;
-import ChannelRecord from "ChannelRecord" /* 5057 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8425 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8427 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
+import ChannelRecord from "ChannelRecord" /* 5091 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8461 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8463 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 let tmp9;
-const createCommonMessageDefault = tmp9(8429);
+const createCommonMessageDefault = tmp9(8465);
 const THREAD_CHANNEL_TYPES = ChannelRecord.THREAD_CHANNEL_TYPES;
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/AddRecipientSystemMessage.tsx");
 

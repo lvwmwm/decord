@@ -1,13 +1,13 @@
-// Module ID: 8180
-// Function ID: 8181
+// Module ID: 8216
+// Function ID: 8217
 // Name: AppStoreAgeSignalReport
-// Dependencies: [32, 5, 1389, 2124, 1071, 8181, 8032, 1244, 1381, 8185, 8186, 8192, 8193, 8196, 5864, 5419, 2]
+// Dependencies: [32, 5, 1389, 2124, 1071, 8217, 8068, 1244, 1381, 8221, 8222, 8228, 8229, 8232, 5898, 5453, 2]
 // Exports: beginAppStoreAgeSignalReport, isAppStoreAgeSignalColdLaunch, isAppStoreAgeSignalLaunchPending, queueAppStoreAgeSignalSubmit, resumeAppStoreAgeSignalReport, settleAppStoreAgeSignalReport, startPendingAppStoreAgeSignalReport
 
-// Module 8180 (AppStoreAgeSignalReport)
+// Module 8216 (AppStoreAgeSignalReport)
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AppStoreAgeSignalSupport from "AppStoreAgeSignalSupport" /* 8032 */;
+import AppStoreAgeSignalSupport from "AppStoreAgeSignalSupport" /* 8068 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -355,7 +355,7 @@ function startAgeSignalReport(isColdLaunch, connection) {
     let result = obj.isAppStoreAgeSignalSupported();
     const tmp2 = _require;
     if (result) {
-      const tmp2Result = tmp2(5864);
+      const tmp2Result = tmp2(5898);
       result = tmp2Result.shouldCollectAppStoreSignal();
     }
     tmp = result;
@@ -733,7 +733,7 @@ export function resumeAppStoreAgeSignalReport() {
       obj = AppStoreAgeSignalSupport;
       let result = obj.isAppStoreAgeSignalSupported();
       if (result) {
-        const tmp3Result = tmp3(5864);
+        const tmp3Result = tmp3(5898);
         result = tmp3Result.shouldCollectAppStoreSignal();
       }
       tmp6 = result;

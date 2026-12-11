@@ -1,31 +1,31 @@
-// Module ID: 14196
-// Function ID: 14197
+// Module ID: 14240
+// Function ID: 14241
 // Name: PictureInPictureVideo
-// Dependencies: [32, 19, 17, 5052, 5397, 502, 2137, 5107, 6044, 9892, 9872, 5411, 21, 5204, 1188, 575, 10852, 12, 9881, 14197, 504, 5768, 14198, 14201, 14209, 11626, 14222, 14254, 9871, 14306, 5716, 8650, 12440, 9899, 9895, 9898, 1500, 1381, 8931, 2]
+// Dependencies: [32, 19, 17, 5086, 5431, 502, 2137, 5141, 6078, 9927, 9907, 5445, 21, 5238, 1188, 575, 10889, 12, 9916, 14241, 504, 5802, 14242, 14245, 14253, 11664, 14266, 14298, 9906, 14350, 5750, 8686, 12483, 9934, 9930, 9933, 1500, 1381, 8967, 2]
 
-// Module 14196 (PictureInPictureVideo)
+// Module 14240 (PictureInPictureVideo)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
-import CallConstants from "CallConstants" /* 5411 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5768 */;
-import transitionToActivityDefault from "transitionToActivity" /* 9871 */;
-import useShouldForcePipOrientation from "useShouldForcePipOrientation" /* 9895 */;
-import usePipDimensionsDefault from "usePipDimensions" /* 9898 */;
-import useIsViewingActivity from "useIsViewingActivity" /* 9899 */;
+import CallConstants from "CallConstants" /* 5445 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5802 */;
+import transitionToActivityDefault from "transitionToActivity" /* 9906 */;
+import useShouldForcePipOrientation from "useShouldForcePipOrientation" /* 9930 */;
+import usePipDimensionsDefault from "usePipDimensions" /* 9933 */;
+import useIsViewingActivity from "useIsViewingActivity" /* 9934 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5052 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5397 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5086 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5431 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
-import SpeakingStore from "SpeakingStore" /* 6044 */;
-import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 9892 */;
-import ChannelCallStore from "ChannelCallStore" /* 9872 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
+import SpeakingStore from "SpeakingStore" /* 6078 */;
+import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 9927 */;
+import ChannelCallStore from "ChannelCallStore" /* 9907 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import native_mod from "native" /* 1188 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -227,11 +227,11 @@ let closure_22 = react.memo(function ActivityPictureInPictureVideo(arg0) {
   let tmp5;
   let tmp6;
   let tmp9;
-  const f107261 = () => {
+  const f107464 = () => {
     const items = [ChannelCallLifecycleStore.consumedRequestToRespondToSeriousThermalState(), ChannelCallLifecycleStore.isReactingToThermalState()];
     return items;
   };
-  const f132792 = () => {
+  const f133043 = () => {
     const items = [ChannelRTCStore.getParticipants(id), ChannelRTCStore.getVideoParticipants(id), ChannelRTCStore.getParticipantsVersion(id)];
     return items;
   };
@@ -242,16 +242,16 @@ let closure_22 = react.memo(function ActivityPictureInPictureVideo(arg0) {
   const obj = id(leadingEdgeDebounce[20]);
   id = channel.id;
   leadingEdgeDebounce = undefined;
-  [tmp5, tmp6] = obj.useStateFromStoresArray(items, f107261);
-  _slicedToArray(obj.useStateFromStoresArray(items, f107261), 2);
+  [tmp5, tmp6] = obj.useStateFromStoresArray(items, f107464);
+  _slicedToArray(obj.useStateFromStoresArray(items, f107464), 2);
   const items1 = [ChannelCallLifecycleStore];
   const obj2 = id(leadingEdgeDebounce[20]);
   const stateFromStores = obj2.useStateFromStores(items1, () => ChannelCallLifecycleStore.isReactingToThermalState());
   const items2 = [ChannelRTCStore];
   const items3 = [id];
   const obj3 = id(leadingEdgeDebounce[20]);
-  [arr5, tmp9] = obj3.useStateFromStores(items2, f132792, items3, areParticipantsEqual);
-  _slicedToArray(obj3.useStateFromStores(items2, f132792, items3, areParticipantsEqual), 2);
+  [arr5, tmp9] = obj3.useStateFromStores(items2, f133043, items3, areParticipantsEqual);
+  _slicedToArray(obj3.useStateFromStores(items2, f133043, items3, areParticipantsEqual), 2);
   const items4 = [SpeakingStore];
   const items5 = [selfParticipant];
   const obj4 = id(leadingEdgeDebounce[20]);

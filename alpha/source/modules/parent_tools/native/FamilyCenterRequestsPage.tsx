@@ -1,28 +1,28 @@
-// Module ID: 16893
-// Function ID: 16894
+// Module ID: 16938
+// Function ID: 16939
 // Name: FamilyCenterRequestsPage
-// Dependencies: [19, 17, 8301, 11664, 21, 5204, 575, 8299, 12536, 12535, 1113, 2877, 5725, 11708, 7585, 16851, 16894, 16899, 16907, 2]
+// Dependencies: [19, 17, 8337, 11702, 21, 5238, 575, 8335, 12579, 12578, 1113, 2879, 5759, 11746, 16894, 7619, 16897, 16895, 16939, 16944, 16952, 2]
 // Exports: default
 
-// Module 16893 (FamilyCenterRequestsPage)
+// Module 16938 (FamilyCenterRequestsPage)
 import nativeDefault from "native" /* 575 */;
-import _modDef2877 from "module_2877" /* 2877 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7585 */;
-import useUserLinks from "useUserLinks" /* 8299 */;
-import Constants from "Constants" /* 11664 */;
-import useHelpLineVisibility from "useHelpLineVisibility" /* 11708 */;
-import useAgeSpecificText from "useAgeSpecificText" /* 12535 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 12536 */;
-import FamilyCenterParentalConsentNoticeDefault from "FamilyCenterParentalConsentNotice" /* 16851 */;
-import FamilyCenterLinkingBannerDefault from "FamilyCenterLinkingBanner" /* 16894 */;
-import FamilyCenterAcceptedLinksDefault from "FamilyCenterAcceptedLinks" /* 16899 */;
-import FamilyCenterPendingLinksDefault from "FamilyCenterPendingLinks" /* 16907 */;
+import _modDef2879 from "module_2879" /* 2879 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7619 */;
+import useUserLinks from "useUserLinks" /* 8335 */;
+import Constants from "Constants" /* 11702 */;
+import useHelpLineVisibility from "useHelpLineVisibility" /* 11746 */;
+import useAgeSpecificText from "useAgeSpecificText" /* 12578 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12579 */;
+import useShowParentAgeLockoutDefault from "useShowParentAgeLockout" /* 16894 */;
+import FamilyCenterParentalConsentNoticeDefault from "FamilyCenterParentalConsentNotice" /* 16897 */;
+import FamilyCenterAcceptedLinksDefault from "FamilyCenterAcceptedLinks" /* 16944 */;
+import FamilyCenterPendingLinksDefault from "FamilyCenterPendingLinks" /* 16952 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8301 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8337 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -42,7 +42,7 @@ function FamilyCenterMaxConnectionsBlurb() {
   const tmp6 = useIsParentExperienceDefault() ? hasOwnProperty : metroRequire;
   useAgeSpecificText;
   const intl = tmp2(1113).intl;
-  intl.formatToPlainString(_modDef2877["1/PzIj"], { maxConnections: tmp6 });
+  intl.formatToPlainString(_modDef2879["1/PzIj"], { maxConnections: tmp6 });
   const intl2 = tmp2(1113).intl;
   let tmp10 = null;
   if (hasMaxConnections) {
@@ -64,13 +64,13 @@ function FamilyCenterHelpLineInfo() {
   const tmp7 = useIsParentExperienceDefault();
   if (shouldShowHelplineLink) {
     const intl2 = tmp2(1113).intl;
-    formatResult = intl2.format(tmp6(2877)["KOwsf/"], { helpLink: "https://support.discord.com/hc/articles/7925648993943-Crisis-Text-Line" });
+    formatResult = intl2.format(tmp6(2879)["KOwsf/"], { helpLink: "https://support.discord.com/hc/articles/7925648993943-Crisis-Text-Line" });
   } else {
     formatResult = null;
     if (shouldShowThroughlineLink) {
       const intl = tmp2(1113).intl;
       const obj3 = { helpLink: THROUGHLINE_URL };
-      formatResult = intl.format(tmp6(2877)["6tsC8u"], obj3);
+      formatResult = intl.format(tmp6(2879)["6tsC8u"], obj3);
     }
   }
   let tmp10 = null;
@@ -78,8 +78,8 @@ function FamilyCenterHelpLineInfo() {
     tmp10 = null;
     if (null != formatResult) {
       const obj4 = { style: tmp.container, children: items };
-      const obj5 = { style: tmp.supportHeader, variant: "heading-xs/semibold", children: intl3.string(_modDef2877["7/tVhv"]) };
-      const Text = tmp2(5725).Text;
+      const obj5 = { style: tmp.supportHeader, variant: "heading-xs/semibold", children: intl3.string(_modDef2879["7/tVhv"]) };
+      const Text = tmp2(5759).Text;
       intl3 = tmp2(1113).intl;
       items = [metroImportAll(Text, obj5), ];
       const obj6 = { variant: "body-xs/medium", color: "text-muted", children: formatResult };
@@ -112,13 +112,18 @@ const result = size.fileFinishedImporting("modules/parent_tools/native/FamilyCen
 export default function FamilyCenterRequestsPage() {
   let SafeAreaPaddingView;
   let items;
-  let obj2;
   let obj3;
   const tmp = closure_14();
-  const obj = { style: tmp.scrollView, children: metroImportAll(SafeAreaPaddingView, obj2) };
-  obj2 = { bottom: true, children: React4(_false, obj3) };
-  obj3 = { style: tmp.container, children: items };
+  const obj = { style: tmp.scrollView, children: metroImportAll(SafeAreaPaddingView, obj3) };
+  const obj2 = { style: tmp.container, children: items };
+  const tmp4 = useShowParentAgeLockoutDefault();
   SafeAreaPaddingView = common_SafeAreaView.SafeAreaPaddingView;
-  items = [metroImportAll(FamilyCenterParentalConsentNoticeDefault, {}), metroImportAll(FamilyCenterLinkingBannerDefault, {}), metroImportAll(FamilyCenterAcceptedLinksDefault, {}), metroImportAll(FamilyCenterPendingLinksDefault, {}), metroImportAll(FamilyCenterMaxConnectionsBlurb, {}), metroImportAll(FamilyCenterHelpLineInfo, {})];
+  items = [metroImportAll(FamilyCenterParentalConsentNoticeDefault, {}), , , , , ];
+  obj3 = { bottom: true, children: React4(_false, obj2) };
+  items[1] = metroImportAll(importDefault(tmp4 ? 16895 : 16939), {});
+  items[2] = metroImportAll(FamilyCenterAcceptedLinksDefault, {});
+  items[3] = metroImportAll(FamilyCenterPendingLinksDefault, {});
+  items[4] = metroImportAll(FamilyCenterMaxConnectionsBlurb, {});
+  items[5] = metroImportAll(FamilyCenterHelpLineInfo, {});
   return metroImportAll(React3, obj);
 };

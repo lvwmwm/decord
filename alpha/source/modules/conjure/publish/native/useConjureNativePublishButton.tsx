@@ -1,16 +1,16 @@
-// Module ID: 18971
-// Function ID: 18972
+// Module ID: 19017
+// Function ID: 19018
 // Name: useConjureNativePublishButton
-// Dependencies: [5387, 10800, 18972, 18974, 5916, 504, 7628, 18975, 2]
+// Dependencies: [5421, 10837, 19018, 19020, 5950, 504, 7662, 19021, 2]
 // Exports: default
 
-// Module 18971 (useConjureNativePublishButton)
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5916 */;
-import ConjurePublishBlockedSheetDefault from "ConjurePublishBlockedSheet" /* 10800 */;
-import ConjureSafetyHoldSheetDefault from "ConjureSafetyHoldSheet" /* 18972 */;
-import ConjurePublishDestinationSheetDefault from "ConjurePublishDestinationSheet" /* 18974 */;
-import useConjurePublishButtonDefault from "useConjurePublishButton" /* 18975 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
+// Module 19017 (useConjureNativePublishButton)
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5950 */;
+import ConjurePublishBlockedSheetDefault from "ConjurePublishBlockedSheet" /* 10837 */;
+import ConjureSafetyHoldSheetDefault from "ConjureSafetyHoldSheet" /* 19018 */;
+import ConjurePublishDestinationSheetDefault from "ConjurePublishDestinationSheet" /* 19020 */;
+import useConjurePublishButtonDefault from "useConjurePublishButton" /* 19021 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5421 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

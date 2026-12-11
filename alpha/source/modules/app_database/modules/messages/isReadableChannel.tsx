@@ -1,13 +1,13 @@
-// Module ID: 9716
-// Function ID: 9717
+// Module ID: 9751
+// Function ID: 9752
 // Name: isReadableChannel
-// Dependencies: [5057, 5053, 5136, 1071, 2]
+// Dependencies: [5091, 5087, 5170, 1071, 2]
 // Exports: isReadableChannel, isReadableChannelId
 
-// Module 9716 (isReadableChannel)
-import ChannelRecord from "ChannelRecord" /* 5057 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
+// Module 9751 (isReadableChannel)
+import ChannelRecord from "ChannelRecord" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import PermissionStore from "PermissionStore" /* 5170 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,11 +1,11 @@
-// Module ID: 6699
-// Function ID: 6700
+// Module ID: 6733
+// Function ID: 6734
 // Name: markup/ChannelUtils
-// Dependencies: [5057, 2]
+// Dependencies: [5091, 2]
 // Exports: isChannelTypeMentionable
 
-// Module 6699 (markup/ChannelUtils)
-import ChannelRecord from "ChannelRecord" /* 5057 */;
+// Module 6733 (markup/ChannelUtils)
+import ChannelRecord from "ChannelRecord" /* 5091 */;
 import size from "module_2" /* 2 */;
 
 let _window;

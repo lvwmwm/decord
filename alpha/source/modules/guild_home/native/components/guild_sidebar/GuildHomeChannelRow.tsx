@@ -1,19 +1,19 @@
-// Module ID: 18392
-// Function ID: 18393
+// Module ID: 18437
+// Function ID: 18438
 // Name: GuildHomeChannelRow
-// Dependencies: [19, 1071, 5060, 5762, 21, 5204, 575, 1099, 13302, 1113, 15901, 2]
+// Dependencies: [19, 1071, 5094, 5796, 21, 5238, 575, 1099, 13345, 1113, 15943, 2]
 // Exports: default
 
-// Module 18392 (GuildHomeChannelRow)
+// Module 18437 (GuildHomeChannelRow)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1099 */;
-import ChannelConstants from "ChannelConstants" /* 5060 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5762 */;
-import BaseChannelItemDefault from "BaseChannelItem" /* 13302 */;
+import ChannelConstants from "ChannelConstants" /* 5094 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5796 */;
+import BaseChannelItemDefault from "BaseChannelItem" /* 13345 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -38,7 +38,7 @@ export default function GuildHomeChannelRow(selected) {
     const obj = router_utils;
     obj.transitionTo(Routes.CHANNEL(id, StaticChannelRoute.GUILD_HOME));
   }, items);
-  const ChannelModes = id(13302).ChannelModes;
+  const ChannelModes = id(13345).ChannelModes;
   if (selected) {
     DEFAULT = ChannelModes.SELECTED;
     tmp5 = tmp3;
@@ -49,9 +49,9 @@ export default function GuildHomeChannelRow(selected) {
   BaseChannelItemDefault;
   const intl = tmp5(1113).intl;
   ({ name: intl2.string(tmp5(1113).t.VbpLyU), mode: DEFAULT });
-  const BaseChannelName = tmp5(13302).BaseChannelName;
+  const BaseChannelName = tmp5(13345).BaseChannelName;
   intl2 = tmp5(1113).intl;
-  ({ mode: DEFAULT, IconComponent: tmp5(15901).SignPostIcon });
-  const BaseChannelIcon = tmp5(13302).BaseChannelIcon;
+  ({ mode: DEFAULT, IconComponent: tmp5(15943).SignPostIcon });
+  const BaseChannelIcon = tmp5(13345).BaseChannelIcon;
   return <tmp7 onPress={callback} style={tmp.container} accessible accessibilityLabel={intl.string(tmp5(1113).t.VbpLyU)} accessibilityState={{ selected }} mode={DEFAULT} name={null} icon={null} />;
 };

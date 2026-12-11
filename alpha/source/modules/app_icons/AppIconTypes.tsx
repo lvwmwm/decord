@@ -1,9 +1,9 @@
-// Module ID: 5230
-// Function ID: 5231
+// Module ID: 5264
+// Function ID: 5265
 // Name: AppIconTypes
 // Dependencies: [2]
 
-// Module 5230 (AppIconTypes)
+// Module 5264 (AppIconTypes)
 import size from "module_2" /* 2 */;
 
 const obj = { DEFAULT: "AppIcon" };

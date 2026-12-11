@@ -1,9 +1,9 @@
-// Module ID: 5587
-// Function ID: 5588
+// Module ID: 5621
+// Function ID: 5622
 // Name: ActivityTypes
 // Dependencies: [2]
 
-// Module 5587 (ActivityTypes)
+// Module 5621 (ActivityTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ActivityTypes.tsx");

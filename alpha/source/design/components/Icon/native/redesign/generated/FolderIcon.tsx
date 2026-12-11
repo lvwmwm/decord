@@ -1,14 +1,14 @@
-// Module ID: 6759
-// Function ID: 6760
+// Module ID: 6793
+// Function ID: 6794
 // Name: FolderIcon
-// Dependencies: [19, 21, 575, 5920, 6718, 2]
+// Dependencies: [19, 21, 575, 5954, 6752, 2]
 // Exports: FolderIcon
 
-// Module 6759 (FolderIcon)
+// Module 6793 (FolderIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5920 */;
-import AssetRegistry from "AssetRegistry" /* 6718 */;
+import BaseIconImage2 from "BaseIconImage" /* 5954 */;
+import AssetRegistry from "AssetRegistry" /* 6752 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

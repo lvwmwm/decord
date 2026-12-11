@@ -1,14 +1,14 @@
-// Module ID: 10250
-// Function ID: 10251
+// Module ID: 10285
+// Function ID: 10286
 // Name: openLinkedUsersChannel
-// Dependencies: [5, 5053, 5765, 7971, 2]
+// Dependencies: [5, 5087, 5799, 8007, 2]
 // Exports: default
 
-// Module 10250 (openLinkedUsersChannel)
-import transitionToChannel from "transitionToChannel" /* 5765 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7971 */;
+// Module 10285 (openLinkedUsersChannel)
+import transitionToChannel from "transitionToChannel" /* 5799 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8007 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
 import size from "module_2" /* 2 */;
 
 let c4, c6, onBeforeTransition, recipientIds, set, sortedPrivateChannels;

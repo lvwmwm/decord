@@ -1,23 +1,23 @@
-// Module ID: 15642
-// Function ID: 15643
+// Module ID: 15686
+// Function ID: 15687
 // Name: ActivityTrackingStore
-// Dependencies: [2145, 1233, 502, 2165, 2169, 5413, 5107, 1071, 1088, 510, 8354, 11822, 5047, 5903, 504, 572, 2]
+// Dependencies: [2145, 1233, 502, 2165, 2169, 5447, 5141, 1071, 1088, 510, 8390, 11860, 5081, 5937, 504, 572, 2]
 
-// Module 15642 (ActivityTrackingStore)
+// Module 15686 (ActivityTrackingStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import GameAnalyticsUtils from "GameAnalyticsUtils" /* 5903 */;
-import ActivitiesActionCreatorsDefault from "ActivitiesActionCreators" /* 11822 */;
+import GameAnalyticsUtils from "GameAnalyticsUtils" /* 5937 */;
+import ActivitiesActionCreatorsDefault from "ActivitiesActionCreators" /* 11860 */;
 import RunningGameStore from "RunningGameStore" /* 2145 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import DetectableGameStore from "DetectableGameStore" /* 2165 */;
 import LibraryApplicationStore from "LibraryApplicationStore" /* 2169 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5413 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5447 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -73,7 +73,7 @@ function updateActivity(applicationId) {
     applicationId = applicationId.applicationId;
     const self = this;
     const self2 = this;
-    const interval = new tmp3(5047).Interval();
+    const interval = new tmp3(5081).Interval();
     tmp12[applicationId] = interval;
     interval.start(tmp2, () => {
       updateActivity(applicationId);

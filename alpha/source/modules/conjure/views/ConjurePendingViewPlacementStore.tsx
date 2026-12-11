@@ -1,12 +1,12 @@
-// Module ID: 18977
-// Function ID: 18978
+// Module ID: 19023
+// Function ID: 19024
 // Name: ConjurePendingViewPlacementStore
-// Dependencies: [109, 504, 10808, 18978, 572, 2]
+// Dependencies: [109, 504, 10845, 19024, 572, 2]
 
-// Module 18977 (ConjurePendingViewPlacementStore)
+// Module 19023 (ConjurePendingViewPlacementStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10808 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10845 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import size from "module_2" /* 2 */;
 
@@ -94,7 +94,7 @@ let obj2 = {
   CONJURE_PROJECT_PUBLISH_STATUS_UPDATE: function handlePublishStatus(arg0) {
     let projectId;
     let views;
-    const f136397 = (id) => id.id === voiceChannel;
+    const f136660 = (id) => id.id === voiceChannel;
     ({ projectId, views } = arg0);
     if (null != obj3.byProject[projectId]) {
       if (null != views) {
@@ -102,7 +102,7 @@ let obj2 = {
         let tmp3 = null != activity;
         if (tmp3) {
           const views2 = views.views;
-          tmp3 = !views2.some(f136397);
+          tmp3 = !views2.some(f136660);
         }
         if (!tmp3) {
           let isConjureLiveResult;
@@ -110,14 +110,14 @@ let obj2 = {
           let tmp4 = null != voiceChannel;
           if (tmp4) {
             const views3 = views.views;
-            tmp4 = !views3.some(f136397);
+            tmp4 = !views3.some(f136660);
           }
           if (!tmp4) {
             obj = ConjurePublishTypes;
             isConjureLiveResult = obj.isConjureLive(tmp);
             const tmp5 = require;
             if (isConjureLiveResult) {
-              const tmp5Result = tmp5(18978);
+              const tmp5Result = tmp5(19024);
               const result = tmp5Result.conjurePendingViewPlacementDiffers(views, tmp2);
               let tmp9 = !result;
               if (tmp9) {

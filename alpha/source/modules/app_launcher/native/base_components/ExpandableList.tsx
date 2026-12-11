@@ -1,19 +1,19 @@
-// Module ID: 13028
-// Function ID: 13029
+// Module ID: 13071
+// Function ID: 13072
 // Name: ExpandableList
-// Dependencies: [32, 19, 17, 21, 5204, 5865, 1659, 5751, 6656, 6817, 1113, 5725, 2]
+// Dependencies: [32, 19, 17, 21, 5238, 5899, 1659, 5785, 6690, 6851, 1113, 5759, 2]
 // Exports: default
 
-// Module 13028 (ExpandableList)
+// Module 13071 (ExpandableList)
 import react_native from "react-native" /* 17 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import timing_timing from "timing/timing" /* 5751 */;
-import usePreviousDefault from "usePrevious" /* 5865 */;
-import timingPresets from "timingPresets" /* 6656 */;
+import timing_timing from "timing/timing" /* 5785 */;
+import usePreviousDefault from "usePrevious" /* 5899 */;
+import timingPresets from "timingPresets" /* 6690 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -51,7 +51,7 @@ export default function ExpandableList(onExpand) {
   let tmp21;
   let tmp22;
   let tmp23;
-  const f131754 = (fn, index) => {
+  const f132003 = (fn, index) => {
     const isLastRow = closure_1 && index === memo1.length - 1;
     return fn({ isLastRow });
   };
@@ -169,7 +169,7 @@ export default function ExpandableList(onExpand) {
     onLayout: function handleCollapsedListLayout(nativeEvent) {
       const result = sharedValue.set(nativeEvent.nativeEvent.layout.height);
     },
-    children: memo.map(f131754)
+    children: memo.map(f132003)
   };
   View = _modDef1659.View;
   const tmp26 = metroImportAll;
@@ -187,7 +187,7 @@ export default function ExpandableList(onExpand) {
         },
       accessibilityElementsHidden: !first,
       importantForAccessibility: "no-hide-descendants",
-      children: memo1.map(f131754)
+      children: memo1.map(f132003)
     };
     tmp27Result = tmp27(tmp28, obj7);
   }
@@ -196,7 +196,7 @@ export default function ExpandableList(onExpand) {
   if (showsExpandCTAOverride) {
     let stringResult;
     let stringResult1;
-    const TableRow = tmp10(6817).TableRow;
+    const TableRow = tmp10(6851).TableRow;
     if (first) {
       const intl2 = tmp10(1113).intl;
       stringResult = intl2.string(tmp10(1113).t.nPGLFQ);
@@ -218,7 +218,7 @@ export default function ExpandableList(onExpand) {
       end: true
     };
     obj10 = { style: tmp.expandCTALabelContainer, children: metroRequire(Text, obj12) };
-    Text = tmp10(5725).Text;
+    Text = tmp10(5759).Text;
     const intl3 = tmp10(1113).intl;
     if (first) {
       stringResult1 = intl3.string(tmp10(1113).t.nPGLFQ);

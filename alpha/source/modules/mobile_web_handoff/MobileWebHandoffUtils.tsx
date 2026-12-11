@@ -1,9 +1,9 @@
-// Module ID: 9564
-// Function ID: 9565
+// Module ID: 9599
+// Function ID: 9600
 // Name: MobileWebHandoffUtils
 // Dependencies: [5, 1071, 1271, 1287, 2]
 
-// Module 9564 (MobileWebHandoffUtils)
+// Module 9599 (MobileWebHandoffUtils)
 import Constants from "Constants" /* 1071 */;
 import v1 from "v1" /* 1271 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;

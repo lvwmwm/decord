@@ -1,9 +1,9 @@
-// Module ID: 9994
-// Function ID: 9995
+// Module ID: 10029
+// Function ID: 10030
 // Name: ScheduledMessageStore
 // Dependencies: [504, 572, 2]
 
-// Module 9994 (ScheduledMessageStore)
+// Module 10029 (ScheduledMessageStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

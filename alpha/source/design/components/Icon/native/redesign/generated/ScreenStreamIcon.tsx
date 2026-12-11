@@ -1,14 +1,14 @@
-// Module ID: 7876
-// Function ID: 7877
+// Module ID: 7912
+// Function ID: 7913
 // Name: ScreenStreamIcon
-// Dependencies: [19, 21, 575, 5920, 7877, 2]
+// Dependencies: [19, 21, 575, 5954, 7913, 2]
 // Exports: ScreenStreamIcon
 
-// Module 7876 (ScreenStreamIcon)
+// Module 7912 (ScreenStreamIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5920 */;
-import AssetRegistry from "AssetRegistry" /* 7877 */;
+import BaseIconImage2 from "BaseIconImage" /* 5954 */;
+import AssetRegistry from "AssetRegistry" /* 7913 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

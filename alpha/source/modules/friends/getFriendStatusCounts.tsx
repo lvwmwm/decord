@@ -1,13 +1,13 @@
-// Module ID: 19595
-// Function ID: 19596
+// Module ID: 19642
+// Function ID: 19643
 // Name: getFriendStatusCounts
-// Dependencies: [5586, 5146, 1071, 2]
+// Dependencies: [5620, 5180, 1071, 2]
 // Exports: default
 
-// Module 19595 (getFriendStatusCounts)
+// Module 19642 (getFriendStatusCounts)
 import Constants from "Constants" /* 1071 */;
-import PresenceStore from "PresenceStore" /* 5586 */;
-import RelationshipStore from "RelationshipStore" /* 5146 */;
+import PresenceStore from "PresenceStore" /* 5620 */;
+import RelationshipStore from "RelationshipStore" /* 5180 */;
 import size from "module_2" /* 2 */;
 
 const StatusTypes = Constants.StatusTypes;

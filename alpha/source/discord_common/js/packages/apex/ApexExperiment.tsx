@@ -46,7 +46,7 @@ export default function createApexExperimentCommon(definition, registerExperimen
   let closure_8 = null;
   let obj = {
     definition,
-    useConfig(location, autoTrackExposure) {
+    useConfig(location, NO_EXPOSURE) {
       let _location;
       let revision;
       registerExperiment = location;
@@ -95,9 +95,9 @@ export default function createApexExperimentCommon(definition, registerExperimen
         tmp12 = useAsEligibility;
       }
       let closure_9 = tmp14;
-      autoTrackExposure = undefined;
-      if (autoTrackExposure != null) {
-        autoTrackExposure = autoTrackExposure.autoTrackExposure;
+      let autoTrackExposure;
+      if (NO_EXPOSURE != null) {
+        autoTrackExposure = NO_EXPOSURE.autoTrackExposure;
       }
       let closure_10 = tmp16;
       const items2 = [tmp16, tmp, first, trackedVariantId, revision, location.location, isOverride, prop, useAsEligibility, tmp14];

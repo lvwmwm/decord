@@ -1,12 +1,12 @@
-// Module ID: 9860
-// Function ID: 9861
+// Module ID: 9895
+// Function ID: 9896
 // Name: FramesActionCreators
-// Dependencies: [5, 5409, 9861, 9862, 5400, 2]
+// Dependencies: [5, 5443, 9896, 9897, 5434, 2]
 
-// Module 9860 (FramesActionCreators)
-import launchFrameAll from "launchFrame" /* 9862 */;
+// Module 9895 (FramesActionCreators)
+import launchFrameAll from "launchFrame" /* 9897 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import VoiceStateStore from "VoiceStateStore" /* 5409 */;
+import VoiceStateStore from "VoiceStateStore" /* 5443 */;
 import size from "module_2" /* 2 */;
 
 let c2;

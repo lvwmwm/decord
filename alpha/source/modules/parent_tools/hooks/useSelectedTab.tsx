@@ -1,16 +1,16 @@
-// Module ID: 16848
-// Function ID: 16849
+// Module ID: 16891
+// Function ID: 16892
 // Name: useSelectedTab
-// Dependencies: [8300, 8301, 1071, 563, 8302, 1258, 2]
+// Dependencies: [8336, 8337, 1071, 563, 8338, 1258, 2]
 // Exports: default
 
-// Module 16848 (useSelectedTab)
+// Module 16891 (useSelectedTab)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8302 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8300 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8301 */;
+import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8338 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8336 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8337 */;
 import size from "module_2" /* 2 */;
 
 let FamilyCenterSubPages;
@@ -27,11 +27,11 @@ export default function useSelectedMyFamilyTab() {
   let selectedTab;
   let obj = {
     selectedTab: obj2.useStateFromStores(items, () => selectedTab.getSelectedTab()),
-    handleTabChange(tab) {
+    handleTabChange(dependencyMap) {
       const obj = FamilyCenterActionCreatorsDefault;
-      tab = obj.selectTab(tab);
+      const tab = obj.selectTab(dependencyMap);
       const obj2 = AnalyticsUtilsDefault;
-      const obj3 = { action: TabChange.TabChange, tab };
+      const obj3 = { action: TabChange.TabChange, tab: dependencyMap };
       obj2.track(constants.FAMILY_CENTER_ACTION, obj3);
     }
   };

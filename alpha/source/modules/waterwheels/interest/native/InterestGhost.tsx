@@ -1,15 +1,15 @@
-// Module ID: 18524
-// Function ID: 18525
+// Module ID: 18569
+// Function ID: 18570
 // Name: InterestGhost
-// Dependencies: [19, 17, 21, 5204, 575, 2]
+// Dependencies: [19, 17, 21, 5238, 575, 2]
 // Exports: default
 
-// Module 18524 (InterestGhost)
+// Module 18569 (InterestGhost)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;

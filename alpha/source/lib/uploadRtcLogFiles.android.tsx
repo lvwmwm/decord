@@ -1,10 +1,10 @@
-// Module ID: 10947
-// Function ID: 10948
+// Module ID: 10984
+// Function ID: 10985
 // Name: uploadRtcLogFiles
-// Dependencies: [5, 1071, 3, 8804, 5878, 1287, 2]
+// Dependencies: [5, 1071, 3, 8840, 5912, 1287, 2]
 // Exports: uploadRtcLogFiles
 
-// Module 10947 (uploadRtcLogFiles)
+// Module 10984 (uploadRtcLogFiles)
 import LoggerDefault from "Logger" /* 3 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;

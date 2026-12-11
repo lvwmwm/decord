@@ -1,10 +1,10 @@
-// Module ID: 6535
-// Function ID: 6536
+// Module ID: 6569
+// Function ID: 6570
 // Name: NitroFileUploadExperiments
 // Dependencies: [1391, 1453, 2]
 // Exports: getNitroFileUploadLimitBytes, getNitroFileUploadRolloutConfig, getNitroFileUploadRolloutCopy, useNitroFileUploadRolloutEnabled, useNonNitroFileUploadMarketingEnabled
 
-// Module 6535 (NitroFileUploadExperiments)
+// Module 6569 (NitroFileUploadExperiments)
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import ApexExperiment_mod from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;

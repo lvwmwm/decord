@@ -1,15 +1,15 @@
-// Module ID: 18895
-// Function ID: 18896
+// Module ID: 18941
+// Function ID: 18942
 // Name: useMainTabsChannelScreenStyles
-// Dependencies: [19, 17, 5204, 575, 1659, 2]
+// Dependencies: [19, 17, 5238, 575, 1659, 2]
 // Exports: useMainTabsChannelScreenStyles
 
-// Module 18895 (useMainTabsChannelScreenStyles)
+// Module 18941 (useMainTabsChannelScreenStyles)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

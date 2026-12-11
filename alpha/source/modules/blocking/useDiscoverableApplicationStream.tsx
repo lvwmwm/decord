@@ -1,13 +1,13 @@
-// Module ID: 10580
-// Function ID: 10581
+// Module ID: 10616
+// Function ID: 10617
 // Name: useDiscoverableApplicationStream
-// Dependencies: [5785, 5146, 1071, 504, 2]
+// Dependencies: [5819, 5180, 1071, 504, 2]
 // Exports: default
 
-// Module 10580 (useDiscoverableApplicationStream)
+// Module 10616 (useDiscoverableApplicationStream)
 import Constants from "Constants" /* 1071 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5785 */;
-import RelationshipStore from "RelationshipStore" /* 5146 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5819 */;
+import RelationshipStore from "RelationshipStore" /* 5180 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

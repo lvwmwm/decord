@@ -1,15 +1,15 @@
-// Module ID: 19373
-// Function ID: 19374
+// Module ID: 19420
+// Function ID: 19421
 // Name: ConjureHomeBackdrop
-// Dependencies: [19, 17, 21, 6013, 5716, 575, 5212, 5752, 8062, 2]
+// Dependencies: [19, 17, 21, 6047, 5750, 575, 5246, 5786, 8098, 2]
 
-// Module 19373 (ConjureHomeBackdrop)
+// Module 19420 (ConjureHomeBackdrop)
 import nativeDefault from "native" /* 575 */;
-import design_shared from "design/shared" /* 5212 */;
-import useToken from "useToken" /* 5716 */;
-import LinearGradientDefault from "LinearGradient" /* 5752 */;
-import useTheme from "useTheme" /* 6013 */;
-import inlineStyles from "inlineStyles" /* 8062 */;
+import design_shared from "design/shared" /* 5246 */;
+import useToken from "useToken" /* 5750 */;
+import LinearGradientDefault from "LinearGradient" /* 5786 */;
+import useTheme from "useTheme" /* 6047 */;
+import inlineStyles from "inlineStyles" /* 8098 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -45,9 +45,9 @@ const memoResult = react.memo(function ConjureHomeBackdrop() {
     size = { style: _false.absoluteFill, width: "100%", height: "100%", children: items2 };
     const obj6 = { children: metroRequire(RadialGradient, obj7) };
     const tmp4Result = inlineStylesDefault;
-    const Defs = tmp(8062).Defs;
+    const Defs = tmp(8098).Defs;
     obj7 = { id: "conjureHomeBackdropFalloff", cx: "0.5", cy: "1", rx: "1", ry: "1.04", fx: "0.5", fy: "1", children: items1 };
-    RadialGradient = tmp(8062).RadialGradient;
+    RadialGradient = tmp(8098).RadialGradient;
     const obj8 = { offset: "0.39", stopColor: token, stopOpacity: 1 };
     items1 = [hasOwnProperty(inlineStyles.Stop, obj8), ];
     const obj9 = { offset: "1", stopColor: token, stopOpacity: 0 };

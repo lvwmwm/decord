@@ -1,18 +1,18 @@
-// Module ID: 11551
-// Function ID: 11552
+// Module ID: 11589
+// Function ID: 11590
 // Name: SavedMessageUtils
-// Dependencies: [5, 19, 5057, 502, 5053, 1071, 1113, 2175, 504, 7971, 7694, 5379, 2]
+// Dependencies: [5, 19, 5091, 502, 5087, 1071, 1113, 2175, 504, 8007, 7728, 5413, 2]
 // Exports: savedMessageJumpToMessage, useDueInString, useSavedMessageChannel
 
-// Module 11551 (SavedMessageUtils)
+// Module 11589 (SavedMessageUtils)
 import intl2 from "intl" /* 1113 */;
 import _modDef2175 from "module_2175" /* 2175 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7971 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8007 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ChannelRecord from "ChannelRecord" /* 5057 */;
+import ChannelRecord from "ChannelRecord" /* 5091 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

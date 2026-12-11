@@ -1,17 +1,17 @@
-// Module ID: 20423
-// Function ID: 20424
+// Module ID: 20471
+// Function ID: 20472
 // Name: FavoriteManager
-// Dependencies: [5, 502, 5056, 18387, 1071, 10749, 5078, 7580, 2]
+// Dependencies: [5, 502, 5090, 18432, 1071, 10785, 5112, 7614, 2]
 
-// Module 20423 (FavoriteManager)
+// Module 20471 (FavoriteManager)
 import Constants from "Constants" /* 1071 */;
-import FavoritesUtils from "FavoritesUtils" /* 5078 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10749 */;
+import FavoritesUtils from "FavoritesUtils" /* 5112 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 10785 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import FavoriteStore from "FavoriteStore" /* 5056 */;
-import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 18387 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
+import FavoriteStore from "FavoriteStore" /* 5090 */;
+import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 18432 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
 import size from "module_2" /* 2 */;
 
 let closure_1, closure_2;

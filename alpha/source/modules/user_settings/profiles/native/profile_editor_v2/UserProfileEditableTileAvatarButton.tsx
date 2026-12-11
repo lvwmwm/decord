@@ -1,18 +1,18 @@
-// Module ID: 16521
-// Function ID: 16522
+// Module ID: 16570
+// Function ID: 16571
 // Name: UserProfileEditableTileAvatarButton
-// Dependencies: [19, 8664, 21, 7627, 7654, 504, 16522, 16523, 2]
+// Dependencies: [19, 8700, 21, 7661, 7688, 504, 16571, 16572, 2]
 // Exports: default
 
-// Module 16521 (UserProfileEditableTileAvatarButton)
+// Module 16570 (UserProfileEditableTileAvatarButton)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7627 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7654 */;
-import useOpenChangeAvatarActionSheetDefault from "useOpenChangeAvatarActionSheet" /* 16522 */;
-import EditableTileAvatarButtonDefault from "EditableTileAvatarButton" /* 16523 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7661 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7688 */;
+import useOpenChangeAvatarActionSheetDefault from "useOpenChangeAvatarActionSheet" /* 16571 */;
+import EditableTileAvatarButtonDefault from "EditableTileAvatarButton" /* 16572 */;
 import react from "react" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8664 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8700 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

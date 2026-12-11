@@ -1,10 +1,10 @@
-// Module ID: 5523
-// Function ID: 5524
+// Module ID: 5557
+// Function ID: 5558
 // Name: getExternalPipTileNativeId
 // Dependencies: [2]
 // Exports: getExternalPipTileNativeId
 
-// Module 5523 (getExternalPipTileNativeId)
+// Module 5557 (getExternalPipTileNativeId)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/external_pip/getExternalPipTileNativeId.tsx");

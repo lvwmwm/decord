@@ -1,16 +1,16 @@
-// Module ID: 8557
-// Function ID: 8558
+// Module ID: 8593
+// Function ID: 8594
 // Name: ChannelLinkedToLobbySystemMessage
-// Dependencies: [2171, 1071, 8418, 8425, 8427, 2195, 1113, 8429, 2]
+// Dependencies: [2171, 1071, 8454, 8461, 8463, 2195, 1113, 8465, 2]
 // Exports: createChannelLinkedToLobbySystemMessage
 
-// Module 8557 (ChannelLinkedToLobbySystemMessage)
+// Module 8593 (ChannelLinkedToLobbySystemMessage)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8418 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8425 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8427 */;
+import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8454 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8461 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8463 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 import size from "module_2" /* 2 */;
 
@@ -46,7 +46,7 @@ export function createChannelLinkedToLobbySystemMessage(message) {
     tmpResult = HelpdeskUtilsDefault;
     const obj6 = { content: intl.formatToParts(intl2.t.gZfhOw, obj2) };
     intl = intl2.intl;
-    const merged = Object.assign(tmp(8429)(message));
+    const merged = Object.assign(tmp(8465)(message));
     return obj6;
   }
 }

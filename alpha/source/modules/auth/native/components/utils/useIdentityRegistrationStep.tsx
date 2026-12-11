@@ -1,19 +1,19 @@
-// Module ID: 18131
-// Function ID: 18132
+// Module ID: 18176
+// Function ID: 18177
 // Name: useIdentityRegistrationStep
-// Dependencies: [5, 32, 19, 18122, 18123, 1071, 1506, 18119, 1113, 18132, 5959, 7289, 18129, 1091, 18121, 1507, 7304, 7298, 7940, 2]
+// Dependencies: [5, 32, 19, 18167, 18168, 1071, 1506, 18164, 1113, 18177, 5993, 7323, 18174, 1091, 18166, 1507, 7338, 7332, 7976, 2]
 // Exports: useIdentityRegistrationStep
 
-// Module 18131 (useIdentityRegistrationStep)
+// Module 18176 (useIdentityRegistrationStep)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
-import PhoneOrEmailUtils from "PhoneOrEmailUtils" /* 7304 */;
-import ValidationUtilsDefault from "ValidationUtils" /* 7940 */;
+import PhoneOrEmailUtils from "PhoneOrEmailUtils" /* 7338 */;
+import ValidationUtilsDefault from "ValidationUtils" /* 7976 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 18122 */;
-import RegistrationConstants from "RegistrationConstants" /* 18123 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 18167 */;
+import RegistrationConstants from "RegistrationConstants" /* 18168 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

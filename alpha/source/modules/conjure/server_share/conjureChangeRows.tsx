@@ -1,13 +1,13 @@
-// Module ID: 19070
-// Function ID: 19071
+// Module ID: 19116
+// Function ID: 19117
 // Name: conjureChangeRows
-// Dependencies: [1113, 4345, 5388, 2]
+// Dependencies: [1113, 4379, 5422, 2]
 // Exports: conjureMakePersonalRows, conjureMoveRows, conjureShareRows
 
-// Module 19070 (conjureChangeRows)
+// Module 19116 (conjureChangeRows)
 import intl8 from "intl" /* 1113 */;
-import _modDef4345 from "module_4345" /* 4345 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5388 */;
+import _modDef4379 from "module_4379" /* 4379 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5422 */;
 import size from "module_2" /* 2 */;
 
 function conjureLeaveServerRows(canRemoveBot) {
@@ -22,7 +22,7 @@ function conjureLeaveServerRows(canRemoveBot) {
     const intl = intl8.intl;
     const formatToPlainString = intl.formatToPlainString;
     canRemoveBot = canRemoveBot.canRemoveBot;
-    const tmp5 = _modDef4345;
+    const tmp5 = _modDef4379;
     if (canRemoveBot) {
       PDLHwR = tmp5["cU/7df"];
       tmp = tmp4;
@@ -40,7 +40,7 @@ function conjureLeaveServerRows(canRemoveBot) {
       const listFormat = new Intl.ListFormat(tmp2(1113).intl.currentLocale, { type: "conjunction" });
       const channelNames = canRemoveBot.channelNames;
       const push = items.push;
-      const obj3 = { key: "channels", text: intl2.formatToPlainString(tmp(4345).DbZ8af, obj4) };
+      const obj3 = { key: "channels", text: intl2.formatToPlainString(tmp(4379).DbZ8af, obj4) };
       const formatResult = listFormat.format(channelNames.map((item) => "#" + item));
       intl2 = tmp2(1113).intl;
       obj4 = { channels: formatResult };
@@ -60,14 +60,14 @@ export function conjureShareRows(stateFromStores, name) {
   let intl6;
   let intl7;
   let obj3;
-  const obj = { key: "bots", text: intl.string(_modDef4345.eSpjGV) };
+  const obj = { key: "bots", text: intl.string(_modDef4379.eSpjGV) };
   intl = intl8.intl;
   const items = [obj, , ];
-  const obj2 = { key: "location", text: intl2.formatToPlainString(_modDef4345.c3xGbr, obj3) };
+  const obj2 = { key: "location", text: intl2.formatToPlainString(_modDef4379.c3xGbr, obj3) };
   intl2 = intl8.intl;
   obj3 = { server: name };
   items[1] = obj2;
-  const obj4 = { key: "test_app", text: intl3.string(_modDef4345["+5f47F"]) };
+  const obj4 = { key: "test_app", text: intl3.string(_modDef4379["+5f47F"]) };
   intl3 = intl8.intl;
   items[2] = obj4;
   let supported_surfaces;
@@ -88,24 +88,24 @@ export function conjureShareRows(stateFromStores, name) {
   HermesBuiltin.arraySpread(items1, prop, tmp5);
   if (items1.includes(ConjureProjectTypes.ConjureSupportedSurface.PROFILE_WIDGET)) {
     const push = items.push;
-    const obj5 = { key: "profile_widget", text: intl4.string(_modDef4345.u6ckHo) };
+    const obj5 = { key: "profile_widget", text: intl4.string(_modDef4379.u6ckHo) };
     intl4 = tmp2(1113).intl;
     push(obj5);
   }
   if (items1.includes(ConjureProjectTypes.ConjureSupportedSurface.OVERLAY)) {
     const push2 = items.push;
-    const obj6 = { key: "overlay", text: intl5.string(_modDef4345.UZHlmt) };
+    const obj6 = { key: "overlay", text: intl5.string(_modDef4379.UZHlmt) };
     intl5 = tmp2(1113).intl;
     push2(obj6);
   }
   if (items1.includes(ConjureProjectTypes.ConjureSupportedSurface.AUTOMOD)) {
     const push3 = items.push;
-    const obj7 = { key: "automod", text: intl6.string(_modDef4345.IPtiUf) };
+    const obj7 = { key: "automod", text: intl6.string(_modDef4379.IPtiUf) };
     intl6 = tmp2(1113).intl;
     push3(obj7);
   }
   const push4 = items.push;
-  const obj8 = { key: "collaboration", text: intl7.string(_modDef4345["s3/5nF"]) };
+  const obj8 = { key: "collaboration", text: intl7.string(_modDef4379["s3/5nF"]) };
   intl7 = tmp2(1113).intl;
   push4(obj8);
   return items;
@@ -115,11 +115,11 @@ export function conjureMoveRows(stateFromStores, target, name) {
   let intl2;
   let intl3;
   let obj2;
-  const obj = { key: "server", text: intl.formatToPlainString(_modDef4345.YFZDXO, obj2) };
+  const obj = { key: "server", text: intl.formatToPlainString(_modDef4379.YFZDXO, obj2) };
   intl = intl8.intl;
   obj2 = { server: name };
   const items = [obj, ...conjureLeaveServerRows(target)];
-  const obj3 = { key: "settings", text: intl2.string(_modDef4345.F058cu) };
+  const obj3 = { key: "settings", text: intl2.string(_modDef4379.F058cu) };
   intl2 = intl8.intl;
   items[tmp4] = obj3;
   const prop = stateFromStores.collaborator_role_ids;
@@ -132,7 +132,7 @@ export function conjureMoveRows(stateFromStores, target, name) {
   }
   if (num > 0) {
     const push = items.push;
-    const obj4 = { key: "collaboration", text: intl3.string(_modDef4345.SDpkkt) };
+    const obj4 = { key: "collaboration", text: intl3.string(_modDef4379.SDpkkt) };
     intl3 = intl8.intl;
     push(obj4);
   }
@@ -152,7 +152,7 @@ export function conjureMakePersonalRows(supported_surfaces, target, hasPreviewBu
   const items = [...conjureLeaveServerRows(target)];
   if (flag) {
     const push = items.push;
-    const obj = { key: "test_app", text: intl.string(_modDef4345.jKXaUH) };
+    const obj = { key: "test_app", text: intl.string(_modDef4379.jKXaUH) };
     intl = intl8.intl;
     push(obj);
   }
@@ -163,7 +163,7 @@ export function conjureMakePersonalRows(supported_surfaces, target, hasPreviewBu
   }
   if (true === hasItem) {
     const push2 = items.push;
-    const obj2 = { key: "profile_widget", text: intl2.string(_modDef4345.HHZxrL) };
+    const obj2 = { key: "profile_widget", text: intl2.string(_modDef4379.HHZxrL) };
     intl2 = intl8.intl;
     push2(obj2);
   }
@@ -174,23 +174,23 @@ export function conjureMakePersonalRows(supported_surfaces, target, hasPreviewBu
   }
   if (true === hasItem1) {
     const push3 = items.push;
-    const obj3 = { key: "overlay", text: intl3.string(_modDef4345.rVTFDs) };
+    const obj3 = { key: "overlay", text: intl3.string(_modDef4379.rVTFDs) };
     intl3 = intl8.intl;
     push3(obj3);
   }
   const obj4 = ConjureProjectTypes;
   if (obj4.isProjectGuildCollaborationEnabled(supported_surfaces)) {
     const push4 = items.push;
-    const obj5 = { key: "collaboration", text: intl4.string(_modDef4345["+a1lOS"]) };
+    const obj5 = { key: "collaboration", text: intl4.string(_modDef4379["+a1lOS"]) };
     intl4 = tmp19(1113).intl;
     push4(obj5);
   }
   const push5 = items.push;
-  const obj6 = { key: "only_you", text: intl5.string(_modDef4345.TrTx1Z) };
+  const obj6 = { key: "only_you", text: intl5.string(_modDef4379.TrTx1Z) };
   intl5 = tmp19(1113).intl;
   push5(obj6);
   const push6 = items.push;
-  const obj7 = { key: "location", text: intl6.string(_modDef4345["GC/COK"]) };
+  const obj7 = { key: "location", text: intl6.string(_modDef4379["GC/COK"]) };
   intl6 = tmp19(1113).intl;
   push6(obj7);
   return items;

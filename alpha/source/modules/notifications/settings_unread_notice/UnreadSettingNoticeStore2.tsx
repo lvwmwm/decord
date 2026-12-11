@@ -1,9 +1,9 @@
-// Module ID: 11728
-// Function ID: 11729
+// Module ID: 11766
+// Function ID: 11767
 // Name: UnreadSettingNoticeStore2
-// Dependencies: [502, 5053, 5075, 5107, 6063, 1071, 6064, 1081, 1088, 11, 1407, 504, 11729, 572, 2]
+// Dependencies: [502, 5087, 5109, 5141, 6097, 1071, 6098, 1081, 1088, 11, 1407, 504, 11767, 572, 2]
 
-// Module 11728 (UnreadSettingNoticeStore2)
+// Module 11766 (UnreadSettingNoticeStore2)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -11,18 +11,18 @@ import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import ReadStateConstants from "ReadStateConstants" /* 6064 */;
-import notficationSettingsChannelFlagUtils from "notficationSettingsChannelFlagUtils" /* 11729 */;
+import ReadStateConstants from "ReadStateConstants" /* 6098 */;
+import notficationSettingsChannelFlagUtils from "notficationSettingsChannelFlagUtils" /* 11767 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6063 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import GuildStore from "GuildStore" /* 5109 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6097 */;
 import size from "module_2" /* 2 */;
 
 let guild;
 
-const f101994 = () => {
+const f102180 = () => {
   let flag = false;
   if (null != closure_16) {
     flag = false;
@@ -57,7 +57,7 @@ function startInterval() {
   }
   if (UserGuildSettingsStore.useNewNotifications) {
     const _setInterval = setInterval;
-    interval = setInterval(f101994, 15 * DurationsDefault.Millis.SECOND);
+    interval = setInterval(f102180, 15 * DurationsDefault.Millis.SECOND);
   }
   return false;
 }
@@ -276,7 +276,7 @@ const obj5 = {
     }
     if (UserGuildSettingsStore.useNewNotifications) {
       const _setInterval = setInterval;
-      interval = setInterval(f101994, 15 * DurationsDefault.Millis.SECOND);
+      interval = setInterval(f102180, 15 * DurationsDefault.Millis.SECOND);
     }
     let closure_0 = Date.now() - WEEK;
     const arr = SnowflakeUtilsDefault;

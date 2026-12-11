@@ -1,18 +1,18 @@
-// Module ID: 13801
-// Function ID: 13802
+// Module ID: 13841
+// Function ID: 13842
 // Name: useFavoritesGuildChannelFilter
-// Dependencies: [19, 5053, 5136, 5056, 1071, 504, 8979, 5078, 1257, 2]
+// Dependencies: [19, 5087, 5170, 5090, 1071, 504, 9015, 5112, 1257, 2]
 // Exports: default
 
-// Module 13801 (useFavoritesGuildChannelFilter)
+// Module 13841 (useFavoritesGuildChannelFilter)
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import FavoritesUtils from "FavoritesUtils" /* 5078 */;
-import _mod8979 from "module_8979" /* 8979 */;
+import FavoritesUtils from "FavoritesUtils" /* 5112 */;
+import _mod9015 from "module_9015" /* 9015 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
-import FavoriteStore from "FavoriteStore" /* 5056 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import PermissionStore from "PermissionStore" /* 5170 */;
+import FavoriteStore from "FavoriteStore" /* 5090 */;
 import size from "module_2" /* 2 */;
 
 let type;
@@ -29,7 +29,7 @@ export default function useFavoritesGuildChannelFilter() {
   const items1 = [stateFromStores];
   return react.useCallback((type, arg1) => {
     type = type.type;
-    if (_mod8979.AutocompleterResultTypes.USER === type) {
+    if (_mod9015.AutocompleterResultTypes.USER === type) {
       const dMChannelFromUserId = ChannelStore.getDMChannelFromUserId(type.record.id);
       let tmp15 = !(!arg1 && null == dMChannelFromUserId);
       const tmp13 = !arg1 && null == dMChannelFromUserId;
@@ -38,11 +38,11 @@ export default function useFavoritesGuildChannelFilter() {
         const tmp17 = null == dMChannelFromUserId || null == stateFromStores[dMChannelFromUserId.id];
       }
       return tmp15;
-    } else if (_mod8979.AutocompleterResultTypes.GROUP_DM === type) {
+    } else if (_mod9015.AutocompleterResultTypes.GROUP_DM === type) {
       return null == stateFromStores[type.record.id];
     } else {
-      if (_mod8979.AutocompleterResultTypes.TEXT_CHANNEL !== type) {
-        if (_mod8979.AutocompleterResultTypes.VOICE_CHANNEL !== type) {
+      if (_mod9015.AutocompleterResultTypes.TEXT_CHANNEL !== type) {
+        if (_mod9015.AutocompleterResultTypes.VOICE_CHANNEL !== type) {
           const tmpResult = GlobalUtils;
           return tmpResult.assertNever(type);
         }

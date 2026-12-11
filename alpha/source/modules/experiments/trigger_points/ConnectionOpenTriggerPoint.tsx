@@ -1,12 +1,12 @@
-// Module ID: 15578
-// Function ID: 15579
+// Module ID: 15622
+// Function ID: 15623
 // Name: ConnectionOpenTriggerPoint
-// Dependencies: [5624, 15579, 10257, 2]
+// Dependencies: [5658, 15623, 10292, 2]
 
-// Module 15578 (ConnectionOpenTriggerPoint)
-import ExperimentConstants from "ExperimentConstants" /* 5624 */;
-import Helpers from "Helpers" /* 10257 */;
-import ContentInventoryExperiments from "ContentInventoryExperiments" /* 15579 */;
+// Module 15622 (ConnectionOpenTriggerPoint)
+import ExperimentConstants from "ExperimentConstants" /* 5658 */;
+import Helpers from "Helpers" /* 10292 */;
+import ContentInventoryExperiments from "ContentInventoryExperiments" /* 15623 */;
 import size from "module_2" /* 2 */;
 
 const CommonTriggerPoints = ExperimentConstants.CommonTriggerPoints;

@@ -1,11 +1,11 @@
-// Module ID: 18596
-// Function ID: 18597
+// Module ID: 18641
+// Function ID: 18642
 // Name: useGuildsBarGuildMediaState
-// Dependencies: [15596, 504, 2]
+// Dependencies: [15640, 504, 2]
 // Exports: default
 
-// Module 18596 (useGuildsBarGuildMediaState)
-import GuildMediaStateStore from "GuildMediaStateStore" /* 15596 */;
+// Module 18641 (useGuildsBarGuildMediaState)
+import GuildMediaStateStore from "GuildMediaStateStore" /* 15640 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

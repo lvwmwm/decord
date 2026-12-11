@@ -1,14 +1,14 @@
-// Module ID: 19139
-// Function ID: 19140
+// Module ID: 19186
+// Function ID: 19187
 // Name: useConjureRemixNotice
-// Dependencies: [19, 7830, 504, 10772, 1113, 4345, 2]
+// Dependencies: [19, 7865, 504, 10809, 1113, 4379, 2]
 // Exports: default, useConjureRemixStartedAt
 
-// Module 19139 (useConjureRemixNotice)
-import _modDef4345 from "module_4345" /* 4345 */;
-import conjureRemixConnection from "conjureRemixConnection" /* 10772 */;
+// Module 19186 (useConjureRemixNotice)
+import _modDef4379 from "module_4379" /* 4379 */;
+import conjureRemixConnection from "conjureRemixConnection" /* 10809 */;
 import react from "react" /* 19 */;
-import ConjureRemixStore from "ConjureRemixStore" /* 7830 */;
+import ConjureRemixStore from "ConjureRemixStore" /* 7865 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -29,10 +29,10 @@ export default function useConjureRemixNotice(arg0) {
   [][0] = arg0;
   let tmp5 = null;
   if (null != stateFromStores) {
-    const obj2 = { message: intl.format(_modDef4345.Up6Ssw, obj3), retry: obj4 };
+    const obj2 = { message: intl.format(_modDef4379.Up6Ssw, obj3), retry: obj4 };
     intl = tmp(1113).intl;
     obj3 = { reason: stateFromStores };
-    obj4 = { text: intl2.string(_modDef4345["ywA+ET"]), onClick: tmp4 };
+    obj4 = { text: intl2.string(_modDef4379["ywA+ET"]), onClick: tmp4 };
     intl2 = tmp(1113).intl;
     tmp5 = obj2;
   }

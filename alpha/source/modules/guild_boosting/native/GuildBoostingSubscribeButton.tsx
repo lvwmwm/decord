@@ -1,18 +1,18 @@
-// Module ID: 13539
-// Function ID: 13540
+// Module ID: 13582
+// Function ID: 13583
 // Name: GuildBoostingSubscribeButton
-// Dependencies: [5, 19, 17, 8469, 6058, 1071, 1391, 21, 13489, 5772, 6056, 13540, 1506, 7627, 563, 1402, 13488, 5739, 1113, 6780, 2]
+// Dependencies: [5, 19, 17, 8505, 6092, 1071, 1391, 21, 13532, 5806, 6090, 13583, 1506, 7661, 563, 1402, 13531, 5773, 1113, 6814, 2]
 // Exports: default
 
-// Module 13539 (GuildBoostingSubscribeButton)
+// Module 13582 (GuildBoostingSubscribeButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import PremiumGuildSubscribeConstants from "PremiumGuildSubscribeConstants" /* 6058 */;
-import GuildBoostPurchasingUtils from "GuildBoostPurchasingUtils" /* 13489 */;
+import PremiumGuildSubscribeConstants from "PremiumGuildSubscribeConstants" /* 6092 */;
+import GuildBoostPurchasingUtils from "GuildBoostPurchasingUtils" /* 13532 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8469 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8505 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

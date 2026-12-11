@@ -1,12 +1,12 @@
-// Module ID: 18775
-// Function ID: 18776
+// Module ID: 18821
+// Function ID: 18822
 // Name: useGetOrFetchNotificationCenterItemApplications
-// Dependencies: [19, 9044, 7633, 2]
+// Dependencies: [19, 9080, 7667, 2]
 // Exports: useGetOrFetchNotificationCenterItemsApplications
 
-// Module 18775 (useGetOrFetchNotificationCenterItemApplications)
-import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7633 */;
-import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9044 */;
+// Module 18821 (useGetOrFetchNotificationCenterItemApplications)
+import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7667 */;
+import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9080 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,24 +1,24 @@
-// Module ID: 19996
-// Function ID: 19997
+// Module ID: 20043
+// Function ID: 20044
 // Name: useVoicePanelDockStatus
-// Dependencies: [32, 19, 5397, 5412, 502, 5413, 6044, 1389, 5409, 18706, 5411, 6705, 11620, 504, 1088, 572, 2]
+// Dependencies: [32, 19, 5431, 5446, 502, 5447, 6078, 1389, 5443, 18751, 5445, 6739, 11658, 504, 1088, 572, 2]
 // Exports: default
 
-// Module 19996 (useVoicePanelDockStatus)
+// Module 20043 (useVoicePanelDockStatus)
 import DurationsDefault from "Durations" /* 1088 */;
-import CallConstants from "CallConstants" /* 5411 */;
-import SoundboardConstants from "SoundboardConstants" /* 6705 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11620 */;
+import CallConstants from "CallConstants" /* 5445 */;
+import SoundboardConstants from "SoundboardConstants" /* 6739 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11658 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5397 */;
-import SoundboardStore from "SoundboardStore" /* 5412 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5431 */;
+import SoundboardStore from "SoundboardStore" /* 5446 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5413 */;
-import SpeakingStore from "SpeakingStore" /* 6044 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5447 */;
+import SpeakingStore from "SpeakingStore" /* 6078 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5409 */;
-import VoicePanelDockStatusStore from "VoicePanelDockStatusStore" /* 18706 */;
+import VoiceStateStore from "VoiceStateStore" /* 5443 */;
+import VoicePanelDockStatusStore from "VoicePanelDockStatusStore" /* 18751 */;
 import size from "module_2" /* 2 */;
 
 let importDefault, map, set, speakers, streamParticipants;

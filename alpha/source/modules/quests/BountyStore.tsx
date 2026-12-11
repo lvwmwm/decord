@@ -1,12 +1,12 @@
-// Module ID: 9685
-// Function ID: 9686
+// Module ID: 9720
+// Function ID: 9721
 // Name: BountyStore
-// Dependencies: [6076, 504, 572, 2]
+// Dependencies: [6110, 504, 572, 2]
 
-// Module 9685 (BountyStore)
+// Module 9720 (BountyStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AdCreativeType from "AdCreativeType" /* 6076 */;
+import AdCreativeType from "AdCreativeType" /* 6110 */;
 import size from "module_2" /* 2 */;
 
 function resetStateForDeliveredBounties(items) {

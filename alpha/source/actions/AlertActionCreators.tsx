@@ -1,10 +1,10 @@
-// Module ID: 5632
-// Function ID: 5633
+// Module ID: 5666
+// Function ID: 5667
 // Name: AlertActionCreators
-// Dependencies: [2, 5633]
+// Dependencies: [2, 5667]
 
-// Module 5632 (AlertActionCreators)
-import actions_AlertActionCreators from "actions/AlertActionCreators" /* 5633 */;
+// Module 5666 (AlertActionCreators)
+import actions_AlertActionCreators from "actions/AlertActionCreators" /* 5667 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("actions/AlertActionCreators.tsx");

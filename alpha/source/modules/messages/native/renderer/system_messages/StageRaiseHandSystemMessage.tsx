@@ -1,18 +1,18 @@
-// Module ID: 8507
-// Function ID: 8508
+// Module ID: 8543
+// Function ID: 8544
 // Name: StageRaiseHandSystemMessage
-// Dependencies: [6043, 5053, 5136, 1071, 1113, 2195, 8425, 11, 5814, 8427, 8429, 2]
+// Dependencies: [6077, 5087, 5170, 1071, 1113, 2195, 8461, 11, 5848, 8463, 8465, 2]
 // Exports: createStageRaiseHandSystemMessage
 
-// Module 8507 (StageRaiseHandSystemMessage)
+// Module 8543 (StageRaiseHandSystemMessage)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import intl5 from "intl" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8425 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8427 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6043 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8461 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8463 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6077 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import PermissionStore from "PermissionStore" /* 5170 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -61,7 +61,7 @@ export function createStageRaiseHandSystemMessage(message) {
     if (participant != null) {
       rtsState = participant.rtsState;
     }
-    canResult = rtsState === tmp(5814).RequestToSpeakStates.REQUESTED_TO_SPEAK;
+    canResult = rtsState === tmp(5848).RequestToSpeakStates.REQUESTED_TO_SPEAK;
   }
   if (canResult) {
     canResult = toISOStringResult === toISOStringResult1;
@@ -84,6 +84,6 @@ export function createStageRaiseHandSystemMessage(message) {
       tmp10 = obj5;
     }
   }
-  const merged = Object.assign(tmp6(8429)(message));
+  const merged = Object.assign(tmp6(8465)(message));
   return obj3;
 }

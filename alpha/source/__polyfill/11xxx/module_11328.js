@@ -1,15 +1,18 @@
 // Module ID: 11328
 // Function ID: 11329
-// Dependencies: [41, 42, 93, 95, 98, 11222]
+// Dependencies: [41, 42, 93, 95, 98, 11323, 11258, 11260]
 
 // Module 11328
-import AbstractParserWithWordBoundaryChecking from "AbstractParserWithWordBoundaryChecking" /* 11222 */;
+import Meridiem from "Meridiem" /* 11258 */;
+import AbstractParserWithWordBoundaryChecking from "AbstractParserWithWordBoundaryChecking" /* 11260 */;
+import NUMBER from "NUMBER" /* 11323 */;
 import _classCallCheck from "_classCallCheck" /* 41 */;
 import _createClass from "_createClass" /* 42 */;
-import map from "_possibleConstructorReturn" /* 93 */;
+import c3 from "_possibleConstructorReturn" /* 93 */;
 import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
 import _inherits from "_inherits" /* 98 */;
 
+let obj;
 function _isNativeReflectConstruct() {
   try {
     const _Boolean = Boolean;
@@ -25,14 +28,114 @@ function _isNativeReflectConstruct() {
   } catch (err) {
   }
 }
-class ZHHantCasualDateParser {
+function createTimeComponents(createParsingComponents, arg1, arg2, arg3, arg4) {
+  const parsingComponents = createParsingComponents.createParsingComponents();
+  let parsed = parseInt(NUMBER.toHankaku(arg1));
+  if (isNaN(parsed)) {
+    parsed = tmp(11323).jaStringToNumber(arg1);
+  }
+  if (parsed > 24) {
+    return null;
+  } else {
+    const tmp18 = arg2;
+    if (tmp18) {
+      let num = 30;
+      if ("\u534A" !== arg2) {
+        const _parseInt = parseInt;
+        const parsed1 = parseInt(tmp(11323).toHankaku(arg2));
+        const _isNaN = isNaN;
+        num = parsed1;
+        if (isNaN(parsed1)) {
+          num = tmp(11323).jaStringToNumber(arg2);
+        }
+      }
+      if (num >= 60) {
+        return null;
+      } else {
+        parsingComponents.assign("minute", num);
+      }
+    }
+    const tmp5 = arg3;
+    if (tmp5) {
+      const _parseInt2 = parseInt;
+      let parsed2 = parseInt(tmp(11323).toHankaku(arg3));
+      const _isNaN2 = isNaN;
+      if (isNaN(parsed2)) {
+        parsed2 = tmp(11323).jaStringToNumber(arg3);
+      }
+      if (parsed2 >= 60) {
+        return null;
+      } else {
+        parsingComponents.assign("second", parsed2);
+      }
+    }
+    let num5 = -1;
+    let num6 = parsed;
+    if (arg4) {
+      if (parsed > 12) {
+        return null;
+      } else {
+        if ("\u5348\u524D" !== arg4) {
+          const str2 = arg4[0];
+          if ("a" !== str2.toLowerCase()) {
+            let tmp8 = "\u5348\u5F8C" !== arg4;
+            if (tmp8) {
+              const str5 = arg4[0];
+              tmp8 = "p" !== str5.toLowerCase();
+            }
+            num5 = -1;
+            num6 = parsed;
+            if (!tmp8) {
+              let sum = parsed;
+              const PM = tmp(11258).Meridiem.PM;
+              if (12 != parsed) {
+                sum = parsed + 12;
+              }
+              num6 = sum;
+              num5 = PM;
+            }
+          }
+        }
+        const AM = tmp(11258).Meridiem.AM;
+        num5 = AM;
+        num6 = parsed;
+        if (12 === parsed) {
+          num6 = 0;
+          num5 = AM;
+        }
+      }
+    }
+    parsingComponents.assign("hour", num6);
+    if (num5 >= 0) {
+      parsingComponents.assign("meridiem", num5);
+    } else if (num6 < 12) {
+      parsingComponents.imply("meridiem", Meridiem.Meridiem.AM);
+    } else {
+      parsingComponents.imply("meridiem", Meridiem.Meridiem.PM);
+    }
+    return parsingComponents;
+  }
+}
+const keys = Object.keys(NUMBER.NUMBER);
+const text = `(?:(午前|午後|A.M.|P.M.|AM|PM))?(?:[\\s,，、]*)(?:([0-9０-９]+|[${obj.join("")}`;
+const keys1 = Object.keys(NUMBER.NUMBER);
+const text1 = `${`(?:(午前|午後|A.M.|P.M.|AM|PM))?(?:[\\s,，、]*)(?:([0-9０-９]+|[${obj.join("")}`}]+)(?:\\s*)(?:時(?!間)|:|：)(?:\\s*)([0-9０-９]+|半|[${obj2.join("")}`;
+const keys2 = Object.keys(NUMBER.NUMBER);
+const regExp = new RegExp(text1 + "]+)?(?:\\s*)(?:\u5206|:|\uFF1A)?(?:\\s*)([0-9\uFF10-\uFF19]+|[" + keys2.join("") + "]+)?(?:\\s*)(?:\u79D2)?)(?:\\s*(A.M.|P.M.|AM?|PM?))?", "i");
+const keys3 = Object.keys(NUMBER.NUMBER);
+const text2 = `(?:^\\s*(?:から|\\-|\\–|\\－|\\~|\\〜)\\s*)(?:(午前|午後|A.M.|P.M.|AM|PM))?(?:[\\s,，、]*)(?:([0-9０-９]+|[${obj4.join("")}`;
+const keys4 = Object.keys(NUMBER.NUMBER);
+const text3 = `${`(?:^\\s*(?:から|\\-|\\–|\\－|\\~|\\〜)\\s*)(?:(午前|午後|A.M.|P.M.|AM|PM))?(?:[\\s,，、]*)(?:([0-9０-９]+|[${obj4.join("")}`}]+)(?:\\s*)(?:時|:|：)(?:\\s*)([0-9０-９]+|半|[${obj5.join("")}`;
+const keys5 = Object.keys(NUMBER.NUMBER);
+const regExp1 = new RegExp(text3 + "]+)?(?:\\s*)(?:\u5206|:|\uFF1A)?(?:\\s*)([0-9\uFF10-\uFF19]+|[" + keys5.join("") + "]+)?(?:\\s*)(?:\u79D2)?)(?:\\s*(A.M.|P.M.|AM?|PM?))?", "i");
+class JPTimeExpressionParser {
   constructor() {
     let constructResult;
     const self = this;
-    _classCallCheck(this, ZHHantCasualDateParser);
-    const obj = _getPrototypeOf(ZHHantCasualDateParser);
+    _classCallCheck(this, JPTimeExpressionParser);
+    const obj = _getPrototypeOf(JPTimeExpressionParser);
     const tmp2 = _getPrototypeOf;
-    const tmp3 = map;
+    const tmp3 = c3;
     if (_isNativeReflectConstruct()) {
       const _Reflect = Reflect;
       constructResult = Reflect.construct(obj, arguments, tmp2(self).constructor);
@@ -42,11 +145,10 @@ class ZHHantCasualDateParser {
     return tmp3(self, constructResult);
   }
 }
-_inherits(ZHHantCasualDateParser, AbstractParserWithWordBoundaryChecking.AbstractParserWithWordBoundaryChecking);
+_inherits(JPTimeExpressionParser, AbstractParserWithWordBoundaryChecking.AbstractParserWithWordBoundaryChecking);
 const entry = {
   key: "innerPattern",
-  value: function innerPattern(arg0) {
-    const regExp = new RegExp("(\u800C\u5BB6|\u7ACB(?:\u523B|\u5373)|\u5373\u523B)|(\u4ECA|\u660E|\u524D|\u5927\u524D|\u5F8C|\u5927\u5F8C|\u807D|\u6628|\u5C0B|\u7434)(\u65E9|\u671D|\u665A)|(\u4E0A(?:\u5348|\u665D)|\u671D(?:\u65E9)|\u65E9(?:\u4E0A)|\u4E0B(?:\u5348|\u665D)|\u664F(?:\u665D)|\u665A(?:\u4E0A)|\u591C(?:\u665A)?|\u4E2D(?:\u5348)|\u51CC(?:\u6668))|(\u4ECA|\u660E|\u524D|\u5927\u524D|\u5F8C|\u5927\u5F8C|\u807D|\u6628|\u5C0B|\u7434)(?:\u65E5|\u5929)(?:[\\s|,|\uFF0C]*)(?:(\u4E0A(?:\u5348|\u665D)|\u671D(?:\u65E9)|\u65E9(?:\u4E0A)|\u4E0B(?:\u5348|\u665D)|\u664F(?:\u665D)|\u665A(?:\u4E0A)|\u591C(?:\u665A)?|\u4E2D(?:\u5348)|\u51CC(?:\u6668)))?", "i");
+  value: function innerPattern() {
     return regExp;
   }
 };
@@ -55,163 +157,89 @@ const items = [
   {
     key: "innerExtract",
     value: function innerExtract(createParsingResult, index) {
-      const parsingResult = createParsingResult.createParsingResult(index.index, index[0]);
-      const refDate = createParsingResult.refDate;
-      const date = new Date(refDate.getTime());
-      if (index[1]) {
-        const start16 = parsingResult.start;
-        start16.imply("hour", refDate.getHours());
-        const start17 = parsingResult.start;
-        start17.imply("minute", refDate.getMinutes());
-        const start18 = parsingResult.start;
-        start18.imply("second", refDate.getSeconds());
-        const start19 = parsingResult.start;
-        start19.imply("millisecond", refDate.getMilliseconds());
-      } else if (index[2]) {
-        if ("\u660E" != index[2]) {
-          if ("\u807D" != index[2]) {
-            if ("\u6628" != index[2]) {
-              if ("\u5C0B" != index[2]) {
-                if ("\u7434" != index[2]) {
-                  if ("\u524D" == index[2]) {
-                    date.setDate(date.getDate() - 2);
-                  } else if ("\u5927\u524D" == index[2]) {
-                    date.setDate(date.getDate() - 3);
-                  } else if ("\u5F8C" == index[2]) {
-                    date.setDate(date.getDate() + 2);
-                  } else if ("\u5927\u5F8C" == index[2]) {
-                    date.setDate(date.getDate() + 3);
-                  }
-                }
-              }
-            }
-            date.setDate(date.getDate() - 1);
-          }
-          if ("\u65E9" != index[3]) {
-            if ("\u671D" != index[3]) {
-              if ("\u665A" == index[3]) {
-                const start25 = parsingResult.start;
-                start25.imply("hour", 22);
-                const start26 = parsingResult.start;
-                start26.imply("meridiem", 1);
-              }
-            }
-          }
-          const start15 = parsingResult.start;
-          start15.imply("hour", 6);
-        }
-        if (refDate.getHours() > 1) {
-          date.setDate(date.getDate() + 1);
-        }
-      } else if (index[4]) {
-        const first = index[4][0];
-        if ("\u65E9" != first) {
-          if ("\u671D" != first) {
-            if ("\u4E0A" != first) {
-              if ("\u4E0B" != first) {
-                if ("\u664F" != first) {
-                  if ("\u4E2D" == first) {
-                    const start10 = parsingResult.start;
-                    start10.imply("hour", 12);
-                    const start11 = parsingResult.start;
-                    start11.imply("meridiem", 1);
-                  } else {
-                    if ("\u591C" != first) {
-                      if ("\u665A" != first) {
-                        if ("\u51CC" == first) {
-                          const start24 = parsingResult.start;
-                          start24.imply("hour", 0);
-                        }
-                      }
-                    }
-                    const start8 = parsingResult.start;
-                    start8.imply("hour", 22);
-                    const start9 = parsingResult.start;
-                    start9.imply("meridiem", 1);
-                  }
-                }
-              }
-              const start12 = parsingResult.start;
-              start12.imply("hour", 15);
-              const start13 = parsingResult.start;
-              start13.imply("meridiem", 1);
-            }
-          }
-        }
-        const start14 = parsingResult.start;
-        start14.imply("hour", 6);
-      } else if (index[5]) {
-        if ("\u660E" != index[5]) {
-          if ("\u807D" != index[5]) {
-            if ("\u6628" != index[5]) {
-              if ("\u5C0B" != index[5]) {
-                if ("\u7434" != index[5]) {
-                  if ("\u524D" == index[5]) {
-                    date.setDate(date.getDate() - 2);
-                  } else if ("\u5927\u524D" == index[5]) {
-                    date.setDate(date.getDate() - 3);
-                  } else if ("\u5F8C" == index[5]) {
-                    date.setDate(date.getDate() + 2);
-                  } else if ("\u5927\u5F8C" == index[5]) {
-                    date.setDate(date.getDate() + 3);
-                  }
-                }
-              }
-            }
-            date.setDate(date.getDate() - 1);
-          }
-          if (index[6]) {
-            const first1 = tmp8[0];
-            if ("\u65E9" != first1) {
-              if ("\u671D" != first1) {
-                if ("\u4E0A" != first1) {
-                  if ("\u4E0B" != first1) {
-                    if ("\u664F" != first1) {
-                      if ("\u4E2D" == first1) {
-                        const start3 = parsingResult.start;
-                        start3.imply("hour", 12);
-                        const start4 = parsingResult.start;
-                        start4.imply("meridiem", 1);
-                      } else {
-                        if ("\u591C" != first1) {
-                          if ("\u665A" != first1) {
-                            if ("\u51CC" == first1) {
-                              const start23 = parsingResult.start;
-                              start23.imply("hour", 0);
-                            }
-                          }
-                        }
-                        const start = parsingResult.start;
-                        start.imply("hour", 22);
-                        const start2 = parsingResult.start;
-                        start2.imply("meridiem", 1);
-                      }
-                    }
-                  }
-                  const start5 = parsingResult.start;
-                  start5.imply("hour", 15);
-                  const start6 = parsingResult.start;
-                  start6.imply("meridiem", 1);
-                }
-              }
-            }
-            const start7 = parsingResult.start;
-            start7.imply("hour", 6);
-          }
-        }
-        if (refDate.getHours() > 1) {
-          date.setDate(date.getDate() + 1);
+      let end2;
+      let end4;
+      let end5;
+      let end8;
+      let end9;
+      let start2;
+      let tmp7;
+      if (index.index > 0) {
+        const str = createParsingResult.text[index.index - 1];
+        if (str.match(/\w/)) {
+          return null;
         }
       }
-      const start20 = parsingResult.start;
-      start20.assign("day", date.getDate());
-      const start21 = parsingResult.start;
-      start21.assign("month", date.getMonth() + 1);
-      const start22 = parsingResult.start;
-      start22.assign("year", date.getFullYear());
-      return parsingResult;
+      const parsingResult = createParsingResult.createParsingResult(index.index, index[0]);
+      let tmp6 = index[1];
+      const tmp3 = index[2];
+      const tmp4 = index[3];
+      const tmp5 = index[4];
+      if (null === tmp6) {
+        tmp6 = index[5];
+      }
+      parsingResult.start = createTimeComponents(createParsingResult, tmp3, tmp4, tmp5, tmp6);
+      if (parsingResult.start) {
+        const str2 = createParsingResult.text;
+        const match = regExp1.exec(str2.substring(parsingResult.index + parsingResult.text.length));
+        let tmp10 = parsingResult;
+        if (match) {
+          parsingResult.text = parsingResult.text + match[0];
+          const tmp14 = match[1] ?? match[5];
+          parsingResult.end = createTimeComponents(createParsingResult, match[2], match[3], match[4], tmp14);
+          let tmp20 = null;
+          if (parsingResult.end) {
+            const end = parsingResult.end;
+            let isCertainResult1 = !end.isCertain("meridiem");
+            end.isCertain("meridiem");
+            if (isCertainResult1) {
+              const start = parsingResult.start;
+              isCertainResult1 = start.isCertain("meridiem");
+            }
+            if (isCertainResult1) {
+              ({ end: end2, start: start2 } = parsingResult);
+              end2.imply("meridiem", start2.get("meridiem"));
+              const start3 = parsingResult.start;
+              const value = start3.get("meridiem");
+              const tmp25 = require;
+              if (value === Meridiem.Meridiem.PM) {
+                const start5 = parsingResult.start;
+                const end10 = parsingResult.end;
+                const diff = start5.get("hour") - 12;
+                if (diff > end10.get("hour")) {
+                  const end6 = parsingResult.end;
+                  end6.imply("meridiem", tmp25(11258).Meridiem.AM);
+                } else {
+                  const end3 = parsingResult.end;
+                  if (end3.get("hour") < 12) {
+                    ({ end: end4, end: end5 } = parsingResult);
+                    end4.assign("hour", end5.get("hour") + 12);
+                  }
+                }
+              }
+            }
+            const end7 = parsingResult.end;
+            const start4 = parsingResult.start;
+            const dateResult = end7.date();
+            const time = dateResult.getTime();
+            tmp20 = parsingResult;
+            const dateResult1 = start4.date();
+            if (time < dateResult1.getTime()) {
+              ({ end: end8, end: end9 } = parsingResult);
+              end8.imply("day", end9.get("day") + 1);
+              tmp20 = parsingResult;
+            }
+          }
+          tmp10 = tmp20;
+        }
+        tmp7 = tmp10;
+      } else {
+        index.index = index.index + index[0].length;
+        tmp7 = null;
+      }
+      return tmp7;
     }
   }
 ];
 
-export default _createClass(ZHHantCasualDateParser, items);
+export default _createClass(JPTimeExpressionParser, items);

@@ -1,30 +1,30 @@
-// Module ID: 18979
-// Function ID: 18980
+// Module ID: 19025
+// Function ID: 19026
 // Name: conjurePublishReview
-// Dependencies: [5388, 4345, 1113, 10808, 2]
+// Dependencies: [5422, 4379, 1113, 10845, 2]
 // Exports: conjureAddedSurfaces, conjureIncludesBesideViews, conjurePublishIncludes, conjurePublishReviewReason, conjureReviewComponents
 
-// Module 18979 (conjurePublishReview)
-import _modDef4345 from "module_4345" /* 4345 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5388 */;
+// Module 19025 (conjurePublishReview)
+import _modDef4379 from "module_4379" /* 4379 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5422 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-let items = [ConjureProjectTypes.ConjureSupportedSurface.BOT, _modDef4345.UnoAgo];
+let items = [ConjureProjectTypes.ConjureSupportedSurface.BOT, _modDef4379.UnoAgo];
 let items1 = [items, , , , , ];
-let items2 = [ConjureProjectTypes.ConjureSupportedSurface.ACTIVITY, _modDef4345["I88/iG"]];
+let items2 = [ConjureProjectTypes.ConjureSupportedSurface.ACTIVITY, _modDef4379["I88/iG"]];
 items1[1] = items2;
-let items3 = [ConjureProjectTypes.ConjureSupportedSurface.VOICE_CHANNEL, _modDef4345.skjf5I];
+let items3 = [ConjureProjectTypes.ConjureSupportedSurface.VOICE_CHANNEL, _modDef4379.skjf5I];
 items1[2] = items3;
-let items4 = [ConjureProjectTypes.ConjureSupportedSurface.PROFILE_WIDGET, _modDef4345.gXY1x1];
+let items4 = [ConjureProjectTypes.ConjureSupportedSurface.PROFILE_WIDGET, _modDef4379.gXY1x1];
 items1[3] = items4;
-const items5 = [ConjureProjectTypes.ConjureSupportedSurface.AUTOMOD, _modDef4345.Q9ruoM];
+const items5 = [ConjureProjectTypes.ConjureSupportedSurface.AUTOMOD, _modDef4379.Q9ruoM];
 items1[4] = items5;
-const items6 = [ConjureProjectTypes.ConjureSupportedSurface.OVERLAY, _modDef4345.KR5R34];
+const items6 = [ConjureProjectTypes.ConjureSupportedSurface.OVERLAY, _modDef4379.KR5R34];
 items1[5] = items6;
-let obj = { screen_capture: _modDef4345["8/7kE7"], connect_user_to_voice: _modDef4345.uvDWXa };
+let obj = { screen_capture: _modDef4379["8/7kE7"], connect_user_to_voice: _modDef4379.uvDWXa };
 const items7 = [
   ConjureProjectTypes.ConjureSupportedSurface.APP_CHANNEL,
   ...items1.map((item) => {
@@ -92,7 +92,7 @@ export function conjurePublishReviewReason(project, publishStatus, stateFromStor
     tmp = null;
     if (true !== publishStatus.safetyHold) {
       let str2 = "first_publish";
-      const obj = _Set1(10808);
+      const obj = _Set1(10845);
       if (obj.isConjureLive(publishStatus.publishState)) {
         let supported_surfaces = project.supported_surfaces;
         const _Set = Set;

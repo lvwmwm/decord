@@ -1,37 +1,37 @@
-// Module ID: 9686
-// Function ID: 9687
+// Module ID: 9721
+// Function ID: 9722
 // Name: QuestActionCreators
-// Dependencies: [5, 9684, 9687, 6061, 5550, 6060, 9650, 9652, 6069, 1071, 3, 6072, 1287, 572, 5879, 1113, 9659, 1244, 5877, 1266, 9688, 9789, 6076, 9790, 9694, 7979, 7986, 9791, 9792, 6035, 9692, 5254, 6071, 9794, 9795, 9667, 9813, 1258, 9706, 9815, 9798, 1088, 9816, 9814, 9817, 2, 9819]
-// Exports: claimRewardModalReward, completeQuestPreview, dismissProgressTrackingFailureNotice, dismissQuestActivityModal, dismissQuestContent, enrollInQuest, fetchClaimedQuests, fetchEarnedQuestToDeliver, fetchQuest, fetchQuestHomeHero, fetchQuestHomeHeroPreview, fetchQuestPreview, fetchQuestRewardCode, fetchQuestToDeliver, fetchVideoTranscript, manualStopConsoleQuest, manuallyStartConsoleQuest, markAdContentSeen, markAdContentUnseen, markQuestDiscovered, overrideQuestForPlacement, questsVisibleMobileMessagesChanged, resetOptimisticProgress, resetQuestDismissibilityStatus, resetQuestPreviewStatus, resetQuestSeriesRewardPreviewStatus, resetRecentQuestCompletions, selectTaskPlatform, sendHeartbeat, setAutoEnroll, updateOptimisticProgress, updatePrevRestingQuestDockMode, updateQuestDockExpandedOnScreen, updateQuestDockVisibilityEligibility, updateVideoProgress
+// Dependencies: [5, 9719, 9722, 6095, 5584, 6094, 9685, 9687, 6103, 1071, 3, 6106, 1287, 572, 5913, 1113, 9694, 1244, 5911, 1266, 9723, 9824, 6110, 9825, 9729, 8015, 8022, 9826, 9827, 6069, 9727, 5288, 6105, 9829, 9830, 9702, 9848, 1258, 9741, 9850, 9833, 1088, 9851, 9849, 9852, 2, 9854]
+// Exports: checkInPlatformQuest, claimRewardModalReward, completeQuestPreview, dismissProgressTrackingFailureNotice, dismissQuestActivityModal, dismissQuestContent, enrollInQuest, fetchClaimedQuests, fetchEarnedQuestToDeliver, fetchQuest, fetchQuestHomeHero, fetchQuestHomeHeroPreview, fetchQuestPreview, fetchQuestRewardCode, fetchQuestToDeliver, fetchVideoTranscript, manualStopConsoleQuest, manuallyStartConsoleQuest, markAdContentSeen, markAdContentUnseen, markQuestDiscovered, overrideQuestForPlacement, questsVisibleMobileMessagesChanged, resetOptimisticProgress, resetQuestDismissibilityStatus, resetQuestPreviewStatus, resetQuestSeriesRewardPreviewStatus, resetRecentQuestCompletions, selectTaskPlatform, sendHeartbeat, setAutoEnroll, updateOptimisticProgress, updatePrevRestingQuestDockMode, updateQuestDockExpandedOnScreen, updateQuestDockVisibilityEligibility, updateVideoProgress
 
-// Module 9686 (QuestActionCreators)
+// Module 9721 (QuestActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5877 */;
-import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6035 */;
-import QuestTypes from "QuestTypes" /* 6072 */;
-import AdCreativeType from "AdCreativeType" /* 6076 */;
-import VideoQuestUIStore2 from "VideoQuestUIStore" /* 9652 */;
-import AdDecisionUtils from "AdDecisionUtils" /* 9667 */;
-import SidebarVisibilityMethodStore from "SidebarVisibilityMethodStore" /* 9687 */;
-import captureAdUserAction2 from "captureAdUserAction" /* 9688 */;
-import QuestDataUtils from "QuestDataUtils" /* 9694 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9789 */;
-import VirtualCurrencyUtils from "VirtualCurrencyUtils" /* 9790 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 9814 */;
-import EarnedDecisionRoundtripTrackerDefault from "EarnedDecisionRoundtripTracker" /* 9815 */;
-import QuestHomeHeroSharedAdRefreshExperiment2 from "QuestHomeHeroSharedAdRefreshExperiment" /* 9816 */;
-import AdDeliveryActionCreators from "AdDeliveryActionCreators" /* 9819 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5911 */;
+import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6069 */;
+import QuestTypes from "QuestTypes" /* 6106 */;
+import AdCreativeType from "AdCreativeType" /* 6110 */;
+import VideoQuestUIStore2 from "VideoQuestUIStore" /* 9687 */;
+import AdDecisionUtils from "AdDecisionUtils" /* 9702 */;
+import SidebarVisibilityMethodStore from "SidebarVisibilityMethodStore" /* 9722 */;
+import captureAdUserAction2 from "captureAdUserAction" /* 9723 */;
+import QuestDataUtils from "QuestDataUtils" /* 9729 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9824 */;
+import VirtualCurrencyUtils from "VirtualCurrencyUtils" /* 9825 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 9849 */;
+import EarnedDecisionRoundtripTrackerDefault from "EarnedDecisionRoundtripTracker" /* 9850 */;
+import QuestHomeHeroSharedAdRefreshExperiment2 from "QuestHomeHeroSharedAdRefreshExperiment" /* 9851 */;
+import AdDeliveryActionCreators from "AdDeliveryActionCreators" /* 9854 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 9684 */;
-import ExpandedGuildFolderStore from "ExpandedGuildFolderStore" /* 6061 */;
-import NetworkStore from "NetworkStore" /* 5550 */;
-import SortedGuildStore from "SortedGuildStore" /* 6060 */;
-import QuestStore from "QuestStore" /* 9650 */;
-import QuestConstants from "QuestConstants" /* 6069 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 9719 */;
+import ExpandedGuildFolderStore from "ExpandedGuildFolderStore" /* 6095 */;
+import NetworkStore from "NetworkStore" /* 5584 */;
+import SortedGuildStore from "SortedGuildStore" /* 6094 */;
+import QuestStore from "QuestStore" /* 9685 */;
+import QuestConstants from "QuestConstants" /* 6103 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -706,6 +706,28 @@ obj = function _enrollInQuest() {
   });
   return obj(...arguments);
 };
+obj = function _checkInPlatformQuest() {
+  obj = _asyncToGenerator(async (arg0) => {
+    let closure_1;
+    let closure_2;
+    let body = arg0;
+    let c3 = 0;
+    let c4 = 0;
+    return (async (arg0) => {
+      const HTTP = HTTPUtils.HTTP;
+      const post = HTTP.post;
+      const obj4 = { url: closure_2_16.QUESTS_IN_PLATFORM_CHECK(body), rejectWithError: true };
+      body = await post(obj4);
+      const obj7 = closure_130_0(closure_130_2[16]);
+      const tmp4 = obj7.questUserStatusFromServer(body.body.quest_user_status);
+      const obj9 = { type: "QUESTS_IN_PLATFORM_CHECK_SUCCESS", userStatus: tmp4 };
+      const obj8 = closure_130_1(closure_130_2[13]);
+      obj8.dispatch(obj9);
+      return tmp4;
+    })();
+  });
+  return obj(...arguments);
+};
 function claimQuestReward(id, defaultPlatform, QUEST_HOME_MOBILE) {
   function trackClaimQuestReward() {
     return obj(...arguments);
@@ -723,7 +745,7 @@ function claimQuestReward(id, defaultPlatform, QUEST_HOME_MOBILE) {
 obj = function _trackClaimQuestReward() {
   obj = _asyncToGenerator(async (arg0, value, arg2) => {
     function performClaimQuestReward() {
-      return closure_1_30(...arguments);
+      return closure_1_31(...arguments);
     }
     let closure_0 = arg0;
     let closure_1 = value;
@@ -763,20 +785,20 @@ obj = function _trackClaimQuestReward() {
           }
         } else if (1 === c7) {
           c6 = 0;
-          closure_132_27.delete(closure_0);
+          closure_132_28.delete(closure_0);
           throw closure_5;
         } else if (arg0 === 1) {
           c8 = 3;
           throw value;
         } else if (arg0 === 2) {
           c6 = 0;
-          closure_132_27.delete(closure_0);
+          closure_132_28.delete(closure_0);
           c8 = 3;
           const obj5 = { value, done: true };
           return obj5;
         } else {
           c6 = 0;
-          closure_132_27.delete(closure_0);
+          closure_132_28.delete(closure_0);
           c8 = 3;
           obj = { value, done: true };
           return obj;
@@ -2597,7 +2619,7 @@ obj = function _fetchQuestHomeHero() {
                   const lastFetchedQuestHomeHero = obj22.getLastFetchedQuestHomeHero();
                   if (null != lastFetchedQuestHomeHero) {
                     const _Date2 = Date;
-                    if (Date.now() - lastFetchedQuestHomeHero <= closure_2_44) {
+                    if (Date.now() - lastFetchedQuestHomeHero <= closure_2_45) {
                       c7 = 3;
                       return { value: "JSON", done: null };
                     }
@@ -3052,7 +3074,7 @@ obj = function _claimRewardModalReward() {
 obj = function _trackClaimQuestSeriesReward() {
   obj = _asyncToGenerator(async (arg0, value) => {
     function performClaimQuestSeriesReward() {
-      return closure_1_51(...arguments);
+      return closure_1_52(...arguments);
     }
     let closure_0 = arg0;
     let closure_1 = value;
@@ -3091,20 +3113,20 @@ obj = function _trackClaimQuestSeriesReward() {
           }
         } else if (1 === c6) {
           c5 = 0;
-          closure_131_47.delete(closure_0);
+          closure_131_48.delete(closure_0);
           throw closure_4;
         } else if (arg0 === 1) {
           c7 = 3;
           throw value;
         } else if (arg0 === 2) {
           c5 = 0;
-          closure_131_47.delete(closure_0);
+          closure_131_48.delete(closure_0);
           c7 = 3;
           const obj5 = { value, done: true };
           return obj5;
         } else {
           c5 = 0;
-          closure_131_47.delete(closure_0);
+          closure_131_48.delete(closure_0);
           c7 = 3;
           obj = { value, done: true };
           return obj;
@@ -3271,7 +3293,7 @@ let items = [QuestTypes.QuestContent.QUEST_BAR, QuestTypes.QuestContent.QUEST_BA
 new Set(items);
 obj = { SUCCESS: "success", UNKNOWN_ERROR: "unknown_error", PREVIOUS_IN_FLIGHT_REQUEST: "previous_in_flight_request" };
 let map = new Map();
-let closure_44 = 5 * DurationsDefault.Millis.MINUTE;
+let closure_45 = 5 * DurationsDefault.Millis.MINUTE;
 map1 = new Map();
 let result = size.fileFinishedImporting("modules/quests/QuestActionCreators.tsx");
 
@@ -3290,6 +3312,9 @@ export function sendHeartbeat() {
 }
 export const QuestEnrollmentResultType = obj;
 export function enrollInQuest() {
+  return obj(...arguments);
+}
+export function checkInPlatformQuest() {
   return obj(...arguments);
 }
 export { claimQuestReward };

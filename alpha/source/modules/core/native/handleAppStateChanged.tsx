@@ -1,19 +1,19 @@
-// Module ID: 20975
-// Function ID: 20976
+// Module ID: 21023
+// Function ID: 21024
 // Name: handleAppStateChanged
-// Dependencies: [502, 2124, 1071, 3, 10, 572, 5413, 20974, 9707, 5263, 9, 1258, 2]
+// Dependencies: [502, 2124, 1071, 3, 10, 572, 5447, 21022, 9742, 5297, 9, 1258, 2]
 // Exports: default
 
-// Module 20975 (handleAppStateChanged)
+// Module 21023 (handleAppStateChanged)
 import LoggerDefault from "Logger" /* 3 */;
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ThemeActionCreators from "ThemeActionCreators" /* 5263 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5413 */;
-import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9707 */;
-import BundleUpdaterActionCreatorsDefault from "BundleUpdaterActionCreators" /* 20974 */;
+import ThemeActionCreators from "ThemeActionCreators" /* 5297 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5447 */;
+import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9742 */;
+import BundleUpdaterActionCreatorsDefault from "BundleUpdaterActionCreators" /* 21022 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
 import Constants from "Constants" /* 1071 */;

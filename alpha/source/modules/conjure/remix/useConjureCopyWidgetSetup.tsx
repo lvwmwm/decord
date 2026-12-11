@@ -1,17 +1,17 @@
-// Module ID: 10787
-// Function ID: 10788
+// Module ID: 10824
+// Function ID: 10825
 // Name: useConjureCopyWidgetSetup
-// Dependencies: [5, 19, 7808, 502, 5387, 7830, 5388, 7818, 7812, 504, 5323, 2]
+// Dependencies: [5, 19, 7842, 502, 5421, 7865, 5422, 7852, 7846, 504, 5357, 2]
 // Exports: default, hasProfileWidget
 
-// Module 10787 (useConjureCopyWidgetSetup)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5388 */;
+// Module 10824 (useConjureCopyWidgetSetup)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5422 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7808 */;
+import UserProfileStore from "UserProfileStore" /* 7842 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
-import ConjureRemixStore from "ConjureRemixStore" /* 7830 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5421 */;
+import ConjureRemixStore from "ConjureRemixStore" /* 7865 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

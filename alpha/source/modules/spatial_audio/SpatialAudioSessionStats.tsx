@@ -1,19 +1,19 @@
-// Module ID: 5608
-// Function ID: 5609
+// Module ID: 5642
+// Function ID: 5643
 // Name: SpatialAudioSessionStats
-// Dependencies: [32, 5, 1248, 502, 2137, 5566, 5567, 5415, 5609, 5568, 5419, 2]
+// Dependencies: [32, 5, 1248, 502, 2137, 5600, 5601, 5449, 5643, 5602, 5453, 2]
 
-// Module 5608 (SpatialAudioSessionStats)
-import SpatialAudioConstants from "SpatialAudioConstants" /* 5567 */;
-import SpatialAudioForVoiceExperimentDefault from "SpatialAudioForVoiceExperiment" /* 5568 */;
-import classifyOutputDevice from "classifyOutputDevice" /* 5609 */;
+// Module 5642 (SpatialAudioSessionStats)
+import SpatialAudioConstants from "SpatialAudioConstants" /* 5601 */;
+import SpatialAudioForVoiceExperimentDefault from "SpatialAudioForVoiceExperiment" /* 5602 */;
+import classifyOutputDevice from "classifyOutputDevice" /* 5643 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import SpatialAudioStore from "SpatialAudioStore" /* 5566 */;
-import Constants from "Constants" /* 5415 */;
+import SpatialAudioStore from "SpatialAudioStore" /* 5600 */;
+import Constants from "Constants" /* 5449 */;
 import size from "module_2" /* 2 */;
 
 const classifyOutputDeviceDefault = classifyOutputDevice;
@@ -183,7 +183,7 @@ class SpatialAudioSessionStats {
     let TimeStampProducer = arg0;
     if (arg0 === undefined) {
       let tmp = obj;
-      TimeStampProducer = obj(5419).TimeStampProducer;
+      TimeStampProducer = obj(5453).TimeStampProducer;
     }
     obj = Object.create(new.target.prototype);
     let obj2 = SpatialAudioForVoiceExperimentDefault;
@@ -209,7 +209,7 @@ class SpatialAudioSessionStats {
     obj.lastOverrideSource = constants.NONE;
     obj.anyOverride = false;
     new Map();
-    obj.outputClassAtStart = obj(5609).OutputDeviceClass.UNKNOWN;
+    obj.outputClassAtStart = obj(5643).OutputDeviceClass.UNKNOWN;
     obj.numOutputClassChanges = 0;
     obj.numStatusChanges = 0;
     obj.numMonoTransitions = 0;

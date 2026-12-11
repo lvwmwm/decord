@@ -1,9 +1,9 @@
-// Module ID: 8981
-// Function ID: 8982
+// Module ID: 9017
+// Function ID: 9018
 // Name: LinkRecord
 // Dependencies: [1409, 1071, 2]
 
-// Module 8981 (LinkRecord)
+// Module 9017 (LinkRecord)
 import Constants from "Constants" /* 1071 */;
 import Record from "Record" /* 1409 */;
 import size from "module_2" /* 2 */;

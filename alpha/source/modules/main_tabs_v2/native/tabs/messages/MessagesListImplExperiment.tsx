@@ -1,9 +1,9 @@
-// Module ID: 18237
-// Function ID: 18238
+// Module ID: 18282
+// Function ID: 18283
 // Name: MessagesListImplExperiment
 // Dependencies: [1453, 2]
 
-// Module 18237 (MessagesListImplExperiment)
+// Module 18282 (MessagesListImplExperiment)
 import ApexExperiment_mod from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

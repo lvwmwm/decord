@@ -1,9 +1,9 @@
-// Module ID: 11826
-// Function ID: 11827
+// Module ID: 11864
+// Function ID: 11865
 // Name: ChatUpdatesQueue
 // Dependencies: [17, 2]
 
-// Module 11826 (ChatUpdatesQueue)
+// Module 11864 (ChatUpdatesQueue)
 import react_native from "react-native" /* 17 */;
 import size from "module_2" /* 2 */;
 

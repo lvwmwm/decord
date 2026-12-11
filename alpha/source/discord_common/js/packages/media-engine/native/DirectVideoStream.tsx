@@ -1,10 +1,10 @@
-// Module ID: 5442
-// Function ID: 5443
+// Module ID: 5476
+// Function ID: 5477
 // Name: DirectVideoStream
 // Dependencies: [2139, 2]
 // Exports: acquireDirectVideoStream, getDirectVideoStreamConsumerCount, supportsDirectVideoStreams
 
-// Module 5442 (DirectVideoStream)
+// Module 5476 (DirectVideoStream)
 import inject from "inject" /* 2139 */;
 import size from "module_2" /* 2 */;
 

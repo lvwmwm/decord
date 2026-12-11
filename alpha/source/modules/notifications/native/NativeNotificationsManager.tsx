@@ -1,17 +1,17 @@
-// Module ID: 20880
-// Function ID: 20881
+// Module ID: 20928
+// Function ID: 20929
 // Name: NativeNotificationsManager
-// Dependencies: [5, 9040, 1071, 3, 7580, 1381, 13339, 13341, 8804, 1258, 2]
+// Dependencies: [5, 9076, 1071, 3, 7614, 1381, 13382, 13384, 8840, 1258, 2]
 
-// Module 20880 (NativeNotificationsManager)
+// Module 20928 (NativeNotificationsManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import PushNotificationDefault from "PushNotification" /* 13339 */;
-import react_nativeDefault from "react-native" /* 13341 */;
+import PushNotificationDefault from "PushNotification" /* 13382 */;
+import react_nativeDefault from "react-native" /* 13384 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9040 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9076 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
 import size from "module_2" /* 2 */;
 
 let c10, c4, c5, c9, closure_0, closure_3, closure_7, map;

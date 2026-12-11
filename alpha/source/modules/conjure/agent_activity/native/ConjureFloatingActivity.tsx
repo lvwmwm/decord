@@ -1,21 +1,21 @@
-// Module ID: 19341
-// Function ID: 19342
+// Module ID: 19388
+// Function ID: 19389
 // Name: ConjureFloatingActivity
-// Dependencies: [32, 19, 17, 21, 5204, 575, 1659, 5751, 19280, 6826, 1113, 4345, 10827, 5725, 15447, 6615, 2]
+// Dependencies: [32, 19, 17, 21, 5238, 575, 1659, 5785, 19327, 6860, 1113, 4379, 10864, 5759, 15491, 6649, 2]
 // Exports: default
 
-// Module 19341 (ConjureFloatingActivity)
+// Module 19388 (ConjureFloatingActivity)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1659 from "module_1659" /* 1659 */;
-import _modDef4345 from "module_4345" /* 4345 */;
-import timing_timing from "timing/timing" /* 5751 */;
-import AssetRegistryDefault from "AssetRegistry" /* 6615 */;
-import ConjureTodoListDefault from "ConjureTodoList" /* 19280 */;
+import _modDef4379 from "module_4379" /* 4379 */;
+import timing_timing from "timing/timing" /* 5785 */;
+import AssetRegistryDefault from "AssetRegistry" /* 6649 */;
+import ConjureTodoListDefault from "ConjureTodoList" /* 19327 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let importDefault, set;
@@ -116,20 +116,20 @@ export default function ConjureFloatingActivity(agents) {
   }
   items4 = [tmp14, ];
   const obj7 = { style: tmp.pill, children: items6 };
-  const obj8 = { style: tmp.pillMain, accessibilityRole: "button", accessibilityLabel: intl.formatToPlainString(_modDef4345.xuQfOT, { activity: line }), hitSlop: 8, onPress: onJumpToActivity, children: items5 };
-  const PressableOpacity = tmp2(6826).PressableOpacity;
+  const obj8 = { style: tmp.pillMain, accessibilityRole: "button", accessibilityLabel: intl.formatToPlainString(_modDef4379.xuQfOT, { activity: line }), hitSlop: 8, onPress: onJumpToActivity, children: items5 };
+  const PressableOpacity = tmp2(6860).PressableOpacity;
   intl = tmp2(1113).intl;
   const obj9 = { size: "xs", color: nativeDefault.colors.TEXT_BRAND };
-  const MagicWandIcon = tmp2(10827).MagicWandIcon;
+  const MagicWandIcon = tmp2(10864).MagicWandIcon;
   items5 = [closure_6(MagicWandIcon, obj9), ];
-  const obj10 = { style: tmp.label, children: closure_6(sharedValue(5725).Text, { variant: "body-sm/medium", color: "text-default", lineClamp: 1, children: line }) };
+  const obj10 = { style: tmp.label, children: closure_6(sharedValue(5759).Text, { variant: "body-sm/medium", color: "text-default", lineClamp: 1, children: line }) };
   items5[1] = closure_6(View, obj10);
   items6 = [closure_7(PressableOpacity, obj8), ];
   let tmp18Result = null;
   if (null != todos) {
     const obj11 = { style: tmp.checklistButton, children: closure_6(ToggleIconButton, obj12) };
-    obj12 = { variant: "default", size: "sm", icon: AssetRegistryDefault, pressed: tmp10, accessibilityLabel: intl2.string(_modDef4345.Qp2isI), onPress: callback };
-    ToggleIconButton = tmp2(15447).ToggleIconButton;
+    obj12 = { variant: "default", size: "sm", icon: AssetRegistryDefault, pressed: tmp10, accessibilityLabel: intl2.string(_modDef4379.Qp2isI), onPress: callback };
+    ToggleIconButton = tmp2(15491).ToggleIconButton;
     intl2 = tmp2(1113).intl;
     tmp18Result = tmp18(tmp17, obj11);
   }

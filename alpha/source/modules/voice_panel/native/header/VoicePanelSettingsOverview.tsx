@@ -1,51 +1,51 @@
-// Module ID: 18697
-// Function ID: 18698
+// Module ID: 18742
+// Function ID: 18743
 // Name: VoicePanelSettingsOverview
-// Dependencies: [19, 5052, 5397, 9892, 502, 5053, 2137, 5136, 1389, 5414, 1071, 5411, 9298, 21, 5204, 575, 504, 18698, 5821, 11579, 14357, 9315, 9278, 6671, 5725, 14595, 1113, 6780, 7, 5916, 18695, 8962, 6817, 6829, 17653, 8274, 6830, 572, 7672, 5028, 5565, 5768, 8230, 14385, 5634, 18699, 2125, 9301, 9318, 18700, 18683, 18684, 11770, 13859, 9264, 18701, 10697, 18702, 9270, 18703, 10895, 14380, 10829, 10830, 18704, 2]
+// Dependencies: [19, 5086, 5431, 9927, 502, 5087, 2137, 5170, 1389, 5448, 1071, 5445, 9334, 21, 5238, 575, 504, 18743, 5855, 11617, 14401, 9351, 9314, 6705, 5759, 14639, 1113, 6814, 7, 5950, 18740, 8998, 6851, 6863, 17698, 8310, 6864, 572, 7706, 5062, 5599, 5802, 8266, 14429, 5668, 18744, 2125, 9337, 9354, 18745, 18728, 18729, 11808, 13899, 9300, 18746, 10733, 18747, 9306, 18748, 10932, 14424, 10866, 10867, 18749, 2]
 
-// Module 18697 (VoicePanelSettingsOverview)
+// Module 18742 (VoicePanelSettingsOverview)
 import LogAggregator from "LogAggregator" /* 7 */;
 import get_initialized from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import intl18 from "intl" /* 1113 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import CallConstants from "CallConstants" /* 5411 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5768 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5916 */;
-import LockIcon from "LockIcon" /* 6780 */;
-import TableRow6 from "TableRow" /* 6817 */;
-import TableRowIcon7 from "TableRowIcon" /* 6829 */;
-import TableRowArrow from "TableRowArrow" /* 6830 */;
-import TableSwitchRow3 from "TableSwitchRow" /* 7672 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8230 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8274 */;
-import showShareActionSheet from "showShareActionSheet" /* 8962 */;
-import FormComponents from "FormComponents" /* 9264 */;
-import useIsSecureFramesVerified from "useIsSecureFramesVerified" /* 9278 */;
-import SecureFramesConstants from "SecureFramesConstants" /* 9298 */;
-import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9301 */;
-import useIsSecureFramesUIEnabled from "useIsSecureFramesUIEnabled" /* 9315 */;
-import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 11579 */;
-import ChannelCallConnectingScreen from "ChannelCallConnectingScreen" /* 14385 */;
-import WrenchIcon from "WrenchIcon" /* 17653 */;
-import VoicePanelSettingsActionCreators from "VoicePanelSettingsActionCreators" /* 18695 */;
-import getChannelInfoSubtitleDefault from "getChannelInfoSubtitle" /* 18698 */;
+import CallConstants from "CallConstants" /* 5445 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5802 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5950 */;
+import LockIcon from "LockIcon" /* 6814 */;
+import TableRow6 from "TableRow" /* 6851 */;
+import TableRowIcon7 from "TableRowIcon" /* 6863 */;
+import TableRowArrow from "TableRowArrow" /* 6864 */;
+import TableSwitchRow3 from "TableSwitchRow" /* 7706 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8266 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8310 */;
+import showShareActionSheet from "showShareActionSheet" /* 8998 */;
+import FormComponents from "FormComponents" /* 9300 */;
+import useIsSecureFramesVerified from "useIsSecureFramesVerified" /* 9314 */;
+import SecureFramesConstants from "SecureFramesConstants" /* 9334 */;
+import SecureFramesPlatformUtilsDefault from "SecureFramesPlatformUtils" /* 9337 */;
+import useIsSecureFramesUIEnabled from "useIsSecureFramesUIEnabled" /* 9351 */;
+import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 11617 */;
+import ChannelCallConnectingScreen from "ChannelCallConnectingScreen" /* 14429 */;
+import WrenchIcon from "WrenchIcon" /* 17698 */;
+import VoicePanelSettingsActionCreators from "VoicePanelSettingsActionCreators" /* 18740 */;
+import getChannelInfoSubtitleDefault from "getChannelInfoSubtitle" /* 18743 */;
 import react from "react" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5052 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5397 */;
-import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 9892 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5086 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5431 */;
+import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 9927 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
+import PermissionStore from "PermissionStore" /* 5170 */;
 import UserStore from "UserStore" /* 1389 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5414 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5448 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -80,10 +80,10 @@ class VoicePanelSettingsOverviewHeader {
     const items2 = [channelId];
     const obj2 = get_initialized;
     const stateFromStores1 = obj2.useStateFromStores(items1, () => ChannelStore.getChannel(channelId), items2);
-    const tmp7 = channelId(5821)(stateFromStores1);
+    const tmp7 = channelId(5855)(stateFromStores1);
     const obj3 = StageChannelUnifiedCallExperiment;
     const isStageUnifiedCall = obj3.useIsStageUnifiedCall(stateFromStores1, "VoicePanelSettingsOverviewHeader");
-    const tmp9 = channelId(14357)(channelId);
+    const tmp9 = channelId(14401)(channelId);
     const obj4 = useIsSecureFramesUIEnabled;
     let isSecureFramesUIEnabled = obj4.useIsSecureFramesUIEnabled({ channelId });
     const obj5 = useIsSecureFramesVerified;
@@ -92,20 +92,20 @@ class VoicePanelSettingsOverviewHeader {
     const obj7 = { style: tmp.channelTitleWrapper, children: items3 };
     items3 = [, ];
     const obj8 = { style: tmp.channelTitle, variant: "heading-lg/semibold", lineClamp: 1, accessibilityRole: "header", children: tmp7 };
-    const tmp13 = channelId(6671);
-    const tmp14 = channelId(6671);
+    const tmp13 = channelId(6705);
+    const tmp14 = channelId(6705);
     items3[0] = closure_18(Text_Text.Text, obj8);
     const tmp6 = channelId;
     if (isCallSecureFramesVerified) {
       const obj9 = { style: tmp.secureFramesIcon, size: "xs", accessibilityLabel: intl.string(intl18.t.mR9cf3) };
-      const ShieldLockIcon = tmp2(14595).ShieldLockIcon;
+      const ShieldLockIcon = tmp2(14639).ShieldLockIcon;
       intl = tmp2(1113).intl;
       isCallSecureFramesVerified = tmp15(ShieldLockIcon, obj9);
     }
     items3[1] = isCallSecureFramesVerified;
     items4 = [closure_19(tmp14, obj7), , ];
     const obj10 = { style: tmp.channelSubtitle, variant: "body-sm/medium", accessibilityRole: "summary", children: stateFromStores };
-    const Text = tmp2(5725).Text;
+    const Text = tmp2(5759).Text;
     if (isStageUnifiedCall) {
       stateFromStores = tmp9;
     }
@@ -113,10 +113,10 @@ class VoicePanelSettingsOverviewHeader {
     if (isSecureFramesUIEnabled) {
       const obj11 = { style: tmp.secureFrames, children: items5 };
       items5 = [, ];
-      const tmp6Result = tmp6(6671);
+      const tmp6Result = tmp6(6705);
       items5[0] = closure_18(LockIcon.LockIcon, { size: "xxs", color: "status-positive" });
       const obj12 = { variant: "body-xs/medium", color: "status-positive", children: intl2.string(intl18.t["3BogKe"]) };
-      const Text2 = tmp2(5725).Text;
+      const Text2 = tmp2(5759).Text;
       intl2 = tmp2(1113).intl;
       items5[1] = closure_18(Text2, obj12);
       isSecureFramesUIEnabled = tmp12(tmp6Result, obj11);
@@ -316,7 +316,7 @@ const memoResult = react.memo(function VoicePanelSettingsOverview(guildId) {
   const callback4 = stateFromStores1.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { channelId };
-    obj.openLazy(asyncRequire(18699, dependencyMap.paths), closure_17, obj2);
+    obj.openLazy(asyncRequire(18744, dependencyMap.paths), closure_17, obj2);
   }, items10);
   const callback5 = stateFromStores1.useCallback(() => {
     if (null != stateFromStores4) {

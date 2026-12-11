@@ -1,16 +1,16 @@
-// Module ID: 10866
-// Function ID: 10867
+// Module ID: 10903
+// Function ID: 10904
 // Name: NavigationHistoryStore
-// Dependencies: [5053, 504, 572, 5380, 5379, 5382, 2]
+// Dependencies: [5087, 504, 572, 5414, 5413, 5416, 2]
 // Exports: getNavigationHistory, handleHistoryStoreNavigationChange
 
-// Module 10866 (NavigationHistoryStore)
+// Module 10903 (NavigationHistoryStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5379 */;
-import RootNavigationRef from "RootNavigationRef" /* 5380 */;
-import useChatLayout from "useChatLayout" /* 5382 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5413 */;
+import RootNavigationRef from "RootNavigationRef" /* 5414 */;
+import useChatLayout from "useChatLayout" /* 5416 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
 import size from "module_2" /* 2 */;
 
 function getIdFromHistoryItem(str) {
@@ -120,7 +120,7 @@ export const CHANNEL_PREFIX = "channel-";
 export const GUILD_PREFIX = "guild-";
 export { getIdFromHistoryItem };
 export function handleHistoryStoreNavigationChange() {
-  const f99858 = (item) => item !== combined;
+  const f100042 = (item) => item !== combined;
   const obj = RootNavigationRef;
   const rootNavigationRef = obj.getRootNavigationRef();
   if (null != rootNavigationRef) {
@@ -144,7 +144,7 @@ export function handleHistoryStoreNavigationChange() {
                 const _HermesInternal = HermesInternal;
                 const combined = "" + c3 + channelId;
                 if (map.has(combined)) {
-                  history = history.filter(f99858);
+                  history = history.filter(f100042);
                 }
                 if (null != history[history.length - 1]) {
                   const _Date3 = Date;
@@ -167,7 +167,7 @@ export function handleHistoryStoreNavigationChange() {
               const _HermesInternal3 = HermesInternal;
               const combined1 = "" + c4 + guildId;
               if (map.has(combined1)) {
-                history = history.filter(f99858);
+                history = history.filter(f100042);
               }
               if (null != history[history.length - 1]) {
                 const _Date2 = Date;
@@ -185,7 +185,7 @@ export function handleHistoryStoreNavigationChange() {
           const _HermesInternal2 = HermesInternal;
           const combined2 = "" + c3 + coerceChannelRouteResult.params.channelId;
           if (map.has(combined2)) {
-            history = history.filter(f99858);
+            history = history.filter(f100042);
           }
           if (null != history[history.length - 1]) {
             const _Date = Date;

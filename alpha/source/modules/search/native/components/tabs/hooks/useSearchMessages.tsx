@@ -1,13 +1,13 @@
-// Module ID: 19540
-// Function ID: 19541
+// Module ID: 19587
+// Function ID: 19588
 // Name: useSearchMessages
-// Dependencies: [8263, 13262, 504, 13255, 2]
+// Dependencies: [8299, 13305, 504, 13298, 2]
 // Exports: useSearchMessages
 
-// Module 19540 (useSearchMessages)
-import SearchUtils from "SearchUtils" /* 13255 */;
-import SearchMessageStore from "SearchMessageStore" /* 8263 */;
-import SearchQueryStore from "SearchQueryStore" /* 13262 */;
+// Module 19587 (useSearchMessages)
+import SearchUtils from "SearchUtils" /* 13298 */;
+import SearchMessageStore from "SearchMessageStore" /* 8299 */;
+import SearchQueryStore from "SearchQueryStore" /* 13305 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

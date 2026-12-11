@@ -1,22 +1,22 @@
-// Module ID: 13981
-// Function ID: 13982
+// Module ID: 14021
+// Function ID: 14022
 // Name: badgeDetailsCtas
-// Dependencies: [1071, 1073, 5380, 1507, 8739, 1113, 5909, 8227, 8304, 7654, 9680, 6074, 9675, 10425, 2]
+// Dependencies: [1071, 1073, 5414, 1507, 8775, 1113, 5943, 8263, 8340, 7688, 9715, 6108, 9710, 10461, 2]
 // Exports: getBadgeDetailsCta
 
-// Module 13981 (badgeDetailsCtas)
+// Module 14021 (badgeDetailsCtas)
 import Constants from "Constants" /* 1071 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import intl2 from "intl" /* 1113 */;
-import RootNavigationRef from "RootNavigationRef" /* 5380 */;
-import openURLDefault from "openURL" /* 5909 */;
-import QuestContent from "QuestContent" /* 6074 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7654 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8304 */;
-import BadgeId from "BadgeId" /* 8739 */;
-import QuestsEligibility from "QuestsEligibility" /* 9675 */;
-import QuestUtils from "QuestUtils" /* 9680 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 10425 */;
+import RootNavigationRef from "RootNavigationRef" /* 5414 */;
+import openURLDefault from "openURL" /* 5943 */;
+import QuestContent from "QuestContent" /* 6108 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7688 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8340 */;
+import BadgeId from "BadgeId" /* 8775 */;
+import QuestsEligibility from "QuestsEligibility" /* 9710 */;
+import QuestUtils from "QuestUtils" /* 9715 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10461 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -25,7 +25,7 @@ let obj4;
 let obj5;
 let tmp;
 const Link = tmp(1507);
-const openUserSettings = tmp(8227);
+const openUserSettings = tmp(8263);
 const UserSettingsSections = Constants.UserSettingsSections;
 const constants = CollectiblesShopConstants.CollectiblesMobileShopScreen;
 let obj = { [BadgeId.BadgeId.STAFF]: obj2, [BadgeId.BadgeId.PREMIUM_TENURE]: obj3, [BadgeId.BadgeId.GUILD_BOOSTER]: obj4, [BadgeId.BadgeId.ORB_PROFILE]: obj5 };

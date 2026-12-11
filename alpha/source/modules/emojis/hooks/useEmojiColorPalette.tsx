@@ -1,14 +1,14 @@
-// Module ID: 11493
-// Function ID: 11494
+// Module ID: 11531
+// Function ID: 11532
 // Name: useEmojiColorPalette
-// Dependencies: [5205, 1193, 504, 5211, 8422, 2]
+// Dependencies: [5239, 1193, 504, 5245, 8458, 2]
 // Exports: useEmojiColorPalette
 
-// Module 11493 (useEmojiColorPalette)
+// Module 11531 (useEmojiColorPalette)
 import get_initialized from "get initialized" /* 504 */;
-import shared from "shared" /* 5211 */;
-import EmojiColorUtils from "EmojiColorUtils" /* 8422 */;
-import AccessibilityStore from "AccessibilityStore" /* 5205 */;
+import shared from "shared" /* 5245 */;
+import EmojiColorUtils from "EmojiColorUtils" /* 8458 */;
+import AccessibilityStore from "AccessibilityStore" /* 5239 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import size from "module_2" /* 2 */;
 

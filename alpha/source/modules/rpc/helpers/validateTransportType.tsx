@@ -1,13 +1,13 @@
-// Module ID: 16364
-// Function ID: 16365
+// Module ID: 16406
+// Function ID: 16407
 // Name: validateTransportType
-// Dependencies: [5883, 1071, 7751, 2]
+// Dependencies: [5917, 1071, 7785, 2]
 // Exports: validateTransportType
 
-// Module 16364 (validateTransportType)
+// Module 16406 (validateTransportType)
 import Constants from "Constants" /* 1071 */;
-import Constants2 from "Constants" /* 5883 */;
-import RPCErrorDefault from "RPCError" /* 7751 */;
+import Constants2 from "Constants" /* 5917 */;
+import RPCErrorDefault from "RPCError" /* 7785 */;
 import size from "module_2" /* 2 */;
 
 const TransportTypes = Constants2.TransportTypes;

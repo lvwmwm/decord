@@ -1,10 +1,10 @@
-// Module ID: 8953
-// Function ID: 8954
+// Module ID: 8989
+// Function ID: 8990
 // Name: generateHydrationId
 // Dependencies: [2]
 // Exports: generateHydrationId
 
-// Module 8953 (generateHydrationId)
+// Module 8989 (generateHydrationId)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/icymi/generateHydrationId.tsx");

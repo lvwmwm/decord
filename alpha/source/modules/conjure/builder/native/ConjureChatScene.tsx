@@ -1,44 +1,44 @@
-// Module ID: 18958
-// Function ID: 18959
+// Module ID: 19004
+// Function ID: 19005
 // Name: ConjureChatScene
-// Dependencies: [5, 32, 19, 17, 1389, 2124, 7819, 7778, 5387, 7786, 5399, 21, 5204, 575, 1506, 18959, 1634, 18960, 1648, 1712, 504, 18961, 7774, 10771, 7628, 18962, 15118, 18964, 18965, 5402, 18966, 5916, 1113, 4345, 5388, 18967, 10782, 10789, 1659, 18968, 12878, 18970, 1500, 9234, 7846, 7804, 18971, 18976, 13831, 19005, 5634, 19006, 10769, 19066, 13840, 19072, 17153, 19076, 5915, 19078, 19079, 19081, 19095, 19096, 7789, 14638, 14645, 1507, 19097, 19098, 12467, 19101, 19102, 19111, 19112, 19113, 10767, 10089, 19114, 7867, 10568, 5725, 5739, 19115, 19116, 10791, 19028, 19136, 5380, 5379, 6851, 2]
+// Dependencies: [5, 32, 19, 17, 1389, 2124, 7853, 7812, 5421, 7820, 5433, 21, 5238, 575, 1506, 19005, 1634, 19006, 1648, 1712, 504, 19007, 7808, 10808, 7662, 19008, 15162, 19010, 19011, 5436, 19012, 5950, 1113, 4379, 5422, 19013, 10819, 10826, 1659, 19014, 12921, 19016, 1500, 9270, 7882, 7838, 19017, 19022, 13871, 19051, 5668, 19052, 10806, 19112, 13880, 19118, 17198, 19122, 5949, 19124, 19125, 19127, 19141, 19142, 7823, 14682, 14689, 1507, 19143, 19144, 12510, 19147, 19148, 19158, 19159, 19160, 10804, 10124, 19161, 7903, 10604, 5759, 5773, 19162, 19163, 10828, 19074, 19183, 5414, 5413, 6885, 2]
 // Exports: default
 
-// Module 18958 (ConjureChatScene)
+// Module 19004 (ConjureChatScene)
 import nativeDefault from "native" /* 575 */;
 import intl9 from "intl" /* 1113 */;
-import _modDef4345 from "module_4345" /* 4345 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5379 */;
-import RootNavigationRef from "RootNavigationRef" /* 5380 */;
-import ConjureProjectStore2 from "ConjureProjectStore" /* 5387 */;
-import FramesConstants from "FramesConstants" /* 5399 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5634 */;
-import useNavigatorBackPressHandler from "useNavigatorBackPressHandler" /* 6851 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7774 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7789 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7846 */;
-import ConjureRemixSheet from "ConjureRemixSheet" /* 10769 */;
-import ConjureRemix from "ConjureRemix" /* 10771 */;
-import openConjureShareSheetDefault from "openConjureShareSheet" /* 13840 */;
-import restartFrames from "restartFrames" /* 14645 */;
-import conjureStandaloneScenes from "conjureStandaloneScenes" /* 18965 */;
-import conjurePreviewTargets from "conjurePreviewTargets" /* 18968 */;
-import ConjureSettingsSheet from "ConjureSettingsSheet" /* 19006 */;
-import showConjureMoveProjectSheetDefault from "showConjureMoveProjectSheet" /* 19066 */;
-import ConjureConnectToolSheet from "ConjureConnectToolSheet" /* 19072 */;
-import ConjureHistorySheet from "ConjureHistorySheet" /* 19081 */;
-import ConjureChatMoreSheet from "ConjureChatMoreSheet" /* 19102 */;
+import _modDef4379 from "module_4379" /* 4379 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5413 */;
+import RootNavigationRef from "RootNavigationRef" /* 5414 */;
+import ConjureProjectStore2 from "ConjureProjectStore" /* 5421 */;
+import FramesConstants from "FramesConstants" /* 5433 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5668 */;
+import useNavigatorBackPressHandler from "useNavigatorBackPressHandler" /* 6885 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7808 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7823 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7882 */;
+import ConjureRemixSheet from "ConjureRemixSheet" /* 10806 */;
+import ConjureRemix from "ConjureRemix" /* 10808 */;
+import openConjureShareSheetDefault from "openConjureShareSheet" /* 13880 */;
+import restartFrames from "restartFrames" /* 14689 */;
+import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19011 */;
+import conjurePreviewTargets from "conjurePreviewTargets" /* 19014 */;
+import ConjureSettingsSheet from "ConjureSettingsSheet" /* 19052 */;
+import showConjureMoveProjectSheetDefault from "showConjureMoveProjectSheet" /* 19112 */;
+import ConjureConnectToolSheet from "ConjureConnectToolSheet" /* 19118 */;
+import ConjureHistorySheet from "ConjureHistorySheet" /* 19127 */;
+import ConjureChatMoreSheet from "ConjureChatMoreSheet" /* 19148 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
-import ConjureConnectionStore_mod from "ConjureConnectionStore" /* 7819 */;
-import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7778 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7786 */;
+import ConjureConnectionStore_mod from "ConjureConnectionStore" /* 7853 */;
+import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7812 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7820 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 const ConjureRemixSheetDefault = ConjureRemixSheet;
@@ -755,7 +755,7 @@ export default function ConjureChatScene(guildId) {
   const memo3 = obj2.useMemo(() => {
     let intl;
     let items2;
-    const obj = { id: "chat", label: intl.string(_modDef4345["1HH2p9"]), page: null };
+    const obj = { id: "chat", label: intl.string(_modDef4379["1HH2p9"]), page: null };
     intl = intl9.intl;
     const items = [obj];
     const tmp4 = closure_23;
@@ -803,7 +803,7 @@ export default function ConjureChatScene(guildId) {
       if (closure_24) {
         tmp3 = c30;
       }
-      let obj = { prefix: tmp3, renderTrailingIcon: fn, menuLabel: intl.string(_modDef4345.I2ucou), onShowMenu: fn2 };
+      let obj = { prefix: tmp3, renderTrailingIcon: fn, menuLabel: intl.string(_modDef4379.I2ucou), onShowMenu: fn2 };
       fn = undefined;
       if (closure_24) {
         if (closure_31) {

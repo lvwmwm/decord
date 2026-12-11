@@ -1,22 +1,22 @@
-// Module ID: 11204
-// Function ID: 11205
+// Module ID: 11242
+// Function ID: 11243
 // Name: CommandPermissionUtils
-// Dependencies: [5057, 5075, 6690, 1071, 11205, 9923, 8269, 2123, 1083, 7850, 38, 8267, 8268, 2]
+// Dependencies: [5091, 5109, 6724, 1071, 11243, 9958, 8305, 2123, 1083, 7886, 38, 8303, 8304, 2]
 // Exports: computeAllowedForChannel, hasAccess
 
-// Module 11204 (CommandPermissionUtils)
+// Module 11242 (CommandPermissionUtils)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import Server from "Server" /* 2123 */;
-import ChannelRecord from "ChannelRecord" /* 5057 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6690 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7850 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8267 */;
-import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8268 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8269 */;
-import CommandPermissionContext from "CommandPermissionContext" /* 9923 */;
-import GuildStore from "GuildStore" /* 5075 */;
+import ChannelRecord from "ChannelRecord" /* 5091 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6724 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7886 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8303 */;
+import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8304 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8305 */;
+import CommandPermissionContext from "CommandPermissionContext" /* 9958 */;
+import GuildStore from "GuildStore" /* 5109 */;
 import size from "module_2" /* 2 */;
 
 function computeAllowedForUser(permissions, guild_id, userId, roleIds, isImpersonating) {

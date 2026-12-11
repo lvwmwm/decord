@@ -1,21 +1,21 @@
-// Module ID: 5381
-// Function ID: 5382
+// Module ID: 5415
+// Function ID: 5416
 // Name: getInitialNavigationState
-// Dependencies: [32, 502, 5240, 5107, 1071, 3, 5382, 5385, 6037, 1099, 5241, 5254, 15915, 2]
+// Dependencies: [32, 502, 5274, 5141, 1071, 3, 5416, 5419, 6071, 1099, 5275, 5288, 15957, 2]
 // Exports: computeInitialNavigationState, default, getInitialAuthState, selectInitialPrivateChannel, wrapRouteForRootNavigator
 
-// Module 5381 (getInitialNavigationState)
+// Module 5415 (getInitialNavigationState)
 import LoggerDefault from "Logger" /* 3 */;
 import router_utils from "router_utils" /* 1099 */;
-import matchPathCompat from "matchPathCompat" /* 5241 */;
-import RouteUtils from "RouteUtils" /* 5254 */;
-import useChatLayout from "useChatLayout" /* 5382 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6037 */;
-import HomeDrawerExperiment from "HomeDrawerExperiment" /* 15915 */;
+import matchPathCompat from "matchPathCompat" /* 5275 */;
+import RouteUtils from "RouteUtils" /* 5288 */;
+import useChatLayout from "useChatLayout" /* 5416 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6071 */;
+import HomeDrawerExperiment from "HomeDrawerExperiment" /* 15957 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import DefaultRouteStore from "DefaultRouteStore" /* 5240 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
+import DefaultRouteStore from "DefaultRouteStore" /* 5274 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -24,7 +24,7 @@ let routes;
 let metroImportAll;
 let metroImportDefault;
 let tmp2;
-const getGuildTransitionRoute = tmp2(5385);
+const getGuildTransitionRoute = tmp2(5419);
 function getInitialGuildState(guildId, channelId, flag, flag2) {
   let items1;
   let items3;
@@ -133,9 +133,9 @@ function computeInitialNavigationStateWithoutLogging() {
       const lastNonVoiceRoute = DefaultRouteStore.lastNonVoiceRoute;
       CHANNEL2 = tmp4.CHANNEL;
       matchPathCompat;
-      const RouteParam3 = tmp(5254).RouteParam;
+      const RouteParam3 = tmp(5288).RouteParam;
       guildIdResult1 = RouteParam3.guildId();
-      RouteParam4 = tmp(5254).RouteParam;
+      RouteParam4 = tmp(5288).RouteParam;
       matchPath2Result = matchPath2(lastNonVoiceRoute, obj4);
       flag = false;
     } else {

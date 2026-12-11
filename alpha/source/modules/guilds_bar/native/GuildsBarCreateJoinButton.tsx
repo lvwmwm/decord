@@ -1,22 +1,22 @@
-// Module ID: 18619
-// Function ID: 18620
+// Module ID: 18664
+// Function ID: 18665
 // Name: GuildsBarCreateJoinButton
-// Dependencies: [5, 19, 17, 5236, 1071, 1391, 21, 5204, 11141, 2125, 13669, 7683, 9942, 7654, 18563, 504, 18513, 1113, 18620, 13054, 575, 2]
+// Dependencies: [5, 19, 17, 5270, 1071, 1391, 21, 5238, 11179, 2125, 13709, 7717, 9977, 7688, 18608, 504, 18558, 1113, 18665, 13097, 575, 2]
 
-// Module 18619 (GuildsBarCreateJoinButton)
+// Module 18664 (GuildsBarCreateJoinButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import CirclePlusIcon2 from "CirclePlusIcon" /* 13054 */;
-import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18563 */;
+import CirclePlusIcon2 from "CirclePlusIcon" /* 13097 */;
+import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18608 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5236 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5270 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -152,7 +152,7 @@ const memoResult = react.memo(function GuildsBarCreateJoinButton() {
     };
     return obj;
   }, []);
-  obj4 = { selected: stateFromStores, circle: false, unread: false, styles: guildsBarAnimatedWrapperStyles, overState: "y", config: memo, label: intl.string(intl2.t.l5WIbf), expandedChildren: "guilds-bar-drag-preview", children: jsx(CirclePlusIcon, obj5) };
+  obj4 = { selected: stateFromStores, circle: false, unread: false, styles: guildsBarAnimatedWrapperStyles, overState: "y", config: memo, label: intl.string(intl2.t.l5WIbf), expandedChildren: "contain", children: jsx(CirclePlusIcon, obj5) };
   tmp7 = GuildsBarAnimatedItemWrapperDefault;
   intl = intl2.intl;
   CirclePlusIcon = CirclePlusIcon2.CirclePlusIcon;

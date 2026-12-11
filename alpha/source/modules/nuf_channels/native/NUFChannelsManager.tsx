@@ -1,24 +1,24 @@
-// Module ID: 9080
-// Function ID: 9081
+// Module ID: 9116
+// Function ID: 9117
 // Name: NUFChannelsManager
-// Dependencies: [5116, 5075, 5236, 1389, 1071, 5122, 1072, 510, 5259, 7580, 5380, 5379, 1407, 5634, 9081, 2125, 2]
+// Dependencies: [5150, 5109, 5270, 1389, 1071, 5156, 1072, 510, 5293, 7614, 5414, 5413, 1407, 5668, 9117, 2125, 2]
 
-// Module 9080 (NUFChannelsManager)
+// Module 9116 (NUFChannelsManager)
 import Storage3 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1071 */;
 import RouteConstants from "RouteConstants" /* 1072 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import GuildMemberConstants from "GuildMemberConstants" /* 5122 */;
-import UserUtils from "UserUtils" /* 5259 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5379 */;
-import RootNavigationRef from "RootNavigationRef" /* 5380 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
-import GuildMemberStore from "GuildMemberStore" /* 5116 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5236 */;
+import GuildMemberConstants from "GuildMemberConstants" /* 5156 */;
+import UserUtils from "UserUtils" /* 5293 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5413 */;
+import RootNavigationRef from "RootNavigationRef" /* 5414 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
+import GuildMemberStore from "GuildMemberStore" /* 5150 */;
+import GuildStore from "GuildStore" /* 5109 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5270 */;
 import UserStore from "UserStore" /* 1389 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
 import size from "module_2" /* 2 */;
 
 const GuildFeatures = Constants.GuildFeatures;
@@ -99,7 +99,7 @@ class NUFChannelsManager extends AutomaticLifecycleManager {
             }
             if (isNewUserResult) {
               const obj3 = ActionSheetActionCreatorsDefault;
-              obj3.openLazy(asyncRequire(9081, tmp2.paths), "NUFChannelsActionSheet");
+              obj3.openLazy(asyncRequire(9117, tmp2.paths), "NUFChannelsActionSheet");
               const Storage2 = tmp(510).Storage;
               const result = Storage2.set(tmp14, true);
             }

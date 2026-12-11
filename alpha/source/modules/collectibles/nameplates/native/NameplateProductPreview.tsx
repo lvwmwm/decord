@@ -1,22 +1,22 @@
-// Module ID: 14769
-// Function ID: 14770
+// Module ID: 14813
+// Function ID: 14814
 // Name: NameplateProductPreview
-// Dependencies: [19, 17, 5205, 21, 5204, 575, 8675, 2115, 1113, 5725, 5752, 8682, 8850, 8670, 504, 5259, 6510, 10417, 10418, 1188, 10625, 6817, 2]
+// Dependencies: [19, 17, 5239, 21, 5238, 575, 8711, 2115, 1113, 5759, 5786, 8718, 8886, 8706, 504, 5293, 6544, 10453, 10454, 1188, 10661, 6851, 2]
 // Exports: default
 
-// Module 14769 (NameplateProductPreview)
+// Module 14813 (NameplateProductPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import utils from "utils" /* 2115 */;
-import LinearGradientDefault from "LinearGradient" /* 5752 */;
-import TableRow2 from "TableRow" /* 6817 */;
-import useShopProductItems from "useShopProductItems" /* 8675 */;
+import LinearGradientDefault from "LinearGradient" /* 5786 */;
+import TableRow2 from "TableRow" /* 6851 */;
+import useShopProductItems from "useShopProductItems" /* 8711 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5205 */;
+import AccessibilityStore from "AccessibilityStore" /* 5239 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -62,7 +62,7 @@ function NameplateUser(arg0) {
   }
   const items1 = [currentUser, tmp5Result, stateFromStores];
   const icon = react.useMemo(() => {
-    const obj = { user: currentUser, guildId: "Array", size: native.AvatarSizes.NORMAL, avatarDecoration, animate: !stateFromStores, autoStatusCutout: null, "aria-hidden": null };
+    const obj = { user: currentUser, guildId: "Array", size: native.AvatarSizes.NORMAL, avatarDecoration, animate: !stateFromStores, autoStatusCutout: "/assets/design/components/Icon/native/redesign/generated/images", "aria-hidden": 24 };
     const Avatar = native.Avatar;
     return metroRequire(Avatar, obj);
   }, items1);
@@ -126,7 +126,7 @@ export default function NameplateProductPreview(arg0) {
     const obj7 = { user: nameplateSampleUsers.mallow, end: true };
     items = [metroRequire(PlaceholderUser, obj7), , , , , , ];
     const obj8 = { maxFontSizeMultiplier: 2, variant: "body-sm/semibold", accessibilityRole: "header", color: "interactive-text-default", style: tmp.memberListTitle, children: items1 };
-    const Text = tmp2(5725).Text;
+    const Text = tmp2(5759).Text;
     const intl2 = tmp2(1113).intl;
     items1 = [intl2.string(intl4.t["yzW/fZ"]), " \u2014 3"];
     items[1] = metroImportDefault(Text, obj8);
@@ -137,7 +137,7 @@ export default function NameplateProductPreview(arg0) {
     const obj11 = { user: nameplateSampleUsers.locke, end: true };
     items[4] = metroRequire(PlaceholderUser, obj11);
     const obj12 = { maxFontSizeMultiplier: 2, variant: "body-sm/semibold", accessibilityRole: "header", color: "interactive-text-default", style: tmp.memberListTitle, children: items2 };
-    const Text2 = tmp2(5725).Text;
+    const Text2 = tmp2(5759).Text;
     const intl3 = tmp2(1113).intl;
     items2 = [intl3.string(intl4.t["NG43/6"]), " \u2014 12"];
     items[5] = metroImportDefault(Text2, obj12);

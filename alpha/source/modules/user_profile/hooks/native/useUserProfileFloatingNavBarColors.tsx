@@ -1,10 +1,10 @@
-// Module ID: 9647
-// Function ID: 9648
+// Module ID: 9682
+// Function ID: 9683
 // Name: useUserProfileFloatingNavBarColors
-// Dependencies: [19, 8742, 5211, 5716, 575, 671, 2]
+// Dependencies: [19, 8778, 5245, 5750, 575, 671, 2]
 // Exports: default
 
-// Module 9647 (useUserProfileFloatingNavBarColors)
+// Module 9682 (useUserProfileFloatingNavBarColors)
 import _modDef671 from "module_671" /* 671 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

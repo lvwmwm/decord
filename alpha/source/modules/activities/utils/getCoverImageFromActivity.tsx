@@ -1,12 +1,12 @@
-// Module ID: 14886
-// Function ID: 14887
+// Module ID: 14929
+// Function ID: 14930
 // Name: getCoverImageFromActivity
-// Dependencies: [2150, 7759, 2]
+// Dependencies: [2150, 7793, 2]
 // Exports: default
 
-// Module 14886 (getCoverImageFromActivity)
+// Module 14929 (getCoverImageFromActivity)
 import Constants from "Constants" /* 2150 */;
-import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7759 */;
+import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7793 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = Constants.ACTIVITY_INVITE_COVER_IMAGE_SIZE;

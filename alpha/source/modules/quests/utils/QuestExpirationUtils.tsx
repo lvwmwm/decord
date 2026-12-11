@@ -1,10 +1,10 @@
-// Module ID: 9657
-// Function ID: 9658
+// Module ID: 9692
+// Function ID: 9693
 // Name: QuestExpirationUtils
 // Dependencies: [2]
-// Exports: findNextUpcomingExpirationEpochMs, isQuestConfigExpired, isQuestExpired
+// Exports: findNextUpcomingExpirationEpochMs, isQuestConfigExpired, isQuestExpired, isQuestRewardExpired
 
-// Module 9657 (QuestExpirationUtils)
+// Module 9692 (QuestExpirationUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/utils/QuestExpirationUtils.tsx");
@@ -16,6 +16,11 @@ export function isQuestConfigExpired(expiresAt) {
 }
 export function isQuestExpired(config) {
   const date = new Date(config.config.expiresAt);
+  const valueOfResult = date.valueOf();
+  return valueOfResult <= Date.now();
+}
+export function isQuestRewardExpired(config) {
+  const date = new Date(config.config.rewardsConfig.rewardsExpireAt);
   const valueOfResult = date.valueOf();
   return valueOfResult <= Date.now();
 }

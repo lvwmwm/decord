@@ -1,17 +1,17 @@
-// Module ID: 5583
-// Function ID: 5584
+// Module ID: 5617
+// Function ID: 5618
 // Name: VideoBackgroundUtils
-// Dependencies: [5053, 5413, 5579, 1071, 1416, 5584, 1258, 2]
+// Dependencies: [5087, 5447, 5613, 1071, 1416, 5618, 1258, 2]
 // Exports: getEffectAnalyticsType, getVideoBackgroundOptionFromProto, getVideoBackgroundProtoFromOption, isCustomBackgroundOption, isDefaultBackgroundOption, trackBackgroundOptionAdded, trackBackgroundOptionDeleted, trackBackgroundOptionUpdated
 
-// Module 5583 (VideoBackgroundUtils)
+// Module 5617 (VideoBackgroundUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5584 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5413 */;
-import VideoBackgroundConstants from "VideoBackgroundConstants" /* 5579 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5618 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5447 */;
+import VideoBackgroundConstants from "VideoBackgroundConstants" /* 5613 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -166,7 +166,7 @@ export function getVideoBackgroundProtoFromOption(type) {
   let obj;
   let obj3;
   if (null == type) {
-    obj = { oneofKind: "guild" };
+    obj = { oneofKind: "useCallback" };
   } else {
     let tmp = null != type && typeof type === "object" && "id" in type;
     if (tmp) {

@@ -1,22 +1,22 @@
-// Module ID: 20952
-// Function ID: 20953
+// Module ID: 21000
+// Function ID: 21001
 // Name: PendingRequestList
-// Dependencies: [19, 17, 1389, 21, 5204, 575, 1188, 504, 20950, 20953, 1416, 5725, 1113, 3241, 6826, 2877, 8771, 16906, 16857, 5916, 5724, 20954, 12816, 16862, 2]
+// Dependencies: [19, 17, 1389, 21, 5238, 575, 1188, 504, 20998, 21001, 1416, 5759, 1113, 3245, 6860, 2879, 8807, 16951, 16902, 5950, 5758, 21002, 12859, 16907, 2]
 // Exports: default
 
-// Module 20952 (PendingRequestList)
+// Module 21000 (PendingRequestList)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import _modDef2877 from "module_2877" /* 2877 */;
-import _modDef3241 from "module_3241" /* 3241 */;
-import useRefreshLinkCodeOnExpiryDefault from "useRefreshLinkCodeOnExpiry" /* 16857 */;
-import AssetRegistryDefault from "AssetRegistry" /* 16906 */;
+import _modDef2879 from "module_2879" /* 2879 */;
+import _modDef3245 from "module_3245" /* 3245 */;
+import useRefreshLinkCodeOnExpiryDefault from "useRefreshLinkCodeOnExpiry" /* 16902 */;
+import AssetRegistryDefault from "AssetRegistry" /* 16951 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -99,11 +99,11 @@ class PendingRequestRow {
     if (avatar == null) {
       avatar = request.parent_avatar;
     }
-    const tmp2Result = request(20950);
+    const tmp2Result = request(20998);
     const pendingRequestResolution = tmp2Result.usePendingRequestResolution(request.parent_id);
     ({ isConnected, isResolved } = pendingRequestResolution);
     const obj2 = { style: tmp.row, children: items1 };
-    const tmp2Result2 = request(20953);
+    const tmp2Result2 = request(21001);
     const result = tmp2Result2.formatPendingRequestSentText(request.created_at);
     const obj3 = { avatarStyle: tmp.avatar, source: obj6.getUserAvatarSource(obj4), disablePlaceholder: true };
     const Avatar = tmp2(1188).Avatar;
@@ -111,20 +111,20 @@ class PendingRequestRow {
     obj6 = AvatarUtilsDefault;
     items1 = [closure_7(Avatar, obj3), , ];
     const obj5 = { style: tmp.details, children: items2 };
-    items2 = [closure_7(request(5725).Text, { variant: "body-md/semibold", color: "mobile-text-heading-primary", lineClamp: 1, children: globalName }), , ];
+    items2 = [closure_7(request(5759).Text, { variant: "body-md/semibold", color: "mobile-text-heading-primary", lineClamp: 1, children: globalName }), , ];
     let tmp13Result = username1 !== globalName;
     if (tmp13Result) {
       const obj7 = { variant: "body-sm/medium", color: "text-default", lineClamp: 1, children: username1 };
-      tmp13Result = tmp13(tmp2(5725).Text, obj7);
+      tmp13Result = tmp13(tmp2(5759).Text, obj7);
     }
     items2[1] = tmp13Result;
-    items2[2] = closure_7(request(5725).Text, { variant: "body-xs/medium", color: "text-muted", children: result });
+    items2[2] = closure_7(request(5759).Text, { variant: "body-xs/medium", color: "text-muted", children: result });
     items1[1] = closure_8(closure_5, obj5);
     if (isResolved) {
-      const Text = tmp2(5725).Text;
+      const Text = tmp2(5759).Text;
       const intl3 = tmp2(1113).intl;
       const string = intl3.string;
-      const tmp14Result = _modDef3241;
+      const tmp14Result = _modDef3245;
       const obj8 = { variant: "body-sm/normal", color: "text-muted", children: string(isConnected ? tmp14Result.YQP5dE : tmp14Result["2HvOvh"]) };
       tmp13Result5 = tmp13(Text, obj8);
     } else {
@@ -133,7 +133,7 @@ class PendingRequestRow {
       if (tmp13Result7) {
         const obj10 = {
           accessibilityRole: "button",
-          accessibilityLabel: intl.formatToPlainString(_modDef2877.jc1Ip7, obj11),
+          accessibilityLabel: intl.formatToPlainString(_modDef2879.jc1Ip7, obj11),
           disabled: actionsDisabled,
           onPress() {
                 return importDefault(request.parent_id);
@@ -141,7 +141,7 @@ class PendingRequestRow {
           style: items3,
           children: tmp13Result6
         };
-        const PressableOpacity = tmp2(6826).PressableOpacity;
+        const PressableOpacity = tmp2(6860).PressableOpacity;
         intl = tmp2(1113).intl;
         items3 = [, ];
         obj11 = { name: request.parent_username };
@@ -151,7 +151,7 @@ class PendingRequestRow {
           tmp13Result6 = tmp13(closure_4, obj12);
         } else {
           const obj13 = { size: "sm", color: nativeDefault.colors.WHITE };
-          const CheckmarkLargeBoldIcon = tmp2(8771).CheckmarkLargeBoldIcon;
+          const CheckmarkLargeBoldIcon = tmp2(8807).CheckmarkLargeBoldIcon;
           tmp13Result6 = tmp13(CheckmarkLargeBoldIcon, obj13);
         }
         tmp13Result7 = tmp13(PressableOpacity, obj10);
@@ -159,7 +159,7 @@ class PendingRequestRow {
       items4 = [tmp13Result7, ];
       const obj14 = {
         accessibilityRole: "button",
-        accessibilityLabel: intl2.formatToPlainString(_modDef2877["4GtllP"], obj15),
+        accessibilityLabel: intl2.formatToPlainString(_modDef2879["4GtllP"], obj15),
         disabled: actionsDisabled,
         onPress() {
             return dependencyMap(request.parent_id);
@@ -167,7 +167,7 @@ class PendingRequestRow {
         style: items5,
         children: tmp13Result8
       };
-      const PressableOpacity2 = tmp2(6826).PressableOpacity;
+      const PressableOpacity2 = tmp2(6860).PressableOpacity;
       intl2 = tmp2(1113).intl;
       items5 = [, ];
       obj15 = { name: request.parent_username };
@@ -316,8 +316,8 @@ export default function PendingRequestList(arg0) {
   items1 = [, , ];
   const obj6 = { style: tmp.dividerLine };
   items1[0] = c7(c5, obj6);
-  const obj7 = { style: tmp.dividerLabel, variant: "body-sm/medium", color: "text-muted", children: intl.string(_modDef3241["/SbB94"]) };
-  const Text = tmp5(5725).Text;
+  const obj7 = { style: tmp.dividerLabel, variant: "body-sm/medium", color: "text-muted", children: intl.string(_modDef3245["/SbB94"]) };
+  const Text = tmp5(5759).Text;
   intl = tmp5(1113).intl;
   items1[1] = c7(Text, obj7);
   const obj8 = { style: tmp.dividerLine };
@@ -330,25 +330,25 @@ export default function PendingRequestList(arg0) {
   const obj10 = { style: tmp.inviteIconContainer, children: c7(require("PlaneIllocon").PlaneIllocon, { size: 32 }) };
   items3[0] = c7(c5, obj10);
   const obj11 = { style: tmp.details, children: items4 };
-  const obj12 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: intl2.string(_modDef3241.z9gkwZ) };
-  const Text2 = tmp5(5725).Text;
+  const obj12 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: intl2.string(_modDef3245.z9gkwZ) };
+  const Text2 = tmp5(5759).Text;
   intl2 = tmp5(1113).intl;
   items4 = [c7(Text2, obj12), ];
-  const obj13 = { variant: "body-xs/medium", color: "text-default", children: intl3.string(_modDef3241["9t4+vC"]) };
-  const Text3 = tmp5(5725).Text;
+  const obj13 = { variant: "body-xs/medium", color: "text-default", children: intl3.string(_modDef3245["9t4+vC"]) };
+  const Text3 = tmp5(5759).Text;
   intl3 = tmp5(1113).intl;
   items4[1] = c7(Text3, obj13);
   items3[1] = tmp7(c5, obj11);
   const obj14 = { style: tmp.actions, children: items6 };
   const obj15 = { accessibilityRole: "button", accessibilityLabel: intl4.string(require("intl").t.Ej3B3Y), onPress: onShare, style: items5, children: c7(require("ShareIcon").ShareIcon, obj16) };
-  const PressableOpacity = tmp5(6826).PressableOpacity;
+  const PressableOpacity = tmp5(6860).PressableOpacity;
   intl4 = tmp5(1113).intl;
   items5 = [, ];
   ({ actionButton: arr6[0], inviteShareButton: arr6[1] } = tmp);
   obj16 = { size: "sm", color: tmp.declineIcon.color };
   items6 = [c7(PressableOpacity, obj15), ];
-  const obj17 = { accessibilityRole: "button", accessibilityLabel: intl5.string(_modDef3241.z9gkwZ), onPress: onInviteAnotherGuardian, style: items7, children: c7(require("QrCodeIcon").QrCodeIcon, obj18) };
-  const PressableOpacity2 = tmp5(6826).PressableOpacity;
+  const obj17 = { accessibilityRole: "button", accessibilityLabel: intl5.string(_modDef3245.z9gkwZ), onPress: onInviteAnotherGuardian, style: items7, children: c7(require("QrCodeIcon").QrCodeIcon, obj18) };
+  const PressableOpacity2 = tmp5(6860).PressableOpacity;
   intl5 = tmp5(1113).intl;
   items7 = [, ];
   ({ actionButton: arr8[0], inviteQrButton: arr8[1] } = tmp);

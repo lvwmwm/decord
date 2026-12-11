@@ -1,19 +1,19 @@
-// Module ID: 18613
-// Function ID: 18614
+// Module ID: 18658
+// Function ID: 18659
 // Name: GuildsBarGeoRestrictedGuild
-// Dependencies: [19, 18551, 21, 5204, 575, 18567, 18563, 1416, 6668, 5632, 1113, 9199, 18614, 18583, 5921, 2]
+// Dependencies: [19, 18596, 21, 5238, 575, 18612, 18608, 1416, 6702, 5666, 1113, 9235, 18659, 18628, 5955, 2]
 
-// Module 18613 (GuildsBarGeoRestrictedGuild)
+// Module 18658 (GuildsBarGeoRestrictedGuild)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5632 */;
-import GuildIcon from "GuildIcon" /* 6668 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18551 */;
-import GuildsBarAnimatedItemWrapperDefault from "GuildsBarAnimatedItemWrapper" /* 18563 */;
-import computeGuildsBarCutoutDefault from "computeGuildsBarCutout" /* 18567 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5666 */;
+import GuildIcon from "GuildIcon" /* 6702 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 18596 */;
+import GuildsBarAnimatedItemWrapperDefault from "GuildsBarAnimatedItemWrapper" /* 18608 */;
+import computeGuildsBarCutoutDefault from "computeGuildsBarCutout" /* 18612 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size_mod from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;
@@ -29,7 +29,7 @@ const memoResult = react.memo(function GuildsBarGeoRestrictedGuild(restrictedGui
   let tmp8Result;
   restrictedGuild = restrictedGuild.restrictedGuild;
   let tmp = closure_5();
-  let obj = restrictedGuild(18563);
+  let obj = restrictedGuild(18608);
   let animatableSourceWithFallback = null;
   const guildsBarAnimatedWrapperStyles = obj.useGuildsBarAnimatedWrapperStyles({ disableSelectedColor: true, disableBGColor: true });
   const tmp2 = restrictedGuild;
@@ -76,9 +76,9 @@ const memoResult = react.memo(function GuildsBarGeoRestrictedGuild(restrictedGui
   GuildsBarAnimatedItemWrapperDefault;
   if (null != animatableSourceWithFallback) {
     const obj6 = { source: animatableSourceWithFallback, style: tmp.guildIcon, fadeDuration: 0 };
-    tmp8Result = tmp8(tmp9(5921), obj6);
+    tmp8Result = tmp8(tmp9(5955), obj6);
   } else {
-    const obj7 = { value: restrictedGuild.name, selected: false, animate: false, size: tmp2(6668).GuildIconSizes.LARGE };
+    const obj7 = { value: restrictedGuild.name, selected: false, animate: false, size: tmp2(6702).GuildIconSizes.LARGE };
     const tmp9Result = GuildIconDefault;
     tmp8Result = tmp8(tmp9Result, obj7);
   }

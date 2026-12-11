@@ -1,14 +1,14 @@
-// Module ID: 9608
-// Function ID: 9609
+// Module ID: 9643
+// Function ID: 9644
 // Name: premium_tab_popover
-// Dependencies: [32, 1198, 9594, 9592, 9591, 9590, 2]
+// Dependencies: [32, 1198, 9629, 9627, 9626, 9625, 2]
 
-// Module 9608 (premium_tab_popover)
+// Module 9643 (premium_tab_popover)
 import _mod1198 from "module_1198" /* 1198 */;
-import localized_string from "localized_string" /* 9590 */;
-import help_article from "help_article" /* 9591 */;
-import cta_button from "cta_button" /* 9592 */;
-import theme_aware_asset from "theme_aware_asset" /* 9594 */;
+import localized_string from "localized_string" /* 9625 */;
+import help_article from "help_article" /* 9626 */;
+import cta_button from "cta_button" /* 9627 */;
+import theme_aware_asset from "theme_aware_asset" /* 9629 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

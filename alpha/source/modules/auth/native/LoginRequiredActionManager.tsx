@@ -1,14 +1,14 @@
-// Module ID: 20308
-// Function ID: 20309
+// Module ID: 20356
+// Function ID: 20357
 // Name: LoginRequiredActionManager
-// Dependencies: [1389, 5045, 1071, 7580, 8227, 5873, 2]
+// Dependencies: [1389, 5079, 1071, 7614, 8263, 5907, 2]
 
-// Module 20308 (LoginRequiredActionManager)
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5873 */;
+// Module 20356 (LoginRequiredActionManager)
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5907 */;
 import UserStore from "UserStore" /* 1389 */;
-import LoginRequiredActionStore from "LoginRequiredActionStore" /* 5045 */;
+import LoginRequiredActionStore from "LoginRequiredActionStore" /* 5079 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -40,7 +40,7 @@ class LoginRequiredActionManager extends AutomaticLifecycleManager {
                     }
                   }
           };
-          const obj2 = currentUser(8227);
+          const obj2 = currentUser(8263);
           obj2.openUserSettings(obj3);
         }
       }

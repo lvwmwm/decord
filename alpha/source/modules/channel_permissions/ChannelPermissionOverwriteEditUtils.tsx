@@ -1,12 +1,12 @@
-// Module ID: 19688
-// Function ID: 19689
+// Module ID: 19735
+// Function ID: 19736
 // Name: ChannelPermissionOverwriteEditUtils
-// Dependencies: [5141, 1083, 2]
+// Dependencies: [5175, 1083, 2]
 // Exports: applyChannelPermissionOverwriteEdit, getChannelPermissionOverwrite, getChannelPermissionOverwriteValue
 
-// Module 19688 (ChannelPermissionOverwriteEditUtils)
+// Module 19735 (ChannelPermissionOverwriteEditUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import PermissionUtils from "PermissionUtils" /* 5141 */;
+import PermissionUtils from "PermissionUtils" /* 5175 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/channel_permissions/ChannelPermissionOverwriteEditUtils.tsx");

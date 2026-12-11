@@ -1,12 +1,12 @@
-// Module ID: 18347
-// Function ID: 18348
+// Module ID: 18392
+// Function ID: 18393
 // Name: GuildThemeNuxUtils
-// Dependencies: [5, 1233, 6522, 5033, 2]
+// Dependencies: [5, 1233, 6556, 5067, 2]
 // Exports: getInitialGuildThemeNuxSelection, saveGuildThemeNuxPreference
 
-// Module 18347 (GuildThemeNuxUtils)
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5033 */;
-import flow_Client from "flow/Client" /* 6522 */;
+// Module 18392 (GuildThemeNuxUtils)
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5067 */;
+import flow_Client from "flow/Client" /* 6556 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import size from "module_2" /* 2 */;
@@ -98,9 +98,9 @@ export function getInitialGuildThemeNuxSelection() {
   let GUILD;
   const defaultGuildThemePreference = UserSettingsProtoStore.getDefaultGuildThemePreference();
   if (defaultGuildThemePreference === flow_Client.GuildThemeSourcePreference.PERSONAL) {
-    GUILD = tmp2(6522).GuildThemeSourcePreference.PERSONAL;
+    GUILD = tmp2(6556).GuildThemeSourcePreference.PERSONAL;
   } else {
-    GUILD = tmp2(6522).GuildThemeSourcePreference.GUILD;
+    GUILD = tmp2(6556).GuildThemeSourcePreference.GUILD;
   }
   return GUILD;
 }

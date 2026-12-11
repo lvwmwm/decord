@@ -1,15 +1,23 @@
 // Module ID: 5731
 // Function ID: 5732
-// Dependencies: [17, 26, 65]
+// Dependencies: [19, 17, 21, 5732]
+// Exports: SafeAreaView
 
 // Module 5731
 import react_native from "react-native" /* 17 */;
-import _mod26 from "module_26" /* 26 */;
-import module_65 from "module_65" /* 65 */;
+import Fragment from "Fragment" /* 21 */;
+import react_nativeDefault from "react-native" /* 5732 */;
+import react from "react" /* 19 */;
 
-const codegenNativeComponent = react_native.codegenNativeComponent;
-const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "RNPlainText", validAttributes: { text: true, color: _mod26.colorAttribute, fontSize: true, fontFamily: true, fontWeight: true, fontStyle: true, fontVariant: true, fontVariationSettings: true, lineHeight: true, letterSpacing: true, hasLetterSpacing: true, textAlign: true, textAlignVertical: true, textDecorationLine: true, textTransform: true, numberOfLines: true, ellipsizeMode: true, allowFontScaling: true, maxFontSizeMultiplier: true, experiment: true, lineHeightClippingIos: true, includeFontPadding: true } };
-({ text: true, color: _mod26.colorAttribute, fontSize: true, fontFamily: true, fontWeight: true, fontStyle: true, fontVariant: true, fontVariationSettings: true, lineHeight: true, letterSpacing: true, hasLetterSpacing: true, textAlign: true, textAlignVertical: true, textDecorationLine: true, textTransform: true, numberOfLines: true, ellipsizeMode: true, allowFontScaling: true, maxFontSizeMultiplier: true, experiment: true, lineHeightClippingIos: true, includeFontPadding: true });
+const StyleSheet = react_native.StyleSheet;
+const jsx = Fragment.jsx;
+const styles = StyleSheet.create({ flex: { flex: 1 } });
 
-export default module_65.get("RNPlainText", () => obj);
-export { __INTERNAL_VIEW_CONFIG };
+export function SafeAreaView(style) {
+  react_nativeDefault;
+  const merged = Object.assign(style);
+  const items = [styles.flex, style.style];
+  const rect = { top: false, bottom: false, left: false, right: false };
+  const merged1 = Object.assign(style.edges);
+  return <tmp style={items} edges={rect} />;
+}

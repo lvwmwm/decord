@@ -1,27 +1,27 @@
-// Module ID: 12804
-// Function ID: 12805
+// Module ID: 12847
+// Function ID: 12848
 // Name: CheckpointWelcomeScreen
-// Dependencies: [17, 1389, 6136, 21, 575, 5204, 1500, 504, 5259, 1113, 3531, 12805, 12795, 12806, 12817, 3563, 12818, 2]
+// Dependencies: [17, 1389, 6170, 21, 575, 5238, 1500, 504, 5293, 1113, 3565, 12848, 12838, 12849, 12860, 3597, 12861, 2]
 // Exports: default
 
-// Module 12804 (CheckpointWelcomeScreen)
+// Module 12847 (CheckpointWelcomeScreen)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
-import _modDef3531 from "module_3531" /* 3531 */;
-import _modDef3563 from "module_3563" /* 3563 */;
-import UserUtils from "UserUtils" /* 5259 */;
-import CheckpointScreen from "CheckpointScreen" /* 12795 */;
-import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 12805 */;
-import CheckpointNavigationControls from "CheckpointNavigationControls" /* 12806 */;
-import TextWritingAnimation from "TextWritingAnimation" /* 12817 */;
-import CheckpointKnickKnacksDefault from "CheckpointKnickKnacks" /* 12818 */;
+import _modDef3565 from "module_3565" /* 3565 */;
+import _modDef3597 from "module_3597" /* 3597 */;
+import UserUtils from "UserUtils" /* 5293 */;
+import CheckpointScreen from "CheckpointScreen" /* 12838 */;
+import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 12848 */;
+import CheckpointNavigationControls from "CheckpointNavigationControls" /* 12849 */;
+import TextWritingAnimation from "TextWritingAnimation" /* 12860 */;
+import CheckpointKnickKnacksDefault from "CheckpointKnickKnacks" /* 12861 */;
 import UserStore from "UserStore" /* 1389 */;
-import CheckpointConstants from "CheckpointConstants" /* 6136 */;
+import CheckpointConstants from "CheckpointConstants" /* 6170 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 const CheckpointScreenDefault = CheckpointScreen;
@@ -77,7 +77,7 @@ export default function CheckpointWelcomeScreen() {
   const obj2 = UserUtils;
   const name = obj2.useName(stateFromStores);
   const intl = intl4.intl;
-  const stringResult = intl.string(_modDef3531["CdU/PF"]);
+  const stringResult = intl.string(_modDef3565["CdU/PF"]);
   let str = "Check\u200Bpoint";
   if ("Checkpoint" !== stringResult) {
     str = stringResult;
@@ -99,7 +99,7 @@ export default function CheckpointWelcomeScreen() {
     ({ titleText: arr7[0], wideTitleText: arr7[1] } = tmp);
     items3 = [hasOwnProperty(TextWritingAnimationDefault, obj6), ];
     ({ wideSubtitle: obj19.style, wideSubtitleText: obj19.textStyle } = tmp);
-    const obj7 = { style: null, textStyle: null, text: intl3.formatToPlainString(_modDef3563.xhZ23b, obj8), delay: delay + TextWritingAnimation.DURATION, variant: "heading-xl/medium" };
+    const obj7 = { style: null, textStyle: null, text: intl3.formatToPlainString(_modDef3597.xhZ23b, obj8), delay: delay + TextWritingAnimation.DURATION, variant: "heading-xl/medium" };
     const tmp2Result4 = TextWritingAnimationDefault;
     intl3 = tmp5(1113).intl;
     obj8 = { username: name };
@@ -131,7 +131,7 @@ export default function CheckpointWelcomeScreen() {
     }
     obj15 = { children: hasOwnProperty(View, obj9) };
     items6 = [hasOwnProperty(tmp2Result5, obj14), , ];
-    const obj16 = { style: tmp.subtitle, text: intl2.formatToPlainString(_modDef3563.xhZ23b, obj17), delay: tmp17 + TextWritingAnimation.DURATION, variant: "heading-xl/medium" };
+    const obj16 = { style: tmp.subtitle, text: intl2.formatToPlainString(_modDef3597.xhZ23b, obj17), delay: tmp17 + TextWritingAnimation.DURATION, variant: "heading-xl/medium" };
     const tmp2Result6 = TextWritingAnimationDefault;
     intl2 = tmp5(1113).intl;
     obj17 = { username: name };

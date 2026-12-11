@@ -1,10 +1,10 @@
-// Module ID: 13455
-// Function ID: 13456
+// Module ID: 13498
+// Function ID: 13499
 // Name: ExpiringPowerupCoachmarkExperiment
 // Dependencies: [1454, 2]
 // Exports: useExpiringPowerupCoachmarkEnabled
 
-// Module 13455 (ExpiringPowerupCoachmarkExperiment)
+// Module 13498 (ExpiringPowerupCoachmarkExperiment)
 import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

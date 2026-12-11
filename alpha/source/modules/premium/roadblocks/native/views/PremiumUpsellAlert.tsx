@@ -1,27 +1,27 @@
-// Module ID: 10046
-// Function ID: 10047
+// Module ID: 10081
+// Function ID: 10082
 // Name: PremiumUpsellAlert
-// Dependencies: [32, 19, 17, 1195, 1389, 1391, 1071, 10047, 21, 5204, 575, 5921, 6917, 5264, 5725, 6017, 1113, 2180, 9945, 9946, 6013, 5211, 9931, 504, 7672, 5593, 9942, 1500, 7627, 7654, 5734, 1258, 10074, 10076, 5757, 1188, 10077, 2]
+// Dependencies: [32, 19, 17, 1195, 1389, 1391, 1071, 10082, 21, 5238, 575, 5955, 6951, 5298, 5759, 6051, 1113, 2180, 9980, 9981, 6047, 5245, 9966, 504, 7706, 5627, 9977, 1500, 7661, 7688, 5768, 1258, 10109, 10111, 5791, 1188, 10112, 2]
 
-// Module 10046 (PremiumUpsellAlert)
+// Module 10081 (PremiumUpsellAlert)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PremiumUtils from "PremiumUtils" /* 2180 */;
-import shared from "shared" /* 5211 */;
-import native from "native" /* 5264 */;
-import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5593 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import FastImageDefault from "FastImage" /* 5921 */;
-import useThemeDefault from "useTheme" /* 6013 */;
-import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6017 */;
-import useMessageMaxLengthDefault from "useMessageMaxLength" /* 9931 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9945 */;
-import PremiumUpsellAlertImages from "PremiumUpsellAlertImages" /* 9946 */;
-import AppIconConstants from "AppIconConstants" /* 10047 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 10077 */;
+import shared from "shared" /* 5245 */;
+import native from "native" /* 5298 */;
+import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5627 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import FastImageDefault from "FastImage" /* 5955 */;
+import useThemeDefault from "useTheme" /* 6047 */;
+import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6051 */;
+import useMessageMaxLengthDefault from "useMessageMaxLength" /* 9966 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9980 */;
+import PremiumUpsellAlertImages from "PremiumUpsellAlertImages" /* 9981 */;
+import AppIconConstants from "AppIconConstants" /* 10082 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 10112 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
@@ -29,7 +29,7 @@ import UserStore from "UserStore" /* 1389 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size_mod from "module_2" /* 2 */;
 
 let TIER_0;
@@ -45,7 +45,7 @@ let obj3;
 let size;
 let tmp;
 let unpackModuleId;
-const react_native2 = tmp(6917);
+const react_native2 = tmp(6951);
 function UpsellImage(image) {
   let tmpResult;
   const source = image.image;
@@ -291,7 +291,7 @@ function UploadUpsell(arg0) {
           const result = obj.updatedUnsyncedSettings(obj2);
         }
     };
-    const TableSwitchRow = tmp(7672).TableSwitchRow;
+    const TableSwitchRow = tmp(7706).TableSwitchRow;
     intl = tmp(1113).intl;
     intl2 = tmp(1113).intl;
     tmp7Result = tmp7(TableSwitchRow, obj2);

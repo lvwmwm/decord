@@ -1,8 +1,8 @@
-// Module ID: 6371
-// Function ID: 6372
+// Module ID: 6405
+// Function ID: 6406
 // Dependencies: [2]
 
-// Module 6371
+// Module 6405
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/outfit/knight_rust.png.js");

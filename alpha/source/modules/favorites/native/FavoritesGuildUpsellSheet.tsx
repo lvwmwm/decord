@@ -1,18 +1,18 @@
-// Module ID: 10753
-// Function ID: 10754
+// Module ID: 10789
+// Function ID: 10790
 // Name: FavoritesGuildUpsellSheet
-// Dependencies: [19, 5066, 1071, 21, 10751, 10754, 5634, 10752, 10755, 1113, 3925, 10757, 6055, 5739, 10201, 10078, 10761, 1099, 2]
+// Dependencies: [19, 5100, 1071, 21, 10787, 10790, 5668, 10788, 10791, 1113, 3959, 10794, 6089, 5773, 10236, 10113, 10798, 1099, 2]
 // Exports: default
 
-// Module 10753 (FavoritesGuildUpsellSheet)
+// Module 10789 (FavoritesGuildUpsellSheet)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1099 */;
-import _modDef3925 from "module_3925" /* 3925 */;
-import FavoritesConstants from "FavoritesConstants" /* 5066 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10078 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10201 */;
-import useTrackFavoritesGuildUpsellModalOpenedDefault from "useTrackFavoritesGuildUpsellModalOpened" /* 10754 */;
-import FavoritesGuildAnalytics from "FavoritesGuildAnalytics" /* 10761 */;
+import _modDef3959 from "module_3959" /* 3959 */;
+import FavoritesConstants from "FavoritesConstants" /* 5100 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10113 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10236 */;
+import useTrackFavoritesGuildUpsellModalOpenedDefault from "useTrackFavoritesGuildUpsellModalOpened" /* 10790 */;
+import FavoritesGuildAnalytics from "FavoritesGuildAnalytics" /* 10798 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -40,20 +40,20 @@ export default function FavoritesGuildUpsellSheet(limit) {
   let FREE_FAVORITE_LIMIT = limit.limit;
   if (FREE_FAVORITE_LIMIT === undefined) {
     let tmp2 = dependencyMap;
-    FREE_FAVORITE_LIMIT = analyticsLocations(10751).FREE_FAVORITE_LIMIT;
+    FREE_FAVORITE_LIMIT = analyticsLocations(10787).FREE_FAVORITE_LIMIT;
   }
   analyticsLocations = useTrackFavoritesGuildUpsellModalOpenedDefault().analyticsLocations;
   importDefault = react.useCallback(() => {
     const obj = closure_1(dependencyMap[6]);
     obj.hideActionSheet(analyticsLocations(dependencyMap[7]).FAVORITES_UPSELL_SHEET_KEY);
   }, []);
-  let obj = { title: intl.string(_modDef3925.hINqUs), description: intl2.formatToPlainString(_modDef3925.D7S0Zo, obj2), illustration: closure_6(analyticsLocations(10757).FavoritesSpotIllustration, {}), actions: closure_7(ButtonGroup, obj3) };
-  const PromoSheet = analyticsLocations(10755).PromoSheet;
+  let obj = { title: intl.string(_modDef3959.hINqUs), description: intl2.formatToPlainString(_modDef3959.D7S0Zo, obj2), illustration: closure_6(analyticsLocations(10794).FavoritesSpotIllustration, {}), actions: closure_7(ButtonGroup, obj3) };
+  const PromoSheet = analyticsLocations(10791).PromoSheet;
   intl = analyticsLocations(1113).intl;
   intl2 = analyticsLocations(1113).intl;
   obj2 = { count: FREE_FAVORITE_LIMIT, maxCount: MAX_FAVORITE_CHANNELS };
   obj3 = { children: items };
-  ButtonGroup = analyticsLocations(6055).ButtonGroup;
+  ButtonGroup = analyticsLocations(6089).ButtonGroup;
   const obj4 = {
     size: "lg",
     variant: "primary",
@@ -65,13 +65,13 @@ export default function FavoritesGuildUpsellSheet(limit) {
       tmp2(obj);
     }
   };
-  const Button = analyticsLocations(5739).Button;
+  const Button = analyticsLocations(5773).Button;
   intl3 = analyticsLocations(1113).intl;
   items = [closure_6(Button, obj4), ];
   const obj5 = {
     size: "lg",
     variant: "secondary",
-    text: intl4.string(_modDef3925.PprSsy),
+    text: intl4.string(_modDef3959.PprSsy),
     onPress() {
       closure_1();
       const obj = FavoritesGuildAnalytics;
@@ -80,7 +80,7 @@ export default function FavoritesGuildUpsellSheet(limit) {
       obj2.transitionToGuild(FAVORITES);
     }
   };
-  const Button2 = analyticsLocations(5739).Button;
+  const Button2 = analyticsLocations(5773).Button;
   intl4 = analyticsLocations(1113).intl;
   items[1] = closure_6(Button2, obj5);
   return closure_6(PromoSheet, obj);

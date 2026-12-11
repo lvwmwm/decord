@@ -1,13 +1,13 @@
-// Module ID: 18723
-// Function ID: 18724
+// Module ID: 18768
+// Function ID: 18769
 // Name: VoicePanelNoJoinPermissionsAlert
-// Dependencies: [19, 21, 5651, 5651, 18724, 1113, 2]
+// Dependencies: [19, 21, 5685, 5685, 18769, 1113, 2]
 // Exports: default
 
-// Module 18723 (VoicePanelNoJoinPermissionsAlert)
+// Module 18768 (VoicePanelNoJoinPermissionsAlert)
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1113 */;
-import AlertModal2 from "AlertModal" /* 5651 */;
+import AlertModal2 from "AlertModal" /* 5685 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

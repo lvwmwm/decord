@@ -1,13 +1,13 @@
-// Module ID: 8861
-// Function ID: 8862
+// Module ID: 8897
+// Function ID: 8898
 // Name: openUserProfileAvatarMediaViewer
-// Dependencies: [5205, 1071, 8862, 2]
+// Dependencies: [5239, 1071, 8898, 2]
 // Exports: default
 
-// Module 8861 (openUserProfileAvatarMediaViewer)
+// Module 8897 (openUserProfileAvatarMediaViewer)
 import Constants from "Constants" /* 1071 */;
-import openMediaModal from "openMediaModal" /* 8862 */;
-import AccessibilityStore from "AccessibilityStore" /* 5205 */;
+import openMediaModal from "openMediaModal" /* 8898 */;
+import AccessibilityStore from "AccessibilityStore" /* 5239 */;
 import size_mod from "module_2" /* 2 */;
 
 const AVATAR_MAX_SIZE = Constants.AVATAR_MAX_SIZE;

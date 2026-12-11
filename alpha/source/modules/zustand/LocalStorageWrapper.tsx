@@ -1,9 +1,9 @@
-// Module ID: 9654
-// Function ID: 9655
+// Module ID: 9689
+// Function ID: 9690
 // Name: LocalStorageWrapper
 // Dependencies: [510, 2]
 
-// Module 9654 (LocalStorageWrapper)
+// Module 9689 (LocalStorageWrapper)
 import Storage2 from "Storage" /* 510 */;
 import size from "module_2" /* 2 */;
 

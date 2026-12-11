@@ -1,19 +1,19 @@
-// Module ID: 20881
-// Function ID: 20882
+// Module ID: 20929
+// Function ID: 20930
 // Name: FriendOnlineTimer
-// Dependencies: [5, 502, 7762, 20882, 1071, 1082, 1088, 1287, 1244, 572, 7580, 5028, 2]
+// Dependencies: [5, 502, 7796, 20930, 1071, 1082, 1088, 1287, 1244, 572, 7614, 5062, 2]
 
-// Module 20881 (FriendOnlineTimer)
+// Module 20929 (FriendOnlineTimer)
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import UserSettings from "UserSettings" /* 5028 */;
+import UserSettings from "UserSettings" /* 5062 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7762 */;
-import FriendOnlineTimerStore from "FriendOnlineTimerStore" /* 20882 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7796 */;
+import FriendOnlineTimerStore from "FriendOnlineTimerStore" /* 20930 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, closure_2;

@@ -1,19 +1,19 @@
-// Module ID: 18534
-// Function ID: 18535
+// Module ID: 18579
+// Function ID: 18580
 // Name: DiscoverFeedSkeleton
-// Dependencies: [32, 19, 17, 5205, 21, 5204, 575, 5716, 504, 1659, 5751, 1113, 2685, 6885, 5752, 2]
+// Dependencies: [32, 19, 17, 5239, 21, 5238, 575, 5750, 504, 1659, 5785, 1113, 2687, 6919, 5786, 2]
 // Exports: default
 
-// Module 18534 (DiscoverFeedSkeleton)
+// Module 18579 (DiscoverFeedSkeleton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import timing_timing from "timing/timing" /* 5751 */;
+import timing_timing from "timing/timing" /* 5785 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5205 */;
+import AccessibilityStore from "AccessibilityStore" /* 5239 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -178,7 +178,7 @@ export default function DiscoverFeedSkeleton() {
       return importDefault(nativeEvent.nativeEvent.layout.width);
     },
     accessible: true,
-    accessibilityLabel: intl.string(require("module_2685")["71GnER"]),
+    accessibilityLabel: intl.string(require("module_2687")["71GnER"]),
     accessibilityState: { busy: true },
     accessibilityLiveRegion: "polite",
     children: closure_7(tmp4Result, obj8)
@@ -188,7 +188,7 @@ export default function DiscoverFeedSkeleton() {
   let items4 = [tmp.fill, ];
   let staticFill = stateFromStores;
   obj8 = { style: tmp.masked, maskElement: tmp21, children: closure_7(sharedValue, obj9) };
-  tmp4Result = require("module_6885");
+  tmp4Result = require("module_6919");
   if (!stateFromStores) {
     staticFill = !first;
   }

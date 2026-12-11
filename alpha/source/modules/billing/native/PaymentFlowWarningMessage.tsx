@@ -1,18 +1,18 @@
-// Module ID: 15232
-// Function ID: 15233
+// Module ID: 15276
+// Function ID: 15277
 // Name: PaymentFlowWarningMessage
-// Dependencies: [19, 17, 21, 5204, 575, 6066, 1188, 5725, 2]
+// Dependencies: [19, 17, 21, 5238, 575, 6100, 1188, 5759, 2]
 // Exports: default
 
-// Module 15232 (PaymentFlowWarningMessage)
+// Module 15276 (PaymentFlowWarningMessage)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import LegacyTokens from "LegacyTokens" /* 6066 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import LegacyTokens from "LegacyTokens" /* 6100 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;

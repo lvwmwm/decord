@@ -1,29 +1,27 @@
-// Module ID: 7845
-// Function ID: 7846
+// Module ID: 7881
+// Function ID: 7882
 // Name: conjurePreviewConnection
-// Dependencies: [5, 1389, 5387, 7846, 7848, 15116, 15108, 572, 10803, 7785, 7834, 7774, 15026, 7782, 15113, 15117, 15118, 2]
-// Exports: getOverlayBackgroundUrl, getPreviewScreenshotUrl, resetOverlayBackground, sendOverlayBackgroundBlur, uploadOverlayBackground
+// Dependencies: [5, 1389, 5421, 7882, 7884, 15160, 15152, 572, 10840, 7819, 7869, 7808, 15070, 7816, 15157, 15161, 15162, 2]
+// Exports: getOverlayBackgroundUrl, getPreviewScreenshotUrl, requestConjureCoverCapture, resetOverlayBackground, sendOverlayBackgroundBlur, uploadOverlayBackground
 
-// Module 7845 (conjurePreviewConnection)
+// Module 7881 (conjurePreviewConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7774 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7782 */;
-import conjureChatConnection from "conjureChatConnection" /* 7834 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7846 */;
-import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7848 */;
-import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 10803 */;
-import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 15026 */;
-import conjurePreviewControlLease from "conjurePreviewControlLease" /* 15108 */;
-import conjureMediaTickets from "conjureMediaTickets" /* 15113 */;
-import conjurePreviewClaims from "conjurePreviewClaims" /* 15116 */;
-import conjureWorkerFetch from "conjureWorkerFetch" /* 15117 */;
-import conjurePreviewModeRequests from "conjurePreviewModeRequests" /* 15118 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7808 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7816 */;
+import conjureChatConnection from "conjureChatConnection" /* 7869 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7882 */;
+import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7884 */;
+import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 10840 */;
+import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 15070 */;
+import conjurePreviewControlLease from "conjurePreviewControlLease" /* 15152 */;
+import conjurePreviewClaims from "conjurePreviewClaims" /* 15160 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5421 */;
 import size from "module_2" /* 2 */;
 
-let c0, closure_3, currentUser;
+const require = globalThis.__r;
+let _require, c0, closure_3, currentUser;
 
 let obj = function _refetchWidgetData() {
   obj = _asyncToGenerator(async (arg0, value) => {
@@ -94,6 +92,16 @@ let obj = function _refetchWidgetData() {
   });
   return obj(...arguments);
 };
+function settleCoverCapture(arg0, arg1) {
+  const value = map.get(arg0);
+  obj = map;
+  if (null != value) {
+    obj.delete(arg0);
+    const _clearTimeout = clearTimeout;
+    clearTimeout(value.timeout);
+    value.resolve(null);
+  }
+}
 obj = function _getPreviewScreenshotUrl() {
   obj = _asyncToGenerator(async function(arg0, value) {
     let obj3;
@@ -135,7 +143,7 @@ obj = function _getPreviewScreenshotUrl() {
             c3 = 1;
             c4 = 1;
             const obj5 = { value: obj3.getMediaTicket(closure_0), done: false };
-            obj3 = conjureMediaTickets;
+            obj3 = require("conjureMediaTickets");
             return obj5;
           }
         } else if (arg0 === 1) {
@@ -203,7 +211,7 @@ obj = function _uploadOverlayBackground() {
               c3 = 1;
               c4 = 1;
               const obj5 = { value: obj2.fetchConjureWorker(closure_0, "/agent/overlay-background", request), done: false };
-              obj2 = conjureWorkerFetch;
+              obj2 = require("conjureWorkerFetch");
               return obj5;
             }
           } else if (arg0 === 1) {
@@ -268,7 +276,7 @@ obj = function _resetOverlayBackground() {
             c2 = 1;
             c3 = 1;
             const obj5 = { value: obj2.fetchConjureWorker(closure_0, "/agent/overlay-background", { method: "DELETE" }), done: false };
-            obj2 = conjureWorkerFetch;
+            obj2 = require("conjureWorkerFetch");
             return obj5;
           }
         } else if (arg0 === 1) {
@@ -339,7 +347,7 @@ obj = function _getOverlayBackgroundUrl() {
               c3 = 1;
               c4 = 1;
               const obj5 = { value: obj3.getMediaTicket(v), done: false };
-              obj3 = conjureMediaTickets;
+              obj3 = require("conjureMediaTickets");
               return obj5;
             }
           } else if (arg0 === 1) {
@@ -419,7 +427,7 @@ obj = function _relayCaptureRequest() {
                 tmp15 = "widget" === mode;
               }
               if (tmp15) {
-                const obj2 = conjurePreviewModeRequests;
+                const obj2 = require("conjurePreviewModeRequests");
                 const conjurePreviewMode = obj2.requestConjurePreviewMode(tmp31, "widget");
               }
               c6 = 1;
@@ -445,7 +453,7 @@ obj = function _relayCaptureRequest() {
               });
               resolveUploadUrl = function resolveUploadUrl() {
                 function getClientCaptureUploadUrl() {
-                  return closure_1_13(...arguments);
+                  return closure_1_15(...arguments);
                 }
                 return getClientCaptureUploadUrl(closure_1_0);
               };
@@ -620,7 +628,7 @@ obj = function _getClientCaptureUploadUrl() {
             c2 = 1;
             c3 = 1;
             const obj5 = { value: obj3.getMediaTicket(closure_0), done: false };
-            obj3 = conjureMediaTickets;
+            obj3 = require("conjureMediaTickets");
             return obj5;
           }
         } else if (arg0 === 1) {
@@ -741,6 +749,31 @@ obj = {
   }
 };
 let obj2 = {
+  cover_capture(nonce, projectId) {
+    projectId = projectId.projectId;
+    const value = map.get(projectId);
+    nonce = undefined;
+    if (value != null) {
+      nonce = value.nonce;
+    }
+    if (nonce === nonce.nonce) {
+      let tmp3 = null;
+      if (nonce.ok) {
+        let screenshot_id = nonce.screenshot_id;
+        if (screenshot_id == null) {
+          screenshot_id = null;
+        }
+        tmp3 = screenshot_id;
+      }
+      const value2 = obj.get(projectId);
+      if (null != value2) {
+        map.delete(projectId);
+        const _clearTimeout = clearTimeout;
+        clearTimeout(value2.timeout);
+        value2.resolve(tmp3);
+      }
+    }
+  },
   preview_app_published(has_activity, projectId) {
     projectId = projectId.projectId;
     const project = ConjureProjectStore.getProject(projectId);
@@ -756,7 +789,7 @@ let obj2 = {
       });
       const tmp4 = require;
       if (true === has_activity.has_activity) {
-        const tmp4Result = tmp4(7785);
+        const tmp4Result = tmp4(7819);
         const result1 = tmp4Result.prefetchConjurePreviewFrame(projectId, { known: true });
       }
     }
@@ -789,6 +822,7 @@ let obj2 = {
     });
   }
 };
+const map = new Map();
 let result = size.fileFinishedImporting("modules/conjure/preview/conjurePreviewConnection.tsx");
 
 export const previewFrameHandlers = obj;
@@ -806,6 +840,56 @@ export function sendOverlayBackgroundBlur(projectId, arg1) {
       return false;
     }
   }
+}
+export function requestConjureCoverCapture(projectId) {
+  let resolved;
+  _require = projectId;
+  obj = require("conjureProjectSockets");
+  const conjureSocket = obj.getConjureSocket(projectId);
+  if (null == conjureSocket) {
+    resolved = Promise.resolve(null);
+  } else {
+    let value = map.get(projectId);
+    const obj2 = map;
+    if (null != value) {
+      obj2.delete(projectId);
+      let tmp3 = globalThis;
+      let _clearTimeout = clearTimeout;
+      clearTimeout(value.timeout);
+      value.resolve(null);
+    }
+    const self = this;
+    const self2 = this;
+    resolved = new Promise((resolve) => {
+      const timestamp = Date.now();
+      const str = Math.random();
+      const str1 = str.toString(36);
+      const combined = "" + timestamp + "-" + str1.slice(2);
+      obj = {
+        nonce: combined,
+        resolve,
+        timeout: setTimeout(() => {
+          const value = map.get(projectId);
+          obj = map;
+          const tmp = projectId;
+          if (null != value) {
+            obj.delete(tmp);
+            const _clearTimeout = clearTimeout;
+            clearTimeout(value.timeout);
+            value.resolve(null);
+          }
+        }, 45000)
+      };
+      const result = map.set(projectId, obj);
+      const tmp3 = projectId;
+      try {
+        conjureSocket.sendCaptureCover(combined);
+      } catch (err) {
+        settleCoverCapture(tmp3, null);
+      }
+    });
+  }
+  return resolved;
 }
 export function getPreviewScreenshotUrl() {
   return obj(...arguments);

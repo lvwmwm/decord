@@ -1,12 +1,12 @@
-// Module ID: 16354
-// Function ID: 16355
+// Module ID: 16396
+// Function ID: 16397
 // Name: activityShareLink
-// Dependencies: [5822, 1382, 1113, 2]
+// Dependencies: [5856, 1382, 1113, 2]
 // Exports: resolveActivityShareMessageContent
 
-// Module 16354 (activityShareLink)
+// Module 16396 (activityShareLink)
 import URLUtilsDefault from "URLUtils" /* 1382 */;
-import findCodedLinks from "findCodedLinks" /* 5822 */;
+import findCodedLinks from "findCodedLinks" /* 5856 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

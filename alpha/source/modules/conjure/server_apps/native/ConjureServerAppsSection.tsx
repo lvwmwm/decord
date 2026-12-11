@@ -1,16 +1,16 @@
-// Module ID: 20533
-// Function ID: 20534
+// Module ID: 20581
+// Function ID: 20582
 // Name: ConjureServerAppsSection
-// Dependencies: [19, 21, 20531, 1113, 4345, 13835, 575, 2]
+// Dependencies: [19, 21, 20579, 1113, 4379, 13875, 575, 2]
 // Exports: default
 
-// Module 20533 (ConjureServerAppsSection)
+// Module 20581 (ConjureServerAppsSection)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import _modDef4345 from "module_4345" /* 4345 */;
-import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 13835 */;
-import GuildSettingsModalIntegrationsAppsDefault from "GuildSettingsModalIntegrationsApps" /* 20531 */;
+import _modDef4379 from "module_4379" /* 4379 */;
+import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 13875 */;
+import GuildSettingsModalIntegrationsAppsDefault from "GuildSettingsModalIntegrationsApps" /* 20579 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -20,7 +20,7 @@ const result = size.fileFinishedImporting("modules/conjure/server_apps/native/Co
 export default function ConjureServerAppsSection(arg0) {
   const merged = Object.assign(arg0);
   const intl = intl2.intl;
-  return <tmp title={intl.string(_modDef4345.EPSYTs)} renderIcon={function renderIcon(application) {
+  return <tmp title={intl.string(_modDef4379.EPSYTs)} renderIcon={function renderIcon(application) {
     ConjureAppSheetIconDefault;
     return <tmp application={arg0} size={32} radius={nativeDefault.radii.sm} />;
   }} />;

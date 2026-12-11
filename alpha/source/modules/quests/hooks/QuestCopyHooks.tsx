@@ -1,31 +1,31 @@
-// Module ID: 14528
-// Function ID: 14529
+// Module ID: 14572
+// Function ID: 14573
 // Name: QuestCopyHooks
-// Dependencies: [5, 32, 19, 2196, 1389, 6069, 1071, 1391, 1113, 9803, 9697, 9695, 2195, 14529, 2114, 504, 9683, 14530, 9352, 9361, 6072, 9808, 2031, 14256, 9854, 9825, 9700, 9699, 2]
+// Dependencies: [5, 32, 19, 2196, 1389, 6103, 1071, 1391, 1113, 9838, 9732, 9730, 2195, 14573, 2114, 504, 9718, 14574, 9388, 9397, 6106, 9843, 2031, 14300, 9889, 9860, 9735, 9734, 2]
 // Exports: getQuestsInstructionsToWinReward, getRewardCodeRedemptionInstructions, useModalCtaConfig, usePrimaryCtaCopy, useQuestBarSubtitle, useQuestBarTitle, useQuestDescription
 
-// Module 14528 (QuestCopyHooks)
+// Module 14572 (QuestCopyHooks)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import NumberUtils from "NumberUtils" /* 2031 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import QuestTypes from "QuestTypes" /* 6072 */;
-import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9352 */;
-import hooks_QuestHooks from "hooks/QuestHooks" /* 9683 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9697 */;
-import QuestType from "QuestType" /* 9699 */;
-import QuestRewardUtils from "QuestRewardUtils" /* 9803 */;
-import QuestCopyUtils from "QuestCopyUtils" /* 9808 */;
-import isActivitySupportedOnClientPlatformDefault from "isActivitySupportedOnClientPlatform" /* 14256 */;
-import useInGameQuestConnectState from "useInGameQuestConnectState" /* 14530 */;
+import QuestTypes from "QuestTypes" /* 6106 */;
+import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9388 */;
+import hooks_QuestHooks from "hooks/QuestHooks" /* 9718 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9732 */;
+import QuestType from "QuestType" /* 9734 */;
+import QuestRewardUtils from "QuestRewardUtils" /* 9838 */;
+import QuestCopyUtils from "QuestCopyUtils" /* 9843 */;
+import isActivitySupportedOnClientPlatformDefault from "isActivitySupportedOnClientPlatform" /* 14300 */;
+import useInGameQuestConnectState from "useInGameQuestConnectState" /* 14574 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import UserStore from "UserStore" /* 1389 */;
-import QuestConstants from "QuestConstants" /* 6069 */;
+import QuestConstants from "QuestConstants" /* 6103 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;
@@ -35,16 +35,16 @@ let c9;
 let metroImportAll;
 let tmp;
 let tmp2;
-const intl13 = tmp(1113);
-const GameProfileAnalyticUtils = tmp2(9361);
-const utils_QuestUtils = tmp(9695);
-const SponsoredQuestUtils = tmp(14529);
+const intl14 = tmp(1113);
+const GameProfileAnalyticUtils = tmp2(9397);
+const utils_QuestUtils = tmp(9730);
+const SponsoredQuestUtils = tmp(14573);
 function _getQuestsInstructionsToWinReward(arg0) {
   let applications;
   let currentUser;
   let description;
   let needsToConnect;
-  let obj20;
+  let obj21;
   let onGameSheetClosed;
   let onGameSheetOpened;
   let onGameTitleClick;
@@ -67,60 +67,72 @@ function _getQuestsInstructionsToWinReward(arg0) {
     const tmpResult = QuestTaskUtils;
     isConsoleQuestResult = tmpResult.shouldUsePlayOnDesktopTask(quest);
   }
-  const tmpResult23 = utils_QuestUtils;
-  const isSponsoredPlayQuestResult = tmpResult23.isSponsoredPlayQuest(quest);
-  const tmpResult24 = QuestRewardUtils;
-  const defaultRewardNameWithArticle = tmpResult24.getDefaultRewardNameWithArticle(quest.config, currentUser);
-  if (isSponsoredPlayQuestResult) {
+  const tmpResult24 = utils_QuestUtils;
+  const isSponsoredPlayQuestResult = tmpResult24.isSponsoredPlayQuest(quest);
+  const tmpResult25 = QuestRewardUtils;
+  const defaultRewardNameWithArticle = tmpResult25.getDefaultRewardNameWithArticle(quest.config, currentUser);
+  const tmpResult26 = QuestTaskUtils;
+  if (tmpResult26.hasAchievementInPlatformTask(quest)) {
     let formatToPlainStringResult;
+    const QamCXx = intl14.t.QamCXx;
+    const obj4 = { serverName: quest.config.messages.gameTitle, rewardNameWithArticle: defaultRewardNameWithArticle };
+    const intl13 = intl14.intl;
+    if (withoutMarkdown) {
+      formatToPlainStringResult = intl13.formatToPlainString(QamCXx, obj4);
+    } else {
+      formatToPlainStringResult = intl13.format(QamCXx, obj4);
+    }
+    description = formatToPlainStringResult;
+  } else if (isSponsoredPlayQuestResult) {
+    let formatToPlainStringResult1;
     ({ targetMinutes: targetMinutes6, applications } = taskDetails);
     if (withoutMarkdown) {
-      const intl12 = intl13.intl;
-      const obj4 = { rewardNameWithArticle: defaultRewardNameWithArticle, targetMinutes: targetMinutes6 };
-      formatToPlainStringResult = intl12.formatToPlainString(intl13.t["1votF6"], obj4);
+      const intl12 = intl14.intl;
+      const obj5 = { rewardNameWithArticle: defaultRewardNameWithArticle, targetMinutes: targetMinutes6 };
+      formatToPlainStringResult1 = intl12.formatToPlainString(intl14.t["1votF6"], obj5);
     } else {
-      const obj5 = { quest, sourceQuestContent, applications, popoutTargetElementRef, onGameSheetOpened, onGameSheetClosed };
+      const obj6 = { quest, sourceQuestContent, applications, popoutTargetElementRef, onGameSheetOpened, onGameSheetClosed };
       const createGameSheetHook = SponsoredQuestUtils.createGameSheetHook;
       SponsoredQuestUtils;
       if (applications == null) {
         applications = [];
       }
-      const obj6 = {};
-      const gameSheetHook = createGameSheetHook(obj5);
-      obj6[constants2.PACKAGE_ACTION_ADVENTURE] = intl13.t.H485IA;
-      obj6[constants2.PACKAGE_RPG_MMO] = intl13.t["3XS8Ni"];
-      obj6[constants2.PACKAGE_RACING_SPORTS] = intl13.t["X+UCju"];
-      obj6[constants2.PACKAGE_SANDBOX_CREATIVE] = intl13.t["6o4n1Q"];
-      obj6[constants2.PACKAGE_FAMILY_FRIENDLY] = intl13.t.DUsNmf;
-      obj6[constants2.PACKAGE_HOLIDAY_SEASON] = intl13.t["cWP8/Z"];
-      obj6[constants2.PACKAGE_NEW_YEARS] = intl13.t["8+sIJz"];
+      const obj7 = {};
+      const gameSheetHook = createGameSheetHook(obj6);
+      obj7[constants2.PACKAGE_ACTION_ADVENTURE] = intl14.t.H485IA;
+      obj7[constants2.PACKAGE_RPG_MMO] = intl14.t["3XS8Ni"];
+      obj7[constants2.PACKAGE_RACING_SPORTS] = intl14.t["X+UCju"];
+      obj7[constants2.PACKAGE_SANDBOX_CREATIVE] = intl14.t["6o4n1Q"];
+      obj7[constants2.PACKAGE_FAMILY_FRIENDLY] = intl14.t.DUsNmf;
+      obj7[constants2.PACKAGE_HOLIDAY_SEASON] = intl14.t["cWP8/Z"];
+      obj7[constants2.PACKAGE_NEW_YEARS] = intl14.t["8+sIJz"];
       const features1 = quest.config.features;
-      const found = features1.find((item) => item in obj6);
+      const found = features1.find((item) => item in obj7);
       let CDeHul = null;
       if (null != found) {
-        CDeHul = obj6[found];
+        CDeHul = obj7[found];
       }
       if (CDeHul == null) {
-        CDeHul = intl13.t.CDeHul;
+        CDeHul = intl14.t.CDeHul;
       }
-      const intl11 = intl13.intl;
-      const obj7 = { rewardNameWithArticle: defaultRewardNameWithArticle, targetMinutes: targetMinutes6, gameSheetHook };
-      formatToPlainStringResult = intl11.format(CDeHul, obj7);
+      const intl11 = intl14.intl;
+      const obj8 = { rewardNameWithArticle: defaultRewardNameWithArticle, targetMinutes: targetMinutes6, gameSheetHook };
+      formatToPlainStringResult1 = intl11.format(CDeHul, obj8);
     }
-    description = formatToPlainStringResult;
+    description = formatToPlainStringResult1;
   } else if (isConsoleQuestResult) {
     let prop;
     let enQ3jU2;
     const targetMinutes5 = taskDetails.targetMinutes;
     const gameTitle5 = quest.config.messages.gameTitle;
-    const tmpResult26 = QuestRewardUtils;
-    const result = tmpResult26.isCollectibleQuestRewardPremiumExtendable(quest.config);
+    const tmpResult28 = QuestRewardUtils;
+    const result = tmpResult28.isCollectibleQuestRewardPremiumExtendable(quest.config);
     const features4 = quest.config.features;
-    const tmpResult27 = QuestRewardUtils;
-    const result1 = tmpResult27.isCollectibleQuestRewardPermanentWithPremiumSubscription(quest.config);
+    const tmpResult29 = QuestRewardUtils;
+    const result1 = tmpResult29.isCollectibleQuestRewardPermanentWithPremiumSubscription(quest.config);
     const hasItem = features4.includes(constants2.NON_GAMING_PLAY_QUEST);
     if (isPremiumResult) {
-      let formatToPlainStringResult1;
+      let formatToPlainStringResult2;
       if (result) {
         let v1AcTqm;
         if (result1) {
@@ -128,21 +140,21 @@ function _getQuestsInstructionsToWinReward(arg0) {
           if (hasItem) {
             let ztXW8V2;
             if (null != collectibleQuestRewardDuration) {
-              ztXW8V2 = intl13.t.u5QXpw;
+              ztXW8V2 = intl14.t.u5QXpw;
             } else {
-              ztXW8V2 = intl13.t.ztXW8V;
+              ztXW8V2 = intl14.t.ztXW8V;
             }
             tmp65 = ztXW8V2;
           } else if (null != collectibleQuestRewardDuration) {
-            const t27 = intl13.t;
+            const t27 = intl14.t;
             tmp65 = tmp62 ? t27["/4XT0b"] : t27["0hwcvM"];
           } else {
-            const t26 = intl13.t;
+            const t26 = intl14.t;
             tmp65 = tmp62 ? t26.tQoqXX : t26["eb/Sna"];
           }
           v1AcTqm = tmp65;
         } else {
-          const t25 = intl13.t;
+          const t25 = intl14.t;
           if (hasItem) {
             v1AcTqm = t25["1AcTqm"];
           } else {
@@ -151,18 +163,18 @@ function _getQuestsInstructionsToWinReward(arg0) {
         }
         prop = v1AcTqm;
       }
-      const obj8 = { gameTitle: gameTitle5, streamingDurationRequirement: targetMinutes5, rewardNameWithArticle: defaultRewardNameWithArticle, duration: collectibleQuestRewardDuration, targetMinutes: targetMinutes5, onGameTitleClick };
-      const intl10 = intl13.intl;
+      const obj9 = { gameTitle: gameTitle5, streamingDurationRequirement: targetMinutes5, rewardNameWithArticle: defaultRewardNameWithArticle, duration: collectibleQuestRewardDuration, targetMinutes: targetMinutes5, onGameTitleClick };
+      const intl10 = intl14.intl;
       if (withoutMarkdown) {
-        formatToPlainStringResult1 = intl10.formatToPlainString(prop, obj8);
+        formatToPlainStringResult2 = intl10.formatToPlainString(prop, obj9);
       } else {
-        formatToPlainStringResult1 = intl10.format(prop, obj8);
+        formatToPlainStringResult2 = intl10.format(prop, obj9);
       }
-      description = formatToPlainStringResult1;
+      description = formatToPlainStringResult2;
     }
     if (!result) {
       if (null == collectibleQuestRewardDuration) {
-        const t23 = intl13.t;
+        const t23 = intl14.t;
         if (hasItem) {
           prop = t23["e+K3xJ"];
         } else {
@@ -170,7 +182,7 @@ function _getQuestsInstructionsToWinReward(arg0) {
         }
       }
     }
-    const t24 = intl13.t;
+    const t24 = intl14.t;
     if (hasItem) {
       enQ3jU2 = t24.enQ3jU;
     } else {
@@ -178,66 +190,66 @@ function _getQuestsInstructionsToWinReward(arg0) {
     }
     prop = enQ3jU2;
   } else {
-    const tmpResult28 = QuestTaskUtils;
-    if (tmpResult28.isConsoleQuest(quest)) {
+    const tmpResult30 = QuestTaskUtils;
+    if (tmpResult30.isConsoleQuest(quest)) {
       let tmp53;
       const targetMinutes4 = taskDetails.targetMinutes;
       const gameTitle4 = quest.config.messages.gameTitle;
-      const tmpResult29 = QuestRewardUtils;
-      const result2 = tmpResult29.isCollectibleQuestRewardPremiumExtendable(quest.config);
-      const tmpResult30 = QuestRewardUtils;
+      const tmpResult31 = QuestRewardUtils;
+      const result2 = tmpResult31.isCollectibleQuestRewardPremiumExtendable(quest.config);
+      const tmpResult32 = QuestRewardUtils;
       if (isPremiumResult) {
-        let formatToPlainStringResult2;
+        let formatToPlainStringResult3;
         if (result2) {
           let tmp54;
-          if (tmpResult30.isCollectibleQuestRewardPermanentWithPremiumSubscription(quest.config)) {
+          if (tmpResult32.isCollectibleQuestRewardPermanentWithPremiumSubscription(quest.config)) {
             let tmp55;
             if (null != collectibleQuestRewardDuration) {
-              const t22 = intl13.t;
+              const t22 = intl14.t;
               tmp55 = tmp52 ? t22["/4XT0b"] : t22["0hwcvM"];
             } else {
-              const t21 = intl13.t;
+              const t21 = intl14.t;
               tmp55 = tmp52 ? t21.tQoqXX : t21["eb/Sna"];
             }
             tmp54 = tmp55;
           } else {
-            const t20 = intl13.t;
+            const t20 = intl14.t;
             tmp54 = tmp52 ? t20.klYWbT : t20.ziB0HF;
           }
           tmp53 = tmp54;
         }
-        const obj9 = { gameTitle: gameTitle4, targetMinutes: targetMinutes4, rewardNameWithArticle: defaultRewardNameWithArticle, duration: collectibleQuestRewardDuration, streamingDurationRequirement: targetMinutes4, onGameTitleClick };
-        const intl9 = intl13.intl;
+        const obj10 = { gameTitle: gameTitle4, targetMinutes: targetMinutes4, rewardNameWithArticle: defaultRewardNameWithArticle, duration: collectibleQuestRewardDuration, streamingDurationRequirement: targetMinutes4, onGameTitleClick };
+        const intl9 = intl14.intl;
         if (withoutMarkdown) {
-          formatToPlainStringResult2 = intl9.formatToPlainString(tmp53, obj9);
+          formatToPlainStringResult3 = intl9.formatToPlainString(tmp53, obj10);
         } else {
-          formatToPlainStringResult2 = intl9.format(tmp53, obj9);
+          formatToPlainStringResult3 = intl9.format(tmp53, obj10);
         }
-        description = formatToPlainStringResult2;
+        description = formatToPlainStringResult3;
       }
       if (!result2) {
         if (null == collectibleQuestRewardDuration) {
-          const t18 = intl13.t;
+          const t18 = intl14.t;
           tmp53 = tmp52 ? t18.GFdaUK : t18.NIimTt;
         }
       }
-      const t19 = intl13.t;
+      const t19 = intl14.t;
       tmp53 = tmp52 ? t19["4JS2QJ"] : t19.AwuMRS;
     } else {
-      const tmpResult31 = QuestTaskUtils;
-      if (tmpResult31.shouldUsePlayOnDesktopTask(quest)) {
+      const tmpResult33 = QuestTaskUtils;
+      if (tmpResult33.shouldUsePlayOnDesktopTask(quest)) {
         let v03VJqu;
         let enQ3jU;
         const targetMinutes3 = taskDetails.targetMinutes;
         const gameTitle3 = quest.config.messages.gameTitle;
-        const tmpResult32 = QuestRewardUtils;
-        const result3 = tmpResult32.isCollectibleQuestRewardPremiumExtendable(quest.config);
+        const tmpResult34 = QuestRewardUtils;
+        const result3 = tmpResult34.isCollectibleQuestRewardPremiumExtendable(quest.config);
         const features3 = quest.config.features;
-        const tmpResult33 = QuestRewardUtils;
-        const result4 = tmpResult33.isCollectibleQuestRewardPermanentWithPremiumSubscription(quest.config);
+        const tmpResult35 = QuestRewardUtils;
+        const result4 = tmpResult35.isCollectibleQuestRewardPermanentWithPremiumSubscription(quest.config);
         const hasItem1 = features3.includes(constants2.NON_GAMING_PLAY_QUEST);
         if (isPremiumResult) {
-          let formatToPlainStringResult3;
+          let formatToPlainStringResult4;
           if (result3) {
             let v1AcTqm1;
             if (result4) {
@@ -245,21 +257,21 @@ function _getQuestsInstructionsToWinReward(arg0) {
               if (hasItem1) {
                 let ztXW8V;
                 if (null != collectibleQuestRewardDuration) {
-                  ztXW8V = intl13.t.u5QXpw;
+                  ztXW8V = intl14.t.u5QXpw;
                 } else {
-                  ztXW8V = intl13.t.ztXW8V;
+                  ztXW8V = intl14.t.ztXW8V;
                 }
                 tmp48 = ztXW8V;
               } else if (null != collectibleQuestRewardDuration) {
-                const t17 = intl13.t;
+                const t17 = intl14.t;
                 tmp48 = tmp45 ? t17["/4XT0b"] : t17["0hwcvM"];
               } else {
-                const t16 = intl13.t;
+                const t16 = intl14.t;
                 tmp48 = tmp45 ? t16.tQoqXX : t16["eb/Sna"];
               }
               v1AcTqm1 = tmp48;
             } else {
-              const t15 = intl13.t;
+              const t15 = intl14.t;
               if (hasItem1) {
                 v1AcTqm1 = t15["1AcTqm"];
               } else {
@@ -268,18 +280,18 @@ function _getQuestsInstructionsToWinReward(arg0) {
             }
             v03VJqu = v1AcTqm1;
           }
-          const obj10 = { gameTitle: gameTitle3, streamingDurationRequirement: targetMinutes3, rewardNameWithArticle: defaultRewardNameWithArticle, duration: collectibleQuestRewardDuration, questReward: defaultRewardNameWithArticle, onGameTitleClick };
-          const intl8 = intl13.intl;
+          const obj11 = { gameTitle: gameTitle3, streamingDurationRequirement: targetMinutes3, rewardNameWithArticle: defaultRewardNameWithArticle, duration: collectibleQuestRewardDuration, questReward: defaultRewardNameWithArticle, onGameTitleClick };
+          const intl8 = intl14.intl;
           if (withoutMarkdown) {
-            formatToPlainStringResult3 = intl8.formatToPlainString(v03VJqu, obj10);
+            formatToPlainStringResult4 = intl8.formatToPlainString(v03VJqu, obj11);
           } else {
-            formatToPlainStringResult3 = intl8.format(v03VJqu, obj10);
+            formatToPlainStringResult4 = intl8.format(v03VJqu, obj11);
           }
-          description = formatToPlainStringResult3;
+          description = formatToPlainStringResult4;
         }
         if (!result3) {
           if (null == collectibleQuestRewardDuration) {
-            const t13 = intl13.t;
+            const t13 = intl14.t;
             if (hasItem1) {
               v03VJqu = t13["03VJqu"];
             } else {
@@ -287,7 +299,7 @@ function _getQuestsInstructionsToWinReward(arg0) {
             }
           }
         }
-        const t14 = intl13.t;
+        const t14 = intl14.t;
         if (hasItem1) {
           enQ3jU = t14.enQ3jU;
         } else {
@@ -295,33 +307,33 @@ function _getQuestsInstructionsToWinReward(arg0) {
         }
         v03VJqu = enQ3jU;
       } else {
-        const obj11 = { quest };
-        const tmpResult34 = QuestRewardUtils;
-        if (tmpResult34.isTieredRewardCodeQuest(obj11)) {
+        const obj12 = { quest };
+        const tmpResult36 = QuestRewardUtils;
+        if (tmpResult36.isTieredRewardCodeQuest(obj12)) {
           let HHVg4i;
-          let formatToPlainStringResult4;
+          let formatToPlainStringResult5;
           const targetMinutes2 = taskDetails.targetMinutes;
           const gameTitle2 = quest.config.messages.gameTitle;
           if (null != onGameTitleClick) {
-            HHVg4i = intl13.t.HHVg4i;
+            HHVg4i = intl14.t.HHVg4i;
           } else {
-            HHVg4i = intl13.t["a/ia7F"];
+            HHVg4i = intl14.t["a/ia7F"];
           }
-          const obj12 = { gameTitle: gameTitle2, streamingDurationRequirement: targetMinutes2, onGameTitleClick };
-          const intl7 = intl13.intl;
+          const obj13 = { gameTitle: gameTitle2, streamingDurationRequirement: targetMinutes2, onGameTitleClick };
+          const intl7 = intl14.intl;
           if (withoutMarkdown) {
-            formatToPlainStringResult4 = intl7.formatToPlainString(HHVg4i, obj12);
+            formatToPlainStringResult5 = intl7.formatToPlainString(HHVg4i, obj13);
           } else {
-            formatToPlainStringResult4 = intl7.format(HHVg4i, obj12);
+            formatToPlainStringResult5 = intl7.format(HHVg4i, obj13);
           }
-          description = formatToPlainStringResult4;
+          description = formatToPlainStringResult5;
         } else {
-          const tmpResult35 = QuestTaskUtils;
-          const hasWatchVideoTasksResult = tmpResult35.hasWatchVideoTasks(quest);
-          const tmpResult36 = QuestTaskUtils;
+          const tmpResult37 = QuestTaskUtils;
+          const hasWatchVideoTasksResult = tmpResult37.hasWatchVideoTasks(quest);
+          const tmpResult38 = QuestTaskUtils;
           if (hasWatchVideoTasksResult) {
             let Rsd5bL;
-            const defaultWatchVideoTask = tmpResult36.getDefaultWatchVideoTask(quest.config);
+            const defaultWatchVideoTask = tmpResult38.getDefaultWatchVideoTask(quest.config);
             let str;
             if (defaultWatchVideoTask != null) {
               str = defaultWatchVideoTask.messages.videoTitle;
@@ -329,101 +341,101 @@ function _getQuestsInstructionsToWinReward(arg0) {
             if (str == null) {
               str = "video";
             }
-            const tmpResult37 = QuestRewardUtils;
-            const result5 = tmpResult37.isCollectibleQuestRewardPremiumExtendable(quest.config);
-            const tmpResult38 = QuestRewardUtils;
+            const tmpResult39 = QuestRewardUtils;
+            const result5 = tmpResult39.isCollectibleQuestRewardPremiumExtendable(quest.config);
+            const tmpResult40 = QuestRewardUtils;
             if (result5) {
-              let formatToPlainStringResult5;
+              let formatToPlainStringResult6;
               if (isPremiumResult) {
                 let prop1;
-                if (tmpResult38.isCollectibleQuestRewardPermanentWithPremiumSubscription(quest.config)) {
+                if (tmpResult40.isCollectibleQuestRewardPermanentWithPremiumSubscription(quest.config)) {
                   let tXwfJT;
                   if (null != collectibleQuestRewardDuration) {
-                    tXwfJT = intl13.t.tXwfJT;
+                    tXwfJT = intl14.t.tXwfJT;
                   } else {
-                    tXwfJT = intl13.t["xqX+r5"];
+                    tXwfJT = intl14.t["xqX+r5"];
                   }
                   prop1 = tXwfJT;
                 } else {
-                  prop1 = intl13.t["vs/xBu"];
+                  prop1 = intl14.t["vs/xBu"];
                 }
                 Rsd5bL = prop1;
               }
-              const obj13 = { videoTitle: str, rewardNameWithArticle: defaultRewardNameWithArticle, duration: collectibleQuestRewardDuration };
-              const intl6 = intl13.intl;
+              const obj14 = { videoTitle: str, rewardNameWithArticle: defaultRewardNameWithArticle, duration: collectibleQuestRewardDuration };
+              const intl6 = intl14.intl;
               if (withoutMarkdown) {
-                formatToPlainStringResult5 = intl6.formatToPlainString(Rsd5bL, obj13);
+                formatToPlainStringResult6 = intl6.formatToPlainString(Rsd5bL, obj14);
               } else {
-                formatToPlainStringResult5 = intl6.format(Rsd5bL, obj13);
+                formatToPlainStringResult6 = intl6.format(Rsd5bL, obj14);
               }
-              description = formatToPlainStringResult5;
+              description = formatToPlainStringResult6;
             }
             if (!result5) {
               if (null == collectibleQuestRewardDuration) {
                 if (quest.id === React4) {
-                  Rsd5bL = intl13.t.Rsd5bL;
+                  Rsd5bL = intl14.t.Rsd5bL;
                 } else {
-                  Rsd5bL = intl13.t["g+InPC"];
+                  Rsd5bL = intl14.t["g+InPC"];
                 }
               }
             }
-            Rsd5bL = intl13.t["W/HkLO"];
-          } else if (tmpResult36.hasPlayActivityTask(quest)) {
-            let formatToPlainStringResult8;
+            Rsd5bL = intl14.t["W/HkLO"];
+          } else if (tmpResult38.hasPlayActivityTask(quest)) {
+            let formatToPlainStringResult9;
             const targetMinutes = taskDetails.targetMinutes;
-            const tmpResult39 = utils_QuestUtils;
-            if (tmpResult39.isPlayAnyActivityQuest(quest)) {
-              let formatToPlainStringResult6;
-              const VYwSSu = intl13.t.VYwSSu;
-              const obj14 = { streamingDurationRequirement: targetMinutes, questReward: defaultRewardNameWithArticle };
-              const intl5 = intl13.intl;
+            const tmpResult41 = utils_QuestUtils;
+            if (tmpResult41.isPlayAnyActivityQuest(quest)) {
+              let formatToPlainStringResult7;
+              const VYwSSu = intl14.t.VYwSSu;
+              const obj15 = { streamingDurationRequirement: targetMinutes, questReward: defaultRewardNameWithArticle };
+              const intl5 = intl14.intl;
               if (withoutMarkdown) {
-                formatToPlainStringResult6 = intl5.formatToPlainString(VYwSSu, obj14);
+                formatToPlainStringResult7 = intl5.formatToPlainString(VYwSSu, obj15);
               } else {
-                formatToPlainStringResult6 = intl5.format(VYwSSu, obj14);
+                formatToPlainStringResult7 = intl5.format(VYwSSu, obj15);
               }
-              formatToPlainStringResult8 = formatToPlainStringResult6;
+              formatToPlainStringResult9 = formatToPlainStringResult7;
             } else {
               const features = quest.config.features;
               const tmp22 = constants2;
               if (features.includes(constants2.CLOUD_GAMING_ACTIVITY)) {
                 const features2 = quest.config.features;
                 if (features2.includes(tmp22.CLOUD_GAMING_PROVIDER_NVIDIA)) {
-                  let formatToPlainStringResult7;
-                  const v0NNM3l = intl13.t["0NNM3l"];
-                  const obj15 = { activityName: quest.config.messages.gameTitle, providerName: "NVIDIA GeForce NOW", providerLink: obj20.getArticleURL(HelpdeskArticles.NVIDIA_GEFORCE_CLOUD_GAMING_QUEST), streamingDurationRequirement: targetMinutes, questReward: defaultRewardNameWithArticle };
-                  obj20 = HelpdeskUtilsDefault;
-                  const intl4 = intl13.intl;
+                  let formatToPlainStringResult8;
+                  const v0NNM3l = intl14.t["0NNM3l"];
+                  const obj16 = { activityName: quest.config.messages.gameTitle, providerName: "NVIDIA GeForce NOW", providerLink: obj21.getArticleURL(HelpdeskArticles.NVIDIA_GEFORCE_CLOUD_GAMING_QUEST), streamingDurationRequirement: targetMinutes, questReward: defaultRewardNameWithArticle };
+                  obj21 = HelpdeskUtilsDefault;
+                  const intl4 = intl14.intl;
                   if (withoutMarkdown) {
-                    formatToPlainStringResult7 = intl4.formatToPlainString(v0NNM3l, obj15);
+                    formatToPlainStringResult8 = intl4.formatToPlainString(v0NNM3l, obj16);
                   } else {
-                    formatToPlainStringResult7 = intl4.format(v0NNM3l, obj15);
+                    formatToPlainStringResult8 = intl4.format(v0NNM3l, obj16);
                   }
-                  formatToPlainStringResult8 = formatToPlainStringResult7;
+                  formatToPlainStringResult9 = formatToPlainStringResult8;
                 }
               }
-              const UuzHh8 = intl13.t.UuzHh8;
-              const obj16 = { activityName: quest.config.messages.gameTitle, streamingDurationRequirement: targetMinutes, questReward: defaultRewardNameWithArticle };
-              const intl3 = intl13.intl;
+              const UuzHh8 = intl14.t.UuzHh8;
+              const obj17 = { activityName: quest.config.messages.gameTitle, streamingDurationRequirement: targetMinutes, questReward: defaultRewardNameWithArticle };
+              const intl3 = intl14.intl;
               if (withoutMarkdown) {
-                formatToPlainStringResult8 = intl3.formatToPlainString(UuzHh8, obj16);
+                formatToPlainStringResult9 = intl3.formatToPlainString(UuzHh8, obj17);
               } else {
-                formatToPlainStringResult8 = intl3.format(UuzHh8, obj16);
+                formatToPlainStringResult9 = intl3.format(UuzHh8, obj17);
               }
             }
-            description = formatToPlainStringResult8;
+            description = formatToPlainStringResult9;
           } else {
-            const tmpResult40 = QuestTaskUtils;
-            if (tmpResult40.hasAchievementInGameTask(quest)) {
+            const tmpResult42 = QuestTaskUtils;
+            if (tmpResult42.hasAchievementInGameTask(quest)) {
               if (null != thirdPartyTaskDetails) {
                 let tmp18;
-                let formatToPlainStringResult9;
+                let formatToPlainStringResult10;
                 const gameTitle = quest.config.messages.gameTitle;
-                const tmpResult41 = QuestRewardUtils;
-                const result6 = tmpResult41.isCollectibleQuestRewardPremiumExtendable(quest.config);
+                const tmpResult43 = QuestRewardUtils;
+                const result6 = tmpResult43.isCollectibleQuestRewardPremiumExtendable(quest.config);
                 QuestRewardUtils;
                 if (needsToConnect) {
-                  const t12 = intl13.t;
+                  const t12 = intl14.t;
                   tmp18 = tmp17 ? t12["0SLl/G"] : t12.BlfaHK;
                 } else {
                   if (isPremiumResult) {
@@ -432,18 +444,18 @@ function _getQuestsInstructionsToWinReward(arg0) {
                       if (tmp16) {
                         let tmp20;
                         if (null != collectibleQuestRewardDuration) {
-                          const t11 = intl13.t;
+                          const t11 = intl14.t;
                           tmp20 = tmp17 ? t11.uLVYG5 : t11.NdXW5c;
                         } else {
-                          const t10 = intl13.t;
+                          const t10 = intl14.t;
                           tmp20 = tmp17 ? t10["2Ctf1d"] : t10["8066TK"];
                         }
                         tmp19 = tmp20;
                       } else if (null != collectibleQuestRewardDuration) {
-                        const t9 = intl13.t;
+                        const t9 = intl14.t;
                         tmp19 = tmp17 ? t9.yMEn77 : t9["6FOKAX"];
                       } else {
-                        const t8 = intl13.t;
+                        const t8 = intl14.t;
                         tmp19 = tmp17 ? t8.bxN0nx : t8.thO6iA;
                       }
                       tmp18 = tmp19;
@@ -451,21 +463,21 @@ function _getQuestsInstructionsToWinReward(arg0) {
                   }
                   if (!result6) {
                     if (null == collectibleQuestRewardDuration) {
-                      const t6 = intl13.t;
+                      const t6 = intl14.t;
                       tmp18 = tmp17 ? t6.bxN0nx : t6.thO6iA;
                     }
                   }
-                  const t7 = intl13.t;
+                  const t7 = intl14.t;
                   tmp18 = tmp17 ? t7.ojhBxZ : t7["IACEB/"];
                 }
-                const obj17 = { gameTitle, objective: thirdPartyTaskDetails.description, duration: collectibleQuestRewardDuration, questReward: defaultRewardNameWithArticle, onGameTitleClick };
-                const intl2 = intl13.intl;
+                const obj18 = { gameTitle, objective: thirdPartyTaskDetails.description, duration: collectibleQuestRewardDuration, questReward: defaultRewardNameWithArticle, onGameTitleClick };
+                const intl2 = intl14.intl;
                 if (withoutMarkdown) {
-                  formatToPlainStringResult9 = intl2.formatToPlainString(tmp18, obj17);
+                  formatToPlainStringResult10 = intl2.formatToPlainString(tmp18, obj18);
                 } else {
-                  formatToPlainStringResult9 = intl2.format(tmp18, obj17);
+                  formatToPlainStringResult10 = intl2.format(tmp18, obj18);
                 }
-                description = formatToPlainStringResult9;
+                description = formatToPlainStringResult10;
               }
             }
             if (null != thirdPartyTaskDetails) {
@@ -474,44 +486,44 @@ function _getQuestsInstructionsToWinReward(arg0) {
               let tmp11;
               const targetMinutes7 = taskDetails.targetMinutes;
               const gameTitle6 = quest.config.messages.gameTitle;
-              const tmpResult43 = QuestRewardUtils;
-              const result7 = tmpResult43.isCollectibleQuestRewardPremiumExtendable(quest.config);
-              const tmpResult44 = QuestRewardUtils;
+              const tmpResult45 = QuestRewardUtils;
+              const result7 = tmpResult45.isCollectibleQuestRewardPremiumExtendable(quest.config);
+              const tmpResult46 = QuestRewardUtils;
               if (isPremiumResult) {
                 if (result7) {
                   let tmp12;
-                  if (tmpResult44.isCollectibleQuestRewardPermanentWithPremiumSubscription(quest.config)) {
+                  if (tmpResult46.isCollectibleQuestRewardPermanentWithPremiumSubscription(quest.config)) {
                     let tmp13;
                     if (null != collectibleQuestRewardDuration) {
-                      const t5 = intl13.t;
-                      tmp13 = tmp75 ? t5["3RwRv8"] : t5.TmKqHw;
+                      const t5 = intl14.t;
+                      tmp13 = tmp76 ? t5["3RwRv8"] : t5.TmKqHw;
                     } else {
-                      const t4 = intl13.t;
-                      tmp13 = tmp75 ? t4.l9yxDa : t4["X8Yt/1"];
+                      const t4 = intl14.t;
+                      tmp13 = tmp76 ? t4.l9yxDa : t4["X8Yt/1"];
                     }
                     tmp12 = tmp13;
                   } else {
-                    const t3 = intl13.t;
-                    tmp12 = tmp75 ? t3.eEuma3 : t3.smG9ql;
+                    const t3 = intl14.t;
+                    tmp12 = tmp76 ? t3.eEuma3 : t3.smG9ql;
                   }
                   tmp11 = tmp12;
                 }
-                const obj18 = { gameTitle: gameTitle6, streamingDurationRequirement: targetMinutes7, duration: collectibleQuestRewardDuration, questReward: defaultRewardNameWithArticle, onGameTitleClick };
-                const intl = intl13.intl;
+                const obj19 = { gameTitle: gameTitle6, streamingDurationRequirement: targetMinutes7, duration: collectibleQuestRewardDuration, questReward: defaultRewardNameWithArticle, onGameTitleClick };
+                const intl = intl14.intl;
                 if (withoutMarkdown) {
-                  description = intl.formatToPlainString(tmp11, obj18);
+                  description = intl.formatToPlainString(tmp11, obj19);
                 } else {
-                  description = intl.format(tmp11, obj18);
+                  description = intl.format(tmp11, obj19);
                 }
               }
               if (!result7) {
                 if (null == collectibleQuestRewardDuration) {
-                  const t = intl13.t;
-                  tmp11 = tmp75 ? t.ER9rII : t["hkJ+Gs"];
+                  const t = intl14.t;
+                  tmp11 = tmp76 ? t.ER9rII : t["hkJ+Gs"];
                 }
               }
-              const t2 = intl13.t;
-              tmp11 = tmp75 ? t2.Cko4a4 : t2.BLyDvO;
+              const t2 = intl14.t;
+              tmp11 = tmp76 ? t2.Cko4a4 : t2.BLyDvO;
             }
           }
         }
@@ -638,13 +650,13 @@ export function useQuestBarSubtitle(arg0) {
   if (tmp8) {
     const intl9 = tmp(1113).intl;
     const obj6 = { expirationDate: questFormattedDate };
-    return intl9.formatToPlainString(intl13.t.APddvF, obj6);
+    return intl9.formatToPlainString(intl14.t.APddvF, obj6);
   } else {
     const tmpResult7 = QuestTaskUtils;
     if (tmpResult7.hasAchievementInGameTask(quest)) {
       if (false === hasAlreadyLinked) {
         const intl8 = tmp(1113).intl;
-        return intl8.string(intl13.t.mAdqf7);
+        return intl8.string(intl14.t.mAdqf7);
       }
     }
     const tmpResult8 = QuestTaskUtils;
@@ -674,7 +686,7 @@ export function useQuestBarSubtitle(arg0) {
               const defaultRewardNameWithArticle = tmpResult10.getDefaultRewardNameWithArticle(quest.config, stateFromStores);
               const intl5 = tmp(1113).intl;
               const obj9 = { rewardNameWithArticle: defaultRewardNameWithArticle, targetMinutes: questTaskDetails.targetMinutes };
-              return intl5.format(intl13.t["1votF6"], obj9);
+              return intl5.format(intl14.t["1votF6"], obj9);
             }
           }
         }
@@ -731,14 +743,14 @@ export function useQuestBarTitle(questDockQuest, arg1) {
   const tmp8 = null != thirdPartyTaskDetails ? thirdPartyTaskDetails.percentComplete : questTaskDetails.percentComplete;
   if (null != completedAt) {
     const intl6 = tmp(1113).intl;
-    return intl6.string(intl13.t["ij5E/5"]);
+    return intl6.string(intl14.t["ij5E/5"]);
   } else {
     let stringResult;
     const tmpResult = QuestTaskUtils;
     if (tmpResult.hasAchievementInGameTask(questDockQuest)) {
       if (false === arg1) {
         const intl5 = tmp(1113).intl;
-        return intl5.string(intl13.t.s9r2a1);
+        return intl5.string(intl14.t.s9r2a1);
       }
     }
     const tmpResult4 = QuestTaskUtils;
@@ -746,7 +758,7 @@ export function useQuestBarTitle(questDockQuest, arg1) {
       if (true === arg1) {
         if (0 === tmp8) {
           const intl4 = tmp(1113).intl;
-          return intl4.string(intl13.t["2+opCy"]);
+          return intl4.string(intl14.t["2+opCy"]);
         }
       }
     }
@@ -761,7 +773,7 @@ export function useQuestBarTitle(questDockQuest, arg1) {
         const formatPercentResult = tmpResult5.formatPercent(stateFromStores, tmp8, { roundingMode: "floor" });
         const intl3 = tmp(1113).intl;
         const obj5 = { percent: formatPercentResult };
-        return intl3.formatToPlainString(intl13.t.lVZaXD, obj5);
+        return intl3.formatToPlainString(intl14.t.lVZaXD, obj5);
       }
     }
     if (first === QuestTypes.TaskPlatformScreen.SELECT) {
@@ -815,33 +827,38 @@ export function usePrimaryCtaCopy(arg0) {
     }
     PLAY = constants.PLAY;
   }, items);
-  const tmp4 = quest(9683);
-  if (constants3.PLAY === memo) {
+  let obj = quest(9718);
+  const questTaskDetails = obj.useQuestTaskDetails(quest);
+  let obj2 = quest(9732);
+  if (obj2.hasAchievementInPlatformTask(quest)) {
+    const intl7 = tmp2(1113).intl;
+    return intl7.string(quest(1113).t.bnuYkB);
+  } else if (constants3.PLAY === memo) {
     const features2 = quest.config.features;
     let hasItem = features2.includes(constants2.MOBILE_ACTIVITY_QUEST);
-    const tmp15 = constants2;
+    const tmp14 = constants2;
     if (hasItem) {
-      let tmp20Result = null == application;
-      if (!tmp20Result) {
+      let tmp19Result = null == application;
+      if (!tmp19Result) {
         let supported_platforms;
-        const tmp20 = isActivitySupportedOnClientPlatformDefault;
+        const tmp19 = isActivitySupportedOnClientPlatformDefault;
         if (application != null) {
           const embeddedActivityConfig2 = application.embeddedActivityConfig;
           if (embeddedActivityConfig2 != null) {
             supported_platforms = embeddedActivityConfig2.supported_platforms;
           }
         }
-        tmp20Result = tmp20(supported_platforms);
+        tmp19Result = tmp19(supported_platforms);
       }
-      hasItem = tmp20Result;
+      hasItem = tmp19Result;
     }
     if (hasItem) {
       const features3 = quest.config.features;
-      if (features3.includes(tmp15.CLOUD_GAMING_ACTIVITY)) {
+      if (features3.includes(tmp14.CLOUD_GAMING_ACTIVITY)) {
         const intl6 = tmp2(1113).intl;
         return intl6.string(quest(1113).t["+qoymD"]);
       } else {
-        let tmp2Result = tmp2(9695);
+        let tmp2Result = tmp2(9730);
         if (tmp2Result.canLaunchActivity(quest)) {
           const intl5 = tmp2(1113).intl;
           const string2 = intl5.string;
@@ -856,28 +873,28 @@ export function usePrimaryCtaCopy(arg0) {
     const intl3 = tmp2(1113).intl;
     return intl3.string(quest(1113).t.l7E81v);
   } else if (constants3.WATCH_VIDEO === memo) {
-    const tmp2Result3 = quest(9854);
-    return tmp2Result3.getVideoQuestWatchCtaText(tmp5);
+    const tmp2Result3 = quest(9889);
+    return tmp2Result3.getVideoQuestWatchCtaText(questTaskDetails);
   } else if (constants3.IN_GAME === memo) {
-    let tmp2Result4 = tmp2(9695);
+    let tmp2Result4 = tmp2(9730);
     if (tmp2Result4.canLaunchActivity(quest)) {
       let stringResult;
       const features = quest.config.features;
       let hasItem1 = features.includes(constants2.MOBILE_ACTIVITY_QUEST);
       if (hasItem1) {
-        let tmp12Result = null == application;
-        if (!tmp12Result) {
+        let tmp11Result = null == application;
+        if (!tmp11Result) {
           let supported_platforms1;
-          const tmp12 = isActivitySupportedOnClientPlatformDefault;
+          const tmp11 = isActivitySupportedOnClientPlatformDefault;
           if (application != null) {
             const embeddedActivityConfig = application.embeddedActivityConfig;
             if (embeddedActivityConfig != null) {
               supported_platforms1 = embeddedActivityConfig.supported_platforms;
             }
           }
-          tmp12Result = tmp12(supported_platforms1);
+          tmp11Result = tmp11(supported_platforms1);
         }
-        hasItem1 = tmp12Result;
+        hasItem1 = tmp11Result;
       }
       if (hasItem1) {
         const intl2 = tmp2(1113).intl;
@@ -903,7 +920,7 @@ export function getRewardCodeRedemptionInstructions(arg0) {
     platform = rewardCode.platform;
   }
   if (platform == null) {
-    platform = tmp(6072).QuestRewardCodePlatforms.CROSS_PLATFORM;
+    platform = tmp(6106).QuestRewardCodePlatforms.CROSS_PLATFORM;
   }
   let rewardCodeQuestReward = null;
   if (result) {
@@ -1054,6 +1071,6 @@ export function useModalCtaConfig(quest) {
     }
     return subtitle;
   }, items);
-  obj2 = quest(9808);
+  obj2 = quest(9843);
   return obj;
 }

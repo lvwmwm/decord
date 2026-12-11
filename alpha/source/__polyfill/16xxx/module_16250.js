@@ -1,26 +1,17 @@
 // Module ID: 16250
 // Function ID: 16251
-// Dependencies: [16251, 16255, 16258]
+// Dependencies: [16231, 16251]
 
 // Module 16250
-import _mod16251 from "module_16251" /* 16251 */;
-import _mod16255 from "module_16255" /* 16255 */;
-import _mod16258 from "module_16258" /* 16258 */;
+import _mod16231 from "module_16231" /* 16231 */;
 
-const obj = {};
-const _URL = _mod16251.URL;
-_URL.install(obj);
-const _URLSearchParams = _mod16251.URLSearchParams;
-_URLSearchParams.install(obj);
-({ URL: exports.URL, URLSearchParams: exports.URLSearchParams } = obj);
+let tmp2;
+const _mod16251 = tmp2(16251);
 
-export const parseURL = _mod16255.parseURL;
-export const basicURLParse = _mod16255.basicURLParse;
-export const serializeURL = _mod16255.serializeURL;
-export const serializeHost = _mod16255.serializeHost;
-export const serializeInteger = _mod16255.serializeInteger;
-export const serializeURLOrigin = _mod16255.serializeURLOrigin;
-export const setTheUsername = _mod16255.setTheUsername;
-export const setThePassword = _mod16255.setThePassword;
-export const cannotHaveAUsernamePasswordPort = _mod16255.cannotHaveAUsernamePasswordPort;
-export const percentDecode = _mod16258.percentDecode;
+export default (arg0, arg1) => {
+  let tmp4;
+  if (!_mod16231(arg0[arg1])) {
+    tmp4 = _mod16251(tmp);
+  }
+  return tmp4;
+};

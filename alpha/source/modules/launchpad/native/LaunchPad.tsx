@@ -1,39 +1,39 @@
-// Module ID: 19879
-// Function ID: 19880
+// Module ID: 19926
+// Function ID: 19927
 // Name: LaunchPad
-// Dependencies: [32, 19, 17, 5635, 9742, 10866, 6127, 5057, 502, 5053, 9691, 9040, 5075, 15653, 5396, 6060, 6063, 5409, 1071, 21, 575, 5204, 6826, 5725, 504, 1659, 5790, 1712, 7381, 1113, 15733, 9217, 17670, 1381, 16470, 13789, 8991, 5379, 8992, 8979, 1500, 1634, 8980, 14513, 1258, 19880, 19887, 17864, 19900, 19901, 2]
+// Dependencies: [32, 19, 17, 5669, 9777, 10903, 6161, 5091, 502, 5087, 9726, 9076, 5109, 15697, 5430, 6094, 6097, 5443, 1071, 21, 575, 5238, 6860, 5759, 504, 1659, 5824, 1712, 7415, 1113, 15775, 9253, 17715, 1381, 16512, 13829, 9027, 5413, 9028, 9015, 1500, 1634, 9016, 14557, 1258, 19927, 19934, 17909, 19947, 19948, 2]
 
-// Module 19879 (LaunchPad)
+// Module 19926 (LaunchPad)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import ChatInputUtils from "ChatInputUtils" /* 5790 */;
-import Pressables from "Pressables" /* 6826 */;
-import _mod8979 from "module_8979" /* 8979 */;
-import createAutocompleterResultForChannelIdDefault from "createAutocompleterResultForChannelId" /* 8991 */;
-import hideLaunchPadDefault from "hideLaunchPad" /* 13789 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import ChatInputUtils from "ChatInputUtils" /* 5824 */;
+import Pressables from "Pressables" /* 6860 */;
+import _mod9015 from "module_9015" /* 9015 */;
+import createAutocompleterResultForChannelIdDefault from "createAutocompleterResultForChannelId" /* 9027 */;
+import hideLaunchPadDefault from "hideLaunchPad" /* 13829 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5635 */;
-import ChannelListStore from "ChannelListStore" /* 9742 */;
-import NavigationHistoryStore_mod from "NavigationHistoryStore" /* 10866 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6127 */;
-import ChannelRecord from "ChannelRecord" /* 5057 */;
+import ActionSheetStore from "ActionSheetStore" /* 5669 */;
+import ChannelListStore from "ChannelListStore" /* 9777 */;
+import NavigationHistoryStore_mod from "NavigationHistoryStore" /* 10903 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6161 */;
+import ChannelRecord from "ChannelRecord" /* 5091 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9691 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9040 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15653 */;
-import ReadStateStore from "ReadStateStore" /* 5396 */;
-import SortedGuildStore from "SortedGuildStore" /* 6060 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6063 */;
-import VoiceStateStore from "VoiceStateStore" /* 5409 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9726 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9076 */;
+import GuildStore from "GuildStore" /* 5109 */;
+import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15697 */;
+import ReadStateStore from "ReadStateStore" /* 5430 */;
+import SortedGuildStore from "SortedGuildStore" /* 6094 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6097 */;
+import VoiceStateStore from "VoiceStateStore" /* 5443 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -53,7 +53,7 @@ let obj3;
 let obj4;
 let size;
 let tmp;
-const DevToolsNavigator = tmp(16470);
+const DevToolsNavigator = tmp(16512);
 function TabButton(selected) {
   let accessibilityLabel;
   let colors;
@@ -329,7 +329,7 @@ let closure_35 = react.memo(function LaunchPadHeader(tab) {
   return closure_28(tmp20, obj4);
 });
 let closure_37 = [];
-let items = [_mod8979.AutocompleterResultTypes.GUILD, _mod8979.AutocompleterResultTypes.TEXT_CHANNEL, _mod8979.AutocompleterResultTypes.GROUP_DM, _mod8979.AutocompleterResultTypes.VOICE_CHANNEL, _mod8979.AutocompleterResultTypes.USER];
+let items = [_mod9015.AutocompleterResultTypes.GUILD, _mod9015.AutocompleterResultTypes.TEXT_CHANNEL, _mod9015.AutocompleterResultTypes.GROUP_DM, _mod9015.AutocompleterResultTypes.VOICE_CHANNEL, _mod9015.AutocompleterResultTypes.USER];
 let closure_39 = { code: "(function LaunchPadTsx3(){let[sharedState]=this.__closure;return sharedState.get()===0;})" };
 let closure_40 = { code: "(function LaunchPadTsx4(hidden,prevHidden){let[scheduleOnRN,clearQuery,cancelTimeout]=this.__closure;if(hidden===prevHidden)return;if(hidden&&hidden!==prevHidden){scheduleOnRN(clearQuery);}else if(!hidden&&hidden!==prevHidden){scheduleOnRN(cancelTimeout);}})" };
 const memoResult = react.memo(function LaunchPad(arg0) {

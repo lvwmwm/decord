@@ -1,23 +1,23 @@
-// Module ID: 5860
-// Function ID: 5861
+// Module ID: 5894
+// Function ID: 5895
 // Name: AgeVerificationConstants
-// Dependencies: [5861, 3567, 2]
+// Dependencies: [5895, 3601, 2]
 
-// Module 5860 (AgeVerificationConstants)
-import _modDef3567 from "module_3567" /* 3567 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5861 */;
+// Module 5894 (AgeVerificationConstants)
+import _modDef3601 from "module_3601" /* 3601 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5895 */;
 import size from "module_2" /* 2 */;
 
 const items = [AgeVerificationAnalyticsUtils.AgeVerificationModalEntryPoint.NSFW_GUILD];
 const obj = { FACIAL_AGE_ESTIMATION: 1, [1]: "FACIAL_AGE_ESTIMATION", ID_VERIFICATION: 2, [2]: "ID_VERIFICATION", MODULAR: 3, [3]: "MODULAR", GOOGLE_WALLET: 9, [9]: "GOOGLE_WALLET" };
 const obj2 = {};
 const set = new Set(items);
-obj2[obj.FACIAL_AGE_ESTIMATION] = { title: _modDef3567["2yLvkS"], description: _modDef3567.eJmat5 };
-({ title: _modDef3567["2yLvkS"], description: _modDef3567.eJmat5 });
-obj2[obj.ID_VERIFICATION] = { title: _modDef3567.dwkwo0, description: _modDef3567.ZdmRwW };
-({ title: _modDef3567.dwkwo0, description: _modDef3567.ZdmRwW });
-obj2[obj.GOOGLE_WALLET] = { title: _modDef3567.Y9sLpR, description: _modDef3567.dah4bF };
-({ title: _modDef3567.Y9sLpR, description: _modDef3567.dah4bF });
+obj2[obj.FACIAL_AGE_ESTIMATION] = { title: _modDef3601["2yLvkS"], description: _modDef3601.eJmat5 };
+({ title: _modDef3601["2yLvkS"], description: _modDef3601.eJmat5 });
+obj2[obj.ID_VERIFICATION] = { title: _modDef3601.dwkwo0, description: _modDef3601.ZdmRwW };
+({ title: _modDef3601.dwkwo0, description: _modDef3601.ZdmRwW });
+obj2[obj.GOOGLE_WALLET] = { title: _modDef3601.Y9sLpR, description: _modDef3601.dah4bF };
+({ title: _modDef3601.Y9sLpR, description: _modDef3601.dah4bF });
 const result = size.fileFinishedImporting("modules/age_assurance/AgeVerificationConstants.tsx");
 
 export const FULLSCREEN_AGE_VERIFICATION_ENTRY_POINTS = set;

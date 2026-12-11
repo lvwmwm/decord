@@ -1,14 +1,14 @@
-// Module ID: 18740
-// Function ID: 18741
+// Module ID: 18778
+// Function ID: 18779
 // Name: ExpressionPickerStore
-// Dependencies: [1229, 5733, 1260, 5795, 1265, 11042, 2]
+// Dependencies: [1229, 5767, 1260, 5829, 1265, 11079, 2]
 // Exports: closeExpressionPicker, openExpressionPicker, setExpressionPickerView, setSearchQuery, setShowEmojiPacks, toggleExpressionPicker, toggleMultiExpressionPicker
 
-// Module 18740 (ExpressionPickerStore)
+// Module 18778 (ExpressionPickerStore)
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1229 */;
-import uniqueIdDefault from "uniqueId" /* 5733 */;
+import uniqueIdDefault from "uniqueId" /* 5767 */;
 import module_1260_mod from "module_1260" /* 1260 */;
-import combine from "combine" /* 5795 */;
+import combine from "combine" /* 5829 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -66,7 +66,7 @@ export function closeExpressionPicker(arg0, arg1, toggle) {
   if (!tmp2) {
     if (null !== state.activeView) {
       if (null != toggle) {
-        const obj = state(11042);
+        const obj = state(11079);
         const result = obj.setExpressionPickerCloseReason(toggle);
       }
       const obj2 = state(1265);
@@ -196,7 +196,7 @@ export function setExpressionPickerView(activeView) {
   _require = activeView;
   let obj = require("react-native");
   obj.batchUpdates(() => {
-    const obj = { activeView, lastActiveView: withEqualityFnResult.getState().activeView, showEmojiPacks: false, showSelectedEmojiPackId: "JSON" };
+    const obj = { activeView, lastActiveView: withEqualityFnResult.getState().activeView, showEmojiPacks: false, showSelectedEmojiPackId: "fill" };
     return withEqualityFnResult.setState(obj);
   });
 }

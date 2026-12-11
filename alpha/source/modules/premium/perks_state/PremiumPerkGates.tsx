@@ -1,17 +1,17 @@
-// Module ID: 10074
-// Function ID: 10075
+// Module ID: 10109
+// Function ID: 10110
 // Name: PremiumPerkGates
-// Dependencies: [1389, 1391, 9944, 6535, 5884, 10075, 1402, 2114, 1395, 2]
+// Dependencies: [1389, 1391, 9979, 6569, 5918, 10110, 1402, 2114, 1395, 2]
 // Exports: canEditDiscriminator, canInstallPremiumApplications, canRedeemPremiumPerks, canStreamQuality, canUploadLargeFiles, canUseAnimatedAvatar, canUseAnimatedEmojis, canUseBadges, canUseClientThemes, canUseCollectibles, canUseCustomBackgrounds, canUseCustomCallSounds, canUseCustomStickersEverywhere, canUseEmojisEverywhere, canUseHighVideoUploadQuality, canUseIncreasedGroupDMSizeLimit, canUseIncreasedGuildCap, canUseIncreasedMessageLength, canUseMonthlyOrbs, canUseMoreQuestOrbs, canUsePremiumAppIcons, canUsePremiumGuildMemberProfile, canUsePremiumProfileCustomization, canUseQuestOrbMultiplier, canUseShopDiscounts, canUseSoundboardEverywhere, canUseTenureBadge, getMaxFileSizeForPremiumType, hasBoostDiscount, hasFreeBoosts, isEclairRaisedForViewer
 
-// Module 10074 (PremiumPerkGates)
+// Module 10109 (PremiumPerkGates)
 import PerksStateUtils from "PerksStateUtils" /* 1395 */;
 import user2 from "user" /* 1402 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2114 */;
-import FileSizeUtils from "FileSizeUtils" /* 5884 */;
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6535 */;
-import EclairExperiment from "EclairExperiment" /* 9944 */;
-import ProductCatalog from "ProductCatalog" /* 10075 */;
+import FileSizeUtils from "FileSizeUtils" /* 5918 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6569 */;
+import EclairExperiment from "EclairExperiment" /* 9979 */;
+import ProductCatalog from "ProductCatalog" /* 10110 */;
 import UserStore from "UserStore" /* 1389 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;

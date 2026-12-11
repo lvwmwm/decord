@@ -1,8 +1,8 @@
-// Module ID: 13728
-// Function ID: 13729
+// Module ID: 13768
+// Function ID: 13769
 // Dependencies: [2]
 
-// Module 13728
+// Module 13768
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/invite-bg-3x.png.js");

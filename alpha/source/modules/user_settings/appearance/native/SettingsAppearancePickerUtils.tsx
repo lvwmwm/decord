@@ -1,18 +1,18 @@
-// Module ID: 17378
-// Function ID: 17379
+// Module ID: 17423
+// Function ID: 17424
 // Name: SettingsAppearancePickerUtils
-// Dependencies: [19, 1082, 15916, 1243, 5202, 5201, 575, 1232, 5716, 1113, 2]
+// Dependencies: [19, 1082, 15958, 1243, 5236, 5235, 575, 1232, 5750, 1113, 2]
 // Exports: convertThemesToAnimatedThemes, useLaunchWelcomeSystemTheme
 
-// Module 17378 (SettingsAppearancePickerUtils)
+// Module 17423 (SettingsAppearancePickerUtils)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import intl2 from "intl" /* 1113 */;
 import getSystemThemeDefault from "getSystemTheme" /* 1232 */;
 import ClientThemesTypes from "ClientThemesTypes" /* 1243 */;
-import ColorUtils from "ColorUtils" /* 5201 */;
-import utils_ColorDefault from "utils/Color" /* 5202 */;
-import MobileThemesUtils from "MobileThemesUtils" /* 15916 */;
+import ColorUtils from "ColorUtils" /* 5235 */;
+import utils_ColorDefault from "utils/Color" /* 5236 */;
+import MobileThemesUtils from "MobileThemesUtils" /* 15958 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -79,7 +79,7 @@ function convertBackgroundGradientToAnimatedTheme(theme, prop, prop1) {
       num8 = 0.3;
     }
     const obj2 = { hex: mixColorsResult.toHexString(), stop: stop.stop };
-    const mixColors = tmp13(5201).mixColors;
+    const mixColors = tmp13(5235).mixColors;
     ColorUtils;
     const tmp16 = new utils_ColorDefault(r, g, b, num8);
     mixColorsResult = mixColors(tmp72, tmp16);
@@ -172,9 +172,9 @@ function convertCustomBackgroundGradientToAnimatedTheme(theme, prop, prop1) {
       num8 = 0.3;
     }
     const obj2 = { hex: mixColorsResult.toHexString(), stop: num9 };
-    const mixColors = tmp15(5201).mixColors;
+    const mixColors = tmp15(5235).mixColors;
     ColorUtils;
-    const tmp18 = new tmp11(5202)(r, g, b, num8);
+    const tmp18 = new tmp11(5236)(r, g, b, num8);
     num9 = 0;
     mixColorsResult = mixColors(tmp72, tmp18);
     if (theme.customThemeSettings.colors.length > 1) {
@@ -239,7 +239,7 @@ export function useLaunchWelcomeSystemTheme() {
   let token;
   let tmp = importDefault;
   const tmp4 = getSystemThemeDefault() === ThemeTypes.LIGHT ? ThemeTypes.LIGHT : ThemeTypes.DARK;
-  let obj = token(5716);
+  let obj = token(5750);
   token = obj.useToken(nativeDefault.colors.BACKGROUND_BASE_LOW, tmp4);
   let items = [token];
   return react.useMemo(() => {

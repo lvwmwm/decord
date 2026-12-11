@@ -1,26 +1,26 @@
-// Module ID: 20568
-// Function ID: 20569
+// Module ID: 20616
+// Function ID: 20617
 // Name: SoundboardSoundCreationPreview
-// Dependencies: [32, 5, 19, 17, 5205, 6705, 5571, 21, 575, 5204, 5744, 20569, 5716, 1659, 8907, 7305, 10886, 1381, 20561, 504, 5751, 8842, 16434, 5915, 1113, 6826, 6662, 19226, 7920, 20570, 5725, 2]
+// Dependencies: [32, 5, 19, 17, 5239, 6739, 5605, 21, 575, 5238, 5778, 20617, 5750, 1659, 8943, 7339, 10923, 1381, 20609, 504, 5785, 8878, 16476, 5949, 1113, 6860, 6696, 19273, 7956, 20618, 5759, 2]
 // Exports: default
 
-// Module 20568 (SoundboardSoundCreationPreview)
+// Module 20616 (SoundboardSoundCreationPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import Constants from "Constants" /* 5571 */;
-import useToken from "useToken" /* 5716 */;
-import ButtonConstants from "ButtonConstants" /* 5744 */;
-import timing_timing from "timing/timing" /* 5751 */;
-import SoundboardConstants from "SoundboardConstants" /* 6705 */;
-import TextTrackTypeDefault from "TextTrackType" /* 8907 */;
-import SoundboardWaveformTrimFrame from "SoundboardWaveformTrimFrame" /* 20569 */;
+import Constants from "Constants" /* 5605 */;
+import useToken from "useToken" /* 5750 */;
+import ButtonConstants from "ButtonConstants" /* 5778 */;
+import timing_timing from "timing/timing" /* 5785 */;
+import SoundboardConstants from "SoundboardConstants" /* 6739 */;
+import TextTrackTypeDefault from "TextTrackType" /* 8943 */;
+import SoundboardWaveformTrimFrame from "SoundboardWaveformTrimFrame" /* 20617 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5205 */;
+import AccessibilityStore from "AccessibilityStore" /* 5239 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -123,11 +123,11 @@ let closure_17 = PlatformUtils.isIOS() ? (function VideoPreviewPlayer(onLoad) {
   uri = uri.uri;
   let volume = uri.volume;
   ({ onLoad, onEnd, onError } = uri);
-  let tmp = volume(7305)(onLoad);
+  let tmp = volume(7339)(onLoad);
   dependencyMap = tmp;
-  const tmp2 = volume(7305)(onEnd);
+  const tmp2 = volume(7339)(onEnd);
   let closure_3 = tmp2;
-  const tmp3 = volume(7305)(onError);
+  const tmp3 = volume(7339)(onError);
   let closure_4 = tmp3;
   const items = [uri, volume, tmp, tmp2, tmp3];
   const effect = react.useEffect(() => {

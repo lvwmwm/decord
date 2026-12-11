@@ -1,11 +1,11 @@
-// Module ID: 7368
-// Function ID: 7369
+// Module ID: 7402
+// Function ID: 7403
 // Name: RunAfterInteractionsUtils
-// Dependencies: [5047, 2]
+// Dependencies: [5081, 2]
 // Exports: runAfterInteractions
 
-// Module 7368 (RunAfterInteractionsUtils)
-import Timers from "Timers" /* 5047 */;
+// Module 7402 (RunAfterInteractionsUtils)
+import Timers from "Timers" /* 5081 */;
 import size from "module_2" /* 2 */;
 
 function runAfterInteractions(arg0, MINUTE) {

@@ -1,17 +1,17 @@
-// Module ID: 8577
-// Function ID: 8578
+// Module ID: 8613
+// Function ID: 8614
 // Name: UserOfferActionCreators
-// Dependencies: [5, 8578, 6024, 6020, 1071, 1381, 572, 1258, 1287, 1244, 5235, 5036, 5033, 2]
+// Dependencies: [5, 8614, 6058, 6054, 1071, 1381, 572, 1258, 1287, 1244, 5269, 5070, 5067, 2]
 // Exports: acknowledgeUserOffer, fetchChurnDiscountOffer, fetchExistingChurnDiscountOffer, fetchUserOffer, triggerUserOffer
 
-// Module 8577 (UserOfferActionCreators)
+// Module 8613 (UserOfferActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8578 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6024 */;
-import UserOfferStore from "UserOfferStore" /* 6020 */;
+import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8614 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6058 */;
+import UserOfferStore from "UserOfferStore" /* 6054 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -110,9 +110,9 @@ let obj = function _fetchUserOffer() {
               c13 = 3;
               return { value, done: true };
             } else {
-              const tmp123 = flag;
-              if (tmp123) {
-                let tmp91;
+              const tmp125 = flag;
+              if (tmp125) {
+                let tmp93;
                 const obj8 = closure_137_1(closure_137_2[6]);
                 obj8.dispatch({ type: "BILLING_USER_OFFER_FETCH_START" });
                 c11 = 1;
@@ -124,11 +124,11 @@ let obj = function _fetchUserOffer() {
                 offerId = obj5.offerId;
                 paymentGatewayOverride = obj5.paymentGatewayOverride;
                 if (undefined !== paymentGatewayOverride) {
-                  tmp91 = paymentGatewayOverride;
+                  tmp93 = paymentGatewayOverride;
                 } else {
-                  tmp91 = closure_137_10();
+                  tmp93 = closure_137_10();
                 }
-                _null = tmp91;
+                _null = tmp93;
                 if (null == _null) {
                   if (null == offerId) {
                     obj11 = { allow_triggers: false };
@@ -211,7 +211,7 @@ let obj = function _fetchUserOffer() {
             if (null != closure_10) {
               fromServer = closure_137_5.createFromServer(closure_10);
             }
-            const obj17 = { type: "BILLING_USER_OFFER_FETCH_SUCCESS", userTrialOffer: fromServer, userDiscountOffer: fromServer1, shouldTriggerOffer: _null };
+            const obj17 = { type: "BILLING_USER_OFFER_FETCH_SUCCESS", userTrialOffer: fromServer, userDiscountOffer: fromServer1, shouldTriggerOffer: _null, offerCreated: true === tmp.body.offer_created };
             fromServer1 = null;
             if (null != user_discount_offer) {
               fromServer1 = closure_137_4.createFromServer(user_discount_offer);
@@ -226,11 +226,11 @@ let obj = function _fetchUserOffer() {
             c13 = 3;
             return { value: true, done: true };
           }
-        } catch (tmp112) {
-          closure_10 = tmp112;
+        } catch (tmp114) {
+          closure_10 = tmp114;
           if (0 === c11) {
             c13 = 3;
-            throw tmp112;
+            throw tmp114;
           } else {
             c12 = 2;
           }
@@ -422,7 +422,7 @@ export function triggerUserOffer(triggerType, trigger_location_stack, fn) {
       if (offer2 != null) {
         user_discount_offer = offer2.user_discount_offer;
       }
-      obj = { type: "BILLING_USER_OFFER_TRIGGER_SUCCESS", triggerType, retryAfter: body.retry_after, triggerSuccess: body.trigger_success, userTrialOffer: fromServer, userDiscountOffer: fromServer1 };
+      obj = { type: "BILLING_USER_OFFER_TRIGGER_SUCCESS", triggerType, retryAfter: body.retry_after, triggerSuccess: body.trigger_success, userTrialOffer: fromServer, userDiscountOffer: fromServer1, offerCreated: true === body.offer_created };
       fromServer = null;
       const dispatch = DispatcherDefault.dispatch;
       DispatcherDefault;

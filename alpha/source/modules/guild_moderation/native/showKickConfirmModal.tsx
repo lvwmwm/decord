@@ -1,13 +1,13 @@
-// Module ID: 12472
-// Function ID: 12473
+// Module ID: 12515
+// Function ID: 12516
 // Name: showKickConfirmModal
-// Dependencies: [5634, 5772, 12473, 2125, 2]
+// Dependencies: [5668, 5806, 12516, 2125, 2]
 // Exports: default
 
-// Module 12472 (showKickConfirmModal)
+// Module 12515 (showKickConfirmModal)
 import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5806 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_moderation/native/showKickConfirmModal.tsx");
@@ -16,5 +16,5 @@ export default function showKickConfirmModal(merged) {
   const obj = ActionSheetActionCreatorsDefault;
   obj.hideActionSheet();
   const obj2 = ModalActionCreatorsDefault;
-  obj2.pushLazy(asyncRequire(12473, dependencyMap.paths), merged);
+  obj2.pushLazy(asyncRequire(12516, dependencyMap.paths), merged);
 };

@@ -1,12 +1,12 @@
-// Module ID: 14368
-// Function ID: 14369
+// Module ID: 14412
+// Function ID: 14413
 // Name: useCanRaiseHand
-// Dependencies: [5136, 1082, 504, 2]
+// Dependencies: [5170, 1082, 504, 2]
 // Exports: useCanRaiseHand
 
-// Module 14368 (useCanRaiseHand)
+// Module 14412 (useCanRaiseHand)
 import Constants from "Constants" /* 1082 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
+import PermissionStore from "PermissionStore" /* 5170 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

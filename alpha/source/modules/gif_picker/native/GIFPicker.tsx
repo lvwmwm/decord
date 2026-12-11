@@ -1,21 +1,21 @@
-// Module ID: 11131
-// Function ID: 11132
+// Module ID: 11169
+// Function ID: 11170
 // Name: GIFPicker
-// Dependencies: [32, 19, 17, 11132, 1071, 21, 5204, 11133, 1258, 7286, 8825, 11138, 12, 11137, 504, 11141, 11142, 11143, 11146, 11147, 11151, 2]
+// Dependencies: [32, 19, 17, 11170, 1071, 21, 5238, 11171, 1258, 7320, 8861, 11176, 12, 11175, 504, 11179, 11180, 11181, 11184, 11185, 11189, 2]
 
-// Module 11131 (GIFPicker)
+// Module 11169 (GIFPicker)
 import react_native from "react-native" /* 17 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import GIFPickerActionCreatorsAll from "GIFPickerActionCreators" /* 11133 */;
-import GifPickerUtils from "GifPickerUtils" /* 11137 */;
-import gif_picker_GIFPickerUtils from "gif_picker/GIFPickerUtils" /* 11138 */;
-import GIFPickerSearchSuggestionsDefault from "GIFPickerSearchSuggestions" /* 11142 */;
+import GIFPickerActionCreatorsAll from "GIFPickerActionCreators" /* 11171 */;
+import GifPickerUtils from "GifPickerUtils" /* 11175 */;
+import gif_picker_GIFPickerUtils from "gif_picker/GIFPickerUtils" /* 11176 */;
+import GIFPickerSearchSuggestionsDefault from "GIFPickerSearchSuggestions" /* 11180 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GIFPickerViewStore from "GIFPickerViewStore" /* 11132 */;
+import GIFPickerViewStore from "GIFPickerViewStore" /* 11170 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let constants3;
@@ -300,7 +300,7 @@ const memoResult = react.memo(function GIFPicker(bottomSheetRef) {
   if (0 === resultItems.length) {
     let tmp32Result2;
     if (!tmp12) {
-      const obj7 = { categoryType: first1, inActionSheet: flag };
+      const obj7 = { categoryType: first1, inActionSheet: flag, favoritesQuery: first2 };
       tmp32Result2 = tmp32(tmp3(tmp4[18]), obj7);
     }
     tmp32Result = tmp32Result2;

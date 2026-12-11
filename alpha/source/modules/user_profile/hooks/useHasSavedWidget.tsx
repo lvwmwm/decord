@@ -1,12 +1,12 @@
-// Module ID: 14927
-// Function ID: 14928
+// Module ID: 14970
+// Function ID: 14971
 // Name: useHasSavedWidget
-// Dependencies: [502, 7808, 504, 2]
+// Dependencies: [502, 7842, 504, 2]
 // Exports: useHasSavedWidget
 
-// Module 14927 (useHasSavedWidget)
+// Module 14970 (useHasSavedWidget)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import UserProfileStore from "UserProfileStore" /* 7808 */;
+import UserProfileStore from "UserProfileStore" /* 7842 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

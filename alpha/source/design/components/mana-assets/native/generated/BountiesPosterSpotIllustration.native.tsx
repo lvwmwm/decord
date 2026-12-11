@@ -1,26 +1,26 @@
-// Module ID: 17068
-// Function ID: 17069
+// Module ID: 17113
+// Function ID: 17114
 // Name: BountiesPosterSpotIllustration
-// Dependencies: [19, 21, 17069, 17070, 17071, 6917, 5921, 2]
+// Dependencies: [19, 21, 17114, 17115, 17116, 6951, 5955, 2]
 // Exports: BountiesPosterSpotIllustration
 
-// Module 17068 (BountiesPosterSpotIllustration)
+// Module 17113 (BountiesPosterSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 6917 */;
-import _modDef17069 from "module_17069" /* 17069 */;
-import _modDef17070 from "module_17070" /* 17070 */;
-import _modDef17071 from "module_17071" /* 17071 */;
+import react_native from "react-native" /* 6951 */;
+import _modDef17114 from "module_17114" /* 17114 */;
+import _modDef17115 from "module_17115" /* 17115 */;
+import _modDef17116 from "module_17116" /* 17116 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef17069 };
+let obj2 = { uri: _modDef17114 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef17070 };
+let obj3 = { uri: _modDef17115 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef17071 };
-({ uri: _modDef17071 });
+obj[3] = { uri: _modDef17116 };
+({ uri: _modDef17116 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/BountiesPosterSpotIllustration.native.tsx");
 

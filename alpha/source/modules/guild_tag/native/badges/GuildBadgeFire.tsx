@@ -1,12 +1,12 @@
-// Module ID: 15324
-// Function ID: 15325
+// Module ID: 15368
+// Function ID: 15369
 // Name: GuildBadgeFire
-// Dependencies: [19, 21, 15315, 8062, 2]
+// Dependencies: [19, 21, 15359, 8098, 2]
 // Exports: GuildBadgeFire
 
-// Module 15324 (GuildBadgeFire)
-import inlineStyles from "inlineStyles" /* 8062 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15315 */;
+// Module 15368 (GuildBadgeFire)
+import inlineStyles from "inlineStyles" /* 8098 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15359 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

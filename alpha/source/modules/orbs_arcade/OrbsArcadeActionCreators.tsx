@@ -1,23 +1,27 @@
-// Module ID: 17094
-// Function ID: 17095
+// Module ID: 17139
+// Function ID: 17140
 // Name: OrbsArcadeActionCreators
-// Dependencies: [5, 502, 17088, 1071, 1088, 559, 572, 1287, 17090, 5879, 17089, 2]
+// Dependencies: [5, 502, 17133, 1071, 1088, 559, 572, 1287, 17135, 5913, 17134, 2]
 // Exports: claimOrbsArcadeRewards, ensureOrbsArcadeEnrollment, fetchOrbsArcadeGamesIfStale, resetOrbsArcadeGame
 
-// Module 17094 (OrbsArcadeActionCreators)
+// Module 17139 (OrbsArcadeActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17089 */;
+import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17134 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17088 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17133 */;
 import Backoff from "Backoff" /* 559 */;
 import size from "module_2" /* 2 */;
 
 let c7, c8, closure_5, gameState, gameStateForGame;
 
+function isTemporaryFetchError(status) {
+  status = status.status;
+  return null == status || 429 === status || status >= 500;
+}
 function fetchOrbsArcadeGames() {
   return obj(...arguments);
 }
@@ -26,7 +30,7 @@ let obj = function _fetchOrbsArcadeGames() {
   let id;
   obj = _asyncToGenerator(async function(arg0, value) {
     let closure_2;
-    let tmp18;
+    let tmp23;
     if (c5 === 2) {
       c5 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
@@ -40,7 +44,7 @@ let obj = function _fetchOrbsArcadeGames() {
         return { value: "JSON", done: null };
       }
     } else {
-      let tmp28;
+      let tmp33;
       let c3;
       try {
         let userId;
@@ -48,6 +52,7 @@ let obj = function _fetchOrbsArcadeGames() {
         let games;
         let gameStateByGameId;
         let ownedRewardSkuIds;
+        let error;
         let dispatch;
         c5 = 2;
         if (0 === c4) {
@@ -61,10 +66,11 @@ let obj = function _fetchOrbsArcadeGames() {
           } else {
             userId = undefined;
             body = undefined;
-            tmp28 = undefined;
+            tmp33 = undefined;
             games = undefined;
             gameStateByGameId = undefined;
             ownedRewardSkuIds = undefined;
+            error = undefined;
             if (!OrbsArcadeStore.isFetchingOrbsArcadeGames) {
               const obj3 = DispatcherDefault;
               obj3.dispatch({ type: "ORBS_ARCADE_FETCH_GAMES_BEGIN" });
@@ -81,16 +87,21 @@ let obj = function _fetchOrbsArcadeGames() {
           }
         } else if (1 === tmp4) {
           c3 = 0;
-          let closure_6 = tmp28;
+          closure_7 = tmp33;
+          const self = this;
+          const self2 = this;
+          const tmp12 = new closure_129_1(closure_129_2[9])(closure_7);
+          error = tmp12;
           const _Date = Date;
           const timestamp = Date.now();
           c11 = timestamp + closure_129_10.fail();
           dispatch = closure_129_1(closure_129_2[6]).dispatch;
-          const obj7 = { type: "ORBS_ARCADE_FETCH_GAMES_FAILURE", userId, error: tmp18 };
-          const self = this;
-          const self2 = this;
-          const tmp13 = closure_129_1(closure_129_2[6]);
-          tmp18 = new closure_129_1(closure_129_2[9])(closure_6);
+          const obj7 = { type: "ORBS_ARCADE_FETCH_GAMES_FAILURE", userId, error, retryAt: tmp23 };
+          tmp23 = null;
+          const tmp18 = closure_129_1(closure_129_2[6]);
+          if (closure_129_12(error)) {
+            tmp23 = c11;
+          }
           dispatch(obj7);
         } else if (arg0 === 1) {
           c5 = 3;
@@ -103,25 +114,25 @@ let obj = function _fetchOrbsArcadeGames() {
         } else {
           body = value;
           const obj8 = closure_129_0(closure_129_2[8]);
-          tmp28 = obj8.orbsArcadeGamesFromServer(body.body);
-          games = tmp28.games;
-          gameStateByGameId = tmp28.gameStateByGameId;
-          ownedRewardSkuIds = tmp28.ownedRewardSkuIds;
+          tmp33 = obj8.orbsArcadeGamesFromServer(body.body);
+          games = tmp33.games;
+          gameStateByGameId = tmp33.gameStateByGameId;
+          ownedRewardSkuIds = tmp33.ownedRewardSkuIds;
           closure_129_10.succeed();
           c11 = 0;
           dispatch = closure_129_1(closure_129_2[6]).dispatch;
           const obj9 = { type: "ORBS_ARCADE_FETCH_GAMES_SUCCESS", userId, orbsArcadeGames: games, gameStateByGameId, ownedRewardSkuIds, fetchedAt: Date.now() };
           const _Date2 = Date;
-          const tmp47 = closure_129_1(closure_129_2[6]);
+          const tmp52 = closure_129_1(closure_129_2[6]);
           dispatch(obj9);
           c3 = 0;
         }
         c5 = 3;
         return { value: "JSON", done: null };
-      } catch (tmp28) {
+      } catch (tmp33) {
         if (0 === c3) {
           c5 = 3;
-          throw tmp28;
+          throw tmp33;
         } else {
           c4 = 1;
         }
@@ -200,7 +211,7 @@ obj = function _resetOrbsArcadeGame() {
           c4 = 0;
           c5 = 2;
           c6 = 1;
-          obj = { value: closure_130_12(), done: false };
+          obj = { value: closure_130_13(), done: false };
           return obj;
         }
       } catch (tmp20) {
@@ -437,7 +448,7 @@ obj = function _postOrbsArcadeClaimRewardsWithRetry() {
               c6 = 2;
               c7 = 5;
               c8 = 1;
-              const obj7 = { value: closure_132_16(closure_0), done: false };
+              const obj7 = { value: closure_132_17(closure_0), done: false };
               return obj7;
             }
           } else if (3 === c7) {
@@ -532,7 +543,7 @@ obj = function _claimOrbsArcadeRewards() {
     let c4 = 0;
     return (async function(arg0, value) {
       function postOrbsArcadeClaimRewardsWithRetry() {
-        return closure_1_18(...arguments);
+        return closure_1_19(...arguments);
       }
       if (c6 === 2) {
         c6 = 3;

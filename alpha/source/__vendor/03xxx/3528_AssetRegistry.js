@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/voice_panel/native/dock", scales: [1], hash: "212fde7ccf68920a5e54d657be598fbd", name: "VoicePanelDock.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy92b2ljZV9wYW5lbC9uYXRpdmUvZG9jaw==", scales: [1], hash: "b53dc2f6fcb63d5571e7c3119b07490d", name: "uk.messages.b53dc2f6fcb63d5571e7c3119b07490d.compiled.messages", type: "jsona" });

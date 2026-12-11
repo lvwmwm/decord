@@ -1,29 +1,29 @@
-// Module ID: 18711
-// Function ID: 18712
+// Module ID: 18756
+// Function ID: 18757
 // Name: CallTransferDock
-// Dependencies: [32, 19, 17, 7959, 5413, 11645, 21, 18712, 18713, 18714, 18715, 5204, 575, 504, 11647, 11649, 18716, 1113, 3529, 5213, 5716, 5921, 18708, 18720, 8059, 5636, 2]
+// Dependencies: [32, 19, 17, 7995, 5447, 11683, 21, 18757, 18758, 18759, 18760, 5238, 575, 504, 11685, 11687, 18761, 1113, 3533, 5247, 5750, 5955, 18753, 18765, 8095, 5670, 2]
 // Exports: CallTransferAnnouncer, CallTransferButton, TransferTile, useCallTransferPanel
 
-// Module 18711 (CallTransferDock)
+// Module 18756 (CallTransferDock)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef3529 from "module_3529" /* 3529 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5213 */;
-import HapticUtils from "HapticUtils" /* 5636 */;
-import useToken from "useToken" /* 5716 */;
-import useDockBoxShadowDefault from "useDockBoxShadow" /* 18708 */;
-import AssetRegistryDefault from "AssetRegistry" /* 18712 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 18713 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 18714 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 18715 */;
-import useGuardedVoiceJoinDefault from "useGuardedVoiceJoin" /* 18720 */;
+import _modDef3533 from "module_3533" /* 3533 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5247 */;
+import HapticUtils from "HapticUtils" /* 5670 */;
+import useToken from "useToken" /* 5750 */;
+import useDockBoxShadowDefault from "useDockBoxShadow" /* 18753 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18757 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 18758 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 18759 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 18760 */;
+import useGuardedVoiceJoinDefault from "useGuardedVoiceJoin" /* 18765 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import VoicePanelStore from "VoicePanelStore" /* 7959 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5413 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11645 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import VoicePanelStore from "VoicePanelStore" /* 7995 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5447 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11683 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -75,7 +75,7 @@ function useCallTransferStatus(channelId) {
     }
     if (stateFromStores) {
       if (null != first.remoteSessionId) {
-        const obj6 = { text: intl2.string(first1(3529).tiCyVr), glyph: "phone" };
+        const obj6 = { text: intl2.string(first1(3533).tiCyVr), glyph: "phone" };
         intl2 = tmp(1113).intl;
         tmp11[1](obj6);
       }
@@ -88,7 +88,7 @@ function useCallTransferStatus(channelId) {
         tmp11[1](null);
       }
     } else {
-      const obj7 = { text: intl.formatToPlainString(first1(3529).dEp6yI, obj8), glyph };
+      const obj7 = { text: intl.formatToPlainString(first1(3533).dEp6yI, obj8), glyph };
       intl = tmp(1113).intl;
       obj8 = { deviceName: name };
       tmp11[1](obj7);
@@ -119,7 +119,7 @@ function useCallTransferStatus(channelId) {
   } else {
     tmp26 = null;
     if (null != dockedSessionId) {
-      const obj10 = { text: intl3.formatToPlainString(first1(3529).TeD6sn, obj11), glyph, moment: false };
+      const obj10 = { text: intl3.formatToPlainString(first1(3533).TeD6sn, obj11), glyph, moment: false };
       intl3 = tmp(1113).intl;
       tmp26 = obj10;
       obj11 = { deviceName: name };
@@ -261,8 +261,8 @@ export function CallTransferButton(arg0) {
     variant: "active",
     size: "sm",
     icon: AssetRegistryDefault4,
-    accessibilityLabel: intl.string(_modDef3529["4nIedb"]),
-    accessibilityHint: intl2.formatToPlainString(_modDef3529.tz2XvI, { deviceName: name }),
+    accessibilityLabel: intl.string(_modDef3533["4nIedb"]),
+    accessibilityHint: intl2.formatToPlainString(_modDef3533.tz2XvI, { deviceName: name }),
     onPress: function handlePress() {
       obj = HapticUtils;
       const result = obj.triggerHapticFeedback(HapticUtils.HapticFeedbackTypes.IMPACT_MEDIUM);

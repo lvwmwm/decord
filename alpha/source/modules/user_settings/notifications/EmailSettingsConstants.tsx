@@ -1,9 +1,9 @@
-// Module ID: 17580
-// Function ID: 17581
+// Module ID: 17625
+// Function ID: 17626
 // Name: EmailSettingsConstants
 // Dependencies: [1113, 2]
 
-// Module 17580 (EmailSettingsConstants)
+// Module 17625 (EmailSettingsConstants)
 import intl2 from "intl" /* 1113 */;
 import size from "module_2" /* 2 */;
 

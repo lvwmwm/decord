@@ -1,30 +1,30 @@
-// Module ID: 11594
-// Function ID: 11595
+// Module ID: 11632
+// Function ID: 11633
 // Name: ChannelFollowSuccessAlert
-// Dependencies: [19, 21, 11595, 11596, 11597, 11598, 11599, 11600, 11601, 11602, 11603, 11604, 11605, 11606, 1113, 5204, 6013, 5211, 10436, 12, 5757, 5921, 6917, 5725, 2]
+// Dependencies: [19, 21, 11633, 11634, 11635, 11636, 11637, 11638, 11639, 11640, 11641, 11642, 11643, 11644, 1113, 5238, 6047, 5245, 10472, 12, 5791, 5955, 6951, 5759, 2]
 // Exports: default
 
-// Module 11594 (ChannelFollowSuccessAlert)
+// Module 11632 (ChannelFollowSuccessAlert)
 import _modDef12 from "module_12" /* 12 */;
 import intl3 from "intl" /* 1113 */;
-import AlertDefault from "Alert" /* 5757 */;
-import FastImageDefault from "FastImage" /* 5921 */;
-import useThemeDefault from "useTheme" /* 6013 */;
-import _modDef11596 from "module_11596" /* 11596 */;
-import _modDef11598 from "module_11598" /* 11598 */;
-import _modDef11600 from "module_11600" /* 11600 */;
-import _modDef11602 from "module_11602" /* 11602 */;
-import _modDef11604 from "module_11604" /* 11604 */;
-import _modDef11606 from "module_11606" /* 11606 */;
+import AlertDefault from "Alert" /* 5791 */;
+import FastImageDefault from "FastImage" /* 5955 */;
+import useThemeDefault from "useTheme" /* 6047 */;
+import _modDef11634 from "module_11634" /* 11634 */;
+import _modDef11636 from "module_11636" /* 11636 */;
+import _modDef11638 from "module_11638" /* 11638 */;
+import _modDef11640 from "module_11640" /* 11640 */;
+import _modDef11642 from "module_11642" /* 11642 */;
+import _modDef11644 from "module_11644" /* 11644 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import metadata_mod from "module_11595" /* 11595 */;
-import metadata_mod2 from "module_11597" /* 11597 */;
-import metadata_mod3 from "module_11599" /* 11599 */;
-import metadata_mod4 from "module_11601" /* 11601 */;
-import metadata_mod5 from "module_11603" /* 11603 */;
-import metadata_mod6 from "module_11605" /* 11605 */;
-import createStyles from "createStyles" /* 5204 */;
+import metadata_mod from "module_11633" /* 11633 */;
+import metadata_mod2 from "module_11635" /* 11635 */;
+import metadata_mod3 from "module_11637" /* 11637 */;
+import metadata_mod4 from "module_11639" /* 11639 */;
+import metadata_mod5 from "module_11641" /* 11641 */;
+import metadata_mod6 from "module_11643" /* 11643 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -35,32 +35,32 @@ let closure_4;
 ({ jsx: c3, jsxs: closure_4 } = Fragment);
 let metadata = metadata_mod2;
 let obj = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-let obj2 = { uri: _modDef11596 };
+let obj2 = { uri: _modDef11634 };
 obj[3] = obj2;
 let items = [obj, , ];
 metadata = metadata_mod2;
 let obj3 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-let obj4 = { uri: _modDef11598 };
+let obj4 = { uri: _modDef11636 };
 obj3[3] = obj4;
 items[1] = obj3;
 metadata = metadata_mod2;
 let obj5 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-obj5[3] = { uri: _modDef11600 };
+obj5[3] = { uri: _modDef11638 };
 items[2] = obj5;
-({ uri: _modDef11600 });
+({ uri: _modDef11638 });
 metadata = metadata_mod2;
 const obj7 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-obj7[3] = { uri: _modDef11602 };
+obj7[3] = { uri: _modDef11640 };
 let items1 = [obj7, , ];
-({ uri: _modDef11602 });
+({ uri: _modDef11640 });
 metadata = metadata_mod2;
 const obj9 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-obj9[3] = { uri: _modDef11604 };
+obj9[3] = { uri: _modDef11642 };
 items1[1] = obj9;
-({ uri: _modDef11604 });
+({ uri: _modDef11642 });
 metadata = metadata_mod2;
 const obj11 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-obj11[3] = { uri: _modDef11606 };
+obj11[3] = { uri: _modDef11644 };
 items1[2] = obj11;
 const items2 = [
   () => {
@@ -104,7 +104,7 @@ const items2 = [
     return intl.string(intl3.t.jgC65t);
   }
 ];
-({ uri: _modDef11606 });
+({ uri: _modDef11644 });
 let closure_8 = createStyles.createStyles({ text: { marginTop: 16, lineHeight: 20, textAlign: "center" }, header: { textAlign: "center" }, image: { alignSelf: "center", marginTop: -72, marginBottom: 16, width: "100%", height: 120, resizeMode: "contain" } });
 const result = size.fileFinishedImporting("modules/channel_following/native/components/ChannelFollowSuccessAlert.tsx");
 
@@ -119,12 +119,12 @@ export default function ChannelFollowSuccessAlert(arg0) {
   const tmp6 = obj.isThemeDark(tmp4) ? items1 : items;
   _require = tmp6;
   items = [tmp6];
-  const tmp5Result = require("module_10436");
+  const tmp5Result = require("module_10472");
   const stableMemo = tmp5Result.useStableMemo(() => {
     const obj = _modDef12;
     return obj.sample(closure_0);
   }, items);
-  const tmp5Result3 = require("module_10436");
+  const tmp5Result3 = require("module_10472");
   const stableMemo1 = tmp5Result3.useStableMemo(() => {
     const obj = _modDef12;
     return obj.sample(items2);
@@ -138,10 +138,10 @@ export default function ChannelFollowSuccessAlert(arg0) {
   tmp5Result4 = require("react-native");
   items1 = [closure_3(tmp2Result2, obj3), , ];
   const obj4 = { style: tmp.header, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: stableMemo1() };
-  const Text = tmp5(5725).Text;
+  const Text = tmp5(5759).Text;
   items1[1] = closure_3(Text, obj4);
   const obj5 = { style: tmp.text, variant: "body-md/medium", color: "text-muted", children: intl2.string(require("intl").t["2QbSea"]) };
-  const Text2 = tmp5(5725).Text;
+  const Text2 = tmp5(5759).Text;
   intl2 = tmp5(1113).intl;
   items1[2] = closure_3(Text2, obj5);
   return closure_4(tmp2Result, obj2);

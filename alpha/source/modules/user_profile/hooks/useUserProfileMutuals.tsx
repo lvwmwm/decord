@@ -1,37 +1,41 @@
-// Module ID: 13560
-// Function ID: 13561
+// Module ID: 11870
+// Function ID: 11871
 // Name: useUserProfileMutuals
-// Dependencies: [32, 19, 8585, 6060, 7808, 504, 12, 9240, 2]
-// Exports: default
+// Dependencies: [32, 19, 8621, 6094, 7842, 12, 504, 9276, 2]
+// Exports: default, sortMutualFriends, sortMutualGuilds
 
-// Module 13560 (useUserProfileMutuals)
+// Module 11870 (useUserProfileMutuals)
 import _mod12 from "module_12" /* 12 */;
 import react from "react" /* 19 */;
-import reactDefault from "react" /* 9240 */;
+import reactDefault from "react" /* 9276 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8585 */;
-import SortedGuildStore from "SortedGuildStore" /* 6060 */;
-import UserProfileStore from "UserProfileStore" /* 7808 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8621 */;
+import SortedGuildStore from "SortedGuildStore" /* 6094 */;
+import UserProfileStore from "UserProfileStore" /* 7842 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, closure_0, dependencyMap, importDefault;
+let _require, dependencyMap, importDefault, length;
 
+const f102442 = (item, index) => {
+  const items = [item, index];
+  return items;
+};
 const useMemo = react.useMemo;
 const result = size.fileFinishedImporting("modules/user_profile/hooks/useUserProfileMutuals.tsx");
 
 export default function useUserProfileMutuals(arg0) {
-  let closure_1;
   let flattenedGuildIds;
   let stateFromStores;
   let tmp2;
   let tmp3;
+  let user;
   let userAffinitiesMap;
   _require = arg0;
   let obj = require("get initialized");
   let items = [UserProfileStore];
-  const tmp = stateFromStores(obj.useStateFromStoresArray(items, () => {
-    const items = [UserProfileStore.getMutualFriendsCount(closure_0.id), UserProfileStore.getMutualFriends(closure_0.id), UserProfileStore.getMutualGuilds(closure_0.id), UserProfileStore.isFetchingProfile(closure_0.id), UserProfileStore.isFetchingFriends(closure_0.id)];
+  let tmp = stateFromStores(obj.useStateFromStoresArray(items, () => {
+    const items = [UserProfileStore.getMutualFriendsCount(user.id), UserProfileStore.getMutualFriends(user.id), UserProfileStore.getMutualGuilds(user.id), UserProfileStore.isFetchingProfile(user.id), UserProfileStore.isFetchingFriends(user.id)];
     return items;
   }), 5);
   [tmp2, tmp3] = tmp;
@@ -47,14 +51,15 @@ export default function useUserProfileMutuals(arg0) {
   const stateFromStores1 = obj3.useStateFromStores(items2, () => flattenedGuildIds.getFlattenedGuildIds());
   const items3 = [tmp3, stateFromStores];
   let tmp9 = stateFromStores1(() => {
-    let sortByResult = importDefault;
+    let tmp = importDefault;
     if (null != importDefault) {
+      let closure_0 = stateFromStores;
       let num = 2;
-      sortByResult = arr;
+      let sortByResult = arr;
       if (importDefault.length >= 2) {
         const obj = _mod12;
         sortByResult = obj.sortBy(arr, (user) => {
-          const value = stateFromStores.get(user.user.id);
+          const value = closure_0.get(user.user.id);
           let num;
           if (value != null) {
             num = value.communicationProbability;
@@ -65,29 +70,32 @@ export default function useUserProfileMutuals(arg0) {
           return -1 * num;
         });
       }
+      tmp = sortByResult;
     }
-    return sortByResult;
+    return tmp;
   }, items3);
   const items4 = [tmp4, stateFromStores1];
   let tmp10 = stateFromStores1(() => {
+    let tmp = length;
     if (null != length) {
+      let closure_0 = stateFromStores1;
+      let sortByResult = arr;
+      const arr2 = stateFromStores1;
       if (length.length >= 2) {
         const _Object = Object;
-        closure_0 = Object.fromEntries(stateFromStores1.map((item, index) => {
-          const items = [item, index];
-          return items;
-        }));
-        const obj = closure_0(length[6]);
-        return obj.sortBy(length, (arg0) => {
-          length = closure_0[arg0.guild.id];
+        closure_1 = Object.fromEntries(arr2.map(f102442));
+        const obj = _mod12;
+        sortByResult = obj.sortBy(arr, (arg0) => {
+          length = closure_1[arg0.guild.id];
           if (length == null) {
-            length = stateFromStores1.length;
+            length = length.length;
           }
           return length;
         });
       }
+      tmp = sortByResult;
     }
-    return length;
+    return tmp;
   }, items4);
   const tmp11 = reactDefault(tmp2);
   const tmp12 = reactDefault(tmp9);
@@ -101,3 +109,39 @@ export default function useUserProfileMutuals(arg0) {
   }
   return obj4;
 };
+export function sortMutualFriends(items, userAffinitiesMap) {
+  let closure_0 = userAffinitiesMap;
+  let sortByResult = items;
+  if (items.length >= 2) {
+    const obj = _mod12;
+    sortByResult = obj.sortBy(items, (user) => {
+      const value = closure_0.get(user.user.id);
+      let num;
+      if (value != null) {
+        num = value.communicationProbability;
+      }
+      if (num == null) {
+        num = -1;
+      }
+      return -1 * num;
+    });
+  }
+  return sortByResult;
+}
+export function sortMutualGuilds(mutualGuilds, flattenedGuildIds) {
+  let closure_0 = flattenedGuildIds;
+  if (mutualGuilds.length < 2) {
+    return mutualGuilds;
+  } else {
+    const _Object = Object;
+    let closure_1 = Object.fromEntries(flattenedGuildIds.map(f102442));
+    const obj = _mod12;
+    return obj.sortBy(mutualGuilds, (arg0) => {
+      length = closure_1[arg0.guild.id];
+      if (length == null) {
+        length = length.length;
+      }
+      return length;
+    });
+  }
+}

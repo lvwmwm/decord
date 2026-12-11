@@ -1,21 +1,21 @@
-// Module ID: 14774
-// Function ID: 14775
+// Module ID: 14818
+// Function ID: 14819
 // Name: ProductDetailsActionSheetInfo
-// Dependencies: [17, 21, 5204, 575, 14775, 5725, 8317, 8819, 1113, 14776, 2118, 2]
+// Dependencies: [17, 21, 5238, 575, 14819, 5759, 8353, 8855, 1113, 14820, 2118, 2]
 // Exports: default
 
-// Module 14774 (ProductDetailsActionSheetInfo)
+// Module 14818 (ProductDetailsActionSheetInfo)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8317 */;
-import useProductPurchaseState from "useProductPurchaseState" /* 8819 */;
-import useProductDescription from "useProductDescription" /* 14775 */;
-import InlinePriceTagDefault from "InlinePriceTag" /* 14776 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8353 */;
+import useProductPurchaseState from "useProductPurchaseState" /* 8855 */;
+import useProductDescription from "useProductDescription" /* 14819 */;
+import InlinePriceTagDefault from "InlinePriceTag" /* 14820 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -47,12 +47,12 @@ function ProductPurchaseStatus(product) {
   const tmp7 = View;
   if (productPurchaseState.isPurchased) {
     const obj3 = { variant: "body-md/semibold", color: "interactive-text-active", children: intl2.string(intl3.t["6cfuDj"]) };
-    const Text2 = tmp(5725).Text;
+    const Text2 = tmp(5759).Text;
     intl2 = tmp(1113).intl;
     children = tmp6(Text2, obj3);
   } else if (tmp5) {
     const obj4 = { variant: "body-md/semibold", color: "interactive-text-active", children: intl.string(intl3.t.BEjTij) };
-    const Text = tmp(5725).Text;
+    const Text = tmp(5759).Text;
     intl = tmp(1113).intl;
     children = tmp6(Text, obj4);
   } else {

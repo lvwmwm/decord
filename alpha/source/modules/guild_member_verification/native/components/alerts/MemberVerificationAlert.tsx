@@ -1,17 +1,17 @@
-// Module ID: 6613
-// Function ID: 6614
+// Module ID: 6647
+// Function ID: 6648
 // Name: MemberVerificationAlert
-// Dependencies: [19, 17, 21, 5204, 575, 5757, 5725, 2]
+// Dependencies: [19, 17, 21, 5238, 575, 5791, 5759, 2]
 // Exports: default
 
-// Module 6613 (MemberVerificationAlert)
+// Module 6647 (MemberVerificationAlert)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import AlertDefault from "Alert" /* 5757 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import AlertDefault from "Alert" /* 5791 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

@@ -1,10 +1,10 @@
-// Module ID: 19203
-// Function ID: 19204
+// Module ID: 19250
+// Function ID: 19251
 // Name: ConjureChatRestore
 // Dependencies: [2]
 // Exports: proposalRestoreEntry, turnRestoreEntry
 
-// Module 19203 (ConjureChatRestore)
+// Module 19250 (ConjureChatRestore)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/history/ConjureChatRestore.tsx");

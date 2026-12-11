@@ -1,14 +1,14 @@
-// Module ID: 6939
-// Function ID: 6940
+// Module ID: 6973
+// Function ID: 6974
 // Name: useInputClearButton
-// Dependencies: [19, 17, 21, 6940, 1113, 2]
+// Dependencies: [19, 17, 21, 6974, 1113, 2]
 // Exports: useInputClearButton, useInputClearButtonConfig
 
-// Module 6939 (useInputClearButton)
+// Module 6973 (useInputClearButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
-import CircleXIcon from "CircleXIcon" /* 6940 */;
+import CircleXIcon from "CircleXIcon" /* 6974 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

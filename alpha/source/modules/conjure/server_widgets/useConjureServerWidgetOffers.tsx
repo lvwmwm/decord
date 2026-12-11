@@ -1,19 +1,19 @@
-// Module ID: 15809
-// Function ID: 15810
+// Module ID: 15851
+// Function ID: 15852
 // Name: useConjureServerWidgetOffers
-// Dependencies: [5, 19, 10806, 5075, 1389, 10821, 559, 10805, 1287, 504, 1453, 5590, 10820, 14915, 7812, 15810, 15811, 2]
+// Dependencies: [5, 19, 10843, 5109, 1389, 10858, 559, 10842, 1287, 504, 1453, 5624, 10857, 14958, 7846, 15852, 15853, 2]
 // Exports: default
 
-// Module 15809 (useConjureServerWidgetOffers)
+// Module 15851 (useConjureServerWidgetOffers)
 import BackoffDefault from "Backoff" /* 559 */;
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7812 */;
-import useAddableWidgets from "useAddableWidgets" /* 15811 */;
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7846 */;
+import useAddableWidgets from "useAddableWidgets" /* 15853 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 10806 */;
-import GuildStore from "GuildStore" /* 5075 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 10843 */;
+import GuildStore from "GuildStore" /* 5109 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 10821 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 10858 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -91,7 +91,7 @@ let obj = function _loadWidgetConfigs() {
                       closure_0 = undefined;
                       if (closure_0()) {
                         c6 = 3;
-                        const obj5 = { value: { v: "guild" }, done: true };
+                        const obj5 = { value: { v: "useCallback" }, done: true };
                         return obj5;
                       } else {
                         c4 = 1;
@@ -146,7 +146,7 @@ let obj = function _loadWidgetConfigs() {
                         return obj10;
                       } else if (closure_130_0()) {
                         c6 = 3;
-                        const obj11 = { value: { v: "guild" }, done: true };
+                        const obj11 = { value: { v: "useCallback" }, done: true };
                         return obj11;
                       } else {
                         c4 = 2;

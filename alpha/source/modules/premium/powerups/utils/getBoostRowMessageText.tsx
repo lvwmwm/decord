@@ -1,12 +1,12 @@
-// Module ID: 13537
-// Function ID: 13538
+// Module ID: 13580
+// Function ID: 13581
 // Name: getBoostRowMessageText
-// Dependencies: [1113, 2909, 13532, 2]
+// Dependencies: [1113, 2911, 13575, 2]
 // Exports: default
 
-// Module 13537 (getBoostRowMessageText)
+// Module 13580 (getBoostRowMessageText)
 import intl4 from "intl" /* 1113 */;
-import _modDef2909 from "module_2909" /* 2909 */;
+import _modDef2911 from "module_2911" /* 2911 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/powerups/utils/getBoostRowMessageText.tsx");
@@ -15,23 +15,23 @@ export default function getBoostRowMessageText(phase) {
   phase = phase.phase;
   if ("gave" === phase) {
     const intl3 = intl4.intl;
-    return intl3.string(_modDef2909.plwH8d);
+    return intl3.string(_modDef2911.plwH8d);
   } else if ("expiring" === phase) {
     const intl2 = intl4.intl;
     const formatToPlainString = intl2.formatToPlainString;
     let endsAt = phase.boost.endsAt;
-    const vct4l8 = _modDef2909.vct4l8;
+    const vct4l8 = _modDef2911.vct4l8;
     const tmp4 = require;
     if (endsAt == null) {
       const _Date = Date;
       const self = this;
       const self2 = this;
-      endsAt = new Date(phase.sortKey + tmp4(13532).BOOST_EXPIRING_DISPLAY_WINDOW_MS);
+      endsAt = new Date(phase.sortKey + tmp4(13575).BOOST_EXPIRING_DISPLAY_WINDOW_MS);
     }
     const obj = { date: endsAt };
     return formatToPlainString(vct4l8, obj);
   } else if ("expired" === phase) {
     const intl = intl4.intl;
-    return intl.string(_modDef2909.hSXjlI);
+    return intl.string(_modDef2911.hSXjlI);
   }
 };

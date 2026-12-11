@@ -1,12 +1,12 @@
-// Module ID: 18710
-// Function ID: 18711
+// Module ID: 18755
+// Function ID: 18756
 // Name: useRingingOpacity
-// Dependencies: [19, 1659, 5751, 2]
+// Dependencies: [19, 1659, 5785, 2]
 // Exports: default
 
-// Module 18710 (useRingingOpacity)
+// Module 18755 (useRingingOpacity)
 import _mod1659 from "module_1659" /* 1659 */;
-import timing_timing from "timing/timing" /* 5751 */;
+import timing_timing from "timing/timing" /* 5785 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

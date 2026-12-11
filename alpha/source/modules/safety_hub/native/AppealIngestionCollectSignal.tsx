@@ -1,21 +1,21 @@
-// Module ID: 12514
-// Function ID: 12515
+// Module ID: 12557
+// Function ID: 12558
 // Name: AppealIngestionCollectSignal
-// Dependencies: [19, 17, 7999, 21, 5204, 575, 5265, 8206, 7998, 12499, 572, 5634, 12515, 2125, 1113, 12504, 5725, 2]
+// Dependencies: [19, 17, 8035, 21, 5238, 575, 5299, 8242, 8034, 12542, 572, 5668, 12558, 2125, 1113, 12547, 5759, 2]
 // Exports: default
 
-// Module 12514 (AppealIngestionCollectSignal)
+// Module 12557 (AppealIngestionCollectSignal)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import react_native2 from "react-native" /* 5265 */;
-import SafetyHubUtils from "SafetyHubUtils" /* 7998 */;
-import _mod8206 from "module_8206" /* 8206 */;
+import react_native2 from "react-native" /* 5299 */;
+import SafetyHubUtils from "SafetyHubUtils" /* 8034 */;
+import _mod8242 from "module_8242" /* 8242 */;
 import react from "react" /* 19 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 7999 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 8035 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -27,7 +27,7 @@ let metroRequire;
 let obj2;
 let obj3;
 let tmp;
-const ActionSheetActionCreatorsDefault = tmp(5634);
+const ActionSheetActionCreatorsDefault = tmp(5668);
 function AppealSignalRadioRow(signal) {
   let Label;
   let accessibilityRole;
@@ -48,13 +48,13 @@ function AppealSignalRadioRow(signal) {
     onPress() {
       return closure_1_1(signal);
     },
-    trailing: metroRequire(_mod8206.FormRow.Radio, { selected }),
+    trailing: metroRequire(_mod8242.FormRow.Radio, { selected }),
     accessibilityRole,
     accessibilityState
   };
-  const FormRow = _mod8206.FormRow;
+  const FormRow = _mod8242.FormRow;
   obj3 = { text: obj4.getAppealSignalDisplayText(signal) };
-  Label = _mod8206.FormRow.Label;
+  Label = _mod8242.FormRow.Label;
   obj4 = SafetyHubUtils;
   return metroRequire(FormRow, obj2);
 }
@@ -103,23 +103,23 @@ export default function AppealIngestionCollectSignal(isDsaEligible) {
           }
       };
       const tmpResult = ActionSheetActionCreatorsDefault;
-      tmpResult.openLazy(asyncRequire(12515, tmp2.paths), "AppealIngestionFreeTextAppealReasonActionSheet", obj3);
+      tmpResult.openLazy(asyncRequire(12558, tmp2.paths), "AppealIngestionFreeTextAppealReasonActionSheet", obj3);
     }
   }
   let tmp = closure_8();
   const formRow = tmp;
-  let obj = isDsaEligible(12499);
+  let obj = isDsaEligible(12542);
   dependencyMap = obj.useSafetyHubAppealSignal();
   const intl = isDsaEligible(1113).intl;
   const stringResult = intl.string(isDsaEligible(1113).t["C5q+pW"]);
   const intl2 = isDsaEligible(1113).intl;
   let obj2 = { children: items };
   const stringResult1 = intl2.string(isDsaEligible(1113).t.VEcRhw);
-  const AppealIngestionModalScreen = isDsaEligible(12504).AppealIngestionModalScreen;
-  items = [closure_6(isDsaEligible(12504).AppealIngestionModalHeader, { headerText: stringResult, subHeaderText: stringResult1 }), ];
+  const AppealIngestionModalScreen = isDsaEligible(12547).AppealIngestionModalScreen;
+  items = [closure_6(isDsaEligible(12547).AppealIngestionModalHeader, { headerText: stringResult, subHeaderText: stringResult1 }), ];
   let obj3 = { style: tmp.container, children: closure_7(Form, obj4) };
   obj4 = { style: tmp.form, children: items1 };
-  Form = isDsaEligible(8206).Form;
+  Form = isDsaEligible(8242).Form;
   const obj5 = {
     sectionBodyStyle: tmp.formSection,
     accessibilityRole: "radiogroup",
@@ -128,11 +128,11 @@ export default function AppealIngestionCollectSignal(isDsaEligible) {
       return metroRequire(AppealSignalRadioRow, obj, "formrow-" + index);
     })
   };
-  const FormSection = isDsaEligible(8206).FormSection;
+  const FormSection = isDsaEligible(8242).FormSection;
   items1 = [closure_6(FormSection, obj5), ];
   const obj6 = { style: tmp.disclaimer, children: closure_6(Text, obj7) };
   obj7 = { variant: "body-sm/normal", children: intl3.format(isDsaEligible(1113).t["8k9GCW"], {}) };
-  Text = isDsaEligible(5725).Text;
+  Text = isDsaEligible(5759).Text;
   intl3 = isDsaEligible(1113).intl;
   items1[1] = closure_6(handleAppealSignalSelect, obj6);
   items[1] = closure_6(handleAppealSignalSelect, obj3);

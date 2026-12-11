@@ -1,14 +1,14 @@
-// Module ID: 9462
-// Function ID: 9463
+// Module ID: 9498
+// Function ID: 9499
 // Name: ExperimentalGameControllerLinkIcon
-// Dependencies: [19, 21, 575, 5920, 9463, 2]
+// Dependencies: [19, 21, 575, 5954, 9499, 2]
 // Exports: ExperimentalGameControllerLinkIcon
 
-// Module 9462 (ExperimentalGameControllerLinkIcon)
+// Module 9498 (ExperimentalGameControllerLinkIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5920 */;
-import AssetRegistry from "AssetRegistry" /* 9463 */;
+import BaseIconImage2 from "BaseIconImage" /* 5954 */;
+import AssetRegistry from "AssetRegistry" /* 9499 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

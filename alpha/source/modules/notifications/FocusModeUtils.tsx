@@ -1,16 +1,16 @@
-// Module ID: 10870
-// Function ID: 10871
+// Module ID: 10907
+// Function ID: 10908
 // Name: FocusModeUtils
-// Dependencies: [7762, 5149, 1071, 5028, 5033, 1228, 1258, 5632, 1113, 10871, 2]
+// Dependencies: [7796, 5183, 1071, 5062, 5067, 1228, 1258, 5666, 1113, 10908, 2]
 // Exports: getFocusModeEnabled, setFocusMode, useFocusModeEnabled
 
-// Module 10870 (FocusModeUtils)
+// Module 10907 (FocusModeUtils)
 import wrappers from "wrappers" /* 1228 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import UserSettings from "UserSettings" /* 5028 */;
-import NotificationConstants from "NotificationConstants" /* 5149 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5632 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7762 */;
+import UserSettings from "UserSettings" /* 5062 */;
+import NotificationConstants from "NotificationConstants" /* 5183 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5666 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7796 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -116,7 +116,7 @@ export function setFocusMode(quiet_mode_enabled, arg1) {
           closure_1(dependencyMap[9])(obj);
         }
     };
-    const show = tmp5(5632).show;
+    const show = tmp5(5666).show;
     AlertActionCreatorsDefault;
     intl = tmp(1113).intl;
     intl2 = tmp(1113).intl;

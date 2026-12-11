@@ -1,20 +1,20 @@
-// Module ID: 10822
-// Function ID: 10823
+// Module ID: 10859
+// Function ID: 10860
 // Name: ConjureCopyWidgetSetupSheet
-// Dependencies: [19, 502, 8738, 21, 5776, 5634, 7616, 10787, 7669, 7612, 1113, 4345, 6662, 2]
+// Dependencies: [19, 502, 8774, 21, 5810, 5668, 7650, 10824, 7703, 7646, 1113, 4379, 6696, 2]
 // Exports: showConjureCopyWidgetSetupSheet
 
-// Module 10822 (ConjureCopyWidgetSetupSheet)
+// Module 10859 (ConjureCopyWidgetSetupSheet)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
-import _modDef4345 from "module_4345" /* 4345 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5634 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5776 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7612 */;
-import reactDefault from "react" /* 7616 */;
-import ActionSheet2 from "ActionSheet" /* 7669 */;
-import Constants from "Constants" /* 8738 */;
-import useConjureCopyWidgetSetupDefault from "useConjureCopyWidgetSetup" /* 10787 */;
+import _modDef4379 from "module_4379" /* 4379 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5668 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5810 */;
+import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7646 */;
+import reactDefault from "react" /* 7650 */;
+import ActionSheet2 from "ActionSheet" /* 7703 */;
+import Constants from "Constants" /* 8774 */;
+import useConjureCopyWidgetSetupDefault from "useConjureCopyWidgetSetup" /* 10824 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
@@ -46,7 +46,7 @@ class ConjureCopyWidgetSetupSheet {
     }
     tmpResult(projectId, tmp6, close, openOwnProfileWidgets);
     const ActionSheet = ActionSheet2.ActionSheet;
-    ({ title: intl.string(_modDef4345.k3tQjA) });
+    ({ title: intl.string(_modDef4379.k3tQjA) });
     const BottomSheetTitleHeader = BottomSheetTitleHeader2.BottomSheetTitleHeader;
     intl = intl2.intl;
     return <ActionSheet header={null}>{null}</ActionSheet>;

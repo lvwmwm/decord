@@ -1,24 +1,24 @@
-// Module ID: 20615
-// Function ID: 20616
+// Module ID: 20663
+// Function ID: 20664
 // Name: GuildSettingsModalIntegrationBot
-// Dependencies: [19, 1071, 21, 5204, 575, 1506, 20616, 5724, 5921, 1416, 5725, 1113, 9249, 7657, 6817, 20532, 20598, 12070, 6819, 20530, 2]
+// Dependencies: [19, 1071, 21, 5238, 575, 1506, 20664, 5758, 5955, 1416, 5759, 1113, 9285, 7691, 6851, 20580, 20646, 12113, 6853, 20578, 2]
 // Exports: default
 
-// Module 20615 (GuildSettingsModalIntegrationBot)
+// Module 20663 (GuildSettingsModalIntegrationBot)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import Stack_Stack from "Stack/Stack" /* 5724 */;
-import FastImageDefault from "FastImage" /* 5921 */;
-import BotTagDefault from "BotTag" /* 9249 */;
-import RobotIcon from "RobotIcon" /* 12070 */;
-import IntegrationAppUtils from "IntegrationAppUtils" /* 20532 */;
-import GuildSettingsModalIntegrationSectionTitleDefault from "GuildSettingsModalIntegrationSectionTitle" /* 20598 */;
-import useIntegrationBotDefault from "useIntegrationBot" /* 20616 */;
+import Stack_Stack from "Stack/Stack" /* 5758 */;
+import FastImageDefault from "FastImage" /* 5955 */;
+import BotTagDefault from "BotTag" /* 9285 */;
+import RobotIcon from "RobotIcon" /* 12113 */;
+import IntegrationAppUtils from "IntegrationAppUtils" /* 20580 */;
+import GuildSettingsModalIntegrationSectionTitleDefault from "GuildSettingsModalIntegrationSectionTitle" /* 20646 */;
+import useIntegrationBotDefault from "useIntegrationBot" /* 20664 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size_mod from "module_2" /* 2 */;
 
 let importDefault;
@@ -58,9 +58,9 @@ function BotDetails(arg0) {
     ({ bot, roleIds } = tmp5);
     ({ member, grantedPermissions } = tmp5);
     const obj2 = { spacing: nativeDefault.space.PX_16, children: items1 };
-    const Stack2 = tmp2(5724).Stack;
+    const Stack2 = tmp2(5758).Stack;
     const obj3 = { direction: "horizontal", align: "center", spacing: nativeDefault.space.PX_8, children: items };
-    const Stack3 = tmp2(5724).Stack;
+    const Stack3 = tmp2(5758).Stack;
     const obj4 = { source: tmp4Result3.getApplicationIconSource(obj5), style: tmp.avatar };
     obj5 = { id: application.id, guildMember: member, bot: null, icon: null, size: 24 };
     ({ bot: obj12.bot, icon: obj12.icon } = application);
@@ -68,7 +68,7 @@ function BotDetails(arg0) {
     tmp4Result3 = AvatarUtilsDefault;
     items = [closure_4(tmp4Result, obj4), , ];
     const obj6 = { variant: "body-md/semibold", color: "text-strong", lineClamp: 1, style: tmp.botName, children: formatToPlainString(GyhzGw, obj7) };
-    const Text2 = tmp2(5725).Text;
+    const Text2 = tmp2(5759).Text;
     const intl4 = tmp2(1113).intl;
     formatToPlainString = intl4.formatToPlainString;
     obj7 = { user: bot.toString() };
@@ -81,14 +81,14 @@ function BotDetails(arg0) {
     let tmp7Result = null;
     if (roleIds.length > 0) {
       const obj9 = { spacing: nativeDefault.space.PX_8, children: items2 };
-      const Stack = tmp2(5724).Stack;
+      const Stack = tmp2(5758).Stack;
       const obj10 = { variant: "heading-xs/semibold", color: "text-strong", children: intl.formatToPlainString(application(1113).t.PCs0oo, obj11) };
-      const Text = tmp2(5725).Text;
+      const Text = tmp2(5759).Text;
       intl = tmp2(1113).intl;
       obj11 = { numRoles: roleIds.length };
       items2 = [closure_4(Text, obj10), ];
       const obj13 = { guildId: guild.id, guildMemberRoleIds: roleIds };
-      items2[1] = closure_4(application(7657).RolesList, obj13);
+      items2[1] = closure_4(application(7691).RolesList, obj13);
       tmp7Result = tmp7(Stack, obj9);
     }
     items1[1] = tmp7Result;
@@ -103,7 +103,7 @@ function BotDetails(arg0) {
           return closure_1.push(GuildSettingsSections.INTEGRATION_BOT_PERMISSIONS, obj);
         }
     };
-    const TableRow = tmp2(6817).TableRow;
+    const TableRow = tmp2(6851).TableRow;
     intl2 = tmp2(1113).intl;
     intl3 = tmp2(1113).intl;
     obj15 = { count: grantedPermissions.length };
@@ -142,11 +142,11 @@ export default function GuildSettingsModalIntegrationBot(application) {
     if (integrationHasBotResult) {
       const obj5 = { children: React3(BotDetails, obj6) };
       obj6 = { guild: tmp, application };
-      const Card = tmp6(6819).Card;
+      const Card = tmp6(6853).Card;
       tmp11Result = tmp11(Card, obj5);
     } else {
       const obj = { text: intl.string(intl5.t.pfLnza) };
-      const tmp10Result = tmp10(20530);
+      const tmp10Result = tmp10(20578);
       intl = tmp6(1113).intl;
       tmp11Result = tmp11(tmp10Result, obj);
     }

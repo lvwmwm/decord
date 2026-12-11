@@ -1,17 +1,17 @@
-// Module ID: 9392
-// Function ID: 9393
+// Module ID: 9428
+// Function ID: 9429
 // Name: useGameProfileInvite
-// Dependencies: [5, 19, 2146, 5055, 5823, 1071, 9364, 504, 1088, 7942, 9327, 2]
+// Dependencies: [5, 19, 2146, 5089, 5857, 1071, 9400, 504, 1088, 7978, 9363, 2]
 // Exports: default, hasGameProfileDiscordWebsite, preloadGameProfileInvite
 
-// Module 9392 (useGameProfileInvite)
+// Module 9428 (useGameProfileInvite)
 import DurationsDefault from "Durations" /* 1088 */;
-import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7942 */;
+import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7978 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import GameStore from "GameStore" /* 2146 */;
-import GuildMembershipStore from "GuildMembershipStore" /* 5055 */;
-import InviteStore from "InviteStore" /* 5823 */;
+import GuildMembershipStore from "GuildMembershipStore" /* 5089 */;
+import InviteStore from "InviteStore" /* 5857 */;
 import Constants from "Constants" /* 1071 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
@@ -21,7 +21,7 @@ let _require, c3, c4, current;
 
 let QueryIds;
 let metroImportDefault;
-const f97099 = (category) => category.category === closure_1_0(closure_1_2[6]).ThirdPartyGameApplicationWebsiteCategory.DISCORD;
+const f97285 = (category) => category.category === closure_1_0(closure_1_2[6]).ThirdPartyGameApplicationWebsiteCategory.DISCORD;
 function isUsableGameProfileInvite(state) {
   let tmp = null != state && state.state !== metroImportDefault.RESOLVING;
   if (tmp) {
@@ -159,7 +159,7 @@ export default function useGameProfileInvite(websites, set) {
   if (websites != null) {
     websites = websites.websites;
     if (websites != null) {
-      found = websites.find(f97099);
+      found = websites.find(f97285);
     }
   }
   let arr;
@@ -247,7 +247,7 @@ export function preloadGameProfileInvite(arg0) {
     if (game != null) {
       const websites = game.websites;
       if (websites != null) {
-        found = websites.find(f97099);
+        found = websites.find(f97285);
       }
     }
     let arr;

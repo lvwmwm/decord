@@ -1,9 +1,9 @@
-// Module ID: 5715
-// Function ID: 5716
+// Module ID: 5749
+// Function ID: 5750
 // Name: VisualEffectViewNativeComponent
 // Dependencies: [17, 26, 65, 2]
 
-// Module 5715 (VisualEffectViewNativeComponent)
+// Module 5749 (VisualEffectViewNativeComponent)
 import react_native from "react-native" /* 17 */;
 import _mod26 from "module_26" /* 26 */;
 import module_65 from "module_65" /* 65 */;

@@ -1,22 +1,22 @@
-// Module ID: 8955
-// Function ID: 8956
+// Module ID: 8991
+// Function ID: 8992
 // Name: ForumPostMediaUtils
-// Dependencies: [19, 8241, 5053, 6131, 1389, 1071, 1089, 5817, 5028, 1407, 1382, 1257, 6135, 2123, 6143, 11, 1496, 2]
+// Dependencies: [19, 8277, 5087, 6165, 1389, 1071, 1089, 5851, 5062, 1407, 1382, 1257, 6169, 2123, 6177, 11, 1496, 2]
 // Exports: getEmbedColor, isValidImageAttachment, isValidVideoAttachment, messageContainsGifOrVideo, shouldShowAddMediaToOriginalPostModal, useFindFirstMediaProperties, useFirstMediaIsEmbed, useForumPostComponentsMedia, useForumPostMediaThumbnail
 
-// Module 8955 (ForumPostMediaUtils)
+// Module 8991 (ForumPostMediaUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import UserSettings from "UserSettings" /* 5028 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 5817 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6135 */;
+import UserSettings from "UserSettings" /* 5062 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 5851 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6169 */;
 import react from "react" /* 19 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8241 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import MessageStore from "MessageStore" /* 6131 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8277 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import MessageStore from "MessageStore" /* 6165 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size_mod from "module_2" /* 2 */;

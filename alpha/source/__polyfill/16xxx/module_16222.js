@@ -1,41 +1,34 @@
 // Module ID: 16222
 // Function ID: 16223
-// Dependencies: [16185, 16183, 16201, 16223, 16224]
+// Dependencies: [16223, 16225, 16232, 16255, 16243, 16257, 16253, 16258]
 
 // Module 16222
-import _mod16183 from "module_16183" /* 16183 */;
-import _mod16185 from "module_16185" /* 16185 */;
-import _mod16201 from "module_16201" /* 16201 */;
 import _mod16223 from "module_16223" /* 16223 */;
+import _mod16225 from "module_16225" /* 16225 */;
+import _mod16232 from "module_16232" /* 16232 */;
+import _mod16243 from "module_16243" /* 16243 */;
+import _mod16253 from "module_16253" /* 16253 */;
+import _mod16255 from "module_16255" /* 16255 */;
+import _mod16257 from "module_16257" /* 16257 */;
+import propertyIsEnumerable from "propertyIsEnumerable" /* 16258 */;
 
-let closure_2 = _mod16185([].push);
-
-export default (arg0, arg1) => {
-  let num;
-  const tmp = _mod16183(arg0);
-  const items = [];
-  for (const key10010 in tmp) {
-    let tmp12 = require;
-    let tmp14 = _mod16201;
-    let tmp14Result = tmp14(_mod16223, key10010);
-    let tmp2 = !tmp14Result && tmp12(16201)(tmp, key10010);
-    if (!tmp2) {
-      continue;
+if (!_mod16223) {
+  getOwnPropertyDescriptor = function getOwnPropertyDescriptor(arg0, arg1) {
+    const tmp3 = _mod16225(arg0);
+    const tmp4 = _mod16232(arg1);
+    if (!_mod16255) {
+      if (_mod16243(tmp3, tmp4)) {
+        const tmpResult = _mod16257;
+        const tmpResult2 = _mod16253;
+        return tmpResult(!tmpResult2(propertyIsEnumerable.f, tmp3, tmp4), tmp3[tmp4]);
+      }
     } else {
-      let tmp4 = closure_2(items, key10010);
-      continue;
-    }
-    continue;
-  }
-  for (let num = 0; arg1.length > num; num = num + 1) {
-    let tmp5 = require;
-    let tmp7 = arg1[num];
-    if (_mod16201(tmp, tmp7)) {
-      let tmp5Result = tmp5(16224);
-      if (!(~tmp5Result.indexOf(items, tmp7))) {
-        let tmp10 = closure_2(items, tmp7);
+      try {
+        return getOwnPropertyDescriptor(tmp3, tmp4);
+      } catch (err) {
       }
     }
-  }
-  return items;
-};
+  };
+}
+
+export const f = getOwnPropertyDescriptor;

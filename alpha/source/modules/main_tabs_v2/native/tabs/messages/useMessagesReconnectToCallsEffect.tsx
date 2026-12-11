@@ -1,16 +1,16 @@
-// Module ID: 18239
-// Function ID: 18240
+// Module ID: 18284
+// Function ID: 18285
 // Name: useMessagesReconnectToCallsEffect
-// Dependencies: [32, 19, 5779, 5053, 5393, 572, 2]
+// Dependencies: [32, 19, 5813, 5087, 5427, 572, 2]
 // Exports: default
 
-// Module 18239 (useMessagesReconnectToCallsEffect)
+// Module 18284 (useMessagesReconnectToCallsEffect)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5779 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import PrivateChannelSortStore from "PrivateChannelSortStore" /* 5393 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5813 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import PrivateChannelSortStore from "PrivateChannelSortStore" /* 5427 */;
 import size from "module_2" /* 2 */;
 
 let channel;

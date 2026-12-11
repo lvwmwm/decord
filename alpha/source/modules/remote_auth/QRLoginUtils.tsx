@@ -1,10 +1,10 @@
-// Module ID: 5980
-// Function ID: 5981
+// Module ID: 6014
+// Function ID: 6015
 // Name: QRLoginUtils
 // Dependencies: [1382, 2]
 // Exports: findRemoteAuthFingerprint
 
-// Module 5980 (QRLoginUtils)
+// Module 6014 (QRLoginUtils)
 import URLUtilsDefault from "URLUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 

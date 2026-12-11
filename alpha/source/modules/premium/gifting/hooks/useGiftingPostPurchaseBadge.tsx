@@ -1,13 +1,13 @@
-// Module ID: 13923
-// Function ID: 13924
+// Module ID: 13963
+// Function ID: 13964
 // Name: useGiftingPostPurchaseBadge
-// Dependencies: [19, 8854, 13893, 504, 8739, 13895, 8859, 1113, 2979, 2973, 10452, 2]
+// Dependencies: [19, 8890, 13933, 504, 8775, 13935, 8895, 1113, 2981, 2975, 10488, 2]
 // Exports: useGiftingPostPurchaseBadge
 
-// Module 13923 (useGiftingPostPurchaseBadge)
-import BadgeDirectoryStore2 from "BadgeDirectoryStore" /* 8854 */;
+// Module 13963 (useGiftingPostPurchaseBadge)
+import BadgeDirectoryStore2 from "BadgeDirectoryStore" /* 8890 */;
 import react_mod from "react" /* 19 */;
-import GiftingBadgeConstants from "GiftingBadgeConstants" /* 13893 */;
+import GiftingBadgeConstants from "GiftingBadgeConstants" /* 13933 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -98,7 +98,7 @@ export function useGiftingPostPurchaseBadge(badgeProgress) {
       return true === has_updates && badgeById.current_tier === tmp;
     }
   }, items3);
-  const tmpResult3 = tmp(13895);
+  const tmpResult3 = tmp(13935);
   const tmp16 = stateFromStores1 && tmpResult3.useIsBadgeUnreadStateEnabled({ location: "GiftingPostPurchaseModal", hasUnread: stateFromStores1 });
   let closure_1 = tmp16;
   const items4 = [tmp16];
@@ -201,7 +201,7 @@ export function useGiftingPostPurchaseBadge(badgeProgress) {
     let tmp23;
     if (null == tmp10) {
       const intl3 = tmp(1113).intl;
-      stringResult = intl3.string(memo(2979)["MM/fZo"]);
+      stringResult = intl3.string(memo(2981)["MM/fZo"]);
       tmp23 = memo;
     } else {
       let name;
@@ -211,7 +211,7 @@ export function useGiftingPostPurchaseBadge(badgeProgress) {
       if (null == name) {
         let intl2 = tmp(1113).intl;
         const tmp24 = memo;
-        stringResult = intl2.string(memo(2973)["0MB2C6"]);
+        stringResult = intl2.string(memo(2975)["0MB2C6"]);
         tmp23 = memo;
       } else {
         let intl = tmp(1113).intl;
@@ -219,11 +219,11 @@ export function useGiftingPostPurchaseBadge(badgeProgress) {
         let tmp21 = memo;
         if (tmp12) {
           let obj3 = { tierName: tmp9.name };
-          stringResult = formatToPlainString(tmp21(2979).IPIZLu, obj3);
+          stringResult = formatToPlainString(tmp21(2981).IPIZLu, obj3);
           tmp23 = tmp21;
         } else {
           const obj4 = { tierName: tmp9.name };
-          stringResult = formatToPlainString(tmp21(2973).bwyQt8, obj4);
+          stringResult = formatToPlainString(tmp21(2975).bwyQt8, obj4);
           tmp23 = tmp21;
         }
       }
@@ -237,15 +237,15 @@ export function useGiftingPostPurchaseBadge(badgeProgress) {
         const formatToPlainString2 = intl4.formatToPlainString;
         const obj6 = { count: tmp11, tierName: str };
         str = tmp10.name;
-        const prop = tmp23(2979)["qJsqv/"];
+        const prop = tmp23(2981)["qJsqv/"];
         if (str == null) {
           str = "";
         }
         formatToPlainString2Result = formatToPlainString2(prop, obj6);
       }
     }
-    const getGiftingBadgeProgressPercent = tmp(10452).getGiftingBadgeProgressPercent;
-    tmp(10452);
+    const getGiftingBadgeProgressPercent = tmp(10488).getGiftingBadgeProgressPercent;
+    tmp(10488);
     obj7 = { percent: getGiftingBadgeProgressPercent(sum, tmp9, tmp10), iconUrl: simple_icon_url1 };
     if (tmp9 == null) {
       tmp9 = tmp10;

@@ -1,14 +1,14 @@
-// Module ID: 11931
-// Function ID: 11932
+// Module ID: 11974
+// Function ID: 11975
 // Name: ThumbsDownIcon
-// Dependencies: [19, 21, 575, 5920, 11932, 2]
+// Dependencies: [19, 21, 575, 5954, 11975, 2]
 // Exports: ThumbsDownIcon
 
-// Module 11931 (ThumbsDownIcon)
+// Module 11974 (ThumbsDownIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5920 */;
-import AssetRegistry from "AssetRegistry" /* 11932 */;
+import BaseIconImage2 from "BaseIconImage" /* 5954 */;
+import AssetRegistry from "AssetRegistry" /* 11975 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

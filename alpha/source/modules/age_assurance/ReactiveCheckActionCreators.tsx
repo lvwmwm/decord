@@ -1,10 +1,10 @@
-// Module ID: 5866
-// Function ID: 5867
+// Module ID: 5900
+// Function ID: 5901
 // Name: ReactiveCheckActionCreators
 // Dependencies: [5, 1071, 1287, 572, 2]
 // Exports: fetchReactiveCheckResult, resetAgeVerification
 
-// Module 5866 (ReactiveCheckActionCreators)
+// Module 5900 (ReactiveCheckActionCreators)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

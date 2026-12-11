@@ -1,38 +1,38 @@
-// Module ID: 8978
-// Function ID: 8979
+// Module ID: 9014
+// Function ID: 9015
 // Name: QuickSwitcherStore
-// Dependencies: [6793, 6127, 1193, 502, 8262, 5053, 8235, 5134, 5116, 5075, 5136, 5396, 5107, 5236, 6063, 1071, 8979, 12, 8991, 6067, 1113, 8992, 1257, 8264, 510, 504, 572, 2]
+// Dependencies: [6827, 6161, 1193, 502, 8298, 5087, 8271, 5168, 5150, 5109, 5170, 5430, 5141, 5270, 6097, 1071, 9015, 12, 9027, 6101, 1113, 9028, 1257, 8300, 510, 504, 572, 2]
 
-// Module 8978 (QuickSwitcherStore)
+// Module 9014 (QuickSwitcherStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl8 from "intl" /* 1113 */;
-import GuildChannelStore2 from "GuildChannelStore" /* 5134 */;
-import DraftStore2 from "DraftStore" /* 8235 */;
-import SidebarActionTypes from "SidebarActionTypes" /* 8264 */;
-import _mod8979 from "module_8979" /* 8979 */;
-import createAutocompleterResultForChannelIdDefault from "createAutocompleterResultForChannelId" /* 8991 */;
-import ReadStateUtils from "ReadStateUtils" /* 8992 */;
-import GameAutocompleteStore from "GameAutocompleteStore" /* 6793 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6127 */;
+import GuildChannelStore2 from "GuildChannelStore" /* 5168 */;
+import DraftStore2 from "DraftStore" /* 8271 */;
+import SidebarActionTypes from "SidebarActionTypes" /* 8300 */;
+import _mod9015 from "module_9015" /* 9015 */;
+import createAutocompleterResultForChannelIdDefault from "createAutocompleterResultForChannelId" /* 9027 */;
+import ReadStateUtils from "ReadStateUtils" /* 9028 */;
+import GameAutocompleteStore from "GameAutocompleteStore" /* 6827 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6161 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8262 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import GuildMemberStore from "GuildMemberStore" /* 5116 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
-import ReadStateStore from "ReadStateStore" /* 5396 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5236 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6063 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8298 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import GuildMemberStore from "GuildMemberStore" /* 5150 */;
+import GuildStore from "GuildStore" /* 5109 */;
+import PermissionStore from "PermissionStore" /* 5170 */;
+import ReadStateStore from "ReadStateStore" /* 5430 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5270 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6097 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-const _modDef8979 = _mod8979;
+const _modDef9015 = _mod9015;
 const DraftStore = DraftStore2;
 const GuildChannelStore = GuildChannelStore2;
 let _null, importDefault, recentlyEditedDrafts, set;
@@ -53,9 +53,9 @@ function generateResultFromId(channelHistory) {
   if (null == tmp2) {
     return null;
   } else {
-    const tmp3 = queryMode === _mod8979.AutocompleterResultTypes.USER || queryMode === _mod8979.AutocompleterResultTypes.USER_GLOBAL;
+    const tmp3 = queryMode === _mod9015.AutocompleterResultTypes.USER || queryMode === _mod9015.AutocompleterResultTypes.USER_GLOBAL;
     if (tmp3) {
-      if (tmp2.type !== _mod8979.AutocompleterResultTypes.USER) {
+      if (tmp2.type !== _mod9015.AutocompleterResultTypes.USER) {
         return null;
       }
     } else if (null != queryMode) {
@@ -277,10 +277,10 @@ function generateInitialResults() {
               if (null != tmp14) {
                 let tmp2 = require;
                 let tmp = queryMode;
-                let tmp3 = queryMode === _mod8979.AutocompleterResultTypes.USER || tmp === tmp2(8979).AutocompleterResultTypes.USER_GLOBAL;
+                let tmp3 = queryMode === _mod9015.AutocompleterResultTypes.USER || tmp === tmp2(9015).AutocompleterResultTypes.USER_GLOBAL;
                 if (tmp3) {
                   tmp5 = tmp14;
-                  if (tmp14.type !== tmp2(8979).AutocompleterResultTypes.USER) {
+                  if (tmp14.type !== tmp2(9015).AutocompleterResultTypes.USER) {
                     tmp5 = null;
                   }
                 } else {
@@ -357,15 +357,15 @@ function handleQuickSwitcherShow(type) {
   let tmp122 = _null;
   if (_null == null) {
     const items1 = [, , , , , , , ];
-    const tmp12 = _modDef8979;
-    items1[0] = _mod8979.AutocompleterResultTypes.USER;
-    items1[1] = _mod8979.AutocompleterResultTypes.GROUP_DM;
-    items1[2] = _mod8979.AutocompleterResultTypes.TEXT_CHANNEL;
-    items1[3] = _mod8979.AutocompleterResultTypes.GUILD;
-    items1[4] = _mod8979.AutocompleterResultTypes.APPLICATION;
-    items1[5] = _mod8979.AutocompleterResultTypes.GAME_PROFILE;
-    items1[6] = _mod8979.AutocompleterResultTypes.LINK;
-    items1[7] = _mod8979.AutocompleterResultTypes.IN_APP_NAVIGATION;
+    const tmp12 = _modDef9015;
+    items1[0] = _mod9015.AutocompleterResultTypes.USER;
+    items1[1] = _mod9015.AutocompleterResultTypes.GROUP_DM;
+    items1[2] = _mod9015.AutocompleterResultTypes.TEXT_CHANNEL;
+    items1[3] = _mod9015.AutocompleterResultTypes.GUILD;
+    items1[4] = _mod9015.AutocompleterResultTypes.APPLICATION;
+    items1[5] = _mod9015.AutocompleterResultTypes.GAME_PROFILE;
+    items1[6] = _mod9015.AutocompleterResultTypes.LINK;
+    items1[7] = _mod9015.AutocompleterResultTypes.IN_APP_NAVIGATION;
     let num = 5;
     if (null != queryMode) {
       num = 100;
@@ -409,44 +409,44 @@ function handleUserSearchUpdate(arr, str) {
   if (!flag) {
     let formatToPlainStringResult;
     length = arr;
-    if (_mod8979.AutocompleterResultTypes.USER_GLOBAL !== queryMode) {
-      if (_mod8979.AutocompleterResultTypes.USER !== queryMode) {
+    if (_mod9015.AutocompleterResultTypes.USER_GLOBAL !== queryMode) {
+      if (_mod9015.AutocompleterResultTypes.USER !== queryMode) {
         let items;
-        if (_mod8979.AutocompleterResultTypes.TEXT_CHANNEL === queryMode) {
+        if (_mod9015.AutocompleterResultTypes.TEXT_CHANNEL === queryMode) {
           const unshift5 = arr.unshift;
-          const createHeaderResult5 = _mod8979.createHeaderResult;
+          const createHeaderResult5 = _mod9015.createHeaderResult;
           const intl5 = tmp9(1113).intl;
           unshift5(createHeaderResult5(intl5.string(intl8.t.W26k4V)));
           items = arr;
-        } else if (_mod8979.AutocompleterResultTypes.VOICE_CHANNEL === queryMode) {
+        } else if (_mod9015.AutocompleterResultTypes.VOICE_CHANNEL === queryMode) {
           const unshift4 = arr.unshift;
-          const createHeaderResult4 = _mod8979.createHeaderResult;
+          const createHeaderResult4 = _mod9015.createHeaderResult;
           const intl4 = tmp9(1113).intl;
           unshift4(createHeaderResult4(intl4.string(intl8.t.zUoI5C)));
           items = arr;
-        } else if (_mod8979.AutocompleterResultTypes.GUILD === queryMode) {
+        } else if (_mod9015.AutocompleterResultTypes.GUILD === queryMode) {
           const unshift3 = arr.unshift;
-          const createHeaderResult3 = _mod8979.createHeaderResult;
+          const createHeaderResult3 = _mod9015.createHeaderResult;
           const intl3 = tmp9(1113).intl;
           unshift3(createHeaderResult3(intl3.string(intl8.t.olADPs)));
           items = arr;
-        } else if (_mod8979.AutocompleterResultTypes.APPLICATION === queryMode) {
+        } else if (_mod9015.AutocompleterResultTypes.APPLICATION === queryMode) {
           const unshift2 = arr.unshift;
-          const createHeaderResult2 = _mod8979.createHeaderResult;
+          const createHeaderResult2 = _mod9015.createHeaderResult;
           const intl2 = tmp9(1113).intl;
           unshift2(createHeaderResult2(intl2.string(intl8.t.VwK1ld)));
           items = arr;
-        } else if (_mod8979.AutocompleterResultTypes.GAME_PROFILE === queryMode) {
+        } else if (_mod9015.AutocompleterResultTypes.GAME_PROFILE === queryMode) {
           const unshift = arr.unshift;
-          const createHeaderResult = _mod8979.createHeaderResult;
+          const createHeaderResult = _mod9015.createHeaderResult;
           const intl = tmp9(1113).intl;
           unshift(createHeaderResult(intl.string(intl8.t.gEp2SG)));
           items = arr;
         } else {
-          const found = arr.filter((type) => type.type === _mod8979.AutocompleterResultTypes.GAME_PROFILE);
+          const found = arr.filter((type) => type.type === _mod9015.AutocompleterResultTypes.GAME_PROFILE);
           const substr = found.slice(0, 3);
           items = [];
-          HermesBuiltin.arraySpread(items, substr, HermesBuiltin.arraySpread(items, arr.filter((type) => type.type !== _mod8979.AutocompleterResultTypes.GAME_PROFILE), 0));
+          HermesBuiltin.arraySpread(items, substr, HermesBuiltin.arraySpread(items, arr.filter((type) => type.type !== _mod9015.AutocompleterResultTypes.GAME_PROFILE), 0));
           arr = items;
         }
       }
@@ -454,23 +454,23 @@ function handleUserSearchUpdate(arr, str) {
         c29 = str;
         const _Math = Math;
         c30 = Math.max(str.length, c30);
-        const tmp9Result12 = _mod8979;
-        selectedIndex = tmp9Result12.findNextSelectedResult(tmp9(8979).FindResultDirections.DOWN, -1, arr);
+        const tmp9Result12 = _mod9015;
+        selectedIndex = tmp9Result12.findNextSelectedResult(tmp9(9015).FindResultDirections.DOWN, -1, arr);
       } else {
-        const tmp38 = null != tmp36 && tmp36.type === tmp9(8979).AutocompleterResultTypes.HEADER;
+        const tmp38 = null != tmp36 && tmp36.type === tmp9(9015).AutocompleterResultTypes.HEADER;
         if (tmp38) {
-          const tmp9Result13 = _mod8979;
-          selectedIndex = tmp9Result13.findNextSelectedResult(tmp9(8979).FindResultDirections.DOWN, selectedIndex, arr);
+          const tmp9Result13 = _mod9015;
+          selectedIndex = tmp9Result13.findNextSelectedResult(tmp9(9015).FindResultDirections.DOWN, selectedIndex, arr);
         }
       }
       quickSwitcherStoreClass.emitChange();
     }
     let guild = null;
-    if (queryMode !== _mod8979.AutocompleterResultTypes.USER_GLOBAL) {
+    if (queryMode !== _mod9015.AutocompleterResultTypes.USER_GLOBAL) {
       guild = GuildStore.getGuild(SelectedGuildStore.getGuildId());
     }
     const unshift6 = arr.unshift;
-    const createHeaderResult6 = _mod8979.createHeaderResult;
+    const createHeaderResult6 = _mod9015.createHeaderResult;
     if (null != guild) {
       const intl7 = tmp9(1113).intl;
       const obj = { name: guild.name };
@@ -623,20 +623,20 @@ let obj = {
         if (null == queryMode) {
           const items = [, , , , , , , ];
           const setResultTypes2 = _null.setResultTypes;
-          items[0] = _mod8979.AutocompleterResultTypes.USER;
-          items[1] = _mod8979.AutocompleterResultTypes.GROUP_DM;
-          items[2] = _mod8979.AutocompleterResultTypes.TEXT_CHANNEL;
-          items[3] = _mod8979.AutocompleterResultTypes.GUILD;
-          items[4] = _mod8979.AutocompleterResultTypes.APPLICATION;
-          items[5] = _mod8979.AutocompleterResultTypes.GAME_PROFILE;
-          items[6] = _mod8979.AutocompleterResultTypes.LINK;
-          items[7] = _mod8979.AutocompleterResultTypes.IN_APP_NAVIGATION;
+          items[0] = _mod9015.AutocompleterResultTypes.USER;
+          items[1] = _mod9015.AutocompleterResultTypes.GROUP_DM;
+          items[2] = _mod9015.AutocompleterResultTypes.TEXT_CHANNEL;
+          items[3] = _mod9015.AutocompleterResultTypes.GUILD;
+          items[4] = _mod9015.AutocompleterResultTypes.APPLICATION;
+          items[5] = _mod9015.AutocompleterResultTypes.GAME_PROFILE;
+          items[6] = _mod9015.AutocompleterResultTypes.LINK;
+          items[7] = _mod9015.AutocompleterResultTypes.IN_APP_NAVIGATION;
           setResultTypes2(items);
           tmp6 = require;
         } else {
-          const tmp2 = queryMode === _mod8979.AutocompleterResultTypes.USER || queryMode === _mod8979.AutocompleterResultTypes.USER_GLOBAL;
+          const tmp2 = queryMode === _mod9015.AutocompleterResultTypes.USER || queryMode === _mod9015.AutocompleterResultTypes.USER_GLOBAL;
           if (tmp2) {
-            const items1 = [_mod8979.AutocompleterResultTypes.USER];
+            const items1 = [_mod9015.AutocompleterResultTypes.USER];
             _null.setResultTypes(items1);
             tmp6 = tmp31;
           } else {
@@ -652,20 +652,20 @@ let obj = {
         }
         setLimit(num);
         const guildId = SelectedGuildStore.getGuildId();
-        if (queryMode === tmp6(8979).AutocompleterResultTypes.USER) {
+        if (queryMode === tmp6(9015).AutocompleterResultTypes.USER) {
           if (null != guildId) {
             const obj = { userFilters: obj2 };
             obj2 = { guild: guildId, friends: true };
             _null.setOptions(obj, true);
           }
         }
-        if (queryMode === tmp6(8979).AutocompleterResultTypes.VOICE_CHANNEL) {
+        if (queryMode === tmp6(9015).AutocompleterResultTypes.VOICE_CHANNEL) {
           _null.setOptions({ voiceChannelGuildFilter: null }, true);
         } else {
           _null.setOptions({ userFilters: null, voiceChannelGuildFilter: "isArray" }, true);
         }
       }
-      if (queryMode === _mod8979.AutocompleterResultTypes.USER) {
+      if (queryMode === _mod9015.AutocompleterResultTypes.USER) {
         let guildId1 = SelectedGuildStore.getGuildId();
         if (guildId1 == null) {
           guildId1 = null;
@@ -707,7 +707,7 @@ let obj = {
       if (sidebarState != null) {
         type = sidebarState.type;
       }
-      if (type === obj2(8264).SidebarType.VIEW_CHANNEL) {
+      if (type === obj2(8300).SidebarType.VIEW_CHANNEL) {
         if (sidebarState.channelId !== channelId) {
           if (null != ChannelSectionStore.getCurrentSidebarChannelId(channelId)) {
             if (null == ChannelSectionStore.getGuildSidebarState(tmp)) {

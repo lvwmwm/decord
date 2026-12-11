@@ -1,13 +1,13 @@
-// Module ID: 5852
-// Function ID: 5853
+// Module ID: 5886
+// Function ID: 5887
 // Name: RegionalFeatureConfigStore
-// Dependencies: [5853, 5857, 504, 572, 2]
+// Dependencies: [5887, 5891, 504, 572, 2]
 
-// Module 5852 (RegionalFeatureConfigStore)
+// Module 5886 (RegionalFeatureConfigStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import RegionalFeatureConfigModels from "RegionalFeatureConfigModels" /* 5857 */;
-import CountryCodeUtils from "CountryCodeUtils" /* 5853 */;
+import RegionalFeatureConfigModels from "RegionalFeatureConfigModels" /* 5891 */;
+import CountryCodeUtils from "CountryCodeUtils" /* 5887 */;
 import size from "module_2" /* 2 */;
 
 let c2;

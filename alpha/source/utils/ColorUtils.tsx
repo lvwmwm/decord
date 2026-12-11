@@ -1,14 +1,14 @@
-// Module ID: 5201
-// Function ID: 5202
+// Module ID: 5235
+// Function ID: 5236
 // Name: ColorUtils
-// Dependencies: [32, 671, 1113, 3, 5202, 2]
+// Dependencies: [32, 671, 1113, 3, 5236, 2]
 // Exports: findColorByHsv, getAccessibleForegroundColor, getColorLightnessAdjusted, getComplimentaryPaletteForColor, getSaturatedColorHex, hexOpacityToRgba, hexToColorName, hexToRgb, hexToRgbArray, hexToRgba, hexToRgbaString, hexWithOpacity, hslToString, interpolateColor, mixColors, rgbToHex, rgbToHsl, rgbaToHex
 
-// Module 5201 (ColorUtils)
+// Module 5235 (ColorUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef671 from "module_671" /* 671 */;
 import intl2 from "intl" /* 1113 */;
-import utils_ColorDefault from "utils/Color" /* 5202 */;
+import utils_ColorDefault from "utils/Color" /* 5236 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

@@ -1,20 +1,20 @@
-// Module ID: 11127
-// Function ID: 11128
+// Module ID: 11165
+// Function ID: 11166
 // Name: EmojiPickerCategoriesUnicodeShortcutItem
-// Dependencies: [32, 19, 17, 1071, 21, 5204, 1659, 9901, 1712, 6826, 1113, 11112, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5238, 1659, 9936, 1712, 6860, 1113, 11150, 2]
 // Exports: default
 
-// Module 11127 (EmojiPickerCategoriesUnicodeShortcutItem)
+// Module 11165 (EmojiPickerCategoriesUnicodeShortcutItem)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 9901 */;
+import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 9936 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size_mod from "module_2" /* 2 */;
 
 let end, num, tmp, tmp2, tmp5;
@@ -111,7 +111,7 @@ export default function EmojiPickerCategoriesUnicodeShortcutItem(category) {
   let tmp19 = null;
   const tmp17 = closure_8();
   if (first) {
-    const PressableOpacity = tmp4(6826).PressableOpacity;
+    const PressableOpacity = tmp4(6860).PressableOpacity;
     const intl = tmp4(1113).intl;
     const items5 = [, ];
     ({ itemInner: arr6[0], fadedItemOpacity: arr6[1] } = tmp17);

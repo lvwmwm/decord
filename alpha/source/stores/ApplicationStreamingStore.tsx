@@ -1,30 +1,30 @@
-// Module ID: 5785
-// Function ID: 5786
+// Module ID: 5819
+// Function ID: 5820
 // Name: ApplicationStreamingStore
-// Dependencies: [5407, 2145, 502, 5053, 5075, 2137, 5136, 5413, 5107, 5409, 1071, 5782, 1088, 5786, 5787, 5210, 5788, 5789, 2125, 5810, 504, 5898, 572, 2]
+// Dependencies: [5441, 2145, 502, 5087, 5109, 2137, 5170, 5447, 5141, 5443, 1071, 5816, 1088, 5820, 5821, 5244, 5822, 5823, 2125, 5844, 504, 5932, 572, 2]
 
-// Module 5785 (ApplicationStreamingStore)
+// Module 5819 (ApplicationStreamingStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5210 */;
-import Constants2 from "Constants" /* 5782 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5786 */;
-import _slicedToArrayDefault from "_slicedToArray" /* 5787 */;
-import getTitleFromPickedStreamContentDefault from "getTitleFromPickedStreamContent" /* 5788 */;
-import StreamPermissionUtils from "StreamPermissionUtils" /* 5810 */;
-import canSpectateDefault from "canSpectate" /* 5898 */;
-import GameConsoleStore from "GameConsoleStore" /* 5407 */;
+import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5244 */;
+import Constants2 from "Constants" /* 5816 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5820 */;
+import _slicedToArrayDefault from "_slicedToArray" /* 5821 */;
+import getTitleFromPickedStreamContentDefault from "getTitleFromPickedStreamContent" /* 5822 */;
+import StreamPermissionUtils from "StreamPermissionUtils" /* 5844 */;
+import canSpectateDefault from "canSpectate" /* 5932 */;
+import GameConsoleStore from "GameConsoleStore" /* 5441 */;
 import RunningGameStore from "RunningGameStore" /* 2145 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import GuildStore from "GuildStore" /* 5075 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import GuildStore from "GuildStore" /* 5109 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5413 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
-import VoiceStateStore from "VoiceStateStore" /* 5409 */;
+import PermissionStore from "PermissionStore" /* 5170 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5447 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
+import VoiceStateStore from "VoiceStateStore" /* 5443 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -718,7 +718,7 @@ let obj = {
     let streamType;
     ({ streamType, guildId, channelId, pid, sourceId } = arg0);
     ({ sourceName, sourceIcon, previewDisabled } = arg0);
-    const obj = sourceId(5786);
+    const obj = sourceId(5820);
     const obj2 = { streamType, guildId, channelId, ownerId: AuthenticationStore.getId() };
     const encodeStreamKeyResult = obj.encodeStreamKey(obj2);
     let startsWithResult;
@@ -825,7 +825,7 @@ let obj = {
       } else if (reason === constants3.SAFETY_GUILD_RATE_LIMITED) {
         const obj = StreamKeyUtils;
         guildId = obj.decodeStreamKey(streamKey).guildId;
-        const promise = asyncRequire(5789, dependencyMap.paths);
+        const promise = asyncRequire(5823, dependencyMap.paths);
         promise.then((result) => {
           result.default(guildId);
         });

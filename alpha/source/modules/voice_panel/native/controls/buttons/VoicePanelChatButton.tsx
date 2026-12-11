@@ -1,18 +1,18 @@
-// Module ID: 20099
-// Function ID: 20100
+// Module ID: 20147
+// Function ID: 20148
 // Name: VoicePanelChatButton
-// Dependencies: [19, 21, 5204, 575, 11620, 20096, 20020, 18688, 20097, 1113, 20100, 6671, 6756, 2]
+// Dependencies: [19, 21, 5238, 575, 11658, 20144, 20067, 18733, 20145, 1113, 20148, 6705, 6790, 2]
 // Exports: default
 
-// Module 20099 (VoicePanelChatButton)
+// Module 20147 (VoicePanelChatButton)
 import nativeDefault from "native" /* 575 */;
-import NativeViewDefault from "NativeView" /* 6671 */;
-import ChatIcon from "ChatIcon" /* 6756 */;
-import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 18688 */;
-import CircleWithCutoutDefault from "CircleWithCutout" /* 20100 */;
+import NativeViewDefault from "NativeView" /* 6705 */;
+import ChatIcon from "ChatIcon" /* 6790 */;
+import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 18733 */;
+import CircleWithCutoutDefault from "CircleWithCutout" /* 20148 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;

@@ -1,10 +1,10 @@
-// Module ID: 19653
-// Function ID: 19654
+// Module ID: 19700
+// Function ID: 19701
 // Name: UserProfileYourFriendsCard
-// Dependencies: [32, 19, 17, 8585, 5146, 1389, 1071, 21, 1188, 5204, 504, 15785, 10560, 12, 1257, 6817, 5725, 1113, 2]
+// Dependencies: [32, 19, 17, 8621, 5180, 1389, 1071, 21, 1188, 5238, 504, 15827, 10596, 12, 1257, 6851, 5759, 1113, 2]
 // Exports: default
 
-// Module 19653 (UserProfileYourFriendsCard)
+// Module 19700 (UserProfileYourFriendsCard)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -13,10 +13,10 @@ import native from "native" /* 1188 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8585 */;
-import RelationshipStore from "RelationshipStore" /* 5146 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8621 */;
+import RelationshipStore from "RelationshipStore" /* 5180 */;
 import UserStore from "UserStore" /* 1389 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

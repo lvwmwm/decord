@@ -1,10 +1,10 @@
-// Module ID: 19976
-// Function ID: 19977
+// Module ID: 20023
+// Function ID: 20024
 // Name: GuildScheduledEventsNoticesActionCreators
 // Dependencies: [572, 2]
 // Exports: dismissEventBanner, hideLiveChannelNotice, hideUpcomingEventNotice, markUpcomingEventNoticeAsSeen
 
-// Module 19976 (GuildScheduledEventsNoticesActionCreators)
+// Module 20023 (GuildScheduledEventsNoticesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

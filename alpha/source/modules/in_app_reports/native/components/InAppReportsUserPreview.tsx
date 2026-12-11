@@ -1,19 +1,19 @@
-// Module ID: 14904
-// Function ID: 14905
+// Module ID: 14947
+// Function ID: 14948
 // Name: InAppReportsUserPreview
-// Dependencies: [19, 17, 21, 5204, 575, 5201, 5725, 1113, 1188, 2]
+// Dependencies: [19, 17, 21, 5238, 575, 5235, 5759, 1113, 1188, 2]
 // Exports: default
 
-// Module 14904 (InAppReportsUserPreview)
+// Module 14947 (InAppReportsUserPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import ColorUtils from "ColorUtils" /* 5201 */;
-import Text_Text from "Text/Text" /* 5725 */;
+import ColorUtils from "ColorUtils" /* 5235 */;
+import Text_Text from "Text/Text" /* 5759 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -54,7 +54,7 @@ export default function UserPreview(user) {
   const obj6 = { style: tmp.userProfileInfo, children: items3 };
   if (tmp7Result) {
     const obj7 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: user.globalName };
-    tmp7Result = tmp7(tmp2(5725).Text, obj7);
+    tmp7Result = tmp7(tmp2(5759).Text, obj7);
   }
   items3 = [tmp7Result, ];
   const obj8 = { color: "text-default", variant: "body-sm/normal", children: user.username };

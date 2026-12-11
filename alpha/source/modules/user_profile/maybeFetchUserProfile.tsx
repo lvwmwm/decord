@@ -1,27 +1,42 @@
-// Module ID: 8754
-// Function ID: 8755
+// Module ID: 8790
+// Function ID: 8791
 // Name: maybeFetchUserProfile
-// Dependencies: [5053, 5116, 7808, 8304, 8650, 7651, 7818, 8755, 5323, 2]
-// Exports: default
+// Dependencies: [5, 5087, 5150, 7842, 8340, 8686, 7685, 7852, 8791, 5357, 2]
+// Exports: default, hasRecentProfileFetchFailure
 
-// Module 8754 (maybeFetchUserProfile)
-import ConnectionsUtils from "ConnectionsUtils" /* 7651 */;
-import UserActionCreators from "UserActionCreators" /* 7818 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8304 */;
-import useAvatarColor from "useAvatarColor" /* 8650 */;
-import preloadUserBannerImageDefault from "preloadUserBannerImage" /* 8755 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import GuildMemberStore from "GuildMemberStore" /* 5116 */;
-import UserProfileStore from "UserProfileStore" /* 7808 */;
+// Module 8790 (maybeFetchUserProfile)
+import ConnectionsUtils from "ConnectionsUtils" /* 7685 */;
+import UserActionCreators from "UserActionCreators" /* 7852 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8340 */;
+import useAvatarColor from "useAvatarColor" /* 8686 */;
+import preloadUserBannerImageDefault from "preloadUserBannerImage" /* 8791 */;
+import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import GuildMemberStore from "GuildMemberStore" /* 5150 */;
+import UserProfileStore from "UserProfileStore" /* 7842 */;
 import size from "module_2" /* 2 */;
 
+let obj = function _waitForProfileFetch() {
+  obj = _asyncToGenerator(async (value) => {
+    let c2 = 0;
+    let c1 = 0;
+    return (async (arg0) => {
+      await value;
+      return true;
+    })();
+  });
+  return obj(...arguments);
+};
 let result = size.fileFinishedImporting("modules/user_profile/maybeFetchUserProfile.tsx");
 
 export default function maybeFetchUserProfile(id, guildIconURL) {
-  let tmp34;
+  let tmp36;
   let type;
   let withMutualGuilds;
-  let obj = arg2;
+  function waitForProfileFetch() {
+    return obj(...arguments);
+  }
+  obj = arg2;
   if (arg2 === undefined) {
     obj = {};
   }
@@ -43,12 +58,10 @@ export default function maybeFetchUserProfile(id, guildIconURL) {
   }
   const guildId = obj.guildId;
   if ("" === id) {
-    return Promise.resolve();
+    return Promise.resolve(false);
   } else if (UserProfileStore.isFetchingProfile(id, guildId)) {
-    return Promise.resolve();
+    return Promise.resolve(false);
   } else {
-    let profileEffect;
-    let profileFrame;
     const userProfile = obj9.getUserProfile(id);
     const guildMemberProfile = obj9.getGuildMemberProfile(id, guildId);
     let tmp7 = userProfile;
@@ -72,12 +85,8 @@ export default function maybeFetchUserProfile(id, guildIconURL) {
         status = fetchError.status;
       }
     }
-    let tmp12 = diff >= 60000;
-    if (404 === status) {
-      if (!tmp12) {
-        return Promise.resolve();
-      }
-    } else {
+    let tmp12 = 404 === status;
+    if (!tmp12) {
       let status1;
       if (tmp7 != null) {
         const fetchError2 = tmp7.fetchError;
@@ -85,83 +94,136 @@ export default function maybeFetchUserProfile(id, guildIconURL) {
           status1 = fetchError2.status;
         }
       }
+      tmp12 = 429 === status1;
     }
-    const mutualGuilds = obj9.getMutualGuilds(id);
-    const mutualFriends = obj9.getMutualFriends(id);
-    const tmp17 = null == guildId ? null == userProfile : null == guildMemberProfile;
-    let tmp18 = !tmp17;
-    if (tmp18) {
-      if (!tmp12) {
-        tmp12 = null == mutualGuilds && withMutualGuilds;
+    if (tmp12) {
+      const _Date2 = Date;
+      let num4;
+      const timestamp1 = Date.now();
+      if (tmp7 != null) {
+        num4 = tmp7.fetchEndedAt;
       }
-      if (!tmp12) {
-        tmp12 = null == mutualFriends && flag2;
+      if (num4 == null) {
+        num4 = 0;
       }
-      if (!tmp12) {
-        tmp12 = null == tmp16 && flag;
-      }
-      tmp18 = tmp12;
+      tmp12 = timestamp1 - num4 < 60000;
     }
-    if (!tmp17) {
+    if (tmp12) {
+      return Promise.resolve(false);
+    } else {
+      let profileEffect;
+      let profileFrame;
+      const mutualGuilds = obj9.getMutualGuilds(id);
+      const mutualFriends = obj9.getMutualFriends(id);
+      const tmp18 = null == guildId ? null == userProfile : null == guildMemberProfile;
+      let tmp19 = !tmp18;
+      if (tmp19) {
+        let tmp20 = diff >= 60000;
+        if (!tmp20) {
+          tmp20 = null == mutualGuilds && withMutualGuilds;
+        }
+        if (!tmp20) {
+          tmp20 = null == mutualFriends && flag2;
+        }
+        if (!tmp20) {
+          tmp20 = null == tmp17 && flag;
+        }
+        tmp19 = tmp20;
+      }
       if (!tmp18) {
-        return Promise.resolve();
+        if (!tmp19) {
+          return Promise.resolve(false);
+        }
       }
-    }
-    if (null != guildId) {
-      let profileEffect1;
-      if (guildMemberProfile != null) {
-        profileEffect1 = guildMemberProfile.profileEffect;
+      if (null != guildId) {
+        let profileEffect1;
+        if (guildMemberProfile != null) {
+          profileEffect1 = guildMemberProfile.profileEffect;
+        }
+        profileEffect = profileEffect1;
+      } else if (userProfile != null) {
+        profileEffect = userProfile.profileEffect;
       }
-      profileEffect = profileEffect1;
-    } else if (userProfile != null) {
-      profileEffect = userProfile.profileEffect;
-    }
-    if (null != profileEffect) {
-      const obj2 = CollectiblesActionCreators;
-      const result = obj2.maybeFetchCollectiblesProduct(profileEffect.skuId);
-    }
-    if (null != guildId) {
-      let profileFrame1;
-      if (guildMemberProfile != null) {
-        profileFrame1 = guildMemberProfile.profileFrame;
+      if (null != profileEffect) {
+        const obj2 = CollectiblesActionCreators;
+        const result = obj2.maybeFetchCollectiblesProduct(profileEffect.skuId);
       }
-      profileFrame = profileFrame1;
-    } else if (userProfile != null) {
-      profileFrame = userProfile.profileFrame;
-    }
-    if (null != profileFrame) {
-      const obj3 = CollectiblesActionCreators;
-      const result1 = obj3.maybeFetchCollectiblesProduct(profileFrame.skuId);
-    }
-    if (null != guildIconURL) {
-      const obj4 = useAvatarColor;
-      obj4.maybeFetchColors(guildIconURL);
-    }
-    const obj5 = { type, withMutualGuilds, withMutualFriends: flag2, withMutualFriendsCount: flag, guildId, joinRequestId: tmp2, abortSignal: tmp3, connectionsRoleId: tmp34 };
-    tmp34 = undefined;
-    if (null != guildId) {
-      const obj6 = { guildMember: GuildMemberStore.getMember(guildId, id), channel: ChannelStore.getChannel(tmp) };
-      const getVisibleConnectionsRole = ConnectionsUtils.getVisibleConnectionsRole;
-      ConnectionsUtils;
-      const visibleConnectionsRole = getVisibleConnectionsRole(obj6);
-      id = undefined;
-      if (visibleConnectionsRole != null) {
-        id = visibleConnectionsRole.id;
+      if (null != guildId) {
+        let profileFrame1;
+        if (guildMemberProfile != null) {
+          profileFrame1 = guildMemberProfile.profileFrame;
+        }
+        profileFrame = profileFrame1;
+      } else if (userProfile != null) {
+        profileFrame = userProfile.profileFrame;
       }
-      tmp34 = id;
-    }
-    const obj7 = UserActionCreators;
-    const profile = obj7.fetchProfile(id, obj5, preloadUserBannerImageDefault);
-    let resolved = profile;
-    const tmp42 = require;
-    if (tmp18) {
-      resolved = profile;
-      if (!flag3) {
-        const tmp42Result = tmp42(5323);
-        tmp42Result.ignoreErrors(profile);
-        resolved = Promise.resolve();
+      if (null != profileFrame) {
+        const obj3 = CollectiblesActionCreators;
+        const result1 = obj3.maybeFetchCollectiblesProduct(profileFrame.skuId);
       }
+      if (null != guildIconURL) {
+        const obj4 = useAvatarColor;
+        obj4.maybeFetchColors(guildIconURL);
+      }
+      const obj5 = { type, withMutualGuilds, withMutualFriends: flag2, withMutualFriendsCount: flag, guildId, joinRequestId: tmp2, abortSignal: tmp3, connectionsRoleId: tmp36 };
+      tmp36 = undefined;
+      if (null != guildId) {
+        const obj6 = { guildMember: GuildMemberStore.getMember(guildId, id), channel: ChannelStore.getChannel(tmp) };
+        const getVisibleConnectionsRole = ConnectionsUtils.getVisibleConnectionsRole;
+        ConnectionsUtils;
+        const visibleConnectionsRole = getVisibleConnectionsRole(obj6);
+        id = undefined;
+        if (visibleConnectionsRole != null) {
+          id = visibleConnectionsRole.id;
+        }
+        tmp36 = id;
+      }
+      const obj7 = UserActionCreators;
+      const profile = obj7.fetchProfile(id, obj5, preloadUserBannerImageDefault);
+      const tmp44 = require;
+      if (tmp19) {
+        let resolved;
+        if (!flag3) {
+          const tmp44Result = tmp44(5357);
+          tmp44Result.ignoreErrors(profile);
+          resolved = Promise.resolve(true);
+        }
+        return resolved;
+      }
+      resolved = waitForProfileFetch(profile);
     }
-    return resolved;
   }
 };
+export function hasRecentProfileFetchFailure(userProfile) {
+  let status;
+  if (userProfile != null) {
+    const fetchError = userProfile.fetchError;
+    if (fetchError != null) {
+      status = fetchError.status;
+    }
+  }
+  let tmp2 = 404 === status;
+  if (!tmp2) {
+    let status1;
+    if (userProfile != null) {
+      const fetchError2 = userProfile.fetchError;
+      if (fetchError2 != null) {
+        status1 = fetchError2.status;
+      }
+    }
+    tmp2 = 429 === status1;
+  }
+  if (tmp2) {
+    const _Date = Date;
+    let num2;
+    const timestamp = Date.now();
+    if (userProfile != null) {
+      num2 = userProfile.fetchEndedAt;
+    }
+    if (num2 == null) {
+      num2 = 0;
+    }
+    tmp2 = timestamp - num2 < 60000;
+  }
+  return tmp2;
+}

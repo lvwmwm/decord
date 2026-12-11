@@ -1,23 +1,23 @@
-// Module ID: 13922
-// Function ID: 13923
+// Module ID: 13962
+// Function ID: 13963
 // Name: GiftingPostPurchaseBadgeSection
-// Dependencies: [32, 19, 17, 8854, 21, 5204, 575, 13923, 1113, 2973, 10453, 5725, 2979, 13916, 5739, 8602, 2]
+// Dependencies: [32, 19, 17, 8890, 21, 5238, 575, 13963, 1113, 2975, 10489, 5759, 2981, 13956, 5773, 8638, 2]
 // Exports: default
 
-// Module 13922 (GiftingPostPurchaseBadgeSection)
+// Module 13962 (GiftingPostPurchaseBadgeSection)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import _modDef2973 from "module_2973" /* 2973 */;
-import _modDef2979 from "module_2979" /* 2979 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8602 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8854 */;
-import GiftingPostPurchaseSection from "GiftingPostPurchaseSection" /* 13916 */;
-import useGiftingPostPurchaseBadge from "useGiftingPostPurchaseBadge" /* 13923 */;
+import _modDef2975 from "module_2975" /* 2975 */;
+import _modDef2981 from "module_2981" /* 2981 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8638 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8890 */;
+import GiftingPostPurchaseSection from "GiftingPostPurchaseSection" /* 13956 */;
+import useGiftingPostPurchaseBadge from "useGiftingPostPurchaseBadge" /* 13963 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size_mod from "module_2" /* 2 */;
 
 const GiftingPostPurchaseSectionDefault = GiftingPostPurchaseSection;
@@ -36,7 +36,7 @@ let obj7;
 let obj9;
 let size;
 let tmp4;
-const GiftingBadgeIconDefault = tmp4(10453);
+const GiftingBadgeIconDefault = tmp4(10489);
 function TierConnector(arg0) {
   let fill;
   let isHidden;
@@ -83,7 +83,7 @@ function GiftingBadgeTier(tier) {
   const intl = intl2.intl;
   const formatToPlainString = intl.formatToPlainString;
   const obj = { count: closure_7(tier2) };
-  const QsbVMM = _modDef2973.QsbVMM;
+  const QsbVMM = _modDef2975.QsbVMM;
   const formatToPlainStringResult = formatToPlainString(QsbVMM, obj);
   const obj2 = { style: items, accessible: true, accessibilityLabel: "" + a11yLabel + ", " + formatToPlainStringResult, children: items3 };
   items = [tmp.tier, { width }];
@@ -109,14 +109,14 @@ function GiftingBadgeTier(tier) {
   items1[2] = metroImportAll(tmp9, { fill: outgoingFill, isHidden: isLast, isIncoming: false });
   items3 = [React4(metroRequire, obj3), , ];
   let str = "text-default";
-  const Text = tmp2(5725).Text;
+  const Text = tmp2(5759).Text;
   if (state === LOCKED) {
     str = "text-muted";
   }
   const obj6 = { variant: "body-xs/semibold", color: str, style: tmp.tierLabel, lineClamp: 1, children: tier2.name };
   items3[1] = metroImportAll(Text, obj6);
   let str2 = "text-subtle";
-  const Text2 = tmp2(5725).Text;
+  const Text2 = tmp2(5759).Text;
   if (state === LOCKED) {
     str2 = "text-muted";
   }
@@ -177,7 +177,7 @@ function GiftingBadgeTierTrack(tiers) {
     scrollEnabled: first > 0 && result > first,
     showsHorizontalScrollIndicator: false,
     contentContainerStyle: tmp.tiers,
-    accessibilityLabel: intl.string(first(2979)["6iMo+4"]),
+    accessibilityLabel: intl.string(first(2981)["6iMo+4"]),
     onLayout: callback,
     children: tiers.map((tier) => {
       const obj = { tier, width: num };
@@ -193,7 +193,7 @@ let react = react_mod;
 let closure_7 = BadgeDirectoryStore.getSingleRequirementThreshold;
 ({ jsx: metroImportAll, jsxs: c9 } = Fragment);
 let createStyles = createStyles_mod;
-let obj = { tiers: obj2, tier: { alignItems: "center" }, tierTrack: obj3, connector: obj4, connectorIncoming: obj5, connectorOutgoing: obj6, connectorSpacer: { flex: 1 }, connectorFill: obj7, tierFrame: size, tierFrameCurrent: { borderWidth: 2, borderColor: nativeDefault.colors.BORDER_FOCUS }, tierFrameLocked: obj9, tierIconLocked: { opacity: 0.3 }, tierLabel: { textAlign: "center" }, footer: { padding: nativeDefault.space.PX_12 } };
+let obj = { tiers: obj2, tier: { alignItems: "center" }, tierTrack: obj3, connector: obj4, connectorIncoming: obj5, connectorOutgoing: obj6, connectorSpacer: { flex: 1 }, connectorFill: obj7, tierFrame: size, tierFrameCurrent: { borderWidth: 2, borderColor: nativeDefault.colors.BACKGROUND_BRAND }, tierFrameLocked: obj9, tierIconLocked: { opacity: 0.3 }, tierLabel: { textAlign: "center" }, footer: { padding: nativeDefault.space.PX_12 } };
 obj2 = { flexGrow: 1, paddingVertical: nativeDefault.space.PX_12 };
 createStyles = createStyles.createStyles;
 obj3 = { flexDirection: "row", alignItems: "center", alignSelf: "stretch", gap: nativeDefault.space.PX_4, marginBottom: nativeDefault.space.PX_4 };
@@ -202,7 +202,7 @@ obj5 = { borderTopRightRadius: nativeDefault.radii.round, borderBottomRightRadiu
 obj6 = { borderTopLeftRadius: nativeDefault.radii.round, borderBottomLeftRadius: nativeDefault.radii.round };
 obj7 = { height: "100%", backgroundColor: nativeDefault.colors.BACKGROUND_BRAND };
 size = { width: 60, height: 60, alignItems: "center", justifyContent: "center", borderRadius: nativeDefault.radii.round, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_NORMAL };
-({ borderWidth: 2, borderColor: nativeDefault.colors.BORDER_FOCUS });
+({ borderWidth: 2, borderColor: nativeDefault.colors.BACKGROUND_BRAND });
 obj9 = { backgroundColor: "transparent", borderWidth: 1.5, borderStyle: "dashed", borderColor: nativeDefault.colors.BORDER_STRONG };
 ({ padding: nativeDefault.space.PX_12 });
 let closure_10 = createStyles(obj);
@@ -233,8 +233,8 @@ export default function GiftingPostPurchaseBadgeSection(isExpanded) {
     const tmp6 = React4;
     if (tmp9Result) {
       const obj5 = { style: tmp.footer, children: metroImportAll(Button, obj9) };
-      obj9 = { variant: "primary", size: "sm", grow: true, icon: AssetRegistryDefault, text: intl.string(_modDef2979.pDCIPB), onPress: onSendGift };
-      Button = tmp2(5739).Button;
+      obj9 = { variant: "primary", size: "sm", grow: true, icon: AssetRegistryDefault, text: intl.string(_modDef2981.pDCIPB), onPress: onSendGift };
+      Button = tmp2(5773).Button;
       intl = tmp2(1113).intl;
       tmp9Result = tmp9(metroRequire, obj5);
     }

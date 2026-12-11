@@ -1,21 +1,21 @@
-// Module ID: 10023
-// Function ID: 10024
+// Module ID: 10058
+// Function ID: 10059
 // Name: usePremiumFeatureUpsellGetNitro
-// Dependencies: [32, 19, 2185, 6020, 1391, 1071, 7627, 5987, 5956, 8577, 5915, 1113, 5790, 2]
+// Dependencies: [32, 19, 2185, 6054, 1391, 1071, 7661, 6021, 5990, 8613, 5949, 1113, 5824, 2]
 // Exports: default
 
-// Module 10023 (usePremiumFeatureUpsellGetNitro)
+// Module 10058 (usePremiumFeatureUpsellGetNitro)
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import ChatInputUtils from "ChatInputUtils" /* 5790 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5956 */;
-import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 5987 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7627 */;
-import UserOfferActionCreators from "UserOfferActionCreators" /* 8577 */;
+import ChatInputUtils from "ChatInputUtils" /* 5824 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5990 */;
+import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6021 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7661 */;
+import UserOfferActionCreators from "UserOfferActionCreators" /* 8613 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import SubscriptionStore from "SubscriptionStore" /* 2185 */;
-import UserOfferStore from "UserOfferStore" /* 6020 */;
+import UserOfferStore from "UserOfferStore" /* 6054 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;

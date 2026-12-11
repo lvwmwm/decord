@@ -1,16 +1,16 @@
-// Module ID: 19331
-// Function ID: 19332
+// Module ID: 19378
+// Function ID: 19379
 // Name: ConjurePublishScheduleProposalCard
-// Dependencies: [19, 21, 19332, 19017, 5724, 5725, 1113, 4345, 5739, 2]
+// Dependencies: [19, 21, 19379, 19063, 5758, 5759, 1113, 4379, 5773, 2]
 // Exports: default
 
-// Module 19331 (ConjurePublishScheduleProposalCard)
+// Module 19378 (ConjurePublishScheduleProposalCard)
 import intl5 from "intl" /* 1113 */;
-import _modDef4345 from "module_4345" /* 4345 */;
-import Stack_Stack from "Stack/Stack" /* 5724 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 19017 */;
-import useConjurePublishScheduleProposalDefault from "useConjurePublishScheduleProposal" /* 19332 */;
+import _modDef4379 from "module_4379" /* 4379 */;
+import Stack_Stack from "Stack/Stack" /* 5758 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 19063 */;
+import useConjurePublishScheduleProposalDefault from "useConjurePublishScheduleProposal" /* 19379 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -32,7 +32,7 @@ export default function ConjurePublishScheduleProposalCard(arg0) {
   const tmp3 = useConjurePublishScheduleProposalDefault(projectId, proposal, current);
   const tmp5 = ConjureNativeCardSurfaceDefault;
   const Stack = Stack_Stack.Stack;
-  const obj = { variant: "body-sm/semibold", color: "text-muted", children: intl.string(_modDef4345.ZtfX9V) };
+  const obj = { variant: "body-sm/semibold", color: "text-muted", children: intl.string(_modDef4379.ZtfX9V) };
   const Text = Text_Text.Text;
   intl = intl5.intl;
   const items = [_false(Text, obj), , ];
@@ -43,17 +43,17 @@ export default function ConjurePublishScheduleProposalCard(arg0) {
   let tmp4Result = null;
   if (null != tmp3.firstPublish) {
     const obj3 = { variant: "body-sm/normal", color: "text-muted", children: tmp3.firstPublish };
-    tmp4Result = tmp4(tmp7(5725).Text, obj3);
+    tmp4Result = tmp4(tmp7(5759).Text, obj3);
   }
   items1[1] = tmp4Result;
-  const obj4 = { variant: "body-sm/normal", color: "text-muted", children: intl2.string(_modDef4345.cxNHma) };
-  const Text2 = tmp7(5725).Text;
+  const obj4 = { variant: "body-sm/normal", color: "text-muted", children: intl2.string(_modDef4379.cxNHma) };
+  const Text2 = tmp7(5759).Text;
   intl2 = tmp7(1113).intl;
   items1[2] = _false(Text2, obj4);
   let tmp4Result4 = null;
   if ("on" === tmp3.status) {
-    const obj5 = { variant: "body-sm/normal", color: "text-default", accessibilityRole: "alert", children: intl3.string(_modDef4345.k4IRsm) };
-    const Text3 = tmp7(5725).Text;
+    const obj5 = { variant: "body-sm/normal", color: "text-default", accessibilityRole: "alert", children: intl3.string(_modDef4379.k4IRsm) };
+    const Text3 = tmp7(5759).Text;
     intl3 = tmp7(1113).intl;
     tmp4Result4 = tmp4(Text3, obj5);
   }
@@ -61,14 +61,14 @@ export default function ConjurePublishScheduleProposalCard(arg0) {
   let tmp4Result5 = null;
   if ("error" === tmp3.status) {
     const obj6 = { variant: "body-sm/normal", color: "text-feedback-critical", accessibilityRole: "alert", children: tmp3.error };
-    tmp4Result5 = tmp4(tmp7(5725).Text, obj6);
+    tmp4Result5 = tmp4(tmp7(5759).Text, obj6);
   }
   items1[4] = tmp4Result5;
   items[1] = React3(Stack2, { direction: "vertical", spacing: 4, children: items1 });
   let tmp4Result6 = null;
   if (null != tmp3.onTurnOn) {
-    const obj7 = { text: intl4.string(_modDef4345.EuhBSG), variant: "secondary", loading: "sending" === tmp3.status, disabled: "sending" === tmp3.status, onPress: tmp3.onTurnOn };
-    const Button = tmp7(5739).Button;
+    const obj7 = { text: intl4.string(_modDef4379.EuhBSG), variant: "secondary", loading: "sending" === tmp3.status, disabled: "sending" === tmp3.status, onPress: tmp3.onTurnOn };
+    const Button = tmp7(5773).Button;
     intl4 = tmp7(1113).intl;
     tmp4Result6 = tmp4(Button, obj7);
   }

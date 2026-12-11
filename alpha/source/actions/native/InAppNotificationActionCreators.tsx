@@ -1,9 +1,9 @@
-// Module ID: 10876
-// Function ID: 10877
+// Module ID: 10913
+// Function ID: 10914
 // Name: InAppNotificationActionCreators
 // Dependencies: [572, 2]
 
-// Module 10876 (InAppNotificationActionCreators)
+// Module 10913 (InAppNotificationActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

@@ -1,9 +1,9 @@
-// Module ID: 7622
-// Function ID: 7623
+// Module ID: 7656
+// Function ID: 7657
 // Name: LayerContext
 // Dependencies: [19, 2]
 
-// Module 7622 (LayerContext)
+// Module 7656 (LayerContext)
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

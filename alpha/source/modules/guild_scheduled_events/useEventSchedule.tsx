@@ -1,13 +1,13 @@
-// Module ID: 9097
-// Function ID: 9098
+// Module ID: 9133
+// Function ID: 9134
 // Name: useEventSchedule
-// Dependencies: [5835, 9094, 9098, 504, 2]
+// Dependencies: [5869, 9130, 9134, 504, 2]
 // Exports: default, getEventSchedule, useEventScheduleById
 
-// Module 9097 (useEventSchedule)
-import ScheduleUtils from "ScheduleUtils" /* 9094 */;
-import useEventException from "useEventException" /* 9098 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5835 */;
+// Module 9133 (useEventSchedule)
+import ScheduleUtils from "ScheduleUtils" /* 9130 */;
+import useEventException from "useEventException" /* 9134 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5869 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

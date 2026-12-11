@@ -1,10 +1,10 @@
-// Module ID: 5258
-// Function ID: 5259
+// Module ID: 5292
+// Function ID: 5293
 // Name: DcfNewUserCooldownExperiment
 // Dependencies: [1453, 1088, 2]
 // Exports: getDcfNewUserCooldown, useDcfNewUserCooldown
 
-// Module 5258 (DcfNewUserCooldownExperiment)
+// Module 5292 (DcfNewUserCooldownExperiment)
 import DurationsDefault from "Durations" /* 1088 */;
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;

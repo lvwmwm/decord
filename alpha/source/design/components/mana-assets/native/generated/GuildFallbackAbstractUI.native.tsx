@@ -1,26 +1,26 @@
-// Module ID: 12135
-// Function ID: 12136
+// Module ID: 12178
+// Function ID: 12179
 // Name: GuildFallbackAbstractUI
-// Dependencies: [19, 21, 12136, 12137, 12138, 6917, 5921, 2]
+// Dependencies: [19, 21, 12179, 12180, 12181, 6951, 5955, 2]
 // Exports: GuildFallbackAbstractUI
 
-// Module 12135 (GuildFallbackAbstractUI)
+// Module 12178 (GuildFallbackAbstractUI)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 6917 */;
-import _modDef12136 from "module_12136" /* 12136 */;
-import _modDef12137 from "module_12137" /* 12137 */;
-import _modDef12138 from "module_12138" /* 12138 */;
+import react_native from "react-native" /* 6951 */;
+import _modDef12179 from "module_12179" /* 12179 */;
+import _modDef12180 from "module_12180" /* 12180 */;
+import _modDef12181 from "module_12181" /* 12181 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef12136 };
+let obj2 = { uri: _modDef12179 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef12137 };
+let obj3 = { uri: _modDef12180 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef12138 };
-({ uri: _modDef12138 });
+obj[3] = { uri: _modDef12181 };
+({ uri: _modDef12181 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/GuildFallbackAbstractUI.native.tsx");
 

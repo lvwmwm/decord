@@ -1,9 +1,9 @@
-// Module ID: 5737
-// Function ID: 5738
+// Module ID: 5771
+// Function ID: 5772
 // Name: ReanimatedConstants
 // Dependencies: [1659, 2]
 
-// Module 5737 (ReanimatedConstants)
+// Module 5771 (ReanimatedConstants)
 import _mod1659 from "module_1659" /* 1659 */;
 import size from "module_2" /* 2 */;
 

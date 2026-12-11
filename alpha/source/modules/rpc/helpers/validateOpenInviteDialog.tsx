@@ -1,20 +1,20 @@
-// Module ID: 16346
-// Function ID: 16347
+// Module ID: 16388
+// Function ID: 16389
 // Name: validateOpenInviteDialog
-// Dependencies: [5053, 5075, 5136, 1071, 7745, 7751, 5406, 5405, 7755, 9214, 2]
+// Dependencies: [5087, 5109, 5170, 1071, 7779, 7785, 5440, 5439, 7789, 9250, 2]
 // Exports: validateOpenInviteDialog
 
-// Module 16346 (validateOpenInviteDialog)
+// Module 16388 (validateOpenInviteDialog)
 import Constants from "Constants" /* 1071 */;
-import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5405 */;
-import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5406 */;
-import isPostMessageSocketDefault from "isPostMessageSocket" /* 7745 */;
-import RPCErrorDefault from "RPCError" /* 7751 */;
-import getGuildIdForEmbeddedSurfaceDefault from "getGuildIdForEmbeddedSurface" /* 7755 */;
-import canViewInviteModal from "canViewInviteModal" /* 9214 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
+import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5439 */;
+import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5440 */;
+import isPostMessageSocketDefault from "isPostMessageSocket" /* 7779 */;
+import RPCErrorDefault from "RPCError" /* 7785 */;
+import getGuildIdForEmbeddedSurfaceDefault from "getGuildIdForEmbeddedSurface" /* 7789 */;
+import canViewInviteModal from "canViewInviteModal" /* 9250 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import GuildStore from "GuildStore" /* 5109 */;
+import PermissionStore from "PermissionStore" /* 5170 */;
 import size from "module_2" /* 2 */;
 
 const RPCErrors = Constants.RPCErrors;

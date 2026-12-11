@@ -1,14 +1,14 @@
-// Module ID: 6773
-// Function ID: 6774
+// Module ID: 6807
+// Function ID: 6808
 // Name: ForumIcon
-// Dependencies: [19, 21, 575, 5920, 6736, 2]
+// Dependencies: [19, 21, 575, 5954, 6770, 2]
 // Exports: ForumIcon
 
-// Module 6773 (ForumIcon)
+// Module 6807 (ForumIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5920 */;
-import AssetRegistry from "AssetRegistry" /* 6736 */;
+import BaseIconImage2 from "BaseIconImage" /* 5954 */;
+import AssetRegistry from "AssetRegistry" /* 6770 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

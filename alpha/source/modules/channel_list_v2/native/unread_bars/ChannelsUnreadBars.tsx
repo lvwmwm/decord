@@ -1,28 +1,28 @@
-// Module ID: 18366
-// Function ID: 18367
+// Module ID: 18411
+// Function ID: 18412
 // Name: ChannelsUnreadBars
-// Dependencies: [32, 19, 17, 5205, 5138, 5053, 9040, 5396, 6063, 5762, 6064, 21, 5204, 9744, 5746, 7403, 17144, 551, 558, 504, 1659, 1712, 18321, 7286, 5636, 5637, 18367, 2]
+// Dependencies: [32, 19, 17, 5239, 5172, 5087, 9076, 5430, 6097, 5796, 6098, 21, 5238, 9779, 5780, 7437, 17189, 551, 558, 504, 1659, 1712, 18366, 7320, 5670, 5671, 18412, 2]
 
-// Module 18366 (ChannelsUnreadBars)
+// Module 18411 (ChannelsUnreadBars)
 import debounceDefault from "debounce" /* 551 */;
-import HapticUtils from "HapticUtils" /* 5636 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5637 */;
-import useFontScale from "useFontScale" /* 5746 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5762 */;
-import ReadStateConstants from "ReadStateConstants" /* 6064 */;
-import FastList from "FastList" /* 7403 */;
-import ChannelListState from "ChannelListState" /* 9744 */;
+import HapticUtils from "HapticUtils" /* 5670 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5671 */;
+import useFontScale from "useFontScale" /* 5780 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5796 */;
+import ReadStateConstants from "ReadStateConstants" /* 6098 */;
+import FastList from "FastList" /* 7437 */;
+import ChannelListState from "ChannelListState" /* 9779 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5205 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5138 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9040 */;
-import ReadStateStore from "ReadStateStore" /* 5396 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6063 */;
+import AccessibilityStore from "AccessibilityStore" /* 5239 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5172 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9076 */;
+import ReadStateStore from "ReadStateStore" /* 5430 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6097 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -147,7 +147,7 @@ function findNearestUnreadItem(fastList, guildChannels, headerHeight, youBarTota
             if (-1 === section) {
               ({ section, item } = tmp13);
             }
-            if (tmp13.type !== tmp72(7403).FastListItemTypes.ITEM) {
+            if (tmp13.type !== tmp72(7437).FastListItemTypes.ITEM) {
               tmp9 = item10031;
             } else if (shouldSkipSection(tmp13.section)) {
               continue;

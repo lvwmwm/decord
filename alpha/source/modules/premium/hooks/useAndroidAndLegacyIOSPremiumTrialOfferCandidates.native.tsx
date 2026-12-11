@@ -1,14 +1,14 @@
-// Module ID: 6018
-// Function ID: 6019
+// Module ID: 6052
+// Function ID: 6053
 // Name: useAndroidAndLegacyIOSPremiumTrialOfferCandidates
-// Dependencies: [6003, 1391, 6019, 8568, 563, 2]
+// Dependencies: [6037, 1391, 6053, 8604, 563, 2]
 // Exports: useAndroidAndLegacyIOSPremiumTrialOfferCandidates
 
-// Module 6018 (useAndroidAndLegacyIOSPremiumTrialOfferCandidates)
+// Module 6052 (useAndroidAndLegacyIOSPremiumTrialOfferCandidates)
 import useStateFromStores from "useStateFromStores" /* 563 */;
-import useTrialOffer from "useTrialOffer" /* 6019 */;
-import ProductIds from "ProductIds" /* 8568 */;
-import IAPStore from "IAPStore" /* 6003 */;
+import useTrialOffer from "useTrialOffer" /* 6053 */;
+import ProductIds from "ProductIds" /* 8604 */;
+import IAPStore from "IAPStore" /* 6037 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;
 
@@ -22,7 +22,7 @@ let metroRequire;
 const result = size.fileFinishedImporting("modules/premium/hooks/useAndroidAndLegacyIOSPremiumTrialOfferCandidates.native.tsx");
 
 export function useAndroidAndLegacyIOSPremiumTrialOfferCandidates() {
-  const f91118 = (item) => offerIds.has(item);
+  const f91300 = (item) => offerIds.has(item);
   let obj = useStateFromStores;
   const items = [IAPStore];
   const offerIds = obj.useStateFromStoresObject(items, () => {
@@ -33,43 +33,43 @@ export function useAndroidAndLegacyIOSPremiumTrialOfferCandidates() {
   const trialOffer = obj2.useTrialOffer(metroRequire);
   const values = Object.values(ProductIds.TrialIdToProductOfferId[metroRequire]);
   let tmp4 = null;
-  if (values.every(f91118)) {
+  if (values.every(f91300)) {
     tmp4 = trialOffer;
   }
   const tmpResult = useTrialOffer;
   const trialOffer1 = tmpResult.useTrialOffer(_false);
-  const values6 = Object.values(tmp(8568).TrialIdToProductOfferId[_false]);
+  const values6 = Object.values(tmp(8604).TrialIdToProductOfferId[_false]);
   let tmp6 = null;
-  if (values6.every(f91118)) {
+  if (values6.every(f91300)) {
     tmp6 = trialOffer1;
   }
   const tmpResult5 = useTrialOffer;
   const trialOffer2 = tmpResult5.useTrialOffer(React3);
-  const values7 = Object.values(tmp(8568).TrialIdToProductOfferId[React3]);
+  const values7 = Object.values(tmp(8604).TrialIdToProductOfferId[React3]);
   let tmp8 = null;
-  if (values7.every(f91118)) {
+  if (values7.every(f91300)) {
     tmp8 = trialOffer2;
   }
   const tmpResult6 = useTrialOffer;
   const trialOffer3 = tmpResult6.useTrialOffer(hasOwnProperty);
-  const values8 = Object.values(tmp(8568).TrialIdToProductOfferId[hasOwnProperty]);
+  const values8 = Object.values(tmp(8604).TrialIdToProductOfferId[hasOwnProperty]);
   let tmp10 = null;
-  if (values8.every(f91118)) {
+  if (values8.every(f91300)) {
     tmp10 = trialOffer3;
   }
   const tmpResult7 = useTrialOffer;
   const trialOffer4 = tmpResult7.useTrialOffer(metroImportDefault);
-  const values9 = Object.values(tmp(8568).TrialIdToProductOfferId[metroImportDefault]);
+  const values9 = Object.values(tmp(8604).TrialIdToProductOfferId[metroImportDefault]);
   let tmp12 = null;
-  if (values9.every(f91118)) {
+  if (values9.every(f91300)) {
     tmp12 = trialOffer4;
   }
   const items1 = [tmp12, tmp4, tmp6, tmp8, , ];
   const tmpResult8 = useTrialOffer;
   const trialOffer5 = tmpResult8.useTrialOffer(metroImportAll);
-  const values10 = Object.values(tmp(8568).TrialIdToProductOfferId[metroImportAll]);
+  const values10 = Object.values(tmp(8604).TrialIdToProductOfferId[metroImportAll]);
   let tmp14 = null;
-  if (values10.every(f91118)) {
+  if (values10.every(f91300)) {
     tmp14 = trialOffer5;
   }
   items1[4] = tmp14;

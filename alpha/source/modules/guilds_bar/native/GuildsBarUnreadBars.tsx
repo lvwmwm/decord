@@ -1,22 +1,22 @@
-// Module ID: 18622
-// Function ID: 18623
+// Module ID: 18667
+// Function ID: 18668
 // Name: GuildsBarUnreadBars
-// Dependencies: [32, 19, 17, 9040, 5236, 6060, 18551, 17141, 21, 5204, 7403, 1634, 17132, 17144, 551, 558, 504, 1659, 1712, 18623, 2]
+// Dependencies: [32, 19, 17, 9076, 5270, 6094, 18596, 17186, 21, 5238, 7437, 1634, 17177, 17189, 551, 558, 504, 1659, 1712, 18668, 2]
 
-// Module 18622 (GuildsBarUnreadBars)
+// Module 18667 (GuildsBarUnreadBars)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import debounceDefault from "debounce" /* 551 */;
-import SortedGuildStore2 from "SortedGuildStore" /* 6060 */;
-import FastList from "FastList" /* 7403 */;
+import SortedGuildStore2 from "SortedGuildStore" /* 6094 */;
+import FastList from "FastList" /* 7437 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9040 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5236 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18551 */;
-import YouBarConstants from "YouBarConstants" /* 17141 */;
-import createStyles from "createStyles" /* 5204 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9076 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5270 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 18596 */;
+import YouBarConstants from "YouBarConstants" /* 17186 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 const SortedGuildStore = SortedGuildStore2;
@@ -143,7 +143,7 @@ function findFirstOrLastMentionedItem(scrollPosValue, arg1, selectedGuildId, arg
               ({ section, item: item2 } = tmp4);
             }
             let type = tmp4.type;
-            if (tmp41(7403).FastListItemTypes.SECTION === type) {
+            if (tmp41(7437).FastListItemTypes.SECTION === type) {
               let node = guildsTree.getNode(tmp4.recyclerKey);
               let element = node;
               if (null != node) {
@@ -167,7 +167,7 @@ function findFirstOrLastMentionedItem(scrollPosValue, arg1, selectedGuildId, arg
               }
               continue;
             } else {
-              if (tmp41(7403).FastListItemTypes.ITEM === type) {
+              if (tmp41(7437).FastListItemTypes.ITEM === type) {
                 let node1 = guildsTree.getNode(tmp4.recyclerKey);
                 let tmp12 = node1;
                 if (null != node1) {
@@ -354,11 +354,11 @@ const memoResult = react.memo(function GuildsBarUnreadBars(fastList) {
   const tmp16 = closure_15();
   _require = tmp16;
   const top2 = tmp(1634)().top;
-  const tmp8Result = fastList(17132);
+  const tmp8Result = fastList(17177);
   const mobileQuestDockHeight = tmp8Result.useMobileQuestDockHeight();
   let num = 8;
-  const useYouBarTotalHeight = fastList(17144).useYouBarTotalHeight;
-  fastList(17144);
+  const useYouBarTotalHeight = fastList(17189).useYouBarTotalHeight;
+  fastList(17189);
   if (mobileQuestDockHeight > 0) {
     num = 0;
   }

@@ -1,10 +1,10 @@
-// Module ID: 9678
-// Function ID: 9679
+// Module ID: 9713
+// Function ID: 9714
 // Name: ConjureMobileExperiment
 // Dependencies: [1453, 504, 2]
 // Exports: isConjureMobileEnabled, useIsConjureMobileEnabled
 
-// Module 9678 (ConjureMobileExperiment)
+// Module 9713 (ConjureMobileExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

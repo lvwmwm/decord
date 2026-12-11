@@ -1,10 +1,10 @@
-// Module ID: 20267
-// Function ID: 20268
+// Module ID: 20315
+// Function ID: 20316
 // Name: trackInAppReportsFeedback
 // Dependencies: [1071, 1258, 2]
 // Exports: default
 
-// Module 20267 (trackInAppReportsFeedback)
+// Module 20315 (trackInAppReportsFeedback)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import size from "module_2" /* 2 */;

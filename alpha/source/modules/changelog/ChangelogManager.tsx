@@ -1,14 +1,14 @@
-// Module ID: 20207
-// Function ID: 20208
+// Module ID: 20255
+// Function ID: 20256
 // Name: ChangelogManager
-// Dependencies: [5, 32, 2196, 7972, 7580, 1257, 8528, 20208, 572, 11, 20210, 2]
+// Dependencies: [5, 32, 2196, 8008, 7614, 1257, 8564, 20256, 572, 11, 20258, 2]
 
-// Module 20207 (ChangelogManager)
+// Module 20255 (ChangelogManager)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
-import ChangelogStore from "ChangelogStore" /* 7972 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
+import ChangelogStore from "ChangelogStore" /* 8008 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5;

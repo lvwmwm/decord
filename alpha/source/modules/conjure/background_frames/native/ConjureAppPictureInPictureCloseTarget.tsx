@@ -1,18 +1,18 @@
-// Module ID: 19931
-// Function ID: 19932
+// Module ID: 19978
+// Function ID: 19979
 // Name: ConjureAppPictureInPictureCloseTarget
-// Dependencies: [19, 21, 5204, 19928, 575, 1659, 5751, 5736, 13792, 2]
+// Dependencies: [19, 21, 5238, 19975, 575, 1659, 5785, 5770, 13832, 2]
 // Exports: default
 
-// Module 19931 (ConjureAppPictureInPictureCloseTarget)
+// Module 19978 (ConjureAppPictureInPictureCloseTarget)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import spring_spring from "spring/spring" /* 5736 */;
-import timing_timing from "timing/timing" /* 5751 */;
-import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 19928 */;
+import spring_spring from "spring/spring" /* 5770 */;
+import timing_timing from "timing/timing" /* 5785 */;
+import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 19975 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size_mod from "module_2" /* 2 */;
 
 const _modDef1659 = _mod1659;
@@ -23,7 +23,7 @@ let closure_4;
 let rect;
 let size;
 let tmp2;
-const DoorExitIcon3 = tmp2(13792);
+const DoorExitIcon3 = tmp2(13832);
 ({ jsx: c3, jsxs: closure_4 } = Fragment);
 let closure_5 = { mass: 0.4, damping: 18, stiffness: 300 };
 let closure_6 = { duration: 150 };

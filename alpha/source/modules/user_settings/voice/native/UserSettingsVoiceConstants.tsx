@@ -1,9 +1,9 @@
-// Module ID: 14388
-// Function ID: 14389
+// Module ID: 14432
+// Function ID: 14433
 // Name: UserSettingsVoiceConstants
 // Dependencies: [1071, 2195, 2]
 
-// Module 14388 (UserSettingsVoiceConstants)
+// Module 14432 (UserSettingsVoiceConstants)
 import Constants from "Constants" /* 1071 */;
 import HelpdeskUtils from "HelpdeskUtils" /* 2195 */;
 import size from "module_2" /* 2 */;

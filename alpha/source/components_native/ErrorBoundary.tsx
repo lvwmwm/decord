@@ -1,23 +1,23 @@
-// Module ID: 16464
-// Function ID: 16465
+// Module ID: 16506
+// Function ID: 16507
 // Name: components_native/ErrorBoundary
-// Dependencies: [5, 32, 19, 17, 11775, 21, 5204, 504, 12267, 5739, 1113, 5264, 1244, 572, 1188, 10691, 5725, 2]
+// Dependencies: [5, 32, 19, 17, 11813, 21, 5238, 504, 12310, 5773, 1113, 5298, 1244, 572, 1188, 10727, 5759, 2]
 
-// Module 16464 (components_native/ErrorBoundary)
+// Module 16506 (components_native/ErrorBoundary)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl4 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import native2 from "native" /* 5264 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import AppCrash from "AppCrash" /* 10691 */;
+import native2 from "native" /* 5298 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import AppCrash from "AppCrash" /* 10727 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import BuildOverrideStore from "BuildOverrideStore" /* 11775 */;
+import BuildOverrideStore from "BuildOverrideStore" /* 11813 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -125,7 +125,7 @@ function MaybeClearBuildOverride() {
           return obj(...arguments);
         }
     };
-    const Button = tmp3(5739).Button;
+    const Button = tmp3(5773).Button;
     intl = tmp3(1113).intl;
     return closure_9(Button, obj2);
   }
@@ -214,7 +214,7 @@ class ErrorBoundary extends PureComponent {
       const obj3 = { style: tmp.buttons, children: items1 };
       items1 = [React4(MaybeClearBuildOverride, {}), ];
       const obj4 = { text: intl3.string(intl4.t["4n8OJn"]), onPress: self.handleReload };
-      const Button = tmp3(5739).Button;
+      const Button = tmp3(5773).Button;
       intl3 = tmp3(1113).intl;
       items1[1] = React4(Button, obj4);
       items[1] = authStore(metroImportDefault, obj3);

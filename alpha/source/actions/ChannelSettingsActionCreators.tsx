@@ -1,16 +1,16 @@
-// Module ID: 8230
-// Function ID: 8231
+// Module ID: 8266
+// Function ID: 8267
 // Name: ChannelSettingsActionCreators
-// Dependencies: [5, 8231, 5053, 1071, 572, 5380, 8232, 1287, 7989, 2]
+// Dependencies: [5, 8267, 5087, 1071, 572, 5414, 8268, 1287, 8025, 2]
 // Exports: deleteChannel, init, open, removeLinkedLobby, saveChannel, selectPermissionOverwrite, setSection, updateChannel, updateVoiceChannelStatus
 
-// Module 8230 (ChannelSettingsActionCreators)
+// Module 8266 (ChannelSettingsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import RootNavigationRef from "RootNavigationRef" /* 5380 */;
+import RootNavigationRef from "RootNavigationRef" /* 5414 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelSettingsStore from "ChannelSettingsStore" /* 8231 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
+import ChannelSettingsStore from "ChannelSettingsStore" /* 8267 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

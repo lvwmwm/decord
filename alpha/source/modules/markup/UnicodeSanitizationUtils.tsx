@@ -1,10 +1,10 @@
-// Module ID: 5848
-// Function ID: 5849
+// Module ID: 5882
+// Function ID: 5883
 // Name: UnicodeSanitizationUtils
 // Dependencies: [1382, 2]
 // Exports: safelyMakeUrlHumanReadable, sanitizeUnicodeConfusables, sanitizeWhitespace, sanitizeWhitespaceExcludingTabs
 
-// Module 5848 (UnicodeSanitizationUtils)
+// Module 5882 (UnicodeSanitizationUtils)
 import URLUtilsDefault from "URLUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 

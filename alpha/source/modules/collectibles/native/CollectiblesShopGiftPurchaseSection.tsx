@@ -1,26 +1,26 @@
-// Module ID: 13877
-// Function ID: 13878
+// Module ID: 13917
+// Function ID: 13918
 // Name: CollectiblesShopGiftPurchaseSection
-// Dependencies: [5, 32, 19, 17, 8854, 5989, 1071, 1391, 21, 5204, 575, 7313, 504, 8739, 7627, 13869, 1258, 13878, 572, 5772, 5633, 13879, 2125, 1381, 10461, 10452, 5725, 1113, 5739, 2]
+// Dependencies: [5, 32, 19, 17, 8890, 6023, 1071, 1391, 21, 5238, 575, 7347, 504, 8775, 7661, 13909, 1258, 13918, 572, 5806, 5667, 13919, 2125, 1381, 10497, 10488, 5759, 1113, 5773, 2]
 // Exports: default
 
-// Module 13877 (CollectiblesShopGiftPurchaseSection)
+// Module 13917 (CollectiblesShopGiftPurchaseSection)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5633 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
-import NativeCheckoutStore from "NativeCheckoutStore" /* 5989 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5667 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5806 */;
+import NativeCheckoutStore from "NativeCheckoutStore" /* 6023 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8854 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8890 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;

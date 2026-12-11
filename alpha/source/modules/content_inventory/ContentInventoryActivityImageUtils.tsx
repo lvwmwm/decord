@@ -1,26 +1,26 @@
-// Module ID: 15719
-// Function ID: 15720
+// Module ID: 15761
+// Function ID: 15762
 // Name: ContentInventoryActivityImageUtils
-// Dependencies: [19, 2171, 1071, 2150, 8762, 7759, 1113, 15720, 9327, 15721, 10595, 1416, 15651, 7438, 15725, 5588, 7633, 504, 1258, 8765, 2]
+// Dependencies: [19, 2171, 1071, 2150, 8798, 7793, 1113, 15762, 9363, 15763, 10631, 1416, 15695, 7472, 15767, 5622, 7667, 504, 1258, 8801, 2]
 // Exports: getApplicationImage, useImageForActivity, useImageForContentEntry
 
-// Module 15719 (ContentInventoryActivityImageUtils)
+// Module 15761 (ContentInventoryActivityImageUtils)
 import react from "react" /* 19 */;
 import intl5 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import Constants2 from "Constants" /* 2150 */;
-import conjurePresenceActivity from "conjurePresenceActivity" /* 5588 */;
-import PlatformsDefault from "Platforms" /* 7438 */;
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7633 */;
-import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7759 */;
-import ContentInventoryTypes from "ContentInventoryTypes" /* 8762 */;
-import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 8765 */;
-import useGame2 from "useGame" /* 9327 */;
-import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 10595 */;
-import isOnXboxDefault from "isOnXbox" /* 15651 */;
-import useEntryActivityAndApplicationDefault from "useEntryActivityAndApplication" /* 15720 */;
-import isOnPlayStationDefault from "isOnPlayStation" /* 15725 */;
+import conjurePresenceActivity from "conjurePresenceActivity" /* 5622 */;
+import PlatformsDefault from "Platforms" /* 7472 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7667 */;
+import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7793 */;
+import ContentInventoryTypes from "ContentInventoryTypes" /* 8798 */;
+import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 8801 */;
+import useGame2 from "useGame" /* 9363 */;
+import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 10631 */;
+import isOnXboxDefault from "isOnXbox" /* 15695 */;
+import useEntryActivityAndApplicationDefault from "useEntryActivityAndApplication" /* 15762 */;
+import isOnPlayStationDefault from "isOnPlayStation" /* 15767 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

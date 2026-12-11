@@ -1,15 +1,15 @@
-// Module ID: 20613
-// Function ID: 20614
+// Module ID: 20661
+// Function ID: 20662
 // Name: CommandList
-// Dependencies: [19, 21, 5204, 20614, 20530, 1113, 5724, 575, 6908, 7381, 6817, 2123, 12161, 14635, 8268, 6832, 2]
+// Dependencies: [19, 21, 5238, 20662, 20578, 1113, 5758, 575, 6942, 7415, 6851, 2123, 12204, 14679, 8304, 6866, 2]
 // Exports: default
 
-// Module 20613 (CommandList)
+// Module 20661 (CommandList)
 import nativeDefault from "native" /* 575 */;
-import GuildSettingsModalIntegrationEmptyCardDefault from "GuildSettingsModalIntegrationEmptyCard" /* 20530 */;
+import GuildSettingsModalIntegrationEmptyCardDefault from "GuildSettingsModalIntegrationEmptyCard" /* 20578 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -29,7 +29,7 @@ export default function CommandList(onPressCommand) {
   const tmp2 = onPressCommand;
   const tmp3 = dependencyMap;
   const tmp = closure_5();
-  let obj = onPressCommand(20614);
+  let obj = onPressCommand(20662);
   const integrationPermissionCommandSearch = obj.useIntegrationPermissionCommandSearch();
   ({ results, isLoaded } = integrationPermissionCommandSearch);
   if (isLoaded) {
@@ -37,13 +37,13 @@ export default function CommandList(onPressCommand) {
     if (0 !== tmp6) {
       let tmp13Result;
       let obj2 = { spacing: nativeDefault.space.PX_8, children: items };
-      const Stack = tmp2(5724).Stack;
+      const Stack = tmp2(5758).Stack;
       const obj3 = { title: intl2.string(tmp2(1113).t["0hKkS+"]), style: tmp.title };
-      const TableRowGroupTitle = tmp2(6908).TableRowGroupTitle;
+      const TableRowGroupTitle = tmp2(6942).TableRowGroupTitle;
       intl2 = tmp2(1113).intl;
       items = [closure_3(TableRowGroupTitle, obj3), , ];
       const obj4 = { size: "md", accessibilityLabel: intl3.string(tmp2(1113).t["5h0QOP"]), onChange: tmp5 };
-      const SearchBar = tmp2(7381).SearchBar;
+      const SearchBar = tmp2(7415).SearchBar;
       intl3 = tmp2(1113).intl;
       items[1] = closure_3(SearchBar, obj4);
       const tmp11 = closure_4;
@@ -89,11 +89,11 @@ export default function CommandList(onPressCommand) {
                   return closure_1_3(TableRow, obj, type.id);
                 })
         };
-        const TableRowGroup = tmp2(6908).TableRowGroup;
+        const TableRowGroup = tmp2(6942).TableRowGroup;
         tmp13Result = tmp13(TableRowGroup, obj5);
       } else {
         const obj6 = { text: intl4.string(tmp2(1113).t["Xe+fJM"]) };
-        const tmp12Result = tmp12(20530);
+        const tmp12Result = tmp12(20578);
         intl4 = tmp2(1113).intl;
         tmp13Result = tmp13(tmp12Result, obj6);
       }

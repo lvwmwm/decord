@@ -1,25 +1,25 @@
-// Module ID: 11420
-// Function ID: 11421
+// Module ID: 11458
+// Function ID: 11459
 // Name: UploadPreviewActionSheet
-// Dependencies: [32, 19, 17, 8235, 1071, 7614, 21, 5204, 575, 38, 6533, 1500, 1634, 5734, 5634, 6545, 11421, 1258, 5916, 6543, 11448, 11449, 7613, 6956, 5724, 5725, 1381, 8901, 11437, 6908, 6817, 11450, 11452, 1113, 6816, 11457, 9935, 6772, 11459, 5739, 5941, 2]
+// Dependencies: [32, 19, 17, 8271, 1071, 7648, 21, 5238, 575, 38, 6567, 1500, 1634, 5768, 5668, 6579, 11459, 1258, 5950, 6577, 11486, 11487, 7647, 6990, 5758, 5759, 1381, 8937, 11475, 6942, 6851, 11488, 11490, 1113, 6850, 11495, 9970, 6806, 11497, 5773, 5975, 2]
 // Exports: default
 
-// Module 11420 (UploadPreviewActionSheet)
+// Module 11458 (UploadPreviewActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 6543 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7614 */;
-import DraftStore from "DraftStore" /* 8235 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9935 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11421 */;
-import AddImageDescriptionModalActionCreatorsDefault from "AddImageDescriptionModalActionCreators" /* 11452 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 6577 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7648 */;
+import DraftStore from "DraftStore" /* 8271 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9970 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11459 */;
+import AddImageDescriptionModalActionCreatorsDefault from "AddImageDescriptionModalActionCreators" /* 11490 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size_mod from "module_2" /* 2 */;
 
 let cropRect;

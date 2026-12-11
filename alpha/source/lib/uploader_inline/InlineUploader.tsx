@@ -1,11 +1,11 @@
-// Module ID: 6576
-// Function ID: 6577
+// Module ID: 6610
+// Function ID: 6611
 // Name: InlineUploader
-// Dependencies: [5, 6563, 6577, 2]
+// Dependencies: [5, 6597, 6611, 2]
 
-// Module 6576 (InlineUploader)
-import DiscordMd5Default from "DiscordMd5" /* 6563 */;
-import originalMd5Header from "originalMd5Header" /* 6577 */;
+// Module 6610 (InlineUploader)
+import DiscordMd5Default from "DiscordMd5" /* 6597 */;
+import originalMd5Header from "originalMd5Header" /* 6611 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

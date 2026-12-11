@@ -1,11 +1,11 @@
-// Module ID: 7661
-// Function ID: 7662
+// Module ID: 7695
+// Function ID: 7696
 // Name: ClipboardUtils
-// Dependencies: [5, 7662, 2]
+// Dependencies: [5, 7696, 2]
 // Exports: copy, getString
 
-// Module 7661 (ClipboardUtils)
-import _modDef7662 from "module_7662" /* 7662 */;
+// Module 7695 (ClipboardUtils)
+import _modDef7696 from "module_7696" /* 7696 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -39,7 +39,7 @@ let obj = function _copy() {
             const obj4 = { value, done: true };
             return obj4;
           } else {
-            const obj2 = _modDef7662;
+            const obj2 = _modDef7696;
             obj2.setString(closure_0);
             const tmp5 = closure_1;
             if (closure_1 != null) {
@@ -76,6 +76,6 @@ export function copy() {
   return obj(...arguments);
 }
 export function getString() {
-  obj = _modDef7662;
+  obj = _modDef7696;
   return obj.getString();
 }

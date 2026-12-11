@@ -1,19 +1,19 @@
-// Module ID: 19042
-// Function ID: 19043
+// Module ID: 19088
+// Function ID: 19089
 // Name: ConjureNativeFieldHeading
-// Dependencies: [19, 17, 21, 5204, 575, 1113, 4345, 5725, 19026, 2]
+// Dependencies: [19, 17, 21, 5238, 575, 1113, 4379, 5759, 19072, 2]
 // Exports: conjureFieldAccessibilityLabel, default
 
-// Module 19042 (ConjureNativeFieldHeading)
+// Module 19088 (ConjureNativeFieldHeading)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import _modDef4345 from "module_4345" /* 4345 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import ConjureNativeLinkedTextDefault from "ConjureNativeLinkedText" /* 19026 */;
+import _modDef4379 from "module_4379" /* 4379 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import ConjureNativeLinkedTextDefault from "ConjureNativeLinkedText" /* 19072 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -50,8 +50,8 @@ export default function ConjureNativeFieldHeading(label) {
   items[0] = React3(Text_Text.Text, obj3);
   let tmp4Result = null;
   if (optional) {
-    const obj4 = { variant: "body-xs/normal", color: "text-muted", children: intl.string(_modDef4345["3q5CYS"]) };
-    const Text = tmp5(5725).Text;
+    const obj4 = { variant: "body-xs/normal", color: "text-muted", children: intl.string(_modDef4379["3q5CYS"]) };
+    const Text = tmp5(5759).Text;
     intl = tmp5(1113).intl;
     tmp4Result = tmp4(Text, obj4);
   }
@@ -79,7 +79,7 @@ export function conjureFieldAccessibilityLabel(label, arg1) {
   if (arg1) {
     const intl = intl2.intl;
     const _HermesInternal = HermesInternal;
-    combined = "" + label + ", " + intl.string(_modDef4345["3q5CYS"]);
+    combined = "" + label + ", " + intl.string(_modDef4379["3q5CYS"]);
   }
   return combined;
 }

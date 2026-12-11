@@ -1,13 +1,13 @@
-// Module ID: 17843
-// Function ID: 17844
+// Module ID: 17888
+// Function ID: 17889
 // Name: ScrollBenchmark
-// Dependencies: [19, 21, 17840, 6817, 2]
+// Dependencies: [19, 21, 17885, 6851, 2]
 // Exports: default
 
-// Module 17843 (ScrollBenchmark)
+// Module 17888 (ScrollBenchmark)
 import Fragment from "Fragment" /* 21 */;
-import TableRow2 from "TableRow" /* 6817 */;
-import useFrameMonitorDefault from "useFrameMonitor" /* 17840 */;
+import TableRow2 from "TableRow" /* 6851 */;
+import useFrameMonitorDefault from "useFrameMonitor" /* 17885 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

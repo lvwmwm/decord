@@ -1,9 +1,9 @@
-// Module ID: 17945
-// Function ID: 17946
+// Module ID: 17990
+// Function ID: 17991
 // Name: MaskedVideoNativeComponent
 // Dependencies: [106, 65, 2]
 
-// Module 17945 (MaskedVideoNativeComponent)
+// Module 17990 (MaskedVideoNativeComponent)
 import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;

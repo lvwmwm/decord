@@ -1,15 +1,15 @@
-// Module ID: 19953
-// Function ID: 19954
+// Module ID: 20000
+// Function ID: 20001
 // Name: MinimizeActivityButton
-// Dependencies: [19, 17, 5401, 21, 5204, 5739, 12879, 1113, 8059, 2]
+// Dependencies: [19, 17, 5435, 21, 5238, 5773, 12922, 1113, 8095, 2]
 
-// Module 19953 (MinimizeActivityButton)
+// Module 20000 (MinimizeActivityButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5401 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12879 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5435 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12922 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;
@@ -29,13 +29,13 @@ const memoResult = react.memo(function MinimizeActivityButton(arg0) {
     let tmp3;
     if ("" !== activityName) {
       ({ icon: AssetRegistryDefault, accessibilityLabel: intl2.string(setMode(1113).t.brPQ5U), onPress: callback, text: activityName, size: "sm", variant: "secondary-overlay", maxFontSizeMultiplier: 1, shrink: true });
-      const Button = setMode(5739).Button;
+      const Button = setMode(5773).Button;
       intl2 = setMode(1113).intl;
       tmp3 = <View style={tmp2.buttonParent}>{null}</View>;
     }
     return tmp3;
   }
-  const IconButton = setMode(8059).IconButton;
+  const IconButton = setMode(8095).IconButton;
   const intl = setMode(1113).intl;
   tmp3 = <IconButton icon={AssetRegistryDefault} accessibilityLabel={intl.string(setMode(1113).t.brPQ5U)} onPress={callback} size="sm" variant="secondary-overlay" maxFontSizeMultiplier={1} />;
 });

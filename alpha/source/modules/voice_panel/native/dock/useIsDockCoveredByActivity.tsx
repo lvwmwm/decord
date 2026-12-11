@@ -1,15 +1,15 @@
-// Module ID: 19980
-// Function ID: 19981
+// Module ID: 20027
+// Function ID: 20028
 // Name: useIsDockCoveredByActivity
-// Dependencies: [5398, 5401, 5399, 19934, 504, 2]
+// Dependencies: [5432, 5435, 5433, 19981, 504, 2]
 // Exports: default
 
-// Module 19980 (useIsDockCoveredByActivity)
+// Module 20027 (useIsDockCoveredByActivity)
 import get_initialized from "get initialized" /* 504 */;
-import FramesConstants from "FramesConstants" /* 5399 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5401 */;
-import ActivityPanelUtils from "ActivityPanelUtils" /* 19934 */;
-import FramesStore from "FramesStore" /* 5398 */;
+import FramesConstants from "FramesConstants" /* 5433 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5435 */;
+import ActivityPanelUtils from "ActivityPanelUtils" /* 19981 */;
+import FramesStore from "FramesStore" /* 5432 */;
 import size from "module_2" /* 2 */;
 
 let mainFrame;

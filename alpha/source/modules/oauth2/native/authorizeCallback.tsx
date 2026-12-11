@@ -1,17 +1,17 @@
-// Module ID: 12338
-// Function ID: 12339
+// Module ID: 12381
+// Function ID: 12382
 // Name: authorizeCallback
-// Dependencies: [12337, 5772, 7864, 2125, 1382, 12339, 5945, 1091, 5913, 2]
+// Dependencies: [12380, 5806, 7900, 2125, 1382, 12382, 5979, 1091, 5947, 2]
 // Exports: default
 
-// Module 12338 (authorizeCallback)
+// Module 12381 (authorizeCallback)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
-import LinkingDefault from "Linking" /* 5913 */;
-import BrowserManager from "BrowserManager" /* 5945 */;
-import Constants from "Constants" /* 12337 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5806 */;
+import LinkingDefault from "Linking" /* 5947 */;
+import BrowserManager from "BrowserManager" /* 5979 */;
+import Constants from "Constants" /* 12380 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -43,13 +43,13 @@ export default function authorizeCallback(arg0) {
           if (null != pathname.match(re5)) {
             const obj3 = { application: tmp, guild: tmp2 };
             const tmp8Result4 = ModalActionCreatorsDefault;
-            tmp8Result4.pushLazy(asyncRequire(12339, dependencyMap.paths), obj3, _false);
+            tmp8Result4.pushLazy(asyncRequire(12382, dependencyMap.paths), obj3, _false);
           } else if (null != pathname.match(re6)) {
             if (!canceled) {
               const pushLazy = ModalActionCreatorsDefault.pushLazy;
               let str1;
               ModalActionCreatorsDefault;
-              const tmp19 = asyncRequire(7864, dependencyMap.paths);
+              const tmp19 = asyncRequire(7900, dependencyMap.paths);
               if (searchParams != null) {
                 const str2 = searchParams.get("error_description");
                 if (str2 != null) {
@@ -87,6 +87,6 @@ export default function authorizeCallback(arg0) {
     openURL(_location, EXTERNAL);
   } else if (!canceled) {
     const obj = ModalActionCreatorsDefault;
-    obj.pushLazy(asyncRequire(7864, dependencyMap.paths), undefined, React3);
+    obj.pushLazy(asyncRequire(7900, dependencyMap.paths), undefined, React3);
   }
 };

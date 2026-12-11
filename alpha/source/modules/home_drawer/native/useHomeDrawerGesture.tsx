@@ -1,26 +1,26 @@
-// Module ID: 18213
-// Function ID: 18214
+// Module ID: 18258
+// Function ID: 18259
 // Name: useHomeDrawerGesture
-// Dependencies: [32, 19, 18207, 18214, 1071, 11646, 11814, 15915, 1659, 1507, 1258, 5751, 1712, 5636, 1500, 1634, 5382, 11815, 18215, 5379, 5738, 18208, 6984, 7404, 2]
+// Dependencies: [32, 19, 18252, 18259, 1071, 11684, 11852, 15957, 1659, 1507, 1258, 5785, 1712, 5670, 1500, 1634, 5416, 11853, 18260, 5413, 5772, 18253, 7018, 7438, 2]
 // Exports: useDoesLandOnHomeDrawer, useHomeDrawerState, useHomeGesture, useIsHomeDrawerEnabled
 
-// Module 18213 (useHomeDrawerGesture)
+// Module 18258 (useHomeDrawerGesture)
 import Constants from "Constants" /* 1071 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5379 */;
-import HapticUtils from "HapticUtils" /* 5636 */;
-import timing_timing from "timing/timing" /* 5751 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6984 */;
-import LaunchPadConstants from "LaunchPadConstants" /* 11814 */;
-import HomeDrawerStore2 from "HomeDrawerStore" /* 18207 */;
-import HomeDrawerAnimations from "HomeDrawerAnimations" /* 18208 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5413 */;
+import HapticUtils from "HapticUtils" /* 5670 */;
+import timing_timing from "timing/timing" /* 5785 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7018 */;
+import LaunchPadConstants from "LaunchPadConstants" /* 11852 */;
+import HomeDrawerStore2 from "HomeDrawerStore" /* 18252 */;
+import HomeDrawerAnimations from "HomeDrawerAnimations" /* 18253 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import HomeDrawerSubtitleStore from "HomeDrawerSubtitleStore" /* 18214 */;
-import GestureConstants from "GestureConstants" /* 11646 */;
+import HomeDrawerSubtitleStore from "HomeDrawerSubtitleStore" /* 18259 */;
+import GestureConstants from "GestureConstants" /* 11684 */;
 import "ReanimatedHelperTypes";
-import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7404 */;
+import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7438 */;
 import size from "module_2" /* 2 */;
 
 let navigation, set;
@@ -717,7 +717,7 @@ export function useHomeGesture() {
     shouldOpenFromPosition.__closure = items9;
     shouldOpenFromPosition.__workletHash = 345325928396;
     shouldOpenFromPosition.__initData = tmp47;
-    const Gesture = tmp8(6984).Gesture;
+    const Gesture = tmp8(7018).Gesture;
     const PanResult = Gesture.Pan();
     const enabledResult = PanResult.enabled(closure_24);
     const manualActivationResult = enabledResult.manualActivation(true);

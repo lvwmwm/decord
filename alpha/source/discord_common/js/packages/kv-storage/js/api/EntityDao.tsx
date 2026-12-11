@@ -1,11 +1,11 @@
-// Module ID: 5093
-// Function ID: 5094
+// Module ID: 5127
+// Function ID: 5128
 // Name: EntityDao
-// Dependencies: [5087, 5089, 2]
+// Dependencies: [5121, 5123, 2]
 
-// Module 5093 (EntityDao)
-import Table from "Table" /* 5087 */;
-import TableId from "TableId" /* 5089 */;
+// Module 5127 (EntityDao)
+import Table from "Table" /* 5121 */;
+import TableId from "TableId" /* 5123 */;
 import size from "module_2" /* 2 */;
 
 class EntityDao {

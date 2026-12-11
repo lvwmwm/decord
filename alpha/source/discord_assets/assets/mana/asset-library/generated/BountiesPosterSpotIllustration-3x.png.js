@@ -1,8 +1,8 @@
-// Module ID: 17071
-// Function ID: 17072
+// Module ID: 17116
+// Function ID: 17117
 // Dependencies: [2]
 
-// Module 17071
+// Module 17116
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/BountiesPosterSpotIllustration-3x.png.js");

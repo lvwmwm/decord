@@ -1,22 +1,22 @@
-// Module ID: 18127
-// Function ID: 18128
+// Module ID: 18172
+// Function ID: 18173
 // Name: ChooseAccount
-// Dependencies: [5, 19, 17, 13346, 13347, 1071, 21, 5204, 575, 1506, 15290, 1258, 13350, 5633, 1113, 1188, 5634, 7666, 7307, 5725, 6654, 15298, 6826, 9242, 8206, 18128, 2]
+// Dependencies: [5, 19, 17, 13389, 13390, 1071, 21, 5238, 575, 1506, 15334, 1258, 13393, 5667, 1113, 1188, 5668, 7700, 7341, 5759, 6688, 15342, 6860, 9278, 8242, 18173, 2]
 // Exports: default
 
-// Module 18127 (ChooseAccount)
+// Module 18172 (ChooseAccount)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5633 */;
-import MultiAccountStore from "MultiAccountStore" /* 13346 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5667 */;
+import MultiAccountStore from "MultiAccountStore" /* 13389 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import Constants_mod from "Constants" /* 13347 */;
+import Constants_mod from "Constants" /* 13390 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -145,8 +145,8 @@ export default function ChooseAccount() {
   _require = obj.useNavigation();
   let obj2 = require("useMultiAccount");
   const multiAccountUsers = obj2.useMultiAccountUsers().multiAccountUsers;
-  let obj3 = { headerText: intl.string(require("intl").t.bVbB63), subHeader: closure_11(Text, obj4), background: closure_11(multiAccountUsers(6654), {}), contentStyle: tmp.container, children: closure_12(View, obj5) };
-  let tmp2 = multiAccountUsers(7307);
+  let obj3 = { headerText: intl.string(require("intl").t.bVbB63), subHeader: closure_11(Text, obj4), background: closure_11(multiAccountUsers(6688), {}), contentStyle: tmp.container, children: closure_12(View, obj5) };
+  let tmp2 = multiAccountUsers(7341);
   intl = require("intl").intl;
   obj4 = { variant: "body-sm/medium", color: "text-default", children: intl2.string(require("intl").t["0M5fN7"]) };
   Text = require("Text/Text").Text;
@@ -249,9 +249,9 @@ export default function ChooseAccount() {
       }
     }
   };
-  const FormRow = require("module_8206").FormRow;
-  obj7 = { themedColor: multiAccountUsers(575).colors.TEXT_LINK, size: require("native").Icon.Sizes.SMALL_20, source: multiAccountUsers(18128) };
-  Icon = require("module_8206").FormRow.Icon;
+  const FormRow = require("module_8242").FormRow;
+  obj7 = { themedColor: multiAccountUsers(575).colors.TEXT_LINK, size: require("native").Icon.Sizes.SMALL_20, source: multiAccountUsers(18173) };
+  Icon = require("module_8242").FormRow.Icon;
   intl3 = require("intl").intl;
   items[1] = closure_11(FormRow, obj6);
   return closure_11(tmp2, obj3);

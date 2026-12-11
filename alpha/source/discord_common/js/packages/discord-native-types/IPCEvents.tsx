@@ -1,9 +1,9 @@
-// Module ID: 6639
-// Function ID: 6640
+// Module ID: 6673
+// Function ID: 6674
 // Name: IPCEvents
 // Dependencies: [2]
 
-// Module 6639 (IPCEvents)
+// Module 6673 (IPCEvents)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/discord-native-types/IPCEvents.tsx");

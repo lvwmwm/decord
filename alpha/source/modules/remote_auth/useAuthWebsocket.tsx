@@ -1,13 +1,13 @@
-// Module ID: 18166
-// Function ID: 18167
+// Module ID: 18211
+// Function ID: 18212
 // Name: useAuthWebsocket
-// Dependencies: [5, 32, 19, 1071, 3, 18165, 559, 7305, 15500, 18167, 1108, 1287, 5873, 18169, 2]
+// Dependencies: [5, 32, 19, 1071, 3, 18210, 559, 7339, 15544, 18212, 1108, 1287, 5907, 18214, 2]
 // Exports: useAuthWebsocket
 
-// Module 18166 (useAuthWebsocket)
+// Module 18211 (useAuthWebsocket)
 import LoggerDefault from "Logger" /* 3 */;
-import typing from "typing" /* 18165 */;
-import RemoteAuthCryptoDefault from "RemoteAuthCrypto" /* 18167 */;
+import typing from "typing" /* 18210 */;
+import RemoteAuthCryptoDefault from "RemoteAuthCrypto" /* 18212 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

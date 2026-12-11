@@ -1,35 +1,35 @@
-// Module ID: 12883
-// Function ID: 12884
+// Module ID: 12926
+// Function ID: 12927
 // Name: createAppMessageEmbed
-// Dependencies: [32, 1389, 7760, 2171, 1505, 12884, 7628, 12885, 8399, 1113, 12886, 12193, 7759, 12192, 12887, 12889, 1416, 1382, 12890, 12202, 7654, 8269, 5790, 1632, 12336, 7661, 5915, 1257, 2]
+// Dependencies: [32, 1389, 7794, 2171, 1505, 12927, 7662, 12928, 8435, 1113, 12929, 12236, 7793, 12235, 12930, 12932, 1416, 1382, 12933, 12245, 7688, 8305, 5824, 1632, 12379, 7695, 5949, 1257, 2]
 // Exports: createAppMessageEmbed, getAppLinkGateResult, handleTapAppMessageEmbed
 
-// Module 12883 (createAppMessageEmbed)
+// Module 12926 (createAppMessageEmbed)
 import intl7 from "intl" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1505 */;
 import KeyboardTypes from "KeyboardTypes" /* 1632 */;
-import ChatInputUtils from "ChatInputUtils" /* 5790 */;
-import ToastUtils from "ToastUtils" /* 5915 */;
-import ApplicationActionCreators from "ApplicationActionCreators" /* 7628 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7654 */;
-import ClipboardUtils from "ClipboardUtils" /* 7661 */;
-import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7759 */;
-import ApplicationAssetsStore2 from "ApplicationAssetsStore" /* 7760 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8269 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8399 */;
-import getFrameSurfaces from "getFrameSurfaces" /* 12192 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 12193 */;
-import GamesActionCreatorsDefault from "GamesActionCreators" /* 12202 */;
-import ApplicationUtils from "ApplicationUtils" /* 12336 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 12884 */;
-import ContentClassificationVisibility from "ContentClassificationVisibility" /* 12885 */;
-import CodedLinksTypes from "CodedLinksTypes" /* 12886 */;
-import getPlayInContext from "getPlayInContext" /* 12887 */;
-import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 12889 */;
-import activityBookmarkUtils from "activityBookmarkUtils" /* 12890 */;
+import ChatInputUtils from "ChatInputUtils" /* 5824 */;
+import ToastUtils from "ToastUtils" /* 5949 */;
+import ApplicationActionCreators from "ApplicationActionCreators" /* 7662 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7688 */;
+import ClipboardUtils from "ClipboardUtils" /* 7695 */;
+import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7793 */;
+import ApplicationAssetsStore2 from "ApplicationAssetsStore" /* 7794 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8305 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8435 */;
+import getFrameSurfaces from "getFrameSurfaces" /* 12235 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 12236 */;
+import GamesActionCreatorsDefault from "GamesActionCreators" /* 12245 */;
+import ApplicationUtils from "ApplicationUtils" /* 12379 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 12927 */;
+import ContentClassificationVisibility from "ContentClassificationVisibility" /* 12928 */;
+import CodedLinksTypes from "CodedLinksTypes" /* 12929 */;
+import getPlayInContext from "getPlayInContext" /* 12930 */;
+import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 12932 */;
+import activityBookmarkUtils from "activityBookmarkUtils" /* 12933 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import UserStore from "UserStore" /* 1389 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;

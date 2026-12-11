@@ -1,11 +1,11 @@
-// Module ID: 15998
-// Function ID: 15999
+// Module ID: 16040
+// Function ID: 16041
 // Name: hasPerformanceForKrispFullband
-// Dependencies: [5539, 2]
+// Dependencies: [5573, 2]
 // Exports: default
 
-// Module 15998 (hasPerformanceForKrispFullband)
-import getMediaPerformanceClassDefault from "getMediaPerformanceClass" /* 5539 */;
+// Module 16040 (hasPerformanceForKrispFullband)
+import getMediaPerformanceClassDefault from "getMediaPerformanceClass" /* 5573 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/device/hasPerformanceForKrispFullband.tsx");

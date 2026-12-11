@@ -1,9 +1,9 @@
-// Module ID: 11990
-// Function ID: 11991
+// Module ID: 12033
+// Function ID: 12034
 // Name: Constants
 // Dependencies: [1197, 2]
 
-// Module 11990 (Constants)
+// Module 12033 (Constants)
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import size from "module_2" /* 2 */;
 

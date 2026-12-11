@@ -1,11 +1,11 @@
-// Module ID: 9513
-// Function ID: 9514
+// Module ID: 9548
+// Function ID: 9549
 // Name: Stripe3DSChallenge
-// Dependencies: [5, 5971, 2]
+// Dependencies: [5, 6005, 2]
 // Exports: authenticateStripePaymentIntent
 
-// Module 9513 (Stripe3DSChallenge)
-import StripeUtils from "StripeUtils" /* 5971 */;
+// Module 9548 (Stripe3DSChallenge)
+import StripeUtils from "StripeUtils" /* 6005 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -105,7 +105,7 @@ obj = function _retrievePaymentIntent() {
   return obj(...arguments);
 };
 obj = function _confirmCardPayment() {
-  obj = _asyncToGenerator(async function(arg0, value, arg2) {
+  obj = _asyncToGenerator(async (arg0, value, arg2) => {
     let closure_0 = arg0;
     let closure_1 = value;
     let closure_2 = arg2;
@@ -151,20 +151,15 @@ obj = function _confirmCardPayment() {
         } else {
           error = value.error;
           if (null != error) {
-            const _Error = Error;
-            const _HermesInternal = HermesInternal;
-            const self = this;
-            const self2 = this;
-            error = new Error("Card authentication failed: " + error.message);
             throw error;
           } else {
             c5 = 3;
             return { value: "JSON", done: null };
           }
         }
-      } catch (tmp16) {
+      } catch (tmp13) {
         c5 = 3;
-        throw tmp16;
+        throw tmp13;
       }
     }
   });

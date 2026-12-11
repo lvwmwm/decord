@@ -1,9 +1,9 @@
-// Module ID: 9737
-// Function ID: 9738
+// Module ID: 9772
+// Function ID: 9773
 // Name: PlayStationVoiceExperiment
 // Dependencies: [1454, 2]
 
-// Module 9737 (PlayStationVoiceExperiment)
+// Module 9772 (PlayStationVoiceExperiment)
 import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

@@ -21,7 +21,7 @@ let set;
 
 let tmp3;
 const generateSpanId = tmp3(693);
-const f81391 = (attributes) => {
+const f81542 = (attributes) => {
   let spanId;
   let traceFlags;
   let traceId;
@@ -127,7 +127,7 @@ function spanToJSON(activeSpan) {
       mapped = undefined;
       if (links) {
         if (links.length > 0) {
-          mapped = links.map(f81391);
+          mapped = links.map(f81542);
         }
       }
       return obj2;
@@ -173,7 +173,7 @@ export function convertSpanLinksForEnvelope(_links) {
   let mapped;
   if (_links) {
     if (_links.length > 0) {
-      mapped = _links.map(f81391);
+      mapped = _links.map(f81542);
     }
   }
   return mapped;

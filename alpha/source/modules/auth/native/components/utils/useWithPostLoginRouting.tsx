@@ -1,11 +1,11 @@
-// Module ID: 7296
-// Function ID: 7297
+// Module ID: 7330
+// Function ID: 7331
 // Name: useWithPostLoginRouting
-// Dependencies: [5, 32, 19, 502, 1071, 504, 1113, 7297, 5873, 2]
+// Dependencies: [5, 32, 19, 502, 1071, 504, 1113, 7331, 5907, 2]
 // Exports: default
 
-// Module 7296 (useWithPostLoginRouting)
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5873 */;
+// Module 7330 (useWithPostLoginRouting)
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5907 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

@@ -1,14 +1,14 @@
-// Module ID: 17856
-// Function ID: 17857
+// Module ID: 17901
+// Function ID: 17902
 // Name: HashmarkIcon
-// Dependencies: [19, 21, 575, 5920, 17857, 2]
+// Dependencies: [19, 21, 575, 5954, 17902, 2]
 // Exports: HashmarkIcon
 
-// Module 17856 (HashmarkIcon)
+// Module 17901 (HashmarkIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5920 */;
-import AssetRegistry from "AssetRegistry" /* 17857 */;
+import BaseIconImage2 from "BaseIconImage" /* 5954 */;
+import AssetRegistry from "AssetRegistry" /* 17902 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

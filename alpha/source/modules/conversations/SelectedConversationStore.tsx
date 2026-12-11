@@ -1,12 +1,12 @@
-// Module ID: 11837
-// Function ID: 11838
+// Module ID: 11880
+// Function ID: 11881
 // Name: SelectedConversationStore
-// Dependencies: [5053, 11838, 572, 2]
+// Dependencies: [5087, 11881, 572, 2]
 
-// Module 11837 (SelectedConversationStore)
+// Module 11880 (SelectedConversationStore)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import ConversationConsumerStore from "ConversationConsumerStore" /* 11838 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import ConversationConsumerStore from "ConversationConsumerStore" /* 11881 */;
 import size from "module_2" /* 2 */;
 
 let _null;

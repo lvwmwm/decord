@@ -1,17 +1,17 @@
-// Module ID: 5051
-// Function ID: 5052
+// Module ID: 5085
+// Function ID: 5086
 // Name: VersionedDismissibleContentUtils
-// Dependencies: [5052, 8320, 5036, 14576, 15922, 2123, 15923, 5065, 2]
+// Dependencies: [5086, 8356, 5070, 14620, 15964, 2123, 15965, 5099, 2]
 // Exports: getVersionedDismissibleContentCurrentVersion
 
-// Module 5051 (VersionedDismissibleContentUtils)
+// Module 5085 (VersionedDismissibleContentUtils)
 import Server from "Server" /* 2123 */;
-import dismissible_content from "dismissible_content" /* 5036 */;
-import TypeUtils from "TypeUtils" /* 5065 */;
-import AppLauncherBadgeUtils from "AppLauncherBadgeUtils" /* 15922 */;
-import WideBannerDismissibleContentVersion from "WideBannerDismissibleContentVersion" /* 15923 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5052 */;
-import CollectiblesMarketingsStore from "CollectiblesMarketingsStore" /* 8320 */;
+import dismissible_content from "dismissible_content" /* 5070 */;
+import TypeUtils from "TypeUtils" /* 5099 */;
+import AppLauncherBadgeUtils from "AppLauncherBadgeUtils" /* 15964 */;
+import WideBannerDismissibleContentVersion from "WideBannerDismissibleContentVersion" /* 15965 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5086 */;
+import CollectiblesMarketingsStore from "CollectiblesMarketingsStore" /* 8356 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/dismissible_content/VersionedDismissibleContentUtils.tsx");
@@ -53,7 +53,7 @@ export function getVersionedDismissibleContentCurrentVersion(id) {
       }
     }
   }
-  const marketingBySurface = CollectiblesMarketingsStore.getMarketingBySurface(tmp(14576).CollectiblesMarketingSurface.MOBILE_SHOP_BUTTON);
+  const marketingBySurface = CollectiblesMarketingsStore.getMarketingBySurface(tmp(14620).CollectiblesMarketingSurface.MOBILE_SHOP_BUTTON);
   let num5;
   if (marketingBySurface != null) {
     num5 = marketingBySurface.version;

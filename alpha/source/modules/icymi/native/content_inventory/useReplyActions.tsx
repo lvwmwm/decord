@@ -1,28 +1,28 @@
-// Module ID: 18866
-// Function ID: 18867
+// Module ID: 18912
+// Function ID: 18913
 // Name: useReplyActions
-// Dependencies: [5, 19, 5053, 8235, 1389, 1392, 5209, 504, 8649, 9935, 7971, 18867, 5259, 8597, 6026, 18865, 5634, 5916, 1113, 16867, 8946, 11481, 8411, 18867, 2125, 2]
+// Dependencies: [5, 19, 5087, 8271, 1389, 1392, 5243, 504, 8685, 9970, 8007, 18913, 5293, 8633, 6060, 18911, 5668, 5950, 1113, 16912, 8982, 11519, 8447, 18913, 2125, 2]
 // Exports: useReplyActions
 
-// Module 18866 (useReplyActions)
+// Module 18912 (useReplyActions)
 import EmojiConstants from "EmojiConstants" /* 1392 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import MessageConstants from "MessageConstants" /* 5209 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
-import DraftStore from "DraftStore" /* 8235 */;
-import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8649 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8946 */;
-import openEmojiPickerActionSheet2 from "openEmojiPickerActionSheet" /* 11481 */;
+import MessageConstants from "MessageConstants" /* 5243 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
+import DraftStore from "DraftStore" /* 8271 */;
+import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8685 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8982 */;
+import openEmojiPickerActionSheet2 from "openEmojiPickerActionSheet" /* 11519 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4, channel, closure_4;
 
 let tmp;
-const MessageReactionsTypes = tmp(8411);
+const MessageReactionsTypes = tmp(8447);
 let react = react_mod;
 const DraftType = DraftStore.DraftType;
 const EmojiIntention = EmojiConstants.EmojiIntention;
@@ -255,7 +255,7 @@ export function useReplyActions(content) {
             obj2.feedItemActioned(obj3);
             const obj5 = { content, author: tmp, sendMessage, onPressEmoji: callback1 };
             const obj4 = ActionSheetActionCreatorsDefault;
-            obj4.openLazy(asyncRequire(18867, tmp10.paths), "ReactActionSheet", obj5);
+            obj4.openLazy(asyncRequire(18913, tmp10.paths), "ReactActionSheet", obj5);
           }
         }, items6),
       openEmojiPicker: callback2

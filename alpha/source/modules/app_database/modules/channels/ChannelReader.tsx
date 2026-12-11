@@ -1,11 +1,11 @@
-// Module ID: 5103
-// Function ID: 5104
+// Module ID: 5137
+// Function ID: 5138
 // Name: ChannelReader
-// Dependencies: [5, 3, 5082, 2]
+// Dependencies: [5, 3, 5116, 2]
 
-// Module 5103 (ChannelReader)
+// Module 5137 (ChannelReader)
 import LoggerDefault from "Logger" /* 3 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5082 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5116 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

@@ -1,24 +1,24 @@
-// Module ID: 7930
-// Function ID: 7931
+// Module ID: 7966
+// Function ID: 7967
 // Name: DomainVerifyModal
-// Dependencies: [32, 19, 17, 1071, 21, 5204, 575, 1506, 1287, 7585, 5725, 1113, 6929, 7931, 5739, 5772, 6845, 7329, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5238, 575, 1506, 1287, 7619, 5759, 1113, 6963, 7967, 5773, 5806, 6879, 7363, 2]
 // Exports: default
 
-// Module 7930 (DomainVerifyModal)
+// Module 7966 (DomainVerifyModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import useNavigation from "useNavigation" /* 1506 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7585 */;
-import DomainVerifyUtils from "DomainVerifyUtils" /* 7931 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5806 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7619 */;
+import DomainVerifyUtils from "DomainVerifyUtils" /* 7967 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -315,7 +315,7 @@ function HTTPProofScreen(proof) {
   const tmp8 = closure_9;
   if (tmp9Result) {
     const obj10 = { variant: "body-md/normal", color: "text-feedback-critical", style: tmp.error, children: tmp5 };
-    tmp9Result = tmp9(tmp2(5725).Text, obj10);
+    tmp9Result = tmp9(tmp2(5759).Text, obj10);
   }
   items[2] = tmp9Result;
   const obj11 = { style: tmp.button, children: closure_8(Button, obj12) };
@@ -368,7 +368,7 @@ function HTTPProofScreen(proof) {
       });
     }
   };
-  Button = tmp2(5739).Button;
+  Button = tmp2(5773).Button;
   intl4 = tmp2(1113).intl;
   items[3] = closure_8(View, obj11);
   const obj13 = { style: tmp.button, children: closure_8(Button2, obj14) };
@@ -379,7 +379,7 @@ function HTTPProofScreen(proof) {
       closure_2.pop();
     }
   };
-  Button2 = tmp2(5739).Button;
+  Button2 = tmp2(5773).Button;
   intl5 = tmp2(1113).intl;
   items[4] = closure_8(View, obj13);
   return tmp8(SafeAreaPaddingView, obj2);
@@ -422,7 +422,7 @@ export default function DomainVerifyModal(arg0) {
     };
     intl = onClose(1113).intl;
     obj[DOMAIN] = obj2;
-    obj3 = onClose(6845);
+    obj3 = onClose(6879);
     const PROOF_DNS = constants2.PROOF_DNS;
     const obj4 = {
       headerTitle: intl2.string(onClose(1113).t["7lo8+e"]),
@@ -434,7 +434,7 @@ export default function DomainVerifyModal(arg0) {
     };
     intl2 = onClose(1113).intl;
     obj[PROOF_DNS] = obj4;
-    obj5 = onClose(6845);
+    obj5 = onClose(6879);
     const PROOF_HTTP = constants2.PROOF_HTTP;
     const obj6 = {
       headerTitle: intl3.string(onClose(1113).t["7lo8+e"]),
@@ -446,9 +446,9 @@ export default function DomainVerifyModal(arg0) {
     };
     intl3 = onClose(1113).intl;
     obj[PROOF_HTTP] = obj6;
-    obj7 = onClose(6845);
+    obj7 = onClose(6879);
     const obj8 = { screens: obj, initialRouteName: constants2.DOMAIN, headerBackTitle: intl4.string(onClose(1113).t["13/7kX"]) };
-    const Navigator = onClose(7329).Navigator;
+    const Navigator = onClose(7363).Navigator;
     intl4 = onClose(1113).intl;
     return closure_8(Navigator, obj8);
   }

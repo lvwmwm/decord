@@ -1,15 +1,15 @@
-// Module ID: 5615
-// Function ID: 5616
+// Module ID: 5649
+// Function ID: 5650
 // Name: VideoHealthManager
-// Dependencies: [1071, 3, 5616, 5617, 5419, 1088, 2]
+// Dependencies: [1071, 3, 5650, 5651, 5453, 1088, 2]
 
-// Module 5615 (VideoHealthManager)
+// Module 5649 (VideoHealthManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import TimeUtils from "TimeUtils" /* 5419 */;
-import shared_PlatformUtils from "shared/PlatformUtils" /* 5616 */;
-import dispatchAutoDisableVideoDefault from "dispatchAutoDisableVideo" /* 5617 */;
+import TimeUtils from "TimeUtils" /* 5453 */;
+import shared_PlatformUtils from "shared/PlatformUtils" /* 5650 */;
+import dispatchAutoDisableVideoDefault from "dispatchAutoDisableVideo" /* 5651 */;
 import size from "module_2" /* 2 */;
 
 const VideoToggleState = Constants.VideoToggleState;

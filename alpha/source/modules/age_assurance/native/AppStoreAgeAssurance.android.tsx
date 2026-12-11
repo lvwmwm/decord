@@ -1,10 +1,10 @@
-// Module ID: 8181
-// Function ID: 8182
+// Module ID: 8217
+// Function ID: 8218
 // Name: AppStoreAgeAssurance
-// Dependencies: [5, 8182, 2]
+// Dependencies: [5, 8218, 2]
 
-// Module 8181 (AppStoreAgeAssurance)
-import PlayAgeSignals from "PlayAgeSignals" /* 8182 */;
+// Module 8217 (AppStoreAgeAssurance)
+import PlayAgeSignals from "PlayAgeSignals" /* 8218 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

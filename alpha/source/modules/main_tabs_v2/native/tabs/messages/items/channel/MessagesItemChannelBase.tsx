@@ -1,24 +1,24 @@
-// Module ID: 18222
-// Function ID: 18223
+// Module ID: 18267
+// Function ID: 18268
 // Name: MessagesItemChannelBase
-// Dependencies: [19, 17, 5586, 5396, 5146, 5107, 6063, 1389, 21, 5204, 575, 504, 18223, 10602, 1381, 7971, 5765, 10629, 6826, 9210, 1113, 8795, 18224, 9060, 8791, 18225, 8851, 18226, 5587, 2]
+// Dependencies: [19, 17, 5620, 5430, 5180, 5141, 6097, 1389, 21, 5238, 575, 504, 18268, 10638, 1381, 8007, 5799, 10665, 6860, 9246, 1113, 8831, 18269, 9096, 8827, 18270, 8887, 18271, 5621, 2]
 
-// Module 18222 (MessagesItemChannelBase)
+// Module 18267 (MessagesItemChannelBase)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import transitionToChannel from "transitionToChannel" /* 5765 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7971 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10629 */;
+import transitionToChannel from "transitionToChannel" /* 5799 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8007 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10665 */;
 import react from "react" /* 19 */;
-import PresenceStore from "PresenceStore" /* 5586 */;
-import ReadStateStore from "ReadStateStore" /* 5396 */;
-import RelationshipStore from "RelationshipStore" /* 5146 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6063 */;
+import PresenceStore from "PresenceStore" /* 5620 */;
+import ReadStateStore from "ReadStateStore" /* 5430 */;
+import RelationshipStore from "RelationshipStore" /* 5180 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6097 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let closure_12;

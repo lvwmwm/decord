@@ -1,9 +1,9 @@
-// Module ID: 5890
-// Function ID: 5891
+// Module ID: 5924
+// Function ID: 5925
 // Name: SignalHelpers
-// Dependencies: [5, 3, 5891, 5892, 2]
+// Dependencies: [5, 3, 5925, 5926, 2]
 
-// Module 5890 (SignalHelpers)
+// Module 5924 (SignalHelpers)
 import LoggerDefault from "Logger" /* 3 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;

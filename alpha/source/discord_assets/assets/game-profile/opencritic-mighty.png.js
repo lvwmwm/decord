@@ -1,8 +1,8 @@
-// Module ID: 9417
-// Function ID: 9418
+// Module ID: 9453
+// Function ID: 9454
 // Dependencies: [2]
 
-// Module 9417
+// Module 9453
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/game-profile/opencritic-mighty.png.js");

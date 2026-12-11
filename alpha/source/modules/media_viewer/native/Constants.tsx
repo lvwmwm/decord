@@ -1,9 +1,9 @@
-// Module ID: 8894
-// Function ID: 8895
+// Module ID: 8930
+// Function ID: 8931
 // Name: Constants
 // Dependencies: [2]
 
-// Module 8894 (Constants)
+// Module 8930 (Constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/media_viewer/native/Constants.tsx");

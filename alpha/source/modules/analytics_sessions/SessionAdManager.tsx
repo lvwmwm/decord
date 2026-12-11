@@ -1,16 +1,16 @@
-// Module ID: 16442
-// Function ID: 16443
+// Module ID: 16484
+// Function ID: 16485
 // Name: SessionAdManager
-// Dependencies: [502, 1071, 2127, 9793, 5047, 572, 1088, 1244, 9692, 1258, 2]
+// Dependencies: [502, 1071, 2127, 9828, 5081, 572, 1088, 1244, 9727, 1258, 2]
 
-// Module 16442 (SessionAdManager)
+// Module 16484 (SessionAdManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Timers from "Timers" /* 5047 */;
-import SessionAdGenerator from "SessionAdGenerator" /* 9692 */;
-import react_native from "react-native" /* 9793 */;
+import Timers from "Timers" /* 5081 */;
+import SessionAdGenerator from "SessionAdGenerator" /* 9727 */;
+import react_native from "react-native" /* 9828 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Constants from "Constants" /* 1071 */;
 import LifecycleManager from "LifecycleManager" /* 2127 */;

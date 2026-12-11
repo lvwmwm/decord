@@ -1,13 +1,13 @@
-// Module ID: 16963
-// Function ID: 16964
+// Module ID: 17008
+// Function ID: 17009
 // Name: PremiumManagePlanSetting
-// Dependencies: [8439, 1071, 11818, 1113, 16964, 2]
+// Dependencies: [8475, 1071, 11856, 1113, 17009, 2]
 
-// Module 16963 (PremiumManagePlanSetting)
+// Module 17008 (PremiumManagePlanSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
-import SettingsConstants from "SettingsConstants" /* 8439 */;
-import SettingBuilders from "SettingBuilders" /* 11818 */;
+import SettingsConstants from "SettingsConstants" /* 8475 */;
+import SettingBuilders from "SettingBuilders" /* 11856 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

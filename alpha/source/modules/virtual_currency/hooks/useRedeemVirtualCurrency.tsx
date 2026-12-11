@@ -1,59 +1,70 @@
-// Module ID: 9510
-// Function ID: 9511
+// Module ID: 9545
+// Function ID: 9546
 // Name: useRedeemVirtualCurrency
-// Dependencies: [5, 32, 19, 9511, 6000, 9507, 1113, 2]
+// Dependencies: [5, 32, 19, 9546, 6034, 9543, 1113, 2]
 // Exports: useRedeemVirtualCurrency
 
-// Module 9510 (useRedeemVirtualCurrency)
+// Module 9545 (useRedeemVirtualCurrency)
 import intl3 from "intl" /* 1113 */;
-import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import _slicedToArray from "_slicedToArray" /* 32 */;
+import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
+import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
-let closure_2, closure_3, closure_5, sku, v0, v3;
+const require = globalThis.__r;
+let _require, closure_2, closure_3, sku, v0, v3;
 
 let closure_4;
 let hasOwnProperty;
 let metroRequire;
+let _asyncToGenerator = _asyncToGenerator_mod;
+let _slicedToArray = _slicedToArray_mod;
 ({ useState: closure_4, useEffect: hasOwnProperty, useCallback: metroRequire } = react);
 let result = size.fileFinishedImporting("modules/virtual_currency/hooks/useRedeemVirtualCurrency.tsx");
 
-export function useRedeemVirtualCurrency(useOrdersAPI) {
-  let closure_4;
+export function useRedeemVirtualCurrency(arg0) {
+  let c0;
   let entitlements;
-  let error;
   let isSubmitting;
   let tmp2;
-  let tmp = _slicedToArray(closure_4(""), 2);
-  [tmp2, require] = tmp;
-  [entitlements, _asyncToGenerator] = closure_4([]);
-  const tmp5 = _slicedToArray(closure_4(null), 2);
-  [error, _slicedToArray] = tmp5;
-  [isSubmitting, closure_4] = closure_4(false);
-  useOrdersAPI = useOrdersAPI.useOrdersAPI;
-  let order = useOrdersAPI.order;
+  let obj = arg0;
+  if (arg0 === undefined) {
+    obj = {};
+  }
+  _require = undefined;
+  entitlements = undefined;
+  _asyncToGenerator = undefined;
+  _slicedToArray = undefined;
+  let error;
+  let signOrder;
+  let _reportError;
+  let onSetIsSubmitting;
+  let closure_8;
+  const tmp = _slicedToArray(error(""), 2);
+  [tmp2, c0] = tmp;
+  [entitlements, _asyncToGenerator] = error([]);
+  [isSubmitting, _slicedToArray] = error(false);
+  let order = obj.order;
   if (order == null) {
     order = null;
   }
-  const onSignFailure = useOrdersAPI.onSignFailure;
-  let obj = require("useOrderSigning");
-  const orderSigning = obj.useOrderSigning({ order, errorSource: "orb_redeem_orders_api", onSignFailure });
-  const signOrder = orderSigning.signOrder;
-  const _reportError = orderSigning.reportError;
-  if (useOrdersAPI) {
-    error = orderSigning.error;
-  }
-  const onSetIsSubmitting = useOrdersAPI.onSetIsSubmitting;
+  const onSignFailure = obj.onSignFailure;
+  let obj2 = require("useOrderSigning");
+  const orderSigning = obj2.useOrderSigning({ order, errorSource: "orb_redeem_orders_api", onSignFailure });
+  error = orderSigning.error;
+  signOrder = orderSigning.signOrder;
+  _reportError = orderSigning.reportError;
+  onSetIsSubmitting = obj.onSetIsSubmitting;
   const items = [onSetIsSubmitting];
-  const tmp10 = signOrder((arg0) => {
-    closure_4(arg0);
+  const tmp9 = _reportError((arg0) => {
+    closure_3(arg0);
     if (null != onSetIsSubmitting) {
       onSetIsSubmitting(arg0);
     }
   }, items);
-  let closure_10 = tmp10;
-  let closure_0 = _asyncToGenerator(async (skuId, loadId, arg2) => {
+  closure_8 = tmp9;
+  const _undefined = _asyncToGenerator(async (skuId, loadId, arg2) => {
+    let closure_5;
     closure_2 = arg2;
     let c7 = 0;
     let c8 = 0;
@@ -61,8 +72,8 @@ export function useRedeemVirtualCurrency(useOrdersAPI) {
     return (async function(arg0, value, arg2) {
       let obj5;
       let obj6;
-      if (c8 === 2) {
-        c8 = 3;
+      if (v3 === 2) {
+        v3 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
       } else if (tmp3 === 3) {
         if (arg0 === 1) {
@@ -74,62 +85,62 @@ export function useRedeemVirtualCurrency(useOrdersAPI) {
         }
       } else {
         try {
-          c8 = 2;
-          if (0 === v3) {
+          v3 = 2;
+          if (0 === c7) {
             if (arg0 === 1) {
-              c8 = 3;
+              v3 = 3;
               throw value;
             } else if (arg0 === 2) {
-              c8 = 3;
+              v3 = 3;
               return { value, done: true };
             } else {
               closure_3 = undefined;
               entitlements = undefined;
-              closure_1_10(true);
+              v3(true);
               const obj4 = { loadId, errorExtra: obj6 };
+              c7 = 1;
               v3 = 1;
-              c8 = 1;
               obj6 = { skuId, loadId };
-              const obj7 = { value: v0(obj4), done: false };
+              const obj7 = { value: tmp52(obj4), done: false };
               return obj7;
             }
           } else {
-            if (1 === v3) {
+            if (1 === c7) {
               if (arg0 === 1) {
-                c8 = 3;
+                v3 = 3;
                 throw value;
               } else if (arg0 === 2) {
-                c8 = 3;
+                v3 = 3;
                 return { value, done: true };
               } else {
                 closure_3 = value;
                 if ("signed" === closure_3.type) {
                   v0 = 2;
-                  v3 = 4;
-                  c8 = 1;
+                  c7 = 4;
+                  v3 = 1;
                   const obj9 = { value: obj5.fetchOrderEntitlementsWithRetry(closure_3.order.id), done: false };
                   obj5 = skuId(closure_2_1[4]);
                   return obj9;
                 } else {
-                  closure_1_10(false);
+                  v3(false);
                 }
               }
-            } else if (2 === v3) {
+            } else if (2 === c7) {
               v0 = 0;
-              closure_1_10(false);
-              throw closure_5;
+              v3(false);
+              throw tmp52;
             } else {
-              if (3 === v3) {
+              if (3 === c7) {
                 v0 = 1;
                 const obj10 = { skuId, loadId, orderId: closure_3.order.id };
-                v3(closure_5, obj10);
+                v0(tmp52, obj10);
               } else if (arg0 === 1) {
-                c8 = 3;
+                v3 = 3;
                 throw value;
               } else if (arg0 === 2) {
                 v0 = 0;
-                closure_1_10(false);
-                c8 = 3;
+                v3(false);
+                v3 = 3;
                 return { value, done: true };
               } else {
                 entitlements = value;
@@ -150,68 +161,30 @@ export function useRedeemVirtualCurrency(useOrdersAPI) {
                 }
               }
               v0 = 0;
-              closure_1_10(false);
+              v3(false);
             }
-            c8 = 3;
+            v3 = 3;
             return { value: "JSON", done: null };
           }
         } catch (tmp52) {
-          closure_5 = tmp52;
           if (0 === v0) {
-            c8 = 3;
+            v3 = 3;
             throw tmp52;
           } else if (1 === tmp54) {
-            v3 = 2;
+            c7 = 2;
           } else {
-            v3 = 3;
+            c7 = 3;
           }
         }
       }
     })();
   });
-  const items1 = [signOrder, _reportError, tmp10];
-  const tmp11 = signOrder(function() {
+  const items1 = [signOrder, _reportError, tmp9];
+  const items2 = [entitlements, error];
+  const redeemVirtualCurrency = _reportError(function() {
     return closure_0(...arguments);
   }, items1);
-  let closure_11 = tmp11;
-  const items2 = [tmp10];
-  const tmp12 = signOrder((skuId, loadId, arg2) => {
-    let closure_0;
-    require = arg2;
-    const obj = require("VirtualCurrencyActionCreators");
-    const obj2 = {
-      skuId,
-      loadId,
-      onRedeemStart() {
-        closure_1_10(true);
-        closure_1_3(null);
-      },
-      onRedeemSucceed(arg0) {
-        closure_2(arg0);
-        closure_10(false);
-        if (closure_0 != null) {
-          closure_0(arg0);
-        }
-      },
-      onRedeemFail(arg0) {
-        closure_1_3(arg0);
-        closure_1_10(false);
-      }
-    };
-    return obj.redeemVirtualCurrencyForSKU(obj2);
-  }, items2);
-  let closure_12 = tmp12;
-  const items3 = [useOrdersAPI, tmp11, tmp12];
-  const items4 = [entitlements, error];
-  const redeemVirtualCurrency = signOrder((arg0, arg1, arg2) => {
-    const tmp = useOrdersAPI;
-    if (tmp) {
-      closure_11(arg0, arg1, arg2);
-    } else {
-      closure_12(arg0, arg1, arg2);
-    }
-  }, items3);
-  useOrdersAPI(() => {
+  signOrder(() => {
     let mapped1;
     if (null == error) {
       if (null != entitlements) {
@@ -239,15 +212,15 @@ export function useRedeemVirtualCurrency(useOrdersAPI) {
           const obj2 = { amountDescription: "1 orb", redeemedItemDescription: "" + str2 + ": " + joined + ". Entitlement " + str4 + ": " + mapped1.join(", ") };
           mapped1 = arr.map((id) => id.id);
           const _HermesInternal = HermesInternal;
-          require(format(JxNFav, obj2));
+          _undefined(format(JxNFav, obj2));
         }
       }
-      require("");
+      _undefined("");
     } else {
       const intl = intl3.intl;
       const obj = { amount: "1 orb", errorMessage: tmp.message };
-      require(intl.format(intl3.t["7gHWrd"], obj));
+      _undefined(intl.format(intl3.t["7gHWrd"], obj));
     }
-  }, items4);
+  }, items2);
   return { entitlements, error, isSubmitting, responseMessage, redeemVirtualCurrency };
 }

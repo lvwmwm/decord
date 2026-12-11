@@ -1,25 +1,25 @@
-// Module ID: 9938
-// Function ID: 9939
+// Module ID: 9973
+// Function ID: 9974
 // Name: showUploadFileSizeError
-// Dependencies: [1195, 1389, 1071, 5209, 1391, 2114, 9939, 5584, 9940, 9941, 6535, 6543, 9942, 1091, 7654, 1113, 5884, 6534, 5632, 2]
+// Dependencies: [1195, 1389, 1071, 5243, 1391, 2114, 9974, 5618, 9975, 9976, 6569, 6577, 9977, 1091, 7688, 1113, 5918, 6568, 5666, 2]
 // Exports: default
 
-// Module 9938 (showUploadFileSizeError)
+// Module 9973 (showUploadFileSizeError)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import intl5 from "intl" /* 1113 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2114 */;
-import MessageConstants from "MessageConstants" /* 5209 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5584 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5632 */;
-import FileSizeUtils from "FileSizeUtils" /* 5884 */;
-import UploadUtils from "UploadUtils" /* 6534 */;
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6535 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 6543 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7654 */;
-import logMessageSendFailure from "logMessageSendFailure" /* 9939 */;
-import buildFileSizeLimitEventProperties2 from "buildFileSizeLimitEventProperties" /* 9940 */;
-import getUploaderFileSizeMetrics from "getUploaderFileSizeMetrics" /* 9941 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9942 */;
+import MessageConstants from "MessageConstants" /* 5243 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5618 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5666 */;
+import FileSizeUtils from "FileSizeUtils" /* 5918 */;
+import UploadUtils from "UploadUtils" /* 6568 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6569 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 6577 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7688 */;
+import logMessageSendFailure from "logMessageSendFailure" /* 9974 */;
+import buildFileSizeLimitEventProperties2 from "buildFileSizeLimitEventProperties" /* 9975 */;
+import getUploaderFileSizeMetrics from "getUploaderFileSizeMetrics" /* 9976 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9977 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;

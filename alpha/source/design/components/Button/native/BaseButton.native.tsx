@@ -1,20 +1,20 @@
-// Module ID: 5747
-// Function ID: 5748
+// Module ID: 5781
+// Function ID: 5782
 // Name: Button/BaseButton
-// Dependencies: [109, 19, 17, 1071, 5748, 21, 5264, 5204, 5745, 1659, 1257, 1381, 2]
+// Dependencies: [109, 19, 17, 1071, 5782, 21, 5298, 5238, 5779, 1659, 1257, 1381, 2]
 // Exports: BaseButton
 
-// Module 5747 (Button/BaseButton)
+// Module 5781 (Button/BaseButton)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import native from "native" /* 5264 */;
-import ButtonHooks from "ButtonHooks" /* 5745 */;
-import react_native from "react-native" /* 5748 */;
+import native from "native" /* 5298 */;
+import ButtonHooks from "ButtonHooks" /* 5779 */;
+import react_native from "react-native" /* 5782 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import module_1659_mod from "module_1659" /* 1659 */;
 import size from "module_2" /* 2 */;
 
@@ -115,7 +115,7 @@ export function BaseButton(style) {
   }
   let tmp12 = children;
   if (null != DARK) {
-    tmp12 = jsx(tmp4(5264).ThemeContextProvider, { theme: DARK, children });
+    tmp12 = jsx(tmp4(5298).ThemeContextProvider, { theme: DARK, children });
   }
   const items1 = [style, , , ];
   if (flag) {

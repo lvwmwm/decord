@@ -1,19 +1,19 @@
-// Module ID: 12834
-// Function ID: 12835
+// Module ID: 12877
+// Function ID: 12878
 // Name: CheckpointGuildStats
-// Dependencies: [17, 6136, 21, 5204, 575, 12827, 12587, 12797, 6756, 2]
+// Dependencies: [17, 6170, 21, 5238, 575, 12870, 12630, 12840, 6790, 2]
 // Exports: default
 
-// Module 12834 (CheckpointGuildStats)
+// Module 12877 (CheckpointGuildStats)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import CheckpointConstants from "CheckpointConstants" /* 6136 */;
-import ChatIcon from "ChatIcon" /* 6756 */;
-import MicrophoneIcon from "MicrophoneIcon" /* 12587 */;
-import CheckpointTextDefault from "CheckpointText" /* 12797 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12827 */;
+import CheckpointConstants from "CheckpointConstants" /* 6170 */;
+import ChatIcon from "ChatIcon" /* 6790 */;
+import MicrophoneIcon from "MicrophoneIcon" /* 12630 */;
+import CheckpointTextDefault from "CheckpointText" /* 12840 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12870 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

@@ -1,13 +1,13 @@
-// Module ID: 9228
-// Function ID: 9229
+// Module ID: 9264
+// Function ID: 9265
 // Name: EditGuildScheduledEventResetWarningAlert
-// Dependencies: [19, 21, 5757, 1113, 2]
+// Dependencies: [19, 21, 5791, 1113, 2]
 // Exports: default
 
-// Module 9228 (EditGuildScheduledEventResetWarningAlert)
+// Module 9264 (EditGuildScheduledEventResetWarningAlert)
 import Fragment from "Fragment" /* 21 */;
 import intl5 from "intl" /* 1113 */;
-import AlertDefault from "Alert" /* 5757 */;
+import AlertDefault from "Alert" /* 5791 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

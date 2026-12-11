@@ -1,23 +1,27 @@
-// Module ID: 15558
-// Function ID: 15559
+// Module ID: 15602
+// Function ID: 15603
 // Name: CallTransferStore
-// Dependencies: [15559, 12, 504, 572, 2]
+// Dependencies: [15603, 12, 504, 572, 2]
 
-// Module 15558 (CallTransferStore)
+// Module 15602 (CallTransferStore)
 import _mod12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import CallTransferTypes from "CallTransferTypes" /* 15559 */;
+import CallTransferTypes from "CallTransferTypes" /* 15603 */;
 import size from "module_2" /* 2 */;
 
 function reset() {
-
+  set.clear();
 }
 let obj2 = {};
+const set = new Set();
 const Store = get_initializedDefault.Store;
 class CallTransferStore extends Store {
   getDeviceInfo(arg0) {
     return obj2[arg0];
+  }
+  supportsRemoteControls(sessionId) {
+    return set.has(sessionId);
   }
 }
 const prototype = CallTransferStore.prototype;
@@ -35,10 +39,10 @@ let obj = {
       return false;
     } else {
       ({ platform, form_factor } = payload);
-      const TRANSFER_DEVICE_PLATFORMS = tmp(15559).TRANSFER_DEVICE_PLATFORMS;
+      const TRANSFER_DEVICE_PLATFORMS = tmp(15603).TRANSFER_DEVICE_PLATFORMS;
       let tmp3 = null;
       if (TRANSFER_DEVICE_PLATFORMS.includes(platform)) {
-        const TRANSFER_DEVICE_FORM_FACTORS = tmp(15559).TRANSFER_DEVICE_FORM_FACTORS;
+        const TRANSFER_DEVICE_FORM_FACTORS = tmp(15603).TRANSFER_DEVICE_FORM_FACTORS;
         tmp3 = null;
         if (TRANSFER_DEVICE_FORM_FACTORS.includes(form_factor)) {
           const obj = { platform, formFactor: form_factor, name: trimmed };
@@ -52,15 +56,27 @@ let obj = {
           tmp3 = obj;
         }
       }
-      if (null != tmp3) {
+      if (null == tmp3) {
+        return false;
+      } else {
         const tmpResult = _mod12;
-        if (!tmpResult.isEqual(obj2[from_session_id], tmp3)) {
+        const isEqualResult = tmpResult.isEqual(obj2[from_session_id], tmp3);
+        if (isEqualResult) {
+          if (set.has(from_session_id) === (true === payload.remote_controls)) {
+            return false;
+          }
+        }
+        if (!isEqualResult) {
           obj2 = {};
           const merged = Object.assign(obj2);
           obj2[from_session_id] = tmp3;
         }
+        if (true === payload.remote_controls) {
+          set.add(from_session_id);
+        } else {
+          set.delete(from_session_id);
+        }
       }
-      return false;
     }
   }
 };

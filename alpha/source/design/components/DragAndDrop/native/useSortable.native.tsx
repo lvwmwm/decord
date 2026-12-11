@@ -1,31 +1,31 @@
-// Module ID: 14946
-// Function ID: 14947
+// Module ID: 14989
+// Function ID: 14990
 // Name: useSortable
-// Dependencies: [19, 14947, 1659, 5736, 2]
+// Dependencies: [19, 14990, 1659, 5770, 1113, 2265, 2]
 // Exports: useSortable
 
-// Module 14946 (useSortable)
-import _mod1659 from "module_1659" /* 1659 */;
-import spring_spring from "spring/spring" /* 5736 */;
-import SortableListContext from "SortableListContext" /* 14947 */;
+// Module 14989 (useSortable)
+import intl4 from "intl" /* 1113 */;
+import _modDef2265 from "module_2265" /* 2265 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
+const require = globalThis.__r;
+let _require;
+
 const TRANSITION_PHYSICS = { mass: 0.5, damping: 80, stiffness: 320 };
-let closure_4 = { mass: 0.5, damping: 500, stiffness: 200 };
-let closure_5 = { top: 0, bottom: 0, left: 0, right: 0, height: 0, width: 0 };
-let closure_6 = { code: "(function useSortableNativeTsx1(){let[sizeInitialized,disabled,dragDisabled,dragSource,id,dropTarget,itemLayout,gap,withSpring,OPACITY_SPRING_PHYSICS]=this.__closure;var _dragSource,_dropTarget,_target$state,_dragSource$get$heigh,_dragSource2;if(!sizeInitialized.get()||disabled||dragDisabled)return{opacity:disabled?0.7:1,height:'auto',top:0};const isDragSource=((_dragSource=dragSource)===null||_dragSource===void 0||(_dragSource=_dragSource.get())===null||_dragSource===void 0?void 0:_dragSource.id)===id;const target=(_dropTarget=dropTarget)===null||_dropTarget===void 0?void 0:_dropTarget.get();const isDropTarget=(target===null||target===void 0?void 0:target.id)===id;const dropState=(_target$state=target===null||target===void 0?void 0:target.state)!==null&&_target$state!==void 0?_target$state:'self';const itemHeight=itemLayout.get().height;const itemWidth=itemLayout.get().width;const dragSourceHeight=(_dragSource$get$heigh=(_dragSource2=dragSource)===null||_dragSource2===void 0||(_dragSource2=_dragSource2.get())===null||_dragSource2===void 0?void 0:_dragSource2.height)!==null&&_dragSource$get$heigh!==void 0?_dragSource$get$heigh:itemHeight;const collapse=isDragSource&&dropState!=='self';const grow=isDropTarget&&dropState!=='self'&&dropState!=='drop-into';const targetHeight=collapse?0:grow?itemHeight+dragSourceHeight+gap:itemHeight;return{opacity:isDragSource?withSpring(0,OPACITY_SPRING_PHYSICS,'animate-always'):1,height:isDragSource||isDropTarget?targetHeight:itemHeight,width:itemWidth,top:grow&&dropState==='before'?dragSourceHeight+gap:0,marginBottom:collapse?0:gap};})" };
-let closure_7 = { code: "(function useSortableNativeTsx2(values){let[gestureState,isScrolling,sharedId,id,withSpring,TRANSITION_PHYSICS]=this.__closure;var _gestureState,_isScrolling;const isDragging=((_gestureState=gestureState)===null||_gestureState===void 0?void 0:_gestureState.get().mode)==='drag';const shouldAnimate=isDragging&&((_isScrolling=isScrolling)===null||_isScrolling===void 0?void 0:_isScrolling.get())===false&&sharedId.get()===id;return{animations:{originY:shouldAnimate?withSpring(values.targetOriginY,TRANSITION_PHYSICS,'animate-always'):values.targetOriginY,height:shouldAnimate?withSpring(values.targetHeight,TRANSITION_PHYSICS,'animate-always'):values.targetHeight,width:shouldAnimate?withSpring(values.targetWidth,TRANSITION_PHYSICS,'animate-always'):values.targetWidth},initialValues:{originY:values.currentOriginY,height:values.currentHeight,width:values.currentWidth}};})" };
+let closure_5 = { mass: 0.5, damping: 500, stiffness: 200 };
+let closure_6 = { top: 0, bottom: 0, left: 0, right: 0, height: 0, width: 0 };
+let closure_7 = { code: "(function useSortableNativeTsx1(){let[sizeInitialized,disabled,dragDisabled,dragSource,id,dropTarget,itemLayout,gap,withSpring,OPACITY_SPRING_PHYSICS]=this.__closure;var _dragSource,_dropTarget,_target$state,_dragSource$get$heigh,_dragSource2;if(!sizeInitialized.get()||disabled||dragDisabled)return{opacity:disabled?0.7:1,height:'auto',top:0};const isDragSource=((_dragSource=dragSource)===null||_dragSource===void 0||(_dragSource=_dragSource.get())===null||_dragSource===void 0?void 0:_dragSource.id)===id;const target=(_dropTarget=dropTarget)===null||_dropTarget===void 0?void 0:_dropTarget.get();const isDropTarget=(target===null||target===void 0?void 0:target.id)===id;const dropState=(_target$state=target===null||target===void 0?void 0:target.state)!==null&&_target$state!==void 0?_target$state:'self';const itemHeight=itemLayout.get().height;const itemWidth=itemLayout.get().width;const dragSourceHeight=(_dragSource$get$heigh=(_dragSource2=dragSource)===null||_dragSource2===void 0||(_dragSource2=_dragSource2.get())===null||_dragSource2===void 0?void 0:_dragSource2.height)!==null&&_dragSource$get$heigh!==void 0?_dragSource$get$heigh:itemHeight;const collapse=isDragSource&&dropState!=='self';const grow=isDropTarget&&dropState!=='self'&&dropState!=='drop-into';const targetHeight=collapse?0:grow?itemHeight+dragSourceHeight+gap:itemHeight;return{opacity:isDragSource?withSpring(0,OPACITY_SPRING_PHYSICS,'animate-always'):1,height:isDragSource||isDropTarget?targetHeight:itemHeight,width:itemWidth,top:grow&&dropState==='before'?dragSourceHeight+gap:0,marginBottom:collapse?0:gap};})" };
+let closure_8 = { code: "(function useSortableNativeTsx2(values){let[gestureState,isScrolling,sharedId,id,withSpring,TRANSITION_PHYSICS]=this.__closure;var _gestureState,_isScrolling;const isDragging=((_gestureState=gestureState)===null||_gestureState===void 0?void 0:_gestureState.get().mode)==='drag';const shouldAnimate=isDragging&&((_isScrolling=isScrolling)===null||_isScrolling===void 0?void 0:_isScrolling.get())===false&&sharedId.get()===id;return{animations:{originY:shouldAnimate?withSpring(values.targetOriginY,TRANSITION_PHYSICS,'animate-always'):values.targetOriginY,height:shouldAnimate?withSpring(values.targetHeight,TRANSITION_PHYSICS,'animate-always'):values.targetHeight,width:shouldAnimate?withSpring(values.targetWidth,TRANSITION_PHYSICS,'animate-always'):values.targetWidth},initialValues:{originY:values.currentOriginY,height:values.currentHeight,width:values.currentWidth}};})" };
 let size = size_mod;
 let result = size.fileFinishedImporting("design/components/DragAndDrop/native/useSortable.native.tsx");
 
 export { TRANSITION_PHYSICS };
-export function useSortable(id) {
+export function useSortable(id, accessibilityLabel) {
   let dragSource;
   let gap;
-  let items10;
-  let items11;
-  let tmp10;
+  let items12;
   let tmp11;
   let tmp12;
   let tmp13;
@@ -35,50 +35,58 @@ export function useSortable(id) {
   let tmp17;
   let tmp18;
   let tmp19;
-  let tmp26;
-  let tmp27;
+  let tmp20;
+  let tmp21;
   let tmp28;
   let tmp29;
   let tmp30;
   let tmp31;
   let tmp32;
-  let tmp9;
-  let closure_0 = id;
-  let obj = arg1;
-  if (arg1 === undefined) {
+  let tmp33;
+  let tmp34;
+  _require = id;
+  let obj = arg2;
+  if (arg2 === undefined) {
     obj = {};
   }
-  let tmp = require;
-  let tmp2 = dependencyMap;
-  let obj2 = SortableListContext;
+  let unregisterItem;
+  let tmp = _require;
+  let tmp2 = unregisterItem;
+  let obj2 = require("SortableListContext");
   const sortableListContext = obj2.useSortableListContext();
   const registerItem = sortableListContext.registerItem;
-  const unregisterItem = sortableListContext.unregisterItem;
+  unregisterItem = sortableListContext.unregisterItem;
+  const moveItem = sortableListContext.moveItem;
   const gestureState = sortableListContext.gestureState;
   const dropTarget = sortableListContext.dropTarget;
   const isScrolling = sortableListContext.isScrolling;
   const disabled = obj.disabled;
   const dragDisabled = obj.dragDisabled;
   const recyclerKey = obj.recyclerKey;
+  let obj3 = moveItem;
   ({ gap, dragSource } = sortableListContext);
-  const obj3 = _mod1659;
-  const animatedRef = obj3.useAnimatedRef();
-  const obj4 = _mod1659;
-  const sharedValue = obj4.useSharedValue(false);
-  const obj5 = _mod1659;
-  const sharedValue1 = obj5.useSharedValue(id);
-  const obj6 = _mod1659;
-  const sharedValue2 = obj6.useSharedValue(closure_5);
-  let closure_12 = react.useRef(closure_5);
-  const items = [closure_6, sharedValue, disabled, dragDisabled, dragSource, id, dropTarget, sharedValue2, gap, , ];
-  const useAnimatedStyle = _mod1659.useAnimatedStyle;
-  items[9] = spring_spring.withSpring;
-  items[10] = closure_4;
+  let ref = moveItem.useRef(accessibilityLabel);
+  ref.current = accessibilityLabel;
+  const getAccessibilityLabel = moveItem.useCallback(() => ref.current, []);
+  let obj4 = require("module_1659");
+  const animatedRef = obj4.useAnimatedRef();
+  const obj5 = require("module_1659");
+  const sharedValue = obj5.useSharedValue(false);
+  const obj6 = require("module_1659");
+  const sharedValue1 = obj6.useSharedValue(id);
+  const obj7 = require("module_1659");
+  const sharedValue2 = obj7.useSharedValue(disabled);
+  ref = moveItem.useRef(disabled);
+  let items = [dragDisabled, sharedValue, disabled, dragDisabled, dragSource, id, dropTarget, sharedValue2, gap, , ];
+  const useAnimatedStyle = require("module_1659").useAnimatedStyle;
+  const tmp10 = require("module_1659");
+  items[9] = require("spring/spring").withSpring;
+  items[10] = dropTarget;
   let c6;
   let c7;
   let c8;
   let c9;
-  [tmp9, tmp10, tmp11, tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19] = items;
+  [tmp11, tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21] = items;
   function useSortableNativeTsx1() {
     let num4;
     let num5;
@@ -87,7 +95,7 @@ export function useSortable(id) {
       if (!tmp) {
         const tmp2 = c2;
         if (!tmp2) {
-          let id;
+          id = undefined;
           if (c3 != null) {
             const value = obj.get();
             if (value != null) {
@@ -159,13 +167,13 @@ export function useSortable(id) {
     }
     return { opacity, height: "auto", top: 0 };
   }
-  const items1 = [tmp10, tmp11, tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19];
+  const items1 = [tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21];
   useSortableNativeTsx1.__closure = items1;
   useSortableNativeTsx1.__workletHash = 11794252154947;
-  useSortableNativeTsx1.__initData = tmp9;
+  useSortableNativeTsx1.__initData = tmp11;
   const animatedStyle = useAnimatedStyle(useSortableNativeTsx1);
   const items2 = [sharedValue2, sharedValue];
-  const callback = obj7.useCallback((arg0) => {
+  const callback1 = obj3.useCallback((arg0) => {
     const current = ref.current;
     let top = arg0.y;
     const tmp = ref;
@@ -193,8 +201,8 @@ export function useSortable(id) {
     const result1 = sharedValue2.set(size);
     return size;
   }, items2);
-  const items3 = [animatedRef, callback];
-  const callback1 = obj7.useCallback(() => {
+  const items3 = [animatedRef, callback1];
+  const callback2 = obj3.useCallback(() => {
     const obj = {};
     const current = animatedRef.current;
     if (current != null) {
@@ -203,10 +211,11 @@ export function useSortable(id) {
         obj.y = y;
       });
     }
-    return callback(obj);
+    return callback1(obj);
   }, items3);
-  const items4 = [id, sharedValue1, disabled, dragDisabled, recyclerKey, gestureState, dropTarget, registerItem, unregisterItem, callback, callback1];
-  const callback2 = obj7.useCallback((arg0) => {
+  const items4 = [getAccessibilityLabel, id, sharedValue1, disabled, dragDisabled, recyclerKey, gestureState, dropTarget, registerItem, unregisterItem, callback1, callback2];
+  const callback3 = obj3.useCallback((arg0) => {
+    let tmp17;
     let mode;
     if (gestureState != null) {
       mode = obj.get().mode;
@@ -226,44 +235,45 @@ export function useSortable(id) {
     }
     if ("drag" !== mode) {
       if (!tmp3) {
-        const tmp5 = null != sharedValue1.get() && obj3.get() !== closure_0;
+        const tmp5 = null != sharedValue1.get() && obj3.get() !== id;
         if (tmp5) {
           unregisterItem(sharedValue1.get());
-          const result = obj3.set(closure_0);
+          const result = obj3.set(id);
         }
-        let tmp18 = true === disabled;
-        const tmp13 = callback(arg0);
-        const tmp14 = registerItem;
-        if (!tmp18) {
-          tmp18 = true === dragDisabled;
+        const obj4 = { layout: callback1(arg0), updateLayout: callback2, disabled: tmp17, recyclerKey, getAccessibilityLabel };
+        tmp17 = true === disabled;
+        const tmp13 = registerItem;
+        const tmp14 = id;
+        if (!tmp17) {
+          tmp17 = true === dragDisabled;
         }
-        tmp14(closure_0, tmp13, callback1, tmp18, recyclerKey);
+        tmp13(tmp14, obj4);
       }
     }
   }, items4);
-  const items5 = [callback2];
-  const callback3 = obj7.useCallback((nativeEvent) => {
+  const items5 = [callback3];
+  const callback4 = obj3.useCallback((nativeEvent) => {
     const layout = nativeEvent.nativeEvent.layout;
     const point = { x: layout.x, y: layout.y };
-    callback2(point);
+    callback3(point);
   }, items5);
-  const items6 = [callback2];
-  const callback4 = obj7.useCallback((nativeEvent) => {
+  const items6 = [callback3];
+  const callback5 = obj3.useCallback((nativeEvent) => {
     const layout = nativeEvent.nativeEvent.layout;
     size = { width: layout.width, height: layout.height };
-    callback2(size);
+    callback3(size);
   }, items6);
-  const items7 = [closure_7, gestureState, isScrolling, sharedValue1, id, , ];
-  const useCallback = react.useCallback;
-  items7[5] = spring_spring.withSpring;
-  items7[6] = obj;
+  const items7 = [recyclerKey, gestureState, isScrolling, sharedValue1, id, , ];
+  const useCallback = obj3.useCallback;
+  items7[5] = tmp(tmp2[3]).withSpring;
+  items7[6] = gestureState;
   let c0;
   let c1;
   let c2;
   let c3;
   let c4;
   let c5;
-  [tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32] = items7;
+  [tmp28, tmp29, tmp30, tmp31, tmp32, tmp33, tmp34] = items7;
   function useSortableNativeTsx2(originY) {
     let targetHeight;
     let targetOriginY;
@@ -303,17 +313,56 @@ export function useSortable(id) {
     }
     return { animations: size, initialValues: { originY: originY.currentOriginY, height: originY.currentHeight, width: originY.currentWidth } };
   }
-  const items8 = [tmp27, tmp28, tmp29, tmp30, tmp31, tmp32];
+  const items8 = [tmp29, tmp30, tmp31, tmp32, tmp33, tmp34];
   useSortableNativeTsx2.__closure = items8;
   useSortableNativeTsx2.__workletHash = 2616028836554;
-  useSortableNativeTsx2.__initData = tmp26;
+  useSortableNativeTsx2.__initData = tmp28;
   const items9 = [id, sharedValue1, gestureState, isScrolling];
-  const callback5 = useCallback(useSortableNativeTsx2, items9);
-  const effect = obj7.useEffect(() => () => {
-    unregisterItem(closure_1_0);
+  const callback6 = useCallback(useSortableNativeTsx2, items9);
+  const effect = obj3.useEffect(() => () => {
+    unregisterItem(id);
   }, []);
-  const obj8 = { animatedWrapperProps: react.useMemo(() => ({ ref: animatedRef, style: animatedStyle, layout: callback5, onLayout: callback3 }), items10), itemProps: react.useMemo(() => ({ onLayout: callback4 }), items11) };
-  items10 = [animatedRef, animatedStyle, callback5, callback3];
-  items11 = [callback4];
+  const items10 = [animatedRef, animatedStyle, callback6, callback4];
+  const items11 = [id, disabled, dragDisabled, moveItem];
+  const memo = obj3.useMemo(() => ({ ref: animatedRef, style: animatedStyle, layout: callback6, onLayout: callback4 }), items10);
+  const memo1 = obj3.useMemo(() => {
+    let intl;
+    let intl2;
+    let intl3;
+    let items;
+    const tmp = disabled;
+    if (!tmp) {
+      let obj;
+      const tmp2 = dragDisabled;
+      if (!tmp2) {
+        obj = {
+          accessibilityHint: intl.string(_modDef2265.IdLbJn),
+          accessibilityActions: items,
+          onAccessibilityAction(nativeEvent) {
+                const actionName = nativeEvent.nativeEvent.actionName;
+                if ("move-up" === actionName) {
+                  moveItem(id, "up");
+                } else if ("move-down" === actionName) {
+                  moveItem(id, "down");
+                }
+              }
+        };
+        intl = intl4.intl;
+        const obj2 = { name: "move-up", label: intl2.string(_modDef2265.mRmvIb) };
+        intl2 = intl4.intl;
+        items = [obj2, ];
+        const obj3 = { name: "move-down", label: intl3.string(_modDef2265.xjVHBb) };
+        intl3 = intl4.intl;
+        items[1] = obj3;
+      }
+      return obj;
+    }
+    obj = { accessibilityHint: "t", accessibilityActions: "color", onAccessibilityAction: "paths" };
+  }, items11);
+  const accessibilityHint = memo1.accessibilityHint;
+  const accessibilityActions = memo1.accessibilityActions;
+  const onAccessibilityAction = memo1.onAccessibilityAction;
+  const obj8 = { animatedWrapperProps: memo, itemProps: obj3.useMemo(() => ({ onLayout: callback5, disabled: true === disabled, accessibilityHint, accessibilityActions, onAccessibilityAction }), items12) };
+  items12 = [callback5, disabled, accessibilityHint, accessibilityActions, onAccessibilityAction];
   return obj8;
 }

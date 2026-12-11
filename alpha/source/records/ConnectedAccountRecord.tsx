@@ -1,9 +1,9 @@
-// Module ID: 7437
-// Function ID: 7438
+// Module ID: 7471
+// Function ID: 7472
 // Name: ConnectedAccountRecord
 // Dependencies: [1409, 2]
 
-// Module 7437 (ConnectedAccountRecord)
+// Module 7471 (ConnectedAccountRecord)
 import Record from "Record" /* 1409 */;
 import size from "module_2" /* 2 */;
 

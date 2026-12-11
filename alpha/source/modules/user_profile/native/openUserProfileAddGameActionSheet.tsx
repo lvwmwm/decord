@@ -1,12 +1,12 @@
-// Module ID: 14912
-// Function ID: 14913
+// Module ID: 14955
+// Function ID: 14956
 // Name: openUserProfileAddGameActionSheet
-// Dependencies: [5634, 14913, 2125, 2]
+// Dependencies: [5668, 14956, 2125, 2]
 // Exports: default
 
-// Module 14912 (openUserProfileAddGameActionSheet)
+// Module 14955 (openUserProfileAddGameActionSheet)
 import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
 import size from "module_2" /* 2 */;
 
 const UserProfileAddGameActionSheet = "UserProfileAddGameActionSheet";
@@ -14,6 +14,6 @@ const result = size.fileFinishedImporting("modules/user_profile/native/openUserP
 
 export default function openUserProfileAddGameActionSheet(arg0) {
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequire(14913, dependencyMap.paths), UserProfileAddGameActionSheet, arg0);
+  obj.openLazy(asyncRequire(14956, dependencyMap.paths), UserProfileAddGameActionSheet, arg0);
 };
 export const USER_PROFILE_ADD_GAME_ACTION_SHEET_KEY = "UserProfileAddGameActionSheet";

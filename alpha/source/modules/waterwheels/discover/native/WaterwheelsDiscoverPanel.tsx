@@ -1,28 +1,28 @@
-// Module ID: 18473
-// Function ID: 18474
+// Module ID: 18518
+// Function ID: 18519
 // Name: WaterwheelsDiscoverPanel
-// Dependencies: [5, 32, 19, 17, 1248, 8934, 502, 1389, 8947, 1071, 21, 5204, 575, 17144, 18474, 8946, 18478, 18486, 8949, 5634, 18489, 18494, 8227, 18506, 7587, 18532, 18533, 1113, 2685, 8944, 504, 18512, 18241, 12079, 1244, 2]
+// Dependencies: [5, 32, 19, 17, 1248, 8970, 502, 1389, 8983, 1071, 21, 5238, 575, 17189, 18519, 8982, 18523, 18531, 8985, 5668, 18534, 18539, 8263, 18551, 7621, 18577, 18578, 1113, 2687, 8980, 504, 18557, 18286, 12122, 1244, 2]
 // Exports: default
 
-// Module 18473 (WaterwheelsDiscoverPanel)
+// Module 18518 (WaterwheelsDiscoverPanel)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
-import openUserSettings from "openUserSettings" /* 8227 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8949 */;
-import WaterwheelsDiscoverCardDefault from "WaterwheelsDiscoverCard" /* 18494 */;
-import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18512 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
+import openUserSettings from "openUserSettings" /* 8263 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8985 */;
+import WaterwheelsDiscoverCardDefault from "WaterwheelsDiscoverCard" /* 18539 */;
+import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18557 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
-import ICYMIStore from "ICYMIStore" /* 8934 */;
+import ICYMIStore from "ICYMIStore" /* 8970 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1389 */;
-import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8947 */;
+import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8983 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let c1, c4, closure_2, closure_4, currentUser, dependencyMap, disposeResult, sum;
@@ -80,9 +80,9 @@ function WaterwheelsDiscoverFeed(enabled) {
   const tmp = closure_21();
   const tmp2 = youBarTotalHeight;
   const tmp3 = dependencyMap;
-  let obj = youBarTotalHeight(17144);
+  let obj = youBarTotalHeight(17189);
   youBarTotalHeight = obj.useYouBarTotalHeight();
-  let obj2 = youBarTotalHeight(18474);
+  let obj2 = youBarTotalHeight(18519);
   let waterwheelsActions = obj2.useWaterwheelsActions();
   let obj3 = trackAction;
   let tmp6 = _slicedToArray(trackAction.useState(false), 2);
@@ -295,10 +295,10 @@ function WaterwheelsDiscoverFeed(enabled) {
       }
     }
   }), []);
-  let tmp12 = waterwheelsActions(18478)(enabled);
+  let tmp12 = waterwheelsActions(18523)(enabled);
   ({ snapshot, entries, status, retry } = tmp12);
   let tmp14 = null;
-  const tmp13 = waterwheelsActions(18486);
+  const tmp13 = waterwheelsActions(18531);
   if (snapshot.hasSnapshot) {
     let str = snapshot.loadId;
     if (str == null) {
@@ -310,7 +310,7 @@ function WaterwheelsDiscoverFeed(enabled) {
   trackAction = tmp13Result.trackAction;
   ({ trackScroll: c6, visible, viewabilityConfigCallbackPairs } = tmp13Result);
   ref = obj3.useRef(false);
-  const tmp2Result = tmp2(18478);
+  const tmp2Result = tmp2(18523);
   const waterwheelsDiscoverInitialRequest = tmp2Result.useWaterwheelsDiscoverInitialRequest(enabled, visible, snapshot);
   const useCallback = obj3.useCallback;
   let closure_0 = tmp9((arg0, arg1, arg2) => {
@@ -502,12 +502,12 @@ function WaterwheelsDiscoverFeed(enabled) {
   let tmp23 = closure_17;
   let tmp24 = closure_16;
   let tmp25 = closure_15;
-  const items6 = [closure_15(tmp11(18506), { status }), ];
+  const items6 = [closure_15(tmp11(18551), { status }), ];
   let obj4 = { style: tmp.feed, children: tmp25(FlashList, obj5, str3) };
   let tmp26 = ref;
   let tmp27 = "cards" === status;
   let tmp28 = entries;
-  FlashList = tmp2(7587).FlashList;
+  FlashList = tmp2(7621).FlashList;
   if (!tmp27) {
     tmp28 = closure_19;
   }
@@ -534,24 +534,24 @@ function WaterwheelsDiscoverFeed(enabled) {
       }
     },
     viewabilityConfigCallbackPairs,
-    accessibilityLabel: intl.string(tmp11(2685)["EZRv/H"])
+    accessibilityLabel: intl.string(tmp11(2687)["EZRv/H"])
   };
   obj7 = { refreshing: tmp7, onRefresh: callback, tintColor: tmp.refreshSpinner.color };
-  items7 = [tmp25(tmp11(18532), {}), ];
+  items7 = [tmp25(tmp11(18577), {}), ];
   let tmp25Result = null;
   if (tmp27) {
     let str2 = "error";
     tmp25Result = null;
     if ("error" === snapshot.status) {
       let obj8 = { onRetry: retry, retryAfterAt: snapshot.retryAfterAt };
-      tmp25Result = tmp25(tmp2(18533).WaterwheelsDiscoverRefreshError, obj8);
+      tmp25Result = tmp25(tmp2(18578).WaterwheelsDiscoverRefreshError, obj8);
     }
   }
   items7[1] = tmp25Result;
   tmp25Result2 = null;
   if ("cards" !== status) {
     const obj9 = { status, onRetry: retry, retryAfterAt: snapshot.retryAfterAt };
-    tmp25Result2 = tmp25(tmp11(18533), obj9);
+    tmp25Result2 = tmp25(tmp11(18578), obj9);
   }
   ({ contentContainer: obj6.contentContainerStyle, scrollIndicator: obj6.scrollIndicatorInsets } = memo);
   intl = tmp2(1113).intl;
@@ -590,7 +590,7 @@ export default function WaterwheelsDiscoverPanel(style) {
   let waterwheelsDiscoverEnabled;
   style = style.style;
   let tmp = closure_21();
-  let obj = waterwheelsDiscoverEnabled(8944);
+  let obj = waterwheelsDiscoverEnabled(8980);
   waterwheelsDiscoverEnabled = obj.useWaterwheelsDiscoverEnabled(WaterwheelsDiscoverPanel_str);
   const items = [AuthenticationStore, UserStore, ApexExperimentStore];
   const obj2 = waterwheelsDiscoverEnabled(504);
@@ -613,11 +613,11 @@ export default function WaterwheelsDiscoverPanel(style) {
   }, items1);
   const obj3 = { style, children: tmp7Result };
   tmp7Result = null;
-  const tmp8 = gateReady(18241);
+  const tmp8 = gateReady(18286);
   if (waterwheelsDiscoverEnabled) {
     const obj4 = { style: tmp.content, children: closure_15(ErrorBoundary, obj5, userId) };
     obj5 = {
-      onReset: waterwheelsDiscoverEnabled(18478).retryWaterwheelsDiscover,
+      onReset: waterwheelsDiscoverEnabled(18523).retryWaterwheelsDiscover,
       onError(arg0) {
           const obj = gateReady(dependencyMap[34]);
           return obj.captureException(arg0, { tags: { feature: "waterwheels_discover" } });
@@ -627,7 +627,7 @@ export default function WaterwheelsDiscoverPanel(style) {
         },
       children: closure_15(WaterwheelsDiscoverFeed, obj6)
     };
-    ErrorBoundary = tmp2(12079).ErrorBoundary;
+    ErrorBoundary = tmp2(12122).ErrorBoundary;
     obj6 = { enabled: waterwheelsDiscoverEnabled };
     tmp7Result = tmp7(closure_7, obj4);
   }

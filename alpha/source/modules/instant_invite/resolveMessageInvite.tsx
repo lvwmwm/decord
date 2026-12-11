@@ -1,18 +1,18 @@
-// Module ID: 20314
-// Function ID: 20315
+// Module ID: 20362
+// Function ID: 20363
 // Name: resolveMessageInvite
-// Dependencies: [32, 5, 5823, 1071, 3, 15069, 5824, 510, 7942, 12988, 2]
+// Dependencies: [32, 5, 5857, 1071, 3, 15113, 5858, 510, 7978, 13031, 2]
 // Exports: default, isMessageInviteBudgetSpent, watchMessageInvite
 
-// Module 20314 (resolveMessageInvite)
+// Module 20362 (resolveMessageInvite)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage2 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1071 */;
-import InviteCodeUtils from "InviteCodeUtils" /* 5824 */;
-import inviteLookupCooldown from "inviteLookupCooldown" /* 15069 */;
+import InviteCodeUtils from "InviteCodeUtils" /* 5858 */;
+import inviteLookupCooldown from "inviteLookupCooldown" /* 15113 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import InviteStore from "InviteStore" /* 5823 */;
+import InviteStore from "InviteStore" /* 5857 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -309,7 +309,7 @@ function isMessageInviteLookupPending(inviteKey) {
 }
 function tryReserve(arg0, arg1, aborted) {
   let closure_0;
-  const f121648 = (fn) => {
+  const f121888 = (fn) => {
     inviteKey = fn;
     function abort() {
       set.delete(obj);
@@ -376,7 +376,7 @@ function tryReserve(arg0, arg1, aborted) {
             let closure_1 = aborted;
             const self3 = this;
             const self4 = this;
-            str4 = new Promise(f121648);
+            str4 = new Promise(f121888);
           } else {
             str4 = "reserved";
             if (length + tmp3.size >= tmp10) {
@@ -384,7 +384,7 @@ function tryReserve(arg0, arg1, aborted) {
               closure_1 = aborted;
               const self = this;
               const self2 = this;
-              str4 = new Promise(f121648);
+              str4 = new Promise(f121888);
             }
           }
           str3 = str4;
@@ -864,7 +864,7 @@ export function watchMessageInvite(arg0, extraOptions, arg2, arg3) {
   if (signal != null) {
     const listener = signal.addEventListener("abort", cancelOrphanedLookup, { once: true });
   }
-  const f121650 = () => {
+  const f121890 = () => {
     const signal = obj.signal;
     const tmp = obj;
     if (signal != null) {
@@ -890,7 +890,7 @@ export function watchMessageInvite(arg0, extraOptions, arg2, arg3) {
   retry();
   return () => {
     abortController.abort();
-    f121650();
+    f121890();
     set1.delete(retry);
     const tmp4 = 0 === set1.size && null != c3;
     if (tmp4) {

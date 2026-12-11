@@ -1,12 +1,12 @@
-// Module ID: 5049
-// Function ID: 5050
+// Module ID: 5083
+// Function ID: 5084
 // Name: isActionRequired
-// Dependencies: [5045, 5046, 2]
+// Dependencies: [5079, 5080, 2]
 // Exports: default
 
-// Module 5049 (isActionRequired)
-import LoginRequiredActionStore from "LoginRequiredActionStore" /* 5045 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 5046 */;
+// Module 5083 (isActionRequired)
+import LoginRequiredActionStore from "LoginRequiredActionStore" /* 5079 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 5080 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/core/isActionRequired.tsx");

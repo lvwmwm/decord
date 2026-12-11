@@ -1,10 +1,10 @@
-// Module ID: 11664
-// Function ID: 11665
+// Module ID: 11702
+// Function ID: 11703
 // Name: Constants
 // Dependencies: [1113, 2]
 // Exports: getInappropriateConversationsSafetyTips, getSafetyToolsActionSheetKey, getStrangerDangerSafetyTips
 
-// Module 11664 (Constants)
+// Module 11702 (Constants)
 import intl4 from "intl" /* 1113 */;
 import size from "module_2" /* 2 */;
 
@@ -24,7 +24,6 @@ export const CRISIS_TEXT_LINE_URL = "https://www.crisistextline.org/";
 export const CRISIS_TEXT_LINE_SMS_URI = "sms:741-741?body=DISCORD";
 export const NOFILTR_URL = "https://nofiltr.org/resources-hub/";
 export const THROUGHLINE_URL = "https://discord.findahelpline.com/";
-export const REPORTED_USER_CONFIRMATION_TOAST_KEY = "STRANGER_DANGER_WARNING_REPORTED_USER_CONFIRMED";
 export const MODAL_LOCATION_CONTEXT_MOBILE = "InappropriateConversationModal-mobile";
 export const MODAL_LOCATION_CONTEXT_WEB = "InappropriateConversationModal-web";
 export const ACTION_SHEET_CONTEXT_MOBILE = "SafetyToolsActionSheet-mobile";

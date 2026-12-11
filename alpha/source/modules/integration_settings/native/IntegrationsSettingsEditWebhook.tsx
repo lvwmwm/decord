@@ -1,32 +1,32 @@
-// Module ID: 19705
-// Function ID: 19706
+// Module ID: 19752
+// Function ID: 19753
 // Name: IntegrationsSettingsEditWebhook
-// Dependencies: [19, 5134, 5136, 5146, 1389, 1071, 21, 5204, 575, 5264, 1381, 9051, 6845, 9037, 1113, 19698, 11590, 1287, 7661, 5633, 5757, 5725, 8206, 5724, 19706, 1416, 6930, 6908, 6817, 5821, 1188, 6715, 1506, 7370, 2]
+// Dependencies: [19, 5168, 5170, 5180, 1389, 1071, 21, 5238, 575, 5298, 1381, 9087, 6879, 9073, 1113, 19745, 11628, 1287, 7695, 5667, 5791, 5759, 8242, 5758, 19753, 1416, 6964, 6942, 6851, 5855, 1188, 6749, 1506, 7404, 2]
 // Exports: default
 
-// Module 19705 (IntegrationsSettingsEditWebhook)
+// Module 19752 (IntegrationsSettingsEditWebhook)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import useNavigation from "useNavigation" /* 1506 */;
-import GuildChannelStore from "GuildChannelStore" /* 5134 */;
-import native from "native" /* 5264 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5633 */;
-import AlertDefault from "Alert" /* 5757 */;
-import NavScrim from "NavScrim" /* 7370 */;
-import ClipboardUtils from "ClipboardUtils" /* 7661 */;
-import HeaderShared from "HeaderShared" /* 9037 */;
-import PressableNavigatorModalIconDefault from "PressableNavigatorModalIcon" /* 9051 */;
-import openChannelPickerDefault from "openChannelPicker" /* 11590 */;
-import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19698 */;
+import GuildChannelStore from "GuildChannelStore" /* 5168 */;
+import native from "native" /* 5298 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5667 */;
+import AlertDefault from "Alert" /* 5791 */;
+import NavScrim from "NavScrim" /* 7404 */;
+import ClipboardUtils from "ClipboardUtils" /* 7695 */;
+import HeaderShared from "HeaderShared" /* 9073 */;
+import PressableNavigatorModalIconDefault from "PressableNavigatorModalIcon" /* 9087 */;
+import openChannelPickerDefault from "openChannelPicker" /* 11628 */;
+import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19745 */;
 import react from "react" /* 19 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
-import RelationshipStore from "RelationshipStore" /* 5146 */;
+import PermissionStore from "PermissionStore" /* 5170 */;
+import RelationshipStore from "RelationshipStore" /* 5180 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -41,7 +41,7 @@ let obj2;
 let obj3;
 let tmp8;
 let unpackModuleId;
-const IconLabelBlockDefault = tmp8(19706);
+const IconLabelBlockDefault = tmp8(19753);
 let closure_3 = GuildChannelStore.GUILD_SELECTABLE_CHANNELS_KEY;
 ({ Endpoints: metroImportDefault, NON_USER_BOT_DISCRIMINATOR: metroImportAll, Permissions: c9, WebhookTypes: c10 } = Constants);
 ({ jsx: unpackModuleId, jsxs: closure_12, Fragment: map1 } = Fragment);
@@ -282,7 +282,7 @@ class EditWebhook extends PureComponent {
     ({ name, channel, errors } = state);
     const webhookType = props.webhookType;
     ({ avatar, copied } = state);
-    const Text = webhookId(5725).Text;
+    const Text = webhookId(5759).Text;
     const intl = webhookId(1113).intl;
     const string = intl.string;
     const t = webhookId(1113).t;
@@ -294,9 +294,9 @@ class EditWebhook extends PureComponent {
     let obj = { style: tmp.form, contentContainerStyle: items, children: tmp7(Stack, obj2) };
     items = [{ paddingTop: 16 }, self.props.contentContainerStyle];
     const tmp2Result = closure_11(Text, { variant: "body-sm/medium", color: "text-link", children: stringResult });
-    const Form = tmp3(8206).Form;
+    const Form = tmp3(8242).Form;
     obj2 = { spacing: nativeDefault.space.PX_24, style: { paddingHorizontal: tmp.row.padding }, children: items1 };
-    Stack = tmp3(5724).Stack;
+    Stack = tmp3(5758).Stack;
     let tmp2Result3 = null;
     tmp7 = closure_12;
     if (webhookType !== constants.CHANNEL_FOLLOWER) {
@@ -319,7 +319,7 @@ class EditWebhook extends PureComponent {
     }
     items1 = [tmp2Result3, , , , ];
     const obj5 = { label: intl3.string(webhookId(1113).t.ukdxuo), value: name, onChange: self.handleNameChange, errorMessage: first };
-    const TextInput = tmp3(6930).TextInput;
+    const TextInput = tmp3(6964).TextInput;
     intl3 = tmp3(1113).intl;
     first = undefined;
     if (undefined !== errors) {
@@ -329,22 +329,22 @@ class EditWebhook extends PureComponent {
     }
     items1[1] = closure_11(TextInput, obj5);
     const obj6 = { title: intl4.string(webhookId(1113).t.GK18KJ), hasIcons: true, children: closure_11(TableRow, obj7) };
-    const TableRowGroup = tmp3(6908).TableRowGroup;
+    const TableRowGroup = tmp3(6942).TableRowGroup;
     intl4 = tmp3(1113).intl;
     obj7 = { label: tmp3Result.computeChannelName(channel, UserStore, RelationshipStore), arrow: true, onPress: self.handleChannelChange, icon: closure_11(Icon, obj8) };
-    TableRow = tmp3(6817).TableRow;
-    tmp3Result = webhookId(5821);
+    TableRow = tmp3(6851).TableRow;
+    tmp3Result = webhookId(5855);
     obj8 = { size: webhookId(1188).Icon.Sizes.CUSTOM, source: tmp3Result3.getChannelIcon(channel), style: tmp.channelIcon };
     Icon = tmp3(1188).Icon;
-    tmp3Result3 = webhookId(6715);
+    tmp3Result3 = webhookId(6749);
     items1[2] = closure_11(TableRowGroup, obj6);
     let tmp2Result4 = null;
     if (null != token) {
       const obj9 = { title: intl5.string(webhookId(1113).t.SFdvF1), hasIcons: false, children: closure_11(TableRow2, obj10) };
-      const TableRowGroup2 = tmp3(6908).TableRowGroup;
+      const TableRowGroup2 = tmp3(6942).TableRowGroup;
       intl5 = tmp3(1113).intl;
       obj10 = { label: "" + aPIBaseURL + closure_7.WEBHOOK_INTEGRATION(webhookId, token), onPress: self.handleCopyUrl, trailing: tmp2Result };
-      TableRow2 = tmp3(6817).TableRow;
+      TableRow2 = tmp3(6851).TableRow;
       const tmp3Result4 = webhookId(1287);
       aPIBaseURL = tmp3Result4.getAPIBaseURL(false);
       const _HermesInternal = HermesInternal;
@@ -352,9 +352,9 @@ class EditWebhook extends PureComponent {
     }
     items1[3] = tmp2Result4;
     const obj11 = { hasIcons: false, children: closure_11(TableRow3, obj12) };
-    const TableRowGroup3 = tmp3(6908).TableRowGroup;
+    const TableRowGroup3 = tmp3(6942).TableRowGroup;
     obj12 = { variant: "danger", onPress: self.handleDeleteWebhook, label: intl6.string(webhookId(1113).t.oyYWHE) };
-    TableRow3 = tmp3(6817).TableRow;
+    TableRow3 = tmp3(6851).TableRow;
     intl6 = tmp3(1113).intl;
     items1[4] = closure_11(TableRowGroup3, obj11);
     return closure_11(Form, obj);

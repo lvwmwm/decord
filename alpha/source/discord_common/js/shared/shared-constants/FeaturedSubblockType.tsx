@@ -1,9 +1,9 @@
-// Module ID: 8340
-// Function ID: 8341
+// Module ID: 8376
+// Function ID: 8377
 // Name: FeaturedSubblockType
 // Dependencies: [2]
 
-// Module 8340 (FeaturedSubblockType)
+// Module 8376 (FeaturedSubblockType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/FeaturedSubblockType.tsx");

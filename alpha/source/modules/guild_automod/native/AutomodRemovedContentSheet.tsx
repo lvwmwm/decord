@@ -1,19 +1,19 @@
-// Module ID: 20195
-// Function ID: 20196
+// Module ID: 20243
+// Function ID: 20244
 // Name: AutomodRemovedContentSheet
-// Dependencies: [19, 17, 1071, 21, 8369, 5204, 575, 1113, 6133, 7669, 7612, 10000, 5725, 2]
+// Dependencies: [19, 17, 1071, 21, 8405, 5238, 575, 1113, 6167, 7703, 7646, 10042, 5759, 2]
 // Exports: default
 
-// Module 20195 (AutomodRemovedContentSheet)
+// Module 20243 (AutomodRemovedContentSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6133 */;
-import RowGeneratorDefault from "RowGenerator" /* 8369 */;
-import ChatItemDefault from "ChatItem" /* 10000 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6167 */;
+import RowGeneratorDefault from "RowGenerator" /* 8405 */;
+import ChatItemDefault from "ChatItem" /* 10042 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -72,8 +72,8 @@ export default function AutomodRemovedContentSheet(action) {
     return messageRecord;
   }, items);
   const tmp5 = message;
-  const ActionSheet = message(7669).ActionSheet;
-  const BottomSheetTitleHeader = message(7612).BottomSheetTitleHeader;
+  const ActionSheet = message(7703).ActionSheet;
+  const BottomSheetTitleHeader = message(7646).BottomSheetTitleHeader;
   let intl = message(1113).intl;
   const string = intl.string;
   if (null != thread) {
@@ -94,7 +94,7 @@ export default function AutomodRemovedContentSheet(action) {
     tmp4Result = tmp4(tmp8, obj4);
   } else {
     const obj6 = { variant: "body-md/normal", color: "text-default", children: notice };
-    tmp4Result = tmp4(tmp5(5725).Text, obj6);
+    tmp4Result = tmp4(tmp5(5759).Text, obj6);
   }
   return jsx(ActionSheet, obj2);
 };

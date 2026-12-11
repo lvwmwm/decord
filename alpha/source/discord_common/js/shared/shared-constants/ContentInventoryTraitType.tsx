@@ -1,9 +1,9 @@
-// Module ID: 8654
-// Function ID: 8655
+// Module ID: 8690
+// Function ID: 8691
 // Name: ContentInventoryTraitType
 // Dependencies: [2]
 
-// Module 8654 (ContentInventoryTraitType)
+// Module 8690 (ContentInventoryTraitType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ContentInventoryTraitType.tsx");

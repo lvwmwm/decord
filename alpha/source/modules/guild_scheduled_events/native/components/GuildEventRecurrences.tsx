@@ -1,18 +1,18 @@
-// Module ID: 9238
-// Function ID: 9239
+// Module ID: 9274
+// Function ID: 9275
 // Name: GuildEventRecurrences
-// Dependencies: [19, 17, 21, 5204, 575, 9239, 5725, 1113, 11, 9241, 5739, 2]
+// Dependencies: [19, 17, 21, 5238, 575, 9275, 5759, 1113, 11, 9277, 5773, 2]
 // Exports: default
 
-// Module 9238 (GuildEventRecurrences)
+// Module 9274 (GuildEventRecurrences)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
-import useGuildEventRecurrencesDefault from "useGuildEventRecurrences" /* 9239 */;
-import GuildEventRecurrenceDefault from "GuildEventRecurrence" /* 9241 */;
+import useGuildEventRecurrencesDefault from "useGuildEventRecurrences" /* 9275 */;
+import GuildEventRecurrenceDefault from "GuildEventRecurrence" /* 9277 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -50,7 +50,7 @@ export default function GuildEventRecurrences(guildEventId) {
   let obj = { style: tmp2.container, children: items };
   let obj2 = { variant: "heading-sm/semibold", children: intl.string(guildEventId(1113).t["D/jjoa"]) };
   useGuildEventRecurrencesDefault(guildEventId, guildId, recurrenceRule);
-  const Text = guildEventId(5725).Text;
+  const Text = guildEventId(5759).Text;
   intl = guildEventId(1113).intl;
   items = [closure_6(Text, obj2), , ];
   const obj3 = {
@@ -83,7 +83,7 @@ export default function GuildEventRecurrences(guildEventId) {
         },
       size: "sm"
     };
-    const Button = tmp8(5739).Button;
+    const Button = tmp8(5773).Button;
     intl2 = tmp8(1113).intl;
     canViewMoreRecurrences = tmp7(Button, obj4);
   }

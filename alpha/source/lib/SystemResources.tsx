@@ -1,12 +1,12 @@
-// Module ID: 5551
-// Function ID: 5552
+// Module ID: 5585
+// Function ID: 5586
 // Name: SystemResources
-// Dependencies: [5, 5543, 1375, 5552, 2]
+// Dependencies: [5, 5577, 1375, 5586, 2]
 
-// Module 5551 (SystemResources)
+// Module 5585 (SystemResources)
 import ProcessUtilsDefault from "ProcessUtils" /* 1375 */;
-import Histogram from "Histogram" /* 5543 */;
-import DeviceState from "DeviceState" /* 5552 */;
+import Histogram from "Histogram" /* 5577 */;
+import DeviceState from "DeviceState" /* 5586 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

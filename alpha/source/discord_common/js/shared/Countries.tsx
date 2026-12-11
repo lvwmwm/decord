@@ -1,9 +1,9 @@
-// Module ID: 5854
-// Function ID: 5855
+// Module ID: 5888
+// Function ID: 5889
 // Name: Countries
 // Dependencies: [2]
 
-// Module 5854 (Countries)
+// Module 5888 (Countries)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/Countries.tsx");

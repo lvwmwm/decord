@@ -1,13 +1,13 @@
-// Module ID: 13668
-// Function ID: 13669
+// Module ID: 13708
+// Function ID: 13709
 // Name: create_guild/CreateGuildConstants
-// Dependencies: [1071, 1113, 5141, 1083, 2]
+// Dependencies: [1071, 1113, 5175, 1083, 2]
 // Exports: getGuildTemplatesMap
 
-// Module 13668 (create_guild/CreateGuildConstants)
+// Module 13708 (create_guild/CreateGuildConstants)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import intl77 from "intl" /* 1113 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5141 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5175 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

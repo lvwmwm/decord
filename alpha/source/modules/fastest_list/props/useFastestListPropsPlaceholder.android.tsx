@@ -1,13 +1,13 @@
-// Module ID: 7392
-// Function ID: 7393
+// Module ID: 7426
+// Function ID: 7427
 // Name: useFastestListPropsPlaceholder
-// Dependencies: [19, 17, 7393, 5201, 2]
+// Dependencies: [19, 17, 7427, 5235, 2]
 // Exports: default
 
-// Module 7392 (useFastestListPropsPlaceholder)
+// Module 7426 (useFastestListPropsPlaceholder)
 import react_native from "react-native" /* 17 */;
-import ColorUtils from "ColorUtils" /* 5201 */;
-import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7393 */;
+import ColorUtils from "ColorUtils" /* 5235 */;
+import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7427 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -24,7 +24,7 @@ function createNativePlaceholderConfig(listFooter) {
   if (type == null) {
     NONE = FastestListPropsPlaceholder.FastestListPropsPlaceholderType.NONE;
   }
-  size = { borderRadius: "t", borderTopLeftRadius: "disabled", borderTopRightRadius: "flex", borderBottomLeftRadius: "useSharedValue", borderBottomRightRadius: "Date", divider: "AnalyticEvents", dividerColor: "AnalyticEvents", dividerPaddingLeft: "useState", dividerPaddingRight: "Date", placeholderShape: "AnalyticEvents", placeholderShapeColor: "AnalyticEvents", placeholderShapeCount: "useStateFromStores", placeholderShapeGap: "Date", placeholderShapePaddingHorizontal: "AnalyticEvents", placeholderShapePaddingVertical: "AnalyticEvents", placeholderFeedBackgroundColor: "user", placeholderFeedColor: "Date", placeholderFeedLabelPadding: "AnalyticEvents", placeholderFeedLabelPaddingInnerRatio: "AnalyticEvents", placeholderFeedLabelSize: "userId", placeholderFeedLabelSecondarySize: "Date", placeholderFeedPadding: "AnalyticEvents", placeholderFeedShape: "AnalyticEvents", placeholderFeedShapeSize: "flex", placeholderType: NONE, width: 150536192, height: 150601728, verticalAlignment: 150667264, horizontalAlignment: -59441152 };
+  size = { borderRadius: "t", borderTopLeftRadius: "disabled", borderTopRightRadius: "color", borderBottomLeftRadius: "width", borderBottomRightRadius: "flex", divider: "t", dividerColor: "TypeError", dividerPaddingLeft: "AnalyticEvents", dividerPaddingRight: "AnalyticEvents", placeholderShape: "isArray", placeholderShapeColor: "TypeError", placeholderShapeCount: "AnalyticEvents", placeholderShapeGap: "AnalyticEvents", placeholderShapePaddingHorizontal: "Array", placeholderShapePaddingVertical: "TypeError", placeholderFeedBackgroundColor: "AnalyticEvents", placeholderFeedColor: "AnalyticEvents", placeholderFeedLabelPadding: "y", placeholderFeedLabelPaddingInnerRatio: "TypeError", placeholderFeedLabelSize: "AnalyticEvents", placeholderFeedLabelSecondarySize: "AnalyticEvents", placeholderFeedPadding: "Boolean", placeholderFeedShape: "TypeError", placeholderFeedShapeSize: "AnalyticEvents", placeholderType: NONE, width: 2310, height: 2311, verticalAlignment: 2312, horizontalAlignment: 2313 };
   if (null == listFooter) {
     return size;
   } else {

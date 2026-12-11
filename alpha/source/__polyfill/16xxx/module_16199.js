@@ -1,15 +1,10 @@
 // Module ID: 16199
 // Function ID: 16200
-// Dependencies: [16178]
+// Dependencies: [16200, 16201]
 
 // Module 16199
-import _mod16178 from "module_16178" /* 16178 */;
+const require = globalThis.__r;
 
-const tmp = _mod16178.navigator && _mod16178.navigator.userAgent;
-let str = "";
-if (tmp) {
-  const _String = String;
-  str = String(tmp);
-}
 
-export default str;
+export const shouldPolyfill = require("module_16200").shouldPolyfill;
+export const supportedValuesOf = require("supportedValuesOf").supportedValuesOf;

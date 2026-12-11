@@ -1,31 +1,41 @@
-// Module ID: 20886
-// Function ID: 20887
+// Module ID: 20934
+// Function ID: 20935
 // Name: OrbsArcadeFetchManager
-// Dependencies: [17088, 1088, 7580, 17094, 17089, 17090, 2]
+// Dependencies: [5432, 502, 17133, 5433, 1088, 17134, 7614, 17139, 17135, 2]
 
-// Module 20886 (OrbsArcadeFetchManager)
+// Module 20934 (OrbsArcadeFetchManager)
 import DurationsDefault from "Durations" /* 1088 */;
-import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17089 */;
-import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17090 */;
-import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 17094 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17088 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
+import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17135 */;
+import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 17139 */;
+import FramesStore from "FramesStore" /* 5432 */;
+import AuthenticationStore from "AuthenticationStore" /* 502 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17133 */;
+import FramesConstants from "FramesConstants" /* 5433 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
 import size from "module_2" /* 2 */;
 
-let game, gameStateForGame;
+let applicationId, frame, gameStateForGame, map;
 
+let hasOwnProperty;
+let metroImportDefault;
+let metroRequire;
+let tmp;
+const OrbsArcadeRewardUtils = tmp(17134);
+({ getFrameLaunchParams: hasOwnProperty, MAIN_SURFACE: metroRequire, makeFrameId: metroImportDefault } = FramesConstants);
 const MINUTE = DurationsDefault.Millis.MINUTE;
-let closure_4 = 5 * DurationsDefault.Millis.MINUTE;
-let closure_5 = 5 * DurationsDefault.Millis.MINUTE;
+let closure_9 = 5 * DurationsDefault.Millis.MINUTE;
+let closure_10 = 5 * DurationsDefault.Millis.MINUTE;
 const DAY = DurationsDefault.Millis.DAY;
 class OrbsArcadeFetchManager extends AutomaticLifecycleManager {
   constructor() {
     const applyArgumentsResult = HermesBuiltin.applyArguments(this, new.target);
     require = applyArgumentsResult;
     applyArgumentsResult.reconnectRefetchTimerId = null;
-    applyArgumentsResult.boundaryRefetchTimerId = null;
+    applyArgumentsResult.refetchTimerId = null;
     applyArgumentsResult.scheduledBoundaryAt = null;
     applyArgumentsResult.lastLocaleRefetchAt = 0;
+    applyArgumentsResult.isRefetchOwed = false;
+    applyArgumentsResult.isPlaying = false;
     applyArgumentsResult.handlePostConnectionOpen = function handlePostConnectionOpen() {
       window.clearTimeout(require.reconnectRefetchTimerId);
       const tmp = require;
@@ -33,10 +43,7 @@ class OrbsArcadeFetchManager extends AutomaticLifecycleManager {
         const _window = window;
         const _Math = Math;
         const _Math2 = Math;
-        tmp.reconnectRefetchTimerId = window.setTimeout(() => {
-          const obj = closure_1_0(closure_1_1[3]);
-          return obj.fetchOrbsArcadeGames();
-        }, Math.floor(Math.random() * MINUTE));
+        tmp.reconnectRefetchTimerId = window.setTimeout(() => closure_1_0.refetch(), Math.floor(Math.random() * MINUTE));
       }
     };
     applyArgumentsResult.handleUserSettingsProtoUpdate = function handleUserSettingsProtoUpdate(settings) {
@@ -53,114 +60,273 @@ class OrbsArcadeFetchManager extends AutomaticLifecycleManager {
       }
       if (!tmp) {
         const _Date = Date;
-        tmp = Date.now() - require.lastLocaleRefetchAt <= closure_4;
+        tmp = Date.now() - require.lastLocaleRefetchAt <= closure_9;
       }
       if (!tmp) {
         const _Date2 = Date;
         require.lastLocaleRefetchAt = Date.now();
-        const obj = OrbsArcadeActionCreators;
-        const orbsArcadeGames = obj.fetchOrbsArcadeGames();
+        require.refetch();
       }
     };
-    applyArgumentsResult.handleGameStateUpdate = function handleGameStateUpdate(game_state) {
-      game_state = game_state.game_state;
-      game = game.getGame(game_state.game_id);
+    applyArgumentsResult.handleGameStateUpdate = function handleGameStateUpdate(arg0) {
+      let game_id;
+      let game_state;
+      ({ game_id, game_state } = arg0);
+      const obj = OrbsArcadeTypes;
+      const result = obj.orbsArcadeGameStateFromServer(game_state);
+      const game = OrbsArcadeStore.getGame(game_id);
+      let flag = false;
       if (null != game) {
-        let tmp4 = null != game.endsAt;
+        let tmp5 = null != game.endsAt;
         const versionId = game.versionId;
-        const game_version_id = game_state.game_version_id;
-        if (tmp4) {
+        const gameVersionId = result.gameVersionId;
+        if (tmp5) {
           const _Date = Date;
           const _Date2 = Date;
           const parsed = Date.parse(game.endsAt);
-          tmp4 = parsed <= Date.now();
+          tmp5 = parsed <= Date.now();
         }
-        let result = !tmp4;
-        if (result) {
-          const isOrbsArcadeEnrollmentOver = OrbsArcadeRewardUtils.isOrbsArcadeEnrollmentOver;
-          OrbsArcadeRewardUtils;
-          const obj = OrbsArcadeTypes;
-          result = isOrbsArcadeEnrollmentOver(obj.orbsArcadeGameStateFromServer(game_state));
+        let tmp8 = versionId !== gameVersionId;
+        if (!tmp8) {
+          let result1 = !tmp5;
+          if (result1) {
+            const tmpResult = OrbsArcadeRewardUtils;
+            result1 = tmpResult.isOrbsArcadeEnrollmentOver(result);
+          }
+          tmp8 = result1;
         }
-        const tmp9 = versionId !== game_version_id || result;
-        if (tmp9) {
-          const obj2 = OrbsArcadeActionCreators;
-          const orbsArcadeGames = obj2.fetchOrbsArcadeGames();
+        flag = tmp8;
+      }
+      if (flag) {
+        require.refetch();
+      }
+    };
+    applyArgumentsResult.handleClaimRewardsSuccess = function handleClaimRewardsSuccess(gameState) {
+      let gameId;
+      let userId;
+      gameState = gameState.gameState;
+      ({ userId, gameId } = gameState);
+      let tmp = userId === AuthenticationStore.getId();
+      if (tmp) {
+        const game = OrbsArcadeStore.getGame(gameId);
+        let flag = false;
+        if (null != game) {
+          let tmp5 = null != game.endsAt;
+          const versionId = game.versionId;
+          const gameVersionId = gameState.gameVersionId;
+          if (tmp5) {
+            const _Date = Date;
+            const _Date2 = Date;
+            const parsed = Date.parse(game.endsAt);
+            tmp5 = parsed <= Date.now();
+          }
+          let tmp8 = versionId !== gameVersionId;
+          if (!tmp8) {
+            let result = !tmp5;
+            if (result) {
+              const obj = OrbsArcadeRewardUtils;
+              result = obj.isOrbsArcadeEnrollmentOver(gameState);
+            }
+            tmp8 = result;
+          }
+          flag = tmp8;
         }
+        tmp = flag;
+      }
+      if (tmp) {
+        require.refetch();
+      }
+    };
+    applyArgumentsResult.handleFetchGamesSuccess = function handleFetchGamesSuccess(userId) {
+      if (userId.userId === AuthenticationStore.getId()) {
+        require.isRefetchOwed = false;
+      }
+    };
+    applyArgumentsResult.handleFetchGamesFailure = function handleFetchGamesFailure(retryAt) {
+      retryAt = retryAt.retryAt;
+      let isRefetchOwed = retryAt.userId === AuthenticationStore.getId() && require.isRefetchOwed && null != retryAt;
+      if (isRefetchOwed) {
+        const orbsArcadeGames = OrbsArcadeStore.orbsArcadeGames;
+        isRefetchOwed = !orbsArcadeGames.some((applicationId) => {
+          applicationId = applicationId.applicationId;
+          if (null == applicationId) {
+            return false;
+          } else {
+            frame = frame.getFrame(closure_1_7(applicationId, closure_1_6));
+            let tmp6 = null != frame;
+            if (tmp6) {
+              const tmp8 = closure_1_5(frame);
+              let customId;
+              if (tmp8 != null) {
+                customId = tmp8.customId;
+              }
+              tmp6 = customId === tmp;
+            }
+            return tmp6;
+          }
+        });
+      }
+      if (isRefetchOwed) {
+        const _window = window;
+        window.clearTimeout(require.refetchTimerId);
+        const _window2 = window;
+        const _Math = Math;
+        const _Date = Date;
+        require.refetchTimerId = window.setTimeout(() => closure_1_0.refetch(), Math.max(retryAt - Date.now(), 0));
+      }
+    };
+    applyArgumentsResult.handleFramesStoreChange = function handleFramesStoreChange() {
+      let isPlaying = require.isPlaying;
+      const orbsArcadeGames = OrbsArcadeStore.orbsArcadeGames;
+      require.isPlaying = orbsArcadeGames.some((applicationId) => {
+        applicationId = applicationId.applicationId;
+        if (null == applicationId) {
+          return false;
+        } else {
+          frame = frame.getFrame(closure_1_7(applicationId, closure_1_6));
+          let tmp6 = null != frame;
+          if (tmp6) {
+            const tmp8 = closure_1_5(frame);
+            let customId;
+            if (tmp8 != null) {
+              customId = tmp8.customId;
+            }
+            tmp6 = customId === tmp;
+          }
+          return tmp6;
+        }
+      });
+      if (isPlaying) {
+        isPlaying = !obj.isPlaying;
+      }
+      if (isPlaying) {
+        const tmp = obj.isRefetchOwed || obj.hasPassedScheduledBoundary();
+        isPlaying = tmp;
+      }
+      if (isPlaying) {
+        require.refetch();
       }
     };
     applyArgumentsResult.handleLogout = function handleLogout() {
       require.clearTimers();
       require.lastLocaleRefetchAt = 0;
+      require.isRefetchOwed = false;
+      require.isPlaying = false;
     };
     applyArgumentsResult.handleStoreChange = function handleStoreChange() {
-      let tmp3 = null;
-      if (require.hasFetched()) {
-        const _Date = Date;
-        let closure_0 = Date.now();
-        let orbsArcadeGames = OrbsArcadeStore.orbsArcadeGames;
-        let items = [];
-        HermesBuiltin.arraySpread(items, orbsArcadeGames.flatMap((id) => {
-          const items = [, , , ];
-          ({ startsAt: arr[0], endsAt: arr[1], windowEndsAt: arr[2] } = id);
-          gameStateForGame = gameStateForGame.getGameStateForGame(id.id);
-          let expiresAt;
-          if (gameStateForGame != null) {
-            expiresAt = gameStateForGame.expiresAt;
+      if (!require.isRefetchOwed) {
+        let tmp3 = null;
+        if (require.hasFetched()) {
+          const tmp4 = globalThis;
+          let _Date = Date;
+          let closure_0 = Date.now();
+          const orbsArcadeGames = OrbsArcadeStore.orbsArcadeGames;
+          const flatMapResult = orbsArcadeGames.flatMap((id) => {
+            let items3;
+            const items = [, , ];
+            ({ startsAt: arr[0], endsAt: arr[1] } = id);
+            gameStateForGame = gameStateForGame.getGameStateForGame(id.id);
+            let expiresAt;
+            if (gameStateForGame != null) {
+              expiresAt = gameStateForGame.expiresAt;
+            }
+            items[2] = expiresAt;
+            const found = items.filter((item) => null != item);
+            const mapped = found.map((item) => Date.parse(item));
+            const items1 = [...mapped.filter((item) => item > closure_1_0)];
+            if (null != id.windowEndsAt) {
+              const _Date = Date;
+              const items2 = [Date.parse(id.windowEndsAt)];
+              items3 = items2;
+            } else {
+              items3 = [];
+            }
+            HermesBuiltin.arraySpread(items1, items3, tmp4);
+            return items1;
+          });
+          let applyResult = null;
+          if (flatMapResult.length > 0) {
+            const _Math = Math;
+            let items = [];
+            HermesBuiltin.arraySpread(items, flatMapResult, 0);
+            const _Math2 = Math;
+            applyResult = HermesBuiltin.apply(min, items, Math);
           }
-          items[3] = expiresAt;
-          return items;
-        }), 0);
-        const found = items.filter((item) => null != item);
-        const mapped = found.map((item) => Date.parse(item));
-        const found1 = mapped.filter((item) => item > closure_0);
-        let applyResult = null;
-        if (found1.length > 0) {
-          const _Math = Math;
-          const items1 = [];
-          HermesBuiltin.arraySpread(items1, found1, 0);
-          const _Math2 = Math;
-          applyResult = HermesBuiltin.apply(min, items1, Math);
+          tmp3 = applyResult;
         }
-        tmp3 = applyResult;
-      }
-      if (tmp3 !== require.scheduledBoundaryAt) {
-        const _window2 = window;
-        window.clearTimeout(require.boundaryRefetchTimerId);
-        require.boundaryRefetchTimerId = null;
-        require.scheduledBoundaryAt = tmp3;
-        if (null != tmp3) {
-          const _Math3 = Math;
-          const _Date2 = Date;
-          const min2 = Math.min;
-          const _Math4 = Math;
-          const _Math5 = Math;
-          const diff = tmp3 - Date.now();
-          const _window = window;
-          require.boundaryRefetchTimerId = window.setTimeout(() => {
-            closure_1_0.boundaryRefetchTimerId = null;
-            closure_1_0.scheduledBoundaryAt = null;
-            const obj = OrbsArcadeActionCreators;
-            const orbsArcadeGames = obj.fetchOrbsArcadeGames();
-          }, min2(diff + Math.floor(Math.random() * closure_5), DAY));
+        if (tmp3 !== require.scheduledBoundaryAt) {
+          if (!require.hasPassedScheduledBoundary()) {
+            const _window = window;
+            window.clearTimeout(require.refetchTimerId);
+            require.refetchTimerId = null;
+            require.scheduledBoundaryAt = tmp3;
+            if (null != tmp3) {
+              const _Math3 = Math;
+              const _Math4 = Math;
+              const _Date2 = Date;
+              const min2 = Math.min;
+              const _Math5 = Math;
+              const _Math6 = Math;
+              const bound = Math.max(tmp3 - Date.now(), 0);
+              const _window2 = window;
+              require.refetchTimerId = window.setTimeout(() => closure_1_0.refetch(), min2(bound + Math.floor(Math.random() * closure_10), DAY));
+            }
+          }
         }
       }
     };
-    applyArgumentsResult.actions = { POST_CONNECTION_OPEN: applyArgumentsResult.handlePostConnectionOpen, USER_SETTINGS_PROTO_UPDATE: applyArgumentsResult.handleUserSettingsProtoUpdate, ORBS_ARCADE_GAME_STATE_UPDATE: applyArgumentsResult.handleGameStateUpdate, LOGOUT: applyArgumentsResult.handleLogout };
-    let items = [OrbsArcadeStore, applyArgumentsResult.handleStoreChange];
-    let items1 = [items];
-    applyArgumentsResult.stores = new Map(items1);
-    new Map(items1);
+    applyArgumentsResult.actions = { POST_CONNECTION_OPEN: applyArgumentsResult.handlePostConnectionOpen, USER_SETTINGS_PROTO_UPDATE: applyArgumentsResult.handleUserSettingsProtoUpdate, ORBS_ARCADE_GAME_STATE_UPDATE: applyArgumentsResult.handleGameStateUpdate, ORBS_ARCADE_CLAIM_REWARDS_SUCCESS: applyArgumentsResult.handleClaimRewardsSuccess, ORBS_ARCADE_FETCH_GAMES_SUCCESS: applyArgumentsResult.handleFetchGamesSuccess, ORBS_ARCADE_FETCH_GAMES_FAILURE: applyArgumentsResult.handleFetchGamesFailure, LOGOUT: applyArgumentsResult.handleLogout };
+    map = new Map();
+    let result = map.set(OrbsArcadeStore, applyArgumentsResult.handleStoreChange);
+    applyArgumentsResult.stores = result.set(FramesStore, applyArgumentsResult.handleFramesStoreChange);
     return applyArgumentsResult;
   }
   hasFetched() {
     return null != OrbsArcadeStore.lastFetchedOrbsArcadeGamesAt;
   }
+  refetch() {
+    const self = this;
+    this.isRefetchOwed = true;
+    const orbsArcadeGames = OrbsArcadeStore.orbsArcadeGames;
+    if (!orbsArcadeGames.some((applicationId) => {
+      applicationId = applicationId.applicationId;
+      if (null == applicationId) {
+        return false;
+      } else {
+        frame = frame.getFrame(closure_1_7(applicationId, closure_1_6));
+        let tmp6 = null != frame;
+        if (tmp6) {
+          const tmp8 = closure_1_5(frame);
+          let customId;
+          if (tmp8 != null) {
+            customId = tmp8.customId;
+          }
+          tmp6 = customId === tmp;
+        }
+        return tmp6;
+      }
+    })) {
+      const _window = window;
+      window.clearTimeout(self.refetchTimerId);
+      self.refetchTimerId = null;
+      self.scheduledBoundaryAt = null;
+      const obj = OrbsArcadeActionCreators;
+      const orbsArcadeGames1 = obj.fetchOrbsArcadeGames();
+    }
+  }
+  hasPassedScheduledBoundary() {
+    let tmp = null != this.scheduledBoundaryAt;
+    if (tmp) {
+      const _Date = Date;
+      tmp = this.scheduledBoundaryAt <= Date.now();
+    }
+    return tmp;
+  }
   clearTimers() {
     window.clearTimeout(this.reconnectRefetchTimerId);
-    window.clearTimeout(this.boundaryRefetchTimerId);
+    window.clearTimeout(this.refetchTimerId);
     this.reconnectRefetchTimerId = null;
-    this.boundaryRefetchTimerId = null;
+    this.refetchTimerId = null;
     this.scheduledBoundaryAt = null;
   }
 }

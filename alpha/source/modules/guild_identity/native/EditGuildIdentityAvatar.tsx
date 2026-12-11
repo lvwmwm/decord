@@ -1,20 +1,20 @@
-// Module ID: 16645
-// Function ID: 16646
+// Module ID: 16688
+// Function ID: 16689
 // Name: EditGuildIdentityAvatar
-// Dependencies: [19, 5116, 1389, 1071, 1391, 21, 5204, 504, 7627, 7654, 8663, 16493, 8673, 2180, 8670, 9942, 5634, 16494, 2125, 16486, 16486, 8661, 6826, 1113, 8849, 16496, 2]
+// Dependencies: [19, 5150, 1389, 1071, 1391, 21, 5238, 504, 7661, 7688, 8699, 16535, 8709, 2180, 8706, 9977, 5668, 16536, 2125, 16528, 16528, 8697, 6860, 1113, 8885, 16538, 2]
 // Exports: default
 
-// Module 16645 (EditGuildIdentityAvatar)
+// Module 16688 (EditGuildIdentityAvatar)
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9942 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9977 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5116 */;
+import GuildMemberStore from "GuildMemberStore" /* 5150 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let c10;

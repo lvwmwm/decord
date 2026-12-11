@@ -1,24 +1,24 @@
-// Module ID: 11824
-// Function ID: 11825
+// Module ID: 11862
+// Function ID: 11863
 // Name: MessagesHooks
-// Dependencies: [32, 19, 17, 11776, 9891, 6062, 5075, 5586, 504, 12, 558, 7628, 1257, 5834, 11825, 11468, 11826, 2]
+// Dependencies: [32, 19, 17, 11814, 9926, 6096, 5109, 5620, 504, 12, 558, 7662, 1257, 5868, 11863, 11506, 11864, 2]
 // Exports: useChatUpdatesQueue, useFetchMessageApplications, useFetchVoiceChannelInviteStartTimes, useMessageAuthorActivities, useMessagesLifecycle, useMessagesState, useScrollState
 
-// Module 11824 (MessagesHooks)
+// Module 11862 (MessagesHooks)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import shallowEqual from "shallowEqual" /* 558 */;
-import InviteTypeUtils from "InviteTypeUtils" /* 5834 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7628 */;
-import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 9891 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11468 */;
-import ChatUpdatesQueueDefault from "ChatUpdatesQueue" /* 11826 */;
+import InviteTypeUtils from "InviteTypeUtils" /* 5868 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7662 */;
+import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 9926 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11506 */;
+import ChatUpdatesQueueDefault from "ChatUpdatesQueue" /* 11864 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import VoiceChannelStartTimeStore from "VoiceChannelStartTimeStore" /* 11776 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6062 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import PresenceStore from "PresenceStore" /* 5586 */;
+import VoiceChannelStartTimeStore from "VoiceChannelStartTimeStore" /* 11814 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6096 */;
+import GuildStore from "GuildStore" /* 5109 */;
+import PresenceStore from "PresenceStore" /* 5620 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -128,7 +128,7 @@ export function useFetchVoiceChannelInviteStartTimes(stateFromStores4) {
             result = VoiceChannelStartTimeStore.hasRequestedStartTimes(tmp8);
           }
           if (!result) {
-            let tmp4Result = tmp4(11825);
+            let tmp4Result = tmp4(11863);
             let channelInfo = tmp4Result.fetchChannelInfo(tmp8);
           }
         }

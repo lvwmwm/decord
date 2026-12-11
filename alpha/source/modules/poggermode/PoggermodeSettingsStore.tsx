@@ -1,12 +1,12 @@
-// Module ID: 15214
-// Function ID: 15215
+// Module ID: 15258
+// Function ID: 15259
 // Name: PoggermodeSettingsStore
-// Dependencies: [15215, 12, 504, 572, 2]
+// Dependencies: [15259, 12, 504, 572, 2]
 
-// Module 15214 (PoggermodeSettingsStore)
+// Module 15258 (PoggermodeSettingsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import PoggermodeConstants from "PoggermodeConstants" /* 15215 */;
+import PoggermodeConstants from "PoggermodeConstants" /* 15259 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 

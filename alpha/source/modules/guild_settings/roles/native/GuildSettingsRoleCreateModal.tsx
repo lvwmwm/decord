@@ -1,38 +1,38 @@
-// Module ID: 20629
-// Function ID: 20630
+// Module ID: 20677
+// Function ID: 20678
 // Name: GuildSettingsRoleCreateModal
-// Dependencies: [5, 32, 19, 17, 5071, 5110, 1389, 9200, 20630, 1071, 21, 5204, 6903, 575, 1258, 5584, 5725, 1113, 20628, 504, 38, 5141, 1506, 6954, 6845, 6597, 5915, 20627, 5634, 18560, 2125, 5724, 6930, 6908, 6817, 12432, 1089, 5739, 20634, 20635, 9199, 20636, 7313, 5708, 5718, 7369, 5734, 7329, 2]
+// Dependencies: [5, 32, 19, 17, 5105, 5144, 1389, 9236, 20678, 1071, 21, 5238, 6937, 575, 1258, 5618, 5759, 1113, 20676, 504, 38, 5175, 1506, 6988, 6879, 6631, 5949, 20675, 5668, 18605, 2125, 5758, 6964, 6942, 6851, 12475, 1089, 5773, 20682, 20683, 9235, 20684, 7347, 5742, 5752, 7403, 5768, 7363, 2]
 // Exports: default
 
-// Module 20629 (GuildSettingsRoleCreateModal)
+// Module 20677 (GuildSettingsRoleCreateModal)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import intl9 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import GuildRecord from "GuildRecord" /* 5071 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5141 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5584 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
-import react_native from "react-native" /* 5718 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import useMountEffectDefault from "useMountEffect" /* 5734 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6597 */;
-import NavigatorHeader from "NavigatorHeader" /* 6845 */;
-import NavigatorConstants from "NavigatorConstants" /* 6903 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9199 */;
-import GuildSettingsRoleCreateModalActionCreatorsDefault from "GuildSettingsRoleCreateModalActionCreators" /* 20628 */;
+import GuildRecord from "GuildRecord" /* 5105 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5175 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5618 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
+import react_native from "react-native" /* 5752 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import useMountEffectDefault from "useMountEffect" /* 5768 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6631 */;
+import NavigatorHeader from "NavigatorHeader" /* 6879 */;
+import NavigatorConstants from "NavigatorConstants" /* 6937 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9235 */;
+import GuildSettingsRoleCreateModalActionCreatorsDefault from "GuildSettingsRoleCreateModalActionCreators" /* 20676 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
-import GuildRoleStore from "GuildRoleStore" /* 5110 */;
+import GuildRoleStore from "GuildRoleStore" /* 5144 */;
 import UserStore from "UserStore" /* 1389 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9200 */;
-import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 20630 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9236 */;
+import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 20678 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let c4, currentUser, navigation, role, roles;
@@ -53,8 +53,8 @@ let obj2;
 let obj3;
 let obj4;
 let obj5;
-const f122603 = () => props.getProps().guild;
-const f122604 = () => props.getProps();
+const f122843 = () => props.getProps().guild;
+const f122844 = () => props.getProps();
 function RoleCreateScene() {
   let Button;
   let TableRow;
@@ -86,7 +86,7 @@ function RoleCreateScene() {
   navigation = obj.useNavigation();
   let obj2 = navigation(color[19]);
   const items = [GuildSettingsStore];
-  const stateFromStores = obj2.useStateFromStores(items, f122603);
+  const stateFromStores = obj2.useStateFromStores(items, f122843);
   stateFromStores(color[20])(null != stateFromStores, "useGuildSettingsStoreGuild: Guild cannot be null");
   const useState = onSelect.useState;
   const intl = navigation(color[17]).intl;
@@ -257,7 +257,7 @@ function RoleCreateScene() {
     metroImportAll.dismiss();
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { color, onSelect };
-    obj.openLazy(asyncRequire(18560, dependencyMap.paths), "RoleColorPicker", obj2);
+    obj.openLazy(asyncRequire(18605, dependencyMap.paths), "RoleColorPicker", obj2);
   }, items3);
   let tmp17 = closure_22;
   intl2 = navigation(color[17]).intl;
@@ -317,7 +317,7 @@ function RolePermissionTemplate() {
   navigation = obj.useNavigation();
   let obj2 = navigation(onSelect[19]);
   const items = [GuildSettingsStore];
-  const stateFromStoresObject = obj2.useStateFromStoresObject(items, f122604);
+  const stateFromStoresObject = obj2.useStateFromStoresObject(items, f122844);
   const guild = stateFromStoresObject.guild;
   const selectedRoleId = stateFromStoresObject.selectedRoleId;
   let tmp4 = stateFromStores(onSelect[20])(null != guild, "useGuildSettingsStoreGuildWithRole: Guild cannot be null");
@@ -409,7 +409,7 @@ function RoleMembers() {
   navigation = obj.useNavigation();
   let obj2 = navigation(pendingAdditions[19]);
   const items = [GuildSettingsStore];
-  const stateFromStoresObject = obj2.useStateFromStoresObject(items, f122604);
+  const stateFromStoresObject = obj2.useStateFromStoresObject(items, f122844);
   const guild = stateFromStoresObject.guild;
   const selectedRoleId = stateFromStoresObject.selectedRoleId;
   stateFromStores(pendingAdditions[20])(null != guild, "useGuildSettingsStoreGuildWithRole: Guild cannot be null");
@@ -533,7 +533,7 @@ function ModalScene(hasSkipButton) {
   navigation = obj.useNavigation();
   let obj2 = navigation(ref[19]);
   const items = [GuildSettingsStore];
-  stateFromStores = obj2.useStateFromStores(items, f122603);
+  stateFromStores = obj2.useStateFromStores(items, f122843);
   stateFromStores(ref[20])(null != stateFromStores, "useGuildSettingsStoreGuild: Guild cannot be null");
   let obj3 = navigation(ref[43]);
   const isScreenReaderEnabled = obj3.useIsScreenReaderEnabled();
@@ -632,7 +632,7 @@ export default function GuildSettingsRoleCreateModal() {
   let stateFromStores;
   let obj = stateFromStores(504);
   const items = [GuildSettingsStore];
-  stateFromStores = obj.useStateFromStores(items, f122603);
+  stateFromStores = obj.useStateFromStores(items, f122843);
   const tmp2 = _modDef38(null != stateFromStores, "useGuildSettingsStoreGuild: Guild cannot be null");
   useMountEffectDefault(() => {
     const FLOW_INITIALIZED = constants.FLOW_INITIALIZED;
@@ -647,5 +647,5 @@ export default function GuildSettingsRoleCreateModal() {
     track(USER_FLOW_TRANSITION, obj);
   });
   let obj2 = { screens, initialRouteName: obj6.STEP_DISPLAY };
-  return closure_21(stateFromStores(7329).Navigator, obj2);
+  return closure_21(stateFromStores(7363).Navigator, obj2);
 };

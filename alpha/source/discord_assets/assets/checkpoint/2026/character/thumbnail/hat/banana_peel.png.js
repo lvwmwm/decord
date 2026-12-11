@@ -1,8 +1,8 @@
-// Module ID: 6432
-// Function ID: 6433
+// Module ID: 6466
+// Function ID: 6467
 // Dependencies: [2]
 
-// Module 6432
+// Module 6466
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/hat/banana_peel.png.js");

@@ -1,10 +1,10 @@
-// Module ID: 8804
-// Function ID: 8805
+// Module ID: 8840
+// Function ID: 8841
 // Name: FileManagerUtils
 // Dependencies: [5, 3, 1149, 1381, 2]
 // Exports: clearFolder, moveFile, readFile, removeFile, writeFile
 
-// Module 8804 (FileManagerUtils)
+// Module 8840 (FileManagerUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import react_nativeDefault from "react-native" /* 1149 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;

@@ -1,13 +1,13 @@
-// Module ID: 9899
-// Function ID: 9900
+// Module ID: 9934
+// Function ID: 9935
 // Name: useIsViewingActivity
-// Dependencies: [5397, 9881, 5379, 9878, 504, 2]
+// Dependencies: [5431, 9916, 5413, 9913, 504, 2]
 // Exports: useIsViewingActivity
 
-// Module 9899 (useIsViewingActivity)
-import ChannelCallModalDefault from "ChannelCallModal" /* 9878 */;
-import useIsActivityFocusedDefault from "useIsActivityFocused" /* 9881 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5397 */;
+// Module 9934 (useIsViewingActivity)
+import ChannelCallModalDefault from "ChannelCallModal" /* 9913 */;
+import useIsActivityFocusedDefault from "useIsActivityFocused" /* 9916 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5431 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/native/useIsViewingActivity.tsx");
@@ -15,7 +15,7 @@ const result = size.fileFinishedImporting("modules/activities/native/useIsViewin
 export function useIsViewingActivity(channelId) {
   channelId = channelId.channelId;
   let tmp = useIsActivityFocusedDefault(channelId);
-  const obj = channelId(5379);
+  const obj = channelId(5413);
   const isModalOpen = obj.useIsModalOpen(ChannelCallModalDefault);
   const items = [ChannelRTCStore];
   const items1 = [channelId];

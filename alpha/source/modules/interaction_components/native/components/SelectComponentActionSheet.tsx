@@ -1,21 +1,21 @@
-// Module ID: 12352
-// Function ID: 12353
+// Module ID: 12395
+// Function ID: 12396
 // Name: SelectComponentActionSheet
-// Dependencies: [19, 17, 5053, 5107, 7614, 21, 5204, 575, 7612, 1113, 5739, 9186, 5265, 6817, 6836, 9250, 7313, 5213, 1634, 1500, 6903, 504, 5634, 7613, 7587, 2]
+// Dependencies: [19, 17, 5087, 5141, 7648, 21, 5238, 575, 7646, 1113, 5773, 9222, 5299, 6851, 6870, 9286, 7347, 5247, 1634, 1500, 6937, 504, 5668, 7647, 7621, 2]
 // Exports: default
 
-// Module 12352 (SelectComponentActionSheet)
+// Module 12395 (SelectComponentActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
-import react_native2 from "react-native" /* 5265 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7614 */;
+import react_native2 from "react-native" /* 5299 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7648 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size_mod from "module_2" /* 2 */;
 
 let c10;
@@ -64,7 +64,7 @@ function SelectionHeader(renderIcon) {
     return mapped;
   }, items);
   let label;
-  const BottomSheetTitleHeader = renderIcon(7612).BottomSheetTitleHeader;
+  const BottomSheetTitleHeader = renderIcon(7646).BottomSheetTitleHeader;
   const tmp3 = closure_10;
   const tmp4 = closure_9;
   if (labelComponent != null) {
@@ -89,7 +89,7 @@ function SelectionHeader(renderIcon) {
   tmp5Result = undefined;
   if (tmp2) {
     let str = "primary";
-    const Button = tmp6(5739).Button;
+    const Button = tmp6(5773).Button;
     if (selectButtonDisabled) {
       str = "secondary";
     }
@@ -129,7 +129,7 @@ function SelectionHeader(renderIcon) {
             }
       };
       tmp5Result3 = undefined;
-      const tmp13 = selectedOptions(9186);
+      const tmp13 = selectedOptions(9222);
       if (tmp2) {
         if (0 !== memo.length) {
           tmp5Result3 = tmp5(onQueryChange, {});
@@ -209,7 +209,7 @@ function SelectionOptionItem(item) {
     trailing: tmp13(tmp14, obj4)
   };
   result = undefined;
-  const TableRow = tmp2(6817).TableRow;
+  const TableRow = tmp2(6851).TableRow;
   if (itemAccessibilityLabel != null) {
     result = itemAccessibilityLabel(item);
   }
@@ -234,7 +234,7 @@ function SelectionOptionItem(item) {
   }
   items1 = [renderOptionSuffixResult, ];
   if (clearable) {
-    const FormCheckbox = tmp2(6836).FormCheckbox;
+    const FormCheckbox = tmp2(6870).FormCheckbox;
     if (!selected) {
       selected = false;
     }
@@ -243,7 +243,7 @@ function SelectionOptionItem(item) {
   } else {
     tmp8Result2 = null;
     if (true === selected) {
-      tmp8Result2 = tmp8(tmp2(9250).CheckmarkSmallBoldIcon, { color: "text-brand" });
+      tmp8Result2 = tmp8(tmp2(9286).CheckmarkSmallBoldIcon, { color: "text-brand" });
     }
   }
   items1[1] = tmp8Result2;

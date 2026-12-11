@@ -1,24 +1,24 @@
-// Module ID: 19709
-// Function ID: 19710
+// Module ID: 19756
+// Function ID: 19757
 // Name: ChannelSettingsChangeRTCRegion
-// Dependencies: [717, 19, 5053, 19657, 21, 5204, 575, 5264, 1113, 8230, 6909, 6906, 8206, 504, 38, 2]
+// Dependencies: [717, 19, 5087, 19704, 21, 5238, 575, 5298, 1113, 8266, 6943, 6940, 8242, 504, 38, 2]
 // Exports: default
 
-// Module 19709 (ChannelSettingsChangeRTCRegion)
+// Module 19756 (ChannelSettingsChangeRTCRegion)
 import Fragment from "Fragment" /* 21 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import native from "native" /* 5264 */;
-import TableRadioGroup from "TableRadioGroup" /* 6906 */;
-import TableRadioRow from "TableRadioRow" /* 6909 */;
-import _mod8206 from "module_8206" /* 8206 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8230 */;
+import native from "native" /* 5298 */;
+import TableRadioGroup from "TableRadioGroup" /* 6940 */;
+import TableRadioRow from "TableRadioRow" /* 6943 */;
+import _mod8242 from "module_8242" /* 8242 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8266 */;
 import _toArray from "_toArray" /* 717 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import RegionStore from "RegionStore" /* 19657 */;
-import createStyles from "createStyles" /* 5204 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import RegionStore from "RegionStore" /* 19704 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -73,7 +73,7 @@ class ChannelSettingsChangeRTCRegion extends PureComponent {
       c0 = null;
       tmp = null;
     }
-    let obj = self(8230);
+    let obj = self(8266);
     obj.updateChannel({ rtcRegion: tmp });
     self.setState({ submitting: true }, () => {
       const obj = ChannelSettingsActionCreatorsDefault;
@@ -99,7 +99,7 @@ class ChannelSettingsChangeRTCRegion extends PureComponent {
     });
   }
   render() {
-    const Form = _mod8206.Form;
+    const Form = _mod8242.Form;
     return <Form style={closure_8(this.context).form}>{this.renderRegions()}</Form>;
   }
 }

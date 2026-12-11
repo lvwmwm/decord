@@ -1,9 +1,9 @@
-// Module ID: 5115
-// Function ID: 5116
+// Module ID: 5149
+// Function ID: 5150
 // Name: ImpersonateTypes
 // Dependencies: [2]
 
-// Module 5115 (ImpersonateTypes)
+// Module 5149 (ImpersonateTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/impersonate/ImpersonateTypes.tsx");

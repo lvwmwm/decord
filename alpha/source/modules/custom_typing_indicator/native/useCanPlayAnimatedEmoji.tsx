@@ -1,12 +1,12 @@
-// Module ID: 12927
-// Function ID: 12928
+// Module ID: 12970
+// Function ID: 12971
 // Name: useCanPlayAnimatedEmoji
-// Dependencies: [19, 5218, 5028, 2]
+// Dependencies: [19, 5252, 5062, 2]
 // Exports: default
 
-// Module 12927 (useCanPlayAnimatedEmoji)
-import UserSettings from "UserSettings" /* 5028 */;
-import react2 from "react" /* 5218 */;
+// Module 12970 (useCanPlayAnimatedEmoji)
+import UserSettings from "UserSettings" /* 5062 */;
+import react2 from "react" /* 5252 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

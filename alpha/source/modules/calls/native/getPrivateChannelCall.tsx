@@ -1,13 +1,13 @@
-// Module ID: 10572
-// Function ID: 10573
+// Module ID: 10608
+// Function ID: 10609
 // Name: getPrivateChannelCall
-// Dependencies: [5409, 1071, 9077, 8447, 1113, 9253, 2]
+// Dependencies: [5443, 1071, 9113, 8483, 1113, 9289, 2]
 // Exports: default
 
-// Module 10572 (getPrivateChannelCall)
+// Module 10608 (getPrivateChannelCall)
 import Constants from "Constants" /* 1071 */;
-import CallsUtils from "CallsUtils" /* 9253 */;
-import VoiceStateStore from "VoiceStateStore" /* 5409 */;
+import CallsUtils from "CallsUtils" /* 9289 */;
+import VoiceStateStore from "VoiceStateStore" /* 5443 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,19 +1,19 @@
-// Module ID: 7637
-// Function ID: 7638
+// Module ID: 7671
+// Function ID: 7672
 // Name: GameIcon
-// Dependencies: [19, 17, 1391, 21, 5204, 575, 7638, 7639, 7640, 7641, 5921, 2]
+// Dependencies: [19, 17, 1391, 21, 5238, 575, 7672, 7673, 7674, 7675, 5955, 2]
 
-// Module 7637 (GameIcon)
+// Module 7671 (GameIcon)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7638 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 7639 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 7640 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 7641 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7672 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 7673 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 7674 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 7675 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj;

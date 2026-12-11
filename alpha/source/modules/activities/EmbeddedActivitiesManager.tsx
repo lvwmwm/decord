@@ -1,38 +1,38 @@
-// Module ID: 16426
-// Function ID: 16427
+// Module ID: 16468
+// Function ID: 16469
 // Name: EmbeddedActivitiesManager
-// Dependencies: [5, 2171, 5397, 5057, 502, 5053, 5413, 5107, 1389, 16330, 5052, 1071, 16329, 1287, 5125, 12211, 5618, 1258, 9860, 13065, 12229, 14192, 5768, 1271, 2159, 9923, 2127, 1108, 572, 11772, 5402, 9865, 9870, 7628, 9908, 1113, 14256, 9910, 14258, 12202, 6140, 7654, 2]
+// Dependencies: [5, 2171, 5431, 5091, 502, 5087, 5447, 5141, 1389, 16372, 5086, 1071, 16371, 1287, 5159, 12254, 5652, 1258, 9895, 13108, 12272, 14236, 5802, 1271, 2159, 9958, 2127, 1108, 572, 11810, 5436, 9900, 9905, 7662, 9943, 1113, 14300, 9945, 14302, 12245, 6174, 7688, 2]
 
-// Module 16426 (EmbeddedActivitiesManager)
+// Module 16468 (EmbeddedActivitiesManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import v1 from "v1" /* 1271 */;
 import StringUtils from "StringUtils" /* 2159 */;
-import ChannelRecord from "ChannelRecord" /* 5057 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5125 */;
-import getURLForApplication from "getURLForApplication" /* 5402 */;
-import ThermalUtilsDefault from "ThermalUtils" /* 5618 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5768 */;
-import InteractionTypes from "InteractionTypes" /* 6140 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7654 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9860 */;
-import CommandPermissionContext from "CommandPermissionContext" /* 9923 */;
-import getShelfItemDataDefault from "getShelfItemData" /* 12211 */;
-import tryLaunchAsFrame from "tryLaunchAsFrame" /* 12229 */;
-import canLaunchContextlessFrame from "canLaunchContextlessFrame" /* 13065 */;
-import pendingFrameLaunch from "pendingFrameLaunch" /* 14192 */;
-import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16329 */;
+import ChannelRecord from "ChannelRecord" /* 5091 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5159 */;
+import getURLForApplication from "getURLForApplication" /* 5436 */;
+import ThermalUtilsDefault from "ThermalUtils" /* 5652 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5802 */;
+import InteractionTypes from "InteractionTypes" /* 6174 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7688 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9895 */;
+import CommandPermissionContext from "CommandPermissionContext" /* 9958 */;
+import getShelfItemDataDefault from "getShelfItemData" /* 12254 */;
+import tryLaunchAsFrame from "tryLaunchAsFrame" /* 12272 */;
+import canLaunchContextlessFrame from "canLaunchContextlessFrame" /* 13108 */;
+import pendingFrameLaunch from "pendingFrameLaunch" /* 14236 */;
+import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16371 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5397 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5431 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5413 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5447 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
 import UserStore from "UserStore" /* 1389 */;
-import ActivityShelfStore from "ActivityShelfStore" /* 16330 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5052 */;
+import ActivityShelfStore from "ActivityShelfStore" /* 16372 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5086 */;
 import Constants from "Constants" /* 1071 */;
 import LifecycleManager from "LifecycleManager" /* 2127 */;
 import size_mod from "module_2" /* 2 */;

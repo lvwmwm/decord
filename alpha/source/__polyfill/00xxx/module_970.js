@@ -46,7 +46,7 @@ export function registerWebWorker(self) {
   }
 }
 export const webWorkerIntegration = registerSpanErrorInstrumentation.defineIntegration((worker) => {
-  const f82060 = (event) => {
+  const f82211 = (event) => {
     let obj5;
     const data = event.data;
     let obj = closure_0(closure_1[0]);
@@ -183,11 +183,11 @@ export const webWorkerIntegration = registerSpanErrorInstrumentation.defineInteg
         arr = items;
       }
       const item = arr.forEach((addEventListener) => {
-        const listener = addEventListener.addEventListener("message", f82060);
+        const listener = addEventListener.addEventListener("message", f82211);
       });
     },
     addWorker(addEventListener) {
-      const listener = addEventListener.addEventListener("message", f82060);
+      const listener = addEventListener.addEventListener("message", f82211);
     }
   };
   return obj;

@@ -1,8 +1,8 @@
-// Module ID: 9963
-// Function ID: 9964
+// Module ID: 9998
+// Function ID: 9999
 // Dependencies: [2]
 
-// Module 9963
+// Module 9998
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/guild_identity/guild_identity_education_dark-2x.png.js");

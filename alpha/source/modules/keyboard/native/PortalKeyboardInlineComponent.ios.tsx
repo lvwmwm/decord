@@ -1,12 +1,12 @@
-// Module ID: 13601
-// Function ID: 13602
+// Module ID: 13641
+// Function ID: 13642
 // Name: PortalKeyboardInlineComponent
-// Dependencies: [19, 17, 5205, 5792, 2027, 6954, 1632, 5734, 5793, 5790, 5796, 11655, 2]
+// Dependencies: [19, 17, 5239, 5826, 2027, 6988, 1632, 5768, 5827, 5824, 5830, 11693, 2]
 
-// Module 13601 (PortalKeyboardInlineComponent)
+// Module 13641 (PortalKeyboardInlineComponent)
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5205 */;
+import AccessibilityStore from "AccessibilityStore" /* 5239 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -22,14 +22,14 @@ const memoResult = react.memo(function InlinePortalKeyboard(messagesRef) {
   react = undefined;
   const channelId = messagesRef.channelId;
   const id = react.useId();
-  const tmp2 = id(5792)();
+  const tmp2 = id(5826)();
   dependencyMap = tmp2;
   const tmp3 = id(2027)();
-  let tmp4 = id(6954)({ includeCustomKeyboard: false });
+  let tmp4 = id(6988)({ includeCustomKeyboard: false });
   react = tmp4;
-  let obj = messagesRef(5792);
+  let obj = messagesRef(5826);
   const keyboardContextForType = obj.useKeyboardContextForType(messagesRef(1632).KeyboardTypes.SYSTEM);
-  id(5734)(() => () => {
+  id(5768)(() => () => {
     const PortalKeyboardUIStore = messagesRef(closure_2[8]).PortalKeyboardUIStore;
     field = PortalKeyboardUIStore.getField("keyboard");
     const tmp4 = null != field && field.handlerId === id;
@@ -40,9 +40,9 @@ const memoResult = react.memo(function InlinePortalKeyboard(messagesRef) {
       tmpResult2.closePortalKeyboard();
     }
   });
-  let PortalKeyboardUIStore = messagesRef(5793).PortalKeyboardUIStore;
+  let PortalKeyboardUIStore = messagesRef(5827).PortalKeyboardUIStore;
   let field = PortalKeyboardUIStore.useField("keyboard");
-  const PortalKeyboardUIStore2 = messagesRef(5793).PortalKeyboardUIStore;
+  const PortalKeyboardUIStore2 = messagesRef(5827).PortalKeyboardUIStore;
   const field1 = PortalKeyboardUIStore2.useField("state");
   const ref = react.useRef(false);
   const items = [channelId, id, field, field1, tmp2, messagesRef, keyboardContextForType, tmp3, tmp4];

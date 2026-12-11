@@ -1,13 +1,13 @@
-// Module ID: 9105
-// Function ID: 9106
+// Module ID: 9141
+// Function ID: 9142
 // Name: saveGuildEventRecurrence
-// Dependencies: [9094, 9106, 11, 2]
+// Dependencies: [9130, 9142, 11, 2]
 // Exports: default
 
-// Module 9105 (saveGuildEventRecurrence)
+// Module 9141 (saveGuildEventRecurrence)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import ScheduleUtils from "ScheduleUtils" /* 9094 */;
-import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9106 */;
+import ScheduleUtils from "ScheduleUtils" /* 9130 */;
+import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9142 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/guild_scheduled_events/saveGuildEventRecurrence.tsx");

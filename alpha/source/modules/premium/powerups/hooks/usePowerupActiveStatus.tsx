@@ -1,15 +1,15 @@
-// Module ID: 13465
-// Function ID: 13466
+// Module ID: 13508
+// Function ID: 13509
 // Name: usePowerupActiveStatus
-// Dependencies: [5075, 8478, 8479, 1071, 8480, 504, 2]
+// Dependencies: [5109, 8514, 8515, 1071, 8516, 504, 2]
 // Exports: default, isPowerupActiveStatusActive, usePowerupsActiveStatuses
 
-// Module 13465 (usePowerupActiveStatus)
+// Module 13508 (usePowerupActiveStatus)
 import Constants from "Constants" /* 1071 */;
-import GameServerConstants from "GameServerConstants" /* 8480 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8478 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8479 */;
+import GameServerConstants from "GameServerConstants" /* 8516 */;
+import GuildStore from "GuildStore" /* 5109 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8514 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8515 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -19,8 +19,8 @@ let closure_4;
 let hasOwnProperty;
 let metroImportDefault;
 let metroRequire;
-const f105786 = () => GuildStore.getGuild(closure_0);
-const f105787 = () => GuildPowerupsStore.getStateForGuild(closure_0);
+const f105984 = () => GuildStore.getGuild(closure_0);
+const f105985 = () => GuildPowerupsStore.getStateForGuild(closure_0);
 ({ GUILD_POWERUP_TIER_3_OVERRIDDEN_SKUS: closure_4, PowerupActiveStatusType: hasOwnProperty, POWERUPS_INCLUDED_IN_LEVEL: metroRequire, BOOSTING_TIER_TO_LEVEL_SKU_ID: metroImportDefault } = GuildPowerupsConstants);
 const GuildFeatures = Constants.GuildFeatures;
 let closure_9 = GameServerConstants.GAME_SERVER_POWERUP_SKU_ID;
@@ -41,10 +41,10 @@ export default function usePowerupActiveStatus(arg0, arg1) {
   _require = arg0;
   let obj = require("get initialized");
   const items1 = [unlockedPowerups];
-  stateFromStores = obj.useStateFromStores(items1, f105786);
+  stateFromStores = obj.useStateFromStores(items1, f105984);
   let obj2 = require("get initialized");
   const items2 = [flag];
-  unlockedPowerups = obj2.useStateFromStores(items2, f105787);
+  unlockedPowerups = obj2.useStateFromStores(items2, f105985);
   flag = undefined;
   if (stateFromStores != null) {
     let features = stateFromStores.features;
@@ -157,10 +157,10 @@ export function usePowerupsActiveStatuses(guildId, powerups) {
   _require = guildId;
   const items = [closure_2];
   const obj = require("get initialized");
-  stateFromStores = obj.useStateFromStores(items, f105786);
+  stateFromStores = obj.useStateFromStores(items, f105984);
   const items1 = [flag];
   const obj2 = require("get initialized");
-  closure_2 = obj2.useStateFromStores(items1, f105787);
+  closure_2 = obj2.useStateFromStores(items1, f105985);
   flag = undefined;
   if (stateFromStores != null) {
     const features = stateFromStores.features;

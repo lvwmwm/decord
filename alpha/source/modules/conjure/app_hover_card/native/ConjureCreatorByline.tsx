@@ -1,17 +1,17 @@
-// Module ID: 15815
-// Function ID: 15816
+// Module ID: 15857
+// Function ID: 15858
 // Name: ConjureCreatorByline
-// Dependencies: [19, 21, 5204, 5724, 575, 1188, 5725, 15816, 2]
+// Dependencies: [19, 21, 5238, 5758, 575, 1188, 5759, 15858, 2]
 // Exports: default
 
-// Module 15815 (ConjureCreatorByline)
+// Module 15857 (ConjureCreatorByline)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import Stack_Stack from "Stack/Stack" /* 5724 */;
-import conjureCreatorByline from "conjureCreatorByline" /* 15816 */;
+import Stack_Stack from "Stack/Stack" /* 5758 */;
+import conjureCreatorByline from "conjureCreatorByline" /* 15858 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -33,7 +33,7 @@ export default function ConjureCreatorByline(arg0) {
   const Avatar = native.Avatar;
   items = [_false(Avatar, obj2), ];
   const obj3 = { variant: "body-sm/normal", color: "text-muted", lineClamp: 1, style: tmp.text, children: tmp3Result.formatConjureCreatorByline(creator) };
-  const Text = tmp3(5725).Text;
+  const Text = tmp3(5759).Text;
   tmp3Result = conjureCreatorByline;
   items[1] = _false(Text, obj3);
   return React3(Stack, obj);

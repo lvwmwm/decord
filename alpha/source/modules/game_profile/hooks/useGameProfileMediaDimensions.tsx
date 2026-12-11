@@ -1,10 +1,10 @@
-// Module ID: 9406
-// Function ID: 9407
+// Module ID: 9442
+// Function ID: 9443
 // Name: useGameProfileMediaDimensions
 // Dependencies: [32, 19, 1457, 2]
 // Exports: useGameProfileMediaDimensions
 
-// Module 9406 (useGameProfileMediaDimensions)
+// Module 9442 (useGameProfileMediaDimensions)
 import LRUCacheDefault from "LRUCache" /* 1457 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

@@ -1,14 +1,14 @@
-// Module ID: 7315
-// Function ID: 7316
+// Module ID: 7349
+// Function ID: 7350
 // Name: verification/ChangeEmailUtils
-// Dependencies: [5, 6844, 7316, 7322, 1091, 2]
+// Dependencies: [5, 6878, 7350, 7356, 1091, 2]
 // Exports: finishChangeEmailFlow, finishVerifyEmailFlow, saveEmail
 
-// Module 7315 (verification/ChangeEmailUtils)
+// Module 7349 (verification/ChangeEmailUtils)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import UserSettingsAccountActionCreatorsAll from "UserSettingsAccountActionCreators" /* 7316 */;
+import UserSettingsAccountActionCreatorsAll from "UserSettingsAccountActionCreators" /* 7350 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChangeEmailStore from "ChangeEmailStore" /* 6844 */;
+import ChangeEmailStore from "ChangeEmailStore" /* 6878 */;
 import size from "module_2" /* 2 */;
 
 let closure_3;

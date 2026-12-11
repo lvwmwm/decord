@@ -1,21 +1,21 @@
-// Module ID: 16633
-// Function ID: 16634
+// Module ID: 16676
+// Function ID: 16677
 // Name: UserProfilePremiumTryItOutSection
-// Dependencies: [19, 17, 21, 5204, 575, 7627, 16557, 10201, 10078, 16581, 1113, 6780, 16582, 2]
+// Dependencies: [19, 17, 21, 5238, 575, 7661, 16603, 10236, 10113, 16627, 1113, 6814, 16628, 2]
 // Exports: default
 
-// Module 16633 (UserProfilePremiumTryItOutSection)
+// Module 16676 (UserProfilePremiumTryItOutSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7627 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10078 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10201 */;
-import usePremiumTryItOutPresetShuffleDefault from "usePremiumTryItOutPresetShuffle" /* 16557 */;
-import UserProfileUpsellCardV2Default from "UserProfileUpsellCardV2" /* 16581 */;
-import UserProfileTryItOutFieldsDefault from "UserProfileTryItOutFields" /* 16582 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7661 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10113 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10236 */;
+import usePremiumTryItOutPresetShuffleDefault from "usePremiumTryItOutPresetShuffle" /* 16603 */;
+import UserProfileUpsellCardV2Default from "UserProfileUpsellCardV2" /* 16627 */;
+import UserProfileTryItOutFieldsDefault from "UserProfileTryItOutFields" /* 16628 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -69,7 +69,7 @@ export default function UserProfilePremiumTryItOutSection(arg0) {
   items1[0] = closure_5(View, obj3);
   const obj4 = { style: tmp.lockCircle, children: closure_5(LockIcon, obj5) };
   obj5 = { size: "xs", color: nativeDefault.colors.ICON_MUTED, style: tmp.lockIcon };
-  LockIcon = analyticsLocations(6780).LockIcon;
+  LockIcon = analyticsLocations(6814).LockIcon;
   items1[1] = closure_5(View, obj4);
   items2 = [closure_6(View, obj2), closure_5(UserProfileTryItOutFieldsDefault, { currentUser, mode: "entrypoint" })];
   return closure_6(tmp4, obj);

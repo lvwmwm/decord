@@ -1,19 +1,19 @@
-// Module ID: 6000
-// Function ID: 6001
+// Module ID: 6034
+// Function ID: 6035
 // Name: payments/OrderActionCreators
-// Dependencies: [5, 5996, 1071, 3, 5880, 6001, 1113, 5997, 2481, 1287, 5958, 2]
+// Dependencies: [5, 6030, 1071, 3, 5914, 6035, 1113, 6031, 2483, 1287, 5992, 2]
 // Exports: fetchOrderEntitlementsWithRetry, getOrder, signOrder
 
-// Module 6000 (payments/OrderActionCreators)
+// Module 6034 (payments/OrderActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import _modDef2481 from "module_2481" /* 2481 */;
-import BillingError2 from "BillingError" /* 5880 */;
-import OrderSigningErrors from "OrderSigningErrors" /* 6001 */;
+import _modDef2483 from "module_2483" /* 2483 */;
+import BillingError2 from "BillingError" /* 5914 */;
+import OrderSigningErrors from "OrderSigningErrors" /* 6035 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import OrderConstants from "OrderConstants" /* 5996 */;
+import OrderConstants from "OrderConstants" /* 6030 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -22,7 +22,7 @@ let _require, c11, c12, c7, closure_10, closure_4, error;
 
 let SPENDING_LIMIT_REACHED;
 let SPENDING_LIMIT_WILL_EXCEED;
-const f91101 = (reason_code) => reason_code.reason_code === constants.PURCHASE_RESTRICTED;
+const f91283 = (reason_code) => reason_code.reason_code === constants.PURCHASE_RESTRICTED;
 function getConflictingOrder(status) {
   let body1 = null;
   if (status instanceof HTTPUtils.HTTPResponseError) {
@@ -61,7 +61,7 @@ function getOrderSigningConstraintsError(status) {
                   prop = [];
                 }
                 let orderSigningError = null;
-                if (prop.some(f91101)) {
+                if (prop.some(f91283)) {
                   obj = OrderSigningErrors;
                   orderSigningError = obj.getOrderSigningError(body2);
                 }
@@ -656,7 +656,7 @@ class OrderSigningFailedWithConstraintsError extends BillingError {
       prop = [];
     }
     let orderSigningError = null;
-    if (prop.some(f91101)) {
+    if (prop.some(f91283)) {
       let tmp2 = require;
       let tmp3 = dependencyMap;
       obj = OrderSigningErrors;
@@ -770,9 +770,9 @@ class OrderSigningOrderChangedError extends OrderSigningFailedWithConstraintsErr
     const intl = intl2.intl;
     const string = intl.string;
     if (true === someResult) {
-      vfMgld = _modDef2481.vfMgld;
+      vfMgld = _modDef2483.vfMgld;
     } else {
-      vfMgld = _modDef2481["Wq++Jf"];
+      vfMgld = _modDef2483["Wq++Jf"];
     }
     tmp4.message = string(vfMgld);
     return tmp4;

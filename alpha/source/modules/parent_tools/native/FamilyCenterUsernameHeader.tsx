@@ -1,16 +1,16 @@
-// Module ID: 16872
-// Function ID: 16873
+// Module ID: 16917
+// Function ID: 16918
 // Name: FamilyCenterUsernameHeader
-// Dependencies: [19, 17, 21, 5204, 5259, 5725, 2]
+// Dependencies: [19, 17, 21, 5238, 5293, 5759, 2]
 // Exports: default
 
-// Module 16872 (FamilyCenterUsernameHeader)
+// Module 16917 (FamilyCenterUsernameHeader)
 import react_native from "react-native" /* 17 */;
-import UserUtilsDefault from "UserUtils" /* 5259 */;
-import Text_Text from "Text/Text" /* 5725 */;
+import UserUtilsDefault from "UserUtils" /* 5293 */;
+import Text_Text from "Text/Text" /* 5759 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

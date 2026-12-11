@@ -1,14 +1,14 @@
-// Module ID: 18078
-// Function ID: 18079
+// Module ID: 18123
+// Function ID: 18124
 // Name: FriendRequestsNotesSetting
-// Dependencies: [8439, 11818, 1113, 15891, 5028, 2]
+// Dependencies: [8475, 11856, 1113, 15933, 5062, 2]
 
-// Module 18078 (FriendRequestsNotesSetting)
+// Module 18123 (FriendRequestsNotesSetting)
 import intl2 from "intl" /* 1113 */;
-import UserSettings from "UserSettings" /* 5028 */;
-import SettingsConstants from "SettingsConstants" /* 8439 */;
-import HideFriendRequestNotesUtils from "HideFriendRequestNotesUtils" /* 15891 */;
-import SettingBuilders from "SettingBuilders" /* 11818 */;
+import UserSettings from "UserSettings" /* 5062 */;
+import SettingsConstants from "SettingsConstants" /* 8475 */;
+import HideFriendRequestNotesUtils from "HideFriendRequestNotesUtils" /* 15933 */;
+import SettingBuilders from "SettingBuilders" /* 11856 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

@@ -1,12 +1,14 @@
-// Module ID: 5971
-// Function ID: 5972
+// Module ID: 6005
+// Function ID: 6006
 // Name: StripeUtils
-// Dependencies: [5, 32, 2196, 1071, 3, 5972, 1244, 5973, 1287, 504, 2]
-// Exports: authenticatePaymentIntentForPaymentId, getPendingPaymentChallenge, getStripeClientMode, getStripeElementLocale, parseBillingAddressInfoToStripeBillingDetails, parseStripePaymentMethod, useStripeLocale, validateExpiry
+// Dependencies: [5, 32, 2196, 1071, 3, 6006, 1244, 6007, 1287, 504, 2]
+// Exports: authenticatePaymentIntentForPaymentId, getStripeClientMode, getStripeElementLocale, parseBillingAddressInfoToStripeBillingDetails, parseStripePaymentMethod, useStripeLocale, validateExpiry
 
-// Module 5971 (StripeUtils)
+// Module 6005 (StripeUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import get_initialized from "get initialized" /* 504 */;
+import SentryUtilsDefault from "SentryUtils" /* 1244 */;
+import StripePaymentSettings from "StripePaymentSettings" /* 6006 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
@@ -18,46 +20,46 @@ let _require, closure_2, error, locale;
 
 let metroImportDefault;
 let metroRequire;
-function getStripe(payment_gateway_merchant_account_id) {
-  function resolveStripePublishableKey(payment_gateway_merchant_account_id) {
-    let obj3;
-    let tmp = null;
-    if (null != payment_gateway_merchant_account_id) {
-      let tmp4;
-      const KEYS_BY_MERCHANT_ACCOUNT_ID = closure_0(dependencyMap[5]).StripePaymentSettings.KEYS_BY_MERCHANT_ACCOUNT_ID;
-      if (KEYS_BY_MERCHANT_ACCOUNT_ID != null) {
-        tmp4 = KEYS_BY_MERCHANT_ACCOUNT_ID[payment_gateway_merchant_account_id];
-      }
-      tmp = tmp4;
+function resolveStripePublishableKey(payment_gateway_merchant_account_id) {
+  let obj3;
+  let tmp = null;
+  if (null != payment_gateway_merchant_account_id) {
+    let tmp4;
+    const KEYS_BY_MERCHANT_ACCOUNT_ID = StripePaymentSettings.StripePaymentSettings.KEYS_BY_MERCHANT_ACCOUNT_ID;
+    if (KEYS_BY_MERCHANT_ACCOUNT_ID != null) {
+      tmp4 = KEYS_BY_MERCHANT_ACCOUNT_ID[payment_gateway_merchant_account_id];
     }
-    if (typeof payment_gateway_merchant_account_id === "string") {
-      if ("" !== payment_gateway_merchant_account_id) {
-        if (typeof tmp !== "string") {
-          const obj4 = set;
-          if (!set.has(payment_gateway_merchant_account_id)) {
-            obj4.add(payment_gateway_merchant_account_id);
-            try {
-              const obj2 = { tags: obj3 };
-              const _window = window;
-              obj3 = { app_context: "billing", billing_context: "stripe_publishable_key", payment_gateway_merchant_account_id, build_environment: window.GLOBAL_ENV.PROJECT_ENV };
-              obj = closure_1(dependencyMap[6]);
-              obj.captureMessage("Stripe publishable key missing for merchant account", obj2, "warning");
-            } catch (err) {
-            }
+    tmp = tmp4;
+  }
+  if (typeof payment_gateway_merchant_account_id === "string") {
+    if ("" !== payment_gateway_merchant_account_id) {
+      if (typeof tmp !== "string") {
+        const obj4 = set;
+        if (!set.has(payment_gateway_merchant_account_id)) {
+          obj4.add(payment_gateway_merchant_account_id);
+          try {
+            const obj2 = { tags: obj3 };
+            const _window = window;
+            obj3 = { app_context: "billing", billing_context: "stripe_publishable_key", payment_gateway_merchant_account_id, build_environment: window.GLOBAL_ENV.PROJECT_ENV };
+            obj = SentryUtilsDefault;
+            obj.captureMessage("Stripe publishable key missing for merchant account", obj2, "warning");
+          } catch (err) {
           }
         }
       }
     }
-    if (typeof tmp !== "string") {
-      let str3 = constants.STRIPE.KEY;
-      if (str3 == null) {
-        str3 = "";
-      }
-      tmp = str3;
-    }
-    return tmp;
   }
-  let tmp = resolveStripePublishableKey(payment_gateway_merchant_account_id);
+  if (typeof tmp !== "string") {
+    let str3 = metroImportDefault.STRIPE.KEY;
+    if (str3 == null) {
+      str3 = "";
+    }
+    tmp = str3;
+  }
+  return tmp;
+}
+function getStripe(payment_gateway_merchant_account_id) {
+  const tmp = resolveStripePublishableKey(payment_gateway_merchant_account_id);
   _require = tmp;
   obj = map;
   let value = map.get(tmp);
@@ -65,8 +67,8 @@ function getStripe(payment_gateway_merchant_account_id) {
     return value;
   } else {
     const tmp3 = _require;
-    let tmp4 = dependencyMap;
-    let obj2 = require("module_5973");
+    const tmp4 = dependencyMap;
+    let obj2 = require("module_6007");
     let closure_1 = obj2.loadStripe(tmp);
     const tmp6 = (async (arg0, value) => {
       if (c5 === 2) {
@@ -173,6 +175,7 @@ obj = function _authenticatePaymentIntentForPaymentId() {
     let c6 = 0;
     let c4 = 0;
     return (async (arg0, value) => {
+      let obj19;
       if (c6 === 2) {
         c6 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
@@ -192,7 +195,7 @@ obj = function _authenticatePaymentIntentForPaymentId() {
           let closure_5;
           let paymentIntent;
           let closure_8;
-          let obj19;
+          let obj20;
           c6 = 2;
           if (0 === c5) {
             if (arg0 === 1) {
@@ -210,7 +213,7 @@ obj = function _authenticatePaymentIntentForPaymentId() {
               closure_5 = undefined;
               paymentIntent = undefined;
               closure_8 = undefined;
-              obj19 = undefined;
+              obj20 = undefined;
               error = undefined;
               c4 = 1;
               c5 = 2;
@@ -234,133 +237,151 @@ obj = function _authenticatePaymentIntentForPaymentId() {
               closure_1 = value;
               clientSecret = closure_1.clientSecret;
               merchantAccountId = closure_1.merchantAccountId;
-              c5 = 3;
-              c6 = 1;
-              const obj8 = { value: closure_130_12(merchantAccountId), done: false };
-              return obj8;
-            }
-          } else if (3 === c5) {
-            if (arg0 === 1) {
-              c6 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c4 = 0;
-              c6 = 3;
-              return { value, done: true };
-            } else {
-              closure_4 = value;
-              if (null == closure_4) {
-                c4 = 0;
-                c6 = 3;
-                return { value: { error: "unable to load stripe" }, done: true };
-              } else {
+              if (closure_130_16.isStripeInstanceLockedByAnotherPayment(paymentId)) {
                 c5 = 4;
                 c6 = 1;
-                const obj11 = { value: closure_4.retrievePaymentIntent(clientSecret), done: false };
-                return obj11;
+                const obj8 = { value: obj19.loadStripe(closure_130_11(merchantAccountId)), done: false };
+                obj19 = closure_130_0(closure_130_2[7]);
+                return obj8;
+              } else {
+                c5 = 3;
+                c6 = 1;
+                const obj9 = { value: closure_130_13(merchantAccountId), done: false };
+                return obj9;
               }
             }
-          } else if (4 === c5) {
-            if (arg0 === 1) {
+          } else {
+            if (3 === c5) {
+              if (arg0 === 1) {
+                c6 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c4 = 0;
+                c6 = 3;
+                return { value, done: true };
+              }
+            } else if (4 === c5) {
+              if (arg0 === 1) {
+                c6 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c4 = 0;
+                c6 = 3;
+                return { value, done: true };
+              }
+            } else if (5 === c5) {
+              if (arg0 === 1) {
+                c6 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c4 = 0;
+                c6 = 3;
+                return { value, done: true };
+              } else {
+                closure_5 = value;
+                error = closure_5.error;
+                paymentIntent = closure_5.paymentIntent;
+                if (null != error) {
+                  c4 = 0;
+                  c6 = 3;
+                  return { value: { error }, done: true };
+                } else if (null == paymentIntent) {
+                  c4 = 0;
+                  c6 = 3;
+                  return { value: { error: "payment intent does not exist" }, done: true };
+                } else {
+                  closure_8 = {};
+                  const tmp32 = paymentIntent.status === closure_130_12.REQUIRES_PAYMENT_METHOD && null != paymentIntent.last_payment_error && null != paymentIntent.last_payment_error.payment_method;
+                  if (tmp32) {
+                    closure_8.payment_method = paymentIntent.last_payment_error.payment_method.id;
+                  }
+                  const status = paymentIntent.status;
+                  if (closure_130_12.REQUIRES_PAYMENT_METHOD !== status) {
+                    if (closure_130_12.REQUIRES_CONFIRMATION !== status) {
+                      if (closure_130_12.REQUIRES_ACTION !== status) {
+                        if (closure_130_12.SUCCEEDED !== status) {
+                          if (closure_130_12.PROCESSING !== status) {
+                            const CANCELED = closure_130_12.CANCELED;
+                            const _HermesInternal = HermesInternal;
+                            c4 = 0;
+                            c6 = 3;
+                            const obj17 = { value: { error: "Invalid Payment Intent status: " + paymentIntent.status }, done: true };
+                            return obj17;
+                          }
+                        }
+                        c4 = 0;
+                        c6 = 3;
+                        return { value: {}, done: true };
+                      }
+                    }
+                  }
+                  obj20 = { paymentId, startedAt: Date.now() };
+                  const _Date = Date;
+                  if (null == closure_130_16.getPendingPaymentChallenge()) {
+                    const result = closure_130_16.setPendingPaymentChallenge(obj20);
+                  }
+                  c4 = 2;
+                  c5 = 7;
+                  c6 = 1;
+                  const obj21 = { value: closure_4.confirmCardPayment(clientSecret, closure_8), done: false };
+                  return obj21;
+                }
+              }
+            } else if (6 === c5) {
+              c4 = 1;
+              const tmp23 = error;
+              if (closure_130_16.getPendingPaymentChallenge() === obj20) {
+                const result1 = closure_130_16.setPendingPaymentChallenge(null);
+              }
+              throw tmp23;
+            } else if (arg0 === 1) {
               c6 = 3;
               throw value;
             } else if (arg0 === 2) {
+              c4 = 1;
+              if (closure_130_16.getPendingPaymentChallenge() === obj20) {
+                const result2 = closure_130_16.setPendingPaymentChallenge(null);
+              }
               c4 = 0;
               c6 = 3;
               return { value, done: true };
             } else {
-              closure_5 = value;
-              error = closure_5.error;
-              paymentIntent = closure_5.paymentIntent;
+              error = value.error;
               if (null != error) {
-                c4 = 0;
-                c6 = 3;
-                return { value: { error }, done: true };
-              } else if (null == paymentIntent) {
-                c4 = 0;
-                c6 = 3;
-                return { value: { error: "payment intent does not exist" }, done: true };
+                obj = { error };
+                const obj23 = { error };
               } else {
-                closure_8 = {};
-                const tmp25 = paymentIntent.status === constants.REQUIRES_PAYMENT_METHOD && null != paymentIntent.last_payment_error && null != paymentIntent.last_payment_error.payment_method;
-                if (tmp25) {
-                  closure_8.payment_method = paymentIntent.last_payment_error.payment_method.id;
-                }
-                const status = paymentIntent.status;
-                if (constants.REQUIRES_PAYMENT_METHOD !== status) {
-                  if (constants.REQUIRES_CONFIRMATION !== status) {
-                    if (constants.REQUIRES_ACTION !== status) {
-                      if (constants.SUCCEEDED !== status) {
-                        if (constants.PROCESSING !== status) {
-                          const CANCELED = constants.CANCELED;
-                          const _HermesInternal = HermesInternal;
-                          c4 = 0;
-                          c6 = 3;
-                          const obj17 = { value: { error: "Invalid Payment Intent status: " + paymentIntent.status }, done: true };
-                          return obj17;
-                        }
-                      }
-                      c4 = 0;
-                      c6 = 3;
-                      return { value: {}, done: true };
-                    }
-                  }
-                }
-                obj19 = { paymentId, startedAt: Date.now() };
-                const _Date = Date;
-                if (null == c15) {
-                  c15 = obj19;
-                }
-                c4 = 2;
-                c5 = 6;
-                c6 = 1;
-                const obj20 = { value: closure_4.confirmCardPayment(clientSecret, closure_8), done: false };
-                return obj20;
+                obj = {};
               }
+              c4 = 1;
+              if (closure_130_16.getPendingPaymentChallenge() === obj20) {
+                const result3 = closure_130_16.setPendingPaymentChallenge(null);
+              }
+              c4 = 0;
+              c6 = 3;
+              return { value: obj, done: true };
             }
-          } else if (5 === c5) {
-            c4 = 1;
-            const tmp19 = error;
-            if (c15 === obj19) {
-              c15 = null;
-            }
-            throw tmp19;
-          } else if (arg0 === 1) {
-            c6 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c4 = 1;
-            if (c15 === obj19) {
-              c15 = null;
-            }
-            c4 = 0;
-            c6 = 3;
-            return { value, done: true };
-          } else {
-            error = value.error;
-            if (null != error) {
-              obj = { error };
-              const obj22 = { error };
+            closure_4 = value;
+            if (null == closure_4) {
+              c4 = 0;
+              c6 = 3;
+              return { value: { error: "unable to load stripe" }, done: true };
             } else {
-              obj = {};
+              c5 = 5;
+              c6 = 1;
+              const obj26 = { value: closure_4.retrievePaymentIntent(clientSecret), done: false };
+              return obj26;
             }
-            c4 = 1;
-            if (c15 === obj19) {
-              c15 = null;
-            }
-            c4 = 0;
-            c6 = 3;
-            return { value: obj, done: true };
           }
-        } catch (tmp69) {
-          error = tmp69;
+        } catch (tmp78) {
+          error = tmp78;
           if (0 === c4) {
             c6 = 3;
-            throw tmp69;
-          } else if (1 === tmp71) {
+            throw tmp78;
+          } else if (1 === tmp80) {
             c5 = 1;
           } else {
-            c5 = 5;
+            c5 = 6;
           }
         }
       }
@@ -373,9 +394,24 @@ let tmp3 = new LoggerDefault("StripeUtils");
 const logger = tmp3;
 const map = new Map();
 const set = new Set();
-let closure_11 = { REQUIRES_PAYMENT_METHOD: "requires_payment_method", REQUIRES_CONFIRMATION: "requires_confirmation", REQUIRES_ACTION: "requires_action", PROCESSING: "processing", CANCELED: "canceled", SUCCEEDED: "succeeded" };
-let c15 = null;
-let closure_17 = { "en-US": "en", "zh-CN": "zh", "sv-SE": "sv" };
+let closure_12 = { REQUIRES_PAYMENT_METHOD: "requires_payment_method", REQUIRES_CONFIRMATION: "requires_confirmation", REQUIRES_ACTION: "requires_action", PROCESSING: "processing", CANCELED: "canceled", SUCCEEDED: "succeeded" };
+class StripeInstanceState {
+  constructor() {
+    return Object.assign({ pendingPaymentChallenge: null });
+  }
+  setPendingPaymentChallenge(pendingPaymentChallenge) {
+    this.pendingPaymentChallenge = pendingPaymentChallenge;
+  }
+  getPendingPaymentChallenge() {
+    return this.pendingPaymentChallenge;
+  }
+  isStripeInstanceLockedByAnotherPayment(arg0) {
+    return null != this.pendingPaymentChallenge && tmp.pendingPaymentChallenge.paymentId !== arg0;
+  }
+}
+const prototype = StripeInstanceState.prototype;
+const merged = Object.assign({ pendingPaymentChallenge: null });
+let closure_18 = { "en-US": "en", "zh-CN": "zh", "sv-SE": "sv" };
 let result = size.fileFinishedImporting("utils/StripeUtils.tsx");
 
 export function validateExpiry(arg0) {
@@ -533,14 +569,12 @@ export function parseStripePaymentMethod(billing_details) {
 export function parseBillingAddressInfoToStripeBillingDetails(c1) {
   return { name: c1.name, address: { line1: c1.line1, line2: c1.line2, city: c1.city, state: c1.state, postal_code: c1.postalCode, country: c1.country } };
 }
-export function getPendingPaymentChallenge() {
-  return c15;
-}
+export const STRIPE_INSTANCE_STATE = merged;
 export function authenticatePaymentIntentForPaymentId() {
   return obj(...arguments);
 }
 export function getStripeElementLocale(arg0) {
-  let tmp = closure_17[arg0];
+  let tmp = closure_18[arg0];
   if (tmp == null) {
     tmp = arg0;
   }
@@ -551,7 +585,7 @@ export function useStripeLocale() {
   obj = get_initialized;
   return obj.useStateFromStores(items, () => {
     locale = locale.locale;
-    let tmp = closure_1_17[locale];
+    let tmp = closure_1_18[locale];
     if (tmp == null) {
       tmp = locale;
     }

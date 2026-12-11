@@ -1,19 +1,19 @@
-// Module ID: 9423
-// Function ID: 9424
+// Module ID: 9459
+// Function ID: 9460
 // Name: GameProfileSummary
-// Dependencies: [32, 19, 17, 21, 5204, 1381, 575, 9424, 9425, 5746, 9453, 9361, 1113, 5725, 9454, 2]
+// Dependencies: [32, 19, 17, 21, 5238, 1381, 575, 9460, 9461, 5780, 9489, 9397, 1113, 5759, 9490, 2]
 // Exports: default
 
-// Module 9423 (GameProfileSummary)
+// Module 9459 (GameProfileSummary)
 import nativeDefault from "native" /* 575 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9361 */;
-import DEFAULT_MAX_HTML_LENGTH from "DEFAULT_MAX_HTML_LENGTH" /* 9425 */;
-import GameProfileSummaryUtils from "GameProfileSummaryUtils" /* 9453 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9397 */;
+import DEFAULT_MAX_HTML_LENGTH from "DEFAULT_MAX_HTML_LENGTH" /* 9461 */;
+import GameProfileSummaryUtils from "GameProfileSummaryUtils" /* 9489 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size_mod from "module_2" /* 2 */;
 

@@ -1,26 +1,26 @@
-// Module ID: 19617
-// Function ID: 19618
+// Module ID: 19664
+// Function ID: 19665
 // Name: FriendRequestsScreen
-// Dependencies: [32, 19, 17, 9043, 5146, 1389, 8976, 1071, 10576, 21, 5204, 575, 19618, 2125, 5647, 563, 9044, 5028, 18774, 9045, 11, 7627, 7654, 1258, 15785, 7633, 19619, 1346, 5776, 1113, 1506, 6908, 6817, 5725, 9234, 10568, 9235, 6826, 13282, 17160, 10565, 2]
+// Dependencies: [32, 19, 17, 9079, 5180, 1389, 9012, 1071, 10612, 21, 5238, 575, 19665, 2125, 5681, 563, 9080, 5062, 18820, 9081, 11, 7661, 7688, 1258, 15827, 7667, 19666, 1346, 5810, 1113, 1506, 6942, 6851, 5759, 9270, 10604, 9271, 6860, 13325, 17205, 10601, 2]
 // Exports: default
 
-// Module 19617 (FriendRequestsScreen)
+// Module 19664 (FriendRequestsScreen)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useAlertStore from "useAlertStore" /* 5647 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5776 */;
-import UserRowConstants from "UserRowConstants" /* 8976 */;
-import Constants2 from "Constants" /* 10576 */;
-import getPendingRelationshipIds from "getPendingRelationshipIds" /* 19619 */;
+import useAlertStore from "useAlertStore" /* 5681 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5810 */;
+import UserRowConstants from "UserRowConstants" /* 9012 */;
+import Constants2 from "Constants" /* 10612 */;
+import getPendingRelationshipIds from "getPendingRelationshipIds" /* 19666 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9043 */;
-import RelationshipStore from "RelationshipStore" /* 5146 */;
+import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9079 */;
+import RelationshipStore from "RelationshipStore" /* 5180 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, navigation, set;
@@ -91,8 +91,8 @@ export default function FriendRequestsScreen() {
   let tmp = onPress();
   let tmp2 = first;
   let tmp3 = dependencyMap;
-  let tmp4 = first(7627);
-  const analyticsLocations = tmp4(first(7654).FRIEND_REQUESTS).analyticsLocations;
+  let tmp4 = first(7661);
+  const analyticsLocations = tmp4(first(7688).FRIEND_REQUESTS).analyticsLocations;
   const tmp5 = analyticsLocations;
   let obj = analyticsLocations(563);
   let items = [pendingOutgoingIds];
@@ -108,7 +108,7 @@ export default function FriendRequestsScreen() {
       return tmp3;
     });
   });
-  const NotificationCenterAckedBeforeId = analyticsLocations(5028).NotificationCenterAckedBeforeId;
+  const NotificationCenterAckedBeforeId = analyticsLocations(5062).NotificationCenterAckedBeforeId;
   const setting = NotificationCenterAckedBeforeId.useSetting();
   let items1 = [stateFromStoresArray, setting];
   const effect = gameRelationshipsByType1.useEffect(() => {
@@ -138,9 +138,9 @@ export default function FriendRequestsScreen() {
   }), 2);
   first = tmp10[0];
   dependencyMap = tmp12;
-  let obj3 = analyticsLocations(15785);
+  let obj3 = analyticsLocations(15827);
   gameRelationshipsByType = obj3.useGameRelationshipsByType(ignoredUsers.PENDING_INCOMING);
-  let obj4 = analyticsLocations(15785);
+  let obj4 = analyticsLocations(15827);
   gameRelationshipsByType1 = obj4.useGameRelationshipsByType(ignoredUsers.PENDING_OUTGOING);
   const items3 = [gameRelationshipsByType, gameRelationshipsByType1];
   const memo = gameRelationshipsByType1.useMemo(() => {
@@ -153,7 +153,7 @@ export default function FriendRequestsScreen() {
     });
     return Array.from(set);
   }, items3);
-  first(7633)(memo);
+  first(7667)(memo);
   const items4 = [first, tmp10[1]];
   const memo1 = gameRelationshipsByType1.useMemo(() => {
     const obj = getPendingRelationshipIds;
@@ -346,9 +346,9 @@ export default function FriendRequestsScreen() {
   };
   const tmp29 = first1 === tmp26.Incoming && incoming.length >= incomingData;
   const obj8 = { id: str.toString(), label: intl.string(tmp5(1113).t.bekioP), page: null };
-  const useSegmentedControlState = tmp5(9234).useSegmentedControlState;
+  const useSegmentedControlState = tmp5(9270).useSegmentedControlState;
   str = Outgoing.Incoming;
-  tmp5(9234);
+  tmp5(9270);
   intl = tmp5(1113).intl;
   items10 = [obj8, ];
   const obj9 = { id: str2.toString(), label: intl2.string(tmp5(1113).t.tWqcIF), page: null };
@@ -357,11 +357,11 @@ export default function FriendRequestsScreen() {
   items10[1] = obj9;
   const segmentedControlState = useSegmentedControlState(obj7);
   const obj10 = { value: analyticsLocations, children: items11 };
-  const AnalyticsLocationProvider = tmp5(7627).AnalyticsLocationProvider;
-  items11 = [outgoingData(tmp2(10568), { absolute: true }), ];
+  const AnalyticsLocationProvider = tmp5(7661).AnalyticsLocationProvider;
+  items11 = [outgoingData(tmp2(10604), { absolute: true }), ];
   const obj11 = { style: tmp.container, children: items12 };
   items12 = [, , ];
-  const obj12 = { style: tmp.tabs, children: outgoingData(tmp5(9235).SegmentedControl, { state: segmentedControlState }) };
+  const obj12 = { style: tmp.tabs, children: outgoingData(tmp5(9271).SegmentedControl, { state: segmentedControlState }) };
   items12[0] = outgoingData(pendingIncomingIds, obj12);
   let tmp34Result = null;
   if (tmp29) {
@@ -377,9 +377,9 @@ export default function FriendRequestsScreen() {
         },
       children: outgoingData(Text, obj15)
     };
-    PressableOpacity = tmp5(6826).PressableOpacity;
+    PressableOpacity = tmp5(6860).PressableOpacity;
     obj15 = { variant: "body-sm/semibold", color: "text-brand", children: intl3.string(tmp5(1113).t.O8k7O4) };
-    Text = tmp5(5725).Text;
+    Text = tmp5(5759).Text;
     intl3 = tmp5(1113).intl;
     tmp34Result = tmp34(tmp35, obj13);
   }
@@ -387,7 +387,7 @@ export default function FriendRequestsScreen() {
   if (tmp27) {
     let stringResult;
     const obj16 = { style: tmp.noResultsContainer, children: outgoingData(tmp2Result, obj17) };
-    tmp2Result = tmp2(13282);
+    tmp2Result = tmp2(13325);
     if (first1 === Outgoing.Incoming) {
       const intl5 = tmp5(1113).intl;
       stringResult = intl5.string(tmp5(1113).t["7uvAKe"]);
@@ -395,10 +395,10 @@ export default function FriendRequestsScreen() {
       const intl4 = tmp5(1113).intl;
       stringResult = intl4.string(tmp5(1113).t["yvzX/Z"]);
     }
-    obj17 = { title: stringResult, illustration: tmp5(17160).WumpusCouchSpotIllustration, disableBackgroundOverlay: true };
+    obj17 = { title: stringResult, illustration: tmp5(17205).WumpusCouchSpotIllustration, disableBackgroundOverlay: true };
     tmp34Result2 = tmp34(tmp35, obj16);
   } else {
-    const UsersFastList = tmp5(10565).UsersFastList;
+    const UsersFastList = tmp5(10601).UsersFastList;
     if (first1 === Outgoing.Incoming) {
       outgoingSection = incomingSection;
     }

@@ -1,18 +1,18 @@
-// Module ID: 18966
-// Function ID: 18967
+// Module ID: 19012
+// Function ID: 19013
 // Name: useConjurePreviewBot
-// Dependencies: [32, 5, 19, 7819, 5387, 7776, 10791, 15126, 5388, 504, 2]
+// Dependencies: [32, 5, 19, 7853, 5421, 7810, 10828, 15170, 5422, 504, 2]
 // Exports: default, retryConjurePreviewBot
 
-// Module 18966 (useConjurePreviewBot)
-import conjureBotPermissions from "conjureBotPermissions" /* 7776 */;
-import useConjurePublishAction from "useConjurePublishAction" /* 10791 */;
-import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15126 */;
+// Module 19012 (useConjurePreviewBot)
+import conjureBotPermissions from "conjureBotPermissions" /* 7810 */;
+import useConjurePublishAction from "useConjurePublishAction" /* 10828 */;
+import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15170 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7819 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7853 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5421 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, dependencyMap, integrationStatus;
@@ -125,7 +125,7 @@ export default function useConjurePreviewBot(id, approvable_bot_permissions, arg
   }
   let usesPreviewAppResult = "guild" === install_scope && null != id.guild_id;
   if (usesPreviewAppResult) {
-    obj = id(5388);
+    obj = id(5422);
     usesPreviewAppResult = obj.usesPreviewApp(id);
   }
   if (usesPreviewAppResult) {
@@ -150,7 +150,7 @@ export default function useConjurePreviewBot(id, approvable_bot_permissions, arg
     usesPreviewAppResult = true === preview_ready;
   }
   if (usesPreviewAppResult) {
-    const obj2 = id(7776);
+    const obj2 = id(7810);
     usesPreviewAppResult = obj2.approvesConjureProjectPermissions(approvable_bot_permissions);
   }
   const items = [ConjureConnectionStore];

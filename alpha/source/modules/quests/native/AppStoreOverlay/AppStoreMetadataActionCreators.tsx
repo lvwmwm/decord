@@ -1,10 +1,10 @@
-// Module ID: 9829
-// Function ID: 9830
+// Module ID: 9864
+// Function ID: 9865
 // Name: AppStoreMetadataActionCreators
 // Dependencies: [5, 2196, 1071, 1088, 572, 1287, 559, 2]
 // Exports: fetchAppStoreMetadata, getAppStoreMetadataCacheKey
 
-// Module 9829 (AppStoreMetadataActionCreators)
+// Module 9864 (AppStoreMetadataActionCreators)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

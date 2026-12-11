@@ -1,11 +1,11 @@
-// Module ID: 13993
-// Function ID: 13994
+// Module ID: 14033
+// Function ID: 14034
 // Name: badgeUnlockArt
-// Dependencies: [13971, 2]
+// Dependencies: [14011, 2]
 // Exports: getBadgeUnlockArt
 
-// Module 13993 (badgeUnlockArt)
-import BadgeDetailsUtils from "BadgeDetailsUtils" /* 13971 */;
+// Module 14033 (badgeUnlockArt)
+import BadgeDetailsUtils from "BadgeDetailsUtils" /* 14011 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/badges/native/badgeUnlockArt.tsx");
@@ -50,7 +50,7 @@ export function getBadgeUnlockArt(badge, displayTier, arg2) {
       prop3 = badge.simple_icon_raster_url;
     }
     obj.rasterUrl = prop3;
-    const tmp3Result = tmp3(13971);
+    const tmp3Result = tmp3(14011);
     obj.animatedUrl = tmp3Result.getBadgeArtUrls(badge, displayTier, false).animatedUrl;
     tmp7 = obj;
   }

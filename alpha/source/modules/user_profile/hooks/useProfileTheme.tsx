@@ -1,21 +1,21 @@
-// Module ID: 8831
-// Function ID: 8832
+// Module ID: 8867
+// Function ID: 8868
 // Name: useProfileTheme
-// Dependencies: [32, 5205, 8832, 1071, 6013, 504, 574, 8650, 1089, 8743, 5211, 2]
+// Dependencies: [32, 5239, 8868, 1071, 6047, 504, 574, 8686, 1089, 8779, 5245, 2]
 // Exports: default
 
-// Module 8831 (useProfileTheme)
+// Module 8867 (useProfileTheme)
 import get_initialized from "get initialized" /* 504 */;
 import shims from "shims" /* 574 */;
 import Constants from "Constants" /* 1071 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import shared from "shared" /* 5211 */;
-import useThemeDefault from "useTheme" /* 6013 */;
-import useAvatarColor from "useAvatarColor" /* 8650 */;
-import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8743 */;
-import useProfileThemeOverrideStore from "useProfileThemeOverrideStore" /* 8832 */;
+import shared from "shared" /* 5245 */;
+import useThemeDefault from "useTheme" /* 6047 */;
+import useAvatarColor from "useAvatarColor" /* 8686 */;
+import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8779 */;
+import useProfileThemeOverrideStore from "useProfileThemeOverrideStore" /* 8868 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import AccessibilityStore from "AccessibilityStore" /* 5205 */;
+import AccessibilityStore from "AccessibilityStore" /* 5239 */;
 import size from "module_2" /* 2 */;
 
 const useEffectiveThemeOverride = useProfileThemeOverrideStore.useEffectiveThemeOverride;

@@ -1,14 +1,14 @@
-// Module ID: 10429
-// Function ID: 10430
+// Module ID: 10465
+// Function ID: 10466
 // Name: GiftCodeRecord
-// Dependencies: [1409, 6025, 9584, 2177, 1391, 2175, 1407, 2]
+// Dependencies: [1409, 6059, 9619, 2177, 1391, 2175, 1407, 2]
 
-// Module 10429 (GiftCodeRecord)
+// Module 10465 (GiftCodeRecord)
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import _modDef2175 from "module_2175" /* 2175 */;
 import Record from "Record" /* 1409 */;
-import SubscriptionTrialRecord from "SubscriptionTrialRecord" /* 6025 */;
-import PromotionRecord from "PromotionRecord" /* 9584 */;
+import SubscriptionTrialRecord from "SubscriptionTrialRecord" /* 6059 */;
+import PromotionRecord from "PromotionRecord" /* 9619 */;
 import SubscriptionPlanRecord from "SubscriptionPlanRecord" /* 2177 */;
 import size from "module_2" /* 2 */;
 

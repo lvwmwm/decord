@@ -1,25 +1,25 @@
-// Module ID: 18898
-// Function ID: 18899
+// Module ID: 18944
+// Function ID: 18945
 // Name: NavTTIView
-// Dependencies: [109, 19, 17, 5728, 21, 18899, 18901, 18902, 504, 18892, 2]
+// Dependencies: [109, 19, 17, 5762, 21, 18945, 18947, 18948, 504, 18938, 2]
 // Exports: NavTTIView
 
-// Module 18898 (NavTTIView)
+// Module 18944 (NavTTIView)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
-import useComponentRenderSpan from "useComponentRenderSpan" /* 18899 */;
-import NavigationTTIRegionHierarchy from "NavigationTTIRegionHierarchy" /* 18901 */;
-import NavigationTTIRegionDebugOverlay from "NavigationTTIRegionDebugOverlay" /* 18902 */;
+import useComponentRenderSpan from "useComponentRenderSpan" /* 18945 */;
+import NavigationTTIRegionHierarchy from "NavigationTTIRegionHierarchy" /* 18947 */;
+import NavigationTTIRegionDebugOverlay from "NavigationTTIRegionDebugOverlay" /* 18948 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
-import DevSettingsStore from "DevSettingsStore" /* 5728 */;
+import DevSettingsStore from "DevSettingsStore" /* 5762 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
 let c10;
 let c9;
 let tmp;
-const navigationTTIEnabled = tmp(18892);
+const navigationTTIEnabled = tmp(18938);
 function NavTTIMeasuredView(onLayout) {
   let children;
   let measurementProps;

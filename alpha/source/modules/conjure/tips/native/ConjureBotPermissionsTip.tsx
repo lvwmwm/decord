@@ -1,12 +1,12 @@
-// Module ID: 19181
-// Function ID: 19182
+// Module ID: 19228
+// Function ID: 19229
 // Name: ConjureBotPermissionsTip
-// Dependencies: [5, 19, 21, 7776, 19182, 5916, 1113, 4345, 19183, 19184, 10825, 19172, 2]
+// Dependencies: [5, 19, 21, 7810, 19229, 5950, 1113, 4379, 19230, 19231, 10862, 19219, 2]
 
-// Module 19181 (ConjureBotPermissionsTip)
+// Module 19228 (ConjureBotPermissionsTip)
 import Fragment from "Fragment" /* 21 */;
-import conjureBotPermissionsTip from "conjureBotPermissionsTip" /* 19172 */;
-import askConjureToRemoveBotPermissionsDefault from "askConjureToRemoveBotPermissions" /* 19183 */;
+import conjureBotPermissionsTip from "conjureBotPermissionsTip" /* 19219 */;
+import askConjureToRemoveBotPermissionsDefault from "askConjureToRemoveBotPermissions" /* 19230 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;

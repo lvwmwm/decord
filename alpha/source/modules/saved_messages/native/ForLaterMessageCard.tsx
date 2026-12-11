@@ -1,18 +1,18 @@
-// Module ID: 11546
-// Function ID: 11547
+// Module ID: 11584
+// Function ID: 11585
 // Name: ForLaterMessageCard
-// Dependencies: [5, 19, 17, 5136, 1071, 21, 5204, 575, 6819, 6934, 5725, 1113, 8059, 5942, 11547, 11551, 5772, 1258, 11537, 2175, 11552, 11553, 504, 11561, 9997, 9999, 2]
+// Dependencies: [5, 19, 17, 5170, 1071, 21, 5238, 575, 6853, 6968, 5759, 1113, 8095, 5976, 11585, 11589, 5806, 1258, 11575, 2175, 11590, 11591, 504, 11599, 10039, 10041, 2]
 
-// Module 11546 (ForLaterMessageCard)
+// Module 11584 (ForLaterMessageCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import SavedMessageHelpers from "SavedMessageHelpers" /* 11547 */;
+import SavedMessageHelpers from "SavedMessageHelpers" /* 11585 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
+import PermissionStore from "PermissionStore" /* 5170 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let c0, c1, c2;
@@ -24,7 +24,7 @@ let metroImportDefault;
 let obj2;
 let tmp6;
 let unpackModuleId;
-const AssetRegistryDefault = tmp6(5942);
+const AssetRegistryDefault = tmp6(5976);
 class ForLaterDeletedMessageCard {
   constructor(savedMessage) {
     let IconButton;
@@ -38,12 +38,12 @@ class ForLaterDeletedMessageCard {
     let obj = { variant: "primary", border: "subtle", shadow: "none", style: items, children: items1 };
     items = [, ];
     ({ card: arr[0], deletedCard: arr[1] } = tmp);
-    const Card = savedMessage(6819).Card;
+    const Card = savedMessage(6853).Card;
     const obj2 = { size: "xs", color: nativeDefault.colors.ICON_MUTED };
-    const CircleErrorIcon = savedMessage(6934).CircleErrorIcon;
+    const CircleErrorIcon = savedMessage(6968).CircleErrorIcon;
     items1 = [closure_10(CircleErrorIcon, obj2), , ];
     const obj3 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", style: tmp.deletedText, children: stringResult };
-    const Text = savedMessage(5725).Text;
+    const Text = savedMessage(5759).Text;
     const tmp2 = closure_11;
     if (null != savedMessage.saveData.dueAt) {
       const intl2 = tmp3(1113).intl;
@@ -54,7 +54,7 @@ class ForLaterDeletedMessageCard {
     }
     items1[1] = closure_10(Text, obj3);
     const obj4 = { style: tmp.deletedActionButton, children: closure_10(IconButton, obj5) };
-    IconButton = tmp3(8059).IconButton;
+    IconButton = tmp3(8095).IconButton;
     const intl3 = tmp3(1113).intl;
     const string = intl3.string;
     const tmp8 = View;

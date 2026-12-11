@@ -1,20 +1,20 @@
-// Module ID: 8489
-// Function ID: 8490
+// Module ID: 8525
+// Function ID: 8526
 // Name: ThreadStarterSystemMessage
-// Dependencies: [8392, 1071, 38, 1113, 8429, 2]
+// Dependencies: [8428, 1071, 38, 1113, 8465, 2]
 // Exports: createThreadStarterSystemMessage
 
-// Module 8489 (ThreadStarterSystemMessage)
+// Module 8525 (ThreadStarterSystemMessage)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
-import ReferencedMessageStore2 from "ReferencedMessageStore" /* 8392 */;
+import ReferencedMessageStore2 from "ReferencedMessageStore" /* 8428 */;
 import size from "module_2" /* 2 */;
 
 const ReferencedMessageStore = ReferencedMessageStore2;
 
 let tmp;
-const createCommonMessageDefault = tmp(8429);
+const createCommonMessageDefault = tmp(8465);
 const ReferencedMessageState = ReferencedMessageStore2.ReferencedMessageState;
 const MessageTypes = Constants.MessageTypes;
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/ThreadStarterSystemMessage.tsx");

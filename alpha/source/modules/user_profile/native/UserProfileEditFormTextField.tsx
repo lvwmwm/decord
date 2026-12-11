@@ -1,13 +1,13 @@
-// Module ID: 16535
-// Function ID: 16536
+// Module ID: 16581
+// Function ID: 16582
 // Name: UserProfileEditFormTextField
-// Dependencies: [19, 21, 7415, 6930, 2]
+// Dependencies: [19, 21, 7449, 6964, 2]
 // Exports: default
 
-// Module 16535 (UserProfileEditFormTextField)
+// Module 16581 (UserProfileEditFormTextField)
 import Fragment from "Fragment" /* 21 */;
-import TextInput_TextInput from "TextInput/TextInput" /* 6930 */;
-import TextArea2 from "TextArea" /* 7415 */;
+import TextInput_TextInput from "TextInput/TextInput" /* 6964 */;
+import TextArea2 from "TextArea" /* 7449 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

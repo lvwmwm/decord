@@ -1,9 +1,9 @@
-// Module ID: 20291
-// Function ID: 20292
+// Module ID: 20339
+// Function ID: 20340
 // Name: InteractionIframeConstants
 // Dependencies: [2]
 
-// Module 20291 (InteractionIframeConstants)
+// Module 20339 (InteractionIframeConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/interaction_components/native/InteractionIframeConstants.tsx");

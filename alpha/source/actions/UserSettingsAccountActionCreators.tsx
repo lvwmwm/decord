@@ -1,19 +1,19 @@
-// Module ID: 7316
-// Function ID: 7317
+// Module ID: 7350
+// Function ID: 7351
 // Name: UserSettingsAccountActionCreators
-// Dependencies: [5, 1071, 5876, 572, 1287, 5873, 1099, 1411, 510, 6576, 7317, 7319, 7321, 2]
+// Dependencies: [5, 1071, 5910, 572, 1287, 5907, 1099, 1411, 510, 6610, 7351, 7353, 7355, 2]
 // Exports: accountDetailsClose, accountDetailsInit, clearErrors, disableAccount, getHarvestStatus, requestHarvest, resetAccount, resetAllPending, resetAllTryItOut, resetAndCloseUserProfileForm, resetPendingAccountChanges, resetPendingLegacyUsernameDisabled, resetPendingPrimaryGuildChanges, saveAccountChanges, saveProfileAndAccountChanges, updateAccount
 
-// Module 7316 (UserSettingsAccountActionCreators)
+// Module 7350 (UserSettingsAccountActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1099 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5873 */;
-import trackUserAvatarUpdated from "trackUserAvatarUpdated" /* 7319 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7321 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5907 */;
+import trackUserAvatarUpdated from "trackUserAvatarUpdated" /* 7353 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7355 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
-import PushNotificationConstants from "PushNotificationConstants" /* 5876 */;
+import PushNotificationConstants from "PushNotificationConstants" /* 5910 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -190,8 +190,8 @@ export function saveProfileAndAccountChanges(avatar) {
     user.push_voip_provider = tmp15;
     user.push_voip_token = value2;
   }
-  const obj4 = { headers: tmpResult.buildHeadersForMd5({ [avatar(7317).SafetyScannedUploadSurface.USER_DEFAULT_PROFILE_AVATAR]: avatarOriginalMd5 }) };
-  tmpResult = tmp(6576);
+  const obj4 = { headers: tmpResult.buildHeadersForMd5({ [avatar(7351).SafetyScannedUploadSurface.USER_DEFAULT_PROFILE_AVATAR]: avatarOriginalMd5 }) };
+  tmpResult = tmp(6610);
   const promise = saveProfileAndAccountRequest(user, obj4);
   return promise.then((result) => {
     const obj = DispatcherDefault;

@@ -1,13 +1,13 @@
-// Module ID: 6586
-// Function ID: 6587
+// Module ID: 6620
+// Function ID: 6621
 // Name: imageConversion
-// Dependencies: [5, 3, 6143, 6578, 5014, 2]
+// Dependencies: [5, 3, 6177, 6612, 5048, 2]
 // Exports: convertFileToJpeg
 
-// Module 6586 (imageConversion)
+// Module 6620 (imageConversion)
 import LoggerDefault from "Logger" /* 3 */;
-import MediaTypes from "MediaTypes" /* 6143 */;
-import imageFilename from "imageFilename" /* 6578 */;
+import MediaTypes from "MediaTypes" /* 6177 */;
+import imageFilename from "imageFilename" /* 6612 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

@@ -1,19 +1,19 @@
-// Module ID: 13388
-// Function ID: 13389
+// Module ID: 13431
+// Function ID: 13432
 // Name: useMessageRequestActions
-// Dependencies: [5, 32, 19, 7808, 13389, 1071, 13390, 10837, 5878, 11108, 8754, 1258, 13392, 5028, 8276, 2]
+// Dependencies: [5, 32, 19, 7842, 13432, 1071, 13433, 10874, 5912, 11146, 8790, 1258, 13435, 5062, 8312, 2]
 // Exports: useMessageRequestActions
 
-// Module 13388 (useMessageRequestActions)
+// Module 13431 (useMessageRequestActions)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import UserSettings from "UserSettings" /* 5028 */;
-import ReportModals from "ReportModals" /* 8276 */;
+import UserSettings from "UserSettings" /* 5062 */;
+import ReportModals from "ReportModals" /* 8312 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7808 */;
-import MessageRequestConstants from "MessageRequestConstants" /* 13389 */;
+import UserProfileStore from "UserProfileStore" /* 7842 */;
+import MessageRequestConstants from "MessageRequestConstants" /* 13432 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, c8;

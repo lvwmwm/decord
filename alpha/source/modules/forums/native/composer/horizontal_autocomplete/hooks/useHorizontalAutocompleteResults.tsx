@@ -1,11 +1,11 @@
-// Module ID: 11194
-// Function ID: 11195
+// Module ID: 11232
+// Function ID: 11233
 // Name: useHorizontalAutocompleteResults
-// Dependencies: [32, 19, 1071, 11195, 8598, 504, 2]
+// Dependencies: [32, 19, 1071, 11233, 8634, 504, 2]
 // Exports: useHorizontalAutocompleteResults
 
-// Module 11194 (useHorizontalAutocompleteResults)
-import AutocompleteOptions from "AutocompleteOptions" /* 11195 */;
+// Module 11232 (useHorizontalAutocompleteResults)
+import AutocompleteOptions from "AutocompleteOptions" /* 11233 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;

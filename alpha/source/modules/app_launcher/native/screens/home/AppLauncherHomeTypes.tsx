@@ -1,9 +1,9 @@
-// Module ID: 13008
-// Function ID: 13009
+// Module ID: 13051
+// Function ID: 13052
 // Name: AppLauncherHomeTypes
 // Dependencies: [2]
 
-// Module 13008 (AppLauncherHomeTypes)
+// Module 13051 (AppLauncherHomeTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_launcher/native/screens/home/AppLauncherHomeTypes.tsx");

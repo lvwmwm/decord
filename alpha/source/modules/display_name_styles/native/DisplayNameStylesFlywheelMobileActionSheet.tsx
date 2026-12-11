@@ -1,22 +1,22 @@
-// Module ID: 19811
-// Function ID: 19812
+// Module ID: 19858
+// Function ID: 19859
 // Name: DisplayNameStylesFlywheelMobileActionSheet
-// Dependencies: [19, 17, 1389, 1071, 5050, 21, 5218, 5211, 6013, 504, 2180, 15231, 1113, 3369, 5235, 5036, 16555, 8227, 7368, 7613, 7585, 7618, 19812, 5921, 19816, 5725, 5739, 5204, 575, 2]
+// Dependencies: [19, 17, 1389, 1071, 5084, 21, 5252, 5245, 6047, 504, 2180, 15275, 1113, 3373, 5269, 5070, 16601, 8263, 7402, 7647, 7619, 7652, 19859, 5955, 19863, 5759, 5773, 5238, 575, 2]
 // Exports: default
 
-// Module 19811 (DisplayNameStylesFlywheelMobileActionSheet)
+// Module 19858 (DisplayNameStylesFlywheelMobileActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import dismissible_content from "dismissible_content" /* 5036 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5050 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5235 */;
-import openUserSettings from "openUserSettings" /* 8227 */;
-import openPremiumTryItOutModal from "openPremiumTryItOutModal" /* 16555 */;
+import dismissible_content from "dismissible_content" /* 5070 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5084 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5269 */;
+import openUserSettings from "openUserSettings" /* 8263 */;
+import openPremiumTryItOutModal from "openPremiumTryItOutModal" /* 16601 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -60,9 +60,9 @@ export default function DisplayNameStylesFlywheelMobileActionSheet(markAsDismiss
   let obj = enabled2;
   const ref = enabled2.useRef(null);
   let tmp2 = markAsDismissed;
-  const enabled = enabled2.useContext(markAsDismissed(5218).AccessibilityPreferencesContext).reducedMotion.enabled;
-  let obj2 = markAsDismissed(5211);
-  const isThemeDarkResult = obj2.isThemeDark(ref(6013)());
+  const enabled = enabled2.useContext(markAsDismissed(5252).AccessibilityPreferencesContext).reducedMotion.enabled;
+  let obj2 = markAsDismissed(5245);
+  const isThemeDarkResult = obj2.isThemeDark(ref(6047)());
   const tmp6 = closure_11();
   let obj3 = markAsDismissed(504);
   const items = [UserStore];
@@ -70,11 +70,11 @@ export default function DisplayNameStylesFlywheelMobileActionSheet(markAsDismiss
   let obj4 = ref(2180);
   let result = obj4.canUsePremiumProfileCustomization(stateFromStores);
   dependencyMap = result;
-  const obj5 = markAsDismissed(15231);
+  const obj5 = markAsDismissed(15275);
   enabled2 = obj5.useTryItOutMobileRefreshConfig("DisplayNameStylesFlywheelMobileActionSheet").enabled;
   const intl = markAsDismissed(1113).intl;
   const string = intl.string;
-  const tmp9 = ref(3369);
+  const tmp9 = ref(3373);
   if (result) {
     stringResult = string(tmp9.TyUdka);
   } else {
@@ -118,10 +118,10 @@ export default function DisplayNameStylesFlywheelMobileActionSheet(markAsDismiss
     markAsDismissed(ContentDismissActionType.USER_DISMISS);
   }, items3);
   const obj6 = { ref, onDismiss: callback2, startExpanded: true, handleDisabled: true, children: closure_9(SafeAreaPaddingView, obj14) };
-  const BottomSheet = tmp2(7613).BottomSheet;
+  const BottomSheet = tmp2(7647).BottomSheet;
   let tmp15 = closure_10;
   const obj7 = { style: tmp6.content, children: items4 };
-  SafeAreaPaddingView = tmp2(7585).SafeAreaPaddingView;
+  SafeAreaPaddingView = tmp2(7619).SafeAreaPaddingView;
   items4 = [, , , , ];
   const obj8 = {
     onPress() {
@@ -132,30 +132,30 @@ export default function DisplayNameStylesFlywheelMobileActionSheet(markAsDismiss
       markAsDismissed(ContentDismissActionType.USER_DISMISS);
     }
   };
-  items4[0] = closure_9(tmp2(7618).ActionSheetHeaderBar, obj8);
+  items4[0] = closure_9(tmp2(7652).ActionSheetHeaderBar, obj8);
   const obj9 = { style: tmp6.imageContainer, children: items5 };
-  items5 = [enabled && tmp14(tmp2(19812).DisplayNameStylesV2AbstractUI, { resizeMode: "contain" }), ];
+  items5 = [enabled && tmp14(tmp2(19859).DisplayNameStylesV2AbstractUI, { resizeMode: "contain" }), ];
   let tmp14Result = !enabled;
-  enabled && closure_9(tmp2(19812).DisplayNameStylesV2AbstractUI, { resizeMode: "contain" });
+  enabled && closure_9(tmp2(19859).DisplayNameStylesV2AbstractUI, { resizeMode: "contain" });
   if (tmp14Result) {
     const obj10 = { source: obj11, style: tmp6.image, resizeMode: "contain" };
-    obj11 = { uri: ref(19816) };
-    const tmp4Result = ref(5921);
+    obj11 = { uri: ref(19863) };
+    const tmp4Result = ref(5955);
     tmp14Result = tmp14(tmp4Result, obj10);
   }
   items5[1] = tmp14Result;
   items4[1] = tmp15(View, obj9);
   let str = "text-overlay-dark";
-  const obj12 = { variant: "display-md", style: tmp6.title, color: str2, children: intl2.string(ref(3369).Uzms61) };
+  const obj12 = { variant: "display-md", style: tmp6.title, color: str2, children: intl2.string(ref(3373).Uzms61) };
   str2 = "text-overlay-dark";
-  const Text = tmp2(5725).Text;
+  const Text = tmp2(5759).Text;
   if (isThemeDarkResult) {
     str2 = "text-overlay-light";
   }
   intl2 = tmp2(1113).intl;
   items4[2] = closure_9(Text, obj12);
   const obj13 = { variant: "body-lg/medium", style: tmp6.subtitle, color: str, children: stringResult };
-  const Text2 = tmp2(5725).Text;
+  const Text2 = tmp2(5759).Text;
   if (isThemeDarkResult) {
     str = "text-overlay-light";
   }
@@ -163,11 +163,11 @@ export default function DisplayNameStylesFlywheelMobileActionSheet(markAsDismiss
   items4[3] = closure_9(Text2, obj13);
   const obj15 = { style: tmp6.actions, children: items6 };
   const obj16 = { text: intl3.string(tmp2(1113).t["4P5I8V"]), variant: "primary", size: "lg", onPress: callback };
-  const Button = tmp2(5739).Button;
+  const Button = tmp2(5773).Button;
   intl3 = tmp2(1113).intl;
   items6 = [tmp14(Button, obj16), ];
   const obj17 = { text: intl4.string(tmp2(1113).t.TulDPl), variant: "secondary", size: "lg", onPress: callback1 };
-  const Button2 = tmp2(5739).Button;
+  const Button2 = tmp2(5773).Button;
   intl4 = tmp2(1113).intl;
   items6[1] = closure_9(Button2, obj17);
   items4[4] = tmp15(View, obj15);

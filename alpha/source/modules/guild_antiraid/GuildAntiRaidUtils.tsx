@@ -1,14 +1,14 @@
-// Module ID: 8492
-// Function ID: 8493
+// Module ID: 8528
+// Function ID: 8529
 // Name: GuildAntiRaidUtils
-// Dependencies: [8493, 2175, 8494, 1113, 2]
+// Dependencies: [8529, 2175, 8530, 1113, 2]
 // Exports: getDisabledInterventions, getEnabledInterventions, getIncidentAlertType, getSecurityActionDetailsString, hasDMsDisabled, hasDetectedActivity, hasDetectedDMRaid, hasDetectedRaid, hasInvitesDisabled, initialLockdownDurationHours, isUnderLockdown
 
-// Module 8492 (GuildAntiRaidUtils)
+// Module 8528 (GuildAntiRaidUtils)
 import intl4 from "intl" /* 1113 */;
 import _modDef2175 from "module_2175" /* 2175 */;
-import GuildAntiRaidTypes from "GuildAntiRaidTypes" /* 8494 */;
-import GuildAntiRaidConstants from "GuildAntiRaidConstants" /* 8493 */;
+import GuildAntiRaidTypes from "GuildAntiRaidTypes" /* 8530 */;
+import GuildAntiRaidConstants from "GuildAntiRaidConstants" /* 8529 */;
 import size from "module_2" /* 2 */;
 
 let c3;

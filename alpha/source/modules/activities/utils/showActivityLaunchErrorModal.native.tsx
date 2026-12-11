@@ -1,12 +1,12 @@
-// Module ID: 9870
-// Function ID: 9871
+// Module ID: 9905
+// Function ID: 9906
 // Name: showActivityLaunchErrorModal
-// Dependencies: [5633, 1113, 2]
+// Dependencies: [5667, 1113, 2]
 // Exports: default
 
-// Module 9870 (showActivityLaunchErrorModal)
+// Module 9905 (showActivityLaunchErrorModal)
 import intl2 from "intl" /* 1113 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5633 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5667 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/utils/showActivityLaunchErrorModal.native.tsx");

@@ -1,22 +1,22 @@
-// Module ID: 16822
-// Function ID: 16823
+// Module ID: 16865
+// Function ID: 16866
 // Name: ContactSyncNameUpdateModal
-// Dependencies: [5, 32, 19, 17, 13638, 21, 5772, 5204, 575, 6903, 13640, 13644, 5916, 1113, 13658, 6845, 7329, 2]
+// Dependencies: [5, 32, 19, 17, 13678, 21, 5806, 5238, 575, 6937, 13680, 13684, 5950, 1113, 13698, 6879, 7363, 2]
 // Exports: default
 
-// Module 16822 (ContactSyncNameUpdateModal)
+// Module 16865 (ContactSyncNameUpdateModal)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
-import NavigatorConstants from "NavigatorConstants" /* 6903 */;
-import Navigator from "Navigator" /* 7329 */;
-import ContactSyncConstants from "ContactSyncConstants" /* 13638 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5806 */;
+import NavigatorConstants from "NavigatorConstants" /* 6937 */;
+import Navigator from "Navigator" /* 7363 */;
+import ContactSyncConstants from "ContactSyncConstants" /* 13678 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5204 */;
-import NavigatorHeader_mod from "NavigatorHeader" /* 6845 */;
+import createStyles from "createStyles" /* 5238 */;
+import NavigatorHeader_mod from "NavigatorHeader" /* 6879 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

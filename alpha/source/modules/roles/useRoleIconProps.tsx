@@ -1,14 +1,14 @@
-// Module ID: 7659
-// Function ID: 7660
+// Module ID: 7693
+// Function ID: 7694
 // Name: useRoleIconProps
-// Dependencies: [19, 5110, 5075, 504, 7660, 2]
+// Dependencies: [19, 5144, 5109, 504, 7694, 2]
 // Exports: computeRoleIconRole, getRoleIconProps, useRoleIconProps, useRoleIconPropsForPreview
 
-// Module 7659 (useRoleIconProps)
-import RoleIconUtils from "RoleIconUtils" /* 7660 */;
+// Module 7693 (useRoleIconProps)
+import RoleIconUtils from "RoleIconUtils" /* 7694 */;
 import react from "react" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5110 */;
-import GuildStore from "GuildStore" /* 5075 */;
+import GuildRoleStore from "GuildRoleStore" /* 5144 */;
+import GuildStore from "GuildStore" /* 5109 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

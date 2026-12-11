@@ -1,10 +1,10 @@
-// Module ID: 11034
-// Function ID: 11035
+// Module ID: 11071
+// Function ID: 11072
 // Name: StickerPickerConstants
-// Dependencies: [1229, 6124, 2]
+// Dependencies: [1229, 6158, 2]
 
-// Module 11034 (StickerPickerConstants)
-import StickersTypes from "StickersTypes" /* 6124 */;
+// Module 11071 (StickerPickerConstants)
+import StickersTypes from "StickersTypes" /* 6158 */;
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1229 */;
 import size from "module_2" /* 2 */;
 

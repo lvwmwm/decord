@@ -1,15 +1,15 @@
-// Module ID: 11820
-// Function ID: 11821
+// Module ID: 11858
+// Function ID: 11859
 // Name: useSubscribeMissingActivities
-// Dependencies: [32, 19, 11821, 5586, 504, 11823, 2]
+// Dependencies: [32, 19, 11859, 5620, 504, 11861, 2]
 // Exports: default
 
-// Module 11820 (useSubscribeMissingActivities)
-import PresenceSubscriptionsActionCreators from "PresenceSubscriptionsActionCreators" /* 11823 */;
+// Module 11858 (useSubscribeMissingActivities)
+import PresenceSubscriptionsActionCreators from "PresenceSubscriptionsActionCreators" /* 11861 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import PresenceSubscriptionsStore from "PresenceSubscriptionsStore" /* 11821 */;
-import PresenceStore from "PresenceStore" /* 5586 */;
+import PresenceSubscriptionsStore from "PresenceSubscriptionsStore" /* 11859 */;
+import PresenceStore from "PresenceStore" /* 5620 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

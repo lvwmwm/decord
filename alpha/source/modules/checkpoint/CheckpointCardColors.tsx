@@ -1,38 +1,38 @@
-// Module ID: 6161
-// Function ID: 6162
+// Module ID: 6195
+// Function ID: 6196
 // Name: CheckpointCardColors
-// Dependencies: [6162, 6163, 6164, 6165, 6166, 6167, 6168, 6169, 6170, 6171, 6172, 6173, 6174, 6175, 6176, 6177, 6178, 6179, 6159, 6180, 2]
+// Dependencies: [6196, 6197, 6198, 6199, 6200, 6201, 6202, 6203, 6204, 6205, 6206, 6207, 6208, 6209, 6210, 6211, 6212, 6213, 6193, 6214, 2]
 // Exports: getCardColors, getCharacterCardColorPalette
 
-// Module 6161 (CheckpointCardColors)
-import CheckpointCardColorPalette from "CheckpointCardColorPalette" /* 6159 */;
-import _modDef6162 from "module_6162" /* 6162 */;
-import _modDef6163 from "module_6163" /* 6163 */;
-import _modDef6164 from "module_6164" /* 6164 */;
-import _modDef6165 from "module_6165" /* 6165 */;
-import _modDef6166 from "module_6166" /* 6166 */;
-import _modDef6167 from "module_6167" /* 6167 */;
-import _modDef6168 from "module_6168" /* 6168 */;
-import _modDef6169 from "module_6169" /* 6169 */;
-import _modDef6170 from "module_6170" /* 6170 */;
-import _modDef6171 from "module_6171" /* 6171 */;
-import _modDef6172 from "module_6172" /* 6172 */;
-import _modDef6173 from "module_6173" /* 6173 */;
-import _modDef6174 from "module_6174" /* 6174 */;
-import _modDef6175 from "module_6175" /* 6175 */;
-import _modDef6176 from "module_6176" /* 6176 */;
-import _modDef6177 from "module_6177" /* 6177 */;
-import _modDef6178 from "module_6178" /* 6178 */;
-import _modDef6179 from "module_6179" /* 6179 */;
-import CheckpointTraitConfig from "CheckpointTraitConfig" /* 6180 */;
+// Module 6195 (CheckpointCardColors)
+import CheckpointCardColorPalette from "CheckpointCardColorPalette" /* 6193 */;
+import _modDef6196 from "module_6196" /* 6196 */;
+import _modDef6197 from "module_6197" /* 6197 */;
+import _modDef6198 from "module_6198" /* 6198 */;
+import _modDef6199 from "module_6199" /* 6199 */;
+import _modDef6200 from "module_6200" /* 6200 */;
+import _modDef6201 from "module_6201" /* 6201 */;
+import _modDef6202 from "module_6202" /* 6202 */;
+import _modDef6203 from "module_6203" /* 6203 */;
+import _modDef6204 from "module_6204" /* 6204 */;
+import _modDef6205 from "module_6205" /* 6205 */;
+import _modDef6206 from "module_6206" /* 6206 */;
+import _modDef6207 from "module_6207" /* 6207 */;
+import _modDef6208 from "module_6208" /* 6208 */;
+import _modDef6209 from "module_6209" /* 6209 */;
+import _modDef6210 from "module_6210" /* 6210 */;
+import _modDef6211 from "module_6211" /* 6211 */;
+import _modDef6212 from "module_6212" /* 6212 */;
+import _modDef6213 from "module_6213" /* 6213 */;
+import CheckpointTraitConfig from "CheckpointTraitConfig" /* 6214 */;
 import size from "module_2" /* 2 */;
 
-const obj = { primaryBackgroundColor: "#7D53DE", secondaryBackgroundColor: "#BCB1D5", tertiaryBackgroundColor: "#CFC3EB", shadowColor: "#411D96", backgroundGradientStartColor: "#2F156B", recapCardBackgroundImage: _modDef6162, clydeLogoImage: _modDef6163, clydeLogoStaticImage: _modDef6164 };
-const obj2 = { primaryBackgroundColor: "#34E2F1", secondaryBackgroundColor: "#94CCD1", tertiaryBackgroundColor: "#A5E3E9", shadowColor: "#0C9BA7", backgroundGradientStartColor: "#12606D", recapCardBackgroundImage: _modDef6165, clydeLogoImage: _modDef6166, clydeLogoStaticImage: _modDef6167 };
-const obj3 = { primaryBackgroundColor: "#FF4CD2", secondaryBackgroundColor: "#D5A9D6", tertiaryBackgroundColor: "#E9BBE9", shadowColor: "#B20086", backgroundGradientStartColor: "#80005F", recapCardBackgroundImage: _modDef6168, clydeLogoImage: _modDef6169, clydeLogoStaticImage: _modDef6170 };
-const obj4 = { primaryBackgroundColor: "#35ED7E", secondaryBackgroundColor: "#B2C5B1", tertiaryBackgroundColor: "#B5DCB3", shadowColor: "#0FA44A", backgroundGradientStartColor: "#0A7535", recapCardBackgroundImage: _modDef6171, clydeLogoImage: _modDef6172, clydeLogoStaticImage: _modDef6173 };
-const obj5 = { primaryBackgroundColor: "#EF3054", secondaryBackgroundColor: "#E5A1AE", tertiaryBackgroundColor: "#F6AFBC", shadowColor: "#A60D2A", backgroundGradientStartColor: "#76091E", recapCardBackgroundImage: _modDef6174, clydeLogoImage: _modDef6175, clydeLogoStaticImage: _modDef6176 };
-const obj6 = { primaryBackgroundColor: "#FFE047", secondaryBackgroundColor: "#E6CBA8", tertiaryBackgroundColor: "#FFE0B8", shadowColor: "#B29400", backgroundGradientStartColor: "#806A00", recapCardBackgroundImage: _modDef6177, clydeLogoImage: _modDef6178, clydeLogoStaticImage: _modDef6179 };
+const obj = { primaryBackgroundColor: "#7D53DE", secondaryBackgroundColor: "#BCB1D5", tertiaryBackgroundColor: "#CFC3EB", shadowColor: "#411D96", backgroundGradientStartColor: "#2F156B", recapCardBackgroundImage: _modDef6196, clydeLogoImage: _modDef6197, clydeLogoStaticImage: _modDef6198 };
+const obj2 = { primaryBackgroundColor: "#34E2F1", secondaryBackgroundColor: "#94CCD1", tertiaryBackgroundColor: "#A5E3E9", shadowColor: "#0C9BA7", backgroundGradientStartColor: "#12606D", recapCardBackgroundImage: _modDef6199, clydeLogoImage: _modDef6200, clydeLogoStaticImage: _modDef6201 };
+const obj3 = { primaryBackgroundColor: "#FF4CD2", secondaryBackgroundColor: "#D5A9D6", tertiaryBackgroundColor: "#E9BBE9", shadowColor: "#B20086", backgroundGradientStartColor: "#80005F", recapCardBackgroundImage: _modDef6202, clydeLogoImage: _modDef6203, clydeLogoStaticImage: _modDef6204 };
+const obj4 = { primaryBackgroundColor: "#35ED7E", secondaryBackgroundColor: "#B2C5B1", tertiaryBackgroundColor: "#B5DCB3", shadowColor: "#0FA44A", backgroundGradientStartColor: "#0A7535", recapCardBackgroundImage: _modDef6205, clydeLogoImage: _modDef6206, clydeLogoStaticImage: _modDef6207 };
+const obj5 = { primaryBackgroundColor: "#EF3054", secondaryBackgroundColor: "#E5A1AE", tertiaryBackgroundColor: "#F6AFBC", shadowColor: "#A60D2A", backgroundGradientStartColor: "#76091E", recapCardBackgroundImage: _modDef6208, clydeLogoImage: _modDef6209, clydeLogoStaticImage: _modDef6210 };
+const obj6 = { primaryBackgroundColor: "#FFE047", secondaryBackgroundColor: "#E6CBA8", tertiaryBackgroundColor: "#FFE0B8", shadowColor: "#B29400", backgroundGradientStartColor: "#806A00", recapCardBackgroundImage: _modDef6211, clydeLogoImage: _modDef6212, clydeLogoStaticImage: _modDef6213 };
 let closure_3 = { [CheckpointCardColorPalette.CheckpointCardColorPalette.NONE]: obj2, [CheckpointCardColorPalette.CheckpointCardColorPalette.CYAN]: obj2, [CheckpointCardColorPalette.CheckpointCardColorPalette.PURPLE]: obj, [CheckpointCardColorPalette.CheckpointCardColorPalette.PINK]: obj3, [CheckpointCardColorPalette.CheckpointCardColorPalette.GREEN]: obj4, [CheckpointCardColorPalette.CheckpointCardColorPalette.RED]: obj5, [CheckpointCardColorPalette.CheckpointCardColorPalette.YELLOW]: obj6 };
 const result = size.fileFinishedImporting("modules/checkpoint/CheckpointCardColors.tsx");
 
@@ -44,7 +44,7 @@ export function getCharacterCardColorPalette(stateFromStores) {
     NONE = CheckpointTraitConfig.CHECKPOINT_BASE_TO_CARD_COLOR_PALETTE[stateFromStores.base];
     const tmp = require;
     if (NONE == null) {
-      NONE = tmp(6159).CheckpointCardColorPalette.NONE;
+      NONE = tmp(6193).CheckpointCardColorPalette.NONE;
     }
   }
   return NONE;

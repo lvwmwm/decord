@@ -1,13 +1,13 @@
-// Module ID: 7776
-// Function ID: 7777
+// Module ID: 7810
+// Function ID: 7811
 // Name: conjureBotPermissions
-// Dependencies: [1071, 1083, 7777, 2]
-// Exports: approvesConjureProjectPermissions, conjureBotPermissionEntries, conjureBotPermissionNames, conjureBotPermissionsWithin, conjurePendingBotPermissions
+// Dependencies: [1071, 1083, 7811, 2]
+// Exports: approvesConjureProjectPermissions, conjureBotPermissionEntries, conjureBotPermissionNames, conjureBotPermissionsWithin, conjureBotPermissionsWithout, conjurePendingBotPermissions
 
-// Module 7776 (conjureBotPermissions)
+// Module 7810 (conjureBotPermissions)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import permissions from "permissions" /* 7777 */;
+import permissions from "permissions" /* 7811 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -48,6 +48,25 @@ export function conjureBotPermissionsWithin(result, turnedOffBotPermissions) {
   const obj = BigFlagUtilsAll;
   if (!obj.equals(str, BigFlagUtilsAll.EMPTY_FLAG)) {
     str1 = str.toString();
+  }
+  return str1;
+}
+export function conjureBotPermissionsWithout(arg0, arg1) {
+  let str = arg1;
+  const remove = BigFlagUtilsAll.remove;
+  BigFlagUtilsAll;
+  const deserializer = BigFlagUtilsAll;
+  const deserializeResult = deserializer.deserialize(arg0);
+  const deserialize = BigFlagUtilsAll.deserialize;
+  BigFlagUtilsAll;
+  if (arg1 == null) {
+    str = "0";
+  }
+  const str2 = remove(deserializeResult, deserialize(str));
+  let str1 = null;
+  const tmpResult = BigFlagUtilsAll;
+  if (!tmpResult.equals(str2, BigFlagUtilsAll.EMPTY_FLAG)) {
+    str1 = str2.toString();
   }
   return str1;
 }

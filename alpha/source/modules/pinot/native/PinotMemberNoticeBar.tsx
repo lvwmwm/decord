@@ -1,21 +1,21 @@
-// Module ID: 11756
-// Function ID: 11757
+// Module ID: 11794
+// Function ID: 11795
 // Name: PinotMemberNoticeBar
-// Dependencies: [19, 17, 1071, 21, 5204, 575, 11757, 11746, 5913, 2195, 5725, 1113, 3631, 6826, 6901, 2]
+// Dependencies: [19, 17, 1071, 21, 5238, 575, 11795, 11784, 5947, 2195, 5759, 1113, 3665, 6860, 6935, 2]
 // Exports: PinotMemberNoticeBar
 
-// Module 11756 (PinotMemberNoticeBar)
+// Module 11794 (PinotMemberNoticeBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import LinkingDefault from "Linking" /* 5913 */;
-import PinotAnalytics from "PinotAnalytics" /* 11746 */;
-import PinotMemberNoticeCaret from "PinotMemberNoticeCaret" /* 11757 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import LinkingDefault from "Linking" /* 5947 */;
+import PinotAnalytics from "PinotAnalytics" /* 11784 */;
+import PinotMemberNoticeCaret from "PinotMemberNoticeCaret" /* 11795 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -64,8 +64,8 @@ export function PinotMemberNoticeBar(channel) {
   }, items);
   let obj = { style: tmp.underlay, children: closure_7(View, obj2) };
   obj2 = { style: tmp.bar, children: items1 };
-  let obj3 = { variant: "body-sm/normal", color: "text-default", style: tmp.text, children: intl.format(onDismiss(3631).Jry6Gr, obj4) };
-  const Text = channel(5725).Text;
+  let obj3 = { variant: "body-sm/normal", color: "text-default", style: tmp.text, children: intl.format(onDismiss(3665).Jry6Gr, obj4) };
+  const Text = channel(5759).Text;
   intl = channel(1113).intl;
   obj4 = {
     learnMoreHook(children, arg1) {
@@ -84,9 +84,9 @@ export function PinotMemberNoticeBar(channel) {
       const result = obj.trackPinotNoticeAction(obj2, "dismiss");
       onDismiss();
     },
-    children: closure_6(channel(6901).XSmallIcon, { size: "sm", color: "icon-muted" })
+    children: closure_6(channel(6935).XSmallIcon, { size: "sm", color: "icon-muted" })
   };
-  const PressableOpacity = channel(6826).PressableOpacity;
+  const PressableOpacity = channel(6860).PressableOpacity;
   intl2 = channel(1113).intl;
   items1[1] = closure_6(PressableOpacity, obj5);
   return closure_6(View, obj);

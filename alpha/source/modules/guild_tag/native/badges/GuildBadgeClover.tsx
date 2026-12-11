@@ -1,12 +1,12 @@
-// Module ID: 15347
-// Function ID: 15348
+// Module ID: 15391
+// Function ID: 15392
 // Name: GuildBadgeClover
-// Dependencies: [19, 21, 15315, 8062, 2]
+// Dependencies: [19, 21, 15359, 8098, 2]
 // Exports: GuildBadgeClover
 
-// Module 15347 (GuildBadgeClover)
-import inlineStyles from "inlineStyles" /* 8062 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15315 */;
+// Module 15391 (GuildBadgeClover)
+import inlineStyles from "inlineStyles" /* 8098 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15359 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

@@ -1,24 +1,24 @@
-// Module ID: 20324
-// Function ID: 20325
+// Module ID: 20372
+// Function ID: 20373
 // Name: NewUserManager
-// Dependencies: [5, 7284, 7436, 1389, 5778, 13666, 1071, 13720, 20325, 13636, 13665, 1091, 10675, 572, 7580, 13643, 13753, 2]
+// Dependencies: [5, 7318, 7470, 1389, 5812, 13706, 1071, 13760, 20373, 13676, 13705, 1091, 10711, 572, 7614, 13683, 13793, 2]
 
-// Module 20324 (NewUserManager)
+// Module 20372 (NewUserManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10675 */;
-import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13636 */;
-import NUFActionCreators from "NUFActionCreators" /* 13665 */;
-import NUFConstants from "NUFConstants" /* 13666 */;
-import HubConstants from "HubConstants" /* 13720 */;
-import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 20325 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10711 */;
+import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13676 */;
+import NUFActionCreators from "NUFActionCreators" /* 13705 */;
+import NUFConstants from "NUFConstants" /* 13706 */;
+import HubConstants from "HubConstants" /* 13760 */;
+import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 20373 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import PhoneStore from "PhoneStore" /* 7284 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7436 */;
+import PhoneStore from "PhoneStore" /* 7318 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7470 */;
 import UserStore from "UserStore" /* 1389 */;
-import NewUserStore from "NewUserStore" /* 5778 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
+import NewUserStore from "NewUserStore" /* 5812 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6;

@@ -1,9 +1,9 @@
-// Module ID: 5031
-// Function ID: 5032
+// Module ID: 5065
+// Function ID: 5066
 // Name: StickersConstants
 // Dependencies: [2]
 
-// Module 5031 (StickersConstants)
+// Module 5065 (StickersConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/stickers/StickersConstants.tsx");

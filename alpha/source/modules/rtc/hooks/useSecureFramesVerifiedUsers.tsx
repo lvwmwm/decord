@@ -1,12 +1,12 @@
-// Module ID: 18014
-// Function ID: 18015
+// Module ID: 18059
+// Function ID: 18060
 // Name: useSecureFramesVerifiedUsers
-// Dependencies: [9281, 504, 2]
+// Dependencies: [9317, 504, 2]
 // Exports: useSecureFramesVerifiedUserIds
 
-// Module 18014 (useSecureFramesVerifiedUsers)
+// Module 18059 (useSecureFramesVerifiedUsers)
 import get_initialized from "get initialized" /* 504 */;
-import VerifiedKeyStore from "VerifiedKeyStore" /* 9281 */;
+import VerifiedKeyStore from "VerifiedKeyStore" /* 9317 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/rtc/hooks/useSecureFramesVerifiedUsers.tsx");

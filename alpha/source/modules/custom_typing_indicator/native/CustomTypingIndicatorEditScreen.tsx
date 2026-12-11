@@ -1,23 +1,23 @@
-// Module ID: 17440
-// Function ID: 17441
+// Module ID: 17485
+// Function ID: 17486
 // Name: CustomTypingIndicatorEditScreen
-// Dependencies: [5, 32, 19, 17, 1389, 1071, 5050, 21, 5204, 575, 5036, 1402, 1113, 4347, 1507, 7627, 1506, 504, 2180, 7654, 17437, 9668, 5033, 1258, 12912, 1411, 1412, 5634, 17441, 2125, 17442, 8671, 8668, 7316, 5878, 16506, 12913, 10201, 12924, 5820, 5725, 17443, 6908, 6817, 2195, 5724, 5739, 8713, 11700, 17488, 10026, 2]
+// Dependencies: [5, 32, 19, 17, 1389, 1071, 5084, 21, 5238, 575, 5070, 1507, 7661, 1506, 504, 2180, 7688, 17482, 9703, 5067, 1258, 12955, 1411, 1412, 5668, 17486, 2125, 17487, 1402, 8707, 8704, 7350, 5912, 16548, 1113, 12956, 10236, 12967, 5854, 5759, 4381, 17488, 6942, 6851, 2195, 5758, 5773, 8749, 11738, 17533, 10061, 2]
 // Exports: default
 
-// Module 17440 (CustomTypingIndicatorEditScreen)
+// Module 17485 (CustomTypingIndicatorEditScreen)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import user from "user" /* 1402 */;
 import CustomTypingIndicatorTypes from "CustomTypingIndicatorTypes" /* 1411 */;
 import Link from "Link" /* 1507 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5033 */;
-import dismissible_content from "dismissible_content" /* 5036 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5050 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 7627 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10201 */;
-import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 12912 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5067 */;
+import dismissible_content from "dismissible_content" /* 5070 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5084 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7661 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10236 */;
+import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 12955 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -25,7 +25,7 @@ import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4, constants3;
@@ -42,6 +42,7 @@ let obj4;
 let obj5;
 let unpackModuleId;
 function CustomTypingIndicatorEditScreenContent(mode) {
+  let TableRow;
   let TableRow2;
   let TrailingText;
   let TrailingText2;
@@ -57,11 +58,11 @@ function CustomTypingIndicatorEditScreenContent(mode) {
   let format;
   let formatToPlainStringResult;
   let intl;
-  let intl11;
-  let intl12;
   let intl2;
-  let intl6;
+  let intl3;
+  let intl5;
   let intl8;
+  let intl9;
   let items11;
   let items12;
   let items13;
@@ -69,16 +70,18 @@ function CustomTypingIndicatorEditScreenContent(mode) {
   let items15;
   let items16;
   let k6c2yP;
-  let obj19;
+  let obj12;
+  let obj13;
   let obj20;
-  let obj22;
+  let obj21;
+  let obj23;
   let obj5;
   let onChange;
   let onChange2;
   let string;
   let string2Result;
-  let stringResult;
-  let tmp2Result6;
+  let tmp2Result7;
+  let tmp2Result8;
   let tmp33;
   let tmp42Result;
   let tmp7Result4;
@@ -99,20 +102,20 @@ function CustomTypingIndicatorEditScreenContent(mode) {
   let tmp = closure_15();
   const tmp2 = mode;
   let tmp3 = analyticsLocations;
-  let obj = mode(analyticsLocations[16]);
+  let obj = mode(analyticsLocations[13]);
   const nativeStackNavigation = obj.useNativeStackNavigation();
-  let obj2 = mode(analyticsLocations[17]);
+  let obj2 = mode(analyticsLocations[14]);
   items = [first1];
   const stateFromStores = obj2.useStateFromStores(items, () => first1.getCurrentUser());
   let tmp7 = nativeStackNavigation;
-  let obj3 = nativeStackNavigation(analyticsLocations[18]);
+  let obj3 = nativeStackNavigation(analyticsLocations[15]);
   let result = obj3.canUsePremiumProfileCustomization(stateFromStores);
-  const tmp9 = nativeStackNavigation(analyticsLocations[15]);
-  analyticsLocations = tmp9(nativeStackNavigation(analyticsLocations[19]).CUSTOM_TYPING_INDICATOR_EDITOR).analyticsLocations;
-  const tmp2Result = tmp2(tmp3[20]);
+  const tmp9 = nativeStackNavigation(analyticsLocations[12]);
+  analyticsLocations = tmp9(nativeStackNavigation(analyticsLocations[16]).CUSTOM_TYPING_INDICATOR_EDITOR).analyticsLocations;
+  const tmp2Result = tmp2(tmp3[17]);
   const enabled = tmp2Result.useCustomTypingIndicatorNewPresetsConfig("CustomTypingIndicatorEditScreen").enabled;
-  const tmp2Result4 = tmp2(tmp3[21]);
-  const tmp11 = _slicedToArray(tmp2Result4.useSelectedDismissibleContent(enabled ? memo1 : closure_17), 2);
+  const tmp2Result5 = tmp2(tmp3[18]);
+  const tmp11 = _slicedToArray(tmp2Result5.useSelectedDismissibleContent(enabled ? memo1 : closure_17), 2);
   _slicedToArray = tmp12;
   let tmp42Result2 = tmp11[0] === tmp2(tmp3[10]).DismissibleContent.CUSTOM_TYPING_INDICATOR_MOBILE_NEW_PRESETS_STYLING_BADGE;
   react = tmp42Result2;
@@ -128,8 +131,8 @@ function CustomTypingIndicatorEditScreenContent(mode) {
     const obj2 = { location_stack: analyticsLocations };
     obj.track(c9.TYPING_INDICATOR_EDIT_SCREEN_OPENED, obj2);
   }, items2);
-  const tmp2Result5 = tmp2(tmp3[24]);
-  const first = _slicedToArray(react.useState(tmp2Result5.useCurrentCustomTypingIndicatorConfig(tmp5)), 1)[0];
+  const tmp2Result6 = tmp2(tmp3[21]);
+  const first = _slicedToArray(react.useState(tmp2Result6.useCurrentCustomTypingIndicatorConfig(tmp5)), 1)[0];
   [first1, closure_9] = react.useState(() => {
     let emojis;
     const obj = CustomTypingIndicatorTypes;
@@ -147,11 +150,11 @@ function CustomTypingIndicatorEditScreenContent(mode) {
   [first3, onChange2] = react.useState(first.animation);
   const items3 = [first1];
   const memo = react.useMemo(() => first1.filter((item) => null != item), items3);
-  const tmp23 = memo.length === tmp2(tmp3[25]).CUSTOM_TYPING_INDICATOR_EMOJI_COUNT;
+  const tmp23 = memo.length === tmp2(tmp3[22]).CUSTOM_TYPING_INDICATOR_EMOJI_COUNT;
   closure_15 = tmp23;
   const items4 = [tmp23, memo, first2, first3];
   memo1 = react.useMemo(() => ({ emojis: closure_15 ? memo : [], typingSuggestion: first2, animation: first3 }), items4);
-  const tmp25 = tmp7(tmp3[26])(memo1, first);
+  const tmp25 = tmp7(tmp3[23])(memo1, first);
   closure_17 = tmp26;
   const items5 = [first2, enabled, tmp42Result2, callback];
   const callback1 = react.useCallback((arg0, arg1) => {
@@ -175,7 +178,7 @@ function CustomTypingIndicatorEditScreenContent(mode) {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     const obj = { initialValue: first2, presets: obj2.getCustomTypingIndicatorSuggestionPresets(enabled), onChange, highlightedPresets: prop, onDismiss: tmp7 };
     ActionSheetActionCreatorsDefault;
-    const tmp4 = asyncRequire(17441, dependencyMap.paths);
+    const tmp4 = asyncRequire(17486, dependencyMap.paths);
     prop = undefined;
     obj2 = CustomTypingIndicatorUtils;
     if (closure_5) {
@@ -190,7 +193,7 @@ function CustomTypingIndicatorEditScreenContent(mode) {
   const callback3 = react.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { emojis: memo, initialAnimation: first3, onChange: onChange2 };
-    obj.openLazy(asyncRequire(17442, dependencyMap.paths), "CustomTypingIndicatorAnimationPickerSheet", obj2);
+    obj.openLazy(asyncRequire(17487, dependencyMap.paths), "CustomTypingIndicatorAnimationPickerSheet", obj2);
   }, items6);
   const ref = react.useRef(null);
   const items7 = [analyticsLocations, enabled];
@@ -261,16 +264,16 @@ function CustomTypingIndicatorEditScreenContent(mode) {
             if (tmp74) {
               if (!ref.current) {
                 let tmp35 = null;
-                const tmp31 = v0(analyticsLocations[26]);
-                if (!tmp31(memo1, mode(analyticsLocations[25]).EMPTY_CUSTOM_TYPING_INDICATOR_CONFIG)) {
+                const tmp31 = v0(analyticsLocations[23]);
+                if (!tmp31(memo1, mode(analyticsLocations[22]).EMPTY_CUSTOM_TYPING_INDICATOR_CONFIG)) {
                   tmp35 = memo1;
                 }
                 if ("try_it_out" === mode) {
-                  const obj9 = mode(analyticsLocations[31]);
+                  const obj9 = mode(analyticsLocations[29]);
                   const result = obj9.setTryItOutCustomTypingIndicatorStyle(tmp35);
                 } else if ("profile_pending" === tmp36) {
                   const obj3 = { customTypingIndicatorStyle: tmp35 };
-                  const obj7 = mode(analyticsLocations[32]);
+                  const obj7 = mode(analyticsLocations[30]);
                   obj7.setPendingChanges(obj3);
                 } else {
                   ref.current = true;
@@ -279,7 +282,7 @@ function CustomTypingIndicatorEditScreenContent(mode) {
                   c3 = 1;
                   c4 = 1;
                   const obj6 = { value: obj4.saveProfileAndAccountChanges(obj5), done: false };
-                  obj4 = mode(analyticsLocations[33]);
+                  obj4 = mode(analyticsLocations[31]);
                   return obj6;
                 }
               }
@@ -307,15 +310,15 @@ function CustomTypingIndicatorEditScreenContent(mode) {
             if (null != mode) {
               const self = this;
               const self2 = this;
-              const aPIError = new mode(analyticsLocations[34]).APIError(mode);
+              const aPIError = new mode(analyticsLocations[32]).APIError(mode);
               firstFieldErrorMessage = aPIError.getFirstFieldErrorMessage("typing_indicator_style");
             }
-            const tmp19 = mode(analyticsLocations[35]);
+            const tmp19 = mode(analyticsLocations[33]);
             mode = firstFieldErrorMessage;
             const showGenericProfileUpdateFailureToast = tmp19.showGenericProfileUpdateFailureToast;
             if (firstFieldErrorMessage == null) {
-              const intl = mode(analyticsLocations[12]).intl;
-              mode = intl.string(mode(analyticsLocations[12]).t["84MExs"]);
+              const intl = mode(analyticsLocations[34]).intl;
+              mode = intl.string(mode(analyticsLocations[34]).t["84MExs"]);
             }
             const result1 = showGenericProfileUpdateFailureToast(mode);
             c4 = 3;
@@ -324,10 +327,10 @@ function CustomTypingIndicatorEditScreenContent(mode) {
           }
         }
         const obj12 = { location_stack: closure_130_2 };
-        const track = v0(analyticsLocations[23]).track;
+        const track = v0(analyticsLocations[20]).track;
         const TYPING_INDICATOR_STYLE_APPLIED = constants.TYPING_INDICATOR_STYLE_APPLIED;
-        const tmp51 = v0(analyticsLocations[23]);
-        const obj11 = mode(analyticsLocations[36]);
+        const tmp51 = v0(analyticsLocations[20]);
+        const obj11 = mode(analyticsLocations[35]);
         const merged = Object.assign(obj11.getTypingIndicatorStyleAnalytics(closure_130_16));
         track(TYPING_INDICATOR_STYLE_APPLIED, obj12);
         if (closure_130_1.isFocused()) {
@@ -361,95 +364,84 @@ function CustomTypingIndicatorEditScreenContent(mode) {
   tmp42Result = null != stateFromStores;
   if (tmp42Result) {
     let obj8 = { username: tmp7Result4.getName(null, null, stateFromStores), config: memo1, justifyCenter: true };
-    const tmp7Result = tmp7(tmp3[38]);
-    tmp7Result4 = tmp7(tmp3[39]);
+    const tmp7Result = tmp7(tmp3[37]);
+    tmp7Result4 = tmp7(tmp3[38]);
     tmp42Result = tmp42(tmp7Result, obj8);
   }
   items11 = [tmp42(tmp37, obj7), , , ];
   let obj9 = { style: tmp.section, children: items12 };
-  let obj10 = { accessibilityRole: "header", variant: "body-sm/semibold", color: "text-default", children: intl.string(tmp7(tmp3[13])["l8CZ7+"]) };
-  const Text = tmp2(tmp3[40]).Text;
-  intl = tmp2(tmp3[12]).intl;
+  let obj10 = { accessibilityRole: "header", variant: "body-sm/semibold", color: "text-default", children: intl.string(tmp7(tmp3[40])["l8CZ7+"]) };
+  const Text = tmp2(tmp3[39]).Text;
+  intl = tmp2(tmp3[34]).intl;
   items12 = [tmp42(Text, obj10), tmp42(tmp7(tmp3[41]), { emojis: first1, onChange: callback1 }), ];
+  let obj11 = { hasIcons: false, children: tmp42(TableRow, obj12) };
   const TableRowGroup = tmp2(tmp3[42]).TableRowGroup;
-  let obj11 = { label: intl2.string(tmp7(tmp3[13]).iVKTbA), arrow: true, disabled: !tmp23, trailing: tmp42(TrailingText, { text: stringResult }), onPress: callback3 };
-  const TableRow = tmp2(tmp3[43]).TableRow;
-  intl2 = tmp2(tmp3[12]).intl;
+  obj12 = { label: intl2.string(tmp7(tmp3[40]).iVKTbA), arrow: true, disabled: !tmp23, trailing: tmp42(TrailingText, obj13), onPress: callback3 };
+  TableRow = tmp2(tmp3[43]).TableRow;
+  intl2 = tmp2(tmp3[34]).intl;
+  obj13 = { text: tmp2Result7.getCustomTypingIndicatorAnimationLabel(first3) };
   TrailingText = tmp2(tmp3[43]).TableRow.TrailingText;
-  if (tmp2(tmp3[11]).TypingIndicatorAnimation.PULSE === first3) {
-    const intl5 = tmp2(tmp3[12]).intl;
-    stringResult = intl5.string(tmp7(tmp3[13])["gyL/ce"]);
-  } else if (tmp2(tmp3[11]).TypingIndicatorAnimation.RING === first3) {
-    const intl4 = tmp2(tmp3[12]).intl;
-    stringResult = intl4.string(tmp7(tmp3[13]).EgekTm);
-  } else if (tmp2(tmp3[11]).TypingIndicatorAnimation.WAVE === first3) {
-    const intl3 = tmp2(tmp3[12]).intl;
-    stringResult = intl3.string(tmp7(tmp3[13])["8t5EiI"]);
-  } else if (tmp2(tmp3[11]).TypingIndicatorAnimation.UNSPECIFIED === first3) {
-    const intl14 = tmp2(tmp3[12]).intl;
-    stringResult = intl14.string(tmp2(tmp3[12]).t.PoWNfe);
-  }
-  let obj12 = { hasIcons: false, children: tmp42(TableRow, obj11) };
-  items12[2] = onChange2(TableRowGroup, obj12);
+  tmp2Result7 = tmp2(tmp3[21]);
+  items12[2] = onChange2(TableRowGroup, obj11);
   items11[1] = tmp36(first, obj9);
-  const obj13 = { style: tmp.section, children: items14 };
-  const obj14 = { style: tmp.sectionHeader, children: items13 };
-  const obj15 = { accessibilityRole: "header", variant: "body-sm/semibold", color: "text-default", children: intl6.string(tmp7(tmp3[13]).BGCQqw) };
-  const Text2 = tmp2(tmp3[40]).Text;
-  intl6 = tmp2(tmp3[12]).intl;
-  items13 = [tmp42(Text2, obj15), ];
+  const obj14 = { style: tmp.section, children: items14 };
+  const obj15 = { style: tmp.sectionHeader, children: items13 };
+  const obj16 = { accessibilityRole: "header", variant: "body-sm/semibold", color: "text-default", children: intl3.string(tmp7(tmp3[40]).BGCQqw) };
+  const Text2 = tmp2(tmp3[39]).Text;
+  intl3 = tmp2(tmp3[34]).intl;
+  items13 = [tmp42(Text2, obj16), ];
   if (tmp42Result2) {
-    const obj16 = { variant: "body-sm/semibold", color: "text-brand", children: formatToPlainStringResult.toLocaleUpperCase(tmp2(tmp3[12]).intl.currentLocale) };
-    const Text3 = tmp2(tmp3[40]).Text;
-    const intl7 = tmp2(tmp3[12]).intl;
-    const formatToPlainString = intl7.formatToPlainString;
-    const obj17 = { count: tmp2(tmp3[24]).NEW_TYPING_SUGGESTION_PRESETS.length };
-    const uL4ClK = tmp2(tmp3[12]).t.uL4ClK;
-    formatToPlainStringResult = formatToPlainString(uL4ClK, obj17);
-    tmp42Result2 = tmp42(Text3, obj16);
+    const obj17 = { variant: "body-sm/semibold", color: "text-brand", children: formatToPlainStringResult.toLocaleUpperCase(tmp2(tmp3[34]).intl.currentLocale) };
+    const Text3 = tmp2(tmp3[39]).Text;
+    const intl4 = tmp2(tmp3[34]).intl;
+    const formatToPlainString = intl4.formatToPlainString;
+    const obj18 = { count: tmp2(tmp3[21]).NEW_TYPING_SUGGESTION_PRESETS.length };
+    const uL4ClK = tmp2(tmp3[34]).t.uL4ClK;
+    formatToPlainStringResult = formatToPlainString(uL4ClK, obj18);
+    tmp42Result2 = tmp42(Text3, obj17);
   }
   items13[1] = tmp42Result2;
-  items14 = [tmp36(tmp37, obj14), , ];
-  const obj18 = { hasIcons: false, children: onChange2(TableRow2, obj19) };
+  items14 = [tmp36(tmp37, obj15), , ];
+  const obj19 = { hasIcons: false, children: onChange2(TableRow2, obj20) };
   const TableRowGroup2 = tmp2(tmp3[42]).TableRowGroup;
-  obj19 = { label: intl8.string(tmp7(tmp3[13])["X+ijyw"]), arrow: true, trailing: onChange2(TrailingText2, obj20), onPress: callback2 };
+  obj20 = { label: intl5.string(tmp7(tmp3[40])["X+ijyw"]), arrow: true, trailing: onChange2(TrailingText2, obj21), onPress: callback2 };
   TableRow2 = tmp2(tmp3[43]).TableRow;
-  intl8 = tmp2(tmp3[12]).intl;
-  obj20 = { text: string(tmp2Result6.getCustomTypingIndicatorSuggestionMessage(first2)) };
+  intl5 = tmp2(tmp3[34]).intl;
+  obj21 = { text: string(tmp2Result8.getCustomTypingIndicatorSuggestionMessage(first2)) };
   TrailingText2 = tmp2(tmp3[43]).TableRow.TrailingText;
-  const intl9 = tmp2(tmp3[12]).intl;
-  string = intl9.string;
-  tmp2Result6 = tmp2(tmp3[24]);
-  items14[1] = onChange2(TableRowGroup2, obj18);
-  const obj21 = { style: tmp.description, variant: "body-xs/normal", color: "text-muted", includeFontPadding: true, children: format(k6c2yP, obj22) };
-  const Text4 = tmp2(tmp3[40]).Text;
-  const intl10 = tmp2(tmp3[12]).intl;
-  format = intl10.format;
-  obj22 = { helpCenterUrl: tmp7Result5.getArticleURL(constants3.CUSTOM_TYPING_INDICATOR) };
-  k6c2yP = tmp7(tmp3[13]).k6c2yP;
+  const intl6 = tmp2(tmp3[34]).intl;
+  string = intl6.string;
+  tmp2Result8 = tmp2(tmp3[21]);
+  items14[1] = onChange2(TableRowGroup2, obj19);
+  const obj22 = { style: tmp.description, variant: "body-xs/normal", color: "text-muted", includeFontPadding: true, children: format(k6c2yP, obj23) };
+  const Text4 = tmp2(tmp3[39]).Text;
+  const intl7 = tmp2(tmp3[34]).intl;
+  format = intl7.format;
+  obj23 = { helpCenterUrl: tmp7Result5.getArticleURL(constants3.CUSTOM_TYPING_INDICATOR) };
+  k6c2yP = tmp7(tmp3[40]).k6c2yP;
   tmp7Result5 = tmp7(tmp3[44]);
-  items14[2] = onChange2(Text4, obj21);
-  items11[2] = tmp36(first, obj13);
-  const obj23 = { spacing: 8, children: items15 };
+  items14[2] = onChange2(Text4, obj22);
+  items11[2] = tmp36(first, obj14);
+  const obj24 = { spacing: 8, children: items15 };
   const Stack = tmp2(tmp3[45]).Stack;
-  const obj24 = { variant: "secondary", size: "lg", icon: onChange2(tmp2(tmp3[47]).DiceIcon, {}), text: intl11.string(tmp7(tmp3[13]).q4045h), onPress: callback4 };
+  const obj25 = { variant: "secondary", size: "lg", icon: onChange2(tmp2(tmp3[47]).DiceIcon, {}), text: intl8.string(tmp7(tmp3[40]).q4045h), onPress: callback4 };
   const Button = tmp2(tmp3[46]).Button;
-  intl11 = tmp2(tmp3[12]).intl;
-  items15 = [tmp42(Button, obj24), ];
-  const obj25 = { variant: "secondary", size: "lg", icon: onChange2(tmp2(tmp3[48]).DenyIcon, {}), text: intl12.string(tmp7(tmp3[13])["UnIf+S"]), onPress: callback5 };
+  intl8 = tmp2(tmp3[34]).intl;
+  items15 = [tmp42(Button, obj25), ];
+  const obj26 = { variant: "secondary", size: "lg", icon: onChange2(tmp2(tmp3[48]).DenyIcon, {}), text: intl9.string(tmp7(tmp3[40])["UnIf+S"]), onPress: callback5 };
   const Button2 = tmp2(tmp3[46]).Button;
-  intl12 = tmp2(tmp3[12]).intl;
-  items15[1] = onChange2(Button2, obj25);
-  items11[3] = tmp36(Stack, obj23);
+  intl9 = tmp2(tmp3[34]).intl;
+  items15[1] = onChange2(Button2, obj26);
+  items11[3] = tmp36(Stack, obj24);
   items16 = [tmp36(tmp38, obj6), ];
-  const obj26 = { visible: !tmp25, disabled: tmp33, loading: tmp33, text: string2Result, onPress: callback6, renderButton: fn };
+  const obj27 = { visible: !tmp25, disabled: tmp33, loading: tmp33, text: string2Result, onPress: callback6, renderButton: fn };
   const tmp7Result6 = tmp7(tmp3[49]);
-  const intl13 = tmp2(tmp3[12]).intl;
-  const string2 = intl13.string;
+  const intl10 = tmp2(tmp3[34]).intl;
+  const string2 = intl10.string;
   if (!result && "try_it_out" !== mode) {
-    string2Result = string2(tmp2(tmp3[12]).t.pj0XBN);
+    string2Result = string2(tmp2(tmp3[34]).t.pj0XBN);
   } else {
-    string2Result = string2(tmp7(tmp3[13])["6ZxPAQ"]);
+    string2Result = string2(tmp7(tmp3[40])["6ZxPAQ"]);
   }
   if (!result && "try_it_out" !== mode) {
     callback6 = callback7;
@@ -463,7 +455,7 @@ function CustomTypingIndicatorEditScreenContent(mode) {
       return onChange2(nativeStackNavigation(analyticsLocations[50]), { text, onPress });
     };
   }
-  items16[1] = onChange2(tmp7Result6, obj26);
+  items16[1] = onChange2(tmp7Result6, obj27);
   return tmp36(first, obj4);
 }
 let _slicedToArray = _slicedToArray_mod;
@@ -495,7 +487,7 @@ export default function CustomTypingIndicatorEditScreen() {
   ({ analyticsLocations, mode } = params);
   const tmpResult = useAnalyticsLocations;
   const locationStackFromLocationContext = tmpResult.useLocationStackFromLocationContext();
-  const AnalyticsLocationProvider = tmp(7627).AnalyticsLocationProvider;
+  const AnalyticsLocationProvider = tmp(7661).AnalyticsLocationProvider;
   if (analyticsLocations == null) {
     analyticsLocations = locationStackFromLocationContext;
   }

@@ -1,11 +1,11 @@
-// Module ID: 8951
-// Function ID: 8952
+// Module ID: 8987
+// Function ID: 8988
 // Name: DiscoverFetchFailureReason
-// Dependencies: [8950, 2]
+// Dependencies: [8986, 2]
 // Exports: classifyDiscoverHttpFailure
 
-// Module 8951 (DiscoverFetchFailureReason)
-import DiscoverRequestDeadline from "DiscoverRequestDeadline" /* 8950 */;
+// Module 8987 (DiscoverFetchFailureReason)
+import DiscoverRequestDeadline from "DiscoverRequestDeadline" /* 8986 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/icymi/DiscoverFetchFailureReason.tsx");

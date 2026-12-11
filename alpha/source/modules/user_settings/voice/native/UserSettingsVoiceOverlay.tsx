@@ -1,18 +1,18 @@
-// Module ID: 14407
-// Function ID: 14408
+// Module ID: 14451
+// Function ID: 14452
 // Name: UserSettingsVoiceOverlay
-// Dependencies: [19, 14387, 21, 563, 14386, 1113, 7672, 14408, 2]
+// Dependencies: [19, 14431, 21, 563, 14430, 1113, 7706, 14452, 2]
 // Exports: default
 
-// Module 14407 (UserSettingsVoiceOverlay)
+// Module 14451 (UserSettingsVoiceOverlay)
 import Fragment from "Fragment" /* 21 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import intl4 from "intl" /* 1113 */;
-import TableSwitchRow2 from "TableSwitchRow" /* 7672 */;
-import UserSettingsVoice from "UserSettingsVoice" /* 14386 */;
-import MobileVoiceOverlayActionCreatorsDefault from "MobileVoiceOverlayActionCreators" /* 14408 */;
+import TableSwitchRow2 from "TableSwitchRow" /* 7706 */;
+import UserSettingsVoice from "UserSettingsVoice" /* 14430 */;
+import MobileVoiceOverlayActionCreatorsDefault from "MobileVoiceOverlayActionCreators" /* 14452 */;
 import react from "react" /* 19 */;
-import MobileVoiceOverlayStore from "MobileVoiceOverlayStore" /* 14387 */;
+import MobileVoiceOverlayStore from "MobileVoiceOverlayStore" /* 14431 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

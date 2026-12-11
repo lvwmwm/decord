@@ -1,17 +1,17 @@
-// Module ID: 15038
-// Function ID: 15039
+// Module ID: 15082
+// Function ID: 15083
 // Name: BoardWidgetUtils
-// Dependencies: [7812, 7810, 14919, 7813, 2]
+// Dependencies: [7846, 7844, 14962, 7847, 2]
 // Exports: hasClipsGalleryWidget, reorderBoardWidgets
 
-// Module 15038 (BoardWidgetUtils)
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7812 */;
-import UserProfileClipsGalleryWidgetTypes from "UserProfileClipsGalleryWidgetTypes" /* 7813 */;
-import WidgetUtils from "WidgetUtils" /* 14919 */;
+// Module 15082 (BoardWidgetUtils)
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7846 */;
+import UserProfileClipsGalleryWidgetTypes from "UserProfileClipsGalleryWidgetTypes" /* 7847 */;
+import WidgetUtils from "WidgetUtils" /* 14962 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const UserProfileGameWidgetTypes = tmp(7810);
+const UserProfileGameWidgetTypes = tmp(7844);
 function isBoardWidget(widget) {
   let isGameWidgetResult = widget instanceof UserProfileApplicationWidgetTypes.ApplicationWidget;
   if (!isGameWidgetResult) {

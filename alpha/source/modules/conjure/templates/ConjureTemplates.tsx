@@ -1,13 +1,13 @@
-// Module ID: 19382
-// Function ID: 19383
+// Module ID: 19429
+// Function ID: 19430
 // Name: ConjureTemplates
-// Dependencies: [7819, 1113, 4345, 2]
+// Dependencies: [7853, 1113, 4379, 2]
 // Exports: conjureTemplates, startConjureTemplateProject, templateImportMessage
 
-// Module 19382 (ConjureTemplates)
+// Module 19429 (ConjureTemplates)
 import intl7 from "intl" /* 1113 */;
-import _modDef4345 from "module_4345" /* 4345 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7819 */;
+import _modDef4379 from "module_4379" /* 4379 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7853 */;
 import size from "module_2" /* 2 */;
 
 const sendUserMessage = ConjureConnectionStore.sendUserMessage;
@@ -21,15 +21,15 @@ export function conjureTemplates() {
   let intl4;
   let intl5;
   let intl6;
-  const obj = { id: "moderation-bot", name: intl.string(_modDef4345.lGLnE8), description: intl2.string(_modDef4345["pAC6k/"]), wizard: true };
+  const obj = { id: "moderation-bot", name: intl.string(_modDef4379.lGLnE8), description: intl2.string(_modDef4379["pAC6k/"]), wizard: true };
   intl = intl7.intl;
   intl2 = intl7.intl;
   const items = [obj, , ];
-  const obj2 = { id: "feature-showcase", name: intl3.string(_modDef4345.uJKQTs), description: intl4.string(_modDef4345["+dKy/B"]) };
+  const obj2 = { id: "feature-showcase", name: intl3.string(_modDef4379.uJKQTs), description: intl4.string(_modDef4379["+dKy/B"]) };
   intl3 = intl7.intl;
   intl4 = intl7.intl;
   items[1] = obj2;
-  const obj3 = { id: "rust-sphere", name: intl5.string(_modDef4345.iF5Oru), description: intl6.string(_modDef4345.NbDDO6) };
+  const obj3 = { id: "rust-sphere", name: intl5.string(_modDef4379.iF5Oru), description: intl6.string(_modDef4379.NbDDO6) };
   intl5 = intl7.intl;
   intl6 = intl7.intl;
   items[2] = obj3;
@@ -38,11 +38,11 @@ export function conjureTemplates() {
 export function templateImportMessage(templateName) {
   const intl = intl7.intl;
   const obj = { templateName };
-  return intl.formatToPlainString(_modDef4345["0PQip6"], obj);
+  return intl.formatToPlainString(_modDef4379["0PQip6"], obj);
 }
 export function startConjureTemplateProject(arg0, name) {
   name = name.name;
   const intl = intl7.intl;
   const obj = { templateId: name.id };
-  sendUserMessage(arg0, intl.formatToPlainString(_modDef4345["0PQip6"], { templateName: name }), undefined, obj);
+  sendUserMessage(arg0, intl.formatToPlainString(_modDef4379["0PQip6"], { templateName: name }), undefined, obj);
 }

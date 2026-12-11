@@ -1,13 +1,13 @@
-// Module ID: 7843
-// Function ID: 7844
+// Module ID: 7879
+// Function ID: 7880
 // Name: conjureManagedCopyConnection
-// Dependencies: [7827, 572, 7782, 2]
+// Dependencies: [7862, 572, 7816, 2]
 // Exports: saveConjureDownstreamUpdates, setConjureDownstreamUpdates
 
-// Module 7843 (conjureManagedCopyConnection)
+// Module 7879 (conjureManagedCopyConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7782 */;
-import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 7827 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7816 */;
+import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 7862 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

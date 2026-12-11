@@ -1,13 +1,13 @@
-// Module ID: 9526
-// Function ID: 9527
+// Module ID: 9561
+// Function ID: 9562
 // Name: useGameProfileShopCollection
-// Dependencies: [19, 9358, 504, 9479, 9527, 2]
+// Dependencies: [19, 9394, 504, 9515, 9562, 2]
 // Exports: useGameProfileShopCollection, useGameProfileShopCollectionProducts, useGameProfileShopCollectionState
 
-// Module 9526 (useGameProfileShopCollection)
-import GameProfileHttpUtils from "GameProfileHttpUtils" /* 9479 */;
+// Module 9561 (useGameProfileShopCollection)
+import GameProfileHttpUtils from "GameProfileHttpUtils" /* 9515 */;
 import react from "react" /* 19 */;
-import GameProfileStore from "GameProfileStore" /* 9358 */;
+import GameProfileStore from "GameProfileStore" /* 9394 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

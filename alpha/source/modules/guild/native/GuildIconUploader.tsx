@@ -1,22 +1,22 @@
-// Module ID: 12259
-// Function ID: 12260
+// Module ID: 12302
+// Function ID: 12303
 // Name: GuildIconUploader
-// Dependencies: [19, 17, 1193, 21, 5204, 575, 5264, 5921, 5211, 12260, 12261, 5725, 1113, 12262, 12263, 6826, 2]
+// Dependencies: [19, 17, 1193, 21, 5238, 575, 5298, 5955, 5245, 12303, 12304, 5759, 1113, 12305, 12306, 6860, 2]
 
-// Module 12259 (GuildIconUploader)
+// Module 12302 (GuildIconUploader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import shared from "shared" /* 5211 */;
-import native from "native" /* 5264 */;
-import FastImageDefault from "FastImage" /* 5921 */;
-import Pressables from "Pressables" /* 6826 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12262 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 12263 */;
+import shared from "shared" /* 5245 */;
+import native from "native" /* 5298 */;
+import FastImageDefault from "FastImage" /* 5955 */;
+import Pressables from "Pressables" /* 6860 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12305 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 12306 */;
 import react from "react" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -61,14 +61,14 @@ class GuildIconUploader extends PureComponent {
       const tmp7 = metroRequire;
       const tmp8 = View;
       if (obj6.isThemeDark(ThemeStore.theme)) {
-        tmp10Result = tmp10(12260);
+        tmp10Result = tmp10(12303);
       } else {
-        tmp10Result = tmp10(12261);
+        tmp10Result = tmp10(12304);
       }
       const obj = { source: tmp10Result };
       items2 = [hasOwnProperty(tmp12, obj), ];
       const obj5 = { style: tmp.emptyGuildIconText, variant: "body-xs/semibold", color: "text-default", children: str.toUpperCase() };
-      const Text = tmp13(5725).Text;
+      const Text = tmp13(5759).Text;
       const intl = tmp13(1113).intl;
       str = intl.string(intl3.t["3UB9ad"]);
       items2[1] = hasOwnProperty(Text, obj5);

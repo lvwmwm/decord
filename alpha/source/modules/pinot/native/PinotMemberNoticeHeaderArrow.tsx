@@ -1,18 +1,18 @@
-// Module ID: 11758
-// Function ID: 11759
+// Module ID: 11796
+// Function ID: 11797
 // Name: PinotMemberNoticeHeaderArrow
-// Dependencies: [32, 19, 17, 5053, 21, 11757, 5204, 575, 5716, 504, 11759, 11733, 11742, 8062, 2]
+// Dependencies: [32, 19, 17, 5087, 21, 11795, 5238, 575, 5750, 504, 11797, 11771, 11780, 8098, 2]
 // Exports: PinotMemberNoticeHeaderArrow
 
-// Module 11758 (PinotMemberNoticeHeaderArrow)
+// Module 11796 (PinotMemberNoticeHeaderArrow)
 import nativeDefault from "native" /* 575 */;
-import PinotMemberNoticeCaret from "PinotMemberNoticeCaret" /* 11757 */;
+import PinotMemberNoticeCaret from "PinotMemberNoticeCaret" /* 11795 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

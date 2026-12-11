@@ -1,22 +1,22 @@
-// Module ID: 11027
-// Function ID: 11028
+// Module ID: 11064
+// Function ID: 11065
 // Name: ForumComposerHeader
-// Dependencies: [19, 17, 21, 5204, 575, 5821, 6826, 1113, 6901, 6773, 5725, 6760, 2]
+// Dependencies: [19, 17, 21, 5238, 575, 5855, 6860, 1113, 6935, 6807, 5759, 6794, 2]
 // Exports: default
 
-// Module 11027 (ForumComposerHeader)
+// Module 11064 (ForumComposerHeader)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import useChannelNameDefault from "useChannelName" /* 5821 */;
-import BookCheckIcon from "BookCheckIcon" /* 6760 */;
-import ForumIcon from "ForumIcon" /* 6773 */;
-import Pressables from "Pressables" /* 6826 */;
-import XSmallIcon from "XSmallIcon" /* 6901 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import useChannelNameDefault from "useChannelName" /* 5855 */;
+import BookCheckIcon from "BookCheckIcon" /* 6794 */;
+import ForumIcon from "ForumIcon" /* 6807 */;
+import Pressables from "Pressables" /* 6860 */;
+import XSmallIcon from "XSmallIcon" /* 6935 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -85,7 +85,7 @@ export default function ForumComposerHeader(height) {
   let tmp6Result = null;
   if (length > 0) {
     const obj5 = { accessibilityRole: "button", accessibilityLabel: intl3.string(intl4.t.yR6HwZ), style: tmp.button, onPress: onGuidelinesPress, children: hasOwnProperty(BookCheckIcon.BookCheckIcon, {}) };
-    const PressableOpacity2 = tmp7(6826).PressableOpacity;
+    const PressableOpacity2 = tmp7(6860).PressableOpacity;
     intl3 = tmp7(1113).intl;
     tmp6Result = tmp6(PressableOpacity2, obj5);
   }

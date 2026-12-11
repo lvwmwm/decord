@@ -1,20 +1,20 @@
-// Module ID: 10368
-// Function ID: 10369
+// Module ID: 10404
+// Function ID: 10405
 // Name: usePromotionMarketingSurface
-// Dependencies: [19, 6020, 9583, 9646, 504, 10369, 2]
+// Dependencies: [19, 6054, 9618, 9681, 504, 10405, 2]
 // Exports: usePromotionMarketingComponentData, usePromotionMarketingSurface
 
-// Module 10368 (usePromotionMarketingSurface)
-import passesTrialOfferGateDefault from "passesTrialOfferGate" /* 10369 */;
+// Module 10404 (usePromotionMarketingSurface)
+import passesTrialOfferGateDefault from "passesTrialOfferGate" /* 10405 */;
 import react from "react" /* 19 */;
-import UserOfferStore from "UserOfferStore" /* 6020 */;
-import PromotionsStore from "PromotionsStore" /* 9583 */;
+import UserOfferStore from "UserOfferStore" /* 6054 */;
+import PromotionsStore from "PromotionsStore" /* 9618 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-const f99021 = () => {
+const f99205 = () => {
   const obj = PREMIUM_TAB(dependencyMap[3]);
   const result = obj.maybeFetchActivePromotions();
 };
@@ -24,13 +24,13 @@ let result = size.fileFinishedImporting("modules/premium/hooks/usePromotionMarke
 export const SET_COUNTDOWN_TIMER_THRESHOLD = 86400000;
 export function usePromotionMarketingSurface(PREMIUM_TAB) {
   _require = PREMIUM_TAB;
-  const f99026 = () => PromotionsStore.getMarketingComponentBySurface(f99026);
+  const f99210 = () => PromotionsStore.getMarketingComponentBySurface(f99210);
   let obj = react;
-  const effect = react.useEffect(f99021, []);
+  const effect = react.useEffect(f99205, []);
   const items = [PromotionsStore, UserOfferStore];
   const obj2 = require("get initialized");
   const stateFromStores = obj2.useStateFromStores(items, () => {
-    const tmp = f99026();
+    const tmp = f99210();
     if (null == tmp) {
       return null;
     } else {
@@ -118,11 +118,11 @@ export function usePromotionMarketingComponentData(arg0) {
   let closure_0;
   let endDate;
   _require = arg0;
-  const effect = react.useEffect(f99021, []);
+  const effect = react.useEffect(f99205, []);
   const items = [PromotionsStore, UserOfferStore];
   const obj2 = require("get initialized");
   const stateFromStores = obj2.useStateFromStores(items, () => {
-    const tmp = f99026();
+    const tmp = f99210();
     if (null == tmp) {
       return null;
     } else {

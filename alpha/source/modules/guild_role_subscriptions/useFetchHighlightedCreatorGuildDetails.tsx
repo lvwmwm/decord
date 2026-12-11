@@ -1,10 +1,10 @@
-// Module ID: 20783
-// Function ID: 20784
+// Module ID: 20831
+// Function ID: 20832
 // Name: useFetchHighlightedCreatorGuildDetails
-// Dependencies: [5, 32, 19, 7705, 2]
+// Dependencies: [5, 32, 19, 7739, 2]
 // Exports: default
 
-// Module 20783 (useFetchHighlightedCreatorGuildDetails)
+// Module 20831 (useFetchHighlightedCreatorGuildDetails)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

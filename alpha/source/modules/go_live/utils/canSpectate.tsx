@@ -1,11 +1,11 @@
-// Module ID: 5898
-// Function ID: 5899
+// Module ID: 5932
+// Function ID: 5933
 // Name: canSpectate
-// Dependencies: [5415, 2]
+// Dependencies: [5449, 2]
 // Exports: default
 
-// Module 5898 (canSpectate)
-import Constants from "Constants" /* 5415 */;
+// Module 5932 (canSpectate)
+import Constants from "Constants" /* 5449 */;
 import size from "module_2" /* 2 */;
 
 const Features = Constants.Features;

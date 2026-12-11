@@ -1,24 +1,24 @@
-// Module ID: 14548
-// Function ID: 14549
+// Module ID: 14592
+// Function ID: 14593
 // Name: conjureHomeProjectState
-// Dependencies: [1233, 5396, 7767, 5387, 7786, 7779, 7780, 504, 10808, 2]
+// Dependencies: [1233, 5430, 7801, 5421, 7820, 7813, 7814, 504, 10845, 2]
 // Exports: conjureHomeProjectShowsDraft, conjureHomeProjectState, conjureProjectLastActivityTime, conjureProjectStatus, hasConjureUnpublishedChanges, useConjureHomeProjectState, useConjureProjectItemState
 
-// Module 14548 (conjureHomeProjectState)
-import conjureUnread from "conjureUnread" /* 7779 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10808 */;
+// Module 14592 (conjureHomeProjectState)
+import conjureUnread from "conjureUnread" /* 7813 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10845 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import ReadStateStore from "ReadStateStore" /* 5396 */;
-import ConjureChatStore from "ConjureChatStore" /* 7767 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7786 */;
+import ReadStateStore from "ReadStateStore" /* 5430 */;
+import ConjureChatStore from "ConjureChatStore" /* 7801 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5421 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7820 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, dependencyMap;
 
 let tmp3;
-const conjureProjectMute = tmp3(7780);
+const conjureProjectMute = tmp3(7814);
 function readConjureHomeProjectState(id) {
   const isProjectDeletingResult = ConjureProjectStore.isProjectDeleting(id);
   const isThinkingResult = ConjureChatStore.isThinking(id);

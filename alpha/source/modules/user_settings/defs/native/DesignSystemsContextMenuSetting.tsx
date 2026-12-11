@@ -1,12 +1,12 @@
-// Module ID: 17899
-// Function ID: 17900
+// Module ID: 17944
+// Function ID: 17945
 // Name: DesignSystemsContextMenuSetting
-// Dependencies: [8439, 1071, 11818, 17900, 2]
+// Dependencies: [8475, 1071, 11856, 17945, 2]
 
-// Module 17899 (DesignSystemsContextMenuSetting)
+// Module 17944 (DesignSystemsContextMenuSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 8439 */;
-import SettingBuilders from "SettingBuilders" /* 11818 */;
+import SettingsConstants from "SettingsConstants" /* 8475 */;
+import SettingBuilders from "SettingBuilders" /* 11856 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

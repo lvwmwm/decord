@@ -1,21 +1,21 @@
-// Module ID: 13161
-// Function ID: 13162
+// Module ID: 13204
+// Function ID: 13205
 // Name: ChatInputActionButtonGift
-// Dependencies: [32, 19, 17, 5205, 9583, 12909, 5050, 21, 5204, 575, 504, 9587, 2159, 13162, 9668, 5036, 13163, 12539, 1113, 5752, 13152, 5037, 13164, 2]
+// Dependencies: [32, 19, 17, 5239, 9618, 12952, 5084, 21, 5238, 575, 504, 9622, 2159, 13205, 9703, 5070, 13206, 12582, 1113, 5786, 13195, 5071, 13207, 2]
 
-// Module 13161 (ChatInputActionButtonGift)
+// Module 13204 (ChatInputActionButtonGift)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import dismissible_content from "dismissible_content" /* 5036 */;
-import DismissibleContentUtils from "DismissibleContentUtils" /* 5037 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5050 */;
-import ChatInputConstants from "ChatInputConstants" /* 12909 */;
+import dismissible_content from "dismissible_content" /* 5070 */;
+import DismissibleContentUtils from "DismissibleContentUtils" /* 5071 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5084 */;
+import ChatInputConstants from "ChatInputConstants" /* 12952 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5205 */;
-import PromotionsStore from "PromotionsStore" /* 9583 */;
+import AccessibilityStore from "AccessibilityStore" /* 5239 */;
+import PromotionsStore from "PromotionsStore" /* 9618 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

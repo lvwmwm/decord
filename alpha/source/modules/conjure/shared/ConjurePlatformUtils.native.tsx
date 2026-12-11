@@ -1,29 +1,29 @@
-// Module ID: 7848
-// Function ID: 7849
+// Module ID: 7884
+// Function ID: 7885
 // Name: ConjurePlatformUtils
-// Dependencies: [5, 5635, 2124, 5387, 5399, 7849, 5841, 7850, 1083, 5634, 7851, 2125, 12336, 13339, 7789, 15106, 8009, 14267, 15107, 15108, 15109, 15114, 14645, 2]
+// Dependencies: [5, 5669, 2124, 5421, 5433, 7885, 5875, 7886, 1083, 5668, 7887, 2125, 12379, 13382, 7823, 15150, 8045, 14311, 15151, 15152, 15153, 15158, 14689, 2]
 // Exports: inspectConjurePreviewPoint, setConjurePreviewFrameVisibility
 
-// Module 7848 (ConjurePlatformUtils)
+// Module 7884 (ConjurePlatformUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import FramesConstants from "FramesConstants" /* 5399 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5841 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7789 */;
-import Constants from "Constants" /* 7849 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7850 */;
-import ApplicationUtils from "ApplicationUtils" /* 12336 */;
-import PushNotificationDefault from "PushNotification" /* 13339 */;
-import restartFrames from "restartFrames" /* 14645 */;
-import conjurePreviewCall from "conjurePreviewCall" /* 15106 */;
-import conjurePreviewNativeSurfaces from "conjurePreviewNativeSurfaces" /* 15109 */;
+import FramesConstants from "FramesConstants" /* 5433 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5875 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7823 */;
+import Constants from "Constants" /* 7885 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7886 */;
+import ApplicationUtils from "ApplicationUtils" /* 12379 */;
+import PushNotificationDefault from "PushNotification" /* 13382 */;
+import restartFrames from "restartFrames" /* 14689 */;
+import conjurePreviewCall from "conjurePreviewCall" /* 15150 */;
+import conjurePreviewNativeSurfaces from "conjurePreviewNativeSurfaces" /* 15153 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ActionSheetStore from "ActionSheetStore" /* 5635 */;
+import ActionSheetStore from "ActionSheetStore" /* 5669 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
-import conjurePreviewControlLease from "conjurePreviewControlLease" /* 15108 */;
-import conjurePreviewOperationSurfaces from "conjurePreviewOperationSurfaces" /* 15114 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5421 */;
+import conjurePreviewControlLease from "conjurePreviewControlLease" /* 15152 */;
+import conjurePreviewOperationSurfaces from "conjurePreviewOperationSurfaces" /* 15158 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -234,7 +234,7 @@ function callNativePreviewFrame(iframeId, arg1, arg2, arg3) {
           }
           c2 = null;
         } else {
-          const tmp4Result = tmp4(15106);
+          const tmp4Result = tmp4(15150);
           if (tmp4Result.isResultEnvelope(parsed, tmp7.results, tmp8.id)) {
             cleanup();
             closure_0(parsed);
@@ -328,7 +328,7 @@ let obj = function _relayPreviewCapture() {
                   c8 = 3;
                   return { value: { status: "unavailable" }, done: true };
                 } else if (null == onAccepted) {
-                  obj10 = { uploadToken: "guild" };
+                  obj10 = { uploadToken: "useCallback" };
                 } else {
                   c7 = 2;
                   c8 = 1;
@@ -787,7 +787,7 @@ let result = conjurePreviewControlLease.subscribeConjureControlReleased(function
             }
             c2 = null;
           } else {
-            const tmp4Result = tmp4(15106);
+            const tmp4Result = tmp4(15150);
             if (tmp4Result.isResultEnvelope(parsed, tmp7.results, tmp8.id)) {
               cleanup();
               closure_0(parsed);
@@ -814,7 +814,7 @@ let closure_22 = conjurePreviewOperationSurfaces.createPreviewOperationSurfaces(
   }
   let tmp3 = null;
   if (null != prop) {
-    const obj2 = iframeId(7789);
+    const obj2 = iframeId(7823);
     const conjureBuilderPreviewFrame = obj2.getConjureBuilderPreviewFrame(prop);
     let tmp7 = null;
     if (null != conjureBuilderPreviewFrame) {
@@ -842,7 +842,7 @@ let closure_22 = conjurePreviewOperationSurfaces.createPreviewOperationSurfaces(
     }
     let tmp12 = null;
     if (null != prop1) {
-      const obj5 = iframeId(7789);
+      const obj5 = iframeId(7823);
       const conjureBuilderPreviewFrame1 = obj5.getConjureBuilderPreviewFrame(prop1);
       iframeId = null;
       if (isLaunched(conjureBuilderPreviewFrame1)) {
@@ -943,7 +943,7 @@ obj = {
     if (ActionSheetStore.isOpen()) {
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
       const obj2 = { sheetKey: ConjureAppInstallSheet, disableHapticOnOpen: true };
-      const tmp17 = asyncRequire(7851, tmp7.paths);
+      const tmp17 = asyncRequire(7887, tmp7.paths);
       const merged = Object.assign(obj);
       openLazyResult = openLazy(tmp17, ConjureAppInstallSheet, obj2, "stack");
     } else {
@@ -1080,7 +1080,7 @@ obj = {
               }
               c2 = null;
             } else {
-              const tmp4Result = tmp4(15106);
+              const tmp4Result = tmp4(15150);
               if (tmp4Result.isResultEnvelope(parsed, tmp7.results, tmp8.id)) {
                 cleanup();
                 closure_0(parsed);
@@ -1184,7 +1184,7 @@ export function setConjurePreviewFrameVisibility(iframeId, visible) {
           }
           c2 = null;
         } else {
-          const tmp4Result = tmp4(15106);
+          const tmp4Result = tmp4(15150);
           if (tmp4Result.isResultEnvelope(parsed, tmp7.results, tmp8.id)) {
             cleanup();
             closure_0(parsed);

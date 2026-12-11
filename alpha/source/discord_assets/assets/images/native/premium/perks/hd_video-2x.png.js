@@ -1,8 +1,8 @@
-// Module ID: 10348
-// Function ID: 10349
+// Module ID: 10384
+// Function ID: 10385
 // Dependencies: [2]
 
-// Module 10348
+// Module 10384
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/perks/hd_video-2x.png.js");

@@ -1,15 +1,15 @@
-// Module ID: 11939
-// Function ID: 11940
+// Module ID: 11982
+// Function ID: 11983
 // Name: ConversationFocusScreen
-// Dependencies: [19, 8393, 11837, 21, 1509, 504, 11940, 2]
+// Dependencies: [19, 8429, 11880, 21, 1509, 504, 11983, 2]
 // Exports: default
 
-// Module 11939 (ConversationFocusScreen)
+// Module 11982 (ConversationFocusScreen)
 import Fragment from "Fragment" /* 21 */;
-import ConversationFocusViewDefault from "ConversationFocusView" /* 11940 */;
+import ConversationFocusViewDefault from "ConversationFocusView" /* 11983 */;
 import react from "react" /* 19 */;
-import ConversationStore from "ConversationStore" /* 8393 */;
-import SelectedConversationStore from "SelectedConversationStore" /* 11837 */;
+import ConversationStore from "ConversationStore" /* 8429 */;
+import SelectedConversationStore from "SelectedConversationStore" /* 11880 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

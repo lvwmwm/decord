@@ -1,15 +1,15 @@
-// Module ID: 20194
-// Function ID: 20195
+// Module ID: 20242
+// Function ID: 20243
 // Name: AutomodRemovedContentActionCreators
-// Dependencies: [5053, 5916, 1113, 5634, 20195, 2125, 2]
+// Dependencies: [5087, 5950, 1113, 5668, 20243, 2125, 2]
 // Exports: openRemovedContentModal, showRemovedMessageToast
 
-// Module 20194 (AutomodRemovedContentActionCreators)
+// Module 20242 (AutomodRemovedContentActionCreators)
 import intl2 from "intl" /* 1113 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5916 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5950 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_automod/AutomodRemovedContentActionCreators.native.tsx");
@@ -40,5 +40,5 @@ export function showRemovedMessageToast(arg0, channel_id) {
 export function openRemovedContentModal(action) {
   const obj = ActionSheetActionCreatorsDefault;
   const obj2 = { action };
-  obj.openLazy(asyncRequire(20195, dependencyMap.paths), "AutomodRemovedContentSheet", obj2);
+  obj.openLazy(asyncRequire(20243, dependencyMap.paths), "AutomodRemovedContentSheet", obj2);
 }

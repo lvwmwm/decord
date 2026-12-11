@@ -1,22 +1,22 @@
-// Module ID: 8410
-// Function ID: 8411
+// Module ID: 8446
+// Function ID: 8447
 // Name: ReactionActionCreators
-// Dependencies: [5, 502, 5053, 6131, 1071, 1088, 5632, 1113, 1108, 572, 8411, 1287, 8232, 1258, 5584, 5211, 5160, 5154, 2]
+// Dependencies: [5, 502, 5087, 6165, 1071, 1088, 5666, 1113, 1108, 572, 8447, 1287, 8268, 1258, 5618, 5245, 5194, 5188, 2]
 // Exports: getReactors, playBurstReaction
 
-// Module 8410 (ReactionActionCreators)
+// Module 8446 (ReactionActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import intl4 from "intl" /* 1113 */;
-import EmojiUtils from "EmojiUtils" /* 5154 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5632 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8232 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8411 */;
+import EmojiUtils from "EmojiUtils" /* 5188 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5666 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8268 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8447 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import MessageStore from "MessageStore" /* 6131 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import MessageStore from "MessageStore" /* 6165 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,14 +1,14 @@
-// Module ID: 19751
-// Function ID: 19752
+// Module ID: 19798
+// Function ID: 19799
 // Name: useSortedSpamMessageRequests
-// Dependencies: [19, 5053, 1389, 5395, 504, 19738, 2]
+// Dependencies: [19, 5087, 1389, 5429, 504, 19785, 2]
 // Exports: default
 
-// Module 19751 (useSortedSpamMessageRequests)
+// Module 19798 (useSortedSpamMessageRequests)
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
 import UserStore from "UserStore" /* 1389 */;
-import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5395 */;
+import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5429 */;
 import size from "module_2" /* 2 */;
 
 let user;

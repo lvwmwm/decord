@@ -1,12 +1,12 @@
-// Module ID: 5762
-// Function ID: 5763
+// Module ID: 5796
+// Function ID: 5797
 // Name: RedesignChannelListConstants
-// Dependencies: [17, 1361, 5763, 2]
+// Dependencies: [17, 1361, 5797, 2]
 // Exports: getScaledCategoryRowHeight, getScaledChannelRowHeight, getScaledChannelSubtitleHeight, getScaledSearchBarHeight
 
-// Module 5762 (RedesignChannelListConstants)
+// Module 5796 (RedesignChannelListConstants)
 import react_native from "react-native" /* 17 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5763 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5797 */;
 import PlatformUtils_mod from "utils/PlatformUtils" /* 1361 */;
 import size from "module_2" /* 2 */;
 

@@ -1,16 +1,16 @@
-// Module ID: 10374
-// Function ID: 10375
+// Module ID: 10410
+// Function ID: 10411
 // Name: navigateToSocialLayerStorefront
-// Dependencies: [5, 5075, 7713, 1071, 10375, 7711, 1099, 8959, 7942, 2]
+// Dependencies: [5, 5109, 7747, 1071, 10411, 7745, 1099, 8995, 7978, 2]
 // Exports: default, eagerNavigateToSocialLayerStorefront, eagerNavigateToSocialLayerStorefrontForApplication
 
-// Module 10374 (navigateToSocialLayerStorefront)
+// Module 10410 (navigateToSocialLayerStorefront)
 import router_utils from "router_utils" /* 1099 */;
-import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7711 */;
-import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 10375 */;
+import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7745 */;
+import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 10411 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7713 */;
+import GuildStore from "GuildStore" /* 5109 */;
+import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7747 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

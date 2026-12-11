@@ -1,13 +1,13 @@
-// Module ID: 8837
-// Function ID: 8838
+// Module ID: 8873
+// Function ID: 8874
 // Name: useProfileFrame
-// Dependencies: [8305, 8321, 8312, 504, 2]
+// Dependencies: [8341, 8357, 8348, 504, 2]
 // Exports: default
 
-// Module 8837 (useProfileFrame)
-import ProfileFrameRecord from "ProfileFrameRecord" /* 8312 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8305 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8321 */;
+// Module 8873 (useProfileFrame)
+import ProfileFrameRecord from "ProfileFrameRecord" /* 8348 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8341 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8357 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

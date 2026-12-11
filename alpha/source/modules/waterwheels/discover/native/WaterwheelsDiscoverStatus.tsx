@@ -1,20 +1,20 @@
-// Module ID: 18533
-// Function ID: 18534
+// Module ID: 18578
+// Function ID: 18579
 // Name: WaterwheelsDiscoverStatus
-// Dependencies: [19, 17, 21, 5204, 575, 18534, 5725, 1113, 2685, 5739, 2]
+// Dependencies: [19, 17, 21, 5238, 575, 18579, 5759, 1113, 2687, 5773, 2]
 // Exports: WaterwheelsDiscoverRefreshError, default
 
-// Module 18533 (WaterwheelsDiscoverStatus)
+// Module 18578 (WaterwheelsDiscoverStatus)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
-import _modDef2685 from "module_2685" /* 2685 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import components_Button_Button from "components/Button/Button" /* 5739 */;
-import DiscoverFeedSkeletonDefault from "DiscoverFeedSkeleton" /* 18534 */;
+import _modDef2687 from "module_2687" /* 2687 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import components_Button_Button from "components/Button/Button" /* 5773 */;
+import DiscoverFeedSkeletonDefault from "DiscoverFeedSkeleton" /* 18579 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -62,13 +62,13 @@ export default function WaterwheelsDiscoverStatus(onRetry) {
     const obj2 = { style: tmp.container, accessibilityLiveRegion: "polite", children: items2 };
     const obj3 = { style: tmp.copy, children: items1 };
     if ("error" === status) {
-      const obj = { variant: "heading-sm/semibold", color: "text-strong", style: tmp.centered, children: intl.string(_modDef2685.vtx6nV) };
+      const obj = { variant: "heading-sm/semibold", color: "text-strong", style: tmp.centered, children: intl.string(_modDef2687.vtx6nV) };
       const Heading = Text_Text.Heading;
       intl = intl4.intl;
       tmp8 = hasOwnProperty(Heading, obj);
     }
     items1 = [tmp8, ];
-    const obj4 = { variant: "body-sm/normal", color: "text-default", style: tmp.centered, children: intl2.string(_modDef2685["9KIqrW"]) };
+    const obj4 = { variant: "body-sm/normal", color: "text-default", style: tmp.centered, children: intl2.string(_modDef2687["9KIqrW"]) };
     const Text = Text_Text.Text;
     intl2 = intl4.intl;
     items1[1] = hasOwnProperty(Text, obj4);
@@ -130,7 +130,7 @@ export function WaterwheelsDiscoverRefreshError(retryAfterAt) {
     }
     return () => clearTimeout(closure_1);
   }, items1), callback);
-  const obj2 = { variant: "body-sm/medium", color: "text-subtle", style: tmp.bannerText, children: intl.string(_modDef2685["4O8kV0"]) };
+  const obj2 = { variant: "body-sm/medium", color: "text-subtle", style: tmp.bannerText, children: intl.string(_modDef2687["4O8kV0"]) };
   const Text = Text_Text.Text;
   intl = intl4.intl;
   items2 = [hasOwnProperty(Text, obj2), ];

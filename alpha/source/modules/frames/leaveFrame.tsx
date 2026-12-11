@@ -1,13 +1,13 @@
-// Module ID: 7806
-// Function ID: 7807
+// Module ID: 7840
+// Function ID: 7841
 // Name: leaveFrame
-// Dependencies: [5398, 1257, 572, 2]
+// Dependencies: [5432, 1257, 572, 2]
 // Exports: leaveFrame
 
-// Module 7806 (leaveFrame)
+// Module 7840 (leaveFrame)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import FramesStore from "FramesStore" /* 5398 */;
+import FramesStore from "FramesStore" /* 5432 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/frames/leaveFrame.tsx");

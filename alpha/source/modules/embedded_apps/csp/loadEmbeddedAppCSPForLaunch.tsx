@@ -1,15 +1,15 @@
-// Module ID: 7792
-// Function ID: 7793
+// Module ID: 7826
+// Function ID: 7827
 // Name: loadEmbeddedAppCSPForLaunch
-// Dependencies: [5, 7793, 7794, 7795, 7799, 5402, 2]
+// Dependencies: [5, 7827, 7828, 7829, 7833, 5436, 2]
 // Exports: default, getLaunchCSPURL
 
-// Module 7792 (loadEmbeddedAppCSPForLaunch)
-import getURLForApplication from "getURLForApplication" /* 5402 */;
-import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 7794 */;
-import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 7795 */;
+// Module 7826 (loadEmbeddedAppCSPForLaunch)
+import getURLForApplication from "getURLForApplication" /* 5436 */;
+import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 7828 */;
+import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 7829 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import EmbeddedAppCSPStore from "EmbeddedAppCSPStore" /* 7793 */;
+import EmbeddedAppCSPStore from "EmbeddedAppCSPStore" /* 7827 */;
 import size from "module_2" /* 2 */;
 
 const getURLForApplicationDefault = getURLForApplication;

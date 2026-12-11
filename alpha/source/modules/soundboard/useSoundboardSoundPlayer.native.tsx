@@ -1,14 +1,14 @@
-// Module ID: 18749
-// Function ID: 18750
+// Module ID: 18789
+// Function ID: 18790
 // Name: useSoundboardSoundPlayer
-// Dependencies: [19, 5412, 5571, 5028, 18750, 504, 14400, 2]
+// Dependencies: [19, 5446, 5605, 5062, 18790, 504, 14444, 2]
 // Exports: default
 
-// Module 18749 (useSoundboardSoundPlayer)
-import Constants from "Constants" /* 5571 */;
-import SoundboardUtils from "SoundboardUtils" /* 14400 */;
+// Module 18789 (useSoundboardSoundPlayer)
+import Constants from "Constants" /* 5605 */;
+import SoundboardUtils from "SoundboardUtils" /* 14444 */;
 import react from "react" /* 19 */;
-import SoundboardStore from "SoundboardStore" /* 5412 */;
+import SoundboardStore from "SoundboardStore" /* 5446 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

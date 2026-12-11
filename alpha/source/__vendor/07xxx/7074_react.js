@@ -1,25 +1,77 @@
 // Module ID: 7074
 // Function ID: 7075
 // Name: react
-// Dependencies: [19, 7075]
-// Exports: useGestureEventHandler
+// Dependencies: [19, 7053]
+// Exports: useMountReactions
 
 // Module 7074 (react)
 import react from "react" /* 19 */;
+import MountRegistry2 from "MountRegistry" /* 7053 */;
 
-let useMemo = react.useMemo;
+function shouldUpdateDetector(arg0, handlerTag) {
+  if (undefined === arg0) {
+    return false;
+  } else {
+    const iter = arg0[Symbol.iterator]();
+    const nextResult = iter.next();
+    while (iter !== undefined) {
+      let tmp4 = nextResult;
+      if (nextResult === handlerTag) {
+        iter.return();
+        let flag2 = true;
+        return true;
+      } else {
+        if (null !== tmp4) {
+          if (typeof tmp4 === "object") {
+            if ("current" in tmp4) {
+              let current = tmp4.current;
+              handlerTag = undefined;
+              if (current != null) {
+                handlerTag = current.handlerTag;
+              }
+              if (handlerTag === handlerTag.handlerTag) {
+                iter.return();
+                let flag = true;
+                return true;
+              }
+            }
+          }
+        }
+        continue;
+      }
+    }
+    return false;
+  }
+}
+const useEffect = react.useEffect;
 
-export function useGestureEventHandler(arg0, memoizedGestureCallbacks, disableReanimated) {
-  let closure_0 = arg0;
-  let closure_1 = memoizedGestureCallbacks;
-  useMemo = disableReanimated;
-  const tmp = useMemo(() => ({ lastUpdateEvent: "guild" }), []);
-  let closure_3 = tmp;
-  const items = [arg0, memoizedGestureCallbacks, , , , ];
-  ({ changeEventCalculator: arr[2], dispatchesAnimatedEvents: arr[3], fillInDefaultValues: arr[4] } = disableReanimated);
-  items[5] = tmp;
-  return useMemo(() => (arg0) => {
-    const obj = closure_0(closure_1[1]);
-    obj.eventHandler(closure_1_0, arg0, closure_1_1, disableReanimated.changeEventCalculator, closure_1_3, disableReanimated.dispatchesAnimatedEvents, disableReanimated.fillInDefaultValues);
+export function useMountReactions(detectorUpdater, current2) {
+  let closure_0 = detectorUpdater;
+  let closure_1 = current2;
+  const items = [detectorUpdater, current2];
+  const tmp = useEffect(() => {
+    let isMounted;
+    const MountRegistry = MountRegistry2.MountRegistry;
+    return MountRegistry.addMountListener((arg0) => {
+      if (isMounted.isMounted) {
+        if (isMounted.hasExternalRelations) {
+          const attachedGestures = tmp.attachedGestures;
+          if (!attachedGestures.includes(arg0)) {
+            const attachedGestures2 = tmp.attachedGestures;
+            const iter = attachedGestures2[Symbol.iterator]();
+            const nextResult = iter.next();
+            while (iter !== undefined) {
+              let requireToFail = nextResult.config.requireToFail;
+              let simultaneousWith = nextResult.config.simultaneousWith;
+              let tmp7 = shouldUpdateDetector;
+              if (!shouldUpdateDetector(nextResult.config.blocksHandlers, arg0)) {
+              }
+              let tmp11 = detectorUpdater();
+              iter.return();
+            }
+          }
+        }
+      }
+    });
   }, items);
 }

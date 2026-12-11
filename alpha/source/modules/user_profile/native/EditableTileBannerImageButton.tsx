@@ -1,23 +1,23 @@
-// Module ID: 16529
-// Function ID: 16530
+// Module ID: 16575
+// Function ID: 16576
 // Name: EditableTileBannerImageButton
-// Dependencies: [19, 17, 5205, 21, 1089, 575, 504, 5028, 8757, 16530, 16524, 1113, 16525, 5921, 1416, 2]
+// Dependencies: [19, 17, 5239, 21, 1089, 575, 504, 5062, 8793, 16576, 16567, 1113, 16568, 5955, 1416, 2]
 // Exports: default
 
-// Module 16529 (EditableTileBannerImageButton)
+// Module 16575 (EditableTileBannerImageButton)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import UserSettings from "UserSettings" /* 5028 */;
-import FastImageDefault from "FastImage" /* 5921 */;
-import useDisplayProfileDefault from "useDisplayProfile" /* 8757 */;
-import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16524 */;
-import UserProfileEditingAccessibilityUtils from "UserProfileEditingAccessibilityUtils" /* 16525 */;
+import UserSettings from "UserSettings" /* 5062 */;
+import FastImageDefault from "FastImage" /* 5955 */;
+import useDisplayProfileDefault from "useDisplayProfile" /* 8793 */;
+import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16567 */;
+import UserProfileEditingAccessibilityUtils from "UserProfileEditingAccessibilityUtils" /* 16568 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5205 */;
+import AccessibilityStore from "AccessibilityStore" /* 5239 */;
 import ColorUtils from "utils/ColorUtils" /* 1089 */;
 import size from "module_2" /* 2 */;
 
@@ -61,7 +61,7 @@ export default function EditableTileBannerImageButtonBase(bannerChange) {
   if (primaryColor == null) {
     primaryColor = closure_7;
   }
-  const hex = tmp5(16530)(primaryColor).hex;
+  const hex = tmp5(16576)(primaryColor).hex;
   UserProfileEditableTileBaseDefault;
   const intl = tmp(1113).intl;
   const tmpResult = UserProfileEditingAccessibilityUtils;

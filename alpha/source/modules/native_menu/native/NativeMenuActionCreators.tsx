@@ -1,12 +1,12 @@
-// Module ID: 11436
-// Function ID: 11437
+// Module ID: 11474
+// Function ID: 11475
 // Name: NativeMenuActionCreators
-// Dependencies: [5636, 5637, 572, 2]
+// Dependencies: [5670, 5671, 572, 2]
 
-// Module 11436 (NativeMenuActionCreators)
+// Module 11474 (NativeMenuActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HapticUtils from "HapticUtils" /* 5636 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5637 */;
+import HapticUtils from "HapticUtils" /* 5670 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5671 */;
 import size from "module_2" /* 2 */;
 
 let obj = {

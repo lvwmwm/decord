@@ -1,15 +1,15 @@
-// Module ID: 6681
-// Function ID: 6682
+// Module ID: 6715
+// Function ID: 6716
 // Name: MemberVerificationFormRenderer
-// Dependencies: [19, 17, 21, 5204, 5239, 6682, 6838, 7413, 7414, 7418, 2]
+// Dependencies: [19, 17, 21, 5238, 5273, 6716, 6872, 7447, 7448, 7452, 2]
 // Exports: default
 
-// Module 6681 (MemberVerificationFormRenderer)
+// Module 6715 (MemberVerificationFormRenderer)
 import Fragment from "Fragment" /* 21 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5239 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5273 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let field_type;

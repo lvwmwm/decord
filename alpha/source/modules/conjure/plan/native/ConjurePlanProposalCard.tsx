@@ -1,32 +1,32 @@
-// Module ID: 19282
-// Function ID: 19283
+// Module ID: 19329
+// Function ID: 19330
 // Name: ConjurePlanProposalCard
-// Dependencies: [32, 19, 17, 5387, 21, 5204, 575, 19283, 19288, 19289, 5921, 19034, 19035, 1113, 4345, 19290, 5725, 19285, 6684, 19090, 19291, 19294, 19297, 504, 19299, 19298, 19017, 19281, 19300, 19307, 19308, 19309, 19311, 5739, 19313, 2]
+// Dependencies: [32, 19, 17, 5421, 21, 5238, 575, 19330, 19335, 19336, 5955, 19080, 19081, 1113, 4379, 19337, 5759, 19332, 6718, 19136, 19338, 19341, 19344, 504, 19346, 19345, 19063, 19328, 19347, 19354, 19355, 19356, 19358, 5773, 19360, 2]
 // Exports: default
 
-// Module 19282 (ConjurePlanProposalCard)
+// Module 19329 (ConjurePlanProposalCard)
 import nativeDefault from "native" /* 575 */;
-import intl9 from "intl" /* 1113 */;
-import _modDef4345 from "module_4345" /* 4345 */;
-import FastImageDefault from "FastImage" /* 5921 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6684 */;
-import useConjureAttachmentImage from "useConjureAttachmentImage" /* 19034 */;
-import openConjureNativeImages from "openConjureNativeImages" /* 19035 */;
-import ConjureNativeMarkdown from "ConjureNativeMarkdown" /* 19090 */;
-import conjurePlanOverlayDesign from "conjurePlanOverlayDesign" /* 19283 */;
-import conjurePlanDesign from "conjurePlanDesign" /* 19285 */;
-import useConjureOverlayBackgroundDefault from "useConjureOverlayBackground" /* 19288 */;
-import AssetRegistryDefault from "AssetRegistry" /* 19289 */;
-import ConjurePlanWidgetDefault from "ConjurePlanWidget" /* 19308 */;
-import ConjurePlanAutomodExamplesDefault from "ConjurePlanAutomodExamples" /* 19309 */;
-import ConjurePlanBotPreviewDefault from "ConjurePlanBotPreview" /* 19311 */;
-import allowConjurePlanPermissionsDefault from "allowConjurePlanPermissions" /* 19313 */;
+import intl7 from "intl" /* 1113 */;
+import _modDef4379 from "module_4379" /* 4379 */;
+import FastImageDefault from "FastImage" /* 5955 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6718 */;
+import useConjureAttachmentImage from "useConjureAttachmentImage" /* 19080 */;
+import openConjureNativeImages from "openConjureNativeImages" /* 19081 */;
+import ConjureNativeMarkdown from "ConjureNativeMarkdown" /* 19136 */;
+import conjurePlanOverlayDesign from "conjurePlanOverlayDesign" /* 19330 */;
+import conjurePlanDesign from "conjurePlanDesign" /* 19332 */;
+import useConjureOverlayBackgroundDefault from "useConjureOverlayBackground" /* 19335 */;
+import AssetRegistryDefault from "AssetRegistry" /* 19336 */;
+import ConjurePlanWidgetDefault from "ConjurePlanWidget" /* 19355 */;
+import ConjurePlanAutomodExamplesDefault from "ConjurePlanAutomodExamples" /* 19356 */;
+import ConjurePlanBotPreviewDefault from "ConjurePlanBotPreview" /* 19358 */;
+import allowConjurePlanPermissionsDefault from "allowConjurePlanPermissions" /* 19360 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5421 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -164,10 +164,10 @@ function PlanOverlayDesign(projectId) {
   dependencyMap = tmp;
   let tmp2 = projectId;
   const tmp3 = dependencyMap;
-  let obj = projectId(19034);
+  let obj = projectId(19080);
   const conjureAttachmentImage = obj.useConjureAttachmentImage(projectId, design.id);
   ({ src, handleError, gone } = conjureAttachmentImage);
-  let obj2 = projectId(19290);
+  let obj2 = projectId(19337);
   const obj3 = { ready: null != src };
   const conjurePlanOverlaySlides = obj2.useConjurePlanOverlaySlides(obj3);
   const slide = conjurePlanOverlaySlides.slide;
@@ -176,10 +176,10 @@ function PlanOverlayDesign(projectId) {
     return null;
   } else {
     const intl = tmp2(1113).intl;
-    const stringResult = intl.string(design(4345).mjryK4);
+    const stringResult = intl.string(design(4379).mjryK4);
     c5 = stringResult;
     const intl2 = tmp2(1113).intl;
-    const stringResult1 = intl2.string(design(4345)["rPpf5/"]);
+    const stringResult1 = intl2.string(design(4379)["rPpf5/"]);
     const obj4 = { style: tmp.stack, children: items2 };
     const obj5 = {
       onPressIn: tmp6,
@@ -192,7 +192,7 @@ function PlanOverlayDesign(projectId) {
         },
       accessibilityRole: "imagebutton",
       accessibilityLabel: tmp15,
-      accessibilityHint: intl3.string(design(4345).TvAPIm),
+      accessibilityHint: intl3.string(design(4379).TvAPIm),
       children: tmp12Result
     };
     tmp15 = stringResult1;
@@ -208,7 +208,7 @@ function PlanOverlayDesign(projectId) {
       ({ overlayDesign: arr2[0], overlayWidgetSlide: arr2[1] } = tmp);
       tmp12Result = tmp12(tmp11, obj6);
     } else if (0 === slide) {
-      const obj7 = { style: items1, children: closure_10(design(5921), obj8) };
+      const obj7 = { style: items1, children: closure_10(design(5955), obj8) };
       items1 = [, ];
       ({ overlayDesign: arr[0], overlayWidgetSlide: arr[1] } = tmp);
       obj8 = { source: obj9, style: tmp.overlayFullWidget, resizeMode: "contain", onError: handleError };
@@ -222,7 +222,7 @@ function PlanOverlayDesign(projectId) {
     const obj11 = {
       style: tmp.slidePicker,
       accessibilityRole: "tablist",
-      accessibilityLabel: intl4.string(design(4345).EH36X6),
+      accessibilityLabel: intl4.string(design(4379).EH36X6),
       children: labels.map((children, index) => {
           let Text;
           let obj2;
@@ -324,14 +324,14 @@ function PlanReferences(projectId) {
   projectId = projectId.projectId;
   const proposal = projectId.proposal;
   const tmp = closure_13();
-  let obj = projectId(19285);
+  let obj = projectId(19332);
   const result = obj.conjurePlanReferenceImages(proposal);
   importDefault = result;
   let tmp4 = null;
   if (0 !== result.length) {
     const obj2 = { style: tmp.stack, children: items };
-    const obj3 = { variant: "body-xs/medium", color: "text-muted", children: intl.string(_modDef4345.ubBJcy) };
-    const Text = tmp2(5725).Text;
+    const obj3 = { variant: "body-xs/medium", color: "text-muted", children: intl.string(_modDef4379.ubBJcy) };
+    const Text = tmp2(5759).Text;
     intl = tmp2(1113).intl;
     items = [closure_10(Text, obj3), ];
     const obj4 = {
@@ -385,8 +385,6 @@ export default function ConjurePlanProposalCard(projectId) {
   let intl4;
   let intl5;
   let intl6;
-  let intl7;
-  let intl8;
   let items7;
   let items9;
   let obj13;
@@ -496,7 +494,7 @@ export default function ConjurePlanProposalCard(projectId) {
       const obj10 = { version };
       formatToPlainStringResult = intl2.formatToPlainString(tmp10(tmp5[14]).YZ3qJs, obj10);
     }
-    const obj11 = { title: formatToPlainStringResult, meta: tmp14Result, superseded, expanded: flag, onToggleExpanded, showLabel: intl4.string(tmp10(onApprove[14]).yD8EJS), hideLabel: intl5.string(tmp10(onApprove[14]).nSPGNb), children: tmp14(tmp10Result, obj13) };
+    const obj11 = { title: formatToPlainStringResult, meta: tmp14Result, superseded, expanded: flag, onToggleExpanded, children: tmp14(tmp10Result, obj13) };
     tmp14Result = null;
     if (superseded) {
       const obj12 = { children: intl3.string(tmp10(onApprove[14]).hF2c41) };
@@ -504,8 +502,6 @@ export default function ConjurePlanProposalCard(projectId) {
       intl3 = tmp4(tmp5[13]).intl;
       tmp14Result = tmp14(ConjureNativeCollapsibleMeta, obj12);
     }
-    intl4 = tmp4(tmp5[13]).intl;
-    intl5 = tmp4(tmp5[13]).intl;
     let str4 = stateFromStores;
     tmp10Result = tmp10(onApprove[28]);
     if (stateFromStores == null) {
@@ -579,7 +575,7 @@ export default function ConjurePlanProposalCard(projectId) {
           let tmp25 = null;
           if (id === experienceId) {
             const obj4 = { projectId, design: ui.ui.design, alt: string(obj5.conjurePlanDesignAlt(proposal)) };
-            const intl = intl9.intl;
+            const intl = intl7.intl;
             string = intl.string;
             obj5 = conjurePlanDesign;
             tmp25 = authStore(PlanDesign, obj4);
@@ -619,9 +615,9 @@ export default function ConjurePlanProposalCard(projectId) {
     let tmp12Result = null;
     if ("" !== str3) {
       const obj17 = { style: tmp.whatChanged, children: items7 };
-      const obj18 = { variant: "body-xs/medium", color: "text-muted", children: intl8.string(tmp10(onApprove[14]).iNS4dl) };
+      const obj18 = { variant: "body-xs/medium", color: "text-muted", children: intl6.string(tmp10(onApprove[14]).iNS4dl) };
       const Text3 = tmp4(tmp5[16]).Text;
-      intl8 = tmp4(tmp5[13]).intl;
+      intl6 = tmp4(tmp5[13]).intl;
       items7 = [tmp14(Text3, obj18), ];
       const obj19 = { variant: "body-md/normal", color: "text-default", children: tmp14(projectId(onApprove[29]).ConjurePlanCommandText, obj20) };
       const Text4 = tmp4(tmp5[16]).Text;
@@ -639,7 +635,7 @@ export default function ConjurePlanProposalCard(projectId) {
       if (!superseded) {
         const obj22 = { style: tmp.footer, children: items9 };
         const obj23 = {
-          text: intl6.string(tmp10(onApprove[14])["6S+wRM"]),
+          text: intl4.string(tmp10(onApprove[14])["6S+wRM"]),
           variant: "primary",
           size: "sm",
           onPress() {
@@ -648,11 +644,11 @@ export default function ConjurePlanProposalCard(projectId) {
                 }
         };
         const Button = tmp4(tmp5[33]).Button;
-        intl6 = tmp4(tmp5[13]).intl;
+        intl4 = tmp4(tmp5[13]).intl;
         items9 = [tmp14(Button, obj23), ];
-        const obj24 = { variant: "body-sm/normal", color: "text-subtle", style: tmp.replyHint, children: intl7.string(tmp10(onApprove[14]).IZoqbR) };
+        const obj24 = { variant: "body-sm/normal", color: "text-subtle", style: tmp.replyHint, children: intl5.string(tmp10(onApprove[14]).IZoqbR) };
         const Text2 = tmp4(tmp5[16]).Text;
-        intl7 = tmp4(tmp5[13]).intl;
+        intl5 = tmp4(tmp5[13]).intl;
         items9[1] = tmp14(Text2, obj24);
         tmp12Result2 = tmp12(tmp15, obj22);
       }

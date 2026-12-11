@@ -1,17 +1,17 @@
-// Module ID: 18519
-// Function ID: 18520
+// Module ID: 18564
+// Function ID: 18565
 // Name: InterestScrollHeader
-// Dependencies: [19, 17, 21, 5204, 1659, 1712, 575, 5725, 2]
+// Dependencies: [19, 17, 21, 5238, 1659, 1712, 575, 5759, 2]
 // Exports: InterestCompactTitle, interestHeaderElevation, useInterestScrollHeader
 
-// Module 18519 (InterestScrollHeader)
+// Module 18564 (InterestScrollHeader)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 const _modDef1659 = _mod1659;

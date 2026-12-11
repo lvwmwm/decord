@@ -1,14 +1,14 @@
-// Module ID: 10276
-// Function ID: 10277
+// Module ID: 10312
+// Function ID: 10313
 // Name: WhatYouLoseProfileTier1
-// Dependencies: [19, 21, 9192, 10277, 10278, 10279, 5211, 5921, 2]
+// Dependencies: [19, 21, 9228, 10313, 10314, 10315, 5245, 5955, 2]
 // Exports: WhatYouLoseProfileTier1, getWhatYouLoseProfileTier1Source, useWhatYouLoseProfileTier1Source
 
-// Module 10276 (WhatYouLoseProfileTier1)
+// Module 10312 (WhatYouLoseProfileTier1)
 import Fragment from "Fragment" /* 21 */;
-import shared from "shared" /* 5211 */;
-import FastImageDefault from "FastImage" /* 5921 */;
-import _mod9192 from "module_9192" /* 9192 */;
+import shared from "shared" /* 5245 */;
+import FastImageDefault from "FastImage" /* 5955 */;
+import _mod9228 from "module_9228" /* 9228 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -27,21 +27,21 @@ const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("design/components/Illustration/native/redesign/generated/WhatYouLoseProfileTier1.tsx");
 
 export function getWhatYouLoseProfileTier1Source(theme) {
-  const obj = _mod9192;
+  const obj = _mod9228;
   const obj2 = { dark, darker, light };
   return obj.getIllustrationSource(theme, obj2);
 }
 export function useWhatYouLoseProfileTier1Source() {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9192;
+  const obj2 = _mod9228;
   const obj3 = { dark, darker, light };
   return obj2.getIllustrationSource(theme, obj3);
 }
 export function WhatYouLoseProfileTier1(arg0) {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9192;
+  const obj2 = _mod9228;
   const obj3 = { dark, darker, light };
   const illustrationSource = obj2.getIllustrationSource(theme, obj3);
   FastImageDefault;

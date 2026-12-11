@@ -1,18 +1,18 @@
-// Module ID: 14586
-// Function ID: 14587
+// Module ID: 14630
+// Function ID: 14631
 // Name: GuildProfileCreateTagUpsell
-// Dependencies: [19, 17, 21, 5204, 14587, 14589, 14590, 5634, 14591, 7654, 5725, 1113, 2]
+// Dependencies: [19, 17, 21, 5238, 14631, 14633, 14634, 5668, 14635, 7688, 5759, 1113, 2]
 // Exports: default
 
-// Module 14586 (GuildProfileCreateTagUpsell)
+// Module 14630 (GuildProfileCreateTagUpsell)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7654 */;
-import GuildTagAnalytics from "GuildTagAnalytics" /* 14590 */;
-import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 14591 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7688 */;
+import GuildTagAnalytics from "GuildTagAnalytics" /* 14634 */;
+import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 14635 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 const Pressable = react_native.Pressable;
@@ -27,13 +27,13 @@ export default function GuildProfileCreateTagUpsell(guildId) {
   let creatableGuilds;
   let tmp3 = dependencyMap;
   const tmp = closure_5();
-  let obj = guildId(14587);
-  const guildTagCreationUpsell = obj.useGuildTagCreationUpsell(GuildProfileCreateTagUpsell_str, creatableGuilds(14589));
+  let obj = guildId(14631);
+  const guildTagCreationUpsell = obj.useGuildTagCreationUpsell(GuildProfileCreateTagUpsell_str, creatableGuilds(14633));
   creatableGuilds = guildTagCreationUpsell.creatableGuilds;
   let tmp5 = null;
   if (guildTagCreationUpsell.isUpsellVisible) {
     ({ variant: "body-md/medium", color: "text-muted", children: intl.string(guildId(1113).t.J0YWRq) });
-    const Text = tmp2(5725).Text;
+    const Text = tmp2(5759).Text;
     intl = tmp2(1113).intl;
     tmp5 = <Pressable style={tmp.upsell} role="button" onPress={function handlePress() {
       const obj = GuildTagAnalytics;

@@ -1,11 +1,11 @@
-// Module ID: 8605
-// Function ID: 8606
+// Module ID: 8641
+// Function ID: 8642
 // Name: ApplicationCommandUserAppUtils
-// Dependencies: [8606, 1113, 2]
+// Dependencies: [8642, 1113, 2]
 // Exports: getEphemeralReasonMessage
 
-// Module 8605 (ApplicationCommandUserAppUtils)
-import EphemeralMessageReason from "EphemeralMessageReason" /* 8606 */;
+// Module 8641 (ApplicationCommandUserAppUtils)
+import EphemeralMessageReason from "EphemeralMessageReason" /* 8642 */;
 import size from "module_2" /* 2 */;
 
 let tmp;

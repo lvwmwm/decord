@@ -1,10 +1,10 @@
-// Module ID: 13828
-// Function ID: 13829
+// Module ID: 13868
+// Function ID: 13869
 // Name: useConjureProjectOwner
-// Dependencies: [5, 32, 19, 1389, 11857, 504, 2]
+// Dependencies: [5, 32, 19, 1389, 11900, 504, 2]
 // Exports: default
 
-// Module 13828 (useConjureProjectOwner)
+// Module 13868 (useConjureProjectOwner)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

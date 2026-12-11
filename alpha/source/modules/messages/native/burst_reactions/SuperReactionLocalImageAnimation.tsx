@@ -1,13 +1,13 @@
-// Module ID: 11478
-// Function ID: 11479
+// Module ID: 11516
+// Function ID: 11517
 // Name: SuperReactionLocalImageAnimation
-// Dependencies: [19, 21, 5162, 11479, 2]
+// Dependencies: [19, 21, 5196, 11517, 2]
 // Exports: default
 
-// Module 11478 (SuperReactionLocalImageAnimation)
+// Module 11516 (SuperReactionLocalImageAnimation)
 import Fragment from "Fragment" /* 21 */;
-import burst_reactions_BurstReactionEffectUtils from "burst_reactions/BurstReactionEffectUtils" /* 5162 */;
-import FadeOutLottieAnimationDefault from "FadeOutLottieAnimation" /* 11479 */;
+import burst_reactions_BurstReactionEffectUtils from "burst_reactions/BurstReactionEffectUtils" /* 5196 */;
+import FadeOutLottieAnimationDefault from "FadeOutLottieAnimation" /* 11517 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

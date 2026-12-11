@@ -1,27 +1,27 @@
-// Module ID: 18486
-// Function ID: 18487
+// Module ID: 18531
+// Function ID: 18532
 // Name: useWaterwheelsDiscoverAnalytics
-// Dependencies: [32, 19, 17, 502, 5236, 1071, 18484, 1507, 18487, 18488, 8949, 18475, 572, 2]
+// Dependencies: [32, 19, 17, 502, 5270, 1071, 18529, 1507, 18532, 18533, 8985, 18520, 572, 2]
 // Exports: default
 
-// Module 18486 (useWaterwheelsDiscoverAnalytics)
+// Module 18531 (useWaterwheelsDiscoverAnalytics)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8949 */;
-import WaterwheelsDiscoverFeedState from "WaterwheelsDiscoverFeedState" /* 18484 */;
-import WaterwheelsDiscoverAnalytics from "WaterwheelsDiscoverAnalytics" /* 18488 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 8985 */;
+import WaterwheelsDiscoverFeedState from "WaterwheelsDiscoverFeedState" /* 18529 */;
+import WaterwheelsDiscoverAnalytics from "WaterwheelsDiscoverAnalytics" /* 18533 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5236 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5270 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, closure_4, navigation;
 
 let tmp;
-const WaterwheelsDiscoverJoinAttribution = tmp(18475);
+const WaterwheelsDiscoverJoinAttribution = tmp(18520);
 function toAnalyticsItems(arg0) {
   const items = [];
   const iter = arg0[Symbol.iterator]();

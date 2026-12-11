@@ -1,12 +1,12 @@
-// Module ID: 13782
-// Function ID: 13783
+// Module ID: 13822
+// Function ID: 13823
 // Name: NavigationPathUtils
-// Dependencies: [1071, 5247, 2]
+// Dependencies: [1071, 5281, 2]
 // Exports: getSelectedSpecialNavigationPath, useSelectedSpecialNavigationPath
 
-// Module 13782 (NavigationPathUtils)
+// Module 13822 (NavigationPathUtils)
 import Constants from "Constants" /* 1071 */;
-import MemoryRouter from "MemoryRouter" /* 5247 */;
+import MemoryRouter from "MemoryRouter" /* 5281 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;

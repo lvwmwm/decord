@@ -1,69 +1,77 @@
-// Module ID: 17113
-// Function ID: 17114
+// Module ID: 17159
+// Function ID: 17160
 // Name: useOrbsArcadeEnrollmentPause
-// Dependencies: [32, 19, 6015, 1088, 5025, 2]
+// Dependencies: [32, 19, 1088, 6049, 5059, 2]
 // Exports: default
 
-// Module 17113 (useOrbsArcadeEnrollmentPause)
-import DateUtils from "DateUtils" /* 5025 */;
-import useIntervalDefault from "useInterval" /* 6015 */;
+// Module 17159 (useOrbsArcadeEnrollmentPause)
+import DurationsDefault from "Durations" /* 1088 */;
+import DateUtils from "DateUtils" /* 5059 */;
+import useIntervalDefault from "useInterval" /* 6049 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
-let tmp3;
-const DurationsDefault = tmp3(1088);
 const result = size.fileFinishedImporting("modules/orbs_arcade/hooks/useOrbsArcadeEnrollmentPause.tsx");
 
-export default function useOrbsArcadeEnrollmentPause(endsAt, expiresAt) {
-  let closure_129_0;
+export default function useOrbsArcadeEnrollmentPause(arg0, expiresAt) {
+  let closure_1;
+  let endsAt;
   let enrollmentClosesAt;
-  let tmp2;
-  let tmp8;
+  let first;
+  let obj2;
   let windowEndsAt;
-  ({ windowEndsAt, enrollmentClosesAt } = endsAt);
-  [tmp2, closure_129_0] = react.useState(Date.now);
-  let MINUTE = null;
-  _slicedToArray(react.useState(Date.now), 2);
-  const tmp5 = useIntervalDefault;
-  if (null != windowEndsAt) {
-    MINUTE = DurationsDefault.Millis.MINUTE;
+  ({ windowEndsAt, enrollmentClosesAt, endsAt } = arg0);
+  if (null != expiresAt) {
+    windowEndsAt = expiresAt.expiresAt;
   }
-  tmp5(() => closure_1_0(Date.now()), MINUTE);
-  if (null == expiresAt) {
-    tmp8 = null;
-    if (null != windowEndsAt) {
-      tmp8 = null;
-      if (null != enrollmentClosesAt) {
-        const _Date2 = Date;
-        tmp8 = null;
-        if (tmp2 >= Date.parse(enrollmentClosesAt)) {
-          const _Date3 = Date;
-          tmp8 = null;
-          if (tmp2 < Date.parse(windowEndsAt)) {
-            let diffAsUnitsResult;
-            if (null == endsAt.endsAt) {
-              const _Date6 = Date;
-              const obj = DateUtils;
-              diffAsUnitsResult = obj.diffAsUnits(tmp2, Date.parse(windowEndsAt));
+  [first, closure_1] = react.useState(Date.now);
+  const items = [DurationsDefault.Millis.MINUTE];
+  const items1 = [enrollmentClosesAt, windowEndsAt];
+  const found = items1.filter((item) => null != item);
+  const mapped = found.map((item) => Date.parse(item) - first);
+  HermesBuiltin.arraySpread(items, mapped.filter((item) => item > 0), 1);
+  const applyResult = min.apply(items);
+  useIntervalDefault(() => closure_1(Date.now()), applyResult);
+  if (null == windowEndsAt) {
+    return null;
+  } else {
+    let tmp10;
+    let tmp9 = null != endsAt;
+    if (tmp9) {
+      const _Date = Date;
+      const _Date2 = Date;
+      const parsed = Date.parse(windowEndsAt);
+      tmp9 = parsed >= Date.parse(endsAt);
+    }
+    const _Date3 = Date;
+    if (first >= Date.parse(windowEndsAt)) {
+      let obj3 = null;
+      if (!tmp9) {
+        obj3 = { kind: "nextRoundStarting" };
+      }
+      tmp10 = obj3;
+    } else {
+      tmp10 = null;
+      if (null == expiresAt) {
+        tmp10 = null;
+        if (null != enrollmentClosesAt) {
+          const _Date4 = Date;
+          tmp10 = null;
+          if (first >= Date.parse(enrollmentClosesAt)) {
+            let obj;
+            if (tmp9) {
+              obj = { kind: "gameEnding" };
             } else {
-              const _Date4 = Date;
+              obj = { kind: "enrollmentClosed", timeUntilNextRound: obj2.diffAsUnits(first, Date.parse(windowEndsAt)) };
               const _Date5 = Date;
-              const parsed = Date.parse(windowEndsAt);
-              diffAsUnitsResult = null;
+              obj2 = DateUtils;
             }
-            tmp8 = { timeUntilNextRound: diffAsUnitsResult };
-            const obj2 = { timeUntilNextRound: diffAsUnitsResult };
+            tmp10 = obj;
           }
         }
       }
     }
-  } else {
-    tmp8 = null;
-    if (null != expiresAt.expiresAt) {
-      const _Date = Date;
-      tmp8 = null;
-    }
+    return tmp10;
   }
-  return tmp8;
 };

@@ -1,38 +1,38 @@
-// Module ID: 9056
-// Function ID: 9057
+// Module ID: 9092
+// Function ID: 9093
 // Name: ChannelActions
-// Dependencies: [19, 17, 6128, 5057, 5053, 5409, 9057, 1071, 9058, 21, 5204, 9061, 6756, 9062, 1113, 9063, 575, 9065, 6786, 9067, 9068, 9075, 504, 7735, 9076, 14634, 12413, 14637, 14640, 9077, 14651, 7382, 13208, 9071, 1381, 5790, 13207, 13269, 11816, 1108, 5380, 12176, 6758, 10848, 14652, 14641, 5867, 14653, 14654, 2]
+// Dependencies: [19, 17, 6162, 5091, 5087, 5443, 9093, 1071, 9094, 21, 5238, 9097, 6790, 9098, 1113, 9099, 575, 9101, 6820, 9103, 9104, 9111, 504, 7769, 9112, 14678, 12456, 14681, 14684, 9113, 14695, 7416, 13251, 9107, 1381, 5824, 13250, 13312, 11854, 1108, 5414, 12219, 6792, 10885, 14696, 14685, 5901, 14697, 14698, 2]
 // Exports: default
 
-// Module 9056 (ChannelActions)
+// Module 9092 (ChannelActions)
 import react_native from "react-native" /* 17 */;
 import react2 from "react" /* 19 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import RootNavigationRef from "RootNavigationRef" /* 5380 */;
-import ChatInputUtils from "ChatInputUtils" /* 5790 */;
-import VoiceNormalIcon2 from "VoiceNormalIcon" /* 6786 */;
-import ChannelDetailsStore from "ChannelDetailsStore" /* 9057 */;
-import TrackingConstants from "TrackingConstants" /* 9058 */;
-import PhoneCallIcon2 from "PhoneCallIcon" /* 9063 */;
-import PhoneHangUpIcon2 from "PhoneHangUpIcon" /* 9065 */;
-import ForumActionCreatorsDefault from "ForumActionCreators" /* 9071 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9077 */;
-import showThreadBrowserModalDefault from "showThreadBrowserModal" /* 10848 */;
-import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 11816 */;
-import useSearchContext from "useSearchContext" /* 13207 */;
-import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators" /* 13208 */;
-import TrackingDefault from "Tracking" /* 13269 */;
-import IconActionButtonDefault from "IconActionButton" /* 14641 */;
-import ConversationCoachmark from "ConversationCoachmark" /* 14652 */;
-import PrivateChannelButtonsDefault from "PrivateChannelButtons" /* 14654 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6128 */;
-import ChannelRecord from "ChannelRecord" /* 5057 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import VoiceStateStore from "VoiceStateStore" /* 5409 */;
+import RootNavigationRef from "RootNavigationRef" /* 5414 */;
+import ChatInputUtils from "ChatInputUtils" /* 5824 */;
+import VoiceNormalIcon2 from "VoiceNormalIcon" /* 6820 */;
+import ChannelDetailsStore from "ChannelDetailsStore" /* 9093 */;
+import TrackingConstants from "TrackingConstants" /* 9094 */;
+import PhoneCallIcon2 from "PhoneCallIcon" /* 9099 */;
+import PhoneHangUpIcon2 from "PhoneHangUpIcon" /* 9101 */;
+import ForumActionCreatorsDefault from "ForumActionCreators" /* 9107 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9113 */;
+import showThreadBrowserModalDefault from "showThreadBrowserModal" /* 10885 */;
+import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 11854 */;
+import useSearchContext from "useSearchContext" /* 13250 */;
+import GuildDirectorySearchModalActionCreatorsDefault from "GuildDirectorySearchModalActionCreators" /* 13251 */;
+import TrackingDefault from "Tracking" /* 13312 */;
+import IconActionButtonDefault from "IconActionButton" /* 14685 */;
+import ConversationCoachmark from "ConversationCoachmark" /* 14696 */;
+import PrivateChannelButtonsDefault from "PrivateChannelButtons" /* 14698 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6162 */;
+import ChannelRecord from "ChannelRecord" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5087 */;
+import VoiceStateStore from "VoiceStateStore" /* 5443 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -370,7 +370,7 @@ function WrappedChannelNavButtons(channelId) {
   const items = [ChannelStore];
   const obj = channelId(504);
   const stateFromStores = obj.useStateFromStores(items, () => ChannelStore.getChannel(channelId));
-  channelId(5867);
+  channelId(5901);
   let tmp4 = null;
   if (null != stateFromStores) {
     tmp4 = null;
@@ -430,12 +430,12 @@ export default function ChannelActions(channelId) {
     return obj2;
   });
   ({ isMultiUserDM, isDM } = stateFromStoresObject);
-  let obj2 = channelId(9068);
+  let obj2 = channelId(9104);
   const obj3 = { style: containerStyle, children: tmp4Result };
   const tmp5 = View;
   if (obj2.useHasForumSearchQuery(channelId)) {
     const obj4 = { channelId };
-    tmp4Result = tmp4(tmp(14653).ForumChannelCloseSearchButton, obj4);
+    tmp4Result = tmp4(tmp(14697).ForumChannelCloseSearchButton, obj4);
   } else {
     if (!isDM) {
       if (!isMultiUserDM) {

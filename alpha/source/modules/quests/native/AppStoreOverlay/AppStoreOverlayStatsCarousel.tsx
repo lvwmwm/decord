@@ -1,22 +1,22 @@
-// Module ID: 9833
-// Function ID: 9834
+// Module ID: 9868
+// Function ID: 9869
 // Name: AppStoreOverlayStatsCarousel
-// Dependencies: [19, 17, 21, 575, 5204, 9834, 1113, 9835, 5725, 1381, 6984, 9689, 9700, 2]
+// Dependencies: [19, 17, 21, 575, 5238, 9869, 1113, 9870, 5759, 1381, 7018, 9724, 9735, 2]
 // Exports: default
 
-// Module 9833 (AppStoreOverlayStatsCarousel)
+// Module 9868 (AppStoreOverlayStatsCarousel)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6984 */;
-import AnalyticsActions from "AnalyticsActions" /* 9689 */;
-import AppStoreOverlayStatCardUtils from "AppStoreOverlayStatCardUtils" /* 9834 */;
-import AppStoreOverlayStarRatingDefault from "AppStoreOverlayStarRating" /* 9835 */;
+import Text_Text from "Text/Text" /* 5759 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7018 */;
+import AnalyticsActions from "AnalyticsActions" /* 9724 */;
+import AppStoreOverlayStatCardUtils from "AppStoreOverlayStatCardUtils" /* 9869 */;
+import AppStoreOverlayStarRatingDefault from "AppStoreOverlayStarRating" /* 9870 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -122,7 +122,7 @@ function AppStoreOverlayStatCardItem(onRatingPress) {
     const tmp26 = metroRequire;
     if (null == secondaryContent) {
       const obj9 = { variant: "body-xs/medium", color: "text-subtle", lineClamp: 1, children: secondaryText };
-      secondaryContent = tmp24(tmp21(5725).Text, obj9);
+      secondaryContent = tmp24(tmp21(5759).Text, obj9);
     }
     tmp24Result = tmp24(tmp26, obj8);
   }
@@ -193,9 +193,9 @@ export default function AppStoreOverlayStatsCarousel(arg0) {
         if (bound !== current) {
           const obj = { carouselType: AnalyticsActions.AppStoreOverlayCarouselTypes.STATS, scrollingDirection: LEFT, carouselPosition: bound, carouselSize: length };
           if (bound > current) {
-            LEFT = tmp2(9700).HorizontalScrollingDirection.RIGHT;
+            LEFT = tmp2(9735).HorizontalScrollingDirection.RIGHT;
           } else {
-            LEFT = tmp2(9700).HorizontalScrollingDirection.LEFT;
+            LEFT = tmp2(9735).HorizontalScrollingDirection.LEFT;
           }
           tmp(obj);
           tmp11.current = bound;

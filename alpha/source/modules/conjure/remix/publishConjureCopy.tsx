@@ -1,18 +1,18 @@
-// Module ID: 10788
-// Function ID: 10789
+// Module ID: 10825
+// Function ID: 10826
 // Name: publishConjureCopy
-// Dependencies: [5, 5387, 1071, 10789, 7774, 7776, 10776, 10791, 10793, 10809, 1113, 4345, 572, 10803, 1099, 8960, 10787, 10820, 2]
+// Dependencies: [5, 5421, 1071, 10826, 7808, 7810, 10813, 10828, 10830, 10846, 1113, 4379, 572, 10840, 1099, 8996, 10824, 10857, 2]
 // Exports: openConjureCopy, publishConjureCopy
 
-// Module 10788 (publishConjureCopy)
+// Module 10825 (publishConjureCopy)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1099 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7774 */;
-import transitionToGuild from "transitionToGuild" /* 8960 */;
-import useConjureCopyWidgetSetup from "useConjureCopyWidgetSetup" /* 10787 */;
-import conjurePreviewModes from "conjurePreviewModes" /* 10789 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7808 */;
+import transitionToGuild from "transitionToGuild" /* 8996 */;
+import useConjureCopyWidgetSetup from "useConjureCopyWidgetSetup" /* 10824 */;
+import conjurePreviewModes from "conjurePreviewModes" /* 10826 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5421 */;
 import size from "module_2" /* 2 */;
 
 let c5, closure_5, closure_7, message2;
@@ -378,7 +378,7 @@ export function openConjureCopy(projectId, guildId, appChannelId, openOwnProfile
     const obj2 = useConjureCopyWidgetSetup;
     const tmp2 = require;
     if (obj2.hasProfileWidget(ConjureProjectStore.getProject(projectId))) {
-      const tmp2Result = tmp2(10820);
+      const tmp2Result = tmp2(10857);
       const conjureServerProfileWidgets = tmp2Result.fetchConjureServerProfileWidgets();
       openOwnProfileWidgets(guildId);
     }

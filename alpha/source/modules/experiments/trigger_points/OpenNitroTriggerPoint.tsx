@@ -1,11 +1,11 @@
-// Module ID: 14030
-// Function ID: 14031
+// Module ID: 14070
+// Function ID: 14071
 // Name: OpenNitroTriggerPoint
-// Dependencies: [5624, 10257, 2]
+// Dependencies: [5658, 10292, 2]
 
-// Module 14030 (OpenNitroTriggerPoint)
-import ExperimentConstants from "ExperimentConstants" /* 5624 */;
-import Helpers from "Helpers" /* 10257 */;
+// Module 14070 (OpenNitroTriggerPoint)
+import ExperimentConstants from "ExperimentConstants" /* 5658 */;
+import Helpers from "Helpers" /* 10292 */;
 import size from "module_2" /* 2 */;
 
 const commonTriggerPointConfiguration = new Helpers.CommonTriggerPointConfiguration([], ExperimentConstants.CommonTriggerPoints.OPEN_NITRO, { location: "open nitro tab/settings" });

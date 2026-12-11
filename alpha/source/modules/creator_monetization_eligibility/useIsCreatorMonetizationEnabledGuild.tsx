@@ -1,12 +1,12 @@
-// Module ID: 7700
-// Function ID: 7701
+// Module ID: 7734
+// Function ID: 7735
 // Name: useIsCreatorMonetizationEnabledGuild
-// Dependencies: [5075, 1071, 504, 2]
+// Dependencies: [5109, 1071, 504, 2]
 // Exports: default, isCreatorMonetizationEnabledGuild
 
-// Module 7700 (useIsCreatorMonetizationEnabledGuild)
+// Module 7734 (useIsCreatorMonetizationEnabledGuild)
 import Constants from "Constants" /* 1071 */;
-import GuildStore from "GuildStore" /* 5075 */;
+import GuildStore from "GuildStore" /* 5109 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
