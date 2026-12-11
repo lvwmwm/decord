@@ -341,7 +341,7 @@ function genSubmitData(version, name, arr, email_token) {
   if (str == null) {
     str = "en";
   }
-  let obj2 = { channel_id: "max", message_id: "backgroundColor", stage_instance_id: "string", guild_id: "position", guild_scheduled_event_id: "t", user_id: "AnalyticEvents", email_token: "backgroundColor", application_id: "bottom", entrypoint: "t", widget_id: "AnalyticEvents" };
+  let obj2 = { channel_id: "color", message_id: "jsxs", stage_instance_id: "y", guild_id: "defineProperty", guild_scheduled_event_id: "getGuild", user_id: "channel_id", email_token: "useSharedValue", application_id: "entries", entrypoint: "isArray", widget_id: "AnalyticEvents" };
   const tmp = require;
   let tmp2 = dependencyMap;
   if (name.name !== MenuTypes.ReportNames.MESSAGE) {

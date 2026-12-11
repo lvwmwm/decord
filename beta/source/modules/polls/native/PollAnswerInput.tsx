@@ -239,12 +239,12 @@ export default function PollAnswerInput(answer) {
     blurOnSubmit: false,
     style: tmp.pollAnswerTextInput,
     selectionColor: "color",
-    textContentType: -1370422365,
+    textContentType: null,
     accessibilityLabel: intl2.formatToPlainString(answer(channelId[11]).t["3+V8G9"], obj6),
     accessibilityHint: formatToPlainStringResult,
     maxLength,
-    returnKeyType: 40,
-    required: 1904786513,
+    returnKeyType: null,
+    required: null,
     autoCorrect: null,
     "aria-invalid": error
   };

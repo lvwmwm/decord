@@ -47,7 +47,7 @@ export const usePanGestureProxy = (onConfigurePanGesture) => {
     const Gesture = LegacyBaseButton.Gesture;
     const PanResult = Gesture.Pan();
     const withTestIdResult = PanResult.withTestId("rnrc-gesture-handler");
-    let obj = { onBegin: "t", onStart: "color", onUpdate: "paddingHorizontal", onEnd: "version", onFinalize: "JSON" };
+    let obj = { onBegin: "no", onStart: "color", onUpdate: "item", onEnd: "AnalyticEvents", onFinalize: "t" };
     withTestIdResult.onBegin = (onBegin) => {
       obj.onBegin = onBegin;
       return withTestIdResult;

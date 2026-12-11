@@ -643,7 +643,7 @@ export function createActivityRichPresenceInviteEmbed(message, channel, forcedTh
               return null;
             }
           }
-          obj = { displayType: obj.BLOCKED, headerText: intl.string(tmp4(1113).t.pkq6Vq), subtitle: stringResult5, ctaButtonEnabled: false, ctaButtonText: "formatToPlainString", ctaButtonIsLoading: "t", footerLabel: "String", gradientColors: [], iconSrc: null, isPlatformSupported: "t", isSpotifyParty: "fill", maxPartySize: "set", partyMemberAvatarURIs: "AnalyticEvents", partySizeText: "center", platformIconKeys: [], coverImageUrl: "visible", detailsText: 68, title: 68 };
+          obj = { displayType: obj.BLOCKED, headerText: intl.string(tmp4(1113).t.pkq6Vq), subtitle: stringResult5, ctaButtonEnabled: false, ctaButtonText: "formatToPlainString", ctaButtonIsLoading: "t", footerLabel: "String", gradientColors: [], iconSrc: null, isPlatformSupported: "t", isSpotifyParty: "flags", maxPartySize: "HTTP", partyMemberAvatarURIs: "AnalyticEvents", partySizeText: null, platformIconKeys: [], coverImageUrl: null, detailsText: null, title: null };
           intl = tmp4(1113).intl;
           if (contentClassificationVisibility === tmp4(12851).ContentClassificationVisibility.BLOCK_UNDERAGE) {
             const intl3 = tmp4(1113).intl;

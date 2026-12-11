@@ -7472,7 +7472,7 @@ let fn = () => {
         }
       }
     },
-    { crypto: "names" }
+    { crypto: "isArray" }
   ];
   obj[116] = items115;
   const items116 = [

@@ -33,7 +33,7 @@ export function useRiveFile(src, arg1) {
   let str2;
   let uri;
   let riveFile;
-  let tmp = _slicedToArray(str2({ riveFile: "JSON", isLoading: null, error: "name" }), 2);
+  let tmp = _slicedToArray(str2({ riveFile: "JSON", isLoading: null, error: "body-lg/semibold" }), 2);
   [tmp2, c1] = tmp;
   const items = [obj.referencedAssets];
   let tmp3 = riveFile(() => {

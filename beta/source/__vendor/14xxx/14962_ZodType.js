@@ -1222,7 +1222,7 @@ const obj7 = {
   strip() {
     const clone = this.clone;
     util = require("util").util;
-    return clone(util.mergeDefs(this._zod.def, { catchall: "names" }));
+    return clone(util.mergeDefs(this._zod.def, { catchall: "isArray" }));
   },
   extend(arg0) {
     util = require("util").util;

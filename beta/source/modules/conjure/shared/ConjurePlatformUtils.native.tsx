@@ -328,7 +328,7 @@ let obj = function _relayPreviewCapture() {
                   c8 = 3;
                   return { value: { status: "unavailable" }, done: true };
                 } else if (null == onAccepted) {
-                  obj10 = { uploadToken: "names" };
+                  obj10 = { uploadToken: "isArray" };
                 } else {
                   c7 = 2;
                   c8 = 1;
