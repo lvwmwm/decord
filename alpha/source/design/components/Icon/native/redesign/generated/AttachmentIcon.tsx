@@ -1,14 +1,14 @@
-// Module ID: 10046
-// Function ID: 10047
+// Module ID: 10057
+// Function ID: 10058
 // Name: AttachmentIcon
-// Dependencies: [19, 21, 575, 5954, 10047, 2]
+// Dependencies: [19, 21, 575, 5957, 10058, 2]
 // Exports: AttachmentIcon
 
-// Module 10046 (AttachmentIcon)
+// Module 10057 (AttachmentIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5954 */;
-import AssetRegistry from "AssetRegistry" /* 10047 */;
+import BaseIconImage2 from "BaseIconImage" /* 5957 */;
+import AssetRegistry from "AssetRegistry" /* 10058 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,16 +1,16 @@
-// Module ID: 17384
-// Function ID: 17385
+// Module ID: 17405
+// Function ID: 17406
 // Name: AppearanceThemePickerSetting
-// Dependencies: [1193, 8475, 1071, 504, 11856, 1113, 17378, 17385, 2]
+// Dependencies: [1193, 8480, 1071, 504, 11869, 1113, 17399, 17406, 2]
 
-// Module 17384 (AppearanceThemePickerSetting)
+// Module 17405 (AppearanceThemePickerSetting)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
-import SettingsConstants from "SettingsConstants" /* 8475 */;
-import AppearanceSetting from "AppearanceSetting" /* 17378 */;
+import SettingsConstants from "SettingsConstants" /* 8480 */;
+import AppearanceSetting from "AppearanceSetting" /* 17399 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
-import SettingBuilders from "SettingBuilders" /* 11856 */;
+import SettingBuilders from "SettingBuilders" /* 11869 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

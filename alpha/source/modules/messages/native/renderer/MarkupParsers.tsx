@@ -1,28 +1,44 @@
-// Module ID: 8557
-// Function ID: 8558
+// Module ID: 8562
+// Function ID: 8563
 // Name: MarkupParsers
-// Dependencies: [1071, 1088, 1457, 6718, 6845, 8558, 8562, 8576, 8580, 1244, 2]
+// Dependencies: [1071, 1088, 1457, 6723, 6850, 8563, 8567, 8572, 8573, 8587, 8591, 1244, 2]
 // Exports: parseEmbedDescriptionMarkup, parseEmbedTitleMarkup, parseEmbedTitleMarkupWithoutLinks, parseMessageMarkup, parsePollMarkup
 
-// Module 8557 (MarkupParsers)
+// Module 8562 (MarkupParsers)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6718 */;
-import markup_MarkupParser from "markup/MarkupParser" /* 6845 */;
-import NativeMarkdownExperiment from "NativeMarkdownExperiment" /* 8558 */;
-import renderMessageMarkup from "renderMessageMarkup" /* 8576 */;
-import parseNativeMarkupDefault from "parseNativeMarkup" /* 8580 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6723 */;
+import markup_MarkupParser from "markup/MarkupParser" /* 6850 */;
+import NativeMarkdownExperiment from "NativeMarkdownExperiment" /* 8563 */;
+import MobileCodeHighlighter from "MobileCodeHighlighter" /* 8567 */;
+import LinearSyntaxHighlightingExperiment2 from "LinearSyntaxHighlightingExperiment" /* 8572 */;
+import ChangeLogStandardTemplate from "ChangeLogStandardTemplate" /* 8573 */;
+import renderMessageMarkup from "renderMessageMarkup" /* 8587 */;
+import parseNativeMarkupDefault from "parseNativeMarkup" /* 8591 */;
 import LRUCache_mod from "LRUCache" /* 1457 */;
 import size from "module_2" /* 2 */;
 
 let LRUCache;
-let tmp;
-const ChangeLogStandardTemplate = tmp(8562);
+function parseMessageContentToAST(arg0, arg1, arg2) {
+  const tmp = arg2;
+  if (!tmp) {
+    const obj3 = renderMessageMarkup;
+    return obj3.renderMessageMarkupToAST(arg0, arg1);
+  } else {
+    try {
+      const obj = renderMessageMarkup;
+      return obj.renderMessageMarkupToASTWithParser(parseNativeMarkupDefault, arg0, arg1);
+    } catch (tmp5) {
+      const obj2 = SentryUtilsDefault;
+      obj2.captureException(tmp5);
+    }
+  }
+}
 const MessageTypes = Constants.MessageTypes;
 let obj = { max: Infinity, maxAge: 15 * DurationsDefault.Millis.MINUTE, updateAgeOnGet: true };
+let closure_4 = new LRUCache(obj);
 const tmp2 = new LRUCache(obj);
-let closure_4 = tmp2;
 let closure_5 = new LRUCache(obj);
 const tmp3 = new LRUCache(obj);
 let tmp4 = new LRUCache(obj);
@@ -31,7 +47,7 @@ let obj2 = { updateAgeOnGet: false };
 LRUCache = LRUCache_mod;
 let merged = Object.assign(obj);
 const importDefaultResult1 = new LRUCache(obj2);
-const tmp8 = new LRUCache(obj);
+let tmp8 = new LRUCache(obj);
 let closure_8 = tmp8;
 let result = size.fileFinishedImporting("modules/messages/native/renderer/MarkupParsers.tsx");
 
@@ -128,22 +144,10 @@ export function parseEmbedDescriptionMarkup(arg0) {
   return parseToASTResult;
 }
 export function parseMessageMarkup(message, message2, forceHideSimpleEmbedContent, isInlineReplyPreview, arg4, result, result2) {
-  let tmp10;
-  function parseMessageContentToAST(message, arg1, result) {
-    const tmp = result;
-    if (!tmp) {
-      const obj3 = renderMessageMarkup;
-      return obj3.renderMessageMarkupToAST(message, arg1);
-    } else {
-      try {
-        const obj = renderMessageMarkup;
-        return obj.renderMessageMarkupToASTWithParser(parseNativeMarkupDefault, message, arg1);
-      } catch (tmp5) {
-        const obj2 = SentryUtilsDefault;
-        obj2.captureException(tmp5);
-      }
-    }
-  }
+  let tmp14;
+  let tmp8;
+  let tmp9;
+  let tmpResult4;
   let flag = isInlineReplyPreview;
   if (isInlineReplyPreview === undefined) {
     flag = false;
@@ -160,41 +164,60 @@ export function parseMessageMarkup(message, message2, forceHideSimpleEmbedConten
   if (result2 === undefined) {
     flag4 = false;
   }
-  let tmp = require;
-  let obj = NativeMarkdownExperiment;
+  const obj = NativeMarkdownExperiment;
   result = obj.isNativeMarkdownEnabled({ location: "parseMessageMarkup" });
-  let obj2 = closure_8;
+  const getLinearHighlightState = MobileCodeHighlighter.getLinearHighlightState;
+  MobileCodeHighlighter;
+  const LinearSyntaxHighlightingExperiment = LinearSyntaxHighlightingExperiment2.LinearSyntaxHighlightingExperiment;
+  const enabled = LinearSyntaxHighlightingExperiment.getConfig({ location: "parseMessageMarkup" }, { autoTrackExposure: false }).enabled;
+  const obj2 = MobileCodeHighlighter;
+  const linearHighlightState = getLinearHighlightState(enabled, obj2.hasMobileGrammars());
   const value = closure_8.get(message);
+  const obj3 = closure_8;
   if (null != value) {
     if (value.isInlineReplyPreview === flag) {
       if (value.nativeMarkdownEnabled === result) {
+        const hasHighlightableCodeBlock = value.hasHighlightableCodeBlock && "loading" === linearHighlightState;
+        if (hasHighlightableCodeBlock) {
+          const tmpResult = MobileCodeHighlighter;
+          const mobileGrammars = tmpResult.loadMobileGrammars();
+        }
         return value;
       }
     }
   }
   if (message.type === MessageTypes.CHANGELOG) {
+    let obj8;
     if (null != message.changelogId) {
       const astParserFor = MarkupUtilsDefault.astParserFor;
       MarkupUtilsDefault;
-      let obj3 = { hideSimpleEmbedContent: forceHideSimpleEmbedContent, formatInline: flag, allowHeading: tmp10, allowList: flag2, allowLinks: flag4, previewLinkTarget: flag4 };
-      tmp10 = flag2;
+      const obj4 = { hideSimpleEmbedContent: forceHideSimpleEmbedContent, formatInline: flag, allowHeading: tmp14, allowList: flag2, allowLinks: flag4, previewLinkTarget: flag4 };
+      tmp14 = flag2;
       const content = message.content;
-      const tmpResult = ChangeLogStandardTemplate;
-      const astParserForResult = astParserFor(tmpResult.changelogRules(message.changelogId, true));
+      const tmpResult3 = ChangeLogStandardTemplate;
+      const astParserForResult = astParserFor(tmpResult3.changelogRules(message.changelogId, true));
       if (!flag2) {
-        tmp10 = flag3;
+        tmp14 = flag3;
       }
       if (!flag2) {
         flag2 = flag3;
       }
-      const obj4 = { content: astParserForResult(content, false, obj3), isInlineReplyPreview: false, hasSpoilerEmbeds: false, hasBailedAst: false, nativeMarkdownEnabled: result };
-      const result1 = obj2.set(message, obj4);
-      return obj4;
+      obj8 = { content: astParserForResult(content, false, obj4), isInlineReplyPreview: false, hasSpoilerEmbeds: false, hasBailedAst: false };
+      const obj5 = { content: astParserForResult(content, false, obj4), isInlineReplyPreview: false, hasSpoilerEmbeds: false, hasBailedAst: false };
     }
+    const obj6 = { nativeMarkdownEnabled: result, syntaxHighlighting: linearHighlightState, hasHighlightableCodeBlock: tmpResult4.highlightMessageCodeBlocks(obj8.content) };
+    const merged = Object.assign(obj8);
+    tmpResult4 = MobileCodeHighlighter;
+    const result1 = obj3.set(message, obj6);
+    return obj6;
   }
-  const obj6 = { isInlineReplyPreview: flag, nativeMarkdownEnabled: result };
-  const obj5 = { contentMessage: message2, hideSimpleEmbedContent: forceHideSimpleEmbedContent, formatInline: flag, allowGameMentions: true, allowHeading: flag2 || flag3, allowList: flag2 || flag3, allowLinks: flag4, previewLinkTarget: flag4 };
-  const merged = Object.assign(parseMessageContentToAST(message, obj5, result));
-  result2 = obj2.set(message, obj6);
-  return obj6;
+  const obj7 = { contentMessage: message2, hideSimpleEmbedContent: forceHideSimpleEmbedContent, formatInline: flag, allowGameMentions: true, allowHeading: tmp8, allowList: tmp9, allowLinks: flag4, previewLinkTarget: flag4 };
+  tmp8 = flag2;
+  const tmp7 = parseMessageContentToAST;
+  if (!flag2) {
+    tmp8 = flag3;
+  }
+  obj8 = { isInlineReplyPreview: flag };
+  tmp9 = flag2 || flag3;
+  const merged1 = Object.assign(tmp7(message, obj7, result));
 }

@@ -1,14 +1,14 @@
-// Module ID: 17596
-// Function ID: 17597
+// Module ID: 17617
+// Function ID: 17618
 // Name: StickerAutocompleteSetting
-// Dependencies: [8475, 11856, 1113, 5062, 17589, 2]
+// Dependencies: [8480, 11869, 1113, 5066, 17610, 2]
 
-// Module 17596 (StickerAutocompleteSetting)
+// Module 17617 (StickerAutocompleteSetting)
 import intl2 from "intl" /* 1113 */;
-import UserSettings from "UserSettings" /* 5062 */;
-import SettingsConstants from "SettingsConstants" /* 8475 */;
-import UserSettingsText from "UserSettingsText" /* 17589 */;
-import SettingBuilders from "SettingBuilders" /* 11856 */;
+import UserSettings from "UserSettings" /* 5066 */;
+import SettingsConstants from "SettingsConstants" /* 8480 */;
+import UserSettingsText from "UserSettingsText" /* 17610 */;
+import SettingBuilders from "SettingBuilders" /* 11869 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

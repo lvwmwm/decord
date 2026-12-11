@@ -1,10 +1,10 @@
-// Module ID: 9808
-// Function ID: 9809
+// Module ID: 9819
+// Function ID: 9820
 // Name: maybeDispatchDevOnlyDummyFriendSuggestions
 // Dependencies: [1389, 2]
 // Exports: default
 
-// Module 9808 (maybeDispatchDevOnlyDummyFriendSuggestions)
+// Module 9819 (maybeDispatchDevOnlyDummyFriendSuggestions)
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

@@ -1,16 +1,16 @@
-// Module ID: 18378
-// Function ID: 18379
+// Module ID: 18399
+// Function ID: 18400
 // Name: GuildSettingsModalChannelsStore
-// Dependencies: [109, 5091, 5168, 5170, 1071, 5112, 7608, 12, 504, 572, 2]
+// Dependencies: [109, 5095, 5172, 5174, 1071, 5116, 7613, 12, 504, 572, 2]
 
-// Module 18378 (GuildSettingsModalChannelsStore)
+// Module 18399 (GuildSettingsModalChannelsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import getFlattedChannelListDefault from "getFlattedChannelList" /* 7608 */;
+import getFlattedChannelListDefault from "getFlattedChannelList" /* 7613 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import ChannelRecord from "ChannelRecord" /* 5091 */;
-import GuildChannelStore_mod from "GuildChannelStore" /* 5168 */;
-import PermissionStore from "PermissionStore" /* 5170 */;
+import ChannelRecord from "ChannelRecord" /* 5095 */;
+import GuildChannelStore_mod from "GuildChannelStore" /* 5172 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
 import Constants from "Constants" /* 1071 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
@@ -25,7 +25,7 @@ let map1;
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
-const f116027 = (channel) => channel.channel.id;
+const f116185 = (channel) => channel.channel.id;
 function sortCategoryList(channel, channel2) {
   let num;
   channel = channel.channel;
@@ -126,7 +126,7 @@ function buildSortedChannels() {
       }
       return tmp;
     });
-    closure_15 = arr4.map(f116027);
+    closure_15 = arr4.map(f116185);
   }
 }
 let closure_3 = ["lock_permissions", "id"];
@@ -273,7 +273,7 @@ let obj = {
           }
           return tmp;
         });
-        closure_15 = arr.map(f116027);
+        closure_15 = arr.map(f116185);
       }
     }
   },
@@ -290,7 +290,7 @@ let obj = {
         }
         return tmp;
       });
-      closure_15 = arr.map(f116027);
+      closure_15 = arr.map(f116185);
     }
   },
   GUILD_SETTINGS_MODAL_LOCAL_SORT_CHANGE: function handleLocalSortChange(updates) {

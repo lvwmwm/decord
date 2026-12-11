@@ -1,18 +1,18 @@
-// Module ID: 10778
-// Function ID: 10779
+// Module ID: 10787
+// Function ID: 10788
 // Name: RolePill
-// Dependencies: [19, 17, 1071, 21, 5238, 575, 5062, 7693, 7695, 5949, 6860, 7709, 7711, 5759, 2]
+// Dependencies: [19, 17, 1071, 21, 5242, 575, 5066, 7698, 7700, 5952, 6865, 7714, 7716, 5762, 2]
 // Exports: default
 
-// Module 10778 (RolePill)
+// Module 10787 (RolePill)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ToastUtils from "ToastUtils" /* 5949 */;
-import ClipboardUtils from "ClipboardUtils" /* 7695 */;
+import ToastUtils from "ToastUtils" /* 5952 */;
+import ClipboardUtils from "ClipboardUtils" /* 7700 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -49,9 +49,9 @@ export default function RolePill(role) {
   role = role.role;
   ({ guildId, color } = role);
   const disableInteraction = role.disableInteraction;
-  const DeveloperMode = role(5062).DeveloperMode;
+  const DeveloperMode = role(5066).DeveloperMode;
   const setting = DeveloperMode.useSetting();
-  let obj = role(7693);
+  let obj = role(7698);
   let obj2 = { guildId, roleId: role.id, size: 12 };
   const roleIconProps = obj.useRoleIconProps(obj2);
   let name = role.name;
@@ -72,7 +72,7 @@ export default function RolePill(role) {
   }
   const tmp9 = closure_8();
   let tmp11 = !setting;
-  const PressableHighlight = tmp(6860).PressableHighlight;
+  const PressableHighlight = tmp(6865).PressableHighlight;
   if (setting) {
     tmp11 = disableInteraction;
   }
@@ -92,7 +92,7 @@ export default function RolePill(role) {
   tmp12 = closure_7;
   if (undefined !== guild_connections) {
     const obj5 = { style: tmp9.verifiedContainer, roleId: role.id, guildId, roleColor: color, size: 14, displayRoleIcon: false };
-    const tmp16 = combined(7709);
+    const tmp16 = combined(7714);
     if (guildId == null) {
       guildId = closure_4;
     }
@@ -115,11 +115,11 @@ export default function RolePill(role) {
   if (null != roleIconProps) {
     const obj9 = { style: tmp9.roleIcon, children: closure_6(tmp19, obj10) };
     obj10 = {};
-    tmp19 = combined(7711);
+    tmp19 = combined(7716);
     const merged = Object.assign(roleIconProps);
     tmp10Result2 = tmp10(tmp13, obj9);
   }
   items1[1] = tmp10Result2;
-  items1[2] = closure_6(role(5759).Text, { variant: "body-xs/semibold", color: "interactive-text-active", children: name });
+  items1[2] = closure_6(role(5762).Text, { variant: "body-xs/semibold", color: "interactive-text-active", children: name });
   return closure_6(PressableHighlight, obj3);
 };

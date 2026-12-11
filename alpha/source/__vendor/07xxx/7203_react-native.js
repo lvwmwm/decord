@@ -1,15 +1,11 @@
 // Module ID: 7203
 // Function ID: 7204
 // Name: react-native
-// Dependencies: [17, 6991]
+// Dependencies: [17]
 
 // Module 7203 (react-native)
 import react_native from "react-native" /* 17 */;
-import GESTURE_SOURCE from "GESTURE_SOURCE" /* 6991 */;
 
-let size;
 const StyleSheet = react_native.StyleSheet;
-const obj = { container: { padding: 10, cursor: "grab" }, indicator: size };
-size = { alignSelf: "center", width: 7.5 * GESTURE_SOURCE.WINDOW_WIDTH / 100, height: 4, borderRadius: 4, backgroundColor: "rgba(0, 0, 0, 0.75)" };
 
-export const styles = StyleSheet.create(obj);
+export const styles = StyleSheet.create({ container: { position: "absolute", top: 0, left: 0, right: 0, zIndex: 9999, pointerEvents: "box-none" } });

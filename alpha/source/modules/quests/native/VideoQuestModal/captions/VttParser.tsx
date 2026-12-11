@@ -1,10 +1,10 @@
-// Module ID: 17239
-// Function ID: 17240
+// Module ID: 17260
+// Function ID: 17261
 // Name: VttParser
 // Dependencies: [2]
 // Exports: parseVtt
 
-// Module 17239 (VttParser)
+// Module 17260 (VttParser)
 import size from "module_2" /* 2 */;
 
 let closure_0;

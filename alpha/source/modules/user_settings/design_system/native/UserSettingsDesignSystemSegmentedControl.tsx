@@ -1,18 +1,18 @@
-// Module ID: 17941
-// Function ID: 17942
+// Module ID: 17962
+// Function ID: 17963
 // Name: UserSettingsDesignSystemSegmentedControl
-// Dependencies: [32, 19, 17, 21, 5238, 575, 5759, 8861, 9270, 5758, 9271, 13616, 5773, 5247, 2]
+// Dependencies: [32, 19, 17, 21, 5242, 575, 5762, 8872, 9281, 5761, 9282, 13633, 5776, 5251, 2]
 // Exports: default
 
-// Module 17941 (UserSettingsDesignSystemSegmentedControl)
+// Module 17962 (UserSettingsDesignSystemSegmentedControl)
 import nativeDefault from "native" /* 575 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5247 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8861 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5251 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 8872 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -74,15 +74,15 @@ export default function UserSettingsDesignSystemSegmentedControl() {
     }
     return items;
   }, items);
-  let obj = first(9270);
+  let obj = first(9281);
   const segmentedControlState = obj.useSegmentedControlState({ items: memo, pageWidth: num, defaultIndex: 1 });
   let obj2 = { children: closure_8(closure_5, obj3) };
   obj3 = { style: tmp5.container, ref, onLayout, children: closure_7(Stack, obj4) };
   obj4 = { spacing: 24, children: items1 };
-  Stack = first(5758).Stack;
-  items1 = [closure_8(first(9271).SegmentedControl, { state: segmentedControlState }), closure_8(first(13616).SegmentedControlPages, { state: segmentedControlState }), ];
+  Stack = first(5761).Stack;
+  items1 = [closure_8(first(9282).SegmentedControl, { state: segmentedControlState }), closure_8(first(13633).SegmentedControlPages, { state: segmentedControlState }), ];
   const obj5 = { spacing: 8, direction: "horizontal", children: items2 };
-  const Stack2 = first(5758).Stack;
+  const Stack2 = first(5761).Stack;
   items2 = [, ];
   const obj6 = {
     text: "Add Tab",
@@ -96,7 +96,7 @@ export default function UserSettingsDesignSystemSegmentedControl() {
       AccessibilityAnnouncer.announce("Tab added, " + sum + " tabs", "polite");
     }
   };
-  items2[0] = closure_8(first(5773).Button, obj6);
+  items2[0] = closure_8(first(5776).Button, obj6);
   const obj7 = {
     text: "Remove Tab",
     variant: "destructive",
@@ -109,7 +109,7 @@ export default function UserSettingsDesignSystemSegmentedControl() {
       AccessibilityAnnouncer.announce("Tab removed, " + diff + " tabs", "polite");
     }
   };
-  items2[1] = closure_8(first(5773).Button, obj7);
+  items2[1] = closure_8(first(5776).Button, obj7);
   items1[2] = closure_7(Stack2, obj5);
   return closure_8(closure_6, obj2);
 };

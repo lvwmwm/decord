@@ -1,12 +1,12 @@
-// Module ID: 11769
-// Function ID: 11770
+// Module ID: 11781
+// Function ID: 11782
 // Name: useIsPinotChannelLabelVisible
-// Dependencies: [11770, 9215, 2]
+// Dependencies: [11782, 9226, 2]
 // Exports: useIsPinotChannelLabelVisible
 
-// Module 11769 (useIsPinotChannelLabelVisible)
-import PinotExperiment from "PinotExperiment" /* 9215 */;
-import useIsChannelPinotPromotable from "useIsChannelPinotPromotable" /* 11770 */;
+// Module 11781 (useIsPinotChannelLabelVisible)
+import PinotExperiment from "PinotExperiment" /* 9226 */;
+import useIsChannelPinotPromotable from "useIsChannelPinotPromotable" /* 11782 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/pinot/useIsPinotChannelLabelVisible.tsx");

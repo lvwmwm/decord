@@ -1,12 +1,12 @@
-// Module ID: 10310
-// Function ID: 10311
+// Module ID: 10319
+// Function ID: 10320
 // Name: openPremiumPlanWhatYouLoseActionSheet
-// Dependencies: [5668, 10311, 2125, 2]
+// Dependencies: [5671, 10320, 2125, 2]
 // Exports: default
 
-// Module 10310 (openPremiumPlanWhatYouLoseActionSheet)
+// Module 10319 (openPremiumPlanWhatYouLoseActionSheet)
 import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/native/openPremiumPlanWhatYouLoseActionSheet.tsx");
@@ -15,5 +15,5 @@ export default function openPremiumPlanWhatYouLoseActionSheet(arg0) {
   const obj = ActionSheetActionCreatorsDefault;
   obj.hideActionSheet();
   const obj2 = ActionSheetActionCreatorsDefault;
-  obj2.openLazy(asyncRequire(10311, dependencyMap.paths), "PremiumPlanWhatYouLoseActionSheet", arg0);
+  obj2.openLazy(asyncRequire(10320, dependencyMap.paths), "PremiumPlanWhatYouLoseActionSheet", arg0);
 };

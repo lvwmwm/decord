@@ -1,17 +1,17 @@
-// Module ID: 7728
-// Function ID: 7729
+// Module ID: 7733
+// Function ID: 7734
 // Name: safeTransitionTo
-// Dependencies: [5, 5109, 1071, 5803, 7729, 1099, 7730, 5667, 1113, 11038, 3083, 13756, 6018, 2]
+// Dependencies: [5, 5113, 1071, 5806, 7734, 1099, 7735, 5670, 1113, 11049, 3085, 13773, 6021, 2]
 // Exports: default
 
-// Module 7728 (safeTransitionTo)
+// Module 7733 (safeTransitionTo)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1099 */;
-import LinkUtils from "LinkUtils" /* 5803 */;
-import DiceRollActionCreators from "DiceRollActionCreators" /* 7729 */;
-import isAccessibleChannelOrThreadPathDefault from "isAccessibleChannelOrThreadPath" /* 7730 */;
+import LinkUtils from "LinkUtils" /* 5806 */;
+import DiceRollActionCreators from "DiceRollActionCreators" /* 7734 */;
+import isAccessibleChannelOrThreadPathDefault from "isAccessibleChannelOrThreadPath" /* 7735 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 5109 */;
+import GuildStore from "GuildStore" /* 5113 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6;
@@ -40,7 +40,7 @@ let obj = function _safeTransitionTo() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -139,7 +139,7 @@ let obj = function _safeTransitionTo() {
             obj2.transitionTo(closure_0, closure_1);
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
         if (null != c2) {
           if (null != c2.guildId) {
@@ -166,7 +166,7 @@ let obj = function _safeTransitionTo() {
         const maybePerformRoleSubscriptionUpsellRedirect = closure_132_1(closure_132_2[11]).maybePerformRoleSubscriptionUpsellRedirect;
         const tmp68 = closure_132_1(closure_132_2[11]);
         if (c2 == null) {
-          closure_2 = { guildId: "useCallback" };
+          closure_2 = { guildId: "fileFinishedImporting" };
         }
         c5 = 2;
         c6 = 1;

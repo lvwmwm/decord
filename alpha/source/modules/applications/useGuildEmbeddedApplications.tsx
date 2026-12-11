@@ -1,13 +1,13 @@
-// Module ID: 9199
-// Function ID: 9200
+// Module ID: 9210
+// Function ID: 9211
 // Name: useGuildEmbeddedApplications
-// Dependencies: [5, 19, 2171, 1071, 504, 1088, 1257, 7662, 2]
+// Dependencies: [5, 19, 2171, 1071, 504, 1088, 1257, 7667, 2]
 // Exports: useGuildEmbeddedApplications
 
-// Module 9199 (useGuildEmbeddedApplications)
+// Module 9210 (useGuildEmbeddedApplications)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7662 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7667 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
@@ -61,7 +61,7 @@ let closure_3 = _asyncToGenerator(async (arg0, value, arg2) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -90,7 +90,7 @@ let closure_3 = _asyncToGenerator(async (arg0, value, arg2) => {
         return obj;
       }
       c3 = 3;
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     } catch (tmp10) {
       c3 = 3;
       throw tmp10;

@@ -1,14 +1,14 @@
-// Module ID: 20991
-// Function ID: 20992
+// Module ID: 21022
+// Function ID: 21023
 // Name: EnterEmailScreen
-// Dependencies: [32, 19, 21, 1506, 20992, 1113, 3245, 20984, 5758, 6964, 2]
+// Dependencies: [32, 19, 21, 1506, 21023, 1113, 3247, 21015, 5761, 6969, 2]
 // Exports: default
 
-// Module 20991 (EnterEmailScreen)
+// Module 21022 (EnterEmailScreen)
 import Fragment from "Fragment" /* 21 */;
-import _modDef3245 from "module_3245" /* 3245 */;
-import types from "types" /* 20984 */;
-import SafetyFlowTaskScreenDefault from "SafetyFlowTaskScreen" /* 20992 */;
+import _modDef3247 from "module_3247" /* 3247 */;
+import types from "types" /* 21015 */;
+import SafetyFlowTaskScreenDefault from "SafetyFlowTaskScreen" /* 21023 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -31,7 +31,7 @@ export default function EnterEmailScreen() {
   const intl = require("intl").intl;
   const intl2 = require("intl").intl;
   const Stack = require("Stack/Stack").Stack;
-  return <tmp4 title={intl.string(_modDef3245.bFbsV6)} action={intl2.string(_modDef3245.RRBNpv)} onAction={function onAction() {
+  return <tmp4 title={intl.string(_modDef3247.bFbsV6)} action={intl2.string(_modDef3247.RRBNpv)} onAction={function onAction() {
     closure_0.push(types.SafetyFlowScreens.VERIFY_EMAIL);
   }}>{null}</tmp4>;
 };

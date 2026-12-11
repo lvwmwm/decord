@@ -1,12 +1,12 @@
-// Module ID: 15376
-// Function ID: 15377
+// Module ID: 15391
+// Function ID: 15392
 // Name: GuildBadgeSmoke
-// Dependencies: [19, 21, 15359, 8098, 2]
+// Dependencies: [19, 21, 15374, 8103, 2]
 // Exports: GuildBadgeSmoke
 
-// Module 15376 (GuildBadgeSmoke)
-import inlineStyles from "inlineStyles" /* 8098 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15359 */;
+// Module 15391 (GuildBadgeSmoke)
+import inlineStyles from "inlineStyles" /* 8103 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15374 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

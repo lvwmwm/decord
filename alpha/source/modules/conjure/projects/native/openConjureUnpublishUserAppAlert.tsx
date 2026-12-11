@@ -1,11 +1,11 @@
-// Module ID: 19061
-// Function ID: 19062
+// Module ID: 19088
+// Function ID: 19089
 // Name: openConjureUnpublishUserAppAlert
-// Dependencies: [5, 32, 19, 2171, 21, 504, 10840, 1113, 4379, 5950, 5685, 5759, 5681, 2]
+// Dependencies: [5, 32, 19, 2171, 21, 504, 10851, 1113, 4381, 5953, 5688, 5762, 5684, 2]
 // Exports: default
 
-// Module 19061 (openConjureUnpublishUserAppAlert)
-import useAlertStore from "useAlertStore" /* 5681 */;
+// Module 19088 (openConjureUnpublishUserAppAlert)
+import useAlertStore from "useAlertStore" /* 5684 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -50,7 +50,7 @@ function ConjureUnpublishUserAppAlert(project) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -88,7 +88,7 @@ function ConjureUnpublishUserAppAlert(project) {
             obj7 = { app: closure_129_2 };
             open("CONJURE_USER_APP_UNPUBLISHED", obj);
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           } else {
             const intl = tmp(c2[7]).intl;
             tmp = intl.string(tmp4(c2[8])["rE/0SD"]);
@@ -127,7 +127,7 @@ function ConjureUnpublishUserAppAlert(project) {
     }
     return name;
   }, items1);
-  let obj2 = { title: intl.formatToPlainString(require("module_4379").m8KWic, { app: stateFromStores }), content: string(wve4kB), extraContent: tmp6Result, actions: closure_9(closure_8, obj4) };
+  let obj2 = { title: intl.formatToPlainString(require("module_4381").m8KWic, { app: stateFromStores }), content: string(wve4kB), extraContent: tmp6Result, actions: closure_9(closure_8, obj4) };
   const AlertModal = project(stateFromStores[10]).AlertModal;
   intl = project(stateFromStores[7]).intl;
   let intl2 = project(stateFromStores[7]).intl;

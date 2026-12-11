@@ -1,19 +1,19 @@
-// Module ID: 15539
-// Function ID: 15540
+// Module ID: 15556
+// Function ID: 15557
 // Name: InputGuest
-// Dependencies: [5, 1071, 15536, 3, 15534, 1258, 572, 2]
+// Dependencies: [5, 1071, 15553, 3, 15551, 1258, 572, 2]
 
-// Module 15539 (InputGuest)
+// Module 15556 (InputGuest)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import InputEvent from "InputEvent" /* 15534 */;
-import PtcAnalytics from "PtcAnalytics" /* 15536 */;
+import InputEvent from "InputEvent" /* 15551 */;
+import PtcAnalytics from "PtcAnalytics" /* 15553 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
-let c1, closure_2, constants;
+let c1, closure_2, constants, logger;
 
 const AnalyticEvents = Constants.AnalyticEvents;
 const hasOwnProperty = { Escape: 27, Digit0: 48, Digit1: 49, Digit2: 50, Digit3: 51, Digit4: 52, Digit5: 53, Digit6: 54, Digit7: 55, Digit8: 56, Digit9: 57, Minus: 189, Equal: 187, Backspace: 8, Tab: 9, KeyA: 65, KeyB: 66, KeyC: 67, KeyD: 68, KeyE: 69, KeyF: 70, KeyG: 71, KeyH: 72, KeyI: 73, KeyJ: 74, KeyK: 75, KeyL: 76, KeyM: 77, KeyN: 78, KeyO: 79, KeyP: 80, KeyQ: 81, KeyR: 82, KeyS: 83, KeyT: 84, KeyU: 85, KeyV: 86, KeyW: 87, KeyX: 88, KeyY: 89, KeyZ: 90, BracketLeft: 219, BracketRight: 221, Enter: 13, ControlLeft: 162, ControlRight: 163, Semicolon: 186, Quote: 222, Backquote: 192, ShiftLeft: 160, ShiftRight: 161, Backslash: 220, Comma: 188, Period: 190, Slash: 191, AltLeft: 164, AltRight: 165, Space: 32, CapsLock: 20, F1: 112, F2: 113, F3: 114, F4: 115, F5: 116, F6: 117, F7: 118, F8: 119, F9: 120, F10: 121, F11: 122, F12: 123, ArrowUp: 38, ArrowDown: 40, ArrowLeft: 37, ArrowRight: 39 };
@@ -118,7 +118,7 @@ class InputGuest {
       const connection = self.connection;
       connection.sendKey(self.sessionId, tmp3[preventDefault.code], "keydown" === preventDefault.type);
     } else {
-      const logger = self.logger;
+      logger = self.logger;
       const _HermesInternal = HermesInternal;
       logger.log("Unhandled key code " + preventDefault.code);
     }
@@ -160,7 +160,7 @@ class InputGuest {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c3;
@@ -239,7 +239,7 @@ class InputGuest {
               closure_128_0.isMouseCaptured = true;
             }
             constants = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp30) {
           closure_2 = tmp30;
@@ -332,7 +332,7 @@ class InputGuest {
       if ("standard" === gamepad.gamepad.mapping) {
         self._plugGamepad(gamepad.gamepad);
       } else {
-        const logger = self.logger;
+        logger = self.logger;
         const _HermesInternal = HermesInternal;
         logger.log("Ignoring gamepad " + gamepad.gamepad.id + " with unsupported mapping");
       }
@@ -346,7 +346,7 @@ class InputGuest {
     }
   }
   _plugGamepad(gamepad) {
-    const logger = this.logger;
+    logger = this.logger;
     logger.log("Forwarding gamepad " + gamepad.id);
     this.gamepadIndex = gamepad.index;
     this.lastGamepadTimestamp = -1;
@@ -533,7 +533,7 @@ class InputGuest {
     }
     self.isShutdown = true;
     self._releaseGamepad();
-    const logger = self.logger;
+    logger = self.logger;
     logger.log("Sending drop to " + self._host);
     const connection = self.connection;
     connection.sendDrop(self.sessionId);

@@ -1,14 +1,14 @@
-// Module ID: 9877
-// Function ID: 9878
+// Module ID: 9888
+// Function ID: 9889
 // Name: openAppStoreOverlayMediaModal
-// Dependencies: [32, 5, 5669, 1071, 1500, 8899, 2125, 8900, 8901, 9878, 1113, 5668, 5806, 9879, 2]
+// Dependencies: [32, 5, 5672, 1071, 1500, 8910, 2125, 8911, 8912, 9889, 1113, 5671, 5809, 9890, 2]
 // Exports: openAppStoreOverlayMediaModal
 
-// Module 9877 (openAppStoreOverlayMediaModal)
+// Module 9888 (openAppStoreOverlayMediaModal)
 import Constants from "Constants" /* 1071 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ActionSheetStore from "ActionSheetStore" /* 5669 */;
+import ActionSheetStore from "ActionSheetStore" /* 5672 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj = function _openAppStoreOverlayMediaModal() {
@@ -58,7 +58,7 @@ let obj = function _openAppStoreOverlayMediaModal() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -97,7 +97,7 @@ let obj = function _openAppStoreOverlayMediaModal() {
             let initVideoStateStore;
             c3 = 1;
             c4 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else if (1 === tmp4) {
           if (arg0 === 1) {
@@ -167,7 +167,7 @@ let obj = function _openAppStoreOverlayMediaModal() {
             closure_1_12();
           });
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp7) {
         c4 = 3;

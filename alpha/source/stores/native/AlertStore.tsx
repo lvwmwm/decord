@@ -1,9 +1,9 @@
-// Module ID: 11916
-// Function ID: 11917
+// Module ID: 11929
+// Function ID: 11930
 // Name: AlertStore
 // Dependencies: [504, 572, 2]
 
-// Module 11916 (AlertStore)
+// Module 11929 (AlertStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

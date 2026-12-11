@@ -1,24 +1,24 @@
-// Module ID: 17465
-// Function ID: 17466
+// Module ID: 17486
+// Function ID: 17487
 // Name: DisplayNameStylesEffectPickerSheet
-// Dependencies: [32, 19, 17, 1398, 21, 5238, 575, 8710, 17460, 5670, 5668, 7647, 17463, 1113, 3373, 5773, 5758, 10456, 10453, 10454, 2]
+// Dependencies: [32, 19, 17, 1398, 21, 5242, 575, 8721, 17481, 5673, 5671, 7652, 17484, 1113, 3375, 5776, 5761, 10465, 10462, 10463, 2]
 // Exports: default
 
-// Module 17465 (DisplayNameStylesEffectPickerSheet)
+// Module 17486 (DisplayNameStylesEffectPickerSheet)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1398 */;
-import _modDef3373 from "module_3373" /* 3373 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
-import HapticUtils from "HapticUtils" /* 5670 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10453 */;
-import types from "types" /* 10454 */;
-import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 10456 */;
+import _modDef3375 from "module_3375" /* 3375 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import HapticUtils from "HapticUtils" /* 5673 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10462 */;
+import types from "types" /* 10463 */;
+import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 10465 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -47,7 +47,7 @@ function EffectTile(arg0) {
   const string = intl.string;
   let OpWJ3f = useDisplayNameStylesEffectConfigs.DISPLAY_NAME_STYLES_EFFECT_NAMES[effectId];
   if (OpWJ3f == null) {
-    OpWJ3f = _modDef3373.OpWJ3f;
+    OpWJ3f = _modDef3375.OpWJ3f;
   }
   const stringResult = string(OpWJ3f);
   const items = [tmp.effectCard, ];
@@ -113,9 +113,9 @@ export default function DisplayNameStylesEffectPickerSheet(userId) {
   let closure_7;
   let tmp = closure_10();
   let tmp3 = dependencyMap;
-  let obj = userId(8710);
+  let obj = userId(8721);
   const bottomSheetRef = obj.useBottomSheetRef().bottomSheetRef;
-  let obj2 = userId(17460);
+  let obj2 = userId(17481);
   const displayNameStylesNewEffects = obj2.useDisplayNameStylesNewEffects(closure_7);
   ({ dotEffectIds: c2, dismissEffectDot: c3 } = displayNameStylesNewEffects);
   [first, closure_5] = first.useState(selectedEffectId);
@@ -128,12 +128,12 @@ export default function DisplayNameStylesEffectPickerSheet(userId) {
   let tmp9 = null;
   if (null != userId) {
     const obj3 = { ref: bottomSheetRef, header: closure_8(tmp12, obj4), children: closure_8(closure_5, obj6) };
-    const BottomSheet = tmp2(7647).BottomSheet;
-    obj4 = { title: intl.string(onSelectEffect(3373).RVtMxT), trailing: closure_8(Button, obj5) };
-    tmp12 = onSelectEffect(17463);
+    const BottomSheet = tmp2(7652).BottomSheet;
+    obj4 = { title: intl.string(onSelectEffect(3375).RVtMxT), trailing: closure_8(Button, obj5) };
+    tmp12 = onSelectEffect(17484);
     intl = tmp2(1113).intl;
     obj5 = { text: intl2.string(userId(1113).t.XqMe3N), onPress: tmp8, variant: "primary", size: "sm" };
-    Button = tmp2(5773).Button;
+    Button = tmp2(5776).Button;
     intl2 = tmp2(1113).intl;
     obj6 = { style: tmp.container, children: closure_8(closure_5, obj7) };
     obj7 = { style: tmp.contentContainer, children: closure_8(Stack, obj8) };
@@ -159,7 +159,7 @@ export default function DisplayNameStylesEffectPickerSheet(userId) {
           return closure_1_8(EffectTile, obj, effectId);
         })
     };
-    Stack = tmp2(5758).Stack;
+    Stack = tmp2(5761).Stack;
     tmp9 = closure_8(BottomSheet, obj3);
   }
   return tmp9;

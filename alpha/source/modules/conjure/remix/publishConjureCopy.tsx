@@ -1,18 +1,18 @@
-// Module ID: 10825
-// Function ID: 10826
+// Module ID: 10836
+// Function ID: 10837
 // Name: publishConjureCopy
-// Dependencies: [5, 5421, 1071, 10826, 7808, 7810, 10813, 10828, 10830, 10846, 1113, 4379, 572, 10840, 1099, 8996, 10824, 10857, 2]
+// Dependencies: [5, 5425, 1071, 10837, 7813, 7815, 10822, 10839, 10841, 10857, 1113, 4381, 572, 10851, 1099, 9007, 10833, 10868, 2]
 // Exports: openConjureCopy, publishConjureCopy
 
-// Module 10825 (publishConjureCopy)
+// Module 10836 (publishConjureCopy)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1099 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7808 */;
-import transitionToGuild from "transitionToGuild" /* 8996 */;
-import useConjureCopyWidgetSetup from "useConjureCopyWidgetSetup" /* 10824 */;
-import conjurePreviewModes from "conjurePreviewModes" /* 10826 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7813 */;
+import transitionToGuild from "transitionToGuild" /* 9007 */;
+import useConjureCopyWidgetSetup from "useConjureCopyWidgetSetup" /* 10833 */;
+import conjurePreviewModes from "conjurePreviewModes" /* 10837 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5421 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
 import size from "module_2" /* 2 */;
 
 let c5, closure_5, closure_7, message2;
@@ -69,7 +69,7 @@ let obj = function _allowConjureRemixPermissions() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c4;
@@ -175,7 +175,7 @@ obj = function _publishConjureCopy() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -378,7 +378,7 @@ export function openConjureCopy(projectId, guildId, appChannelId, openOwnProfile
     const obj2 = useConjureCopyWidgetSetup;
     const tmp2 = require;
     if (obj2.hasProfileWidget(ConjureProjectStore.getProject(projectId))) {
-      const tmp2Result = tmp2(10857);
+      const tmp2Result = tmp2(10868);
       const conjureServerProfileWidgets = tmp2Result.fetchConjureServerProfileWidgets();
       openOwnProfileWidgets(guildId);
     }

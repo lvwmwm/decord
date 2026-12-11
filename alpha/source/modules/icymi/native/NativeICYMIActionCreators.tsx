@@ -1,9 +1,9 @@
-// Module ID: 18871
-// Function ID: 18872
+// Module ID: 18897
+// Function ID: 18898
 // Name: NativeICYMIActionCreators
-// Dependencies: [5, 1071, 8988, 1287, 572, 5950, 1113, 2]
+// Dependencies: [5, 1071, 8999, 1287, 572, 5953, 1113, 2]
 
-// Module 18871 (NativeICYMIActionCreators)
+// Module 18897 (NativeICYMIActionCreators)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -33,7 +33,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c3;
@@ -93,7 +93,7 @@ let obj = {
             c3 = 0;
           }
           constants = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp21) {
           guild_score = tmp21;
           if (0 === c3) {

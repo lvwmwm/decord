@@ -45,7 +45,7 @@ measureJest.__workletHash = 4237073728719;
 measureJest.__initData = tmp2;
 if (_mod1672.IS_JEST) {
   measureJest = function measureJest() {
-    const logger = _mod1672.logger;
+    logger = _mod1672.logger;
     logger.warn("measure() cannot be used with Jest.");
     return null;
   };

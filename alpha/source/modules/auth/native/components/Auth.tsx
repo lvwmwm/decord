@@ -1,30 +1,30 @@
-// Module ID: 18164
-// Function ID: 18165
+// Module ID: 18185
+// Function ID: 18186
 // Name: Auth
-// Dependencies: [32, 19, 17, 13389, 1071, 21, 18165, 18166, 6879, 18174, 7366, 7326, 5238, 575, 18217, 7319, 18171, 1648, 6691, 18218, 6688, 7342, 7363, 1361, 1113, 18219, 9742, 18228, 2]
+// Dependencies: [32, 19, 17, 13406, 1071, 21, 18186, 18187, 6884, 18195, 7371, 7331, 5242, 575, 18238, 7324, 18192, 1648, 6696, 18239, 6693, 7347, 7368, 1361, 1113, 18240, 9753, 18249, 2]
 
-// Module 18164 (Auth)
+// Module 18185 (Auth)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1648 */;
-import BackgroundImageDefault from "BackgroundImage" /* 6691 */;
-import useWideAuthViewDefault from "useWideAuthView" /* 7319 */;
-import MFAUtils from "MFAUtils" /* 7326 */;
-import _mod7366 from "module_7366" /* 7366 */;
-import RegistrationHandoff from "RegistrationHandoff" /* 18165 */;
-import useShouldShowChooseAccountDefault from "useShouldShowChooseAccount" /* 18171 */;
-import RegistrationUtils from "RegistrationUtils" /* 18174 */;
-import useIsHCaptchaModalOpenTracking from "useIsHCaptchaModalOpenTracking" /* 18217 */;
-import AssetRegistry from "AssetRegistry" /* 18218 */;
-import AuthManagerDefault from "AuthManager" /* 18219 */;
-import useOrientationLockDefault from "useOrientationLock" /* 18228 */;
+import BackgroundImageDefault from "BackgroundImage" /* 6696 */;
+import useWideAuthViewDefault from "useWideAuthView" /* 7324 */;
+import MFAUtils from "MFAUtils" /* 7331 */;
+import _mod7371 from "module_7371" /* 7371 */;
+import RegistrationHandoff from "RegistrationHandoff" /* 18186 */;
+import useShouldShowChooseAccountDefault from "useShouldShowChooseAccount" /* 18192 */;
+import RegistrationUtils from "RegistrationUtils" /* 18195 */;
+import useIsHCaptchaModalOpenTracking from "useIsHCaptchaModalOpenTracking" /* 18238 */;
+import AssetRegistry from "AssetRegistry" /* 18239 */;
+import AuthManagerDefault from "AuthManager" /* 18240 */;
+import useOrientationLockDefault from "useOrientationLock" /* 18249 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import MultiAccountStore from "MultiAccountStore" /* 13389 */;
+import MultiAccountStore from "MultiAccountStore" /* 13406 */;
 import Fragment from "Fragment" /* 21 */;
-import RegistrationStepsUtils_mod from "RegistrationStepsUtils" /* 18166 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import RegistrationStepsUtils_mod from "RegistrationStepsUtils" /* 18187 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 let importDefault, set;
@@ -41,8 +41,8 @@ let tmp;
 let unpackModuleId;
 const intl2 = tmp(1113);
 const utils_PlatformUtils = tmp(1361);
-const react2 = tmp(7342);
-const Navigator3 = tmp(7363);
+const react2 = tmp(7347);
+const Navigator3 = tmp(7368);
 function getInitialAuthRouteStack() {
   let items1;
   obj = RegistrationHandoff;
@@ -112,7 +112,7 @@ function NavigatorWithCaptchaHook() {
     if (tmp9 === AuthStates.WELCOME) {
       tmp19Result = null;
       if (tmp7) {
-        tmp19Result = tmp19(tmp4(6688), {});
+        tmp19Result = tmp19(tmp4(6693), {});
       }
     }
   }
@@ -219,8 +219,8 @@ const screens = fromEntries(RegistrationStepsUtils.map((item) => {
   let tmp8 = null;
   set = new Set(items1);
   if (set.has(tmp)) {
-    tmp8 = { cardStyleInterpolator: _mod7366.CardStyleInterpolators.forFadeFromCenter };
-    const obj4 = { cardStyleInterpolator: _mod7366.CardStyleInterpolators.forFadeFromCenter };
+    tmp8 = { cardStyleInterpolator: _mod7371.CardStyleInterpolators.forFadeFromCenter };
+    const obj4 = { cardStyleInterpolator: _mod7371.CardStyleInterpolators.forFadeFromCenter };
   }
   const merged3 = Object.assign(tmp8);
   items[1] = obj;

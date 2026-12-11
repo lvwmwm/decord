@@ -1,27 +1,27 @@
-// Module ID: 6069
-// Function ID: 6070
+// Module ID: 6072
+// Function ID: 6073
 // Name: SessionHeartbeatScheduler
-// Dependencies: [5, 5813, 502, 6070, 5447, 1071, 1088, 3, 9828, 15252, 15253, 1244, 8290, 15254, 1258, 15255, 510, 9728, 1356, 572, 504, 1271, 2]
+// Dependencies: [5, 5816, 502, 6073, 5451, 1071, 1088, 3, 9839, 15267, 15268, 1244, 8295, 15269, 1258, 15270, 510, 9739, 1356, 572, 504, 1271, 2]
 // Exports: getActiveSessionUnsafe, initSessionHeartbeatScheduler
 
-// Module 6069 (SessionHeartbeatScheduler)
+// Module 6072 (SessionHeartbeatScheduler)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import Clickstream from "Clickstream" /* 8290 */;
-import SessionUtils from "SessionUtils" /* 9728 */;
-import MonotonicClock from "MonotonicClock" /* 15253 */;
-import SkippedClientHeartbeatUtil from "SkippedClientHeartbeatUtil" /* 15255 */;
+import Clickstream from "Clickstream" /* 8295 */;
+import SessionUtils from "SessionUtils" /* 9739 */;
+import MonotonicClock from "MonotonicClock" /* 15268 */;
+import SkippedClientHeartbeatUtil from "SkippedClientHeartbeatUtil" /* 15270 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5813 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import IdleStore from "IdleStore" /* 6070 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5447 */;
+import IdleStore from "IdleStore" /* 6073 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
 import Constants from "Constants" /* 1071 */;
-import react_native from "react-native" /* 9828 */;
-import SessionRouteUtils from "SessionRouteUtils" /* 15252 */;
+import react_native from "react-native" /* 9839 */;
+import SessionRouteUtils from "SessionRouteUtils" /* 15267 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -49,7 +49,7 @@ let obj = function _trackHeartbeat() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -120,7 +120,7 @@ let obj = function _trackHeartbeat() {
             obj.captureException(Error("Null session when tracking session heartbeat. Waited " + closure_2 - closure_0 + "ms"));
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp49) {
         c4 = 3;
@@ -145,7 +145,7 @@ function isActive() {
   return items.length > 0;
 }
 function scheduleHeartbeatTracking() {
-  const f127302 = () => {
+  const f127492 = () => {
     trackHeartbeat();
     obj = {
       type: "interval",
@@ -181,8 +181,8 @@ function scheduleHeartbeatTracking() {
       SentryUtilsDefault;
       addBreadcrumb(obj3);
       const _setTimeout = setTimeout;
-      user = { type: "timeout", id: setTimeout(f127302, num) };
-      const obj4 = { type: "timeout", id: setTimeout(f127302, num) };
+      user = { type: "timeout", id: setTimeout(f127492, num) };
+      const obj4 = { type: "timeout", id: setTimeout(f127492, num) };
     }
   } else {
     let flag = false;
@@ -236,7 +236,7 @@ function validateClientSession(version) {
     const tmp2 = require;
     if (version.version !== SessionUtils.CLIENT_SESSION_STORAGE_VERSION) {
       const _HermesInternal = HermesInternal;
-      logger.warn("Throwing away client session with invalid version: " + version.version + ", expected " + tmp2(9728).CLIENT_SESSION_STORAGE_VERSION);
+      logger.warn("Throwing away client session with invalid version: " + version.version + ", expected " + tmp2(9739).CLIENT_SESSION_STORAGE_VERSION);
       tmp4 = null;
     }
     tmp = tmp4;
@@ -260,7 +260,7 @@ obj = function _forceDispatchSessionIdUpdate() {
         obj = { value, done: true };
         return obj;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -299,7 +299,7 @@ obj = function _forceDispatchSessionIdUpdate() {
             }
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp15) {
         c3 = 3;
@@ -335,7 +335,7 @@ function handleAuthenticationChange() {
       const obj2 = { category: user, message: "Stopping Analytics Heartbeat" };
       obj = SentryUtilsDefault;
       obj.addBreadcrumb(obj2);
-      const tmp15Result = tmp15(8290);
+      const tmp15Result = tmp15(8295);
       tmp15Result.drainClickstream();
     }
     c19 = 0;
@@ -411,7 +411,7 @@ obj = function _getSession() {
     if (closure_0 === undefined) {
       flag = true;
     }
-    await "formatToPlainString";
+    await "format";
     if (1 === tmp4) {
       if (arg0 === 1) {
         let c7 = 3;

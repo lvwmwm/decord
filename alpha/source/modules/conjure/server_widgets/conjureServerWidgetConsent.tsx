@@ -1,19 +1,23 @@
-// Module ID: 15860
-// Function ID: 15861
+// Module ID: 15875
+// Function ID: 15876
 // Name: conjureServerWidgetConsent
-// Dependencies: [5, 14957, 10858, 15861, 7846, 14962, 14965, 1113, 4379, 14964, 1244, 15074, 5875, 7886, 1382, 2]
-// Exports: getConjureServerWidgetConsentRequest, isTurningOnConjureServerWidget
+// Dependencies: [5, 7847, 14974, 1389, 10869, 15876, 7851, 14979, 14982, 1113, 14981, 4381, 1244, 15089, 5878, 7891, 1382, 2]
+// Exports: addOwnConjureWidgetToProfile, getConjureServerWidgetConsentRequest, isLoadedProfile, isTurningOnConjureServerWidget
 
-// Module 15860 (conjureServerWidgetConsent)
+// Module 15875 (conjureServerWidgetConsent)
+import intl2 from "intl" /* 1113 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
-import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14965 */;
+import UserWidgetLimits from "UserWidgetLimits" /* 14981 */;
+import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 14982 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import WidgetStore from "WidgetStore" /* 14957 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 10858 */;
+import UserProfileStore from "UserProfileStore" /* 7847 */;
+import WidgetStore from "WidgetStore" /* 14974 */;
+import UserStore from "UserStore" /* 1389 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 10869 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, c8, c9, closure_6, project_id;
+let _require, c8, c9, closure_6, currentUser, project_id;
 
 let obj = function _exchangeConsentCode() {
   obj = _asyncToGenerator(async (project_id, code) => {
@@ -30,7 +34,7 @@ let obj = function _exchangeConsentCode() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -67,7 +71,7 @@ let obj = function _exchangeConsentCode() {
             project_id = value;
             if (project_id.ok) {
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             } else {
               const _Error = Error;
               const _HermesInternal = HermesInternal;
@@ -94,6 +98,19 @@ obj = function _addConjureWidgetToProfile() {
     let c3 = 0;
     let c2 = 0;
     return (async function(arg0, value) {
+      function isOwnProfileLoaded() {
+        currentUser = currentUser.getCurrentUser();
+        let id;
+        if (currentUser != null) {
+          id = currentUser.id;
+        }
+        let tmp3 = null != id;
+        if (tmp3) {
+          userProfile = userProfile.getUserProfile(id);
+          tmp3 = null != userProfile && null == userProfile.fetchError;
+        }
+        return tmp3;
+      }
       if (c2 === 2) {
         c2 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
@@ -103,12 +120,13 @@ obj = function _addConjureWidgetToProfile() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
           let flag;
           c2 = 2;
+          let tmp3 = c3;
           if (0 === c3) {
             if (arg0 === 1) {
               c2 = 3;
@@ -117,8 +135,8 @@ obj = function _addConjureWidgetToProfile() {
               c2 = 3;
               return { value, done: true };
             } else {
-              const self2 = this;
-              const self = this;
+              const self4 = this;
+              const self3 = this;
               const obj4 = { applicationId };
               const applicationWidget = new require("UserProfileApplicationWidgetTypes").ApplicationWidget(obj4);
               const obj11 = WidgetStore;
@@ -133,21 +151,21 @@ obj = function _addConjureWidgetToProfile() {
                   return uniqueKey === applicationWidget.getUniqueKey();
                 });
                 if (!addWidgetToPendingResult) {
-                  const tmp20Result = require("WidgetUtils");
-                  addWidgetToPendingResult = tmp20Result.addWidgetToPending(applicationWidget);
+                  const tmp23Result = require("WidgetUtils");
+                  addWidgetToPendingResult = tmp23Result.addWidgetToPending(applicationWidget);
                 }
                 c2 = 3;
                 return { value: addWidgetToPendingResult, done: true };
-              } else {
-                const tmp20Result3 = require("WidgetUtils");
-                const savedWidgets = tmp20Result3.getSavedWidgets();
+              } else if (isOwnProfileLoaded()) {
+                const tmp23Result3 = require("WidgetUtils");
+                const savedWidgets = tmp23Result3.getSavedWidgets();
                 const found = savedWidgets.filter((getUniqueKey) => {
                   const uniqueKey = getUniqueKey.getUniqueKey();
                   return uniqueKey !== applicationWidget.getUniqueKey();
                 });
-                const tmp20Result4 = require("WidgetUtils");
-                flag = !tmp20Result4.isWidgetLimitReached(found);
-                const isWidgetLimitReachedResult = tmp20Result4.isWidgetLimitReached(found);
+                const tmp23Result4 = require("WidgetUtils");
+                flag = !tmp23Result4.isWidgetLimitReached(found);
+                const isWidgetLimitReachedResult = tmp23Result4.isWidgetLimitReached(found);
                 if (flag) {
                   const items = [applicationWidget];
                   const savePendingWidgets = WidgetActionCreatorsDefault.savePendingWidgets;
@@ -158,6 +176,12 @@ obj = function _addConjureWidgetToProfile() {
                   const obj6 = { value: savePendingWidgets(items), done: false };
                   return obj6;
                 }
+              } else {
+                const _Error = Error;
+                const self = this;
+                const self2 = this;
+                const error = new Error("The profile has not loaded");
+                throw error;
               }
             }
           } else if (arg0 === 1) {
@@ -172,9 +196,96 @@ obj = function _addConjureWidgetToProfile() {
           }
           c2 = 3;
           return { value: flag, done: true };
-        } catch (tmp15) {
+        } catch (tmp18) {
           c2 = 3;
-          throw tmp15;
+          throw tmp18;
+        }
+      }
+    })();
+  });
+  return obj(...arguments);
+};
+function showWidgetLimitToast(fn) {
+  let PnKwcR;
+  let formatToPlainString;
+  let obj2;
+  obj = { text: formatToPlainString(PnKwcR, obj2), variant: "critical" };
+  const intl = intl2.intl;
+  formatToPlainString = intl.formatToPlainString;
+  obj2 = { maxWidgets: UserWidgetLimits.USER_WIDGETS_MAX_LENGTH };
+  PnKwcR = intl2.t.PnKwcR;
+  fn(obj);
+}
+obj = function _addOwnConjureWidgetToProfile() {
+  obj = _asyncToGenerator(async (arg0, value) => {
+    let closure_0 = arg0;
+    let c5 = 0;
+    let c6 = 0;
+    let c4 = 0;
+    return (async (arg0, value) => {
+      let intl;
+      if (c6 === 2) {
+        c6 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp3 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          return { value, done: true };
+        } else {
+          return { value: "IconComponent", done: "IconComponent" };
+        }
+      } else {
+        try {
+          c6 = 2;
+          if (0 === c5) {
+            if (arg0 === 1) {
+              c6 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c6 = 3;
+              return { value, done: true };
+            } else {
+              closure_3 = tmp;
+              closure_2 = tmp4;
+              closure_0 = value;
+              value = false;
+              c4 = 1;
+              c5 = 2;
+              c6 = 1;
+              const obj4 = { value: addConjureWidgetToProfile(closure_0), done: false };
+              return obj4;
+            }
+          } else if (1 === c5) {
+            c4 = 0;
+            const obj5 = { text: intl.string(closure_131_1(closure_131_2[11]).to9Sp4), variant: "critical" };
+            intl = closure_131_0(closure_131_2[9]).intl;
+            closure_0(obj5);
+            c6 = 3;
+            return { value: false, done: true };
+          } else if (arg0 === 1) {
+            c6 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 0;
+            c6 = 3;
+            return { value, done: true };
+          } else {
+            c4 = 0;
+            const tmp6 = value;
+            if (!tmp6) {
+              closure_131_12(closure_0);
+            }
+            c6 = 3;
+            return { value, done: true };
+          }
+        } catch (tmp22) {
+          if (0 === c4) {
+            c6 = 3;
+            throw tmp22;
+          } else {
+            c5 = 1;
+          }
         }
       }
     })();
@@ -183,15 +294,12 @@ obj = function _addConjureWidgetToProfile() {
 };
 obj = function _exchangeAndAdd() {
   obj = _asyncToGenerator(async (arg0, value, arg2, arg3) => {
-    let PnKwcR;
     let c3;
     let c4;
-    let formatToPlainString;
-    let intl2;
-    let obj14;
-    let obj5;
+    let intl;
+    let obj3;
     function exchangeConsentCode() {
-      return closure_1_6(...arguments);
+      return closure_1_8(...arguments);
     }
     let closure_0 = arg0;
     let closure_1 = value;
@@ -204,10 +312,10 @@ obj = function _exchangeAndAdd() {
       if (arg0 === 1) {
         throw value;
       } else if (arg0 === 2) {
-        const obj3 = { value, done: true };
-        return obj3;
+        const obj4 = { value, done: true };
+        return obj4;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c7;
@@ -220,8 +328,8 @@ obj = function _exchangeAndAdd() {
             throw value;
           } else if (arg0 === 2) {
             c9 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
+            const obj5 = { value, done: true };
+            return obj5;
           } else {
             let closure_4 = tmp4;
             c3 = undefined;
@@ -230,7 +338,7 @@ obj = function _exchangeAndAdd() {
             closure_5 = undefined;
             c8 = 1;
             c9 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else if (1 === c8) {
           if (arg0 === 1) {
@@ -250,8 +358,8 @@ obj = function _exchangeAndAdd() {
           }
         } else if (2 === c8) {
           c7 = 0;
-          const obj8 = { text: intl2.string(closure_133_1(closure_133_2[8]).to9Sp4), variant: "critical" };
-          intl2 = closure_133_0(closure_133_2[7]).intl;
+          const obj8 = { text: intl.string(closure_133_1(closure_133_2[11]).to9Sp4), variant: "critical" };
+          intl = closure_133_0(closure_133_2[9]).intl;
           c4(obj8);
           c9 = 3;
           const obj9 = { value: undefined, done: true };
@@ -268,7 +376,7 @@ obj = function _exchangeAndAdd() {
           } else {
             c8 = 4;
             c9 = 1;
-            const obj11 = { value: closure_133_8(closure_1), done: false };
+            const obj11 = { value: closure_133_10(closure_1), done: false };
             return obj11;
           }
         } else {
@@ -284,27 +392,22 @@ obj = function _exchangeAndAdd() {
             } else {
               closure_5 = value;
               c7 = 0;
-              const tmp55 = closure_5;
-              if (tmp55) {
+              const tmp50 = closure_5;
+              if (tmp50) {
                 c7 = 2;
                 if (c3 != null) {
                   c3();
                 }
                 c7 = 0;
               } else {
-                const obj13 = { text: formatToPlainString(PnKwcR, obj14), variant: "critical" };
-                const intl = closure_133_0(closure_133_2[7]).intl;
-                formatToPlainString = intl.formatToPlainString;
-                obj14 = { maxWidgets: closure_133_0(closure_133_2[9]).USER_WIDGETS_MAX_LENGTH };
-                PnKwcR = closure_133_0(closure_133_2[7]).t.PnKwcR;
-                c4(obj13);
+                closure_133_12(c4);
                 c9 = 3;
-                return { value: "JSON", done: null };
+                return { value: "IconComponent", done: "IconComponent" };
               }
             }
           } else if (5 === c8) {
             c7 = 0;
-            const obj2 = closure_133_1(closure_133_2[10]);
+            const obj2 = closure_133_1(closure_133_2[12]);
             obj2.captureException(closure_6);
           } else if (arg0 === 1) {
             c9 = 3;
@@ -316,16 +419,16 @@ obj = function _exchangeAndAdd() {
           }
           c8 = 6;
           c9 = 1;
-          const obj15 = { value: obj5.refreshApplicationWidget(closure_1), done: false };
-          obj5 = closure_133_0(closure_133_2[11]);
-          return obj15;
+          const obj13 = { value: obj3.refreshApplicationWidget(closure_1), done: false };
+          obj3 = closure_133_0(closure_133_2[13]);
+          return obj13;
         }
-      } catch (tmp47) {
-        closure_6 = tmp47;
+      } catch (tmp42) {
+        closure_6 = tmp42;
         if (0 === c7) {
           c9 = 3;
-          throw tmp47;
-        } else if (1 === tmp49) {
+          throw tmp42;
+        } else if (1 === tmp44) {
           c8 = 2;
         } else {
           c8 = 5;
@@ -338,7 +441,7 @@ obj = function _exchangeAndAdd() {
 obj = function _finishTurnOn() {
   obj = _asyncToGenerator(async (arg0, value, arg2, arg3) => {
     function exchangeAndAdd() {
-      return closure_1_10(...arguments);
+      return closure_1_14(...arguments);
     }
     let closure_0 = arg0;
     let closure_1 = value;
@@ -354,7 +457,7 @@ obj = function _finishTurnOn() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c7;
@@ -383,23 +486,23 @@ obj = function _finishTurnOn() {
           }
         } else if (1 === c8) {
           c7 = 0;
-          closure_133_7.delete(closure_0);
+          closure_133_9.delete(closure_0);
           throw closure_6;
         } else if (arg0 === 1) {
           c9 = 3;
           throw value;
         } else if (arg0 === 2) {
           c7 = 0;
-          closure_133_7.delete(closure_0);
+          closure_133_9.delete(closure_0);
           c9 = 3;
           obj = { value, done: true };
           return obj;
         } else {
           c7 = 0;
-          closure_133_7.delete(closure_0);
+          closure_133_9.delete(closure_0);
         }
         c9 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp28) {
         closure_6 = tmp28;
         if (0 === c7) {
@@ -416,11 +519,17 @@ obj = function _finishTurnOn() {
 const set = new Set();
 const result = size.fileFinishedImporting("modules/conjure/server_widgets/conjureServerWidgetConsent.tsx");
 
-export function isTurningOnConjureServerWidget(arg0) {
-  return set.has(arg0);
+export function isTurningOnConjureServerWidget(application_id) {
+  return set.has(application_id);
+}
+export function isLoadedProfile(userProfile) {
+  return null != userProfile && null == userProfile.fetchError;
 }
 export { addConjureWidgetToProfile };
-export function getConjureServerWidgetConsentRequest(clientId, arg1) {
+export function addOwnConjureWidgetToProfile() {
+  return obj(...arguments);
+}
+export function getConjureServerWidgetConsentRequest(clientId, arg1, arg2) {
   let id;
   let items;
   _require = clientId;
@@ -445,7 +554,7 @@ export function getConjureServerWidgetConsentRequest(clientId, arg1) {
       integrationType: require("ApplicationIntegrationType").ApplicationIntegrationType.GUILD_INSTALL,
       callback(location) {
           function finishTurnOn() {
-            return closure_1_11(...arguments);
+            return closure_1_15(...arguments);
           }
           let str = location.location;
           const toURLSafe = URLUtilsDefault.toURLSafe;

@@ -1,11 +1,11 @@
-// Module ID: 15706
-// Function ID: 15707
+// Module ID: 15723
+// Function ID: 15724
 // Name: splitAgeRestrictedActivities
-// Dependencies: [9920, 2]
+// Dependencies: [9931, 2]
 // Exports: default
 
-// Module 15706 (splitAgeRestrictedActivities)
-import ContentClassificationReference from "ContentClassificationReference" /* 9920 */;
+// Module 15723 (splitAgeRestrictedActivities)
+import ContentClassificationReference from "ContentClassificationReference" /* 9931 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/presence/splitAgeRestrictedActivities.tsx");

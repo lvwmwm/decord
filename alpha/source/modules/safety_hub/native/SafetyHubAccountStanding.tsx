@@ -1,29 +1,29 @@
-// Module ID: 16757
-// Function ID: 16758
+// Module ID: 16776
+// Function ID: 16777
 // Name: SafetyHubAccountStanding
-// Dependencies: [32, 19, 17, 1389, 8061, 8035, 21, 8036, 16758, 5238, 575, 1113, 16750, 7677, 6968, 12483, 6974, 7315, 504, 1416, 8824, 1188, 5759, 2]
+// Dependencies: [32, 19, 17, 1389, 8066, 8040, 21, 8041, 16777, 5242, 575, 1113, 16769, 7682, 6973, 12500, 6979, 7320, 504, 1416, 8835, 1188, 5762, 2]
 // Exports: default
 
-// Module 16757 (SafetyHubAccountStanding)
+// Module 16776 (SafetyHubAccountStanding)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 6968 */;
-import CircleXIcon from "CircleXIcon" /* 6974 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7315 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7677 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 8035 */;
-import SafetyHubModels from "SafetyHubModels" /* 8036 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 12483 */;
-import SafetyHubAccountStandingLabels from "SafetyHubAccountStandingLabels" /* 16750 */;
-import SafetyHubAccountStandingSubwayMarker from "SafetyHubAccountStandingSubwayMarker" /* 16758 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 6973 */;
+import CircleXIcon from "CircleXIcon" /* 6979 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7320 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7682 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 8040 */;
+import SafetyHubModels from "SafetyHubModels" /* 8041 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 12500 */;
+import SafetyHubAccountStandingLabels from "SafetyHubAccountStandingLabels" /* 16769 */;
+import SafetyHubAccountStandingSubwayMarker from "SafetyHubAccountStandingSubwayMarker" /* 16777 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import SafetyHubStore from "SafetyHubStore" /* 8061 */;
+import SafetyHubStore from "SafetyHubStore" /* 8066 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 let c10;
@@ -178,7 +178,7 @@ export default function SafetyHubAccountStanding() {
     let obj2 = height(1416);
     userAvatarSource = obj2.getUserAvatarSource(stateFromStores);
   } else {
-    userAvatarSource = height(8824);
+    userAvatarSource = height(8835);
   }
   const style = tmp13.style;
   let obj3 = { style: tmp4.container, children: items3 };
@@ -197,7 +197,7 @@ export default function SafetyHubAccountStanding() {
   let obj6 = { style: tmp4.body, children: items5 };
   let obj7 = { style: tmp4.bodyText, children: items4 };
   const obj8 = { variant: "heading-lg/medium", color: "text-default", style: { textAlign: "center" }, children: intl.format(title, obj9) };
-  const Text = tmp7(5759).Text;
+  const Text = tmp7(5762).Text;
   intl = tmp7(1113).intl;
   obj9 = {
     hook(children, arg1) {
@@ -205,7 +205,7 @@ export default function SafetyHubAccountStanding() {
       return React4(Text_Text.Text, obj, arg1);
     }
   };
-  items4 = [closure_9(Text, obj8), closure_9(accountStanding(5759).Text, { variant: "body-sm/medium", color: "text-muted", style: { textAlign: "center" }, children: description })];
+  items4 = [closure_9(Text, obj8), closure_9(accountStanding(5762).Text, { variant: "body-sm/medium", color: "text-muted", style: { textAlign: "center" }, children: description })];
   items5 = [closure_10(style, obj7), ];
   const obj10 = { style: items6, children: items7 };
   items6 = [tmp4.health, { height }];

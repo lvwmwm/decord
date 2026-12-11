@@ -1,12 +1,12 @@
-// Module ID: 6663
-// Function ID: 6664
+// Module ID: 6666
+// Function ID: 6667
 // Name: SpellcheckUtils
-// Dependencies: [5, 5811, 5048, 1381, 6664, 2]
+// Dependencies: [5, 5814, 5052, 1381, 6667, 2]
 // Exports: addResultListener, clearCachedMisspelling, getCachedMisspelling, getCorrections, isMisspelled, isSupported, isSupportedInPopouts, replaceWithCorrection, setAppLocale, setEnabled, setLearnedWords
 
-// Module 6663 (SpellcheckUtils)
-import DiscordNativeDefault from "DiscordNative" /* 5048 */;
-import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5811 */;
+// Module 6666 (SpellcheckUtils)
+import DiscordNativeDefault from "DiscordNative" /* 5052 */;
+import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5814 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
@@ -26,7 +26,7 @@ let obj = function _setEnabled() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -56,7 +56,7 @@ let obj = function _setEnabled() {
               closure_1.enabled = enabled;
             }
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp12) {
           c3 = 3;
@@ -81,7 +81,7 @@ obj = function _setLearnedWords() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -115,7 +115,7 @@ obj = function _setLearnedWords() {
             learnedWords.setLearnedWords(closure_0);
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp13) {
         c3 = 3;
@@ -137,7 +137,7 @@ obj = function _isMisspelled() {
     if (closure_1 === undefined) {
       flag = false;
     }
-    await "formatToPlainString";
+    await "format";
     misspelled = await closure_131_5;
     const isMisspelledResult = null != misspelled && misspelled.isMisspelled(closure_0, flag);
     return isMisspelledResult;
@@ -162,7 +162,7 @@ obj = function _getCorrections() {
     if (closure_2 === undefined) {
       num10 = 5;
     }
-    await "formatToPlainString";
+    await "format";
     correctionsForMisspelling = await closure_132_5;
     if (null == correctionsForMisspelling) {
       items = [];
@@ -187,7 +187,7 @@ obj = function _getCachedMisspelling() {
     if (closure_0 === undefined) {
       num11 = 5;
     }
-    await "formatToPlainString";
+    await "format";
     cachedMisspelling = await closure_130_5;
     if (null == cachedMisspelling) {
       const obj7 = { misspelledWord: "", corrections: [] };
@@ -216,7 +216,7 @@ obj = function _replaceWithCorrection() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -250,7 +250,7 @@ obj = function _replaceWithCorrection() {
             tmp.replaceMisspelling(closure_0, closure_1);
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp15) {
         c4 = 3;

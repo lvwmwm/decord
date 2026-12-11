@@ -1,22 +1,22 @@
-// Module ID: 8446
-// Function ID: 8447
+// Module ID: 8451
+// Function ID: 8452
 // Name: ReactionActionCreators
-// Dependencies: [5, 502, 5087, 6165, 1071, 1088, 5666, 1113, 1108, 572, 8447, 1287, 8268, 1258, 5618, 5245, 5194, 5188, 2]
+// Dependencies: [5, 502, 5091, 6168, 1071, 1088, 5669, 1113, 1108, 572, 8452, 1287, 8273, 1258, 5621, 5249, 5198, 5192, 2]
 // Exports: getReactors, playBurstReaction
 
-// Module 8446 (ReactionActionCreators)
+// Module 8451 (ReactionActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import intl4 from "intl" /* 1113 */;
-import EmojiUtils from "EmojiUtils" /* 5188 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5666 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8268 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8447 */;
+import EmojiUtils from "EmojiUtils" /* 5192 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8273 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8452 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import MessageStore from "MessageStore" /* 6165 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import MessageStore from "MessageStore" /* 6168 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -144,7 +144,7 @@ let obj = function _getReactors() {
         return closure_1_10.POLL_ANSWER_VOTERS(c0, c1, name);
       }
       ({ channelId: c0, messageId: c1, emoji: c2, limit: c3, after: c4, type: c5 } = closure_0);
-      await "formatToPlainString";
+      await "format";
       if (reactionType === closure_130_0(closure_130_2[10]).ReactionTypes.VOTE) {
         tmp25 = makeURLForVoteReactors(channelId, messageId, emoji);
       } else {
@@ -203,7 +203,7 @@ obj = function _addReaction() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -234,7 +234,7 @@ obj = function _addReaction() {
               colors = undefined;
               c7 = 1;
               c8 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else if (1 === tmp5) {
             if (arg0 === 1) {
@@ -266,7 +266,7 @@ obj = function _addReaction() {
                   intl3 = closure_134_0(closure_134_2[7]).intl;
                   show(obj5);
                   c8 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "IconComponent", done: "IconComponent" };
                 }
               }
               c7 = 2;
@@ -444,7 +444,7 @@ obj = function _removeAllReactions() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -489,7 +489,7 @@ obj = function _removeAllReactions() {
               closure_2_12(error, () => closure_2_18(closure_1_0, closure_1_1, { isRetry: true }), obj);
             });
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp8) {
           c6 = 3;
@@ -523,7 +523,7 @@ obj = function _removeEmojiReactions() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -575,7 +575,7 @@ obj = function _removeEmojiReactions() {
               closure_2_12(error, () => closure_2_20(closure_1_0, closure_1_1, closure_1_2, { isRetry: true }), obj);
             });
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp24) {
           c7 = 3;
@@ -612,7 +612,7 @@ obj = function _removeReaction() {
           obj = { value, done: true };
           return obj;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -646,7 +646,7 @@ obj = function _removeReaction() {
               isRetry = undefined;
               userId = 1;
               c5 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else if (1 === tmp5) {
             if (arg0 === 1) {
@@ -736,7 +736,7 @@ obj = function _removeReaction() {
                       let obj2 = { value, done: true };
                       return obj2;
                     } else {
-                      return { value: "JSON", done: null };
+                      return { value: "IconComponent", done: "IconComponent" };
                     }
                   } else {
                     try {
@@ -794,7 +794,7 @@ obj = function _removeReaction() {
                         }
                       }
                       userId = 3;
-                      return { value: "JSON", done: null };
+                      return { value: "IconComponent", done: "IconComponent" };
                     } catch (tmp21) {
                       userId = 3;
                       throw tmp21;
@@ -807,7 +807,7 @@ obj = function _removeReaction() {
               };
             })());
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp41) {
           c5 = 3;
@@ -840,7 +840,7 @@ obj = function _getOptimisticEmojiColors() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {

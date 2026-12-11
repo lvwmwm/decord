@@ -1,9 +1,16 @@
 // Module ID: 16286
 // Function ID: 16287
-// Dependencies: [16220]
+// Dependencies: [16287]
 
 // Module 16286
-import _mod16220 from "module_16220" /* 16220 */;
+import _mod16287 from "module_16287" /* 16287 */;
 
 
-export default _mod16220;
+export default (arg0) => {
+  const tmp = _mod16287(arg0);
+  let num = 0;
+  if (tmp > 0) {
+    num = min(tmp, 9007199254740991);
+  }
+  return num;
+};

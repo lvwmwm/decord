@@ -1,14 +1,14 @@
-// Module ID: 8080
-// Function ID: 8081
+// Module ID: 8085
+// Function ID: 8086
 // Name: CreditCardIcon
-// Dependencies: [19, 21, 575, 5954, 8081, 2]
+// Dependencies: [19, 21, 575, 5957, 8086, 2]
 // Exports: CreditCardIcon
 
-// Module 8080 (CreditCardIcon)
+// Module 8085 (CreditCardIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5954 */;
-import AssetRegistry from "AssetRegistry" /* 8081 */;
+import BaseIconImage2 from "BaseIconImage" /* 5957 */;
+import AssetRegistry from "AssetRegistry" /* 8086 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

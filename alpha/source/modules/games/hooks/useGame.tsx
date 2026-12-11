@@ -1,10 +1,10 @@
-// Module ID: 9363
-// Function ID: 9364
+// Module ID: 9374
+// Function ID: 9375
 // Name: useGame
-// Dependencies: [5, 19, 2146, 1071, 504, 1088, 9364, 2]
+// Dependencies: [5, 19, 2146, 1071, 504, 1088, 9375, 2]
 // Exports: useGames
 
-// Module 9363 (useGame)
+// Module 9374 (useGame)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -73,7 +73,7 @@ let closure_2 = _asyncToGenerator(async (arg0, value) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -96,7 +96,7 @@ let closure_2 = _asyncToGenerator(async (arg0, value) => {
           }
           c4 = 1;
           c5 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else {
         if (1 === c4) {
@@ -124,7 +124,7 @@ let closure_2 = _asyncToGenerator(async (arg0, value) => {
           return obj;
         }
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp15) {
       c5 = 3;

@@ -1,24 +1,24 @@
-// Module ID: 17855
-// Function ID: 17856
+// Module ID: 17876
+// Function ID: 17877
 // Name: DevToolsCampaignsScreen
-// Dependencies: [5, 32, 19, 17, 21, 5238, 575, 17856, 9668, 7703, 6964, 6696, 5759, 5758, 5773, 5668, 6942, 6851, 17858, 17859, 17860, 2125, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5242, 575, 17877, 9679, 7708, 6969, 6701, 5762, 5761, 5776, 5671, 6947, 6856, 17879, 17880, 17881, 2125, 2]
 // Exports: default
 
-// Module 17855 (DevToolsCampaignsScreen)
+// Module 17876 (DevToolsCampaignsScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
-import TableRowGroup3 from "TableRowGroup" /* 6942 */;
-import TextInput_TextInput from "TextInput/TextInput" /* 6964 */;
-import ActionSheet2 from "ActionSheet" /* 7703 */;
-import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9668 */;
-import useCampaignDevTools from "useCampaignDevTools" /* 17856 */;
-import MobileBottomSheetCopy from "MobileBottomSheetCopy" /* 17859 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import TableRowGroup3 from "TableRowGroup" /* 6947 */;
+import TextInput_TextInput from "TextInput/TextInput" /* 6969 */;
+import ActionSheet2 from "ActionSheet" /* 7708 */;
+import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9679 */;
+import useCampaignDevTools from "useCampaignDevTools" /* 17877 */;
+import MobileBottomSheetCopy from "MobileBottomSheetCopy" /* 17880 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -29,9 +29,9 @@ let metroImportAll;
 let metroImportDefault;
 let obj2;
 let tmp;
-const Stack_Stack = tmp(5758);
-const Text_Text = tmp(5759);
-const components_Button_Button = tmp(5773);
+const Stack_Stack = tmp(5761);
+const Text_Text = tmp(5762);
+const components_Button_Button = tmp(5776);
 function CampaignPicker() {
   let campaigns;
   let campaignsLoading;
@@ -44,7 +44,7 @@ function CampaignPicker() {
   let require;
   let selectedId;
   let tmp5;
-  const tmp2 = loading(17856)();
+  const tmp2 = loading(17877)();
   ({ select: require, error, loading } = tmp2);
   ({ campaignsLoading, componentsLoading } = tmp2);
   ({ campaigns, selectedId, reload } = tmp2);
@@ -61,17 +61,17 @@ function CampaignPicker() {
   }
   const items = [tmp9(TextInput, { label: "Search campaigns", placeholder: str, disabled: loading, onChange: tmp5, value: first }), , , , ];
   if (componentsLoading) {
-    componentsLoading = tmp9(tmp6(6696).ActivityIndicator, { size: "small", accessibilityLabel: "Loading campaign surfaces" });
+    componentsLoading = tmp9(tmp6(6701).ActivityIndicator, { size: "small", accessibilityLabel: "Loading campaign surfaces" });
   }
   items[1] = componentsLoading;
   let tmp9Result = null != error;
   if (tmp9Result) {
     let obj2 = { variant: "body-md/normal", children: error };
-    tmp9Result = tmp9(tmp6(5759).Text, obj2);
+    tmp9Result = tmp9(tmp6(5762).Text, obj2);
   }
   items[2] = tmp9Result;
   let tmp9Result2 = null != selectedId;
-  const Stack = tmp6(5758).Stack;
+  const Stack = tmp6(5761).Stack;
   if (tmp9Result2) {
     let obj3 = {
       grow: true,
@@ -84,11 +84,11 @@ function CampaignPicker() {
           obj.hideActionSheet();
         }
     };
-    tmp9Result2 = tmp9(tmp6(5773).Button, obj3);
+    tmp9Result2 = tmp9(tmp6(5776).Button, obj3);
   }
   let obj4 = { keyboardShouldPersistTaps: "handled", dismissAccessibilityLabel: "Dismiss campaign picker", children: items };
   let obj5 = { direction: "horizontal", spacing: 8, children: items1 };
-  items1 = [tmp9Result2, tmp9(tmp6(5773).Button, { grow: true, shrink: true, text: "Refresh campaigns", variant: "secondary", disabled: campaignsLoading, onPress: reload })];
+  items1 = [tmp9Result2, tmp9(tmp6(5776).Button, { grow: true, shrink: true, text: "Refresh campaigns", variant: "secondary", disabled: campaignsLoading, onPress: reload })];
   items[3] = closure_8(Stack, obj5);
   items[4] = groupCampaignsResult.map((label) => {
     let campaigns;
@@ -113,7 +113,7 @@ function CampaignPicker() {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: null };
+                return { value: "IconComponent", done: "IconComponent" };
               }
             } else {
               try {
@@ -145,7 +145,7 @@ function CampaignPicker() {
                     obj.hideActionSheet();
                   }
                   c2 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "IconComponent", done: "IconComponent" };
                 }
               } catch (tmp10) {
                 c2 = 3;

@@ -1,10 +1,10 @@
-// Module ID: 9247
-// Function ID: 9248
+// Module ID: 9258
+// Function ID: 9259
 // Name: guildEventDetailsParser
-// Dependencies: [6718, 2]
+// Dependencies: [6723, 2]
 
-// Module 9247 (guildEventDetailsParser)
-import MarkupUtils from "MarkupUtils" /* 6718 */;
+// Module 9258 (guildEventDetailsParser)
+import MarkupUtils from "MarkupUtils" /* 6723 */;
 import size from "module_2" /* 2 */;
 
 const reactParserForResult = MarkupUtils.reactParserFor(MarkupUtils.guildEventLocationRules);

@@ -1,26 +1,26 @@
 // Module ID: 5345
 // Function ID: 5346
-// Dependencies: [32, 5329, 5342]
-// Exports: useRiveBoolean
+// Dependencies: [32, 5333, 5346]
+// Exports: useRiveNumber
 
 // Module 5345
-import react from "react" /* 5329 */;
-import _mod5342 from "module_5342" /* 5342 */;
+import react from "react" /* 5333 */;
+import _mod5346 from "module_5346" /* 5346 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 
-function getBooleanProperty(booleanProperty, arg1) {
-  return booleanProperty.booleanProperty(arg1);
+function getNumberProperty(numberProperty, arg1) {
+  return numberProperty.numberProperty(arg1);
 }
 
-export function useRiveBoolean(reducedMotion, instance) {
+export function useRiveNumber(chapterID, instance) {
   let tmp3;
   let tmp4;
   let tmp5;
   const obj = react;
   const cResult = obj.c(4);
-  const obj2 = _mod5342;
-  [tmp3, tmp4, tmp5] = obj2.useRiveProperty(instance, reducedMotion, getBooleanProperty);
-  _slicedToArray(obj2.useRiveProperty(instance, reducedMotion, getBooleanProperty), 3);
+  const obj2 = _mod5346;
+  [tmp3, tmp4, tmp5] = obj2.useRiveProperty(instance, chapterID, getNumberProperty);
+  _slicedToArray(obj2.useRiveProperty(instance, chapterID, getNumberProperty), 3);
   if (cResult[0] === tmp5) {
     if (cResult[1] === tmp4) {
       let tmp6;

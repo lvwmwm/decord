@@ -1,8 +1,8 @@
-// Module ID: 10023
-// Function ID: 10024
+// Module ID: 10034
+// Function ID: 10035
 // Dependencies: [2]
 
-// Module 10023
+// Module 10034
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/StickersSpotIllustration-2x.png.js");

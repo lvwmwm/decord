@@ -1,13 +1,13 @@
-// Module ID: 13502
-// Function ID: 13503
+// Module ID: 13519
+// Function ID: 13520
 // Name: useHasAllocateBoostPermission
-// Dependencies: [5109, 5170, 1082, 504, 2]
+// Dependencies: [5113, 5174, 1082, 504, 2]
 // Exports: default, getHasAllocateBoostPermission
 
-// Module 13502 (useHasAllocateBoostPermission)
+// Module 13519 (useHasAllocateBoostPermission)
 import Constants from "Constants" /* 1082 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import PermissionStore from "PermissionStore" /* 5170 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

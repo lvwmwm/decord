@@ -1,18 +1,18 @@
-// Module ID: 19361
-// Function ID: 19362
+// Module ID: 19390
+// Function ID: 19391
 // Name: ConjureClarificationCard
-// Dependencies: [32, 19, 17, 21, 5238, 575, 1113, 4379, 19362, 19363, 19364, 19190, 6964, 19063, 5759, 8095, 6935, 19365, 6942, 6850, 6853, 19368, 19371, 5773, 2]
+// Dependencies: [32, 19, 17, 21, 5242, 575, 1113, 4381, 19391, 19392, 19393, 19219, 6969, 19090, 5762, 8100, 6940, 19394, 6947, 6855, 6858, 19397, 19400, 5776, 2]
 // Exports: default
 
-// Module 19361 (ConjureClarificationCard)
+// Module 19390 (ConjureClarificationCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ConjureClarification from "ConjureClarification" /* 19190 */;
-import ConjureImageOptions from "ConjureImageOptions" /* 19363 */;
+import ConjureClarification from "ConjureClarification" /* 19219 */;
+import ConjureImageOptions from "ConjureImageOptions" /* 19392 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -44,41 +44,38 @@ export default function ConjureClarificationCard(projectId) {
   let _undefined3;
   let _undefined4;
   let answeredOptionIdsResult;
-  let backText;
   let c7;
   let c8;
   let c9;
   let first;
   let first1;
-  let hideSubmit;
   let intl2;
   let intl3;
   let intl4;
   let intl5;
+  let intl6;
+  let items10;
   let items7;
   let items8;
   let obj19;
-  let obj23;
+  let obj22;
   let obj4;
   let obj9;
-  let onBack;
   let onDismiss;
   let optionHeader;
   let options;
   let stringResult;
   let stringResult1;
-  let submitText;
   let tmp10;
   let tmp22Result19;
   let tmp4;
-  let tmp55;
-  let tmp57Result;
+  let tmp54;
   let tmp6;
-  let tmp62Result10;
+  let tmp61Result9;
+  let tmp68;
   let tmp69;
-  let tmp70;
   let tmp8;
-  const f119007 = () => {
+  const f119190 = () => {
     const questions = clarification.questions;
     return Object.fromEntries(questions.flatMap((default_entities) => {
       let items2;
@@ -96,10 +93,7 @@ export default function ConjureClarificationCard(projectId) {
   projectId = projectId.projectId;
   const clarification = projectId.clarification;
   const onSubmit = projectId.onSubmit;
-  ({ onDismiss, onInputFocusChange: _slicedToArray, submitText, onBack, backText, hideSubmit } = projectId);
-  if (hideSubmit === undefined) {
-    hideSubmit = false;
-  }
+  ({ onDismiss, onInputFocusChange: _slicedToArray } = projectId);
   first = undefined;
   c7 = undefined;
   c8 = undefined;
@@ -121,8 +115,8 @@ export default function ConjureClarificationCard(projectId) {
   [tmp6, c7] = tmp5;
   let tmp7 = _slicedToArray(react.useState({}), 2);
   [tmp8, c8] = tmp7;
-  [tmp10, c9] = _slicedToArray(react.useState(f119007), 2);
-  const tmp9 = _slicedToArray(react.useState(f119007), 2);
+  [tmp10, c9] = _slicedToArray(react.useState(f119190), 2);
+  const tmp9 = _slicedToArray(react.useState(f119190), 2);
   [first1, closure_10] = react.useState({});
   const tmp15 = clarification(onSubmit[8])(projectId, clarification, tmp10);
   const builds = tmp15.builds;
@@ -165,7 +159,7 @@ export default function ConjureClarificationCard(projectId) {
       const result = obj.followingClarificationStep(clarification, arg0, bound);
       const tmp3 = require;
       if (null == result) {
-        const tmp3Result = tmp3(19190);
+        const tmp3Result = tmp3(19219);
         result1 = tmp3Result.submitClarificationAnswers(projectId, tmp5, arg0, builds, tmp);
       } else {
         closure_12(result);
@@ -317,12 +311,6 @@ export default function ConjureClarificationCard(projectId) {
     const tmp22Result18 = projectId(onSubmit[11]);
     result1 = tmp22Result18.skippedClarificationAnswers(clarification, first, bound);
   }
-  let tmp54;
-  if (0 === bound) {
-    if (!tmp17) {
-      tmp54 = onBack;
-    }
-  }
   if (!isImageQuestionResult) {
     let obj3 = {
       size: "md",
@@ -359,13 +347,13 @@ export default function ConjureClarificationCard(projectId) {
     tmp22Result19 = projectId(onSubmit[11]);
     intl2 = tmp22(tmp14[6]).intl;
     obj4 = { question: clarification.questions[bound].question };
-    tmp55 = closure_6(TextInput, obj3);
+    tmp54 = closure_6(TextInput, obj3);
   } else {
-    tmp55 = null;
+    tmp54 = null;
   }
   let obj5 = { style: tmp.card, holdsKeyboard: true, children: null };
   let obj6 = { style: tmp.footer, children: items8 };
-  let tmp60 = null;
+  let tmp59 = null;
   const obj7 = { style: tmp.customField, children: items7 };
   const tmp13Result = clarification(onSubmit[13]);
   if (clarification.questions.length > 1) {
@@ -373,31 +361,31 @@ export default function ConjureClarificationCard(projectId) {
     let Text = tmp22(tmp14[14]).Text;
     intl3 = tmp22(tmp14[6]).intl;
     obj9 = { index: bound + 1, total: clarification.questions.length };
-    tmp60 = closure_6(Text, obj8);
+    tmp59 = closure_6(Text, obj8);
   }
-  items7 = [tmp60, ];
+  items7 = [tmp59, ];
   const obj10 = { variant: "body-md/semibold", color: "text-default", accessibilityRole: "header", children: clarification.questions[bound].question };
   items7[1] = closure_6(projectId(onSubmit[14]).Text, obj10);
   items8 = [c7(first, obj7), ];
-  let tmp62Result = null;
+  let tmp61Result = null;
   if (null != onDismiss) {
     const obj11 = { variant: "tertiary", size: "sm", icon: closure_6(projectId(onSubmit[16]).XSmallIcon, { size: "sm" }), onPress: onDismiss, accessibilityLabel: intl4.string(clarification(onSubmit[7]).qVXlk0) };
     const IconButton = tmp22(tmp14[15]).IconButton;
     intl4 = tmp22(tmp14[6]).intl;
-    tmp62Result = tmp62(IconButton, obj11);
+    tmp61Result = tmp61(IconButton, obj11);
   }
-  items8[1] = tmp62Result;
+  items8[1] = tmp61Result;
   const items9 = [c7(first, obj6), , , , , , , , ];
-  let tmp62Result9 = null;
+  let tmp61Result8 = null;
   if (null != stringResult) {
     const obj12 = { variant: "body-xs/normal", color: "text-muted", children: stringResult };
-    tmp62Result9 = tmp62(tmp22(tmp14[14]).Text, obj12);
+    tmp61Result8 = tmp61(tmp22(tmp14[14]).Text, obj12);
   }
-  items9[1] = tmp62Result9;
+  items9[1] = tmp61Result8;
   if (isImageQuestionResult) {
     const obj13 = { projectId, question: clarification.questions[bound], selectedIds: answeredOptionIdsResult, disabled: tmp17, onPick: callback2, own: conjureOwnImages.controlsFor(clarification.questions[bound], tmp17) };
     const tmp13Result4 = clarification(onSubmit[17]);
-    tmp62Result10 = tmp62(tmp13Result4, obj13);
+    tmp61Result9 = tmp61(tmp13Result4, obj13);
   } else if (true === clarification.questions[bound].multi_select) {
     const obj14 = {
       hasIcons: false,
@@ -437,10 +425,10 @@ export default function ConjureClarificationCard(projectId) {
     };
     options = tmp19.options;
     const TableRowGroup = tmp22(tmp14[18]).TableRowGroup;
-    tmp62Result10 = tmp62(TableRowGroup, obj14);
+    tmp61Result9 = tmp61(TableRowGroup, obj14);
   } else {
     const options1 = tmp19.options;
-    tmp62Result10 = options1.map((answer) => {
+    tmp61Result9 = options1.map((answer) => {
       let AQbxhf;
       let formatToPlainString;
       let intl2;
@@ -494,118 +482,106 @@ export default function ConjureClarificationCard(projectId) {
       return _undefined(Card, obj, answer.id);
     });
   }
-  items9[2] = tmp62Result10;
-  let tmp62Result11 = null;
+  items9[2] = tmp61Result9;
+  let tmp61Result10 = null;
   if (null != clarification.questions[bound].input) {
-    const obj15 = { projectId, question: clarification.questions[bound], value: tmp69, disabled: tmp17, onChange: callback5, fallback: tmp70 };
-    tmp69 = tmp10[tmp19.id];
+    const obj15 = { projectId, question: clarification.questions[bound], value: tmp68, disabled: tmp17, onChange: callback5, fallback: tmp69 };
+    tmp68 = tmp10[tmp19.id];
     const tmp13Result5 = clarification(onSubmit[21]);
-    if (tmp69 == null) {
-      tmp69 = closure_10;
+    if (tmp68 == null) {
+      tmp68 = closure_10;
     }
-    tmp70 = null;
+    tmp69 = null;
     const tmp22Result20 = projectId(onSubmit[11]);
     if (!tmp22Result20.clarificationShowsOtherAnswer(clarification.questions[bound])) {
-      tmp70 = tmp55;
+      tmp69 = tmp54;
     }
-    tmp62Result11 = tmp62(tmp13Result5, obj15);
+    tmp61Result10 = tmp61(tmp13Result5, obj15);
   }
-  items9[3] = tmp62Result11;
-  let tmp62Result12 = null;
+  items9[3] = tmp61Result10;
+  let tmp61Result11 = null;
   if (null != linkForResult) {
     const obj16 = { link: linkForResult, disabled: tmp17 };
-    tmp62Result12 = tmp62(tmp13(tmp14[22]), obj16);
+    tmp61Result11 = tmp61(tmp13(tmp14[22]), obj16);
   }
-  items9[4] = tmp62Result12;
-  let tmp62Result13 = null;
+  items9[4] = tmp61Result11;
+  let tmp61Result12 = null;
   if (null != clarification.questions[bound].note) {
     const obj17 = { variant: "body-xs/normal", color: "text-muted", children: clarification.questions[bound].note };
-    tmp62Result13 = tmp62(tmp22(tmp14[14]).Text, obj17);
+    tmp61Result12 = tmp61(tmp22(tmp14[14]).Text, obj17);
   }
-  items9[5] = tmp62Result13;
-  let tmp73 = null;
+  items9[5] = tmp61Result12;
+  let tmp72 = null;
   const tmp22Result21 = projectId(onSubmit[11]);
   if (tmp22Result21.clarificationShowsOtherAnswer(clarification.questions[bound])) {
-    tmp73 = tmp55;
+    tmp72 = tmp54;
   }
-  items9[6] = tmp73;
-  let tmp62Result14 = null;
+  items9[6] = tmp72;
+  let tmp61Result13 = null;
   if (true === clarification.questions[bound].upload) {
     const obj18 = { style: tmp.noImage, children: closure_6(Button, obj19) };
     obj19 = { variant: "tertiary", size: "sm", text: intl5.string(clarification(onSubmit[7]).zxSq2q), disabled: tmp17, onPress: callback3 };
     Button = tmp22(tmp14[23]).Button;
     intl5 = tmp22(tmp14[6]).intl;
-    tmp62Result14 = tmp62(tmp59, obj18);
+    tmp61Result13 = tmp61(tmp58, obj18);
   }
-  items9[7] = tmp62Result14;
+  items9[7] = tmp61Result13;
   if (clarification.questions.length <= 1) {
     if (true !== clarification.questions[bound].multi_select) {
       if (!isImageQuestionResult) {
         if (null == clarification.questions[bound].input) {
-          if (null == onBack) {
-            if (true !== clarification.questions[bound].optional) {
-              tmp57Result = null;
-              projectId(onSubmit[11]);
-            }
-            items9[8] = tmp57Result;
-            obj5.children = items9;
-            return c7(tmp13Result, obj5);
+          let tmp56Result;
+          if (true !== clarification.questions[bound].optional) {
+            tmp56Result = null;
+            projectId(onSubmit[11]);
           }
+          items9[8] = tmp56Result;
+          obj5.children = items9;
+          return c7(tmp13Result, obj5);
         }
       }
     }
   }
-  const obj20 = { style: tmp.actions, children: null };
-  if (bound <= 0) {
-    let tmp62Result16 = null;
-    const items10 = [tmp62Result16, ];
-    let tmp62Result15 = null;
-    if (!hideSubmit) {
-      const Button3 = tmp22(tmp14[23]).Button;
-      if (!tmp17) {
-        tmp17 = null == tmp49 && null == result1;
-      }
-      const obj21 = {
-        variant: "primary",
-        size: "sm",
-        disabled: tmp17,
-        text: stringResult1,
-        onPress() {
-              if (null != c23) {
-                callback1(tmp);
-              } else if (null != result1) {
-                closure_6(result1);
-                callback(result1);
-              }
-            }
-      };
-      if (bound === clarification.questions.length - 1) {
-        if (submitText == null) {
-          const intl8 = tmp22(tmp14[6]).intl;
-          submitText = intl8.string(tmp22(tmp14[6]).t.geKm7t);
-        }
-        stringResult1 = submitText;
-      } else {
-        const intl7 = tmp22(tmp14[6]).intl;
-        const string = intl7.string;
-        const tmp13Result6 = clarification(onSubmit[7]);
-        stringResult1 = string(tmp53 ? tmp13Result6.ZcrbKz : tmp13Result6.w1nRmT);
-      }
-      tmp62Result15 = tmp62(Button3, obj21);
+  let tmp61Result14 = null;
+  const obj20 = { style: tmp.actions, children: items10 };
+  if (bound > 0) {
+    tmp61Result14 = null;
+    if (!tmp17) {
+      const obj21 = { style: tmp.backAction, children: closure_6(Button2, obj22) };
+      obj22 = { variant: "tertiary", size: "sm", text: intl6.string(clarification(onSubmit[7]).Pk5lfA), onPress: callback4 };
+      Button2 = tmp22(tmp14[23]).Button;
+      intl6 = tmp22(tmp14[6]).intl;
+      tmp61Result14 = tmp61(tmp58, obj21);
     }
-    items10[1] = tmp62Result15;
-    obj20.children = items10;
-    tmp57Result = tmp57(tmp59, obj20);
   }
-  const obj22 = { style: tmp.backAction, children: closure_6(Button2, obj23) };
-  Button2 = tmp22(tmp14[23]).Button;
-  if (backText == null) {
-    const intl6 = tmp22(tmp14[6]).intl;
-    backText = intl6.string(tmp13(tmp14[7]).Pk5lfA);
+  items10 = [tmp61Result14, ];
+  const Button3 = tmp22(tmp14[23]).Button;
+  if (!tmp17) {
+    tmp17 = null == tmp49 && null == result1;
   }
-  obj23 = { variant: "tertiary", size: "sm", text: backText, onPress: tmp54 };
-  if (tmp54 == null) {
-    tmp54 = callback4;
+  const obj23 = {
+    variant: "primary",
+    size: "sm",
+    disabled: tmp17,
+    text: stringResult1,
+    onPress() {
+      if (null != c23) {
+        callback1(tmp);
+      } else if (null != result1) {
+        closure_6(result1);
+        callback(result1);
+      }
+    }
+  };
+  if (bound === clarification.questions.length - 1) {
+    const intl8 = tmp22(tmp14[6]).intl;
+    stringResult1 = intl8.string(tmp22(tmp14[6]).t.geKm7t);
+  } else {
+    const intl7 = tmp22(tmp14[6]).intl;
+    const string = intl7.string;
+    const tmp13Result6 = clarification(onSubmit[7]);
+    stringResult1 = string(tmp53 ? tmp13Result6.ZcrbKz : tmp13Result6.w1nRmT);
   }
-  tmp62Result16 = tmp62(tmp59, obj22);
+  items10[1] = closure_6(Button3, obj23);
+  tmp56Result = tmp56(tmp58, obj20);
 };

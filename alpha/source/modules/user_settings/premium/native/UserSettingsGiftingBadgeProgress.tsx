@@ -1,23 +1,23 @@
-// Module ID: 14231
-// Function ID: 14232
+// Module ID: 14248
+// Function ID: 14249
 // Name: UserSettingsGiftingBadgeProgress
-// Dependencies: [32, 19, 17, 8890, 21, 5238, 575, 7661, 7688, 504, 8775, 5759, 1113, 2975, 10488, 10489, 5773, 12582, 10461, 13957, 12921, 2]
+// Dependencies: [32, 19, 17, 8901, 21, 5242, 575, 7666, 7693, 504, 8786, 5762, 1113, 2977, 10497, 10498, 5776, 12599, 10470, 13974, 12938, 2]
 // Exports: default
 
-// Module 14231 (UserSettingsGiftingBadgeProgress)
+// Module 14248 (UserSettingsGiftingBadgeProgress)
 import nativeDefault from "native" /* 575 */;
-import _modDef2975 from "module_2975" /* 2975 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7661 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7688 */;
-import BadgeDirectoryStore2 from "BadgeDirectoryStore" /* 8890 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 10461 */;
-import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10488 */;
-import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10489 */;
+import _modDef2977 from "module_2977" /* 2977 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7666 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
+import BadgeDirectoryStore2 from "BadgeDirectoryStore" /* 8901 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10470 */;
+import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10497 */;
+import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10498 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -85,17 +85,17 @@ function GiftingBadgeIntro(analyticsLocation) {
           const obj4 = { style: tmp6.badgeCopy, accessible: true, accessibilityLabel: tmpResult.getGiftingBadgeAccessibilityLabel(name), children: items1 };
           let str = name.name;
           tmpResult = GiftingBadgesUtils;
-          const Text = tmp(5759).Text;
+          const Text = tmp(5762).Text;
           if (str == null) {
             str = "";
           }
           items1 = [React4(Text, { variant: "body-sm/semibold", color: "text-subtle", children: str }), ];
           const obj5 = { variant: "body-xs/normal", color: "text-muted", children: format(qvx9E4, obj6) };
-          const Text2 = tmp(5759).Text;
+          const Text2 = tmp(5762).Text;
           const intl = tmp(1113).intl;
           format = intl.format;
           obj6 = { count: closure_8(name) };
-          qvx9E4 = _modDef2975.qvx9E4;
+          qvx9E4 = _modDef2977.qvx9E4;
           items1[1] = React4(Text2, obj5);
           items[1] = authStore(metroRequire, obj4);
           return authStore(metroRequire, obj2, name.key);
@@ -216,18 +216,18 @@ export default function UserSettingsGiftingBadgeProgress(analyticsLocation) {
     let ChevronSmallDownIcon;
     let tmp19 = closure_8(currentTier);
     const tmp25 = closure_8(nextTier);
-    const tmp7Result = analyticsLocation(10488);
+    const tmp7Result = analyticsLocation(10497);
     const giftingBadgeProgressPercent = tmp7Result.getGiftingBadgeProgressPercent(badgeProgress, currentTier, nextTier);
-    const tmp7Result3 = analyticsLocation(10488);
+    const tmp7Result3 = analyticsLocation(10497);
     let giftingBadgeTierIconUrl = tmp7Result3.getGiftingBadgeTierIconUrl(currentTier);
-    const tmp7Result4 = analyticsLocation(10488);
+    const tmp7Result4 = analyticsLocation(10497);
     const giftingBadgeTierIconUrl1 = tmp7Result4.getGiftingBadgeTierIconUrl(nextTier);
     if (null != nextTier) {
       const intl2 = tmp7(1113).intl;
       const formatToPlainString2 = intl2.formatToPlainString;
       let obj3 = { count: tmp9, nextTier: str2 };
       str2 = undefined;
-      const XTX3OO = tmp4(2975).XTX3OO;
+      const XTX3OO = tmp4(2977).XTX3OO;
       if (nextTier != null) {
         str2 = nextTier.name;
       }
@@ -239,7 +239,7 @@ export default function UserSettingsGiftingBadgeProgress(analyticsLocation) {
       let intl = tmp7(1113).intl;
       const formatToPlainString = intl.formatToPlainString;
       let str;
-      const LnsdbK = tmp4(2975).LnsdbK;
+      const LnsdbK = tmp4(2977).LnsdbK;
       if (currentTier != null) {
         str = currentTier.name;
       }
@@ -255,15 +255,15 @@ export default function UserSettingsGiftingBadgeProgress(analyticsLocation) {
     const obj7 = { style: tmp.progressRow, children: items1 };
     if (tmp13) {
       const obj8 = { icon: giftingBadgeTierIconUrl, size: 36, style: { margin: 4 } };
-      tmp13 = closure_9(tmp4(10489), obj8);
+      tmp13 = closure_9(tmp4(10498), obj8);
     }
     items1 = [tmp13, , ];
     const obj9 = { style: tmp.progressTitleText, variant: "body-md/medium", color: "text-strong", children: formatToPlainString2Result };
-    items1[1] = closure_9(analyticsLocation(5759).Text, obj9);
+    items1[1] = closure_9(analyticsLocation(5762).Text, obj9);
     let tmp15Result = null != giftingBadgeTierIconUrl1;
     if (tmp15Result) {
       const obj10 = { icon: giftingBadgeTierIconUrl1, size: 36, style: { margin: 4 } };
-      tmp15Result = tmp15(tmp4(10489), obj10);
+      tmp15Result = tmp15(tmp4(10498), obj10);
     }
     items1[2] = tmp15Result;
     items2 = [tmp11(tmp12, obj7), ];
@@ -276,11 +276,11 @@ export default function UserSettingsGiftingBadgeProgress(analyticsLocation) {
     const obj14 = { width: "" + giftingBadgeProgressPercent + "%" };
     items4 = [closure_9(tmp12, obj12), ];
     const obj15 = { style: tmp.progressLabels, children: closure_9(Text, obj17) };
-    Text = tmp7(5759).Text;
+    Text = tmp7(5762).Text;
     const intl3 = tmp7(1113).intl;
     let format = intl3.format;
     let tmp18 = tmp19;
-    const iIpfQe = tmp4(2975).iIpfQe;
+    const iIpfQe = tmp4(2977).iIpfQe;
     if (null != nextTier) {
       tmp18 = tmp25;
     }
@@ -295,7 +295,7 @@ export default function UserSettingsGiftingBadgeProgress(analyticsLocation) {
     const obj18 = {
       variant: "primary",
       icon: closure_9(GiftIcon, obj19),
-      text: intl4.string(_modDef2975.DZnomS),
+      text: intl4.string(_modDef2977.DZnomS),
       onPress() {
           const obj = utils_openGiftModal;
           const obj2 = { analyticsLocation, analyticsLocations };
@@ -303,9 +303,9 @@ export default function UserSettingsGiftingBadgeProgress(analyticsLocation) {
         },
       grow: true
     };
-    const Button = tmp7(5773).Button;
+    const Button = tmp7(5776).Button;
     obj19 = { size: "sm", color: nativeDefault.unsafe_rawColors.WHITE };
-    GiftIcon = tmp7(12582).GiftIcon;
+    GiftIcon = tmp7(12599).GiftIcon;
     intl4 = tmp7(1113).intl;
     items5[1] = closure_9(Button, obj18);
     const obj20 = { style: tmp.divider };
@@ -317,15 +317,15 @@ export default function UserSettingsGiftingBadgeProgress(analyticsLocation) {
         },
       children: items6
     };
-    const obj22 = { variant: "body-sm/medium", color: "text-strong", children: intl5.string(_modDef2975.WZ4cXA) };
-    let Text2 = tmp7(5759).Text;
+    const obj22 = { variant: "body-sm/medium", color: "text-strong", children: intl5.string(_modDef2977.WZ4cXA) };
+    let Text2 = tmp7(5762).Text;
     intl5 = tmp7(1113).intl;
     items6 = [closure_9(Text2, obj22), ];
     const tmp20 = closure_5;
     if (tmp11Result) {
-      ChevronSmallDownIcon = tmp7(13957).ChevronSmallUpIcon;
+      ChevronSmallDownIcon = tmp7(13974).ChevronSmallUpIcon;
     } else {
-      ChevronSmallDownIcon = tmp7(12921).ChevronSmallDownIcon;
+      ChevronSmallDownIcon = tmp7(12938).ChevronSmallDownIcon;
     }
     const obj23 = { color: nativeDefault.colors.INTERACTIVE_ICON_DEFAULT };
     items6[1] = closure_9(ChevronSmallDownIcon, obj23);
@@ -361,25 +361,25 @@ export default function UserSettingsGiftingBadgeProgress(analyticsLocation) {
               const obj4 = { style: badgeItem.badgeCopy, accessible: true, accessibilityLabel: tmpResult.getGiftingBadgeAccessibilityLabel(key), children: items2 };
               let str = key.name;
               tmpResult = GiftingBadgesUtils;
-              const Text = tmp(5759).Text;
+              const Text = tmp(5762).Text;
               if (str == null) {
                 str = "";
               }
               items2 = [React4(Text, { variant: "body-sm/semibold", color: "text-strong", children: str }), ];
               const obj5 = { variant: "body-xs/normal", color: "text-subtle", children: format(qvx9E4, obj6) };
-              const Text2 = tmp(5759).Text;
+              const Text2 = tmp(5762).Text;
               const intl = tmp(1113).intl;
               format = intl.format;
               obj6 = { count: closure_8(key) };
-              qvx9E4 = _modDef2975.qvx9E4;
+              qvx9E4 = _modDef2977.qvx9E4;
               items2[1] = React4(Text2, obj5);
               items1[1] = authStore(metroRequire, obj4);
               return authStore(metroRequire, obj2, key.key);
             })
       };
       items7 = [closure_9(tmp12, obj25), ];
-      const obj26 = { style: tmp.footerText, variant: "body-xs/normal", color: "text-muted", children: intl6.string(_modDef2975["4Yp0mI"]) };
-      const Text3 = tmp7(5759).Text;
+      const obj26 = { style: tmp.footerText, variant: "body-xs/normal", color: "text-muted", children: intl6.string(_modDef2977["4Yp0mI"]) };
+      const Text3 = tmp7(5762).Text;
       intl6 = tmp7(1113).intl;
       items7[1] = closure_9(Text3, obj26);
       tmp11Result = closure_10(closure_11, obj24);

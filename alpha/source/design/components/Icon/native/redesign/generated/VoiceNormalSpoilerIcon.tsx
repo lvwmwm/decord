@@ -1,14 +1,14 @@
-// Module ID: 6819
-// Function ID: 6820
+// Module ID: 6824
+// Function ID: 6825
 // Name: VoiceNormalSpoilerIcon
-// Dependencies: [19, 21, 575, 5954, 6763, 2]
+// Dependencies: [19, 21, 575, 5957, 6768, 2]
 // Exports: VoiceNormalSpoilerIcon
 
-// Module 6819 (VoiceNormalSpoilerIcon)
+// Module 6824 (VoiceNormalSpoilerIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5954 */;
-import AssetRegistry from "AssetRegistry" /* 6763 */;
+import BaseIconImage2 from "BaseIconImage" /* 5957 */;
+import AssetRegistry from "AssetRegistry" /* 6768 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

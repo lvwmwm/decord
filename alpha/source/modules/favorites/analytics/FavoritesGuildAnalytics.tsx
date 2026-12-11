@@ -1,14 +1,14 @@
-// Module ID: 10798
-// Function ID: 10799
+// Module ID: 10807
+// Function ID: 10808
 // Name: FavoritesGuildAnalytics
-// Dependencies: [5270, 1071, 5112, 1258, 2]
+// Dependencies: [5274, 1071, 5116, 1258, 2]
 // Exports: consumeNextFavoritesGuildViewSource, setNextFavoritesGuildViewSource, trackFavoritesGuildAddToFavorites, trackFavoritesGuildOrderUpdated, trackFavoritesGuildRemoveFromFavorites, trackFavoritesGuildVisibilitySettingToggled
 
-// Module 10798 (FavoritesGuildAnalytics)
+// Module 10807 (FavoritesGuildAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import FavoritesUtils from "FavoritesUtils" /* 5112 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5270 */;
+import FavoritesUtils from "FavoritesUtils" /* 5116 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

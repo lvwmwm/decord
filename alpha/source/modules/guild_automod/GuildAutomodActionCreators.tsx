@@ -1,18 +1,18 @@
-// Module ID: 12529
-// Function ID: 12530
+// Module ID: 12546
+// Function ID: 12547
 // Name: GuildAutomodActionCreators
-// Dependencies: [5, 5144, 5109, 5170, 1071, 12530, 1257, 11, 1287, 5618, 8423, 12523, 572, 2]
+// Dependencies: [5, 5148, 5113, 5174, 1071, 12547, 1257, 11, 1287, 5621, 8428, 12540, 572, 2]
 // Exports: clearMentionRaidDetected, createAutomodRule, deleteAutomodRule, executeAlertAction, fetchAutomodRules, removeMentionRaidRestrictionWithFeedback, updateAutomodRule, validateAutomodRule
 
-// Module 12529 (GuildAutomodActionCreators)
+// Module 12546 (GuildAutomodActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import DataUtils from "DataUtils" /* 12530 */;
+import DataUtils from "DataUtils" /* 12547 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildRoleStore from "GuildRoleStore" /* 5144 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import PermissionStore from "PermissionStore" /* 5170 */;
+import GuildRoleStore from "GuildRoleStore" /* 5148 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -113,7 +113,7 @@ let obj = function _validateAutomodRule() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -257,7 +257,7 @@ obj = function _executeAlertAction() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -294,7 +294,7 @@ obj = function _executeAlertAction() {
           return obj;
         }
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp7) {
         c3 = 3;
         throw tmp7;
@@ -343,7 +343,7 @@ export function removeMentionRaidRestrictionWithFeedback(arg0, arg1, arg2) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -380,7 +380,7 @@ export function removeMentionRaidRestrictionWithFeedback(arg0, arg1, arg2) {
           } else {
             closure_128_2();
             c2 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp8) {
           c2 = 3;

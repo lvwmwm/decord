@@ -1,14 +1,14 @@
-// Module ID: 20961
-// Function ID: 20962
+// Module ID: 20992
+// Function ID: 20993
 // Name: AVErrorStreamBadNetworkQuality
-// Dependencies: [5815, 1071, 5645, 20954, 1257, 2]
+// Dependencies: [5818, 1071, 5648, 20985, 1257, 2]
 
-// Module 20961 (AVErrorStreamBadNetworkQuality)
+// Module 20992 (AVErrorStreamBadNetworkQuality)
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import AVError from "AVError" /* 5645 */;
-import AVErrorContext from "AVErrorContext" /* 20954 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5815 */;
+import AVError from "AVError" /* 5648 */;
+import AVErrorContext from "AVErrorContext" /* 20985 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5818 */;
 import size from "module_2" /* 2 */;
 
 const RTCConnectionQuality = Constants.RTCConnectionQuality;

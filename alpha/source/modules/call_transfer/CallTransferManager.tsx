@@ -1,25 +1,25 @@
-// Module ID: 20320
-// Function ID: 20321
+// Module ID: 20351
+// Function ID: 20352
 // Name: CallTransferManager
-// Dependencies: [5, 5431, 5819, 502, 2137, 5447, 1071, 5449, 3, 11687, 504, 5599, 5820, 7614, 5081, 15603, 18767, 18761, 6071, 11688, 11994, 2]
+// Dependencies: [5, 5435, 5822, 502, 2137, 5451, 1071, 5453, 3, 11699, 504, 5602, 5823, 7619, 5085, 15620, 18793, 18787, 6074, 11700, 12007, 2]
 
-// Module 20320 (CallTransferManager)
+// Module 20351 (CallTransferManager)
 import LoggerDefault from "Logger" /* 3 */;
-import Timers from "Timers" /* 5081 */;
-import Constants2 from "Constants" /* 5449 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5820 */;
-import CallTransferExperiment2 from "CallTransferExperiment" /* 11687 */;
-import CallTransferSession from "CallTransferSession" /* 11688 */;
-import StreamActionCreators from "StreamActionCreators" /* 11994 */;
-import CallTransferActionCreators from "CallTransferActionCreators" /* 18767 */;
+import Timers from "Timers" /* 5085 */;
+import Constants2 from "Constants" /* 5453 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5823 */;
+import CallTransferExperiment2 from "CallTransferExperiment" /* 11699 */;
+import CallTransferSession from "CallTransferSession" /* 11700 */;
+import StreamActionCreators from "StreamActionCreators" /* 12007 */;
+import CallTransferActionCreators from "CallTransferActionCreators" /* 18793 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5431 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5819 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5435 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5447 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, c7;
@@ -38,7 +38,7 @@ const tmp3 = new LoggerDefault("CallTransferManager");
 let closure_13 = tmp3;
 class CallTransferManager extends AutomaticLifecycleManager {
   constructor() {
-    const f138377 = async (arg0, value) => {
+    const f138599 = async (arg0, value) => {
       closure_0 = arg0;
       if (c6 === 2) {
         c6 = 3;
@@ -50,7 +50,7 @@ class CallTransferManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c4;
@@ -90,7 +90,7 @@ class CallTransferManager extends AutomaticLifecycleManager {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp14) {
           closure_3 = tmp14;
@@ -113,23 +113,23 @@ class CallTransferManager extends AutomaticLifecycleManager {
     applyArgumentsResult.watchedStreamCarryTimeout = timeout;
     applyArgumentsResult.askedDeviceInfoSessionIds = new Set();
     let obj = { POST_CONNECTION_OPEN, VOICE_STATE_UPDATES: POST_CONNECTION_OPEN, PASSIVE_UPDATE_V2: POST_CONNECTION_OPEN, REMOTE_COMMAND_RECEIVED: POST_CONNECTION_OPEN, CALL_TRANSFER_WATCHED_STREAM_REQUESTED: POST_CONNECTION_OPEN, RTC_CONNECTION_STATE: POST_CONNECTION_OPEN };
-    const f121780 = () => {
-      const askedDeviceInfoSessionIds = f121780.askedDeviceInfoSessionIds;
+    const f121970 = () => {
+      const askedDeviceInfoSessionIds = f121970.askedDeviceInfoSessionIds;
       askedDeviceInfoSessionIds.clear();
-      f121780.queryOtherDeviceInfo();
+      f121970.queryOtherDeviceInfo();
     };
     new Set();
-    _asyncToGenerator(f138377);
-    const f121781 = (arg0) => f121781.handleVoiceStateUpdates(arg0);
-    _asyncToGenerator(f138377);
-    const f121782 = (arg0) => f121782.handleVoiceStateUpdates(arg0);
-    _asyncToGenerator(f138377);
-    const f121783 = (payload) => f121783.handleRemoteCommandReceived(payload);
-    _asyncToGenerator(f138377);
-    const f121784 = (sessionId) => f121784.handleWatchedStreamRequested(sessionId);
-    _asyncToGenerator(f138377);
-    const f121785 = (arg0) => f121785.handleRTCConnectionState(arg0);
-    _asyncToGenerator(f138377);
+    _asyncToGenerator(f138599);
+    const f121971 = (arg0) => f121971.handleVoiceStateUpdates(arg0);
+    _asyncToGenerator(f138599);
+    const f121972 = (arg0) => f121972.handleVoiceStateUpdates(arg0);
+    _asyncToGenerator(f138599);
+    const f121973 = (payload) => f121973.handleRemoteCommandReceived(payload);
+    _asyncToGenerator(f138599);
+    const f121974 = (sessionId) => f121974.handleWatchedStreamRequested(sessionId);
+    _asyncToGenerator(f138599);
+    const f121975 = (arg0) => f121975.handleRTCConnectionState(arg0);
+    _asyncToGenerator(f138599);
     applyArgumentsResult.actions = obj;
     let closure_0 = _asyncToGenerator(async (arg0, value) => {
       let closure_4;
@@ -189,7 +189,7 @@ class CallTransferManager extends AutomaticLifecycleManager {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -220,7 +220,7 @@ class CallTransferManager extends AutomaticLifecycleManager {
               stream_key = undefined;
               c6 = 1;
               c7 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else if (1 === tmp4) {
             if (arg0 === 1) {
@@ -258,15 +258,15 @@ class CallTransferManager extends AutomaticLifecycleManager {
                       if (null != closure_1_8.getChannelId()) {
                         applyRemoteVoiceState(self_mute, self_deaf);
                         c7 = 3;
-                        return { value: "JSON", done: null };
+                        return { value: "IconComponent", done: "IconComponent" };
                       }
                     }
                     c7 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "IconComponent", done: "IconComponent" };
                   }
                 }
                 c7 = 3;
-                return { value: "JSON", done: null };
+                return { value: "IconComponent", done: "IconComponent" };
               } else if (closure_0(sendRemoteDeviceInfo[15]).CallTransferCommandTypes.DISCONNECT === type) {
                 if (closure_1_14()) {
                   if (null != closure_1_8.getChannelId()) {
@@ -278,7 +278,7 @@ class CallTransferManager extends AutomaticLifecycleManager {
                   }
                 }
                 c7 = 3;
-                return { value: "JSON", done: null };
+                return { value: "IconComponent", done: "IconComponent" };
               } else {
                 if (closure_0(sendRemoteDeviceInfo[15]).CallTransferCommandTypes.WATCHED_STREAM_STATE === type) {
                   watchedStreamCarry = closure_131_1.watchedStreamCarry;
@@ -297,10 +297,10 @@ class CallTransferManager extends AutomaticLifecycleManager {
                     }
                   }
                   c7 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "IconComponent", done: "IconComponent" };
                 }
                 c7 = 3;
-                return { value: "JSON", done: null };
+                return { value: "IconComponent", done: "IconComponent" };
               }
             }
           } else if (arg0 === 1) {
@@ -353,9 +353,9 @@ class CallTransferManager extends AutomaticLifecycleManager {
     const otherDeviceCall = obj.getOtherDeviceCall();
     let enabled = null != otherDeviceCall;
     if (enabled) {
-      const CallTransferExperiment = tmp(11687).CallTransferExperiment;
+      const CallTransferExperiment = tmp(11699).CallTransferExperiment;
       const obj2 = { location: CallTransferManager_str };
-      enabled = CallTransferExperiment.getConfig(obj2, tmp(11687).NO_EXPOSURE).enabled;
+      enabled = CallTransferExperiment.getConfig(obj2, tmp(11699).NO_EXPOSURE).enabled;
     }
     if (enabled) {
       const askedDeviceInfoSessionIds = this.askedDeviceInfoSessionIds;

@@ -1,18 +1,18 @@
-// Module ID: 18358
-// Function ID: 18359
+// Module ID: 18379
+// Function ID: 18380
 // Name: VoiceUser
-// Dependencies: [19, 5086, 5819, 502, 2137, 5442, 5443, 21, 504, 18359, 2]
+// Dependencies: [19, 5090, 5822, 502, 2137, 5446, 5447, 21, 504, 18380, 2]
 // Exports: default
 
-// Module 18358 (VoiceUser)
+// Module 18379 (VoiceUser)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5086 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5819 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5090 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import SessionsStore from "SessionsStore" /* 5442 */;
-import VoiceStateStore from "VoiceStateStore" /* 5443 */;
+import SessionsStore from "SessionsStore" /* 5446 */;
+import VoiceStateStore from "VoiceStateStore" /* 5447 */;
 import size from "module_2" /* 2 */;
 
 let userIds;

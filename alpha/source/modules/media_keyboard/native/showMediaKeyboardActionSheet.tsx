@@ -1,13 +1,13 @@
-// Module ID: 11460
-// Function ID: 11461
+// Module ID: 11472
+// Function ID: 11473
 // Name: showMediaKeyboardActionSheet
-// Dependencies: [5668, 11461, 2125, 6592, 2]
+// Dependencies: [5671, 11473, 2125, 6595, 2]
 // Exports: hideMediaKeyboardActionSheet, presentLimitedLibraryPicker, showMediaKeyboardActionSheet
 
-// Module 11460 (showMediaKeyboardActionSheet)
+// Module 11472 (showMediaKeyboardActionSheet)
 import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
-import react_nativeDefault from "react-native" /* 6592 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import react_nativeDefault from "react-native" /* 6595 */;
 import size from "module_2" /* 2 */;
 
 const MEDIA_KEYBOARD_ACTION_SHEET = "MEDIA_KEYBOARD_ACTION_SHEET";
@@ -19,7 +19,7 @@ export function hideMediaKeyboardActionSheet() {
 }
 export function showMediaKeyboardActionSheet(arg0) {
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequire(11461, dependencyMap.paths), MEDIA_KEYBOARD_ACTION_SHEET, arg0);
+  obj.openLazy(asyncRequire(11473, dependencyMap.paths), MEDIA_KEYBOARD_ACTION_SHEET, arg0);
 }
 export function presentLimitedLibraryPicker() {
   const obj = react_nativeDefault;

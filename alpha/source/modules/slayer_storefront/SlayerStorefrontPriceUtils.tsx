@@ -1,10 +1,10 @@
-// Module ID: 7753
-// Function ID: 7754
+// Module ID: 7758
+// Function ID: 7759
 // Name: SlayerStorefrontPriceUtils
 // Dependencies: [1071, 1082, 2]
 // Exports: getCountryPrices, hasPrice, isGiftPriceDifferent
 
-// Module 7753 (SlayerStorefrontPriceUtils)
+// Module 7758 (SlayerStorefrontPriceUtils)
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
 import size from "module_2" /* 2 */;

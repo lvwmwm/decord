@@ -1,11 +1,11 @@
-// Module ID: 19426
-// Function ID: 19427
+// Module ID: 19456
+// Function ID: 19457
 // Name: useConjureOtherOwnProjects
-// Dependencies: [5421, 504, 5423, 2]
+// Dependencies: [5425, 504, 5427, 2]
 // Exports: default
 
-// Module 19426 (useConjureOtherOwnProjects)
-import ConjureProjectStore from "ConjureProjectStore" /* 5421 */;
+// Module 19456 (useConjureOtherOwnProjects)
+import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

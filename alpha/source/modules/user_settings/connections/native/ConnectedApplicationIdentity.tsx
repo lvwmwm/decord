@@ -1,19 +1,19 @@
-// Module ID: 16968
-// Function ID: 16969
+// Module ID: 16989
+// Function ID: 16990
 // Name: ConnectedApplicationIdentity
-// Dependencies: [5, 32, 19, 17, 21, 5238, 16969, 1113, 1188, 5759, 11841, 5666, 16976, 5791, 1416, 5775, 15070, 8095, 9352, 6852, 6851, 7706, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5242, 16990, 1113, 1188, 5762, 11854, 5669, 16997, 5794, 1416, 5778, 10853, 8100, 9363, 6857, 6856, 7711, 2]
 // Exports: default
 
-// Module 16968 (ConnectedApplicationIdentity)
+// Module 16989 (ConnectedApplicationIdentity)
 import react_native from "react-native" /* 17 */;
 import intl6 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5666 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import Icon from "Icon" /* 5775 */;
-import AlertDefault from "Alert" /* 5791 */;
-import InfoBoxDefault from "InfoBox" /* 11841 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import Icon from "Icon" /* 5778 */;
+import AlertDefault from "Alert" /* 5794 */;
+import InfoBoxDefault from "InfoBox" /* 11854 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -25,7 +25,7 @@ let closure_1, v3;
 let metroImportAll;
 let metroImportDefault;
 let tmp;
-const IconDefault = tmp(5775);
+const IconDefault = tmp(5778);
 let _slicedToArray = _slicedToArray_mod;
 let react = react_mod;
 const View = react_native.View;
@@ -164,7 +164,7 @@ export default function ConnectedApplicationIdentity(identity) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -208,7 +208,7 @@ export default function ConnectedApplicationIdentity(identity) {
               c3 = 0;
             }
             v3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp17) {
           if (0 === c3) {

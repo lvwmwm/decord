@@ -1,21 +1,21 @@
-// Module ID: 8660
-// Function ID: 8661
+// Module ID: 8671
+// Function ID: 8672
 // Name: RowGeneratorUtils
-// Dependencies: [5239, 5087, 5109, 5243, 8406, 1071, 5238, 5235, 575, 7767, 6167, 1499, 2]
+// Dependencies: [5243, 5091, 5113, 5247, 8411, 1071, 5242, 5239, 575, 7772, 6170, 1499, 2]
 
-// Module 8660 (RowGeneratorUtils)
+// Module 8671 (RowGeneratorUtils)
 import nativeDefault from "native" /* 575 */;
 import utils_ImageUtilsDefault from "utils/ImageUtils" /* 1499 */;
-import ColorUtils from "ColorUtils" /* 5235 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6167 */;
-import GuildOfficialMessageUtils from "GuildOfficialMessageUtils" /* 7767 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8406 */;
-import AccessibilityStore from "AccessibilityStore" /* 5239 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import MessageConstants from "MessageConstants" /* 5243 */;
+import ColorUtils from "ColorUtils" /* 5239 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6170 */;
+import GuildOfficialMessageUtils from "GuildOfficialMessageUtils" /* 7772 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8411 */;
+import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import MessageConstants from "MessageConstants" /* 5247 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let c10;

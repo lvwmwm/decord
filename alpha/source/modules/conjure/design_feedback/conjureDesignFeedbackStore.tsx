@@ -1,14 +1,24 @@
-// Module ID: 19149
-// Function ID: 19150
+// Module ID: 19176
+// Function ID: 19177
 // Name: conjureDesignFeedbackStore
-// Dependencies: [19, 19150, 2]
-// Exports: addConjureDesignAnnotation, canEditConjureDesignAnnotation, enterConjureDesignFeedback, exitConjureDesignFeedback, getConjureDesignFeedback, pauseConjureDesignFeedback, relocateConjureDesignAnnotations, removeConjureDesignAnnotation, setConjureDesignFeedbackContext, updateConjureDesignAnnotation, useConjureDesignFeedback
+// Dependencies: [19, 2]
+// Exports: enterConjureDesignFeedback, exitConjureDesignFeedback, getConjureDesignFeedback, useConjureDesignFeedback
 
-// Module 19149 (conjureDesignFeedbackStore)
-import ConjureDesignFeedback from "ConjureDesignFeedback" /* 19150 */;
-import react from "react" /* 19 */;
+// Module 19176 (conjureDesignFeedbackStore)
+import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
+function emit() {
+  const items = [...set];
+  const iter = items[Symbol.iterator]();
+  iter.next();
+  if (iter !== undefined) {
+    try {
+      tmp2();
+    } catch (err) {
+    }
+  }
+}
 function subscribeConjureDesignFeedback(arg0) {
   let closure_0 = arg0;
   set.add(arg0);
@@ -16,302 +26,45 @@ function subscribeConjureDesignFeedback(arg0) {
     set.delete(closure_0);
   };
 }
-let obj = { active: false, annotations: Object.freeze([]), context: null };
-let active = Object.freeze(obj);
+let react = react_mod;
+let closure_1 = Object.freeze({ active: false });
+let closure_2 = Object.freeze({ active: true });
 const map = new Map();
 const set = new Set();
-let metroRequire = 0;
 let result = size.fileFinishedImporting("modules/conjure/design_feedback/conjureDesignFeedbackStore.tsx");
 
 export function getConjureDesignFeedback(arg0) {
   let value = map.get(arg0);
   if (value == null) {
-    value = active;
+    value = closure_1;
   }
   return value;
 }
 export function enterConjureDesignFeedback(arg0) {
-  let value = map.get(arg0);
-  if (value == null) {
-    value = active;
-  }
-  if (!value.active) {
-    const obj2 = { active: true };
-    const merged = Object.assign(value);
-    if (!obj2.active) {
-      if (0 === obj2.annotations.length) {
-        map.delete(arg0);
-      }
-      (function emit() {
-        const items = [...closure_1_5];
-        const iter = items[Symbol.iterator]();
-        iter.next();
-        if (iter !== undefined) {
-          try {
-            tmp2();
-          } catch (err) {
-          }
-        }
-      })();
-    }
-    const result = obj.set(arg0, obj2);
-  }
-}
-export function pauseConjureDesignFeedback(arg0) {
-  let value = map.get(arg0);
-  if (value == null) {
-    value = active;
-  }
-  if (value.active) {
-    const obj2 = { active: false };
-    const merged = Object.assign(value);
-    if (!obj2.active) {
-      if (0 === obj2.annotations.length) {
-        map.delete(arg0);
-      }
-      (function emit() {
-        const items = [...closure_1_5];
-        const iter = items[Symbol.iterator]();
-        iter.next();
-        if (iter !== undefined) {
-          try {
-            tmp2();
-          } catch (err) {
-          }
-        }
-      })();
-    }
-    const result = obj.set(arg0, obj2);
+  const obj = map;
+  if (!map.has(arg0)) {
+    const result = obj.set(arg0, closure_2);
+    emit();
   }
 }
 export function exitConjureDesignFeedback(arg0) {
-  if (map.has(arg0)) {
-    if (!active.active) {
-      if (0 === active.annotations.length) {
-        map.delete(arg0);
-      }
-      (function emit() {
-        const items = [...closure_1_5];
-        const iter = items[Symbol.iterator]();
-        iter.next();
-        if (iter !== undefined) {
-          try {
-            tmp2();
-          } catch (err) {
-          }
-        }
-      })();
-    }
-    const result = obj.set(arg0, tmp);
-  }
-}
-export function setConjureDesignFeedbackContext(arg0, context) {
-  let value = map.get(arg0);
-  if (value == null) {
-    value = active;
-  }
-  if (value.active) {
-    const obj2 = { context };
-    const merged = Object.assign(value);
-    if (!obj2.active) {
-      if (0 === obj2.annotations.length) {
-        map.delete(arg0);
-      }
-      (function emit() {
-        const items = [...closure_1_5];
-        const iter = items[Symbol.iterator]();
-        iter.next();
-        if (iter !== undefined) {
-          try {
-            tmp2();
-          } catch (err) {
-          }
-        }
-      })();
-    }
-    const result = obj.set(arg0, obj2);
-  }
-}
-export function addConjureDesignAnnotation(arg0, authorId, target, comment) {
-  let items;
-  let CONJURE_DESIGN_ANCHOR_CENTER = arg4;
-  if (arg4 === undefined) {
-    CONJURE_DESIGN_ANCHOR_CENTER = ConjureDesignFeedback.CONJURE_DESIGN_ANCHOR_CENTER;
-  }
-  let value = map.get(arg0);
-  if (value == null) {
-    value = active;
-  }
-  metroRequire = metroRequire + 1;
-  const text = `annotation-${tmp5}`;
-  const obj2 = { annotations: items };
-  const merged = Object.assign(value);
-  items = [];
-  items[HermesBuiltin.arraySpread(items, value.annotations, 0)] = { id: text, authorId, target, anchor: CONJURE_DESIGN_ANCHOR_CENTER, comment };
-  if (!obj2.active) {
-    if (0 === obj2.annotations.length) {
-      map.delete(arg0);
-    }
-    (function emit() {
-      const items = [...closure_1_5];
-      const iter = items[Symbol.iterator]();
-      iter.next();
-      if (iter !== undefined) {
-        try {
-          tmp2();
-        } catch (err) {
-        }
-      }
-    })();
-    return text;
-  }
-  const result = obj.set(arg0, obj2);
-}
-export function relocateConjureDesignAnnotations(arg0, size) {
-  let annotations;
-  let closure_0 = size;
-  let obj = map;
-  let value = map.get(arg0);
-  if (value == null) {
-    value = closure_3;
-  }
-  active = value.active && 0 !== size.size;
-  if (active) {
-    const obj2 = {
-      annotations: annotations.map((id) => {
-          const value = closure_0.get(id.id);
-          let tmp2 = id;
-          if (null != value) {
-            const obj = { target: value };
-            const merged = Object.assign(id);
-            tmp2 = obj;
-          }
-          return tmp2;
-        })
-    };
-    let tmp2 = obj2;
-    let merged = Object.assign(value);
-    annotations = value.annotations;
-    if (!obj2.active) {
-      if (0 === obj2.annotations.length) {
-        obj.delete(arg0);
-      }
-      (function emit() {
-        const items = [...closure_1_5];
-        const iter = items[Symbol.iterator]();
-        iter.next();
-        if (iter !== undefined) {
-          try {
-            tmp2();
-          } catch (err) {
-          }
-        }
-      })();
-    }
-    const result = obj.set(arg0, obj2);
-  }
-}
-export function canEditConjureDesignAnnotation(authorId, arg1) {
-  return null != arg1 && authorId.authorId === arg1;
-}
-export function updateConjureDesignAnnotation(arg0, arg1, arg2, arg3) {
-  let annotations1;
-  let closure_0 = arg2;
-  let closure_1 = arg3;
-  let obj = map;
-  let value = map.get(arg0);
-  if (value == null) {
-    value = active;
-  }
-  const annotations = value.annotations;
-  const found = annotations.find((id) => id.id === closure_0);
-  let tmp3 = null != found;
-  if (tmp3) {
-    tmp3 = null != arg1 && found.authorId === arg1;
-    const tmp5 = null != arg1 && found.authorId === arg1;
-  }
-  if (tmp3) {
-    const obj2 = {
-      annotations: annotations1.map((id) => {
-          let tmp = id;
-          if (id.id === closure_0) {
-            const obj = { comment };
-            const merged = Object.assign(id);
-            tmp = obj;
-          }
-          return tmp;
-        })
-    };
-    let merged = Object.assign(value);
-    annotations1 = value.annotations;
-    if (!obj2.active) {
-      if (0 === obj2.annotations.length) {
-        obj.delete(arg0);
-      }
-      (function emit() {
-        const items = [...closure_1_5];
-        const iter = items[Symbol.iterator]();
-        iter.next();
-        if (iter !== undefined) {
-          try {
-            tmp2();
-          } catch (err) {
-          }
-        }
-      })();
-    }
-    const result = obj.set(arg0, obj2);
-  }
-}
-export function removeConjureDesignAnnotation(arg0, arg1, arg2) {
-  let annotations1;
-  let args;
-  let closure_0 = arg2;
-  let value = map.get(arg0);
-  if (value == null) {
-    value = active;
-  }
-  const annotations = value.annotations;
-  const found = annotations.find((id) => id.id === closure_0);
-  let tmp3 = null != found;
-  if (tmp3) {
-    tmp3 = null != arg1 && found.authorId === arg1;
-  }
-  if (tmp3) {
-    const obj2 = { annotations: annotations1.filter((id) => id.id !== closure_0) };
-    const merged = Object.assign(value);
-    annotations1 = value.annotations;
-    if (!obj2.active) {
-      if (0 === obj2.annotations.length) {
-        map.delete(arg0);
-      }
-      (function emit() {
-        const items = [...closure_1_5];
-        const iter = items[Symbol.iterator]();
-        iter.next();
-        if (iter !== undefined) {
-          try {
-            tmp2();
-          } catch (err) {
-          }
-        }
-      })();
-    }
-    const result = obj.set(arg0, obj2);
+  if (map.delete(arg0)) {
+    emit();
   }
 }
 export { subscribeConjureDesignFeedback };
 export function useConjureDesignFeedback(arg0) {
-  let closure_0 = arg0;
+  let closure_0;
+  react = arg0;
   const items = [arg0];
   const callback = react.useCallback(() => {
     let value;
     if (null == closure_0) {
-      value = active;
+      value = closure_1;
     } else {
       value = map.get(tmp);
       if (value == null) {
-        value = active;
+        value = closure_1;
       }
     }
     return value;

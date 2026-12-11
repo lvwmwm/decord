@@ -1,18 +1,18 @@
-// Module ID: 10469
-// Function ID: 10470
+// Module ID: 10478
+// Function ID: 10479
 // Name: handlePremiumPurchase
-// Dependencies: [109, 5, 19, 10118, 502, 2185, 6037, 1071, 1082, 1287, 10470, 5912, 10284, 1113, 5914, 5666, 8604, 504, 6051, 10295, 10471, 10276, 10477, 6028, 5050, 10117, 1258, 2]
+// Dependencies: [109, 5, 19, 10127, 502, 2185, 6040, 1071, 1082, 1287, 10479, 5915, 10293, 1113, 5917, 5669, 8615, 504, 6054, 10304, 10480, 10285, 10486, 6031, 5054, 10126, 1258, 2]
 // Exports: useHandlePremiumPurchase
 
-// Module 10469 (handlePremiumPurchase)
+// Module 10478 (handlePremiumPurchase)
 import Constants2 from "Constants" /* 1082 */;
-import GPlayAnalyticsStore from "GPlayAnalyticsStore" /* 10118 */;
+import GPlayAnalyticsStore from "GPlayAnalyticsStore" /* 10127 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import SubscriptionStore from "SubscriptionStore" /* 2185 */;
-import IAPStore from "IAPStore" /* 6037 */;
+import IAPStore from "IAPStore" /* 6040 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -45,7 +45,7 @@ let obj = function _validatePurchase() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -67,7 +67,7 @@ let obj = function _validatePurchase() {
               ({ productId: c0, premiumSubscription: c1, offerId: c2, currency: c3, price: c4, isGift: c5 } = closure_0);
               is_gift = 1;
               c6 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else {
             let self;
@@ -110,7 +110,7 @@ let obj = function _validatePurchase() {
             } else {
               price = 0;
               c6 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           }
         } catch (tmp19) {
@@ -268,7 +268,7 @@ export function useHandlePremiumPurchase() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c7;
@@ -337,7 +337,7 @@ export function useHandlePremiumPurchase() {
             price2 = undefined;
             c8 = 1;
             application_id = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else {
           if (1 === tmp4) {
@@ -550,7 +550,7 @@ export function useHandlePremiumPurchase() {
             return obj;
           }
           application_id = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp192) {
         closure_6 = tmp192;

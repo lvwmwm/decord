@@ -1,24 +1,24 @@
-// Module ID: 13704
-// Function ID: 13705
+// Module ID: 13721
+// Function ID: 13722
 // Name: AddPhoneScreens
-// Dependencies: [5, 32, 19, 17, 1389, 13677, 21, 5238, 6937, 575, 1506, 5759, 1113, 7409, 7410, 13676, 563, 7402, 38, 7442, 7357, 2]
+// Dependencies: [5, 32, 19, 17, 1389, 13694, 21, 5242, 6942, 575, 1506, 5762, 1113, 7414, 7415, 13693, 563, 7407, 38, 7447, 7362, 2]
 // Exports: AddPhoneScreen, VerifyPasswordScreen, VerifyPhoneScreen
 
-// Module 13704 (AddPhoneScreens)
+// Module 13721 (AddPhoneScreens)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import NavigatorConstants from "NavigatorConstants" /* 6937 */;
-import RunAfterInteractionsUtils from "RunAfterInteractionsUtils" /* 7402 */;
-import AddPhoneDefault from "AddPhone" /* 7409 */;
-import PhoneActionCreators from "PhoneActionCreators" /* 7410 */;
-import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13676 */;
-import ContactSyncModalStore from "ContactSyncModalStore" /* 13677 */;
+import NavigatorConstants from "NavigatorConstants" /* 6942 */;
+import RunAfterInteractionsUtils from "RunAfterInteractionsUtils" /* 7407 */;
+import AddPhoneDefault from "AddPhone" /* 7414 */;
+import PhoneActionCreators from "PhoneActionCreators" /* 7415 */;
+import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13693 */;
+import ContactSyncModalStore from "ContactSyncModalStore" /* 13694 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const PhoneActionCreatorsDefault = PhoneActionCreators;
@@ -87,7 +87,7 @@ export function VerifyPhoneScreen() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {

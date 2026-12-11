@@ -1,29 +1,29 @@
-// Module ID: 20220
-// Function ID: 20221
+// Module ID: 20251
+// Function ID: 20252
 // Name: RestrictedHoursModal
-// Dependencies: [32, 19, 17, 1389, 21, 5238, 575, 6696, 1634, 20221, 504, 1659, 5785, 1113, 2879, 8037, 5955, 20222, 5396, 5759, 7363, 20223, 5907, 20219, 5753, 12132, 2]
+// Dependencies: [32, 19, 17, 1389, 21, 5242, 575, 6701, 1634, 20252, 504, 1659, 5788, 1113, 2881, 8042, 5958, 20253, 5400, 5762, 7368, 20254, 5910, 20250, 5756, 12145, 2]
 // Exports: default
 
-// Module 20220 (RestrictedHoursModal)
+// Module 20251 (RestrictedHoursModal)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import useBackPressHandlerDefault from "useBackPressHandler" /* 5753 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import timing_timing from "timing/timing" /* 5785 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5907 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6696 */;
-import RestrictedHoursActionCreators from "RestrictedHoursActionCreators" /* 20219 */;
-import useIsInRestrictedHoursDefault from "useIsInRestrictedHours" /* 20223 */;
+import useBackPressHandlerDefault from "useBackPressHandler" /* 5756 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import timing_timing from "timing/timing" /* 5788 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5910 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6701 */;
+import RestrictedHoursActionCreators from "RestrictedHoursActionCreators" /* 20250 */;
+import useIsInRestrictedHoursDefault from "useIsInRestrictedHours" /* 20254 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, currentUser, dependencyMap, importDefault, set, set2, set3, set4;
+let _require, currentUser, dependencyMap, importDefault, set, set2, set3;
 
 let StyleSheet;
 let hasOwnProperty;
@@ -126,7 +126,7 @@ function RestrictedHoursScreen(onLogin) {
     timing_timing;
     Easing3 = _mod1659.Easing;
     set3(withDelay2(2000, withTiming3(1, obj3)));
-    set4 = sharedValue3.set;
+    const set4 = sharedValue3.set;
     const withDelay3 = _mod1659.withDelay;
     _mod1659;
     const obj4 = { duration: 1000, easing: Easing4.bezier(0.1, 0.24, 0.32, 1) };

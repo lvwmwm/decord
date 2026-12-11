@@ -1,10 +1,10 @@
-// Module ID: 10774
-// Function ID: 10775
+// Module ID: 10783
+// Function ID: 10784
 // Name: InstantInviteSendStateStore
 // Dependencies: [560, 1265, 2]
 // Exports: setSendState
 
-// Module 10774 (InstantInviteSendStateStore)
+// Module 10783 (InstantInviteSendStateStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

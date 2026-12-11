@@ -1,10 +1,10 @@
-// Module ID: 16434
-// Function ID: 16435
+// Module ID: 16452
+// Function ID: 16453
 // Name: frameToast
 // Dependencies: [32, 2]
 // Exports: canShowFrameToast
 
-// Module 16434 (frameToast)
+// Module 16452 (frameToast)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

@@ -1,17 +1,17 @@
-// Module ID: 8319
-// Function ID: 8320
+// Module ID: 8324
+// Function ID: 8325
 // Name: InAppReportModal
-// Dependencies: [5, 32, 19, 8320, 21, 7909, 7910, 1113, 8321, 5768, 8400, 8318, 8314, 8315, 7363, 2]
+// Dependencies: [5, 32, 19, 8325, 21, 7914, 7915, 1113, 8326, 5771, 8405, 8323, 8319, 8320, 7368, 2]
 // Exports: default
 
-// Module 8319 (InAppReportModal)
+// Module 8324 (InAppReportModal)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
-import Navigator2 from "Navigator" /* 7363 */;
-import showReportModal from "showReportModal" /* 8314 */;
-import in_app_reports_ReportUtils from "in_app_reports/ReportUtils" /* 8318 */;
-import InAppReportsConstants from "InAppReportsConstants" /* 8320 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 8400 */;
+import Navigator2 from "Navigator" /* 7368 */;
+import showReportModal from "showReportModal" /* 8319 */;
+import in_app_reports_ReportUtils from "in_app_reports/ReportUtils" /* 8323 */;
+import InAppReportsConstants from "InAppReportsConstants" /* 8325 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8405 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -44,7 +44,7 @@ export default function InAppReportModal(initialReportId) {
   let menu;
   let name;
   let screens;
-  const f128753 = (fn) => fn();
+  const f128944 = (fn) => fn();
   ({ reportType: require, menu } = initialReportId);
   ({ afterSubmit: dependencyMap, voiceCallSession: _asyncToGenerator, isEligibleForFeedback: _slicedToArray } = initialReportId);
   react = undefined;
@@ -72,7 +72,7 @@ export default function InAppReportModal(initialReportId) {
     const result = obj.trackCloseReportModalAnalytics(require, c13, first);
     const obj2 = showReportModal;
     obj2.hideReportModal();
-    const item = _undefined2.forEach(f128753);
+    const item = _undefined2.forEach(f128944);
     const tmp3 = require;
     const tmp4 = first;
     const tmp8 = _slicedToArray;
@@ -89,7 +89,7 @@ export default function InAppReportModal(initialReportId) {
   [c13, c14] = tmp4;
   let tmp5 = _slicedToArray(react.useState([]), 2);
   [c15, c16] = tmp5;
-  let tmp7 = menu(5768)(() => {
+  let tmp7 = menu(5771)(() => {
     const obj = FamilyCenterUtils;
     const orFetchLinkedUsers = obj.getOrFetchLinkedUsers();
   });
@@ -115,7 +115,7 @@ export default function InAppReportModal(initialReportId) {
             } else if (arg0 === 2) {
               return { value, done: true };
             } else {
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else {
             try {
@@ -165,7 +165,7 @@ export default function InAppReportModal(initialReportId) {
                   closure_1_17(closure_2);
                 }
                 c4 = 3;
-                return { value: "JSON", done: null };
+                return { value: "IconComponent", done: "IconComponent" };
               }
             } catch (tmp36) {
               c4 = 3;
@@ -183,7 +183,7 @@ export default function InAppReportModal(initialReportId) {
       let result = obj.trackCloseReportModalAnalytics(obj, c13, first);
       const obj2 = showReportModal;
       obj2.hideReportModal();
-      const item = _undefined2.forEach(f128753);
+      const item = _undefined2.forEach(f128944);
       const tmp12 = closure_4;
       const tmp5 = obj;
       const tmp7 = first;

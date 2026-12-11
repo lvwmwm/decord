@@ -1,15 +1,15 @@
-// Module ID: 9974
-// Function ID: 9975
+// Module ID: 9985
+// Function ID: 9986
 // Name: logMessageSendFailure
-// Dependencies: [1071, 5618, 2]
+// Dependencies: [1071, 5621, 2]
 // Exports: getAttachmentMimeTypes, logMessageSendFailure
 
-// Module 9974 (logMessageSendFailure)
+// Module 9985 (logMessageSendFailure)
 import Constants from "Constants" /* 1071 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5618 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
 import size from "module_2" /* 2 */;
 
-const f98811 = (mimeType) => {
+const f98951 = (mimeType) => {
   let str = mimeType.mimeType;
   if (str == null) {
     str = "unknown";
@@ -23,7 +23,7 @@ export function logMessageSendFailure(fileItems) {
   let mapped;
   if (null != fileItems.fileItems) {
     fileItems = fileItems.fileItems;
-    mapped = fileItems.map(f98811);
+    mapped = fileItems.map(f98951);
   } else {
     mapped = [];
   }
@@ -33,5 +33,5 @@ export function logMessageSendFailure(fileItems) {
   obj.trackWithMetadata(AnalyticEvents.SEND_MESSAGE_FAILURE, { failure_code: failureCode, error_message: errorMessage, attachment_mimetypes: mapped });
 }
 export function getAttachmentMimeTypes(items) {
-  return items.map(f98811);
+  return items.map(f98951);
 }

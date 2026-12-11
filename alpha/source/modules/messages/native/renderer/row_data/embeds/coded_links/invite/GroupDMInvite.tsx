@@ -1,16 +1,16 @@
-// Module ID: 14895
-// Function ID: 14896
+// Module ID: 14912
+// Function ID: 14913
 // Name: GroupDMInvite
-// Dependencies: [5087, 5180, 1389, 5870, 8435, 14893, 1113, 14896, 1418, 5855, 2]
+// Dependencies: [5091, 5184, 1389, 5873, 8440, 14910, 1113, 14913, 1418, 5858, 2]
 // Exports: createGroupDMInvite
 
-// Module 14895 (GroupDMInvite)
+// Module 14912 (GroupDMInvite)
 import intl7 from "intl" /* 1113 */;
-import Constants from "Constants" /* 5870 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8435 */;
-import getChannelAndRecipientsFromInviteDefault from "getChannelAndRecipientsFromInvite" /* 14893 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import RelationshipStore from "RelationshipStore" /* 5180 */;
+import Constants from "Constants" /* 5873 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8440 */;
+import getChannelAndRecipientsFromInviteDefault from "getChannelAndRecipientsFromInvite" /* 14910 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import RelationshipStore from "RelationshipStore" /* 5184 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
@@ -72,7 +72,7 @@ export function createGroupDMInvite(invite, arg1, theme) {
   }
   let channelIconSource = null;
   if (null != channel) {
-    const tmp8Result = tmp8(14896);
+    const tmp8Result = tmp8(14913);
     channelIconSource = tmp8Result.getChannelIconSource(channel);
   }
   let uri = null;
@@ -84,7 +84,7 @@ export function createGroupDMInvite(invite, arg1, theme) {
   if (flag) {
     channelName = null;
     if (null != channel) {
-      const tmp8Result5 = tmp8(5855);
+      const tmp8Result5 = tmp8(5858);
       channelName = tmp8Result5.computeChannelName(channel, UserStore, RelationshipStore);
     }
   }
@@ -127,7 +127,7 @@ export function createGroupDMInvite(invite, arg1, theme) {
   if (flag) {
     channelName1 = channelName;
     if (null != channel) {
-      const tmp8Result6 = tmp8(5855);
+      const tmp8Result6 = tmp8(5858);
       channelName1 = tmp8Result6.computeChannelName(channel, UserStore, RelationshipStore);
     }
   }

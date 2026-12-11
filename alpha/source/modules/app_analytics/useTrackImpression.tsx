@@ -1,19 +1,19 @@
-// Module ID: 5766
-// Function ID: 5767
+// Module ID: 5769
+// Function ID: 5770
 // Name: useTrackImpression
-// Dependencies: [19, 5087, 5141, 5270, 1259, 1266, 1258, 572, 5618, 1346, 5767, 5768, 2]
+// Dependencies: [19, 5091, 5145, 5274, 1259, 1266, 1258, 572, 5621, 1346, 5770, 5771, 2]
 // Exports: default
 
-// Module 5766 (useTrackImpression)
+// Module 5769 (useTrackImpression)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtils2 from "AnalyticsUtils" /* 1258 */;
 import _modDef1346 from "module_1346" /* 1346 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5618 */;
-import uniqueIdDefault from "uniqueId" /* 5767 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
+import uniqueIdDefault from "uniqueId" /* 5770 */;
 import react_mod from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5270 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
 import ImpressionStore from "ImpressionStore" /* 1259 */;
 import AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import size from "module_2" /* 2 */;
@@ -135,7 +135,7 @@ export default function useTrackImpression(current) {
   react = react.useRef(undefined);
   const ref2 = react.useRef(undefined);
   const ref3 = react.useRef(undefined);
-  let tmp = obj(5768)(() => {
+  let tmp = obj(5771)(() => {
     if (obj.trackOnInitialLoad) {
       trackImpressionEffect();
     }

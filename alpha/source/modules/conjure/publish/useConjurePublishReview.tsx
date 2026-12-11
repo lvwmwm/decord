@@ -1,27 +1,27 @@
-// Module ID: 19031
-// Function ID: 19032
+// Module ID: 19057
+// Function ID: 19058
 // Name: useConjurePublishReview
-// Dependencies: [5, 32, 19, 5144, 5109, 5170, 1389, 5421, 19023, 7820, 1071, 19032, 19034, 19035, 19036, 504, 19037, 7810, 7841, 19025, 19038, 19026, 9189, 7808, 2]
+// Dependencies: [5, 32, 19, 5148, 5113, 5174, 1389, 5425, 19049, 7825, 1071, 19058, 19060, 19061, 19062, 504, 19063, 7815, 7846, 19051, 19064, 19052, 9200, 7813, 2]
 // Exports: conjurePublishReviewRequest, default
 
-// Module 19031 (useConjurePublishReview)
-import ConjureProjectStore2 from "ConjureProjectStore" /* 5421 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7810 */;
-import conjureAppInServer from "conjureAppInServer" /* 7841 */;
-import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9189 */;
-import conjurePublishReview from "conjurePublishReview" /* 19025 */;
-import useConjureAppIdentityDraftDefault from "useConjureAppIdentityDraft" /* 19032 */;
-import useConjurePreviewDevicePermissionsDefault from "useConjurePreviewDevicePermissions" /* 19035 */;
-import useConjurePublishRemixDefault from "useConjurePublishRemix" /* 19036 */;
+// Module 19057 (useConjurePublishReview)
+import ConjureProjectStore2 from "ConjureProjectStore" /* 5425 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7815 */;
+import conjureAppInServer from "conjureAppInServer" /* 7846 */;
+import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9200 */;
+import conjurePublishReview from "conjurePublishReview" /* 19051 */;
+import useConjureAppIdentityDraftDefault from "useConjureAppIdentityDraft" /* 19058 */;
+import useConjurePreviewDevicePermissionsDefault from "useConjurePreviewDevicePermissions" /* 19061 */;
+import useConjurePublishRemixDefault from "useConjurePublishRemix" /* 19062 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5144 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import PermissionStore from "PermissionStore" /* 5170 */;
+import GuildRoleStore from "GuildRoleStore" /* 5148 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
 import UserStore_mod from "UserStore" /* 1389 */;
-import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19023 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7820 */;
+import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19049 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7825 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -32,7 +32,7 @@ let _require, c5, c6, closure_1, closure_2, constants, constants2, dependencyMap
 let closure_14;
 let closure_15;
 let tmp;
-const useConjureViewPlacementDefault = tmp(19038);
+const useConjureViewPlacementDefault = tmp(19064);
 let UserStore = UserStore_mod;
 const isProjectOwner = ConjureProjectStore2.isProjectOwner;
 ({ ChannelTypes: closure_14, Permissions: closure_15 } = Constants);
@@ -68,7 +68,7 @@ export default function useConjurePublishReview(id, arg1) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c4;
@@ -94,7 +94,7 @@ export default function useConjurePublishReview(id, arg1) {
               closure_2 = undefined;
               c5 = 1;
               c6 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else {
             if (1 === c5) {
@@ -242,7 +242,7 @@ export default function useConjurePublishReview(id, arg1) {
   const trimmed = str.trim();
   let result = null;
   if (tmp16) {
-    const tmp4Result = tmp4(19037);
+    const tmp4Result = tmp4(19063);
     result = tmp4Result.conjureProjectNameError(trimmed);
   }
   UserStore = result;
@@ -251,7 +251,7 @@ export default function useConjurePublishReview(id, arg1) {
   const items3 = [id.id];
   const tmp4Result10 = tmp4(504);
   const stateFromStores1 = tmp4Result10.useStateFromStores(items2, () => ConjureProjectStore.getIntegrationStatus(user.id), items3);
-  const tmp4Result11 = tmp4(7810);
+  const tmp4Result11 = tmp4(7815);
   result1 = tmp4Result11.conjurePendingBotPermissions(stateFromStores1);
   const items4 = [closure_7, closure_6, trimmed];
   const items5 = [tmp19, arg1, result1, id];
@@ -288,7 +288,7 @@ export default function useConjurePublishReview(id, arg1) {
     }
     return items;
   }, items6);
-  const tmp4Result13 = tmp4(19025);
+  const tmp4Result13 = tmp4(19051);
   result2 = tmp4Result13.conjurePublishReviewReason(id, stateFromStores, stateFromStores2);
   const items7 = [stateFromStores2];
   const items8 = [id.id];
@@ -318,9 +318,9 @@ export default function useConjurePublishReview(id, arg1) {
   if (null == tmp28) {
     length = memo1.filter((creates) => creates.creates).length;
   } else {
-    const conjureViewPlacementCreatedChannels = tmp4(19026).conjureViewPlacementCreatedChannels;
+    const conjureViewPlacementCreatedChannels = tmp4(19052).conjureViewPlacementCreatedChannels;
     const draft = tmp28.draft;
-    tmp4(19026);
+    tmp4(19052);
     if (appChannels == null) {
       appChannels = [];
     }
@@ -379,6 +379,7 @@ export default function useConjurePublishReview(id, arg1) {
     includes: memo1,
     placement: tmp28,
     appChannelsPrivate: tmp36,
+    placedChannelsPrivate: tmp37,
     appChannelsPrivateDenied: tmp31,
     devicePermissions: tmp6,
     botPermissions: memo,
@@ -391,12 +392,23 @@ export default function useConjurePublishReview(id, arg1) {
   };
   tmp36 = null;
   if (stateFromStores4) {
-    let obj5 = { isPrivate: tmp14, setPrivate: tmp15, shared: tmp37 };
-    tmp37 = null != tmp28;
-    if (!tmp37) {
-      tmp37 = length > 1;
+    tmp36 = null;
+    if (null == tmp28) {
+      let obj5 = { isPrivate: tmp14, setPrivate: tmp15, shared: length > 1 };
+      tmp36 = obj5;
     }
-    tmp36 = obj5;
+  }
+  tmp37 = null;
+  if (stateFromStores4) {
+    tmp37 = null;
+    if (null != tmp28) {
+      tmp37 = null;
+      if (tmp28.createdAppChannels.length > 0) {
+        let obj6 = { channels: null, setPrivate: null };
+        ({ createdAppChannels: obj15.channels, setAppChannelPrivate: obj15.setPrivate } = tmp28);
+        tmp37 = obj6;
+      }
+    }
   }
   if (tmp31) {
     tmp31 = !stateFromStores4;
@@ -404,15 +416,15 @@ export default function useConjurePublishReview(id, arg1) {
   if ("user" === id.install_scope) {
     let tmp39 = null;
     if (null != stateFromStores6) {
-      let obj6 = { type: "account", user: stateFromStores6 };
-      tmp39 = obj6;
+      let obj7 = { type: "account", user: stateFromStores6 };
+      tmp39 = obj7;
     }
     tmp38 = tmp39;
   } else {
     tmp38 = null;
     if (null != stateFromStores5) {
-      let obj7 = { type: "server", guild: stateFromStores5 };
-      tmp38 = obj7;
+      let obj8 = { type: "server", guild: stateFromStores5 };
+      tmp38 = obj8;
     }
   }
   return obj4;
@@ -422,18 +434,32 @@ export function conjurePublishReviewRequest(arg0) {
   let obj3;
   let placement;
   ({ appChannelsPrivate, placement } = arg0);
+  let wire;
+  if (placement != null) {
+    wire = placement.wire;
+  }
+  if (wire == null) {
+    wire = null;
+  }
+  let flag;
+  if (wire != null) {
+    const app_channels = wire.app_channels;
+    flag = app_channels.some((item) => item.private);
+  }
+  if (flag == null) {
+    flag = false;
+  }
   let isPrivate;
   if (appChannelsPrivate != null) {
     isPrivate = appChannelsPrivate.isPrivate;
   }
-  let wire;
-  const obj = { appChannelsPrivate: true === isPrivate };
-  if (placement != null) {
-    wire = placement.wire;
+  if (!isPrivate) {
+    isPrivate = flag;
   }
+  const obj = { appChannelsPrivate: isPrivate };
   if (null != wire) {
-    obj3 = { viewMounts: placement.wire };
-    const obj2 = { viewMounts: placement.wire };
+    obj3 = { viewMounts: wire };
+    const obj2 = { viewMounts: wire };
   } else {
     obj3 = {};
   }

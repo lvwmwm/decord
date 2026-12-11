@@ -1,22 +1,22 @@
-// Module ID: 18523
-// Function ID: 18524
+// Module ID: 18544
+// Function ID: 18545
 // Name: useWaterwheelsDiscoverFeed
-// Dependencies: [32, 19, 1248, 8970, 502, 1389, 8983, 8982, 504, 8979, 18524, 18529, 18530, 2]
+// Dependencies: [32, 19, 1248, 8981, 502, 1389, 8994, 8993, 504, 8990, 18545, 18550, 18551, 2]
 // Exports: default, useWaterwheelsDiscoverInitialRequest
 
-// Module 18523 (useWaterwheelsDiscoverFeed)
-import DiscoverRequestState from "DiscoverRequestState" /* 8979 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8982 */;
-import useWaterwheelsCardEligibilityDefault from "useWaterwheelsCardEligibility" /* 18524 */;
-import WaterwheelsDiscoverFeedState from "WaterwheelsDiscoverFeedState" /* 18529 */;
-import useWaterwheelsDiscoverGameMetadataDefault from "useWaterwheelsDiscoverGameMetadata" /* 18530 */;
+// Module 18544 (useWaterwheelsDiscoverFeed)
+import DiscoverRequestState from "DiscoverRequestState" /* 8990 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8993 */;
+import useWaterwheelsCardEligibilityDefault from "useWaterwheelsCardEligibility" /* 18545 */;
+import WaterwheelsDiscoverFeedState from "WaterwheelsDiscoverFeedState" /* 18550 */;
+import useWaterwheelsDiscoverGameMetadataDefault from "useWaterwheelsDiscoverGameMetadata" /* 18551 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
-import ICYMIStore from "ICYMIStore" /* 8970 */;
+import ICYMIStore from "ICYMIStore" /* 8981 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1389 */;
-import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8983 */;
+import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8994 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -47,7 +47,7 @@ export default function useWaterwheelsDiscoverFeed(arg0) {
   const items = [ICYMIStore, ApexExperimentStore, AuthenticationStore, UserStore];
   EMPTY_DISCOVER_SNAPSHOT = obj.useStateFromStores(items, () => discoverSnapshot.getDiscoverSnapshot());
   if (!arg0) {
-    EMPTY_DISCOVER_SNAPSHOT = tmp(8979).EMPTY_DISCOVER_SNAPSHOT;
+    EMPTY_DISCOVER_SNAPSHOT = tmp(8990).EMPTY_DISCOVER_SNAPSHOT;
   }
   const tmp3 = useWaterwheelsCardEligibilityDefault();
   importDefault = tmp3;
@@ -93,7 +93,7 @@ export default function useWaterwheelsDiscoverFeed(arg0) {
   }
   const obj3 = { snapshot: tmp13, entries: arr3, status: str2, retry: retryWaterwheelsDiscover };
   if (tmp5) {
-    const tmpResult = tmp(18529);
+    const tmpResult = tmp(18550);
     str2 = tmpResult.getWaterwheelsDiscoverFeedStatus(tmp13, arr3.length);
   } else {
     str2 = "loading";
@@ -192,7 +192,7 @@ export function useWaterwheelsDiscoverInitialRequest(enabled, visible, snapshot)
             obj3 = ICYMIActionCreatorsDefault;
             const tmp4 = importDefault;
             if (shouldRequestWaterwheelsDiscover(obj2)) {
-              const tmp4Result = tmp4(8982);
+              const tmp4Result = tmp4(8993);
               let dehydrated = tmp4Result.fetchDehydrated();
             }
             return result;

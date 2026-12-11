@@ -1,12 +1,12 @@
-// Module ID: 19711
-// Function ID: 19712
+// Module ID: 19742
+// Function ID: 19743
 // Name: ThreadAutoArchiveBottomSheet
-// Dependencies: [19, 5094, 21, 9969, 6940, 1113, 6943, 2]
+// Dependencies: [19, 5098, 21, 9980, 6945, 1113, 6948, 2]
 
-// Module 19711 (ThreadAutoArchiveBottomSheet)
+// Module 19742 (ThreadAutoArchiveBottomSheet)
 import Fragment from "Fragment" /* 21 */;
-import ChannelConstants from "ChannelConstants" /* 5094 */;
-import TableRadioRow from "TableRadioRow" /* 6943 */;
+import ChannelConstants from "ChannelConstants" /* 5098 */;
+import TableRadioRow from "TableRadioRow" /* 6948 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -28,7 +28,7 @@ const memoResult = react.memo(function AutoArchiveDurationOptions(channel) {
   const autoArchiveOptions = obj.getAutoArchiveOptions();
   _require = null != channel && channel.isForumPost() && channel.hasFlag(ChannelFlags.PINNED);
   const hasFlagResult = null != channel && channel.isForumPost() && channel.hasFlag(ChannelFlags.PINNED);
-  const TableRadioGroup = tmp(6940).TableRadioGroup;
+  const TableRadioGroup = tmp(6945).TableRadioGroup;
   const intl = tmp(1113).intl;
   return <TableRadioGroup value={selected} title={title} description={description} accessibilityLabel={intl.string(require("intl").t.H4mGfI)} onChange={onSelectDuration} hasIcons={false}>{autoArchiveOptions.map((value) => jsx(TableRadioRow.TableRadioRow, { value: value.value, disabled, label: value.label }, value.value))}</TableRadioGroup>;
 });

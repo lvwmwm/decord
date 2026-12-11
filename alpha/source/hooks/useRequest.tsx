@@ -1,10 +1,10 @@
-// Module ID: 13172
-// Function ID: 13173
+// Module ID: 13189
+// Function ID: 13190
 // Name: useRequest
-// Dependencies: [5, 32, 19, 1113, 5913, 2]
+// Dependencies: [5, 32, 19, 1113, 5916, 2]
 // Exports: default
 
-// Module 13172 (useRequest)
+// Module 13189 (useRequest)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -39,7 +39,7 @@ export default function useRequest(arg0) {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -55,7 +55,7 @@ export default function useRequest(arg0) {
                 closure_2 = tmp;
                 c5 = 1;
                 c6 = 1;
-                return { value: "formatToPlainString", done: null };
+                return { value: "format", done: null };
               }
             } else if (1 === c5) {
               if (arg0 === 1) {
@@ -99,7 +99,7 @@ export default function useRequest(arg0) {
               c4 = 0;
               closure_130_1(false);
               c6 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             } else if (arg0 === 1) {
               c6 = 3;
               throw value;

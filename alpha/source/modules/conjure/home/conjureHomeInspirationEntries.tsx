@@ -1,12 +1,12 @@
-// Module ID: 19415
-// Function ID: 19416
+// Module ID: 19445
+// Function ID: 19446
 // Name: conjureHomeInspirationEntries
-// Dependencies: [1113, 4379, 2]
+// Dependencies: [1113, 4381, 2]
 // Exports: conjureHomeCategoryLabel, conjureHomeInspirationEntries
 
-// Module 19415 (conjureHomeInspirationEntries)
+// Module 19445 (conjureHomeInspirationEntries)
 import intl22 from "intl" /* 1113 */;
-import _modDef4379 from "module_4379" /* 4379 */;
+import _modDef4381 from "module_4381" /* 4381 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/home/conjureHomeInspirationEntries.tsx");
@@ -14,22 +14,22 @@ const result = size.fileFinishedImporting("modules/conjure/home/conjureHomeInspi
 export function conjureHomeCategoryLabel(category) {
   if ("games" === category) {
     const intl6 = intl22.intl;
-    return intl6.string(_modDef4379["JU01/4"]);
+    return intl6.string(_modDef4381["JU01/4"]);
   } else if ("apps" === category) {
     const intl5 = intl22.intl;
-    return intl5.string(_modDef4379["bvcT/Q"]);
+    return intl5.string(_modDef4381["bvcT/Q"]);
   } else if ("profile_widget" === category) {
     const intl4 = intl22.intl;
-    return intl4.string(_modDef4379.GUb2zA);
+    return intl4.string(_modDef4381.GUb2zA);
   } else if ("overlay_widget" === category) {
     const intl3 = intl22.intl;
-    return intl3.string(_modDef4379.uVOH1p);
+    return intl3.string(_modDef4381.uVOH1p);
   } else if ("automod" === category) {
     const intl2 = intl22.intl;
-    return intl2.string(_modDef4379["+EKk4D"]);
+    return intl2.string(_modDef4381["+EKk4D"]);
   } else if ("chat_bot" === category) {
     const intl = intl22.intl;
-    return intl.string(_modDef4379.KBHZfO);
+    return intl.string(_modDef4381.KBHZfO);
   }
 }
 export function conjureHomeInspirationEntries() {
@@ -54,37 +54,37 @@ export function conjureHomeInspirationEntries() {
   let intl7;
   let intl8;
   let intl9;
-  const obj = { id: "server-calendar", category: "apps", shortPrompt: intl.string(_modDef4379.qbaf5O), fullPrompt: intl2.string(_modDef4379.vo1ZBs), name: intl3.string(_modDef4379.Zx7B6B), authorAvatarSeed: "1" };
+  const obj = { id: "server-calendar", category: "apps", shortPrompt: intl.string(_modDef4381.qbaf5O), fullPrompt: intl2.string(_modDef4381.vo1ZBs), name: intl3.string(_modDef4381.Zx7B6B), authorAvatarSeed: "1" };
   intl = intl22.intl;
   intl2 = intl22.intl;
   intl3 = intl22.intl;
   const items = [obj, , , , , , ];
-  const obj2 = { id: "cowboy-chat-bot", category: "chat_bot", shortPrompt: intl4.string(_modDef4379.i0y7Ld), fullPrompt: intl5.string(_modDef4379.Hddwvt), name: intl6.string(_modDef4379.dLyihE), authorAvatarSeed: "2" };
+  const obj2 = { id: "cowboy-chat-bot", category: "chat_bot", shortPrompt: intl4.string(_modDef4381.i0y7Ld), fullPrompt: intl5.string(_modDef4381.Hddwvt), name: intl6.string(_modDef4381.dLyihE), authorAvatarSeed: "2" };
   intl4 = intl22.intl;
   intl5 = intl22.intl;
   intl6 = intl22.intl;
   items[1] = obj2;
-  const obj3 = { id: "library-voice-channel", category: "games", shortPrompt: intl7.string(_modDef4379.vYjIS6), fullPrompt: intl8.string(_modDef4379["4pASEG"]), name: intl9.string(_modDef4379.e8Jbz3), authorAvatarSeed: "3" };
+  const obj3 = { id: "library-voice-channel", category: "games", shortPrompt: intl7.string(_modDef4381.vYjIS6), fullPrompt: intl8.string(_modDef4381["4pASEG"]), name: intl9.string(_modDef4381.e8Jbz3), authorAvatarSeed: "3" };
   intl7 = intl22.intl;
   intl8 = intl22.intl;
   intl9 = intl22.intl;
   items[2] = obj3;
-  const obj4 = { id: "flappy-discord", category: "games", shortPrompt: intl10.string(_modDef4379.gtX7tS), fullPrompt: intl11.string(_modDef4379["Sfa50+"]), name: intl12.string(_modDef4379.Tbag5k), authorAvatarSeed: "4" };
+  const obj4 = { id: "flappy-discord", category: "games", shortPrompt: intl10.string(_modDef4381.gtX7tS), fullPrompt: intl11.string(_modDef4381["Sfa50+"]), name: intl12.string(_modDef4381.Tbag5k), authorAvatarSeed: "4" };
   intl10 = intl22.intl;
   intl11 = intl22.intl;
   intl12 = intl22.intl;
   items[3] = obj4;
-  const obj5 = { id: "no-yelling", category: "automod", shortPrompt: intl13.string(_modDef4379.H8fuGK), fullPrompt: intl14.string(_modDef4379.XuiHpi), name: intl15.string(_modDef4379["5XJ55E"]), authorAvatarSeed: "5" };
+  const obj5 = { id: "no-yelling", category: "automod", shortPrompt: intl13.string(_modDef4381.H8fuGK), fullPrompt: intl14.string(_modDef4381.XuiHpi), name: intl15.string(_modDef4381["5XJ55E"]), authorAvatarSeed: "5" };
   intl13 = intl22.intl;
   intl14 = intl22.intl;
   intl15 = intl22.intl;
   items[4] = obj5;
-  const obj6 = { id: "what-should-we-play", category: "apps", shortPrompt: intl16.string(_modDef4379.tZv5cM), fullPrompt: intl17.string(_modDef4379.qd87yI), name: intl18.string(_modDef4379["7KvZ91"]), authorAvatarSeed: "6" };
+  const obj6 = { id: "what-should-we-play", category: "apps", shortPrompt: intl16.string(_modDef4381.tZv5cM), fullPrompt: intl17.string(_modDef4381.qd87yI), name: intl18.string(_modDef4381["7KvZ91"]), authorAvatarSeed: "6" };
   intl16 = intl22.intl;
   intl17 = intl22.intl;
   intl18 = intl22.intl;
   items[5] = obj6;
-  const obj7 = { id: "kd-tracker", category: "overlay_widget", shortPrompt: intl19.string(_modDef4379.tqEROk), fullPrompt: intl20.string(_modDef4379.yym7Yj), name: intl21.string(_modDef4379.vRpB6m), authorAvatarSeed: "7" };
+  const obj7 = { id: "kd-tracker", category: "overlay_widget", shortPrompt: intl19.string(_modDef4381.tqEROk), fullPrompt: intl20.string(_modDef4381.yym7Yj), name: intl21.string(_modDef4381.vRpB6m), authorAvatarSeed: "7" };
   intl19 = intl22.intl;
   intl20 = intl22.intl;
   intl21 = intl22.intl;

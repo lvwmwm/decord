@@ -1,11 +1,11 @@
-// Module ID: 16717
-// Function ID: 16718
+// Module ID: 16736
+// Function ID: 16737
 // Name: useUsernameStatus
-// Dependencies: [32, 19, 16718, 2]
+// Dependencies: [32, 19, 16737, 2]
 // Exports: useUsernameStatus
 
-// Module 16717 (useUsernameStatus)
-import useUsernameLiveCheck from "useUsernameLiveCheck" /* 16718 */;
+// Module 16736 (useUsernameStatus)
+import useUsernameLiveCheck from "useUsernameLiveCheck" /* 16737 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

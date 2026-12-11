@@ -1,21 +1,22 @@
-// Module ID: 11181
-// Function ID: 11182
+// Module ID: 11192
+// Function ID: 11193
 // Name: GIFPickerHeader
-// Dependencies: [32, 19, 17, 1071, 21, 5238, 575, 11176, 6985, 1659, 5785, 6690, 8095, 7417, 1113, 7415, 11172, 6860, 11182, 5759, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5242, 575, 11187, 6990, 1659, 5788, 6695, 8100, 7422, 1113, 7420, 11183, 6865, 11193, 5762, 2]
 
-// Module 11181 (GIFPickerHeader)
+// Module 11192 (GIFPickerHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1113 */;
-import timing_timing from "timing/timing" /* 5785 */;
-import InputTypes from "InputTypes" /* 6985 */;
-import GifProvider from "GifProvider" /* 11172 */;
-import gif_picker_GIFPickerUtils from "gif_picker/GIFPickerUtils" /* 11176 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import timing_timing from "timing/timing" /* 5788 */;
+import InputTypes from "InputTypes" /* 6990 */;
+import GifProvider from "GifProvider" /* 11183 */;
+import gif_picker_GIFPickerUtils from "gif_picker/GIFPickerUtils" /* 11187 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -27,7 +28,7 @@ let obj2;
 let obj3;
 let obj4;
 let tmp2;
-const timingPresets = tmp2(6690);
+const timingPresets = tmp2(6695);
 function FavoritesSearch(onQueryChange) {
   let IconButton;
   let accessibilityElementsHidden;
@@ -180,56 +181,58 @@ const memoResult = react.memo(function GIFPickerHeader(arg0) {
   let intl5;
   let items;
   let items1;
-  let obj5;
+  let obj6;
   let onFavoritesQueryChange;
   let onQueryChange;
   let onQueryClear;
   let searchInputRef;
-  let tmp13Result;
+  let stringResult;
+  let tmp12Result;
   ({ categoryType, onQueryClear } = arg0);
   ({ columnWidth, onQueryChange, onFavoritesQueryChange, searchInputRef } = arg0);
   const tmp = closure_10();
-  GifProvider;
-  const obj = { style: tmp.container, children: tmp13Result };
-  if (categoryType === GIFPickerResultTypes.SEARCH) {
-    const obj2 = { size: "md", onChange: onQueryChange, placeholder: tmp5, onClear: onQueryClear, ref: searchInputRef, round: true };
-    tmp13Result = tmp6(tmp2(7415).SearchBar, obj2);
+  const obj = GifProvider;
+  const searchPlaceholder = obj.getSearchPlaceholder();
+  if (categoryType === GIFPickerResultTypes.TRENDING_GIFS) {
+    const intl3 = tmp2(1113).intl;
+    stringResult = intl3.string(tmp2(1113).t.TsWCdW);
+  } else if (categoryType === GIFPickerResultTypes.FAVORITES) {
+    const intl2 = tmp2(1113).intl;
+    stringResult = intl2.string(tmp2(1113).t.k8fFjp);
   } else {
-    let stringResult;
-    const obj3 = { style: tmp.headerContainer, children: items1 };
-    const obj4 = { style: tmp.header, accessibilityRole: "button", onPress: onQueryClear, accessibilityLabel: formatToPlainString(UTypEu, obj5), children: items };
-    const PressableOpacity = tmp2(6860).PressableOpacity;
+    const intl = tmp2(1113).intl;
+    stringResult = intl.string(tmp2(1113).t["5h0QOP"]);
+  }
+  const obj2 = { style: tmp.container, children: tmp12Result };
+  if (categoryType === GIFPickerResultTypes.SEARCH) {
+    const obj3 = { size: "md", onChange: onQueryChange, placeholder: searchPlaceholder, onClear: onQueryClear, ref: searchInputRef, round: true };
+    tmp12Result = tmp7(tmp2(7420).SearchBar, obj3);
+  } else {
+    const obj4 = { style: tmp.headerContainer, children: items1 };
+    const obj5 = { style: tmp.header, accessibilityRole: "button", onPress: onQueryClear, accessibilityLabel: "" + stringResult + ", " + formatToPlainString(UTypEu, obj6), children: items };
+    const PressableOpacity = tmp2(6865).PressableOpacity;
     const intl4 = tmp2(1113).intl;
     formatToPlainString = intl4.formatToPlainString;
-    obj5 = { destination: intl5.string(intl6.t.ffgJrs) };
+    obj6 = { destination: intl5.string(intl6.t.ffgJrs) };
     UTypEu = tmp2(1113).t.UTypEu;
     intl5 = tmp2(1113).intl;
-    const obj6 = { color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, size: "sm" };
-    const ChevronLargeLeftIcon = tmp2(11182).ChevronLargeLeftIcon;
-    items = [metroImportDefault(ChevronLargeLeftIcon, obj6), ];
-    const Text = tmp2(5759).Text;
-    if (categoryType === GIFPickerResultTypes.TRENDING_GIFS) {
-      const intl3 = tmp2(1113).intl;
-      stringResult = intl3.string(tmp2(1113).t.TsWCdW);
-    } else if (categoryType === GIFPickerResultTypes.FAVORITES) {
-      const intl2 = tmp2(1113).intl;
-      stringResult = intl2.string(tmp2(1113).t.k8fFjp);
-    } else {
-      const intl = tmp2(1113).intl;
-      stringResult = intl.string(tmp2(1113).t["5h0QOP"]);
+    const _HermesInternal = HermesInternal;
+    const obj7 = { color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, size: "sm" };
+    const ChevronLargeLeftIcon = tmp2(11193).ChevronLargeLeftIcon;
+    items = [metroImportDefault(ChevronLargeLeftIcon, obj7), ];
+    const obj8 = { variant: "body-sm/semibold", color: "text-default", maxFontSizeMultiplier: 2, children: stringResult };
+    items[1] = metroImportDefault(Text_Text.Text, obj8);
+    items1 = [React4(PressableOpacity, obj5), ];
+    let tmp7Result2 = categoryType === tmp5.FAVORITES;
+    const tmp12 = React4;
+    if (tmp7Result2) {
+      const obj9 = { columnWidth, onQueryChange: onFavoritesQueryChange };
+      tmp7Result2 = tmp7(FavoritesSearch, obj9);
     }
-    const obj7 = { variant: "body-sm/semibold", color: "text-default", maxFontSizeMultiplier: 2, children: stringResult };
-    items[1] = metroImportDefault(Text, obj7);
-    items1 = [React4(PressableOpacity, obj4), ];
-    let tmp6Result2 = categoryType === tmp8.FAVORITES;
-    if (tmp6Result2) {
-      const obj8 = { columnWidth, onQueryChange: onFavoritesQueryChange };
-      tmp6Result2 = tmp6(FavoritesSearch, obj8);
-    }
-    items1[1] = tmp6Result2;
-    tmp13Result = tmp13(tmp7, obj3);
+    items1[1] = tmp7Result2;
+    tmp12Result = tmp12(tmp8, obj4);
   }
-  return metroImportDefault(View, obj);
+  return metroImportDefault(View, obj2);
 });
 let result = size.fileFinishedImporting("modules/gif_picker/native/GIFPickerHeader.tsx");
 

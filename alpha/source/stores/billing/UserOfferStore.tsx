@@ -1,21 +1,21 @@
-// Module ID: 6054
-// Function ID: 6055
+// Module ID: 6057
+// Function ID: 6058
 // Name: UserOfferStore
-// Dependencies: [6055, 6056, 8614, 6058, 1389, 8389, 2185, 1391, 1082, 12, 504, 15274, 2180, 572, 2]
+// Dependencies: [6058, 6059, 8625, 6061, 1389, 8394, 2185, 1391, 1082, 12, 504, 15289, 2180, 572, 2]
 
-// Module 6054 (UserOfferStore)
+// Module 6057 (UserOfferStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1082 */;
 import PremiumUtils from "PremiumUtils" /* 2180 */;
-import PremiumOfferReminderExperiment from "PremiumOfferReminderExperiment" /* 15274 */;
-import DiscountRecord from "DiscountRecord" /* 6055 */;
-import ReferralTrialStore from "ReferralTrialStore" /* 6056 */;
-import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8614 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6058 */;
+import PremiumOfferReminderExperiment from "PremiumOfferReminderExperiment" /* 15289 */;
+import DiscountRecord from "DiscountRecord" /* 6058 */;
+import ReferralTrialStore from "ReferralTrialStore" /* 6059 */;
+import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8625 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6061 */;
 import UserStore from "UserStore" /* 1389 */;
-import EntitlementStore from "EntitlementStore" /* 8389 */;
+import EntitlementStore from "EntitlementStore" /* 8394 */;
 import SubscriptionStore from "SubscriptionStore" /* 2185 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;
@@ -93,6 +93,7 @@ function handleSubscriptionStoreUpdate() {
     const obj = _modDef12;
     closure_19.userDiscountOffers = obj.pick(closure_19.userDiscountOffers, unpackModuleId);
     closure_19.userTrialOffers = {};
+    closure_19.availableNudge = null;
     flag = true;
   }
   return flag;
@@ -103,7 +104,7 @@ function handleReferralTrialStoreUpdate() {
 ({ ANNUAL_DISCOUNT_IDS: c10, CHURN_DISCOUNT_IDS: unpackModuleId, DISCOUNT_OFFERS_REQUIRES_REMINDER_ROLLOUT: closure_12, SubscriptionPlanInfo: map1, SubscriptionTrials: closure_14, TRIAL_OFFERS_REQUIRES_REMINDER_ROLLOUT: closure_15 } = PremiumConstants);
 const OfferTriggerTypes = Constants.OfferTriggerTypes;
 let closure_17 = performance.now();
-let cooldownExpirationTimestamps = { userOffersLastFetchedAtDate: "isArray", userTrialOffers: {}, userDiscountOffers: {}, userDiscounts: "\u{1F1F2}\u{1F1E9}", isFetching: 6, lastFetchSuccessful: 1512, shouldTriggerOffer: "TRANSPARENT", cooldownExpirationTimestamps: { [OfferTriggerTypes.CHANNEL_OPENED]: 0, [OfferTriggerTypes.JOIN_VOICE_CHANNEL]: 0, [OfferTriggerTypes.PREMIUM_UPSELL_VIEWED]: 0, [OfferTriggerTypes.USER_PROFILE_ACTION]: 0, [OfferTriggerTypes.VIDEO_STREAM_ENDED]: 0 } };
+let cooldownExpirationTimestamps = { userOffersLastFetchedAtDate: "isArray", userTrialOffers: {}, userDiscountOffers: {}, userDiscounts: null, isFetching: false, lastFetchSuccessful: null, shouldTriggerOffer: null, cooldownExpirationTimestamps: { [OfferTriggerTypes.CHANNEL_OPENED]: 0, [OfferTriggerTypes.JOIN_VOICE_CHANNEL]: 0, [OfferTriggerTypes.PREMIUM_UPSELL_VIEWED]: 0, [OfferTriggerTypes.USER_PROFILE_ACTION]: 0, [OfferTriggerTypes.VIDEO_STREAM_ENDED]: 0 }, availableNudge: "TRANSPARENT" };
 let closure_19 = cooldownExpirationTimestamps;
 const PersistedStore = get_initializedDefault.PersistedStore;
 class UserOfferStore extends PersistedStore {
@@ -160,7 +161,8 @@ class UserOfferStore extends PersistedStore {
             [tmp, tmp2] = item;
             const items = [tmp, rehydrateDiscountOffer(tmp2)];
             return items;
-          }))
+          })),
+        availableNudge: null
       };
       const tmp2 = obj;
       let tmp3 = userTrialOffers;
@@ -333,6 +335,14 @@ class UserOfferStore extends PersistedStore {
       return someResult;
     });
   }
+  getAvailableNudge() {
+    let availableNudge = null;
+    const obj = PremiumUtils;
+    if (!obj.isPremium(UserStore.getCurrentUser())) {
+      availableNudge = closure_19.availableNudge;
+    }
+    return availableNudge;
+  }
   getAcknowledgedOffers(arg0) {
     let closure_0 = arg0;
     const currentUser = UserStore.getCurrentUser();
@@ -426,6 +436,7 @@ class UserOfferStore extends PersistedStore {
     closure_19.userDiscountOffers = {};
     closure_19.userOffersLastFetchedAtDate = undefined;
     closure_19.isFetching = false;
+    closure_19.availableNudge = null;
     closure_19.shouldTriggerOffer = false;
     closure_19.cooldownExpirationTimestamps = { [closure_1_16.CHANNEL_OPENED]: 0, [closure_1_16.JOIN_VOICE_CHANNEL]: 0, [closure_1_16.PREMIUM_UPSELL_VIEWED]: 0, [closure_1_16.USER_PROFILE_ACTION]: 0, [closure_1_16.VIDEO_STREAM_ENDED]: 0 };
   }
@@ -527,6 +538,15 @@ let items = [
       obj2[OfferTriggerTypes.VIDEO_STREAM_ENDED] = 0;
       return obj;
     }
+  },
+  (arg0) => {
+    let tmp = arg0;
+    if (null != arg0) {
+      const obj = { availableNudge: null };
+      const merged = Object.assign(arg0);
+      tmp = obj;
+    }
+    return tmp;
   }
 ];
 UserOfferStore.migrations = items;
@@ -544,16 +564,18 @@ let obj2 = {
     closure_19.userOffersLastFetchedAtDate = Date.now();
   },
   BILLING_USER_OFFER_FETCH_SUCCESS: function handleUserOfferFetchSuccess(arg0) {
+    let availableNudge;
     let shouldTriggerOffer;
     let userDiscountOffer;
     let userTrialOffer;
-    ({ userTrialOffer, userDiscountOffer, shouldTriggerOffer } = arg0);
+    ({ userTrialOffer, userDiscountOffer, shouldTriggerOffer, availableNudge } = arg0);
     const tmp = null == userTrialOffer && null == userDiscountOffer;
     if (tmp) {
       closure_19.userTrialOffers = {};
       closure_19.userDiscountOffers = {};
       closure_19.userOffersLastFetchedAtDate = undefined;
       closure_19.isFetching = false;
+      closure_19.availableNudge = null;
       if (!shouldTriggerOffer) {
         closure_19.shouldTriggerOffer = false;
         cooldownExpirationTimestamps = {};
@@ -575,11 +597,16 @@ let obj2 = {
     closure_19.userOffersLastFetchedAtDate = Date.now();
     closure_19.isFetching = false;
     closure_19.lastFetchSuccessful = true;
-    const tmp14 = closure_19;
+    const tmp15 = closure_19;
     if (shouldTriggerOffer == null) {
       shouldTriggerOffer = false;
     }
-    tmp14.shouldTriggerOffer = shouldTriggerOffer;
+    tmp15.shouldTriggerOffer = shouldTriggerOffer;
+    const tmp16 = closure_19;
+    if (availableNudge == null) {
+      availableNudge = null;
+    }
+    tmp16.availableNudge = availableNudge;
   },
   BILLING_USER_OFFER_ACKNOWLEDGED_SUCCESS: function handleUserOfferAcknowledgedSuccess(arg0) {
     let userDiscount;
@@ -605,6 +632,7 @@ let obj2 = {
     closure_19.userDiscountOffers = {};
     closure_19.userOffersLastFetchedAtDate = undefined;
     closure_19.isFetching = false;
+    closure_19.availableNudge = null;
     closure_19.shouldTriggerOffer = false;
     closure_19.cooldownExpirationTimestamps = { [closure_1_16.CHANNEL_OPENED]: 0, [closure_1_16.JOIN_VOICE_CHANNEL]: 0, [closure_1_16.PREMIUM_UPSELL_VIEWED]: 0, [closure_1_16.USER_PROFILE_ACTION]: 0, [closure_1_16.VIDEO_STREAM_ENDED]: 0 };
     closure_19.userOffersLastFetchedAtDate = Date.now();
@@ -650,10 +678,12 @@ let obj2 = {
       closure_19.userTrialOffers[userTrialOffer.trialId] = userTrialOffer;
       closure_19.userDiscountOffers = {};
       closure_19.shouldTriggerOffer = false;
+      closure_19.availableNudge = null;
     } else if (null != userDiscountOffer) {
       closure_19.userDiscountOffers[userDiscountOffer.discountId] = userDiscountOffer;
       closure_19.userTrialOffers = {};
       closure_19.shouldTriggerOffer = false;
+      closure_19.availableNudge = null;
     } else if (true === triggerSuccess) {
       closure_19.shouldTriggerOffer = false;
     }
@@ -666,6 +696,7 @@ let obj2 = {
     closure_19.userDiscountOffers = {};
     closure_19.userOffersLastFetchedAtDate = undefined;
     closure_19.isFetching = false;
+    closure_19.availableNudge = null;
     closure_19.shouldTriggerOffer = false;
     closure_19.cooldownExpirationTimestamps = { [closure_1_16.CHANNEL_OPENED]: 0, [closure_1_16.JOIN_VOICE_CHANNEL]: 0, [closure_1_16.PREMIUM_UPSELL_VIEWED]: 0, [closure_1_16.USER_PROFILE_ACTION]: 0, [closure_1_16.VIDEO_STREAM_ENDED]: 0 };
   }

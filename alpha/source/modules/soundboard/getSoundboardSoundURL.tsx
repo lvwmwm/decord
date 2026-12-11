@@ -1,10 +1,10 @@
-// Module ID: 16477
-// Function ID: 16478
+// Module ID: 16495
+// Function ID: 16496
 // Name: getSoundboardSoundURL
 // Dependencies: [1071, 2]
 // Exports: default
 
-// Module 16477 (getSoundboardSoundURL)
+// Module 16495 (getSoundboardSoundURL)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

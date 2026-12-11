@@ -1,11 +1,11 @@
-// Module ID: 17799
-// Function ID: 17800
+// Module ID: 17820
+// Function ID: 17821
 // Name: DevToolsProfilingUseStateFromStores
-// Dependencies: [32, 19, 21, 17800, 5759, 6942, 7706, 6851, 6971, 12164, 11191, 17801, 5975, 1113, 2]
+// Dependencies: [32, 19, 21, 17821, 5762, 6947, 7711, 6856, 6976, 12179, 11202, 17822, 5978, 1113, 2]
 // Exports: DevToolsProfilingUseStateFromStores
 
-// Module 17799 (DevToolsProfilingUseStateFromStores)
-import useStateFromStoresPerformanceDebugging from "useStateFromStoresPerformanceDebugging" /* 17800 */;
+// Module 17820 (DevToolsProfilingUseStateFromStores)
+import useStateFromStoresPerformanceDebugging from "useStateFromStoresPerformanceDebugging" /* 17821 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

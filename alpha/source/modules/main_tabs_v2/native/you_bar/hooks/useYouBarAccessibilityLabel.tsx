@@ -1,23 +1,23 @@
-// Module ID: 18687
-// Function ID: 18688
+// Module ID: 18709
+// Function ID: 18710
 // Name: useYouBarAccessibilityLabel
-// Dependencies: [5819, 5087, 5170, 5620, 5180, 7796, 5443, 1071, 5293, 5062, 10618, 8705, 504, 10616, 10617, 10624, 1113, 5621, 10627, 2]
+// Dependencies: [5822, 5091, 5174, 5623, 5184, 7801, 5447, 1071, 5297, 5066, 10627, 8716, 504, 10625, 10626, 10633, 1113, 5624, 10636, 2]
 // Exports: useYouBarAccessibilityLabel
 
-// Module 18687 (useYouBarAccessibilityLabel)
+// Module 18709 (useYouBarAccessibilityLabel)
 import Constants from "Constants" /* 1071 */;
-import UserUtils from "UserUtils" /* 5293 */;
-import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10616 */;
-import useUserVoiceActivity from "useUserVoiceActivity" /* 10617 */;
-import isGameActivityDefault from "isGameActivity" /* 10624 */;
-import getActivityStatusTextDefault from "getActivityStatusText" /* 10627 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5819 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import PermissionStore from "PermissionStore" /* 5170 */;
-import PresenceStore from "PresenceStore" /* 5620 */;
-import RelationshipStore from "RelationshipStore" /* 5180 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7796 */;
-import VoiceStateStore from "VoiceStateStore" /* 5443 */;
+import UserUtils from "UserUtils" /* 5297 */;
+import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10625 */;
+import useUserVoiceActivity from "useUserVoiceActivity" /* 10626 */;
+import isGameActivityDefault from "isGameActivity" /* 10633 */;
+import getActivityStatusTextDefault from "getActivityStatusText" /* 10636 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
+import PresenceStore from "PresenceStore" /* 5623 */;
+import RelationshipStore from "RelationshipStore" /* 5184 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7801 */;
+import VoiceStateStore from "VoiceStateStore" /* 5447 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -31,7 +31,7 @@ export function useYouBarAccessibilityLabel(stateFromStores) {
   let closure_2;
   let id;
   const tmp = dependencyMap;
-  let obj = id(5293);
+  let obj = id(5297);
   _require = obj.useName(stateFromStores);
   id = undefined;
   if (stateFromStores != null) {
@@ -45,15 +45,15 @@ export function useYouBarAccessibilityLabel(stateFromStores) {
     text = setting.text;
   }
   let tmp7 = null;
-  const useGameMentionsAsPlainText = tmp3(10618).useGameMentionsAsPlainText;
-  tmp3(10618);
+  const useGameMentionsAsPlainText = tmp3(10627).useGameMentionsAsPlainText;
+  tmp3(10627);
   if ("" !== text) {
     tmp7 = text;
   }
   dependencyMap = useGameMentionsAsPlainText(tmp7);
   let primaryGuild;
-  const getUserPrimaryGuild = tmp3(8705).getUserPrimaryGuild;
-  tmp3(8705);
+  const getUserPrimaryGuild = tmp3(8716).getUserPrimaryGuild;
+  tmp3(8716);
   if (stateFromStores != null) {
     primaryGuild = stateFromStores.primaryGuild;
   }

@@ -1,17 +1,17 @@
-// Module ID: 13642
-// Function ID: 13643
+// Module ID: 13659
+// Function ID: 13660
 // Name: ChatPlaceholder
-// Dependencies: [19, 17, 9926, 21, 5238, 575, 1634, 7347, 1500, 6699, 1659, 13643, 13644, 13645, 2]
+// Dependencies: [19, 17, 9937, 21, 5242, 575, 1634, 7352, 1500, 6704, 1659, 13660, 13661, 13662, 2]
 
-// Module 13642 (ChatPlaceholder)
+// Module 13659 (ChatPlaceholder)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 9926 */;
-import getChatPlaceholderRowHeightDefault from "getChatPlaceholderRowHeight" /* 13644 */;
-import ChatPlaceholderRowDefault from "ChatPlaceholderRow" /* 13645 */;
+import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 9937 */;
+import getChatPlaceholderRowHeightDefault from "getChatPlaceholderRowHeight" /* 13661 */;
+import ChatPlaceholderRowDefault from "ChatPlaceholderRow" /* 13662 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -47,8 +47,8 @@ const memoResult = react.memo(function ChatPlaceholder(screenIndex) {
   const rect = height(1634)();
   let sum = rect.top + rect.bottom;
   dependencyMap = sum;
-  let diff = height(7347)({ isKeyboardAwareOnAndroid: false, includeKeyboardHeight: true }).insets.bottom - rect.bottom;
-  const tmp7 = height(6699)(diff);
+  let diff = height(7352)({ isKeyboardAwareOnAndroid: false, includeKeyboardHeight: true }).insets.bottom - rect.bottom;
+  const tmp7 = height(6704)(diff);
   let obj = require("module_1659");
   let items = [closure_7, tmp2, tmp7];
   let c0;
@@ -78,7 +78,7 @@ const memoResult = react.memo(function ChatPlaceholder(screenIndex) {
     return tmp2;
   }, []);
   const items2 = [height, sum, tmp2, callback];
-  const tmp13 = tmp3(13643)({ visible: true, animated: true });
+  const tmp13 = tmp3(13660)({ visible: true, animated: true });
   const memo = callback.useMemo(() => {
     let diff;
     const items = [];

@@ -1,36 +1,36 @@
-// Module ID: 18298
-// Function ID: 18299
+// Module ID: 18319
+// Function ID: 18320
 // Name: useHappeningNowData
-// Dependencies: [32, 19, 5086, 5813, 15638, 5869, 5092, 8621, 5819, 502, 7795, 5087, 5168, 5109, 5170, 5620, 5180, 6097, 1389, 5443, 17418, 1071, 10596, 504, 18299, 18300, 12135, 12136, 572, 11616, 10, 12, 5901, 18301, 18302, 18303, 9359, 18304, 10714, 1257, 6704, 2]
+// Dependencies: [32, 19, 5090, 5816, 15655, 5872, 5096, 8632, 5822, 502, 7800, 5091, 5172, 5113, 5174, 5623, 5184, 6100, 1389, 5447, 17439, 1071, 10605, 504, 18320, 18321, 12148, 12149, 572, 11628, 10, 12, 5904, 18322, 18323, 18324, 9370, 18325, 10723, 1257, 6709, 2]
 // Exports: default
 
-// Module 18298 (useHappeningNowData)
+// Module 18319 (useHappeningNowData)
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildChannelStore2 from "GuildChannelStore" /* 5168 */;
-import ChannelMemberStore2 from "ChannelMemberStore" /* 7795 */;
-import GuildSubscriptionsActionCreators from "GuildSubscriptionsActionCreators" /* 12135 */;
-import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12136 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 17418 */;
-import ActiveChannelsActionCreators from "ActiveChannelsActionCreators" /* 18299 */;
+import GuildChannelStore2 from "GuildChannelStore" /* 5172 */;
+import ChannelMemberStore2 from "ChannelMemberStore" /* 7800 */;
+import GuildSubscriptionsActionCreators from "GuildSubscriptionsActionCreators" /* 12148 */;
+import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12149 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 17439 */;
+import ActiveChannelsActionCreators from "ActiveChannelsActionCreators" /* 18320 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5086 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5813 */;
-import ActiveChannelsStore from "ActiveChannelsStore" /* 15638 */;
-import GuildScheduledEventStore_mod from "GuildScheduledEventStore" /* 5869 */;
-import StageInstanceStore from "StageInstanceStore" /* 5092 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8621 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5819 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5090 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
+import ActiveChannelsStore from "ActiveChannelsStore" /* 15655 */;
+import GuildScheduledEventStore_mod from "GuildScheduledEventStore" /* 5872 */;
+import StageInstanceStore from "StageInstanceStore" /* 5096 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8632 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import PermissionStore from "PermissionStore" /* 5170 */;
-import PresenceStore from "PresenceStore" /* 5620 */;
-import RelationshipStore from "RelationshipStore" /* 5180 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6097 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
+import PresenceStore from "PresenceStore" /* 5623 */;
+import RelationshipStore from "RelationshipStore" /* 5184 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5443 */;
+import VoiceStateStore from "VoiceStateStore" /* 5447 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -67,7 +67,7 @@ export default function useHappeningNowData(has, guildId) {
   let first;
   let stateFromStores3;
   let stateFromStores7;
-  const f115795 = (kind) => {
+  const f115953 = (kind) => {
     kind = kind.kind;
     return "active-channel" === kind || "voice" === kind || "live-guild-stage" === kind || "unified-vc" === kind || "embedded-activity" === kind;
   };
@@ -795,7 +795,7 @@ export default function useHappeningNowData(has, guildId) {
     } else {
       const arr = callback3();
       if (null != guildId) {
-        const obj = { type: "GUILD_HEADER_ACTIVE_CHANNELS_COUNT", count: arr.filter(f115795).length, guildId: tmp3 };
+        const obj = { type: "GUILD_HEADER_ACTIVE_CHANNELS_COUNT", count: arr.filter(f115953).length, guildId: tmp3 };
         const dispatch = DispatcherDefault.dispatch;
         DispatcherDefault;
         dispatch(obj);
@@ -808,7 +808,7 @@ export default function useHappeningNowData(has, guildId) {
     const arr = callback3();
     const tmp = closure_27(arr);
     if (null != guildId) {
-      const obj = { type: "GUILD_HEADER_ACTIVE_CHANNELS_COUNT", count: arr.filter(f115795).length, guildId: tmp2 };
+      const obj = { type: "GUILD_HEADER_ACTIVE_CHANNELS_COUNT", count: arr.filter(f115953).length, guildId: tmp2 };
       const dispatch = DispatcherDefault.dispatch;
       DispatcherDefault;
       dispatch(obj);

@@ -1,16 +1,16 @@
-// Module ID: 11893
-// Function ID: 11894
+// Module ID: 11906
+// Function ID: 11907
 // Name: useFetchSocialLayerStorefrontEmbedWishlist
-// Dependencies: [19, 7842, 8781, 502, 1389, 504, 8790, 8788, 8787, 2]
+// Dependencies: [19, 7847, 8792, 502, 1389, 504, 8801, 8799, 8798, 2]
 // Exports: useFetchSocialLayerStorefrontEmbedWishlist
 
-// Module 11893 (useFetchSocialLayerStorefrontEmbedWishlist)
-import WishlistFetchSource from "WishlistFetchSource" /* 8787 */;
-import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8788 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8790 */;
+// Module 11906 (useFetchSocialLayerStorefrontEmbedWishlist)
+import WishlistFetchSource from "WishlistFetchSource" /* 8798 */;
+import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8799 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8801 */;
 import react from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7842 */;
-import WishlistStore from "WishlistStore" /* 8781 */;
+import UserProfileStore from "UserProfileStore" /* 7847 */;
+import WishlistStore from "WishlistStore" /* 8792 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
@@ -18,7 +18,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require;
 
-let closure_8 = { user: "Array", profile: "formatToPlainString", wishlistId: "defineProperty", wishlist: "app", updatedAt: "overlay", storedUpdatedAt: "profile_widget", fetching: "bot", error: "automod" };
+let closure_8 = { user: "Array", profile: "format", wishlistId: "default", wishlist: "app", updatedAt: "overlay", storedUpdatedAt: "profile_widget", fetching: "bot", error: "automod" };
 const result = size.fileFinishedImporting("modules/slayer_storefront/native/useFetchSocialLayerStorefrontEmbedWishlist.tsx");
 
 export function useFetchSocialLayerStorefrontEmbedWishlist(arg0) {

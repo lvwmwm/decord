@@ -1,13 +1,13 @@
-// Module ID: 16826
-// Function ID: 16827
+// Module ID: 16845
+// Function ID: 16846
 // Name: AccountDeleteSetting
-// Dependencies: [8475, 16827, 11856, 1113, 2]
+// Dependencies: [8480, 16846, 11869, 1113, 2]
 
-// Module 16826 (AccountDeleteSetting)
+// Module 16845 (AccountDeleteSetting)
 import intl2 from "intl" /* 1113 */;
-import SettingsConstants from "SettingsConstants" /* 8475 */;
-import handleDisableAccountDefault from "handleDisableAccount" /* 16827 */;
-import SettingBuilders from "SettingBuilders" /* 11856 */;
+import SettingsConstants from "SettingsConstants" /* 8480 */;
+import handleDisableAccountDefault from "handleDisableAccount" /* 16846 */;
+import SettingBuilders from "SettingBuilders" /* 11869 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

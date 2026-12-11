@@ -1,14 +1,14 @@
-// Module ID: 12245
-// Function ID: 12246
+// Module ID: 12262
+// Function ID: 12263
 // Name: GamesActionCreators
-// Dependencies: [5, 1071, 12246, 12247, 9359, 5947, 572, 1287, 12248, 12250, 12251, 2]
+// Dependencies: [5, 1071, 12263, 12264, 9370, 5950, 572, 1287, 12265, 12267, 12268, 2]
 
-// Module 12245 (GamesActionCreators)
+// Module 12262 (GamesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LinkingDefault from "Linking" /* 5947 */;
-import Constants2 from "Constants" /* 12246 */;
-import getOrFetchApplicationDefault from "getOrFetchApplication" /* 12247 */;
-import fetchDetectableGamesDefault from "fetchDetectableGames" /* 12248 */;
+import LinkingDefault from "Linking" /* 5950 */;
+import Constants2 from "Constants" /* 12263 */;
+import getOrFetchApplicationDefault from "getOrFetchApplication" /* 12264 */;
+import fetchDetectableGamesDefault from "fetchDetectableGames" /* 12265 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -181,7 +181,7 @@ obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {

@@ -1,16 +1,16 @@
-// Module ID: 16357
-// Function ID: 16358
+// Module ID: 16375
+// Function ID: 16376
 // Name: guildVoice
-// Dependencies: [5087, 5109, 5170, 5917, 1071, 5875, 7785, 2]
+// Dependencies: [5091, 5113, 5174, 5920, 1071, 5878, 7790, 2]
 // Exports: getGuildVoiceChannel, isGuildVoiceSocket
 
-// Module 16357 (guildVoice)
-import OAuth2Scopes from "OAuth2Scopes" /* 5875 */;
-import Constants2 from "Constants" /* 5917 */;
-import RPCErrorDefault from "RPCError" /* 7785 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import PermissionStore from "PermissionStore" /* 5170 */;
+// Module 16375 (guildVoice)
+import OAuth2Scopes from "OAuth2Scopes" /* 5878 */;
+import Constants2 from "Constants" /* 5920 */;
+import RPCErrorDefault from "RPCError" /* 7790 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

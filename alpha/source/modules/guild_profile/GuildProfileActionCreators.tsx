@@ -1,18 +1,18 @@
-// Module ID: 9207
-// Function ID: 9208
+// Module ID: 9218
+// Function ID: 9219
 // Name: GuildProfileActionCreators
-// Dependencies: [5, 5271, 5150, 9205, 1071, 572, 1287, 6657, 5912, 1258, 2]
+// Dependencies: [5, 5275, 5154, 9216, 1071, 572, 1287, 6660, 5915, 1258, 2]
 // Exports: fetchGuildTopGames, getGuildProfile, saveGuildProfile, setGuildProfileVisibility, trackGuildProfileViewed
 
-// Module 9207 (GuildProfileActionCreators)
+// Module 9218 (GuildProfileActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5912 */;
-import GuildProfileBuilders from "GuildProfileBuilders" /* 6657 */;
-import GuildProfileStore2 from "GuildProfileStore" /* 9205 */;
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5915 */;
+import GuildProfileBuilders from "GuildProfileBuilders" /* 6660 */;
+import GuildProfileStore2 from "GuildProfileStore" /* 9216 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5271 */;
-import GuildMemberStore from "GuildMemberStore" /* 5150 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5275 */;
+import GuildMemberStore from "GuildMemberStore" /* 5154 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -38,7 +38,7 @@ let obj = function _fetchGuildTopGames() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {

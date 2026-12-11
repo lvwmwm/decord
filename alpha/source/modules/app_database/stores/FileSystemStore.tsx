@@ -1,14 +1,14 @@
-// Module ID: 9746
-// Function ID: 9747
+// Module ID: 9757
+// Function ID: 9758
 // Name: FileSystemStore
-// Dependencies: [5, 3, 1088, 504, 572, 5116, 2]
+// Dependencies: [5, 3, 1088, 504, 572, 5120, 2]
 
-// Module 9746 (FileSystemStore)
+// Module 9757 (FileSystemStore)
 import LoggerDefault from "Logger" /* 3 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5116 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5120 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -62,7 +62,7 @@ function refresh() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -123,7 +123,7 @@ function refresh() {
             }
           }
           isLowDisk = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp37) {
         isLowDisk = 3;

@@ -1,19 +1,19 @@
-// Module ID: 13113
-// Function ID: 13114
+// Module ID: 13130
+// Function ID: 13131
 // Name: DetailsHeader
-// Dependencies: [32, 19, 17, 21, 5238, 575, 1659, 12236, 13114, 9948, 5899, 6704, 5759, 1113, 5785, 6690, 1712, 6919, 5786, 1091, 2]
+// Dependencies: [32, 19, 17, 21, 5242, 575, 1659, 12253, 13131, 9959, 5902, 6709, 5762, 1113, 5788, 6695, 1712, 6924, 5789, 1091, 2]
 
-// Module 13113 (DetailsHeader)
+// Module 13130 (DetailsHeader)
 import nativeDefault from "native" /* 575 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import timing_timing from "timing/timing" /* 5785 */;
-import timingPresets from "timingPresets" /* 6690 */;
-import BioMarkupUtils from "BioMarkupUtils" /* 13114 */;
+import timing_timing from "timing/timing" /* 5788 */;
+import timingPresets from "timingPresets" /* 6695 */;
+import BioMarkupUtils from "BioMarkupUtils" /* 13131 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, set, set2;
@@ -91,7 +91,7 @@ const memoResult = react.memo(function DetailsHeader(viewContainerStyle) {
   let closure_18;
   viewContainerStyle = viewContainerStyle.viewContainerStyle;
   let tmp = ref2();
-  let obj = ref(12236);
+  let obj = ref(12253);
   const isPartnerApplicationResult = obj.isPartnerApplication(application);
   ref = react.useRef(null);
   let tmp7 = first1(react.useState(false), 2);
@@ -118,9 +118,9 @@ const memoResult = react.memo(function DetailsHeader(viewContainerStyle) {
   DetailsHeaderTsx1.__workletHash = 9372666213791;
   DetailsHeaderTsx1.__initData = tmp12;
   const animatedStyle = obj4.useAnimatedStyle(DetailsHeaderTsx1);
-  const tmp2Result = ref(12236);
+  const tmp2Result = ref(12253);
   const sectionName = tmp2Result.getSectionName(application);
-  const tmp2Result3 = ref(12236);
+  const tmp2Result3 = ref(12253);
   str = tmp2Result3.getSectionDescription(application);
   let tmp30Result5 = null != str;
   if (tmp30Result5) {
@@ -148,10 +148,10 @@ const memoResult = react.memo(function DetailsHeader(viewContainerStyle) {
     }
     return result;
   }, items2);
-  const tmp2Result4 = ref(9948);
+  const tmp2Result4 = ref(9959);
   isScreenLandscape = tmp2Result4.useIsScreenLandscape();
   const tmp25 = first;
-  const tmp26 = first(5899)(isScreenLandscape);
+  const tmp26 = first(5902)(isScreenLandscape);
   closure_18 = tmp26;
   const items3 = [isScreenLandscape, tmp26];
   const effect = obj2.useEffect(() => {
@@ -162,7 +162,7 @@ const memoResult = react.memo(function DetailsHeader(viewContainerStyle) {
     }
   }, items3);
   let tmp29 = first;
-  first(6704)(ref);
+  first(6709)(ref);
   if (first) {
     tmp29 = !first1;
   }
@@ -190,14 +190,14 @@ const memoResult = react.memo(function DetailsHeader(viewContainerStyle) {
   const tmp31 = num3;
   if (!hideName) {
     const obj8 = { style: tmp.nameText, variant: "heading-lg/semibold", color: "text-default", lineClamp: 1, children: sectionName };
-    tmp32Result = tmp32(tmp2(5759).Heading, obj8);
+    tmp32Result = tmp32(tmp2(5762).Heading, obj8);
   }
   items6 = [tmp32Result, ];
   let tmp32Result5 = null;
   if (isPartnerApplicationResult) {
     const obj9 = { style: tmp.partnerLabelWrapper, children: num2(Text, obj10) };
     obj10 = { variant: "body-xs/medium", color: "text-default", children: intl.string(ref(1113).t.LO4f0P) };
-    Text = tmp2(5759).Text;
+    Text = tmp2(5762).Text;
     intl = tmp2(1113).intl;
     tmp32Result5 = tmp32(tmp33, obj9);
   }
@@ -254,7 +254,7 @@ const memoResult = react.memo(function DetailsHeader(viewContainerStyle) {
       accessibilityRole: "button",
       children: items12
     };
-    const tmp25Result = tmp25(6919);
+    const tmp25Result = tmp25(6924);
     if (tmp29) {
       const obj13 = { style: absoluteFill, children: items8 };
       obj12.style = tmp.maskFill;
@@ -269,7 +269,7 @@ const memoResult = react.memo(function DetailsHeader(viewContainerStyle) {
       const obj16 = { style: tmp.maskFill };
       items10 = [num2(tmp33, obj16), , ];
       const obj17 = { start: ref(1091).HorizontalGradient.START, end: ref(1091).HorizontalGradient.END, colors, style: tmp.maskFade };
-      const tmp25Result2 = tmp25(5786);
+      const tmp25Result2 = tmp25(5789);
       items10[1] = num2(tmp25Result2, obj17);
       if (num2 == null) {
         num2 = 0;
@@ -285,7 +285,7 @@ const memoResult = react.memo(function DetailsHeader(viewContainerStyle) {
       tmp32Result6 = tmp32(tmp33, obj12);
     }
     const obj20 = { maskElement: tmp32Result6, children: num2(Text2, obj21) };
-    Text2 = tmp2(5759).Text;
+    Text2 = tmp2(5762).Text;
     obj21 = { variant: "body-sm/medium", color: "text-default", lineClamp: num4, children: memo };
     items12 = [num2(tmp25Result, obj20), , ];
     let tmp32Result7 = null;
@@ -301,7 +301,7 @@ const memoResult = react.memo(function DetailsHeader(viewContainerStyle) {
         color: "text-brand",
         children: items13
       };
-      Text3 = tmp2(5759).Text;
+      Text3 = tmp2(5762).Text;
       const intl2 = tmp2(1113).intl;
       items13 = ["\u2026 ", intl2.string(tmp2(1113).t["OBCR+p"])];
       tmp32Result7 = tmp32(tmp33, obj22);
@@ -312,7 +312,7 @@ const memoResult = react.memo(function DetailsHeader(viewContainerStyle) {
       tmp32Result8 = null;
       if (first1) {
         const obj24 = { variant: "body-sm/medium", color: "text-brand", style: tmp.collapseDescriptionCTA, children: intl3.string(ref(1113).t.D5xGUK) };
-        const Text4 = tmp2(5759).Text;
+        const Text4 = tmp2(5762).Text;
         intl3 = tmp2(1113).intl;
         tmp32Result8 = tmp32(Text4, obj24);
       }
@@ -339,7 +339,7 @@ const memoResult = react.memo(function DetailsHeader(viewContainerStyle) {
     let tmp32Result9 = !hideName;
     if (tmp32Result9) {
       const obj26 = { variant: "heading-lg/semibold", color: "text-default", children: sectionName };
-      tmp32Result9 = tmp32(tmp2(5759).Heading, obj26);
+      tmp32Result9 = tmp32(tmp2(5762).Heading, obj26);
     }
     items16 = [tmp32Result9, ];
     if (tmp30Result5) {
@@ -364,9 +364,9 @@ const memoResult = react.memo(function DetailsHeader(viewContainerStyle) {
         children: memo
       };
       tmp47 = !hideName && tmp.descriptionContainer;
-      items17 = [num2(tmp2(5759).Text, obj28), ];
+      items17 = [num2(tmp2(5762).Text, obj28), ];
       const obj29 = { variant: "body-sm/medium", color: "text-brand", style: tmp.collapseDescriptionCTA, children: intl4.string(ref(1113).t.D5xGUK) };
-      const Text5 = tmp2(5759).Text;
+      const Text5 = tmp2(5762).Text;
       intl4 = tmp2(1113).intl;
       items17[1] = num2(Text5, obj29);
       tmp30Result5 = tmp30(tmp33, obj27);

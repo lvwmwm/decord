@@ -1,14 +1,14 @@
-// Module ID: 11582
-// Function ID: 11583
+// Module ID: 11594
+// Function ID: 11595
 // Name: SavedMessagesActions
-// Dependencies: [5, 11579, 1071, 1287, 11575, 572, 2]
+// Dependencies: [5, 11591, 1071, 1287, 11587, 572, 2]
 // Exports: deleteSavedMessage, fetchAndUpdateSavedMessages, fetchBookmarks, upsertSavedMessage
 
-// Module 11582 (SavedMessagesActions)
+// Module 11594 (SavedMessagesActions)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11579 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11591 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4, c6, c7, c8, results;
@@ -28,7 +28,7 @@ let obj = function _upsertSavedMessage() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -110,7 +110,7 @@ obj = function _fetchSavedMessages() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c2;
@@ -169,7 +169,7 @@ obj = function _fetchSavedMessages() {
             return obj10;
           } else {
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else if (arg0 === 1) {
           c4 = 3;
@@ -240,7 +240,7 @@ obj = function _fetchBookmarks() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c5;
@@ -275,7 +275,7 @@ obj = function _fetchBookmarks() {
             body = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else if (1 === tmp4) {
           if (arg0 === 1) {
@@ -360,7 +360,7 @@ obj = function _fetchBookmarks() {
             dispatch(obj17);
           }
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp45) {
         if (0 === c5) {

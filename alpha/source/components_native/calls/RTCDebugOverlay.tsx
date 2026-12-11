@@ -1,30 +1,30 @@
-// Module ID: 14514
-// Function ID: 14515
+// Module ID: 14531
+// Function ID: 14532
 // Name: RTCDebugOverlay
-// Dependencies: [19, 17, 5087, 5109, 5447, 5468, 5815, 1389, 5449, 21, 5238, 5235, 575, 1188, 504, 5855, 14515, 5469, 7619, 5773, 1113, 2]
+// Dependencies: [19, 17, 5091, 5113, 5451, 5472, 5818, 1389, 5453, 21, 5242, 5239, 575, 1188, 504, 5858, 14532, 5473, 7624, 5776, 1113, 2]
 // Exports: default
 
-// Module 14514 (RTCDebugOverlay)
+// Module 14531 (RTCDebugOverlay)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import Constants from "Constants" /* 5449 */;
-import RTCDebugActionCreatorsAll from "RTCDebugActionCreators" /* 5469 */;
-import components_Button_Button from "components/Button/Button" /* 5773 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7619 */;
-import RTCConnectionUtilsDefault from "RTCConnectionUtils" /* 14515 */;
+import Constants from "Constants" /* 5453 */;
+import RTCDebugActionCreatorsAll from "RTCDebugActionCreators" /* 5473 */;
+import components_Button_Button from "components/Button/Button" /* 5776 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7624 */;
+import RTCConnectionUtilsDefault from "RTCConnectionUtils" /* 14532 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5447 */;
-import RTCDebugStore from "RTCDebugStore" /* 5468 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5815 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
+import RTCDebugStore from "RTCDebugStore" /* 5472 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5818 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5238 */;
-import ColorUtils_mod from "ColorUtils" /* 5235 */;
+import createStyles_mod from "createStyles" /* 5242 */;
+import ColorUtils_mod from "ColorUtils" /* 5239 */;
 import size from "module_2" /* 2 */;
 
 let userId;
@@ -127,7 +127,7 @@ function RTCDebugGeneral() {
   const stateFromStores1 = obj3.useStateFromStores(items3, () => ChannelStore.getChannel(channelId), items4);
   const obj4 = { id: guildId, name };
   name = null;
-  const tmp4 = channelId(5855)(stateFromStores1);
+  const tmp4 = channelId(5858)(stateFromStores1);
   const tmp6 = Section;
   const tmp7 = ObjectKV;
   if (null != stateFromStores) {

@@ -1,10 +1,10 @@
-// Module ID: 12273
-// Function ID: 12274
+// Module ID: 12290
+// Function ID: 12291
 // Name: openFrameInAppChannel
-// Dependencies: [5, 12271, 12267, 2]
+// Dependencies: [5, 12288, 12284, 2]
 // Exports: default
 
-// Module 12273 (openFrameInAppChannel)
+// Module 12290 (openFrameInAppChannel)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -28,7 +28,7 @@ let obj = function _openFrameInAppChannel() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -50,7 +50,7 @@ let obj = function _openFrameInAppChannel() {
               channel = undefined;
               launch = 1;
               c4 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else {
             let tmp5;
@@ -86,7 +86,7 @@ let obj = function _openFrameInAppChannel() {
             const obj7 = { applicationId, channel, analyticsContext, launch };
             closure_130_1(closure_130_2[1])(obj7);
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp22) {
           c4 = 3;

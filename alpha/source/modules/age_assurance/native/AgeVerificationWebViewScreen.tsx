@@ -1,22 +1,22 @@
-// Module ID: 8044
-// Function ID: 8045
+// Module ID: 8049
+// Function ID: 8050
 // Name: AgeVerificationWebViewScreen
-// Dependencies: [32, 19, 17, 5894, 8030, 21, 3, 5238, 575, 5413, 5885, 8033, 5947, 8045, 1113, 3601, 1381, 6696, 2]
+// Dependencies: [32, 19, 17, 5897, 8035, 21, 3, 5242, 575, 5417, 5888, 8038, 5950, 8050, 1113, 3603, 1381, 6701, 2]
 // Exports: default
 
-// Module 8044 (AgeVerificationWebViewScreen)
+// Module 8049 (AgeVerificationWebViewScreen)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5413 */;
-import AgeVerificationConstants from "AgeVerificationConstants" /* 5894 */;
-import LinkingDefault from "Linking" /* 5947 */;
-import AgeVerificationURLActionCreators from "AgeVerificationURLActionCreators" /* 8033 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5417 */;
+import AgeVerificationConstants from "AgeVerificationConstants" /* 5897 */;
+import LinkingDefault from "Linking" /* 5950 */;
+import AgeVerificationURLActionCreators from "AgeVerificationURLActionCreators" /* 8038 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import AgeVerificationIncodeWebViewConstants from "AgeVerificationIncodeWebViewConstants" /* 8030 */;
+import AgeVerificationIncodeWebViewConstants from "AgeVerificationIncodeWebViewConstants" /* 8035 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let incode_parameters;
@@ -30,7 +30,7 @@ let obj3;
 let rect;
 let tmp;
 let unpackModuleId;
-const AgeVerificationUtils = tmp(5885);
+const AgeVerificationUtils = tmp(5888);
 let react = react_mod;
 const View = react_native.View;
 let closure_6 = AgeVerificationConstants.AGE_VERIFICATION_MODAL_KEY;
@@ -52,7 +52,6 @@ export default function AgeVerificationWebViewScreen(webviewUrl) {
   let c6;
   let intl;
   let items6;
-  let logger;
   let tmp18Result;
   let tmp20;
   let tmp3;

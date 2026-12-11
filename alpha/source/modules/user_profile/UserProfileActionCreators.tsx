@@ -1,20 +1,20 @@
-// Module ID: 8707
-// Function ID: 8708
+// Module ID: 8718
+// Function ID: 8719
 // Name: UserProfileActionCreators
-// Dependencies: [5, 1389, 1071, 1391, 1108, 5245, 1113, 1258, 8708, 8633, 572, 7351, 1287, 6610, 5912, 2]
+// Dependencies: [5, 1389, 1071, 1391, 1108, 5249, 1113, 1258, 8719, 8644, 572, 7356, 1287, 6613, 5915, 2]
 // Exports: notifyUnsavedUserProfileChangesInModal, pinUserProfileBadgesOnClient, resetAllPendingChanges, resetAllTryItOutChanges, resetPendingProfileChanges, saveProfileChanges, setTryItOutAvatar, setTryItOutAvatarDecoration, setTryItOutBanner, setTryItOutCustomTypingIndicatorStyle, setTryItOutDisplayNameStyles, setTryItOutPreset, setTryItOutProfileEffect, setTryItOutThemeColors
 
-// Module 8707 (UserProfileActionCreators)
+// Module 8718 (UserProfileActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import intl3 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import shared from "shared" /* 5245 */;
-import InlineUploaderDefault from "InlineUploader" /* 6610 */;
-import safetyScannedUploadSurfaces from "safetyScannedUploadSurfaces" /* 7351 */;
-import MessageParserDefault from "MessageParser" /* 8633 */;
-import useShouldConvertBioEmoji from "useShouldConvertBioEmoji" /* 8708 */;
+import shared from "shared" /* 5249 */;
+import InlineUploaderDefault from "InlineUploader" /* 6613 */;
+import safetyScannedUploadSurfaces from "safetyScannedUploadSurfaces" /* 7356 */;
+import MessageParserDefault from "MessageParser" /* 8644 */;
+import useShouldConvertBioEmoji from "useShouldConvertBioEmoji" /* 8719 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
@@ -49,7 +49,7 @@ let obj = function _saveProfileChanges() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -108,7 +108,7 @@ let obj = function _saveProfileChanges() {
                 return obj12;
               } else {
                 c9 = 3;
-                return { value: "JSON", done: null };
+                return { value: "IconComponent", done: "IconComponent" };
               }
             }
           } else if (1 === c8) {

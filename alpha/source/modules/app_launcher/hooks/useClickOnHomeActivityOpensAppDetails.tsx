@@ -1,11 +1,11 @@
-// Module ID: 13052
-// Function ID: 13053
+// Module ID: 13069
+// Function ID: 13070
 // Name: useClickOnHomeActivityOpensAppDetails
-// Dependencies: [5062, 2]
+// Dependencies: [5066, 2]
 // Exports: useClickOnHomeActivityOpensAppDetails
 
-// Module 13052 (useClickOnHomeActivityOpensAppDetails)
-import UserSettings from "UserSettings" /* 5062 */;
+// Module 13069 (useClickOnHomeActivityOpensAppDetails)
+import UserSettings from "UserSettings" /* 5066 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_launcher/hooks/useClickOnHomeActivityOpensAppDetails.tsx");

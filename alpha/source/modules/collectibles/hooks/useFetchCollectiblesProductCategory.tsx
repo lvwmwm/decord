@@ -1,13 +1,13 @@
-// Module ID: 10419
-// Function ID: 10420
+// Module ID: 10428
+// Function ID: 10429
 // Name: useFetchCollectiblesProductCategory
-// Dependencies: [32, 8341, 10420, 563, 2]
+// Dependencies: [32, 8346, 10429, 563, 2]
 // Exports: useFetchCollectiblesProductCategory
 
-// Module 10419 (useFetchCollectiblesProductCategory)
-import useMaybeFetchCollectiblesCategoriesDefault from "useMaybeFetchCollectiblesCategories" /* 10420 */;
+// Module 10428 (useFetchCollectiblesProductCategory)
+import useMaybeFetchCollectiblesCategoriesDefault from "useMaybeFetchCollectiblesCategories" /* 10429 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8341 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8346 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

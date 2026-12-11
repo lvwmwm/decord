@@ -1,10 +1,10 @@
-// Module ID: 19710
-// Function ID: 19711
+// Module ID: 19741
+// Function ID: 19742
 // Name: ChannelSettingsUtils
 // Dependencies: [2]
 // Exports: getIsChannelNameSettingEditable
 
-// Module 19710 (ChannelSettingsUtils)
+// Module 19741 (ChannelSettingsUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("components_native/channel_settings/ChannelSettingsUtils.tsx");

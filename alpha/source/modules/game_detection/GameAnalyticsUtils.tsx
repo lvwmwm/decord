@@ -1,12 +1,12 @@
-// Module ID: 5937
-// Function ID: 5938
+// Module ID: 5940
+// Function ID: 5941
 // Name: GameAnalyticsUtils
-// Dependencies: [2165, 5938, 1381, 2]
+// Dependencies: [2165, 5941, 1381, 2]
 // Exports: getGameAnalyticsMetadata, getRunningGameAnalytics, isVerifiedGameExecutable, removeExecutablePathPrefix
 
-// Module 5937 (GameAnalyticsUtils)
+// Module 5940 (GameAnalyticsUtils)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import RobloxSubgameUtils from "RobloxSubgameUtils" /* 5938 */;
+import RobloxSubgameUtils from "RobloxSubgameUtils" /* 5941 */;
 import DetectableGameStore from "DetectableGameStore" /* 2165 */;
 import size from "module_2" /* 2 */;
 
@@ -32,7 +32,7 @@ export function getRunningGameAnalytics(streamApplication) {
   let str3;
   let subgameMetadata;
   if (null == streamApplication) {
-    return { gameName: "t", gameId: "color", exe: "max", distributor: "call", sku: "t", gameMetadata: "color", rawExePath: "PX_16" };
+    return { gameName: "t", gameId: "code", exe: "duration", distributor: "warn", sku: "fileFinishedImporting", gameMetadata: "Fragment", rawExePath: "AnalyticEvents" };
   } else {
     const str = "exePath" in streamApplication ? streamApplication.exePath : streamApplication.exe;
     const id = streamApplication.id;

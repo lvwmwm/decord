@@ -1,24 +1,24 @@
-// Module ID: 14332
-// Function ID: 14333
+// Module ID: 14349
+// Function ID: 14350
 // Name: BaseEmbeddedAppWebView
-// Dependencies: [32, 5, 19, 5438, 1071, 21, 5238, 3, 14333, 14334, 8045, 14335, 13864, 1380, 14320, 14336, 14337, 1382, 14338, 14339, 1258, 563, 5666, 1113, 14345, 14311, 5899, 2]
+// Dependencies: [32, 5, 19, 5442, 1071, 21, 5242, 3, 14350, 14351, 8050, 14352, 13881, 1380, 14337, 14353, 14354, 1382, 14355, 14356, 1258, 563, 5669, 1113, 14362, 14328, 5902, 2]
 // Exports: BaseEmbeddedAppWebView
 
-// Module 14332 (BaseEmbeddedAppWebView)
+// Module 14349 (BaseEmbeddedAppWebView)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5666 */;
-import WebView2 from "WebView" /* 8045 */;
-import useEmbeddedAppCSPDefault from "useEmbeddedAppCSP" /* 14333 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
+import WebView2 from "WebView" /* 8050 */;
+import useEmbeddedAppCSPDefault from "useEmbeddedAppCSP" /* 14350 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5438 */;
-import createStyles from "createStyles" /* 5238 */;
+import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5442 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, c3, c8, c9, closure_6;
@@ -353,7 +353,7 @@ function BaseEmbeddedAppWebViewContent(deepLinkQueryParams) {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: null };
+                return { value: "IconComponent", done: "IconComponent" };
               }
             } else {
               let c7;
@@ -461,7 +461,7 @@ function BaseEmbeddedAppWebViewContent(deepLinkQueryParams) {
                   c7 = 0;
                 }
                 c9 = 3;
-                return { value: "JSON", done: null };
+                return { value: "IconComponent", done: "IconComponent" };
               } catch (tmp31) {
                 closure_6 = tmp31;
                 if (0 === c7) {

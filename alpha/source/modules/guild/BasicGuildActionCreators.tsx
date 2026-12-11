@@ -1,16 +1,16 @@
-// Module ID: 20945
-// Function ID: 20946
+// Module ID: 20976
+// Function ID: 20977
 // Name: BasicGuildActionCreators
-// Dependencies: [5, 5109, 8456, 1071, 572, 1287, 2]
+// Dependencies: [5, 5113, 8461, 1071, 572, 1287, 2]
 // Exports: fetchBasicGuild
 
-// Module 20945 (BasicGuildActionCreators)
+// Module 20976 (BasicGuildActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import BasicGuildStore from "BasicGuildStore" /* 8456 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import BasicGuildStore from "BasicGuildStore" /* 8461 */;
 import size from "module_2" /* 2 */;
 
 let closure_1, closure_2, closure_3;
@@ -32,7 +32,7 @@ let obj = function _fetchBasicGuild() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -97,7 +97,7 @@ let obj = function _fetchBasicGuild() {
             closure_130_7.delete(guildId);
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp44) {
           closure_3 = tmp44;
           if (0 === c4) {

@@ -1,10 +1,10 @@
-// Module ID: 8361
-// Function ID: 8362
+// Module ID: 8366
+// Function ID: 8367
 // Name: StorefrontProductRecord
-// Dependencies: [8360, 2173, 2]
+// Dependencies: [8365, 2173, 2]
 
-// Module 8361 (StorefrontProductRecord)
-import CollectiblesStoreListingStylesRecord from "CollectiblesStoreListingStylesRecord" /* 8360 */;
+// Module 8366 (StorefrontProductRecord)
+import CollectiblesStoreListingStylesRecord from "CollectiblesStoreListingStylesRecord" /* 8365 */;
 import SKURecord from "SKURecord" /* 2173 */;
 import size from "module_2" /* 2 */;
 

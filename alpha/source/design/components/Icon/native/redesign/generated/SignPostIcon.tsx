@@ -1,14 +1,14 @@
-// Module ID: 15943
-// Function ID: 15944
+// Module ID: 15961
+// Function ID: 15962
 // Name: SignPostIcon
-// Dependencies: [19, 21, 575, 5954, 15944, 2]
+// Dependencies: [19, 21, 575, 5957, 15962, 2]
 // Exports: SignPostIcon
 
-// Module 15943 (SignPostIcon)
+// Module 15961 (SignPostIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5954 */;
-import AssetRegistry from "AssetRegistry" /* 15944 */;
+import BaseIconImage2 from "BaseIconImage" /* 5957 */;
+import AssetRegistry from "AssetRegistry" /* 15962 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

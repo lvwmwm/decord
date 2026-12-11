@@ -1,14 +1,14 @@
-// Module ID: 17711
-// Function ID: 17712
+// Module ID: 17732
+// Function ID: 17733
 // Name: FileWarningIcon
-// Dependencies: [19, 21, 575, 5954, 17712, 2]
+// Dependencies: [19, 21, 575, 5957, 17733, 2]
 // Exports: FileWarningIcon
 
-// Module 17711 (FileWarningIcon)
+// Module 17732 (FileWarningIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5954 */;
-import AssetRegistry from "AssetRegistry" /* 17712 */;
+import BaseIconImage2 from "BaseIconImage" /* 5957 */;
+import AssetRegistry from "AssetRegistry" /* 17733 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

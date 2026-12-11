@@ -1,8 +1,8 @@
-// Module ID: 19870
-// Function ID: 19871
+// Module ID: 19901
+// Function ID: 19902
 // Dependencies: [2]
 
-// Module 19870
+// Module 19901
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/ShopIllocon-1x.png.js");

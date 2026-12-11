@@ -1,10 +1,10 @@
-// Module ID: 20311
-// Function ID: 20312
+// Module ID: 20342
+// Function ID: 20343
 // Name: trackVoiceFeedback
-// Dependencies: [109, 5, 2137, 5574, 1258, 5606, 2]
+// Dependencies: [109, 5, 2137, 5578, 1258, 5609, 2]
 // Exports: default
 
-// Module 20311 (trackVoiceFeedback)
+// Module 20342 (trackVoiceFeedback)
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
@@ -39,7 +39,7 @@ let obj = function _trackVoiceFeedback() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -95,7 +95,7 @@ let obj = function _trackVoiceFeedback() {
             closure_21 = undefined;
             feedback = 1;
             c7 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else if (1 === feedback) {
           if (arg0 === 1) {
@@ -173,7 +173,7 @@ let obj = function _trackVoiceFeedback() {
           const merged = Object.assign(closure_21);
           track(tmp15, obj);
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp60) {
         c7 = 3;

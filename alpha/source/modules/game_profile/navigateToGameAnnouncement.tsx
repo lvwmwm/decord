@@ -1,12 +1,12 @@
-// Module ID: 9517
-// Function ID: 9518
+// Module ID: 9528
+// Function ID: 9529
 // Name: navigateToGameAnnouncement
-// Dependencies: [5, 5109, 1071, 38, 8995, 7978, 1099, 2]
+// Dependencies: [5, 5113, 1071, 38, 9006, 7983, 1099, 2]
 // Exports: default
 
-// Module 9517 (navigateToGameAnnouncement)
+// Module 9528 (navigateToGameAnnouncement)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 5109 */;
+import GuildStore from "GuildStore" /* 5113 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -35,7 +35,7 @@ let obj = function _navigateToGameAnnouncement() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -64,7 +64,7 @@ let obj = function _navigateToGameAnnouncement() {
             joinedAt = undefined;
             messageId = 1;
             sourceLocationStack = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else {
           if (1 === messageId) {
@@ -124,7 +124,7 @@ let obj = function _navigateToGameAnnouncement() {
                 }
               }
               sourceLocationStack = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else if (2 === messageId) {
             if (arg0 === 1) {

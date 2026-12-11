@@ -1,10 +1,10 @@
-// Module ID: 19833
-// Function ID: 19834
+// Module ID: 19864
+// Function ID: 19865
 // Name: showLaunchPad
 // Dependencies: [1071, 1108, 2]
 // Exports: default
 
-// Module 19833 (showLaunchPad)
+// Module 19864 (showLaunchPad)
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import size from "module_2" /* 2 */;

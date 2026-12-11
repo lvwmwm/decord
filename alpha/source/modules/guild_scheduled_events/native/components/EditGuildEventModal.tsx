@@ -1,26 +1,26 @@
-// Module ID: 9177
-// Function ID: 9178
+// Module ID: 9188
+// Function ID: 9189
 // Name: EditGuildEventModal
-// Dependencies: [5, 32, 19, 17, 5093, 21, 5238, 575, 1634, 9143, 9140, 2024, 9142, 5247, 1113, 9144, 9178, 9148, 9179, 9243, 9244, 7363, 2]
+// Dependencies: [5, 32, 19, 17, 5097, 21, 5242, 575, 1634, 9154, 9151, 2024, 9153, 5251, 1113, 9155, 9189, 9159, 9190, 9254, 9255, 7368, 2]
 
-// Module 9177 (EditGuildEventModal)
+// Module 9188 (EditGuildEventModal)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2024 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5093 */;
-import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9142 */;
-import EditGuildEventUtils from "EditGuildEventUtils" /* 9143 */;
-import EntityUtils from "EntityUtils" /* 9144 */;
-import EditGuildEventModalNavbarDefault from "EditGuildEventModalNavbar" /* 9148 */;
-import useGetEventChannelsByType from "useGetEventChannelsByType" /* 9178 */;
-import EditGuildEventWhereDefault from "EditGuildEventWhere" /* 9179 */;
-import EditGuildEventDetailsDefault from "EditGuildEventDetails" /* 9243 */;
-import EditGuildEventPreviewDefault from "EditGuildEventPreview" /* 9244 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5097 */;
+import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9153 */;
+import EditGuildEventUtils from "EditGuildEventUtils" /* 9154 */;
+import EntityUtils from "EntityUtils" /* 9155 */;
+import EditGuildEventModalNavbarDefault from "EditGuildEventModalNavbar" /* 9159 */;
+import useGetEventChannelsByType from "useGetEventChannelsByType" /* 9189 */;
+import EditGuildEventWhereDefault from "EditGuildEventWhere" /* 9190 */;
+import EditGuildEventDetailsDefault from "EditGuildEventDetails" /* 9254 */;
+import EditGuildEventPreviewDefault from "EditGuildEventPreview" /* 9255 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -46,7 +46,7 @@ const memoResult = react.memo(function EditGuildEventModal(guild) {
   let onClose;
   let right;
   let tmp8;
-  const f96793 = () => {
+  const f96933 = () => {
     obj = KeyboardManagerUtilsAll;
     const result = obj.dismissGlobalKeyboard();
     const tmp3 = first1;
@@ -84,7 +84,7 @@ const memoResult = react.memo(function EditGuildEventModal(guild) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -132,7 +132,7 @@ const memoResult = react.memo(function EditGuildEventModal(guild) {
               announce(intl.string(tmp3(guildEvent[14]).t["5HzXO5"]));
             }
             c2 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp25) {
           c2 = 3;
@@ -166,7 +166,7 @@ const memoResult = react.memo(function EditGuildEventModal(guild) {
     }
     return items1;
   }), 1)[0];
-  [c6, tmp8] = first1(require("LazyAPIPromise")(f96793), 2);
+  [c6, tmp8] = first1(require("LazyAPIPromise")(f96933), 2);
   const constants = {
     guild,
     guildEvent,
@@ -226,7 +226,7 @@ const memoResult = react.memo(function EditGuildEventModal(guild) {
     },
     fullscreen: true
   };
-  const tmp7 = first1(require("LazyAPIPromise")(f96793), 2);
+  const tmp7 = first1(require("LazyAPIPromise")(f96933), 2);
   const CHANNEL_SELECTOR = guild(guildEvent[9]).EditGuildEventScreens.CHANNEL_SELECTOR;
   const CHANNEL_SELECTOR2 = guild(guildEvent[9]).EditGuildEventScreens.CHANNEL_SELECTOR;
   obj3[CHANNEL_SELECTOR] = obj4;

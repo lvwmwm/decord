@@ -1,9 +1,9 @@
-// Module ID: 5921
-// Function ID: 5922
+// Module ID: 5924
+// Function ID: 5925
 // Name: UploadVoiceDebugLogsError
 // Dependencies: [1113, 2]
 
-// Module 5921 (UploadVoiceDebugLogsError)
+// Module 5924 (UploadVoiceDebugLogsError)
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,14 +1,14 @@
-// Module ID: 7640
-// Function ID: 7641
+// Module ID: 7645
+// Function ID: 7646
 // Name: FormRadio
-// Dependencies: [19, 21, 5238, 5955, 7641, 7642, 2]
+// Dependencies: [19, 21, 5242, 5958, 7646, 7647, 2]
 // Exports: default
 
-// Module 7640 (FormRadio)
+// Module 7645 (FormRadio)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5955 */;
+import FastImageDefault from "FastImage" /* 5958 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -18,5 +18,5 @@ const result = size.fileFinishedImporting("design/void/Form/native/FormRadio.tsx
 export default function FormRadio(selected) {
   selected = selected.selected;
   FastImageDefault;
-  return <tmp5 style={closure_3().radio} source={importDefault(selected ? 7641 : 7642)} />;
+  return <tmp5 style={closure_3().radio} source={importDefault(selected ? 7646 : 7647)} />;
 };

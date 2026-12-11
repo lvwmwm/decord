@@ -1,11 +1,11 @@
-// Module ID: 9548
-// Function ID: 9549
+// Module ID: 9559
+// Function ID: 9560
 // Name: Stripe3DSChallenge
-// Dependencies: [5, 6005, 2]
+// Dependencies: [5, 6008, 2]
 // Exports: authenticateStripePaymentIntent
 
-// Module 9548 (Stripe3DSChallenge)
-import StripeUtils from "StripeUtils" /* 6005 */;
+// Module 9559 (Stripe3DSChallenge)
+import StripeUtils from "StripeUtils" /* 6008 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -29,7 +29,7 @@ let obj = function _getLoadedStripe() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -119,7 +119,7 @@ obj = function _confirmCardPayment() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -154,7 +154,7 @@ obj = function _confirmCardPayment() {
             throw error;
           } else {
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         }
       } catch (tmp13) {
@@ -194,7 +194,7 @@ obj = function _authenticateStripePaymentIntent() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -219,7 +219,7 @@ obj = function _authenticateStripePaymentIntent() {
             closure_4 = undefined;
             c4 = 1;
             c5 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else if (1 === c4) {
           if (arg0 === 1) {
@@ -286,7 +286,7 @@ obj = function _authenticateStripePaymentIntent() {
             }
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp30) {
         c5 = 3;

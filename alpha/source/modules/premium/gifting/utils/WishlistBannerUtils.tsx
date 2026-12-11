@@ -1,12 +1,14 @@
-// Module ID: 10537
-// Function ID: 10538
+// Module ID: 10546
+// Function ID: 10547
 // Name: WishlistBannerUtils
-// Dependencies: [19, 1113, 8780, 7745, 2]
+// Dependencies: [19, 1113, 6682, 4989, 8791, 7750, 2]
 // Exports: getBannerMode, useWishlistBannerConfig
 
-// Module 10537 (WishlistBannerUtils)
+// Module 10546 (WishlistBannerUtils)
 import react from "react" /* 19 */;
 import intl5 from "intl" /* 1113 */;
+import _modDef4989 from "module_4989" /* 4989 */;
+import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6682 */;
 import size from "module_2" /* 2 */;
 
 let intl;
@@ -34,8 +36,11 @@ obj4 = {
   title: intl2.string(intl5.t.pWG4ze),
   getSubtitle(username) {
     const intl = intl5.intl;
+    const formatToPlainString = intl.formatToPlainString;
+    const pickCopyRefreshV3Split = CopyRefreshV3Split.pickCopyRefreshV3Split;
     const obj = { username };
-    return intl.formatToPlainString(intl5.t.dIDKgi, obj);
+    CopyRefreshV3Split;
+    return formatToPlainString(pickCopyRefreshV3Split(intl5.t.dIDKgi, _modDef4989.uzcwjM), obj);
   },
   showIcons: true
 };
@@ -79,11 +84,11 @@ export function getBannerMode(wishlistInDmLength) {
         let sku;
         let source;
         ({ sku, source } = item);
-        let isGameItemSKUResult = source === totalUnownedWishlistItemCount(wishlistInDmLength[2]).WishlistItemSource.POPULAR;
+        let isGameItemSKUResult = source === totalUnownedWishlistItemCount(displayItems[4]).WishlistItemSource.POPULAR;
         const tmp = totalUnownedWishlistItemCount;
-        const tmp2 = wishlistInDmLength;
+        const tmp2 = displayItems;
         if (isGameItemSKUResult) {
-          const tmpResult = tmp(tmp2[3]);
+          const tmpResult = tmp(tmp2[5]);
           isGameItemSKUResult = tmpResult.isGameItemSKU(sku);
         }
         return isGameItemSKUResult;
@@ -101,7 +106,7 @@ export function useWishlistBannerConfig(totalUnownedWishlistItemCount) {
   const displayItems = totalUnownedWishlistItemCount.displayItems;
   const recipientName = totalUnownedWishlistItemCount.recipientName;
   const items = [totalUnownedWishlistItemCount, wishlistInDmLength, displayItems];
-  let tmp = displayItems(() => {
+  let tmp = recipientName(() => {
     let SHOP_ONLY;
     let tmp;
     if (totalUnownedWishlistItemCount >= wishlistInDmLength) {
@@ -114,11 +119,11 @@ export function useWishlistBannerConfig(totalUnownedWishlistItemCount) {
           let sku;
           let source;
           ({ sku, source } = item);
-          let isGameItemSKUResult = source === totalUnownedWishlistItemCount(wishlistInDmLength[2]).WishlistItemSource.POPULAR;
+          let isGameItemSKUResult = source === totalUnownedWishlistItemCount(displayItems[4]).WishlistItemSource.POPULAR;
           const tmp = totalUnownedWishlistItemCount;
-          const tmp2 = wishlistInDmLength;
+          const tmp2 = displayItems;
           if (isGameItemSKUResult) {
-            const tmpResult = tmp(tmp2[3]);
+            const tmpResult = tmp(tmp2[5]);
             isGameItemSKUResult = tmpResult.isGameItemSKU(sku);
           }
           return isGameItemSKUResult;
@@ -133,7 +138,7 @@ export function useWishlistBannerConfig(totalUnownedWishlistItemCount) {
   }, items);
   let closure_4 = tmp;
   const items1 = [tmp, recipientName];
-  return displayItems(() => {
+  return recipientName(() => {
     let intl;
     let intl2;
     let intl3;

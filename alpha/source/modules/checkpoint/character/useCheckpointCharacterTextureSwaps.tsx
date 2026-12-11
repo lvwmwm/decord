@@ -1,10 +1,10 @@
-// Module ID: 12832
-// Function ID: 12833
+// Module ID: 12849
+// Function ID: 12850
 // Name: useCheckpointCharacterTextureSwaps
 // Dependencies: [32, 5, 19, 2]
 // Exports: useCheckpointCharacterTextureSwaps
 
-// Module 12832 (useCheckpointCharacterTextureSwaps)
+// Module 12849 (useCheckpointCharacterTextureSwaps)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -31,7 +31,7 @@ let obj = function _swapTextures() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -55,7 +55,7 @@ let obj = function _swapTextures() {
             map2 = undefined;
             c2 = 1;
             v3 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else {
           if (1 === tmp4) {
@@ -106,7 +106,7 @@ let obj = function _swapTextures() {
                                       const obj2 = { value, done: true };
                                       return obj2;
                                     } else {
-                                      return { value: "JSON", done: null };
+                                      return { value: "IconComponent", done: "IconComponent" };
                                     }
                                   } else {
                                     try {
@@ -140,7 +140,7 @@ let obj = function _swapTextures() {
                                           const result = closure_1_5.set(closure_0, closure_1);
                                         }
                                         c4 = 3;
-                                        return { value: "JSON", done: null };
+                                        return { value: "IconComponent", done: "IconComponent" };
                                       }
                                     } catch (tmp16) {
                                       c4 = 3;
@@ -185,7 +185,7 @@ let obj = function _swapTextures() {
             c0.release(Array.from(map1.values()));
           }
           v3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp26) {
         v3 = 3;
@@ -246,7 +246,7 @@ export function useCheckpointCharacterTextureSwaps(textureManager) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -287,7 +287,7 @@ export function useCheckpointCharacterTextureSwaps(textureManager) {
                 closure_2_4(referencedAssets);
               }
               c2 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } catch (tmp12) {
             c2 = 3;

@@ -1,10 +1,10 @@
-// Module ID: 19119
-// Function ID: 19120
+// Module ID: 19146
+// Function ID: 19147
 // Name: ConjureMcpConnectionPanel
-// Dependencies: [32, 5, 19, 19120, 2]
+// Dependencies: [32, 5, 19, 19147, 2]
 // Exports: useMcpConnectionPanel
 
-// Module 19119 (ConjureMcpConnectionPanel)
+// Module 19146 (ConjureMcpConnectionPanel)
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -54,7 +54,7 @@ class McpConnectionPanel {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c2;
@@ -96,7 +96,7 @@ class McpConnectionPanel {
             c2 = 0;
             if (closure_129_1.isStale(c1)) {
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             } else {
               connection = null;
               const update2 = closure_129_1.update;
@@ -137,7 +137,7 @@ class McpConnectionPanel {
               closure_129_1.armTimer(connection);
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp48) {
           if (0 === c2) {

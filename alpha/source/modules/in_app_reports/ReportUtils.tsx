@@ -1,22 +1,22 @@
-// Module ID: 8318
-// Function ID: 8319
+// Module ID: 8323
+// Function ID: 8324
 // Name: in_app_reports/ReportUtils
-// Dependencies: [5, 19, 5762, 1071, 8000, 1287, 8317, 8015, 8022, 8005, 572, 8313, 38, 5618, 2]
+// Dependencies: [5, 19, 5765, 1071, 8005, 1287, 8322, 8020, 8027, 8010, 572, 8318, 38, 5621, 2]
 // Exports: areRequiredElementsUnfilled, fetchUrfCapabilities, getDsaExperiment, getModeratorReportEndpointSafely, getReportMenuForModeratorReport, getUnauthenticatedReportMenu, sendUnauthenticatedReportPincode, showInAppReportsFeedbackModal, submitHeadlessReport, submitReport, submitReportSecondLook, submitUnauthenticatedReport, trackCloseReportModalAnalytics, useTrackSettingsUpsellsAction, verifyUnauthenticatedReport
 
-// Module 8318 (in_app_reports/ReportUtils)
+// Module 8323 (in_app_reports/ReportUtils)
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5618 */;
-import Constants2 from "Constants" /* 8000 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8005 */;
-import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 8015 */;
-import MenuTypes from "MenuTypes" /* 8313 */;
-import ReportMenuType from "ReportMenuType" /* 8317 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
+import Constants2 from "Constants" /* 8005 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8010 */;
+import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 8020 */;
+import MenuTypes from "MenuTypes" /* 8318 */;
+import ReportMenuType from "ReportMenuType" /* 8322 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import DevSettingsStore from "DevSettingsStore" /* 5762 */;
+import DevSettingsStore from "DevSettingsStore" /* 5765 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -137,7 +137,7 @@ obj = function _submitHeadlessReport() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -190,7 +190,7 @@ obj = function _submitHeadlessReport() {
           return obj;
         } else {
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp9) {
         c5 = 3;
@@ -341,7 +341,7 @@ function genSubmitData(version, name, arr, email_token) {
   if (str == null) {
     str = "en";
   }
-  let obj2 = { channel_id: "useEffect", message_id: "Map", stage_instance_id: "kind", guild_id: "position", guild_scheduled_event_id: "PX_4", user_id: "AnalyticEvents", email_token: "fileFinishedImporting", application_id: "scales", entrypoint: "filter", widget_id: "AnalyticEvents" };
+  let obj2 = { channel_id: "color", message_id: "options", stage_instance_id: "colors", guild_id: "overflow", guild_scheduled_event_id: "colors", user_id: "raw", email_token: "match", application_id: "length", entrypoint: "constructor", widget_id: "createStyles" };
   const tmp = require;
   let tmp2 = dependencyMap;
   if (name.name !== MenuTypes.ReportNames.MESSAGE) {
@@ -459,7 +459,7 @@ export function submitReport(language, name, arr) {
     let tmp = language;
     let tmp2 = name;
     const tmp4 = obj4;
-    const REPORT_TO_MOD = obj4(8317).ReportMenuTypeSets.REPORT_TO_MOD;
+    const REPORT_TO_MOD = obj4(8322).ReportMenuTypeSets.REPORT_TO_MOD;
     if (REPORT_TO_MOD.has(name.name)) {
       let str2 = language.language;
       obj = {
@@ -501,8 +501,8 @@ export function submitReport(language, name, arr) {
         str2 = "en";
       }
       let tmp14 = null;
-      if (name.name === tmp4(8313).ModeratorReportNames.MESSAGE) {
-        let obj2 = { channel_id: "t", message_id: "color", guild_id: "paths" };
+      if (name.name === tmp4(8318).ModeratorReportNames.MESSAGE) {
+        let obj2 = { channel_id: "t", message_id: "code", guild_id: "Math" };
         obj4 = { name: name.name, channel_id, message_id: id };
         ({ channel_id, id } = name.record);
         let merged = Object.assign(obj);
@@ -513,11 +513,11 @@ export function submitReport(language, name, arr) {
       const HTTP2 = tmp4(1287).HTTP;
       const post2 = HTTP2.post;
       const tmp22 = _modDef38;
-      const REPORT_TO_MOD2 = tmp4(8317).ReportMenuTypeSets.REPORT_TO_MOD;
+      const REPORT_TO_MOD2 = tmp4(8322).ReportMenuTypeSets.REPORT_TO_MOD;
       const _HermesInternal2 = HermesInternal;
       const hasItem = REPORT_TO_MOD2.has(name.name);
       tmp22(hasItem, "Invalid report type " + name.name);
-      if (name.name === tmp4(8313).ModeratorReportNames.MESSAGE) {
+      if (name.name === tmp4(8318).ModeratorReportNames.MESSAGE) {
         const request = { url: closure_7.SUBMIT_MODERATOR_MESSAGE_REPORT(name.record.channel_id, name.record.id), body: tmp14, rejectWithError: false };
         const post2Result = post2(request);
         nextPromise = post2Result.then((result) => {
@@ -560,7 +560,7 @@ export function submitReport(language, name, arr) {
       SUBMIT_REPORT_MENU = closure_7.SUBMIT_REPORT_MENU;
       let _Object = Object;
       const tmp8 = _modDef38;
-      const values = Object.values(tmp4(8313).ReportNames);
+      const values = Object.values(tmp4(8318).ReportNames);
       const _HermesInternal = HermesInternal;
       const hasItem1 = values.includes(name);
       tmp8(hasItem1, "Invalid report type " + name.name);

@@ -1,18 +1,18 @@
-// Module ID: 9624
-// Function ID: 9625
+// Module ID: 9635
+// Function ID: 9636
 // Name: announcement_modal_variant_1_properties
-// Dependencies: [32, 1198, 9625, 9626, 9627, 2]
+// Dependencies: [32, 1198, 9636, 9637, 9638, 2]
 
-// Module 9624 (announcement_modal_variant_1_properties)
+// Module 9635 (announcement_modal_variant_1_properties)
 import _mod1198 from "module_1198" /* 1198 */;
-import localized_string from "localized_string" /* 9625 */;
-import help_article from "help_article" /* 9626 */;
-import cta_button from "cta_button" /* 9627 */;
+import localized_string from "localized_string" /* 9636 */;
+import help_article from "help_article" /* 9637 */;
+import cta_button from "cta_button" /* 9638 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let internalBinaryWrite, internalBinaryWrite2, internalBinaryWrite3, internalBinaryWrite4, internalBinaryWrite5, internalBinaryWrite6, internalBinaryWrite7, internalBinaryWrite8, internalBinaryWrite9;
+let internalBinaryWrite, internalBinaryWrite2, internalBinaryWrite3, internalBinaryWrite4, internalBinaryWrite5, internalBinaryWrite6, internalBinaryWrite7, internalBinaryWrite8;
 
 let tmp;
 let tmp2;
@@ -881,7 +881,7 @@ class AnnouncementModalVariant1Properties$Type extends MessageType5 {
     let num19 = 0;
     if (0 < header.featureCards.length) {
       do {
-        internalBinaryWrite9 = object.internalBinaryWrite;
+        let internalBinaryWrite9 = object.internalBinaryWrite;
         let tmp60 = header.featureCards[num19];
         let tagResult18 = tag.tag(5, _mod1198.WireType.LengthDelimited);
         let internalBinaryWrite9Result = internalBinaryWrite9(tmp60, tagResult18.fork(), writeUnknownFields);

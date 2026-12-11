@@ -1,14 +1,14 @@
-// Module ID: 9364
-// Function ID: 9365
+// Module ID: 9375
+// Function ID: 9376
 // Name: GameActionCreators
-// Dependencies: [5, 2146, 1071, 1287, 572, 5081, 12, 2]
+// Dependencies: [5, 2146, 1071, 1287, 572, 5085, 12, 2]
 // Exports: fetchGamesWithSupplementalData
 
-// Module 9364 (GameActionCreators)
+// Module 9375 (GameActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import Timers from "Timers" /* 5081 */;
+import Timers from "Timers" /* 5085 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GameStore from "GameStore" /* 2146 */;
 import size from "module_2" /* 2 */;
@@ -33,7 +33,7 @@ let obj = function _requestGames() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c3;
@@ -83,7 +83,7 @@ let obj = function _requestGames() {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp18) {
         if (0 === c3) {
@@ -112,7 +112,7 @@ obj = function _fetchGamesWithSupplementalData() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -134,7 +134,7 @@ obj = function _fetchGamesWithSupplementalData() {
               }
               c4 = 1;
               c5 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else {
             if (1 === c4) {
@@ -164,7 +164,7 @@ obj = function _fetchGamesWithSupplementalData() {
               return { value, done: true };
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp17) {
           c5 = 3;
@@ -193,7 +193,7 @@ let closure_0 = _asyncToGenerator(async (arg0, value) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -223,7 +223,7 @@ let closure_0 = _asyncToGenerator(async (arg0, value) => {
         return obj;
       } else {
         c1 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } catch (tmp9) {
       c1 = 3;

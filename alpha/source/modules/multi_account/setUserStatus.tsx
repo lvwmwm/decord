@@ -1,14 +1,14 @@
-// Module ID: 10908
-// Function ID: 10909
+// Module ID: 10919
+// Function ID: 10920
 // Name: setUserStatus
-// Dependencies: [5, 7611, 7796, 1071, 5293, 1113, 10909, 5067, 1228, 5246, 1258, 2]
+// Dependencies: [5, 7616, 7801, 1071, 5297, 1113, 10920, 5071, 1228, 5250, 1258, 2]
 // Exports: default
 
-// Module 10908 (setUserStatus)
+// Module 10919 (setUserStatus)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import LastMentionTimestampStore from "LastMentionTimestampStore" /* 7611 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7796 */;
+import LastMentionTimestampStore from "LastMentionTimestampStore" /* 7616 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7801 */;
 import size from "module_2" /* 2 */;
 
 let closure_2, next_status, prev_status, statusCreatedAtMs;
@@ -58,7 +58,7 @@ let obj = function _setUserStatus() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -90,7 +90,7 @@ let obj = function _setUserStatus() {
               obj9 = undefined;
               c3 = 1;
               c4 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else if (1 === c3) {
             if (arg0 === 1) {
@@ -168,7 +168,7 @@ let obj = function _setUserStatus() {
               obj4.track(closure_130_6.USER_STATUS_UPDATED, obj9);
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp53) {
           c4 = 3;

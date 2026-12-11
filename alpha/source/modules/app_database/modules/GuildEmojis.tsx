@@ -1,11 +1,11 @@
-// Module ID: 6119
-// Function ID: 6120
+// Module ID: 6122
+// Function ID: 6123
 // Name: GuildEmojis
-// Dependencies: [5, 3, 5116, 2]
+// Dependencies: [5, 3, 5120, 2]
 
-// Module 6119 (GuildEmojis)
+// Module 6122 (GuildEmojis)
 import LoggerDefault from "Logger" /* 3 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5116 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5120 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -52,7 +52,7 @@ class GuildEmojis {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {

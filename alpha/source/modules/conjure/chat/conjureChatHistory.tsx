@@ -1,12 +1,12 @@
-// Module ID: 7804
-// Function ID: 7805
+// Module ID: 7809
+// Function ID: 7810
 // Name: conjureChatHistory
-// Dependencies: [32, 7803, 11, 2]
+// Dependencies: [32, 7808, 11, 2]
 // Exports: messagesFromHistory
 
-// Module 7804 (conjureChatHistory)
+// Module 7809 (conjureChatHistory)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import conjureStepTimeline from "conjureStepTimeline" /* 7803 */;
+import conjureStepTimeline from "conjureStepTimeline" /* 7808 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -140,6 +140,9 @@ function newMessageFromHistory(ts) {
   }
   if (null != ts.server_change) {
     tmp.serverChange = ts.server_change;
+  }
+  if (null != ts.discord_access_request) {
+    tmp.discordAccessRequest = ts.discord_access_request;
   }
   if (null != ts.source_sha) {
     tmp.sourceSha = ts.source_sha;

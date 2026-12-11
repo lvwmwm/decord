@@ -1,22 +1,22 @@
-// Module ID: 10962
-// Function ID: 10963
+// Module ID: 10973
+// Function ID: 10974
 // Name: MuteSettingsUtils
-// Dependencies: [5172, 5087, 5109, 5180, 6097, 1389, 1071, 1081, 1113, 5855, 8268, 7615, 7610, 10963, 2]
+// Dependencies: [5176, 5091, 5113, 5184, 6100, 1389, 1071, 1081, 1113, 5858, 8273, 7620, 7615, 10974, 2]
 // Exports: getMessageNotificationsText, getMuteOptions, getMuteSettingLabel, getMuteSettingSublabel, getMuteSettings, handleMuteSettingPress, handleUnmutePress
 
-// Module 10962 (MuteSettingsUtils)
+// Module 10973 (MuteSettingsUtils)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import intl7 from "intl" /* 1113 */;
-import useChannelName from "useChannelName" /* 5855 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7610 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7615 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8268 */;
-import ChannelMuteUtilsAll from "ChannelMuteUtils" /* 10963 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5172 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import RelationshipStore from "RelationshipStore" /* 5180 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6097 */;
+import useChannelName from "useChannelName" /* 5858 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7615 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7620 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8273 */;
+import ChannelMuteUtilsAll from "ChannelMuteUtils" /* 10974 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5176 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import RelationshipStore from "RelationshipStore" /* 5184 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

@@ -8,7 +8,7 @@
 import react from "react" /* 19 */;
 
 const require = globalThis.__r;
-let _require, workletEventHandler;
+let _require, logger, workletEventHandler;
 
 let c2;
 let c3;
@@ -62,7 +62,7 @@ export function useScrollOffset(animatedRef, scrollViewOffset) {
             workletEventHandler.unregisterFromEvents(closure_0);
           };
         } else {
-          const logger = animatedRef(event[3]).logger;
+          logger = animatedRef(event[3]).logger;
           logger.warn("animatedRef is not initialized in useScrollOffset. Make sure to pass the animated ref to the scrollable component to get scroll offset updates.");
         }
       });

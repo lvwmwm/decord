@@ -1,13 +1,13 @@
-// Module ID: 16075
-// Function ID: 16076
+// Module ID: 16093
+// Function ID: 16094
 // Name: ThumbnailImage
-// Dependencies: [19, 17, 21, 1381, 16076, 2]
+// Dependencies: [19, 17, 21, 1381, 16094, 2]
 // Exports: default
 
-// Module 16075 (ThumbnailImage)
+// Module 16093 (ThumbnailImage)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import LocalImageThumbnailNativeComponent from "LocalImageThumbnailNativeComponent" /* 16076 */;
+import LocalImageThumbnailNativeComponent from "LocalImageThumbnailNativeComponent" /* 16094 */;
 import react from "react" /* 19 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;

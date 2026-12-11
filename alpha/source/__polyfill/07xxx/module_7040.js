@@ -1,12 +1,16 @@
 // Module ID: 7040
 // Function ID: 7041
-// Dependencies: []
-// Exports: getNextHandlerTag
+// Dependencies: [19, 17, 7041]
+// Exports: useEnsureGestureHandlerRootView
 
 // Module 7040
-let closure_0 = 1;
+import react_native from "react-native" /* 17 */;
+import react from "react" /* 19 */;
+import reactDefault from "react" /* 7041 */;
 
-export function getNextHandlerTag() {
-  closure_0 = tmp + 1;
-  return +closure_0;
+const use = react.use;
+const Platform = react_native.Platform;
+
+export function useEnsureGestureHandlerRootView() {
+  use(reactDefault);
 }

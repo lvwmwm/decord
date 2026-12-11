@@ -1,20 +1,20 @@
-// Module ID: 13819
-// Function ID: 13820
+// Module ID: 13836
+// Function ID: 13837
 // Name: useCreateGameInvitePost
-// Dependencies: [5, 32, 19, 7797, 7796, 9968, 1071, 5094, 12456, 9892, 504, 12234, 9967, 9032, 2]
+// Dependencies: [5, 32, 19, 7802, 7801, 9979, 1071, 5098, 12473, 9903, 504, 12251, 9978, 9043, 2]
 // Exports: useCreateGameInvitePost
 
-// Module 13819 (useCreateGameInvitePost)
+// Module 13836 (useCreateGameInvitePost)
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 5094 */;
-import SlowmodeStore2 from "SlowmodeStore" /* 9968 */;
-import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12234 */;
-import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 12456 */;
+import ChannelConstants from "ChannelConstants" /* 5098 */;
+import SlowmodeStore2 from "SlowmodeStore" /* 9979 */;
+import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12251 */;
+import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 12473 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import LocalActivityStore from "LocalActivityStore" /* 7797 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7796 */;
+import LocalActivityStore from "LocalActivityStore" /* 7802 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7801 */;
 import size from "module_2" /* 2 */;
 
 const SlowmodeStore = SlowmodeStore2;
@@ -137,7 +137,7 @@ export function useCreateGameInvitePost(parentChannel) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c2;
@@ -183,7 +183,7 @@ export function useCreateGameInvitePost(parentChannel) {
           c2 = 0;
         }
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp16) {
         if (0 === c2) {
           c3 = 3;

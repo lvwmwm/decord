@@ -1,15 +1,15 @@
-// Module ID: 15939
-// Function ID: 15940
+// Module ID: 15957
+// Function ID: 15958
 // Name: usePrivateChannelCall
-// Dependencies: [5, 19, 5087, 504, 1113, 10608, 8007, 2]
+// Dependencies: [5, 19, 5091, 504, 1113, 10617, 8012, 2]
 // Exports: default
 
-// Module 15939 (usePrivateChannelCall)
+// Module 15957 (usePrivateChannelCall)
 import intl3 from "intl" /* 1113 */;
-import getPrivateChannelCallDefault from "getPrivateChannelCall" /* 10608 */;
+import getPrivateChannelCallDefault from "getPrivateChannelCall" /* 10617 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -76,7 +76,7 @@ export default function usePrivateChannelCall(arg0, arg1, arg2) {
           const obj5 = { value, done: true };
           return obj5;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -128,7 +128,7 @@ export default function usePrivateChannelCall(arg0, arg1, arg2) {
             closure_129_2();
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp24) {
           c3 = 3;
           throw tmp24;

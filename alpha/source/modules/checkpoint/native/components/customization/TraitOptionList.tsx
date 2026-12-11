@@ -1,22 +1,22 @@
-// Module ID: 12908
-// Function ID: 12909
+// Module ID: 12925
+// Function ID: 12926
 // Name: TraitOptionList
-// Dependencies: [32, 19, 17, 5239, 6170, 21, 575, 5238, 12909, 8098, 6538, 504, 12653, 12883, 5742, 6713, 1500, 5670, 2]
+// Dependencies: [32, 19, 17, 5243, 6173, 21, 575, 5242, 12926, 8103, 6541, 504, 12670, 12900, 5745, 6718, 1500, 5673, 2]
 // Exports: default
 
-// Module 12908 (TraitOptionList)
+// Module 12925 (TraitOptionList)
 import nativeDefault from "native" /* 575 */;
-import HapticUtils from "HapticUtils" /* 5670 */;
-import CheckpointConstants from "CheckpointConstants" /* 6170 */;
-import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6538 */;
-import inlineStyles from "inlineStyles" /* 8098 */;
-import TraitOptionItem from "TraitOptionItem" /* 12909 */;
+import HapticUtils from "HapticUtils" /* 5673 */;
+import CheckpointConstants from "CheckpointConstants" /* 6173 */;
+import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6541 */;
+import inlineStyles from "inlineStyles" /* 8103 */;
+import TraitOptionItem from "TraitOptionItem" /* 12926 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5239 */;
+import AccessibilityStore from "AccessibilityStore" /* 5243 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 const inlineStylesDefault = inlineStyles;
@@ -120,18 +120,18 @@ export default function TraitOptionList(size) {
   let obj = size(504);
   const items = [closure_7];
   let closure_6 = obj.useStateFromStores(items, () => closure_7.useReducedMotion);
-  const tmp4 = options(12653);
-  closure_7 = tmp4(options(12883));
-  let obj2 = size(5742);
+  const tmp4 = options(12670);
+  closure_7 = tmp4(options(12900));
+  let obj2 = size(5745);
   const isScreenReaderEnabled = obj2.useIsScreenReaderEnabled();
   react.useRef(null);
   const ref = react.useRef(false);
   let closure_11 = react.useRef(null);
   const bound = Math.max(options.findIndex((optionId) => optionId.optionId === dependencyMap), 0);
-  const tmp8 = options(6713)(bound);
+  const tmp8 = options(6718)(bound);
   const tmp9 = disabled(react.useState(options(1500)().width), 2);
   [tmp10, c13] = tmp9;
-  const width = size(12909).TRAIT_OPTION_SIZE_TO_DIMENSIONS[size].width;
+  const width = size(12926).TRAIT_OPTION_SIZE_TO_DIMENSIONS[size].width;
   const sum = width + closure_11;
   let c15 = sum;
   const ref1 = react.useRef(null);
@@ -302,7 +302,7 @@ export default function TraitOptionList(size) {
       return ref(tmp2, obj, traitOption.optionId);
     })
   };
-  tmp2Result = tmp2(6538);
+  tmp2Result = tmp2(6541);
   items3 = [tmp17(tmp18, obj4), ];
   let tmp17Result = !isScreenReaderEnabled;
   if (tmp17Result) {

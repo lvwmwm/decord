@@ -1,14 +1,14 @@
-// Module ID: 20947
-// Function ID: 20948
+// Module ID: 20978
+// Function ID: 20979
 // Name: GlobalDiscoveryServersFeaturedSearchManager
-// Dependencies: [5, 15637, 9237, 1071, 7614, 20948, 572, 1287, 1493, 20949, 8995, 2]
+// Dependencies: [5, 15654, 9248, 1071, 7619, 20979, 572, 1287, 1493, 20980, 9006, 2]
 
-// Module 20947 (GlobalDiscoveryServersFeaturedSearchManager)
+// Module 20978 (GlobalDiscoveryServersFeaturedSearchManager)
 import Constants from "Constants" /* 1071 */;
-import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9237 */;
-import GlobalDiscoveryServersSearchResultsStoreDefault from "GlobalDiscoveryServersSearchResultsStore" /* 15637 */;
+import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9248 */;
+import GlobalDiscoveryServersSearchResultsStoreDefault from "GlobalDiscoveryServersSearchResultsStore" /* 15654 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
 import size from "module_2" /* 2 */;
 
 let categoryId, closure_1, closure_4;
@@ -55,7 +55,7 @@ class GlobalDiscoveryServersFeaturedSearchManager extends AutomaticLifecycleMana
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c5;
@@ -139,7 +139,7 @@ class GlobalDiscoveryServersFeaturedSearchManager extends AutomaticLifecycleMana
             c5 = 0;
           }
           constants = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp41) {
           closure_4 = tmp41;
           if (0 === c5) {
@@ -177,7 +177,7 @@ class GlobalDiscoveryServersFeaturedSearchManager extends AutomaticLifecycleMana
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           let tmp46;
@@ -205,7 +205,7 @@ class GlobalDiscoveryServersFeaturedSearchManager extends AutomaticLifecycleMana
                 total = undefined;
                 guilds = 1;
                 c6 = 1;
-                return { value: "formatToPlainString", done: null };
+                return { value: "format", done: null };
               }
             } else {
               if (1 === guilds) {
@@ -268,7 +268,7 @@ class GlobalDiscoveryServersFeaturedSearchManager extends AutomaticLifecycleMana
                 c4 = 0;
               }
               c6 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } catch (tmp46) {
             if (0 === c4) {

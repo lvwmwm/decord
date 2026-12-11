@@ -1,19 +1,19 @@
-// Module ID: 8778
-// Function ID: 8779
+// Module ID: 8789
+// Function ID: 8790
 // Name: useUserProfileColors
-// Dependencies: [5239, 1082, 6047, 7690, 504, 5750, 575, 8779, 1089, 2]
+// Dependencies: [5243, 1082, 6050, 7695, 504, 5753, 575, 8790, 1089, 2]
 // Exports: useUserProfileColors
 
-// Module 8778 (useUserProfileColors)
+// Module 8789 (useUserProfileColors)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import useToken from "useToken" /* 5750 */;
-import useThemeDefault from "useTheme" /* 6047 */;
-import useProfileThemeValues from "useProfileThemeValues" /* 7690 */;
-import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8779 */;
-import AccessibilityStore from "AccessibilityStore" /* 5239 */;
+import useToken from "useToken" /* 5753 */;
+import useThemeDefault from "useTheme" /* 6050 */;
+import useProfileThemeValues from "useProfileThemeValues" /* 7695 */;
+import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8790 */;
+import AccessibilityStore from "AccessibilityStore" /* 5243 */;
 import size from "module_2" /* 2 */;
 
 const ThemeTypes = Constants.ThemeTypes;

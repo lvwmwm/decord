@@ -1,10 +1,10 @@
-// Module ID: 6586
-// Function ID: 6587
+// Module ID: 6589
+// Function ID: 6590
 // Name: ProcessArgs
-// Dependencies: [5048, 2]
+// Dependencies: [5052, 2]
 
-// Module 6586 (ProcessArgs)
-import DiscordNativeDefault from "DiscordNative" /* 5048 */;
+// Module 6589 (ProcessArgs)
+import DiscordNativeDefault from "DiscordNative" /* 5052 */;
 import size from "module_2" /* 2 */;
 
 class ProcessArgs {

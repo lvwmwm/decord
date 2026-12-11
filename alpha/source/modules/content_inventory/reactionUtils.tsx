@@ -1,12 +1,12 @@
-// Module ID: 18911
-// Function ID: 18912
+// Module ID: 18937
+// Function ID: 18938
 // Name: reactionUtils
-// Dependencies: [8633, 6060, 2]
+// Dependencies: [8644, 6063, 2]
 // Exports: sendMessageWithEmbed, sendMessageWithoutContentInventoryEntry
 
-// Module 18911 (reactionUtils)
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6060 */;
-import MessageParserDefault from "MessageParser" /* 8633 */;
+// Module 18937 (reactionUtils)
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6063 */;
+import MessageParserDefault from "MessageParser" /* 8644 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/content_inventory/reactionUtils.tsx");

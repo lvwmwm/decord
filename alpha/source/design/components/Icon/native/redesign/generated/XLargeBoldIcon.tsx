@@ -1,14 +1,14 @@
-// Module ID: 9352
-// Function ID: 9353
+// Module ID: 9363
+// Function ID: 9364
 // Name: XLargeBoldIcon
-// Dependencies: [19, 21, 575, 5954, 9353, 2]
+// Dependencies: [19, 21, 575, 5957, 9364, 2]
 // Exports: XLargeBoldIcon
 
-// Module 9352 (XLargeBoldIcon)
+// Module 9363 (XLargeBoldIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5954 */;
-import AssetRegistry from "AssetRegistry" /* 9353 */;
+import BaseIconImage2 from "BaseIconImage" /* 5957 */;
+import AssetRegistry from "AssetRegistry" /* 9364 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

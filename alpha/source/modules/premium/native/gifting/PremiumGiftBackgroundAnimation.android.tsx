@@ -1,18 +1,18 @@
-// Module ID: 10564
-// Function ID: 10565
+// Module ID: 10573
+// Function ID: 10574
 // Name: PremiumGiftBackgroundAnimation
-// Dependencies: [32, 19, 17, 5239, 21, 5238, 504, 8632, 10565, 6639, 2]
+// Dependencies: [32, 19, 17, 5243, 21, 5242, 504, 8643, 10574, 6642, 2]
 // Exports: default
 
-// Module 10564 (PremiumGiftBackgroundAnimation)
+// Module 10573 (PremiumGiftBackgroundAnimation)
 import react_native from "react-native" /* 17 */;
-import PremiumGiftingUtils from "PremiumGiftingUtils" /* 8632 */;
-import GiftAnimationData from "GiftAnimationData" /* 10565 */;
+import PremiumGiftingUtils from "PremiumGiftingUtils" /* 8643 */;
+import GiftAnimationData from "GiftAnimationData" /* 10574 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5239 */;
+import AccessibilityStore from "AccessibilityStore" /* 5243 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -71,7 +71,7 @@ export default function PremiumGiftBackgroundAnimation(giftStyle) {
         tmp8 = null != first2;
       }
       tmp4(tmp8);
-      closure_5(tmp6(8632).AnimationState.ACTION);
+      closure_5(tmp6(8643).AnimationState.ACTION);
     }
   }, items3);
   const items4 = [first, first3];

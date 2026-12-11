@@ -1,21 +1,21 @@
-// Module ID: 9704
-// Function ID: 9705
+// Module ID: 9715
+// Function ID: 9716
 // Name: useGetDismissibleContent
-// Dependencies: [32, 19, 1233, 5270, 5073, 5078, 1071, 1081, 1258, 5070, 9705, 5071, 504, 9706, 5291, 9707, 9708, 5069, 2]
+// Dependencies: [32, 19, 1233, 5274, 5077, 5082, 1071, 1081, 1258, 5074, 9716, 5075, 504, 9717, 5295, 9718, 9719, 5073, 2]
 // Exports: useDangerouslyPeekDismissibleContents, useGetDismissibleContent, useGetSingleUseGuildDismissibleContent_UNSAFE, useGetSnowflakeBoundDismissibleContent, useGetSnowflakeBoundGuildDismissibleContent_UNSAFE, useGetTimeRecurringDismissibleContent, useGetTimeRecurringGuildDismissibleContent_UNSAFE, useGetTimeRecurringSnowflakeBoundDismissibleContent, useGetVersionedDismissibleContent
 
-// Module 9704 (useGetDismissibleContent)
+// Module 9715 (useGetDismissibleContent)
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import Uint8ArrayUtils from "Uint8ArrayUtils" /* 5069 */;
-import DismissibleContentShownStateStore2 from "DismissibleContentShownStateStore" /* 5078 */;
-import DismissibleContentAvailability from "DismissibleContentAvailability" /* 9707 */;
-import markScopedDismissibleContentAsDismissed from "markScopedDismissibleContentAsDismissed" /* 9708 */;
+import Uint8ArrayUtils from "Uint8ArrayUtils" /* 5073 */;
+import DismissibleContentShownStateStore2 from "DismissibleContentShownStateStore" /* 5082 */;
+import DismissibleContentAvailability from "DismissibleContentAvailability" /* 9718 */;
+import markScopedDismissibleContentAsDismissed from "markScopedDismissibleContentAsDismissed" /* 9719 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5270 */;
-import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5073 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
+import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5077 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -37,7 +37,7 @@ function useScopedDismissibleContentSelection(items1, groupName, deduplicateImpr
   let recurringStates;
   let snowflakeId;
   let version;
-  const f129729 = (scope) => {
+  const f129925 = (scope) => {
     let items1;
     const obj = groupName(closure_2[13]);
     if (obj.isGuildScopedDismissibleContent(scope)) {
@@ -48,7 +48,7 @@ function useScopedDismissibleContentSelection(items1, groupName, deduplicateImpr
     }
     return items1;
   };
-  const f129732 = (item, index) => {
+  const f129928 = (item, index) => {
     items = [item, closure_3[index]];
     return items;
   };
@@ -56,8 +56,8 @@ function useScopedDismissibleContentSelection(items1, groupName, deduplicateImpr
   _require = found.some((kind) => "single_use" === kind.kind);
   let tmp = _require;
   let closure_1 = found.some(require("DismissibleContentScope").isRecurringScopedDismissibleContent);
-  let items = [...new Set(found.flatMap(f129729))];
-  new Set(found.flatMap(f129729));
+  let items = [...new Set(found.flatMap(f129925))];
+  new Set(found.flatMap(f129925));
   let obj = require("get initialized");
   items1 = [closure_5];
   const stateFromStoresObject = obj.useStateFromStoresObject(items1, () => {
@@ -89,8 +89,8 @@ function useScopedDismissibleContentSelection(items1, groupName, deduplicateImpr
     let guildDismissedContentState;
     return items.map((item) => guildDismissedContentState.getGuildDismissedContentState(item));
   });
-  let obj3 = { dismissedContents, recurringStates, guildStates: new Map(items.map(f129732)) };
-  new Map(items.map(f129732));
+  let obj3 = { dismissedContents, recurringStates, guildStates: new Map(items.map(f129928)) };
+  new Map(items.map(f129928));
   let tmp6 = require("NewUserDismissibleContentRegistry");
   const useNewUserDismissibleContent = tmp6.useNewUserDismissibleContent;
   const found1 = found.filter(checksNewUsersWithHook);
@@ -113,7 +113,7 @@ function useScopedDismissibleContentSelection(items1, groupName, deduplicateImpr
     found2 = null;
   }
   if (null != found2) {
-    const tmpResult = tmp(9706);
+    const tmpResult = tmp(9717);
     dismissibleContentShowing = tmpResult.getDismissibleContentShowing(found2);
   } else {
     dismissibleContentShowing = closure_12;
@@ -135,7 +135,7 @@ function useScopedDismissibleContentSelection(items1, groupName, deduplicateImpr
   guildId = stateFromStores;
   if (null != found2) {
     guildId = stateFromStores;
-    const tmpResult7 = tmp(9706);
+    const tmpResult7 = tmp(9717);
     if (tmpResult7.isGuildScopedDismissibleContent(found2)) {
       guildId = found2.scope.guildId;
     }
@@ -157,12 +157,12 @@ function useScopedDismissibleContentSelection(items1, groupName, deduplicateImpr
     }
     return hasItem;
   });
-  const tmpResult8 = tmp(9705);
+  const tmpResult8 = tmp(9716);
   [first] = tmpResult8.useOverlayLockState();
   let closure_7 = tmp14;
   let result = null != content;
   if (result) {
-    const tmpResult9 = tmp(5071);
+    const tmpResult9 = tmp(5075);
     result = tmpResult9.isDismissibleContentBlockedByOverlay(content, first, tmp14);
   }
   const items5 = [DismissibleContentFrameworkStore];
@@ -242,7 +242,7 @@ let result = size.fileFinishedImporting("modules/dismissible_content/useGetDismi
 
 export { useScopedDismissibleContentSelection };
 export function useGetDismissibleContent(items3, groupName) {
-  const f98085 = (item) => {
+  const f98225 = (item) => {
     const obj = require("DismissibleContentScope");
     let result = obj.scopeDismissibleContentEntry(item);
     if (result == null) {
@@ -251,8 +251,8 @@ export function useGetDismissibleContent(items3, groupName) {
     return result;
   };
   const items = [, ];
-  ({ visibleContent: arr[0], markAsDismissed: arr[1] } = useScopedDismissibleContentSelection(items3.flatMap(f98085), groupName));
-  useScopedDismissibleContentSelection(items3.flatMap(f98085), groupName);
+  ({ visibleContent: arr[0], markAsDismissed: arr[1] } = useScopedDismissibleContentSelection(items3.flatMap(f98225), groupName));
+  useScopedDismissibleContentSelection(items3.flatMap(f98225), groupName);
   const items1 = [, ];
   [arr2[0], arr2[1]] = items;
   _slicedToArray(items, 2);
@@ -339,14 +339,14 @@ export function useGetTimeRecurringSnowflakeBoundDismissibleContent(content, tim
   return items2;
 }
 export function useGetSingleUseGuildDismissibleContent_UNSAFE(arr, id, CHANNEL_NOTICES) {
-  const f98086 = (content) => {
+  const f98226 = (content) => {
     const obj = { kind: "single_use_guild", content, scope: obj2 };
     return obj;
   };
   let closure_0 = id;
   const items = [, ];
-  ({ visibleContent: arr[0], markAsDismissed: arr[1] } = useScopedDismissibleContentSelection(arr.map(f98086), CHANNEL_NOTICES));
-  useScopedDismissibleContentSelection(arr.map(f98086), CHANNEL_NOTICES);
+  ({ visibleContent: arr[0], markAsDismissed: arr[1] } = useScopedDismissibleContentSelection(arr.map(f98226), CHANNEL_NOTICES));
+  useScopedDismissibleContentSelection(arr.map(f98226), CHANNEL_NOTICES);
   return items;
 }
 export function useGetTimeRecurringGuildDismissibleContent_UNSAFE(content, guildId, timeRecurringConfig, GUILD_HEADER_TOOLTIPS) {

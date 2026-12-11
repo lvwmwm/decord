@@ -1,16 +1,16 @@
-// Module ID: 13042
-// Function ID: 13043
+// Module ID: 13059
+// Function ID: 13060
 // Name: useCustomKeyboardBottomSheetConfig
-// Dependencies: [19, 5239, 1381, 2027, 5826, 1632, 1500, 11693, 6713, 11692, 2]
+// Dependencies: [19, 5243, 1381, 2027, 5829, 1632, 1500, 11705, 6718, 11704, 2]
 // Exports: default
 
-// Module 13042 (useCustomKeyboardBottomSheetConfig)
+// Module 13059 (useCustomKeyboardBottomSheetConfig)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import KeyboardTypes from "KeyboardTypes" /* 1632 */;
 import useSystemKeyboardHeight from "useSystemKeyboardHeight" /* 2027 */;
-import useKeyboardType from "useKeyboardType" /* 5826 */;
+import useKeyboardType from "useKeyboardType" /* 5829 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5239 */;
+import AccessibilityStore from "AccessibilityStore" /* 5243 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -25,7 +25,7 @@ export default function useCustomKeyboardBottomSheetConfig(forceMaxHeight) {
   let obj2;
   let str;
   let styles;
-  const f104692 = () => {
+  const f104838 = () => {
     const obj = { initialPosition: styles.height - minimum, animateOnMount: false };
     let tmp3 = obj;
     const obj2 = PlatformUtils;
@@ -64,8 +64,8 @@ export default function useCustomKeyboardBottomSheetConfig(forceMaxHeight) {
   minimum = tmp3.minimum;
   const maximum = tmp3.maximum;
   let items = [flag, maximum, minimum];
-  ({ initialPosition, animateOnMount } = require("react")(f104692));
-  const tmp4 = require("react")(f104692);
+  ({ initialPosition, animateOnMount } = require("react")(f104838));
+  const tmp4 = require("react")(f104838);
   let obj = { animateOnMount, enablePanDownToClose: flag2, accessible: obj2.isAndroid() && undefined, contentHeight: maximum, containerHeight: tmp2.height, enableDynamicSizing: false, initialPosition, keyboardBehavior: "extend", android_keyboardInputMode: str, snapPoints: memo };
   memo = maximum.useMemo(() => {
     let items1;

@@ -1,18 +1,12 @@
 // Module ID: 16029
 // Function ID: 16030
-// Dependencies: [16022]
+// Dependencies: [16028]
 
 // Module 16029
-import _mod16022 from "module_16022" /* 16022 */;
+import _mod16028 from "module_16028" /* 16028 */;
 
 
-export default function(arg0, arg1) {
-  try {
-    const self = this;
-    const self2 = this;
-    const str = new _mod16022(arg0, arg1).range || "*";
-    return str;
-  } catch (err) {
-    return null;
-  }
+export default (arr, arg1) => {
+  let closure_0 = arg1;
+  return arr.sort((arg0, arg1) => _mod16028(arg0, arg1, closure_0));
 };

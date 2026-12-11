@@ -1,10 +1,10 @@
-// Module ID: 8746
-// Function ID: 8747
+// Module ID: 8757
+// Function ID: 8758
 // Name: MeasurementUtils
 // Dependencies: [5, 12, 2]
 // Exports: getMeasurements
 
-// Module 8746 (MeasurementUtils)
+// Module 8757 (MeasurementUtils)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -54,7 +54,7 @@ let obj = function _retryMeasurements() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c8;
@@ -81,7 +81,7 @@ let obj = function _retryMeasurements() {
             closure_5 = undefined;
             c9 = 1;
             c10 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else if (1 === tmp4) {
           if (arg0 === 1) {
@@ -132,7 +132,7 @@ let obj = function _retryMeasurements() {
             return obj8;
           }
           c10 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp29) {
         let closure_7 = tmp29;

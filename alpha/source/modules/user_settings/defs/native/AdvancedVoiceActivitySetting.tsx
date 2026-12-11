@@ -1,15 +1,15 @@
-// Module ID: 17377
-// Function ID: 17378
+// Module ID: 17398
+// Function ID: 17399
 // Name: AdvancedVoiceActivitySetting
-// Dependencies: [2137, 8475, 504, 5599, 1113, 11856, 2]
+// Dependencies: [2137, 8480, 504, 5602, 1113, 11869, 2]
 
-// Module 17377 (AdvancedVoiceActivitySetting)
+// Module 17398 (AdvancedVoiceActivitySetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1113 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5599 */;
-import SettingsConstants from "SettingsConstants" /* 8475 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5602 */;
+import SettingsConstants from "SettingsConstants" /* 8480 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import SettingBuilders from "SettingBuilders" /* 11856 */;
+import SettingBuilders from "SettingBuilders" /* 11869 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

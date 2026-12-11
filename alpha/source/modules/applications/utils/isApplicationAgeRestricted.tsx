@@ -1,11 +1,11 @@
-// Module ID: 11243
-// Function ID: 11244
+// Module ID: 11255
+// Function ID: 11256
 // Name: isApplicationAgeRestricted
-// Dependencies: [2171, 6831, 2]
+// Dependencies: [2171, 6836, 2]
 // Exports: default
 
-// Module 11243 (isApplicationAgeRestricted)
-import utils from "utils" /* 6831 */;
+// Module 11255 (isApplicationAgeRestricted)
+import utils from "utils" /* 6836 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 import size from "module_2" /* 2 */;
 

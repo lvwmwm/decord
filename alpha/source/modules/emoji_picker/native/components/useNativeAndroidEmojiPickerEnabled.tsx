@@ -1,12 +1,12 @@
-// Module ID: 11091
-// Function ID: 11092
+// Module ID: 11102
+// Function ID: 11103
 // Name: useNativeAndroidEmojiPickerEnabled
-// Dependencies: [502, 1381, 5133, 2]
+// Dependencies: [502, 1381, 5137, 2]
 // Exports: default
 
-// Module 11091 (useNativeAndroidEmojiPickerEnabled)
+// Module 11102 (useNativeAndroidEmojiPickerEnabled)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import DatabaseManagerDefault from "DatabaseManager" /* 5133 */;
+import DatabaseManagerDefault from "DatabaseManager" /* 5137 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 

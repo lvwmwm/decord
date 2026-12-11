@@ -1,11 +1,11 @@
-// Module ID: 6842
-// Function ID: 6843
+// Module ID: 6847
+// Function ID: 6848
 // Name: AgeRestrictionUtils
-// Dependencies: [6834, 2]
+// Dependencies: [6839, 2]
 // Exports: compare
 
-// Module 6842 (AgeRestrictionUtils)
-import AgeRestrictionStatus from "AgeRestrictionStatus" /* 6834 */;
+// Module 6847 (AgeRestrictionUtils)
+import AgeRestrictionStatus from "AgeRestrictionStatus" /* 6839 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/modules/content_classification/lib/AgeRestrictionUtils.tsx");

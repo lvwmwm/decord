@@ -1,8 +1,8 @@
-// Module ID: 5383
-// Function ID: 5384
+// Module ID: 5387
+// Function ID: 5388
 // Dependencies: [2]
 
-// Module 5383
+// Module 5387
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/rive/native/ExpressiveButton.riv.js");

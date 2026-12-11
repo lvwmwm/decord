@@ -1,10 +1,10 @@
-// Module ID: 5056
-// Function ID: 5057
+// Module ID: 5060
+// Function ID: 5061
 // Name: importWithRetry
 // Dependencies: [1492, 2]
 // Exports: awaitOnline, importWithRetry, pausedPromise, setAwaitOnline
 
-// Module 5056 (importWithRetry)
+// Module 5060 (importWithRetry)
 import retryAsyncDefault from "retryAsync" /* 1492 */;
 import size from "module_2" /* 2 */;
 

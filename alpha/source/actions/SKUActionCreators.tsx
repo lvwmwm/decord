@@ -1,20 +1,20 @@
-// Module ID: 10293
-// Function ID: 10294
+// Module ID: 10302
+// Function ID: 10303
 // Name: SKUActionCreators
-// Dependencies: [5, 8723, 6625, 1071, 572, 5989, 1287, 5058, 10294, 8387, 5912, 5914, 5050, 5990, 6009, 1257, 2]
+// Dependencies: [5, 8734, 6628, 1071, 572, 5992, 1287, 5062, 10303, 8392, 5915, 5917, 5054, 5993, 6012, 1257, 2]
 // Exports: clearPurchaseError, fetchPublicSKU, fetchPublishedSKU, fetchSKU, fetchTestSKUsForApplication, grantChannelBranchEntitlement, orderSKU, previewPurchaseSku, purchaseSKU, resendPaymentVerificationEmail, showPurchaseConfirmationStep, updateSKUPaymentIsGift
 
-// Module 10293 (SKUActionCreators)
+// Module 10302 (SKUActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import BillingUtils from "BillingUtils" /* 5050 */;
-import StoreUtils from "StoreUtils" /* 5989 */;
-import PurchaseTokenUtils from "PurchaseTokenUtils" /* 6009 */;
-import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8387 */;
-import TestModeUtils from "TestModeUtils" /* 10294 */;
+import BillingUtils from "BillingUtils" /* 5054 */;
+import StoreUtils from "StoreUtils" /* 5992 */;
+import PurchaseTokenUtils from "PurchaseTokenUtils" /* 6012 */;
+import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8392 */;
+import TestModeUtils from "TestModeUtils" /* 10303 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import StorefrontPromotionOverrideStore from "StorefrontPromotionOverrideStore" /* 8723 */;
-import SKUStore from "SKUStore" /* 6625 */;
+import StorefrontPromotionOverrideStore from "StorefrontPromotionOverrideStore" /* 8734 */;
+import SKUStore from "SKUStore" /* 6628 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -38,7 +38,7 @@ let obj = function _fetchSKU() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -94,7 +94,7 @@ let obj = function _fetchSKU() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp32) {
           closure_3 = tmp32;
           if (0 === c4) {
@@ -125,7 +125,7 @@ obj = function _fetchPublicSKU() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -181,7 +181,7 @@ obj = function _fetchPublicSKU() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp32) {
           closure_3 = tmp32;
           if (0 === c4) {
@@ -215,7 +215,7 @@ obj = function _fetchPublishedSKU() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -308,7 +308,7 @@ obj = function _fetchPublishedSKU() {
             c7 = 0;
           }
           c9 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp36) {
           closure_6 = tmp36;
           if (0 === c7) {
@@ -336,7 +336,7 @@ obj = function _fetchTestSKUsForApplication() {
     if (closure_1 === undefined) {
       flag = true;
     }
-    await "formatToPlainString";
+    await "format";
     const obj11 = closure_131_0(closure_131_2[8]);
     if (!obj11.isTestModeForApplication(closure_0)) {
       const tmp12 = flag;
@@ -384,7 +384,7 @@ obj = function _previewPurchaseSku() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let currency;
@@ -417,7 +417,7 @@ obj = function _previewPurchaseSku() {
             billingError = undefined;
             apply_wallet_balance = 1;
             previous_total = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else if (1 === apply_wallet_balance) {
           if (arg0 === 1) {
@@ -515,7 +515,7 @@ obj = function _grantChannelBranchEntitlement() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -608,7 +608,7 @@ obj = function _orderSKU() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -720,7 +720,7 @@ obj = function _purchaseSKU() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -971,7 +971,7 @@ obj = function _resendPaymentVerificationEmail() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c3;

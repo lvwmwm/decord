@@ -1,13 +1,13 @@
-// Module ID: 20614
-// Function ID: 20615
+// Module ID: 20645
+// Function ID: 20646
 // Name: useEmojiName
-// Dependencies: [6115, 504, 38, 5184, 2]
+// Dependencies: [6118, 504, 38, 5188, 2]
 // Exports: default
 
-// Module 20614 (useEmojiName)
+// Module 20645 (useEmojiName)
 import _modDef38 from "module_38" /* 38 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5184 */;
-import EmojiStore from "EmojiStore" /* 6115 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5188 */;
+import EmojiStore from "EmojiStore" /* 6118 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/emojis/useEmojiName.tsx");

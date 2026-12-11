@@ -1,26 +1,26 @@
-// Module ID: 13847
-// Function ID: 13848
+// Module ID: 13864
+// Function ID: 13865
 // Name: ChannelTabRoutes
-// Dependencies: [1071, 5094, 1072, 5288, 1113, 2879, 4379, 2911, 3437, 1100, 5275, 2]
+// Dependencies: [1071, 5098, 1072, 5292, 1113, 2881, 4381, 2913, 3439, 1100, 5279, 2]
 // Exports: getChannelTabPage, getChannelTabPageName, getFriendsTabLocation, getTabLocationForPath, isSameTabLocation
 
-// Module 13847 (ChannelTabRoutes)
+// Module 13864 (ChannelTabRoutes)
 import RouteConstants from "RouteConstants" /* 1072 */;
 import _mod1100 from "module_1100" /* 1100 */;
 import intl2 from "intl" /* 1113 */;
-import _modDef2879 from "module_2879" /* 2879 */;
-import _modDef2911 from "module_2911" /* 2911 */;
-import _modDef3437 from "module_3437" /* 3437 */;
-import _modDef4379 from "module_4379" /* 4379 */;
-import RouteUtils from "RouteUtils" /* 5288 */;
+import _modDef2881 from "module_2881" /* 2881 */;
+import _modDef2913 from "module_2913" /* 2913 */;
+import _modDef3439 from "module_3439" /* 3439 */;
+import _modDef4381 from "module_4381" /* 4381 */;
+import RouteUtils from "RouteUtils" /* 5292 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 5094 */;
+import ChannelConstants from "ChannelConstants" /* 5098 */;
 import size from "module_2" /* 2 */;
 
 let Routes;
 let c3;
 let tmp;
-const matchPathCompat = tmp(5275);
+const matchPathCompat = tmp(5279);
 function getRouteTabForLocation(location) {
   let pathname;
   let search;
@@ -153,11 +153,11 @@ let obj3 = {
   },
   family_center() {
     const intl = intl2.intl;
-    return intl.string(_modDef2879.RZqaJn);
+    return intl.string(_modDef2881.RZqaJn);
   },
   my_projects() {
     const intl = intl2.intl;
-    return intl.string(_modDef4379.uk6jhJ);
+    return intl.string(_modDef4381.uk6jhJ);
   },
   notifications() {
     const intl = intl2.intl;
@@ -166,11 +166,11 @@ let obj3 = {
 };
 obj3[StaticChannelRoute.CONJURE] = () => {
   const intl = intl2.intl;
-  return intl.string(_modDef4379.uk6jhJ);
+  return intl.string(_modDef4381.uk6jhJ);
 };
 obj3[StaticChannelRoute.CONJURE_PROJECT] = () => {
   const intl = intl2.intl;
-  return intl.string(_modDef4379.uk6jhJ);
+  return intl.string(_modDef4381.uk6jhJ);
 };
 obj3[StaticChannelRoute.ROLE_SUBSCRIPTIONS] = () => {
   const intl = intl2.intl;
@@ -206,11 +206,11 @@ obj3[StaticChannelRoute.CUSTOMIZE_COMMUNITY] = () => {
 };
 obj3[StaticChannelRoute.GUILD_BOOSTS] = () => {
   const intl = intl2.intl;
-  return intl.string(_modDef2911.yv3DJJ);
+  return intl.string(_modDef2913.yv3DJJ);
 };
 obj3[StaticChannelRoute.GAME_SERVERS] = () => {
   const intl = intl2.intl;
-  return intl.string(_modDef3437.vCzwM7);
+  return intl.string(_modDef3439.vCzwM7);
 };
 obj3[StaticChannelRoute.GUILD_OFFICIAL_MESSAGES] = () => {
   const intl = intl2.intl;

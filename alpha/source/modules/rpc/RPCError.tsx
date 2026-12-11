@@ -1,10 +1,10 @@
-// Module ID: 7785
-// Function ID: 7786
+// Module ID: 7790
+// Function ID: 7791
 // Name: RPCError
-// Dependencies: [2, 7786]
+// Dependencies: [2, 7791]
 
-// Module 7785 (RPCError)
-import shared_RPCError from "shared/RPCError" /* 7786 */;
+// Module 7790 (RPCError)
+import shared_RPCError from "shared/RPCError" /* 7791 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/rpc/RPCError.tsx");

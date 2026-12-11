@@ -1,14 +1,14 @@
-// Module ID: 17503
-// Function ID: 17504
+// Module ID: 17524
+// Function ID: 17525
 // Name: EmojiFaceWithSpiralEyesIcon
-// Dependencies: [19, 21, 575, 5954, 17504, 2]
+// Dependencies: [19, 21, 575, 5957, 17525, 2]
 // Exports: EmojiFaceWithSpiralEyesIcon
 
-// Module 17503 (EmojiFaceWithSpiralEyesIcon)
+// Module 17524 (EmojiFaceWithSpiralEyesIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5954 */;
-import AssetRegistry from "AssetRegistry" /* 17504 */;
+import BaseIconImage2 from "BaseIconImage" /* 5957 */;
+import AssetRegistry from "AssetRegistry" /* 17525 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

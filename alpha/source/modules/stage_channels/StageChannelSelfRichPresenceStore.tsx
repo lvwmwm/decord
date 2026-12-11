@@ -1,26 +1,26 @@
-// Module ID: 15175
-// Function ID: 15176
+// Module ID: 15190
+// Function ID: 15191
 // Name: StageChannelSelfRichPresenceStore
-// Dependencies: [5087, 5109, 5447, 5180, 5141, 1389, 6077, 5092, 6074, 1071, 5175, 10631, 6081, 5855, 6076, 5621, 1346, 504, 572, 2]
+// Dependencies: [5091, 5113, 5451, 5184, 5145, 1389, 6080, 5096, 6077, 1071, 5179, 10640, 6084, 5858, 6079, 5624, 1346, 504, 572, 2]
 
-// Module 15175 (StageChannelSelfRichPresenceStore)
+// Module 15190 (StageChannelSelfRichPresenceStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _modDef1346 from "module_1346" /* 1346 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5175 */;
-import useChannelName from "useChannelName" /* 5855 */;
-import StageChannelsConstants from "StageChannelsConstants" /* 6074 */;
-import StageMediaHooks from "StageMediaHooks" /* 6076 */;
-import StageChannelParticipants from "StageChannelParticipants" /* 6081 */;
-import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 10631 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5447 */;
-import RelationshipStore from "RelationshipStore" /* 5180 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5179 */;
+import useChannelName from "useChannelName" /* 5858 */;
+import StageChannelsConstants from "StageChannelsConstants" /* 6077 */;
+import StageMediaHooks from "StageMediaHooks" /* 6079 */;
+import StageChannelParticipants from "StageChannelParticipants" /* 6084 */;
+import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 10640 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
+import RelationshipStore from "RelationshipStore" /* 5184 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
 import UserStore from "UserStore" /* 1389 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6077 */;
-import StageInstanceStore from "StageInstanceStore" /* 5092 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6080 */;
+import StageInstanceStore from "StageInstanceStore" /* 5096 */;
 import Constants from "Constants" /* 1071 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -66,7 +66,7 @@ function handleUpdateActivity() {
               if (id === result) {
                 tmp15 = obj;
               }
-              const mutableParticipants = StageChannelParticipantStore.getMutableParticipants(channel.id, tmp12(6081).StageChannelParticipantNamedIndex.SPEAKER);
+              const mutableParticipants = StageChannelParticipantStore.getMutableParticipants(channel.id, tmp12(6084).StageChannelParticipantNamedIndex.SPEAKER);
               const length = mutableParticipants.filter((type) => type.type === StageChannelParticipants.StageChannelParticipantTypes.STREAM).length;
               const diff = mutableParticipants.length - length;
               size = undefined;
@@ -92,7 +92,7 @@ function handleUpdateActivity() {
               }
               const tmp12Result2 = StageMediaHooks;
               stageHasMedia = tmp12Result2.getStageHasMedia(channel.id);
-              ActivityTypes = tmp12(5621).ActivityTypes;
+              ActivityTypes = tmp12(5624).ActivityTypes;
               let start;
               if (tmp15 != null) {
                 const timestamps = tmp15.timestamps;

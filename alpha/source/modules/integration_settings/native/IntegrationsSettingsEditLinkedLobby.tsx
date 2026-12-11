@@ -1,18 +1,18 @@
-// Module ID: 19754
-// Function ID: 19755
+// Module ID: 19785
+// Function ID: 19786
 // Name: IntegrationsSettingsEditLinkedLobby
-// Dependencies: [19, 17, 1389, 21, 5238, 575, 5750, 1506, 7661, 7688, 7667, 5855, 504, 10696, 5810, 1113, 5759, 8242, 5758, 1188, 1416, 6942, 6851, 2]
+// Dependencies: [19, 17, 1389, 21, 5242, 575, 5753, 1506, 7666, 7693, 7672, 5858, 504, 10705, 5813, 1113, 5762, 8247, 5761, 1188, 1416, 6947, 6856, 2]
 // Exports: default
 
-// Module 19754 (IntegrationsSettingsEditLinkedLobby)
+// Module 19785 (IntegrationsSettingsEditLinkedLobby)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5810 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 let navigation;

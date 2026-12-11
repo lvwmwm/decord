@@ -1,22 +1,22 @@
-// Module ID: 9768
-// Function ID: 9769
+// Module ID: 9779
+// Function ID: 9780
 // Name: MemberSafetySupplementalUtils
-// Dependencies: [5, 1071, 1113, 7472, 9769, 6047, 5245, 1287, 2]
+// Dependencies: [5, 1071, 1113, 7477, 9780, 6050, 5249, 1287, 2]
 // Exports: fetchMemberSupplemental, getIntegrationLabel, getJoinSourceTypeLabel, registerFetchedSupplementals, useGetIntegrationIconString
 
-// Module 9768 (MemberSafetySupplementalUtils)
+// Module 9779 (MemberSafetySupplementalUtils)
 import Constants from "Constants" /* 1071 */;
 import intl11 from "intl" /* 1113 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import PlatformsDefault from "Platforms" /* 7472 */;
-import ConnectionsHooks from "ConnectionsHooks" /* 9769 */;
+import PlatformsDefault from "Platforms" /* 7477 */;
+import ConnectionsHooks from "ConnectionsHooks" /* 9780 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
 let c6, c7;
 
 let tmp3;
-const shared = tmp3(5245);
+const shared = tmp3(5249);
 function createFetchKeys(arg0, arr) {
   let closure_0 = arg0;
   return arr.map((item) => closure_0 + item);
@@ -54,7 +54,7 @@ let obj = function _fetchMemberSupplemental() {
         obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c5;

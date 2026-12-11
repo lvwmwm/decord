@@ -1,10 +1,10 @@
-// Module ID: 19208
-// Function ID: 19209
+// Module ID: 19237
+// Function ID: 19238
 // Name: conjureTranscriptScroll
 // Dependencies: [2]
 // Exports: decideConjureTranscriptReveal, isNearBottom, keepsBottomOnShrink
 
-// Module 19208 (conjureTranscriptScroll)
+// Module 19237 (conjureTranscriptScroll)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/chat/conjureTranscriptScroll.tsx");

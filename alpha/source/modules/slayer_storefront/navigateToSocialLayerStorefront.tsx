@@ -1,16 +1,16 @@
-// Module ID: 10410
-// Function ID: 10411
+// Module ID: 10419
+// Function ID: 10420
 // Name: navigateToSocialLayerStorefront
-// Dependencies: [5, 5109, 7747, 1071, 10411, 7745, 1099, 8995, 7978, 2]
+// Dependencies: [5, 5113, 7752, 1071, 10420, 7750, 1099, 9006, 7983, 2]
 // Exports: default, eagerNavigateToSocialLayerStorefront, eagerNavigateToSocialLayerStorefrontForApplication
 
-// Module 10410 (navigateToSocialLayerStorefront)
+// Module 10419 (navigateToSocialLayerStorefront)
 import router_utils from "router_utils" /* 1099 */;
-import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7745 */;
-import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 10411 */;
+import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7750 */;
+import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 10420 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7747 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7752 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -40,7 +40,7 @@ let obj = function _navigateToSocialLayerStorefrontWithGuildPreview() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -65,7 +65,7 @@ let obj = function _navigateToSocialLayerStorefrontWithGuildPreview() {
             joinedAt = undefined;
             c3 = 1;
             c4 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else {
           if (1 === c3) {
@@ -121,7 +121,7 @@ let obj = function _navigateToSocialLayerStorefrontWithGuildPreview() {
                 }
               } else {
                 c4 = 3;
-                return { value: "JSON", done: null };
+                return { value: "IconComponent", done: "IconComponent" };
               }
             }
           } else if (2 === c3) {

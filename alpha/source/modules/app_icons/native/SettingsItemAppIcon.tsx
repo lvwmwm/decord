@@ -1,23 +1,23 @@
-// Module ID: 17660
-// Function ID: 17661
+// Module ID: 17681
+// Function ID: 17682
 // Name: SettingsItemAppIcon
-// Dependencies: [19, 10082, 21, 5238, 575, 14067, 5264, 10552, 17480, 2]
+// Dependencies: [19, 10093, 21, 5242, 575, 14084, 5268, 10561, 17501, 2]
 // Exports: default
 
-// Module 17660 (SettingsItemAppIcon)
+// Module 17681 (SettingsItemAppIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import AppIconTypes from "AppIconTypes" /* 5264 */;
-import AppIconConstants from "AppIconConstants" /* 10082 */;
-import AppIconUtils from "AppIconUtils" /* 14067 */;
-import AppIconDefault from "AppIcon" /* 17480 */;
+import AppIconTypes from "AppIconTypes" /* 5268 */;
+import AppIconConstants from "AppIconConstants" /* 10093 */;
+import AppIconUtils from "AppIconUtils" /* 14084 */;
+import AppIconDefault from "AppIcon" /* 17501 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
 let tmp4;
-const ClydeIcon = tmp4(10552);
+const ClydeIcon = tmp4(10561);
 const getIconById = AppIconConstants.getIconById;
 const jsx = Fragment.jsx;
 let obj = { icon: obj2 };

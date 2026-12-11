@@ -1,10 +1,10 @@
-// Module ID: 20789
-// Function ID: 20790
+// Module ID: 20820
+// Function ID: 20821
 // Name: formatDurationFromDays
 // Dependencies: [1113, 2]
 // Exports: default
 
-// Module 20789 (formatDurationFromDays)
+// Module 20820 (formatDurationFromDays)
 import intl3 from "intl" /* 1113 */;
 import size from "module_2" /* 2 */;
 

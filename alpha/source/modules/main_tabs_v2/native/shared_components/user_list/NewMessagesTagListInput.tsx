@@ -1,19 +1,19 @@
-// Module ID: 13326
-// Function ID: 13327
+// Module ID: 13343
+// Function ID: 13344
 // Name: NewMessagesTagListInput
-// Dependencies: [19, 17, 1389, 21, 5238, 575, 1381, 1257, 10598, 9222, 6860, 1113, 13327, 13097, 5759, 5247, 2]
+// Dependencies: [19, 17, 1389, 21, 5242, 575, 1381, 1257, 10607, 9233, 6865, 1113, 13344, 13114, 5762, 5251, 2]
 
-// Module 13326 (NewMessagesTagListInput)
+// Module 13343 (NewMessagesTagListInput)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5247 */;
-import makeUserListPillDataDefault from "makeUserListPillData" /* 10598 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5251 */;
+import makeUserListPillDataDefault from "makeUserListPillData" /* 10607 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 

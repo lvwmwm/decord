@@ -142,7 +142,7 @@ let obj = function _retryAsync() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let v;
@@ -235,7 +235,7 @@ let obj = function _retryAsync() {
                       const obj2 = { value, done: true };
                       return obj2;
                     } else {
-                      return { value: "JSON", done: null };
+                      return { value: "IconComponent", done: "IconComponent" };
                     }
                   } else {
                     try {
@@ -346,7 +346,7 @@ let obj = function _retryAsync() {
                           return obj;
                         }
                         c7 = 3;
-                        return { value: "JSON", done: null };
+                        return { value: "IconComponent", done: "IconComponent" };
                       }
                     } catch (tmp50) {
                       if (0 === _undefined) {

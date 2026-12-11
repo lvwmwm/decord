@@ -1,10 +1,10 @@
-// Module ID: 18316
-// Function ID: 18317
+// Module ID: 18337
+// Function ID: 18338
 // Name: utils/EmojiColorUtils
 // Dependencies: [5, 17, 1457, 2029, 2]
 // Exports: getEmojiDominantColors
 
-// Module 18316 (utils/EmojiColorUtils)
+// Module 18337 (utils/EmojiColorUtils)
 import react_native from "react-native" /* 17 */;
 import LRUCacheDefault from "LRUCache" /* 1457 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -22,7 +22,7 @@ let obj = function _getFromCacheOrFallback2() {
     let closure_1;
     let closure_0 = arg0;
     ({ cache: c0, cacheKey: c1, fallbackParam: c2, fallbackFunc: c3 } = closure_0);
-    await "formatToPlainString";
+    await "format";
     const value = c0.get(c1);
     if (null != value) {
       return value;
@@ -49,7 +49,7 @@ obj = function _getEmojiDominantColors() {
     }
     let closure_0 = arg0;
     ({ emoji: c0, emojiSource: c1 } = closure_0);
-    await "formatToPlainString";
+    await "format";
     const obj5 = {
       cache: closure_131_4,
       cacheKey: closure_131_5(c0),

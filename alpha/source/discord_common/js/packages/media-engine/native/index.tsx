@@ -1,27 +1,27 @@
-// Module ID: 5471
-// Function ID: 5472
+// Module ID: 5475
+// Function ID: 5476
 // Name: MediaEngineNative
-// Dependencies: [109, 32, 5, 5449, 5472, 5473, 5474, 5478, 4, 2139, 5479, 5480, 1357, 1361, 5482, 5487, 5541, 2]
+// Dependencies: [109, 32, 5, 5453, 5476, 5477, 5478, 5482, 4, 2139, 5483, 5484, 1357, 1361, 5486, 5491, 5545, 2]
 
-// Module 5471 (MediaEngineNative)
+// Module 5475 (MediaEngineNative)
 import _modDef1357 from "module_1357" /* 1357 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
 import inject from "inject" /* 2139 */;
-import VideoDefault from "Video" /* 5474 */;
-import CameraDefault from "Camera" /* 5478 */;
-import MediaEngineEvent from "MediaEngineEvent" /* 5479 */;
-import ConnectionDefault from "Connection" /* 5482 */;
-import Devices from "Devices" /* 5541 */;
+import VideoDefault from "Video" /* 5478 */;
+import CameraDefault from "Camera" /* 5482 */;
+import MediaEngineEvent from "MediaEngineEvent" /* 5483 */;
+import ConnectionDefault from "Connection" /* 5486 */;
+import Devices from "Devices" /* 5545 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import Constants_mod from "Constants" /* 5449 */;
-import Constants_mod2 from "Constants" /* 5472 */;
-import TypedEventEmitter from "TypedEventEmitter" /* 5473 */;
+import Constants_mod from "Constants" /* 5453 */;
+import Constants_mod2 from "Constants" /* 5476 */;
+import TypedEventEmitter from "TypedEventEmitter" /* 5477 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, c0, c3, c4, closure_6, closure_7, signalSnapshotProcessed;
+let _require, c0, c3, c4, closure_6, closure_7, logger, signalSnapshotProcessed;
 
 let c10;
 let c9;
@@ -38,7 +38,7 @@ let metroImportAll;
 let metroImportDefault;
 let tmp10;
 let unpackModuleId;
-const pollConnectionStatsDefault = tmp10(5480);
+const pollConnectionStatsDefault = tmp10(5484);
 let closure_3 = ["id", "useGraphicsCapture", "useGraphicsCaptureApiLevel"];
 let Constants = Constants_mod2;
 ({ QUEUE_METRICS_INTERVAL_MS: metroImportDefault, SIDECHAIN_COMPRESSION_MAX_RATIO: metroImportAll, SIDECHAIN_COMPRESSION_MAX_THRESHOLD: c9, SIDECHAIN_COMPRESSION_MIN_RATIO: c10, SIDECHAIN_COMPRESSION_MIN_THRESHOLD: unpackModuleId, ProcessPriority: closure_12 } = Constants);
@@ -185,7 +185,7 @@ class MediaEngineNative extends TypedEventEmitter {
     obj.handleDeviceHardwareMutedChange = function handleDeviceHardwareMutedChange(arg0, arg1) {
       obj.emit(obj(dependencyMap[10]).MediaEngineEvent.DeviceHardwareMutedChange, arg0, arg1);
     };
-    const logger = obj.logger;
+    logger = obj.logger;
     logger.enableNativeLogger(true);
     let obj2 = obj(2139);
     let voiceEngine = obj2.getVoiceEngine();
@@ -265,7 +265,7 @@ class MediaEngineNative extends TypedEventEmitter {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -321,7 +321,7 @@ class MediaEngineNative extends TypedEventEmitter {
               const timerId = setTimeout(closure_129_2, periodMs);
             }
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           } catch (tmp21) {
             c3 = 3;
             throw tmp21;
@@ -331,7 +331,7 @@ class MediaEngineNative extends TypedEventEmitter {
       return obj(...arguments);
     };
     let c1 = false;
-    obj.on(obj(5479).MediaEngineEvent.Destroy, () => {
+    obj.on(obj(5483).MediaEngineEvent.Destroy, () => {
       c1 = true;
       return true;
     });
@@ -575,8 +575,8 @@ class MediaEngineNative extends TypedEventEmitter {
       videoSupported.experiments = undefined;
     }
     let flag = videoSupported.videoSupported;
-    const create = self(5482).create;
-    const tmp3 = self(5482);
+    const create = self(5486).create;
+    const tmp3 = self(5486);
     if (flag == null) {
       flag = true;
     }
@@ -584,7 +584,7 @@ class MediaEngineNative extends TypedEventEmitter {
       flag = self.supports(constants3.VIDEO);
     }
     obj2 = create(arg0, arg1, videoSupported, flag);
-    obj2.on(obj2(5487).BaseConnectionEvent.Destroy, (arg0) => {
+    obj2.on(obj2(5491).BaseConnectionEvent.Destroy, (arg0) => {
       const connections = self.connections;
       connections.delete(arg0);
       if (self.connectionsEmpty()) {
@@ -598,10 +598,10 @@ class MediaEngineNative extends TypedEventEmitter {
         }
       }
     });
-    obj2.on(obj2(5487).BaseConnectionEvent.Connected, () => {
+    obj2.on(obj2(5491).BaseConnectionEvent.Connected, () => {
       obj2.setVideoBroadcast(self.shouldConnectionBroadcastVideo(obj2));
     });
-    obj2.on(obj2(5487).BaseConnectionEvent.Silence, (arg0) => {
+    obj2.on(obj2(5491).BaseConnectionEvent.Silence, (arg0) => {
       self.emit(MediaEngineEvent.MediaEngineEvent.Silence, arg0);
     });
     let connections = self.connections;
@@ -621,7 +621,7 @@ class MediaEngineNative extends TypedEventEmitter {
         let result = setNativeThreadsPriority(videoSupported.threadPriorityConfiguration);
       }
     }
-    self.emit(tmp(5479).MediaEngineEvent.Connection, obj2);
+    self.emit(tmp(5483).MediaEngineEvent.Connection, obj2);
     return obj2;
   }
   shouldConnectionBroadcastVideo(context) {
@@ -803,7 +803,7 @@ class MediaEngineNative extends TypedEventEmitter {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -849,7 +849,7 @@ class MediaEngineNative extends TypedEventEmitter {
               voiceEngine.setInputDevice(index.index);
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp18) {
           c4 = 3;
@@ -890,7 +890,7 @@ class MediaEngineNative extends TypedEventEmitter {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -936,7 +936,7 @@ class MediaEngineNative extends TypedEventEmitter {
               voiceEngine.setOutputDevice(index.index);
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp18) {
           c4 = 3;
@@ -963,7 +963,7 @@ class MediaEngineNative extends TypedEventEmitter {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -1038,7 +1038,7 @@ class MediaEngineNative extends TypedEventEmitter {
               const item = connections.forEach((setVideoBroadcast) => setVideoBroadcast.setVideoBroadcast(closure_1_1.shouldConnectionBroadcastVideo(setVideoBroadcast)));
             }
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp42) {
           c3 = 3;
@@ -1195,7 +1195,7 @@ class MediaEngineNative extends TypedEventEmitter {
             } else if (arg0 === 2) {
               return { value, done: true };
             } else {
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else {
             try {
@@ -1228,7 +1228,7 @@ class MediaEngineNative extends TypedEventEmitter {
                 if (2 === c9) {
                   c8 = 1;
                   let closure_5 = closure_7;
-                  const logger = image.logger;
+                  logger = image.logger;
                   logger.error("Snapshot consumer failed:", closure_5);
                 } else if (3 === c9) {
                   if (arg0 === 1) {
@@ -1269,7 +1269,7 @@ class MediaEngineNative extends TypedEventEmitter {
                   const result2 = signalSnapshotProcessed(closure_0);
                 }
                 c10 = 3;
-                return { value: "JSON", done: null };
+                return { value: "IconComponent", done: "IconComponent" };
               }
             } catch (tmp44) {
               closure_7 = tmp44;
@@ -1323,7 +1323,7 @@ class MediaEngineNative extends TypedEventEmitter {
           setSnapshotSource(obj2);
         } else {
           const self = this;
-          const logger = this.logger;
+          logger = this.logger;
           const _HermesInternal = HermesInternal;
           logger.warn("setSnapshotSource: rejected " + id + "; only game windows can be snapshotted");
           voiceEngine.setSnapshotSource({ id: "" });
@@ -1461,7 +1461,7 @@ class MediaEngineNative extends TypedEventEmitter {
         let soundshareId;
         const clipsRecordingEventContext = self.clipsRecordingEventContext;
         ({ id, soundshareId } = clipsRecordingEventContext);
-        const logger = self.logger;
+        logger = self.logger;
         const applicationName = clipsRecordingEventContext.applicationName;
         logger.info("Clips recording event: " + map1[arg0] + " received for stream " + id + " and sound " + soundshareId + ".");
         if (arg0 === map1.GoLiveEnded) {
@@ -1921,7 +1921,7 @@ class MediaEngineNative extends TypedEventEmitter {
       const voiceEngine1 = tmp2Result5.getVoiceEngine();
       const setEmitVADLevel2 = voiceEngine1.setEmitVADLevel2;
       if (!tmp) {
-        tmp = self.listenerCount(tmp2(5479).MediaEngineEvent.VoiceActivity) > 0;
+        tmp = self.listenerCount(tmp2(5483).MediaEngineEvent.VoiceActivity) > 0;
       }
       setEmitVADLevel2(tmp);
     } else {
@@ -1930,7 +1930,7 @@ class MediaEngineNative extends TypedEventEmitter {
       let tmp7 = tmp;
       const setEmitVADLevel = voiceEngine2.setEmitVADLevel;
       if (!tmp) {
-        tmp7 = self.listenerCount(tmp2(5479).MediaEngineEvent.VoiceActivity) > 0;
+        tmp7 = self.listenerCount(tmp2(5483).MediaEngineEvent.VoiceActivity) > 0;
       }
       const obj4 = { echoCancellation: null, noiseSuppression: null, automaticGainControl: enabled1, noiseCancellation: null, noiseCancellationDuringProcessing: null };
       ({ echoCancellation: obj5.echoCancellation, noiseSuppression: obj5.noiseSuppression, automaticGainControlConfig: automaticGainControlConfig2 } = arg1);
@@ -2060,7 +2060,7 @@ class MediaEngineNative extends TypedEventEmitter {
     const replay = obj.createReplay(arg0, arg1);
     let tmp2 = null;
     if (null != replay) {
-      replay.on(self(5487).BaseConnectionEvent.Destroy, (arg0) => {
+      replay.on(self(5491).BaseConnectionEvent.Destroy, (arg0) => {
         const connections = self.connections;
         connections.delete(arg0);
         if (self.connectionsEmpty()) {
@@ -2072,7 +2072,7 @@ class MediaEngineNative extends TypedEventEmitter {
       connections.add(replay);
       const obj3 = self(2139);
       obj3.setProcessPriority(constants.HIGH);
-      self.emit(self(5479).MediaEngineEvent.Connection, replay);
+      self.emit(self(5483).MediaEngineEvent.Connection, replay);
       tmp2 = replay;
     }
     return tmp2;
@@ -2150,7 +2150,7 @@ class MediaEngineNative extends TypedEventEmitter {
         closure_0(arg0, arg1);
       });
     }
-    let tmp5 = this.listenerCount(tmp(5479).MediaEngineEvent.VoiceActivity) > 0;
+    let tmp5 = this.listenerCount(tmp(5483).MediaEngineEvent.VoiceActivity) > 0;
     if (tmp5) {
       const tmpResult = inject;
       tmp5 = null != tmpResult.getVoiceEngine().setEmitVADLevel2;
@@ -2412,7 +2412,7 @@ class MediaEngineNative extends TypedEventEmitter {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -2458,7 +2458,7 @@ class MediaEngineNative extends TypedEventEmitter {
               closure_129_1.emit(tmp(c2[10]).MediaEngineEvent.DeviceChange, closure_2, closure_3, closure_4);
             }
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp16) {
           c3 = 3;

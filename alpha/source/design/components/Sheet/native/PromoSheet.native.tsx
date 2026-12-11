@@ -1,16 +1,16 @@
-// Module ID: 10791
-// Function ID: 10792
+// Module ID: 10800
+// Function ID: 10801
 // Name: PromoSheet
-// Dependencies: [109, 19, 17, 21, 5238, 575, 8038, 7647, 5758, 10792, 5759, 2]
+// Dependencies: [109, 19, 17, 21, 5242, 575, 8043, 7652, 5761, 10801, 5762, 2]
 // Exports: PromoSheet
 
-// Module 10791 (PromoSheet)
+// Module 10800 (PromoSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -52,12 +52,12 @@ export function PromoSheet(arg0) {
     }) : undefined;
   }, items);
   let obj = { startExpanded: true, contentStyles: tmp2.content, backgroundComponent: memo, children: closure_8(Stack, obj6) };
-  const BottomSheet = gradientColor(7647).BottomSheet;
+  const BottomSheet = gradientColor(7652).BottomSheet;
   let merged = Object.assign(tmp);
-  Stack = gradientColor(5758).Stack;
+  Stack = gradientColor(5761).Stack;
   if (null != graphic) {
     let obj2 = { style: tmp2.graphic };
-    const Graphic = tmp5(10792).Graphic;
+    const Graphic = tmp5(10801).Graphic;
     const merged1 = Object.assign(graphic);
     tmp4Result = tmp4(Graphic, obj2);
   } else {
@@ -68,14 +68,14 @@ export function PromoSheet(arg0) {
     }
   }
   const items1 = [tmp4Result, , ];
-  const Stack2 = tmp5(5758).Stack;
+  const Stack2 = tmp5(5761).Stack;
   const items2 = [, ];
   const obj4 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: tmp2.title, children: title };
-  items2[0] = closure_7(gradientColor(5759).Text, obj4);
+  items2[0] = closure_7(gradientColor(5762).Text, obj4);
   let tmp4Result2 = null;
   if (null != description) {
     const obj5 = { variant: "heading-md/medium", color: "text-subtle", style: tmp2.description, children: description };
-    tmp4Result2 = tmp4(tmp5(5759).Text, obj5);
+    tmp4Result2 = tmp4(tmp5(5762).Text, obj5);
   }
   obj6 = { spacing: 24, children: items1 };
   items2[1] = tmp4Result2;

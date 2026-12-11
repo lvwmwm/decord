@@ -1,16 +1,16 @@
-// Module ID: 20990
-// Function ID: 20991
+// Module ID: 21021
+// Function ID: 21022
 // Name: LogOutDisclaimer
-// Dependencies: [21, 15513, 5759, 1113, 3245, 5907, 2]
+// Dependencies: [21, 15528, 5762, 1113, 3247, 5910, 2]
 // Exports: default
 
-// Module 20990 (LogOutDisclaimer)
+// Module 21021 (LogOutDisclaimer)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
-import _modDef3245 from "module_3245" /* 3245 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5907 */;
-import ModalDisclaimer2 from "ModalDisclaimer" /* 15513 */;
+import _modDef3247 from "module_3247" /* 3247 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5910 */;
+import ModalDisclaimer2 from "ModalDisclaimer" /* 15528 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -19,7 +19,7 @@ const result = size.fileFinishedImporting("modules/safety_flows/native/LogOutDis
 export default function LogOutDisclaimer() {
   let intl;
   const ModalDisclaimer = ModalDisclaimer2.ModalDisclaimer;
-  ({ variant: "body-xs/medium", children: intl.format(_modDef3245["0DHxym"], obj3) });
+  ({ variant: "body-xs/medium", children: intl.format(_modDef3247["0DHxym"], obj3) });
   const Text = Text_Text.Text;
   intl = intl2.intl;
   return <ModalDisclaimer>{null}</ModalDisclaimer>;

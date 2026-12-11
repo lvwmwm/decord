@@ -1,38 +1,38 @@
-// Module ID: 16351
-// Function ID: 16352
+// Module ID: 16369
+// Function ID: 16370
 // Name: RPCServerManager
-// Dependencies: [32, 9685, 5087, 5150, 5109, 2137, 5620, 5447, 5180, 5141, 1389, 5443, 5917, 1071, 5433, 12246, 5449, 1381, 572, 1258, 16352, 504, 1257, 14325, 16357, 14326, 7778, 6018, 16358, 16360, 7783, 14324, 9732, 2]
+// Dependencies: [32, 9696, 5091, 5154, 5113, 2137, 5623, 5451, 5184, 5145, 1389, 5447, 5920, 1071, 5437, 12263, 5453, 1381, 572, 1258, 16370, 504, 1257, 14342, 16375, 14343, 7783, 6021, 16376, 16378, 7788, 14341, 9743, 2]
 
-// Module 16351 (RPCServerManager)
+// Module 16369 (RPCServerManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import FramesConstants from "FramesConstants" /* 5433 */;
-import Constants2 from "Constants" /* 5449 */;
-import Constants3 from "Constants" /* 5917 */;
-import frameDeepLinks from "frameDeepLinks" /* 6018 */;
-import transformUserDefault from "transformUser" /* 7783 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9732 */;
-import Constants4 from "Constants" /* 12246 */;
-import RPCHelpers from "RPCHelpers" /* 14324 */;
-import transformMessage from "transformMessage" /* 14325 */;
-import getRemoteIconURLDefault from "getRemoteIconURL" /* 14326 */;
-import ConjureVoiceSessionCoordinatorDefault from "ConjureVoiceSessionCoordinator" /* 16352 */;
-import useThermalState from "useThermalState" /* 16358 */;
-import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 16360 */;
+import FramesConstants from "FramesConstants" /* 5437 */;
+import Constants2 from "Constants" /* 5453 */;
+import Constants3 from "Constants" /* 5920 */;
+import frameDeepLinks from "frameDeepLinks" /* 6021 */;
+import transformUserDefault from "transformUser" /* 7788 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9743 */;
+import Constants4 from "Constants" /* 12263 */;
+import RPCHelpers from "RPCHelpers" /* 14341 */;
+import transformMessage from "transformMessage" /* 14342 */;
+import getRemoteIconURLDefault from "getRemoteIconURL" /* 14343 */;
+import ConjureVoiceSessionCoordinatorDefault from "ConjureVoiceSessionCoordinator" /* 16370 */;
+import useThermalState from "useThermalState" /* 16376 */;
+import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 16378 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import QuestStore from "QuestStore" /* 9685 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import GuildMemberStore from "GuildMemberStore" /* 5150 */;
-import GuildStore from "GuildStore" /* 5109 */;
+import QuestStore from "QuestStore" /* 9696 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import GuildMemberStore from "GuildMemberStore" /* 5154 */;
+import GuildStore from "GuildStore" /* 5113 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import PresenceStore from "PresenceStore" /* 5620 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5447 */;
-import RelationshipStore from "RelationshipStore" /* 5180 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
+import PresenceStore from "PresenceStore" /* 5623 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
+import RelationshipStore from "RelationshipStore" /* 5184 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5443 */;
+import VoiceStateStore from "VoiceStateStore" /* 5447 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -171,17 +171,17 @@ class RPCServerManager {
     };
     obj.handleNotificationCreate = function handleNotificationCreate(icon) {
       let obj2;
-      let tmp6;
+      let tmp8;
       icon = icon.icon;
       if (0 !== obj.rpcServer.subscriptions.length) {
         const rpcServer = obj.rpcServer;
-        obj = { channel_id: tmp, message: obj2.transformServerMessage(tmp2), icon_url: tmp6, title: tmp3, body: tmp4 };
+        obj = { channel_id: tmp, message: obj2.transformServerMessage(tmp2), icon_url: tmp8, title: tmp3, body: tmp4 };
         const dispatchToSubscriptions = rpcServer.dispatchToSubscriptions;
         const NOTIFICATION_CREATE = constants3.NOTIFICATION_CREATE;
-        tmp6 = null;
+        tmp8 = null;
         obj2 = transformMessage;
         if (null != icon) {
-          tmp6 = getRemoteIconURLDefault(icon);
+          tmp8 = getRemoteIconURLDefault(icon);
         }
         const result = dispatchToSubscriptions(NOTIFICATION_CREATE, {}, obj);
       }

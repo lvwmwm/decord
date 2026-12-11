@@ -1,17 +1,17 @@
-// Module ID: 5952
-// Function ID: 5953
-// Dependencies: [5249, 1265, 2]
+// Module ID: 5955
+// Function ID: 5956
+// Dependencies: [5253, 1265, 2]
 // Exports: popToast, showToast
 
-// Module 5952
-import module_5249 from "module_5249" /* 5249 */;
+// Module 5955
+import module_5253 from "module_5253" /* 5253 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, map, map1;
 
 let c2 = 1;
-const useToastStore = module_5249.create(() => {
+const useToastStore = module_5253.create(() => {
   const obj = { currentToastMap: new Map(), queuedToastsMap: new Map() };
   new Map();
   new Map();

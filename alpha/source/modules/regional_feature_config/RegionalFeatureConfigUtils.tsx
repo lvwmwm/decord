@@ -1,12 +1,12 @@
-// Module ID: 5898
-// Function ID: 5899
+// Module ID: 5901
+// Function ID: 5902
 // Name: RegionalFeatureConfigUtils
-// Dependencies: [5886, 504, 2]
+// Dependencies: [5889, 504, 2]
 // Exports: hasAgeGatedFeatures, hasTeenDefaults, isFeatureAgeGated, isSettingTeenByDefault, shouldCollectAppStoreSignal, useHasAgeGatedFeatures, useHasTeenDefaults, useIsFeatureAgeGated, useIsSettingTeenByDefault
 
-// Module 5898 (RegionalFeatureConfigUtils)
+// Module 5901 (RegionalFeatureConfigUtils)
 import get_initialized from "get initialized" /* 504 */;
-import RegionalFeatureConfigStore from "RegionalFeatureConfigStore" /* 5886 */;
+import RegionalFeatureConfigStore from "RegionalFeatureConfigStore" /* 5889 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,14 +1,14 @@
-// Module ID: 7792
-// Function ID: 7793
+// Module ID: 7797
+// Function ID: 7798
 // Name: useIsSpeaking
-// Dependencies: [5446, 5141, 6078, 5443, 504, 2]
+// Dependencies: [5450, 5145, 6081, 5447, 504, 2]
 // Exports: default, getIsSpeaking
 
-// Module 7792 (useIsSpeaking)
-import SoundboardStore from "SoundboardStore" /* 5446 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
-import SpeakingStore from "SpeakingStore" /* 6078 */;
-import VoiceStateStore from "VoiceStateStore" /* 5443 */;
+// Module 7797 (useIsSpeaking)
+import SoundboardStore from "SoundboardStore" /* 5450 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import SpeakingStore from "SpeakingStore" /* 6081 */;
+import VoiceStateStore from "VoiceStateStore" /* 5447 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

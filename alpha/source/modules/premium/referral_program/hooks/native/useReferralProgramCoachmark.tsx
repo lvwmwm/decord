@@ -1,21 +1,21 @@
-// Module ID: 19678
-// Function ID: 19679
+// Module ID: 19709
+// Function ID: 19710
 // Name: useReferralProgramCoachmark
-// Dependencies: [32, 19, 17, 1071, 5084, 21, 5238, 5955, 19679, 5269, 5070, 8607, 9703, 1113, 575, 8263, 2]
+// Dependencies: [32, 19, 17, 1071, 5088, 21, 5242, 5958, 19710, 5273, 5074, 8618, 9714, 1113, 575, 8268, 2]
 // Exports: useReferralProgramCoachmark
 
-// Module 19678 (useReferralProgramCoachmark)
+// Module 19709 (useReferralProgramCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5084 */;
-import FastImageDefault from "FastImage" /* 5955 */;
-import AssetRegistryDefault from "AssetRegistry" /* 19679 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5088 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import AssetRegistryDefault from "AssetRegistry" /* 19710 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -53,7 +53,7 @@ export function useReferralProgramCoachmark(disabled) {
   if (isEligibleSenderForReferralProgram) {
     let items;
     if (!disabled) {
-      items = [tmp(5070).DismissibleContent.REFERRAL_TRIAL_MOBILE_SENDER_COACHMARK];
+      items = [tmp(5074).DismissibleContent.REFERRAL_TRIAL_MOBILE_SENDER_COACHMARK];
     }
     const tmp9 = _slicedToArray(tmp7(items), 2);
     _require = tmp10;

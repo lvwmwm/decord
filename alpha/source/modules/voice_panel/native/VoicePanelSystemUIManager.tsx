@@ -1,17 +1,17 @@
-// Module ID: 20107
-// Function ID: 20108
+// Module ID: 20138
+// Function ID: 20139
 // Name: VoicePanelSystemUIManager
-// Dependencies: [32, 19, 5431, 11659, 11657, 5445, 21, 11658, 1265, 1381, 551, 1659, 9936, 1712, 9922, 9924, 2]
+// Dependencies: [32, 19, 5435, 11671, 11669, 5449, 21, 11670, 1265, 1381, 551, 1659, 9947, 1712, 9933, 9935, 2]
 
-// Module 20107 (VoicePanelSystemUIManager)
+// Module 20138 (VoicePanelSystemUIManager)
 import react_native from "react-native" /* 1265 */;
-import CallConstants from "CallConstants" /* 5445 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11657 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11658 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11659 */;
+import CallConstants from "CallConstants" /* 5449 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11669 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11670 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11671 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5431 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5435 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -22,8 +22,8 @@ let c10;
 let c9;
 let tmp;
 let unpackModuleId;
-const StatusBarDefault = tmp(9922);
-const HomeIndicatorDefault = tmp(9924);
+const StatusBarDefault = tmp(9933);
+const HomeIndicatorDefault = tmp(9935);
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
 const VoicePanelControlsModes = VoicePanelControlsConstants.VoicePanelControlsModes;
 const ParticipantTypes = CallConstants.ParticipantTypes;
@@ -190,7 +190,7 @@ const memoResult = react.memo(function VoicePanelSystemUIManager() {
   VoicePanelSystemUIManagerTsx1.__initData = tmp16;
   const items4 = [closure_13, , , ];
   const useAnimatedReaction = tmp15.useAnimatedReaction;
-  items4[1] = tmp14(9936).cheapWorkletShallowEqual;
+  items4[1] = tmp14(9947).cheapWorkletShallowEqual;
   items4[2] = tmp14(1712).scheduleOnRN;
   items4[3] = handleStateChange;
   c0 = undefined;

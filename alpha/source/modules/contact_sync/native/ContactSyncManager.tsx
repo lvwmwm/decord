@@ -1,19 +1,19 @@
-// Module ID: 13681
-// Function ID: 13682
+// Module ID: 13698
+// Function ID: 13699
 // Name: ContactSyncManager
-// Dependencies: [5, 7470, 1389, 13679, 13678, 1071, 510, 13680, 7614, 7402, 2]
+// Dependencies: [5, 7475, 1389, 13696, 13695, 1071, 510, 13697, 7619, 7407, 2]
 // Exports: removeLastUserContactsUpload
 
-// Module 13681 (ContactSyncManager)
+// Module 13698 (ContactSyncManager)
 import Storage3 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1071 */;
-import ContactSyncConstants from "ContactSyncConstants" /* 13678 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 13680 */;
+import ContactSyncConstants from "ContactSyncConstants" /* 13695 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 13697 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7470 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7475 */;
 import UserStore from "UserStore" /* 1389 */;
-import ContactSyncPersistedStore from "ContactSyncPersistedStore" /* 13679 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
+import ContactSyncPersistedStore from "ContactSyncPersistedStore" /* 13696 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, localAccount, set;
@@ -34,7 +34,7 @@ let obj = function _requestAndSyncContacts() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c4;
@@ -75,7 +75,7 @@ let obj = function _requestAndSyncContacts() {
               if (null == phone) {
                 c4 = 0;
                 c6 = 3;
-                return { value: "JSON", done: null };
+                return { value: "IconComponent", done: "IconComponent" };
               } else {
                 set = ContactSyncUtils;
                 c5 = 2;
@@ -128,7 +128,7 @@ let obj = function _requestAndSyncContacts() {
           const result = set(closure_130_10, timestamp);
         }
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp29) {
         let closure_3 = tmp29;
         if (0 === c4) {

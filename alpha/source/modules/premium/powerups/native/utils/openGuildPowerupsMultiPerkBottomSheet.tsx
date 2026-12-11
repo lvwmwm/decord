@@ -1,13 +1,13 @@
-// Module ID: 13540
-// Function ID: 13541
+// Module ID: 13557
+// Function ID: 13558
 // Name: openGuildPowerupsMultiPerkBottomSheet
-// Dependencies: [5668, 13541, 2125, 13506, 2]
+// Dependencies: [5671, 13558, 2125, 13523, 2]
 // Exports: default
 
-// Module 13540 (openGuildPowerupsMultiPerkBottomSheet)
+// Module 13557 (openGuildPowerupsMultiPerkBottomSheet)
 import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
-import openGuildPowerupsBottomSheet from "openGuildPowerupsBottomSheet" /* 13506 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import openGuildPowerupsBottomSheet from "openGuildPowerupsBottomSheet" /* 13523 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/powerups/native/utils/openGuildPowerupsMultiPerkBottomSheet.tsx");
@@ -15,6 +15,6 @@ const result = size.fileFinishedImporting("modules/premium/powerups/native/utils
 export default function openGuildPowerupsMultiPerkBottomSheet(arg0) {
   const openLazy = ActionSheetActionCreatorsDefault.openLazy;
   ActionSheetActionCreatorsDefault;
-  const tmp2 = asyncRequire(13541, dependencyMap.paths);
+  const tmp2 = asyncRequire(13558, dependencyMap.paths);
   openLazy(tmp2, openGuildPowerupsBottomSheet.GUILD_POWERUPS_BOTTOM_SHEET_KEY, arg0);
 };

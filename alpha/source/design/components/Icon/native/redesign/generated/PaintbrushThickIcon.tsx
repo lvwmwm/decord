@@ -1,14 +1,14 @@
-// Module ID: 16637
-// Function ID: 16638
+// Module ID: 16659
+// Function ID: 16660
 // Name: PaintbrushThickIcon
-// Dependencies: [19, 21, 575, 5954, 16638, 2]
+// Dependencies: [19, 21, 575, 5957, 16660, 2]
 // Exports: PaintbrushThickIcon
 
-// Module 16637 (PaintbrushThickIcon)
+// Module 16659 (PaintbrushThickIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5954 */;
-import AssetRegistry from "AssetRegistry" /* 16638 */;
+import BaseIconImage2 from "BaseIconImage" /* 5957 */;
+import AssetRegistry from "AssetRegistry" /* 16660 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

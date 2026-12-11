@@ -1,10 +1,10 @@
-// Module ID: 13272
-// Function ID: 13273
+// Module ID: 13289
+// Function ID: 13290
 // Name: directory_channels/GuildDirectoryUtils
-// Dependencies: [5, 19, 21, 13267, 5667, 13273, 2125, 2]
+// Dependencies: [5, 19, 21, 13284, 5670, 13290, 2125, 2]
 // Exports: onAddDirectoryGuildEntry
 
-// Module 13272 (directory_channels/GuildDirectoryUtils)
+// Module 13289 (directory_channels/GuildDirectoryUtils)
 import Fragment from "Fragment" /* 21 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -29,7 +29,7 @@ let obj = function _onAddDirectoryGuildEntry() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -53,7 +53,7 @@ let obj = function _onAddDirectoryGuildEntry() {
             ({ directoryChannelId: c0, directoryGuildName: c1, guild: c2, description: c3, category: c4, onClose: c5 } = closure_0);
             c3 = 1;
             c4 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else if (1 === c3) {
           if (arg0 === 1) {
@@ -98,7 +98,7 @@ let obj = function _onAddDirectoryGuildEntry() {
           };
           obj.openLazy(obj8);
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp21) {
         c4 = 3;

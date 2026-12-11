@@ -1,22 +1,24 @@
-// Module ID: 9147
-// Function ID: 9148
+// Module ID: 9158
+// Function ID: 9159
 // Name: GuildEventRsvpUtils
-// Dependencies: [502, 5869, 5093, 1113, 9134, 9133, 9130, 2]
+// Dependencies: [502, 5872, 5097, 1113, 6682, 4989, 9145, 9144, 9141, 2]
 // Exports: getExistingRsvp, getResponseOptions, handleRsvp
 
-// Module 9147 (GuildEventRsvpUtils)
+// Module 9158 (GuildEventRsvpUtils)
 import intl3 from "intl" /* 1113 */;
-import ScheduleUtils from "ScheduleUtils" /* 9130 */;
-import useEventSchedule from "useEventSchedule" /* 9133 */;
-import useEventException from "useEventException" /* 9134 */;
+import _modDef4989 from "module_4989" /* 4989 */;
+import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6682 */;
+import ScheduleUtils from "ScheduleUtils" /* 9141 */;
+import useEventSchedule from "useEventSchedule" /* 9144 */;
+import useEventException from "useEventException" /* 9145 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5869 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5093 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5872 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5097 */;
 import size from "module_2" /* 2 */;
 
-let closure_4;
 let hasOwnProperty;
-({ GuildScheduledEventUserResponses: closure_4, GuildScheduledEventStatusDone: hasOwnProperty } = GuildScheduledEventsConstants);
+let metroRequire;
+({ GuildScheduledEventUserResponses: hasOwnProperty, GuildScheduledEventStatusDone: metroRequire } = GuildScheduledEventsConstants);
 const ResponseOptions = { SERIES: 0, [0]: "SERIES", RECURRENCE: 1, [1]: "RECURRENCE" };
 const result = size.fileFinishedImporting("modules/guild_scheduled_events/utils/GuildEventRsvpUtils.tsx");
 
@@ -25,14 +27,22 @@ export function getExistingRsvp(id, c1) {
 }
 export { ResponseOptions };
 export function getResponseOptions() {
-  let intl;
-  let intl2;
   let obj;
-  obj = { name: intl.string(intl3.t.uoorxi), value: obj.SERIES };
-  intl = intl3.intl;
+  let pickCopyRefreshV3Split;
+  let pickCopyRefreshV3Split2;
+  let string;
+  let string2;
+  obj = { name: string(pickCopyRefreshV3Split(intl3.t.uoorxi, _modDef4989.kTCAOR)), value: obj.SERIES };
+  const intl = intl3.intl;
+  string = intl.string;
+  pickCopyRefreshV3Split = CopyRefreshV3Split.pickCopyRefreshV3Split;
+  CopyRefreshV3Split;
   const items = [obj, ];
-  const obj2 = { name: intl2.string(intl3.t.lwZCFT), value: obj.RECURRENCE };
-  intl2 = intl3.intl;
+  const obj2 = { name: string2(pickCopyRefreshV3Split2(intl3.t.lwZCFT, _modDef4989.hMtFpI)), value: obj.RECURRENCE };
+  const intl2 = intl3.intl;
+  string2 = intl2.string;
+  pickCopyRefreshV3Split2 = CopyRefreshV3Split.pickCopyRefreshV3Split;
+  CopyRefreshV3Split;
   items[1] = obj2;
   return items;
 }
@@ -84,9 +94,9 @@ export function handleRsvp(openRsvpPicker) {
     if (null == tmp11) {
       let INTERESTED;
       if (null != rsvp) {
-        INTERESTED = constants.UNINTERESTED;
+        INTERESTED = hasOwnProperty.UNINTERESTED;
       } else {
-        INTERESTED = constants.INTERESTED;
+        INTERESTED = hasOwnProperty.INTERESTED;
       }
       updateRsvp(eventId, null, guildId, INTERESTED);
       if (onRsvp != null) {
@@ -95,9 +105,9 @@ export function handleRsvp(openRsvpPicker) {
     } else if (null != tmp14) {
       let UNINTERESTED;
       if (null != rsvp) {
-        UNINTERESTED = constants.INTERESTED;
+        UNINTERESTED = hasOwnProperty.INTERESTED;
       } else {
-        UNINTERESTED = constants.UNINTERESTED;
+        UNINTERESTED = hasOwnProperty.UNINTERESTED;
       }
       updateRsvp(eventId, tmp11, guildId, UNINTERESTED);
       if (onRsvp != null) {

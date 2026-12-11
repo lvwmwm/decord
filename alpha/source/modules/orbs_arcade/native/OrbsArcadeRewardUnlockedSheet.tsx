@@ -1,16 +1,16 @@
-// Module ID: 17163
-// Function ID: 17164
+// Module ID: 17184
+// Function ID: 17185
 // Name: OrbsArcadeRewardUnlockedSheet
-// Dependencies: [19, 17, 17133, 21, 5238, 575, 504, 17134, 17135, 10791, 17164, 1113, 5758, 17145, 17152, 17142, 2]
+// Dependencies: [19, 17, 17154, 21, 5242, 575, 504, 17155, 17156, 10800, 17185, 1113, 5761, 17166, 17173, 17163, 2]
 // Exports: default
 
-// Module 17163 (OrbsArcadeRewardUnlockedSheet)
+// Module 17184 (OrbsArcadeRewardUnlockedSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17133 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17154 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;

@@ -1,13 +1,13 @@
-// Module ID: 9608
-// Function ID: 9609
+// Module ID: 9619
+// Function ID: 9620
 // Name: useGameProfileCommunitiesLocaleFilter
-// Dependencies: [19, 9609, 12, 1257, 2]
+// Dependencies: [19, 9620, 12, 1257, 2]
 // Exports: default
 
-// Module 9608 (useGameProfileCommunitiesLocaleFilter)
+// Module 9619 (useGameProfileCommunitiesLocaleFilter)
 import _modDef12 from "module_12" /* 12 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import GameProfileCommunitiesLocaleFilterStore from "GameProfileCommunitiesLocaleFilterStore" /* 9609 */;
+import GameProfileCommunitiesLocaleFilterStore from "GameProfileCommunitiesLocaleFilterStore" /* 9620 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

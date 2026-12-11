@@ -1,12 +1,12 @@
-// Module ID: 18648
-// Function ID: 18649
+// Module ID: 18670
+// Function ID: 18671
 // Name: getGuildBarNeighbors
-// Dependencies: [6094, 6099, 2]
+// Dependencies: [6097, 6102, 2]
 // Exports: default
 
-// Module 18648 (getGuildBarNeighbors)
-import GuildsTree from "GuildsTree" /* 6099 */;
-import SortedGuildStore from "SortedGuildStore" /* 6094 */;
+// Module 18670 (getGuildBarNeighbors)
+import GuildsTree from "GuildsTree" /* 6102 */;
+import SortedGuildStore from "SortedGuildStore" /* 6097 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guilds_bar/native/utils/getGuildBarNeighbors.tsx");

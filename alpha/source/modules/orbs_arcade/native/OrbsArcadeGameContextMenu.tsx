@@ -1,15 +1,15 @@
-// Module ID: 17174
-// Function ID: 17175
+// Module ID: 17195
+// Function ID: 17196
 // Name: OrbsArcadeGameContextMenu
-// Dependencies: [5, 19, 1389, 21, 17139, 5950, 1113, 504, 10448, 17142, 17143, 13893, 10034, 8095, 7904, 2]
+// Dependencies: [5, 19, 1389, 21, 17160, 5953, 1113, 504, 10457, 17163, 17164, 13910, 10045, 8100, 7909, 2]
 // Exports: default
 
-// Module 17174 (OrbsArcadeGameContextMenu)
+// Module 17195 (OrbsArcadeGameContextMenu)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1113 */;
-import CircleQuestionIcon from "CircleQuestionIcon" /* 10448 */;
-import RefreshIcon from "RefreshIcon" /* 13893 */;
-import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 17139 */;
+import CircleQuestionIcon from "CircleQuestionIcon" /* 10457 */;
+import RefreshIcon from "RefreshIcon" /* 13910 */;
+import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 17160 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -32,7 +32,7 @@ let obj = function _handleResetGame() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c3;
@@ -75,7 +75,7 @@ let obj = function _handleResetGame() {
             c3 = 0;
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp17) {
         if (0 === c3) {
@@ -147,7 +147,7 @@ export default function OrbsArcadeGameContextMenu(game) {
     const items = [obj];
     return items;
   }, items2);
-  const ContextMenu = game(10034).ContextMenu;
+  const ContextMenu = game(10045).ContextMenu;
   const tmp4 = jsx;
   if (stateFromStores) {
     const items3 = [memo, memo1];

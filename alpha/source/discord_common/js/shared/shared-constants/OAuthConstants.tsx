@@ -1,9 +1,9 @@
-// Module ID: 15316
-// Function ID: 15317
+// Module ID: 15331
+// Function ID: 15332
 // Name: OAuthConstants
 // Dependencies: [2]
 
-// Module 15316 (OAuthConstants)
+// Module 15331 (OAuthConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/OAuthConstants.tsx");

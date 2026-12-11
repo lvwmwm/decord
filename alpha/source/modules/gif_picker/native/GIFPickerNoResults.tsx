@@ -1,16 +1,16 @@
-// Module ID: 11184
-// Function ID: 11185
+// Module ID: 11195
+// Function ID: 11196
 // Name: GIFPickerNoResults
-// Dependencies: [19, 17, 1071, 21, 5238, 575, 11082, 11115, 1113, 5247, 11119, 6990, 1188, 2]
+// Dependencies: [19, 17, 1071, 21, 5242, 575, 11093, 11126, 1113, 5251, 11130, 6995, 1188, 2]
 
-// Module 11184 (GIFPickerNoResults)
+// Module 11195 (GIFPickerNoResults)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import useExpressionPickerInsetsDefault from "useExpressionPickerInsets" /* 11082 */;
+import useExpressionPickerInsetsDefault from "useExpressionPickerInsets" /* 11093 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -38,7 +38,7 @@ const memoResult = react.memo(function GIFPickerNoResults(inActionSheet) {
   const safeAreaBottomKeyboardAware = useExpressionPickerInsetsDefault({ hasCategories: false }).safeAreaBottomKeyboardAware;
   const items = [safeAreaBottomKeyboardAware];
   const memo = react.useMemo(() => ({ paddingBottom: safeAreaBottomKeyboardAware, flex: 1 }), items);
-  const obj2 = safeAreaBottomKeyboardAware(11115);
+  const obj2 = safeAreaBottomKeyboardAware(11126);
   const searchEmptySource = obj2.useSearchEmptySource();
   const obj = react;
   if (categoryType === GIFPickerResultTypes.FAVORITES) {
@@ -58,10 +58,10 @@ const memoResult = react.memo(function GIFPickerNoResults(inActionSheet) {
     }, 1000);
     return () => clearTimeout(closure_0);
   }, items1);
-  const tmp4Result = safeAreaBottomKeyboardAware(11119);
+  const tmp4Result = safeAreaBottomKeyboardAware(11130);
   const modalDismissGuardRefreshControl = tmp4Result.useModalDismissGuardRefreshControl();
   if (inActionSheet) {
-    let BottomSheetScrollView = tmp4(6990).BottomSheetScrollView;
+    let BottomSheetScrollView = tmp4(6995).BottomSheetScrollView;
   } else {
     BottomSheetScrollView = ScrollView;
   }

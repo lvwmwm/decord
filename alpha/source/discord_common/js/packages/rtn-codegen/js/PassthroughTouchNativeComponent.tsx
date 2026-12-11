@@ -1,9 +1,9 @@
-// Module ID: 15445
-// Function ID: 15446
+// Module ID: 15460
+// Function ID: 15461
 // Name: PassthroughTouchNativeComponent
 // Dependencies: [17, 106, 65, 2]
 
-// Module 15445 (PassthroughTouchNativeComponent)
+// Module 15460 (PassthroughTouchNativeComponent)
 import react_native from "react-native" /* 17 */;
 import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;
 import module_65 from "module_65" /* 65 */;

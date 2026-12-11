@@ -1,13 +1,13 @@
-// Module ID: 12621
-// Function ID: 12622
+// Module ID: 12638
+// Function ID: 12639
 // Name: CheckpointCharacterComposite
-// Dependencies: [17, 21, 5238, 5955, 2]
+// Dependencies: [17, 21, 5242, 5958, 2]
 // Exports: default
 
-// Module 12621 (CheckpointCharacterComposite)
+// Module 12638 (CheckpointCharacterComposite)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 17 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let c2;

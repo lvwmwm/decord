@@ -1,12 +1,12 @@
-// Module ID: 8791
-// Function ID: 8792
+// Module ID: 8802
+// Function ID: 8803
 // Name: preloadUserBannerImage
-// Dependencies: [1416, 5062, 2]
+// Dependencies: [1416, 5066, 2]
 // Exports: default
 
-// Module 8791 (preloadUserBannerImage)
+// Module 8802 (preloadUserBannerImage)
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import UserSettings from "UserSettings" /* 5062 */;
+import UserSettings from "UserSettings" /* 5066 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/preloadUserBannerImage.tsx");

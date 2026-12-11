@@ -1,13 +1,13 @@
-// Module ID: 6982
-// Function ID: 6983
+// Module ID: 6987
+// Function ID: 6988
 // Name: useInputAttachments
-// Dependencies: [32, 19, 17, 21, 6983, 5759, 6984, 2]
+// Dependencies: [32, 19, 17, 21, 6988, 5762, 6989, 2]
 // Exports: estimateAttachmentWidth, renderInputAttachment, useInputAttachments
 
-// Module 6982 (useInputAttachments)
+// Module 6987 (useInputAttachments)
 import Fragment from "Fragment" /* 21 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import IconSize from "IconSize" /* 6983 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import IconSize from "IconSize" /* 6988 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -92,14 +92,14 @@ export function useInputAttachments(merged, leadingPressableProps) {
   let tmp28;
   let tmp29;
   let trailingIcon;
-  const f92188 = () => {
+  const f92316 = () => {
     let num = 0;
     if (null != leadingIcon) {
       num = IconSize.ICON_SIZE.xs + tmp;
     }
     return num;
   };
-  const f92189 = () => {
+  const f92317 = () => {
     let num = 0;
     if (null != trailingIcon) {
       num = IconSize.ICON_SIZE.xs + tmp;
@@ -197,11 +197,11 @@ export function useInputAttachments(merged, leadingPressableProps) {
       let trailingIcon2 = inputStyles.trailingText;
     }
     let num = 2;
-    [tmp25, tmp26] = trailingIcon(react.useState(f92188), 2);
-    trailingIcon(react.useState(f92188), 2);
+    [tmp25, tmp26] = trailingIcon(react.useState(f92316), 2);
+    trailingIcon(react.useState(f92316), 2);
     let num3 = 0;
-    [tmp28, tmp29] = trailingIcon(react.useState(f92189), 2);
-    trailingIcon(react.useState(f92189), 2);
+    [tmp28, tmp29] = trailingIcon(react.useState(f92317), 2);
+    trailingIcon(react.useState(f92317), 2);
     if (null != prop && tmp6 && null != leadingText) {
       num3 = inputStyles.padding.paddingHorizontal;
     }

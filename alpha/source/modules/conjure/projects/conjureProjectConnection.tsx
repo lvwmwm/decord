@@ -1,13 +1,13 @@
-// Module ID: 15168
-// Function ID: 15169
+// Module ID: 15183
+// Function ID: 15184
 // Name: conjureProjectConnection
-// Dependencies: [5421, 572, 5357, 7808, 2]
+// Dependencies: [5425, 572, 5361, 7813, 2]
 
-// Module 15168 (conjureProjectConnection)
+// Module 15183 (conjureProjectConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import utils_FunctionUtils from "utils/FunctionUtils" /* 5357 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7808 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5421 */;
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5361 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7813 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
 import size from "module_2" /* 2 */;
 
 let obj = {

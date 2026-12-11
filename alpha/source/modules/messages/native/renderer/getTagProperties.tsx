@@ -1,15 +1,15 @@
-// Module ID: 8547
-// Function ID: 8548
+// Module ID: 8552
+// Function ID: 8553
 // Name: getTagProperties
-// Dependencies: [17, 5243, 8548, 1113, 8550, 8552, 2]
+// Dependencies: [17, 5247, 8553, 1113, 8555, 8557, 2]
 // Exports: default
 
-// Module 8547 (getTagProperties)
+// Module 8552 (getTagProperties)
 import react_native from "react-native" /* 17 */;
 import intl7 from "intl" /* 1113 */;
-import MessageConstants from "MessageConstants" /* 5243 */;
-import PublicGuildsUtils from "PublicGuildsUtils" /* 8548 */;
-import isCrosspostDefault from "isCrosspost" /* 8550 */;
+import MessageConstants from "MessageConstants" /* 5247 */;
+import PublicGuildsUtils from "PublicGuildsUtils" /* 8553 */;
+import isCrosspostDefault from "isCrosspost" /* 8555 */;
 import size from "module_2" /* 2 */;
 
 const Image = react_native.Image;
@@ -49,7 +49,7 @@ export default function getTagProperties(arg0) {
           let uri;
           const stringResult1 = intl.string(intl7.t["9RNkeF"]);
           if (isVerifiedBotResult) {
-            uri = Image.resolveAssetSource(tmp4(8552)).uri;
+            uri = Image.resolveAssetSource(tmp4(8557)).uri;
           }
           flag = isVerifiedBotResult;
           stringResult = stringResult1;
@@ -97,7 +97,7 @@ export default function getTagProperties(arg0) {
       const intl6 = tmp2(1113).intl;
       stringResult3 = intl6.string(tmp2(1113).t.fyE8sH);
     }
-    const obj2 = { tagText: stringResult, tagAccessibilityLabel: tmp12, tagVerified: flag, tagTextColor: "Boolean", tagBackgroundColor: "backgroundColor", tagType: SYSTEM_DM_TAG_SYSTEM_TYPE, tagIconUrl: tmp5, opTagText: stringResult3, opTagTextColor: null, opTagBackgroundColor: null };
+    const obj2 = { tagText: stringResult, tagAccessibilityLabel: tmp12, tagVerified: flag, tagTextColor: "Boolean", tagBackgroundColor: "code", tagType: SYSTEM_DM_TAG_SYSTEM_TYPE, tagIconUrl: tmp5, opTagText: stringResult3, opTagTextColor: null, opTagBackgroundColor: null };
     ({ opTagTextColor: obj3.opTagTextColor, opTagBackgroundColor: obj3.opTagBackgroundColor } = colors);
     return obj2;
   }

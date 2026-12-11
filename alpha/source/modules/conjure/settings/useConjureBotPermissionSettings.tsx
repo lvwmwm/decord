@@ -1,21 +1,21 @@
-// Module ID: 19094
-// Function ID: 19095
+// Module ID: 19121
+// Function ID: 19122
 // Name: useConjureBotPermissionSettings
-// Dependencies: [32, 5, 19, 5105, 5144, 5109, 5170, 5421, 1071, 504, 7841, 7808, 1083, 7810, 2]
+// Dependencies: [32, 5, 19, 5109, 5148, 5113, 5174, 5425, 1071, 504, 7846, 7813, 1083, 7815, 2]
 // Exports: default
 
-// Module 19094 (useConjureBotPermissionSettings)
+// Module 19121 (useConjureBotPermissionSettings)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import GuildRecord from "GuildRecord" /* 5105 */;
-import conjureAppInServer from "conjureAppInServer" /* 7841 */;
+import GuildRecord from "GuildRecord" /* 5109 */;
+import conjureAppInServer from "conjureAppInServer" /* 7846 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5144 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import PermissionStore from "PermissionStore" /* 5170 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5421 */;
+import GuildRoleStore from "GuildRoleStore" /* 5148 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -135,7 +135,7 @@ export default function useConjureBotPermissionSettings(arg0) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           let c2;
@@ -172,7 +172,7 @@ export default function useConjureBotPermissionSettings(arg0) {
                 c2 = 0;
               }
               c0 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } catch (tmp7) {
             if (0 === c2) {
@@ -259,7 +259,7 @@ export default function useConjureBotPermissionSettings(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c5;
@@ -316,7 +316,7 @@ export default function useConjureBotPermissionSettings(arg0) {
           c5 = 0;
           closure_1_7(null);
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp19) {
         closure_4 = tmp19;

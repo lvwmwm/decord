@@ -1,21 +1,21 @@
-// Module ID: 14333
-// Function ID: 14334
+// Module ID: 14350
+// Function ID: 14351
 // Name: useEmbeddedAppCSP
-// Dependencies: [5, 7827, 504, 7829, 7828, 5436, 2]
+// Dependencies: [5, 7832, 504, 7834, 7833, 5440, 2]
 // Exports: default
 
-// Module 14333 (useEmbeddedAppCSP)
-import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 7828 */;
-import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 7829 */;
+// Module 14350 (useEmbeddedAppCSP)
+import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 7833 */;
+import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 7834 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import EmbeddedAppCSPStore from "EmbeddedAppCSPStore" /* 7827 */;
+import EmbeddedAppCSPStore from "EmbeddedAppCSPStore" /* 7832 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;
 
 let tmp;
-const getURLForApplication = tmp(5436);
+const getURLForApplication = tmp(5440);
 let obj = {
   getQueryId(arg0) {
     let combined = null;
@@ -50,7 +50,7 @@ let closure_2 = _asyncToGenerator(async (arg0, value) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -79,7 +79,7 @@ let closure_2 = _asyncToGenerator(async (arg0, value) => {
         return obj;
       }
       c1 = 3;
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     } catch (tmp8) {
       c1 = 3;
       throw tmp8;

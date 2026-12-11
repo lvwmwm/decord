@@ -1,27 +1,27 @@
-// Module ID: 8336
-// Function ID: 8337
+// Module ID: 8341
+// Function ID: 8342
 // Name: FamilyCenterStore
-// Dependencies: [32, 5887, 1070, 1389, 8337, 5101, 11, 8338, 2]
+// Dependencies: [32, 5890, 1070, 1389, 8342, 5105, 11, 8343, 2]
 
-// Module 8336 (FamilyCenterStore)
+// Module 8341 (FamilyCenterStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5101 */;
-import CountryCodeUtils from "CountryCodeUtils" /* 5887 */;
-import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8338 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5105 */;
+import CountryCodeUtils from "CountryCodeUtils" /* 5890 */;
+import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8343 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import MobileCacheSnapshotStore from "MobileCacheSnapshotStore" /* 1070 */;
 import UserStore from "UserStore" /* 1389 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8337 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8342 */;
 import size from "module_2" /* 2 */;
 
-let closure_16, map, map1, set, set2, set3, set4;
+let closure_16, closure_35, map, map1, set, set2, set3;
 
 let FAMILY_CENTER_SUB_ROUTES;
 let REQUESTS;
 let metroRequire;
 let tmp;
 let tmp2;
-const f95030 = (acc, id) => {
+const f95160 = (acc, id) => {
   let num;
   const obj = {};
   const merged = Object.assign(acc);
@@ -36,7 +36,7 @@ const f95030 = (acc, id) => {
   obj[id] = obj2;
   return obj;
 };
-const f95031 = (acc, invoice_items) => {
+const f95161 = (acc, invoice_items) => {
   let sku_id;
   let subscription_plan_id;
   if (null != invoice_items.invoice_items) {
@@ -52,7 +52,7 @@ const f95031 = (acc, invoice_items) => {
   }
   return acc;
 };
-const f95032 = (acc, entitlement_id) => {
+const f95162 = (acc, entitlement_id) => {
   acc[entitlement_id.entitlement_id] = entitlement_id;
   return acc;
 };
@@ -71,7 +71,7 @@ function freshTeenActivityWithMap() {
   const map3 = new Map();
   set3(USER_INTERACTION, map3);
   const GUILD_INTERACTION = TeenActionDisplayType.GUILD_INTERACTION;
-  set4 = map.set;
+  const set4 = map.set;
   const map4 = new Map();
   set4(GUILD_INTERACTION, map4);
   const USER_CALLED = TeenActionDisplayType.USER_CALLED;
@@ -140,8 +140,9 @@ function processLinkedUsers(linkedUsers) {
     totalSpendCurrency = null;
     spendingLimit = null;
     monthlyPurchases = null;
-    closure_31 = {};
+    subscriptionPurchasesAllowed = null;
     closure_32 = {};
+    closure_33 = {};
   }
   return reduced;
 }
@@ -168,7 +169,7 @@ function handleInitialLoad(linkedUsers) {
   let invoices;
   let totals;
   ({ familyCenterTeenActivity, ageGroup } = linkedUsers);
-  ({ actions, guilds, totals, spendingLimit, monthlyPurchases, invoices, gifts, teenId: c11, rangeStartId: c12 } = familyCenterTeenActivity);
+  ({ actions, guilds, totals, spendingLimit, monthlyPurchases, subscriptionPurchasesAllowed, invoices, gifts, teenId: c11, rangeStartId: c12 } = familyCenterTeenActivity);
   linkedUsers = linkedUsers.linkedUsers;
   ({ topUserActivities, topGuildActivities, totalSpendAmount, totalSpendCurrency } = familyCenterTeenActivity);
   const tmp = freshTeenActivityWithMap();
@@ -184,19 +185,22 @@ function handleInitialLoad(linkedUsers) {
   if (undefined !== totals) {
     closure_16 = totals;
   }
-  closure_34 = guilds.reduce(f95030, closure_34);
+  closure_35 = guilds.reduce(f95160, closure_35);
   processLinkedUsers(linkedUsers);
   if (null != invoices) {
-    closure_31 = invoices.reduce(f95031, {});
+    closure_32 = invoices.reduce(f95161, {});
   }
   if (null != gifts) {
-    closure_32 = gifts.reduce(f95032, {});
+    closure_33 = gifts.reduce(f95162, {});
   }
   if (spendingLimit == null) {
     spendingLimit = null;
   }
   if (monthlyPurchases == null) {
     monthlyPurchases = null;
+  }
+  if (subscriptionPurchasesAllowed == null) {
+    subscriptionPurchasesAllowed = null;
   }
   if (ageGroup == null) {
     ageGroup = null;
@@ -223,7 +227,7 @@ function handleTeenActivityFetch(familyCenterTeenActivity) {
   if (undefined === familyCenterTeenActivity) {
     return false;
   } else {
-    ({ actions, totals, guilds, invoices, gifts, spendingLimit, monthlyPurchases, teenId: c11, rangeStartId: c12 } = familyCenterTeenActivity);
+    ({ actions, totals, guilds, invoices, gifts, spendingLimit, monthlyPurchases, subscriptionPurchasesAllowed, teenId: c11, rangeStartId: c12 } = familyCenterTeenActivity);
     ({ topUserActivities, topGuildActivities, totalSpendAmount, totalSpendCurrency } = familyCenterTeenActivity);
     const tmp7 = freshTeenActivityWithMap();
     let closure_0 = tmp7;
@@ -238,13 +242,13 @@ function handleTeenActivityFetch(familyCenterTeenActivity) {
     if (undefined !== totals) {
       closure_16 = totals;
     }
-    let tmp = closure_34;
-    closure_34 = guilds.reduce(f95030, closure_34);
+    let tmp = closure_35;
+    closure_35 = guilds.reduce(f95160, closure_35);
     if (null != invoices) {
-      closure_31 = invoices.reduce(f95031, {});
+      closure_32 = invoices.reduce(f95161, {});
     }
     if (null != gifts) {
-      closure_32 = gifts.reduce(f95032, {});
+      closure_33 = gifts.reduce(f95162, {});
     }
     c21 = false;
     let obj = SnowflakeUtilsDefault;
@@ -255,6 +259,9 @@ function handleTeenActivityFetch(familyCenterTeenActivity) {
     }
     if (monthlyPurchases == null) {
       monthlyPurchases = null;
+    }
+    if (subscriptionPurchasesAllowed == null) {
+      subscriptionPurchasesAllowed = null;
     }
   }
 }
@@ -270,7 +277,7 @@ function handleTeenActivityMoreFetch(familyCenterTeenActivity) {
       const result = value.set(display_type.event_id, display_type);
     }
   });
-  closure_34 = guilds.reduce(f95030, closure_34);
+  closure_35 = guilds.reduce(f95160, closure_35);
 }
 function handleUserLinkStatusUpdate(linkedUsers) {
   processLinkedUsers(linkedUsers.linkedUsers);
@@ -344,12 +351,13 @@ function reset() {
   totalSpendCurrency = null;
   spendingLimit = null;
   monthlyPurchases = null;
-  closure_31 = {};
+  subscriptionPurchasesAllowed = null;
   closure_32 = {};
+  closure_33 = {};
   reduced = {};
   c17 = null;
   c18 = null;
-  closure_34 = {};
+  closure_35 = {};
   c21 = false;
   c22 = false;
   c23 = null;
@@ -427,10 +435,11 @@ let totalSpendAmount = null;
 let totalSpendCurrency = null;
 let spendingLimit = null;
 let monthlyPurchases = null;
-let closure_31 = {};
+let subscriptionPurchasesAllowed = null;
 let closure_32 = {};
+let closure_33 = {};
 let ageGroup = null;
-let closure_34 = {};
+const keyExtractor = {};
 class FamilyCenterStore extends MobileCacheSnapshotStore {
   constructor() {
     const obj = {
@@ -468,8 +477,8 @@ class FamilyCenterStore extends MobileCacheSnapshotStore {
       let num = 0;
       let tmp3 = processLinkedUsers(snapshot.linkedUsers);
       const guilds = snapshot.guilds;
-      let tmp4 = closure_34;
-      closure_34 = guilds.reduce(f95030, closure_34);
+      let tmp4 = closure_35;
+      closure_35 = guilds.reduce(f95160, closure_35);
       const teenActivity = snapshot.teenActivity;
       const tmp6 = freshTeenActivityWithMap();
       let closure_0 = tmp6;
@@ -530,7 +539,7 @@ class FamilyCenterStore extends MobileCacheSnapshotStore {
         return "" + tmp + ":" + tmp2;
       }),
       teenActivity: items,
-      guilds: Object.values(closure_34)
+      guilds: Object.values(closure_35)
     };
     entries = Object.entries(closure_16);
     items = [];
@@ -586,7 +595,7 @@ class FamilyCenterStore extends MobileCacheSnapshotStore {
     return c18;
   }
   getGuild(arg0) {
-    return closure_34[arg0];
+    return closure_35[arg0];
   }
   getSelectedTab() {
     return ACTIVITY;
@@ -625,7 +634,7 @@ class FamilyCenterStore extends MobileCacheSnapshotStore {
     let currency = null;
     let num = 0;
     let flag = false;
-    const values = Object.values(closure_32);
+    const values = Object.values(closure_33);
     for (const item10014 of values) {
       let tmp3 = item10014;
       if (null != item10014.price) {
@@ -657,11 +666,14 @@ class FamilyCenterStore extends MobileCacheSnapshotStore {
   getMonthlyPurchases() {
     return monthlyPurchases;
   }
+  getSubscriptionPurchasesAllowed() {
+    return subscriptionPurchasesAllowed;
+  }
   getPurchaseInfo(entity_id) {
-    return closure_31[entity_id];
+    return closure_32[entity_id];
   }
   getGiftInfo(entity_id) {
-    return closure_32[entity_id];
+    return closure_33[entity_id];
   }
   getAgeGroup() {
     return ageGroup;

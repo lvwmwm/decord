@@ -1,16 +1,16 @@
-// Module ID: 16823
-// Function ID: 16824
+// Module ID: 16842
+// Function ID: 16843
 // Name: AccountIgnoredUsersSetting
-// Dependencies: [5180, 8475, 1071, 504, 1113, 11856, 6978, 16824, 2]
+// Dependencies: [5184, 8480, 1071, 504, 1113, 11869, 6983, 16843, 2]
 
-// Module 16823 (AccountIgnoredUsersSetting)
+// Module 16842 (AccountIgnoredUsersSetting)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
-import EyeSlashIcon from "EyeSlashIcon" /* 6978 */;
-import SettingsConstants from "SettingsConstants" /* 8475 */;
-import RelationshipStore from "RelationshipStore" /* 5180 */;
-import SettingBuilders from "SettingBuilders" /* 11856 */;
+import EyeSlashIcon from "EyeSlashIcon" /* 6983 */;
+import SettingsConstants from "SettingsConstants" /* 8480 */;
+import RelationshipStore from "RelationshipStore" /* 5184 */;
+import SettingBuilders from "SettingBuilders" /* 11869 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

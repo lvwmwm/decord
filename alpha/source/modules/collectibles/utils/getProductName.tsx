@@ -1,13 +1,13 @@
-// Module ID: 9551
-// Function ID: 9552
+// Module ID: 9562
+// Function ID: 9563
 // Name: getProductName
-// Dependencies: [2118, 1113, 8352, 2]
+// Dependencies: [2118, 1113, 8357, 2]
 // Exports: getCardProductName, getProductName, getProductNameAndTypeLabel, getPurchasedProductName
 
-// Module 9551 (getProductName)
+// Module 9562 (getProductName)
 import intl6 from "intl" /* 1113 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8352 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8357 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/utils/getProductName.tsx");

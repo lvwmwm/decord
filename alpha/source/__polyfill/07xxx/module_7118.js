@@ -1,22 +1,30 @@
 // Module ID: 7118
 // Function ID: 7119
-// Dependencies: [7089, 7106, 7080]
-// Exports: useNativeGesture
+// Dependencies: [7094, 7111, 7085]
+// Exports: useLongPressGesture
 
 // Module 7118
-import ComposedGestureName from "ComposedGestureName" /* 7080 */;
-import _mod7089 from "module_7089" /* 7089 */;
-import _mod7106 from "module_7106" /* 7106 */;
+import ComposedGestureName from "ComposedGestureName" /* 7085 */;
+import _mod7094 from "module_7094" /* 7094 */;
+import _mod7111 from "module_7111" /* 7111 */;
 
-let closure_2 = {};
+function transformLongPressProps(shouldCancelWhenOutside) {
+  if (undefined === shouldCancelWhenOutside.shouldCancelWhenOutside) {
+    shouldCancelWhenOutside.shouldCancelWhenOutside = true;
+  }
+  return shouldCancelWhenOutside;
+}
+const items = [["minDuration", "minDurationMs"], ["maxDistance", "maxDist"]];
+const map = new Map(items);
+let closure_4 = {};
 
-export function useNativeGesture(gestureHandlerProps) {
+export function useLongPressGesture(gestureHandlerProps) {
   let tmp = gestureHandlerProps;
   if (gestureHandlerProps === undefined) {
-    tmp = closure_2;
+    tmp = closure_4;
   }
-  const obj = _mod7089;
-  const clonedAndRemappedConfig = obj.useClonedAndRemappedConfig(tmp);
-  const obj2 = _mod7106;
-  return obj2.useGesture(ComposedGestureName.SingleGestureName.Native, clonedAndRemappedConfig);
+  const obj = _mod7094;
+  const clonedAndRemappedConfig = obj.useClonedAndRemappedConfig(tmp, map, transformLongPressProps);
+  const obj2 = _mod7111;
+  return obj2.useGesture(ComposedGestureName.SingleGestureName.LongPress, clonedAndRemappedConfig);
 }

@@ -1,8 +1,8 @@
-// Module ID: 15314
-// Function ID: 15315
+// Module ID: 15329
+// Function ID: 15330
 // Dependencies: [2]
 
-// Module 15314
+// Module 15329
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/consoles/social_layer_link_success_illustration-2x.png.js");

@@ -1,15 +1,15 @@
-// Module ID: 9945
-// Function ID: 9946
+// Module ID: 9956
+// Function ID: 9957
 // Name: fetchShelf
-// Dependencies: [5, 2171, 2148, 5086, 1071, 1257, 572, 5911, 1266, 2]
+// Dependencies: [5, 2171, 2148, 5090, 1071, 1257, 572, 5914, 1266, 2]
 // Exports: fetchShelf
 
-// Module 9945 (fetchShelf)
+// Module 9956 (fetchShelf)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 import ApplicationRecord from "ApplicationRecord" /* 2148 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5086 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5090 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, c8, closure_4, closure_5;
@@ -38,7 +38,7 @@ let obj = function _fetchShelf() {
     if (force === undefined) {
       force = false;
     }
-    await "formatToPlainString";
+    await "format";
     if (1 === c8) {
       if (arg0 === 1) {
         let c9 = 3;

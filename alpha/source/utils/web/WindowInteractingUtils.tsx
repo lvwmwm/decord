@@ -1,10 +1,10 @@
-// Module ID: 6678
-// Function ID: 6679
+// Module ID: 6681
+// Function ID: 6682
 // Name: WindowInteractingUtils
 // Dependencies: [2]
 // Exports: clearCurrentlyInteractingWindowId, getCurrentlyInteractingWindowId, setCurrentlyInteractingWindowId
 
-// Module 6678 (WindowInteractingUtils)
+// Module 6681 (WindowInteractingUtils)
 import size from "module_2" /* 2 */;
 
 let c0 = null;

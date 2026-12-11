@@ -1,17 +1,17 @@
-// Module ID: 15449
-// Function ID: 15450
+// Module ID: 15464
+// Function ID: 15465
 // Name: AILoader
-// Dependencies: [19, 17, 15450, 21, 5238, 1659, 5785, 15451, 5298, 2]
+// Dependencies: [19, 17, 15465, 21, 5242, 1659, 5788, 15466, 5302, 2]
 
-// Module 15449 (AILoader)
+// Module 15464 (AILoader)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import timing_timing from "timing/timing" /* 5785 */;
-import AIGlyphText from "AIGlyphText" /* 15451 */;
+import timing_timing from "timing/timing" /* 5788 */;
+import AIGlyphText from "AIGlyphText" /* 15466 */;
 import react from "react" /* 19 */;
-import AILoaderConstants from "AILoaderConstants" /* 15450 */;
-import createStyles from "createStyles" /* 5238 */;
+import AILoaderConstants from "AILoaderConstants" /* 15465 */;
+import createStyles from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, set;
@@ -129,7 +129,7 @@ const memoResult = react.memo(function AILoader(size) {
   let num2;
   const style = size.style;
   const tmp = closure_13(num);
-  const reducedMotion = num2.useContext(num(5298).AccessibilityPreferencesContext).reducedMotion;
+  const reducedMotion = num2.useContext(num(5302).AccessibilityPreferencesContext).reducedMotion;
   dependencyMap = reducedMotion.enabled ? closure_8 : closure_5;
   num2 = 0;
   if (!reducedMotion.enabled) {

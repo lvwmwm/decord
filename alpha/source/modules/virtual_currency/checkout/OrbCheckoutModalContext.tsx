@@ -1,16 +1,16 @@
-// Module ID: 14830
-// Function ID: 14831
+// Module ID: 14847
+// Function ID: 14848
 // Name: OrbCheckoutModalContext
-// Dependencies: [19, 6024, 21, 1271, 14831, 6031, 7754, 2]
+// Dependencies: [19, 6027, 21, 1271, 14848, 6034, 7759, 2]
 // Exports: OrbCheckoutModalContextProvider, useOrbCheckoutModalContext, useOrbCheckoutModalContextProvider
 
-// Module 14830 (OrbCheckoutModalContext)
+// Module 14847 (OrbCheckoutModalContext)
 import Fragment from "Fragment" /* 21 */;
-import OrderConstraintUtils from "OrderConstraintUtils" /* 6031 */;
-import OrbCheckoutUtils from "OrbCheckoutUtils" /* 7754 */;
-import OrbCheckoutHooks from "OrbCheckoutHooks" /* 14831 */;
+import OrderConstraintUtils from "OrderConstraintUtils" /* 6034 */;
+import OrbCheckoutUtils from "OrbCheckoutUtils" /* 7759 */;
+import OrbCheckoutHooks from "OrbCheckoutHooks" /* 14848 */;
 import react from "react" /* 19 */;
-import OrderRecord from "OrderRecord" /* 6024 */;
+import OrderRecord from "OrderRecord" /* 6027 */;
 import v1_mod from "v1" /* 1271 */;
 import size from "module_2" /* 2 */;
 
@@ -31,9 +31,9 @@ let obj = {
   isCreatingOrder: null,
   orbRedemptionError: null,
   orbCheckoutErrorMessage: null,
-  blockingConstraintReasonCode: "md",
+  blockingConstraintReasonCode: "radiogroup",
   orbProductContext: null,
-  orbChargeAmount: null,
+  orbChargeAmount: "handled",
   onRedeemVirtualCurrency() {
 
   }

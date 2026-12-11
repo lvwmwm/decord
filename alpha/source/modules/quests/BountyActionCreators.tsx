@@ -1,24 +1,24 @@
-// Module ID: 14565
-// Function ID: 14566
+// Module ID: 14582
+// Function ID: 14583
 // Name: BountyActionCreators
-// Dependencies: [5, 9719, 5584, 9720, 9685, 6103, 1071, 1088, 3, 572, 6110, 9831, 9702, 5913, 6069, 9727, 1287, 6106, 9829, 9830, 9729, 9826, 2]
+// Dependencies: [5, 9730, 5588, 9731, 9696, 6106, 1071, 1088, 3, 572, 6113, 9842, 9713, 5916, 6072, 9738, 1287, 6109, 9840, 9841, 9740, 9837, 2]
 // Exports: claimBountyReward, dismissAdContent, fetchBountyPreview, fetchQuestBarCreativePreview, fetchQuestHomeBounties, resetCreativePreviewDeliveryState, resetPreviewDeliveryStateLookback, setBountyVideoProgress
 
-// Module 14565 (BountyActionCreators)
+// Module 14582 (BountyActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6069 */;
-import SessionAdGenerator from "SessionAdGenerator" /* 9727 */;
-import QuestDataUtils from "QuestDataUtils" /* 9729 */;
+import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6072 */;
+import SessionAdGenerator from "SessionAdGenerator" /* 9738 */;
+import QuestDataUtils from "QuestDataUtils" /* 9740 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 9719 */;
-import NetworkStore from "NetworkStore" /* 5584 */;
-import BountyStore from "BountyStore" /* 9720 */;
-import QuestStore from "QuestStore" /* 9685 */;
-import QuestConstants from "QuestConstants" /* 6103 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 9730 */;
+import NetworkStore from "NetworkStore" /* 5588 */;
+import BountyStore from "BountyStore" /* 9731 */;
+import QuestStore from "QuestStore" /* 9696 */;
+import QuestConstants from "QuestConstants" /* 6106 */;
 import size from "module_2" /* 2 */;
 
 let bounties, closure_3, closure_6, content_id, creative, creative_type, error, fetchedAt, fetchingAdToDeliverByPlacement, length, map, uuid2;
@@ -50,7 +50,7 @@ let obj = function _fetchBountiesAndDispatch() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let tmp54;
@@ -82,7 +82,7 @@ let obj = function _fetchBountiesAndDispatch() {
               error = undefined;
               c6 = 1;
               c7 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else if (1 === c6) {
             if (arg0 === 1) {
@@ -183,7 +183,7 @@ let obj = function _fetchBountiesAndDispatch() {
               c5 = 0;
             }
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp54) {
           if (0 === c5) {
@@ -217,7 +217,7 @@ obj = function _fetchQuestHomeBounties() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -241,7 +241,7 @@ obj = function _fetchQuestHomeBounties() {
               }
               c4 = 1;
               c5 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else {
             if (1 === tmp4) {
@@ -299,7 +299,7 @@ obj = function _fetchQuestHomeBounties() {
               return obj;
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp15) {
           c5 = 3;
@@ -329,7 +329,7 @@ obj = function _fetchBountyPreview() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -352,7 +352,7 @@ obj = function _fetchBountyPreview() {
               }
               c5 = 1;
               c6 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else {
             if (1 === c5) {
@@ -404,7 +404,7 @@ obj = function _fetchBountyPreview() {
               return obj;
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp13) {
           c6 = 3;
@@ -448,7 +448,7 @@ obj = function _fetchQuestBarCreativePreview() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -732,7 +732,7 @@ obj = function _claimBountyReward() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let adMetadataSealed;
@@ -827,7 +827,7 @@ obj = function _claimBountyReward() {
             c5 = 0;
           }
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp40) {
           adMetadataSealed = tmp40;
           if (0 === c5) {
@@ -862,7 +862,7 @@ obj = function _dismissAdContent() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -981,7 +981,7 @@ obj = function _dismissAdContent() {
             c5 = 0;
           }
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp65) {
           closure_4 = tmp65;
           if (0 === c5) {
@@ -1017,7 +1017,7 @@ obj = function _resetCreativePreviewDeliveryState() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -1057,7 +1057,7 @@ obj = function _resetCreativePreviewDeliveryState() {
             obj = closure_131_1(closure_131_2[9]);
             obj.dispatch(obj7);
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp12) {
           c5 = 3;
@@ -1084,7 +1084,7 @@ obj = function _resetPreviewDeliveryStateLookback() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -1116,7 +1116,7 @@ obj = function _resetPreviewDeliveryStateLookback() {
             obj = closure_129_1(closure_129_2[9]);
             obj.dispatch({ type: "ADS_PREVIEW_DELIVERY_STATE_LOOKBACK_RESET" });
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp13) {
           c3 = 3;

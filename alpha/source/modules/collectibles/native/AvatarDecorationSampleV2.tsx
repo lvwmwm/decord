@@ -1,19 +1,19 @@
-// Module ID: 8823
-// Function ID: 8824
+// Module ID: 8834
+// Function ID: 8835
 // Name: AvatarDecorationSampleV2
-// Dependencies: [19, 17, 21, 5238, 575, 38, 2118, 5955, 8824, 8825, 2]
+// Dependencies: [19, 17, 21, 5242, 575, 38, 2118, 5958, 8835, 8836, 2]
 // Exports: default
 
-// Module 8823 (AvatarDecorationSampleV2)
+// Module 8834 (AvatarDecorationSampleV2)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
-import FastImageDefault from "FastImage" /* 5955 */;
-import CutoutableAvatarDecorationDefault from "CutoutableAvatarDecoration" /* 8825 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import CutoutableAvatarDecorationDefault from "CutoutableAvatarDecoration" /* 8836 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -55,7 +55,7 @@ export default function AvatarDecorationSampleV2(arg0) {
   const obj = { style: items, resizeMode: "contain", source: avatarSource, accessible: false };
   items[1] = solidAvatar;
   if (null == avatarSource) {
-    avatarSource = tmp2(8824);
+    avatarSource = tmp2(8835);
   }
   const obj2 = { children: items1 };
   items1 = [React3(tmp9, obj), ];

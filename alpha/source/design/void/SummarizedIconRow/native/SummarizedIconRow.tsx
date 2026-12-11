@@ -1,16 +1,16 @@
-// Module ID: 16073
-// Function ID: 16074
+// Module ID: 16091
+// Function ID: 16092
 // Name: SummarizedIconRow
-// Dependencies: [19, 17, 21, 5238, 575, 5759, 2]
+// Dependencies: [19, 17, 21, 5242, 575, 5762, 2]
 // Exports: OverflowCircle, OverflowText, OverflowTextSmall, default
 
-// Module 16073 (SummarizedIconRow)
+// Module 16091 (SummarizedIconRow)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5759 */;
+import Text_Text from "Text/Text" /* 5762 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

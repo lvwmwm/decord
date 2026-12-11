@@ -1,22 +1,22 @@
-// Module ID: 5611
-// Function ID: 5612
+// Module ID: 5614
+// Function ID: 5615
 // Name: applyBackgroundOption
-// Dependencies: [5, 1389, 5612, 5613, 1071, 5614, 5470, 5628, 1416, 5633, 5617, 5616, 5634, 2]
+// Dependencies: [5, 1389, 5615, 5616, 1071, 5617, 5474, 5631, 1416, 5636, 5620, 5619, 5637, 2]
 // Exports: applyBackgroundOptionPreview, applyInitialVideoBackgroundOption
 
-// Module 5611 (applyBackgroundOption)
+// Module 5614 (applyBackgroundOption)
 import Constants from "Constants" /* 1071 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5470 */;
-import VideoBackgroundActionCreators from "VideoBackgroundActionCreators" /* 5614 */;
-import LastUsedVideoBackgroundOption from "LastUsedVideoBackgroundOption" /* 5616 */;
-import getDefaultBackgroundDataDefault from "getDefaultBackgroundData" /* 5628 */;
-import getFilterImageDefault from "getFilterImage" /* 5633 */;
-import isVideoBackgroundEnabledDefault from "isVideoBackgroundEnabled" /* 5634 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5474 */;
+import VideoBackgroundActionCreators from "VideoBackgroundActionCreators" /* 5617 */;
+import LastUsedVideoBackgroundOption from "LastUsedVideoBackgroundOption" /* 5619 */;
+import getDefaultBackgroundDataDefault from "getDefaultBackgroundData" /* 5631 */;
+import getFilterImageDefault from "getFilterImage" /* 5636 */;
+import isVideoBackgroundEnabledDefault from "isVideoBackgroundEnabled" /* 5637 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;
-import VideoBackgroundStore from "VideoBackgroundStore" /* 5612 */;
-import VideoBackgroundConstants from "VideoBackgroundConstants" /* 5613 */;
+import VideoBackgroundStore from "VideoBackgroundStore" /* 5615 */;
+import VideoBackgroundConstants from "VideoBackgroundConstants" /* 5616 */;
 import size from "module_2" /* 2 */;
 
 let c8, c9;
@@ -71,7 +71,7 @@ obj = function _applyBackgroundOption() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c7;
@@ -95,11 +95,11 @@ obj = function _applyBackgroundOption() {
             if (null == closure_2) {
               applyBackgroundMediaFilterSettings(closure_0, closure_1, BaseConnectionEvent.FilterSettingsGraph.NONE);
               c9 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             } else if (closure_2 === metroImportDefault) {
               applyBackgroundMediaFilterSettings(closure_0, closure_1, BaseConnectionEvent.FilterSettingsGraph.BACKGROUND_BLUR);
               c9 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             } else {
               if (typeof closure_2 !== "string") {
                 let isAnimatedIconHashResult;
@@ -184,7 +184,7 @@ obj = function _applyBackgroundOption() {
           }
         }
         c9 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp47) {
         let closure_6 = tmp47;
         if (0 === c7) {
@@ -217,7 +217,7 @@ obj = function _applyBackgroundOptionLive() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -243,7 +243,7 @@ obj = function _applyBackgroundOptionLive() {
               location = tmp22.location;
               c4 = 1;
               c5 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else if (1 === c4) {
             if (arg0 === 1) {
@@ -273,7 +273,7 @@ obj = function _applyBackgroundOptionLive() {
               const result = obj.trackBackgroundOptionUpdated(closure_0, location, "Enabled");
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp23) {
           c5 = 3;
@@ -302,7 +302,7 @@ obj = function _applyBackgroundOptionPreview() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -328,7 +328,7 @@ obj = function _applyBackgroundOptionPreview() {
               location = tmp15.location;
               c5 = 1;
               c6 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else if (1 === c5) {
             if (arg0 === 1) {
@@ -360,7 +360,7 @@ obj = function _applyBackgroundOptionPreview() {
               const result1 = obj.trackBackgroundOptionUpdated(closure_0, location, "Preview");
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp16) {
           c6 = 3;

@@ -1,17 +1,17 @@
-// Module ID: 12251
-// Function ID: 12252
+// Module ID: 12268
+// Function ID: 12269
 // Name: handleJoinEmbeddedActivity
-// Dependencies: [5, 2171, 5087, 5141, 1389, 5086, 2150, 12252, 5159, 9906, 12253, 12256, 11810, 12263, 12264, 12265, 9952, 2]
+// Dependencies: [5, 2171, 5091, 5145, 1389, 5090, 2150, 12269, 5163, 9917, 12270, 12273, 11822, 12280, 12281, 12282, 9963, 2]
 // Exports: default
 
-// Module 12251 (handleJoinEmbeddedActivity)
+// Module 12268 (handleJoinEmbeddedActivity)
 import Constants from "Constants" /* 2150 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
 import UserStore from "UserStore" /* 1389 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5086 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5090 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -43,7 +43,7 @@ let obj = function _handleJoinEmbeddedActivityInternal() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -81,7 +81,7 @@ let obj = function _handleJoinEmbeddedActivityInternal() {
               let closure_17;
               analyticsLocations = 1;
               componentId = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else if (1 === analyticsLocations) {
             if (arg0 === 1) {

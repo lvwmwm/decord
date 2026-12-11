@@ -1,14 +1,14 @@
-// Module ID: 6005
-// Function ID: 6006
+// Module ID: 6008
+// Function ID: 6009
 // Name: StripeUtils
-// Dependencies: [5, 32, 2196, 1071, 3, 6006, 1244, 6007, 1287, 504, 2]
+// Dependencies: [5, 32, 2196, 1071, 3, 6009, 1244, 6010, 1287, 504, 2]
 // Exports: authenticatePaymentIntentForPaymentId, getStripeClientMode, getStripeElementLocale, parseBillingAddressInfoToStripeBillingDetails, parseStripePaymentMethod, useStripeLocale, validateExpiry
 
-// Module 6005 (StripeUtils)
+// Module 6008 (StripeUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import get_initialized from "get initialized" /* 504 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import StripePaymentSettings from "StripePaymentSettings" /* 6006 */;
+import StripePaymentSettings from "StripePaymentSettings" /* 6009 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
@@ -68,7 +68,7 @@ function getStripe(payment_gateway_merchant_account_id) {
   } else {
     const tmp3 = _require;
     const tmp4 = dependencyMap;
-    let obj2 = require("module_6007");
+    let obj2 = require("module_6010");
     let closure_1 = obj2.loadStripe(tmp);
     const tmp6 = (async (arg0, value) => {
       if (c5 === 2) {
@@ -81,7 +81,7 @@ function getStripe(payment_gateway_merchant_account_id) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c3;
@@ -185,7 +185,7 @@ obj = function _authenticatePaymentIntentForPaymentId() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {

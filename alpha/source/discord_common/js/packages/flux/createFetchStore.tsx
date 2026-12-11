@@ -72,7 +72,7 @@ export function createFetchStore(ApplicationStore, arg1) {
   let closure_5;
   let getUseStoreState;
   let retryConfig;
-  const f124506 = () => {
+  const f124696 = () => {
     obj = { isLoading: false, error: null, backoff: closure_1_7(), lastSuccessAt: null, failureLockedUntil: null };
     return obj;
   };
@@ -101,7 +101,7 @@ export function createFetchStore(ApplicationStore, arg1) {
       obj = map;
       if (null == value) {
         const obj2 = module_560;
-        const obj3 = obj2.create(f124506);
+        const obj3 = obj2.create(f124696);
         const result = obj.set(arg0, obj3);
         value = obj3;
       }
@@ -219,7 +219,7 @@ export function createFetchStore(ApplicationStore, arg1) {
             let obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -257,7 +257,7 @@ export function createFetchStore(ApplicationStore, arg1) {
                 error = undefined;
                 c6 = 1;
                 c7 = 1;
-                return { value: "formatToPlainString", done: null };
+                return { value: "format", done: null };
               }
             } else {
               if (1 === c6) {
@@ -290,12 +290,12 @@ export function createFetchStore(ApplicationStore, arg1) {
                         closure_6 = HermesBuiltin.apply(closure_131_2, items1, undefined);
                         if (closure_6 === closure_1_8) {
                           c7 = 3;
-                          return { value: "JSON", done: null };
+                          return { value: "IconComponent", done: "IconComponent" };
                         } else {
                           if (null != closure_6) {
                             if (!isCachedDataStale(useStoreState, closure_131_9)) {
                               c7 = 3;
-                              return { value: "JSON", done: null };
+                              return { value: "IconComponent", done: "IconComponent" };
                             }
                           }
                           failureLockedUntil = useStoreState.getState().failureLockedUntil;
@@ -303,7 +303,7 @@ export function createFetchStore(ApplicationStore, arg1) {
                             const _Date2 = Date;
                             if (Date.now() < failureLockedUntil) {
                               c7 = 3;
-                              return { value: "JSON", done: null };
+                              return { value: "IconComponent", done: "IconComponent" };
                             }
                           }
                         }
@@ -377,7 +377,7 @@ export function createFetchStore(ApplicationStore, arg1) {
                 return { value, done: true };
               }
               c7 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } catch (tmp78) {
             closure_4 = tmp78;
@@ -428,7 +428,7 @@ export function createFetchStore(ApplicationStore, arg1) {
       const obj2 = map;
       if (null == value) {
         const obj3 = ApplicationStore(dependencyMap[5]);
-        const obj7 = obj3.create(f124506);
+        const obj7 = obj3.create(f124696);
         const result1 = obj2.set(tmp10, obj7);
         value = obj7;
       }
@@ -508,7 +508,7 @@ export function createFetchStore(ApplicationStore, arg1) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -525,7 +525,7 @@ export function createFetchStore(ApplicationStore, arg1) {
               useStoreState = undefined;
               c3 = 1;
               c4 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else if (1 === c3) {
             if (arg0 === 1) {
@@ -556,7 +556,7 @@ export function createFetchStore(ApplicationStore, arg1) {
             return { value, done: true };
           } else {
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp7) {
           c4 = 3;
@@ -583,7 +583,7 @@ export function createFetchStore(ApplicationStore, arg1) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -600,7 +600,7 @@ export function createFetchStore(ApplicationStore, arg1) {
               closure_1 = tmp;
               c2 = 1;
               c3 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else if (1 === tmp4) {
             if (arg0 === 1) {
@@ -626,7 +626,7 @@ export function createFetchStore(ApplicationStore, arg1) {
                             const obj2 = closure_1_11;
                             if (null == value) {
                               const obj3 = closure_0(c2[5]);
-                              const obj4 = obj3.create(f124506);
+                              const obj4 = obj3.create(f124696);
                               const result = obj2.set(tmp, obj4);
                               value = obj4;
                             }
@@ -646,7 +646,7 @@ export function createFetchStore(ApplicationStore, arg1) {
             return obj;
           } else {
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp9) {
           c3 = 3;
@@ -673,7 +673,7 @@ export function createFetchStore(ApplicationStore, arg1) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -690,7 +690,7 @@ export function createFetchStore(ApplicationStore, arg1) {
               closure_1 = tmp;
               c2 = 1;
               c3 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else if (1 === tmp4) {
             if (arg0 === 1) {
@@ -714,7 +714,7 @@ export function createFetchStore(ApplicationStore, arg1) {
                             value = closure_1_11.get(tmp);
                             if (null == value) {
                               const obj3 = closure_0(c2[5]);
-                              const obj2 = obj3.create(f124506);
+                              const obj2 = obj3.create(f124696);
                               const result = obj.set(tmp, obj2);
                               value = obj2;
                             }
@@ -738,7 +738,7 @@ export function createFetchStore(ApplicationStore, arg1) {
             return obj;
           } else {
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp9) {
           c3 = 3;

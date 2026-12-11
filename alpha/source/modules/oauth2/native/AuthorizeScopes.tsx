@@ -1,16 +1,16 @@
-// Module ID: 15141
-// Function ID: 15142
+// Module ID: 15156
+// Function ID: 15157
 // Name: AuthorizeScopes
-// Dependencies: [19, 17, 21, 5238, 1113, 6974, 575, 7677, 5759, 6713, 5874, 7886, 5875, 2]
+// Dependencies: [19, 17, 21, 5242, 1113, 6979, 575, 7682, 5762, 6718, 5877, 7891, 5878, 2]
 // Exports: default
 
-// Module 15141 (AuthorizeScopes)
+// Module 15156 (AuthorizeScopes)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -46,17 +46,17 @@ function Scope(arg0) {
   const obj2 = { style: tmp.iconWrapper, accessible: false, importantForAccessibility: "no-hide-descendants", children: tmp10Result };
   if (isFake) {
     const obj3 = { style: tmp.fakeScopeIcon, color: nativeDefault.colors.TEXT_MUTED, size: "refresh_sm" };
-    const CircleXIcon = tmp6(6974).CircleXIcon;
+    const CircleXIcon = tmp6(6979).CircleXIcon;
     tmp10Result = tmp10(CircleXIcon, obj3);
   } else {
     const obj4 = { color: nativeDefault.colors.TEXT_MUTED, size: "refresh_sm" };
-    const CircleCheckIcon = tmp6(7677).CircleCheckIcon;
+    const CircleCheckIcon = tmp6(7682).CircleCheckIcon;
     tmp10Result = tmp10(CircleCheckIcon, obj4);
   }
   items = [React3(View, obj2), ];
   let str3;
   const obj5 = { style: tmp.scope, children: items1 };
-  const Text = tmp6(5759).Text;
+  const Text = tmp6(5762).Text;
   if (isFake) {
     str3 = "text-muted";
   }
@@ -64,7 +64,7 @@ function Scope(arg0) {
   let tmp10Result2 = null;
   if (null != error) {
     const obj6 = { variant: "body-xs/normal", children: error };
-    tmp10Result2 = tmp10(tmp6(5759).Text, obj6);
+    tmp10Result2 = tmp10(tmp6(5762).Text, obj6);
   }
   items1[1] = tmp10Result2;
   items[1] = hasOwnProperty(View, obj5);
@@ -108,14 +108,14 @@ export default function AuthorizeScopes(accountScopes) {
       PZpY9c = t["1Hz+Sl"];
       tmp5 = tmp15;
     }
-    let hasItem = integrationType === tmp5(7886).ApplicationIntegrationType.USER_INSTALL;
+    let hasItem = integrationType === tmp5(7891).ApplicationIntegrationType.USER_INSTALL;
     if (hasItem) {
-      hasItem = requestedScopes.includes(tmp5(5875).OAuth2Scopes.APPLICATIONS_COMMANDS);
+      hasItem = requestedScopes.includes(tmp5(5878).OAuth2Scopes.APPLICATIONS_COMMANDS);
     }
     const tmp8 = closure_5;
     let obj = { style: tmp.scopesContainer, children: items };
     const obj2 = { variant: "heading-xs/medium", color: "text-default", children: intl.format(PZpY9c, obj3) };
-    const Text = tmp5(5759).Text;
+    const Text = tmp5(5762).Text;
     intl = tmp5(1113).intl;
     obj3 = { application: application.name };
     items = [closure_4(Text, obj2), ];

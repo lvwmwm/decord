@@ -1,12 +1,12 @@
-// Module ID: 9895
-// Function ID: 9896
+// Module ID: 9906
+// Function ID: 9907
 // Name: FramesActionCreators
-// Dependencies: [5, 5443, 9896, 9897, 5434, 2]
+// Dependencies: [5, 5447, 9907, 9908, 5438, 2]
 
-// Module 9895 (FramesActionCreators)
-import launchFrameAll from "launchFrame" /* 9897 */;
+// Module 9906 (FramesActionCreators)
+import launchFrameAll from "launchFrame" /* 9908 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import VoiceStateStore from "VoiceStateStore" /* 5443 */;
+import VoiceStateStore from "VoiceStateStore" /* 5447 */;
 import size from "module_2" /* 2 */;
 
 let c2;
@@ -33,7 +33,7 @@ let obj = function _launchFrameOnNative() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {

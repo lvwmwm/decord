@@ -1,8 +1,8 @@
-// Module ID: 10177
-// Function ID: 10178
+// Module ID: 10186
+// Function ID: 10187
 // Dependencies: [2]
 
-// Module 10177
+// Module 10186
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/backgrounds/img_subheader_error_mobile-3x.png.js");

@@ -1,33 +1,33 @@
-// Module ID: 14531
-// Function ID: 14532
+// Module ID: 14548
+// Function ID: 14549
 // Name: CallTile
-// Dependencies: [19, 17, 5819, 1389, 9907, 5445, 21, 5238, 5235, 575, 7661, 1634, 504, 5802, 5810, 14245, 14503, 14266, 14298, 14532, 14537, 14538, 7931, 14539, 14540, 1188, 9915, 1659, 5785, 14541, 2]
+// Dependencies: [19, 17, 5822, 1389, 9918, 5449, 21, 5242, 5239, 575, 7666, 1634, 504, 5805, 5813, 14262, 14520, 14283, 14315, 14549, 14554, 14555, 7936, 14556, 14557, 1188, 9926, 1659, 5788, 14558, 2]
 
-// Module 14531 (CallTile)
+// Module 14548 (CallTile)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import timing_timing from "timing/timing" /* 5785 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5802 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5810 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7931 */;
-import RevealProvider from "RevealProvider" /* 9915 */;
-import TouchableStreamPreviewDefault from "TouchableStreamPreview" /* 14532 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14537 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 14538 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 14539 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 14540 */;
-import ParticipantTitleDefault from "ParticipantTitle" /* 14541 */;
+import timing_timing from "timing/timing" /* 5788 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5805 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7936 */;
+import RevealProvider from "RevealProvider" /* 9926 */;
+import TouchableStreamPreviewDefault from "TouchableStreamPreview" /* 14549 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14554 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 14555 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 14556 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 14557 */;
+import ParticipantTitleDefault from "ParticipantTitle" /* 14558 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5819 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
 import UserStore from "UserStore" /* 1389 */;
-import ChannelCallStore from "ChannelCallStore" /* 9907 */;
-import CallConstants from "CallConstants" /* 5445 */;
+import ChannelCallStore from "ChannelCallStore" /* 9918 */;
+import CallConstants from "CallConstants" /* 5449 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5238 */;
-import ColorUtils_mod from "ColorUtils" /* 5235 */;
+import createStyles_mod from "createStyles" /* 5242 */;
+import ColorUtils_mod from "ColorUtils" /* 5239 */;
 import size from "module_2" /* 2 */;
 
 let obj1;
@@ -59,7 +59,7 @@ class StreamPreviewTile {
     obj2 = {
       guildId: participant.stream.guildId,
       userId: participant.user.id,
-      style: { aspectRatio: "fileFinishedImporting", borderRadius: false },
+      style: { aspectRatio: "fileBytes", borderRadius: false },
       disableTransition: true,
       onPress() {
         return closure_1_8();

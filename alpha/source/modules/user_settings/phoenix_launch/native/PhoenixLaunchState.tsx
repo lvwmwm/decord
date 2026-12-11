@@ -1,13 +1,13 @@
-// Module ID: 17893
-// Function ID: 17894
+// Module ID: 17914
+// Function ID: 17915
 // Name: PhoenixLaunchState
-// Dependencies: [5, 19, 3, 1260, 17894, 17895, 1265, 17896, 2]
+// Dependencies: [5, 19, 3, 1260, 17915, 17916, 1265, 17917, 2]
 // Exports: resetPhoenixRollout, setShouldLaunchPhoenix, storePhoenixRollout, useIsPhoenixInstalled, useIsPhoenixRolloutForced, useShouldLaunchPhoenix
 
-// Module 17893 (PhoenixLaunchState)
+// Module 17914 (PhoenixLaunchState)
 import LoggerDefault from "Logger" /* 3 */;
-import react_nativeDefault from "react-native" /* 17894 */;
-import LaunchClient2 from "LaunchClient" /* 17895 */;
+import react_nativeDefault from "react-native" /* 17915 */;
+import LaunchClient2 from "LaunchClient" /* 17916 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import module_1260 from "module_1260" /* 1260 */;
@@ -45,7 +45,7 @@ let obj = function _getPhoenixLaunchNativeState() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -183,7 +183,7 @@ obj = function _readPhoenixLaunchState() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c3;
@@ -225,7 +225,7 @@ obj = function _readPhoenixLaunchState() {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp13) {
         closure_2 = tmp13;
@@ -258,7 +258,7 @@ obj = function _storeLaunchClient() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -329,7 +329,7 @@ obj = function _storePhoenixRollout() {
       tmp28 = null;
     }
     let c2 = tmp28;
-    await "formatToPlainString";
+    await "format";
     if (null == closure_134_1(closure_134_2[4])) {
       return false;
     }
@@ -402,7 +402,7 @@ obj = function _resetPhoenixRollout() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -471,7 +471,7 @@ obj = function _setShouldLaunchPhoenix() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c4;
@@ -519,7 +519,7 @@ obj = function _setShouldLaunchPhoenix() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp16) {
         closure_3 = tmp16;

@@ -1,13 +1,13 @@
-// Module ID: 21059
-// Function ID: 21060
+// Module ID: 21091
+// Function ID: 21092
 // Name: ToggleSelfMute
-// Dependencies: [5087, 21055, 13418, 13417, 2]
+// Dependencies: [5091, 21087, 13435, 13434, 2]
 
-// Module 21059 (ToggleSelfMute)
-import VoiceActionUtils from "VoiceActionUtils" /* 13417 */;
-import useMuteStates from "useMuteStates" /* 13418 */;
-import HeadlessTaskUtilsDefault from "HeadlessTaskUtils" /* 21055 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
+// Module 21091 (ToggleSelfMute)
+import VoiceActionUtils from "VoiceActionUtils" /* 13434 */;
+import useMuteStates from "useMuteStates" /* 13435 */;
+import HeadlessTaskUtilsDefault from "HeadlessTaskUtils" /* 21087 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/headless_tasks/android/ToggleSelfMute.tsx");

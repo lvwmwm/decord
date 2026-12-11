@@ -1,32 +1,50 @@
-// Module ID: 16570
-// Function ID: 16571
+// Module ID: 16588
+// Function ID: 16589
 // Name: UserProfileEditableTileAvatarButton
-// Dependencies: [19, 8700, 21, 7661, 7688, 504, 16571, 16572, 2]
+// Dependencies: [19, 8711, 5154, 21, 504, 16586, 7666, 7693, 16589, 16590, 2]
 // Exports: default
 
-// Module 16570 (UserProfileEditableTileAvatarButton)
+// Module 16588 (UserProfileEditableTileAvatarButton)
 import Fragment from "Fragment" /* 21 */;
-import get_initialized from "get initialized" /* 504 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7661 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7688 */;
-import useOpenChangeAvatarActionSheetDefault from "useOpenChangeAvatarActionSheet" /* 16571 */;
-import EditableTileAvatarButtonDefault from "EditableTileAvatarButton" /* 16572 */;
 import react from "react" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8700 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8711 */;
+import GuildMemberStore from "GuildMemberStore" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/user_settings/profiles/native/profile_editor_v2/UserProfileEditableTileAvatarButton.tsx");
 
-export default function UserProfileEditableTileAvatarButton(user) {
-  let pendingChanges;
-  user = user.user;
-  const disabled = user.disabled;
-  const tmp = useAnalyticsLocationsDefault;
-  const analyticsLocations = tmp(AnalyticsLocationDefault.EDIT_AVATAR).analyticsLocations;
-  const items = [UserProfileSettingsStore];
-  const obj = get_initialized;
-  const avatarChange = obj.useStateFromStores(items, () => pendingChanges.getPendingChanges().pendingAvatar);
-  const onPress = useOpenChangeAvatarActionSheetDefault({ user, analyticsLocations, isTryItOut: false });
-  return jsx(EditableTileAvatarButtonDefault, { user, avatarChange, onPress, disabled });
+export default function UserProfileEditableTileAvatarButton(disabled) {
+  let currentProfileAvatarHash;
+  let guildId;
+  let pendingAvatar;
+  let user;
+  ({ user, guildId } = disabled);
+  disabled = disabled.disabled;
+  let tmp = guildId(7666);
+  const analyticsLocations = tmp(guildId(7693).EDIT_AVATAR).analyticsLocations;
+  let obj = user(504);
+  const items = [UserProfileSettingsStore, GuildMemberStore];
+  const items1 = [guildId, user];
+  const stateFromStoresObject = obj.useStateFromStoresObject(items, () => {
+    let avatar;
+    const obj = { pendingAvatar: UserProfileSettingsStore.getPendingChanges(guildId).pendingAvatar, currentProfileAvatarHash: avatar };
+    const tmp = guildId;
+    if (null != guildId) {
+      const member = GuildMemberStore.getMember(tmp, user.id);
+      let avatar1;
+      if (member != null) {
+        avatar1 = member.avatar;
+      }
+      avatar = avatar1;
+    } else {
+      avatar = user.avatar;
+    }
+    return obj;
+  }, items1);
+  ({ pendingAvatar, currentProfileAvatarHash } = stateFromStoresObject);
+  const obj2 = user(16586);
+  const accessibilityValue = obj2.getAvatarAccessibleValue(avatarChange, currentProfileAvatarHash);
+  const onPress = guildId(16589)({ user, guildId, analyticsLocations, isTryItOut: false });
+  return jsx(guildId(16590), { user, guildId, avatarChange, accessibilityValue, onPress, disabled });
 };

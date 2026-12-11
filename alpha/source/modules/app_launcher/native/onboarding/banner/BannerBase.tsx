@@ -1,18 +1,18 @@
-// Module ID: 13017
-// Function ID: 13018
+// Module ID: 13034
+// Function ID: 13035
 // Name: BannerBase
-// Dependencies: [32, 19, 17, 5239, 21, 575, 5238, 13003, 1659, 1500, 5235, 504, 5770, 5786, 6639, 13018, 5759, 2]
+// Dependencies: [32, 19, 17, 5243, 21, 575, 5242, 13020, 1659, 1500, 5239, 504, 5773, 5789, 6642, 13035, 5762, 2]
 // Exports: default
 
-// Module 13017 (BannerBase)
+// Module 13034 (BannerBase)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ApplicationsImage from "ApplicationsImage" /* 13003 */;
+import ApplicationsImage from "ApplicationsImage" /* 13020 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5239 */;
+import AccessibilityStore from "AccessibilityStore" /* 5243 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -127,12 +127,12 @@ export default function BannerBase(image) {
   items4[2] = animatedStyle;
   const obj6 = { start: { x: 0, y: 0 }, end: { x: 0, y: 1 }, colors: items, style: items5 };
   items5 = [tmp.bannerBackgroundGradient, { height: tmp3, width: diff }];
-  items6 = [closure_7(sharedValue(5786), obj6), , ];
+  items6 = [closure_7(sharedValue(5789), obj6), , ];
   let tmp17Result = null != image;
   if (tmp17Result) {
     const obj7 = { style: tmp.imageContainer, children: items7 };
     const obj8 = { style: tmp.trinketsLottie, source: require("AssetRegistry"), autoPlay: !stateFromStores };
-    const tmp7Result = sharedValue(6639);
+    const tmp7Result = sharedValue(6642);
     items7 = [closure_7(tmp7Result, obj8), image];
     tmp17Result = tmp17(View, obj7);
   }
@@ -142,7 +142,7 @@ export default function BannerBase(image) {
   const obj9 = { style: items8, children: closure_7(Text, { variant: "body-md/semibold", color: "text-overlay-light", style: items9, children: text }) };
   items9 = [tmp.bannerText, ];
   let bannerTextCentered = null == image;
-  Text = tmp4(5759).Text;
+  Text = tmp4(5762).Text;
   const tmp22 = View;
   if (bannerTextCentered) {
     bannerTextCentered = tmp.bannerTextCentered;

@@ -1,11 +1,11 @@
-// Module ID: 6967
-// Function ID: 6968
+// Module ID: 6972
+// Function ID: 6973
 // Name: ErrorText
-// Dependencies: [19, 21, 5402, 5245, 5758, 6968, 5759, 2]
+// Dependencies: [19, 21, 5406, 5249, 5761, 6973, 5762, 2]
 // Exports: ErrorText
 
-// Module 6967 (ErrorText)
-import shared from "shared" /* 5245 */;
+// Module 6972 (ErrorText)
+import shared from "shared" /* 5249 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -20,7 +20,7 @@ export function ErrorText(children) {
   children = children.children;
   let nodeText;
   const style = children.style;
-  const obj = nodeText(5402);
+  const obj = nodeText(5406);
   nodeText = obj.getNodeText(children);
   const items = [nodeText];
   const effect = react.useEffect(() => {
@@ -31,7 +31,7 @@ export function ErrorText(children) {
     }
   }, items);
   const obj2 = { direction: "horizontal", spacing: 4, align: "flex-start", style, children: items1 };
-  const Stack = nodeText(5758).Stack;
-  items1 = [closure_3(nodeText(6968).CircleErrorIcon, { size: "xs", color: "text-feedback-critical" }), closure_3(nodeText(5759).Text, { variant: "body-xs/medium", color: "text-feedback-critical", children })];
+  const Stack = nodeText(5761).Stack;
+  items1 = [closure_3(nodeText(6973).CircleErrorIcon, { size: "xs", color: "text-feedback-critical" }), closure_3(nodeText(5762).Text, { variant: "body-xs/medium", color: "text-feedback-critical", children })];
   return closure_4(Stack, obj2);
 }

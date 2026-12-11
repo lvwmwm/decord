@@ -1,38 +1,38 @@
-// Module ID: 18264
-// Function ID: 18265
+// Module ID: 18285
+// Function ID: 18286
 // Name: MessageRequestsButton
-// Dependencies: [19, 17, 5428, 5429, 21, 5238, 504, 18265, 5773, 1113, 8095, 14685, 10763, 2]
+// Dependencies: [19, 17, 5432, 5433, 21, 5242, 504, 18286, 5776, 1113, 8100, 14702, 10772, 2]
 // Exports: default
 
-// Module 18264 (MessageRequestsButton)
+// Module 18285 (MessageRequestsButton)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import intl4 from "intl" /* 1113 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10763 */;
-import IconActionButton from "IconActionButton" /* 14685 */;
-import _mod18265 from "module_18265" /* 18265 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10772 */;
+import IconActionButton from "IconActionButton" /* 14702 */;
+import _mod18286 from "module_18286" /* 18286 */;
 import react from "react" /* 19 */;
-import MessageRequestStore from "MessageRequestStore" /* 5428 */;
-import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5429 */;
+import MessageRequestStore from "MessageRequestStore" /* 5432 */;
+import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5433 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const IconActionButtonDefault = IconActionButton;
 
 let metroImportAll;
 let metroImportDefault;
-const f115726 = () => messageRequestsCount.getMessageRequestsCount();
-const f115727 = () => spamChannelsCount.getSpamChannelsCount();
+const f115884 = () => messageRequestsCount.getMessageRequestsCount();
+const f115885 = () => spamChannelsCount.getSpamChannelsCount();
 function MessageRequestAnimation(color) {
   color = color.color;
   const ref = react.useRef(null);
   const items = [MessageRequestStore];
   const obj = get_initialized;
-  const stateFromStores = obj.useStateFromStores(items, f115726);
+  const stateFromStores = obj.useStateFromStores(items, f115884);
   const items1 = [SpamMessageRequestStore];
   const obj2 = get_initialized;
-  const stateFromStores1 = obj2.useStateFromStores(items1, f115727);
+  const stateFromStores1 = obj2.useStateFromStores(items1, f115885);
   const items2 = [stateFromStores];
   const effect = react.useEffect(() => {
     if (stateFromStores > 0) {
@@ -44,7 +44,7 @@ function MessageRequestAnimation(color) {
       }
     }
   }, items2);
-  return metroImportDefault(_mod18265.MessageRequestLottie, { ref, color, size: "sm", autoPlay: true });
+  return metroImportDefault(_mod18286.MessageRequestLottie, { ref, color, size: "sm", autoPlay: true });
 }
 const View = react_native.View;
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
@@ -67,11 +67,11 @@ export default function MessageRequestsButton(alternateVariant) {
   const items = [MessageRequestStore];
   const tmp2 = closure_9();
   const obj = get_initialized;
-  const str = obj.useStateFromStores(items, f115726);
+  const str = obj.useStateFromStores(items, f115884);
   const items1 = [SpamMessageRequestStore];
   const obj2 = get_initialized;
   if (0 === str) {
-    if (0 === obj2.useStateFromStores(items1, f115727)) {
+    if (0 === obj2.useStateFromStores(items1, f115885)) {
       return null;
     }
   }
@@ -87,7 +87,7 @@ export default function MessageRequestsButton(alternateVariant) {
     const tmp15 = View;
     if (null != str1) {
       const obj4 = { icon: metroImportDefault(MessageRequestAnimation, {}), variant: "secondary", text: str1, size: "sm", accessibilityLabel: intl3.string(intl4.t.e7GWjQ) };
-      const Button = tmp3(5773).Button;
+      const Button = tmp3(5776).Button;
       intl3 = tmp3(1113).intl;
       const merged1 = Object.assign(merged);
       tmp21 = metroImportDefault(Button, obj4);
@@ -95,7 +95,7 @@ export default function MessageRequestsButton(alternateVariant) {
     } else {
       tmp16 = metroImportDefault;
       const obj5 = { variant: "secondary", size: "sm", icon: metroImportDefault(MessageRequestAnimation, {}), accessibilityLabel: intl2.string(intl4.t.e7GWjQ) };
-      const IconButton = tmp3(8095).IconButton;
+      const IconButton = tmp3(8100).IconButton;
       intl2 = tmp3(1113).intl;
       const merged2 = Object.assign(merged);
       tmp21 = metroImportDefault(IconButton, obj5);

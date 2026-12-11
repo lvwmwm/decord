@@ -1,10 +1,10 @@
-// Module ID: 11113
-// Function ID: 11114
+// Module ID: 11124
+// Function ID: 11125
 // Name: useShowNitroUpsellCallback
 // Dependencies: [19, 1659, 2]
 // Exports: default
 
-// Module 11113 (useShowNitroUpsellCallback)
+// Module 11124 (useShowNitroUpsellCallback)
 import _mod1659 from "module_1659" /* 1659 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

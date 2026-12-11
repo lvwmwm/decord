@@ -1,12 +1,12 @@
-// Module ID: 8518
-// Function ID: 8519
+// Module ID: 8523
+// Function ID: 8524
 // Name: useGuildPowerupsBoostLevelProgress
-// Dependencies: [5109, 1071, 8510, 504, 2]
+// Dependencies: [5113, 1071, 8515, 504, 2]
 // Exports: default, getGuildPowerupBoostLevelProgress
 
-// Module 8518 (useGuildPowerupsBoostLevelProgress)
-import useGuildPowerupsBoostCount from "useGuildPowerupsBoostCount" /* 8510 */;
-import GuildStore from "GuildStore" /* 5109 */;
+// Module 8523 (useGuildPowerupsBoostLevelProgress)
+import useGuildPowerupsBoostCount from "useGuildPowerupsBoostCount" /* 8515 */;
+import GuildStore from "GuildStore" /* 5113 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

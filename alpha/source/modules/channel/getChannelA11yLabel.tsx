@@ -1,16 +1,16 @@
-// Module ID: 9246
-// Function ID: 9247
+// Module ID: 9257
+// Function ID: 9258
 // Name: getChannelA11yLabel
-// Dependencies: [5180, 1389, 1071, 1113, 5855, 6781, 5293, 8689, 2]
+// Dependencies: [5184, 1389, 1071, 1113, 5858, 6786, 5297, 8700, 2]
 // Exports: default, getChannelA11yHint, getStatusLabel
 
-// Module 9246 (getChannelA11yLabel)
+// Module 9257 (getChannelA11yLabel)
 import intl20 from "intl" /* 1113 */;
-import UserUtils from "UserUtils" /* 5293 */;
-import useChannelName from "useChannelName" /* 5855 */;
-import isRoleRequiredDefault from "isRoleRequired" /* 6781 */;
-import utils from "utils" /* 8689 */;
-import RelationshipStore from "RelationshipStore" /* 5180 */;
+import UserUtils from "UserUtils" /* 5297 */;
+import useChannelName from "useChannelName" /* 5858 */;
+import isRoleRequiredDefault from "isRoleRequired" /* 6786 */;
+import utils from "utils" /* 8700 */;
+import RelationshipStore from "RelationshipStore" /* 5184 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -386,17 +386,20 @@ export default function getChannelA11yLabel(unread) {
 };
 export function getStatusLabel(status) {
   if (metroRequire.ONLINE === status) {
-    const obj4 = UserUtils;
-    return obj4.humanizeStatus(metroRequire.ONLINE);
+    const obj5 = UserUtils;
+    return obj5.humanizeStatus(metroRequire.ONLINE);
   } else if (metroRequire.IDLE === status) {
-    const obj3 = UserUtils;
-    return obj3.humanizeStatus(metroRequire.IDLE);
+    const obj4 = UserUtils;
+    return obj4.humanizeStatus(metroRequire.IDLE);
   } else if (metroRequire.DND === status) {
-    const obj2 = UserUtils;
-    return obj2.humanizeStatus(metroRequire.DND);
+    const obj3 = UserUtils;
+    return obj3.humanizeStatus(metroRequire.DND);
   } else if (metroRequire.INVISIBLE === status) {
+    const obj2 = UserUtils;
+    return obj2.humanizeStatus(metroRequire.INVISIBLE);
+  } else if (metroRequire.OFFLINE === status) {
     const obj = UserUtils;
-    return obj.humanizeStatus(metroRequire.INVISIBLE);
+    return obj.humanizeStatus(metroRequire.OFFLINE);
   } else {
     return "";
   }
@@ -421,24 +424,28 @@ export function getChannelA11yHint(userStatus) {
     if (channel.type === hasOwnProperty.DM) {
       if (null != userStatus) {
         let str;
-        const push3 = items.push;
         if (metroRequire.ONLINE === userStatus) {
-          const obj3 = UserUtils;
-          str = obj3.humanizeStatus(tmp17.ONLINE);
+          const obj4 = UserUtils;
+          str = obj4.humanizeStatus(tmp19.ONLINE);
         } else if (metroRequire.IDLE === userStatus) {
-          const obj2 = UserUtils;
-          str = obj2.humanizeStatus(tmp17.IDLE);
+          const obj3 = UserUtils;
+          str = obj3.humanizeStatus(tmp19.IDLE);
         } else if (metroRequire.DND === userStatus) {
+          const obj2 = UserUtils;
+          str = obj2.humanizeStatus(tmp19.DND);
+        } else if (metroRequire.INVISIBLE === userStatus) {
           const obj = UserUtils;
-          str = obj.humanizeStatus(tmp17.DND);
+          str = obj.humanizeStatus(tmp19.INVISIBLE);
         } else {
           str = "";
-          if (metroRequire.INVISIBLE === userStatus) {
-            const obj4 = UserUtils;
-            str = obj4.humanizeStatus(tmp17.INVISIBLE);
+          if (metroRequire.OFFLINE === userStatus) {
+            const obj5 = UserUtils;
+            str = obj5.humanizeStatus(tmp19.OFFLINE);
           }
         }
-        push3(str);
+        if ("" !== str) {
+          items.push(str);
+        }
       }
     }
     let joined;

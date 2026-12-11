@@ -1,27 +1,27 @@
-// Module ID: 8071
-// Function ID: 8072
+// Module ID: 8076
+// Function ID: 8077
 // Name: AgeVerificationExpressiveV2Modal
-// Dependencies: [5, 32, 19, 17, 5894, 1071, 21, 1402, 8072, 8074, 8076, 1381, 8078, 8080, 7333, 5238, 575, 8082, 8083, 8067, 8084, 5895, 8054, 8055, 5885, 8087, 8037, 8039, 5758, 8088, 5759, 8029, 2195, 8092, 8096, 1113, 3601, 6942, 6851, 8097, 8212, 7714, 5806, 6879, 8214, 8215, 1271, 7363, 2]
+// Dependencies: [5, 32, 19, 17, 5897, 1071, 21, 1402, 8077, 8079, 8081, 1381, 8083, 8085, 7338, 5242, 575, 8087, 8088, 8072, 8089, 5898, 8059, 8060, 5888, 8092, 8042, 8044, 5761, 8093, 5762, 8034, 2195, 8097, 8101, 1113, 3603, 6947, 6856, 8102, 8217, 7719, 5809, 6884, 8219, 8220, 1271, 7368, 2]
 // Exports: default
 
-// Module 8071 (AgeVerificationExpressiveV2Modal)
+// Module 8076 (AgeVerificationExpressiveV2Modal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import user from "user" /* 1402 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5885 */;
-import AgeVerificationConstants from "AgeVerificationConstants" /* 5894 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5895 */;
-import NavigatorHeader from "NavigatorHeader" /* 6879 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8029 */;
-import AgeVerificationCustomTab from "AgeVerificationCustomTab" /* 8054 */;
-import AgeVerificationAuthSession from "AgeVerificationAuthSession" /* 8055 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5888 */;
+import AgeVerificationConstants from "AgeVerificationConstants" /* 5897 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5898 */;
+import NavigatorHeader from "NavigatorHeader" /* 6884 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8034 */;
+import AgeVerificationCustomTab from "AgeVerificationCustomTab" /* 8059 */;
+import AgeVerificationAuthSession from "AgeVerificationAuthSession" /* 8060 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let c3, closure_4;
@@ -109,7 +109,7 @@ function MethodsScreen(onClose) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c5;
@@ -174,7 +174,7 @@ function MethodsScreen(onClose) {
           closure_1_10(null);
         }
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp37) {
         closure_4 = tmp37;
         if (0 === c5) {

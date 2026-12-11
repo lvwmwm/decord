@@ -1,20 +1,20 @@
-// Module ID: 19807
-// Function ID: 19808
+// Module ID: 19838
+// Function ID: 19839
 // Name: RestrictedBlockedMessageGroup
-// Dependencies: [32, 19, 17, 21, 5238, 19805, 575, 6860, 5759, 1113, 2]
+// Dependencies: [32, 19, 17, 21, 5242, 19836, 575, 6865, 5762, 1113, 2]
 // Exports: default
 
-// Module 19807 (RestrictedBlockedMessageGroup)
+// Module 19838 (RestrictedBlockedMessageGroup)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import Pressables from "Pressables" /* 6860 */;
-import RestrictedMessagePreviewLayout from "RestrictedMessagePreviewLayout" /* 19805 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import Pressables from "Pressables" /* 6865 */;
+import RestrictedMessagePreviewLayout from "RestrictedMessagePreviewLayout" /* 19836 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,21 +1,21 @@
-// Module ID: 17148
-// Function ID: 17149
+// Module ID: 17169
+// Function ID: 17170
 // Name: OrbsArcadeRewardPreview
-// Dependencies: [19, 17, 21, 5238, 8823, 575, 2112, 5955, 8824, 17135, 9527, 2]
+// Dependencies: [19, 17, 21, 5242, 8834, 575, 2112, 5958, 8835, 17156, 9538, 2]
 // Exports: default
 
-// Module 17148 (OrbsArcadeRewardPreview)
+// Module 17169 (OrbsArcadeRewardPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesAssetUtils from "CollectiblesAssetUtils" /* 2112 */;
-import FastImageDefault from "FastImage" /* 5955 */;
-import AvatarDecorationSampleV2 from "AvatarDecorationSampleV2" /* 8823 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8824 */;
-import NitroCoinSpotIllustration from "NitroCoinSpotIllustration" /* 9527 */;
-import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17135 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import AvatarDecorationSampleV2 from "AvatarDecorationSampleV2" /* 8834 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8835 */;
+import NitroCoinSpotIllustration from "NitroCoinSpotIllustration" /* 9538 */;
+import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17156 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;

@@ -1,11 +1,11 @@
-// Module ID: 18495
-// Function ID: 18496
+// Module ID: 18516
+// Function ID: 18517
 // Name: useChannelListFlatData
-// Dependencies: [19, 7437, 2]
+// Dependencies: [19, 7442, 2]
 // Exports: default
 
-// Module 18495 (useChannelListFlatData)
-import FastList from "FastList" /* 7437 */;
+// Module 18516 (useChannelListFlatData)
+import FastList from "FastList" /* 7442 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -102,7 +102,7 @@ export default function useChannelListFlatData(getItemSize) {
           let tmp39 = getSectionFooterSize(num);
           sum1 = tmp15;
           if (tmp39 > 0) {
-            let SECTION_FOOTER = tmp36(7437).FastListItemTypes.SECTION_FOOTER;
+            let SECTION_FOOTER = tmp36(7442).FastListItemTypes.SECTION_FOOTER;
             let _HermesInternal6 = HermesInternal;
             let str16 = "";
             let str17 = ":";

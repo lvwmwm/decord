@@ -1,19 +1,19 @@
-// Module ID: 11896
-// Function ID: 11897
+// Module ID: 11909
+// Function ID: 11910
 // Name: conjureProjectLinkCard
-// Dependencies: [109, 2171, 5087, 1389, 5421, 11895, 9713, 6543, 11897, 2]
+// Dependencies: [109, 2171, 5091, 1389, 5425, 11908, 9724, 6546, 11910, 2]
 // Exports: conjureProjectLinkCardKey
 
-// Module 11896 (conjureProjectLinkCard)
-import ConjureProjectStore2 from "ConjureProjectStore" /* 5421 */;
-import useMessageAuthor from "useMessageAuthor" /* 6543 */;
-import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9713 */;
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 11897 */;
+// Module 11909 (conjureProjectLinkCard)
+import ConjureProjectStore2 from "ConjureProjectStore" /* 5425 */;
+import useMessageAuthor from "useMessageAuthor" /* 6546 */;
+import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9724 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 11910 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 11895 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 11908 */;
 import size from "module_2" /* 2 */;
 
 const ConjureProjectStore = ConjureProjectStore2;

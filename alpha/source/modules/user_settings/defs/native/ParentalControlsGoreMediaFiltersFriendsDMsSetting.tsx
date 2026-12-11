@@ -1,19 +1,19 @@
-// Module ID: 18114
-// Function ID: 18115
+// Module ID: 18135
+// Function ID: 18136
 // Name: ParentalControlsGoreMediaFiltersFriendsDMsSetting
-// Dependencies: [8336, 8475, 16836, 8656, 16840, 16846, 1113, 1197, 11856, 2]
+// Dependencies: [8341, 8480, 16855, 8667, 16859, 16865, 1113, 1197, 11869, 2]
 
-// Module 18114 (ParentalControlsGoreMediaFiltersFriendsDMsSetting)
+// Module 18135 (ParentalControlsGoreMediaFiltersFriendsDMsSetting)
 import intl3 from "intl" /* 1113 */;
-import SettingsConstants from "SettingsConstants" /* 8475 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16836 */;
-import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 16840 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8336 */;
-import SettingBuilders from "SettingBuilders" /* 11856 */;
+import SettingsConstants from "SettingsConstants" /* 8480 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16855 */;
+import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 16859 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8341 */;
+import SettingBuilders from "SettingBuilders" /* 11869 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const ExplicitMediaRedactionUtils = tmp(8656);
+const ExplicitMediaRedactionUtils = tmp(8667);
 const MobileUserSettings = SettingsConstants.MobileUserSettings;
 let obj = {
   useTitle: function getTitle() {
@@ -41,7 +41,7 @@ let obj = {
     let items;
     const selectedTeenId = FamilyCenterStore.getSelectedTeenId();
     if (null != selectedTeenId) {
-      let obj = selectedTeenId(16840);
+      let obj = selectedTeenId(16859);
       const goreContentFriendDm = obj.getGoreContentSettingOrDefault(selectedTeenId).goreContentFriendDm;
       let obj2 = {
         title: intl.string(selectedTeenId(1113).t["16/3Bi"]),
@@ -54,8 +54,8 @@ let obj = {
         currentValue: goreContentFriendDm,
         excluded: items
       };
-      const handleSensitiveMediaFilterPress = selectedTeenId(16846).handleSensitiveMediaFilterPress;
-      selectedTeenId(16846);
+      const handleSensitiveMediaFilterPress = selectedTeenId(16865).handleSensitiveMediaFilterPress;
+      selectedTeenId(16865);
       intl = selectedTeenId(1113).intl;
       intl2 = selectedTeenId(1113).intl;
       items = [selectedTeenId(1197).ExplicitContentRedaction.SHOW];

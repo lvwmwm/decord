@@ -1,11 +1,11 @@
-// Module ID: 9747
-// Function ID: 9748
+// Module ID: 9758
+// Function ID: 9759
 // Name: ExtendedMemoryLru
-// Dependencies: [32, 9748, 9749, 2]
+// Dependencies: [32, 9759, 9760, 2]
 
-// Module 9747 (ExtendedMemoryLru)
-import Lru from "Lru" /* 9748 */;
-import IterableAll from "Iterable" /* 9749 */;
+// Module 9758 (ExtendedMemoryLru)
+import Lru from "Lru" /* 9759 */;
+import IterableAll from "Iterable" /* 9760 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

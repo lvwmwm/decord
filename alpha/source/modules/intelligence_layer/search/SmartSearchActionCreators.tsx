@@ -1,18 +1,18 @@
-// Module ID: 13334
-// Function ID: 13335
+// Module ID: 13351
+// Function ID: 13352
 // Name: SmartSearchActionCreators
-// Dependencies: [5, 5180, 13294, 13291, 13292, 1071, 13293, 13315, 13335, 13295, 13318, 572, 1287, 6167, 2]
+// Dependencies: [5, 5184, 13311, 13308, 13309, 1071, 13310, 13332, 13352, 13312, 13335, 572, 1287, 6170, 2]
 // Exports: fetchAnswer, setResultFeedback
 
-// Module 13334 (SmartSearchActionCreators)
+// Module 13351 (SmartSearchActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import SmartSearchConstants from "SmartSearchConstants" /* 13292 */;
-import SmartSearchResultsStoreDefault from "SmartSearchResultsStore" /* 13294 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13318 */;
+import SmartSearchConstants from "SmartSearchConstants" /* 13309 */;
+import SmartSearchResultsStoreDefault from "SmartSearchResultsStore" /* 13311 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 13335 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import RelationshipStore from "RelationshipStore" /* 5180 */;
-import SuggestedSearchStore from "SuggestedSearchStore" /* 13291 */;
+import RelationshipStore from "RelationshipStore" /* 5184 */;
+import SuggestedSearchStore from "SuggestedSearchStore" /* 13308 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6;
@@ -64,7 +64,7 @@ let obj = function _fetchAnswer() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c4;
@@ -115,7 +115,7 @@ let obj = function _fetchAnswer() {
             status3 = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else {
           if (1 === tmp4) {
@@ -212,7 +212,7 @@ let obj = function _fetchAnswer() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp96) {
         smartSearchQuery = tmp96;

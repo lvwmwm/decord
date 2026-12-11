@@ -1,18 +1,18 @@
-// Module ID: 16474
-// Function ID: 16475
+// Module ID: 16492
+// Function ID: 16493
 // Name: SoundboardManager
-// Dependencies: [5, 2137, 5141, 5446, 3, 16475, 11835, 16476, 16477, 10919, 2]
+// Dependencies: [5, 2137, 5145, 5450, 3, 16493, 11848, 16494, 16495, 10930, 2]
 
-// Module 16474 (SoundboardManager)
+// Module 16492 (SoundboardManager)
 import LoggerDefault from "Logger" /* 3 */;
-import SoundUtils from "SoundUtils" /* 10919 */;
-import SoundboardActionCreators from "SoundboardActionCreators" /* 11835 */;
-import getVolumeForSoundDefault from "getVolumeForSound" /* 16476 */;
+import SoundUtils from "SoundUtils" /* 10930 */;
+import SoundboardActionCreators from "SoundboardActionCreators" /* 11848 */;
+import getVolumeForSoundDefault from "getVolumeForSound" /* 16494 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
-import SoundboardStore from "SoundboardStore" /* 5446 */;
-import BaseSoundboardManager from "BaseSoundboardManager" /* 16475 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import SoundboardStore from "SoundboardStore" /* 5450 */;
+import BaseSoundboardManager from "BaseSoundboardManager" /* 16493 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, closure_3;
@@ -58,7 +58,7 @@ class SoundboardManager extends BaseSoundboardManager {
             if (null != value) {
               value.stop();
             }
-            const tmp14 = tmp6(16477)(soundId);
+            const tmp14 = tmp6(16495)(soundId);
             const obj2 = SoundUtils;
             const sound = obj2.createSound(tmp14, "soundboard_sound", tmp8);
             sound.volume = tmp8;
@@ -87,7 +87,7 @@ class SoundboardManager extends BaseSoundboardManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c4;
@@ -114,7 +114,7 @@ class SoundboardManager extends BaseSoundboardManager {
               closure_4 = undefined;
               c5 = 1;
               c6 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else if (1 === c5) {
             if (arg0 === 1) {
@@ -158,7 +158,7 @@ class SoundboardManager extends BaseSoundboardManager {
               const result = obj3.reportSoundFinishedPlaying(c2, c3);
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp31) {
           closure_3 = tmp31;

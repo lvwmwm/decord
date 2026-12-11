@@ -1,117 +1,36 @@
-// Module ID: 10824
-// Function ID: 10825
+// Module ID: 10833
+// Function ID: 10834
 // Name: useConjureCopyWidgetSetup
-// Dependencies: [5, 19, 7842, 502, 5421, 7865, 5422, 7852, 7846, 504, 5357, 2]
+// Dependencies: [5, 19, 502, 5425, 7870, 5426, 572, 504, 5361, 10834, 2]
 // Exports: default, hasProfileWidget
 
-// Module 10824 (useConjureCopyWidgetSetup)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5422 */;
+// Module 10833 (useConjureCopyWidgetSetup)
+import DispatcherDefault from "Dispatcher" /* 572 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5426 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import react_mod from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7842 */;
+import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5421 */;
-import ConjureRemixStore from "ConjureRemixStore" /* 7865 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
+import ConjureRemixStore from "ConjureRemixStore" /* 7870 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, c3, c5, c6, dependencyMap, id;
+let _require, c3, c4, closure_0, dependencyMap;
 
-let obj = function _isOnOwnProfile() {
-  obj = _asyncToGenerator(async (arg0, value) => {
-    let closure_0;
-    let obj3;
-    if (c6 === 2) {
-      c6 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp3 === 3) {
-      if (arg0 === 1) {
-        throw value;
-      } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
-      } else {
-        return { value: "JSON", done: null };
-      }
-    } else {
-      let c4;
-      try {
-        c6 = 2;
-        if (0 === c5) {
-          if (arg0 === 1) {
-            c6 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c6 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
-          } else {
-            let closure_3 = tmp;
-            let closure_2 = tmp4;
-            id = undefined;
-            id = id.getId();
-            c4 = 1;
-            c5 = 2;
-            c6 = 1;
-            const obj5 = { value: obj3.fetchProfile(id), done: false };
-            obj3 = require("UserActionCreators");
-            return obj5;
-          }
-        } else if (1 === c5) {
-          c4 = 0;
-          c6 = 3;
-          return { value: false, done: true };
-        } else if (arg0 === 1) {
-          c6 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c4 = 0;
-          c6 = 3;
-          const obj6 = { value, done: true };
-          return obj6;
-        } else {
-          c4 = 0;
-          const userProfile = closure_131_4.getUserProfile(id);
-          let widgets;
-          if (userProfile != null) {
-            widgets = userProfile.widgets;
-          }
-          let closure_1 = widgets;
-          if (widgets == null) {
-            closure_1 = [];
-          }
-          c6 = 3;
-          obj = {
-            value: closure_1.some((item) => {
-                    obj = closure_0(closure_1[8]);
-                    return obj.isApplicationWidgetWithId(item, closure_1_0);
-                  }),
-            done: true
-          };
-          return obj;
-        }
-      } catch (tmp18) {
-        if (0 === c4) {
-          c6 = 3;
-          throw tmp18;
-        } else {
-          c5 = 1;
-        }
-      }
-    }
-  });
-  return obj(...arguments);
-};
-let react = react_mod;
+function setConjureCopyWidgetOffered(applicationId, offered) {
+  const obj = DispatcherDefault;
+  const obj2 = { type: "CONJURE_COPY_WIDGET_OFFER_SET", applicationId, offered };
+  obj.dispatch(obj2);
+}
 const result = size.fileFinishedImporting("modules/conjure/remix/useConjureCopyWidgetSetup.tsx");
 
 export default function useConjureCopyWidgetSetup(arg0, arg1, arg2, arg3) {
-  let closure_3;
+  let closure_2;
   _require = arg0;
-  dependencyMap = arg1;
-  let closure_2 = arg2;
-  react = arg3;
-  obj = require("get initialized");
+  let closure_1 = arg1;
+  dependencyMap = arg2;
+  let closure_3 = arg3;
+  let obj = require("get initialized");
   const items = [ConjureRemixStore];
   const items1 = [arg0];
   const stateFromStores = obj.useStateFromStores(items, () => null != ConjureRemixStore.getFailure(closure_0), items1);
@@ -141,23 +60,21 @@ export default function useConjureCopyWidgetSetup(arg0, arg1, arg2, arg3) {
     return tmp4;
   }, items3);
   const items4 = [arg1, stateFromStores, arg2];
-  const effect = react.useEffect(() => {
+  const effect = stateFromStores.useEffect(() => {
     const tmp = closure_1 && stateFromStores;
     if (tmp) {
       closure_2();
     }
   }, items4);
   const items5 = [arg1, stateFromStores1, arg2, arg3];
-  const effect1 = react.useEffect(() => {
+  const effect1 = stateFromStores.useEffect(() => {
     function finish(arg0) {
       return obj(...arguments);
     }
-    obj = function _finish() {
+    let obj = function _finish() {
       obj = _asyncToGenerator(async (arg0, value) => {
+        let obj5;
         let v1;
-        function isOnOwnProfile() {
-          return closure_1_8(...arguments);
-        }
         closure_0 = arg0;
         if (c4 === 2) {
           c4 = 3;
@@ -169,10 +86,11 @@ export default function useConjureCopyWidgetSetup(arg0, arg1, arg2, arg3) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
+            let id;
             c4 = 2;
             if (0 === c3) {
               if (arg0 === 1) {
@@ -183,11 +101,13 @@ export default function useConjureCopyWidgetSetup(arg0, arg1, arg2, arg3) {
                 const obj3 = { value, done: true };
                 return obj3;
               } else {
-                closure_1 = tmp;
-                closure_0 = undefined;
+                id = stateFromStores1.getId();
+                const ignoreErrors = _true(closure_2_2[8]).ignoreErrors;
+                const tmp27 = _true(closure_2_2[8]);
                 c3 = 1;
                 c4 = 1;
-                const obj4 = { value: isOnOwnProfile(closure_0), done: false };
+                const obj4 = { value: ignoreErrors(obj5.fetchWidgetConfigs(closure_0, { force: true })), done: false };
+                obj5 = _true(closure_2_2[9]);
                 return obj4;
               }
             } else if (arg0 === 1) {
@@ -198,21 +118,18 @@ export default function useConjureCopyWidgetSetup(arg0, arg1, arg2, arg3) {
               obj = { value, done: true };
               return obj;
             } else {
-              closure_0 = value;
-              const tmp7 = closure_130_0;
-              if (!tmp7) {
+              const tmp6 = closure_130_0 || stateFromStores1.getId() !== id;
+              if (!tmp6) {
+                closure_2_8(closure_0, true);
                 tmp4();
-                const tmp10 = closure_0;
-                if (tmp10) {
-                  c3();
-                }
+                c3();
               }
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
-          } catch (tmp15) {
+          } catch (tmp19) {
             c4 = 3;
-            throw tmp15;
+            throw tmp19;
           }
         }
       });
@@ -223,11 +140,11 @@ export default function useConjureCopyWidgetSetup(arg0, arg1, arg2, arg3) {
       const tmp3 = null;
       if (null != stateFromStores1) {
         let c0 = false;
-        const tmp4 = closure_0;
-        obj = closure_0(closure_1[10]);
+        const tmp4 = _true;
+        obj = _true(closure_2[8]);
         obj.ignoreErrors(finish(tmp2));
         return () => {
-          c0 = true;
+          let c0 = true;
         };
       }
     }
@@ -246,3 +163,4 @@ export function hasProfileWidget(project) {
   }
   return flag;
 }
+export { setConjureCopyWidgetOffered };

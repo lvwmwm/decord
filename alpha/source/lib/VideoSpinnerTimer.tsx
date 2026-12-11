@@ -1,19 +1,21 @@
-// Module ID: 14255
-// Function ID: 14256
+// Module ID: 14272
+// Function ID: 14273
 // Name: VideoSpinnerTimer
-// Dependencies: [502, 5087, 5584, 5447, 5443, 1071, 3, 5453, 1258, 2]
+// Dependencies: [502, 5091, 5588, 5451, 5447, 1071, 3, 5457, 1258, 2]
 
-// Module 14255 (VideoSpinnerTimer)
+// Module 14272 (VideoSpinnerTimer)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import TimeUtils from "TimeUtils" /* 5453 */;
+import TimeUtils from "TimeUtils" /* 5457 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import NetworkStore from "NetworkStore" /* 5584 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5447 */;
-import VoiceStateStore from "VoiceStateStore" /* 5443 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import NetworkStore from "NetworkStore" /* 5588 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
+import VoiceStateStore from "VoiceStateStore" /* 5447 */;
 import size from "module_2" /* 2 */;
+
+let logger;
 
 const AnalyticEvents = Constants.AnalyticEvents;
 const map = new Map();
@@ -45,7 +47,7 @@ class VideoSpinnerTimer {
       const diff = obj.now() - self.spinnerVisibleStart;
       self.spinnerVisibleStart = null;
       if (diff < 0) {
-        const logger = self.logger;
+        logger = self.logger;
         const _HermesInternal = HermesInternal;
         logger.warn("spinner duration is negative: " + diff + " ms\n        [" + videoSpinnerContext + ", count for stream: " + sum + "]");
       } else {

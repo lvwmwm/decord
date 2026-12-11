@@ -1,18 +1,18 @@
-// Module ID: 6656
-// Function ID: 6657
+// Module ID: 6659
+// Function ID: 6660
 // Name: MemberVerificationActionCreators
-// Dependencies: [5, 5143, 5150, 5857, 1389, 1071, 1287, 5858, 572, 6657, 6661, 5273, 6662, 5666, 1113, 5912, 1258, 2]
+// Dependencies: [5, 5147, 5154, 5860, 1389, 1071, 1287, 5861, 572, 6660, 6664, 5277, 6665, 5669, 1113, 5915, 6682, 4989, 1258, 2]
 // Exports: showCoachmark
 
-// Module 6656 (MemberVerificationActionCreators)
+// Module 6659 (MemberVerificationActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import InviteCodeUtils from "InviteCodeUtils" /* 5858 */;
+import InviteCodeUtils from "InviteCodeUtils" /* 5861 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ImpersonateStore from "ImpersonateStore" /* 5143 */;
-import GuildMemberStore from "GuildMemberStore" /* 5150 */;
-import InviteStore from "InviteStore" /* 5857 */;
+import ImpersonateStore from "ImpersonateStore" /* 5147 */;
+import GuildMemberStore from "GuildMemberStore" /* 5154 */;
+import InviteStore from "InviteStore" /* 5860 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -63,7 +63,7 @@ let obj = function _fetchVerificationForm() {
       const obj7 = { type: "MEMBER_VERIFICATION_FORM_FETCH_FAIL", guildId };
       const obj5 = closure_132_1(closure_132_2[8]);
       obj5.dispatch(obj7);
-      closure_1 = await "JSON";
+      closure_1 = await "IconComponent";
       if (null == closure_1.body) {
         throw closure_1;
       }
@@ -101,7 +101,7 @@ obj = function _updateVerificationForm() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -141,7 +141,7 @@ obj = function _updateVerificationForm() {
             const obj5 = closure_133_1(closure_133_2[8]);
             obj5.dispatch(obj7);
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp5) {
           c7 = 3;
@@ -169,7 +169,7 @@ obj = function _updateVerificationFormDescription() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -209,7 +209,7 @@ obj = function _updateVerificationFormDescription() {
             const obj5 = closure_131_1(closure_131_2[8]);
             obj5.dispatch(obj7);
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp5) {
           c5 = 3;
@@ -237,7 +237,7 @@ obj = function _enableVerificationForm() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -268,7 +268,7 @@ obj = function _enableVerificationForm() {
             return { value, done: true };
           } else {
             c2 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp4) {
           c2 = 3;
@@ -287,11 +287,11 @@ obj = function _submitVerificationForm() {
     let c9 = 0;
     let c7 = 0;
     const iter = (async function(arg0, value) {
+      let intl;
       let intl2;
       let intl3;
       let intl4;
       let intl5;
-      let intl6;
       let obj7;
       let obj9;
       if (c9 === 2) {
@@ -304,7 +304,7 @@ obj = function _submitVerificationForm() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -328,7 +328,7 @@ obj = function _submitVerificationForm() {
               body = undefined;
               c8 = 1;
               c9 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else if (1 === c8) {
             if (arg0 === 1) {
@@ -342,7 +342,7 @@ obj = function _submitVerificationForm() {
               const obj11 = closure_133_0(closure_133_2[10]);
               const result = obj11.updateImpersonatedData(guildId, obj6);
               c9 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             } else {
               c7 = 1;
               const HTTP = closure_133_0(closure_133_2[6]).HTTP;
@@ -362,21 +362,21 @@ obj = function _submitVerificationForm() {
             if (429 === status) {
               const obj4 = closure_133_0(closure_133_2[12]);
               obj4.closeContextMenu();
-              const obj10 = { title: intl3.string(closure_133_0(closure_133_2[14]).t.MmIrpf), body: intl4.string(closure_133_0(closure_133_2[14]).t.yjpDQ3), confirmText: intl5.string(closure_133_0(closure_133_2[14]).t.XNGT1O) };
+              const obj10 = { title: intl2.string(closure_133_0(closure_133_2[14]).t.MmIrpf), body: intl3.string(closure_133_0(closure_133_2[14]).t.yjpDQ3), confirmText: intl4.string(closure_133_0(closure_133_2[14]).t.XNGT1O) };
               const show = closure_133_1(closure_133_2[13]).show;
               closure_133_1(closure_133_2[13]);
+              intl2 = closure_133_0(closure_133_2[14]).intl;
               intl3 = closure_133_0(closure_133_2[14]).intl;
               intl4 = closure_133_0(closure_133_2[14]).intl;
-              intl5 = closure_133_0(closure_133_2[14]).intl;
               show(obj10);
-              const obj12 = { message: intl6.string(closure_133_0(closure_133_2[14]).t.yjpDQ3) };
+              const obj12 = { message: intl5.string(closure_133_0(closure_133_2[14]).t.yjpDQ3) };
               const merged = Object.assign(status);
-              intl6 = closure_133_0(closure_133_2[14]).intl;
+              intl5 = closure_133_0(closure_133_2[14]).intl;
               throw obj12;
             } else if (403 === status) {
-              const obj13 = { message: intl2.string(closure_133_0(closure_133_2[14]).t["8T1rxN"]) };
+              const obj13 = { message: intl.string(closure_133_0(closure_133_2[14]).t["8T1rxN"]) };
               const merged1 = Object.assign(status);
-              intl2 = closure_133_0(closure_133_2[14]).intl;
+              intl = closure_133_0(closure_133_2[14]).intl;
               throw obj13;
             } else {
               const obj14 = { message };
@@ -387,8 +387,11 @@ obj = function _submitVerificationForm() {
               const anyErrorMessage = aPIError.getAnyErrorMessage();
               message = anyErrorMessage;
               if (anyErrorMessage == null) {
-                const intl = closure_133_0(closure_133_2[14]).intl;
-                message = intl.string(closure_133_0(closure_133_2[14]).t.R0RpRX);
+                const intl6 = closure_133_0(closure_133_2[14]).intl;
+                const string = intl6.string;
+                const pickCopyRefreshV3Split = closure_133_0(closure_133_2[16]).pickCopyRefreshV3Split;
+                closure_133_0(closure_133_2[16]);
+                message = string(pickCopyRefreshV3Split(closure_133_0(closure_133_2[14]).t.R0RpRX, closure_133_1(closure_133_2[17]).cS8bw3));
               }
               throw obj14;
             }
@@ -419,11 +422,11 @@ obj = function _submitVerificationForm() {
             obj = { value: body, done: true };
             return obj;
           }
-        } catch (tmp73) {
-          closure_6 = tmp73;
+        } catch (tmp68) {
+          closure_6 = tmp68;
           if (0 === c7) {
             c9 = 3;
-            throw tmp73;
+            throw tmp68;
           } else {
             c8 = 2;
           }

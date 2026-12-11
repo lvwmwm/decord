@@ -1,10 +1,10 @@
-// Module ID: 6619
-// Function ID: 6620
+// Module ID: 6622
+// Function ID: 6623
 // Name: ImageAttachmentMezzanineV2Experiment
 // Dependencies: [1453, 2]
 // Exports: getImageAttachmentMezzanineV2Config
 
-// Module 6619 (ImageAttachmentMezzanineV2Experiment)
+// Module 6622 (ImageAttachmentMezzanineV2Experiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

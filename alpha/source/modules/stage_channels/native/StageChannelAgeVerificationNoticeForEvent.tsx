@@ -1,18 +1,18 @@
-// Module ID: 9234
-// Function ID: 9235
+// Module ID: 9245
+// Function ID: 9246
 // Name: StageChannelAgeVerificationNoticeForEvent
-// Dependencies: [19, 17, 1071, 21, 5238, 575, 5885, 1113, 5759, 5943, 2195, 8029, 5895, 5972, 8093, 8092, 6080, 2]
+// Dependencies: [19, 17, 1071, 21, 5242, 575, 5888, 1113, 5762, 5946, 2195, 8034, 5898, 5975, 8098, 8097, 6083, 2]
 // Exports: default
 
-// Module 9234 (StageChannelAgeVerificationNoticeForEvent)
+// Module 9245 (StageChannelAgeVerificationNoticeForEvent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6080 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6083 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -34,7 +34,7 @@ function StageChannelAgeVerificationNoticeWrapper(onConfirmPress) {
   const noBackground = onConfirmPress.noBackground;
   let tmp = closure_8();
   importDefault = tmp;
-  let obj = onConfirmPress(5885);
+  let obj = onConfirmPress(5888);
   const isVerifiedTeen = obj.useIsVerifiedTeen();
   const intl = onConfirmPress(1113).intl;
   const format = intl.format;
@@ -88,18 +88,18 @@ function StageChannelAgeVerificationNoticeWrapper(onConfirmPress) {
     const tmp8 = closure_6;
     const tmp9 = View;
     if (isVerifiedTeen) {
-      WarningIcon = tmp2(5972).CircleInformationIcon;
+      WarningIcon = tmp2(5975).CircleInformationIcon;
     } else {
-      WarningIcon = tmp2(8093).WarningIcon;
+      WarningIcon = tmp2(8098).WarningIcon;
     }
     const obj5 = { size: "refresh_sm", color: nativeDefault.colors.TEXT_DEFAULT, style: tmp.icon };
     items = [closure_5(WarningIcon, obj5), ];
     obj6 = { variant: "body-sm/medium", color: "text-subtle", style: tmp.contentText, children: formatResult };
-    items[1] = closure_5(onConfirmPress(5759).Text, obj6);
+    items[1] = closure_5(onConfirmPress(5762).Text, obj6);
     tmp6Result = tmp8(tmp9, obj4);
   } else {
     let str = "warning";
-    const InlineNotice = tmp2(8092).InlineNotice;
+    const InlineNotice = tmp2(8097).InlineNotice;
     const tmp6 = closure_5;
     if (isVerifiedTeen) {
       str = "info";

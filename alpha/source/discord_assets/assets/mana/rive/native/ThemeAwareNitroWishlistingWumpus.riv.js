@@ -1,8 +1,8 @@
-// Module ID: 5399
-// Function ID: 5400
+// Module ID: 5403
+// Function ID: 5404
 // Dependencies: [2]
 
-// Module 5399
+// Module 5403
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/rive/native/ThemeAwareNitroWishlistingWumpus.riv.js");

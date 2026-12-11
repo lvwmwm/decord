@@ -1,16 +1,16 @@
-// Module ID: 19839
-// Function ID: 19840
+// Module ID: 19870
+// Function ID: 19871
 // Name: Suppressed
-// Dependencies: [19, 15696, 21, 19840, 1113, 19841, 19842, 5791, 2]
+// Dependencies: [19, 15713, 21, 19871, 1113, 19872, 19873, 5794, 2]
 
-// Module 19839 (Suppressed)
+// Module 19870 (Suppressed)
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1113 */;
-import PermissionActionCreatorsDefault from "PermissionActionCreators" /* 19840 */;
-import AssetRegistryDefault from "AssetRegistry" /* 19841 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 19842 */;
+import PermissionActionCreatorsDefault from "PermissionActionCreators" /* 19871 */;
+import AssetRegistryDefault from "AssetRegistry" /* 19872 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 19873 */;
 import react from "react" /* 19 */;
-import PermissionSpeakStore from "PermissionSpeakStore" /* 15696 */;
+import PermissionSpeakStore from "PermissionSpeakStore" /* 15713 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -46,7 +46,7 @@ class Suppressed extends Component {
       tmp6 = importDefault;
       tmp7 = AssetRegistryDefault2;
     }
-    return jsx(tmp6(5791), { title: stringResult, body: stringResult1, iconSource: tmp7, onConfirm: this.close });
+    return jsx(tmp6(5794), { title: stringResult, body: stringResult1, iconSource: tmp7, onConfirm: this.close });
   }
 }
 const prototype = Suppressed.prototype;

@@ -1,11 +1,11 @@
-// Module ID: 19224
-// Function ID: 19225
+// Module ID: 19253
+// Function ID: 19254
 // Name: conjureTipTurn
-// Dependencies: [7802, 2]
+// Dependencies: [7807, 2]
 // Exports: countSettledTurns, entryActivityAt, hasBlockingAsk, hasOpenAsk, hasRunningTurn, newestSettledTurn
 
-// Module 19224 (conjureTipTurn)
-import conjureChatTurns from "conjureChatTurns" /* 7802 */;
+// Module 19253 (conjureTipTurn)
+import conjureChatTurns from "conjureChatTurns" /* 7807 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -36,7 +36,7 @@ export function newestSettledTurn(arr) {
           if (obj.turnSettled(tmp2)) {
             return tmp2;
           } else {
-            let tmp5Result = tmp5(7802);
+            let tmp5Result = tmp5(7807);
             if (!tmp5Result.isStrandedSegment(arr, diff)) {
               return null;
             }
@@ -99,7 +99,7 @@ export function hasBlockingAsk(newestSettledTurnResult) {
   if (num == null) {
     num = 0;
   }
-  return num > 0 || null != newestSettledTurnResult.clarification || null != newestSettledTurnResult.appBuildRequest || null != newestSettledTurnResult.restoreProposal || null != newestSettledTurnResult.serverChange || null != newestSettledTurnResult.publishScheduleProposal;
+  return num > 0 || null != newestSettledTurnResult.clarification || null != newestSettledTurnResult.appBuildRequest || null != newestSettledTurnResult.restoreProposal || null != newestSettledTurnResult.serverChange || null != newestSettledTurnResult.discordAccessRequest || null != newestSettledTurnResult.publishScheduleProposal;
 }
 export function hasOpenAsk(newestSettledTurnResult) {
   const intake = newestSettledTurnResult.intake;
@@ -110,7 +110,7 @@ export function hasOpenAsk(newestSettledTurnResult) {
   if (num == null) {
     num = 0;
   }
-  return num > 0 || null != newestSettledTurnResult.clarification || null != newestSettledTurnResult.appBuildRequest || null != newestSettledTurnResult.restoreProposal || null != newestSettledTurnResult.serverChange || null != newestSettledTurnResult.publishScheduleProposal || null != newestSettledTurnResult.awaitingUser || null != newestSettledTurnResult.secretRequest || null != newestSettledTurnResult.settingsRequest;
+  return num > 0 || null != newestSettledTurnResult.clarification || null != newestSettledTurnResult.appBuildRequest || null != newestSettledTurnResult.restoreProposal || null != newestSettledTurnResult.serverChange || null != newestSettledTurnResult.discordAccessRequest || null != newestSettledTurnResult.publishScheduleProposal || null != newestSettledTurnResult.awaitingUser || null != newestSettledTurnResult.secretRequest || null != newestSettledTurnResult.settingsRequest;
 }
 export function entryActivityAt(atResult) {
   let num = atResult.finished_at;

@@ -1,26 +1,26 @@
-// Module ID: 15402
-// Function ID: 15403
+// Module ID: 15417
+// Function ID: 15418
 // Name: markGuildsAsRead
-// Dependencies: [7463, 6161, 5087, 5168, 5430, 1071, 6098, 11, 1258, 7606, 12, 2]
+// Dependencies: [7468, 6164, 5091, 5172, 5434, 1071, 6101, 11, 1258, 7611, 12, 2]
 // Exports: default, markChannelsAsRead
 
-// Module 15402 (markGuildsAsRead)
+// Module 15417 (markGuildsAsRead)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ReadStateConstants from "ReadStateConstants" /* 6098 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7606 */;
-import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7463 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6161 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import GuildChannelStore from "GuildChannelStore" /* 5168 */;
-import ReadStateStore from "ReadStateStore" /* 5430 */;
+import ReadStateConstants from "ReadStateConstants" /* 6101 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7611 */;
+import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7468 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6164 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import GuildChannelStore from "GuildChannelStore" /* 5172 */;
+import ReadStateStore from "ReadStateStore" /* 5434 */;
 import size from "module_2" /* 2 */;
 
 let activeJoinedThreadsForGuild, channel;
 
-const f109784 = (channelId) => {
+const f109925 = (channelId) => {
   let fromTimestampResult;
   const obj = { channelId, readStateType: constants.CHANNEL, messageId: fromTimestampResult };
   channel = channel.getChannel(channelId);
@@ -62,7 +62,7 @@ export default function markGuildsAsRead(arr, source, onFinished) {
     }
     return items;
   });
-  const mapped = flatMapResult.map(f109784);
+  const mapped = flatMapResult.map(f109925);
   const item = arr.forEach((item) => {
     let obj2;
     let obj4;
@@ -78,12 +78,12 @@ export default function markGuildsAsRead(arr, source, onFinished) {
   let obj2 = AnalyticsUtilsDefault;
   let obj3 = { source, type: "guild" };
   obj2.track(AnalyticEvents.MARK_AS_READ, obj3);
-  let obj4 = mapped(7606);
+  let obj4 = mapped(7611);
   return obj4.bulkAck(mapped, onFinished);
 };
 export function markChannelsAsRead(arr, source, onFinished) {
   let constants;
-  const mapped = arr.map(f109784);
+  const mapped = arr.map(f109925);
   let obj = AnalyticsUtilsDefault;
   const obj2 = { source, type: "guild" };
   obj.track(AnalyticEvents.MARK_AS_READ, obj2);

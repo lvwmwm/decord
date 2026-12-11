@@ -1,15 +1,15 @@
-// Module ID: 17666
-// Function ID: 17667
+// Module ID: 17687
+// Function ID: 17688
 // Name: SettingsAdvancedScreen
-// Dependencies: [19, 8475, 1071, 21, 1113, 11856, 16698, 2]
+// Dependencies: [19, 8480, 1071, 21, 1113, 11869, 16717, 2]
 
-// Module 17666 (SettingsAdvancedScreen)
+// Module 17687 (SettingsAdvancedScreen)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1113 */;
-import SettingsConstants from "SettingsConstants" /* 8475 */;
-import SettingBuilders from "SettingBuilders" /* 11856 */;
-import SettingLayoutDefault from "SettingLayout" /* 16698 */;
+import SettingsConstants from "SettingsConstants" /* 8480 */;
+import SettingBuilders from "SettingBuilders" /* 11869 */;
+import SettingLayoutDefault from "SettingLayout" /* 16717 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

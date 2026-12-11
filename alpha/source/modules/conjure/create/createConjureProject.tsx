@@ -1,12 +1,12 @@
-// Module ID: 19418
-// Function ID: 19419
+// Module ID: 19448
+// Function ID: 19449
 // Name: createConjureProject
-// Dependencies: [5, 7853, 7808, 19419, 2]
+// Dependencies: [5, 7858, 7813, 19449, 2]
 // Exports: default
 
-// Module 19418 (createConjureProject)
+// Module 19448 (createConjureProject)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7853 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7858 */;
 import size from "module_2" /* 2 */;
 
 let closure_1, value;
@@ -25,7 +25,7 @@ let obj = function _createConjureProject() {
       let obj6;
       value = tmp4;
       ({ guildId: c0, modelSettings: c1, templateId: c2 } = closure_0);
-      await "formatToPlainString";
+      await "format";
       const createProject = closure_131_0(closure_131_1[2]).createProject;
       closure_131_0(closure_131_1[2]);
       if (null != guild_id) {

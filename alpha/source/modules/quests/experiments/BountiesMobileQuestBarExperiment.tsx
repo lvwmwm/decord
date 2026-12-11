@@ -1,9 +1,9 @@
-// Module ID: 17062
-// Function ID: 17063
+// Module ID: 17083
+// Function ID: 17084
 // Name: BountiesMobileQuestBarExperiment
 // Dependencies: [1453, 2]
 
-// Module 17062 (BountiesMobileQuestBarExperiment)
+// Module 17083 (BountiesMobileQuestBarExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

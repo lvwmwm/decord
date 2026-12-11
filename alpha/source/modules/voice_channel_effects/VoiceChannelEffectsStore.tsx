@@ -1,16 +1,16 @@
-// Module ID: 14267
-// Function ID: 14268
+// Module ID: 14284
+// Function ID: 14285
 // Name: VoiceChannelEffectsStore
-// Dependencies: [5445, 572, 1088, 12, 14268, 5245, 504, 2]
+// Dependencies: [5449, 572, 1088, 12, 14285, 5249, 504, 2]
 // Exports: clearVoiceChannelEffectForUser
 
-// Module 14267 (VoiceChannelEffectsStore)
+// Module 14284 (VoiceChannelEffectsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import shared from "shared" /* 5245 */;
-import CallConstants from "CallConstants" /* 5445 */;
-import VoiceChannelEffectsUtils from "VoiceChannelEffectsUtils" /* 14268 */;
+import shared from "shared" /* 5249 */;
+import CallConstants from "CallConstants" /* 5449 */;
+import VoiceChannelEffectsUtils from "VoiceChannelEffectsUtils" /* 14285 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 

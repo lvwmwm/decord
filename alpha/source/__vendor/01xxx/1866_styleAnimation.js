@@ -97,7 +97,6 @@ function withStyleAnimation(arg0, arg1) {
   let items = [c1, c2, c3, c4, arg0, c5, c6, c7, c8, c9, arg1];
   [tmp, tmp2, tmp3, tmp4, tmp5, tmp6, tmp7, tmp8, tmp9, tmp10, tmp11] = items;
   function pnpm_styleAnimationTs3() {
-    let logger;
     let styleAnimations;
     let obj = {
       isHigherOrder: true,

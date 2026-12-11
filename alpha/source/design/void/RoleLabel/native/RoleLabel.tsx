@@ -1,17 +1,17 @@
-// Module ID: 11068
-// Function ID: 11069
+// Module ID: 11079
+// Function ID: 11080
 // Name: RoleLabel
-// Dependencies: [19, 17, 5239, 21, 5238, 504, 8462, 1188, 5759, 2]
+// Dependencies: [19, 17, 5243, 21, 5242, 504, 8467, 1188, 5762, 2]
 // Exports: RoleLabel
 
-// Module 11068 (RoleLabel)
+// Module 11079 (RoleLabel)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8462 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8467 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5239 */;
+import AccessibilityStore from "AccessibilityStore" /* 5243 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -53,7 +53,7 @@ export function RoleLabel(name) {
   items1 = [tmp12, ];
   const obj7 = { variant: "heading-sm/semibold", color: "mobile-text-heading-primary", style: {}, maxFontSizeMultiplier: 2, gradientColors: tmp16, children: name };
   tmp16 = undefined;
-  const Text = tmp2(5759).Text;
+  const Text = tmp2(5762).Text;
   const tmp15 = React3;
   if (isRoleStyleAndRoleColorsEligibleForERC) {
     tmp16 = processColorStringsArray;

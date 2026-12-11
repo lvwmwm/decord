@@ -1,14 +1,14 @@
-// Module ID: 15069
-// Function ID: 15070
+// Module ID: 10854
+// Function ID: 10855
 // Name: UserApplicationIdentityStore
 // Dependencies: [504, 572, 2]
 
-// Module 15069 (UserApplicationIdentityStore)
+// Module 10854 (UserApplicationIdentityStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
-const f109339 = (application_id) => {
+const f100114 = (application_id) => {
   const items = [application_id.application_id, application_id];
   return items;
 };
@@ -60,7 +60,7 @@ let obj2 = {
     let identities;
     const result = map1.set(userId.userId, obj.FETCHED);
     ({ userId, identities } = userId);
-    map = new Map(identities.map(f109339));
+    map = new Map(identities.map(f100114));
     const result1 = map.set(userId, { identities, byApplication: map });
     const result2 = map1.set(userId, obj.FETCHED);
   },
@@ -68,18 +68,18 @@ let obj2 = {
     const result = map1.set(userId.userId, obj.FETCHED);
   },
   USER_APPLICATION_IDENTITY_REMOVE: function handleRemoveIdentity(user_id) {
-    let c0 = user_id;
+    let closure_0 = user_id;
     const value = map.get(user_id.user_id);
     if (null == value) {
       return false;
     } else {
       user_id = user_id.user_id;
       const identities = value.identities;
-      const found = identities.filter((application_id) => application_id.application_id !== _true.application_id);
+      const found = identities.filter((application_id) => application_id.application_id !== application_id.application_id);
       const _Map = Map;
       const self = this;
       const self2 = this;
-      map = new Map(found.map(f109339));
+      map = new Map(found.map(f100114));
       const obj2 = { identities: found, byApplication: map };
       const result = obj.set(user_id, obj2);
       const result1 = map1.set(user_id, obj.FETCHED);

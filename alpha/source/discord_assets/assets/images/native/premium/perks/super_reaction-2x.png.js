@@ -1,8 +1,8 @@
-// Module ID: 10399
-// Function ID: 10400
+// Module ID: 10408
+// Function ID: 10409
 // Dependencies: [2]
 
-// Module 10399
+// Module 10408
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/perks/super_reaction-2x.png.js");

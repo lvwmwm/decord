@@ -1,15 +1,15 @@
-// Module ID: 16927
-// Function ID: 16928
+// Module ID: 16946
+// Function ID: 16947
 // Name: FamilyCenterActivityPurchaseRowUtils
-// Dependencies: [8346, 8347, 1391, 2118, 1113, 2879, 1416, 2]
+// Dependencies: [8351, 8352, 1391, 2118, 1113, 2881, 1416, 2]
 // Exports: getAvatarDecorationPreviewUrl, getProfileEffectPreviewUrl, getPurchaseDisplayInfo, isGuildBoostSubscription
 
-// Module 16927 (FamilyCenterActivityPurchaseRowUtils)
+// Module 16946 (FamilyCenterActivityPurchaseRowUtils)
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
-import _modDef2879 from "module_2879" /* 2879 */;
-import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8346 */;
-import ProfileEffectRecord from "ProfileEffectRecord" /* 8347 */;
+import _modDef2881 from "module_2881" /* 2881 */;
+import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8351 */;
+import ProfileEffectRecord from "ProfileEffectRecord" /* 8352 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;
 
@@ -18,19 +18,19 @@ let metroRequire;
 function getCollectibleTypeName(type) {
   if (CollectiblesItemType.CollectiblesItemType.AVATAR_DECORATION === type) {
     const intl5 = tmp(1113).intl;
-    return intl5.string(_modDef2879.obi47v);
+    return intl5.string(_modDef2881.obi47v);
   } else if (CollectiblesItemType.CollectiblesItemType.PROFILE_EFFECT === type) {
     const intl4 = tmp(1113).intl;
-    return intl4.string(_modDef2879.RX8BMR);
+    return intl4.string(_modDef2881.RX8BMR);
   } else if (CollectiblesItemType.CollectiblesItemType.NAMEPLATE === type) {
     const intl3 = tmp(1113).intl;
-    return intl3.string(_modDef2879.nNGEHk);
+    return intl3.string(_modDef2881.nNGEHk);
   } else if (CollectiblesItemType.CollectiblesItemType.BUNDLE === type) {
     const intl2 = tmp(1113).intl;
-    return intl2.string(_modDef2879.VS1fKo);
+    return intl2.string(_modDef2881.VS1fKo);
   } else if (CollectiblesItemType.CollectiblesItemType.PROFILE_FRAME === type) {
     const intl = tmp(1113).intl;
-    return intl.string(_modDef2879.JiIY1l);
+    return intl.string(_modDef2881.JiIY1l);
   } else {
     return "";
   }

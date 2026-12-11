@@ -1,18 +1,18 @@
-// Module ID: 19550
-// Function ID: 19551
+// Module ID: 19581
+// Function ID: 19582
 // Name: FormRowPlaceholder
-// Dependencies: [19, 17, 9095, 21, 5238, 575, 19520, 1659, 2]
+// Dependencies: [19, 17, 9106, 21, 5242, 575, 19551, 1659, 2]
 // Exports: default
 
-// Module 19550 (FormRowPlaceholder)
+// Module 19581 (FormRowPlaceholder)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1659 from "module_1659" /* 1659 */;
-import SearchConstants from "SearchConstants" /* 9095 */;
-import usePlaceholderStyles from "usePlaceholderStyles" /* 19520 */;
+import SearchConstants from "SearchConstants" /* 9106 */;
+import usePlaceholderStyles from "usePlaceholderStyles" /* 19551 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;

@@ -1,18 +1,18 @@
-// Module ID: 15496
-// Function ID: 15497
+// Module ID: 15511
+// Function ID: 15512
 // Name: Tag
-// Dependencies: [19, 17, 21, 5238, 15494, 575, 15497, 5759, 2]
+// Dependencies: [19, 17, 21, 5242, 15509, 575, 15512, 5762, 2]
 // Exports: Tag
 
-// Module 15496 (Tag)
+// Module 15511 (Tag)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import TagGroupTypes from "TagGroupTypes" /* 15494 */;
-import TagGraphic from "TagGraphic" /* 15497 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import TagGroupTypes from "TagGroupTypes" /* 15509 */;
+import TagGraphic from "TagGraphic" /* 15512 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

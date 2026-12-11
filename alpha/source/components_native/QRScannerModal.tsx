@@ -1,25 +1,25 @@
-// Module ID: 15302
-// Function ID: 15303
+// Module ID: 15317
+// Function ID: 15318
 // Name: QRScannerModal
-// Dependencies: [32, 19, 17, 1071, 8337, 21, 1381, 15303, 575, 7402, 1634, 1382, 6014, 5806, 15293, 2125, 8263, 12572, 5947, 5667, 1113, 12541, 7453, 1188, 2]
+// Dependencies: [32, 19, 17, 1071, 8342, 21, 1381, 15318, 575, 7407, 1634, 1382, 6017, 5809, 15308, 2125, 8268, 12589, 5950, 5670, 1113, 12558, 7458, 1188, 2]
 // Exports: default
 
-// Module 15302 (QRScannerModal)
+// Module 15317 (QRScannerModal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5667 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5806 */;
-import LinkingDefault from "Linking" /* 5947 */;
-import QRLoginUtils from "QRLoginUtils" /* 6014 */;
-import openUserSettings from "openUserSettings" /* 8263 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8337 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12541 */;
-import FamilyCenterNativeUtils from "FamilyCenterNativeUtils" /* 12572 */;
-import QRScannerNativeComponentDefault from "QRScannerNativeComponent" /* 15303 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+import LinkingDefault from "Linking" /* 5950 */;
+import QRLoginUtils from "QRLoginUtils" /* 6017 */;
+import openUserSettings from "openUserSettings" /* 8268 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8342 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12558 */;
+import FamilyCenterNativeUtils from "FamilyCenterNativeUtils" /* 12589 */;
+import QRScannerNativeComponentDefault from "QRScannerNativeComponent" /* 15318 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -125,7 +125,7 @@ export default function QRScannerModal(showHelp) {
                 tmp22Result.pop();
                 const obj2 = { remoteAuthFingerprint: result };
                 const tmp22Result4 = ModalActionCreatorsDefault;
-                tmp22Result4.pushLazy(asyncRequire(15293, dependencyMap.paths), obj2);
+                tmp22Result4.pushLazy(asyncRequire(15308, dependencyMap.paths), obj2);
               } else {
                 let match;
                 if (url.pathname != null) {
@@ -157,7 +157,7 @@ export default function QRScannerModal(showHelp) {
             show(obj4);
             tmp9 = importDefault;
           }
-          const tmp9Result = tmp9(5806);
+          const tmp9Result = tmp9(5809);
           tmp9Result.pop();
         }
     };
@@ -166,7 +166,7 @@ export default function QRScannerModal(showHelp) {
     tmp14 = tmp10;
   }
   items1 = [tmp10Result, , ];
-  let obj4 = { accessibilityRole: "button", accessibilityLabel: intl.string(onScanSuccess(1113).t.cpT0Cq), source: tmp5(7453), style: items2, onPress: tmp5(5806).pop };
+  let obj4 = { accessibilityRole: "button", accessibilityLabel: intl.string(onScanSuccess(1113).t.cpT0Cq), source: tmp5(7458), style: items2, onPress: tmp5(5809).pop };
   const tmp5Result = TouchableHitBoxDefault;
   intl = onScanSuccess(1113).intl;
   items2 = [tmp12.closeButton, { marginTop: top }];

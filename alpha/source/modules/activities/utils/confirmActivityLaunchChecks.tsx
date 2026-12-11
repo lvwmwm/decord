@@ -1,14 +1,14 @@
-// Module ID: 12256
-// Function ID: 12257
+// Module ID: 12273
+// Function ID: 12274
 // Name: confirmActivityLaunchChecks
-// Dependencies: [5, 5087, 5086, 1071, 12253, 12257, 572, 5912, 5159, 12258, 9899, 12259, 7896, 12261, 2]
+// Dependencies: [5, 5091, 5090, 1071, 12270, 12274, 572, 5915, 5163, 12275, 9910, 12276, 7901, 12278, 2]
 // Exports: confirmActivityLaunchChecks
 
-// Module 12256 (confirmActivityLaunchChecks)
+// Module 12273 (confirmActivityLaunchChecks)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5086 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5090 */;
 import size from "module_2" /* 2 */;
 
 let c5, channelId, selfEmbeddedActivities;
@@ -30,7 +30,7 @@ let obj = function _getOrFetchApplicationForLaunch() {
       let c1;
       let c2;
       ({ applicationId: c0, channelId: c1, guildId: c2 } = closure_0);
-      await "formatToPlainString";
+      await "format";
       await closure_132_1(closure_132_2[4])(applicationId, channelId);
       closure_4 = closure_5;
       if (null != guildId) {
@@ -51,7 +51,7 @@ let obj = function _getOrFetchApplicationForLaunch() {
       const self2 = this;
       aPIError = new closure_132_0(closure_132_2[7]).APIError(closure_4);
       dispatch(obj6);
-      await "JSON";
+      await "IconComponent";
       return value;
     })();
     iter.next();
@@ -68,7 +68,7 @@ obj = function _confirmActivityChange() {
     let closure_0 = arg0;
     const shouldClosePopout = tmp;
     ({ currentEmbeddedApplication: c0, shouldClosePopoutOnLeaveCurrentEmbeddedApplication: c1, onConfirmActivityLaunchChecksAlertOpen: c2 } = closure_0);
-    await "formatToPlainString";
+    await "format";
     if (1 === tmp4) {
       if (arg0 === 1) {
         let c3 = 3;
@@ -148,7 +148,7 @@ obj = function _confirmActivityAgeGate() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -177,7 +177,7 @@ obj = function _confirmActivityAgeGate() {
             application = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else {
           let closure_1;
@@ -304,7 +304,7 @@ obj = function _confirmExternalAppLaunch() {
     let closure_0 = arg0;
     let isVerified = tmp4;
     ({ application: c0, applicationId: c1, channel: c2, onConfirmActivityLaunchChecksAlertOpen: c3 } = closure_0);
-    await "formatToPlainString";
+    await "format";
     if (1 === c5) {
       if (arg0 === 1) {
         let c6 = 3;

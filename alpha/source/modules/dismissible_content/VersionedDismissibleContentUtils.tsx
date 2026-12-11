@@ -1,19 +1,21 @@
-// Module ID: 5085
-// Function ID: 5086
+// Module ID: 5089
+// Function ID: 5090
 // Name: VersionedDismissibleContentUtils
-// Dependencies: [5086, 8356, 5070, 14620, 15964, 2123, 15965, 5099, 2]
+// Dependencies: [5090, 8361, 1391, 5074, 14637, 15982, 2123, 15983, 5103, 2]
 // Exports: getVersionedDismissibleContentCurrentVersion
 
-// Module 5085 (VersionedDismissibleContentUtils)
+// Module 5089 (VersionedDismissibleContentUtils)
+import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Server from "Server" /* 2123 */;
-import dismissible_content from "dismissible_content" /* 5070 */;
-import TypeUtils from "TypeUtils" /* 5099 */;
-import AppLauncherBadgeUtils from "AppLauncherBadgeUtils" /* 15964 */;
-import WideBannerDismissibleContentVersion from "WideBannerDismissibleContentVersion" /* 15965 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5086 */;
-import CollectiblesMarketingsStore from "CollectiblesMarketingsStore" /* 8356 */;
+import dismissible_content from "dismissible_content" /* 5074 */;
+import TypeUtils from "TypeUtils" /* 5103 */;
+import AppLauncherBadgeUtils from "AppLauncherBadgeUtils" /* 15982 */;
+import WideBannerDismissibleContentVersion from "WideBannerDismissibleContentVersion" /* 15983 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5090 */;
+import CollectiblesMarketingsStore from "CollectiblesMarketingsStore" /* 8361 */;
 import size from "module_2" /* 2 */;
 
+let closure_4 = PremiumConstants.HIGH_INTENT_NUDGE_DISMISSIBLE_CONTENT_VERSION;
 const result = size.fileFinishedImporting("modules/dismissible_content/VersionedDismissibleContentUtils.tsx");
 
 export function getVersionedDismissibleContentCurrentVersion(id) {
@@ -36,9 +38,13 @@ export function getVersionedDismissibleContentCurrentVersion(id) {
                   if (dismissible_content.DismissibleContent.SLAYER_STOREFRONT_VC_GIFTING_PANEL_APP_WIDGET_CTA !== id) {
                     if (dismissible_content.DismissibleContent.COLLECTIBLES_SHOP_GAME_SERVER_HOSTING_BANNER !== id) {
                       if (dismissible_content.DismissibleContent.CONTEXTUAL_REFERRAL_USER_DM_SIDEBAR_EMBED !== id) {
-                        const tmpResult4 = TypeUtils;
-                        tmpResult4.assertUnreachable(id, { andFail: false });
-                        return 0;
+                        if (dismissible_content.DismissibleContent.NITRO_HIGH_INTENT_NUDGE_TAB_CUE === id) {
+                          return closure_4;
+                        } else {
+                          const tmpResult4 = TypeUtils;
+                          tmpResult4.assertUnreachable(id, { andFail: false });
+                          return 0;
+                        }
                       }
                     }
                     return 0;
@@ -53,7 +59,7 @@ export function getVersionedDismissibleContentCurrentVersion(id) {
       }
     }
   }
-  const marketingBySurface = CollectiblesMarketingsStore.getMarketingBySurface(tmp(14620).CollectiblesMarketingSurface.MOBILE_SHOP_BUTTON);
+  const marketingBySurface = CollectiblesMarketingsStore.getMarketingBySurface(tmp(14637).CollectiblesMarketingSurface.MOBILE_SHOP_BUTTON);
   let num5;
   if (marketingBySurface != null) {
     num5 = marketingBySurface.version;

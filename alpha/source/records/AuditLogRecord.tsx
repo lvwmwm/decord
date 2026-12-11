@@ -1,10 +1,10 @@
-// Module ID: 20550
-// Function ID: 20551
+// Module ID: 20581
+// Function ID: 20582
 // Name: AuditLogRecord
 // Dependencies: [1409, 1071, 1244, 2175, 11, 2]
 // Exports: AuditLogChange
 
-// Module 20550 (AuditLogRecord)
+// Module 20581 (AuditLogRecord)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import _modDef2175 from "module_2175" /* 2175 */;

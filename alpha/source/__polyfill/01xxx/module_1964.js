@@ -27,7 +27,7 @@ setGestureStateJest.__workletHash = 10884479007598;
 setGestureStateJest.__initData = tmp2;
 if (_mod1672.IS_JEST) {
   setGestureStateJest = function setGestureStateJest() {
-    const logger = _mod1672.logger;
+    logger = _mod1672.logger;
     logger.warn("setGestureState() cannot be used with Jest.");
   };
 }

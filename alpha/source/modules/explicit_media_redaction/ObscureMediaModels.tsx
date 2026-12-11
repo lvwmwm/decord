@@ -1,9 +1,9 @@
-// Module ID: 8654
-// Function ID: 8655
+// Module ID: 8665
+// Function ID: 8666
 // Name: ObscureMediaModels
 // Dependencies: [2]
 
-// Module 8654 (ObscureMediaModels)
+// Module 8665 (ObscureMediaModels)
 import size from "module_2" /* 2 */;
 
 const obj = { SPOILER: "spoiler", EXPLICIT_CONTENT: "explicit_content", POTENTIAL_EXPLICIT_CONTENT: "potential_explicit_content", GORE_CONTENT: "gore_content", SELF_HARM_CONTENT: "self_harm_content" };

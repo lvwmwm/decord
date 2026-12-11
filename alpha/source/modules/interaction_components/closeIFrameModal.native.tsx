@@ -1,13 +1,13 @@
-// Module ID: 20341
-// Function ID: 20342
+// Module ID: 20372
+// Function ID: 20373
 // Name: closeIFrameModal
-// Dependencies: [20339, 5806, 572, 2]
+// Dependencies: [20370, 5809, 572, 2]
 // Exports: default
 
-// Module 20341 (closeIFrameModal)
+// Module 20372 (closeIFrameModal)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5806 */;
-import InteractionIframeConstants from "InteractionIframeConstants" /* 20339 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+import InteractionIframeConstants from "InteractionIframeConstants" /* 20370 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = InteractionIframeConstants.INTERACTION_IFRAME_MODAL_KEY;

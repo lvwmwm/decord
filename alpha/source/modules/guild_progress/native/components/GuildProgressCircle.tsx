@@ -1,17 +1,17 @@
-// Module ID: 13587
-// Function ID: 13588
+// Module ID: 13604
+// Function ID: 13605
 // Name: GuildProgressCircle
-// Dependencies: [19, 17, 21, 5238, 575, 13588, 13464, 2]
+// Dependencies: [19, 17, 21, 5242, 575, 13605, 13481, 2]
 // Exports: default
 
-// Module 13587 (GuildProgressCircle)
+// Module 13604 (GuildProgressCircle)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import GuildProgressUtils from "GuildProgressUtils" /* 13464 */;
-import ProgressCircleDefault from "ProgressCircle" /* 13588 */;
+import GuildProgressUtils from "GuildProgressUtils" /* 13481 */;
+import ProgressCircleDefault from "ProgressCircle" /* 13605 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;

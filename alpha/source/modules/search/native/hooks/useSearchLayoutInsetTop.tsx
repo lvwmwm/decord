@@ -1,10 +1,10 @@
-// Module ID: 19769
-// Function ID: 19770
+// Module ID: 19800
+// Function ID: 19801
 // Name: useSearchLayoutInsetTop
 // Dependencies: [1634, 2]
 // Exports: default
 
-// Module 19769 (useSearchLayoutInsetTop)
+// Module 19800 (useSearchLayoutInsetTop)
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import size from "module_2" /* 2 */;
 

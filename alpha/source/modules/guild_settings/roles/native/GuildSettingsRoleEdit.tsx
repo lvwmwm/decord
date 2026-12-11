@@ -1,50 +1,50 @@
-// Module ID: 20692
-// Function ID: 20693
+// Module ID: 20723
+// Function ID: 20724
 // Name: GuildSettingsRoleEdit
-// Dependencies: [109, 5, 19, 17, 5145, 502, 5150, 5144, 5109, 9236, 20679, 20674, 1071, 20681, 21, 5238, 575, 5298, 6879, 7909, 1113, 5618, 20683, 12, 1258, 9189, 20693, 5950, 6631, 11948, 5666, 1188, 6942, 6851, 8092, 20694, 20703, 20705, 20706, 5758, 8242, 1506, 504, 5175, 7404, 2]
+// Dependencies: [109, 5, 19, 17, 5149, 502, 5154, 5148, 5113, 9247, 20710, 20705, 1071, 20712, 21, 5242, 575, 5302, 6884, 7914, 1113, 5621, 20714, 12, 1258, 9200, 20724, 5953, 6634, 11961, 5669, 1188, 6947, 6856, 8097, 20725, 20734, 20736, 20737, 5761, 8247, 1506, 504, 5179, 7409, 2]
 // Exports: default
 
-// Module 20692 (GuildSettingsRoleEdit)
+// Module 20723 (GuildSettingsRoleEdit)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import GuildRoleRecord from "GuildRoleRecord" /* 5145 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5175 */;
-import native2 from "native" /* 5298 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5618 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5666 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5950 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6631 */;
-import TableRow4 from "TableRow" /* 6851 */;
-import NavigatorHeader2 from "NavigatorHeader" /* 6879 */;
-import TableRowGroup2 from "TableRowGroup" /* 6942 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7909 */;
-import InlineNotice2 from "InlineNotice" /* 8092 */;
-import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9189 */;
-import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 11948 */;
-import GuildSettingsConstants from "GuildSettingsConstants" /* 20674 */;
-import GuildSettingsRolesStore2 from "GuildSettingsRolesStore" /* 20679 */;
-import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20681 */;
-import GuildSettingsRolesUtils from "GuildSettingsRolesUtils" /* 20683 */;
-import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 20693 */;
-import GuildSettingsRoleEditDisplayDefault from "GuildSettingsRoleEditDisplay" /* 20694 */;
-import GuildSettingsRoleEditPermissionsDefault from "GuildSettingsRoleEditPermissions" /* 20703 */;
-import GuildSettingsRoleMembersDefault from "GuildSettingsRoleMembers" /* 20705 */;
-import GuildSettingsRoleEditConnectionsControlsDefault from "GuildSettingsRoleEditConnectionsControls" /* 20706 */;
+import GuildRoleRecord from "GuildRoleRecord" /* 5149 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5179 */;
+import native2 from "native" /* 5302 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6634 */;
+import TableRow4 from "TableRow" /* 6856 */;
+import NavigatorHeader2 from "NavigatorHeader" /* 6884 */;
+import TableRowGroup2 from "TableRowGroup" /* 6947 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 7914 */;
+import InlineNotice2 from "InlineNotice" /* 8097 */;
+import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9200 */;
+import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 11961 */;
+import GuildSettingsConstants from "GuildSettingsConstants" /* 20705 */;
+import GuildSettingsRolesStore2 from "GuildSettingsRolesStore" /* 20710 */;
+import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20712 */;
+import GuildSettingsRolesUtils from "GuildSettingsRolesUtils" /* 20714 */;
+import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 20724 */;
+import GuildSettingsRoleEditDisplayDefault from "GuildSettingsRoleEditDisplay" /* 20725 */;
+import GuildSettingsRoleEditPermissionsDefault from "GuildSettingsRoleEditPermissions" /* 20734 */;
+import GuildSettingsRoleMembersDefault from "GuildSettingsRoleMembers" /* 20736 */;
+import GuildSettingsRoleEditConnectionsControlsDefault from "GuildSettingsRoleEditConnectionsControls" /* 20737 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5150 */;
-import GuildRoleStore from "GuildRoleStore" /* 5144 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9236 */;
+import GuildMemberStore from "GuildMemberStore" /* 5154 */;
+import GuildRoleStore from "GuildRoleStore" /* 5148 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9247 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const GuildSettingsRolesStore = GuildSettingsRolesStore2;
@@ -340,7 +340,7 @@ class GuildSettingsRoleEdit extends PureComponent {
             const obj4 = { value, done: true };
             return obj4;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -379,7 +379,7 @@ class GuildSettingsRoleEdit extends PureComponent {
             obj2.deleteRole(closure_128_1.id, closure_128_2.id);
             closure_128_3.pop();
             c2 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           } catch (tmp17) {
             c2 = 3;
             throw tmp17;
@@ -485,7 +485,7 @@ class GuildSettingsRoleEdit extends PureComponent {
     };
     const sectionChanges = self.getSectionChanges();
     const setOptions = navigation.setOptions;
-    obj2 = role(6879);
+    obj2 = role(6884);
     if (submitting) {
       fn = () => closure_1_22(role(dependencyMap[18]).HeaderSubmittingIndicator, {});
     } else if (sectionChanges) {
@@ -506,7 +506,7 @@ class GuildSettingsRoleEdit extends PureComponent {
     let items;
     const self = this;
     const obj = { hasIcons: false, children: items };
-    const TableRowGroup = self(6942).TableRowGroup;
+    const TableRowGroup = self(6947).TableRowGroup;
     const obj2 = {
       label: intl.string(self(1113).t.WIDE1L),
       onPress() {
@@ -514,7 +514,7 @@ class GuildSettingsRoleEdit extends PureComponent {
       },
       arrow: true
     };
-    const TableRow = self(6851).TableRow;
+    const TableRow = self(6856).TableRow;
     intl = self(1113).intl;
     items = [closure_22(TableRow, obj2), , ];
     const obj3 = {
@@ -524,7 +524,7 @@ class GuildSettingsRoleEdit extends PureComponent {
       },
       arrow: true
     };
-    const TableRow2 = self(6851).TableRow;
+    const TableRow2 = self(6856).TableRow;
     intl2 = self(1113).intl;
     items[1] = closure_22(TableRow2, obj3);
     const obj4 = {
@@ -534,7 +534,7 @@ class GuildSettingsRoleEdit extends PureComponent {
       },
       arrow: true
     };
-    const TableRow3 = self(6851).TableRow;
+    const TableRow3 = self(6856).TableRow;
     intl3 = self(1113).intl;
     items[2] = closure_22(TableRow3, obj4);
     return closure_23(TableRowGroup, obj);
@@ -625,14 +625,14 @@ class GuildSettingsRoleEdit extends PureComponent {
     const tmp23 = View;
     if (tmp2) {
       const obj7 = { spacing: nativeDefault.space.PX_24, style: obj8, children: tmp11Result };
-      const Stack2 = tmp24(5758).Stack;
+      const Stack2 = tmp24(5761).Stack;
       obj8 = { flex: 1, paddingHorizontal: nativeDefault.space.PX_16 };
       tmp22Result = tmp22(Stack2, obj7);
     } else {
       const obj9 = { contentContainerStyle: tmp.form, children: tmp26(Stack, obj17) };
-      const Form = tmp24(8242).Form;
+      const Form = tmp24(8247).Form;
       obj17 = { spacing: nativeDefault.space.PX_24, children: items };
-      Stack = tmp24(5758).Stack;
+      Stack = tmp24(5761).Stack;
       let result = null;
       tmp26 = sidebars;
       if (effectiveSection === constants.DISPLAY) {

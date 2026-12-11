@@ -1,14 +1,14 @@
-// Module ID: 18552
-// Function ID: 18553
+// Module ID: 18574
+// Function ID: 18575
 // Name: openWaterwheelsInterestPicker
-// Dependencies: [5, 502, 8983, 18553, 18520, 572, 18548, 5806, 18554, 2125, 2]
+// Dependencies: [5, 502, 8994, 18575, 18541, 572, 18570, 5809, 18576, 2125, 2]
 // Exports: default
 
-// Module 18552 (openWaterwheelsInterestPicker)
-import WaterwheelsInterestPickerModalConstants from "WaterwheelsInterestPickerModalConstants" /* 18553 */;
+// Module 18574 (openWaterwheelsInterestPicker)
+import WaterwheelsInterestPickerModalConstants from "WaterwheelsInterestPickerModalConstants" /* 18575 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8983 */;
+import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8994 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, closure_3;
@@ -28,7 +28,7 @@ let obj = function _openWaterwheelsInterestPicker() {
         const obj5 = { value, done: true };
         return obj5;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c4;
@@ -78,7 +78,7 @@ let obj = function _openWaterwheelsInterestPicker() {
             };
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else {
           if (1 === tmp4) {
@@ -144,7 +144,7 @@ let obj = function _openWaterwheelsInterestPicker() {
             cleanup();
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp45) {
         closure_3 = tmp45;

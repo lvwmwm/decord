@@ -1,10 +1,10 @@
-// Module ID: 13221
-// Function ID: 13222
+// Module ID: 13238
+// Function ID: 13239
 // Name: getChatInputPositionStyle
 // Dependencies: [17, 1381, 2]
 // Exports: default
 
-// Module 13221 (getChatInputPositionStyle)
+// Module 13238 (getChatInputPositionStyle)
 import react_native from "react-native" /* 17 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;

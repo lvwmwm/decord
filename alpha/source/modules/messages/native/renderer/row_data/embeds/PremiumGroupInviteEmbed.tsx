@@ -1,16 +1,16 @@
-// Module ID: 8597
-// Function ID: 8598
+// Module ID: 8608
+// Function ID: 8609
 // Name: PremiumGroupInviteEmbed
-// Dependencies: [2194, 5238, 575, 8437, 8598, 8599, 1113, 3793, 2]
+// Dependencies: [2194, 5242, 575, 8442, 8609, 8610, 1113, 3795, 2]
 // Exports: createPremiumGroupInviteEmbed
 
-// Module 8597 (PremiumGroupInviteEmbed)
+// Module 8608 (PremiumGroupInviteEmbed)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import createStyles from "createStyles" /* 5238 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8437 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8598 */;
-import PremiumGroupUtils from "PremiumGroupUtils" /* 8599 */;
+import createStyles from "createStyles" /* 5242 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8442 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8609 */;
+import PremiumGroupUtils from "PremiumGroupUtils" /* 8610 */;
 import PremiumGroupConstants from "PremiumGroupConstants" /* 2194 */;
 import size from "module_2" /* 2 */;
 
@@ -51,7 +51,7 @@ export function createPremiumGroupInviteEmbed(message, theme, id, channel) {
       const obj = { learnMoreLinkOnClick: obj4 };
       obj4 = { action: "bindOpenUrl", url, linkColor: linkTextColor };
       const obj7 = { headerText: header, headerColor: headerTextColor, backgroundColor, borderColor: backgroundColor, headerImageUrl: assetUriForEmbed, betaPillText: str.toUpperCase(), betaPillTextColor, betaPillBackgroundColor, bodyText: body, bodyTextColor, learnMoreLink: formatToPartsResult };
-      formatToPartsResult = intl.formatToParts(tmp9(3793)["9VTnfI"], obj);
+      formatToPartsResult = intl.formatToParts(tmp9(3795)["9VTnfI"], obj);
       const intl2 = tmp6(1113).intl;
       str = intl2.string(intl3.t.oW0eUd);
       return obj7;

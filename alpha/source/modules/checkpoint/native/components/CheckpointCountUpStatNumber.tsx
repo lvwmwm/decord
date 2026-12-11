@@ -1,16 +1,16 @@
-// Module ID: 12869
-// Function ID: 12870
+// Module ID: 12886
+// Function ID: 12887
 // Name: CheckpointCountUpStatNumber
-// Dependencies: [32, 19, 17, 5239, 21, 504, 12870, 12839, 2]
+// Dependencies: [32, 19, 17, 5243, 21, 504, 12887, 12856, 2]
 // Exports: default
 
-// Module 12869 (CheckpointCountUpStatNumber)
+// Module 12886 (CheckpointCountUpStatNumber)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import CheckpointStatNumber from "CheckpointStatNumber" /* 12839 */;
+import CheckpointStatNumber from "CheckpointStatNumber" /* 12856 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5239 */;
+import AccessibilityStore from "AccessibilityStore" /* 5243 */;
 import size_mod from "module_2" /* 2 */;
 
 const CheckpointStatNumberDefault = CheckpointStatNumber;
@@ -81,13 +81,13 @@ export default function CheckpointCountUpStatNumber(start) {
   if (stateFromStores) {
     tmp5 = end;
   }
-  const tmpResult = tmp(12870);
+  const tmpResult = tmp(12887);
   const result = tmpResult.formatCheckpointStatNumber(end);
   importDefault = result;
   const items2 = [result, size];
   ({ value: tmpResult2.formatCheckpointStatNumber(tmp5), size });
   CheckpointStatNumberDefault;
-  tmpResult2 = tmp(12870);
+  tmpResult2 = tmp(12887);
   return <View style={closure_5(() => {
     let obj2;
     const obj = { width: obj2.getCheckpointStatNumberWidth(c1, size) };

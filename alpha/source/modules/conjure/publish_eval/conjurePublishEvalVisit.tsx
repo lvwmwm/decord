@@ -1,15 +1,15 @@
-// Module ID: 10852
-// Function ID: 10853
+// Module ID: 10863
+// Function ID: 10864
 // Name: conjurePublishEvalVisit
 // Dependencies: [19, 2]
 // Exports: markConjurePublishEvalShown, useConjureChatVisitOpenedAt, useConjurePublishEvalShownThisVisit, useConjurePublishEvalVisit
 
-// Module 10852 (conjurePublishEvalVisit)
+// Module 10863 (conjurePublishEvalVisit)
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
-const f99986 = (fn) => fn();
-const f99988 = () => {
+const f100129 = (fn) => fn();
+const f100131 = () => {
   let tmp2 = null;
   if (null != projectId) {
     let value = map.get(tmp);
@@ -42,16 +42,16 @@ export function useConjurePublishEvalVisit(projectId, arg1) {
         set = map.set;
         const obj = { openedAt: Date.now(), shownEvalId: null };
         const result = set(tmp, obj);
-        let item = set.forEach(f99986);
+        let item = set.forEach(f100129);
         return () => {
           set.delete(projectId);
-          const item = closure_2_2.forEach(f99986);
+          const item = closure_2_2.forEach(f100129);
         };
       }
     }
   }, items);
   react = projectId;
-  return react.useSyncExternalStore(subscribe, f99988);
+  return react.useSyncExternalStore(subscribe, f100131);
 }
 export function markConjurePublishEvalShown(arg0, publishTurnId) {
   const value = map.get(arg0);
@@ -60,12 +60,12 @@ export function markConjurePublishEvalShown(arg0, publishTurnId) {
     const obj = { shownEvalId: publishTurnId };
     const merged = Object.assign(value);
     const result = set(arg0, obj);
-    const item = set.forEach(f99986);
+    const item = set.forEach(f100129);
   }
 }
 export function useConjureChatVisitOpenedAt(projectId) {
   react = projectId;
-  const syncExternalStore = react.useSyncExternalStore(subscribe, f99988);
+  const syncExternalStore = react.useSyncExternalStore(subscribe, f100131);
   let openedAt;
   if (syncExternalStore != null) {
     openedAt = syncExternalStore.openedAt;
@@ -77,7 +77,7 @@ export function useConjureChatVisitOpenedAt(projectId) {
 }
 export function useConjurePublishEvalShownThisVisit(projectId) {
   react = projectId;
-  const syncExternalStore = react.useSyncExternalStore(subscribe, f99988);
+  const syncExternalStore = react.useSyncExternalStore(subscribe, f100131);
   let shownEvalId;
   if (syncExternalStore != null) {
     shownEvalId = syncExternalStore.shownEvalId;

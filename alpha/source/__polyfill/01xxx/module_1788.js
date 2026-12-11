@@ -8,6 +8,8 @@ import _mod1672 from "module_1672" /* 1672 */;
 import _mod1768 from "module_1768" /* 1768 */;
 import _classCallCheck from "_classCallCheck" /* 41 */;
 
+let logger;
+
 const ERROR_MESSAGES = {
   invalidPointsCount() {
     return "Invalid linear easing points count. There should be at least two points";
@@ -175,7 +177,7 @@ const items = [
           if (undefined !== x) {
             let tmp4 = x;
             if (x < num2) {
-              let logger = _mod1672.logger;
+              logger = _mod1672.logger;
               let warnResult = logger.warn(obj2.inputProgressLessThanPrecedingPoint(x, num2));
               flatMapResult[num3].x = num2;
               tmp4 = num2;

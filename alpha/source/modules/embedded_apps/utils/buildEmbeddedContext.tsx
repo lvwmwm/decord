@@ -1,19 +1,19 @@
-// Module ID: 14319
-// Function ID: 14320
+// Module ID: 14336
+// Function ID: 14337
 // Name: buildEmbeddedContext
-// Dependencies: [5086, 5432, 8425, 5087, 5433, 14320, 5439, 5434, 5159, 2]
+// Dependencies: [5090, 5436, 8430, 5091, 5437, 14337, 5443, 5438, 5163, 2]
 // Exports: default
 
-// Module 14319 (buildEmbeddedContext)
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5159 */;
-import FramesConstants from "FramesConstants" /* 5433 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5434 */;
-import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5439 */;
-import ActivityPlatform from "ActivityPlatform" /* 14320 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5086 */;
-import FramesStore from "FramesStore" /* 5432 */;
-import InteractionStore from "InteractionStore" /* 8425 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
+// Module 14336 (buildEmbeddedContext)
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5163 */;
+import FramesConstants from "FramesConstants" /* 5437 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5438 */;
+import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5443 */;
+import ActivityPlatform from "ActivityPlatform" /* 14337 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5090 */;
+import FramesStore from "FramesStore" /* 5436 */;
+import InteractionStore from "InteractionStore" /* 8430 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
 import size from "module_2" /* 2 */;
 
 const asLaunched = FramesConstants.asLaunched;

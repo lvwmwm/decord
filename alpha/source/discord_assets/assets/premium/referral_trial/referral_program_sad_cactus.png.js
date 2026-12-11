@@ -1,8 +1,8 @@
-// Module ID: 14060
-// Function ID: 14061
+// Module ID: 14077
+// Function ID: 14078
 // Dependencies: [2]
 
-// Module 14060
+// Module 14077
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/referral_trial/referral_program_sad_cactus.png.js");

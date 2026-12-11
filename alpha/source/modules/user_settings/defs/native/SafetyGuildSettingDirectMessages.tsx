@@ -1,21 +1,21 @@
-// Module ID: 18090
-// Function ID: 18091
+// Module ID: 18111
+// Function ID: 18112
 // Name: SafetyGuildSettingDirectMessages
-// Dependencies: [5109, 18082, 8475, 11857, 16836, 18085, 5062, 5666, 1113, 5791, 7359, 18091, 11856, 2]
+// Dependencies: [5113, 18103, 8480, 11870, 16855, 18106, 5066, 5669, 1113, 5794, 7364, 18112, 11869, 2]
 
-// Module 18090 (SafetyGuildSettingDirectMessages)
+// Module 18111 (SafetyGuildSettingDirectMessages)
 import intl5 from "intl" /* 1113 */;
-import UserSettings from "UserSettings" /* 5062 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5666 */;
-import AlertDefault from "Alert" /* 5791 */;
-import SettingsConstants from "SettingsConstants" /* 8475 */;
-import SettingRendererConstants from "SettingRendererConstants" /* 11857 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16836 */;
-import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 18085 */;
-import useAllowFriendsFromMutualGuildsOnly from "useAllowFriendsFromMutualGuildsOnly" /* 18091 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 18082 */;
-import SettingBuilders from "SettingBuilders" /* 11856 */;
+import UserSettings from "UserSettings" /* 5066 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
+import AlertDefault from "Alert" /* 5794 */;
+import SettingsConstants from "SettingsConstants" /* 8480 */;
+import SettingRendererConstants from "SettingRendererConstants" /* 11870 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16855 */;
+import DefultGuildsRestrictedSetting from "DefultGuildsRestrictedSetting" /* 18106 */;
+import useAllowFriendsFromMutualGuildsOnly from "useAllowFriendsFromMutualGuildsOnly" /* 18112 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import UserSettingsSafetySelectedGuildStore from "UserSettingsSafetySelectedGuildStore" /* 18103 */;
+import SettingBuilders from "SettingBuilders" /* 11869 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -132,7 +132,7 @@ let obj = {
       } else {
         sanitizedRestrictedGuilds.add(tmp);
       }
-      let RestrictedGuildIds = tmp2(5062).RestrictedGuildIds;
+      let RestrictedGuildIds = tmp2(5066).RestrictedGuildIds;
       const _Array = Array;
       RestrictedGuildIds.updateSetting(Array.from(sanitizedRestrictedGuilds));
     }

@@ -1,20 +1,20 @@
-// Module ID: 14718
-// Function ID: 14719
+// Module ID: 14735
+// Function ID: 14736
 // Name: SafetyToolsButton
-// Dependencies: [32, 19, 17, 21, 5238, 575, 11747, 11749, 1113, 11715, 5768, 11716, 11744, 8740, 14685, 10863, 2]
+// Dependencies: [32, 19, 17, 21, 5242, 575, 11759, 11761, 1113, 11727, 5771, 11728, 11756, 8751, 14702, 10874, 2]
 // Exports: SafetyToolsButton
 
-// Module 14718 (SafetyToolsButton)
+// Module 14735 (SafetyToolsButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 11715 */;
-import ChannelSafetyWarningsActionCreators from "ChannelSafetyWarningsActionCreators" /* 11716 */;
-import SafetyToolsActionCreators from "SafetyToolsActionCreators" /* 11744 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 11727 */;
+import ChannelSafetyWarningsActionCreators from "ChannelSafetyWarningsActionCreators" /* 11728 */;
+import SafetyToolsActionCreators from "SafetyToolsActionCreators" /* 11756 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

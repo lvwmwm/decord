@@ -1,9 +1,9 @@
-// Module ID: 15687
-// Function ID: 15688
+// Module ID: 15704
+// Function ID: 15705
 // Name: AutoUpdateStore
 // Dependencies: [504, 572, 2]
 
-// Module 15687 (AutoUpdateStore)
+// Module 15704 (AutoUpdateStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

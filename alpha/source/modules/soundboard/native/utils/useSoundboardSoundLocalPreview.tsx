@@ -1,14 +1,14 @@
-// Module ID: 20615
-// Function ID: 20616
+// Module ID: 20646
+// Function ID: 20647
 // Name: useSoundboardSoundLocalPreview
-// Dependencies: [19, 502, 5446, 504, 11835, 5768, 2]
+// Dependencies: [19, 502, 5450, 504, 11848, 5771, 2]
 // Exports: default
 
-// Module 20615 (useSoundboardSoundLocalPreview)
-import SoundboardActionCreators from "SoundboardActionCreators" /* 11835 */;
+// Module 20646 (useSoundboardSoundLocalPreview)
+import SoundboardActionCreators from "SoundboardActionCreators" /* 11848 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SoundboardStore from "SoundboardStore" /* 5446 */;
+import SoundboardStore from "SoundboardStore" /* 5450 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -11,7 +11,7 @@ import convertToNormalizedObject from "convertToNormalizedObject" /* 879 */;
 import DEFAULT_BREADCRUMB_LEVEL2 from "DEFAULT_BREADCRUMB_LEVEL" /* 880 */;
 
 const require = globalThis.__r;
-let _require;
+let _require, logger;
 
 const weakMap = new WeakMap();
 
@@ -100,7 +100,7 @@ export function enableSyncToNative(globalScope) {
           const NATIVE = tmp8(866).NATIVE;
           NATIVE.addBreadcrumb(lastBreadcrumb);
         } else {
-          const logger = tmp8(996).logger;
+          logger = tmp8(996).logger;
           logger.warn("[ScopeSync] Last created breadcrumb is undefined. Skipping sync to native.");
         }
         return globalScope;

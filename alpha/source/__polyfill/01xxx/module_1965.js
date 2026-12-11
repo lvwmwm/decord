@@ -33,7 +33,7 @@ setNativePropsJest.__workletHash = 9620176991482;
 setNativePropsJest.__initData = tmp2;
 if (_mod1672.IS_JEST) {
   setNativePropsJest = function setNativePropsJest() {
-    const logger = _mod1672.logger;
+    logger = _mod1672.logger;
     logger.warn("setNativeProps() is not supported with Jest.");
   };
 }

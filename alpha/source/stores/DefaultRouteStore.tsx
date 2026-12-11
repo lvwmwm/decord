@@ -1,9 +1,9 @@
-// Module ID: 5274
-// Function ID: 5275
+// Module ID: 5278
+// Function ID: 5279
 // Name: DefaultRouteStore
 // Dependencies: [1071, 504, 510, 572, 2]
 
-// Module 5274 (DefaultRouteStore)
+// Module 5278 (DefaultRouteStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

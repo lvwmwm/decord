@@ -1,18 +1,18 @@
-// Module ID: 13688
-// Function ID: 13689
+// Module ID: 13705
+// Function ID: 13706
 // Name: NewUserPermissionsOnboarding
-// Dependencies: [19, 17, 21, 5238, 6937, 575, 5759, 5773, 1113, 2]
+// Dependencies: [19, 17, 21, 5242, 6942, 575, 5762, 5776, 1113, 2]
 // Exports: default
 
-// Module 13688 (NewUserPermissionsOnboarding)
+// Module 13705 (NewUserPermissionsOnboarding)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import NavigatorConstants from "NavigatorConstants" /* 6937 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import NavigatorConstants from "NavigatorConstants" /* 6942 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let c2;
@@ -103,7 +103,7 @@ export default function NewUserPermissionsOnboarding(arg0) {
     headerInsideCard = tmp4(tmp5, obj6);
   }
   items4 = [headerInsideCard, , , , ];
-  const obj7 = { style: tmp.alertTitle, variant: "heading-lg/semibold", color: "text-default", children: title };
+  const obj7 = { style: tmp.alertTitle, variant: "heading-lg/semibold", color: "text-default", accessibilityRole: "header", children: title };
   items4[1] = React3(Text_Text.Text, obj7);
   const obj8 = { style: tmp.alertSubtitle, variant: "body-sm/medium", color: "text-default", children: subtitle };
   items4[2] = React3(Text_Text.Text, obj8);
@@ -112,13 +112,13 @@ export default function NewUserPermissionsOnboarding(arg0) {
   items5[1] = tmp12;
   const obj9 = { style: items5, children: React3(Button, obj10) };
   obj10 = { variant: "primary", size: "md", text: intl.string(intl3.t["2nYlT2"]), onPress: onAllow, loading, grow: true };
-  Button = tmp10(5773).Button;
+  Button = tmp10(5776).Button;
   intl = tmp10(1113).intl;
   items4[3] = React3(React2, obj9);
   if (showSkip) {
     const obj11 = { style: tmp.buttonWrapper, children: React3(Button2, obj12) };
     obj12 = { variant: "secondary", text: intl2.string(intl3.t["5Wxrcd"]), onPress: onDontAllow, grow: true };
-    Button2 = tmp10(5773).Button;
+    Button2 = tmp10(5776).Button;
     intl2 = tmp10(1113).intl;
     showSkip = tmp4(tmp5, obj11);
   }

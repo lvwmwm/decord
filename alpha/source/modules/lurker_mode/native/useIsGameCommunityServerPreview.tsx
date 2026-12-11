@@ -1,12 +1,12 @@
-// Module ID: 18340
-// Function ID: 18341
+// Module ID: 18361
+// Function ID: 18362
 // Name: useIsGameCommunityServerPreview
-// Dependencies: [5171, 1071, 504, 2]
+// Dependencies: [5175, 1071, 504, 2]
 // Exports: default, isGameCommunityServerPreview
 
-// Module 18340 (useIsGameCommunityServerPreview)
+// Module 18361 (useIsGameCommunityServerPreview)
 import Constants from "Constants" /* 1071 */;
-import LurkingStore from "LurkingStore" /* 5171 */;
+import LurkingStore from "LurkingStore" /* 5175 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

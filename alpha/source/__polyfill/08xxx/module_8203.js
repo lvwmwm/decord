@@ -1,18 +1,94 @@
 // Module ID: 8203
 // Function ID: 8204
-// Dependencies: [17, 26, 106, 65]
+// Dependencies: [41, 42, 93, 95, 98, 19, 8204, 21, 8111, 8118, 8119, 8125, 8206, 8127]
 
 // Module 8203
-import react_native from "react-native" /* 17 */;
-import _mod26 from "module_26" /* 26 */;
-import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;
-import module_65 from "module_65" /* 65 */;
+import Fragment from "Fragment" /* 21 */;
+import extractProps from "extractProps" /* 8118 */;
+import extractTextDefault from "extractText" /* 8125 */;
+import multiplyMatricesDefault from "multiplyMatrices" /* 8127 */;
+import _modDef8206 from "module_8206" /* 8206 */;
+import _classCallCheck from "_classCallCheck" /* 41 */;
+import _createClass from "_createClass" /* 42 */;
+import _possibleConstructorReturn from "_possibleConstructorReturn" /* 93 */;
+import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
+import _inherits from "_inherits" /* 98 */;
+import react from "react" /* 19 */;
+import TSpan from "TSpan" /* 8204 */;
 
-let point;
-const codegenNativeComponent = react_native.codegenNativeComponent;
-const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "RNSVGTextPath", directEventTypes: { topSvgLayout: { registrationName: "onSvgLayout" } }, validAttributes: point };
-point = { name: true, opacity: true, matrix: true, mask: true, markerStart: true, markerMid: true, markerEnd: true, clipPath: true, clipRule: true, responsible: true, display: true, pointerEvents: true, color: _mod26.colorAttribute, fill: true, fillOpacity: true, fillRule: true, stroke: true, strokeOpacity: true, strokeWidth: true, strokeLinecap: true, strokeLinejoin: true, strokeDasharray: true, strokeDashoffset: true, strokeMiterlimit: true, vectorEffect: true, propList: true, filter: true, fontSize: true, fontWeight: true, font: true, dx: true, dy: true, x: true, y: true, rotate: true, inlineSize: true, textLength: true, baselineShift: true, lengthAdjust: true, alignmentBaseline: true, verticalAlign: true, href: true, side: true, method: true, midLine: true, spacing: true, startOffset: true };
-const merged = Object.assign(DynamicallyInjectedByGestureHandler.ConditionallyIgnoredEventHandlers({ onSvgLayout: true }));
+const extractPropsDefault = extractProps;
 
-export default module_65.get("RNSVGTextPath", () => obj);
-export { __INTERNAL_VIEW_CONFIG };
+function _isNativeReflectConstruct() {
+  try {
+    const _Boolean = Boolean;
+    const _Reflect = Reflect;
+    const _Boolean2 = Boolean;
+    let closure_0 = !valueOf.call(Reflect.construct(Boolean, [], () => {
+
+    }));
+    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
+      return closure_0;
+    };
+    return _isNativeReflectConstruct();
+  } catch (err) {
+  }
+}
+const jsx = Fragment.jsx;
+class Text {
+  constructor() {
+    let constructResult;
+    const self = this;
+    const items = [...arguments];
+    let closure_0;
+    let tmp = _classCallCheck(this, Text);
+    const items1 = [...items];
+    let obj = _getPrototypeOf(Text);
+    const tmp2 = _getPrototypeOf;
+    const tmp3 = _possibleConstructorReturn;
+    if (_isNativeReflectConstruct()) {
+      const _Reflect = Reflect;
+      constructResult = Reflect.construct(obj, items1, tmp2(self).constructor);
+    } else {
+      constructResult = obj.apply(self, items1);
+    }
+    const tmp3Result = tmp3(self, constructResult);
+    closure_0 = tmp3Result;
+    tmp3Result.setNativeProps = (matrix) => {
+      const tmp = matrix && !matrix.matrix && closure_2_1(closure_2_2[8])(matrix);
+      if (tmp) {
+        matrix.matrix = tmp;
+      }
+      const obj = Text(closure_2_2[9]);
+      const propsAndStylesResult = obj.propsAndStyles(matrix);
+      const obj2 = Text(closure_2_2[10]);
+      assign(propsAndStylesResult, obj2.pickNotNil(closure_2_1(closure_2_2[11])(propsAndStylesResult, true)));
+      if (closure_0.root) {
+        const root = closure_0.root;
+        root.setNativeProps(propsAndStylesResult);
+      }
+    };
+    return tmp3Result;
+  }
+}
+_inherits(Text, multiplyMatricesDefault);
+const entry = {
+  key: "render",
+  value: function render() {
+    const obj = extractProps;
+    const propsAndStylesResult = obj.propsAndStyles(this.props);
+    const obj2 = { x: null, y: null };
+    const tmp2 = extractPropsDefault;
+    const merged = Object.assign(propsAndStylesResult);
+    const tmp2Result = tmp2(obj2, this);
+    const merged1 = Object.assign(tmp2Result, extractTextDefault(propsAndStylesResult, true));
+    tmp2Result.ref = this.refMethod;
+    _modDef8206;
+    const merged2 = Object.assign(tmp2Result);
+    return <tmp6 />;
+  }
+};
+let items = [entry];
+const importDefaultResultResult = _createClass(Text, items);
+importDefaultResultResult.displayName = "Text";
+
+export default importDefaultResultResult;

@@ -1,28 +1,28 @@
-// Module ID: 15772
-// Function ID: 15773
+// Module ID: 15789
+// Function ID: 15790
 // Name: Badges
-// Dependencies: [19, 17, 2196, 21, 575, 5238, 15770, 8689, 5759, 504, 7914, 12164, 15773, 1113, 15775, 15777, 14624, 10975, 9435, 1088, 2]
+// Dependencies: [19, 17, 2196, 21, 575, 5242, 15787, 8700, 5762, 504, 7919, 12179, 15790, 1113, 15792, 15794, 14641, 10986, 9446, 1088, 2]
 // Exports: BadgesContainer, CustomStatusTimestampBadge, GameTimestampBadge, MarathonBadge, NewGameBadge, ResurrectedBadge, StreakBadge, TopGameBadge, TrendingBadge
 
-// Module 15772 (Badges)
+// Module 15789 (Badges)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import intl3 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import utils from "utils" /* 8689 */;
-import TrophyIcon from "TrophyIcon" /* 9435 */;
-import RetryIcon from "RetryIcon" /* 10975 */;
-import TimerIcon2 from "TimerIcon" /* 12164 */;
-import FireIcon from "FireIcon" /* 14624 */;
-import NewUserIcon from "NewUserIcon" /* 15773 */;
-import FlashIcon from "FlashIcon" /* 15775 */;
-import TrendingType from "TrendingType" /* 15777 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import utils from "utils" /* 8700 */;
+import TrophyIcon from "TrophyIcon" /* 9446 */;
+import RetryIcon from "RetryIcon" /* 10986 */;
+import TimerIcon2 from "TimerIcon" /* 12179 */;
+import FireIcon from "FireIcon" /* 14641 */;
+import NewUserIcon from "NewUserIcon" /* 15790 */;
+import FlashIcon from "FlashIcon" /* 15792 */;
+import TrendingType from "TrendingType" /* 15794 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -31,19 +31,19 @@ let metroRequire;
 let obj2;
 let obj3;
 let tmp3;
-const GameControllerIcon = tmp3(7914);
+const GameControllerIcon = tmp3(7919);
 class ActiveTimestamp {
   constructor(entry) {
     entry = entry.entry;
     const style = entry.style;
-    obj = entry(15770);
+    obj = entry(15787);
     const now = obj.useTimestampTickedNow().now;
     const items = [entry, now];
     const children = react.useMemo(() => {
       obj = utils;
       return obj.formatActiveTimestamp(entry, now);
     }, items);
-    return closure_6(entry(5759).Text, { style, variant: "body-sm/medium", tabularNumbers: true, color: "text-feedback-positive", children });
+    return closure_6(entry(5762).Text, { style, variant: "body-sm/medium", tabularNumbers: true, color: "text-feedback-positive", children });
   }
 }
 function ContentTimestamp(entry) {
@@ -61,7 +61,7 @@ function ContentTimestamp(entry) {
     tmp7Result = tmp7(ActiveTimestamp, obj2);
   } else {
     const obj3 = { variant: "body-sm/medium", color: tmp.text, children: tmp2Result.formatEndedTimestamp(entry, tmp6) };
-    const Text = tmp2(5759).Text;
+    const Text = tmp2(5762).Text;
     tmp2Result = utils;
     tmp7Result = tmp7(Text, obj3);
   }

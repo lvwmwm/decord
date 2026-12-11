@@ -1,16 +1,16 @@
-// Module ID: 8982
-// Function ID: 8983
+// Module ID: 8993
+// Function ID: 8994
 // Name: ICYMIActionCreators
-// Dependencies: [5, 8983, 502, 1389, 1071, 559, 8979, 572, 1244, 8980, 8984, 8986, 1287, 8987, 5995, 6000, 8988, 8989, 5062, 2]
+// Dependencies: [5, 8994, 502, 1389, 1071, 559, 8990, 572, 1244, 8991, 8995, 8997, 1287, 8998, 5998, 6003, 8999, 9000, 5066, 2]
 
-// Module 8982 (ICYMIActionCreators)
+// Module 8993 (ICYMIActionCreators)
 import BackoffDefault from "Backoff" /* 559 */;
 import Constants from "Constants" /* 1071 */;
-import DiscoverRequestState from "DiscoverRequestState" /* 8979 */;
-import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 8980 */;
-import ICYMIExperiment from "ICYMIExperiment" /* 8988 */;
+import DiscoverRequestState from "DiscoverRequestState" /* 8990 */;
+import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 8991 */;
+import ICYMIExperiment from "ICYMIExperiment" /* 8999 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8983 */;
+import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8994 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore_mod from "UserStore" /* 1389 */;
 import Dispatcher_mod from "Dispatcher" /* 572 */;
@@ -87,7 +87,7 @@ let timeout = function _dispatchDiscoverPickerCommit() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -127,7 +127,7 @@ let timeout = function _dispatchDiscoverPickerCommit() {
               c5 = 0;
             }
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp17) {
           closure_4 = tmp17;
@@ -226,7 +226,7 @@ function fetchDiscoverDehydrated(arg0) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -299,7 +299,7 @@ function fetchDiscoverDehydrated(arg0) {
                   }
                 }
                 c11 = 3;
-                return { value: "JSON", done: null };
+                return { value: "IconComponent", done: "IconComponent" };
               }
             } else if (2 === c10) {
               if (arg0 === 1) {
@@ -399,7 +399,7 @@ function fetchDiscoverDehydrated(arg0) {
                     obj4.dispatch({ type: "ICYMI_SET_REFRESHING", refreshing: false });
                   }
                   c11 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "IconComponent", done: "IconComponent" };
                 }
               }
             } else if (8 === c10) {
@@ -585,7 +585,7 @@ function fetchDiscoverDehydrated(arg0) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c4;
@@ -644,7 +644,7 @@ function fetchDiscoverDehydrated(arg0) {
               closure_10 = closure_10 - 1;
               closure_1_24();
               c6 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             } else if (3 === c5) {
               if (arg0 === 1) {
                 c6 = 3;
@@ -981,7 +981,7 @@ timeout = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c3;
@@ -1096,7 +1096,7 @@ timeout = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -1174,7 +1174,7 @@ timeout = {
                 if (tmp34Result.getWaterwheelsDiscoverEnabled("fetchDehydrated")) {
                   if (obj.isDiscoverBackground) {
                     c8 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "IconComponent", done: "IconComponent" };
                   }
                   c8 = 3;
                   const obj10 = { value: fetchDiscoverDehydrated(obj), done: true };
@@ -1232,7 +1232,7 @@ timeout = {
             currentUser = 0;
           }
           c8 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp44) {
           authSessionIdHash = tmp44;
           if (0 === currentUser) {
@@ -1260,7 +1260,7 @@ timeout = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c3;
@@ -1293,7 +1293,7 @@ timeout = {
                 }
               }
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else if (1 === c4) {
             c3 = 0;
@@ -1343,7 +1343,7 @@ timeout = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c3;
@@ -1393,7 +1393,7 @@ timeout = {
             if (0 === channel_id.body.message_items.length) {
               c3 = 0;
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             } else {
               const obj9 = { type: "LOAD_ICYMI_FROM_NOTIFICATION", messageItem: channel_id.body.message_items[0] };
               const obj = message_id(closure_2[7]);
@@ -1402,7 +1402,7 @@ timeout = {
             }
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp23) {
           closure_2 = tmp23;
           if (0 === c3) {
@@ -1439,7 +1439,7 @@ timeout = {
           const obj5 = { value, done: true };
           return obj5;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let tmp30;
@@ -1513,7 +1513,7 @@ timeout = {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp30) {
           if (0 === c3) {
             c5 = 3;
@@ -1538,7 +1538,7 @@ timeout = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c3;
@@ -1590,7 +1590,7 @@ timeout = {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp21) {
           closure_2 = tmp21;
           if (0 === c3) {
@@ -1616,7 +1616,7 @@ timeout = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c3;
@@ -1668,7 +1668,7 @@ timeout = {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp21) {
           closure_2 = tmp21;
           if (0 === c3) {
@@ -1694,7 +1694,7 @@ timeout = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c3;
@@ -1753,7 +1753,7 @@ timeout = {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp24) {
           closure_2 = tmp24;
           if (0 === c3) {

@@ -1,21 +1,21 @@
-// Module ID: 12498
-// Function ID: 12499
+// Module ID: 12515
+// Function ID: 12516
 // Name: GuildEnableCommunicationAlert
-// Dependencies: [5, 32, 19, 17, 1389, 5152, 1071, 21, 5238, 8477, 5768, 1258, 12497, 5950, 1113, 5791, 5759, 5854, 10692, 2]
+// Dependencies: [5, 32, 19, 17, 1389, 5156, 1071, 21, 5242, 8482, 5771, 1258, 12514, 5953, 1113, 5794, 5762, 5857, 10701, 2]
 // Exports: default
 
-// Module 12498 (GuildEnableCommunicationAlert)
+// Module 12515 (GuildEnableCommunicationAlert)
 import react_native from "react-native" /* 17 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import CountDownDefault from "CountDown" /* 10692 */;
+import CountDownDefault from "CountDown" /* 10701 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5152 */;
+import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5156 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, dependencyMap;
@@ -69,7 +69,7 @@ export default function GuildEnableCommunicationAlert(guildId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -103,7 +103,7 @@ export default function GuildEnableCommunicationAlert(guildId) {
             intl = tmp3(c2[14]).intl;
             open("GUILD_ENABLE_COMMUNICATION_SUCCESS", obj6);
             c2 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp8) {
           c2 = 3;
@@ -116,8 +116,8 @@ export default function GuildEnableCommunicationAlert(guildId) {
   const tmp2 = closure_12();
   dependencyMap = tmp2;
   const tmp3 = userId;
-  let closure_3 = obj(userId(8477)(userId, guildId), 1)[0];
-  userId(5768)(() => {
+  let closure_3 = obj(userId(8482)(userId, guildId), 1)[0];
+  userId(5771)(() => {
     obj = AnalyticsUtilsDefault;
     const obj2 = { type: metroImportDefault, guild_id: guildId, other_user_id: userId };
     obj.track(constants.OPEN_MODAL, obj2);
@@ -134,7 +134,7 @@ export default function GuildEnableCommunicationAlert(guildId) {
     },
     children: tmp11(tmp12, obj2)
   };
-  const tmp7 = userId(5791);
+  const tmp7 = userId(5794);
   const merged1 = Object.assign(merged);
   intl = guildId(1113).intl;
   intl2 = guildId(1113).intl;
@@ -145,12 +145,12 @@ export default function GuildEnableCommunicationAlert(guildId) {
   intl3 = tmp9(1113).intl;
   obj2 = { style: tmp2.body, children: items };
   let obj3 = { style: tmp2.description, variant: "body-sm/medium", children: format(prop, obj4) };
-  const Text = tmp9(5759).Text;
+  const Text = tmp9(5762).Text;
   const intl4 = tmp9(1113).intl;
   format = intl4.format;
   prop = tmp9(1113).t["t+abNU"];
   const user = UserStore.getUser(userId);
-  const tmp3Result = tmp3(5854);
+  const tmp3Result = tmp3(5857);
   let str = tmp3Result.getName(guildId, null, user);
   tmp11 = closure_11;
   tmp12 = View;
@@ -175,7 +175,7 @@ export default function GuildEnableCommunicationAlert(guildId) {
   let obj5 = { style: items1, variant: "body-sm/medium", children: intl5.format(tmp9(1113).t.KtENkK, obj6) };
   items1 = [, ];
   ({ cta: arr2[0], description: arr2[1] } = tmp2);
-  const Text2 = tmp9(5759).Text;
+  const Text2 = tmp9(5762).Text;
   intl5 = tmp9(1113).intl;
   obj6 = { link };
   items[1] = closure_10(Text2, obj5);

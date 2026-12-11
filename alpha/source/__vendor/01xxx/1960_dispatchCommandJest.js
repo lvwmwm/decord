@@ -36,7 +36,7 @@ dispatchCommandJest.__workletHash = 26995694413;
 dispatchCommandJest.__initData = tmp2;
 if (_mod1672.IS_JEST) {
   dispatchCommandJest = function dispatchCommandJest() {
-    const logger = _mod1672.logger;
+    logger = _mod1672.logger;
     logger.warn("dispatchCommand() is not supported with Jest.");
   };
 }

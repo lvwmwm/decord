@@ -1,14 +1,14 @@
-// Module ID: 16568
-// Function ID: 16569
+// Module ID: 16586
+// Function ID: 16587
 // Name: UserProfileEditingAccessibilityUtils
-// Dependencies: [1113, 16569, 10456, 3373, 7354, 2]
-// Exports: getAvatarAccessibleValue, getAvatarDecorationAccessibleValue, getBannerAccessibleValue, getDisplayNameStyleAccessibleValue, getNameplateAccessibleValue, getPerServerFallbackA11yHint
+// Dependencies: [1113, 16587, 10465, 3375, 7359, 2]
+// Exports: getAvatarAccessibleValue, getAvatarDecorationAccessibleValue, getBannerAccessibleValue, getDisplayNameStyleAccessibleValue, getNameplateAccessibleValue, getPerServerFallbackA11yHint, getProfileEffectAccessibleValue
 
-// Module 16568 (UserProfileEditingAccessibilityUtils)
+// Module 16586 (UserProfileEditingAccessibilityUtils)
 import intl5 from "intl" /* 1113 */;
-import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7354 */;
-import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 10456 */;
-import getDisplayNameStylesFontNameDefault from "getDisplayNameStylesFontName" /* 16569 */;
+import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7359 */;
+import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 10465 */;
+import getDisplayNameStylesFontNameDefault from "getDisplayNameStylesFontName" /* 16587 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/UserProfileEditingAccessibilityUtils.tsx");
@@ -25,7 +25,7 @@ export function getDisplayNameStyleAccessibleValue(displayNameStyles) {
     let OpWJ3f = useDisplayNameStylesEffectConfigs.DISPLAY_NAME_STYLES_EFFECT_NAMES[displayNameStyles.effectId];
     const tmp7 = importDefault;
     if (OpWJ3f == null) {
-      OpWJ3f = tmp7(3373).OpWJ3f;
+      OpWJ3f = tmp7(3375).OpWJ3f;
     }
     const colors = displayNameStyles.colors;
     const stringResult1 = string(OpWJ3f);
@@ -40,17 +40,17 @@ export function getDisplayNameStyleAccessibleValue(displayNameStyles) {
     return intl.formatToPlainString(intl5.t.Igwax6, obj);
   }
 }
-export function getBannerAccessibleValue(bannerChange, currentProfileBanner) {
+export function getBannerAccessibleValue(pendingBanner, currentProfileBanner) {
   let description;
-  if (null !== bannerChange) {
-    if (undefined === bannerChange) {
+  if (null !== pendingBanner) {
+    if (undefined === pendingBanner) {
       return description;
     }
-    if (undefined === bannerChange) {
+    if (undefined === pendingBanner) {
       const intl = intl5.intl;
       description = intl.string(intl5.t.keN7ib);
     } else {
-      description = bannerChange.description;
+      description = pendingBanner.description;
     }
   }
   const intl2 = intl5.intl;
@@ -121,6 +121,30 @@ export function getNameplateAccessibleValue(arg0) {
         const string = intl.string;
         const t = intl5.t;
         productName = string(hasPendingSelection ? t.mo1Huz : t.s9kNKK);
+      }
+    }
+    return productName;
+  }
+  const intl2 = intl5.intl;
+  productName = intl2.string(intl5.t["3Xph0/"]);
+}
+export function getProfileEffectAccessibleValue(arg0) {
+  let hasPendingSelection;
+  let isPreviewingMainProfileFallback;
+  let productName;
+  let profileEffectPreview;
+  ({ productName, isPreviewingMainProfileFallback } = arg0);
+  ({ profileEffectPreview, hasPendingSelection } = arg0);
+  if (isPreviewingMainProfileFallback === undefined) {
+    isPreviewingMainProfileFallback = false;
+  }
+  if (null != profileEffectPreview) {
+    if (!isPreviewingMainProfileFallback) {
+      if (null == productName) {
+        const intl = intl5.intl;
+        const string = intl.string;
+        const t = intl5.t;
+        productName = string(hasPendingSelection ? t["1M4m8w"] : t["+Du7ua"]);
       }
     }
     return productName;

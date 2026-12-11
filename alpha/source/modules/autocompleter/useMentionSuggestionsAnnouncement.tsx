@@ -1,12 +1,12 @@
-// Module ID: 13363
-// Function ID: 13364
+// Module ID: 13380
+// Function ID: 13381
 // Name: useMentionSuggestionsAnnouncement
-// Dependencies: [19, 5245, 1113, 2]
+// Dependencies: [19, 5249, 1113, 2]
 // Exports: default
 
-// Module 13363 (useMentionSuggestionsAnnouncement)
+// Module 13380 (useMentionSuggestionsAnnouncement)
 import intl2 from "intl" /* 1113 */;
-import shared from "shared" /* 5245 */;
+import shared from "shared" /* 5249 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

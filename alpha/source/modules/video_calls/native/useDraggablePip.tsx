@@ -1,13 +1,13 @@
-// Module ID: 9935
-// Function ID: 9936
+// Module ID: 9946
+// Function ID: 9947
 // Name: useDraggablePip
-// Dependencies: [32, 9907, 9914, 1659, 5785, 1188, 9936, 7018, 1712, 5770, 2]
+// Dependencies: [32, 9918, 9925, 1659, 5788, 1188, 9947, 7023, 1712, 5773, 2]
 // Exports: useDraggablePip
 
-// Module 9935 (useDraggablePip)
-import ChannelCallStore from "ChannelCallStore" /* 9907 */;
+// Module 9946 (useDraggablePip)
+import ChannelCallStore from "ChannelCallStore" /* 9918 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import Constants from "Constants" /* 9914 */;
+import Constants from "Constants" /* 9925 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -240,7 +240,7 @@ export function useDraggablePip(size1) {
   const items16 = [closure_15, , , , ];
   const useAnimatedReaction = tmp2(1659).useAnimatedReaction;
   tmp2(1659);
-  items16[1] = tmp2(9936).cheapWorkletArrayShallowEqual;
+  items16[1] = tmp2(9947).cheapWorkletArrayShallowEqual;
   items16[2] = clamp;
   items16[3] = sharedValue1;
   items16[4] = sharedValue;
@@ -285,7 +285,7 @@ export function useDraggablePip(size1) {
   const items20 = [closure_17, , , , ];
   const useAnimatedReaction2 = tmp2(1659).useAnimatedReaction;
   tmp2(1659);
-  items20[1] = tmp2(9936).cheapWorkletArrayShallowEqual;
+  items20[1] = tmp2(9947).cheapWorkletArrayShallowEqual;
   items20[2] = clamp;
   items20[3] = sharedValue3;
   items20[4] = sharedValue2;
@@ -317,7 +317,7 @@ export function useDraggablePip(size1) {
   useDraggablePipTsx11.__workletHash = 14934070264554;
   useDraggablePipTsx11.__initData = tmp51;
   const animatedReaction2 = useAnimatedReaction2(useDraggablePipTsx10, useDraggablePipTsx11);
-  const Gesture = tmp2(7018).Gesture;
+  const Gesture = tmp2(7023).Gesture;
   const items22 = [-closure_5, closure_5];
   const items23 = [-closure_5, closure_5];
   const PanResult = Gesture.Pan();
@@ -345,7 +345,7 @@ export function useDraggablePip(size1) {
   const items26 = [closure_19, sharedValue1, derivedValue5, derivedValue3, clamp, sharedValue3, derivedValue6, derivedValue4, snapToCorners, , , , ];
   const onEnd = onUpdate(useDraggablePipTsx12).onEnd;
   onUpdate(useDraggablePipTsx12);
-  items26[9] = tmp2(5770).withSpring;
+  items26[9] = tmp2(5773).withSpring;
   items26[10] = closure_6;
   items26[11] = sharedValue;
   items26[12] = sharedValue2;
@@ -438,7 +438,7 @@ export function useDraggablePip(size1) {
   useDraggablePipTsx13.__workletHash = 12738554963651;
   useDraggablePipTsx13.__initData = tmp67;
   const onEndResult = onEnd(useDraggablePipTsx13);
-  const Gesture2 = tmp2(7018).Gesture;
+  const Gesture2 = tmp2(7023).Gesture;
   const items28 = [closure_20, onPress, ];
   const onStart = Gesture2.Tap().onStart;
   Gesture2.Tap();
@@ -454,7 +454,7 @@ export function useDraggablePip(size1) {
   useDraggablePipTsx14.__workletHash = 16181399743221;
   useDraggablePipTsx14.__initData = tmp82;
   const onStartResult = onStart(useDraggablePipTsx14);
-  const Gesture3 = tmp2(7018).Gesture;
+  const Gesture3 = tmp2(7023).Gesture;
   const items30 = [closure_21, sharedValue1, derivedValue3, derivedValue1, sharedValue3, derivedValue4, derivedValue2, derivedValue];
   _require = undefined;
   dependencyMap = undefined;

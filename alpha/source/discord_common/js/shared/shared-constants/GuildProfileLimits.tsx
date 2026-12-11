@@ -1,9 +1,9 @@
-// Module ID: 6658
-// Function ID: 6659
+// Module ID: 6661
+// Function ID: 6662
 // Name: GuildProfileLimits
 // Dependencies: [2]
 
-// Module 6658 (GuildProfileLimits)
+// Module 6661 (GuildProfileLimits)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/GuildProfileLimits.tsx");

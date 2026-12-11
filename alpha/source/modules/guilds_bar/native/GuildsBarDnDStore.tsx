@@ -1,14 +1,14 @@
-// Module ID: 18599
-// Function ID: 18600
+// Module ID: 18621
+// Function ID: 18622
 // Name: GuildsBarDnDStore
-// Dependencies: [6094, 1260, 1659, 1265, 1244, 5153, 2]
+// Dependencies: [6097, 1260, 1659, 1265, 1244, 5157, 2]
 // Exports: useFolderBGHeightOffset, useItemDragState
 
-// Module 18599 (GuildsBarDnDStore)
+// Module 18621 (GuildsBarDnDStore)
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import react_native from "react-native" /* 1265 */;
-import _slicedToArray from "_slicedToArray" /* 5153 */;
-import SortedGuildStore from "SortedGuildStore" /* 6094 */;
+import _slicedToArray from "_slicedToArray" /* 5157 */;
+import SortedGuildStore from "SortedGuildStore" /* 6097 */;
 import module_1260 from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
 
@@ -30,14 +30,14 @@ const withEqualityFn = module_1260.createWithEqualityFn((arg0, arg1) => {
   let closure_1 = arg1;
   obj = {
     dragSpecs: "Boolean",
-    overSpecs: "fileFinishedImporting",
+    overSpecs: "fileBytes",
     dropSpecs: "AnalyticEvents",
     dragRegion: obj2.makeMutable({ min: 0, max: 0 }),
     gestureState: obj3.makeMutable(obj),
     dragDropInProgress: obj4.makeMutable(false),
     listInsets: obj5.makeMutable({ start: 0, end: 0 }),
     scrollPosition: obj6.makeMutable(0),
-    windowSize: null,
+    windowSize: "\u{1F966}",
     setStateShallow(obj) {
       closure_0 = obj;
       const tmp = closure_1();
@@ -77,7 +77,7 @@ const withEqualityFn = module_1260.createWithEqualityFn((arg0, arg1) => {
       } else {
         const obj4 = dropSpecs(tmp2[3]);
         obj4.batchUpdates(() => {
-          const obj = { dropSpecs, dragSpecs: "t", overSpecs: "JSON" };
+          const obj = { dropSpecs, dragSpecs: "t", overSpecs: "IconComponent" };
           return dropSpecs(obj);
         });
         const _clearTimeout = clearTimeout;
@@ -108,7 +108,7 @@ const withEqualityFn = module_1260.createWithEqualityFn((arg0, arg1) => {
       obj.addBreadcrumb(obj2);
       if (null != dropSpecs) {
         const obj4 = react_native;
-        obj4.batchUpdates(() => closure_1_0({ dropSpecs: "useCallback" }));
+        obj4.batchUpdates(() => closure_1_0({ dropSpecs: "fileFinishedImporting" }));
         const _clearTimeout = clearTimeout;
         clearTimeout(c5);
         if (null == dragSpecs) {
@@ -149,7 +149,7 @@ export function useItemDragState(guildId, flag) {
     ({ dragSpecs, overSpecs, dropSpecs, dragDropInProgress } = arg0);
     if (null == dragSpecs) {
       if (null == dropSpecs) {
-        return { isDragTarget: false, dragState: "fileFinishedImporting", overState: "AnalyticEvents", itemSize: null, dragDropInProgress };
+        return { isDragTarget: false, dragState: "fileBytes", overState: "AnalyticEvents", itemSize: null, dragDropInProgress };
       }
     }
     let tmp2 = !closure_1;

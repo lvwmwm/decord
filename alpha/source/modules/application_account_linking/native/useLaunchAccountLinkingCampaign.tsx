@@ -1,19 +1,19 @@
-// Module ID: 19913
-// Function ID: 19914
+// Module ID: 19944
+// Function ID: 19945
 // Name: useLaunchAccountLinkingCampaign
-// Dependencies: [32, 19, 2171, 15654, 7603, 5909, 19884, 1071, 504, 1381, 7667, 2123, 7666, 7668, 2]
+// Dependencies: [32, 19, 2171, 15671, 7608, 5912, 19915, 1071, 504, 1381, 7672, 2123, 7671, 7673, 2]
 // Exports: default
 
-// Module 19913 (useLaunchAccountLinkingCampaign)
+// Module 19944 (useLaunchAccountLinkingCampaign)
 import Constants from "Constants" /* 1071 */;
-import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7603 */;
-import useAuthorizationApp from "useAuthorizationApp" /* 7666 */;
+import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7608 */;
+import useAuthorizationApp from "useAuthorizationApp" /* 7671 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15654 */;
-import ConsentStore from "ConsentStore" /* 5909 */;
-import AccountLinkingCampaignStore from "AccountLinkingCampaignStore" /* 19884 */;
+import LocalAppDetectionStore from "LocalAppDetectionStore" /* 15671 */;
+import ConsentStore from "ConsentStore" /* 5912 */;
+import AccountLinkingCampaignStore from "AccountLinkingCampaignStore" /* 19915 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -83,9 +83,9 @@ export default function useLaunchAccountLinkingCampaign(disableFetch) {
       return () => clearTimeout(closure_0);
     }
   }, items2);
-  const tmp4 = first(7667);
+  const tmp4 = first(7672);
   const tmp4Result = tmp4(stateFromStoresArray.map((applicationId) => applicationId.applicationId), disableFetch);
-  const tmp5 = first(7667);
+  const tmp5 = first(7672);
   tmp5(tmp4Result.map((linkedGames) => {
     let id;
     if (linkedGames != null) {

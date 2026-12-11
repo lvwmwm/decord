@@ -1,16 +1,16 @@
-// Module ID: 13335
-// Function ID: 13336
+// Module ID: 13352
+// Function ID: 13353
 // Name: SuggestedSearchActionCreators
-// Dependencies: [5, 13291, 13292, 1071, 559, 13315, 13318, 572, 1287, 2]
+// Dependencies: [5, 13308, 13309, 1071, 559, 13332, 13335, 572, 1287, 2]
 // Exports: advanceSuggestedSearches, fetchInitialSuggestedSearches
 
-// Module 13335 (SuggestedSearchActionCreators)
+// Module 13352 (SuggestedSearchActionCreators)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SmartSearchExperiments from "SmartSearchExperiments" /* 13315 */;
+import SmartSearchExperiments from "SmartSearchExperiments" /* 13332 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SuggestedSearchStore from "SuggestedSearchStore" /* 13291 */;
-import SmartSearchConstants from "SmartSearchConstants" /* 13292 */;
+import SuggestedSearchStore from "SuggestedSearchStore" /* 13308 */;
+import SmartSearchConstants from "SmartSearchConstants" /* 13309 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -51,7 +51,7 @@ let obj = function _performSuggestedSearchesFetch() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -83,7 +83,7 @@ let obj = function _performSuggestedSearchesFetch() {
               suggestedSearches = undefined;
               c8 = 1;
               c9 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else if (1 === c8) {
             if (arg0 === 1) {
@@ -153,7 +153,7 @@ let obj = function _performSuggestedSearchesFetch() {
               c7 = 0;
             }
             c9 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp29) {
           closure_6 = tmp29;
@@ -185,7 +185,7 @@ obj = function _fetchInitialSuggestedSearches() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -218,7 +218,7 @@ obj = function _fetchInitialSuggestedSearches() {
           return obj;
         }
         c2 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp9) {
         c2 = 3;
         throw tmp9;

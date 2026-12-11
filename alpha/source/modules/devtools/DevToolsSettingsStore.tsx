@@ -1,12 +1,12 @@
-// Module ID: 9725
-// Function ID: 9726
+// Module ID: 9736
+// Function ID: 9737
 // Name: DevToolsSettingsStore
-// Dependencies: [9726, 504, 572, 2]
+// Dependencies: [9737, 504, 572, 2]
 
-// Module 9725 (DevToolsSettingsStore)
+// Module 9736 (DevToolsSettingsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9726 */;
+import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9737 */;
 import size from "module_2" /* 2 */;
 
 let obj = { sidebarWidth: 460, lastOpenTabId: null, lastOpenSubTabId: null, displayTools: false, showDevWidget: false, devWidgetPosition: { x: 0, y: 0 }, sortedScreenKeys: [] };

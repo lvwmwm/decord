@@ -1,19 +1,19 @@
-// Module ID: 19977
-// Function ID: 19978
+// Module ID: 20008
+// Function ID: 20009
 // Name: conjureAppPictureInPictureActions
-// Dependencies: [5432, 5421, 5433, 7823, 16437, 10820, 1113, 4379, 14719, 13831, 13832, 13834, 7701, 13864, 2]
+// Dependencies: [5436, 5425, 5437, 7828, 16455, 10829, 1113, 4381, 14736, 13848, 13849, 13851, 7706, 13881, 2]
 // Exports: openConjureAppPictureInPictureFrame, showConjureAppPictureInPictureActions
 
-// Module 19977 (conjureAppPictureInPictureActions)
-import _modDef4379 from "module_4379" /* 4379 */;
-import FramesConstants from "FramesConstants" /* 5433 */;
-import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7701 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7823 */;
-import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 10820 */;
-import closeFrameDefault from "closeFrame" /* 13834 */;
-import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 13864 */;
-import FramesStore from "FramesStore" /* 5432 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5421 */;
+// Module 20008 (conjureAppPictureInPictureActions)
+import _modDef4381 from "module_4381" /* 4381 */;
+import FramesConstants from "FramesConstants" /* 5437 */;
+import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7706 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7828 */;
+import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 10829 */;
+import closeFrameDefault from "closeFrame" /* 13851 */;
+import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 13881 */;
+import FramesStore from "FramesStore" /* 5436 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -21,15 +21,15 @@ let _require;
 
 let tmp;
 let tmp3;
-const getConjureAppSoundButtonDefault = tmp3(13831);
-const conjureBackgroundFrames = tmp(16437);
+const getConjureAppSoundButtonDefault = tmp3(13848);
+const conjureBackgroundFrames = tmp(16455);
 function getConjureAppPictureInPictureActions(id, appName, arg2) {
   let intl;
   let intl2;
   let obj2;
   _require = id;
   let obj = {
-    label: intl.formatToPlainString(_modDef4379.dPf03z, obj2),
+    label: intl.formatToPlainString(_modDef4381.dPf03z, obj2),
     IconComponent: require("WindowLaunchIcon").WindowLaunchIcon,
     onPress() {
       const obj = conjurePreviewSurface;
@@ -56,7 +56,7 @@ function getConjureAppPictureInPictureActions(id, appName, arg2) {
   const push = items.push;
   const obj3 = {
     label: intl2.string(tmp(1113).t.VkMnR2),
-    IconComponent: tmp(13832).DoorExitIcon,
+    IconComponent: tmp(13849).DoorExitIcon,
     isDestructive: true,
     onPress() {
       return closeFrameDefault(id.id);

@@ -1,13 +1,13 @@
-// Module ID: 19694
-// Function ID: 19695
+// Module ID: 19725
+// Function ID: 19726
 // Name: NitroBadgeUnhiddenCoachmark
-// Dependencies: [19, 1071, 5084, 19691, 1113, 5947, 2195, 11525, 2]
+// Dependencies: [19, 1071, 5088, 19722, 1113, 5950, 2195, 11537, 2]
 // Exports: default
 
-// Module 19694 (NitroBadgeUnhiddenCoachmark)
+// Module 19725 (NitroBadgeUnhiddenCoachmark)
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5084 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5088 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -25,7 +25,7 @@ export default function NitroBadgeUnhiddenCoachmark(markAsDismissed) {
   let visible;
   ({ targetRef, visible } = markAsDismissed);
   markAsDismissed = markAsDismissed.markAsDismissed;
-  const tmp = markAsDismissed(19691)(targetRef, visible);
+  const tmp = markAsDismissed(19722)(targetRef, visible);
   dependencyMap = tmp;
   const items = [visible, tmp, markAsDismissed];
   const memo = react.useMemo(() => {
@@ -55,7 +55,7 @@ export default function NitroBadgeUnhiddenCoachmark(markAsDismissed) {
     intl3 = intl4.intl;
     return obj;
   }, items);
-  let obj = visible(11525);
+  let obj = visible(11537);
   const coachmark = obj.useCoachmark(targetRef, memo);
   return null;
 };

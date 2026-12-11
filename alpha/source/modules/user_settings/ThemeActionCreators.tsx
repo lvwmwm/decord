@@ -1,10 +1,10 @@
-// Module ID: 5297
-// Function ID: 5298
+// Module ID: 5301
+// Function ID: 5302
 // Name: ThemeActionCreators
 // Dependencies: [1195, 1196, 572, 1232, 2]
 // Exports: clearSyncedClientThemes, clearThemeOverride, refreshTheme, setSameAsDeviceThemeEnabled, setSystemTheme, setSystemThemeIfNeeded, setThemeOverride, setUseSystemTheme, updateSyncedClientTheme, updateThemePreferences
 
-// Module 5297 (ThemeActionCreators)
+// Module 5301 (ThemeActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ThemeConstants from "ThemeConstants" /* 1196 */;
 import getSystemThemeDefault from "getSystemTheme" /* 1232 */;

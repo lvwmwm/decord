@@ -1,13 +1,13 @@
-// Module ID: 21052
-// Function ID: 21053
+// Module ID: 21084
+// Function ID: 21085
 // Name: BackgroundSync
-// Dependencies: [5813, 502, 2124, 3, 5133, 20250, 2]
+// Dependencies: [5816, 502, 2124, 3, 5137, 20281, 2]
 
-// Module 21052 (BackgroundSync)
+// Module 21084 (BackgroundSync)
 import LoggerDefault from "Logger" /* 3 */;
-import DatabaseManagerDefault from "DatabaseManager" /* 5133 */;
-import background_sync_BackgroundSync from "background_sync/BackgroundSync" /* 20250 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5813 */;
+import DatabaseManagerDefault from "DatabaseManager" /* 5137 */;
+import background_sync_BackgroundSync from "background_sync/BackgroundSync" /* 20281 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
 import size from "module_2" /* 2 */;
@@ -17,7 +17,6 @@ let closure_6 = tmp;
 let result = size.fileFinishedImporting("modules/headless_tasks/android/BackgroundSync.tsx");
 
 export default function(arg0) {
-  let logger;
   let resolved;
   let closure_0 = arg0;
   if ("active" === AppStateStore.getState()) {

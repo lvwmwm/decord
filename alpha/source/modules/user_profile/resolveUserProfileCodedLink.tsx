@@ -1,16 +1,16 @@
-// Module ID: 20358
-// Function ID: 20359
+// Module ID: 20389
+// Function ID: 20390
 // Name: resolveUserProfileCodedLink
-// Dependencies: [5, 5087, 7842, 1088, 559, 572, 8790, 1287, 11873, 5357, 13031, 2]
+// Dependencies: [5, 5091, 7847, 1088, 559, 572, 8801, 1287, 11886, 5361, 13048, 2]
 // Exports: default
 
-// Module 20358 (resolveUserProfileCodedLink)
+// Module 20389 (resolveUserProfileCodedLink)
 import BackoffDefault from "Backoff" /* 559 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import maybeFetchUserProfile from "maybeFetchUserProfile" /* 8790 */;
+import maybeFetchUserProfile from "maybeFetchUserProfile" /* 8801 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import UserProfileStore from "UserProfileStore" /* 7842 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import UserProfileStore from "UserProfileStore" /* 7847 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
@@ -91,7 +91,7 @@ let obj = function _runLookup() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c6;
@@ -146,7 +146,7 @@ let obj = function _runLookup() {
           c6 = 0;
         }
         c7 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp13) {
         closure_5 = tmp13;
         if (0 === c6) {
@@ -248,7 +248,7 @@ export default function resolveUserProfileCodedLink(id, arg1) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           let c3;
@@ -290,7 +290,7 @@ export default function resolveUserProfileCodedLink(id, arg1) {
               const pendingLookupKeys = closure_128_3.pendingLookupKeys;
               pendingLookupKeys.delete(closure_128_2);
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } catch (tmp22) {
             closure_2 = tmp22;

@@ -1,108 +1,26 @@
 // Module ID: 16310
 // Function ID: 16311
-// Dependencies: [41, 42]
-// Exports: memoize
+// Dependencies: [16311, 16315, 16318]
 
 // Module 16310
-import _createClassDefault from "_createClass" /* 42 */;
-import _classCallCheck from "_classCallCheck" /* 41 */;
+import _mod16311 from "module_16311" /* 16311 */;
+import _mod16315 from "module_16315" /* 16315 */;
+import _mod16318 from "module_16318" /* 16318 */;
 
-function monadic(call, get, fn, num) {
-  let tmp2 = num;
-  const tmp = null == num || typeof num === "number" || typeof num === "boolean";
-  if (!tmp) {
-    tmp2 = fn(num);
-  }
-  let value = get.get(tmp2);
-  if (undefined === value) {
-    const callResult = call.call(this, num);
-    const result = get.set(tmp2, callResult);
-    value = callResult;
-  }
-  return value;
-}
-function variadic(apply, get, fn) {
-  const callResult = slice.call(arguments, 3);
-  const tmp2 = fn(callResult);
-  let value = get.get(tmp2);
-  if (undefined === value) {
-    const self = this;
-    const applyResult = apply.apply(this, callResult);
-    const result = get.set(tmp2, applyResult);
-    value = applyResult;
-  }
-  return value;
-}
-function strategyDefault(c165, cache) {
-  cache = cache.cache;
-  const obj = 1 === c165.length ? monadic : variadic;
-  return obj.bind(this, c165, cache.create(), cache.serializer);
-}
-function serializerDefault() {
-  return JSON.stringify(arguments);
-}
-class ObjectWithoutPrototypeCache {
-  constructor() {
-    _classCallCheck(this, ObjectWithoutPrototypeCache);
-    this.cache = Object.create(null);
-  }
-}
-const entry = {
-  key: "get",
-  value: function get(arg0) {
-    return this.cache[arg0];
-  }
-};
-const items = [
-  entry,
-  {
-    key: "set",
-    value: function set(arg0, arg1) {
-      this.cache[arg0] = arg1;
-    }
-  }
-];
-let closure_5 = _createClassDefault(ObjectWithoutPrototypeCache, items);
-let closure_6 = {
-  create() {
-    const tmp = new closure_5();
-    return tmp;
-  }
-};
-let obj = {
-  variadic: function strategyVariadic(c165, cache) {
-    cache = cache.cache;
-    return variadic.bind(this, c165, cache.create(), cache.serializer);
-  },
-  monadic: function strategyMonadic(c165, cache) {
-    cache = cache.cache;
-    return monadic.bind(this, c165, cache.create(), cache.serializer);
-  }
-};
+const obj = {};
+const _URL = _mod16311.URL;
+_URL.install(obj);
+const _URLSearchParams = _mod16311.URLSearchParams;
+_URLSearchParams.install(obj);
+({ URL: exports.URL, URLSearchParams: exports.URLSearchParams } = obj);
 
-export function memoize(arg0, cache) {
-  const tmp = cache;
-  if (tmp) {
-    if (cache.cache) {
-      cache = cache.cache;
-    }
-    if (cache) {
-      let serializer;
-      if (cache.serializer) {
-        serializer = cache.serializer;
-      }
-      if (cache) {
-        let strategy;
-        if (cache.strategy) {
-          strategy = cache.strategy;
-        }
-        const obj = { cache, serializer };
-        return strategy(arg0, obj);
-      }
-      strategy = strategyDefault;
-    }
-    serializer = serializerDefault;
-  }
-  cache = closure_6;
-}
-export const strategies = obj;
+export const parseURL = _mod16315.parseURL;
+export const basicURLParse = _mod16315.basicURLParse;
+export const serializeURL = _mod16315.serializeURL;
+export const serializeHost = _mod16315.serializeHost;
+export const serializeInteger = _mod16315.serializeInteger;
+export const serializeURLOrigin = _mod16315.serializeURLOrigin;
+export const setTheUsername = _mod16315.setTheUsername;
+export const setThePassword = _mod16315.setThePassword;
+export const cannotHaveAUsernamePasswordPort = _mod16315.cannotHaveAUsernamePasswordPort;
+export const percentDecode = _mod16318.percentDecode;

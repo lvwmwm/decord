@@ -1,9 +1,9 @@
-// Module ID: 7865
-// Function ID: 7866
+// Module ID: 7870
+// Function ID: 7871
 // Name: ConjureRemixStore
 // Dependencies: [504, 572, 2]
 
-// Module 7865 (ConjureRemixStore)
+// Module 7870 (ConjureRemixStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
@@ -11,6 +11,8 @@ import size from "module_2" /* 2 */;
 const map = new Map();
 const map1 = new Map();
 const set = new Set();
+let items = [];
+let closure_4 = items;
 const Store = get_initializedDefault.Store;
 class ConjureRemixStore extends Store {
   getFailure(arg0) {
@@ -25,6 +27,9 @@ class ConjureRemixStore extends Store {
   }
   isStarting(arg0) {
     return set.has(arg0);
+  }
+  getOfferedCopyWidgetApplicationIds() {
+    return closure_4;
   }
 }
 const prototype = ConjureRemixStore.prototype;
@@ -63,6 +68,32 @@ const obj = {
       deleteResult = obj.delete(projectId);
     }
     return deleteResult;
+  },
+  CONJURE_COPY_WIDGET_OFFER_SET: function handleCopyWidgetOfferSet(applicationId) {
+    applicationId = applicationId.applicationId;
+    const offered = applicationId.offered;
+    let flag = closure_4.includes(applicationId) !== offered;
+    if (flag) {
+      let found;
+      if (offered) {
+        items = [];
+        items[HermesBuiltin.arraySpread(items, closure_4, 0)] = applicationId;
+        found = items;
+      } else {
+        found = arr.filter((item) => item !== applicationId);
+      }
+      closure_4 = found;
+      flag = true;
+    }
+    return flag;
+  },
+  LOGOUT: function handleLogout() {
+    let flag = 0 !== closure_4.length;
+    if (flag) {
+      closure_4 = items;
+      flag = true;
+    }
+    return flag;
   }
 };
 const conjureRemixStore = new ConjureRemixStore(DispatcherDefault, obj);

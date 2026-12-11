@@ -1,18 +1,18 @@
-// Module ID: 20362
-// Function ID: 20363
+// Module ID: 20393
+// Function ID: 20394
 // Name: resolveMessageInvite
-// Dependencies: [32, 5, 5857, 1071, 3, 15113, 5858, 510, 7978, 13031, 2]
+// Dependencies: [32, 5, 5860, 1071, 3, 15128, 5861, 510, 7983, 13048, 2]
 // Exports: default, isMessageInviteBudgetSpent, watchMessageInvite
 
-// Module 20362 (resolveMessageInvite)
+// Module 20393 (resolveMessageInvite)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage2 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1071 */;
-import InviteCodeUtils from "InviteCodeUtils" /* 5858 */;
-import inviteLookupCooldown from "inviteLookupCooldown" /* 15113 */;
+import InviteCodeUtils from "InviteCodeUtils" /* 5861 */;
+import inviteLookupCooldown from "inviteLookupCooldown" /* 15128 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import InviteStore from "InviteStore" /* 5857 */;
+import InviteStore from "InviteStore" /* 5860 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -309,7 +309,7 @@ function isMessageInviteLookupPending(inviteKey) {
 }
 function tryReserve(arg0, arg1, aborted) {
   let closure_0;
-  const f121888 = (fn) => {
+  const f122078 = (fn) => {
     inviteKey = fn;
     function abort() {
       set.delete(obj);
@@ -376,7 +376,7 @@ function tryReserve(arg0, arg1, aborted) {
             let closure_1 = aborted;
             const self3 = this;
             const self4 = this;
-            str4 = new Promise(f121888);
+            str4 = new Promise(f122078);
           } else {
             str4 = "reserved";
             if (length + tmp3.size >= tmp10) {
@@ -384,7 +384,7 @@ function tryReserve(arg0, arg1, aborted) {
               closure_1 = aborted;
               const self = this;
               const self2 = this;
-              str4 = new Promise(f121888);
+              str4 = new Promise(f122078);
             }
           }
           str3 = str4;
@@ -410,7 +410,7 @@ let obj = function _resolveMessageInvite() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -488,7 +488,7 @@ obj = function _resolveWithReservation() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -704,7 +704,6 @@ export default function resolveMessageInvite() {
   return obj(...arguments);
 };
 export function watchMessageInvite(arg0, extraOptions, arg2, arg3) {
-  let logger;
   let closure_0 = arg0;
   let closure_1 = arg2;
   let closure_2 = arg3;
@@ -728,7 +727,7 @@ export function watchMessageInvite(arg0, extraOptions, arg2, arg3) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c2;
@@ -807,7 +806,7 @@ export function watchMessageInvite(arg0, extraOptions, arg2, arg3) {
             }
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp54) {
           if (0 === c2) {
             c4 = 3;
@@ -864,7 +863,7 @@ export function watchMessageInvite(arg0, extraOptions, arg2, arg3) {
   if (signal != null) {
     const listener = signal.addEventListener("abort", cancelOrphanedLookup, { once: true });
   }
-  const f121890 = () => {
+  const f122080 = () => {
     const signal = obj.signal;
     const tmp = obj;
     if (signal != null) {
@@ -890,7 +889,7 @@ export function watchMessageInvite(arg0, extraOptions, arg2, arg3) {
   retry();
   return () => {
     abortController.abort();
-    f121890();
+    f122080();
     set1.delete(retry);
     const tmp4 = 0 === set1.size && null != c3;
     if (tmp4) {

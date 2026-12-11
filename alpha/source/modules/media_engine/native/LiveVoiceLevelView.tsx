@@ -1,12 +1,12 @@
-// Module ID: 13419
-// Function ID: 13420
+// Module ID: 13436
+// Function ID: 13437
 // Name: LiveVoiceLevelView
-// Dependencies: [19, 21, 13420, 2]
+// Dependencies: [19, 21, 13437, 2]
 // Exports: default
 
-// Module 13419 (LiveVoiceLevelView)
+// Module 13436 (LiveVoiceLevelView)
 import Fragment from "Fragment" /* 21 */;
-import LiveVoiceLevelViewNativeComponentDefault from "LiveVoiceLevelViewNativeComponent" /* 13420 */;
+import LiveVoiceLevelViewNativeComponentDefault from "LiveVoiceLevelViewNativeComponent" /* 13437 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

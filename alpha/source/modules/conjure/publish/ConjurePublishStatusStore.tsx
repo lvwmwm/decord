@@ -1,14 +1,14 @@
-// Module ID: 7820
-// Function ID: 7821
+// Module ID: 7825
+// Function ID: 7826
 // Name: ConjurePublishStatusStore
-// Dependencies: [5421, 504, 558, 7821, 572, 2]
+// Dependencies: [5425, 504, 558, 7826, 572, 2]
 
-// Module 7820 (ConjurePublishStatusStore)
+// Module 7825 (ConjurePublishStatusStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import shallowEqual from "shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureViewsStatus from "conjureViewsStatus" /* 7821 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5421 */;
+import conjureViewsStatus from "conjureViewsStatus" /* 7826 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
 import size from "module_2" /* 2 */;
 
 const map = new Map();

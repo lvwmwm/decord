@@ -1,33 +1,33 @@
-// Module ID: 19831
-// Function ID: 19832
+// Module ID: 19862
+// Function ID: 19863
 // Name: PictureInPictureGlobal
-// Dependencies: [32, 19, 17, 5086, 5431, 9926, 502, 2137, 1071, 5445, 21, 5238, 1188, 575, 9931, 504, 9917, 9916, 9113, 9930, 9948, 9933, 8967, 14241, 14245, 14253, 14266, 14298, 9906, 14242, 9929, 10902, 1659, 5785, 6937, 19832, 1634, 2]
+// Dependencies: [32, 19, 17, 5090, 5435, 9937, 502, 2137, 1071, 5449, 21, 5242, 1188, 575, 9942, 504, 9928, 9927, 9124, 9941, 9959, 9944, 8978, 14258, 14262, 14270, 14283, 14315, 9917, 14259, 9940, 10913, 1659, 5788, 6942, 19863, 1634, 2]
 // Exports: default
 
-// Module 19831 (PictureInPictureGlobal)
+// Module 19862 (PictureInPictureGlobal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import CallConstants from "CallConstants" /* 5445 */;
-import timing_timing from "timing/timing" /* 5785 */;
-import NavigatorConstants from "NavigatorConstants" /* 6937 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9113 */;
-import transitionToActivityDefault from "transitionToActivity" /* 9906 */;
-import ChannelRTCParticipants from "ChannelRTCParticipants" /* 9917 */;
-import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 9926 */;
-import PictureInPictureDefault from "PictureInPicture" /* 9929 */;
-import isChannelFocused from "isChannelFocused" /* 10902 */;
-import getPIPBottomOffsetForPIPMode from "getPIPBottomOffsetForPIPMode" /* 19832 */;
+import CallConstants from "CallConstants" /* 5449 */;
+import timing_timing from "timing/timing" /* 5788 */;
+import NavigatorConstants from "NavigatorConstants" /* 6942 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9124 */;
+import transitionToActivityDefault from "transitionToActivity" /* 9917 */;
+import ChannelRTCParticipants from "ChannelRTCParticipants" /* 9928 */;
+import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 9937 */;
+import PictureInPictureDefault from "PictureInPicture" /* 9940 */;
+import isChannelFocused from "isChannelFocused" /* 10913 */;
+import getPIPBottomOffsetForPIPMode from "getPIPBottomOffsetForPIPMode" /* 19863 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5086 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5431 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5090 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5435 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import native_mod from "native" /* 1188 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -234,11 +234,11 @@ let closure_19 = react.memo(function PIPContentContainer(channel) {
   let constants;
   let tmp2;
   let tmp3;
-  const f120511 = () => constants.TOP_RIGHT;
+  const f120701 = () => constants.TOP_RIGHT;
   channel = channel.channel;
-  [tmp2, tmp3] = react.useState(f120511);
+  [tmp2, tmp3] = react.useState(f120701);
   const obj = { channel, preferredPosition: tmp2, onMove: tmp3, children: closure_15(closure_18, { channel }) };
-  _slicedToArray(react.useState(f120511), 2);
+  _slicedToArray(react.useState(f120701), 2);
   const tmp4 = PictureInPictureDefault;
   return closure_15(tmp4, obj);
 });

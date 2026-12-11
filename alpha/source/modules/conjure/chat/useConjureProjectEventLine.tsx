@@ -1,13 +1,13 @@
-// Module ID: 19257
-// Function ID: 19258
+// Module ID: 19286
+// Function ID: 19287
 // Name: useConjureProjectEventLine
-// Dependencies: [19, 5109, 1389, 11900, 504, 5293, 19258, 1113, 4379, 2]
+// Dependencies: [19, 5113, 1389, 11913, 504, 5297, 19287, 1113, 4381, 2]
 // Exports: default
 
-// Module 19257 (useConjureProjectEventLine)
-import conjureMessageAuthors from "conjureMessageAuthors" /* 11900 */;
+// Module 19286 (useConjureProjectEventLine)
+import conjureMessageAuthors from "conjureMessageAuthors" /* 11913 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5109 */;
+import GuildStore from "GuildStore" /* 5113 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
@@ -192,10 +192,10 @@ export default function useConjureProjectEventLine(arg0, actor_user_id, arg2) {
   } else if ("remixed" === type) {
     const intl3 = tmp2(tmp3[7]).intl;
     const obj15 = { source: actor_user_id.source_name };
-    return intl3.format(require("module_4379").mHCXtm, obj15);
+    return intl3.format(require("module_4381").mHCXtm, obj15);
   } else if ("voice_channel_pin" === type) {
     const intl2 = tmp2(tmp3[7]).intl;
-    return intl2.string(require("module_4379").UGAfl9);
+    return intl2.string(require("module_4381").UGAfl9);
   } else {
     return "staff_notice" === type ? actor_user_id.message : undefined;
   }

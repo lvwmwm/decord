@@ -1,20 +1,20 @@
-// Module ID: 15926
-// Function ID: 15927
+// Module ID: 15944
+// Function ID: 15945
 // Name: AddToWishlistItemCard
-// Dependencies: [5, 32, 19, 17, 1071, 21, 5238, 575, 15924, 8776, 8768, 1258, 8788, 5950, 1113, 8777, 8857, 2]
+// Dependencies: [5, 32, 19, 17, 1071, 21, 5242, 575, 15942, 8787, 8779, 1258, 8799, 5953, 1113, 8788, 8868, 2]
 // Exports: default
 
-// Module 15926 (AddToWishlistItemCard)
+// Module 15944 (AddToWishlistItemCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import HeartOutlineIcon2 from "HeartOutlineIcon" /* 8768 */;
-import SKUPreviewDefault from "SKUPreview" /* 8776 */;
+import HeartOutlineIcon2 from "HeartOutlineIcon" /* 8779 */;
+import SKUPreviewDefault from "SKUPreview" /* 8787 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let c4;
@@ -85,7 +85,7 @@ export default function AddToWishlistItemCard(sku) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c3;
@@ -150,7 +150,7 @@ export default function AddToWishlistItemCard(sku) {
           closure_128_7(false);
         }
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp33) {
         analyticsLocations = tmp33;
         if (0 === c3) {

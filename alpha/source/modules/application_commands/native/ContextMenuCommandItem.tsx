@@ -1,20 +1,20 @@
-// Module ID: 19772
-// Function ID: 19773
+// Module ID: 19803
+// Function ID: 19804
 // Name: ContextMenuCommandItem
-// Dependencies: [19, 17, 21, 5238, 575, 6851, 12, 1113, 13187, 5955, 2123, 5966, 2]
+// Dependencies: [19, 17, 21, 5242, 575, 6856, 12, 1113, 13204, 5958, 2123, 5969, 2]
 // Exports: ContextMenuCommandAppItem, ContextMenuCommandEmptyItem, ContextMenuCommandLoadingItem, default
 
-// Module 19772 (ContextMenuCommandItem)
+// Module 19803 (ContextMenuCommandItem)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import FastImageDefault from "FastImage" /* 5955 */;
-import TableRow2 from "TableRow" /* 6851 */;
-import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13187 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import TableRow2 from "TableRow" /* 6856 */;
+import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13204 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj2;
@@ -61,13 +61,13 @@ export default function ContextMenuCommandItem(item) {
     const obj = { applicationName: name, commandName: tmp.displayName };
     return formatToPlainString(Pk4Mz3, obj);
   }, items);
-  let obj = item(13187);
+  let obj = item(13204);
   const applicationCommandsIconSource = obj.getApplicationCommandsIconSource(section);
   let tmp8Result = null != applicationCommandsIconSource;
-  const TableRow = item(6851).TableRow;
+  const TableRow = item(6856).TableRow;
   if (tmp8Result) {
     const obj3 = { style: tmp.commandIcon, source: applicationCommandsIconSource };
-    tmp8Result = tmp8(section(5955), obj3);
+    tmp8Result = tmp8(section(5958), obj3);
   }
   return <TableRow accessibilityLabel={memo} onPress={onPress} label={item.displayName} icon={tmp8Result} trailing={null} start={start} end={end} />;
 };

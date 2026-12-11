@@ -1,27 +1,27 @@
-// Module ID: 17466
-// Function ID: 17467
+// Module ID: 17487
+// Function ID: 17488
 // Name: DisplayNameStylesGummyColorPickerSheet
-// Dependencies: [32, 19, 17, 1398, 17467, 1071, 21, 1397, 5238, 575, 10456, 1400, 17468, 558, 5670, 17469, 1258, 5668, 7647, 17463, 5773, 1113, 17472, 16652, 2]
+// Dependencies: [32, 19, 17, 1398, 17488, 1071, 21, 1397, 5242, 575, 10465, 1400, 17489, 558, 5673, 17490, 1258, 5671, 7652, 17484, 5776, 1113, 17493, 16674, 2]
 // Exports: default
 
-// Module 17466 (DisplayNameStylesGummyColorPickerSheet)
+// Module 17487 (DisplayNameStylesGummyColorPickerSheet)
 import shallowEqual from "shallowEqual" /* 558 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1398 */;
 import DisplayNameEffect from "DisplayNameEffect" /* 1400 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
-import HapticUtils from "HapticUtils" /* 5670 */;
-import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 10456 */;
-import DisplayNameStylesColorPickerConstants from "DisplayNameStylesColorPickerConstants" /* 17467 */;
-import showGummyCustomColorSheetDefault from "showGummyCustomColorSheet" /* 17469 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import HapticUtils from "HapticUtils" /* 5673 */;
+import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 10465 */;
+import DisplayNameStylesColorPickerConstants from "DisplayNameStylesColorPickerConstants" /* 17488 */;
+import showGummyCustomColorSheetDefault from "showGummyCustomColorSheet" /* 17490 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1397 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -39,8 +39,8 @@ let obj5;
 let size;
 let tmp2;
 const intl3 = tmp2(1113);
-const components_Button_Button = tmp2(5773);
-const Sheet_BottomSheet = tmp2(7647);
+const components_Button_Button = tmp2(5776);
+const Sheet_BottomSheet = tmp2(7652);
 ({ View: hasOwnProperty, Pressable: metroRequire, StyleSheet } = react_native);
 let closure_7 = DisplayNameStylesConstants.DISPLAY_NAME_STYLES_GUMMY_PRESETS;
 const SHEET_CONTENT_MAX_WIDTH = DisplayNameStylesColorPickerConstants.SHEET_CONTENT_MAX_WIDTH;
@@ -94,7 +94,7 @@ export default function DisplayNameStylesGummyColorPickerSheet(arg0) {
   }), 2);
   colors = tmp6[0];
   let closure_5 = tmp6[1];
-  const tmp8 = onSelectColors(17468);
+  const tmp8 = onSelectColors(17489);
   const tmp8Result = tmp8(DisplayNameEffect.DisplayNameEffect.GUMMY);
   const findIndexResult = tmp8Result.findIndex((colors) => {
     colors = colors.colors;
@@ -154,7 +154,7 @@ export default function DisplayNameStylesGummyColorPickerSheet(arg0) {
   const BottomSheet = Sheet_BottomSheet.BottomSheet;
   obj4 = { title: displayNameStylesEffectConfig.name, trailing: closure_9(Button, obj5) };
   obj5 = { variant: "primary", size: "sm", text: intl.string(intl3.t.XqMe3N), onPress: callback2 };
-  tmp7Result = onSelectColors(17463);
+  tmp7Result = onSelectColors(17484);
   Button = components_Button_Button.Button;
   intl = intl3.intl;
   const obj7 = { style: items2, children: items3 };
@@ -162,7 +162,7 @@ export default function DisplayNameStylesGummyColorPickerSheet(arg0) {
   obj6 = { style: tmp.body, children: items4 };
   ({ sheetContentColumn: arr5[0], optionContainer: arr5[1] } = tmp);
   let tmp21;
-  const tmp7Result2 = onSelectColors(17472);
+  const tmp7Result2 = onSelectColors(17493);
   if (colors.length > 0 && findIndexResult < 0) {
     tmp21 = colors;
   }

@@ -1,13 +1,13 @@
-// Module ID: 17056
-// Function ID: 17057
+// Module ID: 17077
+// Function ID: 17078
 // Name: useBountiesRecapOrbCount
-// Dependencies: [32, 19, 1659, 17055, 1712, 2]
+// Dependencies: [32, 19, 1659, 17076, 1712, 2]
 // Exports: useBountiesRecapOrbCount
 
-// Module 17056 (useBountiesRecapOrbCount)
+// Module 17077 (useBountiesRecapOrbCount)
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import useBountiesRecapScroll from "useBountiesRecapScroll" /* 17055 */;
+import useBountiesRecapScroll from "useBountiesRecapScroll" /* 17076 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

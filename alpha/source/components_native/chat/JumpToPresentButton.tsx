@@ -1,19 +1,19 @@
-// Module ID: 13227
-// Function ID: 13228
+// Module ID: 13244
+// Function ID: 13245
 // Name: JumpToPresentButton
-// Dependencies: [19, 17, 9926, 5813, 6165, 21, 5238, 575, 1381, 5750, 504, 11616, 1113, 13228, 13229, 13230, 2]
+// Dependencies: [19, 17, 9937, 5816, 6168, 21, 5242, 575, 1381, 5753, 504, 11628, 1113, 13245, 13246, 13247, 2]
 // Exports: default
 
-// Module 13227 (JumpToPresentButton)
+// Module 13244 (JumpToPresentButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5750 */;
+import useToken from "useToken" /* 5753 */;
 import react from "react" /* 19 */;
-import useChatBottomManagerUIStore_mod from "useChatBottomManagerUIStore" /* 9926 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5813 */;
-import MessageStore from "MessageStore" /* 6165 */;
-import createStyles from "createStyles" /* 5238 */;
+import useChatBottomManagerUIStore_mod from "useChatBottomManagerUIStore" /* 9937 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
+import MessageStore from "MessageStore" /* 6168 */;
+import createStyles from "createStyles" /* 5242 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
@@ -75,9 +75,9 @@ export default function JumpToPresentButton(channelId) {
     }
     return tmp;
   });
-  const obj2 = channelId(11616);
+  const obj2 = channelId(11628);
   const isVoicePanelMounted = obj2.useIsVoicePanelMounted(channelId);
-  const obj3 = channelId(11616);
+  const obj3 = channelId(11628);
   const isVoicePanelOpen = obj3.useIsVoicePanelOpen(channelId);
   const items1 = [MessageStore];
   const obj4 = channelId(504);
@@ -101,11 +101,11 @@ export default function JumpToPresentButton(channelId) {
   }
   const items3 = [tmp.container, tmp10];
   if (tmp5) {
-    const obj6 = { accessibilityLabel: stringResult, icon: screenIndex(13229), onPress: onJumpToPresent };
-    const tmp16 = screenIndex(13228);
+    const obj6 = { accessibilityLabel: stringResult, icon: screenIndex(13246), onPress: onJumpToPresent };
+    const tmp16 = screenIndex(13245);
     tmp12Result = tmp12(tmp16, obj6);
   } else {
-    tmp12Result = tmp12(tmp3(13230).MemoedVoicePanelDismissChatButton, {});
+    tmp12Result = tmp12(tmp3(13247).MemoedVoicePanelDismissChatButton, {});
   }
   return <tmp13 style={items3}>{tmp12Result}</tmp13>;
 };

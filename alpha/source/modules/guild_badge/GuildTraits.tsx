@@ -1,11 +1,11 @@
-// Module ID: 9376
-// Function ID: 9377
+// Module ID: 9387
+// Function ID: 9388
 // Name: GuildTraits
-// Dependencies: [1071, 5101, 2]
+// Dependencies: [1071, 5105, 2]
 // Exports: getGuildTraits, isDiscoverableGuild, isPremiumGuild
 
-// Module 9376 (GuildTraits)
-import GuildRecordUtils from "GuildRecordUtils" /* 5101 */;
+// Module 9387 (GuildTraits)
+import GuildRecordUtils from "GuildRecordUtils" /* 5105 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

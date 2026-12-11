@@ -1,13 +1,13 @@
-// Module ID: 7668
-// Function ID: 7669
+// Module ID: 7673
+// Function ID: 7674
 // Name: useAuthorizedAppsToken
-// Dependencies: [19, 7603, 504, 1257, 7669, 2]
+// Dependencies: [19, 7608, 504, 1257, 7674, 2]
 // Exports: useAuthorizedAppsToken
 
-// Module 7668 (useAuthorizedAppsToken)
+// Module 7673 (useAuthorizedAppsToken)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7603 */;
-import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7669 */;
+import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7608 */;
+import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7674 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,14 +1,14 @@
-// Module ID: 12940
-// Function ID: 12941
+// Module ID: 12957
+// Function ID: 12958
 // Name: tryInjectMessage
-// Dependencies: [502, 1071, 11244, 6167, 1407, 12941, 12942, 2]
+// Dependencies: [502, 1071, 11256, 6170, 1407, 12958, 12959, 2]
 // Exports: tryCreateInjectedMessage
 
-// Module 12940 (tryInjectMessage)
+// Module 12957 (tryInjectMessage)
 import FlagUtils from "FlagUtils" /* 1407 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6167 */;
-import createMessageDefault from "createMessage" /* 11244 */;
-import ChannelRecipientPrivateUserDataFlags from "ChannelRecipientPrivateUserDataFlags" /* 12941 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6170 */;
+import createMessageDefault from "createMessage" /* 11256 */;
+import ChannelRecipientPrivateUserDataFlags from "ChannelRecipientPrivateUserDataFlags" /* 12958 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -66,7 +66,7 @@ export function tryCreateInjectedMessage(id, id2) {
                     num2 = 0;
                   }
                   const setFlagResult = setFlag(num2, ChannelRecipientPrivateUserDataFlags.ChannelRecipientPrivateUserDataFlags.DISMISSED_IN_GAME_MESSAGE_NUX, true);
-                  const tmp7Result = tmp7(12942);
+                  const tmp7Result = tmp7(12959);
                   const result1 = tmp7Result.updatePrivateChannelRecipientFlags(id2.id, setFlagResult);
                   tmp4 = messageRecord1;
                 }

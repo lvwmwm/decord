@@ -1,19 +1,19 @@
-// Module ID: 5642
-// Function ID: 5643
+// Module ID: 5645
+// Function ID: 5646
 // Name: SpatialAudioSessionStats
-// Dependencies: [32, 5, 1248, 502, 2137, 5600, 5601, 5449, 5643, 5602, 5453, 2]
+// Dependencies: [32, 5, 1248, 502, 2137, 5603, 5604, 5453, 5646, 5605, 5457, 2]
 
-// Module 5642 (SpatialAudioSessionStats)
-import SpatialAudioConstants from "SpatialAudioConstants" /* 5601 */;
-import SpatialAudioForVoiceExperimentDefault from "SpatialAudioForVoiceExperiment" /* 5602 */;
-import classifyOutputDevice from "classifyOutputDevice" /* 5643 */;
+// Module 5645 (SpatialAudioSessionStats)
+import SpatialAudioConstants from "SpatialAudioConstants" /* 5604 */;
+import SpatialAudioForVoiceExperimentDefault from "SpatialAudioForVoiceExperiment" /* 5605 */;
+import classifyOutputDevice from "classifyOutputDevice" /* 5646 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import SpatialAudioStore from "SpatialAudioStore" /* 5600 */;
-import Constants from "Constants" /* 5449 */;
+import SpatialAudioStore from "SpatialAudioStore" /* 5603 */;
+import Constants from "Constants" /* 5453 */;
 import size from "module_2" /* 2 */;
 
 const classifyOutputDeviceDefault = classifyOutputDevice;
@@ -47,7 +47,7 @@ obj = function _readNativeStats() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c3;
@@ -183,7 +183,7 @@ class SpatialAudioSessionStats {
     let TimeStampProducer = arg0;
     if (arg0 === undefined) {
       let tmp = obj;
-      TimeStampProducer = obj(5453).TimeStampProducer;
+      TimeStampProducer = obj(5457).TimeStampProducer;
     }
     obj = Object.create(new.target.prototype);
     let obj2 = SpatialAudioForVoiceExperimentDefault;
@@ -209,7 +209,7 @@ class SpatialAudioSessionStats {
     obj.lastOverrideSource = constants.NONE;
     obj.anyOverride = false;
     new Map();
-    obj.outputClassAtStart = obj(5643).OutputDeviceClass.UNKNOWN;
+    obj.outputClassAtStart = obj(5646).OutputDeviceClass.UNKNOWN;
     obj.numOutputClassChanges = 0;
     obj.numStatusChanges = 0;
     obj.numMonoTransitions = 0;
@@ -372,6 +372,9 @@ class SpatialAudioSessionStats {
         let maxAudibleSources;
         let maxPinnedSources;
         let maxSources;
+        let mixCallUsMax;
+        let mixCallsOver100Ms;
+        let mixCallsOver10Ms;
         let mixFramesOverBudget;
         let positioningModel;
         let reflectionsSimRuns;
@@ -382,7 +385,7 @@ class SpatialAudioSessionStats {
         if (mixFrames == null) {
           mixFrames = null;
         }
-        obj = { mix_frames: mixFrames, mix_frames_over_budget: mixFramesOverBudget, reflections_sim_runs: reflectionsSimRuns, max_sources: maxSources, max_audible_sources: maxAudibleSources, max_pinned_sources: maxPinnedSources, positioning_model_effective: positioningModel };
+        obj = { mix_frames: mixFrames, mix_frames_over_budget: mixFramesOverBudget, reflections_sim_runs: reflectionsSimRuns, max_sources: maxSources, max_audible_sources: maxAudibleSources, max_pinned_sources: maxPinnedSources, positioning_model_effective: positioningModel, mix_call_us_max: mixCallUsMax, mix_calls_over_10ms: mixCallsOver10Ms, mix_calls_over_100ms: mixCallsOver100Ms };
         mixFramesOverBudget = undefined;
         if (mixFrames != null) {
           mixFramesOverBudget = mixFrames.mixFramesOverBudget;
@@ -425,24 +428,45 @@ class SpatialAudioSessionStats {
         if (positioningModel == null) {
           positioningModel = null;
         }
+        mixCallUsMax = undefined;
+        if (mixFrames != null) {
+          mixCallUsMax = mixFrames.mixCallUsMax;
+        }
+        if (mixCallUsMax == null) {
+          mixCallUsMax = null;
+        }
+        mixCallsOver10Ms = undefined;
+        if (mixFrames != null) {
+          mixCallsOver10Ms = mixFrames.mixCallsOver10Ms;
+        }
+        if (mixCallsOver10Ms == null) {
+          mixCallsOver10Ms = null;
+        }
+        mixCallsOver100Ms = undefined;
+        if (mixFrames != null) {
+          mixCallsOver100Ms = mixFrames.mixCallsOver100Ms;
+        }
+        if (mixCallsOver100Ms == null) {
+          mixCallsOver100Ms = null;
+        }
         const keys = Object.keys(closure_1_16);
         const iter = keys[Symbol.iterator]();
         const nextResult = iter.next();
         while (iter !== undefined) {
-          let tmp12 = closure_1_16[nextResult];
-          let tmp13;
+          let tmp15 = closure_1_16[nextResult];
+          let tmp16;
           if (mixFrames != null) {
-            tmp13 = mixFrames[tmp10];
+            tmp16 = mixFrames[tmp13];
           }
-          let tmp15 = tmp13;
-          for (const item10045 of closure_1_17) {
+          let tmp18 = tmp16;
+          for (const item10051 of closure_1_17) {
             let _HermesInternal = HermesInternal;
-            let tmp18 = item10045;
+            let tmp21 = item10051;
             let rounded = null;
-            let combined = "" + tmp12 + "_" + item10045;
-            if (null != tmp15) {
+            let combined = "" + tmp15 + "_" + item10051;
+            if (null != tmp18) {
               let _Math = Math;
-              rounded = Math.round(tmp15[tmp18]);
+              rounded = Math.round(tmp18[tmp21]);
             }
             obj[combined] = rounded;
             continue;

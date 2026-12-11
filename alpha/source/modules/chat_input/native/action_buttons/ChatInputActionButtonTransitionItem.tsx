@@ -1,18 +1,18 @@
-// Module ID: 13202
-// Function ID: 13203
+// Module ID: 13219
+// Function ID: 13220
 // Name: ChatInputActionButtonTransitionItem
-// Dependencies: [19, 17, 12952, 21, 5298, 1659, 5785, 1712, 13203, 2]
+// Dependencies: [19, 17, 12969, 21, 5302, 1659, 5788, 1712, 13220, 2]
 // Exports: default, interactivityProps
 
-// Module 13202 (ChatInputActionButtonTransitionItem)
+// Module 13219 (ChatInputActionButtonTransitionItem)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import _modDef1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import native from "native" /* 5298 */;
-import timing_timing from "timing/timing" /* 5785 */;
-import ChatInputConstants from "ChatInputConstants" /* 12952 */;
-import useChatInputFloatingBounceDefault from "useChatInputFloatingBounce" /* 13203 */;
+import native from "native" /* 5302 */;
+import timing_timing from "timing/timing" /* 5788 */;
+import ChatInputConstants from "ChatInputConstants" /* 12969 */;
+import useChatInputFloatingBounceDefault from "useChatInputFloatingBounce" /* 13220 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

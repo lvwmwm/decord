@@ -1,9 +1,9 @@
-// Module ID: 6849
-// Function ID: 6850
+// Module ID: 6854
+// Function ID: 6855
 // Name: TableRowConstants
 // Dependencies: [2]
 
-// Module 6849 (TableRowConstants)
+// Module 6854 (TableRowConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/components/TableRow/native/TableRowConstants.tsx");

@@ -1,14 +1,14 @@
-// Module ID: 12422
-// Function ID: 12423
+// Module ID: 12439
+// Function ID: 12440
 // Name: useFileUploadComponentState
-// Dependencies: [19, 8271, 8278, 8667, 38, 2123, 2]
+// Dependencies: [19, 8276, 8283, 8678, 38, 2123, 2]
 // Exports: useFileUploadComponentState
 
-// Module 12422 (useFileUploadComponentState)
+// Module 12439 (useFileUploadComponentState)
 import Server from "Server" /* 2123 */;
-import DraftStore from "DraftStore" /* 8271 */;
+import DraftStore from "DraftStore" /* 8276 */;
 import react from "react" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8278 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8283 */;
 import size from "module_2" /* 2 */;
 
 const DraftType = DraftStore.DraftType;

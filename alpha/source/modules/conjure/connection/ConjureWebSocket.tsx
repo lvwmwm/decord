@@ -1,9 +1,9 @@
-// Module ID: 10818
-// Function ID: 10819
+// Module ID: 10827
+// Function ID: 10828
 // Name: ConjureWebSocket
 // Dependencies: [2]
 
-// Module 10818 (ConjureWebSocket)
+// Module 10827 (ConjureWebSocket)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/connection/ConjureWebSocket.tsx");
@@ -240,7 +240,16 @@ class ConjureWebSocket {
           obj4 = {};
         }
         const merged1 = Object.assign(obj4);
-        send(stringify(obj2));
+        if (null != obj.removedAppChannelIds) {
+          let obj6;
+          if (obj.removedAppChannelIds.length > 0) {
+            obj6 = { removed_app_channel_ids: obj.removedAppChannelIds };
+            const obj5 = { removed_app_channel_ids: obj.removedAppChannelIds };
+          }
+          const merged2 = Object.assign(obj6);
+          send(stringify(obj2));
+        }
+        obj6 = {};
       }
     }
     const error = new Error("WebSocket not open");

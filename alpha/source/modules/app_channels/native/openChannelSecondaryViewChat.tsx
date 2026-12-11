@@ -1,21 +1,21 @@
-// Module ID: 9098
-// Function ID: 9099
+// Module ID: 9109
+// Function ID: 9110
 // Name: openChannelSecondaryViewChat
-// Dependencies: [19, 1071, 5414, 5413, 9035, 1507, 572, 2]
+// Dependencies: [19, 1071, 5418, 5417, 9046, 1507, 572, 2]
 // Exports: default, getChannelSecondaryViewChatIndex, presentChannelSecondaryViewChat, useDismissChannelSecondaryViewChatOnFrameDeepLink
 
-// Module 9098 (openChannelSecondaryViewChat)
+// Module 9109 (openChannelSecondaryViewChat)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import RootNavigationRef from "RootNavigationRef" /* 5414 */;
-import MessageManagerDefault from "MessageManager" /* 9035 */;
+import RootNavigationRef from "RootNavigationRef" /* 5418 */;
+import MessageManagerDefault from "MessageManager" /* 9046 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, importDefault;
 
-const f96585 = () => {
+const f96725 = () => {
   const obj = RootNavigationRef;
   const rootNavigationRef = obj.getRootNavigationRef();
   if (rootNavigationRef != null) {
@@ -37,7 +37,7 @@ export default function openChannelSecondaryViewChat(guildId, channelId) {
   _require = guildId;
   importDefault = channelId;
   let obj2 = require("RootNavigationRef");
-  const result = obj2.runWhenRootNavigationReady(f96585);
+  const result = obj2.runWhenRootNavigationReady(f96725);
 };
 export function getChannelSecondaryViewChatIndex(channelId) {
   _require = channelId;
@@ -65,7 +65,7 @@ export function presentChannelSecondaryViewChat(guildId, channelId) {
   _require = guildId;
   let closure_1 = channelId;
   const obj = require("RootNavigationRef");
-  const result = obj.runWhenRootNavigationReady(f96585);
+  const result = obj.runWhenRootNavigationReady(f96725);
 }
 export function useDismissChannelSecondaryViewChatOnFrameDeepLink(channelId) {
   let closure_0 = channelId;

@@ -1,14 +1,14 @@
-// Module ID: 12155
-// Function ID: 12156
+// Module ID: 12170
+// Function ID: 12171
 // Name: useGroupDMNitroUpsellAction
-// Dependencies: [19, 1071, 12148, 1258, 8263, 12154, 2]
+// Dependencies: [19, 1071, 12161, 1258, 8268, 12169, 2]
 // Exports: default
 
-// Module 12155 (useGroupDMNitroUpsellAction)
+// Module 12170 (useGroupDMNitroUpsellAction)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import openUserSettings from "openUserSettings" /* 8263 */;
-import GroupDMNitroUpsellModel from "GroupDMNitroUpsellModel" /* 12148 */;
-import PremiumMarketingUtil from "PremiumMarketingUtil" /* 12154 */;
+import openUserSettings from "openUserSettings" /* 8268 */;
+import GroupDMNitroUpsellModel from "GroupDMNitroUpsellModel" /* 12161 */;
+import PremiumMarketingUtil from "PremiumMarketingUtil" /* 12169 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

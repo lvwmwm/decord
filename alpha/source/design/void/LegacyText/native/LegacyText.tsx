@@ -1,16 +1,16 @@
-// Module ID: 8259
-// Function ID: 8260
+// Module ID: 8264
+// Function ID: 8265
 // Name: LegacyText/LegacyText
-// Dependencies: [19, 17, 1071, 21, 5238, 8260, 2]
+// Dependencies: [19, 17, 1071, 21, 5242, 8265, 2]
 // Exports: default
 
-// Module 8259 (LegacyText/LegacyText)
+// Module 8264 (LegacyText/LegacyText)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import useLegacyTextMigrationHighlight from "useLegacyTextMigrationHighlight" /* 8260 */;
+import useLegacyTextMigrationHighlight from "useLegacyTextMigrationHighlight" /* 8265 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const Text = react_native.Text;

@@ -1,13 +1,13 @@
-// Module ID: 18366
-// Function ID: 18367
+// Module ID: 18387
+// Function ID: 18388
 // Name: useChannelListSpecs
-// Dependencies: [19, 5796, 18367, 1500, 18255, 5780, 1634, 13046, 2]
+// Dependencies: [19, 5799, 18388, 1500, 18276, 5783, 1634, 13063, 2]
 // Exports: default
 
-// Module 18366 (useChannelListSpecs)
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13046 */;
+// Module 18387 (useChannelListSpecs)
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13063 */;
 import react from "react" /* 19 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5796 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5799 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -21,12 +21,12 @@ export default function useChannelListSpecs(banner) {
   let closure_2;
   let height;
   let redesignGuildHeaderHeight;
-  let obj = redesignGuildHeaderHeight(18367);
+  let obj = redesignGuildHeaderHeight(18388);
   redesignGuildHeaderHeight = obj.useRedesignGuildHeaderHeight(banner);
   height = height(1500)({ ignoreKeyboard: true }).height;
-  const tmp2 = height(18255)();
+  const tmp2 = height(18276)();
   dependencyMap = tmp2;
-  const obj2 = redesignGuildHeaderHeight(5780);
+  const obj2 = redesignGuildHeaderHeight(5783);
   const fontScale = obj2.useFontScale();
   let closure_4 = tmp4;
   const top = height(1634)().top;

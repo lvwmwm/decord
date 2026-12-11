@@ -1,10 +1,10 @@
-// Module ID: 20864
-// Function ID: 20865
+// Module ID: 20895
+// Function ID: 20896
 // Name: EditStateContextProvider
 // Dependencies: [19, 21, 2]
 // Exports: EditStateContextProvider, useEditStateContext
 
-// Module 20864 (EditStateContextProvider)
+// Module 20895 (EditStateContextProvider)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

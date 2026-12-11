@@ -1,10 +1,10 @@
-// Module ID: 7433
-// Function ID: 7434
+// Module ID: 7438
+// Function ID: 7439
 // Name: getFastestListVisibleItemsDefault
 // Dependencies: [2]
 // Exports: default
 
-// Module 7433 (getFastestListVisibleItemsDefault)
+// Module 7438 (getFastestListVisibleItemsDefault)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/fastest_list/getFastestListVisibleItemsDefault.tsx");

@@ -1,16 +1,16 @@
-// Module ID: 10807
-// Function ID: 10808
+// Module ID: 10816
+// Function ID: 10817
 // Name: useConjureRemixDestination
-// Dependencies: [32, 19, 5109, 5170, 6094, 504, 1453, 7731, 10808, 2]
+// Dependencies: [32, 19, 5113, 5174, 6097, 504, 1453, 7736, 10817, 2]
 // Exports: default
 
-// Module 10807 (useConjureRemixDestination)
-import ConjureUtils from "ConjureUtils" /* 7731 */;
+// Module 10816 (useConjureRemixDestination)
+import ConjureUtils from "ConjureUtils" /* 7736 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import PermissionStore from "PermissionStore" /* 5170 */;
-import SortedGuildStore from "SortedGuildStore" /* 6094 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
+import SortedGuildStore from "SortedGuildStore" /* 6097 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -90,7 +90,7 @@ export default function useConjureRemixDestination(install_scope, arg1, arg2) {
   if (id == null) {
     tmp13 = tmp10;
   }
-  tmp4Result = tmp4(10808);
+  tmp4Result = tmp4(10817);
   return obj;
 };
 export const CONJURE_REMIX_LIBRARY = "library";

@@ -1,10 +1,10 @@
-// Module ID: 14500
-// Function ID: 14501
+// Module ID: 14517
+// Function ID: 14518
 // Name: GestureContainer
-// Dependencies: [19, 17, 9907, 9914, 21, 5238, 575, 1500, 1659, 7018, 1712, 5806, 5785, 1188, 2]
+// Dependencies: [19, 17, 9918, 9925, 21, 5242, 575, 1500, 1659, 7023, 1712, 5809, 5788, 1188, 2]
 // Exports: default
 
-// Module 14500 (GestureContainer)
+// Module 14517 (GestureContainer)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,19 +12,19 @@ import native from "native" /* 1188 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import timing_timing from "timing/timing" /* 5785 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7018 */;
-import ChannelCallStore from "ChannelCallStore" /* 9907 */;
+import timing_timing from "timing/timing" /* 5788 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7023 */;
+import ChannelCallStore from "ChannelCallStore" /* 9918 */;
 import react from "react" /* 19 */;
-import Constants from "Constants" /* 9914 */;
-import createStyles from "createStyles" /* 5238 */;
+import Constants from "Constants" /* 9925 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
 let metroRequire;
 let obj2;
 let tmp3;
-const ModalActionCreatorsDefault = tmp3(5806);
+const ModalActionCreatorsDefault = tmp3(5809);
 const View = react_native.View;
 const useChannelCallStore = ChannelCallStore.useChannelCallStore;
 ({ PAN_GESTURE_FAIL_OFFSET_Y: hasOwnProperty, SWIPE_TO_CHAT_ACTIVE_OFFSET: metroRequire } = Constants);
@@ -138,6 +138,6 @@ export default function GestureContainer(children) {
   GestureContainerTsx3.__initData = tmp20;
   const animatedStyle = useAnimatedStyle(GestureContainerTsx3);
   const obj3 = { gesture: failOffsetXResult, children: null };
-  const GestureDetector = tmp5(7018).GestureDetector;
+  const GestureDetector = tmp5(7023).GestureDetector;
   return <View style={tmp.background}>{null}</View>;
 };

@@ -1,10 +1,10 @@
-// Module ID: 8308
-// Function ID: 8309
+// Module ID: 8313
+// Function ID: 8314
 // Name: ThreadNotificationSettingsToast
-// Dependencies: [5950, 2]
+// Dependencies: [5953, 2]
 
-// Module 8308 (ThreadNotificationSettingsToast)
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5950 */;
+// Module 8313 (ThreadNotificationSettingsToast)
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
 import size from "module_2" /* 2 */;
 
 let obj = {

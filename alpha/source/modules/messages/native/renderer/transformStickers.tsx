@@ -1,13 +1,13 @@
-// Module ID: 14936
-// Function ID: 14937
+// Module ID: 14953
+// Function ID: 14954
 // Name: transformStickers
-// Dependencies: [6552, 8497, 8442, 1113, 2]
+// Dependencies: [6555, 8502, 8447, 1113, 2]
 // Exports: default
 
-// Module 14936 (transformStickers)
+// Module 14953 (transformStickers)
 import intl3 from "intl" /* 1113 */;
-import StickersUtils from "StickersUtils" /* 6552 */;
-import getAccessibilityLabelOrCheapFallbackUnsafe2 from "getAccessibilityLabelOrCheapFallbackUnsafe" /* 8442 */;
+import StickersUtils from "StickersUtils" /* 6555 */;
+import getAccessibilityLabelOrCheapFallbackUnsafe2 from "getAccessibilityLabelOrCheapFallbackUnsafe" /* 8447 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/renderer/transformStickers.tsx");
@@ -40,7 +40,7 @@ export default function transformStickers(message) {
     if (str2 == null) {
       str2 = "";
     }
-    NativeLottieRenderMode = tmp(8497).NativeLottieRenderMode;
+    NativeLottieRenderMode = tmp(8502).NativeLottieRenderMode;
     obj4 = {
       expensive() {
         const intl = closure_2_0(closure_2_1[3]).intl;

@@ -1,31 +1,31 @@
-// Module ID: 19424
-// Function ID: 19425
+// Module ID: 19454
+// Function ID: 19455
 // Name: ConjureProjectList
-// Dependencies: [5, 32, 19, 17, 1233, 5421, 21, 5238, 575, 1634, 1506, 19425, 19426, 19011, 19427, 19115, 5668, 19428, 10806, 5414, 19154, 7814, 19112, 19052, 7701, 6879, 6886, 13800, 1113, 5759, 4379, 5773, 7808, 19437, 6942, 6851, 14601, 7813, 504, 9081, 13886, 18448, 19160, 7903, 2]
+// Dependencies: [5, 32, 19, 17, 1233, 5425, 21, 5242, 575, 1634, 1506, 19455, 19456, 19037, 19457, 19142, 5671, 19458, 10815, 5418, 19180, 7819, 19139, 19079, 7706, 6884, 6891, 13817, 1113, 5762, 4381, 5776, 7813, 19467, 6947, 6856, 14618, 7818, 504, 9092, 13903, 18469, 19186, 7908, 2]
 // Exports: default
 
-// Module 19424 (ConjureProjectList)
+// Module 19454 (ConjureProjectList)
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1113 */;
-import _modDef4379 from "module_4379" /* 4379 */;
-import RootNavigationRef from "RootNavigationRef" /* 5414 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5668 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import TableRowGroup2 from "TableRowGroup" /* 6942 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7808 */;
-import ConjureRemixSheet from "ConjureRemixSheet" /* 10806 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 13886 */;
-import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19011 */;
-import ConjureHeaderIconButtonDefault from "ConjureHeaderIconButton" /* 19160 */;
-import ConjureCreateSheet from "ConjureCreateSheet" /* 19428 */;
+import _modDef4381 from "module_4381" /* 4381 */;
+import RootNavigationRef from "RootNavigationRef" /* 5418 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import TableRowGroup2 from "TableRowGroup" /* 6947 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7813 */;
+import ConjureRemixSheet from "ConjureRemixSheet" /* 10815 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 13903 */;
+import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19037 */;
+import ConjureHeaderIconButtonDefault from "ConjureHeaderIconButton" /* 19186 */;
+import ConjureCreateSheet from "ConjureCreateSheet" /* 19458 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5421 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -49,7 +49,7 @@ function ProjectRow(project) {
   const onMore = project.onMore;
   const onPress = project.onPress;
   const tmp = closure_13(0);
-  const obj = project(7813);
+  const obj = project(7818);
   const conjureProjectBadge = obj.useConjureProjectBadge(project.id);
   const items = [ConjureProjectStore];
   const items1 = [project.id];
@@ -60,25 +60,25 @@ function ProjectRow(project) {
     const intl = tmp2(1113).intl;
     const formatToPlainString = intl.formatToPlainString;
     const obj3 = { time: getRelativeTimestamp(date.getTime()) };
-    const AXydi3 = _modDef4379.AXydi3;
+    const AXydi3 = _modDef4381.AXydi3;
     const _Date = Date;
     const self = this;
     const self2 = this;
-    getRelativeTimestamp = project(9081).getRelativeTimestamp;
-    project(9081);
+    getRelativeTimestamp = project(9092).getRelativeTimestamp;
+    project(9092);
     date = new Date(project.updated_at);
     formatToPlainStringResult = formatToPlainString(AXydi3, obj3);
   }
   const obj4 = { label: project.name, subLabel: formatToPlainStringResult, accessibilityHint: stringResult, disabled: stateFromStores, icon: closure_11(ConjureProjectIconDefault, { project, size: "list" }), trailing: tmp12Result, onPress, onLongPress: onMore };
-  const TableRow = tmp2(6851).TableRow;
+  const TableRow = tmp2(6856).TableRow;
   if (stateFromStores) {
     const intl2 = tmp2(1113).intl;
-    formatToPlainStringResult = intl2.string(_modDef4379.Yh5pAc);
+    formatToPlainStringResult = intl2.string(_modDef4381.Yh5pAc);
   }
   stringResult = undefined;
   if (null != conjureProjectBadge && conjureProjectBadge > 0 && !stateFromStores) {
     const intl3 = tmp2(1113).intl;
-    stringResult = intl3.string(_modDef4379.hfIuc7);
+    stringResult = intl3.string(_modDef4381.hfIuc7);
   }
   if (stateFromStores) {
     tmp12Result = tmp14(closure_6, {});
@@ -87,10 +87,10 @@ function ProjectRow(project) {
     const obj5 = { style: tmp.projectRowTrailing, children: items2 };
     if (null != conjureProjectBadge && conjureProjectBadge > 0 && !stateFromStores) {
       const obj6 = { value: conjureProjectBadge };
-      tmp14Result3 = tmp14(tmp18(18448), obj6);
+      tmp14Result3 = tmp14(tmp18(18469), obj6);
     }
     items2 = [tmp14Result3, ];
-    const obj7 = { IconComponent: project(7903).MoreHorizontalIcon, onPress: onMore, accessibilityLabel: intl4.string(project(1113).t["UKOtz+"]) };
+    const obj7 = { IconComponent: project(7908).MoreHorizontalIcon, onPress: onMore, accessibilityLabel: intl4.string(project(1113).t["UKOtz+"]) };
     const tmp18Result = ConjureHeaderIconButtonDefault;
     intl4 = tmp2(1113).intl;
     items2[1] = closure_11(tmp18Result, obj7);
@@ -257,7 +257,7 @@ export default function ConjureProjectList(guildId) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -367,7 +367,7 @@ export default function ConjureProjectList(guildId) {
             }
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp36) {
           closure_3 = tmp36;
           if (0 === c4) {

@@ -1,9 +1,9 @@
-// Module ID: 11041
-// Function ID: 11042
+// Module ID: 11052
+// Function ID: 11053
 // Name: ForumChannelTypes
 // Dependencies: [2]
 
-// Module 11041 (ForumChannelTypes)
+// Module 11052 (ForumChannelTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/forums/ForumChannelTypes.tsx");

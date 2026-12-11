@@ -1,22 +1,22 @@
-// Module ID: 14903
-// Function ID: 14904
+// Module ID: 14920
+// Function ID: 14921
 // Name: GuildProfileInvite
-// Dependencies: [32, 2196, 12927, 1071, 5870, 8435, 6657, 5245, 575, 5101, 9373, 9371, 1416, 2160, 2028, 1113, 12364, 9382, 5872, 11, 5148, 7694, 1089, 8409, 8437, 2]
+// Dependencies: [32, 2196, 12944, 1071, 5873, 8440, 6660, 5249, 575, 5105, 9384, 9382, 1416, 2160, 2028, 1113, 12381, 9393, 5875, 11, 5152, 7699, 1089, 8414, 8442, 2]
 // Exports: createGuildProfileInvite
 
-// Module 14903 (GuildProfileInvite)
+// Module 14920 (GuildProfileInvite)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import intl10 from "intl" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import GuildRoleUtils from "GuildRoleUtils" /* 5148 */;
-import Constants2 from "Constants" /* 5870 */;
-import RoleIconUtils from "RoleIconUtils" /* 7694 */;
-import react_native from "react-native" /* 8409 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8435 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 12927 */;
+import GuildRoleUtils from "GuildRoleUtils" /* 5152 */;
+import Constants2 from "Constants" /* 5873 */;
+import RoleIconUtils from "RoleIconUtils" /* 7699 */;
+import react_native from "react-native" /* 8414 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8440 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 12944 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import size from "module_2" /* 2 */;
@@ -46,21 +46,21 @@ export function createGuildProfileInvite(invite, theme) {
   const baseColors = tmp4.baseColors;
   const tmp5 = id;
   const colors = tmp4.colors;
-  let obj = id(6657);
+  let obj = id(6660);
   const guildProfileFromInvite = obj.buildGuildProfileFromInvite(invite);
-  let obj2 = id(5245);
+  let obj2 = id(5249);
   const isThemeDarkResult = obj2.isThemeDark(theme);
   const unsafe_rawColors = nativeDefault.unsafe_rawColors;
   let fromGuildProfileResult = null;
   const tmp8 = isThemeDarkResult ? unsafe_rawColors.PRIMARY_660 : unsafe_rawColors.PRIMARY_160;
   if (null != guildProfileFromInvite) {
-    const tmp5Result = tmp5(5101);
+    const tmp5Result = tmp5(5105);
     fromGuildProfileResult = tmp5Result.fromGuildProfile(guildProfileFromInvite);
   }
-  const tmp5Result10 = tmp5(9373);
+  const tmp5Result10 = tmp5(9384);
   let profilePrimaryColor = tmp5Result10.getProfilePrimaryColor(guildProfileFromInvite);
-  const getBackgroundForProfile = tmp5(9371).getBackgroundForProfile;
-  tmp5(9371);
+  const getBackgroundForProfile = tmp5(9382).getBackgroundForProfile;
+  tmp5(9382);
   if (profilePrimaryColor == null) {
     profilePrimaryColor = tmp8;
   }
@@ -147,31 +147,31 @@ export function createGuildProfileInvite(invite, theme) {
   }
   let guildProfileCTAType = null;
   if (null != guildProfileFromInvite) {
-    const tmp5Result13 = tmp5(12364);
+    const tmp5Result13 = tmp5(12381);
     guildProfileCTAType = tmp5Result13.getGuildProfileCTAType(guildProfileFromInvite, invite.code);
   }
-  if (tmp5(12364).CTATypes.IS_MEMBER === guildProfileCTAType) {
+  if (tmp5(12381).CTATypes.IS_MEMBER === guildProfileCTAType) {
     const intl7 = tmp5(1113).intl;
     stringResult = intl7.string(tmp5(1113).t.IRoQXr);
-  } else if (tmp5(12364).CTATypes.HAS_APPLICATION === guildProfileCTAType) {
+  } else if (tmp5(12381).CTATypes.HAS_APPLICATION === guildProfileCTAType) {
     const intl6 = tmp5(1113).intl;
     stringResult = intl6.string(tmp5(1113).t["4yfIDk"]);
-  } else if (tmp5(12364).CTATypes.APPLY_TO_JOIN === guildProfileCTAType) {
+  } else if (tmp5(12381).CTATypes.APPLY_TO_JOIN === guildProfileCTAType) {
     const intl5 = tmp5(1113).intl;
     stringResult = intl5.string(tmp5(1113).t["7XdMW2"]);
-  } else if (tmp5(12364).CTATypes.ACCEPT_ROLES === guildProfileCTAType) {
+  } else if (tmp5(12381).CTATypes.ACCEPT_ROLES === guildProfileCTAType) {
     const intl4 = tmp5(1113).intl;
     stringResult = intl4.string(tmp5(1113).t.MMlhsr);
   } else {
-    if (tmp5(12364).CTATypes.LURK_DISCOVERABLE !== guildProfileCTAType) {
-      const JOIN_VIA_INVITE = tmp5(12364).CTATypes.JOIN_VIA_INVITE;
+    if (tmp5(12381).CTATypes.LURK_DISCOVERABLE !== guildProfileCTAType) {
+      const JOIN_VIA_INVITE = tmp5(12381).CTATypes.JOIN_VIA_INVITE;
     }
     const intl3 = tmp5(1113).intl;
     stringResult = intl3.string(tmp5(1113).t.XpeFYr);
   }
   let guildBadgeImageSource;
   if (null != fromGuildProfileResult) {
-    const tmp5Result14 = tmp5(9382);
+    const tmp5Result14 = tmp5(9393);
     guildBadgeImageSource = tmp5Result14.getGuildBadgeImageSource(fromGuildProfileResult, theme);
   }
   let found;
@@ -190,8 +190,8 @@ export function createGuildProfileInvite(invite, theme) {
   }
   let formatToPlainStringResult2;
   if (null != guildProfileFromInvite) {
-    const getEstablishedDate = tmp5(5872).getEstablishedDate;
-    tmp5(5872);
+    const getEstablishedDate = tmp5(5875).getEstablishedDate;
+    tmp5(5875);
     const tmp2Result4 = SnowflakeUtilsDefault;
     const establishedDate = getEstablishedDate(tmp2Result4.extractTimestamp(guildProfileFromInvite.id), LocaleStore.locale);
     const intl8 = tmp5(1113).intl;
@@ -205,7 +205,7 @@ export function createGuildProfileInvite(invite, theme) {
         id = invite.guild.id;
         const items = [];
         HermesBuiltin.arraySpread(items, invite.roles, 0);
-        const sorted = items.sort(tmp5(5148).sortInviteRoles);
+        const sorted = items.sort(tmp5(5152).sortInviteRoles);
         mapped = sorted.map((color) => {
           let intl;
           let obj5;
@@ -263,8 +263,8 @@ export function createGuildProfileInvite(invite, theme) {
   if (GUILD == null) {
     GUILD = InviteTypes.GUILD;
   }
-  tmp5Result16 = tmp5(8409);
-  tmp5Result17 = tmp5(8409);
+  tmp5Result16 = tmp5(8414);
+  tmp5Result17 = tmp5(8414);
   if (found == null) {
     found = [];
   }
@@ -281,7 +281,7 @@ export function createGuildProfileInvite(invite, theme) {
   }
   assetUriForEmbed = undefined;
   if (null != guildBadgeImageSource) {
-    const tmp5Result18 = tmp5(8437);
+    const tmp5Result18 = tmp5(8442);
     assetUriForEmbed = tmp5Result18.getAssetUriForEmbed(guildBadgeImageSource);
   }
   stringResult1 = undefined;

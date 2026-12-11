@@ -1,26 +1,26 @@
-// Module ID: 7363
-// Function ID: 7364
+// Module ID: 7368
+// Function ID: 7369
 // Name: Navigator
-// Dependencies: [32, 19, 17, 21, 5238, 575, 7364, 7365, 6879, 5750, 7366, 1634, 5759, 1113, 12, 7399, 1507, 5756, 6047, 7406, 6886, 1245, 2]
+// Dependencies: [32, 19, 17, 21, 5242, 575, 7369, 7370, 6884, 5753, 7371, 1634, 5762, 1113, 12, 7404, 1507, 5759, 6050, 7411, 6891, 1245, 2]
 // Exports: Navigator, useAccessibilityNativeStackOptions, useNavigatorScreens
 
-// Module 7363 (Navigator)
+// Module 7368 (Navigator)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import SentryInitUtils from "SentryInitUtils" /* 1245 */;
 import Link from "Link" /* 1507 */;
-import BackPressTracking from "BackPressTracking" /* 5756 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import NavigatorHeader from "NavigatorHeader" /* 6879 */;
-import _mod6886 from "module_6886" /* 6886 */;
-import useNavigatorShouldCrossfade from "useNavigatorShouldCrossfade" /* 7364 */;
-import react2 from "react" /* 7365 */;
-import NavigatorScreen2 from "NavigatorScreen" /* 7399 */;
-import useNavigationTheme from "useNavigationTheme" /* 7406 */;
+import BackPressTracking from "BackPressTracking" /* 5759 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import NavigatorHeader from "NavigatorHeader" /* 6884 */;
+import _mod6891 from "module_6891" /* 6891 */;
+import useNavigatorShouldCrossfade from "useNavigatorShouldCrossfade" /* 7369 */;
+import react2 from "react" /* 7370 */;
+import NavigatorScreen2 from "NavigatorScreen" /* 7404 */;
+import useNavigationTheme from "useNavigationTheme" /* 7411 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -188,13 +188,13 @@ function NavigationStack(screens) {
           return obj;
         };
       } else {
-        fn2 = tmp4(7366).CardStyleInterpolators.forHorizontalIOS;
+        fn2 = tmp4(7371).CardStyleInterpolators.forHorizontalIOS;
       }
       const tmp9 = disableHeaderAnimation;
       if (tmp9) {
-        fn3 = tmp4(7366).HeaderStyleInterpolators.forNoAnimation;
+        fn3 = tmp4(7371).HeaderStyleInterpolators.forNoAnimation;
       } else if (navigatorShouldCrossfade) {
-        fn3 = tmp4(7366).HeaderStyleInterpolators.forFade;
+        fn3 = tmp4(7371).HeaderStyleInterpolators.forFade;
       } else {
         fn3 = (arg0) => {
           let current;
@@ -281,11 +281,11 @@ function WrappedNavigationStack(arg0) {
     }
     return tmp2;
   }), 1)[0];
-  const tmp5 = navigationContainerRef(6047)();
+  const tmp5 = navigationContainerRef(6050)();
   const obj3 = useNavigationTheme;
   let navigationTheme1 = obj3.useNavigationTheme(tmp5);
   const NavigationIndependentTree = Link.NavigationIndependentTree;
-  const Provider = _mod6886.HeaderBackContext.Provider;
+  const Provider = _mod6891.HeaderBackContext.Provider;
   const NavigationContainer = Link.NavigationContainer;
   if (null != navigationTheme) {
     navigationTheme1 = navigationTheme;

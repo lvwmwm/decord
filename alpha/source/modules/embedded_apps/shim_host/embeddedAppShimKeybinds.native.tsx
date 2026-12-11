@@ -1,9 +1,9 @@
-// Module ID: 20289
-// Function ID: 20290
+// Module ID: 20320
+// Function ID: 20321
 // Name: embeddedAppShimKeybinds
 // Dependencies: [2]
 
-// Module 20289 (embeddedAppShimKeybinds)
+// Module 20320 (embeddedAppShimKeybinds)
 import size from "module_2" /* 2 */;
 
 const obj = {

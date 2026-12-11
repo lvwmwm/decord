@@ -1,15 +1,15 @@
-// Module ID: 8522
-// Function ID: 8523
+// Module ID: 8527
+// Function ID: 8528
 // Name: ApplicationCommandSourceSystemMessage
-// Dependencies: [1071, 6725, 8523, 8461, 1113, 8463, 8465, 2]
+// Dependencies: [1071, 6730, 8528, 8466, 1113, 8468, 8470, 2]
 // Exports: createApplicationCommandSourceSystemMessage
 
-// Module 8522 (ApplicationCommandSourceSystemMessage)
+// Module 8527 (ApplicationCommandSourceSystemMessage)
 import Constants from "Constants" /* 1071 */;
-import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6725 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8461 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8463 */;
-import _slicedToArray from "_slicedToArray" /* 8523 */;
+import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6730 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8466 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8468 */;
+import _slicedToArray from "_slicedToArray" /* 8528 */;
 import size from "module_2" /* 2 */;
 
 const MessageTypes = Constants.MessageTypes;
@@ -45,7 +45,7 @@ export function createApplicationCommandSourceSystemMessage(message) {
         name2 = applicationCommand.name;
       }
       const obj4 = { content: formatToParts(prop, obj2) };
-      const merged = Object.assign(tmp10(8465)(message));
+      const merged = Object.assign(tmp10(8470)(message));
       return obj4;
     }
   }

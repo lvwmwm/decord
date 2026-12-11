@@ -1,16 +1,16 @@
-// Module ID: 17591
-// Function ID: 17592
+// Module ID: 17612
+// Function ID: 17613
 // Name: DataSavingModeSetting
-// Dependencies: [1195, 8475, 504, 17589, 5062, 11856, 1113, 2]
+// Dependencies: [1195, 8480, 504, 17610, 5066, 11869, 1113, 2]
 
-// Module 17591 (DataSavingModeSetting)
+// Module 17612 (DataSavingModeSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1113 */;
-import UserSettings from "UserSettings" /* 5062 */;
-import SettingsConstants from "SettingsConstants" /* 8475 */;
-import UserSettingsText from "UserSettingsText" /* 17589 */;
+import UserSettings from "UserSettings" /* 5066 */;
+import SettingsConstants from "SettingsConstants" /* 8480 */;
+import UserSettingsText from "UserSettingsText" /* 17610 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
-import SettingBuilders from "SettingBuilders" /* 11856 */;
+import SettingBuilders from "SettingBuilders" /* 11869 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

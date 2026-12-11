@@ -1,20 +1,20 @@
-// Module ID: 19459
-// Function ID: 19460
+// Module ID: 19489
+// Function ID: 19490
 // Name: ConjureDebugPrimitives
-// Dependencies: [19, 17, 21, 5238, 575, 5759, 1113, 4379, 19457, 5773, 2]
-// Exports: DebugMeter, DebugNote, DebugSection, DebugSnapshotToolbar, DebugStatRow
+// Dependencies: [19, 17, 21, 5242, 575, 5762, 1113, 4381, 19487, 5776, 2]
+// Exports: DebugMeter, DebugNote, DebugSection, DebugSnapshotToolbar, DebugStatRow, DebugTab
 
-// Module 19459 (ConjureDebugPrimitives)
+// Module 19489 (ConjureDebugPrimitives)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
-import _modDef4379 from "module_4379" /* 4379 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import components_Button_Button from "components/Button/Button" /* 5773 */;
-import ConjureDebugFormat from "ConjureDebugFormat" /* 19457 */;
+import _modDef4381 from "module_4381" /* 4381 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import components_Button_Button from "components/Button/Button" /* 5776 */;
+import ConjureDebugFormat from "ConjureDebugFormat" /* 19487 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -30,14 +30,15 @@ let obj7;
 ({ ActivityIndicator: c3, View: closure_4 } = react_native);
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
 let createStyles = createStyles_mod;
-let obj = { toolbar: obj2, toolbarStatus: { flex: 1 }, section: obj3, statRow: obj4, statRowHead: obj5, statLabel: { flexShrink: 1 }, statValue: { flexShrink: 1, textAlign: "right" }, statGroup: obj6, statValueGroup: { flexShrink: 1, justifyContent: "flex-end" }, meterTrack: obj7, meterFill: { height: "100%", backgroundColor: nativeDefault.colors.TEXT_BRAND }, meterFillCritical: { backgroundColor: nativeDefault.colors.TEXT_FEEDBACK_CRITICAL } };
-obj2 = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_12 };
+let obj = { tab: obj2, toolbar: obj3, toolbarStatus: { flex: 1 }, section: obj4, statRow: obj5, statRowHead: obj6, statLabel: { flexShrink: 1 }, statValue: { flexShrink: 1, textAlign: "right" }, statGroup: obj7, statValueGroup: { flexShrink: 1, justifyContent: "flex-end" }, meterTrack: { height: 4, borderRadius: nativeDefault.radii.xs, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_STRONG, overflow: "hidden" }, meterFill: { height: "100%", backgroundColor: nativeDefault.colors.TEXT_BRAND }, meterFillCritical: { backgroundColor: nativeDefault.colors.TEXT_FEEDBACK_CRITICAL } };
+obj2 = { gap: nativeDefault.space.PX_24 };
 createStyles = createStyles.createStyles;
-obj3 = { gap: nativeDefault.space.PX_8 };
-obj4 = { gap: nativeDefault.space.PX_4 };
-obj5 = { flexDirection: "row", alignItems: "baseline", justifyContent: "space-between", gap: nativeDefault.space.PX_12 };
-obj6 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };
-obj7 = { height: 4, borderRadius: nativeDefault.radii.xs, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_STRONG, overflow: "hidden" };
+obj3 = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_12 };
+obj4 = { gap: nativeDefault.space.PX_8 };
+obj5 = { gap: nativeDefault.space.PX_4 };
+obj6 = { flexDirection: "row", alignItems: "baseline", justifyContent: "space-between", gap: nativeDefault.space.PX_12 };
+obj7 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 };
+({ height: 4, borderRadius: nativeDefault.radii.xs, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_STRONG, overflow: "hidden" });
 ({ height: "100%", backgroundColor: nativeDefault.colors.TEXT_BRAND });
 ({ backgroundColor: nativeDefault.colors.TEXT_FEEDBACK_CRITICAL });
 let closure_7 = createStyles(obj);
@@ -63,7 +64,7 @@ export function DebugSnapshotToolbar(onRefresh) {
   if ("loading" === fetchState) {
     tmp4Result = tmp4(_false, { size: "small" });
   } else if ("failed" === fetchState) {
-    const obj3 = { variant: "body-xs/normal", color: "text-feedback-critical", children: intl2.string(_modDef4379.ZVByPX) };
+    const obj3 = { variant: "body-xs/normal", color: "text-feedback-critical", children: intl2.string(_modDef4381.ZVByPX) };
     const Text2 = Text_Text.Text;
     intl2 = intl4.intl;
     tmp4Result = tmp4(Text2, obj3);
@@ -75,17 +76,21 @@ export function DebugSnapshotToolbar(onRefresh) {
       const intl = intl4.intl;
       formatToPlainString = intl.formatToPlainString;
       obj6 = { time: obj5.formatObservedAt(generatedAt) };
-      INVO50 = _modDef4379.INVO50;
+      INVO50 = _modDef4381.INVO50;
       obj5 = ConjureDebugFormat;
       tmp4Result = tmp4(Text, obj4);
     }
   }
   items = [hasOwnProperty(React3, obj2), ];
-  const obj7 = { variant: "secondary", size: "sm", text: intl3.string(_modDef4379.oKEgiu), onPress: onRefresh };
+  const obj7 = { variant: "secondary", size: "sm", text: intl3.string(_modDef4381.oKEgiu), onPress: onRefresh };
   const Button = components_Button_Button.Button;
   intl3 = intl4.intl;
   items[1] = hasOwnProperty(Button, obj7);
   return tmp2(React3, obj);
+}
+export function DebugTab(children) {
+  const obj = { style: closure_7().tab, children: children.children };
+  return hasOwnProperty(React3, obj);
 }
 export function DebugSection(arg0) {
   let children;

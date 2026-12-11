@@ -1,12 +1,12 @@
-// Module ID: 11933
-// Function ID: 11934
+// Module ID: 11946
+// Function ID: 11947
 // Name: RecentChannelsActionCreators
-// Dependencies: [5, 1071, 5067, 1227, 572, 1258, 2]
+// Dependencies: [5, 1071, 5071, 1227, 572, 1258, 2]
 // Exports: bulkClearRecents
 
-// Module 11933 (RecentChannelsActionCreators)
+// Module 11946 (RecentChannelsActionCreators)
 import Constants from "Constants" /* 1071 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5067 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -27,7 +27,7 @@ let obj = function _bulkClearRecents() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -70,7 +70,7 @@ let obj = function _bulkClearRecents() {
             const obj7 = closure_131_1(closure_131_2[5]);
             obj7.track(closure_131_4.CHANNEL_LIST_UPDATED, { action_type: "recents_dismissed" });
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp5) {
           c5 = 3;

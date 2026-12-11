@@ -1,16 +1,16 @@
-// Module ID: 12539
-// Function ID: 12540
+// Module ID: 12556
+// Function ID: 12557
 // Name: ClassificationDetailModal
-// Dependencies: [19, 21, 5238, 575, 5806, 6879, 12540, 12564, 12565, 12543, 1507, 7363, 1113, 2]
+// Dependencies: [19, 21, 5242, 575, 5809, 6884, 12557, 12581, 12582, 12560, 1507, 7368, 1113, 2]
 // Exports: default
 
-// Module 12539 (ClassificationDetailModal)
+// Module 12556 (ClassificationDetailModal)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import NavigatorHeader from "NavigatorHeader" /* 6879 */;
-import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12543 */;
+import NavigatorHeader from "NavigatorHeader" /* 6884 */;
+import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12560 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -33,7 +33,7 @@ export default function ClassificationDetailModal(classificationId) {
   }
   let tmp = closure_7();
   dependencyMap = tmp;
-  let obj = classificationId(12565);
+  let obj = classificationId(12582);
   const safetyHubInitialized = obj.useSafetyHubInitialized();
   const items = [safetyHubInitialized];
   const effect = safetyHubInitialized.useEffect(() => {
@@ -90,7 +90,7 @@ export default function ClassificationDetailModal(classificationId) {
     obj3 = NavigatorHeader;
     return obj;
   }, items1);
-  const Navigator = classificationId(7363).Navigator;
+  const Navigator = classificationId(7368).Navigator;
   const intl = classificationId(1113).intl;
   return <Navigator screens={memo} initialRouteName={constants.CLASSIFICATION_DETAIL} headerBackTitle={intl.string(classificationId(1113).t["13/7kX"])} />;
 };

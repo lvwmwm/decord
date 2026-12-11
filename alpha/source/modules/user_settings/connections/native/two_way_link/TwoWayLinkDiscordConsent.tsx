@@ -1,10 +1,10 @@
-// Module ID: 7927
-// Function ID: 7928
+// Module ID: 7932
+// Function ID: 7933
 // Name: TwoWayLinkDiscordConsent
-// Dependencies: [5, 32, 19, 17, 1071, 21, 3, 5238, 7918, 1507, 7684, 1258, 7889, 38, 6697, 7619, 5773, 1113, 2]
+// Dependencies: [5, 32, 19, 17, 1071, 21, 3, 5242, 7923, 1507, 7689, 1258, 7894, 38, 6702, 7624, 5776, 1113, 2]
 // Exports: TwoWayLinkDiscordConsent
 
-// Module 7927 (TwoWayLinkDiscordConsent)
+// Module 7932 (TwoWayLinkDiscordConsent)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,7 +13,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let name, platform_type, str, v0;
@@ -86,7 +86,7 @@ export function TwoWayLinkDiscordConsent(callbackCode) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -152,7 +152,7 @@ export function TwoWayLinkDiscordConsent(callbackCode) {
               v0(code);
             }
             name = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp36) {
           if (0 === v0) {

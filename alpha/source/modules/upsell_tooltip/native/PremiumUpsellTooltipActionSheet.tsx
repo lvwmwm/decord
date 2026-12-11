@@ -1,20 +1,20 @@
-// Module ID: 11518
-// Function ID: 11519
+// Module ID: 11530
+// Function ID: 11531
 // Name: PremiumUpsellTooltipActionSheet
-// Dependencies: [19, 17, 5084, 21, 5238, 575, 5269, 7647, 5955, 1188, 5759, 5773, 5668, 2]
+// Dependencies: [19, 17, 5088, 21, 5242, 575, 5273, 7652, 5958, 1188, 5762, 5776, 5671, 2]
 // Exports: default
 
-// Module 11518 (PremiumUpsellTooltipActionSheet)
+// Module 11530 (PremiumUpsellTooltipActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5084 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5269 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
-import FastImageDefault from "FastImage" /* 5955 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7647 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5088 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5273 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7652 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -26,8 +26,8 @@ let size;
 let size1;
 let tmp3;
 const native = tmp3(1188);
-const Text_Text = tmp3(5759);
-const components_Button_Button = tmp3(5773);
+const Text_Text = tmp3(5762);
+const components_Button_Button = tmp3(5776);
 const View = react_native.View;
 const ContentDismissActionType = DismissibleContentConstants.ContentDismissActionType;
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);

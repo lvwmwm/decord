@@ -1,22 +1,22 @@
-// Module ID: 5795
-// Function ID: 5796
+// Module ID: 5798
+// Function ID: 5799
 // Name: Spoiler
-// Dependencies: [32, 19, 17, 1071, 5796, 21, 1381, 5238, 575, 561, 560, 5298, 1188, 2]
+// Dependencies: [32, 19, 17, 1071, 5799, 21, 1381, 5242, 575, 561, 560, 5302, 1188, 2]
 // Exports: SpoilerRevealProvider, default
 
-// Module 5795 (Spoiler)
+// Module 5798 (Spoiler)
 import Fragment from "Fragment" /* 21 */;
 import _mod560 from "module_560" /* 560 */;
 import _mod561 from "module_561" /* 561 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import native from "native" /* 5298 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5796 */;
+import native from "native" /* 5302 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5799 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -135,7 +135,7 @@ class Spoiler extends PureComponent {
       let tmp6 = jsx;
       let mapped = Children1.map(hiddenContent, (type) => {
         let validElement;
-        const f90616 = (props) => {
+        const f90742 = (props) => {
           let Children;
           let cloneElement;
           let items;
@@ -147,7 +147,7 @@ class Spoiler extends PureComponent {
             if (Array.isArray(style)) {
               flattenResult = closure_2_5.flatten(style);
             }
-            const obj = { children: Children.map(props.props.children, f90616), style: items, onPress: "t" };
+            const obj = { children: Children.map(props.props.children, f90742), style: items, onPress: "t" };
             ({ Children, cloneElement } = tmp);
             items = [flattenResult, spoiler.spoiler];
             return cloneElement(props, obj);
@@ -183,7 +183,7 @@ class Spoiler extends PureComponent {
             mapped = type;
             if (!revealed) {
               const Children = tmp.Children;
-              mapped = Children.map(type, f90616);
+              mapped = Children.map(type, f90742);
             }
           }
           tmp10 = mapped;

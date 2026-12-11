@@ -1,16 +1,16 @@
-// Module ID: 9191
-// Function ID: 9192
+// Module ID: 9202
+// Function ID: 9203
 // Name: DefaultChannelThresholdUtils
-// Dependencies: [5, 5109, 7463, 7464, 1071, 7462, 7469, 1083, 5666, 1113, 2]
+// Dependencies: [5, 5113, 7468, 7469, 1071, 7467, 7474, 1083, 5669, 1113, 2]
 // Exports: checkChattableChannelThresholdMetAfterChannelPermissionDeny, isDefaultChannelThresholdMetAfterDelete
 
-// Module 9191 (DefaultChannelThresholdUtils)
+// Module 9202 (DefaultChannelThresholdUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import GuildOnboardingPromptsActionCreators from "GuildOnboardingPromptsActionCreators" /* 7462 */;
-import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 7464 */;
+import GuildOnboardingPromptsActionCreators from "GuildOnboardingPromptsActionCreators" /* 7467 */;
+import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 7469 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7463 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7468 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -33,7 +33,7 @@ let obj = function _isDefaultChannelThresholdMetAfterDelete() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -136,7 +136,7 @@ obj = function _isChattableChannelThresholdMetAfterChannelChange() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {

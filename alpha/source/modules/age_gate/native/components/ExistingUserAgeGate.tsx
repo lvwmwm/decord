@@ -1,21 +1,21 @@
-// Module ID: 20235
-// Function ID: 20236
+// Module ID: 20266
+// Function ID: 20267
 // Name: ExistingUserAgeGate
-// Dependencies: [5, 32, 19, 17, 5080, 1096, 20231, 1071, 21, 5238, 1506, 504, 1258, 1113, 2195, 38, 18181, 5806, 2175, 18203, 7619, 5759, 20236, 5773, 2]
+// Dependencies: [5, 32, 19, 17, 5084, 1096, 20262, 1071, 21, 5242, 1506, 504, 1258, 1113, 2195, 38, 18202, 5809, 2175, 18224, 7624, 5762, 20267, 5776, 2]
 // Exports: default
 
-// Module 20235 (ExistingUserAgeGate)
+// Module 20266 (ExistingUserAgeGate)
 import react_native from "react-native" /* 17 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ExistingUserAgeGateConstants from "ExistingUserAgeGateConstants" /* 20231 */;
+import ExistingUserAgeGateConstants from "ExistingUserAgeGateConstants" /* 20262 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 5080 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 5084 */;
 import AgeGateConstants from "AgeGateConstants" /* 1096 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -77,7 +77,7 @@ export default function ExistingUserAgeGate(source) {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -178,7 +178,7 @@ export default function ExistingUserAgeGate(source) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -221,7 +221,7 @@ export default function ExistingUserAgeGate(source) {
             return obj;
           }
           c0 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp9) {
           c0 = 3;
           throw tmp9;

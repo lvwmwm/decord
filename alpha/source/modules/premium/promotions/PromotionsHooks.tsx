@@ -1,17 +1,17 @@
-// Module ID: 9617
-// Function ID: 9618
+// Module ID: 9628
+// Function ID: 9629
 // Name: PromotionsHooks
-// Dependencies: [19, 1389, 9618, 1391, 504, 9680, 2180, 9681, 2]
+// Dependencies: [19, 1389, 9629, 1391, 504, 9691, 2180, 9692, 2]
 // Exports: useHasActiveBogoPromotion, useIsInPromotion, useOutboundPromotions, useUnseenOutboundPromotions
 
-// Module 9617 (PromotionsHooks)
+// Module 9628 (PromotionsHooks)
 import get_initialized from "get initialized" /* 504 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import PromotionUtils from "PromotionUtils" /* 9680 */;
-import PromotionsActionCreatorsDefault from "PromotionsActionCreators" /* 9681 */;
+import PromotionUtils from "PromotionUtils" /* 9691 */;
+import PromotionsActionCreatorsDefault from "PromotionsActionCreators" /* 9692 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import PromotionsStore from "PromotionsStore" /* 9618 */;
+import PromotionsStore from "PromotionsStore" /* 9629 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -53,7 +53,7 @@ function useEligibleActiveOutboundPromotions(arg0) {
         let result1 = obj.shouldShowOutboundPromotionOnPlatform(id);
         const tmp2 = require;
         if (result1) {
-          const tmp2Result = tmp2(9680);
+          const tmp2Result = tmp2(9691);
           const result = tmp2Result.isDedicatedSurfacePromotion(id);
           flag = !result;
           if (flag) {

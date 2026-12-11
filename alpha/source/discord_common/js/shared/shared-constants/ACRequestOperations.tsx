@@ -1,9 +1,9 @@
-// Module ID: 10289
-// Function ID: 10290
+// Module ID: 10298
+// Function ID: 10299
 // Name: ACRequestOperations
 // Dependencies: [2]
 
-// Module 10289 (ACRequestOperations)
+// Module 10298 (ACRequestOperations)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ACRequestOperations.tsx");

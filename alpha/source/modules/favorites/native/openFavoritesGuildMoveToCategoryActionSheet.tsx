@@ -1,12 +1,12 @@
-// Module ID: 10784
-// Function ID: 10785
+// Module ID: 10793
+// Function ID: 10794
 // Name: openFavoritesGuildMoveToCategoryActionSheet
-// Dependencies: [1071, 7701, 6793, 10785, 2]
+// Dependencies: [1071, 7706, 6798, 10794, 2]
 // Exports: default
 
-// Module 10784 (openFavoritesGuildMoveToCategoryActionSheet)
+// Module 10793 (openFavoritesGuildMoveToCategoryActionSheet)
 import Constants from "Constants" /* 1071 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10785 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 10794 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,9 +1,9 @@
-// Module ID: 12497
-// Function ID: 12498
+// Module ID: 12514
+// Function ID: 12515
 // Name: CommunicationDisabledActionCreators
-// Dependencies: [5, 2175, 6631, 2]
+// Dependencies: [5, 2175, 6634, 2]
 
-// Module 12497 (CommunicationDisabledActionCreators)
+// Module 12514 (CommunicationDisabledActionCreators)
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -26,7 +26,7 @@ let obj = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -62,7 +62,7 @@ let obj = {
             return obj;
           } else {
             guildId = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp14) {
           guildId = 3;

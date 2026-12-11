@@ -1,11 +1,10 @@
 // Module ID: 7311
 // Function ID: 7312
-// Dependencies: [7018]
+// Dependencies: [7312]
 
 // Module 7311
-import LegacyBaseButton from "LegacyBaseButton" /* 7018 */;
+import BottomSheetBackdrop from "BottomSheetBackdrop" /* 7312 */;
 
+const BottomSheetBackdrop_export = BottomSheetBackdrop.BottomSheetBackdrop;
 
-export const TouchableOpacity = LegacyBaseButton.TouchableOpacity;
-export const TouchableHighlight = LegacyBaseButton.TouchableHighlight;
-export const TouchableWithoutFeedback = LegacyBaseButton.TouchableWithoutFeedback;
+export { BottomSheetBackdrop_export as BottomSheetBackdrop };

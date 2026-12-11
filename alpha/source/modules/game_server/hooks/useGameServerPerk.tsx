@@ -1,17 +1,17 @@
-// Module ID: 13570
-// Function ID: 13571
+// Module ID: 13587
+// Function ID: 13588
 // Name: useGameServerPerk
-// Dependencies: [19, 8511, 8516, 8515, 7766, 504, 13571, 1113, 3437, 13572, 2]
+// Dependencies: [19, 8516, 8521, 8520, 7771, 504, 13588, 1113, 3439, 13589, 2]
 // Exports: default
 
-// Module 13570 (useGameServerPerk)
+// Module 13587 (useGameServerPerk)
 import intl3 from "intl" /* 1113 */;
-import _modDef3437 from "module_3437" /* 3437 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8515 */;
-import GameServerConstants from "GameServerConstants" /* 8516 */;
-import _modDef13572 from "module_13572" /* 13572 */;
+import _modDef3439 from "module_3439" /* 3439 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8520 */;
+import GameServerConstants from "GameServerConstants" /* 8521 */;
+import _modDef13589 from "module_13589" /* 13589 */;
 import react from "react" /* 19 */;
-import GameServerStore from "GameServerStore" /* 8511 */;
+import GameServerStore from "GameServerStore" /* 8516 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -43,7 +43,7 @@ export default function useGameServerPerk(guildId) {
     if (gameServerEnabled) {
       tmp = null;
       if (null != stateFromStores) {
-        const obj = { skuId, title: intl.string(_modDef3437["B3OfL/"]), description: intl2.format(_modDef3437["+UqyGU"], obj2), cost: tmp2, dependencies: [], type: GuildPowerupType.PERK, animatedImageUrl: _modDef13572, staticImageUrl: _modDef13572 };
+        const obj = { skuId, title: intl.string(_modDef3439["B3OfL/"]), description: intl2.format(_modDef3439["+UqyGU"], obj2), cost: tmp2, dependencies: [], type: GuildPowerupType.PERK, animatedImageUrl: _modDef13589, staticImageUrl: _modDef13589 };
         intl = intl3.intl;
         intl2 = intl3.intl;
         tmp = obj;

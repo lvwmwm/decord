@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/native/images/placeholders", width: 138, height: 45, scales: [1], hash: "f04c5d6f0fc4c7a8a21c5db105467aa0", name: "img_boost_subheader_mobile", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/native/images/placeholders", width: 88, height: 14, scales: [1], hash: "f1156968068e890dc5d7424e6550d5a8", name: "img_boost_activated_border", type: "png" });

@@ -1,13 +1,13 @@
-// Module ID: 20927
-// Function ID: 20928
+// Module ID: 20958
+// Function ID: 20959
 // Name: MidjourneyOnboardingManager
-// Dependencies: [5, 15290, 1071, 7614, 15289, 7728, 2]
+// Dependencies: [5, 15305, 1071, 7619, 15304, 7733, 2]
 
-// Module 20927 (MidjourneyOnboardingManager)
+// Module 20958 (MidjourneyOnboardingManager)
 import Constants from "Constants" /* 1071 */;
-import MidjourneyOnboardingConstants from "MidjourneyOnboardingConstants" /* 15290 */;
+import MidjourneyOnboardingConstants from "MidjourneyOnboardingConstants" /* 15305 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;
@@ -35,7 +35,7 @@ class MidjourneyOnboardingManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -71,7 +71,7 @@ class MidjourneyOnboardingManager extends AutomaticLifecycleManager {
             tmp8(Routes.CHANNEL(null, closure_128_0.id));
           }
           c2 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp15) {
           c2 = 3;
           throw tmp15;

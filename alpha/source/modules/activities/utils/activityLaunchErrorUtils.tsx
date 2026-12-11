@@ -1,22 +1,24 @@
-// Module ID: 9900
-// Function ID: 9901
+// Module ID: 9911
+// Function ID: 9912
 // Name: activityLaunchErrorUtils
-// Dependencies: [5, 19, 9901, 5438, 1071, 21, 1113, 7833, 5062, 9902, 6173, 8670, 5907, 2195, 9903, 2]
+// Dependencies: [5, 19, 9912, 5442, 1071, 21, 1113, 6682, 4989, 7838, 5066, 9913, 6176, 8681, 5910, 2195, 9914, 2]
 // Exports: getActivityLaunchErrorInfo
 
-// Module 9900 (activityLaunchErrorUtils)
+// Module 9911 (activityLaunchErrorUtils)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl12 from "intl" /* 1113 */;
-import UserSettings from "UserSettings" /* 5062 */;
-import DeveloperActivityShelfStore2 from "DeveloperActivityShelfStore" /* 5438 */;
-import InteractionCallbackErrorDefault from "InteractionCallbackError" /* 6173 */;
-import EmbeddedActivityClientErrorDefault from "EmbeddedActivityClientError" /* 7833 */;
-import InteractionUtils from "InteractionUtils" /* 8670 */;
-import fetchDeveloperApplications from "fetchDeveloperApplications" /* 9902 */;
+import _modDef4989 from "module_4989" /* 4989 */;
+import UserSettings from "UserSettings" /* 5066 */;
+import DeveloperActivityShelfStore2 from "DeveloperActivityShelfStore" /* 5442 */;
+import InteractionCallbackErrorDefault from "InteractionCallbackError" /* 6176 */;
+import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6682 */;
+import EmbeddedActivityClientErrorDefault from "EmbeddedActivityClientError" /* 7838 */;
+import InteractionUtils from "InteractionUtils" /* 8681 */;
+import fetchDeveloperApplications from "fetchDeveloperApplications" /* 9913 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import LocationMetadataStore from "LocationMetadataStore" /* 9901 */;
+import LocationMetadataStore from "LocationMetadataStore" /* 9912 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, fetchState;
@@ -44,7 +46,7 @@ let obj = function _getActivityLaunchErrorInfo() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -66,7 +68,9 @@ let obj = function _getActivityLaunchErrorInfo() {
             reason = undefined;
             let children;
             const intl9 = intl12.intl;
-            message = intl9.string(intl12.t["IOy+I5"]);
+            const string = intl9.string;
+            const pickCopyRefreshV3Split = CopyRefreshV3Split.pickCopyRefreshV3Split;
+            message = string(pickCopyRefreshV3Split(intl12.t["IOy+I5"], _modDef4989.KxWFP3));
             const tmp106 = closure_1;
             if (closure_0 instanceof EmbeddedActivityClientErrorDefault) {
               ApiError = ClientError.ClientError;
@@ -127,7 +131,7 @@ let obj = function _getActivityLaunchErrorInfo() {
               c5 = 2;
               c6 = 1;
               const obj10 = { value: obj6.getLocationMetadata(), done: false };
-              obj6 = closure_132_1(closure_132_2[12]);
+              obj6 = closure_132_1(closure_132_2[14]);
               return obj10;
             } else {
               const countryCode = closure_132_4.getCountryCode();
@@ -136,11 +140,11 @@ let obj = function _getActivityLaunchErrorInfo() {
                 alpha2 = countryCode.alpha2;
               }
               if ("BR" === alpha2) {
-                const obj12 = closure_132_1(closure_132_2[13]);
+                const obj12 = closure_132_1(closure_132_2[15]);
                 children = obj12.getArticleURL("42704051358359");
                 const intl11 = closure_132_0(closure_132_2[6]).intl;
                 const format = intl11.format;
-                const obj11 = { supportArticleUrl: closure_132_8(closure_132_1(closure_132_2[14]), obj13, "supportArticleUrl") };
+                const obj11 = { supportArticleUrl: closure_132_8(closure_132_1(closure_132_2[16]), obj13, "supportArticleUrl") };
                 const GJ27pD = closure_132_0(closure_132_2[6]).t.GJ27pD;
                 obj13 = { href: children, children };
                 message = format(GJ27pD, obj11);
@@ -165,15 +169,15 @@ let obj = function _getActivityLaunchErrorInfo() {
           return obj;
         }
         reason = closure_0.reason;
-        if (closure_132_1(closure_132_2[7]).Reasons.PRIMARY_APP_COMMAND_NOT_FOUND === reason) {
+        if (closure_132_1(closure_132_2[9]).Reasons.PRIMARY_APP_COMMAND_NOT_FOUND === reason) {
           if (closure_132_5.inDevModeForApplication(closure_1)) {
             const intl8 = closure_132_0(closure_132_2[6]).intl;
             message = intl8.string(closure_132_0(closure_132_2[6]).t.hXRXfz);
           }
-        } else if (closure_132_1(closure_132_2[7]).Reasons.INVALID_CHANNEL === reason) {
+        } else if (closure_132_1(closure_132_2[9]).Reasons.INVALID_CHANNEL === reason) {
           const intl7 = closure_132_0(closure_132_2[6]).intl;
           message = intl7.string(closure_132_0(closure_132_2[6]).t.j29zCr);
-        } else if (closure_132_1(closure_132_2[7]).Reasons.LEGACY_LAUNCH_CLIENT_VALIDATION_FAILED === reason) {
+        } else if (closure_132_1(closure_132_2[9]).Reasons.LEGACY_LAUNCH_CLIENT_VALIDATION_FAILED === reason) {
           detailCode = closure_0.detailCode;
         }
       } catch (tmp101) {

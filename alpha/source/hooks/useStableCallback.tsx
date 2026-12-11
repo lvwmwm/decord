@@ -1,10 +1,10 @@
-// Module ID: 7339
-// Function ID: 7340
+// Module ID: 7344
+// Function ID: 7345
 // Name: useStableCallback
-// Dependencies: [2, 7340]
+// Dependencies: [2, 7345]
 
-// Module 7339 (useStableCallback)
-import reactDefault from "react" /* 7340 */;
+// Module 7344 (useStableCallback)
+import reactDefault from "react" /* 7345 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("hooks/useStableCallback.tsx");

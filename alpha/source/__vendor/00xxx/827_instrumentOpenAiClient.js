@@ -138,7 +138,7 @@ export function instrumentOpenAiClient(arg0, arg1) {
                 obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: null };
+                return { value: "IconComponent", done: "IconComponent" };
               }
             } else {
               try {
@@ -161,7 +161,7 @@ export function instrumentOpenAiClient(arg0, arg1) {
                     stream = undefined;
                     c3 = 1;
                     c4 = 1;
-                    return { value: "formatToPlainString", done: null };
+                    return { value: "format", done: null };
                   }
                 } else if (arg0 === 1) {
                   c4 = 3;
@@ -210,7 +210,7 @@ export function instrumentOpenAiClient(arg0, arg1) {
                                 obj2 = { value, done: true };
                                 return obj2;
                               } else {
-                                return { value: "JSON", done: null };
+                                return { value: "IconComponent", done: "IconComponent" };
                               }
                             } else {
                               let c5;
@@ -387,7 +387,7 @@ export function instrumentOpenAiClient(arg0, arg1) {
                           obj2 = { value, done: true };
                           return obj2;
                         } else {
-                          return { value: "JSON", done: null };
+                          return { value: "IconComponent", done: "IconComponent" };
                         }
                       } else {
                         let c4;

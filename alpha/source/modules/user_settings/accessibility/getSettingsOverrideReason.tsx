@@ -1,14 +1,14 @@
-// Module ID: 17453
-// Function ID: 17454
+// Module ID: 17474
+// Function ID: 17475
 // Name: getSettingsOverrideReason
-// Dependencies: [5063, 1081, 1113, 4541, 504, 2]
+// Dependencies: [5067, 1081, 1113, 4543, 504, 2]
 // Exports: default, useIsSettingLockedByOverride, useSettingsOverrideReason
 
-// Module 17453 (getSettingsOverrideReason)
+// Module 17474 (getSettingsOverrideReason)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import intl4 from "intl" /* 1113 */;
-import _modDef4541 from "module_4541" /* 4541 */;
-import UserSettingsOverridesStore from "UserSettingsOverridesStore" /* 5063 */;
+import _modDef4543 from "module_4543" /* 4543 */;
+import UserSettingsOverridesStore from "UserSettingsOverridesStore" /* 5067 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -26,7 +26,7 @@ export default function getSettingsOverrideReason(arg0) {
     return intl2.string(intl4.t["2ExvRu"]);
   } else if (constants.GAME_MODE === arg0) {
     const intl = intl4.intl;
-    return intl.string(_modDef4541.VGcdxP);
+    return intl.string(_modDef4543.VGcdxP);
   }
 };
 export function useSettingsOverrideReason(arg0) {
@@ -45,7 +45,7 @@ export function useSettingsOverrideReason(arg0) {
       formatResult = intl.string(intl4.t["2ExvRu"]);
     } else if (constants.GAME_MODE === appliedOverrideReasonKey) {
       const intl3 = intl4.intl;
-      formatResult = intl3.string(_modDef4541.VGcdxP);
+      formatResult = intl3.string(_modDef4543.VGcdxP);
     }
     return formatResult;
   });

@@ -1,14 +1,14 @@
-// Module ID: 16936
-// Function ID: 16937
+// Module ID: 16956
+// Function ID: 16957
 // Name: useScheduleTimeControlsRowProps
-// Dependencies: [21, 5759, 1113, 2879, 2]
+// Dependencies: [21, 5762, 1113, 2881, 2]
 // Exports: default
 
-// Module 16936 (useScheduleTimeControlsRowProps)
+// Module 16956 (useScheduleTimeControlsRowProps)
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1113 */;
-import _modDef2879 from "module_2879" /* 2879 */;
-import Text_Text from "Text/Text" /* 5759 */;
+import _modDef2881 from "module_2881" /* 2881 */;
+import Text_Text from "Text/Text" /* 5762 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -22,19 +22,19 @@ export default function useScheduleTimeControlsRowProps(arr) {
   let tmp10;
   if (0 === arr.length) {
     const obj2 = { subLabel: null, trailing: "isArray" };
-    ({ variant: "body-xs/medium", color: "text-muted", children: intl.string(_modDef2879.fOBIZH) });
+    ({ variant: "body-xs/medium", color: "text-muted", children: intl.string(_modDef2881.fOBIZH) });
     const Text = Text_Text.Text;
     intl = intl4.intl;
     return obj2;
   } else {
-    const obj4 = { subLabel: intl2.formatToPlainString(_modDef2879.XfwcpX, obj5), trailing: tmp10(Text2, obj) };
+    const obj4 = { subLabel: intl2.formatToPlainString(_modDef2881.XfwcpX, obj5), trailing: tmp10(Text2, obj) };
     const someResult = arr.some((enabled) => enabled.enabled);
     intl2 = intl4.intl;
     obj5 = { count: arr.length };
     Text2 = Text_Text.Text;
     const intl3 = intl4.intl;
     const string = intl3.string;
-    const tmp11 = _modDef2879;
+    const tmp11 = _modDef2881;
     tmp10 = jsx;
     if (someResult) {
       let stringResult = string(tmp11["8vDHRq"]);

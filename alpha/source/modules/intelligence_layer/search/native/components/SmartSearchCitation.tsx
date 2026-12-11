@@ -1,13 +1,13 @@
-// Module ID: 19565
-// Function ID: 19566
+// Module ID: 19596
+// Function ID: 19597
 // Name: SmartSearchCitation
-// Dependencies: [5, 19, 9095, 21, 19516, 13318, 13313, 19566, 19547, 2]
+// Dependencies: [5, 19, 9106, 21, 19547, 13335, 13330, 19597, 19578, 2]
 // Exports: SmartSearchCitation
 
-// Module 19565 (SmartSearchCitation)
+// Module 19596 (SmartSearchCitation)
 import Fragment from "Fragment" /* 21 */;
-import SearchConstants from "SearchConstants" /* 9095 */;
-import MessageSearchResultParserDefault from "MessageSearchResultParser" /* 19566 */;
+import SearchConstants from "SearchConstants" /* 9106 */;
+import MessageSearchResultParserDefault from "MessageSearchResultParser" /* 19597 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -45,7 +45,7 @@ export function SmartSearchCitation(smartSearchQuery) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -89,7 +89,7 @@ export function SmartSearchCitation(smartSearchQuery) {
         }
         closure_128_4(closure_128_1.channelId, closure_128_1.messageId);
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp12) {
         if (0 === index) {
           c3 = 3;

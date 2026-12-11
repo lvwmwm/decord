@@ -1,10 +1,10 @@
-// Module ID: 11675
-// Function ID: 11676
+// Module ID: 11687
+// Function ID: 11688
 // Name: SummaryConstants
 // Dependencies: [1088, 1113, 2]
 // Exports: getSummaryFeedbackReasons
 
-// Module 11675 (SummaryConstants)
+// Module 11687 (SummaryConstants)
 import DurationsDefault from "Durations" /* 1088 */;
 import intl7 from "intl" /* 1113 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 5108
-// Function ID: 5109
+// Module ID: 5112
+// Function ID: 5113
 // Name: guildThemeSerialization
 // Dependencies: [2]
 // Exports: cloneGuildTheme, cloneGuildThemeSettings, fromServerGuildTheme, fromServerGuildThemeSettings, toServerGuildThemeSettings
 
-// Module 5108 (guildThemeSerialization)
+// Module 5112 (guildThemeSerialization)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_themes/guildThemeSerialization.tsx");

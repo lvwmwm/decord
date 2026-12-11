@@ -1,8 +1,8 @@
-// Module ID: 5395
-// Function ID: 5396
+// Module ID: 5399
+// Function ID: 5400
 // Dependencies: [2]
 
-// Module 5395
+// Module 5399
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/rive/native/QuestBar_2DOrbs.riv.js");

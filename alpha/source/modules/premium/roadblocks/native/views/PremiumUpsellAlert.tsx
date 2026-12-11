@@ -1,27 +1,27 @@
-// Module ID: 10081
-// Function ID: 10082
+// Module ID: 10092
+// Function ID: 10093
 // Name: PremiumUpsellAlert
-// Dependencies: [32, 19, 17, 1195, 1389, 1391, 1071, 10082, 21, 5238, 575, 5955, 6951, 5298, 5759, 6051, 1113, 2180, 9980, 9981, 6047, 5245, 9966, 504, 7706, 5627, 9977, 1500, 7661, 7688, 5768, 1258, 10109, 10111, 5791, 1188, 10112, 2]
+// Dependencies: [32, 19, 17, 1195, 1389, 1391, 1071, 10093, 21, 5242, 575, 5958, 6956, 5302, 5762, 6054, 1113, 2180, 9991, 9992, 6050, 5249, 9977, 504, 7711, 5630, 9988, 1500, 7666, 7693, 5771, 1258, 9990, 10120, 5794, 1188, 10121, 2]
 
-// Module 10081 (PremiumUpsellAlert)
+// Module 10092 (PremiumUpsellAlert)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PremiumUtils from "PremiumUtils" /* 2180 */;
-import shared from "shared" /* 5245 */;
-import native from "native" /* 5298 */;
-import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5627 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import FastImageDefault from "FastImage" /* 5955 */;
-import useThemeDefault from "useTheme" /* 6047 */;
-import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6051 */;
-import useMessageMaxLengthDefault from "useMessageMaxLength" /* 9966 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9980 */;
-import PremiumUpsellAlertImages from "PremiumUpsellAlertImages" /* 9981 */;
-import AppIconConstants from "AppIconConstants" /* 10082 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 10112 */;
+import shared from "shared" /* 5249 */;
+import native from "native" /* 5302 */;
+import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5630 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import useThemeDefault from "useTheme" /* 6050 */;
+import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6054 */;
+import useMessageMaxLengthDefault from "useMessageMaxLength" /* 9977 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9991 */;
+import PremiumUpsellAlertImages from "PremiumUpsellAlertImages" /* 9992 */;
+import AppIconConstants from "AppIconConstants" /* 10093 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 10121 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
@@ -29,7 +29,7 @@ import UserStore from "UserStore" /* 1389 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 let TIER_0;
@@ -45,7 +45,7 @@ let obj3;
 let size;
 let tmp;
 let unpackModuleId;
-const react_native2 = tmp(6951);
+const react_native2 = tmp(6956);
 function UpsellImage(image) {
   let tmpResult;
   const source = image.image;
@@ -291,7 +291,7 @@ function UploadUpsell(arg0) {
           const result = obj.updatedUnsyncedSettings(obj2);
         }
     };
-    const TableSwitchRow = tmp(7706).TableSwitchRow;
+    const TableSwitchRow = tmp(7711).TableSwitchRow;
     intl = tmp(1113).intl;
     intl2 = tmp(1113).intl;
     tmp7Result = tmp7(TableSwitchRow, obj2);
@@ -421,7 +421,7 @@ class PremiumUpsellAlert {
         const obj14 = { premiumPlan: tmpResult.getPremiumTypeDisplayName(closure_9.TIER_0), premiumMaxSize: getMaxFileSizeForPremiumType(TIER_0, obj15) };
         const Z7Xb7H = tmp(tmp2[16]).t.Z7Xb7H;
         tmpResult = tmp(tmp2[17]);
-        obj15 = { isEclairUploadLimitRaised: tmpResult6.isEclairRaisedForViewer("PremiumUpsellAlert") };
+        obj15 = { isEclairUploadLimitRaised: tmpResult6.getIsEclairEnabled("PremiumUpsellAlert") };
         getMaxFileSizeForPremiumType = tmp(tmp2[17]).getMaxFileSizeForPremiumType;
         TIER_0 = closure_9.TIER_0;
         tmp(tmp2[17]);

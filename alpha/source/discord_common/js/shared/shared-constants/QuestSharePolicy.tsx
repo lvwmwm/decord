@@ -1,9 +1,9 @@
-// Module ID: 9733
-// Function ID: 9734
+// Module ID: 9744
+// Function ID: 9745
 // Name: QuestSharePolicy
 // Dependencies: [2]
 
-// Module 9733 (QuestSharePolicy)
+// Module 9744 (QuestSharePolicy)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/QuestSharePolicy.tsx");

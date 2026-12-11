@@ -1,15 +1,16 @@
-// Module ID: 12144
-// Function ID: 12145
+// Module ID: 12157
+// Function ID: 12158
 // Name: GameOrganizationInviteActionCreators
-// Dependencies: [5, 11558, 12145, 11554, 11555, 1071, 5099, 572, 1287, 5913, 5911, 1266, 2]
+// Dependencies: [5, 11570, 12158, 11566, 11567, 1071, 11827, 5103, 572, 1287, 5916, 5914, 1266, 2]
 
-// Module 12144 (GameOrganizationInviteActionCreators)
+// Module 12157 (GameOrganizationInviteActionCreators)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11558 */;
-import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore" /* 12145 */;
-import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11554 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11555 */;
+import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11570 */;
+import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore" /* 12158 */;
+import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11566 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11567 */;
+import GameOrganizationGameStore from "GameOrganizationGameStore" /* 11827 */;
 import size from "module_2" /* 2 */;
 
 let c2, c4, c5, characters, closure_2, invite;
@@ -37,7 +38,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c3;
@@ -57,7 +58,7 @@ let obj = {
               const code = tmp4;
               body = undefined;
               tmp = undefined;
-              const obj16 = tmp(closure_2[7]);
+              const obj16 = tmp(closure_2[8]);
               if (obj16.isDispatching()) {
                 c4 = 1;
                 c5 = 1;
@@ -65,10 +66,10 @@ let obj = {
                 return obj5;
               } else {
                 const obj6 = { type: "GAME_ORGANIZATION_INVITE_RESOLVE", code };
-                const obj9 = tmp(closure_2[7]);
+                const obj9 = tmp(closure_2[8]);
                 obj9.dispatch(obj6);
                 c3 = 1;
-                const HTTP = code(closure_2[8]).HTTP;
+                const HTTP = code(closure_2[9]).HTTP;
                 const obj7 = { url: Endpoints.GAME_ORGANIZATION_INVITE(code), rejectWithError: true };
                 const get = HTTP.get;
                 c4 = 3;
@@ -94,11 +95,11 @@ let obj = {
             c3 = 0;
             const self = this;
             const self2 = this;
-            const tmp19 = new tmp(closure_2[9])(closure_2);
+            const tmp19 = new tmp(closure_2[10])(closure_2);
             tmp = tmp19;
             const obj12 = { type: "GAME_ORGANIZATION_INVITE_RESOLVE_FAILURE", code: closure_129_0, error: obj13 };
             obj13 = { code: tmp.code, message: tmp.message, status: tmp.status };
-            const obj4 = tmp(closure_2[7]);
+            const obj4 = tmp(closure_2[8]);
             obj4.dispatch(obj12);
             throw closure_2;
           } else if (arg0 === 1) {
@@ -112,11 +113,11 @@ let obj = {
           } else {
             body = value.body;
             const obj15 = { type: "GAME_ORGANIZATION_INVITE_RESOLVE_SUCCESS", code: closure_129_0, invite: body };
-            obj = tmp(closure_2[7]);
+            obj = tmp(closure_2[8]);
             obj.dispatch(obj15);
             c3 = 0;
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp40) {
           closure_2 = tmp40;
@@ -145,7 +146,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -162,7 +163,7 @@ let obj = {
             } else {
               const guild_ids = tmp4;
               body = undefined;
-              const HTTP = guild_ids(c2[8]).HTTP;
+              const HTTP = guild_ids(c2[9]).HTTP;
               const request = { url: constants.GAME_ORGANIZATIONS_INVITABLE, query: obj4, rejectWithError: true };
               obj4 = { guild_ids };
               c2 = 1;
@@ -180,10 +181,10 @@ let obj = {
           } else {
             body = value.body;
             const obj7 = { type: "INVITABLE_GAME_ORGANIZATIONS_FETCH_SUCCESS", guildIds: closure_129_0, gameOrganizations: body };
-            obj = tmp(c2[7]);
+            obj = tmp(c2[8]);
             obj.dispatch(obj7);
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp12) {
           c3 = 3;
@@ -206,7 +207,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -222,7 +223,7 @@ let obj = {
               return obj3;
             } else {
               body = undefined;
-              const HTTP = tmp4(c2[8]).HTTP;
+              const HTTP = tmp4(c2[9]).HTTP;
               const obj4 = { url: Endpoints.GAME_ORGANIZATION_INVITE_CHARACTERS(tmp4), rejectWithError: true };
               const get = HTTP.get;
               c2 = 1;
@@ -240,10 +241,10 @@ let obj = {
           } else {
             body = value.body;
             const obj7 = { type: "GAME_ORGANIZATION_CHARACTER_ELIGIBILITY_FETCH_SUCCESS", code: closure_129_0, characters: body.characters };
-            obj = tmp(c2[7]);
+            obj = tmp(c2[8]);
             obj.dispatch(obj7);
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp16) {
           c3 = 3;
@@ -269,7 +270,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c3;
@@ -292,11 +293,11 @@ let obj = {
               body = undefined;
               c3 = 1;
               const request = { url: Endpoints.GAME_ORGANIZATION_INVITE_JOIN(closure_0), body: obj4, rejectWithError: true, trackedActionData: obj5 };
-              const post = character_id(closure_2[10]).post;
-              const tmp33 = character_id(closure_2[10]);
+              const post = character_id(closure_2[11]).post;
+              const tmp33 = character_id(closure_2[11]);
               obj4 = { character_id };
               obj5 = {
-                event: closure_0(closure_2[11]).NetworkActionNames.GAME_ORGANIZATION_INVITE_ACCEPT,
+                event: closure_0(closure_2[12]).NetworkActionNames.GAME_ORGANIZATION_INVITE_ACCEPT,
                 properties(ok) {
                           let guildId;
                           let id1;
@@ -329,8 +330,8 @@ let obj = {
                           }
                           obj = { invite_code, inviter_id: inviterId, character_mode: tmp10, eligible_characters: length, join_status: tmp14, join_failure_reason: tmp16, guild_join_status: tmp18, application_id: id, game_organization_id: id1, linked_guild_id: guildId };
                           inviterId = undefined;
-                          const exact = invite_code(closure_2[6]).exact;
-                          invite_code(closure_2[6]);
+                          const exact = invite_code(closure_2[7]).exact;
+                          invite_code(closure_2[7]);
                           if (tmp4 != null) {
                             inviterId = tmp4.inviterId;
                           }
@@ -381,7 +382,7 @@ let obj = {
             let tmp16 = closure_2;
             const self = this;
             const self2 = this;
-            let tmp18 = new character_id(closure_2[9])(closure_2);
+            let tmp18 = new character_id(closure_2[10])(closure_2);
             throw tmp18;
           } else if (arg0 === 1) {
             c5 = 3;
@@ -395,7 +396,7 @@ let obj = {
             closure_0 = value;
             body = closure_0.body;
             if (body.game_organization_join_status === constants.JOINED) {
-              obj = character_id(closure_2[7]);
+              obj = character_id(closure_2[8]);
               const obj8 = { type: "GAME_ORGANIZATION_INVITE_ACCEPT_SUCCESS", code: closure_129_0 };
               obj.dispatch(obj8);
             }

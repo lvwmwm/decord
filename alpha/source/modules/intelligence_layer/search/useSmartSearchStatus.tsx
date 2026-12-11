@@ -1,13 +1,13 @@
-// Module ID: 19504
-// Function ID: 19505
+// Module ID: 19535
+// Function ID: 19536
 // Name: useSmartSearchStatus
-// Dependencies: [13294, 504, 13295, 13293, 2]
+// Dependencies: [13311, 504, 13312, 13310, 2]
 // Exports: useSmartSearchStatus
 
-// Module 19504 (useSmartSearchStatus)
-import SmartSearchUtils from "SmartSearchUtils" /* 13293 */;
-import SmartSearchTypes from "SmartSearchTypes" /* 13295 */;
-import SmartSearchResultsStore from "SmartSearchResultsStore" /* 13294 */;
+// Module 19535 (useSmartSearchStatus)
+import SmartSearchUtils from "SmartSearchUtils" /* 13310 */;
+import SmartSearchTypes from "SmartSearchTypes" /* 13312 */;
+import SmartSearchResultsStore from "SmartSearchResultsStore" /* 13311 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

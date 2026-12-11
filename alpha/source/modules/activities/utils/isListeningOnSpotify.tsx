@@ -1,14 +1,14 @@
-// Module ID: 10630
-// Function ID: 10631
+// Module ID: 10639
+// Function ID: 10640
 // Name: isListeningOnSpotify
-// Dependencies: [1071, 7773, 5621, 7472, 2]
+// Dependencies: [1071, 7778, 5624, 7477, 2]
 // Exports: default
 
-// Module 10630 (isListeningOnSpotify)
+// Module 10639 (isListeningOnSpotify)
 import Constants from "Constants" /* 1071 */;
-import ActivityTypes from "ActivityTypes" /* 5621 */;
-import PlatformsDefault from "Platforms" /* 7472 */;
-import SpotifyConstants from "SpotifyConstants" /* 7773 */;
+import ActivityTypes from "ActivityTypes" /* 5624 */;
+import PlatformsDefault from "Platforms" /* 7477 */;
+import SpotifyConstants from "SpotifyConstants" /* 7778 */;
 import size from "module_2" /* 2 */;
 
 const PlatformTypes = Constants.PlatformTypes;

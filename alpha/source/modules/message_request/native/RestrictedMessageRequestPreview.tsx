@@ -1,20 +1,20 @@
-// Module ID: 19801
-// Function ID: 19802
+// Module ID: 19832
+// Function ID: 19833
 // Name: RestrictedMessageRequestPreview
-// Dependencies: [32, 19, 17, 5087, 6165, 1389, 21, 5238, 575, 1634, 504, 13601, 19802, 19804, 13634, 13429, 2]
+// Dependencies: [32, 19, 17, 5091, 6168, 1389, 21, 5242, 575, 1634, 504, 13618, 19833, 19835, 13651, 13446, 2]
 // Exports: default
 
-// Module 19801 (RestrictedMessageRequestPreview)
+// Module 19832 (RestrictedMessageRequestPreview)
 import nativeDefault from "native" /* 575 */;
-import useIsEmptyMessageRequestChat from "useIsEmptyMessageRequestChat" /* 13601 */;
+import useIsEmptyMessageRequestChat from "useIsEmptyMessageRequestChat" /* 13618 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import MessageStore from "MessageStore" /* 6165 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import MessageStore from "MessageStore" /* 6168 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -153,17 +153,17 @@ export default function RestrictedMessageRequestPreview(channelId) {
       }
       items8[1] = scrollContentEmpty;
       const obj6 = { channel: stateFromStores, user: stateFromStores1 };
-      items9 = [closure_10(tmp2(19802), obj6), , ];
+      items9 = [closure_10(tmp2(19833), obj6), , ];
       const obj7 = { channelId };
-      items9[1] = closure_10(ref(19804), obj7);
+      items9[1] = closure_10(ref(19835), obj7);
       let tmp19Result = null;
       if (isEmpty) {
         const obj8 = { style: tmp.emptyChat };
-        tmp19Result = tmp19(tmp2(13634), obj8);
+        tmp19Result = tmp19(tmp2(13651), obj8);
       }
       items9[2] = tmp19Result;
       items10 = [closure_11(tmp16, obj5), ];
-      const obj9 = { style: items11, children: closure_10(ref(13429), obj11) };
+      const obj9 = { style: items11, children: closure_10(ref(13446), obj11) };
       items11 = [tmp.footer, ];
       items11[1] = { paddingBottom: ref(575).space.PX_8 + bottom };
       const obj10 = { paddingBottom: ref(575).space.PX_8 + bottom };

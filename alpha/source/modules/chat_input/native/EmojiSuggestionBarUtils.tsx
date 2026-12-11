@@ -1,20 +1,20 @@
-// Module ID: 13402
-// Function ID: 13403
+// Module ID: 13419
+// Function ID: 13420
 // Name: EmojiSuggestionBarUtils
-// Dependencies: [32, 19, 5239, 1071, 21, 1188, 1659, 5770, 5298, 5785, 1712, 504, 7661, 7688, 13362, 13403, 13405, 11099, 9977, 2]
+// Dependencies: [32, 19, 5243, 1071, 21, 1188, 1659, 5773, 5302, 5788, 1712, 504, 7666, 7693, 13379, 13420, 13422, 11110, 9988, 2]
 // Exports: EmojiEntranceAnimation, getEmojiEntranceKey, getEmojiIdentity, sortEmojisForDisplay, useEmojiSuggestionBarState, useSuggestionBarHeight
 
-// Module 13402 (EmojiSuggestionBarUtils)
+// Module 13419 (EmojiSuggestionBarUtils)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1188 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import native2 from "native" /* 5298 */;
-import spring_spring from "spring/spring" /* 5770 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9977 */;
+import native2 from "native" /* 5302 */;
+import spring_spring from "spring/spring" /* 5773 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9988 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5239 */;
+import AccessibilityStore from "AccessibilityStore" /* 5243 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -22,7 +22,7 @@ let _require, dependencyMap, set, set2, tmp2;
 
 let tmp;
 const _mod1712 = tmp(1712);
-const timing_timing = tmp(5785);
+const timing_timing = tmp(5788);
 const UpsellTypes = Constants.UpsellTypes;
 const jsx = Fragment.jsx;
 let closure_8 = { focused: false, text: "", selectionStart: 0, selectionEnd: 0 };
@@ -208,15 +208,15 @@ export function useEmojiSuggestionBarState(merged, MAX_SUGGESTIONS_LARGE, minUnl
   obj2 = chatInputRef(504);
   const items = [setDataImmediate];
   const stateFromStores = obj2.useStateFromStores(items, () => setDataImmediate.useReducedMotion);
-  let tmp5 = chatInputStateRef(7661);
-  analyticsLocations = tmp5(chatInputStateRef(7688).EMOJI_SUGGESTIONS).analyticsLocations;
-  const tmp6 = chatInputStateRef(13362)(tmp3, 16);
+  let tmp5 = chatInputStateRef(7666);
+  analyticsLocations = tmp5(chatInputStateRef(7693).EMOJI_SUGGESTIONS).analyticsLocations;
+  const tmp6 = chatInputStateRef(13379)(tmp3, 16);
   setData = tmp6.setData;
   setDataImmediate = tmp6.setDataImmediate;
   const items1 = [setData];
   const imperativeHandle = setData.useImperativeHandle(ref, () => ({ setData }), items1);
   let obj3 = { channel, text, selectionStart, selectionEnd, enabled: focused, maxCount: MAX_SUGGESTIONS_LARGE, minUnlockedEmojis };
-  const tmp8 = chatInputStateRef(13403);
+  const tmp8 = chatInputStateRef(13420);
   if (focused) {
     focused = !suppressed;
   }

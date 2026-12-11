@@ -1,13 +1,13 @@
-// Module ID: 13021
-// Function ID: 13022
+// Module ID: 13038
+// Function ID: 13039
 // Name: useBannerBots
-// Dependencies: [19, 5109, 12998, 504, 9960, 13022, 12991, 2]
+// Dependencies: [19, 5113, 13015, 504, 9971, 13039, 13008, 2]
 // Exports: useBannerBots
 
-// Module 13021 (useBannerBots)
+// Module 13038 (useBannerBots)
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import AppLauncherOnboardingStore from "AppLauncherOnboardingStore" /* 12998 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import AppLauncherOnboardingStore from "AppLauncherOnboardingStore" /* 13015 */;
 import size from "module_2" /* 2 */;
 
 let getGuild, map;
@@ -66,14 +66,14 @@ export function useBannerBots(context) {
   context = context.context;
   let first1;
   let obj = useAppsMap({ context });
-  let obj2 = first1(13022);
+  let obj2 = first1(13039);
   let apps = obj2.useApplicationsInContext({ context, onlyWithCommands: true, includeBuiltIn: false, includeEmbeddedApps: false, includeNonEmbeddedApps: true }).apps;
   let obj3 = useCommandsMap({ context });
   let channel = context.channel;
   let guild_id;
   const tmp4 = useFrecencyCommandIds({ context });
-  const useActivityApplications = first1(12991).useActivityApplications;
-  first1(12991);
+  const useActivityApplications = first1(13008).useActivityApplications;
+  first1(13008);
   const tmp2 = first1;
   if (channel != null) {
     guild_id = channel.guild_id;

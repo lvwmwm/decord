@@ -1,14 +1,14 @@
-// Module ID: 8002
-// Function ID: 8003
+// Module ID: 8007
+// Function ID: 8008
 // Name: ChannelPermissionsConstants
-// Dependencies: [1071, 1113, 8003, 2195, 8004, 2]
+// Dependencies: [1071, 1113, 8008, 2195, 8009, 2]
 // Exports: getChannelPermissionSpecMap
 
-// Module 8002 (ChannelPermissionsConstants)
+// Module 8007 (ChannelPermissionsConstants)
 import intl62 from "intl" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import ForumPlatformUtilsDefault from "ForumPlatformUtils" /* 8003 */;
-import GuildTiVPlatformUtilsDefault from "GuildTiVPlatformUtils" /* 8004 */;
+import ForumPlatformUtilsDefault from "ForumPlatformUtils" /* 8008 */;
+import GuildTiVPlatformUtilsDefault from "GuildTiVPlatformUtils" /* 8009 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

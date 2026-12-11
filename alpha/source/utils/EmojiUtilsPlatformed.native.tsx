@@ -1,21 +1,21 @@
-// Module ID: 5194
-// Function ID: 5195
+// Module ID: 5198
+// Function ID: 5199
 // Name: EmojiUtilsPlatformed
-// Dependencies: [32, 5, 17, 5185, 5195, 1381, 12, 1416, 2029, 5196, 1497, 5235, 5237, 15961, 2]
+// Dependencies: [32, 5, 17, 5189, 5199, 1381, 12, 1416, 2029, 5200, 1497, 5239, 5241, 15979, 2]
 
-// Module 5194 (EmojiUtilsPlatformed)
+// Module 5198 (EmojiUtilsPlatformed)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import react_nativeDefault from "react-native" /* 2029 */;
-import DeviceUtils from "DeviceUtils" /* 5195 */;
-import burst_reactions_BurstReactionEffectUtils from "burst_reactions/BurstReactionEffectUtils" /* 5196 */;
-import BurstReactionFirstSendActionSheet from "BurstReactionFirstSendActionSheet" /* 5237 */;
+import DeviceUtils from "DeviceUtils" /* 5199 */;
+import burst_reactions_BurstReactionEffectUtils from "burst_reactions/BurstReactionEffectUtils" /* 5200 */;
+import BurstReactionFirstSendActionSheet from "BurstReactionFirstSendActionSheet" /* 5241 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import module_5185 from "module_5185" /* 5185 */;
-import MemoizerUtils_mod from "MemoizerUtils" /* 15961 */;
+import module_5189 from "module_5189" /* 5189 */;
+import MemoizerUtils_mod from "MemoizerUtils" /* 15979 */;
 import size from "module_2" /* 2 */;
 
 let closure_1, closure_2, unicodeVersion;
@@ -24,7 +24,7 @@ let MemoizerUtils;
 function getURL(name) {
   let str;
   if (null == name) {
-    const convert = module_5185.convert;
+    const convert = module_5189.convert;
     const _HermesInternal = HermesInternal;
     str = "asset:/emoji-" + convert.toCodePoint(name) + ".png";
   } else {
@@ -50,7 +50,7 @@ let LIGHT = function _getEmojiColors() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {

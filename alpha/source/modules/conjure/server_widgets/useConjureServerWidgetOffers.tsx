@@ -1,24 +1,37 @@
-// Module ID: 15851
-// Function ID: 15852
+// Module ID: 15868
+// Function ID: 15869
 // Name: useConjureServerWidgetOffers
-// Dependencies: [5, 19, 10843, 5109, 1389, 10858, 559, 10842, 1287, 504, 1453, 5624, 10857, 14958, 7846, 15852, 15853, 2]
+// Dependencies: [5, 19, 10835, 5113, 1389, 10869, 559, 15869, 15870, 10834, 1287, 504, 1453, 5627, 10868, 14975, 7851, 2]
 // Exports: default
 
-// Module 15851 (useConjureServerWidgetOffers)
+// Module 15868 (useConjureServerWidgetOffers)
 import BackoffDefault from "Backoff" /* 559 */;
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7846 */;
-import useAddableWidgets from "useAddableWidgets" /* 15853 */;
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7851 */;
+import ApplicationWidgetConfigStatus from "ApplicationWidgetConfigStatus" /* 15869 */;
+import useAddableWidgets from "useAddableWidgets" /* 15870 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 10843 */;
-import GuildStore from "GuildStore" /* 5109 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 10835 */;
+import GuildStore from "GuildStore" /* 5113 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 10858 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 10869 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let c11, c12, c5, c6, closure_10, importDefault, set;
 
+function hasOfferableWidgetConfig(stateFromStores2) {
+  let found;
+  if (stateFromStores2 != null) {
+    found = stateFromStores2.find((status) => status.status === ApplicationWidgetConfigStatus.ApplicationWidgetConfigStatus.PUBLISHED);
+  }
+  let result = null != found;
+  if (result) {
+    obj = useAddableWidgets;
+    result = obj.hasAddableApplicationWidgetSurfaces(found);
+  }
+  return result;
+}
 let obj = function _loadWidgetConfigs() {
   obj = _asyncToGenerator(async (arg0, value) => {
     let closure_0 = arg0;
@@ -33,7 +46,7 @@ let obj = function _loadWidgetConfigs() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c9;
@@ -72,7 +85,7 @@ let obj = function _loadWidgetConfigs() {
                   const obj3 = { value, done: true };
                   return obj3;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "IconComponent", done: "IconComponent" };
                 }
               } else {
                 try {
@@ -91,26 +104,26 @@ let obj = function _loadWidgetConfigs() {
                       closure_0 = undefined;
                       if (closure_0()) {
                         c6 = 3;
-                        const obj5 = { value: { v: "useCallback" }, done: true };
+                        const obj5 = { value: { v: "fileFinishedImporting" }, done: true };
                         return obj5;
                       } else {
                         c4 = 1;
                         c5 = 2;
                         c6 = 1;
                         const obj6 = { value: obj8.fetchWidgetConfigs(c3), done: false };
-                        obj8 = closure_0(closure_2[7]);
+                        obj8 = closure_0(closure_2[9]);
                         return obj6;
                       }
                     }
                   } else if (1 === c5) {
                     c4 = 0;
                     value2 = closure_3;
-                    if (value2 instanceof closure_0(closure_2[8]).HTTPResponseError) {
+                    if (value2 instanceof closure_0(closure_2[10]).HTTPResponseError) {
                       if (429 === value2.status) {
                         const retryAfter = value2.retryAfter;
                         closure_0 = retryAfter;
                         if (retryAfter == null) {
-                          closure_0 = closure_0(closure_2[8]).DEFAULT_RATE_LIMIT_RETRY_AFTER_SECS;
+                          closure_0 = closure_0(closure_2[10]).DEFAULT_RATE_LIMIT_RETRY_AFTER_SECS;
                         }
                         const self = this;
                         const self2 = this;
@@ -146,14 +159,14 @@ let obj = function _loadWidgetConfigs() {
                         return obj10;
                       } else if (closure_130_0()) {
                         c6 = 3;
-                        const obj11 = { value: { v: "useCallback" }, done: true };
+                        const obj11 = { value: { v: "fileFinishedImporting" }, done: true };
                         return obj11;
                       } else {
                         c4 = 2;
                         c5 = 5;
                         c6 = 1;
                         const obj12 = { value: obj2.fetchWidgetConfigs(closure_130_3), done: false };
-                        obj2 = closure_0(closure_2[7]);
+                        obj2 = closure_0(closure_2[9]);
                         return obj12;
                       }
                     } else if (4 === c5) {
@@ -170,7 +183,7 @@ let obj = function _loadWidgetConfigs() {
                       c4 = 0;
                     }
                     c6 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "IconComponent", done: "IconComponent" };
                   }
                 } catch (tmp30) {
                   closure_3 = tmp30;
@@ -189,7 +202,7 @@ let obj = function _loadWidgetConfigs() {
             closure_2 = closure_0[Symbol.iterator]();
             if (closure_2 === undefined) {
               c12 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             } else {
               c9 = 1;
               c3 = tmp29;
@@ -317,16 +330,16 @@ export default function useConjureServerWidgetOffers() {
   let stateFromStores4;
   let tmp = stateFromStores2;
   const tmp2 = stateFromStores4;
-  let tmp3 = stateFromStores2(stateFromStores4[9]);
+  let tmp3 = stateFromStores2(stateFromStores4[11]);
   let items = [GuildStore, ];
   const useStateFromStores = tmp3.useStateFromStores;
   let tmp4 = GuildStore;
-  items[1] = stateFromStores2(stateFromStores4[10]).ApexExperimentStore;
+  items[1] = stateFromStores2(stateFromStores4[12]).ApexExperimentStore;
   const stateFromStores = useStateFromStores(items, () => {
-    obj = stateFromStores2(stateFromStores4[11]);
+    obj = stateFromStores2(stateFromStores4[13]);
     return obj.hasConjureExperimentGuild(GuildStore.getGuildsArray(), "useConjureServerWidgetOffers");
   });
-  obj = stateFromStores2(stateFromStores4[9]);
+  obj = stateFromStores2(stateFromStores4[11]);
   let items1 = [ConjureServerWidgetStore];
   const stateFromStores1 = obj.useStateFromStores(items1, () => ConjureServerWidgetStore.getFetchState());
   const items2 = [stateFromStores, stateFromStores1];
@@ -337,26 +350,26 @@ export default function useConjureServerWidgetOffers() {
     const tmp4 = stateFromStores;
     if (tmp4) {
       if ("unattempted" === stateFromStores1) {
-        obj = stateFromStores2(stateFromStores4[12]);
+        obj = stateFromStores2(stateFromStores4[14]);
         const conjureServerProfileWidgets = obj.fetchConjureServerProfileWidgets();
       } else {
         const pending = "error" !== tmp || closure_2_9.pending;
         if (!pending) {
           closure_2_9.fail(() => {
-            obj = stateFromStores(closure_1_2[12]);
+            obj = stateFromStores(closure_1_2[14]);
             return obj.fetchConjureServerProfileWidgets();
           });
         }
       }
     }
   }, items2);
-  let obj3 = stateFromStores2(stateFromStores4[9]);
   const items3 = [ConjureServerWidgetStore];
+  const obj3 = stateFromStores2(stateFromStores4[11]);
   stateFromStores2 = obj3.useStateFromStores(items3, () => ConjureServerWidgetStore.getProjects());
   const items4 = [stateFromStores2];
   const effect1 = react.useEffect(() => {
     function loadWidgetConfigs() {
-      return closure_1_10(...arguments);
+      return closure_1_11(...arguments);
     }
     let c0 = false;
     loadWidgetConfigs(stateFromStores2.map((application_id) => application_id.application_id), () => c0);
@@ -365,7 +378,7 @@ export default function useConjureServerWidgetOffers() {
     };
   }, items4);
   const items5 = [UserStore];
-  const obj4 = stateFromStores2(stateFromStores4[9]);
+  const obj4 = stateFromStores2(stateFromStores4[11]);
   const stateFromStores3 = obj4.useStateFromStores(items5, () => currentUser.getCurrentUser());
   let id;
   let tmp11 = require("useUserProfileWidgets");
@@ -376,14 +389,16 @@ export default function useConjureServerWidgetOffers() {
   const tmp11Result = tmp11(id);
   importDefault = tmp11Result;
   const items6 = [ApplicationWidgetConfigStore];
-  const tmpResult = tmp(tmp2[9]);
+  const tmpResult = tmp(tmp2[11]);
   stateFromStores4 = tmpResult.useStateFromStores(items6, () => allConfigsByApplication.getAllConfigsByApplication());
   const items7 = [tmp4];
-  const tmpResult2 = tmp(tmp2[9]);
+  const tmpResult2 = tmp(tmp2[11]);
   const stateFromStores5 = tmpResult2.useStateFromStores(items7, () => GuildStore.getGuilds());
   const items8 = [stateFromStores2, stateFromStores4, stateFromStores5, tmp11Result];
   return obj2.useMemo(function() {
-    const found = closure_1.filter((item) => item instanceof stateFromStores2(stateFromStores4[14]).ApplicationWidget);
+    let application_id;
+    let guild_id;
+    const found = closure_1.filter((item) => item instanceof stateFromStores2(stateFromStores4[16]).ApplicationWidget);
     let self = this;
     const set1 = new Set(found.map((applicationId) => applicationId.applicationId));
     map = new Map();
@@ -391,43 +406,32 @@ export default function useConjureServerWidgetOffers() {
     const iter = stateFromStores2[Symbol.iterator]();
     const nextResult = iter.next();
     while (iter !== undefined) {
-      let application_id = nextResult.application_id;
-      let tmp3 = application_id;
-      let guild_id = nextResult.guild_id;
-      let arr2 = stateFromStores4[application_id];
-      let found1;
-      if (arr2 != null) {
-        found1 = arr2.find((status) => status.status === stateFromStores2(stateFromStores4[15]).ApplicationWidgetConfigStatus.PUBLISHED);
+      ({ application_id, guild_id } = nextResult);
+      let tmp3 = guild_id;
+      let tmp4 = null != guild_id;
+      if (tmp4) {
+        tmp4 = null != stateFromStores5[tmp3];
       }
-      let tmp6 = found1;
-      let result = null != guild_id;
-      if (result) {
-        result = null != stateFromStores5[guild_id];
+      if (tmp4) {
+        tmp4 = !set1.has(application_id);
       }
-      if (result) {
-        result = !set1.has(tmp3);
+      if (tmp4) {
+        tmp4 = hasOfferableWidgetConfig(stateFromStores4[application_id]);
       }
-      if (result) {
-        result = null != tmp6;
-      }
-      if (result) {
-        let obj3 = useAddableWidgets;
-        result = obj3.hasAddableApplicationWidgetSurfaces(tmp6);
-      }
-      if (result) {
+      if (tmp4) {
         set = map.set;
-        let items1 = map.get(guild_id);
+        let items1 = map.get(tmp3);
         if (items1 == null) {
           items1 = [];
         }
         let items = [];
         let arraySpreadResult = HermesBuiltin.arraySpread(items, items1, 0);
-        obj = { applicationId: tmp3 };
+        obj = { applicationId: application_id };
         let self2 = this;
         self = this;
         let applicationWidget = new UserProfileApplicationWidgetTypes.ApplicationWidget(obj);
         items[arraySpreadResult] = applicationWidget;
-        let result1 = set(guild_id, items);
+        let result = set(tmp3, items);
       }
       continue;
     }
@@ -448,3 +452,4 @@ export default function useConjureServerWidgetOffers() {
     });
   }, items8);
 };
+export { hasOfferableWidgetConfig };

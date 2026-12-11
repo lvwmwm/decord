@@ -1,10 +1,10 @@
-// Module ID: 18465
-// Function ID: 18466
+// Module ID: 18486
+// Function ID: 18487
 // Name: MentionsBadge
 // Dependencies: [19, 21, 1188, 2]
 // Exports: default
 
-// Module 18465 (MentionsBadge)
+// Module 18486 (MentionsBadge)
 import Fragment from "Fragment" /* 21 */;
 import native from "native" /* 1188 */;
 import react from "react" /* 19 */;

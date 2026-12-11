@@ -1,16 +1,16 @@
-// Module ID: 18967
-// Function ID: 18968
+// Module ID: 18993
+// Function ID: 18994
 // Name: OnboardingHomeScrollView
-// Dependencies: [19, 17, 21, 5238, 575, 1634, 2]
+// Dependencies: [19, 17, 21, 5242, 575, 1634, 2]
 // Exports: default
 
-// Module 18967 (OnboardingHomeScrollView)
+// Module 18993 (OnboardingHomeScrollView)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const ScrollView = react_native.ScrollView;

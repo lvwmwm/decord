@@ -1,17 +1,17 @@
-// Module ID: 10970
-// Function ID: 10971
+// Module ID: 10981
+// Function ID: 10982
 // Name: NotificationProgress
-// Dependencies: [32, 19, 17, 21, 5238, 575, 1659, 2]
+// Dependencies: [32, 19, 17, 21, 5242, 575, 1659, 2]
 // Exports: default
 
-// Module 10970 (NotificationProgress)
+// Module 10981 (NotificationProgress)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

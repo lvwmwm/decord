@@ -1,11 +1,11 @@
-// Module ID: 16543
-// Function ID: 16544
+// Module ID: 16561
+// Function ID: 16562
 // Name: UserProfileEditorV2Route
-// Dependencies: [8774, 2]
-// Exports: getAvailableContentTabs, getProfileSectionForRoute
+// Dependencies: [8785, 2]
+// Exports: getAvailableContentTabs, getProfileSectionForRoute, getUserProfileEditorNavModel
 
-// Module 16543 (UserProfileEditorV2Route)
-import Constants from "Constants" /* 8774 */;
+// Module 16561 (UserProfileEditorV2Route)
+import Constants from "Constants" /* 8785 */;
 import size from "module_2" /* 2 */;
 
 const UserProfileSections = Constants.UserProfileSections;
@@ -20,6 +20,26 @@ export function getAvailableContentTabs(isGuildProfile) {
     items.push(UserProfileSections.WISHLIST);
   }
   return items;
+}
+export function getUserProfileEditorNavModel(isGuildProfile) {
+  isGuildProfile = isGuildProfile.isGuildProfile;
+  let tmp = isGuildProfile;
+  const canUsePremiumProfileCustomization = isGuildProfile.canUsePremiumProfileCustomization;
+  if (isGuildProfile) {
+    tmp = !isGuildProfile.canUseGuildStyles;
+  }
+  const items = [];
+  if (!tmp) {
+    items.push("styles", "content");
+  }
+  const items1 = [];
+  if (!isGuildProfile) {
+    items1.push("preview");
+    if (!canUsePremiumProfileCustomization) {
+      items1.push("tryNitro");
+    }
+  }
+  return { sections: items, actions: items1, isVisible: items.length > 0 || items1.length > 0 };
 }
 export function getProfileSectionForRoute(route) {
   let MAIN;

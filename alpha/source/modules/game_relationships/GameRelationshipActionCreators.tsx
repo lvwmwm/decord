@@ -1,13 +1,13 @@
-// Module ID: 10610
-// Function ID: 10611
+// Module ID: 10619
+// Function ID: 10620
 // Name: GameRelationshipActionCreators
-// Dependencies: [5, 1071, 5912, 5666, 1113, 1287, 5245, 2]
+// Dependencies: [5, 1071, 5915, 5669, 1113, 1287, 5249, 2]
 
-// Module 10610 (GameRelationshipActionCreators)
+// Module 10619 (GameRelationshipActionCreators)
 import intl3 from "intl" /* 1113 */;
-import shared from "shared" /* 5245 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5666 */;
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5912 */;
+import shared from "shared" /* 5249 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5915 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -49,7 +49,7 @@ let obj = function _deleteGameRelationship() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c4;
@@ -70,7 +70,7 @@ let obj = function _deleteGameRelationship() {
             ({ userId: c0, applicationId: c1, onSuccess: c2 } = closure_0);
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else {
           let delResult;
@@ -111,7 +111,7 @@ let obj = function _deleteGameRelationship() {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         }
       } catch (tmp21) {
@@ -143,7 +143,7 @@ obj = function _removeGameFriend() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -163,7 +163,7 @@ obj = function _removeGameFriend() {
               ({ userId: c0, applicationId: c1 } = closure_0);
               c3 = 1;
               c4 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else if (1 === c3) {
             if (arg0 === 1) {
@@ -196,7 +196,7 @@ obj = function _removeGameFriend() {
             return { value, done: true };
           } else {
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp11) {
           c4 = 3;
@@ -225,7 +225,7 @@ obj = function _cancelGameFriendRequest() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -245,7 +245,7 @@ obj = function _cancelGameFriendRequest() {
               ({ userId: c0, applicationId: c1 } = closure_0);
               c3 = 1;
               c4 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else if (1 === c3) {
             if (arg0 === 1) {
@@ -278,7 +278,7 @@ obj = function _cancelGameFriendRequest() {
             return { value, done: true };
           } else {
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp11) {
           c4 = 3;

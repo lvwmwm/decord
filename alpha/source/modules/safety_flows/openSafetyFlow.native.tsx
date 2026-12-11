@@ -1,13 +1,13 @@
-// Module ID: 20983
-// Function ID: 20984
+// Module ID: 21014
+// Function ID: 21015
 // Name: openSafetyFlow
-// Dependencies: [5, 5080, 1071, 20984, 20388, 20478, 5806, 20419, 20985, 8216, 20986, 2125, 2]
+// Dependencies: [5, 5084, 1071, 21015, 20419, 20509, 5809, 20450, 21016, 8221, 21017, 2125, 2]
 // Exports: openSafetyFlow
 
-// Module 20983 (openSafetyFlow)
+// Module 21014 (openSafetyFlow)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 5080 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 5084 */;
 import size from "module_2" /* 2 */;
 
 let c6, c7;
@@ -42,7 +42,7 @@ let obj = function _openSafetyFlow() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c5;
@@ -71,7 +71,7 @@ let obj = function _openSafetyFlow() {
             initialScreen = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else {
           if (1 === c6) {
@@ -127,7 +127,7 @@ let obj = function _openSafetyFlow() {
             } else {
               c5 = 0;
               c7 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else {
             if (4 === c6) {
@@ -144,7 +144,7 @@ let obj = function _openSafetyFlow() {
                 if (null == task) {
                   c5 = 0;
                   c7 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "IconComponent", done: "IconComponent" };
                 } else {
                   const obj20 = closure_131_0(closure_131_2[7]);
                   if (!obj20.isAppStoreConsentReinstatementEnabledForSession()) {
@@ -187,7 +187,7 @@ let obj = function _openSafetyFlow() {
               if (null == value) {
                 c5 = 0;
                 c7 = 3;
-                return { value: "JSON", done: null };
+                return { value: "IconComponent", done: "IconComponent" };
               }
             }
             initialScreen = getInitialScreenForTask(task);
@@ -199,7 +199,7 @@ let obj = function _openSafetyFlow() {
             c5 = 0;
           }
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp67) {
         let closure_4 = tmp67;

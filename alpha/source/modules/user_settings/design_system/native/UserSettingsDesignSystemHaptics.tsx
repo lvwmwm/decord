@@ -1,20 +1,20 @@
-// Module ID: 17979
-// Function ID: 17980
+// Module ID: 18000
+// Function ID: 18001
 // Name: UserSettingsDesignSystemHaptics
-// Dependencies: [19, 17, 21, 5238, 5773, 5670, 5671, 5758, 6853, 5759, 5672, 2]
+// Dependencies: [19, 17, 21, 5242, 5776, 5673, 5674, 5761, 6858, 5762, 5675, 2]
 // Exports: default
 
-// Module 17979 (UserSettingsDesignSystemHaptics)
+// Module 18000 (UserSettingsDesignSystemHaptics)
 import react_native from "react-native" /* 17 */;
-import HapticUtils from "HapticUtils" /* 5670 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5671 */;
-import Patterns from "Patterns" /* 5672 */;
-import Stack_Stack from "Stack/Stack" /* 5758 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import Card_Card from "Card/Card" /* 6853 */;
+import HapticUtils from "HapticUtils" /* 5673 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5674 */;
+import Patterns from "Patterns" /* 5675 */;
+import Stack_Stack from "Stack/Stack" /* 5761 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import Card_Card from "Card/Card" /* 6858 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let description;
@@ -31,7 +31,7 @@ function HapticButton(text) {
     },
     text: text.label
   };
-  return closure_3(type(5773).Button, obj);
+  return closure_3(type(5776).Button, obj);
 }
 const ScrollView = react_native.ScrollView;
 ({ jsx: c3, jsxs: closure_4 } = Fragment);

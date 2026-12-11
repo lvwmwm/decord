@@ -1,12 +1,12 @@
-// Module ID: 11532
-// Function ID: 11533
+// Module ID: 11544
+// Function ID: 11545
 // Name: useCanRemoveAllReactions
-// Dependencies: [5170, 1071, 7769, 504, 2]
+// Dependencies: [5174, 1071, 7774, 504, 2]
 // Exports: default
 
-// Module 11532 (useCanRemoveAllReactions)
+// Module 11544 (useCanRemoveAllReactions)
 import Constants from "Constants" /* 1071 */;
-import PermissionStore from "PermissionStore" /* 5170 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

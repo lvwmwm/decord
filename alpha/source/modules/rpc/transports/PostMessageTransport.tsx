@@ -1,20 +1,20 @@
-// Module ID: 14317
-// Function ID: 14318
+// Module ID: 14334
+// Function ID: 14335
 // Name: PostMessageTransport
-// Dependencies: [5, 32, 5086, 5432, 5917, 1071, 5433, 1088, 14318, 568, 1108, 1258, 5159, 7785, 7836, 7834, 5439, 14319, 7837, 5440, 7781, 2125, 14321, 14322, 2]
+// Dependencies: [5, 32, 5090, 5436, 5920, 1071, 5437, 1088, 14335, 568, 1108, 1258, 5163, 7790, 7841, 7839, 5443, 14336, 7842, 5444, 7786, 2125, 14338, 14339, 2]
 
-// Module 14317 (PostMessageTransport)
+// Module 14334 (PostMessageTransport)
 import _mod568 from "module_568" /* 568 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import FramesConstants from "FramesConstants" /* 5433 */;
-import RPCErrorDefault from "RPCError" /* 7785 */;
-import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 7836 */;
-import RPCOpcodesDefault from "RPCOpcodes" /* 14318 */;
+import FramesConstants from "FramesConstants" /* 5437 */;
+import RPCErrorDefault from "RPCError" /* 7790 */;
+import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 7841 */;
+import RPCOpcodesDefault from "RPCOpcodes" /* 14335 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5086 */;
-import FramesStore from "FramesStore" /* 5432 */;
-import Constants_mod from "Constants" /* 5917 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5090 */;
+import FramesStore from "FramesStore" /* 5436 */;
+import Constants_mod from "Constants" /* 5920 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -129,7 +129,7 @@ class PostMessageTransport extends EventEmitter {
       }
     };
     tmp4.rejectOversizedMessage = function rejectOversizedMessage(iframeId, postMessageToWebView) {
-      const logger = closure_0.logger;
+      logger = closure_0.logger;
       logger.warn("Closing iframe " + iframeId.iframeId + ": message over " + metroImportDefault + " characters");
       const obj2 = { code: unpackModuleId.CLOSE_UNSUPPORTED, message: "Payload too large" };
       map1.delete(iframeId.iframeId);
@@ -193,7 +193,7 @@ class PostMessageTransport extends EventEmitter {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           let c7;
@@ -351,9 +351,9 @@ class PostMessageTransport extends EventEmitter {
               logger2.info("Socket Validated: " + user.id);
               c7 = 0;
               c9 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             } else {
-              const logger = closure_133_1.logger;
+              logger = closure_133_1.logger;
               const _HermesInternal = HermesInternal;
               logger.error("Iframe ID " + source.iframeId + " no longer exists");
               const _HermesInternal2 = HermesInternal;
@@ -399,7 +399,7 @@ class PostMessageTransport extends EventEmitter {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c5;
@@ -446,7 +446,7 @@ class PostMessageTransport extends EventEmitter {
               c5 = 0;
               closure_131_1.disconnectSocket(closure_0, closure_1);
               c7 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else {
             c5 = 0;
@@ -506,7 +506,7 @@ class PostMessageTransport extends EventEmitter {
         const tmp31 = require;
         if (frameLaunchTimingForIframe != null) {
           const event = frameLaunchTimingForIframe.event;
-          const obj2 = { step: tmp31(7834).LaunchStep.HANDSHAKE, sdkVersion: sdk_version };
+          const obj2 = { step: tmp31(7839).LaunchStep.HANDSHAKE, sdkVersion: sdk_version };
           event(obj2);
         }
         if (null != value) {
@@ -548,7 +548,7 @@ class PostMessageTransport extends EventEmitter {
         throw tmp12;
       }
     } else {
-      const logger = self.logger;
+      logger = self.logger;
       logger.warn("Protocol error: event data should be an Array!");
     }
   }
@@ -631,7 +631,7 @@ class PostMessageTransport extends EventEmitter {
                                     const obj2 = { value, done: true };
                                     return obj2;
                                   } else {
-                                    return { value: "JSON", done: null };
+                                    return { value: "IconComponent", done: "IconComponent" };
                                   }
                                 } else {
                                   let c3;
@@ -697,7 +697,7 @@ class PostMessageTransport extends EventEmitter {
                                           const pendingTicketRefreshes2 = tmp56.pendingTicketRefreshes;
                                           pendingTicketRefreshes2.delete(ticket.iframeId);
                                           c5 = 3;
-                                          return { value: "JSON", done: null };
+                                          return { value: "IconComponent", done: "IconComponent" };
                                         }
                                       } else if (arg0 === 1) {
                                         c5 = 3;
@@ -724,7 +724,7 @@ class PostMessageTransport extends EventEmitter {
                                       const pendingTicketRefreshes4 = tmp56.pendingTicketRefreshes;
                                       pendingTicketRefreshes4.delete(ticket.iframeId);
                                       c5 = 3;
-                                      return { value: "JSON", done: null };
+                                      return { value: "IconComponent", done: "IconComponent" };
                                     }
                                   } catch (tmp56) {
                                     if (0 === c3) {

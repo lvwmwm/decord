@@ -1,16 +1,16 @@
-// Module ID: 14445
-// Function ID: 14446
+// Module ID: 14462
+// Function ID: 14463
 // Name: VoiceChannelEffectsActionCreators
-// Dependencies: [6115, 5141, 5443, 14446, 14269, 1071, 6739, 12, 14268, 1287, 14447, 7688, 6741, 2]
+// Dependencies: [6118, 5145, 5447, 14463, 14286, 1071, 6744, 12, 14285, 1287, 14464, 7693, 6746, 2]
 // Exports: sendVoiceChannelCustomCallSoundEffect, sendVoiceChannelSoundboardEcho, sendVoiceChannelSoundboardEffect
 
-// Module 14445 (VoiceChannelEffectsActionCreators)
-import SoundboardConstants from "SoundboardConstants" /* 6739 */;
-import VoiceChannelEffectsConstants from "VoiceChannelEffectsConstants" /* 14269 */;
-import EmojiStore from "EmojiStore" /* 6115 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
-import VoiceStateStore from "VoiceStateStore" /* 5443 */;
-import VoiceChannelEffectsPersistedStore from "VoiceChannelEffectsPersistedStore" /* 14446 */;
+// Module 14462 (VoiceChannelEffectsActionCreators)
+import SoundboardConstants from "SoundboardConstants" /* 6744 */;
+import VoiceChannelEffectsConstants from "VoiceChannelEffectsConstants" /* 14286 */;
+import EmojiStore from "EmojiStore" /* 6118 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import VoiceStateStore from "VoiceStateStore" /* 5447 */;
+import VoiceChannelEffectsPersistedStore from "VoiceChannelEffectsPersistedStore" /* 14463 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -49,8 +49,8 @@ export function sendVoiceChannelCustomCallSoundEffect(id, sound, arg2) {
 
   });
   const items = [];
-  const tmp7 = abortController(14447);
-  items[0] = abortController(7688).CHANNEL_CALL;
+  const tmp7 = abortController(14464);
+  items[0] = abortController(7693).CHANNEL_CALL;
   tmp7(items, arg2, sound, require("SoundboardTypes").AnalyticsSoundType.ENTRY);
 }
 export function sendVoiceChannelSoundboardEffect(arg0, emojiId, arg2, arg3, arg4) {
@@ -88,7 +88,7 @@ export function sendVoiceChannelSoundboardEffect(arg0, emojiId, arg2, arg3, arg4
   postResult.then(closure_9, () => {
 
   });
-  const tmp9 = abortController(14447);
+  const tmp9 = abortController(14464);
   if (arg3 == null) {
     items = [];
   }
@@ -114,9 +114,9 @@ export function sendVoiceChannelSoundboardEcho(arg0, soundId, arg2, arg3) {
   postResult.then(closure_9, () => {
 
   });
-  const tmp6 = abortController(14447);
+  const tmp6 = abortController(14464);
   if (arg3 == null) {
     items = [];
   }
-  tmp6(items, arg2, soundId, tmp2(6741).AnalyticsSoundType.ECHO);
+  tmp6(items, arg2, soundId, tmp2(6746).AnalyticsSoundType.ECHO);
 }

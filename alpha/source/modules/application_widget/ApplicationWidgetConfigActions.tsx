@@ -1,15 +1,15 @@
-// Module ID: 10842
-// Function ID: 10843
+// Module ID: 10834
+// Function ID: 10835
 // Name: ApplicationWidgetConfigActions
-// Dependencies: [5, 10843, 1071, 5357, 559, 1088, 572, 1287, 1244, 2]
+// Dependencies: [5, 10835, 1071, 5361, 559, 1088, 572, 1287, 1244, 2]
 // Exports: fetchDeveloperWidgetConfigs, fetchFeaturedWidgetConfigs, fetchWidgetConfigs
 
-// Module 10842 (ApplicationWidgetConfigActions)
+// Module 10834 (ApplicationWidgetConfigActions)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import utils_FunctionUtils from "utils/FunctionUtils" /* 5357 */;
-import ApplicationWidgetConfigStore2 from "ApplicationWidgetConfigStore" /* 10843 */;
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5361 */;
+import ApplicationWidgetConfigStore2 from "ApplicationWidgetConfigStore" /* 10835 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Backoff from "Backoff" /* 559 */;
 import Dispatcher from "Dispatcher" /* 572 */;
@@ -47,7 +47,7 @@ let obj = function _fetchFeaturedWidgetConfigsFromApi() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c3;
@@ -108,7 +108,7 @@ let obj = function _fetchFeaturedWidgetConfigsFromApi() {
           closure_129_9.succeed();
           c3 = 0;
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp24) {
         closure_2 = tmp24;
@@ -139,7 +139,7 @@ obj = function _fetchDeveloperWidgetConfigsFromApi() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c3;
@@ -191,7 +191,7 @@ obj = function _fetchDeveloperWidgetConfigsFromApi() {
           obj.dispatch(obj10);
           c3 = 0;
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp24) {
         closure_2 = tmp24;
@@ -221,7 +221,7 @@ obj = function _fetchWidgetConfigsFromApi() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -274,7 +274,7 @@ obj = function _fetchWidgetConfigsFromApi() {
             dispatch(obj);
             c4 = 0;
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp28) {
           closure_3 = tmp28;

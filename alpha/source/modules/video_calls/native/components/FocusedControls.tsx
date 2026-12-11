@@ -1,25 +1,25 @@
-// Module ID: 14363
-// Function ID: 14364
+// Module ID: 14380
+// Function ID: 14381
 // Name: FocusedControls
-// Dependencies: [19, 17, 1071, 21, 5238, 1188, 1659, 11615, 5785, 7619, 1500, 8098, 14364, 14368, 9915, 5742, 7661, 7688, 13014, 14372, 1258, 2]
+// Dependencies: [19, 17, 1071, 21, 5242, 1188, 1659, 11627, 5788, 7624, 1500, 8103, 14381, 14385, 9926, 5745, 7666, 7693, 13031, 14389, 1258, 2]
 
-// Module 14363 (FocusedControls)
+// Module 14380 (FocusedControls)
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1188 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5742 */;
-import timing_timing from "timing/timing" /* 5785 */;
-import inlineStyles from "inlineStyles" /* 8098 */;
-import RevealProvider from "RevealProvider" /* 9915 */;
-import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 11615 */;
-import useGlobalStatusIndicatorState from "useGlobalStatusIndicatorState" /* 14364 */;
-import GlobalStatusIndicator from "GlobalStatusIndicator" /* 14368 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5745 */;
+import timing_timing from "timing/timing" /* 5788 */;
+import inlineStyles from "inlineStyles" /* 8103 */;
+import RevealProvider from "RevealProvider" /* 9926 */;
+import useIsInvitedToSpeakDefault from "useIsInvitedToSpeak" /* 11627 */;
+import useGlobalStatusIndicatorState from "useGlobalStatusIndicatorState" /* 14381 */;
+import GlobalStatusIndicator from "GlobalStatusIndicator" /* 14385 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, obj1;
@@ -96,7 +96,7 @@ function FocusedControlsHeader(arg0) {
   const View = _modDef1659.View;
   rect = { top: !tmp9, left: isTouchingLeftScreenEdge, right: true, children: metroImportDefault(hasOwnProperty, obj3) };
   obj3 = { style: tmp.headerContainer, children: header };
-  SafeAreaPaddingView = tmp2(7619).SafeAreaPaddingView;
+  SafeAreaPaddingView = tmp2(7624).SafeAreaPaddingView;
   return metroImportDefault(View, obj2);
 }
 function FocusedControlsHeaderGradient() {
@@ -174,7 +174,7 @@ const memoResult = react.memo(function FocusedControlsRevamped(disableGradient) 
   const globalStatusIndicatorState = obj.useGlobalStatusIndicatorState();
   const obj2 = GlobalStatusIndicator;
   const globalStatusIndicatorHeightSharedValue = obj2.useGlobalStatusIndicatorHeightSharedValue(globalStatusIndicatorState);
-  const tmp6 = analyticsLocations(11615)();
+  const tmp6 = analyticsLocations(11627)();
   let reveal = react.useContext(RevealProvider.RevealContext).reveal;
   const obj3 = useIsScreenReaderEnabled;
   const isScreenReaderEnabled = obj3.useIsScreenReaderEnabled();
@@ -244,9 +244,9 @@ const memoResult = react.memo(function FocusedControlsRevamped(disableGradient) 
   FocusedControlsTsx5.__workletHash = 13660104452358;
   FocusedControlsTsx5.__initData = tmp16;
   const animatedStyle = useAnimatedStyle(FocusedControlsTsx5);
-  const tmp5Result = analyticsLocations(7661);
-  analyticsLocations = tmp5Result(tmp5(7688).FOCUSED_VOICE_CONTROLS).analyticsLocations;
-  dependencyMap = tmp5(13014)();
+  const tmp5Result = analyticsLocations(7666);
+  analyticsLocations = tmp5Result(tmp5(7693).FOCUSED_VOICE_CONTROLS).analyticsLocations;
+  dependencyMap = tmp5(13031)();
   const View = tmp5(1659).View;
   const tmp23 = closure_8;
   if (containerStyle == null) {
@@ -294,7 +294,7 @@ const memoResult = react.memo(function FocusedControlsRevamped(disableGradient) 
         reveal,
         children
       };
-      tmp28Result = tmp28(tmp5(14372), obj5);
+      tmp28Result = tmp28(tmp5(14389), obj5);
     }
   }
   items7[2] = tmp28Result;

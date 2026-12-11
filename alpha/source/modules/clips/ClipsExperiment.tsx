@@ -1,22 +1,22 @@
-// Module ID: 15525
-// Function ID: 15526
+// Module ID: 15540
+// Function ID: 15541
 // Name: ClipsExperiment
-// Dependencies: [5762, 9726, 2137, 1389, 1391, 5449, 504, 2180, 1381, 2]
+// Dependencies: [5765, 9737, 2137, 1389, 1391, 5453, 504, 2180, 1381, 2]
 // Exports: areClipsAvailable, isClientClipsCapable, isClipsPlatformRequirementIgnored, isScreenshotKeybindEnabled, isUserPremiumTypeForClipsEarlyAccess, useIsClipsAvailable, useIsClipsPlatformSupported, useIsUserPremiumTypeForClipsEarlyAccess, useScreenshotKeybindEnabled
 
-// Module 15525 (ClipsExperiment)
+// Module 15540 (ClipsExperiment)
 import get_initialized from "get initialized" /* 504 */;
 import PlatformUtilsAll from "PlatformUtils" /* 1381 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
-import Constants from "Constants" /* 5449 */;
-import DevSettingsStore from "DevSettingsStore" /* 5762 */;
-import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9726 */;
+import Constants from "Constants" /* 5453 */;
+import DevSettingsStore from "DevSettingsStore" /* 5765 */;
+import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9737 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
-const f109950 = () => {
+const f110091 = () => {
   isDeveloper = isDeveloper.isDeveloper && DevSettingsStore.get("clips_ignore_platform_requirement");
   return isDeveloper;
 };
@@ -53,7 +53,7 @@ export function useIsClipsPlatformSupported() {
   const items = [DevSettingsStore, DeveloperExperimentStore];
   const obj3 = get_initialized;
   if (!isDesktopResult) {
-    isDesktopResult = obj3.useStateFromStores(items, f109950);
+    isDesktopResult = obj3.useStateFromStores(items, f110091);
   }
   return isDesktopResult;
 }
@@ -65,7 +65,7 @@ export function useIsClipsAvailable() {
   const items = [DevSettingsStore, DeveloperExperimentStore];
   const obj3 = get_initialized;
   if (!isDesktopResult) {
-    isDesktopResult = obj3.useStateFromStores(items, f109950);
+    isDesktopResult = obj3.useStateFromStores(items, f110091);
   }
   const items1 = [UserStore];
   const tmp4Result = get_initialized;

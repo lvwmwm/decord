@@ -1,18 +1,18 @@
-// Module ID: 15657
-// Function ID: 15658
+// Module ID: 15674
+// Function ID: 15675
 // Name: LocalPushNotificationStore
-// Dependencies: [5109, 6073, 7885, 1071, 13382, 2175, 1113, 504, 572, 2]
+// Dependencies: [5113, 6076, 7890, 1071, 13399, 2175, 1113, 504, 572, 2]
 
-// Module 15657 (LocalPushNotificationStore)
+// Module 15674 (LocalPushNotificationStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants2 from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef2175 from "module_2175" /* 2175 */;
-import PushNotificationDefault from "PushNotification" /* 13382 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6073 */;
-import Constants from "Constants" /* 7885 */;
+import PushNotificationDefault from "PushNotification" /* 13399 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6076 */;
+import Constants from "Constants" /* 7890 */;
 import size from "module_2" /* 2 */;
 
 let userInfo;
@@ -79,7 +79,7 @@ let obj = {
               const obj2 = { type: hasOwnProperty.GUILD_VERIFICATION, guildId: guild.id };
               set.add(obj2);
               const obj3 = { userInfo: obj2, fireDate: obj.format(metroRequire), alertTitle: guild.name, alertBody: intl.string(intl2.t["hrDBa+"]), category: "local" };
-              const scheduleLocalNotification = tmp16(13382).scheduleLocalNotification;
+              const scheduleLocalNotification = tmp16(13399).scheduleLocalNotification;
               PushNotificationDefault;
               intl = intl2.intl;
               const result = scheduleLocalNotification(obj3);

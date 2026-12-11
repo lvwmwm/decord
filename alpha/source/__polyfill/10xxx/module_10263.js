@@ -1,466 +1,196 @@
 // Module ID: 10263
 // Function ID: 10264
-// Dependencies: [5, 19, 10264, 10249]
-// Exports: useIAP
+// Dependencies: [17, 10264]
+// Exports: getAndroidModuleType, getIosModule, getNativeModule, isIosStorekit2, setAndroidNativeModule, setIosNativeModule, storekit1Mode, storekit2Mode, storekitHybridMode
 
 // Module 10263
-import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import react from "react" /* 19 */;
+import _createClass from "_createClass" /* 10264 */;
+import react_native from "react-native" /* 17 */;
 
-let developerPayloadAndroid, isConsumable, purchase;
-
+let NativeModules;
+let Platform;
+let RNIapModule;
 let c3;
-let closure_4;
-({ useCallback: c3, useEffect: closure_4 } = react);
+({ NativeModules, Platform } = react_native);
+let RNIapIos = NativeModules.RNIapIos;
+({ RNIapIosSk2: c3, RNIapModule } = NativeModules);
+const RNIapAmazonModule = NativeModules.RNIapAmazonModule;
+let c6 = false;
+function checkNativeAndroidAvailable() {
+  const tmp = RNIapModule;
+  if (!tmp) {
+    const tmp2 = RNIapAmazonModule;
+    if (!tmp2) {
+      const _Error = Error;
+      const self = this;
+      const self2 = this;
+      const error = new Error(_createClass.ErrorCode.E_IAP_NOT_AVAILABLE);
+      throw error;
+    }
+  }
+}
+function getAndroidModule() {
+  if (typeof checkNativeAndroidAvailable === "function") {
+    let tmp = RNIapModule;
+    if (!tmp) {
+      const tmp2 = RNIapAmazonModule;
+      if (!tmp2) {
+        const _Error = Error;
+        const self = this;
+        const self2 = this;
+        const error = new Error(_createClass.ErrorCode.E_IAP_NOT_AVAILABLE);
+        throw error;
+      }
+    }
+    let tmp8 = RNIapModule;
+    if (!tmp8) {
+      if (!tmp) {
+        tmp = RNIapAmazonModule;
+      }
+      tmp8 = tmp;
+    }
+    return tmp8;
+  } else {
+    throw new TypeError("Trying to call a non-function");
+  }
+}
+function isStorekit2Available() {
+  return c6;
+}
 
-export const useIAP = () => {
-  let availablePurchases;
-  let connected;
-  let currentPurchase;
-  let currentPurchaseError;
-  let initConnectionError;
-  let products;
-  let promotedProductsIOS;
-  let purchaseHistory;
-  let setProducts;
-  let subscriptions;
-  const tmp = currentPurchase;
-  const tmp2 = currentPurchaseError;
-  let obj = currentPurchase(currentPurchaseError[2]);
-  const iAPContext = obj.useIAPContext();
-  currentPurchaseError = iAPContext.currentPurchaseError;
-  ({ setConnected: _asyncToGenerator, setProducts } = iAPContext);
-  const setSubscriptions = iAPContext.setSubscriptions;
-  const setAvailablePurchases = iAPContext.setAvailablePurchases;
-  const setPurchaseHistory = iAPContext.setPurchaseHistory;
-  const setCurrentPurchase = iAPContext.setCurrentPurchase;
-  const setCurrentPurchaseError = iAPContext.setCurrentPurchaseError;
-  ({ connected, products, promotedProductsIOS, subscriptions, purchaseHistory, availablePurchases, initConnectionError } = iAPContext);
-  const tmp4 = setProducts;
-  _asyncToGenerator(async (arg0, value) => {
-    let obj2;
-    closure_0 = arg0;
-    if (c5 === 2) {
-      c5 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp3 === 3) {
-      if (arg0 === 1) {
-        throw value;
-      } else if (arg0 === 2) {
-        const obj3 = { value, done: true };
-        return obj3;
+export const isIos = false;
+export const isAndroid = true;
+export const isAmazon = RNIapAmazonModule;
+export const isPlay = RNIapModule;
+export const setAndroidNativeModule = (arg0) => {
+  RNIapModule = arg0;
+};
+export { checkNativeAndroidAvailable };
+export { getAndroidModule };
+export const getAndroidModuleType = function() {
+  if (typeof getAndroidModule === "function") {
+    if (typeof checkNativeAndroidAvailable === "function") {
+      if (!RNIapModule) {
+        const tmp3 = RNIapAmazonModule;
+        if (!tmp3) {
+          const _Error = Error;
+          const self = this;
+          const self2 = this;
+          const error = new Error(_createClass.ErrorCode.E_IAP_NOT_AVAILABLE);
+          throw error;
+        }
+      }
+      let tmp9 = RNIapModule;
+      if (!tmp9) {
+        tmp9 = RNIapModule || RNIapAmazonModule;
+      }
+      if (RNIapModule === tmp9) {
+        return "android";
+      } else if (RNIapAmazonModule === tmp9) {
+        return "amazon";
       } else {
-        return { value: "JSON", done: null };
+        return null;
       }
     } else {
-      try {
-        let closure_3;
-        let skus;
-        c5 = 2;
-        if (0 === c4) {
-          if (arg0 === 1) {
-            c5 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c5 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
-          } else {
-            closure_3 = tmp4;
-            let closure_2 = tmp;
-            skus = closure_0.skus;
-            c4 = 1;
-            c5 = 1;
-            return { value: "formatToPlainString", done: null };
-          }
-        } else {
-          let closure_1;
-          if (1 === c4) {
-            if (arg0 === 1) {
-              c5 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c5 = 3;
-              const obj5 = { value, done: true };
-              return obj5;
-            } else {
-              closure_1 = closure_3;
-              const obj6 = { skus };
-              c4 = 2;
-              c5 = 1;
-              const obj7 = { value: obj2.getProducts(obj6), done: false };
-              obj2 = closure_0(currentPurchaseError[3]);
-              return obj7;
-            }
-          } else if (arg0 === 1) {
-            c5 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c5 = 3;
-            const obj = { value, done: true };
-            return obj;
-          } else {
-            closure_1(value);
-            c5 = 3;
-            return { value: "JSON", done: null };
-          }
-        }
-      } catch (tmp14) {
-        c5 = 3;
-        throw tmp14;
-      }
+      throw new TypeError("Trying to call a non-function");
     }
-  });
-  const items = [setProducts];
-  const tmp5 = setProducts(function(arg0) {
-    return closure_0(...arguments);
-  }, items);
-  _asyncToGenerator(async (arg0, value) => {
-    let obj2;
-    closure_0 = arg0;
-    if (c5 === 2) {
-      c5 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp3 === 3) {
-      if (arg0 === 1) {
-        throw value;
-      } else if (arg0 === 2) {
-        const obj3 = { value, done: true };
-        return obj3;
-      } else {
-        return { value: "JSON", done: null };
-      }
-    } else {
-      try {
-        let skus;
-        c5 = 2;
-        if (0 === c4) {
-          if (arg0 === 1) {
-            c5 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c5 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
-          } else {
-            let closure_3 = tmp4;
-            let closure_2 = tmp;
-            skus = closure_0.skus;
-            c4 = 1;
-            c5 = 1;
-            return { value: "formatToPlainString", done: null };
-          }
-        } else {
-          let closure_1;
-          if (1 === c4) {
-            if (arg0 === 1) {
-              c5 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c5 = 3;
-              const obj5 = { value, done: true };
-              return obj5;
-            } else {
-              closure_1 = c4;
-              const obj6 = { skus };
-              c4 = 2;
-              c5 = 1;
-              const obj7 = { value: obj2.getSubscriptions(obj6), done: false };
-              obj2 = closure_0(currentPurchaseError[3]);
-              return obj7;
-            }
-          } else if (arg0 === 1) {
-            c5 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c5 = 3;
-            const obj = { value, done: true };
-            return obj;
-          } else {
-            closure_1(value);
-            c5 = 3;
-            return { value: "JSON", done: null };
-          }
-        }
-      } catch (tmp14) {
-        c5 = 3;
-        throw tmp14;
-      }
-    }
-  });
-  const items1 = [setSubscriptions];
-  const items2 = [setAvailablePurchases];
-  const tmp6 = setProducts(function(arg0) {
-    return closure_0(...arguments);
-  }, items1);
-  const items3 = [setPurchaseHistory];
-  const tmp7 = setProducts(_asyncToGenerator(async (arg0, value) => {
-    let c1;
-    let closure_0;
-    if (c2 === 2) {
-      c2 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp2 === 3) {
-      if (arg0 === 1) {
-        throw value;
-      } else if (arg0 === 2) {
-        const obj3 = { value, done: true };
-        return obj3;
-      } else {
-        return { value: "JSON", done: null };
-      }
-    } else {
-      try {
-        c2 = 2;
-        if (0 === currentPurchaseError) {
-          if (arg0 === 1) {
-            c2 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c2 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
-          } else {
-            currentPurchase = setAvailablePurchases;
-            const obj2 = currentPurchase(currentPurchaseError[3]);
-            currentPurchaseError = 1;
-            c2 = 1;
-            const obj5 = { value: obj2.getAvailablePurchases(), done: false };
-            return obj5;
-          }
-        } else if (arg0 === 1) {
-          c2 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c2 = 3;
-          const obj = { value, done: true };
-          return obj;
-        } else {
-          currentPurchase(value);
-          c2 = 3;
-          return { value: "JSON", done: null };
-        }
-      } catch (tmp9) {
-        c2 = 3;
-        throw tmp9;
-      }
-    }
-  }), items2);
-  const tmp8 = setProducts(_asyncToGenerator(async (arg0, value) => {
-    let c1;
-    let closure_0;
-    if (c2 === 2) {
-      c2 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp2 === 3) {
-      if (arg0 === 1) {
-        throw value;
-      } else if (arg0 === 2) {
-        const obj3 = { value, done: true };
-        return obj3;
-      } else {
-        return { value: "JSON", done: null };
-      }
-    } else {
-      try {
-        c2 = 2;
-        if (0 === currentPurchaseError) {
-          if (arg0 === 1) {
-            c2 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c2 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
-          } else {
-            currentPurchase = setPurchaseHistory;
-            const obj2 = currentPurchase(currentPurchaseError[3]);
-            currentPurchaseError = 1;
-            c2 = 1;
-            const obj5 = { value: obj2.getPurchaseHistory(), done: false };
-            return obj5;
-          }
-        } else if (arg0 === 1) {
-          c2 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c2 = 3;
-          const obj = { value, done: true };
-          return obj;
-        } else {
-          currentPurchase(value);
-          c2 = 3;
-          return { value: "JSON", done: null };
-        }
-      } catch (tmp9) {
-        c2 = 3;
-        throw tmp9;
-      }
-    }
-  }), items3);
-  currentPurchase = _asyncToGenerator(async (purchase) => {
-    let c5 = 0;
-    let c6 = 0;
-    let c4 = 0;
-    const iter = (async (arg0, value) => {
-      let c0;
-      let c1;
-      let c2;
-      if (c6 === 2) {
-        c6 = 3;
-        throw new TypeError("Generator functions may not be called on executing generators");
-      } else if (tmp3 === 3) {
-        if (arg0 === 1) {
-          throw value;
-        } else if (arg0 === 2) {
-          return { value, done: true };
-        } else {
-          return { value: "JSON", done: null };
-        }
-      } else {
-        try {
-          c6 = 2;
-          if (0 === c5) {
-            if (arg0 === 1) {
-              c6 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c6 = 3;
-              return { value, done: true };
-            } else {
-              let closure_2 = tmp;
-              purchase = undefined;
-              isConsumable = undefined;
-              developerPayloadAndroid = undefined;
-              ({ purchase: c0, isConsumable: c1, developerPayloadAndroid: c2 } = purchase);
-              c5 = 1;
-              c6 = 1;
-              return { value: "formatToPlainString", done: null };
-            }
-          } else {
-            let finishTransactionResult;
-            if (1 === c5) {
-              if (arg0 === 1) {
-                c6 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c6 = 3;
-                return { value, done: true };
-              } else {
-                c4 = 2;
-                const obj6 = { purchase, isConsumable, developerPayloadAndroid };
-                const obj3 = purchase(currentPurchaseError[3]);
-                finishTransactionResult = obj3.finishTransaction(obj6);
-                c5 = 4;
-                c6 = 1;
-                return { value: finishTransactionResult, done: false };
-              }
-            } else if (2 === c5) {
-              c4 = 0;
-              finishTransactionResult = undefined;
-              const productId = purchase.productId;
-              const tmp35 = closure_3;
-              if (purchase != null) {
-                finishTransactionResult = purchase.productId;
-              }
-              if (productId === finishTransactionResult) {
-                finishTransactionResult = closure_1_7(undefined);
-              }
-              finishTransactionResult = undefined;
-              const productId2 = purchase.productId;
-              if (finishTransactionResult != null) {
-                finishTransactionResult = finishTransactionResult.productId;
-              }
-              if (productId2 === finishTransactionResult) {
-                finishTransactionResult = closure_1_8(undefined);
-              }
-              throw tmp35;
-            } else if (3 === c5) {
-              c4 = 1;
-              throw closure_3;
-            } else if (arg0 === 1) {
-              c6 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c4 = 0;
-              finishTransactionResult = purchase.productId;
-              let productId1;
-              if (purchase != null) {
-                productId1 = purchase.productId;
-              }
-              if (finishTransactionResult === productId1) {
-                closure_1_7(undefined);
-              }
-              finishTransactionResult = purchase.productId;
-              let productId3;
-              if (finishTransactionResult != null) {
-                productId3 = finishTransactionResult.productId;
-              }
-              if (finishTransactionResult === productId3) {
-                closure_1_8(undefined);
-              }
-              c6 = 3;
-              return { value, done: true };
-            } else {
-              c4 = 0;
-              finishTransactionResult = purchase.productId;
-              let productId4;
-              if (purchase != null) {
-                productId4 = purchase.productId;
-              }
-              if (finishTransactionResult === productId4) {
-                closure_1_7(undefined);
-              }
-              finishTransactionResult = purchase.productId;
-              let productId5;
-              if (finishTransactionResult != null) {
-                productId5 = finishTransactionResult.productId;
-              }
-              if (finishTransactionResult === productId5) {
-                closure_1_8(undefined);
-              }
-              c6 = 3;
-              return { value, done: true };
-            }
-          }
-        } catch (tmp53) {
-          closure_3 = tmp53;
-          if (0 === c4) {
-            c6 = 3;
-            throw tmp53;
-          } else if (1 === tmp55) {
-            c5 = 2;
-          } else {
-            c5 = 3;
-          }
-        }
-      }
-    })();
-    iter.next();
-    return iter;
-  });
-  let productId;
-  if (currentPurchase != null) {
-    productId = currentPurchase.productId;
+  } else {
+    throw new TypeError("Trying to call a non-function");
   }
-  const items4 = [productId, , , ];
-  let productId1;
-  if (currentPurchaseError != null) {
-    productId1 = currentPurchaseError.productId;
+};
+export const getNativeModule = function() {
+  if (typeof getAndroidModule === "function") {
+    if (typeof checkNativeAndroidAvailable === "function") {
+      let tmp2 = RNIapModule;
+      if (!tmp2) {
+        const tmp3 = RNIapAmazonModule;
+        if (!tmp3) {
+          const _Error = Error;
+          const self = this;
+          const self2 = this;
+          const error = new Error(_createClass.ErrorCode.E_IAP_NOT_AVAILABLE);
+          throw error;
+        }
+      }
+      let tmp9 = RNIapModule;
+      if (!tmp9) {
+        if (!tmp2) {
+          tmp2 = RNIapAmazonModule;
+        }
+        tmp9 = tmp2;
+      }
+      return tmp9;
+    } else {
+      throw new TypeError("Trying to call a non-function");
+    }
+  } else {
+    throw new TypeError("Trying to call a non-function");
   }
-  items4[1] = productId1;
-  items4[2] = setCurrentPurchase;
-  items4[3] = setCurrentPurchaseError;
-  const tmp4Result = tmp4(function(arg0) {
-    return closure_0(...arguments);
-  }, items4);
-  setSubscriptions(() => {
-    _asyncToGenerator(true);
-    return () => {
-      closure_1_2(false);
-      setCurrentPurchaseError(undefined);
-    };
-  }, []);
-  let obj2 = { connected, products, promotedProductsIOS, subscriptions, purchaseHistory, availablePurchases, currentPurchase, currentPurchaseError, initConnectionError, finishTransaction: tmp4Result, getProducts: tmp5, getSubscriptions: tmp6, getAvailablePurchases: tmp7, getPurchaseHistory: tmp8, requestPurchase: tmp(tmp2[3]).requestPurchase, requestSubscription: tmp(tmp2[3]).requestSubscription };
-  return obj2;
+};
+export { isStorekit2Available };
+export const isIosStorekit2 = () => c6;
+export const setIosNativeModule = (arg0) => {
+  RNIapIos = arg0;
+};
+export const storekit2Mode = () => {
+  RNIapIos = _false;
+  if (typeof isStorekit2Available === "function") {
+    let flag = !c6;
+    if (c6) {
+      RNIapIos.disable();
+      flag = true;
+    }
+    return flag;
+  } else {
+    throw new TypeError("Trying to call a non-function");
+  }
+};
+export const storekit1Mode = () => {
+  if (typeof isStorekit2Available === "function") {
+    let flag = c6;
+    if (flag) {
+      _false.disable();
+      flag = true;
+    }
+    return flag;
+  } else {
+    throw new TypeError("Trying to call a non-function");
+  }
+};
+export const storekitHybridMode = () => {
+  if (typeof isStorekit2Available === "function") {
+    const tmp = c6;
+    if (tmp) {
+      RNIapIos = _false;
+      const _console2 = console;
+      console.info("Using Storekit 2");
+    } else {
+      const _console = console;
+      console.info("Using Storekit 1");
+    }
+    return true;
+  } else {
+    throw new TypeError("Trying to call a non-function");
+  }
+};
+export const getIosModule = function() {
+  if (!RNIapIos) {
+    if (typeof isStorekit2Available === "function") {
+      const tmp3 = c6;
+      if (!tmp3) {
+        const _Error = Error;
+        const self = this;
+        const self2 = this;
+        const error = new Error(_createClass.ErrorCode.E_IAP_NOT_AVAILABLE);
+        throw error;
+      }
+    } else {
+      throw new TypeError("Trying to call a non-function");
+    }
+  }
+  let tmp9 = RNIapIos;
+  if (!tmp9) {
+    tmp9 = _false || RNIapIos;
+  }
+  return tmp9;
 };

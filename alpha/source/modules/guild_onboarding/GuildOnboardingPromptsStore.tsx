@@ -1,19 +1,19 @@
-// Module ID: 7463
-// Function ID: 7464
+// Module ID: 7468
+// Function ID: 7469
 // Name: GuildOnboardingPromptsStore
-// Dependencies: [5143, 5087, 5426, 7464, 7465, 12, 504, 1088, 11, 572, 2]
+// Dependencies: [5147, 5091, 5430, 7469, 7470, 12, 504, 1088, 11, 572, 2]
 
-// Module 7463 (GuildOnboardingPromptsStore)
+// Module 7468 (GuildOnboardingPromptsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import GuildOnboardingStore2 from "GuildOnboardingStore" /* 5426 */;
-import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 7464 */;
-import DefaultChannelUtils from "DefaultChannelUtils" /* 7465 */;
-import ImpersonateStore from "ImpersonateStore" /* 5143 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
+import GuildOnboardingStore2 from "GuildOnboardingStore" /* 5430 */;
+import GuildOnboardingPromptsConstants from "GuildOnboardingPromptsConstants" /* 7469 */;
+import DefaultChannelUtils from "DefaultChannelUtils" /* 7470 */;
+import ImpersonateStore from "ImpersonateStore" /* 5147 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
 import size from "module_2" /* 2 */;
 
 const GuildOnboardingStore = GuildOnboardingStore2;

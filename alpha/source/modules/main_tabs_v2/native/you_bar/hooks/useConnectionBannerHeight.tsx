@@ -1,14 +1,14 @@
-// Module ID: 17190
-// Function ID: 17191
+// Module ID: 17211
+// Function ID: 17212
 // Name: useConnectionBannerHeight
-// Dependencies: [15614, 17186, 15615, 504, 2]
+// Dependencies: [15631, 17207, 15632, 504, 2]
 // Exports: useConnectionBannerHeight
 
-// Module 17190 (useConnectionBannerHeight)
+// Module 17211 (useConnectionBannerHeight)
 import get_initialized from "get initialized" /* 504 */;
-import ConnectivityIndicatorStateStore2 from "ConnectivityIndicatorStateStore" /* 15614 */;
-import ConnectionIndicatorExperimentDefault from "ConnectionIndicatorExperiment" /* 15615 */;
-import YouBarConstants from "YouBarConstants" /* 17186 */;
+import ConnectivityIndicatorStateStore2 from "ConnectivityIndicatorStateStore" /* 15631 */;
+import ConnectionIndicatorExperimentDefault from "ConnectionIndicatorExperiment" /* 15632 */;
+import YouBarConstants from "YouBarConstants" /* 17207 */;
 import size from "module_2" /* 2 */;
 
 const ConnectivityIndicatorStateStore = ConnectivityIndicatorStateStore2;

@@ -9,7 +9,7 @@ import _mod1672 from "module_1672" /* 1672 */;
 import _mod1808 from "module_1808" /* 1808 */;
 import processPercentage3 from "processPercentage" /* 1810 */;
 
-let color;
+let color, logger;
 
 
 export const processSVGGradientStops = (arr) => {
@@ -66,7 +66,7 @@ export const processSVGGradientStops = (arr) => {
       }
     }
   }
-  const logger = _mod1672.logger;
+  logger = _mod1672.logger;
   logger.warn("No stops in SVG gradient");
   return [];
 };

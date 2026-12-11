@@ -1,16 +1,16 @@
-// Module ID: 5866
-// Function ID: 5867
+// Module ID: 5869
+// Function ID: 5870
 // Name: rules
 // Dependencies: [32, 1198, 1228, 2]
 
-// Module 5866 (rules)
+// Module 5869 (rules)
 import _mod1198 from "module_1198" /* 1198 */;
 import wrappers from "wrappers" /* 1228 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let internalBinaryWrite2, internalBinaryWrite3, internalBinaryWrite4, internalBinaryWrite5, internalBinaryWrite6, internalBinaryWrite7, internalBinaryWrite8, internalBinaryWrite9, obj;
+let internalBinaryWrite2, internalBinaryWrite3, internalBinaryWrite4, internalBinaryWrite5, internalBinaryWrite6, internalBinaryWrite7, internalBinaryWrite8, obj;
 
 let tmp;
 let tmp2;
@@ -659,7 +659,7 @@ class Filter$Type extends MessageType3 {
     return tmp2;
   }
   create(partialSettings) {
-    obj = { filter: { oneofKind: "useCallback" }, negate: false };
+    obj = { filter: { oneofKind: "fileFinishedImporting" }, negate: false };
     const _Object = Object;
     obj2 = { enumerable: false, value: this };
     _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, obj2);
@@ -739,7 +739,7 @@ class Filter$Type extends MessageType3 {
       const joined7 = internalBinaryWrite8Result.join();
     }
     if ("userLocale" === negate.filter.oneofKind) {
-      internalBinaryWrite9 = overrideType3.internalBinaryWrite;
+      const internalBinaryWrite9 = overrideType3.internalBinaryWrite;
       const userLocale = negate.filter.userLocale;
       const tagResult8 = tag.tag(10, _mod1198.WireType.LengthDelimited);
       const internalBinaryWrite9Result = internalBinaryWrite9(userLocale, tagResult8.fork(), writeUnknownFields);
@@ -1736,7 +1736,7 @@ class ClientLocation_Location$Type extends MessageType13 {
     return tmp2;
   }
   create(partialSettings) {
-    obj = { location: { oneofKind: "useCallback" } };
+    obj = { location: { oneofKind: "fileFinishedImporting" } };
     const _Object = Object;
     obj2 = { enumerable: false, value: this };
     _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, obj2);

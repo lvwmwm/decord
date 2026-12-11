@@ -1,10 +1,10 @@
-// Module ID: 6700
-// Function ID: 6701
+// Module ID: 6705
+// Function ID: 6706
 // Name: useKeyboardDuration
 // Dependencies: [1503, 1381, 1504, 2]
 // Exports: getKeyboardDuration
 
-// Module 6700 (useKeyboardDuration)
+// Module 6705 (useKeyboardDuration)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import AppEntryKeyContext from "AppEntryKeyContext" /* 1503 */;
 import KeyboardUIStoreDefault from "KeyboardUIStore" /* 1504 */;

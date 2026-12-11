@@ -1,13 +1,13 @@
-// Module ID: 19203
-// Function ID: 19204
+// Module ID: 19232
+// Function ID: 19233
 // Name: useConjureDraftHasText
-// Dependencies: [32, 19, 19204, 2]
+// Dependencies: [32, 19, 19233, 2]
 // Exports: default
 
-// Module 19203 (useConjureDraftHasText)
+// Module 19232 (useConjureDraftHasText)
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureComposerDraftStore from "ConjureComposerDraftStore" /* 19204 */;
+import ConjureComposerDraftStore from "ConjureComposerDraftStore" /* 19233 */;
 import size from "module_2" /* 2 */;
 
 let _slicedToArray = _slicedToArray_mod;
@@ -17,13 +17,13 @@ export default function useConjureDraftHasText(arg0) {
   let closure_0;
   let tmp2;
   let tmp3;
-  const f118701 = () => {
+  const f118875 = () => {
     const str = ConjureComposerDraftStore.getDraft(closure_0);
     return "" !== str.trim();
   };
   _slicedToArray = arg0;
-  [tmp2, tmp3] = react.useState(f118701);
-  _slicedToArray(react.useState(f118701), 2);
+  [tmp2, tmp3] = react.useState(f118875);
+  _slicedToArray(react.useState(f118875), 2);
   const tmp4 = _slicedToArray(react.useState(arg0), 2);
   const tmp5 = tmp4[1];
   if (tmp4[0] !== arg0) {

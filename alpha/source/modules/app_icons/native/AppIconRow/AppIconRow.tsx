@@ -1,19 +1,19 @@
-// Module ID: 17663
-// Function ID: 17664
+// Module ID: 17684
+// Function ID: 17685
 // Name: AppIconRow
-// Dependencies: [32, 19, 21, 1113, 5238, 575, 5264, 12, 5299, 6851, 17480, 6944, 2]
+// Dependencies: [32, 19, 21, 1113, 5242, 575, 5268, 12, 5303, 6856, 17501, 6949, 2]
 // Exports: default
 
-// Module 17663 (AppIconRow)
+// Module 17684 (AppIconRow)
 import _modDef12 from "module_12" /* 12 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import AppIconTypes from "AppIconTypes" /* 5264 */;
-import react_native from "react-native" /* 5299 */;
+import AppIconTypes from "AppIconTypes" /* 5268 */;
+import react_native from "react-native" /* 5303 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -93,7 +93,7 @@ export default function AppIconRow(arg0) {
       accessibilityState,
       trailing: null
     };
-    const TableRow = tmp3(6851).TableRow;
+    const TableRow = tmp3(6856).TableRow;
     if (currentAppIcon !== id) {
       let tmp11Result2;
       if (isPremium) {
@@ -103,6 +103,6 @@ export default function AppIconRow(arg0) {
       tmp11Result = tmp11(TableRow, obj2, id);
     }
     const obj4 = { selected: currentAppIcon === id };
-    tmp11Result2 = tmp11(tmp3(6944).FormRadio, obj4);
+    tmp11Result2 = tmp11(tmp3(6949).FormRadio, obj4);
   }
 };

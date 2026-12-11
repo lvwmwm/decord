@@ -1,12 +1,12 @@
-// Module ID: 19980
-// Function ID: 19981
+// Module ID: 20011
+// Function ID: 20012
 // Name: ActivityPanelContainer
-// Dependencies: [19, 21, 19981, 19982, 19987, 2]
+// Dependencies: [19, 21, 20012, 20013, 20018, 2]
 
-// Module 19980 (ActivityPanelContainer)
+// Module 20011 (ActivityPanelContainer)
 import Fragment from "Fragment" /* 21 */;
-import ActivityPanelUtils from "ActivityPanelUtils" /* 19981 */;
-import ActivityPanelControllerDefault from "ActivityPanelController" /* 19982 */;
+import ActivityPanelUtils from "ActivityPanelUtils" /* 20012 */;
+import ActivityPanelControllerDefault from "ActivityPanelController" /* 20013 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,17 +1,17 @@
-// Module ID: 7730
-// Function ID: 7731
+// Module ID: 7735
+// Function ID: 7736
 // Name: isAccessibleChannelOrThreadPath
-// Dependencies: [5, 5426, 5087, 5144, 5109, 1071, 5094, 7731, 7733, 7742, 7745, 7755, 7757, 7758, 7763, 7765, 7766, 7767, 10643, 1257, 10801, 8007, 15183, 2]
+// Dependencies: [5, 5430, 5091, 5148, 5113, 1071, 5098, 7736, 7738, 7747, 7750, 7760, 7762, 7763, 7768, 7770, 7771, 7772, 10652, 1257, 10810, 8012, 15198, 2]
 // Exports: default
 
-// Module 7730 (isAccessibleChannelOrThreadPath)
+// Module 7735 (isAccessibleChannelOrThreadPath)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildOnboardingStore from "GuildOnboardingStore" /* 5426 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import GuildRoleStore from "GuildRoleStore" /* 5144 */;
-import GuildStore from "GuildStore" /* 5109 */;
+import GuildOnboardingStore from "GuildOnboardingStore" /* 5430 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import GuildRoleStore from "GuildRoleStore" /* 5148 */;
+import GuildStore from "GuildStore" /* 5113 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 5094 */;
+import ChannelConstants from "ChannelConstants" /* 5098 */;
 import size from "module_2" /* 2 */;
 
 let obj11;
@@ -42,7 +42,7 @@ let obj = function _isAccessibleChannelOrThreadPath() {
       let tmp14;
       let unsafeMutableRoles = tmp4;
       ({ guildId: c0, channelId: c1 } = closure_0);
-      await "formatToPlainString";
+      await "format";
       if (1 === c4) {
         if (arg0 === 1) {
           c5 = 3;

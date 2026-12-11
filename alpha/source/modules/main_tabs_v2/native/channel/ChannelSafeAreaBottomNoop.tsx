@@ -1,9 +1,9 @@
-// Module ID: 13647
-// Function ID: 13648
+// Module ID: 13664
+// Function ID: 13665
 // Name: ChannelSafeAreaBottomNoop
 // Dependencies: [19, 17, 21, 2]
 
-// Module 13647 (ChannelSafeAreaBottomNoop)
+// Module 13664 (ChannelSafeAreaBottomNoop)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;

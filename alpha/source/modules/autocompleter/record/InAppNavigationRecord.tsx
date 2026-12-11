@@ -1,13 +1,13 @@
-// Module ID: 6102
-// Function ID: 6103
+// Module ID: 6105
+// Function ID: 6106
 // Name: InAppNavigationRecord
-// Dependencies: [1409, 1071, 6103, 1081, 6113, 2]
+// Dependencies: [1409, 1071, 6106, 1081, 6116, 2]
 
-// Module 6102 (InAppNavigationRecord)
+// Module 6105 (InAppNavigationRecord)
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import QuestConstants from "QuestConstants" /* 6103 */;
-import UserSettingsURLUtils from "UserSettingsURLUtils" /* 6113 */;
+import QuestConstants from "QuestConstants" /* 6106 */;
+import UserSettingsURLUtils from "UserSettingsURLUtils" /* 6116 */;
 import Record from "Record" /* 1409 */;
 import size from "module_2" /* 2 */;
 

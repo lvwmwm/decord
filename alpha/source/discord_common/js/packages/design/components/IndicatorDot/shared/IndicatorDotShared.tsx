@@ -1,9 +1,9 @@
-// Module ID: 8810
-// Function ID: 8811
+// Module ID: 8821
+// Function ID: 8822
 // Name: IndicatorDotShared
 // Dependencies: [2]
 
-// Module 8810 (IndicatorDotShared)
+// Module 8821 (IndicatorDotShared)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/design/components/IndicatorDot/shared/IndicatorDotShared.tsx");

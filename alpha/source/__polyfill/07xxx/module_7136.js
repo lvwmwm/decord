@@ -1,17 +1,16 @@
 // Module ID: 7136
 // Function ID: 7137
-// Dependencies: [7134, 7080]
-// Exports: useSimultaneousGestures
+// Dependencies: [7137, 7109]
 
 // Module 7136
-import ComposedGestureName from "ComposedGestureName" /* 7080 */;
-import _mod7134 from "module_7134" /* 7134 */;
+import _mod7109 from "module_7109" /* 7109 */;
+import _mod7137 from "module_7137" /* 7137 */;
 
-
-export function useSimultaneousGestures() {
-  const items = [...arguments];
-  const useComposedGesture = _mod7134.useComposedGesture;
-  _mod7134;
-  const items1 = [ComposedGestureName.ComposedGestureName.Simultaneous, ...items];
-  return useComposedGesture.apply(items1);
+for (const key10013 in _mod7137) {
+  exports[key10013] = _mod7137[key10013];
+  continue;
+}
+for (const key10017 in _mod7109) {
+  exports[key10017] = _mod7109[key10017];
+  continue;
 }

@@ -1,9 +1,9 @@
-// Module ID: 18207
-// Function ID: 18208
+// Module ID: 18228
+// Function ID: 18229
 // Name: RegistrationEmailOptInCopyExperiment
 // Dependencies: [1453, 2]
 
-// Module 18207 (RegistrationEmailOptInCopyExperiment)
+// Module 18228 (RegistrationEmailOptInCopyExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

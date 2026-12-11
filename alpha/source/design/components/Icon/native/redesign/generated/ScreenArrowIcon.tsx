@@ -1,14 +1,14 @@
-// Module ID: 13523
-// Function ID: 13524
+// Module ID: 13540
+// Function ID: 13541
 // Name: ScreenArrowIcon
-// Dependencies: [19, 21, 575, 5954, 12293, 2]
+// Dependencies: [19, 21, 575, 5957, 12310, 2]
 // Exports: ScreenArrowIcon
 
-// Module 13523 (ScreenArrowIcon)
+// Module 13540 (ScreenArrowIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5954 */;
-import AssetRegistry from "AssetRegistry" /* 12293 */;
+import BaseIconImage2 from "BaseIconImage" /* 5957 */;
+import AssetRegistry from "AssetRegistry" /* 12310 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

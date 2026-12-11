@@ -1,20 +1,20 @@
-// Module ID: 9897
-// Function ID: 9898
+// Module ID: 9908
+// Function ID: 9909
 // Name: launchFrame
-// Dependencies: [32, 5, 5432, 5433, 5435, 7836, 7834, 9898, 572, 5440, 7837, 7825, 9900, 9905, 7840, 2]
+// Dependencies: [32, 5, 5436, 5437, 5439, 7841, 7839, 9909, 572, 5444, 7842, 7830, 9911, 9916, 7845, 2]
 // Exports: attachFrameHostWindow, attachFrameIframe, detachFrameHostWindow, detachFrameIframe, launchFrame, refreshProxyTicket, resetFrameGuestClaims, resetFrameLayoutModes, setFramePictureInPictureInteractive, setFrameRunsInBackground, setFrameUserMuted, updateFramePanelMode
 
-// Module 9897 (launchFrame)
+// Module 9908 (launchFrame)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5435 */;
-import getChannelIdForEmbeddedSurface from "getChannelIdForEmbeddedSurface" /* 5440 */;
-import createProxyTicket2 from "createProxyTicket" /* 7837 */;
-import leaveFrame from "leaveFrame" /* 7840 */;
-import leaveCurrentEmbeddedActivity from "leaveCurrentEmbeddedActivity" /* 9898 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5439 */;
+import getChannelIdForEmbeddedSurface from "getChannelIdForEmbeddedSurface" /* 5444 */;
+import createProxyTicket2 from "createProxyTicket" /* 7842 */;
+import leaveFrame from "leaveFrame" /* 7845 */;
+import leaveCurrentEmbeddedActivity from "leaveCurrentEmbeddedActivity" /* 9909 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import FramesStore from "FramesStore" /* 5432 */;
-import FramesConstants from "FramesConstants" /* 5433 */;
+import FramesStore from "FramesStore" /* 5436 */;
+import FramesConstants from "FramesConstants" /* 5437 */;
 import size from "module_2" /* 2 */;
 
 let analyticsContext, error, finish, hostWindowKey, intent, launch, launchRequestId, message, proxyTicket, span;
@@ -49,7 +49,7 @@ let obj = function _launchFrame() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -97,7 +97,7 @@ let obj = function _launchFrame() {
               message = undefined;
               c6 = 1;
               c7 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else if (1 === tmp4) {
             if (arg0 === 1) {
@@ -291,7 +291,7 @@ function promoteFrame(frameId) {
     const tmp4 = require;
     if (null != mainFrame1) {
       if (mainFrame1.intent === metroRequire.MAIN) {
-        const tmp4Result = tmp4(7840);
+        const tmp4Result = tmp4(7845);
         tmp4Result.leaveFrame(mainFrame1.id);
       } else {
         demoteMainFrame(mainFrame1.id);
@@ -329,7 +329,7 @@ obj = function _refreshProxyTicket() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {

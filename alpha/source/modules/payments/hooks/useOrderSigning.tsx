@@ -1,13 +1,13 @@
-// Module ID: 9546
-// Function ID: 9547
+// Module ID: 9557
+// Function ID: 9558
 // Name: useOrderSigning
-// Dependencies: [5, 32, 19, 5985, 5992, 5914, 6034, 9547, 1113, 6035, 2]
+// Dependencies: [5, 32, 19, 5988, 5995, 5917, 6037, 9558, 1113, 6038, 2]
 // Exports: useOrderSigning
 
-// Module 9546 (useOrderSigning)
-import BillingErrorDefault from "BillingError" /* 5914 */;
-import PaymentConstants from "PaymentConstants" /* 5985 */;
-import ClientBillingError2 from "ClientBillingError" /* 5992 */;
+// Module 9557 (useOrderSigning)
+import BillingErrorDefault from "BillingError" /* 5917 */;
+import PaymentConstants from "PaymentConstants" /* 5988 */;
+import ClientBillingError2 from "ClientBillingError" /* 5995 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -67,12 +67,12 @@ export function useOrderSigning(order) {
     if (!(arg0 instanceof BillingErrorDefault)) {
       const self = this;
       const self2 = this;
-      tmp4 = new tmp3(5914)(arg0);
+      tmp4 = new tmp3(5917)(arg0);
     }
     if (null != arg2) {
       const self3 = this;
       const self4 = this;
-      tmp4 = new tmp3(5914)(arg2);
+      tmp4 = new tmp3(5917)(arg2);
     }
     closure_5(tmp4);
     return tmp4;
@@ -101,7 +101,7 @@ export function useOrderSigning(order) {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -134,7 +134,7 @@ export function useOrderSigning(order) {
                 orderSigningError = undefined;
                 c5 = 1;
                 c6 = 1;
-                return { value: "formatToPlainString", done: null };
+                return { value: "format", done: null };
               }
             } else if (1 === c5) {
               if (arg0 === 1) {

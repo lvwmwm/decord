@@ -1,10 +1,10 @@
-// Module ID: 12463
-// Function ID: 12464
+// Module ID: 12480
+// Function ID: 12481
 // Name: installApplicationOnDemandIfNeeded
-// Dependencies: [5, 2148, 2171, 1071, 12240, 7662, 7886, 5618, 5824, 12379, 2]
+// Dependencies: [5, 2148, 2171, 1071, 12257, 7667, 7891, 5621, 5827, 12396, 2]
 // Exports: installApplicationOnDemandIfNeeded
 
-// Module 12463 (installApplicationOnDemandIfNeeded)
+// Module 12480 (installApplicationOnDemandIfNeeded)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationRecord from "ApplicationRecord" /* 2148 */;
@@ -22,7 +22,7 @@ let obj = function _installApplicationOnDemandIfNeeded() {
     let closure_0 = arg0;
     let closure_1 = tmp;
     ({ applicationId: c0, channel: c1, commandIntegrationTypes: c2, appLauncherContext: c3 } = closure_0);
-    await "formatToPlainString";
+    await "format";
     if (1 === tmp4) {
       if (arg0 === 1) {
         let c4 = 3;

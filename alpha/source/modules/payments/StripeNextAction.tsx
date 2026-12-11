@@ -1,10 +1,10 @@
-// Module ID: 9549
-// Function ID: 9550
+// Module ID: 9560
+// Function ID: 9561
 // Name: StripeNextAction
-// Dependencies: [5, 9548, 5992, 2]
+// Dependencies: [5, 9559, 5995, 2]
 // Exports: reopenStripeNextAction
 
-// Module 9549 (StripeNextAction)
+// Module 9560 (StripeNextAction)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -48,7 +48,7 @@ let obj = function _handleStripeNextAction() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -70,7 +70,7 @@ let obj = function _handleStripeNextAction() {
               error = undefined;
               c4 = 1;
               c5 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else {
             if (1 === c4) {
@@ -119,7 +119,7 @@ let obj = function _handleStripeNextAction() {
               }
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp21) {
           c5 = 3;
@@ -149,7 +149,7 @@ obj = function _reopenStripeNextAction() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -192,7 +192,7 @@ obj = function _reopenStripeNextAction() {
               c5 = 0;
             }
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp17) {
           closure_4 = tmp17;

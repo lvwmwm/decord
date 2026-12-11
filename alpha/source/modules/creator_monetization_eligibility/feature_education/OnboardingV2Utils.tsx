@@ -1,14 +1,14 @@
-// Module ID: 18488
-// Function ID: 18489
+// Module ID: 18509
+// Function ID: 18510
 // Name: OnboardingV2Utils
-// Dependencies: [5105, 5109, 1389, 1071, 504, 7743, 2]
+// Dependencies: [5109, 5113, 1389, 1071, 504, 7748, 2]
 // Exports: canSeeCreatorMonetizationOnboardingV2Upsell, useCanSeeCreatorMonetizationOnboardingV2Upsell
 
-// Module 18488 (OnboardingV2Utils)
+// Module 18509 (OnboardingV2Utils)
 import Constants from "Constants" /* 1071 */;
-import GuildRecord from "GuildRecord" /* 5105 */;
-import GuildRoleSubscriptionSettingUtils from "GuildRoleSubscriptionSettingUtils" /* 7743 */;
-import GuildStore from "GuildStore" /* 5109 */;
+import GuildRecord from "GuildRecord" /* 5109 */;
+import GuildRoleSubscriptionSettingUtils from "GuildRoleSubscriptionSettingUtils" /* 7748 */;
+import GuildStore from "GuildStore" /* 5113 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
 // Module ID: 8962
 // Function ID: 8963
-// Dependencies: [5278]
+// Dependencies: [5282]
 
 // Module 8962
-import module_5278 from "module_5278" /* 5278 */;
+import module_5282 from "module_5282" /* 5282 */;
 
-const point = { x: module_5278.number, y: module_5278.number };
+const rect = { top: module_5282.number, left: module_5282.number, bottom: module_5282.number, right: module_5282.number };
 
-export default module_5278.shape(point);
+export default module_5282.shape(rect);

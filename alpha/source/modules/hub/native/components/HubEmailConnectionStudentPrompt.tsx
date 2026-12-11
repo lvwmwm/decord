@@ -1,19 +1,19 @@
-// Module ID: 13771
-// Function ID: 13772
+// Module ID: 13788
+// Function ID: 13789
 // Name: HubEmailConnectionStudentPrompt
-// Dependencies: [19, 17, 13760, 1071, 21, 5238, 5843, 575, 1506, 13770, 1188, 1113, 7634, 5955, 13772, 1258, 13773, 2]
+// Dependencies: [19, 17, 13777, 1071, 21, 5242, 5846, 575, 1506, 13787, 1188, 1113, 7639, 5958, 13789, 1258, 13790, 2]
 // Exports: default
 
-// Module 13771 (HubEmailConnectionStudentPrompt)
+// Module 13788 (HubEmailConnectionStudentPrompt)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import HubConstants from "HubConstants" /* 13760 */;
+import HubConstants from "HubConstants" /* 13777 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5238 */;
-import TextStyles from "TextStyles" /* 5843 */;
+import createStyles_mod from "createStyles" /* 5242 */;
+import TextStyles from "TextStyles" /* 5846 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -56,7 +56,7 @@ export default function HubEmailConnectionStudentPrompt(onClose) {
   dependencyMap = obj.useNavigation();
   let obj2 = { children: closure_7(View, obj3) };
   obj3 = { style: tmp.container, children: items };
-  const HubEmailConnectionScreen = onClose(13770).HubEmailConnectionScreen;
+  const HubEmailConnectionScreen = onClose(13787).HubEmailConnectionScreen;
   const obj4 = { style: tmp.header, children: intl.string(onClose(1113).t["+/Pv0h"]) };
   const LegacyText = onClose(1188).LegacyText;
   intl = onClose(1113).intl;
@@ -64,7 +64,7 @@ export default function HubEmailConnectionStudentPrompt(onClose) {
   const obj5 = {
     DEPRECATED_style: tmp.row,
     leading: closure_6(tmp3, obj6),
-    trailing: invite(7634).Arrow,
+    trailing: invite(7639).Arrow,
     label: intl2.string(onClose(1113).t["a7a/D+"]),
     subLabel: intl3.string(onClose(1113).t.Gsegk8),
     onPress: function onContinue() {
@@ -74,16 +74,16 @@ export default function HubEmailConnectionStudentPrompt(onClose) {
       closure_2.push(HubEmailConnectionSteps.VERIFY_EMAIL, obj2);
     }
   };
-  obj6 = { source: invite(13772) };
-  const tmp2 = invite(7634);
-  tmp3 = invite(5955);
+  obj6 = { source: invite(13789) };
+  const tmp2 = invite(7639);
+  tmp3 = invite(5958);
   intl2 = onClose(1113).intl;
   intl3 = onClose(1113).intl;
   items[1] = closure_6(tmp2, obj5);
-  const obj7 = { DEPRECATED_style: tmp.row, leading: closure_6(tmp5, obj8), trailing: invite(7634).Arrow, label: intl4.string(onClose(1113).t.GLG9n4), onPress: onClose };
-  obj8 = { source: invite(13773) };
-  const tmp4 = invite(7634);
-  tmp5 = invite(5955);
+  const obj7 = { DEPRECATED_style: tmp.row, leading: closure_6(tmp5, obj8), trailing: invite(7639).Arrow, label: intl4.string(onClose(1113).t.GLG9n4), onPress: onClose };
+  obj8 = { source: invite(13790) };
+  const tmp4 = invite(7639);
+  tmp5 = invite(5958);
   intl4 = onClose(1113).intl;
   items[2] = closure_6(tmp4, obj7);
   return closure_6(HubEmailConnectionScreen, obj2);

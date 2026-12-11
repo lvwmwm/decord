@@ -1,17 +1,17 @@
-// Module ID: 11688
-// Function ID: 11689
+// Module ID: 11700
+// Function ID: 11701
 // Name: CallTransferSession
-// Dependencies: [5441, 502, 5087, 5447, 5442, 5443, 7925, 504, 11687, 2]
+// Dependencies: [5445, 502, 5091, 5451, 5446, 5447, 7930, 504, 11699, 2]
 // Exports: useTransferableCall
 
-// Module 11688 (CallTransferSession)
-import GameConsoleConstants from "GameConsoleConstants" /* 7925 */;
-import GameConsoleStore from "GameConsoleStore" /* 5441 */;
+// Module 11700 (CallTransferSession)
+import GameConsoleConstants from "GameConsoleConstants" /* 7930 */;
+import GameConsoleStore from "GameConsoleStore" /* 5445 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5447 */;
-import SessionsStore from "SessionsStore" /* 5442 */;
-import VoiceStateStore from "VoiceStateStore" /* 5443 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
+import SessionsStore from "SessionsStore" /* 5446 */;
+import VoiceStateStore from "VoiceStateStore" /* 5447 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

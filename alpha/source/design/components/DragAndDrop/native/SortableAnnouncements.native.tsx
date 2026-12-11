@@ -1,14 +1,14 @@
-// Module ID: 14997
-// Function ID: 14998
+// Module ID: 15014
+// Function ID: 15015
 // Name: SortableAnnouncements
-// Dependencies: [551, 5245, 1113, 2265, 2]
+// Dependencies: [551, 5249, 1113, 2265, 2]
 // Exports: announceDrop, announceMove, announceMoved, announcePickUp
 
-// Module 14997 (SortableAnnouncements)
+// Module 15014 (SortableAnnouncements)
 import debounceDefault from "debounce" /* 551 */;
 import intl3 from "intl" /* 1113 */;
 import _modDef2265 from "module_2265" /* 2265 */;
-import shared from "shared" /* 5245 */;
+import shared from "shared" /* 5249 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = debounceDefault((intl) => {

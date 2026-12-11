@@ -1,9 +1,9 @@
-// Module ID: 5608
-// Function ID: 5609
+// Module ID: 5611
+// Function ID: 5612
 // Name: AudioSettingsDefaultVolumes
 // Dependencies: [2]
 
-// Module 5608 (AudioSettingsDefaultVolumes)
+// Module 5611 (AudioSettingsDefaultVolumes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/AudioSettingsDefaultVolumes.tsx");

@@ -1,13 +1,13 @@
-// Module ID: 18211
-// Function ID: 18212
+// Module ID: 18232
+// Function ID: 18233
 // Name: useAuthWebsocket
-// Dependencies: [5, 32, 19, 1071, 3, 18210, 559, 7339, 15544, 18212, 1108, 1287, 5907, 18214, 2]
+// Dependencies: [5, 32, 19, 1071, 3, 18231, 559, 7344, 15561, 18233, 1108, 1287, 5910, 18235, 2]
 // Exports: useAuthWebsocket
 
-// Module 18211 (useAuthWebsocket)
+// Module 18232 (useAuthWebsocket)
 import LoggerDefault from "Logger" /* 3 */;
-import typing from "typing" /* 18210 */;
-import RemoteAuthCryptoDefault from "RemoteAuthCrypto" /* 18212 */;
+import typing from "typing" /* 18231 */;
+import RemoteAuthCryptoDefault from "RemoteAuthCrypto" /* 18233 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -15,7 +15,7 @@ import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, c2, closure_1, closure_2, fingerprint, importDefault, nonce, user;
+let _require, c2, closure_1, closure_2, fingerprint, importDefault, logger, nonce, user;
 
 let metroImportDefault;
 let metroRequire;
@@ -46,7 +46,7 @@ export function useAuthWebsocket(callback, arg1) {
   const tmp6 = first1(react.useState(obj), 2);
   const state = tmp6[0];
   let closure_7 = tmp6[1];
-  const logger = react.useRef(null);
+  logger = react.useRef(null);
   const memo = react.useMemo(() => {
     const tmp = new closure_1(flag[6])(1500, 30000);
     return tmp;
@@ -138,7 +138,7 @@ export function useAuthWebsocket(callback, arg1) {
               obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else {
             try {
@@ -171,7 +171,7 @@ export function useAuthWebsocket(callback, arg1) {
                   heartbeat_interval = undefined;
                   c3 = 1;
                   c4 = 1;
-                  return { value: "formatToPlainString", done: null };
+                  return { value: "format", done: null };
                 }
               } else if (1 === tmp4) {
                 if (arg0 === 1) {
@@ -227,7 +227,7 @@ export function useAuthWebsocket(callback, arg1) {
                               obj2 = { value, done: true };
                               return obj2;
                             } else {
-                              return { value: "JSON", done: null };
+                              return { value: "IconComponent", done: "IconComponent" };
                             }
                           } else {
                             try {
@@ -314,7 +314,7 @@ export function useAuthWebsocket(callback, arg1) {
                                 closure_0(closure_1);
                               }
                               c4 = 3;
-                              return { value: "JSON", done: null };
+                              return { value: "IconComponent", done: "IconComponent" };
                             } catch (tmp23) {
                               c4 = 3;
                               throw tmp23;
@@ -375,11 +375,11 @@ export function useAuthWebsocket(callback, arg1) {
                   } else if ("heartbeat_ack" === op) {
                     user = true;
                     c4 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "IconComponent", done: "IconComponent" };
                   } else {
                     !warn("received unsupported message");
                     c4 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "IconComponent", done: "IconComponent" };
                   }
                 }
               } else if (2 === tmp4) {
@@ -465,7 +465,7 @@ export function useAuthWebsocket(callback, arg1) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -538,7 +538,7 @@ export function useAuthWebsocket(callback, arg1) {
                   closure_129_2.send(JSON.stringify(obj12));
                   getKeyPair.current = current;
                   c3 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "IconComponent", done: "IconComponent" };
                 }
               }
             }

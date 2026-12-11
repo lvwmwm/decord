@@ -1,19 +1,19 @@
-// Module ID: 6034
-// Function ID: 6035
+// Module ID: 6037
+// Function ID: 6038
 // Name: payments/OrderActionCreators
-// Dependencies: [5, 6030, 1071, 3, 5914, 6035, 1113, 6031, 2483, 1287, 5992, 2]
+// Dependencies: [5, 6033, 1071, 3, 5917, 6038, 1113, 6034, 2485, 1287, 5995, 2]
 // Exports: fetchOrderEntitlementsWithRetry, getOrder, signOrder
 
-// Module 6034 (payments/OrderActionCreators)
+// Module 6037 (payments/OrderActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import _modDef2483 from "module_2483" /* 2483 */;
-import BillingError2 from "BillingError" /* 5914 */;
-import OrderSigningErrors from "OrderSigningErrors" /* 6035 */;
+import _modDef2485 from "module_2485" /* 2485 */;
+import BillingError2 from "BillingError" /* 5917 */;
+import OrderSigningErrors from "OrderSigningErrors" /* 6038 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import OrderConstants from "OrderConstants" /* 6030 */;
+import OrderConstants from "OrderConstants" /* 6033 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -22,7 +22,7 @@ let _require, c11, c12, c7, closure_10, closure_4, error;
 
 let SPENDING_LIMIT_REACHED;
 let SPENDING_LIMIT_WILL_EXCEED;
-const f91283 = (reason_code) => reason_code.reason_code === constants.PURCHASE_RESTRICTED;
+const f91410 = (reason_code) => reason_code.reason_code === constants.PURCHASE_RESTRICTED;
 function getConflictingOrder(status) {
   let body1 = null;
   if (status instanceof HTTPUtils.HTTPResponseError) {
@@ -61,7 +61,7 @@ function getOrderSigningConstraintsError(status) {
                   prop = [];
                 }
                 let orderSigningError = null;
-                if (prop.some(f91283)) {
+                if (prop.some(f91410)) {
                   obj = OrderSigningErrors;
                   orderSigningError = obj.getOrderSigningError(body2);
                 }
@@ -126,7 +126,7 @@ let obj = function _signOrder() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c5;
@@ -160,7 +160,7 @@ let obj = function _signOrder() {
             closure_7 = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else if (1 === c6) {
           if (arg0 === 1) {
@@ -261,7 +261,7 @@ obj = function _getOrder() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -339,7 +339,7 @@ obj = function _fetchOrderEntitlements() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c4;
@@ -417,7 +417,7 @@ obj = function _fetchOrderEntitlementsWithRetry() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c9;
@@ -470,7 +470,7 @@ obj = function _fetchOrderEntitlementsWithRetry() {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: null };
+                    return { value: "IconComponent", done: "IconComponent" };
                   }
                 } else {
                   try {
@@ -523,7 +523,7 @@ obj = function _fetchOrderEntitlementsWithRetry() {
                     } else {
                       length = value;
                       c3 = 3;
-                      return { value: "JSON", done: null };
+                      return { value: "IconComponent", done: "IconComponent" };
                     }
                   } catch (tmp13) {
                     c3 = 3;
@@ -656,7 +656,7 @@ class OrderSigningFailedWithConstraintsError extends BillingError {
       prop = [];
     }
     let orderSigningError = null;
-    if (prop.some(f91283)) {
+    if (prop.some(f91410)) {
       let tmp2 = require;
       let tmp3 = dependencyMap;
       obj = OrderSigningErrors;
@@ -770,9 +770,9 @@ class OrderSigningOrderChangedError extends OrderSigningFailedWithConstraintsErr
     const intl = intl2.intl;
     const string = intl.string;
     if (true === someResult) {
-      vfMgld = _modDef2483.vfMgld;
+      vfMgld = _modDef2485.vfMgld;
     } else {
-      vfMgld = _modDef2483["Wq++Jf"];
+      vfMgld = _modDef2485["Wq++Jf"];
     }
     tmp4.message = string(vfMgld);
     return tmp4;

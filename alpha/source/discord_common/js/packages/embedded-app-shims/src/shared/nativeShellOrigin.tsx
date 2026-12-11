@@ -1,10 +1,10 @@
-// Module ID: 14342
-// Function ID: 14343
+// Module ID: 14359
+// Function ID: 14360
 // Name: nativeShellOrigin
 // Dependencies: [2]
 // Exports: getNativeShellOrigin, isNativeShellHostname
 
-// Module 14342 (nativeShellOrigin)
+// Module 14359 (nativeShellOrigin)
 import size from "module_2" /* 2 */;
 
 const shell = "shell";

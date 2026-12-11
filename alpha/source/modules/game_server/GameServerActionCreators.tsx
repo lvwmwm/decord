@@ -1,22 +1,22 @@
-// Module ID: 13475
-// Function ID: 13476
+// Module ID: 13492
+// Function ID: 13493
 // Name: GameServerActionCreators
-// Dependencies: [2196, 1389, 13476, 8516, 1071, 572, 13477, 5989, 1287, 13479, 8513, 1258, 13480, 13478, 2]
+// Dependencies: [2196, 1389, 13493, 8521, 1071, 572, 13494, 5992, 1287, 13496, 8518, 1258, 13497, 13495, 2]
 // Exports: acceptGameServerToS, disableGameServerForGuild, enableGameServerForGuild, fetchGameServerCatalog, fetchGameServerGlobalCatalog, fetchGameServerInstances, fetchGameServerInstructions, fetchGameServerRegions, fetchMyGameServerRegions, fetchMyGameServers, optimisticallyMarkGameServerResizing, resetGameServerRegionState, updateGameServerForGuild, updateGameServerRegionPingState, updateMyGameServerName, wakeGameServer, wakeMyGameServer
 
-// Module 13475 (GameServerActionCreators)
+// Module 13492 (GameServerActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import StoreUtils from "StoreUtils" /* 5989 */;
-import gameServerResponseToInstanceDefault from "gameServerResponseToInstance" /* 8513 */;
-import GameServerConstants from "GameServerConstants" /* 8516 */;
-import GameServerMocks from "GameServerMocks" /* 13477 */;
-import GameServerStatus from "GameServerStatus" /* 13478 */;
-import regionResponseToRegionDefault from "regionResponseToRegion" /* 13480 */;
+import StoreUtils from "StoreUtils" /* 5992 */;
+import gameServerResponseToInstanceDefault from "gameServerResponseToInstance" /* 8518 */;
+import GameServerConstants from "GameServerConstants" /* 8521 */;
+import GameServerMocks from "GameServerMocks" /* 13494 */;
+import GameServerStatus from "GameServerStatus" /* 13495 */;
+import regionResponseToRegionDefault from "regionResponseToRegion" /* 13497 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import UserStore from "UserStore" /* 1389 */;
-import OwnedGameServersStore from "OwnedGameServersStore" /* 13476 */;
+import OwnedGameServersStore from "OwnedGameServersStore" /* 13493 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -25,7 +25,7 @@ let _require;
 
 let metroImportAll;
 let metroImportDefault;
-const f105902 = (body) => {
+const f106048 = (body) => {
   body = body.body;
   let game_servers = body.game_servers;
   const dispatch = closure_1_1(closure_1_2[5]).dispatch;
@@ -288,7 +288,7 @@ export function fetchMyGameServers() {
   const HTTP = HTTPUtils.HTTP;
   const obj = { url: metroImportAll.GAME_SERVERS_ME, rejectWithError: true, oldFormErrors: true, retries: 3 };
   const value = HTTP.get(obj);
-  return value.then(f105902);
+  return value.then(f106048);
 }
 export function optimisticallyMarkGameServerResizing(arg0) {
   let obj2;
@@ -330,7 +330,7 @@ export function updateMyGameServerName(arg0, name) {
       const HTTP = closure_0(dependencyMap[8]).HTTP;
       const obj = { url: constants.GAME_SERVERS_ME, rejectWithError: true, oldFormErrors: true, retries: 3 };
       const value = HTTP.get(obj);
-      const nextPromise = value.then(f105902);
+      const nextPromise = value.then(f106048);
       nextPromise.catch(() => {
 
       });
@@ -339,7 +339,7 @@ export function updateMyGameServerName(arg0, name) {
       const HTTP = closure_0(dependencyMap[8]).HTTP;
       const obj = { url: constants.GAME_SERVERS_ME, rejectWithError: true, oldFormErrors: true, retries: 3 };
       const value = HTTP.get(obj);
-      const nextPromise = value.then(f105902);
+      const nextPromise = value.then(f106048);
       nextPromise.catch(() => {
 
       });
@@ -385,7 +385,7 @@ export function wakeMyGameServer(arg0) {
     const HTTP = closure_0(dependencyMap[8]).HTTP;
     let obj = { url: constants.GAME_SERVERS_ME, rejectWithError: true, oldFormErrors: true, retries: 3 };
     const value = HTTP.get(obj);
-    const nextPromise = value.then(f105902);
+    const nextPromise = value.then(f106048);
     nextPromise.catch(() => {
 
     });

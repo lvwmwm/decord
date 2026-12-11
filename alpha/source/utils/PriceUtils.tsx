@@ -1,15 +1,15 @@
-// Module ID: 6027
-// Function ID: 6028
+// Module ID: 6030
+// Function ID: 6031
 // Name: PriceUtils
-// Dependencies: [2196, 1391, 1082, 1381, 6028, 1113, 2]
+// Dependencies: [2196, 1391, 1082, 1381, 6031, 1113, 2]
 // Exports: formatDualPriceForBG, formatPercent, formatPrice, formatRate, maybeShortenPrice, shortenAndFormatPrice
 
-// Module 6027 (PriceUtils)
+// Module 6030 (PriceUtils)
 import Constants from "Constants" /* 1082 */;
 import intl4 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import utils_PriceUtils from "utils/PriceUtils" /* 6028 */;
+import utils_PriceUtils from "utils/PriceUtils" /* 6031 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import size from "module_2" /* 2 */;
 

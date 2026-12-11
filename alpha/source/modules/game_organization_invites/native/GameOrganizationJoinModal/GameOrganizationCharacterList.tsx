@@ -1,22 +1,22 @@
-// Module ID: 12331
-// Function ID: 12332
+// Module ID: 12348
+// Function ID: 12349
 // Name: GameOrganizationCharacterList
-// Dependencies: [19, 17, 21, 5238, 575, 5758, 6968, 5759, 5750, 5299, 1113, 2683, 6853, 12177, 6942, 2]
+// Dependencies: [19, 17, 21, 5242, 575, 5761, 6973, 5762, 5753, 5303, 1113, 2685, 6858, 12194, 6947, 2]
 // Exports: default
 
-// Module 12331 (GameOrganizationCharacterList)
+// Module 12348 (GameOrganizationCharacterList)
 import nativeDefault from "native" /* 575 */;
-import _modDef2683 from "module_2683" /* 2683 */;
-import react_native from "react-native" /* 5299 */;
-import useToken from "useToken" /* 5750 */;
-import Stack_Stack from "Stack/Stack" /* 5758 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import CircleErrorIcon2 from "CircleErrorIcon" /* 6968 */;
-import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12177 */;
+import _modDef2685 from "module_2685" /* 2685 */;
+import react_native from "react-native" /* 5303 */;
+import useToken from "useToken" /* 5753 */;
+import Stack_Stack from "Stack/Stack" /* 5761 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import CircleErrorIcon2 from "CircleErrorIcon" /* 6973 */;
+import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12194 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -84,10 +84,10 @@ let closure_9 = react.memo(function CharacterCard(character) {
   if (!eligible) {
     const intl = tmp2(1113).intl;
     const obj3 = { displayNoun };
-    formatToPlainStringResult = intl.formatToPlainString(tmp4(2683).VNY3C1, obj3);
+    formatToPlainStringResult = intl.formatToPlainString(tmp4(2685).VNY3C1, obj3);
   }
   let fn;
-  const Card = tmp2(6853).Card;
+  const Card = tmp2(6858).Card;
   if (eligible) {
     fn = () => closure_1_1(character.id);
   }
@@ -105,7 +105,7 @@ let closure_9 = react.memo(function CharacterCard(character) {
     name = character.name;
   }
   obj5 = { direction: "horizontal", spacing: nativeDefault.space.PX_16, align: "center", style: items1, children: items2 };
-  Stack = tmp2(5758).Stack;
+  Stack = tmp2(5761).Stack;
   items1 = [tmp.cardContent, selected && tmp.selectedCardContent];
   let tmp9Result = selected;
   if (tmp9Result) {
@@ -117,10 +117,10 @@ let closure_9 = react.memo(function CharacterCard(character) {
   const tmp4Result = GameOrganizationIconDefault;
   items2[1] = hasOwnProperty(tmp4Result, obj7);
   const obj8 = { spacing: nativeDefault.space.PX_4, style: tmp.labels, children: items3 };
-  const Stack2 = tmp2(5758).Stack;
+  const Stack2 = tmp2(5761).Stack;
   const obj9 = { variant: token, color: str3, children: character.name };
   str3 = "text-default";
-  const Text = tmp2(5759).Text;
+  const Text = tmp2(5762).Text;
   if (!eligible) {
     str3 = "text-muted";
   }
@@ -168,9 +168,9 @@ export default function GameOrganizationCharacterList(characters) {
   }, items);
   let someResult = characters.some((eligible) => !eligible.eligible);
   let obj = { spacing: nativeDefault.space.PX_12, children: items1 };
-  const Stack = characters(5758).Stack;
-  const obj2 = { style: tmp.title, title: intl.formatToPlainString(_modDef2683["Xm+emB"], { displayNoun }) };
-  const TableRowGroupTitle = characters(6942).TableRowGroupTitle;
+  const Stack = characters(5761).Stack;
+  const obj2 = { style: tmp.title, title: intl.formatToPlainString(_modDef2685["Xm+emB"], { displayNoun }) };
+  const TableRowGroupTitle = characters(6947).TableRowGroupTitle;
   intl = characters(1113).intl;
   items1 = [closure_5(TableRowGroupTitle, obj2), , ];
   const obj3 = {
@@ -185,8 +185,8 @@ export default function GameOrganizationCharacterList(characters) {
   const tmp3 = closure_6;
   const tmp7 = closure_5;
   if (someResult) {
-    const obj4 = { variant: "body-md/normal", color: "text-muted", children: intl2.formatToPlainString(_modDef2683.ybJIQJ, obj5) };
-    const Text = tmp4(5759).Text;
+    const obj4 = { variant: "body-md/normal", color: "text-muted", children: intl2.formatToPlainString(_modDef2685.ybJIQJ, obj5) };
+    const Text = tmp4(5762).Text;
     intl2 = tmp4(1113).intl;
     obj5 = { displayNoun };
     someResult = tmp7(Text, obj4);

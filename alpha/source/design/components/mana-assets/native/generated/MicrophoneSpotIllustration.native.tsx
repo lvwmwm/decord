@@ -1,26 +1,26 @@
-// Module ID: 14375
-// Function ID: 14376
+// Module ID: 14392
+// Function ID: 14393
 // Name: MicrophoneSpotIllustration
-// Dependencies: [19, 21, 14376, 14377, 14378, 6951, 5955, 2]
+// Dependencies: [19, 21, 14393, 14394, 14395, 6956, 5958, 2]
 // Exports: MicrophoneSpotIllustration
 
-// Module 14375 (MicrophoneSpotIllustration)
+// Module 14392 (MicrophoneSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 6951 */;
-import _modDef14376 from "module_14376" /* 14376 */;
-import _modDef14377 from "module_14377" /* 14377 */;
-import _modDef14378 from "module_14378" /* 14378 */;
+import react_native from "react-native" /* 6956 */;
+import _modDef14393 from "module_14393" /* 14393 */;
+import _modDef14394 from "module_14394" /* 14394 */;
+import _modDef14395 from "module_14395" /* 14395 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef14376 };
+let obj2 = { uri: _modDef14393 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef14377 };
+let obj3 = { uri: _modDef14394 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef14378 };
-({ uri: _modDef14378 });
+obj[3] = { uri: _modDef14395 };
+({ uri: _modDef14395 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/MicrophoneSpotIllustration.native.tsx");
 

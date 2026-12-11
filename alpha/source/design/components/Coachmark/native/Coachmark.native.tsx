@@ -1,24 +1,24 @@
-// Module ID: 11527
-// Function ID: 11528
+// Module ID: 11539
+// Function ID: 11540
 // Name: Coachmark
-// Dependencies: [109, 32, 19, 17, 1071, 21, 1659, 5238, 575, 10792, 8743, 5779, 5298, 10793, 5955, 5752, 5759, 5773, 1113, 6935, 9152, 8038, 1381, 2]
+// Dependencies: [109, 32, 19, 17, 1071, 21, 1659, 5242, 575, 10801, 8754, 5782, 5302, 10802, 5958, 5755, 5762, 5776, 1113, 6940, 9163, 8043, 1381, 2]
 // Exports: CoachmarkContainer
 
-// Module 11527 (Coachmark)
+// Module 11539 (Coachmark)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import native from "native" /* 5298 */;
-import react_native from "react-native" /* 5752 */;
-import FastImageDefault from "FastImage" /* 5955 */;
-import Graphic2 from "Graphic" /* 10792 */;
-import _mod10793 from "module_10793" /* 10793 */;
+import native from "native" /* 5302 */;
+import react_native from "react-native" /* 5755 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import Graphic2 from "Graphic" /* 10801 */;
+import _mod10802 from "module_10802" /* 10802 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import module_1659 from "module_1659" /* 1659 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 let Pressable;
@@ -127,7 +127,7 @@ class Coachmark {
           if (null == tmp.aspectRatio) {
             const obj3 = native;
             if (obj3.isAnimatedAsset(tmp)) {
-              const obj4 = _mod10793;
+              const obj4 = _mod10802;
               const animatedAssetAspectRatio = obj4.getAnimatedAssetAspectRatio(tmp.animation);
               const _Object = Object;
               const keys = Object.keys(closure_15);

@@ -1,33 +1,33 @@
-// Module ID: 18720
-// Function ID: 18721
+// Module ID: 18742
+// Function ID: 18743
 // Name: NPSSurveyInvite
-// Dependencies: [5, 32, 19, 17, 5669, 10927, 502, 5447, 8016, 11916, 2124, 18677, 1071, 21, 5238, 575, 5413, 10902, 5416, 17177, 6988, 17190, 504, 11885, 17185, 17189, 1271, 1258, 5247, 1113, 2199, 17862, 1244, 6851, 17796, 8095, 6935, 5806, 18721, 2125, 5808, 2]
+// Dependencies: [5, 32, 19, 17, 5672, 10938, 502, 5451, 8021, 11929, 2124, 18699, 1071, 21, 5242, 575, 5417, 10913, 5420, 17198, 6993, 17211, 504, 11898, 17206, 17210, 1271, 1258, 5251, 1113, 2199, 17883, 1244, 6856, 17817, 8100, 6940, 5809, 18743, 2125, 5811, 2]
 // Exports: default
 
-// Module 18720 (NPSSurveyInvite)
+// Module 18742 (NPSSurveyInvite)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5413 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5806 */;
-import Types from "Types" /* 5808 */;
-import SurveyActionCreators from "SurveyActionCreators" /* 17862 */;
-import NPSSurveyInviteStore from "NPSSurveyInviteStore" /* 18677 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5417 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+import Types from "Types" /* 5811 */;
+import SurveyActionCreators from "SurveyActionCreators" /* 17883 */;
+import NPSSurveyInviteStore from "NPSSurveyInviteStore" /* 18699 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5669 */;
-import NativeMenuStore from "NativeMenuStore" /* 10927 */;
+import ActionSheetStore from "ActionSheetStore" /* 5672 */;
+import NativeMenuStore from "NativeMenuStore" /* 10938 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5447 */;
-import SurveyStore from "SurveyStore" /* 8016 */;
-import AlertStore from "AlertStore" /* 11916 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
+import SurveyStore from "SurveyStore" /* 8021 */;
+import AlertStore from "AlertStore" /* 11929 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -134,7 +134,7 @@ function NPSInvite(survey) {
             const obj4 = { value, done: true };
             return obj4;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           let c3;
@@ -177,7 +177,7 @@ function NPSInvite(survey) {
                 c3 = 0;
               }
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } catch (tmp16) {
             closure_2 = tmp16;
@@ -235,7 +235,7 @@ function NPSInvite(survey) {
             const pushLazy = ModalActionCreatorsDefault.pushLazy;
             const obj3 = { surveyId: null, surveyKey: null, responseId };
             ({ id: obj2.surveyId, key: obj2.surveyKey } = survey);
-            const tmp5 = asyncRequire(18721, tmp2.paths);
+            const tmp5 = asyncRequire(18743, tmp2.paths);
             const obj5 = { trigger: Types.ModalOpenTrigger.USER_INTERACTION };
             pushLazy(tmp5, obj3, responseId, obj5);
           }

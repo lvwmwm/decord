@@ -1,19 +1,19 @@
-// Module ID: 21001
-// Function ID: 21002
+// Module ID: 21032
+// Function ID: 21033
 // Name: pendingRequestTimestamp
-// Dependencies: [1113, 3245, 8400, 2]
+// Dependencies: [1113, 3247, 8405, 2]
 // Exports: formatPendingRequestSentText
 
-// Module 21001 (pendingRequestTimestamp)
+// Module 21032 (pendingRequestTimestamp)
 import intl3 from "intl" /* 1113 */;
-import _modDef3245 from "module_3245" /* 3245 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 8400 */;
+import _modDef3247 from "module_3247" /* 3247 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8405 */;
 import size from "module_2" /* 2 */;
 
 function SENT_TIMESTAMP_FORMATTER() {
   let intl;
   let intl2;
-  const time = { seconds: intl.string(_modDef3245.M4NOO3), minutes: _modDef3245["9nem85"], hours: _modDef3245.sJjWRY, yesterday: intl2.string(_modDef3245["7SxW32"]), days: _modDef3245.tVHevX, date: _modDef3245.q6jzya };
+  const time = { seconds: intl.string(_modDef3247.M4NOO3), minutes: _modDef3247["9nem85"], hours: _modDef3247.sJjWRY, yesterday: intl2.string(_modDef3247["7SxW32"]), days: _modDef3247.tVHevX, date: _modDef3247.q6jzya };
   intl = intl3.intl;
   intl2 = intl3.intl;
   return time;

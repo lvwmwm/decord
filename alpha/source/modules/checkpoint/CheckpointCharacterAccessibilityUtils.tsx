@@ -1,14 +1,14 @@
-// Module ID: 6537
-// Function ID: 6538
+// Module ID: 6540
+// Function ID: 6541
 // Name: CheckpointCharacterAccessibilityUtils
-// Dependencies: [6538, 6215, 6539, 1113, 3597, 2]
+// Dependencies: [6541, 6218, 6542, 1113, 3599, 2]
 // Exports: getCheckpointCharacterAccessibilityLabel
 
-// Module 6537 (CheckpointCharacterAccessibilityUtils)
-import _modDef3597 from "module_3597" /* 3597 */;
-import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6215 */;
-import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6538 */;
-import CheckpointTraitOptionNames from "CheckpointTraitOptionNames" /* 6539 */;
+// Module 6540 (CheckpointCharacterAccessibilityUtils)
+import _modDef3599 from "module_3599" /* 3599 */;
+import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6218 */;
+import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6541 */;
+import CheckpointTraitOptionNames from "CheckpointTraitOptionNames" /* 6542 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -43,7 +43,7 @@ export function getCheckpointCharacterAccessibilityLabel(character) {
         } else if (CheckpointCustomizationUtils.CheckpointCustomizationOption.OUTFIT_COLOR === item) {
           const tmpResult5 = CheckpointCharacterTraits;
           if (tmpResult5.getOutfitDefaultOptionId(tmp3) !== tmp3) {
-            tmp6 = tmp(6539).CHECKPOINT_OUTFIT_TO_COLOR_NAME[tmp3];
+            tmp6 = tmp(6542).CHECKPOINT_OUTFIT_TO_COLOR_NAME[tmp3];
           }
         } else {
           tmp6 = tmp7[tmp3];
@@ -56,7 +56,7 @@ export function getCheckpointCharacterAccessibilityLabel(character) {
       const intl = tmp(1113).intl;
       const formatToPlainString = intl.formatToPlainString;
       const obj = { category: tmpResult6.getCustomizationOptionName(item), name: intl2.string(tmp4) };
-      const prop = _modDef3597["Z+HdIo"];
+      const prop = _modDef3599["Z+HdIo"];
       tmpResult6 = CheckpointCustomizationUtils;
       intl2 = tmp(1113).intl;
       push(formatToPlainString(prop, obj));
@@ -65,7 +65,7 @@ export function getCheckpointCharacterAccessibilityLabel(character) {
   let intl = require("intl").intl;
   let formatToPlainString = intl.formatToPlainString;
   let obj = { traits: listFormat.format(items) };
-  const mQNR4x = items(3597).mQNR4x;
+  const mQNR4x = items(3599).mQNR4x;
   listFormat = new Intl.ListFormat(require("intl").intl.currentLocale, { type: "conjunction" });
   return formatToPlainString(mQNR4x, obj);
 }

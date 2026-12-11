@@ -1,21 +1,11 @@
 // Module ID: 16247
 // Function ID: 16248
-// Dependencies: [16238, 16248, 16246, 16249]
+// Dependencies: [16245]
 
 // Module 16247
-import _mod16238 from "module_16238" /* 16238 */;
-import _mod16246 from "module_16246" /* 16246 */;
-import _mod16248 from "module_16248" /* 16248 */;
+import _mod16245 from "module_16245" /* 16245 */;
 
-let tmp;
-const _mod16249 = tmp(16249);
+let closure_0 = _mod16245({}.toString);
+let closure_1 = _mod16245("".slice);
 
-export default _mod16238 ? ((arg0) => typeof arg0 === "symbol") : ((arg0) => {
-  const tmp3 = _mod16248("Symbol");
-  let tmpResultResult = _mod16246(tmp3);
-  if (tmpResultResult) {
-    const tmpResult = _mod16249;
-    tmpResultResult = tmpResult(tmp3.prototype, Object(arg0));
-  }
-  return tmpResultResult;
-});
+export default (arg0) => closure_1(closure_0(arg0), 8, -1);

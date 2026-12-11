@@ -1,13 +1,13 @@
-// Module ID: 9596
-// Function ID: 9597
+// Module ID: 9607
+// Function ID: 9608
 // Name: MobileWebHandoffLinking
-// Dependencies: [5, 502, 1071, 5806, 9597, 9599, 1258, 1256, 9600, 1382, 5947, 2]
+// Dependencies: [5, 502, 1071, 5809, 9608, 9610, 1258, 1256, 9611, 1382, 5950, 2]
 
-// Module 9596 (MobileWebHandoffLinking)
+// Module 9607 (MobileWebHandoffLinking)
 import FingerprintUtils from "FingerprintUtils" /* 1256 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5806 */;
-import SimpleLoadingModal from "SimpleLoadingModal" /* 9597 */;
-import MobileWebHandoffUtilsDefault from "MobileWebHandoffUtils" /* 9599 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+import SimpleLoadingModal from "SimpleLoadingModal" /* 9608 */;
+import MobileWebHandoffUtilsDefault from "MobileWebHandoffUtils" /* 9610 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Constants from "Constants" /* 1071 */;
@@ -86,7 +86,7 @@ let obj = function _redirectWithHandoffToken() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -120,7 +120,7 @@ let obj = function _redirectWithHandoffToken() {
             uRL = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else if (1 === c5) {
           if (arg0 === 1) {
@@ -177,7 +177,7 @@ let obj = function _redirectWithHandoffToken() {
             obj2.performURLNavigation(uRL.href);
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp47) {
         c6 = 3;
@@ -202,7 +202,7 @@ obj = function _redirectDeveloperPortalWithHandoffToken() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -245,7 +245,7 @@ obj = function _redirectDeveloperPortalWithHandoffToken() {
             const obj5 = closure_131_1(closure_131_2[10]);
             obj5.performURLNavigation(uRL.href);
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp6) {
           c5 = 3;

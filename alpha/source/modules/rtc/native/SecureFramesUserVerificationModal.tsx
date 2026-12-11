@@ -1,27 +1,27 @@
-// Module ID: 9338
-// Function ID: 9339
+// Module ID: 9349
+// Function ID: 9350
 // Name: SecureFramesUserVerificationModal
-// Dependencies: [19, 17, 5087, 1389, 9334, 1071, 1192, 21, 5238, 575, 504, 5854, 9339, 9341, 9314, 9342, 9333, 5806, 5950, 1113, 6016, 9336, 8998, 7661, 5810, 9343, 7619, 6860, 6883, 5759, 5758, 9344, 9346, 6867, 5773, 2]
+// Dependencies: [19, 17, 5091, 1389, 9345, 1071, 1192, 21, 5242, 575, 504, 5857, 9350, 9352, 9325, 9353, 9344, 5809, 5953, 1113, 6019, 9347, 9009, 7666, 5813, 9354, 7624, 6865, 6888, 5762, 5761, 9355, 9357, 6872, 5776, 2]
 // Exports: default
 
-// Module 9338 (SecureFramesUserVerificationModal)
+// Module 9349 (SecureFramesUserVerificationModal)
 import nativeDefault from "native" /* 575 */;
 import intl8 from "intl" /* 1113 */;
 import FormConstants from "FormConstants" /* 1192 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5806 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5810 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5950 */;
-import showShareActionSheet from "showShareActionSheet" /* 8998 */;
-import SecureFramesUtils from "SecureFramesUtils" /* 9333 */;
-import SecureFramesTracking from "SecureFramesTracking" /* 9336 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
+import showShareActionSheet from "showShareActionSheet" /* 9009 */;
+import SecureFramesUtils from "SecureFramesUtils" /* 9344 */;
+import SecureFramesTracking from "SecureFramesTracking" /* 9347 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
 import UserStore from "UserStore" /* 1389 */;
-import SecureFramesConstants from "SecureFramesConstants" /* 9334 */;
+import SecureFramesConstants from "SecureFramesConstants" /* 9345 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -212,7 +212,7 @@ export default function SecureFramesUserVerificationModal(userId) {
   items10 = [closure_16(readableSecureFramesFingerprint, obj12), , , ];
   const obj16 = { spacing: 8, justify: "center", align: "center", direction: "vertical", children: items11 };
   const Stack = tmp2(tmp3[30]).Stack;
-  const obj17 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl4.string(userId(name[19]).t["/WPGnF"]) };
+  const obj17 = { accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl4.string(userId(name[19]).t["/WPGnF"]) };
   const Text2 = tmp2(tmp3[29]).Text;
   intl4 = tmp2(tmp3[19]).intl;
   items11 = [closure_15(Text2, obj17), ];

@@ -1,40 +1,40 @@
-// Module ID: 15204
-// Function ID: 15205
+// Module ID: 15219
+// Function ID: 15220
 // Name: GuildBoostingMarketingTierCards
-// Dependencies: [32, 19, 17, 1071, 1391, 21, 9512, 1113, 10934, 13523, 6820, 6816, 11188, 15205, 10124, 5964, 15207, 1659, 5786, 5238, 575, 15199, 6100, 5785, 5759, 6047, 5245, 6860, 8504, 15208, 15210, 5235, 1188, 15212, 15213, 13558, 2]
+// Dependencies: [32, 19, 17, 1071, 1391, 21, 9523, 1113, 10945, 13540, 6825, 6821, 11199, 15220, 10133, 5967, 15222, 1659, 5789, 5242, 575, 15214, 6103, 5788, 5762, 6050, 5249, 6865, 8509, 15223, 15225, 5239, 1188, 15227, 15228, 13575, 2]
 // Exports: default
 
-// Module 15204 (GuildBoostingMarketingTierCards)
+// Module 15219 (GuildBoostingMarketingTierCards)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import ColorUtils from "ColorUtils" /* 5235 */;
-import shared from "shared" /* 5245 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import LinearGradientDefault from "LinearGradient" /* 5786 */;
-import LinkIcon from "LinkIcon" /* 5964 */;
-import useThemeDefault from "useTheme" /* 6047 */;
-import LegacyTokens from "LegacyTokens" /* 6100 */;
-import StageIcon from "StageIcon" /* 6816 */;
-import VoiceNormalIcon from "VoiceNormalIcon" /* 6820 */;
-import GuildBoostingUtils from "GuildBoostingUtils" /* 8504 */;
-import ReactionIcon from "ReactionIcon" /* 9512 */;
-import UploadIcon from "UploadIcon" /* 10124 */;
-import StickerIcon from "StickerIcon" /* 10934 */;
-import GifIcon from "GifIcon" /* 11188 */;
-import ScreenArrowIcon from "ScreenArrowIcon" /* 13523 */;
-import GuildBoostingMarketingProgressBar from "GuildBoostingMarketingProgressBar" /* 15199 */;
-import ServerGridIcon from "ServerGridIcon" /* 15205 */;
-import ServerBoostStreamQualityMarketingExperiment from "ServerBoostStreamQualityMarketingExperiment" /* 15207 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15212 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 15213 */;
+import ColorUtils from "ColorUtils" /* 5239 */;
+import shared from "shared" /* 5249 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import LinearGradientDefault from "LinearGradient" /* 5789 */;
+import LinkIcon from "LinkIcon" /* 5967 */;
+import useThemeDefault from "useTheme" /* 6050 */;
+import LegacyTokens from "LegacyTokens" /* 6103 */;
+import StageIcon from "StageIcon" /* 6821 */;
+import VoiceNormalIcon from "VoiceNormalIcon" /* 6825 */;
+import GuildBoostingUtils from "GuildBoostingUtils" /* 8509 */;
+import ReactionIcon from "ReactionIcon" /* 9523 */;
+import UploadIcon from "UploadIcon" /* 10133 */;
+import StickerIcon from "StickerIcon" /* 10945 */;
+import GifIcon from "GifIcon" /* 11199 */;
+import ScreenArrowIcon from "ScreenArrowIcon" /* 13540 */;
+import GuildBoostingMarketingProgressBar from "GuildBoostingMarketingProgressBar" /* 15214 */;
+import ServerGridIcon from "ServerGridIcon" /* 15220 */;
+import ServerBoostStreamQualityMarketingExperiment from "ServerBoostStreamQualityMarketingExperiment" /* 15222 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15227 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 15228 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import module_1659 from "module_1659" /* 1659 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -291,13 +291,13 @@ function GuildBoostingMarketingTierCard(ref) {
   obj4 = { style: tmp2.pressableWrapper, children: authStore(PressableHighlight, obj5) };
   obj5 = { onPress: onCardPress, style: tmp2.cardContent, accessibilityRole: "button", accessibilityState: { expanded: isExpanded }, accessibilityLabel: stringResult, children: items3 };
   const obj6 = { style: tmp2.cardHeading, children: items2 };
-  PressableHighlight = tmp8(6860).PressableHighlight;
+  PressableHighlight = tmp8(6865).PressableHighlight;
   const obj7 = { color: "text-overlay-light", style: tmp2.cardTierName, variant: "heading-xxl/semibold", children: tmp8Result.getTierName(tier, { useLevels: false }) };
-  const Text = tmp8(5759).Text;
+  const Text = tmp8(5762).Text;
   tmp8Result = GuildBoostingUtils;
   items2 = [React4(Text, obj7), ];
   const obj8 = { color: "text-overlay-light", style: tmp2.cardTierBoostcount, variant: "body-md/medium", children: intl2.format(intl4.t.gDsyB9, obj9) };
-  const Text2 = tmp8(5759).Text;
+  const Text2 = tmp8(5762).Text;
   intl2 = tmp8(1113).intl;
   obj9 = { numSubscriptions: metroRequire[tier] };
   items2[1] = React4(Text2, obj8);
@@ -313,9 +313,9 @@ function GuildBoostingMarketingTierCard(ref) {
   items5 = [React4(Text_Text.Text, { color: "text-overlay-light", variant: "body-md/semibold", children: stringResult }), ];
   const tmp15 = LinearGradient;
   if (isExpanded) {
-    ChevronLargeDownIcon = tmp8(15208).ChevronLargeUpIcon;
+    ChevronLargeDownIcon = tmp8(15223).ChevronLargeUpIcon;
   } else {
-    ChevronLargeDownIcon = tmp8(15210).ChevronLargeDownIcon;
+    ChevronLargeDownIcon = tmp8(15225).ChevronLargeDownIcon;
   }
   const obj13 = { color: nativeDefault.colors.WHITE, style: tmp2.cardFooterIcon };
   items5[1] = React4(ChevronLargeDownIcon, obj13);
@@ -333,7 +333,7 @@ function GuildBoostingMarketingTierCard(ref) {
     items7[0] = nativeDefault.unsafe_rawColors.GUILD_BOOSTING_BLUE;
     items7[1] = nativeDefault.unsafe_rawColors.GUILD_BOOSTING_PURPLE;
     obj15 = { color: "text-overlay-light", style: tmp2.cardTierBadgeCopy, variant: "body-xs/semibold", children: string2Result };
-    Text3 = tmp8(5759).Text;
+    Text3 = tmp8(5762).Text;
     const intl3 = tmp8(1113).intl;
     const string2 = intl3.string;
     const t2 = tmp8(1113).t;
@@ -678,7 +678,7 @@ export default function GuildBoostingMarketingTierCards(guild) {
   let arr2;
   let isExpanded;
   let num;
-  const f109578 = (tier) => tier.tier === closure_0;
+  const f109719 = (tier) => tier.tier === closure_0;
   function handleCardPress() {
     if (onExpandedChange != null) {
       tmp();
@@ -701,7 +701,7 @@ export default function GuildBoostingMarketingTierCards(guild) {
         const _Math = Math;
         const scrollToIndex = current.scrollToIndex;
         premiumTier = Math.min(TIER_3.TIER_3, premiumTier.premiumTier + 1);
-        const findIndexResult = items1.findIndex(f109578);
+        const findIndexResult = items1.findIndex(f109719);
         let num3 = 0;
         if (-1 !== findIndexResult) {
           num3 = findIndexResult;
@@ -730,7 +730,7 @@ export default function GuildBoostingMarketingTierCards(guild) {
   };
   const MarketingCardsScroller = guild(onExpandedChange[35]).MarketingCardsScroller;
   let closure_0 = Math.min(BoostedGuildTiers.TIER_3, guild.premiumTier + 1);
-  let findIndexResult = items1.findIndex(f109578);
+  let findIndexResult = items1.findIndex(f109719);
   num = 0;
   arr2 = items1;
   const tmp5 = closure_9;

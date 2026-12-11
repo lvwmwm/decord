@@ -1,17 +1,17 @@
-// Module ID: 8706
-// Function ID: 8707
+// Module ID: 8717
+// Function ID: 8718
 // Name: ProfileCustomizationUtils
-// Dependencies: [19, 8700, 7842, 5150, 504, 5245, 1113, 2]
+// Dependencies: [19, 8711, 7847, 5154, 504, 5249, 1113, 2]
 // Exports: announcePendingAvatarChange, getProfilePreviewValue, resolveCollectiblesOverride, showRemoveAvatar, showRemoveBanner, useAvatarDecorationSettings, useAvatarsWithGuilds, useGuildMemberAndUserPendingNameplate, useGuildMemberOrUserPendingDisplayNameStyles, useProfileEffectSettings, useProfileFrameSettings, useUserAvatarDecoration, useUserProfileEffect, useUserProfileFrame
 
-// Module 8706 (ProfileCustomizationUtils)
+// Module 8717 (ProfileCustomizationUtils)
 import get_initialized from "get initialized" /* 504 */;
 import intl4 from "intl" /* 1113 */;
-import shared from "shared" /* 5245 */;
+import shared from "shared" /* 5249 */;
 import react from "react" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8700 */;
-import UserProfileStore from "UserProfileStore" /* 7842 */;
-import GuildMemberStore from "GuildMemberStore" /* 5150 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8711 */;
+import UserProfileStore from "UserProfileStore" /* 7847 */;
+import GuildMemberStore from "GuildMemberStore" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -188,23 +188,21 @@ export function useUserProfileFrame(arg0) {
     return profileFrame;
   });
 }
-export function useAvatarDecorationSettings(arg0) {
-  let closure_0;
-  _require = arg0;
+export function useAvatarDecorationSettings(guildId) {
+  _require = guildId;
   let obj = require("get initialized");
   const items = [UserProfileSettingsStore];
   return obj.useStateFromStoresObject(items, () => {
-    const obj = { pendingAvatarDecoration: UserProfileSettingsStore.getPendingChanges(closure_0).pendingAvatarDecoration, errors: UserProfileSettingsStore.getErrors(closure_0).avatarDecoration };
+    const obj = { pendingAvatarDecoration: UserProfileSettingsStore.getPendingChanges(guildId).pendingAvatarDecoration, errors: UserProfileSettingsStore.getErrors(guildId).avatarDecoration };
     return obj;
   });
 }
-export function useProfileEffectSettings(arg0) {
-  let closure_0;
-  _require = arg0;
+export function useProfileEffectSettings(guildId) {
+  _require = guildId;
   let obj = require("get initialized");
   const items = [UserProfileSettingsStore];
   return obj.useStateFromStoresObject(items, () => {
-    const obj = { pendingProfileEffect: UserProfileSettingsStore.getPendingChanges(closure_0).pendingProfileEffect, errors: UserProfileSettingsStore.getErrors(closure_0).profileEffect };
+    const obj = { pendingProfileEffect: UserProfileSettingsStore.getPendingChanges(guildId).pendingProfileEffect, errors: UserProfileSettingsStore.getErrors(guildId).profileEffect };
     return obj;
   });
 }

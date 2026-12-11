@@ -1,11 +1,11 @@
-// Module ID: 9767
-// Function ID: 9768
+// Module ID: 9778
+// Function ID: 9779
 // Name: MemberSafetyStoreSupplemental
-// Dependencies: [9768, 2]
+// Dependencies: [9779, 2]
 // Exports: getMemberSupplementalByGuildId, hasMemberSupplemental, syncMemberSupplemental
 
-// Module 9767 (MemberSafetyStoreSupplemental)
-import MemberSafetySupplementalUtils from "MemberSafetySupplementalUtils" /* 9768 */;
+// Module 9778 (MemberSafetyStoreSupplemental)
+import MemberSafetySupplementalUtils from "MemberSafetySupplementalUtils" /* 9779 */;
 import size from "module_2" /* 2 */;
 
 let joinSourceType;

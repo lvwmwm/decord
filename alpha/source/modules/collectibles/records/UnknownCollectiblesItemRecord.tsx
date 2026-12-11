@@ -1,10 +1,10 @@
-// Module ID: 8349
-// Function ID: 8350
+// Module ID: 8354
+// Function ID: 8355
 // Name: UnknownCollectiblesItemRecord
 // Dependencies: [2117, 2118, 2]
 // Exports: isUnknownCollectiblesItemRecord
 
-// Module 8349 (UnknownCollectiblesItemRecord)
+// Module 8354 (UnknownCollectiblesItemRecord)
 import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
 import BaseCollectiblesItemRecord from "BaseCollectiblesItemRecord" /* 2117 */;
 import size from "module_2" /* 2 */;

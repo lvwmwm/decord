@@ -1,18 +1,18 @@
-// Module ID: 13393
-// Function ID: 13394
+// Module ID: 13410
+// Function ID: 13411
 // Name: MultiAccountActionCreators
-// Dependencies: [5, 502, 5141, 13389, 1071, 3, 1098, 572, 1287, 1258, 5907, 2]
+// Dependencies: [5, 502, 5145, 13406, 1071, 3, 1098, 572, 1287, 1258, 5910, 2]
 // Exports: invalidatePushSyncTokens, moveAccount, removeAccount, reportAccountSwitchTimeout, switchAccount, updatePushSyncToken, validateMultiAccountTokens
 
-// Module 13393 (MultiAccountActionCreators)
+// Module 13410 (MultiAccountActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import TokenManagerAll from "TokenManager" /* 1098 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
-import MultiAccountStore from "MultiAccountStore" /* 13389 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import MultiAccountStore from "MultiAccountStore" /* 13406 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -42,7 +42,7 @@ export function validateMultiAccountTokens() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c5;
@@ -71,7 +71,7 @@ export function validateMultiAccountTokens() {
             obj18 = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else {
           if (1 === c6) {
@@ -175,7 +175,7 @@ export function validateMultiAccountTokens() {
             obj3.dispatch(obj22);
           }
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp77) {
         actual_user_id = tmp77;
@@ -215,7 +215,7 @@ export function switchAccount(id, switchSynchronously, CHOOSE_ACCOUNT) {
       tmp4 = null;
     }
     dispatch(obj5);
-    const tmp5Result = tmp5(5907);
+    const tmp5Result = tmp5(5910);
     resolved = tmp5Result.switchAccountToken(token, switchSynchronously);
   }
   return resolved;

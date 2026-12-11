@@ -1,15 +1,15 @@
-// Module ID: 7873
-// Function ID: 7874
+// Module ID: 7878
+// Function ID: 7879
 // Name: conjureDebugConnection
-// Dependencies: [7854, 572, 7816, 7870, 7874, 2]
+// Dependencies: [7859, 572, 7821, 7875, 7879, 2]
 // Exports: forceCompaction, pollConjureDebugInstance, requestConjureDebugGitInfo, requestDebugStatus, restartConjureAgent, restartConjureSandbox
 
-// Module 7873 (conjureDebugConnection)
+// Module 7878 (conjureDebugConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7816 */;
-import ConjureAnalytics from "ConjureAnalytics" /* 7870 */;
-import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7874 */;
-import ConjureDebugStore from "ConjureDebugStore" /* 7854 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7821 */;
+import ConjureAnalytics from "ConjureAnalytics" /* 7875 */;
+import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7879 */;
+import ConjureDebugStore from "ConjureDebugStore" /* 7859 */;
 import size from "module_2" /* 2 */;
 
 let obj4;

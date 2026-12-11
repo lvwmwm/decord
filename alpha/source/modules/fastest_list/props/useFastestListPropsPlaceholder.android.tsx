@@ -1,13 +1,13 @@
-// Module ID: 7426
-// Function ID: 7427
+// Module ID: 7431
+// Function ID: 7432
 // Name: useFastestListPropsPlaceholder
-// Dependencies: [19, 17, 7427, 5235, 2]
+// Dependencies: [19, 17, 7432, 5239, 2]
 // Exports: default
 
-// Module 7426 (useFastestListPropsPlaceholder)
+// Module 7431 (useFastestListPropsPlaceholder)
 import react_native from "react-native" /* 17 */;
-import ColorUtils from "ColorUtils" /* 5235 */;
-import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7427 */;
+import ColorUtils from "ColorUtils" /* 5239 */;
+import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7432 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -24,7 +24,7 @@ function createNativePlaceholderConfig(listFooter) {
   if (type == null) {
     NONE = FastestListPropsPlaceholder.FastestListPropsPlaceholderType.NONE;
   }
-  size = { borderRadius: "t", borderTopLeftRadius: "disabled", borderTopRightRadius: "color", borderBottomLeftRadius: "width", borderBottomRightRadius: "flex", divider: "t", dividerColor: "TypeError", dividerPaddingLeft: "AnalyticEvents", dividerPaddingRight: "AnalyticEvents", placeholderShape: "isArray", placeholderShapeColor: "TypeError", placeholderShapeCount: "AnalyticEvents", placeholderShapeGap: "AnalyticEvents", placeholderShapePaddingHorizontal: "Array", placeholderShapePaddingVertical: "TypeError", placeholderFeedBackgroundColor: "AnalyticEvents", placeholderFeedColor: "AnalyticEvents", placeholderFeedLabelPadding: "y", placeholderFeedLabelPaddingInnerRatio: "TypeError", placeholderFeedLabelSize: "AnalyticEvents", placeholderFeedLabelSecondarySize: "AnalyticEvents", placeholderFeedPadding: "Boolean", placeholderFeedShape: "TypeError", placeholderFeedShapeSize: "AnalyticEvents", placeholderType: NONE, width: 2310, height: 2311, verticalAlignment: 2312, horizontalAlignment: 2313 };
+  size = { borderRadius: "t", borderTopLeftRadius: "description", borderTopRightRadius: "flags", borderBottomLeftRadius: "useSharedValue", borderBottomRightRadius: "Date", divider: "AnalyticEvents", dividerColor: "AnalyticEvents", dividerPaddingLeft: "useState", dividerPaddingRight: "Date", placeholderShape: "AnalyticEvents", placeholderShapeColor: "AnalyticEvents", placeholderShapeCount: "useStateFromStores", placeholderShapeGap: "Date", placeholderShapePaddingHorizontal: "AnalyticEvents", placeholderShapePaddingVertical: "AnalyticEvents", placeholderFeedBackgroundColor: "user", placeholderFeedColor: "Date", placeholderFeedLabelPadding: "AnalyticEvents", placeholderFeedLabelPaddingInnerRatio: "AnalyticEvents", placeholderFeedLabelSize: "userId", placeholderFeedLabelSecondarySize: "Date", placeholderFeedPadding: "AnalyticEvents", placeholderFeedShape: "AnalyticEvents", placeholderFeedShapeSize: "flags", placeholderType: NONE, width: 150536192, height: 150601728, verticalAlignment: 150667264, horizontalAlignment: -59441152 };
   if (null == listFooter) {
     return size;
   } else {

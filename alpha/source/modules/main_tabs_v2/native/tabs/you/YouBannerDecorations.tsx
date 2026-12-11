@@ -1,27 +1,27 @@
-// Module ID: 9616
-// Function ID: 9617
+// Module ID: 9627
+// Function ID: 9628
 // Name: YouBannerDecorations
-// Dependencies: [19, 17, 2197, 1389, 5084, 1391, 21, 1361, 575, 5238, 9617, 6053, 5269, 5070, 1113, 504, 8793, 8867, 9682, 9683, 9710, 9711, 9714, 9715, 6106, 14589, 14596, 14616, 14618, 8748, 10733, 14598, 5786, 2]
+// Dependencies: [19, 17, 2197, 1389, 5088, 1391, 21, 1361, 575, 5242, 9628, 6056, 5273, 5074, 1113, 504, 8804, 8878, 9693, 9694, 9721, 9722, 9725, 9726, 6109, 14606, 14613, 14633, 14635, 8759, 10742, 14615, 5789, 2]
 // Exports: getFloatingNavBottomMargin, useHasSettingsBadge
 
-// Module 9616 (YouBannerDecorations)
+// Module 9627 (YouBannerDecorations)
 import nativeDefault from "native" /* 575 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import IntlLoaderStore from "IntlLoaderStore" /* 2197 */;
-import dismissible_content from "dismissible_content" /* 5070 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5084 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5269 */;
-import useTrialOffer from "useTrialOffer" /* 6053 */;
-import QuestTypes from "QuestTypes" /* 6106 */;
-import PromotionsHooks from "PromotionsHooks" /* 9617 */;
-import Tracking from "Tracking" /* 9714 */;
-import QuestUtils from "QuestUtils" /* 9715 */;
+import dismissible_content from "dismissible_content" /* 5074 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5088 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5273 */;
+import useTrialOffer from "useTrialOffer" /* 6056 */;
+import QuestTypes from "QuestTypes" /* 6109 */;
+import PromotionsHooks from "PromotionsHooks" /* 9628 */;
+import Tracking from "Tracking" /* 9725 */;
+import QuestUtils from "QuestUtils" /* 9726 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -98,39 +98,39 @@ const memoResult = react.memo(function YouBannerDecorations(navigateToSettings) 
   const stateFromStores = obj.useStateFromStores(items, () => currentUser.getCurrentUser());
   let tmp5 = navigateToPremium;
   let id;
-  const tmp6 = navigateToPremium(8793);
+  const tmp6 = navigateToPremium(8804);
   if (stateFromStores != null) {
     id = stateFromStores.id;
   }
   const tmp6Result = tmp6(id);
-  ({ theme, primaryColor, secondaryColor } = tmp5(8867)({ user: stateFromStores, displayProfile: tmp6Result }));
-  tmp5(8867)({ user: stateFromStores, displayProfile: tmp6Result });
-  const tmp10 = tmp5(9682)({ theme, primaryColor, secondaryColor });
+  ({ theme, primaryColor, secondaryColor } = tmp5(8878)({ user: stateFromStores, displayProfile: tmp6Result }));
+  tmp5(8878)({ user: stateFromStores, displayProfile: tmp6Result });
+  const tmp10 = tmp5(9693)({ theme, primaryColor, secondaryColor });
   const gradientProps = tmp10.gradientProps;
   const tmp11 = closure_12(num, tmp10.baseColor, tmp10.borderColor);
-  const tmp2Result = navigateToSettings(9617);
+  const tmp2Result = navigateToSettings(9628);
   let tmp12 = tmp2Result.useUnseenOutboundPromotions().length > 0;
-  const tmp2Result5 = navigateToSettings(6053);
+  const tmp2Result5 = navigateToSettings(6056);
   const tmp14 = null != tmp2Result5.useTrialOffer(closure_9);
-  const tmp2Result6 = navigateToSettings(5269);
-  let result = tmp2Result6.useIsDismissibleContentDismissed_UNSAFE(tmp2(5070).DismissibleContent.TRIAL_FOR_ALL_2026_SETTINGS_BADGE);
+  const tmp2Result6 = navigateToSettings(5273);
+  let result = tmp2Result6.useIsDismissibleContentDismissed_UNSAFE(tmp2(5074).DismissibleContent.TRIAL_FOR_ALL_2026_SETTINGS_BADGE);
   const tmp13 = closure_9;
   const tmp16 = !result && tmp14;
   if (!tmp12) {
     tmp12 = tmp16;
   }
   dependencyMap = tmp12;
-  const tmp17 = tmp5(9683)();
+  const tmp17 = tmp5(9694)();
   showBadge = tmp17.showBadge;
   dismissBadge = tmp17.dismissBadge;
-  const tmp2Result7 = navigateToSettings(9710);
+  const tmp2Result7 = navigateToSettings(9721);
   const isEligibleForQuests = tmp2Result7.getIsEligibleForQuests();
-  const tmp19 = tmp5(9711)("YouBannerDecorations");
+  const tmp19 = tmp5(9722)("YouBannerDecorations");
   let placement;
   if (tmp19 != null) {
     placement = tmp19.placement;
   }
-  const tmp2Result8 = navigateToSettings(6053);
+  const tmp2Result8 = navigateToSettings(6056);
   const tmp21 = null != tmp2Result8.useTrialOffer(tmp13);
   closure_5 = tmp21;
   const items1 = [tmp12, navigateToSettings, tmp21];
@@ -143,11 +143,11 @@ const memoResult = react.memo(function YouBannerDecorations(navigateToSettings) 
     let tmp5 = closure_5;
     if (tmp5) {
       const tmpResult = DismissibleContentUnsafeUtils;
-      tmp5 = !tmpResult.UNSAFE_isDismissibleContentDismissed(tmp(5070).DismissibleContent.TRIAL_FOR_ALL_2026_SETTINGS_BADGE);
+      tmp5 = !tmpResult.UNSAFE_isDismissibleContentDismissed(tmp(5074).DismissibleContent.TRIAL_FOR_ALL_2026_SETTINGS_BADGE);
     }
     if (tmp5) {
       const tmpResult2 = DismissibleContentUnsafeUtils;
-      const result1 = tmpResult2.UNSAFE_markDismissibleContentAsDismissed(tmp(5070).DismissibleContent.TRIAL_FOR_ALL_2026_SETTINGS_BADGE);
+      const result1 = tmpResult2.UNSAFE_markDismissibleContentAsDismissed(tmp(5074).DismissibleContent.TRIAL_FOR_ALL_2026_SETTINGS_BADGE);
     }
   }, items1);
   const items3 = [showBadge, dismissBadge];
@@ -167,33 +167,33 @@ const memoResult = react.memo(function YouBannerDecorations(navigateToSettings) 
     obj.openQuestHome(obj2);
   }, items3);
   if ("you_screen" === placement) {
-    tmp25 = closure_10(tmp5(14589), {}, "conjure");
+    tmp25 = closure_10(tmp5(14606), {}, "conjure");
   }
   const items4 = [tmp25, , , , ];
   let tmp27 = null;
   if (isEligibleForQuests) {
-    let obj2 = { IconComponent: tmp2(14616).QuestsIcon, accessibilityLabel: intl.string(tmp2(1113).t.JALI2K), onPress: callback2, showRedDot: showBadge };
-    const tmp5Result = tmp5(14596);
+    let obj2 = { IconComponent: tmp2(14633).QuestsIcon, accessibilityLabel: intl.string(tmp2(1113).t.JALI2K), onPress: callback2, showRedDot: showBadge };
+    const tmp5Result = tmp5(14613);
     intl = tmp2(1113).intl;
     tmp27 = closure_10(tmp5Result, obj2, "quests");
   }
   items4[1] = tmp27;
-  items4[2] = closure_10(tmp5(14618), { shopButtonRef, navigateToShop }, "shop");
-  const obj3 = { IconComponent: navigateToSettings(8748).NitroWheelIcon, accessibilityLabel: intl2.string(navigateToSettings(1113).t.Ipxkog), label: intl3.string(navigateToSettings(1113).t.Ipxkog), onPress: callback1 };
-  const tmp5Result4 = tmp5(14596);
+  items4[2] = closure_10(tmp5(14635), { shopButtonRef, navigateToShop }, "shop");
+  const obj3 = { IconComponent: navigateToSettings(8759).NitroWheelIcon, accessibilityLabel: intl2.string(navigateToSettings(1113).t.Ipxkog), label: intl3.string(navigateToSettings(1113).t.Ipxkog), onPress: callback1 };
+  const tmp5Result4 = tmp5(14613);
   intl2 = tmp2(1113).intl;
   intl3 = tmp2(1113).intl;
   items4[3] = closure_10(tmp5Result4, obj3, "nitro");
-  const obj4 = { ref: settingsButtonRef, IconComponent: navigateToSettings(10733).SettingsIcon, accessibilityLabel: intl4.string(navigateToSettings(1113).t["3D5yo/"]), onPress: callback, showRedDot: tmp12, testID: "you_tab_settings_button" };
-  const tmp5Result5 = tmp5(14596);
+  const obj4 = { ref: settingsButtonRef, IconComponent: navigateToSettings(10742).SettingsIcon, accessibilityLabel: intl4.string(navigateToSettings(1113).t["3D5yo/"]), onPress: callback, showRedDot: tmp12, testID: "you_tab_settings_button" };
+  const tmp5Result5 = tmp5(14613);
   intl4 = tmp2(1113).intl;
   items4[4] = closure_10(tmp5Result5, obj4, "settings");
-  const obj5 = { style: tmp11.buttonsFloating, pointerEvents: "box-none", children: closure_10(navigateToSettings(14598).YouScreenNavIconMeasurer, { children: found }, tmp) };
+  const obj5 = { style: tmp11.buttonsFloating, pointerEvents: "box-none", children: closure_10(navigateToSettings(14615).YouScreenNavIconMeasurer, { children: found }, tmp) };
   found = items4.filter((item) => null != item);
   const obj6 = { style: tmp11.containerFloatingWrap, pointerEvents: "box-none", children: items5 };
   const obj7 = { style: tmp11.containerFloatingGradient, pointerEvents: "none" };
   const tmp33 = closure_10(dismissBadge, obj5);
-  const tmp5Result6 = tmp5(5786);
+  const tmp5Result6 = tmp5(5789);
   const merged = Object.assign(gradientProps);
   items5 = [closure_10(tmp5Result6, obj7), ];
   const obj8 = { style: tmp11.containerFloating, children: items6 };

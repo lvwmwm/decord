@@ -1,17 +1,17 @@
-// Module ID: 16400
-// Function ID: 16401
+// Module ID: 16418
+// Function ID: 16419
 // Name: providers
-// Dependencies: [5, 7470, 5917, 1071, 2150, 1082, 7684, 7785, 14321, 14324, 7472, 16379, 572, 1108, 7905, 2]
+// Dependencies: [5, 7475, 5920, 1071, 2150, 1082, 7689, 7790, 14338, 14341, 7477, 16397, 572, 1108, 7910, 2]
 
-// Module 16400 (providers)
+// Module 16418 (providers)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
-import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7684 */;
-import RPCErrorDefault from "RPCError" /* 7785 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14321 */;
+import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7689 */;
+import RPCErrorDefault from "RPCError" /* 7790 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14338 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7470 */;
-import Constants_mod from "Constants" /* 5917 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7475 */;
+import Constants_mod from "Constants" /* 5920 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import Constants_mod3 from "Constants" /* 2150 */;
 import Constants_mod4 from "Constants" /* 1082 */;
@@ -47,7 +47,7 @@ let value = function _refreshProviderAccessToken() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -269,7 +269,7 @@ let closure_11 = _asyncToGenerator(async function(arg0, value) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -298,7 +298,7 @@ let closure_11 = _asyncToGenerator(async function(arg0, value) {
           access_token = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "format", done: null };
         }
       } else if (1 === c3) {
         if (arg0 === 1) {

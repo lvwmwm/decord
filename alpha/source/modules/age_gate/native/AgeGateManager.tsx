@@ -1,18 +1,18 @@
-// Module ID: 20229
-// Function ID: 20230
+// Module ID: 20260
+// Function ID: 20261
 // Name: AgeGateManager
-// Dependencies: [5, 5087, 5141, 5270, 1096, 1071, 7614, 5901, 5806, 20230, 2125, 20234, 1091, 2]
+// Dependencies: [5, 5091, 5145, 5274, 1096, 1071, 7619, 5904, 5809, 20261, 2125, 20265, 1091, 2]
 
-// Module 20229 (AgeGateManager)
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5806 */;
-import AgeGateUtils from "AgeGateUtils" /* 5901 */;
+// Module 20260 (AgeGateManager)
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+import AgeGateUtils from "AgeGateUtils" /* 5904 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5270 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
 import AgeGateConstants from "AgeGateConstants" /* 1096 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, closure_1, importDefault;
@@ -57,7 +57,7 @@ class AgeGateManager extends AutomaticLifecycleManager {
   handleAgeGateModalOpen(source) {
     source = source.source;
     const channelId = source.channelId;
-    let obj = source(5901);
+    let obj = source(5904);
     importDefault = obj.getAgeGateType(source);
     let obj2 = ModalActionCreatorsDefault;
     obj2.pushLazy(_asyncToGenerator(async (arg0, value) => {
@@ -71,7 +71,7 @@ class AgeGateManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {

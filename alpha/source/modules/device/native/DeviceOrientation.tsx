@@ -1,102 +1,101 @@
-// Module ID: 8967
-// Function ID: 8968
+// Module ID: 8978
+// Function ID: 8979
 // Name: DeviceOrientation
-// Dependencies: [19, 17, 560, 1381, 1265, 5195, 8968, 2]
-// Exports: getOrientation, getOrientationLock, handleOrientationChange, lockOrientation, restoreDefaultOrientation, unlockOrientation, useOrientation, useOrientationListener
+// Dependencies: [19, 17, 560, 1381, 1265, 5199, 8979, 2]
+// Exports: getOrientation, getOrientationLock, handleOrientationChange, lockOrientation, restoreDefaultOrientation, setLandscapeEnabledGetter, synchronizeDefaultOrientation, unlockOrientation, useOrientation, useOrientationListener
 
-// Module 8967 (DeviceOrientation)
+// Module 8978 (DeviceOrientation)
 import react_native from "react-native" /* 17 */;
 import react_native2 from "react-native" /* 1265 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import DeviceUtils from "DeviceUtils" /* 5195 */;
+import DeviceUtils from "DeviceUtils" /* 5199 */;
 import react from "react" /* 19 */;
 import module_560 from "module_560" /* 560 */;
-import react_native3_mod from "react-native" /* 8968 */;
+import react_native3_mod from "react-native" /* 8979 */;
 import size from "module_2" /* 2 */;
 
-const f96001 = () => {
+const f96141 = () => {
   state.setState({ orientationLock: null });
 };
 function handleOrientationChange(initialOrientation) {
   let constants;
   let obj = PlatformUtils;
   if (obj.isIOS()) {
-    handleDeviceOrientationChange(initialOrientation);
-  }
-  if (c7 !== initialOrientation) {
-    c7 = initialOrientation;
     const orientationLock = obj2.getState().orientationLock;
-    const hasItem = null != orientationLock && closure_5.includes(orientationLock);
-    const tmp7 = c7;
-    if ("LANDSCAPE" === c7) {
+    const tmp3 = c10;
+    if (tmp3) {
+      if ("LANDSCAPE" === initialOrientation) {
+        if ("LANDSCAPE" === orientationLock) {
+          c9 = false;
+          const orientationLock3 = obj2.getState().orientationLock;
+          const tmpResult = PlatformUtils;
+          if (!tmpResult.isAndroid()) {
+            const tmpResult11 = PlatformUtils;
+            if (tmpResult11.isIOS()) {
+              const tmpResult12 = DeviceUtils;
+              tmpResult12.getSystemVersionMajor() >= 16;
+            }
+          }
+          const obj10 = react_native;
+          obj10.ignoreAutoRotate(false);
+          const obj11 = react_native;
+          const result = obj11.unlockAllOrientations();
+          const tmpResult13 = react_native2;
+          tmpResult13.batchUpdates(f96141);
+          c10 = false;
+        }
+      } else if ("PORTRAIT" === initialOrientation) {
+        if ("PORTRAIT" === orientationLock) {
+          c9 = false;
+          const orientationLock2 = obj2.getState().orientationLock;
+          const tmpResult14 = PlatformUtils;
+          if (!tmpResult14.isAndroid()) {
+            const tmpResult15 = PlatformUtils;
+            if (tmpResult15.isIOS()) {
+              const tmpResult16 = DeviceUtils;
+              tmpResult16.getSystemVersionMajor() >= 16;
+            }
+          }
+          const obj5 = react_native;
+          obj5.ignoreAutoRotate(false);
+          const obj6 = react_native;
+          const result1 = obj6.unlockAllOrientations();
+          const tmpResult17 = react_native2;
+          tmpResult17.batchUpdates(f96141);
+          c10 = false;
+        }
+      }
+    }
+  }
+  if (c8 !== initialOrientation) {
+    c8 = initialOrientation;
+    const orientationLock4 = obj2.getState().orientationLock;
+    const hasItem = null != orientationLock4 && closure_6.includes(orientationLock4);
+    const tmp16 = c8;
+    if ("LANDSCAPE" === c8) {
       if (!hasItem) {
-        const tmpResult = react_native2;
-        tmpResult.batchUpdates(() => {
+        const tmpResult18 = react_native2;
+        tmpResult18.batchUpdates(() => {
           const obj = { orientation: constants.LANDSCAPE };
           return obj2.setState(obj);
         });
       }
     }
-    let tmp9 = "PORTRAIT" === tmp7;
-    if (!tmp9) {
-      const tmpResult3 = DeviceUtils;
-      tmp9 = tmpResult3.isIpadOS() && "PORTRAITUPSIDEDOWN" === c7;
-      const isIpadOSResult = tmpResult3.isIpadOS() && "PORTRAITUPSIDEDOWN" === c7;
+    let tmp18 = "PORTRAIT" === tmp16;
+    if (!tmp18) {
+      const tmpResult19 = DeviceUtils;
+      tmp18 = tmpResult19.isIpadOS() && "PORTRAITUPSIDEDOWN" === c8;
+      const isIpadOSResult = tmpResult19.isIpadOS() && "PORTRAITUPSIDEDOWN" === c8;
     }
-    if (tmp9) {
-      tmp9 = "LANDSCAPE" !== orientationLock;
+    if (tmp18) {
+      tmp18 = "LANDSCAPE" !== orientationLock4;
     }
-    if (tmp9) {
-      const tmpResult4 = react_native2;
-      tmpResult4.batchUpdates(() => {
+    if (tmp18) {
+      const tmpResult20 = react_native2;
+      tmpResult20.batchUpdates(() => {
         const obj = { orientation: constants.PORTRAIT };
         return obj2.setState(obj);
       });
-    }
-  }
-}
-function handleDeviceOrientationChange(LANDSCAPE) {
-  const orientationLock = obj2.getState().orientationLock;
-  const tmp = c8;
-  if (tmp) {
-    if ("LANDSCAPE" === LANDSCAPE) {
-      if ("LANDSCAPE" === orientationLock) {
-        const orientationLock3 = obj.getState().orientationLock;
-        const obj13 = PlatformUtils;
-        if (!obj13.isAndroid()) {
-          const tmp15Result = PlatformUtils;
-          if (tmp15Result.isIOS()) {
-            const tmp15Result3 = DeviceUtils;
-            tmp15Result3.getSystemVersionMajor() >= 16;
-          }
-        }
-        const obj9 = react_native;
-        obj9.ignoreAutoRotate(false);
-        const obj10 = react_native;
-        const result = obj10.unlockAllOrientations();
-        const tmp15Result4 = react_native2;
-        tmp15Result4.batchUpdates(f96001);
-        c8 = false;
-      }
-    } else if ("PORTRAIT" === LANDSCAPE) {
-      if ("PORTRAIT" === orientationLock) {
-        const orientationLock2 = obj.getState().orientationLock;
-        const obj12 = PlatformUtils;
-        if (!obj12.isAndroid()) {
-          const tmp13Result = PlatformUtils;
-          if (tmp13Result.isIOS()) {
-            const tmp13Result3 = DeviceUtils;
-            tmp13Result3.getSystemVersionMajor() >= 16;
-          }
-        }
-        const obj4 = react_native;
-        obj4.ignoreAutoRotate(false);
-        const obj5 = react_native;
-        const result1 = obj5.unlockAllOrientations();
-        const tmp13Result4 = react_native2;
-        tmp13Result4.batchUpdates(f96001);
-        c8 = false;
-      }
     }
   }
 }
@@ -109,36 +108,82 @@ function lockOrientationForiOS(PORTRAIT) {
     const isIpadOSResult = tmpResult.isIpadOS() && null == PORTRAIT;
   }
   if (!isAndroidResult) {
-    const obj3 = react_native;
-    obj3.ignoreAutoRotate(false);
-    c8 = false;
-    if ("LANDSCAPE" === PORTRAIT) {
-      const tmp6Result = react_native;
-      tmp6Result.lockToLandscapeLeft();
-      const tmpResult3 = react_native2;
-      tmpResult3.batchUpdates(() => {
-        obj2.setState({ orientationLock: "LANDSCAPE" });
-      });
+    if (null != PORTRAIT) {
+      c9 = false;
+      const obj3 = react_native;
+      obj3.ignoreAutoRotate(false);
+      c10 = false;
+      if ("LANDSCAPE" === PORTRAIT) {
+        const tmp9Result = react_native;
+        tmp9Result.lockToLandscapeLeft();
+        const tmpResult3 = react_native2;
+        tmpResult3.batchUpdates(() => {
+          obj2.setState({ orientationLock: "LANDSCAPE" });
+        });
+      } else {
+        const tmp9Result2 = react_native;
+        tmp9Result2.lockToPortrait();
+        const tmpResult4 = react_native2;
+        tmpResult4.batchUpdates(() => {
+          obj2.setState({ orientationLock: "PORTRAIT" });
+        });
+      }
     } else {
-      const tmp6Result2 = react_native;
-      tmp6Result2.lockToPortrait();
-      const tmpResult4 = react_native2;
-      tmpResult4.batchUpdates(() => {
-        obj2.setState({ orientationLock: "PORTRAIT" });
-      });
+      let flag;
+      const tmp7 = applyDefaultOrientation;
+      if (_false != null) {
+        flag = _false();
+      }
+      if (flag == null) {
+        flag = false;
+      }
+      tmp7(flag);
     }
   }
 }
+function applyDefaultOrientation(flag) {
+  c9 = false;
+  const tmp = flag;
+  if (tmp) {
+    const orientationLock = obj2.getState().orientationLock;
+    const obj4 = PlatformUtils;
+    if (!obj4.isAndroid()) {
+      const tmp9Result = PlatformUtils;
+      if (tmp9Result.isIOS()) {
+        const tmp9Result3 = DeviceUtils;
+        tmp9Result3.getSystemVersionMajor() >= 16;
+      }
+    }
+    const obj7 = react_native;
+    obj7.ignoreAutoRotate(false);
+    const obj8 = react_native;
+    const result = obj8.unlockAllOrientations();
+    const tmp9Result4 = react_native2;
+    tmp9Result4.batchUpdates(f96141);
+  } else {
+    const obj = react_native;
+    obj.ignoreAutoRotate(false);
+    c10 = false;
+    obj2 = react_native;
+    obj2.lockToPortrait();
+    const obj3 = react_native2;
+    obj3.batchUpdates(() => {
+      obj2.setState({ orientationLock: "PORTRAIT" });
+    });
+  }
+  c9 = true;
+}
 const AppState = react_native.AppState;
 const OrientationType = { PORTRAIT: 0, [0]: "PORTRAIT", LANDSCAPE: 1, [1]: "LANDSCAPE" };
-let closure_5 = ["PORTRAIT", "PORTRAITUPSIDEDOWN"];
+let closure_6 = ["PORTRAIT", "PORTRAITUPSIDEDOWN"];
 let obj2 = module_560.create(() => {
   let obj;
   obj = { orientation: obj.PORTRAIT, orientationLock: null };
   return obj;
 });
-let c7 = null;
-let c8 = false;
+let c8 = null;
+let c9 = false;
+let c10 = false;
 let react_native3 = react_native3_mod;
 let result = react_native3.addOrientationDegreesChangeListener(function handleOrientationDegreesChange(arg0) {
   let str = "PORTRAIT";
@@ -161,11 +206,55 @@ let result = react_native3.addOrientationDegreesChangeListener(function handleOr
   if ("LANDSCAPE-LEFT" !== str) {
     if ("LANDSCAPE-RIGHT" !== str) {
       if ("PORTRAIT" === str) {
-        handleDeviceOrientationChange("PORTRAIT");
+        const obj12 = obj2;
+        const tmp17 = c10;
+        if (tmp17) {
+          if ("PORTRAIT" === obj2.getState().orientationLock) {
+            c9 = false;
+            const orientationLock = obj12.getState().orientationLock;
+            const obj13 = PlatformUtils;
+            if (!obj13.isAndroid()) {
+              const tmp18Result = PlatformUtils;
+              if (tmp18Result.isIOS()) {
+                const tmp18Result3 = DeviceUtils;
+                tmp18Result3.getSystemVersionMajor() >= 16;
+              }
+            }
+            const obj3 = react_native;
+            obj3.ignoreAutoRotate(false);
+            const obj4 = react_native;
+            const result = obj4.unlockAllOrientations();
+            const tmp18Result4 = react_native2;
+            tmp18Result4.batchUpdates(f96141);
+            c10 = false;
+          }
+        }
       }
     }
   }
-  handleDeviceOrientationChange("LANDSCAPE");
+  const obj6 = obj2;
+  const tmp11 = c10;
+  if (tmp11) {
+    if ("LANDSCAPE" === tmp10) {
+      c9 = false;
+      const orientationLock2 = obj6.getState().orientationLock;
+      const obj14 = PlatformUtils;
+      if (!obj14.isAndroid()) {
+        const tmp20Result = PlatformUtils;
+        if (tmp20Result.isIOS()) {
+          const tmp20Result3 = DeviceUtils;
+          tmp20Result3.getSystemVersionMajor() >= 16;
+        }
+      }
+      const obj9 = react_native;
+      obj9.ignoreAutoRotate(false);
+      const obj10 = react_native;
+      const result1 = obj10.unlockAllOrientations();
+      const tmp20Result4 = react_native2;
+      tmp20Result4.batchUpdates(f96141);
+      c10 = false;
+    }
+  }
 });
 react_native3 = react_native3_mod;
 let result1 = react_native3.addOrientationListener(handleOrientationChange);
@@ -173,25 +262,29 @@ react_native3 = react_native3_mod;
 const result2 = handleOrientationChange(react_native3.getInitialOrientation());
 const listener = AppState.addEventListener("change", function applyLockStateOnAppActive(event) {
   const orientationLock = obj2.getState().orientationLock;
-  const tmp = "active" === event && null != orientationLock;
-  if (tmp) {
-    const obj = react_native;
-    obj.ignoreAutoRotate(true);
-    c8 = false;
-    if ("LANDSCAPE" === orientationLock) {
-      const tmp3Result = react_native;
-      tmp3Result.lockToLandscapeLeft();
-      const obj5 = react_native2;
-      obj5.batchUpdates(() => {
-        obj2.setState({ orientationLock: "LANDSCAPE" });
-      });
-    } else {
-      const tmp3Result2 = react_native;
-      tmp3Result2.lockToPortrait();
-      const obj3 = react_native2;
-      obj3.batchUpdates(() => {
-        obj2.setState({ orientationLock: "PORTRAIT" });
-      });
+  if ("active" === event) {
+    if (null != orientationLock) {
+      c9 = false;
+      const obj5 = react_native;
+      obj5.ignoreAutoRotate(true);
+      c10 = false;
+      const tmp8 = c9;
+      if ("LANDSCAPE" === orientationLock) {
+        const tmp9Result = react_native;
+        tmp9Result.lockToLandscapeLeft();
+        const obj4 = react_native2;
+        obj4.batchUpdates(() => {
+          obj2.setState({ orientationLock: "LANDSCAPE" });
+        });
+      } else {
+        const tmp9Result2 = react_native;
+        tmp9Result2.lockToPortrait();
+        obj2 = react_native2;
+        obj2.batchUpdates(() => {
+          obj2.setState({ orientationLock: "PORTRAIT" });
+        });
+      }
+      c9 = tmp8;
     }
   }
 });
@@ -201,13 +294,14 @@ export { OrientationType };
 export const useStore = obj2;
 export { handleOrientationChange };
 export function unlockOrientation(unlockAfterRotatingToPreviousLock) {
+  c9 = false;
   unlockAfterRotatingToPreviousLock = unlockAfterRotatingToPreviousLock.unlockAfterRotatingToPreviousLock;
   const orientationLock = obj2.getState().orientationLock;
   const obj = PlatformUtils;
   if (obj.isAndroid()) {
     if (unlockAfterRotatingToPreviousLock) {
       if (null != orientationLock) {
-        c8 = true;
+        c10 = true;
       }
     }
   } else {
@@ -221,16 +315,17 @@ export function unlockOrientation(unlockAfterRotatingToPreviousLock) {
   const obj5 = react_native;
   const result = obj5.unlockAllOrientations();
   const tmpResult4 = react_native2;
-  tmpResult4.batchUpdates(f96001);
+  tmpResult4.batchUpdates(f96141);
 }
 export function lockOrientation(PORTRAIT, flag) {
+  c9 = false;
   const ignoreAutoRotate = react_native.ignoreAutoRotate;
   react_native;
   if (flag == null) {
     flag = false;
   }
   ignoreAutoRotate(flag);
-  c8 = false;
+  c10 = false;
   if ("LANDSCAPE" === PORTRAIT) {
     const tmpResult = react_native;
     tmpResult.lockToLandscapeLeft();
@@ -248,6 +343,59 @@ export function lockOrientation(PORTRAIT, flag) {
   }
 }
 export { lockOrientationForiOS };
+export function synchronizeDefaultOrientation() {
+  const tmp = c9;
+  if (tmp) {
+    let flag;
+    if (_false != null) {
+      flag = _false();
+    }
+    if (flag == null) {
+      flag = false;
+    }
+    let tmp4 = "PORTRAIT";
+    const orientationLock = obj2.getState().orientationLock;
+    if (flag) {
+      tmp4 = null;
+    }
+    if (orientationLock !== tmp4) {
+      applyDefaultOrientation(flag);
+    }
+  }
+}
+export function setLandscapeEnabledGetter(fn) {
+  let _false;
+  const obj = PlatformUtils;
+  let isIOSResult = obj.isIOS();
+  if (isIOSResult) {
+    const tmpResult = DeviceUtils;
+    isIOSResult = !tmpResult.isIpadOS();
+  }
+  if (isIOSResult) {
+    isIOSResult = null == _false;
+  }
+  if (isIOSResult) {
+    _false = fn;
+    const tmp7 = c9;
+    if (tmp7) {
+      let flag;
+      if (fn != null) {
+        flag = fn();
+      }
+      if (flag == null) {
+        flag = false;
+      }
+      let tmp10 = "PORTRAIT";
+      const orientationLock = obj2.getState().orientationLock;
+      if (flag) {
+        tmp10 = null;
+      }
+      if (orientationLock !== tmp10) {
+        applyDefaultOrientation(flag);
+      }
+    }
+  }
+}
 export function getOrientation() {
   return obj2.getState().orientation;
 }
@@ -266,9 +414,32 @@ export function restoreDefaultOrientation() {
   let state;
   const obj = PlatformUtils;
   if (obj.isIOS()) {
-    DeviceUtils;
+    const tmpResult = DeviceUtils;
+    if (!tmpResult.isIpadOS()) {
+      let tmp3 = "PORTRAIT";
+      const obj3 = obj2;
+      if ("PORTRAIT" === obj2.getState().orientationLock) {
+        c9 = true;
+        c10 = false;
+        let flag3;
+        if (_false != null) {
+          flag3 = _false();
+        }
+        if (flag3 == null) {
+          flag3 = false;
+        }
+        const orientationLock = obj3.getState().orientationLock;
+        if (flag3) {
+          tmp3 = null;
+        }
+        if (orientationLock !== tmp3) {
+          applyDefaultOrientation(flag3);
+        }
+      }
+    }
   }
-  const orientationLock = obj2.getState().orientationLock;
+  c9 = false;
+  const orientationLock2 = obj2.getState().orientationLock;
   const tmpResult5 = PlatformUtils;
   if (!tmpResult5.isAndroid()) {
     const tmpResult6 = PlatformUtils;
@@ -277,11 +448,11 @@ export function restoreDefaultOrientation() {
       tmpResult7.getSystemVersionMajor() >= 16;
     }
   }
-  const obj6 = react_native;
-  obj6.ignoreAutoRotate(false);
   const obj7 = react_native;
-  const result = obj7.unlockAllOrientations();
+  obj7.ignoreAutoRotate(false);
+  const obj8 = react_native;
+  const result = obj8.unlockAllOrientations();
   const tmpResult8 = react_native2;
-  tmpResult8.batchUpdates(f96001);
+  tmpResult8.batchUpdates(f96141);
   lockOrientationForiOS();
 }

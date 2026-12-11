@@ -1,17 +1,17 @@
-// Module ID: 10831
-// Function ID: 10832
+// Module ID: 10842
+// Function ID: 10843
 // Name: requestConjureDevicePermissions
-// Dependencies: [5, 2171, 5432, 10832, 5433, 1088, 10833, 5453, 10834, 572, 2]
+// Dependencies: [5, 2171, 5436, 10843, 5437, 1088, 10844, 5457, 10845, 572, 2]
 // Exports: default, getConjureDevicePermissionStatus
 
-// Module 10831 (requestConjureDevicePermissions)
+// Module 10842 (requestConjureDevicePermissions)
 import DurationsDefault from "Durations" /* 1088 */;
-import FramesConstants from "FramesConstants" /* 5433 */;
-import conjureDevicePermissions from "conjureDevicePermissions" /* 10833 */;
+import FramesConstants from "FramesConstants" /* 5437 */;
+import conjureDevicePermissions from "conjureDevicePermissions" /* 10844 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import FramesStore from "FramesStore" /* 5432 */;
-import ConjureDevicePermissionStore from "ConjureDevicePermissionStore" /* 10832 */;
+import FramesStore from "FramesStore" /* 5436 */;
+import ConjureDevicePermissionStore from "ConjureDevicePermissionStore" /* 10843 */;
 import size from "module_2" /* 2 */;
 
 let application, c1, c5, c6, closure_3, frameByIframeId;
@@ -47,7 +47,7 @@ let obj = function _requestConjureDevicePermissions() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -118,7 +118,7 @@ let obj = function _requestConjureDevicePermissions() {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: null };
+                    return { value: "IconComponent", done: "IconComponent" };
                   }
                 } else {
                   try {
@@ -162,7 +162,7 @@ let obj = function _requestConjureDevicePermissions() {
             };
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else if (1 === tmp4) {
           if (arg0 === 1) {

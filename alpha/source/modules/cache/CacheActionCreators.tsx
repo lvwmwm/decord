@@ -1,14 +1,14 @@
-// Module ID: 17710
-// Function ID: 17711
+// Module ID: 17731
+// Function ID: 17732
 // Name: CacheActionCreators
-// Dependencies: [5, 5087, 9743, 572, 2]
+// Dependencies: [5, 5091, 9754, 572, 2]
 // Exports: clearCaches, writeCaches
 
-// Module 17710 (CacheActionCreators)
+// Module 17731 (CacheActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import CacheStore from "CacheStore" /* 9743 */;
+import CacheStore from "CacheStore" /* 9754 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4;
@@ -26,7 +26,7 @@ let obj = function _writeCaches() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -51,7 +51,7 @@ let obj = function _writeCaches() {
             promisesToWaitOn = undefined;
             c3 = 1;
             c4 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else {
           if (1 === c3) {
@@ -95,7 +95,7 @@ let obj = function _writeCaches() {
             return obj;
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp19) {
         c4 = 3;

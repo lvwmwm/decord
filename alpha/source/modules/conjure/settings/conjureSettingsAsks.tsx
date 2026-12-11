@@ -1,24 +1,24 @@
-// Module ID: 19196
-// Function ID: 19197
+// Module ID: 19225
+// Function ID: 19226
 // Name: conjureSettingsAsks
-// Dependencies: [19, 5087, 7801, 7866, 19197, 7802, 1113, 4379, 19068, 504, 19198, 2]
+// Dependencies: [19, 5091, 7806, 7871, 19226, 7807, 1113, 4381, 19095, 504, 19227, 2]
 // Exports: conjureSettingsRequestDone, conjureSettingsRequestSaved, markSettingsRequestSaved, useConjureSettingsAskSource, useSavedSettingsRequests
 
-// Module 19196 (conjureSettingsAsks)
+// Module 19225 (conjureSettingsAsks)
 import intl2 from "intl" /* 1113 */;
-import conjureSettingsRequest from "conjureSettingsRequest" /* 19068 */;
-import conjureRemixSettingsRequest from "conjureRemixSettingsRequest" /* 19197 */;
-import conjureSettingsSummary from "conjureSettingsSummary" /* 19198 */;
+import conjureSettingsRequest from "conjureSettingsRequest" /* 19095 */;
+import conjureRemixSettingsRequest from "conjureRemixSettingsRequest" /* 19226 */;
+import conjureSettingsSummary from "conjureSettingsSummary" /* 19227 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import ConjureChatStore from "ConjureChatStore" /* 7801 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 7866 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import ConjureChatStore from "ConjureChatStore" /* 7806 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 7871 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, channel, dependencyMap;
 
-const f118680 = () => set;
+const f118854 = () => set;
 function subscribe(arg0) {
   let closure_0 = arg0;
   set1.add(arg0);
@@ -35,7 +35,7 @@ function messageSettingsRequest(role) {
     const tmp = require;
     if (null == result) {
       let tmp5 = null;
-      const tmpResult = tmp(7802);
+      const tmpResult = tmp(7807);
       if (tmpResult.turnSettled(role)) {
         let settingsRequest = role.settingsRequest;
         if (settingsRequest == null) {
@@ -125,7 +125,7 @@ function confirmedSettingsRequests(messages) {
               let obj2 = conjureRemixSettingsRequest;
               let result = obj2.conjureRemixSettingsRequest(tmp3.projectEvent);
               if (null == result) {
-                let tmp8Result = tmp8(7802);
+                let tmp8Result = tmp8(7807);
                 let tmp11 = null;
                 if (tmp8Result.turnSettled(tmp3)) {
                   let settingsRequest = tmp3.settingsRequest;
@@ -174,7 +174,7 @@ export function markSettingsRequestSaved(askId) {
   }
 }
 export function useSavedSettingsRequests() {
-  return react.useSyncExternalStore(subscribe, f118680);
+  return react.useSyncExternalStore(subscribe, f118854);
 }
 export { messageSettingsRequest };
 export { supersededSettingsRequests };
@@ -189,7 +189,7 @@ export function conjureSettingsRequestDone(request2, settings, saved) {
       const tmp5 = require;
       if (tmp7) {
         const obj2 = { keys: result };
-        const tmp5Result = tmp5(19068);
+        const tmp5Result = tmp5(19095);
         tmp7 = 0 === tmp5Result.conjureSettingsRequestNeeded(obj2, settings, true);
       }
       return tmp7;
@@ -219,7 +219,7 @@ export function useConjureSettingsAskSource(projectId, memo, askId) {
   _require = projectId;
   let closure_1 = memo;
   dependencyMap = askId;
-  syncExternalStore = syncExternalStore.useSyncExternalStore(subscribe, f118680);
+  syncExternalStore = syncExternalStore.useSyncExternalStore(subscribe, f118854);
   let obj = {
     saved: obj2.useStateFromStores(items, () => {
       let tmp2 = null != askId;

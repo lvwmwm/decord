@@ -1,17 +1,17 @@
-// Module ID: 9346
-// Function ID: 9347
+// Module ID: 9357
+// Function ID: 9358
 // Name: SecureFramesCode
-// Dependencies: [19, 17, 1082, 21, 5238, 575, 5759, 2]
+// Dependencies: [19, 17, 1082, 21, 5242, 575, 5762, 2]
 // Exports: default
 
-// Module 9346 (SecureFramesCode)
+// Module 9357 (SecureFramesCode)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
-import Text_Text from "Text/Text" /* 5759 */;
+import Text_Text from "Text/Text" /* 5762 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -90,7 +90,7 @@ export default function SecureFramesCode(chunks) {
   ({ title, trailing, columns } = chunks);
   const tmp = closure_8();
   const obj = { style: tmp.codeHeader, children: items };
-  items = [hasOwnProperty(Text_Text.Text, { color: "mobile-text-heading-primary", variant: "heading-sm/semibold", children: title }), trailing];
+  items = [hasOwnProperty(Text_Text.Text, { accessibilityRole: "header", color: "mobile-text-heading-primary", variant: "heading-sm/semibold", children: title }), trailing];
   const items1 = [metroRequire(React3, obj), ];
   const obj2 = { style: tmp.code, children: tmp5Result };
   const tmp2 = metroRequire;

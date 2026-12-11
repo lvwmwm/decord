@@ -1,9 +1,9 @@
-// Module ID: 8839
-// Function ID: 8840
+// Module ID: 8850
+// Function ID: 8851
 // Name: FrameOverrideConstants
 // Dependencies: [2]
 
-// Module 8839 (FrameOverrideConstants)
+// Module 8850 (FrameOverrideConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/profile_frames/native/tooling/FrameOverrideConstants.tsx");

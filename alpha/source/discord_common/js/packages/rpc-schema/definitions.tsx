@@ -1,25 +1,25 @@
-// Module ID: 16362
-// Function ID: 16363
+// Module ID: 16380
+// Function ID: 16381
 // Name: definitions
-// Dependencies: [1082, 12246, 7926, 14320, 1092, 5434, 2179, 5875, 2151, 16363, 16359, 16364, 5871, 5621, 10628, 16365, 2]
+// Dependencies: [1082, 12263, 7931, 14337, 1092, 5438, 2179, 5878, 2151, 16381, 16377, 16382, 5874, 5624, 10637, 16383, 2]
 
-// Module 16362 (definitions)
+// Module 16380 (definitions)
 import Constants2 from "Constants" /* 1082 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import EmbeddedActivityOrientationLockState2 from "EmbeddedActivityOrientationLockState" /* 2151 */;
 import EntitlementTypes from "EntitlementTypes" /* 2179 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5434 */;
-import ActivityTypes from "ActivityTypes" /* 5621 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 5871 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5875 */;
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7926 */;
-import StatusDisplayTypes from "StatusDisplayTypes" /* 10628 */;
-import ActivityPlatform from "ActivityPlatform" /* 14320 */;
-import ThermalStates from "ThermalStates" /* 16359 */;
-import SKUTypes from "SKUTypes" /* 16363 */;
-import discord_common_helpers from "discord_common/helpers" /* 16364 */;
-import contextMenuIcons from "contextMenuIcons" /* 16365 */;
-import Constants from "Constants" /* 12246 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5438 */;
+import ActivityTypes from "ActivityTypes" /* 5624 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 5874 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5878 */;
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7931 */;
+import StatusDisplayTypes from "StatusDisplayTypes" /* 10637 */;
+import ActivityPlatform from "ActivityPlatform" /* 14337 */;
+import ThermalStates from "ThermalStates" /* 16377 */;
+import SKUTypes from "SKUTypes" /* 16381 */;
+import discord_common_helpers from "discord_common/helpers" /* 16382 */;
+import contextMenuIcons from "contextMenuIcons" /* 16383 */;
+import Constants from "Constants" /* 12263 */;
 import size_mod from "module_2" /* 2 */;
 
 let ActivityIntent;
@@ -2377,7 +2377,7 @@ const obj46 = {
     minResult = stringResult1.min(0);
     return obj;
   },
-  response: "formatToPlainString"
+  response: "format"
 };
 const obj47 = {
   embeddedAppSDK: true,
@@ -2554,7 +2554,7 @@ const obj59 = {
     maxResult1 = stringResult1.max(1000);
     return obj;
   },
-  response: "formatToPlainString"
+  response: "format"
 };
 const obj60 = {
   embeddedAppSDK: true,
@@ -2598,7 +2598,7 @@ const obj63 = {
     obj4 = joiEnum(number, "EmbeddedActivityOrientationLockState", { nullable: true });
     return obj;
   },
-  response: "formatToPlainString"
+  response: "format"
 };
 const obj64 = {
   embeddedAppSDK: true,
@@ -3317,6 +3317,6 @@ let size = size_mod;
 const result = size.fileFinishedImporting("../discord_common/js/packages/rpc-schema/definitions.tsx");
 
 export { RPCEnums };
-export const RPCCommandSchemas = { [discord_common_helpers.RPCCommand.INITIATE_IMAGE_UPLOAD]: obj15, [discord_common_helpers.RPCCommand.OPEN_SHARE_MOMENT_DIALOG]: obj16, [discord_common_helpers.RPCCommand.AUTHENTICATE]: obj17, [discord_common_helpers.RPCCommand.GET_ACTIVITY_INSTANCE_CONNECTED_PARTICIPANTS]: obj18, [discord_common_helpers.RPCCommand.RELAUNCH_FRAME]: obj19, [discord_common_helpers.RPCCommand.GET_VOICE_CAPABILITIES]: obj20, [discord_common_helpers.RPCCommand.GET_VOICE_SESSION_PARTICIPANTS]: obj21, [discord_common_helpers.RPCCommand.START_VOICE_SESSION]: obj22, [discord_common_helpers.RPCCommand.UPDATE_VOICE_SPATIAL]: obj23, [discord_common_helpers.RPCCommand.SET_VOICE_SPATIAL_ACOUSTICS]: obj24, [discord_common_helpers.RPCCommand.ENABLE_VOICE_SPATIAL]: obj11, [discord_common_helpers.RPCCommand.DISABLE_VOICE_SPATIAL]: obj11, [discord_common_helpers.RPCCommand.STOP_VOICE_SESSION]: obj11, [discord_common_helpers.RPCCommand.GET_APPLICATION_STREAMING_VIEW_CAPABILITIES]: obj25, [discord_common_helpers.RPCCommand.START_APPLICATION_STREAMING_VIEW]: obj13, [discord_common_helpers.RPCCommand.SUSPEND_APPLICATION_STREAMING_VIEW]: obj11, [discord_common_helpers.RPCCommand.RESUME_APPLICATION_STREAMING_VIEW]: obj11, [discord_common_helpers.RPCCommand.SET_APPLICATION_STREAMING_VIEW_FIT]: obj12, [discord_common_helpers.RPCCommand.WATCH_APPLICATION_STREAMING_VIEW_ON_DISCORD]: obj11, [discord_common_helpers.RPCCommand.STOP_APPLICATION_STREAMING_VIEW]: obj11, [discord_common_helpers.RPCCommand.GET_CAMERA_VIEW_CAPABILITIES]: obj26, [discord_common_helpers.RPCCommand.START_CAMERA_VIEW]: obj13, [discord_common_helpers.RPCCommand.SUSPEND_CAMERA_VIEW]: obj11, [discord_common_helpers.RPCCommand.RESUME_CAMERA_VIEW]: obj11, [discord_common_helpers.RPCCommand.SET_CAMERA_VIEW_FIT]: obj12, [discord_common_helpers.RPCCommand.STOP_CAMERA_VIEW]: obj11, [discord_common_helpers.RPCCommand.SHARE_INTERACTION]: obj27, [discord_common_helpers.RPCCommand.SHARE_LINK]: obj28, [discord_common_helpers.RPCCommand.SHARE_CONTENT]: obj29, [discord_common_helpers.RPCCommand.OPEN_CONTEXT_MENU]: obj30, [discord_common_helpers.RPCCommand.OPEN_USER_POPOUT]: obj31, [discord_common_helpers.RPCCommand.OPEN_MEDIA_VIEWER]: obj32, [discord_common_helpers.RPCCommand.OPEN_USER_PROFILE]: obj33, [discord_common_helpers.RPCCommand.OPEN_GAME_PROFILE]: obj34, [discord_common_helpers.RPCCommand.SHOW_TOOLTIP]: obj35, [discord_common_helpers.RPCCommand.HIDE_TOOLTIP]: obj36, [discord_common_helpers.RPCCommand.SHOW_TOAST]: obj37, [discord_common_helpers.RPCCommand.SHOW_CONFIRM_MODAL]: obj38, [discord_common_helpers.RPCCommand.GET_DEVICE_PERMISSIONS]: obj39, [discord_common_helpers.RPCCommand.REQUEST_DEVICE_PERMISSIONS]: obj40, [discord_common_helpers.RPCCommand.CAPTURE_SCREEN]: obj41, [discord_common_helpers.RPCCommand.GET_LOCAL_CLIPS]: obj42, [discord_common_helpers.RPCCommand.REQUEST_LOCAL_CLIPS_ACCESS]: obj43, [discord_common_helpers.RPCCommand.READ_LOCAL_CLIP_VIDEO]: obj44, [discord_common_helpers.RPCCommand.GET_RELATIONSHIPS]: obj45, [discord_common_helpers.RPCCommand.INVITE_USER_EMBEDDED]: obj46, [discord_common_helpers.RPCCommand.GET_CONTEXT]: obj47, [discord_common_helpers.RPCCommand.GET_USER]: obj48, [discord_common_helpers.RPCCommand.GET_CURRENT_USER]: obj49, [discord_common_helpers.RPCCommand.GET_QUEST_ENROLLMENT_STATUS]: obj50, [discord_common_helpers.RPCCommand.QUEST_START_TIMER]: obj51, [discord_common_helpers.RPCCommand.GET_QUEST]: obj52, [discord_common_helpers.RPCCommand.REQUEST_PROXY_TICKET_REFRESH]: obj53, [discord_common_helpers.RPCCommand.SET_RUNS_IN_BACKGROUND]: obj54, [discord_common_helpers.RPCCommand.SET_FRAME_RELAUNCH_DEEP_LINK]: obj55, [discord_common_helpers.RPCCommand.FRAME_PICTURE_IN_PICTURE_HANDSHAKE]: obj56, [discord_common_helpers.RPCCommand.FRAME_PICTURE_IN_PICTURE_OPEN]: obj57, [discord_common_helpers.RPCCommand.SET_AUDIO_SESSION_TYPE]: obj58, [discord_common_helpers.RPCCommand.CAPTURE_LOG]: obj59, [discord_common_helpers.RPCCommand.ENCOURAGE_HW_ACCELERATION]: obj60, [discord_common_helpers.RPCCommand.GET_PLATFORM_BEHAVIORS]: obj61, [discord_common_helpers.RPCCommand.USER_SETTINGS_GET_LOCALE]: obj62, [discord_common_helpers.RPCCommand.SET_ORIENTATION_LOCK_STATE]: obj63, [discord_common_helpers.RPCCommand.SET_CONFIG]: obj64, [discord_common_helpers.RPCCommand.OPEN_INVITE_DIALOG]: { embeddedAppSDK: true, request: "concat", response: "code" }, [discord_common_helpers.RPCCommand.OPEN_EXTERNAL_LINK]: obj65, [discord_common_helpers.RPCCommand.GET_CHANNEL_PERMISSIONS]: obj66, [discord_common_helpers.RPCCommand.GET_SKUS_EMBEDDED]: obj67, [discord_common_helpers.RPCCommand.GET_ENTITLEMENTS_EMBEDDED]: obj68, [discord_common_helpers.RPCCommand.START_PURCHASE]: obj69, [discord_common_helpers.RPCCommand.GET_CHANNEL]: obj70, [discord_common_helpers.RPCCommand.GET_CHANNELS]: obj71, [discord_common_helpers.RPCCommand.GET_SELECTED_VOICE_CHANNEL]: obj72, [discord_common_helpers.RPCCommand.SELECT_VOICE_CHANNEL]: obj73, [discord_common_helpers.RPCCommand.SELECT_TEXT_CHANNEL]: obj74, [discord_common_helpers.RPCCommand.CREATE_CHANNEL_INVITE]: obj75, [discord_common_helpers.RPCCommand.GET_GUILD]: obj76, [discord_common_helpers.RPCCommand.GET_GUILDS]: obj77, [discord_common_helpers.RPCCommand.GET_ROLES]: obj78, [discord_common_helpers.RPCCommand.GET_CURRENT_USER_GUILD_MEMBER]: obj79, [discord_common_helpers.RPCCommand.GET_GUILD_MEMBER]: obj80, [discord_common_helpers.RPCCommand.AUTHORIZE]: obj81, [discord_common_helpers.RPCCommand.SET_ACTIVITY]: obj82 };
+export const RPCCommandSchemas = { [discord_common_helpers.RPCCommand.INITIATE_IMAGE_UPLOAD]: obj15, [discord_common_helpers.RPCCommand.OPEN_SHARE_MOMENT_DIALOG]: obj16, [discord_common_helpers.RPCCommand.AUTHENTICATE]: obj17, [discord_common_helpers.RPCCommand.GET_ACTIVITY_INSTANCE_CONNECTED_PARTICIPANTS]: obj18, [discord_common_helpers.RPCCommand.RELAUNCH_FRAME]: obj19, [discord_common_helpers.RPCCommand.GET_VOICE_CAPABILITIES]: obj20, [discord_common_helpers.RPCCommand.GET_VOICE_SESSION_PARTICIPANTS]: obj21, [discord_common_helpers.RPCCommand.START_VOICE_SESSION]: obj22, [discord_common_helpers.RPCCommand.UPDATE_VOICE_SPATIAL]: obj23, [discord_common_helpers.RPCCommand.SET_VOICE_SPATIAL_ACOUSTICS]: obj24, [discord_common_helpers.RPCCommand.ENABLE_VOICE_SPATIAL]: obj11, [discord_common_helpers.RPCCommand.DISABLE_VOICE_SPATIAL]: obj11, [discord_common_helpers.RPCCommand.STOP_VOICE_SESSION]: obj11, [discord_common_helpers.RPCCommand.GET_APPLICATION_STREAMING_VIEW_CAPABILITIES]: obj25, [discord_common_helpers.RPCCommand.START_APPLICATION_STREAMING_VIEW]: obj13, [discord_common_helpers.RPCCommand.SUSPEND_APPLICATION_STREAMING_VIEW]: obj11, [discord_common_helpers.RPCCommand.RESUME_APPLICATION_STREAMING_VIEW]: obj11, [discord_common_helpers.RPCCommand.SET_APPLICATION_STREAMING_VIEW_FIT]: obj12, [discord_common_helpers.RPCCommand.WATCH_APPLICATION_STREAMING_VIEW_ON_DISCORD]: obj11, [discord_common_helpers.RPCCommand.STOP_APPLICATION_STREAMING_VIEW]: obj11, [discord_common_helpers.RPCCommand.GET_CAMERA_VIEW_CAPABILITIES]: obj26, [discord_common_helpers.RPCCommand.START_CAMERA_VIEW]: obj13, [discord_common_helpers.RPCCommand.SUSPEND_CAMERA_VIEW]: obj11, [discord_common_helpers.RPCCommand.RESUME_CAMERA_VIEW]: obj11, [discord_common_helpers.RPCCommand.SET_CAMERA_VIEW_FIT]: obj12, [discord_common_helpers.RPCCommand.STOP_CAMERA_VIEW]: obj11, [discord_common_helpers.RPCCommand.SHARE_INTERACTION]: obj27, [discord_common_helpers.RPCCommand.SHARE_LINK]: obj28, [discord_common_helpers.RPCCommand.SHARE_CONTENT]: obj29, [discord_common_helpers.RPCCommand.OPEN_CONTEXT_MENU]: obj30, [discord_common_helpers.RPCCommand.OPEN_USER_POPOUT]: obj31, [discord_common_helpers.RPCCommand.OPEN_MEDIA_VIEWER]: obj32, [discord_common_helpers.RPCCommand.OPEN_USER_PROFILE]: obj33, [discord_common_helpers.RPCCommand.OPEN_GAME_PROFILE]: obj34, [discord_common_helpers.RPCCommand.SHOW_TOOLTIP]: obj35, [discord_common_helpers.RPCCommand.HIDE_TOOLTIP]: obj36, [discord_common_helpers.RPCCommand.SHOW_TOAST]: obj37, [discord_common_helpers.RPCCommand.SHOW_CONFIRM_MODAL]: obj38, [discord_common_helpers.RPCCommand.GET_DEVICE_PERMISSIONS]: obj39, [discord_common_helpers.RPCCommand.REQUEST_DEVICE_PERMISSIONS]: obj40, [discord_common_helpers.RPCCommand.CAPTURE_SCREEN]: obj41, [discord_common_helpers.RPCCommand.GET_LOCAL_CLIPS]: obj42, [discord_common_helpers.RPCCommand.REQUEST_LOCAL_CLIPS_ACCESS]: obj43, [discord_common_helpers.RPCCommand.READ_LOCAL_CLIP_VIDEO]: obj44, [discord_common_helpers.RPCCommand.GET_RELATIONSHIPS]: obj45, [discord_common_helpers.RPCCommand.INVITE_USER_EMBEDDED]: obj46, [discord_common_helpers.RPCCommand.GET_CONTEXT]: obj47, [discord_common_helpers.RPCCommand.GET_USER]: obj48, [discord_common_helpers.RPCCommand.GET_CURRENT_USER]: obj49, [discord_common_helpers.RPCCommand.GET_QUEST_ENROLLMENT_STATUS]: obj50, [discord_common_helpers.RPCCommand.QUEST_START_TIMER]: obj51, [discord_common_helpers.RPCCommand.GET_QUEST]: obj52, [discord_common_helpers.RPCCommand.REQUEST_PROXY_TICKET_REFRESH]: obj53, [discord_common_helpers.RPCCommand.SET_RUNS_IN_BACKGROUND]: obj54, [discord_common_helpers.RPCCommand.SET_FRAME_RELAUNCH_DEEP_LINK]: obj55, [discord_common_helpers.RPCCommand.FRAME_PICTURE_IN_PICTURE_HANDSHAKE]: obj56, [discord_common_helpers.RPCCommand.FRAME_PICTURE_IN_PICTURE_OPEN]: obj57, [discord_common_helpers.RPCCommand.SET_AUDIO_SESSION_TYPE]: obj58, [discord_common_helpers.RPCCommand.CAPTURE_LOG]: obj59, [discord_common_helpers.RPCCommand.ENCOURAGE_HW_ACCELERATION]: obj60, [discord_common_helpers.RPCCommand.GET_PLATFORM_BEHAVIORS]: obj61, [discord_common_helpers.RPCCommand.USER_SETTINGS_GET_LOCALE]: obj62, [discord_common_helpers.RPCCommand.SET_ORIENTATION_LOCK_STATE]: obj63, [discord_common_helpers.RPCCommand.SET_CONFIG]: obj64, [discord_common_helpers.RPCCommand.OPEN_INVITE_DIALOG]: { embeddedAppSDK: true, request: "color", response: "" }, [discord_common_helpers.RPCCommand.OPEN_EXTERNAL_LINK]: obj65, [discord_common_helpers.RPCCommand.GET_CHANNEL_PERMISSIONS]: obj66, [discord_common_helpers.RPCCommand.GET_SKUS_EMBEDDED]: obj67, [discord_common_helpers.RPCCommand.GET_ENTITLEMENTS_EMBEDDED]: obj68, [discord_common_helpers.RPCCommand.START_PURCHASE]: obj69, [discord_common_helpers.RPCCommand.GET_CHANNEL]: obj70, [discord_common_helpers.RPCCommand.GET_CHANNELS]: obj71, [discord_common_helpers.RPCCommand.GET_SELECTED_VOICE_CHANNEL]: obj72, [discord_common_helpers.RPCCommand.SELECT_VOICE_CHANNEL]: obj73, [discord_common_helpers.RPCCommand.SELECT_TEXT_CHANNEL]: obj74, [discord_common_helpers.RPCCommand.CREATE_CHANNEL_INVITE]: obj75, [discord_common_helpers.RPCCommand.GET_GUILD]: obj76, [discord_common_helpers.RPCCommand.GET_GUILDS]: obj77, [discord_common_helpers.RPCCommand.GET_ROLES]: obj78, [discord_common_helpers.RPCCommand.GET_CURRENT_USER_GUILD_MEMBER]: obj79, [discord_common_helpers.RPCCommand.GET_GUILD_MEMBER]: obj80, [discord_common_helpers.RPCCommand.AUTHORIZE]: obj81, [discord_common_helpers.RPCCommand.SET_ACTIVITY]: obj82 };
 export const RPCEventSchemas = { [discord_common_helpers.RPCEvent.VOICE_STATE_UPDATE]: obj83, [discord_common_helpers.RPCEvent.SPEAKING_START]: obj14, [discord_common_helpers.RPCEvent.SPEAKING_STOP]: obj14, [discord_common_helpers.RPCEvent.ACTIVITY_LAYOUT_MODE_UPDATE]: obj84, [discord_common_helpers.RPCEvent.CURRENT_USER_UPDATE]: obj85, [discord_common_helpers.RPCEvent.CURRENT_GUILD_MEMBER_UPDATE]: obj86, [discord_common_helpers.RPCEvent.ENTITLEMENT_CREATE]: obj87, [discord_common_helpers.RPCEvent.THERMAL_STATE_UPDATE]: obj88, [discord_common_helpers.RPCEvent.ACTIVITY_INSTANCE_PARTICIPANTS_UPDATE]: obj89, [discord_common_helpers.RPCEvent.RELATIONSHIP_UPDATE]: obj90, [discord_common_helpers.RPCEvent.ACTIVITY_JOIN]: obj91, [discord_common_helpers.RPCEvent.QUEST_ENROLLMENT_STATUS_UPDATE]: obj92 };
 export const RPCNamedSchemas = items;

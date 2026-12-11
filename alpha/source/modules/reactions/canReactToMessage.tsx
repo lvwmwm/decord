@@ -1,16 +1,16 @@
-// Module ID: 8471
-// Function ID: 8472
+// Module ID: 8476
+// Function ID: 8477
 // Name: canReactToMessage
-// Dependencies: [5150, 6073, 5170, 1389, 1071, 8472, 1407, 5157, 504, 2]
+// Dependencies: [5154, 6076, 5174, 1389, 1071, 8477, 1407, 5161, 504, 2]
 // Exports: canReactToMessage, useCanReactToMessage
 
-// Module 8471 (canReactToMessage)
+// Module 8476 (canReactToMessage)
 import FlagUtils from "FlagUtils" /* 1407 */;
-import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5157 */;
-import canAddNewReactionsDefault from "canAddNewReactions" /* 8472 */;
-import GuildMemberStore from "GuildMemberStore" /* 5150 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6073 */;
-import PermissionStore from "PermissionStore" /* 5170 */;
+import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5161 */;
+import canAddNewReactionsDefault from "canAddNewReactions" /* 8477 */;
+import GuildMemberStore from "GuildMemberStore" /* 5154 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6076 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

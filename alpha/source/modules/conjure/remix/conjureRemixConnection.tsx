@@ -1,13 +1,13 @@
-// Module ID: 10809
-// Function ID: 10810
+// Module ID: 10818
+// Function ID: 10819
 // Name: conjureRemixConnection
-// Dependencies: [32, 5, 572, 7817, 1481, 1482, 7816, 2]
+// Dependencies: [32, 5, 572, 7822, 1481, 1482, 7821, 2]
 // Exports: acceptRemix, sendRetryRemix
 
-// Module 10809 (conjureRemixConnection)
+// Module 10818 (conjureRemixConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7816 */;
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7817 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7821 */;
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7822 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -34,7 +34,7 @@ let obj = function _acceptRemix() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c5;
@@ -69,7 +69,7 @@ let obj = function _acceptRemix() {
               let c9;
               c6 = 1;
               c7 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else if (1 === tmp4) {
             if (arg0 === 1) {
@@ -142,7 +142,7 @@ let obj = function _acceptRemix() {
                                 const obj2 = { value, done: true };
                                 return obj2;
                               } else {
-                                return { value: "JSON", done: null };
+                                return { value: "IconComponent", done: "IconComponent" };
                               }
                             } else {
                               try {
@@ -268,7 +268,7 @@ obj = function _mintUpstreamTicket() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c6;
@@ -323,7 +323,7 @@ obj = function _mintUpstreamTicket() {
             c6 = 0;
           }
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp21) {
         status = tmp21;

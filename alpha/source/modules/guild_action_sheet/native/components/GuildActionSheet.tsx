@@ -1,25 +1,25 @@
-// Module ID: 15424
-// Function ID: 15425
+// Module ID: 15439
+// Function ID: 15440
 // Name: GuildActionSheet
-// Dependencies: [19, 17, 21, 5238, 575, 1634, 8710, 7647, 6990, 1381, 15419, 15425, 15348, 15430, 15433, 7652, 2]
+// Dependencies: [19, 17, 21, 5242, 575, 1634, 8721, 7652, 6995, 1381, 15434, 15440, 15363, 15445, 15448, 7657, 2]
 
-// Module 15424 (GuildActionSheet)
+// Module 15439 (GuildActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import BottomSheetModal from "BottomSheetModal" /* 6990 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7647 */;
-import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7652 */;
-import react2 from "react" /* 8710 */;
-import GuildActionSheetActions from "GuildActionSheetActions" /* 15348 */;
-import GuildActionSheetHeaderDefault from "GuildActionSheetHeader" /* 15419 */;
-import GuildActionSheetTabItemsDefault from "GuildActionSheetTabItems" /* 15425 */;
-import GuildActionSheetProgressDefault from "GuildActionSheetProgress" /* 15430 */;
-import GuildActionSheetEmojiSectionDefault from "GuildActionSheetEmojiSection" /* 15433 */;
+import BottomSheetModal from "BottomSheetModal" /* 6995 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7652 */;
+import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7657 */;
+import react2 from "react" /* 8721 */;
+import GuildActionSheetActions from "GuildActionSheetActions" /* 15363 */;
+import GuildActionSheetHeaderDefault from "GuildActionSheetHeader" /* 15434 */;
+import GuildActionSheetTabItemsDefault from "GuildActionSheetTabItems" /* 15440 */;
+import GuildActionSheetProgressDefault from "GuildActionSheetProgress" /* 15445 */;
+import GuildActionSheetEmojiSectionDefault from "GuildActionSheetEmojiSection" /* 15448 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

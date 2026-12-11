@@ -1,19 +1,19 @@
-// Module ID: 16582
-// Function ID: 16583
+// Module ID: 16604
+// Function ID: 16605
 // Name: UserProfilePrimaryGuildEditButton
-// Dependencies: [19, 17, 5109, 8433, 21, 5238, 575, 504, 16583, 14631, 8705, 8704, 5668, 16584, 2125, 1113, 16585, 9366, 5759, 1381, 16586, 6702, 2]
+// Dependencies: [19, 17, 5113, 8438, 21, 5242, 575, 504, 16605, 14648, 8716, 8715, 5671, 16606, 2125, 1113, 16607, 9377, 5762, 1381, 16608, 6707, 2]
 // Exports: default
 
-// Module 16582 (UserProfilePrimaryGuildEditButton)
+// Module 16604 (UserProfilePrimaryGuildEditButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
-import GuildTagConstants from "GuildTagConstants" /* 8433 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import GuildTagConstants from "GuildTagConstants" /* 8438 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5109 */;
+import GuildStore from "GuildStore" /* 5113 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -141,7 +141,7 @@ export default function UserProfilePrimaryGuildEditButton(tagStyle) {
     function handleOpenSelectPrimaryGuild() {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { availableGuilds: userAvailableGuildsWithTags, selectedGuildId: pendingPrimaryGuildId, onSelectGuild: handleSelectPrimaryGuild, isUserProfileEditingRefresh };
-      obj.openLazy(asyncRequire(16584, dependencyMap.paths), "UserPrimaryGuildListBottomSheet", obj2);
+      obj.openLazy(asyncRequire(16606, dependencyMap.paths), "UserPrimaryGuildListBottomSheet", obj2);
     }
     if (isUserProfileEditingRefresh) {
       let str3;

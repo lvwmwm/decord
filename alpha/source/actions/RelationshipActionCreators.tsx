@@ -1,29 +1,29 @@
-// Module ID: 8010
-// Function ID: 8011
+// Module ID: 8015
+// Function ID: 8016
 // Name: RelationshipActionCreators
-// Dependencies: [32, 5, 5180, 1389, 1071, 8011, 8000, 6662, 5666, 6633, 1113, 8012, 8013, 8014, 8015, 8022, 1287, 5293, 5245, 8006, 572, 8005, 2]
+// Dependencies: [32, 5, 5184, 1389, 1071, 8016, 8005, 6665, 5669, 6636, 1113, 8017, 8018, 8019, 8020, 8027, 1287, 5297, 5249, 8011, 572, 8010, 2]
 
-// Module 8010 (RelationshipActionCreators)
+// Module 8015 (RelationshipActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl10 from "intl" /* 1113 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import shared from "shared" /* 5245 */;
-import UserUtilsDefault from "UserUtils" /* 5293 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5666 */;
-import openQuarantineModeInfoModalDefault from "openQuarantineModeInfoModal" /* 6633 */;
-import ContextMenuActionCreators from "ContextMenuActionCreators" /* 6662 */;
-import Constants2 from "Constants" /* 8000 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8005 */;
-import SafetyToastsUtils from "SafetyToastsUtils" /* 8006 */;
-import RelationshipConstants from "RelationshipConstants" /* 8011 */;
-import ClaimAccountModalActionCreatorsAll from "ClaimAccountModalActionCreators" /* 8012 */;
-import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 8013 */;
-import FriendsUtils from "FriendsUtils" /* 8014 */;
-import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 8015 */;
-import SurveyActionTypes from "SurveyActionTypes" /* 8022 */;
+import shared from "shared" /* 5249 */;
+import UserUtilsDefault from "UserUtils" /* 5297 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
+import openQuarantineModeInfoModalDefault from "openQuarantineModeInfoModal" /* 6636 */;
+import ContextMenuActionCreators from "ContextMenuActionCreators" /* 6665 */;
+import Constants2 from "Constants" /* 8005 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8010 */;
+import SafetyToastsUtils from "SafetyToastsUtils" /* 8011 */;
+import RelationshipConstants from "RelationshipConstants" /* 8016 */;
+import ClaimAccountModalActionCreatorsAll from "ClaimAccountModalActionCreators" /* 8017 */;
+import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 8018 */;
+import FriendsUtils from "FriendsUtils" /* 8019 */;
+import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 8020 */;
+import SurveyActionTypes from "SurveyActionTypes" /* 8027 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import RelationshipStore from "RelationshipStore" /* 5180 */;
+import RelationshipStore from "RelationshipStore" /* 5184 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -158,7 +158,7 @@ let obj2 = {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {

@@ -1,19 +1,19 @@
-// Module ID: 9378
-// Function ID: 9379
+// Module ID: 9389
+// Function ID: 9390
 // Name: GuildBadgeV2
-// Dependencies: [19, 21, 5238, 1188, 5245, 9377, 9376, 9379, 575, 9382, 2]
+// Dependencies: [19, 21, 5242, 1188, 5249, 9388, 9387, 9390, 575, 9393, 2]
 // Exports: default, hasGuildBadge
 
-// Module 9378 (GuildBadgeV2)
+// Module 9389 (GuildBadgeV2)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import shared from "shared" /* 5245 */;
-import GuildTraits from "GuildTraits" /* 9376 */;
-import BadgeCategory from "BadgeCategory" /* 9377 */;
-import GuildBadgeImageSource from "GuildBadgeImageSource" /* 9382 */;
+import shared from "shared" /* 5249 */;
+import GuildTraits from "GuildTraits" /* 9387 */;
+import BadgeCategory from "BadgeCategory" /* 9388 */;
+import GuildBadgeImageSource from "GuildBadgeImageSource" /* 9393 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -42,7 +42,7 @@ export default function GuildBadgeV2(arg0) {
       const tmp5Result5 = native;
       const iconSize = tmp5Result5.getIconSize(size);
       const obj = { size: "custom", color: nativeDefault.colors.BADGE_INVERTED_BACKGROUND, secondaryColor: nativeDefault.colors.BADGE_INVERTED_TEXT, style: items };
-      const ExperimentalWebBadgeIcon = tmp5(9379).ExperimentalWebBadgeIcon;
+      const ExperimentalWebBadgeIcon = tmp5(9390).ExperimentalWebBadgeIcon;
       const size1 = { width: iconSize, height: iconSize };
       items = [size1, ];
       let icon = merged.style;

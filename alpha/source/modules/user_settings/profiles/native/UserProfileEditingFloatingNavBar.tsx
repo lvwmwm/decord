@@ -1,17 +1,17 @@
-// Module ID: 16600
-// Function ID: 16601
+// Module ID: 16622
+// Function ID: 16623
 // Name: UserProfileEditingFloatingNavBar
-// Dependencies: [19, 8774, 21, 5954, 10060, 7661, 8888, 16542, 2180, 8889, 5810, 16543, 16601, 16636, 16637, 1113, 16639, 6980, 2]
+// Dependencies: [19, 8785, 21, 5957, 10071, 7666, 8899, 16560, 8900, 5813, 16561, 16623, 16658, 16659, 1113, 16661, 6985, 2]
 // Exports: default
 
-// Module 16600 (UserProfileEditingFloatingNavBar)
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5810 */;
-import BaseIconImage2 from "BaseIconImage" /* 5954 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8889 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10060 */;
-import UserProfileEditorV2Route from "UserProfileEditorV2Route" /* 16543 */;
+// Module 16622 (UserProfileEditingFloatingNavBar)
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
+import BaseIconImage2 from "BaseIconImage" /* 5957 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8900 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10071 */;
+import UserProfileEditorV2Route from "UserProfileEditorV2Route" /* 16561 */;
 import react from "react" /* 19 */;
-import Constants from "Constants" /* 8774 */;
+import Constants from "Constants" /* 8785 */;
 import Fragment from "Fragment" /* 21 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -38,25 +38,25 @@ export default function UserProfileEditingFloatingNavBar(currentUser) {
   let items3;
   let items4;
   currentUser = currentUser.currentUser;
-  const isGuildProfile = currentUser.isGuildProfile;
   let analyticsLocations;
   let context;
-  let tmp = analyticsLocations;
-  let tmp2 = context;
+  let tmp = context;
   const onHeightChange = currentUser.onHeightChange;
   analyticsLocations = analyticsLocations(context[5])().analyticsLocations;
+  let tmp2 = currentUser;
   let obj = currentUser(context[6]);
   context = obj.useUserProfileAnalyticsContext().context;
   let obj2 = currentUser(context[7]);
   const userProfileEditorV2Route = obj2.useUserProfileEditorV2Route();
   const route = userProfileEditorV2Route.route;
   const navigate = userProfileEditorV2Route.navigate;
-  let tmp5 = !isGuildProfile;
-  if (tmp5) {
-    const tmpResult = tmp(tmp2[8]);
-    tmp5 = !tmpResult.canUsePremiumProfileCustomization(currentUser);
-  }
+  const navModel = userProfileEditorV2Route.navModel;
+  const actions = navModel.actions;
+  let tmp4 = navModel.sections.length > 0;
+  const actions2 = navModel.actions;
+  const hasItem = actions.includes("preview");
   const items = [navigate];
+  const hasItem1 = actions2.includes("tryNitro");
   const items1 = [navigate, route];
   const callback = route.useCallback(() => navigate({ section: "styles" }), items);
   const items2 = [analyticsLocations, context, currentUser.id, route];
@@ -83,38 +83,41 @@ export default function UserProfileEditingFloatingNavBar(currentUser) {
     tmp4(obj2);
   }, items2);
   const callback3 = route.useCallback(() => {
-    const obj = currentUser(context[12]);
+    const obj = currentUser(context[11]);
     return obj.openPremiumTryItOutModal();
   }, []);
   let obj3 = { onHeightChange, children: items4 };
-  const obj4 = { children: items3 };
-  const tmpResult2 = tmp(tmp2[13]);
-  const FloatingNavBarTabList = tmp3(tmp2[13]).FloatingNavBarTabList;
-  const obj5 = { IconComponent: currentUser(tmp2[14]).PaintbrushThickIcon, label: intl.string(currentUser(tmp2[15]).t.PMozzN), selected: "styles" === route.section, onPress: callback };
-  const FloatingNavBarTabButton = tmp3(tmp2[13]).FloatingNavBarTabButton;
-  intl = tmp3(tmp2[15]).intl;
-  items3 = [closure_6(FloatingNavBarTabButton, obj5), ];
-  const obj6 = { IconComponent: currentUser(tmp2[16]).GridVerticalIcon, label: intl2.string(currentUser(tmp2[15]).t.b0ZhjS), selected: "content" === route.section, onPress: callback1 };
-  const FloatingNavBarTabButton2 = tmp3(tmp2[13]).FloatingNavBarTabButton;
-  intl2 = tmp3(tmp2[15]).intl;
-  items3[1] = closure_6(FloatingNavBarTabButton2, obj6);
-  items4 = [closure_7(FloatingNavBarTabList, obj4), , ];
-  let tmp12Result = null;
-  const tmp10 = closure_7;
-  if (!isGuildProfile) {
-    const obj7 = { IconComponent: currentUser(tmp2[17]).EyeIcon, label: intl3.string(currentUser(tmp2[15]).t.w4582O), onPress: callback2 };
-    const FloatingNavBarButton = tmp3(tmp2[13]).FloatingNavBarButton;
-    intl3 = tmp3(tmp2[15]).intl;
-    tmp12Result = tmp12(FloatingNavBarButton, obj7);
+  let tmp11Result = null;
+  const tmp12 = analyticsLocations(context[12]);
+  if (tmp4) {
+    const obj4 = { children: items3 };
+    const FloatingNavBarTabList = tmp2(tmp[12]).FloatingNavBarTabList;
+    const obj5 = { IconComponent: tmp2(tmp[13]).PaintbrushThickIcon, label: intl.string(tmp2(tmp[14]).t.PMozzN), selected: "styles" === route.section, onPress: callback };
+    const FloatingNavBarTabButton = tmp2(tmp[12]).FloatingNavBarTabButton;
+    intl = tmp2(tmp[14]).intl;
+    items3 = [closure_6(FloatingNavBarTabButton, obj5), ];
+    const obj6 = { IconComponent: tmp2(tmp[15]).GridVerticalIcon, label: intl2.string(tmp2(tmp[14]).t.b0ZhjS), selected: "content" === route.section, onPress: callback1 };
+    const FloatingNavBarTabButton2 = tmp2(tmp[12]).FloatingNavBarTabButton;
+    intl2 = tmp2(tmp[14]).intl;
+    items3[1] = closure_6(FloatingNavBarTabButton2, obj6);
+    tmp11Result = tmp11(FloatingNavBarTabList, obj4);
   }
-  items4[1] = tmp12Result;
-  let tmp12Result2 = null;
-  if (tmp5) {
-    const obj8 = { IconComponent: NitroWheelGradientIcon, label: intl4.string(currentUser(tmp2[15]).t["5IJNK3"]), onPress: callback3 };
-    const FloatingNavBarButton2 = tmp3(tmp2[13]).FloatingNavBarButton;
-    intl4 = tmp3(tmp2[15]).intl;
-    tmp12Result2 = tmp12(FloatingNavBarButton2, obj8);
+  items4 = [tmp11Result, , ];
+  let tmp15 = null;
+  if (hasItem) {
+    const obj7 = { IconComponent: tmp2(tmp[16]).EyeIcon, label: intl3.string(tmp2(tmp[14]).t.w4582O), onPress: callback2 };
+    const FloatingNavBarButton = tmp2(tmp[12]).FloatingNavBarButton;
+    intl3 = tmp2(tmp[14]).intl;
+    tmp15 = closure_6(FloatingNavBarButton, obj7);
   }
-  items4[2] = tmp12Result2;
-  return tmp10(tmpResult2, obj3);
+  items4[1] = tmp15;
+  let tmp17 = null;
+  if (hasItem1) {
+    const obj8 = { IconComponent: NitroWheelGradientIcon, label: intl4.string(tmp2(tmp[14]).t["5IJNK3"]), onPress: callback3 };
+    const FloatingNavBarButton2 = tmp2(tmp[12]).FloatingNavBarButton;
+    intl4 = tmp2(tmp[14]).intl;
+    tmp17 = closure_6(FloatingNavBarButton2, obj8);
+  }
+  items4[2] = tmp17;
+  return closure_7(tmp12, obj3);
 };

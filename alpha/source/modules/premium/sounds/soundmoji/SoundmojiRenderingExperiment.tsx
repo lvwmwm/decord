@@ -1,10 +1,10 @@
-// Module ID: 6737
-// Function ID: 6738
+// Module ID: 6742
+// Function ID: 6743
 // Name: SoundmojiRenderingExperiment
 // Dependencies: [1453, 2]
 // Exports: getSoundmojiRenderingExperiment, useSoundmojiRenderingExperiment
 
-// Module 6737 (SoundmojiRenderingExperiment)
+// Module 6742 (SoundmojiRenderingExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

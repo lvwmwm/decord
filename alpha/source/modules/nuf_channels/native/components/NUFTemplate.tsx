@@ -1,18 +1,18 @@
-// Module ID: 9124
-// Function ID: 9125
+// Module ID: 9135
+// Function ID: 9136
 // Name: NUFTemplate
-// Dependencies: [19, 17, 21, 5238, 575, 5759, 5955, 5773, 2]
+// Dependencies: [19, 17, 21, 5242, 575, 5762, 5958, 5776, 2]
 // Exports: default
 
-// Module 9124 (NUFTemplate)
+// Module 9135 (NUFTemplate)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import components_Button_Button from "components/Button/Button" /* 5773 */;
-import FastImageDefault from "FastImage" /* 5955 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import components_Button_Button from "components/Button/Button" /* 5776 */;
+import FastImageDefault from "FastImage" /* 5958 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

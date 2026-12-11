@@ -1,13 +1,13 @@
-// Module ID: 12369
-// Function ID: 12370
+// Module ID: 12386
+// Function ID: 12387
 // Name: openConjureProject
-// Dependencies: [1071, 5094, 1099, 2]
+// Dependencies: [1071, 5098, 1099, 2]
 // Exports: openConjureProject
 
-// Module 12369 (openConjureProject)
+// Module 12386 (openConjureProject)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1099 */;
-import ChannelConstants from "ChannelConstants" /* 5094 */;
+import ChannelConstants from "ChannelConstants" /* 5098 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;

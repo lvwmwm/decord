@@ -1,9 +1,9 @@
-// Module ID: 5777
-// Function ID: 5778
+// Module ID: 5780
+// Function ID: 5781
 // Name: SUBTLE_SPRING
 // Dependencies: [2]
 
-// Module 5777 (SUBTLE_SPRING)
+// Module 5780 (SUBTLE_SPRING)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/tokens/motion/generated/generated-definitions.tsx");

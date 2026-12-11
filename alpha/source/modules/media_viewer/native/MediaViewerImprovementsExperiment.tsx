@@ -1,10 +1,10 @@
-// Module ID: 14778
-// Function ID: 14779
+// Module ID: 14795
+// Function ID: 14796
 // Name: MediaViewerImprovementsExperiment
 // Dependencies: [1453, 2]
 // Exports: useIsMediaViewerImprovementsEnabled
 
-// Module 14778 (MediaViewerImprovementsExperiment)
+// Module 14795 (MediaViewerImprovementsExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

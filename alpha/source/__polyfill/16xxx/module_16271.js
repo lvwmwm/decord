@@ -1,18 +1,17 @@
 // Module ID: 16271
 // Function ID: 16272
-// Dependencies: [16269]
+// Dependencies: [16246]
 
 // Module 16271
-import _mod16269 from "module_16269" /* 16269 */;
+import _mod16246 from "module_16246" /* 16246 */;
 
+let fn;
+if (_mod16246) {
+  fn = call.bind(call);
+} else {
+  fn = function() {
+    return call(...arguments);
+  };
+}
 
-export default (arg0, arg1) => {
-  let tmp3;
-  const tmp = _mod16269(arg0);
-  if (tmp < 0) {
-    tmp3 = max(tmp + arg1, 0);
-  } else {
-    tmp3 = min(tmp, arg1);
-  }
-  return tmp3;
-};
+export default fn;

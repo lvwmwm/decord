@@ -1,21 +1,21 @@
-// Module ID: 9648
-// Function ID: 9649
+// Module ID: 9659
+// Function ID: 9660
 // Name: admin_editor_test_component
-// Dependencies: [32, 1198, 9625, 9629, 9626, 9627, 9635, 9630, 2]
+// Dependencies: [32, 1198, 9636, 9640, 9637, 9638, 9646, 9641, 2]
 
-// Module 9648 (admin_editor_test_component)
+// Module 9659 (admin_editor_test_component)
 import _mod1198 from "module_1198" /* 1198 */;
-import localized_string from "localized_string" /* 9625 */;
-import help_article from "help_article" /* 9626 */;
-import cta_button from "cta_button" /* 9627 */;
-import theme_aware_asset from "theme_aware_asset" /* 9629 */;
-import tab_gradient_colors from "tab_gradient_colors" /* 9630 */;
-import gradient from "gradient" /* 9635 */;
+import localized_string from "localized_string" /* 9636 */;
+import help_article from "help_article" /* 9637 */;
+import cta_button from "cta_button" /* 9638 */;
+import theme_aware_asset from "theme_aware_asset" /* 9640 */;
+import tab_gradient_colors from "tab_gradient_colors" /* 9641 */;
+import gradient from "gradient" /* 9646 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let internalBinaryWrite, internalBinaryWrite2, internalBinaryWrite3, internalBinaryWrite4, internalBinaryWrite5, internalBinaryWrite6, internalBinaryWrite7, internalBinaryWrite8, internalBinaryWrite9;
+let internalBinaryWrite, internalBinaryWrite2, internalBinaryWrite3, internalBinaryWrite4, internalBinaryWrite5, internalBinaryWrite6, internalBinaryWrite7, internalBinaryWrite8;
 
 let tmp;
 let tmp2;
@@ -266,7 +266,7 @@ class AdminEditorTestComponent$Type extends MessageType {
     }
     if (deprecatedField.shownWhenField) {
       const TabGradientColors2 = tab_gradient_colors.TabGradientColors;
-      internalBinaryWrite9 = TabGradientColors2.internalBinaryWrite;
+      const internalBinaryWrite9 = TabGradientColors2.internalBinaryWrite;
       const shownWhenField = deprecatedField.shownWhenField;
       const tagResult15 = tag.tag(16, _mod1198.WireType.LengthDelimited);
       const internalBinaryWrite9Result = internalBinaryWrite9(shownWhenField, tagResult15.fork(), writeUnknownFields);

@@ -1,20 +1,20 @@
-// Module ID: 8767
-// Function ID: 8768
+// Module ID: 8778
+// Function ID: 8779
 // Name: WishlistButton
-// Dependencies: [5, 32, 19, 17, 502, 1389, 1073, 1082, 21, 1659, 5778, 5238, 575, 5298, 6983, 5245, 5252, 5950, 1113, 5785, 1712, 5770, 5776, 8768, 8770, 504, 8772, 8854, 8855, 8857, 2]
+// Dependencies: [5, 32, 19, 17, 502, 1389, 1073, 1082, 21, 1659, 5781, 5242, 575, 5302, 6988, 5249, 5256, 5953, 1113, 5788, 1712, 5773, 5779, 8779, 8781, 504, 8783, 8865, 8866, 8868, 2]
 // Exports: default
 
-// Module 8767 (WishlistButton)
+// Module 8778 (WishlistButton)
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import Constants from "Constants" /* 1082 */;
 import intl3 from "intl" /* 1113 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import native from "native" /* 5298 */;
-import ButtonConstants from "ButtonConstants" /* 5778 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5950 */;
-import useProductPurchaseState from "useProductPurchaseState" /* 8855 */;
-import CollectiblesWishlistUtils from "CollectiblesWishlistUtils" /* 8857 */;
+import native from "native" /* 5302 */;
+import ButtonConstants from "ButtonConstants" /* 5781 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
+import useProductPurchaseState from "useProductPurchaseState" /* 8866 */;
+import CollectiblesWishlistUtils from "CollectiblesWishlistUtils" /* 8868 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -22,7 +22,7 @@ import react_native from "react-native" /* 17 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 let constants2, set;

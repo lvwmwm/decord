@@ -1,18 +1,18 @@
-// Module ID: 13710
-// Function ID: 13711
+// Module ID: 13727
+// Function ID: 13728
 // Name: CreateGuildModal
-// Dependencies: [19, 17, 5168, 7346, 1071, 21, 13464, 10717, 1258, 6631, 13709, 1266, 6879, 13711, 13740, 13284, 1113, 13749, 9073, 13754, 13755, 13770, 9111, 7363, 2]
+// Dependencies: [19, 17, 5172, 7351, 1071, 21, 13481, 10726, 1258, 6634, 13726, 1266, 6884, 13728, 13757, 13301, 1113, 13766, 9084, 13771, 13772, 13787, 9122, 7368, 2]
 // Exports: default
 
-// Module 13710 (CreateGuildModal)
+// Module 13727 (CreateGuildModal)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import NavigatorHeader from "NavigatorHeader" /* 6879 */;
-import CreateGuildModalActionCreatorsDefault from "CreateGuildModalActionCreators" /* 13709 */;
+import NavigatorHeader from "NavigatorHeader" /* 6884 */;
+import CreateGuildModalActionCreatorsDefault from "CreateGuildModalActionCreators" /* 13726 */;
 import react from "react" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 5168 */;
-import CreateGuildConstants from "CreateGuildConstants" /* 7346 */;
+import GuildChannelStore from "GuildChannelStore" /* 5172 */;
+import CreateGuildConstants from "CreateGuildConstants" /* 7351 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

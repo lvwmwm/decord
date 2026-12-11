@@ -1,20 +1,20 @@
-// Module ID: 13672
-// Function ID: 13673
+// Module ID: 13689
+// Function ID: 13690
 // Name: HubProgressHeader
-// Dependencies: [19, 17, 10722, 13261, 21, 5238, 575, 13669, 1197, 1113, 8242, 5668, 13673, 2125, 13799, 2]
+// Dependencies: [19, 17, 10731, 13278, 21, 5242, 575, 13686, 1197, 1113, 8247, 5671, 13690, 2125, 13816, 2]
 // Exports: default
 
-// Module 13672 (HubProgressHeader)
+// Module 13689 (HubProgressHeader)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
-import directory_channels_GuildDirectoryConstants from "directory_channels/GuildDirectoryConstants" /* 13261 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import directory_channels_GuildDirectoryConstants from "directory_channels/GuildDirectoryConstants" /* 13278 */;
 import react from "react" /* 19 */;
-import HubProgressBarConstants from "HubProgressBarConstants" /* 10722 */;
-import createStyles from "createStyles" /* 5238 */;
+import HubProgressBarConstants from "HubProgressBarConstants" /* 10731 */;
+import createStyles from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -76,7 +76,7 @@ export default function HubProgressHeader(guild) {
           if (!tmp) {
             const obj2 = { guild, analyticsSource: "Directory Channel Header" };
             const obj = ActionSheetActionCreatorsDefault;
-            obj.openLazy(asyncRequire(13673, dependencyMap.paths), React3, obj2);
+            obj.openLazy(asyncRequire(13690, dependencyMap.paths), React3, obj2);
           }
         },
       iconSource: flag(nextHubProgressStep[14]),

@@ -1,27 +1,27 @@
-// Module ID: 14110
-// Function ID: 14111
+// Module ID: 14127
+// Function ID: 14128
 // Name: PremiumFeaturesTable
-// Dependencies: [32, 19, 17, 1071, 1391, 21, 5238, 575, 6100, 6047, 5245, 1188, 14111, 14112, 5759, 1113, 5786, 10115, 10123, 2180, 14113, 14114, 5955, 14115, 14116, 14117, 14118, 5758, 10235, 14119, 2]
+// Dependencies: [32, 19, 17, 1071, 1391, 21, 5242, 575, 6103, 6050, 5249, 1188, 14128, 14129, 5762, 1113, 5789, 10124, 10132, 2180, 14130, 14131, 5958, 14132, 14133, 14134, 14135, 5761, 10244, 14136, 2]
 // Exports: default
 
-// Module 14110 (PremiumFeaturesTable)
+// Module 14127 (PremiumFeaturesTable)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl33 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import shared from "shared" /* 5245 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import LinearGradientDefault from "LinearGradient" /* 5786 */;
-import useThemeDefault from "useTheme" /* 6047 */;
-import LegacyTokens from "LegacyTokens" /* 6100 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14111 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14112 */;
+import shared from "shared" /* 5249 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import LinearGradientDefault from "LinearGradient" /* 5789 */;
+import useThemeDefault from "useTheme" /* 6050 */;
+import LegacyTokens from "LegacyTokens" /* 6103 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14128 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14129 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 let c10;

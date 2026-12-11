@@ -1,20 +1,20 @@
-// Module ID: 8485
-// Function ID: 8486
+// Module ID: 8490
+// Function ID: 8491
 // Name: ChangeChannelIconSystemMessage
-// Dependencies: [5087, 8454, 8461, 8463, 8465, 1113, 8468, 2]
+// Dependencies: [5091, 8459, 8466, 8468, 8470, 1113, 8473, 2]
 // Exports: createChangeChannelIconSystemMessage
 
-// Module 8485 (ChangeChannelIconSystemMessage)
+// Module 8490 (ChangeChannelIconSystemMessage)
 import intl3 from "intl" /* 1113 */;
-import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8454 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8461 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8463 */;
-import MessageAccessibilityActions from "MessageAccessibilityActions" /* 8468 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
+import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8459 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8466 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8468 */;
+import MessageAccessibilityActions from "MessageAccessibilityActions" /* 8473 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;
-const createCommonMessageDefault = tmp2(8465);
+const createCommonMessageDefault = tmp2(8470);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/ChangeChannelIconSystemMessage.tsx");
 
 export function createChangeChannelIconSystemMessage(message) {

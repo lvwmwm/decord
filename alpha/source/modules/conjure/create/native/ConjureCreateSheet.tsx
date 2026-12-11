@@ -1,22 +1,22 @@
-// Module ID: 19428
-// Function ID: 19429
+// Module ID: 19458
+// Function ID: 19459
 // Name: ConjureCreateSheet
-// Dependencies: [5, 32, 19, 17, 7853, 21, 5238, 575, 15174, 19419, 10822, 19418, 5668, 7815, 19156, 7808, 5949, 19155, 1113, 4379, 19108, 19429, 19430, 7703, 7646, 7449, 6942, 6851, 5759, 19109, 19436, 5773, 2]
+// Dependencies: [5, 32, 19, 17, 7858, 21, 5242, 575, 15189, 19449, 10831, 19448, 5671, 7820, 19182, 7813, 5952, 19181, 1113, 4381, 19135, 19459, 19460, 7708, 7651, 7454, 6947, 6856, 5762, 19136, 19466, 5776, 2]
 // Exports: default
 
-// Module 19428 (ConjureCreateSheet)
+// Module 19458 (ConjureCreateSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5668 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7853 */;
-import ConjureEffortPicker from "ConjureEffortPicker" /* 19108 */;
-import ConjureLandingModelChoices from "ConjureLandingModelChoices" /* 19419 */;
-import ConjureTemplateWizardSheet from "ConjureTemplateWizardSheet" /* 19430 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7858 */;
+import ConjureEffortPicker from "ConjureEffortPicker" /* 19135 */;
+import ConjureLandingModelChoices from "ConjureLandingModelChoices" /* 19449 */;
+import ConjureTemplateWizardSheet from "ConjureTemplateWizardSheet" /* 19460 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const ActionSheetActionCreatorsDefault = ActionSheetActionCreators;
@@ -141,7 +141,7 @@ export default function ConjureCreateSheet(guildId) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -195,7 +195,7 @@ export default function ConjureCreateSheet(guildId) {
             c5 = 0;
             v2(false);
             v3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp38) {
           modelSettings = tmp38;
@@ -228,7 +228,7 @@ export default function ConjureCreateSheet(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -264,7 +264,7 @@ export default function ConjureCreateSheet(guildId) {
           return obj;
         }
         c2 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp9) {
         c2 = 3;
         throw tmp9;
@@ -292,7 +292,7 @@ export default function ConjureCreateSheet(guildId) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -388,7 +388,7 @@ export default function ConjureCreateSheet(guildId) {
             modelSettings = 0;
             v3(false);
             v3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp69) {
           closure_3 = tmp69;
@@ -423,7 +423,7 @@ export default function ConjureCreateSheet(guildId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -496,7 +496,7 @@ export default function ConjureCreateSheet(guildId) {
           return obj;
         }
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp30) {
         if (0 === c2) {
           c4 = 3;

@@ -1,11 +1,11 @@
-// Module ID: 20268
-// Function ID: 20269
+// Module ID: 20299
+// Function ID: 20300
 // Name: ConjureBackgroundFramesManager
-// Dependencies: [5, 7614, 5434, 16437, 2125, 2]
+// Dependencies: [5, 7619, 5438, 16455, 2125, 2]
 
-// Module 20268 (ConjureBackgroundFramesManager)
+// Module 20299 (ConjureBackgroundFramesManager)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4;
@@ -29,7 +29,7 @@ let actions = function _handleFrameLaunchStart() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -52,7 +52,7 @@ let actions = function _handleFrameLaunchStart() {
             ({ applicationId: c0, frameId: c1, surface: c2 } = closure_0);
             c3 = 1;
             c4 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else {
           if (1 === c3) {
@@ -80,7 +80,7 @@ let actions = function _handleFrameLaunchStart() {
             const result = value.closeBackgroundedConjureAppFrames(c0, c1);
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp15) {
         c4 = 3;

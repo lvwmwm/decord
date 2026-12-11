@@ -1,14 +1,14 @@
-// Module ID: 13836
-// Function ID: 13837
+// Module ID: 13853
+// Function ID: 13854
 // Name: VoiceChannelAppActionCreators
-// Dependencies: [5432, 572, 12270, 7840, 2]
+// Dependencies: [5436, 572, 12287, 7845, 2]
 // Exports: closeVoiceChannelApp, toggleVoiceChannelAppSurface
 
-// Module 13836 (VoiceChannelAppActionCreators)
+// Module 13853 (VoiceChannelAppActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import leaveFrame from "leaveFrame" /* 7840 */;
-import voiceChannelAppSession from "voiceChannelAppSession" /* 12270 */;
-import FramesStore from "FramesStore" /* 5432 */;
+import leaveFrame from "leaveFrame" /* 7845 */;
+import voiceChannelAppSession from "voiceChannelAppSession" /* 12287 */;
+import FramesStore from "FramesStore" /* 5436 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/voice_channel_apps/VoiceChannelAppActionCreators.tsx");

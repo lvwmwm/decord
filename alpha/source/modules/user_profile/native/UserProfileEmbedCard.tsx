@@ -1,29 +1,29 @@
-// Module ID: 11867
-// Function ID: 11868
+// Module ID: 11880
+// Function ID: 11881
 // Name: UserProfileEmbedCard
-// Dependencies: [5239, 8621, 5105, 5150, 5180, 6094, 1389, 7842, 1089, 575, 5062, 8779, 11868, 11869, 11870, 8437, 11871, 11872, 8464, 5293, 8793, 5854, 8663, 2]
+// Dependencies: [5243, 8632, 5109, 5154, 5184, 6097, 1389, 7847, 1089, 575, 5066, 8790, 11881, 11882, 11883, 8442, 11884, 11885, 8469, 5297, 8804, 5857, 8674, 2]
 // Exports: userProfileEmbedCardKey
 
-// Module 11867 (UserProfileEmbedCard)
+// Module 11880 (UserProfileEmbedCard)
 import nativeDefault from "native" /* 575 */;
-import UserUtilsDefault from "UserUtils" /* 5293 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5854 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8437 */;
-import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8464 */;
-import NativeChatCapabilities from "NativeChatCapabilities" /* 8663 */;
-import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8779 */;
-import useDisplayProfile from "useDisplayProfile" /* 8793 */;
-import useIsUserProfileObfuscated from "useIsUserProfileObfuscated" /* 11868 */;
-import useShouldShowMutualInfo from "useShouldShowMutualInfo" /* 11869 */;
-import useUserProfileMutuals from "useUserProfileMutuals" /* 11870 */;
-import AccessibilityStore from "AccessibilityStore" /* 5239 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8621 */;
-import GuildRecord from "GuildRecord" /* 5105 */;
-import GuildMemberStore from "GuildMemberStore" /* 5150 */;
-import RelationshipStore from "RelationshipStore" /* 5180 */;
-import SortedGuildStore from "SortedGuildStore" /* 6094 */;
+import UserUtilsDefault from "UserUtils" /* 5297 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8442 */;
+import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8469 */;
+import NativeChatCapabilities from "NativeChatCapabilities" /* 8674 */;
+import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8790 */;
+import useDisplayProfile from "useDisplayProfile" /* 8804 */;
+import useIsUserProfileObfuscated from "useIsUserProfileObfuscated" /* 11881 */;
+import useShouldShowMutualInfo from "useShouldShowMutualInfo" /* 11882 */;
+import useUserProfileMutuals from "useUserProfileMutuals" /* 11883 */;
+import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8632 */;
+import GuildRecord from "GuildRecord" /* 5109 */;
+import GuildMemberStore from "GuildMemberStore" /* 5154 */;
+import RelationshipStore from "RelationshipStore" /* 5184 */;
+import SortedGuildStore from "SortedGuildStore" /* 6097 */;
 import UserStore from "UserStore" /* 1389 */;
-import UserProfileStore from "UserProfileStore" /* 7842 */;
+import UserProfileStore from "UserProfileStore" /* 7847 */;
 import ColorUtils_mod from "utils/ColorUtils" /* 1089 */;
 import size from "module_2" /* 2 */;
 
@@ -73,7 +73,7 @@ function readUserProfileEmbedCard(code, guild_id, id) {
         }
         tmp7 = str;
       } else {
-        const IgnoreProfileSpeedbumpDisabled = tmp32(5062).IgnoreProfileSpeedbumpDisabled;
+        const IgnoreProfileSpeedbumpDisabled = tmp32(5066).IgnoreProfileSpeedbumpDisabled;
         tmp7 = null;
       }
     } else {
@@ -192,7 +192,7 @@ function readUserProfileEmbedCard(code, guild_id, id) {
                       }
                       let tmp27 = null;
                       if (items.length > 0) {
-                        tmp27 = tmp2(11871)(items.length);
+                        tmp27 = tmp2(11884)(items.length);
                       }
                       const obj6 = {
                         mutualFriendsLabel: tmp27,
@@ -209,7 +209,7 @@ function readUserProfileEmbedCard(code, guild_id, id) {
                       substr1 = sortMutualFriendsResult.slice(0, 3);
                       tmp29 = null;
                       if (mutualGuilds.length > 0) {
-                        tmp29 = tmp2(11872)(mutualGuilds.length);
+                        tmp29 = tmp2(11885)(mutualGuilds.length);
                       }
                       tmp21 = obj6;
                     } else {

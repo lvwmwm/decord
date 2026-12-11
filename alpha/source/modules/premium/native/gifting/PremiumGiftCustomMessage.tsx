@@ -1,18 +1,18 @@
-// Module ID: 10592
-// Function ID: 10593
+// Module ID: 10601
+// Function ID: 10602
 // Name: PremiumGiftCustomMessage
-// Dependencies: [19, 17, 1391, 21, 5238, 575, 1113, 7449, 10464, 2]
+// Dependencies: [19, 17, 1391, 21, 5242, 575, 1113, 7454, 10473, 2]
 
-// Module 10592 (PremiumGiftCustomMessage)
+// Module 10601 (PremiumGiftCustomMessage)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import TextArea2 from "TextArea" /* 7449 */;
-import NativeGiftContext from "NativeGiftContext" /* 10464 */;
+import TextArea2 from "TextArea" /* 7454 */;
+import NativeGiftContext from "NativeGiftContext" /* 10473 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

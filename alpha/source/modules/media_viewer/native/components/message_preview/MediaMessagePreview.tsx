@@ -1,32 +1,32 @@
-// Module ID: 14754
-// Function ID: 14755
+// Module ID: 14771
+// Function ID: 14772
 // Name: MediaMessagePreview
-// Dependencies: [32, 19, 17, 8273, 8299, 5087, 6165, 8997, 1071, 21, 8405, 8681, 5238, 8931, 10042, 1659, 1712, 575, 14755, 504, 11569, 1113, 11, 14756, 11918, 11506, 8446, 12056, 7018, 12192, 11986, 5799, 2]
+// Dependencies: [32, 19, 17, 8278, 8304, 5091, 6168, 9008, 1071, 21, 8410, 8692, 5242, 8942, 10053, 1659, 1712, 575, 14772, 504, 11581, 1113, 11, 14773, 11931, 11518, 8451, 12069, 7023, 12209, 11999, 5802, 2]
 // Exports: default
 
-// Module 14754 (MediaMessagePreview)
+// Module 14771 (MediaMessagePreview)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7018 */;
-import RowGeneratorDefault from "RowGenerator" /* 8405 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8681 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11506 */;
-import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 11918 */;
-import handleMessagesTapLink from "handleMessagesTapLink" /* 11986 */;
-import showMediaMessagePreviewActionSheetDefault from "showMediaMessagePreviewActionSheet" /* 14756 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7023 */;
+import RowGeneratorDefault from "RowGenerator" /* 8410 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8692 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11518 */;
+import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 11931 */;
+import handleMessagesTapLink from "handleMessagesTapLink" /* 11999 */;
+import showMediaMessagePreviewActionSheetDefault from "showMediaMessagePreviewActionSheet" /* 14773 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8273 */;
-import SearchMessageStore from "SearchMessageStore" /* 8299 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import MessageStore from "MessageStore" /* 6165 */;
-import MessagePreviewStore from "MessagePreviewStore" /* 8997 */;
+import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8278 */;
+import SearchMessageStore from "SearchMessageStore" /* 8304 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import MessageStore from "MessageStore" /* 6168 */;
+import MessagePreviewStore from "MessagePreviewStore" /* 9008 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let flag, rowGenerator;
@@ -314,7 +314,7 @@ export default function MediaMessagePreview(channelId) {
           const merged = Object.assign(reaction);
           tmp7 = obj;
         }
-        const result = handleAddOrRemoveReaction(tmp6, channel, tmp7, isBurst, tmp3(8446).ReactionLocations.MOBILE_MEDIA_VIEWER);
+        const result = handleAddOrRemoveReaction(tmp6, channel, tmp7, isBurst, tmp3(8451).ReactionLocations.MOBILE_MEDIA_VIEWER);
       }
     }
   }, items7);

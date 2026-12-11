@@ -1,17 +1,17 @@
-// Module ID: 8576
-// Function ID: 8577
+// Module ID: 8587
+// Function ID: 8588
 // Name: renderMessageMarkup
-// Dependencies: [8577, 6718, 2]
+// Dependencies: [8588, 6723, 2]
 // Exports: default, getInitialParserStateFromMessage, renderAutomodMessageMarkup, renderAutomodMessageMarkupToAST, renderMessageContentMarkup, renderMessageMarkupToAST, renderMessageMarkupToASTWithParser, renderMessageMarkupWithParser
 
-// Module 8576 (renderMessageMarkup)
-import MarkupUtilsDefault from "MarkupUtils" /* 6718 */;
-import MarkupPostProcessors from "MarkupPostProcessors" /* 8577 */;
+// Module 8587 (renderMessageMarkup)
+import MarkupUtilsDefault from "MarkupUtils" /* 6723 */;
+import MarkupPostProcessors from "MarkupPostProcessors" /* 8588 */;
 import size from "module_2" /* 2 */;
 
 let hasSpoilerEmbeds;
 
-const f95376 = (arg0) => {
+const f95516 = (arg0) => {
   let tmp = arg0;
   if (!Array.isArray(arg0)) {
     const items = [arg0];
@@ -116,7 +116,7 @@ export function renderMessageMarkupWithParser(NativeSearchResultLinkPreviewParse
   }
   return render(NativeSearchResultLinkPreviewParser, arg1, obj);
 }
-export function renderMessageMarkupToAST(message, arg1) {
+export function renderMessageMarkupToAST(arg0, arg1) {
   let obj = arg1;
   if (arg1 === undefined) {
     obj = {};
@@ -126,16 +126,16 @@ export function renderMessageMarkupToAST(message, arg1) {
   const obj2 = { toAST: true };
   const tmp3 = formatInline ? tmp2.parseInlineReplyToAST : tmp2.parseToAST;
   const merged = Object.assign(obj);
-  return render(tmp3, message, obj2);
+  return render(tmp3, arg0, obj2);
 }
-export function renderMessageMarkupToASTWithParser(arg0, message, arg2) {
+export function renderMessageMarkupToASTWithParser(arg0, arg1, arg2) {
   let obj = arg2;
   if (arg2 === undefined) {
     obj = {};
   }
   const obj2 = { toAST: true };
   const merged = Object.assign(obj);
-  return render(arg0, message, obj2);
+  return render(arg0, arg1, obj2);
 }
 export function renderMessageContentMarkup(notifCenterV2MessagePreviewParser, guildId, arg2) {
   let obj = arg2;
@@ -157,9 +157,9 @@ export function renderMessageContentMarkup(notifCenterV2MessagePreviewParser, gu
 }
 export function renderAutomodMessageMarkup(arg0, highlightWord, channelId) {
   const obj = { allowLinks: false, allowDevLinks: false, allowEmojiLinks: false, allowGameMentions: false, mentionChannels: [], soundboardSounds: [], formatInline: false, noStyleAndInteraction: false, allowHeading: false, allowList: false, disableAutoBlockNewlines: true, highlightWord, disableAnimatedEmoji: false, channelId, muted: false };
-  return MarkupUtilsDefault.parseAutoModerationSystemMessage(arg0, true, obj, f95376);
+  return MarkupUtilsDefault.parseAutoModerationSystemMessage(arg0, true, obj, f95516);
 }
 export function renderAutomodMessageMarkupToAST(arg0, highlightWord, channelId) {
   const obj = { allowLinks: false, allowDevLinks: false, allowEmojiLinks: false, allowGameMentions: false, mentionChannels: [], soundboardSounds: [], formatInline: false, noStyleAndInteraction: false, allowHeading: false, allowList: false, disableAutoBlockNewlines: true, highlightWord, disableAnimatedEmoji: false, channelId, muted: false };
-  return MarkupUtilsDefault.parseAutoModerationSystemMessageToAST(arg0, true, obj, f95376);
+  return MarkupUtilsDefault.parseAutoModerationSystemMessageToAST(arg0, true, obj, f95516);
 }

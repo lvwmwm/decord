@@ -1,16 +1,16 @@
-// Module ID: 19068
-// Function ID: 19069
+// Module ID: 19095
+// Function ID: 19096
 // Name: conjureSettingsRequest
-// Dependencies: [15166, 2]
+// Dependencies: [15181, 2]
 // Exports: conjureSettingsRequestEntry, conjureSettingsRequestKeys, conjureSettingsRequestMissingKeys, conjureSettingsRequestNamedKeys, conjureSettingsRequestNeeded, conjureSettingsRequestPresentation, conjureSettingsRequestSections
 
-// Module 19068 (conjureSettingsRequest)
-import conjureSettingValues from "conjureSettingValues" /* 15166 */;
+// Module 19095 (conjureSettingsRequest)
+import conjureSettingValues from "conjureSettingValues" /* 15181 */;
 import size from "module_2" /* 2 */;
 
 let set;
 
-const f118166 = (item) => {
+const f118340 = (item) => {
   let obj2;
   closure_0 = item;
   const schema = closure_0.schema;
@@ -233,7 +233,7 @@ export function conjureSettingsRequestMissingKeys(items, arg1) {
     const _Set1 = new _Set(keys);
     const items1 = [];
     HermesBuiltin.arraySpread(items1, _Set1, 0);
-    items = items1.filter(f118166);
+    items = items1.filter(f118340);
   }
   return items;
 }
@@ -307,7 +307,7 @@ export function conjureSettingsRequestNeeded(request2, settings, saved) {
           const _Set1 = new _Set(keys1);
           const items2 = [];
           HermesBuiltin.arraySpread(items2, _Set1, 0);
-          items1 = items2.filter(f118166);
+          items1 = items2.filter(f118340);
         }
         num3 = 0;
         if (0 !== items1.length) {

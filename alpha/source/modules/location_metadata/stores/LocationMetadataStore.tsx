@@ -1,12 +1,12 @@
-// Module ID: 9901
-// Function ID: 9902
+// Module ID: 9912
+// Function ID: 9913
 // Name: LocationMetadataStore
-// Dependencies: [5887, 504, 572, 2]
+// Dependencies: [5890, 504, 572, 2]
 
-// Module 9901 (LocationMetadataStore)
+// Module 9912 (LocationMetadataStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import CountryCodeUtils from "CountryCodeUtils" /* 5887 */;
+import CountryCodeUtils from "CountryCodeUtils" /* 5890 */;
 import size from "module_2" /* 2 */;
 
 let _window;

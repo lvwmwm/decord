@@ -1,16 +1,16 @@
-// Module ID: 18538
-// Function ID: 18539
+// Module ID: 18559
+// Function ID: 18560
 // Name: InterestGuildActions
-// Dependencies: [5, 5271, 5089, 1071, 5273, 6631, 6635, 5949, 1113, 2687, 2]
+// Dependencies: [5, 5275, 5093, 1071, 5277, 6634, 6638, 5952, 1113, 2689, 2]
 // Exports: getInterestGuildJoinsInFlight, joinInterestGuild
 
-// Module 18538 (InterestGuildActions)
+// Module 18559 (InterestGuildActions)
 import Constants from "Constants" /* 1071 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5273 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6631 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5277 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6634 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5271 */;
-import GuildMembershipStore from "GuildMembershipStore" /* 5089 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5275 */;
+import GuildMembershipStore from "GuildMembershipStore" /* 5093 */;
 import size from "module_2" /* 2 */;
 
 let c7, c8, closure_5, request;
@@ -33,7 +33,7 @@ let obj = function _joinInterestGuild() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c6;
@@ -184,7 +184,7 @@ let obj = function _joinInterestGuild() {
           }
         }
         c8 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp110) {
         closure_5 = tmp110;
         if (0 === c6) {

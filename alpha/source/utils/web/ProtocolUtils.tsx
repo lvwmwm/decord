@@ -1,13 +1,13 @@
-// Module ID: 15121
-// Function ID: 15122
+// Module ID: 15136
+// Function ID: 15137
 // Name: ProtocolUtils
-// Dependencies: [5553, 2]
+// Dependencies: [5557, 2]
 
-// Module 15121 (ProtocolUtils)
-import _modDef5553 from "module_5553" /* 5553 */;
+// Module 15136 (ProtocolUtils)
+import _modDef5557 from "module_5557" /* 5557 */;
 import size from "module_2" /* 2 */;
 
-const os = _modDef5553.os;
+const os = _modDef5557.os;
 let family;
 if (os != null) {
   family = os.family;
@@ -19,7 +19,7 @@ function launchMobile(href, arg1) {
 }
 let tmp3 = launchMobile;
 if ("Android" !== family) {
-  const os2 = _modDef5553.os;
+  const os2 = _modDef5557.os;
   let family1;
   if (os2 != null) {
     family1 = os2.family;
@@ -71,7 +71,7 @@ if ("Android" !== family) {
         return process.nextTick(() => closure_0(true));
       }
     }
-    if ("Gecko" !== _modDef5553.layout) {
+    if ("Gecko" !== _modDef5557.layout) {
       function launchChrome(href, arg1) {
         let closure_0 = arg1;
         function handleBlur() {
@@ -86,8 +86,8 @@ if ("Android" !== family) {
         }, 1000);
       }
       let launchSteam = launchChrome;
-      if (null != _modDef5553.ua) {
-        const ua = _modDef5553.ua;
+      if (null != _modDef5557.ua) {
+        const ua = _modDef5557.ua;
         launchSteam = launchChrome;
         if (-1 !== ua.indexOf("Valve Steam GameOverlay")) {
           launchSteam = function launchSteam(arg0, fn) {

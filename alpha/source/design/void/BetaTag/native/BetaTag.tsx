@@ -1,20 +1,20 @@
-// Module ID: 10080
-// Function ID: 10081
+// Module ID: 10091
+// Function ID: 10092
 // Name: BetaTag
-// Dependencies: [19, 17, 6040, 21, 5238, 575, 5786, 1091, 5759, 1113, 2]
+// Dependencies: [19, 17, 6043, 21, 5242, 575, 5789, 1091, 5762, 1113, 2]
 // Exports: default
 
-// Module 10080 (BetaTag)
+// Module 10091 (BetaTag)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import intl3 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import LinearGradientDefault from "LinearGradient" /* 5786 */;
-import ColorConstants from "ColorConstants" /* 6040 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import LinearGradientDefault from "LinearGradient" /* 5789 */;
+import ColorConstants from "ColorConstants" /* 6043 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj2;

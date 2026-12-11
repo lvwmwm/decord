@@ -1,17 +1,17 @@
-// Module ID: 11781
-// Function ID: 11782
+// Module ID: 11793
+// Function ID: 11794
 // Name: useAttachPinotMemberCoachmark
-// Dependencies: [19, 1071, 5084, 21, 11782, 575, 11774, 11784, 1113, 3665, 5759, 8263, 5947, 2195, 11525, 2]
+// Dependencies: [19, 1071, 5088, 21, 11794, 575, 11786, 11796, 1113, 3667, 5762, 8268, 5950, 2195, 11537, 2]
 // Exports: useAttachPinotMemberCoachmark
 
-// Module 11781 (useAttachPinotMemberCoachmark)
+// Module 11793 (useAttachPinotMemberCoachmark)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
-import _modDef3665 from "module_3665" /* 3665 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5084 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import ExperimentalWebIcon2 from "ExperimentalWebIcon" /* 11782 */;
-import PinotAnalytics from "PinotAnalytics" /* 11784 */;
+import _modDef3667 from "module_3667" /* 3667 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5088 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import ExperimentalWebIcon2 from "ExperimentalWebIcon" /* 11794 */;
+import PinotAnalytics from "PinotAnalytics" /* 11796 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
@@ -65,7 +65,7 @@ export function useAttachPinotMemberCoachmark(ref1, channel, bottom) {
     let items;
     let obj2;
     let obj = {
-      title: intl.string(_modDef3665.MrT2mn),
+      title: intl.string(_modDef3667.MrT2mn),
       description: React4(metroImportAll, obj2),
       renderImgComponent: renderWebIcon,
       visible,
@@ -92,7 +92,7 @@ export function useAttachPinotMemberCoachmark(ref1, channel, bottom) {
     intl = intl5.intl;
     obj2 = { children: items };
     const intl2 = intl5.intl;
-    items = [intl2.string(_modDef3665.x9NGts), "\n", ];
+    items = [intl2.string(_modDef3667.x9NGts), "\n", ];
     let obj3 = {
       variant: "body-sm/medium",
       color: "text-link",
@@ -105,7 +105,7 @@ export function useAttachPinotMemberCoachmark(ref1, channel, bottom) {
         const obj4 = { screen: constants2.DATA_AND_PRIVACY };
         obj3.openUserSettings(obj4);
       },
-      children: intl3.string(_modDef3665.eJZ8MS)
+      children: intl3.string(_modDef3667.eJZ8MS)
     };
     const Text = Text_Text.Text;
     intl3 = intl5.intl;

@@ -1,17 +1,17 @@
-// Module ID: 13354
-// Function ID: 13355
+// Module ID: 13371
+// Function ID: 13372
 // Name: ChannelAutocompleteEmojiUpsell
-// Dependencies: [19, 17, 1392, 21, 5238, 575, 5955, 1416, 5759, 1113, 2]
+// Dependencies: [19, 17, 1392, 21, 5242, 575, 5958, 1416, 5762, 1113, 2]
 // Exports: default
 
-// Module 13354 (ChannelAutocompleteEmojiUpsell)
+// Module 13371 (ChannelAutocompleteEmojiUpsell)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
-import FastImageDefault from "FastImage" /* 5955 */;
+import FastImageDefault from "FastImage" /* 5958 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

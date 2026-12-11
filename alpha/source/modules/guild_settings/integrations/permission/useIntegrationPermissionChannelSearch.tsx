@@ -1,19 +1,19 @@
-// Module ID: 20656
-// Function ID: 20657
+// Module ID: 20687
+// Function ID: 20688
 // Name: useIntegrationPermissionChannelSearch
-// Dependencies: [32, 19, 5168, 5170, 5180, 1389, 1071, 5855, 8303, 1113, 20657, 2]
+// Dependencies: [32, 19, 5172, 5174, 5184, 1389, 1071, 5858, 8308, 1113, 20688, 2]
 // Exports: useIntegrationPermissionChannelSearch
 
-// Module 20656 (useIntegrationPermissionChannelSearch)
+// Module 20687 (useIntegrationPermissionChannelSearch)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8303 */;
-import fuzzysearch from "fuzzysearch" /* 20657 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8308 */;
+import fuzzysearch from "fuzzysearch" /* 20688 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildChannelStore_mod from "GuildChannelStore" /* 5168 */;
-import PermissionStore from "PermissionStore" /* 5170 */;
-import RelationshipStore from "RelationshipStore" /* 5180 */;
+import GuildChannelStore_mod from "GuildChannelStore" /* 5172 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
+import RelationshipStore from "RelationshipStore" /* 5184 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

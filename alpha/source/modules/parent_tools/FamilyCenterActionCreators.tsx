@@ -1,21 +1,21 @@
-// Module ID: 8338
-// Function ID: 8339
+// Module ID: 8343
+// Function ID: 8344
 // Name: FamilyCenterActionCreators
-// Dependencies: [5, 8339, 8337, 1071, 8000, 8340, 8005, 1287, 572, 1258, 5068, 1197, 1235, 2]
+// Dependencies: [5, 8344, 8342, 1071, 8005, 8345, 8010, 1287, 572, 1258, 5072, 1197, 1235, 2]
 // Exports: getLinkCodeForCurrentUser, removeLinkForUserId, shareIarWithParents, updateLinkForUserId
 
-// Module 8338 (FamilyCenterActionCreators)
+// Module 8343 (FamilyCenterActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import Constants2 from "Constants" /* 8000 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8005 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8337 */;
+import Constants2 from "Constants" /* 8005 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8010 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8342 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
-import FamilyCenterControlledSettingsStore from "FamilyCenterControlledSettingsStore" /* 8339 */;
+import FamilyCenterControlledSettingsStore from "FamilyCenterControlledSettingsStore" /* 8344 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, c0, c12, c13, c15, c16, closure_10, set;
+let _require, c0, c13, c14, c16, c17, set;
 
 let metroImportDefault;
 let metroRequire;
@@ -36,7 +36,7 @@ let obj = function _maybeFetchCollectiblesForInvoices() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -86,7 +86,7 @@ let obj = function _maybeFetchCollectiblesForInvoices() {
           return obj;
         } else {
           c1 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp4) {
         c1 = 3;
@@ -113,7 +113,7 @@ obj = function _maybeFetchCollectiblesForGifts() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -158,7 +158,7 @@ obj = function _maybeFetchCollectiblesForGifts() {
           return obj;
         } else {
           c1 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp4) {
         c1 = 3;
@@ -188,7 +188,7 @@ obj = function _requestTeenSettingsAndConsents() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -248,7 +248,7 @@ obj = function _requestTeenSettingsAndConsents() {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp28) {
           if (0 === c3) {
@@ -281,7 +281,7 @@ obj = function _updateLinkForUserId() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -322,7 +322,7 @@ obj = function _updateLinkForUserId() {
             return obj;
           } else {
             c2 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp4) {
           c2 = 3;
@@ -352,7 +352,7 @@ obj = function _removeLinkForUserId() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -394,7 +394,7 @@ obj = function _removeLinkForUserId() {
             return obj;
           } else {
             c1 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp4) {
           c1 = 3;
@@ -419,7 +419,7 @@ obj = function _getLinkCodeForCurrentUser() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -462,7 +462,7 @@ obj = function _getLinkCodeForCurrentUser() {
           return obj;
         } else {
           c0 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp4) {
         c0 = 3;
@@ -485,7 +485,7 @@ obj = function _shareIarWithParents() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -515,7 +515,7 @@ obj = function _shareIarWithParents() {
           return obj;
         } else {
           c0 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp7) {
         c0 = 3;
@@ -550,12 +550,13 @@ obj = {
       let obj15;
       let range_start_id;
       let spendingLimit;
+      let subscriptionPurchasesAllowed;
       let topGuildActivities;
       let topUserActivities;
       let totalSpendAmount;
       let totalSpendCurrency;
-      if (c16 === 2) {
-        c16 = 3;
+      if (c17 === 2) {
+        c17 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
       } else if (tmp3 === 3) {
         if (arg0 === 1) {
@@ -564,10 +565,10 @@ obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
-        let c14;
+        let c15;
         try {
           let totals;
           let body;
@@ -576,18 +577,18 @@ obj = {
           let users;
           let age_group;
           let obj9;
-          c16 = 2;
-          if (0 === c15) {
+          c17 = 2;
+          if (0 === c16) {
             if (arg0 === 1) {
-              c16 = 3;
+              c17 = 3;
               throw value;
             } else if (arg0 === 2) {
-              c16 = 3;
+              c17 = 3;
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              let closure_13 = tmp;
-              let closure_12 = tmp4;
+              let closure_14 = tmp;
+              let closure_13 = tmp4;
               totals = undefined;
               body = undefined;
               teen_audit_log = undefined;
@@ -595,40 +596,40 @@ obj = {
               users = undefined;
               age_group = undefined;
               obj9 = undefined;
-              const tmp106 = flag;
-              if (tmp106) {
+              const tmp109 = flag;
+              if (tmp109) {
                 const obj13 = actions(users[8]);
                 obj13.dispatch({ type: "FAMILY_CENTER_FETCH_START" });
               }
-              c14 = 1;
+              c15 = 1;
               const HTTP = totals(users[7]).HTTP;
               const obj5 = { url: totalSpendCurrency.FAMILY_CENTER_TEEN_ACTIVITY_ME, rejectWithError: obj15.rejectWithMigratedError() };
               const get = HTTP.get;
               obj15 = totals(users[7]);
-              c15 = 2;
-              c16 = 1;
+              c16 = 2;
+              c17 = 1;
               const obj7 = { value: get(obj5), done: false };
               return obj7;
             }
-          } else if (1 === c15) {
-            c14 = 0;
+          } else if (1 === c16) {
+            c15 = 0;
             const obj12 = actions(users[8]);
             obj12.dispatch({ type: "FAMILY_CENTER_INITIAL_LOAD_FAILURE" });
-            c16 = 3;
+            c17 = 3;
             return { value: null, done: true };
           } else {
-            if (2 === c15) {
+            if (2 === c16) {
               if (arg0 === 1) {
-                c16 = 3;
+                c17 = 3;
                 throw value;
               } else if (arg0 === 2) {
-                c14 = 0;
-                c16 = 3;
+                c15 = 0;
+                c17 = 3;
                 const obj8 = { value, done: true };
                 return obj8;
               } else {
                 totals = value;
-                c14 = 0;
+                c15 = 0;
                 body = totals.body;
                 teen_audit_log = body.teen_audit_log;
                 linked_users = body.linked_users;
@@ -638,7 +639,7 @@ obj = {
                 if (teen_audit_log != null) {
                   teen_user_id = teen_audit_log.teen_user_id;
                 }
-                obj9 = { teenId: teen_user_id, rangeStartId: range_start_id, totals, actions, users, guilds, topUserActivities, topGuildActivities, totalSpendAmount, totalSpendCurrency, spendingLimit, monthlyPurchases, invoices, gifts };
+                obj9 = { teenId: teen_user_id, rangeStartId: range_start_id, totals, actions, users, guilds, topUserActivities, topGuildActivities, totalSpendAmount, totalSpendCurrency, spendingLimit, monthlyPurchases, subscriptionPurchasesAllowed, invoices, gifts };
                 range_start_id = undefined;
                 if (teen_audit_log != null) {
                   range_start_id = teen_audit_log.range_start_id;
@@ -719,6 +720,11 @@ obj = {
                 if (monthly_purchases == null) {
                   monthlyPurchases = null;
                 }
+                const subscription_purchases_allowed = body.subscription_purchases_allowed;
+                subscriptionPurchasesAllowed = subscription_purchases_allowed;
+                if (subscription_purchases_allowed == null) {
+                  subscriptionPurchasesAllowed = null;
+                }
                 invoices = undefined;
                 if (teen_audit_log != null) {
                   invoices = teen_audit_log.invoices;
@@ -733,59 +739,59 @@ obj = {
                 if (gifts == null) {
                   gifts = [];
                 }
-                const tmp46 = null != obj9.invoices && obj9.invoices.length > 0;
-                if (tmp46) {
-                  c15 = 3;
-                  c16 = 1;
+                const tmp49 = null != obj9.invoices && obj9.invoices.length > 0;
+                if (tmp49) {
+                  c16 = 3;
+                  c17 = 1;
                   const obj10 = { value: monthlyPurchases(obj9.invoices), done: false };
                   return obj10;
                 }
               }
             } else {
-              if (3 === c15) {
+              if (3 === c16) {
                 if (arg0 === 1) {
-                  c16 = 3;
+                  c17 = 3;
                   throw value;
                 } else if (arg0 === 2) {
-                  c16 = 3;
+                  c17 = 3;
                   const obj11 = { value, done: true };
                   return obj11;
                 }
               } else if (arg0 === 1) {
-                c16 = 3;
+                c17 = 3;
                 throw value;
               } else if (arg0 === 2) {
-                c16 = 3;
+                c17 = 3;
                 obj = { value, done: true };
                 return obj;
               }
               const obj14 = { type: "FAMILY_CENTER_INITIAL_LOAD", familyCenterTeenActivity: obj9, linkedUsers: linked_users, users, ageGroup: age_group };
               const obj4 = actions(users[8]);
               obj4.dispatch(obj14);
-              const tmp64 = null != body.restricted_schedule && null != obj9.teenId;
-              if (tmp64) {
+              const tmp67 = null != body.restricted_schedule && null != obj9.teenId;
+              if (tmp67) {
                 const obj16 = { type: "USER_RESTRICTED_SCHEDULE_UPDATE", userId: obj9.teenId, restrictedSchedule: body.restricted_schedule };
                 const obj6 = actions(users[8]);
                 obj6.dispatch(obj16);
               }
-              c16 = 3;
+              c17 = 3;
               const obj17 = { value: obj9, done: true };
               return obj17;
             }
-            const tmp51 = null != obj9.gifts && obj9.gifts.length > 0;
-            if (tmp51) {
-              c15 = 4;
-              c16 = 1;
-              const obj18 = { value: gifts(obj9.gifts), done: false };
+            const tmp54 = null != obj9.gifts && obj9.gifts.length > 0;
+            if (tmp54) {
+              c16 = 4;
+              c17 = 1;
+              const obj18 = { value: invoices(obj9.gifts), done: false };
               return obj18;
             }
           }
-        } catch (tmp94) {
-          if (0 === c14) {
-            c16 = 3;
-            throw tmp94;
+        } catch (tmp97) {
+          if (0 === c15) {
+            c17 = 3;
+            throw tmp97;
           } else {
-            c15 = 1;
+            c16 = 1;
           }
         }
       }
@@ -862,18 +868,18 @@ obj = {
   fetchTeenActivity(arg0) {
     let closure_0 = arg0;
     return (async (arg0, value) => {
-      let closure_9;
+      let closure_11;
       let gifts;
       let invoices;
       let monthlyPurchases;
       let obj18;
       let spendingLimit;
+      let subscriptionPurchasesAllowed;
       let topGuildActivities;
       let totalSpendAmount;
       let totalSpendCurrency;
-      let v0;
-      if (c13 === 2) {
-        c13 = 3;
+      if (c14 === 2) {
+        c14 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
       } else if (tmp3 === 3) {
         if (arg0 === 1) {
@@ -882,65 +888,67 @@ obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
-        let c11;
+        let c12;
         try {
+          let closure_9;
           let topUserActivities;
           let body;
           let teen_audit_log;
           let obj9;
-          c13 = 2;
-          if (0 === c12) {
+          c14 = 2;
+          if (0 === c13) {
             if (arg0 === 1) {
-              c13 = 3;
+              c14 = 3;
               throw value;
             } else if (arg0 === 2) {
-              c13 = 3;
+              c14 = 3;
               const obj4 = { value, done: true };
               return obj4;
             } else {
-              let closure_8 = tmp4;
+              let closure_10 = tmp;
+              closure_9 = tmp4;
               topUserActivities = undefined;
               body = undefined;
               teen_audit_log = undefined;
               obj9 = undefined;
               const obj16 = topGuildActivities(totalSpendAmount[8]);
               obj16.dispatch({ type: "FAMILY_CENTER_FETCH_START" });
-              c11 = 1;
-              const result = gifts.FAMILY_CENTER_TEEN_ACTIVITY(topUserActivities);
+              c12 = 1;
+              const result = invoices.FAMILY_CENTER_TEEN_ACTIVITY(topUserActivities);
               const HTTP = topUserActivities(totalSpendAmount[7]).HTTP;
               const obj6 = { url: result, rejectWithError: obj18.rejectWithMigratedError() };
               const get = HTTP.get;
               obj18 = topUserActivities(totalSpendAmount[7]);
-              c12 = 2;
-              c13 = 1;
+              c13 = 2;
+              c14 = 1;
               const obj7 = { value: get(obj6), done: false };
               return obj7;
             }
-          } else if (1 === c12) {
-            c11 = 0;
-            let closure_4 = closure_10;
+          } else if (1 === c13) {
+            c12 = 0;
+            let closure_4 = tmp69;
             const obj11 = topGuildActivities(totalSpendAmount[8]);
             obj11.dispatch({ type: "FAMILY_CENTER_TEEN_ACTIVITY_FETCH_FAILURE" });
             throw closure_4;
           } else {
-            if (2 === c12) {
+            if (2 === c13) {
               if (arg0 === 1) {
-                c13 = 3;
+                c14 = 3;
                 throw value;
               } else if (arg0 === 2) {
-                c11 = 0;
-                c13 = 3;
+                c12 = 0;
+                c14 = 3;
                 const obj8 = { value, done: true };
                 return obj8;
               } else {
                 topUserActivities = value;
-                c11 = 0;
+                c12 = 0;
                 body = topUserActivities.body;
                 teen_audit_log = body.teen_audit_log;
-                obj9 = { teenId: teen_audit_log.teen_user_id, rangeStartId: teen_audit_log.range_start_id, totals: teen_audit_log.totals, actions: teen_audit_log.actions, users: teen_audit_log.users, guilds: teen_audit_log.guilds, topUserActivities, topGuildActivities, totalSpendAmount, totalSpendCurrency, spendingLimit, monthlyPurchases, invoices, gifts };
+                obj9 = { teenId: teen_audit_log.teen_user_id, rangeStartId: teen_audit_log.range_start_id, totals: teen_audit_log.totals, actions: teen_audit_log.actions, users: teen_audit_log.users, guilds: teen_audit_log.guilds, topUserActivities, topGuildActivities, totalSpendAmount, totalSpendCurrency, spendingLimit, monthlyPurchases, subscriptionPurchasesAllowed, invoices, gifts };
                 const top_user_activities = teen_audit_log.top_user_activities;
                 topUserActivities = top_user_activities;
                 if (top_user_activities == null) {
@@ -983,6 +991,11 @@ obj = {
                 if (monthly_purchases == null) {
                   monthlyPurchases = null;
                 }
+                const subscription_purchases_allowed = body.subscription_purchases_allowed;
+                subscriptionPurchasesAllowed = subscription_purchases_allowed;
+                if (subscription_purchases_allowed == null) {
+                  subscriptionPurchasesAllowed = null;
+                }
                 let invoices1;
                 if (teen_audit_log != null) {
                   invoices1 = teen_audit_log.invoices;
@@ -1001,27 +1014,27 @@ obj = {
                 }
                 invoices = obj9.invoices && obj9.invoices.length > 0;
                 if (invoices) {
-                  c12 = 3;
-                  c13 = 1;
-                  const obj10 = { value: tmp(obj9.invoices), done: false };
+                  c13 = 3;
+                  c14 = 1;
+                  const obj10 = { value: closure_9(obj9.invoices), done: false };
                   return obj10;
                 }
               }
             } else {
-              if (3 === c12) {
+              if (3 === c13) {
                 if (arg0 === 1) {
-                  c13 = 3;
+                  c14 = 3;
                   throw value;
                 } else if (arg0 === 2) {
-                  c13 = 3;
+                  c14 = 3;
                   const obj12 = { value, done: true };
                   return obj12;
                 }
               } else if (arg0 === 1) {
-                c13 = 3;
+                c14 = 3;
                 throw value;
               } else if (arg0 === 2) {
-                c13 = 3;
+                c14 = 3;
                 obj = { value, done: true };
                 return obj;
               }
@@ -1029,29 +1042,28 @@ obj = {
               const obj3 = topGuildActivities(totalSpendAmount[8]);
               obj3.dispatch(obj13);
               if (null != body.restricted_schedule) {
-                const obj14 = { type: "USER_RESTRICTED_SCHEDULE_UPDATE", userId: closure_137_0, restrictedSchedule: body.restricted_schedule };
+                const obj14 = { type: "USER_RESTRICTED_SCHEDULE_UPDATE", userId: closure_138_0, restrictedSchedule: body.restricted_schedule };
                 const obj5 = topGuildActivities(totalSpendAmount[8]);
                 obj5.dispatch(obj14);
               }
-              c13 = 3;
+              c14 = 3;
               const obj15 = { value: obj9, done: true };
               return obj15;
             }
             gifts = obj9.gifts && obj9.gifts.length > 0;
             if (gifts) {
-              c12 = 4;
-              c13 = 1;
-              const obj17 = { value: c11(obj9.gifts), done: false };
+              c13 = 4;
+              c14 = 1;
+              const obj17 = { value: tmp69(obj9.gifts), done: false };
               return obj17;
             }
           }
-        } catch (tmp66) {
-          closure_10 = tmp66;
-          if (0 === c11) {
-            c13 = 3;
-            throw tmp66;
+        } catch (tmp69) {
+          if (0 === c12) {
+            c14 = 3;
+            throw tmp69;
           } else {
-            c12 = 1;
+            c13 = 1;
           }
         }
       }
@@ -1155,7 +1167,7 @@ obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c3;
@@ -1203,7 +1215,7 @@ obj = {
             c3 = 0;
             map.delete(closure_128_0);
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp27) {
           closure_2 = tmp27;
@@ -1256,7 +1268,7 @@ obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -1308,7 +1320,7 @@ obj = {
             obj.dispatch(obj7);
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp27) {
           c3 = 3;
           throw tmp27;

@@ -1,15 +1,15 @@
-// Module ID: 8033
-// Function ID: 8034
+// Module ID: 8038
+// Function ID: 8039
 // Name: AgeVerificationURLActionCreators
-// Dependencies: [5, 502, 5894, 1071, 8034, 1287, 572, 2]
+// Dependencies: [5, 502, 5897, 1071, 8039, 1287, 572, 2]
 // Exports: getAgeVerificationMethods, registerIncodeInterview, requestAgeVerificationV2, requestIncodeMethodSession, requestIncodeSessionBootstrap
 
-// Module 8033 (AgeVerificationURLActionCreators)
+// Module 8038 (AgeVerificationURLActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import AgeVerificationConstants from "AgeVerificationConstants" /* 5894 */;
-import SafetyHubUtils from "SafetyHubUtils" /* 8034 */;
+import AgeVerificationConstants from "AgeVerificationConstants" /* 5897 */;
+import SafetyHubUtils from "SafetyHubUtils" /* 8039 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
@@ -36,7 +36,7 @@ let obj = function _requestAgeVerification() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -57,7 +57,7 @@ let obj = function _requestAgeVerification() {
               ({ method: c0, classificationId: c1, vendor: c2 } = closure_0);
               c3 = 1;
               c4 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else if (1 === c3) {
             if (arg0 === 1) {
@@ -219,7 +219,7 @@ obj = function _requestAgeVerificationV() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -289,7 +289,7 @@ obj = function _initiateSuspendedUserAgeVerification() {
       let c1;
       let obj5;
       ({ classificationId: c0, method: c1 } = closure_0);
-      await "formatToPlainString";
+      await "format";
       token = closure_130_4.getSuspendedUserToken();
       const HTTP = closure_130_0(closure_130_2[5]).HTTP;
       const request = { url: closure_130_6.SAFETY_HUB_REQUEST_SUSPENDED_AGE_VERIFICATION, body: obj5, rejectWithError: true, failImmediatelyWhenRateLimited: true };
@@ -318,7 +318,7 @@ obj = function _registerIncodeInterview() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -347,7 +347,7 @@ obj = function _registerIncodeInterview() {
             return { value, done: true };
           } else {
             c1 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp8) {
           c1 = 3;
@@ -370,7 +370,7 @@ obj = function _requestIncodeSessionBootstrap() {
     if (closure_0 === undefined) {
       obj4 = {};
     }
-    await "formatToPlainString";
+    await "format";
     const HTTP = closure_130_0(closure_130_2[5]).HTTP;
     const request = { url: closure_130_6.CREATE_INCODE_SESSION, body: tmp7, rejectWithError: true };
     const post = HTTP.post;

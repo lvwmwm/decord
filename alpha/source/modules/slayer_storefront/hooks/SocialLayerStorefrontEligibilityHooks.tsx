@@ -1,25 +1,25 @@
-// Module ID: 8795
-// Function ID: 8796
+// Module ID: 8806
+// Function ID: 8807
 // Name: SocialLayerStorefrontEligibilityHooks
-// Dependencies: [19, 8796, 2145, 7842, 5109, 5620, 7747, 504, 8798, 8802, 2]
+// Dependencies: [19, 8807, 2145, 7847, 5113, 5623, 7752, 504, 8809, 8813, 2]
 // Exports: useAreUsersInSocialLayerStorefrontMutualGuildsApplicationIds, useAreUsersPlayingStorefrontEnabledGames, useCurrentUserPlayedSocialLayerStorefrontGamesApplicationIds, useCurrentUserPlayingSocialLayerStorefrontGamesApplicationIds, useIsCurrentUserInSocialLayerStorefrontGuildsApplicationIds, useIsCurrentUserPlayingSocialLayerStorefrontGames, useUsersPlayedSocialLayerStorefrontGamesInOutboxApplicationIds, useUsersPlayingStorefrontEnabledGamesApplicationIds
 
-// Module 8795 (SocialLayerStorefrontEligibilityHooks)
+// Module 8806 (SocialLayerStorefrontEligibilityHooks)
 import get_initialized from "get initialized" /* 504 */;
-import ContentInventoryTypes from "ContentInventoryTypes" /* 8798 */;
+import ContentInventoryTypes from "ContentInventoryTypes" /* 8809 */;
 import react from "react" /* 19 */;
-import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 8796 */;
+import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 8807 */;
 import RunningGameStore from "RunningGameStore" /* 2145 */;
-import UserProfileStore from "UserProfileStore" /* 7842 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import PresenceStore from "PresenceStore" /* 5620 */;
-import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7747 */;
+import UserProfileStore from "UserProfileStore" /* 7847 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import PresenceStore from "PresenceStore" /* 5623 */;
+import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7752 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, gamesSeen;
 
-const f95713 = () => {
+const f95853 = () => {
   const items = [];
   const runningGames = RunningGameStore.getRunningGames();
   const iter = runningGames[Symbol.iterator]();
@@ -205,12 +205,12 @@ export function useCurrentUserPlayedSocialLayerStorefrontGamesApplicationIds() {
 export function useCurrentUserPlayingSocialLayerStorefrontGamesApplicationIds() {
   const items = [RunningGameStore, SocialLayerStorefrontStore];
   const obj = get_initialized;
-  return obj.useStateFromStoresArray(items, f95713, []);
+  return obj.useStateFromStoresArray(items, f95853, []);
 }
 export function useIsCurrentUserPlayingSocialLayerStorefrontGames() {
   let items = [RunningGameStore, SocialLayerStorefrontStore];
   const obj = get_initialized;
-  return obj.useStateFromStoresArray(items, f95713, []).length > 0;
+  return obj.useStateFromStoresArray(items, f95853, []).length > 0;
 }
 export function useIsCurrentUserInSocialLayerStorefrontGuildsApplicationIds() {
   let guildIds;

@@ -12,7 +12,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let internalBinaryWrite2, internalBinaryWrite3, internalBinaryWrite4, internalBinaryWrite5, internalBinaryWrite6, internalBinaryWrite7, internalBinaryWrite8, internalBinaryWrite9, obj;
+let internalBinaryWrite2, internalBinaryWrite3, internalBinaryWrite4, internalBinaryWrite5, internalBinaryWrite6, internalBinaryWrite7, internalBinaryWrite8, obj;
 
 let obj40;
 let tmp;
@@ -1190,7 +1190,7 @@ class TypingIndicatorEmoji$Type extends MessageType8 {
     return tmp2;
   }
   create(partialSettings) {
-    obj = { emoji: { oneofKind: "useCallback" }, animated: false };
+    obj = { emoji: { oneofKind: "fileFinishedImporting" }, animated: false };
     const _Object = Object;
     obj2 = { enumerable: false, value: this };
     _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, obj2);
@@ -2071,7 +2071,7 @@ class Badge$Type extends MessageType16 {
     return tmp2;
   }
   create(partialSettings) {
-    obj = { badge: { oneofKind: "useCallback" } };
+    obj = { badge: { oneofKind: "fileFinishedImporting" } };
     const _Object = Object;
     obj2 = { enumerable: false, value: this };
     _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, obj2);
@@ -2851,7 +2851,7 @@ class UserData$Type extends MessageType19 {
       const joined13 = internalBinaryWrite8Result.join();
     }
     if (linkedUsers.restrictedSchedule) {
-      internalBinaryWrite9 = mediumUserType8.internalBinaryWrite;
+      const internalBinaryWrite9 = mediumUserType8.internalBinaryWrite;
       const restrictedSchedule = linkedUsers.restrictedSchedule;
       const tagResult17 = tag.tag(12, _mod1198.WireType.LengthDelimited);
       const internalBinaryWrite9Result = internalBinaryWrite9(restrictedSchedule, tagResult17.fork(), writeUnknownFields);
@@ -4091,7 +4091,7 @@ class PerkConfig$Type extends MessageType30 {
     return tmp2;
   }
   create(partialSettings) {
-    obj = { source: [], kind: { oneofKind: "useCallback" } };
+    obj = { source: [], kind: { oneofKind: "fileFinishedImporting" } };
     const _Object = Object;
     obj2 = { enumerable: false, value: this };
     _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, obj2);

@@ -1,8 +1,8 @@
-// Module ID: 18404
-// Function ID: 18405
+// Module ID: 18425
+// Function ID: 18426
 // Dependencies: [2]
 
-// Module 18404
+// Module 18425
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/powerups/vanity_url_powerup_2x.gif.js");

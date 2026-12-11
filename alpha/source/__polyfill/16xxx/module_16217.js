@@ -1,10 +1,10 @@
 // Module ID: 16217
 // Function ID: 16218
-// Dependencies: [16218, 16286]
+// Dependencies: [16218, 16219]
 
 // Module 16217
-import _mod16286 from "module_16286" /* 16286 */;
-import module_16218 from "module_16218" /* 16218 */;
+const require = globalThis.__r;
 
 
-export default _mod16286.Object.assign;
+export const shouldPolyfill = require("module_16218").shouldPolyfill;
+export const supportedValuesOf = require("supportedValuesOf").supportedValuesOf;

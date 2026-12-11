@@ -1,11 +1,11 @@
-// Module ID: 10803
-// Function ID: 10804
+// Module ID: 10812
+// Function ID: 10813
 // Name: buildFavoritesSectionButtons
-// Dependencies: [5, 10785, 2125, 1113, 3959, 9873, 9871, 2]
+// Dependencies: [5, 10794, 2125, 1113, 3961, 9884, 9882, 2]
 // Exports: default
 
-// Module 10803 (buildFavoritesSectionButtons)
-import _modDef3959 from "module_3959" /* 3959 */;
+// Module 10812 (buildFavoritesSectionButtons)
+import _modDef3961 from "module_3961" /* 3961 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -27,7 +27,7 @@ let obj = function _addChannelToFavorites() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -59,7 +59,7 @@ let obj = function _addChannelToFavorites() {
           items = [closure_0];
           value.addFavoriteChannels(obj);
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp11) {
         c3 = 3;
@@ -83,7 +83,7 @@ obj = function _removeChannelFromFavorites() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -113,7 +113,7 @@ obj = function _removeChannelFromFavorites() {
         } else {
           const result = value.removeFavoriteChannel(closure_0);
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp11) {
         c3 = 3;
@@ -134,8 +134,8 @@ export default function buildFavoritesSectionButtons(channelId) {
     let tmp3;
     if (channelId.isChannelInFavorites) {
       const obj2 = {
-        label: intl2.string(_modDef3959.TN4nAX),
-        IconComponent: channelId(9873).StarIcon,
+        label: intl2.string(_modDef3961.TN4nAX),
+        IconComponent: channelId(9884).StarIcon,
         isDestructive: true,
         onPress() {
               function removeChannelFromFavorites() {
@@ -150,8 +150,8 @@ export default function buildFavoritesSectionButtons(channelId) {
       tmp3 = null;
       if (!tmp) {
         obj = {
-          label: intl.string(_modDef3959.G9fGlP),
-          IconComponent: channelId(9871).StarOutlineIcon,
+          label: intl.string(_modDef3961.G9fGlP),
+          IconComponent: channelId(9882).StarOutlineIcon,
           onPress() {
                   function addChannelToFavorites() {
                     return closure_1_4(...arguments);

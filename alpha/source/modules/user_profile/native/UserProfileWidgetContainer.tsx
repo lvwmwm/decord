@@ -1,22 +1,22 @@
-// Module ID: 15008
-// Function ID: 15009
+// Module ID: 15025
+// Function ID: 15026
 // Name: UserProfileWidgetContainer
-// Dependencies: [19, 17, 502, 21, 5238, 575, 504, 7712, 14962, 15009, 2]
+// Dependencies: [19, 17, 502, 21, 5242, 575, 504, 7717, 14979, 15026, 2]
 // Exports: default
 
-// Module 15008 (UserProfileWidgetContainer)
+// Module 15025 (UserProfileWidgetContainer)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import UserProfileCardDefault from "UserProfileCard" /* 7712 */;
+import UserProfileCardDefault from "UserProfileCard" /* 7717 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
 let tmp6;
-const UserProfileWidgetReportButtonDefault = tmp6(15009);
+const UserProfileWidgetReportButtonDefault = tmp6(15026);
 const View = react_native.View;
 const jsx = Fragment.jsx;
 let obj = { actions: obj2 };
@@ -45,7 +45,7 @@ export default function UserProfileWidgetContainer(userId) {
   UserProfileCardDefault;
   const tmp2 = userId;
   if (title == null) {
-    const tmp2Result = tmp2(14962);
+    const tmp2Result = tmp2(14979);
     title = tmp2Result.getWidgetTitle(widget);
   }
   let tmp8 = null;

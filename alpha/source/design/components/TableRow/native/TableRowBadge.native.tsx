@@ -1,15 +1,15 @@
-// Module ID: 6869
-// Function ID: 6870
+// Module ID: 6874
+// Function ID: 6875
 // Name: TableRowBadge
-// Dependencies: [5402, 6867, 2]
+// Dependencies: [5406, 6872, 2]
 // Exports: getTableRowAccessibilityLabel, resolveTableRowBadgeProps
 
-// Module 6869 (TableRowBadge)
-import native from "native" /* 5402 */;
+// Module 6874 (TableRowBadge)
+import native from "native" /* 5406 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const Badge_Badge = tmp(6867);
+const Badge_Badge = tmp(6872);
 const result = size.fileFinishedImporting("design/components/TableRow/native/TableRowBadge.native.tsx");
 
 export function resolveTableRowBadgeProps(badge) {

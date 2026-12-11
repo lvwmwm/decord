@@ -1,14 +1,14 @@
-// Module ID: 19746
-// Function ID: 19747
+// Module ID: 19777
+// Function ID: 19778
 // Name: WebhookPlusIcon
-// Dependencies: [19, 21, 575, 5954, 19747, 2]
+// Dependencies: [19, 21, 575, 5957, 19778, 2]
 // Exports: WebhookPlusIcon
 
-// Module 19746 (WebhookPlusIcon)
+// Module 19777 (WebhookPlusIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5954 */;
-import AssetRegistry from "AssetRegistry" /* 19747 */;
+import BaseIconImage2 from "BaseIconImage" /* 5957 */;
+import AssetRegistry from "AssetRegistry" /* 19778 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

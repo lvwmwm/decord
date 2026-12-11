@@ -1,9 +1,9 @@
-// Module ID: 20686
-// Function ID: 20687
+// Module ID: 20717
+// Function ID: 20718
 // Name: GuildSettingsModalRolesActionCreators
-// Dependencies: [5, 1071, 1287, 8025, 572, 2]
+// Dependencies: [5, 1071, 1287, 8030, 572, 2]
 
-// Module 20686 (GuildSettingsModalRolesActionCreators)
+// Module 20717 (GuildSettingsModalRolesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -26,7 +26,7 @@ let obj = function _updateGuildRole() {
     let obj6;
     let closure_0 = arg0;
     ({ guildId: c0, roleId: c1, name: c2, permissions: c3, color: c4, hoist: c5, mentionable: c6 } = closure_0);
-    await "formatToPlainString";
+    await "format";
     const HTTP = closure_131_0(closure_131_2[2]).HTTP;
     const request = { url: closure_131_4.GUILD_ROLE(c0, color), body: obj6, oldFormErrors: true, rejectWithError: obj4.rejectWithMigratedError() };
     const patch = HTTP.patch;

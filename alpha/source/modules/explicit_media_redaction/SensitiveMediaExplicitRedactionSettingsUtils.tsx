@@ -1,16 +1,16 @@
-// Module ID: 8329
-// Function ID: 8330
+// Module ID: 8334
+// Function ID: 8335
 // Name: SensitiveMediaExplicitRedactionSettingsUtils
-// Dependencies: [1389, 5064, 1197, 5898, 8330, 5885, 5062, 8331, 2]
+// Dependencies: [1389, 5068, 1197, 5901, 8335, 5888, 5066, 8336, 2]
 // Exports: getExplicitContentSettingOrDefault, resolveSettingWithDefaultsForTeen, shouldRedactMessageMediaForForum, updateExplicitContentSetting
 
-// Module 8329 (SensitiveMediaExplicitRedactionSettingsUtils)
+// Module 8334 (SensitiveMediaExplicitRedactionSettingsUtils)
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import UserSettings from "UserSettings" /* 5062 */;
-import DMSafetyConstants from "DMSafetyConstants" /* 5064 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5885 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5898 */;
-import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8330 */;
+import UserSettings from "UserSettings" /* 5066 */;
+import DMSafetyConstants from "DMSafetyConstants" /* 5068 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5888 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5901 */;
+import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8335 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
@@ -68,7 +68,7 @@ function resolveExplicitContentSettingWithDefaults(isFriend) {
     }
     if (isDm) {
       let tmp12;
-      const ExplicitContentFilter2 = tmp4(5062).ExplicitContentFilter;
+      const ExplicitContentFilter2 = tmp4(5066).ExplicitContentFilter;
       const setting1 = ExplicitContentFilter2.getSetting();
       if (flag) {
         tmp12 = obj3[setting1];
@@ -90,7 +90,7 @@ function resolveExplicitContentSettingWithDefaults(isFriend) {
       flag5 = false;
     }
     if (flag4) {
-      const ExplicitContentFilter = tmp4(5062).ExplicitContentFilter;
+      const ExplicitContentFilter = tmp4(5066).ExplicitContentFilter;
       const setting2 = ExplicitContentFilter.getSetting();
       if (flag5) {
         SHOW = obj[setting2];
@@ -160,7 +160,7 @@ export function resolveSettingWithDefaultsForTeen(isDm) {
   }
   if (flag) {
     let tmp5;
-    const ExplicitContentFilter = tmp(5062).ExplicitContentFilter;
+    const ExplicitContentFilter = tmp(5066).ExplicitContentFilter;
     const setting = ExplicitContentFilter.getSetting();
     if (flag2) {
       tmp5 = obj3[setting];
@@ -245,7 +245,7 @@ export function shouldRedactMessageMediaForForum() {
     }
     obj3 = { setting: prop2, isDm: true, isFriend: true };
     resolveExplicitContentSettingWithDefaults(obj3);
-    const tmp7Result = tmp7(8331);
+    const tmp7Result = tmp7(8336);
     return tmp7Result.getShouldObscureForSetting(tmp10Result);
   }
 }

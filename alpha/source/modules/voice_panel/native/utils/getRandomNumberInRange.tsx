@@ -1,10 +1,10 @@
-// Module ID: 20078
-// Function ID: 20079
+// Module ID: 20109
+// Function ID: 20110
 // Name: getRandomNumberInRange
 // Dependencies: [2]
 // Exports: default
 
-// Module 20078 (getRandomNumberInRange)
+// Module 20109 (getRandomNumberInRange)
 import size from "module_2" /* 2 */;
 
 let tmp2;

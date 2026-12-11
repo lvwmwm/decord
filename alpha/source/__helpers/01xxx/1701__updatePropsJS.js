@@ -9,6 +9,8 @@ import _mod1702 from "module_1702" /* 1702 */;
 import _mod1703 from "module_1703" /* 1703 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 
+let logger;
+
 function setNativeProps(arg0, arg1, arg2) {
 
 }
@@ -127,7 +129,7 @@ export const _updatePropsJS = (arg0, getAnimatableRef, arg2) => {
         }
         str2 = className;
       }
-      const logger = tmp36(1672).logger;
+      logger = tmp36(1672).logger;
       const _HermesInternal = HermesInternal;
       logger.warn("It's not possible to manipulate the component " + str2);
     }

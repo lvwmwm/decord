@@ -1,15 +1,15 @@
-// Module ID: 10633
-// Function ID: 10634
+// Module ID: 10642
+// Function ID: 10643
 // Name: UserProfileVoiceActivityIcon
-// Dependencies: [19, 5170, 1082, 21, 504, 9099, 6781, 6815, 6816, 6818, 6817, 6820, 2]
+// Dependencies: [19, 5174, 1082, 21, 504, 9110, 6786, 6820, 6821, 6823, 6822, 6825, 2]
 // Exports: default
 
-// Module 10633 (UserProfileVoiceActivityIcon)
+// Module 10642 (UserProfileVoiceActivityIcon)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1082 */;
-import isRoleRequiredDefault from "isRoleRequired" /* 6781 */;
+import isRoleRequiredDefault from "isRoleRequired" /* 6786 */;
 import react from "react" /* 19 */;
-import PermissionStore from "PermissionStore" /* 5170 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
 import size from "module_2" /* 2 */;
 
 const Permissions = Constants.Permissions;
@@ -39,27 +39,27 @@ export default function UserProfileVoiceActivityIcon(channel) {
       }
       if (isGuildStageVoiceResult) {
         if (tmp6) {
-          const StageLockIcon = tmp2(6815).StageLockIcon;
+          const StageLockIcon = tmp2(6820).StageLockIcon;
           const merged1 = Object.assign(merged);
           tmp8Result = <StageLockIcon />;
         }
         return tmp8Result;
       }
       if (isGuildStageVoiceResult) {
-        const StageIcon = tmp2(6816).StageIcon;
+        const StageIcon = tmp2(6821).StageIcon;
         const merged2 = Object.assign(merged);
         tmp8Result = <StageIcon />;
       } else if (channel.isNSFW()) {
         const obj4 = {};
-        const VoiceWarningIcon = tmp2(6818).VoiceWarningIcon;
+        const VoiceWarningIcon = tmp2(6823).VoiceWarningIcon;
         const merged3 = Object.assign(merged);
         tmp8Result = tmp8(VoiceWarningIcon, obj4);
       } else {
         let VoiceNormalIcon;
         if (tmp6) {
-          VoiceNormalIcon = tmp2(6817).VoiceLockIcon;
+          VoiceNormalIcon = tmp2(6822).VoiceLockIcon;
         } else {
-          VoiceNormalIcon = tmp2(6820).VoiceNormalIcon;
+          VoiceNormalIcon = tmp2(6825).VoiceNormalIcon;
         }
         const obj5 = {};
         const merged4 = Object.assign(merged);
@@ -67,7 +67,7 @@ export default function UserProfileVoiceActivityIcon(channel) {
       }
     }
   }
-  const PhoneCallIcon = tmp2(9099).PhoneCallIcon;
+  const PhoneCallIcon = tmp2(9110).PhoneCallIcon;
   const merged5 = Object.assign(merged);
   return <PhoneCallIcon />;
 };

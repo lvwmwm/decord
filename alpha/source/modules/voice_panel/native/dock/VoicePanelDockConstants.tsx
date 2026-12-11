@@ -1,13 +1,13 @@
-// Module ID: 11683
-// Function ID: 11684
+// Module ID: 11695
+// Function ID: 11696
 // Name: VoicePanelDockConstants
-// Dependencies: [11659, 11684, 575, 2]
+// Dependencies: [11671, 11696, 575, 2]
 // Exports: getDockInset, getVoicePanelDockButtonsTop, getVoicePanelDockHeight
 
-// Module 11683 (VoicePanelDockConstants)
+// Module 11695 (VoicePanelDockConstants)
 import nativeDefault from "native" /* 575 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11659 */;
-import GestureConstants from "GestureConstants" /* 11684 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11671 */;
+import GestureConstants from "GestureConstants" /* 11696 */;
 import size from "module_2" /* 2 */;
 
 let tmp10;

@@ -1,14 +1,14 @@
-// Module ID: 8061
-// Function ID: 8062
+// Module ID: 8066
+// Function ID: 8067
 // Name: SafetyHubStore
-// Dependencies: [8035, 8036, 8062, 504, 572, 2]
+// Dependencies: [8040, 8041, 8067, 504, 572, 2]
 
-// Module 8061 (SafetyHubStore)
+// Module 8066 (SafetyHubStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SafetyHubModels from "SafetyHubModels" /* 8036 */;
-import createAggregatorDefault from "createAggregator" /* 8062 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 8035 */;
+import SafetyHubModels from "SafetyHubModels" /* 8041 */;
+import createAggregatorDefault from "createAggregator" /* 8067 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 8040 */;
 import size from "module_2" /* 2 */;
 
 let closure_6;

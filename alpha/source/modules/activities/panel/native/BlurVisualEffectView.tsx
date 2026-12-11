@@ -1,17 +1,17 @@
-// Module ID: 19995
-// Function ID: 19996
+// Module ID: 20026
+// Function ID: 20027
 // Name: BlurVisualEffectView
-// Dependencies: [19, 17, 1071, 21, 5235, 575, 5750, 5745, 2]
+// Dependencies: [19, 17, 1071, 21, 5239, 575, 5753, 5748, 2]
 
-// Module 19995 (BlurVisualEffectView)
+// Module 20026 (BlurVisualEffectView)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import VisualEffectViewDefault from "VisualEffectView" /* 5745 */;
-import useToken from "useToken" /* 5750 */;
+import VisualEffectViewDefault from "VisualEffectView" /* 5748 */;
+import useToken from "useToken" /* 5753 */;
 import react from "react" /* 19 */;
-import ColorUtils from "ColorUtils" /* 5235 */;
+import ColorUtils from "ColorUtils" /* 5239 */;
 import size from "module_2" /* 2 */;
 
 const StyleSheet = react_native.StyleSheet;

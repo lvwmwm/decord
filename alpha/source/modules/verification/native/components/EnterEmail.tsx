@@ -1,10 +1,10 @@
-// Module ID: 7348
-// Function ID: 7349
+// Module ID: 7353
+// Function ID: 7354
 // Name: EnterEmail
-// Dependencies: [5, 32, 19, 17, 1389, 6878, 1071, 21, 5238, 575, 1506, 504, 1091, 7349, 1258, 5759, 1113, 6963, 5773, 2]
+// Dependencies: [5, 32, 19, 17, 1389, 6883, 1071, 21, 5242, 575, 1506, 504, 1091, 7354, 1258, 5762, 1113, 6968, 5776, 2]
 // Exports: default
 
-// Module 7348 (EnterEmail)
+// Module 7353 (EnterEmail)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -12,9 +12,9 @@ import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
-import ChangeEmailStore from "ChangeEmailStore" /* 6878 */;
+import ChangeEmailStore from "ChangeEmailStore" /* 6883 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, navigation;
@@ -111,7 +111,7 @@ export default function EnterEmail(isChangeEmail) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {

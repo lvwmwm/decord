@@ -1,11 +1,11 @@
-// Module ID: 6989
-// Function ID: 6990
+// Module ID: 6994
+// Function ID: 6995
 // Name: useBottomSheetKeyboardHandling
-// Dependencies: [19, 6990, 2]
+// Dependencies: [19, 6995, 2]
 // Exports: default
 
-// Module 6989 (useBottomSheetKeyboardHandling)
-import BottomSheetModal from "BottomSheetModal" /* 6990 */;
+// Module 6994 (useBottomSheetKeyboardHandling)
+import BottomSheetModal from "BottomSheetModal" /* 6995 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

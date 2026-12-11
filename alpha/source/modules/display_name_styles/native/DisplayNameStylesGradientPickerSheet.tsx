@@ -1,21 +1,21 @@
-// Module ID: 17476
-// Function ID: 17477
+// Module ID: 17497
+// Function ID: 17498
 // Name: DisplayNameStylesGradientPickerSheet
-// Dependencies: [32, 19, 17, 17467, 1071, 21, 5238, 575, 1400, 10456, 1397, 17468, 5670, 1258, 5668, 12473, 7647, 17463, 5773, 1113, 5786, 1089, 17477, 12, 6860, 2]
+// Dependencies: [32, 19, 17, 17488, 1071, 21, 5242, 575, 1400, 10465, 1397, 17489, 5673, 1258, 5671, 12490, 7652, 17484, 5776, 1113, 5789, 1089, 17498, 12, 6865, 2]
 // Exports: default
 
-// Module 17476 (DisplayNameStylesGradientPickerSheet)
+// Module 17497 (DisplayNameStylesGradientPickerSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
-import HapticUtils from "HapticUtils" /* 5670 */;
-import DisplayNameStylesColorPickerConstants from "DisplayNameStylesColorPickerConstants" /* 17467 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import HapticUtils from "HapticUtils" /* 5673 */;
+import DisplayNameStylesColorPickerConstants from "DisplayNameStylesColorPickerConstants" /* 17488 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 let c10;

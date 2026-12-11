@@ -1,19 +1,95 @@
 // Module ID: 9474
 // Function ID: 9475
-// Dependencies: [9475, 9470, 9472]
-// Exports: getInnerHTML, getOuterHTML
+// Dependencies: [9475, 9481, 9476, 9483, 9484]
+// Exports: createDomStream, parseDOM, parseDocument, parseFeed
 
 // Module 9474
-import DomHandler from "DomHandler" /* 9470 */;
-import render2 from "render" /* 9475 */;
+import ElementType from "ElementType" /* 9483 */;
 
 const require = globalThis.__r;
-let _require;
+let hasOwnProperty;
 
-function getOuterHTML(arg0, arg1) {
-  return render.default(arg0, arg1);
+const self = this;
+let tmp = this && self.__createBinding;
+if (!tmp) {
+  let tmp2 = globalThis;
+  let _Object = Object;
+  tmp = Object.create ? ((arg0, __esModule, arg2, arg3) => {
+    function get() {
+      return __esModule[closure_1];
+    }
+    let closure_0 = __esModule;
+    let closure_1 = arg2;
+    let tmp = arg3;
+    if (undefined === arg3) {
+      tmp = arg2;
+    }
+    let ownPropertyDescriptor = Object.getOwnPropertyDescriptor(__esModule, arg2);
+    let tmp3 = ownPropertyDescriptor;
+    if (tmp3) {
+      let tmp4;
+      if ("get" in ownPropertyDescriptor) {
+        tmp4 = !__esModule.__esModule;
+      } else {
+        tmp4 = ownPropertyDescriptor.writable || ownPropertyDescriptor.configurable;
+      }
+      tmp3 = !tmp4;
+    }
+    if (!tmp3) {
+      ownPropertyDescriptor = { enumerable: true, get };
+      const obj = { enumerable: true, get };
+    }
+    Object.defineProperty(arg0, tmp, ownPropertyDescriptor);
+  }) : ((arg0, arg1, arg2, arg3) => {
+    let tmp = arg3;
+    if (undefined === arg3) {
+      tmp = arg2;
+    }
+    arg0[tmp] = arg1[arg2];
+  });
 }
-const fn = this && this.__importDefault || ((__esModule) => {
+let closure_2 = tmp;
+let tmp3 = self && self.__setModuleDefault;
+if (!tmp3) {
+  let tmp4 = globalThis;
+  const _Object2 = Object;
+  tmp3 = Object.create ? ((arg0, value) => {
+    const obj = { enumerable: true, value };
+    Object.defineProperty(arg0, "default", obj);
+  }) : ((arg0, arg1) => {
+    arg0.default = arg1;
+  });
+}
+let closure_3 = tmp3;
+let tmp5 = self && self.__importStar || ((__esModule) => {
+  const tmp = __esModule;
+  if (tmp) {
+    if (__esModule.__esModule) {
+      return __esModule;
+    }
+  }
+  const obj = {};
+  if (null != __esModule) {
+    for (const key10009 in __esModule) {
+      let callResult = "default" !== key10009;
+      if (callResult) {
+        let _Object = Object;
+        hasOwnProperty = Object.prototype.hasOwnProperty;
+        callResult = hasOwnProperty.call(__esModule, key10009);
+      }
+      if (!callResult) {
+        continue;
+      } else {
+        let tmp6 = closure_2(obj, __esModule, key10009);
+        continue;
+      }
+      continue;
+    }
+  }
+  closure_3(obj, __esModule);
+  return obj;
+});
+const fn = self && self.__importDefault || ((__esModule) => {
   let tmp2;
   const tmp = __esModule;
   if (!tmp) {
@@ -24,73 +100,43 @@ const fn = this && this.__importDefault || ((__esModule) => {
   }
   return tmp2;
 });
-function getText(name) {
-  let str;
-  if (Array.isArray(name)) {
-    const mapped = name.map(getText);
-    str = mapped.join("");
-  } else if (DomHandler.isTag(name)) {
-    let str2 = "\n";
-    if ("br" !== name.name) {
-      str2 = getText(name.children);
-    }
-    str = str2;
-  } else if (DomHandler.isCDATA(name)) {
-    str = getText(name.children);
-  } else {
-    str = "";
-    if (DomHandler.isText(name)) {
-      str = name.data;
-    }
-  }
-  return str;
+function parseDocument(arg0, fn) {
+  const domHandler = new require("DomHandler").DomHandler(undefined, fn);
+  const parser = new require("module_9475").Parser(domHandler, fn);
+  parser.end(arg0);
+  return domHandler.root;
 }
-function textContent(elementsByTagName) {
-  if (Array.isArray(elementsByTagName)) {
-    const mapped = elementsByTagName.map(textContent);
-    return mapped.join("");
-  } else {
-    if (DomHandler.hasChildren(elementsByTagName)) {
-      if (!DomHandler.isComment(elementsByTagName)) {
-        return textContent(elementsByTagName.children);
-      }
-    }
-    let str = "";
-    if (DomHandler.isText(elementsByTagName)) {
-      str = elementsByTagName.data;
-    }
-    return str;
-  }
+function parseDOM(arg0, fn) {
+  const domHandler = new require("DomHandler").DomHandler(undefined, fn);
+  const parser = new require("module_9475").Parser(domHandler, fn);
+  parser.end(arg0);
+  return domHandler.root.children;
 }
-function innerText(children) {
-  if (Array.isArray(children)) {
-    const mapped = children.map(innerText);
-    return mapped.join("");
-  } else {
-    if (DomHandler.hasChildren(children)) {
-      return innerText(children.children);
-    }
-    let str = "";
-    if (DomHandler.isText(children)) {
-      str = children.data;
-    }
-    return str;
-  }
-}
-const render = fn(render2);
+let closure_5 = { xmlMode: true };
+const ElementType_export = tmp5(ElementType);
 
-export { getOuterHTML };
-export function getInnerHTML(children, arg1) {
-  let closure_0;
-  _require = arg1;
-  let str = "";
-  if (require("DomHandler").hasChildren(children)) {
-    children = children.children;
-    const mapped = children.map((item) => render.default(item, closure_0));
-    str = mapped.join("");
-  }
-  return str;
+export const Parser = require("module_9475").Parser;
+export const DomHandler = require("DomHandler").DomHandler;
+export const DefaultHandler = require("DomHandler").DomHandler;
+export { parseDocument };
+export { parseDOM };
+export function createDomStream(arg0, fn, arg2) {
+  const domHandler = new require("DomHandler").DomHandler(arg0, fn, arg2);
+  const parser = new require("module_9475").Parser(domHandler, fn);
+  return parser;
 }
-export { getText };
-export { textContent };
-export { innerText };
+export const Tokenizer = fn(require("QuoteType")).default;
+export { ElementType_export as ElementType };
+export const getFeed = require("module_9484").getFeed;
+export function parseFeed(arg0, fn) {
+  let tmp = fn;
+  if (undefined === fn) {
+    tmp = closure_5;
+  }
+  const getFeed = require("module_9484").getFeed;
+  const domHandler = new require("DomHandler").DomHandler(undefined, tmp);
+  const parser = new require("module_9475").Parser(domHandler, tmp);
+  parser.end(arg0);
+  return getFeed(domHandler.root.children);
+}
+export const DomUtils = tmp5(require("module_9484"));

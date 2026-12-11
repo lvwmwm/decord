@@ -1,15 +1,15 @@
-// Module ID: 8410
-// Function ID: 8411
+// Module ID: 8415
+// Function ID: 8416
 // Name: MessageWithContent
-// Dependencies: [8411, 8406, 8424, 1113, 8660, 2]
+// Dependencies: [8416, 8411, 8429, 1113, 8671, 2]
 // Exports: generateMessageRowData
 
-// Module 8410 (MessageWithContent)
+// Module 8415 (MessageWithContent)
 import intl6 from "intl" /* 1113 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8406 */;
-import createMessageContentDefault from "createMessageContent" /* 8424 */;
-import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8660 */;
-import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8411 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8411 */;
+import createMessageContentDefault from "createMessageContent" /* 8429 */;
+import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8671 */;
+import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8416 */;
 import size from "module_2" /* 2 */;
 
 const RowType = RowGeneratorConstants.RowType;

@@ -1,14 +1,14 @@
-// Module ID: 14959
-// Function ID: 14960
+// Module ID: 14976
+// Function ID: 14977
 // Name: useProfileSortedGames
-// Dependencies: [19, 9369, 14960, 14961, 12, 1257, 14962, 9021, 9024, 6828, 2]
+// Dependencies: [19, 9380, 14977, 14978, 12, 1257, 14979, 9032, 9035, 6833, 2]
 // Exports: useProfileSortedGames
 
-// Module 14959 (useProfileSortedGames)
+// Module 14976 (useProfileSortedGames)
 import _modDef12 from "module_12" /* 12 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import react from "react" /* 19 */;
-import GuildProfileConstants from "GuildProfileConstants" /* 9369 */;
+import GuildProfileConstants from "GuildProfileConstants" /* 9380 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

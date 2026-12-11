@@ -1,11 +1,11 @@
-// Module ID: 15861
-// Function ID: 15862
+// Module ID: 15876
+// Function ID: 15877
 // Name: conjureWorkerOrigin
-// Dependencies: [7818, 2]
+// Dependencies: [7823, 2]
 // Exports: getConjureWorkerOrigin
 
-// Module 15861 (conjureWorkerOrigin)
-import conjureLocalDev from "conjureLocalDev" /* 7818 */;
+// Module 15876 (conjureWorkerOrigin)
+import conjureLocalDev from "conjureLocalDev" /* 7823 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/connection/conjureWorkerOrigin.tsx");

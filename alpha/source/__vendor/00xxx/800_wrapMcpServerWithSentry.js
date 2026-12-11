@@ -59,7 +59,7 @@ export function wrapMcpServerWithSentry(arg0, recordInputs) {
             closure_4 = self;
             _self = closure_1;
             closure_1 = value;
-            await "formatToPlainString";
+            await "format";
             const call = self.call;
             const items = [closure_5, _self];
             HermesBuiltin.arraySpread(items, closure_1, 2);

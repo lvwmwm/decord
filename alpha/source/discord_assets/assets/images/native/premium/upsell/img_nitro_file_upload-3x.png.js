@@ -1,8 +1,8 @@
-// Module ID: 9990
-// Function ID: 9991
+// Module ID: 10001
+// Function ID: 10002
 // Dependencies: [2]
 
-// Module 9990
+// Module 10001
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/upsell/img_nitro_file_upload-3x.png.js");

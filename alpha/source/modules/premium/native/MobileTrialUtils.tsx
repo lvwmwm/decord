@@ -1,16 +1,16 @@
-// Module ID: 6050
-// Function ID: 6051
+// Module ID: 6053
+// Function ID: 6054
 // Name: MobileTrialUtils
-// Dependencies: [1391, 6051, 5269, 5070, 2180, 1113, 2]
+// Dependencies: [1391, 6054, 5273, 5074, 2180, 1113, 2]
 // Exports: useNitroTrialCtaOverride, usePremiumTrialOfferPremiumType, useShouldShowPremiumTrialUserSettingsAvatarBadge
 
-// Module 6050 (MobileTrialUtils)
+// Module 6053 (MobileTrialUtils)
 import intl2 from "intl" /* 1113 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import PremiumUtils from "PremiumUtils" /* 2180 */;
-import dismissible_content from "dismissible_content" /* 5070 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5269 */;
-import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6051 */;
+import dismissible_content from "dismissible_content" /* 5074 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5273 */;
+import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6054 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = PremiumConstants.PremiumSubscriptionSKUToPremiumType;

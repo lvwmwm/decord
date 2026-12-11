@@ -10,11 +10,11 @@ import ImageLoaderUtils from "ImageLoaderUtils" /* 1450 */;
 import UrlHostUtils from "UrlHostUtils" /* 2164 */;
 import size_mod from "module_2" /* 2 */;
 
-function getSizedImageProxyURL(bannerUrl, size) {
+function getSizedImageProxyURL(iconUrl, size) {
   let format;
   let keepAspectRatio;
   const obj = URLUtilsDefault;
-  const str = obj.toURLSafe(bannerUrl);
+  const str = obj.toURLSafe(iconUrl);
   if (null != str) {
     let startsWithResult = _Set1.has(str.hostname);
     if (startsWithResult) {
@@ -47,7 +47,7 @@ function getSizedImageProxyURL(bannerUrl, size) {
       return str.toString();
     }
   }
-  return bannerUrl;
+  return iconUrl;
 }
 let str = window.GLOBAL_ENV.IMAGE_PROXY_ENDPOINTS;
 let parts;
@@ -74,11 +74,11 @@ let result = size.fileFinishedImporting("modules/image_proxy/ImageProxyUtils.tsx
 
 export { isImageProxyURL };
 export { getSizedImageProxyURL };
-export function getSizedImageAssetURL(bannerUrl, size) {
+export function getSizedImageAssetURL(iconUrl, size) {
   const obj = URLUtilsDefault;
-  const str = obj.toURLSafe(bannerUrl);
+  const str = obj.toURLSafe(iconUrl);
   if (null == str) {
-    return bannerUrl;
+    return iconUrl;
   } else {
     let startsWithResult = _Set1.has(str.hostname);
     if (startsWithResult) {
@@ -86,10 +86,10 @@ export function getSizedImageAssetURL(bannerUrl, size) {
       startsWithResult = pathname.startsWith("/external/");
     }
     if (startsWithResult) {
-      return getSizedImageProxyURL(bannerUrl, size);
+      return getSizedImageProxyURL(iconUrl, size);
     } else {
       const tmpResult = URLUtilsDefault;
-      if (tmpResult.isDiscordCdnUrl(bannerUrl)) {
+      if (tmpResult.isDiscordCdnUrl(iconUrl)) {
         if (null != size.size) {
           const _String = String;
           size = size.size;
@@ -103,7 +103,7 @@ export function getSizedImageAssetURL(bannerUrl, size) {
           if (NumberResult > 0) {
             const _Number = Number;
             if (Number(StringResult) > NumberResult) {
-              return bannerUrl;
+              return iconUrl;
             }
           }
           const searchParams = str.searchParams;
@@ -111,7 +111,7 @@ export function getSizedImageAssetURL(bannerUrl, size) {
         }
         return str.toString();
       } else {
-        return bannerUrl;
+        return iconUrl;
       }
     }
   }

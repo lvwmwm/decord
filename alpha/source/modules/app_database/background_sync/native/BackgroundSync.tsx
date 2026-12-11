@@ -1,32 +1,32 @@
-// Module ID: 20250
-// Function ID: 20251
+// Module ID: 20281
+// Function ID: 20282
 // Name: background_sync/BackgroundSync
-// Dependencies: [32, 5, 5091, 5087, 5430, 2124, 9746, 1071, 6156, 6115, 5109, 3, 1088, 510, 11045, 1381, 572, 1244, 1258, 5116, 1287, 5117, 11, 12, 9799, 9802, 9800, 17710, 9744, 1257, 9754, 2]
+// Dependencies: [32, 5, 5095, 5091, 5434, 2124, 9757, 1071, 6159, 6118, 5113, 3, 1088, 510, 11056, 1381, 572, 1244, 1258, 5120, 1287, 5121, 11, 12, 9810, 9813, 9811, 17731, 9755, 1257, 9765, 2]
 // Exports: backgroundSync
 
-// Module 20250 (background_sync/BackgroundSync)
+// Module 20281 (background_sync/BackgroundSync)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
 import Storage4 from "Storage" /* 510 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5116 */;
-import modules_Messages from "modules/Messages" /* 9744 */;
-import GuildVersionsDefault from "GuildVersions" /* 9799 */;
-import KvCacheVersionDefault from "KvCacheVersion" /* 9800 */;
-import NonGuildVersionsDefault from "NonGuildVersions" /* 9802 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5120 */;
+import modules_Messages from "modules/Messages" /* 9755 */;
+import GuildVersionsDefault from "GuildVersions" /* 9810 */;
+import KvCacheVersionDefault from "KvCacheVersion" /* 9811 */;
+import NonGuildVersionsDefault from "NonGuildVersions" /* 9813 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelRecord from "ChannelRecord" /* 5091 */;
+import ChannelRecord from "ChannelRecord" /* 5095 */;
 import "ChannelStore";
-import ReadStateStore from "ReadStateStore" /* 5430 */;
+import ReadStateStore from "ReadStateStore" /* 5434 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
-import FileSystemStore from "FileSystemStore" /* 9746 */;
+import FileSystemStore from "FileSystemStore" /* 9757 */;
 import Constants from "Constants" /* 1071 */;
-import StickersStore from "StickersStore" /* 6156 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import EmojiStore from "EmojiStore" /* 6115 */;
-import GuildStore from "GuildStore" /* 5109 */;
+import StickersStore from "StickersStore" /* 6159 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import EmojiStore from "EmojiStore" /* 6118 */;
+import GuildStore from "GuildStore" /* 5113 */;
 import size from "module_2" /* 2 */;
 
 let c1, c11, c12, c21, c22, closure_13, config, readStatesByChannel;
@@ -53,7 +53,7 @@ let obj = function _backgroundSync() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -83,7 +83,7 @@ let obj = function _backgroundSync() {
               closure_7 = undefined;
               c6 = 1;
               c7 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else if (1 === c6) {
             if (arg0 === 1) {
@@ -244,7 +244,7 @@ let obj = function _backgroundSync() {
               obj15.endBackgroundTask(closure_7);
             }
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp166) {
           closure_4 = tmp166;
@@ -269,7 +269,6 @@ function backgroundSyncPrivateChannels() {
 }
 obj = function _backgroundSyncPrivateChannels() {
   let constants;
-  let logger;
   let per_channel_limit;
   obj = _asyncToGenerator(async (arg0, value, arg2) => {
     let Storage2;
@@ -287,7 +286,7 @@ obj = function _backgroundSyncPrivateChannels() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -392,7 +391,7 @@ obj = function _backgroundSyncPrivateChannels() {
           closure_1.time_save_private_channel_messages = Date.now() - closure_2;
         }
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp44) {
         c6 = 3;
         throw tmp44;
@@ -420,7 +419,7 @@ obj = function _backgroundSyncGuildData() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -621,7 +620,7 @@ obj = function _backgroundSyncGuildData() {
             closure_0.time_save_guild_data = Date.now() - closure_1;
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp39) {
         c6 = 3;
@@ -652,7 +651,7 @@ obj = function _backgroundSyncGuildChannels() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       while (true) {
@@ -951,7 +950,7 @@ obj = function _backgroundSyncGuildChannels() {
           }
         }
         c22 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     }
   });
@@ -977,7 +976,7 @@ obj = function _processChannelChanges() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       while (true) {
@@ -1040,7 +1039,7 @@ obj = function _processChannelChanges() {
               }
             }
             c12 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           let closure_5;

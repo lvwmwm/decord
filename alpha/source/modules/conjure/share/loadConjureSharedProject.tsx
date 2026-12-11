@@ -1,18 +1,18 @@
-// Module ID: 11898
-// Function ID: 11899
+// Module ID: 11911
+// Function ID: 11912
 // Name: loadConjureSharedProject
-// Dependencies: [5, 2171, 5421, 11895, 1071, 7808, 572, 5881, 5624, 559, 7662, 11899, 2]
+// Dependencies: [5, 2171, 5425, 11908, 1071, 7813, 572, 5884, 5627, 559, 7667, 11912, 2]
 // Exports: default
 
-// Module 11898 (loadConjureSharedProject)
+// Module 11911 (loadConjureSharedProject)
 import Constants from "Constants" /* 1071 */;
-import conjureProjectLink from "conjureProjectLink" /* 5881 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7662 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7808 */;
+import conjureProjectLink from "conjureProjectLink" /* 5884 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7667 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7813 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5421 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 11895 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 11908 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
@@ -52,7 +52,7 @@ let obj = function _load() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -102,7 +102,7 @@ let obj = function _load() {
             c6 = 0;
             finish();
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp15) {
           closure_5 = tmp15;
@@ -136,7 +136,7 @@ obj = function _attemptLoad() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c5;
@@ -229,7 +229,7 @@ obj = function _attemptLoad() {
               }
             }
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
           let hasItem;
           if (closure_132_9 != null) {
@@ -278,7 +278,7 @@ obj = function _resolveStatus() {
         obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c7;
@@ -494,7 +494,7 @@ export default function loadConjureSharedProject(arg0) {
         }
         let result1 = "info_only" === type;
         if (result1) {
-          const tmp29Result = tmp29(5624);
+          const tmp29Result = tmp29(5627);
           result1 = tmp29Result.hasConjureGuildWithoutExposure(loadConjureSharedProject_str);
         }
         if (null != status) {

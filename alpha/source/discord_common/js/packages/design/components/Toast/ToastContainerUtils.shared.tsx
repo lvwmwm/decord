@@ -1,14 +1,14 @@
-// Module ID: 15507
-// Function ID: 15508
+// Module ID: 15522
+// Function ID: 15523
 // Name: DEFAULT_TOAST_POSITION
-// Dependencies: [32, 19, 5249, 5952, 5252, 5247, 2]
+// Dependencies: [32, 19, 5253, 5955, 5256, 5251, 2]
 // Exports: useToastContainer
 
-// Module 15507 (DEFAULT_TOAST_POSITION)
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5247 */;
+// Module 15522 (DEFAULT_TOAST_POSITION)
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5251 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import module_5249 from "module_5249" /* 5249 */;
+import module_5253 from "module_5253" /* 5253 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -16,7 +16,7 @@ let _require, containerIdsBySurface, set;
 
 let _slicedToArray = _slicedToArray_mod;
 const top = "top";
-let closure_5 = module_5249.create(() => {
+let closure_5 = module_5253.create(() => {
   const obj = { containerIdsBySurface: new Map() };
   new Map();
   return obj;
@@ -69,7 +69,7 @@ export function useToastContainer(app) {
     const value = containerIdsBySurface.get(closure_0);
     return null != value && value[value.length - 1] === id;
   });
-  const obj2 = require("module_5952");
+  const obj2 = require("module_5955");
   const tmp5 = entry;
   entry = undefined;
   const tmp4 = _require;

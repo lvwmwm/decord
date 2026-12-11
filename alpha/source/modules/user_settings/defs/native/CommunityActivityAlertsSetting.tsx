@@ -1,17 +1,17 @@
-// Module ID: 17633
-// Function ID: 17634
+// Module ID: 17654
+// Function ID: 17655
 // Name: CommunityActivityAlertsSetting
-// Dependencies: [10893, 8475, 1071, 504, 1113, 11856, 17634, 3277, 17615, 2]
+// Dependencies: [10904, 8480, 1071, 504, 1113, 11869, 17655, 3279, 17636, 2]
 
-// Module 17633 (CommunityActivityAlertsSetting)
+// Module 17654 (CommunityActivityAlertsSetting)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
-import _modDef3277 from "module_3277" /* 3277 */;
-import SettingsConstants from "SettingsConstants" /* 8475 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17615 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 10893 */;
-import SettingBuilders_mod from "SettingBuilders" /* 11856 */;
+import _modDef3279 from "module_3279" /* 3279 */;
+import SettingsConstants from "SettingsConstants" /* 8480 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17636 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 10904 */;
+import SettingBuilders_mod from "SettingBuilders" /* 11869 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -48,11 +48,11 @@ const createRoute = SettingBuilders.createRoute;
 const obj2 = {
   useTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef3277.GI8o2C);
+    return intl.string(_modDef3279.GI8o2C);
   },
   useDescription() {
     const intl = intl2.intl;
-    return intl.string(_modDef3277["5g09KR"]);
+    return intl.string(_modDef3279["5g09KR"]);
   },
   parent: MobileNotifSettings.MobileNotifSettings.NOTIF_CATEGORY_SERVERS
 };

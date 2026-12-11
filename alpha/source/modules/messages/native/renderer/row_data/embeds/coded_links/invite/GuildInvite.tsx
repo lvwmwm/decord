@@ -1,10 +1,10 @@
-// Module ID: 14891
-// Function ID: 14892
+// Module ID: 14908
+// Function ID: 14909
 // Name: GuildInvite
-// Dependencies: [17, 5105, 5819, 5087, 5150, 5109, 5857, 5180, 1389, 12927, 1071, 5870, 8435, 1113, 8409, 575, 5293, 5245, 12373, 12374, 5101, 2195, 8437, 13766, 13763, 14892, 14893, 5871, 14894, 1407, 7992, 1416, 2028, 6749, 9382, 5855, 2]
+// Dependencies: [17, 5109, 5822, 5091, 5154, 5113, 5860, 5184, 1389, 12944, 1071, 5873, 8440, 1113, 8414, 575, 5297, 5249, 12390, 12391, 5105, 2195, 8442, 13783, 13780, 14909, 14910, 5874, 14911, 1407, 7997, 1416, 2028, 6754, 9393, 5858, 2]
 // Exports: createDisabledGuildInvite, createErroredGuildInvite, createExpiredGuildInvite, createGuildInvite, createResolvingGuildInvite
 
-// Module 14891 (GuildInvite)
+// Module 14908 (GuildInvite)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl8 from "intl" /* 1113 */;
@@ -12,30 +12,30 @@ import FlagUtils from "FlagUtils" /* 1407 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import react_nativeDefault from "react-native" /* 2028 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5101 */;
-import shared from "shared" /* 5245 */;
-import UserUtilsDefault from "UserUtils" /* 5293 */;
-import useChannelName from "useChannelName" /* 5855 */;
-import Constants2 from "Constants" /* 5870 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 5871 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6749 */;
-import GuildInviteFlags from "GuildInviteFlags" /* 7992 */;
-import react_native2 from "react-native" /* 8409 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8435 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8437 */;
-import GuildBadgeImageSource from "GuildBadgeImageSource" /* 9382 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 12927 */;
-import InviteErrorUtils from "InviteErrorUtils" /* 13763 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13766 */;
-import GuestUtilsDefault from "GuestUtils" /* 14892 */;
-import getHeaderTextForInvite2 from "getHeaderTextForInvite" /* 14894 */;
-import GuildRecord from "GuildRecord" /* 5105 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5819 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import GuildMemberStore from "GuildMemberStore" /* 5150 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import InviteStore from "InviteStore" /* 5857 */;
-import RelationshipStore from "RelationshipStore" /* 5180 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5105 */;
+import shared from "shared" /* 5249 */;
+import UserUtilsDefault from "UserUtils" /* 5297 */;
+import useChannelName from "useChannelName" /* 5858 */;
+import Constants2 from "Constants" /* 5873 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 5874 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6754 */;
+import GuildInviteFlags from "GuildInviteFlags" /* 7997 */;
+import react_native2 from "react-native" /* 8414 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8440 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8442 */;
+import GuildBadgeImageSource from "GuildBadgeImageSource" /* 9393 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 12944 */;
+import InviteErrorUtils from "InviteErrorUtils" /* 13780 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13783 */;
+import GuestUtilsDefault from "GuestUtils" /* 14909 */;
+import getHeaderTextForInvite2 from "getHeaderTextForInvite" /* 14911 */;
+import GuildRecord from "GuildRecord" /* 5109 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import GuildMemberStore from "GuildMemberStore" /* 5154 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import InviteStore from "InviteStore" /* 5860 */;
+import RelationshipStore from "RelationshipStore" /* 5184 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -87,7 +87,7 @@ export function createExpiredGuildInvite(author, arg1, theme) {
     str = string(t.YVub5y);
     tmp6 = tmp5;
   }
-  tmp6Result = tmp6(8409);
+  tmp6Result = tmp6(8414);
   if (arg1) {
     const intl4 = tmp6(1113).intl;
     stringResult = intl4.string(tmp6(1113).t["F/OLvL"]);
@@ -111,11 +111,11 @@ export function createExpiredGuildInvite(author, arg1, theme) {
   }
   intl5 = tmp6(1113).intl;
   resolveAssetSource = Image.resolveAssetSource;
-  const tmp6Result2 = tmp6(5245);
+  const tmp6Result2 = tmp6(5249);
   if (tmp6Result2.isThemeDark(theme)) {
-    tmpResult2 = tmp(12373);
+    tmpResult2 = tmp(12390);
   } else {
-    tmpResult2 = tmp(12374);
+    tmpResult2 = tmp(12391);
   }
   ({ thumbnailBackgroundColor: obj.thumbnailBackgroundColor, subtitleColor: obj.subtitleColor } = colors);
   return obj;
@@ -238,9 +238,9 @@ export function createErroredGuildInvite(code, arg1, theme) {
   resolveAssetSource = Image.resolveAssetSource;
   const tmp5Result2 = shared;
   if (tmp5Result2.isThemeDark(theme)) {
-    tmpResult = tmp(12373);
+    tmpResult = tmp(12390);
   } else {
-    tmpResult = tmp(12374);
+    tmpResult = tmp(12391);
   }
   ({ thumbnailBackgroundColor: obj.thumbnailBackgroundColor, subtitleColor: obj.subtitleColor } = colors);
   return obj;
@@ -287,7 +287,7 @@ export function createGuildInvite(invite, isOwnInvite, theme) {
   const items = [GuildMemberStore];
   const tmpResult = GuestUtilsDefault;
   const canAcceptInviteResult = tmpResult.canAcceptInvite(items, invite);
-  const channel = tmp(14893)(invite).channel;
+  const channel = tmp(14910)(invite).channel;
   const tmp7 = null != channel && channel.isGuildVocal();
   let flag;
   if (channel != null) {

@@ -1,37 +1,37 @@
-// Module ID: 9010
-// Function ID: 9011
+// Module ID: 9021
+// Function ID: 9022
 // Name: ForwardModal
-// Dependencies: [5, 32, 19, 17, 8429, 8970, 5087, 6165, 8997, 9011, 9012, 21, 5238, 575, 1500, 9013, 504, 9008, 9007, 6885, 9030, 5950, 1113, 1257, 9033, 5681, 9034, 9035, 5799, 9068, 9069, 5846, 5670, 5671, 5949, 7695, 1381, 9072, 7909, 5964, 10604, 13843, 14723, 13853, 2]
+// Dependencies: [5, 32, 19, 17, 8434, 8981, 5091, 6168, 9008, 9022, 9023, 21, 5242, 575, 1500, 9024, 504, 9019, 9018, 6890, 9041, 5953, 1113, 1257, 9044, 5684, 9045, 9046, 5802, 9079, 9080, 5849, 5673, 5674, 5952, 7700, 1381, 9083, 7914, 5967, 10613, 13860, 14740, 13870, 2]
 // Exports: default
 
-// Module 9010 (ForwardModal)
+// Module 9021 (ForwardModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import HapticUtils from "HapticUtils" /* 5670 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5671 */;
-import ChannelUtils from "ChannelUtils" /* 5846 */;
-import ToastUtils from "ToastUtils" /* 5949 */;
-import LinkIcon from "LinkIcon" /* 5964 */;
-import ClipboardUtils from "ClipboardUtils" /* 7695 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7909 */;
-import ForwardModalUtils from "ForwardModalUtils" /* 9007 */;
-import ForwardingAnalyticsUtils from "ForwardingAnalyticsUtils" /* 9008 */;
-import ForwardConstants from "ForwardConstants" /* 9011 */;
-import UserRowConstants from "UserRowConstants" /* 9012 */;
-import formatResults from "formatResults" /* 9013 */;
-import ForwardDestinationUtils from "ForwardDestinationUtils" /* 9030 */;
+import HapticUtils from "HapticUtils" /* 5673 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5674 */;
+import ChannelUtils from "ChannelUtils" /* 5849 */;
+import ToastUtils from "ToastUtils" /* 5952 */;
+import LinkIcon from "LinkIcon" /* 5967 */;
+import ClipboardUtils from "ClipboardUtils" /* 7700 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 7914 */;
+import ForwardModalUtils from "ForwardModalUtils" /* 9018 */;
+import ForwardingAnalyticsUtils from "ForwardingAnalyticsUtils" /* 9019 */;
+import ForwardConstants from "ForwardConstants" /* 9022 */;
+import UserRowConstants from "UserRowConstants" /* 9023 */;
+import formatResults from "formatResults" /* 9024 */;
+import ForwardDestinationUtils from "ForwardDestinationUtils" /* 9041 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConversationStore from "ConversationStore" /* 8429 */;
-import ICYMIStore from "ICYMIStore" /* 8970 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import MessageStore from "MessageStore" /* 6165 */;
-import MessagePreviewStore from "MessagePreviewStore" /* 8997 */;
+import ConversationStore from "ConversationStore" /* 8434 */;
+import ICYMIStore from "ICYMIStore" /* 8981 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import MessageStore from "MessageStore" /* 6168 */;
+import MessagePreviewStore from "MessagePreviewStore" /* 9008 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let failedDestinations;
@@ -205,7 +205,7 @@ export default function ForwardModal(message) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -362,7 +362,7 @@ export default function ForwardModal(message) {
             }
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp94) {
           c4 = 3;
           throw tmp94;
@@ -429,7 +429,8 @@ export default function ForwardModal(message) {
       }
       return tmp;
     },
-    onClose: callback2
+    onClose: callback2,
+    focusTitleOnMount: true
   };
   const tmp2Result = tmp2(tmp3[37]);
   intl3 = tmp8(tmp3[22]).intl;

@@ -1,20 +1,20 @@
-// Module ID: 8016
-// Function ID: 8017
+// Module ID: 8021
+// Function ID: 8022
 // Name: SurveyStore
-// Dependencies: [5619, 5109, 5170, 5270, 1389, 1071, 1088, 8017, 1083, 510, 2175, 504, 572, 2]
+// Dependencies: [5622, 5113, 5174, 5274, 1389, 1071, 1088, 8022, 1083, 510, 2175, 504, 572, 2]
 
-// Module 8016 (SurveyStore)
+// Module 8021 (SurveyStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import _modDef2175 from "module_2175" /* 2175 */;
-import surveyFetch from "surveyFetch" /* 8017 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5619 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import PermissionStore from "PermissionStore" /* 5170 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5270 */;
+import surveyFetch from "surveyFetch" /* 8022 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5622 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

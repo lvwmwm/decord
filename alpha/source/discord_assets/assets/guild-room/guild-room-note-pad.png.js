@@ -1,8 +1,8 @@
-// Module ID: 12013
-// Function ID: 12014
+// Module ID: 12026
+// Function ID: 12027
 // Dependencies: [2]
 
-// Module 12013
+// Module 12026
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/guild-room/guild-room-note-pad.png.js");

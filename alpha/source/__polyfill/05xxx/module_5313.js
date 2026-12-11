@@ -1,15 +1,69 @@
 // Module ID: 5313
 // Function ID: 5314
-// Dependencies: []
+// Dependencies: [5314, 5319, 5320, 5321, 5322, 5323, 5324, 5315, 5325, 5326, 5327, 5328, 5329]
 
 // Module 5313
-const require = globalThis.__r;
+import installedNitro1 from "installedNitro1" /* 5315 */;
+import _mod5319 from "module_5319" /* 5319 */;
+import _mod5320 from "module_5320" /* 5320 */;
+import _mod5321 from "module_5321" /* 5321 */;
+import _mod5322 from "module_5322" /* 5322 */;
+import _mod5323 from "module_5323" /* 5323 */;
+import _mod5324 from "module_5324" /* 5324 */;
+import _mod5325 from "module_5325" /* 5325 */;
+import _mod5326 from "module_5326" /* 5326 */;
+import _mod5327 from "module_5327" /* 5327 */;
+import react_native from "react-native" /* 5328 */;
+import _mod5329 from "module_5329" /* 5329 */;
+import installWorkletsSupport_mod from "installWorkletsSupport" /* 5314 */;
 
-let items1;
-let obj2;
-const obj = { name: "react-native-nitro-modules", version: "0.37.1", description: "Fast, type-safe native modules for React Native with statically compiled JSI bindings.", main: "lib/commonjs/index", module: "lib/module/index", types: "lib/typescript/index.d.ts", "react-native": "src/index", source: "src/index", files: ["src", "!src/__tests__", "react-native.config.js", "lib", "android/build.gradle", "android/gradle.properties", "android/fix-prefab.gradle", "android/CMakeLists.txt", "android/src/", "ios/", "cpp/", "app.plugin.js", "*.podspec", "nitro_pod_utils.rb", "README.md"], keywords: ["react-native", "nitro", "ios", "android", "visionOS", "tvOS", "macOS", "cpp", "framework", "react", "swift", "native", "modules", "fast", "jsi", "turbo", "scaffold", "template", "views"], repository: { type: "git", url: "git+https://github.com/mrousavy/nitro.git" }, author: "Marc Rousavy <me@mrousavy.com> (https://github.com/mrousavy)", license: "MIT", bugs: { url: "https://github.com/mrousavy/nitro/issues" }, homepage: "https://nitro.margelo.com", publishConfig: { registry: "https://registry.npmjs.org/" }, scripts: { "write-native-version": "version=$(node -p \"require('./package.json').version\") && sed -i '' \"s/#define NITRO_VERSION \\\".*\\\"/#define NITRO_VERSION \\\"$version\\\"/\" ./cpp/utils/NitroDefines.hpp", postversion: "bun run write-native-version", build: "rm -rf lib && bun typecheck && bob build", typecheck: "tsc --noEmit", lint: "eslint \"**/*.{js,ts,tsx}\" --fix", "lint-ci": "eslint \"**/*.{js,ts,tsx}\" -f @jamesacarr/github-actions --max-warnings 0", test: "jest", clean: "rm -rf android/build node_modules/**/android/build lib", release: "release-it" }, devDependencies: { "@types/jest": "*", "@types/react": "^19.2.15", jest: "*", "@react-native/jest-preset": "0.85.3", react: "19.2.3", "react-native": "0.85.3", "react-native-builder-bob": "^0.41.0", "react-native-worklets": "^0.9.1" }, peerDependencies: { react: "*", "react-native": "*" }, codegenConfig: { name: "NitroModulesSpec", type: "modules", jsSrcsDir: "./src", android: { javaPackageName: "com.margelo.nitro" } }, jest: { preset: "@react-native/jest-preset", modulePathIgnorePatterns: ["<rootDir>/example/node_modules", "<rootDir>/lib/"] }, "release-it": { npm: { publish: true }, git: false, github: { release: false }, hooks: { "before:init": "bun typecheck && bun lint", "after:bump": "bun run build" } }, "react-native-builder-bob": obj2 };
-const items = ["typescript", { project: "tsconfig.build.json", tsc: "../../node_modules/typescript/bin/tsc" }];
-obj2 = { source: "src", output: "lib", targets: items1 };
-items1 = ["commonjs", "module", items];
-
-export default obj;
+let installWorkletsSupport = installWorkletsSupport_mod;
+installWorkletsSupport = installWorkletsSupport.installWorkletsSupport();
+for (const key10017 in _mod5319) {
+  exports[key10017] = _mod5319[key10017];
+  continue;
+}
+for (const key10021 in _mod5320) {
+  exports[key10021] = _mod5320[key10021];
+  continue;
+}
+for (const key10025 in _mod5321) {
+  exports[key10025] = _mod5321[key10025];
+  continue;
+}
+for (const key10029 in _mod5322) {
+  exports[key10029] = _mod5322[key10029];
+  continue;
+}
+for (const key10033 in _mod5323) {
+  exports[key10033] = _mod5323[key10033];
+  continue;
+}
+for (const key10037 in _mod5324) {
+  exports[key10037] = _mod5324[key10037];
+  continue;
+}
+for (const key10041 in installedNitro1) {
+  exports[key10041] = installedNitro1[key10041];
+  continue;
+}
+for (const key10045 in _mod5325) {
+  exports[key10045] = _mod5325[key10045];
+  continue;
+}
+for (const key10049 in _mod5326) {
+  exports[key10049] = _mod5326[key10049];
+  continue;
+}
+for (const key10053 in _mod5327) {
+  exports[key10053] = _mod5327[key10053];
+  continue;
+}
+for (const key10057 in react_native) {
+  exports[key10057] = react_native[key10057];
+  continue;
+}
+for (const key10061 in _mod5329) {
+  exports[key10061] = _mod5329[key10061];
+  continue;
+}

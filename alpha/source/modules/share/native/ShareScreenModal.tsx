@@ -1,19 +1,19 @@
-// Module ID: 15331
-// Function ID: 15332
+// Module ID: 15346
+// Function ID: 15347
 // Name: ShareScreenModal
-// Dependencies: [5, 32, 19, 5087, 15282, 21, 3, 5806, 8999, 504, 8007, 1092, 15332, 2]
+// Dependencies: [5, 32, 19, 5091, 15297, 21, 3, 5809, 9010, 504, 8012, 1092, 15347, 2]
 // Exports: default
 
-// Module 15331 (ShareScreenModal)
+// Module 15346 (ShareScreenModal)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5806 */;
-import ShareScreenConstants from "ShareScreenConstants" /* 15282 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+import ShareScreenConstants from "ShareScreenConstants" /* 15297 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, closure_2;
@@ -49,7 +49,6 @@ export default function ShareScreenModal(text) {
       return obj(...arguments);
     }
     let obj = function _fetchAttachments() {
-      let logger;
       obj = _asyncToGenerator(async (arg0, value) => {
         let obj2;
         let v3;
@@ -63,7 +62,7 @@ export default function ShareScreenModal(text) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -110,7 +109,7 @@ export default function ShareScreenModal(text) {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           } catch (tmp21) {
             closure_2 = tmp21;
             if (0 === c3) {
@@ -139,7 +138,6 @@ export default function ShareScreenModal(text) {
       return obj(...arguments);
     }
     let obj = function _fetchChannel() {
-      let logger;
       obj = _asyncToGenerator(async (arg0, value) => {
         let obj2;
         if (c5 === 2) {
@@ -152,7 +150,7 @@ export default function ShareScreenModal(text) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           let c3;
@@ -200,7 +198,7 @@ export default function ShareScreenModal(text) {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           } catch (tmp21) {
             closure_2 = tmp21;
             if (0 === c3) {

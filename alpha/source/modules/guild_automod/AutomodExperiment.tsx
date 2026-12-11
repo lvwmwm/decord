@@ -1,9 +1,9 @@
-// Module ID: 20517
-// Function ID: 20518
+// Module ID: 20548
+// Function ID: 20549
 // Name: AutomodExperiment
 // Dependencies: [1453, 2]
 
-// Module 20517 (AutomodExperiment)
+// Module 20548 (AutomodExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

@@ -1,17 +1,17 @@
-// Module ID: 19233
-// Function ID: 19234
+// Module ID: 19262
+// Function ID: 19263
 // Name: ConjureNativeStatusLine
-// Dependencies: [19, 17, 21, 575, 5238, 5750, 12921, 7714, 10864, 5759, 19234, 6860, 1113, 4379, 2]
-// Exports: default, laneTintFor, laneTintIndexFor
+// Dependencies: [19, 17, 21, 575, 5242, 5753, 12938, 7719, 10875, 5762, 19263, 6865, 1113, 4381, 2]
+// Exports: default, laneTintIndexFor
 
-// Module 19233 (ConjureNativeStatusLine)
+// Module 19262 (ConjureNativeStatusLine)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import MagicWandIcon from "MagicWandIcon" /* 10864 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import MagicWandIcon from "MagicWandIcon" /* 10875 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -35,11 +35,11 @@ const result = size.fileFinishedImporting("modules/conjure/agent_activity/native
 export default function ConjureNativeStatusLine(line) {
   let crestColor;
   let epoch;
-  let inGutter;
   let intl;
   let obj2;
   let obj3;
-  let tint;
+  let tmp4;
+  let tmp5;
   line = line.line;
   let flag = line.settled;
   const live = line.live;
@@ -54,9 +54,9 @@ export default function ConjureNativeStatusLine(line) {
   if (str === undefined) {
     str = "headline";
   }
-  ({ tint, inGutter } = line);
-  if (inGutter === undefined) {
-    inGutter = false;
+  let flag3 = line.inGutter;
+  if (flag3 === undefined) {
+    flag3 = false;
   }
   const trailing = line.trailing;
   const glyph = line.glyph;
@@ -64,9 +64,9 @@ export default function ConjureNativeStatusLine(line) {
   if (epoch === undefined) {
     epoch = 0;
   }
-  let flag3 = line.expanded;
-  if (flag3 === undefined) {
-    flag3 = false;
+  let flag4 = line.expanded;
+  if (flag4 === undefined) {
+    flag4 = false;
   }
   const onToggle = line.onToggle;
   let TEXT_BRAND;
@@ -75,49 +75,43 @@ export default function ConjureNativeStatusLine(line) {
   closure_8 = undefined;
   let tmp = closure_8();
   const row = tmp;
+  const tmp2 = flag3;
+  const colors = flag3(trailing[3]).colors;
   if (flag2) {
-    const tmp6 = trailing;
-    TEXT_BRAND = inGutter(trailing[3]).colors.TEXT_FEEDBACK_CRITICAL;
+    TEXT_BRAND = colors.TEXT_FEEDBACK_CRITICAL;
+    tmp4 = tmp2;
+    tmp5 = tmp3;
   } else {
-    const tmp2 = null;
-    TEXT_BRAND = tint;
-    if (tint == null) {
-      TEXT_BRAND = inGutter(trailing[3]).colors.TEXT_BRAND;
-    }
+    TEXT_BRAND = colors.TEXT_BRAND;
+    tmp4 = tmp2;
+    tmp5 = tmp3;
   }
+  const tmp6 = "detail" === str;
   str2 = "text-feedback-critical";
   if (!flag2) {
     let str3 = "text-muted";
     if (!flag) {
       let str4 = "text-default";
-      if ("detail" === str) {
+      if (tmp6) {
         str4 = "text-subtle";
       }
       str3 = str4;
     }
     str2 = str3;
   }
-  const useToken = line(trailing[5]).useToken;
-  const tmp10 = line(trailing[5]);
-  if ("detail" === str) {
-    const tmp13 = inGutter;
-    tint = inGutter(tmp9[3]).colors.TEXT_DEFAULT;
+  const useToken = line(tmp5[5]).useToken;
+  const tmp8 = line(tmp5[5]);
+  const colors2 = tmp4(tmp5[3]).colors;
+  if (tmp6) {
+    crestColor = useToken(tmp6 ? colors2.TEXT_DEFAULT : colors2.TEXT_BRAND);
+  }
+  if (flag4) {
+    ChevronSmallRightIcon = tmp7(tmp5[6]).ChevronSmallDownIcon;
   } else {
-    const tmp11 = null;
-    if (tint == null) {
-      tint = inGutter(tmp9[3]).colors.TEXT_BRAND;
-    }
+    ChevronSmallRightIcon = tmp7(tmp5[7]).ChevronSmallRightIcon;
   }
-  if ("detail" === str) {
-    crestColor = useToken(tint);
-  }
-  if (flag3) {
-    ChevronSmallRightIcon = tmp8(tmp9[6]).ChevronSmallDownIcon;
-  } else {
-    ChevronSmallRightIcon = tmp8(tmp9[7]).ChevronSmallRightIcon;
-  }
-  closure_8 = tmp15;
-  items = [ChevronSmallRightIcon, null != onToggle, glyph, TEXT_BRAND, inGutter, line, tmp, str2, trailing];
+  closure_8 = tmp10;
+  items = [ChevronSmallRightIcon, tmp10, glyph, TEXT_BRAND, flag3, line, tmp, str2, trailing];
   const callback = glyph.useCallback(() => {
     let Text;
     let obj5;
@@ -126,7 +120,7 @@ export default function ConjureNativeStatusLine(line) {
     let tmp6Result2 = null;
     const obj = { style: row.row, children: items };
     const tmp = metroRequire;
-    if (inGutter) {
+    if (flag3) {
       const obj2 = { style: row.glyphGutter, children: tmp6Result };
       tmp6Result = glyph;
       if (undefined === glyph) {
@@ -139,7 +133,7 @@ export default function ConjureNativeStatusLine(line) {
     let str = "body-sm/normal";
     const obj4 = { style: row.label, children: hasOwnProperty(Text, obj5) };
     Text = Text_Text.Text;
-    if (inGutter) {
+    if (flag3) {
       str = "body-md/normal";
     }
     obj5 = { variant: str, color: str2, children: line };
@@ -159,19 +153,18 @@ export default function ConjureNativeStatusLine(line) {
     items[3] = tmp11Result2;
     return tmp(View, obj);
   }, items);
-  const tmp19 = TEXT_BRAND(inGutter(trailing[10]), { renderFace: callback, live, tint: crestColor, epoch });
-  let tmp17Result = tmp19;
-  const tmp17 = TEXT_BRAND;
-  const tmp18 = inGutter;
+  const tmp13 = TEXT_BRAND(tmp4(tmp5[10]), { renderFace: callback, live, tint: crestColor, epoch });
+  let tmp12Result = tmp13;
+  const tmp12 = TEXT_BRAND;
   if (null != onToggle) {
-    let obj = { accessibilityRole: "button", accessibilityState: obj2, accessibilityLabel: intl.formatToPlainString(tmp18(tmp9[13]).yByAPh, obj3), hitSlop: 8, onPress: onToggle, children: tmp19 };
-    obj2 = { expanded: flag3 };
-    const PressableOpacity = tmp8(tmp9[11]).PressableOpacity;
-    intl = tmp8(tmp9[12]).intl;
+    let obj = { accessibilityRole: "button", accessibilityState: obj2, accessibilityLabel: intl.formatToPlainString(tmp4(tmp5[13]).yByAPh, obj3), hitSlop: 8, onPress: onToggle, children: tmp13 };
+    obj2 = { expanded: flag4 };
+    const PressableOpacity = tmp7(tmp5[11]).PressableOpacity;
+    intl = tmp7(tmp5[12]).intl;
     obj3 = { activity: line };
-    tmp17Result = tmp17(PressableOpacity, obj);
+    tmp12Result = tmp12(PressableOpacity, obj);
   }
-  return tmp17Result;
+  return tmp12Result;
 };
 export const LANE_TINT_COUNT = length;
 export function laneTintIndexFor(key) {
@@ -188,22 +181,6 @@ export function laneTintIndexFor(key) {
     } while (num2 < length);
   }
   return num % items.length;
-}
-export function laneTintFor(str) {
-  let length;
-  let num = 0;
-  let num2 = 0;
-  let num3 = 0;
-  const tmp = items;
-  if (0 < str.length) {
-    do {
-      num3 = (31 * num3 + str.charCodeAt(num2)) % 2147483647;
-      num2 = num2 + 1;
-      num = num3;
-      length = str.length;
-    } while (num2 < length);
-  }
-  return tmp[num % items.length];
 }
 export const MESSAGE_AVATAR_SIZE = 40;
 export const MESSAGE_EDGE_INSET = 12;

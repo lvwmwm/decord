@@ -1,8 +1,8 @@
-// Module ID: 7945
-// Function ID: 7946
+// Module ID: 7950
+// Function ID: 7951
 // Dependencies: [2]
 
-// Module 7945
+// Module 7950
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/connections/ps_link_landing.png.js");

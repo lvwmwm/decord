@@ -1,13 +1,13 @@
-// Module ID: 19238
-// Function ID: 19239
+// Module ID: 19267
+// Function ID: 19268
 // Name: ConjureTipSwap
-// Dependencies: [19, 21, 1659, 5785, 2]
+// Dependencies: [19, 21, 1659, 5788, 2]
 // Exports: default
 
-// Module 19238 (ConjureTipSwap)
+// Module 19267 (ConjureTipSwap)
 import Fragment from "Fragment" /* 21 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import timing_timing from "timing/timing" /* 5785 */;
+import timing_timing from "timing/timing" /* 5788 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

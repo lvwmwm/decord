@@ -1,28 +1,28 @@
-// Module ID: 19551
-// Function ID: 19552
+// Module ID: 19582
+// Function ID: 19583
 // Name: LinkGridItem
-// Dependencies: [32, 19, 17, 5087, 8299, 9095, 21, 5238, 504, 1113, 8576, 19552, 5759, 6790, 13290, 5964, 11987, 19545, 6860, 19543, 38, 7970, 2]
+// Dependencies: [32, 19, 17, 5091, 8304, 9106, 21, 5242, 504, 1113, 8587, 19583, 5762, 6795, 13307, 5967, 12000, 19576, 6865, 19574, 38, 7975, 2]
 
-// Module 19551 (LinkGridItem)
+// Module 19582 (LinkGridItem)
 import _modDef38 from "module_38" /* 38 */;
 import intl3 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import LinkIcon from "LinkIcon" /* 5964 */;
-import ChatIcon from "ChatIcon" /* 6790 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 7970 */;
-import renderMessageMarkup from "renderMessageMarkup" /* 8576 */;
-import MarkupReactLinkUtils from "MarkupReactLinkUtils" /* 11987 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 13290 */;
-import SearchMediaImage from "SearchMediaImage" /* 19543 */;
-import SearchResultLinkPreviewMarkup from "SearchResultLinkPreviewMarkup" /* 19552 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import LinkIcon from "LinkIcon" /* 5967 */;
+import ChatIcon from "ChatIcon" /* 6795 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 7975 */;
+import renderMessageMarkup from "renderMessageMarkup" /* 8587 */;
+import MarkupReactLinkUtils from "MarkupReactLinkUtils" /* 12000 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 13307 */;
+import SearchMediaImage from "SearchMediaImage" /* 19574 */;
+import SearchResultLinkPreviewMarkup from "SearchResultLinkPreviewMarkup" /* 19583 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import SearchMessageStore from "SearchMessageStore" /* 8299 */;
-import SearchConstants from "SearchConstants" /* 9095 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import SearchMessageStore from "SearchMessageStore" /* 8304 */;
+import SearchConstants from "SearchConstants" /* 9106 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -31,9 +31,9 @@ let closure_12;
 let hasOwnProperty;
 let metroRequire;
 let unpackModuleId;
-const f119563 = (type) => {
+const f119753 = (type) => {
   if (Array.isArray(type)) {
-    const item = type.forEach(f119563);
+    const item = type.forEach(f119753);
   } else {
     if ("link" !== type.type) {
       if ("channelMention" !== type.type) {
@@ -43,7 +43,7 @@ const f119563 = (type) => {
           closure_1 = tmp2;
           const _Array = Array;
           if (Array.isArray(content)) {
-            const item1 = content.forEach(f119563);
+            const item1 = content.forEach(f119753);
           } else {
             if ("link" !== content.type) {
               if ("channelMention" !== content.type) {
@@ -68,7 +68,7 @@ const f119563 = (type) => {
       closure_1 = tmp2;
       const _Array2 = Array;
       if (Array.isArray(type)) {
-        const item2 = type.forEach(f119563);
+        const item2 = type.forEach(f119753);
       } else {
         if ("link" !== type.type) {
           if ("channelMention" !== type.type) {
@@ -91,7 +91,7 @@ function getLinkNodeAtIndex(content, diff, fn) {
   let closure_0 = diff;
   let closure_1 = fn;
   if (Array.isArray(content)) {
-    const item = content.forEach(f119563);
+    const item = content.forEach(f119753);
   } else {
     if ("link" !== content.type) {
       if ("channelMention" !== content.type) {
@@ -144,7 +144,7 @@ function LinkParsedGridItem(author) {
     let closure_0 = linkIndex;
     let closure_1 = closure_11;
     if (Array.isArray(type)) {
-      let item = type.forEach(f119563);
+      let item = type.forEach(f119753);
     } else {
       if ("link" !== type.type) {
         if ("channelMention" !== type.type) {
@@ -154,7 +154,7 @@ function LinkParsedGridItem(author) {
             closure_1 = tmp2;
             let _Array = Array;
             if (Array.isArray(content)) {
-              let item1 = content.forEach(f119563);
+              let item1 = content.forEach(f119753);
             } else {
               if ("link" !== content.type) {
                 if ("channelMention" !== content.type) {
@@ -179,7 +179,7 @@ function LinkParsedGridItem(author) {
         closure_1 = tmp2;
         let _Array2 = Array;
         if (Array.isArray(type)) {
-          let item2 = type.forEach(f119563);
+          let item2 = type.forEach(f119753);
         } else {
           if ("link" !== type.type) {
             if ("channelMention" !== type.type) {

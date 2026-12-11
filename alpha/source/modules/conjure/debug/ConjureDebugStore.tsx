@@ -1,16 +1,16 @@
-// Module ID: 7854
-// Function ID: 7855
+// Module ID: 7859
+// Function ID: 7860
 // Name: ConjureDebugStore
-// Dependencies: [504, 7855, 7856, 572, 2]
+// Dependencies: [504, 7860, 7861, 572, 2]
 
-// Module 7854 (ConjureDebugStore)
+// Module 7859 (ConjureDebugStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjurePerfTraceBatches from "ConjurePerfTraceBatches" /* 7855 */;
-import ConjureUsageTypes from "ConjureUsageTypes" /* 7856 */;
+import ConjurePerfTraceBatches from "ConjurePerfTraceBatches" /* 7860 */;
+import ConjureUsageTypes from "ConjureUsageTypes" /* 7861 */;
 import size from "module_2" /* 2 */;
 
-let set, set2, set3, set4;
+let set, set2, set3;
 
 let closure_2 = { pending: false, info: null, error: null, observedAt: null };
 let closure_3 = { phase: "idle" };
@@ -219,7 +219,7 @@ let obj = {
         const self5 = this;
         const self6 = this;
         const obj4 = { phase: "failed", reason: "Connection lost before the worker answered", observedAt: date2.toISOString() };
-        set4 = tmp22.set;
+        const set4 = tmp22.set;
         date2 = new Date();
         set4(projectId, obj4);
       }

@@ -1,19 +1,19 @@
-// Module ID: 5865
-// Function ID: 5866
+// Module ID: 5868
+// Function ID: 5869
 // Name: experiment
-// Dependencies: [32, 1198, 1227, 1228, 5866, 5867, 2]
+// Dependencies: [32, 1198, 1227, 1228, 5869, 5870, 2]
 
-// Module 5865 (experiment)
+// Module 5868 (experiment)
 import _mod1198 from "module_1198" /* 1198 */;
 import timestamp from "timestamp" /* 1227 */;
 import wrappers from "wrappers" /* 1228 */;
-import rules from "rules" /* 5866 */;
-import duration from "duration" /* 5867 */;
+import rules from "rules" /* 5869 */;
+import duration from "duration" /* 5870 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let internalBinaryWrite5, internalBinaryWrite6, internalBinaryWrite7, internalBinaryWrite8, internalBinaryWrite9;
+let internalBinaryWrite5, internalBinaryWrite6, internalBinaryWrite7, internalBinaryWrite8;
 
 let tmp;
 let tmp2;
@@ -591,7 +591,7 @@ class Experiment$Type extends MessageType {
       } while (num33 < length5);
     }
     if (id.debugConfig) {
-      internalBinaryWrite9 = bucket_AllocationExposureModeType.internalBinaryWrite;
+      const internalBinaryWrite9 = bucket_AllocationExposureModeType.internalBinaryWrite;
       const debugConfig = id.debugConfig;
       const tagResult31 = tag.tag(30, _mod1198.WireType.LengthDelimited);
       const internalBinaryWrite9Result = internalBinaryWrite9(debugConfig, tagResult31.fork(), writeUnknownFields);

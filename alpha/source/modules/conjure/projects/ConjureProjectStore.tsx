@@ -1,13 +1,13 @@
-// Module ID: 5421
-// Function ID: 5422
+// Module ID: 5425
+// Function ID: 5426
 // Name: ConjureProjectStore
-// Dependencies: [32, 1389, 5422, 504, 572, 2]
+// Dependencies: [32, 1389, 5426, 504, 572, 2]
 // Exports: canPublishProject, canRemixProject
 
-// Module 5421 (ConjureProjectStore)
+// Module 5425 (ConjureProjectStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5422 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5426 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
@@ -75,7 +75,6 @@ let obj = null;
 const set4 = new Set();
 const map5 = new Map();
 let unattempted = "unattempted";
-unattempted = "unattempted";
 const Store = get_initializedDefault.Store;
 class ConjureProjectStore extends Store {
   initialize() {
@@ -231,9 +230,6 @@ class ConjureProjectStore extends Store {
   getOwnedProjectsFetchState() {
     return unattempted;
   }
-  getSharedWithMeProjectsFetchState() {
-    return unattempted;
-  }
   isConjureProjectApplication(applicationId) {
     let tmp = null != applicationId;
     if (tmp) {
@@ -297,7 +293,6 @@ obj = {
     obj = null;
     c21 = false;
     unattempted = "unattempted";
-    unattempted = "unattempted";
     maxProjects = null;
     c23 = false;
     map4.clear();
@@ -305,7 +300,6 @@ obj = {
   CONJURE_PROJECTS_FETCH_START: function handleProjectsFetchStart(guildId) {
     guildId = guildId.guildId;
     if (null == guildId) {
-      unattempted = "loading";
       unattempted = "loading";
       c15 = false;
     } else {
@@ -402,7 +396,6 @@ obj = {
       let addResult = set4.add(guildId);
       const result1 = map5.set(guildId, "success");
     } else {
-      unattempted = "success";
       c21 = true;
       unattempted = "success";
       ({ type: "success", fetchedAt: Date.now() });
@@ -412,7 +405,6 @@ obj = {
   CONJURE_PROJECTS_FETCH_FAIL: function handleProjectsFetchFail(guildId) {
     guildId = guildId.guildId;
     if (null == guildId) {
-      unattempted = "error";
       unattempted = "error";
       ({ type: "error", fetchedAt: Date.now() });
       const _Date = Date;
@@ -641,7 +633,7 @@ export function canPublishProject(project) {
     let result = obj.isProjectGuildCollaborationEnabled(project) && null != project.guild_id;
     const tmp4 = require;
     if (result) {
-      const tmp4Result = tmp4(5422);
+      const tmp4Result = tmp4(5426);
       result = tmp4Result.isFullConjureProjectRecord(project);
     }
     tmp3 = result;
@@ -661,7 +653,7 @@ export function canRemixProject(project) {
     let result = obj.isProjectGuildCollaborationEnabled(project) && null != project.guild_id;
     const tmp4 = require;
     if (result) {
-      const tmp4Result = tmp4(5422);
+      const tmp4Result = tmp4(5426);
       result = tmp4Result.isFullConjureProjectRecord(project);
     }
     isProjectPublicResult = result;

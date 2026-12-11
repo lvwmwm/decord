@@ -1,12 +1,12 @@
-// Module ID: 18646
-// Function ID: 18647
+// Module ID: 18668
+// Function ID: 18669
 // Name: usePreloadedGuildAsset
-// Dependencies: [32, 19, 6704, 2029, 2]
+// Dependencies: [32, 19, 6709, 2029, 2]
 // Exports: default
 
-// Module 18646 (usePreloadedGuildAsset)
+// Module 18668 (usePreloadedGuildAsset)
 import react_nativeDefault from "react-native" /* 2029 */;
-import useRefValueDefault from "useRefValue" /* 6704 */;
+import useRefValueDefault from "useRefValue" /* 6709 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;

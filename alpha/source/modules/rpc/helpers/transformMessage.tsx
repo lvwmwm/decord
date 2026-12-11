@@ -1,19 +1,19 @@
-// Module ID: 14325
-// Function ID: 14326
+// Module ID: 14342
+// Function ID: 14343
 // Name: transformMessage
-// Dependencies: [1408, 5087, 5180, 1389, 1071, 14326, 2123, 1257, 6718, 6543, 7783, 2]
+// Dependencies: [1408, 5091, 5184, 1389, 1071, 14343, 2123, 1257, 6723, 6546, 7788, 2]
 // Exports: transformMessageRecord, transformServerMessage
 
-// Module 14325 (transformMessage)
+// Module 14342 (transformMessage)
 import Constants from "Constants" /* 1071 */;
 import Server from "Server" /* 2123 */;
-import useMessageAuthor from "useMessageAuthor" /* 6543 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6718 */;
-import transformUserDefault from "transformUser" /* 7783 */;
-import getRemoteIconURLDefault from "getRemoteIconURL" /* 14326 */;
+import useMessageAuthor from "useMessageAuthor" /* 6546 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6723 */;
+import transformUserDefault from "transformUser" /* 7788 */;
+import getRemoteIconURLDefault from "getRemoteIconURL" /* 14343 */;
 import UserRecord from "UserRecord" /* 1408 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import RelationshipStore from "RelationshipStore" /* 5180 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import RelationshipStore from "RelationshipStore" /* 5184 */;
 import UserStore from "UserStore" /* 1389 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -21,7 +21,7 @@ let images, results;
 
 let tmp;
 const GlobalUtils = tmp(1257);
-const f107566 = (emoji) => {
+const f107712 = (emoji) => {
   let id;
   let obj2;
   const obj = { emoji: obj2 };
@@ -447,7 +447,7 @@ export function transformMessageRecord(id) {
       return items;
     }),
     components: found1,
-    reactions: mapped2.map(f107566),
+    reactions: mapped2.map(f107712),
     nonce: null,
     pinned: null,
     webhook_id: null,
@@ -690,7 +690,7 @@ export function transformServerMessage(message) {
   mapped1 = undefined;
   if (null != message.reactions) {
     const reactions = message.reactions;
-    mapped1 = reactions.map(f107566);
+    mapped1 = reactions.map(f107712);
   }
   ({ nonce: obj.nonce, pinned: obj.pinned, webhook_id: obj.webhook_id, type: obj.type, activity: obj.activity, application: obj.application, application_id: obj.application_id, message_reference: obj.message_reference, flags: obj.flags, sticker_items: obj.sticker_items, poll: obj.poll } = message);
   tmp12 = undefined;

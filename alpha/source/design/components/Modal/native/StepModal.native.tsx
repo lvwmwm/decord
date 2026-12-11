@@ -1,19 +1,19 @@
-// Module ID: 12360
-// Function ID: 12361
+// Module ID: 12377
+// Function ID: 12378
 // Name: StepModal
-// Dependencies: [32, 19, 17, 21, 5238, 1634, 6879, 12132, 12361, 2]
+// Dependencies: [32, 19, 17, 21, 5242, 1634, 6884, 12145, 12378, 2]
 // Exports: StepModal
 
-// Module 12360 (StepModal)
+// Module 12377 (StepModal)
 import react_native from "react-native" /* 17 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import NavigatorHeader from "NavigatorHeader" /* 6879 */;
-import Modal2 from "Modal" /* 12132 */;
-import ModalStepIndicator2 from "ModalStepIndicator" /* 12361 */;
+import NavigatorHeader from "NavigatorHeader" /* 6884 */;
+import Modal2 from "Modal" /* 12145 */;
+import ModalStepIndicator2 from "ModalStepIndicator" /* 12378 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;

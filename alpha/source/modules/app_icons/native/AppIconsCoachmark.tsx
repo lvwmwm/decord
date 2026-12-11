@@ -1,23 +1,23 @@
-// Module ID: 19850
-// Function ID: 19851
+// Module ID: 19881
+// Function ID: 19882
 // Name: AppIconsCoachmark
-// Dependencies: [19, 17, 1389, 5084, 21, 5238, 575, 504, 2180, 5668, 7647, 5955, 19851, 1188, 10060, 5759, 1113, 5773, 14067, 2]
+// Dependencies: [19, 17, 1389, 5088, 21, 5242, 575, 504, 2180, 5671, 7652, 5958, 19882, 1188, 10071, 5762, 1113, 5776, 14084, 2]
 // Exports: default
 
-// Module 19850 (AppIconsCoachmark)
+// Module 19881 (AppIconsCoachmark)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5084 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
-import FastImageDefault from "FastImage" /* 5955 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10060 */;
-import AppIconUtils from "AppIconUtils" /* 14067 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 19851 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5088 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10071 */;
+import AppIconUtils from "AppIconUtils" /* 14084 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 19882 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -70,7 +70,7 @@ export default function AppIconsCoachmarkActionSheet(markAsDismissed) {
     children: items4
   };
   const obj4 = { style: tmp.info, children: items2 };
-  const BottomSheet = markAsDismissed(7647).BottomSheet;
+  const BottomSheet = markAsDismissed(7652).BottomSheet;
   const obj5 = { source: AssetRegistryDefault2, style: tmp.image };
   const tmp10 = FastImageDefault;
   items2 = [closure_7(tmp10, obj5), , ];
@@ -79,12 +79,12 @@ export default function AppIconsCoachmarkActionSheet(markAsDismissed) {
   const Icon = markAsDismissed(1188).Icon;
   items3 = [closure_7(Icon, obj7), ];
   const obj8 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.string(markAsDismissed(1113).t.EfA4Cq) };
-  const Text = markAsDismissed(5759).Text;
+  const Text = markAsDismissed(5762).Text;
   intl = markAsDismissed(1113).intl;
   items3[1] = closure_7(Text, obj8);
   items2[1] = closure_8(View, obj6);
   const obj9 = { variant: "body-md/normal", color: "text-default", style: tmp.subtitle, children: stringResult };
-  const Text2 = markAsDismissed(5759).Text;
+  const Text2 = markAsDismissed(5762).Text;
   const intl2 = markAsDismissed(1113).intl;
   const string = intl2.string;
   const t = markAsDismissed(1113).t;
@@ -108,11 +108,11 @@ export default function AppIconsCoachmarkActionSheet(markAsDismissed) {
       const result = obj2.navigateToAppIconSettings();
     }
   };
-  const Button = tmp2(5773).Button;
+  const Button = tmp2(5776).Button;
   intl3 = tmp2(1113).intl;
   items5 = [closure_7(Button, obj11), ];
   const obj12 = { variant: "secondary", text: intl4.string(tmp2(1113).t.iSrIIZ), onPress: callback };
-  const Button2 = tmp2(5773).Button;
+  const Button2 = tmp2(5776).Button;
   intl4 = tmp2(1113).intl;
   items5[1] = closure_7(Button2, obj12);
   items4[1] = closure_8(View, obj10);

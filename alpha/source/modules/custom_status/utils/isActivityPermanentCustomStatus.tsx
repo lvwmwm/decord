@@ -1,11 +1,11 @@
-// Module ID: 18302
-// Function ID: 18303
+// Module ID: 18323
+// Function ID: 18324
 // Name: isActivityPermanentCustomStatus
-// Dependencies: [5621, 2]
+// Dependencies: [5624, 2]
 // Exports: isActivityPermanentCustomStatus
 
-// Module 18302 (isActivityPermanentCustomStatus)
-import ActivityTypes from "ActivityTypes" /* 5621 */;
+// Module 18323 (isActivityPermanentCustomStatus)
+import ActivityTypes from "ActivityTypes" /* 5624 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/custom_status/utils/isActivityPermanentCustomStatus.tsx");

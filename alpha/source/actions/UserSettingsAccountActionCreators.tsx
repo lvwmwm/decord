@@ -1,19 +1,19 @@
-// Module ID: 7350
-// Function ID: 7351
+// Module ID: 7355
+// Function ID: 7356
 // Name: UserSettingsAccountActionCreators
-// Dependencies: [5, 1071, 5910, 572, 1287, 5907, 1099, 1411, 510, 6610, 7351, 7353, 7355, 2]
+// Dependencies: [5, 1071, 5913, 572, 1287, 5910, 1099, 1411, 510, 6613, 7356, 7358, 7360, 2]
 // Exports: accountDetailsClose, accountDetailsInit, clearErrors, disableAccount, getHarvestStatus, requestHarvest, resetAccount, resetAllPending, resetAllTryItOut, resetAndCloseUserProfileForm, resetPendingAccountChanges, resetPendingLegacyUsernameDisabled, resetPendingPrimaryGuildChanges, saveAccountChanges, saveProfileAndAccountChanges, updateAccount
 
-// Module 7350 (UserSettingsAccountActionCreators)
+// Module 7355 (UserSettingsAccountActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1099 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5907 */;
-import trackUserAvatarUpdated from "trackUserAvatarUpdated" /* 7353 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7355 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5910 */;
+import trackUserAvatarUpdated from "trackUserAvatarUpdated" /* 7358 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7360 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
-import PushNotificationConstants from "PushNotificationConstants" /* 5910 */;
+import PushNotificationConstants from "PushNotificationConstants" /* 5913 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -38,7 +38,7 @@ let body = function _saveProfileAndAccountRequest() {
       if (closure_1 === undefined) {
         obj6 = {};
       }
-      await "formatToPlainString";
+      await "format";
       const HTTP = closure_131_0(closure_131_2[4]).HTTP;
       const request = { url: closure_131_4.ME, oldFormErrors: true, body, headers: obj6.headers, rejectWithError: obj15.rejectWithMigratedError() };
       const patch = HTTP.patch;
@@ -190,8 +190,8 @@ export function saveProfileAndAccountChanges(avatar) {
     user.push_voip_provider = tmp15;
     user.push_voip_token = value2;
   }
-  const obj4 = { headers: tmpResult.buildHeadersForMd5({ [avatar(7351).SafetyScannedUploadSurface.USER_DEFAULT_PROFILE_AVATAR]: avatarOriginalMd5 }) };
-  tmpResult = tmp(6610);
+  const obj4 = { headers: tmpResult.buildHeadersForMd5({ [avatar(7356).SafetyScannedUploadSurface.USER_DEFAULT_PROFILE_AVATAR]: avatarOriginalMd5 }) };
+  tmpResult = tmp(6613);
   const promise = saveProfileAndAccountRequest(user, obj4);
   return promise.then((result) => {
     const obj = DispatcherDefault;

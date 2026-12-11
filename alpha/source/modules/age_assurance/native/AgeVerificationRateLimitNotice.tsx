@@ -1,13 +1,13 @@
-// Module ID: 8096
-// Function ID: 8097
+// Module ID: 8101
+// Function ID: 8102
 // Name: AgeVerificationRateLimitNotice
-// Dependencies: [19, 21, 8085, 8092, 1113, 3601, 2]
+// Dependencies: [19, 21, 8090, 8097, 1113, 3603, 2]
 // Exports: default
 
-// Module 8096 (AgeVerificationRateLimitNotice)
+// Module 8101 (AgeVerificationRateLimitNotice)
 import Fragment from "Fragment" /* 21 */;
-import _modDef3601 from "module_3601" /* 3601 */;
-import AgeVerificationRateLimit from "AgeVerificationRateLimit" /* 8085 */;
+import _modDef3603 from "module_3603" /* 3603 */;
+import AgeVerificationRateLimit from "AgeVerificationRateLimit" /* 8090 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -18,9 +18,9 @@ export default function AgeVerificationRateLimitNotice() {
   let tmp3 = null;
   const obj = AgeVerificationRateLimit;
   if (obj.useIsAgeVerificationRateLimited()) {
-    const InlineNotice = tmp(8092).InlineNotice;
+    const InlineNotice = tmp(8097).InlineNotice;
     const intl = tmp(1113).intl;
-    tmp3 = <InlineNotice type="warning" message={intl.string(_modDef3601.ltj4So)} role="status" />;
+    tmp3 = <InlineNotice type="warning" message={intl.string(_modDef3603.ltj4So)} role="status" />;
   }
   return tmp3;
 };

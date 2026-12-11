@@ -1,14 +1,14 @@
-// Module ID: 17913
-// Function ID: 17914
+// Module ID: 17934
+// Function ID: 17935
 // Name: ArrowSmallDownIcon
-// Dependencies: [19, 21, 575, 5954, 17914, 2]
+// Dependencies: [19, 21, 575, 5957, 17935, 2]
 // Exports: ArrowSmallDownIcon
 
-// Module 17913 (ArrowSmallDownIcon)
+// Module 17934 (ArrowSmallDownIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5954 */;
-import AssetRegistry from "AssetRegistry" /* 17914 */;
+import BaseIconImage2 from "BaseIconImage" /* 5957 */;
+import AssetRegistry from "AssetRegistry" /* 17935 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

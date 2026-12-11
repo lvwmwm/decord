@@ -1,23 +1,23 @@
-// Module ID: 16928
-// Function ID: 16929
+// Module ID: 16947
+// Function ID: 16948
 // Name: FamilyCenterActivityItemPreview
-// Dependencies: [19, 17, 8847, 21, 5238, 16927, 575, 5955, 8832, 8871, 8835, 13104, 10128, 8748, 2118, 2115, 2]
+// Dependencies: [19, 17, 8858, 21, 5242, 16946, 575, 5958, 8843, 8882, 8846, 13121, 10137, 8759, 2118, 2115, 2]
 // Exports: default
 
-// Module 16928 (FamilyCenterActivityItemPreview)
+// Module 16947 (FamilyCenterActivityItemPreview)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import utils from "utils" /* 2115 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
-import FastImageDefault from "FastImage" /* 5955 */;
-import NameplateUtils from "NameplateUtils" /* 8832 */;
-import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 8835 */;
-import ProfileFrameConstants from "ProfileFrameConstants" /* 8847 */;
-import useMaybeFetchProfileFrameDefault from "useMaybeFetchProfileFrame" /* 8871 */;
-import FamilyCenterActivityPurchaseRowUtils from "FamilyCenterActivityPurchaseRowUtils" /* 16927 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import NameplateUtils from "NameplateUtils" /* 8843 */;
+import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 8846 */;
+import ProfileFrameConstants from "ProfileFrameConstants" /* 8858 */;
+import useMaybeFetchProfileFrameDefault from "useMaybeFetchProfileFrame" /* 8882 */;
+import FamilyCenterActivityPurchaseRowUtils from "FamilyCenterActivityPurchaseRowUtils" /* 16946 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 let size;
@@ -85,9 +85,9 @@ function SubscriptionPreview(arg0) {
   } else {
     const obj4 = FamilyCenterActivityPurchaseRowUtils;
     if (obj4.isGuildBoostSubscription(subscriptionPlanId)) {
-      let NitroWheelIcon = tmp5(10128).BoostGemIcon;
+      let NitroWheelIcon = tmp5(10137).BoostGemIcon;
     } else {
-      NitroWheelIcon = tmp5(8748).NitroWheelIcon;
+      NitroWheelIcon = tmp5(8759).NitroWheelIcon;
     }
     return <tmp8 style={styles.purchasePlaceholder}>{null}</tmp8>;
   }

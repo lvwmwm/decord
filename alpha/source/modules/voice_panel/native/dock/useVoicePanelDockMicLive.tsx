@@ -1,13 +1,13 @@
-// Module ID: 18808
-// Function ID: 18809
+// Module ID: 18834
+// Function ID: 18835
 // Name: useVoicePanelDockMicLive
-// Dependencies: [19, 5087, 504, 11685, 13417, 13418, 1659, 5785, 2]
+// Dependencies: [19, 5091, 504, 11697, 13434, 13435, 1659, 5788, 2]
 // Exports: default
 
-// Module 18808 (useVoicePanelDockMicLive)
-import timing_timing from "timing/timing" /* 5785 */;
+// Module 18834 (useVoicePanelDockMicLive)
+import timing_timing from "timing/timing" /* 5788 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

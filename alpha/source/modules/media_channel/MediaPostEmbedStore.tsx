@@ -1,9 +1,9 @@
-// Module ID: 11815
-// Function ID: 11816
+// Module ID: 11828
+// Function ID: 11829
 // Name: MediaPostEmbedStore
 // Dependencies: [504, 572, 2]
 
-// Module 11815 (MediaPostEmbedStore)
+// Module 11828 (MediaPostEmbedStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

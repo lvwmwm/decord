@@ -1,16 +1,16 @@
-// Module ID: 10116
-// Function ID: 10117
+// Module ID: 10125
+// Function ID: 10126
 // Name: NativePaymentHooks
-// Dependencies: [5, 32, 19, 502, 6037, 3, 504, 12, 10117, 2193, 2]
+// Dependencies: [5, 32, 19, 502, 6040, 3, 504, 12, 10126, 2193, 2]
 // Exports: useCancelSubscription, useCreateSubscription, useGoogleSkuIds, useLoadedGoogleSkuIds, useMobileStoreFront, useNativeIAPPayments, useResubscribeSubscription
 
-// Module 10116 (NativePaymentHooks)
+// Module 10125 (NativePaymentHooks)
 import LoggerDefault from "Logger" /* 3 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import IAPStore from "IAPStore" /* 6037 */;
+import IAPStore from "IAPStore" /* 6040 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -53,7 +53,6 @@ function useGoogleSkuIds(memo2, arg1, arg2) {
       return obj(...arguments);
     }
     let obj = function _fetch() {
-      let logger;
       obj = _asyncToGenerator(async (arg0, value) => {
         let obj4;
         let v3;
@@ -67,7 +66,7 @@ function useGoogleSkuIds(memo2, arg1, arg2) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -127,7 +126,7 @@ function useGoogleSkuIds(memo2, arg1, arg2) {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           } catch (tmp30) {
             closure_2 = tmp30;
             if (0 === c3) {

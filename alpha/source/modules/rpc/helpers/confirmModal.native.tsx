@@ -1,12 +1,12 @@
-// Module ID: 16380
-// Function ID: 16381
+// Module ID: 16398
+// Function ID: 16399
 // Name: confirmModal
-// Dependencies: [19, 21, 5681, 5685, 1113, 2]
+// Dependencies: [19, 21, 5684, 5688, 1113, 2]
 // Exports: openFrameConfirmModal
 
-// Module 16380 (confirmModal)
-import useAlertStore from "useAlertStore" /* 5681 */;
-import AlertModal2 from "AlertModal" /* 5685 */;
+// Module 16398 (confirmModal)
+import useAlertStore from "useAlertStore" /* 5684 */;
+import AlertModal2 from "AlertModal" /* 5688 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -48,7 +48,7 @@ export function openFrameConfirmModal(arg0) {
   tmp6 = React3;
   tmp7 = _false;
   if ("confirm" === type) {
-    const AlertActionButton = tmp(5685).AlertActionButton;
+    const AlertActionButton = tmp(5688).AlertActionButton;
     if (cancelText == null) {
       const intl = tmp(1113).intl;
       cancelText = intl.string(tmp(1113).t["ETE/oC"]);

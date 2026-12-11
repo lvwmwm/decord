@@ -1,17 +1,17 @@
-// Module ID: 6573
-// Function ID: 6574
+// Module ID: 6576
+// Function ID: 6577
 // Name: FileUtils
-// Dependencies: [5109, 1389, 1071, 1391, 12, 6574, 2180, 6568, 1113, 5918, 2]
+// Dependencies: [5113, 1389, 1071, 1391, 12, 6577, 2180, 6571, 1113, 5921, 2]
 // Exports: classifyFile, classifyFileName, fileUploadLimitRoadblockDescription, makeFile, maxFileSize, sizeString, transformNativeFile, uploadSumTooLarge
 
-// Module 6573 (FileUtils)
+// Module 6576 (FileUtils)
 import _modDef12 from "module_12" /* 12 */;
 import intl2 from "intl" /* 1113 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
-import FileSizeUtils from "FileSizeUtils" /* 5918 */;
-import UploadUtils from "UploadUtils" /* 6568 */;
-import _modDef6574 from "module_6574" /* 6574 */;
-import GuildStore from "GuildStore" /* 5109 */;
+import FileSizeUtils from "FileSizeUtils" /* 5921 */;
+import UploadUtils from "UploadUtils" /* 6571 */;
+import _modDef6577 from "module_6577" /* 6577 */;
+import GuildStore from "GuildStore" /* 5113 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
@@ -129,7 +129,7 @@ export function classifyFileName(str, arg1) {
   return str2;
 }
 export function sizeString(currentSize) {
-  const obj = _modDef6574;
+  const obj = _modDef6577;
   return obj.filesize(currentSize);
 }
 export function maxFileSize(guildId) {

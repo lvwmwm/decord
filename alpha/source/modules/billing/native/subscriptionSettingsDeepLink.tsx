@@ -1,13 +1,13 @@
-// Module ID: 15438
-// Function ID: 15439
+// Module ID: 15453
+// Function ID: 15454
 // Name: subscriptionSettingsDeepLink
-// Dependencies: [5, 2185, 1071, 8263, 15439, 5668, 1113, 1258, 5990, 2]
+// Dependencies: [5, 2185, 1071, 8268, 15454, 5671, 1113, 1258, 5993, 2]
 // Exports: openSubscriptionSettingsFromDeepLink
 
-// Module 15438 (subscriptionSettingsDeepLink)
+// Module 15453 (subscriptionSettingsDeepLink)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5990 */;
-import openUserSettings from "openUserSettings" /* 8263 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5993 */;
+import openUserSettings from "openUserSettings" /* 8268 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import SubscriptionStore from "SubscriptionStore" /* 2185 */;
 import Constants from "Constants" /* 1071 */;
@@ -80,7 +80,7 @@ let obj = function _openSubscriptionSettingsFromDeepLink() {
         let obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c3;
@@ -114,7 +114,7 @@ let obj = function _openSubscriptionSettingsFromDeepLink() {
           closure_130_11();
           closure_130_8();
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         } else if (arg0 === 1) {
           c5 = 3;
           throw value;
@@ -142,7 +142,7 @@ let obj = function _openSubscriptionSettingsFromDeepLink() {
             showSubscriptionPicker();
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
         const tmp28 = hasGuild;
         if (tmp28) {

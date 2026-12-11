@@ -1,17 +1,17 @@
-// Module ID: 8625
-// Function ID: 8626
+// Module ID: 8636
+// Function ID: 8637
 // Name: FriendRequestAcceptedSystemMessage
-// Dependencies: [5087, 1389, 8461, 8463, 5238, 575, 1113, 8437, 8626, 8465, 2]
+// Dependencies: [5091, 1389, 8466, 8468, 5242, 575, 1113, 8442, 8637, 8470, 2]
 // Exports: createFriendRequestAcceptedSystemMessage
 
-// Module 8625 (FriendRequestAcceptedSystemMessage)
+// Module 8636 (FriendRequestAcceptedSystemMessage)
 import nativeDefault from "native" /* 575 */;
-import createStyles from "createStyles" /* 5238 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8437 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8461 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8463 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8626 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
+import createStyles from "createStyles" /* 5242 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8442 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8466 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8468 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8637 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
@@ -66,7 +66,7 @@ export function createFriendRequestAcceptedSystemMessage(message) {
             }
             const obj8 = { content: formatToPartsResult, iconUrl: tmp18Result2.getAssetUriForEmbed(AssetRegistryDefault), textColor: tmp6 };
             tmp18Result2 = renderer_EmbedUtils;
-            const merged2 = Object.assign(tmp21(8465)(message));
+            const merged2 = Object.assign(tmp21(8470)(message));
             return obj8;
           }
           const intl = tmp18(1113).intl;

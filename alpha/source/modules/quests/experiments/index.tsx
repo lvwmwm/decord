@@ -1,13 +1,13 @@
-// Module ID: 9856
-// Function ID: 9857
+// Module ID: 9867
+// Function ID: 9868
 // Name: apexExperiment
-// Dependencies: [1453, 9840, 9841, 9857, 2]
+// Dependencies: [1453, 9851, 9852, 9868, 2]
 // Exports: useQuestOrbsMultiplierMarketing
 
-// Module 9856 (apexExperiment)
-import QuestOrbMultiplierHooks from "QuestOrbMultiplierHooks" /* 9840 */;
-import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 9841 */;
-import QuestOrbsMultiplier from "QuestOrbsMultiplier" /* 9857 */;
+// Module 9867 (apexExperiment)
+import QuestOrbMultiplierHooks from "QuestOrbMultiplierHooks" /* 9851 */;
+import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 9852 */;
+import QuestOrbsMultiplier from "QuestOrbsMultiplier" /* 9868 */;
 import ApexExperiment_mod from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

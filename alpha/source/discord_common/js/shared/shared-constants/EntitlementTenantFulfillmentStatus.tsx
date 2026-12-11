@@ -1,9 +1,9 @@
-// Module ID: 15971
-// Function ID: 15972
+// Module ID: 15989
+// Function ID: 15990
 // Name: EntitlementTenantFulfillmentStatus
 // Dependencies: [2]
 
-// Module 15971 (EntitlementTenantFulfillmentStatus)
+// Module 15989 (EntitlementTenantFulfillmentStatus)
 import size from "module_2" /* 2 */;
 
 const obj = { ELIGIBLE_FOR_ATTEMPTS: new Set([2, 5, 9]), ELIGIBLE_FOR_FULFILLMENT: new Set([2, 9]) };

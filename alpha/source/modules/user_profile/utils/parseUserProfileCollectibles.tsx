@@ -1,10 +1,10 @@
-// Module ID: 7849
-// Function ID: 7850
+// Module ID: 7854
+// Function ID: 7855
 // Name: parseUserProfileCollectibles
 // Dependencies: [2118, 2]
 // Exports: default
 
-// Module 7849 (parseUserProfileCollectibles)
+// Module 7854 (parseUserProfileCollectibles)
 import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
 import size from "module_2" /* 2 */;
 
@@ -21,7 +21,7 @@ export default function parseUserProfileCollectibles(collectibles) {
     collectibles1 = collectibles.collectibles;
   }
   if (null == collectibles1) {
-    return { collectibles: "t", profileEffect: "color", profileFrame: "paths" };
+    return { collectibles: "t", profileEffect: "code", profileFrame: "Math" };
   } else {
     const items = [];
     collectibles = collectibles.collectibles;

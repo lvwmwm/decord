@@ -1,16 +1,16 @@
-// Module ID: 6855
-// Function ID: 6856
+// Module ID: 6860
+// Function ID: 6861
 // Name: DragHandle
-// Dependencies: [19, 21, 5238, 12, 6856, 1113, 6857, 2]
+// Dependencies: [19, 21, 5242, 12, 6861, 1113, 6862, 2]
 // Exports: DragHandle
 
-// Module 6855 (DragHandle)
+// Module 6860 (DragHandle)
 import _mod12 from "module_12" /* 12 */;
 import Fragment from "Fragment" /* 21 */;
-import BaseIconButton2 from "BaseIconButton" /* 6856 */;
-import DragIcon from "DragIcon" /* 6857 */;
+import BaseIconButton2 from "BaseIconButton" /* 6861 */;
+import DragIcon from "DragIcon" /* 6862 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

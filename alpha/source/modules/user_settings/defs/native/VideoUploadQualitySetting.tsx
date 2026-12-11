@@ -1,16 +1,16 @@
-// Module ID: 17590
-// Function ID: 17591
+// Module ID: 17611
+// Function ID: 17612
 // Name: VideoUploadQualitySetting
-// Dependencies: [1195, 8475, 504, 17589, 5062, 1113, 11856, 2]
+// Dependencies: [1195, 8480, 504, 17610, 5066, 1113, 11869, 2]
 
-// Module 17590 (VideoUploadQualitySetting)
+// Module 17611 (VideoUploadQualitySetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl4 from "intl" /* 1113 */;
 import UnsyncedUserSettingsStore2 from "UnsyncedUserSettingsStore" /* 1195 */;
-import UserSettings from "UserSettings" /* 5062 */;
-import SettingsConstants from "SettingsConstants" /* 8475 */;
-import UserSettingsText from "UserSettingsText" /* 17589 */;
-import SettingBuilders from "SettingBuilders" /* 11856 */;
+import UserSettings from "UserSettings" /* 5066 */;
+import SettingsConstants from "SettingsConstants" /* 8480 */;
+import UserSettingsText from "UserSettingsText" /* 17610 */;
+import SettingBuilders from "SettingBuilders" /* 11869 */;
 import size from "module_2" /* 2 */;
 
 const UnsyncedUserSettingsStore = UnsyncedUserSettingsStore2;

@@ -1,16 +1,16 @@
-// Module ID: 11044
-// Function ID: 11045
+// Module ID: 11055
+// Function ID: 11056
 // Name: UploaderBase
-// Dependencies: [5, 1071, 5243, 3, 568, 12, 6614, 6575, 6576, 2]
+// Dependencies: [5, 1071, 5247, 3, 568, 12, 6617, 6578, 6579, 2]
 
-// Module 11044 (UploaderBase)
+// Module 11055 (UploaderBase)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
 import _mod568 from "module_568" /* 568 */;
 import Constants from "Constants" /* 1071 */;
-import MessageConstants from "MessageConstants" /* 5243 */;
-import uploader_UploadUtils from "uploader/UploadUtils" /* 6575 */;
-import UploadTargets from "UploadTargets" /* 6614 */;
+import MessageConstants from "MessageConstants" /* 5247 */;
+import uploader_UploadUtils from "uploader/UploadUtils" /* 6578 */;
+import UploadTargets from "UploadTargets" /* 6617 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -90,7 +90,7 @@ class UploaderBase extends EventEmitter {
     };
     let obj = _modDef12;
     tmp3.id = obj.uniqueId("Uploader");
-    tmp3._file = { id: tmp3.id, currentSize: 0, totalPreCompressionSize: 0, compressionProgress: 0, progress: 0, rate: 0, hasImage: false, hasVideo: false, attachmentsCount: 0, items: "round" };
+    tmp3._file = { id: tmp3.id, currentSize: 0, totalPreCompressionSize: 0, compressionProgress: 0, progress: 0, rate: 0, hasImage: false, hasVideo: false, attachmentsCount: 0, items: "backgroundColor" };
     return tmp3;
   }
   _fileSize() {
@@ -127,7 +127,7 @@ class UploaderBase extends EventEmitter {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c7;
@@ -410,7 +410,7 @@ class UploaderBase extends EventEmitter {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -466,7 +466,7 @@ class UploaderBase extends EventEmitter {
             }
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp28) {
           c3 = 3;
           throw tmp28;

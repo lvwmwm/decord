@@ -1,10 +1,10 @@
-// Module ID: 18249
-// Function ID: 18250
+// Module ID: 18270
+// Function ID: 18271
 // Name: TabsPerformanceTracker
 // Dependencies: [19, 1071, 3, 1258, 1712, 2]
 // Exports: trackTabPressed, useTrackTabPerformance
 
-// Module 18249 (TabsPerformanceTracker)
+// Module 18270 (TabsPerformanceTracker)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -29,7 +29,6 @@ export function trackTabPressed(arg0) {
 export function useTrackTabPerformance(GUILDS) {
   let items = [GUILDS];
   const layoutEffect = react.useLayoutEffect(() => {
-    let logger;
     let tab;
     let tmp10;
     let tmp11;
@@ -84,7 +83,6 @@ export function useTrackTabPerformance(GUILDS) {
   }, items);
   let items1 = [GUILDS];
   const effect = react.useEffect(() => {
-    let logger;
     let tab;
     let tmp10;
     let tmp11;

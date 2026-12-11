@@ -1,9 +1,9 @@
-// Module ID: 5890
-// Function ID: 5891
+// Module ID: 5893
+// Function ID: 5894
 // Name: CountryCodesISO3to2
 // Dependencies: [2]
 
-// Module 5890 (CountryCodesISO3to2)
+// Module 5893 (CountryCodesISO3to2)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CountryCodesISO3to2.tsx");

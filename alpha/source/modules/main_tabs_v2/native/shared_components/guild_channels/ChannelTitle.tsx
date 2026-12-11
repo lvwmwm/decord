@@ -1,14 +1,14 @@
-// Module ID: 19534
-// Function ID: 19535
+// Module ID: 19565
+// Function ID: 19566
 // Name: guild_channels/ChannelTitle
-// Dependencies: [19, 6098, 21, 5238, 575, 10936, 5759, 2]
+// Dependencies: [19, 6101, 21, 5242, 575, 10947, 5762, 2]
 
-// Module 19534 (guild_channels/ChannelTitle)
+// Module 19565 (guild_channels/ChannelTitle)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import ReadStateConstants from "ReadStateConstants" /* 6098 */;
+import ReadStateConstants from "ReadStateConstants" /* 6101 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const UnreadSetting = ReadStateConstants.UnreadSetting;

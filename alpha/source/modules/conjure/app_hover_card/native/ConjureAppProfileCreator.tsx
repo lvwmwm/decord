@@ -1,17 +1,17 @@
-// Module ID: 13898
-// Function ID: 13899
+// Module ID: 13915
+// Function ID: 13916
 // Name: ConjureAppProfileCreator
-// Dependencies: [19, 17, 21, 5238, 575, 5293, 1113, 4379, 5810, 1188, 5759, 2]
+// Dependencies: [19, 17, 21, 5242, 575, 5297, 1113, 4381, 5813, 1188, 5762, 2]
 // Exports: default
 
-// Module 13898 (ConjureAppProfileCreator)
+// Module 13915 (ConjureAppProfileCreator)
 import nativeDefault from "native" /* 575 */;
-import _modDef4379 from "module_4379" /* 4379 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5810 */;
+import _modDef4381 from "module_4381" /* 4381 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -41,13 +41,13 @@ export default function ConjureAppProfileCreator(creator) {
   creator = creator.creator;
   ({ guildId, onClose: importDefault } = creator);
   const tmp = closure_7();
-  let obj = creator(5293);
+  let obj = creator(5297);
   const name = obj.getName(creator);
   const obj2 = { style: tmp.footer, children: closure_6(closure_3, obj3) };
   obj3 = {
     style: tmp.creator,
     accessibilityRole: "button",
-    accessibilityLabel: intl.formatToPlainString(_modDef4379.ThorDA, { name }),
+    accessibilityLabel: intl.formatToPlainString(_modDef4381.ThorDA, { name }),
     onPress() {
       importDefault();
       const obj = { userId: creator.id };
@@ -60,11 +60,11 @@ export default function ConjureAppProfileCreator(creator) {
   const Avatar = creator(1188).Avatar;
   items = [closure_5(Avatar, obj4), ];
   const obj5 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 1, style: tmp.text, children: format(ThorDA, obj6) };
-  const Text = tmp2(5759).Text;
+  const Text = tmp2(5762).Text;
   const intl2 = tmp2(1113).intl;
   format = intl2.format;
-  obj6 = { name: closure_5(creator(5759).Text, { variant: "body-sm/normal", color: "text-strong", children: name }, "name") };
-  ThorDA = _modDef4379.ThorDA;
+  obj6 = { name: closure_5(creator(5762).Text, { variant: "body-sm/normal", color: "text-strong", children: name }, "name") };
+  ThorDA = _modDef4381.ThorDA;
   items[1] = closure_5(Text, obj5);
   return closure_5(closure_4, obj2);
 };

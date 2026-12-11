@@ -1,9 +1,9 @@
-// Module ID: 9924
-// Function ID: 9925
+// Module ID: 9935
+// Function ID: 9936
 // Name: HomeIndicator
 // Dependencies: [19, 17, 560, 1265, 1381, 1646, 2]
 
-// Module 9924 (HomeIndicator)
+// Module 9935 (HomeIndicator)
 import react_native from "react-native" /* 17 */;
 import react from "react" /* 19 */;
 import module_560 from "module_560" /* 560 */;

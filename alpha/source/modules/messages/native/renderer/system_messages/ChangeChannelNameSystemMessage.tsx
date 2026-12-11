@@ -1,20 +1,20 @@
-// Module ID: 8484
-// Function ID: 8485
+// Module ID: 8489
+// Function ID: 8490
 // Name: ChangeChannelNameSystemMessage
-// Dependencies: [5087, 8454, 8461, 8463, 1113, 8465, 8468, 2]
+// Dependencies: [5091, 8459, 8466, 8468, 1113, 8470, 8473, 2]
 // Exports: createChangeChannelNameSystemMessage
 
-// Module 8484 (ChangeChannelNameSystemMessage)
+// Module 8489 (ChangeChannelNameSystemMessage)
 import intl3 from "intl" /* 1113 */;
-import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8454 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8461 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8463 */;
-import MessageAccessibilityActions from "MessageAccessibilityActions" /* 8468 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
+import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8459 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8466 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8468 */;
+import MessageAccessibilityActions from "MessageAccessibilityActions" /* 8473 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;
-const createCommonMessageDefault = tmp2(8465);
+const createCommonMessageDefault = tmp2(8470);
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/ChangeChannelNameSystemMessage.tsx");
 
 export function createChangeChannelNameSystemMessage(message) {
@@ -42,6 +42,16 @@ export function createChangeChannelNameSystemMessage(message) {
   if (flag == null) {
     flag = false;
   }
+  let flag2;
+  if (channel != null) {
+    const isThread = channel.isThread;
+    if (isThread != null) {
+      flag2 = isThread();
+    }
+  }
+  if (flag2 == null) {
+    flag2 = false;
+  }
   if ("" === message.content) {
     rk0be9 = tmp5(1113).t.hToFyf;
   } else {
@@ -59,14 +69,20 @@ export function createChangeChannelNameSystemMessage(message) {
     obj3 = { action: "bindOpenGdmCustomizeActionSheet", linkColor, messageChannelId: message.channel_id };
     formatToPartsResult = formatToParts(rk0be9, obj2);
   } else {
+    let prop;
     const isForumPost = message.isForumPost;
     const t = tmp5(1113).t;
+    if (isForumPost) {
+      prop = t["qa0e/n"];
+    } else {
+      prop = flag2 ? t.yREUp4 : t.XCPMEG;
+    }
     const obj4 = { username: messageAuthorWithProcessedColor.nick, usernameOnClick: tmp7, channelName: message.content };
-    formatToPartsResult = formatToParts(isForumPost ? t["qa0e/n"] : t.XCPMEG, obj4);
+    formatToPartsResult = formatToParts(prop, obj4);
   }
   const obj5 = { content: formatToPartsResult };
   const merged = Object.assign(tmp9);
-  let tmp13;
+  let tmp14;
   if (flag) {
     let accessibilityActions = tmp9.accessibilityActions;
     if (accessibilityActions == null) {
@@ -78,8 +94,8 @@ export function createChangeChannelNameSystemMessage(message) {
     const arraySpreadResult = HermesBuiltin.arraySpread(items, accessibilityActions, 0);
     intl2 = tmp5(1113).intl;
     items[arraySpreadResult] = obj7;
-    tmp13 = obj6;
+    tmp14 = obj6;
   }
-  const merged1 = Object.assign(tmp13);
+  const merged1 = Object.assign(tmp14);
   return obj5;
 }

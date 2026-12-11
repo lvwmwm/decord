@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/timestamp_autocomplete", scales: [1], hash: "f6764f9143f26dbf4c1d107fd40d88f9", name: "TimestampEditor.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcw==", scales: [1], hash: "781ef23408eb5e5bdae34678f8751b56", name: "zh-CN.messages.781ef23408eb5e5bdae34678f8751b56.compiled.messages", type: "jsona" });

@@ -1,13 +1,13 @@
-// Module ID: 19109
-// Function ID: 19110
+// Module ID: 19136
+// Function ID: 19137
 // Name: ConjureEffortTiers
-// Dependencies: [109, 19110, 1113, 4379, 19111, 2]
+// Dependencies: [109, 19137, 1113, 4381, 19138, 2]
 // Exports: conjureCanPickModel, conjureCeilingSupportsFast, conjureNormalizeFast, conjurePickTierModel, conjureTierAvailable, conjureTierDescription, conjureTierLabel, conjureTierModel, conjureTierStopLabel, conjureWithTier
 
-// Module 19109 (ConjureEffortTiers)
-import _modDef4379 from "module_4379" /* 4379 */;
-import ConjureModelLabels from "ConjureModelLabels" /* 19110 */;
-import ConjureModelSettingsTypes from "ConjureModelSettingsTypes" /* 19111 */;
+// Module 19136 (ConjureEffortTiers)
+import _modDef4381 from "module_4381" /* 4381 */;
+import ConjureModelLabels from "ConjureModelLabels" /* 19137 */;
+import ConjureModelSettingsTypes from "ConjureModelSettingsTypes" /* 19138 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import size from "module_2" /* 2 */;
 
@@ -15,7 +15,7 @@ let tmp2;
 const intl3 = tmp2(1113);
 let closure_3 = ["thinking"];
 let closure_4 = ["fast"];
-let obj = { simple: _modDef4379.Mqb8mc, balanced: _modDef4379.zCZfA6, complex: _modDef4379["8l2atm"] };
+let obj = { simple: _modDef4381.Mqb8mc, balanced: _modDef4381.zCZfA6, complex: _modDef4381["8l2atm"] };
 const CONJURE_MODEL_TIERS = ConjureModelSettingsTypes.CONJURE_MODEL_TIERS;
 const flatMapResult = CONJURE_MODEL_TIERS.flatMap((item, index) => {
   let items;
@@ -130,7 +130,7 @@ export function conjureTierStopLabel(value) {
   if ("complex" === value) {
     const intl2 = tmp(1113).intl;
     const _HermesInternal = HermesInternal;
-    combined = "" + stringResult + ", " + intl2.string(_modDef4379["17yEQw"]);
+    combined = "" + stringResult + ", " + intl2.string(_modDef4381["17yEQw"]);
   }
   return combined;
 }

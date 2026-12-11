@@ -1,22 +1,22 @@
-// Module ID: 12345
-// Function ID: 12346
+// Module ID: 12362
+// Function ID: 12363
 // Name: GameOrganizationBenefitsCarousel
-// Dependencies: [32, 19, 17, 21, 575, 5238, 6853, 5758, 5759, 5750, 671, 10111, 12346, 1113, 12347, 5786, 1091, 1188, 1500, 2]
+// Dependencies: [32, 19, 17, 21, 575, 5242, 6858, 5761, 5762, 5753, 671, 10120, 12363, 1113, 12364, 5789, 1091, 1188, 1500, 2]
 // Exports: default
 
-// Module 12345 (GameOrganizationBenefitsCarousel)
+// Module 12362 (GameOrganizationBenefitsCarousel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
-import Text_Text from "Text/Text" /* 5759 */;
-import Card_Card from "Card/Card" /* 6853 */;
-import GameOrganizationBenefits from "GameOrganizationBenefits" /* 12346 */;
-import GameOrganizationBenefitIllustrations from "GameOrganizationBenefitIllustrations" /* 12347 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import Card_Card from "Card/Card" /* 6858 */;
+import GameOrganizationBenefits from "GameOrganizationBenefits" /* 12363 */;
+import GameOrganizationBenefitIllustrations from "GameOrganizationBenefitIllustrations" /* 12364 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -41,7 +41,7 @@ function BenefitCard(isLast) {
   items[1] = cardSpacing;
   const obj = { border: "none", radius: 12, style: items, children: metroImportDefault(Stack, obj2) };
   obj2 = { spacing: nativeDefault.space.PX_24, children: items1 };
-  Stack = tmp3(5758).Stack;
+  Stack = tmp3(5761).Stack;
   items1 = [metroRequire(Illustration, { width: "100%", accessible: false }), metroRequire(Text_Text.Text, { variant: "body-sm/medium", color: "text-subtle", children: text })];
   return metroRequire(Card, obj);
 }
@@ -82,7 +82,7 @@ function BenefitsCarousel(cardWidth) {
   [tmp6, c4] = _slicedToArray(react.useState(false), 2);
   const tmp5 = _slicedToArray(react.useState(false), 2);
   [first1, closure_5] = react.useState(false);
-  let obj = cardWidth(5750);
+  let obj = cardWidth(5753);
   const token = obj.useToken(displayNoun(575).colors.BACKGROUND_SURFACE_HIGH);
   let obj2 = displayNoun(671)(token);
   const alphaResult = obj2.alpha(0);
@@ -139,15 +139,15 @@ function BenefitsCarousel(cardWidth) {
     })
   };
   _slicedToArray(react.useState(0), 2);
-  const tmp21 = displayNoun(10111);
-  prop = cardWidth(12346).GAME_ORGANIZATION_BENEFITS;
+  const tmp21 = displayNoun(10120);
+  prop = cardWidth(12363).GAME_ORGANIZATION_BENEFITS;
   items = [c6(tmp21, obj5), , ];
   if (tmp20Result) {
     const obj6 = { colors: items1, start: cardWidth(1091).HorizontalGradient.START, end: cardWidth(1091).HorizontalGradient.END, style: items2, pointerEvents: "none" };
     items1 = [token, hexResult];
     items2 = [, ];
     ({ edgeFade: arr4[0], leftFade: arr4[1] } = tmp2);
-    const tmp11Result = displayNoun(5786);
+    const tmp11Result = displayNoun(5789);
     tmp20Result = c6(tmp11Result, obj6);
   }
   items[1] = tmp20Result;
@@ -157,18 +157,18 @@ function BenefitsCarousel(cardWidth) {
     items3 = [hexResult, token];
     items4 = [, ];
     ({ edgeFade: arr6[0], rightFade: arr6[1] } = tmp2);
-    const tmp11Result2 = displayNoun(5786);
+    const tmp11Result2 = displayNoun(5789);
     tmp20Result3 = tmp20(tmp11Result2, obj7);
   }
   items[2] = tmp20Result3;
   items5 = [c7(closure_5, obj4), ];
   let tmp20Result4 = null;
-  if (cardWidth(12346).GAME_ORGANIZATION_BENEFITS.length > 1) {
+  if (cardWidth(12363).GAME_ORGANIZATION_BENEFITS.length > 1) {
     tmp20Result4 = null;
     if (tmp15 > 0) {
       tmp20Result4 = null;
       if (tmp17 > tmp15) {
-        const obj8 = { containerStyle: tmp2.pagination, numberOfItems: cardWidth(12346).GAME_ORGANIZATION_BENEFITS.length, currentIndex: first };
+        const obj8 = { containerStyle: tmp2.pagination, numberOfItems: cardWidth(12363).GAME_ORGANIZATION_BENEFITS.length, currentIndex: first };
         const CarouselPagination = tmp9(1188).CarouselPagination;
         tmp20Result4 = tmp20(CarouselPagination, obj8);
       }

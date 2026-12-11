@@ -1,9 +1,9 @@
-// Module ID: 9690
-// Function ID: 9691
+// Module ID: 9701
+// Function ID: 9702
 // Name: QuestRewardTypes
 // Dependencies: [2]
 
-// Module 9690 (QuestRewardTypes)
+// Module 9701 (QuestRewardTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/QuestRewardTypes.tsx");

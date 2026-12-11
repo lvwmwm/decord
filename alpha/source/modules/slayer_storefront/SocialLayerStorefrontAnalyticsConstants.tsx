@@ -1,9 +1,9 @@
-// Module ID: 10540
-// Function ID: 10541
+// Module ID: 10549
+// Function ID: 10550
 // Name: SocialLayerStorefrontAnalyticsConstants
 // Dependencies: [2]
 
-// Module 10540 (SocialLayerStorefrontAnalyticsConstants)
+// Module 10549 (SocialLayerStorefrontAnalyticsConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/slayer_storefront/SocialLayerStorefrontAnalyticsConstants.tsx");

@@ -1,12 +1,12 @@
-// Module ID: 12121
-// Function ID: 12122
+// Module ID: 12133
+// Function ID: 12134
 // Name: useDownloadedFile
-// Dependencies: [5, 32, 19, 1113, 5918, 5882, 2]
+// Dependencies: [5, 32, 19, 1113, 5921, 5885, 2]
 // Exports: getBytesLeftNotice, useDownloadedFile
 
-// Module 12121 (useDownloadedFile)
+// Module 12133 (useDownloadedFile)
 import intl2 from "intl" /* 1113 */;
-import FileSizeUtils from "FileSizeUtils" /* 5918 */;
+import FileSizeUtils from "FileSizeUtils" /* 5921 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -17,13 +17,13 @@ let c0, c8, c9, closure_3, closure_4;
 let c5 = "utf-8";
 const result = size.fileFinishedImporting("modules/media/useDownloadedFile.tsx");
 
-export function getBytesLeftNotice(MAX_STICKER_FILE_SIZE) {
+export function getBytesLeftNotice(bytesLeft) {
   let obj2;
   let str = "";
-  if (MAX_STICKER_FILE_SIZE > 0) {
+  if (bytesLeft > 0) {
     const intl = intl2.intl;
     const formatToPlainString = intl.formatToPlainString;
-    const obj = { formattedBytes: obj2.formatKbSize(MAX_STICKER_FILE_SIZE) };
+    const obj = { formattedBytes: obj2.formatKbSize(bytesLeft) };
     const prop = intl2.t["1+gGcK"];
     const _HermesInternal = HermesInternal;
     obj2 = FileSizeUtils;
@@ -95,7 +95,7 @@ export function useDownloadedFile(url, arg1) {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else {
             let c6;
@@ -201,7 +201,7 @@ export function useDownloadedFile(url, arg1) {
                   c6 = 0;
                 }
                 c9 = 3;
-                return { value: "JSON", done: null };
+                return { value: "IconComponent", done: "IconComponent" };
               }
             } catch (tmp44) {
               let closure_7 = tmp44;

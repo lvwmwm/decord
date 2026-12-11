@@ -1,23 +1,23 @@
-// Module ID: 10800
-// Function ID: 10801
+// Module ID: 10809
+// Function ID: 10810
 // Name: FavoritesCleanup
-// Dependencies: [5, 5091, 5087, 5109, 5170, 5430, 5090, 5100, 1082, 1197, 10801, 1088, 6163, 2]
+// Dependencies: [5, 5095, 5091, 5113, 5174, 5434, 5094, 5104, 1082, 1197, 10810, 1088, 6166, 2]
 // Exports: getAutoAddedThreadsCategoryIds, getFavoritesCleanupCandidates, loadFavoriteThreadsForCleanup
 
-// Module 10800 (FavoritesCleanup)
+// Module 10809 (FavoritesCleanup)
 import Constants from "Constants" /* 1082 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import ChannelRecord from "ChannelRecord" /* 5091 */;
-import getThreadAutoArchiveTimeOnce from "getThreadAutoArchiveTimeOnce" /* 6163 */;
-import LazyLoadedThreadManagerDefault from "LazyLoadedThreadManager" /* 10801 */;
+import ChannelRecord from "ChannelRecord" /* 5095 */;
+import getThreadAutoArchiveTimeOnce from "getThreadAutoArchiveTimeOnce" /* 6166 */;
+import LazyLoadedThreadManagerDefault from "LazyLoadedThreadManager" /* 10810 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import PermissionStore from "PermissionStore" /* 5170 */;
-import ReadStateStore from "ReadStateStore" /* 5430 */;
-import FavoriteStore from "FavoriteStore" /* 5090 */;
-import FavoritesConstants from "FavoritesConstants" /* 5100 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
+import ReadStateStore from "ReadStateStore" /* 5434 */;
+import FavoriteStore from "FavoriteStore" /* 5094 */;
+import FavoritesConstants from "FavoritesConstants" /* 5104 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, set;
@@ -61,7 +61,7 @@ let obj = function _loadFavoriteThreadsForCleanup() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -90,7 +90,7 @@ let obj = function _loadFavoriteThreadsForCleanup() {
           return obj;
         } else {
           c1 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp8) {
         c1 = 3;

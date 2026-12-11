@@ -1,17 +1,17 @@
-// Module ID: 17817
-// Function ID: 17818
+// Module ID: 17838
+// Function ID: 17839
 // Name: ClipboardCopyInput
-// Dependencies: [5, 19, 17, 2124, 1071, 21, 5238, 504, 7339, 7402, 7695, 6964, 2]
+// Dependencies: [5, 19, 17, 2124, 1071, 21, 5242, 504, 7344, 7407, 7700, 6969, 2]
 // Exports: default
 
-// Module 17817 (ClipboardCopyInput)
+// Module 17838 (ClipboardCopyInput)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -72,7 +72,7 @@ export default function ClipboardCopyInput(arg0) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -150,7 +150,7 @@ export default function ClipboardCopyInput(arg0) {
                 }
               }
               c3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } catch (tmp26) {
             c3 = 3;

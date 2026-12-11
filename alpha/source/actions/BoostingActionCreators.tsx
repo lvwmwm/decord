@@ -1,16 +1,16 @@
-// Module ID: 8507
-// Function ID: 8508
+// Module ID: 8512
+// Function ID: 8513
 // Name: actions/BoostingActionCreators
-// Dependencies: [5, 8508, 8509, 2185, 1071, 1287, 572, 5912, 2]
+// Dependencies: [5, 8513, 8514, 2185, 1071, 1287, 572, 5915, 2]
 // Exports: applyToGuild, cancelGuildBoostSlot, fetchAppliedBoostsCooldown, fetchAppliedGuildBoostsForGuild, fetchAppliedGuildBoostsForUser, unapplyFromGuild, uncancelGuildBoostSlot
 
-// Module 8507 (actions/BoostingActionCreators)
+// Module 8512 (actions/BoostingActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AppliedGuildBoostRecord from "AppliedGuildBoostRecord" /* 8508 */;
-import GuildBoostSlotRecord from "GuildBoostSlotRecord" /* 8509 */;
+import AppliedGuildBoostRecord from "AppliedGuildBoostRecord" /* 8513 */;
+import GuildBoostSlotRecord from "GuildBoostSlotRecord" /* 8514 */;
 import SubscriptionStore from "SubscriptionStore" /* 2185 */;
 import size from "module_2" /* 2 */;
 
@@ -30,7 +30,7 @@ let obj = function _fetchAppliedGuildBoostsForGuild() {
         obj4 = {};
       }
       const flag = obj4.includeEnded ?? false;
-      await "formatToPlainString";
+      await "format";
       const HTTP = closure_131_0(closure_131_2[5]).HTTP;
       const request = { url: closure_131_7.APPLIED_GUILD_BOOSTS_FOR_GUILD(guildId), oldFormErrors: true, query: obj6, rejectWithError: true };
       const get = HTTP.get;
@@ -63,7 +63,7 @@ obj = function _fetchAppliedGuildBoostsForUser() {
     if (closure_0 === undefined) {
       flag = false;
     }
-    await "formatToPlainString";
+    await "format";
     const HTTP = closure_130_0(closure_130_2[5]).HTTP;
     const request = { url: closure_130_7.USER_APPLIED_GUILD_BOOSTS, oldFormErrors: true, query: obj5, rejectWithError: true };
     obj5 = { paused: flag };
@@ -118,7 +118,7 @@ obj = function _fetchAppliedBoostsCooldown() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c3;
@@ -212,7 +212,7 @@ obj = function _applyToGuild() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -241,7 +241,7 @@ obj = function _applyToGuild() {
               appliedGuildBoostError = undefined;
               c7 = 1;
               c8 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else if (1 === c7) {
             if (arg0 === 1) {
@@ -331,7 +331,7 @@ obj = function _unapplyFromGuild() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -385,7 +385,7 @@ obj = function _unapplyFromGuild() {
             obj = closure_131_1(closure_131_2[6]);
             obj.dispatch(obj10);
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp28) {
           closure_4 = tmp28;

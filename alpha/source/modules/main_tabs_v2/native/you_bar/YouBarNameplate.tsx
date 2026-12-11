@@ -1,20 +1,20 @@
-// Module ID: 18703
-// Function ID: 18704
+// Module ID: 18725
+// Function ID: 18726
 // Name: YouBarNameplate
-// Dependencies: [19, 5239, 17186, 21, 5750, 575, 17276, 504, 1659, 5770, 8831, 2]
+// Dependencies: [19, 5243, 17207, 21, 5753, 575, 17297, 504, 1659, 5773, 8842, 2]
 
-// Module 18703 (YouBarNameplate)
+// Module 18725 (YouBarNameplate)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import useToken from "useToken" /* 5750 */;
-import spring_spring from "spring/spring" /* 5770 */;
-import NameplateDefault from "Nameplate" /* 8831 */;
-import YouBarConstants from "YouBarConstants" /* 17186 */;
-import useQuestDockAnimatedBorderRadiusDefault from "useQuestDockAnimatedBorderRadius" /* 17276 */;
+import useToken from "useToken" /* 5753 */;
+import spring_spring from "spring/spring" /* 5773 */;
+import NameplateDefault from "Nameplate" /* 8842 */;
+import YouBarConstants from "YouBarConstants" /* 17207 */;
+import useQuestDockAnimatedBorderRadiusDefault from "useQuestDockAnimatedBorderRadius" /* 17297 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5239 */;
+import AccessibilityStore from "AccessibilityStore" /* 5243 */;
 import size from "module_2" /* 2 */;
 
 const YOU_BAR_SPRING_CONFIG = YouBarConstants.YOU_BAR_SPRING_CONFIG;

@@ -1,12 +1,12 @@
-// Module ID: 13900
-// Function ID: 13901
+// Module ID: 13917
+// Function ID: 13918
 // Name: useCanReportCall
-// Dependencies: [5447, 5141, 504, 13901, 2]
+// Dependencies: [5451, 5145, 504, 13918, 2]
 // Exports: default
 
-// Module 13900 (useCanReportCall)
-import RTCConnectionStore from "RTCConnectionStore" /* 5447 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5141 */;
+// Module 13917 (useCanReportCall)
+import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

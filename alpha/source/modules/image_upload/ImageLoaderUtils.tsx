@@ -55,7 +55,7 @@ let obj = function _loadImageAsset() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c3;
@@ -120,7 +120,7 @@ let obj = function _loadImageAsset() {
             c3 = 0;
             if (signal.aborted) {
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             } else {
               closure_1 = null;
             }
@@ -138,7 +138,7 @@ let obj = function _loadImageAsset() {
           }
           handleImageLoad(closure_0, closure_1);
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp12) {
         if (0 === c3) {
@@ -171,7 +171,7 @@ obj = function _callbackWhenOnline() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -195,7 +195,7 @@ obj = function _callbackWhenOnline() {
           } else if (1 === c4) {
             c5 = 0;
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           } else if (arg0 === 1) {
             c6 = 3;
             throw value;
@@ -209,7 +209,7 @@ obj = function _callbackWhenOnline() {
               closure_0(false, closure_1);
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp15) {
           if (0 === c5) {

@@ -1,9 +1,9 @@
-// Module ID: 9893
-// Function ID: 9894
+// Module ID: 9904
+// Function ID: 9905
 // Name: QuestConsoleStartError
 // Dependencies: [2]
 
-// Module 9893 (QuestConsoleStartError)
+// Module 9904 (QuestConsoleStartError)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/QuestConsoleStartError.tsx");

@@ -1,13 +1,13 @@
-// Module ID: 19155
-// Function ID: 19156
+// Module ID: 19181
+// Function ID: 19182
 // Name: ConjureArchivePicker
-// Dependencies: [5, 10993, 19046, 1113, 4379, 2]
+// Dependencies: [5, 11004, 19073, 1113, 4381, 2]
 // Exports: describeConjureArchiveRejection, pickConjureArchive
 
-// Module 19155 (ConjureArchivePicker)
-import _modDef4379 from "module_4379" /* 4379 */;
-import FilePickerUtils from "FilePickerUtils" /* 10993 */;
-import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 19046 */;
+// Module 19181 (ConjureArchivePicker)
+import _modDef4381 from "module_4381" /* 4381 */;
+import FilePickerUtils from "FilePickerUtils" /* 11004 */;
+import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 19073 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -27,7 +27,7 @@ let obj = function _pickConjureArchive() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -141,7 +141,7 @@ export function describeConjureArchiveRejection(bytes) {
     const intl = tmp(1113).intl;
     const formatToPlainString = intl.formatToPlainString;
     const obj2 = { size: formatConjureAttachmentLimit(tmpResult2.conjureAttachmentLimit(bytes.contentType)) };
-    const ThxcOX = _modDef4379.ThxcOX;
+    const ThxcOX = _modDef4381.ThxcOX;
     formatConjureAttachmentLimit = ConjureAttachmentTypes.formatConjureAttachmentLimit;
     ConjureAttachmentTypes;
     tmpResult2 = ConjureAttachmentTypes;

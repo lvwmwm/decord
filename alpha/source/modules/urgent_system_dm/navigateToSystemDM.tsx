@@ -1,13 +1,13 @@
-// Module ID: 20470
-// Function ID: 20471
+// Module ID: 20501
+// Function ID: 20502
 // Name: navigateToSystemDM
-// Dependencies: [5087, 20469, 6071, 2]
+// Dependencies: [5091, 20500, 6074, 2]
 // Exports: default
 
-// Module 20470 (navigateToSystemDM)
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6071 */;
-import Constants from "Constants" /* 20469 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
+// Module 20501 (navigateToSystemDM)
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6074 */;
+import Constants from "Constants" /* 20500 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
 import size from "module_2" /* 2 */;
 
 const SYSTEM_USER = Constants.SYSTEM_USER;

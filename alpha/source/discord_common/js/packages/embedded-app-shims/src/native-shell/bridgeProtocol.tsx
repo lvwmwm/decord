@@ -1,9 +1,9 @@
-// Module ID: 14314
-// Function ID: 14315
+// Module ID: 14331
+// Function ID: 14332
 // Name: bridgeProtocol
 // Dependencies: [2]
 
-// Module 14314 (bridgeProtocol)
+// Module 14331 (bridgeProtocol)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/embedded-app-shims/src/native-shell/bridgeProtocol.tsx");

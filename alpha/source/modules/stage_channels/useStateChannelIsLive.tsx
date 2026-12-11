@@ -1,11 +1,11 @@
-// Module ID: 7997
-// Function ID: 7998
+// Module ID: 8002
+// Function ID: 8003
 // Name: useStateChannelIsLive
-// Dependencies: [5092, 504, 2]
+// Dependencies: [5096, 504, 2]
 // Exports: default
 
-// Module 7997 (useStateChannelIsLive)
-import StageInstanceStore from "StageInstanceStore" /* 5092 */;
+// Module 8002 (useStateChannelIsLive)
+import StageInstanceStore from "StageInstanceStore" /* 5096 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

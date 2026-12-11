@@ -1,16 +1,16 @@
-// Module ID: 9266
-// Function ID: 9267
+// Module ID: 9277
+// Function ID: 9278
 // Name: useCanCreateAnEvent
-// Dependencies: [32, 5168, 5109, 5170, 1071, 504, 9135, 2]
+// Dependencies: [32, 5172, 5113, 5174, 1071, 504, 9146, 2]
 // Exports: default
 
-// Module 9266 (useCanCreateAnEvent)
+// Module 9277 (useCanCreateAnEvent)
 import Constants from "Constants" /* 1071 */;
-import GuildChannelStore2 from "GuildChannelStore" /* 5168 */;
-import useManageResourcePermissions from "useManageResourcePermissions" /* 9135 */;
+import GuildChannelStore2 from "GuildChannelStore" /* 5172 */;
+import useManageResourcePermissions from "useManageResourcePermissions" /* 9146 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import GuildStore from "GuildStore" /* 5109 */;
-import PermissionStore from "PermissionStore" /* 5170 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

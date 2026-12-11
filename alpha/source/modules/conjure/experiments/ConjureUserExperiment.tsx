@@ -1,21 +1,17 @@
-// Module ID: 5625
-// Function ID: 5626
+// Module ID: 5628
+// Function ID: 5629
 // Name: ConjureUserExperiment
 // Dependencies: [1453, 2]
-// Exports: isConjureUserEnabled, useIsConjureUserEnabled
+// Exports: isConjureUserEnabled
 
-// Module 5625 (ConjureUserExperiment)
+// Module 5628 (ConjureUserExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-07-vibegrations-user", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };
-let closure_0 = ApexExperiment.createApexExperiment(obj);
+const config = ApexExperiment.createApexExperiment(obj);
 const result = size.fileFinishedImporting("modules/conjure/experiments/ConjureUserExperiment.tsx");
 
-export function useIsConjureUserEnabled(location) {
-  const obj = { location: location.location };
-  return closure_0.useConfig(obj).enabled;
-}
 export function isConjureUserEnabled(location, arg1) {
   let obj = arg1;
   const _location = location.location;
@@ -26,5 +22,5 @@ export function isConjureUserEnabled(location, arg1) {
   if (autoTrackExposure === undefined) {
     autoTrackExposure = true;
   }
-  return closure_0.getConfig({ location: _location }, { autoTrackExposure }).enabled;
+  return config.getConfig({ location: _location }, { autoTrackExposure }).enabled;
 }

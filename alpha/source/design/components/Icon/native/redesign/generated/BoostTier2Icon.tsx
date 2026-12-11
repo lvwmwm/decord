@@ -1,14 +1,14 @@
-// Module ID: 18450
-// Function ID: 18451
+// Module ID: 18471
+// Function ID: 18472
 // Name: BoostTier2Icon
-// Dependencies: [19, 21, 575, 5954, 18451, 2]
+// Dependencies: [19, 21, 575, 5957, 18472, 2]
 // Exports: BoostTier2Icon
 
-// Module 18450 (BoostTier2Icon)
+// Module 18471 (BoostTier2Icon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5954 */;
-import AssetRegistry from "AssetRegistry" /* 18451 */;
+import BaseIconImage2 from "BaseIconImage" /* 5957 */;
+import AssetRegistry from "AssetRegistry" /* 18472 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

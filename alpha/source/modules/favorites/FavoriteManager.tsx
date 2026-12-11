@@ -1,17 +1,17 @@
-// Module ID: 20471
-// Function ID: 20472
+// Module ID: 20502
+// Function ID: 20503
 // Name: FavoriteManager
-// Dependencies: [5, 502, 5090, 18432, 1071, 10785, 5112, 7614, 2]
+// Dependencies: [5, 502, 5094, 18453, 1071, 10794, 5116, 7619, 2]
 
-// Module 20471 (FavoriteManager)
+// Module 20502 (FavoriteManager)
 import Constants from "Constants" /* 1071 */;
-import FavoritesUtils from "FavoritesUtils" /* 5112 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10785 */;
+import FavoritesUtils from "FavoritesUtils" /* 5116 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 10794 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import FavoriteStore from "FavoriteStore" /* 5090 */;
-import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 18432 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
+import FavoriteStore from "FavoriteStore" /* 5094 */;
+import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 18453 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
 import size from "module_2" /* 2 */;
 
 let closure_1, closure_2;
@@ -152,7 +152,7 @@ let actions = function _handleThreadUpdate() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -171,7 +171,7 @@ let actions = function _handleThreadUpdate() {
               channel = channel.channel;
               c4 = 1;
               c5 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else {
             if (1 === c4) {
@@ -204,7 +204,7 @@ let actions = function _handleThreadUpdate() {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp13) {
           tmp14 = c3;

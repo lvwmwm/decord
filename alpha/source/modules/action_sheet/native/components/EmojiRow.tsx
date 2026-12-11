@@ -1,25 +1,25 @@
-// Module ID: 12099
-// Function ID: 12100
+// Module ID: 12111
+// Function ID: 12112
 // Name: EmojiRow
-// Dependencies: [19, 17, 7648, 21, 5238, 5668, 5670, 8446, 5182, 6060, 11521, 5750, 575, 12100, 12101, 11507, 12102, 7688, 2]
+// Dependencies: [19, 17, 7653, 21, 5242, 5671, 5673, 8451, 5186, 6063, 11533, 5753, 575, 12112, 12113, 11519, 12114, 7693, 2]
 // Exports: default
 
-// Module 12099 (EmojiRow)
+// Module 12111 (EmojiRow)
 import react_native from "react-native" /* 17 */;
-import ReactionUtils from "ReactionUtils" /* 5182 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
-import HapticUtils from "HapticUtils" /* 5670 */;
-import useToken from "useToken" /* 5750 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7648 */;
-import ReactionActionCreators from "ReactionActionCreators" /* 8446 */;
-import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11507 */;
-import DoubleTapReminderToast from "DoubleTapReminderToast" /* 11521 */;
-import useEmojisForReactionRow from "useEmojisForReactionRow" /* 12100 */;
-import EmojiReactionRowButton2 from "EmojiReactionRowButton" /* 12101 */;
-import DoubleTapEmojiEditNudge2 from "DoubleTapEmojiEditNudge" /* 12102 */;
+import ReactionUtils from "ReactionUtils" /* 5186 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import HapticUtils from "HapticUtils" /* 5673 */;
+import useToken from "useToken" /* 5753 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7653 */;
+import ReactionActionCreators from "ReactionActionCreators" /* 8451 */;
+import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11519 */;
+import DoubleTapReminderToast from "DoubleTapReminderToast" /* 11533 */;
+import useEmojisForReactionRow from "useEmojisForReactionRow" /* 12112 */;
+import EmojiReactionRowButton2 from "EmojiReactionRowButton" /* 12113 */;
+import DoubleTapEmojiEditNudge2 from "DoubleTapEmojiEditNudge" /* 12114 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -27,7 +27,7 @@ let dependencyMap;
 let hasOwnProperty;
 let metroRequire;
 let tmp3;
-const MessageActionCreatorsDefault = tmp3(6060);
+const MessageActionCreatorsDefault = tmp3(6063);
 const View = react_native.View;
 const ACTION_SHEET_MAX_WIDTH = ActionSheetConstants.ACTION_SHEET_MAX_WIDTH;
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
@@ -101,7 +101,7 @@ export default function EmojiRow(arg0) {
   };
   items[1] = token(EmojiReactionRowButton2.EmojiPickerRowButton, obj9);
   items1 = [closure_6(emojiFontSize, obj8), ];
-  const obj10 = { location: channel(7688).MESSAGE_LONG_PRESS_MENU };
+  const obj10 = { location: channel(7693).MESSAGE_LONG_PRESS_MENU };
   const DoubleTapEmojiEditNudge = DoubleTapEmojiEditNudge2.DoubleTapEmojiEditNudge;
   items1[1] = token(DoubleTapEmojiEditNudge, obj10);
   return closure_6(emojiFontSize, obj7);

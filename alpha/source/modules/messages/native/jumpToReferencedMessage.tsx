@@ -1,11 +1,11 @@
-// Module ID: 12593
-// Function ID: 12594
+// Module ID: 12610
+// Function ID: 12611
 // Name: jumpToReferencedMessage
-// Dependencies: [5, 6060, 5949, 2]
+// Dependencies: [5, 6063, 5952, 2]
 // Exports: default
 
-// Module 12593 (jumpToReferencedMessage)
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6060 */;
+// Module 12610 (jumpToReferencedMessage)
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6063 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -27,7 +27,7 @@ let obj = function _jumpToReferencedMessage() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -69,7 +69,7 @@ let obj = function _jumpToReferencedMessage() {
             const result = obj7.presentMessageJumpLoadFailed();
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp8) {
           c3 = 3;
           throw tmp8;

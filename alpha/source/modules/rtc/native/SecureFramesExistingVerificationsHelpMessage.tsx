@@ -1,15 +1,15 @@
-// Module ID: 9344
-// Function ID: 9345
+// Module ID: 9355
+// Function ID: 9356
 // Name: SecureFramesExistingVerificationsHelpMessage
-// Dependencies: [17, 21, 5238, 9345, 8092, 1113, 2]
+// Dependencies: [17, 21, 5242, 9356, 8097, 1113, 2]
 // Exports: default
 
-// Module 9344 (SecureFramesExistingVerificationsHelpMessage)
+// Module 9355 (SecureFramesExistingVerificationsHelpMessage)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
-import useSecureFramesUserVerifiedKeysCount from "useSecureFramesUserVerifiedKeysCount" /* 9345 */;
-import createStyles from "createStyles" /* 5238 */;
+import useSecureFramesUserVerifiedKeysCount from "useSecureFramesUserVerifiedKeysCount" /* 9356 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;
@@ -31,7 +31,7 @@ export default function SecureFramesExistingVerificationsHelpMessage(arg0) {
   if (0 !== secureFramesUserVerifiedKeysCount) {
     const items = [tmp.container, style];
     ({ type: "info", message: intl.format(intl2.t.uZDkz0, obj4), role: "none" });
-    const InlineNotice = tmp2(8092).InlineNotice;
+    const InlineNotice = tmp2(8097).InlineNotice;
     intl = tmp2(1113).intl;
     tmp5 = <View style={items}>{null}</View>;
     obj4 = { count: secureFramesUserVerifiedKeysCount };

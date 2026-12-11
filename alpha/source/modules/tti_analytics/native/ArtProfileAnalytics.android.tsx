@@ -1,13 +1,13 @@
-// Module ID: 9821
-// Function ID: 9822
+// Module ID: 9832
+// Function ID: 9833
 // Name: ArtProfileAnalytics
-// Dependencies: [32, 5, 1071, 9817, 5081, 1258, 2]
+// Dependencies: [32, 5, 1071, 9828, 5085, 1258, 2]
 // Exports: trackAndroidArtProfileSnapshot
 
-// Module 9821 (ArtProfileAnalytics)
+// Module 9832 (ArtProfileAnalytics)
 import Constants from "Constants" /* 1071 */;
-import Timers from "Timers" /* 5081 */;
-import react_nativeDefault from "react-native" /* 9817 */;
+import Timers from "Timers" /* 5085 */;
+import react_nativeDefault from "react-native" /* 9828 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -29,7 +29,7 @@ let obj = function _trackAndroidArtProfileSnapshotAsync() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -80,7 +80,7 @@ let obj = function _trackAndroidArtProfileSnapshotAsync() {
             const obj6 = closure_131_1(closure_131_2[5]);
             obj6.track(closure_131_5.ANDROID_ART_PROFILE_SNAPSHOT, obj5, { logEventProperties: true });
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp5) {
           c5 = 3;

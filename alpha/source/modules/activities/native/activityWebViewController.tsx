@@ -1,18 +1,18 @@
-// Module ID: 14307
-// Function ID: 14308
+// Module ID: 14324
+// Function ID: 14325
 // Name: activityWebViewController
-// Dependencies: [5086, 14308, 14309, 5439, 14331, 9899, 5667, 1113, 2]
+// Dependencies: [5090, 14325, 14326, 5443, 14348, 9910, 5670, 1113, 2]
 // Exports: getOrCreateActivityWebViewController, releaseActivityWebView
 
-// Module 14307 (activityWebViewController)
+// Module 14324 (activityWebViewController)
 import intl3 from "intl" /* 1113 */;
-import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5439 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5667 */;
-import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 9899 */;
-import makeIframeIdDefault from "makeIframeId" /* 14308 */;
-import createWebViewControllerDefault from "createWebViewController" /* 14309 */;
-import makeShellBridgeSecretDefault from "makeShellBridgeSecret" /* 14331 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5086 */;
+import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5443 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
+import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 9910 */;
+import makeIframeIdDefault from "makeIframeId" /* 14325 */;
+import createWebViewControllerDefault from "createWebViewController" /* 14326 */;
+import makeShellBridgeSecretDefault from "makeShellBridgeSecret" /* 14348 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5090 */;
 import size from "module_2" /* 2 */;
 
 let _undefined;

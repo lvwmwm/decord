@@ -1,21 +1,21 @@
-// Module ID: 16715
-// Function ID: 16716
+// Module ID: 16734
+// Function ID: 16735
 // Name: UserSettingsChangeUsername
-// Dependencies: [5, 32, 19, 17, 1389, 1071, 21, 5238, 575, 6012, 16716, 5759, 1113, 1506, 504, 2180, 16717, 7355, 7350, 1287, 1507, 9073, 6964, 7361, 7313, 2]
+// Dependencies: [5, 32, 19, 17, 1389, 1071, 21, 5242, 575, 6015, 16735, 5762, 1113, 1506, 504, 2180, 16736, 7360, 7355, 1287, 1507, 9084, 6969, 7366, 7318, 2]
 // Exports: default
 
-// Module 16715 (UserSettingsChangeUsername)
+// Module 16734 (UserSettingsChangeUsername)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5759 */;
+import Text_Text from "Text/Text" /* 5762 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let closure_1, closure_2, importAll, navigation;
@@ -32,18 +32,18 @@ function UsernameStatusMessage(showHint) {
   let P2;
   showHint = showHint.showHint;
   const usernameStatus = showHint.usernameStatus;
-  const str = showHint(6012);
+  const str = showHint(6015);
   const match = str.match(usernameStatus);
-  let obj = { type: showHint(16716).NameValidationState.ERROR, message: P.select() };
+  let obj = { type: showHint(16735).NameValidationState.ERROR, message: P.select() };
   const _with = match.with;
-  P = showHint(6012).P;
+  P = showHint(6015).P;
   const _withResult = _with(obj, (children) => {
     const obj = { variant: "body-xs/medium", color: "text-feedback-critical", children };
     return closure_1_11(showHint(dependencyMap[11]).Text, obj);
   });
   const _with2 = _withResult.with;
-  const obj2 = { type: showHint(16716).NameValidationState.AVAILABLE, message: P2.select() };
-  P2 = showHint(6012).P;
+  const obj2 = { type: showHint(16735).NameValidationState.AVAILABLE, message: P2.select() };
+  P2 = showHint(6015).P;
   const _with2Result = _with2(obj2, (children) => {
     const obj = { variant: "body-xs/medium", color: "text-feedback-positive", children };
     return closure_1_11(showHint(dependencyMap[11]).Text, obj);
@@ -204,7 +204,7 @@ export default function UserSettingsChangeUsername() {
             } else if (arg0 === 2) {
               return { value, done: true };
             } else {
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else {
             try {

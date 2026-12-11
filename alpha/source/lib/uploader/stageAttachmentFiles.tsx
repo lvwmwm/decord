@@ -1,10 +1,10 @@
-// Module ID: 11053
-// Function ID: 11054
+// Module ID: 11064
+// Function ID: 11065
 // Name: stageAttachmentFiles
-// Dependencies: [5, 1071, 6565, 2]
+// Dependencies: [5, 1071, 6568, 2]
 // Exports: default
 
-// Module 11053 (stageAttachmentFiles)
+// Module 11064 (stageAttachmentFiles)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -28,7 +28,7 @@ let obj = function _stageAttachmentFiles() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -52,7 +52,7 @@ let obj = function _stageAttachmentFiles() {
             constants = undefined;
             c4 = 1;
             c5 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else if (1 === tmp4) {
           if (arg0 === 1) {
@@ -128,7 +128,7 @@ let obj = function _stageAttachmentFiles() {
           return obj;
         } else {
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp11) {
         c5 = 3;

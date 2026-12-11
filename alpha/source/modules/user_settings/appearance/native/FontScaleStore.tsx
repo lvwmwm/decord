@@ -1,10 +1,10 @@
-// Module ID: 17382
-// Function ID: 17383
+// Module ID: 17403
+// Function ID: 17404
 // Name: FontScaleStore
-// Dependencies: [1381, 5798, 1260, 2]
+// Dependencies: [1381, 5801, 1260, 2]
 
-// Module 17382 (FontScaleStore)
-import react_nativeDefault from "react-native" /* 5798 */;
+// Module 17403 (FontScaleStore)
+import react_nativeDefault from "react-native" /* 5801 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import module_1260 from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;

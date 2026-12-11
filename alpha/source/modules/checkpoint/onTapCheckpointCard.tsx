@@ -1,12 +1,12 @@
-// Module ID: 12602
-// Function ID: 12603
+// Module ID: 12619
+// Function ID: 12620
 // Name: onTapCheckpointCard
-// Dependencies: [5, 5087, 6542, 12603, 12610, 2]
+// Dependencies: [5, 5091, 6545, 12620, 12627, 2]
 // Exports: onTapCheckpointCard
 
-// Module 12602 (onTapCheckpointCard)
+// Module 12619 (onTapCheckpointCard)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5087 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
 import size from "module_2" /* 2 */;
 
 let closure_1, closure_2;
@@ -29,7 +29,7 @@ let obj = function _onTapCheckpointCard() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -49,7 +49,7 @@ let obj = function _onTapCheckpointCard() {
               ({ message: c0, authorId: c1 } = closure_0);
               c3 = 1;
               c4 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else {
             if (1 === c3) {
@@ -79,7 +79,7 @@ let obj = function _onTapCheckpointCard() {
               return { value, done: true };
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp16) {
           c4 = 3;

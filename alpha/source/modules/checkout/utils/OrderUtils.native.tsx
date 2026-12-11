@@ -1,11 +1,11 @@
-// Module ID: 10547
-// Function ID: 10548
+// Module ID: 10556
+// Function ID: 10557
 // Name: OrderUtils
-// Dependencies: [5, 5985, 6033, 2]
+// Dependencies: [5, 5988, 6036, 2]
 // Exports: discardDraftOrder
 
-// Module 10547 (OrderUtils)
-import PaymentConstants from "PaymentConstants" /* 5985 */;
+// Module 10556 (OrderUtils)
+import PaymentConstants from "PaymentConstants" /* 5988 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -26,7 +26,7 @@ let obj = function _discardDraftOrder() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c4;
@@ -48,7 +48,7 @@ let obj = function _discardDraftOrder() {
             ({ checkoutSucceeded: c0, order: c1 } = closure_0);
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else {
           if (1 === c5) {
@@ -94,7 +94,7 @@ let obj = function _discardDraftOrder() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp17) {
         let closure_3 = tmp17;

@@ -1,12 +1,12 @@
-// Module ID: 10838
-// Function ID: 10839
+// Module ID: 10849
+// Function ID: 10850
 // Name: conjurePublishBlockedReason
-// Dependencies: [1113, 4379, 2]
+// Dependencies: [1113, 4381, 2]
 // Exports: getConjurePublishBlockedCopy
 
-// Module 10838 (conjurePublishBlockedReason)
+// Module 10849 (conjurePublishBlockedReason)
 import intl17 from "intl" /* 1113 */;
-import _modDef4379 from "module_4379" /* 4379 */;
+import _modDef4381 from "module_4381" /* 4381 */;
 import size from "module_2" /* 2 */;
 
 const ConjurePublishBlockedReason = { PUBLISH_APPROVAL_REQUIRED: "publish-approval-required", PUBLISH_ENROLL_APPROVAL_REQUIRED: "publish-enroll-approval-required", NO_PREVIEW: "no-preview", MISSING_MANAGE_SERVER: "missing-manage-server", MISSING_MANAGE_CHANNELS: "missing-manage-channels" };
@@ -34,21 +34,21 @@ export function getConjurePublishBlockedCopy(reason, message) {
   let str;
   let tmp4;
   if (obj.PUBLISH_APPROVAL_REQUIRED === reason) {
-    const obj2 = { title: intl13.string(_modDef4379["5qiUbF"]), body: intl14.string(_modDef4379["8kdvyn"]), action: intl15.string(_modDef4379.z25acw), cancel: intl16.string(intl17.t["ETE/oC"]) };
+    const obj2 = { title: intl13.string(_modDef4381["5qiUbF"]), body: intl14.string(_modDef4381["8kdvyn"]), action: intl15.string(_modDef4381.z25acw), cancel: intl16.string(intl17.t["ETE/oC"]) };
     intl13 = intl17.intl;
     intl14 = intl17.intl;
     intl15 = intl17.intl;
     intl16 = intl17.intl;
     return obj2;
   } else if (obj.PUBLISH_ENROLL_APPROVAL_REQUIRED === reason) {
-    const obj3 = { title: intl9.string(_modDef4379.UO6m21), body: intl10.string(_modDef4379.THVBXs), action: intl11.string(_modDef4379.z25acw), cancel: intl12.string(intl17.t["ETE/oC"]) };
+    const obj3 = { title: intl9.string(_modDef4381.UO6m21), body: intl10.string(_modDef4381.THVBXs), action: intl11.string(_modDef4381.z25acw), cancel: intl12.string(intl17.t["ETE/oC"]) };
     intl9 = intl17.intl;
     intl10 = intl17.intl;
     intl11 = intl17.intl;
     intl12 = intl17.intl;
     return obj3;
   } else if (obj.NO_PREVIEW === reason) {
-    const obj4 = { title: intl6.string(_modDef4379.ZNGLFE), body: intl7.string(_modDef4379.ffxKGK), action: intl8.string(_modDef4379["/omTNx"]) };
+    const obj4 = { title: intl6.string(_modDef4381.ZNGLFE), body: intl7.string(_modDef4381.ffxKGK), action: intl8.string(_modDef4381["/omTNx"]) };
     intl6 = intl17.intl;
     intl7 = intl17.intl;
     intl8 = intl17.intl;
@@ -56,7 +56,7 @@ export function getConjurePublishBlockedCopy(reason, message) {
   } else {
     let str2 = message;
     if (obj.MISSING_MANAGE_SERVER === reason) {
-      const obj5 = { title: intl4.string(_modDef4379.qpffbI), body: str2, action: intl5.string(intl17.t.BddRzS) };
+      const obj5 = { title: intl4.string(_modDef4381.qpffbI), body: str2, action: intl5.string(intl17.t.BddRzS) };
       intl4 = intl17.intl;
       if (str2 == null) {
         str2 = "";
@@ -64,7 +64,7 @@ export function getConjurePublishBlockedCopy(reason, message) {
       intl5 = tmp6(1113).intl;
       return obj5;
     } else if (obj.MISSING_MANAGE_CHANNELS === reason) {
-      obj = { title: intl.string(_modDef4379.qpffbI), body: str, action: intl2.string(tmp4(4379).dVtQRH), cancel: intl3.string(intl17.t["ETE/oC"]) };
+      obj = { title: intl.string(_modDef4381.qpffbI), body: str, action: intl2.string(tmp4(4381).dVtQRH), cancel: intl3.string(intl17.t["ETE/oC"]) };
       intl = intl17.intl;
       str = str2;
       tmp4 = importDefault;

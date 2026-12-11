@@ -1,9 +1,9 @@
 // Module ID: 16304
 // Function ID: 16305
-// Dependencies: [16292]
+// Dependencies: [16238]
 
 // Module 16304
-import _mod16292 from "module_16292" /* 16292 */;
+import _mod16238 from "module_16238" /* 16238 */;
 
 
-export const URLSearchParams = _mod16292.URLSearchParams;
+export default _mod16238;

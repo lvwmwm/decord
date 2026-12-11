@@ -1,13 +1,13 @@
-// Module ID: 16662
-// Function ID: 16663
+// Module ID: 16684
+// Function ID: 16685
 // Name: useHexagonCampaignDaysLeft
-// Dependencies: [19, 1389, 5263, 1088, 504, 5266, 6048, 2]
+// Dependencies: [19, 1389, 5267, 1088, 504, 5270, 6051, 2]
 // Exports: useHexagonCampaignDaysLeft
 
-// Module 16662 (useHexagonCampaignDaysLeft)
+// Module 16684 (useHexagonCampaignDaysLeft)
 import DurationsDefault from "Durations" /* 1088 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5263 */;
-import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5266 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5267 */;
+import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5270 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
@@ -50,7 +50,7 @@ export function useHexagonCampaignDaysLeft(perk) {
     }
     return hexagonCampaignPerkCutoffMs;
   }, items1);
-  const tmp3 = stateFromStores(6048)(memo, closure_5);
+  const tmp3 = stateFromStores(6051)(memo, closure_5);
   let num = 0;
   const days = tmp3.days;
   let _Math = Math;

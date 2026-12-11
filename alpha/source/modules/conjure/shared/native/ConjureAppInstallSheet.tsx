@@ -1,12 +1,12 @@
-// Module ID: 7887
-// Function ID: 7888
+// Module ID: 7892
+// Function ID: 7893
 // Name: ConjureAppInstallSheet
-// Dependencies: [19, 21, 7650, 5668, 7888, 2]
+// Dependencies: [19, 21, 7655, 5671, 7893, 2]
 // Exports: default
 
-// Module 7887 (ConjureAppInstallSheet)
+// Module 7892 (ConjureAppInstallSheet)
 import Fragment from "Fragment" /* 21 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

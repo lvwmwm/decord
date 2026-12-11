@@ -1,13 +1,13 @@
-// Module ID: 19734
-// Function ID: 19735
+// Module ID: 19765
+// Function ID: 19766
 // Name: ChannelPermissionOverwriteEditStore
-// Dependencies: [504, 19735, 572, 2]
+// Dependencies: [504, 19766, 572, 2]
 // Exports: getChannelPermissionOverwriteResourceKey
 
-// Module 19734 (ChannelPermissionOverwriteEditStore)
+// Module 19765 (ChannelPermissionOverwriteEditStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelPermissionOverwriteEditUtils from "ChannelPermissionOverwriteEditUtils" /* 19735 */;
+import ChannelPermissionOverwriteEditUtils from "ChannelPermissionOverwriteEditUtils" /* 19766 */;
 import size from "module_2" /* 2 */;
 
 function getPendingEdits(arg0, arg1) {

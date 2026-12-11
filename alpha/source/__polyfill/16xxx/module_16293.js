@@ -1,11 +1,14 @@
 // Module ID: 16293
 // Function ID: 16294
-// Dependencies: [16294, 16301]
+// Dependencies: [16241, 16242]
 
 // Module 16293
-import _mod16294 from "module_16294" /* 16294 */;
-import _mod16301 from "module_16301" /* 16301 */;
+import _mod16241 from "module_16241" /* 16241 */;
+import _mod16242 from "module_16242" /* 16242 */;
 
+const f67939 = () => 42 !== Object.defineProperty(() => {
 
-export const URL = _mod16294;
-export const URLSearchParams = _mod16301;
+}, "prototype", { value: 42, writable: false }).prototype;
+_mod16241 && _mod16242(f67939);
+
+export default _mod16241 && _mod16242(f67939);

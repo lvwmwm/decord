@@ -1,17 +1,17 @@
-// Module ID: 17807
-// Function ID: 17808
+// Module ID: 17828
+// Function ID: 17829
 // Name: MFAModal
-// Dependencies: [5, 19, 17, 21, 7326, 5806, 1113, 17808, 7909, 7910, 6879, 17809, 17810, 17815, 17818, 17819, 17820, 7363, 5667, 2]
+// Dependencies: [5, 19, 17, 21, 7331, 5809, 1113, 17829, 7914, 7915, 6884, 17830, 17831, 17836, 17839, 17840, 17841, 7368, 5670, 2]
 // Exports: openMFAModal
 
-// Module 17807 (MFAModal)
+// Module 17828 (MFAModal)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5667 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5806 */;
-import NavigatorHeader from "NavigatorHeader" /* 6879 */;
-import MFAUtils from "MFAUtils" /* 7326 */;
-import MfaStepsTypes from "MfaStepsTypes" /* 17808 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+import NavigatorHeader from "NavigatorHeader" /* 6884 */;
+import MFAUtils from "MFAUtils" /* 7331 */;
+import MfaStepsTypes from "MfaStepsTypes" /* 17829 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -63,7 +63,7 @@ class MFAModal {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -82,7 +82,7 @@ class MFAModal {
                 ({ mfaType: c0, data: c1 } = closure_0);
                 c3 = 1;
                 c4 = 1;
-                return { value: "formatToPlainString", done: null };
+                return { value: "format", done: null };
               }
             } else if (1 === c3) {
               if (arg0 === 1) {
@@ -108,7 +108,7 @@ class MFAModal {
               const obj = finish(cancel[5]);
               obj.popWithKey(callback1);
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } catch (tmp17) {
             c4 = 3;

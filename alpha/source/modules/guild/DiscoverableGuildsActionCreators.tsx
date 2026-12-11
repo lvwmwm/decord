@@ -1,15 +1,15 @@
-// Module ID: 9607
-// Function ID: 9608
+// Module ID: 9618
+// Function ID: 9619
 // Name: DiscoverableGuildsActionCreators
-// Dependencies: [5, 9606, 1071, 572, 1287, 2]
+// Dependencies: [5, 9617, 1071, 572, 1287, 2]
 // Exports: fetchDiscoverableGuilds
 
-// Module 9607 (DiscoverableGuildsActionCreators)
+// Module 9618 (DiscoverableGuildsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import DiscoverableGuildsStore from "DiscoverableGuildsStore" /* 9606 */;
+import DiscoverableGuildsStore from "DiscoverableGuildsStore" /* 9617 */;
 import size from "module_2" /* 2 */;
 
 let c6, c7, closure_4, set, staleGuildIds;
@@ -29,7 +29,7 @@ let obj = function _requestGuilds() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c5;
@@ -94,7 +94,7 @@ let obj = function _requestGuilds() {
           obj.dispatch(obj11);
           c5 = 0;
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp23) {
         closure_4 = tmp23;
@@ -126,7 +126,7 @@ obj = function _fetchDiscoverableGuilds() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       while (true) {
@@ -199,7 +199,7 @@ obj = function _fetchDiscoverableGuilds() {
             return obj;
           } else {
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           c8 = 0;

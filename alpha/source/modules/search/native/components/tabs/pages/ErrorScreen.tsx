@@ -1,15 +1,15 @@
-// Module ID: 19511
-// Function ID: 19512
+// Module ID: 19542
+// Function ID: 19543
 // Name: ErrorScreen
-// Dependencies: [19, 17, 21, 5238, 7347, 5247, 5759, 2]
+// Dependencies: [19, 17, 21, 5242, 7352, 5251, 5762, 2]
 
-// Module 19511 (ErrorScreen)
+// Module 19542 (ErrorScreen)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5247 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7347 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5251 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7352 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;

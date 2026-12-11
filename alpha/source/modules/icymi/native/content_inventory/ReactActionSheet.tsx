@@ -1,24 +1,24 @@
-// Module ID: 18913
-// Function ID: 18914
+// Module ID: 18939
+// Function ID: 18940
 // Name: ReactActionSheet
-// Dependencies: [5, 32, 19, 17, 7648, 1392, 21, 1113, 5238, 575, 11519, 8447, 6860, 9512, 8685, 8982, 11084, 5409, 9089, 1500, 7703, 5759, 10604, 5407, 5298, 18908, 5955, 1416, 6964, 5293, 8095, 5966, 18861, 2]
+// Dependencies: [5, 32, 19, 17, 7653, 1392, 21, 1113, 5242, 575, 11531, 8452, 6865, 9523, 8696, 8993, 11095, 5413, 9100, 1500, 7708, 5762, 10613, 5411, 5302, 18934, 5958, 1416, 6969, 5297, 8100, 5969, 18887, 2]
 // Exports: default, getStatusReplyContent
 
-// Module 18913 (ReactActionSheet)
+// Module 18939 (ReactActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1113 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7648 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8447 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8982 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11519 */;
-import ICYMIContext from "ICYMIContext" /* 18861 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7653 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8452 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8993 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11531 */;
+import ICYMIContext from "ICYMIContext" /* 18887 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -122,7 +122,7 @@ function ReactActionSheetBase(content) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -159,7 +159,7 @@ function ReactActionSheetBase(content) {
             closure_128_5(false);
             closure_128_8("");
             sendMessage = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp9) {
           sendMessage = 3;
@@ -184,7 +184,7 @@ function ReactActionSheetBase(content) {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -217,7 +217,7 @@ function ReactActionSheetBase(content) {
             } else {
               closure_1_5(false);
               c3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } catch (tmp8) {
             c3 = 3;

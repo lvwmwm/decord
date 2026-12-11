@@ -7,6 +7,8 @@
 import ReanimatedModule2 from "ReanimatedModule" /* 1670 */;
 import _mod1672 from "module_1672" /* 1672 */;
 
+let logger;
+
 const DynamicFlags = {
   EXAMPLE_DYNAMIC_FLAG: true,
   TRACK_SYNCHRONOUS_PROPS_IN_LAYOUT_ANIMATIONS: false,
@@ -26,7 +28,7 @@ const DynamicFlags = {
       const ReanimatedModule = ReanimatedModule2.ReanimatedModule;
       const result = ReanimatedModule.setDynamicFeatureFlag(arg0, arg1);
     } else {
-      const logger = _mod1672.logger;
+      logger = _mod1672.logger;
       const _HermesInternal = HermesInternal;
       logger.warn("The feature flag: '" + arg0 + "' no longer exists, you can safely remove invocation of `setDynamicFeatureFlag('" + arg0 + "')` from your code.");
     }
@@ -36,7 +38,7 @@ const DynamicFlags = {
     if (arg0 in obj) {
       flag = obj[arg0];
     } else {
-      const logger = _mod1672.logger;
+      logger = _mod1672.logger;
       const _HermesInternal = HermesInternal;
       logger.warn("The feature flag: '" + arg0 + "' no longer exists, you can safely remove invocation of `getDynamicFeatureFlag('" + arg0 + "')` from your code.");
       flag = false;

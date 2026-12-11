@@ -1,17 +1,17 @@
-// Module ID: 19885
-// Function ID: 19886
+// Module ID: 19916
+// Function ID: 19917
 // Name: AccountLinkManager
-// Dependencies: [32, 5, 7603, 19886, 1071, 1088, 1287, 7614, 2]
+// Dependencies: [32, 5, 7608, 19917, 1071, 1088, 1287, 7619, 2]
 // Exports: claimIncentivizedAccountLinkingReward
 
-// Module 19885 (AccountLinkManager)
+// Module 19916 (AccountLinkManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7603 */;
-import AccountLinkStore from "AccountLinkStore" /* 19886 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7608 */;
+import AccountLinkStore from "AccountLinkStore" /* 19917 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7614 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
 import size from "module_2" /* 2 */;
 
 let application_id, body, closure_1, closure_2;
@@ -37,7 +37,7 @@ let obj = function _claimIncentivizedAccountLinkingReward() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -59,7 +59,7 @@ let obj = function _claimIncentivizedAccountLinkingReward() {
               body = undefined;
               c5 = 1;
               c6 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else if (1 === c5) {
             if (arg0 === 1) {
@@ -102,7 +102,7 @@ let obj = function _claimIncentivizedAccountLinkingReward() {
               if ("already_awarded" === status) {
                 c4 = 0;
                 c6 = 3;
-                return { value: "JSON", done: null };
+                return { value: "IconComponent", done: "IconComponent" };
               } else {
                 if (c1 != null) {
                   c1();
@@ -111,7 +111,7 @@ let obj = function _claimIncentivizedAccountLinkingReward() {
               }
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp24) {
           body = tmp24;

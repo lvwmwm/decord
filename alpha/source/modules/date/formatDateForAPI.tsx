@@ -1,10 +1,10 @@
-// Module ID: 18180
-// Function ID: 18181
+// Module ID: 18201
+// Function ID: 18202
 // Name: formatDateForAPI
 // Dependencies: [2]
 // Exports: default
 
-// Module 18180 (formatDateForAPI)
+// Module 18201 (formatDateForAPI)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/date/formatDateForAPI.tsx");

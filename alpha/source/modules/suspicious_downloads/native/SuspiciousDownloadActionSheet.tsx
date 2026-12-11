@@ -1,17 +1,17 @@
-// Module ID: 12120
-// Function ID: 12121
+// Module ID: 12132
+// Function ID: 12133
 // Name: SuspiciousDownloadActionSheet
-// Dependencies: [19, 21, 5238, 575, 1634, 7647, 5758, 6947, 5759, 1113, 5773, 5668, 5943, 2]
+// Dependencies: [19, 21, 5242, 575, 1634, 7652, 5761, 6952, 5762, 1113, 5776, 5671, 5946, 2]
 // Exports: default
 
-// Module 12120 (SuspiciousDownloadActionSheet)
+// Module 12132 (SuspiciousDownloadActionSheet)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5668 */;
-import openURLDefault from "openURL" /* 5943 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import openURLDefault from "openURL" /* 5946 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5238 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -38,24 +38,24 @@ export default function SuspiciousDownloadActionSheet(href) {
   const tmp = closure_5();
   const bottom = useSafeAreaInsetsDefault().bottom;
   let obj = { startExpanded: true, children: closure_4(Stack, obj2) };
-  const BottomSheet = href(7647).BottomSheet;
+  const BottomSheet = href(7652).BottomSheet;
   obj2 = { spacing: 16, justify: "center", align: "center", style: items, children: items2 };
   items = [tmp.container, { paddingBottom: bottom }];
-  Stack = href(5758).Stack;
+  Stack = href(5761).Stack;
   const obj3 = { spacing: 8, justify: "center", align: "center", children: items1 };
-  const Stack2 = href(5758).Stack;
-  items1 = [closure_3(href(6947).TrafficConeSpotIllustration, {}), , ];
+  const Stack2 = href(5761).Stack;
+  items1 = [closure_3(href(6952).TrafficConeSpotIllustration, {}), , ];
   const obj4 = { style: tmp.title, accessibilityRole: "header", variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: intl.string(href(1113).t.XtDo9Z) };
-  const Text = href(5759).Text;
+  const Text = href(5762).Text;
   intl = href(1113).intl;
   items1[1] = closure_3(Text, obj4);
   const obj5 = { style: tmp.body, variant: "body-md/medium", children: intl2.string(href(1113).t.L9yFko) };
-  const Text2 = href(5759).Text;
+  const Text2 = href(5762).Text;
   intl2 = href(1113).intl;
   items1[2] = closure_3(Text2, obj5);
   items2 = [closure_4(Stack2, obj3), ];
   const obj6 = { spacing: 8, children: items3 };
-  const Stack3 = href(5758).Stack;
+  const Stack3 = href(5761).Stack;
   const obj7 = {
     text: intl3.string(href(1113).t.j7Vi2i),
     onPress() {
@@ -63,7 +63,7 @@ export default function SuspiciousDownloadActionSheet(href) {
       return obj.hideActionSheet();
     }
   };
-  const Button = href(5773).Button;
+  const Button = href(5776).Button;
   intl3 = href(1113).intl;
   items3 = [closure_3(Button, obj7), ];
   const obj8 = {
@@ -75,7 +75,7 @@ export default function SuspiciousDownloadActionSheet(href) {
     },
     variant: "secondary"
   };
-  const Button2 = href(5773).Button;
+  const Button2 = href(5776).Button;
   intl4 = href(1113).intl;
   items3[1] = closure_3(Button2, obj8);
   items2[1] = closure_4(Stack3, obj6);

@@ -1,22 +1,22 @@
-// Module ID: 17028
-// Function ID: 17029
+// Module ID: 17049
+// Function ID: 17050
 // Name: OrbChallengeListItem
-// Dependencies: [5, 32, 19, 17, 21, 5238, 575, 15682, 1113, 2419, 14569, 9845, 5773, 7714, 5759, 8752, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5242, 575, 15699, 1113, 2421, 14586, 9856, 5776, 7719, 5762, 8763, 2]
 // Exports: OrbChallengeListItem
 
-// Module 17028 (OrbChallengeListItem)
+// Module 17049 (OrbChallengeListItem)
 import nativeDefault from "native" /* 575 */;
-import _modDef2419 from "module_2419" /* 2419 */;
-import OrbsIcon2 from "OrbsIcon" /* 8752 */;
-import _modDef9845 from "module_9845" /* 9845 */;
-import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 14569 */;
-import OrbChallengeTypes from "OrbChallengeTypes" /* 15682 */;
+import _modDef2421 from "module_2421" /* 2421 */;
+import OrbsIcon2 from "OrbsIcon" /* 8763 */;
+import _modDef9856 from "module_9856" /* 9856 */;
+import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 14586 */;
+import OrbChallengeTypes from "OrbChallengeTypes" /* 15699 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5238 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 let c1, c4, closure_2;
@@ -42,15 +42,15 @@ function OrbChallengeAsset(achievementStatus) {
   if (achievementStatus !== OrbChallengeTypes.UserAchievementStatus.COMPLETED) {
     let tmp8;
     if (achievementStatus !== OrbChallengeTypes.UserAchievementStatus.CLAIMED) {
-      size = { assetUrl: _modDef9845, isAnimatedAsset, height: 40, width: 40 };
+      size = { assetUrl: _modDef9856, isAnimatedAsset, height: 40, width: 40 };
       const tmp6 = QuestDockRewardTileDefault;
       tmp8 = metroImportAll(tmp6, size);
     }
     return tmp8;
   }
-  const obj = { style: tmp.completedRing, accessible: true, accessibilityLabel: intl.string(_modDef2419.k6h2J3), children: metroImportAll(tmp9, size1) };
+  const obj = { style: tmp.completedRing, accessible: true, accessibilityLabel: intl.string(_modDef2421.k6h2J3), children: metroImportAll(tmp9, size1) };
   intl = tmp2(1113).intl;
-  size1 = { assetUrl: _modDef9845, isAnimatedAsset, height: 32, width: 32, style: tmp.completedTile };
+  size1 = { assetUrl: _modDef9856, isAnimatedAsset, height: 32, width: 32, style: tmp.completedTile };
   tmp9 = QuestDockRewardTileDefault;
   tmp8 = metroImportAll(metroImportDefault, obj);
 }
@@ -106,7 +106,7 @@ export function OrbChallengeListItem(achievementIdentifier) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c3;
@@ -149,7 +149,7 @@ export function OrbChallengeListItem(achievementIdentifier) {
           closure_128_5(false);
         }
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp20) {
         closure_2 = tmp20;
         if (0 === c3) {
@@ -175,14 +175,14 @@ export function OrbChallengeListItem(achievementIdentifier) {
         tmp6 = null;
         if (tmp3) {
           const obj = { size: "md", color: nativeDefault.colors.ICON_SUBTLE, accessible: false };
-          const ChevronSmallRightIcon = tmp4(7714).ChevronSmallRightIcon;
+          const ChevronSmallRightIcon = tmp4(7719).ChevronSmallRightIcon;
           tmp6 = metroImportAll(ChevronSmallRightIcon, obj);
         }
       }
       return tmp6;
     }
-    const obj2 = { variant: "primary", size: "sm", text: intl.string(_modDef2419.WmfVjs), loading, onPress: tmp2 };
-    const Button = tmp4(5773).Button;
+    const obj2 = { variant: "primary", size: "sm", text: intl.string(_modDef2421.WmfVjs), loading, onPress: tmp2 };
+    const Button = tmp4(5776).Button;
     intl = tmp4(1113).intl;
     tmp6 = metroImportAll(Button, obj2);
   }, items1);
