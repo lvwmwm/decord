@@ -615,13 +615,6 @@
         "width": 161,
         "height": 160
     },
-    "BrowserTransferIcon": {
-        "file": "app/modules/call_transfer/images/BrowserTransferIcon.png",
-        "hash": "6911425f54f02d20c9335710f54a3264",
-        "scales": [],
-        "width": 24,
-        "height": 24
-    },
     "BugIcon": {
         "file": "app/design/components/Icon/native/redesign/generated/images/BugIcon.png",
         "hash": "5ec77c8acc74b99b6106b4203580cb98",
@@ -1311,13 +1304,6 @@
     "CompassIcon": {
         "file": "app/design/components/Icon/native/redesign/generated/images/CompassIcon.png",
         "hash": "83020ea8b4c0b0d88670e8fd546ddc69",
-        "scales": [],
-        "width": 24,
-        "height": 24
-    },
-    "ComputerTransferIcon": {
-        "file": "app/modules/call_transfer/images/ComputerTransferIcon.png",
-        "hash": "cdc051cc60381e491803285eb15967ab",
         "scales": [],
         "width": 24,
         "height": 24
@@ -2190,6 +2176,13 @@
         "width": 24,
         "height": 24
     },
+    "ExperimentalBrowserTransferIcon": {
+        "file": "app/design/components/Icon/native/redesign/generated/images/ExperimentalBrowserTransferIcon.png",
+        "hash": "2a4ccee273ee41c11404c86435470f59",
+        "scales": [],
+        "width": 24,
+        "height": 24
+    },
     "ExperimentalCheckpointIcon": {
         "file": "app/design/components/Icon/native/redesign/generated/images/ExperimentalCheckpointIcon.png",
         "hash": "e2f35893f933ba61ccefbd78592b084f",
@@ -2225,6 +2218,13 @@
         "width": 24,
         "height": 24
     },
+    "ExperimentalLaptopTransferIcon": {
+        "file": "app/design/components/Icon/native/redesign/generated/images/ExperimentalLaptopTransferIcon.png",
+        "hash": "e3fb3af36398218081215857b83820e1",
+        "scales": [],
+        "width": 24,
+        "height": 24
+    },
     "ExperimentalLfgIcon": {
         "file": "app/design/components/Icon/native/redesign/generated/images/ExperimentalLfgIcon.png",
         "hash": "7dca654a69aa65c531edd1e710ff1525",
@@ -2239,6 +2239,13 @@
         "width": 24,
         "height": 24
     },
+    "ExperimentalMobilePhoneTransferIcon": {
+        "file": "app/design/components/Icon/native/redesign/generated/images/ExperimentalMobilePhoneTransferIcon.png",
+        "hash": "5d4bcad769be151e5d1c1107917c4086",
+        "scales": [],
+        "width": 24,
+        "height": 24
+    },
     "ExperimentalMythicIcon": {
         "file": "app/design/components/Icon/native/redesign/generated/images/ExperimentalMythicIcon.png",
         "hash": "5d5d74ab73f83ee9470274845a372119",
@@ -2249,6 +2256,13 @@
     "ExperimentalRareIcon": {
         "file": "app/design/components/Icon/native/redesign/generated/images/ExperimentalRareIcon.png",
         "hash": "8a4ea231467053168dfa16359e4bd9c9",
+        "scales": [],
+        "width": 24,
+        "height": 24
+    },
+    "ExperimentalScreenTransferIcon": {
+        "file": "app/design/components/Icon/native/redesign/generated/images/ExperimentalScreenTransferIcon.png",
+        "hash": "9562866a04cfa1ca84a75aa96d85c330",
         "scales": [],
         "width": 24,
         "height": 24
@@ -6425,13 +6439,6 @@
         "width": 24,
         "height": 24
     },
-    "LaptopTransferIcon": {
-        "file": "app/modules/call_transfer/images/LaptopTransferIcon.png",
-        "hash": "72c2183ad102ad50396c52426b82e7b9",
-        "scales": [],
-        "width": 24,
-        "height": 24
-    },
     "large_uploads": {
         "file": "app/modules/premium/native/images/placeholders/perks/large_uploads.png",
         "hash": "515a5da35965e070f211962855d81db2",
@@ -7289,13 +7296,6 @@
     "PhoneIcon": {
         "file": "app/design/components/Icon/native/redesign/generated/images/PhoneIcon.png",
         "hash": "5b00e6abae27bddaf8498fd271ace686",
-        "scales": [],
-        "width": 24,
-        "height": 24
-    },
-    "PhoneTransferIcon": {
-        "file": "app/modules/call_transfer/images/PhoneTransferIcon.png",
-        "hash": "c4b1ccfa294e3eee8bd76e6ab4b0f43e",
         "scales": [],
         "width": 24,
         "height": 24
