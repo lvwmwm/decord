@@ -867,13 +867,6 @@
         "width": 24,
         "height": 24
     },
-    "ChatShieldIcon": {
-        "file": "app/design/components/Icon/native/redesign/generated/images/ChatShieldIcon.png",
-        "hash": "c633d33c98eaf36e731a0f2d3f8db716",
-        "scales": [],
-        "width": 24,
-        "height": 24
-    },
     "ChatSmileIcon": {
         "file": "app/design/components/Icon/native/redesign/generated/images/ChatSmileIcon.png",
         "hash": "04e956cfab49d64a3f8a18b66aa5fc1e",
